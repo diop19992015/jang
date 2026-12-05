@@ -1,12 +1,13 @@
 ---
 titre: "Géométrie plane : isométries et similitudes"
-accroche: Points cocycliques · Rappels sur les isométries · Similitudes directes
+accroche: Angles orientés · Points cocycliques · Rappels sur les isométries · Similitudes directes
 series: S1, S3
 ordre: 28
 duree: 45
 demo: false
 statut: publie
 objectifs:
+  - Angles orientés
   - Points cocycliques
   - Rappels sur les isométries
   - Similitudes directes
@@ -16,6 +17,30 @@ source: https://samacours.com/programmes/terminale/mathematiques
 
 :::remarque À quoi ça sert au BAC ?
 Les isométries et les similitudes sont le langage des transformations du plan : symétries axiales, rotations, translations, homothéties. Elles servent à démontrer des égalités de longueurs et d'angles, à construire des triangles semblables, à utiliser la **puissance d'un point** et les angles dans un cercle (points cocycliques), et à simplifier des preuves de géométrie où l'on compare deux figures.
+:::
+
+## Angles orientés
+
+:::definition Angle orienté
+Soient deux demi-droites $\vec{u}$ et $\vec{v}$ de même origine $O$. L'**angle orienté** $(\vec{u}, \vec{v})$ est défini par sa **mesure algébrique** $\theta$ :
+
+- $\theta > 0$ : rotation **directe** (sens des aiguilles d'une montre, sens trigonométrique) ;
+- $\theta < 0$ : rotation **indirecte** ;
+- $|\theta|$ mesure l'angle géométrique entre les deux demi-droites.
+
+La mesure est unique dans $]-\pi, \pi]$ et se lit sur le cercle trigonométrique à partir de $\vec{u}$ vers $\vec{v}$.
+:::
+
+:::formule Propriétés des angles orientés
+- $(\vec{u}, \vec{v}) = -(\vec{v}, \vec{u})$ (changement de sens).
+- $(\vec{u}, \vec{v}) + (\vec{v}, \vec{w}) \equiv (\vec{u}, \vec{w}) \pmod{2\pi}$.
+- Si $O$ est le centre du cercle et $A$, $B$, $C$, $D$ quatre points de ce cercle, alors les angles orientés $\widehat{ACB}$ et $\widehat{ADB}$ soutiennent le **même arc** $[AB]$ : ils ont la **même mesure modulo $\pi$** — c'est le lien direct avec la cocyclicité.
+:::
+
+:::methode Utiliser les angles orientés pour une cocyclicité
+1. Repérer l'arc commun $[AB]$ vu par $C$ et par $D$.
+2. Calculer ou identifier $\widehat{ACB}$ et $\widehat{ADB}$ en mesures **orientées**.
+3. Si $\widehat{ACB} = \widehat{ADB} \pmod{\pi}$, alors $A$, $B$, $C$, $D$ sont cocycliques.
 :::
 
 ## Points cocycliques

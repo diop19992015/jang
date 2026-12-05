@@ -4,9 +4,13 @@ accroche: Programme officiel — La population mondiale.
 series: L, S1, S2, S3, S4, S5
 ordre: 2
 duree: 20
-enPreparation: true
 demo: false
 statut: publie
+objectifs:
+  - Définir les principales notions liées à la population
+  - Situer les grandes langues et les grandes religions du monde
+  - Décrire la diversité des groupes humains, des langues et des religions au Sénégal
+  - Lire une carte de répartition des langues et des religions
 partie: La population mondiale
 source: https://samacours.com/programmes/premiere/geographie
 ---

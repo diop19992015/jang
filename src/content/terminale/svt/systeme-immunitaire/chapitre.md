@@ -4,7 +4,6 @@ accroche: Notions d’intégrité et d’immunité · Organisation du système i
 series: S2, S4, S5, S1, S3, L
 ordre: 17
 duree: 40
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

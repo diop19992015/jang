@@ -4,7 +4,7 @@ accroche: Lecture d’une carte géologique · Réalisation d’une coupe géolo
 series: S2, S4, S5
 ordre: 36
 duree: 20
-enPreparation: true
+
 demo: false
 statut: publie
 objectifs:

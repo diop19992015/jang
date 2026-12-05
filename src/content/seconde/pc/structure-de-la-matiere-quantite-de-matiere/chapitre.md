@@ -4,7 +4,6 @@ accroche: Atome, ion, molécule · Liaison de covalence · Mole, masse molaire, 
 series: L
 ordre: 8
 duree: 60
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

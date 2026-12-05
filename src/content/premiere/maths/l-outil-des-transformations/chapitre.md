@@ -4,7 +4,6 @@ accroche: Translations, homothéties, symétries, rotations · Composées simple
 series: S2, S4, S5
 ordre: 49
 duree: 45
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

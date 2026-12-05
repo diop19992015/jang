@@ -4,7 +4,6 @@ accroche: Homothétie et translation · Propriété caractéristique · Expressi
 series: S1, S3
 ordre: 16
 duree: 45
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

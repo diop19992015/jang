@@ -4,7 +4,6 @@ accroche: Rappels sur les vecteurs, extension à l’espace · Barycentre de 2, 
 series: S2, S4, S5
 ordre: 45
 duree: 45
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

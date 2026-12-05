@@ -6,6 +6,11 @@ ordre: 9
 duree: 20
 demo: false
 statut: publie
+objectifs:
+  - Définir le concept de pays émergent
+  - Identifier les facteurs de l’émergence des nouveaux pôles de croissance
+  - Analyser les limites de l’émergence
+  - Situer le Sénégal dans le débat sur l’émergence
 partie: L’Asie-Pacifique
 source: https://samacours.com/programmes/terminale/geographie
 ---

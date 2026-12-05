@@ -4,7 +4,6 @@ accroche: Référentiel et trajectoire · Translation et rotation · Vitesse moy
 series: L
 ordre: 4
 duree: 50
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

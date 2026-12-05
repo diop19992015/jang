@@ -6,6 +6,11 @@ ordre: 11
 duree: 45
 demo: false
 statut: publie
+objectifs:
+  - Définir la synthèse et analyser des documents variés
+  - Classer et comparer les informations relevées dans les documents
+  - Rédiger une synthèse neutre et fidèle aux documents
+  - Appliquer les quatre étapes de la méthode de synthèse
 partie: Rendre compte et communiquer
 source: https://samacours.com/programmes/terminale/francais
 ---

@@ -4,7 +4,6 @@ accroche: Mouvement dans le champ de pesanteur · Particule dans un champ élect
 series: S1, S2, S3, S4, S5
 ordre: 13
 duree: 90
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

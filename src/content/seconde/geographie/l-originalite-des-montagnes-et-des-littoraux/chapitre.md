@@ -4,9 +4,14 @@ accroche: Programme officiel — Les « régions naturelles » du globe et leurs
 series: L, S1, S2, S3, S4, S5
 ordre: 20
 duree: 20
-enPreparation: true
+
 demo: false
 statut: publie
+objectifs:
+  - Expliquer en quoi la montagne constitue un milieu en étages
+  - Caractériser le littoral comme un espace à la fois riche et fragile
+  - Situer et décrire la montagne du Fouta Djallon au Sénégal
+  - Lire un profil topographique et un document de côte
 partie: Les « régions naturelles » du globe et leurs potentialités
 source: https://samacours.com/programmes/seconde/geographie
 ---

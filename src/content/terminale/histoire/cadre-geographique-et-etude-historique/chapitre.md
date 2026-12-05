@@ -6,6 +6,11 @@ ordre: 11
 duree: 20
 demo: false
 statut: publie
+objectifs:
+  - Situer l’Afrique noire : situation, limites, grands ensembles, relief et climats
+  - Distinguer les deux types de sources de l’histoire africaine
+  - Appliquer les méthodes de périodisation de l’histoire africaine
+  - Relier cadre géographique et développement des civilisations négro-africaines
 partie: "Étude des civilisations : les civilisations négro-africaines"
 source: https://samacours.com/programmes/terminale/histoire
 ---

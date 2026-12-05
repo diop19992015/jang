@@ -6,6 +6,11 @@ ordre: 6
 duree: 45
 demo: false
 statut: publie
+objectifs:
+  - Identifier la fonction de la relative et son antécédent
+  - Choisir le pronom relatif approprié selon l’antécédent (who, which, that, whose, where)
+  - Utiliser les relatives sans antécédent : what, whoever, whatever
+  - Distinguer les relatives définissantes des relatives explicatives
 partie: "Grammaire : le verbe"
 source: https://samacours.com/programmes/terminale/anglais
 ---

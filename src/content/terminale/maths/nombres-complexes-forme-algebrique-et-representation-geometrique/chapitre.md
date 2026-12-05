@@ -4,7 +4,6 @@ accroche: Partie réelle, partie imaginaire, conjugué · Affixe d’un point, d
 series: S1, S3
 ordre: 16
 duree: 45
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

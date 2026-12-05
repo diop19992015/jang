@@ -4,7 +4,6 @@ accroche: Continuité en un point, sur un intervalle · Prolongement par continu
 series: S2, S4, S5
 ordre: 37
 duree: 45
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

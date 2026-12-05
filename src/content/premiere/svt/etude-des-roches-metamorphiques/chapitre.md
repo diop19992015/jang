@@ -4,7 +4,6 @@ accroche: Caractéristiques des roches métamorphiques · Formation de ces roche
 series: S2, S4, S5
 ordre: 41
 duree: 20
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

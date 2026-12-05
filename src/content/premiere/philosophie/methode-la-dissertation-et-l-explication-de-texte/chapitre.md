@@ -4,7 +4,6 @@ accroche: Analyser un sujet et poser une problématique · Construire un plan ·
 series: L, S1, S2, S3, S4, S5
 ordre: 3
 duree: 45
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

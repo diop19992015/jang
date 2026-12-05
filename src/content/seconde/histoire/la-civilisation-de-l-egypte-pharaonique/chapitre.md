@@ -4,9 +4,13 @@ accroche: Programme officiel — Les civilisations de l’Afrique ancienne.
 series: L, S1, S2, S3, S4, S5
 ordre: 8
 duree: 30
-enPreparation: true
 demo: false
 statut: publie
+objectifs:
+  - Expliquer le rôle du Nil dans la civilisation égyptienne
+  - Situer la chronologie de trois millénaires et décrire la société pharaonique
+  - Décrire l’économie, l’écriture, la science et la religion de l’Égypte ancienne
+  - Analyser les relations de l’Égypte avec le reste de l’Afrique
 partie: Les civilisations de l’Afrique ancienne
 source: https://samacours.com/programmes/seconde/histoire
 ---

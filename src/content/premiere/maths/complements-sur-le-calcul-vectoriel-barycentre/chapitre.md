@@ -4,7 +4,6 @@ accroche: Barycentre de plus de trois points · Homogénéité, barycentres part
 series: S1, S3
 ordre: 14
 duree: 45
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

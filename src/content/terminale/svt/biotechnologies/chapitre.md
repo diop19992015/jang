@@ -4,7 +4,6 @@ accroche: Biotechnologies anciennes · Culture et fécondation in vitro · Clona
 series: S2, S4, S5
 ordre: 30
 duree: 40
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

@@ -6,6 +6,11 @@ ordre: 10
 duree: 30
 demo: false
 statut: publie
+objectifs:
+  - Expliquer la puissance économique du Japon malgré l’absence de ressources
+  - Décrire les caractéristiques du modèle économique japonais
+  - Analyser les problèmes de l’économie japonaise
+  - Comparer le modèle japonais à l’économie du Sénégal
 partie: L’Asie-Pacifique
 source: https://samacours.com/programmes/terminale/geographie
 ---

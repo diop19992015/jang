@@ -4,7 +4,6 @@ accroche: Vitesse de formation et de disparition · Facteurs cinétiques · Cata
 series: S1, S2, S3, S4, S5
 ordre: 29
 duree: 50
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

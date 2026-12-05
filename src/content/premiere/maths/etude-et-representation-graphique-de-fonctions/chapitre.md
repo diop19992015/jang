@@ -4,7 +4,6 @@ accroche: Fonctions polynômes, rationnelles, irrationnelles, trigonométriques 
 series: S2, S4, S5
 ordre: 39
 duree: 45
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

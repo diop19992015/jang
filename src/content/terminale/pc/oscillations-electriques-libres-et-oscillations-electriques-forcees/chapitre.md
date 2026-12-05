@@ -4,7 +4,6 @@ accroche: Oscillations libres d’un circuit (L, C) · Régime forcé d’un cir
 series: S1, S2, S3, S4, S5
 ordre: 20
 duree: 90
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

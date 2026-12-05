@@ -4,7 +4,6 @@ accroche: Test au bleu de bromothymol · Notion de pH · Le pH dans la vie coura
 series: L
 ordre: 10
 duree: 40
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

@@ -4,7 +4,6 @@ accroche: Représenter des données par un graphique · Interpréter une courbe 
 series: L
 ordre: 4
 duree: 45
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

@@ -4,7 +4,6 @@ accroche: Productivité physique · Productivité en valeur · Productivité mar
 series: L, S1, S2, S3, S4, S5
 ordre: 13
 duree: 40
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

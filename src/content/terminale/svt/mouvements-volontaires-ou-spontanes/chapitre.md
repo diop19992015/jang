@@ -4,7 +4,6 @@ accroche: Rôle du cerveau · Trajet de l’influx nerveux · Localisations cér
 series: S2, S4, S5
 ordre: 9
 duree: 40
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

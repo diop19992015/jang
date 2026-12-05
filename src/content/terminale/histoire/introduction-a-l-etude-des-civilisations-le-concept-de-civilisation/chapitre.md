@@ -6,6 +6,11 @@ ordre: 10
 duree: 45
 demo: false
 statut: publie
+objectifs:
+  - Distinguer société, culture et civilisation
+  - Présenter les grandes définitions savantes de la civilisation
+  - Identifier les éléments qui composent une civilisation
+  - Confronter les thèses de l’universalité et de la diversité des civilisations
 partie: "Étude des civilisations : introduction"
 source: https://samacours.com/programmes/terminale/histoire
 ---

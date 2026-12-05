@@ -4,7 +4,6 @@ accroche: Asymptotes et symétries · Fonctions polynômes, rationnelles, irrati
 series: S1, S3
 ordre: 33
 duree: 45
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

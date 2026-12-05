@@ -4,7 +4,6 @@ accroche: Potentiel de repos · Potentiel d’action · Loi du tout ou rien et l
 series: S2, S4, S5, S1, S3
 ordre: 5
 duree: 40
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

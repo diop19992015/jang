@@ -4,7 +4,6 @@ accroche: "Les formes fixes, le vers libre, le poème en prose, le verset · Les
 series: L, S1, S2, S3, S4, S5
 ordre: 3
 duree: 45
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

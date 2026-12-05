@@ -4,7 +4,6 @@ accroche: Distance d’un point à une droite · Lignes de niveau · Cercle · P
 series: S2, S4, S5
 ordre: 46
 duree: 45
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

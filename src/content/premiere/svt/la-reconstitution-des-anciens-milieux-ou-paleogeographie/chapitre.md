@@ -4,7 +4,6 @@ accroche: Reconstitution des anciens milieux · Histoire géologique du Sénéga
 series: S2, S4, S5
 ordre: 44
 duree: 20
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

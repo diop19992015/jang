@@ -4,7 +4,6 @@ accroche: Notion d’homéostasie · Régulation du pH · Régulation de la pres
 series: S2, S4, S5
 ordre: 15
 duree: 60
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

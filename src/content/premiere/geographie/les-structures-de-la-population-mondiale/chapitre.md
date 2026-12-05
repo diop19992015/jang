@@ -4,9 +4,13 @@ accroche: Programme officiel — La population mondiale.
 series: L, S1, S2, S3, S4, S5
 ordre: 5
 duree: 20
-enPreparation: true
 demo: false
 statut: publie
+objectifs:
+  - Définir la structure de population et lire une pyramide des âges
+  - Distinguer les trois grands types de pyramides des âges
+  - Calculer et interpréter les taux de dépendance
+  - Commenter une pyramide des âges selon la méthode du bac
 partie: La population mondiale
 source: https://samacours.com/programmes/premiere/geographie
 ---

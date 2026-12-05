@@ -6,6 +6,11 @@ ordre: 5
 duree: 45
 demo: false
 statut: publie
+objectifs:
+  - Identifier les quatre types de phrases conditionnelles
+  - Construire le zero, le first, le second et le third conditional
+  - Utiliser correctement les conditionnels mixtes
+  - Exprimer un souhait ou un regret avec wish et would rather
 partie: "Grammaire : le verbe"
 source: https://samacours.com/programmes/terminale/anglais
 ---

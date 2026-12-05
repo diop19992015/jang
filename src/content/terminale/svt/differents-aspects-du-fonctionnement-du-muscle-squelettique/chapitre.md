@@ -4,7 +4,6 @@ accroche: Aspects mécaniques et électriques · Aspects thermiques · Aspects c
 series: S2, S4, S5, S1, S3
 ordre: 11
 duree: 60
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

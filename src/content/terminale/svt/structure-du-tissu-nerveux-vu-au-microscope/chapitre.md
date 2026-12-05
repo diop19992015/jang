@@ -4,7 +4,6 @@ accroche: "Étude d’un centre nerveux : la moelle épinière · Notion de neur
 series: S2, S4, S5, S1, S3
 ordre: 3
 duree: 40
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

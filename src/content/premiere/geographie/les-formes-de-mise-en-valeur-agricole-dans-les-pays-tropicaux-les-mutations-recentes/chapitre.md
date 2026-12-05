@@ -4,9 +4,13 @@ accroche: Programme officiel — Population et activités en milieu rural.
 series: L, S1, S2, S3, S4, S5
 ordre: 11
 duree: 20
-enPreparation: true
 demo: false
 statut: publie
+objectifs:
+  - Décrire le passage de l’agriculture traditionnelle à la modernisation
+  - Analyser le rôle de l’irrigation comme mutation majeure
+  - Identifier les autres mutations : marchés, coopératives, foncier
+  - Relier les mutations agricoles récentes au Sénégal
 partie: Population et activités en milieu rural
 source: https://samacours.com/programmes/premiere/geographie
 ---

@@ -4,7 +4,6 @@ accroche: Générateur, récepteurs, interrupteur · Circuits en série et en d�
 series: L
 ordre: 2
 duree: 50
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

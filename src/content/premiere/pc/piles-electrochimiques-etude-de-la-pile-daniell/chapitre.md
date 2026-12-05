@@ -4,7 +4,6 @@ accroche: Demi-piles et pont salin · Polarité et force électromotrice · Pile
 series: L
 ordre: 11
 duree: 40
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

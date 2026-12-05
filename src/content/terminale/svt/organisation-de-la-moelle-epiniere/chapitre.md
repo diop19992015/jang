@@ -4,7 +4,6 @@ accroche: Localisation et protection de la moelle épinière · Anatomie externe
 series: S2, S4, S5, S1, S3, L
 ordre: 2
 duree: 40
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

@@ -4,9 +4,13 @@ accroche: Programme officiel — Population et activités en milieu rural.
 series: L, S1, S2, S3, S4, S5
 ordre: 13
 duree: 20
-enPreparation: true
 demo: false
 statut: publie
+objectifs:
+  - Définir la notion de « pays neufs » agricoles
+  - Identifier les grandes formes d’exploitation moderne
+  - Expliquer les clés de la productivité de ces exploitations
+  - Analyser les conséquences de ces formes modernes sur l’environnement et les marchés
 partie: Population et activités en milieu rural
 source: https://samacours.com/programmes/premiere/geographie
 ---

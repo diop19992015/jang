@@ -4,7 +4,6 @@ accroche: Substitution, addition, méthode graphique · Inéquations et régions
 series: L
 ordre: 6
 duree: 45
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

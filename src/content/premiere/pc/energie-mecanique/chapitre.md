@@ -4,7 +4,6 @@ accroche: Énergie potentielle de pesanteur · Énergie mécanique et sa conserv
 series: L
 ordre: 4
 duree: 40
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

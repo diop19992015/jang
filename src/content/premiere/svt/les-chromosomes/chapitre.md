@@ -4,7 +4,6 @@ accroche: Techniques d’étude des chromosomes · Formule chromosomique d’une
 series: S2, S4, S5
 ordre: 27
 duree: 20
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

@@ -4,7 +4,6 @@ accroche: Lois de la chute libre · Équations horaires · Relation v² = 2gz
 series: L
 ordre: 1
 duree: 40
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

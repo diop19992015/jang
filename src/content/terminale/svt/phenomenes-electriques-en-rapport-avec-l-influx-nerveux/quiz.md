@@ -45,4 +45,4 @@ Que se passe-t-il si l’intensité d’un stimulus augmente une fois le seuil d
 - [ ] À conduire l’influx plus vite
 - [ ] À produire la myéline
 
-> La pompe **$Na^+/K^+$-ATPase** rejette $3$ $Na^+$ et引进 $2$ $K^+$ en consommant de l’ATP : elle entretient les différences de concentration qui rendent possible le potentiel de repos et les futures actions. Elle ne déclenche pas la PA elle-même.
+> La pompe **$Na^+/K^+$-ATPase** rejette $3$ $Na^+$ et fait entrer $2$ $K^+$ en consommant de l’ATP : elle entretient les différences de concentration qui rendent possible le potentiel de repos et les futures actions. Elle ne déclenche pas la PA elle-même.

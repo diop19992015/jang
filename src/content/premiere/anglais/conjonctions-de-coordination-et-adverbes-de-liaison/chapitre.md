@@ -4,9 +4,13 @@ accroche: "Programme officiel — Grammaire : construire et relier les phrases."
 series: L, S1, S2, S3, S4, S5
 ordre: 18
 duree: 45
-enPreparation: true
 demo: false
 statut: publie
+objectifs:
+  - Identifier les conjonctions de coordination (and, but, or, so, yet) et leur rôle
+  - Relier les phrases avec les adverbes de liaison appropriés
+  - Employer les locutions conjonctives pour structurer un paragraphe
+  - Choisir les connecteurs qui assurent la cohérence d’une rédaction
 partie: "Grammaire : construire et relier les phrases"
 source: https://samacours.com/programmes/premiere/anglais
 ---

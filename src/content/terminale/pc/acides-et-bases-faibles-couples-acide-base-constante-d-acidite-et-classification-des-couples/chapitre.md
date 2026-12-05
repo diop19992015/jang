@@ -4,7 +4,6 @@ accroche: Couple acide-base · Constante d’acidité Ka et pKa · Classificatio
 series: S1, S2, S3, S4, S5
 ordre: 32
 duree: 80
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

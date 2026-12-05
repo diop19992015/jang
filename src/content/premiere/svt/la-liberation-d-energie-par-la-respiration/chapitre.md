@@ -4,7 +4,6 @@ accroche: Respiration cellulaire et mitochondrie · Intensité et quotient respi
 series: S1, S3, S2, S4, S5
 ordre: 16
 duree: 40
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

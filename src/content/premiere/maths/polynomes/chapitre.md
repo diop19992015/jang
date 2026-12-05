@@ -4,7 +4,6 @@ accroche: "Polynômes de degré au plus 4 · Trinôme du second degré · Factor
 series: L, S1, S3
 ordre: 2
 duree: 45
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

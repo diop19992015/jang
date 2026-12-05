@@ -4,7 +4,6 @@ accroche: La réflexion philosophique et la vie sociale · L’épistémologie e
 series: L, S1, S2, S3, S4, S5
 ordre: 2
 duree: 45
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

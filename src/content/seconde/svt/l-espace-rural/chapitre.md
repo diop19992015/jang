@@ -4,7 +4,6 @@ accroche: Formes de dégradation de l’espace rural · Lutte contre cette dégr
 series: L, S1, S2, S3, S4, S5
 ordre: 7
 duree: 40
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

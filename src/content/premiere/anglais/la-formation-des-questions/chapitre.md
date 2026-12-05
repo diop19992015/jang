@@ -4,9 +4,13 @@ accroche: "Programme officiel — Grammaire : construire et relier les phrases."
 series: L, S1, S2, S3, S4, S5
 ordre: 16
 duree: 45
-enPreparation: true
 demo: false
 statut: publie
+objectifs:
+  - Former les quatre types de questions en anglais
+  - Poser des questions en WH et construire les réponses brèves
+  - Ajouter une question tag correctement
+  - Transformer une question directe en question indirecte (embedded question)
 partie: "Grammaire : construire et relier les phrases"
 source: https://samacours.com/programmes/premiere/anglais
 ---

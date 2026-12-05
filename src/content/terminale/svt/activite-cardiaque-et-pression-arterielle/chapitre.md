@@ -4,7 +4,6 @@ accroche: Anatomie du cœur et tissu cardiaque · Contrôle du cœur et de la va
 series: S2, S4, S5
 ordre: 13
 duree: 60
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

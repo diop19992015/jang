@@ -4,7 +4,6 @@ accroche: Datation relative · Datation absolue · Échelle stratigraphique
 series: S2, S4, S5
 ordre: 43
 duree: 20
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

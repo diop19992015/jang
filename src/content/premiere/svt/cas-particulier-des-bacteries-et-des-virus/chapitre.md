@@ -4,7 +4,6 @@ accroche: Les bactéries · Les virus
 series: L, S1, S3, S2, S4, S5
 ordre: 2
 duree: 20
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

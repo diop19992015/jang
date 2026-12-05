@@ -4,7 +4,6 @@ accroche: Radioactivité et période · Défaut de masse, énergie libérée · 
 series: L
 ordre: 2
 duree: 40
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

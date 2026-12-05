@@ -4,7 +4,6 @@ accroche: L’esprit critique et la lutte contre les préjugés · Le conte phil
 series: L, S1, S2, S3, S4, S5
 ordre: 15
 duree: 45
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

@@ -4,9 +4,13 @@ accroche: Programme officiel — Les exercices écrits.
 series: L, S1, S2, S3, S4, S5
 ordre: 17
 duree: 45
-enPreparation: true
 demo: false
 statut: publie
+objectifs:
+  - Comprendre les consignes de l’écriture d’invention
+  - Appliquer la méthode en cinq étapes pour préparer sa production
+  - Reconnaître et utiliser les registres littéraires
+  - Respecter les formes et le volume exigés par le sujet
 partie: Les exercices écrits
 source: https://samacours.com/programmes/premiere/francais
 ---

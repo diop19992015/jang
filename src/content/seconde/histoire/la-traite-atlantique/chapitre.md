@@ -4,9 +4,13 @@ accroche: Programme officiel — La traite négrière et ses conséquences.
 series: L, S1, S2, S3, S4, S5
 ordre: 18
 duree: 30
-enPreparation: true
 demo: false
 statut: publie
+objectifs:
+  - Expliquer les origines de la traite atlantique
+  - Décrire le déroulement du commerce triangulaire
+  - Analyser les formes de résistance des déportés
+  - Évaluer les conséquences de la traite sur trois continents et retenir sa chronologie
 partie: La traite négrière et ses conséquences
 source: https://samacours.com/programmes/seconde/histoire
 ---

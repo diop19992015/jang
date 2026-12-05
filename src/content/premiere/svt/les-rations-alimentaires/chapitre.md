@@ -4,7 +4,6 @@ accroche: Rations alimentaires · Excès et carences alimentaires
 series: S2, S4, S5
 ordre: 34
 duree: 20
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

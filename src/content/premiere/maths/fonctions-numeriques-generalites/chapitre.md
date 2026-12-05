@@ -4,7 +4,6 @@ accroche: Image directe, image réciproque · Fonctions bornées, parité, péri
 series: S1, S3
 ordre: 30
 duree: 45
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

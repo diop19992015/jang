@@ -4,7 +4,6 @@ accroche: Besoins en matière · Besoins en énergie
 series: S2, S4, S5
 ordre: 33
 duree: 20
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

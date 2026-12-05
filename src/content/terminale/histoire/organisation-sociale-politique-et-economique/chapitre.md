@@ -6,6 +6,11 @@ ordre: 12
 duree: 20
 demo: false
 statut: publie
+objectifs:
+  - Décrire l’organisation sociale fondée sur la parenté : famille élargie, castes, associations d’âge
+  - Analyser les formes d’organisation politique, du pouvoir coutumier aux royaumes et empires
+  - Expliquer l’organisation économique, agraire puis commerciale
+  - Relier les dimensions sociale, politique et économique dans une démonstration
 partie: "Étude des civilisations : les civilisations négro-africaines"
 source: https://samacours.com/programmes/terminale/histoire
 ---

@@ -4,7 +4,6 @@ accroche: Nuage de points et point moyen · Covariance · Droites de régression
 series: S1, S3
 ordre: 22
 duree: 45
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

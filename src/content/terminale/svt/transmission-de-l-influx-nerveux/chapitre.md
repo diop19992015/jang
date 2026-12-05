@@ -4,7 +4,6 @@ accroche: Jonctions entre neurones · Transmission synaptique · Facteurs qui in
 series: S1, S3
 ordre: 37
 duree: 30
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

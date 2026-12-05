@@ -19,7 +19,7 @@ L’intérieur du neurone est **négatif** par rapport à l’extérieur, au rep
 :::formule Schéma légendé — origine de la polarisation
 1. Les anions protéiques $A^-$ restent à l’intérieur → intérieur négatif.
 2. La membrane laisse surtout sortir les $K^+$ → départ de positifs, l’intérieur devient négatif.
-3. La **pompe $Na^+/K^+$** rejette $3$ $Na^+$ et引进 $2$ $K^+$, maintenant les gradients.
+3. La **pompe $Na^+/K^+$** rejette $3$ $Na^+$ et fait entrer $2$ $K^+$, maintenant les gradients.
 :::
 
 ## Potentiel d’action

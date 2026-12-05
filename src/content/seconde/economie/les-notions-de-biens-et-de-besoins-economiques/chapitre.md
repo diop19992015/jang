@@ -4,7 +4,6 @@ accroche: Acte économique et acte non économique · Objet de la science écono
 series: L, S1, S2, S3, S4, S5
 ordre: 1
 duree: 30
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

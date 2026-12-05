@@ -4,7 +4,6 @@ accroche: Reconnaissance des fonctions · Alcools, aldéhydes, cétones, acides,
 series: L
 ordre: 9
 duree: 40
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

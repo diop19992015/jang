@@ -4,7 +4,6 @@ accroche: Tableaux de valeurs · Courbes de x², x³, 1/x, √x et |x|
 series: L
 ordre: 8
 duree: 45
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

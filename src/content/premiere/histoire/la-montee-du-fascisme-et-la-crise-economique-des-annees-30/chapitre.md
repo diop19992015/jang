@@ -4,9 +4,13 @@ accroche: Programme officiel — Le monde d’une guerre à l’autre.
 series: L, S1, S2, S3, S4, S5
 ordre: 17
 duree: 20
-enPreparation: true
 demo: false
 statut: publie
+objectifs:
+  - Expliquer les causes et le déclenchement de la crise de 1929
+  - Décrire les conséquences de la crise : le chômage et le New Deal
+  - Analyser la montée des fascismes en Italie et en Allemagne et leurs méthodes
+  - Relier la crise économique à l’ascension des régimes fascistes
 partie: Le monde d’une guerre à l’autre
 source: https://samacours.com/programmes/premiere/histoire
 ---

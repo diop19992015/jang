@@ -4,7 +4,6 @@ accroche: Définition et ensemble des primitives · Primitives des fonctions usu
 series: S1, S3
 ordre: 34
 duree: 45
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

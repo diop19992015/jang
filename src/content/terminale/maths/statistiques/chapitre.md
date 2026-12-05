@@ -4,7 +4,6 @@ accroche: Séries à deux variables · Méthode des moindres carrés · Coeffici
 series: S2, S4, S5
 ordre: 40
 duree: 45
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

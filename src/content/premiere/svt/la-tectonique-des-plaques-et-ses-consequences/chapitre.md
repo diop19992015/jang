@@ -4,7 +4,6 @@ accroche: Dérive des continents · Tectonique des plaques · Conséquences de l
 series: S2, S4, S5
 ordre: 46
 duree: 20
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

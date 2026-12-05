@@ -4,7 +4,6 @@ accroche: Limite à droite, à gauche, à l’infini · Opérations et formes in
 series: S2, S4, S5
 ordre: 36
 duree: 45
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

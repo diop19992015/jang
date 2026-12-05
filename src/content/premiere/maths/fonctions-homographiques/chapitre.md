@@ -4,7 +4,6 @@ accroche: Fonctions 1/x et k/x · Asymptotes parallèles aux axes
 series: L
 ordre: 9
 duree: 45
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

@@ -4,7 +4,6 @@ accroche: Mise en évidence et siège de l’automatisme · Rôle du tissu nodal
 series: S2, S4, S5
 ordre: 12
 duree: 40
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

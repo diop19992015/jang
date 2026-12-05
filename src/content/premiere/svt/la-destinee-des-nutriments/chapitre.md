@@ -4,7 +4,6 @@ accroche: Absorption des nutriments · Voie sanguine et voie lymphatique
 series: L, S2, S4, S5
 ordre: 7
 duree: 20
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

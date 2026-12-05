@@ -4,7 +4,6 @@ accroche: Alternateur et transformateur · Lignes haute tension et pertes en lig
 series: L
 ordre: 1
 duree: 50
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

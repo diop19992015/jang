@@ -4,7 +4,6 @@ accroche: Amplificateur idéal, régimes linéaire et saturé · Montages dériv
 series: S1, S2, S3, S4, S5
 ordre: 20
 duree: 60
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

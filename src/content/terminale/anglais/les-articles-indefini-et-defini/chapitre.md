@@ -6,6 +6,11 @@ ordre: 8
 duree: 45
 demo: false
 statut: publie
+objectifs:
+  - Distinguer l’article indéfini (a / an) et l’article défini (the)
+  - Appliquer la règle de l’article zéro (Ø)
+  - Expliquer l’usage de « the » avec les noms géographiques
+  - Choisir correctement entre a, the et Ø dans une phrase
 partie: "Grammaire : la phrase et les mots"
 source: https://samacours.com/programmes/terminale/anglais
 ---

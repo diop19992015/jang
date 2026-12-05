@@ -1,0 +1,230 @@
+---
+titre: P10. Oscillations électriques libres et oscillations électriques forcées
+accroche: Oscillations libres d’un circuit (L, C) · Régime forcé d’un circuit (R, L, C) · Impédance, résonance, bande passante · Puissance moyenne et facteur de puissance
+series: S1, S2, S3, S4, S5
+ordre: 20
+duree: 90
+demo: false
+statut: publie
+objectifs:
+  - Oscillations libres d’un circuit (L, C)
+  - Régime forcé d’un circuit (R, L, C)
+  - Impédance, résonance, bande passante
+  - Puissance moyenne et facteur de puissance
+partie: Physique — Oscillations et optique
+source: https://samacours.com/programmes/terminale/sciences
+---
+
+:::remarque À quoi ça sert au BAC ?
+C’est un des chapitres les plus riches du programme : le BAC y puise des questions sur la **pulsation propre d’un circuit LC**, l’**impédance** d’un dipôle, la **résonance** ($X_L = X_C$), la **bande passante** et le **facteur de puissance**. La méthode est toujours la même : calculer $\omega_0$ ou $\omega$, déterminer $X_L$ et $X_C$, en déduire l’impédance $Z$, puis l’intensité et les déphasages. Ce chapitre sert aussi d’introduction aux circuits électriques de signal et aux antennes.
+
+## Oscillations libres d’un circuit (L, C)
+
+:::definition Oscillations libres
+Un circuit composé d’une bobine $L$ et d’un condensateur $C$, sans source ni résistance, restitue l’énergie stockée en faisant osciller le courant : c’est un **circuit LC**, analogue mécanique du pendule élastique.
+:::
+
+:::formule Pulsation propre et période
+$$
+\boxed{\omega_0 = \frac{1}{\sqrt{L\,C}} \quad (\text{rad·s}^{-1})}
+$$
+
+$$
+T_0 = \frac{2\pi}{\omega_0} = 2\pi\sqrt{LC} \qquad
+f_0 = \frac{1}{2\pi\sqrt{LC}}
+$$
+
+| Grandeur | Unité SI |
+| --- | --- |
+| $L$ | henry (H) |
+| $C$ | farad (F) |
+| $\omega_0$ | rad·s$^{-1}$ |
+| $f_0$ | Hz |
+:::
+
+:::formule Échanges d’énergie
+- Le condensateur stocke l’énergie **électrique** : $W_C = \frac{1}{2}Cu_C^2$.
+- La bobine stocke l’énergie **magnétique** : $W_L = \frac{1}{2}Li^2$.
+- En l’absence de résistance, l’énergie totale est conservée : $W_C + W_L = \text{cte}$.
+
+Le courant et la tension oscillent en **déphasage de $\pi/2$** : $u_C$ est maximum quand $i = 0$, et inversement.
+:::
+
+:::exemple Un circuit LC
+$L = 10$ mH, $C = 1\ \mu$F :
+$$
+\omega_0 = \frac{1}{\sqrt{10 \times 10^{-3} \times 10^{-6}}} = \frac{1}{\sqrt{10^{-8}}} = 10^{4}\ \text{rad·s}^{-1}
+$$
+$$
+f_0 = \frac{10^{4}}{2\pi} = 1{,}6\ \text{kHz}
+$$
+
+C’est la fréquence d’oscillation du circuit, dans le domaine audible.
+:::
+
+:::remarque Rôle de la résistance
+Si le circuit comporte une résistance $R$, l’énergie se dissipe en chaleur : les oscillations sont **amorties**, leur amplitude décroît exponentiellement. On parle de circuit RLC en régime libre oscillant amorti (cas du galvanomètre de mesure).
+:::
+
+:::erreur Les erreurs qui coûtent des points
+1. Oublier la racine : $\omega_0 = 1/\sqrt{LC}$, pas $1/LC$.
+2. Confondre $\omega_0$ (rad·s$^{-1}$) et $f_0$ (Hz) : $f_0 = \omega_0/2\pi$.
+3. Exprimer $C$ en $\mu$F sans conversion ($10^{-6}$).
+:::
+
+## Régime forcé d’un circuit (R, L, C)
+
+:::definition Régime forcé
+En régime forcé, le circuit est alimenté par un **générateur sinusoïdal** $u(t) = U_m \cos(\omega t)$ : après la phase transitoire, toutes les grandeurs oscillent à la **même pulsation $\omega$** de la source, avec des déphasages constants.
+:::
+
+:::formule Réactances
+$$
+X_L = \omega\,L \quad (\Omega),
+\qquad
+X_C = \frac{1}{\omega\,C} \quad (\Omega)
+$$
+
+- $X_L$ augmente avec la fréquence : la bobine s’oppose aux hautes fréquences.
+- $X_C$ diminue avec la fréquence : le condensateur s’oppose aux basses fréquences.
+:::
+
+:::formule Impédance du circuit série R-L-C
+$$
+\boxed{Z = \sqrt{R^{2} + (X_L - X_C)^{2}} \quad (\Omega)}
+$$
+
+$$
+I = \frac{U}{Z} \qquad (\text{valeurs efficaces})
+$$
+
+Déphasage entre la tension et le courant :
+$$
+\tan\varphi = \frac{X_L - X_C}{R}
+$$
+
+- $X_L > X_C$ : circuit **inductif**, la tension devance le courant ($\varphi > 0$).
+- $X_L < X_C$ : circuit **capacitif**, le courant devance la tension ($\varphi < 0$).
+:::
+
+:::methode Régime forcé en cinq étapes
+1. Lire $\omega$ de la source (ou $f$ puis $\omega = 2\pi f$).
+2. Calculer $X_L = \omega L$ et $X_C = 1/(\omega C)$ avec les unités converties.
+3. Calculer $Z = \sqrt{R^2 + (X_L - X_C)^2}$.
+4. Calculer $I = U/Z$ et les tensions $U_R = RI$, $U_L = X_L I$, $U_C = X_C I$.
+5. Déterminer le déphasage $\varphi$ et interpréter (inductif ou capacitif).
+:::
+
+:::erreur Les erreurs qui coûtent des points
+1. Additionner $R$, $X_L$ et $X_C$ directement : il faut la somme vectorielle, d’où la racine carrée.
+2. Oublier $\omega = 2\pi f$ quand la fréquence est donnée en Hz.
+3. Utiliser les valeurs maximales avec les efficaces sans préciser : dans un circuit sinusoïdal, on travaille avec les **valeurs efficaces**.
+:::
+
+## Résonance et bande passante
+
+:::formule Résonance
+La **résonance** survient quand les réactances se compensent :
+$$
+X_L = X_C \Rightarrow \omega_0 L = \frac{1}{\omega_0 C}
+$$
+$$
+\boxed{\omega_0 = \frac{1}{\sqrt{LC}}}
+$$
+
+À la résonance :
+- $Z = R$ (minimum) → $I = U/R$ (**maximum**) ;
+- $\varphi = 0$ : le circuit est **résistif**, tension et courant sont en phase ;
+- $U_L = U_C$ : les deux tensions se compensent et peuvent être très supérieures à la tension de la source (**effet de tension**).
+:::
+
+:::formule Bande passante
+Autour de la résonance, l’intensité reste supérieure à $I_{\max}/\sqrt{2}$ entre les **fréquences limites** $f_1$ et $f_2$ :
+
+$$
+\boxed{\Delta f = f_2 - f_1 = \frac{R}{2\pi L} = \frac{f_0}{Q}}
+$$
+
+$$
+\boxed{Q = \frac{\omega_0 L}{R} = \frac{1}{R}\sqrt{\frac{L}{C}}} \quad \text{(facteur de qualité)}
+$$
+
+- $Q$ grand → bande étroite → sélectivité **forte** (bon filtre).
+- $Q$ petit → bande large → sélectivité **faible**.
+:::
+
+:::exemple Sélectivité d’un poste de radio
+Pour capter la station à 96 MHz avec $R = 10\ \Omega$ :
+$$
+L = \frac{R\,Q}{2\pi f_0}
+$$
+Si l’on veut $Q = 100$, la bande passante vaut $\Delta f = f_0/Q = 960$ kHz, ce qui suffit à séparer les stations voisines. Plus $R$ est faible, plus la bande est étroite et le poste sélectif.
+:::
+
+:::methode Lire une courbe de résonance
+1. Repérer $f_0$ où $I$ est maximal : c’est $f_0 = 1/(2\pi\sqrt{LC})$.
+2. Descendre à $I_{\max}/\sqrt{2}$ (soit 0,707 $I_{\max}$) : les abscisses donnent $f_1$ et $f_2$.
+3. La bande passante est $\Delta f = f_2 - f_1$ ; comparer à $f_0/Q$.
+4. Conclure sur la sélectivité : bande étroite = bon filtrage.
+:::
+
+:::piege « À la résonance, les tensions sont nulles »
+Non : $U_L$ et $U_C$ sont individuellement **maximaux** et de même intensité mais de sens opposés ($\varphi_L = +\pi/2$, $\varphi_C = -\pi/2$) : elles se compensent dans la somme, pas individuellement. Le condensateur ou la bobine peut même subir une tension très supérieure à celle de la source.
+:::
+
+## Puissance moyenne et facteur de puissance
+
+:::formule Puissance moyenne consommée
+En régime sinusoïdal, seule la résistance dissipe de l’énergie :
+$$
+\boxed{P = U_R\,I = R\,I^{2} = U\,I\cos\varphi \quad (\text{W})}
+$$
+
+Les bobines et condensateurs idéaux (sans résistance interne) ne consomment **aucune puissance moyenne** : ils restituent l’énergie qu’ils stockent.
+:::
+
+:::formule Facteur de puissance
+$$
+\boxed{\cos\varphi = \frac{R}{Z} = \frac{U_R}{U}}
+$$
+
+- $\cos\varphi = 1$ : circuit purement résistif, $P = UI$ (puissance maximale).
+- $\cos\varphi = 0{,}5$ : seules moitié de $UI$ est effectivement consommée.
+- Plus $\cos\varphi$ est proche de 1, plus l’installation est **efficace**.
+:::
+
+:::exemple Calcul de puissance
+$U = 230$ V, $I = 5$ A, $\cos\varphi = 0{,}8$ :
+$$
+P = 230 \times 5 \times 0{,}8 = 920\ \text{W}
+$$
+
+Sans compensation ($\cos\varphi = 1$), la même puissance demanderait seulement $I = P/U = 4{,}0$ A : le déphasage fait circuler un courant « réactif » inutile, qui surchauffe les câbles. C’est pourquoi les usines compensent le facteur de puissance avec des condensateurs.
+:::
+
+:::remarque Au Sénégal
+Les réseaux de distribution et les gros consommateurs (pompes d’irrigation de la vallée, usines d’arachide, froid industriel) surveillent le facteur de puissance : un $\cos\varphi$ faible fait augmenter les pertes dans les lignes et le coût de l’énergie. La compensation aux bornes des postes transformateurs améliore le rendement du réseau national.
+:::
+
+:::formule Tableau récapitulatif
+| Grandeur | Expression | Unité |
+| --- | --- | --- |
+| Réactance inductive | $X_L = \omega L$ | $\Omega$ |
+| Réactance capacitive | $X_C = 1/(\omega C)$ | $\Omega$ |
+| Impédance | $Z = \sqrt{R^2 + (X_L - X_C)^2}$ | $\Omega$ |
+| Courant efficace | $I = U/Z$ | A |
+| Déphasage | $\tan\varphi = (X_L - X_C)/R$ | rad |
+| Résonance | $\omega_0 = 1/\sqrt{LC}$ | rad·s$^{-1}$ |
+| Bande passante | $\Delta f = R/(2\pi L)$ | Hz |
+| Facteur de qualité | $Q = \omega_0 L/R$ | sans unité |
+| Puissance moyenne | $P = UI\cos\varphi$ | W |
+:::
+
+## Ce qu’il faut retenir
+
+- Oscillations libres LC : $\omega_0 = 1/\sqrt{LC}$, $T_0 = 2\pi\sqrt{LC}$ ; échanges $W_C \leftrightarrow W_L$, amorties si $R \neq 0$.
+- Régime forcé : $X_L = \omega L$, $X_C = 1/(\omega C)$, $Z = \sqrt{R^2 + (X_L - X_C)^2}$, $I = U/Z$.
+- Déphasage : $\tan\varphi = (X_L - X_C)/R$ ; inductif si $X_L > X_C$, capacitif sinon.
+- **Résonance** : $X_L = X_C$, $\omega_0 = 1/\sqrt{LC}$, $Z = R$ minimal, $I$ maximal, $\varphi = 0$.
+- Bande passante : $\Delta f = R/(2\pi L) = f_0/Q$ ; $Q = \omega_0 L/R$.
+- Puissance : $P = UI\cos\varphi$ ; seul $R$ dissipe de l’énergie ; $\cos\varphi = R/Z$.

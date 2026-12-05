@@ -4,7 +4,6 @@ accroche: Force électromotrice et résistance interne · Association de génér
 series: S1, S2, S3, S4, S5
 ordre: 16
 duree: 40
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

@@ -4,7 +4,6 @@ accroche: Nomenclature et trois classes · Ionisation dans l’eau · Propriét�
 series: S1, S2, S3, S4, S5
 ordre: 27
 duree: 40
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

@@ -6,6 +6,11 @@ ordre: 15
 duree: 45
 demo: false
 statut: publie
+objectifs:
+  - Présenter le contexte et la structure du Discours de la méthode
+  - Expliquer les idées-clés de l’œuvre : doute, méthode et règles de la méthode
+  - Discuter l’actualité et la portée du Discours de la méthode
+  - Mobiliser l’œuvre dans une explication de texte ou une dissertation
 partie: Lecture des œuvres et méthodologie (dans chaque domaine)
 source: https://samacours.com/programmes/terminale/philosophie
 ---

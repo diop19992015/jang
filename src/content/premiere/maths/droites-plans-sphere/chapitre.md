@@ -4,7 +4,6 @@ accroche: Représentation paramétrique d’une droite · Équation cartésienne
 series: S1, S3
 ordre: 20
 duree: 45
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

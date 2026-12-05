@@ -4,7 +4,6 @@ accroche: Limites et opérations · Continuité et prolongement · Théorème de
 series: L, S1, S3
 ordre: 4
 duree: 45
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

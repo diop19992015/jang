@@ -4,7 +4,6 @@ accroche: Oxydant, réducteur, couple redox · Demi-équations électroniques ·
 series: L
 ordre: 10
 duree: 40
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

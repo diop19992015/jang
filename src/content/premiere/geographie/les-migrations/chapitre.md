@@ -4,9 +4,13 @@ accroche: Programme officiel — La population mondiale.
 series: L, S1, S2, S3, S4, S5
 ordre: 4
 duree: 20
-enPreparation: true
 demo: false
 statut: publie
+objectifs:
+  - Définir les notions de migration, d’émigration et d’immigration
+  - Distinguer les types de migrations : internes, internationales, volontaires, subies
+  - Analyser les causes économiques, sociales et politiques des migrations
+  - Décrire les grandes routes migratoires et le cas du Sénégal : exode, diaspora
 partie: La population mondiale
 source: https://samacours.com/programmes/premiere/geographie
 ---

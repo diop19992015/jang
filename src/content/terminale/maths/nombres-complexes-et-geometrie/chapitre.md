@@ -4,7 +4,6 @@ accroche: Affixe d’un point, d’un vecteur · Alignement et configurations ·
 series: S2, S4, S5
 ordre: 44
 duree: 45
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

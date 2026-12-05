@@ -4,7 +4,6 @@ accroche: Fonctions associées · Éléments de symétrie, parité, périodicit�
 series: S2, S4, S5
 ordre: 35
 duree: 45
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

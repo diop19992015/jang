@@ -4,7 +4,6 @@ accroche: Vitesse de conduction · Types de conduction · Facteurs qui font vari
 series: S2, S4, S5, S1, S3
 ordre: 6
 duree: 60
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

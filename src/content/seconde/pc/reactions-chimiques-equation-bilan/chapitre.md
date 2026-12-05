@@ -4,7 +4,6 @@ accroche: Réactifs et produits · Conservation de la masse · Équation-bilan e
 series: S1, S2, S3, S4, S5
 ordre: 30
 duree: 50
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

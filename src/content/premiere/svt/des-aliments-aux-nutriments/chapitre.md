@@ -4,7 +4,6 @@ accroche: Mécanisme de la digestion · Rôle des enzymes · Étapes de la diges
 series: L, S2, S4, S5
 ordre: 6
 duree: 40
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

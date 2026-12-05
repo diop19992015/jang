@@ -4,7 +4,6 @@ accroche: Signe de la dérivée et sens de variation · Recherche d’un extremu
 series: L
 ordre: 6
 duree: 45
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

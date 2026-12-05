@@ -4,7 +4,6 @@ accroche: Vecteurs et repérage · Plans, droites et sphère
 series: S2, S4, S5
 ordre: 50
 duree: 45
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

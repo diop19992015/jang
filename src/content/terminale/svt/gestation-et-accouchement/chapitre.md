@@ -4,7 +4,6 @@ accroche: Migration dans la trompe · Cycle sexuel après la fécondation · Vie
 series: S2, S4, S5
 ordre: 24
 duree: 20
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

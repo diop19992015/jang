@@ -4,7 +4,6 @@ accroche: Loi, espérance, variance, écart-type · Fonction de répartition · 
 series: S1, S3
 ordre: 15
 duree: 45
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

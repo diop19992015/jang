@@ -4,7 +4,6 @@ accroche: Flux et loi de Lenz · Auto-induction · Établissement du courant dan
 series: S1, S2, S3, S4, S5
 ordre: 18
 duree: 60
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

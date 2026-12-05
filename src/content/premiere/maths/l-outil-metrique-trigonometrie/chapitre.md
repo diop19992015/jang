@@ -4,7 +4,6 @@ accroche: Formules d’addition, de duplication, de linéarisation · Équations
 series: S2, S4, S5
 ordre: 48
 duree: 45
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

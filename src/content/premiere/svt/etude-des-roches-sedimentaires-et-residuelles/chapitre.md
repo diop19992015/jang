@@ -4,7 +4,6 @@ accroche: Caractéristiques des roches sédimentaires · Formation et classifica
 series: S2, S4, S5
 ordre: 40
 duree: 20
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

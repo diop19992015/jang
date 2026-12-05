@@ -4,7 +4,6 @@ accroche: Types de roches · Critères de classification
 series: S2, S4, S5
 ordre: 38
 duree: 20
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

@@ -6,6 +6,11 @@ ordre: 18
 duree: 30
 demo: false
 statut: publie
+objectifs:
+  - Décrire la structure de l’économie sénégalaise et ses principaux problèmes
+  - Analyser les politiques de développement mises en œuvre au Sénégal
+  - Appliquer la méthode « du diagnostic aux solutions » à une situation économique
+  - Proposer des pistes de résolution à partir d’un diagnostic sur le Sénégal
 partie: L’Afrique
 source: https://samacours.com/programmes/terminale/geographie
 ---

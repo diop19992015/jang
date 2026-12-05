@@ -4,7 +4,6 @@ accroche: Arbre généalogique · Hérédité autosomale (albinisme, groupes san
 series: S2, S4, S5, S1, S3, L
 ordre: 29
 duree: 60
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

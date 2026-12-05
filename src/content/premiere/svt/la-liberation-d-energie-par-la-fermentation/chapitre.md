@@ -4,7 +4,6 @@ accroche: Fermentation alcoolique · Autres fermentations · Comparaison avec la
 series: S1, S3, S2, S4, S5
 ordre: 17
 duree: 20
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

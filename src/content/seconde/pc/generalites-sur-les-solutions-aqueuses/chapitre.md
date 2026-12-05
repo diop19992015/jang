@@ -4,7 +4,6 @@ accroche: Soluté, solvant, rôle de l’eau · Concentrations et solubilité ·
 series: S1, S2, S3, S4, S5
 ordre: 31
 duree: 40
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

@@ -4,7 +4,6 @@ accroche: Orthogonalité · Expression analytique
 series: S1, S3
 ordre: 19
 duree: 45
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

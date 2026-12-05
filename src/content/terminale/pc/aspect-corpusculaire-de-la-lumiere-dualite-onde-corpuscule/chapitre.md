@@ -4,7 +4,6 @@ accroche: Effet photoélectrique · Le photon · Dualité onde-corpuscule
 series: L
 ordre: 5
 duree: 40
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

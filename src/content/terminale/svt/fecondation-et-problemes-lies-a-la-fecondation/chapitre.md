@@ -4,7 +4,6 @@ accroche: Déroulement de la fécondation · Obstacles à la rencontre des gamè
 series: S2, S4, S5
 ordre: 22
 duree: 20
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

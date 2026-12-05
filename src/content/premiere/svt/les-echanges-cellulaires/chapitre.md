@@ -4,7 +4,6 @@ accroche: Échanges d’eau · Échanges de substances dissoutes · Échanges de
 series: L, S1, S3, S2, S4, S5
 ordre: 3
 duree: 40
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

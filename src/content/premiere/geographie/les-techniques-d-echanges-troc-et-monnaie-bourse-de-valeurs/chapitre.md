@@ -4,9 +4,13 @@ accroche: Programme officiel — Population et vie de relation.
 series: L, S1, S2, S3, S4, S5
 ordre: 21
 duree: 20
-enPreparation: true
 demo: false
 statut: publie
+objectifs:
+  - Expliquer le passage du troc à la monnaie
+  - Décrire les fonctions de la monnaie et le rôle du système bancaire
+  - Définir la bourse de valeurs et son fonctionnement
+  - Analyser la transformation des techniques d’échange
 partie: Population et vie de relation
 source: https://samacours.com/programmes/premiere/geographie
 ---

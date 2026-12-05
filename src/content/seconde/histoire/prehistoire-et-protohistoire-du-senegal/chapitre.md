@@ -4,9 +4,13 @@ accroche: Programme officiel — La préhistoire africaine.
 series: L, S1, S2, S3, S4, S5
 ordre: 6
 duree: 30
-enPreparation: true
 demo: false
 statut: publie
+objectifs:
+  - Situer la préhistoire sénégalaise et identifier les grandes familles de sites
+  - Décrire la révolution néolithique au Sénégal et les mégalithes du Sine-Saloum
+  - Expliquer l’âge du fer et la protohistoire au Sénégal
+  - Expliquer pourquoi l’histoire ancienne du Sénégal reste lacunaire
 partie: La préhistoire africaine
 source: https://samacours.com/programmes/seconde/histoire
 ---

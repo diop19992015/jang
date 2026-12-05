@@ -6,6 +6,11 @@ ordre: 12
 duree: 45
 demo: false
 statut: publie
+objectifs:
+  - Distinguer le compte rendu et le rapport
+  - Maîtriser le style du rendu de compte : connecteurs et mise en page
+  - Structurer un compte rendu ou un rapport de façon claire
+  - Rédiger un compte rendu complet à partir d’un modèle
 partie: Rendre compte et communiquer
 source: https://samacours.com/programmes/terminale/francais
 ---

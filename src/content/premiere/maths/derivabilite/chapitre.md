@@ -4,7 +4,6 @@ accroche: Nombre dérivé et tangente · Fonction dérivée · Dérivée d’une
 series: L
 ordre: 5
 duree: 45
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

@@ -4,7 +4,6 @@ accroche: Alimentation selon les régions · Classification des aliments · Mise
 series: S2, S4, S5
 ordre: 28
 duree: 30
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

@@ -4,9 +4,13 @@ accroche: Programme officiel — L’Afrique occidentale du VIIe au XVIIe siècl
 series: L, S1, S2, S3, S4, S5
 ordre: 14
 duree: 20
-enPreparation: true
 demo: false
 statut: publie
+objectifs:
+  - Situer l’empire du Jolof et décrire son organisation sociale et politique
+  - Décrire la vie économique et sociale du Jolof
+  - Analyser le déclin du Jolof à partir de la bataille de Danki (1549)
+  - Comparer le Jolof aux autres royaumes d’Afrique de l’Ouest
 partie: L’Afrique occidentale du VIIe au XVIIe siècle
 source: https://samacours.com/programmes/seconde/histoire
 ---

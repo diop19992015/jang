@@ -4,7 +4,6 @@ accroche: Vecteur champ magnétique · Champ d’un solénoïde · Champ magnét
 series: S1, S2, S3, S4, S5
 ordre: 15
 duree: 60
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

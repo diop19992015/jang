@@ -4,7 +4,6 @@ accroche: Classes d’alcools · Oxydation ménagée · Déshydratation et esté
 series: S1, S2, S3, S4, S5
 ordre: 26
 duree: 60
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

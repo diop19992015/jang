@@ -4,7 +4,6 @@ accroche: "Réflexes innés : le réflexe rotulien · Réflexes conditionnels ·
 series: S2, S4, S5
 ordre: 8
 duree: 40
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

@@ -4,7 +4,6 @@ accroche: Ampèremètre et voltmètre, choix du calibre · Oscilloscope · Carac
 series: L
 ordre: 3
 duree: 60
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

@@ -4,7 +4,6 @@ accroche: Ensemble de définition, limites, parité · Tableau de variation et t
 series: L
 ordre: 7
 duree: 45
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

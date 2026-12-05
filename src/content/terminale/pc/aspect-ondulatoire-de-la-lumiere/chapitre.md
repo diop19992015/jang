@@ -4,7 +4,6 @@ accroche: Diffraction · Interférences lumineuses
 series: L
 ordre: 4
 duree: 40
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

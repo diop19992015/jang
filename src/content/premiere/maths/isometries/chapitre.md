@@ -4,7 +4,6 @@ accroche: Définition et propriétés · Points invariants · Composition de deu
 series: S1, S3
 ordre: 17
 duree: 45
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

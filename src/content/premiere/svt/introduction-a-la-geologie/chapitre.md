@@ -4,7 +4,6 @@ accroche: Définition de la géologie et notion d’affleurement · Méthodes et
 series: L, S1, S3, S2, S4, S5
 ordre: 8
 duree: 20
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

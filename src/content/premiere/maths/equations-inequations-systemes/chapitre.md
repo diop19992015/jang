@@ -4,7 +4,6 @@ accroche: Équations se ramenant au second degré · Équations irrationnelles e
 series: S1, S3, S2, S4, S5
 ordre: 28
 duree: 45
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

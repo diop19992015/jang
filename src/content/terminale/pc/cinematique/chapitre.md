@@ -1,7 +1,7 @@
 ---
 titre: Cinématique du point matériel
 accroche: Vecteurs position, vitesse et accélération ; mouvements rectilignes uniformes et uniformément variés ; chute libre.
-series: L, S1, S2, S3, S4, S5
+series: S1, S2, S3, S4, S5
 ordre: 1
 duree: 45
 coefficient: 3

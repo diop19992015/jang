@@ -4,7 +4,6 @@ accroche: Notion de contraception · Différentes méthodes contraceptives
 series: S2, S4, S5
 ordre: 26
 duree: 40
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

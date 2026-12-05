@@ -4,7 +4,6 @@ accroche: Changements d’état · Réaction chimique et équation-bilan · Cons
 series: L
 ordre: 9
 duree: 50
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

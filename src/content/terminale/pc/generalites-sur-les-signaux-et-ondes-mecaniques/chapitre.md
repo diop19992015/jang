@@ -4,7 +4,6 @@ accroche: Signal et onde, célérité · Période et longueur d’onde · Réfle
 series: L
 ordre: 3
 duree: 50
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

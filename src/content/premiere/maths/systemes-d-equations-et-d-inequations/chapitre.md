@@ -4,7 +4,6 @@ accroche: Systèmes de 3 ou 4 équations (pivot de Gauss) · Systèmes d’inéq
 series: L
 ordre: 1
 duree: 45
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

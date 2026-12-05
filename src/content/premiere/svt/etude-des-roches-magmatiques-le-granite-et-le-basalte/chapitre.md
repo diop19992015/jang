@@ -4,7 +4,6 @@ accroche: Comparaison du granite et du basalte · Formation de ces roches · Cla
 series: S2, S4, S5
 ordre: 39
 duree: 20
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

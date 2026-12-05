@@ -6,6 +6,11 @@ ordre: 10
 duree: 45
 demo: false
 statut: publie
+objectifs:
+  - Employer les prépositions de temps, de lieu et de relation
+  - Distinguer les phrasal verbs séparables et les phrasal verbs inséparables
+  - Connaître les phrasal verbs du programme de bac
+  - Résoudre des exercices de prépositions et de verbes à particule
 partie: "Grammaire : la phrase et les mots"
 source: https://samacours.com/programmes/terminale/anglais
 ---

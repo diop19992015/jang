@@ -4,7 +4,6 @@ accroche: Valeur moyenne de la glycémie · Systèmes hypoglycémiant et hypergl
 series: S2, S4, S5, S1, S3, L
 ordre: 16
 duree: 40
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

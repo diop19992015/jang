@@ -4,9 +4,14 @@ accroche: Programme officiel — Introduction.
 series: L, S1, S2, S3, S4, S5
 ordre: 1
 duree: 20
-enPreparation: true
+
 demo: false
 statut: publie
+objectifs:
+  - Définir les notions de développement et de sous-développement
+  - Utiliser les indicateurs du développement : PIB par habitant, IDH…
+  - Analyser les grands écarts de développement dans le monde
+  - Commenter un document sur les inégalités de développement
 partie: Introduction
 source: https://samacours.com/programmes/premiere/geographie
 ---

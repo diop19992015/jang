@@ -4,7 +4,6 @@ accroche: Sédimentation, magmatisme, métamorphisme · Reconstitution du cycle 
 series: S2, S4, S5
 ordre: 42
 duree: 20
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

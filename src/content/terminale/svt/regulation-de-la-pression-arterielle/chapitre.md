@@ -4,7 +4,6 @@ accroche: "Tissu cardiaque et activité du cœur · Pression artérielle : varia
 series: S1, S3, L
 ordre: 40
 duree: 60
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

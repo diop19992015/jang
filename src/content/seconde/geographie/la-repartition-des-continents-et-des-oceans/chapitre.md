@@ -4,9 +4,13 @@ accroche: "Programme officiel — La planète Terre : continents, océans et mer
 series: L, S1, S2, S3, S4, S5
 ordre: 4
 duree: 20
-enPreparation: true
 demo: false
 statut: publie
+objectifs:
+  - Identifier les grands ensembles de terres émergées et les océans
+  - Comparer la répartition des continents et des océans entre les hémisphères
+  - Situer le Sénégal sur la façade atlantique et ses espaces maritimes
+  - Lire une carte de répartition des continents et des océans
 partie: "La planète Terre : continents, océans et mers"
 source: https://samacours.com/programmes/seconde/geographie
 ---

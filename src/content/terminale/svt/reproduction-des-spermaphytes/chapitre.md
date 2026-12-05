@@ -4,7 +4,6 @@ accroche: La fleur et ses organes reproducteurs · Fécondation · Fruit et grai
 series: S2, S4, S5
 ordre: 27
 duree: 60
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

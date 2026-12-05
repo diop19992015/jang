@@ -6,6 +6,11 @@ ordre: 3
 duree: 20
 demo: false
 statut: publie
+objectifs:
+  - Analyser la répartition inégale des populations de l’Amérique du Nord
+  - Décrire le phénomène d’urbanisation sur le continent nord-américain
+  - Expliquer les problèmes des villes nord-américaines
+  - Comparer les sociétés contrastées de l’espace nord-américain
 partie: L’espace nord-américain
 source: https://samacours.com/programmes/terminale/geographie
 ---

@@ -4,7 +4,6 @@ accroche: Notion de suite · Terme général · Somme des n premiers termes
 series: L
 ordre: 11
 duree: 45
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

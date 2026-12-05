@@ -4,7 +4,6 @@ accroche: Le vers, les rimes, les strophes et le rythme · La poésie française
 series: L, S1, S2, S3, S4, S5
 ordre: 2
 duree: 45
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

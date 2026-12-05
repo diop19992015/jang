@@ -4,7 +4,6 @@ accroche: Ressources en eau · Ressources énergétiques · Matériaux de constr
 series: L, S1, S3, S2, S4, S5
 ordre: 9
 duree: 40
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

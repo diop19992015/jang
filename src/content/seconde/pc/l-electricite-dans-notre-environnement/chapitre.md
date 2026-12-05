@@ -4,7 +4,6 @@ accroche: Modes d’électrisation · Deux espèces de charges, Q = n·e · Cond
 series: L
 ordre: 1
 duree: 30
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

@@ -6,6 +6,11 @@ ordre: 15
 duree: 30
 demo: false
 statut: publie
+objectifs:
+  - Expliquer le paradoxe d’un continent riche mais pauvre
+  - Analyser les problèmes du développement en Afrique
+  - Identifier les atouts et les perspectives de développement du continent africain
+  - Relier les richesses du continent et ses retards de développement
 partie: L’Afrique
 source: https://samacours.com/programmes/terminale/geographie
 ---

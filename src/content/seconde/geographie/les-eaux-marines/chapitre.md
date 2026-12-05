@@ -4,7 +4,6 @@ accroche: Composition des eaux marines · Mouvements de la mer et leurs conséqu
 series: L, S1, S2, S3, S4, S5
 ordre: 5
 duree: 20
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

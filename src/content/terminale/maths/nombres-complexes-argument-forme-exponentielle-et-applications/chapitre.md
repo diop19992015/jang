@@ -4,7 +4,6 @@ accroche: Argument et notation r e^(iθ) · Formule de Moivre, racines n-ièmes 
 series: S1, S3
 ordre: 17
 duree: 45
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

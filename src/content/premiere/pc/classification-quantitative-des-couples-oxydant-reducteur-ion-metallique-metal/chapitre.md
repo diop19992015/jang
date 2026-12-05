@@ -4,7 +4,6 @@ accroche: Pile Daniell et force électromotrice · Électrode à hydrogène · P
 series: S1, S2, S3, S4, S5
 ordre: 30
 duree: 60
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

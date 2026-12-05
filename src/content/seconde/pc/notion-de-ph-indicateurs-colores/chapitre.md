@@ -4,7 +4,6 @@ accroche: Mesure du pH · Indicateurs colorés · Principe d’un dosage acido-b
 series: S1, S2, S3, S4, S5
 ordre: 34
 duree: 60
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

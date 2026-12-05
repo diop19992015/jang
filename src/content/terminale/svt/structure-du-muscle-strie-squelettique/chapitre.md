@@ -4,7 +4,6 @@ accroche: Structure au microscope optique et électronique · Structure molécul
 series: S2, S4, S5, S1, S3
 ordre: 10
 duree: 20
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

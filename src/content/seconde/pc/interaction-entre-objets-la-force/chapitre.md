@@ -4,7 +4,6 @@ accroche: Actions de contact et à distance · Caractéristiques et représentat
 series: L
 ordre: 5
 duree: 30
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

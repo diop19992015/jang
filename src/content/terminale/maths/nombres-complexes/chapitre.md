@@ -4,7 +4,6 @@ accroche: Forme algébrique et conjugué · Module, argument, forme trigonométr
 series: S2, S4, S5
 ordre: 43
 duree: 45
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

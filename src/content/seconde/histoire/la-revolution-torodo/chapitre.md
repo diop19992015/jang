@@ -4,9 +4,13 @@ accroche: Programme officiel — L’Afrique du XVIIIe siècle à la veille de l
 series: L, S1, S2, S3, S4, S5
 ordre: 20
 duree: 20
-enPreparation: true
 demo: false
 statut: publie
+objectifs:
+  - Situer le Fouta Toro avant 1727 et ses tensions sociales
+  - Expliquer la révolution Torodo de 1727
+  - Décrire l’organisation du nouvel État
+  - Analyser la place de la révolution dans la poussée islamique en Afrique de l’Ouest et son héritage
 partie: L’Afrique du XVIIIe siècle à la veille de la poussée impérialiste
 source: https://samacours.com/programmes/seconde/histoire
 ---

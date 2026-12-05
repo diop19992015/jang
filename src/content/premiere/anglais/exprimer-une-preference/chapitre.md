@@ -4,9 +4,13 @@ accroche: Programme officiel — Fonctions de communication (exemples tirés de 
 series: L, S1, S2, S3, S4, S5
 ordre: 22
 duree: 45
-enPreparation: true
 demo: false
 statut: publie
+objectifs:
+  - Construire des phrases de préférence avec « would like » et « would prefer »
+  - Utiliser les trois constructions du verbe « prefer »
+  - Exprimer ses goûts avec like, love, enjoy et hate suivis de la forme en -ing
+  - Exprimer une préférence dans une situation de communication quotidienne
 partie: Fonctions de communication (exemples tirés de la liste officielle)
 source: https://samacours.com/programmes/premiere/anglais
 ---

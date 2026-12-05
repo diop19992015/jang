@@ -4,7 +4,6 @@ accroche: Fonctions des testicules et des ovaires · Régulation chez l’homme 
 series: S2, S4, S5, S1, S3, L
 ordre: 23
 duree: 20
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

@@ -4,7 +4,6 @@ accroche: Séismes et structure interne du globe · Énergie interne du globe ·
 series: S2, S4, S5
 ordre: 45
 duree: 20
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

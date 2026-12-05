@@ -4,7 +4,6 @@ accroche: Monohybridisme · Dihybridisme · Interprétation chromosomique · Car
 series: S2, S4, S5, S1, S3, L
 ordre: 28
 duree: 80
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

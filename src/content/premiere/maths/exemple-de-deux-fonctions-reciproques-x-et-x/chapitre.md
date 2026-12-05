@@ -4,7 +4,6 @@ accroche: Courbes symétriques par rapport à la droite y = x
 series: L
 ordre: 10
 duree: 45
-enPreparation: true
 demo: false
 statut: publie
 objectifs:

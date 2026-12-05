@@ -4,7 +4,6 @@ accroche: Second degré · Troisième degré · Fonctions bicarrées
 series: L
 ordre: 8
 duree: 45
-enPreparation: true
 demo: false
 statut: publie
 objectifs:
