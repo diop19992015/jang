@@ -4,7 +4,7 @@ accroche: Configurations de Thalès, calcul de longueurs, réciproque et agrandi
 ordre: 1
 duree: 45
 coefficient: 3
-demo: true
+demo: false
 statut: publie
 objectifs:
   - Reconnaître une configuration de Thalès (droites parallèles et sécantes).
@@ -15,4 +15,6 @@ prerequis:
   - Théorème de Pythagore.
   - Proportionnalité et produit en croix.
   - Notion de droites parallèles et sécantes.
+partie: Activités géométriques
+source: https://samacours.com/programmes/3eme/mathematiques
 ---

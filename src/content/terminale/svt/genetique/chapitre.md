@@ -5,7 +5,8 @@ series: L, S1, S2, S3, S4, S5
 ordre: 1
 duree: 50
 coefficient: 4
-demo: true
+demo: false
+statut: publie
 objectifs:
   - Distinguer génotype et phénotype, homozygote et hétérozygote.
   - Énoncer et appliquer les trois lois de Mendel.
@@ -16,4 +17,6 @@ prerequis:
   - Structure de l'ADN et notion de gène et d'allèle.
   - Division cellulaire : mitose et méiose.
   - Notion de chromosomes homologues.
+partie: Hérédité
+source: https://samacours.com/programmes/terminale/svt
 ---

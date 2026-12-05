@@ -2,7 +2,7 @@
 titre: Calcul de longueurs avec Thalès
 difficulte: 1
 type: entrainement
-demo: true
+demo: false
 indices:
   - Écris d'abord les trois rapports de Thalès.
   - Choisis la paire de rapports qui contient la longueur cherchée.

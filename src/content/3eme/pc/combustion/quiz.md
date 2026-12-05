@@ -1,6 +1,6 @@
 ---
 titre: Quiz — Les combustions
-demo: true
+demo: false
 ---
 
 ## Question

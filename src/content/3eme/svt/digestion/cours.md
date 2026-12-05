@@ -4,7 +4,7 @@ accroche: Trajet des aliments, transformations mécaniques et chimiques, enzymes
 ordre: 1
 duree: 45
 coefficient: 3
-demo: true
+demo: false
 objectifs:
   - Décrire le trajet des aliments dans le tube digestif.
   - Distinguer transformation mécanique et transformation chimique.

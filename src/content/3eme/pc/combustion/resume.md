@@ -4,7 +4,7 @@ accroche: Combustible, comburant, combustion complète et incomplète, équation
 ordre: 1
 duree: 40
 coefficient: 2
-demo: true
+demo: false
 objectifs:
   - Distinguer combustible et comburant.
   - Identifier les produits d'une combustion complète et incomplète.

@@ -1,6 +1,6 @@
 ---
 titre: Quiz — Dérivation
-demo: true
+demo: false
 ---
 
 ## Question

@@ -5,7 +5,7 @@ series: S1, S2
 ordre: 1
 duree: 50
 coefficient: 4
-demo: true
+demo: false
 objectifs:
   - Distinguer génotype et phénotype, homozygote et hétérozygote.
   - Énoncer et appliquer les trois lois de Mendel.

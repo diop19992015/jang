@@ -1,6 +1,6 @@
 ---
 titre: Quiz — Génétique
-demo: true
+demo: false
 ---
 
 ## Question

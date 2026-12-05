@@ -5,7 +5,8 @@ series: L, S1, S2, S3, S4, S5
 ordre: 1
 duree: 50
 coefficient: 3
-demo: true
+demo: false
+statut: publie
 objectifs:
   - Calculer un nombre dérivé avec la définition (taux d'accroissement).
   - Déterminer la fonction dérivée d'une fonction polynôme, rationnelle ou composée.
@@ -14,4 +15,6 @@ objectifs:
 prerequis:
   - Limites de fonctions et formes indéterminées.
   - Calcul algébrique : développement, factorisation, identités remarquables.
+partie: Analyse
+source: https://samacours.com/programmes/terminale/mathematiques
 ---

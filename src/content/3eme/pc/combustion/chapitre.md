@@ -4,7 +4,8 @@ accroche: Combustible, comburant, combustion complète et incomplète, équation
 ordre: 1
 duree: 40
 coefficient: 2
-demo: true
+demo: false
+statut: publie
 objectifs:
   - Distinguer combustible et comburant.
   - Identifier les produits d'une combustion complète et incomplète.
@@ -14,4 +15,6 @@ prerequis:
   - Symboles des éléments chimiques.
   - Formules des corps purs (CO₂, H₂O, CH₄).
   - Notion de transformation chimique.
+partie: Chimie
+source: https://samacours.com/programmes/3eme/sciences
 ---

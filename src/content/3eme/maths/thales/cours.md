@@ -4,7 +4,7 @@ accroche: Configurations de Thalès, calcul de longueurs, réciproque et agrandi
 ordre: 1
 duree: 45
 coefficient: 3
-demo: true
+demo: false
 objectifs:
   - Reconnaître une configuration de Thalès (droites parallèles et sécantes).
   - Calculer des longueurs avec le théorème de Thalès.

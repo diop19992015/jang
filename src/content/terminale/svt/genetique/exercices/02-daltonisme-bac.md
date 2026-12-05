@@ -3,7 +3,7 @@ titre: Sujet type BAC — Hérédité du daltonisme
 difficulte: 3
 type: bac
 annee: 2024
-demo: true
+demo: false
 indices:
   - Le daltonisme est récessif et porté par le chromosome $X$.
   - Note $X^D$ l'allèle normal et $X^d$ l'allèle daltonien.

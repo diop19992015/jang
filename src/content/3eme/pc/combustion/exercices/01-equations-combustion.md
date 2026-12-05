@@ -2,7 +2,7 @@
 titre: Équations de combustion
 difficulte: 1
 type: entrainement
-demo: true
+demo: false
 indices:
   - Écris d'abord les réactifs et les produits sans les coefficients.
   - Compte les atomes de carbone, puis d'hydrogène, puis d'oxygène.

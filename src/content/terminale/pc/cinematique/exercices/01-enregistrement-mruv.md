@@ -2,7 +2,7 @@
 titre: Enregistrement d'un mouvement rectiligne
 difficulte: 2
 type: entrainement
-demo: true
+demo: false
 indices:
   - L'accélération est la dérivée de la vitesse ; dérive deux fois la position.
   - Pour la distance parcourue, attention au sens du mouvement.

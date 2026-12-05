@@ -1,6 +1,6 @@
 ---
 titre: Quiz — Cinématique
-demo: true
+demo: false
 ---
 
 ## Question

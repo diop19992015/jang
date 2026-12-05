@@ -3,7 +3,7 @@ titre: Sujet type BFEM — Thalès et Pythagore
 difficulte: 3
 type: bfem
 annee: 2023
-demo: true
+demo: false
 indices:
   - Commence par calculer la longueur manquante avec Pythagore.
   - Vérifie ensuite que les droites sont parallèles avec la réciproque de Thalès.

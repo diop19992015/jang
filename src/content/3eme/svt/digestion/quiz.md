@@ -1,6 +1,6 @@
 ---
 titre: Quiz — La digestion
-demo: true
+demo: false
 ---
 
 ## Question

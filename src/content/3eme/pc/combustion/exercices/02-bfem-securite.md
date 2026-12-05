@@ -3,7 +3,7 @@ titre: Sujet type BFEM — Combustion et sécurité
 difficulte: 2
 type: bfem
 annee: 2024
-demo: true
+demo: false
 indices:
   - Distingue bien le combustible du comburant.
   - Le monoxyde de carbone est incolore et inodore : c'est ce qui le rend dangereux.

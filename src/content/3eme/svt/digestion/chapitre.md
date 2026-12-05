@@ -4,7 +4,8 @@ accroche: Trajet des aliments, transformations mécaniques et chimiques, enzymes
 ordre: 1
 duree: 45
 coefficient: 3
-demo: true
+demo: false
+statut: publie
 objectifs:
   - Décrire le trajet des aliments dans le tube digestif.
   - Distinguer transformation mécanique et transformation chimique.
@@ -14,4 +15,6 @@ prerequis:
   - Notion d'aliment simple et d'aliment composé.
   - Connaissance des groupes d'aliments.
   - Notion de cellule.
+partie: Thème II — Fonctions de nutrition
+source: https://samacours.com/programmes/3eme/svt
 ---

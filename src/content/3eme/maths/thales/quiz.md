@@ -1,6 +1,6 @@
 ---
 titre: Quiz — Théorème de Thalès
-demo: true
+demo: false
 ---
 
 ## Question

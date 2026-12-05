@@ -2,7 +2,7 @@
 titre: Croisement monohybride chez le maïs
 difficulte: 1
 type: entrainement
-demo: true
+demo: false
 indices:
   - Commence par identifier l'allèle dominant à partir des résultats de $F_1$.
   - Un échiquier à deux lignes et deux colonnes suffit pour $F_2$.

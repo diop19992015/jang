@@ -5,7 +5,7 @@ series: S1, S2
 ordre: 1
 duree: 45
 coefficient: 3
-demo: true
+demo: false
 objectifs:
   - Définir et utiliser les vecteurs position, vitesse et accélération.
   - Distinguer mouvement rectiligne uniforme et mouvement rectiligne uniformément varié.

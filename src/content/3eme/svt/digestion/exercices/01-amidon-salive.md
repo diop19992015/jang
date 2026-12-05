@@ -2,7 +2,7 @@
 titre: Digestion de l'amidon et rôle de la salive
 difficulte: 1
 type: entrainement
-demo: true
+demo: false
 indices:
   - Identifie le substrat (amidon) et le réactif de test (eau iodée).
   - Pense au rôle de la température sur l'activité des enzymes.

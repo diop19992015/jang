@@ -2,7 +2,7 @@
 titre: Tangente et variations d'un polynôme
 difficulte: 1
 type: entrainement
-demo: true
+demo: false
 indices:
   - Commence par calculer la fonction dérivée terme à terme.
   - Pour la tangente, il te faut $f'(a)$ et $f(a)$.
