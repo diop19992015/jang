@@ -64,6 +64,8 @@ export function isOffTopic(message: string): boolean {
     "comptabilite",
     "bac",
     "bfem",
+    "annales",
+    "sujet officiel",
     "révis",
     "revis",
     "formule",

@@ -20,6 +20,7 @@ const MATIERE_LABEL: Record<MatiereId, string> = {
   anglais: "Anglais",
   philosophie: "Philosophie",
   economie: "Économie (et comptabilité)",
+  annales: "Annales du BFEM et du BAC (sujets officiels corrigés)",
 };
 
 export interface CourseContext {

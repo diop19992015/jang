@@ -40,7 +40,7 @@ const SERIES = ["L", "S1", "S2", "S3", "S4", "S5"];
 
 /** Matières enseignées à chaque niveau (miroir de src/lib/types.ts). */
 const MATIERES_DU_NIVEAU = {
-  "3eme": ["francais", "maths", "histoire", "geographie", "anglais", "pc", "svt"],
+  "3eme": ["francais", "maths", "histoire", "geographie", "anglais", "pc", "svt", "annales"],
   seconde: [
     "francais",
     "maths",
@@ -71,6 +71,7 @@ const MATIERES_DU_NIVEAU = {
     "philosophie",
     "pc",
     "svt",
+    "annales",
   ],
 };
 

@@ -34,6 +34,7 @@ export const MATIERES = [
   "anglais",
   "philosophie",
   "economie",
+  "annales",
 ] as const;
 export type MatiereId = (typeof MATIERES)[number];
 
@@ -73,6 +74,7 @@ export const MATIERE_LABELS: Record<MatiereId, string> = {
   anglais: "Anglais",
   philosophie: "Philosophie",
   economie: "Économie",
+  annales: "Annales",
 };
 
 /**
@@ -80,7 +82,7 @@ export const MATIERE_LABELS: Record<MatiereId, string> = {
  * Une matière absente de cette liste n'a pas de programme officiel à ce niveau.
  */
 export const MATIERES_DU_NIVEAU: Record<NiveauId, MatiereId[]> = {
-  "3eme": ["francais", "maths", "histoire", "geographie", "anglais", "pc", "svt"],
+  "3eme": ["francais", "maths", "histoire", "geographie", "anglais", "pc", "svt", "annales"],
   seconde: [
     "francais",
     "maths",
@@ -107,10 +109,12 @@ export const MATIERES_DU_NIVEAU: Record<NiveauId, MatiereId[]> = {
     "maths",
     "histoire",
     "geographie",
+    "economie",
     "anglais",
     "philosophie",
     "pc",
     "svt",
+    "annales",
   ],
 };
 

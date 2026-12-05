@@ -93,6 +93,15 @@ export const MATIERES_META: Record<MatiereId, MatiereMeta> = {
     gradient: "from-fuchsia-500/25 via-fuchsia-400/10 to-transparent",
     symbol: "Éco",
   },
+  annales: {
+    id: "annales",
+    label: fr.matieres.annales,
+    short: fr.matieres.annalesCourt,
+    description: fr.matieres.annalesDesc,
+    accentClass: "accent-annales",
+    gradient: "from-slate-500/25 via-slate-400/10 to-transparent",
+    symbol: "BAC",
+  },
 };
 
 export function matiereAccent(matiere: MatiereId): string {
@@ -114,6 +123,7 @@ export const ORDRE_MATIERES: MatiereId[] = [
   "anglais",
   "philosophie",
   "economie",
+  "annales",
 ];
 
 /** Matières effectivement enseignées à un niveau, dans l'ordre du programme. */

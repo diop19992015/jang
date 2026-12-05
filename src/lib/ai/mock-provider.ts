@@ -13,6 +13,7 @@ const MATIERE_MOTS: Record<MatiereId, string> = {
   anglais: "anglais",
   philosophie: "philosophie",
   economie: "économie",
+  annales: "annales",
 };
 
 /**

@@ -32,6 +32,7 @@ const MATIERES = [
   "anglais",
   "philosophie",
   "economie",
+  "annales",
 ];
 const SERIES = ["L", "S1", "S2", "S3", "S4", "S5"];
 const TYPES = ["entrainement", "bac", "bfem"];

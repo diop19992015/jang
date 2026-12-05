@@ -112,6 +112,7 @@ export const fr = {
     anglais: "Anglais",
     philosophie: "Philosophie",
     economie: "Économie",
+    annales: "Annales",
     mathsCourt: "Maths",
     pcCourt: "PC",
     svtCourt: "SVT",
@@ -121,6 +122,7 @@ export const fr = {
     anglaisCourt: "Anglais",
     philosophieCourt: "Philo",
     economieCourt: "Éco",
+    annalesCourt: "Annales",
     toutes: "Toutes les matières",
     mathsDesc: "Analyse, algèbre, géométrie et probabilités.",
     pcDesc: "Sciences physiques et chimie : lois, réactions, mesures.",
@@ -131,6 +133,7 @@ export const fr = {
     anglaisDesc: "Compréhension, expression et civilisation anglophones.",
     philosophieDesc: "Notions, textes et dissertation : les épreuves de 1ère et Terminale.",
     economieDesc: "Comptabilité, économie générale et gestion.",
+    annalesDesc: "Sujets officiels du BFEM et du BAC, corrigés année par année.",
   },
   statuts: {
     "a-faire": "À faire",

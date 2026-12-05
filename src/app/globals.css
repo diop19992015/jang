@@ -157,6 +157,13 @@
   --accent-glow: rgba(217, 70, 239, 0.34);
   --border-accent: rgba(240, 171, 252, 0.36);
 }
+.accent-annales {
+  --accent: #cbd5e1;
+  --accent-strong: #475569;
+  --accent-soft: rgba(100, 116, 139, 0.16);
+  --accent-glow: rgba(148, 163, 184, 0.32);
+  --border-accent: rgba(203, 213, 225, 0.36);
+}
 
 [data-theme="clair"] .accent-maths {
   --accent: #4338ca;
@@ -211,6 +218,12 @@
   --accent-strong: #c026d3;
   --accent-soft: rgba(162, 28, 175, 0.1);
   --accent-glow: rgba(162, 28, 175, 0.2);
+}
+[data-theme="clair"] .accent-annales {
+  --accent: #334155;
+  --accent-strong: #475569;
+  --accent-soft: rgba(51, 65, 85, 0.1);
+  --accent-glow: rgba(51, 65, 85, 0.18);
 }
 
 /* ==========================================================================
