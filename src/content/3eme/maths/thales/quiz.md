@@ -35,3 +35,14 @@ On agrandit un carré de côté $4$ cm avec un coefficient $k=2$. Quelle est l'a
 - [ ] $128$ cm²
 
 > Le côté devient $8$ cm, donc l'aire vaut $8^2=64$ cm². On retrouve bien $k^2=4$ : l'aire initiale $16$ cm² est multipliée par $4$, soit $64$ cm².
+
+## Question
+
+Dans une figure où $M \in [AB]$, $N \in [AC]$, on a $AM=3$ cm, $MB=6$ cm, $AN=4$ cm et $AC=12$ cm. Que peut-on conclure ?
+
+- [ ] $(MN)$ est parallèle à $(BC)$, car $AM=AN$
+- [x] $(MN)$ est parallèle à $(BC)$, d'après la réciproque de Thalès
+- [ ] $(MN)$ n'est pas parallèle à $(BC)$, car $AM \neq AN$
+- [ ] On ne peut rien conclure sans connaître $MN$
+
+> On calcule $\dfrac{AM}{AB}=\dfrac{3}{9}=\dfrac{1}{3}$ et $\dfrac{AN}{AC}=\dfrac{4}{12}=\dfrac{1}{3}$. Les rapports sont égaux, donc par la réciproque du théorème de Thalès, $(MN) \parallel (BC)$.

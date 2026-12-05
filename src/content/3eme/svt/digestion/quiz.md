@@ -35,3 +35,14 @@ Qu'est-ce qu'une transformation mécanique lors de la digestion ?
 - [ ] Un passage des nutriments dans le sang
 
 > La transformation mécanique modifie la taille et l'aspect des aliments (mastication, brassage, péristaltisme) mais ne change pas leur nature chimique. Les transformations chimiques sont dues aux enzymes.
+
+## Question
+
+Quel est le trajet correct des aliments dans l'appareil digestif ?
+
+- [ ] Bouche → estomac → œsophage → intestin grêle → gros intestin
+- [ ] Bouche → œsophage → intestin grêle → estomac → gros intestin
+- [x] Bouche → œsophage → estomac → intestin grêle → gros intestin
+- [ ] Bouche → estomac → intestin grêle → œsophage → gros intestin
+
+> Les aliments passent par la bouche (mastication et action de la salive), descendent par l'œsophage, sont transformés dans l'estomac, puis les nutriments sont absorbés dans l'intestin grêle. Le gros intestin récupère les résidus non digérés avant l'excrétion.

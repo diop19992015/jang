@@ -35,3 +35,14 @@ Sur $\mathbb{R}$, la fonction $f(x)=x^3-3x$ admet :
 - [ ] aucun extremum local
 
 > $f'(x)=3x^2-3=3(x-1)(x+1)$. La dérivée s'annule en $-1$ et $1$ en changeant de signe : $+ \to -$ en $-1$ (maximum local) et $- \to +$ en $1$ (minimum local).
+
+## Question
+
+Soit $f(x)=x^2+5x$. Quelle est sa fonction dérivée ?
+
+- [ ] $f'(x)=x+5$
+- [ ] $f'(x)=2x+5x$
+- [x] $f'(x)=2x+5$
+- [ ] $f'(x)=x^2+5$
+
+> On dérive terme à terme : $(x^2)'=2x$ et $(5x)'=5$, donc $f'(x)=2x+5$. La dérivation est linéaire : on dérive chaque membre séparément.

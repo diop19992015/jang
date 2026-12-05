@@ -35,3 +35,14 @@ Une combustion incomplète du carbone produit principalement :
 - [ ] du dioxygène $O_2$
 
 > Lorsque le dioxygène est insuffisant, le carbone ne peut pas former $CO_2$ : il se forme du monoxyde de carbone $CO$, gaz incolore, inodore et très toxique.
+
+## Question
+
+En hiver, un chauffage défectueux dans une pièce mal ventilée libère du monoxyde de carbone. Pourquoi ce gaz est-il particulièrement redoutable ?
+
+- [ ] Il est asphyxiant car il déplace le dioxygène de la pièce
+- [x] Il est inodore et se fixe sur l'hémoglobine du sang
+- [ ] Il provoque une forte irritation des yeux qui alerte
+- [ ] Il est plus lourd que l'air et s'accumule au plafond
+
+> Le monoxyde de carbone est un gaz **incolore et inodore** : rien ne permet de le détecter. Il se fixe sur l'hémoglobine (avec une affinité bien supérieure à celle du dioxyde de carbone), ce qui empêche le sang de transporter l'oxygène. D'où l'importance d'un appareil entretenu et d'une aération.

@@ -35,3 +35,14 @@ Dans un mouvement rectiligne uniformément varié, quelle relation lie vitesse e
 - [ ] $v^2-v_0^2=a(x-x_0)^2$
 
 > En éliminant $t$ entre $v=at+v_0$ et $x=\frac12at^2+v_0t+x_0$, on obtient $v^2-v_0^2=2a(x-x_0)$.
+
+## Question
+
+Un mobile part du repos ($v_0=0$) avec une accélération constante $a=4$ m·s⁻². Quelle est sa vitesse au bout de $3$ s ?
+
+- [ ] $4$ m·s⁻¹
+- [ ] $7$ m·s⁻¹
+- [x] $12$ m·s⁻¹
+- [ ] $36$ m·s⁻¹
+
+> Dans un MRUZ, $v(t)=at+v_0$. Ici $v(3)=4\times 3+0=12$ m·s⁻¹. L'accélération exprime le changement de vitesse par seconde : $4$ m·s⁻¹ gagnés chaque seconde.

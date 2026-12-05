@@ -35,3 +35,14 @@ Une maladie récessive est portée par le chromosome $X$. Quel individu est néc
 - [ ] Un homme $X^D//Y$
 
 > Un homme ne possède qu'un seul chromosome $X$ : s'il porte l'allèle récessif $X^d$, celui-ci s'exprime et l'homme est atteint. Une femme $X^D//X^d$ est seulement porteuse saine.
+
+## Question
+
+On croise un individu hétérozygote $A//a$ avec un individu homozygote dominant $A//A$. Que donne la descendance ?
+
+- [ ] $3/4$ dominant, $1/4$ récessif
+- [ ] $1/2$ dominant, $1/2$ récessif
+- [x] $1/2$ $A//A$ et $1/2$ $A//a$, tous de phénotype dominant
+- [ ] $100\,\%$ $A//A$
+
+> L'échiquier donne $1/2$ $A//A$ et $1/2$ $A//a$. Tous les descendants reçoivent au moins un allèle $A$ : le phénotype est $100\,\%$ dominant, mais la descendance n'est pas homozygote à $100\,\%$.
