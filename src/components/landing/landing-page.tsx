@@ -7,9 +7,11 @@ import {
   ArrowUpRight,
   Atom,
   BookOpen,
+  CalendarClock,
   Check,
   ChevronRight,
   Command,
+  FileText,
   GraduationCap,
   Leaf,
   NotebookPen,
@@ -21,16 +23,20 @@ import {
 
 import { Counter, ReadingText, Reveal } from "@/components/effects/reveal";
 import { Markdown } from "@/components/markdown/markdown";
+import { useAccount } from "@/components/providers/account-provider";
 import { useContent } from "@/components/providers/content-provider";
+import { useProfile } from "@/components/providers/profile-provider";
 import { useSettings } from "@/components/providers/settings-provider";
 import { useMounted, useUi } from "@/components/providers/ui-provider";
 import { GlassCard } from "@/components/ui/glass-card";
 import { ButtonLink } from "@/components/ui/button";
 import { Badge, SectionHeading } from "@/components/ui/primitives";
+import { SESSIONS_EXAMENS } from "@/lib/examens";
 import { fr } from "@/lib/i18n/fr";
+import { matiereHref } from "@/lib/routes";
 import { readStorage, writeStorage } from "@/lib/storage";
-import type { SerieId } from "@/lib/types";
-import { cn } from "@/lib/utils";
+import { estSerieL, examenDuNiveau, type SerieId } from "@/lib/types";
+import { cn, daysUntil, plural } from "@/lib/utils";
 
 const SYMBOLS = [
   { char: "∫", x: 8, y: 22, depth: 1.4, size: "text-7xl", opacity: "opacity-25" },
@@ -42,43 +48,59 @@ const SYMBOLS = [
   { char: "H₂O", x: 28, y: 42, depth: 1.6, size: "text-3xl", opacity: "opacity-[0.18]" },
   { char: "ADN", x: 6, y: 52, depth: 2.5, size: "text-4xl", opacity: "opacity-[0.12]" },
   { char: "∞", x: 44, y: 82, depth: 1.1, size: "text-6xl", opacity: "opacity-[0.12]" },
-  { char: "v⃗", x: 66, y: 8, depth: 2.0, size: "text-5xl", opacity: "opacity-[0.14]" },
+  { char: "Ω", x: 66, y: 8, depth: 2.0, size: "text-5xl", opacity: "opacity-[0.14]" },
 ];
 
-const LEVELS: {
-  niveau: "3eme" | "terminale";
-  serie: SerieId | null;
+type CarteNiveau = {
+  cle: string;
   label: string;
   exam: string;
   description: string;
   accent: string;
-}[] = [
+  href: string;
+  /** Chapitres comptés sur la carte (hors annales). */
+  filtre: (chapitre: { niveau: string; series: readonly SerieId[] }) => boolean;
+};
+
+const aLaSerie = (series: readonly SerieId[], famille: "S" | "L") =>
+  series.length === 0 || series.some((serie) => estSerieL(serie) === (famille === "L"));
+
+const LEVELS: CarteNiveau[] = [
   {
-    niveau: "3eme" as const,
-    serie: null,
+    cle: "3eme",
     label: fr.niveaux["3eme"],
     exam: "BFEM",
-    description:
-      "Le programme de 3ème, chapitre par chapitre, pour arriver serein à l'examen.",
+    description: fr.accueil.niveau3eme,
     accent: "accent-svt",
+    href: "/commencer?niveau=3eme",
+    filtre: (chapitre) => chapitre.niveau === "3eme",
   },
   {
-    niveau: "terminale" as const,
-    serie: "S1",
-    label: `${fr.niveaux.terminale} S1`,
+    cle: "seconde-premiere",
+    label: "Seconde · Première",
     exam: "BAC",
-    description:
-      "Maths, PC et SVT : le parcours scientifique complet pour la série S1.",
-    accent: "accent-maths",
+    description: fr.accueil.niveauSecondePremiere,
+    accent: "accent-pc",
+    href: "/commencer?niveau=seconde",
+    filtre: (chapitre) => chapitre.niveau === "seconde" || chapitre.niveau === "premiere",
   },
   {
-    niveau: "terminale" as const,
-    serie: "L2",
+    cle: "terminale-s",
+    label: `${fr.niveaux.terminale} S`,
+    exam: "BAC",
+    description: fr.accueil.niveauTerminaleS,
+    accent: "accent-maths",
+    href: "/commencer?niveau=terminale&serie=S1",
+    filtre: (chapitre) => chapitre.niveau === "terminale" && aLaSerie(chapitre.series, "S"),
+  },
+  {
+    cle: "terminale-l",
     label: `${fr.niveaux.terminale} L`,
     exam: "BAC",
-    description:
-      "Français, philosophie, langues, histoire-géographie : le parcours littéraire.",
+    description: fr.accueil.niveauTerminaleL,
     accent: "accent-francais",
+    href: "/commencer?niveau=terminale&serie=L2",
+    filtre: (chapitre) => chapitre.niveau === "terminale" && aLaSerie(chapitre.series, "L"),
   },
 ];
 
@@ -90,6 +112,8 @@ const STEPS = [
 
 export function LandingPage() {
   const { chapitres, exercices } = useContent();
+  const { profile } = useProfile();
+  const { etat: compte } = useAccount();
   const { setIntroDone } = useUi();
   const { lite } = useSettings();
   const ready = useMounted();
@@ -181,8 +205,54 @@ export function LandingPage() {
     return () => cleanup?.();
   }, [lite]);
 
-  const totalChapitres = chapitres.length;
+  const cours = chapitres.filter((chapitre) => chapitre.matiere !== "annales");
+  const annales = chapitres.filter((chapitre) => chapitre.matiere === "annales");
+  const totalChapitres = cours.length;
+  const totalMatieres = new Set(cours.map((chapitre) => chapitre.matiere)).size;
   const totalExercices = exercices.length;
+  const annalesBac = annales.filter((chapitre) => chapitre.niveau === "terminale").length;
+  const annalesBfem = annales.filter((chapitre) => chapitre.niveau === "3eme").length;
+  const anneesAnnales = annales
+    .map((chapitre) => Number(/20\d\d/.exec(chapitre.slug)?.[0]))
+    .filter(Number.isFinite);
+
+  /* Compte à rebours : celui de l'élève s'il a saisi sa date, sinon celui de
+     la session nationale quand ses dates officielles sont publiées. Calculé
+     après le montage seulement (il dépend du jour et du stockage local). */
+  const compteur = (() => {
+    if (!ready) return null;
+    const duree = (jours: number) => `${jours} ${plural(jours, "jour")}`;
+    const examenProfil = profile ? examenDuNiveau(profile.niveau) : null;
+    const joursProfil = profile ? daysUntil(profile.dateExamen) : null;
+    if (joursProfil !== null && joursProfil >= 0) {
+      return {
+        texte:
+          joursProfil === 0
+            ? fr.accueil.compteurAujourdhui
+            : fr.accueil.compteurProfil
+                .replace("{examen}", examenProfil ?? "examen")
+                .replace("{duree}", duree(joursProfil)),
+        href: "/tableau-de-bord",
+      };
+    }
+    const examen = examenProfil ?? "BAC";
+    const session = SESSIONS_EXAMENS[examen];
+    const joursSession = daysUntil(session.debut);
+    if (joursSession !== null && joursSession > 0) {
+      return {
+        texte: fr.accueil.compteurSession
+          .replace("{examen}", examen)
+          .replace("{annee}", String(session.annee))
+          .replace("{duree}", duree(joursSession)),
+        href: profile ? "/tableau-de-bord" : "/commencer",
+      };
+    }
+    return null;
+  })();
+
+  const offreMensuelle = compte.offres.find((offre) => offre.jours === 30) ?? compte.offres[0];
+  const autresOffres = compte.offres.filter((offre) => offre !== offreMensuelle);
+  const montant = (valeur: number) => valeur.toLocaleString("fr-FR").replace(/\s/g, " ");
 
   return (
     <div className="relative overflow-x-clip">
@@ -279,15 +349,27 @@ export function LandingPage() {
           <div>
             <div
               className={cn(
-                "mb-6 inline-flex items-center gap-2 rounded-full border border-line bg-[var(--surface)] px-3 py-1.5 text-[0.68rem] font-medium text-ink-soft transition-all duration-700",
+                "mb-6 flex flex-wrap items-center gap-2 transition-all duration-700",
                 ready && !introVisible ? "opacity-100" : "opacity-0",
               )}
             >
-              <span className="relative flex h-1.5 w-1.5">
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
-                <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-emerald-400" />
+              <span className="inline-flex items-center gap-2 rounded-full border border-line bg-[var(--surface)] px-3 py-1.5 text-[0.72rem] font-medium text-ink-soft">
+                <span className="relative flex h-1.5 w-1.5">
+                  <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
+                  <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-emerald-400" />
+                </span>
+                {fr.accueil.eyebrow}
               </span>
-              {fr.accueil.eyebrow}
+              {compteur && (
+                <Link
+                  href={compteur.href}
+                  className="inline-flex items-center gap-1.5 rounded-full border border-[var(--border-accent)] bg-[var(--accent-soft)] px-3 py-1.5 text-[0.75rem] font-semibold text-[var(--accent)] transition-colors hover:bg-[var(--surface-hover)]"
+                >
+                  <CalendarClock size={13} aria-hidden="true" />
+                  {compteur.texte}
+                  <ArrowRight size={12} aria-hidden="true" />
+                </Link>
+              )}
             </div>
 
             <h1 className="font-display text-[clamp(2.3rem,1.2rem+3.4vw,3.7rem)] font-semibold leading-[0.98] tracking-[-0.045em]">
@@ -460,15 +542,11 @@ export function LandingPage() {
           />
         </Reveal>
 
-        <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-8 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
           {LEVELS.map((level, index) => {
-            const count = chapitres.filter(
-              (chapitre) =>
-                chapitre.niveau === level.niveau &&
-                (!level.serie || !chapitre.series.length || chapitre.series.includes(level.serie)),
-            ).length;
+            const count = cours.filter(level.filtre).length;
             return (
-              <Reveal key={level.label} delay={index * 0.08}>
+              <Reveal key={level.cle} delay={index * 0.08}>
                 <GlassCard spotlight className={cn("group h-full p-6", level.accent)} as="article">
                   <div className="flex items-start justify-between">
                     <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-[var(--accent-soft)] text-[var(--accent)]">
@@ -485,7 +563,7 @@ export function LandingPage() {
                       {count} {fr.commun.chapitres}
                     </span>
                     <Link
-                      href={`/commencer?niveau=${level.niveau}${level.serie ? `&serie=${level.serie}` : ""}`}
+                      href={level.href}
                       className="inline-flex items-center gap-1 text-[0.78rem] font-medium text-[var(--accent)] transition-transform group-hover:translate-x-0.5"
                     >
                       {fr.accueil.chooseLevel}
@@ -498,6 +576,70 @@ export function LandingPage() {
           })}
         </div>
       </section>
+
+      {/* ------------------------------------------------------------ ANNALES */}
+      {annales.length > 0 && (
+        <section className="wrap py-8 sm:py-12">
+          <Reveal>
+            <GlassCard spotlight className="overflow-hidden p-6 sm:p-10">
+              <div className="grid gap-8 lg:grid-cols-[1.2fr_1fr] lg:items-center">
+                <div>
+                  <p className="mb-2 text-[0.7rem] font-semibold uppercase tracking-[0.2em] text-[var(--accent)]">
+                    {fr.accueil.annalesEyebrow}
+                  </p>
+                  <h2 className="text-2xl font-semibold text-ink sm:text-3xl">
+                    {fr.accueil.annalesTitle}
+                  </h2>
+                  <p className="mt-3 max-w-xl text-[0.95rem] leading-relaxed text-ink-muted">
+                    {fr.accueil.annalesText
+                      .replace("{debut}", String(Math.min(...anneesAnnales)))
+                      .replace("{fin}", String(Math.max(...anneesAnnales)))}
+                  </p>
+                  <div className="mt-6 flex flex-wrap gap-3">
+                    <ButtonLink href={matiereHref("terminale", "annales")} variant="primary">
+                      <FileText size={15} aria-hidden="true" />
+                      {fr.accueil.annalesVoirBac}
+                    </ButtonLink>
+                    <ButtonLink href={matiereHref("3eme", "annales")} variant="ghost">
+                      {fr.accueil.annalesVoirBfem}
+                      <ArrowRight size={15} aria-hidden="true" />
+                    </ButtonLink>
+                  </div>
+                </div>
+
+                <div>
+                  <div className="grid grid-cols-2 gap-3">
+                    <div className="rounded-2xl border border-line bg-[var(--surface)] p-4">
+                      <p className="font-display text-3xl font-semibold text-ink">
+                        <Counter value={annalesBac} />
+                      </p>
+                      <p className="mt-1 text-[0.8rem] text-ink-muted">{fr.accueil.annalesBac}</p>
+                    </div>
+                    <div className="rounded-2xl border border-line bg-[var(--surface)] p-4">
+                      <p className="font-display text-3xl font-semibold text-ink">
+                        <Counter value={annalesBfem} />
+                      </p>
+                      <p className="mt-1 text-[0.8rem] text-ink-muted">{fr.accueil.annalesBfem}</p>
+                    </div>
+                  </div>
+                  <div className="mt-3 flex flex-wrap gap-2" aria-label="Sessions disponibles">
+                    {[...new Set(anneesAnnales)]
+                      .sort((a, b) => b - a)
+                      .map((annee) => (
+                        <span
+                          key={annee}
+                          className="rounded-full border border-line bg-[var(--surface)] px-3 py-1 font-mono text-[0.78rem] text-ink-soft"
+                        >
+                          {annee}
+                        </span>
+                      ))}
+                  </div>
+                </div>
+              </div>
+            </GlassCard>
+          </Reveal>
+        </section>
+      )}
 
       {/* ---------------------------------------------------------------- BENTO */}
       <section className="wrap py-8 sm:py-14">
@@ -701,7 +843,7 @@ export function LandingPage() {
               </div>
               <div>
                 <p className="font-display text-4xl font-semibold text-ink">
-                  <Counter value={3} />
+                  <Counter value={totalMatieres} />
                 </p>
                 <p className="mt-1 text-[0.74rem] uppercase tracking-[0.14em] text-ink-muted">
                   {fr.accueil.statMatieres}
@@ -717,10 +859,10 @@ export function LandingPage() {
               </div>
               <div>
                 <p className="font-display text-4xl font-semibold text-ink">
-                  <Counter value={4} />
+                  <Counter value={annales.length} />
                 </p>
                 <p className="mt-1 text-[0.74rem] uppercase tracking-[0.14em] text-ink-muted">
-                  {fr.accueil.statModes}
+                  {fr.accueil.statAnnales}
                 </p>
               </div>
             </div>
@@ -735,7 +877,7 @@ export function LandingPage() {
               </p>
               <ReadingText>{fr.accueil.statsTitle}</ReadingText>
               <p className="mt-4 text-[0.88rem] leading-relaxed text-ink-muted">
-                {fr.accueil.ctaText}
+                {fr.accueil.etapesTexte}
               </p>
             </Reveal>
           </div>
@@ -755,6 +897,85 @@ export function LandingPage() {
           </ol>
         </div>
       </section>
+
+      {/* ------------------------------------------------------------- TARIFS */}
+      {compte.paywall && offreMensuelle && (
+        <section className="wrap py-8 sm:py-12">
+          <Reveal>
+            <SectionHeading
+              eyebrow={fr.accueil.tarifsEyebrow}
+              title={fr.accueil.tarifsTitle}
+              description={fr.accueil.tarifsText}
+            />
+          </Reveal>
+
+          <div className="mt-8 grid gap-4 md:grid-cols-2">
+            <Reveal delay={0.02}>
+              <GlassCard className="flex h-full flex-col p-6 sm:p-7">
+                <h3 className="font-display text-lg font-semibold text-ink">
+                  {fr.accueil.tarifGratuit}
+                </h3>
+                <p className="mt-3 whitespace-nowrap font-display text-4xl font-semibold text-ink">
+                  {fr.accueil.tarifGratuitPrix}
+                </p>
+                <p className="mt-1 text-[0.85rem] text-ink-muted">{fr.accueil.tarifGratuitSous}</p>
+                <ul className="mt-6 flex-1 space-y-2.5">
+                  {fr.accueil.tarifGratuitInclus.map((ligne) => (
+                    <li key={ligne} className="flex gap-2.5 text-[0.9rem] leading-snug text-ink-soft">
+                      <Check size={16} className="mt-0.5 shrink-0 text-emerald-400" aria-hidden="true" />
+                      {ligne}
+                    </li>
+                  ))}
+                </ul>
+                <ButtonLink href="/commencer" variant="ghost" className="mt-7 justify-center">
+                  {fr.accueil.tarifGratuitCta}
+                  <ArrowRight size={15} aria-hidden="true" />
+                </ButtonLink>
+              </GlassCard>
+            </Reveal>
+
+            <Reveal delay={0.06}>
+              <GlassCard
+                strong
+                className="flex h-full flex-col border-[var(--border-accent)] p-6 sm:p-7"
+              >
+                <h3 className="flex items-center gap-2 font-display text-lg font-semibold text-ink">
+                  <Sparkles size={17} className="text-[var(--accent)]" aria-hidden="true" />
+                  {fr.accueil.tarifPremium}
+                </h3>
+                <p className="mt-3 whitespace-nowrap font-display text-4xl font-semibold text-ink">
+                  {montant(offreMensuelle.montant)} FCFA
+                </p>
+                <p className="mt-1 text-[0.85rem] text-ink-muted">
+                  {fr.accueil.tarifPremiumSous.replace("{jours}", String(offreMensuelle.jours))}
+                  {autresOffres.map((offre) => (
+                    <span key={offre.id} className="block">
+                      {fr.accueil.tarifPremiumAutre
+                        .replace("{montant}", montant(offre.montant))
+                        .replace("{jours}", String(offre.jours))}
+                    </span>
+                  ))}
+                </p>
+                <ul className="mt-6 flex-1 space-y-2.5">
+                  {fr.compte.inclus.map((ligne) => (
+                    <li key={ligne} className="flex gap-2.5 text-[0.9rem] leading-snug text-ink-soft">
+                      <Check size={16} className="mt-0.5 shrink-0 text-[var(--accent)]" aria-hidden="true" />
+                      {ligne}
+                    </li>
+                  ))}
+                </ul>
+                <p className="mt-5 text-[0.78rem] leading-relaxed text-ink-muted">
+                  {fr.compte.renouvellement}
+                </p>
+                <ButtonLink href="/compte" variant="primary" className="mt-5 justify-center">
+                  {fr.accueil.tarifPremiumCta}
+                  <ArrowRight size={15} aria-hidden="true" />
+                </ButtonLink>
+              </GlassCard>
+            </Reveal>
+          </div>
+        </section>
+      )}
 
       {/* ------------------------------------------------------------------ CTA */}
       <section className="wrap pb-20 pt-6">
@@ -822,9 +1043,6 @@ export function LandingPage() {
               </Link>
               <Link href="/reglages" className="block hover:text-ink">
                 {fr.nav.reglages}
-              </Link>
-              <Link href="/admin" className="block hover:text-ink">
-                {fr.nav.admin}
               </Link>
             </div>
           </nav>

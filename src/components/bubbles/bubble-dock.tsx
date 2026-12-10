@@ -175,6 +175,9 @@ export function BubbleDock() {
   // Pendant l'introduction de l'accueil, les bulles restent invisibles.
   // Dans l'espace auteur, on garde une interface dépouillée.
   const masquer = pathname.startsWith("/admin") || (pathname === "/" && !introDone);
+  // Sur l'accueil en petit écran, les bulles recouvraient les boutons et les
+  // titres des sections : la page vitrine s'en passe.
+  const accueil = pathname === "/";
 
   if (!ready) return null;
   if (pathname.startsWith("/admin")) return null;
@@ -185,6 +188,7 @@ export function BubbleDock() {
         className={cn(
           "transition-opacity duration-500",
           masquer && "pointer-events-none opacity-0",
+          accueil && "max-lg:hidden",
         )}
         aria-hidden={masquer || undefined}
       >
