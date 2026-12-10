@@ -1,27 +1,23 @@
 ﻿"use client";
 
 import Link from "next/link";
-import { Fragment, useEffect, useRef, useState, type CSSProperties } from "react";
+import { useEffect, useRef, type CSSProperties } from "react";
 import {
   ArrowRight,
-  ArrowUpRight,
   Atom,
   BookOpen,
   CalendarClock,
   Check,
   ChevronRight,
-  Command,
   FileText,
   GraduationCap,
-  Leaf,
-  NotebookPen,
   ShieldCheck,
   Sigma,
   Sparkles,
   Zap,
 } from "lucide-react";
 
-import { Counter, ReadingText, Reveal } from "@/components/effects/reveal";
+import { Counter, Reveal } from "@/components/effects/reveal";
 import { Markdown } from "@/components/markdown/markdown";
 import { useAccount } from "@/components/providers/account-provider";
 import { useProfile } from "@/components/providers/profile-provider";
@@ -34,21 +30,23 @@ import type { StatsAccueil } from "@/lib/content/loader";
 import { SESSIONS_EXAMENS } from "@/lib/examens";
 import { fr } from "@/lib/i18n/fr";
 import { matiereHref } from "@/lib/routes";
-import { readStorage, writeStorage } from "@/lib/storage";
 import { examenDuNiveau } from "@/lib/types";
 import { cn, daysUntil, plural } from "@/lib/utils";
 
+/* Symboles décoratifs, placés dans les marges et les espaces libres du haut de
+   page (au-dessus, entre les deux colonnes, sous le contenu) pour ne jamais
+   passer derrière le texte ni la maquette. Affichés à partir de 1280 px. */
 const SYMBOLS = [
-  { char: "∫", x: 8, y: 22, depth: 1.4, size: "text-7xl", opacity: "opacity-25" },
-  { char: "Δ", x: 84, y: 16, depth: 0.8, size: "text-6xl", opacity: "opacity-20" },
-  { char: "π", x: 72, y: 62, depth: 1.9, size: "text-8xl", opacity: "opacity-[0.14]" },
-  { char: "Σ", x: 16, y: 70, depth: 0.6, size: "text-5xl", opacity: "opacity-20" },
-  { char: "√x", x: 58, y: 30, depth: 1.2, size: "text-4xl", opacity: "opacity-15" },
-  { char: "λ", x: 92, y: 44, depth: 2.2, size: "text-6xl", opacity: "opacity-[0.12]" },
-  { char: "H₂O", x: 28, y: 42, depth: 1.6, size: "text-3xl", opacity: "opacity-[0.18]" },
-  { char: "ADN", x: 6, y: 52, depth: 2.5, size: "text-4xl", opacity: "opacity-[0.12]" },
-  { char: "∞", x: 44, y: 82, depth: 1.1, size: "text-6xl", opacity: "opacity-[0.12]" },
-  { char: "Ω", x: 66, y: 8, depth: 2.0, size: "text-5xl", opacity: "opacity-[0.14]" },
+  { char: "∫", x: 40, y: 3, depth: 0.8, size: "text-6xl", opacity: "opacity-20" },
+  { char: "Δ", x: 94, y: 2, depth: 0.6, size: "text-5xl", opacity: "opacity-20" },
+  { char: "H₂O", x: 62, y: 3, depth: 0.9, size: "text-3xl", opacity: "opacity-[0.16]" },
+  { char: "Ω", x: 52, y: 22, depth: 0.4, size: "text-5xl", opacity: "opacity-[0.14]" },
+  { char: "π", x: 52, y: 52, depth: 0.4, size: "text-6xl", opacity: "opacity-[0.14]" },
+  { char: "λ", x: 95.5, y: 46, depth: 1.1, size: "text-5xl", opacity: "opacity-[0.12]" },
+  { char: "Σ", x: 8, y: 88, depth: 0.6, size: "text-5xl", opacity: "opacity-20" },
+  { char: "∞", x: 30, y: 89, depth: 0.9, size: "text-5xl", opacity: "opacity-[0.12]" },
+  { char: "ADN", x: 47, y: 92, depth: 1.2, size: "text-3xl", opacity: "opacity-[0.12]" },
+  { char: "√x", x: 75, y: 91, depth: 0.8, size: "text-4xl", opacity: "opacity-15" },
 ];
 
 type CarteNiveau = {
@@ -95,12 +93,6 @@ const LEVELS: CarteNiveau[] = [
   },
 ];
 
-const STEPS = [
-  { title: fr.accueil.step1, text: fr.accueil.step1Text },
-  { title: fr.accueil.step2, text: fr.accueil.step2Text },
-  { title: fr.accueil.step3, text: fr.accueil.step3Text },
-];
-
 export function LandingPage({ stats }: { stats: StatsAccueil }) {
   const { profile } = useProfile();
   const { etat: compte } = useAccount();
@@ -109,21 +101,11 @@ export function LandingPage({ stats }: { stats: StatsAccueil }) {
   const ready = useMounted();
   const heroRef = useRef<HTMLElement | null>(null);
   const symbolsRef = useRef<HTMLDivElement | null>(null);
-  const [introVisible, setIntroVisible] = useState(true);
-
+  // Le haut de page s'affiche d'emblée (plus d'introduction minutée) : sur un
+  // téléphone lent, le titre ne doit pas attendre la fin d'une animation.
   useEffect(() => {
-    const seen = readStorage<boolean>("jang:v1:intro-seen", false);
-    const delay = seen || lite ? 700 : 2600;
-    const timer = window.setTimeout(() => {
-      setIntroDone(true);
-      setIntroVisible(false);
-      writeStorage("jang:v1:intro-seen", true);
-    }, delay);
-    return () => {
-      window.clearTimeout(timer);
-      setIntroDone(true);
-    };
-  }, [setIntroDone, lite]);
+    setIntroDone(true);
+  }, [setIntroDone]);
 
   useEffect(() => {
     if (lite) return;
@@ -152,7 +134,6 @@ export function LandingPage({ stats }: { stats: StatsAccueil }) {
           import("gsap/ScrollTrigger"),
         ]);
         gsap.registerPlugin(ScrollTrigger);
-        const media = gsap.matchMedia();
         const context = gsap.context(() => {
           gsap.to(".js-hero-glow", {
             yPercent: 18,
@@ -164,29 +145,8 @@ export function LandingPage({ stats }: { stats: StatsAccueil }) {
               scrub: true,
             },
           });
-
-          /* Section épinglée : sur grand écran, le bloc de gauche reste
-             visible pendant qu'on parcourt les étapes à droite. `media`
-             gère le redimensionnement et nettoie automatiquement. */
-          media.add("(min-width: 1024px)", () => {
-            const wrap = document.querySelector<HTMLElement>(".js-steps-wrap");
-            const aside = document.querySelector<HTMLElement>(".js-steps-aside");
-            if (!wrap || !aside) return;
-            ScrollTrigger.create({
-              trigger: wrap,
-              start: "top 96px",
-              end: () =>
-                `+=${Math.max(0, wrap.offsetHeight - aside.offsetHeight)}`,
-              pin: aside,
-              pinSpacing: false,
-              anticipatePin: 1,
-            });
-          });
         });
-        cleanup = () => {
-          media.revert();
-          context.revert();
-        };
+        cleanup = () => context.revert();
       } catch {
         /* sans GSAP, les animations Motion restent actives */
       }
@@ -195,8 +155,13 @@ export function LandingPage({ stats }: { stats: StatsAccueil }) {
     return () => cleanup?.();
   }, [lite]);
 
-  const { chapitres: totalChapitres, matieres: totalMatieres, exercices: totalExercices } = stats;
   const { annalesBac, annalesBfem, anneesAnnales } = stats;
+  const nombre = (valeur: number) => valeur.toLocaleString("fr-FR").replace(/\s/g, " ");
+  const chiffres = [
+    { valeur: stats.chapitres, libelle: fr.accueil.statChapitres },
+    { valeur: stats.exercices, libelle: fr.accueil.statExercices },
+    { valeur: stats.annales, libelle: fr.accueil.statAnnales },
+  ].filter((chiffre) => chiffre.valeur > 0);
 
   /* Compte à rebours : celui de l'élève s'il a saisi sa date, sinon celui de
      la session nationale quand ses dates officielles sont publiées. Calculé
@@ -234,7 +199,6 @@ export function LandingPage({ stats }: { stats: StatsAccueil }) {
 
   const offreMensuelle = compte.offres.find((offre) => offre.jours === 30) ?? compte.offres[0];
   const autresOffres = compte.offres.filter((offre) => offre !== offreMensuelle);
-  const montant = (valeur: number) => valeur.toLocaleString("fr-FR").replace(/\s/g, " ");
 
   return (
     <div className="relative overflow-x-clip">
@@ -279,10 +243,6 @@ export function LandingPage({ stats }: { stats: StatsAccueil }) {
           </nav>
 
           <div className="ml-auto flex items-center gap-2">
-            <span className="hidden items-center gap-1.5 rounded-full border border-line px-2.5 py-1 text-[0.66rem] text-ink-muted sm:flex">
-              <Command size={11} aria-hidden="true" />
-              Ctrl K
-            </span>
             <ButtonLink href="/commencer" size="sm" variant="primary">
               {fr.actions.commencer}
               <ArrowRight size={14} aria-hidden="true" />
@@ -295,47 +255,45 @@ export function LandingPage({ stats }: { stats: StatsAccueil }) {
       <section ref={heroRef} id="contenu-accueil" className="relative isolate overflow-hidden">
         <div
           ref={symbolsRef}
-          className="pointer-events-none absolute inset-0 z-0 hidden sm:block"
+          className="pointer-events-none absolute inset-0 z-0 hidden xl:block"
           aria-hidden="true"
         >
-          {SYMBOLS.map((symbol, index) => (
-            <div
-              key={symbol.char}
-              className="absolute"
-              style={{
-                left: `${symbol.x}%`,
-                top: `${symbol.y}%`,
-                "--depth": symbol.depth,
-                transform:
-                  "translate3d(calc(var(--px, 0) * var(--depth) * 42px), calc(var(--py, 0) * var(--depth) * 30px), 0)",
-                transition: "transform 0.6s cubic-bezier(0.22,1,0.36,1)",
-              } as CSSProperties}
-            >
-              <span
-                className={cn(
-                  "animate-float block select-none font-display font-medium text-ink",
-                  symbol.size,
-                  symbol.opacity,
-                )}
-                style={{ animationDelay: `${index * -1.7}s`, animationDuration: `${9 + index}s` }}
+          {/* Positions relatives au conteneur centré, comme le contenu. */}
+          <div className="wrap relative h-full">
+            {SYMBOLS.map((symbol, index) => (
+              <div
+                key={symbol.char}
+                className="absolute"
+                style={{
+                  left: `${symbol.x}%`,
+                  top: `${symbol.y}%`,
+                  "--depth": symbol.depth,
+                  transform:
+                    "translate3d(calc(var(--px, 0) * var(--depth) * 42px), calc(var(--py, 0) * var(--depth) * 30px), 0)",
+                  transition: "transform 0.6s cubic-bezier(0.22,1,0.36,1)",
+                } as CSSProperties}
               >
-                {symbol.char}
-              </span>
-            </div>
-          ))}
+                <span
+                  className={cn(
+                    "animate-float block select-none font-display font-medium text-ink",
+                    symbol.size,
+                    symbol.opacity,
+                  )}
+                  style={{ animationDelay: `${index * -1.7}s`, animationDuration: `${9 + index}s` }}
+                >
+                  {symbol.char}
+                </span>
+              </div>
+            ))}
+          </div>
         </div>
 
         <div className="js-hero-glow pointer-events-none absolute -top-40 left-1/2 z-0 h-[38rem] w-[52rem] -translate-x-1/2 rounded-full bg-[radial-gradient(closest-side,var(--accent-glow),transparent)] opacity-60 blur-3xl" />
 
         <div className="wrap relative z-10 grid items-center gap-12 pb-16 pt-14 lg:grid-cols-[1.05fr_0.95fr] lg:gap-8 lg:pb-24 lg:pt-20">
           <div>
-            <div
-              className={cn(
-                "mb-6 flex flex-wrap items-center gap-2 transition-all duration-700",
-                ready && !introVisible ? "opacity-100" : "opacity-0",
-              )}
-            >
-              <span className="inline-flex items-center gap-2 rounded-full border border-line bg-[var(--surface)] px-3 py-1.5 text-[0.72rem] font-medium text-ink-soft">
+            <div className="mb-6 flex flex-wrap items-center gap-2">
+              <span className="inline-flex items-center gap-2 rounded-full border border-line bg-[var(--surface)] px-3 py-1.5 text-[0.78rem] font-medium text-ink-soft">
                 <span className="relative flex h-1.5 w-1.5">
                   <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
                   <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-emerald-400" />
@@ -345,7 +303,7 @@ export function LandingPage({ stats }: { stats: StatsAccueil }) {
               {compteur && (
                 <Link
                   href={compteur.href}
-                  className="inline-flex items-center gap-1.5 rounded-full border border-[var(--border-accent)] bg-[var(--accent-soft)] px-3 py-1.5 text-[0.75rem] font-semibold text-[var(--accent)] transition-colors hover:bg-[var(--surface-hover)]"
+                  className="inline-flex items-center gap-1.5 rounded-full border border-[var(--border-accent)] bg-[var(--accent-soft)] px-3 py-1.5 text-[0.8rem] font-semibold text-[var(--accent)] transition-colors hover:bg-[var(--surface-hover)]"
                 >
                   <CalendarClock size={13} aria-hidden="true" />
                   {compteur.texte}
@@ -355,45 +313,17 @@ export function LandingPage({ stats }: { stats: StatsAccueil }) {
             </div>
 
             <h1 className="font-display text-[clamp(2.3rem,1.2rem+3.4vw,3.7rem)] font-semibold leading-[0.98] tracking-[-0.045em]">
-              <span className="block overflow-hidden">
-                {fr.accueil.title.split(" ").map((word, index, words) => (
-                  <Fragment key={`${word}-${index}`}>
-                    <span
-                      className="inline-block animate-fade-up"
-                      style={{ animationDelay: `${250 + index * 90}ms` }}
-                    >
-                      {word}
-                    </span>
-                    {index < words.length - 1 ? " " : null}
-                  </Fragment>
-                ))}
-              </span>
-              <span className="mt-1 block">
-                {fr.accueil.titleAccent.split(" ").map((word, index, words) => (
-                  <Fragment key={`${word}-${index}`}>
-                    <span
-                      className="inline-block animate-fade-up bg-gradient-to-br from-[var(--accent)] via-[var(--accent)] to-[var(--accent-strong)] bg-clip-text text-transparent"
-                      style={{ animationDelay: `${520 + index * 95}ms` }}
-                    >
-                      {word}
-                    </span>
-                    {index < words.length - 1 ? " " : null}
-                  </Fragment>
-                ))}
+              <span className="block">{fr.accueil.title}</span>
+              <span className="mt-1 block bg-gradient-to-br from-[var(--accent)] via-[var(--accent)] to-[var(--accent-strong)] bg-clip-text pb-[0.08em] text-transparent">
+                {fr.accueil.titleAccent}
               </span>
             </h1>
 
-            <p
-              className="mt-6 max-w-xl animate-fade-up text-[1rem] leading-relaxed text-ink-soft sm:text-[1.08rem]"
-              style={{ animationDelay: "780ms" }}
-            >
+            <p className="mt-6 max-w-xl text-[1rem] leading-relaxed text-ink-soft sm:text-[1.08rem]">
               {fr.accueil.intro}
             </p>
 
-            <div
-              className="mt-8 flex animate-fade-up flex-wrap items-center gap-3"
-              style={{ animationDelay: "900ms" }}
-            >
+            <div className="mt-8 flex flex-wrap items-center gap-3">
               <ButtonLink href="/commencer" size="lg" magnetic>
                 {fr.accueil.cta}
                 <ArrowRight size={17} aria-hidden="true" />
@@ -404,27 +334,21 @@ export function LandingPage({ stats }: { stats: StatsAccueil }) {
               </ButtonLink>
             </div>
 
-            <div
-              className="mt-9 flex animate-fade-up flex-wrap items-center gap-x-6 gap-y-2 text-[0.72rem] text-ink-muted"
-              style={{ animationDelay: "1020ms" }}
-            >
-              <span className="inline-flex items-center gap-1.5">
-                <Check size={13} className="text-emerald-400" aria-hidden="true" />
-                {fr.accueil.footerPrivacy}
-              </span>
-              <span className="inline-flex items-center gap-1.5">
-                <Zap size={13} className="text-[var(--accent)]" aria-hidden="true" />
-                {fr.reglages.modeLeger}
-              </span>
-              <span className="inline-flex items-center gap-1.5">
-                <ShieldCheck size={13} className="text-[var(--accent)]" aria-hidden="true" />
-                {totalChapitres} {fr.commun.chapitres}
-              </span>
-            </div>
+            {/* Les chiffres clés, une seule fois sur la page. */}
+            <ul className="mt-9 flex flex-wrap items-baseline gap-x-6 gap-y-2 text-[0.85rem] text-ink-muted">
+              {chiffres.map(({ valeur, libelle }) => (
+                <li key={libelle}>
+                  <span className="font-display text-[1.1rem] font-semibold text-ink">
+                    {nombre(valeur)}
+                  </span>{" "}
+                  {libelle}
+                </li>
+              ))}
+            </ul>
           </div>
 
           {/* Carte de démonstration */}
-          <div className="relative animate-fade-up" style={{ animationDelay: "640ms" }}>
+          <div className="relative animate-fade-up" style={{ animationDelay: "120ms" }}>
             <div className="absolute -inset-6 -z-10 rounded-[2.5rem] bg-[radial-gradient(closest-side,var(--accent-glow),transparent)] opacity-40 blur-2xl" />
             <GlassCard strong spotlight tilt className="mx-auto w-full max-w-md p-5">
               <div className="flex items-center justify-between">
@@ -499,60 +423,49 @@ export function LandingPage({ stats }: { stats: StatsAccueil }) {
           </div>
         </div>
 
-        {introVisible && (
-          <button
-            type="button"
-            onClick={() => {
-              setIntroDone(true);
-              setIntroVisible(false);
-              writeStorage("jang:v1:intro-seen", true);
-            }}
-            className="absolute bottom-4 right-4 z-20 rounded-full border border-line bg-[var(--surface)] px-3 py-1.5 text-[0.66rem] text-ink-muted backdrop-blur transition-colors hover:text-ink"
-          >
-            {fr.accueil.introSkip}
-          </button>
-        )}
       </section>
 
       {/* ------------------------------------------------------------- NIVEAUX */}
       <section className="wrap scroll-mt-24 py-16 sm:py-20">
         <Reveal>
-          <SectionHeading
-            eyebrow={fr.accueil.prochaineEtape}
-            title={fr.accueil.levelsTitle}
-            description={fr.accueil.levelsSubtitle}
-          />
+          <SectionHeading title={fr.accueil.levelsTitle} />
         </Reveal>
 
         <div className="mt-8 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
           {LEVELS.map((level, index) => {
             const count = stats.niveaux[level.cle] ?? 0;
             return (
-              <Reveal key={level.cle} delay={index * 0.08}>
-                <GlassCard spotlight className={cn("group h-full p-6", level.accent)} as="article">
-                  <div className="flex items-start justify-between">
-                    <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-[var(--accent-soft)] text-[var(--accent)]">
-                      <GraduationCap size={20} aria-hidden="true" />
-                    </span>
-                    <Badge tone="accent">{level.exam}</Badge>
-                  </div>
-                  <h3 className="mt-5 font-display text-xl font-semibold text-ink">{level.label}</h3>
-                  <p className="mt-2 text-[0.85rem] leading-relaxed text-ink-muted">
-                    {level.description}
-                  </p>
-                  <div className="mt-5 flex items-center justify-between border-t border-line pt-4">
-                    <span className="text-[0.7rem] text-ink-muted">
-                      {count} {fr.commun.chapitres}
-                    </span>
-                    <Link
-                      href={level.href}
-                      className="inline-flex items-center gap-1 text-[0.78rem] font-medium text-[var(--accent)] transition-transform group-hover:translate-x-0.5"
-                    >
-                      {fr.accueil.chooseLevel}
-                      <ArrowRight size={13} aria-hidden="true" />
-                    </Link>
-                  </div>
-                </GlassCard>
+              <Reveal key={level.cle} delay={index * 0.08} className="h-full">
+                {/* Toute la carte est le lien : pas de « Choisir » répété quatre fois. */}
+                <Link
+                  href={level.href}
+                  className="group block h-full rounded-[var(--radius-card)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent)]"
+                >
+                  <GlassCard spotlight className={cn("h-full p-6", level.accent)} as="article">
+                    <div className="flex items-start justify-between">
+                      <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-[var(--accent-soft)] text-[var(--accent)]">
+                        <GraduationCap size={20} aria-hidden="true" />
+                      </span>
+                      <Badge tone="accent">{level.exam}</Badge>
+                    </div>
+                    <h3 className="mt-5 font-display text-xl font-semibold text-ink">
+                      {level.label}
+                    </h3>
+                    <p className="mt-1.5 text-[0.92rem] leading-relaxed text-ink-muted">
+                      {level.description}
+                    </p>
+                    <div className="mt-5 flex items-center justify-between border-t border-line pt-4">
+                      <span className="text-[0.85rem] text-ink-muted">
+                        {count} {fr.accueil.statChapitres}
+                      </span>
+                      <ArrowRight
+                        size={17}
+                        className="text-[var(--accent)] transition-transform group-hover:translate-x-1"
+                        aria-hidden="true"
+                      />
+                    </div>
+                  </GlassCard>
+                </Link>
               </Reveal>
             );
           })}
@@ -566,9 +479,6 @@ export function LandingPage({ stats }: { stats: StatsAccueil }) {
             <GlassCard spotlight className="overflow-hidden p-6 sm:p-10">
               <div className="grid gap-8 lg:grid-cols-[1.2fr_1fr] lg:items-center">
                 <div>
-                  <p className="mb-2 text-[0.7rem] font-semibold uppercase tracking-[0.2em] text-[var(--accent)]">
-                    {fr.accueil.annalesEyebrow}
-                  </p>
                   <h2 className="text-2xl font-semibold text-ink sm:text-3xl">
                     {fr.accueil.annalesTitle}
                   </h2>
@@ -589,30 +499,18 @@ export function LandingPage({ stats }: { stats: StatsAccueil }) {
                   </div>
                 </div>
 
-                <div>
-                  <div className="grid grid-cols-2 gap-3">
-                    <div className="rounded-2xl border border-line bg-[var(--surface)] p-4">
-                      <p className="font-display text-3xl font-semibold text-ink">
-                        <Counter value={annalesBac} />
-                      </p>
-                      <p className="mt-1 text-[0.8rem] text-ink-muted">{fr.accueil.annalesBac}</p>
-                    </div>
-                    <div className="rounded-2xl border border-line bg-[var(--surface)] p-4">
-                      <p className="font-display text-3xl font-semibold text-ink">
-                        <Counter value={annalesBfem} />
-                      </p>
-                      <p className="mt-1 text-[0.8rem] text-ink-muted">{fr.accueil.annalesBfem}</p>
-                    </div>
+                <div className="grid grid-cols-2 gap-3">
+                  <div className="rounded-2xl border border-line bg-[var(--surface)] p-4">
+                    <p className="font-display text-3xl font-semibold text-ink">
+                      <Counter value={annalesBac} />
+                    </p>
+                    <p className="mt-1 text-[0.85rem] text-ink-muted">{fr.accueil.annalesBac}</p>
                   </div>
-                  <div className="mt-3 flex flex-wrap gap-2" aria-label="Sessions disponibles">
-                    {anneesAnnales.map((annee) => (
-                        <span
-                          key={annee}
-                          className="rounded-full border border-line bg-[var(--surface)] px-3 py-1 font-mono text-[0.78rem] text-ink-soft"
-                        >
-                          {annee}
-                        </span>
-                      ))}
+                  <div className="rounded-2xl border border-line bg-[var(--surface)] p-4">
+                    <p className="font-display text-3xl font-semibold text-ink">
+                      <Counter value={annalesBfem} />
+                    </p>
+                    <p className="mt-1 text-[0.85rem] text-ink-muted">{fr.accueil.annalesBfem}</p>
                   </div>
                 </div>
               </div>
@@ -624,11 +522,7 @@ export function LandingPage({ stats }: { stats: StatsAccueil }) {
       {/* ---------------------------------------------------------------- BENTO */}
       <section className="wrap py-8 sm:py-14">
         <Reveal>
-          <SectionHeading
-            eyebrow="Tout-en-un"
-            title={fr.accueil.featuresTitle}
-            description={fr.accueil.featuresSubtitle}
-          />
+          <SectionHeading title={fr.accueil.featuresTitle} />
         </Reveal>
 
         <div className="mt-8 grid grid-cols-1 gap-4 md:grid-cols-6">
@@ -642,7 +536,7 @@ export function LandingPage({ stats }: { stats: StatsAccueil }) {
                   <h3 className="font-display text-lg font-semibold text-ink">
                     {fr.accueil.featureFiches}
                   </h3>
-                  <p className="mt-1.5 max-w-md text-[0.85rem] leading-relaxed text-ink-muted">
+                  <p className="mt-1.5 max-w-md text-[0.92rem] leading-relaxed text-ink-muted">
                     {fr.accueil.featureFichesText}
                   </p>
                 </div>
@@ -667,36 +561,6 @@ export function LandingPage({ stats }: { stats: StatsAccueil }) {
           </Reveal>
 
           <Reveal className="md:col-span-2" delay={0.06}>
-            <GlassCard spotlight className="h-full p-6">
-              <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-sky-400/10 text-sky-300">
-                <BookOpen size={19} aria-hidden="true" />
-              </span>
-              <h3 className="mt-4 font-display text-lg font-semibold text-ink">
-                {fr.accueil.featureCours}
-              </h3>
-              <p className="mt-1.5 text-[0.85rem] leading-relaxed text-ink-muted">
-                {fr.accueil.featureCoursText}
-              </p>
-              <div className="mt-5 space-y-2">
-                {[76, 92, 60, 84, 48].map((width, index) => (
-                  <div key={index} className="flex items-center gap-2">
-                    <span
-                      className={cn(
-                        "h-1 rounded-full",
-                        index === 1 ? "w-1.5 bg-[var(--accent)]" : "w-1 bg-line-strong",
-                      )}
-                    />
-                    <span
-                      className="h-1 rounded-full bg-[var(--surface-hover)]"
-                      style={{ width: `${width}%` }}
-                    />
-                  </div>
-                ))}
-              </div>
-            </GlassCard>
-          </Reveal>
-
-          <Reveal className="md:col-span-2" delay={0.02}>
             <GlassCard spotlight className="h-full p-6 accent-pc">
               <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-amber-400/10 text-amber-300">
                 <Atom size={19} aria-hidden="true" />
@@ -704,7 +568,7 @@ export function LandingPage({ stats }: { stats: StatsAccueil }) {
               <h3 className="mt-4 font-display text-lg font-semibold text-ink">
                 {fr.accueil.featureExercices}
               </h3>
-              <p className="mt-1.5 text-[0.85rem] leading-relaxed text-ink-muted">
+              <p className="mt-1.5 text-[0.92rem] leading-relaxed text-ink-muted">
                 {fr.accueil.featureExercicesText}
               </p>
               <div className="mt-5 rounded-xl border border-line bg-[var(--surface)] p-3">
@@ -722,6 +586,29 @@ export function LandingPage({ stats }: { stats: StatsAccueil }) {
             </GlassCard>
           </Reveal>
 
+          <Reveal className="md:col-span-2" delay={0.02}>
+            <GlassCard spotlight className="h-full p-6">
+              <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-lime-400/10 text-lime-300">
+                <Zap size={19} aria-hidden="true" />
+              </span>
+              <h3 className="mt-4 font-display text-lg font-semibold text-ink">
+                {fr.accueil.featureLeger}
+              </h3>
+              <p className="mt-1.5 text-[0.92rem] leading-relaxed text-ink-muted">
+                {fr.accueil.featureLegerText}
+              </p>
+              <div className="mt-5 flex items-center justify-between rounded-xl border border-line bg-[var(--surface)] px-3.5 py-3">
+                <span className="text-[0.8rem] text-ink-soft">{fr.reglages.modeLeger}</span>
+                <span className="flex items-center gap-2">
+                  <span className="text-[0.66rem] text-ink-muted">{fr.reglages.modeAuto}</span>
+                  <span className="relative h-5 w-9 rounded-full bg-[var(--accent-strong)]">
+                    <span className="absolute right-0.5 top-0.5 h-4 w-4 rounded-full bg-white shadow" />
+                  </span>
+                </span>
+              </div>
+            </GlassCard>
+          </Reveal>
+
           <Reveal className="md:col-span-4" delay={0.06}>
             <GlassCard spotlight className="h-full p-6">
               <div className="flex items-start gap-4">
@@ -730,7 +617,7 @@ export function LandingPage({ stats }: { stats: StatsAccueil }) {
                 </span>
                 <div>
                   <h3 className="font-display text-lg font-semibold text-ink">{fr.accueil.featureIa}</h3>
-                  <p className="mt-1.5 max-w-lg text-[0.85rem] leading-relaxed text-ink-muted">
+                  <p className="mt-1.5 max-w-lg text-[0.92rem] leading-relaxed text-ink-muted">
                     {fr.accueil.featureIaText}
                   </p>
                 </div>
@@ -746,147 +633,16 @@ export function LandingPage({ stats }: { stats: StatsAccueil }) {
               </div>
             </GlassCard>
           </Reveal>
-
-          <Reveal className="md:col-span-3" delay={0.02}>
-            <GlassCard spotlight className="h-full p-6">
-              <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-400/10 text-emerald-300">
-                <NotebookPen size={19} aria-hidden="true" />
-              </span>
-              <h3 className="mt-4 font-display text-lg font-semibold text-ink">
-                {fr.accueil.featureNotes}
-              </h3>
-              <p className="mt-1.5 text-[0.85rem] leading-relaxed text-ink-muted">
-                {fr.accueil.featureNotesText}
-              </p>
-              <div className="mt-5 rounded-xl border border-line bg-[var(--surface)] p-3 font-mono text-[0.74rem] text-ink-soft">
-                <p className="text-ink-muted">## À revoir</p>
-                <p className="mt-1 flex items-center gap-1.5">
-                  <span className="flex h-3.5 w-3.5 items-center justify-center rounded border border-emerald-400/40 bg-emerald-400/15 text-emerald-300">
-                    <Check size={9} />
-                  </span>
-                  Théorème des valeurs intermédiaires
-                </p>
-                <p className="mt-1 flex items-center gap-1.5">
-                  <span className="h-3.5 w-3.5 rounded border border-line" />
-                  Refaire l&apos;exercice 2
-                </p>
-                <p className="mt-2 text-[var(--accent)]">$f′(x) = 3x^2 - 2$</p>
-              </div>
-            </GlassCard>
-          </Reveal>
-
-          <Reveal className="md:col-span-3" delay={0.06}>
-            <GlassCard spotlight className="h-full p-6">
-              <div className="flex items-start gap-4">
-                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-lime-400/10 text-lime-300">
-                  <Zap size={19} aria-hidden="true" />
-                </span>
-                <div>
-                  <h3 className="font-display text-lg font-semibold text-ink">
-                    {fr.accueil.featureLeger}
-                  </h3>
-                  <p className="mt-1.5 text-[0.85rem] leading-relaxed text-ink-muted">
-                    {fr.accueil.featureLegerText}
-                  </p>
-                </div>
-              </div>
-              <div className="mt-5 flex items-center justify-between rounded-xl border border-line bg-[var(--surface)] px-3.5 py-3">
-                <span className="text-[0.8rem] text-ink-soft">{fr.reglages.modeLeger}</span>
-                <span className="flex items-center gap-2">
-                  <span className="text-[0.66rem] text-ink-muted">{fr.reglages.modeAuto}</span>
-                  <span className="relative h-5 w-9 rounded-full bg-[var(--accent-strong)]">
-                    <span className="absolute right-0.5 top-0.5 h-4 w-4 rounded-full bg-white shadow" />
-                  </span>
-                </span>
-              </div>
-              <div className="mt-3 flex items-center gap-2 text-[0.68rem] text-ink-muted">
-                <Leaf size={12} className="text-emerald-400" aria-hidden="true" />
-                {fr.reglages.modeLegerDetecte}
-              </div>
-            </GlassCard>
-          </Reveal>
-        </div>
-      </section>
-
-      {/* ---------------------------------------------------------------- STATS */}
-      <section className="wrap py-14 sm:py-20">
-        <Reveal>
-          <GlassCard className="overflow-hidden p-7 sm:p-10">
-            <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
-              <div>
-                <p className="font-display text-4xl font-semibold text-ink">
-                  <Counter value={totalChapitres} />
-                </p>
-                <p className="mt-1 text-[0.74rem] uppercase tracking-[0.14em] text-ink-muted">
-                  {fr.accueil.statChapitres}
-                </p>
-              </div>
-              <div>
-                <p className="font-display text-4xl font-semibold text-ink">
-                  <Counter value={totalMatieres} />
-                </p>
-                <p className="mt-1 text-[0.74rem] uppercase tracking-[0.14em] text-ink-muted">
-                  {fr.accueil.statMatieres}
-                </p>
-              </div>
-              <div>
-                <p className="font-display text-4xl font-semibold text-ink">
-                  <Counter value={totalExercices} />
-                </p>
-                <p className="mt-1 text-[0.74rem] uppercase tracking-[0.14em] text-ink-muted">
-                  {fr.accueil.statExercices}
-                </p>
-              </div>
-              <div>
-                <p className="font-display text-4xl font-semibold text-ink">
-                  <Counter value={stats.annales} />
-                </p>
-                <p className="mt-1 text-[0.74rem] uppercase tracking-[0.14em] text-ink-muted">
-                  {fr.accueil.statAnnales}
-                </p>
-              </div>
-            </div>
-          </GlassCard>
-        </Reveal>
-
-        <div className="js-steps-wrap mt-14 grid gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:items-start">
-          <div className="js-steps-aside">
-            <Reveal>
-              <p className="mb-3 text-[0.68rem] font-semibold uppercase tracking-[0.2em] text-[var(--accent)]">
-                {fr.accueil.comment}
-              </p>
-              <ReadingText>{fr.accueil.statsTitle}</ReadingText>
-              <p className="mt-4 text-[0.88rem] leading-relaxed text-ink-muted">
-                {fr.accueil.etapesTexte}
-              </p>
-            </Reveal>
-          </div>
-
-          <ol className="js-steps relative space-y-4 border-l border-line pl-6">
-            {STEPS.map((step, index) => (
-              <li key={step.title} className="js-step relative">
-                <Reveal delay={index * 0.1}>
-                  <span className="absolute -left-[2.05rem] top-0 flex h-7 w-7 items-center justify-center rounded-full border border-line bg-[var(--bg)] font-mono text-[0.68rem] text-[var(--accent)]">
-                    {index + 1}
-                  </span>
-                  <h3 className="font-display text-[1rem] font-semibold text-ink">{step.title}</h3>
-                  <p className="mt-1 text-[0.84rem] leading-relaxed text-ink-muted">{step.text}</p>
-                </Reveal>
-              </li>
-            ))}
-          </ol>
         </div>
       </section>
 
       {/* ------------------------------------------------------------- TARIFS */}
-      {compte.paywall && offreMensuelle && (
-        <section className="wrap py-8 sm:py-12">
+      {/* La section des offres sert d'appel final quand elle existe ; sinon,
+          un appel court. Jamais les deux à la suite. */}
+      {compte.paywall && offreMensuelle ? (
+        <section className="wrap pb-20 pt-8 sm:pt-12">
           <Reveal>
-            <SectionHeading
-              eyebrow={fr.accueil.tarifsEyebrow}
-              title={fr.accueil.tarifsTitle}
-              description={fr.accueil.tarifsText}
-            />
+            <SectionHeading title={fr.accueil.tarifsTitle} description={fr.accueil.tarifsText} />
           </Reveal>
 
           <div className="mt-8 grid gap-4 md:grid-cols-2">
@@ -924,14 +680,14 @@ export function LandingPage({ stats }: { stats: StatsAccueil }) {
                   {fr.accueil.tarifPremium}
                 </h3>
                 <p className="mt-3 whitespace-nowrap font-display text-4xl font-semibold text-ink">
-                  {montant(offreMensuelle.montant)} FCFA
+                  {nombre(offreMensuelle.montant)} FCFA
                 </p>
                 <p className="mt-1 text-[0.85rem] text-ink-muted">
                   {fr.accueil.tarifPremiumSous.replace("{jours}", String(offreMensuelle.jours))}
                   {autresOffres.map((offre) => (
                     <span key={offre.id} className="block">
                       {fr.accueil.tarifPremiumAutre
-                        .replace("{montant}", montant(offre.montant))
+                        .replace("{montant}", nombre(offre.montant))
                         .replace("{jours}", String(offre.jours))}
                     </span>
                   ))}
@@ -944,10 +700,7 @@ export function LandingPage({ stats }: { stats: StatsAccueil }) {
                     </li>
                   ))}
                 </ul>
-                <p className="mt-5 text-[0.78rem] leading-relaxed text-ink-muted">
-                  {fr.compte.renouvellement}
-                </p>
-                <ButtonLink href="/compte" variant="primary" className="mt-5 justify-center">
+                <ButtonLink href="/compte" variant="primary" className="mt-7 justify-center">
                   {fr.accueil.tarifPremiumCta}
                   <ArrowRight size={15} aria-hidden="true" />
                 </ButtonLink>
@@ -955,33 +708,27 @@ export function LandingPage({ stats }: { stats: StatsAccueil }) {
             </Reveal>
           </div>
         </section>
-      )}
-
-      {/* ------------------------------------------------------------------ CTA */}
-      <section className="wrap pb-20 pt-6">
-        <Reveal>
-          <div className="glass-strong relative overflow-hidden rounded-[2rem] px-6 py-12 text-center sm:px-12 sm:py-16">
-            <div className="pointer-events-none absolute -top-24 left-1/2 h-64 w-[36rem] -translate-x-1/2 rounded-full bg-[radial-gradient(closest-side,var(--accent-glow),transparent)] opacity-70 blur-2xl" />
-            <h2 className="relative mx-auto mt-5 max-w-2xl font-display text-[clamp(1.7rem,1.2rem+2.4vw,2.8rem)] font-semibold leading-[1.08] text-ink">
-              {fr.accueil.ctaTitle}
-            </h2>
-            <p className="relative mx-auto mt-3 max-w-xl text-[0.92rem] text-ink-muted">
-              {fr.accueil.ctaText}
-            </p>
-            <div className="relative mt-7 flex flex-wrap items-center justify-center gap-3">
-              <ButtonLink href="/commencer" size="lg" magnetic>
-                {fr.actions.commencer}
-                <ArrowRight size={17} aria-hidden="true" />
-              </ButtonLink>
-              <ButtonLink href="/resumes" size="lg" variant="ghost">
-                {fr.nav.resumes}
-                <ArrowUpRight size={15} aria-hidden="true" />
-              </ButtonLink>
+      ) : (
+        <section className="wrap pb-20 pt-6">
+          <Reveal>
+            <div className="glass-strong relative overflow-hidden rounded-[2rem] px-6 py-12 text-center sm:px-12 sm:py-16">
+              <div className="pointer-events-none absolute -top-24 left-1/2 h-64 w-[36rem] -translate-x-1/2 rounded-full bg-[radial-gradient(closest-side,var(--accent-glow),transparent)] opacity-70 blur-2xl" />
+              <h2 className="relative mx-auto mt-5 max-w-2xl font-display text-[clamp(1.7rem,1.2rem+2.4vw,2.8rem)] font-semibold leading-[1.08] text-ink">
+                {fr.accueil.ctaTitle}
+              </h2>
+              <p className="relative mx-auto mt-3 max-w-xl text-[0.98rem] text-ink-muted">
+                {fr.accueil.ctaText}
+              </p>
+              <div className="relative mt-7 flex justify-center">
+                <ButtonLink href="/commencer" size="lg" magnetic>
+                  {fr.actions.commencer}
+                  <ArrowRight size={17} aria-hidden="true" />
+                </ButtonLink>
+              </div>
             </div>
-            <p className="relative mt-6 text-[0.7rem] text-ink-muted">{fr.app.demoNotice}</p>
-          </div>
-        </Reveal>
-      </section>
+          </Reveal>
+        </section>
+      )}
 
       <footer className="border-t border-line">
         <div className="wrap flex flex-col gap-6 py-10 sm:flex-row sm:items-start sm:justify-between">
@@ -992,42 +739,36 @@ export function LandingPage({ stats }: { stats: StatsAccueil }) {
               </span>
               <span className="font-display font-semibold text-ink">Jàng</span>
             </div>
-            <p className="mt-3 max-w-xs text-[0.75rem] leading-relaxed text-ink-muted">
-              {fr.app.tagline}
-              <br />
-              {fr.accueil.footer}
+            <p className="mt-3 max-w-sm text-[0.85rem] leading-relaxed text-ink-muted">
+              {fr.app.demoNotice}
             </p>
           </div>
 
-          <nav className="flex flex-wrap gap-x-8 gap-y-3 text-[0.78rem] text-ink-muted">
-            <div className="space-y-2">
-              <p className="text-[0.62rem] uppercase tracking-[0.18em] text-ink-muted">
-                {fr.nav.monEspace}
-              </p>
-              <Link href="/tableau-de-bord" className="block hover:text-ink">
-                {fr.nav.tableau}
-              </Link>
-              <Link href="/cours" className="block hover:text-ink">
-                {fr.nav.cours}
-              </Link>
-              <Link href="/exercices" className="block hover:text-ink">
-                {fr.nav.exercices}
-              </Link>
-            </div>
-            <div className="space-y-2">
-              <p className="text-[0.62rem] uppercase tracking-[0.18em] text-ink-muted">
-                {fr.commun.et}
-              </p>
-              <Link href="/notes" className="block hover:text-ink">
-                {fr.nav.notes}
-              </Link>
-              <Link href="/reglages" className="block hover:text-ink">
-                {fr.nav.reglages}
-              </Link>
-            </div>
+          <nav
+            aria-label="Pied de page"
+            className="grid grid-cols-2 gap-x-10 gap-y-2 text-[0.88rem] text-ink-muted sm:grid-cols-3"
+          >
+            <Link href="/tableau-de-bord" className="hover:text-ink">
+              {fr.nav.tableau}
+            </Link>
+            <Link href="/cours" className="hover:text-ink">
+              {fr.nav.cours}
+            </Link>
+            <Link href="/resumes" className="hover:text-ink">
+              {fr.nav.resumes}
+            </Link>
+            <Link href="/exercices" className="hover:text-ink">
+              {fr.nav.exercices}
+            </Link>
+            <Link href="/notes" className="hover:text-ink">
+              {fr.nav.notes}
+            </Link>
+            <Link href="/reglages" className="hover:text-ink">
+              {fr.nav.reglages}
+            </Link>
           </nav>
         </div>
-        <div className="wrap flex flex-col gap-2 border-t border-line py-5 text-[0.68rem] text-ink-muted sm:flex-row sm:items-center sm:justify-between">
+        <div className="wrap flex flex-col gap-2 border-t border-line py-5 text-[0.78rem] text-ink-muted sm:flex-row sm:items-center sm:justify-between">
           <span>
             © {new Date().getFullYear()} Jàng — {fr.accueil.footer}
           </span>
