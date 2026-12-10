@@ -27,6 +27,27 @@ const SEGMENT = /^[a-z0-9][a-z0-9-]{0,80}$/;
 
 export class ContentError extends Error {}
 
+/**
+ * L'éditeur écrit dans `src/content/` : cela n'a de sens qu'en local (le
+ * résultat est ensuite commité et déployé). Sur un hébergement serverless
+ * (Vercel…), le disque est en lecture seule ou éphémère : on refuse
+ * explicitement plutôt que de perdre les modifications en silence.
+ */
+export function contentWritable(env: NodeJS.ProcessEnv = process.env): boolean {
+  if (env.CONTENT_EDITING === "disk") return true;
+  if (env.CONTENT_EDITING === "off") return false;
+  return env.NODE_ENV !== "production" && !env.VERCEL;
+}
+
+function assertWritable() {
+  if (!contentWritable()) {
+    throw new ContentError(
+      "Édition désactivée sur ce serveur : modifiez le contenu en local (npm run dev), " +
+        "commitez, puis redéployez. Pour forcer l'écriture disque : CONTENT_EDITING=disk.",
+    );
+  }
+}
+
 export function assertSegment(value: string, label: string): string {
   const clean = value.trim().toLowerCase();
   if (!SEGMENT.test(clean)) {
@@ -94,12 +115,14 @@ export function writeContentFile(
   file: string,
   content: string,
 ): void {
+  assertWritable();
   const target = contentFilePath(input, file);
   fs.mkdirSync(path.dirname(target), { recursive: true });
   fs.writeFileSync(target, content.replace(/\r\n/g, "\n"), "utf8");
 }
 
 export function deleteContentFile(input: ChapitrePath, file: string): void {
+  assertWritable();
   try {
     fs.unlinkSync(contentFilePath(input, file));
   } catch {
@@ -129,6 +152,7 @@ export function chapitreExists(input: ChapitrePath): boolean {
 }
 
 export function createChapitre(input: ChapitrePath, frontmatter: string): void {
+  assertWritable();
   if (chapitreExists(input)) {
     throw new ContentError("Un chapitre existe déjà à cet emplacement.");
   }
@@ -138,6 +162,7 @@ export function createChapitre(input: ChapitrePath, frontmatter: string): void {
 }
 
 export function deleteChapitre(input: ChapitrePath): void {
+  assertWritable();
   const dir = chapitreDir(input);
   if (!fs.existsSync(dir)) return;
   fs.rmSync(dir, { recursive: true, force: true });
@@ -173,6 +198,7 @@ function gabaritExercice(nom: string): string {
 
 /** Crée un fichier pédagogique vide (ou à partir d'un modèle). */
 export function createContentFile(input: ChapitrePath, file: string): string {
+  assertWritable();
   const target = contentFilePath(input, file);
   if (fs.existsSync(target)) {
     throw new ContentError("Ce fichier existe déjà.");
@@ -243,6 +269,7 @@ export interface ImportOutcome {
  * `niveau`, `matiere`, `chapitre` et `type`.
  */
 export function importMarkdownFiles(files: ImportFile[]): ImportOutcome {
+  assertWritable();
   const outcome: ImportOutcome = { imported: 0, errors: [] };
 
   for (const file of files) {
@@ -403,6 +430,7 @@ export function saveChapitreImage(
   input: ChapitrePath,
   file: { data: Buffer; mime: string; baseName: string },
 ): string {
+  assertWritable();
   const extension = IMAGE_EXTENSIONS[file.mime.toLowerCase()];
   if (!extension) {
     throw new ContentError("Format d'image non pris en charge : JPEG, PNG ou WebP uniquement.");

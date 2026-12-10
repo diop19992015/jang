@@ -136,7 +136,7 @@ $$
 u_{n+1} = \frac{u_n + 3}{2} \leq \frac{3 + 3}{2} = 3.
 $$
 
-La propriété est hérédite : pour tout $n$, $u_n \leq 3$. ✓
+La propriété est héréditaire : pour tout $n$, $u_n \leq 3$. ✓
 
 *Remarque :* $u_n \leq 3$ implique $3 - u_n \geq 0$, ce qui justifie bien la croissance en b) : les deux questions se complètent.
 

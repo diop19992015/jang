@@ -1,10 +1,11 @@
 -- ===========================================================================
--- Jàng — schéma Supabase (optionnel)
+-- Jàng — schéma Supabase
 --
--- L'application démarre sans base de données : les contenus sont lus dans
--- `src/content/` (Markdown + frontmatter). Ce schéma prépare la migration
--- vers une base Postgres hébergée (Supabase) sans changer l'interface
--- publique de `src/lib/content/loader.ts`.
+-- Les contenus restent lus dans `src/content/` (Markdown + frontmatter).
+-- La base porte les comptes, abonnements, paiements, quota IA et données
+-- synchronisées (section « SaaS »). Obligatoire en production dès que l'IA
+-- payante ou le paiement est activé. Le script est idempotent : on peut le
+-- rejouer dans l'éditeur SQL de Supabase après chaque mise à jour.
 --
 -- Ordre d'exécution : extensions → types → tables → index → triggers → RLS.
 -- ===========================================================================
@@ -422,7 +423,7 @@ declare
   table_name text;
 begin
   foreach table_name in array array[
-    'notes', 'progress', 'study_days', 'ai_conversations', 'ai_usage'
+    'notes', 'progress', 'study_days', 'ai_conversations'
   ]
   loop
     execute format('drop policy if exists "%s proprietaire" on public.%I', table_name, table_name);
@@ -433,6 +434,13 @@ begin
     );
   end loop;
 end $$;
+
+-- Compteur IA : lecture seule pour l'élève. Avant, la politique « for all »
+-- lui permettait de remettre son propre quota à zéro.
+drop policy if exists "ai_usage proprietaire" on public.ai_usage;
+drop policy if exists "ai_usage lecture" on public.ai_usage;
+create policy "ai_usage lecture" on public.ai_usage
+  for select using (auth.uid() = user_id);
 
 drop policy if exists "ai messages proprietaire" on public.ai_messages;
 create policy "ai messages proprietaire" on public.ai_messages
@@ -468,6 +476,194 @@ create policy "revisions auteurs" on public.content_revisions
 drop policy if exists "analytics insertion" on public.analytics_events;
 create policy "analytics insertion" on public.analytics_events
   for insert with check (true);
+
+-- ---------------------------------------------------------------------------
+-- SaaS : abonnements, paiements, quota IA, synchronisation
+--
+-- Toutes ces tables sont écrites UNIQUEMENT par le serveur (clé service_role),
+-- jamais par le navigateur : aucune politique d'écriture n'est créée, donc
+-- un élève ne peut ni s'offrir un abonnement ni remettre son quota à zéro.
+-- ---------------------------------------------------------------------------
+
+-- Abonnement en cours : un pass prépayé, prolongé à chaque paiement.
+create table if not exists public.subscriptions (
+  user_id uuid primary key references public.profiles (id) on delete cascade,
+  plan text not null default 'premium' check (plan in ('premium')),
+  actif_jusqu_au timestamptz not null,
+  created_at timestamptz not null default now(),
+  updated_at timestamptz not null default now()
+);
+
+create table if not exists public.payments (
+  id uuid primary key default gen_random_uuid(),
+  user_id uuid not null references public.profiles (id) on delete cascade,
+  offre text not null,
+  montant integer not null check (montant > 0),
+  devise text not null default 'XOF',
+  jours integer not null check (jours > 0),
+  fournisseur text not null,
+  -- Identifiant côté fournisseur (session Wave « cos-… »).
+  session_ref text,
+  statut text not null default 'en_attente'
+    check (statut in ('en_attente', 'paye', 'echoue')),
+  created_at timestamptz not null default now(),
+  paye_le timestamptz
+);
+
+create index if not exists payments_user_idx
+  on public.payments (user_id, created_at desc);
+create unique index if not exists payments_session_idx
+  on public.payments (fournisseur, session_ref) where session_ref is not null;
+
+-- Compteurs de quota IA. La clé contient la période :
+--   u:<user>:j:2026-12-09   (jour, compte)
+--   u:<user>:m:2026-12      (mois, compte)
+--   a:<appareil>:j:…        (essai sans compte)
+--   ip:<empreinte>:j:…      (essai, par adresse IP hachée)
+create table if not exists public.ai_quota (
+  cle text primary key,
+  compte integer not null default 0,
+  expire_le date not null
+);
+create index if not exists ai_quota_expire_idx on public.ai_quota (expire_le);
+
+-- Données synchronisées entre appareils (progression, notes, profil).
+create table if not exists public.user_data (
+  user_id uuid not null references public.profiles (id) on delete cascade,
+  cle text not null check (cle in ('progress', 'notes', 'profile')),
+  valeur jsonb not null,
+  updated_at timestamptz not null default now(),
+  primary key (user_id, cle)
+);
+
+alter table public.subscriptions enable row level security;
+alter table public.payments enable row level security;
+alter table public.ai_quota enable row level security;
+alter table public.user_data enable row level security;
+
+drop policy if exists "abonnement lecture" on public.subscriptions;
+create policy "abonnement lecture" on public.subscriptions
+  for select using (auth.uid() = user_id);
+
+drop policy if exists "paiements lecture" on public.payments;
+create policy "paiements lecture" on public.payments
+  for select using (auth.uid() = user_id);
+
+drop policy if exists "donnees lecture" on public.user_data;
+create policy "donnees lecture" on public.user_data
+  for select using (auth.uid() = user_id);
+-- ai_quota : aucune politique → inaccessible hors service_role.
+
+-- Consommation atomique de plusieurs quotas (jour + mois, appareil + IP).
+-- Refuse si UN des compteurs dépasserait sa limite ; sinon incrémente tout.
+create or replace function public.consume_ai_quota(
+  p_cles text[],
+  p_limites integer[],
+  p_expirations date[],
+  p_cout integer
+)
+returns table (ok boolean, restant integer)
+language plpgsql
+security definer
+set search_path = public
+as $$
+declare
+  i integer;
+  courant integer;
+  minimum integer := null;
+begin
+  if p_cout < 1 then
+    raise exception 'cout invalide';
+  end if;
+
+  for i in 1 .. coalesce(array_length(p_cles, 1), 0) loop
+    insert into ai_quota (cle, compte, expire_le)
+    values (p_cles[i], 0, p_expirations[i])
+    on conflict (cle) do nothing;
+  end loop;
+
+  -- Verrouillage dans un ordre stable pour éviter les interblocages.
+  perform 1 from ai_quota where cle = any (p_cles) order by cle for update;
+
+  for i in 1 .. coalesce(array_length(p_cles, 1), 0) loop
+    select compte into courant from ai_quota where cle = p_cles[i];
+    if courant + p_cout > p_limites[i] then
+      ok := false;
+      restant := greatest(0, p_limites[i] - courant);
+      return next;
+      return;
+    end if;
+    minimum := least(coalesce(minimum, p_limites[i] - courant - p_cout), p_limites[i] - courant - p_cout);
+  end loop;
+
+  update ai_quota set compte = compte + p_cout where cle = any (p_cles);
+  ok := true;
+  restant := greatest(0, coalesce(minimum, 0));
+  return next;
+end;
+$$;
+
+-- Applique un paiement confirmé : idempotent (un webhook rejoué ne prolonge
+-- pas deux fois), vérifie le montant, prolonge le pass à partir de sa date
+-- de fin si elle est dans le futur.
+create or replace function public.apply_payment(
+  p_payment_id uuid,
+  p_session_ref text,
+  p_montant integer,
+  p_devise text
+)
+returns timestamptz
+language plpgsql
+security definer
+set search_path = public
+as $$
+declare
+  paiement payments%rowtype;
+  depart timestamptz;
+  fin timestamptz;
+begin
+  select * into paiement from payments where id = p_payment_id for update;
+  if not found then
+    raise exception 'paiement introuvable';
+  end if;
+
+  if paiement.statut = 'paye' then
+    select actif_jusqu_au into fin from subscriptions where user_id = paiement.user_id;
+    return fin;
+  end if;
+
+  if p_montant < paiement.montant or upper(p_devise) <> upper(paiement.devise) then
+    raise exception 'montant ou devise incorrects';
+  end if;
+  if paiement.session_ref is not null and p_session_ref is not null
+     and paiement.session_ref <> p_session_ref then
+    raise exception 'session de paiement incoherente';
+  end if;
+
+  update payments
+  set statut = 'paye', paye_le = now(), session_ref = coalesce(session_ref, p_session_ref)
+  where id = paiement.id;
+
+  select greatest(actif_jusqu_au, now()) into depart
+  from subscriptions where user_id = paiement.user_id for update;
+  fin := coalesce(depart, now()) + make_interval(days => paiement.jours);
+
+  insert into subscriptions (user_id, plan, actif_jusqu_au)
+  values (paiement.user_id, 'premium', fin)
+  on conflict (user_id) do update
+    set actif_jusqu_au = excluded.actif_jusqu_au, plan = 'premium', updated_at = now();
+
+  return fin;
+end;
+$$;
+
+revoke all on function public.consume_ai_quota(text[], integer[], date[], integer) from public, anon, authenticated;
+revoke all on function public.apply_payment(uuid, text, integer, text) from public, anon, authenticated;
+grant execute on function public.consume_ai_quota(text[], integer[], date[], integer) to service_role;
+grant execute on function public.apply_payment(uuid, text, integer, text) to service_role;
+
+-- Nettoyage des compteurs expirés (à planifier avec pg_cron, ou à la main) :
+--   delete from public.ai_quota where expire_le < current_date;
 
 -- ---------------------------------------------------------------------------
 -- Vue de lecture agrégée (facultative)

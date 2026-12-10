@@ -112,6 +112,7 @@ La distance réelle est 70 km et l’échelle de la carte est 1:1 000 000. Alors
 
 $$
 \frac{7000000}{1000000}=7 \text{ cm}.
+$$
 :::
 
 ## Mouvement uniforme

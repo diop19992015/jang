@@ -15,8 +15,7 @@ indices:
 
 Pendant des années, le vieux Karim n'a rien dit. Il marchait au bout du village, le bâton à la main, et les enfants le croyaient muet. Un soir de harmattan, pourtant, il se leva au milieu de la palabre et parla. Il raconta la sécheresse de 1963, la mule qui avait crevé, la caravane revenue à moitié. Il raconta aussi les rires, les jeux sous le baobab, la jeune fille qui refusa de partir. Les hommes se taisaient, non pas qu'il fût éloquent, mais parce que chaque phrase rouvrait une porte fermée. Quand il s'assit enfin, le feu n'était plus qu'une braise. Karim n'avait pas seulement raconté : il avait rendu aux gens leur passé, comme on rend un objet prêté. Depuis, on ne disait plus « le vieux muet » ; on disait « celui qui parle pour nous ».
 
-(Après le rôle du griot dans la tradition mandingue.)
-
+(Texte d'entraînement inspiré du rôle du griot dans la tradition mandingue, rédigé pour l'exercice : ce n'est pas une citation authentique.)
 Consigne : vous ferez de ce texte un commentaire composé. Vous pourrez montrer comment, par le contraste du silence et de la parole et par la focalisation du groupe sur un personnage, l'auteur fait du récit une réappropriation collective de la mémoire.
 
 **Exercice B — Dissertation.**

@@ -15,8 +15,7 @@ indices:
 
 Le mot d'ordre, le poète le refuse : il n'écrit pas pour commander, mais pour nommer. Or nommer, c'est déjà agir. Nommer la faim, c'est obliger ceux qui ne la voient pas à la voir. Nommer la rivière perdue, c'est la rappeler à la mémoire des habitants. Le poète ne guérit pas, il éveille. Sa force n'est pas celle du médecin ni celle du soldat : c'est celle du témoin qui refuse l'oubli. À défaut de changer les choses, il change le regard posé sur elles ; et souvent c'est par le regard que les choses commencent à changer. C'est pourquoi les dictatures emprisonnent d'abord les poètes : elles savent qu'une image retenue en mémoire vaut parfois mieux qu'un discours, et qu'un vers appris par cœur ne se confisque pas.
 
-(Après le rôle du poète chez Victor Hugo et Aimé Césaire.)
-
+(Texte d'entraînement inspiré du rôle du poète chez Victor Hugo et Aimé Césaire, rédigé pour l'exercice : ce n'est pas une citation authentique.)
 1. Résume ce texte en **90 mots** (marge de 10 mots de plus ou de moins). *(10 pts)*
 2. Discussion : « Le poète ne sert à rien en période de crise. » Vous discuterez cette affirmation en montrant d'abord en quoi la poésie paraît impuissante devant la crise, ensuite ce qu'elle apporte alors aux hommes, avant de donner votre point de vue. *(10 pts)*
 

@@ -24,6 +24,11 @@ const SIZE = 56;
 const EDGE = 16;
 const MOBILE_NAV_SPACE = 78;
 
+/** Décalage vertical ajouté sur téléphone ; les positions sont mémorisées sans lui. */
+function navOffset(isMobile: boolean) {
+  return isMobile ? MOBILE_NAV_SPACE - 16 : 0;
+}
+
 interface BubbleProps {
   id: "ai" | "notes";
   label: string;
@@ -55,9 +60,11 @@ function Bubble({ id, label, badge, open, onClick, icon }: BubbleProps) {
       const left =
         position.side === "right" ? window.innerWidth - SIZE - EDGE : EDGE;
       const minBottom = isMobile ? MOBILE_NAV_SPACE : 16;
+      // Sur téléphone, on décale toutes les bulles de la hauteur de la barre
+      // du bas (au lieu de les plaquer au même minimum, ce qui les superposait).
       return {
         left,
-        bottom: Math.max(minBottom, position.bottom),
+        bottom: Math.max(minBottom, position.bottom + navOffset(isMobile)),
       };
     },
     [isMobile],
@@ -113,7 +120,7 @@ function Bubble({ id, label, badge, open, onClick, icon }: BubbleProps) {
       current.left + SIZE / 2 < window.innerWidth / 2 ? "left" : "right";
     const next: BubblePosition = {
       side,
-      bottom: Math.round(current.bottom),
+      bottom: Math.round(current.bottom - navOffset(isMobile)),
     };
     setBubblePosition(id, next);
     setDragPosition(null);

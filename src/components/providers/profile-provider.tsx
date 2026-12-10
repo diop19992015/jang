@@ -10,7 +10,13 @@ import {
   type ReactNode,
 } from "react";
 
-import { STORAGE_KEYS, readStorage, removeStorage, writeStorage } from "@/lib/storage";
+import {
+  STORAGE_KEYS,
+  STORAGE_SYNCED_EVENT,
+  readStorage,
+  removeStorage,
+  writeStorage,
+} from "@/lib/storage";
 import { examenDuNiveau, type Profile } from "@/lib/types";
 
 interface ProfileContextValue {
@@ -63,12 +69,20 @@ export function ProfileProvider({ children }: { children: ReactNode }) {
   const [ready, setReady] = useState(false);
 
   useEffect(() => {
-    const timer = window.setTimeout(() => {
+    const load = () => {
       const stored = readStorage<unknown>(STORAGE_KEYS.profile, null);
       if (isValidProfile(stored)) setProfile(stored);
+    };
+    const timer = window.setTimeout(() => {
+      load();
       setReady(true);
     }, 0);
-    return () => window.clearTimeout(timer);
+    // Profil récupéré depuis le compte sur un nouvel appareil.
+    window.addEventListener(STORAGE_SYNCED_EVENT, load);
+    return () => {
+      window.clearTimeout(timer);
+      window.removeEventListener(STORAGE_SYNCED_EVENT, load);
+    };
   }, []);
 
   const persist = useCallback((next: Profile | null) => {

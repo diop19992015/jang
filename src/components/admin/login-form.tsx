@@ -7,7 +7,7 @@ import { loginAction } from "@/app/admin/actions";
 import { Button } from "@/components/ui/button";
 import { fr } from "@/lib/i18n/fr";
 
-export function LoginForm({ suite }: { suite: string }) {
+export function LoginForm({ suite, enabled }: { suite: string; enabled: boolean }) {
   const [state, formAction, pending] = useActionState(loginAction, { error: null });
 
   return (
@@ -23,7 +23,6 @@ export function LoginForm({ suite }: { suite: string }) {
           type="email"
           required
           autoComplete="username"
-          defaultValue="auteur@jang.sn"
           className="input"
           aria-invalid={state.error ? true : undefined}
         />
@@ -38,7 +37,6 @@ export function LoginForm({ suite }: { suite: string }) {
           type="password"
           required
           autoComplete="current-password"
-          defaultValue="jang-demo-2026"
           className="input"
         />
       </label>
@@ -49,7 +47,7 @@ export function LoginForm({ suite }: { suite: string }) {
         </p>
       )}
 
-      <Button type="submit" size="md" className="w-full" disabled={pending}>
+      <Button type="submit" size="md" className="w-full" disabled={pending || !enabled}>
         {pending ? (
           <Loader2 size={14} className="animate-spin" aria-hidden="true" />
         ) : (
@@ -60,7 +58,7 @@ export function LoginForm({ suite }: { suite: string }) {
 
       <p className="flex items-start gap-1.5 rounded-lg border border-line bg-[var(--surface)] px-3 py-2 text-[0.68rem] leading-relaxed text-ink-muted">
         <ShieldCheck size={12} className="mt-0.5 shrink-0" aria-hidden="true" />
-        {fr.admin.demo}
+        {enabled ? fr.admin.securite : fr.admin.ferme}
       </p>
     </form>
   );

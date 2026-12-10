@@ -11,7 +11,7 @@ import {
   type ReactNode,
 } from "react";
 
-import { STORAGE_KEYS, readStorage, writeStorage } from "@/lib/storage";
+import { STORAGE_KEYS, STORAGE_SYNCED_EVENT, readStorage, writeStorage } from "@/lib/storage";
 import { uid } from "@/lib/utils";
 import type { Note, NoteCouleur } from "@/lib/types";
 
@@ -104,10 +104,15 @@ export function NotesProvider({ children }: { children: ReactNode }) {
         /* ignore */
       }
     };
+    const onSynced = () => {
+      setNotes(readStorage<unknown[]>(key, []).filter(isValidNote));
+    };
     window.addEventListener("storage", onStorage);
+    window.addEventListener(STORAGE_SYNCED_EVENT, onSynced);
     return () => {
       window.clearTimeout(timer);
       window.removeEventListener("storage", onStorage);
+      window.removeEventListener(STORAGE_SYNCED_EVENT, onSynced);
     };
   }, []);
 
@@ -161,6 +166,9 @@ export function NotesProvider({ children }: { children: ReactNode }) {
   );
 
   const deleteNote = useCallback((id: string) => {
+    // Pierre tombale : la suppression se propage aux autres appareils.
+    const supprimees = readStorage<Record<string, string>>(STORAGE_KEYS.notesSupprimees, {});
+    writeStorage(STORAGE_KEYS.notesSupprimees, { ...supprimees, [id]: new Date().toISOString() });
     setNotes((current) => current.filter((note) => note.id !== id));
     setActiveId((current) => (current === id ? null : current));
   }, []);

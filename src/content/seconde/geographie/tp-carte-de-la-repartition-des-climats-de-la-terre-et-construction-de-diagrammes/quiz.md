@@ -16,7 +16,7 @@ Quelles sont les deux grandeurs représentées dans un diagramme ombrothermique 
 
 ## Question
 
-Quelle règle règle les échelles d’un diagramme ombrothermique ?
+Quelle règle fixe les échelles d’un diagramme ombrothermique ?
 
 - [x] 20 mm de pluies correspondent à 10 °C (T × 2)
 - [ ] 10 mm correspondent à 20 °C

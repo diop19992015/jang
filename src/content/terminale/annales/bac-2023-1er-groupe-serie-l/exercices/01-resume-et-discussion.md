@@ -15,8 +15,7 @@ indices:
 
 On reproche aux écrans de nous avoir désappris à lire longuement. C'est vrai, sans doute : l'œil glisse, le pouce monte, la phrase s'arrête avant d'avoir commencé. Mais le livre n'a jamais été seul. Il y eut d'abord la voix, puis le rouleau, puis le codex, et aujourd'hui l'archive numérique. Chaque support a été accusé de tuer le précédent, et chaque fois la lecture a survécu, changée. Ce qui fait la lecture, ce n'est pas le papier : c'est l'attention qu'un esprit consent à donner à un autre esprit. C'est un pari sur l'autre, un temps volé au flux des affaires. Aussi ne faut-il pas pleurer le papier, mais défendre l'attention. Car un peuple qui perd l'attention perd la mémoire, et un peuple qui perd la mémoire se laisse raconter son histoire par d'autres.
 
-(Après Maryanne Wolf, *Lire, c'est courir les risques*, et l'esprit de Marcotte.)
-
+(Texte d'entraînement inspiré de Maryanne Wolf, *Lire, c'est courir les risques*, et l'esprit de Marcotte, rédigé pour l'exercice : ce n'est pas une citation authentique.)
 1. Résume ce texte en **100 mots** (marge de 10 mots de plus ou de moins). *(10 pts)*
 2. Discussion : « L'écriture a tué la mémoire. » Vous discuterez cette affirmation en montrant d'abord ce que l'écriture a apporté à la mémoire, ensuite ce qu'elle lui a fait perdre, avant de donner votre point de vue. *(10 pts)*
 

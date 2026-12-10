@@ -354,7 +354,7 @@ export function LandingPage() {
               </span>
               <span className="inline-flex items-center gap-1.5">
                 <ShieldCheck size={13} className="text-[var(--accent)]" aria-hidden="true" />
-                {fr.commun.demo} · {totalChapitres} {fr.commun.chapitres}
+                {totalChapitres} {fr.commun.chapitres}
               </span>
             </div>
           </div>
@@ -375,7 +375,6 @@ export function LandingPage() {
                     <p className="font-display text-[0.95rem] font-semibold text-ink">Dérivation</p>
                   </div>
                 </div>
-                <Badge tone="demo">{fr.commun.demo}</Badge>
               </div>
 
               <div className="mt-4 rounded-2xl border border-[var(--border-accent)] bg-[var(--accent-soft)] px-4 py-3">
@@ -762,9 +761,6 @@ export function LandingPage() {
         <Reveal>
           <div className="glass-strong relative overflow-hidden rounded-[2rem] px-6 py-12 text-center sm:px-12 sm:py-16">
             <div className="pointer-events-none absolute -top-24 left-1/2 h-64 w-[36rem] -translate-x-1/2 rounded-full bg-[radial-gradient(closest-side,var(--accent-glow),transparent)] opacity-70 blur-2xl" />
-            <Badge tone="demo" className="relative">
-              {fr.commun.demo}
-            </Badge>
             <h2 className="relative mx-auto mt-5 max-w-2xl font-display text-[clamp(1.7rem,1.2rem+2.4vw,2.8rem)] font-semibold leading-[1.08] text-ink">
               {fr.accueil.ctaTitle}
             </h2>

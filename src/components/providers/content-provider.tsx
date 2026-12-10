@@ -5,7 +5,7 @@ import { createContext, useContext, useMemo, type ReactNode } from "react";
 import type {
   ChapterMeta,
   ContentIndex,
-  Exercice,
+  ExerciceMeta,
   MatiereId,
   NiveauId,
   Profile,
@@ -14,16 +14,16 @@ import type {
 
 interface ContentContextValue {
   chapitres: ChapterMeta[];
-  exercices: Exercice[];
+  exercices: ExerciceMeta[];
   getChapitre: (id: string | null) => ChapterMeta | null;
-  getExercice: (id: string | null) => Exercice | null;
+  getExercice: (id: string | null) => ExerciceMeta | null;
   chapitresPour: (options: {
     niveau?: NiveauId | null;
     serie?: SerieId | null;
     matiere?: MatiereId | null;
   }) => ChapterMeta[];
   chapitresProfil: (profile: Profile | null) => ChapterMeta[];
-  exercicesPourProfil: (profile: Profile | null) => Exercice[];
+  exercicesPourProfil: (profile: Profile | null) => ExerciceMeta[];
 }
 
 const ContentContext = createContext<ContentContextValue | null>(null);

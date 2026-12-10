@@ -106,7 +106,7 @@ export function DashboardView() {
         </div>
       </section>
 
-      <div className="grid gap-4 lg:grid-cols-[1.35fr_1fr]">
+      <div className="grid grid-cols-1 gap-4 lg:grid-cols-[1.35fr_1fr]">
         {/* Compte à rebours + progression */}
         <GlassCard className="relative overflow-hidden p-5 sm:p-6">
           <div className="pointer-events-none absolute -right-16 -top-16 h-48 w-48 rounded-full bg-[radial-gradient(closest-side,var(--accent-glow),transparent)] opacity-50 blur-2xl" />
@@ -220,7 +220,6 @@ export function DashboardView() {
               <div className="mt-3 flex flex-wrap items-center gap-2">
                 <Badge tone="accent">{fr.matieres[prochain.matiere]}</Badge>
                 <Badge>{fr.chapitre.minutes.replace("{n}", String(prochain.duree))}</Badge>
-                {prochain.demo && <Badge tone="demo">{fr.commun.demo}</Badge>}
                 {progress.statuts[prochain.id] === "en-cours" && (
                   <Badge tone="warning">{fr.statuts["en-cours"]}</Badge>
                 )}
@@ -293,14 +292,14 @@ export function DashboardView() {
       </section>
 
       {/* Notes récentes */}
-      <section className="grid gap-4 lg:grid-cols-[1fr_0.8fr]">
+      <section className="grid grid-cols-1 gap-4 lg:grid-cols-[1fr_0.8fr]">
         <GlassCard className="p-5">
           <div className="flex items-center justify-between">
             <h2 className="flex items-center gap-2 font-display text-[1rem] font-semibold text-ink">
               <NotebookPen size={16} className="text-[var(--accent)]" aria-hidden="true" />
               {fr.tableau.notesRecentes}
             </h2>
-            <Link href="/notes" className="text-[0.72rem] text-[var(--accent)]">
+            <Link href="/notes" className="-my-2 inline-flex min-h-10 items-center px-1 text-[0.72rem] text-[var(--accent)] sm:my-0 sm:min-h-0">
               {fr.actions.toutVoir}
             </Link>
           </div>

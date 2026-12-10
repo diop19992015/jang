@@ -12,6 +12,7 @@ import {
   type ContentIndex,
   type Difficulte,
   type Exercice,
+  type ExerciceMeta,
   type ExerciceType,
   type MatiereId,
   type NiveauId,
@@ -353,12 +354,30 @@ export function getChapitresPour(
   });
 }
 
+export function toExerciceMeta(exercice: Exercice): ExerciceMeta {
+  // eslint-disable-next-line @typescript-eslint/no-unused-vars
+  const { enonce, solution, indices, ...meta } = exercice;
+  return meta;
+}
+
 export function getContentIndex(): ContentIndex {
   const chapitres = getChapitres();
   return {
     chapitres: chapitres.map(toMeta),
-    exercices: chapitres.flatMap((chapitre) => chapitre.exercices),
+    exercices: chapitres.flatMap((chapitre) => chapitre.exercices.map(toExerciceMeta)),
   };
+}
+
+/** Exercices par identifiant (chargement à la demande). */
+export function getExercicesParIds(ids: string[]): Exercice[] {
+  const wanted = new Set(ids);
+  const out: Exercice[] = [];
+  for (const chapitre of getChapitres()) {
+    for (const exercice of chapitre.exercices) {
+      if (wanted.has(exercice.id)) out.push(exercice);
+    }
+  }
+  return out;
 }
 
 export function getExercicesPour(options: {

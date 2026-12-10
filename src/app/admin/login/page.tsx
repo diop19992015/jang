@@ -4,6 +4,7 @@ import { ArrowLeft } from "lucide-react";
 
 import { LoginForm } from "@/components/admin/login-form";
 import { getAdminSession } from "@/lib/admin/auth";
+import { adminLoginEnabled } from "@/lib/admin/token";
 import { fr } from "@/lib/i18n/fr";
 import { redirect } from "next/navigation";
 
@@ -43,7 +44,7 @@ export default async function AdminLoginPage({
           {fr.admin.subtitle}
         </p>
 
-        <LoginForm suite={target} />
+        <LoginForm suite={target} enabled={adminLoginEnabled()} />
       </div>
 
       <Link

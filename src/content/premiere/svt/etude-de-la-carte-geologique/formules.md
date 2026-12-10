@@ -4,7 +4,7 @@
 | Symbole | Signification |
 | --- | --- |
 | Coloris uniforme | unité géologique (roche + âge) |
-| Courbe fermée fermée | sommet de colline ou fond de cuvette |
+| Courbes fermées concentriques | sommet de colline ou fond de cuvette |
 | Courbes serrées | pente forte |
 | Ligne continue épaisse | faille |
 | Contact régulier entre coloris | strate concordante |

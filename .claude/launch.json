@@ -1,0 +1,15 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "jang-prod-local",
+      "runtimeExecutable": "pwsh",
+      "runtimeArgs": [
+        "-NoProfile",
+        "-Command",
+        "$env:ACCOUNT_SESSION_SECRET='secret-local-factice-uniquement-pour-tester-0123'; $env:AI_PROVIDER='mock'; $env:PAYWALL='on'; npx next start -p 3101"
+      ],
+      "port": 3101
+    }
+  ]
+}

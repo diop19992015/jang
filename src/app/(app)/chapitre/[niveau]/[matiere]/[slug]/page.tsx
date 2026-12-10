@@ -3,6 +3,8 @@ import { notFound } from "next/navigation";
 
 import { ChapterView } from "@/components/chapter/chapter-view";
 import { PageTransition } from "@/components/ui/page-transition";
+import { getViewer } from "@/lib/account/viewer";
+import { chapitrePourDroits } from "@/lib/content/access";
 import { getChapitre, getChapitresPour, toMeta } from "@/lib/content/loader";
 import { fr } from "@/lib/i18n/fr";
 import type { MatiereId, NiveauId, SerieId } from "@/lib/types";
@@ -32,8 +34,12 @@ export default async function ChapitrePage({
 }) {
   const { niveau, matiere, slug } = await params;
   const { onglet } = await searchParams;
-  const chapitre = getChapitre(niveau, matiere, slug);
-  if (!chapitre) notFound();
+  const complet = getChapitre(niveau, matiere, slug);
+  if (!complet) notFound();
+  // Droits calculés côté serveur : un cours premium n'est jamais envoyé au
+  // navigateur d'un non-abonné.
+  const viewer = await getViewer();
+  const chapitre = chapitrePourDroits(complet, viewer.droits);
 
   const onglets = ["resume", "cours", "formules", "exercices", "quiz"] as const;
   const initialTab = onglets.find((item) => item === onglet) ?? "resume";

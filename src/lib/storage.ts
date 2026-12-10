@@ -17,7 +17,16 @@ export const STORAGE_KEYS = {
   aiUsage: `${PREFIX}ai-usage`,
   bubbles: `${PREFIX}bubbles`,
   intro: `${PREFIX}intro`,
+  notesSupprimees: `${PREFIX}notes-supprimees`,
 } as const;
+
+/** Clés synchronisées avec le compte (voir sync-provider). */
+export const SYNCED_KEYS = [STORAGE_KEYS.progress, STORAGE_KEYS.notes, STORAGE_KEYS.profile] as const;
+
+/** Émis après chaque écriture locale d'une clé synchronisée. */
+export const STORAGE_WRITE_EVENT = "jang:storage-write";
+/** Émis quand la synchronisation a remplacé des données locales : relire. */
+export const STORAGE_SYNCED_EVENT = "jang:storage-synced";
 
 export function readStorage<T>(key: string, fallback: T): T {
   if (typeof window === "undefined") return fallback;
@@ -34,6 +43,9 @@ export function writeStorage(key: string, value: unknown): boolean {
   if (typeof window === "undefined") return false;
   try {
     window.localStorage.setItem(key, JSON.stringify(value));
+    if ((SYNCED_KEYS as readonly string[]).includes(key)) {
+      window.dispatchEvent(new CustomEvent(STORAGE_WRITE_EVENT, { detail: key }));
+    }
     return true;
   } catch {
     return false;

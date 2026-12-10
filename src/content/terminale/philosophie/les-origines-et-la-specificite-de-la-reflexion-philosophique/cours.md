@@ -104,7 +104,7 @@ Le mythe **narre** (*mythein* : raconter), la philosophie **démontre**. Pour Cl
 
 La science explique par des **lois vérifiées** ; la philosophie interroge les **fondements** : qu’est-ce qu’une preuve ? La science est-elle le seul savoir valide ?
 
-:::exemple La science pose-elle elle-même ses fondements ?
+:::exemple La science pose-t-elle elle-même ses fondements ?
 Quand Einstein conteste la mécanique newtonienne, il ne le fait pas seulement avec une expérience : il propose un **nouveau regard** sur l’espace et le temps. La philosophie de la science (Bachelard, Popper, Kuhn) étudie ces ruptures : la science avance par **révolutions**, et la philosophie pense ces révolutions.
 :::
 

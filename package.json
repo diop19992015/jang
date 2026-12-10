@@ -8,9 +8,11 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
+    "test": "tsx --test \"src/lib/**/*.test.ts\"",
     "test:ai": "tsx --test \"src/lib/ai/**/*.test.ts\"",
     "ai:smoke": "node scripts/ai-smoke.mjs",
-    "content:check": "node scripts/check-content.mjs"
+    "content:check": "node scripts/check-content.mjs",
+    "content:audit": "node scripts/audit-contenu.mjs"
   },
   "dependencies": {
     "@google/genai": "^2.32.0",

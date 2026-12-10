@@ -1,6 +1,7 @@
 import { NextResponse, type NextRequest } from "next/server";
 
 import { ADMIN_COOKIE, verifyAdminToken } from "@/lib/admin/token";
+import { adminDisabled } from "@/lib/env";
 
 /**
  * Protection de l'espace auteur.
@@ -12,6 +13,11 @@ import { ADMIN_COOKIE, verifyAdminToken } from "@/lib/admin/token";
  */
 export function proxy(request: NextRequest) {
   const { pathname, search } = request.nextUrl;
+
+  // Espace auteur fermé sur ce déploiement : on ne révèle même pas la page.
+  if (adminDisabled()) {
+    return new NextResponse("Not found", { status: 404 });
+  }
 
   if (pathname === "/admin/login") {
     return NextResponse.next();

@@ -1,30 +1,28 @@
 import { createHmac, randomUUID, timingSafeEqual } from "node:crypto";
 
+import { requireSecret } from "@/lib/env";
+
 /**
  * Session élève anonyme.
  *
- * L'application n'a pas encore de comptes Supabase : plutôt que d'envoyer un
- * e-mail ou un identifiant personnel au fournisseur d'IA, la route exige une
- * session signée, propre à l'appareil. Le jeton ne contient qu'un identifiant
- * aléatoire et une date d'expiration, signés en HMAC-SHA256.
+ * Identifiant d'appareil, utilisé pour l'essai sans compte : plutôt que
+ * d'envoyer un e-mail ou un identifiant personnel au fournisseur d'IA, la
+ * route exige une session signée, propre à l'appareil. Le jeton ne contient
+ * qu'un identifiant aléatoire et une date d'expiration, signés en HMAC-SHA256.
  *
- * Branchement Supabase : remplacer `readEleveSession` par la lecture de la
- * session serveur (cookie httpOnly Supabase) ; le reste de la route ne change
- * pas.
+ * Un élève connecté a en plus une session de compte (`src/lib/account/session.ts`) ;
+ * son quota et son offre sont alors rattachés au compte, pas à l'appareil.
  */
 
 export const ELEVE_COOKIE = "jang_eleve";
 export const SESSION_SECRET_ENV = "AI_SESSION_SECRET";
 export const SESSION_DAYS = 180;
 
-const DEV_SECRET = "jang-session-dev-a-changer-en-production";
-
 function secret(): string {
-  return (
-    process.env[SESSION_SECRET_ENV] ??
-    process.env.ADMIN_SECRET ??
-    DEV_SECRET
-  );
+  // Fail-closed en production (voir src/lib/env.ts).
+  return requireSecret(SESSION_SECRET_ENV, {
+    devValue: "jang-dev-session-secret-local-uniquement-00",
+  });
 }
 
 function sign(payload: string): string {
@@ -100,8 +98,4 @@ export function sessionCookie(token: string, maxAgeSeconds = SESSION_DAYS * 24 *
 /** Empreinte non réversible utilisée dans les journaux. */
 export function anonymize(id: string): string {
   return createHmac("sha256", secret()).update(id).digest("hex").slice(0, 12);
-}
-
-export function isUsingDevSecret(): boolean {
-  return !process.env[SESSION_SECRET_ENV] && !process.env.ADMIN_SECRET;
 }

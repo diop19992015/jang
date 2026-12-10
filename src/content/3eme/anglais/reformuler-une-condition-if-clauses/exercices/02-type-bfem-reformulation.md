@@ -31,7 +31,7 @@ Le texte suivant est tiré d’un sujet de BFEM.
 
 **1. Reformulation avec *unless*.**
 
-*Unless he gets up early, he misses the school bus.* — *If he does not get up early* devient *Unless he gets up early* : on supprime *if* et la négation *not*, et le verbe repasse à l'affirmatif au présent simple. Le sens « si il ne se lève pas tôt, il rate le bus » est conservé.
+*Unless he gets up early, he misses the school bus.* — *If he does not get up early* devient *Unless he gets up early* : on supprime *if* et la négation *not*, et le verbe repasse à l'affirmatif au présent simple. Le sens « s'il ne se lève pas tôt, il rate le bus » est conservé.
 (1 point : *unless* + présent affirmatif ; 1 point : seconde proposition inchangée.)
 
 **2. Reformulation avec *otherwise*.**

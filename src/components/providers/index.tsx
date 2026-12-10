@@ -2,6 +2,7 @@
 
 import { useEffect, type ReactNode } from "react";
 
+import { AccountProvider } from "@/components/providers/account-provider";
 import { AiProvider } from "@/components/providers/ai-provider";
 import { NotesProvider } from "@/components/providers/notes-provider";
 import { ProfileProvider } from "@/components/providers/profile-provider";
@@ -33,12 +34,14 @@ export function AppProviders({ children }: { children: ReactNode }) {
         <ProfileProvider>
           <ProgressProvider>
             <NotesProvider>
-              <AiProvider>
-                {children}
-                <Toaster />
-                <ServiceWorker />
-                <SmoothScroll />
-              </AiProvider>
+              <AccountProvider>
+                <AiProvider>
+                  {children}
+                  <Toaster />
+                  <ServiceWorker />
+                  <SmoothScroll />
+                </AiProvider>
+              </AccountProvider>
             </NotesProvider>
           </ProgressProvider>
         </ProfileProvider>

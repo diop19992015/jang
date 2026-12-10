@@ -23,7 +23,7 @@ Quels sont les points invariants d’une symétrie orthogonale d’axe $(\Delta)
 - [ ] Aucun point
 - [ ] Les points situés à distance 1 de $(\Delta)$
 
-> Dans une symétrie orthogonale, un point $M$ est fixe si et seulement si il appartient à l’axe : $T(M) = M \iff M \in (\Delta)$. C’est la différence avec la symétrie centrale, qui n’a qu’un seul point fixe.
+> Dans une symétrie orthogonale, un point $M$ est fixe si et seulement s’il appartient à l’axe : $T(M) = M \iff M \in (\Delta)$. C’est la différence avec la symétrie centrale, qui n’a qu’un seul point fixe.
 
 ## Question
 

@@ -64,7 +64,6 @@ export default async function FicheResumePage({
                 {fr.niveaux[chapitre.niveau]}
                 {chapitre.series.length ? ` · ${chapitre.series.join(" / ")}` : ""}
               </Badge>
-              {chapitre.demo && <Badge tone="demo">{fr.commun.demo}</Badge>}
             </div>
           </div>
 

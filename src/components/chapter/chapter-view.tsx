@@ -19,6 +19,7 @@ import {
   Target,
 } from "lucide-react";
 
+import { PremiumLock } from "@/components/billing/premium-lock";
 import { ExerciseCard } from "@/components/chapter/exercise-card";
 import { QuizRunner } from "@/components/chapter/quiz-runner";
 import { DirectiveBlocks } from "@/components/markdown/directives";
@@ -183,7 +184,6 @@ export function ChapterView({
             <div className="flex flex-wrap items-center gap-1.5">
               <Badge tone="accent">{fr.matieres[chapitre.matiere]}</Badge>
               <Badge>{fr.niveaux[chapitre.niveau]}{chapitre.series.length ? ` · ${chapitre.series.join(" / ")}` : ""}</Badge>
-              {chapitre.demo && <Badge tone="demo">{fr.commun.demo}</Badge>}
               {chapitre.enPreparation && (
                 <Badge tone="warning">{fr.matiere.enPreparation}</Badge>
               )}
@@ -269,7 +269,7 @@ export function ChapterView({
                 }}
                 aria-pressed={statut === option}
                 className={cn(
-                  "rounded-full border px-2.5 py-1 text-[0.68rem] transition-colors",
+                  "min-h-10 rounded-full border px-3 py-1 text-[0.68rem] transition-colors sm:min-h-0 sm:px-2.5",
                   statut === option
                     ? "border-[var(--border-accent)] bg-[var(--accent-soft)] text-[var(--accent)]"
                     : "border-line text-ink-muted hover:text-ink",
@@ -299,7 +299,7 @@ export function ChapterView({
                 disabled={item.disabled}
                 onClick={() => setTab(item.id)}
                 className={cn(
-                  "inline-flex items-center gap-1.5 rounded-xl px-3 py-1.5 text-[0.78rem] font-medium transition-colors",
+                  "inline-flex min-h-10 items-center gap-1.5 rounded-xl px-3 py-1.5 text-[0.78rem] font-medium transition-colors sm:min-h-0",
                   actif
                     ? "bg-[var(--accent-soft)] text-[var(--accent)]"
                     : "text-ink-muted hover:bg-[var(--surface)] hover:text-ink",
@@ -329,7 +329,7 @@ export function ChapterView({
                 key={section.id}
                 href={`#${section.id}`}
                 className={cn(
-                  "inline-flex shrink-0 items-center gap-1 rounded-full border px-2 py-1 text-[0.68rem] whitespace-nowrap transition-colors",
+                  "inline-flex min-h-10 shrink-0 items-center gap-1 rounded-full border px-3 py-1 text-[0.68rem] whitespace-nowrap transition-colors sm:min-h-0 sm:px-2",
                   activeSection === section.id
                     ? "border-[var(--border-accent)] bg-[var(--accent-soft)] text-[var(--accent)]"
                     : "border-line text-ink-muted hover:text-ink",
@@ -392,7 +392,27 @@ export function ChapterView({
           {/* COURS */}
           {tab === "cours" && (
             <section role="tabpanel" id="panneau-cours" aria-labelledby="onglet-cours">
-              {sections.length === 0 && !chapitre.cours ? (
+              {chapitre.coursVerrouille ? (
+                <div className="space-y-4">
+                  {chapitre.objectifs.length > 0 && (
+                    <GlassCard className="p-4 sm:p-5">
+                      <p className="mb-2 flex items-center gap-1.5 text-[0.6rem] font-semibold uppercase tracking-[0.16em] text-ink-muted">
+                        <Target size={11} aria-hidden="true" />
+                        {fr.chapitre.objectifs}
+                      </p>
+                      <ul className="grid gap-1 sm:grid-cols-2">
+                        {chapitre.objectifs.map((objectif) => (
+                          <li key={objectif} className="flex gap-1.5 text-[0.76rem] leading-snug text-ink-soft">
+                            <Check size={11} className="mt-0.5 shrink-0 text-[var(--accent)]" aria-hidden="true" />
+                            {objectif}
+                          </li>
+                        ))}
+                      </ul>
+                    </GlassCard>
+                  )}
+                  <PremiumLock />
+                </div>
+              ) : sections.length === 0 && !chapitre.cours ? (
                 <p className="text-[0.84rem] text-ink-muted">{fr.commun.aucuneDonnee}</p>
               ) : (
                 <div className="space-y-4">
@@ -432,7 +452,7 @@ export function ChapterView({
                           <button
                             type="button"
                             onClick={() => demanderIaSection(section.title)}
-                            className="inline-flex shrink-0 items-center gap-1 rounded-full border border-line px-2 py-0.5 text-[0.64rem] text-ink-muted transition-colors hover:border-[var(--border-accent)] hover:text-[var(--accent)] no-print"
+                            className="inline-flex min-h-9 shrink-0 items-center gap-1 rounded-full border border-line px-3 py-0.5 text-[0.64rem] sm:min-h-0 sm:px-2 text-ink-muted transition-colors hover:border-[var(--border-accent)] hover:text-[var(--accent)] no-print"
                             title={fr.chapitre.iaSurSection}
                           >
                             <Sparkles size={10} aria-hidden="true" />
@@ -555,7 +575,7 @@ export function ChapterView({
                     <a
                       href={`#${section.id}`}
                       className={cn(
-                        "flex items-start gap-1.5 rounded-lg px-1.5 py-1 text-[0.72rem] transition-colors",
+                        "flex items-start gap-1.5 rounded-lg px-1.5 py-2.5 text-[0.72rem] transition-colors sm:py-1",
                         activeSection === section.id
                           ? "bg-[var(--accent-soft)] text-[var(--accent)]"
                           : "text-ink-muted hover:text-ink",

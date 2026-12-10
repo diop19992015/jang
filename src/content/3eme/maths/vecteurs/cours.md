@@ -154,7 +154,7 @@ Si $\lambda \neq 0$, les vecteurs $\vec{u}$ et $\lambda\vec{u}$ ont la même dir
 ## Milieux et points alignés
 
 :::formule Points alignés et milieu
-Le point $M$ appartient à la droite $(AB)$ si et seulement si il existe un nombre $\lambda$ tel que :
+Le point $M$ appartient à la droite $(AB)$ si et seulement s'il existe un nombre $\lambda$ tel que :
 $$
 \overrightarrow{AM} = \lambda \overrightarrow{AB}
 $$

@@ -1,10 +1,14 @@
 "use server";
 
 import { revalidatePath } from "next/cache";
+import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 
 import { closeAdminSession, openAdminSession, requireAdmin } from "@/lib/admin/auth";
 import { verifyCredentials } from "@/lib/admin/token";
+import { loginAttempts } from "@/lib/admin/attempts";
+import { clientIp } from "@/lib/server/ip";
+import { fr } from "@/lib/i18n/fr";
 import {
   ContentError,
   buildFrontmatter,
@@ -43,12 +47,20 @@ export async function loginAction(
   const password = String(formData.get("password") ?? "");
   const suite = String(formData.get("suite") ?? "/admin");
 
-  if (!verifyCredentials(email, password)) {
-    return { error: "Identifiants incorrects." };
+  // Limite les essais par adresse IP (défense contre la force brute).
+  const ip = clientIp(await headers());
+  if (!loginAttempts.allowed(ip)) {
+    return { error: fr.admin.tropDeTentatives };
   }
 
+  if (!verifyCredentials(email, password)) {
+    loginAttempts.fail(ip);
+    return { error: fr.admin.erreur };
+  }
+  loginAttempts.succeed(ip);
+
   await openAdminSession(email.trim().toLowerCase());
-  redirect(suite.startsWith("/admin") ? suite : "/admin");
+  redirect(/^\/admin(\/|$|\?)/.test(suite) ? suite : "/admin");
 }
 
 export async function logoutAction(): Promise<void> {

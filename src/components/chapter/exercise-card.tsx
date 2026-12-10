@@ -10,6 +10,7 @@ import {
   Sparkles,
 } from "lucide-react";
 
+import { PremiumLock } from "@/components/billing/premium-lock";
 import { Markdown } from "@/components/markdown/markdown";
 import { useAi } from "@/components/providers/ai-provider";
 import { useUi } from "@/components/providers/ui-provider";
@@ -58,7 +59,6 @@ export function ExerciseCard({
               </span>
             )}
             <h3 className="font-display text-[0.98rem] font-semibold text-ink">{exercice.titre}</h3>
-            {exercice.demo && <Badge tone="demo">{fr.commun.demo}</Badge>}
           </div>
           <div className="mt-1.5 flex flex-wrap items-center gap-1.5">
             <Badge tone={exercice.type === "bac" || exercice.type === "bfem" ? "accent" : "neutral"}>
@@ -85,7 +85,7 @@ export function ExerciseCard({
               type="button"
               onClick={() => setIndicesVisibles((current) => Math.min(exercice.indices.length, current + 1))}
               disabled={indicesVisibles >= exercice.indices.length}
-              className="inline-flex items-center gap-1.5 rounded-full border border-line px-2.5 py-1 text-[0.7rem] text-ink-soft transition-colors hover:border-line-strong hover:text-ink disabled:opacity-40"
+              className="inline-flex min-h-10 items-center gap-1.5 rounded-full border border-line px-3 py-1 text-[0.7rem] sm:min-h-0 sm:px-2.5 text-ink-soft transition-colors hover:border-line-strong hover:text-ink disabled:opacity-40"
             >
               <Lightbulb size={12} aria-hidden="true" />
               {fr.actions.demanderIndice}
@@ -98,7 +98,7 @@ export function ExerciseCard({
             <button
               type="button"
               onClick={() => poserQuestion(true)}
-              className="inline-flex items-center gap-1.5 rounded-full border border-line px-2.5 py-1 text-[0.7rem] text-[var(--accent)] transition-colors hover:border-[var(--border-accent)]"
+              className="inline-flex min-h-10 items-center gap-1.5 rounded-full border border-line px-3 py-1 text-[0.7rem] sm:min-h-0 sm:px-2.5 text-[var(--accent)] transition-colors hover:border-[var(--border-accent)]"
             >
               <Sparkles size={12} aria-hidden="true" />
               {fr.exercices.correctionIa}
@@ -129,7 +129,7 @@ export function ExerciseCard({
           onClick={() => setSolutionVisible((current) => !current)}
           aria-expanded={solutionVisible}
           className={cn(
-            "inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[0.74rem] font-medium transition-colors",
+            "inline-flex min-h-10 items-center gap-1.5 rounded-full px-3.5 py-1.5 text-[0.74rem] font-medium transition-colors sm:min-h-0 sm:px-3",
             solutionVisible
               ? "border border-line text-ink-soft hover:text-ink"
               : "bg-[var(--accent-strong)] text-[var(--accent-contrast)]",
@@ -140,7 +140,15 @@ export function ExerciseCard({
           {!solutionVisible && <ChevronDown size={12} aria-hidden="true" />}
         </button>
 
-        {solutionVisible && (
+        {solutionVisible && exercice.solutionVerrouillee && (
+          <PremiumLock
+            className="mt-3"
+            titre={fr.premium.corrige}
+            texte={fr.premium.corrigeTexte}
+          />
+        )}
+
+        {solutionVisible && !exercice.solutionVerrouillee && (
           <div className="mt-3 rounded-xl border border-emerald-400/25 bg-emerald-400/[0.05] px-3.5 py-2.5">
             <p className="mb-1.5 text-[0.62rem] font-semibold uppercase tracking-[0.14em] text-emerald-300">
               {fr.exercices.solution}

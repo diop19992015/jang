@@ -219,7 +219,7 @@ export function SettingsView() {
         }
       />
 
-      <div className="grid gap-4 lg:grid-cols-2">
+      <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
         <Section
           icon={<Palette size={17} aria-hidden="true" />}
           title={fr.reglages.apparence}
@@ -421,7 +421,6 @@ export function SettingsView() {
           icon={<Database size={17} aria-hidden="true" />}
           title={fr.reglages.compte}
           description={fr.reglages.donneesAide}
-          action={<Badge tone="demo">{fr.reglages.compteDemo}</Badge>}
         >
           <div className="space-y-3">
             <div className="grid grid-cols-2 gap-2">

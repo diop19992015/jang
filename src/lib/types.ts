@@ -182,7 +182,12 @@ export interface Exercice {
   type: ExerciceType;
   annee?: number;
   demo: boolean;
+  /** Corrigé réservé aux abonnés : `solution` est vide côté navigateur. */
+  solutionVerrouillee?: boolean;
 }
+
+/** Exercice sans énoncé ni corrigé : ce qui part dans l'index global. */
+export type ExerciceMeta = Omit<Exercice, "enonce" | "solution" | "indices">;
 
 export interface QuizQuestion {
   id: string;
@@ -194,16 +199,23 @@ export interface QuizQuestion {
 
 export interface Chapitre extends ChapterMeta {
   resume: string;
+  /** Vide si `coursVerrouille` (réservé aux abonnés). */
   cours: string;
+  coursVerrouille?: boolean;
   formules: string;
   exercices: Exercice[];
   quiz: QuizQuestion[];
 }
 
-/** Index léger envoyé au client (recherche, palette, exercices). */
+/**
+ * Index léger envoyé au client (recherche, palette, exercices).
+ * Les énoncés et corrigés n'y sont PAS : ils se chargent à la demande
+ * (`/api/exercices`), ce qui allège le premier chargement de ~7 Mo et
+ * empêche de lire les corrigés premium dans le code de la page.
+ */
 export interface ContentIndex {
   chapitres: ChapterMeta[];
-  exercices: Exercice[];
+  exercices: ExerciceMeta[];
 }
 
 export interface Profile {

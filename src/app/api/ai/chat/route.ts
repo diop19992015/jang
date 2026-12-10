@@ -1,7 +1,9 @@
 ﻿import { geminiSansCle, resolveProvider } from "@/lib/ai";
 import { buildContextBlock, extractCourseExcerpt } from "@/lib/ai/context";
 import { AiError, toAiError } from "@/lib/ai/errors";
-import { dailyLimit, MemoryLimiter } from "@/lib/ai/limiter";
+import { coutMessage, InFlightGuard, quotaEntries } from "@/lib/ai/quota";
+import { readAccountSession } from "@/lib/account/session";
+import { viewerFromAccount, type Viewer } from "@/lib/account/viewer";
 import type { AiProvider, AiProviderRequest, AiUsage } from "@/lib/ai/provider";
 import {
   MAX_IMAGE_BYTES,
@@ -10,19 +12,43 @@ import {
   parseDataUrl,
   type ParsedImage,
 } from "@/lib/ai/schema";
-import { anonymize, readEleveSession } from "@/lib/ai/session";
+import { anonymize, readEleveSession, SESSION_SECRET_ENV } from "@/lib/ai/session";
 import { selectProfile } from "@/lib/ai/settings";
 import { openStream, type StreamStart } from "@/lib/ai/stream";
 import { SYSTEM_PROMPT } from "@/lib/ai/system-prompt";
 import { getChapitreById } from "@/lib/content/loader";
+import { requireSecret } from "@/lib/env";
+import { clientIp, hashIp } from "@/lib/server/ip";
+import { getStore, StoreError } from "@/lib/server/store";
 import type { NiveauId, SerieId } from "@/lib/types";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 export const maxDuration = 60;
 
-/** Limites partagées par l'instance (Redis/Supabase en multi-instances). */
-const limiter = new MemoryLimiter(dailyLimit());
+/**
+ * Une réponse à la fois par élève (par instance). Le quota, lui, est en base
+ * (`consume_ai_quota`) : il survit aux redémarrages et ne se contourne pas
+ * en effaçant les cookies.
+ */
+const inFlight = new InFlightGuard();
+
+function ipHashOf(request: Request): string | null {
+  const ip = clientIp(request.headers);
+  if (ip === "inconnue") return null;
+  return hashIp(ip, requireSecret(SESSION_SECRET_ENV, { devValue: "jang-dev-session-secret-local-uniquement-00" }));
+}
+
+function quotaMessage(viewer: Viewer): string {
+  switch (viewer.droits.plan) {
+    case "essai":
+      return "Limite de l'essai atteinte. Crée un compte gratuit (page Compte) pour continuer demain avec plus de messages.";
+    case "gratuit":
+      return "Limite gratuite atteinte. Passe en Premium (page Compte) pour poser plus de questions, ou reviens demain.";
+    default:
+      return "Limite atteinte pour aujourd'hui. Reviens demain, ou continue avec tes fiches de révision.";
+  }
+}
 
 function jsonError(error: AiError, extra: Record<string, unknown> = {}) {
   return Response.json(
@@ -86,26 +112,48 @@ export async function POST(request: Request) {
     images.push(decoded);
   }
 
-  // 3. Quota quotidien et une requête à la fois par élève.
-  const decision = limiter.begin(session.id);
-  if (!decision.ok) {
-    if (decision.reason === "concurrency") {
-      return jsonError(
-        new AiError("concurrency", "Une réponse est déjà en cours. Attends qu'elle se termine.", {
-          status: 429,
-        }),
-        { remaining: decision.remaining },
-      );
-    }
+  // 3. Une requête à la fois, puis quota en base (jour + mois, selon l'offre).
+  const compte = readAccountSession(request);
+  const viewer = await viewerFromAccount(compte);
+  const guardId = compte ? `u:${compte.userId}` : `a:${session.id}`;
+
+  if (!inFlight.begin(guardId)) {
     return jsonError(
-      new AiError(
-        "quota",
-        "Limite quotidienne atteinte. Reviens demain, ou continue avec tes fiches de révision.",
-        { status: 429 },
-      ),
-      { remaining: 0 },
+      new AiError("concurrency", "Une réponse est déjà en cours. Attends qu'elle se termine.", {
+        status: 429,
+      }),
     );
   }
+
+  let decision: { ok: boolean; restant: number };
+  try {
+    decision = await getStore().consumeQuota(
+      quotaEntries({
+        droits: viewer.droits,
+        userId: compte?.userId ?? null,
+        deviceId: session.id,
+        ipHash: compte ? null : ipHashOf(request),
+      }),
+      coutMessage({ images: images.length }),
+    );
+  } catch (caught) {
+    inFlight.end(guardId);
+    const status = caught instanceof StoreError ? caught.status : 503;
+    return jsonError(
+      new AiError("overload", "Service momentanément indisponible. Réessaie dans un instant.", {
+        status: status >= 500 ? 503 : status,
+      }),
+    );
+  }
+
+  if (!decision.ok) {
+    inFlight.end(guardId);
+    return jsonError(new AiError("quota", quotaMessage(viewer), { status: 429 }), {
+      remaining: decision.restant,
+      plan: viewer.droits.plan,
+    });
+  }
+  const remaining = decision.restant;
 
   try {
     // 4. Contexte scolaire reconstruit côté serveur.
@@ -179,7 +227,7 @@ export async function POST(request: Request) {
       // laissait la requête « en cours » à vie et tout le reste renvoyait 429.
       request.signal.removeEventListener("abort", abort);
       clearTimeout(garde);
-      limiter.end(session.id);
+      inFlight.end(guardId);
       const error = toAiError(caught);
       logEvent(session.id, {
         mode: body.mode,
@@ -190,7 +238,7 @@ export async function POST(request: Request) {
         providerStatus: error.providerStatus,
         ms: Date.now() - startedAt,
       });
-      return jsonError(error, { remaining: decision.remaining });
+      return jsonError(error, { remaining });
     }
 
     const encoder = new TextEncoder();
@@ -239,13 +287,13 @@ export async function POST(request: Request) {
         } finally {
           clearTimeout(garde);
           request.signal.removeEventListener("abort", abort);
-          limiter.end(session.id);
+          inFlight.end(guardId);
         }
       },
       cancel() {
         clearTimeout(garde);
         controller.abort();
-        limiter.end(session.id);
+        inFlight.end(guardId);
       },
     });
 
@@ -254,12 +302,13 @@ export async function POST(request: Request) {
         "Content-Type": "text/plain; charset=utf-8",
         "Cache-Control": "no-store, no-transform",
         "x-ai-provider": provider.id,
-        "x-ai-remaining": String(decision.remaining),
+        "x-ai-remaining": String(remaining),
         "x-ai-quality": profile.quality,
+        "x-ai-plan": viewer.droits.plan,
       },
     });
   } catch (caught) {
-    limiter.end(session.id);
+    inFlight.end(guardId);
     const error = toAiError(caught);
     logEvent(session.id, {
       mode: body.mode,
@@ -269,19 +318,38 @@ export async function POST(request: Request) {
       code: error.code,
       ms: Date.now() - startedAt,
     });
-    return jsonError(error, { remaining: decision.remaining });
+    return jsonError(error, { remaining });
   }
 }
 
-export function GET(request: Request) {
+export async function GET(request: Request) {
   const session = readEleveSession(request);
-  const limit = dailyLimit();
+  const compte = readAccountSession(request);
+  const viewer = await viewerFromAccount(compte);
+
+  let remaining = viewer.droits.ia.jour;
+  if (session || compte) {
+    try {
+      remaining = await getStore().peekQuota(
+        quotaEntries({
+          droits: viewer.droits,
+          userId: compte?.userId ?? null,
+          deviceId: session?.id ?? "aucun",
+          ipHash: compte ? null : ipHashOf(request),
+        }),
+      );
+    } catch {
+      /* compteur indisponible : on affiche la limite théorique */
+    }
+  }
 
   return Response.json(
     {
       provider: resolveProvider().id,
-      limite: limit,
-      remaining: session ? limiter.remaining(session.id) : limit,
+      plan: viewer.droits.plan,
+      limite: viewer.droits.ia.jour,
+      limiteMois: viewer.droits.ia.mois,
+      remaining,
       messageMax: MAX_MESSAGE_LENGTH,
       // Diagnostic : Gemini demandé mais non activé (clé absente).
       note: geminiSansCle()

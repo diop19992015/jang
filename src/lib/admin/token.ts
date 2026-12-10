@@ -1,4 +1,6 @@
-import { createHmac, timingSafeEqual } from "node:crypto";
+import { createHash, createHmac, timingSafeEqual } from "node:crypto";
+
+import { adminCredentialsFromEnv, requireSecret } from "@/lib/env";
 
 /**
  * Jeton de session de l'espace auteur.
@@ -13,10 +15,11 @@ export const ADMIN_COOKIE = "jang_admin";
 /** Durée de vie d'une session : 8 heures. */
 export const ADMIN_MAX_AGE = 60 * 60 * 8;
 
-const FALLBACK_SECRET = "jang-demo-secret-a-remplacer-en-production-2026";
-
 function secret(): string {
-  return process.env.ADMIN_SECRET?.trim() || FALLBACK_SECRET;
+  // Fail-closed : en production, une absence de ADMIN_SECRET lève une erreur.
+  return requireSecret("ADMIN_SECRET", {
+    devValue: "jang-dev-admin-secret-local-uniquement-0000",
+  });
 }
 
 function sign(payload: string): string {
@@ -75,16 +78,22 @@ export function verifyAdminToken(token: string | undefined | null): AdminSession
   return { email, expires };
 }
 
-export function adminCredentials(): { email: string; password: string } {
-  return {
-    email: (process.env.ADMIN_EMAIL?.trim() || "auteur@jang.sn").toLowerCase(),
-    password: process.env.ADMIN_PASSWORD?.trim() || "jang-demo-2026",
-  };
+/**
+ * Comparaison à temps constant des identifiants.
+ * Aucun identifiant par défaut : sans ADMIN_EMAIL / ADMIN_PASSWORD, la
+ * connexion est refusée.
+ */
+export function verifyCredentials(email: string, password: string): boolean {
+  const expected = adminCredentialsFromEnv();
+  if (!expected) return false;
+  const digest = (value: string) => createHash("sha256").update(value, "utf8").digest();
+  // Hacher avant comparaison : longueurs égales, pas de fuite de longueur.
+  const sameEmail = timingSafeEqual(digest(email.trim().toLowerCase()), digest(expected.email));
+  const samePassword = timingSafeEqual(digest(password), digest(expected.password));
+  return sameEmail && samePassword;
 }
 
-/** Comparaison à temps constant du mot de passe. */
-export function verifyCredentials(email: string, password: string): boolean {
-  const expected = adminCredentials();
-  if (email.trim().toLowerCase() !== expected.email) return false;
-  return sameSignature(password, expected.password);
+/** L'espace auteur est-il configuré (identifiants présents) ? */
+export function adminLoginEnabled(): boolean {
+  return adminCredentialsFromEnv() !== null;
 }

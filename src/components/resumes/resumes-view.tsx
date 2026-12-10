@@ -28,17 +28,19 @@ export function ResumesView() {
   const [matiere, setMatiere] = useState<MatiereId | "toutes">("toutes");
   const [query, setQuery] = useState("");
 
-  const matieres = useMemo(
-    () => (profile ? matieresDuNiveau(profile.niveau) : ORDRE_MATIERES),
-    [profile],
-  );
-
   const fiches = useMemo(() => {
     if (!profile) return [];
     return chapitresPour({ niveau: profile.niveau, serie: profile.serie }).filter(
       (chapitre) => chapitre.hasResume,
     );
   }, [chapitresPour, profile]);
+
+  /** Seulement les matières qui ont au moins une fiche pour ce niveau et cette série. */
+  const matieres = useMemo(() => {
+    const base = profile ? matieresDuNiveau(profile.niveau) : ORDRE_MATIERES;
+    const presentes = new Set(fiches.map((chapitre) => chapitre.matiere));
+    return base.filter((id) => presentes.has(id));
+  }, [profile, fiches]);
 
   const listes = useMemo(() => {
     const needle = query.trim().toLowerCase();
@@ -148,7 +150,6 @@ export function ResumesView() {
                             >
                               {chapitre.titre}
                             </Link>
-                            {chapitre.demo && <Badge tone="demo">{fr.commun.demo}</Badge>}
                           </div>
 
                           {chapitre.accroche && (

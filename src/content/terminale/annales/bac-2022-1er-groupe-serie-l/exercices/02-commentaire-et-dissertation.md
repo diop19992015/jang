@@ -15,8 +15,7 @@ indices:
 
 Le marché de Sandaga s'ouvre avant le jour. D'abord les voix, seules, qui s'appellent à travers les allées encore sombres ; puis les lampes-torches, balayant les visages ; enfin le bruit monte, continu, fait de marchandises qu'on déplace et d'enfants qui poussent des cartons. Aïssatou avance entre les étals, le panier vide. Elle connaît la règle : on ne touche pas, on regarde, on revient. Une femme lui cède la place sans un mot, d'un geste de la main. Pourtant, derrière tout ce désordre, il y a une discipline invisible : les arrivages, les prix, les dettes, les relations de voisinage. Le marché est une ville dans la ville, avec ses lois et ses silences. Quand le soleil se lève enfin sur les toits de tôle, Aïssatou a déjà fait le tour deux fois ; elle repart, toujours le panier vide, mais chargée de tout ce qu'elle aura raconté à la maison.
 
-(Après Aminata Sow Fall, *L'Appel des arènes*, et l'esprit de Ken Bugul.)
-
+(Texte d'entraînement inspiré d'Aminata Sow Fall, *L'Appel des arènes*, et l'esprit de Ken Bugul, rédigé pour l'exercice : ce n'est pas une citation authentique.)
 Consigne : vous ferez de ce texte un commentaire composé. Vous pourrez montrer comment, par la description sonore et visuelle d'un lieu et par la focalisation sur un personnage, l'auteur fait du marché un espace social régi par des règles silencieuses.
 
 **Exercice B — Dissertation.**

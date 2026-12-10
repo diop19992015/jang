@@ -20,18 +20,19 @@ export function CoursesView() {
   const [matiere, setMatiere] = useState<MatiereId | "toutes">("toutes");
   const [query, setQuery] = useState("");
 
-  /** Matières réellement enseignées à ce niveau, dans l'ordre du programme. */
-  const matieres = useMemo(
-    () => (profile ? matieresDuNiveau(profile.niveau) : ORDRE_MATIERES),
-    [profile],
-  );
-
   const chapitres = useMemo(() => {
     if (!profile) return [];
     return chapitresPour({ niveau: profile.niveau, serie: profile.serie }).filter(
       (chapitre) => chapitre.hasCours || chapitre.enPreparation,
     );
   }, [chapitresPour, profile]);
+
+  /** Matières enseignées à ce niveau qui ont au moins un cours, dans l'ordre du programme. */
+  const matieres = useMemo(() => {
+    const base = profile ? matieresDuNiveau(profile.niveau) : ORDRE_MATIERES;
+    const presentes = new Set(chapitres.map((chapitre) => chapitre.matiere));
+    return base.filter((id) => presentes.has(id));
+  }, [profile, chapitres]);
 
   const listes = useMemo(() => {
     const needle = query.trim().toLowerCase();
@@ -130,7 +131,6 @@ export function CoursesView() {
                               {chapitre.enPreparation && (
                                 <Badge tone="warning">{fr.matiere.enPreparation}</Badge>
                               )}
-                              {chapitre.demo && <Badge tone="demo">{fr.commun.demo}</Badge>}
                             </span>
                           </div>
                           {chapitre.accroche && (

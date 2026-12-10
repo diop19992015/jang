@@ -11,7 +11,7 @@ $$
 \text{Nouveau taux} = \text{ancien taux} \times (1 + d)
 $$
 
-avec $d$ = taux de dévaluation. Exemple : 600 FCFA/$$ avec $d = 20\,\%$ :
+avec $d$ = taux de dévaluation. Exemple : 600 FCFA par dollar avec $d = 20\,\%$ :
 $$
 600 \times 1{,}20 = \mathbf{720 \ FCFA/\$}
 $$

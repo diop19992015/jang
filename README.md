@@ -1,12 +1,19 @@
 # Jàng — Réviser, réussir le BAC et le BFEM
 
-Application web de révision avec IA integré pour les élèves du Sénégal. Contenus du programme
-(Mathématiques, Physique-Chimie, SVT), fiches imprimables, exercices corrigés,
-quiz, assistant IA et bloc-notes — pensés d'abord pour le téléphone.
+Application web de révision avec IA intégrée pour les élèves du Sénégal, de la
+3ème à la Terminale : 770 chapitres du programme officiel (10 matières, séries
+L et S1–S5), 1 550 exercices corrigés, 3 080 questions de quiz, annales BFEM/BAC
+2021–2026, fiches imprimables, assistant IA et bloc-notes — pensés d'abord pour
+le téléphone.
 
-> **DÉMO** : les chapitres livrés sont des contenus de démonstration, rédigés
-> pour tester l'application. Ils sont signalés « DÉMO » dans l'interface et
-> peuvent être remplacés depuis l'espace auteur.
+Modèle SaaS : essai sans compte, compte gratuit, pass **Premium** prépayé
+(30 ou 90 jours) payé avec Wave. Voir [`docs/analyse-saas.md`](docs/analyse-saas.md)
+pour l'analyse de la valeur, l'économie de l'IA et les risques, et
+[`docs/audit-contenu.md`](docs/audit-contenu.md) pour l'état du contenu.
+
+> **Contenu à relire avant de vendre** : un chapitre relu (Terminale maths,
+> suites) est correct ; le reste n'a pas été vérifié par un enseignant.
+> Priorité : chapitres d'essai gratuits et annales (voir l'analyse, § 7).
 
 ---
 
@@ -14,17 +21,18 @@ quiz, assistant IA et bloc-notes — pensés d'abord pour le téléphone.
 
 1. [Démarrage rapide](#démarrage-rapide)
 2. [Variables d'environnement](#variables-denvironnement)
-3. [Espace auteur](#espace-auteur)
-4. [Structure du projet](#structure-du-projet)
-5. [Écrire un chapitre](#écrire-un-chapitre)
-6. [Format des fichiers](#format-des-fichiers)
-7. [Base de données Supabase](#base-de-données-supabase-optionnel)
-8. [Déploiement](#déploiement)
-9. [Choix techniques](#choix-techniques)
-10. [Accessibilité et performance](#accessibilité-et-performance)
-11. [Confidentialité](#confidentialité)
-12. [Internationalisation](#internationalisation)
-13. [Scripts](#scripts)
+3. [Passage en SaaS : comptes, offres, quota, paiement](#passage-en-saas--comptes-offres-quota-paiement)
+4. [Espace auteur](#espace-auteur)
+5. [Structure du projet](#structure-du-projet)
+6. [Écrire un chapitre](#écrire-un-chapitre)
+7. [Format des fichiers](#format-des-fichiers)
+8. [Base de données Supabase](#base-de-données-supabase)
+9. [Déploiement](#déploiement)
+10. [Choix techniques](#choix-techniques)
+11. [Accessibilité et performance](#accessibilité-et-performance)
+12. [Confidentialité](#confidentialité)
+13. [Internationalisation](#internationalisation)
+14. [Scripts](#scripts)
 
 ---
 
@@ -44,7 +52,9 @@ npm run dev
 ```
 
 Ouvrir <http://localhost:3000>. Aucune clé n'est nécessaire : l'IA répond en
-mode `mock` et les contenus viennent des fichiers Markdown.
+mode `mock`, les contenus viennent des fichiers Markdown, et les comptes
+fonctionnent en mémoire (le code de connexion s'affiche dans la console du
+serveur). Pour essayer le parcours d'achat : `PAYMENT_PROVIDER=simulation`.
 
 ```bash
 npm run build     # build de production
@@ -56,113 +66,107 @@ npm run content:check   # valide les fichiers de src/content
 
 ## Variables d'environnement
 
-Copier `.env.example` en `.env.local`. Toutes les variables sont optionnelles
-en développement.
+Copier `.env.example` en `.env.local` ; chaque variable y est commentée.
+En développement, tout est optionnel. **En production, l'application refuse de
+démarrer** (`src/instrumentation.ts` → `src/lib/env.ts`) si :
 
-| Variable | Rôle | Défaut |
+- `ADMIN_SECRET`, `AI_SESSION_SECRET` ou `ACCOUNT_SESSION_SECRET` manque, fait
+  moins de 32 caractères, ou si deux d'entre eux sont identiques ;
+- `ADMIN_EMAIL` / `ADMIN_PASSWORD` (12 caractères minimum) manquent — sauf si
+  l'espace auteur est fermé avec `ADMIN_DISABLED=1` ;
+- `AI_PROVIDER=gemini` sans `GEMINI_API_KEY` ;
+- Gemini ou un paiement est activé sans Supabase (`SUPABASE_URL`,
+  `SUPABASE_ANON_KEY`, `SUPABASE_SERVICE_ROLE_KEY`) ;
+- `PAYMENT_PROVIDER=wave` sans `WAVE_API_KEY`, `WAVE_WEBHOOK_SECRET` ou
+  `APP_URL` en https ; `PAYMENT_PROVIDER=simulation` est interdit.
+
+Il n'existe plus **aucun identifiant ni secret par défaut** dans le code : les
+valeurs de repli ne servent qu'en développement.
+
+| Variable | Rôle |
+| --- | --- |
+| `APP_URL` | URL publique https (retours de paiement) |
+| `ADMIN_SECRET`, `AI_SESSION_SECRET`, `ACCOUNT_SESSION_SECRET` | Secrets HMAC des cookies auteur, appareil et compte |
+| `ADMIN_EMAIL`, `ADMIN_PASSWORD`, `ADMIN_DISABLED` | Espace auteur |
+| `CONTENT_EDITING` | `disk` / `off` ; par défaut, écriture autorisée en développement seulement |
+| `AI_PROVIDER`, `GEMINI_API_KEY`, `GEMINI_MODEL`, `GEMINI_MODEL_LITE` | Assistant IA |
+| `AI_ESSAI_*`, `AI_GRATUIT_*`, `AI_PREMIUM_*`, `AI_COUT_PHOTO` | Quotas IA par offre (jour, mois) |
+| `SUPABASE_URL`, `SUPABASE_ANON_KEY`, `SUPABASE_SERVICE_ROLE_KEY` | Base (comptes, quota, abonnements) |
+| `AUTH_SMS` | `1` pour autoriser la connexion par SMS |
+| `PAYMENT_PROVIDER`, `WAVE_API_KEY`, `WAVE_WEBHOOK_SECRET` | Paiement |
+| `PRIX_PREMIUM_30`, `PRIX_PREMIUM_90`, `PAYWALL`, `CHAPITRES_ESSAI` | Offres et contenu gratuit |
+
+> **Sécurité** : ne préfixez jamais une clé secrète par `NEXT_PUBLIC_`. Les
+> secrets, `GEMINI_API_KEY`, `WAVE_*` et `SUPABASE_SERVICE_ROLE_KEY` ne sont lus
+> que côté serveur.
+
+---
+
+## Passage en SaaS : comptes, offres, quota, paiement
+
+### Offres (`src/lib/billing/plans.ts`)
+
+| Offre | Accès | IA (jour / mois) |
 | --- | --- | --- |
-| `NEXT_PUBLIC_SITE_URL` | URL publique (métadonnées, Open Graph) | `http://localhost:3000` |
-| `NEXT_PUBLIC_APP_NAME` | Nom affiché | `Jàng` |
-| `AI_PROVIDER` | `gemini` ou `mock` | `mock` |
-| `GEMINI_API_KEY` | Clé Gemini — **serveur uniquement** | vide |
-| `GEMINI_MODEL` | Modèle complet (corrections, explications) | `gemini-3.5-flash` |
-| `GEMINI_MODEL_LITE` | Modèle léger (questions courtes) | `gemini-3.5-flash-lite` |
-| `AI_DAILY_LIMIT` | Messages IA par élève et par jour | `30` |
-| `AI_SESSION_SECRET` | Secret HMAC de la session élève anonyme (32+ caractères) | `ADMIN_SECRET`, sinon valeur de démo |
-| `AI_FEEDBACK_DIR` | Dossier des votes JSONL | `.data/` |
-| `ADMIN_EMAIL` | Compte auteur | `auteur@jang.sn` |
-| `ADMIN_PASSWORD` | Mot de passe auteur | `jang-demo-2026` |
-| `ADMIN_SECRET` | Secret HMAC du cookie de session (32+ caractères) | valeur de démo |
-| `NEXT_PUBLIC_SUPABASE_URL` | URL du projet Supabase | vide |
-| `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Clé publique Supabase | vide |
-| `SUPABASE_SERVICE_ROLE_KEY` | Clé serveur Supabase | vide |
+| Essai sans compte | résumés, formules, quiz, énoncés de tout le programme ; cours et corrigés des chapitres d'essai | 3 / 30 |
+| Gratuit avec compte | idem + synchronisation entre appareils | 5 / 60 |
+| Premium 30 j (1 500 FCFA) ou 90 j (4 000 FCFA) | tout | 20 / 300 |
 
-> **Sécurité** : ne préfixez jamais une clé secrète par `NEXT_PUBLIC_`.
-> `GEMINI_API_KEY`, `AI_SESSION_SECRET`, `ADMIN_PASSWORD`, `ADMIN_SECRET` et
-> `SUPABASE_SERVICE_ROLE_KEY` ne sont lus que côté serveur.
+Chapitres d'essai : les 2 premiers (ordre du programme) de chaque niveau ×
+matière × série. Une photo d'exercice compte pour 3 messages. Tout est
+réglable par variable d'environnement.
 
-### Assistant IA (Gemini ou démonstration)
+Le **paywall** ne s'active que si un moyen de paiement est configuré (sinon
+tout reste accessible, comme avant). Il est appliqué **côté serveur** :
+`src/lib/content/access.ts` retire le cours et les corrigés avant l'envoi au
+navigateur ; ils ne sont pas simplement masqués.
 
-L'assistant est branché sur une route serveur unique :
-`POST /api/ai/chat`. Le navigateur ne connaît ni la clé ni le fournisseur ; il
-reçoit un flux `text/plain` et lit les en-têtes `x-ai-provider`,
-`x-ai-quality` et `x-ai-remaining`.
+### Comptes (`src/lib/account/`)
 
-```bash
-# Démonstration locale : aucune clé, aucune requête réseau.
-AI_PROVIDER=mock
+Connexion sans mot de passe : code à 6 chiffres envoyé par Supabase Auth
+(e-mail ; SMS si `AUTH_SMS=1`). Après vérification, le serveur émet son propre
+cookie signé `jang_compte` (60 jours) ; aucun jeton Supabase n'est stocké dans
+le navigateur. Envoi et vérification des codes sont limités par IP et par
+identifiant.
 
-# Gemini : la clé reste dans .env.local, jamais dans le code client.
-AI_PROVIDER=gemini
-GEMINI_API_KEY=...
-GEMINI_MODEL=gemini-3.5-flash
-GEMINI_MODEL_LITE=gemini-3.5-flash-lite
-AI_DAILY_LIMIT=30
-```
+Dans Supabase → Authentication → Email Templates, le modèle **Magic Link** doit
+contenir `{{ .Token }}` pour envoyer un code plutôt qu'un lien.
 
-**Architecture interchangeable.** `src/lib/ai/provider.ts` définit l'interface
-`AiProvider` (flux à partir d'une instruction système, de messages, d'images et
-de paramètres). `GeminiProvider` est la seule implémentation qui cite Gemini,
-le SDK `@google/genai` et ses modèles. `src/lib/ai/index.ts` choisit le
-fournisseur : Gemini si `AI_PROVIDER=gemini` **et** `GEMINI_API_KEY` existe,
-sinon la démonstration locale. Pour ajouter un autre fournisseur, écrire une
-nouvelle classe qui implémente `AiProvider` et l'ajouter dans `resolveProvider`.
+Le mode sans compte reste disponible. Une fois connecté, progression, notes
+(suppressions comprises) et profil sont fusionnés entre appareils
+(`src/lib/sync/merge.ts`, côté client **et** côté serveur, pour que deux
+téléphones ne s'écrasent pas).
 
-**Requêtes.** Le corps est validé par Zod (`src/lib/ai/schema.ts`) : `mode`,
-`message` (2 000 caractères au plus), `images` (3 au plus, JPEG/PNG/WebP,
-compressées à 1 600 px côté navigateur), `chapitreId`, `conversationId`,
-`hintOnly`, `history` (20 messages au plus, soit 10 échanges) et un contexte
-minimal. Le serveur reconstruit le contexte scolaire depuis le chapitre et
-n'envoie au modèle qu'un extrait de cours de 4 000 caractères au plus. Aucun
-nom, e-mail ou identifiant personnel n'est transmis.
+### Quota IA (`src/lib/ai/quota.ts`)
 
-**Session anonyme.** Les élèves n'ont pas encore de compte : `GET
-/api/ai/session` délivre un cookie `jang_eleve` signé HMAC-SHA256 (UUID
-aléatoire + expiration à 180 jours, `httpOnly`, `SameSite=Lax`, `Secure` en
-production). La route refuse toute requête sans session. C'est le point de
-branchement prévu pour remplacer ce cookie par la session Supabase.
+Compteurs en base, consommés atomiquement par la fonction SQL
+`consume_ai_quota` : jour + mois par compte ; pour l'essai, par appareil + un
+plafond journalier par adresse IP hachée (effacer le cookie ne remet plus le
+quota à zéro). Une seule réponse à la fois par élève.
 
-**Limites.** `AI_DAILY_LIMIT` messages par élève et par jour (30 par défaut),
-une requête en cours à la fois par élève, 2 000 caractères par message. En cas
-de surcharge Google (429/503), deux nouvelles tentatives avec une attente
-croissante, puis « L'assistant est très sollicité, réessaie dans quelques
-minutes ». Les compteurs sont en mémoire par instance (`src/lib/ai/limiter.ts`) :
-en production multi-instances, les remplacer par Redis ou une table Supabase,
-sans changer l'interface `Limiter`.
+### Paiement Wave (`src/lib/billing/`)
 
-**Sécurité et journaux.** Les filtres sont explicites (`harassment`,
-`hate_speech`, `sexually_explicit`, `dangerous_content`, `jailbreak` en
-`block_medium_and_above`) dans `GeminiProvider`. Un blocage (`safety`,
-`jailbreak`, `prohibited_content`, `blocklist`) affiche une invitation à
-reformuler. Les journaux ne contiennent que l'identifiant anonymisé, le mode, la
-durée, les jetons et le code d'erreur — jamais le texte ni les images. Les votes
-sont stockés dans `.data/ai-feedback.jsonl` (vote et mode uniquement) ; le
-dossier est ignoré par Git.
+1. `POST /api/paiement/checkout` crée le paiement (montant fixé par le serveur)
+   puis une session Wave Checkout (`client_reference` = identifiant du paiement),
+   et renvoie `wave_launch_url`.
+2. Wave appelle `POST /api/paiement/wave` : signature `Wave-Signature`
+   vérifiée sur le corps brut (HMAC-SHA256, 5 minutes de tolérance), session
+   relue chez Wave, puis `apply_payment` (SQL, idempotent, vérifie montant et
+   devise, prolonge le pass depuis sa date de fin).
+3. Au retour, la page Compte appelle `GET /api/paiement/statut`, qui rapproche
+   aussi le paiement si le webhook est en retard.
 
-**Tests.**
+Configuration Wave Business : créer une clé API, puis un webhook vers
+`<APP_URL>/api/paiement/wave` avec un **signing secret** (`WAVE_WEBHOOK_SECRET`).
+Il n'y a pas de prélèvement automatique : le pass se renouvelle à la main.
+Orange Money / Free Money : ajouter un fournisseur (agrégateur type PayDunya
+ou CinetPay) implémentant `PaymentProvider`.
 
-```bash
-npm run test:ai    # tests unitaires avec un faux fournisseur, sans appel Gemini
-npm run ai:smoke   # 10 exercices (3 maths, 3 PC, 2 SVT, 2 photos), serveur lancé
-```
+### Poids des pages
 
-Le script d'essai ouvre une session, envoie les dix cas et affiche les réponses
-pour un contrôle humain. Pour les deux photos, fournir des fichiers :
-
-```bash
-AI_SMOKE_PHOTO_1=./exemples/maths.jpg \
-AI_SMOKE_PHOTO_2=./exemples/pc.png \
-npm run ai:smoke
-```
-
-Sans photo, un PNG minuscule est utilisé : le transport des images est testé,
-mais la réponse ne peut pas corriger un exercice.
-
-> **Déploiement.** Sur Vercel, le système de fichiers est en lecture seule :
-> l'éditeur de contenus et l'écriture des votes ne fonctionnent qu'en Docker ou
-> avec un stockage externe (Supabase). Le compteur en mémoire est également
-> remis à zéro à chaque instance froide.
-
+L'index de contenu envoyé à chaque page ne contient plus les énoncés ni les
+corrigés (7,3 Mo → 1,1 Mo de JSON, −85 %). Les exercices se chargent à la demande
+(`GET /api/exercices?ids=…`), 12 par 12.
 
 ---
 
@@ -176,21 +180,20 @@ mais la réponse ne peut pas corriger un exercice.
 | `/admin/contenu/<niveau>/<matiere>/<slug>` | Éditeur Markdown avec aperçu direct |
 | `/admin/import` | Import en lot de fichiers `.md` |
 
-**Compte de démonstration** : `auteur@jang.sn` / `jang-demo-2026`
-(modifiable via `ADMIN_EMAIL` / `ADMIN_PASSWORD`).
+**Identifiants** : `ADMIN_EMAIL` / `ADMIN_PASSWORD`. Il n'y a pas de compte par
+défaut ; sans ces variables, la connexion est fermée. Cinq échecs par IP
+bloquent la connexion 15 minutes. `ADMIN_DISABLED=1` renvoie 404 sur `/admin`.
 
 L'accès est protégé par `src/proxy.ts` (Proxy Next.js 16, runtime Node.js) et
 chaque Server Action revérifie la session : un cookie signé HMAC-SHA256, valable
 8 heures, `httpOnly` et `SameSite=Lax`.
 
-**Écriture sur le disque.** En développement, l'éditeur écrit directement dans
-`src/content/`. Sur Vercel, le système de fichiers est en lecture seule : les
-enregistrements échouent proprement avec un message explicite. Pour publier
-depuis le navigateur en production, deux options :
-
-1. brancher Supabase (voir plus bas) ;
-2. déployer en conteneur (Docker) avec un volume inscriptible monté sur
-   `src/content`.
+**Écriture sur le disque.** L'éditeur écrit dans `src/content/` : c'est un outil
+local. Flux recommandé : éditer avec `npm run dev`, vérifier
+(`npm run content:check`, `npm run content:audit`), commiter, redéployer. En
+production ou sur Vercel, toute écriture est refusée avec un message explicite,
+sauf `CONTENT_EDITING=disk` (conteneur avec volume inscriptible sur
+`src/content`).
 
 ---
 
@@ -259,13 +262,25 @@ src/content/<niveau>/<matiere>/<slug>/
 ```
 
 - `niveau` : `3eme`, `seconde`, `premiere`, `terminale`
-- `matiere` : `maths`, `pc`, `svt`
+- `matiere` : `maths`, `pc`, `svt`, `francais`, `histoire`, `geographie`, `anglais`, `philosophie`, `economie`, `annales`
 - `slug` : minuscules, chiffres et tirets (`derivation`, `cinematique`…)
 
-### Chapitres de démonstration livrés
+### Contenu livré
 
-| Niveau | Matière | Chapitre |
-| --- | --- | --- |
+| Niveau | Chapitres |
+| --- | --- |
+| 3ème | 137 |
+| 2nde | 165 |
+| 1ère | 219 |
+| Terminale | 249 |
+
+Chaque chapitre contient un résumé, un cours, un formulaire, un quiz de 4
+questions et 2 exercices corrigés. Les titres proches d'une série à l'autre
+(ex. `nombres-complexes` pour S2/S4/S5 et deux chapitres de complexes pour
+S1/S3) sont **voulus** : les programmes diffèrent par série. L'audit
+(`npm run content:audit`) n'a trouvé aucun texte de cours dupliqué.
+
+--- | --- | --- |
 | Terminale S1/S2 | Mathématiques | Dérivation |
 | Terminale S1/S2 | Physique-Chimie | Cinématique du point matériel |
 | Terminale S1/S2 | SVT | Génétique et transmission des caractères |
@@ -370,24 +385,27 @@ Markdown pris en charge : **GFM** (tableaux, listes de tâches) et **LaTeX**
 
 ---
 
-## Base de données Supabase (optionnel)
+## Base de données Supabase
 
-L'application fonctionne sans base. `supabase/schema.sql` prépare une migration
-sans changer l'interface de `src/lib/content/loader.ts`.
+Optionnelle en développement, **obligatoire en production** dès que Gemini ou
+le paiement est activé. Les contenus restent dans les fichiers Markdown.
 
 ```bash
-# 1. Créer un projet sur https://supabase.com
-# 2. Coller supabase/schema.sql dans l'éditeur SQL
-# 3. Renseigner les variables d'environnement
-NEXT_PUBLIC_SUPABASE_URL=https://xxxx.supabase.co
-NEXT_PUBLIC_SUPABASE_ANON_KEY=...
+# 1. Créer un projet sur https://supabase.com (région la plus proche)
+# 2. Coller supabase/schema.sql dans l'éditeur SQL (script idempotent)
+# 3. Authentication → Email Templates → Magic Link : utiliser {{ .Token }}
+# 4. Renseigner les variables d'environnement
+SUPABASE_URL=https://xxxx.supabase.co
+SUPABASE_ANON_KEY=...
 SUPABASE_SERVICE_ROLE_KEY=...
 ```
 
-Le schéma contient : profils, chapitres, exercices, questions de quiz, notes,
-progression, conversations IA, quota et événements anonymes. **RLS est activé
-partout** : chaque élève n'accède qu'à ses propres données, seuls les rôles
-`auteur` et `admin` écrivent les contenus.
+Tables SaaS : `subscriptions`, `payments`, `ai_quota`, `user_data`, plus les
+fonctions `consume_ai_quota` et `apply_payment` (exécutables uniquement par
+`service_role`). **RLS est activé partout** ; ces tables n'ont aucune politique
+d'écriture : un élève ne peut ni s'offrir un abonnement ni remettre son quota à
+zéro (l'ancienne politique de `ai_usage` le permettait ; elle est corrigée).
+Purger de temps en temps : `delete from ai_quota where expire_le < current_date;`.
 
 ---
 
@@ -396,11 +414,12 @@ partout** : chaque élève n'accède qu'à ses propres données, seuls les rôle
 ### Vercel
 
 1. Importer le dépôt dans Vercel.
-2. Ajouter les variables d'environnement (`ADMIN_SECRET` **obligatoire**).
-3. Déployer.
+2. Ajouter les variables d'environnement (liste des obligatoires plus haut :
+   sans elles, l'instance refuse de démarrer et l'erreur dit ce qui manque).
+3. Déployer, puis déclarer le webhook Wave.
 
-> L'éditeur auteur ne peut pas écrire sur le disque Vercel. Utilisez Supabase
-> ou l'import de contenu avant le build.
+> L'éditeur auteur ne peut pas écrire sur le disque Vercel : éditez en local et
+> redéployez. `ADMIN_DISABLED=1` est conseillé sur le site public.
 
 ### Docker
 
@@ -469,12 +488,18 @@ Le profil est **local au navigateur** : aucune inscription n'est demandée. Un
 ## Confidentialité
 
 - **Aucun compte requis** pour réviser.
-- Aucune publicité, aucun traceur, aucun cookie analytique ou publicitaire. Un
-  cookie technique `jang_eleve` (anonyme, signé, `httpOnly`) sert uniquement à
-  limiter l'assistant IA par appareil.
-- Les données d'apprentissage (progression, notes, réglages) restent dans le
-  `localStorage` de l'appareil et sont exportables en JSON.
-- L'adresse e-mail n'est demandée que si un compte est créé (Supabase).
+- Aucune publicité, aucun traceur, aucun cookie analytique ou publicitaire.
+  Cookies techniques : `jang_eleve` (identifiant d'appareil anonyme, signé,
+  `httpOnly`, pour le quota de l'essai) et `jang_compte` (session de compte,
+  signé, `httpOnly`, seulement après connexion).
+- Sans compte, les données d'apprentissage restent dans le `localStorage` de
+  l'appareil. Avec un compte, progression, notes et profil sont copiés dans la
+  base pour la synchronisation.
+- Données de compte : une adresse e-mail (ou un numéro), rien d'autre. Beaucoup
+  d'élèves sont mineurs : ne pas collecter davantage, et publier une politique
+  de confidentialité avant l'ouverture.
+- L'adresse IP n'est jamais stockée en clair : seule une empreinte HMAC sert de
+  clé de quota journalier pour l'essai.
 - Les appels à l'IA envoient uniquement la question, les images d'exercice, le
   mode et le contexte pédagogique choisi — jamais le nom, l'e-mail ou
   l'identifiant de l'élève. Les images ne sont pas conservées après la réponse ;
@@ -506,7 +531,9 @@ sénégalais.
 | `npm run build` | Build de production |
 | `npm run start` | Serveur de production |
 | `npm run lint` | ESLint |
-| `npm run test:ai` | Tests de l'assistant avec un faux fournisseur |
+| `npm test` | Tous les tests unitaires (IA, offres, quota, paiement, comptes, synchronisation, secrets) |
+| `npm run test:ai` | Tests de l'assistant seulement |
+| `npm run content:audit` | Audit du contenu (chevauchements, doublons, coquilles, citations) ; `-- --md` écrit `docs/audit-contenu.md` |
 | `npm run ai:smoke` | Envoie 10 exercices types à l'assistant (serveur lancé) |
 | `npm run content:check` | Vérifie les contenus Markdown |
 
@@ -518,5 +545,6 @@ structure des quiz (une bonne réponse, explication), sections « Énoncé » et
 
 ## Licence
 
-Projet de démonstration — contenus pédagogiques à remplacer par les cours
-officiels avant toute diffusion.
+Projet privé. Avant toute vente : relecture humaine des contenus (exactitude),
+vérification de l'origine des corrigés d'annales, mentions légales, CGV et
+politique de confidentialité (voir `docs/analyse-saas.md`).

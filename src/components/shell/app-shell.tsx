@@ -4,7 +4,6 @@ import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useState, type ReactNode } from "react";
 import {
-  ArrowUpRight,
   BookOpen,
   FileText,
   LayoutDashboard,
@@ -14,8 +13,8 @@ import {
   NotebookPen,
   Search,
   Settings,
-  ShieldCheck,
   Sun,
+  UserRound,
   WifiOff,
   Zap,
 } from "lucide-react";
@@ -39,6 +38,7 @@ const ICONS = {
   dumbbell: ListChecks,
   note: NotebookPen,
   settings: Settings,
+  user: UserRound,
 } as const;
 
 function NavIcon({ name, size = 17 }: { name: keyof typeof ICONS; size?: number }) {
@@ -151,6 +151,8 @@ function SidebarSubjects() {
                 ? !chapitre.series.length || chapitre.series.includes(profile.serie)
                 : true),
           ).length;
+          // Une matière sans chapitre pour ce niveau/série n'a rien à proposer.
+          if (count === 0) return null;
           return (
             <li key={matiere}>
               <Link
@@ -180,64 +182,58 @@ export function Sidebar() {
 
   return (
     <aside className="fixed inset-y-0 left-0 z-40 hidden w-[16.5rem] flex-col border-r border-line bg-[var(--bg)]/70 px-3 py-5 backdrop-blur-xl lg:flex">
-      <div className="px-2">
+      <div className="shrink-0 px-2">
         <Logo />
       </div>
 
       <Link
         href="/tableau-de-bord"
-        className="mt-5 flex items-center gap-2.5 rounded-xl border border-line bg-[var(--surface)] px-3 py-2.5 text-[0.78rem] text-ink-muted transition-colors hover:border-line-strong hover:text-ink"
+        className="mt-5 flex shrink-0 items-center gap-2.5 rounded-xl border border-line bg-[var(--surface)] px-3 py-2.5 text-[0.78rem] text-ink-muted transition-colors hover:border-line-strong hover:text-ink"
       >
         <Search size={15} aria-hidden="true" />
         <span className="flex-1">{fr.nav.raccourci}</span>
         <kbd className="kbd">Ctrl K</kbd>
       </Link>
 
-      <nav className="mt-4" aria-label="Navigation principale">
-        <ul className="space-y-0.5">
-          {NAV_ITEMS.map((item) => {
-            const isActive = active(item.href);
-            return (
-              <li key={item.href}>
-                <Link
-                  href={item.href}
-                  aria-current={isActive ? "page" : undefined}
-                  className={cn(
-                    "relative flex items-center gap-3 rounded-xl px-3 py-2.5 text-[0.86rem] font-medium transition-colors",
-                    isActive
-                      ? "bg-[var(--accent-soft)] text-ink"
-                      : "text-ink-muted hover:bg-[var(--surface)] hover:text-ink",
-                  )}
-                >
-                  {isActive && (
-                    <span className="absolute left-0 top-1/2 h-5 w-[2px] -translate-y-1/2 rounded-full bg-[var(--accent-strong)]" />
-                  )}
-                  <NavIcon name={item.icon} />
-                  {fr.nav[item.key]}
-                </Link>
-              </li>
-            );
-          })}
-        </ul>
-      </nav>
+      <div className="-mx-3 mt-4 min-h-0 flex-1 overflow-y-auto overscroll-contain px-3 pb-6 [mask-image:linear-gradient(to_bottom,#000_calc(100%-1.5rem),transparent)]">
+        <nav aria-label="Navigation principale">
+          <ul className="space-y-0.5">
+            {NAV_ITEMS.map((item) => {
+              const isActive = active(item.href);
+              return (
+                <li key={item.href}>
+                  <Link
+                    href={item.href}
+                    aria-current={isActive ? "page" : undefined}
+                    className={cn(
+                      "relative flex items-center gap-3 rounded-xl px-3 py-2.5 text-[0.86rem] font-medium transition-colors",
+                      isActive
+                        ? "bg-[var(--accent-soft)] text-ink"
+                        : "text-ink-muted hover:bg-[var(--surface)] hover:text-ink",
+                    )}
+                  >
+                    {isActive && (
+                      <span className="absolute left-0 top-1/2 h-5 w-[2px] -translate-y-1/2 rounded-full bg-[var(--accent-strong)]" />
+                    )}
+                    <NavIcon name={item.icon} />
+                    {fr.nav[item.key]}
+                  </Link>
+                </li>
+              );
+            })}
+          </ul>
+        </nav>
 
-      <SidebarSubjects />
+        <SidebarSubjects />
+      </div>
 
-      <div className="mt-auto space-y-2">
+      <div className="shrink-0 space-y-2 border-t border-line pt-3">
         {lite && (
           <p className="flex items-center gap-1.5 px-3 text-[0.65rem] text-ink-muted">
             <Zap size={11} aria-hidden="true" />
             {fr.reglages.modeLeger} {fr.reglages.modeLegerActif.toLowerCase()}
           </p>
         )}
-        <Link
-          href="/admin"
-          className="flex items-center gap-2.5 rounded-xl px-3 py-2 text-[0.78rem] text-ink-muted transition-colors hover:bg-[var(--surface)] hover:text-ink"
-        >
-          <ShieldCheck size={15} aria-hidden="true" />
-          {fr.nav.admin}
-          <ArrowUpRight size={12} className="ml-auto" aria-hidden="true" />
-        </Link>
         <ProfileCard />
       </div>
     </aside>
@@ -326,10 +322,11 @@ export function TopBar() {
 
           <Link
             href="/reglages"
-            className="ml-1 flex items-center gap-2 rounded-full border border-line bg-[var(--surface)] py-1 pl-1 pr-3 text-[0.72rem] text-ink-soft transition-colors hover:border-line-strong"
+            className="ml-1 flex min-h-11 min-w-11 items-center justify-center gap-2 rounded-full border border-line bg-[var(--surface)] p-1 text-[0.72rem] text-ink-soft transition-colors hover:border-line-strong sm:min-h-0 sm:min-w-0 sm:justify-start sm:py-1 sm:pl-1 sm:pr-3"
             aria-label="Mon profil et mes réglages"
+            title="Profil et réglages"
           >
-            <span className="flex h-6 w-6 items-center justify-center rounded-full bg-[var(--accent-soft)] text-[0.62rem] font-semibold text-[var(--accent)]">
+            <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[var(--accent-soft)] text-[0.78rem] font-semibold text-[var(--accent)] sm:h-6 sm:w-6 sm:text-[0.62rem]">
               {ready && profile ? (profile.prenom || "É").slice(0, 1).toUpperCase() : "·"}
             </span>
             <span className="hidden max-w-[7rem] truncate sm:block">
@@ -369,7 +366,7 @@ export function MobileNav() {
                 href={item.href}
                 aria-current={isActive ? "page" : undefined}
                 className={cn(
-                  "flex flex-col items-center gap-1 rounded-xl px-1 py-1.5 text-[0.6rem] font-medium transition-colors",
+                  "flex min-h-14 flex-col items-center justify-center gap-0.5 rounded-xl px-1 py-1 text-[0.72rem] font-medium leading-tight transition-colors",
                   isActive ? "text-[var(--accent)]" : "text-ink-muted hover:text-ink",
                 )}
               >
@@ -455,7 +452,7 @@ export function Breadcrumb({
             {item.href ? (
               <Link
                 href={item.href}
-                className="rounded transition-colors hover:text-ink"
+                className="inline-block rounded py-1.5 transition-colors hover:text-ink sm:py-0"
               >
                 {item.label}
               </Link>

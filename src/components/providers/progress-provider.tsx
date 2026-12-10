@@ -10,7 +10,7 @@ import {
   type ReactNode,
 } from "react";
 
-import { STORAGE_KEYS, readStorage, writeStorage } from "@/lib/storage";
+import { STORAGE_KEYS, STORAGE_SYNCED_EVENT, readStorage, writeStorage } from "@/lib/storage";
 import { todayKey } from "@/lib/utils";
 import type { ChapterMeta, ProgressState, StatutChapitre } from "@/lib/types";
 
@@ -61,7 +61,7 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
   const [ready, setReady] = useState(false);
 
   useEffect(() => {
-    const timer = window.setTimeout(() => {
+    const load = () => {
       const stored = readStorage<Partial<ProgressState>>(STORAGE_KEYS.progress, {});
       setProgress({
         statuts: stored.statuts ?? {},
@@ -70,9 +70,17 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
         jours: Array.isArray(stored.jours) ? stored.jours : [],
         revisions: Array.isArray(stored.revisions) ? stored.revisions : [],
       });
+    };
+    const timer = window.setTimeout(() => {
+      load();
       setReady(true);
     }, 0);
-    return () => window.clearTimeout(timer);
+    // Données fusionnées depuis le compte : on relit le stockage local.
+    window.addEventListener(STORAGE_SYNCED_EVENT, load);
+    return () => {
+      window.clearTimeout(timer);
+      window.removeEventListener(STORAGE_SYNCED_EVENT, load);
+    };
   }, []);
 
   useEffect(() => {

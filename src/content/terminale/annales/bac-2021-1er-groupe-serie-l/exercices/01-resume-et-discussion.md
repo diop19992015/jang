@@ -15,8 +15,7 @@ indices:
 
 L'écriture est née, dit-on, du besoin de fixer les comptes et les lois. Mais très tôt elle a échappé à cette fonction utilitaire : les scribes ont commencé à copier les chants, les épopées, les proverbes que la mémoire des griots risquait d'altérer. Aujourd'hui encore, dans nos villages, le conteur parle debout et l'écrivain écrit assis ; l'un improvise devant les enfants réunis, l'autre corrige ses phrases à la lampe. Ne croyons pas pourtant que l'écriture ait tué l'oralité : elle l'a prolongée. Le roman de Kourouma, avec ses formules répétées et son rythme de palabre, montre qu'on peut écrire la voix du conteur. Ce que l'écrit perd en immédiateté, il le gagne en portée : un livre voyage, se traduit, survit à son auteur. Oralité et écriture sont donc deux mémoires de la même culture, qui se complètent au lieu de se combattre.
 
-(Après Amadou Hampâté Bâ, *La Palabre*, et Ahmadou Kourouma, *Les Soleils des indépendances*.)
-
+(Texte d'entraînement inspiré d'Amadou Hampâté Bâ, *La Palabre*, et Ahmadou Kourouma, *Les Soleils des indépendances*, rédigé pour l'exercice : ce n'est pas une citation authentique.)
 1. Résume ce texte en **90 mots** (marge de 10 % en moins ou en plus). *(10 pts)*
 2. Discussion : « L'écriture a tué l'oralité. » Vous discuterez cette affirmation en montrant d'abord ce que l'écriture a fait perdre à l'oralité, puis ce que l'écriture a apporté à la tradition orale, avant de donner votre point de vue. *(10 pts)*
 

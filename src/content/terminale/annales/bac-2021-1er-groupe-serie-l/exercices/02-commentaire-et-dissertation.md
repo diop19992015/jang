@@ -15,8 +15,7 @@ indices:
 
 Le père mourut sans laisser de journaux intimes, pas même un carnet de comptes annoté. Resta seulement une malle de vêtements où l'on trouva, roulées, ses chemises, et au fond un exemplaire de *L'Assommoir* couvert de notes marginales. Mon père, cet homme silencieux qui parlait si peu, avait donc lu. Il annotait d'une main gauche maladroite : « c'est comme chez nous », « la voisine fait comme ça ». Je compris alors qu'il avait mené une double vie : celle du travail, celle de la lecture. Un ouvrier peut ainsi voyager sans bouger d'un fauteuil, à la condition d'avoir un livre. J'ai gardé cette malle, et je ne la rouvre jamais sans éprouver une espèce de honte : j'ai appris tardivement qui était mon père, et c'est par les marges d'un roman.
 
-(Après Sembène Ousmane, *Voyage de nos pères*, et l'esprit de *L'Enfant noir*.)
-
+(Texte d'entraînement inspiré de Sembène Ousmane, *Voyage de nos pères*, et l'esprit de *L'Enfant noir*, rédigé pour l'exercice : ce n'est pas une citation authentique.)
 Consigne : vous ferez de ce texte un commentaire composé. Vous pourrez montrer comment le narrateur, par la description d'objets et par l'aveu d'un tournant biographique, transforme une malle d'ouvrier en révélation posthume du père.
 
 **Exercice B — Dissertation.**

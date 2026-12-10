@@ -697,8 +697,18 @@ button, [role="button"] {
   font-size: 1.22em;
 }
 
-.prose-etude .katex-html {
+/* Une formule encadrée défile horizontalement si elle est trop large ; une
+   formule en ligne, elle, doit pouvoir passer à la ligne (après =, +, −),
+   sinon elle fait déborder toute la page sur téléphone. */
+.prose-etude .katex-display .katex-html {
   white-space: nowrap;
+}
+
+@media (max-width: 639px) {
+  .prose-etude .katex-display,
+  .katex-display {
+    padding: 0.75rem 0.8rem;
+  }
 }
 
 .formule-inline {
@@ -891,25 +901,28 @@ button, [role="button"] {
   background: var(--surface-hover);
 }
 
-.input {
-  width: 100%;
-  padding: 0.7rem 0.9rem;
-  border-radius: 0.75rem;
-  border: 1px solid var(--border);
-  background: var(--bg-elevated);
-  color: var(--text);
-  font-size: 0.92rem;
-  transition: border-color 0.2s ease, box-shadow 0.2s ease;
-}
+/* Dans la couche components : les utilitaires Tailwind (pl-9, py-2…) peuvent la surcharger. */
+@layer components {
+  .input {
+    width: 100%;
+    padding: 0.7rem 0.9rem;
+    border-radius: 0.75rem;
+    border: 1px solid var(--border);
+    background: var(--bg-elevated);
+    color: var(--text);
+    font-size: 0.92rem;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  }
 
-.input::placeholder {
-  color: var(--text-muted);
-}
+  .input::placeholder {
+    color: var(--text-muted);
+  }
 
-.input:focus {
-  outline: none;
-  border-color: var(--border-accent);
-  box-shadow: 0 0 0 3px var(--accent-soft);
+  .input:focus {
+    outline: none;
+    border-color: var(--border-accent);
+    box-shadow: 0 0 0 3px var(--accent-soft);
+  }
 }
 
 .skeleton {
@@ -1225,4 +1238,57 @@ html.lenis body {
 
 .print-only {
   display: none;
+}
+
+/* ------------------------------------------------------------------ */
+/* Téléphone : textes lisibles et zones tactiles confortables.         */
+/* Les composants utilisent de petites tailles fixes (text-[0.6rem]…)  */
+/* pensées pour l'écran d'ordinateur. Sous 640 px, on impose un        */
+/* minimum lisible (~11,5 px) et des cibles d'au moins ~40–44 px.      */
+/* Ces règles sont hors couche : elles priment sur les utilitaires.    */
+/* ------------------------------------------------------------------ */
+@media (max-width: 639px) {
+  .text-\[0\.55rem\],
+  .text-\[0\.58rem\],
+  .text-\[0\.6rem\],
+  .text-\[0\.62rem\],
+  .text-\[0\.64rem\],
+  .text-\[0\.65rem\] {
+    font-size: 0.72rem;
+  }
+
+  .text-\[0\.66rem\],
+  .text-\[0\.68rem\],
+  .text-\[0\.7rem\] {
+    font-size: 0.76rem;
+  }
+
+  .text-\[0\.72rem\],
+  .text-\[0\.73rem\],
+  .text-\[0\.74rem\],
+  .text-\[0\.75rem\] {
+    font-size: 0.8rem;
+  }
+
+  .text-\[0\.76rem\],
+  .text-\[0\.78rem\] {
+    font-size: 0.84rem;
+  }
+
+  .badge {
+    font-size: 0.72rem;
+  }
+
+  .icon-btn {
+    width: 2.75rem;
+    height: 2.75rem;
+  }
+
+  .btn {
+    min-height: 2.75rem;
+  }
+
+  .chip {
+    min-height: 2.5rem;
+  }
 }
