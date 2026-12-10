@@ -5,6 +5,7 @@ import { useMemo, useState } from "react";
 import { ArrowRight, BookOpen, Clock, ListChecks, Search, Sigma } from "lucide-react";
 
 import { useContent } from "@/components/providers/content-provider";
+import { ChargementContenu } from "@/components/ui/chargement-contenu";
 import { useProfile } from "@/components/providers/profile-provider";
 import { PageHeader } from "@/components/shell/app-shell";
 import { Badge, Chip, EmptyState } from "@/components/ui/primitives";
@@ -17,7 +18,7 @@ import type { MatiereId } from "@/lib/types";
 
 export function CoursesView() {
   const { profile } = useProfile();
-  const { chapitresPour } = useContent();
+  const { pret, chapitresPour } = useContent();
   const [matiere, setMatiere] = useState<MatiereId | "toutes">("toutes");
   const [query, setQuery] = useState("");
 
@@ -45,6 +46,8 @@ export function CoursesView() {
         .includes(needle);
     });
   }, [chapitres, matiere, query]);
+
+  if (!pret) return <ChargementContenu />;
 
   return (
     <div className="space-y-5">

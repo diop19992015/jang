@@ -88,10 +88,10 @@ export function Logo({ compact = false }: { compact?: boolean }) {
 
 function ProfileCard() {
   const { profile, ready } = useProfile();
-  const { chapitresProfil } = useContent();
+  const { pret, chapitresProfil } = useContent();
   const { mastery } = useProgress();
 
-  if (!ready) {
+  if (!ready || !pret) {
     return <div className="skeleton h-[76px] rounded-2xl" />;
   }
   if (!profile) return null;
@@ -132,8 +132,8 @@ function ProfileCard() {
 
 function SidebarSubjects() {
   const { profile, ready } = useProfile();
-  const { chapitres } = useContent();
-  if (!ready || !profile) return null;
+  const { pret, chapitres } = useContent();
+  if (!ready || !pret || !profile) return null;
 
   const matieres = matieresDuNiveau(profile.niveau);
   return (

@@ -12,6 +12,7 @@ import {
 } from "lucide-react";
 
 import { useContent } from "@/components/providers/content-provider";
+import { ChargementContenu } from "@/components/ui/chargement-contenu";
 import { useProfile } from "@/components/providers/profile-provider";
 import { PageHeader } from "@/components/shell/app-shell";
 import { GlassCard } from "@/components/ui/glass-card";
@@ -24,7 +25,7 @@ import type { MatiereId } from "@/lib/types";
 
 export function ResumesView() {
   const { profile } = useProfile();
-  const { chapitresPour } = useContent();
+  const { pret, chapitresPour } = useContent();
   const [matiere, setMatiere] = useState<MatiereId | "toutes">("toutes");
   const [query, setQuery] = useState("");
 
@@ -52,6 +53,8 @@ export function ResumesView() {
         .includes(needle);
     });
   }, [fiches, matiere, query]);
+
+  if (!pret) return <ChargementContenu />;
 
   return (
     <div className="space-y-5">

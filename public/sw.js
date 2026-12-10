@@ -56,6 +56,36 @@ self.addEventListener("fetch", (event) => {
   if (url.pathname.startsWith("/api/")) return;
   if (url.pathname.startsWith("/admin")) return;
 
+  // Index des contenus : adresse versionnée, donc cache d'abord. On ne garde
+  // que la version courante pour ne pas empiler 1 Mo à chaque mise à jour.
+  if (url.pathname.startsWith("/contenu/")) {
+    event.respondWith(
+      caches.match(request).then(
+        (cached) =>
+          cached ||
+          fetch(request).then((response) => {
+            if (response.ok) {
+              const copy = response.clone();
+              caches
+                .open(STATIC_CACHE)
+                .then(async (cache) => {
+                  const keys = await cache.keys();
+                  await Promise.all(
+                    keys
+                      .filter((key) => new URL(key.url).pathname.startsWith("/contenu/"))
+                      .map((key) => cache.delete(key)),
+                  );
+                  await cache.put(request, copy);
+                })
+                .catch(() => undefined);
+            }
+            return response;
+          }),
+      ),
+    );
+    return;
+  }
+
   // Navigations : réseau d'abord, cache ensuite.
   if (request.mode === "navigate") {
     event.respondWith(

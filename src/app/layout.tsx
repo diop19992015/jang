@@ -9,7 +9,7 @@ import { ContentProvider } from "@/components/providers/content-provider";
 import { BubbleDock } from "@/components/bubbles/bubble-dock";
 import { CommandPalette } from "@/components/command-palette";
 import { OverflowWatcher } from "@/components/markdown/overflow-watcher";
-import { getContentIndex } from "@/lib/content/loader";
+import { getContentIndexPublie } from "@/lib/content/loader";
 import { fr } from "@/lib/i18n/fr";
 
 const inter = Inter({
@@ -85,7 +85,7 @@ const themeScript = `(function(){try{
 }catch(e){}})();`;
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
-  const contentIndex = getContentIndex();
+  const { version } = getContentIndexPublie();
   return (
     <html
       lang="fr"
@@ -100,7 +100,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
       </head>
       <body className="min-h-dvh antialiased">
         <AppProviders>
-          <ContentProvider index={contentIndex}>
+          <ContentProvider source={`/contenu/${version}`}>
             <div className="mesh-bg" aria-hidden="true" />
             <div className="grain" aria-hidden="true" />
             {children}

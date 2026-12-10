@@ -24,18 +24,18 @@ import {
 import { Counter, ReadingText, Reveal } from "@/components/effects/reveal";
 import { Markdown } from "@/components/markdown/markdown";
 import { useAccount } from "@/components/providers/account-provider";
-import { useContent } from "@/components/providers/content-provider";
 import { useProfile } from "@/components/providers/profile-provider";
 import { useSettings } from "@/components/providers/settings-provider";
 import { useMounted, useUi } from "@/components/providers/ui-provider";
 import { GlassCard } from "@/components/ui/glass-card";
 import { ButtonLink } from "@/components/ui/button";
 import { Badge, SectionHeading } from "@/components/ui/primitives";
+import type { StatsAccueil } from "@/lib/content/loader";
 import { SESSIONS_EXAMENS } from "@/lib/examens";
 import { fr } from "@/lib/i18n/fr";
 import { matiereHref } from "@/lib/routes";
 import { readStorage, writeStorage } from "@/lib/storage";
-import { estSerieL, examenDuNiveau, type SerieId } from "@/lib/types";
+import { examenDuNiveau } from "@/lib/types";
 import { cn, daysUntil, plural } from "@/lib/utils";
 
 const SYMBOLS = [
@@ -58,12 +58,7 @@ type CarteNiveau = {
   description: string;
   accent: string;
   href: string;
-  /** Chapitres comptés sur la carte (hors annales). */
-  filtre: (chapitre: { niveau: string; series: readonly SerieId[] }) => boolean;
 };
-
-const aLaSerie = (series: readonly SerieId[], famille: "S" | "L") =>
-  series.length === 0 || series.some((serie) => estSerieL(serie) === (famille === "L"));
 
 const LEVELS: CarteNiveau[] = [
   {
@@ -73,7 +68,6 @@ const LEVELS: CarteNiveau[] = [
     description: fr.accueil.niveau3eme,
     accent: "accent-svt",
     href: "/commencer?niveau=3eme",
-    filtre: (chapitre) => chapitre.niveau === "3eme",
   },
   {
     cle: "seconde-premiere",
@@ -82,7 +76,6 @@ const LEVELS: CarteNiveau[] = [
     description: fr.accueil.niveauSecondePremiere,
     accent: "accent-pc",
     href: "/commencer?niveau=seconde",
-    filtre: (chapitre) => chapitre.niveau === "seconde" || chapitre.niveau === "premiere",
   },
   {
     cle: "terminale-s",
@@ -91,7 +84,6 @@ const LEVELS: CarteNiveau[] = [
     description: fr.accueil.niveauTerminaleS,
     accent: "accent-maths",
     href: "/commencer?niveau=terminale&serie=S1",
-    filtre: (chapitre) => chapitre.niveau === "terminale" && aLaSerie(chapitre.series, "S"),
   },
   {
     cle: "terminale-l",
@@ -100,7 +92,6 @@ const LEVELS: CarteNiveau[] = [
     description: fr.accueil.niveauTerminaleL,
     accent: "accent-francais",
     href: "/commencer?niveau=terminale&serie=L2",
-    filtre: (chapitre) => chapitre.niveau === "terminale" && aLaSerie(chapitre.series, "L"),
   },
 ];
 
@@ -110,8 +101,7 @@ const STEPS = [
   { title: fr.accueil.step3, text: fr.accueil.step3Text },
 ];
 
-export function LandingPage() {
-  const { chapitres, exercices } = useContent();
+export function LandingPage({ stats }: { stats: StatsAccueil }) {
   const { profile } = useProfile();
   const { etat: compte } = useAccount();
   const { setIntroDone } = useUi();
@@ -205,16 +195,8 @@ export function LandingPage() {
     return () => cleanup?.();
   }, [lite]);
 
-  const cours = chapitres.filter((chapitre) => chapitre.matiere !== "annales");
-  const annales = chapitres.filter((chapitre) => chapitre.matiere === "annales");
-  const totalChapitres = cours.length;
-  const totalMatieres = new Set(cours.map((chapitre) => chapitre.matiere)).size;
-  const totalExercices = exercices.length;
-  const annalesBac = annales.filter((chapitre) => chapitre.niveau === "terminale").length;
-  const annalesBfem = annales.filter((chapitre) => chapitre.niveau === "3eme").length;
-  const anneesAnnales = annales
-    .map((chapitre) => Number(/20\d\d/.exec(chapitre.slug)?.[0]))
-    .filter(Number.isFinite);
+  const { chapitres: totalChapitres, matieres: totalMatieres, exercices: totalExercices } = stats;
+  const { annalesBac, annalesBfem, anneesAnnales } = stats;
 
   /* Compte à rebours : celui de l'élève s'il a saisi sa date, sinon celui de
      la session nationale quand ses dates officielles sont publiées. Calculé
@@ -544,7 +526,7 @@ export function LandingPage() {
 
         <div className="mt-8 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
           {LEVELS.map((level, index) => {
-            const count = cours.filter(level.filtre).length;
+            const count = stats.niveaux[level.cle] ?? 0;
             return (
               <Reveal key={level.cle} delay={index * 0.08}>
                 <GlassCard spotlight className={cn("group h-full p-6", level.accent)} as="article">
@@ -578,7 +560,7 @@ export function LandingPage() {
       </section>
 
       {/* ------------------------------------------------------------ ANNALES */}
-      {annales.length > 0 && (
+      {stats.annales > 0 && (
         <section className="wrap py-8 sm:py-12">
           <Reveal>
             <GlassCard spotlight className="overflow-hidden p-6 sm:p-10">
@@ -623,9 +605,7 @@ export function LandingPage() {
                     </div>
                   </div>
                   <div className="mt-3 flex flex-wrap gap-2" aria-label="Sessions disponibles">
-                    {[...new Set(anneesAnnales)]
-                      .sort((a, b) => b - a)
-                      .map((annee) => (
+                    {anneesAnnales.map((annee) => (
                         <span
                           key={annee}
                           className="rounded-full border border-line bg-[var(--surface)] px-3 py-1 font-mono text-[0.78rem] text-ink-soft"
@@ -859,7 +839,7 @@ export function LandingPage() {
               </div>
               <div>
                 <p className="font-display text-4xl font-semibold text-ink">
-                  <Counter value={annales.length} />
+                  <Counter value={stats.annales} />
                 </p>
                 <p className="mt-1 text-[0.74rem] uppercase tracking-[0.14em] text-ink-muted">
                   {fr.accueil.statAnnales}

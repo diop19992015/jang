@@ -7,6 +7,7 @@ import { ListChecks, RotateCcw, Search, SlidersHorizontal } from "lucide-react";
 import { ExerciseCard } from "@/components/chapter/exercise-card";
 import { useExerciceDetails } from "@/components/exercises/use-exercice-details";
 import { useContent } from "@/components/providers/content-provider";
+import { ChargementContenu } from "@/components/ui/chargement-contenu";
 import { useProfile } from "@/components/providers/profile-provider";
 import { PageHeader } from "@/components/shell/app-shell";
 import { GlassCard } from "@/components/ui/glass-card";
@@ -58,7 +59,7 @@ export function ExercisesView({
   initialQuery?: string;
 }) {
   const { profile } = useProfile();
-  const { exercicesPourProfil, chapitresProfil, getChapitre } = useContent();
+  const { pret, exercicesPourProfil, chapitresProfil, getChapitre } = useContent();
 
   const [matiere, setMatiere] = useState<MatiereId | "toutes">(
     parseMatiere(initialMatiere),
@@ -142,6 +143,8 @@ export function ExercisesView({
   const nombre = pagination.cle === filtreCle ? pagination.nombre : PAGE;
   const visibles = exercices.slice(0, nombre);
   const { details, erreur } = useExerciceDetails(visibles.map((exercice) => exercice.id));
+
+  if (!pret) return <ChargementContenu />;
 
   return (
     <div className="space-y-5">

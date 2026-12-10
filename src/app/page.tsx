@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 
 import { LandingPage } from "@/components/landing/landing-page";
 import { PageTransition } from "@/components/ui/page-transition";
+import { getStatsAccueil } from "@/lib/content/loader";
 
 export const metadata: Metadata = {
   title: "Jàng — Réviser, réussir le BAC et le BFEM",
@@ -12,7 +13,7 @@ export const metadata: Metadata = {
 export default function HomePage() {
   return (
     <PageTransition>
-      <LandingPage />
+      <LandingPage stats={getStatsAccueil()} />
     </PageTransition>
   );
 }

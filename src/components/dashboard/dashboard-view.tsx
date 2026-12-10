@@ -17,6 +17,7 @@ import { useMemo } from "react";
 import { SerieAPreciser, SerieBac } from "@/components/dashboard/serie-bac";
 import { Counter } from "@/components/effects/reveal";
 import { useContent } from "@/components/providers/content-provider";
+import { ChargementContenu } from "@/components/ui/chargement-contenu";
 import { useNotes } from "@/components/providers/notes-provider";
 import { useProfile } from "@/components/providers/profile-provider";
 import { useProgress } from "@/components/providers/progress-provider";
@@ -32,7 +33,7 @@ import { cn, daysUntil, formatRelative, truncate } from "@/lib/utils";
 
 export function DashboardView() {
   const { profile } = useProfile();
-  const { chapitresProfil, chapitres, exercicesPourProfil } = useContent();
+  const { pret, chapitresProfil, chapitres, exercicesPourProfil } = useContent();
   const { progress, streak, week, mastery, setStatut } = useProgress();
   const { notes, setActiveId } = useNotes();
   const { setNotesOpen, setAiOpen } = useUi();
@@ -81,6 +82,8 @@ export function DashboardView() {
   }).filter((item) => item.total > 0);
 
   const matiereDuProchain = prochain ? chapitres.find((item) => item.id === prochain.id)?.matiere : null;
+
+  if (!pret) return <ChargementContenu />;
 
   return (
     <div className="space-y-6">
