@@ -24,6 +24,7 @@ import { useProfile } from "@/components/providers/profile-provider";
 import { useProgress } from "@/components/providers/progress-provider";
 import { useSettings } from "@/components/providers/settings-provider";
 import { useUi } from "@/components/providers/ui-provider";
+import { Logo } from "@/components/brand/logo";
 import { MOBILE_NAV, NAV_ITEMS } from "@/lib/navigation";
 import { fr } from "@/lib/i18n/fr";
 import { matiereHref } from "@/lib/routes";
@@ -59,31 +60,6 @@ export function useActiveHref() {
     }
     return pathname.startsWith(href);
   };
-}
-
-export function Logo({ compact = false }: { compact?: boolean }) {
-  return (
-    <Link
-      href="/"
-      className="group inline-flex items-center gap-2.5"
-      aria-label="Jàng — accueil"
-    >
-      <span className="relative flex h-9 w-9 items-center justify-center overflow-hidden rounded-xl border border-line-strong bg-[var(--accent-soft)] font-display text-lg font-bold text-[var(--accent)] transition-transform group-hover:-rotate-6">
-        J
-        <span className="absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-[var(--accent)] to-transparent" />
-      </span>
-      {!compact && (
-        <span className="flex flex-col leading-none">
-          <span className="font-display text-[1.05rem] font-semibold tracking-tight text-ink">
-            Jàng
-          </span>
-          <span className="mt-1 text-[0.58rem] font-medium uppercase tracking-[0.22em] text-ink-muted">
-            BAC · BFEM
-          </span>
-        </span>
-      )}
-    </Link>
-  );
 }
 
 function ProfileCard() {

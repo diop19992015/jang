@@ -18,6 +18,8 @@ export const STORAGE_KEYS = {
   bubbles: `${PREFIX}bubbles`,
   intro: `${PREFIX}intro`,
   notesSupprimees: `${PREFIX}notes-supprimees`,
+  /** Identité visuelle déjà appliquée sur cet appareil (migration unique). */
+  identite: `${PREFIX}identite`,
 } as const;
 
 /** Clés synchronisées avec le compte (voir sync-provider). */

@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, JetBrains_Mono, Sora } from "next/font/google";
+import { Archivo, Caveat, Inter, JetBrains_Mono } from "next/font/google";
 
 import "katex/dist/katex.min.css";
 import "./globals.css";
@@ -13,14 +13,22 @@ import { getContentIndexPublie } from "@/lib/content/loader";
 import { fr } from "@/lib/i18n/fr";
 
 const inter = Inter({
-  subsets: ["latin"],
+  subsets: ["latin", "latin-ext"],
   variable: "--font-inter",
   display: "swap",
 });
 
-const sora = Sora({
-  subsets: ["latin"],
-  variable: "--font-sora",
+/** Titres : Archivo, une grotesque franche et lisible. */
+const archivo = Archivo({
+  subsets: ["latin", "latin-ext"],
+  variable: "--font-archivo",
+  display: "swap",
+});
+
+/** Notes manuscrites, avec parcimonie. */
+const caveat = Caveat({
+  subsets: ["latin", "latin-ext"],
+  variable: "--font-caveat",
   display: "swap",
 });
 
@@ -42,7 +50,7 @@ export const metadata: Metadata = {
   appleWebApp: {
     capable: true,
     title: "Jàng",
-    statusBarStyle: "black-translucent",
+    statusBarStyle: "default",
   },
   formatDetection: { telephone: false },
   icons: {
@@ -64,13 +72,14 @@ export const viewport: Viewport = {
   initialScale: 1,
   maximumScale: 5,
   viewportFit: "cover",
-  themeColor: [{ media: "(prefers-color-scheme: dark)", color: "#06070e" }],
+  themeColor: "#fbfaf4",
 };
 
 const themeScript = `(function(){try{
   var raw = localStorage.getItem('jang:v1:settings');
   var s = raw ? JSON.parse(raw) : {};
-  var theme = s.theme || 'sombre';
+  var theme = s.theme || 'clair';
+  if (theme === 'sombre' && localStorage.getItem('jang:v1:identite') !== '"cahier"') theme = 'clair';
   if (theme === 'systeme') theme = window.matchMedia('(prefers-color-scheme: light)').matches ? 'clair' : 'sombre';
   var auto = s.modeLeger === 'auto';
   var saveData = navigator.connection && navigator.connection.saveData;
@@ -89,10 +98,10 @@ export default async function RootLayout({ children }: { children: React.ReactNo
   return (
     <html
       lang="fr"
-      data-theme="sombre"
+      data-theme="clair"
       data-lite="false"
       data-scroll-behavior="smooth"
-      className={`${inter.variable} ${sora.variable} ${jetbrains.variable}`}
+      className={`${inter.variable} ${archivo.variable} ${caveat.variable} ${jetbrains.variable}`}
       suppressHydrationWarning
     >
       <head>

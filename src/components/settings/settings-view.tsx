@@ -243,8 +243,8 @@ export function SettingsView() {
                 value={settings.theme}
                 onChange={(value) => setSetting("theme", value)}
                 options={[
-                  { value: "sombre", label: fr.reglages.themeSombre },
                   { value: "clair", label: fr.reglages.themeClair },
+                  { value: "sombre", label: fr.reglages.themeSombre },
                   { value: "systeme", label: fr.reglages.themeSysteme },
                 ]}
               />

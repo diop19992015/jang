@@ -13,8 +13,13 @@ import {
 import { STORAGE_KEYS, readStorage, writeStorage } from "@/lib/storage";
 import type { Settings } from "@/lib/types";
 
+/** Identité visuelle en vigueur. L'ancien thème sombre était enregistré sur
+    chaque appareil, même sans choix de l'élève : au premier passage, on
+    bascule une fois sur le Cahier. « Tableau noir » reste au choix. */
+const IDENTITE = "cahier";
+
 const DEFAULTS: Settings = {
-  theme: "sombre",
+  theme: "clair",
   modeLeger: "auto",
   tailleTexte: "normal",
   animations: "auto",
@@ -70,7 +75,7 @@ function applySettings(settings: Settings, lite: boolean) {
     settings.tailleTexte === "petit" ? "0.94" : settings.tailleTexte === "grand" ? "1.1" : "1",
   );
 
-  const themeColor = theme === "clair" ? "#f4f5fa" : "#06070e";
+  const themeColor = theme === "clair" ? "#fbfaf4" : "#17231f";
   document
     .querySelector('meta[name="theme-color"]')
     ?.setAttribute("content", themeColor);
@@ -85,6 +90,10 @@ export function SettingsProvider({ children }: { children: ReactNode }) {
     const timer = window.setTimeout(() => {
       const stored = readStorage<Partial<Settings>>(STORAGE_KEYS.settings, {});
       const next: Settings = { ...DEFAULTS, ...stored };
+      if (readStorage<string>(STORAGE_KEYS.identite, "") !== IDENTITE) {
+        if (next.theme === "sombre") next.theme = "clair";
+        writeStorage(STORAGE_KEYS.identite, IDENTITE);
+      }
       setSettings(next);
       setAutoLite(detectAutoLite());
       setReady(true);
