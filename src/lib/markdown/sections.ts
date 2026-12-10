@@ -26,10 +26,35 @@ export function slugify(input: string): string {
     .replace(/-+/g, "-");
 }
 
+const LATEX_SYMBOLS: Record<string, string> = {
+  circ: "∘", infty: "∞", to: "→", mapsto: "↦", times: "×", cdot: "·",
+  le: "≤", leq: "≤", leqslant: "≤", ge: "≥", geq: "≥", geqslant: "≥",
+  ne: "≠", neq: "≠", in: "∈", pm: "±", approx: "≈", pi: "π", alpha: "α",
+  beta: "β", theta: "θ", lambda: "λ", Delta: "Δ", omega: "ω", sum: "Σ",
+  int: "∫", R: "ℝ", C: "ℂ", N: "ℕ", Z: "ℤ", Q: "ℚ",
+};
+const DOUBLE_STRUCK: Record<string, string> = { R: "ℝ", C: "ℂ", N: "ℕ", Z: "ℤ", Q: "ℚ" };
+const SUPERSCRIPTS: Record<string, string> = { "2": "²", "3": "³", n: "ⁿ" };
+
+/** Formule LaTeX simple → texte lisible (« g \circ f » → « g ∘ f »). */
+function plainMath(tex: string): string {
+  return tex
+    .replace(/\\mathbb\{([A-Z])\}/g, (_, l: string) => DOUBLE_STRUCK[l] ?? l)
+    .replace(/\\sqrt\{([^{}]*)\}/g, "√$1")
+    .replace(/\\(?:mathrm|text|operatorname|mathbf|boldsymbol)\{([^{}]*)\}/g, "$1")
+    .replace(/\\(?:left|right|displaystyle|,|;|!|quad)/g, "")
+    .replace(/\\([a-zA-Z]+)/g, (m, name: string) => LATEX_SYMBOLS[name] ?? name)
+    .replace(/\^\{?([23n])\}?/g, (_, e: string) => SUPERSCRIPTS[e])
+    .replace(/_\{([^{}]*)\}/g, "$1")
+    .replace(/[_{}]/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
 /** Retire le Markdown d'un titre pour l'affichage dans le sommaire. */
 export function plainHeading(input: string): string {
   return input
-    .replace(/\$\$?([^$]+)\$\$?/g, "$1")
+    .replace(/\$\$?([^$]+)\$\$?/g, (_, tex: string) => plainMath(tex))
     .replace(/[*_`~]/g, "")
     .replace(/\[([^\]]+)\]\([^)]*\)/g, "$1")
     .trim();

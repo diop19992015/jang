@@ -60,6 +60,26 @@ const CONFIG: Record<
   },
 };
 
+/**
+ * Titre d'un bloc, rendu en Markdown en ligne pour afficher les formules
+ * (`$g \circ f$`), le gras, etc. Un début de titre qui ressemble à une liste
+ * ou à un titre Markdown (« 1. », « - », « # ») est échappé pour rester du
+ * texte. Les formules gardent leur casse malgré le titre en majuscules.
+ */
+function BlockTitle({ children }: { children: string }) {
+  const source = children
+    .replace(/^(\d+)([.)])(\s)/, "$1\\$2$3")
+    .replace(/^([-*+#>])(\s)/, "\\$1$2");
+  return (
+    <Markdown
+      inline
+      className="[&_.katex]:normal-case [&_.katex]:tracking-normal [&_.katex]:text-[1.2em]!"
+    >
+      {source}
+    </Markdown>
+  );
+}
+
 export function DirectiveBlocks({
   markdown,
   className,
@@ -92,7 +112,9 @@ export function DirectiveBlocks({
             >
               <summary className="flex cursor-pointer list-none items-center gap-2.5 text-[0.78rem] font-semibold uppercase tracking-[0.12em] text-ink-soft marker:content-none">
                 <span className="text-[var(--accent)]">{config.icon}</span>
-                <span className="flex-1">{title}</span>
+                <span className="flex-1">
+                  <BlockTitle>{title}</BlockTitle>
+                </span>
                 <span className="hidden text-[0.62rem] font-medium normal-case tracking-normal text-ink-muted sm:inline">
                   dépliable
                 </span>
@@ -116,7 +138,9 @@ export function DirectiveBlocks({
           >
             <h4 className="mb-2 flex items-center gap-2 text-[0.74rem] font-semibold uppercase tracking-[0.13em] text-ink-soft">
               <span className="text-[var(--accent)]">{config.icon}</span>
-              {title}
+              <span className="min-w-0">
+                <BlockTitle>{title}</BlockTitle>
+              </span>
             </h4>
             <Markdown compact={compact}>{segment.content}</Markdown>
           </section>
