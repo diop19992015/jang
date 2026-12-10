@@ -115,9 +115,17 @@ export function ChapterView({
     return () => observer.disconnect();
   }, [tab, sections, chapitre.id]);
 
-  const tabs: { id: TabId; label: string; icon: typeof BookOpen; count?: number; disabled?: boolean }[] = [
+  const tabs: {
+    id: TabId;
+    label: string;
+    /** Libellé court pour le téléphone, où les cinq onglets doivent tenir sur une ligne. */
+    short?: string;
+    icon: typeof BookOpen;
+    count?: number;
+    disabled?: boolean;
+  }[] = [
     { id: "resume", label: fr.chapitre.resume, icon: FileText, disabled: !chapitre.hasResume },
-    { id: "cours", label: fr.chapitre.cours, icon: BookOpen, disabled: !chapitre.hasCours },
+    { id: "cours", label: fr.chapitre.cours, short: "Cours", icon: BookOpen, disabled: !chapitre.hasCours },
     { id: "formules", label: fr.chapitre.formules, icon: Sigma, disabled: !chapitre.hasFormules },
     {
       id: "exercices",
@@ -283,8 +291,14 @@ export function ChapterView({
       </GlassCard>
 
       {/* Onglets */}
-      <div className="sticky top-14 z-20 -mx-1 overflow-x-auto border-b border-line bg-[var(--bg)]/85 px-1 backdrop-blur-xl">
-        <div role="tablist" aria-label={fr.chapitre.sommaire} className="flex min-w-max gap-1 py-1.5">
+      {/* Sur téléphone, les cinq onglets tiennent sur une grille (aucun onglet
+          caché hors de l'écran) ; à partir de 640 px, ligne classique. */}
+      <div className="sticky top-14 z-20 -mx-1 border-b border-line bg-[var(--bg)]/85 px-1 backdrop-blur-xl sm:overflow-x-auto">
+        <div
+          role="tablist"
+          aria-label={fr.chapitre.sommaire}
+          className="grid grid-cols-5 gap-0.5 py-1.5 sm:flex sm:min-w-max sm:gap-1"
+        >
           {tabs.map((item) => {
             const Icon = item.icon;
             const actif = tab === item.id;
@@ -299,20 +313,38 @@ export function ChapterView({
                 disabled={item.disabled}
                 onClick={() => setTab(item.id)}
                 className={cn(
-                  "inline-flex min-h-10 items-center gap-1.5 rounded-xl px-3 py-1.5 text-[0.78rem] font-medium transition-colors sm:min-h-0",
+                  "flex min-h-12 min-w-0 flex-col items-center justify-center gap-0.5 rounded-xl px-0.5 py-1.5 text-center text-[0.7rem] font-medium leading-tight transition-colors sm:inline-flex sm:min-h-0 sm:flex-row sm:gap-1.5 sm:px-3 sm:text-[0.78rem]",
                   actif
                     ? "bg-[var(--accent-soft)] text-[var(--accent)]"
                     : "text-ink-muted hover:bg-[var(--surface)] hover:text-ink",
                   item.disabled && "cursor-not-allowed opacity-40",
                 )}
               >
-                <Icon size={13} aria-hidden="true" />
-                {item.label}
-                {typeof item.count === "number" && item.count > 0 && (
-                  <span className="rounded-full bg-[var(--surface-hover)] px-1.5 text-[0.62rem] tabular-nums">
-                    {item.count}
-                  </span>
-                )}
+                {/* Téléphone : le nombre est une pastille sur l'icône, pour
+                    laisser toute la largeur au libellé (jamais tronqué). */}
+                <span className="relative inline-flex">
+                  <Icon size={13} aria-hidden="true" />
+                  {typeof item.count === "number" && item.count > 0 && (
+                    <span className="absolute -top-1.5 left-3 rounded-full bg-[var(--surface-hover)] px-1 text-[0.58rem] leading-tight tabular-nums sm:hidden">
+                      {item.count}
+                    </span>
+                  )}
+                </span>
+                <span className="flex max-w-full items-center gap-1">
+                  {item.short ? (
+                    <>
+                      <span className="sm:hidden">{item.short}</span>
+                      <span className="hidden sm:inline">{item.label}</span>
+                    </>
+                  ) : (
+                    item.label
+                  )}
+                  {typeof item.count === "number" && item.count > 0 && (
+                    <span className="hidden rounded-full bg-[var(--surface-hover)] px-1.5 text-[0.62rem] tabular-nums sm:inline">
+                      {item.count}
+                    </span>
+                  )}
+                </span>
               </button>
             );
           })}

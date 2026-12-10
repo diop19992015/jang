@@ -71,8 +71,9 @@ $$
 \qquad
 \sin^2\alpha = \frac{1 - \cos 2\alpha}{2}
 $$
+Al-Kashi (généralisation de Pythagore) :
 $$
-a^2 = b^2 + c^2 - 2bc\cos A \quad \text{(Al-Kashi, généralisation de Pythagore)}
+a^2 = b^2 + c^2 - 2bc\cos A
 $$
 
 :::

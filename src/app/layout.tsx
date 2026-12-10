@@ -8,6 +8,7 @@ import { AppProviders } from "@/components/providers";
 import { ContentProvider } from "@/components/providers/content-provider";
 import { BubbleDock } from "@/components/bubbles/bubble-dock";
 import { CommandPalette } from "@/components/command-palette";
+import { OverflowWatcher } from "@/components/markdown/overflow-watcher";
 import { getContentIndex } from "@/lib/content/loader";
 import { fr } from "@/lib/i18n/fr";
 
@@ -105,6 +106,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
             {children}
             <BubbleDock />
             <CommandPalette />
+            <OverflowWatcher />
           </ContentProvider>
         </AppProviders>
       </body>

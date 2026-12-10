@@ -8,6 +8,7 @@ import type { ReactNode } from "react";
 import "katex/contrib/mhchem";
 
 import { slugify } from "@/lib/markdown/sections";
+import { remarkStackFormulas } from "@/lib/markdown/stack-formulas";
 import { cn } from "@/lib/utils";
 
 function childrenToText(children: ReactNode): string {
@@ -55,9 +56,16 @@ const components = {
       </a>
     );
   },
+  // Le bandeau « fais glisser » n'apparaît que si le tableau dépasse la
+  // largeur de l'écran (attribut posé par OverflowWatcher).
   table: ({ children }: { children?: ReactNode }) => (
-    <div className="overflow-x-auto rounded-xl border border-line">
-      <table>{children}</table>
+    <div className="table-cadre">
+      <p className="indice-defilement" aria-hidden="true">
+        ↔ Tableau large : fais-le glisser pour voir toutes les colonnes
+      </p>
+      <div className="table-defile overflow-x-auto rounded-xl border border-line">
+        <table>{children}</table>
+      </div>
     </div>
   ),
 };
@@ -85,7 +93,7 @@ export function Markdown({
   if (!children?.trim()) return null;
 
   const plugins: Pick<Options, "remarkPlugins" | "rehypePlugins"> = {
-    remarkPlugins: [remarkGfm, remarkMath],
+    remarkPlugins: [remarkGfm, remarkMath, remarkStackFormulas],
     rehypePlugins: [[rehypeKatex, { strict: false, trust: false, throwOnError: false }]],
   };
 
