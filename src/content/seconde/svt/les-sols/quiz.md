@@ -7,8 +7,8 @@ demo: false
 
 Quel est le rôle principal de l’horizon A d’un sol ?
 
-- [ ] Recevoir la roche mère
 - [x] Accumuler l’humus et abriter l’activité biologique
+- [ ] Recevoir la roche mère
 - [ ] Accumuler les sels uniquement
 - [ ] Retenir l’eau du sous-sol
 
@@ -19,8 +19,8 @@ Quel est le rôle principal de l’horizon A d’un sol ?
 Quel sol convient le mieux au riz de bas-fond sans irrigation ?
 
 - [ ] Le sol sableux du sahel
-- [x] Le sol argileux des bas-fonds
 - [ ] Le sol salin du littoral
+- [x] Le sol argileux des bas-fonds
 - [ ] Le sol calcaire
 
 > Le sol argileux retient l’eau : les bas-fonds inondés en saison des pluies sont donc adaptés au riz de pluie, contrairement au sable qui draine trop vite.
@@ -31,8 +31,8 @@ Que signifie la présence de croûtes blanches à la surface du sol ?
 
 - [ ] Le sol est très riche en humus
 - [ ] Le sol est acide
-- [x] Le sol est salin (salinisation)
 - [ ] Le sol est limoneux
+- [x] Le sol est salin (salinisation)
 
 > Les croûtes blanches sont des sels accumulés par évaporation : c’est la **salinisation**, typique des sols irrigués sans drainage ou du littoral.
 

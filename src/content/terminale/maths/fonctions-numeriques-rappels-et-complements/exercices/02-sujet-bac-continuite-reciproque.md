@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Continuité, réciproque et existence de solution
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Pour la partie A, calcule la limite en 1 après factorisation, puis donne la valeur qui rend continue la fonction.
   - Pour la partie B, étudie le signe de f' pour établir les variations, puis lis les solutions de f(x) = k dans le tableau.

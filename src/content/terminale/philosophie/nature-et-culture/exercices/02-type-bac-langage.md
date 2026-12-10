@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Le langage fait-il l’homme ?
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Définis langage (système de signes arbitraires, sociaux, productifs) et « faire » (donner son humanité).
   - Thèse : le langage exprime une pensée déjà là. Antithèse : il structure et constitue la pensée.

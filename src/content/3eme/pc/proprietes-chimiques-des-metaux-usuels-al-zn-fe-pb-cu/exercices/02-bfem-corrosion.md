@@ -2,7 +2,6 @@
 titre: Sujet type BFEM — Corrosion et protection des métaux
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Lis d’abord la série de réactivité : elle sert à justifier chaque réaction.
   - Un métal avant (H) dégage H₂ avec HCl ; un métal après (H) ne réagit pas.

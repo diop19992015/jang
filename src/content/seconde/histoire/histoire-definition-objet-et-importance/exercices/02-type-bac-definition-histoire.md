@@ -2,7 +2,6 @@
 titre: "Type BAC — Définition, objet et importance de l’histoire"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifiez d’abord la nature de chaque document (écrit, oral, archéologique).
   - Repérez la thèse de l’auteur, puis ses arguments et ses preuves.

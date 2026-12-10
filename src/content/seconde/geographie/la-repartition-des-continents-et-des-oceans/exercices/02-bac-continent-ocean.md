@@ -1,9 +1,8 @@
 ---
-titre: "BAC — Commentaire de carte : continents, océans et position du Sénégal"
+titre: "Sujet type BAC — Commentaire de carte : continents, océans et position du Sénégal"
 description: Sujet d’examen — commentaire de planisphère et questionnaire.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Commence toujours par la légende, l’échelle et le titre de la carte.
   - Chaque localisation se fait « par rapport à un repère » (équateur, Greenwich, un continent).
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** Planisphère : les sept continents, les cinq océans, l’équateur et le méridien de Greenwich.
 

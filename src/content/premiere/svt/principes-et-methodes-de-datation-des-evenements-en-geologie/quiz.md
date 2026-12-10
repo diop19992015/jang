@@ -18,8 +18,8 @@ Que donne la datation relative ?
 
 Selon le principe de superposition, quelle est la couche la plus ancienne d’une série non perturbée ?
 
-- [ ] La couche du haut
 - [x] La couche du bas
+- [ ] La couche du haut
 - [ ] La couche la plus fine
 - [ ] Celle qui contient des fossiles
 
@@ -41,8 +41,8 @@ Quelle est la demi-vie du carbone 14 ?
 Un échantillon ne contient plus que 1/4 de son uranium 238 initial (demi-vie 4,47 Ga). Quel est son âge ?
 
 - [ ] 4,47 Ga
-- [x] 8,94 Ga (2 demi-vies)
 - [ ] 2,24 Ga
 - [ ] 17,88 Ga
+- [x] 8,94 Ga (2 demi-vies)
 
 > 1/4 = (1/2)², donc **2 demi-vies** se sont écoulées : $t = 2 \times 4{,}47 = 8{,}94$ Ga. Chaque moitié restante correspond à une demi-vie supplémentaire.

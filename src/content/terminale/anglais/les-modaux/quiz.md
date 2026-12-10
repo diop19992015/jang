@@ -7,8 +7,8 @@ demo: false
 
 Dans « Candidates ______ arrive at 7 a.m. for the BAC », quel modal exprime une obligation extérieure (règle officielle) ?
 
-- [ ] mustn’t
 - [x] have to
+- [ ] mustn’t
 - [ ] can
 - [ ] might
 
@@ -18,9 +18,9 @@ Dans « Candidates ______ arrive at 7 a.m. for the BAC », quel modal exprime un
 
 Quelle phrase est correctement formée ?
 
+- [x] She should revise her lessons every evening.
 - [ ] You must to revise every evening.
 - [ ] He cans speak English very well.
-- [x] She should revise her lessons every evening.
 - [ ] Does she can swim?
 
 > Après un modal, on emploie la **base verbale** sans *to* et sans *-s* : *should revise*. Les autres phrases enfreignent les règles : ~~must to revise~~, ~~cans~~, ~~Does she can~~ (les questions se forment avec le modal seul).
@@ -40,8 +40,8 @@ Quelle phrase est correctement formée ?
 
 Quelle phrase exprime une interdiction (et non une absence d’obligation) ?
 
-- [ ] You don’t have to use your phone in class.
 - [x] You mustn’t use your phone in class.
+- [ ] You don’t have to use your phone in class.
 - [ ] You can use your phone in class.
 - [ ] You should use your phone in class.
 

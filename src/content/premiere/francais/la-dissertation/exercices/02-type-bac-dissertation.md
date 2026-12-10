@@ -2,7 +2,6 @@
 titre: Type BAC — Dissertation littéraire complète
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Décomposez le sujet : chaque terme compte, surtout les adverbes.
   - Prévoyez une citation africaine (Senghor, Cabral) en plus des auteurs européens.

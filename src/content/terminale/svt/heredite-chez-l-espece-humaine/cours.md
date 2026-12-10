@@ -15,6 +15,8 @@ objectifs:
 :::remarque À quoi ça sert au BAC ?
 L’hérédité chez l’homme est un chapitre « points faciles » : dessiner un arbre généalogique, reconnaître un mode de transmission (autosomique récessif, lié au sexe), calculer des probabilités pour un enfant à naître. Le BAC y ajoute souvent les **groupes sanguins** (codominance) et une question d’**actualité scientifique** sur les anomalies chromosomiques et la bioéthique. Tout cela repose sur les lois de Mendel déjà vues.
 
+:::
+
 ## L’arbre généalogique
 
 :::definition Arbre généalogique
@@ -38,6 +40,8 @@ Document qui représente la **filiation** d’une famille sur plusieurs généra
 :::exemple Un cas classique
 Un couple de parents normaux a un enfant albinos : le caractère est **récessif**, les deux parents sont **porteurs** $Aa$. Chaque enfant a $1/4$ de probabilité d’être albinos et $1/2$ d’être porteur sain. C’est le raisonnement attendu dans un sujet de BAC.
 
+:::
+
 ## L’hérédité autosomale
 
 ### L’albinisme
@@ -50,6 +54,8 @@ Maladie **autosomique récessive** : absence totale ou partielle de **mélanine*
 Le gène est porté par un **chromosome non sexuel** (autosome) : hommes et femmes sont concernés à parts égales, et la transmission ne dépend pas du sexe. Le paludisme et l’environnement solaire rendent la protection des albinos (chapeau, vêtements, crème) particulièrement importante au Sénégal, où le **mélanome** des albinos est un problème de santé publique.
 
 ### Les groupes sanguins
+
+:::
 
 :::formule Le système ABO
 Le gène $I$ possède trois allèles **codominants** : $I^A$ et $I^B$ (codominants entre eux) sont **dominants** sur $i$ (récessif).
@@ -73,8 +79,12 @@ Le gène $I$ possède trois allèles **codominants** : $I^A$ et $I^B$ (codominan
 :::exemple Déduire une parenté
 Un enfant de groupe **O** ($ii$) a forcément reçu un allèle $i$ de chaque parent : si sa mère est de groupe A ($I^Ai$), le père doit porter aussi $i$ (A $I^Ai$, B, AB ou O). Les groupes sanguins servent aussi, avec les **marqueurs génétiques**, à vérifier une **paternité** — jamais à l’affirmer seule.
 
+:::
+
 :::erreur Attention
 La codominance **n’est pas** la dominance incomplète : chez $I^AI^B$, les deux allèles s’expriment **tous les deux** (antigènes A et B présents), alors qu’en dominance incomplète le phénotype intermédiaire serait un mélange. Et le groupe O est **récessif** ($ii$) : un parent O ne peut transmettre que $i$.
+
+:::
 
 ## L’hérédité liée au sexe
 
@@ -110,8 +120,12 @@ $$
 :::exemple Le cas Victoria
 La reine Victoria, porteuse saine ($X^HX^h$), a transmis l’hémophilie à plusieurs de ses fils (atteints) et à ses filles porteuses, qui ont propagé le gène dans les familles royales d’Europe — illustration parfaite de la transmission mère → fils et de la **sauterie du gène** (le père atteint ne transmet jamais le gène à ses fils).
 
+:::
+
 :::piege Le piège du père atteint
 Un père hémophile ($X^hY$) et une mère non porteuse ($X^HX^H$) ont **toutes des filles porteuses saines** et **aucun enfant atteint** : le père donne son $X^h$ à ses filles (qui deviennent porteuses) et son $Y$ à ses fils. Ne jamais écrire « les filles sont atteintes ».
+
+:::
 
 ## Anomalies et bioéthique
 
@@ -129,10 +143,14 @@ Un père hémophile ($X^hY$) et une mère non porteuse ($X^HX^H$) ont **toutes d
 :::remarque Origine : l’erreur de ségrégation
 Ces anomalies viennent d’une **non-disjonction** pendant la méiose : les chromosomes homologues (ou les chromatides) ne se séparent pas → un gamète reçoit **deux** copies (ou zéro) d’un chromosome. La fécondation par un gamète normal donne $2n \pm 1$.
 
+:::
+
 :::exemple Le dépistage
 Le dépistage de la trisomie 21 repose sur l’**âge maternel**, le **test sérique** maternel et l’**échographie** ; le diagnostic repose sur le **caryotype** (nombre et forme des chromosomes) et parfois l’amniocentèse. Au Sénégal, le conseil génétique se développe dans les maternités de référence (hôpital de Fann).
 
 ### La bioéthique
+
+:::
 
 :::formule Les grands principes
 1. **Non-malfaisance** : ne pas nuire au patient ni à l’embryon.

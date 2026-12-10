@@ -2,7 +2,6 @@
 titre: Sujet type BAC — La liberté est-elle un don ou une conquête ?
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Définis « don » (ce qui est donné d’avance) et « conquête » (ce qui s’acquiert par un effort).
   - Thèse : la liberté est donnée — le cogito, la dignité (Descartes, Kant). Antithèse : tout nous détermine (Spinoza, Freud, Durkheim).

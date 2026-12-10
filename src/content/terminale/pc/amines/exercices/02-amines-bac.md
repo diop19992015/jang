@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Amines : identification, basicité et réactions
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifie d’abord la classe de chaque amine à partir de la formule développée.
   - Pour le pH, rappelle l’équation d’ionisation et $[OH^-] \approx \sqrt{K_bC_0}$.

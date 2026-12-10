@@ -7,8 +7,8 @@ demo: false
 
 Quel est l'image du point $A(2\,;\,3)$ par la translation de vecteur $\vec{v}(-1\,;\,5)$ ?
 
-- [ ] $(3\,;\,8)$
 - [x] $(1\,;\,8)$
+- [ ] $(3\,;\,8)$
 - [ ] $(1\,;\,-2)$
 - [ ] $(-1\,;\,15)$
 
@@ -31,8 +31,8 @@ Quels sont les points invariants de la symétrie orthogonale d'axe $(\Delta)$ ?
 
 - [ ] Le centre de symétrie uniquement
 - [ ] Aucun point du plan
-- [x] Exactement les points de la droite $(\Delta)$
 - [ ] Tous les points du plan
+- [x] Exactement les points de la droite $(\Delta)$
 
 > Un point $M$ de $(\Delta)$ est son propre image : l'axe est la perpendiculaire au milieu de $[MM']$ de longueur nulle. Tout point hors de l'axe est déplacé.
 
@@ -41,8 +41,8 @@ Quels sont les points invariants de la symétrie orthogonale d'axe $(\Delta)$ ?
 Deux symétries orthogonales d'axes parallèles à distance $d = 3$ ont pour composée :
 
 - [ ] Une rotation d'angle $3$
-- [x] Une translation de norme $6$, perpendiculaire aux axes
 - [ ] Une homothétie de rapport $2$
 - [ ] La transformation identité
+- [x] Une translation de norme $6$, perpendiculaire aux axes
 
 > Deux axes parallèles à distance $d$ donnent une translation de norme $2d = 2 \times 3 = 6$, de direction perpendiculaire aux axes. C'est la règle de composition des symétries.

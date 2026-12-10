@@ -1,9 +1,8 @@
 ---
-titre: "BAC — Les problèmes des villes du tiers monde : analyse de documents"
+titre: "Sujet type BAC — Les problèmes des villes du tiers monde : analyse de documents"
 description: Sujet d’examen — analyse de documents sur la dynamique et les problèmes des villes du Sud.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Analyse chaque document : nature, message, chiffres clés.
   - Explique chaque problème par des causes précises, puis donne des solutions.
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** « Entre 2000 et 2023, la population de Lagos est passée de 7 à 24 millions d’habitants. Plus de 60 % des ménages vivent dans des quartiers non planifiés sans eau courante. » (d’après l’ONU-Habitat)
 

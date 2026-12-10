@@ -2,7 +2,6 @@
 titre: "Type BAC — La civilisation de l’Égypte pharaonique"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifie la nature de chaque document avant toute analyse.
   - Pour la chronologie, retiens trois ancres : 3100, ~2550, 30 av. J.-C.

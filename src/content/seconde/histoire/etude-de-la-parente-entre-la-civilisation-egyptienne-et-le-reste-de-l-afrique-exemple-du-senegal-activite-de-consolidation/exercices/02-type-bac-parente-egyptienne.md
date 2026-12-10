@@ -2,7 +2,6 @@
 titre: "Type BAC — L’Égypte, civilisation africaine : exemple du Sénégal"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifie la nature de chaque document avant de le commenter.
   - Suis le plan : thèse → preuves → exemple du Sénégal → limite.

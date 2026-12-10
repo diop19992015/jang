@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Division euclidienne et signe d’un polynôme
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Détermine $\alpha$ par le passage au limite ou en testant les diviseurs possibles de $P(0)$, puis fais la division.
   - Utilise le critère du reste : $P(\alpha) = 0$ pour que $(x-\alpha)$ soit un facteur.

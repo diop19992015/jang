@@ -15,6 +15,8 @@ objectifs:
 :::remarque À quoi ça sert au BAC ?
 Les lois de Mendel sont le socle de toute la génétique : croisements, arbres généalogiques, groupes sanguins, drépanocytose. Le BAC demande presque chaque année de **faire un croisement**, de **prédire les proportions** (3:1, 9:3:3:1, 1:1), d’**expliquer une loi par la méiose** et de **lire une carte factorielle**. Un sujet bien maîtrisé vaut plusieurs points sûrs, et il ouvre les questions d’hérédité chez l’homme.
 
+:::
+
 ## Rappels : le vocabulaire du croisement
 
 :::definition Les mots-clés
@@ -58,6 +60,8 @@ Les $AA$ et $Aa$ sont phénotypiquement identiques (dominance) : les $3/4$ de la
 
 ### Le test-cross (croisement de recouvrement)
 
+:::
+
 :::formule Pourquoi faire un test-cross ?
 On croise un individu de phénotype dominant **de génotype inconnu** avec un homozygote récessif $aa$ :
 | Génotype testé | Descendance attendue | Lecture |
@@ -69,6 +73,8 @@ Un seul individu récessif dans la descendance prouve que le parent était $Aa$.
 
 :::exemple Chez l’homme : l’albinisme
 L’albinisme est récessif ($a$). Un couple de phénotype normal qui a un enfant albinos est forcément $Aa \times Aa$ : le caractère récessif s’est manifesté dans la F2. Chaque enfant a alors $1/4$ de chances d’être albinos, $1/2$ d’être porteur sain $Aa$, $1/4$ d’être homozygote normal $AA$.
+
+:::
 
 ## Le dihybridisme : deux caractères à la fois
 
@@ -93,8 +99,12 @@ Le croisement $AaBb \times AaBb$ donne $16$ combinaisons équiprobables, d’où
 :::erreur Attention
 Le rapport **9:3:3:1** n’est valable que si les gènes sont **indépendants** et si les deux couples d’allèles présentent une **dominance complète**. Sinon, on observe des rapports déviés (dominance incomplète, épistase, gènes liés) : le BAC aime justement ces dérogations.
 
+:::
+
 :::exemple Un croisement dihybride utile
 Croisement $AaBb \times aabb$ (test-cross dihybride) : $AaBb$ donne 4 gamètes équiprobables, donc la descendance se répartit en **1:1:1:1** — la preuve expérimentale de l’indépendance des allèles, plus rapide à lire que le 9:3:3:1.
+
+:::
 
 ## L’interprétation chromosomique
 
@@ -114,6 +124,8 @@ Pour $n$ couples de gènes indépendants : $2^n$ types de gamètes et $3^n$ phé
 
 :::remarque Et le brassage intrachromosomique ?
 Les gènes situés sur le **même** chromosome tendent à être transmis ensemble (gènes **liés**) : le 9:3:3:1 disparaît. Mais les **crossing-over** de l’**anaphase I** échangent des segments entre chromatides homologues et **dissocient** partiellement les gènes voisins : c’est le brassage intrachromosomique, qui rend possible l’établissement des cartes factorielles.
+
+:::
 
 ## Les cartes factorielles
 
@@ -141,8 +153,12 @@ Les gènes $A$ et $B$ sont donc voisins (écart faible) : ils sont **liés**, ma
 :::remarque Pourquoi 50 % au maximum ?
 Au-delà d’environ $50\ \text{cM}$, les crossing-over multiples brouillent le signal : les gènes très éloignés se comportent **comme s’ils étaient indépendants** (50 % de recombinés), même s’ils sont sur le même chromosome. Une distance ne se mesure donc bien que pour des gènes **voisins**.
 
+:::
+
 :::exemple Repères sénégalais
 Chez l’homme, le gène de l’**albinisme** et celui du **daltonisme** sont situés sur le chromosome X : leur lien se lit sur la carte du chromosome X. Dans l’**élevage du bétail** et la **sélection du mil et de l’arachide**, les sélectionneurs utilisent les cartes factorielles pour suivre les gènes de résistance à la sécheresse ou au mildiou, et associer plusieurs qualités dans une même variété.
+
+:::
 
 ## Ce qu’il faut retenir
 

@@ -2,7 +2,6 @@
 titre: "Régions polaires : décrire le froid et ses enjeux"
 difficulte: 1
 type: entrainement
-annee: 2024
 indices:
   - Arctique = mer + banquise ; Antarctique = continent + calotte.
   - Toundra sans arbres à cause du pergélisol ; taïga = conifères.

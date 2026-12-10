@@ -20,8 +20,8 @@ Quelle date marque l’abolition définitive de l’esclavage dans les colonies 
 
 - [ ] 1444
 - [ ] 1794
-- [x] 1848
 - [ ] 1960
+- [x] 1848
 
 > L’esclavage est aboli en 1794 puis **rétabli en 1802** ; l’abolition **définitive** dans les colonies françaises date de **1848** (loi portée par Victor Schœlcher).
 
@@ -42,7 +42,7 @@ Que signifie « Middle Passage » ?
 
 - [ ] Le trajet des captifs du marché vers l’intérieur des terres
 - [ ] La route commerciale saharienne vers le Maghreb
-- [x] La traversée de l’Atlantique entre l’Afrique et les Amériques
 - [ ] La période d’abolition de la traite
+- [x] La traversée de l’Atlantique entre l’Afrique et les Amériques
 
 > Le **Middle Passage** (« passage du milieu ») est la deuxième étape du triangle : la traversée maritime où les captifs sont transportés vers les Amériques dans des conditions effroyables.

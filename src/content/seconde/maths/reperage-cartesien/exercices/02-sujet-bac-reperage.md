@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Repérage et droites
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Traduis chaque propriété géométrique en équation ou en critère de colinéarité.
   - Détermine les équations de droites par coefficient directeur puis point.

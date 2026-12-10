@@ -2,7 +2,6 @@
 titre: Type BAC — Discussion : la vérité est-elle relative ?
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Définissez « relative » : dépendante de qui ? du contexte ? de la culture ?
   - Distinguez relativisme des valeurs et relativisme de la vérité : le second se réfute lui-même.

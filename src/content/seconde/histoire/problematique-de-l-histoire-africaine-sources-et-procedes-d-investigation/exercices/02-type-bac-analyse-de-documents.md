@@ -2,7 +2,6 @@
 titre: "Type BAC — Analyse de documents : les sources de l’histoire africaine"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Commence par identifier la nature précise de chaque document.
   - Note les dates et les lieux avant toute interprétation.

@@ -28,6 +28,8 @@ Cultures pluviales (**mil, arachide, sorgho**) · **transhumance** · karité, n
 :::formule Les contraintes
 **Sécheresse** et longue saison sèche · **érosion** des sols fragiles · éloignement des marchés · raccourcissement de l’hivernage. Réponses : **reboisement**, diguettes, stockage, coopération **CEDEAO**.
 
+:::
+
 ## Méthode express
 
 1. **Situer** : latitude (10-25°), continent, type de région (savane ou steppe).

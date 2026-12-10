@@ -8,9 +8,9 @@ demo: false
 Dans « Les feuilles mortes se ramassent à la pelle », quels mots forment un champ lexical ?
 
 - [ ] Les mots rares et savants de la phrase
-- [x] *feuilles*, *mortes*, *ramassent*, *pelle*, tous liés à l’automne et à la décomposition
 - [ ] Les verbes conjugués de la phrase
 - [ ] Les mots communs à tous les textes français
+- [x] *feuilles*, *mortes*, *ramassent*, *pelle*, tous liés à l’automne et à la décomposition
 
 > Un champ lexical est un réseau de mots appartenant au même domaine de sens. Ici, ils appartiennent tous au domaine de l’automne et de la finitude ; c’est le regroupement, et non la valeur grammaticale des mots, qui le constitue.
 

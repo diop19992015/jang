@@ -2,7 +2,6 @@
 titre: Sujet type BFEM — Inéquations et problème de condition
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Pour chaque inéquation, calcule d’abord les deux points où la droite frontière coupe les axes.
   - Teste toujours l’origine $O(0, 0)$ pour savoir de quel côté hachurer.

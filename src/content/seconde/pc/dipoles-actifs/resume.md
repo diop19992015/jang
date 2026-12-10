@@ -28,7 +28,7 @@ $$
 | Association | Résultat |
 | --- | --- |
 | Série même sens | $\mathcal{E} = \mathcal{E}_1 + \mathcal{E}_2$, $r = r_1 + r_2$ |
-| Série opposés | $\mathcal{E} = |\mathcal{E}_1 - \mathcal{E}_2|$, $r = r_1 + r_2$ |
+| Série opposés | $\mathcal{E} = \vert \mathcal{E}_1 - \mathcal{E}_2\vert$, $r = r_1 + r_2$ |
 | Dérivation | $\mathcal{E} = \mathcal{E}_1 = \mathcal{E}_2$, capacité ajoutée |
 :::
 

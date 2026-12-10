@@ -2,7 +2,6 @@
 titre: Type BFEM — L’inversion après un adverbe négatif
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Repère le mot de départ (never, hardly, only, not until…) : c’est lui qui commande l’inversion.
   - Trouve l’auxiliaire de la phrase ; s’il n’y en a pas, ajoute do / does / did au bon temps.

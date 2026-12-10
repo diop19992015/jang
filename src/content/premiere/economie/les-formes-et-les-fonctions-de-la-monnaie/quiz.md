@@ -29,10 +29,10 @@ Quelle est la fonction de la monnaie qui permet de comparer le prix d’un riz e
 
 Quelle est la particularité de la monnaie fiduciaire ?
 
-- [x] Elle n’a aucune valeur intrinsèque : sa valeur repose sur la confiance dans l’État ou la banque centrale
 - [ ] Elle est fabriquée en or
 - [ ] Elle ne peut servir qu’à épargner
 - [ ] Elle a la valeur du papier dont elle est faite
+- [x] Elle n’a aucune valeur intrinsèque : sa valeur repose sur la confiance dans l’État ou la banque centrale
 
 > La **monnaie fiduciaire** (billets, écritures) ne vaut pas par la matière : un billet BCEAO ne « nourrit » pas. Sa valeur vient de la **garantie** de la banque centrale et de la **confiance** universelle qu’il inspire. C’est aussi le cas de la monnaie **scripturale** (chiffres sur un compte).
 
@@ -40,9 +40,9 @@ Quelle est la particularité de la monnaie fiduciaire ?
 
 Quelles sont les trois fonctions de la monnaie ?
 
-- [x] Moyen de paiement, unité de compte, réserve de valeur
 - [ ] Épargne, investissement, crédit
 - [ ] Poids, mesure, valeur
 - [ ] Achat, vente, troc
+- [x] Moyen de paiement, unité de compte, réserve de valeur
 
 > Les trois fonctions : **moyen de paiement** (régler un échange), **unité de compte** (comparer les prix), **réserve de valeur** (conserver un pouvoir d’achat). On y ajoute parfois le **registre de dette** (consigner une obligation écrite).

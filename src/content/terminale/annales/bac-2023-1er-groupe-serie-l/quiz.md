@@ -8,9 +8,9 @@ demo: false
 Pour le résumé du texte de Gilles Marcotte, quelle marge le sujet accorde-t-il ?
 
 - [ ] 115 mots exactement, sans tolérance
-- [x] 105 à 125 mots (115 mots ± 10)
 - [ ] 104 à 126 mots (± 10 %)
 - [ ] Entre 100 et 130 mots
+- [x] 105 à 125 mots (115 mots ± 10)
 
 > Le sujet indique : « résumerez ce texte en 115 mots avec une tolérance de 10 mots en plus ou en moins » : l'intervalle va donc de 105 à 125 mots.
 
@@ -18,8 +18,8 @@ Pour le résumé du texte de Gilles Marcotte, quelle marge le sujet accorde-t-il
 
 Dans la discussion « La littérature parle du monde, fait parler le monde », quelle est la troisième étape exigée ?
 
-- [ ] Montrer que la littérature est inutile
 - [x] Dire quelles autres fonctions la littérature peut remplir
+- [ ] Montrer que la littérature est inutile
 - [ ] Comparer la littérature européenne et la littérature africaine
 - [ ] Démontrer que le roman est supérieur à la poésie
 
@@ -29,8 +29,8 @@ Dans la discussion « La littérature parle du monde, fait parler le monde », q
 
 Dans le poème d'Anna de Noailles, quel procédé ouvre les quatrains 1 et 3 ?
 
-- [ ] Une comparaison initiale
 - [x] L'anaphore : « J'écris pour que… » et « J'ai… »
+- [ ] Une comparaison initiale
 - [ ] Une question rhétorique
 - [ ] Un discours rapporté
 
@@ -40,8 +40,8 @@ Dans le poème d'Anna de Noailles, quel procédé ouvre les quatrains 1 et 3 ?
 
 Dans la dissertation sur Montherlant, quelle est la nature exacte de la consigne ?
 
-- [ ] Une discussion avec thèse et antithèse
 - [x] Une explication : montrer *comment* le théâtre révèle l'homme
+- [ ] Une discussion avec thèse et antithèse
 - [ ] Un résumé de la vie de Montherlant
 - [ ] Un commentaire composé d'une tirade
 

@@ -7,10 +7,10 @@ demo: false
 
 Quelles sont les trois formes de résistance à l’impérialisme étudiées au cours ?
 
-- [x] La résistance armée, la résistance culturelle et la résistance passive
 - [ ] La résistance maritime, aérienne et spatiale
 - [ ] La résistance économique, religieuse et scolaire uniquement
 - [ ] Il n’y a qu’une seule forme : la guerre
+- [x] La résistance armée, la résistance culturelle et la résistance passive
 
 > Le programme distingue l’**armée** (Lat Dior, Samory), la **culturelle** (confréries, langues) et la **passive** (refus d’impôt, travail lent) : les trois coexistent tout au long de la colonisation.
 
@@ -18,9 +18,9 @@ Quelles sont les trois formes de résistance à l’impérialisme étudiées au 
 
 Qui a mené la résistance armée du Cayor contre la France ?
 
-- [x] Lat Dior, de 1871 à 1886
 - [ ] Cheikh Ahmadou Bamba, dès 1853
 - [ ] Léopold II, roi des Belges
+- [x] Lat Dior, de 1871 à 1886
 - [ ] Jules Ferry
 
 > **Lat Dior**, damel du **Cayor**, s’oppose notamment à la voie ferrée qui traverse son royaume et meurt au combat en **1886** : il est le grand symbole de la résistance sénégalaise.

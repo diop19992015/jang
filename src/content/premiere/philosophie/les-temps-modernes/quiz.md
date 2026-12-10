@@ -7,8 +7,8 @@ demo: false
 
 Que signifie le *cogito* de Descartes, et quel est son rôle dans la méthode ?
 
-- [ ] Une preuve que le monde extérieur existe réellement
 - [x] « Je pense donc je suis » : la première certitude qui résiste au doute et sert de fondement à tout le reste
+- [ ] Une preuve que le monde extérieur existe réellement
 - [ ] La preuve que Dieu n’existe pas
 - [ ] Une hypothèse que Descartes rejette ensuite
 
@@ -19,9 +19,9 @@ Que signifie le *cogito* de Descartes, et quel est son rôle dans la méthode ?
 Quelle est la thèse centrale de Hume sur la causalité ?
 
 - [ ] La cause produit nécessairement l’effet, comme le montre la raison
-- [x] Nous n’observons jamais la nécessité, seulement la succession : la causalité est une habitude de l’esprit
 - [ ] Les causes sont des fictions que les savants doivent abolir
 - [ ] La causalité vient d’une idée innée
+- [x] Nous n’observons jamais la nécessité, seulement la succession : la causalité est une habitude de l’esprit
 
 > **Hume** (empirisme) : toute idée vient d’une impression ; or l’expérience ne nous donne que la **contiguïté** et la **succession** d’A et de B — jamais « A **doit** causer B ». Le principe de causalité n’est donc qu’une **habitude** : c’est ce doute qui réveille **Kant**.
 
@@ -41,8 +41,8 @@ Chez Kant, qu’est-ce que l’autonomie ?
 Quel apport politique Montesquieu défend-il dans *De l’esprit des lois* ?
 
 - [ ] La volonté générale comme seule source du droit
-- [x] La séparation des pouvoirs législatif, exécutif et judiciaire
 - [ ] Le droit divin des rois
+- [x] La séparation des pouvoirs législatif, exécutif et judiciaire
 - [ ] L’abolition de toute loi écrite
 
 > **Montesquieu** (1689-1755) : pour éviter la tyrannie, il faut que chaque pouvoir **contrôle** les autres — légiférer, exécuter et juger doivent être séparés. C’est l’une des trois grandes thèses des **Lumières**, avec la tolérance de **Voltaire** et le contrat social de **Rousseau**.

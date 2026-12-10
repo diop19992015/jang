@@ -17,6 +17,8 @@ source: https://samacours.com/programmes/terminale/sciences
 :::remarque À quoi ça sert au BAC ?
 Ce chapitre est le **cœur théorique** du programme acido-basique : la notion de **couple**, la grandeur $K_a$ et son logarithme $pK_a$, la classification acides forts / faibles et bases fortes / faibles. Le BAC y puise des questions de définition (« définir couple, $K_a$, $pK_a$ »), des calculs de $[H^+]$ par $\sqrt{K_aC}$, des comparaisons de force acide par lecture des $pK_a$ et des exercices d’**ordre de grandeur**. Sans ce chapitre, les dosages (C6, C8) n’ont pas de sens : c’est lui qui explique **pourquoi** certains acides ne s’ionisent que partiellement.
 
+:::
+
 ## La notion de couple
 
 :::definition Couple acide-base (conjugaison)

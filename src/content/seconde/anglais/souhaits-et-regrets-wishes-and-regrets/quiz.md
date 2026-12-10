@@ -8,9 +8,9 @@ demo: false
 Quelle phrase est correcte ?
 
 - [ ] *I wish I will pass the BAC.*
-- [x] *I wish I passed the BAC.* / *I wish I could pass the BAC.*
 - [ ] *I wish I pass the BAC.*
 - [ ] *I wish I had passed the BAC tomorrow.*
+- [x] *I wish I passed the BAC.* / *I wish I could pass the BAC.*
 
 > Après ***wish***, on n’emploie **jamais *will*** : le souhait est **contraire au présent ou au futur proche**, donc on recule d’un cran → **prétérit** (*I wish I passed*) ou **modal** (*could pass*). *Had passed* exprimerait un regret **sur le passé** (« j’aurais aimé avoir réussi »), incompatible avec *tomorrow*.
 
@@ -29,10 +29,10 @@ Quelle phrase est correcte ?
 
 Quelle différence entre *I wish you would stop* et *I wish I knew* ?
 
-- [x] Le premier est un reproche (le comportement de l’autre doit changer) ; le second une frustration sur le présent
 - [ ] Les deux sont des regrets sur le passé
 - [ ] Le premier concerne le passé, le second le futur
 - [ ] Ils sont strictement synonymes
+- [x] Le premier est un reproche (le comportement de l’autre doit changer) ; le second une frustration sur le présent
 
 > ***would*** après *wish* = **reproche ou changement souhaité chez l’autre** : « arrête enfin ! ». **Prétérit** = souhait **contraire au présent** : *I wish I knew* = « si seulement je savais (mais je ne sais pas) ». La différence temps/réalité est le cœur du chapitre.
 

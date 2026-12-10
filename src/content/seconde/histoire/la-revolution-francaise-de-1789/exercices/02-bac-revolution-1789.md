@@ -1,9 +1,8 @@
 ---
-titre: "BAC — La Révolution française de 1789 : analyse de documents"
+titre: "Sujet type BAC — La Révolution française de 1789 : analyse de documents"
 description: Sujet d’examen — analyse de documents sur 1789 et la Déclaration des droits.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifie la nature, l’auteur et la date de chaque document avant de le commenter.
   - Explique chaque principe avec tes propres mots : le barème sanctionne la paraphrase.
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** « Les hommes naissent et demeurent libres et égaux en droits. Les distinctions sociales ne peuvent être fondées que sur l’utilité commune. » (Déclaration des droits de l’homme et du citoyen, 26 août 1789.)
 

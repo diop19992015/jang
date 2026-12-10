@@ -8,8 +8,8 @@ demo: false
 Dans un montage inverseur, $R_1 = 10\ \mathrm{k\Omega}$ et $R_f = 50\ \mathrm{k\Omega}$. Quel est le gain ?
 
 - [ ] $G = +5$
-- [x] $G = -\dfrac{R_f}{R_1} = -5$
 - [ ] $G = 1 + \dfrac{50}{10} = 6$
+- [x] $G = -\dfrac{R_f}{R_1} = -5$
 - [ ] $G = \dfrac{10}{50} = 0{,}2$
 
 > Dans le montage **inverseur**, $G = -R_f/R_1 = -50/10 = -5$. Le signe **négatif** traduit l’inversion de phase. $1 + R_f/R_1$ est la formule du montage **non inverseur**, et le rapport est toujours $R_f/R_1$ (rétroaction sur le numérateur).
@@ -41,8 +41,8 @@ Un op-amp alimenté en $\pm 12\ \mathrm{V}$ amplifie $U_e = 1\ \mathrm{V}$ avec 
 À quoi sert le montage suiveur ?
 
 - [ ] À inverser le signal
-- [ ] À multiplier la tension par 100
 - [x] À reproduire la tension d’entrée ($U_s = U_e$) tout en délivrant plus de courant : c’est un isolement
+- [ ] À multiplier la tension par 100
 - [ ] À supprimer l’alimentation de l’op-amp
 
 > Le suiveur a un gain $G = 1$ : $U_s = U_e$. Il ne change pas la tension mais « renforce » le courant de sortie : il sert d’**étage d’isolement** entre un capteur fragile et un récepteur qui demande du courant.

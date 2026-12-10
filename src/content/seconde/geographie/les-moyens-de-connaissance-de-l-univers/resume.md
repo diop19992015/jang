@@ -37,6 +37,8 @@ On connaît l’Univers en captant son **rayonnement** (lumière, ondes) : l’o
 :::formule La distance-lumière
 Le Soleil est vu avec **8 minutes de retard** ; Proxima du Centaure à **4,3 ans-lumière** : observer le ciel, c’est observer le **passé**. Vitesse de la lumière : **300 000 km/s**.
 
+:::
+
 ## Méthode express
 
 1. **Distinguer** les deux voies : Terre (atmosphère) / espace (hors atmosphère).

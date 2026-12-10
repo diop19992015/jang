@@ -18,8 +18,8 @@ Quelle est la différence entre une comparaison et une métaphore ?
 
 Dans « lire Molière », quelle figure de style ?
 
-- [x] Une métonymie : l’auteur est mis à la place de son œuvre
 - [ ] Une métaphore
+- [x] Une métonymie : l’auteur est mis à la place de son œuvre
 - [ ] Une antithèse
 - [ ] Une allégorie
 
@@ -29,8 +29,8 @@ Dans « lire Molière », quelle figure de style ?
 
 Qu’est-ce qu’un oxymore ?
 
-- [ ] Une répétition en tête de phrase
 - [x] La réunion de deux termes contraires dans une même expression
+- [ ] Une répétition en tête de phrase
 - [ ] Une figure d’analogie avec un comparatif
 - [ ] Une accumulation de mots
 
@@ -38,11 +38,11 @@ Qu’est-ce qu’un oxymore ?
 
 ## Question
 
-Dans « Demain, dès l’aube, à l’heure où blanchit la campagne », quel procédé domine ?
+Dans « J’irai par la forêt, j’irai par la montagne » (Hugo, « Demain, dès l’aube »), quel procédé domine ?
 
 - [ ] L’oxymore
-- [x] L’anaphore : « Demain » ouvre chaque strophe, ce qui crée l’insistance
 - [ ] La métonymie
 - [ ] L’euphémisme
+- [x] L’anaphore : « J’irai » ouvre chaque moitié du vers, ce qui crée l’insistance
 
-> Hugo répète **« Demain, dès l’aube »** en tête des strophes : c’est une **anaphore**, figure d’insistance qui martèle l’obstination du marcheur. L’oxymore unit des contraires, la métonymie remplace un mot lié, l’euphémisme atténue.
+> Hugo répète **« J’irai »** en tête de chaque hémistiche : c’est une **anaphore**, figure d’insistance qui martèle l’obstination du marcheur. L’oxymore unit des contraires, la métonymie remplace un mot lié, l’euphémisme atténue.

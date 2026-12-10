@@ -7,8 +7,8 @@ demo: false
 
 Que vaut $\vec{u}\cdot\vec{v}$ si $\vec{u}=(2\,;3)$ et $\vec{v}=(4\,;-1)$ ?
 
-- [ ] 11
 - [x] 5
+- [ ] 11
 - [ ] 6
 - [ ] $-1$
 
@@ -18,8 +18,8 @@ Que vaut $\vec{u}\cdot\vec{v}$ si $\vec{u}=(2\,;3)$ et $\vec{v}=(4\,;-1)$ ?
 
 Que signifie $\vec{u}\cdot\vec{v}=0$ pour deux vecteurs non nuls ?
 
-- [ ] Ils sont colinéaires
 - [x] Ils sont perpendiculaires
+- [ ] Ils sont colinéaires
 - [ ] Ils ont la même norme
 - [ ] Ils sont nuls
 
@@ -41,8 +41,8 @@ Quelle est la norme du vecteur $(3\,;4)$ ?
 Un triangle $ABC$ a $AB=5$, $AC=3$ et $\widehat{A}=60°$. Que vaut $BC^2$ ?
 
 - [ ] 34
-- [x] 19
 - [ ] 16
 - [ ] 49
+- [x] 19
 
 > Relation d’Al-Khachi : $BC^2=AB^2+AC^2-2\,AB\,AC\cos A=25+9-2\times5\times3\times\dfrac{1}{2}=34-15=19$.

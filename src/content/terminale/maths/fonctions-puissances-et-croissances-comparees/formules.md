@@ -36,44 +36,44 @@ Même base → comparer les exposants. Bases différentes → même puissance : 
 
 :::formule Définition
 $$
-\ln_a x = y \iff a^y = x \quad (x > 0,\; a > 0,\; a \neq 1)
+\log_a x = y \iff a^y = x \quad (x > 0,\; a > 0,\; a \neq 1)
 $$
 
-Domaine : $]0\,;\,+\infty[$. Propriétés : $\ln_a 1 = 0$ et $\ln_a a = 1$.
+Domaine : $]0\,;\,+\infty[$. Propriétés : $\log_a 1 = 0$ et $\log_a a = 1$.
 :::
 
 :::formule Calculs
 $$
-\ln_a(xy) = \ln_a x + \ln_a y, \qquad
-\ln_a\!\left(\frac{x}{y}\right) = \ln_a x - \ln_a y, \qquad
-\ln_a(x^k) = k \ln_a x
+\log_a(xy) = \log_a x + \log_a y, \qquad
+\log_a\!\left(\frac{x}{y}\right) = \log_a x - \log_a y, \qquad
+\log_a(x^k) = k \log_a x
 $$
 
 $$
-a^{\ln_a x} = x, \qquad \ln_a\big(a^x\big) = x
+a^{\log_a x} = x, \qquad \log_a\big(a^x\big) = x
 $$
 :::
 
 :::formule Changement de base
 $$
-\ln_a x = \frac{\ln x}{\ln a}, \qquad
+\log_a x = \frac{\ln x}{\ln a}, \qquad
 \log_a x = \frac{\log x}{\log a}
 $$
 :::
 
 :::formule Variation et limites
-| Base | $\ln_a x$ | $\lim\limits_{x \to 0^+} \ln_a x$ | $\lim\limits_{x \to +\infty} \ln_a x$ |
+| Base | $\log_a x$ | $\lim\limits_{x \to 0^+} \log_a x$ | $\lim\limits_{x \to +\infty} \log_a x$ |
 | --- | --- | --- | --- |
 | $a > 1$ | croissante | $-\infty$ | $+\infty$ |
 | $0 < a < 1$ | décroissante | $+\infty$ | $-\infty$ |
 
-Asymptote verticale : $x = 0$ ; $\ln_a x < 0$ sur $]0\,;\,1[$ et $> 0$ sur $]1\,;\,+\infty[$.
+Asymptote verticale : $x = 0$ ; $\log_a x < 0$ sur $]0\,;\,1[$ et $> 0$ sur $]1\,;\,+\infty[$.
 :::
 
 :::remarque Dérivées (pour les études)
 $$
 \big(a^x\big)' = a^x \ln a, \qquad
-\big(\ln_a x\big)' = \frac{1}{x \ln a}
+\big(\log_a x\big)' = \frac{1}{x \ln a}
 $$
 
 Le signe de $a^x \ln a$ dépend de $a$ : $a > 1 \Rightarrow \ln a > 0$, $0 < a < 1 \Rightarrow \ln a < 0$.
@@ -127,11 +127,11 @@ $$
 
 :::formule Équations logarithmiques
 $$
-\ln_a u(x) = k \iff u(x) = a^k \;(u > 0)
+\log_a u(x) = k \iff u(x) = a^k \;(u > 0)
 $$
 
 $$
-\ln_a u(x) = \ln_a v(x) \iff u(x) = v(x) \;(u, v > 0)
+\log_a u(x) = \log_a v(x) \iff u(x) = v(x) \;(u, v > 0)
 $$
 :::
 

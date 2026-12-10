@@ -17,6 +17,8 @@ source: https://samacours.com/programmes/terminale/sciences
 :::remarque À quoi ça sert au BAC ?
 Pour la série **L**, ce chapitre est le socle de toutes les questions d’ondes : le BAC y vérifie la maîtrise de $v = \lambda f$ (ou $v = \lambda/T$), la distinction **signal / onde**, et les lois de la **réflexion** (écho) et de la **superposition**. Les sujets typés : calculer une célérité ou une longueur d’onde, exploiter un écho pour mesurer une distance, et décrire la formation d’une onde stationnaire. Les applications (son, ultrasons, séismes) sont directement mobilisables dans les exemples.
 
+:::
+
 ## Signal et onde
 
 :::definition Signal et onde

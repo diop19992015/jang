@@ -7,9 +7,9 @@ demo: false
 
 Un loyer d’usine de 500 000 FCFA par mois est un coût…
 
-- [x] fixe, car il ne dépend pas du niveau de production
 - [ ] variable, car il est payé chaque mois
 - [ ] marginal, car il concerne une seule période
+- [x] fixe, car il ne dépend pas du niveau de production
 - [ ] nul si l’entreprise ne produit rien
 
 > Le **coût fixe** est payé même à production nulle : loyer, assurances, impôts. C’est précisément ce qui le distingue du **coût variable** (matières premières, énergie), qui augmente avec la quantité produite.
@@ -41,8 +41,8 @@ Si le coût marginal d’une unité supplémentaire est inférieur au coût moye
 Quelle est la formule de la recette totale, et quelle est la recette marginale quand toutes les unités sont vendues au même prix ?
 
 - [ ] $RT = CT \times Q$ ; la recette marginale vaut zéro
-- [x] $RT = P \times Q$ ; la recette marginale est égale au prix de vente
 - [ ] $RT = P / Q$ ; la recette marginale vaut le coût moyen
+- [x] $RT = P \times Q$ ; la recette marginale est égale au prix de vente
 - [ ] $RT = CF + CV$ ; la recette marginale vaut le coût marginal
 
 > La recette totale est le produit de la vente : $RT = P \times Q$. Vendre une unité de plus au même prix rapporte exactement ce prix : $Rmarg = P$. La décision de production consiste à comparer cette recette marginale au **coût marginal**.

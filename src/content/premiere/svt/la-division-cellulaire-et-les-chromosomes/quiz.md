@@ -8,9 +8,9 @@ demo: false
 Dans quelle phase du cycle cellulaire l’ADN est-il répliqué ?
 
 - [ ] En prophase
-- [x] En phase S de l’interphase
 - [ ] En métaphase
 - [ ] En télophase
+- [x] En phase S de l’interphase
 
 > La **phase S** (S pour synthèse) de l’interphase précède la division : chaque chromosome passe alors de 1 chromatide à **2 chromatides**. La mitose ne fait que séparer les chromatides déjà copiées.
 
@@ -18,8 +18,8 @@ Dans quelle phase du cycle cellulaire l’ADN est-il répliqué ?
 
 Que voit-on sur une micrographie où les chromosomes sont alignés en une file sur le plan médian de la cellule ?
 
-- [ ] Une prophase
 - [x] Une métaphase
+- [ ] Une prophase
 - [ ] Une anaphase
 - [ ] Une interfase
 
@@ -29,10 +29,10 @@ Que voit-on sur une micrographie où les chromosomes sont alignés en une file s
 
 Combien de chromosomes et de chromatides contient une cellule humaine juste après la phase S ?
 
-- [x] 46 chromosomes et 92 chromatides
 - [ ] 92 chromosomes et 46 chromatides
 - [ ] 46 chromosomes et 46 chromatides
 - [ ] 23 chromosomes et 46 chromatides
+- [x] 46 chromosomes et 92 chromatides
 
 > On compte les **centromères** : après la réplication, chaque chromosome compte 2 chromatides, mais reste **un** chromosome : **46 chromosomes, 92 chromatides**. Ce n’est qu’après la cytokinèse que chaque cellule fille redescend à 46 chromatides.
 

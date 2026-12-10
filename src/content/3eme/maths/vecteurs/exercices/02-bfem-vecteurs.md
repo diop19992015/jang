@@ -2,7 +2,6 @@
 titre: Type BFEM — Vecteurs : milieu, parallélisme et alignement
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Lis d’abord la figure : repère les points, les milieux et les parallèles.
   - Pour démontrer un parallélisme, exprime un vecteur comme un multiple d’un autre.

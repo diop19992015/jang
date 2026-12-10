@@ -1,9 +1,8 @@
 ---
-titre: "BAC — Le commerce mondial et l’échange inégal : analyse de documents"
+titre: "Sujet type BAC — Le commerce mondial et l’échange inégal : analyse de documents"
 description: Sujet d’examen — analyse de documents sur l’organisation du commerce mondial.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Analyse chaque document : nature, message, chiffres clés, unités.
   - Explique l’échange inégal par des mécanismes (prix, valeur ajoutée, dette).
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** Tableau des exportations mondiales de biens en 2023 (en milliards d’USD, données indicatives) :
 

@@ -29,9 +29,9 @@ En F2, on obtient 499 ailes longues/corps gris, 251 ailes longues/corps noir et 
 
 Dans le test-cross du sujet, 15 % de la descendance présente un phénotype recombiné. Que signifie ce résultat ?
 
+- [x] Les deux gènes sont en liaison partielle : des crossing-over ont eu lieu chez la femelle, créant des gamètes recombinants
 - [ ] Les deux gènes sont indépendants, car 15 % est proche de 25 %
 - [ ] Les deux gènes sont en liaison absolue, car la descendance est majoritairement parentale
-- [x] Les deux gènes sont en liaison partielle : des crossing-over ont eu lieu chez la femelle, créant des gamètes recombinants
 - [ ] Les deux gènes sont portés par des chromosomes différents, car les recombinants apparaissent
 
 > Une liaison absolue (sans crossing-over) donnerait uniquement 2 phénotypes parentaux à 50 % chacun. L'apparition de 15 % de recombinants prouve que les gènes sont **liés mais que des crossing-over se produisent** : liaison partielle. Chez la drosophile, le mâle ne fait jamais de crossing-over, d'où ses 2 gamètes parentaux seulement.
@@ -40,9 +40,9 @@ Dans le test-cross du sujet, 15 % de la descendance présente un phénotype reco
 
 Un patient a 180 L de plasma filtré en 24 h, une diurèse de 23,3 L et une urinaire à 30 mOsm. Quel calcul donne la quantité de substances éliminées ?
 
+- [x] 30 × 23,3 = 699 millimoles, soit environ 700 millimoles
 - [ ] 180 × 30 = 5400 millimoles
 - [ ] 180 − 23,3 = 156,7 millimoles
-- [x] 30 × 23,3 = 699 millimoles, soit environ 700 millimoles
 - [ ] 23,3 × 1440 = 33 552 millimoles
 
 > La quantité de solutés éliminés = **osmolarité urinaire × volume d'urine**, soit 30 × 23,3 ≈ 700 millimoles — la même valeur qu'avec une ADH élevée (1400 × 0,5 = 700). C'est la preuve que l'ADH ne modifie ni la filtration ni l'excrétion de solutés, seulement la réabsorption d'eau. La première formule mélange filtration et osmolarité, la deuxième est une soustraction d'eau, la troisième mélange volume et temps.

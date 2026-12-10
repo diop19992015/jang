@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Alcanes : nomenclature, combustion, substitution
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Applique la formule générale CnH2n+2 avant tout calcul de masse molaire.
   - Pour la combustion, équilibre dans cet ordre : C, H, puis O.

@@ -7,8 +7,8 @@ demo: false
 
 Dans un repère orthonormal, $\vec u\binom{-3}{1}$ et $\vec v\binom{2}{y}$ sont colinéaires. Que vaut $y$ ?
 
-- [ ] $y=-\dfrac32$
 - [x] $y=-\dfrac23$
+- [ ] $y=-\dfrac32$
 - [ ] $y=-6$
 - [ ] $y=6$
 
@@ -19,8 +19,8 @@ Dans un repère orthonormal, $\vec u\binom{-3}{1}$ et $\vec v\binom{2}{y}$ sont 
 Quelle est la valeur de la racine de l'équation $6x^2-4x+5=-x^2-4x+9$ ?
 
 - [ ] $x=\pm2$
-- [x] $x=\pm\dfrac{2\sqrt7}{7}$
 - [ ] $x=\pm\dfrac{4}{7}$
+- [x] $x=\pm\dfrac{2\sqrt7}{7}$
 - [ ] $x=\pm\sqrt7$
 
 > En simplifiant : $7x^2=4$, donc $x^2=\dfrac47$ et $x=\pm\dfrac{2}{\sqrt7}=\pm\dfrac{2\sqrt7}{7}$.
@@ -30,8 +30,8 @@ Quelle est la valeur de la racine de l'équation $6x^2-4x+5=-x^2-4x+9$ ?
 Quel est l'ensemble des solutions dans $\mathbb{R}$ de $2(x-3)(2x+3)\leqslant0$ ?
 
 - [ ] $\left]-\infty\,;-\dfrac32\right[\cup\left]3\,;+\infty\right[$
-- [x] $\left[-\dfrac32\,;3\right]$
 - [ ] $\left]-\dfrac32\,;3\right[$
+- [x] $\left[-\dfrac32\,;3\right]$
 - [ ] $\left\{-\dfrac32\,;3\right\}$
 
 > Racines $-\dfrac32$ et $3$ ; le coefficient de $x^2$ est positif ($+4$) : le produit est négatif ou nul **entre** les racines, bornes comprises.

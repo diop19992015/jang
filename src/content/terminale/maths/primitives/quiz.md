@@ -19,9 +19,9 @@ Quelle est une primitive de $f(x) = 6x^2$ sur $\mathbb{R}$ ?
 Que vaut $\displaystyle\int \frac{1}{x}\, dx$ ?
 
 - [ ] $\ln x + K$
-- [x] $\ln|x| + K$
 - [ ] $\dfrac{1}{x^2} + K$
 - [ ] $x \ln x + K$
+- [x] $\ln|x| + K$
 
 > La dérivée de $\ln|x|$ est $\dfrac{1}{x}$ pour tout $x \neq 0$ (y compris $x < 0$ : $(\ln(-x))' = \dfrac{-1}{-x} = \dfrac{1}{x}$). Écrire $\ln x$ limiterait le domaine à $x > 0$.
 
@@ -29,8 +29,8 @@ Que vaut $\displaystyle\int \frac{1}{x}\, dx$ ?
 
 Comment calcule-t-on $\displaystyle\int e^{3x}\, dx$ ?
 
-- [ ] $e^{3x} + K$
 - [x] $\dfrac{1}{3} e^{3x} + K$
+- [ ] $e^{3x} + K$
 - [ ] $3 e^{3x} + K$
 - [ ] $\dfrac{e^{3x}}{x} + K$
 
@@ -41,8 +41,8 @@ Comment calcule-t-on $\displaystyle\int e^{3x}\, dx$ ?
 Soit $F$ une primitive de $f(x) = 3x^2 + 2$ telle que $F(1) = 4$. Que vaut $F(2)$ ?
 
 - [ ] $8$
-- [x] $13$
 - [ ] $12$
+- [x] $13$
 - [ ] $4$
 
 > Générale : $F(x) = x^3 + 2x + K$. $F(1) = 1 + 2 + K = 4$ donne $K = 1$, donc $F(x) = x^3 + 2x + 1$ et $F(2) = 8 + 4 + 1 = 13$.

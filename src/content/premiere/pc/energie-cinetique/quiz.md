@@ -18,8 +18,8 @@ Quelle est l’énergie cinétique d’un ballon de $0{,}2\ \mathrm{kg}$ lancé 
 
 Que devient l’énergie cinétique d’un mobile dont on double la vitesse ?
 
-- [ ] Elle double
 - [x] Elle est multipliée par 4 (car $E_c \propto v^2$)
+- [ ] Elle double
 - [ ] Elle ne change pas
 - [ ] Elle est multipliée par 2
 
@@ -29,8 +29,8 @@ Que devient l’énergie cinétique d’un mobile dont on double la vitesse ?
 
 Quel est le moment d’inertie d’un disque de masse $m = 4\ \mathrm{kg}$ et de rayon $R = 0{,}2\ \mathrm{m}$ (axe de symétrie) ?
 
-- [x] $I = \dfrac{m R^2}{2} = \dfrac{4 \times 0{,}04}{2} = 0{,}08\ \mathrm{kg \cdot m^{2}}$
 - [ ] $I = m R^2 = 0{,}16\ \mathrm{kg \cdot m^{2}}$
+- [x] $I = \dfrac{m R^2}{2} = \dfrac{4 \times 0{,}04}{2} = 0{,}08\ \mathrm{kg \cdot m^{2}}$
 - [ ] $I = \dfrac{m R^2}{12} = 0{,}013\ \mathrm{kg \cdot m^{2}}$
 - [ ] $I = 2 m R^2 = 0{,}32\ \mathrm{kg \cdot m^{2}}$
 
@@ -41,8 +41,8 @@ Quel est le moment d’inertie d’un disque de masse $m = 4\ \mathrm{kg}$ et de
 Une voiture de $800\ \mathrm{kg}$ passe de $10\ \mathrm{m \cdot s^{-1}}$ à $20\ \mathrm{m \cdot s^{-1}}$. Que vaut le travail de la force totale ?
 
 - [ ] $120\,000\ \mathrm{J}$
-- [x] $W = \Delta E_c = \frac{1}{2} \times 800 \times (20^2 - 10^2) = 120\,000\ \mathrm{J}$
 - [ ] $-120\,000\ \mathrm{J}$
 - [ ] $240\,000\ \mathrm{J}$
+- [x] $W = \Delta E_c = \frac{1}{2} \times 800 \times (20^2 - 10^2) = 120\,000\ \mathrm{J}$
 
 > D’après le théorème de l’énergie cinétique : $W_{\text{total}} = \frac{1}{2} m (v_f^2 - v_i^2) = 400 \times (400 - 100) = 120\,000\ \mathrm{J} = 120\ \mathrm{kJ}$. Positif car la voiture accélère.

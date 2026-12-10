@@ -7,10 +7,10 @@ demo: false
 
 Quelle différence fondamentale entre vaccination et sérothérapie ?
 
-- [x] La vaccination injecte un antigène et crée une mémoire ; la sérothérapie injecte des anticorps sans mémoire
 - [ ] La sérothérapie crée une mémoire, la vaccination non
 - [ ] Les deux injectent des anticorps
 - [ ] La vaccination est immédiate, la sérothérapie demande 10 jours
+- [x] La vaccination injecte un antigène et crée une mémoire ; la sérothérapie injecte des anticorps sans mémoire
 
 > La **vaccination** introduit un **antigène** : l’organisme fabrique sa propre réponse (**active**) et garde une **mémoire** durable. La **sérothérapie** injecte des **anticorps tout faits** (**passive**) : la protection est immédiate mais dure seulement quelques semaines, sans mémoire.
 
@@ -18,8 +18,8 @@ Quelle différence fondamentale entre vaccination et sérothérapie ?
 
 À quoi sert une anatoxine ?
 
-- [ ] À tuer les virus directement
 - [x] À vacciner contre une toxine bactérienne (tétanos, diphtérie)
+- [ ] À tuer les virus directement
 - [ ] À remplacer les globules blancs
 - [ ] À réduire la fièvre
 
@@ -29,10 +29,10 @@ Quelle différence fondamentale entre vaccination et sérothérapie ?
 
 Pourquoi les antibiotiques sont-ils inutiles contre la grippe ?
 
-- [x] Parce que la grippe est due à un virus, qui n’a pas les cibles des antibiotiques et vit dans les cellules
 - [ ] Parce que la grippe est trop légère
 - [ ] Parce que les antibiotiques tuent les globules rouges
 - [ ] Parce qu’il existe des antibiotiques plus forts
+- [x] Parce que la grippe est due à un virus, qui n’a pas les cibles des antibiotiques et vit dans les cellules
 
 > Les **antibiotiques** agissent sur des structures propres aux **bactéries** (paroi, ribosomes). Un **virus** n’a ni métabolisme ni paroi propre : il se reproduit **à l’intérieur** de nos cellules. Contre la grippe, on utilise des **antiviraux** (si nécessaire) et surtout le **vaccin** annuel.
 

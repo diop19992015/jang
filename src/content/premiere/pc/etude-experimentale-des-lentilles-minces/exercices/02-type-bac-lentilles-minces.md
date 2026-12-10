@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Lentilles minces, vergence et vision
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Pense à convertir centimètres en mètres avant toute application de la conjugaison.
   - Le signe de OI' donne la nature : positif = réelle, négatif = virtuelle.

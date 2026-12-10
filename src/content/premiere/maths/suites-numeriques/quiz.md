@@ -7,8 +7,8 @@ demo: false
 
 Soit $(u_n)$ définie par $u_0 = 5$ et $u_{n+1} = u_n - 3$. Quelle est la nature de cette suite ?
 
-- [ ] Géométrique de raison $-3$
 - [x] Arithmétique de raison $-3$
+- [ ] Géométrique de raison $-3$
 - [ ] Géométrique de raison $3$
 - [ ] Constante
 
@@ -18,8 +18,8 @@ Soit $(u_n)$ définie par $u_0 = 5$ et $u_{n+1} = u_n - 3$. Quelle est la nature
 
 Dans une démonstration par récurrence, quelle est la première étape obligatoire ?
 
-- [ ] Démontrer $P(n+1)$
 - [x] Démontrer le cas de base $P(n_0)$
+- [ ] Démontrer $P(n+1)$
 - [ ] Supposer $P(n+1)$ vraie
 - [ ] Calculer $\lim u_n$
 
@@ -30,8 +30,8 @@ Dans une démonstration par récurrence, quelle est la première étape obligato
 Quelle est la limite de la suite géométrique $u_n = 12 \cdot \left(\dfrac{1}{3}\right)^n$ ?
 
 - [ ] $12$
-- [ ] $4$
 - [x] $0$
+- [ ] $4$
 - [ ] La suite diverge
 
 > La raison est $q = \dfrac{1}{3}$, avec $|q| < 1$ : la suite géométrique converge vers $0$. Autrement dit, $\left(\dfrac{1}{3}\right)^n$ devient de plus en plus petit : $12 \times \dfrac{1}{3^n} \to 0$.
@@ -42,7 +42,7 @@ Quelle est la limite de $u_n = \dfrac{4n + 7}{2n - 1}$ quand $n \to +\infty$ ?
 
 - [ ] $0$
 - [ ] $+\infty$
-- [x] $2$
 - [ ] $\dfrac{7}{-1} = -7$
+- [x] $2$
 
 > On divise par $n$ : $u_n = \dfrac{4 + \frac{7}{n}}{2 - \frac{1}{n}}$. Comme $\dfrac{7}{n} \to 0$ et $\dfrac{1}{n} \to 0$, la limite vaut $\dfrac{4}{2} = 2$. C’est le rapport des coefficients principaux.

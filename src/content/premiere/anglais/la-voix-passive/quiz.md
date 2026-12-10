@@ -7,8 +7,8 @@ demo: false
 
 Quelle est la forme correcte de « Les élèves nettoient la classe » à la voix passive ?
 
-- [ ] *The classroom cleaned by the pupils.*
 - [x] *The classroom is cleaned by the pupils.*
+- [ ] *The classroom cleaned by the pupils.*
 - [ ] *The classroom was cleaning by the pupils.*
 - [ ] *The classroom is clean by the pupils.*
 

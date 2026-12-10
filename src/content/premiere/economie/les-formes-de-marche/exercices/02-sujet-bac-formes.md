@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Formes de marché et pouvoir de prix au Sénégal
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Applique systématiquement les cinq critères d’analyse.
   - Pour Stackelberg, construis le calcul de profit des deux vendeurs.

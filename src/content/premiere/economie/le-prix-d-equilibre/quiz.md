@@ -7,9 +7,9 @@ demo: false
 
 Que se passe-t-il au prix d’équilibre ?
 
+- [x] La quantité demandée est égale à la quantité offerte
 - [ ] La quantité demandée est supérieure à la quantité offerte
 - [ ] La quantité offerte est supérieure à la quantité demandée
-- [x] La quantité demandée est égale à la quantité offerte
 - [ ] Aucun échange n’a lieu
 
 > Au prix d’équilibre, $Q_d = Q_s$ : les acheteurs achètent exactement ce que les vendeurs vendent. Ni pénurie ni excédent, le marché est équilibré au point de croisement $E$ des courbes $D$ et $S$.
@@ -19,8 +19,8 @@ Que se passe-t-il au prix d’équilibre ?
 Un prix fixé **en dessous** du prix d’équilibre provoque…
 
 - [ ] un excédent : les vendeurs ont trop de stocks
-- [x] une pénurie : la quantité demandée dépasse la quantité offerte
 - [ ] l’équilibre automatique du marché
+- [x] une pénurie : la quantité demandée dépasse la quantité offerte
 - [ ] une hausse immédiate de la quantité offerte
 
 > Si $P < P_e$, alors $Q_d > Q_s$ : les acheteurs ne trouvent pas toute la quantité qu’ils veulent — c’est la **pénurie** (files d’attente, rationnement). Le prix tend alors à **remonter** vers $P_e$.
@@ -29,8 +29,8 @@ Un prix fixé **en dessous** du prix d’équilibre provoque…
 
 Sur un graphique de marché, où lit-on le prix d’équilibre ?
 
-- [ ] Sur l’axe des quantités
 - [x] Sur l’axe des prix, à la projection du point de croisement de $D$ et $S$
+- [ ] Sur l’axe des quantités
 - [ ] À l’origine du graphique
 - [ ] Là où la courbe $D$ touche l’axe horizontal
 

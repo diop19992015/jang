@@ -94,7 +94,7 @@ $$
 | Déphasage | Effet |
 | --- | --- |
 | En phase ($\varphi = 0$) | renforcement : $A = A_1 + A_2$ |
-| Opposé ($\varphi = \pi$) | extinction : $A = |A_1 - A_2|$ |
+| Opposé ($\varphi = \pi$) | extinction : $A = \vert A_1 - A_2\vert$ |
 :::
 
 :::formule Onde stationnaire

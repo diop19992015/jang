@@ -7,10 +7,10 @@ demo: false
 
 Un prix affiché « 1 200 FCFA » sans précision d’unité ni de période est…
 
-- [x] incomplet : tout prix doit être donné avec son unité et sa période
 - [ ] tout à fait correct, l’unité est toujours implicite
 - [ ] un prix relatif
 - [ ] un prix constant
+- [x] incomplet : tout prix doit être donné avec son unité et sa période
 
 > Un prix se lit toujours avec son **unité** (FCFA, FCFA/kg, FCFA/litre) et sa période (jour, mois, an). Sans cela, impossible de comparer deux prix ou d’analyser une évolution : « 1 200 FCFA » ne signifie rien si l’on ne sait pas pour quelle quantité.
 
@@ -19,9 +19,9 @@ Un prix affiché « 1 200 FCFA » sans précision d’unité ni de période est�
 Que signifie une **désinflation** ?
 
 - [ ] Les prix baissent généralement
-- [x] Les prix continuent d’augmenter, mais moins vite que précédemment
 - [ ] Le pouvoir d’achat des ménages augmente fortement
 - [ ] Le niveau général des prix reste exactement identique
+- [x] Les prix continuent d’augmenter, mais moins vite que précédemment
 
 > En désinflation, les prix **montent toujours**, seulement à un rythme plus lent. C’est la **déflation** qui correspond à une baisse générale des prix. La désinflation signale donc un ralentissement de l’inflation, pas un recul des prix.
 

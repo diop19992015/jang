@@ -7,10 +7,10 @@ $$
 
 | Grandeur | Symbole | Unité SI |
 | --- | --- | --- |
-| Force | $F$ | $\\mathrm{N}$ |
-| Charges | $q_1$, $q_2$ | $\\mathrm{C}$ |
-| Distance | $d$ | $\\mathrm{m}$ |
-| Constante de Coulomb | $k$ | $8{,}99 \\times 10^{9}\\ \\mathrm{N \\cdot m^{2} \\cdot C^{-2}}$ |
+| Force | $F$ | $\mathrm{N}$ |
+| Charges | $q_1$, $q_2$ | $\mathrm{C}$ |
+| Distance | $d$ | $\mathrm{m}$ |
+| Constante de Coulomb | $k$ | $8{,}99 \times 10^{9}\ \mathrm{N \cdot m^{2} \cdot C^{-2}}$ |
 :::
 
 :::formule Conversions d’unités de charge
@@ -35,9 +35,9 @@ $$
 
 | Grandeur | Unité SI |
 | --- | --- |
-| $E$ | $\\mathrm{V \\cdot m^{-1}} = \\mathrm{N \\cdot C^{-1}}$ |
-| Force | $\\mathrm{N}$ |
-| Charge test | $\\mathrm{C}$ |
+| $E$ | $\mathrm{V \cdot m^{-1}} = \mathrm{N \cdot C^{-1}}$ |
+| Force | $\mathrm{N}$ |
+| Charge test | $\mathrm{C}$ |
 :::
 
 :::formule Force dans un champ
@@ -45,7 +45,7 @@ $$
 F = q_0 E
 $$
 
-Ex. : $q_0 = 2 \\times 10^{-9}\\ \\mathrm{C}$ dans $E = 900\\ \\mathrm{V \\cdot m^{-1}}$ :
+Ex. : $q_0 = 2 \times 10^{-9}\ \mathrm{C}$ dans $E = 900\ \mathrm{V \cdot m^{-1}}$ :
 
 $$
 F = 2 \times 10^{-9} \times 900 = 1{,}8 \times 10^{-6}\ \mathrm{N}
@@ -62,7 +62,7 @@ En un point aligné sur deux charges $+$ et $-$ : les champs s’**ajoutent** (m
 
 :::remarque Propriétés du champ
 - Indépendant de la charge test (créé par les charges sources).
-- Dimension : $\\mathrm{V \\cdot m^{-1}}$ identique à $\\mathrm{N \\cdot C^{-1}}$.
+- Dimension : $\mathrm{V \cdot m^{-1}}$ identique à $\mathrm{N \cdot C^{-1}}$.
 - Autour d’une charge $+$ : radial sortant ; autour d’un $-$ : radial entrant.
 :::
 
@@ -91,19 +91,19 @@ $$
 
 | Grandeur | Unité SI |
 | --- | --- |
-| $E$ | $\\mathrm{V \\cdot m^{-1}}$ |
-| Tension | $U$ en $\\mathrm{V}$ |
-| Distance entre armatures | $d$ en $\\mathrm{m}$ |
+| $E$ | $\mathrm{V \cdot m^{-1}}$ |
+| Tension | $U$ en $\mathrm{V}$ |
+| Distance entre armatures | $d$ en $\mathrm{m}$ |
 :::
 
 :::formule Exemple type : condensateur plan
-$U = 12\\ \\mathrm{V}$, $d = 2{,}0\\ \\mathrm{cm} = 0{,}02\\ \\mathrm{m}$ :
+$U = 12\ \mathrm{V}$, $d = 2{,}0\ \mathrm{cm} = 0{,}02\ \mathrm{m}$ :
 
 $$
 E = \frac{12}{0{,}02} = 600\ \mathrm{V \cdot m^{-1}}
 $$
 
-Force sur un ion de charge $q = 1{,}6 \\times 10^{-19}\\ \\mathrm{C}$ :
+Force sur un ion de charge $q = 1{,}6 \times 10^{-19}\ \mathrm{C}$ :
 
 $$
 F = qE = 1{,}6 \times 10^{-19} \times 600 = 9{,}6 \times 10^{-17}\ \mathrm{N}
@@ -111,9 +111,9 @@ $$
 :::
 
 :::remarque Contrôle rapide
-- $F = k|q_1q_2|/d^2$ : vérifier l’ordre de grandeur ($10^9 \\times 10^{-6} \\times 10^{-6} / 10^{-2} \\sim 10^{-1}\\ \\mathrm{N}$).
-- $E = F/q_0$ : unités cohérentes ($\\mathrm{N/C} = \\mathrm{V \\cdot m^{-1}}$).
-- $E = U/d$ : $d$ doit être en mètres (cm → $\\times 10^{-2}$).
+- $F = k|q_1q_2|/d^2$ : vérifier l’ordre de grandeur ($10^9 \times 10^{-6} \times 10^{-6} / 10^{-2} \sim 10^{-1}\ \mathrm{N}$).
+- $E = F/q_0$ : unités cohérentes ($\mathrm{N/C} = \mathrm{V \cdot m^{-1}}$).
+- $E = U/d$ : $d$ doit être en mètres (cm → $\times 10^{-2}$).
 - Si $d$ est divisé par 2 : $F$ est multipliée par 4 (loi en $1/d^2$).
 - Les lignes de champ ne partent jamais d’une charge négative.
 :::

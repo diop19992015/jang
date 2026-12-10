@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Lignes trigonométriques
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Applique la règle des signes du quadrant avant toute calcul de valeur.
   - Utilise l'identité cos² + sin² = 1 pour faire des vérifications.

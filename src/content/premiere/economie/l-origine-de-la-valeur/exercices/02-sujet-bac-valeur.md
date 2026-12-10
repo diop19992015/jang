@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Les deux explications de la valeur
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Annonce les deux explications dans l’introduction.
   - Marx : travail socialement nécessaire ; néoclassiques : utilité et rareté.

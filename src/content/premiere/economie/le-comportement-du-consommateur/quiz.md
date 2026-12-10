@@ -7,8 +7,8 @@ demo: false
 
 Qu’est-ce qu’une courbe d’indifférence ?
 
-- [ ] La courbe qui montre les quantités offertes par les producteurs
 - [x] L’ensemble des combinaisons de deux biens qui donnent au consommateur la même satisfaction
+- [ ] La courbe qui montre les quantités offertes par les producteurs
 - [ ] La courbe qui relie les dépenses totales au revenu
 - [ ] La droite qui représente le budget maximal
 
@@ -29,10 +29,10 @@ Que se passe-t-il au point d’équilibre du consommateur ?
 
 Quand deux biens sont complémentaires, que se passe-t-il si le prix de l’un augmente ?
 
-- [x] La demande de l’autre diminue
 - [ ] La demande de l’autre augmente
 - [ ] Les deux demandes augmentent
 - [ ] Rien ne change pour l’autre bien
+- [x] La demande de l’autre diminue
 
 > Les **complémentaires** se consomment ensemble (moto et essence). Si le prix de l’un monte, on consomme moins de ce bien — donc **moins de l’autre** aussi : l’effet croisé est **négatif**. À l’inverse, pour des **substituables** (riz et blé), l’effet croisé est **positif**.
 

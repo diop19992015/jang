@@ -1,9 +1,8 @@
 ---
-titre: "BAC — L’évolution de l’agriculture européenne : analyse de documents"
+titre: "Sujet type BAC — L’évolution de l’agriculture européenne : analyse de documents"
 description: Sujet d’examen — analyse de documents sur la PAC et l’évolution de l’agriculture européenne.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Analyse chaque document : nature, message, chiffres clés.
   - Explique les objectifs ET les limites de la PAC.
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** « Créée en 1962, la Politique agricole commune a permis à l’Union européenne de devenir autonome sur le plan alimentaire. Les prix garantis ont stimulé la production, au point de créer des surplus : montagnes de beurre et lacs de vin dans les années 1970. » (d’après la Commission européenne)
 

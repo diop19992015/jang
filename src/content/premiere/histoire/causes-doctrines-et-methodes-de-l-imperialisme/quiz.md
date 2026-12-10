@@ -18,8 +18,8 @@ Quelle est la cause économique principale de l’impérialisme ?
 
 À quelle doctrine correspond la phrase « aux races supérieures appartient le droit de civiliser les races inférieures » ?
 
-- [ ] À la doctrine démographique de Ratzel
 - [x] À la mission civilisatrice, défendue par Jules Ferry en 1883
+- [ ] À la doctrine démographique de Ratzel
 - [ ] À la doctrine économique des banquiers
 - [ ] À la doctrine évangélique des missions
 
@@ -30,9 +30,9 @@ Quelle est la cause économique principale de l’impérialisme ?
 Pourquoi parle-t-on de « conquête pacifique » au Sénégal ?
 
 - [ ] Parce que le Sénégal n’a jamais connu de guerre
-- [x] Parce que Faidherbe utilise d’abord les traités et les alliances, la force restant en réserve
 - [ ] Parce que les rois africains ont demandé la colonisation
 - [ ] Parce que les armes étaient interdites
+- [x] Parce que Faidherbe utilise d’abord les traités et les alliances, la force restant en réserve
 
 > Depuis **1854**, **Faidherbe** signe des traités avec les rois du **Baol**, du **Cayor** et du **Waalo** : la négociation précède l’armée, qui intervient en cas de refus — d’où le mot « pacifique », trompeur.
 
@@ -41,8 +41,8 @@ Pourquoi parle-t-on de « conquête pacifique » au Sénégal ?
 Quelle méthode a consisté à opposer les royaumes africains entre eux ?
 
 - [ ] Le bombardement naval
-- [x] La division pour mieux régner
 - [ ] L’indigénat
+- [x] La division pour mieux régner
 - [ ] Le protectorat
 
 > La méthode du « **diviser pour mieux régner** » consiste à s’allier sélectivement avec certains chefs pour affaiblir les autres royaumes : elle fragilise les résistances et facilite la conquête.

@@ -7,8 +7,8 @@ demo: false
 
 Quel est le principal secteur émetteur de CO2 dans le monde en 2019 ?
 
-- [ ] Le transport
 - [x] La production d'électricité
+- [ ] Le transport
 - [ ] L'industrie et la construction
 - [ ] L'installation résidentielle
 
@@ -20,8 +20,8 @@ Quelle est la part des trois plus grands émetteurs (Chine, États-Unis, Union e
 
 - [ ] 30 %
 - [ ] 41 %
-- [x] 51 %
 - [ ] 13 %
+- [x] 51 %
 
 > 30 % + 13 % + 8 % = 51 % : plus de la moitié des émissions mondiales de gaz à effet de serre, ce qui situe la responsabilité des grandes puissances industrielles.
 
@@ -40,8 +40,8 @@ Parmi ces solutions, laquelle vise directement à reconstituer les stocks de poi
 
 Qu'est-ce que « l'effet de serre » ?
 
-- [ ] La disparition progressive de l'ozone stratosphérique
 - [x] Le phénomène naturel par lequel certains gaz de l'atmosphère retiennent une partie de la chaleur émise par la Terre
+- [ ] La disparition progressive de l'ozone stratosphérique
 - [ ] Le rejet de gaz par les activités humaines
 - [ ] L'augmentation de la température moyenne de la planète
 

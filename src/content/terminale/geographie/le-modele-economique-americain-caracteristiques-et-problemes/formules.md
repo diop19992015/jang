@@ -26,7 +26,7 @@
 | --- | --- | --- |
 | Impôts | plus faibles | plus élevés |
 | Marché du travail | flexible (contrats souples) | protégé (licenciement encadré) |
-| Santé | assurance majoritairement publique aux USA ? non : **privée** | assurance universelle |
+| Santé | assurance majoritairement **privée** (liée à l’emploi), programmes publics limités (Medicare, Medicaid) | assurance maladie universelle |
 | Retraites | capitalisation | répartition |
 | Innovation | très forte | forte mais plus lente |
 | Consommation | crédit facile | épargne plus forte |

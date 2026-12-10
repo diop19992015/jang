@@ -80,7 +80,7 @@ Or $p = 5$ est un nombre premier : la réciproque de la proposition de la questi
 **2. a) Inverse de 11 modulo 26.**
 
 $$
-11 \times 19 = 209 = 8 \times 26 + 1 \;\\Longrightarrow\\; \boxed{11 \times 19 \equiv 1\,[26]}
+11 \times 19 = 209 = 8 \times 26 + 1 \;\Longrightarrow\; \boxed{11 \times 19 \equiv 1\,[26]}
 $$
 
 **b) Équation équivalente.**
@@ -88,13 +88,13 @@ $$
 On multiplie la congruence $y \equiv 11x + 7\,[26]$ par 19 :
 
 $$
-19y \equiv 19 \times 11x + 19 \times 7\,[26] \;\\Longleftrightarrow\\; 19y \equiv x + 133\,[26]
+19y \equiv 19 \times 11x + 19 \times 7\,[26] \;\Longleftrightarrow\; 19y \equiv x + 133\,[26]
 $$
 
 Or $133 = 5 \times 26 + 3$, donc $133 \equiv 3\,[26]$ :
 
 $$
-19y \equiv x + 3\,[26] \;\\Longleftrightarrow\\; \boxed{x \equiv 19y - 3\,[26] \;\\Longleftrightarrow\\; x \equiv 19y + 23\,[26]}
+19y \equiv x + 3\,[26] \;\Longleftrightarrow\; \boxed{x \equiv 19y - 3\,[26] \;\Longleftrightarrow\; x \equiv 19y + 23\,[26]}
 $$
 
 *(car $-3 \equiv 23\,[26]$)*
@@ -107,7 +107,7 @@ $$
 - **G** : $x = 6$, $y \equiv 66 + 7 = 73 \equiv 21\,[26]$ (car $73 = 2 \times 26 + 21$) → lettre de rang 21 : **V**
 
 $$
-\boxed{\textbf{J A N G} \;\\longrightarrow\\; \textbf{C H U V}}
+\boxed{\textbf{J A N G} \;\longrightarrow\; \textbf{C H U V}}
 $$
 
 **d) Décodage de J H I G.**
@@ -120,7 +120,7 @@ On utilise $x \equiv 19y + 23\,[26]$ :
 - **G** : $y = 6$, $x \equiv 114 + 23 = 137 \equiv 7\,[26]$ (car $137 = 5 \times 26 + 7$) → lettre de rang 7 : **H**
 
 $$
-\boxed{\textbf{J H I G} \;\\longrightarrow\\; \textbf{M A T H}}
+\boxed{\textbf{J H I G} \;\longrightarrow\; \textbf{M A T H}}
 $$
 
 *Contrôle : M → $11 \times 12 + 7 = 139 \equiv 9\,[26]$ → J ✓*

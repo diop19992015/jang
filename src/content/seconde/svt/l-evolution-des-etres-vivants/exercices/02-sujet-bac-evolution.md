@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Évolution : organes, théories et sélection
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Décris les différences avant de classer.
   - Restitue chaque théorie avec auteur + mécanisme + exemple.

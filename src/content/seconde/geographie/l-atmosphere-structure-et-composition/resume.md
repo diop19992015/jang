@@ -25,8 +25,12 @@ demo: false
 :::formule Les deux boucliers et les deux pièges
 **Ozone** (stratosphère) = absorbe les **UV** (protocole de Montréal, 1987) · **CO₂ + vapeur d’eau** (troposphère) = **effet de serre**. Ne confondez pas : l’un protège, l’autre réchauffe.
 
+:::
+
 :::formule Le Sénégal
 Tout se joue dans la **troposphère** : **harmattan** (vent sec du Sahara, brumes de poussière), **hivernage** (pluies), brumes marines sur l’Atlantique. Mesures : stations, **sondes**, **satellites** (DMN).
+
+:::
 
 ## Méthode express
 

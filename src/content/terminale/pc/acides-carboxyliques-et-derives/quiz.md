@@ -18,8 +18,8 @@ Quel test permet d’identifier la fonction acide carboxylique ?
 
 Quelle est la différence fondamentale entre l’estérification et la saponification ?
 
-- [ ] L’une est une oxydation, l’autre une réduction
 - [x] L’estérification est réversible et donne un ester ; la saponification est irréversible et donne un sel carboxylate
+- [ ] L’une est une oxydation, l’autre une réduction
 - [ ] Les deux sont irréversibles
 - [ ] La saponification produit un acide carboxylique libre
 
@@ -29,9 +29,9 @@ Quelle est la différence fondamentale entre l’estérification et la saponific
 
 Quel dérivé de l’acide carboxylique est le plus réactif ?
 
+- [x] Le chlorure d’acyle
 - [ ] L’amide
 - [ ] L’ester
-- [x] Le chlorure d’acyle
 - [ ] L’anhydride
 
 > La réactivité décroît dans l’ordre : chlorure d’acyle > anhydride > ester > amide. Le $Cl^-$ étant un excellent groupe partant, le chlorure d’acyle hydrolyse le plus facilement et sert de précurseur universel aux autres dérivés.
@@ -41,8 +41,8 @@ Quel dérivé de l’acide carboxylique est le plus réactif ?
 Que produit la polycondensation de l’acide téréphtalique avec l’éthylène-glycol ?
 
 - [ ] Un polyamide
-- [x] Un polyester (PET)
 - [ ] Du savon
+- [x] Un polyester (PET)
 - [ ] Un acide carboxylique simple
 
 > L’association acide + alcool libère un ester $-COO-$ et de l’eau : la répétition de cette liaison donne un polyester. Le PET est utilisé pour les bouteilles et les fibres textiles.

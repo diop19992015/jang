@@ -2,7 +2,6 @@
 titre: Type BAC — Les blocs et les crises de la Guerre froide
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Le document 1 est un discours : repère sa date, son auteur et sa métaphore centrale.
   - Le document 2 est un communiqué de crise : identifie le lieu (Cuba) et les deux Grands concernés.

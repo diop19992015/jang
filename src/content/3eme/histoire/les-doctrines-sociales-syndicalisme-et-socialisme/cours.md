@@ -141,7 +141,7 @@ Dans l’empire colonial français, les idées syndicales et socialistes arriven
 - Les revendications mêlent revendications **professionnelles** (salaires, statut) et revendications **politiques** (accès aux droits, fin de l’indigénat) : au Sénégal, la lutte sociale et la lutte pour l’émancipation nationale avancent ensemble.
 
 :::remarque Lier doctrines et décolonisation
-Les délégués sénégalais à la Chambre (comme Blaise Diagne, premier député africain en 1914) et les premiers syndicats font entrer la question coloniale dans le débat politique français : c’est le point de départ d’une longue marche vers l’indépendance.
+Les délégués sénégalais à la Chambre (comme Blaise Diagne, premier député noir africain, élu en 1914) et les premiers syndicats font entrer la question coloniale dans le débat politique français : c’est le point de départ d’une longue marche vers l’indépendance.
 :::
 
 ## Ce qu’il faut retenir

@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Générateur réel, puissance et énergie
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Écris U = ℰ − rI avant tout calcul : la chute interne se soustrait.
   - Distingue P = ℰI (délivré) et P = UI (reçu) : leur différence vaut rI².

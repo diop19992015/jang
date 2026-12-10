@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Comparatifs, superlatifs et adjectifs de degré
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Repérez la longueur de l’adjectif avant de choisir -er ou more.
   - Superlatif : the obligatoire, puis in (groupe) ou of (liste).

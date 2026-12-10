@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Efficacité et productivité du facteur travail
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifie l'indicateur demandé avant de calculer (physique, valeur, marginale).
   - Garde les unités et compare toujours deux situations.

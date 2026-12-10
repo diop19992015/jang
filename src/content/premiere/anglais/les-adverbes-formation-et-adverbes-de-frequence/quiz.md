@@ -29,8 +29,8 @@ Dans « He ……… works », quelle forme exprime qu’il travaille **dur** (a
 
 Où place-t-on *usually* dans « I ……… get up at six » ?
 
-- [ ] *I get up usually at six.*
 - [x] *I usually get up at six.*
+- [ ] *I get up usually at six.*
 - [ ] *I get usually up at six.*
 - [ ] *I at six usually get up.*
 
@@ -40,8 +40,8 @@ Où place-t-on *usually* dans « I ……… get up at six » ?
 
 Quelle phrase est correctement construite ?
 
-- [ ] *I have finished yet.*
 - [x] *I haven’t finished yet.*
+- [ ] *I have finished yet.*
 - [ ] *I have yet finished.*
 - [ ] *I not have finished yet.*
 

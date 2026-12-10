@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Réflexion de la lumière et miroir plan
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Trace la normale en premier : tous les angles se mesurent par rapport à elle.
   - Si l’angle est donné par rapport à la surface, complète à 90° avant d’appliquer r = i.

@@ -19,9 +19,9 @@ Qu’est-ce qui distingue fondamentalement la philosophie du sens commun ?
 Quelle est la différence entre une opinion et une thèse ?
 
 - [ ] Une thèse est toujours vraie
-- [x] Une thèse est une opinion qu’on soutient en donnant des raisons
 - [ ] Une opinion est plus savante qu’une thèse
 - [ ] Il n’y a aucune différence
+- [x] Une thèse est une opinion qu’on soutient en donnant des raisons
 
 > Une **opinion** (« je pense que… ») reste gratuite ; une **thèse** est une position **justifiée** : on en donne les raisons et on répond aux objections. Toute copie de dissertation doit transformer son avis en thèse argumentée.
 
@@ -30,8 +30,8 @@ Quelle est la différence entre une opinion et une thèse ?
 Le proverbe « Je suis parce que nous sommes » traduit quelle idée ?
 
 - [ ] L’individu doit disparaître dans le groupe
-- [x] L’identité de l’individu se fonde dans ses relations avec la communauté
 - [ ] Il faut toujours obéir au groupe
+- [x] L’identité de l’individu se fonde dans ses relations avec la communauté
 - [ ] La philosophie africaine refuse l’individu
 
 > Mbiti exprime une **ontologie relationnelle** : le « je » et le « nous » se supposent mutuellement. Ce n’est pas la suppression de l’individu mais sa **fondation** dans la communauté (lignée, clan, solidarité) — une alternative au modèle individualiste.

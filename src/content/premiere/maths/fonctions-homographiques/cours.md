@@ -90,8 +90,8 @@ $$
 :::methode Tableau type de $\dfrac{k}{x}$ (cas $k > 0$)
 | $x$ | $-\infty$ | | $0$ | | $+\infty$ |
 | --- | --- | --- | --- | --- | --- |
-| $f'(x)$ | | $-$ | ind. | $-$ | |
-| $f(x)$ | $0$ | $\searrow$ | $-\infty$ | $+\infty$ | $\searrow$ | $0$ |
+| $f'(x)$ |  | $-$ | $\Vert$ | $-$ |  |
+| $f(x)$ | $0$ | $\searrow$ | $-\infty \Vert +\infty$ | $\searrow$ | $0$ |
 
 Les limites sont $0$ aux deux infinis et $\pm\infty$ en $0$. Pour $k < 0$, on inverse les signes des limites et le sens des flèches.
 :::

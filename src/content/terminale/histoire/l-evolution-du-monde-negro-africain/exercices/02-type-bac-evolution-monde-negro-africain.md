@@ -2,7 +2,6 @@
 titre: Type BAC — L’évolution du monde négro-africain
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 = texte sur un empire : repère « or », « sel », « caravanes » et le nom du royaume.
   - Document 2 = extrait sur la décolonisation : repère la date (1960) et le mot « frontières ».

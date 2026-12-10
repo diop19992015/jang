@@ -8,8 +8,8 @@ demo: false
 Quelle est la forme correcte du passif de « The police have arrested the thief » ?
 
 - [ ] The thief has arrested by the police.
-- [x] The thief has been arrested by the police.
 - [ ] The thief was arrested by the police have.
+- [x] The thief has been arrested by the police.
 - [ ] The thief is arrested yesterday by the police.
 
 > L’actif est au **present perfect** (*have arrested*) : le passif utilise donc *has been + V3* → *The thief has been arrested*. Le troisième choix mélange les auxiliaires et le quatrième emploie un temps incompatible avec *yesterday*.
@@ -30,9 +30,9 @@ Quelle phrase respecte la règle de la préposition avec un verbe à particule ?
 Dans « The school was built in 2015 », quelle est la voix de la phrase et pourquoi ?
 
 - [ ] Voix active : le sujet fait l’action.
-- [x] Voix passive : le sujet (*the school*) subit l’action, le verbe est *be + V3*.
 - [ ] Voix mixte : on ne peut pas le savoir.
 - [ ] Voix active : *by* est absent.
+- [x] Voix passive : le sujet (*the school*) subit l’action, le verbe est *be + V3*.
 
 > *The school* subit l’action de bâtir : c’est le passif (*was built* = be + V3). L’agent est omis car il est évident : cela ne change rien à la nature de la phrase.
 

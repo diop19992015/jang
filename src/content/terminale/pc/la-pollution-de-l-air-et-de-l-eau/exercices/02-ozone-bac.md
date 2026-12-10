@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Couche d’ozone et protection de l’environnement
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Écris les deux étapes du cycle du chlore avec les formules de chaque espèce.
   - Insiste sur la régénération du chlore : c’est le cœur de la question.

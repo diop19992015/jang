@@ -28,7 +28,7 @@ $$
 | $f(x)$ | $\int f(x)\, dx$ |
 | --- | --- |
 | $x^n$ ($n \neq -1$) | $\dfrac{x^{n+1}}{n+1} + K$ |
-| $\dfrac{1}{x}$ | $\ln\|x\| + K$ |
+| $\dfrac{1}{x}$ | $\ln\vert x\vert + K$ |
 | $e^{kx}$ | $\dfrac{1}{k} e^{kx} + K$ |
 | $\sin x$ | $-\cos x + K$ |
 | $\cos x$ | $\sin x + K$ |

@@ -69,7 +69,6 @@ Le « oui » du **28 septembre 1958** n’est **pas** un vote pour l’indépend
 | Accords bilatéraux | Accords de transfert des pouvoirs, **4 avril 1960** (Paris) |
 | Plan de partage | Mountbatten, Inde, **août 1947** |
 | Révolution de palais | Égypte, **juillet 1952** (officiers de Nasser) |
-:::
 
 ## La lutte armée : « par les armes »
 

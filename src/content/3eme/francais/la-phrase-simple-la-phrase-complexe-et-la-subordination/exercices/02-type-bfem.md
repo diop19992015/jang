@@ -2,7 +2,6 @@
 titre: Type BFEM — Nature, fonction et subordination
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Repère d’abord tous les verbes conjugués pour connaître le nombre de propositions.
   - Applique la méthode : verbe → groupes → propositions → nature et fonction.

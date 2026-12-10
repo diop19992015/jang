@@ -8,8 +8,8 @@ demo: false
 Une solution fait virer le BBT au **bleu**. Quelle est sa nature ?
 
 - [ ] acide
-- [x] basique
 - [ ] neutre
+- [x] basique
 - [ ] saturée
 
 > Le BBT est jaune en milieu acide, vert en milieu neutre et **bleu** en milieu basique.
@@ -19,8 +19,8 @@ Une solution fait virer le BBT au **bleu**. Quelle est sa nature ?
 On plonge 1,00 g de laiton (Cu et Zn) dans un excès d'acide chlorhydrique. Quel métal reste au fond du tube ?
 
 - [ ] le zinc
-- [x] le cuivre
 - [ ] aucun, tout a réagi
+- [x] le cuivre
 - [ ] les deux
 
 > L'acide chlorhydrique dilué attaque le zinc en dégageant du dihydrogène, mais **n'attaque pas le cuivre à froid** : c'est lui qui reste.
@@ -30,9 +30,9 @@ On plonge 1,00 g de laiton (Cu et Zn) dans un excès d'acide chlorhydrique. Quel
 Un conducteur ohmique de 32 Ω est parcouru par un courant de 500 mA. Quelle est sa puissance ?
 
 - [ ] 16 W
-- [x] 8 W
 - [ ] 0,16 W
 - [ ] 64 W
+- [x] 8 W
 
 > $I=0{,}5$ A, donc $P=R\times I^2=32\times0{,}5^2=32\times0{,}25=8$ W.
 

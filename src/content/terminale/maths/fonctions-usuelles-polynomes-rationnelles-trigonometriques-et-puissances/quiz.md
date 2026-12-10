@@ -8,8 +8,8 @@ demo: false
 Quel est l'ensemble de définition de $f(x) = \dfrac{1}{x^2 - 4}$ ?
 
 - [ ] $]-\infty\,;\,+\infty[$
-- [x] $\mathbb{R} \setminus \{-2\,;\,2\}$
 - [ ] $]2\,;\,+\infty[$
+- [x] $\mathbb{R} \setminus \{-2\,;\,2\}$
 - [ ] $\mathbb{R} \setminus \{4\}$
 
 > Le dénominateur ne doit jamais être nul : $x^2 - 4 = 0$ donne $x = \pm 2$. Les deux valeurs sont exclues, pas seulement $4$ (qui est la valeur de $x^2$).
@@ -40,8 +40,8 @@ Quelles sont les solutions de $\cos x = -\dfrac{1}{2}$ dans $[0\,;\,2\pi[$ ?
 
 Que vaut $\displaystyle\lim_{x \to +\infty} \frac{3x^2 + x}{x^2 - 5}$ ?
 
-- [x] $3$
 - [ ] $+\infty$
+- [x] $3$
 - [ ] $0$
 - [ ] $\dfrac{1}{3}$
 

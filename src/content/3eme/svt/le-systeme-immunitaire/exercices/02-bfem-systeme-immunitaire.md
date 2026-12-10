@@ -2,7 +2,6 @@
 titre: Sujet type BFEM — Organes, lymphocytes et phagocytes
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Sur le schéma, identifie d’abord les organes primaires, puis les organes secondaires.
   - Pour le tableau comparatif, utilise toujours les mêmes critères : maturation, spécificité, rôle, mémoire.

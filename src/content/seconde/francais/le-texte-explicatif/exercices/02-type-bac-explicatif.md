@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Texte explicatif
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Formulez d’abord la question exacte à laquelle le texte répond.
   - Décomposez la structure en trois temps avant d’analyser les procédés.

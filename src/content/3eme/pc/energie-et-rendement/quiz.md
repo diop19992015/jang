@@ -8,9 +8,9 @@ demo: false
 Quelle est l’unité de l’énergie dans le Système international ?
 
 - [ ] Le watt ($W$)
-- [x] Le joule ($J$)
 - [ ] Le volt ($V$)
 - [ ] Le newton ($N$)
+- [x] Le joule ($J$)
 
 > Le joule ($J$) est l’unité de l’énergie. Le watt mesure la puissance, le volt la tension électrique et le newton la force.
 
@@ -29,8 +29,8 @@ Une masse $m = 2\ kg$ est placée à $h = 5\ m$ du sol ($g = 10\ N/kg$). Quelle 
 
 Un moteur reçoit $1000\ J$ d’énergie et fournit $600\ J$ d’énergie utile. Quel est son rendement ?
 
-- [ ] $40\ \%$ (on compte les pertes)
 - [x] $60\ \%$
+- [ ] $40\ \%$ (on compte les pertes)
 - [ ] $600\ \%$
 - [ ] $1600\ J$
 
@@ -41,8 +41,8 @@ Un moteur reçoit $1000\ J$ d’énergie et fournit $600\ J$ d’énergie utile.
 Quand un grille-pain est branché, quelle transformation d’énergie se produit ?
 
 - [ ] Thermique → électrique
-- [ ] Mécanique → chimique
 - [x] Électrique → thermique (effet Joule)
+- [ ] Mécanique → chimique
 - [ ] Chimique → lumineuse
 
 > L’appareil consomme de l’énergie électrique qui se transforme presque entièrement en chaleur par **effet Joule** : c’est ce qui fait chauffer les résistances du grille-pain.

@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Milieu intérieur et analyse de documents
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : situez le milieu intérieur dans le schéma des échanges.
   - Document 2 : comparez chaque valeur à la norme avant de conclure.

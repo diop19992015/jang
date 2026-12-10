@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Régulation de la PA et efficacité d’un traitement
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : vérifiez que la moyenne des mesures dépasse le seuil d’HTA.
   - Document 2 : identifiez quelle composante (DC ou RVP) le médicament modifie.

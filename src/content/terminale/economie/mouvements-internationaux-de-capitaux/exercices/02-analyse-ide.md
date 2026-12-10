@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Analyser les effets des IDE sur un pays en développement
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Plan attendu : effets économiques, effets sociaux, risques, conclusion encadrée.
   - Illustre avec le Sénégal (IDE chinois et marocains).

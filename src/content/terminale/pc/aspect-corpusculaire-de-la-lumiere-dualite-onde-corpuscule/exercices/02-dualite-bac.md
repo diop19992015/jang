@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Effet photoélectrique et dualité onde-corpuscule
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Compare d’abord l’énergie du photon à la fonction de travail.
   - Utilise $E(\text{eV}) = 1240/\lambda(\text{nm})$ pour gagner du temps.

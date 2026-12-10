@@ -30,6 +30,8 @@
 :::remarque Lire un indicateur
 Un chiffre brut ne suffit toujours : compare-le à une population (« par habitant »), à une date (hausse ou baisse ?) et à un pays (qui profite des flux ?). C'est cette comparaison qui fait gagner des points au BFEM.
 
+:::
+
 ## Les acteurs du système-monde
 
 :::formule Qui agit dans le village mondial ?
@@ -74,3 +76,4 @@ Un chiffre brut ne suffit toujours : compare-le à une population (« par habita
 
 :::remarque Méthode de mémorisation
 Retiens trois dates par défi : **1992** (Rio), **2015** (Paris + ODD), **2020** (COVID-19) pour l'environnement et la santé ; **2009** (crise) et **1991** (chute de l'URSS) pour l'économie. Avec ces cinq repères, tu peux dater presque toute question du chapitre.
+:::

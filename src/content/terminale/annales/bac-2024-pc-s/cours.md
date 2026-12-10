@@ -99,7 +99,7 @@ On applique une tension $U_0 = V_P - V_Q = 5{,}0$ kV entre les armatures du cond
 
 **3.3** On désire séparer les ions $\,_{2}^{3}\mathrm{He}^{2+}$ et $\,_{2}^{4}\mathrm{He}^{2+}$ d'un mélange isotopique avec le dispositif expérimental de la figure 2. Ces particules de vitesse initiale nulle en A et de masses respectives $m_1$ et $m_2$ sont soumises dans la chambre (C) à une tension accélératrice $U_1$ ; elles traversent un petit trou T avec des vitesses respectives $\vec{v_1}$ et $\vec{v_2}$ perpendiculaires à $(O_1O_2)$ et sont soumises à l'action d'un champ $\vec{B}$ uniforme orthogonal à $\vec{v_1}$ et $\vec{v_2}$ et normal au plan de la figure. Les points $O_1$ et $O_2$ sont respectivement les points d'impact des ions $\,_{2}^{3}\mathrm{He}^{2+}$ et $\,_{2}^{4}\mathrm{He}^{2+}$ sur une plaque photographique.
 
-$U_1 = 10$ kV ; $B = 1{,}0$ T. On supposera que la distance minimale de séparation $a_{min} = 1{,}0$ mm.
+$U_1 = 10$ kV ; $B = 1{,}0$ T. On supposera que la distance minimale de séparation $a_{\min} = 1{,}0$ mm.
 
 - **3.3.1** Établir les expressions de $v_1$ et de $v_2$ en fonction de $e$, $U_1$, $m_1$ et/ou $m_2$. Que vaut le rapport $\dfrac{v_1}{v_2}$ ? — **0,5 pt**
 - **3.3.2** Reprendre la figure 2, en y représentant la force magnétique $\vec{F_m}$ au point T, le champ magnétique $\vec{B}$, puis montrer que dans la zone où règne le champ $\vec{B}$ chaque ion décrit un mouvement circulaire uniforme dont on déterminera les rayons respectifs $R_1$ et $R_2$. Faire l'application numérique. — **1 pt**
@@ -570,7 +570,7 @@ $$
 \boxed{a = 5{,}5\ \text{mm}}
 $$
 
-Les deux isotopes vont être **séparés** car $a > a_{min} = 1{,}0$ mm. — **0,75 pt**
+Les deux isotopes vont être **séparés** car $a > a_{\min} = 1{,}0$ mm. — **0,75 pt**
 
 ### Exercice 4 : (05,25 points)
 
@@ -1236,7 +1236,7 @@ $$
 
 La base dosée est $\mathrm{C_2H_5NH_2}$ : **éthylamine** (éthanamine) — **0,25 pt**
 
-*(Tableau du corrigé officiel : $\mathrm{(CH_3)_3NH^+/(CH_3)_3N : pKa = 9{,}8$ ; $\mathrm{C_2H_5NH_3^+/C_2H_5NH_2 : pKa = 10{,}7}$ ; $\mathrm{NH_4^+/NH_3 : pKa = 9{,}2}$.)*
+*(Tableau du corrigé officiel : $\mathrm{(CH_3)_3NH^+/(CH_3)_3N : pKa = 9{,}8}$ ; $\mathrm{C_2H_5NH_3^+/C_2H_5NH_2 : pKa = 10{,}7}$ ; $\mathrm{NH_4^+/NH_3 : pKa = 9{,}2}$.)*
 
 **2.3.3 Concentration molaire $C_0$ de la solution de base**
 

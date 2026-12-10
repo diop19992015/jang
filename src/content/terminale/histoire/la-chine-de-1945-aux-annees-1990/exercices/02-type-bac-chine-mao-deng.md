@@ -2,7 +2,6 @@
 titre: Type BAC — La Chine maoïste et son ouverture (1949-1997)
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 = bilan chiffré et politique ; document 2 = citation de Deng Xiaoping : repère la date et le message.
   - Pour la dissertation, articule toujours « construction du régime » et « bilan ».

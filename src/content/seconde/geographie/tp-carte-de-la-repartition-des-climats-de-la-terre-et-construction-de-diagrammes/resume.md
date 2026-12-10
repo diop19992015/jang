@@ -12,17 +12,27 @@ demo: false
 :::formule Les deux objectifs officiels
 **1. Carte de la répartition des climats** : reporter et expliquer les grandes zones climatiques. **2. Construction de diagrammes** : bâtir un diagramme ombrothermique à partir d’un tableau de températures et de pluies.
 
+:::
+
 :::formule Le diagramme en un résumé
 Courbe = **températures** (°C, axe de gauche) · barres = **précipitations** (mm, axe de droite) · règle d’or : **20 mm = 10 °C** (T × 2) · douze mois en abscisse · **titre** obligatoire.
+
+:::
 
 :::formule Les étapes
 1. **Tableau** des 12 températures et 12 cumuls · 2. **Axes** (°C / mm) · 3. **Échelles** proportionnelles · 4. **Courbe** de température · 5. **Barres** de pluies · 6. **Titre, légende, source**.
 
+:::
+
 :::formule Lire un diagramme
 Courbe **plate** = équatorial · courbe en **cloche + barres estivales** = tropical (saison sèche) · barres **toute l’année** = océanique · barres **hivernales** = méditerranéen · courbe **sous 0 °C** = continental/polaire.
 
+:::
+
 :::formule La carte des climats
 Bandes de latitude : **équatorial** (0-10°) → **tropical** (10-25°) → **désert** (25-35°) → **méditerranéen** → **océanique** (40-60°) → **continental** (intérieur) → **polaire** (> 60°). Brisées par l’**océan** et le **relief**.
+
+:::
 
 ## Méthode express
 

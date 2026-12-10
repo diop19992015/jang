@@ -15,6 +15,8 @@ objectifs:
 :::remarque À quoi ça sert au BAC ?
 La reproduction des plantes à fleurs est un classique du programme : on vous fait légender une fleur, dérouler la double fécondation, distinguer le fruit du pérenne et interpréter un cycle de développement. Les spermaphytes (ou phanérogames) sont aussi le support des questions d’**agriculture** : germination des semences, sélection des variétés, fécondation assistée des cultures — des sujets très concrets au Sénégal (arachide, mil, riz, horticulture).
 
+:::
+
 ## La fleur et ses organes reproducteurs
 
 :::definition Spermaphyte
@@ -41,6 +43,8 @@ De l’extérieur vers l’intérieur :
 
 :::remarque La fleur, un organe de séduction et de protection
 La **corolle** attire les vecteurs de pollinisation : insectes (entomogamie), vent (anémogamie), eau ou animaux. Certaines fleurs ont des dispositifs spéciaux (nectaires, couleurs UV, odeurs). La **pollinisation** est le transport du pollen du stigmate : elle précède la fécondation sans la confondre.
+
+:::
 
 ## La fécondation chez les spermaphytes
 
@@ -69,8 +73,12 @@ $$
 :::erreur Attention
 Ne confondez pas **pollinisation** (transport du pollen, simple étape mécanique) et **fécondation** (union des gamètes, double chez les spermaphytes). Et la **double fécondation** produit deux produits distincts : l’**embryon** ($2n$) et l’**albumen** ($3n$) — c’est elle qui distingue les angiospermes des gymnospermes (chez les conifères, pas d’albumen triploïde).
 
+:::
+
 :::remarque De l’ovule au fruit
 Après fécondation : l’**ovule** devient la **graine** (embryon + albumen + téguments), l’**ovaire** devient le **fruit** (paroi qui protège et disperse les graines), les **pétales et étamines** flétrissent et tombent. Un fruit peut être charnu (tomate, mangue), sec (arachide) ou à dissemination ailée.
+
+:::
 
 ## Le fruit et la graine
 
@@ -129,8 +137,12 @@ $$
 $$
 La **méiose** se déroule dans l’anthère (formation des grains de pollen) et dans l’ovule : c’est la même logique que chez l’animal, avec un **sporophyte diploïde** dominant et un **gamétophyte haploïde** réduit à quelques cellules.
 
+:::
+
 :::remarque Les graines, un trésor de sélection
 La **graine** concentre l’essentiel de la sélection agronomique : les chercheurs choisissent les variétés dont les graines sont **rapides à germer**, **riches en réserves** et **résistantes** aux maladies. Les banques de graines conservent cette **diversité génétique**, menacée par l’uniformisation des cultures — un enjeu de **souveraineté alimentaire** pour le Sénégal.
+
+:::
 
 :::exemple Applications agricoles au Sénégal
 - **Germination des semences** : test de vigueur, trempage du mil et du sorgho, profondeur de semis adaptée, paillage contre la dessiccation.

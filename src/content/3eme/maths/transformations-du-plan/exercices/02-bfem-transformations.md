@@ -2,7 +2,6 @@
 titre: Sujet type BFEM — Transformations du plan
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Entoure les données de chaque transformation : axe, centre, vecteur.
   - Pour la démonstration, nomme la transformation puis cite la propriété de conservation utilisée.

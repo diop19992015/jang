@@ -17,6 +17,8 @@ source: https://samacours.com/programmes/terminale/sciences
 :::remarque À quoi ça sert au BAC ?
 Ce chapitre est le jumeau mécanique des oscillations électriques : même équation, mêmes propriétés, formules en miroir. Le BAC y pose trois questions typées — calculer la **période propre** d’un pendule élastique ($T_0 = 2\pi\sqrt{m/k}$), décrire les **oscillations amorties** (enveloppe exponentielle), et compléter le **tableau d’analogie mécanique-électrique**. Le pendule élastique sert aussi d’introduction aux vibrations des bâtiments et des ponts face au vent ou aux secousses.
 
+:::
+
 ## Le pendule élastique
 
 :::definition Pendule élastique

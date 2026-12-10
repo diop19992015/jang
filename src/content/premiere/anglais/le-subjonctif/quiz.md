@@ -8,9 +8,9 @@ demo: false
 Dans « I wish I ……… a car », quelle forme convient ?
 
 - [ ] *have*
-- [x] *were*
 - [ ] *am*
 - [ ] *will be*
+- [x] *were*
 
 > Après ***wish***, l’irréel du **présent** se marque par le **prétérit** : avec *be*, le subjonctif impose ***were*** pour **toutes les personnes** (*I wish I were*). *Have* serait un présent réel, *am* impossible après *wish*, *will be* relève de *hope* (espoir possible).
 
@@ -19,8 +19,8 @@ Dans « I wish I ……… a car », quelle forme convient ?
 « If only I ……… more seriously last term ! » Quelle forme ?
 
 - [ ] *worked*
-- [x] *had worked*
 - [ ] *work*
+- [x] *had worked*
 - [ ] *would work*
 
 > Le regret porte sur le **passé** (« le trimestre dernier ») : on recule d’un temps → **past perfect** ***had + participe passé***. *Worked* (prétérit simple) exprimerait un regret **présent** : « si seulement j’étais plus sérieux maintenant ».
@@ -29,9 +29,9 @@ Dans « I wish I ……… a car », quelle forme convient ?
 
 Quelle phrase est correctement construite ?
 
+- [x] *I suggest that he come early.*
 - [ ] *It’s time we go home.*
 - [ ] *I suggest that he comes early.*
-- [x] *I suggest that he come early.*
 - [ ] *I wish I was at the school.*
 
 > Après ***suggest*** + *that*, on emploie la **base verbale** pour tous les sujets : *he **come***, sans *-s* ni *to*. *It’s time* exige aussi le recul (*we **went***), et le subjonctif de *be* s’écrit ***were*** à l’écrit.
@@ -40,8 +40,8 @@ Quelle phrase est correctement construite ?
 
 Que signifie « He talks as if he were the boss » ?
 
-- [ ] Il est vraiment le boss et il le dit.
 - [x] Il parle comme s’il était le boss, mais il ne l’est pas.
+- [ ] Il est vraiment le boss et il le dit.
 - [ ] Il parlera peut-être comme le boss un jour.
 - [ ] Il parlait comme le boss hier.
 

@@ -2,7 +2,6 @@
 titre: "Type BAC — Le modèle économique japonais : caractéristiques et problèmes"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Appuie chaque affirmation sur un chiffre ou un exemple des documents.
   - Explique le modèle par sa cause première : l’absence de ressources.
@@ -51,7 +50,7 @@ La population japonaise culmine à 128 millions vers 2010 puis décline vers 125
 
 **1. Position du Japon.**
 
-Le Japon est la **troisième puissance économique** du tableau (4 200 milliards $, derrière les États-Unis et la Chine) avec un **PIB/habitant élevé** (34 000 $, proche de la Corée du Sud et supérieur à la Chine), mais il est le seul à afficher des **ressources naturelles très faibles** : c’est une puissance économique sans matières premières.
+Le Japon est la **troisième puissance économique** du tableau (4 200 milliards \$, derrière les États-Unis et la Chine) avec un **PIB/habitant élevé** (34 000 \$, proche de la Corée du Sud et supérieur à la Chine), mais il est le seul à afficher des **ressources naturelles très faibles** : c’est une puissance économique sans matières premières.
 
 **2. Un pays sans ressources.**
 
@@ -59,7 +58,7 @@ Le Japon, archipel montagneux, ne dispose presque d’aucun gisement d’énergi
 
 **3. Comparaison des revenus.**
 
-Le PIB/habitant japonais (34 000 $) est **environ dix fois inférieur** à celui des États-Unis (80 000 $) mais **environ treize fois supérieur** à celui de la Chine (12 600 $) : le Japon appartient au club des pays riches, sans atteindre le niveau américain, et il devance largement le principal pays émergent.
+Le PIB/habitant japonais (34 000 \$) est **environ dix fois inférieur** à celui des États-Unis (80 000 \$) mais **environ treize fois supérieur** à celui de la Chine (12 600 $) : le Japon appartient au club des pays riches, sans atteindre le niveau américain, et il devance largement le principal pays émergent.
 
 **4. Le circuit économique.**
 

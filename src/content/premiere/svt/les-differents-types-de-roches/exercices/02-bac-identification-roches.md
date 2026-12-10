@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Identification d’échantillons et classification
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : cherchez les fossiles et les couches avant tout.
   - Document 2 : utilisez la genèse (magma, dépôt, transformation).

@@ -11,8 +11,8 @@ demo: false
 Dans la société traditionnelle, quel est le rôle du **chef** ?
 
 - [ ] Il gouverne seul, sans aucun conseil, avec un pouvoir absolu.
-- [x] Il gouverne avec le conseil des anciens, sous l'autorité de la coutume.
 - [ ] Il est élu au suffrage universel tous les cinq ans.
+- [x] Il gouverne avec le conseil des anciens, sous l'autorité de la coutume.
 - [ ] Il est uniquement responsable des questions religieuses.
 
 > Le pouvoir traditionnel est concerté et encadré par la coutume : le chef conseille, concilie et décide avec les anciens ; il n'est pas un souverain absolu.
@@ -31,9 +31,9 @@ Les **castes** dans les sociétés du Soudan occidental se caractérisent par le
 Que transportait principalement le commerce transsaharien vers le nord ?
 
 - [ ] Du sel et des tissus
-- [x] De l'or, des esclaves et des peaux
 - [ ] Des chevaux et des métaux
 - [ ] Du riz et du manioc
+- [x] De l'or, des esclaves et des peaux
 
 > Vers le Maghreb et l'Europe partaient l'or, les esclaves et les peaux ; en sens inverse revenaient le sel, les tissus et les chevaux.
 
@@ -42,7 +42,7 @@ Quel élément est le **fondement de l'ordre social** dans la société traditio
 
 - [ ] Le parti politique
 - [ ] Le contrat de travail salarié
-- [x] La parenté : le lignage, groupe descendant d'un ancêtre commun
 - [ ] La citoyenneté individuelle
+- [x] La parenté : le lignage, groupe descendant d'un ancêtre commun
 
 > C'est le lignage (la parenté) qui donne la terre, éduque, assiste et rend la justice : l'individu se définit par son groupe avant de se définir lui-même.

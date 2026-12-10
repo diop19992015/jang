@@ -2,7 +2,6 @@
 titre: Sujet type BAC — La philosophie est-elle engagée ?
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Définis « engagée » (qui prend position pour) et « philosophie » (recherche argumentée).
   - Thèse : la philosophie est toujours engagée (Sartre, Marx). Antithèse : elle prétend à l’universalité (Kant, Platon).

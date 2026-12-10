@@ -2,7 +2,6 @@
 titre: Type BFEM — Niveaux de vie et inégalités de développement
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Décris d’abord les chiffres avant d’expliquer : le barème récompense d’abord la description.
   - Pour la carte, situer puis classer : ne te contente pas de citer les pays.
@@ -55,7 +54,7 @@ Carte du monde en deux teintes : teinte foncée pour les pays développés (Euro
 
 **2. Lien entre jeunesse de la population et niveau de vie.**
 
-Plus la part des moins de 15 ans est élevée, plus le niveau de vie est faible : le **Japon** n’a que 12 % d’enfants et un PIB/habitant de 34 000 $, tandis que le **Niger** en a 50 % et seulement 550 $ (idem pour le Sénégal : 42 % d’enfants, 1 600 $). Les familles nombreuses et la population très jeune multiplient les besoins (écoles, nourriture, emplois) plus vite que la création de richesses, ce qui abaisse le PIB par habitant.
+Plus la part des moins de 15 ans est élevée, plus le niveau de vie est faible : le **Japon** n’a que 12 % d’enfants et un PIB/habitant de 34 000 \$, tandis que le **Niger** en a 50 % et seulement 550 \$ (idem pour le Sénégal : 42 % d’enfants, 1 600 $). Les familles nombreuses et la population très jeune multiplient les besoins (écoles, nourriture, emplois) plus vite que la création de richesses, ce qui abaisse le PIB par habitant.
 
 **3. Catégories de développement.**
 

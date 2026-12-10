@@ -19,8 +19,8 @@ Que signifie chez Sartre que « l’existence précède l’essence » ?
 Que veut dire Marx quand il parle d’idéologie ?
 
 - [ ] Une science exacte des idées
-- [x] Le système d’idées d’une classe dominante qui se présente comme universel alors qu’il sert ses intérêts
 - [ ] L’ensemble des croyances religieuses d’une époque
+- [x] Le système d’idées d’une classe dominante qui se présente comme universel alors qu’il sert ses intérêts
 - [ ] Une erreur généralisée dont la science seule peut guérir
 
 > Chez **Marx**, la **base matérielle** (économie, classes) détermine la **superstructure** (droit, État, idées) : les idées de la classe dominante paraissent « naturelles » et universelles alors qu’elles servent son intérêt — c’est le concept d’**idéologie**, une critique de l’origine des idées, pas un refus de la vérité.
@@ -41,8 +41,8 @@ Selon Senghor, quelle est la relation entre émotion et raison ?
 Quelle est la thèse de Freud sur la conscience ?
 
 - [ ] La conscience est entièrement maîtresse des actes
-- [x] La conscience n’est qu’une partie de la vie psychique : l’inconscient la gouverne — « le moi n’est pas maître chez lui »
 - [ ] La conscience disparaît complètement au cours de la vie
+- [x] La conscience n’est qu’une partie de la vie psychique : l’inconscient la gouverne — « le moi n’est pas maître chez lui »
 - [ ] Il n’y a que des actes libres et des actes inconscients
 
 > **Freud** distingue inconscient, préconscient et conscient : des désirs refoulés agissent sous la conscience sans que nous le sachions (lapsus, rêve, symptôme). L’homme n’est donc pas « maître chez lui » — mais la psychanalyse est un **travail de compréhension** qui libère, pas un fatalisme.

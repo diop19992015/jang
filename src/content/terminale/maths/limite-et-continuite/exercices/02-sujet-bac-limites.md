@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Limites, continuité et encadrement
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Pour chaque limite, dis d'abord quelle forme tu obtiens par substitution (0/0, ∞/∞…).
   - Rédige la continuité en trois temps : f(a) existe, la limite existe, elles sont égales.

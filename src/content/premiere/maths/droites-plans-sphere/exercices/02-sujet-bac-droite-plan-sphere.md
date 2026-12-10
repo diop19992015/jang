@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Droite, plan et sphère
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Le vecteur directeur de $(MN)$ est $\overrightarrow{MN}$ : calcule-le d’abord, puis simplifie par un multiple non nul.
   - Pour deux équations cartésiennes, élimine le paramètre entre deux équations paramétriques.
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet type BAC — session 2023 (barème : 10 points)**
+**Sujet type BAC (barème : 10 points)**
 
 Dans un repère orthonormé $(O\,;\,\vec{i},\vec{j},\vec{k})$, on considère les points
 $$

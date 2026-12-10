@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Expliquer les effets de l’investissement sur la croissance
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Calcule le multiplicateur avant de l’interpréter.
   - Distingue nettement les deux sens de causalité.

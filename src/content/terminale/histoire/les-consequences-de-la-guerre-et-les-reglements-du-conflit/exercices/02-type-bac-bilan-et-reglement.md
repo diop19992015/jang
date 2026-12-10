@@ -2,7 +2,6 @@
 titre: Type BAC — Bilan de la guerre et règlement du conflit (1945)
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Note pour chaque document : nature, date, auteur et idée principale.
   - Le document 1 est un bilan chiffré, le document 2 un texte politique : utilise-les différemment.

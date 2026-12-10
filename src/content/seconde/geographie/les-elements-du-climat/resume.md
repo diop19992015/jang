@@ -12,20 +12,32 @@ demo: false
 :::formule Les cinq éléments
 **Température** (°C) · **pression** (hPa) · **vent** (nœuds) · **humidité** (%) · **précipitations** (mm). La **météo** = l’instant ; le **climat** = la moyenne sur **30 ans**.
 
+:::
+
 :::formule Température
 Dépend de la **latitude** (chaud aux tropiques), de l’**altitude** (**−0,6 °C/100 m**), de l’**océan** (tempère), de la **continentalité** (amplitudes fortes) et des **courants** (Gulf Stream chaud). Amplitude = mois chaud − mois froid.
+
+:::
 
 :::formule Pression et vents
 **Anticyclone** (hautes pressions) : air descend → **beau temps**. **Dépression** (basses) : air monte → **pluies**. Les vents circulent des **hautes vers les basses** pressions.
 
+:::
+
 :::formule Zones de pression du globe
 **Basses à l’équateur** (air chaud qui monte, **pluies**, ITCZ) · **hautes à 30°** (air descend, **déserts**) · **basses à 60°** (pertes tempérées) · **hautes aux pôles** (froid, sec).
+
+:::
 
 :::formule Les pluies
 **Orographique** (montagne) · **convective** (averses d’après-midi) · **frontale** (rencontre d’air) · **mousson** (hivernage). Étape clé : **condensation** après la montée de l’air.
 
+:::
+
 :::formule Le Sénégal
 **Hivernage** (juin-octobre) : l’**ITCZ** descend et la **mousson** de sud-ouest amène l’eau. **Hiver** (nov.-mars) : l’**harmattan**, vent **sec** du Sahara.
+
+:::
 
 ## Méthode express
 

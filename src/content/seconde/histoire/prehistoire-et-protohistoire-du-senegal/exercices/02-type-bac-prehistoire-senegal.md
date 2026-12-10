@@ -2,7 +2,6 @@
 titre: "Type BAC — Préhistoire et protohistoire du Sénégal"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Analyse la carte : légende, échelle, localisation des sites près des fleuves.
   - Chaque affirmation doit être appuyée sur un site précis.

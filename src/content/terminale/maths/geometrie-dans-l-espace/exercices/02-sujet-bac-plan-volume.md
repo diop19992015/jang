@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Plan, distances et volume dans l'espace
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Pour l'équation du plan, calcule d'abord deux vecteurs du plan puis leur produit vectoriel comme normale.
   - Pour le parallélisme, compare la normale du plan au vecteur directeur de la droite.

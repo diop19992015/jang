@@ -30,6 +30,8 @@ demo: false
 :::formule Les solutions
 **Reboisement** et haies vives · **diguettes** et cultures en contours · protection des **mangroves** (Casamance) · brise-vents · coopération **CEDEAO / UA** (Grande Muraille Verte).
 
+:::
+
 ## Méthode express
 
 1. **Définir** érosion : désagrégation, transport, dépôt.

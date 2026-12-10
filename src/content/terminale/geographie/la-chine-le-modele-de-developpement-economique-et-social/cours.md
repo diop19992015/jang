@@ -55,7 +55,7 @@ En 1980, Shenzhen était un **village de pêcheurs** frontière de Hong Kong. De
 
 :::formule Les réussites chiffrées
 - **Croissance** : environ 10 % par an pendant 40 ans (1978-2018).
-- **PIB** : de 150 milliards $ (1978) à environ 18 000 milliards $ (2e mondial).
+- **PIB** : de 150 milliards \$ (1978) à environ 18 000 milliards \$ (2e mondial).
 - **Sortie de pauvreté** : environ **800 millions** de personnes sorties de la pauvreté en 40 ans (record historique).
 - **Infrastructures** : 1er réseau de **TGV**, 1er ports mondiaux, villes neuves.
 - **Commerce** : 1er exportateur mondial, 2e importateur.

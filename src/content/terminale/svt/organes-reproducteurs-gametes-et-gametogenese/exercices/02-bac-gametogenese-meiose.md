@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Gamétogenèse et méiose : analyse de documents
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : comptez les chromosomes à chaque stade et repérez la division réductionnelle.
   - Document 2 : comparez les deux gamétogenèses par le nombre de produits et le début.

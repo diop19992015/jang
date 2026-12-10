@@ -8,9 +8,9 @@ demo: false
 Qu’est-ce que la révolution néolithique ?
 
 - [ ] L’invention de l’écriture en Égypte
-- [x] Le passage d’une économie de prélèvement à une économie de production : agriculture, élevage, sédentarisation
 - [ ] La découverte du feu par l’homme
 - [ ] La sortie d’Afrique d’Homo sapiens
+- [x] Le passage d’une économie de prélèvement à une économie de production : agriculture, élevage, sédentarisation
 
 > Le Néolithique (« pierre polie ») invente l’agriculture et l’élevage : l’homme produit sa nourriture au lieu de la prélever, ce qui le fixe au sol. C’est le basculement le plus important de la préhistoire.
 
@@ -19,8 +19,8 @@ Qu’est-ce que la révolution néolithique ?
 Parmi ces cultures, laquelle a été domesticée **au Sahel**, en Afrique ?
 
 - [ ] Le blé
-- [ ] Le lin
 - [x] Le mil perlé et le sorgho
+- [ ] Le lin
 - [ ] L’igname
 
 > Mil perlé et sorgho sont domestiqués indépendamment au Sahel vers 3000-2000 av. J.-C. Le blé et le lin viennent du Proche-Orient et d’Égypte, l’igname d’Afrique de l’Ouest.
@@ -30,8 +30,8 @@ Parmi ces cultures, laquelle a été domesticée **au Sahel**, en Afrique ?
 Quelle est la conséquence **première** de l’agriculture ?
 
 - [ ] L’apparition des empires
-- [x] La sédentarisation : on reste près des champs cultivés
 - [ ] La découverte du métal
+- [x] La sédentarisation : on reste près des champs cultivés
 - [ ] L’invention de l’écriture
 
 > L’agriculture fixe le groupe : le village remplace le campement nomade. Toutes les autres conséquences (démographie, artisanat, hiérarchie) découlent de cette première fixation.
@@ -40,8 +40,8 @@ Quelle est la conséquence **première** de l’agriculture ?
 
 Quel est le revers de la révolution néolithique ?
 
-- [ ] Il n’y en a aucun : c’est un progrès total
 - [x] Inégalités entre pauvres et riches, guerres pour la terre, maladies liées à la promiscuité
+- [ ] Il n’y en a aucun : c’est un progrès total
 - [ ] La disparition de la poterie
 - [ ] Le retour au nomadisme
 

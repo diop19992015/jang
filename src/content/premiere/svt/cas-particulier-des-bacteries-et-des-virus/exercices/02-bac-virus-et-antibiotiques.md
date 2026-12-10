@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Structure d’un virus et lutte contre les maladies infectieuses
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : identifiez les constituants du virus par leur nature (protéique, lipidique, nucléique).
   - Document 2 : opposez le mode d’action de l’antibiotique et de l’antiviral.

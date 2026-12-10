@@ -2,7 +2,6 @@
 titre: Type BFEM — Ressources et équilibres naturels
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Repère dans chaque document le mot-clé qui indique la nature de la ressource (renouvelable ou non).
   - Pour le cycle de l'eau, écris les étapes dans l'ordre et donne un exemple sénégalais.

@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Équations différentielles du second ordre
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Écris l'équation caractéristique r² - 4r + 3 = 0 et calcule Δ avant toute chose.
   - Applique les deux conditions initiales après avoir écrit la solution générale complète.

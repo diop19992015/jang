@@ -41,7 +41,7 @@ indices:
 
 **Étape 3 — l'interprétation.**
 
-- **Décrire :** le Cap-Vert domine les deux indicateurs (54 % et 3 600 $) ; le Mali ferme la marche (29 % et 900 $) ; le Sénégal et le Bénin sont en position intermédiaire. L'écart de PIB/hbt entre le premier et le dernier est de **4 fois**.
+- **Décrire :** le Cap-Vert domine les deux indicateurs (54 % et 3 600 \$) ; le Mali ferme la marche (29 % et 900 \$) ; le Sénégal et le Bénin sont en position intermédiaire. L'écart de PIB/hbt entre le premier et le dernier est de **4 fois**.
 - **Comparer et relier :** les pays les mieux dotés en comptes bancaires sont aussi les plus riches par habitant : la bancarisation suit le niveau de développement (Cap-Vert > Sénégal > Bénin ≈ Mali). Le Bénin, légèrement plus riche que le Mali, a un taux presque identique : d'autres facteurs (structure de l'économie, taux d'épargne, taille du secteur informel) interviennent.
 - **Expliquer :** un compte bancaire donne accès au crédit, à l'épargne et aux transferts ; il formalise l'activité et élargit l'assiette fiscale. À l'inverse, un PIB/habitant faible et un secteur informel dominant limitent le recours aux banques.
 - **Conclure :** l'inclusion financière est à la fois un **moyen** et un **reflet** du développement : pour un pays comme le Sénégal, développer la bancarisation (microfinance, paiement mobile) est un levier de croissance et de recettes publiques.

@@ -8,8 +8,8 @@ demo: false
 Que désigne le terme « sous-développement » ?
 
 - [ ] Le seul faible taux de croissance d'une année
-- [x] Une situation structurelle et relative de faible niveau de vie, de dépendance extérieure et de production mal diversifiée
 - [ ] L'absence totale d'échanges avec l'étranger
+- [x] Une situation structurelle et relative de faible niveau de vie, de dépendance extérieure et de production mal diversifiée
 - [ ] Le surplus d'épargne des ménages
 
 > Le sous-développement est **structurel** (le système économique reproduit la faiblesse du niveau de vie) et **relatif** (on s'y réfère aux pays développés). Un pays peut donc **croître** sans sortir de cette situation.
@@ -18,8 +18,8 @@ Que désigne le terme « sous-développement » ?
 
 Quelle est la caractéristique du « mono-export » ?
 
-- [ ] Exporter tous les produits manufacturés
 - [x] Dépendre de très peu de produits primaires exportés (arachide, phosphates, poisson)
+- [ ] Exporter tous les produits manufacturés
 - [ ] N'exporter aucun produit
 - [ ] Importer uniquement des biens d'équipement
 
@@ -29,9 +29,9 @@ Quelle est la caractéristique du « mono-export » ?
 
 Selon la Banque mondiale, quel indicateur sert à classer les pays par niveau de revenu ?
 
-- [x] Le revenu national brut (RNB) par habitant
 - [ ] Le taux d'inflation
 - [ ] Le solde de la balance commerciale
+- [x] Le revenu national brut (RNB) par habitant
 - [ ] Le taux de change
 
 > La Banque mondiale classe les pays selon le **RNB par habitant** : revenu faible, intermédiaire inférieur, intermédiaire supérieur ou élevé. L'**IDH**, lui, est calculé par le PNUD et combine santé, éducation et revenu.

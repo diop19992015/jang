@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Cycle cellulaire et mitose
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : situez la réplication avant d’identifier la phase de division.
   - Document 2 : utilisez les repères visuels (alignement, séparation des chromatides).

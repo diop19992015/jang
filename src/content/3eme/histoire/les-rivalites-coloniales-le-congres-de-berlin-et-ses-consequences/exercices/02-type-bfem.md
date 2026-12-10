@@ -2,7 +2,6 @@
 titre: Type BFEM — Congrès de Berlin et partage de l’Afrique
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Lis d’abord les documents et souligne les dates, les noms propres et les chiffres.
   - Pour la question de cours, structure ta réponse : causes → décisions de Berlin → conséquences.

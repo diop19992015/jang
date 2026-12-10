@@ -13,8 +13,8 @@ La variable aléatoire $X$ a la loi :
 
 Quelle est son espérance $\mathbb{E}(X)$ ?
 
-- [ ] $0{,}5$
 - [x] $1{,}1$
+- [ ] $0{,}5$
 - [ ] $1$
 - [ ] $2$
 
@@ -35,19 +35,19 @@ Si $X \sim \mathcal{B}(10\,;\,0{,}5)$, que vaut la variance de $X$ ?
 
 On lance une pièce équilibrée 5 fois. Quelle est la probabilité d'obtenir **au moins** un « pile » ?
 
-- [ ] $0{,}59049$
 - [ ] $0{,}5$
-- [x] $0{,}40951$
+- [x] $0{,}96875$
 - [ ] $0{,}03125$
+- [ ] $0{,}8$
 
-> Avec $X \sim \mathcal{B}(5\,;\,0{,}5)$, on utilise le complémentaire : $P(X \geq 1) = 1 - P(X = 0) = 1 - (0{,}5)^5 = 1 - 0{,}03125 = 0{,}40951$. La valeur $0{,}59049$ est $1 - 0{,}40951$, le complémentaire retourné par erreur.
+> Avec $X \sim \mathcal{B}(5\,;\,0{,}5)$, on utilise le complémentaire : $P(X \geq 1) = 1 - P(X = 0) = 1 - (0{,}5)^5 = 1 - 0{,}03125 = 0{,}96875$. La valeur $0{,}03125$ est $P(X = 0)$, la probabilité de n'obtenir **aucun** pile : c'est l'erreur de qui oublie de prendre le complémentaire.
 
 ## Question
 
 Pour la variable aléatoire $X$ de loi $(0\,;\,0{,}2)$, $(1\,;\,0{,}5)$, $(2\,;\,0{,}3)$, que vaut la fonction de répartition en $1$ ?
 
-- [x] $F(1) = 0{,}7$
 - [ ] $F(1) = 0{,}5$
+- [x] $F(1) = 0{,}7$
 - [ ] $F(1) = 0{,}3$
 - [ ] $F(1) = 1$
 

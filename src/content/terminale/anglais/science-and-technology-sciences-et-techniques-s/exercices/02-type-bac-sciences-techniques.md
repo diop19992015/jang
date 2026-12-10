@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Science, technology and ethics
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Dans le texte, distingue date close (past simple) et période ouverte (present perfect).
   - Pour la traduction, repère le sujet qui subit l’action avant de construire le passif.

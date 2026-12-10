@@ -1,9 +1,8 @@
 ---
-titre: "BAC — L’urbanisation dans le monde : analyse de documents"
+titre: "Sujet type BAC — L’urbanisation dans le monde : analyse de documents"
 description: Sujet d’examen — analyse de documents sur les processus et formes d’urbanisation.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Analyse chaque document : nature, message, chiffres clés.
   - Nomme les processus (métropolisation, étalement, slumisation) et chiffre-les.
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** « En 2024, 57 % de la population mondiale vit en ville. Dans les pays d’Afrique subsaharienne, la part urbaine passe de 30 % en 2000 à environ 45 % en 2024, soit une progression deux fois plus rapide que dans les pays développés. » (d’après l’ONU-Habitat)
 

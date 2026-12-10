@@ -18,8 +18,8 @@ Quel terme désigne le soutien américain à des guérillas locales contre les a
 
 Quelles réformes Mikhaïl Gorbatchev lance-t-il à partir de 1985 ?
 
-- [x] La perestroïka (restructuration économique) et la glasnost (transparence politique).
 - [ ] Les quatre modernisations et les zones économiques spéciales.
+- [x] La perestroïka (restructuration économique) et la glasnost (transparence politique).
 - [ ] Le Plan Marshall et la doctrine Truman.
 - [ ] L'économie socialiste de marché officiellement adoptée en 1992.
 
@@ -29,8 +29,8 @@ Quelles réformes Mikhaïl Gorbatchev lance-t-il à partir de 1985 ?
 
 Selon le corrigé, pourquoi la Chine a-t-elle réussi là où l'URSS a échoué ?
 
-- [ ] Parce qu'elle a multiplié les libertés politiques après Tian'anmen.
 - [x] Parce qu'elle a réformé l'économie tout en conservant le contrôle politique du Parti.
+- [ ] Parce qu'elle a multiplié les libertés politiques après Tian'anmen.
 - [ ] Parce qu'elle a gagné la guerre des étoiles et reçu le plan Marshall.
 - [ ] Parce qu'elle a abandonné l'économie de marché dès 1985.
 
@@ -41,8 +41,8 @@ Selon le corrigé, pourquoi la Chine a-t-elle réussi là où l'URSS a échoué 
 Quelle date marque la fin de la guerre du Vietnam ?
 
 - [ ] L'incident du golfe du Tonkin, 1964.
-- [ ] L'offensive du Têt, 1968.
 - [x] La chute de Saigon, avril 1975.
+- [ ] L'offensive du Têt, 1968.
 - [ ] Le début de la guerre de Corée, 1950.
 
 > Saigon tombe en avril 1975 (réunification en 1976), après les accords de Paris (janvier 1973). Le Tonkin (1964) déclenche l'escalade, le Têt (1968) est le tournant militaire, et la Corée est un autre conflit (1950-1953).

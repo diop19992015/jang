@@ -7,8 +7,8 @@ demo: false
 
 Quel pays devient le premier État d’Afrique noire indépendant ?
 
-- [ ] Le Sénégal
 - [x] Le Ghana (ancienne Gold Coast), le 6 mars 1957
+- [ ] Le Sénégal
 - [ ] La Guinée
 - [ ] Le Mali
 
@@ -18,8 +18,8 @@ Quel pays devient le premier État d’Afrique noire indépendant ?
 
 Quelle date l’indépendance du Sénégal ?
 
-- [ ] Le 4 avril 1958
 - [x] Le 20 août 1960, après les accords de Paris du 4 avril 1960
+- [ ] Le 4 avril 1958
 - [ ] Le 25 novembre 1960
 - [ ] Le 5 juillet 1962
 
@@ -30,8 +30,8 @@ Quelle date l’indépendance du Sénégal ?
 Quelle est la particularité de la décolonisation de la Guinée-Bissau et de l’Angola ?
 
 - [ ] Elles ont été négociées avec le Portugal dès 1956
-- [x] Elles sont le fruit de luttes armées longues (1963-1974 et 1961-1974) après le refus du Portugal de partir
 - [ ] Elles ont été accordées par l’ONU sans combat
+- [x] Elles sont le fruit de luttes armées longues (1963-1974 et 1961-1974) après le refus du Portugal de partir
 - [ ] Elles ont eu lieu en 1960 comme les autres pays africains
 
 > Le Portugal, dictature salazariste, refuse l’indépendance : le **PAIGC** (Cabral) se bat en Guinée-Bissau dès 1963, le MPLA en Angola dès 1961. Ce n’est qu’après la **révolution des œillets (25 avril 1974)** que le Portugal décolonise : Guinée-Bissau le 10 septembre 1974, Angola le 11 novembre 1975.

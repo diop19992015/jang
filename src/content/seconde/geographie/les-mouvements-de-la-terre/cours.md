@@ -50,6 +50,8 @@ $$
 1 \text{ heure de décalage} = 15° \text{ de longitude} \quad (360° \div 24)
 $$
 
+:::
+
 :::methode Calculer une heure à partir de la longitude
 1. Cherche la longitude du lieu et compare au **méridien de référence** (Greenwich, 0°).
 2. Chaque **15°** = **1 heure** ; chaque degré = 4 minutes.

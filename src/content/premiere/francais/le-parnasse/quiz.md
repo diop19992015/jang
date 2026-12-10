@@ -7,8 +7,8 @@ demo: false
 
 Quel est le principe central du Parnasse ?
 
-- [x] « L’art pour l’art » : la perfection de la forme, sans but moral ou politique
 - [ ] L’expression du moi et des passions
+- [x] « L’art pour l’art » : la perfection de la forme, sans but moral ou politique
 - [ ] La révolte sociale et l’engagement
 - [ ] La suggestion et le rêve
 
@@ -18,10 +18,10 @@ Quel est le principe central du Parnasse ?
 
 Qui compte parmi les trois maîtres du Parnasse ?
 
-- [x] Leconte de Lisle
 - [ ] Victor Hugo
 - [ ] Arthur Rimbaud
 - [ ] Paul Verlaine
+- [x] Leconte de Lisle
 
 > Les trois maîtres sont **Gautier**, **Leconte de Lisle** (*Poèmes antiques*) et **Heredia** (*Les Trophées*). Hugo est romantique ; Rimbaud et Verlaine sont symbolistes.
 
@@ -40,9 +40,9 @@ Comment reconnaît-on un poème parnassien au BAC ?
 
 Quelle est la place de Baudelaire dans ce mouvement ?
 
-- [x] Il en est le précurse : *Les Fleurs du mal* (1857) ouvre la voie au Parnasse et au symbolisme
 - [ ] Il en est le fondateur de la revue
 - [ ] Il n’a aucun lien avec ces mouvements
 - [ ] Il est un parnassien tardif
+- [x] Il en est le précurse : *Les Fleurs du mal* (1857) ouvre la voie au Parnasse et au symbolisme
 
 > *Les Fleurs du mal* (1857) unit la **forme rigoureuse** (sonnets) et le **fond moderne** : Baudelaire annonce le Parnasse par la technique et le symbolisme par la suggestion. C’est le point de départ commun des deux mouvements.

@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Centrifugation et traceur radioactif
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : replacez chaque fraction dans l’ordre des vitesses de centrifugation.
   - Document 2 : le témoin et l’expérience ne diffèrent que par le traceur.

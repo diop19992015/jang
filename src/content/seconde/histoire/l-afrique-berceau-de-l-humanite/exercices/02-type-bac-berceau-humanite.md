@@ -2,7 +2,6 @@
 titre: "Type BAC — L’Afrique, berceau de l’humanité"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Analyse la carte : légende, dates, concentration des sites.
   - Dans la rédaction, alterne preuve (fossile) et explication (migration, adaptation).

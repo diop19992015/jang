@@ -8,8 +8,8 @@ demo: false
 Quelle est l’unité de mesure d’une force dans le Système international ?
 
 - [ ] Le kilogramme ($\mathrm{kg}$)
-- [x] Le newton ($\mathrm{N}$)
 - [ ] Le joule ($\mathrm{J}$)
+- [x] Le newton ($\mathrm{N}$)
 - [ ] Le watt ($\mathrm{W}$)
 
 > La force se mesure en newtons ($\mathrm{N}$). Le kilogramme mesure la masse, le joule le travail, la puissance le watt. Repère : $1\ \mathrm{N} \approx$ le poids d’un paquet de $100\ \mathrm{g}$.
@@ -30,8 +30,8 @@ Quel est le poids d’un corps de masse $m = 2\ \mathrm{kg}$, sachant que $g = 9
 Un solide est soumis à deux forces : $F_1 = 40\ \mathrm{N}$ et $F_2 = 40\ \mathrm{N}$, toutes deux appliquées en un même point. Quelles conditions restent à vérifier pour que le solide soit en équilibre ?
 
 - [ ] Aucune : deux forces de même intensité suffisent
-- [ ] Il faut que les deux forces soient de même sens
 - [x] Il faut qu’elles aient la même direction et des sens opposés
+- [ ] Il faut que les deux forces soient de même sens
 - [ ] Il faut qu’elles soient perpendiculaires l’une à l’autre
 
 > Un solide à deux forces est en équilibre si et seulement si : même point d’application, **même direction**, **même intensité** et **sens opposés**. Deux forces de même sens s’ajoutent ($80\ \mathrm{N}$) : le solide accélère.

@@ -2,7 +2,6 @@
 titre: "L’atmosphère : composition et structure"
 difficulte: 1
 type: entrainement
-annee: 2024
 indices:
   - 78 % d’azote, 21 % d’oxygène : l’ordre des lettres n’est pas celui des parts.
   - La météo se joue dans la troposphère (0-12 km).

@@ -20,8 +20,8 @@ Complète : « At seven o’clock yesterday evening, the children ______ their l
 
 - [ ] did
 - [ ] do
-- [x] were doing
 - [ ] have done
+- [x] were doing
 
 > *At seven o’clock yesterday evening* indique une action **en cours** à un moment précis du passé → prétérit continu : **was/were + -ing**. Les enfants étant pluriel, on choisit *were doing*.
 
@@ -31,8 +31,8 @@ Quelle phrase contient une faute ?
 
 - [ ] She studied her lessons last night.
 - [ ] They stopped the car near the school.
-- [x] He buyed a new book yesterday.
 - [ ] We arrived in Dakar at 6 p.m.
+- [x] He buyed a new book yesterday.
 
 > *buy* est un verbe irrégulier : son prétérit est **bought**, jamais ~~buyed~~. Les autres phrases appliquent correctement les règles du *-ed* (*study → studied*, *stop → stopped*, *arrive → arrived*).
 
@@ -40,8 +40,8 @@ Quelle phrase contient une faute ?
 
 Dans « We were walking home when it started to rain », quelle est la fonction du groupe *when it started to rain* ?
 
-- [ ] Il exprime une action longue au passé.
 - [x] Il exprime l’action brève qui interrompt l’action longue.
+- [ ] Il exprime une action longue au passé.
 - [ ] Il exprime une habitude du passé.
 - [ ] Il exprime une condition impossible.
 

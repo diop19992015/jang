@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Couples acide-base, constante d’acidité et classification
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Sépare les trois parties : couples et $K_a$, calculs de pH, puis classification/indicateurs.
   - Vérifie toujours $K_a \ll C_0$ avant d’utiliser $[H^+] = \sqrt{K_aC_0}$.

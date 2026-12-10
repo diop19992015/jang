@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Programmation linéaire et système
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Regionne chaque contrainte une par une, puis cherche l'intersection.
   - Calcule les sommets en résolvant les systèmes formés par les droites frontières.

@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Poids, masse volumique et densité
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Convertis les unités avant tout calcul : grammes → kg, cm³ → m³ (ou L → m³).
   - Poids : P = m·g avec g = 9,8 N/kg, résultat en newtons.

@@ -101,7 +101,7 @@ Sur $200$ personnes : $90$ lisent le journal $H$ (Le Soleil), $70$ lisent $F$ (F
 | Ne lit pas $H$ | $70 - 40 = 30$ | $200 - (40+50+30) = 80$ | $110$ |
 | **Total** | $70$ | $130$ | $200$ |
 
-Lectures : $40$ lisent les deux journaux, $80$ ne lisent ni l'un ni l'autre, $130$ lisent au moins un des deux ($90 + 70 - 40 = 130$). ✓
+Lectures : $40$ lisent les deux journaux, $80$ ne lisent ni l'un ni l'autre, $120$ lisent au moins un des deux ($90 + 70 - 40 = 120$, et $200 - 80 = 120$). ✓
 :::
 
 :::methode Résoudre un problème de dénombrement

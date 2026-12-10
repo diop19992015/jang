@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Formation des mots et familles de mots
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Pour chaque vide, déterminez d’abord la classe grammaticale attendue (nom, adjectif, verbe, adverbe).
   - Décomposez le mot : racine + préfixe (sens) ou suffixe (classe).

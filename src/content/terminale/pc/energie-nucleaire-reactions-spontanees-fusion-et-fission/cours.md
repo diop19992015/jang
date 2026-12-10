@@ -17,6 +17,8 @@ source: https://samacours.com/programmes/terminale/sciences
 :::remarque À quoi ça sert au BAC ?
 Pour la série **L**, ce chapitre traite de la grande question des sources d’énergie : le BAC y alterne calculs simples (**loi de décroissance** $N = N_0 e^{-\lambda t}$, **demi-vie**, **défaut de masse** $E = \Delta m\,c^2$) et questions de rédaction (avantages et limites du nucléaire, gestion des déchets, énergie solaire). Les trois compétences attendues : exploiter une loi de décroissance, convertir une masse en énergie, comparer fission et fusion avec des arguments précis.
 
+:::
+
 ## Les noyaux et la radioactivité
 
 :::formule Notation nucléaire
@@ -33,9 +35,9 @@ La **radioactivité** est la transformation spontanée d’un noyau instable qui
 
 | Rayonnement | Nature | Pouvoir de pénétration | Arrêt |
 | --- | --- | --- | --- |
-| $\\alpha$ | noyau d’hélium ${}^{4}_{2}\text{He}$ | faible | une feuille de papier |
-| $\\beta^-$ | électron | moyen | quelques mm d’aluminium |
-| $\\gamma$ | photon | très élevé | cm de plomb ou béton |
+| $\alpha$ | noyau d’hélium ${}^{4}_{2}\text{He}$ | faible | une feuille de papier |
+| $\beta^-$ | électron | moyen | quelques mm d’aluminium |
+| $\gamma$ | photon | très élevé | cm de plomb ou béton |
 :::
 
 :::formule Loi de décroissance
@@ -52,7 +54,7 @@ $$
 | Grandeur | Unité SI |
 | --- | --- |
 | $N$ | nombre de noyaux |
-| $\\lambda$ (constante de décroissance) | s$^{-1}$ |
+| $\lambda$ (constante de décroissance) | s$^{-1}$ |
 | $A$ (activité) | becquerel (Bq) = s$^{-1}$ |
 :::
 
@@ -77,15 +79,15 @@ $$
 :::
 
 :::methode Exploiter une loi de décroissance
-1. Identifier $T_{1/2}$ ou $\\lambda$ et **unifier les unités de temps**.
+1. Identifier $T_{1/2}$ ou $\lambda$ et **unifier les unités de temps**.
 2. Si le temps est un multiple entier de demi-vies : $N = N_0/2^n$ (le plus rapide).
-3. Sinon : calculer $\\lambda = 0{,}693/T_{1/2}$ puis $N = N_0 e^{-\\lambda t}$.
+3. Sinon : calculer $\lambda = 0{,}693/T_{1/2}$ puis $N = N_0 e^{-\lambda t}$.
 4. Vérifier : $N(t) < N_0$ et $N(T_{1/2}) = N_0/2$.
 :::
 
 :::erreur Les erreurs qui coûtent des points
 1. Utiliser une décroissance **linéaire** au lieu de l’exponentielle.
-2. Oublier $\\ln 2 = 0{,}693$ ou inverser $T_{1/2} = \\ln 2/\\lambda$.
+2. Oublier $\ln 2 = 0{,}693$ ou inverser $T_{1/2} = \ln 2/\lambda$.
 3. Mélanger années et secondes sans conversion.
 4. Confondre activité (Bq) et énergie du rayonnement (MeV).
 :::
@@ -114,7 +116,7 @@ E_b = \left[Z\,m_p + N\,m_n - m_{\text{noyau}}\right]c^{2}
 \varepsilon = \frac{E_b}{A}
 $$
 
-$\varepsilon$ (énergie par nucléon) vaut au maximum environ 8,8 MeV autour de $A \\approx 60$ (fer) : c’est le sommet de la **courbe de stabilité**.
+$\varepsilon$ (énergie par nucléon) vaut au maximum environ 8,8 MeV autour de $A \approx 60$ (fer) : c’est le sommet de la **courbe de stabilité**.
 :::
 
 :::exemple Énergie d’une réaction
@@ -127,8 +129,8 @@ C’est environ **un million de fois** l’énergie d’une réaction chimique (
 :::
 
 :::erreur Les erreurs qui coûtent des points
-1. Oublier de convertir $\\Delta m$ en kg avant $E = \\Delta m\\,c^2$ (ou utiliser directement 931,5 MeV par u).
-2. Confondre défaut de masse $\\Delta m$ et nombre de nucléons $A$.
+1. Oublier de convertir $\Delta m$ en kg avant $E = \Delta m\,c^2$ (ou utiliser directement 931,5 MeV par u).
+2. Confondre défaut de masse $\Delta m$ et nombre de nucléons $A$.
 3. Donner l’énergie en MeV alors que la question demande des joules (ou l’inverse).
 :::
 
@@ -141,7 +143,7 @@ $$
 {}^{235}_{92}\text{U} + {}^{1}_{0}\text{n} \rightarrow \text{fragments} + 2\text{ à }3\ {}^{1}_{0}\text{n} + \text{énergie}
 $$
 
-- Libère $\\approx 200$ MeV par noyau.
+- Libère $\approx 200$ MeV par noyau.
 - Les neutrons émis provoquent de nouvelles fissions : c’est la **réaction en chaîne**, principe des réacteurs nucléaires.
 :::
 
@@ -174,7 +176,7 @@ $$
 | Température | modérée | $> 10^{8}$ K |
 | Déchets | radioactifs à longue durée | peu de déchets à longue période |
 | Maîtrise | réacteurs actuels | en recherche |
-| Énergie / kg | $\\sim 10^{13}$ J/kg | $\\sim 10^{14}$ J/kg |
+| Énergie / kg | $\sim 10^{13}$ J/kg | $\sim 10^{14}$ J/kg |
 :::
 
 :::remarque Énergie et Sénégal
@@ -183,10 +185,10 @@ Le Sénégal privilégie les **énergies renouvelables** (solaire, éolien de Fa
 
 ## Ce qu’il faut retenir
 
-- Radioactivité : $\\alpha$, $\\beta$, $\\gamma$ ; loi $N = N_0 e^{-\\lambda t}$, $A = \\lambda N$, $T_{1/2} = \\ln 2/\\lambda$.
+- Radioactivité : $\alpha$, $\beta$, $\gamma$ ; loi $N = N_0 e^{-\lambda t}$, $A = \lambda N$, $T_{1/2} = \ln 2/\lambda$.
 - Après $n$ demi-vies : $N = N_0/2^{n}$.
-- $E = \\Delta m\\,c^2$ ; $1$ u $= 931{,}5$ MeV ; $1$ MeV $= 1{,}60 \\times 10^{-13}$ J.
-- Énergie de liaison $E_b/A$ max ≈ 8,8 MeV vers $A \\approx 60$ : fusion des légers, fission des lourds.
-- Fission : $\\approx 200$ MeV/noyau, réaction en chaîne contrôlée ($k = 1$).
+- $E = \Delta m\,c^2$ ; $1$ u $= 931{,}5$ MeV ; $1$ MeV $= 1{,}60 \times 10^{-13}$ J.
+- Énergie de liaison $E_b/A$ max ≈ 8,8 MeV vers $A \approx 60$ : fusion des légers, fission des lourds.
+- Fission : $\approx 200$ MeV/noyau, réaction en chaîne contrôlée ($k = 1$).
 - Fusion : deutérium + tritium → hélium + 17,6 MeV, température extrême, Soleil.
 - Trois facteurs de protection : temps, distance ($1/d^{2}$), écran adapté.

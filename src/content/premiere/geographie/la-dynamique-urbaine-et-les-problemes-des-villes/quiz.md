@@ -7,8 +7,8 @@ demo: false
 
 Pourquoi les villes du tiers monde croissent-elles plus vite ?
 
-- [x] Parce que la natalité y est forte, l’exode rural massif et l’emploi formel insuffisant
 - [ ] Parce qu’elles reçoivent uniquement des retraités
+- [x] Parce que la natalité y est forte, l’exode rural massif et l’emploi formel insuffisant
 - [ ] Parce que leur population vieillit rapidement
 - [ ] Elles ne croissent pas plus vite que les villes européennes
 
@@ -18,10 +18,10 @@ Pourquoi les villes du tiers monde croissent-elles plus vite ?
 
 Qu’est-ce qu’un bidonville ?
 
-- [x] Un quartier d’habitat précaire, non planifié, très dense et mal équipé
 - [ ] Un quartier résidentiel fermé
 - [ ] Une zone industrielle
 - [ ] Un centre commercial
+- [x] Un quartier d’habitat précaire, non planifié, très dense et mal équipé
 
 > Le **bidonville** naît de la pénurie de logements abordables : densité extrême, logements précaires, peu d’eau, d’égouts ou d’écoles.
 
@@ -29,9 +29,9 @@ Qu’est-ce qu’un bidonville ?
 
 Quel est le « calvaire » des habitants de Dakar ?
 
-- [x] Le trajet domicile-travail qui dépasse souvent une heure
 - [ ] Le manque de stades
 - [ ] Le prix du poisson
+- [x] Le trajet domicile-travail qui dépasse souvent une heure
 - [ ] L’absence de plage
 
 > Les **embouteillages** et les transports collectifs saturés alourdissent les déplacements : le « calvaire » désigne ce temps perdu tous les jours.
@@ -40,9 +40,9 @@ Quel est le « calvaire » des habitants de Dakar ?
 
 Quelle réponse l’État sénégalais apporte-t-il à la croissance de Dakar ?
 
-- [x] La ville nouvelle de Diamniadio, les gares des BLMT et l’autoroute A1
 - [ ] L’arrêt de toute construction
 - [ ] Le transfert total de la population vers Saint-Louis
 - [ ] La fermeture du port de Dakar
+- [x] La ville nouvelle de Diamniadio, les gares des BLMT et l’autoroute A1
 
 > Les réponses passent par l’**aménagement** : **Diamniadio** pour équilibrer le territoire, les **transports** (BLMT, A1) pour désengorger, et le **PUDC** pour planifier l’urbanisation.

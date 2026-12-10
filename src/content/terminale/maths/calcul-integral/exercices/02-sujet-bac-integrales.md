@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Intégrales et calcul d’aires
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Pour chaque intégrale, écris la primitive avant de remplacer les bornes.
   - Pour une aire avec changement de signe, découpe l'intégrale au point où la fonction s'annule.

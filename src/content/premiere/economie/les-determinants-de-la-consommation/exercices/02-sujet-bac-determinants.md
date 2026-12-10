@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Déterminants de la consommation des ménages sénégalais
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Structure la réponse par déterminants : revenu, prix, social, psychologique.
   - Illustre chaque notion par un exemple issu du document.

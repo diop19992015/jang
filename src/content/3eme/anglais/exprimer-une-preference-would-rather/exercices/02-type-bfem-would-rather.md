@@ -2,7 +2,6 @@
 titre: Type BFEM — Exprimer une préférence (Would rather)
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Lis tout le texte d’abord : le sens indique s’il s’agit d’une préférence générale ou d’un choix du moment.
   - Repère le comparateur attendu : to après prefer, than après would rather.

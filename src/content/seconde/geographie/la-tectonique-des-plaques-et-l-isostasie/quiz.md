@@ -7,9 +7,9 @@ demo: false
 
 Que se passe-t-il à une frontière de plaque en divergence ?
 
-- [x] Les plaques s’écartent, le magma remonte et forme une dorsale
 - [ ] Les plaques se percutent et forment une fosse océanique
 - [ ] Les plaques glissent latéralement sans former de relief
+- [x] Les plaques s’écartent, le magma remonte et forme une dorsale
 - [ ] Rien ne se produit, les plaques sont immobiles
 
 > À la **divergence**, les plaques **s’écartent** : le magma monte, se refroidit et crée une **dorsale** (comme au centre de l’Atlantique), accompagnée de volcans et de séismes peu profonds.
@@ -18,10 +18,10 @@ Que se passe-t-il à une frontière de plaque en divergence ?
 
 Quel relief résulte de la collision entre la plaque indienne et la plaque eurasienne ?
 
-- [x] La chaîne de l’Himalaya
 - [ ] La dorsale de l’Atlantique
 - [ ] La fosse des Mariannes
 - [ ] La vallée du Rift est-africain
+- [x] La chaîne de l’Himalaya
 
 > La **collision** Inde-Asie (continent-continent) a plissé les sédiments et soulevé l’**Himalaya**, culminant à 8 849 m : c’est le modèle du relief de collision.
 
@@ -29,10 +29,10 @@ Quel relief résulte de la collision entre la plaque indienne et la plaque euras
 
 Qu’est-ce que l’isostasie ?
 
-- [x] L’équilibre de flottaison de la croûte terrestre sur le manteau, comme un bloc sur l’eau
 - [ ] Le déplacement des plaques vers l’est
 - [ ] La rotation de la Terre sur son axe
 - [ ] L’éruption d’un volcan
+- [x] L’équilibre de flottaison de la croûte terrestre sur le manteau, comme un bloc sur l’eau
 
 > L’**isostasie** est l’équilibre d’**Archimède** : la croûte continentale, plus **épaisse et plus légère**, affleure, tandis que la croûte océanique, fine et dense, est immergée.
 
@@ -40,8 +40,8 @@ Qu’est-ce que l’isostasie ?
 
 Pourquoi le Sénégal connaît-il très peu de séismes et aucun volcan ?
 
-- [x] Parce qu’il se trouve sur le craton ouest-africain, une plaque stable éloignée des frontières actives
 - [ ] Parce qu’il est situé au centre d’une dorsale océanique
+- [x] Parce qu’il se trouve sur le craton ouest-africain, une plaque stable éloignée des frontières actives
 - [ ] Parce que ses montagnes sont trop basses
 - [ ] Parce que l’océan absorbe tous les séismes
 

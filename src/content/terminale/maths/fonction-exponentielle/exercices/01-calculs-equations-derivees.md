@@ -54,11 +54,11 @@ $$
 Les deux valeurs sont strictement positives : pas d'interdit.
 
 $$
-e^x = 2 \Rightarrow x = ln(2), \qquad e^x = 3 \Rightarrow x = ln(3).
+e^x = 2 \Rightarrow x = \ln(2), \qquad e^x = 3 \Rightarrow x = \ln(3).
 $$
 
 $$
-S = \{\,ln(2)\,;\,ln(3)\,\}
+S = \{\,\ln(2)\,;\,\ln(3)\,\}
 $$
 
 *c. $e^x = -2$ :* or $e^x > 0$ pour tout réel $x$, donc l'égalité est impossible.

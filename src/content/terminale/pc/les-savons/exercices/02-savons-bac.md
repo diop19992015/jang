@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Savon : équation, lavage et eau calcaire
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Repère les trois groupements ester du triglycéride pour poser l’équation.
   - Explique le lavage en utilisant les mots hydrophile, hydrophobe, micelle.

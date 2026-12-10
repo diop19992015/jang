@@ -17,6 +17,8 @@ source: https://samacours.com/programmes/terminale/sciences
 :::remarque À quoi ça sert au BAC ?
 Pour la série **L**, ce chapitre est la porte d’entrée de la physique moderne : le BAC y vérifie la compréhension de l’**effet photoélectrique** (existence d’un seuil), la maîtrise de la relation d’Einstein $E_c = h\nu - W$ et la capacité à rédiger sur la **dualité onde-corpuscule**. Les points se gagnent avec une bonne argumentation : « l’intensité augmente le nombre de photons, la fréquence augmente l’énergie d’un photon ». Les applications (cellules solaires, capteurs de lumière) se citent facilement au Sénégal.
 
+:::
+
 ## L’effet photoélectrique
 
 :::definition Effet photoélectrique
@@ -28,8 +30,8 @@ Découvert par Hertz (1887), expliqué par Einstein en 1905 : c’est l’une de
 :::formule Résultats expérimentaux
 | Observation | Signification |
 | --- | --- |
-| Pas de courant si $\\nu < \\nu_0$, même avec une lampe puissante | il existe un **seuil de fréquence** |
-| $E_c$ maximale dépend de $\\nu$ seulement | l’énergie dépend de la **couleur** |
+| Pas de courant si $\nu < \nu_0$, même avec une lampe puissante | il existe un **seuil de fréquence** |
+| $E_c$ maximale dépend de $\nu$ seulement | l’énergie dépend de la **couleur** |
 | Augmenter l’intensité augmente le **courant** | plus d’électrons émis par seconde |
 | Émission **instantanée** | pas d’accumulation d’énergie |
 :::
@@ -63,7 +65,7 @@ $$
 E\ (\text{eV}) = \frac{1240}{\lambda\ (\text{nm})}
 $$
 
-Exemple : $\\lambda = 620$ nm → $E = 1240/620 = 2{,}0$ eV.
+Exemple : $\lambda = 620$ nm → $E = 1240/620 = 2{,}0$ eV.
 :::
 
 :::formule Seuil photoélectrique
@@ -73,8 +75,8 @@ $$
 \boxed{h\,\nu_0 = W} \qquad \nu_0 = \frac{W}{h}, \qquad \lambda_0 = \frac{h\,c}{W}
 $$
 
-- Si $\\nu < \\nu_0$ (ou $\\lambda > \\lambda_0$) : **aucun** photoélectron.
-- Si $\\nu > \\nu_0$ : l’excès d’énergie devient énergie cinétique.
+- Si $\nu < \nu_0$ (ou $\lambda > \lambda_0$) : **aucun** photoélectron.
+- Si $\nu > \nu_0$ : l’excès d’énergie devient énergie cinétique.
 :::
 
 :::exemple Longueur d’onde seuil
@@ -83,7 +85,7 @@ $$
 \lambda_0 = \frac{1240}{2{,}5} = 496\ \text{nm}
 $$
 
-Il faut de la lumière bleue ou plus courte : le rouge ($\\lambda > 620$ nm) ne provoque aucune émission, même très intense.
+Il faut de la lumière bleue ou plus courte : le rouge ($\lambda > 620$ nm) ne provoque aucune émission, même très intense.
 :::
 
 ## La relation d’Einstein
@@ -102,20 +104,20 @@ $$
 | Grandeur | Symbole | Unité |
 | --- | --- | --- |
 | Énergie cinétique maximale | $E_c^{\max}$ | J ou eV |
-| Fréquence | $\\nu$ | Hz |
+| Fréquence | $\nu$ | Hz |
 | Fonction de travail | $W$ | J ou eV |
 :::
 
 :::methode Résoudre un problème photoélectrique
-1. Vérifier le seuil : $\\nu \\geq \\nu_0$ ou $\\lambda \\leq \\lambda_0$ (sinon, $E_c = 0$).
-2. Convertir : $\\lambda$ en m, $W$ en joules (ou garder les eV des deux côtés).
-3. Calculer l’énergie du photon : $E = h\\nu = hc/\\lambda$ (raccourci : $1240/\\lambda$ en nm).
+1. Vérifier le seuil : $\nu \geq \nu_0$ ou $\lambda \leq \lambda_0$ (sinon, $E_c = 0$).
+2. Convertir : $\lambda$ en m, $W$ en joules (ou garder les eV des deux côtés).
+3. Calculer l’énergie du photon : $E = h\nu = hc/\lambda$ (raccourci : $1240/\lambda$ en nm).
 4. Calculer $E_c^{\max} = E - W$ et convertir en eV si demandé.
 5. Interpréter : l’intensité modifie le courant, jamais $E_c^{\max}$.
 :::
 
 :::exemple Calcul type BAC
-$\\lambda = 400$ nm sur un métal de $W = 2{,}0$ eV :
+$\lambda = 400$ nm sur un métal de $W = 2{,}0$ eV :
 $$
 E = \frac{1240}{400} = 3{,}1\ \text{eV}
 $$
@@ -125,7 +127,7 @@ $$
 :::
 
 :::piege « Plus la lumière est puissante, plus les électrons vont vite »
-Non. L’augmentation de l’intensité augmente le **nombre** de photons par seconde : le courant augmente, mais l’énergie de chaque photoélectron reste $h\\nu - W$. C’est précisément ce que le modèle ondulatoire classique ne prévoyait pas.
+Non. L’augmentation de l’intensité augmente le **nombre** de photons par seconde : le courant augmente, mais l’énergie de chaque photoélectron reste $h\nu - W$. C’est précisément ce que le modèle ondulatoire classique ne prévoyait pas.
 :::
 
 ## Dualité onde-corpuscule
@@ -154,14 +156,14 @@ $h$ est minuscule : dans la vie courante, la quantification est invisible (une l
 :::
 
 :::remarque Au Sénégal
-Les **panneaux solaires** reposent sur ce principe : chaque photon d’énergie supérieure au gap du silicium libère un porteur de charge qui alimente le courant électrique. Avec l’ensoleillement du Sahel (5 à 6 kWh par mètre carré et par jour), le dimensionnement d’une installation solaire fait directement appel à $E = h\\nu$ et au spectre solaire. Les capteurs de lumière des feux et des alarmes utilisent eux aussi l’effet photoélectrique.
+Les **panneaux solaires** reposent sur ce principe : chaque photon d’énergie supérieure au gap du silicium libère un porteur de charge qui alimente le courant électrique. Avec l’ensoleillement du Sahel (5 à 6 kWh par mètre carré et par jour), le dimensionnement d’une installation solaire fait directement appel à $E = h\nu$ et au spectre solaire. Les capteurs de lumière des feux et des alarmes utilisent eux aussi l’effet photoélectrique.
 :::
 
 ## Ce qu’il faut retenir
 
 - Effet photoélectrique : émission d’électrons par une cathode éclairée, **instantanée**.
-- **Seuil** : $\\nu \\geq \\nu_0 = W/h$ ; sinon, aucun électron, quelle que soit l’intensité.
-- Photon : $E = h\\nu = hc/\\lambda$ ; $h = 6{,}63 \\times 10^{-34}$ J·s ; $hc \\approx 1240$ eV·nm.
-- Relation d’Einstein : $E_c^{\max} = h\\nu - W$.
+- **Seuil** : $\nu \geq \nu_0 = W/h$ ; sinon, aucun électron, quelle que soit l’intensité.
+- Photon : $E = h\nu = hc/\lambda$ ; $h = 6{,}63 \times 10^{-34}$ J·s ; $hc \approx 1240$ eV·nm.
+- Relation d’Einstein : $E_c^{\max} = h\nu - W$.
 - Intensité → **nombre** de photons → courant ; fréquence → **énergie** du photon → $E_c^{\max}$.
-- Dualité : ondes (Young, diffraction) et corpuscules (photoélectrique) pour la lumière ; $p = h/\\lambda$ pour la matière.
+- Dualité : ondes (Young, diffraction) et corpuscules (photoélectrique) pour la lumière ; $p = h/\lambda$ pour la matière.

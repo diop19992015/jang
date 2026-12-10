@@ -2,7 +2,6 @@
 titre: "Les facteurs du climat : classer et expliquer"
 difficulte: 1
 type: entrainement
-annee: 2024
 indices:
   - Six facteurs : latitude, altitude, sol, continentalité, courants, vents.
   - Amplitude = température maximale − température minimale.

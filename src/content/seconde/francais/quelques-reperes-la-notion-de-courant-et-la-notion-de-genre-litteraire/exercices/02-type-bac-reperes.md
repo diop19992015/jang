@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Repères, courants et genres
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Situez chaque texte (auteur, œuvre, date, courant) avant toute analyse.
   - Distinguez le genre (forme du texte) du courant (tendance d’époque).

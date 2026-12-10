@@ -42,8 +42,8 @@ $$
 1. Ordonner et couper le nuage en **deux moitiés** (même effectif) ;
 2. points moyens des moitiés : $A(\bar{x}_1\,;\bar{y}_1)$ et $B(\bar{x}_2\,;\bar{y}_2)$ ;
 3. $$
-a = \frac{\bar{y}_2 - \bar{y}_1}{\bar{x}_2 - \bar{x}_1}, \qquad b = \bar{y}_1 - a\bar{x}_1
-$$
+   a = \frac{\bar{y}_2 - \bar{y}_1}{\bar{x}_2 - \bar{x}_1}, \qquad b = \bar{y}_1 - a\bar{x}_1
+   $$
 4. droite $y = ax + b$ (contrôle : elle passe près de $M$).
 :::
 

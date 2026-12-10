@@ -8,9 +8,9 @@ demo: false
 Combien de droites concourantes faut-il pour établir qu’une droite est perpendiculaire à un plan ?
 
 - [ ] Une seule
-- [x] Deux
 - [ ] Trois
 - [ ] Aucune, il suffit d’un angle droit
+- [x] Deux
 
 > Une droite perpendiculaire à une seule droite du plan peut être simplement sécante. Il faut qu’elle soit perpendiculaire à **deux droites concourantes** du plan pour être perpendiculaire au plan entier.
 
@@ -19,8 +19,8 @@ Combien de droites concourantes faut-il pour établir qu’une droite est perpen
 Deux droites de l’espace sans point commun et dont les vecteurs directeurs ne sont pas proportionnels sont :
 
 - [ ] Parallèles
-- [x] Des droites gauches
 - [ ] Sécantes
+- [x] Des droites gauches
 - [ ] Confondues
 
 > Si les vecteurs ne sont pas proportionnels, les droites ne peuvent être parallèles ; sans point commun, elles ne sont pas sécantes. Elles ne partagent donc aucun plan : ce sont des droites gauches.
@@ -29,10 +29,10 @@ Deux droites de l’espace sans point commun et dont les vecteurs directeurs ne 
 
 Deux plans qui n’ont aucun point commun sont :
 
-- [x] Parallèles
 - [ ] Sécants
 - [ ] Perpendiculaires
 - [ ] Confondus
+- [x] Parallèles
 
 > Deux plans différents ne peuvent se couper que selon une droite (sécants) ou ne pas se rencontrer du tout (parallèles). Sans point commun : parallèles.
 

@@ -15,7 +15,7 @@ On donne les points $A(1\,;\,2)$, $B(3\,;\,6)$ et $M(0\,;\,1)$.
 1. Déterminer un vecteur directeur de la droite $(AB)$.
 2. Déterminer l’équation cartésienne de la droite $(AB)$.
 3. Calculer la distance $d\big(M\,;(AB)\big)$.
-4. Déterminer les coordonnées du projeté orthogonal $H$ de $M$ sur $(AB)$, puis vérifier que $\|MH\|$ coïncide avec la distance obtenue à la question 3.
+4. Déterminer les coordonnées du projeté orthogonal $H$ de $M$ sur $(AB)$, puis vérifier que $MH$ coïncide avec la distance obtenue à la question 3.
 
 ## Solution
 
@@ -82,7 +82,7 @@ $$
 $$
 
 $$
-\|MH\| = \sqrt{\left(\frac{2}{5}\right)^2 + \left(-\frac{1}{5}\right)^2} = \sqrt{\frac{4}{25} + \frac{1}{25}} = \sqrt{\frac{5}{25}} = \frac{\sqrt{5}}{5}.
+MH = \sqrt{\left(\frac{2}{5}\right)^2 + \left(-\frac{1}{5}\right)^2} = \sqrt{\frac{4}{25} + \frac{1}{25}} = \sqrt{\frac{5}{25}} = \frac{\sqrt{5}}{5}.
 $$
 
 C’est exactement la distance calculée à la question 3 : les deux méthodes sont cohérentes.

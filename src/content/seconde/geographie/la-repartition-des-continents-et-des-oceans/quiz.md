@@ -7,8 +7,8 @@ demo: false
 
 Quelle est la part des terres émergées sur la surface du globe ?
 
-- [ ] 50 %
 - [x] Environ 29 % (contre 71 % d’océans)
+- [ ] 50 %
 - [ ] 71 %
 - [ ] Environ 10 %
 
@@ -19,8 +19,8 @@ Quelle est la part des terres émergées sur la surface du globe ?
 Quel est le plus grand océan du monde ?
 
 - [ ] L’Atlantique
-- [x] Le Pacifique, aussi le plus profond
 - [ ] L’Indien
+- [x] Le Pacifique, aussi le plus profond
 - [ ] L’Arctique
 
 > Le **Pacifique** (≈ 165 millions de km²) dépasse l’Atlantique (≈ 106 M) et l’Indien (≈ 73 M) ; il contient aussi les fosses les plus profondes.
@@ -40,9 +40,9 @@ Sur quel océan se trouve le Sénégal ?
 
 Quelle est la différence entre une mer et un océan ?
 
-- [x] La mer est une subdivision plus petite d’un océan, souvent proche des côtes ou en partie enclavée
 - [ ] La mer est plus vaste que l’océan
 - [ ] La mer contient de l’eau douce, l’océan de l’eau salée
+- [x] La mer est une subdivision plus petite d’un océan, souvent proche des côtes ou en partie enclavée
 - [ ] Il n’y a aucune différence : c’est synonyme
 
 > L’**océan** désigne la masse d’eau principale (Pacifique, Atlantique…) ; la **mer** en est une subdivision (Méditerranée, mer du Cap-Vert), plus petite et parfois presque fermée.

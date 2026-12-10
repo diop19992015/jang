@@ -19,9 +19,9 @@ Que proclame la doctrine de Monroé en 1823 ?
 Quelle conséquence directe de la guerre hispano-américaine de 1898 ?
 
 - [ ] Les États-Unis achètent la Louisiane
-- [x] L'Espagne cède Porto Rico, Guam et les Philippines aux États-Unis
 - [ ] Le Japon obtient Taïwan
 - [ ] La Grande-Bretagne perd l'Inde
+- [x] L'Espagne cède Porto Rico, Guam et les Philippines aux États-Unis
 
 > Par le traité de Paris (décembre 1898), l'Espagne perd son empire colonial : Porto Rico, Guam et les Philippines passent aux États-Unis ; Cuba passe sous contrôle américain. Taïwan vient du traité de Shimonoseki (1895).
 
@@ -30,9 +30,9 @@ Quelle conséquence directe de la guerre hispano-américaine de 1898 ?
 Parmi ces moyens, lequel N'EST PAS un pilier de l'hégémonie américaine ?
 
 - [ ] La domination économique (dollar, multinationales)
+- [x] La colonisation directe de l'Afrique
 - [ ] La diffusion culturelle (Hollywood, anglais)
 - [ ] La puissance militaire (bases, OTAN)
-- [x] La colonisation directe de l'Afrique
 
 > Les trois piliers sont **économie, culture et armée**. Les États-Unis ont très peu de colonies et n'ont jamais colonisé l'Afrique, contrairement aux puissances européennes.
 

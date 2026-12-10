@@ -8,8 +8,8 @@ demo: false
 Quelle phrase situe correctement l’invention du téléphone ?
 
 - [ ] The telephone has been invented in 1876.
-- [x] The telephone was invented in 1876.
 - [ ] The telephone is invented in 1876.
+- [x] The telephone was invented in 1876.
 - [ ] The telephone had invented in 1876.
 
 > La date *in 1876* est close : on utilise le **passé simple passif** (*was invented*). Le present perfect est exclu avec une date achevée, et *had invented* serait actif sans sujet humain.
@@ -30,9 +30,9 @@ Complétez : « Smartphones ______ communication everywhere since 2007. »
 Pour dire qu’il ne faut pas voler de données, quelle phrase convient ?
 
 - [ ] You should not to steal data.
-- [x] You must not steal data.
 - [ ] You mustn’t stealing data.
 - [ ] You are not stealing data, c’est une faute.
+- [x] You must not steal data.
 
 > L’interdiction formelle s’exprime avec **must not / mustn’t + base verbale**. Après un modal, ni *to* ni le gérondif ne sont possibles : *must not steal*.
 
@@ -40,8 +40,8 @@ Pour dire qu’il ne faut pas voler de données, quelle phrase convient ?
 
 Dans « Fake news can be dangerous », quelle est la fonction de *be dangerous* ?
 
-- [ ] Un COD
 - [x] Un attribut du sujet complété par la modale *can*
+- [ ] Un COD
 - [ ] Un complément circonstanciel
 - [ ] Une subordonnée circonstancielle
 

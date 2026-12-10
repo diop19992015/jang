@@ -2,7 +2,6 @@
 titre: Type BFEM — Œuvre intégrale : repères, thèmes et avis
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Lis d’abord les questions : tu sais alors quoi chercher dans le roman.
   - Pour l’avis, applique le mouvement thèse → arguments → preuves → nuance.

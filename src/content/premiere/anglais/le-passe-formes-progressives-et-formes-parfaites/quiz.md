@@ -8,9 +8,9 @@ demo: false
 Quelle phrase utilise correctement le prétérit continu ?
 
 - [ ] While I had read, he called me.
-- [x] While I was reading, he called me.
 - [ ] While I read, he calls me.
 - [ ] While I was read, he called me.
+- [x] While I was reading, he called me.
 
 > ***While*** introduit une action **longue** : elle se met au **prétérit continu** (*was / were + verbe-ing*) → *while I **was reading***. L’action brève (*he called*) reste au prétérit simple. La forme *was read* n’existe pas et *had read* exprimerait une antériorité absente ici.
 
@@ -18,8 +18,8 @@ Quelle phrase utilise correctement le prétérit continu ?
 
 « The train ……… when we arrived. » Quel temps faut-il ?
 
-- [ ] leaves
 - [x] had left
+- [ ] leaves
 - [ ] was leaving
 - [ ] has left
 
@@ -41,8 +41,8 @@ Quelle phrase est correctement formée ?
 « At seven o'clock last night, we ……… our lessons. » Quel temps convient ?
 
 - [ ] studied
-- [x] were studying
 - [ ] have studied
 - [ ] had studied
+- [x] were studying
 
 > ***At seven o'clock last night*** indique une heure précise où l’action **était en train de se dérouler** : prétérit continu → *we **were studying***. Le prétérit simple (*studied*) s’emploierait pour une action ponctuelle ou terminée sans insister sur sa durée.

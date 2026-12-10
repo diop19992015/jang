@@ -1,9 +1,8 @@
 ---
-titre: "BAC — Transports et télécommunications : analyse de documents"
+titre: "Sujet type BAC — Transports et télécommunications : analyse de documents"
 description: Sujet d’examen — analyse de documents sur les réseaux de transport et de communication.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Lis d’abord la nature du document, son année et ses unités.
   - Compare les modes par coût, rapidité et volume, avec des chiffres.
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** Tableau de la part des modes de transport dans le commerce mondial de marchandises (données indicatives) :
 

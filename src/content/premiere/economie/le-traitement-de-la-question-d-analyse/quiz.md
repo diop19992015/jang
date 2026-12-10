@@ -18,8 +18,8 @@ Combien de mouvements obligatoires contient l’introduction d’une question d�
 
 La consigne demande « Analysez les effets de la crise de 1929 sur l’économie sénégalaise ». Que faut-il faire ?
 
-- [ ] Résumer chaque document dans l’ordre
 - [x] Identifier les effets et montrer les liens de cause à effet en les appuyant sur les chiffres des documents
+- [ ] Résumer chaque document dans l’ordre
 - [ ] Recopier le cours sur la crise de 1929 sans utiliser les documents
 - [ ] Donner son avis personnel sur la crise
 
@@ -29,8 +29,8 @@ La consigne demande « Analysez les effets de la crise de 1929 sur l’économie
 
 Quel est le modèle du paragraphe argumenté ?
 
-- [x] Idée-majeure + explication + exemple chiffré + transition
 - [ ] Titre + citation + avis personnel
+- [x] Idée-majeure + explication + exemple chiffré + transition
 - [ ] Document A, puis document B, puis document C
 - [ ] Une seule phrase très longue avec « et »
 
@@ -41,8 +41,8 @@ Quel est le modèle du paragraphe argumenté ?
 Quelle conclusion est correcte ?
 
 - [ ] Résumer les trois parties en détaillant de nouveaux chiffres
-- [x] Répondre clairement à la problématique en quelques phrases, puis ouvrir sur une question en rapport
 - [ ] Se contenter d’écrire « Conclusion » puis recopier l’introduction
+- [x] Répondre clairement à la problématique en quelques phrases, puis ouvrir sur une question en rapport
 - [ ] Poser une nouvelle question sans y répondre
 
 > La conclusion a **deux** mouvements : la **réponse** nette à la problématique (résumée et argumentée) et une **ouverture** reliée au sujet. Une conclusion qui répète sans répondre, ou qui ouvre sans rapport avec le sujet, fait perdre des points.

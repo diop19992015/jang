@@ -26,6 +26,8 @@ Produire un **planisphère schématique** : continents, **cinq océans**, **mers
 :::formule Les mers à situer
 Méditerranée (Europe-Afrique) · Mer Rouge (Afrique-Arabie) · Mer du Nord (Scandinavie-Îles Britanniques) · Mer Noire (Europe orientale) · **Mer du Cap-Vert** (large du Sénégal) · Golfe de Guinée (Afrique de l’Ouest).
 
+:::
+
 :::formule Les courants
 | Type | Couleur | Exemple | Effet |
 | --- | --- | --- | --- |
@@ -35,6 +37,8 @@ Méditerranée (Europe-Afrique) · Mer Rouge (Afrique-Arabie) · Mer du Nord (Sc
 
 :::formule Le Sénégal sur le TP
 Afrique de l’Ouest · **Atlantique** · mer du **Cap-Vert** · courant des **Canaries** (froid, vers le sud) · **upwelling** → pêche au thon · voisin maritime : archipel du **Cap-Vert**.
+
+:::
 
 ## Méthode express
 

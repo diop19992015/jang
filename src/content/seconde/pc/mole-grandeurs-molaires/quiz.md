@@ -8,9 +8,9 @@ demo: false
 On dissout $4{,}4\ \mathrm{g}$ de dioxyde de carbone $\mathrm{CO_2}$ ($M = 44\ \mathrm{g/mol}$). Quelle est sa quantité de matière ?
 
 - [ ] $4{,}4\ \mathrm{mol}$
-- [x] $n = m/M = 4{,}4/44 = 0{,}1\ \mathrm{mol}$
 - [ ] $0{,}0044\ \mathrm{mol}$
 - [ ] $44\ \mathrm{mol}$
+- [x] $n = m/M = 4{,}4/44 = 0{,}1\ \mathrm{mol}$
 
 > Il faut toujours diviser la masse par la masse molaire : $n = m/M = 4{,}4/44 = 0{,}1\ \mathrm{mol}$. L’erreur classique est de recopier la masse telle quelle en la changeant d’unité, ou d’oublier la division.
 
@@ -29,9 +29,9 @@ Combien de molécules d’eau $\mathrm{H_2O}$ ($N_A = 6{,}02 \times 10^{23}\ \ma
 
 Quel volume occupe $0{,}25\ \mathrm{mol}$ de gaz à $0°\mathrm{C}$ et $1013\ \mathrm{hPa}$ ?
 
+- [x] $V = n \times 22{,}4 = 0{,}25 \times 22{,}4 = 5{,}6\ \mathrm{L}$
 - [ ] $0{,}25\ \mathrm{L}$
 - [ ] $56\ \mathrm{L}$
-- [x] $V = n \times 22{,}4 = 0{,}25 \times 22{,}4 = 5{,}6\ \mathrm{L}$
 - [ ] $22{,}4\ \mathrm{L}$
 
 > Aux conditions normales ($0°\mathrm{C}$, $1013\ \mathrm{hPa}$), le volume molaire d’un gaz vaut $22{,}4\ \mathrm{L/mol}$. Donc $V = 0{,}25 \times 22{,}4 = 5{,}6\ \mathrm{L}$. Le piège : prendre $22{,}4\ \mathrm{L}$ pour n’importe quelle quantité de matière, comme si $n$ valait toujours $1\ \mathrm{mol}$.

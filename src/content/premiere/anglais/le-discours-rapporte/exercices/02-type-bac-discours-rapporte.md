@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Le discours rapporté
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Opérez toujours les quatre déplacements : verbe introducteur, pronoms, temps (un cran en arrière), indicateurs de temps/lieu.
   - Questions rapportées : if / whether ou mot interrogatif + ordre direct (sujet + verbe).

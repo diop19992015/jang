@@ -58,7 +58,7 @@ Vecteurs colinéaires de même sens : angle $\equiv 0 \ [2\pi]$ ; de sens contra
 :::
 
 :::exemple Exemple type
-$\widehat{(OA\,;OB)} = \dfrac{2\pi}{3}$ et $\widehat{(AB\,;AC)} = \dfrac{\pi}{6}$ avec $O = A$ ? Non : si les sommets diffèrent, utiliser Chasles en points différents — ici on suppose $O$ sommet commun :
+On donne $\widehat{(OA\,;OB)} = \dfrac{2\pi}{3}$ et $\widehat{(OB\,;OC)} = \dfrac{\pi}{6}$ (les trois vecteurs partent du même point $O$). Par la relation de Chasles :
 $$
 \widehat{(OA\,;OC)} = \widehat{(OA\,;OB)} + \widehat{(OB\,;OC)} = \frac{2\pi}{3} + \frac{\pi}{6} = \frac{5\pi}{6} \ [2\pi].
 $$

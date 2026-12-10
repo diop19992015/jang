@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Transmission synaptique et blocages
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : déroulez les étapes dans l’ordre chronologique.
   - Document 2 : identifiez l’origine des deux courbes (amont vs aval de la synapse).

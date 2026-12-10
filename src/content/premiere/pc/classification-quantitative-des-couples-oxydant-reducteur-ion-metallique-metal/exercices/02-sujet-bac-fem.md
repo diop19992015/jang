@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Pile, fem et potentiels standard
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifie cathode et anode AVANT de calculer la fem.
   - Écris les demi-équations, puis égalise les électrons (PPCM).
@@ -11,7 +10,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC scientifique, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** « Une pile est constituée d’une lame de fer plongée dans une solution de sulfate de fer(II) et d’une lame d’argent plongée dans une solution de nitrate d’argent ; un voltmètre relié aux deux lames indique une tension de 1,24 V. » (Travaux pratiques, 2023.)
 

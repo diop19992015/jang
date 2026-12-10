@@ -8,9 +8,9 @@ demo: false
 En quelle année la république chinoise est-elle proclamée ?
 
 - [ ] 1911
-- [x] 1912 (le 1er janvier, après la révolution de Wuchang d’octobre 1911)
 - [ ] 1919
 - [ ] 1945
+- [x] 1912 (le 1er janvier, après la révolution de Wuchang d’octobre 1911)
 
 > La **révolution de Wuchang** éclate le **10 octobre 1911**, mais la **république** n’est proclamée que le **1er janvier 1912** : l’empereur Qing abdique le 12 février 1912. Deux dates à ne pas confondre.
 
@@ -18,8 +18,8 @@ En quelle année la république chinoise est-elle proclamée ?
 
 Quel est le mouvement du 4 Mai 1919 ?
 
-- [x] Une protestation nationaliste à Pékin contre l’attribution des concessions allemandes au Japon
 - [ ] Une fête impériale chinoise
+- [x] Une protestation nationaliste à Pékin contre l’attribution des concessions allemandes au Japon
 - [ ] L’invasion de la Mandchourie
 - [ ] La création du parti nationaliste
 
@@ -29,8 +29,8 @@ Quel est le mouvement du 4 Mai 1919 ?
 
 Quelle est la différence entre Tchang Kaï-chek et Mao Tsé-toung ?
 
-- [x] Tchang Kaï-chek dirige les nationalistes (KMT, villes et armée) ; Mao dirige les communistes (PCC, campagnes)
 - [ ] Ce sont les deux chefs du parti communiste
+- [x] Tchang Kaï-chek dirige les nationalistes (KMT, villes et armée) ; Mao dirige les communistes (PCC, campagnes)
 - [ ] Tchang Kaï-chek est japonais, Mao est soviétique
 - [ ] Mao dirige les nationalistes, Tchang les communistes
 
@@ -40,8 +40,8 @@ Quelle est la différence entre Tchang Kaï-chek et Mao Tsé-toung ?
 
 Quand le Japon envahit-il la Mandchourie et quelle en est la conséquence directe ?
 
-- [ ] En 1937 : la Chine signe un traité d’amitié avec le Japon
 - [x] En 1931 : création du Mandchoukouo, État fantoche japonais
+- [ ] En 1937 : la Chine signe un traité d’amitié avec le Japon
 - [ ] En 1911 : le Japon reçoit la Mandchourie à Versailles
 - [ ] En 1945 : la Mandchourie devient japonaise
 

@@ -2,7 +2,6 @@
 titre: "La révolution américaine : causes, principes et conséquences"
 difficulte: 1
 type: entrainement
-annee: 2024
 indices:
   - Retiens quatre dates : 1763, 1776, 1783, 1787.
   - Explique toujours « pas de taxe sans représentation ».

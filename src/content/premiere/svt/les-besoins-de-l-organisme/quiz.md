@@ -19,9 +19,9 @@ Quelle est la valeur énergétique d’un gramme de lipide ?
 Quelle formule calcule le métabolisme basal ?
 
 - [ ] Le besoin en matière multiplié par le poids
-- [x] Celle de Harris et Benedict, avec le poids, la taille et l’âge
 - [ ] Le nombre de calories des seuls glucides
 - [ ] La valeur énergétique des protéines × 4
+- [x] Celle de Harris et Benedict, avec le poids, la taille et l’âge
 
 > La formule de **Harris et Benedict** fait intervenir le **poids**, la **taille** et l’**âge** (et diffère selon le sexe). Elle donne l’énergie dépensée au **repos complet** : le métabolisme basal.
 

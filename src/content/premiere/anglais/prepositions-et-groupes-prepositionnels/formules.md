@@ -40,7 +40,7 @@ $$
 | Durée mesurée | ***for*** | *for two hours, for three years* | pendant |
 | Point de départ | ***since*** | *since 2019, since Monday* | depuis |
 | Pendant une durée | ***during*** | *during the examination* | pendant |
-| Moment ponctuel | ***on time / in time*** | *The bus is on time* (à l’heure) / *We were in time* (à temps) |
+| Moment ponctuel | ***on time / in time*** | *The bus is on time. / We were in time.* | à l’heure / à temps |
 :::
 
 :::piege Les erreurs de temps

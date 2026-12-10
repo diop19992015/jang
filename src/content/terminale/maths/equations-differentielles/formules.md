@@ -89,7 +89,7 @@ $y'' - 3y' + 2y = 6$ : homogène $\alpha e^x + \beta e^{2x}$, particulière $y_p
 ## Conditions initiales
 
 :::formule Détermination des constantes
-Ordre $1$ : une condition, une constantes. Ordre $2$ : deux conditions ($y(x_0)$ et $y'(x_0)$), deux constantes.
+Ordre $1$ : une condition, une constante. Ordre $2$ : deux conditions ($y(x_0)$ et $y'(x_0)$), deux constantes.
 
 Exemple : $y = \alpha \cos x + \beta \sin x$ avec $y(0) = 1$, $y'(0) = 0$ donne $\alpha = 1$, $\beta = 0$, donc $y = \cos x$.
 :::

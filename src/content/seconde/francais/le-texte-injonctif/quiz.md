@@ -18,8 +18,8 @@ Quelle est la caractéristique principale d’un texte injonctif ?
 
 « Vous présenterez votre carnet de correspondance à toute demande. » Quelle forme d’injonction ?
 
-- [ ] Un impératif
 - [x] Un futur d’ordre, typique des règlements
+- [ ] Un impératif
 - [ ] Un conseil, car la phrase est polie
 - [ ] Une description d’une règle future
 
@@ -29,9 +29,9 @@ Quelle est la caractéristique principale d’un texte injonctif ?
 
 Dans « Mieux vaut réviser chaque soir avant l’examen », il s’agit d’un :
 
+- [x] Conseil
 - [ ] Ordre strict
 - [ ] Interdiction
-- [x] Conseil
 - [ ] Consigne technique
 
 > *« Mieux vaut… »* adoucit la tournure : la proposition reste **facultative**, il n’y a pas de sanction. C’est un **conseil**. Un ordre utiliserait l’impératif (*Révise chaque soir*) ; une interdiction serait négative (*Ne révise pas la nuit*).

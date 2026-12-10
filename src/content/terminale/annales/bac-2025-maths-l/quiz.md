@@ -31,8 +31,8 @@ $(u_n)$ est géométrique de premier terme $u_0 = 4$ et de raison $q = \dfrac{1}
 
 - [ ] $\dfrac{1}{2}$
 - [ ] $\dfrac{4}{2^9}$
-- [x] $\dfrac{1}{256}$
 - [ ] $\dfrac{1}{1024}$
+- [x] $\dfrac{1}{256}$
 
 > $u_n = u_0 q^n = \dfrac{4}{2^n}$, donc $u_{10} = \dfrac{4}{1024} = \dfrac{1}{256}$. Les propositions $u_n = \dfrac{4}{2^{n-1}}$ et $u_n = \dfrac{1}{2^{n-1}}$ donnent respectivement $u_0 = 8$ et $u_0 = 2$, donc sont fausses.
 

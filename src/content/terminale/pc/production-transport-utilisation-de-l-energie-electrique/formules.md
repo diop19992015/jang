@@ -14,8 +14,8 @@ $$
 | Grandeur | Unité SI |
 | --- | --- |
 | $B$ (champ) | tesla (T) |
-| $\\mathcal{S}$ (surface de la bobine) | m$^{2}$ |
-| $\\omega$ | rad·s$^{-1}$ |
+| $\mathcal{S}$ (surface de la bobine) | m$^{2}$ |
+| $\omega$ | rad·s$^{-1}$ |
 | $N$ | nombre de spires |
 :::
 
@@ -24,7 +24,7 @@ $$
 f = 50\ \text{Hz} \Rightarrow \omega = 2\pi f = 314\ \text{rad·s}^{-1}
 $$
 
-La fréquence de la tension est imposée par la vitesse de rotation de la turbine ($f = n \\times p/60$ où $p$ est le nombre de paires de pôles).
+La fréquence de la tension est imposée par la vitesse de rotation de la turbine ($f = n \times p/60$ où $p$ est le nombre de paires de pôles).
 :::
 
 ## Transformateur
@@ -50,7 +50,7 @@ $$
 $$
 \eta = \frac{P_{\text{sortie}}}{P_{\text{entrée}}}
 = \frac{U_2\,I_2}{U_1\,I_1}\times 100
-\qquad (\eta \approx 95 \text{ à } 98\ \text{%})
+\qquad (\eta \approx 95 \text{ à } 98\ \%)
 $$
 
 Pertes : $P_{\text{pertes}} = P_{\text{entrée}} - P_{\text{sortie}}$ (chaleur dans le noyau et les spires).
@@ -81,8 +81,8 @@ $$
 | Grandeur | Unité |
 | --- | --- |
 | $P$ | W |
-| $R_{\\text{ligne}}$ | $\\Omega$ |
-| $P_{\\text{pertes}}$ | W |
+| $R_{\text{ligne}}$ | $\Omega$ |
+| $P_{\text{pertes}}$ | W |
 :::
 
 :::formule Étapes du réseau
@@ -104,7 +104,7 @@ $$
 \boxed{P = U\,I\,\cos\varphi} \quad (\text{W})
 $$
 
-$\\cos\\varphi = 1$ pour un appareil purement résistif (radiateur, lampe) ; $\\cos\\varphi < 1$ pour les moteurs.
+$\cos\varphi = 1$ pour un appareil purement résistif (radiateur, lampe) ; $\cos\varphi < 1$ pour les moteurs.
 :::
 
 :::formule Énergie et facturation
@@ -114,7 +114,7 @@ $$
 1\ \text{kWh} = 1\,000\ \text{W} \times 1\ \text{h} = 3{,}6 \times 10^{6}\ \text{J}
 $$
 
-Facture = énergie (kWh) × tarif + abonnement (fonction de $P_{\\text{souscrite}}$).
+Facture = énergie (kWh) × tarif + abonnement (fonction de $P_{\text{souscrite}}$).
 
 Exemple : 4 lampes LED de 10 W, 6 h/jour pendant 30 jours :
 $$
@@ -135,10 +135,10 @@ Exemple : abonnement 15 A à 230 V → $P = 3{,}45$ kW. Le disjoncteur général
 :::formule Dispositifs de protection
 | Dispositif | Protège | Valeur/type |
 | --- | --- | --- |
-| Prise de terre | personnes et matériel | $R_{\\text{terre}}$ faible |
+| Prise de terre | personnes et matériel | $R_{\text{terre}}$ faible |
 | Disjoncteur | **câbles** (surcharge, court-circuit) | calibre selon section |
 | Interrupteur différentiel | **personnes** | sensibilité 30 mA |
-| Fusible | appareil | $I_{\\text{nominal}}$ |
+| Fusible | appareil | $I_{\text{nominal}}$ |
 
 Courant dangereux : $\\gtrsim 30$ mA (fibrillation cardiaque possible).
 :::

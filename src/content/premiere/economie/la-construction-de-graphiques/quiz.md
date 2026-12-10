@@ -8,9 +8,9 @@ demo: false
 Quelle figure utilise-t-on pour montrer la répartition du PIB par branche ?
 
 - [ ] Une courbe
-- [x] Un diagramme circulaire
 - [ ] Un histogramme
 - [ ] Une courbe à deux axes
+- [x] Un diagramme circulaire
 
 > La **répartition** d’un ensemble (des parts qui totalisent 100 %) se lit avec un **diagramme circulaire** : chaque part occupe un angle proportionnel à son pourcentage ($angle = PR/100 \times 360°$). Une courbe sert à montrer une **évolution dans le temps**.
 
@@ -29,9 +29,9 @@ Dans un diagramme circulaire, quelle angle correspond à une part de 30 % ?
 
 Quelle différence entre un histogramme et un diagramme à barres ?
 
-- [x] Dans l’histogramme, les rectangles sont contigus car ils représentent des classes contiguës
 - [ ] L’histogramme est toujours en cercle
 - [ ] Le diagramme à barres sert aux données chiffrées, pas l’histogramme
+- [x] Dans l’histogramme, les rectangles sont contigus car ils représentent des classes contiguës
 - [ ] Il n’y a aucune différence, c’est un synonyme
 
 > L’**histogramme** représente une **distribution** en classes : les rectangles se touchent (contigus) car les classes se suivent sans interruption. Le **diagramme à barres** compare des **catégories séparées** : des espaces les séparent.
@@ -40,8 +40,8 @@ Quelle différence entre un histogramme et un diagramme à barres ?
 
 Quels éléments sont obligatoires sur un graphique correct ?
 
-- [ ] Seulement les barres ou la courbe
 - [x] Un titre, des unités, une échelle et la source
+- [ ] Seulement les barres ou la courbe
 - [ ] Un titre uniquement
 - [ ] Des couleurs différentes pour chaque barre
 

@@ -1,9 +1,8 @@
 ---
-titre: "BAC — Les régions tempérées : analyse de documents"
+titre: "Sujet type BAC — Les régions tempérées : analyse de documents"
 description: Sujet d’examen — comparaison de climats tempérés et interprétation de documents.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Compare toujours par critères : position, températures, amplitude, pluies, végétation, activités.
   - Sur un diagramme : repère d’abord les mois secs (aucun en océanique, 3 à 5 en méditerranéen).
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** Diagramme ombrothermique de Brest : températures de 7 °C (hiver) à 17 °C (été) ; pluies de 1 000 mm réparties sur les douze mois, avec un maximum en automne.
 

@@ -7,8 +7,8 @@ demo: false
 
 Quelle phrase est correctement ponctuée ?
 
-- [ ] He revised but he passed the BAC.
 - [x] He revised, but he passed the BAC.
+- [ ] He revised but he passed the BAC.
 - [ ] He revised, but, he passed the BAC.
 - [ ] He, revised but he passed the BAC.
 
@@ -19,8 +19,8 @@ Quelle phrase est correctement ponctuée ?
 « He worked all night. ………, he failed. » Quel mot convient ?
 
 - [ ] But
-- [x] However
 - [ ] And
+- [x] However
 - [ ] Because
 
 > Le mot est en **tête de phrase**, après un point : c’est la place de l’**adverbe de liaison** → ***However***, suivi d’une virgule. *But* est une conjonction : il irait **au milieu** d’une seule phrase (*He worked all night, **but** he failed*). *Because* introduirait une cause, pas une opposition.
@@ -31,8 +31,8 @@ Quelle combinaison est fautive ?
 
 - [ ] He revised, so he passed.
 - [ ] He revised and he passed.
-- [x] Because he revised, so he passed.
 - [ ] He revised, for he wanted to pass.
+- [x] Because he revised, so he passed.
 
 > ***Because*** (subordonnant) et ***so*** (conjonction de conséquence) font **double emploi** : on choisit l’un ou l’autre → *Because he revised, he passed* **ou** *He revised, so he passed*. Les trois autres phrases sont correctes : *and* relie deux actions, *for* ajoute une raison (car).
 

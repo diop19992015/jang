@@ -31,7 +31,7 @@ Sur la face ventrale, on observe d’abord les **hémisphères cérébraux** (pa
 
 **3. Le chiasma optique.**
 
-Le chiasma optique est le point où se croisent les deux nerfs optiques, juste sous le cerveau. Ce croisement explique que chaque hémisphère cérébral reçoit l’information de l’œil **contralatéral** (opposé) : une lésion d’un hémisphère peut donc entraîner un trouble du champ visuel du côté opposé. C’est un repère important sur une coupe, car il indique l’origine des voies visuelles.
+Le chiasma optique, situé sur la face ventrale juste en avant de l’hypophyse, est le lieu où les deux nerfs optiques se rejoignent et où une **partie** de leurs fibres se croise : les fibres venant de la moitié nasale (interne) de chaque rétine passent du côté opposé, celles de la moitié temporale (externe) restent du même côté. Résultat : chaque hémisphère reçoit les informations du **champ visuel opposé**, en provenance des **deux yeux**. Une lésion d’un hémisphère (en arrière du chiasma) entraîne donc la perte de la moitié opposée du champ visuel pour les deux yeux. C’est un repère important sur une coupe, car il indique l’origine des voies visuelles.
 
 **4. Prolongement.**
 

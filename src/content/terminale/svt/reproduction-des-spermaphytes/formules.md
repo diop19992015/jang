@@ -52,6 +52,8 @@ De l’extérieur vers l’intérieur :
 :::erreur Erreur fréquente
 « Le pollen donne la graine. » Non : le pollen est seulement le **véhicule des gamètes mâles**. C’est l’**ovule fécondé** qui devient la graine et l’**ovaire** qui devient le fruit. La pollinisation est un simple **transport** ; la fécondation est la vraie fusion.
 
+:::
+
 ## Du fruit à la graine
 
 :::formule Tableau de référence — devenir des pièces florales
@@ -100,12 +102,16 @@ $$
 $$
 Le **gamétophyte** (génération $n$) est réduit à quelques cellules dans le grain de pollen et l’ovule : c’est la domination du sporophyte, propre aux plantes à fleurs.
 
+:::
+
 :::remarque Applications agricoles (Sénégal)
 - **Test de germination** des semences avant semis : taux de levée, vigueur.
 - **Trempage** du mil, du sorgho et de l’arachide ; profondeur de semis adaptée ; **paillage** pour garder l’humidité.
 - **Banques de semences** et sélection (ISRA, Bambey) : variétés précoces et résistantes à la sécheresse.
 - **Pollinisation manuelle** des cultures maraîchères pour produire des semences hybrides.
 - **Conservation** : séchage à $8$–$10\,\%$ d’humidité, stockage au frais — pour préserver la **diversité génétique**.
+
+:::
 
 ## Vocabulaire
 

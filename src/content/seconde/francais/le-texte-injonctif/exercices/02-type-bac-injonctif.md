@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Texte injonctif
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Recensez toutes les injonctions avant de les classer.
   - Analysez les formes : impératif, infinitif, futur d’ordre — elles disent le degré d’autorité.

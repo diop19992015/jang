@@ -2,7 +2,7 @@
 titre: La poésie
 accroche: Boileau, L’Art poétique ; Victor Hugo, Les Contemplations ; La Fontaine, Fables · Senghor, Chants d’ombre ; Léon-Gontran Damas, Pigments ; David Diop, Coups de pilon · Toujours tenir compte de la versification
 series: L, S1, S2, S3, S4, S5
-ordre: 1
+ordre: 2
 duree: 45
 demo: false
 objectifs:
@@ -31,7 +31,7 @@ Le poème se distingue du texte en prose par trois caractéristiques :
 « Demain, dès l’aube, à l’heure où blanchit la campagne,
 Je partirai. Vois-tu, je sais que tu m’attends. »
 (Victor Hugo, *Les Contemplations*)
-Dès la première lecture, la coupe régulière des lignes et les rimes embrassées *campagne / montagne*, *attends / longtemps* montrent qu’on est devant un poème : la forme annonce un chant intérieur, un voyage intime.
+Dès la première lecture, la coupe régulière des lignes et les rimes croisées *campagne / attends / montagne / longtemps* (ABAB) montrent qu’on est devant un poème : la forme annonce un chant intérieur, un voyage intime.
 :::
 
 :::erreur Attention
@@ -57,10 +57,9 @@ La **versification** est l’ensemble des règles qui organisent les vers. C’e
 :::formule Les mètres courants
 | Vers | Syllabes | Exemple |
 | --- | --- | --- |
-| Octosyllabe | 8 | *Je partirai. Vois-tu, je sais que tu m’attends.* |
+| Octosyllabe | 8 | *Tenait en son bec un fromage* (La Fontaine) |
 | Décasyllabe | 10 | *Maître Corbeau, sur un arbre perché* |
-| Hendécasyllabe | 11 | *Je ne puis demeurer loin de toi plus longtemps.* |
-| Alexandrin | 12 | *C’est ainsi qu’à vingt ans on quitte sa province* |
+| Alexandrin | 12 | *Je ne puis demeurer loin de toi plus longtemps.* (Hugo) |
 :::
 
 :::formule Les schémas de rimes
@@ -81,14 +80,14 @@ La **versification** est l’ensemble des règles qui organisent les vers. C’e
 
 :::erreur Les erreurs qui coûtent des points
 1. Dire « c’est en vers » **sans nommer** le mètre ni les rimes.
-2. Compter les syllabes en prose (oublier l’*e* non caduc et les diérèses : *Maître* = 2 syllabes).
+2. Compter les syllabes en prose (oublier l’*e* muet qui compte devant une consonne : *Maî-tre* = 2 syllabes).
 3. Confondre **rime riche** (plusieurs sons communs : *campagne / compagnie*) et **rime pauvre** (une seule consonne commune : *vent / devant*).
 4. Parler d’alexandrin sur un vers de 8 ou 10 syllabes.
 :::
 
 :::exemple Versification de « Demain, dès l’aube »
-- Vers 1 : *Demain, dès l’aube, à l’heure où blanchit la campagne* → 8 syllabes → **octosyllabe**.
-- Rimes *campagne / montagne* et *attends / longtemps* → schéma **ABBA** : **rimes embrassées**.
+- Vers 1 : *De-main, dès l’au-be, à l’heu-re où blan-chit la cam-pa(gne)* → les *e* de *aube* et *heure* s’élident devant une voyelle, le *e* final ne compte pas → 12 syllabes → **alexandrin** (césure après *l’heure*).
+- Rimes *campagne* (A) / *attends* (B) / *montagne* (A) / *longtemps* (B) → schéma **ABAB** : **rimes croisées**.
 - Strophe de 4 vers → **quatrain**.
 Le poème dit ainsi, par la régularité du rythme, la régularité d’un pèlerinage : la forme suit le sens.
 :::

@@ -10,7 +10,7 @@ $$
 \text{hauteur de la barre} = \frac{\text{valeur}}{\text{échelle}}
 $$
 
-Exemple repris du corrigé : avec **1 cm pour 10 000 dollars**, les États-Unis (70 159 $) mesurent $70159 \div 10000 = 7{,}02$ cm et le Niger (593 $) seulement 0,06 cm.
+Exemple repris du corrigé : avec **1 cm pour 10 000 dollars**, les États-Unis (70 159 \$) mesurent $70159 \div 10000 = 7{,}02$ cm et le Niger (593 \$) seulement 0,06 cm.
 
 | Pays | PIB/habitant ($) | Barre (1 cm = 10 000 $) |
 | --- | --- | --- |

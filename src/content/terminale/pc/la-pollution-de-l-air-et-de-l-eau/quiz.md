@@ -7,8 +7,8 @@ demo: false
 
 Quel polluant est principalement responsable des pluies acides ?
 
-- [ ] Le dioxyde de carbone
 - [x] Le dioxyde de soufre et les oxydes d’azote
+- [ ] Le dioxyde de carbone
 - [ ] Le monoxyde de carbone
 - [ ] Le méthane
 
@@ -19,9 +19,9 @@ Quel polluant est principalement responsable des pluies acides ?
 Quelle est la différence entre l’effet de serre et le trou d’ozone ?
 
 - [ ] Ce sont deux noms pour le même phénomène
-- [x] L’effet de serre concerne les gaz ($\mathrm{CO_2}$) en basse atmosphère et le réchauffement ; le trou d’ozone concerne les fréons en stratosphère et les UV
 - [ ] Le trou d’ozone cause le réchauffement climatique
 - [ ] L’effet de serre détruit l’ozone stratosphérique uniquement
+- [x] L’effet de serre concerne les gaz ($\mathrm{CO_2}$) en basse atmosphère et le réchauffement ; le trou d’ozone concerne les fréons en stratosphère et les UV
 
 > Deux problèmes distincts : gaz à effet de serre et réchauffement (troposphère) d’un côté, destruction de l’ozone par les CFC (stratosphère) de l’autre.
 
@@ -41,8 +41,8 @@ Pourquoi un atome de chlore libre détruit-il énormément de molécules d’ozo
 Que mesure la DBO$_5$ d’une eau ?
 
 - [ ] Sa teneur en métaux lourds
-- [x] La quantité d’oxygène consommée en 5 jours par les micro-organismes pour dégrader la matière organique
 - [ ] Son pH après traitement
+- [x] La quantité d’oxygène consommée en 5 jours par les micro-organismes pour dégrader la matière organique
 - [ ] Sa température de milieu
 
 > Une DBO$_5$ élevée signale beaucoup de matière organique : l’eau est polluée et son oxygène dissous sera épuisé, ce qui asphyxie la faune.

@@ -7,8 +7,8 @@ demo: false
 
 Qu’est-ce qu’un espace-bloc ?
 
-- [ ] Un continent strictement naturel, sans frontière politique
 - [x] Une grande région du monde organisée autour d’une puissance dominante, unie par des liens économiques et politiques
+- [ ] Un continent strictement naturel, sans frontière politique
 - [ ] Un pays isolé qui n’échange avec personne
 - [ ] Une organisation internationale comme l’ONU
 
@@ -31,8 +31,8 @@ Quel facteur n’a PAS contribué à accroître l’interdépendance mondiale ?
 
 - [ ] La révolution des transports avec le conteneur
 - [ ] La libéralisation des échanges (GATT puis OMC)
-- [ ] Les firmes multinationales
 - [x] La protectionniste généralisée après 1990
+- [ ] Les firmes multinationales
 
 > Le protectionnisme (droits de douane élevés) RALENTIT les échanges ; c’est sa suppression progressive depuis 1947 (GATT, OMC) qui a multiplié le commerce mondial.
 
@@ -41,8 +41,8 @@ Quel facteur n’a PAS contribué à accroître l’interdépendance mondiale ?
 Dans l’interdépendance, le Sénégal est un bon exemple de pays…
 
 - [ ] autosuffisant qui n’importe rien
-- [x] ouvert qui importe riz et pétrole et exporte thon et arachide
 - [ ] qui produit tout ce qu’il consomme sur place
 - [ ] qui n’appartient à aucune organisation internationale
+- [x] ouvert qui importe riz et pétrole et exporte thon et arachide
 
 > Le Sénégal importe l’essentiel de sa nourriture (riz, blé) et son énergie (pétrole), et exporte des matières premières : il dépend des cours mondiaux et appartient à la CEDEAO, à l’UA, à l’OMC et à l’ONU.

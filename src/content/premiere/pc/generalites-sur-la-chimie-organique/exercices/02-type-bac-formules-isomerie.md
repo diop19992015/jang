@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Formules, valences et isomérie
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Vérifie systématiquement le décompte d’atomes avant de conclure.
   - Un carbone doit toujours avoir 4 liaisons dans une formule développée.

@@ -1,9 +1,8 @@
 ---
-titre: "BAC — Les espaces d’intégration économique : analyse de documents"
+titre: "Sujet type BAC — Les espaces d’intégration économique : analyse de documents"
 description: Sujet d’examen — analyse de documents sur la CEDEAO, l’UEMOA et l’UE.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Situe chaque espace sur une carte avant de le décrire.
   - Compare toujours par le niveau d’intégration : libre-échange, union douanière, marché commun, union économique et monétaire.
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** Carte des espaces d’intégration en Afrique de l’Ouest : la CEDEAO (15 États) et, en son sein, l’UEMOA (8 États utilisant le franc CFA).
 

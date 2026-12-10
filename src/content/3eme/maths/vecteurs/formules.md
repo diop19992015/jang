@@ -49,7 +49,7 @@ $$
 | Cas | Sens | Norme |
 | --- | --- | --- |
 | $\lambda > 0$ | identique à $\vec{u}$ | $\times \lambda$ |
-| $\lambda < 0$ | opposé à $\vec{u}$ | $\times |\lambda|$ |
+| $\lambda < 0$ | opposé à $\vec{u}$ | $\times \vert \lambda\vert$ |
 | $\lambda = 0$ | vecteur nul $\vec{0}$ | $0$ |
 :::
 

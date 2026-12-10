@@ -2,7 +2,6 @@
 titre: Type BAC — Dissertation sur la liberté et l’engagement
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Commencez par définir les termes du sujet avant de prendre position.
   - Prévoyez une citation africaine en plus des auteurs européens (Cabral, Senghor, Césaire).

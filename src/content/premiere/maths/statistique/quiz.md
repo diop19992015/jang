@@ -7,8 +7,8 @@ demo: false
 
 Une série à une variable a $N = 20$ individus, de moyenne $\bar{x} = 12$. Si l'on ajoute un individu de valeur 18, quelle est la nouvelle moyenne ?
 
-- [x] $12{,}3$
 - [ ] $12{,}2$
+- [x] $12{,}3$
 - [ ] $15$
 - [ ] $13$
 
@@ -19,8 +19,8 @@ Une série à une variable a $N = 20$ individus, de moyenne $\bar{x} = 12$. Si l
 Quelle est la différence entre fréquence et effectif ?
 
 - [ ] Ce sont deux noms pour la même chose
-- [x] L'effectif est le nombre d'occurrences, la fréquence est $\dfrac{n_i}{N}$
 - [ ] La fréquence est l'effectif multiplié par $N$
+- [x] L'effectif est le nombre d'occurrences, la fréquence est $\dfrac{n_i}{N}$
 - [ ] L'effectif est toujours un décimal entre 0 et 1
 
 > L'effectif $n_i$ compte les occurrences (entier), la fréquence $f_i = n_i/N$ est la part proportionnelle (entre 0 et 1, avec $\sum f_i = 1$).
@@ -29,10 +29,10 @@ Quelle est la différence entre fréquence et effectif ?
 
 Où se trouve le point moyen $M(\bar{x}\,;\bar{y})$ d'un nuage de points ?
 
-- [x] C'est le centre de gravité du nuage, et il appartient à la droite d'ajustement
 - [ ] C'est le point du nuage le plus haut
 - [ ] C'est le milieu de l'étendue des $x$
 - [ ] C'est toujours l'origine du repère
+- [x] C'est le centre de gravité du nuage, et il appartient à la droite d'ajustement
 
 > $M(\bar{x}\,;\bar{y})$ est le centre de gravité (moyennes des coordonnées) et toute droite $y = ax + b$ d'ajustement y passe, puisque $\bar{y} = a\bar{x} + b$.
 

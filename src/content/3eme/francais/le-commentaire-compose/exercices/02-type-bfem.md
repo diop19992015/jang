@@ -2,7 +2,6 @@
 titre: Type BFEM — Commentaire composé d’un récit
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Commence par remplir la grille d’analyse : thème, procédés, mouvements, tonalité.
   - Les mouvements du texte donnent souvent l’Axe I ; les procédés et le ton donnent l’Axe II.

@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Équations paramétrées, système et programmation linéaire
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Pour l'équation avec paramètre $a$, traite $a = 0$ avant $a \neq 0$.
   - Pour le système, élimine $z$ entre deux équations, puis $y$.

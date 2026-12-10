@@ -19,8 +19,8 @@ Que signifie la formule de Mbiti « Je suis parce que nous sommes, et parce que 
 Quel auteur affirme que « la culture est le fondement de la liberté » ?
 
 - [ ] Hegel
-- [ ] Descartes
 - [x] Amílcar Cabral
+- [ ] Descartes
 - [ ] Paulin Hountondji
 
 > Cabral, chef de la libération de la Guinée-Bissau, fait de la culture l’arme de la libération : un peuple qui perd sa culture perd sa liberté. Sa phrase complète : « Nous sommes peuple de culture et en même temps culture de peuple. »
@@ -29,8 +29,8 @@ Quel auteur affirme que « la culture est le fondement de la liberté » ?
 
 Que reprochent Senghor et les penseurs de la négritude à la « mission civilisatrice » coloniale ?
 
-- [ ] Elle a apporté trop de écoles en Afrique
 - [x] Elle déguise la domination économique et culturelle en bienfait, et méconnaît la valeur des civilisations noires
+- [ ] Elle a apporté trop de écoles en Afrique
 - [ ] Elle a propagé la philosophie grecque
 - [ ] Rien : la négritude l’a approuvée
 
@@ -41,8 +41,8 @@ Que reprochent Senghor et les penseurs de la négritude à la « mission civilis
 Pour Paulin Hountondji, quelle est la limite de la « philosophie africaine » fondée sur l’oralité seule ?
 
 - [ ] L’oralité ne peut rien exprimer de vrai
-- [x] L’oralité a été idéalisée : il faut distinguer la sagesse populaire de la philosophie savante, argumentée et écrite
 - [ ] La philosophie doit obligatoirement être en latin
+- [x] L’oralité a été idéalisée : il faut distinguer la sagesse populaire de la philosophie savante, argumentée et écrite
 - [ ] Les proverbes sont toujours contradictoires
 
 > Hountondji critique l’**ethnophilosophie** : décrire les « mentalités » africaines ne fait pas encore de la philosophie. Il défend une philosophie africaine **savante et écrite**, tout en reconnaissant la richesse de la sagesse orale.

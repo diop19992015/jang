@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Étude générale d'une fonction
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Détermine d'abord l'ensemble de définition avant toute autre étape.
   - Teste la parité en développant soigneusement f(-x).

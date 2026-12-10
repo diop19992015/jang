@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Primitives, équation différentielle et étude
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Pour $f(x) = (2x + 1)^3$, utilise le changement d'écriture ou la dérivation d'une puissance.
   - Pour l'équation $F'(x) = f(x)$ avec condition, calcule d'abord la primitive générale puis $C$.

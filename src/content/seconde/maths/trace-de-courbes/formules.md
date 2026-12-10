@@ -7,7 +7,7 @@
 | $y=x^3$ | $\mathbb{R}$ | courbe en S | impaire (origine) | croissante sur $\mathbb{R}$ |
 | $y=1/x$ | $\mathbb{R}^*$ | hyperbole | impaire | décroissante sur $\mathbb{R}^*$ |
 | $y=\sqrt{x}$ | $[0\,;+\infty[$ | racine | ni paire ni impaire | croissante |
-| $y=\|x\|$ | $\mathbb{R}$ | forme en V | paire | décroissante puis croissante |
+| $y=\vert x\vert$ | $\mathbb{R}$ | forme en V | paire | décroissante puis croissante |
 :::
 
 :::remarque Tableaux de valeurs conseillés

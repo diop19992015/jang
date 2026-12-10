@@ -19,9 +19,9 @@ Par quel canal l’islam pénètre-t-il d’abord en Afrique de l’Ouest ?
 Quel événement de 1324 marque l’adoption royale de l’islam au Mali ?
 
 - [ ] La fondation de Tombouctou
-- [x] Le pèlerinage du Mansa Moussa à La Mecque
 - [ ] La bataille de Tondibi
 - [ ] La fondation de Touba
+- [x] Le pèlerinage du Mansa Moussa à La Mecque
 
 > Le pèlerinage du Mansa Moussa, avec sa suite et son or dépensé au Caire, fait connaître le Mali dans tout le monde musulman : l’islam devient une religion de cour et de diplomatie.
 
@@ -30,9 +30,9 @@ Quel événement de 1324 marque l’adoption royale de l’islam au Mali ?
 Parmi les impacts suivants, lequel n’est PAS une conséquence de l’islamisation ?
 
 - [ ] L’écriture de chroniques en arabe
-- [x] La disparition totale des griots et de la tradition orale
 - [ ] La création d’écoles coraniques
 - [ ] L’apparition des cadi (juges musulmans)
+- [x] La disparition totale des griots et de la tradition orale
 
 > L’islamisation s’accompagne d’écriture, d’éducation et de droit musulman, mais elle n’efface pas les cultures : griots, langues locales et traditions persistent — l’islam s’y adapte.
 
@@ -41,8 +41,8 @@ Parmi les impacts suivants, lequel n’est PAS une conséquence de l’islamisat
 Quelle est la situation de l’islam au Sénégal aujourd’hui ?
 
 - [ ] L’islam est une minorité face au christianisme
-- [x] Environ 95 % de musulmans, organisés en confréries (mouridisme, tidianisme)
 - [ ] L’islam a disparu depuis la colonisation
+- [x] Environ 95 % de musulmans, organisés en confréries (mouridisme, tidianisme)
 - [ ] Le pays est officiellement athée
 
 > Le Sénégal est l’un des pays les plus musulmans d’Afrique de l’Ouest : le mouridisme de Touba (Cheikh Ahmadou Bamba, 1853-1927) et le tidianisme y sont majoritaires, dans le respect de la laïcité du pays.

@@ -8,9 +8,9 @@ demo: false
 Quelle est la solution de $4x - 7 = 17$ ?
 
 - [ ] $x = 10$
-- [x] $x = 6$
 - [ ] $x = 24$
 - [ ] $x = 4$
+- [x] $x = 6$
 
 > $4x = 17 + 7 = 24$, donc $x = \dfrac{24}{4} = 6$. Vérification : $4 \times 6 - 7 = 24 - 7 = 17$. On change bien de signe en faisant passer $-7$ de l'autre côté.
 
@@ -19,9 +19,9 @@ Quelle est la solution de $4x - 7 = 17$ ?
 Combien de solutions a l'équation $(x - 5)(x + 2) = 0$ ?
 
 - [ ] Une seule : $x = 5$
-- [x] Deux : $x = 5$ ou $x = -2$
 - [ ] Aucune
 - [ ] Trois : $5$, $-2$ et $0$
+- [x] Deux : $x = 5$ ou $x = -2$
 
 > Un produit est nul si et seulement si l'un de ses facteurs est nul : $x - 5 = 0$ donne $x = 5$, $x + 2 = 0$ donne $x = -2$. L'ensemble des solutions est $\{-2\,;\,5\}$.
 
@@ -29,8 +29,8 @@ Combien de solutions a l'équation $(x - 5)(x + 2) = 0$ ?
 
 Comment résoudre l'inéquation $-3x + 6 \geqslant 12$ ?
 
-- [ ] $x \geqslant -2$, on ne change rien
 - [x] $x \leqslant -2$, car le sens s'inverse
+- [ ] $x \geqslant -2$, on ne change rien
 - [ ] $x \geqslant 2$
 - [ ] $x \leqslant 2$
 

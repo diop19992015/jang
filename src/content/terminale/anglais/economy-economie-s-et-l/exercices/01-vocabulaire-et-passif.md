@@ -1,5 +1,5 @@
 ---
-titre: Santé, économie et environnement — vocabulaire et voix passive
+titre: Économie — vocabulaire et voix passive
 difficulte: 1
 type: entrainement
 indices:

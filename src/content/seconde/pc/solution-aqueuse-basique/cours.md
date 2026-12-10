@@ -55,7 +55,7 @@ La soude est l’ingrédient des **lessives** et des dégraissants du ménage ; 
 ## L’ion hydroxyde et le rôle de l’eau
 
 :::definition Ion hydroxyde et solution basique
-L’**ion hydroxyde** $\mathrm{OH^-}$ est l’anion à charge $-1 issu de l’hydroxyde d’un métal. Une solution est dite **basique** (ou alcaline) quand elle contient plus d’ions $\mathrm{OH^-}$ que l’eau pure : c’est la présence de $\mathrm{OH^-}$ en excès qui lui donne ses propriétés.
+L’**ion hydroxyde** $\mathrm{OH^-}$ est l’anion à charge $-1$ issu de l’hydroxyde d’un métal. Une solution est dite **basique** (ou alcaline) quand elle contient plus d’ions $\mathrm{OH^-}$ que l’eau pure : c’est la présence de $\mathrm{OH^-}$ en excès qui lui donne ses propriétés.
 :::
 
 :::formule Caractérisation d’une solution basique

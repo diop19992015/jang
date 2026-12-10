@@ -18,8 +18,8 @@ Quelle est la structure complète attendue d’un plan de dissertation ?
 
 Le sujet « L’écrivain doit-il **toujours** prendre position ? » exige quoi ?
 
-- [x] Une réponse nuancée : « non, pas toujours, mais… »
 - [ ] Un oui catégorique
+- [x] Une réponse nuancée : « non, pas toujours, mais… »
 - [ ] Un non définitif
 - [ ] Un refus de répondre
 
@@ -30,8 +30,8 @@ Le sujet « L’écrivain doit-il **toujours** prendre position ? » exige quoi 
 Que faire d’une citation dans un devoir ?
 
 - [ ] La citer et passer à l’argument suivant
-- [x] L’introduire, la citer exactement, puis expliquer ce qu’elle prouve
 - [ ] La paraphraser pour ne pas se tromper
+- [x] L’introduire, la citer exactement, puis expliquer ce qu’elle prouve
 - [ ] La placer en note de bas de page
 
 > Une citation se traite en **trois temps** : introduire (« Comme l’écrit Senghor… »), citer (exactement), **expliquer** (en quoi elle prouve l’argument). Sans explication, elle ne vaut aucun point — et une citation **inventée** est sanctionnée lourdement.
@@ -40,9 +40,9 @@ Que faire d’une citation dans un devoir ?
 
 À quoi sert la « concession » dans le plan ?
 
-- [x] À admettre une objection réelle pour mieux y répondre ensuite
 - [ ] À donner un exemple supplémentaire
 - [ ] À remplacer la conclusion
 - [ ] À annoncer le plan
+- [x] À admettre une objection réelle pour mieux y répondre ensuite
 
 > La **concession** reconnaît provisoirement la force de l’adversaire (*« certes… »*, *« on pourrait objecter que… »*) ; elle est suivie d’une **réfutation** (*« cependant… »*). Sans objection réelle (et non un homme de paille), le plan reste incomplet — c’est la faute la plus pénalisée.

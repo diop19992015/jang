@@ -66,11 +66,11 @@ Exemple : *I like rice more than fufu.* → *I prefer rice to fufu.*
 
 **9.** *I **would rather have** coffee, thanks.* / *I **prefer coffee to** tea.* — structure de préférence attendue (pas *Yes, I do*).
 
-**10.** *I**’d rather play** football with my friends.* — *would rather* + base verbale, réponse brève polie.
+**10.** ***I’d rather play** football with my friends.* — *would rather* + base verbale, réponse brève polie.
 
 **11.** *My **favourite** subject **is** English.* — tournure *my favourite + nom + be*.
 
-**12.** *I**’d prefer to leave** later, thanks.* — *would prefer* + infinitif.
+**12.** ***I’d prefer to leave** later, thanks.* — *would prefer* + infinitif.
 
 **13.** *Yes, I **enjoy swimming** a lot.* / *I **love it** — it’s my favourite.* / *I **don’t mind it**.* — réponse variée avec un verbe de sentiment + *-ing*.
 

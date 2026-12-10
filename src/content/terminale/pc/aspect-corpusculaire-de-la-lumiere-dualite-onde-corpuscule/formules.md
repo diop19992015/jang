@@ -12,12 +12,12 @@
 Raccourci pratique : $hc \approx 1240$ eV·nm.
 :::
 
-:::formule Relation $E$ — $\\lambda$
+:::formule Relation $E$ — $\lambda$
 $$
 E\ (\text{eV}) = \frac{1240}{\lambda\ (\text{nm})}
 $$
 
-Exemples : $\\lambda = 400$ nm → 3,1 eV ; $\\lambda = 620$ nm → 2,0 eV.
+Exemples : $\lambda = 400$ nm → 3,1 eV ; $\lambda = 620$ nm → 2,0 eV.
 :::
 
 ## Photon
@@ -34,8 +34,8 @@ $$
 | Grandeur | Unité SI |
 | --- | --- |
 | $E$ | J (ou eV) |
-| $\\nu$ | Hz |
-| $\\lambda$ | m (ou nm) |
+| $\nu$ | Hz |
+| $\lambda$ | m (ou nm) |
 | $p$ | kg·m·s$^{-1}$ |
 :::
 
@@ -50,7 +50,7 @@ h\,\nu_0 = W
 \lambda_0 = \frac{h\,c}{W} \ (\text{m})
 $$
 
-Condition d’émission : $\\nu \\geq \\nu_0$, soit $\\lambda \\leq \\lambda_0$.
+Condition d’émission : $\nu \geq \nu_0$, soit $\lambda \leq \lambda_0$.
 :::
 
 :::formule Relation d’Einstein (1905)
@@ -81,7 +81,7 @@ $U_a$ (en volts) vaut numériquement $E_c^{\max}$ exprimée en eV.
 :::
 
 :::remarque Exemple de calcul
-$\\lambda = 500$ nm, $W = 2{,}25$ eV :
+$\lambda = 500$ nm, $W = 2{,}25$ eV :
 $$
 E = \frac{1240}{500} = 2{,}48\ \text{eV},
 \qquad
@@ -95,9 +95,9 @@ $$
 :::formule Tableau des influences
 | Paramètre | Augmente si… | Effet |
 | --- | --- | --- |
-| Fréquence $\\nu$ | lumière bleue > rouge | $E_c^{\max}$ augmente |
+| Fréquence $\nu$ | lumière bleue > rouge | $E_c^{\max}$ augmente |
 | Intensité | lampe plus puissante | nombre d’électrons (courant) augmente |
-| Fonction de travail $W$ | autre métal | seuil déplacé ($\\nu_0$ plus grand) |
+| Fonction de travail $W$ | autre métal | seuil déplacé ($\nu_0$ plus grand) |
 :::
 
 :::formule Deux aspects de la lumière
@@ -108,9 +108,9 @@ $$
 | Effet photoélectrique | corpusculaire |
 | Effet Compton | corpusculaire |
 
-Dualité de la matière : un électron de vitesse $v$ possède une longueur d’onde $\\lambda = h/(m_e v)$ (diffraction électronique).
+Dualité de la matière : un électron de vitesse $v$ possède une longueur d’onde $\lambda = h/(m_e v)$ (diffraction électronique).
 :::
 
 :::remarque Application : énergie solaire
-Dans une cellule photovoltaïque, chaque photon d’énergie supérieure au gap libère un porteur de charge ; l’excès d’énergie est perdu en chaleur. Connaître $E = h\\nu$ et le spectre solaire est essentiel au dimensionnement des centrales solaires (Sénégal : 5 à 6 kWh/m²/jour).
+Dans une cellule photovoltaïque, chaque photon d’énergie supérieure au gap libère un porteur de charge ; l’excès d’énergie est perdu en chaleur. Connaître $E = h\nu$ et le spectre solaire est essentiel au dimensionnement des centrales solaires (Sénégal : 5 à 6 kWh/m²/jour).
 :::

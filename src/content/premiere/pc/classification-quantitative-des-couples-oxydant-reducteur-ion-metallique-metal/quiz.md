@@ -8,9 +8,9 @@ demo: false
 Quelle est la force électromotrice de la pile Daniell, sachant que $\mathcal{E}^{\circ}(\mathrm{Cu^{2+}/Cu}) = +0{,}34\ \mathrm{V}$ et $\mathcal{E}^{\circ}(\mathrm{Zn^{2+}/Zn}) = -0{,}76\ \mathrm{V}$ ?
 
 - [ ] $-0{,}42\ \mathrm{V}$, car on additionne les deux potentiels
-- [x] $+1{,}10\ \mathrm{V}$, car $\mathcal{E} = \mathcal{E}_{\text{cathode}} - \mathcal{E}_{\text{anode}} = (+0{,}34) - (-0{,}76)$
 - [ ] $+0{,}42\ \mathrm{V}$, car on additionne $0{,}34$ et $0{,}76$ sans tenir compte du signe
 - [ ] $1{,}10\ \mathrm{V}$ sans unité
+- [x] $+1{,}10\ \mathrm{V}$, car $\mathcal{E} = \mathcal{E}_{\text{cathode}} - \mathcal{E}_{\text{anode}} = (+0{,}34) - (-0{,}76)$
 
 > La fem est la différence **cathode − anode** : la cathode (réduction, borne +) est le couple $\mathrm{Cu^{2+}/Cu}$, l’anode (oxydation, borne −) est $\mathrm{Zn^{2+}/Zn}$. $(+0{,}34) - (-0{,}76) = +1{,}10\ \mathrm{V}$ : le résultat est **positif**, ce qui confirme que la réaction $\mathrm{Zn + Cu^{2+} \rightarrow Zn^{2+} + Cu}$ est spontanée. L’unité **volt** est obligatoire.
 
@@ -29,8 +29,8 @@ Quelle est la force électromotrice de la pile Daniell, sachant que $\mathcal{E}
 
 Une réaction met en contact $\mathrm{Fe}$ et $\mathrm{Cu^{2+}}$, avec $\mathcal{E}^{\circ}(\mathrm{Fe^{2+}/Fe}) = -0{,}44\ \mathrm{V}$ et $\mathcal{E}^{\circ}(\mathrm{Cu^{2+}/Cu}) = +0{,}34\ \mathrm{V}$. Que peut-on conclure ?
 
-- [x] $\mathcal{E}^{\circ} = (+0{,}34) - (-0{,}44) = +0{,}78\ \mathrm{V} > 0$ : la réaction $\mathrm{Fe + Cu^{2+} \rightarrow Fe^{2+} + Cu}$ est spontanée
 - [ ] $\mathcal{E}^{\circ} = -0{,}78\ \mathrm{V}$ : elle n’est pas spontanée
+- [x] $\mathcal{E}^{\circ} = (+0{,}34) - (-0{,}44) = +0{,}78\ \mathrm{V} > 0$ : la réaction $\mathrm{Fe + Cu^{2+} \rightarrow Fe^{2+} + Cu}$ est spontanée
 - [ ] $\mathcal{E}^{\circ} = 0{,}10\ \mathrm{V}$ : elle est à peine spontanée
 - [ ] Le fer se réduit : $\mathrm{Fe^{2+} + 2e^- \rightarrow Fe}$
 

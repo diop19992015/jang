@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Statistique : série à une variable et ajustement linéaire
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Pour la moyenne, calcule $\sum n_i x_i$ puis divise par $N$.
   - Pour la médiane, repère la position $N/2$ (ou $(N+1)/2$) dans la série ordonnée grâce aux effectifs cumulés.

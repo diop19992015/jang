@@ -26,7 +26,7 @@ $$
 | Grandeur | Symbole | Unité SI |
 | --- | --- | --- |
 | Nombre de noyaux | $N$ | sans unité |
-| Constante de décroissance | $\\lambda$ | s$^{-1}$ |
+| Constante de décroissance | $\lambda$ | s$^{-1}$ |
 | Activité | $A$ | becquerel (Bq) = s$^{-1}$ |
 
 $1\ \text{Ci} = 3{,}7 \times 10^{10}$ Bq (curie, ancienne unité).
@@ -50,7 +50,7 @@ $$
 | $T_{1/2}$ | 1/2 = 50 % |
 | $2T_{1/2}$ | 1/4 = 25 % |
 | $3T_{1/2}$ | 1/8 = 12,5 % |
-| $10T_{1/2}$ | $\\approx 0{,}1$ % |
+| $10T_{1/2}$ | $\approx 0{,}1$ % |
 :::
 
 :::formule Exemples de demi-vies
@@ -65,9 +65,9 @@ $$
 :::remarque Les trois rayonnements
 | Rayonnement | Composition | Charge | Arrêt |
 | --- | --- | --- | --- |
-| $\\alpha$ | noyau ${}^{4}_{2}\text{He}$ | $+2e$ | feuille de papier |
-| $\\beta^-$ | électron | $-e$ | quelques mm d’aluminium |
-| $\\gamma$ | photon | 0 | cm de plomb ou béton |
+| $\alpha$ | noyau ${}^{4}_{2}\text{He}$ | $+2e$ | feuille de papier |
+| $\beta^-$ | électron | $-e$ | quelques mm d’aluminium |
+| $\gamma$ | photon | 0 | cm de plomb ou béton |
 :::
 
 ## Défaut de masse et énergie
@@ -83,7 +83,7 @@ $$
 1\ \text{MeV} = 1{,}60 \times 10^{-13}\ \text{J}
 $$
 
-Raccourci : $\\Delta m$ (en u) × 931,5 = $E$ (en MeV).
+Raccourci : $\Delta m$ (en u) × 931,5 = $E$ (en MeV).
 :::
 
 :::formule Énergie de liaison
@@ -99,7 +99,7 @@ $$
 | --- | --- |
 | $m_p$ | 1,007276 u |
 | $m_n$ | 1,008665 u |
-| $\\varepsilon$ maximale | ≈ 8,8 MeV pour $A \\approx 60$ |
+| $\varepsilon$ maximale | ≈ 8,8 MeV pour $A \approx 60$ |
 :::
 
 :::remarque Maximum de stabilité
@@ -117,8 +117,8 @@ $$
 | Grandeur | Ordre de grandeur |
 | --- | --- |
 | Énergie par fission | $200\ \text{MeV} = 3{,}2 \times 10^{-11}$ J |
-| Énergie par réaction chimique | $\\sim 1$ eV |
-| Énergie par kg d’${}^{235}\text{U}$ | $\\sim 8 \times 10^{13}$ J |
+| Énergie par réaction chimique | $\sim 1$ eV |
+| Énergie par kg d’${}^{235}\text{U}$ | $\sim 8 \times 10^{13}$ J |
 :::
 
 :::formule Facteur de multiplication $k$
@@ -158,7 +158,7 @@ $$
 \text{Dose équivalente : } H = D \times w_{R} \quad (\text{sievert, Sv})
 $$
 
-$w_R$ : facteur de pondération ($\\gamma$ et $\\beta$ : 1 ; $\\alpha$ : 20).
+$w_R$ : facteur de pondération ($\gamma$ et $\beta$ : 1 ; $\alpha$ : 20).
 :::
 
 :::remarque Les trois principes de radioprotection

@@ -19,9 +19,9 @@ Quels sont les trois piliers de l’humanisme ?
 Montaigne, dans les *Essais*, pratique surtout :
 
 - [ ] La prose narrative, car il raconte des aventures de géants
-- [x] La prose d’idées sous forme d’essai : un *je* qui réfléchit, hésite et se corrige
 - [ ] Le traité, car il démontre systématiquement ses thèses
 - [ ] La satire en vers
+- [x] La prose d’idées sous forme d’essai : un *je* qui réfléchit, hésite et se corrige
 
 > Les *Essais* sont la **prose d’idées** par excellence : Montaigne y médite avec un *je* personnel, des digressions, des citations antiques et l’incertitude assumée (*Que sais-je ?*). L’essai **essaie** la pensée, il ne la démontre pas comme un traité.
 
@@ -40,9 +40,9 @@ Montaigne, dans les *Essais*, pratique surtout :
 
 Quelle est la différence principale entre prose d’idées et prose narrative ?
 
-- [x] La première raisonne sur des thèmes, la seconde raconte des événements avec des personnages
 - [ ] La première est toujours en vers, la seconde toujours au présent
 - [ ] La première est comique, la seconde est tragique
+- [x] La première raisonne sur des thèmes, la seconde raconte des événements avec des personnages
 - [ ] Il n’y a pas de différence
 
 > La **prose d’idées** développe une réflexion (essai, traité, satire), au présent de pensée, avec des arguments. La **prose narrative** enchaîne des **événements** (passé simple, schéma narratif). Les deux peuvent se croiser, comme chez Rabelais, où l’aventure sert une intention critique.

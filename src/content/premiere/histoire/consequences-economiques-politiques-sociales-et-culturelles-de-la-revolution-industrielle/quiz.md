@@ -7,8 +7,8 @@ demo: false
 
 Quelles sont les quatre grandes familles de conséquences de la révolution industrielle ?
 
-- [ ] Militaires, religieuses, artistiques et sportives
 - [x] Économiques, sociales, politiques et culturelles
+- [ ] Militaires, religieuses, artistiques et sportives
 - [ ] Agricoles, maritimes, fluviales et forestières
 - [ ] Juridiques, judiciaires, diplomatiques et coloniales
 
@@ -18,8 +18,8 @@ Quelles sont les quatre grandes familles de conséquences de la révolution indu
 
 Quelle conséquence sociale caractérise la nouvelle société industrielle ?
 
-- [ ] La disparition des villes au profit des campagnes
 - [x] L’opposition entre une bourgeoisie industrielle et un prolétariat ouvrier
+- [ ] La disparition des villes au profit des campagnes
 - [ ] Le retour des paysans riches et des seigneurs
 - [ ] L’égalité complète entre patrons et ouvriers
 
@@ -30,9 +30,9 @@ Quelle conséquence sociale caractérise la nouvelle société industrielle ?
 Quelle évolution politique est une conséquence directe de la révolution industrielle ?
 
 - [ ] Le rétablissement de la monarchie de droit divin
-- [x] L’élargissement du suffrage et la création des partis ouvriers
 - [ ] La suppression de l’État dans les affaires économiques
 - [ ] L’interdiction des écoles publiques
+- [x] L’élargissement du suffrage et la création des partis ouvriers
 
 > La question ouvrière oblige l’État à intervenir (lois sur les fabriques) et à élargir le vote : **suffrage universel** en 1848 en France, partis socialistes à partir de 1875. **Marx** publie le *Manifeste* la même année 1848.
 
@@ -41,8 +41,8 @@ Quelle évolution politique est une conséquence directe de la révolution indus
 Quel rôle le Sénégal joue-t-il dans ce système ?
 
 - [ ] Il devient le premier pays industriellement équipé d’Europe
-- [x] Il fournit des matières premières comme l’arachide et fournit des tirailleurs
 - [ ] Il exporte des machines-outils vers Manchester
 - [ ] Il est le berceau de la machine à vapeur
+- [x] Il fournit des matières premières comme l’arachide et fournit des tirailleurs
 
 > Le Sénégal est intégré en position **périphérique** : arachide, coton, cire d’un côté, tissus importés et main-d’œuvre militaire de l’autre — un bilan colonial ambivalent.

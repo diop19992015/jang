@@ -8,8 +8,8 @@ demo: false
 Le nombre $\delta$ est donné en base 16 par $\delta = 189E1_{16} - 187D8_{16}$. Que vaut $\delta$ ?
 
 - [ ] $\delta = 51$, car on soustrait les chiffres chiffre par chiffre
-- [ ] $\delta = 1\,008\,331$, car on concatène les développements
 - [x] $\delta = 521$, car $189E1_{16} = 100\,833$ et $187D8_{16} = 100\,312$
+- [ ] $\delta = 1\,008\,331$, car on concatène les développements
 - [ ] $\delta = 16$, car $E - D = 1$ et les autres chiffres s'annulent
 
 > On développe chacun des nombres en base 16 : $189E1_{16} = 1\times16^4 + 8\times16^3 + 9\times16^2 + 14\times16 + 1 = 100\,833$ et $187D8_{16} = 100\,312$. Leur différence vaut bien $521$, qui est premier (aucun diviseur jusqu'à $\sqrt{521}\simeq22,8$). Les autres propositions confondent base 16 et base 10 ou soustraient terme à terme.

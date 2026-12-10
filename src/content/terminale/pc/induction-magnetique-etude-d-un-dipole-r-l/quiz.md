@@ -7,8 +7,8 @@ demo: false
 
 Quelle est l’unité de l’inductance $L$ ?
 
-- [ ] Le farad
 - [x] Le henry (H)
+- [ ] Le farad
 - [ ] Le weber
 - [ ] Le tesla
 
@@ -19,9 +19,9 @@ Quelle est l’unité de l’inductance $L$ ?
 Que dit la loi de Lenz sur le courant induit ?
 
 - [ ] Il est toujours dans le même sens que le courant excitateur
-- [x] Il s’oppose à la variation de flux magnétique qui l’a provoqué
 - [ ] Il est nul si la bobine a beaucoup de spires
 - [ ] Il est proportionnel au courant initial
+- [x] Il s’oppose à la variation de flux magnétique qui l’a provoqué
 
 > Le courant induit crée un flux qui résiste à la variation : c’est l’expression du principe de conservation de l’énergie.
 

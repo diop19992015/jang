@@ -1,9 +1,8 @@
 ---
-titre: "BAC — La révolution américaine et l’indépendance : analyse de documents"
+titre: "Sujet type BAC — La révolution américaine et l’indépendance : analyse de documents"
 description: Sujet d’examen — analyse de documents et dissertation sur 1776.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifie la nature, l’auteur et la date de chaque document avant de le commenter.
   - Explique chaque principe avec des mots simples : le barème sanctionne l’absence d’explication.
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examnen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** « Nous tenons pour évidentes les vérités suivantes : tous les hommes naissent égaux ; ils sont dotés par le Créateur de certains droits inaliénables ; parmi ceux-ci la vie, la liberté et la recherche du bonheur. » (Déclaration d’indépendance des États-Unis, 4 juillet 1776, d’après Jefferson.)
 

@@ -2,7 +2,6 @@
 titre: Type BFEM — Souhaits et regrets (Wishes and Regrets)
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Souligne d’abord, pour chaque phrase, la réalité décrite (présent, passé, avenir).
   - Associe chaque réalité au temps : imparfait, had + participe, would + infinitif.

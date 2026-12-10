@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Autoprotolyse, pH et indicateurs colorés
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Traite séparément : calculs de pH, nature des solutions, puis choix de l’indicateur.
   - Utilise $K_w$ systématiquement pour passer de $[H^+]$ à $[OH^-]$ (ou l’inverse).

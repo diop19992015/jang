@@ -1,8 +1,7 @@
 ---
-titre: "BAC — La faillite de la sécurité collective : analyse de documents"
+titre: "Sujet type BAC — La faillite de la sécurité collective : analyse de documents"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Définis sécurité collective et SDN (1920, Genève), puis ses faiblesses.
   - Trois échecs datés : Mandchourie 1931, Éthiopie 1935-1936, Munich 1938.
@@ -11,7 +10,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** « Toute agression contre un État membre sera considérée comme une agression contre tous les autres, qui s’engagent à y répondre immédiatement. » (Principe de **sécurité collective**, charte de la **SDN**, 1920.)
 

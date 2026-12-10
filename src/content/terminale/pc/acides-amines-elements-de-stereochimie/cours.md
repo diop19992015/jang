@@ -17,6 +17,8 @@ source: https://samacours.com/programmes/terminale/sciences
 :::remarque À quoi ça sert au BAC ?
 Ce chapitre referme le programme de chimie organique en reliant les **acides aminés**, les **protéines** et la **stéréochimie**. Le BAC y pose trois questions attendues : reconnaître un **carbone asymétrique** et définir la chiralité, expliquer le caractère **amphotère** des acides α-aminés (ils existent sous forme zwitterion) et décrire la formation de la **liaison peptidique**. C’est aussi le chapitre qui justifie pourquoi les protéines sont des polyamides naturels — un lien direct avec C3 (polycondensation).
 
+:::
+
 ## Acides α-aminés
 
 :::definition Acide α-aminé

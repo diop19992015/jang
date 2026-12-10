@@ -121,6 +121,8 @@ $$
 
 - *« Certes, la télévision détend. Cependant, elle occupe un temps que l’étude réclamerait. »*
 
+:::
+
 :::erreur Les erreurs qui coûtent des points
 1. Dire « convaincre et persuader » sans **préciser** lequel domine et par quels moyens.
 2. Confondre **thèse** (l’idée défendue) et **argument** (la raison qui la soutient).

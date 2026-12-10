@@ -8,8 +8,8 @@ demo: false
 Quelle est l’unité SI de la force ?
 
 - [ ] Le kilogramme ($\mathrm{kg}$)
-- [x] Le newton ($\mathrm{N}$)
 - [ ] Le joule ($\mathrm{J}$)
+- [x] Le newton ($\mathrm{N}$)
 - [ ] Le watt ($\mathrm{W}$)
 
 > La force se mesure en **newtons** ($\mathrm{N}$), avec $1\ \mathrm{N} = 1\ \mathrm{kg \cdot m/s^2}$, soit environ le poids d’un paquet de $100\ \mathrm{g}$. Le $\mathrm{kg}$ mesure la masse, le $\mathrm{J}$ l’énergie, le $\mathrm{W}$ la puissance.
@@ -18,8 +18,8 @@ Quelle est l’unité SI de la force ?
 
 Un élève pousse un cartable avec une force de $40\ \mathrm{N}$. Quelle force le cartable exerce-t-il sur l’élève ?
 
-- [ ] $40\ \mathrm{N}$ dans le même sens
 - [x] $40\ \mathrm{N}$ en sens opposé : $\vec{F}_{A \to B} = -\vec{F}_{B \to A}$
+- [ ] $40\ \mathrm{N}$ dans le même sens
 - [ ] Zéro, car le cartable n’est pas animé
 - [ ] $80\ \mathrm{N}$ en sens opposé
 
@@ -31,8 +31,8 @@ Comment reconnaît-on une action « à distance » ?
 
 - [ ] Elle est toujours plus forte qu’une action de contact
 - [ ] Elle s’exerce uniquement dans le vide
-- [x] Elle s’exerce sans contact matériel entre les corps, comme le poids
 - [ ] Elle n’a pas de point d’application
+- [x] Elle s’exerce sans contact matériel entre les corps, comme le poids
 
 > L’**action à distance** relie deux corps sans contact : le poids (la Terre attire le ballon), l’attraction gravitationnelle, la force électrostatique. L’action de contact suppose que les corps se touchent (poussée, tension, réaction). Toute force a un point d’application.
 

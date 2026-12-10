@@ -18,8 +18,8 @@ Que vaut $\lim\limits_{x \to 0^+} \dfrac{1}{x}$ ?
 
 Quelle est la limite de $\dfrac{3x^2 + 1}{x^2 - 5}$ quand $x \to +\infty$ ?
 
-- [ ] $0$
 - [x] $3$
+- [ ] $0$
 - [ ] $+\infty$
 - [ ] $\dfrac{1}{-5} = -\dfrac{1}{5}$
 

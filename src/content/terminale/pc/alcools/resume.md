@@ -69,7 +69,7 @@ $$
 :::erreur Les erreurs qui coûtent des points
 1. Oxyder un alcool tertiaire (impossible).
 2. S’arrêter à l’aldéhyde alors qu’on demande l’oxydation complète.
-3. Écrire une flèche simple $\\rightarrow$ pour l’estérification : c’est un **équilibre** $\\rightleftharpoons$.
+3. Écrire une flèche simple $\rightarrow$ pour l’estérification : c’est un **équilibre** $\rightleftharpoons$.
 4. Confondre alcool et phénol (–OH sur un cycle benzénique).
 5. Oublier l’eau produite dans déshydratation et estérification.
 :::

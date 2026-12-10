@@ -8,9 +8,9 @@ demo: false
 Quelle est la part approximative des échanges intra-africains dans le commerce total du continent ?
 
 - [ ] Environ 50 %
-- [x] Environ 15 à 18 % seulement
 - [ ] Environ 80 %
 - [ ] Environ 95 %
+- [x] Environ 15 à 18 % seulement
 
 > L’Afrique commerce surtout **avec l’extérieur** (Europe, Chine, États-Unis) : à peine un échange sur six se fait entre pays africains. Dans l’UEMOA, la part intrarégionale tourne autour d’un sixième — d’où le constat d’une intégration encore faible.
 
@@ -18,8 +18,8 @@ Quelle est la part approximative des échanges intra-africains dans le commerce 
 
 Pourquoi les mono-exportations freinent-elles l’intégration régionale ?
 
-- [ ] Parce qu’elles obligent à payer des droits de douane élevés
 - [x] Parce que des pays exportant les mêmes matières premières se ressemblent et n’ont presque rien à s’échanger entre eux
+- [ ] Parce qu’elles obligent à payer des droits de douane élevés
 - [ ] Parce qu’elles interdisent aux pays de créer des organisations
 - [ ] Parce qu’elles suppriment les infrastructures de transport
 
@@ -29,8 +29,8 @@ Pourquoi les mono-exportations freinent-elles l’intégration régionale ?
 
 Que sont les barrières non tarifaires ?
 
-- [ ] Les droits de douane imposés aux importations
 - [x] Les obstacles au commerce autres que les droits de douane : normes divergentes, contrôles, formalités, lenteurs aux frontières
+- [ ] Les droits de douane imposés aux importations
 - [ ] Les subventions versées aux exportateurs
 - [ ] Les quotas de production imposés par l’OMC
 

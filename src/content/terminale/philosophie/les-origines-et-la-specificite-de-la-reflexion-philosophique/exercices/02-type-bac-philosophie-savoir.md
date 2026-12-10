@@ -2,7 +2,6 @@
 titre: Sujet type BAC — La philosophie est-elle un savoir comme un autre ?
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Commence par définir « savoir » et « philosophie » séparément.
   - Construis une thèse, une antithèse, puis une dépassement : c’est le plan dialectique.

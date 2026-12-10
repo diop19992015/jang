@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Commentaire d’un extrait de roman
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Situe d’abord l’auteur, l’œuvre, l’époque et le moment du récit.
   - Analyse la narration : personne du narrateur, récit rétrospectif, temps du récit.

@@ -30,6 +30,8 @@ Ce chapitre (Domaine 4 — Esthétique) complète « La représentation artistiq
 | **Arts décoratifs** | tapisserie, poterie, bijoux | l’ornement | les tissus wax, la poterie du Saloum |
 | **Arts industriels** | design, architecture | la forme **utile** | un pont, un vélo |
 
+:::
+
 :::formule Les trois catégories à distinguer
 - **Beaux-arts** : visée **désintéressée** — le beau est la fin (Kant).
 - **Arts décoratifs** : la beauté **sert** un usage (meuble, étoffe).

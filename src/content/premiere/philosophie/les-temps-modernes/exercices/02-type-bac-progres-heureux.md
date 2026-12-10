@@ -2,7 +2,6 @@
 titre: Type BAC — Le progrès rend-il heureux ?
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Définissez « progrès » (amélioration vérifiable d’un état antérieur) et « heureux » (jouissance durable) avant tout.
   - Partie I : Galilée et les Lumières (maîtrise de la nature, tolérance, droits).

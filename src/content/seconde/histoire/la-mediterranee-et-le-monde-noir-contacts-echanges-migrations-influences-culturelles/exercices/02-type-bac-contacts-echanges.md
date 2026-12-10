@@ -2,7 +2,6 @@
 titre: "Type BAC — La Méditerranée et le monde noir"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Analyse d’abord la carte : légende, flèches, dates, produits.
   - Identifie la nature de chaque document avant de le commenter.

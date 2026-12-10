@@ -2,7 +2,6 @@
 titre: Sujet type BFEM — Vaccination, sérothérapie et types d'immunisation
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Repère dans chaque document si le sujet reçoit un antigène ou des anticorps.
   - Utilise le tableau des quatre immunisations pour répondre avec le vocabulaire exact.

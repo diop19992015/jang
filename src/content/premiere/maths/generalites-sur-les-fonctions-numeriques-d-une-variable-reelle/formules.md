@@ -4,7 +4,7 @@
 | Fonction | Formule | Domaine | Parité (si domaine symétrique) |
 | --- | --- | --- | --- |
 | Carré | $x^2$ | $\mathbb{R}$ | paire |
-| Valeur absolue | $|x|$ | $\mathbb{R}$ | paire |
+| Valeur absolue | $\vert x\vert$ | $\mathbb{R}$ | paire |
 | Racine carrée | $\sqrt{x}$ | $[0\,;+\infty[$ | — (domaine non symétrique) |
 | Inverse | $\dfrac{1}{x}$ | $\mathbb{R} \setminus \{0\}$ | impaire |
 | Exponentielle | $e^x$ | $\mathbb{R}$ | ni paire ni impaire |
@@ -42,7 +42,7 @@ Prérequis : $D$ **symétrique** ($x \in D \Rightarrow -x \in D$).
 :::formule Exemples
 | Fonction | Nature | Symétrie |
 | --- | --- | --- |
-| $x^2$, $|x|$, $\cos x$ | paire | axe des ordonnées |
+| $x^2$, $\vert x\vert$, $\cos x$ | paire | axe des ordonnées |
 | $x$, $x^3$, $\dfrac{1}{x}$, $\sin x$, $\tan x$ | impaire | origine |
 | $e^x$, $\ln x$, $x + 1$ | ni paire ni impaire | — |
 :::

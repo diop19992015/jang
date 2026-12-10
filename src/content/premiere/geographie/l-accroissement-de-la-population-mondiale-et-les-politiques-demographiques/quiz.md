@@ -18,10 +18,10 @@ Comment calcule-t-on l'accroissement naturel d'un pays ?
 
 Le Sénégal a une natalité de 30 ‰ et une mortalité de 5 ‰. Quel est son accroissement naturel ?
 
-- [x] + 25 ‰, soit + 2,5 % par an
 - [ ] + 25 % par an
 - [ ] + 35 ‰, soit + 3,5 % par an
 - [ ] − 25 ‰, soit une population qui diminue
+- [x] + 25 ‰, soit + 2,5 % par an
 
 > 30 − 5 = **+ 25 ‰**. Comme 1 ‰ = 0,1 %, cela représente **+ 2,5 %** par an, soit environ 450 000 personnes de plus chaque année pour 18 millions d'habitants.
 
@@ -41,8 +41,8 @@ Pourquoi la transition démographique provoque-t-elle une explosion de la popula
 Quelle politique démographique la Chine a-t-elle appliquée de 1979 à 2015 ?
 
 - [ ] Encourager les naissances avec des allocations familiales
-- [x] Limiter le nombre d'enfants par famille
 - [ ] Interdire toute contraception
 - [ ] Attirer des migrants étrangers
+- [x] Limiter le nombre d'enfants par famille
 
 > La Chine a imposé la **limite d'un enfant par couple** pour freiner une croissance jugée excessive ; elle l'a assouplie en 2015 face au vieillissement de sa population. Le Sénégal, lui, privilégie le planning familial et la décentralisation.

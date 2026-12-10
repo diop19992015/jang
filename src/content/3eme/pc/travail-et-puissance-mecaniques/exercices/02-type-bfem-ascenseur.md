@@ -2,7 +2,6 @@
 titre: Sujet type BFEM — Ascenseur : travail, puissance et rendement
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Convertis d’abord les longueurs en mètres et les durées en secondes.
   - Calcule d’abord le poids P = m·g, puis le travail du poids W = ± m·g·h.

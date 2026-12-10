@@ -7,8 +7,8 @@ demo: false
 
 Quel est le « paradoxe africain » ?
 
-- [ ] Un continent sans ressources
 - [x] Un continent très riche en ressources naturelles mais dont les populations restent parmi les plus pauvres du monde
+- [ ] Un continent sans ressources
 - [ ] Un continent qui n’exporte rien
 - [ ] Un continent dont la population décroît
 
@@ -19,9 +19,9 @@ Quel est le « paradoxe africain » ?
 Quelle organisation regroupe 15 pays d’Afrique de l’Ouest et prévoit une libre circulation des personnes ?
 
 - [ ] L’Union européenne
-- [x] La CEDEAO
 - [ ] La SADC
 - [ ] L’Union africaine seule
+- [x] La CEDEAO
 
 > La CEDEAO (Communauté économique des États de l’Afrique de l’Ouest) regroupe 15 pays dont le Sénégal : elle organise le marché commun ouest-africain, la libre circulation et un projet de monnaie commune.
 
@@ -29,8 +29,8 @@ Quelle organisation regroupe 15 pays d’Afrique de l’Ouest et prévoit une li
 
 Pourquoi la population africaine est-elle un atout pour le développement ?
 
-- [x] Parce qu’elle est très jeune : elle peut devenir un dividende démographique si elle est scolarisée et employée
 - [ ] Parce qu’elle vieillit très vite
+- [x] Parce qu’elle est très jeune : elle peut devenir un dividende démographique si elle est scolarisée et employée
 - [ ] Parce qu’elle quitte massivement le continent
 - [ ] Parce qu’elle ne travaille pas
 
@@ -40,9 +40,9 @@ Pourquoi la population africaine est-elle un atout pour le développement ?
 
 Quelle est la perspective la plus concrète d’intégration du continent ?
 
-- [x] La ZLECAf : zone de libre-échange africaine continentale créée en 2021, premier marché du monde par nombre de pays
 - [ ] Le retour aux économies coloniales
 - [ ] L’interdiction des échanges entre pays africains
 - [ ] La fermeture des frontières
+- [x] La ZLECAf : zone de libre-échange africaine continentale créée en 2021, premier marché du monde par nombre de pays
 
 > La ZLECAf (2021) supprime les droits de douane entre 54 pays africains pour créer un vaste marché intérieur. Avec la CEDEAO et l’UA, elle permet à l’Afrique d’échanger davantage entre elle et de réduire sa dépendance au reste du monde.

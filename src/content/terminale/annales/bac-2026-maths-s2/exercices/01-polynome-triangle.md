@@ -92,7 +92,7 @@ Cherchons $\sqrt{-2i}$ sous la forme $a + bi$ : $(a + bi)^{2} = -2i$ donne $a^{2
 Les racines de $g$ sont donc :
 
 $$
-z = \frac{(1 + 3i) \pm (1 - i)}{1} \;\\Longrightarrow\\; z_1 = 2 + 2i \quad \text{et} \quad z_2 = 4i
+z = \frac{(1 + 3i) \pm (1 - i)}{1} \;\Longrightarrow\; z_1 = 2 + 2i \quad \text{et} \quad z_2 = 4i
 $$
 
 $$

@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Dérivation et optimisation d’une aire
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Exprime $ON$ en fonction de $x$ grâce à l’équation de la droite $(AB)$.
   - Développe le produit pour obtenir un polynôme du second degré, puis dérive.

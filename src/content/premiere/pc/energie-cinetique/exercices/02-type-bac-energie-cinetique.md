@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Énergie cinétique et moment d’inertie
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Convertis la vitesse en m·s⁻¹ (÷ 3,6) avant tout calcul.
   - Écris le théorème : W_total = ½m(vf² − vi²), en séparant traction et frottements.

@@ -30,8 +30,8 @@ Qu'est-ce que la foliation d'une roche ?
 Quelle roche fille est obtenue à partir d'un calcaire ?
 
 - [ ] Le schiste
-- [ ] Le gneiss
 - [x] Le marbre
+- [ ] Le gneiss
 - [ ] L'ardoise
 
 > Le **calcaire** est une roche sédimentaire ; chauffé et pressé, il se recristallise en **marbre**. Le schiste et le gneiss viennent d'argiles ou de roches magmatiques comme le granite.
@@ -41,8 +41,8 @@ Quelle roche fille est obtenue à partir d'un calcaire ?
 Quelle est la différence entre métamorphisme de contact et métamorphisme régional ?
 
 - [ ] Le premier concerne les océans, le second les continents
-- [ ] Le premier est récent, le second est toujours ancien
 - [x] Le premier est dû à la chaleur d'un magma sur une bande étroite, le second à une poussée sur de vastes zones
+- [ ] Le premier est récent, le second est toujours ancien
 - [ ] Il n'y a aucune différence, c'est le même phénomène
 
 > Le métamorphisme **de contact** chauffe les roches autour d'une intrusion magmatique (bande étroite). Le métamorphisme **régional** est lié aux chaînes de montagnes : pression et température agissent sur des centaines de kilomètres.

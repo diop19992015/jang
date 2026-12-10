@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Origine, formes et fonctions de la monnaie
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Structure : troc (limites) → formes (évolution) → fonctions (3 + exemples).
   - Illustre chaque notion avec le document et le contexte sénégalais.

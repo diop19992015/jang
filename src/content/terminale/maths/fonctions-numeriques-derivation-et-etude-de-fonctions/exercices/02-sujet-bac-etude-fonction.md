@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Étude d'une fonction rationnelle et accroissements finis
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Pour f'(x), utilise la règle du quotient et développe soigneusement le numérateur.
   - Le signe de f' se déduit du numérateur 4x, le dénominateur étant toujours positif.

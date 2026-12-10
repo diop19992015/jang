@@ -21,11 +21,17 @@ demo: false
 :::formule Les montagnes repères
 **Himalaya** : Everest **8 849 m** (collision) · **Andes** : Aconcagua 6 961 m (subduction) · **Alpes** : Mont-Blanc 4 807 m · **Atlas** : Toubkal 4 167 m · **Fouta Djallon** : **1 538 m** (socle ancien).
 
+:::
+
 :::formule La règle de répartition
 Hautes montagnes = **frontières de plaques** (ceinture alpine + Ring of Fire) · plateaux anciens = **centre des continents** (cratons) · plaines = **bassins sédimentaires**.
 
+:::
+
 :::formule Le Sénégal en trois bandes
 **Nord** : plateaux sableux (élevage, mil) · **Centre** : plateaux et bassins (arachide) · **Sud** : plaines basses et marécages (riz, mangrove). Le **Fouta Djallon** (1 538 m) = château d’eau des fleuves Sénégal, Gambie, Casamance.
+
+:::
 
 ## Méthode express
 

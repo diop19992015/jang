@@ -20,12 +20,12 @@ $$
 
 | Grandeur | Unité SI |
 | --- | --- |
-| $Q$ (chaleur) | $\\mathrm{J}$ |
-| $m$ | $\\mathrm{kg}$ |
-| $c$ (capacité massique) | $\\mathrm{J \\cdot kg^{-1} \\cdot K^{-1}}$ |
-| $\\Delta T = T_f - T_i$ | $\\mathrm{K}$ ou $\\degreeC$ |
+| $Q$ (chaleur) | $\mathrm{J}$ |
+| $m$ | $\mathrm{kg}$ |
+| $c$ (capacité massique) | $\mathrm{J \cdot kg^{-1} \cdot K^{-1}}$ |
+| $\Delta T = T_f - T_i$ | $\mathrm{K}$ ou $\degreeC$ |
 
-$c_{\\text{eau}} = 4180\\ \\mathrm{J \\cdot kg^{-1} \\cdot K^{-1}}$.
+$c_{\text{eau}} = 4180\ \mathrm{J \cdot kg^{-1} \cdot K^{-1}}$.
 :::
 
 :::formule Chaleur latente (changement d’état)
@@ -35,9 +35,9 @@ $$
 
 | Grandeur | Unité SI |
 | --- | --- |
-| $L$ (chaleur latente) | $\\mathrm{J \\cdot kg^{-1}}$ |
+| $L$ (chaleur latente) | $\mathrm{J \cdot kg^{-1}}$ |
 
-$L_v(\\text{eau}) = 2{,}26 \\times 10^{6}\\ \\mathrm{J \\cdot kg^{-1}}$ à $100\\ \\degreeC$ ; $L_f(\\text{eau}) = 3{,}34 \\times 10^{6}\\ \\mathrm{J \\cdot kg^{-1}}$ à $0\\ \\degreeC$.
+$L_v(\text{eau}) = 2{,}26 \times 10^{6}\ \mathrm{J \cdot kg^{-1}}$ à $100\ \degreeC$ ; $L_f(\text{eau}) = 3{,}34 \times 10^{6}\ \mathrm{J \cdot kg^{-1}}$ à $0\ \degreeC$.
 :::
 
 :::formule Équation de calorimétrie
@@ -56,25 +56,25 @@ $$
 
 ## Méthode express
 
-1. Convertir en SI : $m$ en $\\mathrm{kg}$, $T$ en $\\degreeC$ (ou $\\mathrm{K}$), $\\Delta T = T_f - T_i$.
-2. Chaleur sensible : $Q = mc\\Delta T$ ; changement d’état : $Q = mL$ (pas de $\\Delta T$ pendant le palier).
-3. Calorimétrie : écrire $Q_{\\text{cédé}} + Q_{\\text{reçu}} = 0$, remplacer, résoudre $T_f$ (ou $m$ ou $c$).
+1. Convertir en SI : $m$ en $\mathrm{kg}$, $T$ en $\degreeC$ (ou $\mathrm{K}$), $\Delta T = T_f - T_i$.
+2. Chaleur sensible : $Q = mc\Delta T$ ; changement d’état : $Q = mL$ (pas de $\Delta T$ pendant le palier).
+3. Calorimétrie : écrire $Q_{\text{cédé}} + Q_{\text{reçu}} = 0$, remplacer, résoudre $T_f$ (ou $m$ ou $c$).
 4. Vérifier le signe : corps chaud → $Q < 0$ ; corps froid → $Q > 0$.
 5. Vérifier que $T_f$ est bien entre les températures initiales.
 
 :::erreur Les erreurs qui coûtent des points
-1. Oublier $\\frac{1}{2}$… non : ici la formule est $mc\\Delta T$ — le piège est d’oublier $\\Delta T$ et d’utiliser $T_f$ seule.
-2. Mélanger $Q = mc\\Delta T$ (variation de $T$) et $Q = mL$ (changement d’état).
+1. Oublier $\frac{1}{2}$… non : ici la formule est $mc\Delta T$ — le piège est d’oublier $\Delta T$ et d’utiliser $T_f$ seule.
+2. Mélanger $Q = mc\Delta T$ (variation de $T$) et $Q = mL$ (changement d’état).
 3. Masse en grammes au lieu de kilogrammes.
 4. Signes inversés dans l’équation de mélange ($T_f$ hors intervalle).
-5. Chaleur latente en $\\mathrm{kJ \\cdot kg^{-1}}$ non convertie en $\\mathrm{J \\cdot kg^{-1}}$.
+5. Chaleur latente en $\mathrm{kJ \cdot kg^{-1}}$ non convertie en $\mathrm{J \cdot kg^{-1}}$.
 :::
 
 ## Vocabulaire
 
-- **Température** : grandeur d’état, mesure de l’agitation thermique ($\\degreeC$, $\\mathrm{K}$).
-- **Chaleur ($Q$)** : énergie échangée par effet thermique ($\\mathrm{J}$).
-- **Capacité massique ($c$)** : énergie pour échauffer $1\\ \\mathrm{kg}$ de $1\\ \\mathrm{K}$.
+- **Température** : grandeur d’état, mesure de l’agitation thermique ($\degreeC$, $\mathrm{K}$).
+- **Chaleur ($Q$)** : énergie échangée par effet thermique ($\mathrm{J}$).
+- **Capacité massique ($c$)** : énergie pour échauffer $1\ \mathrm{kg}$ de $1\ \mathrm{K}$.
 - **Calorimètre** : appareil isolé pour mesurer $Q$ par échange avec l’eau.
 - **Chaleur latente ($L$)** : énergie d’un changement d’état à $T$ constante.
 - **Palier** : plage de température constante pendant une transition.

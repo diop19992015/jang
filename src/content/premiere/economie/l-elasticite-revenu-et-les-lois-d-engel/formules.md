@@ -83,7 +83,6 @@ $$
 $$
 \text{Coefficient alimentation faible} \Longleftrightarrow E_y \text{ élevé} \Longleftrightarrow \text{bien de luxe}
 $$
-:::
 
 ## Méthode des exercices type
 

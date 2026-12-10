@@ -2,7 +2,6 @@
 titre: "Type BAC — La construction européenne : réalités et perspectives"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Décris la chronologie et la carte avant d’analyser les institutions.
   - Dans le bilan, équilibre acquis et limites : le titre du chapitre l’impose.

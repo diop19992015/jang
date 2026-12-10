@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Triangle, quotients et lieu de points
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Le produit scalaire se calcule avec AB⃗ · AC⃗ = Re(z_AB × conj(z_AC)).
   - Pour diviser, multiplie par le conjugué du dénominateur ; pour |z1/z2|, utilise |z1|/|z2|.

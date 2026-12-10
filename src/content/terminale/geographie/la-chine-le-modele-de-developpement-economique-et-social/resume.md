@@ -36,7 +36,7 @@ Le **Parti communiste garde le pouvoir politique** (un seul parti) tandis que l�
 
 :::formule Les succès
 - Croissance d’environ **10 % par an pendant 40 ans**.
-- PIB : de 150 Md $ (1978) à environ **18 000 Md $** (2e mondial).
+- PIB : de 150 Md \$ (1978) à environ **18 000 Md \$** (2e mondial).
 - **800 millions de personnes sorties de la pauvreté**.
 - **1er exportateur** mondial, 1er réseau de TGV, ports parmi les premiers mondiales.
 :::

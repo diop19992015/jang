@@ -7,8 +7,8 @@ demo: false
 
 La fonction $f(x)=x^3$ est dérivable sur $\mathbb{R}$. Quelle est sa fonction dérivée ?
 
-- [ ] $f'(x)=3x$
 - [x] $f'(x)=3x^2$
+- [ ] $f'(x)=3x$
 - [ ] $f'(x)=x^2$
 - [ ] $f'(x)=3x^3$
 
@@ -18,9 +18,9 @@ La fonction $f(x)=x^3$ est dérivable sur $\mathbb{R}$. Quelle est sa fonction d
 
 Soit $f(x)=x^2$. Quelle est l'équation de la tangente à la courbe de $f$ au point d'abscisse $2$ ?
 
+- [x] $y=4x-4$
 - [ ] $y=4x+4$
 - [ ] $y=2x-4$
-- [x] $y=4x-4$
 - [ ] $y=4x$
 
 > Ici $f(2)=4$ et $f'(x)=2x$ donc $f'(2)=4$. La tangente s'écrit $y=f'(2)(x-2)+f(2)=4(x-2)+4=4x-4$.
@@ -29,8 +29,8 @@ Soit $f(x)=x^2$. Quelle est l'équation de la tangente à la courbe de $f$ au po
 
 Sur $\mathbb{R}$, la fonction $f(x)=x^3-3x$ admet :
 
-- [ ] un maximum global en $x=1$
 - [x] un maximum local en $x=-1$ et un minimum local en $x=1$
+- [ ] un maximum global en $x=1$
 - [ ] deux minima locaux
 - [ ] aucun extremum local
 
@@ -42,7 +42,7 @@ Soit $f(x)=x^2+5x$. Quelle est sa fonction dérivée ?
 
 - [ ] $f'(x)=x+5$
 - [ ] $f'(x)=2x+5x$
-- [x] $f'(x)=2x+5$
 - [ ] $f'(x)=x^2+5$
+- [x] $f'(x)=2x+5$
 
 > On dérive terme à terme : $(x^2)'=2x$ et $(5x)'=5$, donc $f'(x)=2x+5$. La dérivation est linéaire : on dérive chaque membre séparément.

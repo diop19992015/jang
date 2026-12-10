@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Théorie HOS et gains à l'échange
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - HOS : relie chaque exportation à un facteur abondant.
   - Utilise la méthode Ricardo si un tableau de coûts est donné.

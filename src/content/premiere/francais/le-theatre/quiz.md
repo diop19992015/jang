@@ -8,9 +8,9 @@ demo: false
 Quelle est l’unité qui limite la durée d’une pièce classique à 24 heures ?
 
 - [ ] L’unité d’action
-- [x] L’unité de temps
 - [ ] L’unité de lieu
 - [ ] La bienséance
+- [x] L’unité de temps
 
 > Les trois unités sont : **action** (une seule intrigue), **temps** (24 heures) et **lieu** (un seul décor). La **bienséance** et la **vraisemblance** sont deux règles supplémentaires, mais ce sont elles qui interdisent la violence en scène.
 
@@ -41,8 +41,8 @@ Quelle affirmation correspond au drame romantique ?
 Dans le théâtre africain, quelle caractéristique est la plus fréquente au programme ?
 
 - [ ] L’absence totale de dialogues
-- [x] La marque de l’oralité : chants, proverbes, participation du public
 - [ ] Le respect obligatoire des unités classiques
 - [ ] Des personnages exclusivement rois et reines
+- [x] La marque de l’oralité : chants, proverbes, participation du public
 
 > Le théâtre africain mêle les formes traditionnelles (contes, masques, griots) à la scène écrite : l’**oralité** en est la signature, ainsi qu’une forte dimension de **critique sociale** (colonisation, pouvoir). Césaire et Soyinka en sont les grands repères.

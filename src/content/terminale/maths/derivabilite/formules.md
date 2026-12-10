@@ -113,9 +113,9 @@ $$
 :::
 
 :::formule Tableau de variations type
-| $x$ | $-\infty$ | $x_1$ | $x_2$ | $+\infty$ |
-| --- | --- | --- | --- | --- |
-| $f'(x)$ | $+$ | $0$ | $-$ | $0$ | $+$ |
+| $x$ | $-\infty$ |  | $x_1$ |  | $x_2$ |  | $+\infty$ |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| $f'(x)$ |  | $+$ | $0$ | $-$ | $0$ | $+$ |  |
 | $f(x)$ | $\cdots$ | $\nearrow$ | $\text{max}$ | $\searrow$ | $\text{min}$ | $\nearrow$ | $\cdots$ |
 :::
 

@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Oxydoréduction ion métallique/métal
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Écris d’abord les deux demi-équations, puis égalise les électrons (PPCM).
   - Oxydant = espèce réduite (capte les e−) ; réducteur = espèce oxydée (cède les e−).

@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Circuits en série et en dérivation
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Dans un circuit, suis le courant depuis le pôle + : partage = dérivation, boucle unique = série.
   - Série : I identique, U = U₁ + U₂. Dérivation : U identique, I = I₁ + I₂.

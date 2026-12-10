@@ -29,8 +29,8 @@ Dans un transfert de noyau (clonage), d’où provient l’ADN du clone ?
 
 Dans la fabrication d’un OGM, quel est le rôle des enzymes de restriction ?
 
-- [ ] Amplifier le gène d’intérêt
 - [x] Couper l’ADN sur une séquence précise pour isoler ou insérer le gène
+- [ ] Amplifier le gène d’intérêt
 - [ ] Traduire l’ADN en protéine
 - [ ] Sélectionner les cellules transformées
 

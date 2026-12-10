@@ -74,7 +74,6 @@ $$
 - la France achète 1 t de riz en payant 4 t de textile ; la produire lui aurait coûté **8 t** → **gain de 4 t**.
 
 **Conclusion :** les deux pays consomment **au-delà** de leur possibilité de production isolée : ce sont les **gains à l'échange**, fondement du libre-échange.
-:::
 
 :::exemple Contre-exemple utile au BAC
 Un pays qui est **le moins efficace pour les deux biens** (12 h et 6 h contre 10 h et 2,5 h) conserve quand même un avantage comparatif sur celui où son **coût d'opportunité** est le plus faible : il doit comparer **ses propres ratios**, pas les niveaux absolus. C'est la leçon de Ricardo.

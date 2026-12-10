@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Satellite géostationnaire et pesanteur
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Pour un géostationnaire, la période est imposée : $T = 24$ h en secondes.
   - Utilise $r^3 = GMT^2/4\pi^2$ avant de calculer l’altitude.

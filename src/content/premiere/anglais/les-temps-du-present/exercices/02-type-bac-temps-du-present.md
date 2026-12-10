@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Les temps du présent
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Repérez le repère de temps avant de choisir la forme.
   - Attention à la 3e personne (-s / has) et aux participes irréguliers.

@@ -2,7 +2,6 @@
 titre: Type BFEM — La guerre froide et la détente
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Pour chaque document, identifie d’abord la date, l’auteur et la nature avant d’expliquer le message.
   - Repère dans la chronologie la place de chaque événement : début, apogée ou fin de la guerre froide.

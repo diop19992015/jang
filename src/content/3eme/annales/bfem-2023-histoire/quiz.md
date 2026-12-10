@@ -7,8 +7,8 @@ demo: false
 
 Parmi ces événements, lequel constitue une cause **externe** de la décolonisation du Sénégal ?
 
-- [ ] La création du BDS par Senghor en 1948
 - [x] L'indépendance du Ghana en 1957
+- [ ] La création du BDS par Senghor en 1948
 - [ ] L'élection de Lamine Guèye député à Paris
 - [ ] La formation du Conseil de gouvernement sénégalais en 1957
 
@@ -19,9 +19,9 @@ Parmi ces événements, lequel constitue une cause **externe** de la décolonisa
 Quelle est la date d'indépendance du Sénégal après l'éclatement de la Fédération du Mali ?
 
 - [ ] Le 20 juin 1960
-- [x] Le 20 août 1960
 - [ ] Le 17 janvier 1959
 - [ ] Le 28 septembre 1958
+- [x] Le 20 août 1960
 
 > La Fédération du Mali devient indépendante le 20 juin 1960, puis éclate : le Sénégal proclame son indépendance le 20 août 1960 et Senghor devient premier président.
 

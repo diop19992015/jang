@@ -2,7 +2,6 @@
 titre: Type BFEM — Résumer et discuter un texte argumentatif
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Compte d’abord les mots de l’énoncé et note les deux limites (résumé / discussion).
   - Repère la thèse, puis un argument par connecteur (en effet, de plus, enfin).

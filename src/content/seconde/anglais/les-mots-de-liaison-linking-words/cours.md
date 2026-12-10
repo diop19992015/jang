@@ -29,6 +29,8 @@ $$
 - ***However**, it was raining.* (en tête de phrase : **virgule après**)
 - *It was raining, **therefore** we stayed at home.* (registre soutenu)
 
+:::
+
 :::erreur Attention
 - ✗ *It was raining **so** we stayed at home.* (en anglais standard : **virgule** avant *so* dans cette tournure)
 - ✗ *However it was raining.* → ✓ ***However, it was raining.***

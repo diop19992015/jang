@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Plan d’étude et résolution graphique
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Le domaine impose $x > 0$ (logarithme) : la parité n’est pas directement applicable, réfléchis à la fonction réciproque ou à la forme de la courbe.
   - Pour la dérivée, écris $f(x) = \ln x + \dfrac{4}{x}$ et dérive terme à terme.

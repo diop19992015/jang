@@ -1,9 +1,8 @@
 ---
-titre: "BAC — Commentaire : la déclaration des droits de l’homme et du citoyen"
+titre: "Sujet type BAC — Commentaire : la déclaration des droits de l’homme et du citoyen"
 description: Sujet d’examen — commentaire historique d’un document sur 1789.
 difficulte: 3
 type: bac
-annee: 2023
 series: L, S1, S2, S3, S4, S5
 ordre: 2
 duree: 45
@@ -12,7 +11,7 @@ demo: false
 
 ## Énoncé
 
-**Sujet d’examen — BAC, série L, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document :** Extrait de la *Déclaration des droits de l’homme et du citoyen*, Assemblée nationale, 26 août 1789.
 

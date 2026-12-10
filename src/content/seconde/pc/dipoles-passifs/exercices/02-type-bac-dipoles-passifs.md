@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Dipôles passifs, loi d’Ohm et association de résistors
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Traite le circuit bloc par bloc : d’abord la dérivation, puis la série.
   - Convertis kΩ en Ω et mA en A avant toute application de la loi d’Ohm.

@@ -2,7 +2,6 @@
 titre: Sujet type BFEM — Le cycle des roches à partir d'un schéma
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Décode chaque flèche du schéma : elle représente un processus, pas une roche.
   - Pense au lien avec la tectonique : la chaleur et la pression viennent de la profondeur.

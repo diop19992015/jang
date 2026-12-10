@@ -2,7 +2,6 @@
 titre: "Type BAC — L’islamisation de l’Afrique occidentale"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Le sujet lui-même donne le plan : introduction, extension, impact.
   - Cite une date par étape et un exemple sénégalais en conclusion.

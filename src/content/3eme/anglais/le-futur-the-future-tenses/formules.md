@@ -12,6 +12,8 @@ $$
 | Interrogatif | **Will** + sujet + base ? | ***Will** she **travel** tomorrow?* |
 | Réponse courte | Yes, … will. / No, … won’t. | *Yes, she will.* |
 
+:::
+
 :::remarque Will est invariable
 *I will, he will, we will* : aucun *-s* ne s’ajoute à la 3e personne, et aucun *-s* ne vient après *will* (*~~will goes~~ → **will go***).
 :::

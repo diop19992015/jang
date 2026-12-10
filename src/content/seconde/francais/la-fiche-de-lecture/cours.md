@@ -41,6 +41,8 @@ Une **fiche de lecture** est une fiche **structurée** qui présente un texte : 
 :::remarque Si vous ne reconnaissez pas le texte
 Vous pouvez quand même être noté : **décrivez** ce que vous voyez (style, thème, genre, époque probable) avec prudence (« sans doute », « vraisemblablement »). L’identification partielle (genre + mouvement) vaut déjà des points.
 
+:::
+
 :::erreur Attention
 Ne **inventez** ni auteur ni titre : une identification fausse coûte plus cher qu’une hypothèse prudente. Séparez bien ce qui est **certain** (indices du texte) de ce qui est **probable** (hypothèse d’auteur).
 :::
@@ -86,6 +88,8 @@ $$
 \text{Personnage} = \text{portrait (ce qu’il est)} + \text{paroles} + \text{actions (ce qu’il fait)}
 $$
 Un personnage se juge autant par ses **actes** que par sa description : dans un extrait, citez **au moins une action et une parole**.
+
+:::
 
 :::methode Caractériser en trois gestes
 1. **Relever** les indices (adjectifs, verbes d’action, répliques).

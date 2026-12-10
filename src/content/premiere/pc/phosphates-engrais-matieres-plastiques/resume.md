@@ -63,6 +63,6 @@ Dose : $\text{Dose (kg/ha)} = \dfrac{\text{besoin en élément (kg/ha)}}{\text{t
 - Un **engrais** se choisit par son élément (N, P, K) et se **dose** par proportionnalité : besoin ÷ teneur.
 - Les **plastiques** sont des polymères pétroliers **non biodégradables** : seule la prévention (réduire, réutiliser, trier, recycler) limite la pollution.
 
-:::conseil Pour le Bac
+:::methode Pour le Bac
 Dans un sujet de connaissances, cite **au moins deux chiffres** (gisement de Taïba, 46 % de N pour l’urée, NPK 12-24-12) et termine par une **ouverture** : agroécologie, plastiques biosourcés, consignes de bouteilles au Sénégal.
 :::

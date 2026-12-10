@@ -1,48 +1,70 @@
 ---
-titre: Quiz — Health, Welfare and Environment — santé et environnement (S et L)
+titre: Quiz — Health, Welfare and Environment
 demo: false
 ---
 
 ## Question
 
-Quelle phrase est correctement construite pour dire « Le prix du riz a augmenté cette année » ?
+Quel mot désigne une maladie précise, comme le paludisme ?
 
-- [ ] The price of rice is risen this year.
-- [x] The price of rice has gone up this year.
-- [ ] The price of rice has went up this year.
-- [ ] The price of rice has rise this year.
+- [x] a disease
+- [ ] a prescription
+- [ ] welfare
+- [ ] a breakthrough
 
-> *To go up* au present perfect se conjugue avec le participe passé **gone** : *has gone up*. *Is risen* confond actif et passif, *went* est le passé simple (non pas le participe passé), *rise* devrait être *risen*.
-
-## Question
-
-Quelle phrase transformée à la voix passive est correcte ?
-
-- [ ] Groundnuts are exporting to Europe.
-- [x] Groundnuts are exported to Europe.
-- [ ] Groundnuts are being export to Europe.
-- [ ] Groundnuts export to Europe.
-
-> Present simple passif : **are + participe passé (V3)** → *are exported*. *Are exporting* est un actif continu, *export* n’est pas le V3.
+> **A disease** est une maladie précise (*malaria is a disease*). *A prescription* est une ordonnance, *welfare* la protection sociale, *a breakthrough* une avancée décisive.
 
 ## Question
 
-Pour conseiller au gouvernement de créer des emplois, quelle phrase emploie le modal de conseil adapté ?
+« You will catch malaria ______ you sleep under a mosquito net. »
 
-- [ ] The government must create jobs if it wants (conseil faible exprimé par obligation).
-- [x] The government should create more jobs.
-- [ ] The government can create more jobs. (capacité, pas conseil)
-- [ ] The government would create more jobs. (conditionnel sans condition)
+- [ ] if
+- [x] unless
+- [ ] because
+- [ ] although
 
-> **Should** exprime le conseil : *The government should create more jobs.* (Le gouvernement devrait créer plus d’emplois.) *Must* est une obligation trop forte pour un conseil, *can* exprime la capacité.
+> **Unless** = *if… not* : tu attraperas le paludisme **à moins de** dormir sous une moustiquaire. Après *unless*, le verbe reste affirmatif.
 
 ## Question
 
-Dans « If the government invests in education, unemployment will fall », quelle structure reconnaît-on ?
+Quelle phrase exprime un reproche sur une action passée ?
 
-- [ ] Une troisième conditionnelle (passé irréel)
-- [x] Une première conditionnelle (condition réelle au futur)
-- [ ] Une deuxième conditionnelle (hypothèse irréelle au présent)
-- [ ] Le zéro conditionnel (vérité générale)
+- [ ] They should vaccinate the child.
+- [x] They should have vaccinated the child.
+- [ ] They had better vaccinate the child.
+- [ ] They must vaccinate the child.
 
-> *If + présent simple, will + base verbale* = première conditionnelle : condition réelle et probable au futur. *Invests* est au présent, *will fall* porte le futur.
+> **Should have + V3** exprime un regret ou un reproche : « Ils auraient dû vacciner l’enfant. » Les autres phrases concernent le présent ou l’avenir.
+
+## Question
+
+Complète : « The more you exercise, ______ you are. »
+
+- [ ] more healthy
+- [x] the healthier
+- [ ] the most healthy
+- [ ] healthier than
+
+> Structure de progression : **the + comparatif…, the + comparatif…** → *the healthier*.
+
+## Question
+
+Que signifie « Plastic bags block the gutters, which leads to flooding » ?
+
+- [ ] Les sachets plastiques protègent les caniveaux des inondations.
+- [x] Les sachets plastiques bouchent les caniveaux, ce qui entraîne des inondations.
+- [ ] Les inondations détruisent les sachets plastiques.
+- [ ] Les caniveaux recyclent les sachets plastiques.
+
+> *To block* = boucher ; *to lead to* = entraîner, conduire à. C’est la structure cause → conséquence attendue en rédaction.
+
+## Question
+
+Quelle expression signifie « garder la forme » ?
+
+- [ ] to fall ill
+- [x] to keep fit
+- [ ] to give up
+- [ ] to look after
+
+> **To keep fit** = garder la forme. *To fall ill* = tomber malade ; *to give up* = abandonner, arrêter ; *to look after* = s’occuper de.

@@ -8,9 +8,9 @@ demo: false
 Que sont les indications « (À part.) » ou « Il se jette à genoux » dans un texte de théâtre ?
 
 - [ ] Des répliques que le personnage prononce
-- [x] Des didascalies : des indications de mise en scène ou de ton, non prononcées par les comédiens
 - [ ] Des titres d’actes
 - [ ] Des commentaires de l’auteur pour le lecteur
+- [x] Des didascalies : des indications de mise en scène ou de ton, non prononcées par les comédiens
 
 > Les **didascalies** sont écrites par l’auteur pour guider le jeu : elles indiquent le geste, le ton, le déplacement. Elles **ne sont pas dites** sur scène. Les répliques, au contraire, sont les paroles prononcées par les personnages.
 
@@ -40,8 +40,8 @@ Dans « ACTE II — SCÈNE 4 », pourquoi la scène change-t-elle ?
 
 Une succession de répliques très courtes qui s’alternent vite s’appelle :
 
-- [ ] Un monologue
 - [x] Une stichomythie
+- [ ] Un monologue
 - [ ] Un aparté
 - [ ] Une didascalie
 

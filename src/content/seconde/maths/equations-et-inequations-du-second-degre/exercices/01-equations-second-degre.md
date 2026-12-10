@@ -78,10 +78,10 @@ Le trinôme se factorise $(x+2)(x-4)$. Comme $a=1>0$, il est négatif ou nul **e
 
 Tableau de signes :
 
-| $x$ | $-\infty$ | $-2$ | $4$ | $+\infty$ |
-| --- | --- | --- | --- | --- |
-| $x+2$ | $-$ | $0$ | $+$ | $+$ |
-| $x-4$ | $-$ | $-$ | $0$ | $+$ |
-| $x^2-2x-8$ | $+$ | $0$ | $-$ | $0$ | $+$ |
+| $x$ | $-\infty$ |  | $-2$ |  | $4$ |  | $+\infty$ |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| $x+2$ |  | $-$ | $0$ | $+$ |  | $+$ |  |
+| $x-4$ |  | $-$ |  | $-$ | $0$ | $+$ |  |
+| $x^2-2x-8$ |  | $+$ | $0$ | $-$ | $0$ | $+$ |  |
 
 La solution de $x^2-2x-8\leq0$ est l’intervalle **fermé** $[-2\,;4]$ (le signe $\leq$ inclut les racines).

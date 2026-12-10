@@ -13,7 +13,7 @@
 | **might** | possibilité faible | *He **might** come.* | Il viendra peut-être. |
 | **should / ought to** | conseil | *You **should** sleep early.* | Tu devrais dormir tôt. |
 | **would** | politesse, conditionnel | ***Would** you help me?* | M’aideriez-vous ? |
-| **had better** | conseil urgent | *You**’d better** hurry.* | Vaut mieux te presser. |
+| **had better** | conseil urgent | *You’d **better** hurry.* | Vaut mieux te presser. |
 | **can’t** | impossibilité | *It **can’t** be true.* | Ce n’est pas possible. |
 :::
 

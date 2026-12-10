@@ -1,9 +1,8 @@
 ---
-titre: "BAC — Les mutations récentes de l’agriculture : analyse de documents"
+titre: "Sujet type BAC — Les mutations récentes de l’agriculture : analyse de documents"
 description: Sujet d’examen — analyse de documents sur la modernisation de l’agriculture tropicale.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Analyse chaque document : nature, message, chiffres clés.
   - Explique les apports ET les limites de chaque mutation.
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** « Avec l’aménagement des Niayes, les maraîchers de l’arrière-pays dakarois produisent désormais deux à trois récoltes par an de tomates et d’oignons, contre une seule culture sèche autrefois. » (d’après le ministère de l’Agriculture)
 

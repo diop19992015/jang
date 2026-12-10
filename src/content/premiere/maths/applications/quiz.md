@@ -8,8 +8,8 @@ demo: false
 Que vaut $f^{-1}(4)$ pour $f(x) = x^2$ définie sur $\mathbb{R}$ ?
 
 - [ ] $2$
-- [x] $\{-2\,;2\}$
 - [ ] $\{4\}$
+- [x] $\{-2\,;2\}$
 - [ ] $\varnothing$
 
 > $f^{-1}(4)$ désigne l'ensemble des antécédents de $4$ : $x^2 = 4$ donne $x = -2$ ou $x = 2$. Donc $f^{-1}(4) = \{-2\,;2\}$ — c'est toujours un ensemble (et non une valeur unique, ce qui montrerait que $f$ n'est pas injective).
@@ -18,8 +18,8 @@ Que vaut $f^{-1}(4)$ pour $f(x) = x^2$ définie sur $\mathbb{R}$ ?
 
 Que signifie « $f : E \to F$ est injective » ?
 
-- [ ] Tout $y \in F$ a un antécédent
 - [x] $f(x) = f(x')$ implique $x = x'$
+- [ ] Tout $y \in F$ a un antécédent
 - [ ] $f$ est bijective
 - [ ] $f(E) = F$
 
@@ -29,8 +29,8 @@ Que signifie « $f : E \to F$ est injective » ?
 
 $f(x) = 3x + 2$ est-elle surjective de $\mathbb{R}$ vers $\mathbb{R}$ ?
 
-- [ ] Non, car $f(0) = 2$ seulement
 - [x] Oui, car $x = \dfrac{y - 2}{3}$ existe pour tout $y \in \mathbb{R}$
+- [ ] Non, car $f(0) = 2$ seulement
 - [ ] Non, car elle n'est pas nulle
 - [ ] Oui, car $f(1) = 5$
 
@@ -41,8 +41,8 @@ $f(x) = 3x + 2$ est-elle surjective de $\mathbb{R}$ vers $\mathbb{R}$ ?
 Si $f(x) = x + 1$ et $g(x) = x^2$, que vaut $(g \circ f)(2)$ ?
 
 - [ ] $5$ — valeur de $(f \circ g)(2)$
-- [x] $9$
 - [ ] $3$
 - [ ] $4$
+- [x] $9$
 
 > $(g \circ f)(2) = g(f(2)) = g(3) = 3^2 = 9$ : on applique $f$ en premier, puis $g$. Attention : $(f \circ g)(2) = f(4) = 5$ est la valeur de l'autre composition — la composition n'est pas commutative.

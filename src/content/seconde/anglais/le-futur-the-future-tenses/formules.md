@@ -24,10 +24,10 @@
 :::formule Comparaison
 | Situation | *will* | *be going to* |
 | --- | --- | --- |
-| Décision à l’instant | *Help! I**’ll** fall!* (réaction) | — |
-| Projet réfléchi | — | *I**’m going to** revise all week.* |
-| Prédiction sans preuve | *I think it**’ll** rain.* | — |
-| Prédiction avec preuve | — | *Look at the clouds! It**’s going to** rain.* |
+| Décision à l’instant | *Help! **I’ll** fall!* (réaction) | — |
+| Projet réfléchi | — | ***I’m going to** revise all week.* |
+| Prédiction sans preuve | *I think **it’ll** rain.* | — |
+| Prédiction avec preuve | — | *Look at the clouds! **It’s going to** rain.* |
 | Promesse | *I **won’t** tell anyone.* | — |
 :::
 

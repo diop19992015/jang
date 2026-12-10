@@ -8,8 +8,8 @@ demo: false
 Qu’est-ce qui distingue une problématique d’une simple reformulation du sujet ?
 
 - [ ] Sa longueur
-- [x] Elle exprime une tension : deux exigences qui se contredisent (si… mais…)
 - [ ] Elle cite un auteur
+- [x] Elle exprime une tension : deux exigences qui se contredisent (si… mais…)
 - [ ] Elle donne la réponse attendue
 
 > La **problématique** met en scène le **conflit** des exigences : « si X alors Y, mais Z : … ? ». Reformuler (« le sujet demande de savoir si… ») ne pose aucun problème : il n’y a rien à résoudre. La tension appelle le plan dialectique.
@@ -18,8 +18,8 @@ Qu’est-ce qui distingue une problématique d’une simple reformulation du suj
 
 Que doit contenir la partie II d’un plan dialectique ?
 
-- [x] L’objection la plus forte, traitée avec ses raisons, puis la réponse à cette objection
 - [ ] Un second exemple de la thèse
+- [x] L’objection la plus forte, traitée avec ses raisons, puis la réponse à cette objection
 - [ ] La conclusion du devoir
 - [ ] Une liste d’auteurs
 
@@ -40,8 +40,8 @@ Dans une explication de texte, quelle est la première chose à dégager ?
 
 Quel est le rôle d’un connecteur comme « cependant » dans l’explication ?
 
-- [ ] Il sert à conclure le devoir
 - [x] Il signale un tournant (objection ou nuance) : c’est un repère de structure à expliquer
+- [ ] Il sert à conclure le devoir
 - [ ] Il est sans importance pour l’analyse
 - [ ] Il marque une simple addition
 

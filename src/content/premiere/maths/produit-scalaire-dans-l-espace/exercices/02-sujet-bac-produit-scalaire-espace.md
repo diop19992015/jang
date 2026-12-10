@@ -3,7 +3,6 @@ titre: "Sujet type BAC — Produit scalaire dans l'espace"
 description: Sujet d’examen — angle, orthogonalité, distance point-droite et sphère.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Écris la formule du produit scalaire en coordonnées avant tout calcul.
   - Pour un angle droit, choisis les vecteurs qui partent du sommet de l'angle.

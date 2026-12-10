@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Biens, besoins et actes économiques
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Applique les trois critères avant de conclure sur la nature d'un acte.
   - Classe chaque bien par rivalité puis exclusivité.

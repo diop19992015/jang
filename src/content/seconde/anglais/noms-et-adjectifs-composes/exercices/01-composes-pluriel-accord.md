@@ -34,7 +34,7 @@ indices:
 
 ## Solution
 
-**1.** *toothbrushes* — pluriel sur le **2ᵉ élément** : *tooth → teeth* ? Non : ici le premier élément reste *tooth* au singulier, le second devient *brush**es*** (le pluriel porte sur l’élément final).
+**1.** *toothbrushes* — le pluriel porte sur le **dernier élément** : *brush → **brushes***. Le premier élément, qui joue le rôle d’adjectif, reste au singulier : on ne dit pas ~~*teethbrushes*~~.
 
 **2.** *brothers-in-law* — fin en *-in-law* (préposition) → pluriel sur le **1ᵉʳ** élément.
 

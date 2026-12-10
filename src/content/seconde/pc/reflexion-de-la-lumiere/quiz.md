@@ -19,9 +19,9 @@ Un rayon lumineux frappe un miroir avec un angle d’incidence $i = 40°$ (mesur
 Un rayon arrive à $25°$ de la **surface** d’un miroir. Quel est l’angle de réflexion (par rapport à la normale) ?
 
 - [ ] $25°$
-- [x] $i = 90° - 25° = 65°$, donc $r = 65°$
 - [ ] $115°$
 - [ ] $12{,}5°$
+- [x] $i = 90° - 25° = 65°$, donc $r = 65°$
 
 > L’angle d’incidence se mesure par rapport à la **normale** : $i = 90° - 25° = 65°$. Comme $r = i$, le rayon réfléchi part à $65°$ de la normale. Confondre surface et normale est l’erreur classique.
 
@@ -30,8 +30,8 @@ Un rayon arrive à $25°$ de la **surface** d’un miroir. Quel est l’angle de
 Quelle différence entre réflexion spéculaire et réflexion diffuse ?
 
 - [ ] La spéculaire n’obéit pas aux lois de la réflexion
-- [x] Spéculaire : surface lisse, rayons réfléchis parallèles (image nette) ; diffuse : surface rugueuse, lumière dans toutes les directions
 - [ ] La diffuse n’a lieu que sous l’eau
+- [x] Spéculaire : surface lisse, rayons réfléchis parallèles (image nette) ; diffuse : surface rugueuse, lumière dans toutes les directions
 - [ ] Les deux produisent des images nettes
 
 > Les **deux** obéissent à $r = i$ : la différence est la **surface**. Un miroir lisse réfléchit les rayons de façon parallèle (spéculaire → image) ; un mur rugueux les envoie dans toutes les directions (diffuse → objet visible de partout, pas d’image).

@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Commentaire d’un sonnet de la Renaissance
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifiez la forme (sonnet = 14 vers, 2 quatrains + 2 tercets) et les rimes avant tout.
   - Situez l’auteur : Ronsard, Pléiade, imitation de Pétrarque et des Antiques.

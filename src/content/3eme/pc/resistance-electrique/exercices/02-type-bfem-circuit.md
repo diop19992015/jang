@@ -2,7 +2,6 @@
 titre: Sujet type BFEM — Résistance électrique et montage d'un circuit
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Lis d'abord le graphique U = f(I) : prends un point lisible et calcule R = U/I.
   - Pour le fil de cuivre, convertis la section en mm² en m² avant d'utiliser R = ρL/S.

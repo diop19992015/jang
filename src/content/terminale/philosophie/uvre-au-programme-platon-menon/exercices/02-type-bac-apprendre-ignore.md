@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Peut-on apprendre ce qu’on ignore ?
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Situe le *Ménon* (Platon, Socrate et Ménon, l’expérience de l’esclave).
   - Thèse : la question paraît impossible (aporie : savoir / ignorance). Antithèse : pourtant on apprend — preuve de l’expérience de l’esclave.

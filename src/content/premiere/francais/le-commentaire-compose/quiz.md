@@ -7,8 +7,8 @@ demo: false
 
 Quelle est la première étape de la méthode du commentaire composé ?
 
-- [x] Lire le texte deux fois pour en dégager le sujet, le ton et les procédés
 - [ ] Écrire directement l’introduction
+- [x] Lire le texte deux fois pour en dégager le sujet, le ton et les procédés
 - [ ] Compter les vers et les rimes
 - [ ] Copier le plan du corrigé
 
@@ -30,8 +30,8 @@ Que doit contenir l’introduction du commentaire ?
 Quelle est la structure attendue d’un paragraphe de développement ?
 
 - [ ] Citation seule
-- [x] Phrase d’idée, citation, analyse (nommer le procédé + expliquer l’effet), connexion
 - [ ] Résumé de la partie, puis citation
+- [x] Phrase d’idée, citation, analyse (nommer le procédé + expliquer l’effet), connexion
 - [ ] Liste de figures de style sans explication
 
 > Le modèle **PICE** : **I**dée → **C**itation → **A**nalyse → **C**onnexion. L’analyse doit **citer, nommer le procédé et expliquer son effet** : sans effet expliqué, la réponse est incomplète — c’est le critère le plus pénalisé.
@@ -41,8 +41,8 @@ Quelle est la structure attendue d’un paragraphe de développement ?
 Quel est le plan type du commentaire composé ?
 
 - [ ] I. Introduction, II. Développement, III. Conclusion
-- [x] I. Le sujet du texte, II. L’écriture, III. La portée
 - [ ] I. Les figures de style, II. Les temps, III. Le lexique
+- [x] I. Le sujet du texte, II. L’écriture, III. La portée
 - [ ] I. L’auteur, II. L’époque, III. Le lecteur
 
 > Le plan type va du plus concret au plus profond : **le sujet** (thème, énonciation), **l’écriture** (procédés, structure, ton), **la portée** (effet, message, époque). « Introduction / développement / conclusion » n’est pas un plan, c’est la structure du devoir.

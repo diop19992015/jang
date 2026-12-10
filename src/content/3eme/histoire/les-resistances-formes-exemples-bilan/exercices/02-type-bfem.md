@@ -2,7 +2,6 @@
 titre: Type BFEM — Les résistances africaines : formes, exemples et bilan
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Souligne dans chaque document les noms, les dates et les lieux.
   - Pour identifier une forme de résistance, regarde l’action : se battre, négocier, prier, refuser.

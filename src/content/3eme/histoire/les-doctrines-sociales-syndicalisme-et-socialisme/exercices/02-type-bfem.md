@@ -2,7 +2,6 @@
 titre: Type BFEM — Syndicalisme et socialisme
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Dans la dissertation, commence par définir les deux termes du sujet avant de les opposer.
   - Cite systématiquement les dates : 1848, 1884, 1889, 1906.

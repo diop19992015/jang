@@ -8,9 +8,9 @@ demo: false
 Que vaut le produit scalaire $\vec{u} \cdot \vec{v}$ avec $\vec{u}(1\,;\,2\,;\,-1)$ et $\vec{v}(2\,;\,-1\,;\,0)$ ?
 
 - [ ] $3$
-- [x] $0$
 - [ ] $-2$
 - [ ] $1$
+- [x] $0$
 
 > $\vec{u} \cdot \vec{v} = 1 \times 2 + 2 \times (-1) + (-1) \times 0 = 2 - 2 + 0 = 0$. Les deux vecteurs non nuls sont donc orthogonaux.
 
@@ -19,9 +19,9 @@ Que vaut le produit scalaire $\vec{u} \cdot \vec{v}$ avec $\vec{u}(1\,;\,2\,;\,-
 Les points $P(2\,;\,0\,;\,0)$, $Q(0\,;\,2\,;\,0)$, $R(0\,;\,2\,;\,2)$ forment un triangle :
 
 - [ ] rectangle en $P$
-- [x] rectangle en $Q$
 - [ ] équilatéral
 - [ ] sans angle droit
+- [x] rectangle en $Q$
 
 > On prend les vecteurs partant du sommet $Q$ : $\overrightarrow{QP} = (2\,;\,-2\,;\,0)$ et $\overrightarrow{QR} = (0\,;\,0\,;\,2)$. Leur produit scalaire vaut $0 + 0 + 0 = 0$, donc $(QP) \perp (QR)$ : l'angle droit est bien en $Q$.
 
@@ -30,9 +30,9 @@ Les points $P(2\,;\,0\,;\,0)$, $Q(0\,;\,2\,;\,0)$, $R(0\,;\,2\,;\,2)$ forment un
 Quelle est la norme du vecteur $\vec{w}(1\,;\,2\,;\,2)$ ?
 
 - [ ] $5$
-- [x] $3$
 - [ ] $9$
 - [ ] $\sqrt{5}$
+- [x] $3$
 
 > $\lVert\vec{w}\rVert = \sqrt{1^2 + 2^2 + 2^2} = \sqrt{1 + 4 + 4} = \sqrt{9} = 3$. On additionne les **carrés** des coordonnées, puis on prend la racine.
 

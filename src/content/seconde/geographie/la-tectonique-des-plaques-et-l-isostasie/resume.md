@@ -24,11 +24,17 @@ demo: false
 :::formule Les couches
 **Lithosphère** (rigide, ~100 km) · **asthénosphère** (ductile, ~100-300 km, convection) · noyau externe (liquide) · noyau interne (solide).
 
+:::
+
 :::formule L’isostasie
 Croûte **continentale** : épaisse (~35 km), dense faible (2,7) → **affleure**. Croûte **océanique** : fine (~7 km), dense (3,0) → **immergée**. Érosion ou dépôt = réajustement isostatique.
 
+:::
+
 :::formule Le Sénégal
 Sur le **craton ouest-africain** (plaque stable) : **aucun volcan**, séismes très rares. Risques gérés en coopération **CEDEAO / UA**.
+
+:::
 
 ## Méthode express
 

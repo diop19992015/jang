@@ -2,7 +2,6 @@
 titre: Type BAC — Comparer les décolonisations de l’Inde et du Vietnam
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 = discours d’indépendance : repère la date, le pays et l’idée de liberté citée.
   - Document 2 = principe de Gandhi : repère le mot « non-violence » et son effet politique.

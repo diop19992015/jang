@@ -75,7 +75,7 @@ La **pression** est le poids de l’air au-dessus d’un point, mesuré en **hec
 
 :::formule Des pressions aux vents
 | Situation | Mouvement de l’air | Vent obtenu |
-| --- | --- --- | --- |
+| --- | --- | --- |
 | **Anticyclone** (hautes pressions) | l’air descend, s’étale | temps **stable et sec** |
 | **Dépression** (basses pressions) | l’air monte, se refroidit | **pluies**, perturbations |
 | Entre deux | l’air va du **haut vers le bas** | **vents** (dépression → anticyclone) |

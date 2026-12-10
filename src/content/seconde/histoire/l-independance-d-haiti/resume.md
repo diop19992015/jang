@@ -37,6 +37,8 @@ Grands blancs (planteurs) · petits blancs · **gens de couleur** (affranchis pr
 :::formule L’importance
 Premier **État noir indépendant** · abolition **définitive** de l’esclavage · modèle pour les abolitionnistes et les décolonisations · **cycle atlantique** : 1776 → 1789 → 1791 → 1804 · isolement imposé par les puissances (indemnité de 1825).
 
+:::
+
 ## Méthode express
 
 1. **Situer** : Saint-Domingue, Antilles, colonie française, ~90 % d’esclaves.

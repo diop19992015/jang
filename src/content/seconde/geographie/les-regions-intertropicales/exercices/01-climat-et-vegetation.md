@@ -2,7 +2,6 @@
 titre: "Régions intertropicales : climat, végétation et potentialités"
 difficulte: 1
 type: entrainement
-annee: 2024
 indices:
   - Équatorial = pluies toute l’année, forêt ; tropical = une saison sèche, savane.
   - Au Sénégal : soudanien (riz), soudano-sahélien (arachide), sahélien (transhumance).

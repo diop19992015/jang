@@ -9,8 +9,8 @@ Quelle est la formule générale des alcynes ?
 
 - [ ] $\text{C}_n\text{H}_{2n+2}$
 - [ ] $\text{C}_n\text{H}_{2n}$
-- [x] $\text{C}_n\text{H}_{2n-2}$
 - [ ] $\text{C}_n\text{H}_{2n+1}$
+- [x] $\text{C}_n\text{H}_{2n-2}$
 
 > Les alcènes sont $\text{C}_n\text{H}_{2n}$ : les alcynes, qui possèdent une triple liaison, ont deux hydrogènes de moins : $\text{C}_n\text{H}_{2n-2}$.
 
@@ -30,8 +30,8 @@ On brûle 5,4 g d'aluminium ($M$ = 27 g/mol) selon $4\text{Al}+3\text{O}_2\right
 Un solide de 200 g est suspendu à un fil. Quelle est l'intensité de la tension du fil ($g = 10$ N/kg) ?
 
 - [ ] 0,2 N
-- [ ] 20 N
 - [x] 2 N
+- [ ] 20 N
 - [ ] 200 N
 
 > À l'équilibre $T=P=m\times g=0{,}2\times10=2$ N (il faut convertir 200 g en 0,2 kg).

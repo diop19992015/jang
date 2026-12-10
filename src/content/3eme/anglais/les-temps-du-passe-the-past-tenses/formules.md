@@ -10,6 +10,8 @@ $$
 | I / he / she / it | worked | did not (didn’t) work | Did he work? |
 | you / we / they | played | did not (didn’t) play | Did they play? |
 
+:::
+
 :::remarque La règle du did
 *Did* porte déjà le passé : après *did / didn’t*, le verbe redevient **toujours à la base verbale**.
 - ✗ *Did you went?* → ✓ ***Did you go?***
@@ -64,7 +66,6 @@ Si le *y* est précédé d’une voyelle, il ne change pas : *play → played*, 
 | get | got | gotten | a obtenu |
 | feel | felt | felt | a senti |
 | stand | stood | stood | s’est tenu debout |
-:::
 
 ## Prétérit continu — conjugaison
 

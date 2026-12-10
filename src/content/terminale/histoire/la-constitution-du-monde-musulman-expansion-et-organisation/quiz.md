@@ -7,8 +7,8 @@ demo: false
 
 Quelle est la bonne chronologie des dynasties ?
 
-- [ ] Abbassides → omayyades → ottomans
 - [x] Omayyades (661-750, Damas) → abbassides (750-1258, Bagdad) → ottomans (1299-1922, Istanbul)
+- [ ] Abbassides → omayyades → ottomans
 - [ ] Ottomans → omayyades → abbassides
 - [ ] Fatimides → ottomans → omayyades
 
@@ -18,8 +18,8 @@ Quelle est la bonne chronologie des dynasties ?
 
 Pourquoi l’expansion musulmane s’arrête-t-elle à Poitiers en 732 ?
 
-- [x] Parce que les armées musulmanes y sont battues par Charles Martel, tandis que Constantinople et Talas tiennent également
 - [ ] Parce que le calife a signé un traité avec le pape
+- [x] Parce que les armées musulmanes y sont battues par Charles Martel, tandis que Constantinople et Talas tiennent également
 - [ ] Parce que l’Espagne avait déjà été conquise
 - [ ] Parce que les populations européennes s’étaient toutes converties à l’islam
 
@@ -30,8 +30,8 @@ Pourquoi l’expansion musulmane s’arrête-t-elle à Poitiers en 732 ?
 Quelle est l’origine du schisme entre sunnites et chiites ?
 
 - [ ] Une différence sur le texte du Coran
-- [x] Un conflit politique sur la succession de Mohamed, dramatisé par le martyre de Hussein à Karbalâ en 680
 - [ ] La conquête de l’Espagne par les chrétiens
+- [x] Un conflit politique sur la succession de Mohamed, dramatisé par le martyre de Hussein à Karbalâ en 680
 - [ ] La destruction de Bagdad par les Mongols
 
 > Après la mort du Prophète (**632**), les sunnites soutiennent l’**élection** du calife, les chiites le droit de la **famille du Prophète** (Ali). Le meurtre de **Hussein à Karbalâ (680)** transforme ce désaccord **politique** en scission durable : le chiisme naît de la succession, pas du texte.

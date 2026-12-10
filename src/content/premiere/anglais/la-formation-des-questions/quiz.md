@@ -18,9 +18,9 @@ Comment transforme-t-on « They play football on Sundays » en question ?
 
 Dans « Could you tell me where he ……… ? », quelle forme convient ?
 
+- [x] lives
 - [ ] does live
 - [ ] do live
-- [x] lives
 - [ ] is living
 
 > C’est une **question indirecte** : après *Could you tell me*, l’anglais garde l’**ordre direct** (sujet + verbe), sans inversion et sans auxiliaire *do*. Le sujet *he* commande le *-s* : ***he lives***. *Could you tell me where does he live ?* est la faute la plus fréquente au BAC.
@@ -40,8 +40,8 @@ Quel *question tag* complète cette phrase : « You have finished your work, …
 
 Quelle est la bonne réponse à « Did she come to school yesterday ? »
 
-- [ ] Yes, she came.
 - [x] Yes, she did.
+- [ ] Yes, she came.
 - [ ] Yes, she does.
 - [ ] Yes, she does come.
 

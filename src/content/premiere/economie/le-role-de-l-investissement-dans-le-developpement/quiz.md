@@ -7,8 +7,8 @@ demo: false
 
 Quelle est la formule du multiplicateur d’investissement ?
 
-- [ ] $k = 1 - pmc$
 - [x] $k = 1 / (1 - pmc) = 1 / pms$
+- [ ] $k = 1 - pmc$
 - [ ] $k = pmc / pms$
 - [ ] $k = \Delta I / \Delta Y$
 
@@ -30,9 +30,9 @@ Si pmc = 0,90, que se passe-t-il pour un investissement de 50 millions ?
 Que dit l’accélérateur ?
 
 - [ ] L’investissement augmente toujours la production
-- [x] C’est la variation de la production qui déclenche l’investissement : $I = v \times \Delta Y$
 - [ ] La production double toujours l’investissement
 - [ ] L’accélérateur est l’inverse du multiplicateur
+- [x] C’est la variation de la production qui déclenche l’investissement : $I = v \times \Delta Y$
 
 > L’**accélérateur** ($I = v \times \Delta Y$) : pour produire **plus**, il faut davantage de capital — donc investir proportionnellement au **surcroît** de production. Quand $Y$ ne bouge plus, l’investissement s’effondre (hors remplacement) : l’accélérateur **amplifie les cycles**.
 
@@ -40,8 +40,8 @@ Que dit l’accélérateur ?
 
 Quelle est la différence entre multiplicateur et accélérateur ?
 
-- [x] Le multiplicateur relie $I$ à $Y$ (investissement → revenu) ; l’accélérateur relie $Y$ à $I$ (revenu → investissement)
 - [ ] Ce sont deux formules identiques
+- [x] Le multiplicateur relie $I$ à $Y$ (investissement → revenu) ; l’accélérateur relie $Y$ à $I$ (revenu → investissement)
 - [ ] Le multiplicateur concerne l’épargne, l’accélérateur la consommation
 - [ ] Le multiplicateur est négatif et l’accélérateur positif
 

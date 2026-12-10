@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Interaction entre objets : la force
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Pour chaque force, identifie les DEUX corps et le type d’action (contact ou à distance).
   - Représente chaque vecteur à partir de son point d’application, avec direction, sens, nom et échelle.

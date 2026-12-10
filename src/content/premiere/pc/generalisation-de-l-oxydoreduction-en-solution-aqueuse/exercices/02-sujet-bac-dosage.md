@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Couples en solution et dosage par oxydoréduction
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Partie A : méthode d’équilibrage en milieu acide, puis vérification des charges.
   - Partie B : tableaux de dosage — mL → L → n → rapport stœchiométrique → résultat.
@@ -11,7 +10,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC scientifique, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** « Le manganèse peut être dosé par réduction du permanganate : en milieu acide sulfurique, le $\mathrm{MnO_4^-}$ est réduit en $\mathrm{Mn^{2+}}$ et l’ion à doser est oxydé. Le permanganate possède une couleur mauve intense qui disparaît pendant la réaction. » (D’après un manuel de chimie analytique.)
 
@@ -82,7 +81,7 @@ $$
 c(\mathrm{Fe^{2+}}) = \frac{1{,}50 \times 10^{-3}}{0{,}0200} = 0{,}0750\ \mathrm{mol\cdot L^{-1}}
 $$
 
-La concentration de la solution de $\mathrm{FeSO_4}$ est donc **0,075 mol·L⁻¹** (le $\mathrm{FeSO_4}$ étant entièrement dissocié en $\mathrm{Fe^{2+}}$). Masse volumique équivalente : $0{,}075 \times 156 = 11{,}7\ \mathrm{g\cdot L^{-1}}$ ($M(\mathrm{FeSO_4}) = 156\ \mathrm{g\cdot mol^{-1}}$).
+La concentration de la solution de $\mathrm{FeSO_4}$ est donc **0,075 mol·L⁻¹** (le $\mathrm{FeSO_4}$ étant entièrement dissocié en $\mathrm{Fe^{2+}}$). Concentration massique correspondante : $0{,}075 \times 152 \approx 11{,}4\ \mathrm{g\cdot L^{-1}}$ (avec $M(\mathrm{FeSO_4}) = 56 + 32 + 4 \times 16 = 152\ \mathrm{g\cdot mol^{-1}}$).
 
 **Partie C**
 

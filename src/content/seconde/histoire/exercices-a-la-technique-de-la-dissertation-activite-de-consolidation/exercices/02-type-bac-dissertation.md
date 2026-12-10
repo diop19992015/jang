@@ -2,7 +2,6 @@
 titre: "Type BAC — Sujet de dissertation : la révolution néolithique"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Souligne le verbe : « expliquez » impose un plan analytique (causes → conséquences).
   - Une idée directrice par partie, appuyée sur un exemple daté.

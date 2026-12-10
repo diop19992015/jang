@@ -63,9 +63,9 @@ Soit $f : E \to F$ :
 
 | Notion | Définition | Équivalent |
 | --- | --- | --- |
-| **Injection** | $f(x) = f(x') \Rightarrow x = x'$ | antécédents **au plus un** : $\|f^{-1}(y)\| \leq 1$ |
-| **Surjection** | $\forall y \in F,\ f^{-1}(y) \neq \varnothing$ | image $= F$ : $\|f^{-1}(y)\| \geq 1$ |
-| **Bijection** | injection **et** surjection | **exactement un** antécédent : $\|f^{-1}(y)\| = 1$ |
+| **Injection** | $f(x) = f(x') \Rightarrow x = x'$ | antécédents **au plus un** : $\vert f^{-1}(y)\vert \leq 1$ |
+| **Surjection** | $\forall y \in F,\ f^{-1}(y) \neq \varnothing$ | image $= F$ : $\vert f^{-1}(y)\vert \geq 1$ |
+| **Bijection** | injection **et** surjection | **exactement un** antécédent : $\vert f^{-1}(y)\vert = 1$ |
 :::
 
 :::methode Démontrer une injection

@@ -2,7 +2,6 @@
 titre: Sujet type BAC — L’art imite-t-il la réalité ?
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Définis « imiter » (représenter en ressemblant) et « réalité » (le tel qu’il est).
   - Thèse : l’art représente le monde (Aristote, le réalisme). Antithèse : l’art transforme ou crée (expressionnisme, art abstrait).

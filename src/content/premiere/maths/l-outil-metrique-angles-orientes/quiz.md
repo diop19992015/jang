@@ -29,8 +29,8 @@ Que vaut $150°$ exprimé en radians ?
 
 Si $\widehat{(OA\,;\,OB)} = \dfrac{\pi}{3}$ et $\widehat{(OB\,;\,OC)} = \dfrac{\pi}{4}$, que vaut $\widehat{(OA\,;\,OC)}$ ?
 
-- [ ] $\dfrac{\pi}{12}$
 - [x] $\dfrac{7\pi}{12} \ [2\pi]$
+- [ ] $\dfrac{\pi}{12}$
 - [ ] $\dfrac{\pi}{7}$
 - [ ] $2\pi$
 
@@ -40,8 +40,8 @@ Si $\widehat{(OA\,;\,OB)} = \dfrac{\pi}{3}$ et $\widehat{(OB\,;\,OC)} = \dfrac{\
 
 Que vaut $\widehat{(AB\,;\,AC)}$ si $\widehat{(AC\,;\,AB)} = \dfrac{3\pi}{5}$ ?
 
-- [ ] $\dfrac{3\pi}{5}$
 - [x] $-\dfrac{3\pi}{5}$
+- [ ] $\dfrac{3\pi}{5}$
 - [ ] $\dfrac{7\pi}{5}$
 - [ ] $0$
 

@@ -18,8 +18,8 @@ Qu’est-ce qu’un « trust » ?
 
 Quelle est la caractéristique fondamentale de la bourgeoisie dans le capitalisme industriel ?
 
-- [ ] Elle travaille douze heures par jour dans l’usine
 - [x] Elle possède les moyens de production et vit du profit
+- [ ] Elle travaille douze heures par jour dans l’usine
 - [ ] Elle produit elle-même les marchandises qu’elle vend
 - [ ] Elle est majoritaire dans la population
 
@@ -30,8 +30,8 @@ Quelle est la caractéristique fondamentale de la bourgeoisie dans le capitalism
 Quelle était la durée habituelle de la journée ouvrière vers 1880-1900 ?
 
 - [ ] 8 heures, 5 jours sur 7
-- [ ] 6 heures, avec retraite à 55 ans
 - [x] 12 à 15 heures, 6 jours sur 7
+- [ ] 6 heures, avec retraite à 55 ans
 - [ ] 10 heures, avec assurance chômage
 
 > Avant les lois protectrices (10 heures en France en 1900), l’ouvrier travaille 12 à 15 heures par jour, six jours sur sept, sans retraite ni assurance : aucune protection sociale n’existe encore.
@@ -41,8 +41,8 @@ Quelle était la durée habituelle de la journée ouvrière vers 1880-1900 ?
 Quel phénomène désigne l’afflux de populations dans les villes industrielles ?
 
 - [ ] La concentration des entreprises
-- [ ] Le libre-échange
 - [x] L’urbanisation
+- [ ] Le libre-échange
 - [ ] Le protectionnisme
 
 > L’urbanisation est la croissance des villes provoquée par l’exode rural : les paysans affluent vers les usines. Attention à ne pas la confondre avec la concentration, qui est le regroupement des entreprises.

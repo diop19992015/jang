@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Le reported speech en contexte
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Dans le dialogue, souligne les verbes de report et les temps des paroles avant de transformer.
   - Rapporte chaque phrase en 6 étapes : structure, temps, pronoms, temps locatifs, ordre des mots, say/tell.

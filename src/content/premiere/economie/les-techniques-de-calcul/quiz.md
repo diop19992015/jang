@@ -7,8 +7,8 @@ demo: false
 
 Quelle est la formule juste du taux de croissance ?
 
-- [ ] $T = (V_1 - V_0) / V_1 \times 100$
 - [x] $T = (V_1 - V_0) / V_0 \times 100$
+- [ ] $T = (V_1 - V_0) / V_1 \times 100$
 - [ ] $T = (V_1 + V_0) / V_0 \times 100$
 - [ ] $T = V_1 / V_0 \times 100$
 
@@ -19,9 +19,9 @@ Quelle est la formule juste du taux de croissance ?
 Un taux de +20 % correspond à un coefficient multiplicateur k valant :
 
 - [ ] 0,80
-- [x] 1,20
 - [ ] 120
 - [ ] 20
+- [x] 1,20
 
 > $k = 1 + T/100 = 1 + 20/100 = \mathbf{1{,}20}$ : la valeur finale vaut **1,20 fois** la valeur initiale. Inversement, $T = (k - 1) \times 100$. Pour une baisse de 20 %, $k = 0{,}80$.
 
@@ -40,9 +40,9 @@ De +10 % puis −10 %, quel est le résultat global ?
 
 Un indice des prix vaut 107,5 (base 100). Que signifie-t-il ?
 
-- [x] Les prix ont augmenté de 7,5 % par rapport à la base
 - [ ] Les prix valent 107,5 FCFA
 - [ ] Les prix ont baissé de 7,5 %
+- [x] Les prix ont augmenté de 7,5 % par rapport à la base
 - [ ] L’inflation est de 107,5 %
 
 > $I = 107{,}5$ signifie $T = I - 100 = \mathbf{+7{,}5 \ \%}$ de hausse depuis la période de référence. Le coefficient multiplicateur est $k = 107{,}5/100 = 1{,}075$ : les prix d’aujourd’hui valent 1,075 fois ceux de la base.

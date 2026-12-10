@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Quantités de matière et gaz
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Chaque question suit la chaîne : m ÷ M = n, puis N = n × NA ou V = n × 22,4.
   - Vérifie que le corps est bien un gaz à l'état gazeux avant d'utiliser 22,4 L/mol.

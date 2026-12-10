@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Flux, loi de Lenz et circuit R-L
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Calcule le flux avant de le dériver : $\Phi = BS\cos\theta$ avec $\theta$ mesuré depuis la normale.
   - Pour le sens, décris trois étapes : flux initial, variation, flux induit.

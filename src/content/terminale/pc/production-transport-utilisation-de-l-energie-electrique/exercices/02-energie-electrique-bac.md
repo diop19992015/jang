@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Alternateur, transport et installation domestique
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Sépare les trois parties : production, transport, puis utilisation.
   - Pour l’alternateur, passe de la fréquence à la pulsation : $\omega = 2\pi f$.
@@ -113,15 +112,15 @@ $$
 
 Rendement :
 $$
-\eta = \frac{E_{\text{élec}}}{E_{\text{primaire}}}\times 100 = \frac{2{,}16 \times 10^{12}}{5{,}04 \times 10^{13}} \times 100 = 4{,}3\ \text{%}
+\eta = \frac{E_{\text{élec}}}{E_{\text{primaire}}}\times 100 = \frac{2{,}16 \times 10^{12}}{5{,}04 \times 10^{13}} \times 100 = 4{,}3\ \%
 $$
 
 Ce rendement de 4,3 % est très faible : il traduit de lourdes pertes thermiques (la chaleur non convertie est rejetée). Les centrales modernes atteignent 35 à 45 % — cette question montre l’importance du rendement pour économiser le combustible.
 
 :::methode Ce que le correcteur attend
-- $\omega = 314$ rad·s$^{-1}$, $E_m = NB\\mathcal{S}\\omega$ avec le détail, efficace $/\\sqrt{2}$.
+- $\omega = 314$ rad·s$^{-1}$, $E_m = NB\mathcal{S}\omega$ avec le détail, efficace $/\sqrt{2}$.
 - Les deux cas de transport avec $I = P/U$ et $RI^2$, et le facteur 100 commenté.
 - Le rapport $N_1/N_2 = U_1/U_2$ avec la conclusion sur le type de transformateur.
-- $P_{\\max} = UI$ ; les deux dangers liés aux deux dispositifs (pas d’amalgame).
+- $P_{\max} = UI$ ; les deux dangers liés aux deux dispositifs (pas d’amalgame).
 - Le rendement avec les conversions MWh → J et un commentaire sur l’ordre de grandeur.
 :::

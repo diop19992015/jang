@@ -8,8 +8,8 @@ demo: false
 Quelles sont les énergies qui caractérisent la deuxième révolution industrielle ?
 
 - [ ] Le charbon et la machine à vapeur
-- [x] L'électricité et le pétrole
 - [ ] Le bois et l'énergie hydraulique
+- [x] L'électricité et le pétrole
 - [ ] Le gaz naturel et l'énergie nucléaire
 
 > La deuxième révolution industrielle (à partir de 1870-1880) s'appuie sur l'électricité et le pétrole, avec le moteur à explosion, l'automobile, le téléphone, la chimie et l'acier. Le charbon et la vapeur caractérisent la première.
@@ -41,8 +41,8 @@ Que signifie le sigle AOF et en quelle année a-t-il été créé ?
 Quelle conséquence sociale de la deuxième révolution industrielle est citée dans le corrigé ?
 
 - [ ] La disparition des villes
-- [x] L'exode rural et l'urbanisation
 - [ ] La baisse du nombre d'usines
+- [x] L'exode rural et l'urbanisation
 - [ ] Le retour de la population à la campagne
 
 > Les conséquences sociales sont l'exode rural et l'urbanisation accélérés, la domination de la bourgeoisie d'affaires, les conditions difficiles du prolétariat, puis l'organisation syndicale et les lois sociales.

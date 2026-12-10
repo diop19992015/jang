@@ -78,7 +78,7 @@ $$
 
 :::exemple Comparaison avant/après
 - **Description** : « Le prix de l’arachide a baissé en 1930. » (constat)
-- **Analyse** : « L’effondrement des cours de l’arachide en 1930 — prix divisé par deux — a réduit les revenus des producteurs, déclenché le chômage urbain et contraint l’État à intervenir avec le Codis en 1936 : la dépendance à une monoculture a transformé une crise mondiale en crise locale. » (cause → effets → conséquence politique)
+- **Analyse** : « L’effondrement des cours de l’arachide en 1930 — prix divisé par deux — a réduit les revenus des producteurs, déclenché le chômage urbain et contraint l’État à intervenir (protection de l’arachide coloniale en 1933, Sociétés indigènes de prévoyance) : la dépendance à une monoculture a transformé une crise mondiale en crise locale. » (cause → effets → conséquence politique)
 :::
 
 ## La conclusion

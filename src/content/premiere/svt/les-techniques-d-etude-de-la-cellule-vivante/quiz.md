@@ -7,9 +7,9 @@ demo: false
 
 Quelle est la différence principale entre un microscope optique et un microscope électronique ?
 
-- [x] L’électronique utilise un faisceau d’électrons et atteint une résolution bien supérieure, mais n’observe pas de cellules vivantes
 - [ ] L’électronique donne des images en couleur et observe des cellules vivantes
 - [ ] L’optique grossit plus que l’électronique
+- [x] L’électronique utilise un faisceau d’électrons et atteint une résolution bien supérieure, mais n’observe pas de cellules vivantes
 - [ ] Il n’y a aucune différence, seul le prix change
 
 > Le **microscope électronique** utilise des électrons : résolution ≈ 0,1 nm contre 0,2 µm pour l’**optique**, soit environ 1 000 fois plus fin. En contrepartie, la préparation est fixée, déshydratée et observée sous vide : **aucune cellule vivante**.

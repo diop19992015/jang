@@ -18,6 +18,8 @@ source: https://samacours.com/programmes/terminale/sciences
 :::remarque À quoi ça sert au BAC ?
 Ce chapitre referme la chaîne d’oxydation (alcool → aldéhyde → **acide**) et introduit les **dérivés de l’acide** : une famille de réactions à schémas fixes. Le BAC y puise : la nomenclature **-oïque**, l’ionisation ($Ka$, $pK_a$), la différence entre **estérification** (réversible) et **saponification** (irréversible), et les questions sur les **polymères** (polyesters, polyamides). C’est aussi le chapitre du savon et du textile — des exemples qui parlent aux candidats.
 
+:::
+
 ## Groupe carboxyle et nomenclature
 
 :::definition Acide carboxylique
@@ -67,9 +69,9 @@ Acide éthanoïque : $pK_a = 4{,}75$ ($K_a = 1{,}8 \times 10^{-5}$) → $pH$ d�
 :::formule Réactions acido-basiques
 | Réactif | Produit | Utilité |
 | --- | --- | --- |
-| $Na$ | sel carboxylate + $H_2\\uparrow$ | test |
+| $Na$ | sel carboxylate + $H_2\uparrow$ | test |
 | $NaOH$ | sel + $H_2O$ (neutrisation) | dosage |
-| $NaHCO_3$ | sel + $H_2O$ + $CO_2\\uparrow$ | **test différentiel** |
+| $NaHCO_3$ | sel + $H_2O$ + $CO_2\uparrow$ | **test différentiel** |
 | $NH_3$ | sel d’ammonium puis amide (chauffage) | préparation |
 
 $$
@@ -85,8 +87,8 @@ Les sels $RCOO^-Na^+$ sont les formes **déprotonées** des acides : bien plus s
 
 :::methode Calculer le pH d’un acide faible
 1. Écrire l’ionisation ; poser $x = [H^+]$.
-2. Si $K_a \\ll C_0$ : $[RCOOH]_{\\text{éq}} \\approx C_0$ et $x \\approx \\sqrt{K_a C_0}$.
-3. $pH = -\\log x$ ; vérifier $x \\ll C_0$.
+2. Si $K_a \ll C_0$ : $[RCOOH]_{\text{éq}} \approx C_0$ et $x \approx \sqrt{K_a C_0}$.
+3. $pH = -\log x$ ; vérifier $x \ll C_0$.
 4. Si $K_a$ n’est pas négligeable devant $C_0$ : résoudre $x^2/(C_0 - x) = K_a$.
 :::
 
@@ -116,7 +118,7 @@ Plus le groupe $Z$ est **éjecteur d’électrons**, plus le dérivé est réact
 | --- | --- | --- |
 | $RCOCl$ | $RCOOH + SOCl_2$ (ou $PCl_5$) | $RCOCl + H_2O \rightarrow RCOOH + HCl$ |
 | Ester | estérification (acide + alcool) | saponification |
-| Amide | ester + $NH_3$, chauffage | acide ou base + $\\Delta$ → acide + $NH_4^+$ |
+| Amide | ester + $NH_3$, chauffage | acide ou base + $\Delta$ → acide + $NH_4^+$ |
 :::
 
 :::remarque Le chlorure d’acyle, le plus utile au BAC
@@ -195,7 +197,7 @@ Les polyesters et polyamides sont **non biodégradables** : leur accumulation po
 ## Ce qu’il faut retenir
 
 - Acide carboxylique : $-COOH$, suffixe **-oïque** (éthanoïque = acétique).
-- Acide **faible** : $RCOOH \rightleftharpoons RCOO^- + H^+$ ; $K_a$, $pK_a$ ; test au $NaHCO_3$ ($CO_2\\uparrow$).
+- Acide **faible** : $RCOOH \rightleftharpoons RCOO^- + H^+$ ; $K_a$, $pK_a$ ; test au $NaHCO_3$ ($CO_2\uparrow$).
 - Dérivés : chlorure d’acyle, anhydride, ester, amide ; réactivité décroissante dans cet ordre.
 - Estérification : réversible, catalyse $H_2SO_4$, ester + eau.
 - Saponification : ester + $NaOH$ → sel carboxylate (savon) + alcool, **irréversible**.

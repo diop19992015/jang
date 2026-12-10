@@ -8,9 +8,9 @@ demo: false
 Quel relief domine le sud de l’Europe ?
 
 - [ ] Les plaines basses
-- [x] Les montagnes récentes : Alpes, Pyrénées, Apennins et Carpates
 - [ ] Le bouclier scandinave
 - [ ] Les steppes russes
+- [x] Les montagnes récentes : Alpes, Pyrénées, Apennins et Carpates
 
 > Le sud européen est la bordure de l’orogénèse alpine : plissements récents, altitudes élevées (Mont-Blanc à 4 807 m), séismes. Le nord, lui, repose sur un socle ancien.
 
@@ -18,8 +18,8 @@ Quel relief domine le sud de l’Europe ?
 
 Pourquoi la plaine d’Europe du Nord est-elle très peuplée ?
 
-- [x] Parce que le climat tempéré, les sols fertiles, l’histoire industrielle et les villes y sont favorables
 - [ ] Parce qu’elle est très montagneuse
+- [x] Parce que le climat tempéré, les sols fertiles, l’histoire industrielle et les villes y sont favorables
 - [ ] Parce qu’elle est gelée toute l’année
 - [ ] Parce qu’aucune ville ne s’y trouve
 
@@ -30,8 +30,8 @@ Pourquoi la plaine d’Europe du Nord est-elle très peuplée ?
 Quel climat permet l’olivier et la vigne en Europe ?
 
 - [ ] L’océanique
-- [ ] Le continental
 - [x] Le méditerranéen
+- [ ] Le continental
 - [ ] Le subarctique
 
 > Le climat méditerranéen, au sud du continent, se caractérise par des étés secs et chauds et des hivers doux : il est adapté à la viticulture, à l’oléiculture et aux agrumes.

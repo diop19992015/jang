@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Circuit, montages et intensités
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Trace mentalement le parcours du courant à partir de la borne positive de la pile.
   - Distingue série (un chemin) et dérivation (deux points communs) avant de poser les relations.

@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Système de deux blocs et poulie
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Traite d’abord le système global pour obtenir l’accélération.
   - La tension est une force interne du système global : elle n’y figure pas.

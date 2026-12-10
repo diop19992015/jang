@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Optimisation d'une aire
 difficulte: 3
 type: bac
-annee: 2024
 demo: false
 indices:
   - Exprime l'aire du rectangle en fonction de la position du point sur l'axe.

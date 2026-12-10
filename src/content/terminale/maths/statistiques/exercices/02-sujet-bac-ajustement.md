@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Ajustement linéaire et corrélation
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Trace le nuage de points avant tout calcul : il donne le sens de la réponse attendue.
   - Remplis le tableau de synthèse (x_i − x̄, y_i − ȳ, carrés, produit) puis somme les colonnes.

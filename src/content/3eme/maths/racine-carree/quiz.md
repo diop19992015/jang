@@ -8,9 +8,9 @@ demo: false
 Que vaut $\sqrt{144}$ ?
 
 - [ ] $-12$
-- [x] $12$
 - [ ] $144$
 - [ ] $1{,}2$
+- [x] $12$
 
 > $\sqrt{144}$ désigne le nombre positif dont le carré vaut $144$. Or $12^2 = 144$, donc $\sqrt{144} = 12$. L’écriture $\sqrt{\phantom{x}}$ donne toujours un résultat positif ou nul.
 
@@ -19,8 +19,8 @@ Que vaut $\sqrt{144}$ ?
 Quelle est la forme simplifiée de $\sqrt{75}$ ?
 
 - [ ] $25\sqrt{3}$
-- [ ] $5\sqrt{5}$
 - [x] $5\sqrt{3}$
+- [ ] $5\sqrt{5}$
 - [ ] $3\sqrt{5}$
 
 > On décompose $75 = 25 \times 3$, et $25$ est un carré parfait : $\sqrt{75} = \sqrt{25} \times \sqrt{3} = 5\sqrt{3}$. Vérification : $(5\sqrt{3})^2 = 25 \times 3 = 75$.
@@ -30,8 +30,8 @@ Quelle est la forme simplifiée de $\sqrt{75}$ ?
 Combien de solutions a l’équation $x^2 = 49$ ?
 
 - [ ] Une seule : $x = 7$
-- [ ] Aucune
 - [x] Deux : $x = 7$ ou $x = -7$
+- [ ] Aucune
 - [ ] Quatre
 
 > Un carré égal à $49$ peut provenir de $7$ ou de $-7$, car $7^2 = 49$ et $(-7)^2 = 49$. Il faut donc toujours donner les **deux** solutions opposées.

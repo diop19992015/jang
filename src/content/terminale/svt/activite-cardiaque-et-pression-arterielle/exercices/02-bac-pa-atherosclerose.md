@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Régulation de la pression artérielle et athérosclérose
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : décrivez la boucle de rétroaction avec les mots mesure, comparaison, correction.
   - Document 2 : identifiez la structure lésée et le facteur de risque.

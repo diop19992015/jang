@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Les articles en contexte
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Dans le texte, note la première et la deuxième mention de chaque chose pour choisir entre a/an et the.
   - Les pays, langues et jeux prennent l’article zéro : vérifie chaque nom propre.

@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Réfraction, angle limite et dispersion
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Écris les indices des deux milieux et vérifie le repère des angles (normale, pas surface).
   - Applique n₁ sin i₁ = n₂ sin i₂, puis vérifie le sens : vers un milieu plus réfringent, i diminue.

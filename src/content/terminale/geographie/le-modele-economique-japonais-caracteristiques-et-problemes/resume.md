@@ -10,7 +10,7 @@ demo: false
 ## L’essentiel du chapitre
 
 :::formule Le Japon en un coup d’œil
-- **4e économie mondiale** : PIB ≈ 4 200 milliards $, PIB/habitant ≈ 34 000 $.
+- **4e économie mondiale** : PIB ≈ 4 200 milliards \$, PIB/habitant ≈ 34 000 \$.
 - Population : environ **125 millions**, 75 % du territoire en **montagne**.
 - **Très peu de ressources naturelles** : pétrole, gaz, minerais importés.
 - Archipel (Honshu, Hokkaidō, Kyushu, Shikoku), soumis aux **séismes et tsunamis**.

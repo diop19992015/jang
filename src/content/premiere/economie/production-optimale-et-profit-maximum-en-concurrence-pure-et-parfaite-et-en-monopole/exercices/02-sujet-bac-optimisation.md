@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Production optimale, concurrence et monopole
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Remplis le tableau complet : $RT$, profit, $Cm$, $Rmarg$.
   - Repère la production optimale par $Rmarg = Cm$ puis vérifie par le profit maximum.

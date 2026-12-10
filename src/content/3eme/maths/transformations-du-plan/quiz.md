@@ -7,8 +7,8 @@ demo: false
 
 Dans une translation de vecteur $\vec{v}$, quelle est l'image du point $A$ ?
 
-- [ ] Le point $A'$ tel que $OA' = OA$, où $O$ est l’origine
 - [x] Le point $A'$ tel que $\overrightarrow{AA'} = \vec{v}$
+- [ ] Le point $A'$ tel que $OA' = OA$, où $O$ est l’origine
 - [ ] Le point $A$ lui-même, car la translation ne change rien
 - [ ] Le point $A'$ tel que $A$ est le milieu de $[AA']$
 
@@ -30,9 +30,9 @@ Dans la symétrie axiale d’axe $(d)$, quelle propriété vérifie le segment $
 Quelle transformation a pour propriété que le centre $O$ est le milieu de $[MM']$ pour tout point $M$ ?
 
 - [ ] La translation de vecteur $\vec{v}$
+- [x] La symétrie centrale de centre $O$
 - [ ] La rotation de centre $O$ et d’angle $90°$
 - [ ] La symétrie axiale d’axe $(O)$
-- [x] La symétrie centrale de centre $O$
 
 > Dans la symétrie centrale, $O$ est le milieu de $[MM']$ : $M$, $O$, $M'$ sont alignés et $OM' = OM$. C’est aussi la rotation de centre $O$ et d’angle $180°$.
 

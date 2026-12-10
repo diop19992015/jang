@@ -18,10 +18,10 @@ Quelle altitude sépare généralement la plaine du plateau ?
 
 Quel est le point culminant de l’Himalaya ?
 
-- [x] L’Everest, à 8 849 mètres
 - [ ] Le Mont-Blanc, à 4 807 mètres
 - [ ] Le Toubkal, à 4 167 mètres
 - [ ] Le Fouta Djallon, à 1 538 mètres
+- [x] L’Everest, à 8 849 mètres
 
 > L’**Everest** culmine à **8 849 m** dans l’Himalaya, né de la collision entre les plaques indienne et eurasienne — la plus haute montagne du monde.
 
@@ -40,8 +40,8 @@ Pourquoi les hautes montagnes se suivent-elles le long de l’Himalaya et du Pac
 
 Quel rôle joue le Fouta Djallon pour le Sénégal ?
 
-- [x] C’est un château d’eau : ses plateaux captent les pluies et alimentent les fleuves Sénégal, Gambie et Casamance
 - [ ] C’est une dépression qui reçoit tous les sables du Ferlo
+- [x] C’est un château d’eau : ses plateaux captent les pluies et alimentent les fleuves Sénégal, Gambie et Casamance
 - [ ] C’est une plaine littorale utilisée pour le riz
 - [ ] C’est une zone volcanique en activité
 

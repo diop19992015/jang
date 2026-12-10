@@ -1,9 +1,8 @@
 ---
-titre: "BAC — Pyramides des âges et diagrammes triangulaires : sujet d’ouvrage"
+titre: "Sujet type BAC — Pyramides des âges et diagrammes triangulaires : sujet d’ouvrage"
 description: Sujet d’examen — construction et commentaire de pyramides des âges et de diagrammes triangulaires.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Construis le graphique avant de le commenter : les deux sont notés.
   - Chaque interprétation doit s’appuyer sur deux chiffres.
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** Structure par âge du Sénégal et de la France (en % de la population, 2023) :
 

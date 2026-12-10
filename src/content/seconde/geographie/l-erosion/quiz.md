@@ -7,10 +7,10 @@ demo: false
 
 Quelles sont les trois étapes du processus d’érosion ?
 
-- [x] Désagrégation, transport puis dépôt des matériaux
 - [ ] Fusion, refroidissement, cristallisation
 - [ ] Compression, plissement, chevauchement
 - [ ] Évaporation, condensation, précipitation
+- [x] Désagrégation, transport puis dépôt des matériaux
 
 > L’**érosion** décompose la roche (**désagrégation**), déplace les fragments (**transport**) puis les laisse s’accumuler (**dépôt**) : dunes, deltas, plages.
 
@@ -18,8 +18,8 @@ Quelles sont les trois étapes du processus d’érosion ?
 
 Quelle forme est créée par l’érosion fluviale ?
 
-- [x] Une vallée en V
 - [ ] Une vallée en U
+- [x] Une vallée en V
 - [ ] Une dune
 - [ ] Un éboulis
 
@@ -29,8 +29,8 @@ Quelle forme est créée par l’érosion fluviale ?
 
 Quel agent érode principalement le Ferlo, au nord du Sénégal ?
 
-- [x] Le vent, qui modèle les dunes dans un milieu où la végétation a disparu
 - [ ] Les glaciers alpins
+- [x] Le vent, qui modèle les dunes dans un milieu où la végétation a disparu
 - [ ] Les vagues de l’océan Indien
 - [ ] Les rivières de montagne gelées
 
@@ -40,8 +40,8 @@ Quel agent érode principalement le Ferlo, au nord du Sénégal ?
 
 Comment lutter contre l’érosion des sols au Sahel ?
 
-- [x] Par le reboisement, les haies vives et les diguettes, avec le soutien de la CEDEAO et de l’UA
 - [ ] En laissant les sols nus pour mieux observer les dunes
+- [x] Par le reboisement, les haies vives et les diguettes, avec le soutien de la CEDEAO et de l’UA
 - [ ] En supprimant toute agriculture
 - [ ] En construisant des falaises artificielles
 

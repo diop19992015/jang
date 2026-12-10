@@ -56,7 +56,6 @@ $$
 | Centre (soudanien) | saisons marquées | mil, niébé, arachide, poisson | arachide, mil et niébé |
 | Sud (Casamance) | humide | riz, manioc, banane plantain | riziculture, poisson |
 | Littoral | maritime | poisson (sardine, thon, capitaine) | pêche, protéines animales |
-:::
 
 :::remarque Pourquoi varie-t-on ?
 Les cultures possibles dépendent du **climat** et des **sols** ; les ressources en **eau** et en **poisson** complètent l’assiette. Un menu varié (céréale + légumineuse + source animale + fruit) est complet ; un menu monotone expose aux **carences** (protéines, vitamines, fer, iode).

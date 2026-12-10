@@ -143,8 +143,8 @@ Une fonction périodique s’étudie sur **une seule période** : variations, ex
 | --- | --- |
 | $-f(x)$ | symétrie par rapport à l’axe des abscisses |
 | $f(-x)$ | symétrie par rapport à l’axe des ordonnées (si $f$ paire : identique) |
-| $\|f(x)\|$ | les portions sous l’axe sont **repliées** au-dessus |
-| $f(\|x\|)$ | on garde la partie de droite, on la recopie symétriquement à gauche |
+| $\vert f(x)\vert$ | les portions sous l’axe sont **repliées** au-dessus |
+| $f(\vert x\vert)$ | on garde la partie de droite, on la recopie symétriquement à gauche |
 | $\dfrac{1}{f(x)}$ | inversion des valeurs ; les zéros de $f$ deviennent des asymptotes |
 :::
 

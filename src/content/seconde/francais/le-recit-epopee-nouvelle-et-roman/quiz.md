@@ -19,8 +19,8 @@ Dans « Il était une fois une fille qui vivait avec sa belle-mère », où se t
 Qu’est-ce qui distingue principalement la nouvelle du roman ?
 
 - [ ] La présence d’une morale à la fin
-- [ ] Le nombre de personnages, qui est toujours nul dans la nouvelle
 - [x] La nouvelle est brève et concentrée sur un seul fait saillant, le roman est long et multiple
+- [ ] Le nombre de personnages, qui est toujours nul dans la nouvelle
 - [ ] Le roman n’a jamais de narrateur
 
 > La **nouvelle** : récit **court**, **un seul fait saillant**, une chute marquée. Le **roman** : récit **long**, plusieurs intrigues, personnages nombreux. Ce n’est pas seulement la longueur, c’est la concentration sur un fait unique qui distingue la nouvelle.
@@ -29,8 +29,8 @@ Qu’est-ce qui distingue principalement la nouvelle du roman ?
 
 « Elle regardait la mer, les mains posées sur la rambarde. » Quel point de vue ?
 
-- [ ] Omniscient, car on sait ce qu’elle pense
 - [x] Externe, car on voit seulement les gestes, sans accès à ses pensées
+- [ ] Omniscient, car on sait ce qu’elle pense
 - [ ] Narrateur-personnage, car la phrase est à la troisième personne
 - [ ] Interne, car la phrase décrit la mer
 
@@ -41,8 +41,8 @@ Qu’est-ce qui distingue principalement la nouvelle du roman ?
 Quelle est la différence entre situation initiale et situation finale ?
 
 - [ ] La situation initiale est au présent, la finale au passé
-- [x] La situation initiale décrit l’état des lieux avant l’action, la situation finale ce qu’il est devenu après
 - [ ] Il n’y a de situation finale que dans les contes
 - [ ] La situation finale raconte le début de l’histoire suivante
+- [x] La situation initiale décrit l’état des lieux avant l’action, la situation finale ce qu’il est devenu après
 
 > La **situation initiale** est le point de départ, la **situation finale** le résultat du récit. Les comparer permet de dire ce qui a changé : c’est le sens même de l’histoire (la pauvre fille reconnue, le fourbe démasqué…).

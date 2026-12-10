@@ -2,7 +2,6 @@
 titre: Type BFEM — Résolution, mise en équation et inéquation
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Pour la partie A, suis les cinq étapes : développer, regrouper, réduire, diviser, vérifier.
   - Pour la partie B, définis l'inconnue avant de traduire la deuxième phrase de l'énoncé.

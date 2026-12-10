@@ -85,7 +85,6 @@ Côté européen, les « **ultras** » (sections de l’Algérie française) s�
 | Déplacés | Près de **2 millions** d’Algériens dans les camps de regroupement |
 | Européens d’Algérie | **1 million** partent en **1962** (« **pieds-noirs** » et **harkis**) : les harkis (Algériens ayant combattu pour la France) sont abandonnés, souvent assassinés |
 | Torture | Pratiquée par l’armée française, débat public (1957) : traumatisme moral des deux côtés |
-:::
 
 :::erreur Attention
 Ne confonds pas les dates : **18 mars 1962** = accords d’Évian ; **1er juillet 1962** = référendum ; **5 juillet 1962** = indépendance. Et appelle le 1er novembre 1954 l’**insurrection du FLN**, pas la « bataille d’Alger » (1957).

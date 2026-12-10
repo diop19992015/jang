@@ -19,9 +19,9 @@ Quelle phrase est correctement construite pour exprimer une solution future ?
 Pour conseiller les parents, quelle phrase convient ?
 
 - [ ] Parents must to help with homework.
-- [x] Parents should help with homework.
 - [ ] Parents should helping with homework.
 - [ ] Parents are should help with homework.
+- [x] Parents should help with homework.
 
 > **Should** + base verbale exprime le conseil : *should help*. Après un modal, ni *to* ni le gérondif ne sont possibles, et un modal n’est jamais précédé d’un auxiliaire *be*.
 

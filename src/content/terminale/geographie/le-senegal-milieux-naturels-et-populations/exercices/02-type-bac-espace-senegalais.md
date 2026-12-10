@@ -2,7 +2,6 @@
 titre: "Type BAC — Le Sénégal : milieux naturels, populations et organisation de l’espace"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Décris chaque document séparément avant de les relier entre eux.
   - Pour expliquer une densité, combine toujours eau/climat, activités et histoire.

@@ -18,8 +18,8 @@ Quel est le coefficient directeur de l’application affine $y = -4x + 7$ ?
 
 L’application $y = 3x - 5$ est :
 
-- [ ] Décroissante
 - [x] Croissante
+- [ ] Décroissante
 - [ ] Constante
 - [ ] Ni croissante ni décroissante
 
@@ -41,8 +41,8 @@ Pour $y = 2x + 1$, quelle est l’image de $4$ ?
 Un taxi facture $y = 100x + 500$ FCFA pour $x$ kilomètres. Combien coûte une course de $15$ km ?
 
 - [ ] $1500$ FCFA
-- [x] $2000$ FCFA
 - [ ] $500$ FCFA
+- [x] $2000$ FCFA
 - [ ] $100$ FCFA
 
 > On remplace $x$ par $15$ : $y = 100 \times 15 + 500 = 1500 + 500 = 2000$ FCFA. Le terme $500$ est la prise en charge, ajoutée quel que soit le trajet.

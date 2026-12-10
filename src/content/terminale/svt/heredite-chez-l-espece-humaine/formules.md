@@ -48,6 +48,8 @@ Un enfant de groupe **O** ($ii$) a reçu un allèle $i$ de **chaque** parent ; u
 :::remarque Paternité et groupes sanguins
 Les groupes sanguins permettent d’**éliminer** une paternité (un enfant de groupe O est impossible de parents $I^AI^A$ et $I^BI^B$), mais jamais de l’**affirmer** : il faut des **marqueurs génétiques** (microsatellites) pour une preuve formelle.
 
+:::
+
 ## Hérédité liée au sexe
 
 :::formule Tableau de référence — les croisements classiques (gène $a$ du X)

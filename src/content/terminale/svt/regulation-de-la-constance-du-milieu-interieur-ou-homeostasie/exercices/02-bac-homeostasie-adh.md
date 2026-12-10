@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Homéostasie : régulation du pH et de la pression osmotique
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : identifiez capteur, centre, effecteur et effet final.
   - Document 2 : comparez chaque valeur à la norme avant de conclure.

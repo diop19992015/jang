@@ -7,8 +7,8 @@ demo: false
 
 Pour la courbe paramétrée $x = t^2$, $y = t + 1$, quelle est l'équation cartésienne ?
 
-- [ ] $y = x^2 + 1$
 - [x] $y = \sqrt{x} + 1$ avec $x \geq 0$
+- [ ] $y = x^2 + 1$
 - [ ] $x = (y-1)^2$ avec $y \geq 1$
 - [ ] $y = x + 1$
 
@@ -30,8 +30,8 @@ Que signifie $\vec{v}(t) = \vec{0}$ pour une courbe paramétrée ?
 Quelle est l'excentricité d'une ellipse d'équation $\dfrac{x^2}{25} + \dfrac{y^2}{9} = 1$ ?
 
 - [ ] $\dfrac{5}{4}$
-- [x] $\dfrac{4}{5}$
 - [ ] $\dfrac{3}{5}$
+- [x] $\dfrac{4}{5}$
 - [ ] $\dfrac{5}{3}$
 
 > $a^2 = 25$ donc $a = 5$, $b^2 = 9$ donc $b = 3$, d'où $c = \sqrt{25 - 9} = 4$ et $e = \dfrac{c}{a} = \dfrac{4}{5} < 1$ ✓.
@@ -41,8 +41,8 @@ Quelle est l'excentricité d'une ellipse d'équation $\dfrac{x^2}{25} + \dfrac{y
 Quelle propriété caractérise la parabole de foyer $F$ et de directrice $\Delta$ ?
 
 - [ ] $MF + MF' = 2a$
-- [x] $MF = d(M\,;\,\Delta)$
 - [ ] $|MF - MF'| = 2a$
 - [ ] $MF \times d(M\,;\,\Delta) = e$
+- [x] $MF = d(M\,;\,\Delta)$
 
 > La parabole est le cas $e = 1$ : la distance au foyer **égale** la distance à la directrice. La somme constante caractérise l'ellipse et la différence constante l'hyperbole.

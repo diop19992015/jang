@@ -7,8 +7,8 @@ demo: false
 
 Que se passe-t-il si la fréquence de la lumière incidente est inférieure au seuil photoélectrique ?
 
-- [ ] Les électrons sont émis après un délai
 - [x] Aucun électron n’est émis, quelle que soit l’intensité
+- [ ] Les électrons sont émis après un délai
 - [ ] Les électrons sont émis avec une grande énergie
 - [ ] Une intensité suffisante finit par compenser
 
@@ -30,9 +30,9 @@ Que devient l’énergie cinétique maximale des photoélectrons si l’on augme
 Quelle est l’énergie d’un photon de longueur d’onde 620 nm ? ($hc \approx 1240$ eV·nm)
 
 - [ ] 1240 eV
-- [x] 2,0 eV
 - [ ] 0,62 eV
 - [ ] 620 eV
+- [x] 2,0 eV
 
 > $E = hc/\lambda = 1240/620 = 2{,}0$ eV. Plus la longueur d’onde est courte, plus le photon est énergétique.
 
@@ -41,8 +41,8 @@ Quelle est l’énergie d’un photon de longueur d’onde 620 nm ? ($hc \approx
 Que prouve l’existence d’un seuil photoélectrique ?
 
 - [ ] Que la lumière est une onde pure
-- [x] Que l’énergie lumineuse est quantifiée en photons
 - [ ] Que l’intensité est proportionnelle à la fréquence
 - [ ] Que les électrons sont des ondes
+- [x] Que l’énergie lumineuse est quantifiée en photons
 
 > Le seuil montre qu’un seul photon doit fournir toute l’énergie d’arrachement : l’énergie est échangée par quanta de $h\nu$, ce que le modèle ondulatoire classique ne peut pas expliquer.

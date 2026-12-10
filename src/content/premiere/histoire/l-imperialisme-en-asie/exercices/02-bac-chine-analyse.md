@@ -1,8 +1,7 @@
 ---
-titre: "BAC — L’impérialisme en Asie : analyse de documents sur la Chine"
+titre: "Sujet type BAC — L’impérialisme en Asie : analyse de documents sur la Chine"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Le cas de la Chine est exigé par le programme : dates 1842, 1898, 1911.
   - Explique la différence colonie / sphère d’influence.
@@ -11,7 +10,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** « L’Empereur de la Chine accorde aux sujets britanniques le droit de commercer dans cinq ports… Hong Kong est cédée en pleine propriété à la couronne britannique. » (Extrait du traité de Nankin, 29 août 1842.)
 

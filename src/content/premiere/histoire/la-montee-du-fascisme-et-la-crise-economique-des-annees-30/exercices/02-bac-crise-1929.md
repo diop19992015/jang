@@ -1,17 +1,16 @@
 ---
-titre: "BAC — La crise de 1929 et la montée des dictatures : analyse de documents"
+titre: "Sujet type BAC — La crise de 1929 et la montée des dictatures : analyse de documents"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Crise : causes, jeudi noir (24 oct. 1929), conséquences, New Deal (1933).
   - Dictatures : Italie 1922, Allemagne 1933, caractéristiques communes.
-  - Intègre l’impact colonial : arachide du Sénégal, Codis (1936).
+  - Intègre l’impact colonial : arachide du Sénégal, protection de 1933.
 ---
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** « Les cours des actions de la société General Electric chutent de 316 à 8 dollars entre 1929 et 1932 ; des milliers de banques ferment. » (Tableau d’après la bourse de New York.)
 
@@ -55,11 +54,11 @@ Le document C annonce le **New Deal** : dès son investiture le **4 mars 1933**,
 
 **5. Ce que le document D révèle (3 pts).**
 
-Le document D révèle que la crise est **mondiale** : le Sénégal, colonie de l’AOF, est touché par l’**effondrement du prix de l’arachide** (vers 1930), sa spécialisation exportatrice le rendant dépendant du marché mondial. Les paysans voient leurs revenus divisés, le chômage frappe **Dakar** et **Saint-Louis** : les colonies subissent la crise sans avoir les moyens de s’en prémunir. La création du **Codis** en **1936** — office qui rachète l’arachide à prix garanti — montre que l’administration coloniale doit **intervenir** face au marché : la crise dévoile la **dépendance** de l’empire à son métropole et à l’économie libérale mondiale.
+Le document D révèle que la crise est **mondiale** : le Sénégal, colonie de l’AOF, est touché par l’**effondrement du prix de l’arachide** (vers 1930), sa spécialisation exportatrice le rendant dépendant du marché mondial. Les paysans voient leurs revenus divisés, le chômage frappe **Dakar** et **Saint-Louis** : les colonies subissent la crise sans avoir les moyens de s’en prémunir. La protection douanière accordée en **1933** à l’arachide coloniale montre que l’administration coloniale doit **intervenir** face au marché : la crise dévoile la **dépendance** de l’empire à son métropole et à l’économie libérale mondiale.
 
 **6. Synthèse (7 pts).**
 
-La crise de 1929 a transformé l’économie, la société et la politique, en Occident comme dans les colonies. Sur le plan **économique**, le « jeudi noir » du **24 octobre 1929** sanctionne la **surproduction** et la **spéculation** : les cours s’effondrent (General Electric : 316 → 8 dollars), les **banques** font faillite, le **commerce mondial** est divisé par deux en 1932 — le protectionnisme (loi Smoot-Hawley, 1930) achève d’asphyxier les échanges. Sur le plan **social**, le **chômage** atteint 6 millions aux États-Unis et en Allemagne : misère, bidonvilles, discrédit des démocraties. Sur le plan **politique**, deux réponses s’opposent : le **New Deal** de **Roosevelt** (1933), qui invente l’**État-providence** (travaux publics, banques, retraites), et les **dictatures**, qui relancent l’économie par le **réarmement** — **Mussolini** depuis **1922**, **Hitler** chancelier depuis **janvier 1933**. Dans les **colonies**, la crise frappe par les prix : l’**arachide** du Sénégal s’effondre, le chômage touche Dakar, et le **Codis** (1936) tente de soutenir les producteurs. Ainsi, d’une bulle boursière naissent un nouveau rôle de l’État et un ordre mondial qui, vers 1939, bascule vers la guerre.
+La crise de 1929 a transformé l’économie, la société et la politique, en Occident comme dans les colonies. Sur le plan **économique**, le « jeudi noir » du **24 octobre 1929** sanctionne la **surproduction** et la **spéculation** : les cours s’effondrent (General Electric : 316 → 8 dollars), les **banques** font faillite, le **commerce mondial** est divisé par deux en 1932 — le protectionnisme (loi Smoot-Hawley, 1930) achève d’asphyxier les échanges. Sur le plan **social**, le **chômage** atteint 6 millions aux États-Unis et en Allemagne : misère, bidonvilles, discrédit des démocraties. Sur le plan **politique**, deux réponses s’opposent : le **New Deal** de **Roosevelt** (1933), qui invente l’**État-providence** (travaux publics, banques, retraites), et les **dictatures**, qui relancent l’économie par le **réarmement** — **Mussolini** depuis **1922**, **Hitler** chancelier depuis **janvier 1933**. Dans les **colonies**, la crise frappe par les prix : l’**arachide** du Sénégal s’effondre, le chômage touche Dakar, et la protection de l’arachide coloniale (1933) tente de soutenir les producteurs. Ainsi, d’une bulle boursière naissent un nouveau rôle de l’État et un ordre mondial qui, vers 1939, bascule vers la guerre.
 
 :::erreur Les erreurs qui coûtent des points
 1. Confondre **cause** (surproduction, spéculation) et **étincelle** (jeudi noir).

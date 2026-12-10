@@ -35,6 +35,8 @@ demo: false
 :::formule Le cycle atlantique
 **1776** États-Unis → **1789** France → **1791-1804** Haïti. Pour le Sénégal (colonie française) : abolition de **1794**, rétablissement **1802**, abolition définitive **1848**.
 
+:::
+
 ## Méthode express
 
 1. **Situer** : France, 1789, fin de la monarchie absolue.

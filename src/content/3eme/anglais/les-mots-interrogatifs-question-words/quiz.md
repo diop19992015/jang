@@ -18,8 +18,8 @@ Quelle est la bonne question à poser à *« I was born in **1995** »* ?
 
 Quelle phrase indirecte est correcte ?
 
-- [ ] I don’t know where is the school.
 - [x] I don’t know where the school is.
+- [ ] I don’t know where is the school.
 - [ ] I don’t know where the school where is.
 - [ ] I don’t know where is it the school.
 
@@ -30,9 +30,9 @@ Quelle phrase indirecte est correcte ?
 Complétez : ***How ___ students are there in your class?***
 
 - [ ] much
-- [x] many
 - [ ] old
 - [ ] often
+- [x] many
 
 > *How many* + nom **comptable au pluriel** (*students*) pour demander un nombre. *How much* s’emploie avec les noms non comptables ou pour le prix (*How much money?*).
 

@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Solutions basiques et précipitation d’hydroxydes
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Dissociation : cation + OH⁻ × indice ; n(OH⁻) = indice × n(formule).
   - Précipitation : ion métallique + n OH⁻ → M(OH)n(s) avec la bonne charge.

@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Angles et géométrie du cercle
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Convertis systématiquement les angles en radians avant tout calcul de longueur.
   - Utilise le théorème de l'angle inscrit en identifiant bien l'arc soutendu.

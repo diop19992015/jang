@@ -23,6 +23,8 @@
 :::remarque Grossesse extra-utérine
 L’embryon s’implante hors de l’utérus, le plus souvent **dans la trompe** : l’augmentation de volume fait éclater la trompe → douleur brutale, hémorragie interne, urgence vitale. Facteurs : IST, adhérences, contraception intra-utérine. À la naissance d’une telle suspicion, seul l’examen (échographie, dosage de l’HCG) tranche.
 
+:::
+
 ## Les échanges placentaires
 
 :::formule Tableau des transferts
@@ -44,6 +46,8 @@ L’embryon s’implante hors de l’utérus, le plus souvent **dans la trompe**
 
 :::remarque Pourquoi deux artères et une veine ?
 Convention inversée : les **artères ombilicales** emportent le sang **désoxygéné** du fœtus vers le placenta, et la **veine ombilicale** ramène le sang **oxygéné** vers le fœtus. À la naissance, ces vaisseaux se ferment et deviennent les ligaments ombilicaux latéraux et le ligament rond du foie.
+
+:::
 
 ## Les hormones de la grossesse
 
@@ -70,6 +74,8 @@ $$
 - HCG $= 40$ UI/L : début de grossesse très précoce (nidation récente).
 - HCG en **doublement tous les 48 h** : grossesse évolutive.
 - HCG plat ou bas avec retard de règles : évoquer une **grossesse extra-utérine** ou une fausse couche → échographie.
+
+:::
 
 ## La vie intra-utérine
 
@@ -108,6 +114,8 @@ $$
 
 :::erreur Erreur fréquente
 « La progestérone déclenche les contractions. » Faux : la progestérone **freine** les contractions pendant toute la grossesse. À terme, son effet diminue relatif aux **prostaglandines** et à l’**ocytocine**, qui, elles, déclenchent et amplifient le travail.
+
+:::
 
 ## Vocabulaire
 

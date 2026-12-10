@@ -2,7 +2,6 @@
 titre: Type BFEM — Causes et formes de la décolonisation
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Repère d’abord la date et la nature de chaque document.
   - Distingue une cause (pourquoi ?) d’une conséquence (qu’est-ce qui s’ensuit ?).

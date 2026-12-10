@@ -18,8 +18,8 @@ Quelle phrase utilise correctement l’inversion après un adverbe négatif ?
 
 « ……… we arrived when it rained. » Quelle forme convient ?
 
-- [ ] No sooner had
 - [x] Hardly had
+- [ ] No sooner had
 - [ ] Hardly did
 - [ ] No sooner did … that
 
@@ -40,9 +40,9 @@ Dans « They elected him president », quelle est la structure de la phrase ?
 
 Quelle phrase met correctement en relief le sujet ?
 
+- [x] It was Moussa who won the prize.
 - [ ] It was Moussa which won the prize.
 - [ ] It was Moussa won the prize.
-- [x] It was Moussa who won the prize.
 - [ ] It was won the prize by Moussa.
 
 > La phrase clivée utilise ***It is / It was + élément mis en relief + who (personnes) / that (choses)***. Ici le relief porte sur une **personne** → ***who*** : *It was Moussa **who** won the prize* (c’est Moussa qui a gagné le prix).

@@ -5,7 +5,7 @@ series: L, S1, S2, S3, S4, S5
 ordre: 2
 duree: 45
 demo: false
-statut: publie
+statut: brouillon
 objectifs:
   - La réflexion philosophique et la vie sociale
   - L’épistémologie et l’esthétique

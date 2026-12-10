@@ -101,7 +101,7 @@ $\vec{F} \perp \vec{v}$ à chaque instant : la force est toujours perpendiculair
 ## Force sur un conducteur parcouru par un courant
 
 :::formule Force de Laplace sur un fil droit
-Un conducteur de longueur $L`, parcouru par un courant $I$, placé dans un champ magnétique uniforme $\vec{B}$ :
+Un conducteur de longueur $L$, parcouru par un courant $I$, placé dans un champ magnétique uniforme $\vec{B}$ :
 
 $$
 \vec{F} = I\,\vec{L} \wedge \vec{B}, \qquad F = B\,I\,L\,\sin\theta

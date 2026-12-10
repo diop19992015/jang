@@ -81,5 +81,5 @@
 :::
 
 :::remarque Le Sénégal dans la Grande Guerre
-Les **tirailleurs sénégalais** combattent à **Verdun**, au **Fort de Douaumont** (reconquis en octobre 1916) et au **Chemin des Dames**. Le **congrès des tirailleurs de 1921**, tenu à **Dakar**, réclame l’égalité des droits : la guerre a révélé la valeur des soldats coloniaux sans tenir les promesses — moteur du nationalisme sénégalais jusqu’en **1960**.
+Les **tirailleurs sénégalais** combattent à **Verdun**, au **Fort de Douaumont** (reconquis en octobre 1916) et au **Chemin des Dames**. Le **congrès panafricain** de Paris (1919), présidé par Blaise Diagne, réclame des droits pour les Africains : la guerre a révélé la valeur des soldats coloniaux sans tenir les promesses — moteur du nationalisme sénégalais jusqu’en **1960**.
 :::

@@ -2,7 +2,6 @@
 titre: Type BAC — Dissertation sur la culture et l’identité
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Décomposez le sujet : culture / identité / dialogue des cultures.
   - Prévoyez au moins trois citations africaines (Senghor, Césaire, Cabral) et une objection réelle.

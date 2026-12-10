@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Équations, croissances comparées et inégalité
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Pour les équations, ramène les deux membres à la même base ou utilise ln des deux côtés.
   - Pour les limites, applique le classement : logarithme < puissance < exponentielle.

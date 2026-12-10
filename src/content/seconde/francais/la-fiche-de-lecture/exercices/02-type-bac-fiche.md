@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Fiche de lecture
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Suivez strictement les cinq rubriques dans l’ordre demandé par l’énoncé.
   - Appuyez chaque affirmation sur un indice textuel.

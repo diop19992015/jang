@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Les adverbes : formation et fréquence
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Appliquez la règle -ly puis vérifiez les exceptions (good → well, hard, fast, late).
   - Placez la fréquence avant le verbe principal ou devant l’auxiliaire.

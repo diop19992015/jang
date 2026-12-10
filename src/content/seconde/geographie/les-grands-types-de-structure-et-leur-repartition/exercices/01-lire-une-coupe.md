@@ -2,7 +2,6 @@
 titre: "Structures géologiques : plis, failles, massifs et bassins"
 difficulte: 1
 type: entrainement
-annee: 2024
 indices:
   - Anticlinal = voûte, synclinal = cuvette.
   - Compression → plis/chevauchements ; extension → failles normales.

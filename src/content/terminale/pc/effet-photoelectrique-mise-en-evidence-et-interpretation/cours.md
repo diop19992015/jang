@@ -17,6 +17,8 @@ source: https://samacours.com/programmes/terminale/sciences
 :::remarque À quoi ça sert au BAC ?
 L’effet photoélectrique est la **preuve expérimentale de la quantification de l’énergie** et l’entrée du programme dans le monde de la physique moderne. Le BAC y pose trois questions types : expliquer l’existence d’un **seuil** (fréquence minimale), écrire la **relation d’Einstein** $E_c = h\nu - W$ et interpréter le rôle de l’intensité lumineuse. C’est un chapitre court où les points se prennent par une bonne rédaction et une correcte unité ($h = 6{,}63 \times 10^{-34}$ J·s).
 
+:::
+
 ## Mise en évidence de l’effet photoélectrique
 
 :::definition Effet photoélectrique

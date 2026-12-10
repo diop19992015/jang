@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Étude de $x^2 e^{-x}$ et équations exponentielles
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Dérive avec la règle du produit en posant u = x² et v = e^{-x}, puis factorise par e^{-x} et par x.
   - Le maximum vaut 4/e² : compare-le à 1 pour traiter f(x) = 1, puis à 1/2 pour f(x) = 1/2.

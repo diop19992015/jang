@@ -8,8 +8,8 @@ demo: false
 Comment calcule-t-on la balance commerciale ?
 
 - [ ] Exportations + importations de services
-- [x] Exportations − importations de biens
 - [ ] Importations − exportations de biens
+- [x] Exportations − importations de biens
 - [ ] Transferts + revenus primaires
 
 > La **balance commerciale** porte uniquement sur les **marchandises** : $BC = X - M$. Elle est positive (**excédent**) si le pays exporte plus qu'il n'importe, négative (**déficit**) dans le cas contraire.
@@ -18,8 +18,8 @@ Comment calcule-t-on la balance commerciale ?
 
 Qu'ajoute le solde des opérations courantes à la balance commerciale ?
 
-- [ ] Les réserves de change et les emprunts
 - [x] Les services, les revenus primaires et les transferts courants
+- [ ] Les réserves de change et les emprunts
 - [ ] Les seuls investissements directs étrangers
 - [ ] Les erreurs et omissions
 
@@ -29,9 +29,9 @@ Qu'ajoute le solde des opérations courantes à la balance commerciale ?
 
 À quoi sert la balance de base ?
 
-- [x] À mesurer la situation extérieure hors capitaux à court terme instables
 - [ ] À calculer le PIB du pays
 - [ ] À compter les exportations de services
+- [x] À mesurer la situation extérieure hors capitaux à court terme instables
 - [ ] À mesurer l'inflation
 
 > La **balance de base** = solde courant + capitaux à **long terme** (IDE, emprunts longs) : elle exclut les capitaux spéculatifs, qui peuvent quitter le pays en quelques heures, pour mesurer le financement **durable**.
@@ -40,8 +40,8 @@ Qu'ajoute le solde des opérations courantes à la balance commerciale ?
 
 La position monétaire extérieure d'un pays se dégrade ($\Delta PME < 0$). Que signifie cela ?
 
-- [x] Le pays utilise ses réserves de change ou s'endette davantage pour financer ses opérations
 - [ ] Son PIB a nécessairement baissé
+- [x] Le pays utilise ses réserves de change ou s'endette davantage pour financer ses opérations
 - [ ] Ses exportations ont augmenté
 - [ ] Son taux de change a forcément doublé
 

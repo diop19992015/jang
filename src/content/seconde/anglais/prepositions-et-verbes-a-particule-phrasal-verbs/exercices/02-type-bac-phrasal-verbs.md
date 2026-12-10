@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Prépositions et phrasal verbs
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Pour chaque vide, identifiez d’abord le mot accompagné : adjectif, nom ou verbe impose sa préposition.
   - Repérez l’indice de temps (jour, période, durée, limite) pour choisir entre in/on/at/for/since/by.

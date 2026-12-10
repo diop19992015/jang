@@ -10,9 +10,9 @@ demo: false
 ## Question
 Quelle est la première étape avant de rédiger un commentaire historique ?
 
-- [x] Lire le document deux fois et repérer l’auteur, la date et le sujet
 - [ ] Écrire immédiatement le plan en trois parties
 - [ ] Recopier le document en entier pour le restituer
+- [x] Lire le document deux fois et repérer l’auteur, la date et le sujet
 - [ ] Chercher des documents complémentaires sur Internet
 
 > Il faut d’abord identifier la nature, l’auteur, la date et la thèse du document : c’est sur cette base que le plan est construit.
@@ -20,8 +20,8 @@ Quelle est la première étape avant de rédiger un commentaire historique ?
 ## Question
 Quelle est la structure type du commentaire historique ?
 
-- [x] Nature et thèse → analyse du contenu → portée et limites
 - [ ] Introduction → développement → conclusion
+- [x] Nature et thèse → analyse du contenu → portée et limites
 - [ ] Résumé du document → avis personnel → citations
 - [ ] Contexte historique → biographie de l’auteur → bibliographie
 
@@ -30,8 +30,8 @@ Quelle est la structure type du commentaire historique ?
 ## Question
 Que signifie « portée et limites » dans la troisième partie ?
 
-- [x] Ce que le document permet d’établir et ce qu’il ne montre pas
 - [ ] La longueur du texte et sa difficulté
+- [x] Ce que le document permet d’établir et ce qu’il ne montre pas
 - [ ] La note obtenue et les remarques du correcteur
 - [ ] Le nombre de citations utilisées dans le commentaire
 

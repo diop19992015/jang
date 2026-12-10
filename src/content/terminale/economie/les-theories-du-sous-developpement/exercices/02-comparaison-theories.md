@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Comparer les théories : Nurkse, Rostow et Prebisch
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Pour chaque théorie : auteur, mécanisme en chaîne, remède.
   - Compare-les sur l'origine du blocage : interne ou externe.
@@ -54,7 +53,7 @@ $$
 $$
 T_{2024} = \frac{95}{1\,150} \times 100 \approx \mathbf{8{,}3}
 $$
-Les termes de l'échange passent de 10 à 8,3, soit une **détérioration d'environ 17 %** : en 2024, une même valeur de phosphate exporté permet d'acheter **17 % de machines en moins** qu'en 2019. Concrètement, pour importer une machine à 1 150 $, il faut exporter $\frac{1\,150}{95} \approx 12{,}1$ tonnes de phosphate au lieu de 10 tonnes : le pays doit **travailler davantage** pour conserver le même niveau d'importation — c'est exactement la thèse de Prebisch.
+Les termes de l'échange passent de 10 à 8,3, soit une **détérioration d'environ 17 %** : en 2024, une même valeur de phosphate exporté permet d'acheter **17 % de machines en moins** qu'en 2019. Concrètement, pour importer une machine à 1 150 \$, il faut exporter $\frac{1\,150}{95} \approx 12{,}1$ tonnes de phosphate au lieu de 10 tonnes : le pays doit **travailler davantage** pour conserver le même niveau d'importation — c'est exactement la thèse de Prebisch.
 
 **5.** **Nurkse** place le blocage **à l'intérieur** : la pauvreté empêche d'épargner et d'investir ; son remède est le **grand push** — investissement massif et coordonné pour enclencher un cercle vertueux. **Prebisch** place le blocage **à l'extérieur** : c'est le **commerce mondial** qui appauvrit les périphéries par la détérioration des termes de l'échange ; son remède est l'**industrialisation**, la **substitution aux importations** et la **diversification** des exportations. Les deux sont complémentaires : une politique adaptée combine **a) accroître l'épargne et l'investissement** (formation, infrastructures, financement), **b) transformer localement** le phosphate et l'arachide pour vendre des produits manufacturés plus stables, et **c) diversifier les marchés et les produits** (agroalimentaire, services, énergies renouvelables) pour ne plus dépendre d'un seul prix mondial.
 

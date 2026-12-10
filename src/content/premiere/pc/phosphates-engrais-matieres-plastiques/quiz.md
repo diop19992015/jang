@@ -7,8 +7,8 @@ demo: false
 
 Un sac d’engrais composé porte la mention **NPK 12-24-12**. Que signifie le nombre 24 ?
 
-- [ ] 24 kg d’azote pour 100 kg d’engrais
 - [x] 24 kg de $\mathrm{P_2O_5}$ (phosphore) pour 100 kg d’engrais
+- [ ] 24 kg d’azote pour 100 kg d’engrais
 - [ ] 24 % de potasse pure dans l’engrais
 - [ ] une dose de 24 g par mètre carré
 
@@ -19,9 +19,9 @@ Un sac d’engrais composé porte la mention **NPK 12-24-12**. Que signifie le n
 Pour apporter 46 kg d’azote à un hectare de mil, on utilise de l’urée (teneur 46 %). Quelle masse d’engrais faut-il ?
 
 - [ ] 46 kg, car l’urée est déjà pure en azote
-- [x] 100 kg, car $\dfrac{46}{0{,}46} = 100$ kg
 - [ ] 21 kg, car $46 \times 0{,}46 \approx 21$ kg
 - [ ] 460 kg, car on divise par 10
+- [x] 100 kg, car $\dfrac{46}{0{,}46} = 100$ kg
 
 > Le dosage est une **proportionnalité** : masse d’engrais = masse d’élément ÷ teneur. Avec l’urée à 46 % (soit 0,46 en fraction) : $\dfrac{46}{0{,}46} = 100$ kg d’engrais pour 46 kg d’azote. On vérifie : $100 \times 0{,}46 = 46$ kg.
 

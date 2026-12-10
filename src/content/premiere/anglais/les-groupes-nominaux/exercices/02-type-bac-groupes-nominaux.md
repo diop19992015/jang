@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Les groupes nominaux
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Repérez le nom principal avant de choisir l’article et le pluriel.
   - Classez le nom : dénombrable (a/the/s) ou indénombrable (some, a piece of).

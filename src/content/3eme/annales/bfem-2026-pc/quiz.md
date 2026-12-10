@@ -20,8 +20,8 @@ Une résistance augmente dans un circuit alimenté par une tension constante. Qu
 
 - [ ] Elle augmente.
 - [ ] Elle ne change pas.
-- [x] Elle diminue.
 - [ ] Elle devient nulle.
+- [x] Elle diminue.
 
 > D'après la loi d'Ohm, $I = U/R$ : si $R$ augmente et que $U$ reste constant, le quotient diminue. Les autres options contredisent la relation directe $I = U/R$.
 
@@ -42,7 +42,7 @@ Une pile délivre 180 C. Combien d'électrons correspond cela environ ?
 
 - [ ] $1{,}6 \times 10^{-19}$ électrons
 - [ ] 180 électrons
-- [x] $1{,}1 \times 10^{21}$ électrons
 - [ ] $1{,}1 \times 10^{17}$ électrons
+- [x] $1{,}1 \times 10^{21}$ électrons
 
 > On divise la charge par l'électron : $n_e = Q/e = 180/(1{,}6\times10^{-19}) = 1{,}125\times10^{21}$. $1{,}6\times10^{-19}$ C est la charge d'un seul électron, et 180 électrons ne transporteraient que $2{,}88\times10^{-17}$ C.

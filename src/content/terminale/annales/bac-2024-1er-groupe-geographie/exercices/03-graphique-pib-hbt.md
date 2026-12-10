@@ -50,7 +50,7 @@ indices:
 
 **Étape 3 — l'interprétation.**
 
-- **Décrire :** le PIB/hbt va de 24 509 $ (Portugal) à 99 705 $ (Irlande), soit un rapport de **4,1** ; le chômage va de 3,6 % (Pays-Bas) à 8,1 % (Italie).
+- **Décrire :** le PIB/hbt va de 24 509 \$ (Portugal) à 99 705 \$ (Irlande), soit un rapport de **4,1** ; le chômage va de 3,6 % (Pays-Bas) à 8,1 % (Italie).
 - **Comparer :** les trois pays les plus riches (Irlande, Pays-Bas, Finlande) ont un chômage plus faible que l'Italie et le Portugal, mais la Finlande (53 530 $) cumule un chômage élevé (7,2 %) : la corrélation n'est pas parfaite.
 - **Expliquer :** l'Irlande est une économie ouverte qui abrite les sièges de multinationales (pharmacie, numérique) : son PIB/hbt est artificiellement gonflé par les profits des firmes étrangères, alors que sa population est la plus faible des cinq. Le Portugal, pays le moins riche de l'échantillon, a connu un chômage structurel plus élevé.
 - **Conclure :** l'Europe occidentale elle-même présente des **disparités** : l'intégration européenne n'efface pas les écarts de niveau de vie, et un PIB/hbt élevé ne garantit pas l'emploi pour tous.

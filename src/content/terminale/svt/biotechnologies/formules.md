@@ -16,6 +16,8 @@
 :::remarque Le point de rupture
 Les techniques **anciennes** utilisent le vivant **sans altérer son génome** ; les techniques **modernes** **modifient l’ADN** ou utilisent les cellules en dehors de l’organisme. Toutes reposent sur les mêmes propriétés du vivant : **mitose**, **enzymes**, **capacité de différenciation**.
 
+:::
+
 ## La culture in vitro
 
 :::formule Schéma légendé — les étapes
@@ -79,6 +81,8 @@ Les techniques **anciennes** utilisent le vivant **sans altérer son génome** ;
 
 :::erreur Erreur fréquente
 « Le clone est identique au donneur. » Non : l’**ADN mitochondrial** vient de l’ovocyte, l’**épigénèse** et l’**environnement** diffèrent, des mutations interviennent. Le clone est **génétiquement très proche**, pas identique. Et le clonage reproductif est **interdit chez l’homme**.
+
+:::
 
 ## L’ingénierie génétique
 

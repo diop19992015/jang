@@ -64,7 +64,7 @@ L’**érosion** est l’ensemble des processus qui **désagrègent**, **transpo
 :::
 
 :::erreur Attention
-Ne confonds pas **transport** et **dépôt** : le vent qui ** transporte** le sable crée une dune seulement quand il **ralentit** (dépôt). Et une **vallée en V** est fluviale, une **vallée en U** est glaciaire : les confondre coûte des points.
+Ne confonds pas **transport** et **dépôt** : le vent qui **transporte** le sable crée une dune seulement quand il **ralentit** (dépôt). Et une **vallée en V** est fluviale, une **vallée en U** est glaciaire : les confondre coûte des points.
 
 :::
 

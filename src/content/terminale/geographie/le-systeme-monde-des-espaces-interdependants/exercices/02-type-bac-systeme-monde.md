@@ -2,7 +2,6 @@
 titre: "Type BAC — Le système-monde : espaces-blocs et interdépendance"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Décris d’abord les documents (titres, unités, tendance), puis explique.
   - Pour chaque effet, cite le facteur du cours qui le produit.

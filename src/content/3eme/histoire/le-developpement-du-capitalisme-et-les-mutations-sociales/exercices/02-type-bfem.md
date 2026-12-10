@@ -2,7 +2,6 @@
 titre: Type BFEM — Capitalisme et société ouvrière
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Dans la dissertation, distingue bien la dimension économique (concentration) de la dimension sociale (bourgeoisie / ouvriers).
   - Pour l’analyse de documents, repère dans chaque document les mots-clés (trust, journée, salaire).

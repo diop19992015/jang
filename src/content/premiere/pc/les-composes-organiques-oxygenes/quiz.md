@@ -19,9 +19,9 @@ Quelle fonction porte la molécule $\mathrm{CH_3-CH_2-OH}$ ?
 Quelle observation obtient-on avec le réactif de Fehling sur un aldéhyde ?
 
 - [ ] Un dégagement de gaz
-- [x] Un dépôt rouge de $\mathrm{Cu_2O}$ (Fehling positif)
 - [ ] Un trouble blanc
 - [ ] Un virage au vert
+- [x] Un dépôt rouge de $\mathrm{Cu_2O}$ (Fehling positif)
 
 > Le réactif de Fehling (solution bleue de $\mathrm{Cu^{2+}}$) est **réduit** par l’aldéhyde : il se forme un dépôt **rouge** d’oxyde cuivreux $\mathrm{Cu_2O}$. Le test est positif pour les aldéhydes (et les sucres réducteurs), négatif pour les cétones.
 
@@ -30,9 +30,9 @@ Quelle observation obtient-on avec le réactif de Fehling sur un aldéhyde ?
 Un liquide dégage un gaz (incolore, inodore) quand on y plonge un morceau de sodium. Que peut-on en conclure ?
 
 - [ ] C’est forcément un acide
-- [x] La molécule contient un groupe $\mathrm{-OH}$ : c’est un alcool ou un acide carboxylique
 - [ ] C’est un ester
 - [ ] C’est une cétone
+- [x] La molécule contient un groupe $\mathrm{-OH}$ : c’est un alcool ou un acide carboxylique
 
 > Le sodium réagit avec l’hydrogène du groupe $\mathrm{-OH}$ en dégageant du **dihydrogène** $\mathrm{H_2}$. Ce test positif signale un alcool ou un acide ; un autre test (tournesol, eau de chaux) permet de les départager.
 
@@ -40,8 +40,8 @@ Un liquide dégage un gaz (incolore, inodore) quand on y plonge un morceau de so
 
 Quel est l’acide carboxylique de formule brute $\mathrm{C_2H_4O_2}$ ?
 
-- [ ] L’éthanol
 - [x] L’acide éthanoïque $\mathrm{CH_3-COOH}$
+- [ ] L’éthanol
 - [ ] L’éthanal
 - [ ] L’acétate d’éthyle
 

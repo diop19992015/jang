@@ -7,8 +7,8 @@ demo: false
 
 Qu’est-ce qui unit avant tout les musulmans du monde entier ?
 
-- [ ] Un gouvernement mondial dirigé par un calife
 - [x] Des fondements communs : le Coran en arabe, la chahada, les cinq piliers et le hadj
+- [ ] Un gouvernement mondial dirigé par un calife
 - [ ] La langue parlée au quotidien, qui est l’arabe pour tous
 - [ ] Une école juridique unique
 
@@ -18,8 +18,8 @@ Qu’est-ce qui unit avant tout les musulmans du monde entier ?
 
 Quelle est la différence entre sunnites et chiites ?
 
-- [ ] Ils lisent deux Corans différents
 - [x] Un différend sur la succession de Mohamed : les sunnites élient le calife, les chiites suivent la famille du Prophète, dramatisé par Karbalâ (680)
+- [ ] Ils lisent deux Corans différents
 - [ ] Les chiites ne pratiquent pas le hadj
 - [ ] Les sunnites sont en Iran
 
@@ -30,8 +30,8 @@ Quelle est la différence entre sunnites et chiites ?
 Quelle école juridique est majoritaire au Sénégal ?
 
 - [ ] La hanafite
-- [ ] La chaféite
 - [x] La malikite
+- [ ] La chaféite
 - [ ] La hanbalite
 
 > Le Sénégal, comme tout le **Maghreb et l’Afrique de l’Ouest**, suit l’école **malikite**, fondée par **Mâlik ibn Anas** (711-785). Les **hanafites** dominent en Turquie, les **chaféites** en Indonésie, les **hanbalites** en Arabie.
@@ -41,8 +41,8 @@ Quelle école juridique est majoritaire au Sénégal ?
 Que sont la Ligue islamique mondiale et l’OCI ?
 
 - [ ] Deux dynasties médiévales
-- [x] Deux organisations du monde musulman : la Ligue islamique mondiale (1962) et l’OCI (1969), dont le Sénégal est membre fondateur
 - [ ] Deux écoles juridiques sunnites
 - [ ] Deux confréries soufies sénégalaises
+- [x] Deux organisations du monde musulman : la Ligue islamique mondiale (1962) et l’OCI (1969), dont le Sénégal est membre fondateur
 
 > La **Ligue islamique mondiale** (La Mecque, **1962**) rassemble savants et associations ; l’**OCI** (Organisation de la coopération islamique, **1969**) réunit les États (57 membres). Le **Sénégal** en est membre **fondateur** : preuve de son ancrage dans le monde musulman.

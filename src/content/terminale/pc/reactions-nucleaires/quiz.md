@@ -8,9 +8,9 @@ demo: false
 Quelle énergie est libérée par la conversion de 1 u de masse ?
 
 - [ ] 931,5 J
-- [x] 931,5 MeV
 - [ ] 1 MeV
 - [ ] 931,5 kg
+- [x] 931,5 MeV
 
 > $1\ \text{u} = 931{,}5$ MeV/$c^2$ : la disparition d’une unité de masse atomique libère 931,5 MeV, d’après $E = \Delta m\,c^2$.
 
@@ -29,9 +29,9 @@ Que signifie la demi-vie d’un radioisotope ?
 
 Quelle est la principale différence entre fission et fusion ?
 
-- [x] La fission divise des noyaux lourds, la fusion assemble des noyaux légers
 - [ ] La fission assemble des noyaux légers, la fusion divise les noyaux
 - [ ] Les deux sont identiques
+- [x] La fission divise des noyaux lourds, la fusion assemble des noyaux légers
 - [ ] La fusion a lieu à température ambiante
 
 > Fission : ${}^{235}\text{U}$ se scinde en fragments (~200 MeV). Fusion : deutérium + tritium → hélium (17,6 MeV), à plusieurs millions de degrés, comme dans le Soleil.
@@ -41,8 +41,8 @@ Quelle est la principale différence entre fission et fusion ?
 Quelle est la meilleure protection contre un rayonnement $\gamma$ ?
 
 - [ ] Une feuille de papier
-- [x] Une épaisseur de plomb ou de béton
 - [ ] Quelques millimètres d’aluminium
+- [x] Une épaisseur de plomb ou de béton
 - [ ] Aucune protection n’est nécessaire
 
 > Les photons $\gamma$ sont très pénétrants : il faut un écran dense et épais (plomb, béton). Le papier arrête les $\alpha$ et quelques mm d’aluminium les $\beta$.

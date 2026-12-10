@@ -136,7 +136,7 @@ On présente souvent un tableau des énergies :
 | Milieu | 10 | 14 | 98 | 98 | 196 |
 | Sol | 0 | 19,8 | 196 | 0 | 196 |
 
-$E_m reste constant : c’est la vérification expérimentale du principe.
+$E_m$ reste constant : c’est la vérification expérimentale du principe.
 :::
 
 ## La dégradation de l’énergie mécanique

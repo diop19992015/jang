@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Localisation cérébrale et techniques d’exploration
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : comparez le témoin et le patient, lobe par lobe.
   - Document 2 : distinguez structure (IRM) et fonction (IRMf, EEG).

@@ -81,7 +81,7 @@ Les nombreuses fonctions $\mathrm{-OH}$ expliquent l’**hygrométrie** forte du
 ### La laine : une protéine
 
 :::formule Motif de la laine
-La laine est constituée de **kératine**, une protéine dont les acides aminés sont reliés par des **liaisons peptidiques** $\mathrm{-CO{-}NH{-}$.
+La laine est constituée de **kératine**, une protéine dont les acides aminés sont reliés par des **liaisons peptidiques** $\mathrm{-CO{-}NH{-}}$.
 
 Ce sont ces liaisons peptidiques qui donnent l’odeur caractéristique de « cheveu brûlé » lors de la combustion, et qui expliquent que la laine ne fonde pas : elle se dégrade avant de fondre.
 :::

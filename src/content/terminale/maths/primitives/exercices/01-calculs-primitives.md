@@ -12,7 +12,7 @@ indices:
 
 1. Calculer les primitives suivantes sur $\mathbb{R}$ (sauf restriction) :
    - $\displaystyle\int (5x^4 - 3x^2 + 2)\, dx$ ;
-   - $\displaystyle\int \frac{4}{x}\, dx$ sur $]0\,;\\,+\infty[$ ;
+   - $\displaystyle\int \frac{4}{x}\, dx$ sur $]0\,;\,+\infty[$ ;
    - $\displaystyle\int \sin\!\left(\frac{x}{2}\right) dx$ ;
    - $\displaystyle\int \frac{x}{1 + x^2}\, dx$.
 
@@ -34,7 +34,7 @@ $$
 
 Vérification : $(x^5 - x^3 + 2x + K)' = 5x^4 - 3x^2 + 2$ ✓.
 
-- $\displaystyle\int \frac{4}{x}\, dx$ sur $]0\,;\\,+\infty[$ : la primitive de $\dfrac{1}{x}$ est $\ln x$ (ici $x > 0$, la valeur absolue est inutile) :
+- $\displaystyle\int \frac{4}{x}\, dx$ sur $]0\,;\,+\infty[$ : la primitive de $\dfrac{1}{x}$ est $\ln x$ (ici $x > 0$, la valeur absolue est inutile) :
 
 $$
 \int \frac{4}{x}\, dx = 4 \ln x + K.

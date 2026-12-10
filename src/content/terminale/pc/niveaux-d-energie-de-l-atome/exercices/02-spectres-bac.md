@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Niveaux d’énergie, spectres et transitions
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Pour chaque transition, calcule d’abord $\Delta E$ en eV.
   - Utilise $\lambda = 1240/\Delta E$ (nm) pour gagner du temps.

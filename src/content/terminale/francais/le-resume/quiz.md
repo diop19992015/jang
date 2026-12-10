@@ -29,8 +29,8 @@ Comment rapporter en style indirect la phrase : « Je réussirai ! » dit-il.
 
 Le texte compte 480 mots et la consigne demande « un quart de sa longueur ». Combien de mots doit avoir ton résumé ?
 
-- [ ] 48 mots
 - [x] 120 mots
+- [ ] 48 mots
 - [ ] 240 mots
 - [ ] 160 mots
 
@@ -40,8 +40,8 @@ Le texte compte 480 mots et la consigne demande « un quart de sa longueur ». C
 
 Dans un texte qui avance « L’école doit enseigner l’oral… cependant l’écrit reste indispensable », que doit faire ton résumé ?
 
-- [ ] Garder l’idée principale et supprimer *cependant*, car c’est un simple mot
 - [x] Conserver l’opposition : garder l’idée de l’écrit indispensable, introduite par *cependant*
+- [ ] Garder l’idée principale et supprimer *cependant*, car c’est un simple mot
 - [ ] Garder uniquement la première partie, l’écrit étant un détail
 - [ ] Ajouter ton opinion sur le débat
 

@@ -97,5 +97,5 @@ Un atome d’hydrogène de l’éthane est remplacé par un chlore : il se forme
 - Les formules brutes respectent $\mathrm{C_nH_{2n+2}}$.
 - Les équations de combustion sont équilibrées élément par élément.
 - La substitution produit toujours $\mathrm{HX}$ en plus du dérivé halogéné.
-- $\mathrm{C_4H_{10}}$ : $M = 46\ \mathrm{g \cdot mol^{-1}}$ ? Non : $4 \times 12 + 10 = 58\ \mathrm{g \cdot mol^{-1}}$ — vérifier ce type de calcul.
+- Les masses molaires sont recalculées avec soin : pour $\mathrm{C_4H_{10}}$, $M = 4 \times 12 + 10 \times 1 = 58\ \mathrm{g \cdot mol^{-1}}$ (oublier un atome ou confondre avec l’éthanol, $46\ \mathrm{g \cdot mol^{-1}}$, est une erreur classique).
 :::

@@ -30,9 +30,9 @@ Quelle est la bonne correspondance pour « reverse brain drain » (item 1 du suj
 Dans la phrase « Researchers should pursue knowledge free of excessive government oversight », quelle notion de langage exprime-t-on ?
 
 - [ ] purpose
-- [x] advice
 - [ ] addition
 - [ ] opinion
+- [x] advice
 
 > Le corrigé indique « advice » : le modal **should** exprime le conseil. « In order to » marquerait le purpose, « also/besides » l'addition, « I believe » l'opinion. Reconnaître la notion, c'est repérer le marqueur grammatical qui la porte.
 

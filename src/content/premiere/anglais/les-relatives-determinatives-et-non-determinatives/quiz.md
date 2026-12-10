@@ -30,9 +30,9 @@ Quelle phrase est correctement construite ?
 « The book ……… I worked with is very useful. » Quel pronom après la préposition ?
 
 - [ ] *that*
-- [x] *which*
 - [ ] *what*
 - [ ] *who*
+- [x] *which*
 
 > Après une **préposition**, on emploie ***whom*** (personne) ou ***which*** (chose) : *the book **with which** I worked*. ***That*** est impossible après une préposition, et *what* n’a jamais d’antécédent.
 

@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Étude d’une fonction avec l’exponentielle
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Écris le domaine avant tout, puis dérille en gardant e^x en facteur.
   - Rappelle toujours « e^x > 0 » pour conclure sur le signe de la dérivée.
@@ -84,11 +83,11 @@ $$
 Les deux racines sont positives : elles sont acceptées.
 
 $$
-e^x = 1 \Rightarrow x = 0, \qquad e^x = 2 \Rightarrow x = ln(2).
+e^x = 1 \Rightarrow x = 0, \qquad e^x = 2 \Rightarrow x = \ln(2).
 $$
 
 $$
-S = \{\,0\,;\,ln(2)\,\} \approx \{0\,;\,0{,}69\}
+S = \{\,0\,;\,\ln(2)\,\} \approx \{0\,;\,0{,}69\}
 $$
 
 **Partie B**
@@ -115,9 +114,9 @@ Comme $e^x > 0$ pour tout $x$, le signe de $f'(x)$ est celui de $x$ :
 
 Tableau de variations (avec $f(0) = (0-1)\,e^0 = -1$ et les limites de la question 1) :
 
-| $x$ | $-\infty$ | $0$ | $+\infty$ |
-| --- | --- | --- | --- |
-| $f'(x)$ | $-$ | $0$ | $+$ |
+| $x$ | $-\infty$ |  | $0$ |  | $+\infty$ |
+| --- | --- | --- | --- | --- | --- |
+| $f'(x)$ |  | $-$ | $0$ | $+$ |  |
 | $f(x)$ | $0$ | $\searrow$ | $-1$ | $\nearrow$ | $+\infty$ |
 
 $f$ est strictement **décroissante** sur $]-\infty\,;\,0[$ (de $0$ à $-1$) puis strictement **croissante** sur $]0\,;\,+\infty[$ (de $-1$ à $+\infty$). Elle admet un **minimum global** en $x = 0$, de valeur $f(0) = -1$.

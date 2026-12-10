@@ -77,8 +77,8 @@ Si $T$ est une période, alors $2T$, $3T$, $\dfrac{T}{2}$… (tout multiple non 
 | --- | --- |
 | $-f(x)$ | symétrie / axe des abscisses |
 | $f(-x)$ | symétrie / axe des ordonnées |
-| $\|f(x)\|$ | repli des portions sous l’axe |
-| $f(\|x\|)$ | recopie symétrique de la partie droite |
+| $\vert f(x)\vert$ | repli des portions sous l’axe |
+| $f(\vert x\vert)$ | recopie symétrique de la partie droite |
 | $\dfrac{1}{f(x)}$ | zéros de $f$ → asymptotes verticales |
 :::
 

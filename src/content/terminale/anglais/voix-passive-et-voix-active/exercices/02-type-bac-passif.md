@@ -2,7 +2,6 @@
 titre: Sujet type BAC — La voix passive en contexte
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Pour un texte à compléter, repère d’abord le sujet du verbe : s’il subit l’action, il faut le passif.
   - Détermine le temps de la phrase active avant de choisir le temps de « be ».

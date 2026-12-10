@@ -1,9 +1,8 @@
 ---
-titre: "BAC — Coupe topographique : analyse de documents"
+titre: "Sujet type BAC — Coupe topographique : analyse de documents"
 description: Sujet d’examen — lecture de carte topographique et de coupe.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Sur une coupe : amplitude = altitude max − altitude min.
   - Associe densité des courbes et raideur de la pente.
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** Carte topographique en lignes de niveau : cotes 50, 100, 200, 500, 1 000 et 1 500 m ; une ligne A-B traverse un plateau puis une vallée.
 

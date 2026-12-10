@@ -18,9 +18,9 @@ Quelle est la différence principale entre une zone de libre-échange et une uni
 
 Dans quel ordre se présentent les quatre degrés de l’intégration des marchés ?
 
-- [x] Zone de libre-échange → union douanière → marché commun → union économique
 - [ ] Marché commun → zone de libre-échange → union économique → union douanière
 - [ ] Union économique → union douanière → marché commun → zone de libre-échange
+- [x] Zone de libre-échange → union douanière → marché commun → union économique
 - [ ] Zone de libre-échange → marché commun → union douanière → union économique
 
 > Chaque degré **contient** le précédent et ajoute une liberté de plus : tarif extérieur commun, puis libre circulation des facteurs (biens, services, capitaux, personnes), puis coordination des politiques et monnaie commune.
@@ -30,8 +30,8 @@ Dans quel ordre se présentent les quatre degrés de l’intégration des march�
 Quelle organisation correspond à une union douanière dotée d’une monnaie commune ?
 
 - [ ] La CEDEAO
-- [x] L’UEMOA, qui a un tarif extérieur commun et utilise le franc CFA émis par la BCEAO
 - [ ] L’Union africaine
+- [x] L’UEMOA, qui a un tarif extérieur commun et utilise le franc CFA émis par la BCEAO
 - [ ] L’Organisation mondiale du commerce
 
 > L’UEMOA a supprimé les droits de douane internes, adopté un tarif extérieur commun (2000) et créé une union monétaire autour du franc CFA. La CEDEAO est, elle, partie d’une zone de libre-échange en route vers le marché unique.

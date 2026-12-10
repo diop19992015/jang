@@ -2,7 +2,6 @@
 titre: Type BAC — Sommes-nous maîtres de nos techniques ?
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Définissez « technique » (ensemble des moyens et savoir-faire) et « maître » (celui qui décide et contrôle).
   - Partie I : Descartes (« maîtres et possesseurs »), prolongement du corps, santé.

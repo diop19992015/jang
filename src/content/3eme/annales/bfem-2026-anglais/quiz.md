@@ -7,8 +7,8 @@ demo: false
 
 Choose the correct form: "one of the … growing digital services"
 
-- [ ] fast
 - [x] fastest
+- [ ] fast
 - [ ] more fast
 - [ ] most fast
 
@@ -20,8 +20,8 @@ Choose the correct form: "the technology could … by bad actors"
 
 - [ ] use
 - [ ] used
-- [x] be used
 - [ ] be using
+- [x] be used
 
 > After *could*, a passive needs **could be + participe passé**: *could **be used** by bad actors* (with the agent introduced by *by*).
 
@@ -29,8 +29,8 @@ Choose the correct form: "the technology could … by bad actors"
 
 Complete: "when … what to wear"
 
-- [ ] choose
 - [x] choosing
+- [ ] choose
 - [ ] chose
 - [ ] chosen
 
@@ -41,8 +41,8 @@ Complete: "when … what to wear"
 Which sentence is a **Polite Request**?
 
 - [ ] Wow! I can't believe AI can think like human beings!
-- [ ] Follow this street for about 500 meters and then turn left.
 - [x] Do you mind lowering the volume, please?
+- [ ] Follow this street for about 500 meters and then turn left.
 - [ ] I respect your opinion but I have a different understanding.
 
 > *Do you mind…?* is the classic polite request. The first is **Surprise**, the second **Giving Directions**, the fourth **Disagreement**.

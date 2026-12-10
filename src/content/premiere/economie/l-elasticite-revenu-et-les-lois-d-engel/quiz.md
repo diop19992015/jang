@@ -7,8 +7,8 @@ demo: false
 
 Que dit la première loi d’Engel ?
 
-- [ ] La part du budget consacrée à l’alimentation augmente avec le revenu
 - [x] La part du budget consacrée à l’alimentation diminue quand le revenu augmente
+- [ ] La part du budget consacrée à l’alimentation augmente avec le revenu
 - [ ] La dépense alimentaire en francs diminue quand le revenu augmente
 - [ ] Toutes les parts du budget restent identiques quelle que soit la richesse
 
@@ -18,8 +18,8 @@ Que dit la première loi d’Engel ?
 
 Le revenu d’un ménage augmente de 20 % et sa consommation de viande augmente de 45 %. Que vaut l’élasticité-revenu ?
 
-- [ ] 0,44
 - [x] 2,25
+- [ ] 0,44
 - [ ] 65
 - [ ] 2,25 %
 
@@ -29,8 +29,8 @@ Le revenu d’un ménage augmente de 20 % et sa consommation de viande augmente 
 
 Un bien a une élasticité-revenu de 0,3. De quel type de bien s’agit-il ?
 
-- [ ] Un bien de luxe
 - [x] Un bien de première nécessité
+- [ ] Un bien de luxe
 - [ ] Un bien qu’on abandonne en s’enrichissant
 - [ ] Un bien sans aucune demande
 

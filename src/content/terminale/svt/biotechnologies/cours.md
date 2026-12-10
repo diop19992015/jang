@@ -15,6 +15,8 @@ objectifs:
 :::remarque À quoi ça sert au BAC ?
 Les biotechnologies rassemblent toutes les techniques qui utilisent des **cellules et des molécules du vivant** pour obtenir un produit utile. Le BAC demande de **définir** une technique, d’en **expliquer le principe** (mitose, transfert de noyau, recombinaison) et d’en donner une **application**. Chapitre moderne et concret : greffes, FIV, clonage, OGM, diagnostic génétique — et tout cela au Sénégal (transplantation rénale de Fann, sélection du riz, diagnostic de la drépanocytose).
 
+:::
+
 ## Les biotechnologies anciennes
 
 :::definition Biotechnologie
@@ -32,6 +34,8 @@ Ensemble des techniques qui mettent en œuvre des **êtres vivants, des cellules
 
 :::remarque Le fil conducteur
 Ces techniques empiriques utilisent déjà le vivant **sans le modifier** : on exploite les capacités naturelles (fermentation, multiplication végétative). Les **biotechnologies modernes**, elles, **modifient** la cellule ou ses molécules : c’est la frontière entre l’ancien et le nouveau.
+
+:::
 
 ## La culture et la fécondation in vitro
 
@@ -57,6 +61,8 @@ Multiplication d’un **extrait de tissu** ou de **cellules** en dehors de l’o
 
 ### La fécondation in vitro (FIV)
 
+:::
+
 :::formule Les étapes de la FIV
 1. **Stimulation ovarienne** : hormones pour développer plusieurs follicules.
 2. **Ponction folliculaire** : prélèvement des **ovocytes**.
@@ -68,6 +74,8 @@ Multiplication d’un **extrait de tissu** ou de **cellules** en dehors de l’o
 
 :::remarque Indications et limites
 La FIV répond à une **infertilité** (trompes obstruées, baisse de la fertilité masculine). Elle pose des questions de bioéthique : **embryons surnuméraires**, don d’ovocytes ou de spermatozoïdes, mères porteuses, nombre maximal d’embryons à transférer. Au Sénégal, la FIV est pratiquée dans certains centres privés et les pôles de procréation médicalement assistée.
+
+:::
 
 ## Le clonage et les manipulations génétiques
 
@@ -91,12 +99,16 @@ $$
 :::erreur Attention
 Le clonage **ne copie pas un adulte à l’identique** : le phénotype dépend aussi de l’environnement, de l’ADN mitochondrial et d’une **épigénèse** propre à chaque individu. Et le clonage reproductif est **interdit chez l’homme** (loi et éthique).
 
+:::
+
 :::remarque D’autres types de clonage
 - **Clonage de gènes** : insérer un gène dans une bactérie pour le multiplier (voir plus bas).
 - **Clonage thérapeutique** : embryon → cellules souches → tissus de remplacement (recherche, non clinique).
 - **Clonage végétal** : bouturage, culture de méristèmes — très utilisé en horticulture.
 
 ### Les manipulations génétiques : les OGM
+
+:::
 
 :::formule Les étapes d’un OGM (transgénèse)
 1. **Isoler le gène d’intérêt** (ex. : gène de résistance à la sécheresse) avec les enzymes de restriction.
@@ -121,10 +133,14 @@ Le clonage **ne copie pas un adulte à l’identique** : le phénotype dépend a
 :::remarque OGM et débats
 Les OGM posent la question des **risques** (allergènes, transfert de gènes aux adventices, dépendance aux semences) et des **bénéfices** (rendement, résistance aux maladies). Au Sénégal, le débat s’inscrit dans la politique agricole : le **riz**, le **maïs** et le **coton** sont au cœur des discussions sur les semences, avec une vigilance sur la **souveraineté alimentaire** et la **diversité génétique** (varieties locales de mil et de sorgho).
 
+:::
+
 :::exemple Les biotechnologies au service du diagnostic
 - **PCR** : détection rapide du paludisme, du VIH ou de la drépanocytose (recherche du gène $Hb^S$).
 - **Sonde génétique** : confirmait autrefois la drépanocytose ; aujourd’hui le séquençage prend le relais.
 - **Diagnostic prénatal** : caryotype sur cellules cultivées.
+
+:::
 
 ## Les cellules souches
 
@@ -143,11 +159,15 @@ Cellule **indifférenciée** capable de se **diviser** (mitose) et de se **diff�
 :::remarque Greffes et banques de tissus
 La **moelle osseuse** est une source de cellules souches hématopoïétiques : sa greffe soigne certaines **leucémies** et déficits immunitaires. Les cultures *in vitro* permettent de multiplier ces cellules et de créer des **banques de tissus** (peau, cornée) — des projets en développement dans les grands hôpitaux sénégalais.
 
+:::
+
 :::exemple Biotechnologies et santé publique au Sénégal
 - **Diagnostic** : recherche du gène de la **drépanocytose** ($Hb^S$) et du **paludisme** par PCR, caryotype pour le dépistage de la trisomie 21.
 - **Vaccins** : production et chaîne du froid, dépistage du **VIH**.
 - **Agriculture** : sélection de variétés de **mil**, de **sorgho** et de **riz** résistantes à la sécheresse, culture in vitro des plantes améliorées.
 - **Éthique** : le Sénégal encadre la recherche sur l’être humain, le don d’organes et l’assistance médicale à la procréation (consentement, confidentialité).
+
+:::
 
 ## Ce qu’il faut retenir
 

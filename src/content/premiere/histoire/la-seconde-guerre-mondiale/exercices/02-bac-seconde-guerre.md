@@ -1,8 +1,7 @@
 ---
-titre: "BAC — La Seconde Guerre mondiale : analyse de documents"
+titre: "Sujet type BAC — La Seconde Guerre mondiale : analyse de documents"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Deux objectifs : les principales étapes + l’Afrique dans la guerre.
   - Dates : 1939, 1940, 1941, Stalingrad, Débarquement, 1945.
@@ -11,7 +10,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** « Ce matin, les forces allemandes ont franchi la frontière polonaise… La France et la Grande-Bretagne sont en guerre avec l’Allemagne. » (Radio, **1er septembre 1939**.)
 

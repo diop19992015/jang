@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Fermentation et comparaison des voies énergétiques
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : commencez par calculer QR, même si l’O₂ est nul.
   - Document 2 : lisez le graphique en comparant les pentes, pas les valeurs absolues.

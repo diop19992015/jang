@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Divisibilité, numération et congruences
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Décompose d'abord les nombres en facteurs premiers avant tout raisonnement de divisibilité.
   - Pour le théorème de Gauss, vérifie explicitement la condition de premier entre eux.

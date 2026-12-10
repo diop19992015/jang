@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Rapport d’enquête à partir d’un dossier
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Respecte les cinq parties : contexte, méthode, résultats, analyse, recommandations.
   - Commence par les chiffres du dossier, puis explique-les — jamais l’inverse.

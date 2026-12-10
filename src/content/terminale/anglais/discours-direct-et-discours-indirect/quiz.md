@@ -19,9 +19,9 @@ Comment rapporte-t-on la phrase « She said, “I am revising my lesson now.” 
 Quelle est la forme correcte de la question « “Did you see my bag?” » au discours indirect ?
 
 - [ ] He asked me did I see her bag.
-- [x] He asked me if I had seen her bag.
 - [ ] He asked me if had I seen her bag.
 - [ ] He said me if I saw her bag.
+- [x] He asked me if I had seen her bag.
 
 > Question Oui/Non → **asked + if**, ordre **sujet + verbe** (*if I had seen*) avec recul : *did you see* (past simple) → *had seen* (past perfect). Ni inversion, ni *did*, ni *said me*.
 
@@ -30,9 +30,9 @@ Quelle est la forme correcte de la question « “Did you see my bag?” » au d
 Que devient « tomorrow » dans « He said, “I will come tomorrow.” » ?
 
 - [ ] yesterday
-- [x] the next day
 - [ ] that day
 - [ ] now
+- [x] the next day
 
 > *Tomorrow* (demain) devient **the next day** (le lendemain) au discours indirect. *That day* correspondrait à *today*, et le temps du verbe passerait de *will* à *would*.
 
@@ -42,7 +42,7 @@ Quelle phrase est correctement formée avec un ordre au discours indirect ?
 
 - [ ] The teacher told us to not talk.
 - [ ] The teacher said us to open our books.
-- [x] The teacher told us to open our books.
 - [ ] The teacher told us not open our books.
+- [x] The teacher told us to open our books.
 
 > La structure est **told + personne + to + infinitif** : *told us to open*. La négation se place en *not to* : *told us **not to** talk*. *Say* ne prend jamais de personne complément.

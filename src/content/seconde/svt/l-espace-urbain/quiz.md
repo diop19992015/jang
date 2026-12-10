@@ -8,8 +8,8 @@ demo: false
 Quelle est la cause principale de la pollution de l’air dans les grands axes de Dakar ?
 
 - [ ] Les pluies d’été
-- [x] Le trafic routier et les échappements des véhicules
 - [ ] L’érosion des plages
+- [x] Le trafic routier et les échappements des véhicules
 - [ ] Les retenues de brousse
 
 > La concentration de véhicules sur les axes saturés libère gaz d’échappement et poussières : c’est la première cause de pollution de l’air urbain, avec des conséquences respiratoires.
@@ -29,8 +29,8 @@ Le centre de gestion des déchets de Malika répond à quelle forme de dégradat
 
 Dans la lutte contre la pollution des eaux urbaines, quelle mesure est indispensable ?
 
-- [ ] Augmenter le nombre de véhicules
 - [x] Construire des réseaux d’assainissement et des stations d’épuration
+- [ ] Augmenter le nombre de véhicules
 - [ ] Paver toutes les rues
 - [ ] Développer les bidonvilles
 
@@ -40,9 +40,9 @@ Dans la lutte contre la pollution des eaux urbaines, quelle mesure est indispens
 
 La ville nouvelle de Diamniadio présente quel bilan type ?
 
-- [x] Bénéfices (logements, activités) et impacts (étalement, terres perdues) à évaluer
 - [ ] Uniquement des bénéfices pour la population
 - [ ] Uniquement des nuisances
 - [ ] Aucun effet sur l’espace urbain
+- [x] Bénéfices (logements, activités) et impacts (étalement, terres perdues) à évaluer
 
 > Désengorge Dakar et offre logements et activités, mais consomme des terres agricoles et éloigne certains ménages de leurs emplois : un bilan équilibré s’impose.

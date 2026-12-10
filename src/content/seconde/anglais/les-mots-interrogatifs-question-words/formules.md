@@ -88,7 +88,7 @@ Test : remplacez par *the bag of whom* → ***whose***.
 :::piege Trois interdits dans la question indirecte
 1. ✗ *asked where **did I live*** → ✓ *asked where **I lived***.
 2. ✗ *asked where **I did live*** (auxiliaire *do* ajouté) → suppression totale de *do*.
-3. ✗ *…did I live**?*** → le *?* disparaît.
+3. ✗ *…did I **live?*** → le *?* disparaît.
 :::
 
 ## Méthode et plans types
@@ -115,5 +115,5 @@ Test : remplacez par *the bag of whom* → ***whose***.
 | *how much pupils* | ***how many** pupils* | dénombrable |
 | *Who’s book* | ***Whose** book* | possession |
 | *Where does she gone?* | *Where **has** she gone?* | bon auxiliaire |
-| *He asked if I was ready?* | *…ready**.*** | pas de *?* |
+| *He asked if I was ready?* | *…**ready.*** | pas de *?* |
 :::

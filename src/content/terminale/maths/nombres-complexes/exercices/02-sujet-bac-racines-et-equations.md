@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Puissances, racines n-ièmes et équation du second degré
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Écris z sous forme exponentielle avant tout calcul de puissance.
   - Pour z³ = 8i, écris 8i sous la forme r e^{iθ} puis fais varier k de 0 à 2.

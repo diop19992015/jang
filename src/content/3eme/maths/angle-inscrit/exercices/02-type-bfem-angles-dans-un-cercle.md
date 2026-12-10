@@ -2,7 +2,6 @@
 titre: Sujet type BFEM — Angles dans un cercle
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Vérifie d’abord que la somme des arcs donnés et de l’arc inconnu fait 360° (ou 180° sur un demi-cercle).
   - Pour chaque angle, applique « arc ÷ 2 » si le sommet est sur le cercle, et l’arc tel quel si le sommet est au centre.

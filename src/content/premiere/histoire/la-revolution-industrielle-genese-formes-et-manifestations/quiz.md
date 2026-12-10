@@ -18,9 +18,9 @@ Dans quel pays commence la révolution industrielle ?
 
 Quelle innovation a rendu les usines indépendantes de l’eau des rivières ?
 
+- [x] La machine à vapeur de Watt (1769)
 - [ ] La charrue de Rotherham
 - [ ] Le métier à tisser de Kay
-- [x] La machine à vapeur de Watt (1769)
 - [ ] Le télégraphe électrique
 
 > La **machine à vapeur** (brevet de **Watt**, 1769) fournit une énergie partout disponible : les usines peuvent s’installer près des gisements de **charbon** et des villes, plus près des ouvriers.
@@ -29,8 +29,8 @@ Quelle innovation a rendu les usines indépendantes de l’eau des rivières ?
 
 Quelle est la principale conséquence sociale de la révolution industrielle ?
 
-- [ ] La disparition des villes
 - [x] La naissance d’une bourgeoisie industrielle et d’un prolétariat ouvrier
+- [ ] La disparition des villes
 - [ ] Le retour à l’économie féodale
 - [ ] L’abolition immédiate du travail des enfants
 
@@ -41,8 +41,8 @@ Quelle est la principale conséquence sociale de la révolution industrielle ?
 Quel rôle jouait le Sénégal dans l’économie industrielle européenne ?
 
 - [ ] Il fabriquait des machines-outils pour Manchester
-- [x] Il fournissait des matières premières et servait de marché pour les biens manufacturés
 - [ ] Il accueillit la première usine d’Europe
+- [x] Il fournissait des matières premières et servait de marché pour les biens manufacturés
 - [ ] Il était le premier pays industrialisé du monde
 
 > Intégré en position **périphérique**, le Sénégal exporte arachide, coton et cire, et importe les tissus anglais : une dépendance qui marque toute l’économie coloniale.

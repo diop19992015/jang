@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Ensembles géologiques et ressources du Sénégal
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : situez chaque site avant de nommer l’ensemble.
   - Document 2 : reliez chaque ressource à l’ensemble géologique correspondant.

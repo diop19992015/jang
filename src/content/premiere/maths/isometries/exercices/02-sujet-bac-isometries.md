@@ -3,7 +3,6 @@ titre: "Sujet type BAC — Isométries : reconnaissance et composition"
 description: Sujet d’examen — isométries du plan, points invariants et composition.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifie la transformation à partir de ses points invariants : aucun → translation, un → rotation ou symétrie centrale, une droite → symétrie orthogonale.
   - Écris toujours la formule de conservation des longueurs avant de conclure.

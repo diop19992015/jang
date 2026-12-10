@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Angles orientés, mesures principales et Chasles
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Pour les mesures principales, ramène chaque angle dans $]-\pi\,;\pi]$ en ajoutant ou retranchant des multiples de $2\pi$.
   - Pour la somme d'angles, utilise Chasles en précisant l'équivalence modulo $2\pi$.

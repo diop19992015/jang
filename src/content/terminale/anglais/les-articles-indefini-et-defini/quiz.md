@@ -42,7 +42,7 @@ Quelle phrase contient une faute d’article ?
 
 - [ ] He is a doctor in Dakar.
 - [ ] She lives in Senegal.
-- [x] They go to the school every morning (pour dire qu’ils y font leurs études).
 - [ ] This is the first chapter.
+- [x] They go to the school every morning (pour dire qu’ils y font leurs études).
 
 > « Faire ses études » se dit ***go to school*** sans article. *Go to **the** school* désignerait le bâtiment. Les autres phrases sont correctes : *a doctor* (métier), *Senegal* (pays, Ø), *the first* (ordinal).

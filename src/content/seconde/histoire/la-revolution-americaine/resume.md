@@ -32,8 +32,12 @@ demo: false
 :::formule L’organisation
 **République fédérale** · **séparation des pouvoirs** (législatif, exécutif, judiciaire) · **Constitution de 1787**, texte suprême et le plus ancien encore en vigueur.
 
+:::
+
 :::formule Les limites
 **Esclavage** maintenu (aboli en **1865**) · **femmes** non citoyennes · **Amérindiens** dépossédés · droits très restreints pour les Noirs libres.
+
+:::
 
 ## Méthode express
 

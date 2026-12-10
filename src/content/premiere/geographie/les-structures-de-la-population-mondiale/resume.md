@@ -49,7 +49,6 @@ Interprétation : sur 100 personnes en âge de travailler, combien sont à charg
 5. **Calculer** un taux de dépendance si un tableau est donné.
 6. **Conclure** : la structure annonce les enjeux (école, emploi, retraites).
 
-:::
 
 :::erreur Les erreurs qui coûtent des points
 1. Décrire sans **nommer** le type de pyramide.

@@ -8,9 +8,9 @@ demo: false
 Quelle phrase est au **type 1** (condition réelle) ?
 
 - [ ] If I were you, I would revise every evening.
-- [x] If you revise your lessons, you will pass the BFEM.
 - [ ] If you heat water, it boils.
 - [ ] If he had got up early, he would have caught the bus.
+- [x] If you revise your lessons, you will pass the BFEM.
 
 > Le type 1 combine **présent simple dans la condition** et **will + infinitif dans la conséquence** : *If you revise, you will pass*. La première est un type 2 (prétérit + *would*), la troisième un type 0 (présent + présent), la quatrième un type 3 (past perfect + *would have*).
 
@@ -41,8 +41,8 @@ Quelle est la forme correcte d’un conseil au **type 2** ?
 Quelle phrase exprime un regret passé (type 3) ?
 
 - [ ] If you revise, you will pass the BFEM.
-- [ ] If I had a bicycle, I would ride to school.
 - [x] If Moussa had revised, he would have passed the BFEM.
+- [ ] If I had a bicycle, I would ride to school.
 - [ ] If it rains, the roads become flooded.
 
 > Le type 3 associe **past perfect (had + V3)** dans la condition et **would have + participe passé** dans la conséquence : *If Moussa had revised, he would have passed*. C’est le seul schéma qui exprime un regret sur un fait révolu.

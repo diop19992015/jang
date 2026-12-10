@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Linking words dans la rédaction
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifiez la relation demandée (cause, conséquence, but, opposition, concession).
   - Respectez la construction : although + phrase / despite + nom ; so that + sujet / in order to + inf.

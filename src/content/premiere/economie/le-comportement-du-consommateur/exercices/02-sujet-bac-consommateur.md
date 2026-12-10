@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Équilibre du consommateur et nature des biens
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Calcule d’abord les intercepts de la droite de budget avant de parler d’équilibre.
   - Applique rigoureusement la condition de tangence $p_1/p_2 = MU_1/MU_2$.

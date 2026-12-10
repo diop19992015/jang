@@ -31,17 +31,17 @@ $$
 ### Petit théorème de Fermat
 
 $$
-p \text{ premier} \;\\Longrightarrow\\; x^{p} \equiv x\,[p]
+p \text{ premier} \;\Longrightarrow\; x^{p} \equiv x\,[p]
 $$
 
 $$
-5^{2^{\delta}-1} \equiv 5\,[\,2^{\delta} - 1\,] \;\\Longrightarrow\\; \beta = 5
+5^{2^{\delta}-1} \equiv 5\,[\,2^{\delta} - 1\,] \;\Longrightarrow\; \beta = 5
 $$
 
 ### Codage linéaire modulo 26
 
 $$
-y \equiv 7x + 5\,[26] \;\\Longleftrightarrow\\; x \equiv 15y + 3\,[26] \qquad (\text{car } 7 \times 15 = 105 \equiv 1\,[26])
+y \equiv 7x + 5\,[26] \;\Longleftrightarrow\; x \equiv 15y + 3\,[26] \qquad (\text{car } 7 \times 15 = 105 \equiv 1\,[26])
 $$
 
 $$
@@ -55,7 +55,7 @@ P(\text{deux premiers}) = \frac{C_4^2}{C_{10}^2} = \frac{2}{15}, \qquad P(\text{
 $$
 
 $$
-p_n = 1 - \left(\frac{47}{90}\right)^{n} \geqslant 0{,}99 \;\\Longrightarrow\\; n \geqslant \frac{\ln 0{,}01}{\ln \frac{47}{90}} \simeq 7{,}09 \;\\Longrightarrow\\; n_0 = 8
+p_n = 1 - \left(\frac{47}{90}\right)^{n} \geqslant 0{,}99 \;\Longrightarrow\; n \geqslant \frac{\ln 0{,}01}{\ln \frac{47}{90}} \simeq 7{,}09 \;\Longrightarrow\; n_0 = 8
 $$
 
 **Classification de $\Psi_{\alpha,\beta}(z) = \dfrac{\alpha}{4}e^{i\frac{\pi\beta}{24}}z + i$** :
@@ -73,9 +73,9 @@ $$
 ### Écriture complexe et analytique d'une similitude
 
 $$
-S(z) = \frac{\sqrt{2}}{4}(1 + i)\,z \;\\Longleftrightarrow\\;
+S(z) = \frac{\sqrt{2}}{4}(1 + i)\,z \;\Longleftrightarrow\;
 \begin{cases} x' = \dfrac{\sqrt{2}}{4}(x - y) \\[6pt] y' = \dfrac{\sqrt{2}}{4}(x + y) \end{cases}
-\;\\Longleftrightarrow\\;
+\;\Longleftrightarrow\;
 \begin{cases} x = \sqrt{2}(x' + y') \\[4pt] y = \sqrt{2}(-x' + y') \end{cases}
 $$
 
@@ -86,18 +86,18 @@ $$
 $$
 
 $$
-\mathcal{H} : (x - 1)^{2} - 4y^{2} = 1 \;\\Longrightarrow\\; \Omega(1\,;\,0),\; e = \frac{\sqrt{5}}{2},\; \text{asymptotes } y = \pm\frac{x - 1}{2}
+\mathcal{H} : (x - 1)^{2} - 4y^{2} = 1 \;\Longrightarrow\; \Omega(1\,;\,0),\; e = \frac{\sqrt{5}}{2},\; \text{asymptotes } y = \pm\frac{x - 1}{2}
 $$
 
 ### Changement de repère
 
 $$
-\vec{u} = \frac{\vec{e_1} + \vec{e_2}}{\sqrt{2}}, \quad \vec{v} = \frac{-\vec{e_1} + \vec{e_2}}{\sqrt{2}} \;\\Longrightarrow\\;
+\vec{u} = \frac{\vec{e_1} + \vec{e_2}}{\sqrt{2}}, \quad \vec{v} = \frac{-\vec{e_1} + \vec{e_2}}{\sqrt{2}} \;\Longrightarrow\;
 \begin{cases} x = \dfrac{X - Y}{\sqrt{2}} \\[6pt] y = \dfrac{X + Y}{\sqrt{2}} \end{cases}
 $$
 
 $$
-\mathcal{H}' : X^{2} - 4Y^{2} - X = 0 \;\\Longrightarrow\\; \Omega'\left(\frac{1}{2}\,;\,0\right),\; F, F' : \frac{1}{2} \pm \frac{\sqrt{5}}{4}
+\mathcal{H}' : X^{2} - 4Y^{2} - X = 0 \;\Longrightarrow\; \Omega'\left(\frac{1}{2}\,;\,0\right),\; F, F' : \frac{1}{2} \pm \frac{\sqrt{5}}{4}
 $$
 
 ## 5. Formules du problème
@@ -110,7 +110,7 @@ f_n'(x) = \frac{1}{n!}e^{-x}(2 + x)^{n-1}(-x + n - 2)
 $$
 
 $$
-\lim_{x \to -\infty} f_n(x) = \begin{cases} -\infty & n \text{ impair} \\ +\infty & n \text{ pair} \end{cases, \qquad \lim_{x \to +\infty} f_n(x) = 0
+\lim_{x \to -\infty} f_n(x) = \begin{cases} -\infty & n \text{ impair} \\ +\infty & n \text{ pair} \end{cases}, \qquad \lim_{x \to +\infty} f_n(x) = 0
 $$
 
 $$
@@ -118,7 +118,7 @@ y_n = f_n(n - 2) = \frac{e^{2}}{n!}\left(\frac{n}{e}\right)^{n}, \qquad \frac{f_
 $$
 
 $$
-y_{n+1} = f_n(n - 1) < f_n(n - 2) = y_n \;\\Longrightarrow\\; (y_n) \text{ strictement décroissante, minorée par } 0
+y_{n+1} = f_n(n - 1) < f_n(n - 2) = y_n \;\Longrightarrow\; (y_n) \text{ strictement décroissante, minorée par } 0
 $$
 
 ### Intégrales et séries
@@ -132,15 +132,15 @@ I_n(x) = e^{2} - \frac{1}{e^{x}} - \frac{2 + x}{1!\,e^{x}} - \cdots - \frac{(2 +
 $$
 
 $$
-0 \leqslant I_n(\alpha) \leqslant (\alpha + 2)\,y_n \;\\Longrightarrow\\; \lim_{n \to +\infty} I_n(\alpha) = 0 \quad (\text{gendarmes})
+0 \leqslant I_n(\alpha) \leqslant (\alpha + 2)\,y_n \;\Longrightarrow\; \lim_{n \to +\infty} I_n(\alpha) = 0 \quad (\text{gendarmes})
 $$
 
 $$
-J_n(x) = 1 + \frac{2 + x}{1!} + \cdots + \frac{(2 + x)^{n}}{n!} = e^{2 + x} - e^{x}I_n(x) \;\\Longrightarrow\\; \lim_{n \to +\infty} J_n(\alpha) = e^{2 + \alpha}
+J_n(x) = 1 + \frac{2 + x}{1!} + \cdots + \frac{(2 + x)^{n}}{n!} = e^{2 + x} - e^{x}I_n(x) \;\Longrightarrow\; \lim_{n \to +\infty} J_n(\alpha) = e^{2 + \alpha}
 $$
 
 $$
-U_n = J_n(-1) \;\\Longrightarrow\\; \lim_{n \to +\infty}\left(1 + \frac{1}{1!} + \frac{1}{2!} + \cdots + \frac{1}{n!}\right) = e
+U_n = J_n(-1) \;\Longrightarrow\; \lim_{n \to +\infty}\left(1 + \frac{1}{1!} + \frac{1}{2!} + \cdots + \frac{1}{n!}\right) = e
 $$
 
 ### Partie I du problème ($f_1$)

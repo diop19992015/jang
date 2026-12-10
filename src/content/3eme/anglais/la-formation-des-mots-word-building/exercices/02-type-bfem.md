@@ -2,7 +2,6 @@
 titre: Type BFEM — La formation des mots
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Repère dans chaque phrase la catégorie attendue (nom, adjectif, adverbe) avant de former le mot.
   - Applique les règles d’orthographe : e qui tombe, y → i, consonne doublée, -tion après -e.

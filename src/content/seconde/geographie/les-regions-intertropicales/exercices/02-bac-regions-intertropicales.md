@@ -1,9 +1,8 @@
 ---
-titre: "BAC — Les régions intertropicales : analyse de documents"
+titre: "Sujet type BAC — Les régions intertropicales : analyse de documents"
 description: Sujet d’examen — lecture de diagrammes ombrothermiques et de documents sur la savane sénégalaise.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Un diagramme ombrothermique : lis les barres (pluies) avant la courbe (température).
   - Pour chaque document : nature → description → interprétation (climat → végétation → activités).
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** Diagramme ombrothermique de Dakar : températures comprises entre 20 et 30 °C toute l’année ; pluies concentrées de juillet à octobre (≈ 500 mm au total), quasi nulles de novembre à juin.
 

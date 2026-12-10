@@ -19,8 +19,8 @@ Quelle phrase est correctement écrite ?
 Dans « Elles se sont ___ après le cours » (se reposer), quelle est la forme correcte ?
 
 - [ ] reposé
-- [x] reposées
 - [ ] reposés
+- [x] reposées
 - [ ] se reposées
 
 > Aux verbes pronominaux, le participe passé s’accorde avec le sujet : *elles* → *reposées*. Il n’y a pas de COD personnel placé après le verbe, donc l’accord se fait bien.
@@ -29,8 +29,8 @@ Dans « Elles se sont ___ après le cours » (se reposer), quelle est la forme c
 
 Quel est le pluriel correct de *cheval*, *festival* et *bijou* ?
 
-- [ ] chevals, festivals, bijous
 - [x] chevaux, festivals, bijoux
+- [ ] chevals, festivals, bijous
 - [ ] chevaux, festivalles, bijoux
 - [ ] chevaux, festivals, bijous
 

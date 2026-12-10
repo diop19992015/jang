@@ -2,7 +2,6 @@
 titre: Sujet type BFEM — Respiration cellulaire et énergie
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Reprends l'équation bilan avant de répondre : elle sert à presque toutes les questions.
   - Pour l'énergie, rappelle-toi que 1 kJ = 1000 J et que E = P × t.

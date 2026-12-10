@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Question tags, intonation et concordances
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifiez l’auxiliaire de chaque phrase avant de construire le tag (ou do/does/did s’il n’y en a pas).
   - Négatifs cachés (never, hardly, nobody) → tag positif ; I am → aren’t I ; Let’s → shall we.

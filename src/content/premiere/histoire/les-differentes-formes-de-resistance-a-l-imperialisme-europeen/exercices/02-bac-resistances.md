@@ -1,8 +1,7 @@
 ---
-titre: "BAC — Résistances à l’impérialisme : analyse de documents"
+titre: "Sujet type BAC — Résistances à l’impérialisme : analyse de documents"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifie la forme de résistance avant tout (armée, culturelle, passive).
   - Donne systématiquement nom, lieu et dates.
@@ -11,7 +10,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** « Le 27 octobre 1903, Aline Sitoé Diata, épouse de Tiémoko, refusa de se soumettre au Cercle de Casamance ; elle prit les armes et fut faite prisonnière après plusieurs mois de résistance. » (D’après un rapport administratif français, 1903.)
 

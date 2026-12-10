@@ -2,7 +2,6 @@
 titre: Type BFEM — La deuxième révolution industrielle
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Repère d’abord les mots-clés du sujet : la période (1870-1914) et l’opposition « rupture / continuité ».
   - Pour la dissertation, construis un plan en trois parties (cause, conséquence, bilan).

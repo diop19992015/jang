@@ -66,9 +66,9 @@ L’**Afrique orientale allemande** tient jusqu’au bout : les troupes du gén�
 | **Humaine** | pertes de soldats et porteurs ; grippe espagnole | 1918-1919 |
 | **Économique** | travail forcé, inflation, endettement | prestations |
 | **Territoriale** | mandats de la SDN | 1919-1920 |
-| **Politique** | premières revendications | **congrès des tirailleurs, Dakar, 1921** |
+| **Politique** | premières revendications | **congrès panafricain, Paris, 1919** |
 :::
 
-:::remarque De 1921 à 1960
-Le **congrès des tirailleurs de Dakar (1921)** réclame l’égalité des droits ; la **loi du 12 avril 1946** (Cheikh Anta Diop, Lamine Guèye) lui donne une première satisfaction ; le Sénégal accède à l’**indépendance** en **1960**. La Grande Guerre est le point de départ de cette trajectoire.
+:::remarque De 1919 à 1960
+Le **congrès panafricain** de Paris (1919) réclame des droits pour les Africains ; les lois de **1946** — abolition du travail forcé (loi Houphouët-Boigny, 11 avril) et citoyenneté de tous les ressortissants de l’outre-mer (loi Lamine Guèye, 7 mai) — lui donnent une première satisfaction ; le Sénégal accède à l’**indépendance** en **1960**. La Grande Guerre est le point de départ de cette trajectoire.
 :::

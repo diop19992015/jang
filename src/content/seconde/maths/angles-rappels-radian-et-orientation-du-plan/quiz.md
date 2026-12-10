@@ -19,9 +19,9 @@ Quelle est la valeur de $90°$ en radians ?
 Un arc de cercle de rayon 5 cm mesure 10 cm. Quel est son angle au centre en radians ?
 
 - [ ] 0,5 rad
-- [x] 2 rad
 - [ ] 50 rad
 - [ ] 10 rad
+- [x] 2 rad
 
 > $\theta=L/R=10/5=2$ radians. La longueur de l’arc vaut toujours $\theta R$ avec $\theta$ en radians.
 
@@ -29,8 +29,8 @@ Un arc de cercle de rayon 5 cm mesure 10 cm. Quel est son angle au centre en rad
 
 Un angle au centre mesure $140°$. Que mesure l’angle inscrit soutendant le même arc ?
 
-- [ ] $140°$
 - [x] $70°$
+- [ ] $140°$
 - [ ] $280°$
 - [ ] $35°$
 

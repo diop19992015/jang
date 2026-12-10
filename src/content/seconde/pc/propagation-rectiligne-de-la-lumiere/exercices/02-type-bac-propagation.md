@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Ombres, chambre noire et éclipses
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Trace à l’échelle : convertis les distances en cm, puis divise par le facteur d’échelle.
   - Rayons droits passant par les bords de la source et de l’objet ; nomme ombre propre et pénombre.

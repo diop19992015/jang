@@ -102,7 +102,7 @@ Ne dis jamais « l’auteur utilise des images pour rendre le texte plus joli »
 :::
 
 :::exemple L’effet de l’anaphore
-*« Je marcherai les yeux fixés sur tes pensées / Je marcherai les pieds meurtris… »* (Hugo) : la répétition en tête martèle le pas du poète, donne un rythme obstiné et **unit** les vers entre eux.
+*« J’irai par la forêt, j’irai par la montagne »* (Hugo, « Demain, dès l’aube ») : la répétition en tête de chaque moitié du vers martèle le pas du poète, donne un rythme obstiné et **unit** les deux membres de la phrase.
 :::
 
 ## La méthode d’analyse : trois temps

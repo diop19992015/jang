@@ -28,14 +28,20 @@ demo: false
 :::formule Pourquoi les saisons ?
 Axe incliné de **23°27′** → le Soleil semble osciller entre les **tropiques** (23,5° N et 23,5° S) → rayons **directs** en été (chaleur), **rasants** en hiver (froid).
 
+:::
+
 :::formule Fuseaux horaires
 $$
 15° \text{ de longitude} = 1 \text{ heure} \quad ; \quad 1° = 4 \text{ minutes}
 $$
 **Greenwich = 0 h** · plus on va à l’est, plus l’heure est **avancée**. Le **Sénégal** (11-18° O) est au **fuseau -1** : Dakar est en retard d’1 h sur Greenwich et de **2 h** sur Paris.
 
+:::
+
 :::formule Le Sénégal, entre tropiques
 Entre **12° et 17° Nord** : pas de saisons thermiques (toute l’année est chaude), mais un cycle **pluviométrique** → **hivernage** (juin-septembre, Soleil au zénith) et **saison sèche** (novembre-mai).
+
+:::
 
 ## Méthode express
 

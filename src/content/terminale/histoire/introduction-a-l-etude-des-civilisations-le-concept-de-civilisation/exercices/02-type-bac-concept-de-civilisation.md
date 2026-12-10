@@ -2,7 +2,6 @@
 titre: Type BAC — Le concept de civilisation et ses débats
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 = définition d’un historien : repère l’auteur (Braudel) et la formule-clé (« espace culturel »).
   - Document 2 = discours de Senghor : repère le mot « universel » et l’affirmation de la négritude.

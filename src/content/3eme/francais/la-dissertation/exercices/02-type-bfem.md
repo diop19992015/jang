@@ -2,7 +2,6 @@
 titre: Type BFEM — Sujet de dissertation complet
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Analyse le sujet : repère le mot absolu qui impose une réponse nuancée.
   - Construis le plan en 3 parties avec deux idées et un exemple par partie.

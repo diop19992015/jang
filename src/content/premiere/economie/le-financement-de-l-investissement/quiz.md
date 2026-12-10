@@ -8,9 +8,9 @@ demo: false
 Que signifie l’autofinancement ?
 
 - [ ] S’auto-accorder un prêt
-- [x] Financer l’investissement avec ses propres ressources : bénéfice non distribué et amortissements
 - [ ] Emprunter à sa propre banque
 - [ ] Émettre des actions
+- [x] Financer l’investissement avec ses propres ressources : bénéfice non distribué et amortissements
 
 > L’**autofinancement** puise dans les ressources **internes** : $AF = \text{résultat net} - \text{dividendes} + \text{amortissements}$. Il est **libre de dette** mais **lent** et limité aux profits réalisés.
 
@@ -18,9 +18,9 @@ Que signifie l’autofinancement ?
 
 Quelle différence entre une action et une obligation ?
 
-- [x] L’action est un titre de propriété (dividendes, pas de remboursement), l’obligation une dette (intérêts remboursés)
 - [ ] Ce sont deux noms pour le même titre
 - [ ] L’obligation donne droit de vote, pas l’action
+- [x] L’action est un titre de propriété (dividendes, pas de remboursement), l’obligation une dette (intérêts remboursés)
 - [ ] L’action est remboursée à échéance, l’obligation non
 
 > L’**action** = titre de **capital** : elle donne des **dividendes** (variables) et un **droit de vote**, sans jamais être remboursée. L’**obligation** = titre de **dette** : elle verse un **coupon** fixe et est **remboursée** à l’échéance.
@@ -29,8 +29,8 @@ Quelle différence entre une action et une obligation ?
 
 Qu’est-ce que le crédit-bail ?
 
-- [ ] Un prêt avec des garanties
 - [x] Une location d’un bien avec option d’achat à la fin du contrat
+- [ ] Un prêt avec des garanties
 - [ ] Un crédit à la consommation
 - [ ] Une subvention de l’État
 
@@ -41,8 +41,8 @@ Qu’est-ce que le crédit-bail ?
 Une entreprise veut acheter une machine de 100 millions sans perdre le contrôle et sans payer d’intérêts. Quelle solution privilégier ?
 
 - [ ] Émettre des actions
-- [x] L’autofinancement
 - [ ] Vendre des obligations
+- [x] L’autofinancement
 - [ ] Le crédit-bail sans option
 
 > L’**autofinancement** ne coûte **aucun intérêt** et ne donne **aucun droit** à un tiers : le contrôle reste intact. Les **actions** feraient perdre une part du contrôle ; **emprunter** (obligations, banque) impliquerait des **intérêts**. Seule limite : il faut disposer d’assez de bénéfices réinvestissables.

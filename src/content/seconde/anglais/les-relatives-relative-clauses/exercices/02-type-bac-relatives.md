@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Les propositions relatives
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Analysez en trois temps : antécédent → fonction dans la relative → restrictive ou explicative.
   - whose = possession (dont + sujet) ; what = sans antécédent ; where/when/why pour le lieu, le temps, la raison.

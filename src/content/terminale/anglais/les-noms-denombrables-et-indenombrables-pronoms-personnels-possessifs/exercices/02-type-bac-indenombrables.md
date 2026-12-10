@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Noms indénombrables et possessifs en contexte
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Dans le texte, classe chaque nom entre dénombrable et indénombrable avant de choisir l’adverbe de quantité.
   - Pour les possessifs, regarde si le mot précède un nom (adjectif) ou remplace un nom (pronom).

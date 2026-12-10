@@ -2,7 +2,6 @@
 titre: "El Hadji Omar Tall : situer son empire et expliquer le jihad"
 difficulte: 1
 type: entrainement
-annee: 2024
 indices:
   - Retiens quatre mots : Fouta Toro, La Mecque, 1852, Ségou.
   - Explique toujours le titre d’El Hadji avant de l’utiliser.

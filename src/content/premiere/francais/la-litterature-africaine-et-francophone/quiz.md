@@ -8,9 +8,9 @@ demo: false
 En quelle année paraît la revue *L’Étudiant noir*, berceau du mot « négritude » ?
 
 - [ ] 1945
-- [x] 1935
 - [ ] 1960
 - [ ] 1979
+- [x] 1935
 
 > La revue ***L’Étudiant noir*** paraît en **1935** à Paris : Césaire y crée le mot « négritude ». Repères suivants : 1939 (*Cahier*), 1945 (*Chants d’ombre* de Senghor), 1960 (indépendances).
 
@@ -18,9 +18,9 @@ En quelle année paraît la revue *L’Étudiant noir*, berceau du mot « négri
 
 Quel essai de Césaire dénonce la « mission civilisatrice » ?
 
-- [x] *Discours sur le colonialisme* (1950)
 - [ ] *Peau noire, masques blancs*
 - [ ] *Antériorité des civilisations nègres*
+- [x] *Discours sur le colonialisme* (1950)
 - [ ] *Une si longue lettre*
 
 > Césaire publie le ***Discours sur le colonialisme*** en 1950 : « On me parle de civilisation, je parle d’ouvrierisation et d’humanisation. » *Peau noire, masques blancs* est de **Fanon**, *Antériorité des civilisations nègres* de **Cheikh Anta Diop**, *Une si longue lettre* de **Mariama Bâ** (roman, pas essai).
@@ -29,8 +29,8 @@ Quel essai de Césaire dénonce la « mission civilisatrice » ?
 
 Quel est l’idéal politique et culturel défendu par Senghor ?
 
-- [x] La « civilisation de l’universel » : un universel enrichi par la diversité des cultures
 - [ ] Le rejet total de la langue française
+- [x] La « civilisation de l’universel » : un universel enrichi par la diversité des cultures
 - [ ] La séparation des races
 - [ ] Le retour à l’âge d’or antique grec
 
@@ -41,8 +41,8 @@ Quel est l’idéal politique et culturel défendu par Senghor ?
 Quelle affirmation est exacte sur le théâtre africain ?
 
 - [ ] Il est entièrement écrit en langues africaines
-- [x] Il mêle la scène écrite aux formes traditionnelles : proverbes, chants, participation du public
 - [ ] Il ignore totalement la colonisation
 - [ ] Il respecte les trois unités classiques
+- [x] Il mêle la scène écrite aux formes traditionnelles : proverbes, chants, participation du public
 
 > Le théâtre africain (Césaire, Soyinka, Théâtre Daniel Sorano de Dakar) unit **formes orales traditionnelles** et écriture : l’**oralité** en est la signature, ainsi qu’une forte dimension de critique sociale. La colonisation et le pouvoir en sont les grands sujets.

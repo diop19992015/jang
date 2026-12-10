@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Discours direct et discours rapporté
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Repérez d’abord le verbe introducteur et son temps : il décide du backshift.
   - Attention aux cas sans recul : vérité générale, introducteur au présent, temps déjà reculé.

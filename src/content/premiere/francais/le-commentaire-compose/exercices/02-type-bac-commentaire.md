@@ -2,7 +2,6 @@
 titre: Type BAC — Commentaire composé complet
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Rédigez d’abord le plan détaillé (une ligne par paragraphe) avant l’introduction.
   - Dans chaque paragraphe : idée, citation, procédé nommé, effet.

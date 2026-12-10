@@ -134,7 +134,7 @@ Processus par lequel un **émetteur** s’adresse à un **destinataire** un mess
 | **Exposé / argumentatif** | thèse, connecteurs | *Cependant, cela suppose…* |
 :::
 
-:::forme Le triangle rhétorique
+:::definition Le triangle rhétorique
 :::
 
 :::definition Rhétorique

@@ -19,8 +19,8 @@ Quel explorateur français part de Rufisque en 1827 et atteint Tombouctou en 182
 Quel progrès a surtout permis aux Européens de survivre à l’intérieur de l’Afrique ?
 
 - [ ] Le bateau à vapeur
-- [ ] Les armes à chargement rapide
 - [x] La quinine
+- [ ] Les armes à chargement rapide
 - [ ] Le télégraphe
 
 > Le paludisme décimait les expéditions : la quinine, tirée du quinquina et utilisée à partir des années 1850, protège du paludisme. Le vapeur, les armes et le télégraphe sont utiles, mais ils ne soignent pas la « fièvre des marais ».
@@ -30,8 +30,8 @@ Quel progrès a surtout permis aux Européens de survivre à l’intérieur de l
 Pourquoi les missionnaires créaient-ils des écoles dans les villages ?
 
 - [ ] Pour préparer les enfants à devenir soldats
-- [x] Pour éduquer (lire, écrire, compter) et diffuser l’Évangile
 - [ ] Pour apprendre aux Européens les langues africaines
+- [x] Pour éduquer (lire, écrire, compter) et diffuser l’Évangile
 - [ ] Pour recenser les richesses du sous-sol
 
 > Les missionnaires évangélisent, soignent et éduquent : leurs écoles forment les premiers évolués. Ce faisant, elles répandent la langue et les valeurs européennes et facilitent l’acceptation de la domination coloniale.

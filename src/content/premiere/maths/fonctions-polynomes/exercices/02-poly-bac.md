@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Second degré, tangente et optimisation
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Reconnais la structure $ax^2 + bx + c$ avec $a = -1$ : parabole orientée vers le bas.
   - Le sommet se calcule avec $x_S = -\dfrac{b}{2a}$ et $f(x_S) = -\dfrac{\Delta}{4a}$.

@@ -2,7 +2,6 @@
 titre: Type BAC — Commentaire d’un extrait naturaliste
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Répondez d’abord à la question sous-jacente : « pourquoi ce texte est-il naturaliste ? ».
   - Citez un indice pour chacun des trois facteurs (hérédité, milieu, moment) que vous retrouvez.

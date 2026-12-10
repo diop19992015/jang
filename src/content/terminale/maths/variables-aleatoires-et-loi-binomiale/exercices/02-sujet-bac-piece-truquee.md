@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Jeu de pièce truquée et loi binomiale
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Modélise d'abord : n essais indépendantes, deux issues, p constant → loi binomiale.
   - P(X ≤ 1) demande la somme de P(X = 0) et P(X = 1), pas le complémentaire.

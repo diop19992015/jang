@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Droite, plan et sphère dans l’espace
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Calcule d’abord $\overrightarrow{AB}$ et $\overrightarrow{AC}$ : ils servent à la fois au test d’alignement et à la normale du plan.
   - Pour la droite, prends $\overrightarrow{AB}$ comme vecteur directeur ; pour deux équations cartésiennes, élimine le paramètre par paires.
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet type BAC — session 2023 (barème : 10 points)**
+**Sujet type BAC (barème : 10 points)**
 
 Dans un repère orthonormé $(O\,;\,\vec{i},\vec{j},\vec{k})$, on considère les points
 $$

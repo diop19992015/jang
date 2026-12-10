@@ -2,7 +2,6 @@
 titre: "Tchaka : les réformes militaires et la Mfecane"
 difficulte: 1
 type: entrainement
-annee: 2024
 indices:
   - Associe toujours : régiments + couteau court + encerclement.
   - Explique la Mfecane avec le mot « recomposition ».

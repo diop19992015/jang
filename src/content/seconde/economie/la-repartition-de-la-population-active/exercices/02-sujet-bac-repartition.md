@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Répartition de la population active
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Classe d'abord chaque branche : extraction, transformation, service.
   - Croise part d'emploi et part de richesse pour parler de productivité.

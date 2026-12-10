@@ -2,7 +2,6 @@
 titre: Type BFEM — Les temps du présent
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Cherche d’abord les marqueurs temporels : ils donnent souvent le temps tout seuls.
   - Une habitude → présent simple ; une action en cours → présent continu.

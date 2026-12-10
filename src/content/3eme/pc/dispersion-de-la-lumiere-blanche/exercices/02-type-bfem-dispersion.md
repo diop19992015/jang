@@ -2,7 +2,6 @@
 titre: Sujet type BFEM — Décomposition de la lumière blanche
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Lis d'abord les deux documents, puis réponds à chaque question dans l'ordre.
   - N'oublie pas l'unité des longueurs d'onde : le nanomètre (nm).

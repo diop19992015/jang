@@ -11,6 +11,8 @@ $$
 | Radical | le mot de base | **happy** |
 | Suffixe | change la **catégorie** | **-ness** (adjectif → nom) |
 
+:::
+
 :::remarque Deux questions à se poser
 1. Le mot a-t-il changé de **catégorie** ? → c’est le suffixe (*happy → happiness*).
 2. Le mot a-t-il changé de **sens** ? → c’est le préfixe (*happy → unhappy*).

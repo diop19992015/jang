@@ -8,8 +8,8 @@ demo: false
 Dans « I wish I ……… harder last year », quelle forme ?
 
 - [ ] *worked*
-- [x] *had worked*
 - [ ] *work*
+- [x] *had worked*
 - [ ] *would work*
 
 > Le regret porte sur le **passé** (« last year ») : après *wish*, on recule d’un temps → **past perfect** ***had + participe passé***. Le prétérit simple (*worked*) exprimerait un regret **présent**.
@@ -29,8 +29,8 @@ Que signifie « You shouldn’t have come » ?
 
 Quelle phrase exprime correctement un regret au présent avec *be* ?
 
-- [ ] *I wish I was there.*
 - [x] *I wish I were there.*
+- [ ] *I wish I was there.*
 - [ ] *I wish I am there.*
 - [ ] *I wish I will be there.*
 
@@ -41,8 +41,8 @@ Quelle phrase exprime correctement un regret au présent avec *be* ?
 Quelle est la bonne formule pour s’excuser poliment ?
 
 - [ ] *I apologise I was late.*
-- [x] *I apologise for being late.*
 - [ ] *I regret to be late.*
 - [ ] *I regret that I was late to you.*
+- [x] *I apologise for being late.*
 
 > Après ***apologise***, on emploie la préposition ***for*** suivie d’un **nom** ou d’un ***-ing*** : ***for being** late*. *I regret to inform you* est une formule figée d’**annonce défavorable**, pas une excuse.

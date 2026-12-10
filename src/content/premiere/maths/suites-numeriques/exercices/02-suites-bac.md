@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Suites : récurrence, comparaison et convergence
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Pour le sens de variation, calcule $u_{n+1} - u_n$ et factorise en $(n+1)$ et $n$.
   - Pour la récurrence sur $u_n \leq 3$, l’hypothèse $u_n \leq 3$ doit servir à borner $u_{n+1}$.

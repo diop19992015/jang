@@ -1,9 +1,8 @@
 ---
-titre: "BAC — Montagnes et littoraux : analyse de documents"
+titre: "Sujet type BAC — Montagnes et littoraux : analyse de documents"
 description: Sujet d’examen — lecture de profil d’étagement et d’un document sur l’érosion du littoral.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Sur un profil : lis l’altitude de gauche à droite et nomme chaque étage.
   - Érosion : cause (houle, montée des eaux) → conséquence (falaises, plages) → solution.
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** Profil d’une montagne : de 300 m à 2 900 m ; forêt de feuillus jusqu’à 900 m, prairies et hêtres jusqu’à 1 600 m, pelouses entre 2 000 et 2 700 m, neige au-dessus.
 

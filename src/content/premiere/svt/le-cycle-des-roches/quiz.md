@@ -7,8 +7,8 @@ demo: false
 
 Quel processus transforme des sédiments en roche sédimentaire ?
 
-- [ ] La cristallisation
 - [x] La diagenèse (compaction et cimentation)
+- [ ] La cristallisation
 - [ ] La fusion
 - [ ] Le métamorphisme
 
@@ -18,8 +18,8 @@ Quel processus transforme des sédiments en roche sédimentaire ?
 
 Que devient une roche métamorphique si la température continue d’augmenter ?
 
-- [ ] Elle redevient sédimentaire
 - [x] Elle fond et donne un magma
+- [ ] Elle redevient sédimentaire
 - [ ] Elle se transforme en basalte directement
 - [ ] Elle disparaît
 
@@ -30,8 +30,8 @@ Que devient une roche métamorphique si la température continue d’augmenter ?
 Quelle énergie entraîne l’érosion et le transport des sédiments ?
 
 - [ ] L’énergie interne du manteau
-- [x] L’énergie solaire, par l’eau et le vent
 - [ ] L’énergie des éruptions volcaniques
+- [x] L’énergie solaire, par l’eau et le vent
 - [ ] L’énergie de fusion des roches
 
 > C’est l’**énergie solaire** qui anime le climat : pluies, rivières et vent **érodent** les roches et **transportent** les sédiments. L’énergie interne, elle, commande magma, tectonique et métamorphisme.
@@ -40,8 +40,8 @@ Quelle énergie entraîne l’érosion et le transport des sédiments ?
 
 Une roche sédimentaire peut-elle redevenir roche sédimentaire ?
 
-- [ ] Non, le cycle est linéaire et sans retour
 - [x] Oui : elle peut être ré-érodée, transportée et redéposée
+- [ ] Non, le cycle est linéaire et sans retour
 - [ ] Oui, mais seulement après être devenue magma
 - [ ] Non, une fois sédimentaire elle est définitive
 

@@ -18,8 +18,8 @@ Pendant quelle phase du cycle cellulaire l’ADN se réplique-t-il ?
 
 Quel est le résultat d’une mitose chez l’homme ?
 
-- [ ] Deux cellules haploïdes (n = 23)
 - [x] Deux cellules diploïdes identiques à la cellule mère (2n = 46)
+- [ ] Deux cellules haploïdes (n = 23)
 - [ ] Une cellule de 92 chromosomes
 - [ ] Une cellule de 46 chromosomes et une de 23
 
@@ -29,8 +29,8 @@ Quel est le résultat d’une mitose chez l’homme ?
 
 Sur une micrographie, des chromosomes sont alignés au plan médian de la cellule. Quelle phase observe-t-on ?
 
-- [ ] La prophase
 - [x] La métaphase
+- [ ] La prophase
 - [ ] L’anaphase
 - [ ] La télophase
 
@@ -40,8 +40,8 @@ Sur une micrographie, des chromosomes sont alignés au plan médian de la cellul
 
 Combien de chromatides contient un chromosome après la phase S ?
 
-- [ ] Une seule
 - [x] Deux chromatides sœurs reliées par un centromère
+- [ ] Une seule
 - [ ] Quatre chromatides
 - [ ] Aucune, l’ADN est déroulé
 

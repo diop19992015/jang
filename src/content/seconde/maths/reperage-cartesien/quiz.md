@@ -8,8 +8,8 @@ demo: false
 Quelle est la distance entre $A(1\,;1)$ et $B(4\,;5)$ ?
 
 - [ ] 25
-- [x] 5
 - [ ] $\sqrt{13}$
+- [x] 5
 - [ ] 7
 
 > $AB=\sqrt{(4-1)^2+(5-1)^2}=\sqrt{9+16}=\sqrt{25}=5$.
@@ -18,8 +18,8 @@ Quelle est la distance entre $A(1\,;1)$ et $B(4\,;5)$ ?
 
 Quelle est la mesure algébrique $\overrightarrow{AB}(x)$ avec $A(3\,;2)$ et $B(-1\,;5)$ ?
 
-- [ ] 4
 - [x] $-4$
+- [ ] 4
 - [ ] 2
 - [ ] $-2$
 
@@ -29,8 +29,8 @@ Quelle est la mesure algébrique $\overrightarrow{AB}(x)$ avec $A(3\,;2)$ et $B(
 
 Les points $A(0\,;0)$, $B(2\,;6)$ et $C(4\,;12)$ sont :
 
-- [x] alignés
 - [ ] les sommets d’un triangle rectangle
+- [x] alignés
 - [ ] confondus
 - [ ] alignés verticalement
 
@@ -41,8 +41,8 @@ Les points $A(0\,;0)$, $B(2\,;6)$ et $C(4\,;12)$ sont :
 Quelle est l’équation de la droite passant par $A(1\,;3)$ et $B(2\,;7)$ ?
 
 - [ ] $y=4x+1$
-- [x] $y=4x-1$
 - [ ] $y=3x+1$
 - [ ] $x=4y-1$
+- [x] $y=4x-1$
 
 > $a=(7-3)/(2-1)=4$, puis $y=4(x-1)+3=4x-1$.

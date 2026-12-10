@@ -8,8 +8,8 @@ demo: false
 L’achat d’un tracteur par une coopérative relève de quelle opération ?
 
 - [ ] La consommation
-- [x] L’investissement (formation brute de capital)
 - [ ] Le prélèvement obligatoire
+- [x] L’investissement (formation brute de capital)
 - [ ] L’exportation
 
 > Un tracteur sert pendant plusieurs années : c’est un bien durable, donc un investissement. La consommation, elle, fait disparaître le bien immédiatement (nourriture, transport).
@@ -19,9 +19,9 @@ L’achat d’un tracteur par une coopérative relève de quelle opération ?
 À quelle famille d’opérations appartient le salaire versé à un ouvrier ?
 
 - [ ] Aux opérations sur biens et services
-- [x] Aux opérations de répartition
 - [ ] Aux opérations financières
 - [ ] Aux opérations extérieures
+- [x] Aux opérations de répartition
 
 > Le salaire distribue le revenu créé entre les facteurs de production : c’est une rémunération du facteur travail, donc une opération de répartition.
 
@@ -29,9 +29,9 @@ L’achat d’un tracteur par une coopérative relève de quelle opération ?
 
 Qu’est-ce qui finance principalement l’investissement des entreprises ?
 
-- [x] L’épargne des ménages, transformée en crédits par les banques
 - [ ] Les importations
 - [ ] Les prélèvements obligatoires uniquement
+- [x] L’épargne des ménages, transformée en crédits par les banques
 - [ ] Les transferts sociaux
 
 > L’épargne (revenu disponible non consommé) est déposée à la banque, qui accorde des crédits aux entreprises : c’est le cœur des opérations financières.

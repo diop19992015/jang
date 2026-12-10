@@ -8,8 +8,8 @@ demo: false
 Quelle est la bande de relief qui abrite le grenier agricole nord-américain ?
 
 - [ ] Les cordillères de l’Ouest
-- [x] Les Grandes Plaines du Centre
 - [ ] Les Appalaches de l’Est
+- [x] Les Grandes Plaines du Centre
 - [ ] Le plateau du Nunavut
 
 > Les Grandes Plaines, entre les Rocheuses et le Mississippi, possèdent des sols fertiles et un climat favorable : elles produisent le blé, le maïs et le soja des États-Unis et du Canada.
@@ -18,8 +18,8 @@ Quelle est la bande de relief qui abrite le grenier agricole nord-américain ?
 
 Quel handicap naturel pèse sur la côte pacifique des États-Unis ?
 
-- [ ] Les inondations du Mississippi
 - [x] Les séismes liés à la faille de San Andreas
+- [ ] Les inondations du Mississippi
 - [ ] Le pergélisol de l’Arctique
 - [ ] Les tornades de « Tornado Alley »
 
@@ -41,8 +41,8 @@ Pourquoi les Grands Lacs sont-ils un atout majeur pour l’Amérique du Nord ?
 En quoi peut-on dire que « les milieux naturels conditionnent sans dicter » l’occupation du sol ?
 
 - [ ] Parce que la nature n’a aucune influence sur les hommes
-- [ ] Parce que les hommes ignorent totalement le climat
 - [x] Parce que le milieu oriente les activités (plaines → agriculture) mais que la technique permet de les contourner (villes irriguées dans le désert)
+- [ ] Parce que les hommes ignorent totalement le climat
 - [ ] Parce que tous les climats se ressemblent en Amérique du Nord
 
 > Le relief et le climat guident la répartition des populations et des cultures, mais l’irrigation, la climatisation et les transports permettent de s’installer malgré les contraintes : la nature est un cadre, pas une fatalité.

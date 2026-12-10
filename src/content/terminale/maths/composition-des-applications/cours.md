@@ -160,7 +160,7 @@ $$
 (g \circ f)(x) = -(2x+1) + 3 = -2x + 2.
 $$
 
-La composition est encore affine : sa pente est le **produit** des pentes $2 \times (-2) = -4$ ? Non : ici $g$ a pour pente $-1$, donc la pente de $g \circ f$ vaut $2 \times (-1) = -2$, ce qui correspond bien à $-2x+2$.
+La composée est encore affine et sa pente est le **produit** des pentes : $f$ a pour pente $2$ et $g$ pour pente $-1$, donc $g \circ f$ a pour pente $2 \times (-1) = -2$, ce qui correspond bien à $-2x + 2$.
 :::
 
 :::remarque Pour les fonctions affines

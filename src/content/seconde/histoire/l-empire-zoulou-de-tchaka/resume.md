@@ -29,6 +29,8 @@ demo: false
 :::formule La fin
 **1828** : Tchaka est **assassiné** par ses frères → royaume affaibli (Dingane, Mpande) → **1879** : victoire zouloue à **Isandlwana** puis défaite face aux Britanniques à **Ulundi** → **1897** : annexion britannique.
 
+:::
+
 ## Méthode express
 
 1. **Situer** : Afrique australe, KwaZulu-Natal, 1818-1828.

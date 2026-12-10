@@ -35,14 +35,14 @@ Deux primitives de $f$ sur $I$ diffèrent d'une **constante** : si $F$ et $G$ so
 | --- | --- |
 | $0$ | $k$ |
 | $x^n$ ($n \neq -1$) | $\dfrac{x^{n+1}}{n+1}$ |
-| $\dfrac{1}{x}$ | $ln\,\|x\|$ |
+| $\dfrac{1}{x}$ | $\ln\,\vert x\vert$ |
 | $e^x$ | $e^x$ |
 | $e^{ax}$ | $\dfrac{1}{a}\,e^{ax}$ |
-| $\dfrac{1}{x+a}$ | $ln\|x + a\|$ |
+| $\dfrac{1}{x+a}$ | $\ln\vert x + a\vert$ |
 | $\cos x$ | $\sin x$ |
 | $\sin x$ | $-\cos x$ |
 | $u'(x)\,e^{u(x)}$ | $e^{u(x)}$ |
-| $\dfrac{u'(x)}{u(x)}$ | $ln\|u(x)\|$ |
+| $\dfrac{u'(x)}{u(x)}$ | $\ln\vert u(x)\vert$ |
 :::
 
 :::methode Trouver une primitive
@@ -52,7 +52,7 @@ Deux primitives de $f$ sur $I$ diffèrent d'une **constante** : si $F$ et $G$ so
 :::
 
 :::erreur Les erreurs classiques
-1. Oublier que la primitive de $\dfrac{1}{x}$ est $ln\|x\|$ (et non $ln\,x$ si $x$ peut être négatif).
+1. Oublier que la primitive de $\dfrac{1}{x}$ est $\ln\vert x\vert$ (et non $\ln\,x$ si $x$ peut être négatif).
 2. Écrire la primitive de $x^5$ comme $\dfrac{x^6}{6}$ — c'est juste — mais celle de $\dfrac{1}{x^2} = x^{-2}$ comme $\dfrac{x^{-1}}{-1} = -\dfrac{1}{x}$ : vérifier $n \neq -1$.
 3. Oublier le facteur $\dfrac{1}{a}$ dans la primitive de $e^{ax}$ ou de $\cos(ax)$.
 4. Confondre « une primitive » et « l'ensemble des primitives » : sans $+k$, la réponse est incomplète si l'énoncé le demande.
@@ -62,7 +62,7 @@ Deux primitives de $f$ sur $I$ diffèrent d'une **constante** : si $F$ et $G$ so
 Primitives de $f(x) = 3x^2 + \dfrac{2}{x} - e^{2x}$ sur $]0\,;\,+\infty[$ :
 
 $$
-F(x) = x^3 + 2\,ln(x) - \frac{1}{2}\,e^{2x} + k.
+F(x) = x^3 + 2\,\ln(x) - \frac{1}{2}\,e^{2x} + k.
 $$
 
 *Vérification (dérivée) :* $F'(x) = 3x^2 + \dfrac{2}{x} - e^{2x} = f(x)$. ✓
@@ -120,7 +120,7 @@ $$
 
 :::exemple Calcul type
 $$
-\int_1^2 \left(3x^2 + \frac{1}{x}\right)dx = \Big[x^3 + ln\|x\|\Big]_1^2 = (8 + ln\,2) - (1 + ln\,1) = 7 + ln\,2.
+\int_1^2 \left(3x^2 + \frac{1}{x}\right)dx = \Big[x^3 + \ln\vert x\vert\Big]_1^2 = (8 + \ln\,2) - (1 + \ln\,1) = 7 + \ln\,2.
 $$
 :::
 
@@ -203,7 +203,7 @@ Soit $F(x) = \int_0^x (t^2 + 1)\,dt$. Alors $F'(x) = x^2 + 1$ et $F(x) = \dfrac{
 ## Ce qu'il faut retenir
 
 - Primitive : $F' = f$ ; deux primitives diffèrent d'une **constante**.
-- Tableau à connaître : $x^n \to \dfrac{x^{n+1}}{n+1}$ ($n \neq -1$), $\dfrac{1}{x} \to ln\|x\|$, $e^x \to e^x$, $\cos \to \sin$, $\sin \to -\cos$.
+- Tableau à connaître : $x^n \to \dfrac{x^{n+1}}{n+1}$ ($n \neq -1$), $\dfrac{1}{x} \to \ln\vert x\vert$, $e^x \to e^x$, $\cos \to \sin$, $\sin \to -\cos$.
 - $\displaystyle\int_a^b f = F(b) - F(a)$ : toujours **soustraire** la valeur en $a$.
 - Propriétés : linéarité, $\int_a^b = -\int_b^a$, $\int_a^c + \int_c^b$, $(\int_a^x f)' = f(x)$.
 - Aire $= \int f$ si $f \geq 0$ ; entre deux courbes $= \int (f - g)$ si $f \geq g$ ; sinon découper aux changements de signe.

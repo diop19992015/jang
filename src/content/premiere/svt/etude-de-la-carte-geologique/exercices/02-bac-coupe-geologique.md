@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Lecture de carte et réalisation d’une coupe géologique
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : ordonnez les terrains avec la règle du superposé avant de conclure.
   - Document 2 : construisez le tableau des relevés puis projetez verticalement les contacts.

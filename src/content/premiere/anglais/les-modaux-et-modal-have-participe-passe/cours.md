@@ -44,7 +44,7 @@ Un modal est un verbe auxiliaire qui exprime une **nuance** (capacité, obligati
 | *mustn’t* | **interdiction** | *You **mustn’t cheat**.* | tu n’as pas le droit de tricher |
 | *don’t have to* | **absence** d’obligation | *I **don’t have to go**.* | je n’ai pas besoin d’y aller |
 | *needn’t* | inutile | *You **needn’t worry**.* | tu n’as pas à t’inquiéter |
-| *had better* | conseil **pressant** (souvent avec conséquence) | *You**’d better hurry**.* | tu ferais mieux de te presser |
+| *had better* | conseil **pressant** (souvent avec conséquence) | ***You’d better hurry**.* | tu ferais mieux de te presser |
 | *be allowed to* | permission (loi) | *We **are allowed to** enter.* | nous avons le droit d’entrer |
 :::
 

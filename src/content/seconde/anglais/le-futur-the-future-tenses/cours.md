@@ -77,7 +77,7 @@ $$
 - *Awa: « Where is the bus going ? » — Moussa: « I don’t know. »* → prédiction manquante : *It **will** arrive soon.*
 - *Timetable on the wall: « The bus **leaves** at seven. »* → programme officiel.
 - *Moussa pointing at the bus: « Look! It **is going to** leave! »* → preuve visible.
-- *Moussa (deciding now): « Wait! I**’ll** buy a ticket! »* → décision immédiate.
+- *Moussa (deciding now): « Wait! **I’ll** buy a ticket! »* → décision immédiate.
 :::
 
 :::piege *will* n’est pas « le » futur

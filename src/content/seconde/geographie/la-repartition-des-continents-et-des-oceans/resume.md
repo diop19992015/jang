@@ -42,6 +42,8 @@ Hémisphère **Nord** : ≈ **39 %** de terres · hémisphère **Sud** : ≈ **1
 :::formule Le Sénégal sur la carte
 Afrique de l’Ouest, façade **Atlantique** (~500 km de côtes) · mer du **Cap-Vert** au large · fleuves **Sénégal** et **Casamance** · ports **Dakar** et **Saint-Louis** · voisin maritime : l’archipel du **Cap-Vert**.
 
+:::
+
 ## Méthode express
 
 1. **Donner les deux chiffres** : 29 % / 71 %.

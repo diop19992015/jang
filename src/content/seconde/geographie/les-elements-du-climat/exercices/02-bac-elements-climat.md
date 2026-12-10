@@ -1,9 +1,8 @@
 ---
-titre: "BAC — Les éléments du climat : analyse de documents"
+titre: "Sujet type BAC — Les éléments du climat : analyse de documents"
 description: Sujet d’examen — interprétation de courbes de température et de pression, et schéma de circulation.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Sur une courbe : mois chaud, mois froid, amplitude avant toute conclusion.
   - Anticyclone = « A » (beau temps) ; dépression = « D » (pluie).
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** Courbe de température de deux stations : station A — 26 °C de moyenne, amplitude 3 °C ; station B — 5 °C en janvier, 25 °C en juillet, amplitude 20 °C.
 

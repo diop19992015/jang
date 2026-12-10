@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Cultural heritage and moral values
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Repère la fonction du relatif (sujet, COD, possession, lieu, temps) avant de choisir le mot.
   - Dans la traduction, fais correspondre « dont / que / qui » au relatif anglais.

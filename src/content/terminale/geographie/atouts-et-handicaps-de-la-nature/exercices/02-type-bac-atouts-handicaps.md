@@ -2,7 +2,6 @@
 titre: "Type BAC — Atouts et handicaps de la nature en Amérique du Nord"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Décris la carte et le tableau avant toute explication.
   - Classe systématiquement en atouts et handicaps avant de montrer leurs effets.

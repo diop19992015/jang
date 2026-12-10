@@ -2,7 +2,6 @@
 titre: Type BAC — L’Arabie préislamique et la naissance de l’islam
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 = récit de la révélation : repère la date (610), le lieu (Hira) et le nom de l’ange (Gabriel).
   - Document 2 = texte sur l’Arabie préislamique : repère « idoles », « tribus », « Kaaba ».

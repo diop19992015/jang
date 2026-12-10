@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Combustion du méthane et bilan molaire
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Équilibre d'abord l'équation, puis lis les rapports de moles entre les coefficients.
   - n = m/M sur l'espèce connue ; masses = n × M ; conservation : masse avant = masse après.

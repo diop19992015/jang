@@ -1,7 +1,7 @@
 ---
 titre: Gamétogenèse
 accroche: Formation des gamètes · Méiose
-series: S1, S3
+series: L, S1, S3
 ordre: 45
 duree: 40
 demo: false

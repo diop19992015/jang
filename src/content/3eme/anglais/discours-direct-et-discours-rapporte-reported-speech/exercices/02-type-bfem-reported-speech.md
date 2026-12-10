@@ -2,7 +2,6 @@
 titre: Type BFEM — Discours direct et discours rapporté (Reported Speech)
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Lis tout le texte : repère les verbes de parole (said, told, asked) avant de transformer.
   - Pour chaque phrase, applique la méthode : connecteur → pronoms → décalage des temps → ordre direct.

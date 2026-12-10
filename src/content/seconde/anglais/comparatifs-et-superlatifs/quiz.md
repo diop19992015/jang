@@ -8,9 +8,9 @@ demo: false
 « This exercise is ……… than the previous one. »
 
 - [ ] *more easy*
-- [x] *easier*
 - [ ] *the easiest*
 - [ ] *easyer*
+- [x] *easier*
 
 > *Easy* se termine par **-y** : le comparatif se forme en **-y → -ier** → ***easier** than*. La règle *more + adjectif long* ne s’applique pas, et *easyer* fausse l’orthographe (le *y* devient *i*).
 
@@ -30,9 +30,9 @@ demo: false
 « ……… you revise, ……… you will remember. »
 
 - [ ] *More…, more*
-- [x] *The more…, the more*
 - [ ] *The more…, more*
 - [ ] *More…, the more*
+- [x] *The more…, the more*
 
 > Le **double comparatif** de proportion impose ***the*** devant **chaque** terme : ***The more** you revise, **the more** you remember.* C’est la structure *the + comparatif, the + comparatif* = « plus…, plus… ».
 
@@ -40,8 +40,8 @@ demo: false
 
 « He works ……… than his brother, but he plays football ………. »
 
-- [ ] *good… bad*
 - [x] *better… worse*
+- [ ] *good… bad*
 - [ ] *best… worst*
 - [ ] *more good… more bad*
 

@@ -8,9 +8,9 @@ demo: false
 Quel événement déclenche la Seconde Guerre mondiale ?
 
 - [ ] L’attaque de Pearl Harbor
-- [x] L’invasion de la Pologne par l’Allemagne, le 1er septembre 1939
 - [ ] Le krach de 1929
 - [ ] L’entrée de l’URSS dans la guerre
+- [x] L’invasion de la Pologne par l’Allemagne, le 1er septembre 1939
 
 > Le **1er septembre 1939**, l’Allemagne envahit la **Pologne** : la France et la Grande-Bretagne déclarent la guerre. L’entrée des **États-Unis** (déc. 1941) et de l’**URSS** (juin 1941) viendra ensuite mondialiser le conflit.
 
@@ -18,8 +18,8 @@ Quel événement déclenche la Seconde Guerre mondiale ?
 
 Quelles sont les principales étapes de la guerre en Europe ?
 
-- [x] 1940 (défaite française), 1941 (Barbarossa), 1943 (Stalingrad), 1944 (Débarquement), 1945 (capitulation)
 - [ ] 1914, 1917, 1918, 1919, 1920
+- [x] 1940 (défaite française), 1941 (Barbarossa), 1943 (Stalingrad), 1944 (Débarquement), 1945 (capitulation)
 - [ ] 1931, 1933, 1935, 1936, 1938
 - [ ] 1945, 1946, 1947, 1948, 1949
 
@@ -40,9 +40,9 @@ Quel rôle l’Afrique a-t-elle joué dans la Seconde Guerre mondiale ?
 
 Quelles sont les conséquences majeures de la Seconde Guerre mondiale ?
 
-- [x] 50 à 60 millions de morts, Shoah, création de l’ONU, guerre froide, décolonisations
 - [ ] La création de la SDN et le traité de Versailles
 - [ ] La chute du mur de Berlin et l’URSS
+- [x] 50 à 60 millions de morts, Shoah, création de l’ONU, guerre froide, décolonisations
 - [ ] La crise de 1929 et le New Deal
 
 > Le bilan : **50 à 60 millions de morts**, la **Shoah** (6 millions de juifs), l’**ONU** (24 oct. 1945), la **guerre froide** entre États-Unis et URSS et les **décolonisations** — dont l’indépendance du **Sénégal en 1960**.

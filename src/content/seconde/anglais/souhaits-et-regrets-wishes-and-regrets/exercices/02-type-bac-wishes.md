@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Wishes, regrets et irréel
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Repérez le marqueur (wish, if only, it’s time, as if) puis la réalité sous-jacente.
   - Justifiez chaque temps : prétérit (présent), had + pp (passé), would (reproche).

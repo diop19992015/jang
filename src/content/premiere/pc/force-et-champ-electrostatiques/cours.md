@@ -12,7 +12,7 @@ objectifs:
 ---
 
 :::remarque À quoi ça sert au BAC ?
-Le champ électrostatique est le chapitre clé de l’électricité statique : on vous demande chaque année d’appliquer la **loi de Coulomb** (calcul de force entre deux charges), de définir le champ $\\vec{E}$, de dessiner les **lignes de champ** d’une charge ou d’un dipôle, puis de traiter le cas du **champ uniforme** (condensateur plan, forces égales et opposées). C’est aussi la porte d’entrée du chapitre suivant (travail et énergie potentielle électrostatique).
+Le champ électrostatique est le chapitre clé de l’électricité statique : on vous demande chaque année d’appliquer la **loi de Coulomb** (calcul de force entre deux charges), de définir le champ $\vec{E}$, de dessiner les **lignes de champ** d’une charge ou d’un dipôle, puis de traiter le cas du **champ uniforme** (condensateur plan, forces égales et opposées). C’est aussi la porte d’entrée du chapitre suivant (travail et énergie potentielle électrostatique).
 :::
 
 ## La loi de Coulomb
@@ -28,20 +28,20 @@ $$
 
 | Grandeur | Symbole | Unité SI |
 | --- | --- | --- |
-| Force électrostatique | $F$ | $\\mathrm{N}$ (newton) |
-| Charges | $q_1$, $q_2$ | $\\mathrm{C}$ (coulomb) |
-| Distance entre les charges | $d$ | $\\mathrm{m}$ |
-| Constante de Coulomb | $k$ | $8{,}99 \\times 10^{9}\\ \\mathrm{N \\cdot m^{2} \\cdot C^{-2}} \\approx 9 \\times 10^{9}$ |
+| Force électrostatique | $F$ | $\mathrm{N}$ (newton) |
+| Charges | $q_1$, $q_2$ | $\mathrm{C}$ (coulomb) |
+| Distance entre les charges | $d$ | $\mathrm{m}$ |
+| Constante de Coulomb | $k$ | $8{,}99 \times 10^{9}\ \mathrm{N \cdot m^{2} \cdot C^{-2}} \approx 9 \times 10^{9}$ |
 :::
 
 :::methode Appliquer la loi de Coulomb
-1. Convertir les charges en coulombs ($1\\ \\mathrm{\\mu C} = 10^{-6}\\ \\mathrm{C}$, $1\\ \\mathrm{nC} = 10^{-9}\\ \\mathrm{C}$).
+1. Convertir les charges en coulombs ($1\ \mathrm{\mu C} = 10^{-6}\ \mathrm{C}$, $1\ \mathrm{nC} = 10^{-9}\ \mathrm{C}$).
 2. Convertir la distance en mètres.
 3. Appliquer $F = k|q_1q_2|/d^2$ (la valeur est **positive** : le sens est donné par le signe).
 4. Préciser : **attraction** (signes contraires) ou **répulsion** (même signe).
 :::
 
-:::exemple Deux charges de $2\\ \\mathrm{\\mu C}$ et $-3\\ \\mathrm{\\mu C}$ séparées de $0{,}30\\ \\mathrm{m}$
+:::exemple Deux charges de $2\ \mathrm{\mu C}$ et $-3\ \mathrm{\mu C}$ séparées de $0{,}30\ \mathrm{m}$
 $$
 F = 9 \times 10^{9} \times \frac{2 \times 10^{-6} \times 3 \times 10^{-6}}{(0{,}30)^{2}} = 9 \times 10^{9} \times \frac{6 \times 10^{-12}}{0{,}09} = 0{,}6\ \mathrm{N}
 $$
@@ -51,15 +51,15 @@ Signes contraires → force **attractive**.
 
 :::erreur Les erreurs qui coûtent des points
 1. Oublier le **carré** de la distance : c’est $d^2$, pas $d$.
-2. Laisser les charges en $\\mathrm{\\mu C}$ sans convertir en $\\mathrm{C}$.
-3. Oublier $k = 9 \\times 10^{9}$ (et ses unités $\\mathrm{N \\cdot m^2 \\cdot C^{-2}}$).
+2. Laisser les charges en $\mathrm{\mu C}$ sans convertir en $\mathrm{C}$.
+3. Oublier $k = 9 \times 10^{9}$ (et ses unités $\mathrm{N \cdot m^2 \cdot C^{-2}}$).
 4. Confondre la **valeur** de $F$ (toujours $> 0$) et son **sens** (donné par les signes).
 :::
 
 ## Le champ électrostatique
 
 :::definition Champ électrostatique
-Le **champ électrostatique** $\\vec{E}$ en un point est la force subie par une **charge test** $q_0$ positive, placée en ce point, rapportée à cette charge :
+Le **champ électrostatique** $\vec{E}$ en un point est la force subie par une **charge test** $q_0$ positive, placée en ce point, rapportée à cette charge :
 
 $$
 \vec{E} = \frac{\vec{F}}{q_0}
@@ -75,9 +75,9 @@ $$
 
 | Grandeur | Unité SI |
 | --- | --- |
-| $E$ (champ) | $\\mathrm{V \\cdot m^{-1}}$ ou $\\mathrm{N \\cdot C^{-1}}$ |
-| $q$ | $\\mathrm{C}$ |
-| $d$ (distance à la charge) | $\\mathrm{m}$ |
+| $E$ (champ) | $\mathrm{V \cdot m^{-1}}$ ou $\mathrm{N \cdot C^{-1}}$ |
+| $q$ | $\mathrm{C}$ |
+| $d$ (distance à la charge) | $\mathrm{m}$ |
 :::
 
 :::methode Calculer et orienter un champ
@@ -86,16 +86,16 @@ $$
 3. Utiliser ensuite $F = q_0 E$ pour la force sur une charge placée dans ce champ.
 :::
 
-:::exemple Champ à $0{,}20\\ \\mathrm{m}$ d’une charge $q = +4\\ \\mathrm{nC}$
+:::exemple Champ à $0{,}20\ \mathrm{m}$ d’une charge $q = +4\ \mathrm{nC}$
 $$
 E = 9 \times 10^{9} \times \frac{4 \times 10^{-9}}{(0{,}20)^{2}} = \frac{36}{0{,}04} = 900\ \mathrm{V \cdot m^{-1}}
 $$
 
-Sens : radial, vers l’extérieur de $q$. La force sur $q_0 = +2\\ \\mathrm{nC}$ : $F = q_0E = 2 \\times 10^{-9} \\times 900 = 1{,}8 \\times 10^{-6}\\ \\mathrm{N}$.
+Sens : radial, vers l’extérieur de $q$. La force sur $q_0 = +2\ \mathrm{nC}$ : $F = q_0E = 2 \times 10^{-9} \times 900 = 1{,}8 \times 10^{-6}\ \mathrm{N}$.
 :::
 
 :::remarque Superposition des champs
-Si plusieurs charges créent un champ en un point, le champ total est la **somme vectorielle** des champs individuels : $\\vec{E} = \\vec{E_1} + \\vec{E_2} + \\dots$ (en dessinant les vecteurs, pas en additionnant les valeurs).
+Si plusieurs charges créent un champ en un point, le champ total est la **somme vectorielle** des champs individuels : $\vec{E} = \vec{E_1} + \vec{E_2} + \dots$ (en dessinant les vecteurs, pas en additionnant les valeurs).
 :::
 
 ## Lignes de champ
@@ -107,11 +107,11 @@ Les **lignes de champ** sont des courbes dont la tangente en chaque point donne 
 :::formule Propriétés des lignes de champ
 | Propriétés | Signification |
 | --- | --- |
-| Sens : de $+$ vers $-$ | sens du vecteur $\\vec{E}$ |
-| Jamais deux lignes qui se croisent | $\\vec{E}$ a une direction unique |
+| Sens : de $+$ vers $-$ | sens du vecteur $\vec{E}$ |
+| Jamais deux lignes qui se croisent | $\vec{E}$ a une direction unique |
 | Plus elles sont **serrées**, plus $E$ est **grand** | densité ∝ intensité du champ |
 | Perpendiculaires aux conducteurs | champ nul à l’intérieur d’un conducteur au repos |
-| Radiales autour d’une charge ponctuelle | $\\vec{E}$ est radial |
+| Radiales autour d’une charge ponctuelle | $\vec{E}$ est radial |
 :::
 
 :::methode Dessiner le champ d’un dipôle
@@ -134,7 +134,7 @@ Des lignes parallèles (champ **uniforme**) ont toutes la même densité : $E$ e
 ## Le champ uniforme
 
 :::definition Champ électrostatique uniforme
-Un champ est **uniforme** lorsque son vecteur $\\vec{E}$ a la **même norme et la même direction** en tous points de la région étudiée (lignes de champ parallèles et équidistantes).
+Un champ est **uniforme** lorsque son vecteur $\vec{E}$ a la **même norme et la même direction** en tous points de la région étudiée (lignes de champ parallèles et équidistantes).
 :::
 
 :::formule Champ uniforme entre deux armatures planes
@@ -144,9 +144,9 @@ $$
 
 | Grandeur | Unité SI |
 | --- | --- |
-| $E$ | $\\mathrm{V \\cdot m^{-1}}$ |
-| $U$ (tension entre les armatures) | $\\mathrm{V}$ |
-| $d$ (distance entre les armatures) | $\\mathrm{m}$ |
+| $E$ | $\mathrm{V \cdot m^{-1}}$ |
+| $U$ (tension entre les armatures) | $\mathrm{V}$ |
+| $d$ (distance entre les armatures) | $\mathrm{m}$ |
 :::
 
 :::formule Force dans un champ uniforme
@@ -157,12 +157,12 @@ $$
 La force est **constante** (car $E$ est constant) : le travail se calcule simplement, c’est la base du chapitre suivant.
 :::
 
-:::exemple Condensateur plan : $U = 12\\ \\mathrm{V}$, $d = 2{,}0\\ \\mathrm{cm} = 0{,}02\\ \\mathrm{m}$
+:::exemple Condensateur plan : $U = 12\ \mathrm{V}$, $d = 2{,}0\ \mathrm{cm} = 0{,}02\ \mathrm{m}$
 $$
 E = \frac{U}{d} = \frac{12}{0{,}02} = 600\ \mathrm{V \cdot m^{-1}}
 $$
 
-Force sur un ion $\\mathrm{Na^+}$ ($q = 1{,}6 \\times 10^{-19}\\ \\mathrm{C}$) :
+Force sur un ion $\mathrm{Na^+}$ ($q = 1{,}6 \times 10^{-19}\ \mathrm{C}$) :
 
 $$
 F = qE = 1{,}6 \times 10^{-19} \times 600 = 9{,}6 \times 10^{-17}\ \mathrm{N}
@@ -175,9 +175,9 @@ Entre les deux armatures d’un **condensateur plan**, le champ est parfaitement
 
 ## Ce qu’il faut retenir
 
-- Loi de Coulomb : $F = k|q_1q_2|/d^2$ ($k = 9 \\times 10^{9}\\ \\mathrm{N \\cdot m^2 \\cdot C^{-2}}$), SI, $d$ en mètres.
-- $\\vec{E} = \\vec{F}/q_0$ ; champ d’une charge : $E = k|q|/d^2$ ; sens radial ($+$ sortant, $-$ entrant).
-- Superposition : $\\vec{E}$ total = somme **vectorielle**.
+- Loi de Coulomb : $F = k|q_1q_2|/d^2$ ($k = 9 \times 10^{9}\ \mathrm{N \cdot m^2 \cdot C^{-2}}$), SI, $d$ en mètres.
+- $\vec{E} = \vec{F}/q_0$ ; champ d’une charge : $E = k|q|/d^2$ ; sens radial ($+$ sortant, $-$ entrant).
+- Superposition : $\vec{E}$ total = somme **vectorielle**.
 - Lignes de champ : de $+$ vers $-$, ne se croisent pas, densité ∝ intensité.
 - Champ uniforme : $E = U/d$ ; force $F = q_0E$ constante.
-- Unités : $F$ en $\\mathrm{N}$, $q$ en $\\mathrm{C}$, $E$ en $\\mathrm{V \\cdot m^{-1}}$, $d$ en $\\mathrm{m}$.
+- Unités : $F$ en $\mathrm{N}$, $q$ en $\mathrm{C}$, $E$ en $\mathrm{V \cdot m^{-1}}$, $d$ en $\mathrm{m}$.

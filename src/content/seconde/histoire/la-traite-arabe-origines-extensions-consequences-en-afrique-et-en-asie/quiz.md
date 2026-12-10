@@ -10,8 +10,8 @@ demo: false
 ## Question
 À quelle époque commence la traite arabe ?
 
-- [x] Au VIIe siècle, avec l’expansion de l’islam
 - [ ] Au XVe siècle, avec les grandes découvertes
+- [x] Au VIIe siècle, avec l’expansion de l’islam
 - [ ] Au XVIe siècle, avec la traite atlantique
 - [ ] Au XIXe siècle, avec la colonisation
 
@@ -20,9 +20,9 @@ demo: false
 ## Question
 Quelles sont les trois grandes voies de la traite arabe ?
 
-- [x] Le Sahara, la mer Rouge et l’océan Indien
 - [ ] L’Atlantique, la Méditerranée et le golfe de Guinée
 - [ ] Le fleuve Congo, le Nil et le Niger
+- [x] Le Sahara, la mer Rouge et l’océan Indien
 - [ ] La mer Rouge, le golfe de Guinée et le Pacifique
 
 > Les captifs circulent par voie saharienne (vers le Maghreb et l’Égypte), par la mer Rouge (vers la péninsule Arabique) et par l’océan Indien (vers l’Inde et la Perse).

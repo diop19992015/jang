@@ -18,8 +18,8 @@ Quelle cellule le VIH infecte-t-il en priorité ?
 
 Quelle est la particularité du VIH par rapport aux autres virus ?
 
-- [x] C’est un rétrovirus : sa transcriptase inverse copie son ARN en ADN qu’il intègre au génome
 - [ ] Il contient de l’ADN et jamais d’ARN
+- [x] C’est un rétrovirus : sa transcriptase inverse copie son ARN en ADN qu’il intègre au génome
 - [ ] Il ne contient aucune enzyme
 - [ ] Il ne se réplique que dans les globules rouges
 
@@ -40,8 +40,8 @@ Quand le diagnostic de SIDA est-il posé ?
 
 Quelle affirmation est correcte ?
 
-- [ ] Le VIH se transmet par les baisers et les moustiques
 - [x] Un sujet sous traitement, dont la charge virale est indétectable, ne transmet pas le VIH (I=I)
+- [ ] Le VIH se transmet par les baisers et les moustiques
 - [ ] Une personne indétectable est guérie
 - [ ] Le préservatif ne sert à rien si on se sent bien
 

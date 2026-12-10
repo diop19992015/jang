@@ -8,9 +8,9 @@ demo: false
 « If you ……… hard, you ……… the BAC next year. »
 
 - [ ] *will work / pass*
-- [x] *work / will pass*
 - [ ] *worked / would pass*
 - [ ] *will work / would pass*
+- [x] *work / will pass*
 
 > Le **type 1** (possibilité réelle) impose : condition au **présent simple**, conséquence en ***will + base***. Après *if*, on ne met **jamais** *will* — c’est la faute la plus pénalisée du chapitre.
 
@@ -30,9 +30,9 @@ demo: false
 « If she ……… earlier, she ……… the minibus. »
 
 - [ ] *left / would catch*
-- [x] *had left / would have caught*
 - [ ] *would have left / would have caught*
 - [ ] *has left / will catch*
+- [x] *had left / would have caught*
 
 > Le regret porte sur un passé **terminé** (elle ne l’a pas pris) → **type 3** : *if* + ***had + pp***, conséquence ***would have + pp***. *Would* dans la condition est interdit, et un type 1 (*will catch*) contredirait l’idée de regret.
 
@@ -41,8 +41,8 @@ demo: false
 « If I had taken the early bus, I ……… home now. »
 
 - [ ] *would have been*
-- [x] *would be*
 - [ ] *will be*
+- [x] *would be*
 - [ ] *was*
 
 > **Conditionnel mixte** : la condition est au passé (*had taken*) mais la conséquence est **au présent** (*now* → je ne suis pas chez moi **maintenant**) → ***would + base*** : *would be*. Le type 3 pur (*would have been*) parlerait d’une conséquence passée.

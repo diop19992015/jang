@@ -2,7 +2,6 @@
 titre: Sujet type BFEM — Système d’équations et problème
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Dans la partie A, isole $y$ dans la seconde équation puis substitue dans la première.
   - Dans la partie B, écris deux équations : une pour les quantités, une pour les sommes.

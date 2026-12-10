@@ -2,7 +2,6 @@
 titre: "Type BAC — Le modèle de développement économique et social chinois"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Appuie chaque affirmation sur un chiffre ou un exemple des documents.
   - Sépare bien la partie « succès » de la partie « limites ».
@@ -52,7 +51,7 @@ Carte des projets chinois en Afrique : autoroutes, ports, chemins de fer, zones 
 
 **1. Évolution des indicateurs.**
 
-Entre 1978 et 2023, tous les indicateurs explosent : le PIB est passé de 150 à **18 000 milliards $** (×120), le PIB/habitant de 156 à **12 600 $** (×80), les exportations de 10 à environ **3 500 milliards $**, et le rang mondial du PIB de la 10e à la **2e place**. La part des pauvres est tombée de plus de 80 % à moins de 1 %.
+Entre 1978 et 2023, tous les indicateurs explosent : le PIB est passé de 150 à **18 000 milliards \$** (×120), le PIB/habitant de 156 à **12 600 \$** (×80), les exportations de 10 à environ **3 500 milliards $**, et le rang mondial du PIB de la 10e à la **2e place**. La part des pauvres est tombée de plus de 80 % à moins de 1 %.
 
 **2. La sortie de pauvreté.**
 

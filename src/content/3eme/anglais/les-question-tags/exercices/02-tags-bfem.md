@@ -2,7 +2,6 @@
 titre: Type BFEM — Question tags et réponses courtes
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Repère l’auxiliaire de chaque phrase avant de former le tag.
   - Inverse toujours la polarité et vérifie les cas particuliers (aren’t I, will you, shall we).

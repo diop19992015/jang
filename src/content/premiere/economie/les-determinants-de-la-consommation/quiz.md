@@ -7,8 +7,8 @@ demo: false
 
 Qu’est-ce que l’effet de démonstration ?
 
-- [ ] La hausse de la consommation quand le prix baisse
 - [x] L’imitation des ménages riches, qui pousse un ménage à consommer davantage sans hausse de revenu
+- [ ] La hausse de la consommation quand le prix baisse
 - [ ] La baisse de la consommation quand le revenu diminue
 - [ ] L’augmentation de l’épargne grâce à la publicité
 
@@ -19,9 +19,9 @@ Qu’est-ce que l’effet de démonstration ?
 Qu’est-ce que l’effet cliquet ?
 
 - [ ] La consommation augmente quand le prix augmente
-- [x] La consommation augmente vite avec le revenu mais ne redescend presque plus quand il baisse
 - [ ] L’épargne augmente automatiquement avec le revenu
 - [ ] La consommation suit exactement le revenu dans les deux sens
+- [x] La consommation augmente vite avec le revenu mais ne redescend presque plus quand il baisse
 
 > L’**effet cliquet** est une **asymétrie** : on s’habitue à un niveau de vie (logement, école, abonnements) et on ne le réduit pas quand le revenu chute. Le ménage compense en puisant dans son épargne ou en s’endettant.
 
@@ -29,8 +29,8 @@ Qu’est-ce que l’effet cliquet ?
 
 Quand le prix d’un bien baisse, quels effets se produisent sur sa consommation ?
 
-- [x] L’effet de revenu (pouvoir d’achat qui augmente) et l’effet de substitution (le bien remplace les autres)
 - [ ] L’effet de démonstration et l’effet cliquet
+- [x] L’effet de revenu (pouvoir d’achat qui augmente) et l’effet de substitution (le bien remplace les autres)
 - [ ] Aucun effet : le prix ne modifie pas la consommation
 - [ ] Uniquement l’effet de substitution
 
@@ -41,8 +41,8 @@ Quand le prix d’un bien baisse, quels effets se produisent sur sa consommation
 Quel est le déterminant principal de la consommation ?
 
 - [ ] La publicité
-- [x] Le revenu du ménage
 - [ ] Le prix des biens de luxe
+- [x] Le revenu du ménage
 - [ ] La taille du panier
 
 > Le **revenu** fixe le niveau général de consommation : $Y \uparrow \Rightarrow C \uparrow$. Les prix orientent surtout la **répartition** du budget entre les biens. C’est aussi pourquoi une pmc élevée fait des transferts sociaux un instrument de relance très efficace.

@@ -30,9 +30,9 @@ Quel est le but principal d’un texte explicatif ?
 Quel connecteur introduit une conséquence ?
 
 - [ ] *car*
-- [x] *donc*
 - [ ] *puisque*
 - [ ] *par exemple*
+- [x] *donc*
 
 > **« Donc »** (comme *ainsi, c’est pourquoi, par conséquent*) introduit une **conséquence** : ce qui résulte. *Car* et *puisque* introduisent une **cause** (le motif), *par exemple* introduit une **illustration**. Ne mélangez pas la flèche de la logique : cause → conséquence.
 
@@ -40,8 +40,8 @@ Quel connecteur introduit une conséquence ?
 
 Pourquoi dit-on qu’un texte explicatif « masque son énonciateur » ?
 
-- [ ] Parce qu’il est toujours anonyme
 - [x] Parce qu’il évite le « je » et emploie le présent ou le passif pour paraître objectif
+- [ ] Parce qu’il est toujours anonyme
 - [ ] Parce qu’il est écrit dans une langue étrangère
 - [ ] Parce qu’il ne contient aucun verbe conjugué
 

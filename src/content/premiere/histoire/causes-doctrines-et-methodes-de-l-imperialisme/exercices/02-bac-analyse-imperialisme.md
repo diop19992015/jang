@@ -1,8 +1,7 @@
 ---
-titre: "BAC — L’impérialisme : causes, doctrines et méthodes (analyse de documents)"
+titre: "Sujet type BAC — L’impérialisme : causes, doctrines et méthodes (analyse de documents)"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Distingue les trois catégories : causes, doctrines, méthodes.
   - Analyse la phrase de Jules Ferry comme un document : nature, auteur, fonction.
@@ -11,7 +10,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** « Il faut dire ouvertement qu’aux races supérieures appartient le droit de civiliser les races inférieures. » (Jules Ferry, discours à la Chambre des députés, 1883.)
 

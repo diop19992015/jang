@@ -7,10 +7,10 @@ demo: false
 
 Que dit la théorie des avantages absolus d'Adam Smith ?
 
-- [x] Chaque pays doit se spécialiser dans le bien qu'il produit à moindre coût
 - [ ] Seuls les pays riches doivent produire des manufactures
 - [ ] Il faut interdire les importations des pays non spécialisés
 - [ ] Le commerce profite uniquement au pays exportateur
+- [x] Chaque pays doit se spécialiser dans le bien qu'il produit à moindre coût
 
 > **Smith** soutient que chaque pays gagne à produire là où son **coût est le plus faible** et à échanger : la spécialisation selon les **avantages absolus** augmente la production mondiale. Sa limite : un pays défavorable partout ne trouve aucun avantage — d'où Ricardo.
 
@@ -30,9 +30,9 @@ Qu'est-ce qu'un avantage comparatif ?
 D'après Ricardo, que se passe-t-il si le Sénégal est moins efficace que la France pour les deux biens ?
 
 - [ ] Le Sénégal ne doit rien exporter
-- [x] Le Sénégal a quand même un avantage comparatif sur le bien où il sacrifie le moins d'autre bien
 - [ ] La France doit tout lui acheter
 - [ ] Les deux pays doivent rester en autarcie
+- [x] Le Sénégal a quand même un avantage comparatif sur le bien où il sacrifie le moins d'autre bien
 
 > C'est le cœur de la théorie de **Ricardo** : on compare les **coûts d'opportunité internes** de chaque pays, pas leurs productivités absolues. Le pays le moins efficace se spécialise là où son **désavantage est le plus faible** et gagne au commerce.
 

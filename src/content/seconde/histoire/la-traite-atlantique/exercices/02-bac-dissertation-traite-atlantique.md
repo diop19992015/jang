@@ -1,9 +1,8 @@
 ---
-titre: "BAC — Dissertation : origines, déroulement, résistances et conséquences de la traite"
+titre: "Sujet type BAC — Dissertation : origines, déroulement, résistances et conséquences de la traite"
 description: Sujet d’examen — dissertation complète sur la traite atlantique.
 difficulte: 3
 type: bac
-annee: 2023
 series: L, S1, S2, S3, S4, S5
 ordre: 2
 duree: 45
@@ -12,7 +11,7 @@ demo: false
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Sujet :**
 

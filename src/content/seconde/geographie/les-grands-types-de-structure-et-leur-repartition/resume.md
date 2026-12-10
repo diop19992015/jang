@@ -23,11 +23,17 @@ demo: false
 :::formule Repères de lecture d’une coupe
 **Anticlinal** = voûte (Ω), roches **vieilles** au centre · **Synclinal** = cuvette (∪), roches **jeunes** au centre. Plus on s’enfonce au centre d’un pli, plus on descend dans le temps géologique.
 
+:::
+
 :::formule La répartition mondiale
 **Chaînes jeunes** (Alpes, Himalaya) : plis et chevauchements · **Chaînes anciennes** (Fouta, Scandinavie) : massifs érodés · **Cratons** : plates-formes stables (dont le **craton ouest-africain** du Sénégal) · **Océans** : dorsales et bassins.
 
+:::
+
 :::formule Le Sénégal
 Nord : **massifs cristallins** (Fouta Djallon, Boundou) · Sud : **bassins sédimentaires** (Casamance, phosphates) · ensemble **stable**, sans grande faille active.
+
+:::
 
 ## Méthode express
 

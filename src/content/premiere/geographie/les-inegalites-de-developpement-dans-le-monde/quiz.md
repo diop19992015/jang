@@ -7,9 +7,9 @@ demo: false
 
 Quelle est la différence entre croissance et développement ?
 
-- [x] La croissance mesure l’augmentation du PIB, le développement mesure l’amélioration des conditions de vie
 - [ ] Ce sont deux synonymes utilisés par l’ONU
 - [ ] La croissance concerne les pays pauvres, le développement les pays riches
+- [x] La croissance mesure l’augmentation du PIB, le développement mesure l’amélioration des conditions de vie
 - [ ] Le développement ne dépend que du nombre d’habitants
 
 > La **croissance** est une augmentation de la richesse produite (PIB) ; le **développement** englobe santé, éducation et revenus : il peut y avoir croissance sans développement.
@@ -18,8 +18,8 @@ Quelle est la différence entre croissance et développement ?
 
 Que mesure l’IDH ?
 
-- [x] Le niveau de développement humain, combinant santé, éducation et niveau de vie
 - [ ] Le taux de natalité d’un pays
+- [x] Le niveau de développement humain, combinant santé, éducation et niveau de vie
 - [ ] La richesse totale produite par un pays
 - [ ] Le pourcentage de population urbaine
 

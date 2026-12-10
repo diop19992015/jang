@@ -8,9 +8,9 @@ demo: false
 Combien de solutions réelles a l’équation $x^2-4x+4=0$ ?
 
 - [ ] Deux solutions distinctes
-- [x] Une solution double
 - [ ] Aucune solution
 - [ ] Trois solutions
+- [x] Une solution double
 
 > $\Delta=16-16=0$ : l’équation admet une unique solution double $x=-b/2a=4/2=2$. C’est $(x-2)^2=0$.
 
@@ -41,8 +41,8 @@ La parabole $y=x^2-6x+5$ a pour sommet :
 Quelle est la solution de $x^2-x-6>0$ ?
 
 - [ ] $]-2\,;3[$
-- [x] $]-\infty\,;-2[\ \cup\ ]3\,;+\infty[$
 - [ ] $]-\infty\,;-2[$
 - [ ] $\mathbb{R}$
+- [x] $]-\infty\,;-2[\ \cup\ ]3\,;+\infty[$
 
 > $\Delta=25$, racines $-2$ et $3$. Comme $a=1>0$, le trinôme est positif à l’extérieur de l’intervalle racines : $x<-2$ ou $x>3$.

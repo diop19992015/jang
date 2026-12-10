@@ -1,9 +1,8 @@
 ---
-titre: "BAC — Planisphère, courants marins : analyse de documents"
+titre: "Sujet type BAC — Planisphère, courants marins : analyse de documents"
 description: Sujet d’examen — commentaire de carte des océans, des mers et des courants marins.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Commence par la légende, l’échelle et le titre de la carte.
   - Pour chaque courant : type (chaud/froid), trajet, effet.
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** Planisphère des courants marins : flèches rouges (Gulf Stream, courant équatorial nord) et flèches bleues (courant des Canaries, courant de Humboldt).
 

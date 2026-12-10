@@ -29,8 +29,8 @@ De combien la température baisse-t-elle en moyenne tous les 100 m d’altitude 
 
 Quel vent apporte l’humidité à l’hivernage sénégalais ?
 
-- [x] La mousson de sud-ouest, venue de l’Atlantique
 - [ ] L’harmattan, venu du Sahara
+- [x] La mousson de sud-ouest, venue de l’Atlantique
 - [ ] Les alizés polaires
 - [ ] Le mistral de la vallée du Rhône
 

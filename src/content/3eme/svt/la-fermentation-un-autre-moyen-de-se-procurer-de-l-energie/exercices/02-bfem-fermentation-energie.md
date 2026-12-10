@@ -2,7 +2,6 @@
 titre: Sujet type BFEM — Fermentation et énergie
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Écris d’abord les deux équations bilans, puis vérifie le bilan en carbone.
   - Pour le tableau comparatif, utilise toujours les mêmes critères : oxygène, énergie, produits.

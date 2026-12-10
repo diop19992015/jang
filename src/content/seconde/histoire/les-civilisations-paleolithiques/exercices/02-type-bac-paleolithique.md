@@ -2,7 +2,6 @@
 titre: "Type BAC — Les civilisations paléolithiques"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifie la nature de chaque document avant de le commenter.
   - Appuie chaque affirmation sur une date, un lieu ou un nom d’outil.

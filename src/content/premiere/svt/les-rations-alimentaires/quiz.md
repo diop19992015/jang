@@ -8,9 +8,9 @@ demo: false
 Que désigne la ration alimentaire d’une personne ?
 
 - [ ] Les aliments d’un seul repas
-- [x] L’ensemble des aliments consommés en 24 heures
 - [ ] Les seuls aliments énergétiques de la journée
 - [ ] La quantité de calories d’un petit-déjeuner
+- [x] L’ensemble des aliments consommés en 24 heures
 
 > La **ration alimentaire** couvre toute la **journée** (24 h) : elle doit répondre au besoin en énergie et aux besoins en matière, avec les six groupes d’aliments.
 
@@ -18,8 +18,8 @@ Que désigne la ration alimentaire d’une personne ?
 
 Un apport quotidien nettement supérieur au besoin entraîne :
 
-- [ ] Une carence en vitamines
 - [x] Un surpoids puis une obésité, avec risque de diabète et d’hypertension
+- [ ] Une carence en vitamines
 - [ ] Une anémie
 - [ ] Un goitre
 
@@ -41,8 +41,8 @@ Quel nutriment manque en cas d’anémie ?
 Quelle est la différence entre le kwashiorkor et le marasme ?
 
 - [ ] Le kwashiorkor est un excès de protéines, le marasme un excès de sucre
-- [x] Le kwashiorkor vient d’un manque de protéines, le marasme d’un manque d’énergie et de protéines
 - [ ] Ce sont deux noms pour la même maladie
+- [x] Le kwashiorkor vient d’un manque de protéines, le marasme d’un manque d’énergie et de protéines
 - [ ] Le marasme vient d’un manque d’iode, le kwashiorkor d’un manque de fer
 
 > **Kwashiorkor** : carence **protéique** (œdèmes, amaigrissement musculaire). **Marasme** : dénutrition en **énergie et protéines** (amaigrissement extrême, peau plissée).

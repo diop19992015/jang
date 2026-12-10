@@ -21,7 +21,7 @@ L'exponentielle est la fonction **la plus utilisée** du programme : modèles de
 ## Définition et propriétés
 
 :::definition Fonction exponentielle
-La fonction $x \mapsto e^x$ (notée $exp$) est définie sur $\mathbb{R}$. Elle est caractérisée par :
+La fonction $x \mapsto e^x$ (notée $\exp$) est définie sur $\mathbb{R}$. Elle est caractérisée par :
 
 $$
 e^0 = 1, \qquad e^{x+y} = e^x \times e^y, \qquad (e^x)' = e^x.
@@ -65,7 +65,7 @@ e^{-2} = \frac{1}{e^2}.
 $$
 
 $$
-2\,e^x = e^{x+ln(2)} \quad (\text{car } 2 = e^{ln\,2}).
+2\,e^x = e^{x+\ln(2)} \quad (\text{car } 2 = e^{\ln\,2}).
 $$
 :::
 
@@ -99,7 +99,7 @@ En $-\infty$, $e^x$ tend vers $0$ très vite : c'est elle qui « gagne » face �
 $e^x$ est strictement croissante et bijective de $\mathbb{R}$ vers $]0\,;\,+\infty[$ :
 
 $$
-e^x = k \;\text{ admet une solution} \iff k > 0, \quad \text{et alors } x = ln(k).
+e^x = k \;\text{ admet une solution} \iff k > 0, \quad \text{et alors } x = \ln(k).
 $$
 
 $$
@@ -112,14 +112,14 @@ $$
 :::methode Résoudre une équation exponentielle
 1. **Isoler** l'exponentielle : $e^{u(x)} = k$.
 2. Si $k \leq 0$ : **aucune solution** (car $e^{\bullet} > 0$).
-3. Si $k > 0$ : passer au logarithme $u(x) = ln(k)$, puis résoudre.
+3. Si $k > 0$ : passer au logarithme $u(x) = \ln(k)$, puis résoudre.
 4. Autre cas : mettre les deux membres sous la forme $e^{\bullet}$ puis utiliser $e^u = e^v \iff u = v$.
 :::
 
 :::exemple Résolutions
 *$e^{2x} = e^{x+3}$ :* $2x = x + 3$, donc $x = 3$.
 
-*$e^x = 5$ :* $x = ln(5) \approx 1{,}61$.
+*$e^x = 5$ :* $x = \ln(5) \approx 1{,}61$.
 
 *$e^{x} = -2$ :* aucune solution (impossible : $e^x > 0$).
 
@@ -129,7 +129,7 @@ $$
 X^2 - 3X + 2 = (X-1)(X-2) = 0 \iff X = 1 \;\text{ou}\; X = 2,
 $$
 
-soit $e^x = 1 \Rightarrow x = 0$, ou $e^x = 2 \Rightarrow x = ln(2)$.
+soit $e^x = 1 \Rightarrow x = 0$, ou $e^x = 2 \Rightarrow x = \ln(2)$.
 :::
 
 :::formule Inéquations exponentielles
@@ -140,7 +140,7 @@ e^u < e^v \iff u < v, \qquad
 e^u \leq e^v \iff u \leq v.
 $$
 
-Pour $k > 0$ : $e^x < k \iff x < ln(k)$ ; $e^x > k \iff x > ln(k)$.
+Pour $k > 0$ : $e^x < k \iff x < \ln(k)$ ; $e^x > k \iff x > \ln(k)$.
 :::
 
 :::piege L'inégalité du moment
@@ -186,7 +186,7 @@ $$
 :::erreur Ce que le correcteur cherche toujours
 1. La factorisation par $e^x$ **écrite**, avec la remarque « $e^x > 0$ donc le signe de $f'$ est celui de l'autre facteur ».
 2. Les limites en $-\infty$ **et** en $+\infty$ (beaucoup d'élèves oublient $-\infty$).
-3. Dans une équation $e^x = k$ : la condition $k > 0$ avant de répondre $x = ln(k)$.
+3. Dans une équation $e^x = k$ : la condition $k > 0$ avant de répondre $x = \ln(k)$.
 :::
 
 ## Ce qu'il faut retenir
@@ -194,6 +194,6 @@ $$
 - $e^x > 0$ pour tout $x$ ; $e^0 = 1$ ; $(e^x)' = e^x$ ; strictement croissante.
 - $e^{x+y} = e^x e^y$, $e^{x-y} = \dfrac{e^x}{e^y}$, $(e^x)^n = e^{nx}$, $e^{-x} = \dfrac{1}{e^x}$ — jamais de somme.
 - Limites : $e^x \to 0$ en $-\infty$ (asymptote $y = 0$ à gauche), $e^x \to +\infty$ en $+\infty$ ; $e^x$ domine toute puissance.
-- $e^x = k$ : solution unique $x = ln(k)$ si $k > 0$, sinon aucune ; $e^u = e^v \iff u = v$.
+- $e^x = k$ : solution unique $x = \ln(k)$ si $k > 0$, sinon aucune ; $e^u = e^v \iff u = v$.
 - $e^u < e^v \iff u < v$ (croissance).
 - Étude : dériver puis **factoriser par $e^x$** ; ne pas oublier les limites aux deux bornes.

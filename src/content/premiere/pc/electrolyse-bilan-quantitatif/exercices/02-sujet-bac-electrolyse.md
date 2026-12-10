@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Électrolyse, réactions aux électrodes et bilan quantitatif
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Partie A : applique la règle anode = oxydation, cathode = réduction.
   - Partie B : Q = I × t (secondes), puis n = Q/(zF), puis m = n × M.
@@ -11,7 +10,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC scientifique, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** « Dans l’usine de chlore-soude, une solution concentrée de chlorure de sodium est électrolysée : à l’anode, un gaz jaune-vert est dégagé ; à la cathode, un gaz incolore inodore ; la solution de sortie est alcaline. » (D’après un manuel de procédés chimiques.)
 

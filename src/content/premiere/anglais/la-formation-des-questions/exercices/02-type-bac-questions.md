@@ -2,7 +2,6 @@
 titre: Sujet type BAC — La formation des questions
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Distinguez question directe (inversion) et question indirecte (ordre direct).
   - Repérez l’auxiliaire : be, have, modal, sinon emprunt de do / does / did.

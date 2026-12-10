@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Composés oxygénés : fonctions et caractérisation
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Commence par identifier la fonction de chaque molécule à partir du motif (position du C=O notamment).
   - Essai de Fehling : précipité rouge brique = aldéhyde ; solution bleue = négatif (cétone, témoin).
@@ -11,11 +10,11 @@ indices:
 
 ## Énoncé
 
-**Contexte.** Trois produits organiques, notés **A**, **B** et **C**, ont la formule brute $\\mathrm{C_3H_6O}$ :
+**Contexte.** Trois produits organiques, notés **A**, **B** et **C**, ont la formule brute $\mathrm{C_3H_6O}$ :
 
-- **A** : $\\mathrm{CH_3CH_2CHO}$ (propanal)
-- **B** : $\\mathrm{CH_3COCH_3}$ (propanone)
-- **C** : un composé de formule $\\mathrm{C_2H_6O}$ utilisé comme désinfectant, $\\mathrm{CH_3CH_2OH}$ (éthanol)
+- **A** : $\mathrm{CH_3CH_2CHO}$ (propanal)
+- **B** : $\mathrm{CH_3COCH_3}$ (propanone)
+- **C** : un composé de formule $\mathrm{C_2H_6O}$ utilisé comme désinfectant, $\mathrm{CH_3CH_2OH}$ (éthanol)
 
 On réalise les essais suivants : liqueur de Fehling chauffée 2 min, réactif de Schiff, et on ajoute du brome au bromure.
 
@@ -34,7 +33,7 @@ On réalise les essais suivants : liqueur de Fehling chauffée 2 min, réactif d
 
 **Partie C — Oxydation** (2 points)
 
-8. Écrire l’équation de l’oxydation de A en acide propanoïque (notation $\\mathrm{[O]}$). (1 pt)
+8. Écrire l’équation de l’oxydation de A en acide propanoïque (notation $\mathrm{[O]}$). (1 pt)
 9. Pourquoi B résiste-t-elle à cette oxydation ? (1 pt)
 
 **Barème total : 10 points**
@@ -43,29 +42,29 @@ On réalise les essais suivants : liqueur de Fehling chauffée 2 min, réactif d
 
 **1. Identification des fonctions.**
 
-- **A** ($\\mathrm{CH_3CH_2CHO}$) : le groupe $\\mathrm{C=O}$ est en **bout de chaîne** et porte un H → fonction **aldéhyde**.
-- **B** ($\\mathrm{CH_3COCH_3}$) : le $\\mathrm{C=O}$ est au **milieu**, lié à deux carbones → fonction **cétone**.
-- **C** ($\\mathrm{CH_3CH_2OH}$) : groupe $\\mathrm{-OH}$ sur un carbone saturé → fonction **alcool** (alcool éthylique).
+- **A** ($\mathrm{CH_3CH_2CHO}$) : le groupe $\mathrm{C=O}$ est en **bout de chaîne** et porte un H → fonction **aldéhyde**.
+- **B** ($\mathrm{CH_3COCH_3}$) : le $\mathrm{C=O}$ est au **milieu**, lié à deux carbones → fonction **cétone**.
+- **C** ($\mathrm{CH_3CH_2OH}$) : groupe $\mathrm{-OH}$ sur un carbone saturé → fonction **alcool** (alcool éthylique).
 
 **2. Isomérie A / B.**
 
-A et B ont la même formule brute ($\\mathrm{C_3H_6O}$) mais un **arrangement différent** des atomes : fonction **aldéhyde** pour A, **cétone** pour B. Ce sont des **isomères fonctionnels** : la position du carbone carbonyle change les propriétés chimiques (A réducteur, B non réducteur), donc des essais distincts.
+A et B ont la même formule brute ($\mathrm{C_3H_6O}$) mais un **arrangement différent** des atomes : fonction **aldéhyde** pour A, **cétone** pour B. Ce sont des **isomères fonctionnels** : la position du carbone carbonyle change les propriétés chimiques (A réducteur, B non réducteur), donc des essais distincts.
 
 **3. Fonction de C.**
 
-C porte la fonction **alcool** (suffixe **-ol**) : c’est l’éthanol (éthanol = éthan-1-ol). Autre molécule de même fonction : le **méthanol** ($\\mathrm{CH_3OH}$) ou le propan-2-ol ($\\mathrm{CH_3CH(OH)CH_3}$).
+C porte la fonction **alcool** (suffixe **-ol**) : c’est l’éthanol (éthanol = éthan-1-ol). Autre molécule de même fonction : le **méthanol** ($\mathrm{CH_3OH}$) ou le propan-2-ol ($\mathrm{CH_3CH(OH)CH_3}$).
 
 **4. Fehling avec A.**
 
-A est un **aldéhyde** → essai **positif** : précipité **rouge brique** d’oxyde cuivreux $\\mathrm{Cu_2O}$ :
+A est un **aldéhyde** → essai **positif** : précipité **rouge brique** d’oxyde cuivreux $\mathrm{Cu_2O}$ :
 
 $$
-\\mathrm{CH_3CH_2CHO + 2\\ Cu^{2+} + 5\\ OH^- \\xrightarrow{\\Delta} CH_3CH_2COO^- + Cu_2O \\downarrow + 3\\ H_2O}
+\mathrm{CH_3CH_2CHO + 2\\ Cu^{2+} + 5\\ OH^- \xrightarrow{\Delta} CH_3CH_2COO^- + Cu_2O \downarrow + 3\\ H_2O}
 $$
 
 **5. Fehling avec B.**
 
-B (cétone) donne un essai **négatif** : la solution reste **bleue** (pas de précipité). Justification : dans la cétone, le carbone carbonyle est lié à deux carbones et **ne porte pas d’hydrogène** : elle n’est pas réductrice, elle ne peut pas réduire $\\mathrm{Cu^{2+}}$ en $\\mathrm{Cu_2O}$.
+B (cétone) donne un essai **négatif** : la solution reste **bleue** (pas de précipité). Justification : dans la cétone, le carbone carbonyle est lié à deux carbones et **ne porte pas d’hydrogène** : elle n’est pas réductrice, elle ne peut pas réduire $\mathrm{Cu^{2+}}$ en $\mathrm{Cu_2O}$.
 
 **6. Réactif de Schiff.**
 
@@ -79,19 +78,19 @@ B (cétone) donne un essai **négatif** : la solution reste **bleue** (pas de pr
 **8. Oxydation de A.**
 
 $$
-\\mathrm{CH_3CH_2CHO \\xrightarrow{[O]} CH_3CH_2COOH}
+\mathrm{CH_3CH_2CHO \xrightarrow{[O]} CH_3CH_2COOH}
 $$
 
 L’éthanal → **acide propanoïque** (l’aldéhyde s’oxyde facilement en acide carboxylique).
 
 **9. Résistance de B.**
 
-B est une **cétone** : son carbone carbonyle est lié à deux groupes carbonés, **sans hydrogène directement lié**. L’oxydation de ce carbone exigerait la rupture de liaisons C–C coûteuses : dans les conditions douces utilisées (Fehling, $\\mathrm{[O]}$), B **ne s’oxyde pas** — elle n’est pas réductrice.
+B est une **cétone** : son carbone carbonyle est lié à deux groupes carbonés, **sans hydrogène directement lié**. L’oxydation de ce carbone exigerait la rupture de liaisons C–C coûteuses : dans les conditions douces utilisées (Fehling, $\mathrm{[O]}$), B **ne s’oxyde pas** — elle n’est pas réductrice.
 
 :::methode Ce que le correcteur attend
 - Fonctions identifiées par la **position** du motif (bout/milieu pour C=O).
-- A/B présentés comme isomères fonctionnels de $\\mathrm{C_3H_6O}$.
-- Équation de Fehling équilibrée avec $\\mathrm{Cu_2O}$ et conditions ($\\Delta$).
+- A/B présentés comme isomères fonctionnels de $\mathrm{C_3H_6O}$.
+- Équation de Fehling équilibrée avec $\mathrm{Cu_2O}$ et conditions ($\Delta$).
 - Conclusion d’essai complète : réactif + conditions + observation + témoin + fonction.
 - Explication structurelle (H sur le carbone carbonyle) pour l’oxydabilité.
 :::

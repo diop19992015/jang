@@ -8,8 +8,8 @@ demo: false
 Quelle est la distance du point $M(1\,;\,2)$ à la droite $(D)$ d’équation $3x + 4y - 10 = 0$ ?
 
 - [ ] $\dfrac{3}{5}$
-- [x] $\dfrac{1}{5}$
 - [ ] $5$
+- [x] $\dfrac{1}{5}$
 - [ ] $\dfrac{7}{5}$
 
 > On applique $d\big(M\,;(D)\big) = \dfrac{|ax_M + by_M + c|}{\sqrt{a^2+b^2}}$ avec $a=3$, $b=4$, $c=-10$ :
@@ -31,9 +31,9 @@ Pour la droite $(D)$ d’équation $2x - 6y + 4 = 0$, quel vecteur lui est **dir
 $A$ est un point d’une droite $(D)$, $\vec{n}$ un vecteur normal non nul de $(D)$ et $M$ un point du plan. Quelle formule donne $d\big(M\,;(D)\big)$ ?
 
 - [ ] $\dfrac{\vec{AM}\cdot\vec{n}}{\|\vec{n}\|}$ sans valeur absolue
-- [x] $\dfrac{|\vec{AM}\cdot\vec{n}|}{\|\vec{n}\|}$
 - [ ] $\|\vec{AM}\|\,\|\vec{n}\|$
 - [ ] $\dfrac{\|\vec{n}\|}{|\vec{AM}\cdot\vec{n}|}$
+- [x] $\dfrac{|\vec{AM}\cdot\vec{n}|}{\|\vec{n}\|}$
 
 > La valeur absolue est indispensable : le produit scalaire peut être négatif alors qu’une distance est toujours $\geq 0$. Le dénominateur $\|\vec{n}\|$ normalise la projection.
 

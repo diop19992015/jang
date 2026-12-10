@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Système immunitaire : analyse de documents
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : classez chaque organe (primaire ou secondaire) par sa fonction.
   - Document 2 : associez chaque pourcentage de cellules au rôle.

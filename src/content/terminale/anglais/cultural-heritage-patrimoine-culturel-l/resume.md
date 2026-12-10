@@ -2,7 +2,7 @@
 titre: Cultural Heritage — patrimoine culturel (L)
 accroche: "Religions et fêtes · Coutumes et cérémonies · Valeurs morales : tolérance, solidarité"
 series: L, S1, S2, S3, S4, S5
-ordre: 15
+ordre: 21
 duree: 45
 demo: false
 objectifs:

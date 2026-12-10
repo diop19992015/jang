@@ -7,8 +7,8 @@ demo: false
 
 Quels sont les cinq instruments de l’intervention de l’État sur l’économie ?
 
-- [x] Le budget, la monnaie, le plan, le secteur public et la réglementation
 - [ ] L’armée, la police, la justice, la diplomatie et l’éducation
+- [x] Le budget, la monnaie, le plan, le secteur public et la réglementation
 - [ ] Les impôts uniquement
 - [ ] Le PIB, l’inflation, le chômage, le commerce extérieur et la dette
 
@@ -30,8 +30,8 @@ Comment le budget de l’État agit-il sur l’économie ?
 Quel est, au Sénégal, l’organe qui conduit la politique monétaire ?
 
 - [ ] Le ministère des Finances
-- [x] La BCEAO, banque centrale de l’UEMOA, dont le siège central est à Dakar
 - [ ] Le Parlement sénégalais
+- [x] La BCEAO, banque centrale de l’UEMOA, dont le siège central est à Dakar
 - [ ] La BRVM
 
 > Le Sénégal partage sa souveraineté monétaire dans l’UEMOA : c’est la **BCEAO** qui gère le franc CFA, fixe les taux directeurs et les réserves obligatoires. Le gouvernement ne peut pas financer son déficit par création monétaire (interdiction) : il emprunte sur le marché UMOA-Titres.
@@ -41,8 +41,8 @@ Quel est, au Sénégal, l’organe qui conduit la politique monétaire ?
 À quoi sert le Plan Sénégal Émergent ?
 
 - [ ] À fixer les prix de tous les produits du pays
-- [x] À fixer des objectifs chiffrés de développement, des secteurs prioritaires et des projets pluriannuels
 - [ ] À remplacer le budget de l’État
 - [ ] À créer une monnaie nationale spécifique
+- [x] À fixer des objectifs chiffrés de développement, des secteurs prioritaires et des projets pluriannuels
 
 > Le **plan** est un document de **programmation** : objectifs (croissance, emploi, transformation structurelle), secteurs prioritaires (agro-industrie, énergie, numérique) et projets — il **oriente** l’action publique sans diriger toute l’économie (ce serait la planification centrale).

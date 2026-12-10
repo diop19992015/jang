@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Espèce, variation et biométrie
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Calcule N avant toute fréquence.
   - Interprète chaque chiffre : ne te contente pas du calcul.

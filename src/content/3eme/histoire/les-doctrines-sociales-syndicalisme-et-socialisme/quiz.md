@@ -7,8 +7,8 @@ demo: false
 
 Que désigne le syndicalisme ?
 
-- [ ] La doctrine qui veut la révolution prolétarienne
 - [x] L’organisation des travailleurs en syndicats pour défendre leurs conditions par la négociation et la grève
+- [ ] La doctrine qui veut la révolution prolétarienne
 - [ ] Le gouvernement des savants et des industriels
 - [ ] L’interdiction légale des associations d’ouvriers
 
@@ -29,8 +29,8 @@ En quelle année les syndicats sont-ils légalisés en France ?
 
 Quelle est l’idée centrale du marxisme ?
 
-- [x] L’histoire est une lutte de classes entre bourgeoisies et prolétariat
 - [ ] Il faut convaincre un patron généreux d’ouvrir une cité-jardin
+- [x] L’histoire est une lutte de classes entre bourgeoisies et prolétariat
 - [ ] L’État doit être dirigé par les savants
 - [ ] Il suffit de supprimer les machines pour rendre le travail à chacun
 
@@ -41,8 +41,8 @@ Quelle est l’idée centrale du marxisme ?
 Quels sont les trois principes de la charte d’Amiens (1906) ?
 
 - [ ] Révolution, diktat, parti unique
-- [x] Autonomie, action directe, indépendance politique
 - [ ] Élections, programmes, gouvernement
+- [x] Autonomie, action directe, indépendance politique
 - [ ] Protection sociale, retraite, congés payés
 
 > La charte d’Amiens affirme que le syndicat est autonome, agit par l’action directe et reste indépendant des partis. La protection sociale et les retraites sont des conquêtes législatives, pas des principes syndicaux.

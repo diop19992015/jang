@@ -8,9 +8,9 @@ demo: false
 Quelle phrase est correcte ?
 
 - [ ] *No matter how he is tired, he continues.*
-- [x] *However tired he is, he continues.* / *No matter how tired he is, he continues.*
 - [ ] *However he is tired, he continues.*
 - [ ] *No matter how tired he continues.*
+- [x] *However tired he is, he continues.* / *No matter how tired he is, he continues.*
 
 > ***However* + adjectif/adverbe** (+ sujet + verbe) : *However **tired he is***. La variante *no matter how* peut garder la même construction : *No matter **how tired he is***. La forme *No matter how he is tired* intercale le verbe : c’est la faute classique.
 
@@ -41,8 +41,8 @@ Quelle est la différence entre *even if* et *even though* ?
 « Prends ce que tu veux. » Quel est le sens de *whatever* dans *Take whatever you want* ?
 
 - [ ] Une concession (quoi que tu fasses)
-- [x] Une indétermination : *anything that* = « ce que »
 - [ ] Une condition avec *if*
 - [ ] Une question indirecte sans sens
+- [x] Une indétermination : *anything that* = « ce que »
 
 > *Whatever* a **deux fonctions** : concession (obstacle : *Whatever you say, I won’t believe you*) ou **indétermination** (*Take whatever you want* = prends **n’importe quoi / ce que** tu veux). Le test : y a-t-il un obstacle entre les deux idées ? Ici non : c’est de l’indétermination.

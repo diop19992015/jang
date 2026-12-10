@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Tirages et probabilités d'événements
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Définis toujours l'univers avant de calculer la moindre probabilité.
   - Pour les deux dés, énumère les 36 couples plutôt que les seules sommes.

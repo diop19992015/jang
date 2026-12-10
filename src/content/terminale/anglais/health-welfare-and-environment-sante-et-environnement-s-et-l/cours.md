@@ -1,183 +1,156 @@
 ---
-titre: Health, Welfare and Environment — santé et environnement (S et L)
-accroche: Consommation et prix · Pauvreté et développement durable · Agriculture, industrie, mines · Technologie
+titre: Health, Welfare and Environment — santé, bien-être et environnement (S et L)
+accroche: Maladies et médecine · Hygiène, pollution et environnement · Handicap et assurance · Garder la forme · Progrès de la médecine
 series: L, S1, S2, S3, S4, S5
-ordre: 12
+ordre: 19
 duree: 45
 demo: false
 objectifs:
-  - Consommation et prix
-  - Pauvreté et développement durable
-  - Agriculture, industrie, mines
-  - Technologie
+  - Maladies, médecine et accès aux soins
+  - Hygiène, propreté et pollution
+  - Handicap physique et mental, assurance maladie
+  - Garder la forme ; progrès de la médecine
 ---
 
 :::remarque À quoi ça sert au BAC ?
-Ce thème (série S, au moins un sous-thème ; série L, deux sous-thèmes) fournit le vocabulaire de compréhension des textes sur la vie économique et sociale au Sénégal, et surtout la matière de la rédaction : un sujet comme *« Comment lutter contre la pauvreté au Sénégal ? »* ou *« Les progrès de la technologie sont-ils bénéfiques ? »* se traite avec les mots de ce chapitre. Connaître *poverty, sustainable development, inflation, arable land*, c’est passer de la copie moyenne à la copie qui impressionne.
+« Health, Welfare and Environment » est un thème commun aux séries S et L dans le programme officiel de Terminale. Les textes de compréhension parlent souvent du paludisme, de l’hygiène, de la pollution des villes ou des progrès de la médecine ; la rédaction demande de **décrire un problème** et de **proposer des solutions**. Ce chapitre te donne le vocabulaire du thème et les structures qui rapportent des points : modaux de conseil, *should have + V3*, *unless*, *the + comparatif…, the + comparatif*.
 :::
 
-## Consommation et prix
+## Maladies et médecine
 
-### Le vocabulaire de la vie économique
+### Le vocabulaire de la santé
 
-:::formule Vocabulaire clé : consommation et prix
+:::formule Vocabulaire clé : être malade, se soigner
 | Anglais | Français | Anglais | Français |
 | --- | --- | --- | --- |
-| **the cost of living** | le coût de la vie | **prices** | les prix |
-| **inflation** | l’inflation | **to rise / to go up** | augmenter |
-| **to fall / to go down** | diminuer | **a budget** | un budget |
-| **to save money** | économiser | **to borrow / to lend** | emprunter / prêter |
-| **a loan** | un crédit | **a market** | un marché |
-| **goods and services** | biens et services | **a consumer** | un consommateur |
-| **to afford** | avoir les moyens de | **subsidies** | les subventions |
+| **health / healthy** | la santé / en bonne santé | **a disease / an illness** | une maladie |
+| **to fall ill / to be sick** | tomber malade / être malade | **an ailment** | un mal, une affection bénigne |
+| **malaria / a mosquito net** | le paludisme / une moustiquaire | **a cough / a fever** | une toux / une fièvre |
+| **a vaccine / to vaccinate** | un vaccin / vacciner | **a treatment / to cure** | un traitement / guérir |
+| **a health centre / a hospital** | un poste de santé / un hôpital | **a nurse / a midwife** | un(e) infirmier(ère) / une sage-femme |
+| **a drug / medicine** | un médicament | **a prescription** | une ordonnance |
+| **to prevent / prevention** | prévenir / la prévention | **an epidemic** | une épidémie |
+| **HIV/AIDS** | le VIH/sida | **life expectancy** | l’espérance de vie |
 :::
 
-:::exemple Décrire les prix
-- *The price of rice **has gone up** this year.* (Le prix du riz a augmenté cette année.)
-- *Many families can no longer **afford** meat.* (Beaucoup de familles ne peuvent plus se permettre de la viande.)
-- *The government has reduced **the cost of living** by lowering taxes.* (Le gouvernement a réduit le coût de la vie en baissant les taxes.)
+:::piege Disease, illness ou sickness ?
+- **disease** : une maladie précise, souvent contagieuse ou grave (*malaria is a disease*).
+- **illness** : le fait d’être malade, l’état (*a long illness*).
+- **sick** s’emploie surtout comme adjectif : *to be sick* (être malade). *I feel sick* peut aussi vouloir dire « j’ai la nausée ».
+- **drug** signifie à la fois « médicament » et « drogue » : précise *medicine* si le contexte est médical.
 :::
 
-:::methode Parler d’une augmentation
-1. Nom : *a rise in prices* / *an increase in the cost of living*.
-2. Verbe : *prices **are rising*** (inflation) ou *prices **have risen***.
-3. Comparatif : *food is **more expensive** than last year* (jamais ~~is more cheaper~~).
+:::exemple Parler de l’accès aux soins
+- *In rural areas, many people **live far from** a health centre.* (Dans les zones rurales, beaucoup vivent loin d’un poste de santé.)
+- *Malaria **can be prevented** by sleeping under a mosquito net.* (Le paludisme peut être évité en dormant sous une moustiquaire.)
+- *Thanks to vaccination, polio **has almost disappeared**.* (Grâce à la vaccination, la polio a presque disparu.)
 :::
 
-:::erreur Les pièges du thème
-1. ~~more cheaper~~ → ***cheaper*** (pas de *more* avec un comparatif en *-er*).
-2. ~~I can't afford to buy~~ est correct, mais ~~I can't afford buying~~ est rare : préfère *can’t afford **to buy***.
-3. *money* est indénombrable : ~~moneys~~.
-:::
+## Hygiène, pollution et environnement
 
-## Pauvreté et développement durable
-
-:::formule Vocabulaire : pauvreté et développement
+:::formule Vocabulaire : propreté et pollution
 | Anglais | Français | Anglais | Français |
 | --- | --- | --- | --- |
-| **poverty** | la pauvreté | **the poor / the rich** | les pauvres / les riches |
-| **to live below the poverty line** | vivre sous le seuil de pauvreté | **unemployment** | le chômage |
-| **social welfare** | la protection sociale | **to fight against** | lutter contre |
-| **sustainable development** | le développement durable | **renewable energy** | les énergies renouvelables |
-| **solar power** | l’énergie solaire | **pollution** | la pollution |
-| **to protect the environment** | protéger l’environnement | **waste / rubbish** | les déchets |
-| **deforestation** | la déforestation | **clean water** | l’eau potable |
-| **fair trade** | le commerce équitable | **NGO** | une ONG |
+| **hygiene / cleanliness** | l’hygiène / la propreté | **clean / dirty** | propre / sale |
+| **waste / rubbish** | les déchets / les ordures | **a dump** | une décharge |
+| **plastic bags** | les sachets plastiques | **sewage** | les eaux usées |
+| **drinking water** | l’eau potable | **to wash one’s hands** | se laver les mains |
+| **air pollution** | la pollution de l’air | **exhaust fumes** | les gaz d’échappement |
+| **to pollute / a polluter** | polluer / un pollueur | **to recycle / recycling** | recycler / le recyclage |
+| **flooding** | les inondations | **to dispose of** | se débarrasser de |
 :::
 
-:::exemple Discours type BAC
-- *We must **fight against poverty** by creating jobs.* (Nous devons lutter contre la pauvreté en créant des emplois.)
-- ***Renewable energy** such as solar power can improve rural life.* (Les énergies renouvelables comme le solaire peuvent améliorer la vie rurale.)
-- *If people **were given** more opportunities, poverty **would decrease**.* (Si les gens avaient plus d’occasions, la pauvreté diminuerait.)
+:::exemple Relier environnement et santé
+- *Dirty water **causes** diseases such as cholera and diarrhoea.* (L’eau sale provoque des maladies comme le choléra et la diarrhée.)
+- *Plastic bags **block** the gutters, which **leads to** flooding.* (Les sachets bouchent les caniveaux, ce qui entraîne des inondations.)
+- *Exhaust fumes **are responsible for** many breathing problems in Dakar.* (Les gaz d’échappement sont responsables de nombreux problèmes respiratoires à Dakar.)
 :::
 
-:::remarque Les arguments attendus dans une rédaction
-Pour « sustainable development », cite : *education, health, jobs, solar energy, farming, clean water, sanitation*. Pour « poverty », cite : *unemployment, education, corruption, population growth, lack of infrastructure*.
+:::remarque Les verbes de cause et de conséquence
+*to cause, to lead to, to result in, to be responsible for* (causer, entraîner) ; *to result from, to be due to* (résulter de, être dû à). Ces verbes structurent un paragraphe d’argumentation : **cause → conséquence → solution**.
 :::
 
-## Agriculture, industrie, mines
+## Handicap, bien-être et assurance
 
-:::formule Vocabulaire : production et travail
+:::formule Vocabulaire : protéger les plus fragiles
 | Anglais | Français | Anglais | Français |
 | --- | --- | --- | --- |
-| **farming / agriculture** | l’agriculture | **a farmer** | un paysan |
-| **crops** | les cultures | **millet, rice, groundnuts** | le mil, le riz, les arachides |
-| **livestock** | l’élevage | **fishing industry** | l’industrie de la pêche |
-| **arable land** | les terres arables | **irrigation** | l’irrigation |
-| **a factory** | une usine | **mining** | l’exploitation minière |
-| **phosphate, gold, iron** | le phosphate, l’or, le fer | **raw materials** | les matières premières |
-| **to export / to import** | exporter / importer | **a mine** | une mine |
-| **industrialisation** | l’industrialisation | **a worker** | un ouvrier |
+| **a disability** | un handicap | **a disabled person** | une personne handicapée |
+| **physical / mental disability** | handicap physique / mental | **a wheelchair** | un fauteuil roulant |
+| **blind / deaf** | aveugle / sourd | **to be excluded** | être exclu |
+| **welfare** | la protection sociale, le bien-être | **health insurance** | l’assurance maladie |
+| **an accident at work** | un accident du travail | **to look after / to care for** | s’occuper de |
+| **to integrate** | intégrer | **social security** | la sécurité sociale |
 :::
 
-:::exemple Parler de la production
-- *Senegal **exports** groundnuts and fish.* (Le Sénégal exporte des arachides et du poisson.)
-- *Most of the population **works in** agriculture.* (La majeure partie de la population travaille dans l’agriculture.)
-- *The phosphate mines of Taibé **were discovered** in the 20th century.* (Les mines de phosphate de Taibé ont été découvertes au XXe siècle.)
+:::piege Un vocabulaire respectueux
+On dit *a person with a disability* ou *a disabled person*, jamais un mot qui se moque. Au BAC, le correcteur valorise le respect et la nuance : *Disabled people should have the same rights as everyone.*
 :::
 
-:::remarque Le passif dans ce thème
-Les textes industriels emploient beaucoup le passif : *Phosphate **is extracted** in the north. Rice **is grown** in the Casamance.* (On ne précise pas qui le fait : c’est l’action qui compte.)
-:::
+## Garder la forme et progrès de la médecine
 
-## Technologie
-
-:::formule Vocabulaire : technologie et progrès
+:::formule Vocabulaire : la forme et les progrès
 | Anglais | Français | Anglais | Français |
 | --- | --- | --- | --- |
-| **a device / a gadget** | un appareil | **the Internet** | Internet |
-| **a smartphone** | un smartphone | **to connect** | se connecter |
-| **a mobile network** | un réseau mobile | **electricity** | l’électricité |
-| **technological progress** | le progrès technique | **to invent / an invention** | inventer / une invention |
-| **a breakthrough** | une percée | **to improve life** | améliorer la vie |
-| **online banking** | la banque en ligne | **e-learning** | l’apprentissage en ligne |
+| **to keep fit / to exercise** | garder la forme / faire du sport | **a balanced diet** | une alimentation équilibrée |
+| **to be overweight** | être en surpoids | **junk food** | la malbouffe |
+| **to smoke / to give up smoking** | fumer / arrêter de fumer | **stress** | le stress |
+| **genetics / genetic** | la génétique / génétique | **cloning** | le clonage |
+| **a transplant** | une greffe | **euthanasia** | l’euthanasie |
+| **a breakthrough** | une avancée décisive | **a side effect** | un effet secondaire |
 :::
 
-:::exemple Avantages et inconvénients
-- *Technology **has improved** communication in Senegal.* (La technologie a amélioré la communication au Sénégal.)
-- *Mobile phones **allow** farmers to know the weather forecast.* (Les téléphones permettent aux paysans de connaître les prévisions météo.)
-- *On the other hand, excessive screen time **is harmful** to children.* (D’autre part, le temps d’écran excessif est nocif pour les enfants.)
+:::exemple Débattre des progrès de la médecine
+- *Organ transplants **have saved** thousands of lives.* (Les greffes d’organes ont sauvé des milliers de vies.)
+- *Some people think that cloning humans **should be banned**.* (Certains pensent que le clonage humain devrait être interdit.)
+- *Euthanasia **raises** serious moral questions.* (L’euthanasie soulève de graves questions morales.)
 :::
 
-## Language focus : les structures de ce thème
+## Language focus : la grammaire de ce thème
 
-### Le passif pour décrire
+### Conseiller et regretter
 
-:::formule Utile pour les textes économiques
-*The price of oil **was reduced** last month. — Groundnuts **are exported** to Europe. — New jobs **will be created** by the factory.*
-Le passif s’impose quand l’agent est inconnu ou sans intérêt.
+:::formule Les modaux du conseil
+| Idée | Structure | Exemple |
+| --- | --- | --- |
+| Conseil | **should / ought to + base** | *You **should drink** clean water.* |
+| Conseil urgent | **had better + base** | *You’d **better see** a doctor.* |
+| Reproche, regret | **should have + V3** | *They **should have vaccinated** the child.* (Ils auraient dû…) |
+| Obligation | **must / have to + base** | *Hospitals **must be** clean.* |
 :::
 
-### Les modaux pour argumenter
+### Condition et progression
 
-:::formule Obligation, conseil, probabilité
-- *We **must** protect the environment.* (obligation)
-- *The government **should** create more jobs.* (conseil)
-- *Poverty **may** decrease if education improves.* (possibilité)
-- *Young people **can** change the country.* (capacité)
+:::formule Unless et the more…, the more…
+- **unless** = *if… not* : *You will catch malaria **unless** you **sleep** under a net.* (… à moins de dormir sous une moustiquaire.) Après *unless*, le verbe est **affirmatif**.
+- **The + comparatif…, the + comparatif…** : ***The more** you exercise, **the healthier** you are.* (Plus tu fais du sport, plus tu es en bonne santé.)
 :::
 
-### Les conditionnels pour proposer
-
-:::formule Hypothèses et solutions
-- *If the government **invests** in education, unemployment **will fall**.* (1re conditionnelle)
-- *If I **were** the minister, I **would** build more schools.* (2e conditionnelle)
-- *If they **had started** earlier, they **would have finished** the dam.* (3e conditionnelle)
+:::erreur Les fautes qui coûtent des points
+1. ~~You should to see a doctor~~ → *You **should see** a doctor.*
+2. ~~Unless you don’t sleep under a net~~ → *Unless you sleep under a net* (*unless* contient déjà la négation).
+3. ~~The more you exercise, more you are healthy~~ → ***The** more you exercise, **the healthier** you are.*
 :::
 
-### Les connecteurs du discours
+## Méthode de rédaction
 
-:::formule Connecteurs à utiliser en rédaction
-| Fonction | Connecteurs |
-| --- | --- |
-| Ajouter | *moreover, furthermore, in addition, besides* |
-| Opposer | *however, on the other hand, nevertheless, whereas* |
-| Conséquence | *therefore, as a consequence, consequently* |
-| Cause | *because, since, due to, owing to* |
-| Conclusion | *in conclusion, to sum up, all things considered* |
+:::methode Traiter un sujet « problème → solutions »
+Sujet type : *Many people in your town suffer from diseases caused by dirty water and rubbish. Write a letter to the mayor suggesting solutions.*
+
+1. **Introduction** : présente le problème en une ou deux phrases (*I am writing to draw your attention to…*).
+2. **Causes et conséquences** : *Rubbish is dumped in the streets, which leads to…*
+3. **Solutions** avec modaux et conditionnels : *The town council should…*, *If more bins were installed, people would…*
+4. **Conclusion** : un appel poli (*I hope you will take these suggestions into account.*).
 :::
 
-## Modèle de rédaction
-
-:::methode Plan en quatre paragraphes (sujet : poverty and environment)
-1. **Introduction** : présenter le problème avec une statistique ou un fait (*Poverty remains a major challenge in many African countries.*).
-2. **Cause** : expliquer (*Unemployment, lack of education and climate change are the main causes.*).
-3. **Solution** : proposer avec les conditionnels et les modaux (*If governments invested in renewable energy, rural areas would develop faster.*).
-4. **Conclusion** : ouvrir (*In conclusion, sustainable development is the key to a better future.*)
-:::
-
-:::erreur Les erreurs qui coûtent des points
-1. Vocabulaire imprécis : *poor* (adjectif) ≠ *poverty* (nom) : *the problem **of poverty***.
-2. ~~more cheaper / more easier~~ → ***cheaper / easier***.
-3. Oublier le passif là où il s’impose : *jobs **are created*** (et non *people create jobs* si l’agent est sans intérêt).
-4. Mélanger *since* (début) et *for* (durée) : *for ten years, since 2015*.
+:::exemple Paragraphe modèle
+*Our district suffers from a serious hygiene problem. Rubbish is thrown into the streets and plastic bags block the gutters, which leads to flooding and malaria during the rainy season. The town council **should** install bins and organise regular collections. **If** people **were** better informed, they **would** stop throwing waste anywhere. **The cleaner** our streets are, **the healthier** our children will be.*
 :::
 
 ## Ce qu’il faut retenir
 
-- **Consommation et prix** : *cost of living, inflation, to rise, to afford, a budget*.
-- **Pauvreté et développement durable** : *poverty, unemployment, sustainable development, renewable energy, to fight against*.
-- **Agriculture, industrie, mines** : *crops, arable land, farming, factory, raw materials, to export*.
-- **Technologie** : *device, invention, progress, online, to improve life*.
-- Les **passifs** décrivent la production et l’économie ; les **conditionnels** et les **modaux** servent à argumenter.
-- Structure de rédaction : introduction → causes → solutions → conclusion, avec des connecteurs variés.
+- Vocabulaire : *disease, illness, cure, prevent, vaccine, health centre, hygiene, waste, sewage, disability, welfare, health insurance, keep fit, transplant, breakthrough*.
+- Cause et conséquence : *to cause, to lead to, to result in, to be due to*.
+- Conseil : *should / ought to / had better + base* ; regret : *should have + V3*.
+- *Unless* = *if… not*, suivi d’un verbe affirmatif.
+- *The + comparatif…, the + comparatif…* pour exprimer une progression.

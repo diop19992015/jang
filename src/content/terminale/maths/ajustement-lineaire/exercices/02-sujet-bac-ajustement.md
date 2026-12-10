@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Ajustement linéaire et prévisions
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Lis d'abord le tableau augmenté : n, moyennes, écarts-types et somme des produits te sont donnés.
   - Écris chaque formule avant de remplacer les nombres par les valeurs.

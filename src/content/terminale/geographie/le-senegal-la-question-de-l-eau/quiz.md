@@ -7,8 +7,8 @@ demo: false
 
 Quel ouvrage fournit l’essentiel de l’eau potable de Dakar ?
 
-- [ ] Le barrage de Diama
 - [x] Le Lac de Guiers, relié à la capitale par une longue conduite
+- [ ] Le barrage de Diama
 - [ ] Le fleuve Gambie
 - [ ] L’usine de dessalement seule
 
@@ -19,9 +19,9 @@ Quel ouvrage fournit l’essentiel de l’eau potable de Dakar ?
 Quel est le rôle du barrage de Diama ?
 
 - [ ] Produire de l’électricité uniquement
-- [x] Bloquer l’intrusion de l’eau de mer dans le fleuve pour protéger l’irrigation
 - [ ] Dessaler l’eau de mer
 - [ ] Alimenter le Lac de Guiers
+- [x] Bloquer l’intrusion de l’eau de mer dans le fleuve pour protéger l’irrigation
 
 > Diama, construit en embouchure du fleuve Sénégal, empêche l’eau salée de remonter : elle protège ainsi les cultures irriguées (riz, maraîchage) et les prises d’eau douce. C’est Manantali qui produit surtout l’électricité.
 
@@ -29,8 +29,8 @@ Quel est le rôle du barrage de Diama ?
 
 Comment l’agriculture pluviale du bassin arachidier dépend-elle de l’eau ?
 
-- [ ] Elle utilise uniquement le Lac de Guiers
 - [x] Elle dépend des pluies de la mousson, de juillet à octobre
+- [ ] Elle utilise uniquement le Lac de Guiers
 - [ ] Elle est entièrement irriguée par des canaux
 - [ ] Elle ne dépend pas de l’eau
 

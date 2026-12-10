@@ -8,9 +8,9 @@ demo: false
 Quelle est la solution de $-3x + 6 \le 18$ ?
 
 - [ ] $x \le -4$
-- [x] $x \ge -4$
 - [ ] $x \le 4$
 - [ ] $x \ge 4$
+- [x] $x \ge -4$
 
 > $-3x \le 12$ puis on divise par $-3$ : comme $-3$ est négatif, le sens se renverse, donc $x \ge -4$.
 
@@ -30,8 +30,8 @@ Comment représente-t-on la solution de $2x + y < 10$ dans le plan ?
 Que représente graphiquement la solution d’un système de deux inéquations à deux inconnues ?
 
 - [ ] Le point d’intersection des deux droites
-- [ ] Le demi-plan de la première inéquation
 - [x] La zone commune aux deux demi-plans
+- [ ] Le demi-plan de la première inéquation
 - [ ] L’origine du repère
 
 > Le système exige que les deux conditions soient vérifiées en même temps : la solution est l’**intersection** des deux demi-plans, la zone hachurée deux fois.

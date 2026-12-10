@@ -7,8 +7,8 @@ demo: false
 
 Which notion is expressed by "Kids **need to** be taught moral values"?
 
-- [ ] Advice
 - [x] Necessity
+- [ ] Advice
 - [ ] Possibility
 - [ ] Purpose
 
@@ -19,9 +19,9 @@ Which notion is expressed by "Kids **need to** be taught moral values"?
 Complete: "right from …"
 
 - [ ] childbirth
-- [x] childhood
 - [ ] children
 - [ ] childish
+- [x] childhood
 
 > **Childhood** (nom en *-hood*) means "l'enfance". *Childbirth* = l'accouchement, *children* = les enfants, *childish* = puéril (adjectif).
 
@@ -30,9 +30,9 @@ Complete: "right from …"
 Complete: "depending on the environment … which they have been raised."
 
 - [ ] on
-- [x] in
 - [ ] at
 - [ ] from
+- [x] in
 
 > The fixed pattern is **the environment in which…** : la préposition associée à *environment* dans cette locution est **in**.
 

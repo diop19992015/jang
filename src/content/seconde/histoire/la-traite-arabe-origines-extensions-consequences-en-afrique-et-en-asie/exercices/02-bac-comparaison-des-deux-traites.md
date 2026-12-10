@@ -1,9 +1,8 @@
 ---
-titre: "BAC — Dissertation : comparer traite arabe et traite atlantique"
+titre: "Sujet type BAC — Dissertation : comparer traite arabe et traite atlantique"
 description: Sujet d’examen — dissertation sur les deux traites.
 difficulte: 3
 type: bac
-annee: 2023
 series: L, S1, S2, S3, S4, S5
 ordre: 2
 duree: 45
@@ -12,7 +11,7 @@ demo: false
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Sujet :**
 

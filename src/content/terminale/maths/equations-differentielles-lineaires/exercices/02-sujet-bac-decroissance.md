@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Équations différentielles et décroissance radioactive
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Écris l'équation sous la forme y′ + ay = b pour identifier a et b.
   - Pour l'ordre 2 : équation caractéristique, puis conditions initiales dans l'ordre.

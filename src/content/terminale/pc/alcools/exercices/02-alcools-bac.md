@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Alcools : identification, oxydation et transformations
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Commence par identifier la classe de chaque alcool à partir de sa formule semi-développée.
   - Associe chaque propriété observée à une réaction du cours (oxydation, déshydratation, estérification).
@@ -106,5 +105,5 @@ Produit : **acétate d’éthyle** (ester) + eau. L’acide sulfurique concentr�
 - L’explication liaison hydrogène / part hydrophobe.
 - Trois observations (décoloration, décoloration, violet conservé) avec l’argument H sur le C–OH.
 - L’équation en deux étapes de E1, la cétone (butan-2-one) pour E2.
-- Déshydratation avec conditions, estérification avec $\\rightleftharpoons$ et double rôle de $H_2SO_4$, deux exemples locaux.
+- Déshydratation avec conditions, estérification avec $\rightleftharpoons$ et double rôle de $H_2SO_4$, deux exemples locaux.
 :::

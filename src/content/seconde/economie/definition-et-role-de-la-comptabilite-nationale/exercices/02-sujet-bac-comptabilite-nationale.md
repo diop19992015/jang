@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Définition, intérêt et limites de la comptabilité nationale
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Rédige le triptyque demandé : définition, intérêts, limites.
   - Distingue limite de mesure et limite de lecture.

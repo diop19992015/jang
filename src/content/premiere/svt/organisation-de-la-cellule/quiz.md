@@ -8,8 +8,8 @@ demo: false
 Quel organite est responsable de la production d’ATP par la respiration cellulaire ?
 
 - [ ] L’appareil de Golgi
-- [ ] Le lysosome
 - [x] La mitochondrie
+- [ ] Le lysosome
 - [ ] Le nucléole
 
 > La **mitochondrie** est la centrale énergétique de la cellule : sa membrane interne plissée en crêtes abrite les réactions de la respiration qui délivrent l’ATP. Le Golgi trie les protéines, le lysosome digère, le nucléole fabrique les ribosomes.
@@ -18,8 +18,8 @@ Quel organite est responsable de la production d’ATP par la respiration cellul
 
 Quels constituants sont propres à la cellule végétale et absents de la cellule animale ?
 
-- [ ] Le noyau et les mitochondries
 - [x] La paroi cellulaire, les chloroplastes et la grande vacuole
+- [ ] Le noyau et les mitochondries
 - [ ] Les ribosomes et le réticulum endoplasmique
 - [ ] La membrane plasmique et les lysosomes
 
@@ -29,9 +29,9 @@ Quels constituants sont propres à la cellule végétale et absents de la cellul
 
 Que permet d’observer le microscope électronique que le microscope optique ne permet pas de voir ?
 
+- [x] L’ultrastructure : membranes internes, ribosomes, crêtes mitochondriales
 - [ ] La forme générale de la cellule
 - [ ] Le noyau coloré
-- [x] L’ultrastructure : membranes internes, ribosomes, crêtes mitochondriales
 - [ ] Les tissus d’un organe
 
 > Le microscope optique s’arrête à environ $0,2\ \mu\text{m}$ : on y voit la cellule entière et le noyau. Le **microscope électronique**, avec des grossissements jusqu’à $100\,000$, révèle l’**ultrastructure** : double membrane, pores, crêtes, ribosomes.

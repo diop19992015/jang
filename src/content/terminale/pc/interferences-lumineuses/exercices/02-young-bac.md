@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Expérience de Young : mesures et conditions d’interférence
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Convertis systématiquement en unités SI avant tout calcul.
   - Pour l’ordre d’une frange, utilise la condition $\delta = p\lambda$.

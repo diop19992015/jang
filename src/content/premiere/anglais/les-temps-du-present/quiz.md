@@ -19,8 +19,8 @@ Quelle phrase est correctement conjuguée ?
 « Look ! The pupils ……… outside. » Quel temps faut-il ?
 
 - [ ] wait
-- [x] are waiting
 - [ ] have waited
+- [x] are waiting
 - [ ] waited
 
 > ***Look !*** appelle une action **en train de se faire maintenant** : présent continu, *am / is / are + verbe-ing* → *the pupils **are waiting***. Le présent simple exprimerait une habitude, incompatible avec l’injonction *Look !*.
@@ -30,9 +30,9 @@ Quelle phrase est correctement conjuguée ?
 Quelle phrase est correcte ?
 
 - [ ] I have seen him yesterday.
-- [x] I have already seen him.
 - [ ] I have saw him already yesterday.
 - [ ] I has already seen him.
+- [x] I have already seen him.
 
 > Le present perfect se construit avec *have / has + participe passé* (*seen*) et **n’admet pas de date précise** comme *yesterday* : celui-ci impose le prétérit (*I saw him yesterday*). *Already* est au contraire un repère classique du present perfect.
 
@@ -40,8 +40,8 @@ Quelle phrase est correcte ?
 
 « She ……… here since 2019. » Quelle forme convient ?
 
-- [ ] works
 - [x] has worked
+- [ ] works
 - [ ] is working
 - [ ] worked
 

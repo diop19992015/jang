@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Conjonctions de coordination et adverbes de liaison
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Repérez le lien logique (addition, opposition, conséquence, cause, exemple, chronologie) avant de choisir le mot.
   - Conjonction : au milieu, virgule devant. Adverbe de liaison : en tête de phrase, virgule après.
@@ -67,19 +66,19 @@ d) *The corridor was dark, **so** the pupils walked slowly.* — conséquence : 
 
 **2. (2 pts)**
 
-a) *He worked hard**. However,** he failed.* — l’adverbe ouvre la 2ᵉ phrase : point devant, virgule **après**.
+a) *He worked **hard. However,** he failed.* — l’adverbe ouvre la 2ᵉ phrase : point devant, virgule **après**.
 
-b) *It rained heavily**; therefore,** the match was cancelled.* — adverbe après le point-virgule (ou après un point) : ***therefore*** + virgule.
+b) *It rained **heavily; therefore,** the match was cancelled.* — adverbe après le point-virgule (ou après un point) : ***therefore*** + virgule.
 
-c) *She speaks French**. Moreover,** she speaks English.* — ajout : ***moreover*** + virgule (on admet *…French; moreover, she…*).
+c) *She speaks **French. Moreover,** she speaks English.* — ajout : ***moreover*** + virgule (on admet *…French; moreover, she…*).
 
-d) *The bus was late**. Consequently,** we arrived after the bell.* — conséquence : ***consequently*** + virgule.
+d) *The bus was **late. Consequently,** we arrived after the bell.* — conséquence : ***consequently*** + virgule.
 
 **3. (1 pt)**
 
 a) → *Although he was tired, he finished the work.* — *although* est un subordonnant : il commande **tout seul** la subordonnée ; *but* disparaît.
 
-b) → *He revised all night**. However,** he failed.* — un adverbe de liaison ne lie pas deux propositions au milieu d’une phrase : deux phrases, virgule après *however*.
+b) → *He revised all **night. However,** he failed.* — un adverbe de liaison ne lie pas deux propositions au milieu d’une phrase : deux phrases, virgule après *however*.
 
 c) → *Because it was hot, we opened the windows.* **ou** *It was hot, **so** we opened the windows.* — jamais *because… so* (double marqueur de conséquence).
 
@@ -93,7 +92,7 @@ a) → *He is rich, **but** he never helps the poor.* — one connector per link
 
 b) → *I like football, **nor do** I like basketball.* — after *nor*, the subject and auxiliary must be **inverted** (*nor do I*), or use the simpler form: *I don’t like football, **or** basketball.*
 
-c) → *He passed the BAC, so he was happy**. Moreover,** he called his parents.* — three connectors in one sentence overload it: *so* closes the first link, and the new fact goes into a **new sentence** with *moreover*.
+c) → *He passed the BAC, so he was **happy. Moreover,** he called his parents.* — three connectors in one sentence overload it: *so* closes the first link, and the new fact goes into a **new sentence** with *moreover*.
 
 **6. (3 pts) — Exemple de réponse :**
 
@@ -115,7 +114,7 @@ Pointage :
 
 :::erreur Les fautes qui coûtent des points ici
 1. *Although… but* / *because… so* → un seul marqueur.
-2. *He revised, however he failed* → *He revised**. However,** he failed* (virgule après l’adverbe).
+2. *He revised, however he failed* → *He **revised. However,** he failed* (virgule après l’adverbe).
 3. *He revised but he passed* → virgule **devant** la conjonction.
 4. *nor* sans inversion : *nor I like* → ***nor do I like***.
 5. Trois *and* dans un paragraphe : remplacer par *moreover, in addition, also*.

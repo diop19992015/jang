@@ -48,14 +48,14 @@ Les unités de cellulose portent trois fonctions alcool $\mathrm{-OH}$ : elles f
 :::
 
 :::remarque Pourquoi le nylon est-il si résistant ?
-La chaîne du nylon forme de nombreuses liaisons hydrogène entre unités voisines (liaisons amides $\mathrm{-CO{-}NH{-}$). Ces interactions renforcent les entrelacs de chaînes : d’où son usage en cordage et en filet de pêche.
+La chaîne du nylon forme de nombreuses liaisons hydrogène entre unités voisines (liaisons amides $\mathrm{-CO{-}NH{-}}$). Ces interactions renforcent les entrelacs de chaînes : d’où son usage en cordage et en filet de pêche.
 :::
 
 ## Motifs de polymères
 
 :::formule Liaison peptidique (laine, soie)
 $$
-\mathrm{-CO{-}NH{-}
+\mathrm{-CO{-}NH{-}}
 $$
 
 Relie les acides aminés d’une protéine ; sa combustion libère une odeur de cheveu brûlé.

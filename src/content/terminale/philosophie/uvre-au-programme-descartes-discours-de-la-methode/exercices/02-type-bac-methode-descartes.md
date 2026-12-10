@@ -2,7 +2,6 @@
 titre: Sujet type BAC — La méthode de Descartes est-elle encore valable ?
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Situe l’œuvre (1637, six parties) et rappelle les quatre règles.
   - Thèse : elle fonde l’esprit critique et la science (évidence, analyse). Antithèse : la science est collective et réfutable (Popper, Kuhn, Bachelard).

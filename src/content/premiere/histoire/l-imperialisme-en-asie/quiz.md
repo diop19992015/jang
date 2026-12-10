@@ -7,10 +7,10 @@ demo: false
 
 Quelle ville chinoise est ouverte au commerce britannique par le traité de Nankin (1842) ?
 
-- [ ] Pékin
-- [x] Cinq ports chinois, avec Hong Kong cédé à la Grande-Bretagne
-- [ ] Tokyo
 - [ ] Shanghai seule, sans autre port
+- [x] Cinq ports chinois, avec Hong Kong cédé à la Grande-Bretagne
+- [ ] Pékin
+- [ ] Tokyo
 
 > Le **traité de Nankin (1842)** ouvre **cinq ports** au commerce britannique, cède **Hong Kong** et verse des indemnités : c’est le premier des « traités inégaux » qui ouvrent la Chine de force.
 
@@ -19,9 +19,9 @@ Quelle ville chinoise est ouverte au commerce britannique par le traité de Nank
 Pourquoi dit-on que la Chine n’a pas été « colonisée » comme l’Afrique ?
 
 - [ ] Parce qu’elle n’a pas été occupée du tout
-- [x] Parce qu’elle est restée divisée en sphères d’influence, sans administration unique d’une puissance
 - [ ] Parce que les puissances européennes l’ont donnée au Japon
 - [ ] Parce qu’elle était déjà une colonie du Portugal
+- [x] Parce qu’elle est restée divisée en sphères d’influence, sans administration unique d’une puissance
 
 > La **taille** de la Chine et les **rivalités** entre puissances empêchent un partage total : chacune garde des **sphères d’influence** et des **concessions** — l’Empire reste debout, mais affaibli.
 
@@ -40,9 +40,9 @@ Quel événement fait du Japon une puissance impérialiste ?
 
 Quelle est la particularité de la doctrine américaine de la « porte ouverte » ?
 
-- [ ] Fermer les ports chinois aux Européens
-- [x] Réclamer l’égalité des droits commerciaux pour toutes les puissances en Chine
 - [ ] Interdire tout commerce en Asie
 - [ ] Donner la Chine aux États-Unis
+- [x] Réclamer l’égalité des droits commerciaux pour toutes les puissances en Chine
+- [ ] Fermer les ports chinois aux Européens
 
 > En **1899**, les **États-Unis** demandent que le marché chinois reste ouvert à **toutes** les nations : face au partage en sphères d’influence, ils défendent l’égalité des marchés — sans renoncer à leurs propres ambitions (Philippines, 1898).

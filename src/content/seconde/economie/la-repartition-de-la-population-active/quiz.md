@@ -7,8 +7,8 @@ demo: false
 
 Dans quel secteur classe-t-on la pêche en mer ?
 
-- [x] Primaire
 - [ ] Secondaire
+- [x] Primaire
 - [ ] Tertiaire
 - [ ] Secteur informel
 
@@ -19,8 +19,8 @@ Dans quel secteur classe-t-on la pêche en mer ?
 La vente de conserves de poisson sur un marché relève de quel secteur ?
 
 - [ ] Primaire
-- [ ] Secondaire
 - [x] Tertiaire
+- [ ] Secondaire
 - [ ] Industrie
 
 > La transformation (conserverie) est secondaire, mais la revente est un **commerce**, donc un service : tertiaire. Le critère est l’activité exercée, pas le bien vendu.
@@ -30,9 +30,9 @@ La vente de conserves de poisson sur un marché relève de quel secteur ?
 Quel est le critère qui distingue le secteur moderne du secteur informel ?
 
 - [ ] La taille de l’entreprise et le nombre de salariés
-- [x] La déclaration officielle, le contrat et la protection sociale
 - [ ] La localisation en ville ou à la campagne
 - [ ] Le secteur d’activité (primaire ou non)
+- [x] La déclaration officielle, le contrat et la protection sociale
 
 > Le moderne est déclaré et protégé (contrat, cotisations, retraite) ; l’informel est non déclaré et précaire — à distinguer de l’illégal, qui serait illicite.
 
@@ -40,9 +40,9 @@ Quel est le critère qui distingue le secteur moderne du secteur informel ?
 
 Une agriculture qui emploie 55 % des actifs mais ne produit que 15 % du PIB signifie que…
 
-- [x] la productivité du secteur primaire est faible
 - [ ] les chiffres sont faux
 - [ ] le pays est industrialisé
 - [ ] l’informel n’existe pas
+- [x] la productivité du secteur primaire est faible
 
 > Beaucoup d’actifs pour peu de richesse = productivité faible : c’est la lecture classique de l’écart entre part d’emploi et part de richesse.

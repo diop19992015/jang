@@ -2,7 +2,6 @@
 titre: Type BAC — Les causes de la décolonisation (1945-1960)
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 = texte officiel (conférence de Brazzaville) : repère ce qu’il promet et ce qu’il refuse.
   - Document 2 = discours d’un leader africain : repère la revendication et la date.

@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Barycentres dans un triangle et applications affines
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Écris toujours la formule avec la somme des masses au dénominateur avant tout calcul numérique.
   - Pour regrouper A et B dans la question 2, calcule d'abord le barycentre partiel I puis utilise l'associativité.

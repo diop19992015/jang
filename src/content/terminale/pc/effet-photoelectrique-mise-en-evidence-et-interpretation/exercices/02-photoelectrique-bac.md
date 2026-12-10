@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Effet photoélectrique : seuil, photon et interprétation
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Commence par comparer l’énergie du photon à la fonction de travail.
   - Utilise $E(\text{eV}) = 1240/\lambda(\text{nm})$ pour gagner du temps.

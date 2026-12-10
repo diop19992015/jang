@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Réflexe rotulien et réflexes conditionnels
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : identifiez témoin, variable et mesure.
   - Document 2 : reliez chaque observation à une structure de l’arc.

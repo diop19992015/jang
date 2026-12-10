@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Vaccination et sérothérapie : analyse de documents
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : comparez délai et amplitude des deux courbes.
   - Document 2 : distinguez ce qui est injecté (antigène vs anticorps).

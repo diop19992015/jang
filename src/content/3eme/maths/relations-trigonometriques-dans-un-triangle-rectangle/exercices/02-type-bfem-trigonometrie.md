@@ -2,7 +2,6 @@
 titre: Sujet type BFEM — Trigonométrie et hauteurs
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Repère d'abord le triangle rectangle et nomme les trois côtés pour chaque angle utilisé.
   - Utilise le tableau des valeurs remarquables pour la partie A avant la calculatrice.

@@ -8,9 +8,9 @@ demo: false
 Qu'est-ce qu'un investissement direct étranger (IDE) ?
 
 - [ ] Un prêt à court terme accordé par une banque étrangère
-- [x] Une participation durable (> 10 %) dans une entreprise étrangère, avec un pouvoir de contrôle
 - [ ] L'achat d'actions revendables en quelques heures
 - [ ] Un don d'un gouvernement étranger
+- [x] Une participation durable (> 10 %) dans une entreprise étrangère, avec un pouvoir de contrôle
 
 > L'**IDE** est une prise de participation **supérieure à 10 %** dans une entreprise résidente, qui donne à l'investisseur une **influence durable** sur sa gestion (usine, banque rachetée). Contrairement au portefeuille, il est lié au terrain et aux emplois : c'est du capital **stable**.
 
@@ -29,8 +29,8 @@ Quel est l'avantage principal des IDE pour un pays en développement ?
 
 Quel est le principal risque des capitaux à court terme (investissement de portefeuille, spéculation) ?
 
-- [ ] Ils apportent trop de technologie
 - [x] Ils peuvent quitter le pays très vite (fuite des capitaux) en cas de perte de confiance
+- [ ] Ils apportent trop de technologie
 - [ ] Ils créent trop d'emplois directs
 - [ ] Ils ne rapportent aucun rendement
 

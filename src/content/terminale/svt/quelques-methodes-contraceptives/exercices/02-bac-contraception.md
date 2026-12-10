@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Contraception : analyse de documents
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : identifiez l’étape de la reproduction bloquée par chaque méthode.
   - Document 2 : replacez chaque hormone dans l’axe hypothalamus–hypophyse–ovaires.

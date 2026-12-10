@@ -8,9 +8,9 @@ demo: false
 Quelle est la classe de l’alcool $CH_3CH(OH)CH_2CH_3$ (butan-2-ol) ?
 
 - [ ] Primaire
-- [x] Secondaire
 - [ ] Tertiaire
 - [ ] Le nombre de carbones de la chaîne ne permet pas de le déterminer
+- [x] Secondaire
 
 > Le carbone porteur du –OH est lié à deux autres carbones ($CH_3$ et $CH_2CH_3$) : l’alcool est secondaire. La classe dépend du nombre de carbones voisins, pas de la taille de la molécule.
 
@@ -18,8 +18,8 @@ Quelle est la classe de l’alcool $CH_3CH(OH)CH_2CH_3$ (butan-2-ol) ?
 
 Que donne l’oxydation ménagée d’un alcool primaire en excès d’oxydant ?
 
-- [ ] Une cétone
 - [x] Un acide carboxylique
+- [ ] Une cétone
 - [ ] Un alcène
 - [ ] Rien : les alcools primaires ne s’oxydent pas
 
@@ -30,8 +30,8 @@ Que donne l’oxydation ménagée d’un alcool primaire en excès d’oxydant ?
 Quel produit obtient-on par déshydratation de l’éthanol ?
 
 - [ ] L’éthane
-- [x] L’éthène (éthylène)
 - [ ] L’acide éthanoïque
+- [x] L’éthène (éthylène)
 - [ ] Le méthanol
 
 > En chauffant l’éthanol avec $H_2SO_4$ concentré à 170 °C, il perd une molécule d’eau et forme une double liaison : $CH_3CH_2OH \to CH_2=CH_2 + H_2O$. C’est une élimination vers un alcène.

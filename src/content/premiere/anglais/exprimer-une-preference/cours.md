@@ -106,15 +106,15 @@ $$
 | Choisir un moyen de transport | *would rather / would prefer* | *I **would rather** go by train.* |
 | Comparer deux matières | *prefer A to B* | *I prefer **English to** chemistry.* |
 | Proposer sans imposer | *Would you prefer… ? / Which do you prefer ?* | ***Which do you prefer**, tea or coffee ?* |
-| Refuser poliment | *I’d rather not…* | *I**’d rather not** go out tonight.* |
-| Accepter | *I’d prefer to… / That’s fine by me.* | *I**’d prefer to** leave early.* |
+| Refuser poliment | *I’d rather not…* | ***I’d rather not** go out tonight.* |
+| Accepter | *I’d prefer to… / That’s fine by me.* | ***I’d prefer to** leave early.* |
 :::
 
 :::formule Les questions de choix
 - ***Which do you prefer, A or B ?*** (choix limité)
 - ***What would you rather do ?*** (activité)
 - ***Would you rather stay or go ?*** (alternative)
-- Réponse courte : *I**’d rather stay**, thanks.* / *Either is fine by me.* (les deux me vont)
+- Réponse courte : ***I’d rather stay**, thanks.* / *Either is fine by me.* (les deux me vont)
 :::
 
 :::remarque La politesse

@@ -8,9 +8,9 @@ demo: false
 Quel mot du paragraphe 1 est synonyme de « get » (item 1) ?
 
 - [ ] enjoy
-- [x] acquire
 - [ ] register
 - [ ] recognize
+- [x] acquire
 
 > Le corrigé officiel donne **acquire** : « then acquire a nationality and the status of a member of their nation » = obtenir une nationalité. « Enjoy » signifie jouir de, « register » inscrire et « recognize » reconnaître — ces deux-là figurent dans le même paragraphe mais ne sont pas synonymes de *get*.
 
@@ -18,10 +18,10 @@ Quel mot du paragraphe 1 est synonyme de « get » (item 1) ?
 
 Que signifie l'écart entre 2,0 % et 29,5 % mentionné au paragraphe 4 ?
 
-- [x] Plus les chefs de famille sont instruits, moins les enfants sont inscrits à l'état civil (2,0 % chez les plus instruits contre 29,5 % chez les illettrés)
 - [ ] Les enfants des familles instruites sont inscrits à 29,5 %
 - [ ] L'écart concerne les zones urbaines et rurales
 - [ ] 29,5 % des enfants ne sont jamais inscrits au Sénégal
+- [x] Plus les chefs de famille sont instruits, moins les enfants sont inscrits à l'état civil (2,0 % chez les plus instruits contre 29,5 % chez les illettrés)
 
 > Le texte indique que le pourcentage d'enfants non inscrits « rises from 2.0 percent among the most educated heads of households to 29.5 percent among uneducated heads » : c'est le niveau d'éducation du chef de famille qui est en cause, pas la localisation (7,2 % en ville contre 39,3 % en zone rurale, paragraphe 2). Les autres options déforment les chiffres.
 

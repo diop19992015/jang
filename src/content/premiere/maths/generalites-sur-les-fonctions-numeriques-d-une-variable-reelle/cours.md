@@ -22,7 +22,7 @@ Ce chapitre outille l'étude des fonctions : connaître les fonctions associées
 | Fonction | Domaine | Rôle |
 | --- | --- | --- |
 | $x^2$ | $\mathbb{R}$ | carré (toujours $\geq 0$) |
-| $|x|$ | $\mathbb{R}$ | valeur absolue ($\geq 0$) |
+| $\vert x\vert$ | $\mathbb{R}$ | valeur absolue ($\geq 0$) |
 | $\sqrt{x}$ | $[0\,;+\infty[$ | racine carrée |
 | $\dfrac{1}{x}$ | $\mathbb{R} \setminus \{0\}$ | inverse |
 | $e^x$, $\ln x$ | $\mathbb{R}$ / $]0\,;+\infty[$ | exponentielle / logarithme |
@@ -104,10 +104,10 @@ $$
 :::exemple Application
 $h(x) = (2x + 1)^2$ sur $\mathbb{R}$ : $g(x) = 2x + 1$ croissante, $f(u) = u^2$ décroissante sur $]-\infty\,;0]$ et croissante sur $[0\,;+\infty[$.
 
-- $x \leq -\dfrac{1}{2}$ ($g$ décroissante vers les négatifs, $u \leq 0$) : $f$ décroissante sur $]-\infty\,;0]$ → $- \times - = +$ : $h$ **croissante** ;
-- $x \geq -\dfrac{1}{2}$ : $+ \times + = +$ : $h$ **croissante**.
+- $x \leq -\dfrac{1}{2}$ : $g$ est croissante et $u = g(x) \leq 0$ ; or $f$ est décroissante sur $]-\infty\,;0]$. Une fonction croissante suivie d'une fonction décroissante donne une composée **décroissante** : $h$ est décroissante sur $\left]-\infty\,;-\dfrac{1}{2}\right]$ ;
+- $x \geq -\dfrac{1}{2}$ : $g$ est croissante et $u \geq 0$ ; $f$ est croissante sur $[0\,;+\infty[$, donc $h$ est **croissante** sur $\left[-\dfrac{1}{2}\,;+\infty\right[$.
 
-Cohérent : $h(x) = 4x^2 + 4x + 1$, parabole tournée vers le haut, axe $x = -\dfrac{1}{2}$ : décroissante puis croissante… *attention* : pour $x \leq -1/2$, $u = 2x+1 \leq 0$ et $f(u) = u^2$ est **décroissante** sur $u \leq 0$ ; $g$ décroissante → $- \times -$ ? Non : $g$ est **croissante** ($2x + 1$). Refaisons proprement : $g$ croissante partout. Pour $u \leq 0$ ($x \leq -1/2$) : $f$ décroissante → $+ \times -$ = **décroissante**. Pour $u \geq 0$ : $f$ croissante → $+$ : **croissante**. Donc $h$ décroissante sur $]-\infty\,;-\frac{1}{2}]$ puis croissante : cohérent avec la parabole $ \checkmark$
+Vérification : $h(x) = 4x^2 + 4x + 1$ est une parabole tournée vers le haut, d'axe $x = -\dfrac{1}{2}$ : elle décroît puis croît. ✔
 :::
 
 :::piege Pièges

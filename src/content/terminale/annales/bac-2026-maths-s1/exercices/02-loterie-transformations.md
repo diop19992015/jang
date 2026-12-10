@@ -107,7 +107,7 @@ $$
 On veut $p_n \geqslant 0{,}95$, soit :
 
 $$
-\frac{1}{2^{n}} \leqslant 0{,}05 \;\\Longleftrightarrow\\; 2^{n} \geqslant 20 \;\\Longleftrightarrow\\; n \geqslant \frac{\ln 20}{\ln 2} \simeq 4{,}32
+\frac{1}{2^{n}} \leqslant 0{,}05 \;\Longleftrightarrow\; 2^{n} \geqslant 20 \;\Longleftrightarrow\; n \geqslant \frac{\ln 20}{\ln 2} \simeq 4{,}32
 $$
 
 La plus petite valeur entière est donc :
@@ -131,7 +131,7 @@ $$
 $S$ est la composition d'une homothétie de rapport 2 et d'une translation : c'est une **similitude directe**. Pour trouver son centre, on cherche le point fixe $z_0$ :
 
 $$
-z_0 = 2z_0 + i \;\\Longrightarrow\\; z_0 = -i
+z_0 = 2z_0 + i \;\Longrightarrow\; z_0 = -i
 $$
 
 $$

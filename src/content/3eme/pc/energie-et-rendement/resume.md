@@ -50,7 +50,7 @@ En pourcentage : $\eta\ (\%) = \eta \times 100$.
 ## Méthode express
 
 1. Reconnaître l’énergie d’entrée et l’énergie de sortie d’une transformation (ex. : électrique → lumineuse + thermique).
-2. Convertir les unités : $g \to kg$, $cm \to m$, $min \to s$, $W \to kW$ pour le $kWh$.
+2. Convertir les unités : $g \to kg$, $cm \to m$, $\mathrm{min} \to \mathrm{s}$, $W \to kW$ pour le $kWh$.
 3. Calculer $E_c$ ou $E_p$ en écrivant la formule, en substituant avec les unités, puis en concluant.
 4. Calculer $W = P \times t$ pour une consommation électrique (durée en secondes).
 5. Calculer le rendement : $\eta = E_{\text{utile}} / E_{\text{fournie}}$, puis $\times 100$ ; vérifier $\eta \leq 1$.

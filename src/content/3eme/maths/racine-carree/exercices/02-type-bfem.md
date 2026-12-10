@@ -2,7 +2,6 @@
 titre: Type BFEM — Racine carrée, Pythagore et problème
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Décompose d’abord chaque nombre sous le radical en facteurs, en cherchant les carrés parfaits.
   - Pour l’équation, mets tout sous le même côté puis applique $x^2 = a$ en donnant les deux solutions.

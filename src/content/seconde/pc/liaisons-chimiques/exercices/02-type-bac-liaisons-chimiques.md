@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Liaisons chimiques et cristal de NaCl
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Classe d'abord : métal + non-métal → ionique (transfert) ; non-métaux → covalente (partage).
   - Lewis : total des points = somme des électrons de valence, octet 8 (H : 2), compte les doublets libres.

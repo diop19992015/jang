@@ -17,6 +17,8 @@ source: https://samacours.com/programmes/terminale/sciences
 :::remarque À quoi ça sert au BAC ?
 Le dosage acide fort / base forte est **LE sujet incontournable** de la chimie du BAC sénégalais : chaque année apparaît un exercice avec équation-bilan, calcul du pH, table de suivi du dosage et lecture de la courbe. Il faut maîtriser trois temps : (1) le **pH avant réaction** (acide fort = ionisation totale), (2) le **pH au point d’équivalence** (neutre !) et (3) l’**excès réactif** après équivalence. Les questions de rédaction portent sur le choix de l’indicateur et l’interprétation de la courbe en S — d’où la méthode du tableau de suivi.
 
+:::
+
 ## Acides forts et bases fortes
 
 :::definition Acide fort, base forte

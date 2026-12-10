@@ -7,9 +7,9 @@ demo: false
 
 Pour $z = 5 - 2i$, que vaut le module $|z|$ ?
 
+- [x] $\sqrt{29}$
 - [ ] $\sqrt{7}$
 - [ ] $3$
-- [x] $\sqrt{29}$
 - [ ] $29$
 
 > $|z| = \sqrt{5^2 + (-2)^2} = \sqrt{25 + 4} = \sqrt{29}$. Le module est la racine de la **somme des carrés** des deux parties, pas leur différence ($\sqrt{7}$) ni la somme sans racine ($29$).

@@ -18,8 +18,8 @@ Quel événement marque la révolution de février 1917 en Russie ?
 
 Quels sont les trois slogans de la révolution d'octobre 1917 portés par Lénine ?
 
-- [ ] « Travail, ordre, autorité »
 - [x] « Paix, terre, usines au peuple » et « Tout le pouvoir aux soviets »
+- [ ] « Travail, ordre, autorité »
 - [ ] « Gloire à la patrie soviétique »
 - [ ] « Pain, travail, liberté coloniale »
 
@@ -42,7 +42,7 @@ Comment Staline s'empare-t-il du pouvoir entre 1924 et 1928 ?
 
 - [ ] En gagnant les élections à l'Assemblée constituante en 1918
 - [ ] En conduisant l'insurrection d'octobre 1917 avec Lénine
-- [x] En contrôlant l'appareil du Parti en tant que secrétaire général et en éliminant ses rivaux (exil de Trotsky en 1927)
 - [ ] En prenant la tête de l'Armée rouge pendant la guerre civile
+- [x] En contrôlant l'appareil du Parti en tant que secrétaire général et en éliminant ses rivaux (exil de Trotsky en 1927)
 
 > Secrétaire général du Parti depuis 1922, Staline nomme ses fidèles partout, écarte Zinoviev, Kamenev puis Trotsky (exilé en 1927) et met fin à la NEP en 1928 pour lancer la planification : il concentre alors tous les pouvoirs.

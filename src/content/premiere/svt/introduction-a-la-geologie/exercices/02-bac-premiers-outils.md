@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Premiers outils du géologue
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : appliquez la définition de l’affleurement et relevez la position des couches.
   - Document 2 : identifiez chaque analyse à sa branche de la géologie.

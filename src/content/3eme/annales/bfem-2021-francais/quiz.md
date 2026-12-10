@@ -7,8 +7,8 @@ demo: false
 
 Dans « les vieux attendaient, **en toussant** et **en se chauffant** », quelle est la nature de *en toussant* et *en se chauffant* ?
 
-- [ ] Deux participes passés
 - [x] Deux gérondifs
+- [ ] Deux participes passés
 - [ ] Deux infinitifs
 - [ ] Deux imparfaits de l'indicatif
 
@@ -19,8 +19,8 @@ Dans « les vieux attendaient, **en toussant** et **en se chauffant** », quelle
 Dans « L'eau qui emplit et décore la terre **ne reviendrait** pas avant mai », quel est le temps de *reviendrait* ?
 
 - [ ] Le futur simple
-- [ ] Le présent du subjonctif
 - [x] Le conditionnel présent
+- [ ] Le présent du subjonctif
 - [ ] L'imparfait de l'indicatif
 
 > Les terminaisons **-ais, -ais, -ait, -ions, -iez, -aient** sur la base du futur (*reviendra-*) forment le conditionnel présent. Le futur serait *reviendra*.
@@ -29,8 +29,8 @@ Dans « L'eau qui emplit et décore la terre **ne reviendrait** pas avant mai »
 
 Dans « la brousse **noircie** par les feux », comment s'effectue l'accord du participe passé ?
 
-- [ ] Invariable, le participe passé employé seul ne s'accorde jamais
 - [x] Accord au féminin singulier avec *la brousse*
+- [ ] Invariable, le participe passé employé seul ne s'accorde jamais
 - [ ] Accord au masculin pluriel avec *les feux*
 - [ ] Accord avec le verbe *fait*
 
@@ -41,8 +41,8 @@ Dans « la brousse **noircie** par les feux », comment s'effectue l'accord du p
 Lequel de ces mots appartient à la même famille que *fleurir* comme dans *refleurissaient* ?
 
 - [ ] Fleuriste
-- [x] Refleuraison
 - [ ] Fleuraison
+- [x] Refleuraison
 - [ ] Fleuri
 
 > Le verbe du texte est *re-fleurissaient* : préfixe **re-** (retour, répétition) + radical *fleur-*. *Refleuraison* est le nom formé avec le même préfixe ; *fleuriste*, *fleuraison* et *fleurui* n'ont pas ce préfixe.

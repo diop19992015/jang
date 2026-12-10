@@ -8,8 +8,8 @@ demo: false
 Soit $S$ la similitude plane directe définie par $h(z) = \left(-\dfrac{1}{2} + \dfrac{1}{2}i\right)z - \dfrac{1}{2} + \dfrac{7}{2}i$. Quels sont son rapport $k$ et son angle $\theta$ ?
 
 - [ ] $k = \dfrac{\sqrt{2}}{2}$ et $\theta = \dfrac{\pi}{4}$
-- [x] $k = \dfrac{\sqrt{2}}{2}$ et $\theta = \dfrac{3\pi}{4}$
 - [ ] $k = \dfrac{1}{2}$ et $\theta = \dfrac{3\pi}{4}$
+- [x] $k = \dfrac{\sqrt{2}}{2}$ et $\theta = \dfrac{3\pi}{4}$
 - [ ] $k = 1$ et $\theta = -\dfrac{\pi}{4}$
 
 > Le rapport est le module du coefficient directeur : $|a| = \left|-\dfrac{1}{2} + \dfrac{1}{2}i\right| = \sqrt{\dfrac{1}{4} + \dfrac{1}{4}} = \dfrac{\sqrt{2}}{2}$. L'angle est l'argument de $a$, qui est du deuxième quadrant : $\arg(a) = \dfrac{3\pi}{4}$. Les autres réponses confondent module et argument, ou placent $a$ dans le mauvais quadrant.
@@ -19,8 +19,8 @@ Soit $S$ la similitude plane directe définie par $h(z) = \left(-\dfrac{1}{2} + 
 L'usine fabrique des téléphones dont 2 % sont défectueux. Quelle inéquation doit-on résoudre pour trouver le plus petit nombre $n$ donnant au moins 99,9 % de chances d'obtenir au moins un défectueux ?
 
 - [ ] $\left(\dfrac{49}{50}\right)^{n} \geqslant 0{,}999$
-- [ ] $1 - \left(\dfrac{1}{50}\right)^{n} \geqslant 0{,}999$
 - [x] $1 - \left(\dfrac{49}{50}\right)^{n} \geqslant 0{,}999$
+- [ ] $1 - \left(\dfrac{1}{50}\right)^{n} \geqslant 0{,}999$
 - [ ] $\left(\dfrac{1}{50}\right)^{n} \geqslant 0{,}999$
 
 > « Au moins un défectueux » est le complément de « aucun défectueux », c'est-à-dire $1 - p^n$ avec $p = \dfrac{49}{50}$ la probabilité de tirer un téléphone bon. On obtient alors $n \geqslant \dfrac{\ln 0{,}001}{\ln(49/50)}$, soit $n = 342$. Les autres propositions oublient le complément ou utilisent la mauvaise probabilité.

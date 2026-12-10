@@ -2,7 +2,6 @@
 titre: Sujet type BAC — La science cherche-t-elle la vérité ?
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Définis « vérité » (conformité au réel) et « chercher » (viser, pas posséder).
   - Thèse : elle vérifie et prétend au vrai (correspondance, Galilée, Popper). Antithèse : ses vérités changent (Kuhn, révolutions).

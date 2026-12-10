@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Commentaire d’un texte baroque
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifiez les traits du baroque avant les figures : mouvement, métamorphose, antithèses.
   - Analysez la syntaxe (phrase longue, accumulation) autant que le lexique.

@@ -1,9 +1,8 @@
 ---
-titre: "BAC — Les mouvements de la Terre : analyse de documents"
+titre: "Sujet type BAC — Les mouvements de la Terre : analyse de documents"
 description: Sujet d’examen — analyse de documents sur rotation, révolution et saisons.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifie la nature et l’échelle de chaque document avant de le commenter.
   - Sur un schéma d’orbite, situe les quatre dates avant de les expliquer.
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** Schéma de la Terre en orbite autour du Soleil, avec quatre positions annotées (21 mars, 21 juin, 23 septembre, 22 décembre) et l’axe incliné.
 

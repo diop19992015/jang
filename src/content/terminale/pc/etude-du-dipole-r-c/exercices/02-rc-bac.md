@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Circuit R-C : charge, décharge et filtrage
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Calcule $\tau$ avant tout, avec les unités converties.
   - Sépare les trois temps : fermeture, $t = \tau$, ouverture.

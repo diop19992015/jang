@@ -18,8 +18,8 @@ Quelle est la définition de l’économie selon les classiques ?
 
 À qui attribuer l’idée de « main invisible » ?
 
-- [ ] À Marx
 - [x] À Adam Smith
+- [ ] À Marx
 - [ ] À Walras
 - [ ] À Engels
 
@@ -30,9 +30,9 @@ Quelle est la définition de l’économie selon les classiques ?
 Le concept de « plus-value » appartient au courant…
 
 - [ ] classique
-- [x] marxiste
 - [ ] néoclassique
 - [ ] keynésien
+- [x] marxiste
 
 > Pour Marx, le salaire paie la force de travail, mais la valeur créée par le travailleur est supérieure : cet écart (plus-value) est l’origine du profit.
 
@@ -40,8 +40,8 @@ Le concept de « plus-value » appartient au courant…
 
 Selon les néoclassiques, comment se forme le prix sur un marché ?
 
-- [x] Par la rencontre de l’offre et de la demande
 - [ ] Par décision unique de l’État
+- [x] Par la rencontre de l’offre et de la demande
 - [ ] Par la seule volonté des producteurs
 - [ ] Il est fixé depuis toujours
 

@@ -10,7 +10,7 @@ indices:
 
 ## Énoncé
 
-On étudie la pile Daniell, constituée d’une lame de zinc plongée dans une solution de sulfate de zinc $\\mathrm{ZnSO_4}$ et d’une lame de cuivre plongée dans une solution de sulfate de cuivre $\\mathrm{CuSO_4}$, les deux solutions étant reliées par un pont salin.
+On étudie la pile Daniell, constituée d’une lame de zinc plongée dans une solution de sulfate de zinc $\mathrm{ZnSO_4}$ et d’une lame de cuivre plongée dans une solution de sulfate de cuivre $\mathrm{CuSO_4}$, les deux solutions étant reliées par un pont salin.
 
 1. Écrire la réaction globale de la pile Daniell.
 2. Écrire la demi-équation qui se déroule à l’anode, puis celle qui se déroule à la cathode.
@@ -32,8 +32,8 @@ $$
 
 **2. Demi-équations.**
 
-- Oxydation (anode) : $\\mathrm{Zn \\rightarrow Zn^{2+} + 2\\ e^-}$
-- Réduction (cathode) : $\\mathrm{Cu^{2+} + 2\\ e^- \\rightarrow Cu}$
+- Oxydation (anode) : $\mathrm{Zn \rightarrow Zn^{2+} + 2\\ e^-}$
+- Réduction (cathode) : $\mathrm{Cu^{2+} + 2\\ e^- \rightarrow Cu}$
 
 **3. Polarité.**
 
@@ -45,7 +45,7 @@ Les électrons quittent la lame de zinc (anode), traversent le fil conducteur et
 
 **5. Rôle du pont salin.**
 
-Le pont salin (solution concentrée de $\\mathrm{KNO_3}$) ferme le circuit en permettant la circulation des **ions** : les anions $\\mathrm{NO_3^-}$ migrent vers la solution de zinc pour compenser l’excès de $\\mathrm{Zn^{2+}}$, les cations $\\mathrm{K^+}$ vers la solution de cuivre pour compenser la perte de $\\mathrm{Cu^{2+}}$. L’électroneutralité est maintenue et le courant peut circuler en continu.
+Le pont salin (solution concentrée de $\mathrm{KNO_3}$) ferme le circuit en permettant la circulation des **ions** : les anions $\mathrm{NO_3^-}$ migrent vers la solution de zinc pour compenser l’excès de $\mathrm{Zn^{2+}}$, les cations $\mathrm{K^+}$ vers la solution de cuivre pour compenser la perte de $\mathrm{Cu^{2+}}$. L’électroneutralité est maintenue et le courant peut circuler en continu.
 
 **6. Tension mesurée.**
 
@@ -57,4 +57,4 @@ $$
 
 **7. Évolution des masses.**
 
-La lame de zinc **perd de la masse** : les atomes de Zn se dissolvent en ions $\\mathrm{Zn^{2+}}$. La lame de cuivre **gagne de la masse** : les ions $\\mathrm{Cu^{2+}}$ se réduisent et se déposent en cuivre métallique. La couleur bleue de la solution de $\\mathrm{CuSO_4}$ pâlit progressivement.
+La lame de zinc **perd de la masse** : les atomes de Zn se dissolvent en ions $\mathrm{Zn^{2+}}$. La lame de cuivre **gagne de la masse** : les ions $\mathrm{Cu^{2+}}$ se réduisent et se déposent en cuivre métallique. La couleur bleue de la solution de $\mathrm{CuSO_4}$ pâlit progressivement.

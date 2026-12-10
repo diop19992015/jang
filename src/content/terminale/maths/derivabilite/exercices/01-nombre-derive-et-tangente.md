@@ -72,9 +72,9 @@ Le facteur $2$ est positif, donc $f'(x)$ a le signe de $(x - 1)$ :
 
 Tableau de variations :
 
-| $x$ | $-\infty$ | $1$ | $+\infty$ |
-| --- | --- | --- | --- |
-| $f'(x)$ | $-$ | $0$ | $+$ |
+| $x$ | $-\infty$ |  | $1$ |  | $+\infty$ |
+| --- | --- | --- | --- | --- | --- |
+| $f'(x)$ |  | $-$ | $0$ | $+$ |  |
 | $f(x)$ | $+\infty$ | $\searrow$ | $-4$ | $\nearrow$ | $-\infty$ |
 
 Valeurs : $f(1) = 1 - 2 - 3 = -4$ ; limites : $f(x) \to +\infty$ en $-\infty$ et $f(x) \to -\infty$ en $+\infty$ (degré impair, coefficient positif).

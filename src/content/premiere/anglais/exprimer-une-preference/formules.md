@@ -5,7 +5,7 @@
 | --- | --- | --- | --- |
 | *would rather* (même sujet) | + **base verbale** | *I **would rather stay**.* | je préférerais rester |
 | *would rather* (sujet différent) | + sujet + verbe | *I **would rather you came** early.* | je préférerais que tu viennes tôt |
-| *would rather not* | + base verbale | *I**’d rather not** go.* | je préférerais ne pas y aller |
+| *would rather not* | + base verbale | ***I’d rather not** go.* | je préférerais ne pas y aller |
 | *would prefer* | + **to + inf.** | *I **would prefer to** wait.* | je préférerais attendre |
 | *prefer* (habitude) | + **-ing** ou **to + inf.** | *I **prefer reading** / **to read**.* | je préfère lire |
 | *prefer A to B* | + nom **to** nom | *I **prefer tea to** coffee.* | je préfère le thé au café |
@@ -70,15 +70,15 @@ $$
 :::formule Demander et répondre
 | Question | Réponse possible |
 | --- | --- |
-| *Which do you prefer, A or B ?* | *I **prefer A to** B.* / *I**’d rather** A.* |
-| *What would you rather do ?* | *I**’d rather** stay at home, thanks.* |
-| *Would you rather go by bus or walk ?* | *I**’d rather go** by bus.* |
+| *Which do you prefer, A or B ?* | *I **prefer A to** B.* / ***I’d rather** A.* |
+| *What would you rather do ?* | ***I’d rather** stay at home, thanks.* |
+| *Would you rather go by bus or walk ?* | ***I’d rather go** by bus.* |
 | *What’s your favourite subject ?* | *My favourite subject **is** English.* |
-| *Would you prefer tea or coffee ?* | *I**’d prefer** tea, **thanks**.* |
+| *Would you prefer tea or coffee ?* | ***I’d prefer** tea, **thanks**.* |
 :::
 
 :::formule Refuser poliment
-- ***I’d rather not…*** : *I**’d rather not** come tonight.* (je préférerais ne pas venir)
+- ***I’d rather not…*** : ***I’d rather not** come tonight.* (je préférerais ne pas venir)
 - ***I’m afraid I’d rather…*** : formule encore plus polie.
 - ***Not really, thanks*** : refus simple à l’oral.
 :::
@@ -108,4 +108,4 @@ En français : « je préférerais » → *I would rather* (verbe nu) ; « je pr
 | *enjoy to read* | ***enjoy reading*** | *enjoy* + -ing seulement |
 | *I can’t stand to wait* | *I can’t stand **waiting*** | *can’t stand* + -ing |
 | *I would like reading* | *I would like **to** read* | *would like* + infinitif |
-| *Which do you prefer, A or B ? — I like A.* | *I**’d rather** A / I **prefer A to** B* | réponse attendue : une structure de préférence |
+| *Which do you prefer, A or B ? — I like A.* | ***I’d rather** A / I **prefer A to** B* | réponse attendue : une structure de préférence |

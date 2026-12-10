@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Énergie : sources et gestion
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Classe chaque source avant de la comparer aux autres.
   - Pour une conversion, nomme les deux formes d'énergie mises en jeu.

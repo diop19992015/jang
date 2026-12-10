@@ -1,8 +1,7 @@
 ---
-titre: "BAC — Méthode : commentaire de documents sur la révolution industrielle"
+titre: "Sujet type BAC — Méthode : commentaire de documents sur la révolution industrielle"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Commence chaque document par sa nature, sa date, son origine.
   - Relie systématiquement au cours : genèse, formes, manifestations.
@@ -11,7 +10,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** « Manchester comptait 20 000 habitants en 1760 et 300 000 en 1810. Les ouvriers logent à quatre familles par pièce ; l’espérance de vie dans les faubourgs est de 17 ans. » (D’après un rapport sanitaire anglais, 1842.)
 

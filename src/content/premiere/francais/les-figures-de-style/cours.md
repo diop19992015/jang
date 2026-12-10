@@ -74,12 +74,12 @@ Figures qui opposent deux termes : **antithèse**, **paradoxe**, **oxymore**, **
 
 :::formule Les figures d’opposition et d’insistance
 | Figure | Définition | Exemple |
-| --- | --- --- | --- |
+| --- | --- | --- |
 | **Antithèse** | deux idées opposées mises en parallèle | *« Un rocher, un homme. »* |
 | **Oxymore** | réunion de deux termes contraires dans une même expression | *« un silence assourdissant »*, *« une folle raison »* |
 | **Paradoxe** | affirmation surprenante qui contredit l’opinion commune | *« L’absence est le plus grand des biens »* |
 | **Gradation** | enchaînement d’idées de plus en plus fortes (ascendante) ou moins fortes (descendante) | *« Vivre, aimer, mourir »* |
-| **Anaphore** | répétition du même mot ou groupe de mots en tête de phrases ou de vers | *« Demain, dès l’aube »* |
+| **Anaphore** | répétition du même mot ou groupe de mots en tête de phrases ou de vers | *« J’irai par la forêt, j’irai par la montagne »* (Hugo) |
 | **Énumération** | accumulation de mots, d’idées, d’images | *« l’or, l’argent, la fortune »* |
 :::
 

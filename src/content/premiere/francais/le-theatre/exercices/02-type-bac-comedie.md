@@ -2,7 +2,6 @@
 titre: Type BAC — Commentaire d’une scène de Molière
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifiez le genre (comédie), le type de comique et le défaut du personnage ridicule.
   - Analysez la structure des répliques : qui commande l’échange, et par quels procédés ?

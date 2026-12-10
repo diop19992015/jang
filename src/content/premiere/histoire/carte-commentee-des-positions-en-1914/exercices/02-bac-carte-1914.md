@@ -1,8 +1,7 @@
 ---
-titre: "BAC — Carte commentée : le partage de l’Afrique en 1914"
+titre: "Sujet type BAC — Carte commentée : le partage de l’Afrique en 1914"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Titre, date, légende d’abord ; description ensuite ; explication et limites enfin.
   - Cite les deux dominants (France, Grande-Bretagne) et les deux indépendants.
@@ -11,7 +10,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document : carte** « L’Afrique au 1er janvier 1914 » (échelle 1/30 000 000).
 

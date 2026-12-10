@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Circuit LC, résonance et puissance
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Sépare bien les questions : régime libre d’abord, régime forcé ensuite.
   - Pour la résonance, rappelle que $Z = R$ et que $I$ est maximal.

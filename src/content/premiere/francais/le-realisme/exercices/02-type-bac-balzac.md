@@ -2,7 +2,6 @@
 titre: Type BAC — Commentaire d’un extrait de Balzac
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Situez Balzac, *La Comédie humaine* et le réalisme avant d’analyser quoi que ce soit.
   - Analysez la description en deux temps : les procédés, puis la fonction (le décor fait le personnage).

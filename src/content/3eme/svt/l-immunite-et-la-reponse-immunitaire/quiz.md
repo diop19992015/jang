@@ -8,9 +8,9 @@ demo: false
 Quelle est la différence fondamentale entre un antigène et un anticorps ?
 
 - [ ] Ce sont deux noms pour la même substance
-- [x] L’antigène est une substance étrangère reconnue, l’anticorps est la protéine fabriquée pour la neutraliser
 - [ ] L’anticorps est toujours un virus, l’antigène une bactérie
 - [ ] L’antigène est produit par les lymphocytes, l’anticorps par les microbes
+- [x] L’antigène est une substance étrangère reconnue, l’anticorps est la protéine fabriquée pour la neutraliser
 
 > L’antigène est la cible étrangère à l’organisme (surface d’un microbe, greffon…) ; l’anticorps est la protéine en forme de Y sécrétée par les plasmocytes (lymphocytes B) pour reconnaître et neutraliser précisément cet antigène.
 
@@ -18,9 +18,9 @@ Quelle est la différence fondamentale entre un antigène et un anticorps ?
 
 Quelle est la particularité des anticorps ?
 
+- [x] Chaque anticorps ne reconnaît qu’un seul antigène
 - [ ] Ils détruisent tous les microbes à la fois
 - [ ] Ils sont identiques pour tous les antigènes
-- [x] Chaque anticorps ne reconnaît qu’un seul antigène
 - [ ] Ils ne fonctionnent que dans l’intestin
 
 > Les anticorps sont spécifiques : la partie variable de leur forme de Y s’adapte à un seul antigène. C’est ce qui permet à l’organisme de distinguer précisément chaque microbe rencontré.
@@ -29,8 +29,8 @@ Quelle est la particularité des anticorps ?
 
 À quelle étape de la réponse immunitaire les plasmocytes interviennent-ils ?
 
-- [ ] Ils reconnaissent le microbe dès son entrée dans la peau
 - [x] Ils sécrètent les anticorps après activation des lymphocytes B
+- [ ] Ils reconnaissent le microbe dès son entrée dans la peau
 - [ ] Ils remplacent les barrières naturelles comme la peau
 - [ ] Ils digèrent les aliments pour renforcer l’organisme
 

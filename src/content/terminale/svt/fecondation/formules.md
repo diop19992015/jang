@@ -55,6 +55,8 @@ Sexe : **XX** si spermatozoïde $X$, **XY** si spermatozoïde $Y$.
 - L’ovulation a lieu **1 fois par cycle** : un seul ovule est disponible.
 - En FIV, le nombre de spermatozoïdes est contrôlé pour éviter la polyspermie.
 
+:::
+
 ## De l’œuf à l’embryon
 
 :::formule Schéma légendé — les stades précoces
@@ -76,6 +78,8 @@ Sexe : **XX** si spermatozoïde $X$, **XY** si spermatozoïde $Y$.
 
 :::erreur Erreur fréquente
 « L’œuf se divise en grandissant. » Non : le nombre de cellules double mais le **volume total reste constant** — chaque cellule devient plus petite. C’est la particularité de la **segmentation** (contrairement à la croissance d’un embryon, qui reprend après la nidation).
+
+:::
 
 :::exemple Applications
 - **FIV** : la fécondation a lieu en boîte, puis le blastocyste est transféré dans l’utérus.

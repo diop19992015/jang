@@ -2,7 +2,6 @@
 titre: "Type BAC — Le Brésil : facteurs d’émergence et problèmes de développement"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Décris les documents avec leurs chiffres avant d’expliquer.
   - Respecte la structure du chapitre : facteurs, progrès, problèmes, bilan.
@@ -51,11 +50,11 @@ Carte du Brésil : en vert, la forêt amazonienne (déforestation signalée par 
 
 **1. Position du Brésil.**
 
-Le Brésil se situe entre les deux extrêmes : avec un PIB de 2 200 milliards $, il est une **grande puissance économique** (10e mondial), loin devant le Sénégal (28 milliards $) mais très loin derrière les États-Unis (27 000 milliards $). Sa population (215 millions) est considérable, mais son revenu par habitant (10 000 $) le classe encore parmi les pays à **revenu intermédiaire**.
+Le Brésil se situe entre les deux extrêmes : avec un PIB de 2 200 milliards \$, il est une **grande puissance économique** (10e mondial), loin devant le Sénégal (28 milliards \$) mais très loin derrière les États-Unis (27 000 milliards \$). Sa population (215 millions) est considérable, mais son revenu par habitant (10 000 \$) le classe encore parmi les pays à **revenu intermédiaire**.
 
 **2. L’écart avec les États-Unis.**
 
-Les États-Unis produisent huit fois plus de richesse par habitant (80 000 $ contre 10 000 $) : leur économie est bien plus productive et diversifiée (technologie, services, innovation), alors que le Brésil dépend davantage des matières premières et souffre de fortes inégalités qui tirent la moyenne vers le bas.
+Les États-Unis produisent huit fois plus de richesse par habitant (80 000 \$ contre 10 000 \$) : leur économie est bien plus productive et diversifiée (technologie, services, innovation), alors que le Brésil dépend davantage des matières premières et souffre de fortes inégalités qui tirent la moyenne vers le bas.
 
 **3. Brésil et Sénégal : point commun.**
 

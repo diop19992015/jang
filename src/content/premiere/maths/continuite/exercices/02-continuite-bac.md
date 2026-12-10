@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Continuité, prolongement et théorème des valeurs intermédiaires
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Pour la continuité en $x = 0$, compare la limite de $\dfrac{\sin 2x}{x}$ et la valeur à poser.
   - Pour le théorème de Bolzano, utilise $g(x) = e^x + x - 4$ sur un intervalle où les signes sont contraires.

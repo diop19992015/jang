@@ -12,16 +12,16 @@ Quel est le mètre du vers « Maître Corbeau, sur un arbre perché » (La Fonta
 - [ ] Un alexandrin, car il a une césure au milieu
 - [ ] Un heptasyllabe, car La Fontaine écrivait toujours en sept syllabes
 
-> On compte les syllabes en tenant compte de l’*e* muet non final et de la diérèse de *Maître* : Maî-tre Cor-beau, sur un ar-bre pa-ché = 10 syllabes → décasyllabe. Le mètre se compte, il ne se devine pas.
+> On compte les syllabes en tenant compte de l’*e* muet qui compte devant une consonne (*Maî-tre*, *ar-bre*) : Maî-tre Cor-beau, sur un ar-bre per-ché = 10 syllabes → décasyllabe. Le mètre se compte, il ne se devine pas.
 
 ## Question
 
 Un quatrain aux rimes notées ABBA présente quel schéma de rimes ?
 
 - [ ] Des rimes croisées
-- [x] Des rimes embrassées
 - [ ] Des rimes plates
 - [ ] Des rimes pauvres suivies
+- [x] Des rimes embrassées
 
 > ABBA : le premier vers rime avec le quatrième, le second avec le troisième : ce sont les rimes embrassées. ABAB = croisées ; AABB = plates ; la richesse (rime riche ou pauvre) est une autre notion, qui porte sur le nombre de sons communs.
 
@@ -42,7 +42,7 @@ Senghor, Damas et Diop sont des représentants de :
 
 - [ ] Du classicisme du XVIIᵉ siècle
 - [ ] Du mouvement surréaliste français de 1924
-- [x] De la négritude, mouvement littéraire des années 1930 qui affirme la valeur des cultures noires
 - [ ] Du théâtre tragique grec
+- [x] De la négritude, mouvement littéraire des années 1930 qui affirme la valeur des cultures noires
 
 > La négritude naît dans les années 1930 avec Senghor, Damas et Césaire : elle valorise l’héritage culturel noir face au colonialisme. *Chants d’ombre*, *Pigments* et *Coups de pilon* en sont trois écritures complémentaires : le chant, l’ironie engagée, la violence libératrice.

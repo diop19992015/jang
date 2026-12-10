@@ -12,7 +12,7 @@ indices:
 
 **Partie A.** Classe chaque élément dans la bonne catégorie (cause / conséquence / réponse à la crise) : surproduction, chômage de 6 millions, New Deal, protectionnisme, spéculation, faillites bancaires.
 
-**Partie B.** Complète la chronologie : mars 1922, 24 octobre 1929, 1930, janvier 1933, 1936 (Codis au Sénégal), 1er septembre 1939.
+**Partie B.** Complète la chronologie : mars 1922, 24 octobre 1929, 1930, janvier 1933, 1933 (protection de l’arachide coloniale), 1er septembre 1939.
 
 **Partie C.** Expliquez en trois phrases le mécanisme du krach de 1929.
 
@@ -36,7 +36,7 @@ indices:
 | **24 octobre 1929** | « **jeudi noir** » à New York |
 | **1930** | loi **Smoot-Hawley** : protectionnisme américain |
 | **janvier 1933** | **Hitler** chancelier ; **New Deal** de Roosevelt |
-| **1936** | création du **Codis** au Sénégal |
+| **1933** | protection douanière de l’arachide coloniale (Sénégal) |
 | **1er septembre 1939** | invasion de la Pologne : Seconde Guerre mondiale |
 
 **Partie C.** Pendant les années 1920, les Américains achètent des **actions à crédit** en misant sur leur revente plus chère : les prix gonflent artificiellement, créant une **bulle spéculative**. Le **24 octobre 1929**, tout le monde veut vendre en même temps : les cours s’effondrent (« jeudi noir ») et les **épargnants** perdent leurs économies. Les **banques** qui avaient prêté font faillite en chaîne : le **crédit** disparaît, les **entreprises** ferment, les ménages ne consomment plus — la crise financière devient une crise **économique et sociale** qui se propage au monde via les prêts et le commerce.

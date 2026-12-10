@@ -40,7 +40,7 @@ Exercice qui consiste à réduire un texte (souvent 400 à 600 mots) à une long
 - **Supprimer les nuances** (*cependant, toutefois*) : le résumé sans concession déforme l’argumentation.
 :::
 
-:::forme La transformation des marques
+:::methode La transformation des marques
 | Dans le texte | Dans le résumé |
 | --- | --- |
 | *je, nous* (auteur) | impersonnel ou reformulation neutre |

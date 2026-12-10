@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Chute libre et projectile
 difficulte: 3
 type: bac
-annee: 2023
 demo: false
 indices:
   - Commence par choisir un axe vertical orienté vers le bas, origine au point de lancement.

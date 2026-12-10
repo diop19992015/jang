@@ -31,8 +31,8 @@ Quelle organisation regroupe 15 États d'Afrique de l'Ouest, dont le Sénégal ?
 
 - [ ] L'Union africaine
 - [ ] L'OMC
-- [ ] Le FMI
 - [x] La CEDEAO
+- [ ] Le FMI
 
 > La CEDEAO (créée le 28 mai 1975 à Lagos) compte 15 États d'Afrique de l'Ouest, dont le Sénégal. L'UA regroupe 55 pays africains, l'OMC organise le commerce mondial et le FMI est une institution financière mondiale.
 

@@ -19,9 +19,9 @@ Quelle organisation organise et arbitre le commerce mondial ?
 Pourquoi dit-on que les échanges mondiaux sont « inégaux » ?
 
 - [ ] Parce que tous les pays exportent la même chose
-- [x] Parce que les pays pauvres vendent des matières premières à prix défavorables et achètent des produits manufacturés chers
 - [ ] Parce que les échanges diminuent chaque année
 - [ ] Parce que les pays riches n’importent rien
+- [x] Parce que les pays pauvres vendent des matières premières à prix défavorables et achètent des produits manufacturés chers
 
 > L’**échange inégal** repose sur des **prix instables** pour les matières premières et des **prix stables en hausse** pour les produits transformés : les pays pauvres doivent vendre davantage pour importer autant, ce qui transfère la richesse vers les pays industrialisés.
 
@@ -30,8 +30,8 @@ Pourquoi dit-on que les échanges mondiaux sont « inégaux » ?
 Le Sénégal exporte principalement…
 
 - [ ] des voitures et des ordinateurs
-- [x] de l’or, des phosphates et des produits de la pêche
 - [ ] du pétrole brut en grande quantité
+- [x] de l’or, des phosphates et des produits de la pêche
 - [ ] des avions et des machines-outils
 
 > Les exportations sénégalaises sont dominées par l’**or**, les **phosphates**, le **poisson** et l’huile d’arachide ; le pays importe surtout des **produits pétroliers**, des machines et des vivres (riz, blé), d’où un solde commercial **déficitaire**.
@@ -41,8 +41,8 @@ Le Sénégal exporte principalement…
 Que mesure un $T$ (terme de l’échange) qui diminue ?
 
 - [ ] Que le pays exporte davantage de services
-- [x] Que le pays doit exporter davantage pour importer la même quantité : sa situation se dégrade
 - [ ] Que la population augmente
 - [ ] Que le PIB du pays augmente mécaniquement
+- [x] Que le pays doit exporter davantage pour importer la même quantité : sa situation se dégrade
 
 > Les **termes de l’échange** sont le rapport entre l’indice des prix des exportations et celui des importations : s’il baisse, il faut vendre plus pour acheter autant, signe d’une **détérioration** de la position du pays dans le commerce mondial.

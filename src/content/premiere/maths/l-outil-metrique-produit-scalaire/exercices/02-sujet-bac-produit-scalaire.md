@@ -3,7 +3,6 @@ titre: "Sujet type BAC — Produit scalaire, cercle et lignes de niveau"
 description: Sujet d’examen — distance, angle, équation de cercle et lignes de niveau.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Écris d'abord les formules : produit scalaire en coordonnées, distance point-droite, centre et rayon.
   - Pour le cercle, complète le carré et vérifie que $r^2 > 0$.

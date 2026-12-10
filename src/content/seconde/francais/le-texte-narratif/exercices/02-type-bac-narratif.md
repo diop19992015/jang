@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Texte narratif, schéma et temps
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Dégagez d’abord les étapes du schéma narratif avant d’analyser les temps.
   - Citez systématiquement les verbes qui prouvent vos analyses.

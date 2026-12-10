@@ -7,8 +7,8 @@ demo: false
 
 Que devient l’acide éthanoïque $CH_3COOH$ lorsqu’il cède son proton ?
 
-- [ ] Il devient $CH_3COOH^+$
 - [x] Il devient sa base conjuguée $CH_3COO^-$
+- [ ] Il devient $CH_3COOH^+$
 - [ ] Il devient $CH_3COOH_2^+$
 - [ ] Il disparaît totalement
 
@@ -30,9 +30,9 @@ Quelle est la relation correcte entre $K_a$ d’un acide et $K_b$ de sa base con
 Quel est le pH d’une solution d’acide éthanoïque à 0,1 mol·L$^{-1}$ ? ($K_a = 1{,}8 \times 10^{-5}$)
 
 - [ ] 1,0
-- [x] 2,9
 - [ ] 7,0
 - [ ] 11,1
+- [x] 2,9
 
 > Acide faible à $K_a \ll C_0$ : $[H^+] = \sqrt{K_aC_0} = \sqrt{1{,}8 \times 10^{-6}} = 1{,}3 \times 10^{-3}$ mol·L$^{-1}$, soit $pH = 2{,}9$. Un acide fort à la même concentration donnerait pH = 1.
 

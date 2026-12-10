@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Offre de céréales et politique agricole
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifie d’abord les variations de prix et les variations d’offre dans le document.
   - Construis les deux barèmes avant de décrire les courbes.

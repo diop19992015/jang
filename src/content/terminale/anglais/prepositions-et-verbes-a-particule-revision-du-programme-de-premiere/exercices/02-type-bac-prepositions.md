@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Prépositions et phrasal verbs en contexte
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Dans le texte, classe chaque trou : temps (at/on/in), durée (for/since) ou lieu (in/on/at).
   - Pour les phrasal verbs, traduis d’abord le sens français de l’unité complète.

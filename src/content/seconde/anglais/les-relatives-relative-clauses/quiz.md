@@ -8,9 +8,9 @@ demo: false
 « The woman ……… car was stolen reported it to the police. »
 
 - [ ] *who*
-- [x] *whose*
 - [ ] *which*
 - [ ] *whom*
+- [x] *whose*
 
 > La relation est de **possession** : la voiture **de la** femme. On utilise ***whose*** + nom : ***whose car***. *Who* remplacerait la femme comme sujet/objet, *whom* comme COD — ni l’un ni l’autre n’exprime la possession.
 
@@ -40,9 +40,9 @@ demo: false
 
 « That is the school ……… I studied five years ago. »
 
+- [x] *where*
 - [ ] *which*
 - [ ] *what*
-- [x] *where*
 - [ ] *who*
 
 > L’antécédent désigne un **lieu** (*the school*) → ***where*** (= *in which*). *What* n’a pas d’antécédent, *which* ne marque pas le lieu tout seul (il faudrait *in which*), et *who* est réservé aux personnes.

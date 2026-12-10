@@ -2,7 +2,6 @@
 titre: Type BAC — Dissertation : faut-il désobéir à la loi ?
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Définissez « désobéir » : refuser ponctuellement ou rejeter toute loi ?
   - Mobilisez Socrate (il obéit et meurt), Antigone, Thoreau, Fanon et le droit de résistance.

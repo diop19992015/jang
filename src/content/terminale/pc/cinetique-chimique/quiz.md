@@ -18,8 +18,8 @@ Comment calcule-t-on la vitesse moyenne de disparition d’un réactif ?
 
 Pour $N_2 + 3H_2 \rightarrow 2NH_3$, quel est le rapport entre $v_{H_2}$ et $v_{N_2}$ ?
 
-- [ ] $v_{H_2} = v_{N_2}$
 - [x] $v_{H_2} = 3\,v_{N_2}$
+- [ ] $v_{H_2} = v_{N_2}$
 - [ ] $v_{H_2} = \tfrac{1}{3}\,v_{N_2}$
 - [ ] $v_{H_2} = 2\,v_{N_2}$
 
@@ -29,9 +29,9 @@ Pour $N_2 + 3H_2 \rightarrow 2NH_3$, quel est le rapport entre $v_{H_2}$ et $v_{
 
 Pourquoi une élévation de température accélère-t-elle fortement une réaction ?
 
-- [x] Parce qu’une plus grande fraction des particules possède une énergie ≥ à l’énergie d’activation
 - [ ] Parce que la concentration en réactifs augmente
 - [ ] Parce que le rendement de l’équilibre augmente
+- [x] Parce qu’une plus grande fraction des particules possède une énergie ≥ à l’énergie d’activation
 - [ ] Parce que les coefficients stœchiométriques changent
 
 > L’élévation de température augmente l’agitation (chocs plus fréquents) mais surtout la fraction de collisions dont l’énergie dépasse $E_a$ : seules ces collisions sont efficaces. La concentration, elle, n’est pas modifiée.
@@ -41,8 +41,8 @@ Pourquoi une élévation de température accélère-t-elle fortement une réacti
 Quel est le rôle d’un catalyseur ?
 
 - [ ] Il augmente le rendement d’équilibre et est consommé
-- [x] Il abaisse l’énergie d’activation sans être consommé
 - [ ] Il augmente $\Delta H$ de la réaction
+- [x] Il abaisse l’énergie d’activation sans être consommé
 - [ ] Il déplace l’équilibre vers les produits
 
 > Le catalyseur offre un mécanisme alternatif de plus faible $E_a$ : la réaction va plus vite, mais $\Delta H$, la position de l’équilibre et la quantité de catalyseur ne changent pas — il est retrouvé intact à la fin.

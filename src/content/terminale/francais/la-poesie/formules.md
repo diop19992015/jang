@@ -19,10 +19,10 @@
 | Terme | Définition | Exemple |
 | --- | --- | --- |
 | Vers | Ligne de poème | *Je partirai. Vois-tu, je sais que tu m’attends.* |
-| Octosyllabe | 8 syllabes | *Maître Corbeau, sur un arbre…* (8) |
+| Octosyllabe | 8 syllabes | *Tenait en son bec un fromage* (8) |
 | Décasyllabe | 10 syllabes | *Maître Corbeau, sur un arbre perché* (10) |
-| Hendécasyllabe | 11 syllabes | *Je ne puis demeurer loin de toi plus longtemps* (11) |
-| Alexandrin | 12 syllabes, césure à 6 | *C’est ainsi qu’à vingt ans on quitte sa province* |
+| Hendécasyllabe | 11 syllabes | mètre rare, impair |
+| Alexandrin | 12 syllabes, césure à 6 | *Je ne puis demeurer // loin de toi plus longtemps* (Hugo) |
 | Césure | coupe médiane du vers | après la 6ᵉ syllabe de l’alexandrin |
 | Hémistiche | moitié de vers | avant / après la césure |
 | Strophe | groupe de vers | quatrain (4), tercet (3), distique (2) |

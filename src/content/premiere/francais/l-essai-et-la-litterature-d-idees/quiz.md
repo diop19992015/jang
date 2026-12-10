@@ -19,9 +19,9 @@ Quelle est la caractéristique principale de l’essai ?
 Dans un plan dialectique, que fait la « concession » ?
 
 - [ ] Elle remplace la thèse
-- [x] Elle admet une objection adverse pour mieux y répondre ensuite
 - [ ] Elle donne un exemple supplémentaire
 - [ ] Elle conclut le développement
+- [x] Elle admet une objection adverse pour mieux y répondre ensuite
 
 > La **concession** reconnaît provisoirement la force de l’adversaire (*« certes… »*) ; elle est toujours suivie d’une **réfutation** (*« cependant… »*). Sans objection, le plan reste incomplet : c’est l’erreur la plus pénalisée.
 
@@ -40,8 +40,8 @@ Quels sont les grands auteurs des Lumières ?
 
 Quelle citation convient à un devoir sur « la culture » ?
 
-- [x] « La culture est le fondement de la liberté. » (Cabral)
 - [ ] « Je pense, donc je suis. » (Descartes)
+- [x] « La culture est le fondement de la liberté. » (Cabral)
 - [ ] « L’émotion est nègre, comme la raison hellène. » (Senghor) — *seulement sur la poésie*
 - [ ] « Tout est dans l’effort. » (inventé)
 

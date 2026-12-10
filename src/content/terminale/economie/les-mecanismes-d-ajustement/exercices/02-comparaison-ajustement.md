@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Comparer les instruments d'ajustement extérieur
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Classe les instruments : contrôle des changes, parités, compensation.
   - Pour chacun : principe, effet, limite.

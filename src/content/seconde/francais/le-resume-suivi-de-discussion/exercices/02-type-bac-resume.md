@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Résumé suivi de discussion
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Comptez les mots du texte avant tout : le résumé vaut le quart.
   - Repérez l’idée exacte à discuter dans le second alinéa de l’énoncé.

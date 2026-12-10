@@ -2,7 +2,6 @@
 titre: Type BAC — Deux voies d’indépendance en Afrique noire (1957-1975)
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 = accords de 1960 : repère le pays, la date et l’acte (transfert pacifique des pouvoirs).
   - Document 2 = appel à la lutte : repère le pays, le mouvement et la date de la lutte armée.

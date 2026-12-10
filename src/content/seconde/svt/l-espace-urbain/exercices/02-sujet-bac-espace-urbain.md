@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Dégradation et aménagement de l’espace urbain
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Nomme chaque dégradation avant de donner cause et conséquence.
   - Distingue mesures techniques et mesures organisationnelles.

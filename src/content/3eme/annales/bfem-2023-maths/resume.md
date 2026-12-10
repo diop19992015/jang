@@ -7,7 +7,7 @@
 | N° | Méthode | Réponse |
 | --- | --- | --- |
 | 1 | $\dfrac56\sqrt{\dfrac{36}{5}}=\dfrac56\times\dfrac{6}{\sqrt5}$ | **C** $\sqrt5$ |
-| 2 | $\|2x+7\|$ admet **deux** valeurs | **A** $-1-\sqrt3$ et $-6+\sqrt3$ |
+| 2 | $\vert 2x+7\vert$ admet **deux** valeurs | **A** $-1-\sqrt3$ et $-6+\sqrt3$ |
 | 3 | Simplifier $g=\sqrt{18}=3\sqrt2$ avant $\pi rg$ | **A** $12\pi$ |
 | 4 | Ranger la série avant de chercher la médiane | **B** 13 |
 | 5 | Angle au centre = 2 × angle inscrit | **A** 90° |

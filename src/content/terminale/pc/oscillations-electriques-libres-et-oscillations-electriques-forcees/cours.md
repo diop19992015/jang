@@ -18,6 +18,8 @@ source: https://samacours.com/programmes/terminale/sciences
 :::remarque À quoi ça sert au BAC ?
 C’est un des chapitres les plus riches du programme : le BAC y puise des questions sur la **pulsation propre d’un circuit LC**, l’**impédance** d’un dipôle, la **résonance** ($X_L = X_C$), la **bande passante** et le **facteur de puissance**. La méthode est toujours la même : calculer $\omega_0$ ou $\omega$, déterminer $X_L$ et $X_C$, en déduire l’impédance $Z$, puis l’intensité et les déphasages. Ce chapitre sert aussi d’introduction aux circuits électriques de signal et aux antennes.
 
+:::
+
 ## Oscillations libres d’un circuit (L, C)
 
 :::definition Oscillations libres

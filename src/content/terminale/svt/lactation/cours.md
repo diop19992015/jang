@@ -13,6 +13,8 @@ objectifs:
 :::remarque À quoi ça sert au BAC ?
 Ce chapitre est le prolongement direct de la gestation : il montre comment deux hormones, la prolactine et l’ocytocine, contrôlent la production et l’éjection du lait — un modèle de régulation hormonale par rétroaction. Les sujets demandent d’identifier les hormones, leurs glandes et leurs cibles, d’expliquer le rôle de l’allaitement maternel, et d’interpréter un schéma de la glande mammaire. Au Sénégal, l’allaitement maternel exclusif les six premiers mois est un pilier de la santé infantile : ce chapitre a donc une vraie portée concrète.
 
+:::
+
 ## La glande mammaire
 
 :::definition Glande mammaire
@@ -33,6 +35,8 @@ L’activité de la glande mammaire dépend de deux hormones hypophysaires :
 - l’ocytocine → **éjection** du lait.
 Les œstrogènes et la progestérone, eux, préparent la glande pendant la grossesse mais **inhibent** la lactation avant la naissance : c’est pourquoi le lait n’apparaît qu’après l’accouchement.
 
+:::
+
 ## Production et éjection du lait
 
 ### La production : la prolactine
@@ -48,6 +52,8 @@ La **prolactine** est sécrétée par le **lobe antérieur de l’hypophyse** ; 
 Le **sous-thalamus** (hypothalamus) sécrète un **facteur inhibiteur de la prolactine** (dopamine) qui freine en permanence l’hypophyse. La **tétée** du nourrisson suspend ce frein : la prolactine augmente et le lait se fabrique. C’est pourquoi la demande du bébé règle l’offre : plus il tète, plus il y a de lait.
 
 ### L’éjection : l’ocytocine
+
+:::
 
 :::formule La chaîne de l’éjection
 $$
@@ -70,6 +76,8 @@ Une mère entend pleurer son bébé et sent le lait couler sans que celui-ci tè
 
 ### Les deux phases de la tétée
 
+:::
+
 :::formule Lait de début et lait de fin
 1. **Lait de début** (eau, lactose, sels) : désaltère, rassasie rapidement.
 2. **Lait de fin** (riches en **lipides**) : plus riche en calories, assure la satiété.
@@ -91,6 +99,8 @@ Pour qu’un nourrisson reçoive tout le lait, il faut lui laisser le **temps de
 :::remarque Le colostrum
 Les premiers jours, la glande sécrète le **colostrum** : liquide jaunâtre, très riche en **IgA** et en cellules immunitaires, pauvre en volume mais parfaitement adapté au nourrisson. Il « nettoie » le tube digestif et prépare l’intestin — ne pas le jeter est un message de santé publique essentiel.
 
+:::
+
 :::formule Les bienfaits pour la mère
 - Retour plus rapide de l’**utérus** à sa taille (ocytocine : contractions utérines post-partum).
 - **Aménorrhée lactale** : l’allaitement exclusif retarde la réapparition des règles (contraception partielle des premiers mois).
@@ -101,8 +111,12 @@ Les premiers jours, la glande sécrète le **colostrum** : liquide jaunâtre, tr
 :::erreur Attention
 L’allaitement maternel **exclusif** ne remplace pas tout à long terme : à partir de **6 mois**, l’introduction progressive d’aliments complémentaires devient nécessaire (besoins en fer, en zinc). Et la mère doit **manger et boire suffisamment** : la production de lait consomme de l’énergie ($\approx 500$ kcal/jour). Un traitement médicamenteux passe parfois dans le lait : demander l’avis du médecin.
 
+:::
+
 :::exemple Contexte sénégalais
 Le Sénégal promeut l’**allaitement maternel exclusif les six premiers mois** via les consultations prénatales et les Groupes de soutien aux mères (GSM). Ce message a contribué à faire reculer la diarrhée et la malnutrition infantile. Les obstacles : travail maternel précoce, conseils contradictoires de l’entourage, commercialisation des laits infantiles. Le lait maternel reste le premier vaccin du nourrisson.
+
+:::
 
 ## Composition du lait maternel et sevrage
 
@@ -126,6 +140,8 @@ Le lait de vache est conçu pour un **veau** : trop riche en protéines et en ca
 
 ### Le sevrage
 
+:::
+
 :::formule Le rythme du sevrage
 1. **0–6 mois** : allaitement **exclusif** (aucun autre liquide, pas d’eau ajoutée).
 2. **6 mois** : introduction progressive d’aliments **complémentaires** (purées, bouillies locales riches en fer) **tout en continuant** l’allaitement.
@@ -137,6 +153,8 @@ Le lait de vache est conçu pour un **veau** : trop riche en protéines et en ca
 Les bouillies sénégalaises peuvent être enrichies : mil, arachide, sésame pour l’énergie et les protéines ; feuilles de moringa, patate douce ou carotte pour la vitamine A ; viande, poisson ou œuf pour le fer. L’**arachide** réduit en poudre est un classique — avec la vigilance habituelle sur l’hygiène et l’allergie.
 
 ### Les difficultés de l’allaitement
+
+:::
 
 :::formule Les problèmes fréquents et leurs solutions
 | Problème | Cause | Solution |
@@ -151,6 +169,8 @@ Les bouillies sénégalaises peuvent être enrichies : mil, arachide, sésame po
 
 :::erreur Attention
 L’**insuffisance de lait** est rare : la production suit la demande (rétroaction négative). Le premier réflexe n’est pas d’ajouter de l’eau ou du biberon, mais d’**augmenter les tétées**, de vérifier la prise et de proposer les deux seins. Un arrêt brutal de l’allaitement, lui, provoque réellement une chute de la production — c’est la raison pour laquelle le sevrage doit être **progressif**.
+
+:::
 
 ## Ce qu’il faut retenir
 

@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Coupe sédimentaire et roches résiduelles
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : décrivez les lits de haut en bas en vous appuyant sur la granulométrie.
   - Document 2 : utilisez les fossiles pour dater et situer le milieu.

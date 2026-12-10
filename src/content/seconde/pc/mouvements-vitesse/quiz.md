@@ -18,8 +18,8 @@ Un bus parcourt $d = 90\ \mathrm{km}$ en $\Delta t = 1\ \mathrm{h}\,30$. Quelle 
 
 Un passager est assis dans un train en marche. Quelle affirmation est exacte ?
 
-- [ ] Il est immobile : on ne sent pas le train avancer
 - [x] Il est immobile par rapport au train, mais mobile par rapport au sol
+- [ ] Il est immobile : on ne sent pas le train avancer
 - [ ] Il est mobile par rapport au train et immobile par rapport au sol
 - [ ] Il est immobile dans tous les référentiels
 
@@ -29,8 +29,8 @@ Un passager est assis dans un train en marche. Quelle affirmation est exacte ?
 
 Quelle est la différence entre translation et rotation ?
 
-- [ ] La translation est toujours circulaire, la rotation toujours droite
 - [x] En translation, tous les points ont la même trajectoire et la même vitesse ; en rotation, tous les points décrivent des cercles autour d’un axe fixe
+- [ ] La translation est toujours circulaire, la rotation toujours droite
 - [ ] La translation concerne les solides, la rotation les liquides
 - [ ] Il n’y a aucune différence, c’est un autre mot
 
@@ -40,8 +40,8 @@ Quelle est la différence entre translation et rotation ?
 
 Sur une trajectoire circulaire, que vaut le vecteur vitesse d’un mobile qui garde un module constant ?
 
-- [x] Il change en permanence : sa direction est tangent au cercle et tourne sans cesse
 - [ ] Il reste constant, car le module ne change pas
+- [x] Il change en permanence : sa direction est tangent au cercle et tourne sans cesse
 - [ ] Il est nul, car le mobile revient toujours au même point
 - [ ] Il est toujours dirigé vers le centre du cercle
 

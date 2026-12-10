@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Comparer deux couples et prévoir une réaction
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Partie A : écris les deux couples Ox/Red, compare-les, conclus sur le sens.
   - Partie B : bilan matière + bilan électronique (PPCM des électrons).
@@ -11,7 +10,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC scientifique, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** « Le dépot de cuivre sur les tôles de fer est utilisé pour protéger et décorer les objets : la tôle est plongée dans une solution de sulfate de cuivre. » (D’après un manuel de chimie industrielle.)
 

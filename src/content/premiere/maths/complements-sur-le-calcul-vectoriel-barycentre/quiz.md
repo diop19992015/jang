@@ -8,8 +8,8 @@ demo: false
 Soient $A(1\,;\,2)$, $B(4\,;\,8)$ et $C(0\,;\,0)$. Quel est le barycentre du système $\{(A\,;\,1)\,;\,(B\,;\,1)\,;\,(C\,;\,1)\}$ ?
 
 - [ ] $(5\,;\,10)$
-- [x] $\left(\dfrac{5}{3}\,;\,\dfrac{10}{3}\right)$
 - [ ] $(2\,;\,5)$
+- [x] $\left(\dfrac{5}{3}\,;\,\dfrac{10}{3}\right)$
 - [ ] $(1\,;\,2)$
 
 > Les poids sont égaux à $1$, somme $3$ : c’est le centre de gravité $\left(\dfrac{1+4+0}{3}\,;\,\dfrac{2+8+0}{3}\right) = \left(\dfrac{5}{3}\,;\,\dfrac{10}{3}\right)$.
@@ -19,9 +19,9 @@ Soient $A(1\,;\,2)$, $B(4\,;\,8)$ et $C(0\,;\,0)$. Quel est le barycentre du sys
 Que se passe-t-il si l’on multiplie tous les poids du système $\{(A\,;\,1)\,;\,(B\,;\,2)\,;\,(C\,;\,3)\}$ par $5$ ?
 
 - [ ] Le barycentre est multiplié par $5$
-- [x] Le barycentre ne change pas du tout
 - [ ] Le barycentre devient le centre de gravité
 - [ ] Le barycentre n’existe plus
+- [x] Le barycentre ne change pas du tout
 
 > Propriété d’homogénéité : multiplier tous les poids par un même réel non nul ne change pas le barycentre. Seuls les **rapports** des poids importent.
 
@@ -29,9 +29,9 @@ Que se passe-t-il si l’on multiplie tous les poids du système $\{(A\,;\,1)\,;
 
 La droite $(D)$ passe par $A(1\,;\,2)$ avec vecteur directeur $\vec{d}(2\,;\,-1)$. Quelle est son équation paramétrique ?
 
+- [x] $\begin{cases} x = 1 + 2t \\ y = 2 - t \end{cases}$
 - [ ] $\begin{cases} x = 2t \\ y = -t \end{cases}$
 - [ ] $\begin{cases} x = 2 + t \\ y = -1 + t \end{cases}$
-- [x] $\begin{cases} x = 1 + 2t \\ y = 2 - t \end{cases}$
 - [ ] $\begin{cases} x = 1 + t \\ y = 2 + t \end{cases}$
 
 > Il faut partir du point $A(1\,;\,2)$ et ajouter $t$ fois les coordonnées du vecteur directeur : $x = 1 + 2t$, $y = 2 + (-1)t$.

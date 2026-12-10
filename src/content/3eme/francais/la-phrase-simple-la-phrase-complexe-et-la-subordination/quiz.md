@@ -20,8 +20,8 @@ Dans « Je sais que tu réussiras », quelle est la nature de la proposition *qu
 
 - [ ] Une subordonnée relative
 - [ ] Une subordonnée circonstancielle de temps
-- [x] Une subordonnée complétive
 - [ ] Une proposition principale
+- [x] Une subordonnée complétive
 
 > *que tu réussiras* complète le verbe *sais* (Je sais quoi ?) : c’est une complétive, introduite par la conjonction *que*. La relative complète au contraire un nom.
 
@@ -42,7 +42,7 @@ Dans « Parce qu’il avait bien révisé, Moussa a réussi », quel est le subo
 
 - [ ] *Moussa*
 - [ ] *réussi*
-- [x] *parce que*
 - [ ] *bien*
+- [x] *parce que*
 
 > Le subordonnant est la conjonction qui introduit la subordonnée : *parce que*. Ici la subordonnée est circonstancielle de cause.

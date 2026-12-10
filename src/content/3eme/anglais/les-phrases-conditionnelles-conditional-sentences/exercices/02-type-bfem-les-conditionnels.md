@@ -2,7 +2,6 @@
 titre: Type BFEM — Les phrases conditionnelles (Conditional Sentences)
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Lis d’abord tout le texte : le sens indique souvent le type de conditionnelle attendu.
   - Pour chaque complétion, repère le temps de la conséquence : will, would ou would have ?

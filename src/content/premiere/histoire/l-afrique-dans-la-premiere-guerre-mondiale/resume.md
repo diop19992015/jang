@@ -31,7 +31,7 @@ demo: false
 :::
 
 :::formule Les conséquences
-Colonies allemandes → **mandats** de la SDN (1919-1920) · travail forcé et inflation · pertes humaines et grippe espagnole (1918) · **congrès des tirailleurs de Dakar (1921)** : amorce du nationalisme sénégalais.
+Colonies allemandes → **mandats** de la SDN (1919-1920) · travail forcé et inflation · pertes humaines et grippe espagnole (1918) · **congrès panafricain** de Paris (1919) : amorce des revendications africaines.
 :::
 
 ## Méthode express
@@ -40,7 +40,7 @@ Colonies allemandes → **mandats** de la SDN (1919-1920) · travail forcé et i
 2. Cite les **quatre campagnes** avec leurs dates (1914, 1915, 1916, nov. 1918).
 3. Chiffre la mobilisation : **130 000 tirailleurs sénégalais**, 100 000 porteurs.
 4. Explique l’exploitation : travail forcé, prestations, denrées.
-5. Conclus par les **mandats** de la SDN et le congrès de **Dakar (1921)**.
+5. Conclus par les **mandats** de la SDN et le congrès panafricain (**1919**).
 
 :::erreur Les erreurs qui coûtent des points
 1. Faire de l’Afrique le **principal** front (c’est le front occidental).

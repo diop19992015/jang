@@ -29,9 +29,9 @@ Après une première injection d'antigène puis une seconde injection 5 semaines
 
 Dans un arbre généalogique, l'individu II2 est malade alors que ses parents sont sains. Que conclut-on sur l'allèle responsable ?
 
+- [x] Il est récessif : les parents sont hétérozygotes (S//m) et le masquent par l'allèle sain dominant
 - [ ] Il est dominant, car la maladie apparaît chez les descendants
 - [ ] Il est récessif et porté par le chromosome X
-- [x] Il est récessif : les parents sont hétérozygotes (S//m) et le masquent par l'allèle sain dominant
 - [ ] Rien ne peut être conclu tant qu'on n'a pas étudié toutes les générations
 
 > Un enfant malade issu de deux parents sains ne s'explique que par un allèle récessif transmis à l'état masqué. Un allèle dominant imposerait au moins un parent malade, et le sujet précise que la maladie est autosomique : la localisation sur le chromosome X est donc exclue.
@@ -41,8 +41,8 @@ Dans un arbre généalogique, l'individu II2 est malade alors que ses parents so
 Le couple IV2 (S//m) attend un enfant avec IV3 (m//m). Quelle est la probabilité que cet enfant soit sain ?
 
 - [ ] 25 %
-- [ ] 75 %
 - [x] 50 %
+- [ ] 75 %
 - [ ] 100 %
 
 > L'échiquier donne deux enfants S//m (sains) sur quatre cases : 2/4 = 1/2 = 50 %. Le couple S//m × S//m donnerait 75 % de sains, et deux parents malades (m//m × m//m) donneraient 0 % d'enfants sains.

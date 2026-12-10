@@ -2,7 +2,6 @@
 titre: Type BFEM — La Terre, planète du système solaire
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Commence par repérer les chiffres clés : 150 millions de km, 24 h, 365 jours, 23,5°.
   - Pour la carte, lis d'abord les parallèles (latitude N/S), puis les méridiens (longitude E/O).

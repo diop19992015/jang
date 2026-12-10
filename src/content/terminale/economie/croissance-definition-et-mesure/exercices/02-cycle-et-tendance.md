@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Cycle économique, tendance et mesure sur longue période
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Commence par nommer chaque phase du cycle avant de justifier.
   - Distingue toujours tendance (long terme) et fluctuations (conjoncture).

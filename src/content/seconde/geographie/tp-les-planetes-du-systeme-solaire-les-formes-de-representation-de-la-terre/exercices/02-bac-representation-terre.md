@@ -1,9 +1,8 @@
 ---
-titre: "BAC — Coordonnées, projections et système solaire : analyse de documents"
+titre: "Sujet type BAC — Coordonnées, projections et système solaire : analyse de documents"
 description: Sujet d’examen — analyse de carte et de documents sur la représentation de la Terre.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Sur une carte, lis d’abord la légende, l’échelle et le réseau de référence.
   - Donne toujours latitude puis longitude, avec les lettres N/S et E/O.
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** Planisphère en projection cylindrique (Mercator) avec le réseau équateur / Greenwich et les continents.
 

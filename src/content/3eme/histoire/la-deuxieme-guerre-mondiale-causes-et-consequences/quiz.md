@@ -19,8 +19,8 @@ Quel événement marque le déclenchement de la Deuxième Guerre mondiale ?
 Quel est le principal effet de l’accord de Munich (1938) ?
 
 - [ ] Il arrête définitivement les ambitions d’Hitler
-- [x] Il encourage Hitler à poursuivre ses conquêtes, les démocraties ayant accepté de céder
 - [ ] Il met fin à la montée du nazisme en Allemagne
+- [x] Il encourage Hitler à poursuivre ses conquêtes, les démocraties ayant accepté de céder
 - [ ] Il déclenche immédiatement la guerre en Pologne
 
 > En cédant les Sudètes à Hitler pour éviter la guerre, la France et le Royaume-Uni lui montrent qu’on ne s’opposera pas à lui : la politique d’apaisement accélère le chemin vers la guerre.
@@ -31,8 +31,8 @@ Combien de morts la Deuxième Guerre mondiale fait-elle environ dans le monde ?
 
 - [ ] 10 millions de morts
 - [ ] 30 millions de morts
-- [x] 60 millions de morts
 - [ ] 100 millions de morts
+- [x] 60 millions de morts
 
 > Le bilan est d’environ 60 millions de morts, dont une grande majorité de civils. L’URSS perd 27 millions d’habitants, la Chine plus de 15 millions, la France environ 600 000.
 
@@ -40,9 +40,9 @@ Combien de morts la Deuxième Guerre mondiale fait-elle environ dans le monde ?
 
 Quelle organisation internationale est créée en 1945 pour maintenir la paix dans le monde ?
 
+- [x] L’Organisation des Nations unies (ONU)
 - [ ] La Société des Nations (SDN)
 - [ ] L’Union européenne
-- [x] L’Organisation des Nations unies (ONU)
 - [ ] Le pacte de Varsovie
 
 > L’ONU est créée le 26 juin 1945 à San Francisco et entre en vigueur le 24 octobre 1945 : elle remplace la SDN, jugée impuissante. La SDN datait de 1920 et le pacte de Varsovie (1955) est le traité militaire du bloc soviétique.

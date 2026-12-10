@@ -7,8 +7,8 @@ demo: false
 
 Quelle est la différence entre un migrant et un réfugié ?
 
-- [x] Le migrant part volontairement pour améliorer sa situation, le réfugié fuit un danger de mort
 - [ ] Le migrant vient toujours de l'étranger, le réfugié du même pays
+- [x] Le migrant part volontairement pour améliorer sa situation, le réfugié fuit un danger de mort
 - [ ] Le réfugié est toujours plus riche que le migrant
 - [ ] Il n'y a aucune différence, les deux termes sont synonymes
 
@@ -18,10 +18,10 @@ Quelle est la différence entre un migrant et un réfugié ?
 
 Que signifie un solde migratoire négatif ?
 
-- [x] Le pays perd des habitants car il y a plus de départs que d'arrivées
-- [ ] Le pays a plus de naissances que de décès
 - [ ] Le pays accueille plus d'immigrants qu'il n'en part
 - [ ] Sa population diminue uniquement à cause de la mortalité
+- [ ] Le pays a plus de naissances que de décès
+- [x] Le pays perd des habitants car il y a plus de départs que d'arrivées
 
 > **Solde migratoire = immigrés − émigrés**. S'il est négatif, le pays est un **pays d'émigration** : le Sénégal, par exemple, perd plus d'habitants par l'émigration qu'il n'en reçoit.
 
@@ -30,9 +30,9 @@ Que signifie un solde migratoire négatif ?
 Quels sont les deux ensembles de causes d'une migration ?
 
 - [x] Les poussées, qui repoussent du lieu de départ, et les tirages, qui attirent vers la destination
-- [ ] Le climat et la religion uniquement
 - [ ] Les naissances et les décès
 - [ ] La densité de population et la superficie
+- [ ] Le climat et la religion uniquement
 
 > On oppose les **poussées** (chômage, terre insuffisante, guerre, sécheresse) aux **tirages** (emplois, salaires, écoles, stabilité). Une migration naît toujours d'un **écart** entre les deux lieux.
 
@@ -40,9 +40,9 @@ Quels sont les deux ensembles de causes d'une migration ?
 
 Quel est le principal phénomène de peuplement du Sénégal ?
 
-- [x] L'exode rural vers Dakar et les grandes villes
-- [ ] L'arrivée massive de réfugiés européens
-- [ ] Le départ total de la population vers l'étranger
 - [ ] La migration des villes vers les campagnes
+- [ ] L'arrivée massive de réfugiés européens
+- [x] L'exode rural vers Dakar et les grandes villes
+- [ ] Le départ total de la population vers l'étranger
 
 > L'**exode rural** concentre environ **un cinquième** de la population dans la région de Dakar. La décentralisation et la nouvelle ville de **Diamniadio** visent justement à rééquilibrer ce peuplement.

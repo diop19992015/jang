@@ -5,44 +5,44 @@ demo: false
 
 ## Question
 
-Combien de tirailleurs sénégalais ont été mobilisés pendant la Première Guerre mondiale ?
+Combien de tirailleurs de l’AOF (dits « sénégalais ») ont combattu en Europe pendant la Première Guerre mondiale ?
 
 - [ ] 13 000
-- [x] Environ 130 000
 - [ ] 1,3 million
-- [ ] Aucun : le Sénégal n’a pas participé
+- [x] Environ 130 000
+- [ ] Aucun : l’AOF n’a pas participé
 
-> Environ **130 000 tirailleurs sénégalais** combattent en France et en Afrique : ils participent à **Verdun**, à la reprise de **Douaumont** (octobre 1916), au **Chemin des Dames** (1917) et à l’**Ourcq** (1918).
+> Environ **130 000 tirailleurs** venus de toute l’AOF combattent en Europe, et environ **30 000** y meurent. Ils participent à **Verdun** et à la reprise de **Douaumont** (octobre 1916), au **Chemin des Dames** (1917) et aux combats de **Reims** et de la **Marne** (1918).
 
 ## Question
 
-Quel rôle les porteuses ont-elles joué dans l’effort de guerre du Sénégal ?
+Comment le recrutement pèse-t-il sur les villages sénégalais ?
 
-- [ ] Elles ont combattu au front en France
-- [x] Elles assuraient le ravitaillement : vivres, munitions et blessés sur les pistes
-- [ ] Elles dirigeaient les tirailleurs
-- [ ] Elles sont restées sans rôle
+- [ ] Il ne concerne que des volontaires bien payés
+- [ ] Il est interdit par l’administration
+- [x] Il est souvent forcé : des jeunes fuient vers la Gambie, et les femmes et les vieillards doivent assurer seuls les récoltes et les prestations
+- [ ] Il ne touche que les citoyens des Quatre Communes
 
-> Les **porteuses** — surtout en Casamance et dans les régions forestières — portaient sur la tête rations et munitions vers les postes : leur travail décisif montre que la mobilisation était **totale**, du front à l’arrière.
+> Le recrutement, souvent **forcé**, vide les villages de leurs jeunes hommes : certains s’enfuient vers la **Gambie** britannique, et ailleurs en AOF il provoque des révoltes (Bani-Volta, 1915-1916). Femmes, enfants et vieillards assument les récoltes, les prestations et les prélèvements de denrées : la mobilisation est **totale**.
 
 ## Question
 
 Qui est Blaise Diagne et pourquoi est-il important ?
 
 - [ ] Un général allemand
-- [x] Le premier député noir élu à la Chambre française en 1914, défenseur des tirailleurs
 - [ ] Un tirailleur mort à Verdun
+- [x] Le premier député noir africain élu à la Chambre française en 1914, auteur des lois de 1915 et 1916
 - [ ] Le président du Sénégal en 1960
 
-> Élu député de **Saint-Louis** en **1914**, **Blaise Diagne** est le **premier noir** siégé à la Chambre française : il défend les anciens combattants et obtient la **loi de 1915** sur les pensions et les terres promises.
+> Élu député du **Sénégal** en **mai 1914**, **Blaise Diagne** est le premier **député noir africain** de la Chambre française. Il fait voter les **lois du 19 octobre 1915** (service militaire des originaires des Quatre Communes) et du **29 septembre 1916** (confirmation de leur citoyenneté), puis dirige en 1918 une grande **mission de recrutement** en AOF.
 
 ## Question
 
-Quelle est la portée du congrès des tirailleurs de Dakar en 1921 ?
+Que confirme la loi Diagne du 29 septembre 1916 ?
 
-- [x] Il revendique l’égalité des droits et la citoyenneté pour les anciens combattants
-- [ ] Il déclare l’indépendance du Sénégal
-- [ ] Il met fin à la guerre mondiale
-- [ ] Il crée la SDN
+- [ ] L’indépendance du Sénégal
+- [ ] La fin de la guerre mondiale
+- [ ] La création de la SDN
+- [x] La citoyenneté française des originaires des Quatre Communes et de leurs descendants
 
-> En **1921**, le **congrès des tirailleurs de Dakar** réclame **égalité**, **citoyenneté** et **pensions** : les promesses de 1915 ne sont pas tenues. Ces revendications ouvrent la voie à la loi de **1946** puis à l’**indépendance de 1960**.
+> La loi du **29 septembre 1916** confirme que les originaires des **Quatre Communes** (Saint-Louis, Gorée, Rufisque, Dakar) sont **citoyens français**, contrepartie de leur service militaire. Les habitants du reste de la colonie restent des **sujets** : il faudra attendre la loi Lamine Guèye du **7 mai 1946** pour étendre la citoyenneté à tous.

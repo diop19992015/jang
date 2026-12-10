@@ -68,7 +68,7 @@ $$
 \text{acidose métabolique} \to \text{respiration de Kussmaul (profonde et rapide)} \to CO_2 \downarrow \to \text{pH remonte}
 $$
 $$
-\text{acidose respiratoire (CO_2 \uparrow)} \to \text{le rein réabsorbe } HCO_3^- \to \text{pH corrigé}
+\text{acidose respiratoire (CO}_2 \uparrow\text{)} \to \text{le rein réabsorbe } HCO_3^- \to \text{pH corrigé}
 $$
 :::
 

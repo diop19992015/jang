@@ -41,7 +41,7 @@ Ils **annoncent** le temps à utiliser : *by + date* appelle souvent le ***futur
 | | ***Will + base*** | ***Be going to + base*** |
 | --- | --- | --- |
 | Origine de la décision | prise **au moment de parler** | prise **avant**, projet déjà décidé |
-| Preuve | *The phone is ringing — I**’ll answer** it.* | *I**’ve bought** a ticket — I**’m going to** travel.* |
+| Preuve | *The phone is ringing — **I’ll answer** it.* | ***I’ve bought** a ticket — **I’m going to** travel.* |
 | Prédiction | basée sur une **opinion** | basée sur un **indice présent** |
 | Exemple | *I think it **will rain**.* (c’est mon avis) | *Look at the clouds — it **is going to** rain.* (indice visible) |
 | Promesse / offre | *I **will** help you.* | — |
@@ -49,11 +49,11 @@ Ils **annoncent** le temps à utiliser : *by + date* appelle souvent le ***futur
 :::
 
 :::formule Les emplois de *will*
-- **Décision spontanée** : *I’m hungry — I**’ll buy** some bread.*
+- **Décision spontanée** : *I’m hungry — **I’ll buy** some bread.*
 - **Promesse, offre, menace** : *I **will never forget** you.*
 - **Prédiction (opinion)** : *I believe he **will pass**.*
 - **Futur dans le futur** : *If it rains, we **will stay**.* (condition type 1)
-- **Formule de politesse** : *I**’ll show** you the way.*
+- **Formule de politesse** : ***I’ll show** you the way.*
 :::
 
 :::formule Les emplois de *be going to*

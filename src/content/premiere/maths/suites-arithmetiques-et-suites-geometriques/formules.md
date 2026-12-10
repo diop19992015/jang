@@ -70,7 +70,7 @@ Formes équivalentes : $u_0 \dfrac{q^n - 1}{q - 1}$ ou $u_1 \dfrac{q^n - 1}{q - 
 | Cas | Somme $u_0 + \dots + u_{n-1}$ |
 | --- | --- |
 | $q = 1$ | $n \, u_0$ |
-| $\|q\| < 1$, $n \to +\infty$ | $\dfrac{u_0}{1 - q}$ |
+| $\vert q\vert < 1$, $n \to +\infty$ | $\dfrac{u_0}{1 - q}$ |
 | $q = -1$ | $0$ si $n$ pair, $u_0$ si $n$ impair |
 :::
 

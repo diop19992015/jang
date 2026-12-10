@@ -42,6 +42,6 @@
 
 - Répondre « $+\infty $ » à la limite en $x\to+\infty$ : c'est le $-x$ de $f$ qui l'emporte → $-\infty$.
 - Oublier la condition d'existence $x>3$ dans l'équation logarithmique (racine $-1$ à rejeter).
-- Confondre $v_{30}$ (vues du jour 30 ≈ 7 477) et $S_{30}$ (total cumulé ≈ 82 247) : le sujet demande le **total**.
+- Confondre $v_{30}$ (vues du jour 30 ≈ 7 932) et $S_{30}$ (total cumulé ≈ 82 247) : le sujet demande le **total**.
 - Écrire une asymptote oblique : $\lim f(x)/x = +\infty$ le prouve impossible.
 - Oublier l'unité $\mathrm{cm}^2$ sur l'intégrale (unité graphique 1 cm).

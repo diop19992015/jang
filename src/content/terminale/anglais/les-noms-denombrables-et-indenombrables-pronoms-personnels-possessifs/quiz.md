@@ -8,8 +8,8 @@ demo: false
 Quelle phrase est correctement construite ?
 
 - [ ] I don’t have many money to buy books.
-- [x] I don’t have much money to buy books.
 - [ ] I don’t have many informations about the exam.
+- [x] I don’t have much money to buy books.
 - [ ] He gave me an advice about the BAC.
 
 > *Money* et *information* sont **indénombrables** : ils prennent *much* et jamais *many*, et n’ont pas de pluriel (*informations* ✗). *An advice* est impossible : il faut *a piece of advice* ou *some advice*.
@@ -18,8 +18,8 @@ Quelle phrase est correctement construite ?
 
 « ______ bag is blue, but ______ is red. » Quelles formes conviennent ?
 
-- [ ] Your, my
 - [x] Your, mine
+- [ ] Your, my
 - [ ] You’re, mine
 - [ ] Yours, my
 
@@ -41,8 +41,8 @@ Quel pronom complète correctement : « The teacher gave ______ the marks » ?
 Quelle phrase exprime correctement la possession « le bureau du maître » ?
 
 - [ ] The teacher office
-- [x] The teacher’s office
 - [ ] The office of teacher
+- [x] The teacher’s office
 - [ ] The teacher’s of office
 
-> Le génitif des **personnes** se forme avec **’s** après le nom possesseur : *the teacher**’s** office*. *Of* s’emploie pour les choses (*the roof of the house*) et jamais dans cet ordre.
+> Le génitif des **personnes** se forme avec **’s** après le nom possesseur : *the **teacher’s** office*. *Of* s’emploie pour les choses (*the roof of the house*) et jamais dans cet ordre.

@@ -25,7 +25,7 @@ $$
 ### Discriminant d'un trinôme à coefficients complexes
 
 $$
-az^{2} + bz + c \;\\Longrightarrow\\; \Delta' = \left(\frac{b}{2}\right)^{2} - ac, \qquad z = -\frac{b}{2} \pm \sqrt{\Delta'}
+az^{2} + bz + c \;\Longrightarrow\; \Delta' = \left(\frac{b}{2}\right)^{2} - ac, \qquad z = -\frac{b}{2} \pm \sqrt{\Delta'}
 $$
 
 ### Barycentre
@@ -37,11 +37,11 @@ $$
 ### Nature d'un triangle avec les affixes
 
 $$
-\text{Pythagore : } AB^{2} + BC^{2} = AC^{2} \;\\Longrightarrow\\; \text{rectangle en } B
+\text{Pythagore : } AB^{2} + BC^{2} = AC^{2} \;\Longrightarrow\; \text{rectangle en } B
 $$
 
 $$
-\frac{z_A - z_D}{z_C - z_D} = i \;\\Longrightarrow\\; DA = DC \;\text{ et }\; \left(\overrightarrow{DC}\,;\,\overrightarrow{DA}\right) = \frac{\pi}{2} \;\\Longrightarrow\\; \text{rectangle isocèle en } D
+\frac{z_A - z_D}{z_C - z_D} = i \;\Longrightarrow\; DA = DC \;\text{ et }\; \left(\overrightarrow{DC}\,;\,\overrightarrow{DA}\right) = \frac{\pi}{2} \;\Longrightarrow\; \text{rectangle isocèle en } D
 $$
 
 ### Cercle circonscrit à un triangle rectangle
@@ -57,7 +57,7 @@ $$
 $$
 
 $$
-Z = \frac{3\sqrt{2}}{2}e^{-i\frac{7\pi}{12}} \;\\Longrightarrow\\; \cos\frac{-7\pi}{12} = \frac{\sqrt{2} - \sqrt{6}}{4}, \qquad \sin\frac{-7\pi}{12} = -\frac{\sqrt{2} + \sqrt{6}}{4}
+Z = \frac{3\sqrt{2}}{2}e^{-i\frac{7\pi}{12}} \;\Longrightarrow\; \cos\frac{-7\pi}{12} = \frac{\sqrt{2} - \sqrt{6}}{4}, \qquad \sin\frac{-7\pi}{12} = -\frac{\sqrt{2} + \sqrt{6}}{4}
 $$
 
 ## 3. Formules de probabilités (exercice 2)
@@ -87,7 +87,7 @@ g(x) = \frac{e^{x}}{1 + 2e^{x}} - \ln(1 + 2e^{x}), \qquad g'(x) = -\frac{e^{x} +
 $$
 
 $$
-\lim_{x \to -\infty} g(x) = 0, \qquad \lim_{x \to +\infty} g(x) = -\infty \;\\Longrightarrow\\; \forall x \in \mathbb{R},\; g(x) < 0
+\lim_{x \to -\infty} g(x) = 0, \qquad \lim_{x \to +\infty} g(x) = -\infty \;\Longrightarrow\; \forall x \in \mathbb{R},\; g(x) < 0
 $$
 
 ### Partie B : la fonction $f$
@@ -109,7 +109,7 @@ $$
 **Changement de variable $t = 1 + 2e^{x}$ :**
 
 $$
-e^{-2x} = \frac{4}{(t - 1)^{2}} \;\\Longrightarrow\\; f = \frac{4t}{(t - 1)^{2}} \times \frac{\ln t}{t} \;\\Longrightarrow\\; \lim_{t \to +\infty} f = 0
+e^{-2x} = \frac{4}{(t - 1)^{2}} \;\Longrightarrow\; f = \frac{4t}{(t - 1)^{2}} \times \frac{\ln t}{t} \;\Longrightarrow\; \lim_{t \to +\infty} f = 0
 $$
 
 **Dérivées :**
@@ -127,13 +127,13 @@ $$
 **Dérivabilité en 0 :**
 
 $$
-f'_g(0) = -1, \qquad f'_d(0) = -2\ln 3 + \frac{2}{3} \simeq -1{,}53 \;\\Longrightarrow\\; f \text{ non dérivable en } 0
+f'_g(0) = -1, \qquad f'_d(0) = -2\ln 3 + \frac{2}{3} \simeq -1{,}53 \;\Longrightarrow\; f \text{ non dérivable en } 0
 $$
 
 ### Partie C : la réciproque $h^{-1}$
 
 $$
-h = f_{|]-\infty\,;\,-1[} \text{ croissante} \;\\Longrightarrow\\; h : ]-\infty\,;\,-1[ \xrightarrow{\;\sim\;} \mathbb{R}
+h = f_{|]-\infty\,;\,-1[} \text{ croissante} \;\Longrightarrow\; h : ]-\infty\,;\,-1[ \xrightarrow{\;\sim\;} \mathbb{R}
 $$
 
 $$

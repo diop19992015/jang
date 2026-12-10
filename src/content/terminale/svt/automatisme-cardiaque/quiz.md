@@ -18,8 +18,8 @@ Que démontre le fait qu’un cœur extrait continue de battre dans une solution
 
 Quel est le pacemaker naturel du cœur ?
 
-- [ ] Le nœud atrio-ventriculaire
 - [x] Le nœud sinusal, dans l’oreillette droite
+- [ ] Le nœud atrio-ventriculaire
 - [ ] Le réseau de Purkinje
 - [ ] Le ventricule gauche
 
@@ -30,8 +30,8 @@ Quel est le pacemaker naturel du cœur ?
 Que se passe-t-il si le nœud sinusal ne fonctionne plus ?
 
 - [ ] Le cœur s’arrête définitivement
-- [x] Le nœud atrio-ventriculaire prend le relais, avec une fréquence plus faible
 - [ ] Le ventricule accélère pour compenser
+- [x] Le nœud atrio-ventriculaire prend le relais, avec une fréquence plus faible
 - [ ] Les oreillettes se contractent plus vite
 
 > Les éléments nodaux sont **hiérarchisés** : en l’absence du sinus, le **nœud AV** ($40$–$60$ min$^{-1}$) devient le pacemaker de secours : le rythme ralentit mais le cœur continue de battre. Purkinje ($20$–$40$) constitue le dernier relais.
@@ -41,8 +41,8 @@ Que se passe-t-il si le nœud sinusal ne fonctionne plus ?
 Que représente l’onde P sur un électrocardiogramme ?
 
 - [ ] La contraction des ventricules
-- [x] La dépolarisation (contraction) des oreillettes
 - [ ] La repolarisation ventriculaire
 - [ ] Le battement du pacemaker
+- [x] La dépolarisation (contraction) des oreillettes
 
 > L’**onde P** correspond à la dépolarisation des **oreillettes**, donc à leur contraction. Le **complexe QRS** correspond aux ventricules et l’**onde T** à la repolarisation (relâchement) ventriculaire.

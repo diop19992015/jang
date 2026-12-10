@@ -2,7 +2,6 @@
 titre: Type BAC — Le Coran et les fondements de l’islam
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 = extrait coranique : repère la sourate, la référence et le thème (monothéisme / charité).
   - Document 2 = description d’un pèlerinage : repère « La Mecque », « Kaaba », « Arafat » et le mot « pilier ».

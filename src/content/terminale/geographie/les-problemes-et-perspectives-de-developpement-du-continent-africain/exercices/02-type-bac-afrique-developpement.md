@@ -2,7 +2,6 @@
 titre: "Type BAC — Problèmes et perspectives de développement du continent africain"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Décris les documents avec leurs chiffres avant d’expliquer.
   - Respecte la structure du chapitre : problèmes, causes, perspectives, bilan.
@@ -52,7 +51,7 @@ Carte de l’Afrique montrant les organisations régionales : CEDEAO (Afrique de
 
 **1. Ordres de grandeur.**
 
-L’Afrique compte **1,4 milliard d’habitants** (17 % du monde) avec une croissance de **2,5 %/an**, mais son PIB (2 900 milliards $) ne représente qu’environ **3 % du PIB mondial** : son PIB/habitant (2 000 $) est six fois inférieur à la moyenne mondiale (12 000 $). Le continent pèse beaucoup par sa population, très peu par sa richesse.
+L’Afrique compte **1,4 milliard d’habitants** (17 % du monde) avec une croissance de **2,5 %/an**, mais son PIB (2 900 milliards \$) ne représente qu’environ **3 % du PIB mondial** : son PIB/habitant (2 000 \$) est six fois inférieur à la moyenne mondiale (12 000 $). Le continent pèse beaucoup par sa population, très peu par sa richesse.
 
 **2. La part de 60 % des pauvres.**
 

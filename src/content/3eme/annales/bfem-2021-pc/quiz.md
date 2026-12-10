@@ -9,8 +9,8 @@ Combien de grammes d'hydroxyde de sodium (M = 40 g/mol) faut-il dissoudre pour p
 
 - [ ] 3 g
 - [ ] 75 g
-- [x] 30 g
 - [ ] 60 g
+- [x] 30 g
 
 > $n=C\times V=1{,}5\times0{,}5=0{,}75$ mol (500 mL = 0,5 L), donc $m=n\times M=0{,}75\times40=30$ g.
 
@@ -29,8 +29,8 @@ Quelle est la vergence d'une lentille de distance focale $f=-2$ cm ?
 
 Un conducteur parcouru par un courant de 400 mA pendant 10 minutes est traversé par quelle quantité d'électricité ?
 
-- [ ] 24 C
 - [x] 240 C
+- [ ] 24 C
 - [ ] 2 400 C
 - [ ] 4 000 C
 
@@ -41,8 +41,8 @@ Un conducteur parcouru par un courant de 400 mA pendant 10 minutes est traversé
 Un conducteur ohmique de résistance 40 Ω est parcouru par un courant de 0,3 A. Quelle est sa puissance ?
 
 - [ ] 12 W
-- [x] 3,6 W
 - [ ] 0,0075 W
+- [x] 3,6 W
 - [ ] 7,2 W
 
 > $P=U\times I$ avec $U=R\times I=40\times0{,}3=12$ V : $P=12\times0{,}3=3{,}6$ W.

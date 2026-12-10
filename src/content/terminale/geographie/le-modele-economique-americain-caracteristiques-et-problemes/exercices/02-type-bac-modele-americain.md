@@ -2,7 +2,6 @@
 titre: "Type BAC — Le modèle économique américain : caractéristiques et problèmes"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Décris les chiffres des documents avant de les interpréter.
   - Explique toujours un problème par une caractéristique du modèle.
@@ -52,15 +51,15 @@ Carte du monde montrant les bases militaires américaines (plus de 700) en Europ
 
 **1. Le poids des États-Unis.**
 
-Les États-Unis dominent tous les indicateurs : un PIB de **27 000 milliards $**, supérieur à celui de la Chine (18 000) et à la somme du Japon et de l’Allemagne ; un PIB/habitant de **80 000 $**, le plus élevé du tableau ; des dépenses militaires de **900 milliards $**, soit trois fois celles de la Chine. Le Sénégal, avec 28 milliards $ de PIB, montre l’ampleur des inégalités mondiales.
+Les États-Unis dominent tous les indicateurs : un PIB de **27 000 milliards \$**, supérieur à celui de la Chine (18 000) et à la somme du Japon et de l’Allemagne ; un PIB/habitant de **80 000 \$**, le plus élevé du tableau ; des dépenses militaires de **900 milliards \$**, soit trois fois celles de la Chine. Le Sénégal, avec 28 milliards \$ de PIB, montre l’ampleur des inégalités mondiales.
 
 **2. États-Unis et Chine.**
 
-Les États-Unis devancent la Chine sur les deux plans, mais inégalement : leur PIB n’est « que » 1,5 fois supérieur (27 000 contre 18 000 milliards $), alors que leurs dépenses militaires sont **trois fois** supérieures (900 contre 300 milliards $). Leur PIB/habitant est enfin plus de six fois celui de la Chine : la Chine est un géant démographique et productif, mais pas encore un pays riche.
+Les États-Unis devancent la Chine sur les deux plans, mais inégalement : leur PIB n’est « que » 1,5 fois supérieur (27 000 contre 18 000 milliards \$), alors que leurs dépenses militaires sont **trois fois** supérieures (900 contre 300 milliards \$). Leur PIB/habitant est enfin plus de six fois celui de la Chine : la Chine est un géant démographique et productif, mais pas encore un pays riche.
 
 **3. Classement par le PIB/habitant.**
 
-**États-Unis (80 000 $) → Allemagne (55 000 $) → Japon (34 000 $) → Chine (12 600 $) → Sénégal (1 600 $).**
+**États-Unis (80 000 \$) → Allemagne (55 000 \$) → Japon (34 000 \$) → Chine (12 600 \$) → Sénégal (1 600 $).**
 
 **4. Le problème évoqué.**
 
@@ -80,7 +79,7 @@ La carte montre l’influence **militaire** (plus de 700 bases, notamment en Eur
 
 **8. Réponse à la question (exemple).**
 
-Oui, les États-Unis restent la première puissance mondiale : ils possèdent le plus grand PIB (27 000 milliards $), le PIB/habitant le plus élevé des grands pays (80 000 $), l’armée la plus puissante (900 milliards $ de dépenses, 700 bases), le dollar, Wall Street et une domination culturelle (Hollywood, universités) que nul ne rivalise. Mais cette domination est contestée : la Chine rattrape sur le plan économique, l’Union européenne pèse 4 600 milliards $ et l’influence américaine se heurte à des oppositions. Et la puissance extérieure masque des faiblesses internes : endettement, inégalités, pauvreté, crises financières. Les États-Unis demeurent donc la première puissance, mais une puissance **contestée de l’extérieur et fragilisée de l’intérieur**.
+Oui, les États-Unis restent la première puissance mondiale : ils possèdent le plus grand PIB (27 000 milliards \$), le PIB/habitant le plus élevé des grands pays (80 000 \$), l’armée la plus puissante (900 milliards \$ de dépenses, 700 bases), le dollar, Wall Street et une domination culturelle (Hollywood, universités) que nul ne rivalise. Mais cette domination est contestée : la Chine rattrape sur le plan économique, l’Union européenne pèse 4 600 milliards \$ et l’influence américaine se heurte à des oppositions. Et la puissance extérieure masque des faiblesses internes : endettement, inégalités, pauvreté, crises financières. Les États-Unis demeurent donc la première puissance, mais une puissance **contestée de l’extérieur et fragilisée de l’intérieur**.
 
 **Barème indicatif (10 points)**
 - Q1 : 2 pts (PIB 0,7, PIB/hab 0,6, armée 0,7)

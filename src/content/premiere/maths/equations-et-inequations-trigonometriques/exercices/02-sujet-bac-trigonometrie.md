@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Équations et inéquations trigonométriques
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Repère d’abord l’angle remarquable correspondant à la valeur donnée (tableau des valeurs en $\pi/6$, $\pi/4$, $\pi/3$).
   - Applique strictement les trois formules et précise $k \in \mathbb{Z}$ à chaque famille.
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet type BAC — session 2023 (barème : 10 points)**
+**Sujet type BAC (barème : 10 points)**
 
 **Partie A — Équations simples (4 points)**
 

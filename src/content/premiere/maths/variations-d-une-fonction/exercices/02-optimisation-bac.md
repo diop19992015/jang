@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Variations et optimisation d’une surface
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Traduis d’abord la contrainte « 3 côtés de longueur $y$ et 2 côtés de longueur $x$ » en équation littérale.
   - Exprime $y$ en fonction de $x$, puis détermine l’intervalle de validité en imposant $x > 0$ et $y > 0$.

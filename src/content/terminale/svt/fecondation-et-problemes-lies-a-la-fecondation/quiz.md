@@ -7,8 +7,8 @@ demo: false
 
 Où se déroule habituellement la fécondation ?
 
-- [ ] Dans l’utérus
 - [x] Dans le tiers supérieur de la trompe de Fallope
+- [ ] Dans l’utérus
 - [ ] Dans l’ovaire
 - [ ] Dans le vagin
 
@@ -18,9 +18,9 @@ Où se déroule habituellement la fécondation ?
 
 À quoi sert la réaction corticale ?
 
-- [x] À bloquer l’entrée d’autres spermatozoïdes (anti-polyspermie)
 - [ ] À attirer les spermatozoïdes
 - [ ] À déclencher la mitose du zygote
+- [x] À bloquer l’entrée d’autres spermatozoïdes (anti-polyspermie)
 - [ ] À nourrir le spermatozoïde
 
 > Dès l’entrée du **premier** spermatozoïde, les **granules corticaux** de l’ovule déversent leurs enzymes : la zone pellucide durcit et devient imperméable. C’est la **réaction corticale**, qui garantit que le zygote restera bien diploïde ($2n = 46$) — sinon, la polyspermie donnerait des chromosomes en excès.
@@ -30,8 +30,8 @@ Où se déroule habituellement la fécondation ?
 Qu’est-ce qu’un zygote ?
 
 - [ ] Un spermatozoïde anormal
-- [x] La cellule issue de la fusion d’un spermatozoïde et d’un ovule, diploïde (46 chromosomes)
 - [ ] Un globule polaire
+- [x] La cellule issue de la fusion d’un spermatozoïde et d’un ovule, diploïde (46 chromosomes)
 - [ ] Un embryon de plus de 3 mois
 
 > Le **zygote** naît de la **caryogamie** (fusion des deux pronuclei) : $23 + 23 = 46$ chromosomes. Il se divise ensuite par mitose pour former l’embryon. Les globules polaires, eux, dégénèrent sans être fécondés.
@@ -40,8 +40,8 @@ Qu’est-ce qu’un zygote ?
 
 Une femme consulte pour une infertilité : le bilan montre ses trompes bouchées après une infection non traitée. Quelle technique est la plus adaptée ?
 
-- [ ] Aucune, l’infertilité est définitive
 - [x] La FIV, qui contourne les trompes en fécondant hors du corps
+- [ ] Aucune, l’infertilité est définitive
 - [ ] Un simple traitement antibiotique
 - [ ] L’insémination intra-utérine seule
 

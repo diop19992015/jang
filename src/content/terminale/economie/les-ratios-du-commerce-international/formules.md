@@ -83,7 +83,6 @@ $$
 **Détérioration de 17,4 %** : le pays doit vendre environ **17 % de biens en plus** qu'en 2020 pour importer la même chose — conséquence directe de la thèse de Prebisch.
 
 **5. Synthèse :** couverture faible (69 %), ouverture forte (79 %), pénétration forte (46 %), termes de l'échange en baisse : le pays **s'ouvre** au monde mais **dépend** des importations et subit des prix défavorables → il doit **diversifier** et **transformer** ses exportations.
-:::
 
 ## Méthode de résolution
 

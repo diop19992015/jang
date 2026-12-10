@@ -8,8 +8,8 @@ demo: false
 Dans « Quand tout fut terminé, mon destin scellé, je rendis ma feuille et sortis en courant », quelle est la nature de *mon destin scellé* ?
 
 - [ ] Une subordonnée circonstancielle de temps
-- [x] Une proposition participiale
 - [ ] Une subordonnée relative
+- [x] Une proposition participiale
 - [ ] Une subordonnée complétive
 
 > Un groupe participial détaché, sans verbe conjugué ni mot subordonnant, forme une **proposition participiale** : *mon destin scellé* accompagne l'action principale.
@@ -18,9 +18,9 @@ Dans « Quand tout fut terminé, mon destin scellé, je rendis ma feuille et sor
 
 « J'écrivais, craintive… » Quel est l'infinitif du verbe *écrivais* ?
 
-- [x] Écrire
 - [ ] Écrirais
 - [ ] Écrirai
+- [x] Écrire
 - [ ] Écrit
 
 > *Écrivais* est l'imparfait de l'indicatif du verbe **écrire** : son infinitif est bien **écrire**. Attention : *écrirais* est un conditionnel présent, *écrirai* le futur simple, *écrit* le participe passé.
@@ -30,8 +30,8 @@ Dans « Quand tout fut terminé, mon destin scellé, je rendis ma feuille et sor
 Quelle phrase est correctement écrite au **passé simple** ?
 
 - [ ] J'écrirais ma feuille.
-- [ ] J'ai écrit ma feuille.
 - [x] J'écrivis ma feuille.
+- [ ] J'ai écrit ma feuille.
 - [ ] J'écris ma feuille.
 
 > À la première personne du singulier, le passé simple de *écrire* se termine par **-is** : *j'écrivis*. *J'écrirais* est un conditionnel présent, *j'écris* est au présent.

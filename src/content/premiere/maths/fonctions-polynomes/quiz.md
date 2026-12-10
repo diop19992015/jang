@@ -8,8 +8,8 @@ demo: false
 Quelle est l’ordonnée au sommet de la parabole $y = 2x^2 - 12x + 19$ ?
 
 - [ ] $-17$
-- [x] $1$
 - [ ] $19$
+- [x] $1$
 - [ ] $6$
 
 > $a = 2$, $b = -12$, $c = 19$ ; $\Delta = 144 - 152 = -8$. L’ordonnée du sommet vaut $-\dfrac{\Delta}{4a} = \dfrac{8}{8} = 1$. Vérification : $y = 2(x - 3)^2 + 1$, sommet $(3\,;\,1)$.
@@ -30,9 +30,9 @@ La fonction $f(x) = x^3 - 12x + 2$ admet :
 Pour étudier $f(x) = x^4 - 6x^2 + 5$, quelle substitution convient ?
 
 - [ ] Poser $t = x^4$
-- [x] Poser $t = x^2 \geq 0$, étudier $t^2 - 6t + 5$ sur $[0\,;\,+\infty[$
 - [ ] Résoudre directement $f(x) = 0$ par le discriminant en $x$
 - [ ] Dériver sans rien simplifier
+- [x] Poser $t = x^2 \geq 0$, étudier $t^2 - 6t + 5$ sur $[0\,;\,+\infty[$
 
 > La fonction ne contient que des puissances paires de $x$ : la substitution $t = x^2 \geq 0$ la ramène à un trinôme du second degré $g(t) = t^2 - 6t + 5 = (t - 1)(t - 5)$, à étudier uniquement pour $t \geq 0$.
 

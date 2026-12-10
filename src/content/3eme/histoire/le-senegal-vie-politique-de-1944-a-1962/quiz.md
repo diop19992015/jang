@@ -20,8 +20,8 @@ En 1948, Léopold Sédar Senghor crée avec Mamadou Dia un nouveau parti :
 
 - [ ] La SFIO
 - [ ] Le RDA
-- [x] Le Bloc démocratique sénégalais (BDS)
 - [ ] Le PAI
+- [x] Le Bloc démocratique sénégalais (BDS)
 
 > En 1948, Senghor quitte la SFIO et fonde le BDS avec Mamadou Dia : ce parti s’appuie sur les paysans et les campagnes, tandis que Lamine Guèye garde les villes. Le BDS deviendra le BPS puis l’UPS en 1958.
 
@@ -31,8 +31,8 @@ Quelle étape est la voie pacifique de l’indépendance du Sénégal ?
 
 - [ ] La guerre d’Algérie de 1954
 - [ ] L’insurrection malgache de 1947
-- [x] Le référendum du 28 septembre 1958 et les accords du 4 avril 1960
 - [ ] La grève des cheminots de 1947
+- [x] Le référendum du 28 septembre 1958 et les accords du 4 avril 1960
 
 > Le Sénégal obtient son indépendance par la négociation : « oui » au référendum du 28 septembre 1958, création de la Fédération du Mali, puis accords signés à Paris le 4 avril 1960. Aucune guerre n’a lieu : c’est la voie pacifique.
 
@@ -40,8 +40,8 @@ Quelle étape est la voie pacifique de l’indépendance du Sénégal ?
 
 Qui occupe les trois fonctions clés après l’indépendance de 1960 ?
 
-- [ ] Senghor président de la République, Keïta président du Conseil, Dia président de l’Assemblée
 - [x] Senghor président de la République, Mamadou Dia président du Conseil, Lamine Guèye président de l’Assemblée nationale
+- [ ] Senghor président de la République, Keïta président du Conseil, Dia président de l’Assemblée
 - [ ] Dia président de la République, Senghor président du Conseil, Keïta président de l’Assemblée
 - [ ] Senghor seul président de la République et président du Conseil
 

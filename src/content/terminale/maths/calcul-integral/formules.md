@@ -6,7 +6,7 @@
 | $0$ | $k$ |
 | $1$ | $x + k$ |
 | $x^n \;(n \neq -1)$ | $\dfrac{x^{n+1}}{n+1} + k$ |
-| $\dfrac{1}{x}$ | $ln\|x\| + k$ |
+| $\dfrac{1}{x}$ | $\ln\vert x\vert + k$ |
 | $e^x$ | $e^x + k$ |
 | $\cos x$ | $\sin x + k$ |
 | $\sin x$ | $-\cos x + k$ |
@@ -27,7 +27,7 @@ $$
 $$
 
 $$
-\int \frac{1}{x + a}\,dx = ln\|x + a\| + k
+\int \frac{1}{x + a}\,dx = \ln\vert x + a\vert + k
 $$
 :::
 
@@ -37,7 +37,7 @@ $$
 $$
 
 $$
-\int \frac{u'(x)}{u(x)}\,dx = ln\|u(x)\| + k
+\int \frac{u'(x)}{u(x)}\,dx = \ln\vert u(x)\vert + k
 $$
 
 $$
@@ -46,7 +46,7 @@ $$
 :::
 
 :::remarque Méthode de reconnaissance
-Chercher dans l'intégrande un couple **fonction / sa dérivée** : $\dfrac{1}{x}$ avec $\dfrac{1}{x^2}$... non : chercher $u'$ face à $u$. Exemple : $\dfrac{2x}{x^2+1}$ : le numérateur est la dérivée du dénominateur → $ln\|x^2+1\|$.
+Chercher dans l'intégrande une expression $u$ **accompagnée de sa dérivée** $u'$ (forme $\dfrac{u'}{u}$, $u'e^{u}$ ou $u'u^n$). Exemple : dans $\dfrac{2x}{x^2+1}$, le numérateur $2x$ est la dérivée du dénominateur, donc une primitive est $\ln(x^2+1)$ (pas besoin de valeur absolue : $x^2 + 1 > 0$).
 :::
 
 ## Intégrale définie
@@ -131,7 +131,7 @@ Comparer le résultat de l'intégrale à la forme géométrique : si ça colle, 
 
 ## À mémoriser absolument
 
-- $x^n \to \dfrac{x^{n+1}}{n+1}$ ($n \neq -1$) ; $\dfrac{1}{x} \to ln\|x\|$ ; $e^x \to e^x$ ; $\cos \to \sin$ ; $\sin \to -\cos$.
+- $x^n \to \dfrac{x^{n+1}}{n+1}$ ($n \neq -1$) ; $\dfrac{1}{x} \to \ln\vert x\vert$ ; $e^x \to e^x$ ; $\cos \to \sin$ ; $\sin \to -\cos$.
 - $\int_a^b f = F(b) - F(a)$.
 - Linéarité, $\int_a^b = -\int_b^a$, décomposition d'intervalle, $(\int_a^x f)' = f(x)$.
 - Aire $= \int f$ (positif) ; entre courbes $= \int (f - g)$ ; sinon découper.

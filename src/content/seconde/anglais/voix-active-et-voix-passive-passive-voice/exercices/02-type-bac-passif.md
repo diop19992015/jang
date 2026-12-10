@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Voix passive et passif impersonnel
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifiez d’abord le temps de chaque phrase active avant de transformer.
   - Pour les deux compléments, choisissez le passif qui met la personne en avant si elle est centrale.

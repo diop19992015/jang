@@ -7,8 +7,8 @@ demo: false
 
 Quelle est la caractéristique principale de la pêche artisanale sénégalaise ?
 
-- [x] Elle se pratique en pirogue, près des débarcadères, avec des filets
 - [ ] Elle utilise des navires-usines dans le large
+- [x] Elle se pratique en pirogue, près des débarcadères, avec des filets
 - [ ] Elle exporte uniquement du thon congelé
 - [ ] Elle se pratique uniquement sur le fleuve Sénégal
 
@@ -18,10 +18,10 @@ Quelle est la caractéristique principale de la pêche artisanale sénégalaise 
 
 Quel phénomène explique la richesse des eaux sénégalaises ?
 
-- [x] Le courant froid des Canaries, qui apporte des nutriments
 - [ ] Le fleuve Sénégal seul
 - [ ] L’absence de pêcheurs étrangers
 - [ ] Les pluies abondantes toute l’année
+- [x] Le courant froid des Canaries, qui apporte des nutriments
 
 > Le **courant des Canaries** fait remonter des eaux froides riches en nutriments : le plancton s’y développe et attire les poissons — et les flottes étrangères.
 
@@ -29,8 +29,8 @@ Quel phénomène explique la richesse des eaux sénégalaises ?
 
 Quel est le problème principal de la pêche sénégalaise ?
 
-- [x] La surexploitation de la ressource et la pêche illicite
 - [ ] Le manque total de poisson dans les eaux
+- [x] La surexploitation de la ressource et la pêche illicite
 - [ ] L’absence de débarcadères
 - [ ] L’interdiction d’exporter
 
@@ -40,9 +40,9 @@ Quel est le problème principal de la pêche sénégalaise ?
 
 Pourquoi le poisson est-il un enjeu majeur au Sénégal ?
 
-- [x] Il fournit 65 à 70 % des protéines animales des habitants
 - [ ] Il n’est consommé que par les exportateurs
 - [ ] Il a été remplacé par la viande
+- [x] Il fournit 65 à 70 % des protéines animales des habitants
 - [ ] Il ne se mange plus depuis 2010
 
 > Le poisson est l’**aliment de base** : sa hausse de prix se traduit directement par un mécontentement social — raison pour laquelle l’État surveille les débarquements et les prix.

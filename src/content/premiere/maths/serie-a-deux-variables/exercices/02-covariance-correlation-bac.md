@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Nuage de points, covariance et corrélation
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Calcule $\bar{x}$ et $\bar{y}$ avant tout (tous les écarts en découlent).
   - Construis le tableau complet : $\Delta x_i$, $\Delta y_i$, $\Delta x_i \Delta y_i$, $\Delta x_i^2$, $\Delta y_i^2$.

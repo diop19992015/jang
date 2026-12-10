@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Force de Lorentz, hélice et déflexion
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Décompose la vitesse en $v_{\parallel}$ et $v_{\perp}$ avant tout calcul.
   - Pour le rayon, utilise la seule composante perpendiculaire au champ.

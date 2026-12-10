@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Transformations de la matière
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Classe chaque transformation : nouvelles espèces → chimique, mêmes espèces à un autre état → physique.
   - Pour équilibrer, ne touche qu’aux coefficients ; compte les atomes de chaque élément avant et après.
@@ -18,7 +17,7 @@ indices:
 1. Définir un changement d’état et donner deux exemples. (1 pt)
 2. On observe : (a) la glace qui fond ; (b) un clou de fer qui se couvre de rouille ; (c) de l’eau distillée qui bout ; (d) un morceau de craie exposé au soleil qui diminue de volume sans laisser de liquide. Classer chaque observation (physique / chimique) et justifier. (2 pts)
 
-**Partie B — Réaction chimique et équation-bilan** (4 points)**
+**Partie B — Réaction chimique et équation-bilan** (4 points)
 
 3. Définir : (a) un réactif ; (b) un coefficient. (1 pt)
 4. Équilibrer les équations-bilans suivantes (1,5 pt) :

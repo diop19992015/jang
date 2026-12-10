@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Le subjonctif
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Repérez le signal : wish, if only, it’s time, as if, would rather, suggest que.
   - Le repère temporel (maintenant / hier) donne le temps : prétérit ou had + pp.

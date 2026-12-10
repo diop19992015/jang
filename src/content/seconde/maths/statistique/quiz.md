@@ -8,8 +8,8 @@ demo: false
 Quelle est la médiane de la série ordonnée 2 ; 4 ; 6 ; 8 ; 10 ; 12 ?
 
 - [ ] 6
-- [x] 7
 - [ ] 8
+- [x] 7
 - [ ] 6,5
 
 > $N=6$ est pair : la médiane est la moyenne des deux valeurs centrales, rangs 3 et 4, soit $(6+8)/2=7$.
@@ -19,8 +19,8 @@ Quelle est la médiane de la série ordonnée 2 ; 4 ; 6 ; 8 ; 10 ; 12 ?
 La moyenne de 4 notes valant 8, 10, 12 et 16 est :
 
 - [ ] 10
-- [x] 11,5
 - [ ] 12
+- [x] 11,5
 - [ ] 46
 
 > $\bar{x}=(8+10+12+16)/4=46/4=11{,}5$. On divise toujours la somme par le nombre de valeurs.

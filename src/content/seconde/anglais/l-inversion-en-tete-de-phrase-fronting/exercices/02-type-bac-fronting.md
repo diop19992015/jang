@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Fronting et structures d’emphase
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifiez le marqueur (never, hardly, only, so… that) puis l’auxiliaire du temps.
   - Pour l’analyse : forme (inversion) → sens (négation, restriction) → effet (emphase, style soutenu).

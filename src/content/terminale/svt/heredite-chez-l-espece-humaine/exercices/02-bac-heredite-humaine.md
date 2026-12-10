@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Hérédité chez l’homme : arbre généalogique et groupes sanguins
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : cherchez un enfant atteint de parents sains pour conclure sur le caractère.
   - Document 2 : identifiez le mode de transmission avant de calculer les probabilités.

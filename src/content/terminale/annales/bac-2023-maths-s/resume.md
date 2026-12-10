@@ -71,7 +71,7 @@ $$
 
 | Étape | Résultat |
 | --- | --- |
-| A.1 à A.3 | $D_m = ]-|m|;|m|[$, $f_m$ impaire, bijection sur $\mathbb{R}$, $f_{-m} = -f_m$ |
+| A.1 à A.3 | $D_m = ]-\vert m\vert ;\vert m\vert [$, $f_m$ impaire, bijection sur $\mathbb{R}$, $f_{-m} = -f_m$ |
 | B.1-B.2 | $f_1$ croissante de $-\infty$ à $+\infty$ ; tangente $y = x$ ; courbe **dessous** si $x<0$, **dessus** si $x>0$ |
 | B.4 | $C_{f_{-1}}$ = symétrie d'origine ; $C_{(f_1)^{-1}}$ = symétrie d'axe $y = x$ |
 | C.1 | $\Phi \circ f_1$ primitive de $x f_1'(x)$, d'où le changement de variable $t = f_1(u)$ |

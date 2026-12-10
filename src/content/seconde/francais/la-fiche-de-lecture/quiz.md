@@ -18,8 +18,8 @@ Quelle est la bonne ordonnance des rubriques d’une fiche de lecture ?
 
 Quelle différence entre thème, idée et motif ?
 
-- [x] Le thème est le sujet général, l’idée ce qu’on en dit, le motif le détail concret
 - [ ] Le thème est une phrase, l’idée un résumé, le motif un personnage
+- [x] Le thème est le sujet général, l’idée ce qu’on en dit, le motif le détail concret
 - [ ] Le thème et le motif sont synonymes
 - [ ] L’idée est le titre du texte, le thème son auteur
 
@@ -40,9 +40,9 @@ Que faire si vous ne reconnaissez pas l’auteur d’un extrait ?
 
 Comment caractériser correctement un personnage ?
 
-- [x] Donner un trait, puis le prouver par une citation, une parole ou une action du texte
 - [ ] Donner une liste d’adjectifs sans preuve
 - [ ] Raconter toute sa biographie
+- [x] Donner un trait, puis le prouver par une citation, une parole ou une action du texte
 - [ ] Donner votre avis sur son comportement
 
 > La caractérisation obéit à la règle **trait + preuve** : *généreux* → « il donne son pain à l’enfant ». On utilise les **cinq angles** (identité, apparence, psychologie, paroles, actions) et l’on relie le personnage à son **rôle** dans l’extrait. Les adjectifs seuls ne sont pas notés.

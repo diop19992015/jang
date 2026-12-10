@@ -32,23 +32,23 @@ $$
 
 | Demi-pile | Électrode | Demi-équation |
 | --- | --- | --- |
-| Zinc | anode $−$ | $\\mathrm{Zn \\rightarrow Zn^{2+} + 2\\ e^-}$ |
-| Cuivre | cathode $+$ | $\\mathrm{Cu^{2+} + 2\\ e^- \\rightarrow Cu}$ |
+| Zinc | anode $−$ | $\mathrm{Zn \rightarrow Zn^{2+} + 2\\ e^-}$ |
+| Cuivre | cathode $+$ | $\mathrm{Cu^{2+} + 2\\ e^- \rightarrow Cu}$ |
 :::
 
 :::formule Rôle du pont salin
 - Ferme le circuit par les **ions** (pas les électrons).
 - Maintient l’**électroneutralité** (anions vers l’anode, cations vers la cathode).
-- Ex. : tube en U avec solution saturée $\\mathrm{KNO_3}$.
+- Ex. : tube en U avec solution saturée $\mathrm{KNO_3}$.
 :::
 
 :::formule Piles usuelles
 | Pile | Tension |
 | --- | --- |
-| Daniell | $1{,}10\\ \\mathrm{V}$ |
-| Leclanché / alcaline | $1{,}5\\ \\mathrm{V}$ |
-| Bouton $\\mathrm{Ag_2O}$ | $1{,}5\\ \\mathrm{V}$ |
-| Accumulateur plomb (par élément) | $2{,}1\\ \\mathrm{V}$ |
+| Daniell | $1{,}10\ \mathrm{V}$ |
+| Leclanché / alcaline | $1{,}5\ \mathrm{V}$ |
+| Bouton $\mathrm{Ag_2O}$ | $1{,}5\ \mathrm{V}$ |
+| Accumulateur plomb (par élément) | $2{,}1\ \mathrm{V}$ |
 :::
 
 ## Méthode express
@@ -56,13 +56,13 @@ $$
 1. Écrire les deux demi-équations (oxydation et réduction).
 2. Repérer l’anode (−) = espèce oxydée ; la cathode (+) = espèce réduite.
 3. Décrire le trajet des électrons (fil) puis des ions (solutions + pont salin).
-4. Donner $\\mathcal{E}$ et vérifier $\\mathcal{E} > 0$ (réaction spontanée).
+4. Donner $\mathcal{E}$ et vérifier $\mathcal{E} > 0$ (réaction spontanée).
 5. Compléter par le bilan matière : Zn qui se dissout, Cu qui se dépose.
 
 :::erreur Les erreurs qui coûtent des points
 1. Anode = + : faux, **anode = −** dans une pile.
 2. Dire que le pont salin transporte les électrons : il transporte les **ions**.
-3. Oublier la condition $\\mathcal{E} > 0$ pour une pile spontanée.
+3. Oublier la condition $\mathcal{E} > 0$ pour une pile spontanée.
 4. Confondre pile (produit du courant) et électrolyse (consomme du courant).
 :::
 
@@ -73,5 +73,5 @@ $$
 - **Cathode** : électrode de la réduction (borne +).
 - **Demi-pile** : un couple redox + sa solution.
 - **Pont salin** : liaison ionique entre les deux solutions.
-- **Force électromotrice ($\\mathcal{E}$)** : tension à vide, en volts ($\\mathrm{V}$).
+- **Force électromotrice ($\mathcal{E}$)** : tension à vide, en volts ($\mathrm{V}$).
 - **Accumulateur** : pile rechargeable (batterie).

@@ -66,7 +66,8 @@ $$
 | $q$ | C |
 | $E$ | V·m$^{-1}$ (= N·C$^{-1}$) |
 | $F$ | N |
-| $m_e = 9{,}11\times10^{-31}$ kg, $m_p = 1{,}67\times10^{-27}$ kg |
+| $m_e$ (électron) | $9{,}11\times10^{-31}$ kg |
+| $m_p$ (proton) | $1{,}67\times10^{-27}$ kg |
 :::
 
 :::formule Passage au champ de pesanteur

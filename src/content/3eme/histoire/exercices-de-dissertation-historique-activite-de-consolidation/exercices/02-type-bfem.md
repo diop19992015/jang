@@ -2,7 +2,6 @@
 titre: Type BFEM — Dissertation historique complète
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Commence par souligner le verbe du sujet : il indique l’opération (expliquer, comparer, prouver).
   - Écris ton plan au brouillon avant toute rédaction, avec des titres-phrase.

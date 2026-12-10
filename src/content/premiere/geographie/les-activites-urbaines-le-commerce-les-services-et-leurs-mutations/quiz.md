@@ -29,10 +29,10 @@ Quelle est la principale mutation du commerce ?
 
 Pourquoi le Plateau à Dakar est-il qualifié de pôle de tertiaire supérieur ?
 
-- [x] Parce qu’il concentre banques, assurances et sièges d’entreprises
 - [ ] Parce qu’on y produit des biens industriels
 - [ ] Parce qu’on y cultive des légumes
 - [ ] Parce qu’on y élève du bétail
+- [x] Parce qu’il concentre banques, assurances et sièges d’entreprises
 
 > Le **tertiaire supérieur** regroupe les services à haute valeur ajoutée : finance, conseil, ingénierie, sièges sociaux — concentrés dans les centres d’affaires.
 
@@ -40,9 +40,9 @@ Pourquoi le Plateau à Dakar est-il qualifié de pôle de tertiaire supérieur ?
 
 Quel rôle jouent les marchés comme Sandaga ou Touba ?
 
-- [x] Ils restent le cœur de la distribution alimentaire et du commerce informel
 - [ ] Ils ont été totalement remplacés par les supermarchés
 - [ ] Ils ne servent qu’aux exportations
+- [x] Ils restent le cœur de la distribution alimentaire et du commerce informel
 - [ ] Ils sont interdits depuis 2015
 
 > Les **marchés traditionnels** coexistent avec les grandes surfaces : ils emploient des centaines de milliers de commerçants, surtout des femmes, et nourrissent la ville.

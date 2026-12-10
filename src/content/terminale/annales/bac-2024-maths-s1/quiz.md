@@ -8,8 +8,8 @@ demo: false
 Dans le cube $OABCGDEF$ d'arête 1 du repère $(O\,;\,\overrightarrow{OA},\overrightarrow{OC},\overrightarrow{OG})$, quelle est l'équation cartésienne du plan $(AGC)$ ?
 
 - [ ] $x - y + z - 1 = 0$
-- [x] $x + y + z - 1 = 0$
 - [ ] $x + y + z + 1 = 0$
+- [x] $x + y + z - 1 = 0$
 - [ ] $2x + 2y + 2z = 0$
 
 > On a $\overrightarrow{AG}(-1;0;1)$ et $\overrightarrow{AC}(-1;1;0)$, d'où $\overrightarrow{AG}\wedge\overrightarrow{AC} = (-1;-1;-1)$, un vecteur normal au plan. En prenant $A(1;0;0)$, la condition $\overrightarrow{AM}\cdot\overrightarrow{n}=0$ donne $x+y+z-1=0$. Les autres équations ne vérifient pas $A$, ou bien leur vecteur normal n'est pas colinéaire à $(-1;-1;-1)$.
@@ -40,9 +40,9 @@ Deux commerçantes paient des articles à 5 francs avec $S_1 = \overline{1x00y2}
 
 Pour la partie C, $F_n(\theta) = \displaystyle\int_{0}^{1+\sin\theta}\varphi_n(t)\,dt$ avec $\varphi_n(t) = t^n\sqrt{t(2-t)}$. Quelle est $F_n'(\theta)$ ?
 
+- [x] $F_n'(\theta) = \cos\theta \times \varphi_n(1+\sin\theta)$
 - [ ] $F_n'(\theta) = \sin\theta \times \varphi_n(1+\sin\theta)$
 - [ ] $F_n'(\theta) = \cos\theta \times \varphi_n(\theta)$
-- [x] $F_n'(\theta) = \cos\theta \times \varphi_n(1+\sin\theta)$
 - [ ] $F_n'(\theta) = \cos\theta \times \varphi_n(1+\sin\theta) + \varphi_n(\theta)$
 
 > On écrit $F_n = \psi_n \circ U$ avec $\psi_n(x)=\int_0^x\varphi_n(t)\,dt$ et $U(\theta)=1+\sin\theta$ : la formule de dérivation d'une intégrale à borne variable (ou la dérivée d'une composée) donne $F_n'(\theta)=U'(\theta)\,\psi_n'(U(\theta))=\cos\theta \times \varphi_n(1+\sin\theta)$. Les autres options oublient $U'=\cos\theta$, évaluent mal la borne ou ajoutent un terme parasite.

@@ -7,8 +7,8 @@ demo: false
 
 Que vaut l’accélération d’un mobile lancé vers le haut au sommet de sa trajectoire ?
 
-- [ ] Zéro
 - [x] $g = 9{,}81$ m·s$^{-2}$, dirigée vers le bas
+- [ ] Zéro
 - [ ] $g/2$
 - [ ] Elle dépend de la vitesse initiale
 
@@ -29,8 +29,8 @@ Un mobile est lancé à 30 m·s$^{-1}$ avec un angle de 30°. Quelle est sa vite
 
 Un proton traverse un champ électrique uniforme. Quelle grandeur permet de calculer son accélération ?
 
-- [ ] $a = qE$ uniquement
 - [x] $a = qE/m$
+- [ ] $a = qE$ uniquement
 - [ ] $a = E/m$ uniquement
 - [ ] $a = mg/q$
 
@@ -42,7 +42,7 @@ Dans un virage de rayon $r$, quelle est la direction de la force nette dans le r
 
 - [ ] Vers l’extérieur du virage
 - [ ] Vers le bas
-- [x] Vers le centre du virage (force centripète)
 - [ ] Tangente à la trajectoire
+- [x] Vers le centre du virage (force centripète)
 
 > En mouvement circulaire uniforme, la force nette est centripète, égale à $mv^2/r$. Elle est fournie par le frottement des pneus, la réaction ou la tension selon les cas.

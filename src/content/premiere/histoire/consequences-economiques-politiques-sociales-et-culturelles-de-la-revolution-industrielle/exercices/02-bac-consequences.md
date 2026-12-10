@@ -1,8 +1,7 @@
 ---
-titre: "BAC — Conséquences de la révolution industrielle : analyse de documents"
+titre: "Sujet type BAC — Conséquences de la révolution industrielle : analyse de documents"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Pour chaque document, dis d’abord de quel domaine il traite (économie, société, politique, culture).
   - Chaque document doit être relié au cours avec une date.
@@ -11,7 +10,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** « Dans la rue, les enfants de huit ans marchent pieds nus dans la boue ; le soir, la femme du mineur compte la semaine : son mari est descendu vingt jours, les enfants ont filé douze heures. » (D’après un rapport parlementaire, 1843.)
 

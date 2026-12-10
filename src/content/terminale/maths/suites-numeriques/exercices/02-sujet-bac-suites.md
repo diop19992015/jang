@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Suites arithmétiques, géométriques et convergence
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifie le type de suite en calculant la différence ou le quotient constant.
   - Dans une question « montrer que », écris la récurrence complète et factorise avant de conclure.

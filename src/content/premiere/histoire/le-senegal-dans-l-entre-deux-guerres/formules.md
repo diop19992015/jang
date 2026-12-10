@@ -1,89 +1,85 @@
 ## Chronologie de référence
 
 :::formule Tableau de référence — le Sénégal de 1918 à 1939
-| Date | Évolution | Axe |
+| Date | Événement | Axe |
 | --- | --- | --- |
-| **1919-1920** | application de la loi de **1915** ; création du **conseil représentatif** | politique |
-| **1921** | **congrès des tirailleurs** à Dakar | politique |
-| **1925** | le conseil représentatif devient **élu** | politique |
-| **1927** | mort de **Cheikh Ahmadou Bamba** | sociale |
-| **1930** | prix de l’**arachide** divisé par deux (crise de 1929) | économique |
-| **1931** | **Lamine Guèye**, maire de Dakar | politique |
-| **1931-1932** | **Blaise Diagne**, secrétaire d’État aux Colonies | politique |
-| **1936** | **Front populaire** ; création du **Codis** | politique / économique |
-| **1938** | création de la **SFIO sénégalaise** | politique |
+| **1916** | **loi Diagne** : citoyenneté des originaires des Quatre Communes | politique |
+| **1919** | congrès panafricain de Paris présidé par **Blaise Diagne** | politique |
+| **1920** | création du **Conseil colonial** | politique |
+| **1923** | **pacte de Bordeaux** (Diagne et les maisons de commerce) ; achèvement du chemin de fer **Thiès-Kayes** | politique / économique |
+| **1927** | mort de **Cheikh Ahmadou Bamba** | social |
+| **1929-1935** | **crise** : effondrement des cours de l’arachide | économique |
+| **1931-1932** | **Blaise Diagne**, sous-secrétaire d’État aux Colonies | politique |
+| **1933** | protection douanière de l’arachide coloniale sur le marché français | économique |
+| **1934** | **Galandou Diouf** élu député | politique |
+| **1937** | droit syndical accordé (Front populaire, gouverneur général de Coppet) | politique / social |
+| **1938** | fédération sénégalaise de la **SFIO** (Lamine Guèye) ; grève des cheminots de **Thiès** | politique / social |
 :::
 
 :::remarque Trois dates pour toute dissertation
-**1921 (congrès des tirailleurs), 1931 (Lamine Guèye maire), 1936 (Codis).** Elles structurent politique, société et économie.
+**1916 (loi Diagne), 1920 (Conseil colonial), 1929-1935 (crise de l’arachide).** Elles structurent politique, institutions et économie ; ajoute **1938** (SFIO, grève de Thiès) pour la fin de période.
 :::
 
 ## L’évolution politique
 
-:::formule Tableau de référence — institutions et acteurs
-| Repère | Détail | Date |
+:::formule Tableau des acteurs et institutions
+| Élément | Rôle | Date |
 | --- | --- | --- |
-| **Conseil représentatif** | assemblée délibérative de la colonie | **1920** |
-| **Conseil élu** | premières élections limitées aux 4 communes | **1925** |
-| **Congrès des tirailleurs** | revendication d’égalité et de citoyenneté | **1921** |
-| **Blaise Diagne** | député (1914), secrétaire d’État aux Colonies | 1931-1932 |
-| **Lamine Guèye** | maire de Dakar ; fondateur de la SFIO | 1931, 1938 |
-| **Front populaire** | loi sur les anciens combattants, naturalisations | 1936 |
+| **Citoyens des Quatre Communes** | votent, élisent un député | loi de **1916** |
+| **Conseil colonial** | budget de la colonie ; élus des citoyens + chefs | **1920** |
+| **Blaise Diagne** | député (1914-1934), sous-secrétaire d’État aux Colonies | 1931-1932 |
+| **Galandou Diouf** | député après Diagne | 1934-1941 |
+| **Lamine Guèye** | Parti socialiste sénégalais, puis SFIO | 1935, 1938 |
 :::
 
-:::formule Tableau des revendications
-| Revendication | Moment | Issue |
+:::formule Avancées et limites
+| Domaine | Avancée de l’entre-deux-guerres | Limite |
 | --- | --- | --- |
-| **Égalité** | congrès de **1921** | loi **1946** |
-| **Pensions et terres** | loi de **1915** | application limitée |
-| **Citoyenneté** | 1930s (Guèye, Diop) | **loi Lamine Guèye** (avril 1946) |
-| **Représentation** | conseil (1920-1925) | Assemblée territoriale (1945) |
+| **Droits** | citoyenneté des originaires (1916) | les sujets restent sous l’indigénat |
+| **Représentation** | député, Conseil colonial (1920) | chefs désignés, vote restreint |
+| **Organisation** | partis (1935, 1938), syndicats (1937) | répression (Thiès, 1938) |
 :::
 
 ## L’évolution sociale
 
-:::formule Tableau de référence — société et transformations
-| Domaine | Évolution | Repère |
+:::formule Tableau de référence — les transformations sociales
+| Domaine | Évolution | Exemple |
 | --- | --- | --- |
-| **Urbanisation** | croissance de **Dakar**, Thiès, Kaolack | ports, administration |
-| **Éducation** | **École William Ponty**, missions, médersas | élites francophones |
-| **Anciens tirailleurs** | prestige, corps de cadres | mémoire de 1914-1918 |
-| **Religion** | essor du **mouridisme**, du tidianisme | Touba, cheikhs |
-| **Élites** | commerçants, instituteurs, signares | Saint-Louis, Dakar |
+| **Villes** | croissance de Dakar, Thiès, Kaolack | Dakar, capitale de l’AOF |
+| **Éducation** | **École William Ponty**, écoles primaires, écoles coraniques | élites francophones |
+| **Religion** | **mouridisme**, **tidjaniya** | Touba, Tivaouane |
+| **Élites** | commerçants, instituteurs, familles métisses | Saint-Louis, Gorée, Dakar |
 :::
 
-:::formule Tableau des groupes sociaux
-| Groupe | Rôle |
+:::formule Les groupes sociaux
+| Groupe | Trait distinctif |
 | --- | --- |
-| **Commerçants** | contrôle du commerce de l’arachide |
-| **Instituteurs** | élite « évolutionniste », William Ponty |
-| **Anciens tirailleurs** | intermédiaires, revendicateurs |
-| **Paysans arachidiers** | majorité, vulnérables aux prix |
-| **Ouvriers des ports** | Dakar : premières grèves |
+| **Commerçants** | traite de l’arachide, maisons bordelaises |
+| **Instituteurs** | élite des « évolués », formée à William Ponty |
+| **Anciens tirailleurs** | revendication des pensions et de l’égalité |
+| **Paysans** | dépendants des prix de l’arachide |
+| **Ouvriers** | dockers, cheminots, grèves |
 :::
 
 ## L’évolution économique
 
-:::formule Tableau de référence — l’économie 1918-1939
-| Indicateur | Valeur / fait |
+:::formule Tableau de référence — l’économie
+| Élément | Détail |
 | --- | --- |
-| **Part de l’arachide** | ~**80 %** des exportations |
-| **Réseau ferroviaire** | Dakar-Saint-Louis, Thiès-Kayes |
-| **Prix de l’arachide** | divisé par **2** (~1930) |
-| **Chômage urbain** | Dakar, Saint-Louis (1930-1936) |
-| **Codis** | créé en **1936** : prix garanti |
-| **Travail forcé** | prestations, corvées de chantiers |
+| **Arachide** | environ **80 %** des exportations |
+| **Chemin de fer** | Dakar-Saint-Louis (1885), Thiès-Kayes (1923) |
+| **Crise des années 1930** | cours divisés par deux environ |
+| **Réponses** | Sociétés indigènes de prévoyance, protection douanière (1933) |
+| **Travail forcé** | prestations pour les chantiers |
 :::
 
-:::formule Tableau comparatif — avant et après la crise
-| Avant 1929 | Après 1929 |
+:::formule Les deux logiques face à la crise
+| Situation | Réponse |
 | --- | --- |
-| arachide à bon prix | prix **divisé par deux** |
-| exportation florissante | misère des producteurs |
-| marché seul | **Codis** (1936) : l’État intervient |
-| calme relatif | grèves, mécontentement |
+| cours mondiaux en chute | l’administration intervient : crédit, semences, préférence impériale |
+| paysans endettés | Sociétés indigènes de prévoyance |
 :::
 
-:::remarque De 1918 à 1960
-**Évolution politique** (conseil 1920, congrès 1921) + **sociale** (écoles, mouridisme, villes) + **économique** (arachide, crise, Codis) = un pays qui se modernise **sans droits** → loi de **1946**, **indépendance de 1960**.
+:::remarque La formule de synthèse
+**Évolution politique** (loi de 1916, Conseil colonial 1920, partis) + **sociale** (écoles, confréries, villes) + **économique** (arachide, crise des années 1930) = un pays qui se modernise **sans l’égalité des droits** → 1946, 1960.
 :::

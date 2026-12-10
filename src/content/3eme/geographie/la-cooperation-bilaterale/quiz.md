@@ -9,8 +9,8 @@ Que désigne le terme « coopération bilatérale » ?
 
 - [ ] La coopération de plusieurs pays réunis dans une organisation internationale
 - [ ] L’aide des organisations non gouvernementales aux populations
-- [x] La coopération directe entre deux États : deux pays signent un accord ensemble
 - [ ] Le commerce mondial libéralisé par l’OMC
+- [x] La coopération directe entre deux États : deux pays signent un accord ensemble
 
 > « Bilatéral » vient de *bis* (deux) : il s’agit bien de l’accord direct entre deux pays, par exemple Sénégal–Chine pour l’autoroute Dakar–Blaise Diagne.
 
@@ -20,8 +20,8 @@ Laquelle de ces coopérations est **multilatérale** ?
 
 - [ ] Accord Sénégal–France sur la formation des enseignants
 - [ ] Projet Sénégal–Maroc de semences agricoles
-- [x] Programme de l’OMS pour l’accès aux médicaments au Sénégal
 - [ ] Prêt chinois pour la construction d’un pont
+- [x] Programme de l’OMS pour l’accès aux médicaments au Sénégal
 
 > L’OMS est une organisation internationale : dès qu’une organisation regroupe plusieurs pays intervient, la coopération est multilatérale, non bilatérale.
 
@@ -40,9 +40,9 @@ Quelle est la différence entre un don et un prêt dans l’aide au développeme
 
 Quel est un risque de la coopération bilatérale pour le Sénégal ?
 
+- [x] Dépendre d’un partenaire unique et s’endetter par les prêts
 - [ ] Avoir trop d’infrastructures neuves
 - [ ] Recevoir gratuitement trop de formateurs
-- [x] Dépendre d’un partenaire unique et s’endetter par les prêts
 - [ ] Ne plus avoir aucun partenaire économique
 
 > Les limites sont la dette (aide sous forme de prêts), l’aide liée, les conditionnalités et la dépendance vis-à-vis d’un partenaire unique : d’où la diversification des partenaires du Sénégal (France, Chine, États-Unis, Maroc…).

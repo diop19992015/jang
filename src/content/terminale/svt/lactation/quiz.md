@@ -7,8 +7,8 @@ demo: false
 
 Quelle hormone est responsable de la production du lait ?
 
-- [ ] L’ocytocine
 - [x] La prolactine
+- [ ] L’ocytocine
 - [ ] La progestérone
 - [ ] L’hormone chorionique
 
@@ -19,8 +19,8 @@ Quelle hormone est responsable de la production du lait ?
 Quelle est l’origine de l’ocytocine qui déclenche l’éjection du lait ?
 
 - [ ] Le lobe antérieur de l’hypophyse
-- [x] L’hypothalamus, stockée par l’hypophyse postérieure
 - [ ] Les ovaires
+- [x] L’hypothalamus, stockée par l’hypophyse postérieure
 - [ ] Le placenta
 
 > L’**ocytocine** est synthétisée par l’**hypothalamus** puis stockée et libérée par l’**hypophyse postérieure**. La succion du mamelon déclenche son afflux dans le sang, ce qui contracte les cellules myoépithéliales et expulse le lait.
@@ -29,8 +29,8 @@ Quelle est l’origine de l’ocytocine qui déclenche l’éjection du lait ?
 
 Pourquoi le lait ne s’écoule-t-il pas pendant la grossesse ?
 
-- [x] Parce que les œstrogènes et la progestérone inhibent la sécrétion alvéolaire
 - [ ] Parce que la glande mammaire n’existe pas encore
+- [x] Parce que les œstrogènes et la progestérone inhibent la sécrétion alvéolaire
 - [ ] Parce que la prolactine n’est pas produite
 - [ ] Parce que le mamelon est bouché
 
@@ -40,8 +40,8 @@ Pourquoi le lait ne s’écoule-t-il pas pendant la grossesse ?
 
 Quel est le rôle principal des IgA présentes dans le lait maternel ?
 
-- [ ] Digérer les graisses du lait
 - [x] Protéger l’intestin du nourrisson contre les infections (immunité passive)
+- [ ] Digérer les graisses du lait
 - [ ] Donner au lait son goût sucré
 - [ ] Fabriquer le lait dans les alvéoles
 

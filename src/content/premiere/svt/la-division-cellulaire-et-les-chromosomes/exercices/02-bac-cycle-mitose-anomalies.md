@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Cycle cellulaire, mitose et anomalies chromosomiques
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : situez chaque phase par rapport à la réplication (phase S).
   - Document 2 : comptez les centromères, puis comparez avec 2n de l’espèce.

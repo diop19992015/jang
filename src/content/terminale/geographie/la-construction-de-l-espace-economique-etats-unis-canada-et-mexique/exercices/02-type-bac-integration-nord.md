@@ -2,7 +2,6 @@
 titre: "Type BAC — L’intégration nord-américaine (ACEUM)"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Décris la carte et le tableau des échanges avant toute analyse.
   - Montre toujours la domination des États-Unis quand tu parles du bloc.
@@ -62,7 +61,7 @@ Il s’agit d’un **libre-échange** (marché commun économique) : l’ACEUM s
 
 **4. Classement par le PIB.**
 
-**États-Unis (27 000 Md $) → Mexique (1 800 Md $) → Canada (2 200 Md $)** ; en valeur absolue : États-Unis (27 000) → Canada (2 200) → Mexique (1 800). Le classement est donc : États-Unis, Canada, Mexique.
+**États-Unis (27 000 Md \$) → Mexique (1 800 Md \$) → Canada (2 200 Md $)** ; en valeur absolue : États-Unis (27 000) → Canada (2 200) → Mexique (1 800). Le classement est donc : États-Unis, Canada, Mexique.
 
 **5. Le déséquilibre du bloc.**
 

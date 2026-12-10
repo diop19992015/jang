@@ -7,8 +7,8 @@ demo: false
 
 Quels sont les deux composants majeurs du sang ?
 
-- [x] Le plasma (55 %) et les éléments figurés (45 %)
 - [ ] Les globules rouges et le liquide céphalo-rachidien
+- [x] Le plasma (55 %) et les éléments figurés (45 %)
 - [ ] L’eau et les graisses uniquement
 - [ ] Les protéines et les hormones uniquement
 
@@ -29,8 +29,8 @@ Quel est le rôle principal des globules rouges ?
 
 Pourquoi dit-on que le milieu intérieur est « stable » ?
 
-- [x] Parce que ses paramètres (pH, glycémie, température…) restent dans des limites étroites grâce aux régulations
 - [ ] Parce qu’il ne change jamais
+- [x] Parce que ses paramètres (pH, glycémie, température…) restent dans des limites étroites grâce aux régulations
 - [ ] Parce qu’il est toujours à la même température
 - [ ] Parce qu’il ne contient que de l’eau
 

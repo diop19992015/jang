@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Reconstitution d’un ancien milieu et géologie du Sénégal
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : décrivez chaque niveau de la colonne avant d’interpréter.
   - Document 2 : reliez chaque étape à son unité géologique et à son âge.

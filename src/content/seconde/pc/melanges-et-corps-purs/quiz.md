@@ -7,8 +7,8 @@ demo: false
 
 Parmi les propositions suivantes, quelle est un mélange **homogène** ?
 
-- [x] L’eau de mer : une seule phase, composition identique en tout point
 - [ ] Un verre d’eau avec du sable : deux phases visibles
+- [x] L’eau de mer : une seule phase, composition identique en tout point
 - [ ] L’eau distillée $\mathrm{H_2O}$ : c’est un corps pur
 - [ ] L’oxygène $\mathrm{O_2}$ : c’est un élément
 
@@ -18,9 +18,9 @@ Parmi les propositions suivantes, quelle est un mélange **homogène** ?
 
 On souhaite récupérer du sel solide à partir d’une solution de sel dans l’eau. Quelle technique convient ?
 
+- [x] L’évaporation : on vaporise le solvant, le sel cristallise au fond
 - [ ] La filtration : le sel reste sur le papier filtre
 - [ ] La décantation : le sel se dépose par densité
-- [x] L’évaporation : on vaporise le solvant, le sel cristallise au fond
 - [ ] La distillation uniquement, car le sel bout avant l’eau
 
 > Le sel est **dissous** : il ne peut pas être retenu par un filtre (les ions passent avec l’eau), ni décanté. On **évapore** l’eau (ou on distille) : le solvant s’en va, le **soluté** reste — c’est le principe du séchage du sel de mer. La distillation conviendrait aussi si l’on veut récupérer **l’eau** en plus du sel.
@@ -41,8 +41,8 @@ Lors de l’électrolyse de l’eau, quel volume de dioxygène obtient-on si $12
 Quelle affirmation distingue correctement élément, composé et mélange ?
 
 - [ ] Le fer $\mathrm{Fe}$ est un composé car il contient des atomes
-- [ ] L’eau $\mathrm{H_2O}$ est un mélange d’hydrogène et d’oxygène
 - [x] L’air est un mélange ($\mathrm{N_2}$, $\mathrm{O_2}$…), l’eau un composé à formule fixe, le fer un élément
+- [ ] L’eau $\mathrm{H_2O}$ est un mélange d’hydrogène et d’oxygène
 - [ ] Tout corps pur est nécessairement un composé
 
 > Un **élément** ne contient qu’une sorte d’atomes ($\mathrm{Fe}$) ; un **composé** est formé d’atomes liés dans des proportions **fixes** ($\mathrm{H_2O}$ : toujours 2 H pour 1 O) ; un **mélange** associe des substances **non liées** aux proportions **variables** (air : 78 % d’$\mathrm{N_2}$, 21 % d’$\mathrm{O_2}$…). Un corps pur peut être élément **ou** composé.

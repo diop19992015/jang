@@ -7,8 +7,8 @@ demo: false
 
 Quel est l’ensemble de définition de $f(x)=\dfrac{1}{x-5}$ ?
 
-- [ ] $[5\,;+\infty[$
 - [x] $\mathbb{R}\setminus\{5\}$
+- [ ] $[5\,;+\infty[$
 - [ ] $]5\,;+\infty[$
 - [ ] $\mathbb{R}$
 
@@ -30,9 +30,9 @@ Quel est l’ensemble de définition de $g(x)=\sqrt{2x-8}$ ?
 La fonction $f(x)=-3x+7$ est :
 
 - [ ] croissante sur $\mathbb{R}$
-- [x] décroissante sur $\mathbb{R}$
 - [ ] constante
 - [ ] ni croissante ni décroissante
+- [x] décroissante sur $\mathbb{R}$
 
 > Pour une fonction affine $f(x)=ax+b$, le sens dépend du signe de $a$. Ici $a=-3<0$, donc $f$ est strictement décroissante sur $\mathbb{R}$.
 
@@ -41,8 +41,8 @@ La fonction $f(x)=-3x+7$ est :
 Que peut-on dire de $f(x)=x^4$ ?
 
 - [ ] Elle est impaire
-- [x] Elle est paire
 - [ ] Elle n’est ni paire ni impaire
 - [ ] Elle est constante
+- [x] Elle est paire
 
 > $f(-x)=(-x)^4=x^4=f(x)$ : la fonction est paire. Sa courbe est symétrique par rapport à l’axe des ordonnées.

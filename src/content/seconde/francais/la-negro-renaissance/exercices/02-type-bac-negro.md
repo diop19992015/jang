@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Texte de la Négro-renaissance
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Situez le texte : Harlem, ségrégation, lutte pour les droits civiques.
   - Analysez la langue (simplicité, oralité, rythme) comme un choix politique.

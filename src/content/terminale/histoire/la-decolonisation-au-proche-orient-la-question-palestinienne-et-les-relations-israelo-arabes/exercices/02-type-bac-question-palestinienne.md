@@ -2,7 +2,6 @@
 titre: Type BAC — La question palestinienne et les relations israélo-arabes
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 = résolution de l’ONU : repère l’année (1947) et les trois zones du partage.
   - Document 2 = discours d’Arafat : repère la revendication (État, Jérusalem, réfugiés).

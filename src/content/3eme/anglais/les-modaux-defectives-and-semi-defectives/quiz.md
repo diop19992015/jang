@@ -18,8 +18,8 @@ Quelle phrase est correcte ?
 
 Quelle est la différence entre « You mustn’t smoke here » et « You don’t have to come early » ?
 
-- [ ] Les deux expriment une absence d’obligation.
 - [x] Le premier interdit de fumer, le second libère de l’obligation de venir tôt.
+- [ ] Les deux expriment une absence d’obligation.
 - [ ] Le premier exprime une permission, le second une interdiction.
 - [ ] Les deux expriment une obligation forte.
 
@@ -40,8 +40,8 @@ Complète : « I’m not sure, but she ______ come to the party tomorrow. »
 
 Quelle phrase signifie « Je devrais réviser mes leçons » ?
 
-- [x] I should revise my lessons.
 - [ ] I must to revise my lessons.
+- [x] I should revise my lessons.
 - [ ] I should to revise my lessons.
 - [ ] I cans revise my lessons.
 

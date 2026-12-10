@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Gamétogenèse et méiose : analyse de documents
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : identifiez les divisions par le nombre de chromosomes et de cellules.
   - Document 2 : comptez les produits et notez leur ploïdie.

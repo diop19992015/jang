@@ -8,8 +8,8 @@ demo: false
 Quelle hormone fait baisser la glycémie ?
 
 - [ ] Le glucagon
-- [x] L’insuline
 - [ ] L’adrénaline
+- [x] L’insuline
 - [ ] Le cortisol
 
 > L’**insuline**, sécrétée par les **cellules β** des îlots de Langerhans, favorise l’entrée du glucose dans les cellules, la synthèse de glycogène et la glycolyse : la glycémie **baisse**. Le glucagon, l’adrénaline et le cortisol ont l’effet inverse.
@@ -18,8 +18,8 @@ Quelle hormone fait baisser la glycémie ?
 
 Quelle est la valeur de la glycémie à jeun chez un sujet sain ?
 
-- [x] Entre 0,70 et 1,10 g/L
 - [ ] Entre 2 et 3 g/L
+- [x] Entre 0,70 et 1,10 g/L
 - [ ] Entre 0,20 et 0,40 g/L
 - [ ] Exactement 5 g/L
 
@@ -29,8 +29,8 @@ Quelle est la valeur de la glycémie à jeun chez un sujet sain ?
 
 Pourquoi seul le glycogène du foie peut-il augmenter la glycémie ?
 
-- [x] Parce que le foie libère du glucose dans le sang, contrairement au muscle qui l’utilise pour lui-même
 - [ ] Parce que le muscle n’a pas de glycogène
+- [x] Parce que le foie libère du glucose dans le sang, contrairement au muscle qui l’utilise pour lui-même
 - [ ] Parce que le glycogène musculaire est du glucose
 - [ ] Parce que le foie fabrique le glucose à partir de rien
 
@@ -40,8 +40,8 @@ Pourquoi seul le glycogène du foie peut-il augmenter la glycémie ?
 
 Quel est le mécanisme principal du diabète de type 2 ?
 
-- [ ] Absence totale d’insuline
 - [x] Résistance des cellules à l’insuline, avec sécrétion insuffisante
+- [ ] Absence totale d’insuline
 - [ ] Destruction du foie
 - [ ] Excès de glucagon seul
 

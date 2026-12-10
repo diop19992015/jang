@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Analyser l'insertion internationale d'un pays
 difficulte: 3
 type: bac
-annee: 2022
 indices:
   - Calcule tous les ratios avant de rédiger la synthèse.
   - Explique chaque chiffre par rapport au seuil (100 % ou 100).

@@ -2,7 +2,6 @@
 titre: Sujet type BFEM — Volumes de la pyramide, du cylindre et du cône
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Commence toujours par calculer l’aire de la base avant le volume.
   - Pour la pyramide et le cône, n’oublie pas le facteur 1/3.

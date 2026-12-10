@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Excitabilité, conductibilité et anesthésie
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : construisez la courbe et repérez seuil, zone de recrutement, plateau.
   - Document 2 : l’anesthésique agit sur la conductibilité, pas sur l’intégrité du nerf.

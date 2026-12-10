@@ -76,7 +76,7 @@ $$
 :::
 
 :::exemple Le curseur d’une balance
-Une balance de Roberval : curseur à $x = 0{,}2\ \mathrm{m}$ de l’axe, poids $P = 2\ \mathrm{N}$. Pour équilibrer, une force $F$ s’applique à $d = 0{,}5\ \mathrm{m}$ du même côté ? Non : de l’autre côté.
+Une balance romaine (à curseur) : une charge de poids $P = 2\ \mathrm{N}$ est suspendue à $x = 0{,}2\ \mathrm{m}$ de l’axe. Pour équilibrer, on applique une force verticale $F$ de **l’autre côté** de l’axe, à $d = 0{,}5\ \mathrm{m}$ : les deux moments sont de sens contraires.
 
 $$
 \sum M = 0 \Rightarrow P \cdot x = F \cdot d \Rightarrow F = \frac{P \cdot x}{d} = \frac{2 \times 0{,}2}{0{,}5} = 0{,}8\ \mathrm{N}

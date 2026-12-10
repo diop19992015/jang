@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Système et problème d’optimisation
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Traduis chaque phrase de l’énoncé en une inéquation, avec les variables $x$ (aliments A) et $y$ (aliments B).
   - Trace les droites frontières et repère la zone admissible (elle est bornée grâce à $x \geq 0$, $y \geq 0$).

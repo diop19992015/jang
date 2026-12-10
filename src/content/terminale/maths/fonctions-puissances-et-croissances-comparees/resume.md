@@ -28,15 +28,15 @@ $$
 Asymptote : $y = 0$ ; passage par $(0\,;\,1)$.
 :::
 
-:::formule Logarithme de base $a$ ($\ln_a x = y \iff a^y = x$)
+:::formule Logarithme de base $a$ ($\log_a x = y \iff a^y = x$)
 $$
-\ln_a(xy) = \ln_a x + \ln_a y, \qquad
-\ln_a\!\frac{x}{y} = \ln_a x - \ln_a y, \qquad
-\ln_a(x^k) = k \ln_a x
+\log_a(xy) = \log_a x + \log_a y, \qquad
+\log_a\!\frac{x}{y} = \log_a x - \log_a y, \qquad
+\log_a(x^k) = k \log_a x
 $$
 
 $$
-\ln_a a = 1, \qquad \ln_a 1 = 0, \qquad a^{\ln_a x} = x
+\log_a a = 1, \qquad \log_a 1 = 0, \qquad a^{\log_a x} = x
 $$
 
 Domaine : $]0\,;\,+\infty[$ ; asymptote verticale $x = 0$ ; sens de variation **identique** à celui de $a^x$.
@@ -44,7 +44,7 @@ Domaine : $]0\,;\,+\infty[$ ; asymptote verticale $x = 0$ ; sens de variation **
 
 :::formule Changement de base
 $$
-\ln_a x = \frac{\ln x}{\ln a} = \frac{\log x}{\log a}
+\log_a x = \frac{\ln x}{\ln a} = \frac{\log x}{\log a}
 $$
 
 Exemple : $\log_2 8 = \dfrac{\ln 8}{\ln 2} = 3$.
@@ -69,7 +69,7 @@ a^{u(x)} = k > 0 \iff u(x) = \log_a k = \frac{\ln k}{\ln a}
 $$
 
 $$
-\ln_a x = k \iff x = a^k
+\log_a x = k \iff x = a^k
 $$
 :::
 
@@ -83,7 +83,7 @@ $$
 6. **Équation $f(x) = g(x)$** : poser $h = f - g$, montrer que $h$ est monotone, chercher un changement de signe sur un intervalle, appliquer le TVI → existence + unicité.
 
 :::erreur Les erreurs qui coûtent des points
-1. Oublier la condition $a > 0$ et $a \neq 1$ pour définir $a^x$ et $\ln_a x$.
+1. Oublier la condition $a > 0$ et $a \neq 1$ pour définir $a^x$ et $\log_a x$.
 2. Inverser les sens de variation pour $0 < a < 1$ (cas $a = \dfrac{1}{3}$ !).
 3. Écrire $\ln(xy) = \ln x \times \ln y$ ou $\ln(x+y) = \ln x + \ln y$.
 4. Appliquer les croissances comparées avec une base $0 < a < 1$ sans la ramener à une base $> 1$ : par exemple $\dfrac{x}{(1/2)^x} \to +\infty$ (et non $0$) car $(1/2)^x \to 0$.
@@ -92,10 +92,10 @@ $$
 
 ## Vocabulaire
 
-- **Base $a$** : réel $a > 0$, $a \neq 1$, servant de base à $a^x$ et $\ln_a x$.
+- **Base $a$** : réel $a > 0$, $a \neq 1$, servant de base à $a^x$ et $\log_a x$.
 - **Exponentielle de base $a$** : la fonction $x \mapsto a^x$, strictement monotone, bijective de $\mathbb{R}$ sur $]0\,;\,+\infty[$.
-- **Logarithme de base $a$** : $\ln_a x$ tel que $a^{\ln_a x} = x$.
-- **Logarithme népérien** : $\ln = \ln_e$ avec $e \approx 2{,}718$.
-- **Changement de base** : $\ln_a x = \dfrac{\ln x}{\ln a}$.
+- **Logarithme de base $a$** : $\log_a x$ tel que $a^{\log_a x} = x$.
+- **Logarithme népérien** : $\ln = \log_e$ avec $e \approx 2{,}718$.
+- **Changement de base** : $\log_a x = \dfrac{\ln x}{\ln a}$.
 - **Croissances comparées** : classement des vitesses de croissance à l'infini : $\ln x \ll x^{\alpha} \ll a^x$.
 - **Encadrement** : placer une valeur entre deux bornes calculables.

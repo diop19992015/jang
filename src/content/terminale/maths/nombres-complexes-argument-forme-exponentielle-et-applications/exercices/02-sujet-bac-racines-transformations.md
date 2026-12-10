@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Racines, trinôme et transformations du plan
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Mets z₀ = 1 + i√3 sous forme exponentielle avant d'utiliser la formule de Moivre.
   - Pour z³ = −8, écris −8 = 8 e^{iπ} puis fais varier k de 0 à 2.

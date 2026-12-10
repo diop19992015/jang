@@ -2,7 +2,6 @@
 titre: "Type BAC — Le Sénégal : l’eau et la production alimentaire"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Décris les documents avec leurs chiffres et leurs localisations avant d’expliquer.
   - Relie toujours chaque ressource à un usage alimentaire précis.

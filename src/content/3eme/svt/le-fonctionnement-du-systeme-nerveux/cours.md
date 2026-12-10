@@ -56,6 +56,8 @@ Les neurones sont trois types :
 - **moteurs (efférents)** : transportent l'ordre du système nerveux vers les effecteurs ;
 - **intersynaptiques (intermédiaires)** : assurent les connexions au niveau des centres nerveux.
 
+:::
+
 :::remarque Le système nerveux, un réseau de télécommunications
 Un neurone ressemble à un fil électrique : les dendrites sont le côté « entrée », l'axone le côté « sortie ». Mais contrairement au fil de cuivre, le message voyage sous forme d'impulsions électriques et chimiques, et il ne fait jamais demi-tour.
 :::

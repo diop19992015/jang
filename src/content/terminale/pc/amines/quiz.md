@@ -19,9 +19,9 @@ Comment classe-t-on une amine ?
 Que produit l’ionisation dans l’eau de la méthylamine $CH_3NH_2$ ?
 
 - [ ] $CH_3NH_3^+$ et $H^+$ (solution acide)
-- [x] $CH_3NH_3^+$ et $OH^-$ (solution basique)
 - [ ] $CH_3NH_2^-$ et $H_2$
 - [ ] Aucun ion : la méthylamine ne réagit pas avec l’eau
+- [x] $CH_3NH_3^+$ et $OH^-$ (solution basique)
 
 > L’azote cède sa paire d’électrons libres à un proton de l’eau : $CH_3NH_2 + H_2O \rightleftharpoons CH_3NH_3^+ + OH^-$. Les ions hydroxyde obtenus rendent la solution basique ($pH > 7$).
 
@@ -41,8 +41,8 @@ Quelle est la base la plus forte ?
 Que se passe-t-il quand on ajoute du chlorhydrique à une solution de triméthylamine ?
 
 - [ ] Il se forme $(CH_3)_3N^+Cl^-$ et le $HCl$ est réduit
-- [x] Il se forme un sel d’ammonium, $(CH_3)_3NH^+Cl^-$
 - [ ] Il se forme du méthane et de l’azote
+- [x] Il se forme un sel d’ammonium, $(CH_3)_3NH^+Cl^-$
 - [ ] Rien : une base ne réagit pas avec un acide
 
 > La base capte le proton : $(CH_3)_3N + HCl \rightarrow (CH_3)_3NH^+Cl^-$. C’est une réaction acido-basique classique donnant un sel ionique soluble.

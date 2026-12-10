@@ -8,8 +8,8 @@ demo: false
 Quel lobe contient l’aire motrice ?
 
 - [ ] Lobe occipital
-- [x] Lobe frontal, circonvolution frontale postérieure
 - [ ] Lobe temporal
+- [x] Lobe frontal, circonvolution frontale postérieure
 - [ ] Lobe pariétal postérieur
 
 > L’**aire motrice** se trouve dans le **lobe frontal**, à la jonction avec le lobe pariétal (circonvolution frontale postérieure). Elle commande les mouvements volontaires du côté **opposé** du corps.
@@ -18,10 +18,10 @@ Quel lobe contient l’aire motrice ?
 
 Par quel chemin un ordre moteur part-il du cortex jusqu’à un muscle ?
 
-- [x] Cortex → moelle (corne antérieure) → nerf moteur → muscle
 - [ ] Muscle → moelle → cortex
 - [ ] Cortex → thalamus → récepteur
 - [ ] Nerf sensitif → moelle → muscle
+- [x] Cortex → moelle (corne antérieure) → nerf moteur → muscle
 
 > La **voie motrice est descendante** : elle part de l’aire motrice, traverse les faisceaux descendants, croise au bulbe, atteint la corne **antérieure** de la moelle, puis sort par le nerf pour commander le muscle.
 
@@ -30,8 +30,8 @@ Par quel chemin un ordre moteur part-il du cortex jusqu’à un muscle ?
 Un patient a une lésion de l’hémisphère droit : quel côté du corps est paralysé ?
 
 - [ ] Le côté droit
-- [x] Le côté gauche
 - [ ] Les deux côtés
+- [x] Le côté gauche
 - [ ] Aucun, seule la vision est touchée
 
 > Les voies nerveuses **croisent** (décussation) : chaque hémisphère commande le côté **opposé**. Une lésion droite provoque donc une paralysie gauche (contralatéralité).
@@ -40,8 +40,8 @@ Un patient a une lésion de l’hémisphère droit : quel côté du corps est pa
 
 Quelle technique permet de voir quelle zone du cortex s’active pendant une tâche ?
 
-- [ ] Le scanner
 - [x] L’IRM fonctionnelle (ou la TEP)
+- [ ] Le scanner
 - [ ] La radiographie du crâne
 - [ ] La ponction lombaire
 

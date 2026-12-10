@@ -15,7 +15,7 @@ Pour chacune des questions du tableau ci-dessous, trois réponses A, B et C sont
 | N° | Questions | A | B | C |
 | --- | --- | --- | --- | --- |
 | 1 | Quelle est la valeur du réel $\dfrac56\sqrt{\dfrac{36}{5}}$ ? | $\dfrac16\sqrt{36}$ | $\sqrt6$ | $\sqrt5$ |
-| 2 | Quels sont les réels qui vérifient l'équation $\sqrt{(2x+7)^2}=\left\|5-2\sqrt3\right\|$ ? | $-1-\sqrt3$ et $-6+\sqrt3$ | $1-\sqrt3$ et $6+\sqrt3$ | $1+\sqrt3$ et $6-\sqrt3$ |
+| 2 | Quels sont les réels qui vérifient l'équation $\sqrt{(2x+7)^2}=\left\vert 5-2\sqrt3\right\vert$ ? | $-1-\sqrt3$ et $-6+\sqrt3$ | $1-\sqrt3$ et $6+\sqrt3$ | $1+\sqrt3$ et $6-\sqrt3$ |
 | 3 | Quelle est l'aire latérale en cm² d'un cône de révolution de rayon de base $r=2\sqrt2$ cm et de génératrice $g=\sqrt{18}$ cm ? | $12\pi$ | $4\sqrt6\,\pi$ | $36\sqrt2\,\pi$ |
 | 4 | On considère la série statistique de notes suivante : 17 ; 9 ; 11 ; 6 ; 13 ; 18 ; 13 ; 15 ; 14 ; 13. Quelle est la note médiane ? | 14 | 13 | 15 |
 | 5 | Soit $ABC$ un triangle tel que $\widehat{CAB}=55°$ et $\widehat{CBA}=80°$. Soit $O$ le centre du cercle circonscrit au triangle et $P$ le point diamétralement opposé à $B$. Quelle est la mesure de l'angle $\widehat{AOB}$ ? | 90° | 45° | 55° |
@@ -72,7 +72,7 @@ b) Le menuisier souhaiterait inscrire le nom de la commune sur la face $MNJI$ du
 | N° | Réponse | Justification |
 | --- | --- | --- |
 | 1 | **C** | $\dfrac56\times\dfrac{6}{\sqrt5}=\dfrac{5}{\sqrt5}=\sqrt5$. |
-| 2 | **A** | $\|5-2\sqrt3\|=5-2\sqrt3>0$ : $\|2x+7\|=5-2\sqrt3$ donne $2x+7=5-2\sqrt3$ d'où $x=-1-\sqrt3$, ou $2x+7=-5+2\sqrt3$ d'où $x=-6+\sqrt3$. |
+| 2 | **A** | $\vert 5-2\sqrt3\vert=5-2\sqrt3>0$ : $\vert 2x+7\vert=5-2\sqrt3$ donne $2x+7=5-2\sqrt3$ d'où $x=-1-\sqrt3$, ou $2x+7=-5+2\sqrt3$ d'où $x=-6+\sqrt3$. |
 | 3 | **A** | $g=\sqrt{18}=3\sqrt2$, donc $A_l=\pi rg=\pi\times2\sqrt2\times3\sqrt2=12\pi$. |
 | 4 | **B** | Série rangée : 6 ; 9 ; 11 ; 13 ; 13 ; 13 ; 14 ; 15 ; 17 ; 18 ; médiane $=\dfrac{13+13}{2}=13$. |
 | 5 | **A** | $\widehat{ACB}=180°-55°-80°=45°$ ; l'angle au centre interceptant le même arc vaut $2\times45°=90°$. |

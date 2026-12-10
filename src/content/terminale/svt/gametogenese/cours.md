@@ -1,7 +1,7 @@
 ---
 titre: Gamétogenèse
 accroche: Formation des gamètes · Méiose
-series: S1, S3
+series: L, S1, S3
 ordre: 45
 duree: 40
 demo: false
@@ -12,6 +12,8 @@ objectifs:
 
 :::remarque À quoi ça sert au BAC ?
 La gamétogenèse est le chapitre qui relie la **reproduction** et la **division cellulaire** : on y explique comment des cellules diploïdes donnent des gamètes haploïdes, et par quel mécanisme (**méiose**). Les sujets demandent de dérouler les étapes de la spermatogenèse et de l’ovogenèse, de distinguer les résultats (4 vs 1 gamète), de comparer mitose et méiose, et d’interpréter des schémas de division. C’est aussi le socle des questions sur la fécondation et les anomalies chromosomiques.
+
+:::
 
 ## Les gamètes et la méiose
 
@@ -28,6 +30,8 @@ La **méiose** assure le maintien du nombre de chromosomes d’une génération 
 
 :::remarque Pourquoi la méiose est-elle indispensable ?
 Sans méiose, chaque génération additionnerait les chromosomes des deux parents ($2n + 2n = 4n$) : le nombre de chromosomes augmenterait indéfiniment. La méiose est donc la **division réductionnelle** qui rend possible la **sexualité**.
+
+:::
 
 ## Les étapes de la méiose
 
@@ -59,11 +63,15 @@ Sans méiose, chaque génération additionnerait les chromosomes des deux parent
 :::erreur Attention
 Deux confusions classiques : (1) en **anaphase I**, ce sont les **homologues** qui se séparent, pas les chromatides ; en **anaphase II**, ce sont les **chromatides**. (2) Après la méiose, chaque chromosome n’a plus qu’**une seule chromatide** — ce n’est pas le cas après la mitose, où les chromatides se séparent aussi mais chaque cellule garde $2n$ chromosomes.
 
+:::
+
 :::formule Ce que la méiose produit
 $$
 1 \text{ cellule } 2n \xrightarrow{\text{réplication}} 1 \text{ cellule } 2n \text{ (4 chromatides)} \xrightarrow{\text{méiose}} \boxed{4 \text{ cellules } n}
 $$
 Avec $n = 23$ chromosomes chez l’homme : les gamètes ont **23 chromosomes**, et la fécondation restaure **46**.
+
+:::
 
 ## La spermatogenèse
 
@@ -86,6 +94,8 @@ $$
 
 :::remarque L’épithélium séminifère
 Les spermatogonies sont entourées de **cellules de Sertoli** (« cellules nourricières ») qui nourrissent, protègent et signalent les cellules en division, et constituent la **barrière hémato-testiculaire**. La **testostérone**, sécrétée par les **cellules de Leydig** (interstitium), contrôle la spermatogenèse.
+
+:::
 
 ## L’ovogenèse
 
@@ -120,6 +130,8 @@ $$
 :::exemple Au Sénégal
 La **puberté**, la **fertilité** et la **contraception** reposent sur ces mécanismes : la production de spermatozoïdes est continue, tandis que l’ovulation est cyclique — d’où la fenêtre de fertilité d’environ 6 jours par cycle. La stérilité masculine peut être liée à un défaut de spermatogenèse (température des testicules, infections, carence en testostérone), explorée par un **spermogramme**.
 
+:::
+
 ## Le contrôle hormonal de la gamétogenèse
 
 :::formule L’axe hypothalamus–hypophyse–gonades
@@ -141,24 +153,28 @@ $$
 
 :::formule Les trois parties d’un spermatozoïde
 1. **Tête** : noyau condensé (23 chromosomes) + **acrosome** (enzymes de pénétration).
-2. **Corps** : mitochondries (énergie pour le mouvement).
+2. **Pièce intermédiaire** : mitochondries (énergie pour le mouvement).
 3. **Flagelle** : battement qui assure la **mobilité** ($\approx 15$ cm à parcourir jusqu’à l’ovule).
 :::
 
-:::formule Tableau — qualités d’un spermatozoïde normal
+:::formule Tableau — repères d’un sperme normal (valeurs de référence de l’OMS, 2021)
 | Critère | Repère |
 | --- | --- |
-| **Mobilité** | progression en avant, $> 40\,\%$ de spermatozoïdes mobiles |
-| **Morphologie** | $> 40\,\%$ de formes normales (tête, flagelle) |
-| **Concentration** | $\ge 15$ millions/mL |
+| **Concentration** | $\ge 16$ millions de spermatozoïdes par mL |
+| **Mobilité** | $\ge 42\,\%$ de spermatozoïdes mobiles, dont $\ge 30\,\%$ à progression rapide vers l’avant |
+| **Morphologie** | $\ge 4\,\%$ de formes normales (tête, pièce intermédiaire, flagelle) : la plupart des spermatozoïdes présentent une anomalie, c’est normal |
 | **Capacitation** | maturation acquise dans les voies génitales de la femme, indispensable à la fécondation |
 :::
 
 :::erreur Erreur fréquente
 Un spermatozoïde **ne peut pas féconder un ovule dès l’éjaculation** : il doit subir la **capacitation** (7 h environ) dans les voies génitales de la femme. C’est aussi pourquoi, en FIV, les spermatozoïdes sont « capacités » en milieu de culture avant la mise en contact avec les ovocytes.
 
+:::
+
 :::exemple Infertilité masculine et spermogramme
 Le **spermogramme** (analyse du sperme) mesure concentration, mobilité et morphologie. Les causes fréquentes : **varicocèle** (température trop élevée des testicules), **cryptorchidie**, infections (prostatite), carence en **testostérone**, tabac et alcool. Au Sénégal, la stérilité du couple est explorée à l’hôpital de Fann et dans les centres de santé reproductive : dans la moitié des cas, le facteur est **masculin** — le bilan du couple doit donc être **partagé**.
+
+:::
 
 ## Ce qu’il faut retenir
 

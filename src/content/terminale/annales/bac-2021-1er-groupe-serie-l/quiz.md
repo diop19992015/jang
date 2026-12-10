@@ -19,9 +19,9 @@ Dans le résumé du texte d'Alain Duault, quelle est la marge de mots tolérée 
 Dans la discussion sur « le virtuel tue le physique », quelle structure respecte exactement la consigne du sujet ?
 
 - [ ] Une seule partie avec son pour et son contre
-- [x] Une partie sur l'intérêt des nouvelles formes de divertissement sur internet, une partie sur l'intérêt de se départir de l'emprise d'internet
 - [ ] Une partie sur la pandémie, une partie sur le théâtre
 - [ ] Un plan en trois parties : thèse, antithèse, synthèse
+- [x] Une partie sur l'intérêt des nouvelles formes de divertissement sur internet, une partie sur l'intérêt de se départir de l'emprise d'internet
 
 > La consigne impose explicitement « une première partie » (l'intérêt du numérique) puis « une deuxième partie » (l'intérêt de s'en affranchir) : le barème sanctionne tout autre découpage.
 
@@ -30,9 +30,9 @@ Dans la discussion sur « le virtuel tue le physique », quelle structure respec
 Dans l'extrait du *Livre de ma mère*, quel procédé domine le début du texte ?
 
 - [ ] L'accumulation d'exemples chiffrés
-- [x] L'interpellation (apostrophe) et les impératifs
 - [ ] L'ironie mordante et l'antithèse
 - [ ] Le discours rapporté et le dialogue
+- [x] L'interpellation (apostrophe) et les impératifs
 
 > Cohen s'adresse directement aux « fils des mères encore vivantes » (apostrophe) et les invite à l'action : « n'oubliez plus », « Soyez doux », « Aimez-la », « Hâtez-vous » : ce sont des impératifs.
 
@@ -41,8 +41,8 @@ Dans l'extrait du *Livre de ma mère*, quel procédé domine le début du texte 
 Dans la dissertation sur Orhan Pamuk, quelle est la troisième partie imposée par le sujet ?
 
 - [ ] Montrer que l'écriture est fidèle à la vie
-- [x] Donner sa conception de la littérature
 - [ ] Défendre la supériorité du roman sur la poésie
 - [ ] Expliquer pourquoi écrire est inutile
+- [x] Donner sa conception de la littérature
 
 > Le sujet impose trois étapes : « comment l'écriture rend compte de la vie », « comment elle est une illusion du vrai », puis « vous donnerez votre conception de la littérature ».

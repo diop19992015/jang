@@ -2,7 +2,6 @@
 titre: Type BFEM — Mots de liaison dans un texte
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Relis le texte et repère, pour chaque blanc, la relation logique (cause, opposition, conséquence…).
   - Attention aux constructions : although + phrase, in spite of + nom.

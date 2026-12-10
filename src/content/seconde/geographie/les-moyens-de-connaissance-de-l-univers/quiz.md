@@ -7,10 +7,10 @@ demo: false
 
 Quelle est la différence principale entre un télescope et une sonde ?
 
-- [x] Le télescope reçoit la lumière des astres depuis la Terre, la sonde va sur place
 - [ ] Le télescope va sur place, la sonde reste sur Terre
 - [ ] Les deux restent sur Terre
 - [ ] Les deux vont sur Mars
+- [x] Le télescope reçoit la lumière des astres depuis la Terre, la sonde va sur place
 
 > Le **télescope** observe à distance en captant le **rayonnement** ; la **sonde** se déplace dans l’espace pour analyser l’astre de très près (rovers de Mars, sondes vers les planètes).
 
@@ -18,8 +18,8 @@ Quelle est la différence principale entre un télescope et une sonde ?
 
 Pourquoi les télescopes spatiaux sont-ils plus performants ?
 
-- [x] Parce qu’ils observent hors de l’atmosphère, qui trouble la lumière
 - [ ] Parce qu’ils sont plus grands que tous les télescopes du sol
+- [x] Parce qu’ils observent hors de l’atmosphère, qui trouble la lumière
 - [ ] Parce qu’ils sont plus proches des étoiles
 - [ ] Parce qu’ils ne coûtent rien à exploiter
 
@@ -41,8 +41,8 @@ Que signifie observer le Soleil avec « 8 minutes de retard » ?
 Quel événement marque le début de l’ère spatiale ?
 
 - [ ] La lunette de Galilée en 1609
-- [x] Le lancement de Spoutnik en 1957
 - [ ] Le premier vol habité en 1961
 - [ ] La naissance du télescope en 1668
+- [x] Le lancement de Spoutnik en 1957
 
 > **1957** : l’URSS lance **Spoutnik**, le premier **satellite artificiel** — c’est le début de l’ère spatiale, suivie par Gagarine (1961) et la Lune (1969).

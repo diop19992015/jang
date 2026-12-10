@@ -17,6 +17,8 @@ source: https://samacours.com/programmes/terminale/sciences
 :::remarque À quoi ça sert au BAC ?
 Ce chapitre est le **pendant pratique de C7** : on y applique la théorie des couples au dosage d’un acide faible (par une base forte) et à la notion de **solution tampon**, très présente dans les sujets de rédaction (sang, sols agricoles, eau). Trois compétences attendues : (1) établir le **pH au point d’équivalence** d’un dosage acide faible / base forte (pH > 7 !), (2) exploiter la relation fondamentale $pH = pK_a$ à la **demi-équivalence** et (3) expliquer le **mécanisme de l’effet tampon**. La courbe en S décalée est le graphique le plus fréquent du BAC de chimie.
 
+:::
+
 ## Dosage acide faible / base forte
 
 :::formule Réaction au cours du dosage

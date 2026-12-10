@@ -1,9 +1,8 @@
 ---
-titre: "BAC — Commentaire de carte : la répartition de la population mondiale"
+titre: "Sujet type BAC — Commentaire de carte : la répartition de la population mondiale"
 description: Sujet d’examen — commentaire guidé d’une carte de densités de population.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Lis d’abord la légende : unités, année, échelle de valeurs.
   - Découpe le commentaire en aires denses puis espaces clairsemés.
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** Carte en teintes proportionnelles des densités de population du monde (données 2024) : teintes foncées sur le delta du Gange, la plaine chinoise de l’Est, le Japon, l’Europe occidentale et la vallée du Nil ; teintes très claires sur la Sibérie, le Sahara, l’Amazonie, l’Australie intérieure et le Grand Nord.
 

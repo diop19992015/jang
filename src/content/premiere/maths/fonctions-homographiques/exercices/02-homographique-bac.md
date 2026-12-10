@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Fonctions homographiques et signes
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Écris $f(x) = \dfrac{2x + 1}{x - 3}$ sous la forme $a + \dfrac{b}{x - 3}$ en effectuant la division euclidienne.
   - Les asymptotes se lisent directement sur cette forme : verticale en $x = 3$, horizontale en $y = a$.

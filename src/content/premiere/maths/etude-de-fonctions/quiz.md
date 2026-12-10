@@ -7,8 +7,8 @@ demo: false
 
 Quelles sont les asymptotes verticales de $f(x) = \dfrac{2x}{x^2 - 4}$ ?
 
-- [ ] $x = 0$ seulement
 - [x] $x = -2$ et $x = 2$
+- [ ] $x = 0$ seulement
 - [ ] Aucune, la fonction est un polynôme
 - [ ] $x = 4$
 
@@ -40,9 +40,9 @@ Que peut-on dire de $f(x) = \dfrac{x^3}{x^2 + 1}$ ?
 
 Quelle est l’asymptote horizontale de $f(x) = \dfrac{3x - 2}{5x + 4}$ ?
 
-- [x] $y = \dfrac{3}{5}$
 - [ ] $y = 5$
 - [ ] $y = 0$
 - [ ] Aucune : la fonction admet une asymptote oblique
+- [x] $y = \dfrac{3}{5}$
 
 > Les degrés du numérateur et du dénominateur sont égaux ($1$) : la limite aux infinis est le rapport des coefficients dominants, $\dfrac{3}{5}$. Donc $y = \dfrac{3}{5}$ est l’asymptote horizontale (il n’y a pas d’asymptote oblique).

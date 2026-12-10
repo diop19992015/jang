@@ -2,7 +2,6 @@
 titre: Type BFEM — L’impérialisme européen et russe en Asie
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Note les dates dans la marge avant de rédiger.
   - Pour comparer, utilise un plan en deux paragraphes + une conclusion.

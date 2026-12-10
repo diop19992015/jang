@@ -8,8 +8,8 @@ demo: false
 Que manque-t-il impérativement à tout tableau statistique présenté au BAC ?
 
 - [ ] Un dessin et une couleur
-- [x] Un titre complet, les unités et la source
 - [ ] Les noms des élèves de la classe
+- [x] Un titre complet, les unités et la source
 - [ ] Une conclusion rédigée
 
 > Un tableau sans titre (quoi, où, quand), sans unité ni source n’est pas exploitable : ces trois éléments permettent de comprendre et de créditer les chiffres.
@@ -18,10 +18,10 @@ Que manque-t-il impérativement à tout tableau statistique présenté au BAC ?
 
 Le taux de chômage passe de 13 % à 16 %. Que dit-on correctement ?
 
-- [x] Il augmente de 3 points de pourcentage
 - [ ] Il augmente de 3 %
 - [ ] Il diminue de 3 %
 - [ ] Il reste stable
+- [x] Il augmente de 3 points de pourcentage
 
 > 16 − 13 = 3 : c’est + 3 **points de pourcentage**. En variation relative, ce serait environ + 23 % : les deux notions ne se confondent pas.
 
@@ -40,8 +40,8 @@ Comment calcule-t-on un taux de variation entre 2022 (V1 = 500) et 2023 (V2 = 54
 
 Dans l’étude d’un tableau, quelle est la différence entre observation et interprétation ?
 
-- [ ] Aucune : les deux mots désignent la même chose
 - [x] L’observation cite le chiffre ; l’interprétation l’explique avec le cours
+- [ ] Aucune : les deux mots désignent la même chose
 - [ ] L’observation est subjective, l’interprétation est chiffrée
 - [ ] L’interprétation recopie la source
 

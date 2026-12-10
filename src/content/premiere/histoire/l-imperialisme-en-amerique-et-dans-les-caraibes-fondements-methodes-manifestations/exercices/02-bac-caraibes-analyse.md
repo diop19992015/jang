@@ -1,8 +1,7 @@
 ---
-titre: "BAC — L’impérialisme américain dans les Caraïbes : analyse de documents"
+titre: "Sujet type BAC — L’impérialisme américain dans les Caraïbes : analyse de documents"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Les trois mots du programme : fondements, méthodes, manifestations.
   - Dates : 1898, 1901 (Platt), 1903 (Panama), 1914 (canal).
@@ -11,7 +10,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** « Les États-Unis ne peuvent plus considérer aucune intervention européenne dans les parties américaines comme une simple manifestation d’amitié envers nous. » (Message du président **Monroe** au Congrès, **2 décembre 1823**.)
 

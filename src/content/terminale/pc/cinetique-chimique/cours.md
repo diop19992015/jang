@@ -17,6 +17,8 @@ source: https://samacours.com/programmes/terminale/sciences
 :::remarque À quoi ça sert au BAC ?
 La cinétique répond à une question différente de l’équilibre : non pas « que produit-on ? », mais **« à quelle vitesse ? »**. Le BAC y puise des calculs de **vitesse moyenne** ($v = \Delta c/\Delta t$), les **relations de proportionnalité** entre vitesses de réactifs et de produits (coefficient stœchiométrique), l’interprétation des **facteurs cinétiques** (température, concentration, surface, catalyseur) et la rédaction sur le **rôle d’un catalyseur**. Les graphiques $c(t)$ et les explications d’expérience sont des classiques du sujet.
 
+:::
+
 ## Vitesse de réaction
 
 :::definition Vitesse de réaction

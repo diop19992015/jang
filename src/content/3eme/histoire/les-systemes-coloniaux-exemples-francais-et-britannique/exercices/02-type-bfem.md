@@ -2,7 +2,6 @@
 titre: Type BFEM — Administration directe et administration indirecte
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Repère dans les documents les mots-clés : administrateur, résident, émir, indigénat.
   - Dans la comparaison, utilise les mêmes critères pour les deux colonnes.

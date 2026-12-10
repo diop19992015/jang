@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Courbes de contraction et bilan énergétique d’un effort
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : décomposez la courbe en ascendant, plateau, descendante.
   - Document 2 : identifiez les trois systèmes par leur délai d’apparition.

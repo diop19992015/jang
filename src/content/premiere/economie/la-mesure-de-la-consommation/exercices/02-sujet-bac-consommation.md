@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Mesure de la consommation et structure des budgets
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Décris les budgets avant de les comparer.
   - Calcule chaque coefficient et vérifie le total de 100 %.

@@ -19,8 +19,8 @@ Quelle est la différence entre conscience psychologique et conscience morale ?
 Que signifie « le rêve est la voie royale vers l’inconscient » (Freud) ?
 
 - [ ] Les rêves prédisent l’avenir
-- [x] Les rêves dévoilent des désirs refoulés que la conscience refuse d’admettre
 - [ ] Il faut dormir pour penser mieux
+- [x] Les rêves dévoilent des désirs refoulés que la conscience refuse d’admettre
 - [ ] Les rêves n’ont aucun sens
 
 > Pour Freud, le rêve **déforme** un désir inacceptable : en l’interprétant, on accède à ce que la conscience refoule. C’est la preuve que la conscience n’a pas le dernier mot sur nos actes — d’où l’objection classique sur la responsabilité.

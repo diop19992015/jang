@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Système et région du plan
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Traduis d'abord chaque phrase de l'énoncé en équation ou inéquation.
   - Résous le système par addition quand les coefficients se prêtent à l'élimination.

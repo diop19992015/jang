@@ -7,10 +7,10 @@ demo: false
 
 Quel est le facteur dominant qui détermine un climat ?
 
+- [ ] La distance par rapport au fleuve Sénégal
 - [x] La latitude, qui détermine l’angle des rayons du Soleil
 - [ ] La taille de la ville
 - [ ] Le nombre d’habitants du lieu
-- [ ] La distance par rapport au fleuve Sénégal
 
 > La **latitude** est le facteur premier : elle décide si les rayons sont **directs** (chaud) ou **rasants** (froid), et commande ainsi la chaleur de base d’un lieu.
 
@@ -18,10 +18,10 @@ Quel est le facteur dominant qui détermine un climat ?
 
 Pourquoi fait-il plus froid à 1 500 m d’altitude qu’au niveau de la mer ?
 
-- [x] Parce que l’air se refroidit d’environ 6,5 °C par kilomètre d’altitude
 - [ ] Parce que le Soleil est plus loin de la Terre
 - [ ] Parce qu’il y a moins de vents en altitude
 - [ ] Parce que la mer réchauffe l’air du littoral
+- [x] Parce que l’air se refroidit d’environ 6,5 °C par kilomètre d’altitude
 
 > Dans la troposphère, l’air se refroidit d’environ **6,5 °C par km** : à 1 500 m, on gagne donc près de **10 °C** de fraîcheur (monts du Fouta Djallon).
 
@@ -40,9 +40,9 @@ Quelle est la différence entre la météo et le climat ?
 
 Pourquoi l’intérieur du Sénégal (Tambacounda) a-t-il une amplitude thermique plus forte qu’au littoral (Dakar) ?
 
-- [x] Parce que Dakar est régulé par l’océan alors que l’intérieur est éloigné de la mer (continentalité)
-- [ ] Parce que Dakar est au sud de Tambacounda
 - [ ] Parce que Tambacounda est plus proche de l’océan
 - [ ] Parce que Dakar reçoit plus de courants froids
+- [x] Parce que Dakar est régulé par l’océan alors que l’intérieur est éloigné de la mer (continentalité)
+- [ ] Parce que Dakar est au sud de Tambacounda
 
 > La **mer** tempère les variations : à **Dakar**, l’amplitude reste faible (5-8 °C), tandis que l’éloignement de la mer (**continentalité**) donne à **Tambacounda** des étés très chauds et des hivers plus frais (10-15 °C).

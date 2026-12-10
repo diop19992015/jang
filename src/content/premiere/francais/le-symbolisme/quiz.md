@@ -40,9 +40,9 @@ Que signifie « Je est un autre » (Rimbaud) ?
 
 Comment *Les Fleurs du mal* (1857) se rattache-t-il au symbolisme ?
 
-- [x] Baudelaire en est le précurse : il associe forme classique, images suggestives et modernité
 - [ ] C’est le premier recueil symboliste officiel
 - [ ] Il n’a aucun rapport avec ce mouvement
 - [ ] Il est publié après Verlaine
+- [x] Baudelaire en est le précurse : il associe forme classique, images suggestives et modernité
 
 > *Les Fleurs du mal* (1857) unit le **sonnet classique** à des **images ouvertes** (correspondances) et à des sujets modernes (ville, spleen) : Baudelaire ouvre la voie au symbolisme, quinze ans avant son essor officiel (1885).

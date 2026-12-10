@@ -2,7 +2,6 @@
 titre: Sujet type BFEM — Énergie, consommation et rendement
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Repère d’abord les formes d’entrée et de sortie d’énergie de chaque appareil.
   - Convertis la durée en secondes avant tout calcul en joules (ou utilise le kWh avec P en kW et t en h).

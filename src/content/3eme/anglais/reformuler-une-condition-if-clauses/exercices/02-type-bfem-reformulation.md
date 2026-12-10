@@ -2,7 +2,6 @@
 titre: Type BFEM — Reformuler une condition (If Clauses)
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Lis d’abord tout le texte : comprendre le sens précède toujours la reformulation.
   - Pour chaque phrase à transformer, repère le lien logique (si… ne, parce que, donc, sinon).

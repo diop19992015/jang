@@ -2,7 +2,6 @@
 titre: Type BFEM — Champ lexical, figures de style et niveau de langue
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Repère d’abord le sujet dominant du texte : il donne le champ lexical.
   - Repère le comparatif (*comme*) pour distinguer comparaison et métaphore.

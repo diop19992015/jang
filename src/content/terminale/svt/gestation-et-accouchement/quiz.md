@@ -7,8 +7,8 @@ demo: false
 
 Quel est le devenir du trophoblaste ?
 
-- [ ] Il forme le cordon ombilical
 - [x] Il forme le placenta
+- [ ] Il forme le cordon ombilical
 - [ ] Il forme le fœtus
 - [ ] Il dégénère
 
@@ -41,8 +41,8 @@ Par quel mécanisme l’embryon reçoit-il l’oxygène ?
 Quel type de rétroaction gouverne le déclenchement de l’accouchement ?
 
 - [ ] Une rétroaction négative qui stabilise le col
-- [x] Une rétroaction positive : les contractions déclenchent l’ocytocine qui renforce les contractions
 - [ ] Aucune, l’accouchement est un événement aléatoire
 - [ ] Une rétroaction négative déclenchée par l’adrénaline
+- [x] Une rétroaction positive : les contractions déclenchent l’ocytocine qui renforce les contractions
 
 > L’appui de la tête du fœtus sur le col stimule la libération d’**ocytocine**, qui augmente les **contractions** : celles-ci renforcent l’appui, et ainsi de suite, jusqu’à la **naissance**. C’est une amplification (**rétroaction positive**) qui aboutit à un événement, à la différence de l’homéostasie qui stabilise un paramètre.

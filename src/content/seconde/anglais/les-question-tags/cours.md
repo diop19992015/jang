@@ -75,7 +75,7 @@ $$
 
 :::remarque *have* : auxiliaire ou verbe ?
 - *You **have** a car, **don’t you**?* (possession = verbe → *do*)
-- *You**’ve** finished, **haven’t you**?* (auxiliaire → *have*)
+- ***You’ve** finished, **haven’t you**?* (auxiliaire → *have*)
 De même *It **rained**, **didn’t it**?* (verbe lexical → *do*).
 :::
 

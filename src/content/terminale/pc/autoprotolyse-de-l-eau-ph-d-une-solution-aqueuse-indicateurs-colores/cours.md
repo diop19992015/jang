@@ -17,6 +17,8 @@ source: https://samacours.com/programmes/terminale/sciences
 :::remarque À quoi ça sert au BAC ?
 Ce chapitre est le **socle de tout le programme acido-basique** : le BAC n’y pose pas seulement la définition du pH, il exige la maîtrise du **produit ionique $K_w$**, les conversions $[H^+] \leftrightarrow pH \leftrightarrow pOH$, l’interprétation d’une **échelle de pH** et le choix d’un **indicateur coloré** adapté à un dosage. Chaque année, une question exploite $[H^+][OH^-] = 10^{-14}$ ou le virage d’un indicateur : les points sont faciles… à condition de ne pas confondre échelle linéaire et logarithmique.
 
+:::
+
 ## L’eau ionisée
 
 :::definition Autoprotolyse de l’eau

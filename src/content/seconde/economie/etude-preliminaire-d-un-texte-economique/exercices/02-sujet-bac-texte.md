@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Étude préliminaire d’un texte économique
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Annote d’abord : termes, chiffres, connecteurs.
   - Sépare bien sujet et thèse de l’auteur.

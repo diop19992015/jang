@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Le classicisme et son esthétique
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Définissez les règles avant de les appliquer : trois unités, vraisemblance, bienséance.
   - Montrez comment le texte *instruit* (morale, satire) tout en *plaisant*.

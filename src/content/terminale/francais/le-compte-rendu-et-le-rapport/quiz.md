@@ -30,8 +30,8 @@ Comment faut-il écrire une décision dans un compte rendu de réunion ?
 Dans un rapport, quelle partie distingue un vrai rapport d’un simple relevé ?
 
 - [ ] L’en-tête
-- [ ] Les résultats chiffrés
 - [x] L’analyse, qui explique les causes et les écarts avant de déboucher sur des recommandations
+- [ ] Les résultats chiffrés
 - [ ] La liste des participants
 
 > S’arrêter aux résultats, c’est faire un relevé. Le rapport ajoute le *pourquoi* (analyse) et le *que faire* (recommandations) — et ces deux parties doivent être enchaînées logiquement : pas de recommandation sans problème identifié.
@@ -40,9 +40,9 @@ Dans un rapport, quelle partie distingue un vrai rapport d’un simple relevé ?
 
 Quelle phrase respecte le style attendu dans un rendu de compte ?
 
-- [x] *« L’enquête révèle que 68 % des élèves fréquentent la bibliothèque. »*
 - [ ] *« Je trouve que les élèves vont beaucoup à la bibliothèque, c’est très bien. »*
 - [ ] *« Heureusement, la bibliothèque remporte un franc succès. »*
+- [x] *« L’enquête révèle que 68 % des élèves fréquentent la bibliothèque. »*
 - [ ] *« À mon avis, il faudrait ouvrir une seconde bibliothèque. »*
 
 > Le style du rendu de compte est neutre, précis et impersonnel : un chiffre exact, un verbe d’observation (*révèle, constate, montre*), aucune première personne. La recommandation n’a sa place que dans la conclusion d’un rapport.

@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Lecture de graphique et interpolation
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Lis attentivement le titre, les axes et l'échelle avant de calculer.
   - Applique la formule d'interpolation avec l'intervalle contenant la valeur demandée.

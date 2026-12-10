@@ -18,8 +18,8 @@ Dans « Please ……… the light, it is too dark », quelle particule ?
 
 Quelle phrase est correctement construite ?
 
-- [ ] *Turn off it, please.*
 - [x] *Turn it off, please.*
+- [ ] *Turn off it, please.*
 - [ ] *Turn it off please it.*
 - [ ] *Please off it turn.*
 
@@ -41,8 +41,8 @@ Que signifie « Never give up » ?
 Dans « I look forward ……… from you », quelle forme convient ?
 
 - [ ] *to hear*
-- [x] *to hearing*
 - [ ] *hear*
 - [ ] *hearing* (sans *to*)
+- [x] *to hearing*
 
 > Après ***look forward to***, le *to* est une **préposition** : il est suivi d’un **nom** ou d’un ***-ing*** → ***to hearing***. *To hear* (infinitif) est le piège le plus fréquent de ce phrasal verb ; *hearing* sans *to* est incorrect.

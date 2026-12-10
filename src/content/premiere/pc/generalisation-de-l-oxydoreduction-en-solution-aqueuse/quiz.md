@@ -19,9 +19,9 @@ Comment équilibre-t-on correctement la demi-équation de réduction du permanga
 On dose $\mathrm{Fe^{2+}}$ avec 25 mL (soit 0,025 L) d’une solution de $\mathrm{KMnO_4}$ à 0,02 mol·L⁻¹. Quelle est la quantité de matière d’$\mathrm{Fe^{2+}}$, sachant $\mathrm{MnO_4^- + 8H^+ + 5Fe^{2+} \rightarrow Mn^{2+} + 4H_2O + 5Fe^{3+}}$ ?
 
 - [ ] $5 \times 10^{-4}$ mol, car $n(\mathrm{Fe^{2+}}) = n(\mathrm{MnO_4^-})$
-- [x] $2{,}5 \times 10^{-3}$ mol, car $n = 0{,}02 \times 0{,}025 = 5 \times 10^{-4}$ mol puis × 5
 - [ ] $0{,}00125$ mol, car on prend 5 mL au lieu de 25
 - [ ] $2{,}5 \times 10^{-3}$ mol sans convertir les mL en litres
+- [x] $2{,}5 \times 10^{-3}$ mol, car $n = 0{,}02 \times 0{,}025 = 5 \times 10^{-4}$ mol puis × 5
 
 > D’abord $n(\mathrm{MnO_4^-}) = c \times V = 0{,}02 \times 0{,}025 = 5 \times 10^{-4}$ mol (le volume doit être en **litres**). L’équation donne le rapport $1\ \mathrm{MnO_4^-} \Leftrightarrow 5\ \mathrm{Fe^{2+}}$ : donc $n(\mathrm{Fe^{2+}}) = 5 \times 5 \times 10^{-4} = 2{,}5 \times 10^{-3}$ mol. Sans conversion ni rapport stœchiométrique, le résultat est faux.
 
@@ -30,8 +30,8 @@ On dose $\mathrm{Fe^{2+}}$ avec 25 mL (soit 0,025 L) d’une solution de $\mathr
 Quel est le rôle du $\mathrm{H_2O_2}$ lorsqu’il réagit avec une solution de permanganate de potassium ?
 
 - [ ] Il est oxydant : il réduit $\mathrm{MnO_4^-}$
-- [x] Il est réducteur : il cède des électrons à $\mathrm{MnO_4^-}$, qui se réduit en $\mathrm{Mn^{2+}}$
 - [ ] Il ne joue aucun rôle : le permanganate s’autoréduit
+- [x] Il est réducteur : il cède des électrons à $\mathrm{MnO_4^-}$, qui se réduit en $\mathrm{Mn^{2+}}$
 - [ ] Il est toujours oxydant, quel que soit le partenaire
 
 > Dans un redox, c’est le **partenaire** qui détermine le rôle : le $\mathrm{MnO_4^-}$ (très bon oxydant, $\mathcal{E}^{\circ} = +1{,}51\ \mathrm{V}$) capte les électrons, donc le $\mathrm{H_2O_2}$ doit les céder et s’oxyde en $\mathrm{O_2}$. Avec un oxydant plus faible (comme $\mathrm{I_2}$), le $\mathrm{H_2O_2}$ se comporterait au contraire en oxydant.
@@ -40,8 +40,8 @@ Quel est le rôle du $\mathrm{H_2O_2}$ lorsqu’il réagit avec une solution de 
 
 Pourquoi dit-on que le dosage au permanganate est « auto-indiqué » ?
 
-- [ ] Parce qu’il faut ajouter de l’amidon
 - [x] Parce que la disparition de la couleur mauve propre au $\mathrm{MnO_4^-}$ marque elle-même le point d’équivalence
+- [ ] Parce qu’il faut ajouter de l’amidon
 - [ ] Parce que le $\mathrm{KMnO_4}$ est incolore
 - [ ] Parce qu’aucune mesure de volume n’est nécessaire
 

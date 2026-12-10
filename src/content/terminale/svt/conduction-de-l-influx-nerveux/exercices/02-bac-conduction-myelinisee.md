@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Conduction myélinisée, température et démyélinisation
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : utilisez v = d/Δt et convertissez les unités.
   - Document 2 : comparez deux lignes en ne changeant qu’un seul facteur.

@@ -8,8 +8,8 @@ demo: false
 Qu’est-ce qu’un sarcomère ?
 
 - [ ] Une cellule musculaire
-- [x] L’intervalle entre deux disques Z, unité fonctionnelle du muscle
 - [ ] Un tendon du muscle
+- [x] L’intervalle entre deux disques Z, unité fonctionnelle du muscle
 - [ ] Un neurone moteur avec ses terminaisons
 
 > Le **sarcomère** est la plus petite unité répétitive de la myofibrille, bornée par deux **disques Z**. C’est lui qui se raccourcit lors de la contraction : c’est l’unité fonctionnelle du muscle strié.
@@ -18,8 +18,8 @@ Qu’est-ce qu’un sarcomère ?
 
 Quelles sont les deux protéines contractiles du sarcomère ?
 
-- [ ] La kératine et la collagène
 - [x] L’actine (filament fin) et la myosine (filament épais)
+- [ ] La kératine et la collagène
 - [ ] L’hémoglobine et l’insuline
 - [ ] La myéline et la tubuline
 
@@ -30,9 +30,9 @@ Quelles sont les deux protéines contractiles du sarcomère ?
 Combien de noyaux compte une fibre musculaire squelettique ?
 
 - [ ] Un seul, au centre
-- [x] Plusieurs, rejetés en périphérie
 - [ ] Aucun
 - [ ] Deux
+- [x] Plusieurs, rejetés en périphérie
 
 > La fibre musculaire striée est une cellule **plurinucléée** : ses nombreux noyaux sont situés en périphérie, sous le sarcolemme. C’est le résultat de la fusion de cellules musculaires embryonnaires.
 

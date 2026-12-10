@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Épargne des ménages et financement de l’investissement
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Calculs d’abord : $S$, $pme$, $pms$ — ils valent la moitié des points.
   - Utilise $pmc + pme = 1$ comme vérification.

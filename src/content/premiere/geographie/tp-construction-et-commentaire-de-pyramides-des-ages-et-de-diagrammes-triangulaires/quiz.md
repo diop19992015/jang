@@ -7,8 +7,8 @@ demo: false
 
 Dans une pyramide des âges, où place-t-on les barres des hommes et celles des femmes ?
 
-- [x] Les hommes à gauche, les femmes à droite, avec la même échelle des deux côtés
 - [ ] Les hommes en haut, les femmes en bas
+- [x] Les hommes à gauche, les femmes à droite, avec la même échelle des deux côtés
 - [ ] Les deux sexes mélangés dans les mêmes barres
 - [ ] Les femmes à gauche et les hommes à droite, avec deux échelles différentes
 
@@ -18,9 +18,9 @@ Dans une pyramide des âges, où place-t-on les barres des hommes et celles des 
 
 Une pyramide dont la base est plus étroite que le milieu se appelle…
 
-- [x] … une pyramide régressive : natalité très faible, vieillissement
 - [ ] … une pyramide régulière : population très jeune
 - [ ] … une pyramide en cloche ouverte : baby-boom
+- [x] … une pyramide régressive : natalité très faible, vieillissement
 - [ ] … un diagramme triangulaire
 
 > Une base étroite signale peu de naissances et une forte proportion de seniors : c’est la pyramide **régressive** du Japon ou de l’Italie.

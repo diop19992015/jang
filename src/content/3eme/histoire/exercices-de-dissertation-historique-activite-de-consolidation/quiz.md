@@ -8,8 +8,8 @@ demo: false
 Dans quel ordre rédige-t-on les éléments d’une dissertation ?
 
 - [ ] Introduction, développement, plan, conclusion
-- [ ] Conclusion, introduction, développement
 - [x] Plan d’abord, puis développement, enfin introduction et conclusion
+- [ ] Conclusion, introduction, développement
 - [ ] Développement, puis introduction, sans conclusion
 
 > On ne rédige jamais dans l’ordre : après avoir analysé le sujet, on construit le plan au brouillon, on rédige le développement, et seulement ensuite on écrit l’introduction et la conclusion, qui dépendent du plan achevé.
@@ -19,8 +19,8 @@ Dans quel ordre rédige-t-on les éléments d’une dissertation ?
 De quoi doit être composée une dissertation historique bien construite ?
 
 - [ ] De deux parties seulement, thèse et antithèse
-- [ ] D’une simple liste de faits classés par date
 - [x] D’une introduction, de trois parties liées par des transitions, et d’une conclusion
+- [ ] D’une simple liste de faits classés par date
 - [ ] De cinq parties courtes numérotées
 
 > Le modèle attendu est : introduction (amorce, contexte, problématique, annonce), trois parties démonstratives (thèse, antithèse, synthèse), conclusion (réponse, bilan, ouverture). Un plan en cinq parties désorganise la démonstration.
@@ -29,8 +29,8 @@ De quoi doit être composée une dissertation historique bien construite ?
 
 Que signifie l’expression « problématique » dans un devoir d’histoire ?
 
-- [ ] La liste des mots inconnus du sujet
 - [x] La question précise et en tension à laquelle le devoir va répondre
+- [ ] La liste des mots inconnus du sujet
 - [ ] Le titre du chapitre du manuel
 - [ ] Le résumé du cours appris par coeur
 

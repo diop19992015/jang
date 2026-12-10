@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Produit scalaire et relations métriques
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Exprime chaque vecteur en coordonnées avant de calculer le produit scalaire.
   - Utilise la condition u·v = 0 pour établir une perpendicularité.

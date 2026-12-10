@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Résolution d’équations et d’inéquations
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Écris les interdits avant tout calcul dès qu'un dénominateur apparaît.
   - Construis systématiquement le tableau de signes : il sert aux deux parties de la question.

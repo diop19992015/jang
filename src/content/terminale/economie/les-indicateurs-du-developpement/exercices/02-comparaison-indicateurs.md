@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Comparer les indicateurs et discuter de leurs limites
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Construis un tableau de comparaison avant de rédiger.
   - Ne jamais donner un indicateur sans ses limites.
@@ -50,7 +49,7 @@ Classement selon l'IPM-1 (plus l'IPM est élevé, plus les privations sont forte
 - **Pays X** : 15 → **privations limitées** ;
 - **Pays Y** : 34 → **privations fortes** (plus du double de X).
 
-**2.** Les deux pays produisent la **même richesse par habitant** (4 000 $), mais l'IDH combine **trois** dimensions : revenu, santé et éducation. Or les deux dernières dimensions sont très différentes : le Pays Y a une espérance de vie de 62 ans contre 76 ans (indice santé : $62/85 = 0{,}73$ contre $76/85 = 0{,}89$) et une durée de scolarisation de 6 ans contre 11 ans (indice éducation : $6/15 = 0{,}40$ contre $11/15 = 0{,}73$). Ces écarts font chuter la moyenne : $IDH_Y \approx 0{,}58$ alors que $IDH_X \approx 0{,}71$. La richesse **produite** ne dit rien de la façon dont elle se traduit en **santé** et en **éducation** pour la population : c'est toute la limite du PIB.
+**2.** Les deux pays produisent la **même richesse par habitant** (4 000 \$) : leur indice de revenu est identique. Mais l'IDH combine **trois** dimensions : revenu, santé et éducation, et les deux dernières sont très différentes. Le Pays Y a une espérance de vie de 62 ans contre 76 ans (indice de santé du PNUD : $\dfrac{62-20}{85-20} \approx 0{,}65$ contre $\dfrac{76-20}{85-20} \approx 0{,}86$) et une durée de scolarisation de 6 ans contre 11 ans (indice d'éducation simplifié : $\dfrac{6}{15} = 0{,}40$ contre $\dfrac{11}{15} \approx 0{,}73$). Ces deux indices plus faibles font baisser l'IDH du Pays Y (0,58 contre 0,71 pour X). La richesse **produite** ne dit rien de la façon dont elle se traduit en **santé** et en **éducation** pour la population : c'est toute la limite du PIB.
 
 **Partie B**
 

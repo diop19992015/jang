@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Analyse d’un conte
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Nommez le type de conte avec son critère décisif avant toute analyse.
   - Analysez les formules, les personnages types et les nombres.

@@ -7,8 +7,8 @@ demo: false
 
 Quelle est la différence entre déterminisme et fatalisme ?
 
-- [ ] Ce sont deux synonymes
 - [x] Le déterminisme explique les causes des événements (on peut agir sur elles) ; le fatalisme croit en un destin inévitable qui rend inutile toute action
+- [ ] Ce sont deux synonymes
 - [ ] Le déterminisme est religieux, le fatalisme scientifique
 - [ ] Le fatalisme est une forme de liberté
 
@@ -20,8 +20,8 @@ Selon Spinoza, pourquoi les hommes se croient-ils libres ?
 
 - [ ] Parce qu’ils ont Dieu à côté d’eux
 - [ ] Parce que la liberté est un droit naturel
-- [x] Parce qu’ils sont conscients de leurs actions mais ignorent les causes qui les déterminent
 - [ ] Parce qu’ils choisissent toujours en connaissance de cause
+- [x] Parce qu’ils sont conscients de leurs actions mais ignorent les causes qui les déterminent
 
 > Spinoza, *Éthique* (1677) : je vois mon désir, pas toute la chaîne de causes (enfance, milieu, pulsions) qui l’a formé. L’illusion vient de l’**ignorance des causes** — d’où l’idée que la connaissance élargit la liberté.
 
@@ -40,8 +40,8 @@ Que signifie « l’homme est condamné à être libre » (Sartre) ?
 
 Pour Bergson, ce qui distingue un acte vraiment libre ?
 
-- [ ] Le nombre de possibilités offertes
 - [x] Le fait qu’il vient de **tout le moi** — caractère, mémoire, personnalité — et non d’une délibération mécanique
+- [ ] Le nombre de possibilités offertes
 - [ ] Sa rapidité d’exécution
 - [ ] Son absence de conséquences
 

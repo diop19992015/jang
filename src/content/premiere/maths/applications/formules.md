@@ -33,9 +33,9 @@ $$
 :::formule Définitions (à écrire telles quelles)
 | | Condition | Équivalent ensembles |
 | --- | --- | --- |
-| Injection | $f(x) = f(x') \Rightarrow x = x'$ | $\forall y, \ \|f^{-1}(y)\| \leq 1$ |
+| Injection | $f(x) = f(x') \Rightarrow x = x'$ | $\forall y, \ \vert f^{-1}(y)\vert \leq 1$ |
 | Surjection | $\forall y \in F, \ \exists x \in E : f(x) = y$ | $\forall y, \ f^{-1}(y) \neq \varnothing$ |
-| Bijection | injection + surjection | $\forall y, \ \|f^{-1}(y)\| = 1$ |
+| Bijection | injection + surjection | $\forall y, \ \vert f^{-1}(y)\vert = 1$ |
 :::
 
 :::methode Démonstration d'injection

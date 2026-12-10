@@ -2,7 +2,6 @@
 titre: Type BFEM — Prépositions et phrasal verbs en contexte
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Dans un texte à compléter, repère d’abord la nature du repère : heure, jour, mois (temps) ou point précis (lieu).
   - Pour les phrasal verbs, lis la phrase entière et cherche le sens global du groupe verbe + particule.

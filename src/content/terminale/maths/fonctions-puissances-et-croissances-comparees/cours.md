@@ -13,7 +13,7 @@ source: https://samacours.com/programmes/terminale/mathematiques
 ---
 
 :::remarque À quoi ça sert au BAC ?
-Ce chapitre traite deux familles de fonctions qui sortent du lot : l'exponentielle $a^x$ et le logarithme $\ln_a x$ pour une base $a$ quelconque, puis la **croissance comparée** qui permet de comparer $a^x$, $x^n$ et $\ln x$ à l'infini. Ces comparaisons servent à résoudre des limites, à classer des valeurs sans calculatrice et à résoudre des équations de type $a^x = k$ ou $x^2 = \ln x$.
+Ce chapitre traite deux familles de fonctions qui sortent du lot : l'exponentielle $a^x$ et le logarithme $\log_a x$ pour une base $a$ quelconque, puis la **croissance comparée** qui permet de comparer $a^x$, $x^n$ et $\ln x$ à l'infini. Ces comparaisons servent à résoudre des limites, à classer des valeurs sans calculatrice et à résoudre des équations de type $a^x = k$ ou $x^2 = \ln x$.
 :::
 
 ## Exponentielle de base $a$
@@ -60,29 +60,29 @@ $\left(\dfrac{1}{2}\right)^{-5}$ : base $\dfrac{1}{2} < 1$ et exposant négatif,
 ## Logarithme de base $a$
 
 :::definition Logarithme de base $a$
-Soit $a > 0$, $a \neq 1$. La fonction $\ln_a$ est la **réciproque** de $x \mapsto a^x$ : elle est définie sur $]0\,;\,+\infty[$ et
+Soit $a > 0$, $a \neq 1$. La fonction $\log_a$ est la **réciproque** de $x \mapsto a^x$ : elle est définie sur $]0\,;\,+\infty[$ et
 
 $$
-\ln_a x = y \iff a^y = x.
+\log_a x = y \iff a^y = x.
 $$
 
-Le logarithme **népérien** est le cas particulier $\ln = \ln_e$ avec $e \approx 2{,}718$.
+Le logarithme **népérien** est le cas particulier $\ln = \log_e$ avec $e \approx 2{,}718$.
 :::
 
 :::formule Propriétés algébriques
 Pour $a > 0$, $a \neq 1$, $x > 0$, $y > 0$ :
 
 $$
-\ln_a (xy) = \ln_a x + \ln_a y, \qquad
-\ln_a\!\left(\frac{x}{y}\right) = \ln_a x - \ln_a y, \qquad
-\ln_a (x^k) = k \ln_a x
+\log_a (xy) = \log_a x + \log_a y, \qquad
+\log_a\!\left(\frac{x}{y}\right) = \log_a x - \log_a y, \qquad
+\log_a (x^k) = k \log_a x
 $$
 
 $$
-a^{\ln_a x} = x, \qquad
-\ln_a (a^x) = x, \qquad
-\ln_a 1 = 0, \qquad
-\ln_a a = 1
+a^{\log_a x} = x, \qquad
+\log_a (a^x) = x, \qquad
+\log_a 1 = 0, \qquad
+\log_a a = 1
 $$
 :::
 
@@ -92,12 +92,12 @@ $$
 | $a > 1$ | strictement **croissante** | $-\infty$ | $+\infty$ |
 | $0 < a < 1$ | strictement **décroissante** | $+\infty$ | $-\infty$ |
 
-Dans les deux cas : $\ln_a x < 0$ pour $0 < x < 1$ et $\ln_a x > 0$ pour $x > 1$ ; asymptote verticale $x = 0$.
+Dans les deux cas : $\log_a x < 0$ pour $0 < x < 1$ et $\log_a x > 0$ pour $x > 1$ ; asymptote verticale $x = 0$.
 :::
 
 :::formule Passer d'une base à une autre (changement de base)
 $$
-\ln_a x = \frac{\ln x}{\ln a}, \qquad \text{en particulier} \qquad \ln_a x = \frac{\log x}{\log a}
+\log_a x = \frac{\ln x}{\ln a}, \qquad \text{en particulier} \qquad \log_a x = \frac{\log x}{\log a}
 $$
 
 Exemple : $\log_2 8 = \dfrac{\ln 8}{\ln 2} = \dfrac{3 \ln 2}{\ln 2} = 3$.
@@ -179,8 +179,8 @@ Si $f$ est strictement croissante et $g$ strictement décroissante sur un interv
 ## Ce qu'il faut retenir
 
 - $a^x$ est définie pour $a > 0$, $a \neq 1$ ; toujours $a^x > 0$, passage par $(0\,;\,1)$, asymptote $y = 0$.
-- Variation : $a > 1$ ⟹ $a^x$ croissante et $\ln_a x$ croissante ; $0 < a < 1$ ⟹ toutes deux décroissantes.
-- Propriétés du logarithme : produit → somme, quotient → différence, puissance → produit par l'exposant ; $\ln_a a = 1$, $\ln_a 1 = 0$.
-- Changement de base : $\ln_a x = \dfrac{\ln x}{\ln a}$.
+- Variation : $a > 1$ ⟹ $a^x$ croissante et $\log_a x$ croissante ; $0 < a < 1$ ⟹ toutes deux décroissantes.
+- Propriétés du logarithme : produit → somme, quotient → différence, puissance → produit par l'exposant ; $\log_a a = 1$, $\log_a 1 = 0$.
+- Changement de base : $\log_a x = \dfrac{\ln x}{\ln a}$.
 - **Croissances comparées** : $\ln x \ll x^{\alpha} \ll a^x$ (et $x^{\alpha} e^{-x} \to 0$, $x \ln x \to 0$).
 - Résoudre $a^{u} = a^{v} \iff u = v$ ; résoudre $u + \ln u = k$ : monotone + TVI + unicité.

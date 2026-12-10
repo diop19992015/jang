@@ -40,8 +40,8 @@ Quelle est la caractéristique principale des sociétés négro-africaines décr
 
 D'après le corrigé, quel événement de 1954 a encouragé les nationalistes africains ?
 
-- [ ] La signature du traité de Versailles.
 - [x] La défaite française à Dien Bien Phu, en mai 1954.
+- [ ] La signature du traité de Versailles.
 - [ ] L'indépendance du Ghana en 1957.
 - [ ] Le référendum français du 28 septembre 1958.
 

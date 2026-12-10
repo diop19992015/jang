@@ -18,9 +18,9 @@ Quelle est la différence entre la décolonisation pacifique et la décolonisati
 
 Quelle loi française instaure la liberté syndicale ?
 
+- [x] La loi de 1884
 - [ ] La loi de 1841
 - [ ] La loi de 1864
-- [x] La loi de 1884
 - [ ] La loi de 1906
 
 > La loi de 1884 reconnaît les syndicats. Le droit de grève est antérieur (1864), la limitation du travail des enfants relève de la loi de 1841 et le repos hebdomadaire de 1906.
@@ -30,9 +30,9 @@ Quelle loi française instaure la liberté syndicale ?
 L'expression « Tiers-Monde » a été popularisée en 1952 par :
 
 - [ ] Karl Marx
-- [x] Alfred Sauvy
 - [ ] Léopold Sédar Senghor
 - [ ] Lord Lugard
+- [x] Alfred Sauvy
 
 > Alfred Sauvy forge l'expression en 1952, par analogie avec le « tiers état » : elle désigne les pays pauvres, souvent anciennes colonies, qui refusent de s'aligner sur les deux blocs de la guerre froide.
 
@@ -42,7 +42,7 @@ Parmi ces événements, lequel illustre la décolonisation **violente** en Afriq
 
 - [ ] L'indépendance du Ghana en 1957
 - [ ] L'indépendance du Sénégal en 1960
-- [x] La guerre d'Algérie du FLN de 1954 à 1962
 - [ ] Le référendum du 28 septembre 1958 en Afrique occidentale française
+- [x] La guerre d'Algérie du FLN de 1954 à 1962
 
 > Le Ghana (1957), le Sénégal (1960) et le référendum de 1958 sont des étapes de la décolonisation pacifique ou négociée ; seule la guerre d'Algérie relève de la lutte armée, qui s'achève par les accords d'Évian de 1962.

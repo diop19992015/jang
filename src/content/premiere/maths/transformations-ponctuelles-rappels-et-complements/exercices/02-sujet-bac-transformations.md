@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Translation et homothétie dans le plan
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Une équation de droite passant par deux points se déduit du coefficient directeur et d’un point.
   - La translation ajoute le vecteur à chaque coordonnée ; l’image d’un segment est alors un segment de même longueur, parallèle au premier.
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet type BAC — session 2023 (barème : 10 points)**
+**Sujet type BAC (barème : 10 points)**
 
 Dans un repère orthonormé $(O\,;\,\vec{i},\vec{j})$, on considère le triangle $ABC$ de sommets
 $$

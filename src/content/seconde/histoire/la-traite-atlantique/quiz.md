@@ -20,8 +20,8 @@ Quelle est la structure du commerce triangulaire ?
 ## Question
 Quelle est la principale raison de l’apparition de la traite atlantique ?
 
-- [x] Le besoin de main-d’œuvre pour les plantations après la décimation des Amérindiens
 - [ ] Le manque de terres cultivables en Europe au XVIe siècle
+- [x] Le besoin de main-d’œuvre pour les plantations après la décimation des Amérindiens
 - [ ] La volonté de convertir l’Afrique au christianisme
 - [ ] La fermeture des routes de la soie par l’Empire ottoman
 
@@ -40,8 +40,8 @@ Quelle fut une forme majeure de résistance à la traite ?
 ## Question
 Quelle conséquence la traite atlantique a-t-elle eue pour l’Europe ?
 
-- [x] L’enrichissement des ports négriers et l’accumulation de capital pour l’industrie
 - [ ] Le dépeuplement massif des campagnes européennes
+- [x] L’enrichissement des ports négriers et l’accumulation de capital pour l’industrie
 - [ ] La transformation de l’Europe en colonie des Amériques
 - [ ] La disparition du commerce maritime européen au XIXe siècle
 

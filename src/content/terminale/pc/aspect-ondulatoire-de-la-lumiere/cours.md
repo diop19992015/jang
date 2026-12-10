@@ -16,6 +16,8 @@ source: https://samacours.com/programmes/terminale/sciences
 :::remarque À quoi ça sert au BAC ?
 Pour la série **L**, ce chapitre regroupe les deux preuves majeures de la nature ondulatoire de la lumière : la **diffraction** (la lumière contourne les obstacles) et les **interférences** (elle produit des franges claires et sombres). Le BAC y pose des calculs d’angle de diffraction ($\sin i = \lambda/a$), l’exploitation d’une figure de Young ($e = \lambda D/a$) et des questions de rédaction sur la nature de la lumière. C’est aussi le chapitre de l’optique instrumentale : lunettes, microscopes et télescopes sont limités par la diffraction.
 
+:::
+
 ## La diffraction
 
 :::definition Diffraction

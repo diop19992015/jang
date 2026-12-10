@@ -18,8 +18,8 @@ Soit $f(x) = x^2 - 1$. Que vaut $f([-2\,;\,3])$, l’image directe de $[-2\,;\,3
 
 Soit $f(x) = x^2 - 1$. Que vaut $f^{-1}([0\,;\,3])$, l’image réciproque de $[0\,;\,3]$ ?
 
-- [ ] $[1\,;\,2]$
 - [x] $[-2\,;\,-1] \cup [1\,;\,2]$
+- [ ] $[1\,;\,2]$
 - [ ] $[0\,;\,2]$
 - [ ] $]-\infty\,;\,-1] \cup [1\,;\,+\infty[$
 
@@ -30,8 +30,8 @@ Soit $f(x) = x^2 - 1$. Que vaut $f^{-1}([0\,;\,3])$, l’image réciproque de $[
 Quelle est la période fondamentale de $g(x) = \cos(2x)$ ?
 
 - [ ] $2\pi$
-- [x] $\pi$
 - [ ] $4\pi$
+- [x] $\pi$
 - [ ] $\dfrac{\pi}{2}$
 
 > $\cos(2(x + \pi)) = \cos(2x + 2\pi) = \cos(2x)$ : la période est $\pi$. En général, si $T$ est la période de $\cos x$ alors $T/2$ est celle de $\cos(2x)$.
@@ -41,8 +41,8 @@ Quelle est la période fondamentale de $g(x) = \cos(2x)$ ?
 $f(x) = x^3 + x$ est définie sur $\mathbb{R}$. Que peut-on en dire ?
 
 - [ ] $f$ est paire
-- [x] $f$ est impaire
 - [ ] $f$ n’est ni paire ni impaire
 - [ ] On ne peut pas conclure sans étudier les variations
+- [x] $f$ est impaire
 
 > Le domaine $\mathbb{R}$ est symétrique, et $f(-x) = (-x)^3 + (-x) = -(x^3 + x) = -f(x)$ : la fonction est impaire, sa courbe est symétrique par rapport à l’origine.

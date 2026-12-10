@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Sommes-nous responsables de ce que fait notre inconscient ?
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Définis « inconscient » (Freud : désirs refoulés) et « responsabilité » (pouvoir répondre de ses actes).
   - Thèse : la conscience règle l’action et la responsabilité (Descartes, Kant). Antithèse : l’inconscient échappe à la volonté (Freud).

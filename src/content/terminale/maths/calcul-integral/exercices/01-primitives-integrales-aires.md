@@ -40,7 +40,7 @@ Une primitive est $F(x) = x^4 + 2x$ (on peut ajouter une constante $k$).
 *b.* $g(x) = \dfrac{3}{x} = 3 \times \dfrac{1}{x}$ sur $]0\,;\,+\infty[$ :
 
 $$
-G(x) = 3\,ln(x) + k \quad (\text{sur } ]0\,;\,+\infty[, \|x\| = x).
+G(x) = 3\,\ln(x) + k \quad (\text{sur } ]0\,;\,+\infty[, \vert x\vert = x).
 $$
 
 *c.* $h(x) = e^{2x}$ : avec la règle $\displaystyle\int e^{ax}dx = \frac{1}{a}e^{ax}$ ($a = 2$) :
@@ -67,10 +67,10 @@ $$
 \Big[x^3 + x\Big]_0^2 = (2^3 + 2) - (0^3 + 0) = 8 + 2 = 10.
 $$
 
-*b.* $\displaystyle\int_1^4 \left(2x + \frac{1}{x}\right)dx$ : une primitive est $x^2 + ln(x)$ (car $x > 0$ sur $[1\,;\,4]$) :
+*b.* $\displaystyle\int_1^4 \left(2x + \frac{1}{x}\right)dx$ : une primitive est $x^2 + \ln(x)$ (car $x > 0$ sur $[1\,;\,4]$) :
 
 $$
-\Big[x^2 + ln\,x\Big]_1^4 = (16 + ln\,4) - (1 + ln\,1) = 16 + ln\,4 - 1 - 0 = 15 + ln\,4.
+\Big[x^2 + \ln\,x\Big]_1^4 = (16 + \ln\,4) - (1 + \ln\,1) = 16 + \ln\,4 - 1 - 0 = 15 + \ln\,4.
 $$
 
 *c.* $\displaystyle\int_0^1 (e^x - 1)\,dx$ : une primitive est $e^x - x$ :

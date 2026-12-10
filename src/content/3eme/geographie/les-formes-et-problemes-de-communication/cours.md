@@ -86,7 +86,7 @@ Un port ne fonctionne pas seul : sans **routes et voies ferrées** pour achemine
 :::definition Aéroport
 Ensemble des installations permettant l'**accueil des avions** et des passagers : pistes, terminaux, tour de contrôle, fret. Les aéroports internationaux assurent les liaisons intercontinentales.
 
-Le Sénégal est desservi par l'**aéroport international Blaise Diagne (AIBD)**, ouvert en **décembre 2017** à **Ndiass**, à environ 47 km au sud-est de Dakar. Il a remplacé l'ancien aéroport de Dakar-Yoff (Léopold Sédar Senghor) et porte le nom du premier député africain de l'histoire. Il reçoit les vols en provenance d'Europe, d'Afrique, du Moyen-Orient et d'Amérique, et assure le **fret** (notamment les produits maraîchers exportés vers l'Europe). Le Sénégal dispose aussi d'aéroports régionaux : **Saint-Louis, Ziguinchor, Kaolack, Cap Skirring, Kédougou, Matam**.
+Le Sénégal est desservi par l'**aéroport international Blaise Diagne (AIBD)**, ouvert en **décembre 2017** à **Ndiass**, à environ 47 km au sud-est de Dakar. Il a remplacé l'ancien aéroport de Dakar-Yoff (Léopold Sédar Senghor) et porte le nom du premier député noir africain élu à la Chambre française (1914). Il reçoit les vols en provenance d'Europe, d'Afrique, du Moyen-Orient et d'Amérique, et assure le **fret** (notamment les produits maraîchers exportés vers l'Europe). Le Sénégal dispose aussi d'aéroports régionaux : **Saint-Louis, Ziguinchor, Kaolack, Cap Skirring, Kédougou, Matam**.
 :::
 
 :::remarque Aérien et exportations

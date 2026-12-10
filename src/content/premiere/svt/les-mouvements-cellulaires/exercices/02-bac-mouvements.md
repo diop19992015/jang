@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Déplacement cellulaire et interprétation d’un film
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : calculez les vitesses avant de comparer.
   - Document 2 : identifiez la phase par la forme du prolongement, pas par le sens du mouvement.

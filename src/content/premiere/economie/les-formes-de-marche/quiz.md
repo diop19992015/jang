@@ -18,8 +18,8 @@ Quelle est la première caractéristique de la concurrence pure et parfaite ?
 
 Que signifie le fait qu’un vendeur soit « prix-taker » ?
 
-- [ ] Il choisit librement son prix
 - [x] Il subit le prix fixé par le marché, il ne peut pas l’influencer
+- [ ] Il choisit librement son prix
 - [ ] Il pratique toujours le prix le plus élevé
 - [ ] Il vend uniquement à l’exportation
 
@@ -30,9 +30,9 @@ Que signifie le fait qu’un vendeur soit « prix-taker » ?
 Dans un marché de Stackelberg, qui fixe sa quantité en premier ?
 
 - [ ] Le suiveur, qui donne le ton
-- [x] Le leader, puis le suiveur ajuste sa quantité en réaction
 - [ ] Les deux en même temps, sans se concerter
 - [ ] L’État, qui régule les quantités
+- [x] Le leader, puis le suiveur ajuste sa quantité en réaction
 
 > Le modèle de Stackelberg décrit un **duopole séquentiel** : le **leader** engage d’abord sa quantité en prévoyant la réaction du **suiveur**, qui ajuste ensuite. Le leader obtient en général un profit supérieur — l’initiative est rémunérée.
 
@@ -41,8 +41,8 @@ Dans un marché de Stackelberg, qui fixe sa quantité en premier ?
 Pourquoi le profit d’un monopole peut-il durer dans le temps ?
 
 - [ ] Parce que l’État lui garantit toujours un prix élevé
-- [x] Parce que des barrières empêchent l’entrée de nouveaux vendeurs
 - [ ] Parce que les acheteurs refusent d’acheter ailleurs
 - [ ] Parce que ses coûts sont forcément nuls
+- [x] Parce que des barrières empêchent l’entrée de nouveaux vendeurs
 
 > Un profit durable suppose qu’aucun concurrent ne peut entrer sur le marché : ressource contrôlée, monopole naturel, brevet, concession d’État ou barrière réglementaire. Sans ces barrières, l’entrée de nouveaux vendeurs ferait baisser le prix et éroderait le profit, comme en concurrence pure et parfaite.

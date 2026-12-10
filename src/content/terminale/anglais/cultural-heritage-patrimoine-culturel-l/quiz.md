@@ -20,8 +20,8 @@ Dans « The griot ______ father died kept the story », quel mot convient ?
 
 - [ ] who
 - [ ] which
-- [x] whose
 - [ ] where
+- [x] whose
 
 > **Whose** exprime la possession (« dont ») : *the griot **whose** father died* = le griot **dont** le père est mort. *Who* est sujet/COD, *which* pour les choses, *where* pour un lieu.
 

@@ -8,9 +8,9 @@ demo: false
 Qu'est-ce qu'une ressource **renouvelable** ?
 
 - [ ] Une ressource qui n'est jamais limitée en quantité
-- [x] Une ressource qui se reconstitue naturellement à l'échelle humaine si on ne l'exploite pas trop vite
 - [ ] Une ressource que l'on peut recycler à l'infini
 - [ ] Une ressource utilisée uniquement pour la production d'énergie
+- [x] Une ressource qui se reconstitue naturellement à l'échelle humaine si on ne l'exploite pas trop vite
 
 > Le corrigé insiste sur la condition : « si on ne les exploite pas trop vite ». Le pétrole, le charbon et les minerais sont non renouvelables ; l'eau, les forêts et les poissons sont renouvelables — mais peuvent être surexploités.
 
@@ -18,8 +18,8 @@ Qu'est-ce qu'une ressource **renouvelable** ?
 
 Parmi ces causes de la surexploitation, laquelle est de nature **économique** ?
 
-- [x] L'industrialisation, la société de consommation et la recherche du profit
 - [ ] L'augmentation de la population mondiale
+- [x] L'industrialisation, la société de consommation et la recherche du profit
 - [ ] Le réchauffement climatique
 - [ ] Le manque d'information des consommateurs
 
@@ -29,8 +29,8 @@ Parmi ces causes de la surexploitation, laquelle est de nature **économique** ?
 
 Quel est le rôle principal des flux d'informations selon la dissertation du sujet ?
 
-- [ ] Ils remplacent totalement le commerce international.
 - [x] Ils abolissent les distances et font du monde un « village planétaire », moteur de la mondialisation.
+- [ ] Ils remplacent totalement le commerce international.
 - [ ] Ils réduisent automatiquement les inégalités entre pays.
 - [ ] Ils suppriment le besoin d'aller à l'école.
 
@@ -40,8 +40,8 @@ Quel est le rôle principal des flux d'informations selon la dissertation du suj
 
 Parmi ces deux problèmes, lequel est de nature **culturelle** ?
 
-- [ ] La fracture numérique
 - [x] L'uniformisation des cultures et la désinformation
+- [ ] La fracture numérique
 - [ ] Le chômage des jeunes diplômés
 - [ ] La hausse du prix du poisson
 

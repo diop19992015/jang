@@ -2,7 +2,6 @@
 titre: Sujet type BAC — pH, indicateurs et dosage acido-basique
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - pH < 7 acide, = 7 neutre, > 7 basique ; chaque unité de pH = facteur 10 sur [H3O+].
   - Dosage : équation équilibrée → n = c × V (litres) → rapport 1:1 → c1 = c2V2/V1.

@@ -9,7 +9,7 @@ statut: publie
 objectifs:
   - Décrire la contribution du Sénégal en arrière : ressources et main-d’œuvre
   - Expliquer l’engagement des tirailleurs sénégalais sur le front
-  - Analyser le rôle de Blaise Diagne et du front politique de 1917 à 1921
+  - Analyser le rôle de Blaise Diagne et du front politique de 1914 à 1919
   - Apprécier la participation du Sénégal à la Première Guerre mondiale
 partie: Le Sénégal de 1914 à 1945
 source: https://samacours.com/programmes/premiere/histoire

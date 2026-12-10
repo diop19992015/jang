@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Évolution des prix et pouvoir d’achat des ménages
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Commence par définir les notions demandées avant tout calcul.
   - Distingue bien inflation, désinflation et déflation.

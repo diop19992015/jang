@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Sondage et loi binomiale
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Vérifie les conditions d'application de la loi binomiale : n répétitions, deux issues, p constant, indépendance.
   - P(X ≥ 1) se calcule toujours par le complémentaire 1 − P(X = 0).

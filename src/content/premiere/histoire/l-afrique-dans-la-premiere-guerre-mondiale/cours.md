@@ -106,7 +106,7 @@ Les tirailleurs ne sont pas de simples **porteurs** : ce sont des **combattants*
 :::
 
 :::remarque Le paradoxe africain
-L’Afrique finance la guerre de ses **hommes** et de ses **richesses**, mais n’en tire aucun **droit** : après 1918, les empires européens se partagent les colonies allemandes en **mandats** de la SDN, sans donner la parole aux Africains. Ce décalage explique le tournant des années 1920 : le **congrès des tirailleurs de Dakar (1921)** et la création de l’**église kimbanguiste** (1921) ouvrent le temps des revendications.
+L’Afrique finance la guerre de ses **hommes** et de ses **richesses**, mais n’en tire aucun **droit** : après 1918, les empires européens se partagent les colonies allemandes en **mandats** de la SDN, sans donner la parole aux Africains. Ce décalage explique le tournant des années 1920 : le **congrès panafricain** de Paris (1919), présidé par le député sénégalais Blaise Diagne, et la naissance de l’**Église kimbanguiste** au Congo belge (1921) ouvrent le temps des revendications.
 :::
 
 ## IV. Les conséquences de la guerre pour l’Afrique
@@ -117,7 +117,7 @@ L’Afrique finance la guerre de ses **hommes** et de ses **richesses**, mais n�
 | **Territoriale** | colonies allemandes transformées en **mandats** de la SDN (Togo, Cameroun, Tanzanie, Namibie) |
 | **Économique** | endettement, inflation, travail forcé intensifié pour rembourser la guerre |
 | **Humaine** | pertes de soldats et de porteurs ; épidémies (grippe espagnole, 1918-1919) |
-| **Politique** | premières revendications : congrès des tirailleurs (**Dakar, 1921**), élites éduquées à Paris |
+| **Politique** | premières revendications : congrès panafricain de Paris (**1919**), élites éduquées à Paris |
 | **Idéologique** | idées de **liberté** et d’**égalité** rapportées du front : base du nationalisme |
 :::
 
@@ -131,4 +131,4 @@ En **1919-1920**, le **Togo** et le **Cameroun** sont confiés à la France et �
 - **Campagnes** : Togo (1914), Cameroun (1916), Namibie (1915), Afrique orientale (novembre **1918**).
 - **Hommes** : ~**130 000 tirailleurs sénégalais**, ~100 000 porteurs, des **porteuses** au premier rang.
 - **Ressources** : or, diamants, caoutchouc, coton, denrées — travaux forcés et prestations.
-- **Conséquences** : **mandats** de la SDN, travail forcé, premières revendications (**Dakar, 1921**) — l’amorce du nationalisme qui mène à **1960**.
+- **Conséquences** : **mandats** de la SDN, travail forcé, premières revendications (congrès panafricain, **1919**) — l’amorce du nationalisme qui mène à **1960**.

@@ -1,9 +1,8 @@
 ---
-titre: "BAC — Les eaux marines : analyse de documents"
+titre: "Sujet type BAC — Les eaux marines : analyse de documents"
 description: Sujet d’examen — analyse de tableau et de schéma sur la composition et les mouvements de la mer.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifie la nature, la date et l’échelle de chaque document avant de le commenter.
   - Explique toujours les chiffres relevés par une cause (évaporation, vents, Lune).
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** Tableau de mesures :
 

@@ -2,7 +2,6 @@
 titre: Type BFEM — La crise des années 30
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Souligne dans le document les dates, les chiffres et les mesures citées.
   - Pour la question « origines », distingue causes profondes et déclencheur (29 octobre 1929).

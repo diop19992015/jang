@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Étude d'une fonction rationnelle et trigonométrie
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Commence par écrire f(x) = 2 + 5/(x−1) : asymptotes et signe se lisent alors presque immédiatement.
   - Le signe de f′ ne dépend que du numérateur car (x−1)² > 0.

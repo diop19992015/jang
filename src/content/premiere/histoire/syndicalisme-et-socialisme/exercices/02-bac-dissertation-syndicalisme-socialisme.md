@@ -1,8 +1,7 @@
 ---
-titre: "BAC — Syndicalisme et socialisme : dissertation"
+titre: "Sujet type BAC — Syndicalisme et socialisme : dissertation"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Introduis les deux termes du sujet : syndicalisme ET socialisme.
   - Plan en trois parties : origines, doctrines et organisations, formes d’action.
@@ -11,7 +10,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Sujet :**
 

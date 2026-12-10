@@ -7,8 +7,8 @@ demo: false
 
 En quelle année et sous quelle forme paraît le *Discours de la méthode* ?
 
-- [ ] 1641, traité théologique
 - [x] 1637, récit méthodologique en six parties, préface de trois traités scientifiques
+- [ ] 1641, traité théologique
 - [ ] 1596, recueil de lettres
 - [ ] 1665, commentaire des *Méditations*
 
@@ -30,9 +30,9 @@ Quelles sont les quatre règles de la méthode ?
 Que prouve exactement le cogito ?
 
 - [ ] L’existence du monde extérieur
-- [x] L’existence du sujet pensant : même si tout m’illusionne, celui qui doute existe en pensant
 - [ ] L’existence de Dieu d’abord
 - [ ] La vérité de tous mes sens
+- [x] L’existence du sujet pensant : même si tout m’illusionne, celui qui doute existe en pensant
 
 > « Je pense, donc je suis » (Partie IV) fonde la **première certitude** : nier le cogito, c’est le présupposer (on ne peut pas penser sans être). Mais il ne prouve que le **sujet** — c’est pourquoi Descartes doit ensuite démontrer le Dieu véridique pour garantir que nos idées claires correspondent au réel.
 

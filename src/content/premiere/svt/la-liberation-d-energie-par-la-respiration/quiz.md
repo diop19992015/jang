@@ -18,8 +18,8 @@ Où se déroule la glycolyse ?
 
 Quel est le rôle du dioxygène dans la respiration cellulaire ?
 
-- [ ] Il sert de substrat à la glycolyse
 - [x] Il termine la chaîne respiratoire et forme l’eau
+- [ ] Il sert de substrat à la glycolyse
 - [ ] Il dégrade le glucose directement en CO₂
 - [ ] Il entre dans le cycle de Krebs
 
@@ -41,8 +41,8 @@ Des cellules respirent des lipides : que vaut le quotient respiratoire ?
 Que devient l’énergie libérée par la respiration ?
 
 - [ ] Elle disparaît totalement
-- [x] Une partie est stockée en ATP, une autre part en chaleur et en travail
 - [ ] Elle est intégralement stockée dans l’ADN
+- [x] Une partie est stockée en ATP, une autre part en chaleur et en travail
 - [ ] Elle sert uniquement à fabriquer du CO₂
 
 > L’énergie du glucose est répartie entre **ATP** (énergie mobile utilisée pour les travaux), **chaleur** (thermorégulation à 37 °C) et **travail mécanique** (contraction musculaire). Une partie importante part en chaleur.

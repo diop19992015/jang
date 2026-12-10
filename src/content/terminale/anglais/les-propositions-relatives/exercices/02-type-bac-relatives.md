@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Les propositions relatives en contexte
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Pour le texte à trous, repère d’abord l’antécédent et la fonction du relatif.
   - Dans les transformations, supprime le pronom sujet ou COD de la 2e phrase puis relie par un relatif.

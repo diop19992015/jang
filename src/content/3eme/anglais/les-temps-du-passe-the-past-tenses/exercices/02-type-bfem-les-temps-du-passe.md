@@ -2,7 +2,6 @@
 titre: Type BFEM — Les temps du passé
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Dans un récit, repère d’abord les marqueurs temporels (yesterday, while, ago).
   - Action longue → prétérit continu ; action brève qui l’interrompt → prétérit simple.

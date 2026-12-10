@@ -2,7 +2,6 @@
 titre: Sujet type BAC — L’économie et ses relations avec les autres disciplines
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Pour chaque science : apport précis + exemple.
   - Distingue bien comptabilité et statistique dans la partie techniques.

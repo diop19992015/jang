@@ -68,14 +68,14 @@ PET (teréphtalique + glycol), nylon 6,6 (adipique + diamine) : polyesters et po
 ## Méthode express
 
 1. **Identifier** : $-COOH$ = acide carboxylique (suffixe -oïque) ; $-COOR'$ = ester ; $-CONH_2$ = amide ; $-COCl$ = chlorure d’acyle.
-2. **pH** : $[H^+] \\approx \\sqrt{K_aC_0}$, $pH = -\\log[H^+]$.
-3. **Test** : bicarbonate → $CO_2\\uparrow$ = acide carboxylique.
+2. **pH** : $[H^+] \approx \sqrt{K_aC_0}$, $pH = -\log[H^+]$.
+3. **Test** : bicarbonate → $CO_2\uparrow$ = acide carboxylique.
 4. **Choisir la réaction** : estérification (réversible) pour préparer l’ester ; saponification ($NaOH$, totale) pour le détruire et obtenir le sel.
 5. **Réactivité** : acyle > anhydride > ester > amide ; le chlorure d’acyle accède à tous les dérivés.
 6. **Polymère** : repérer diacide + diol → polyester ; diacide + diamine → polyamide ; l’eau est éliminée (condensation).
 
 :::erreur Les erreurs qui coûtent des points
-1. Écrire $\\rightleftharpoons$ pour la saponification (elle est **irréversible** : $\\rightarrow$).
+1. Écrire $\rightleftharpoons$ pour la saponification (elle est **irréversible** : $\rightarrow$).
 2. Confondre estérification et saponification (sens et conditions inverses).
 3. Oublier l’eau dans les équations d’estérification et de polycondensation.
 4. Appeler « acide acétique » un acide quand la question exige « éthanoïque ».
@@ -88,7 +88,7 @@ PET (teréphtalique + glycol), nylon 6,6 (adipique + diamine) : polyesters et po
 - **Acide faible / $K_a$ / $pK_a$** : degré d’ionisation.
 - **Sel carboxylate ($RCOO^-Na^+$)** : forme déprotonée, soluble, des savons.
 - **Chlorure d’acyle / anhydride / ester / amide** : dérivés du $-COOH$.
-- **Estérification** : acide + alcool $\\rightleftharpoons$ ester + eau (réversible).
+- **Estérification** : acide + alcool $\rightleftharpoons$ ester + eau (réversible).
 - **Saponification** : ester + soude → savon + alcool (irréversible).
 - **Amide / liaison peptidique** : fonction $-CONH-$ des protéines.
 - **Polycondensation** : polymérisation avec élimination d’une petite molécule ($H_2O$).

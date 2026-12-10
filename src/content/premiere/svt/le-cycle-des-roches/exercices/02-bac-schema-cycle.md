@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Schéma de cycle des roches à compléter
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : identifiez les trois familles avant de nommer les flèches.
   - Document 2 : utilisez les observations pour dater l’ordre des événements.

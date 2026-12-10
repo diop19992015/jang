@@ -53,7 +53,7 @@ La transcriptase inverse commet des **erreurs** : le VIH mute en permanence, ce 
 
 :::formule Ce que l’on mesure
 $$
-\text{charge virale (copies d'ARN/mL)} \quad \text{et} \quad \text{lymphocytes CD4 (/mm^3, norme } 500\text{–}1500)
+\text{charge virale (copies d'ARN/mL)} \quad \text{et} \quad \text{lymphocytes CD4 (par mm}^3\text{, norme } 500\text{–}1500)
 $$
 - **Charge virale qui monte + CD4 qui chutent** = progression vers le SIDA.
 - **Traitement efficace** : charge virale **indétectable** + CD4 qui remontent.

@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Suites, somme et intérêts composés
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Pour $(u_n)$, calcule $u_{n+1} - u_n$ : si c’est une constante, c’est une suite arithmétique.
   - La somme $u_0 + \dots + u_{n-1}$ comporte exactement $n$ termes.

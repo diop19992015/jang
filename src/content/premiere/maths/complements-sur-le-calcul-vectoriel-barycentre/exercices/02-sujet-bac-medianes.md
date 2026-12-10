@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Centre de gravité et médianes
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Le milieu de [BC] est la moyenne des coordonnées de B et C.
   - Le centre de gravité est le barycentre de poids (1 ; 1 ; 1) : somme = 3.

@@ -1,9 +1,8 @@
 ---
-titre: "BAC — L’érosion : analyse de documents"
+titre: "Sujet type BAC — L’érosion : analyse de documents"
 description: Sujet d’examen — analyse de photographies et de bilan d’érosion au Sénégal.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifie l’agent avant de nommer la forme : c’est la moitié des points.
   - Sur une photo : décris d’abord, interprète ensuite.
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** Photographie aérienne de dunes en croissant (barchans) dans le Ferlo, avec des pistes et des troupeaux en train de traverser.
 

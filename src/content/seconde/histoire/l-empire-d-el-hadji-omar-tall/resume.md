@@ -34,6 +34,8 @@ demo: false
 :::formule L’héritage
 États **toucouleurs** après 1864 · expansion de la confrérie **tidjane** · essor des écoles et de l’écriture · le **jihad** comme modèle de création d’État en Afrique de l’Ouest · lien avec la conquête coloniale du Sénégal.
 
+:::
+
 ## Méthode express
 
 1. **Situer** : 1797-1864, Fouta Toro, Soudan occidental.

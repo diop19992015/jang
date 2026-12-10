@@ -11,7 +11,7 @@
 
 :::formule Règles de nommage
 - Préfixe du groupement + **-amine** : éthylamine, phénylamine, diméthylamine.
-- IUPAC : suffixe **-amine** sur la chaîne principale : méthane**amine**, propane-2**-amine**.
+- IUPAC : suffixe **-amine** sur la chaîne principale : méthane**amine**, **propane-2-amine**.
 - Position obligatoire si la chaîne a plus de 2 carbones.
 :::
 

@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Réplication et synthèse des protéines
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : dans chaque molécule fille, repérez le brin ancien et le brin neuf.
   - Document 2 : appliquez la règle de complémentarité ADN → ARNm, puis le code génétique.

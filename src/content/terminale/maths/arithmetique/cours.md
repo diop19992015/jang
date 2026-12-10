@@ -74,7 +74,7 @@ Justification : si $n = a \times b$ avec $a \leq b$, alors $a^2 \leq a \times b 
 :::
 
 :::exemple $97$ est-il premier ?
-$\sqrt{97} \approx 8{,}8$. On teste $2$ (97 impair), $3$ (somme des chiffres $=17$, pas divisible par $3$), $5$ (ne finit pas par $0$ ou $5$), $7$ ($97 = 7 \times 13 + 6$). Aucun diviseur : $97$ est premier.
+$\sqrt{97} \approx 9{,}8$ : il suffit de tester les nombres premiers inférieurs ou égaux à $9$. On teste $2$ (97 impair), $3$ (somme des chiffres $=17$, pas divisible par $3$), $5$ (ne finit pas par $0$ ou $5$), $7$ ($97 = 7 \times 13 + 6$). Aucun diviseur : $97$ est premier.
 :::
 
 ## PGCD et PPCM

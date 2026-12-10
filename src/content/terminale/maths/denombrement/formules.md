@@ -70,7 +70,7 @@ $$
 $$
 
 $$
-\text{exactly one of three} = \mathrm{card}(A \cup B \cup C) - \mathrm{card}(\text{au moins deux})
+\text{exactement un des trois} = \mathrm{card}(A \cup B \cup C) - \mathrm{card}(\text{au moins deux})
 $$
 :::
 

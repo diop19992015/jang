@@ -151,7 +151,7 @@ Un plastique « biodégradable » n’est dégradable que dans certaines conditi
 :::exemple Trois lectures rapides
 - $\left[-\mathrm{CH_2}-\mathrm{CH}(\mathrm{CH_3})-\right]_n$ : l’unité vient du propène $\mathrm{CH_2{=}CH{-}CH_3}$ → polypropylène.
 - $\left[-\mathrm{O{-}(CH_2)_2{-}O{-}CO{-}C_6H_4{-}CO}-\right]_n$ : issue d’un diol et d’un diacide, sans double liaison $\mathrm{C{=}C}$ → polycondensation, polyester (PET).
-- $\left[-\mathrm{NH{-}(CH_2)_6{-}NH{-}CO{-}(CH_2)_4{-}CO}-\right]_n$ : liaison amide $\mathrm{-CO{-}NH{-}$ → polyamide (nylon), formé par condensation.
+- $\left[-\mathrm{NH{-}(CH_2)_6{-}NH{-}CO{-}(CH_2)_4{-}CO}-\right]_n$ : liaison amide $\mathrm{-CO{-}NH{-}}$ → polyamide (nylon), formé par condensation.
 :::
 
 :::piege Le nombre de carbone des unités

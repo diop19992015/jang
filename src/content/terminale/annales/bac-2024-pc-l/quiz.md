@@ -18,9 +18,9 @@ Dans l'exercice 1 sur la géothermie, quelle affirmation explique le mieux pourq
 
 Quelle est la réaction utilisée pour préparer un savon à partir d'un ester ?
 
+- [x] La saponification avec une base forte
 - [ ] L'estérification avec un acide carboxylique
 - [ ] La neutralisation d'un alcool par un acide
-- [x] La saponification avec une base forte
 - [ ] La polymérisation du propène
 
 > Le complément officiel de la question 2.2 indique « saponification » et « base forte » : un ester chauffé en milieu basique donne un savon (sel d'acide gras) et un alcool. L'estérification est la réaction inverse (acide + alcool → ester), et la polymérisation concerne les macromolécules.
@@ -30,9 +30,9 @@ Quelle est la réaction utilisée pour préparer un savon à partir d'un ester ?
 Une école possède 18 lampes LED de 13 W allumées 120 heures par mois. Quelle énergie consomment-elles sur un mois ?
 
 - [ ] 2,81 kWh
-- [x] 28,1 kWh
 - [ ] 216 kWh
 - [ ] 281 kWh
+- [x] 28,1 kWh
 
 > On calcule $E = P \times t = 18 \times 13\ \text{W} \times 120\ \text{h} = 28\,080\ \text{Wh} = 28,1\ \text{kWh}$, valeur du corrigé officiel (question 3.2). 216 kWh est le résultat pour les lampes à incandescence de 100 W ; 2,81 et 281 kWh viennent d'erreurs de conversion Wh → kWh.
 
@@ -42,7 +42,7 @@ Un polymère de polypropylène a un degré de polymérisation $n = 2000$ et son 
 
 - [ ] 42 kg/mol
 - [ ] 2000 g/mol
-- [x] 84 kg/mol
 - [ ] 8400 g/mol
+- [x] 84 kg/mol
 
 > Le corrigé officiel applique $M_p = n \times M_m = 2000 \times 42 = 84\,000$ g/mol, soit **84 kg/mol**. Les autres réponses oublient soit le degré de polymérisation, soit la conversion g/mol → kg/mol.

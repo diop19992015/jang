@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Mouvements et vitesse
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Convertis toutes les durées en secondes et les distances en mètres avant de calculer.
   - v = d/Δt ; d = v·Δt ; 1 km/h = 1/3,6 m/s.

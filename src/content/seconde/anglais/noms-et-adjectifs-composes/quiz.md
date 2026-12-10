@@ -8,9 +8,9 @@ demo: false
 Quel est le pluriel correct de *brother-in-law* ?
 
 - [ ] *brothers-in-laws*
-- [x] *brothers-in-law*
 - [ ] *brother-in-laws*
 - [ ] *brothers-ins-law*
+- [x] *brothers-in-law*
 
 > Dans un composé avec préposition en fin (*-in-law*), le pluriel se fait sur le **premier élément** : ***brothers**-in-law*. La règle « pluriel sur le 2ᵉ » ne s’applique pas ici — c’est le cas particulaire à connaître.
 
@@ -30,9 +30,9 @@ Quel est le pluriel correct de *brother-in-law* ?
 « They live in a four-……… house near the market. »
 
 - [ ] *years*
-- [x] *year*
 - [ ] *year’s*
 - [ ] *years’*
+- [x] *year*
 
 > Dans un adjectif composé **nombre + nom**, le nom reste au **singulier** : ***four-year-old***. Dès qu’il est devant un nom, il n’y a jamais de *-s* : *a four-year-old boy* (et non *four-years*).
 
@@ -40,8 +40,8 @@ Quel est le pluriel correct de *brother-in-law* ?
 
 Quelle phrase est correcte ?
 
-- [ ] *We grew vegetables in the green house.*
 - [x] *We grew vegetables in the greenhouse.*
+- [ ] *We grew vegetables in the green house.*
 - [ ] *We grew vegetables in the greenhouses green.*
 - [ ] *We grew vegetables in green-house.*
 

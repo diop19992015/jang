@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Travail et puissance
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Classe d’abord chaque travail (moteur, résistant, nul) avant de calculer.
   - Pour le poids : W_P = −mgΔz, avec Δz = z_finale − z_initiale.

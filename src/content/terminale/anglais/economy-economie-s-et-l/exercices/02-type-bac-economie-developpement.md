@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Poverty, development and environment
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Traduis d’abord les phrases de grammaire en repérant le temps puis la structure (passif, modal, conditionnelle).
   - Dans l’expression écrite, applique le plan introduction → causes → solutions → conclusion.

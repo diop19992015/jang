@@ -19,8 +19,8 @@ Quelle phrase est correcte ?
 « I ……… (go) to the beach last Sunday, but it rained. » (regret)
 
 - [ ] *would rather go*
-- [x] *would rather have gone*
 - [ ] *would rather went*
+- [x] *would rather have gone*
 - [ ] *would rather have went*
 
 > L’idée de **regret** (« j’aurais préféré, mais ce n’est pas fait ») impose ***would rather have + participe passé*** : *have **gone***. *Went* n’est pas un participe passé — d’où l’erreur fréquente *have went*.
@@ -30,8 +30,8 @@ Quelle phrase est correcte ?
 « Would you rather ……… tea or coffee ? »
 
 - [ ] *having*
-- [x] *have*
 - [ ] *to have*
+- [x] *have*
 - [ ] *drinking*
 
 > Après *would rather*, on met toujours la **base verbale** : ***have***, jamais *to have* ni *having*. C’est la même règle que pour les autres modaux (*would, could, should*).
@@ -41,8 +41,8 @@ Quelle phrase est correcte ?
 « I prefer listening to music ……… watching television. »
 
 - [ ] *than*
-- [x] *to*
 - [ ] *from*
 - [ ] *over*
+- [x] *to*
 
 > *Prefer A **to** B* est la construction figée : la préposition après *prefer* est **to**, jamais *than* (que l’on utilise avec *would rather… than* : *I would rather listen than watch*).

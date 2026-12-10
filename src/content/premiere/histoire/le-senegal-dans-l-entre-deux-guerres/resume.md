@@ -16,56 +16,55 @@ objectifs:
 :::formule Les trois évolutions
 | Axe | Repères |
 | --- | --- |
-| **Politique** | conseil représentatif (**1920**, élu 1925), congrès des tirailleurs (**1921**), Blaise Diagne, Lamine Guèye (maire 1931, SFIO 1938) |
-| **Sociale** | urbanisation de **Dakar**, **École William Ponty**, anciens **tirailleurs**, **mouridisme** (Touba) |
-| **Économique** | **arachide** (~80 % des exportations), chemin de fer, **crise de 1929**, **Codis** (1936) |
+| **Politique** | loi Diagne (**1916**), Conseil colonial (**1920**), Blaise Diagne (sous-secrétaire d’État 1931-1932), Galandou Diouf (1934), Lamine Guèye (SFIO, 1938) |
+| **Sociale** | urbanisation de **Dakar**, **École William Ponty**, anciens **tirailleurs**, **mouridisme** (Touba), **tidjaniya** (Tivaouane) |
+| **Économique** | **arachide** (environ 80 % des exportations), chemin de fer Thiès-Kayes (1923), **crise des années 1930** |
 :::
 
-:::formule La chronologie 1918-1939
+:::formule La chronologie clé
 | Date | Événement |
 | --- | --- |
-| **1920** | création du **conseil représentatif** |
-| **1921** | **congrès des tirailleurs** à Dakar |
-| **1925** | le conseil devient **élu** |
-| **1927** | mort de **Cheikh Ahmadou Bamba** |
-| **1931** | **Lamine Guèye**, maire de Dakar |
-| **~1930** | prix de l’arachide **divisé par deux** |
-| **1936** | **Front populaire** ; création du **Codis** |
-| **1938** | création de la **SFIO sénégalaise** |
+| **1916** | loi Diagne : citoyenneté des originaires des Quatre Communes |
+| **1919** | congrès panafricain de Paris, présidé par Blaise Diagne |
+| **1920** | création du **Conseil colonial** |
+| **1923** | achèvement du chemin de fer **Thiès-Kayes** |
+| **1931-1932** | **Blaise Diagne**, sous-secrétaire d’État aux Colonies |
+| **1933** | protection douanière de l’arachide coloniale |
+| **1934** | **Galandou Diouf** député |
+| **1937** | droit syndical (Front populaire) |
+| **1938** | fédération sénégalaise de la **SFIO** (Lamine Guèye) ; grève de **Thiès** |
 :::
 
-:::formule Les acteurs clés
-**Blaise Diagne** (député, secrétaire d’État 1931) · **Lamine Guèye** (maire de Dakar, SFIO 1938, loi de 1946) · **Cheikh Anta Diop** (député 1946) · **École William Ponty** (formation des élites).
+:::formule Les acteurs
+**Blaise Diagne** (député 1914-1934, sous-secrétaire d’État 1931-1932) · **Galandou Diouf** (député 1934-1941) · **Lamine Guèye** (maire de Saint-Louis en 1925, SFIO 1938) · **Cheikh Ahmadou Bamba** (mouridisme, mort en 1927) · **El Hadji Malick Sy** (tidjaniya, mort en 1922) · **École William Ponty** (formation des élites).
 :::
 
-:::formule Le mouridisme
-Ordre fondé par **Cheikh Ahmadou Bamba** (mort 1927) · **Touba** : ville sainte · disciples : agriculteurs de l’**arachide** · religion + économie + encadrement social : une force majeure de la période.
+:::formule Le bilan
+Un pays qui se **modernise** (villes, école, chemin de fer, partis) **sans gagner l’égalité** : citoyens des Quatre Communes d’un côté, sujets soumis à l’indigénat de l’autre → loi Lamine Guèye (**1946**), indépendance (**1960**).
 :::
 
 ## Méthode express
 
-1. Structure ta réponse selon les **trois objectifs** : politique, sociale, économique.
-2. **Politique** : conseil représentatif (1920-1925), congrès de 1921, Diagne, Guèye.
-3. **Sociale** : Dakar, William Ponty, tirailleurs, mouridisme.
-4. **Économique** : arachide, chemin de fer, crise de 1929, Codis (1936).
-5. Conclus : modernisation **sans droits** → 1946, 1960.
+1. Annonce les **trois évolutions** : politique, sociale, économique.
+2. **Politique** : citoyens et sujets, Conseil colonial (1920), Diagne, Diouf, Guèye.
+3. **Sociale** : Dakar, William Ponty, tirailleurs, confréries.
+4. **Économique** : arachide, chemin de fer, crise des années 1930, réponses de l’administration.
+5. Conclus par les **limites** : modernisation sans droits.
 
 :::erreur Les erreurs qui coûtent des points
-1. Oublier un des **trois axes** du programme.
-2. Confondre **conseil représentatif** (1920) et Assemblée territoriale (1945).
-3. Dater la **loi Lamine Guèye** d’avant 1946 (c’est **avril 1946**).
-4. Présenter l’économie **sans** la crise de 1929 ni le **Codis** (1936).
-5. Négliger le **mouridisme** comme force sociale.
+1. Oublier l’un des **trois axes** imposés par le programme.
+2. Confondre le **Conseil colonial** (1920) et l’Assemblée territoriale (1952).
+3. Oublier la distinction **citoyens / sujets**.
+4. Présenter l’économie **sans** la crise des années 1930.
+5. Placer la **loi Lamine Guèye** dans l’entre-deux-guerres (elle date du 7 mai 1946).
 :::
 
 ## Vocabulaire
 
-- **Conseil représentatif** : assemblée coloniale créée en 1920, élue en 1925.
-- **Communes de plein exercice** : Saint-Louis, Dakar, Gorée, Rufisque (seules villes à statut).
-- **Indigénat** : statut d’indigène, droits limités.
-- **École William Ponty** : école des élites sénégalaises (instituteurs, cadres).
-- **Mouridisme** : confrérie fondée par Cheikh Ahmadou Bamba (1889-1927).
-- **Arachide** : culture de rente qui domine l’économie (~80 % des exportations).
-- **Monoculture** : dépendance à un seul produit.
-- **Codis** : Office de commercialisation de l’arachide (1936), prix garanti.
-- **SFIO** : Section française de l’Internationale ouvrière, parti de Lamine Guèye (1938).
+- **Quatre Communes** : Saint-Louis, Gorée, Rufisque, Dakar, dont les originaires sont citoyens.
+- **Conseil colonial** : assemblée créée en 1920, réunissant élus des citoyens et chefs désignés.
+- **Indigénat** : régime de sanctions administratives appliqué aux sujets.
+- **Évolués** : Africains instruits à l’école française (instituteurs, commis).
+- **École William Ponty** : école normale de l’AOF (Saint-Louis 1903, Gorée 1913, Sébikotane 1938).
+- **Sociétés indigènes de prévoyance** : organismes de crédit et de semences encadrés par l’administration.
+- **Monoculture** : économie dépendante d’un seul produit (l’arachide).

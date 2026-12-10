@@ -14,6 +14,8 @@ objectifs:
 :::remarque À quoi ça sert au BAC ?
 Ce chapitre est le modèle de régulation hormonale par excellence : l’axe hypothalamus–hypophyse–gonades (axe HPG) et la rétroaction négative. Les sujets demandent d’identifier les hormones (GnRH, FSH, LH, testostérone, œstrogènes, progestérone), de relier chaque hormone à sa glande et sa cible, et d’expliquer un schéma de régulation ou une courbe hormonale. C’est aussi le fondement des chapitres cycle menstruel, contraception et méthodes de PMA.
 
+:::
+
 ## Fonctions des testicules et des ovaires
 
 :::formule Les deux fonctions des gonades
@@ -32,6 +34,8 @@ Ce chapitre est le modèle de régulation hormonale par excellence : l’axe hyp
 :::remarque Les hormones de l’axe reproducteur
 Trois niveaux : l’**hypothalamus** sécrète la **GnRH** ; l’**hypophyse** sécrète la **FSH** et la **LH** ; les **gonades** sécrètent les hormones sexuelles. Chaque niveau contrôle le précédent par rétroaction négative : c’est la même logique que pour la glycémie, avec deux glandes de plus.
 
+:::
+
 ## Régulation chez l’homme
 
 :::formule L’axe hormonal masculin
@@ -49,6 +53,8 @@ $$
 
 :::remarque Régulation chez l’homme, un homme stable ?
 La sécrétion de testostérone est **continue** et relativement stable (pic nocturne) : il n’y a pas de « cycle » comparable au cycle ovarien. C’est pourquoi la spermatogenèse est **permanente** dès la puberté, à la différence de l’ovogenèse.
+
+:::
 
 ## Régulation chez la femme
 
@@ -72,6 +78,8 @@ La sécrétion de testostérone est **continue** et relativement stable (pic noc
 
 :::exemple Lire un schéma de régulation
 On vous donne un schéma : hypothalamus → GnRH → hypophyse → FSH/LH → ovaires → œstrogènes/progestérone, avec des flèches en retour. Question : « Que se passe-t-il si l’hypophyse est retirée ? » Réponse : la FSH et la LH disparaissent → aucune spermatogenèse ni ovulation, les gonades dégénèrent (hypogonadisme) : c’est la preuve que l’hypophyse **contrôle** les gonades, et non l’inverse.
+
+:::
 
 :::erreur Attention
 - Les **œstrogènes** sont d’abord à **effet négatif** (freinent l’hypophyse) ; mais juste avant l’ovulation, un **effet positif** déclenche le **pic de LH** : c’est la seule exception du cycle, à connaître.

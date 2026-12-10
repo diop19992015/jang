@@ -29,10 +29,10 @@ Quel nerf ralentit le cœur ?
 
 Comment la pression artérielle est-elle définie ?
 
-- [x] PA = débit cardiaque × résistance vasculaire périphérique
 - [ ] PA = fréquence × température
 - [ ] PA = cholestérol × poids
 - [ ] PA = fréquence cardiaque uniquement
+- [x] PA = débit cardiaque × résistance vasculaire périphérique
 
 > La pression artérielle résulte du **volume de sang éjecté chaque minute** (débit cardiaque) et de la **résistance** qu’il rencontre dans les artères (résistance périphérique, liée au diamètre). Agir sur l’un ou l’autre modifie la PA.
 
@@ -40,8 +40,8 @@ Comment la pression artérielle est-elle définie ?
 
 Quelle est la première étape de la formation d’une plaque d’athérome ?
 
-- [ ] La rupture complète de l’artère
 - [x] L’excès de cholestérol LDL combiné à une lésion de l’endothélium
+- [ ] La rupture complète de l’artère
 - [ ] La diminution de la pression artérielle
 - [ ] La contraction du ventricule gauche
 

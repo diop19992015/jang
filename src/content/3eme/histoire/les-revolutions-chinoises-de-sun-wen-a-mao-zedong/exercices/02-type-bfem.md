@@ -2,7 +2,6 @@
 titre: Type BFEM — Les révolutions chinoises de Sun Wen à Mao Zedong
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Lis d'abord le document, puis souligne les dates et les noms de personnages.
   - Pour la question de cours, réponds en deux parties bien distinctes : présentation du personnage puis action.

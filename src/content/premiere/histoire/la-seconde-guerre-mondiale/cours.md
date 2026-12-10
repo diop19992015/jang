@@ -93,7 +93,7 @@ La défaite française (juin 1940) ne clôt pas la guerre : elle ouvre quatre an
 :::
 
 :::remarque Le Sénégal, champ de bataille diplomatique
-En **septembre 1940**, les Alliés tentent de s’emparer de **Dakar** pour éviter que la flotte de Vichy ne tombe aux mains de l’Allemagne : le raid échoue devant la défense des Vichystes. De **1940 à 1944**, le Sénégal reste sous l’autorité de **Vichy** avant de basculer du côté de la **France libre** : le territoire est un verrou stratégique de l’Atlantique sud.
+En **septembre 1940**, les Britanniques et les Français libres de de Gaulle tentent de rallier **Dakar** pour que ce grand port et la flotte qui s’y trouve ne servent pas l’Axe : le raid échoue devant la défense vichyste. De **juillet 1940 à novembre 1942**, l’AOF et le Sénégal restent sous l’autorité de **Vichy** ; après le débarquement allié en Afrique du Nord (8 novembre 1942), le gouverneur général Pierre Boisson rallie l’AOF aux Alliés. Le territoire est un verrou stratégique de l’Atlantique sud.
 :::
 
 :::exemple Les tirailleurs de Monte Cassino

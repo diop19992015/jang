@@ -12,14 +12,22 @@ demo: false
 :::formule Le principe de l’étagement
 En montagne, l’**altitude refroidit** d’environ **0,6 °C pour 100 m** (soit **6 °C par 1 000 m**) : climat, végétation et activités changent par étages, du fond de la vallée à la neige permanente.
 
+:::
+
 :::formule Les étages (modèle alpin)
 **Collinéen** (0-800 m) : chêne, céréales, vignes · **montagnard** (800-1 500 m) : hêtre, prairies, **élevage** · **subalpin** (1 500-2 000 m) : mélèze, alpages · **alpin** (2 000-2 800 m) : pelouses, ski d’été · **nival** (> 2 800 m) : **neige et glace**.
+
+:::
 
 :::formule Les activités et risques
 Agriculture en **terrasses** · **élevage** d’altitude · **tourisme** (ski, randonnée) · **hydroélectricité** (dénivelé) · risques : **avalanches**, glissements, **érosion**.
 
+:::
+
 :::formule Le littoral
 Formes : **plages** (Saly), **falaises** (Almadies), **estuaires**, **deltas**, **mangroves** (Casamance). Activités : **pêche**, **tourisme**, ports, saliculture. Menaces : **érosion**, montée des eaux, envasement ; réponses : digues, protection des **mangroves**, coopération **CEDEAO**.
+
+:::
 
 ## Méthode express
 

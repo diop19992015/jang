@@ -7,8 +7,8 @@ demo: false
 
 Quelle est la signature du climat méditerranéen ?
 
-- [x] Une sécheresse estivale : l’été est chaud et sec, les pluies tombent surtout en hiver
 - [ ] Des pluies réparties toute l’année et des étés nuageux
+- [x] Une sécheresse estivale : l’été est chaud et sec, les pluies tombent surtout en hiver
 - [ ] Un hiver très froid avec des températures sous −20 °C
 - [ ] Des pluies toute l’année, comme en climat équatorial
 
@@ -18,10 +18,10 @@ Quelle est la signature du climat méditerranéen ?
 
 Quelle végétation est typique de la région méditerranéenne ?
 
-- [x] Le maquis à feuilles dures (sclérophylle) avec l’olivier et le chêne vert
 - [ ] La forêt dense de hêtres et de chênes hygrophiles
 - [ ] La taïga de conifères
 - [ ] Les prairies herbeuses de l’élevage bovin
+- [x] Le maquis à feuilles dures (sclérophylle) avec l’olivier et le chêne vert
 
 > La **sécheresse estivale** sélectionne une végétation à **sclérophylle** : feuilles épaisses et dures (olivier, chêne vert, lentisque) qui limitent la perte d’eau — c’est le **maquis** et la **garrigue**.
 
@@ -40,9 +40,9 @@ Que signifie une amplitude thermique faible (< 10 °C) ?
 
 Quelles sont les grandes activités des plaines tempérées continentales (Ukraine, Prairies) ?
 
-- [x] La grande céréaliculture (blé, maïs) sur des sols profonds et riches
 - [ ] La riziculture inondée et la plantation de thé
 - [ ] La viticulture et l’oléiculture sur terrasses
 - [ ] L’élevage de rennes et la pêche baleinière
+- [x] La grande céréaliculture (blé, maïs) sur des sols profonds et riches
 
 > Les **plaines tempérées** à sols riches (terre noire d’Ukraine) et climat continental permettent les **grandes cultures mécanisées** de **blé** et de **maïs** : ce sont les « greniers à blé » de l’Europe et de l’Amérique du Nord.

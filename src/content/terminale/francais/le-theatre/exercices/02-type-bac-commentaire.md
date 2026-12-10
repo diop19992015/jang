@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Commentaire d’une scène de théâtre
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Situe la scène : qui sont les deux interlocuteurs et à quel moment de la pièce ?
   - Analyse les répliques : antithèses, contrastes, structure du dialogue.

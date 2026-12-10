@@ -27,8 +27,12 @@ demo: false
 :::formule Les mécanismes du relief
 **Au vent** : l’air monte, se refroidit → **pluies orographiques**. **Sous le vent** : l’air descend, s’échauffe → **sécheresse**.
 
+:::
+
 :::formule Mer ou intérieur
 Près de la mer (Dakar) : amplitude **faible** (5-8 °C). Intérieur (Tambacounda) : amplitude **forte** (10-15 °C), étés très chauds, hiver sous l’**harmattan**.
+
+:::
 
 ## Méthode express
 

@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Principes d'enregistrement et analyse de la balance
 difficulte: 3
 type: bac
-annee: 2022
 indices:
   - Pour chaque opération, demande-toi : qui paie qui, entrée ou sortie de devises ?
   - Exportation = crédit (+), importation = débit (−).

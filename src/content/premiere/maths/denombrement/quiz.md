@@ -8,8 +8,8 @@ demo: false
 Combien de parties a un ensemble qui contient exactement $4$ éléments ?
 
 - [ ] $4$
-- [x] $16$
 - [ ] $8$
+- [x] $16$
 - [ ] $24$
 
 > Le nombre de parties d’un ensemble à $n$ éléments est $2^n$. Ici $n = 4$ : $2^4 = 16$ parties (parmi elles : l’ensemble vide, les $4$ singletons, les $6$ paires, les $4$ triplets, et l’ensemble entier : $1 + 4 + 6 + 4 + 1 = 16$).
@@ -29,9 +29,9 @@ On doit classer $3$ élèves parmi $5$ (1er, 2e, 3e). Combien de classements pos
 
 Combien de comités de $3$ personnes peut-on former avec $7$ personnes différentes (l’ordre n’a pas d’importance) ?
 
+- [x] $\dbinom{7}{3} = 35$
 - [ ] $A_7^3 = 210$
 - [ ] $7^3 = 343$
-- [x] $\dbinom{7}{3} = 35$
 - [ ] $2^7 = 128$
 
 > Former un comité, c’est **sélectionner** $3$ personnes sans les classer : combinaison. $\dbinom{7}{3} = \dfrac{7 \times 6 \times 5}{3 \times 2 \times 1} = 35$.

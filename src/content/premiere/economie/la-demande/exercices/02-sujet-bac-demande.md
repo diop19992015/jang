@@ -2,7 +2,6 @@
 titre: Sujet type BAC — La demande de produits agricoles au Sénégal
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Lis le texte à la recherche des variations de prix et des variations de demande.
   - Construis le barème avant de tracer la courbe.

@@ -170,7 +170,7 @@ Le produit mixte est un **réel** (un volume signé). C'est le produit vectoriel
 | Symétrie orthogonale d'un plan $\Pi$ | $M'$ tel que $\Pi$ est médiatrice de $[MM']$ | isométrie indirecte, conserve distances et angles |
 | Symétrie centrale de centre $O$ | $\vec{OM'} = -\vec{OM}$ | rotation d'angle $\pi$ |
 | Rotation d'axe $(\Delta)$ et d'angle $\alpha$ | rotation du plan perpendiculaire à $(\Delta)$ | isométrie directe |
-| Homothétie de centre $O$ et rapport $k$ | $\vec{OM'} = k \vec{OM}$ | similitude, multiplie les longueurs par $|k|$ |
+| Homothétie de centre $O$ et rapport $k$ | $\vec{OM'} = k \vec{OM}$ | similitude, multiplie les longueurs par $\vert k\vert$ |
 :::
 
 :::formule Composition

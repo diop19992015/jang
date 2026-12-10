@@ -50,7 +50,7 @@ $$
 | Adverbe | Place | Exemple |
 | --- | --- | --- |
 | *already* | avant le pp | *I have **already** left.* |
-| *yet* | fin, négatif/interrogatif | *I haven’t finished **yet**.*** |
+| *yet* | fin, négatif/interrogatif | *I haven’t finished ****yet.*** |
 | *just* | avant le pp | *She has **just** arrived.* |
 | *soon* | fin de phrase | *The bus will come **soon**.* |
 | *ago* | après le temps | *two years **ago*** |

@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Soldes, position monétaire extérieure et interprétation
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Suit l'ordre : BC → SC → BB → vérification avec les réserves.
   - Rapelle-toi que la PME est un stock et la balance un flux.

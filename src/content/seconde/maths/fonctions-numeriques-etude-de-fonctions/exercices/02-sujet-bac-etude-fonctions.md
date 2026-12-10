@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Étude complète de fonctions
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Construis le tableau de variations à partir du sommet pour la parabole.
   - Pour l'homographique, calcule d'abord les deux asymptotes.

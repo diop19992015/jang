@@ -2,7 +2,6 @@
 titre: "Montagnes et littoraux : étagement et formes de côtes"
 difficulte: 1
 type: entrainement
-annee: 2024
 indices:
   - Règle : 0,6 °C par 100 m, soit 6 °C par 1 000 m.
   - Étages : collinéen, montagnard, subalpin, alpin, nival.

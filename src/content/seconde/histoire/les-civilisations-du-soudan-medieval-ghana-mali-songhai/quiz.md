@@ -8,9 +8,9 @@ demo: false
 Quelle était la capitale de l’empire du Ghana ?
 
 - [ ] Tombouctou
-- [x] Koumbi-Saleh
 - [ ] Niani
 - [ ] Gao
+- [x] Koumbi-Saleh
 
 > Koumbi-Saleh, capitale du Ghana (VIIe-XIIe siècle), comptait des quartiers marchands musulmans. Tombouctou est malienne puis songhaïe, Niani malienne, Gao songhaïe.
 
@@ -30,8 +30,8 @@ Quel événement de 1324 illustre la puissance du Mali ?
 Quels produits structurent le commerce transsaharien ?
 
 - [ ] Ébène et ivoire
-- [x] Or et sel
 - [ ] Blé et vin
+- [x] Or et sel
 - [ ] Soie et porcelaine
 
 > L’or du Sahel (mines du Bambouk et du Bure) remonte vers l’Afrique du Nord ; le sel du désert (Taghaza, Taoudenni) descend vers le Sahel, où il sert à conserver les aliments.
@@ -41,8 +41,8 @@ Quels produits structurent le commerce transsaharien ?
 Quelle est la bonne chronologie des trois empires ?
 
 - [ ] Mali → Ghana → Songhaï
-- [x] Ghana → Mali → Songhaï
 - [ ] Songhaï → Ghana → Mali
+- [x] Ghana → Mali → Songhaï
 - [ ] Ghana → Songhaï → Mali
 
 > Le Ghana (VIIe-XIIe siècle) précède le Mali (XIIIe-XVe siècle), qui précède le Songhaï (XVe-XVIe siècle). Les trois se succèdent sur la même zone sahélienne, autour du fleuve Niger.

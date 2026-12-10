@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Électrisation et charges d’un laboratoire
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifie le mode d’électrisation avant de raisonner sur les signes des charges.
   - Applique Q = n·e avec e = 1,6 × 10⁻¹⁹ C et donne toujours l’unité C.

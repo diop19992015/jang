@@ -8,8 +8,8 @@ demo: false
 Que doit contenir l’introduction d’une dissertation ?
 
 - [ ] Le plan détaillé du devoir et la bibliographie
-- [x] Une accroche, une définition, la problématique et l’annonce du plan
 - [ ] Les conclusions avant le développement
+- [x] Une accroche, une définition, la problématique et l’annonce du plan
 - [ ] Un résumé du cours en trois lignes
 
 > L’introduction suit quatre temps : accroche, définition/contexte, problématique, annonce de plan. C’est le contract du devoir : le correcteur y lit ta méthode.
@@ -19,8 +19,8 @@ Que doit contenir l’introduction d’une dissertation ?
 Le sujet « Expliquez les conséquences de la révolution néolithique » appelle quel plan ?
 
 - [ ] Un plan chronologique
-- [x] Un plan analytique : causes → caractéristiques → conséquences
 - [ ] Un plan en liste de définitions
+- [x] Un plan analytique : causes → caractéristiques → conséquences
 - [ ] Aucun, on raconte dans l’ordre
 
 > Le verbe « expliquez » et le mot « conséquences » demandent de montrer l’enchaînement cause → effet : c’est le plan analytique (thématique).
@@ -30,9 +30,9 @@ Le sujet « Expliquez les conséquences de la révolution néolithique » appell
 Que vaut un exemple dans la copie ?
 
 - [ ] Rien : seule la théorie compte
-- [x] Un point en plus, à condition qu’il soit daté ou précis
 - [ ] S’il est long, il remplace une partie
 - [ ] S’il est tiré d’un film
+- [x] Un point en plus, à condition qu’il soit daté ou précis
 
 > Chaque idée doit s’appuyer sur un exemple du cours : une date, un nom, un chiffre. Un exemple sans date (« il y a longtemps ») ne prouve rien.
 

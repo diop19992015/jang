@@ -2,7 +2,6 @@
 titre: "Les roches : reconnaître et classer"
 difficulte: 1
 type: entrainement
-annee: 2024
 indices:
   - Trois familles : magmatique (magma), sédimentaire (couches), métamorphique (chaleur-pression).
   - Strates et fossiles = sédimentaire ; cristaux visibles = magmatique plutonique.

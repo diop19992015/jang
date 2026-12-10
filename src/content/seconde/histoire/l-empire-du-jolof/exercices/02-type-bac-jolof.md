@@ -2,7 +2,6 @@
 titre: "Type BAC — L’empire du Jolof"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifie la nature de chaque document avant de le commenter.
   - Le mot « confédération » commande toute la partie organisation.

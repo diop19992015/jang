@@ -18,10 +18,10 @@ Lequel des actes suivants est un acte économique ?
 
 La route nationale de Dakar à Thiès est…
 
-- [x] un bien public (non rival, non exclusif)
 - [ ] un bien privé
 - [ ] un bien libre
 - [ ] un bien de luxe
+- [x] un bien public (non rival, non exclusif)
 
 > Chacun roule sur la route sans en priver les autres (pas de rivalité) et il est difficile d’en exclure un usager : c’est un bien public, financé par les usagers et l’État.
 
@@ -30,8 +30,8 @@ La route nationale de Dakar à Thiès est…
 Quelle est la particularité des besoins ?
 
 - [ ] Ils sont limités et fixes
-- [x] Ils sont illimités et variés, alors que les moyens sont rares
 - [ ] Ils sont tous primaires
+- [x] Ils sont illimités et variés, alors que les moyens sont rares
 - [ ] Ils ne changent jamais
 
 > L’économie naît du décalage : besoins illimités et variés face à des moyens rares — d’où la nécessité de choisir.

@@ -2,7 +2,6 @@
 titre: Type BFEM — Les modaux en situation
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Lis d’abord le texte et repère le contexte : obligation, permission ou conseil.
   - Pour les transformations, cherche l’équivalent du modal (be able to, had to, allowed to…).

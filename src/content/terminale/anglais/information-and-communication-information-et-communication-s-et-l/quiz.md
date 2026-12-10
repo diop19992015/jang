@@ -7,8 +7,8 @@ demo: false
 
 Quelle phrase rapporte correctement « I am tired » (He said, “…") ?
 
-- [ ] He said me that he is tired.
 - [x] He said that he was tired.
+- [ ] He said me that he is tired.
 - [ ] He said that he is tired.
 - [ ] He told that he was tired.
 
@@ -19,9 +19,9 @@ Quelle phrase rapporte correctement « I am tired » (He said, “…") ?
 Comment rapporte-t-on « Where do you live ? » posée par la professeure ?
 
 - [ ] She asked me where do I live.
-- [x] She asked me where I lived.
 - [ ] She asked me where I did live.
 - [ ] She asked me did I live where.
+- [x] She asked me where I lived.
 
 > En question indirecte, l’**ordre normal** s’impose (sujet + verbe), sans *do/does/did* ni inversion : *where I lived*, avec le décalage présent → passé.
 
@@ -30,8 +30,8 @@ Comment rapporte-t-on « Where do you live ? » posée par la professeure ?
 Quelle phrase contient une faute ?
 
 - [ ] According to the press, the news is reliable.
-- [ ] The advertisement claims that the phone is the best.
 - [x] According to the press, the informations are reliable.
+- [ ] The advertisement claims that the phone is the best.
 - [ ] The journalist said that the story was false.
 
 > *Information* est **indénombrable** : pas de pluriel ~~informations~~. On dira *The **information is** reliable* ou *The **pieces of information are** reliable*. Les trois autres phrases sont correctes.
@@ -41,8 +41,8 @@ Quelle phrase contient une faute ?
 Dans « A rumour spread quickly on social media », que signifie *spread* ?
 
 - [ ] Étaler (physiquement)
-- [x] Se répandre, se diffuser
 - [ ] Payer
 - [ ] Vérifier
+- [x] Se répandre, se diffuser
 
 > *To spread* = se répandre : c’est le verbe consacré aux rumeurs, aux nouvelles et aux maladies (*the news spread fast*). À ne pas confondre avec *to verify* (vérifier) ni *to share* (partager un post).

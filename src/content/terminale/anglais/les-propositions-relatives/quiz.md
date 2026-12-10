@@ -7,9 +7,9 @@ demo: false
 
 « The girl ______ father is a doctor has won the prize. » Quel pronom relatif convient ?
 
+- [x] whose
 - [ ] who
 - [ ] which
-- [x] whose
 - [ ] whom
 
 > *Whose* exprime la **possession** (= dont) : *the girl **whose** father is a doctor* (la fille dont le père est médecin). *Who* serait le sujet de la relative, *whom* son COD après préposition, *which* ne s’applique qu’aux choses.
@@ -30,8 +30,8 @@ Quelle phrase est correcte ?
 Que signifient les virgules dans « My brother, who lives in Dakar, is a doctor » ?
 
 - [ ] La relative est indispensable pour identifier le frère.
-- [x] La relative ajoute une information secondaire (mon frère n’est qu’un) : relative explicative.
 - [ ] La phrase contient une faute : *who* devrait être *that*.
+- [x] La relative ajoute une information secondaire (mon frère n’est qu’un) : relative explicative.
 - [ ] Le verbe est au temps futur.
 
 > Entre virgules, la relative est **explicative** : elle ajoute une information sans identifier. Dans ce cas, on utilise *who* (personne) et jamais *that*. Sans virgules, elle deviendrait définissante (lequel des frères ?).

@@ -33,6 +33,8 @@ $$
 $$
 Les idées de la classe dominante paraissent **universelles** alors qu’elles servent son intérêt.
 
+:::
+
 :::formule Le XXe siècle en six thèses
 | Auteur | Thèse (une phrase) |
 | --- | --- |

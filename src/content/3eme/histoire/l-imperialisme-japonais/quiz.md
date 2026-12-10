@@ -18,8 +18,8 @@ Quel événement a provoqué l'ouverture forcée du Japon en 1853 ?
 
 Que signifie « ère Meiji » et à partir de quand commence-t-elle ?
 
-- [ ] « Pays fermé », à partir de 1639
 - [x] « Gouvernement éclairé », à partir de 1868
+- [ ] « Pays fermé », à partir de 1639
 - [ ] « Guerre sainte », à partir de 1894
 - [ ] « Empire colonisé », à partir de 1853
 
@@ -29,8 +29,8 @@ Que signifie « ère Meiji » et à partir de quand commence-t-elle ?
 
 Quel est le résultat du traité de Shimonoseki (1895) ?
 
-- [ ] Le Japon devient une colonie de la Chine
 - [x] La Chine cède Taïwan et paie une indemnité au Japon
+- [ ] Le Japon devient une colonie de la Chine
 - [ ] La Russie cède le sud de Sakhaline au Japon
 - [ ] Le Japon ouvre ses ports aux Européens
 
@@ -40,9 +40,9 @@ Quel est le résultat du traité de Shimonoseki (1895) ?
 
 Dans la guerre russo-japonaise de 1904-1905, le Japon a combattu pour le contrôle de :
 
+- [x] La Mandchourie et la Corée
 - [ ] L'Inde et l'Indochine
 - [ ] L'Égypte et le canal de Suez
-- [x] La Mandchourie et la Corée
 - [ ] Le Sénégal et la Gambie
 
 > Japon et Russie se disputaient la Mandchourie (nord-est de la Chine) et la Corée. Le Japon vainc à Tsushima (1905) et obtient la Corée et les concessions russes en Mandchourie.

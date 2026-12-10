@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Interprétation d’un protocole de transmission synaptique
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Construisez un tableau témoin / traitement pour chaque mesure.
   - Le potentiel présynaptique sert de contrôle de la conduction.

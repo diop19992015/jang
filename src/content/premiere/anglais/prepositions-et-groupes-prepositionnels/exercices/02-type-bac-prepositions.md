@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Prépositions et groupes prépositionnels
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Classez chaque question : lieu, temps, moyen, association figée.
   - Rappel : at + heure, on + jour, in + mois ; in / on / at pour le lieu ; by + moyen, on foot.

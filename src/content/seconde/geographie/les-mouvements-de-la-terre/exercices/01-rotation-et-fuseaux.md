@@ -2,7 +2,6 @@
 titre: "Rotation, révolution et fuseaux horaires : appliquer la méthode"
 difficulte: 1
 type: entrainement
-annee: 2024
 indices:
   - Associe toujours : rotation → 24 h → jour/nuit ; révolution → 365 jours → saisons.
   - Pour les heures : 15° = 1 h, 1° = 4 minutes.

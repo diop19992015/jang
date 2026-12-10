@@ -12,6 +12,8 @@
 :::remarque Le volume du sein n’est pas un indicateur
 Le sein est composé en grande partie de **tissu adipeux** ; ce sont les **alvéoles** qui fabriquent le lait, en nombre indépendant de la taille du sein. Une femme au petit sein produit autant de lait qu’une femme au grand sein, à condition que la stimulation (tétée) soit suffisante.
 
+:::
+
 ## Production et éjection : les deux hormones
 
 :::formule Tableau de référence — prolactine et ocytocine
@@ -47,6 +49,8 @@ Le sein est composé en grande partie de **tissu adipeux** ; ce sont les **alvé
 - **Lait de fin** : riche en **lipides** — apporte l’énergie et la satiété.
 Laisser vider complètement un sein avant de proposer l’autre garantit au bébé de recevoir le lait riche en graisses.
 
+:::
+
 ## Les hormones de la grossesse et l’allaitement
 
 :::formule Tableau — avant et après la naissance
@@ -76,14 +80,20 @@ $$
 $$
 Il prépare l’intestin du nourrisson et le protège des infections : c’est le premier « vaccin » naturel.
 
+:::
+
 :::erreur Erreur fréquente
 « Le lait de la première tétée est mauvais, il faut le jeter. » C’est faux et dangereux : le **colostrum** est le lait le plus adapté au nouveau-né (anticorps, digestibilité). Une autre erreur : donner du lait de vache ou de l’eau sucrée dès la naissance, ce qui expose aux infections et à la diarrhée.
+
+:::
 
 :::exemple Repères au Sénégal
 - Allaitement maternel **exclusif** jusqu’à **6 mois**, puis aliments complémentaires poursuivis jusqu’à **2 ans** et au-delà.
 - Message porté par les consultations prénatales, les Groupes de soutien aux mères et les agents de santé communautaires.
 - Allaitement à la demande, jour et nuit, un sein vidé avant l’autre.
 - Éviter les tétines et biberons précoce (confusion du mamelon).
+
+:::
 
 ## Repères numériques
 

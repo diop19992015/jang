@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Les temps du futur
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifiez le repère temporel avant de choisir le temps.
   - Distinguez la décision spontanée (will) du projet décidé (going to).

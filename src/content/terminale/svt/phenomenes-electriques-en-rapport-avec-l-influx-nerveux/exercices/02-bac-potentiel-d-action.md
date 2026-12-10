@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Potentiel de repos, potentiel d’action et myéline
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : repérez le seuil avant de parler de loi du tout ou rien.
   - Document 2 : reliez chaque phase à un ion et à une perméabilité.

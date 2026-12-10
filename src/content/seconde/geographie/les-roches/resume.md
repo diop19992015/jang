@@ -20,17 +20,27 @@ demo: false
 :::formule Les magmatiques
 **Plutonique** : refroidi dans la croûte → cristalline, grossière (**granit**). **Volcanique** : refroidi à la surface → fine, vitreuse (**basalte**, obsidienne).
 
+:::
+
 :::formule Les sédimentaires
 Détritiques (**grès**, argile) · chimiques (**calcaire**, sel, **phosphate**) · organiques (coquilles → calcaire, végétaux → **charbon**). Signature : **strates** + **fossiles**.
+
+:::
 
 :::formule Les métamorphiques
 Calcaire → **marbre** · argile → **schiste/gneiss** · schiste → **ardoise**. Conditions : **chaleur** et **pression** dans les chaînes de montagnes.
 
+:::
+
 :::formule Le cycle
 Érosion → **sédiments** → sédimentaire → (enfouissement) → métamorphique → (fusion) → **magma** → magmatique → érosion… **Boucle ouverte** : toute roche peut devenir n’importe quelle autre.
 
+:::
+
 :::formule Le Sénégal
 **Phosphates** (Taïba, engrais) · **or** (Kédougou, Sabodala) · **sables noirs** (Tidjikja) · **sel** (Palmarin) · granit et grès du **bâtiment**.
+
+:::
 
 ## Méthode express
 

@@ -7,8 +7,8 @@ demo: false
 
 Que calcule le point moyen $M(\bar{x}\,;\bar{y})$ d'un nuage de points ?
 
-- [x] Le centre de gravité du nuage ; il appartient à la droite de régression
 - [ ] Le point du nuage ayant la plus grande abscisse
+- [x] Le centre de gravité du nuage ; il appartient à la droite de régression
 - [ ] Le milieu de l'étendue en $y$
 - [ ] Le point d'intersection avec l'axe des ordonnées
 
@@ -19,9 +19,9 @@ Que calcule le point moyen $M(\bar{x}\,;\bar{y})$ d'un nuage de points ?
 Que signifie une covariance positive ?
 
 - [ ] Les variables sont constantes
-- [x] La relation est croissante : $x$ et $y$ évoluent dans le même sens en moyenne
 - [ ] La relation est décroissante
 - [ ] Il n'y a aucune relation
+- [x] La relation est croissante : $x$ et $y$ évoluent dans le même sens en moyenne
 
 > La covariance est la moyenne des produits d'écarts $\Delta x_i \Delta y_i$ : si elle est positive, les écarts ont majoritairement le même signe — les points montent de gauche à droite. Négative = relation décroissante.
 
@@ -29,8 +29,8 @@ Que signifie une covariance positive ?
 
 Quelle est la formule de la pente de la droite de régression ?
 
-- [ ] $a = \dfrac{S_{xx}}{S_{xy}}$
 - [x] $a = \dfrac{S_{xy}}{S_{xx}}$ avec $b = \bar{y} - a\bar{x}$
+- [ ] $a = \dfrac{S_{xx}}{S_{xy}}$
 - [ ] $a = \dfrac{S_{yy}}{S_{xy}}$
 - [ ] $a = \bar{y} - \bar{x}$
 
@@ -40,9 +40,9 @@ Quelle est la formule de la pente de la droite de régression ?
 
 Un coefficient de corrélation vaut $r = -0{,}95$. Que peut-on dire ?
 
+- [x] La relation linéaire est forte et décroissante
 - [ ] La relation est nulle
 - [ ] La relation est croissante et faible
-- [x] La relation linéaire est forte et décroissante
 - [ ] $a = -0{,}95$
 
 > $|r| = 0{,}95$ est proche de 1 : corrélation linéaire **forte** ; $r < 0$ : **décroissante**. Et $r$ n'est pas $a$ : le coefficient directeur de la droite a des unités et se calcule séparément.

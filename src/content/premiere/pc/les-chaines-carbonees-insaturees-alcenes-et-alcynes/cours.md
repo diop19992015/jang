@@ -45,6 +45,8 @@ Une chaîne carbonée est **insaturée** lorsqu’elle contient au moins une **d
 :::exemple Dessiner une formule
 But-2-ène $\mathrm{C_4H_8}$ : $\mathrm{CH_3-CH=CH-CH_3}$. Vérification : 4 C ✓, 8 H ✓, chaque C à 4 liaisons ✓ (le carbone de la double liaison en a 2 avec le H, 1 avec le C voisin et 2 avec l’autre C de la double liaison… soit bien 4).
 
+:::
+
 :::erreur Les erreurs qui coûtent des points
 1. Donner $\mathrm{C_nH_{2n+2}}$ pour un alcène (c’est la formule des alcanes).
 2. Oublier que **chaque carbone de la double liaison** doit rester à 4 liaisons : $\mathrm{CH_2=CH-CH_3}$, pas $\mathrm{CH-CH_2-CH_3}$.

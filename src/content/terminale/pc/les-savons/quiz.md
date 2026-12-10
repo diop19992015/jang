@@ -31,8 +31,8 @@ Pourquoi la queue de la molécule de savon s’insère-t-elle dans une tache de 
 
 - [ ] Parce qu’elle est chargée positivement
 - [ ] Parce qu’elle est hydrophile
-- [x] Parce qu’elle est apolaire, comme la graisse : « similaire se dissout dans similaire »
 - [ ] Parce qu’elle contient des ions sodium
+- [x] Parce qu’elle est apolaire, comme la graisse : « similaire se dissout dans similaire »
 
 > La longue chaîne carbonée $\mathrm{R}$ est apolaire (hydrophobe) : elle est attirée par les corps gras, eux aussi apolaires, alors que la tête $\mathrm{COO^-}$ est polaire et hydrophile.
 
@@ -41,8 +41,8 @@ Pourquoi la queue de la molécule de savon s’insère-t-elle dans une tache de 
 Que se passe-t-il quand on lave avec du savon dans une eau très calcaire ?
 
 - [ ] Le savon lave mieux, car l’eau est riche en minéraux
-- [ ] Le savon se transforme en détergent
 - [x] Les ions $\mathrm{Ca^{2+}}$ précipitent le savon en $(\mathrm{RCOO})_2\mathrm{Ca}$ insoluble, qui salit le linge
+- [ ] Le savon se transforme en détergent
 - [ ] Le glycérol se dépose sur les tissus
 
 > Le savon de sodium réagit avec $\mathrm{Ca^{2+}}$ : il se forme un précipité insoluble, le savon est perdu et un dépôt gris se dépose sur le linge.

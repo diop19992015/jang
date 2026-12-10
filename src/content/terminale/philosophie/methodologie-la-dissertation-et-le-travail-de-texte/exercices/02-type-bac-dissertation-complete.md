@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Construire et rédiger une dissertation complète
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Analyse les termes : « obéir » (reconnaître une règle légitime) et « la loi » (règle écrite et sanctionnée).
   - Plan dialectique : thèse (sans loi, pas de vie commune), antithèse (la loi peut opprimer), dépassement (obéir à la loi juste — autonomie).

@@ -2,7 +2,6 @@
 titre: Sujet type BAC — À quoi sert l’art ?
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Définis « servir » (être utile à une fin) et « art » (création visée pour elle-même).
   - Thèse : l’art est désintéressé, il ne sert à rien d’utile (Kant, l’art pour l’art). Antithèse : on lui exige une utilité (éducation, politique).

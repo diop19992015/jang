@@ -7,8 +7,8 @@ demo: false
 
 Quelle caractéristique distingue la région équatoriale de la région tropicale ?
 
-- [x] L’absence totale de saison sèche à l’équateur, contre une saison sèche de 4 à 8 mois dans les tropiques
 - [ ] Des températures beaucoup plus basses dans les tropiques
+- [x] L’absence totale de saison sèche à l’équateur, contre une saison sèche de 4 à 8 mois dans les tropiques
 - [ ] Des pluies abondantes toute l’année dans les tropiques
 - [ ] La présence de neige sur les hauts plateaux tropicaux
 
@@ -18,8 +18,8 @@ Quelle caractéristique distingue la région équatoriale de la région tropical
 
 Quelle végétation caractérise la savane ?
 
-- [x] Des herbes hautes dominantes, parsemées d’arbres isolés comme le baobab et le karité
 - [ ] Une forêt dense aux multiples strates, sans espace libre au sol
+- [x] Des herbes hautes dominantes, parsemées d’arbres isolés comme le baobab et le karité
 - [ ] Des arbres uniquement, sans herbes
 - [ ] Des plantes grasses et des cactus, comme dans un désert
 
@@ -29,8 +29,8 @@ Quelle végétation caractérise la savane ?
 
 Quelles cultures sont typiques de la savane soudanienne du Sénégal ?
 
-- [x] Le mil, l’arachide et le riz selon les étages
 - [ ] Le cacao et l’huile de palme, comme en forêt équatoriale
+- [x] Le mil, l’arachide et le riz selon les étages
 - [ ] La vigne et le blé, comme dans les régions tempérées
 - [ ] Le thé et le café d’altitude uniquement
 
@@ -40,9 +40,9 @@ Quelles cultures sont typiques de la savane soudanienne du Sénégal ?
 
 Comment s’appelle le déplacement des troupeaux selon les saisons au Sahel ?
 
-- [x] La transhumance
 - [ ] La migration des oiseaux
 - [ ] Le nomadisme total des populations
+- [x] La transhumance
 - [ ] L’irrigation gravitaire
 
 > La **transhumance** consiste à suivre les pluies : vers le sud en saison sèche (pâturages et abreuvoirs), vers le nord à l’hivernage. Elle permet d’exploiter la **savane** et la **steppe** sans épuiser les terres.

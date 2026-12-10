@@ -17,6 +17,8 @@ source: https://samacours.com/programmes/terminale/sciences
 :::remarque À quoi ça sert au BAC ?
 Les amines sont les **bases organiques** du programme : elles rallongent la chaîne des composés azotés (amines → amides) et permettent des questions transversales avec l’eau ionisée et les couples acido-basiques. Le BAC y pose trois choses : **classer et nommer** une amine, écrire son **équation d’ionisation dans l’eau** (basique, $OH^-$ produits), et expliquer sa réaction avec un acide (sel d’ammonium). L’exemple du méthylamine et de l’aniline suffit à couvrir 90 % des sujets.
 
+:::
+
 ## Structure, nomenclature et classes
 
 :::definition Amine
@@ -42,7 +44,7 @@ La classe compte le nombre de carbones liés à l’**azote** (et non à un carb
 :::formule Nomenclature
 Deux méthodes :
 1. **Noms composés** : préfixe du groupement + **-amine** → éthylamine, phénylamine (aniline), diméthylamine.
-2. **Noms IUPAC** : la chaîne principale prend le suffixe **-amine** → méthane**amine** ($CH_3NH_2$), propane-2**-amine** ($CH_3CH(NH_2)CH_3$).
+2. **Noms IUPAC** : la chaîne principale prend le suffixe **-amine** → méthane**amine** ($CH_3NH_2$), **propane-2-amine** ($CH_3CH(NH_2)CH_3$).
 
 Amine aromatique : $C_6H_5NH_2$ = **phénylamine** ou **aniline**, base faible.
 :::
@@ -94,9 +96,9 @@ L’aniline est peu basique car la paire d’électrons de l’azote se **déloc
 
 :::methode Calculer le pH d’une solution d’amine
 1. Écrire l’équation d’ionisation et l’expression de $K_b$.
-2. Poser $x = [OH^-] = [RNH_3^+]$, alors $[RNH_2]_{\text{éq}} \approx C_0 - x \\approx C_0$ si $K_b \\ll C_0$.
-3. Résoudre $x^2/(C_0 - x) = K_b$, d’où $x \approx \\sqrt{K_b C_0}$.
-4. $pOH = -\\log[OH^-]$, puis $pH = 14 - pOH$ (à 25 °C).
+2. Poser $x = [OH^-] = [RNH_3^+]$, alors $[RNH_2]_{\text{éq}} \approx C_0 - x \approx C_0$ si $K_b \ll C_0$.
+3. Résoudre $x^2/(C_0 - x) = K_b$, d’où $x \approx \sqrt{K_b C_0}$.
+4. $pOH = -\log[OH^-]$, puis $pH = 14 - pOH$ (à 25 °C).
 :::
 
 :::erreur Les erreurs qui coûtent des points
@@ -150,4 +152,4 @@ Attention : le groupe $-NH_2$ d’une amine se comporte comme une **base** (il c
 - Constante : $K_b$ ; $pK_b$ petit = base forte ; l’aniline est faiblement basique (délocalisation).
 - Avec un acide : sel d’ammonium $RNH_3^+X^-$ (réaction acido-basique classique).
 - Odeurs caractéristiques : ammoniac (petites amines), poisson (triméthylamine).
-- Calcul de pH : $[OH^-] \approx \\sqrt{K_bC_0}$, puis $pH = 14 + \\log[OH^-]$.
+- Calcul de pH : $[OH^-] \approx \sqrt{K_bC_0}$, puis $pH = 14 + \log[OH^-]$.

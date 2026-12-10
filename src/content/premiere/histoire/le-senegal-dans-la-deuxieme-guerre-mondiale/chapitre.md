@@ -8,8 +8,8 @@ demo: false
 statut: publie
 objectifs:
   - Décrire la mobilisation sénégalaise et la défaite de 1940
-  - Analyser le raid sur Dakar et le régime de Vichy de 1940 à 1944
-  - Expliquer la bascule de 1944-1946 et ses conséquences
+  - Analyser le raid sur Dakar et le régime de Vichy de 1940 à 1942
+  - Expliquer le ralliement de 1942 et les conséquences de la guerre (1944-1946)
   - Reconstituer la chronologie du Sénégal dans la Deuxième Guerre mondiale
 partie: Le Sénégal de 1914 à 1945
 source: https://samacours.com/programmes/premiere/histoire

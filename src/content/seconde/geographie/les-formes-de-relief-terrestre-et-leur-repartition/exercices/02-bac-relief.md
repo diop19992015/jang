@@ -1,9 +1,8 @@
 ---
-titre: "BAC — Commentaire de carte : les formes de relief et leur répartition"
+titre: "Sujet type BAC — Commentaire de carte : les formes de relief et leur répartition"
 description: Sujet d’examen — commentaire de carte des reliefs du monde et du Sénégal.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Commence toujours par la légende, l’échelle et le titre de la carte.
   - Chaque localisation se fait « par rapport à un repère ».
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** Carte du monde en couleurs d’altitude : vert (< 200 m), jaune (200-1 000 m), marron (> 1 000 m) ; on distingue une bande marron allant des Alpes à l’Himalaya et une ceinture le long du Pacifique.
 

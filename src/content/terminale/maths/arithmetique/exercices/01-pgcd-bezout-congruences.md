@@ -31,7 +31,7 @@ Donc $420 = 2^2 \times 3 \times 5 \times 7$.
 Pour $756$ :
 
 $$
-756 = 2 \times 378 = 2^2 \times 189 = 2^2 \times 3 \times 63 = 2^2 \times 3^2 \times 7 = 2^2 \times 3^3 \times 7.
+756 = 2 \times 378 = 2^2 \times 189 = 2^2 \times 3 \times 63 = 2^2 \times 3^2 \times 21 = 2^2 \times 3^3 \times 7.
 $$
 
 Donc $756 = 2^2 \times 3^3 \times 7$.
@@ -48,7 +48,7 @@ On aligne les exposants ($756$ n'a pas de facteur $5$, exposant $0$) :
 | $\max$ | $2$ | $3$ | $1$ | $1$ |
 
 $$
-\mathrm{PGCD}(420\,;\,756) = 2^2 \times 3 = 12
+\mathrm{PGCD}(420\,;\,756) = 2^2 \times 3 \times 7 = 84
 $$
 
 $$
@@ -58,7 +58,7 @@ $$
 **Contrôle par la relation fondamentale :**
 
 $$
-\mathrm{PGCD} \times \mathrm{PPCM} = 12 \times 3780 = 45\,360 \qquad \text{et} \qquad 420 \times 756 = 45\,360. \;\checkmark
+\mathrm{PGCD} \times \mathrm{PPCM} = 84 \times 3780 = 317\,520 \qquad \text{et} \qquad 420 \times 756 = 317\,520. \;\checkmark
 $$
 
 **3. Équation $17u + 5v = 1$.**
@@ -75,7 +75,7 @@ $$
 1 = 5 - 2 \times 2 = 5 - 2 \times (17 - 3 \times 5) = -2 \times 17 + 7 \times 5.
 $$
 
-Donc $u = -2$ et $v = 7$ est une solution : $17 \times (-2) + 5 \times 7 = -34 + 35 = 1$. ✓
+Donc $u = -2$ et $v = 7$ est une solution : $17 \times (-2) + 5 \times 7 = -34 + 35 = 1$. ✓ Comme $17$ et $5$ sont premiers entre eux, toutes les solutions sont $u = -2 + 5k$, $v = 7 - 17k$ avec $k \in \mathbb{Z}$.
 
 Pour l'équation $17u + 5v = 3$, on multiplie la relation précédente par $3$ :
 
@@ -116,5 +116,5 @@ $$
 Vérification : $5 \times 2 = 10 = 7 + 3 \equiv 3 \pmod 7$. ✓
 
 :::remarque Méthode de contrôle
-Pour tout exercice d'arithmétique : décomposition $\to$ formule $\to$ **vérification numérique** (ici $12 \times 3780 = 420 \times 756$, et $1024 = 7 \times 146 + 2$). Le contrôle ne coûte qu'une ligne et sécurise les points.
+Pour tout exercice d'arithmétique : décomposition $\to$ formule $\to$ **vérification numérique** (ici $84 \times 3780 = 420 \times 756 = 317\,520$, et $1024 = 7 \times 146 + 2$). Le contrôle ne coûte qu'une ligne et sécurise les points.
 :::

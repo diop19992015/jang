@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Cinétique chimique : vitesses, facteurs et catalyse
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Sépare les trois parties : calcul de vitesse, facteurs cinétiques, catalyse.
   - Utilise toujours le rapport des coefficients stœchiométriques entre espèces.

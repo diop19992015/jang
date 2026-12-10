@@ -18,6 +18,8 @@ source: https://samacours.com/programmes/terminale/sciences
 :::remarque À quoi ça sert au BAC ?
 Les réactions nucléaires regroupent les questions les plus « modernes » du programme : **$E = \Delta m\,c^2$**, **loi de décroissance radioactive** $N = N_0 e^{-\lambda t}$, **fission/fusion** et **protection**. Le BAC alterne calculs (énergie de liaison, activité, demi-vie) et questions de rédaction (sources d’énergie, gestion des déchets, radioprotection). C’est un chapitre généreux : les formules sont peu nombreuses, les points de méthode bien balisés.
 
+:::
+
 ## Noyaux, masse et énergie de liaison
 
 :::formule Notation nucléaire

@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Électron dans un champ électrique et virage
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Traite le mouvement comme un projectile en remplaçant $g$ par $a = eE/m_e$.
   - Pour le virage, compare la force centripète nécessaire à l’adhérence maximale.

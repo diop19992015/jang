@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Fonctions réciproques et exploitation graphique
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - $f$ est strictement croissante sur $[0\,;+\infty[$ : elle est donc bijective et admet une réciproque.
   - Pour calculer $f^{-1}(7)$, résous $x^2 = 7$ en ne gardant que les valeurs de l'image de $f$.
@@ -102,7 +101,7 @@ $$
 \boxed{A'(1\,;7)}
 $$
 
-*Vérification :* $A'$ est sur $D$ ? $-1 + 10 = 9 \neq 7$… **non** : la distance $AA'$ doit être perpendiculaire à $D$ et $M$ milieu. Revérifions : $A'(1\,;7)$, milieu de $[AA']$ : $\left(\dfrac{3+1}{2}\,;\dfrac{9+7}{2}\right) = (2\,;8) = M$ $ \checkmark$ ; vecteur $\vec{AA'} = (-2\,;-2)$, de pente $\dfrac{-2}{-2} = 1$ : bien perpendiculaire à $D$ (pente $-1$) $ \checkmark$ Et $A'$ sur $D$ ? $y = -1 + 10 = 9 \neq 7$ : **erreur** — le symétrique doit être sur $D$. Reprenons : $A'$ n'a pas besoin d'être sur $D$ ; c'est $M$ qui doit être sur $D$ (vérifié : $-2 + 10 = 8$ $ \checkmark$) et $[AA']$ perpendiculaire à $D$ (vérifié). Le symétrique est donc bien $A'(1\,;7)$ : $A'$ est de l'autre côté de $D$, à égale distance.
+*Vérification :* le milieu de $[AA']$ est $\left(\dfrac{3+1}{2}\,;\dfrac{9+7}{2}\right) = (2\,;8) = M$, qui est bien sur $D$ ($-2 + 10 = 8$) ; et $\overrightarrow{AA'} = (-2\,;-2)$ a pour pente $1$, donc $(AA')$ est perpendiculaire à $D$ (pente $-1$). Le point $A'$ n'a pas à être sur $D$ : il est de l'autre côté de la droite, à la même distance que $A$.
 
 $$
 \boxed{A'(1\,;7)}

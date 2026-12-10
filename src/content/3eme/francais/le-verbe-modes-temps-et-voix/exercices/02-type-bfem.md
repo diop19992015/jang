@@ -2,7 +2,6 @@
 titre: Type BFEM — Modes, temps et voix du verbe
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Repère d’abord l’auxiliaire et le participe passé pour identifier le temps.
   - Applique la table de concordance : la principale est-elle au présent ou au passé ?

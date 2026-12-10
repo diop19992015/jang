@@ -19,8 +19,8 @@ Quelle est la période de la deuxième révolution industrielle ?
 Quelles sont les deux grandes sources d’énergie nouvelles de 1870-1914 ?
 
 - [ ] La vapeur et le charbon
-- [ ] Le gaz de houille et l’hydraulique
 - [x] L’électricité et le pétrole
+- [ ] Le gaz de houille et l’hydraulique
 - [ ] Le bois et l’éolien
 
 > L’électricité (dynam Gramme 1870, ampoule Edison 1879) et le pétrole (puits de Spindletop 1901) sont les deux énergies novatrices ; le charbon, lui, vient de la première révolution industrielle mais reste dominant.
@@ -29,9 +29,9 @@ Quelles sont les deux grandes sources d’énergie nouvelles de 1870-1914 ?
 
 Quelle innovation industrielle est rendue possible par le procédé Bessemer (1856) ?
 
-- [x] La production de l’acier en grandes quantités
 - [ ] La construction de la première automobile
 - [ ] L’invention du téléphone
+- [x] La production de l’acier en grandes quantités
 - [ ] Le raffinage du pétrole
 
 > Le procédé Bessemer (1856), puis Martin-Siemens (1864), permet de fabriquer de l’acier bon marché : c’est le fondement de la sidérurgie moderne, qui fournit rails, ponts et navires.

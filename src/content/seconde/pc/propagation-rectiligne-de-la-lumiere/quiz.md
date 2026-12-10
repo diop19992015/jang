@@ -7,8 +7,8 @@ demo: false
 
 Comment la lumière se propage-t-elle dans un milieu homogène et transparent ?
 
-- [ ] En ligne courbe, toujours vers le bas
 - [x] En ligne droite : les rayons sont rectilignes
+- [ ] En ligne courbe, toujours vers le bas
 - [ ] En zigzag aléatoire
 - [ ] Uniquement si le milieu est noir
 
@@ -19,8 +19,8 @@ Comment la lumière se propage-t-elle dans un milieu homogène et transparent ?
 Quelle est la différence entre ombre propre et pénombre ?
 
 - [ ] L’ombre propre est plus claire que la pénombre
-- [x] L’ombre propre ne reçoit aucun rayon de la source, la pénombre n’en reçoit qu’une partie
 - [ ] La pénombre n’existe que pour une source ponctuelle
+- [x] L’ombre propre ne reçoit aucun rayon de la source, la pénombre n’en reçoit qu’une partie
 - [ ] Ce sont deux noms pour la même zone
 
 > **Ombre propre** : aucun rayon de la source n’atteint la zone → obscurité totale. **Pénombre** : seulement **une partie** des rayons est occultée → lumière atténuée. La pénombre apparaît surtout avec une source **étendue** ; une source ponctuelle ne donne que de l’ombre propre.
@@ -29,8 +29,8 @@ Quelle est la différence entre ombre propre et pénombre ?
 
 Pourquoi voit-on la Lune briller la nuit ?
 
-- [ ] Parce qu’elle produit sa propre lumière
 - [x] Parce qu’elle renvoie la lumière du Soleil : c’est une source secondaire
+- [ ] Parce qu’elle produit sa propre lumière
 - [ ] Parce qu’elle accumule la lumière du jour
 - [ ] Parce que l’atmosphère terrestre l’éclaire
 
@@ -41,8 +41,8 @@ Pourquoi voit-on la Lune briller la nuit ?
 Dans une chambre noire, quelle est la caractéristique de l’image formée ?
 
 - [ ] Droite et en couleur
-- [x] Renversée (tête en bas et gauche/droite inversés), car les rayons traversent l’orifice en ligne droite
 - [ ] Invisible, car il n’y a pas de lentille
+- [x] Renversée (tête en bas et gauche/droite inversés), car les rayons traversent l’orifice en ligne droite
 - [ ] Agrandie par rapport à l’objet
 
 > Les rayons rectilignes se croisent à l’orifice : le haut de l’objet est projeté en bas, la gauche à droite → image **inversée**. C’est la démonstration même de la propagation rectiligne et le principe de l’appareil photo.

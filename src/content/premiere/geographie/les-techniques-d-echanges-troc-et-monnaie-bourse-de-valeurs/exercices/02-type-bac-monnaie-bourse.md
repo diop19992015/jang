@@ -1,9 +1,8 @@
 ---
-titre: "BAC — Troc, monnaie et bourse : analyse de documents"
+titre: "Sujet type BAC — Troc, monnaie et bourse : analyse de documents"
 description: Sujet d’examen — analyse de documents sur les techniques d’échange.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Définis toujours les notions avant de les utiliser : monnaie, action, bourse.
   - Appuie-toi sur les chiffres du document (cotation, variation, %) avec leur date.
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** « Dans le troc, l’échange exige que chacun désire précisément le bien que l’autre propose. La monnaie, elle, sert à mesurer la valeur, à payer et à conserver du pouvoir d’achat. » (d’après un manuel d’économie)
 

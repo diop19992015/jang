@@ -19,7 +19,7 @@ source: https://samacours.com/programmes/terminale/mathematiques
 :::formule Primitives usuelles
 $$
 \int x^n dx = \frac{x^{n+1}}{n+1} + k \;(n \neq -1), \qquad
-\int \frac{1}{x} dx = ln\|x\| + k, \qquad
+\int \frac{1}{x} dx = \ln\vert x\vert + k, \qquad
 \int e^x dx = e^x + k
 $$
 
@@ -36,7 +36,7 @@ $$
 $$
 
 $$
-\int \frac{u'(x)}{u(x)} dx = ln\|u(x)\| + k
+\int \frac{u'(x)}{u(x)} dx = \ln\vert u(x)\vert + k
 $$
 :::
 
@@ -102,7 +102,7 @@ $$
 1. $F(b) + F(a)$ au lieu de $F(b) - F(a)$.
 2. Oublier $\dfrac{1}{a}$ pour $e^{ax}$ ou $\sin(ax)$.
 3. Annoncer « l'aire $= 0$ » quand l'intégrande change de signe : il faut sommer les aires **positives**.
-4. Utiliser $ln\,x$ au lieu de $ln\|x\|$ quand l'intervalle contient des valeurs négatives.
+4. Utiliser $\ln\,x$ au lieu de $\ln\vert x\vert$ quand l'intervalle contient des valeurs négatives.
 5. Oublier de soustraire l'intersection $g$ dans « aire entre deux courbes ».
 6. Laisser une réponse sans unité dans un problème géométrique.
 :::

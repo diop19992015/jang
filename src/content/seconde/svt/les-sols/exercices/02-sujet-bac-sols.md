@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Sols : identification et gestion
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Utilise la couleur, la texture et la localisation pour identifier chaque sol.
   - Justifie toujours ton diagnostic par deux critères du document.

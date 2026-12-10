@@ -65,7 +65,7 @@ $$
 :::
 
 :::remarque Pourquoi l’addition est-elle possible ?
-La double liaison est formée d’une liaison $\sigma$ (solide) et d’une liaison $\pi$ (plus faible) : c’est la liaison $\pi” qui se rompt en premier, ce qui rend les alcènes **réactifs**. Les alcanes, sans liaison π, sont stables : ils ne réagissent que difficilement (substitution).
+La double liaison est formée d’une liaison $\sigma$ (solide) et d’une liaison $\pi$ (plus faible) : c’est la liaison $\pi$ qui se rompt en premier, ce qui rend les alcènes **réactifs**. Les alcanes, sans liaison π, sont stables : ils ne réagissent que difficilement (substitution).
 :::
 
 ## Polymérisation

@@ -2,7 +2,6 @@
 titre: Type BAC — Unité et diversité du monde musulman
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 = discours d’une organisation islamique : repère « unité », « OCI », la date (1969).
   - Document 2 = témoignage sénégalais : repère « confrérie », « tolérance », « laïcité ».

@@ -7,8 +7,8 @@ demo: false
 
 Comment calcule-t-on la densité brute de population ?
 
-- [x] Population totale divisée par la superficie totale, en km²
 - [ ] Superficie divisée par la population
+- [x] Population totale divisée par la superficie totale, en km²
 - [ ] Population divisée par le nombre de villes
 - [ ] Nombre d’habitants urbains divisé par la population totale
 
@@ -29,10 +29,10 @@ Le Sénégal compte 18 000 000 d’habitants pour 196 722 km². Quelle est sa de
 
 Pourquoi place-t-on des teintes foncées là où la densité est forte ?
 
-- [x] Par convention : plus la densité est élevée, plus la teinte est foncée
 - [ ] Parce que les forêts sont foncées
 - [ ] Pour signaler les zones désertiques
 - [ ] Ce choix est imposé par la topographie
+- [x] Par convention : plus la densité est élevée, plus la teinte est foncée
 
 > C’est une **convention cartographique** : le dégradé de teintes doit aller de la valeur la plus faible (clair) à la plus forte (foncé), avec une légende explicite.
 
@@ -40,9 +40,9 @@ Pourquoi place-t-on des teintes foncées là où la densité est forte ?
 
 Quelle est la densité agricole du Sénégal si la population est de 18 millions et la superficie exploitée de 70 000 km² ?
 
-- [x] Environ 257 habitants par km² cultivé
 - [ ] Environ 91 habitants par km² cultivé
 - [ ] Environ 25 habitants par km² cultivé
 - [ ] Environ 1 000 habitants par km² cultivé
+- [x] Environ 257 habitants par km² cultivé
 
 > 18 000 000 ÷ 70 000 ≈ **257 hab/km² cultivés** : elle mesure la pression sur la terre arable, bien plus forte que la densité brute (91).

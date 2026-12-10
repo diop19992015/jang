@@ -18,9 +18,9 @@ Quelle est la vergence d’une lentille de distance focale $f = +0{,}25\ \mathrm
 
 Une lentille a une vergence $V = -5\ \mathrm{D}$. Que peut-on affirmer ?
 
-- [x] C’est une lentille divergente de distance focale $f = -0{,}20\ \mathrm{m} = -20\ \mathrm{cm}$
 - [ ] C’est une lentille convergente de focale $20\ \mathrm{cm}$
 - [ ] C’est une lentille convergente de focale $5\ \mathrm{cm}$
+- [x] C’est une lentille divergente de distance focale $f = -0{,}20\ \mathrm{m} = -20\ \mathrm{cm}$
 - [ ] C’est une lentille divergente de focale $5\ \mathrm{cm}$
 
 > $V < 0$ ⇒ lentille divergente. $f = 1/V = 1/(-5) = -0{,}20\ \mathrm{m} = -20\ \mathrm{cm}$. Le signe négatif de $f$ traduit la divergence.
@@ -40,8 +40,8 @@ Un objet est placé à $15\ \mathrm{cm}$ d’une lentille convergente de $f = 10
 
 Quelle lentille convient pour corriger la myopie d’un élève ?
 
-- [ ] Une lentille convergente de $+2\ \mathrm{D}$
 - [x] Une lentille divergente (verre négatif, par ex. $-2{,}5\ \mathrm{D}$)
+- [ ] Une lentille convergente de $+2\ \mathrm{D}$
 - [ ] Aucune correction n’est nécessaire
 - [ ] Une lentille convergente de $+4\ \mathrm{D}$
 

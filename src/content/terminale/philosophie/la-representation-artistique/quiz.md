@@ -8,9 +8,9 @@ demo: false
 Que signifie « le beau plaît universellement sans concept » (Kant) ?
 
 - [ ] Le beau se démontre par des règles exactes
-- [x] Le beau plaît sans preuve ni règle, mais je demande à tous les autres de m’approuver
 - [ ] Seuls les philosophes peuvent juger du beau
 - [ ] Le beau est identique pour tout le monde, sans exception
+- [x] Le beau plaît sans preuve ni règle, mais je demande à tous les autres de m’approuver
 
 > « Sans concept » = je ne **prouve** pas : le plaisir est immédiat. « Universellement » = j’exige l’accord des autres. C’est le jugement de goût : subjectif dans son origine, universel dans sa prétention — ce qui permet de discuter d’art sans règle stricte ni « chacun son goût ».
 
@@ -18,8 +18,8 @@ Que signifie « le beau plaît universellement sans concept » (Kant) ?
 
 Qu’est-ce que la *mimesis* (Aristote) ?
 
-- [ ] L’expression d’une émotion intérieure
 - [x] L’imitation du réel, et notamment des actions humaines, par l’art
+- [ ] L’expression d’une émotion intérieure
 - [ ] La déformation volontaire de la forme
 - [ ] La création d’un monde sans rapport au réel
 
@@ -40,8 +40,8 @@ Selon Senghor, quelle est la particularité de l’expérience artistique africa
 
 Pourquoi la création artistique exige-t-elle à la fois technique et liberté ?
 
-- [ ] Parce que la technique suffit à faire une œuvre
 - [x] Parce que le savoir-faire donne les moyens, tandis que l’intention et l’originalité donnent le sens : une copie parfaite n’est pas une œuvre
+- [ ] Parce que la technique suffit à faire une œuvre
 - [ ] Parce que le génie n’a besoin d’aucun apprentissage
 - [ ] Parce que la liberté consiste à ignorer les règles
 

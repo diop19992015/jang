@@ -1,9 +1,8 @@
 ---
-titre: "BAC — L’indépendance d’Haïti : analyse de documents"
+titre: "Sujet type BAC — L’indépendance d’Haïti : analyse de documents"
 description: Sujet d’examen — analyse de documents et dissertation sur 1791-1804.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifie la nature, l’auteur et la date de chaque document avant de le commenter.
   - Explique toujours le lien 1789 ↔ Saint-Domingue : c’est la clé du sujet.
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** « Tous les hommes naissent et demeurent libres et égaux en droits. » (Déclaration des droits de l’homme et du citoyen, 26 août 1789, France.)
 

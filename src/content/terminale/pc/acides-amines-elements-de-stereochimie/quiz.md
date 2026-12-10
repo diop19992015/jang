@@ -41,8 +41,8 @@ Quelle est la différence entre dénaturation et hydrolyse d’une protéine ?
 Pourquoi la glycine est-elle la seule à ne pas avoir d’énantiomères ?
 
 - [ ] Parce qu’elle ne porte pas de carbone α
-- [x] Parce que son carbone α porte deux hydrogènes : quatre groupes différents exigés
 - [ ] Parce qu’elle est toujours sous forme zwitterion
+- [x] Parce que son carbone α porte deux hydrogènes : quatre groupes différents exigés
 - [ ] Parce qu’elle est insoluble
 
 > Avec $R = H$, le carbone α porte $-H$, $-H$, $-NH_2$, $-COOH$ : deux substituants identiques, donc pas de carbone asymétrique. La molécule est superposable à son image miroir (achirale).

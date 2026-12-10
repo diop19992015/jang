@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Électricité dans notre environnement
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Influence = sans contact : attirer les charges, mettre à la terre, déconnecter, retirer le chargeur.
   - Q = n·e avec e = 1,6 × 10⁻¹⁹ C ; excès d’électrons → Q < 0, déficit → Q > 0.

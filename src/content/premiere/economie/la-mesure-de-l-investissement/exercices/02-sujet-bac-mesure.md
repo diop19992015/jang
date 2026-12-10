@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Mesurer et interpréter l’investissement d’un pays
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Pose les trois formules avant tout calcul.
   - Compare toujours taux marginal et taux moyen : c’est le cœur de l’analyse.

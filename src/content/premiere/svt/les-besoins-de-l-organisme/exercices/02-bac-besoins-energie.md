@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Besoins en matière et en énergie
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : appliquez la formule du bon sexe, puis le coefficient d’activité.
   - Document 2 : identifiez les groupes d’aliments manquants avant de conclure.

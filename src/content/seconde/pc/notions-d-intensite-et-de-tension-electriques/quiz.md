@@ -19,8 +19,8 @@ Comment doit-on brancher un ampèremètre et un voltmètre dans un circuit ?
 On veut mesurer une intensité d’environ $0{,}8\ \mathrm{A}$ avec un ampèremètre possédant les calibres $600\ \mathrm{mA}$, $3\ \mathrm{A}$ et $10\ \mathrm{A}$. Quel calibre choisir ?
 
 - [ ] Le calibre $600\ \mathrm{mA}$, le plus précis
-- [x] Le calibre $3\ \mathrm{A}$ : le plus proche mais supérieur à la valeur mesurée
 - [ ] Le calibre $10\ \mathrm{A}$, le plus sûr
+- [x] Le calibre $3\ \mathrm{A}$ : le plus proche mais supérieur à la valeur mesurée
 - [ ] Peu importe, tous donnent la même lecture
 
 > $0{,}8\ \mathrm{A} = 800\ \mathrm{mA} > 600\ \mathrm{mA}$ : le calibre $600\ \mathrm{mA}$ serait **dépassé** (aiguille en butée, risque de destruction). La règle : prendre le calibre **le plus proche mais supérieur** → $3\ \mathrm{A}$, précis et sans dépassement. Le $10\ \mathrm{A}$ marcherait aussi mais la lecture y serait moins fine (moins de précision).
@@ -29,8 +29,8 @@ On veut mesurer une intensité d’environ $0{,}8\ \mathrm{A}$ avec un ampèrem�
 
 À l’oscilloscope, la forme d’onde occupe 4 divisions horizontales pour une période, la base de temps étant réglée à $5\ \mathrm{ms/div}$. Que vaut la fréquence ?
 
-- [ ] $50\ \mathrm{Hz}$
 - [x] $T = 4 \times 5 = 20\ \mathrm{ms}$, donc $f = 1/T = 50\ \mathrm{Hz}$
+- [ ] $50\ \mathrm{Hz}$
 - [ ] $0{,}8\ \mathrm{Hz}$
 - [ ] $200\ \mathrm{Hz}$
 

@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Limites et formes indéterminées
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Pour $\dfrac{x^2 + 2x - 3}{x - 1}$, factorise le numérateur : le facteur $(x - 1)$ apparaît.
   - Pour les limites à l’infini, compare les degrés ou divise par $x^2$.

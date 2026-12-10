@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Élasticité-revenu et structure de la consommation
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Sépare bien les variations en % (numérateur = quantité, dénominateur = revenu).
   - Annonce les trois lois d’Engel avant de les illustrer.

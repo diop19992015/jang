@@ -26,7 +26,7 @@ source: https://samacours.com/programmes/seconde/mathematiques
 :::formule Ensembles de définition
 | Fonction | Ensemble de définition |
 | --- | --- |
-| $x^2$, $x^3$, $\|x\|$ | $\mathbb{R}$ |
+| $x^2$, $x^3$, $\vert x\vert$ | $\mathbb{R}$ |
 | $1/x$ | $\mathbb{R}^*$ |
 | $\sqrt{x}$ | $[0\,;+\infty[$ |
 :::

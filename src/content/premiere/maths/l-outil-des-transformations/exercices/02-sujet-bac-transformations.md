@@ -3,7 +3,6 @@ titre: "Sujet type BAC — Transformations du plan"
 description: Sujet d’examen — translations, homothéties, symétries et compositions.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Pour chaque image, écris la formule analytique de la transformation avant de calculer.
   - Pour les points invariants, rappelle la définition : $T(M) = M$.

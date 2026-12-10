@@ -8,8 +8,8 @@ demo: false
 Quelle est la structure correcte d’une synthèse de documents ?
 
 - [ ] Document 1 → document 2 → document 3, chacun résumé en entier
-- [x] Introduction, convergences, divergences, complémentarité et bilan neutre
 - [ ] Introduction, avis personnel, développement, conclusion personnelle
+- [x] Introduction, convergences, divergences, complémentarité et bilan neutre
 - [ ] Une partie par figure de style trouvée dans les documents
 
 > Le plan doit être **thématique**, pas document par document : on regroupe ce que les documents ont en commun, puis ce où ils divergent. Résumer les documents l’un après l’autre est un résumé successif, pas une synthèse.
@@ -41,8 +41,8 @@ Un document sur le thème est absent de ta copie. Que se passe-t-il ?
 Quel connecteur introduit correctement une divergence entre deux documents ?
 
 - [ ] *« De plus… »*
-- [x] *« En revanche… »*
 - [ ] *« Ainsi… »*
 - [ ] *« Par exemple… »*
+- [x] *« En revanche… »*
 
 > *En revanche, cependant, au contraire, tandis que* marquent l’opposition : ils prouvent que tu as mis les documents en relation. *De plus* ajoute, *ainsi* conclut, *par exemple* introduit une illustration — inutile puisque les exemples sont déjà dans les documents.

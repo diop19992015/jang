@@ -2,7 +2,6 @@
 titre: Type BFEM — La planète Terre, un village ? Les enjeux du système-monde
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Commence par définir les mots-clés de la question (mondialisation, flux, interdépendance).
   - Dans l'analyse de documents, cite toujours une phrase ou un chiffre du document comme preuve.

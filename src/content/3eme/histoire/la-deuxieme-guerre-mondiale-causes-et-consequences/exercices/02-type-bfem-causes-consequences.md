@@ -2,7 +2,6 @@
 titre: Type BFEM — Les causes et les conséquences de la Deuxième Guerre mondiale
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Analyse chaque document en trois temps : situation, nature, message.
   - Pour la question de cours, structure ta réponse : contexte, arguments datés, bilan.

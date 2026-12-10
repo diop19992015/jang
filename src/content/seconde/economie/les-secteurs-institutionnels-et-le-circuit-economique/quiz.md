@@ -8,8 +8,8 @@ demo: false
 Quel est le critère de classement d’un agent dans un secteur institutionnel ?
 
 - [ ] Sa taille et le nombre de ses salariés
-- [x] Son activité principale et sa ressource principale
 - [ ] Son année de création
+- [x] Son activité principale et sa ressource principale
 - [ ] Le nom de son propriétaire
 
 > Un secteur institutionnel regroupe les agents au comportement comparable : on classe d’après ce qu’ils font principalement et d’où vient essentiellement leur revenu.
@@ -18,8 +18,8 @@ Quel est le critère de classement d’un agent dans un secteur institutionnel ?
 
 Une banque sénégalaise appartient à quel secteur ?
 
-- [ ] Sociétés non financières
 - [x] Sociétés financières
+- [ ] Sociétés non financières
 - [ ] Ménages
 - [ ] Administrations publiques
 
@@ -41,8 +41,8 @@ Dans un circuit économique, comment circulent les biens et l’argent ?
 Que sont les transferts sociaux de l’État (type Bourse de solidarité) ?
 
 - [ ] Des paiements avec contrepartie directe pour l’État
-- [x] Des redistributions versées sans contrepartie individuelle
 - [ ] Des exportations
+- [x] Des redistributions versées sans contrepartie individuelle
 - [ ] Des revenus du travail
 
 > Un transfert redistribue un revenu prélevé (impôts, taxes) sans que le bénéficiaire ne fournisse rien en échange : c’est la dimension redistributive des administrations publiques.

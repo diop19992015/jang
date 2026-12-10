@@ -8,8 +8,8 @@ demo: false
 Que se passe-t-il si la fréquence de la lumière incidente est inférieure au seuil photoélectrique ?
 
 - [ ] Les électrons sont émis après un délai
-- [x] Aucun électron n’est émis, quelle que soit l’intensité
 - [ ] Les électrons sont émis avec une grande énergie
+- [x] Aucun électron n’est émis, quelle que soit l’intensité
 - [ ] L’intensité finit toujours par compenser
 
 > Sous le seuil, un seul photon n’a pas assez d’énergie pour arracher un électron ($h\nu < W$) ; en additionner beaucoup ne change rien car les photons n’agissent pas collectivement.
@@ -19,9 +19,9 @@ Que se passe-t-il si la fréquence de la lumière incidente est inférieure au s
 Que devient l’énergie cinétique maximale des photoélectrons si l’on augmente l’intensité de la lumière (même fréquence) ?
 
 - [ ] Elle augmente
-- [x] Elle ne change pas : seul le nombre d’électrons augmente
 - [ ] Elle diminue
 - [ ] Elle devient nulle
+- [x] Elle ne change pas : seul le nombre d’électrons augmente
 
 > $E_c^{\max} = h\nu - W$ ne dépend pas de l’intensité. L’intensité augmente le nombre de photons par seconde, donc le courant, mais pas l’énergie de chaque photoélectron.
 

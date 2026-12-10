@@ -7,8 +7,8 @@ demo: false
 
 Quelle pyramide correspond à une population très jeune ?
 
-- [x] Une pyramide régulière, à base très large et à sommet étroit
 - [ ] Une pyramide régressive, à base étroite
+- [x] Une pyramide régulière, à base très large et à sommet étroit
 - [ ] Une pyramide en urne, à base resserrée
 - [ ] Une pyramide carrée, dont toutes les tranches sont égales
 
@@ -18,9 +18,9 @@ Quelle pyramide correspond à une population très jeune ?
 
 Que calcule le taux de dépendance démographique ?
 
-- [x] La part des enfants et des personnes âgées rapportée à la population en âge de travailler (15-64 ans)
 - [ ] Le nombre d’hommes pour 100 femmes
 - [ ] Le pourcentage de population urbaine
+- [x] La part des enfants et des personnes âgées rapportée à la population en âge de travailler (15-64 ans)
 - [ ] Le nombre de naissances pour 1 000 habitants
 
 > Le **taux de dépendance** = (0-14 ans + 65 ans et plus) ÷ 15-64 ans × 100 : il mesure la charge des dépendants sur la population active.
@@ -29,8 +29,8 @@ Que calcule le taux de dépendance démographique ?
 
 Pourquoi le Japon a-t-il une pyramide régressive ?
 
-- [x] Parce que la natalité y est très faible et l’espérance de vie très élevée
 - [ ] Parce que le pays reçoit beaucoup de jeunes migrants
+- [x] Parce que la natalité y est très faible et l’espérance de vie très élevée
 - [ ] Parce que sa population augmente rapidement
 - [ ] Parce que la majorité de ses habitants a moins de 15 ans
 
@@ -40,8 +40,8 @@ Pourquoi le Japon a-t-il une pyramide régressive ?
 
 Le sex-ratio d’un pays est de 150. Que signifie-t-il ?
 
-- [x] Il y a 150 hommes pour 100 femmes : excédent d’hommes
 - [ ] Il y a 150 femmes pour 100 hommes
+- [x] Il y a 150 hommes pour 100 femmes : excédent d’hommes
 - [ ] 150 % de la population vit en ville
 - [ ] La population vieillit de 150 ans en moyenne
 

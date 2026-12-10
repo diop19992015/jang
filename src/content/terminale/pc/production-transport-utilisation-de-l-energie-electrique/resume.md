@@ -68,17 +68,17 @@ $$
 
 ## Méthode express
 
-1. Alternateur : identifier $N$, $B$, $\\mathcal{S}$, $\\omega$ (via $2\\pi f$) → $E_m$, puis efficace $E_m/\\sqrt{2}$.
+1. Alternateur : identifier $N$, $B$, $\mathcal{S}$, $\omega$ (via $2\pi f$) → $E_m$, puis efficace $E_m/\sqrt{2}$.
 2. Transformateur : $U_1/U_2 = N_1/N_2$ ; trouver les spires ou l’autre tension ; intensités en **sens inverse**.
-3. Pertes : $I = P/U$, puis $P_{\\text{pertes}} = RI^2$ ; comparer deux modes de transport.
+3. Pertes : $I = P/U$, puis $P_{\text{pertes}} = RI^2$ ; comparer deux modes de transport.
 4. Facture : convertir en kWh, $E = Pt$, multiplier par le tarif ; ajouter l’abonnement.
 5. Sécurité : relier chaque dispositif à sa fonction (terre, disjoncteur, différentiel).
-6. Centrales : calculer $\\eta$ et situer la source dans la chaîne énergie primaire → utile.
+6. Centrales : calculer $\eta$ et situer la source dans la chaîne énergie primaire → utile.
 
 :::erreur Les erreurs qui coûtent des points
-1. Confondre tension maximale et efficace ($/\\sqrt{2}$).
+1. Confondre tension maximale et efficace ($/\sqrt{2}$).
 2. Appliquer $U_1/U_2 = N_1/N_2$ avec les grandeurs interverties.
-3. Oublier $1\ \\text{kWh} = 3{,}6$ MJ ou facturer en W.
+3. Oublier $1\ \text{kWh} = 3{,}6$ MJ ou facturer en W.
 4. Penser que le transformateur marche en continu.
 5. Dire que le différentiel protège les câbles (c’est le disjoncteur).
 :::
@@ -89,9 +89,9 @@ $$
 - **Transformateur** : appareil modifiant la tension alternative ($U_1/U_2 = N_1/N_2$).
 - **Haute tension (HT)** : tension élevée pour transporter l’électricité sur longue distance.
 - **Pertes Joule** : énergie perdue en chaleur dans les lignes, $RI^2$.
-- **Puissance souscrite** : puissance maximale contractée, $U I_{\\max}$.
+- **Puissance souscrite** : puissance maximale contractée, $U I_{\max}$.
 - **kWh** : unité d’énergie facturée ($3{,}6$ MJ).
 - **Sécurité** : terre, disjoncteur, interrupteur différentiel 30 mA.
-- **Rendement $\\eta$** : rapport entre énergie sortie et énergie entrée.
+- **Rendement $\eta$** : rapport entre énergie sortie et énergie entrée.
 - **Mix électrique** : partage des sources de production (thermique, solaire, éolien…).
 - **Délestage** : coupure programmée quand l’offre ne suit pas la demande.

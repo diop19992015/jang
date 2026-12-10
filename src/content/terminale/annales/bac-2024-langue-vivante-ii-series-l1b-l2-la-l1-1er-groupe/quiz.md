@@ -9,8 +9,8 @@ Quel est le meilleur titre du texte du sujet (item 5) ?
 
 - [ ] The benefits of artificial beauty
 - [ ] Artificial beauty is better than natural beauty
-- [x] Beauty in society
 - [ ] How to make up properly
+- [x] Beauty in society
 
 > Le corrigé officiel donne **c**. Le texte présente successivement l'obsession de la beauté (§1), l'histoire de la beauté artificielle (§2), ses excès chez les femmes et les hommes (§3) puis le retour à la beauté naturelle (§4) : « Beauty in society » seul couvre l'ensemble. Les deux autres titres ne prennent qu'une partie du texte, de plus de façon partisane.
 
@@ -18,8 +18,8 @@ Quel est le meilleur titre du texte du sujet (item 5) ?
 
 Dans le paragraphe 1, quel mot du texte signifie « fashionable » (item 1) ?
 
-- [ ] beautiful
 - [x] trendy
+- [ ] beautiful
 - [ ] natural
 - [ ] harmful
 
@@ -29,9 +29,9 @@ Dans le paragraphe 1, quel mot du texte signifie « fashionable » (item 1) ?
 
 Quelle est la bonne réponse pour compléter : « You use skin lightening creams, (15) you? » ?
 
-- [x] don't
 - [ ] do
 - [ ] didn't
+- [x] don't
 - [ ] aren't
 
 > Le corrigé officiel donne **don't** : la phrase est affirmative au présent simple avec « you » → tag négatif « don't you ». « do » serait le tag d'une phrase négative, « didn't » exigerait le passé dans les deux parties, et « aren't » ne correspond pas à l'auxiliaire du verbe *use*.

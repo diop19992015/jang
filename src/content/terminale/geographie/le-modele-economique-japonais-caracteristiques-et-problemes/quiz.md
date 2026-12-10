@@ -8,8 +8,8 @@ demo: false
 Quelle est la caractéristique fondamentale du modèle économique japonais ?
 
 - [ ] La richesse en pétrole et en gaz
-- [x] Importer des matières premières, les transformer et exporter des produits finis de haute qualité
 - [ ] L’autarcie totale : aucun import ni export
+- [x] Importer des matières premières, les transformer et exporter des produits finis de haute qualité
 - [ ] L’agriculture comme première richesse
 
 > Le Japon ne dispose presque d’aucune ressource : il importe énergie et matières premières, les transforme dans ses usines littorales et exporte voitures, électronique et robots qui lui rapportent la plus-value.
@@ -18,8 +18,8 @@ Quelle est la caractéristique fondamentale du modèle économique japonais ?
 
 Qu’est-ce qu’un keiretsu ?
 
-- [ ] Un port japonais
 - [x] Un groupe d’entreprises japonaises liées (banques, industrie, commerce) qui coopèrent
+- [ ] Un port japonais
 - [ ] Une chaîne de montagnes
 - [ ] Une taxe à l’exportation
 

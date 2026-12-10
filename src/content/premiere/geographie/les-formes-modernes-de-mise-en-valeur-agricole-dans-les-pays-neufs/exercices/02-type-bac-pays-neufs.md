@@ -1,9 +1,8 @@
 ---
-titre: "BAC — L’agriculture des pays neufs : analyse de documents"
+titre: "Sujet type BAC — L’agriculture des pays neufs : analyse de documents"
 description: Sujet d’examen — analyse de documents sur les grandes exploitations des pays neufs.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Analyse chaque document : nature, message, chiffres clés.
   - Explique la puissance technique ET ses limites (environnement, concurrence).
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** « La ferme moyenne du Iowa cultive 350 hectares de maïs avec trois tracteurs et une moissonneuse. Le rendement atteint 10 tonnes à l’hectare, et plus de 80 % de la production est exportée. » (d’après le Département de l’Agriculture des États-Unis)
 

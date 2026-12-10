@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Relativité du mouvement et vitesses
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Pour chaque situation, cite le référentiel avant de conclure (repos ou mouvement).
   - Convertis systématiquement : km → m, min → s, km/h → m/s (÷ 3,6).

@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Education, values and peace
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Dans le texte, identifie le type de conditionnelle avant de conjuguer (réelle, irréelle au présent, irréelle au passé).
   - Pour la traduction, traduis d’abord l’idée (si + temps) puis choisis la structure.

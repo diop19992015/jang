@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Ressources en eau et minerais du Sénégal
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : reliez chaque niveau à son type de ressource et à sa nature (renouvelable ou non).
   - Document 2 : situez chaque minerai avant de donner son utilisation.

@@ -23,7 +23,7 @@ Les trois conditions : $f(a)$ défini · $\lim\limits_{x \to a} f(x)$ existe (la
 | $\sqrt{x}$ | $[0\,;+\infty[$ |
 | $\ln x$ | $]0\,;+\infty[$ |
 | $e^x$ | $\mathbb{R}$ |
-| $|x|$ | $\mathbb{R}$ |
+| $\vert x\vert$ | $\mathbb{R}$ |
 :::
 
 :::formule Stabilité

@@ -15,6 +15,8 @@ $$
 | die | dying | idem |
 | travel (UK) | travelling | le *l* se double |
 
+:::
+
 :::remarque Gérondif ou participe présent ?
 Le gérondif est utilisé **comme un nom** (*Reading is fun*) ; le participe présent entre dans un temps continu ou un groupe verbal (*They are reading*). Même orthographe, rôle différent.
 :::

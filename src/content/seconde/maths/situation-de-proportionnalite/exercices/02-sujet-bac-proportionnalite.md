@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Proportionnalité et pourcentages
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Construis le coefficient de proportionnalité à partir de la donnée de départ.
   - Traite successivement chaque variation en multipliant par le bon facteur.

@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Caractérisation de quelques ions
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Décris chaque observation complète : couleur du précipité OU dégagement de gaz, jamais « ça réagit ».
   - Écris les équations ioniques avec (aq) et (s) et vérifie l’équilibration en charge.

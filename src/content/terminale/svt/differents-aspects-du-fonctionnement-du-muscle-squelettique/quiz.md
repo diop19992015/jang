@@ -7,8 +7,8 @@ demo: false
 
 Qu’est-ce que la tétanisation ?
 
-- [ ] Une fatigue totale du muscle
 - [x] Une contraction soutenue obtenue par des stimulations rapprochées
+- [ ] Une fatigue totale du muscle
 - [ ] Une contraction isométrique unique
 - [ ] L’arrêt de l’influx nerveux
 
@@ -30,9 +30,9 @@ Quelle est la première source d’énergie utilisée pour un sprint de 100 m ?
 Que produit principalement la glycolyse anaérobie dans un muscle en effort ?
 
 - [ ] Du $CO_2$ et de l’eau
-- [x] Des lactates et un peu d’ATP
 - [ ] De la phosphocréatine
 - [ ] Du glycogène
+- [x] Des lactates et un peu d’ATP
 
 > Sans oxygène, la dégradation du glucose (**glycolyse**) produit de l’**ATP** en quantité limitée et des **lactates** s’accumulent, avec des ions $H^+$ qui abaissent le pH : c’est la sensation de brûlure pendant un effort intense.
 

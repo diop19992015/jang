@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Équilibre autour d’un axe : moment, levier et treuil
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Repère l’axe de rotation et mesure les bras **perpendiculaires** (convertis en mètres).
   - Écris Σ M antihoraire = Σ M horaire avant tout calcul.

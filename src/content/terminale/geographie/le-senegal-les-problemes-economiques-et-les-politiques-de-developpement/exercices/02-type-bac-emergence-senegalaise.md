@@ -2,7 +2,6 @@
 titre: "Type BAC — Le Sénégal : problèmes économiques et politiques de développement"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Décris les documents avec leurs chiffres avant d’analyser.
   - Structure la réponse : problèmes → politiques → résultats → bilan.
@@ -54,7 +53,7 @@ Carte de la CEDEAO : 15 pays, plus de 400 millions d’habitants, libre circulat
 
 **1. L’économie du Sénégal.**
 
-Le Sénégal a un PIB d’environ **30 milliards $** pour 18 millions d’habitants, soit un PIB/habitant modeste de **1 700 $**, mais une croissance **supérieure à 5 %** par an. Son économie reste **primaire** : plus de 60 % des actifs travaillent dans l’agriculture et la pêche, et le pays exporte des matières premières (arachide, thon, phosphates, pétrole) tout en important des produits finis (riz, blé, carburants).
+Le Sénégal a un PIB d’environ **30 milliards \$** pour 18 millions d’habitants, soit un PIB/habitant modeste de **1 700 \$**, mais une croissance **supérieure à 5 %** par an. Son économie reste **primaire** : plus de 60 % des actifs travaillent dans l’agriculture et la pêche, et le pays exporte des matières premières (arachide, thon, phosphates, pétrole) tout en important des produits finis (riz, blé, carburants).
 
 **2. La balance commerciale déficitaire.**
 

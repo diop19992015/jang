@@ -38,7 +38,7 @@ indices:
 
 **2. Émergence et développement.**
 
-Un **pays émergent** connaît une **croissance rapide** et gagne une place dans le commerce mondial, mais son revenu par habitant reste modeste et ses institutions, droits et services publics sont incomplets : la Chine est émergente avec un PIB/habitant d’environ 12 600 $. Un **pays développé** a atteint un niveau de vie élevé (plus de 40 000 $ par habitant), des services publics solides et des droits garantis, comme le Japon ou la France.
+Un **pays émergent** connaît une **croissance rapide** et gagne une place dans le commerce mondial, mais son revenu par habitant reste modeste et ses institutions, droits et services publics sont incomplets : la Chine est émergente avec un PIB/habitant d’environ 12 600 \$. Un **pays développé** a atteint un niveau de vie élevé (plus de 40 000 \$ par habitant), des services publics solides et des droits garantis, comme le Japon ou la France.
 
 **3. Quatre limites.**
 
@@ -49,4 +49,4 @@ Un **pays émergent** connaît une **croissance rapide** et gagne une place dans
 
 **4. Le Sénégal.**
 
-Non, le Sénégal n’est pas un pays émergent : son **PIB d’environ 28 milliards $** est très inférieur à celui des grandes puissances émergentes (Chine : environ 18 000 milliards $), et son **PIB par habitant d’environ 1 600 $** le classe parmi les pays à revenu intermédiaire, bien loin des dizaines de milliers de dollars des émergents. En revanche, il attire leurs investissements (Chine, Turquie, Inde), ce qui montre son ouverture à la nouvelle coopération mondiale.
+Non, le Sénégal n’est pas un pays émergent : son **PIB d’environ 28 milliards \$** est très inférieur à celui des grandes puissances émergentes (Chine : environ 18 000 milliards \$), et son **PIB par habitant d’environ 1 600 $** le classe parmi les pays à revenu intermédiaire, bien loin des dizaines de milliers de dollars des émergents. En revanche, il attire leurs investissements (Chine, Turquie, Inde), ce qui montre son ouverture à la nouvelle coopération mondiale.

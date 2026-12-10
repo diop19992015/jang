@@ -2,7 +2,6 @@
 titre: Type BFEM — Dossier : la résistance locale au Sénégal
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Repère d'abord la date et l'auteur de chaque document avant de répondre.
   - Pour le classement, écris les dates dans un coin puis remets les documents dans l'ordre.

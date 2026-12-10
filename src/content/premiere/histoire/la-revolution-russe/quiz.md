@@ -8,8 +8,8 @@ demo: false
 Combien de révolutions ont lieu en Russie en 1917 ?
 
 - [ ] Une seule, en janvier
-- [x] Deux : la révolution de février (chute du tsar) et celle d’octobre (bolcheviks)
 - [ ] Trois : février, mai, décembre
+- [x] Deux : la révolution de février (chute du tsar) et celle d’octobre (bolcheviks)
 - [ ] Aucune : le tsar abdique spontanément
 
 > En **février 1917** (mars du calendrier grégorien), les grèves de Petrograd font chuter le tsar ; en **octobre 1917** (7 novembre), les **bolcheviks** de Lénine prennent le pouvoir. Deux temps, deux enjeux.
@@ -30,9 +30,9 @@ Quelles sont les causes principales de la révolution russe ?
 Que signifie le slogan « pain, terre, paix » ?
 
 - [ ] Une recette de cuisine des bolcheviks
-- [x] Les trois promesses de Lénine : nourriture, terre aux paysans, sortie de la guerre
 - [ ] Le nom d’un traité
 - [ ] Le titre d’un journal tsariste
+- [x] Les trois promesses de Lénine : nourriture, terre aux paysans, sortie de la guerre
 
 > En **avril 1917**, Lénine revient en Russie et impose ses **thèses** : les bolcheviks promettent le **pain** aux villes, la **terre** aux paysans et la **paix** avec l’Allemagne — trois promesses qui font basculer les masses.
 

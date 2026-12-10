@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Reproduction des spermaphytes : analyse de documents
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : identifiez chaque étape par le nom du processus (pollinisation, tube, double fécondation).
   - Document 2 : comparez chaque valeur à la norme de germination.

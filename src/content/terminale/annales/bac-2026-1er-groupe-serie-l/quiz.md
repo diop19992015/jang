@@ -7,8 +7,8 @@ demo: false
 
 Dans le résumé du texte de Ndiaye et Semujanga, quelle est la thèse principale des premiers écrivains africains francophones ?
 
-- [ ] Ils imitent le roman réaliste français du XIXe siècle
 - [x] Ils puisent à la fois dans les conventions romanesques occidentales et dans l'oralité africaine millénaire
+- [ ] Ils imitent le roman réaliste français du XIXe siècle
 - [ ] Ils rejettent totalement l'héritage littéraire européen
 - [ ] Ils inventent un réalisme sans aucun rapport avec la tradition orale
 

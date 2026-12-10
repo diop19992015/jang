@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Lecture de micrographies et organisation cellulaire
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : comparez la limite extérieure puis cherchez chloroplastes, vacuole, centrioles.
   - Document 2 : reliez chaque numéro à une fonction, puis justifiez le lien structure / fonction.

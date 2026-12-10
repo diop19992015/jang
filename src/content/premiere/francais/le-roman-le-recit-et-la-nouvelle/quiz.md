@@ -7,9 +7,9 @@ demo: false
 
 Dans « Awa regarda la mer et pensa à son village », quel est le point de vue ?
 
+- [x] Troisième personne limitée
 - [ ] Troisième personne omniscient
 - [ ] Point de vue objectif
-- [x] Troisième personne limitée
 - [ ] Première personne homodiégétique
 
 > On suit **un seul** personnage (Awa) et ses pensées (*pensa à son village*) : c’est une focalisation **limitée**. Le narrateur serait omniscient s’il rapportait aussi les pensées d’autres personnages.
@@ -29,8 +29,8 @@ Quelle est la différence entre la nouvelle et le roman ?
 
 « Chaque matin, il prenait le taxi pour aller au lycée. » Quelle fréquence ?
 
-- [ ] Singulatif
 - [x] Itératif
+- [ ] Singulatif
 - [ ] Résumé
 - [ ] Scène
 
@@ -40,9 +40,9 @@ Quelle est la différence entre la nouvelle et le roman ?
 
 Dans « Il fallait bien partir. Il était tard. » , quelle forme de discours ?
 
+- [x] Discours indirect libre
 - [ ] Discours direct
 - [ ] Discours indirect
-- [x] Discours indirect libre
 - [ ] Discours rapporté avec introducteur
 
 > Il n’y a ni guillemets ni introducteur (*il dit que*) : la phrase est à la fois celle du narrateur et celle du personnage. C’est le **discours indirect libre**, signature du roman réaliste (Flaubert) et du roman africain.

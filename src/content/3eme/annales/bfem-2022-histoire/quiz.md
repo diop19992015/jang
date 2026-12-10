@@ -7,8 +7,8 @@ demo: false
 
 En quelle année le corps des tirailleurs sénégalais a-t-il été créé, et par qui ?
 
-- [ ] En 1885 par Lat Dior
 - [x] En 1857 par Faidherbe
+- [ ] En 1885 par Lat Dior
 - [ ] En 1898 par Samory Touré
 - [ ] En 1944 par le général de Gaulle
 
@@ -19,8 +19,8 @@ En quelle année le corps des tirailleurs sénégalais a-t-il été créé, et p
 Quel événement de 1944 a profondément indigné les tirailleurs et nourri le nationalisme africain ?
 
 - [ ] Le débarquement de Provence
-- [ ] La conférence de Brazzaville
 - [x] Le massacre de Thiaroye
+- [ ] La conférence de Brazzaville
 - [ ] La création du RDA
 
 > Le 1er décembre 1944, des tirailleurs rapatriés qui réclamaient leurs soldes sont tués par l'armée française à Thiaroye : cet événement provoque une profonde indignation et renforce les revendications d'égalité.
@@ -40,8 +40,8 @@ Parmi ces résistants, lequel illustre la résistance **non armée** à la colon
 
 Quelle est la principale cause de l'échec des résistances armées en Afrique ?
 
-- [ ] Le manque de courage des résistants
 - [x] La supériorité technique, organisationnelle et logistique de l'armée coloniale
+- [ ] Le manque de courage des résistants
 - [ ] Le refus des populations africaines de soutenir leurs chefs
 - [ ] L'absence totale de contacts entre royaumes africains
 

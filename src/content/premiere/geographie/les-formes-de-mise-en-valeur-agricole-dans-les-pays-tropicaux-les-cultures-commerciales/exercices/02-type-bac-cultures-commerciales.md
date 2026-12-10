@@ -1,9 +1,8 @@
 ---
-titre: "BAC — Les cultures commerciales : analyse de documents"
+titre: "Sujet type BAC — Les cultures commerciales : analyse de documents"
 description: Sujet d’examen — analyse de documents sur les cultures commerciales tropicales.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Analyse chaque document : nature, message, chiffres clés.
   - Explique les problèmes par des causes précises (cours, monoculture, transformation).
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** « Le Sénégal a produit environ 450 000 tonnes d’arachide en 2023, essentiellement dans les régions de Thiès, Diourbel, Kaolack et Fatick. Les prix sont fixés sur les marchés de Kaolack et Touba Toulde, puis l’huile est exportée depuis le port de Dakar. » (d’après la CNIAA)
 

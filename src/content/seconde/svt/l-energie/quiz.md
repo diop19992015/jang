@@ -19,8 +19,8 @@ Quelle énergie une éolienne convertit-elle en électricité ?
 Laquelle de ces sources est NON renouvelable ?
 
 - [ ] Le soleil
-- [ ] Le vent
 - [x] Le gaz naturel
+- [ ] Le vent
 - [ ] L’hydraulique
 
 > Le gaz naturel est un combustible fossile : il s’épuise et ne se régénère pas à l’échelle humaine. Le soleil, le vent et l’eau sont des sources en flux perpétuel.
@@ -41,8 +41,8 @@ Un rendement de 50 % signifie que…
 Quelle mesure protège le plus directement les forêts face au charbon de bois ?
 
 - [ ] Augmenter la production de charbon de bois
-- [x] Distribuer des fours solaires et des cuisinières améliorées
 - [ ] Développer les lampes à pétrole
+- [x] Distribuer des fours solaires et des cuisinières améliorées
 - [ ] Importer plus de pétrole
 
 > Les fours solaires et cuisinières améliorées réduisent le besoin en charbon de bois : moins de bois coupé, donc forêts et sols préservés.

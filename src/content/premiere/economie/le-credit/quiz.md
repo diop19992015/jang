@@ -18,9 +18,9 @@ Quels sont les quatre éléments constitutifs d’une opération de crédit ?
 
 Un ménage emprunte 500 000 FCFA à 10 % par an sur 3 ans. Quel montant d’intérêts paie-t-il ?
 
+- [x] 150 000 FCFA : $500\,000 \times 0{,}10 \times 3$
 - [ ] 50 000 FCFA, soit 10 % du capital
 - [ ] 300 000 FCFA, soit 10 % sur 3 ans sans conversion
-- [x] 150 000 FCFA : $500\,000 \times 0{,}10 \times 3$
 - [ ] 650 000 FCFA, soit le total à rembourser
 
 > $\text{Intérêts} = \text{capital} \times \text{taux annuel} \times \text{durée} = 500\,000 \times 0{,}10 \times 3 = 150\,000$ FCFA. Le **total à rembourser** est 500 000 + 150 000 = 650 000 FCFA : la question demandait les intérêts, pas le total.
@@ -30,8 +30,8 @@ Un ménage emprunte 500 000 FCFA à 10 % par an sur 3 ans. Quel montant d’int�
 Quelle est la différence entre le marché monétaire et le marché financier ?
 
 - [ ] Le marché monétaire concerne les billets imprimés, le financier les actions
-- [x] Le marché monétaire traite la liquidité à court terme (moins d’un an), le financier les capitaux à long terme (plus d’un an)
 - [ ] Les deux marchés financent uniquement l’État
+- [x] Le marché monétaire traite la liquidité à court terme (moins d’un an), le financier les capitaux à long terme (plus d’un an)
 - [ ] Le marché financier n’existe qu’en France, le monétaire au Sénégal
 
 > Le **marché monétaire** regroupe les prêts et titres de **court terme** (< 1 an) entre banques, BCEAO et Trésor (bons du Trésor). Le **marché financier** concerne les **capitaux à long terme** (actions, obligations) cotés sur la **BRVM** : c’est lui qui finance l’investissement durable.

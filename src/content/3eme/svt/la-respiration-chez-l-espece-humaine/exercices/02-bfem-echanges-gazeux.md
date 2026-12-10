@@ -2,7 +2,6 @@
 titre: Sujet type BFEM — Échanges gazeux et transport de l'oxygène
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Analyse d'abord les documents : repère le sens des flèches entre l'alvéole et le sang.
   - Pour la rédaction, emploie les mots exacts : diffusion, alvéole, hémoglobine, sang artériel.

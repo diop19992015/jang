@@ -1,17 +1,16 @@
 ---
-titre: "BAC — L’Afrique dans la Première Guerre mondiale : analyse de documents"
+titre: "Sujet type BAC — L’Afrique dans la Première Guerre mondiale : analyse de documents"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Trois rôles : théâtre, hommes, ressources.
   - Dates : Togo 1914, Cameroun 1916, Tanzanie nov. 1918, mandats 1919-1920.
-  - Termine par les tirailleurs sénégalais et le congrès de Dakar (1921).
+  - Termine par les tirailleurs sénégalais et le congrès panafricain (1919).
 ---
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** « Les troupes germano-africaines ont continué la lutte jusqu’au 14 novembre 1918, soit plusieurs jours après l’armistice d’Europe. » (Rapport militaire britannique sur l’**Afrique orientale**, 1918.)
 
@@ -55,11 +54,11 @@ Le document C décrit les **porteuses** : des femmes camerounaises qui transport
 
 **5. Ce que le document D change (3 pts).**
 
-Le document D signale une rupture juridique : les colonies allemandes — **Togo** et **Cameroun** — cessent d’être allemandes pour devenir des **mandats de la SDN**, confiés à la **France** et à la **Grande-Bretagne**. Officiellement, le mandat a pour but de préparer les populations à l’**autonomie** sous la surveillance de la Société des Nations ; en réalité, les vainqueurs s’**emparent** des territoires sans consulter les Africains, qui ne gagnent aucun droit. Le document annonce ainsi l’**ordre colonial d’après-guerre** : un partage déguisé qui nourrit la frustration des anciens combattants et des élites — et alimente les premières revendications nationalistes (congrès des tirailleurs de Dakar, 1921).
+Le document D signale une rupture juridique : les colonies allemandes — **Togo** et **Cameroun** — cessent d’être allemandes pour devenir des **mandats de la SDN**, confiés à la **France** et à la **Grande-Bretagne**. Officiellement, le mandat a pour but de préparer les populations à l’**autonomie** sous la surveillance de la Société des Nations ; en réalité, les vainqueurs s’**emparent** des territoires sans consulter les Africains, qui ne gagnent aucun droit. Le document annonce ainsi l’**ordre colonial d’après-guerre** : un partage déguisé qui nourrit la frustration des anciens combattants et des élites — et alimente les premières revendications nationalistes (congrès panafricain de Paris, 1919).
 
 **6. Synthèse (7 pts).**
 
-L’Afrique a participé pleinement à la Première Guerre mondiale. En tant que **territoire**, elle est un véritable **théâtre d’opérations** : les campagnes du **Togo** (1914), de la **Namibie** (1915), du **Cameroun** (1916) et d’**Afrique orientale** — où la résistance allemande tient jusqu’au **14 novembre 1918** — s’étendent sur tout le conflit. En tant que **pourvoir d’hommes**, le continent fournit des centaines de milliers de combattants et de travailleurs : les **130 000 tirailleurs sénégalais** combattent à **Verdun** et à **Douaumont** (1916), tandis que les **porteurs** et surtout les **porteuses** du Cameroun assurent le ravitaillement sur les pistes. En tant que **bassin de ressources**, l’Afrique livre **or, diamants, caoutchouc, coton** et denrées alimentaires — exploitées par le **travail forcé** et les prestations. Enfin, en **1919**, les colonies allemandes deviennent des **mandats** de la SDN : l’Afrique reste privé de toute voix. C’est ce décalage — sang versé, droits refusés — qui transforme l’effort de guerre en **révélateur des inégalités coloniales** et ouvre la voie aux revendications nationalistes, du congrès de **Dakar (1921)** jusqu’aux indépendances de **1960**.
+L’Afrique a participé pleinement à la Première Guerre mondiale. En tant que **territoire**, elle est un véritable **théâtre d’opérations** : les campagnes du **Togo** (1914), de la **Namibie** (1915), du **Cameroun** (1916) et d’**Afrique orientale** — où la résistance allemande tient jusqu’au **14 novembre 1918** — s’étendent sur tout le conflit. En tant que **pourvoir d’hommes**, le continent fournit des centaines de milliers de combattants et de travailleurs : les **130 000 tirailleurs sénégalais** combattent à **Verdun** et à **Douaumont** (1916), tandis que les **porteurs** et surtout les **porteuses** du Cameroun assurent le ravitaillement sur les pistes. En tant que **bassin de ressources**, l’Afrique livre **or, diamants, caoutchouc, coton** et denrées alimentaires — exploitées par le **travail forcé** et les prestations. Enfin, en **1919**, les colonies allemandes deviennent des **mandats** de la SDN : l’Afrique reste privé de toute voix. C’est ce décalage — sang versé, droits refusés — qui transforme l’effort de guerre en **révélateur des inégalités coloniales** et ouvre la voie aux revendications nationalistes, du congrès panafricain de **1919** jusqu’aux indépendances de **1960**.
 
 :::erreur Les erreurs qui coûtent des points
 1. Réduire l’Afrique au seul rôle de **bassin de ressources**.

@@ -29,7 +29,7 @@ Le **fascisme** est un régime **autoritaire** et **nationaliste**, fondé sur l
 :::
 
 :::remarque Le Sénégal touché dès 1929
-La crise frappe le **Sénégal** par la chute du prix de l’**arachide** (de 50 à 25 francs le quintal vers 1930) : les producteurs voient leurs revenus s’effondrer, le chômage touche les travailleurs des ports et le **Codis** (Office de commercialisation) est créé en **1936** pour soutenir les prix. La crise révèle la **dépendance** de la colonie au marché mondial.
+La crise frappe le **Sénégal** par la chute du prix de l’**arachide** (à peu près divisé par deux au début des années 1930) : les producteurs voient leurs revenus s’effondrer, le chômage touche les travailleurs des ports et la France instaure en **1933** une protection douanière de l’arachide coloniale pour lui garantir un débouché. La crise révèle la **dépendance** de la colonie au marché mondial.
 :::
 
 ## I. La crise de 1929 : causes et déclenchement
@@ -127,7 +127,7 @@ La crise de 1929 ruine les classes moyennes et fait monter le **chômage** : les
 :::
 
 :::exemple Le Sénégal dans la crise
-L’effondrement du prix de l’**arachide** (vers 1930) réduit les revenus des paysans ; le chômage frappe **Dakar** et **Saint-Louis** ; l’administration crée en **1936** le **Codis** pour racheter les arachides à prix garanti. Mais c’est l’**urbanisation** et la **politisation** des anciens tirailleurs qui marquent le plus : les années 30 voient naître les premières revendications organisées.
+L’effondrement du prix de l’**arachide** (vers 1930) réduit les revenus des paysans ; le chômage frappe **Dakar** et **Saint-Louis** ; la France protège à partir de **1933** l’arachide coloniale sur son marché, et les **Sociétés indigènes de prévoyance** avancent semences et crédit aux paysans. Mais c’est l’**urbanisation** et la **politisation** des anciens tirailleurs qui marquent le plus : les années 30 voient naître les premières revendications organisées.
 :::
 
 ## Ce qu’il faut retenir
@@ -136,4 +136,4 @@ L’effondrement du prix de l’**arachide** (vers 1930) réduit les revenus des
 - **Conséquences** : chômage (6 millions aux États-Unis et en Allemagne), faillites, commerce mondial divisé par deux.
 - **Réponses** : protectionnisme, **New Deal** de **Roosevelt** (1933), relance par les **armements**.
 - **Fascismes** : **Italie** (Mussolini, **1922**), **Allemagne** (Hitler, **1933**), Japon : parti unique, chef, propagande, terreur, militarisation.
-- **Sénégal** : prix de l’**arachide** divisé par deux, chômage urbain, création du **Codis** (1936) — la colonie dépend du marché mondial.
+- **Sénégal** : prix de l’**arachide** divisé par deux, chômage urbain, protection de l’arachide coloniale (**1933**) — la colonie dépend du marché mondial.

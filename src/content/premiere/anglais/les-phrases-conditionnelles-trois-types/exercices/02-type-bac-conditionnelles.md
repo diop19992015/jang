@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Les phrases conditionnelles (trois types)
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Repérez le repère temporel : now/tomorrow (type 1 ou 2), last year (type 3).
   - Dans la condition : ni will, ni would — présent, prétérit ou had + pp.

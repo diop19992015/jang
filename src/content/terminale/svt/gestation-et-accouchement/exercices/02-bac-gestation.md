@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Gestation et accouchement : analyse de documents
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : replacez chaque stade dans l’ordre chronologique.
   - Document 2 : reliez chaque hormone à son origine et à son effet.

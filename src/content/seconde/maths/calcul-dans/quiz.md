@@ -8,8 +8,8 @@ demo: false
 Quelle est la valeur de $\dfrac{2}{3}+\dfrac{1}{6}$ ?
 
 - [ ] $\dfrac{3}{9}$
-- [x] $\dfrac{5}{6}$
 - [ ] $\dfrac{3}{6}$
+- [x] $\dfrac{5}{6}$
 - [ ] $\dfrac{1}{2}$
 
 > On met au même dénominateur : $\dfrac{2}{3}=\dfrac{4}{6}$, donc $\dfrac{4}{6}+\dfrac{1}{6}=\dfrac{5}{6}$. On n’additionne jamais les dénominateurs.
@@ -18,8 +18,8 @@ Quelle est la valeur de $\dfrac{2}{3}+\dfrac{1}{6}$ ?
 
 Quelle est la valeur de $\sqrt{72}$ ?
 
-- [ ] $6\sqrt{3}$
 - [x] $6\sqrt{2}$
+- [ ] $6\sqrt{3}$
 - [ ] $36\sqrt{2}$
 - [ ] $8\sqrt{9}$
 
@@ -29,8 +29,8 @@ Quelle est la valeur de $\sqrt{72}$ ?
 
 Que devient l’inéquation $-2x+6>0$ ?
 
-- [ ] $x>3$
 - [x] $x<3$
+- [ ] $x>3$
 - [ ] $x>-3$
 - [ ] $x<-3$
 

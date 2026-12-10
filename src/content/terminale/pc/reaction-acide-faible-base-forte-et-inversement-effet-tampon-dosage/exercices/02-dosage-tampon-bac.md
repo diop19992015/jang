@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Dosage acide faible, courbe et solutions tampons
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Sépare les trois parties : avant équivalence (tampon), à l’équivalence, puis rédaction sur l’effet tampon.
   - À l’équivalence, pense à la dilution : $C_{A^-} = n/(V_a + V_b)$.

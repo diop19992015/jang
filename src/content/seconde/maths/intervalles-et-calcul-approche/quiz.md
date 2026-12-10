@@ -7,8 +7,8 @@ demo: false
 
 Quel est le centre et le rayon de l’intervalle $[4\,;14]$ ?
 
-- [ ] centre 9, rayon 10
 - [x] centre 9, rayon 5
+- [ ] centre 9, rayon 10
 - [ ] centre 4, rayon 5
 - [ ] centre 7, rayon 3
 
@@ -30,8 +30,8 @@ Encadrer $\sqrt{45}$ au mieux par des entiers.
 Quelle est la longueur de l’intervalle $[2{,}5\,;7{,}5]$ ?
 
 - [ ] 2,5
-- [x] 5
 - [ ] 10
+- [x] 5
 - [ ] 15
 
 > La longueur est la différence des bornes : $7{,}5-2{,}5=5$. Le rayon serait 2,5.

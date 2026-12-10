@@ -7,8 +7,8 @@ demo: false
 
 Sur une courbe, l’ordonnée du point $A$ vaut 25 et son abscisse 4. Que signifie-t-il ?
 
-- [ ] $x=25$ et $y=4$
 - [x] $f(4)=25$
+- [ ] $x=25$ et $y=4$
 - [ ] $f(25)=4$
 - [ ] la pente vaut 25
 
@@ -18,8 +18,8 @@ Sur une courbe, l’ordonnée du point $A$ vaut 25 et son abscisse 4. Que signif
 
 La population passe de 15 millions à 18 millions en 3 ans. Quel est le taux de variation ?
 
-- [ ] 3 %
 - [x] 20 %
+- [ ] 3 %
 - [ ] 25 %
 - [ ] 15 %
 
@@ -30,9 +30,9 @@ La population passe de 15 millions à 18 millions en 3 ans. Quel est le taux de 
 À 10 h, il fait 22 °C ; à 12 h, 28 °C. Quelle température interpole-t-on à 11 h ?
 
 - [ ] 24 °C
-- [x] 25 °C
 - [ ] 26 °C
 - [ ] 27 °C
+- [x] 25 °C
 
 > Le taux d’accroissement est $(28-22)/(12-10)=3$ °C/h, donc à 11 h : $22+3=25$ °C. On suppose ici une variation régulière.
 

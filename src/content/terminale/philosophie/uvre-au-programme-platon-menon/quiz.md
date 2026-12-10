@@ -7,8 +7,8 @@ demo: false
 
 Quelle est la question centrale du *Ménon* ?
 
-- [ ] Qu’est-ce que la justice ?
 - [x] Peut-on apprendre ce qu’on ignore ?
+- [ ] Qu’est-ce que la justice ?
 - [ ] Faut-il obéir aux lois ?
 - [ ] Existe-t-il un Dieu ?
 
@@ -29,8 +29,8 @@ Que montre l’expérience de l’esclave ?
 
 Que signifie la maïeutique ?
 
-- [ ] Une méthode d’écriture
 - [x] L’art d’accoucher la compréhension de l’autre par les questions, sans jamais donner la réponse toute faite
+- [ ] Une méthode d’écriture
 - [ ] Un enseignement par cœur
 - [ ] Une forme de rhétorique pour convaincre
 
@@ -40,8 +40,8 @@ Que signifie la maïeutique ?
 
 Pourquoi la thèse « nul ne fait le mal volontairement » est-elle importante ?
 
-- [ ] Elle sert à excuser tous les criminels
 - [x] Elle fonde l’idée que la vertu est **science** : qui connaît le bien le fait — d’où l’importance de l’éducation
+- [ ] Elle sert à excuser tous les criminels
 - [ ] Elle prouve que la vertu est impossible à enseigner
 - [ ] Elle affirme que seule la loi empêche le mal
 

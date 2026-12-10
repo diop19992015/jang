@@ -2,7 +2,6 @@
 titre: Sujet type BAC — The press, advertising and the right to information
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Dans le texte, repère les paroles rapportées : verbe introducteur au passé, temps décalés.
   - Pour la traduction, choisis d’abord le temps du français (present perfect, conditionnel) puis sa structure anglaise.

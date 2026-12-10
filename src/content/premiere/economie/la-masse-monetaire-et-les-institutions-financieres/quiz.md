@@ -7,8 +7,8 @@ demo: false
 
 Que contient l’agrégat M1 ?
 
-- [x] Les billets et pièces en circulation plus les dépôts à vue
 - [ ] Les billets et pièces plus les livrets d’épargne
+- [x] Les billets et pièces en circulation plus les dépôts à vue
 - [ ] Tous les placements, y compris les obligations à long terme
 - [ ] Uniquement les billets émis par la BCEAO
 
@@ -29,8 +29,8 @@ Un livret d’épargne est…
 
 Que justifie l’émission de monnaie par les banques commerciales quand elles accordent un crédit ?
 
-- [x] Une créance sur l’emprunteur : la monnaie créée a pour contrepartie le crédit accordé
 - [ ] Des billets imprimés par la banque centrale
+- [x] Une créance sur l’emprunteur : la monnaie créée a pour contrepartie le crédit accordé
 - [ ] L’or détenu en réserve par la banque
 - [ ] Rien : la monnaie bancaire n’a aucune contrepartie
 
@@ -41,8 +41,8 @@ Que justifie l’émission de monnaie par les banques commerciales quand elles a
 Quel est le rôle de la BCEAO ?
 
 - [ ] Distribuer les crédits aux particuliers comme une banque de rue
-- [x] Émettre la monnaie de l’UEMOA, superviser les banques et veiller à la stabilité des prix
 - [ ] Émettre le franc CFA pour toute l’Afrique centrale
 - [ ] Fixer les prix des denrées alimentaires au Sénégal
+- [x] Émettre la monnaie de l’UEMOA, superviser les banques et veiller à la stabilité des prix
 
 > La **BCEAO** (siège à Dakar) est la banque centrale des **huit pays de l’UEMOA** : elle émet le franc CFA, supervise les banques et conduit la politique monétaire. La banque d’Afrique centrale est la **BEAC** ; la distribution des crédits revient aux banques commerciales.

@@ -2,7 +2,6 @@
 titre: Type BAC — Analyser le temps et la focalisation d’une nouvelle
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Repérez d’abord les temps du récit (passé simple, imparfait) avant de parler d’ordre ou de durée.
   - Soulignez les indices temporels (« ce jour-là », « plus tard ») qui signalent les anachronies.

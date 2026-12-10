@@ -1,9 +1,8 @@
 ---
-titre: "BAC — Les régions polaires : analyse de documents"
+titre: "Sujet type BAC — Les régions polaires : analyse de documents"
 description: Sujet d’examen — lecture de documents sur le climat polaire, ses ressources et le réchauffement.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Sur un tableau : extrais toujours deux contrastes (nature de la glace, faune, population).
   - Le réchauffement est le fil conducteur : glace → faune → routes → ressources.
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** Tableau comparatif des deux pôles :
 

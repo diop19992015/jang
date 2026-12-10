@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Régulation de la glycémie et diabète : analyse de documents
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : comparez témoin et patient avant de conclure.
   - Document 2 : reliez chaque hormone à son effet sur le glycogène.

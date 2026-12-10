@@ -21,9 +21,9 @@
 | 1c | $\Delta' = -3-4i = (1-2i)^2$ → racines $3+2i$ et $1+6i$ |
 | 2a | $AB = BC = \sqrt{10}$, $AC = 2\sqrt{5}$ → triangle $ABC$ **rectangle isocèle en $B$** |
 | 2b | $z_D = z_A - z_B + z_C = 4+5i$ (poids $1-1+1 = 1$) |
-| 2c | $\dfrac{z_A - z_D}{z_C - z_D} = i$ → $|\cdot| = 1$, $\arg = \dfrac{\pi}{2}$ → triangle $DAC$ **rectangle isocèle en $D$** |
+| 2c | $\dfrac{z_A - z_D}{z_C - z_D} = i$ → $\vert \cdot\vert  = 1$, $\arg = \dfrac{\pi}{2}$ → triangle $DAC$ **rectangle isocèle en $D$** |
 | 3 | cercle de centre $K(2\,;\,4)$ (milieu de $[AC]$) et de rayon $\sqrt{5}$ ; $KD = \sqrt{5}$ |
-| 4 | $Z = \dfrac{3-3\sqrt{3}}{4} + \dfrac{-3-3\sqrt{3}}{4}i$, $\|Z\| = \dfrac{3\sqrt{2}}{2}$, $\arg Z = -\dfrac{7\pi}{12}$ |
+| 4 | $Z = \dfrac{3-3\sqrt{3}}{4} + \dfrac{-3-3\sqrt{3}}{4}i$, $\vert Z\vert = \dfrac{3\sqrt{2}}{2}$, $\arg Z = -\dfrac{7\pi}{12}$ |
 | 4c | $\cos\dfrac{-7\pi}{12} = \dfrac{\sqrt{2}-\sqrt{6}}{4}$, $\sin\dfrac{-7\pi}{12} = -\dfrac{\sqrt{2}+\sqrt{6}}{4}$ |
 
 **Méthode** : pour la nature d'un triangle à partir d'affixes, calcule les trois distances (Pythagore pour la nature) ; pour l'angle, analyse le quotient des affixes relatives.

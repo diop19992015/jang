@@ -7,8 +7,8 @@ demo: false
 
 Que vaut $[-1{,}2]$ ?
 
-- [ ] $-1$
 - [x] $-2$
+- [ ] $-1$
 - [ ] $0$
 - [ ] $1$
 
@@ -19,9 +19,9 @@ Que vaut $[-1{,}2]$ ?
 Quelle est l’asymptote verticale de $f(x)=\dfrac{2x+1}{x-4}$ ?
 
 - [ ] $x=-4$
-- [x] $x=4$
 - [ ] $x=\dfrac{1}{2}$
 - [ ] $y=4$
+- [x] $x=4$
 
 > L’asymptote verticale correspond à la valeur qui annule le dénominateur : $x-4=0$ donne $x=4$.
 
@@ -30,9 +30,9 @@ Quelle est l’asymptote verticale de $f(x)=\dfrac{2x+1}{x-4}$ ?
 Quel est le sommet de la parabole $y=x^2-4x+1$ ?
 
 - [ ] $(2\,;3)$
-- [x] $(2\,;-3)$
 - [ ] $(-2\,;3)$
 - [ ] $(4\,;1)$
+- [x] $(2\,;-3)$
 
 > $x_S=-\dfrac{b}{2a}=\dfrac{4}{2}=2$ et $\Delta=16-4=12$, donc $y_S=-\dfrac{12}{4}=-3$. Le sommet est $(2\,;-3)$, minimum car $a=1>0$.
 

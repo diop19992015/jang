@@ -2,7 +2,6 @@
 titre: Type BAC — La décolonisation de l’Algérie (1945-1962)
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 = appel du FLN : repère la date (1er novembre 1954) et le moyen choisi (la lutte armée).
   - Document 2 = déclaration gouvernementale : repère la date (1962) et l’annonce d’un cessez-le-feu.

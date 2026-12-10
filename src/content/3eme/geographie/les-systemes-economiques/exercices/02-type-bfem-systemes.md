@@ -2,7 +2,6 @@
 titre: Type BFEM — Systèmes économiques et mondialisation
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Pour définir, utilise toujours la même charpente : fondement + régulation + but.
   - Dans le tableau de comparaison, applique exactement les critères demandés par le sujet.

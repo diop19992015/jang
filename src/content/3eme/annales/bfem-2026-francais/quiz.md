@@ -7,8 +7,8 @@ demo: false
 
 Quelle phrase est correctement mise à la **voix passive** ?
 
-- [ ] La misère et la faim frappaient le Sahel.
 - [x] Le Sahel était frappé par la misère et la faim.
+- [ ] La misère et la faim frappaient le Sahel.
 - [ ] Le Sahel frappait la misère et la faim.
 - [ ] Le Sahel a frappé la misère et la faim.
 
@@ -41,8 +41,8 @@ Dans « avant même **que** le soleil n'ait eu le temps de rougir l'horizon », 
 Quel champ lexical correspond à « le poids des corvées ménagères » et « condition d'esclave » ?
 
 - [ ] Le Travail
-- [x] La Souffrance
 - [ ] L'Aisance
+- [x] La Souffrance
 - [ ] La Famille
 
 > Ces expressions décrivent la peine et la misère subies : elles appartiennent au champ lexical de la **Souffrance**. *Manier le lourd balai* et *gestes mécaniques*, eux, relèvent du **Travail**.

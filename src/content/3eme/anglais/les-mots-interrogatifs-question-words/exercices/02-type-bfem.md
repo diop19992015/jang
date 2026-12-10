@@ -2,7 +2,6 @@
 titre: Type BFEM — Questions directes et indirectes
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Pour chaque phrase à compléter, identifie d’abord l’information manquante : lieu, temps, quantité ou cause.
   - Applique la règle d’or : question directe = inversion, question indirecte = ordre sujet + verbe.

@@ -46,7 +46,7 @@ $$
 - ✗ *He ~~go~~ yesterday* → *He **went** yesterday.*
 - ✗ *I ~~have seen~~ him yesterday* → *I **saw** him yesterday* (pas de present perfect avec un repère révolu).
 - ✗ *Did you ~~went~~?* → ***Did** you **go**?* (l’auxiliaire *did* prend déjà le passé : base verbale ensuite).
-- ✗ *I didn’t ~~ate*** → *I **didn’t eat***.
+- ✗ *I didn’t ~~ate~~* → ✔ *I **didn’t eat***.
 :::
 
 ## Le prétérit continu
@@ -105,7 +105,7 @@ $$
 :::
 
 :::erreur Attention
-- ✗ *He ~~had went*** → ***had gone*** (participe passé).
+- ✗ *He ~~had went~~* → ✔ *He **had gone*** (participe passé).
 - ✗ *He had left when we arrived* est juste, mais ✗ *He had left when we **had arrived*** : on ne met généralement le past perfect que sur la **première** action.
 - Repère fréquent : *already, just, before, by the time, after, when* + passé.
 :::

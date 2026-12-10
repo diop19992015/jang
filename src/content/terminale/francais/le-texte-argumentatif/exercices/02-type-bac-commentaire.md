@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Analyse d’un texte argumentatif
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Repère d’abord la thèse (souvent la première phrase) et les connecteurs qui annoncent les arguments.
   - Distingue ce qui relève de la raison (convaincre) de ce qui relève de l’émotion et de la crédibilité (persuader).

@@ -1,9 +1,8 @@
 ---
-titre: "BAC — Commerce et services urbains : analyse de documents"
+titre: "Sujet type BAC — Commerce et services urbains : analyse de documents"
 description: Sujet d’examen — analyse de documents sur le commerce, les services et leurs mutations.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Analyse chaque document : nature, message, chiffres clés.
   - Nomme les mutations (périurbanisation, e-commerce, tertiarisation) et chiffre-les.
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** « En 2023, le tertiaire représentait 78 % des emplois en France et environ 52 % au Sénégal, où plus de la moitié des emplois urbains sont informels. » (d’après l’OIT)
 

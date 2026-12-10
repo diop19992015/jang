@@ -19,8 +19,8 @@ Selon l’explication marxiste, quelle est la source de la valeur d’échange d
 Dans l’explication néoclassique, que mesure l’**utilité marginale** ?
 
 - [ ] La satisfaction totale procurée par toutes les unités consommées
-- [ ] Le coût de production de la dernière unité fabriquée
 - [x] La satisfaction procurée par la **dernière** unité consommée
+- [ ] Le coût de production de la dernière unité fabriquée
 - [ ] La quantité de travail nécessaire pour produire le bien
 
 > L’utilité marginale est la satisfaction apportée par la dernière unité consommée. C’est elle qui détermine le prix que l’acheteur accepte de payer pour l’unité supplémentaire — et elle décroît à mesure qu’on consomme davantage.
@@ -30,8 +30,8 @@ Dans l’explication néoclassique, que mesure l’**utilité marginale** ?
 Pourquoi le prix de l’eau est-il, à quantité comparable, bien plus bas que celui du diamant ?
 
 - [ ] Parce que l’eau n’a aucune valeur d’usage
-- [ ] Parce que le diamant demande beaucoup plus de travail à extraire
 - [x] Parce que l’eau est abondante : son utilité marginale est faible, alors que le diamant est rare
+- [ ] Parce que le diamant demande beaucoup plus de travail à extraire
 - [ ] Parce que l’eau est produite gratuitement par la nature
 
 > C’est le **paradoxe de l’eau et du diamant** : l’eau a une utilité totale immense mais une utilité marginale faible car on en consomme beaucoup ; le diamant, rare, a une utilité marginale élevée. L’eau a donc une valeur d’usage réelle, mais une faible valeur d’échange.
@@ -40,8 +40,8 @@ Pourquoi le prix de l’eau est-il, à quantité comparable, bien plus bas que c
 
 Quelle est la différence entre valeur d’usage et valeur d’échange ?
 
-- [ ] Ce sont deux synonymes pour parler du prix
 - [x] La valeur d’usage est l’utilité du bien, la valeur d’échange est la quantité d’autres biens qu’on obtient en l’échangeant
+- [ ] Ce sont deux synonymes pour parler du prix
 - [ ] La valeur d’usage concerne les biens, la valeur d’échange les services
 - [ ] La valeur d’usage est en monnaie, la valeur d’échange en nature
 

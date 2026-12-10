@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Les temps du présent
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Classez chaque indice avant de choisir le temps : habitude, en cours, expérience, durée, passé daté.
   - Attention à since (point) vs for (durée) et aux verbes d’état.

@@ -2,7 +2,6 @@
 titre: Type BFEM — Le futur
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Repère d’abord si la phrase contient un horaire, un projet ou une décision.
   - will + base verbale ; am/is/are + going to + base verbale ; sinon présent simple.

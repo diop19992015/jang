@@ -71,7 +71,7 @@ Les faisceaux qui émanent d’une source **ponctuelle** forment un faisceau **d
 | **Pénombre** | zone qui ne reçoit qu’**une partie** des rayons de la source | lumière **partielle** |
 :::
 
-:::forme Cas d’une source ponctuelle
+:::exemple Cas d’une source ponctuelle
 Avec une source **ponctuelle**, il n’y a que de l’**ombre propre** : la pénombre est réduite à rien (point).
 :::
 
@@ -107,7 +107,7 @@ Le principe est celui de l’**appareil photo** : l’objectif remplace l’orif
 **Le Soleil → la Lune → la Terre** : la Lune projette son ombre sur la Terre. Elle n’est visible que depuis la zone atteinte par l’**ombre propre** de la Lune (très localisée) ; les observateurs en **pénombre** voient une éclipse partielle.
 :::
 
-:::forme Pourquoi une éclipse n’a-elle pas lieu tous les mois ?
+:::remarque Pourquoi une éclipse n’a-elle pas lieu tous les mois ?
 Si les plans d’orbite étaient confondus, la Lune passerait devant le Soleil chaque nouvelle lune. En réalité, le plan de l’orbite lunaire est **incliné** : la Lune passe le plus souvent au-dessus ou au-dessous de l’alignement. Les éclipses ne se produisent que lors des **nœuds** (alignement des trois corps).
 :::
 

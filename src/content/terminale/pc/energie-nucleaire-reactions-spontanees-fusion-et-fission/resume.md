@@ -33,9 +33,9 @@ $$
 :::formule Les trois rayonnements
 | Rayonnement | Nature | Arrêt |
 | --- | --- | --- |
-| $\\alpha$ | noyau ${}^{4}_{2}\text{He}$ | feuille de papier |
-| $\\beta^-$ | électron | mm d’aluminium |
-| $\\gamma$ | photon | cm de plomb |
+| $\alpha$ | noyau ${}^{4}_{2}\text{He}$ | feuille de papier |
+| $\beta^-$ | électron | mm d’aluminium |
+| $\gamma$ | photon | cm de plomb |
 :::
 
 :::formule Masse et énergie
@@ -47,7 +47,7 @@ $$
 1\ \text{MeV} = 1{,}60 \times 10^{-13}\ \text{J}
 $$
 
-$\varepsilon = E_b/A$ : max ≈ 8,8 MeV autour de $A \\approx 60$.
+$\varepsilon = E_b/A$ : max ≈ 8,8 MeV autour de $A \approx 60$.
 :::
 
 :::formule Fission et fusion
@@ -62,23 +62,23 @@ $$
 
 ## Méthode express
 
-1. Décroissance : temps multiple de $T_{1/2}$ → $N = N_0/2^n$ ; sinon $\\lambda = 0{,}693/T_{1/2}$ puis $e^{-\\lambda t}$.
+1. Décroissance : temps multiple de $T_{1/2}$ → $N = N_0/2^n$ ; sinon $\lambda = 0{,}693/T_{1/2}$ puis $e^{-\lambda t}$.
 2. Unifier les temps (jours, heures, secondes).
-3. Masse → énergie : $\\Delta m$ en u × 931,5 = MeV ; ou kg dans $E = \\Delta m\\,c^2$.
-4. Protéger : temps ↓, distance ↑ ($\\Phi = \\Phi_0/d^2$), écran adapté au rayonnement.
+3. Masse → énergie : $\Delta m$ en u × 931,5 = MeV ; ou kg dans $E = \Delta m\,c^2$.
+4. Protéger : temps ↓, distance ↑ ($\Phi = \Phi_0/d^2$), écran adapté au rayonnement.
 5. Argumentaire : fission (maîtrisée, déchets) vs fusion (abondante, haute température).
 
 :::erreur Les erreurs qui coûtent des points
-1. Décroissance linéaire au lieu de $e^{-\\lambda t}$.
-2. Oublier $\\ln 2 = 0{,}693$ ou inverser la formule de $T_{1/2}$.
+1. Décroissance linéaire au lieu de $e^{-\lambda t}$.
+2. Oublier $\ln 2 = 0{,}693$ ou inverser la formule de $T_{1/2}$.
 3. Conversion u → kg ou MeV → J oubliée.
-4. Proposer du plomb contre un rayonnement $\\alpha$ (une feuille suffit).
+4. Proposer du plomb contre un rayonnement $\alpha$ (une feuille suffit).
 :::
 
 ## Vocabulaire
 
 - **Nucléon** : proton ou neutron, $A = Z + N$.
-- **Défaut de masse $\\Delta m$** : masse manquante transformée en énergie.
+- **Défaut de masse $\Delta m$** : masse manquante transformée en énergie.
 - **Énergie de liaison $E_b$** : énergie de cohésion du noyau.
 - **Radioactivité** : désintégration spontanée d’un noyau instable.
 - **Demi-vie $T_{1/2}$** : temps pour que la moitié des noyaux disparaisse.

@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Forces, mesure et principe des interactions
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Classifie chaque force (contact / à distance) avant de raisonner.
   - Balance : zéro réglé, calibre > valeur attendue, mesure avec incertitude.

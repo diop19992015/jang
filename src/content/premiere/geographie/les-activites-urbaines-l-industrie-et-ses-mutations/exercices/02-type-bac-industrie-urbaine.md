@@ -1,9 +1,8 @@
 ---
-titre: "BAC — L’industrie urbaine et ses mutations : analyse de documents"
+titre: "Sujet type BAC — L’industrie urbaine et ses mutations : analyse de documents"
 description: Sujet d’examen — analyse de documents sur la localisation et les mutations de l’industrie.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Analyse chaque document : nature, message, chiffres clés.
   - Nomme et définit les mutations (délocalisation, tertiarisation, zones spéciales).
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** « La zone industrielle de l’ouest dakarois regroupe plus de 200 entreprises (agroalimentaire, métallurgie, bâtiment) et emploie environ 40 000 travailleurs, à 10 km du port de Dakar. » (d’après le ministère de l’Industrie)
 

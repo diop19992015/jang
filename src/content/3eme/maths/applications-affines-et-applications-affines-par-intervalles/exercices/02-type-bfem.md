@@ -2,7 +2,6 @@
 titre: Type BFEM — Tarifs, graphique et problèmes
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - L’équation d’une droite s’obtient à partir de deux points : $b$ est l’ordonnée à l’origine, $a = \dfrac{y_2 - y_1}{x_2 - x_1}$.
   - Pour l’antécédent, résous $ax + b = y_0$ ; pour l’image, remplace simplement $x$.

@@ -31,8 +31,8 @@ Quelle est la réaction qui se produit quand on mélange eau de Javel et vinaigr
 
 - [ ] Rien, les deux produits sont compatibles
 - [ ] Formation d’un savon
-- [x] Dégagement de chlore gazeux $\mathrm{Cl_2}$, toxique
 - [ ] Formation d’eau oxygénée
+- [x] Dégagement de chlore gazeux $\mathrm{Cl_2}$, toxique
 
 > En milieu acide, l’hypochlorite libère de l’acide hypochloreux puis du chlore gazeux : ce mélange est dangereux, surtout dans un espace confiné.
 

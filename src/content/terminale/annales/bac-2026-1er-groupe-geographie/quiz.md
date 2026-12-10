@@ -19,18 +19,18 @@ Quels sont les cinq membres « historiques » des BRICS d'après le corrigé du 
 Que signifie le solde commercial négatif des États-Unis calculé dans le corrigé 2026 ?
 
 - [ ] Que ses exportations dépassent ses importations depuis 2011.
-- [x] Que ses importations dépassent ses exportations, avec un déficit de 1 294,2 milliards de dollars en 2023.
 - [ ] Que son PIB est inférieur à celui de la Chine.
+- [x] Que ses importations dépassent ses exportations, avec un déficit de 1 294,2 milliards de dollars en 2023.
 - [ ] Que sa population décroît depuis 2011.
 
-> Le solde vaut exportations − importations : 2 065,1 − 3 359,3 = −1 294,2 Mds $. Un solde négatif est donc un déficit commercial, deux fois plus important qu'en 2011 (−599,8 Mds $). C'est un indicateur commercial, pas démographique.
+> Le solde vaut exportations − importations : 2 065,1 − 3 359,3 = −1 294,2 Mds \$. Un solde négatif est donc un déficit commercial, deux fois plus important qu'en 2011 (−599,8 Mds \$). C'est un indicateur commercial, pas démographique.
 
 ## Question
 
 Quel est le résultat de la projection de la population chinoise en 2050 proposée par le corrigé ?
 
-- [x] Environ 1 355 millions d'habitants, soit une perte de près de 55 millions.
 - [ ] Environ 1 500 millions d'habitants, la population continuant de croître.
+- [x] Environ 1 355 millions d'habitants, soit une perte de près de 55 millions.
 - [ ] Environ 1 100 millions d'habitants, la population étant divisée par deux.
 - [ ] Le calcul est impossible : le taux de natalité est nul.
 
@@ -41,8 +41,8 @@ Quel est le résultat de la projection de la population chinoise en 2050 propos�
 Selon le corrigé du sujet 2026, quel handicap démographique pèse sur l'ascension de la Chine ?
 
 - [ ] Un taux de mortalité plus élevé que celui des États-Unis et une immigration massive.
-- [x] Un vieillissement prématuré, 10 millions de naissances seulement en 2023 et la première contraction démographique depuis soixante ans.
 - [ ] Une population qui a été dépassée par les États-Unis en 2023.
 - [ ] L'abandon de la politique de l'enfant unique, qui a divisé la population par deux.
+- [x] Un vieillissement prématuré, 10 millions de naissances seulement en 2023 et la première contraction démographique depuis soixante ans.
 
 > Le document 3 cite le vieillissement (explosion des dépenses de santé, pression sur les actifs), 10 millions de naissances en 2023 et une première contraction depuis soixante ans ; c'est l'**Inde** qui a dépassé la Chine. La politique de l'enfant unique a été abandonnée fin 2015, mais sans relance de la natalité.

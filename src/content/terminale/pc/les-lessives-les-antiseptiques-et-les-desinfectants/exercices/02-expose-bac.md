@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Exposé sur les produits d’entretien et l’environnement
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Respecte le plan de l’exposé : définitions, présentation, usages, environnement, conclusion.
   - Utilise les mots exacts : antiseptique, désinfectant, tensioactif, hypochlorite.

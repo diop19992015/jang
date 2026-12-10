@@ -97,7 +97,7 @@ Le rythme naît de la rencontre entre le mètre, la césure et les figures de st
 - les **sonorités** (allitérations, assonances) font entendre le sens.
 
 :::exemple Le rythme de « Demain, dès l’aube » (Hugo)
-Octosyllabes, rimes embrassées *campagne / montagne* et *attends / longtemps*, quasi-absence de césure : la régularité du vers imite la marche obstinée du poète vers la tombe de sa fille. La **forme suit le sens**.
+Trois quatrains d’alexandrins à rimes croisées (*campagne / attends / montagne / longtemps* : ABAB), des parallélismes (*« J’irai par la forêt, j’irai par la montagne »*) et une succession de futurs : la régularité du vers imite la marche obstinée du poète vers la tombe de sa fille. La **forme suit le sens**.
 :::
 
 ## La poésie française au XIXe siècle

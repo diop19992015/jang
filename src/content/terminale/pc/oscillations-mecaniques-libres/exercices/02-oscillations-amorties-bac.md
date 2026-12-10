@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Pendule élastique amorti et analogie RLC
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Commence par convertir toutes les grandeurs en unités SI.
   - Pour l’amortissement, lis l’enveloppe $A(t) = A_0e^{-\alpha t}$.

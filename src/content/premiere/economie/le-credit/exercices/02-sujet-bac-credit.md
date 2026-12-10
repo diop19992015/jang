@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Le crédit, les instruments et les marchés
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Structure : définition (4 éléments) → calcul d’intérêts → instruments → marchés.
   - Utilise les chiffres du document et convertis les mois en années.

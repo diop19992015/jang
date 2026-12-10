@@ -64,7 +64,7 @@ $$
 | *I regret* | *regret **to inform / say*** + phrase | *I **regret to inform** you that you failed.* | j’ai le regret de vous informer |
 | *I regret* | *regret **having done*** | *He **regretted having spoken**.* | il regretta d’avoir parlé |
 | *It’s a pity* | impersonnel | *It’s **a pity** you missed it.* | dommage |
-| *I’d rather have* | + participe passé | *I**’d rather have waited**.* | j’aurais mieux fait d’attendre |
+| *I’d rather have* | + participe passé | ***I’d rather have waited**.* | j’aurais mieux fait d’attendre |
 | *I’m disappointed* | *disappointed **with / in*** | *I’m **disappointed with** the result.* | je suis déçu par |
 :::
 

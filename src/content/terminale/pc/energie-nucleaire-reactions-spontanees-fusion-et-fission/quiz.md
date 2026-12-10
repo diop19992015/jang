@@ -7,8 +7,8 @@ demo: false
 
 Que signifie la demi-vie d’un radioisotope ?
 
-- [ ] Le temps après lequel il ne reste plus de noyaux
 - [x] Le temps après lequel la moitié des noyaux restants s’est désintégrée
+- [ ] Le temps après lequel il ne reste plus de noyaux
 - [ ] Le temps au bout duquel l’activité double
 - [ ] La durée de vie totale du noyau
 
@@ -19,8 +19,8 @@ Que signifie la demi-vie d’un radioisotope ?
 Quelle énergie est libérée par la conversion de 1 u de masse ?
 
 - [ ] 931,5 J
-- [x] 931,5 MeV
 - [ ] 1 MeV
+- [x] 931,5 MeV
 - [ ] 931,5 kg
 
 > $1\ \text{u} = 931{,}5$ MeV/$c^2$ d’après $E = \Delta m\,c^2$ : la disparition d’une unité de masse atomique libère 931,5 MeV, soit $1{,}49 \times 10^{-10}$ J.
@@ -29,8 +29,8 @@ Quelle énergie est libérée par la conversion de 1 u de masse ?
 
 Quelle est la principale différence entre fission et fusion ?
 
-- [x] La fission divise des noyaux lourds, la fusion assemble des noyaux légers
 - [ ] La fission assemble des noyaux légers, la fusion divise les noyaux
+- [x] La fission divise des noyaux lourds, la fusion assemble des noyaux légers
 - [ ] Les deux processus sont identiques
 - [ ] La fusion a lieu à température ambiante
 
@@ -38,7 +38,7 @@ Quelle est la principale différence entre fission et fusion ?
 
 ## Question
 
-Quelle est la meilleure protection contre un rayonnement $\\gamma$ ?
+Quelle est la meilleure protection contre un rayonnement $\gamma$ ?
 
 - [ ] Une feuille de papier
 - [x] Une épaisseur de plomb ou de béton

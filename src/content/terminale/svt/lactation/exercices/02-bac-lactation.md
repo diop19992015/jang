@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Lactation : analyse de documents
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : identifiez chaque hormone par sa glande d’origine et sa cible.
   - Document 2 : comparez témoin et expérience pour déduire le rôle de la succion.

@@ -7,9 +7,9 @@ demo: false
 
 Que représente un point du nuage de points dans une série statistique à deux variables ?
 
-- [x] Un individu, repéré par son couple de valeurs $(x_i\,;y_i)$
 - [ ] La moyenne des deux variables
 - [ ] L’équation de la droite d’ajustement
+- [x] Un individu, repéré par son couple de valeurs $(x_i\,;y_i)$
 - [ ] La corrélation entre les deux variables
 
 > Chaque individu de l’étude porte deux valeurs chiffrées $X$ et $Y$ : il est représenté par le point d’abscisse $x_i$ et d’ordonnée $y_i$. L’ensemble des points constitue le nuage de points.
@@ -18,10 +18,10 @@ Que représente un point du nuage de points dans une série statistique à deux 
 
 Dans une série à deux variables, les points du nuage sont nettement alignés autour d’une droite descendante. Que peut-on en dire ?
 
-- [x] Il y a une corrélation négative entre les deux variables
 - [ ] Il n’y a aucune corrélation entre les variables
 - [ ] Il y a une corrélation positive
 - [ ] Les deux variables sont constamment égales
+- [x] Il y a une corrélation négative entre les deux variables
 
 > L’alignement des points autour d’une droite traduit une corrélation ; le fait que cette droite descende signifie que lorsque $X$ augmente, $Y$ diminue : c’est une corrélation négative.
 
@@ -31,8 +31,8 @@ La droite d’ajustement passe par les points $A(2\,;7)$ et $B(6\,;19)$ (points 
 
 - [ ] $y = 3x + 7$
 - [ ] $y = \dfrac{1}{3}x + 5$
-- [x] $y = 3x + 1$
 - [ ] $y = 12x - 17$
+- [x] $y = 3x + 1$
 
 > Méthode de Mayer : $a = \dfrac{19 - 7}{6 - 2} = \dfrac{12}{4} = 3$, puis $b = y_A - a\,x_A = 7 - 3 \times 2 = 1$. Donc $y = 3x + 1$. Vérification avec $B$ : $3 \times 6 + 1 = 19$ $ \checkmark$
 

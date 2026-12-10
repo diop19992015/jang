@@ -2,7 +2,6 @@
 titre: Type BAC — Étude de la langue : énoncé et argumentation
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Analysez d’abord la phrase (sujet, verbe, fonctions), puis l’énonciation (émetteur, destinataire, modalités).
   - Repérez les connecteurs : ils donnent la structure du raisonnement.

@@ -7,8 +7,8 @@ demo: false
 
 Que faut-il pour qu’un courant circule dans un circuit ?
 
-- [ ] Deux pôles reliés par un fil, même sans appareil
 - [x] Un circuit **fermé** : boucle complète passant par le générateur et au moins un récepteur
+- [ ] Deux pôles reliés par un fil, même sans appareil
 - [ ] Un circuit ouvert, pour que l’air isole
 - [ ] Un seul récepteur sans générateur
 
@@ -18,8 +18,8 @@ Que faut-il pour qu’un courant circule dans un circuit ?
 
 Dans un montage en série, que se passe-t-il quand une lampe grille ?
 
-- [ ] Les autres lampes restent allumées
 - [x] Tout s’éteint : il n’y a qu’une seule boucle et le courant ne peut plus circuler
+- [ ] Les autres lampes restent allumées
 - [ ] Les autres lampes deviennent deux fois plus lumineuses
 - [ ] Seule la lampe grillée s’éteint
 
@@ -30,8 +30,8 @@ Dans un montage en série, que se passe-t-il quand une lampe grille ?
 Quelle affirmation décrit correctement un montage en dérivation ?
 
 - [ ] Le courant est identique partout et la tension se partage
-- [x] Chaque branche reçoit la même tension (égale à celle du générateur) et le courant se répartit : I = I₁ + I₂
 - [ ] Les lampes s’éteignent toutes ensemble en cas de panne
+- [x] Chaque branche reçoit la même tension (égale à celle du générateur) et le courant se répartit : I = I₁ + I₂
 - [ ] Chaque branche reçoit une tension différente
 
 > En **dérivation**, chaque branche est reliée aux deux mêmes points : $U_1 = U_2 = U_{\text{générateur}}$, et le courant total se partage ($I = I_1 + I_2$). Les branches sont **indépendantes** : une lampe grillée n’affecte pas les autres — c’est le principe de l’installation domestique.

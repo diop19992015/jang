@@ -1,8 +1,7 @@
 ---
-titre: "BAC — Exposé : la résistance de Lat Dior au Cayor (1871-1886)"
+titre: "Sujet type BAC — Exposé : la résistance de Lat Dior au Cayor (1871-1886)"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Notice, sources citées, plan en trois temps, synthèse.
   - Donne toujours : qui, où, quand, pourquoi, comment, suites.
@@ -11,7 +10,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 Vous présenterez à l’oral, en **10 minutes**, un dossier intitulé : **« Lat Dior et la résistance du Cayor face à la France (1871-1886) »**.
 

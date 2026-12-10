@@ -16,7 +16,7 @@ objectifs:
 | Cas | Résultante |
 | --- | --- |
 | Alignées, même sens | $R = F_1 + F_2$ |
-| Alignées, sens opposés | $R = \|F_1 - F_2\|$ |
+| Alignées, sens opposés | $R = \vert F_1 - F_2\vert$ |
 | Perpendiculaires | $R = \sqrt{F_1^2 + F_2^2}$ |
 | Quelconques | parallélogramme (graphique à l’échelle) |
 

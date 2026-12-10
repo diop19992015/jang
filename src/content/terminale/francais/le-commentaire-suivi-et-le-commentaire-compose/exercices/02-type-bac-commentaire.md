@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Commentaire composé d’un texte argumentatif
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Commence par situer le texte : thème, genre, visée — puis repère qui parle et à qui.
   - Construis les trois axes : ce que le texte dit → comment il le dit → pourquoi ainsi.

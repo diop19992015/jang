@@ -2,7 +2,6 @@
 titre: "Type BAC — Les civilisations du Soudan médiéval"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Analyse la carte : flèches, produits, dates, position des villes.
   - Pour la dissertation, utilise le plan : organisation → économie → culture.

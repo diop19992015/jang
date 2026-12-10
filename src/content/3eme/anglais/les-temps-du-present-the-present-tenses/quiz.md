@@ -8,9 +8,9 @@ demo: false
 Quelle phrase est correctement conjuguée au présent simple ?
 
 - [ ] She go to school every morning.
-- [x] She goes to school every morning.
 - [ ] She going to school every morning.
 - [ ] She is go to school every morning.
+- [x] She goes to school every morning.
 
 > À la 3e personne du singulier, le verbe en *-o* prend *-es* : *go → goes*. « She go » oublie le *-s*, et « going » seul n’est jamais un présent simple conjugué.
 
@@ -18,8 +18,8 @@ Quelle phrase est correctement conjuguée au présent simple ?
 
 Quelle forme est correcte pour la question avec *does* ?
 
-- [ ] Does she likes English?
 - [x] Does she like English?
+- [ ] Does she likes English?
 - [ ] Do she like English?
 - [ ] Does she is liking English?
 
@@ -29,9 +29,9 @@ Quelle forme est correcte pour la question avec *does* ?
 
 Choisis la phrase qui exprime une action en cours au moment où l’on parle.
 
+- [x] I am revising my lessons at the moment.
 - [ ] I usually revise my lessons in the evening.
 - [ ] I revise my lessons now.
-- [x] I am revising my lessons at the moment.
 - [ ] I knows the lesson at the moment.
 
 > Le présent continu se forme avec **am/is/are + verbe en -ing** et s’emploie avec *at the moment*. « Usually » impose le présent simple, et *knows* est un verbe d’état qui ne va pas au continu.

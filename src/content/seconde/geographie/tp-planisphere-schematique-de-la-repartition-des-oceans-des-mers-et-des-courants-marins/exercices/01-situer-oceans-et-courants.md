@@ -2,7 +2,6 @@
 titre: "TP : situer océans, mers et courants sur le planisphère"
 difficulte: 1
 type: entrainement
-annee: 2024
 indices:
   - Afrique au centre : Atlantique à sa gauche, Indien à sa droite.
   - Rouge = courant chaud, bleu = courant froid.

@@ -7,9 +7,9 @@ demo: false
 
 Quels sont les trois moteurs de la croissance des villes ?
 
-- [x] Accroissement naturel, migrations rurales-urbaines et étalement
 - [ ] Uniquement les migrations internationales
 - [ ] La chute de la natalité et les retraites
+- [x] Accroissement naturel, migrations rurales-urbaines et étalement
 - [ ] L’agriculture et l’élevage
 
 > Les villes croissent parce qu’on y **naît**, parce que les campagnards **s’y installent** et parce que la ville **s’étend** sur les villages voisins.
@@ -29,9 +29,9 @@ Qu’est-ce que la métropolisation ?
 
 Pourquoi les villes du Sud grandissent-elles très vite ?
 
-- [x] À cause d’une natalité élevée et de l’exode rural, souvent sans industrialisation préalable
 - [ ] Parce qu’elles reçoivent des retraités européens
 - [ ] Parce que la population y vieillit
+- [x] À cause d’une natalité élevée et de l’exode rural, souvent sans industrialisation préalable
 - [ ] Elles ne grandissent pas plus vite que les autres
 
 > Dans les pays du Sud, l’**accroissement naturel** est fort et les migrations des campagnes massives : les villes croissent souvent **avant** l’industrialisation.

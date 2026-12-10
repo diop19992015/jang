@@ -3,33 +3,33 @@
 :::formule Tableau des fonctions oxygénées
 | Fonction | Groupe caractéristique | Exemple (nom) | Formule | Suffixe |
 | --- | --- | --- | --- | --- |
-| Alcool | $\\mathrm{-OH}$ | éthanol | $\\mathrm{CH_3CH_2OH}$ | -ol |
-| Éther | $\\mathrm{C-O-C}$ | diméthyléther | $\\mathrm{CH_3OCH_3}$ | éther |
-| Aldéhyde | $\\mathrm{-CHO}$ | éthanal | $\\mathrm{CH_3CHO}$ | -al |
-| Cétone | $\\mathrm{>C=O}$ | propanone | $\\mathrm{CH_3COCH_3}$ | -one |
-| Acide carboxylique | $\\mathrm{-COOH}$ | acide éthanoïque | $\\mathrm{CH_3COOH}$ | -oïque |
-| Ester | $\\mathrm{-COO-}$ | méthyléthanoate | $\\mathrm{CH_3COOCH_3}$ | -oate |
+| Alcool | $\mathrm{-OH}$ | éthanol | $\mathrm{CH_3CH_2OH}$ | -ol |
+| Éther | $\mathrm{C-O-C}$ | diméthyléther | $\mathrm{CH_3OCH_3}$ | éther |
+| Aldéhyde | $\mathrm{-CHO}$ | éthanal | $\mathrm{CH_3CHO}$ | -al |
+| Cétone | $\mathrm{>C=O}$ | propanone | $\mathrm{CH_3COCH_3}$ | -one |
+| Acide carboxylique | $\mathrm{-COOH}$ | acide éthanoïque | $\mathrm{CH_3COOH}$ | -oïque |
+| Ester | $\mathrm{-COO-}$ | méthyléthanoate | $\mathrm{CH_3COOCH_3}$ | -oate |
 :::
 
 :::remarque Aldéhyde ou cétone ? La position du C=O
-- **Bout de chaîne** (le C=O porte un H) → **aldéhyde** : $\\mathrm{-CHO}$.
-- **Milieu de chaîne** (le C=O est lié à 2 C) → **cétone** : $\\mathrm{>C=O}$.
-- Même formule brute possible : $\\mathrm{C_3H_6O}$ = propanal (aldéhyde) OU propanone (cétone) → **isomères fonctionnels**.
+- **Bout de chaîne** (le C=O porte un H) → **aldéhyde** : $\mathrm{-CHO}$.
+- **Milieu de chaîne** (le C=O est lié à 2 C) → **cétone** : $\mathrm{>C=O}$.
+- Même formule brute possible : $\mathrm{C_3H_6O}$ = propanal (aldéhyde) OU propanone (cétone) → **isomères fonctionnels**.
 :::
 
 :::formule Exemples d’isomérie fonctionnelle
 $$
-\\mathrm{CH_3CH_2CHO \\ (propanal,\\ aldéhyde)} \\qquad \\mathrm{CH_3COCH_3 \\ (propanone,\\ cétone)}
+\mathrm{CH_3CH_2CHO \\ (propanal,\\ aldéhyde)} \qquad \mathrm{CH_3COCH_3 \\ (propanone,\\ cétone)}
 $$
 
-Les deux ont la formule $\\mathrm{C_3H_6O}$ mais des propriétés chimiques distinctes (Fehling positif / négatif).
+Les deux ont la formule $\mathrm{C_3H_6O}$ mais des propriétés chimiques distinctes (Fehling positif / négatif).
 :::
 
 ## Oxydation des aldéhydes
 
 :::formule Oxydation générale
 $$
-\\mathrm{R-CHO \\xrightarrow{[O]} R-COOH}
+\mathrm{R-CHO \xrightarrow{[O]} R-COOH}
 $$
 
 L’aldéhyde se transforme en **acide carboxylique** : c’est une oxydation facile, grâce à l’hydrogène lié au carbone carbonyle.
@@ -37,19 +37,19 @@ L’aldéhyde se transforme en **acide carboxylique** : c’est une oxydation fa
 
 :::formule Liqueur de Fehling : principe
 $$
-\\mathrm{R-CHO + 2\\ Cu^{2+} + 5\\ OH^- \\xrightarrow{\\Delta} R-COO^- + Cu_2O \\downarrow + 3\\ H_2O}
+\mathrm{R-CHO + 2\\ Cu^{2+} + 5\\ OH^- \xrightarrow{\Delta} R-COO^- + Cu_2O \downarrow + 3\\ H_2O}
 $$
 
 | Composant | Rôle |
 | --- | --- |
-| $\\mathrm{Cu^{2+}}$ (bleu) | ion oxydant |
-| milieu alcalin $\\mathrm{OH^-}$ | nécessaire à la réaction |
-| $\\mathrm{Cu_2O}$ | précipité **rouge brique** (traceur) |
+| $\mathrm{Cu^{2+}}$ (bleu) | ion oxydant |
+| milieu alcalin $\mathrm{OH^-}$ | nécessaire à la réaction |
+| $\mathrm{Cu_2O}$ | précipité **rouge brique** (traceur) |
 :::
 
 :::formule Réaction de Schiff
 $$
-\\text{Aldéhyde + réactif de Schiff} \\Rightarrow \\text{coloration \\textbf{rosée/violette}}
+\text{Aldéhyde + réactif de Schiff} \Rightarrow \text{coloration \\textbf{rosée/violette}}
 $$
 
 Réactif : solution de fuchsine décolorée par le dioxyde de soufre ; l’aldéhyde restaure la couleur du colorant.
@@ -67,11 +67,11 @@ Réactif : solution de fuchsine décolorée par le dioxyde de soufre ; l’aldé
 
 :::formule Cétone : non réductrice
 $$
-\\mathrm{R-CO-R' \\xrightarrow{Fehling, \\Delta} \\text{pas de réaction}}
+\mathrm{R-CO-R' \xrightarrow{Fehling, \Delta} \text{pas de réaction}}
 $$
 
 $$
-\\mathrm{R-CO-R' \\xrightarrow{Schiff} \\text{pas de coloration}}
+\mathrm{R-CO-R' \xrightarrow{Schiff} \text{pas de coloration}}
 $$
 
 Sans hydrogène sur le carbone carbonyle, la cétone ne s’oxyde pas dans ces conditions : elle reste **bleue** avec Fehling.
@@ -80,9 +80,9 @@ Sans hydrogène sur le carbone carbonyle, la cétone ne s’oxyde pas dans ces c
 :::formule Tableau comparatif des essais
 | Essai | Aldéhyde | Cétone | Témoin |
 | --- | --- | --- | --- |
-| Liqueur de Fehling ($\\Delta$) | précipité **rouge brique** ↓ | solution **bleue** | eau : bleu |
+| Liqueur de Fehling ($\Delta$) | précipité **rouge brique** ↓ | solution **bleue** | eau : bleu |
 | Réactif de Schiff | coloration **rosée** | **incolore** | eau : incolore |
-| Oxydation $\\mathrm{[O]}$ | facile → $\\mathrm{-COOH}$ | difficile | — |
+| Oxydation $\mathrm{[O]}$ | facile → $\mathrm{-COOH}$ | difficile | — |
 :::
 
 :::remarque Lecture d’une conclusion type
@@ -92,7 +92,7 @@ Toujours citer : **réactif + conditions + observation + témoin + conclusion**.
 
 :::piege Pièges classiques
 - Fehling **sans chauffage** → rien ne se passe : faux négatif.
-- Solution **bleue** = réactif intact = **négatif** (pas de $\\mathrm{Cu_2O}$).
+- Solution **bleue** = réactif intact = **négatif** (pas de $\mathrm{Cu_2O}$).
 - Un **sucre réducteur** (glucose) donne aussi Fehling positif : au BAC, conclure « fonction aldéhyde » dans un cadre organique simple, en rappelant que d’autres réducteurs existent.
 - Les acides carboxyliques ne réduisent pas Fehling (ils acidentifient le milieu alcalin).
 :::
@@ -101,9 +101,9 @@ Toujours citer : **réactif + conditions + observation + témoin + conclusion**.
 
 :::remarque Vérifications
 - Compter les liaisons du C=O : aldéhyde = 1 H + 1 C ; cétone = 2 C ; acide = OH + C=O.
-- Formule $\\mathrm{C_nH_{2n}O}$ : peut être aldéhyde OU cétone (isomères).
-- Fehling positif → $\\mathrm{Cu^{2+}}$ réduit en $\\mathrm{Cu^+}$ ($\\mathrm{Cu_2O}$) : l’aldéhyde est **oxydé** en acide.
+- Formule $\mathrm{C_nH_{2n}O}$ : peut être aldéhyde OU cétone (isomères).
+- Fehling positif → $\mathrm{Cu^{2+}}$ réduit en $\mathrm{Cu^+}$ ($\mathrm{Cu_2O}$) : l’aldéhyde est **oxydé** en acide.
 - Équation bilan vérifiée : charges et atomes équilibrés ✓.
-- Acide ($\\mathrm{-COOH}$) : ne pas le confondre avec alcool malgré le groupe $\\mathrm{OH}$.
+- Acide ($\mathrm{-COOH}$) : ne pas le confondre avec alcool malgré le groupe $\mathrm{OH}$.
 - Les essais qualitatifs demandent toujours un **témoin**.
 :::

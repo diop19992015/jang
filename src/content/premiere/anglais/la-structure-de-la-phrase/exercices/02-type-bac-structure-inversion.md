@@ -2,7 +2,6 @@
 titre: Sujet type BAC — La structure de la phrase et l’inversion
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Classez d’abord le type de phrase (simple / compound / complex) avant d’analyser les compléments.
   - Pour la transformation : adverbe négatif en tête + auxiliaire + sujet + base verbale.

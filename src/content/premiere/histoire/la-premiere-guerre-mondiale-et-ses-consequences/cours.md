@@ -133,7 +133,7 @@ Créée en **1920** par le traité de Versailles, la **Société des Nations** (
 :::
 
 :::exemple Le Sénégal, terre de sacrifice
-Les **tirailleurs sénégalais** forment environ **130 000 hommes** mobilisés pendant le conflit. Ils gagnent des batailles (Chemin des Dames, Verdun, reprise du **Fort de Douaumont** en 1916) mais reviennent avec des promesses d’égalité restées lettre morte : le **congrès des tirailleurs de 1921** à **Dakar** réclame déjà la citoyenneté — amorce des revendications qui mèneront à 1960.
+Les **tirailleurs sénégalais** forment environ **130 000 hommes** mobilisés pendant le conflit. Ils combattent à Verdun (reprise du **fort de Douaumont** en 1916) et au Chemin des Dames (1917) mais reviennent avec des promesses d’égalité restées lettre morte : le **congrès panafricain** réuni à Paris en **1919** sous la présidence de Blaise Diagne réclame déjà des droits pour les Africains — amorce des revendications qui mèneront à 1960.
 :::
 
 ## Ce qu’il faut retenir

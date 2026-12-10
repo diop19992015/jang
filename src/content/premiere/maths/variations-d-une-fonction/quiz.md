@@ -8,8 +8,8 @@ demo: false
 $f$ est dérivable sur $\mathbb{R}$ avec $f'(x) = (x - 2)(x + 5)$. Quelle est la nature de $f$ en $x = 2$ ?
 
 - [ ] Maximum local
-- [x] Minimum local
 - [ ] Point d’inflexion uniquement
+- [x] Minimum local
 - [ ] Point où $f$ n’est pas dérivable
 
 > On étudie le signe de $f'(x) = (x-2)(x+5)$ : $f'(x) > 0$ sur $]-\infty\,;\,-5[$ et sur $]2\,;\,+\infty[$, $f'(x) < 0$ sur $]-5\,;\,2[$. Donc $f'$ passe de $-$ à $+$ en $x = 2$ : c’est un minimum local (et en $-5$, de $+$ à $-$ : maximum local).
@@ -41,8 +41,8 @@ Une fonction admet un maximum local en $x = 1$. Que peut-on affirmer ?
 Pour un rectangle de périmètre $20$ m, quelle est son aire maximale et pour quelles dimensions ?
 
 - [ ] $24$ m² avec $3 \times 7$ (le rectangle n’aurait même pas le bon périmètre)
-- [x] $25$ m² avec $5 \times 5$
 - [ ] $20$ m² avec $4 \times 6$
+- [x] $25$ m² avec $5 \times 5$
 - [ ] $28$ m² avec $6 \times 8$
 
 > Avec $2(u + v) = 20$, donc $u + v = 10$ fixe, l’aire $uv$ est maximale pour $u = v = 5$ (inégalité des moyennes) : aire maximale $25$ m², c’est le carré de côté $5$ m.

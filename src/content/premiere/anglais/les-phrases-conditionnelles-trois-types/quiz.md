@@ -8,8 +8,8 @@ demo: false
 Dans « If it ……… tomorrow, we will stay at home », quelle forme convient ?
 
 - [ ] *will rain*
-- [x] *rains*
 - [ ] *would rain*
+- [x] *rains*
 - [ ] *rained*
 
 > C’est un **type 1** (situation probable) : la condition est au **présent simple** (*rains*) et le résultat au futur (*will stay*). ***Will*** n’est jamais admis dans la proposition en *if* (sauf pour exprimer la volonté).
@@ -29,8 +29,8 @@ Quelle phrase exprime correctement un **irréel présent** (type 2) ?
 
 « If I ……… harder last year, I would have passed the BAC. » Quelle forme ?
 
-- [ ] *worked*
 - [x] *had worked*
+- [ ] *worked*
 - [ ] *would work*
 - [ ] *have worked*
 
@@ -41,8 +41,8 @@ Quelle phrase exprime correctement un **irréel présent** (type 2) ?
 Que signifie « Unless you hurry, you will miss the bus » ?
 
 - [ ] Si tu te dépêches, tu rateras le bus.
-- [x] À moins que tu te dépêches (c’est-à-dire si tu ne te dépêches pas), tu rateras le bus.
 - [ ] Tu rateras le bus sauf si tu le rates.
 - [ ] Tu te dépêches, sauf le bus.
+- [x] À moins que tu te dépêches (c’est-à-dire si tu ne te dépêches pas), tu rateras le bus.
 
 > ***Unless*** = ***if… not*** : « à moins que / si… pas ». La phrase équivaut donc à *If you **don’t** hurry, you will miss the bus*. Attention à ne pas ajouter de négation après *unless* (double négation fautive).

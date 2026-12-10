@@ -2,7 +2,6 @@
 titre: Type BAC — Comparer les formes de la décolonisation
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 = discours de négociation : repère l’auteur, le lieu et l’absence de menace.
   - Document 2 = appel à la lutte : repère le moyen choisi (armes) et la date.

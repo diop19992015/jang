@@ -18,8 +18,8 @@ Quelle est la différence entre une langue officielle et une langue nationale au
 
 À quelle famille linguistique appartiennent le wolof et le sérère ?
 
-- [ ] À la famille indo-européenne
 - [x] À la famille nigéro-congolaise
+- [ ] À la famille indo-européenne
 - [ ] À la famille arabe (sémitique)
 - [ ] À la famille austronésienne
 
@@ -42,7 +42,7 @@ Quel est le principal intérêt d'une carte de répartition des religions ?
 
 - [ ] De montrer quel pays est le plus riche
 - [ ] De classer les religions par ancienneté
-- [x] De mettre en évidence des zones homogènes et d'expliquer leur répartition par l'histoire et les routes commerciales
 - [ ] De prédire l'évolution future de la population
+- [x] De mettre en évidence des zones homogènes et d'expliquer leur répartition par l'histoire et les routes commerciales
 
 > Une carte montre des **aires de répartition** : on décrit les zones, on compare, puis on explique (islamisation par le commerce transsaharien, christianisme par la colonisation) et on relie au Sénégal.

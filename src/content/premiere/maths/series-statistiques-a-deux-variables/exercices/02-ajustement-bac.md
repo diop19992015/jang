@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Ajustement linéaire et prédiction
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Pour tracer le nuage, choisis des axes allant de $10$ à $20$ pour $X$ et de $10$ à $60$ pour $Y$.
   - La droite d’ajustement doit passer au milieu du nuage : autant de points au-dessus qu’en dessous.

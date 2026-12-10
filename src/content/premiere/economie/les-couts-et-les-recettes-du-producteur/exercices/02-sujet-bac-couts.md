@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Tableau de coûts et décision de production
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifie le coût fixe à production nulle avant tout calcul.
   - Calcule $CM$ puis $Cm$ ligne à ligne et présente-les dans un tableau.

@@ -30,8 +30,8 @@ Le système $2x+4y=10$ et $x+2y=5$ admet :
 Pour représenter $3x-y<6$ dans le plan, que doit-on faire ?
 
 - [ ] Tracer $3x-y=6$ en ligne pleine
-- [x] Tracer $3x-y=6$ en ligne pointillée et choisir le demi-plan test
 - [ ] Tracer $3x+y=6$
+- [x] Tracer $3x-y=6$ en ligne pointillée et choisir le demi-plan test
 - [ ] Tracer uniquement l’axe des abscisses
 
 > Le signe strict $<$ impose une droite frontière en ligne pointillée (la droite n’appartient pas à la solution), puis on teste un point pour choisir le bon demi-plan.
@@ -40,8 +40,8 @@ Pour représenter $3x-y<6$ dans le plan, que doit-on faire ?
 
 Après élimination, on obtient $0=7$ pour un système. Que conclut-on ?
 
-- [ ] $x=y=0$ est solution
 - [x] Le système est incompatible : aucune solution
+- [ ] $x=y=0$ est solution
 - [ ] Le système a une infinité de solutions
 - [ ] Il faut recommencer le calcul
 

@@ -2,7 +2,6 @@
 titre: Type BAC — Dissertation : la philosophie est-elle née en Grèce ?
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Définissez d’abord « naître » : rupture d’examen ou accumulation de sagesses ?
   - Discutez la thèse du « miracle grec » puis la thèse des apports africains et égyptiens.

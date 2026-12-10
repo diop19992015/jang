@@ -23,14 +23,14 @@ La condition $F(a) = b$ fixe $K$ : $K = b - F(a)$ où $a$ est remplacé dans la 
 | --- | --- |
 | $c$ | $cx$ |
 | $x^n \ (n \neq -1)$ | $\dfrac{x^{n+1}}{n+1}$ |
-| $\dfrac{1}{x}$ | $\ln\|x\|$ |
+| $\dfrac{1}{x}$ | $\ln\vert x\vert$ |
 | $e^{kx}$ | $\dfrac{1}{k}\, e^{kx}$ |
 | $a^x$ | $\dfrac{a^x}{\ln a}$ |
 | $\sin x$ | $-\cos x$ |
 | $\cos x$ | $\sin x$ |
 | $\dfrac{1}{1+x^2}$ | $\arctan x$ |
 | $\dfrac{1}{\sqrt{1-x^2}}$ | $\arcsin x$ |
-| $\tan x$ | $-\ln|\cos x|$ |
+| $\tan x$ | $-\ln\vert \cos x\vert$ |
 :::
 
 :::remarque Mémorisation
@@ -59,7 +59,7 @@ $$
 | Forme | Primitive |
 | --- | --- |
 | $u^n u'$ | $\dfrac{u^{n+1}}{n+1}$ ($n \neq -1$) |
-| $\dfrac{u'}{u}$ | $\ln\|u\|$ |
+| $\dfrac{u'}{u}$ | $\ln\vert u\vert$ |
 | $e^u u'$ | $e^u$ |
 | $\cos(u) \cdot u'$ | $\sin u$ |
 | $-\sin(u) \cdot u'$ | $\cos u$ |

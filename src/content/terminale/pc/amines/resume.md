@@ -60,14 +60,14 @@ $pK_b$ petit ⇔ $K_b$ grand ⇔ base **plus forte**.
 1. **Classer** : dessiner l’azote et compter ses substituants carbone (1, 2 ou 3).
 2. **Nommer** : groupement + amine, ou suffixe -amine sur la chaîne principale.
 3. **Ionisation** : écrire toujours $RNH_2 + H_2O \rightleftharpoons RNH_3^+ + OH^-$ (les $OH^-$ font le pH).
-4. **Calcul de pH** : $[OH^-] \approx \\sqrt{K_b C_0}$, $pOH = -\\log[OH^-]$, $pH = 14 - pOH$.
+4. **Calcul de pH** : $[OH^-] \approx \sqrt{K_b C_0}$, $pOH = -\log[OH^-]$, $pH = 14 - pOH$.
 5. **Réaction avec un acide** : capter un $H^+$ → sel $RNH_3^+X^-$.
 6. Interpréter : $pH > 7$ et réaction au litmus bleu = amine basique.
 
 :::erreur Les erreurs qui coûtent des points
 1. Écrire une ionisation libérant $H^+$ (l’amine capte le proton, elle ne le donne pas).
 2. Compter les carbones de la chaîne entière au lieu de ceux liés à l’azote.
-3. Oublier $pH + pOH = 14$ ou l’approximation $C_0 - x \\approx C_0$ sans la justifier ($K_b \\ll C_0$).
+3. Oublier $pH + pOH = 14$ ou l’approximation $C_0 - x \approx C_0$ sans la justifier ($K_b \ll C_0$).
 4. Dire que l’aniline est aussi basique que la méthylamine : elle est bien plus faible.
 :::
 

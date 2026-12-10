@@ -25,6 +25,8 @@
 - Migraine avec aura, certaines pathologies hépatiques.
 - En cas d’oubli prolongé : proposer une contraception d’urgence et un avis médical.
 
+:::
+
 ## Les méthodes barrières et les spermicides
 
 :::formule Tableau de référence — méthodes mécaniques
@@ -42,8 +44,12 @@ $$
 $$
 + **barrière contre les IST** : empêche le contact des fluides infectés (VIH, gonocoque, chlamydia, VPH, hépatite B).
 
+:::
+
 :::erreur Erreur fréquente
 Utiliser le préservatif **seulement à la fin** du rapport (retard de mise en place) ou le réutiliser : la fiabilité s’effondre. Il doit être mis **avant le premier contact**, taille correcte, et retiré **immédiatement après** l’éjaculation en tenant la base.
+
+:::
 
 ## Stérilisation et méthodes naturelles
 
@@ -90,6 +96,8 @@ Aucune ne fonctionne après la **nidation** (environ 6–7 jours) : ce ne sont p
 - Freins : désir de fertilité, rumeurs sur la stérilisation, coût, éloignement des centres.
 - Enjeux : réduire les grossesses précoces (une fille sur cinq avant 18 ans) et la mortalité maternelle.
 - Le **préservatif** reste l’outil central de la riposte au VIH : distribution gratuite, éducation à la vie affective et sexuelle.
+
+:::
 
 ## Vocabulaire
 

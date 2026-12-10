@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Analyse d’une ration et déséquilibres
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : additionnez les apports avant de comparer au besoin.
   - Document 2 : identifiez les nutriments en cause dans chaque trouble.

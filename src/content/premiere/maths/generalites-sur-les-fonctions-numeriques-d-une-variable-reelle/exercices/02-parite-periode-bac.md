@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Parité, périodicité et variations d’une composée
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Pour $F(x) = |x - 2|$, découpe le domaine selon le signe de $x - 2$.
   - Pour la périodicité, utilise $f(x + T) = f(x)$ avec la période de $\sin(2x)$.

@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Tracé et lecture de courbes
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Commence par l'ensemble de définition avant de construire le tableau.
   - Sur un même graphique, cherche les intersections pour résoudre l'équation.

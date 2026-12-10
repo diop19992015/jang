@@ -7,8 +7,8 @@ demo: false
 
 Qu’est-ce que l’homéostasie ?
 
-- [ ] Le fait que le milieu intérieur ne change jamais
 - [x] Le maintien de la constance du milieu intérieur par des mécanismes de rétroaction négative
+- [ ] Le fait que le milieu intérieur ne change jamais
 - [ ] L’arrêt de toute activité métabolique
 - [ ] L’augmentation permanente de la température corporelle
 
@@ -18,10 +18,10 @@ Qu’est-ce que l’homéostasie ?
 
 Quels sont les trois leviers de correction du pH sanguin ?
 
-- [x] Les tampons plasmatiques, la respiration et le rein
 - [ ] Le foie, la rate et la vésicule
 - [ ] Le cœur, les artères et les veines
 - [ ] L’intestin, l’estomac et l’œsophage
+- [x] Les tampons plasmatiques, la respiration et le rein
 
 > Le **tampon bicarbonaté** agit immédiatement, la **respiration** règle le $CO_2$ en quelques minutes et le **rein** excrète les $H^+$ et réabsorbe les $HCO_3^-$ en heures ou jours. Les trois sont complémentaires selon la vitesse.
 
@@ -40,8 +40,8 @@ Que fait l’ADH dans les tubules rénaux ?
 
 Un patient acidotique respire profondément et rapidement. Quel mécanisme met-il en jeu ?
 
-- [ ] La compensation rénale
 - [x] La compensation respiratoire (élimination du $CO_2$)
+- [ ] La compensation rénale
 - [ ] La sécrétion d’aldostérone
 - [ ] La réabsorption de glucose
 

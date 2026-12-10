@@ -17,6 +17,8 @@ source: https://samacours.com/programmes/terminale/sciences
 :::remarque À quoi ça sert au BAC ?
 Ce chapitre est le second pilier de la physique moderne : **spectres, niveaux d’énergie, sauts quantiques**. Le BAC y pose des calculs de transitions ($h\nu = E_p - E_q$), des questions sur la forme des spectres (raies vs continuum) et l’interprétation de la série de Balmer. Trois formules suffisent : $\Delta E = h\nu = hc/\lambda$, $E_n = -13{,}6/n^2$ eV, et la condition $E_p > E_q$ pour l’émission.
 
+:::
+
 ## Quantification de l’énergie
 
 :::definition Niveaux d’énergie

@@ -37,7 +37,7 @@ Le couple $(-2\,;m^2)$ est solution de l'équation $-x-y+2=0$. Que vaut $m$ ?
 Dans un triangle $MNP$ rectangle en $M$, on a $\sin\widehat{MPN}=\dfrac12$. Quelle est la mesure de $\widehat{MNP}$ ?
 
 - [ ] $45°$
-- [x] $60°$
 - [ ] $30°$
+- [x] $60°$
 
 > $\sin\widehat{MPN}=\dfrac12$ donne $\widehat{MPN}=30°$. Le triangle étant rectangle en $M$, $\widehat{MNP}=90°-30°=60°$.

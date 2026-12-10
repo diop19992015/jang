@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Biotechnologies : analyse de documents
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : identifiez l’étape correspondant à chaque description.
   - Document 2 : reconnaissez le type de clonage et son principe biologique.

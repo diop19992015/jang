@@ -13,6 +13,8 @@ objectifs:
 :::remarque À quoi ça sert au BAC ?
 Ce chapitre applique tout ce que l’on sait de la reproduction : chaque méthode contraceptive agit sur une étape du processus — gamètes, fécondation, nidation ou développement embryonnaire. Les sujets demandent de classer les méthodes par mode d’action, d’en expliquer le mécanisme et d’en donner les avantages et inconvénients. C’est aussi un chapitre de **santé publique** : au Sénégal, la contraception est un levier majeur de réduction de la mortalité maternelle et de l’équilibre démographique.
 
+:::
+
 ## Notion de contraception
 
 :::definition Contraception
@@ -28,8 +30,12 @@ $$
 :::remarque Contraception et avortement
 La **contraception** empêche la survenance d’une grossesse ; l’**avortement** interrompt une grossesse déjà installée. Les deux sont des réalités distinctes : le rôle de la contraception est de rendre l’avortement **inutile** en évitant la grossesse non désirée.
 
+:::
+
 :::erreur Attention
 Aucune méthode naturelle n’est fiable à $100\,\%$ hors abstinence totale. Les « méthodes naturelles » (règle des jours, retrait) dépendent de la régularité des cycles et de la rigueur du couple : leur indice de défaillance est élevé, surtout chez la jeune femme au cycle irrégulier.
+
+:::
 
 ## Différentes méthodes contraceptives
 
@@ -58,6 +64,8 @@ Nausées, maux de tête, prise de poids, saignements irréguliers au début ; ra
 
 ### Les méthodes mécaniques (barrières)
 
+:::
+
 :::formule Tableau de référence — méthodes barrières
 | Méthode | Mécanisme | Avantage | Limite |
 | --- | --- | --- | --- |
@@ -72,8 +80,12 @@ Le préservatif est au cœur de la lutte contre le **VIH** et des infections sex
 
 ### Les spermicides et les méthodes chirurgicales
 
+:::
+
 :::formule Spermicides
 Molécules (nonoxynol-9, savons spermicides) qui **tuent ou immobilisent** les spermatozoïdes dans le vagin : crèmes, ovules, éponges. Utilisés **en complément** d’une barrière (diaphragme), seuls leur indice de défaillance est élevé ; ils peuvent irriter la muqueuse et faciliter la transmission du VIH s’ils sont utilisés trop souvent.
+
+:::
 
 :::formule Stérilisation (méthodes définitives)
 | | Femme | Homme |
@@ -106,6 +118,8 @@ Ces méthodes ne sont **pas** des contraceptifs réguliers : elles ne remplacent
 :::erreur Erreur fréquente
 « La pilule du lendemain est un avortement. » Non : elle agit **avant** la fécondation ou avant la nidation, en empêchant l’ovulation ; une fois la nidation installée, elle est inefficace. En revanche, elle ne protège pas des **IST** et son usage répété n’est pas recommandé.
 
+:::
+
 ## Choisir une méthode
 
 :::formule Les critères de choix
@@ -119,9 +133,13 @@ Ces méthodes ne sont **pas** des contraceptifs réguliers : elles ne remplacent
 :::exemple Le contexte sénégalais
 Au Sénégal, la **prévalence contraceptive** progresse mais reste en deçà du potentiel : les méthodes les plus utilisées sont la pilule, l’injectable, le préservatif et la stérilisation. Les freins sont multiples : désir de fertilité, rumeurs sur la stérilisation, coût, distance aux centres. Les campagnes de **santé reproductive** (planification familiale) réduisent la mortalité maternelle, les grossesses précoces (une fille sur cinq a un enfant avant 18 ans) et améliorent la santé de la mère et de l’enfant.
 
+:::
+
 :::piege Deux pièges classiques
 1. « Le préservatif, ce n’est pas la contraception » : c’est **une** méthode contraceptive, et la seule qui protège du VIH.
 2. « Après un enfant, on est stérile naturellement » : l’**allaitement exclusif** protège partiellement les 6 premiers mois seulement ; au-delà, une méthode est nécessaire si une nouvelle grossesse est indésirable.
+
+:::
 
 ## Le conseil contraceptif
 
@@ -154,6 +172,8 @@ Au Sénégal, la **prévalence contraceptive** progresse mais reste en deçà du
 
 :::exemple Le suivi au Sénégal
 Le **conseil contraceptif** se fait en consultation (centre de santé, hôpital de Fann) : bilan de santé, discussion du projet d’enfant, choix **libre et éclairé** de la méthode, puis **suivi** (taux d’oubli, effets secondaires, changement de méthode si besoin). La satisfaction de l’usager est le meilleur garant de l’efficacité réelle : une méthode efficace sur le papier mais mal utilisée perd des points.
+
+:::
 
 ## Ce qu’il faut retenir
 

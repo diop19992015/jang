@@ -46,7 +46,7 @@ $$
 :::formule Suites remarquables
 | Suite | Terme général | Limite |
 | --- | --- | --- |
-| géométrique $|q| < 1$ | $u_0 q^n$ | $0$ |
+| géométrique $\vert q\vert  < 1$ | $u_0 q^n$ | $0$ |
 | $\dfrac{1}{n}$ | $\dfrac{1}{n}$ | $0$ |
 | $1 - \dfrac{1}{n}$ | $1 - \dfrac{1}{n}$ | $1$ |
 | $n$ (arithmétique $r = 1$) | $n$ | $+\infty$ (diverge) |
@@ -64,7 +64,7 @@ $$
 :::formule Critères
 | Suite | Condition de convergence | Limite |
 | --- | --- | --- |
-| Géométrique $u_0 q^n$ | $\|q\| < 1$ (ou $q = 1$) | $0$ (ou $u_0$) |
+| Géométrique $u_0 q^n$ | $\vert q\vert < 1$ (ou $q = 1$) | $0$ (ou $u_0$) |
 | Arithmétique $u_0 + nr$ | $r = 0$ | $u_0$ |
 | $\dfrac{P(n)}{Q(n)}$ (rapport de polynômes) | $\deg P \leq \deg Q$ | rapport des coefficients principaux si $\deg P = \deg Q$ |
 :::

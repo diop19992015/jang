@@ -2,7 +2,6 @@
 titre: Type BFEM — Bandoeng et l’émergence du Tiers-monde
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Repère la date et l’auteur de chaque document avant de répondre.
   - Le mot « colonisation » dans un document renvoie aux causes ; « coopération » renvoie aux conséquences.

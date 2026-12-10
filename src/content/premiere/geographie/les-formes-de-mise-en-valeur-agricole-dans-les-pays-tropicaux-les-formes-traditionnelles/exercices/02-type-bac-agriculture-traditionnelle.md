@@ -1,9 +1,8 @@
 ---
-titre: "BAC — Agriculture traditionnelle dans les pays tropicaux : analyse de documents"
+titre: "Sujet type BAC — Agriculture traditionnelle dans les pays tropicaux : analyse de documents"
 description: Sujet d’examen — analyse de documents sur l’agriculture traditionnelle tropicale.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Analyse chaque document : nature, message, chiffres clés.
   - Explique les limites du système par des causes précises (démographie, sol, climat, marché).
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** « Dans la région de Kaolack, la famille cultive le mil et le niébé sur une parcelle de 1,5 hectare travaillée à la daba. La jachère, qui durait autrefois huit ans, ne dépasse plus deux ans. Les talités assurent les gros travaux de défrichage. » (d’après un rapport du ministère de l’Agriculture)
 

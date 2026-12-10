@@ -79,7 +79,6 @@ $$
 Ce solde positif **hors réserves** signifie que le pays **accumule des réserves** : la position monétaire extérieure **s'améliore** de 2 900 milliards ($\Delta PME > 0$). La Banque centrale peut utiliser ces devises comme **tampon** face aux chocs.
 
 **Lecture finale :** déficit commercial (−2 500) et déficit courant (−900) financés par des IDE abondants (2 600) → le pays **se développe en empruntant et en attirant les investisseurs**, tout en renforçant ses réserves : c'est le scénario d'un pays qui investit au-delà de ses ressources propres.
-:::
 
 ## Méthode de résolution
 

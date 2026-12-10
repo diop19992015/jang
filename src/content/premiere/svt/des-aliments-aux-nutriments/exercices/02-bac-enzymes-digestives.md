@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Enzymes digestives et interprétation d’expériences
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : reliez chaque enzyme à son substrat et à son produit.
   - Document 2 : identifiez le témoin et le rôle de chaque tube avant de conclure.

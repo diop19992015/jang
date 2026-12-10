@@ -30,7 +30,7 @@ demo: false
 :::
 
 :::formule Le Sénégal dans la crise
-Prix de l’**arachide** divisé par deux (~ 1930) · chômage à **Dakar** et **Saint-Louis** · création du **Codis** (1936) · politiqueisation des anciens tirailleurs : amorce des revendications.
+Prix de l’**arachide** divisé par deux (~ 1930) · chômage à **Dakar** et **Saint-Louis** · protection de l’arachide coloniale (**1933**) · politisation des anciens tirailleurs : amorce des revendications.
 :::
 
 ## Méthode express
@@ -39,7 +39,7 @@ Prix de l’**arachide** divisé par deux (~ 1930) · chômage à **Dakar** et *
 2. Présente les **réponses** : protectionnisme, New Deal (1933), réarmement.
 3. Définis le **fascisme** : caractéristiques communes (parti unique, chef, propagande, terreur).
 4. Compare **Italie (1922)** et **Allemagne (1933)** avec dates et chefs.
-5. Termine par le **Sénégal** : arachide, Codis (1936).
+5. Termine par le **Sénégal** : arachide, protection de 1933.
 
 :::erreur Les erreurs qui coûtent des points
 1. Confondre la **cause** (surproduction/spéculation) et l’**étincelle** (jeudi noir).
@@ -59,4 +59,4 @@ Prix de l’**arachide** divisé par deux (~ 1930) · chômage à **Dakar** et *
 - **Fascisme** : régime autoritaire, nationaliste, parti unique.
 - **Nazisme** : fascisme allemand, raciste et antisémite (NSDAP).
 - **Culte du chef** : adulation de Mussolini, Hitler, Staline.
-- **Codis** : office de commercialisation de l’arachide créé au Sénégal en 1936.
+- **Sociétés indigènes de prévoyance (SIP)** : caisses rurales dirigées par l’administration, qui avancent semences et crédit aux paysans.

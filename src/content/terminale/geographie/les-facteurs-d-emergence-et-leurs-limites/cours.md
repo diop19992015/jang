@@ -86,7 +86,7 @@ Pays dont l’économie connaît une **croissance rapide** et qui prend une plac
 :::
 
 :::piege Le piège « émergent = devenu riche »
-Un pays émergent n’est pas un pays développé : le **PIB/habitant** de la Chine (environ 12 600 $) reste six fois inférieur à celui des États-Unis, l’Inde (environ 2 500 $) est encore un pays à revenu faible. L’émergence est un **processus**, pas une destination : elle se mesure à la croissance, pas au niveau de vie atteint.
+Un pays émergent n’est pas un pays développé : le **PIB/habitant** de la Chine (environ 12 600 \$) reste six fois inférieur à celui des États-Unis, l’Inde (environ 2 500 \$) est encore un pays à revenu faible. L’émergence est un **processus**, pas une destination : elle se mesure à la croissance, pas au niveau de vie atteint.
 :::
 
 :::erreur Les erreurs qui coûtent des points

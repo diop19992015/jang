@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Exprimer une préférence et un regret
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifiez le sens : goût général (prefer), choix présent (would rather) ou regret (would rather have + pp).
   - Après un deuxième sujet, le verbe prend le prétérit.

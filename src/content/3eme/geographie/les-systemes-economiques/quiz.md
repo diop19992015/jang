@@ -18,8 +18,8 @@ Quel est le trait fondamental du capitalisme ?
 
 Pourquoi l’URSS était-elle qualifiée d’économie socialiste ?
 
-- [ ] Parce que les entreprises y étaient possédées par des particuliers étrangers
 - [x] Parce que l’État possédait les moyens de production et planifiait la production
+- [ ] Parce que les entreprises y étaient possédées par des particuliers étrangers
 - [ ] Parce que les prix y étaient fixés librement par la concurrence
 - [ ] Parce qu’elle appliquait le libre-échange mondial
 
@@ -42,7 +42,7 @@ Quelle conséquence économique majeure a eue l’effondrement de l’URSS en 19
 
 - [ ] La disparition de toutes les entreprises privées dans le monde
 - [ ] La création de l’OMC, qui a mis fin aux échanges mondiaux
-- [ ] L’interdiction définitive de la mondialisation
 - [x] Le passage de nombreux pays de la planification à l’économie de marché, dans un contexte de mondialisation accélérée
+- [ ] L’interdiction définitive de la mondialisation
 
 > 1991 clôt le débat des deux modèles : l’Europe de l’Est et l’ex-URSS s’ouvrent au marché ; l’OMC naît en 1995 et la libéralisation s’accélère, avant les crises qui feront revenir partiellement l’État (2008).

@@ -18,7 +18,7 @@
 | --- | --- | --- |
 | Introduction | Conductibilité = propriété du tissu nerveux ; question ; annonce | 0,5 |
 | Dépolarisation | Ouverture des canaux à Na⁺ voltage-dépendants → PA (−70 mV → +30 mV), loi du tout ou rien | 1,5 |
-| Propagation | Courants locaux de proche en proche, sans atténuation, vitesse constante, sens unique ; conduction saltatoire aux nœuds de Ranvier (myéline) ; repolarisation par K⁺, pompe Na⁺/K⁺ |
+| Propagation | Courants locaux de proche en proche, sans atténuation, vitesse constante, sens unique ; conduction saltatoire aux nœuds de Ranvier (myéline) ; repolarisation par K⁺, pompe Na⁺/K⁺ | compris dans le 1,5 ci-dessus |
 | Non-réversibilité | **Période réfractaire** (canaux Na⁺ inactivés) + sens unique de la synapse (neuromédiateur toujours présynaptique → postsynaptique) | 1,25 |
 | Schéma | Fibre stimulée : zone dépolarisée en avant, zone réfractaire hachurée derrière, nœuds de Ranvier | 0,5 |
 | Conclusion | Résumé Na⁺/K⁺, myéline, période réfractaire | 0,25 |

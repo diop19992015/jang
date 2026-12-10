@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Dérive des continents et frontières de plaques
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : distinguez ce que Wegener observe (preuves) de ce qu’il ne peut pas expliquer (mécanisme).
   - Document 2 : identifiez le type de frontière avant de répondre — s’appuyer sur les séismes et le volcanisme.

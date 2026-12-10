@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Intervalles et calcul approché
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Encadre chaque radical par des carrés parfaits avant de calculer.
   - Propage les inégalités en respectant le sens des opérations.

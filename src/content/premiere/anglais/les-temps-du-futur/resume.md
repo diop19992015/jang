@@ -30,8 +30,8 @@ source: https://samacours.com/programmes/premiere/anglais
 $$
 \textbf{will} = \text{décision au moment de parler / opinion} \qquad \textbf{going to} = \text{projet déjà décidé / indice présent}
 $$
-*I’m hungry — I**’ll** buy bread* (décision soudaine) ≠ *I**’ve booked** — I**’m going to** travel* (projet).
-*The sky is black — it**’s going to** rain* (indice) ≠ *I think it**’ll** rain* (opinion).
+*I’m hungry — **I’ll** buy bread* (décision soudaine) ≠ ***I’ve booked** — **I’m going to** travel* (projet).
+*The sky is black — **it’s going to** rain* (indice) ≠ *I think **it’ll** rain* (opinion).
 :::
 
 :::formule Les repères temporels

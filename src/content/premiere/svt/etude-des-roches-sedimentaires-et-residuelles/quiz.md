@@ -8,8 +8,8 @@ demo: false
 Quelle est la signature qui permet d’identifier sans risque une roche sédimentaire ?
 
 - [ ] Sa dureté
-- [x] Sa stratification et ses fossiles
 - [ ] Ses gros cristaux
+- [x] Sa stratification et ses fossiles
 - [ ] Ses feuillets
 
 > La **stratification** (couches) et les **fossiles** sont propres aux roches **sédimentaires**, nées du dépôt de sédiments. Les cristaux évoquent le magmatique, les feuillets le métamorphique.
@@ -19,8 +19,8 @@ Quelle est la signature qui permet d’identifier sans risque une roche sédimen
 Comment s’appelle le processus qui transforme des sédiments en roche ?
 
 - [ ] La cristallisation
-- [x] La diagenèse (compaction puis cimentation)
 - [ ] L’éruption volcanique
+- [x] La diagenèse (compaction puis cimentation)
 - [ ] Le métamorphisme
 
 > La **diagenèse** comprend la **compaction** (les couches se tassent sous l’enfouissement) puis la **cimentation** (des minéraux lient les grains) : le sédiment devient une roche cohérente.
@@ -41,8 +41,8 @@ Comment s’appelle le processus qui transforme des sédiments en roche ?
 Comment se forme la latérite ?
 
 - [ ] Par refroidissement d’un magma
-- [x] Par altération en place d’une roche, qui laisse un résidu riche en fer
 - [ ] Par dépôt de sédiments en mer
 - [ ] Par fusion de roches profondes
+- [x] Par altération en place d’une roche, qui laisse un résidu riche en fer
 
 > La **latérite** est le **résidu** de l’**altération** (eau, oxygène, chaleur) des roches cristallines : les éléments solubles sont emportés, le **fer** reste et colore la roche en rouge. C’est une roche **résiduelle**, formée sans transport.

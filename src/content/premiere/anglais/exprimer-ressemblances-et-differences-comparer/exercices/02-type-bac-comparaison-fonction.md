@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Ressemblances et différences, comparer
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifiez d’abord la relation : égalité, inégalité, différence ou proportion.
   - Vérifiez les connecteurs : like/unlike + nom, while/whereas + proposition.

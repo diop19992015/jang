@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Signe d'une fonction rationnelle et inéquation
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Commence par factoriser le numérateur et le dénominateur avant tout tableau de signes.
   - Les zéros viennent du numérateur, les pôles viennent du dénominateur (tiret dans le tableau).
@@ -81,7 +80,7 @@ Le facteur $(x-2)^2$ est positif partout où $f$ est définie.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | $x + 2$ | $-$ | $0$ | $+$ | $+$ | | $+$ | | $+$ |
 | $x - 3$ | $-$ | $-$ | | $-$ | | $0$ | $+$ | |
-| $(x-2)^2$ | $+$ | $+$ | | $|$ | $+$ | $+$ | | $+$ |
+| $(x-2)^2$ | $+$ | $+$ | | $\vert$ | $+$ | $+$ | | $+$ |
 | $f(x)$ | $-$ | $0$ | $+$ | — | $+$ | $0$ | $+$ | |
 
 **5. Équation $f(x) = 0$ dans $D$.**

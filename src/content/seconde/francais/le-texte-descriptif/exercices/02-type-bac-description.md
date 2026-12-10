@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Texte descriptif
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Dégagez ce qui est décrit, puis l’ordre du regard, puis les procédés.
   - Chaque procédé nommé doit être suivi d’une citation et d’un effet.

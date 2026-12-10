@@ -8,9 +8,9 @@ demo: false
 Quelle était la situation religieuse de La Mecque avant l’islam ?
 
 - [ ] La Kaaba abritait un seul Dieu vénéré par tous les Arabes
-- [x] La Kaaba abritait 360 idoles, dans une société polythéiste dominée par les Quraych
 - [ ] La Mecque était une ville chrétienne
 - [ ] La Mecque n’avait aucun temple ni pèlerinage
+- [x] La Kaaba abritait 360 idoles, dans une société polythéiste dominée par les Quraych
 
 > La **Kaaba**, sanctuaire attribué à Abraham, comptait **360 idoles** : chaque tribu y dédiait la sienne. La Mecque, cité des **Quraych**, tirait sa puissance du pèlerinage et du commerce. Le message de Mohamed est d’abord une réaction contre ce **polythéisme**.
 
@@ -29,9 +29,9 @@ Pourquoi l’Hégire de 622 est-elle une date fondatrice ?
 
 Quelle est la bonne chronologie ?
 
-- [x] Naissance (vers 570) → première révélation (610) → Hégire (622) → prise de La Mecque (630) → mort (632)
 - [ ] Hégire (570) → naissance (610) → mort (622)
 - [ ] Révélation (630) → naissance (622) → Hégire (570)
+- [x] Naissance (vers 570) → première révélation (610) → Hégire (622) → prise de La Mecque (630) → mort (632)
 - [ ] Prise de La Mecque (610) → Hégire (632) → naissance (630)
 
 > Six dates à connaître : **vers 570** (naissance à La Mecque), **610** (grotte de Hira), **622** (Hégire), **624** (Badr), **630** (prise pacifique de La Mecque), **632** (mort à Médine).
@@ -40,8 +40,8 @@ Quelle est la bonne chronologie ?
 
 Que sont le Coran et la sunna ?
 
-- [ ] Deux livres écrits par Mohamed pendant son séjour à Médine
 - [x] Le Coran : les paroles de Dieu reçues par Mohamed ; la sunna : les paroles et actes du Prophète transmis par ses compagnons
+- [ ] Deux livres écrits par Mohamed pendant son séjour à Médine
 - [ ] La sunna : les lois romaines appliquées en Arabie ; le Coran : un recueil de poésie
 - [ ] Deux collections de hadiths écrites avant la naissance de Mohamed
 

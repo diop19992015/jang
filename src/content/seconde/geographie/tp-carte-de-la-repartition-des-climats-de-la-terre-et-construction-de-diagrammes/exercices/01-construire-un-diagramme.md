@@ -2,7 +2,6 @@
 titre: "TP : construire un diagramme et lire la carte des climats"
 difficulte: 1
 type: entrainement
-annee: 2024
 indices:
   - Deux axes : °C à gauche, mm à droite ; règle T × 2 (10 °C ↔ 20 mm).
   - Bandes de latitude : équatorial 0-10°, tropical 10-25°, désert 25-35°.

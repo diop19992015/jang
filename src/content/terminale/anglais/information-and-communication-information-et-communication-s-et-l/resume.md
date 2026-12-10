@@ -2,7 +2,7 @@
 titre: Information and Communication — information et communication (S et L)
 accroche: Téléphone, presse, radio, télévision · Explosion de l’information · Publicité · Droit à l’information
 series: L, S1, S2, S3, S4, S5
-ordre: 17
+ordre: 23
 duree: 45
 demo: false
 objectifs:

@@ -2,7 +2,6 @@
 titre: Type BFEM — La première guerre mondiale : causes et conséquences
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Souligne dans le document les dates, les chiffres et les lieux.
   - Distingue bien la partie « analyse du document » (on ne parle que du document) de la partie « question de cours » (on utilise tout le chapitre).

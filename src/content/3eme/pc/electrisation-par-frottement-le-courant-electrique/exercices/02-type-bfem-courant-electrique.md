@@ -2,7 +2,6 @@
 titre: Sujet type BFEM — Électrisation et courant électrique
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Commence par identifier le mode d'électrisation (frottement, contact ou influence).
   - Pour les calculs, écris la formule, remplace les valeurs avec leurs unités, puis donne le résultat unité.

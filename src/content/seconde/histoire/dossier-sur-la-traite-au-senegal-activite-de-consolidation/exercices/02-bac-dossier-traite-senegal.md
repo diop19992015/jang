@@ -1,9 +1,8 @@
 ---
-titre: "BAC — Dossier : la traite au Sénégal, organisation et conséquences"
+titre: "Sujet type BAC — Dossier : la traite au Sénégal, organisation et conséquences"
 description: Sujet d’examen — analyse d’un dossier de documents sur la traite.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifie la nature, l’auteur et la date de chaque document avant de le commenter.
   - Exploite les chiffres du registre : le barème récompense les données précises.
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** « En juin 1778, le navire négrier partit de Gorée avec quatre-vingt-dix captifs destinés à la Martinique ; le voyage dura cinq semaines. » (Registre du comptoir de Gorée.)
 

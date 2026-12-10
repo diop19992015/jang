@@ -2,7 +2,6 @@
 titre: Sujet type BFEM — Le système nerveux et l'arc réflexe
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Analyse d'abord le document : repère le récepteur, le trajet des flèches et le centre nerveux.
   - Pour le schéma, applique l'ordre des cinq éléments de l'arc réflexe.

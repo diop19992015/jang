@@ -2,7 +2,6 @@
 titre: "Révolution Torodo : expliquer les causes et l’organisation de l’imamat"
 difficulte: 1
 type: entrainement
-annee: 2024
 indices:
   - Associe toujours : 1727 + Fouta Toro + torodos.
   - Explique le mot « imamat » avant de le utiliser.

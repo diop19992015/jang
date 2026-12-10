@@ -2,7 +2,6 @@
 titre: Type BFEM — Les relatives en contexte
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Repère d’abord le nom que la relative complète (l’antécédent).
   - Détermine si ce nom est une personne, une chose, un lieu, un temps ou une possession.

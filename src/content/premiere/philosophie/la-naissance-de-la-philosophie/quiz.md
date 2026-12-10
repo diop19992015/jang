@@ -8,8 +8,8 @@ demo: false
 En quoi l’école de Milet constitue-t-elle une rupture avec le mythe ?
 
 - [ ] Elle a inventé l’écriture et le calcul
-- [x] Elle cherche la cause naturelle des phénomènes au lieu de la volonté des dieux
 - [ ] Elle a supprimé toutes les croyances
+- [x] Elle cherche la cause naturelle des phénomènes au lieu de la volonté des dieux
 - [ ] Elle a démontré la vérité des mathématiques
 
 > **Thalès** explique le tremblement de terre par l’eau sous la terre, non par la colère de Poséidon : le même fait reçoit une **cause naturelle**, discutable et vérifiable. C’est la méthode du **logos** qui naît, pas l’abolition des mythes (ils persistent, et Platon les utilisera encore).
@@ -29,8 +29,8 @@ Quelle est la thèse d’Héraclite ?
 
 Pourquoi l’argument de Parménide est-il redoutable ?
 
-- [x] Parce que, si le néant est impensable, le changement (passage de l’être au néant) devient impossible
 - [ ] Parce qu’il utilise les mathématiques
+- [x] Parce que, si le néant est impensable, le changement (passage de l’être au néant) devient impossible
 - [ ] Parce qu’il nie l’existence des sens
 - [ ] Parce qu’il prouve que la terre est ronde
 
@@ -40,9 +40,9 @@ Pourquoi l’argument de Parménide est-il redoutable ?
 
 Quel est l’apport décisif de Démocrite ?
 
-- [x] Il explique le changement par la combinaison d’atomes indivisibles se mouvant dans le vide
 - [ ] Il découvre les quatre éléments d’Empédocle
 - [ ] Il affirme que tout est nombre
+- [x] Il explique le changement par la combinaison d’atomes indivisibles se mouvant dans le vide
 - [ ] Il nie toute matière au profit de l’esprit
 
 > **Démocrite** : le réel est fait d’**atomes** (indivisibles) qui se distinguent par leur forme et se combinent dans le **vide** ; rien ne naît ni ne périt, tout est rencontres et séparations. C’est la première physique **matérialiste** — et elle répond à Parménide en gardant l’être (les atomes) tout en sauvant le changement (les combinaisons).

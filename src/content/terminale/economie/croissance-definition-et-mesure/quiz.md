@@ -8,9 +8,9 @@ demo: false
 Que mesure la croissance économique au sens strict ?
 
 - [ ] L'augmentation des prix à la consommation
-- [x] L'augmentation soutenue et durable de la production de biens et services, mesurée par le PIB en volume
 - [ ] La répartition équitable des richesses dans la population
 - [ ] La baisse du chômage pendant un an
+- [x] L'augmentation soutenue et durable de la production de biens et services, mesurée par le PIB en volume
 
 > Au sens strict, la croissance est l'augmentation **durable** de la production, mesurée par la variation du **PIB en volume** (prix constants). La répartition des richesses relève du **développement**, qui est une notion plus large.
 
@@ -18,8 +18,8 @@ Que mesure la croissance économique au sens strict ?
 
 Le PIB passe de 20 000 à 21 000 milliards FCFA en un an. Quel est le taux de croissance ?
 
-- [ ] 21 000 / 20 000 × 100 = 105 %
 - [x] (21 000 − 20 000) / 20 000 × 100 = 5 %
+- [ ] 21 000 / 20 000 × 100 = 105 %
 - [ ] 1 000 / 21 000 × 100 ≈ 4,8 %
 - [ ] 5 % par habitant
 
@@ -30,9 +30,9 @@ Le PIB passe de 20 000 à 21 000 milliards FCFA en un an. Quel est le taux de cr
 Quand parle-t-on de récession ?
 
 - [ ] Quand le PIB reste stable pendant deux trimestres
-- [x] Quand le PIB baisse pendant deux trimestres consécutifs
 - [ ] Quand le taux d'inflation dépasse 10 %
 - [ ] Quand les exportations augmentent
+- [x] Quand le PIB baisse pendant deux trimestres consécutifs
 
 > La **récession** est un ralentissement de l'activité marqué par une baisse du PIB pendant **au moins deux trimestres consécutifs** ; si cette baisse devient profonde et prolongée, on parle de **dépression**.
 

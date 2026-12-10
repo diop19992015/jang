@@ -2,7 +2,6 @@
 titre: Sujet type BFEM — Anatomie de l'œil et défauts de la vision
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Commence par écrire le trajet de la lumière dans l'ordre, sans sauter d'étape.
   - Pour chaque défaut, situe l'image par rapport à la rétine avant de choisir le verre.

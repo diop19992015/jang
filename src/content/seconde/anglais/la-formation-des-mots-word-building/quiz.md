@@ -19,9 +19,9 @@ Quel est le nom formé du verbe *to develop* ?
 Quelle est la forme correcte du contraire de *regular* ?
 
 - [ ] *unregular*
-- [x] *irregular*
 - [ ] *disregular*
 - [ ] *nonregular*
+- [x] *irregular*
 
 > Le préfixe négatif *in-* se transforme devant **r** → ***ir-*** : *irregular*. Devant *l* → *il-* (*illegal*), devant *m/p* → *im-* (*impossible*). *Un-* ne s’emploie que devant certains adjectifs (*unhappy*).
 
@@ -30,9 +30,9 @@ Quelle est la forme correcte du contraire de *regular* ?
 « He checked the answers ……… (careful). » — Quelle forme convient ?
 
 - [ ] *careful*
-- [x] *carefully*
 - [ ] *careness*
 - [ ] *care*
+- [x] *carefully*
 
 > Après un verbe, on a besoin d’un **adverbe** : le suffixe ***-ly*** forme l’adverbe à partir de l’adjectif *careful* → ***carefully***. *Careful* (adjectif) décrirait un nom : *a careful student*.
 
@@ -40,8 +40,8 @@ Quelle est la forme correcte du contraire de *regular* ?
 
 Dans *« She felt hopeless after the test »*, quelle est la famille du mot *hopeless* ?
 
-- [x] *hope (nom) → hopeless (adjectif) → hopefully (adverbe)*
 - [ ] *hoping → hopeless → hopefulness*
+- [x] *hope (nom) → hopeless (adjectif) → hopefully (adverbe)*
 - [ ] *hopeless est un verbe conjugué*
 - [ ] *hopeless vient de hop + less*
 

@@ -105,7 +105,7 @@ Si les élasticités sont **trop faibles** (demande d'importations qui ne bouge 
 :::
 
 :::exemple Exemple chiffré de dévaluation
-Le franc sénégalais vaut **600 FCFA = 1 $**. Une dévaluation de **20 %** le fait passer à **720 FCFA = 1 $** :
+Le franc sénégalais vaut **600 FCFA = 1 \$**. Une dévaluation de **20 %** le fait passer à **720 FCFA = 1 \$** :
 - une machine à **1 000 $** coûtait 600 000 FCFA, elle coûte désormais **720 000 FCFA** → les importations de machines **se tarissent** ;
 - un exportateur de poisson qui vend 1 000 $ reçoit 720 000 FCFA au lieu de 600 000 → ses revenus en monnaie locale **augmentent** de 20 %, ce qui stimule l'exportation.
 

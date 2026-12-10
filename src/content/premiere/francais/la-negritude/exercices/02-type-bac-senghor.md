@@ -2,7 +2,6 @@
 titre: Type BAC — Commentaire d’un poème de Senghor
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Situez Senghor (Sénégal, poète et premier président) et *Chants d’ombre* (1945) avant d’analyser.
   - Montrez que le rythme du poème vient de l’oralité africaine : c’est le critère attendu.

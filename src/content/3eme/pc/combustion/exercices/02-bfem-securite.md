@@ -2,7 +2,6 @@
 titre: Sujet type BFEM — Combustion et sécurité
 difficulte: 2
 type: bfem
-annee: 2024
 demo: false
 indices:
   - Distingue bien le combustible du comburant.

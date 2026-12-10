@@ -2,7 +2,6 @@
 titre: Sujet type BFEM — Repérage, distance et échelle
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Note l’unité du repère (10 km) avant tout calcul : la distance calculée est en unités, pas en kilomètres.
   - Pour la partie B, utilise la réciproque du théorème de Pythagore.

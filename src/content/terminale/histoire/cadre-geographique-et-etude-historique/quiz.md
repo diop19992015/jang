@@ -11,9 +11,9 @@ demo: false
 Quelle est la meilleure définition d'une **civilisation** ?
 
 - [ ] Un État indépendant doté d'institutions.
-- [x] Un ensemble de traits économiques, sociaux, politiques et culturels caractérisant une société à un moment donné.
 - [ ] Une religion majoritaire dans un espace donné.
 - [ ] Un regroupement d'États ayant la même monnaie.
+- [x] Un ensemble de traits économiques, sociaux, politiques et culturels caractérisant une société à un moment donné.
 
 > La civilisation se définit par l'ensemble des traits d'une société — économie, société, politique, culture — à un moment donné ; elle ne se confond ni avec l'État ni avec la religion.
 
@@ -21,8 +21,8 @@ Quelle est la meilleure définition d'une **civilisation** ?
 Sur une frise, quelle date clôt l'ère des décolonisations en Afrique noire ?
 
 - [ ] 1945
-- [ ] 1957
 - [x] 1975, avec l'indépendance du Mozambique et de l'Angola puis le départ des Portugais
+- [ ] 1957
 - [ ] 1989
 
 > 1975 marque la fin des décolonisations en Afrique noire avec l'accession à l'indépendance du Mozambique et de l'Angola : les dernières colonies portugaises quittent le statut colonial.
@@ -30,8 +30,8 @@ Sur une frise, quelle date clôt l'ère des décolonisations en Afrique noire ?
 ## Question
 La **mondialisation** désigne :
 
-- [ ] La domination politique de l'Occident sur le monde.
 - [x] Un processus d'interdépendance économique, politique et culturelle entre les sociétés du monde entier.
+- [ ] La domination politique de l'Occident sur le monde.
 - [ ] La diffusion exclusive de la culture américaine.
 - [ ] La création d'un gouvernement mondial.
 

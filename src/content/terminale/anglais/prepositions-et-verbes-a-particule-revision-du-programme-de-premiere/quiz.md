@@ -41,8 +41,8 @@ Quelle phrase utilise correctement le pronom avec un phrasal verb séparable ?
 « The school is ______ the mosque and the shop, and the pupils are standing ______ the trees. » Quelles prépositions conviennent ?
 
 - [ ] among, between
-- [x] between, among
 - [ ] between, between
 - [ ] among, among
+- [x] between, among
 
 > **Between** s’emploie avec **deux** éléments (*the mosque and the shop*) ; **among** avec **plusieurs** (*the trees*). La confusion between/among est un classique des questions de grammaire du BAC.

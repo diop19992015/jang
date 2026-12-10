@@ -58,7 +58,7 @@ $$
 
 En dollars : $655\,556 \div 600 \approx \mathbf{1\,093 \text{ dollars}}$ par habitant et par an.
 
-**5.** Le pays voisin (1 500 $) a un niveau de vie moyen supérieur d’environ 37 % : $1\,500 - 1\,093 = 407$ dollars de plus par habitant.
+**5.** Le pays voisin (1 500 \$) a un niveau de vie moyen supérieur d’environ 37 % : $1\,500 - 1\,093 = 407$ dollars de plus par habitant.
 
 **Deux limites de la comparaison :**
 1. C’est une **moyenne** : elle masque les inégalités internes — un pays peut avoir un revenu/hab élevé et une grande pauvreté (concentration des revenus, région Dakar contre campagne).

@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Composés organiques oxygénés et tests d’identification
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Commence par écrire la fonction de chaque molécule avant de parler de réaction.
   - Un protocole de test doit citer : réactif, observation, conclusion.

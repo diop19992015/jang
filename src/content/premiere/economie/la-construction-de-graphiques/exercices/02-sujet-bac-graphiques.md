@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Lire et construire un graphique à partir de documents
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Commence toujours par situer le document : titre, unités, période, source.
   - Chiffre la tendance avec un taux de croissance.

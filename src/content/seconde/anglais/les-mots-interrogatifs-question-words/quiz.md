@@ -19,9 +19,9 @@ demo: false
 « ……… do you prefer, football or basketball? »
 
 - [ ] *What*
-- [x] *Which*
 - [ ] *Whose*
 - [ ] *How*
+- [x] *Which*
 
 > La question limite le choix à **deux possibilités** (football or basketball) → ***which***. *What* serait correct pour un choix **ouvert** : *What sport do you like?*
 
@@ -30,8 +30,8 @@ demo: false
 « ……… long have you lived in Dakar? »
 
 - [ ] *How much*
-- [ ] *What*
 - [x] *How*
+- [ ] *What*
 - [ ] *How many*
 
 > La construction figée est ***how long*** pour interroger sur une **durée**. *How much* porte sur une quantité non dénombrable ou le prix, *how many* sur une quantité dénombrable — ici c’est le temps qui compte.

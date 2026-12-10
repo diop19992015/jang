@@ -7,8 +7,8 @@ demo: false
 
 Quel événement du 28 juin 1914 est considéré comme l'étincelle de la Première Guerre mondiale ?
 
-- [ ] L'invasion de la Belgique par l'Allemagne
 - [x] L'assassinat de l'archiduc François Ferdinand à Sarajevo
+- [ ] L'invasion de la Belgique par l'Allemagne
 - [ ] La signature de la Triple Entente
 - [ ] Le krach de Wall Street
 
@@ -18,8 +18,8 @@ Quel événement du 28 juin 1914 est considéré comme l'étincelle de la Premi�
 
 Quelles sont les deux alliances qui opposent l'Europe en 1914 ?
 
-- [x] La Triple Alliance (Allemagne, Autriche-Hongrie, Italie) et la Triple Entente (France, Russie, Grande-Bretagne)
 - [ ] L'OTAN et le Pacte de Varsovie
+- [x] La Triple Alliance (Allemagne, Autriche-Hongrie, Italie) et la Triple Entente (France, Russie, Grande-Bretagne)
 - [ ] La Double Alliance et le Pacte de Kiel
 - [ ] La Société des Nations et le Pacte de Locarno
 
@@ -30,8 +30,8 @@ Quelles sont les deux alliances qui opposent l'Europe en 1914 ?
 Quelle conséquence a permis à la France de recruter des soldats africains pendant la Première Guerre mondiale ?
 
 - [ ] La création de la Société des Nations en 1920
-- [ ] Le partage des colonies allemandes en mandats
 - [x] La mission de recrutement confiée en 1918 à Blaise Diagne
+- [ ] Le partage des colonies allemandes en mandats
 - [ ] La signature du traité de Versailles
 
 > Blaise Diagne, député du Sénégal depuis 1914 (premier Africain élu à la Chambre française), reçoit en 1918 la mission d'organiser le recrutement de main-d'œuvre et de soldats en Afrique pour l'effort de guerre.
@@ -41,8 +41,8 @@ Quelle conséquence a permis à la France de recruter des soldats africains pend
 Combien d'empires s'effondrent à la fin de la Première Guerre mondiale ?
 
 - [ ] Un seul : l'empire russe
+- [x] Quatre : les empires russe, austro-hongrois, allemand et ottoman
 - [ ] Deux : les empires allemand et ottoman
 - [ ] Trois : les empires russe, allemand et britannique
-- [x] Quatre : les empires russe, austro-hongrois, allemand et ottoman
 
 > En 1917-1918, quatre empires disparaissent : l'empire russe (révolution), l'empire austro-hongrois (démembrement), l'empire allemand (abdication du kaiser) et l'empire ottoman. Leurs chutes redessinent la carte de l'Europe et du Moyen-Orient.

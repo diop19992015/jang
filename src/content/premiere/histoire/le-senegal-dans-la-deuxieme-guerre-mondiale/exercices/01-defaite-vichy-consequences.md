@@ -3,20 +3,20 @@ titre: "Le Sénégal en 1939-1946 : défaite, Vichy, conséquences"
 difficulte: 1
 type: entrainement
 indices:
-  - Trois temps : défaite (1940), Vichy (1940-1944), après-guerre (1944-1946).
-  - Raid sur Dakar : septembre 1940, échec des Alliés.
-  - Conséquence politique : loi Lamine Guèye (avril 1946).
+  - Trois temps : défaite (1939-1940), Vichy (1940-1942), retour dans la guerre et après-guerre (1942-1946).
+  - Raid sur Dakar : septembre 1940, échec des assaillants.
+  - Conséquence politique : loi Lamine Guèye (7 mai 1946).
 ---
 
 ## Énoncé
 
-**Partie A.** Associe chaque fait au temps correspondant (défaite / Vichy / après-guerre) : armistice du 22 juin 1940, raid sur Dakar (septembre 1940), loi Lamine Guèye (avril 1946), départ des tirailleurs (septembre 1939), bascule d’août 1944.
+**Partie A.** Associe chaque fait au temps correspondant (défaite / Vichy / retour dans la guerre et après-guerre) : armistice du 22 juin 1940, raid sur Dakar (septembre 1940), loi Lamine Guèye (7 mai 1946), départ des tirailleurs (septembre 1939), ralliement de l’AOF aux Alliés (novembre 1942).
 
-**Partie B.** Complète la chronologie : septembre 1939, 22 juin 1940, 23-25 septembre 1940, août 1944, avril 1946, 1947.
+**Partie B.** Complète la chronologie : septembre 1939, 22 juin 1940, 23-25 septembre 1940, novembre 1942, 1er décembre 1944, 7 mai 1946, 1948.
 
-**Partie C.** Expliquez en trois phrases le raid sur Dakar et son bilan.
+**Partie C.** Explique en trois phrases le raid sur Dakar et son bilan.
 
-**Partie D.** Expliquez en trois phrases la portée de la loi Lamine Guèye d’avril 1946.
+**Partie D.** Explique en trois phrases la portée de la loi Lamine Guèye du 7 mai 1946.
 
 ## Solution
 
@@ -26,9 +26,9 @@ indices:
 | --- | --- |
 | départ des **tirailleurs** (sept. 1939) | **défaite** (1939-1940) |
 | armistice du **22 juin 1940** | **défaite** (1939-1940) |
-| **raid sur Dakar** (sept. 1940) | **Vichy** (1940-1944) |
-| bascule d’**août 1944** | **après-guerre** (1944-1946) |
-| **loi Lamine Guèye** (avril 1946) | **après-guerre** (1944-1946) |
+| **raid sur Dakar** (sept. 1940) | **Vichy** (1940-1942) |
+| ralliement de l’**AOF aux Alliés** (nov. 1942) | **retour dans la guerre et après-guerre** (1942-1946) |
+| **loi Lamine Guèye** (7 mai 1946) | **retour dans la guerre et après-guerre** (1942-1946) |
 
 **Partie B.**
 
@@ -36,11 +36,12 @@ indices:
 | --- | --- |
 | **septembre 1939** | départ des **tirailleurs sénégalais** |
 | **22 juin 1940** | armistice : défaite, régime de **Vichy** |
-| **23-25 septembre 1940** | **raid sur Dakar** : échec des Alliés |
-| **août 1944** | chute de Vichy : bascule vers la **France libre** |
-| **avril 1946** | **loi Lamine Guèye** : citoyenneté |
-| **1947** | création du **PDG** |
+| **23-25 septembre 1940** | **raid sur Dakar** : échec de la France libre et des Britanniques |
+| **novembre 1942** | après le débarquement allié en Afrique du Nord, l’**AOF se rallie aux Alliés** |
+| **1er décembre 1944** | massacre de **Thiaroye** |
+| **7 mai 1946** | **loi Lamine Guèye** : citoyenneté |
+| **1948** | Senghor fonde le **BDS** |
 
-**Partie C.** Les **23-25 septembre 1940**, une escadre de la **France libre** — renforcée de navires britanniques et accompagnée de **de Gaulle** — mouille devant **Dakar** pour convaincre la colonie de basculer contre Vichy. Les défenseurs vichystes, commandés par l’amiral Berthelemy, ouvrent le feu : la canonnade fait des pertes et l’opération doit être abandonnée. Le **bilan** est un **échec** : Dakar reste fidèle à **Vichy** jusqu’en **août 1944** — preuve que le Sénégal est un enjeu stratégique de l’Atlantique, mais aussi que les colonies ne suivent pas automatiquement la France libre.
+**Partie C.** Les **23-25 septembre 1940**, une escadre britannique transportant des **Français libres** — de Gaulle est à bord — se présente devant **Dakar** pour convaincre la colonie de rompre avec Vichy. Les défenseurs, sous l’autorité du gouverneur général **Pierre Boisson**, ouvrent le feu : la canonnade fait des pertes des deux côtés et l’opération est abandonnée. Le **bilan** est un **échec** : Dakar reste fidèle à **Vichy** jusqu’en **novembre 1942** — preuve que le Sénégal est un enjeu stratégique de l’Atlantique, mais aussi que les colonies ne suivent pas automatiquement la France libre.
 
-**Partie D.** La **loi Lamine Guèye**, votée en **avril 1946**, accorde la **citoyenneté française** aux anciens combattants et aux originaires des colonies qui en font la demande : c’est la **fin de l’indigénat** pour les concernés, avec droit de vote et accès aux fonctions. Par sa portée, elle récompense le **sacrifice** des tirailleurs de 1914-1918 et de 1939-1945 et donne à l’élite sénégalaise un outil politique — **Lamine Guèye** en est l’artisan, **Cheikh Anta Diop** l’un des premiers élus en 1946. C’est une étape décisive vers la démocratisation du pays, que complètera la création du **PDG** (1947) et qui mènera à l’**indépendance du 20 août 1960**.
+**Partie D.** La **loi Lamine Guèye** du **7 mai 1946** accorde la **citoyenneté française** à tous les ressortissants des territoires d’outre-mer : avec l’abolition de l’indigénat et du travail forcé (loi Houphouët-Boigny du 11 avril 1946), elle met fin au statut de « sujet ». Elle reconnaît le **sacrifice** des tirailleurs de 1914-1918 et de 1939-1945 et doit beaucoup à **Lamine Guèye**, député du Sénégal élu en 1945 comme Senghor. Elle ouvre une vie politique plus large — création du **BDS** par Senghor en **1948** — qui mènera à l’**indépendance du 20 août 1960**, même si l’égalité reste incomplète (double collège électoral jusqu’en 1956).

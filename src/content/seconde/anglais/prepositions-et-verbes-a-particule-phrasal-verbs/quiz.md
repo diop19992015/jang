@@ -30,8 +30,8 @@ Quelle phrase est correcte ?
 « She is good ……… mathematics and she is afraid ……… failing the BAC. »
 
 - [ ] *in / from*
-- [x] *at / of*
 - [ ] *on / for*
+- [x] *at / of*
 - [ ] *at / from*
 
 > Les prépositions après les adjectifs sont **figées** : *good **at*** (doué en) et *afraid **of*** (avoir peur de). Elles se mémorisent avec l’adjectif : on ne les choisit pas selon le contexte.
@@ -40,8 +40,8 @@ Quelle phrase est correcte ?
 
 « Please, turn ……… the lights. The room is too dark. » — « I can’t: they are broken. »
 
-- [ ] *off it*
 - [x] *them off*
+- [ ] *off it*
 - [ ] *off them*
 - [ ] *they off*
 

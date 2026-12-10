@@ -2,7 +2,6 @@
 titre: "Type BAC — Milieux naturels et populations de l’Europe"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Décris les trois documents séparément avant toute comparaison.
   - Pour expliquer une densité, combine toujours nature, histoire et villes.

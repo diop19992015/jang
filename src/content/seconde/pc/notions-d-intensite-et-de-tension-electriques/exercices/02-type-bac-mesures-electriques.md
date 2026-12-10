@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Mesures électriques, oscilloscope et loi d’Ohm
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Avant toute mesure : couper le générateur, ampèremètre en série (sens + → –), voltmètre en dérivation (+ sur +).
   - Sur la caractéristique : prends un point net, convertis les mA en A, puis R = U/I.

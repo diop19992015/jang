@@ -56,7 +56,7 @@ Exemple : importations = 46 % du marché, dévaluation de 20 % → effet≈ $0{,
 ## Exemple d'application complet
 
 :::exemple Corriger un déficit par la dévaluation (données fictives)
-**Situation initiale :** taux 600 FCFA = 1 $ ; exportations 5 500 ; importations 8 000 (milliards FCFA) ; $TC = 69\,\%$.
+**Situation initiale :** taux 600 FCFA = 1 \$ ; exportations 5 500 ; importations 8 000 (milliards FCFA) ; $TC = 69\,\%$.
 
 **1. Dévaluation de 20 % :**
 $$

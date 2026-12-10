@@ -9,8 +9,8 @@ Les fonctions f et g sont définies par $f(x) = \sqrt{x^2 - 9}$ et $g(x) = \dfra
 
 - [ ] $4$
 - [ ] $0$
-- [x] $-3$
 - [ ] $-1$
+- [x] $-3$
 
 > On calcule dans l'ordre : $f(3) = \sqrt{9-9} = 0$, puis $g(0) = \dfrac{0+3}{0-1} = -3$. $(g \circ f)(2)$ n'existe pas car $2 \notin D_f$ (il faut $|x| \geqslant 3$), et $(f \circ g)(3) = f(3) = 0 \neq -3$.
 
@@ -19,9 +19,9 @@ Les fonctions f et g sont définies par $f(x) = \sqrt{x^2 - 9}$ et $g(x) = \dfra
 La fonction f est définie par $f(x) = \dfrac{e^x}{1+e^x}$. Quelle affirmation est correcte ?
 
 - [ ] Sa dérivée est $f'(x) = \dfrac{1}{(1+e^x)^2}$
-- [x] Une primitive de f sur $\mathbb{R}$ est $F(x) = \ln(1+e^x)$
 - [ ] f est définie dans $\mathbb{R} \setminus \{-1\}$
 - [ ] f ne possède aucune primitive sur $\mathbb{R}$
+- [x] Une primitive de f sur $\mathbb{R}$ est $F(x) = \ln(1+e^x)$
 
 > $(\ln(1+e^x))' = \dfrac{e^x}{1+e^x} = f(x)$ : la primitive est donc bien $F(x) = \ln(1+e^x)$. La vraie dérivée est $f'(x) = \dfrac{e^x}{(1+e^x)^2}$, et $1+e^x$ ne s'annule jamais : f est définie sur tout $\mathbb{R}$.
 
@@ -29,9 +29,9 @@ La fonction f est définie par $f(x) = \dfrac{e^x}{1+e^x}$. Quelle affirmation e
 
 Une radio perd 20 % de ses auditeurs chaque année et en accueille 4000 de nouveaux, avec $U_0 = 5000$. Quelle récurrence décrit $U_n$ ?
 
+- [x] $U_{n+1} = 0{,}8U_n + 4000$
 - [ ] $U_{n+1} = 0{,}2U_n + 4000$
 - [ ] $U_{n+1} = 0{,}8U_n + 5000$
-- [x] $U_{n+1} = 0{,}8U_n + 4000$
 - [ ] $U_{n+1} = 0{,}8U_n - 4000$
 
 > « Perdre 20 % » signifie conserver 80 % de l'année précédente, soit $0{,}8U_n$ ; on ajoute ensuite les 4000 nouveaux auditeurs. Le terme constant est bien 4000 (et non 5000, qui est la valeur initiale $U_0$).

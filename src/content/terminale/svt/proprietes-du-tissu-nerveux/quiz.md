@@ -7,8 +7,8 @@ demo: false
 
 Quelle propriété du tissu nerveux permet de créer un influx nerveux ?
 
-- [ ] La conductibilité
 - [x] L’excitabilité
+- [ ] La conductibilité
 - [ ] La contractibilité
 - [ ] La sécrétion
 
@@ -19,9 +19,9 @@ Quelle propriété du tissu nerveux permet de créer un influx nerveux ?
 Que se passe-t-il si l’intensité d’un stimulus reste inférieure au seuil d’excitation ?
 
 - [ ] Un influx faible est créé
-- [x] Aucun influx n’est créé
 - [ ] L’influx est créé mais reste bloqué
 - [ ] Le neurone se détruit
+- [x] Aucun influx n’est créé
 
 > Sous le **seuil d’excitation**, aucune réponse n’apparaît : il faut une intensité minimale pour déclencher la dépolarisation. Au-delà du seuil, l’influx naît maximal (tout ou rien).
 
@@ -29,8 +29,8 @@ Que se passe-t-il si l’intensité d’un stimulus reste inférieure au seuil d
 
 Quel facteur augmente le plus la vitesse de conduction d’un influx ?
 
-- [ ] La réduction du diamètre de l’axone
 - [x] La présence de myéline et un gros diamètre d’axone
+- [ ] La réduction du diamètre de l’axone
 - [ ] L’absence de cellules gliales
 - [ ] La diminution de la température
 
@@ -41,8 +41,8 @@ Quel facteur augmente le plus la vitesse de conduction d’un influx ?
 On augmente l’intensité d’un stimulus musculaire : la force de contraction augmente puis plafonne. De quel phénomène s’agit-il ?
 
 - [ ] Du tout ou rien
-- [x] Du recrutement d’unités motrices
 - [ ] De la latence
+- [x] Du recrutement d’unités motrices
 - [ ] De la fatigue du nerf
 
 > C’est le **recrutement** : plus le stimulus est intense, plus d’unités motrices entrent en jeu, jusqu’à ce que toutes soient actives (plateau). Le **tout ou rien**, lui, décrit le comportement d’un neurone unique.

@@ -18,10 +18,10 @@ Quel est le pH d’une solution d’acide chlorhydrique 0,01 mol·L$^{-1}$ ?
 
 Quel est le pH au point d’équivalence du dosage d’un acide fort par une base forte, à 25 °C ?
 
-- [x] 7
 - [ ] 0
 - [ ] 14
 - [ ] Il dépend des concentrations
+- [x] 7
 
 > À l’équivalence, $n(H^+) = n(OH^-)$ : tout l’acide et toute la base sont consommés. Le sel formé (ex. $NaCl$) est neutre : aucun de ses ions ne réagit avec l’eau, donc $[H^+] = [OH^-] = 10^{-7}$ mol·L$^{-1}$, soit pH 7.
 
@@ -40,8 +40,8 @@ Comment calcule-t-on le pH après avoir versé plus de base que nécessaire (exc
 
 Quel indicateur convient pour visualiser l’équivalence d’un dosage acide fort / base forte ?
 
-- [ ] La phénolphtaléin (virage 8 – 10), car elle est très sensible
 - [x] Le bleu de bromothymol (virage 6,0 – 7,6), car le virage est à pH 7
+- [ ] La phénolphtaléin (virage 8 – 10), car elle est très sensible
 - [ ] Le rouge de méthyle, car il vire vers pH 4
 - [ ] Aucun : ces dosages ne nécessitent pas d’indicateur
 

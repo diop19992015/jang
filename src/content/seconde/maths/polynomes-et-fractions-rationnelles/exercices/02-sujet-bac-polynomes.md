@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Polynômes et fractions rationnelles
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Utilise P(a) = 0 pour repérer un facteur avant de diviser.
   - Division euclidienne : divise les têtes, multiplie, soustrais, redescends.

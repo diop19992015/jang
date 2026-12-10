@@ -2,7 +2,6 @@
 titre: Sujet type BAC — La zone franc, bilan et réforme
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Définition → mécanismes (parité, convertibilité) → avantages/inconvénients → réforme.
   - Illustre toujours par le Sénégal : BCEAO à Dakar, UEMOA, arachide.

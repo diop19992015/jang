@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Fécondation et infertilité : analyse de documents
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : situez chaque étape dans l’ordre chronologique de la fécondation.
   - Document 2 : comparez chaque valeur à la norme du spermiogramme.

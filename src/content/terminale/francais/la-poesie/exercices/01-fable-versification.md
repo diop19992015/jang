@@ -31,7 +31,7 @@ Ce texte est une **fable**, c’est-à-dire un récit court en vers qui met en s
 
 **2. Mètre des vers 1 et 2.**
 
-- Vers 1 : *Maître Corbeau, sur un arbre perché* → Maî-tre (2) Cor-beau (2) sur (1) un (1) ar-bre (2) pa-ché (2) = **10 syllabes → décasyllabe**. Le « e » de *arbre* est suivi d’une consonne et placé avant la fin du vers : il compte.
+- Vers 1 : *Maître Corbeau, sur un arbre perché* → Maî-tre (2) Cor-beau (2) sur (1) un (1) ar-bre (2) per-ché (2) = **10 syllabes → décasyllabe**. Le « e » de *arbre* est suivi d’une consonne et placé avant la fin du vers : il compte.
 - Vers 2 : *Tenait en son bec un fromage* → Te-nait (2) en (1) son (1) bec (1) un (1) fro-mage (2) = **8 syllabes → octosyllabe**. Le « e » final de *fromage* ne compte pas.
 
 La Fontaine mêle donc décasyllabes et octosyllabes : ce rythme souple épouse l’action du récit.
@@ -45,7 +45,7 @@ La Fontaine mêle donc décasyllabes et octosyllabes : ce rythme souple épouse 
 | 3 | *allé**ché*** | A |
 | 4 | *lan**gage*** | B |
 
-Schéma **ABAB → rimes croisées** : le vers 1 rime avec le vers 3, le vers 2 avec le vers 4. Les rimes *por**ché* / *allé**ché* sont riches (plusieurs sons communs).
+Schéma **ABAB → rimes croisées** : le vers 1 rime avec le vers 3, le vers 2 avec le vers 4. Les rimes *perché* / *alléché* sont **suffisantes** : elles ont deux sons en commun, [ʃ] et [e] (*-ché*). Une rime **riche** en demanderait au moins trois.
 
 **4. Procédé d’écriture.**
 

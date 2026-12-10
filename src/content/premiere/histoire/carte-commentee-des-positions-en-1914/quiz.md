@@ -8,9 +8,9 @@ demo: false
 Quel pourcentage approximatif de l’Afrique est colonisé en 1914 ?
 
 - [ ] Environ 10 %
-- [x] Environ 90 %
 - [ ] 100 %
 - [ ] 5 %
+- [x] Environ 90 %
 
 > Entre 1880 et 1914, le continent passe de ~10 % à **~90 %** de surface colonisée — seuls l’**Éthiopie** et le **Libéria** restent indépendants.
 
@@ -29,8 +29,8 @@ Quels sont les deux empires dominants en 1914 ?
 
 Quel événement explique le basculement entre la carte de 1870 et celle de 1914 ?
 
-- [ ] La création de la CEDEAO
 - [x] La conférence de Berlin (1884-1885) et le principe d’occupation effective
+- [ ] La création de la CEDEAO
 - [ ] La révolution industrielle de 1769
 - [ ] L’indépendance du Sénégal en 1960
 
@@ -40,9 +40,9 @@ Quel événement explique le basculement entre la carte de 1870 et celle de 1914
 
 Quelle place le Sénégal occupe-t-il dans l’empire français ?
 
-- [x] Il est le pilier de l’AOF, avec Saint-Louis puis Dakar comme capitale
 - [ ] Il est rattaché à l’AEF
 - [ ] Il appartient au Portugal
 - [ ] Il est une colonie allemande
+- [x] Il est le pilier de l’AOF, avec Saint-Louis puis Dakar comme capitale
 
 > Le **Sénégal**, conquis depuis 1854, est le plus ancien territoire de l’**Afrique-Occidentale française** : Saint-Louis cède la capitale à **Dakar** en 1902, d’où l’on administre huit territoires.

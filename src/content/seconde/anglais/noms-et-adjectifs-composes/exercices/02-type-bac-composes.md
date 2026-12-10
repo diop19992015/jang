@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Noms et adjectifs composés
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Déterminez d’abord la classe du composé : nom (pluriel sur le 2ᵉ) ou adjectif (invariable).
   - Appliquez la règle du pluriel : -by/préposition → pluriel sur le premier élément.

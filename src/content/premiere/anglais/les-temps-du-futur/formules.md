@@ -18,19 +18,19 @@
 | Critère | ***will*** | ***be going to*** |
 | --- | --- | --- |
 | Décision | prise **au moment de parler** | prise **avant** (projet) |
-| Exemple | *I’m thirsty — I**’ll drink**.* | *I**’ve decided** — I**’m going to** drink.* |
-| Prédiction | **opinion** sans preuve : *I think it **will** rain* | **indice** visible : *Look! It**’s going to** rain* |
+| Exemple | *I’m thirsty — **I’ll drink**.* | ***I’ve decided** — **I’m going to** drink.* |
+| Prédiction | **opinion** sans preuve : *I think it **will** rain* | **indice** visible : *Look! **It’s going to** rain* |
 | Promesse / offre / menace | *I **will** help you.* | — |
 | Programme décidé | — | *We **are going to** celebrate.* |
 | Futur dans la condition (type 1) | *If it rains, we **will** stay.* | non admis dans la condition |
 :::
 
 :::formule Les emplois de *will*
-1. **Décision spontanée** : *The phone rings — I**’ll answer**.*
+1. **Décision spontanée** : *The phone rings — **I’ll answer**.*
 2. **Promesse, offre, menace** : *I **will never forget** you.*
 3. **Opinion, prédiction** : *I’m sure he **will pass**.*
 4. **Conséquence d’une condition** (type 1) : *If you study, you **will succeed**.*
-5. **Politesse** : *I**’ll show** you the way.*
+5. **Politesse** : ***I’ll show** you the way.*
 :::
 
 :::formule Les emplois de *be going to*
@@ -41,8 +41,8 @@
 
 :::piege Le test de la décision
 Posez-vous : « Ai-je décidé **maintenant** ou **avant** ? »
-- *Someone is at the door — I**’ll** open it.* (maintenant)
-- *I**’ve bought** a ticket — I**’m going to** open a business.* (avant)
+- *Someone is at the door — **I’ll** open it.* (maintenant)
+- ***I’ve bought** a ticket — **I’m going to** open a business.* (avant)
 :::
 
 ## Le présent pour le futur
@@ -76,8 +76,8 @@ $$
 $$
 | Temps | Repère | Exemple | Français |
 | --- | --- | --- | --- |
-| Future continuous | *at eight, this time tomorrow* | *At eight, I**’ll be revising**.* | à huit heures, je réviserai |
-| Future perfect | ***by*** *+ date* | ***By June**, I**’ll have finished**.* | d’ici juin, j’aurai fini |
+| Future continuous | *at eight, this time tomorrow* | *At eight, **I’ll be revising**.* | à huit heures, je réviserai |
+| Future perfect | ***by*** *+ date* | *By June, **I’ll have finished**.* | d’ici juin, j’aurai fini |
 :::
 
 :::formule Les trois questions du futur

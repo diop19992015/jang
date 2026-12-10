@@ -29,8 +29,8 @@ Dans un récit, à quel temps se fait le plus souvent la description du décor ?
 
 « Au marché de Sandaga : des tomates, des oignons, du poisson, des pagnes, des calebasses, des chaussures… » C’est un exemple de :
 
-- [ ] Comparaison
 - [x] Énumération (et accumulation par sa longueur)
+- [ ] Comparaison
 - [ ] Question rhétorique
 - [ ] Apostrophe
 

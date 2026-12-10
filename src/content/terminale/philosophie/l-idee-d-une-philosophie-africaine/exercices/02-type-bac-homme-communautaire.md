@@ -2,7 +2,6 @@
 titre: Sujet type BAC — L’homme est-il d’abord un être communautaire ?
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Thèse : la communauté fonde l’identité (Mbiti, ubuntu, Senghor).
   - Antithèse : l’individu moderne se pense comme être libre et autonome (Descartes, Sartre).

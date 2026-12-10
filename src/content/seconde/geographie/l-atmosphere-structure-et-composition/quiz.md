@@ -29,8 +29,8 @@ Dans quelle couche de l’atmosphère se produisent les phénomènes météorolo
 
 Quel est le rôle de la couche d’ozone ?
 
-- [x] Absorber les rayons ultraviolets du Soleil
 - [ ] Produire le dioxygène que nous respirons
+- [x] Absorber les rayons ultraviolets du Soleil
 - [ ] Provoquer l’effet de serre
 - [ ] Refroidir la thermosphère
 
@@ -40,9 +40,9 @@ Quel est le rôle de la couche d’ozone ?
 
 Quel phénomène atmosphérique est caractéristique de la saison sèche au Sénégal ?
 
-- [x] L’harmattan, vent sec chargé de poussières venues du Sahara
 - [ ] Les cyclones tropicaux
 - [ ] Les pluies de novembre
 - [ ] Les chutes de neige
+- [x] L’harmattan, vent sec chargé de poussières venues du Sahara
 
 > L’**harmattan** est un vent sec et poussiéreux venu du désert : il s’impose pendant la **saison sèche** et se fait sentir dans toute la zone sahélienne, dont le Sénégal.

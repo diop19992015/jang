@@ -2,7 +2,6 @@
 titre: Type BFEM — Le gérondif en contexte
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Dans un texte à compléter, pose-toi d’abord : y a-t-il une préposition juste avant le verbe ? Alors c’est -ing.
   - Classe le verbe principal : « gérondif » (enjoy, avoid, finish, suggest, give up) ou « infinitif » (want, hope, decide).

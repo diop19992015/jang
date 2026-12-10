@@ -8,8 +8,8 @@ demo: false
 Que désigne le mot « animisme » ?
 
 - [ ] La vénération des statues et des idoles
-- [x] La croyance selon laquelle tout être possède un esprit ou une force vitale
 - [ ] La religion officielle des royaumes africains
+- [x] La croyance selon laquelle tout être possède un esprit ou une force vitale
 - [ ] Le culte exclusif rendu au créateur Jomal
 
 > L’**animisme** est la matrice des religions traditionnelles : il postule que les hommes, les animaux, les plantes, les rochers et les phénomènes possèdent une âme ou un esprit. Le culte de *Jomal* n’est qu’un cas particulier, propre aux Diola.
@@ -18,9 +18,9 @@ Que désigne le mot « animisme » ?
 
 Quelle est la différence entre un totème et un fétiche ?
 
+- [x] Le totème est l’ancêtre animal ou végétal d’un lignage, le fétiche est un objet « chargé » d’une force
 - [ ] Le totème est une force, le fétiche est une prière
 - [ ] Le fétiche est un animal sacré, le totème un objet
-- [x] Le totème est l’ancêtre animal ou végétal d’un lignage, le fétiche est un objet « chargé » d’une force
 - [ ] Il n’y a aucune différence : ce sont deux synonymes
 
 > Le **totème** est l’emblème ascendant d’un groupe (le serpent des Sérères) qu’on ne tue pas ; le **fétiche** (ou gris-gris) est un objet dans lequel un devin a « chargé » une force pour protéger ou nuire. Deux notions distinctes, souvent confondues au BAC.
@@ -30,9 +30,9 @@ Quelle est la différence entre un totème et un fétiche ?
 À quoi sert principalement un rite de passage comme l’initiation ?
 
 - [ ] À enrichir le village par un sacrifice coûteux
-- [x] À faire passer l’individu de l’enfance à l’âge adulte en lui transmettant les secrets du groupe
 - [ ] À choisir le nouveau chef du lignage
 - [ ] À convertir le groupe à l’islam
+- [x] À faire passer l’individu de l’enfance à l’âge adulte en lui transmettant les secrets du groupe
 
 > Les **rites de passage** (naissance, initiation, mariage, mort) marquent un changement de **statut social**. L’initiation fait de l’enfant un adulte : elle est collective, secrète et obligatoire, car c’est le groupe qui forme l’individu.
 

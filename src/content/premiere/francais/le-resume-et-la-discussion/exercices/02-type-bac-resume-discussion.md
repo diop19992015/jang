@@ -2,7 +2,6 @@
 titre: Type BAC — Résumé et discussion
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Respectez exactement la longueur imposée : elle fait partie du barème.
   - Dans le résumé, gardez chaque nuance (cependant, néanmoins, à condition que).

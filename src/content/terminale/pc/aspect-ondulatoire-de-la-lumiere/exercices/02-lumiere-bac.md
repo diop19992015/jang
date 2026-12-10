@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Diffraction, Young et nature de la lumière
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Sépare les parties : diffraction d’abord, interférences ensuite, rédaction à la fin.
   - Convertis toutes les longueurs en mètres.

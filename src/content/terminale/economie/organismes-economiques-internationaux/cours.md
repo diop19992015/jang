@@ -22,6 +22,8 @@ prerequis:
 :::remarque À quoi ça sert au BAC ?
 Le sujet d'analyse finit souvent par « Quel rôle les organismes internationaux jouent-ils face aux crises ? ». Ce chapitre donne les **trois grandes institutions** (FMI, Banque mondiale, OMC), leurs **missions précises**, les **organisations régionales** du Sénégal (UEMOA, CEDEAO) et les **critiques** — de quoi construire une réponse complète et nuancée.
 
+:::
+
 ## Le FMI : prêteur en dernier ressort
 
 :::definition Fonds monétaire international (FMI)
@@ -44,8 +46,12 @@ La **conditionnalité** est l'ensemble des mesures imposées par le FMI en contr
 - **Partisans** : le FMI évite les faillites en chaîne, restaure la confiance et discipline les politiques publiques ;
 - **Critiques** : les conditions (austérité, privatisation, libéralisation) provoquent des **coupes dans les dépenses sociales**, accentuent la **pauvreté** et limitent la **souveraineté** — d'où les débats sur les « plans d'ajustement structurel » imposés aux pays en développement.
 
+:::
+
 :::exemple Le Sénégal et le FMI
 Comme tous les pays de la zone franc, le Sénégal peut recourir aux prêts du FMI en cas de choc (baisse des cours du pétrole, crise sanitaire). Les accords du FMI sont négociés avec le gouvernement et doivent être validés par la **BCEAO** pour la monnaie : les conditions portent sur le déficit public et la dette.
+
+:::
 
 ## La Banque mondiale : financer le développement
 
@@ -65,6 +71,8 @@ La **Banque mondiale** (et sa branche la **BIDA**, Banque internationale pour la
 :::remarque Lecture
 Le **FMI** soigne la **crise** (équilibre rapide), la **Banque mondiale** finance le **développement** (usines, écoles, routes). Les deux sont critiqués pour leurs conditions, mais leurs rôles sont distincts — ne pas les confondre au BAC.
 
+:::
+
 ## L'OMC : réguler le commerce mondial
 
 :::definition Organisation mondiale du commerce (OMC)
@@ -83,6 +91,8 @@ L'**OMC**, créée en 1995 (succède au GATT), est l'organisation qui **régule 
 - les **négociations** sont bloquées depuis des années (cancun, doha) ;
 - elle est accusée de **favoriser les pays riches**, qui maîtrisent mieux les règles et subventionnent leur agriculture.
 
+:::
+
 ## Les organisations régionales
 
 :::formule Les organisations qui comptent pour le Sénégal
@@ -96,6 +106,8 @@ L'**OMC**, créée en 1995 (succède au GATT), est l'organisation qui **régule 
 
 :::remarque Le cas particulier de la zone franc
 Le Sénégal partage sa monnaie avec la **BCEAO** (15 pays de l'UEMOA) : la politique monétaire est **commune**, garantie (historiquement) puis ancrée à l'euro. C'est l'illustration concrète d'une organisation régionale qui encadre les taux de change et les réserves.
+
+:::
 
 ## Les critiques et le débat
 

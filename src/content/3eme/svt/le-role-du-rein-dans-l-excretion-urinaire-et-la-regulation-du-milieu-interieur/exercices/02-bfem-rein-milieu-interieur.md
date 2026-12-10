@@ -2,7 +2,6 @@
 titre: Sujet type BFEM — Rein, urine et milieu intérieur
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Appuie-toi sur le schéma du néphron pour situer chaque étape.
   - Distingue toujours filtration (sang → capsule) et réabsorption (tubule → sang).

@@ -7,8 +7,8 @@ demo: false
 
 Quelle est la principale caractéristique de la politique chinoise entre 1979 et 2015 ?
 
-- [ ] L’encouragement à avoir dix enfants
 - [x] La politique de l’enfant unique : un seul enfant par couple, avec amendes et restrictions
+- [ ] L’encouragement à avoir dix enfants
 - [ ] L’interdiction d’avoir des enfants
 - [ ] Le droit d’avoir autant d’enfants qu’on veut
 
@@ -40,8 +40,8 @@ Quelle est la situation de la population chinoise aujourd’hui ?
 
 Quelle leçon un pays comme le Sénégal peut-il tirer de l’expérience chinoise ?
 
-- [ ] Copier l’interdiction d’enfants
 - [x] Agir tôt et volontairement sur la natalité par l’éducation et la planification familiale, pour profiter du dividende démographique
+- [ ] Copier l’interdiction d’enfants
 - [ ] Ne rien faire face à la croissance démographique
 - [ ] Encourager dix enfants par famille
 

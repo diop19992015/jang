@@ -18,8 +18,8 @@ Que décide le plan de partage de l’ONU du 29 novembre 1947 ?
 
 Quels territoires Israël occupe-t-il après la guerre des Six Jours (juin 1967) ?
 
-- [ ] Le canal de Suez et le Sinaï seulement
 - [x] Le Sinaï, Gaza, la Cisjordanie, Jérusalem-Est et le Golan
+- [ ] Le canal de Suez et le Sinaï seulement
 - [ ] Le Liban et la Syrie
 - [ ] Aucun : la guerre se termine sur les frontières de 1949
 
@@ -30,8 +30,8 @@ Quels territoires Israël occupe-t-il après la guerre des Six Jours (juin 1967)
 Quel est le bilan humain de la guerre de 1948 pour les Palestiniens ?
 
 - [ ] Aucun déplacement de population
-- [x] La Nakba : environ 700 000 Palestiniens chassés ou déplacés, sans retour
 - [ ] Un million de morts palestiniens
+- [x] La Nakba : environ 700 000 Palestiniens chassés ou déplacés, sans retour
 - [ ] La création de l’État palestinien
 
 > La **Nakba** (« catastrophe ») de 1948 : près de **700 000 Palestiniens** quittent ou sont chassés de leurs foyers ; aucun État palestinien n’est créé. C’est l’origine du **problème des réfugiés**, toujours vivant (résolution 194, droit au retour).

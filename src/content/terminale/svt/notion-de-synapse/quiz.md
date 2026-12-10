@@ -7,8 +7,8 @@ demo: false
 
 Quelles sont les trois parties d’une synapse ?
 
-- [ ] Le corps cellulaire, le noyau et les dendrites
 - [x] L’élément présynaptique, la fente synaptique et l’élément postsynaptique
+- [ ] Le corps cellulaire, le noyau et les dendrites
 - [ ] L’axone, la myéline et le ganglion
 - [ ] La racine antérieure, la racine postérieure et le ganglion
 
@@ -18,8 +18,8 @@ Quelles sont les trois parties d’une synapse ?
 
 Par quel phénomène le neurotransmetteur est-il libéré dans la fente ?
 
-- [ ] Par diffusion à travers la myéline
 - [x] Par exocytose des vésicules, déclenchée par l’entrée de calcium
+- [ ] Par diffusion à travers la myéline
 - [ ] Par transport actif vers le neurone postsynaptique
 - [ ] Par osmose
 
@@ -30,8 +30,8 @@ Par quel phénomène le neurotransmetteur est-il libéré dans la fente ?
 Pourquoi la transmission synaptique est-elle unidirectionnelle ?
 
 - [ ] Parce que l’influx est plus fort en amont
-- [x] Parce que les vésicules ne sont qu’en amont et les récepteurs qu’en aval
 - [ ] Parce que la fente est trop étroite
+- [x] Parce que les vésicules ne sont qu’en amont et les récepteurs qu’en aval
 - [ ] Parce que la myéline empêche le retour
 
 > Le neurotransmetteur n’est libéré que du côté **présynaptique** et les récepteurs ne se trouvent que sur la membrane **postsynaptique** : le message ne peut donc circuler que dans un seul sens.
@@ -40,8 +40,8 @@ Pourquoi la transmission synaptique est-elle unidirectionnelle ?
 
 Un chasseur utilise une fléchette au curare : l’animal est paralysé mais son influx nerveux est normal. Que prouve ce fait ?
 
-- [ ] Le curare bloque la conduction dans l’axone
 - [x] Le curare bloque la transmission synaptique, au niveau des récepteurs
+- [ ] Le curare bloque la conduction dans l’axone
 - [ ] Le curare détruit le potentiel d’action
 - [ ] Le curare empêche la production de myéline
 

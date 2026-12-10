@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Indicateurs démographiques et facteur travail
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Chaque calcul commence par la formule et finit par l'unité.
   - Distingue mouvement naturel et solde migratoire, puis interprète.

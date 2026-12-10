@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Les modaux et modal + have + participe passé
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Repérez d’abord la fonction (obligation, conseil, déduction) puis le temps (présent ou passé).
   - Après un modal : base verbale ; au passé : have + participe passé.

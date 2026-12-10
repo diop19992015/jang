@@ -8,8 +8,8 @@ demo: false
 Quelle est la transformation correcte de : *He said, “I am tired.”*
 
 - [ ] He said me he is tired.
-- [x] He said (that) he was tired.
 - [ ] He told he was tired.
+- [x] He said (that) he was tired.
 - [ ] He said he is tired.
 
 > La principale est au **passé** (*said*) : les temps reculent d’un cran → ***am → was***, et le pronom *I → he*. *Tell* exige un destinataire (*He **told me***), donc *He told he was tired* est fautif, tout comme *said me*.
@@ -19,8 +19,8 @@ Quelle est la transformation correcte de : *He said, “I am tired.”*
 « She asked me ……… I could swim. » Quel mot convient ?
 
 - [ ] that
-- [x] whether
 - [ ] what
+- [x] whether
 - [ ] which
 
 > Une question **fermée** (oui/non) rapportée se construit avec ***if*** ou ***whether*** + ordre direct : *She asked me **whether** I could swim.* *That* introduit une affirmation, *what* et *which* sont réservés aux questions ouvertes.
@@ -30,8 +30,8 @@ Quelle est la transformation correcte de : *He said, “I am tired.”*
 Quelle phrase est correctement rapportée ?
 
 - [ ] He asked where did I live.
-- [ ] He asked where I did live.
 - [x] He asked where I lived.
+- [ ] He asked where I did live.
 - [ ] He asked where was I living.
 
 > Dans une question rapportée, l’ordre est **direct** (sujet + verbe) : ***where I lived***. L’auxiliaire *do* disparaît, le temps recule (*live → lived*), et jamais d’inversion (*was I living*).

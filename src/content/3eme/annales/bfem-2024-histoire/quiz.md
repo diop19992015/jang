@@ -8,8 +8,8 @@ demo: false
 Quelle est la différence fondamentale entre l'administration directe française et l'administration indirecte britannique ?
 
 - [ ] La France n'avait aucun représentant dans ses colonies, la Grande-Bretagne en avait.
-- [x] La France centralisait et visait l'assimilation, la Grande-Bretagne s'appuyait sur les chefs traditionnels.
 - [ ] La Grande-Bretagne accordait la citoyenneté à tous les habitants, la France à aucun.
+- [x] La France centralisait et visait l'assimilation, la Grande-Bretagne s'appuyait sur les chefs traditionnels.
 - [ ] Il n'y avait pas de différence : les deux empires appliquaient les mêmes règles.
 
 > L'administration directe française est centralisée et assimilationniste (gouverneurs, cercles, indigénat), tandis que l'*indirect rule* britannique conserve l'autorité des émirs et des rois sous le contrôle d'un résident.
@@ -31,8 +31,8 @@ La conférence de Bandung a eu lieu en :
 
 - [ ] 1946
 - [ ] 1956
-- [x] 1955
 - [ ] 1960
+- [x] 1955
 
 > La conférence de Bandung (Indonésie) s'est tenue en avril 1955 ; elle réunit 29 pays d'Afrique et d'Asie et prépare la vague d'indépendances de 1960.
 
@@ -40,8 +40,8 @@ La conférence de Bandung a eu lieu en :
 
 Parmi ces formes de lutte, laquelle le texte du sujet B mentionne-t-il explicitement ?
 
-- [ ] La grève générale insurrectionnelle
 - [x] La lutte clandestine et armée contre l'autorité coloniale
+- [ ] La grève générale insurrectionnelle
 - [ ] Le boycott des produits coloniaux
 - [ ] La résistance religieuse des confréries soufies
 

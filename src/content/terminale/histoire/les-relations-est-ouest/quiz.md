@@ -30,8 +30,8 @@ Quelle est l’issue de la crise de Cuba (octobre 1962) ?
 Pourquoi le blocus de Berlin (1948-1949) se termine-t-il par un échec pour l’URSS ?
 
 - [ ] Parce que les Allemands de l’Est ont renversé la RDA
-- [ ] Parce que l’ONU a envoyé des troupes dans Berlin
 - [x] Parce que les Occidentaux ont répondu par un pont aérien d’un an qui a acheminé vivres et charbon
+- [ ] Parce que l’ONU a envoyé des troupes dans Berlin
 - [ ] Parce que l’Allemagne a été réunifiée en 1949
 
 > L’URSS coupe les accès terrestres à Berlin-Ouest pour affamer la ville : les Américains organisent le **pont aérien** (juin 1948 - mai 1949) ; Staline lève le blocus sans avoir obtenu rien. Berlin-Ouest reste occidentale et l’Allemagne est divisée en RFA et RDA en 1949.

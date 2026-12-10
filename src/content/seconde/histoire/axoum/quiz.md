@@ -7,8 +7,8 @@ demo: false
 
 Où se situait le royaume d’Axoum ?
 
-- [ ] Dans la vallée du Nil, en Égypte
 - [x] Dans les hautes terres de l’actuelle Éthiopie et Érythrée, près de la mer Rouge
+- [ ] Dans la vallée du Nil, en Égypte
 - [ ] Au Sénégal, dans la vallée du fleuve
 - [ ] En Afrique du Sud
 
@@ -30,8 +30,8 @@ Quel roi a converti Axoum au christianisme ?
 Que sont les stèles d’Axoum ?
 
 - [ ] Des pyramides égyptiennes
-- [x] De grandes pierres dressées servant de monuments funéraires, décorées comme des façades à étages
 - [ ] Des bateaux de commerce
+- [x] De grandes pierres dressées servant de monuments funéraires, décorées comme des façades à étages
 - [ ] Des monnaies d’or
 
 > Les stèles sont des monuments funéraires sculptés dans le granit, hautes jusqu’à 33 mètres. Leur taille monumentale prouve un État hiérarchisé et des artisans spécialisés.
@@ -41,8 +41,8 @@ Que sont les stèles d’Axoum ?
 Pourquoi le royaume d’Axoum décline-t-il aux VIIe-Xe siècles ?
 
 - [ ] Parce qu’il a été conquis par l’Égypte pharaonique
-- [x] Parce que l’expansion islamique coupe ses routes commerciales, tandis que les sols s’épuisent
 - [ ] Parce qu’il a renoncé au commerce
+- [x] Parce que l’expansion islamique coupe ses routes commerciales, tandis que les sols s’épuisent
 - [ ] Parce que les stèles ont effondré l’économie
 
 > Deux causes combinées : extérieure (les routes de la mer Rouge et du Nil passent sous contrôle musulman, le commerce se raréfie) et intérieure (déboisement, érosion des sols, affaiblissement de l’État).

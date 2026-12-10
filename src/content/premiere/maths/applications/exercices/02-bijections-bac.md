@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Bijections, réciproque et composition
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Pour l'injection, pose $f(x) = f(x')$ et factorise en $(x - x')$.
   - Pour la surjection, résous $f(x) = y$ et vérifie que $x$ appartient bien au domaine.

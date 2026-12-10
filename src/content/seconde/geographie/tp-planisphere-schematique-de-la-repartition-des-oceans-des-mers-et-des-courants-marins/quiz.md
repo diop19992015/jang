@@ -8,9 +8,9 @@ demo: false
 Quel océan se trouve à l’est de l’Afrique ?
 
 - [ ] L’océan Atlantique
-- [x] L’océan Indien
 - [ ] L’océan Pacifique
 - [ ] L’océan Arctique
+- [x] L’océan Indien
 
 > À l’**est** de l’Afrique se trouve l’**océan Indien** ; à l’**ouest**, l’**océan Atlantique** baigne la façade où se situe le Sénégal.
 

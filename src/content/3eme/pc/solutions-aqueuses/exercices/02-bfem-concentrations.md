@@ -2,7 +2,6 @@
 titre: Sujet type BFEM — Solutions aqueuses
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Commence par convertir tous les volumes en litres.
   - Utilise Cm = m/V puis, si nécessaire, n = m/M et C = n/V.

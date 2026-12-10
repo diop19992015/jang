@@ -54,8 +54,8 @@ $$
 2. tracer à main levée une droite passant par $M$, répartissant les points de part et d'autre ;
 3. lire deux points $P_1(x_1\,;y_1)$ et $P_2(x_2\,;y_2)$ **sur la droite** ;
 4. $$
-a = \frac{y_2 - y_1}{x_2 - x_1} \qquad b = y_1 - a x_1 \ (\text{ou } b = \bar{y} - a\bar{x})
-$$
+   a = \frac{y_2 - y_1}{x_2 - x_1} \qquad b = y_1 - a x_1 \ (\text{ou } b = \bar{y} - a\bar{x})
+   $$
 :::
 
 ## Méthode de Mayer

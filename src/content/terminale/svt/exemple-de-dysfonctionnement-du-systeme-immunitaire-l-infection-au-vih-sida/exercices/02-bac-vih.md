@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Infection au VIH : analyse de documents
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : identifiez chaque étape du cycle par le nom de l’enzyme.
   - Document 2 : croisez charge virale et CD4 pour situer le stade.

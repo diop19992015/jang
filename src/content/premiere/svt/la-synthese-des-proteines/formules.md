@@ -53,8 +53,8 @@ Plusieurs ribosomes se succèdent sur un même ARNm : une seule transcription do
 | --- | --- | --- |
 | AUG | méthionine | **start**, début de traduction |
 | UUU, UUC | phénylalanine | |
-| GAA, GAG | acide glutamique | GAG seul → hémoglobine normale ? non : GAG = Glu |
-| GUG | valine | |
+| GAA, GAG | acide glutamique | 6ᵉ codon de la β-globine normale : GAG (Glu) |
+| GUA, GUG | valine | drépanocytose : GAG → **GUG** (Glu → Val, mutation par substitution) |
 | UAA, UAG, UGA | — | **stop**, fin de traduction |
 
 :::formule Dégénérescence du code

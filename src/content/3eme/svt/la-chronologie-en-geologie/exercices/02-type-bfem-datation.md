@@ -2,7 +2,6 @@
 titre: Sujet type BFEM — Datation, fossiles et échelle des temps
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Distingue dès le début les questions de chronologie relative (ordre) et absolue (années).
   - Pour le fossile, cite ses critères : durée brève, répartition mondiale, abondance, reconnaissance.

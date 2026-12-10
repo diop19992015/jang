@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Calcul de primitives et applications
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Applique d'abord le tableau des primitives usuelles, puis la linéarité.
   - Pour une condition initiale : calcule la générale avec K, puis détermine K.

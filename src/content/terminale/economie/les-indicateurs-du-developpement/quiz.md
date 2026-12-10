@@ -18,8 +18,8 @@ Quelle est la formule du PIB par habitant ?
 
 Quelles sont les trois dimensions combinées dans l'IDH ?
 
-- [ ] Agriculture, industrie, services
 - [x] Santé (espérance de vie), éducation (scolarisation) et niveau de vie (PIB par habitant)
+- [ ] Agriculture, industrie, services
 - [ ] Emploi, salaire, épargne
 - [ ] Exportations, importations, investissements
 
@@ -41,8 +41,8 @@ Pourquoi le PIB est-il insuffisant pour mesurer le développement ?
 Un pays affiche un IDH de 0,42 et un IPM-1 de 35. Que peut-on en déduire ?
 
 - [ ] Le pays est développé et inégalitaire
-- [x] Le niveau de développement humain est faible et les privations (éducation, survie, conditions de vie) touchent une part importante de la population
 - [ ] Le pays a le plus fort PIB du monde
+- [x] Le niveau de développement humain est faible et les privations (éducation, survie, conditions de vie) touchent une part importante de la population
 - [ ] L'IDH et l'IPM mesurent la même chose
 
 > Un **IDH faible** (< 0,550) indique un niveau de développement bas ; un **IPM-1 de 35** signifie que 35 % des privations mesurées frappent la population : santé, éducation et conditions de vie sont en retard. IDH et IPM se complètent : l'un mesure le niveau, l'autre les carences.

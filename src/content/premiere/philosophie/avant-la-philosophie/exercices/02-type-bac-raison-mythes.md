@@ -2,7 +2,6 @@
 titre: Type BAC — Discussion : faut-il préférer la raison aux mythes ?
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Définissez « préférer » (remplacer ? hiérarchiser ?) et « mythes » (récits sacrés, pas superstitions).
   - Discutez les deux thèses : la raison explique mieux, mais le mythe répond à d’autres questions.

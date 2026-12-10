@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Dégradation et aménagement de l’espace rural
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Décris, nomme, donne les causes et les conséquences dans cet ordre.
   - Réponds aux causes humaines ET naturelles.

@@ -92,7 +92,7 @@ $$
 \text{part du primaire dans l'emploi} = \frac{\text{actifs agricoles}}{\text{population active}} \times 100
 $$
 
-Exemple : 30 Md $ ÷ 18 M ≈ **1 666 $** par habitant.
+Exemple : 30 Md \$ ÷ 18 M ≈ **1 666 \$** par habitant.
 :::
 
 :::remarque Le syndrome des ressources

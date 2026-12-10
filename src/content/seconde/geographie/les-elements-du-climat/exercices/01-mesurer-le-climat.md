@@ -2,7 +2,6 @@
 titre: "Les éléments du climat : mesurer et expliquer"
 difficulte: 1
 type: entrainement
-annee: 2024
 indices:
   - Cinq éléments : température, pression, vents, humidité, précipitations.
   - Anticyclone = hautes pressions = sec ; dépression = basses = pluie.

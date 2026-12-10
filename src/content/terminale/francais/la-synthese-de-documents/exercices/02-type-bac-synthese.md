@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Synthèse de trois documents
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Lis les trois documents et remplis le tableau de collecte avant d’écrire.
   - Regroupe par thème (convergences puis divergences), jamais document par document.

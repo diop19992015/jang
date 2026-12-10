@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Lois de Mendel et carte factorielle
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : vérifiez que le rapport F2 est bien 3:1, puis identifiez le génotype des parents.
   - Document 2 : utilisez le test-cross pour déduire le génotype du taureau.

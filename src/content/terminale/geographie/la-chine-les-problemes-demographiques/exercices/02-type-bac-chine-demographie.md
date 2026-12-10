@@ -2,7 +2,6 @@
 titre: "Type BAC — La Chine : problèmes démographiques et politique de l’enfant unique"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Décris les pyramides et le tableau avant de raisonner.
   - Dans le bilan, oppose systématiquement réussites et échecs.

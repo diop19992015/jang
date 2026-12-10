@@ -1,8 +1,7 @@
 ---
-titre: "BAC — Carte commentée : l’Afrique en 1870"
+titre: "Sujet type BAC — Carte commentée : l’Afrique en 1870"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Structure imposée : titre et date, légende, description, explication, limites.
   - Cite les noms de lieux précis : Saint-Louis, Lagos, Cap, Suez.
@@ -11,7 +10,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document : carte** « L’Afrique — les positions européennes en 1870 » (échelle approximative 1/20 000 000).
 

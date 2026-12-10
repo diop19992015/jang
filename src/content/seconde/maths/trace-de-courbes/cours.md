@@ -52,7 +52,7 @@ Ne pas confondre la courbe et les points : le tableau ne donne que des points d‚
 | $f(x)=x^3$ | courbe en S | $\mathbb{R}$ | impaire, strictement croissante |
 | $f(x)=1/x$ | hyperbole | $\mathbb{R}^*$ | impaire, n√©gative si $x<0$ |
 | $f(x)=\sqrt{x}$ | racine | $[0\,;+\infty[$ | croissante, $f(0)=0$ |
-| $f(x)=\|x\|$ | V | $\mathbb{R}$ | paire, $f(0)=0$ |
+| $f(x)=\vert x\vert$ | V | $\mathbb{R}$ | paire, $f(0)=0$ |
 :::
 
 ### La parabole $y=x^2$

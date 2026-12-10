@@ -19,14 +19,22 @@ objectifs:
 :::formule Les mentions obligatoires d’une carte
 **Titre** · **légende** (couleurs d’altitude) · **échelle** · **réseau** (parallèles, méridiens) · toponymes **exactement orthographiés**.
 
+:::
+
 :::formule Les étapes de la coupe
 1. Ligne **A-B** sur la carte · 2. points d’intersection avec les **lignes de niveau** · 3. report sur le **graphique** (distance × altitude) · 4. **courbe** continue · 5. **ombrage** du sous-sol · 6. **légende** (échelles + exagération verticale).
+
+:::
 
 :::formule Lire une ligne de niveau
 **Serrées** = pente **raide** · **espacées** = pente **douce** · niveau fermé = **sommet** ou **cuvette** (lire les cotes).
 
+:::
+
 :::formule Repères du Sénégal
 **Fouta Djallon** : 1 538 m (plateaux) · **Niayes** : < 50 m · **Casamance** : plaines ≈ 0 m · **Almadies** : falaises du Cap-Vert · **Ferlo** : dunes.
+
+:::
 
 ## Méthode express
 

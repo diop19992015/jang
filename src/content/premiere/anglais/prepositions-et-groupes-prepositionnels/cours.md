@@ -77,7 +77,7 @@ $$
 | Mois, saison, année | ***in*** | ***in** June, **in** 2026, **in** the dry season* | en |
 | Début / fin | ***at / by*** | ***at** the beginning, **by** the end of the year* | au début / d’ici |
 | Durée | ***for / since*** | ***for** two years, **since** 2019* | pendant / depuis |
-| Moment précis | ***on time / in time*** | *The bus is **on time*** (à l’heure) / *We were **in time*** (à temps) |
+| Moment précis | ***on time / in time*** | *The bus is **on time**. / We were **in time**.* | à l’heure / à temps |
 :::
 
 :::erreur Attention

@@ -2,7 +2,6 @@
 titre: Type BFEM — Le Sénégal de 1944 à 1962
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Note d’abord la date et l’auteur (ou l’origine) de chaque document.
   - Le document 1 parle de droits politiques, le document 2 de transfert de pouvoirs : relie chacun à une étape du cours.

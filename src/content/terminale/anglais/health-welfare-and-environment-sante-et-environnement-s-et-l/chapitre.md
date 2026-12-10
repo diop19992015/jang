@@ -1,16 +1,16 @@
 ---
-titre: Health, Welfare and Environment — santé et environnement (S et L)
-accroche: Consommation et prix · Pauvreté et développement durable · Agriculture, industrie, mines · Technologie
+titre: Health, Welfare and Environment — santé, bien-être et environnement (S et L)
+accroche: Maladies et médecine · Hygiène, pollution et environnement · Handicap et assurance · Garder la forme · Progrès de la médecine
 series: L, S1, S2, S3, S4, S5
-ordre: 12
+ordre: 19
 duree: 45
 demo: false
 statut: publie
 objectifs:
-  - Consommation et prix
-  - Pauvreté et développement durable
-  - Agriculture, industrie, mines
-  - Technologie
+  - Maladies, médecine et accès aux soins
+  - Hygiène, propreté et pollution
+  - Handicap physique et mental, assurance maladie
+  - Garder la forme ; progrès de la médecine
 partie: "Thèmes d’étude (série L : deux sous-thèmes par thème ; série S : au moins un)"
-source: https://samacours.com/programmes/terminale/anglais
+source: https://officedubac.sn/wp-content/uploads/2026/01/Programme_Anglais_Tle.pdf
 ---

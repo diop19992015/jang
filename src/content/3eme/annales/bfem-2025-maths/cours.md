@@ -20,7 +20,7 @@ Pour chacune des questions du tableau ci-dessous, trois réponses A, B et C sont
 | 4 | Quelle est l'expression littérale de l'application affine $g$ telle que $g(3) = 3$ et $g(1) = -1$ ? | $-2x+3$ | $2x-3$ | $-2x-3$ |
 | 5 | Quel est le couple solution du système $\begin{cases}5x-2y=7\\-3x+4y+7=0\end{cases}$ ? | $(3\,;4)$ | $(1\,;-1)$ | $(-3\,;-4)$ |
 | 6 | Sur la figure ci-dessous, on a $HK = 4$, $AF = 5$, $LK = 6$ et $KF = x$. Pour quelle valeur de $x$ les droites $(HK)$ et $(AF)$ sont-elles parallèles ? | $x = 24$ | $x=\dfrac{15}{2}$ | $x=\dfrac32$ |
-| 7 | Quelle est l'écriture simplifiée du réel $M=\left\|3\sqrt2-5\right\|+3\sqrt{(1-\sqrt2)^2}-8-\sqrt{12}$ ? | $-6\sqrt2-\sqrt{12}$ | $-6-2\sqrt3$ | $-10-\sqrt{12}$ |
+| 7 | Quelle est l'écriture simplifiée du réel $M=\left\vert 3\sqrt2-5\right\vert+3\sqrt{(1-\sqrt2)^2}-8-\sqrt{12}$ ? | $-6\sqrt2-\sqrt{12}$ | $-6-2\sqrt3$ | $-10-\sqrt{12}$ |
 | 8 | Dans un cercle, $x$ est la mesure d'un angle au centre interceptant le même arc que l'angle inscrit de mesure $y$. Quelle est la relation entre $x$ et $y$ ? | $\dfrac{x}{y}=2$ | $\dfrac{y}{x}=2$ | $\dfrac{y}{x}=1$ |
 
 *Description de la figure (Fig. 1, question 6)* : triangle $LAF$ ; le point $K$ appartient au segment $[LF]$ et le point $H$ au segment $[LA]$ ; les longueurs indiquées sont $HK = 4$, $AF = 5$, $LK = 6$ et $KF = x$.
@@ -79,7 +79,7 @@ L'unité de longueur est le décimètre. On considère un cône de révolution d
 | 4 | **B** | $a=\dfrac{3-(-1)}{3-1}=2$ ; $g(1)=2+b=-1$ donne $b=-3$, donc $g(x)=2x-3$. |
 | 5 | **B** | $5\times1-2\times(-1)=7$ ✓ et $-3\times1+4\times(-1)+7=0$ ✓. |
 | 6 | **C** | Thalès dans le triangle $LAF$ : $\dfrac{LK}{LF}=\dfrac{HK}{AF}$, soit $\dfrac{6}{6+x}=\dfrac45$, d'où $24+4x=30$ et $x=\dfrac32$. |
-| 7 | **B** | $\|3\sqrt2-5\|=5-3\sqrt2$ et $\sqrt{(1-\sqrt2)^2}=\sqrt2-1$ : $M=5-3\sqrt2+3\sqrt2-3-8-2\sqrt3=-6-2\sqrt3$. |
+| 7 | **B** | $\vert 3\sqrt2-5\vert=5-3\sqrt2$ et $\sqrt{(1-\sqrt2)^2}=\sqrt2-1$ : $M=5-3\sqrt2+3\sqrt2-3-8-2\sqrt3=-6-2\sqrt3$. |
 | 8 | **A** | L'angle au centre est le double de l'angle inscrit : $x=2y$, soit $\dfrac{x}{y}=2$. |
 
 ### Exercice 1 — corrigé

@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Coupe de moelle et identification d’un neurone
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : appliquez la règle « grise au centre » et repérez les cornes.
   - Document 2 : une lésion de substance grise vs blanche ne donne pas les mêmes conséquences.
@@ -23,11 +22,11 @@ Chez deux lapins :
 
 On observe :
 - animal I : paralysie flasque du muscle de la patte gauche arrière, sensibilité de la patte conservée ;
-- animal II : paralysie des membres droits (membres inférieurs et supérieurs), la sensibilité du côté gauche étant bien perçue.
+- animal II : paralysie des deux membres droits (antérieur et postérieur), la sensibilité du côté gauche étant bien perçue.
 
 **Document 3 — Photo de neurone.**
 
-Au microscope électronique, on voit un corps cellulaire entouré de nombreux courts prolongements, un long prolongement unique entouré d’une gaine blanche interrompue régulièrement.
+Au microscope optique, on voit un corps cellulaire entouré de nombreux courts prolongements, un long prolongement unique entouré d’une gaine blanche interrompue régulièrement.
 
 1. (3 pts) Décrire la coupe du document 1 et localiser substance grise, substance blanche, cornes.
 2. (2 pts) Identifier l’élément arrondi de la zone claire et expliquer son rôle dans la conduction.
@@ -48,7 +47,7 @@ Il s’agit d’une coupe d’**axon myélinisé** : la gaine claire est la **my
 **3. Analyse des lésions.**
 
 - **Animal I** : la corne antérieure contient les corps des **neurones moteurs** ; leur destruction supprime l’ordre moteur → paralysie du muscle de la patte. La racine postérieure et les voies sensitives sont intactes → sensibilité conservée. Le trouble est donc **moteur pur**, compatible avec la localisation annoncée.
-- **Animal II** : la substance blanche cervicale contient les faisceaux **descendants et ascendants** qui desservent tous les segments situés en dessous. Leur destruction coupe à la fois les ordres vers les membres droits et les informations venues de ces membres → paralysie des membres du **côté opposé** à la lésion (contralatéral) et perte de la sensibilité de ce côté ; le côté gauche (ipsilatéral à la descente ? non : intégrité des voies du côté gauche) conserve sa sensibilité. On conclut que les voies de la substance blanche **croisent** à ce niveau et assurent à la fois le moteur et le sensitive.
+- **Animal II** : la substance blanche est formée de **faisceaux d’axones** qui relient l’encéphale aux différents étages de la moelle. Le faisceau détruit est un **faisceau moteur descendant** : ses fibres partent du cortex moteur et se sont déjà **croisées** plus haut, dans le **bulbe rachidien** ; dans la moelle, elles descendent donc **du même côté** que les muscles qu’elles commandent. Une lésion droite au niveau **cervical** interrompt les ordres destinés à tous les segments situés en dessous : membre antérieur **et** membre postérieur **droits** sont paralysés (paralysie **homolatérale** à la lésion). Les voies du côté gauche sont intactes : la sensibilité du côté gauche est normalement perçue. On conclut que la substance blanche est un lieu de **conduction** des messages entre l’encéphale et la moelle.
 
 **4. Document 3.**
 
@@ -61,5 +60,5 @@ La substance grise est formée des **corps cellulaires** des neurones (lieu d’
 :::methode Ce que le correcteur attend
 - La description structurée : périphérie / centre / cornes.
 - Le couple structure détruite → trouble attendu pour chaque animal.
-- Le vocabulaire exact : myéline, axone, faisceau, contralatéral.
+- Le vocabulaire exact : myéline, axone, faisceau, décussation (croisement des voies motrices dans le bulbe), homolatéral.
 :::

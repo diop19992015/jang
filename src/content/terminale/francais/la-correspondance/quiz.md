@@ -7,9 +7,9 @@ demo: false
 
 Quels sont les cinq éléments obligatoires d’une lettre ?
 
-- [x] Lieu et date · formule d’appel · corps de lettre · formule de politesse · signature
 - [ ] Titre, chapitre, paragraphe, conclusion, bibliographie
 - [ ] En-tête, corps, annexe, date, cachet
+- [x] Lieu et date · formule d’appel · corps de lettre · formule de politesse · signature
 - [ ] Appel, objet, chiffres, politesse, post-scriptum
 
 > La lettre se reconnaît à ces cinq marques : *Dakar, le 14 novembre 2026* · *Cher Moussa,* · le corps en paragraphes · *Amitiés,* · la signature. Oublier la date ou la politesse fait perdre des points à chaque fois.
@@ -29,8 +29,8 @@ Quel registre choisir pour une demande adressée au directeur d’un établissem
 
 Comment formuler une demande de document dans une lettre officielle ?
 
-- [ ] *« Envoyez-moi ce document au plus vite. »*
 - [x] *« Je vous serais reconnaissant de bien vouloir me faire parvenir ce document dans les meilleurs délais. »*
+- [ ] *« Envoyez-moi ce document au plus vite. »*
 - [ ] *« J’ai besoin de ce document, merci d’avance. »*
 - [ ] *« C’est obligatoire, donc il faut l’envoyer. »*
 

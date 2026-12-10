@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Équilibre d’un solide sous forces non parallèles
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Isole le solide, trace toutes les forces (poids, tensions, réactions), puis décompose sur x et y.
   - Applique ΣFx = 0 et ΣFy = 0 (et ΣM = 0 si nécessaire).

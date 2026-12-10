@@ -2,7 +2,6 @@
 titre: "Les eaux marines : composition et mouvements"
 difficulte: 1
 type: entrainement
-annee: 2024
 indices:
   - Salinité : pense à « 35 ‰ » et à l’évaporation.
   - Marées = Lune ; vagues = vent ; courants = déplacements d’eau.

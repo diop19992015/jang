@@ -18,10 +18,10 @@ Quel est l'IDH du Sénégal dans le document 2 du sujet ?
 
 Quelle est la conséquence physique du réchauffement climatique citée dans le corrigé ?
 
-- [x] L'élévation du niveau de la mer
 - [ ] L'insécurité alimentaire
 - [ ] La baisse des revenus des paysans
 - [ ] Les migrations des populations
+- [x] L'élévation du niveau de la mer
 
 > Le corrigé sépare une conséquence **physique** (montée du niveau de la mer, érosion côtière, salinisation) d'une conséquence **socio-économique** (insécurité alimentaire, migrations).
 
@@ -41,8 +41,8 @@ Qu'apporte concrètement la coopération aux pays en développement, selon le do
 Quelle est la limite principale de la coopération évoquée dans le corrigé ?
 
 - [ ] Elle est trop faible pour construire des infrastructures.
-- [x] Elle entraîne endettement lourd, conditions imposées et dépendance vis-à-vis des bailleurs.
 - [ ] Elle ne concerne que les pays d'Asie.
+- [x] Elle entraîne endettement lourd, conditions imposées et dépendance vis-à-vis des bailleurs.
 - [ ] Elle supprime la spécialisation des pays aidés.
 
 > Le corrigé souligne l'endettement, les conditions (programmes d'ajustement structurel des années 1980-1990) et la dépendance ; les pays aidés restent souvent exportateurs de matières premières.

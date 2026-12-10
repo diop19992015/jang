@@ -8,9 +8,9 @@ demo: false
 Que fait-on lors d'une dévaluation ?
 
 - [ ] On augmente la valeur de la monnaie nationale face aux devises
-- [x] On baisse officiellement la valeur de la monnaie nationale : 1 unité vaut moins de devises
 - [ ] On augmente les réserves de change
 - [ ] On interdit les importations
+- [x] On baisse officiellement la valeur de la monnaie nationale : 1 unité vaut moins de devises
 
 > La **dévaluation** diminue la valeur de la monnaie : il faut plus de monnaie nationale pour obtenir une devise. Les importations deviennent **plus chères** et les exportations **moins chères** pour les étrangers, ce qui tend à corriger le déficit extérieur.
 
@@ -18,8 +18,8 @@ Que fait-on lors d'une dévaluation ?
 
 Quel est l'effet principal d'un contrôle des changes ?
 
-- [x] Encadrer l'accès aux devises pour protéger les réserves du pays
 - [ ] Augmenter mécaniquement les exportations
+- [x] Encadrer l'accès aux devises pour protéger les réserves du pays
 - [ ] Supprimer l'inflation
 - [ ] Remplacer la balance des paiements
 
@@ -40,8 +40,8 @@ Sous quelle condition une dévaluation améliore-t-elle le solde extérieur ?
 
 Qu'est-ce que la compensation commerciale ?
 
-- [ ] Une subvention versée aux exportateurs
 - [x] Un règlement des échanges entre deux pays sans monnaie, par des comptes de compensation
+- [ ] Une subvention versée aux exportateurs
 - [ ] Une taxe douanière supplémentaire
 - [ ] Un prêt du FMI
 

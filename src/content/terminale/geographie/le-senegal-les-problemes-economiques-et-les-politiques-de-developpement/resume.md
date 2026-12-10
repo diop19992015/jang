@@ -10,7 +10,7 @@ demo: false
 ## L’essentiel du chapitre
 
 :::formule Le Sénégal en chiffres
-- PIB : environ **30 milliards $** ; PIB/habitant : environ **1 700 $**.
+- PIB : environ **30 milliards \$** ; PIB/habitant : environ **1 700 \$**.
 - Croissance : **5 à 7 %/an** ; population : environ **18 millions**, **42 % de moins de 15 ans**.
 - Structure : primaire ≈ 15-20 % du PIB mais **plus de 60 % de l’emploi** ; tertiaire ≈ 50 %.
 - Urbanisation : environ **49 %** (Dakar hypertrophié).

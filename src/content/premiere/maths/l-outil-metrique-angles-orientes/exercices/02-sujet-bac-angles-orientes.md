@@ -3,7 +3,6 @@ titre: "Sujet type BAC — Angles orientés"
 description: Sujet d’examen — mesures principales, conversions et relation de Chasles.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Ramène d'abord tous les angles dans le même unité (radians si possible).
   - Pour la mesure principale, retire des multiples de $2\pi$ jusqu'à tomber dans l'intervalle demandé.

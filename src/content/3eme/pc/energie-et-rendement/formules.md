@@ -102,7 +102,7 @@ $$
 
 ## Conversions à connaître par cœur
 
-- Durée : $2\ h = 7200\ s$, $30\ min = 1800\ s$.
+- Durée : $2\ h = 7200\ s$, $30\ \mathrm{min} = 1800\ \mathrm{s}$.
 - Énergie : $1\ kWh = 3\,600\,000\ J$.
 - Vitesse : $36\ km/h = 10\ m/s$, $72\ km/h = 20\ m/s$.
 - Masse : $1\ t = 1000\ kg$.

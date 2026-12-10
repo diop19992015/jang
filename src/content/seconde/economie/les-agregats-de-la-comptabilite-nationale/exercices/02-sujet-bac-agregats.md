@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Les agrégats de la comptabilité nationale
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Écris toujours la formule avant de calculer.
   - PIB = territoire, PNB = nationaux : repère le mot-clé de la question.

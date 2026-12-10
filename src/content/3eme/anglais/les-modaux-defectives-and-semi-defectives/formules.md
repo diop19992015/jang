@@ -12,7 +12,7 @@
 | **will** | volonté, futur | *I **will** help you.* | Je t’aiderai. |
 | **would** | politesse, habitude passée | ***Would** you sit down?* | Vous voulez vous asseoir ? |
 | **ought to** | conseil + moralité | *We **ought to** respect elders.* | Nous devrions respecter les aînés. |
-| **had better** | conseil pressant | *You**’d better** run!* | Vaut mieux courir ! |
+| **had better** | conseil pressant | ***You’d better** run!* | Vaut mieux courir ! |
 
 :::formule La construction d’un modal
 $$
@@ -43,7 +43,7 @@ Les modaux se passent de *do/does/did* :
 | Interdiction | **mustn’t** | *You **mustn’t** cheat in the exam.* |
 | Absence d’obligation | **don’t have to / needn’t** | *You **don’t have to** come on Saturday.* |
 | Conseil | **should / ought to** | *You **should** revise every day.* |
-| Conseil pressant | **had better** | *You**’d better** see a doctor.* |
+| Conseil pressant | **had better** | ***You’d better** see a doctor.* |
 
 ## Capacité, permission, possibilité
 

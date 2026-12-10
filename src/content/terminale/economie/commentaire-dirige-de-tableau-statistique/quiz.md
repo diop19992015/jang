@@ -8,8 +8,8 @@ demo: false
 Quelle est la première chose à faire face à un tableau statistique ?
 
 - [ ] Calculer immédiatement une moyenne
-- [x] Lire le titre, les variables, les unités, les dates et la source
 - [ ] Recopier toutes les valeurs dans la copie
+- [x] Lire le titre, les variables, les unités, les dates et la source
 - [ ] Donner son avis sur les données présentées
 
 > On **décrit** d’abord le document : titre, variables, unités, période, source — puis on repère tendances et records. Cette description vaut elle-même des points et conditionne une lecture correcte des valeurs.
@@ -19,8 +19,8 @@ Quelle est la première chose à faire face à un tableau statistique ?
 Les exportations passent de 1 800 à 2 400 milliards de FCFA. Quel est le taux de variation ?
 
 - [ ] 25 %
-- [x] 33,3 %
 - [ ] 120 %
+- [x] 33,3 %
 - [ ] 600 milliards
 
 > $\dfrac{2\,400 - 1\,800}{1\,800} \times 100 = 33{,}3\,\%$. La base de division est toujours la **valeur de départ** : diviser par 2 400 donnerait 25 %, c’est l’erreur classique. Le résultat s’exprime **en %** (« 600 milliards » est une variation absolue, pas un taux).

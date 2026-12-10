@@ -10,7 +10,7 @@
 | **30 janvier 1933** | **Hitler** nommé chancelier d’Allemagne |
 | **1933** | **New Deal** de Roosevelt ; retrait de l’Allemagne de la SDN |
 | **1935** | lois de Nuremberg (antisémitisme) ; Social Security aux États-Unis |
-| **1936** | front populaire en France ; **Codis** au Sénégal ; réarmement allemand |
+| **1936** | Front populaire en France ; remilitarisation de la Rhénanie |
 | **1938** | annexion de l’Autriche (Anschluss), accords de Munich |
 | **1er septembre 1939** | invasion de la Pologne : Seconde Guerre mondiale |
 :::
@@ -48,7 +48,7 @@
 | **Protectionnisme** | tous | droits de douane élevés |
 | **New Deal** (1933) | États-US | TVA, emplois publics, banques, retraites |
 | **Réarmement** | Allemagne, Japon | autoroutes, armes, chômage en baisse |
-| **Soutien aux prix** | Sénégal | **Codis** (1936) |
+| **Soutien aux prix** | Sénégal | protection douanière de l’arachide coloniale (1933) |
 :::
 
 ## Les dictatures : comparaison
@@ -82,6 +82,6 @@
 | --- | --- |
 | **Agriculture** | prix de l’arachide effondré (vers 1930) |
 | **Villes** | chômage à Dakar et Saint-Louis |
-| **Administration** | **Codis** (1936) : prix garanti |
+| **Administration** | protection de l’arachide coloniale (1933), Sociétés indigènes de prévoyance |
 | **Politique** | politisation des anciens tirailleurs et des élites |
 :::

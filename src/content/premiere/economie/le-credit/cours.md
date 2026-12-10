@@ -87,7 +87,7 @@ Un **instrument de paiement** est un moyen de régler une dette ou un achat autr
 
 :::formule Les instruments à connaître
 | Instrument | Nature | Rôle | Remarque |
-| --- | --- --- | --- | --- |
+| --- | --- | --- | --- |
 | **Billet de banque** | monnaie fiduciaire | paiement immédiat | cours légal |
 | **Chèque** | ordre de payer un tiers | paiement sans espèces | provision nécessaire |
 | **Carte bancaire** | débit immédiat (ou crédit) | paiement en magasin, distributeur | débit / crédit |

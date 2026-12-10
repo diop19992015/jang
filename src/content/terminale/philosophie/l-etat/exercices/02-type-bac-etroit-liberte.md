@@ -2,7 +2,6 @@
 titre: Sujet type BAC — L’État limite-t-il ou garantit-il la liberté ?
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Définis « État » (pouvoir souverain sur un territoire) et « liberté » (pouvoir d’agir en connaissance de cause).
   - Thèse : sans État, pas de droits ni de sécurité (Hobbes, Locke). Antithèse : le pouvoir peut opprimer (Montesquieu, la censure).

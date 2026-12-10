@@ -2,7 +2,6 @@
 titre: "TP : lire des coordonnées et choisir une projection"
 difficulte: 1
 type: entrainement
-annee: 2024
 indices:
   - Lis toujours la latitude avant la longitude, avec sa lettre (N/S, E/O).
   - 1° de latitude ≈ 111 km : utile pour estimer les distances.

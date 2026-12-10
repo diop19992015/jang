@@ -18,7 +18,7 @@ Ce chapitre est la suite directe des circuits : on y calcule la **puissance** re
 ## Puissance et énergie électrique
 
 :::definition Puissance électrique
-La **puissance électrique** $P$ est l’énergie échangée par unité de temps entre un générateur et un récepteur : elle s’exprime en watts ($\\mathrm{W}$).
+La **puissance électrique** $P$ est l’énergie échangée par unité de temps entre un générateur et un récepteur : elle s’exprime en watts ($\mathrm{W}$).
 :::
 
 :::formule Puissance d’un dipôle
@@ -28,9 +28,9 @@ $$
 
 | Grandeur | Unité SI |
 | --- | --- |
-| Puissance $P$ | $\\mathrm{W}$ (watt) |
-| Tension $U$ | $\\mathrm{V}$ (volt) |
-| Courant $I$ | $\\mathrm{A}$ (ampère) |
+| Puissance $P$ | $\mathrm{W}$ (watt) |
+| Tension $U$ | $\mathrm{V}$ (volt) |
+| Courant $I$ | $\mathrm{A}$ (ampère) |
 :::
 
 :::formule Énergie électrique échangée
@@ -40,20 +40,20 @@ $$
 
 | Grandeur | Unité SI |
 | --- | --- |
-| Énergie $W$ | $\\mathrm{J}$ (joule) |
-| Temps $t$ | $\\mathrm{s}$ (seconde) |
+| Énergie $W$ | $\mathrm{J}$ (joule) |
+| Temps $t$ | $\mathrm{s}$ (seconde) |
 
-Autres unités pratiques : $1\\ \\mathrm{kWh} = 3{,}6 \\times 10^{6}\\ \\mathrm{J}$ ; $1\\ \\mathrm{Wh} = 3600\\ \\mathrm{J}$.
+Autres unités pratiques : $1\ \mathrm{kWh} = 3{,}6 \times 10^{6}\ \mathrm{J}$ ; $1\ \mathrm{Wh} = 3600\ \mathrm{J}$.
 :::
 
 :::methode Calculer puissance et énergie
 1. Repérer le dipôle et mesurer $U$ (aux bornes) et $I$ (traversé).
-2. $P = UI$ (en $\\mathrm{W}$) ; si on donne $P$ en kW, convertir : $1\\ \\mathrm{kW} = 1000\\ \\mathrm{W}$.
-3. $W = UIt$ avec $t$ en secondes, ou $W = P \\times t$ en $\\mathrm{kWh}$ si $P$ en kW et $t$ en h.
+2. $P = UI$ (en $\mathrm{W}$) ; si on donne $P$ en kW, convertir : $1\ \mathrm{kW} = 1000\ \mathrm{W}$.
+3. $W = UIt$ avec $t$ en secondes, ou $W = P \times t$ en $\mathrm{kWh}$ si $P$ en kW et $t$ en h.
 4. Coût : multiplier $W$ (en kWh) par le prix du kWh.
 :::
 
-:::exemple Ampoule de $60\\ \\mathrm{W}$ sous $220\\ \\mathrm{V}$ utilisée $4\\ \\mathrm{h}$ par jour
+:::exemple Ampoule de $60\ \mathrm{W}$ sous $220\ \mathrm{V}$ utilisée $4\ \mathrm{h}$ par jour
 $$
 I = \frac{P}{U} = \frac{60}{220} \approx 0{,}27\ \mathrm{A}
 $$
@@ -62,7 +62,7 @@ $$
 W = P \times t = 0{,}06\ \mathrm{kW} \times 4\ \mathrm{h} = 0{,}24\ \mathrm{kWh/jour}
 $$
 
-Sur 30 jours : $7{,}2\\ \\mathrm{kWh}$ : sur la facture EDI (réseau national sénégalais), c’est directement en francs CFA (prix du kWh).
+Sur 30 jours : $7{,}2\ \mathrm{kWh}$ : sur la facture EDI (réseau national sénégalais), c’est directement en francs CFA (prix du kWh).
 :::
 
 :::erreur Les erreurs qui coûtent des points
@@ -74,9 +74,9 @@ Sur 30 jours : $7{,}2\\ \\mathrm{kWh}$ : sur la facture EDI (réseau national s�
 ## Générateur, récepteur, rendement
 
 :::definition Générateur et récepteur
-- Un **générateur** (pile, alternateur, panneau solaire) **fournit** une puissance : $P_{\\text{gén}} > 0$.
-- Un **récepteur** (lampe, moteur, résistance) **reçoit** une puissance : $P_{\\text{récep}} > 0$.
-- Par conservation : dans un circuit, $\\sum P_{\\text{fournies}} = \\sum P_{\\text{reçues}}$ (idéal, sans perte).
+- Un **générateur** (pile, alternateur, panneau solaire) **fournit** une puissance : $P_{\text{gén}} > 0$.
+- Un **récepteur** (lampe, moteur, résistance) **reçoit** une puissance : $P_{\text{récep}} > 0$.
+- Par conservation : dans un circuit, $\sum P_{\text{fournies}} = \sum P_{\text{reçues}}$ (idéal, sans perte).
 :::
 
 :::formule Puissance fournie et reçue
@@ -92,19 +92,19 @@ $$
 \boxed{\eta = \frac{P_{\text{utile}}}{P_{\text{fournie}}} \times 100\ \mathrm{\%}}
 $$
 
-Un récepteur **mixte** (moteur, lampe) convertit l’énergie électrique en énergie utile (mécanique, lumineuse) **et** en chaleur : $P_{\\text{fournie}} = P_{\\text{utile}} + P_{\\text{chaleur}}$.
+Un récepteur **mixte** (moteur, lampe) convertit l’énergie électrique en énergie utile (mécanique, lumineuse) **et** en chaleur : $P_{\text{fournie}} = P_{\text{utile}} + P_{\text{chaleur}}$.
 :::
 
-:::exemple Moteur : $P_{\\text{fournie}} = 50\\ \\mathrm{W}$, $P_{\\text{méca}} = 35\\ \\mathrm{W}$
+:::exemple Moteur : $P_{\text{fournie}} = 50\ \mathrm{W}$, $P_{\text{méca}} = 35\ \mathrm{W}$
 $$
 \eta = \frac{35}{50} \times 100 = 70\ \mathrm{\%}
 $$
 
-$15\\ \\mathrm{W}$ partent en chaleur : c’est la puissance dissipée par les frottements et la résistance du bobinage.
+$15\ \mathrm{W}$ partent en chaleur : c’est la puissance dissipée par les frottements et la résistance du bobinage.
 :::
 
 :::remarque Rendement et facture d’énergie
-Plus $\\eta$ est faible, plus on paie pour de la chaleur perdue : d’où l’intérêt des lampes à LED ($\\eta$ élevé) et des moteurs à haut rendement dans les pompes d’irrigation solaire du Sénégal.
+Plus $\eta$ est faible, plus on paie pour de la chaleur perdue : d’où l’intérêt des lampes à LED ($\eta$ élevé) et des moteurs à haut rendement dans les pompes d’irrigation solaire du Sénégal.
 :::
 
 ## L’effet Joule
@@ -140,12 +140,12 @@ La puissance dissipée dans une résistance est proportionnelle au **carré** de
 4. Vérifier la cohérence : les trois sont équivalentes via la loi d’Ohm $U = RI$.
 :::
 
-:::exemple Fil de cuivre $R = 0{,}5\\ \\mathrm{\\Omega}$ parcouru par $I = 10\\ \\mathrm{A}$
+:::exemple Fil de cuivre $R = 0{,}5\ \mathrm{\Omega}$ parcouru par $I = 10\ \mathrm{A}$
 $$
 P_J = RI^{2} = 0{,}5 \times 10^{2} = 50\ \mathrm{W}
 $$
 
-Sur $t = 60\\ \\mathrm{s}$ : $W = P_Jt = 3000\\ \\mathrm{J}$ : le fil chauffe. Si l’intensité passe à $20\\ \\mathrm{A}$ : $P_J = 0{,}5 \\times 400 = 200\\ \\mathrm{W}$ : **4 fois plus** de chaleur.
+Sur $t = 60\ \mathrm{s}$ : $W = P_Jt = 3000\ \mathrm{J}$ : le fil chauffe. Si l’intensité passe à $20\ \mathrm{A}$ : $P_J = 0{,}5 \times 400 = 200\ \mathrm{W}$ : **4 fois plus** de chaleur.
 :::
 
 :::piege $P = U^2/R$ : « plus $R$ est grand, moins ça chauffe » ?
@@ -166,25 +166,25 @@ $$
 P_{\text{gén}} = \sum P_{\text{récepteurs}} \qquad U_{\text{gén}} I = U_1 I_1 + U_2 I_2 + \dots
 $$
 
-Ex. : $U_{\\text{gén}} = 12\\ \\mathrm{V}$, $I = 2\\ \\mathrm{A}$ : $P_{\\text{gén}} = 24\\ \\mathrm{W}$ : les récepteurs consomment en tout $24\\ \\mathrm{W}$.
+Ex. : $U_{\text{gén}} = 12\ \mathrm{V}$, $I = 2\ \mathrm{A}$ : $P_{\text{gén}} = 24\ \mathrm{W}$ : les récepteurs consomment en tout $24\ \mathrm{W}$.
 :::
 
 :::remarque Câblage et pertes (contexte)
 La loi de Pouillet explique les pertes des lignes électriques : pour transporter $P$ sur une grande distance, on augmente $U$ (donc on diminue $I = P/U$), ce qui réduit $RI^2$ dans les câbles. C’est le principe des **hautes tensions** d’EDD/SEA : moins de pertes, donc meilleur rendement du réseau.
 :::
 
-:::exemple Chauffage : $R = 44\\ \\mathrm{\\Omega}$ sous $220\\ \\mathrm{V}$
+:::exemple Chauffage : $R = 44\ \mathrm{\Omega}$ sous $220\ \mathrm{V}$
 $$
 P = \frac{U^{2}}{R} = \frac{220^{2}}{44} = \frac{48\,400}{44} = 1100\ \mathrm{W} = 1{,}1\ \mathrm{kW}
 $$
 
-En $2\\ \\mathrm{h}$ : $W = 1{,}1 \\times 2 = 2{,}2\\ \\mathrm{kWh}$.
+En $2\ \mathrm{h}$ : $W = 1{,}1 \times 2 = 2{,}2\ \mathrm{kWh}$.
 :::
 
 ## Ce qu’il faut retenir
 
-- Puissance : $P = UI$ ($\\mathrm{W}$) ; énergie : $W = UIt = Pt$ ($\\mathrm{J}$ ou $\\mathrm{kWh}$ ; $1\\ \\mathrm{kWh} = 3{,}6 \\times 10^{6}\\ \\mathrm{J}$).
-- Générateur fournit, récepteur reçoit ; dans un circuit : $\\sum P_{\\text{fournies}} = \\sum P_{\\text{reçues}}$.
-- Rendement : $\\eta = P_{\\text{utile}}/P_{\\text{fournie}} \\times 100\\ \\mathrm{\\%} < 100\\ \\mathrm{\\%}$.
+- Puissance : $P = UI$ ($\mathrm{W}$) ; énergie : $W = UIt = Pt$ ($\mathrm{J}$ ou $\mathrm{kWh}$ ; $1\ \mathrm{kWh} = 3{,}6 \times 10^{6}\ \mathrm{J}$).
+- Générateur fournit, récepteur reçoit ; dans un circuit : $\sum P_{\text{fournies}} = \sum P_{\text{reçues}}$.
+- Rendement : $\eta = P_{\text{utile}}/P_{\text{fournie}} \times 100\ \mathrm{\%} < 100\ \mathrm{\%}$.
 - Effet Joule : $P_J = RI^2$ ; **loi de Pouillet** : $P = RI^2 = U^2/R = UI$.
 - Choisir la forme de Pouillet selon les grandeurs connues ; $t$ en secondes (J) ou heures (kWh).

@@ -2,7 +2,6 @@
 titre: Type BFEM — La révolution russe et la consolidation du régime (1915-1928)
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Dans l'analyse de document, souligne les dates, les noms de personnages et les mesures économiques.
   - Pour « expliquez les causes », utilise la structure : causes profondes + cause de guerre + événement déclencheur.

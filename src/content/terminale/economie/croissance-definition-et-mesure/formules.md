@@ -75,7 +75,6 @@ Avec l'approximation : $g_m \approx 2\,500 / (4 \times 14\,000) \times 100 \appr
 $$
 g_{\text{PIB/hab}} \approx 4{,}2 - 2{,}7 = \mathbf{+1{,}5 \ \% \ par\ an}
 $$
-:::
 
 ## Méthode de résolution
 

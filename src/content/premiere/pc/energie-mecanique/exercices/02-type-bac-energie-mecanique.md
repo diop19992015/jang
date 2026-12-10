@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Énergie mécanique et conservation
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Construis un tableau Em : Ec, Ep, Em aux deux positions.
   - Choisis le niveau zéro au niveau de la piste pour simplifier.

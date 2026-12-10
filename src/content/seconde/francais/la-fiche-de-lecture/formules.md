@@ -77,6 +77,8 @@ $$
 $$
 Exemple : *généreux* → « il donne son pain à l’enfant ». Un trait **sans preuve** n’est pas noté.
 
+:::
+
 :::methode Modèle de paragraphe-personnage
 1. **Identité** : « X est… (nom, condition) ».
 2. **Traits** : « il apparaît comme… ».

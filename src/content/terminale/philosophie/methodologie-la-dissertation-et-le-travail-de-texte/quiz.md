@@ -7,8 +7,8 @@ demo: false
 
 Quels sont les quatre éléments obligatoires d’une introduction ?
 
-- [x] Accroche, définition des termes, problématique, annonce du plan
 - [ ] Résumé, citations, exemples, bibliography
+- [x] Accroche, définition des termes, problématique, annonce du plan
 - [ ] Thèse, antithèse, synthèse, conclusion
 - [ ] Titre, auteur, date, plan
 
@@ -19,9 +19,9 @@ Quels sont les quatre éléments obligatoires d’une introduction ?
 À quoi sert la transition entre deux parties ?
 
 - [ ] À faire joli entre deux paragraphes
-- [x] À conclure la partie précédente et annoncer la suivante, montrant que le raisonnement progresse
 - [ ] À répéter la thèse de l’introduction
 - [ ] À citer un nouvel auteur
+- [x] À conclure la partie précédente et annoncer la suivante, montrant que le raisonnement progresse
 
 > La transition **conclut** (« Si donc… ») et **annonce** (« il faut pourtant se demander… »). Sans elle, les parties sont juxtaposées comme des blocs : la copie perd sa **progression**, qui fait partie de la note. Avec elle, on voit une recherche.
 
@@ -29,8 +29,8 @@ Quels sont les quatre éléments obligatoires d’une introduction ?
 
 Comment une citation doit-elle être utilisée dans une dissertation ?
 
-- [ ] La citer de mémoire pour montrer sa culture
 - [x] La situer (auteur, œuvre), la mettre entre guillemets, l’expliquer et montrer en quoi elle prouve l’idée
+- [ ] La citer de mémoire pour montrer sa culture
 - [ ] La placer en conclusion pour faire impression
 - [ ] La copier sans la nommer pour éviter le plagiat
 

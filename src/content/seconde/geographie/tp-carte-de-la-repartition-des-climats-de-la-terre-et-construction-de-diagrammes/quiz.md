@@ -7,9 +7,9 @@ demo: false
 
 Quelles sont les deux grandeurs représentées dans un diagramme ombrothermique ?
 
-- [x] Les températures en courbe (°C) et les précipitations en barres (mm)
 - [ ] La pression en courbe et le vent en barres
 - [ ] L’altitude en courbe et la population en barres
+- [x] Les températures en courbe (°C) et les précipitations en barres (mm)
 - [ ] Les températures en barres et les pluies en courbe
 
 > Le **diagramme ombrothermique** superpose la **courbe des températures** (°C, axe de gauche) et les **barres de précipitations** (mm, axe de droite) : on lit en un coup d’œil la chaleur et l’eau d’un lieu.
@@ -18,8 +18,8 @@ Quelles sont les deux grandeurs représentées dans un diagramme ombrothermique 
 
 Quelle règle fixe les échelles d’un diagramme ombrothermique ?
 
-- [x] 20 mm de pluies correspondent à 10 °C (T × 2)
 - [ ] 10 mm correspondent à 20 °C
+- [x] 20 mm de pluies correspondent à 10 °C (T × 2)
 - [ ] Les deux échelles sont toujours identiques
 - [ ] Aucune règle, on place les valeurs au hasard
 
@@ -29,9 +29,9 @@ Quelle règle fixe les échelles d’un diagramme ombrothermique ?
 
 Un diagramme montre une courbe presque plate à 27 °C et des barres réparties chaque mois : quel est le climat ?
 
-- [x] Équatorial
 - [ ] Tropical
 - [ ] Méditerranéen
+- [x] Équatorial
 - [ ] Continental
 
 > Une courbe **plate** (amplitude < 5 °C) et des pluies **toute l’année** sont la signature du climat **équatorial** : pas de saison froide, pas de saison sèche — c’est le climat du bassin du Congo.

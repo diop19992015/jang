@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Textiles naturels et synthétiques
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Classe d’abord chaque fibre avant de comparer leurs propriétés.
   - Utilise la relation $n = M / M_m$ pour le calcul.

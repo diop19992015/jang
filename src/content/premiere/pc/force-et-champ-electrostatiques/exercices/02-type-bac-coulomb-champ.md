@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Loi de Coulomb et champ électrostatique
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Convertis tout en unités SI avant de poser F = k|q1·q2|/d².
   - Le champ total en un point est la somme VECTORIELLE des champs individuels.
@@ -11,7 +10,7 @@ indices:
 
 ## Énoncé
 
-**Contexte.** Deux particules ponctuelles fixes sont placées dans le vide : $q_A = +4{,}0 \\times 10^{-6}\\ \\mathrm{C}$ en A et $q_B = -1{,}0 \\times 10^{-6}\\ \\mathrm{C}$ en B, la distance $AB = 0{,}30\\ \\mathrm{m}$. On place une particule test $q_0 = +2{,}0 \\times 10^{-9}\\ \\mathrm{C}$ au point M, milieu de $[AB]$. On donne $k = 9 \\times 10^{9}\\ \\mathrm{N \\cdot m^{2} \\cdot C^{-2}}$.
+**Contexte.** Deux particules ponctuelles fixes sont placées dans le vide : $q_A = +4{,}0 \times 10^{-6}\ \mathrm{C}$ en A et $q_B = -1{,}0 \times 10^{-6}\ \mathrm{C}$ en B, la distance $AB = 0{,}30\ \mathrm{m}$. On place une particule test $q_0 = +2{,}0 \times 10^{-9}\ \mathrm{C}$ au point M, milieu de $[AB]$. On donne $k = 9 \times 10^{9}\ \mathrm{N \cdot m^{2} \cdot C^{-2}}$.
 
 **Partie A — Force entre les charges** (3 points)
 
@@ -21,15 +20,15 @@ indices:
 
 **Partie B — Champ en M** (4 points)
 
-4. Calculer le champ $\\vec{E_A}$ créé par $q_A$ en M (valeur et sens). (1 pt)
-5. Calculer le champ $\\vec{E_B}$ créé par $q_B$ en M (valeur et sens). (1 pt)
-6. Déterminer le champ total $\\vec{E_M}$ en M (valeur et sens). (1,5 pt)
+4. Calculer le champ $\vec{E_A}$ créé par $q_A$ en M (valeur et sens). (1 pt)
+5. Calculer le champ $\vec{E_B}$ créé par $q_B$ en M (valeur et sens). (1 pt)
+6. Déterminer le champ total $\vec{E_M}$ en M (valeur et sens). (1,5 pt)
 7. Quelle force subit $q_0$ placée en M ? (0,5 pt)
 
 **Partie C — Condensateur plan** (3 points)
 
-8. Entre les armatures d’un condensateur plan sous $U = 150\\ \\mathrm{V}$ séparées de $d = 5{,}0\\ \\mathrm{cm}$, calculer le champ. (1 pt)
-9. Calculer la force subie par un électron ($e = 1{,}6 \\times 10^{-19}\\ \\mathrm{C}$) dans ce champ. (1 pt)
+8. Entre les armatures d’un condensateur plan sous $U = 150\ \mathrm{V}$ séparées de $d = 5{,}0\ \mathrm{cm}$, calculer le champ. (1 pt)
+9. Calculer la force subie par un électron ($e = 1{,}6 \times 10^{-19}\ \mathrm{C}$) dans ce champ. (1 pt)
 10. Préciser si ce champ est uniforme et justifier par les lignes de champ. (1 pt)
 
 **Barème total : 10 points**
@@ -42,7 +41,7 @@ $$
 F = k \frac{|q_A q_B|}{d^{2}}
 $$
 
-L’unité SI de $k$ est le **newton mètre carré par coulomb au carré** : $\\mathrm{N \\cdot m^{2} \\cdot C^{-2}}$ (valeur $9 \\times 10^{9}$).
+L’unité SI de $k$ est le **newton mètre carré par coulomb au carré** : $\mathrm{N \cdot m^{2} \cdot C^{-2}}$ (valeur $9 \times 10^{9}$).
 
 **2. Force A sur B.**
 
@@ -66,13 +65,13 @@ $$
 
 **4. Champ de $q_A$ en M.**
 
-$AM = d/2 = 0{,}15\\ \\mathrm{m}$ :
+$AM = d/2 = 0{,}15\ \mathrm{m}$ :
 
 $$
 E_A = k\frac{|q_A|}{AM^{2}} = 9 \times 10^{9} \times \frac{4{,}0 \times 10^{-6}}{(0{,}15)^{2}} = \frac{36\,000}{0{,}0225} = 1{,}6 \times 10^{6}\ \mathrm{V \cdot m^{-1}}
 $$
 
-Sens : $q_A > 0$ → champ **radial sortant**, donc en M, $\\vec{E_A}$ est dirigé **de A vers B** (vers la droite).
+Sens : $q_A > 0$ → champ **radial sortant**, donc en M, $\vec{E_A}$ est dirigé **de A vers B** (vers la droite).
 
 **5. Champ de $q_B$ en M.**
 
@@ -80,7 +79,7 @@ $$
 E_B = k\frac{|q_B|}{MB^{2}} = 9 \times 10^{9} \times \frac{1{,}0 \times 10^{-6}}{(0{,}15)^{2}} = \frac{9000}{0{,}0225} = 4{,}0 \times 10^{5}\ \mathrm{V \cdot m^{-1}}
 $$
 
-Sens : $q_B < 0$ → champ **radial entrant**, donc en M, $\\vec{E_B}$ est dirigé **de A vers B** aussi (vers B, attiré).
+Sens : $q_B < 0$ → champ **radial entrant**, donc en M, $\vec{E_B}$ est dirigé **de A vers B** aussi (vers B, attiré).
 
 **6. Champ total en M.**
 
@@ -102,7 +101,7 @@ Sens : celui du champ (charge test positive), **de A vers B**.
 
 **8. Champ du condensateur.**
 
-$d = 5{,}0\\ \\mathrm{cm} = 0{,}05\\ \\mathrm{m}$ :
+$d = 5{,}0\ \mathrm{cm} = 0{,}05\ \mathrm{m}$ :
 
 $$
 E = \frac{U}{d} = \frac{150}{0{,}05} = 3000\ \mathrm{V \cdot m^{-1}}
@@ -118,11 +117,11 @@ $$
 
 **10. Champ uniforme.**
 
-**Oui**, le champ est uniforme : entre deux armatures planes parallèles, les lignes de champ sont **droites, parallèles et régulièrement espacées** : même densité en tout point → même valeur et même direction pour $\\vec{E}$. C’est le seul cas de champ uniforme du programme.
+**Oui**, le champ est uniforme : entre deux armatures planes parallèles, les lignes de champ sont **droites, parallèles et régulièrement espacées** : même densité en tout point → même valeur et même direction pour $\vec{E}$. C’est le seul cas de champ uniforme du programme.
 
 :::methode Ce que le correcteur attend
 - Loi de Coulomb énoncée avec les unités de $k$.
-- Conversion SI systématique ($\\mathrm{\\mu C}$, cm).
+- Conversion SI systématique ($\mathrm{\mu C}$, cm).
 - Sens des vecteurs justifié par le **signe** de chaque charge.
 - Somme **vectorielle** des champs (même sens ici → addition).
 - $E = U/d$ et $F = qE$ avec $d$ en mètres.

@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Alcènes : additions et polymérisation
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifie d’abord la famille par la formule générale, puis choisis le type de réaction.
   - Addition : casse C=C, un seul produit, vérifie chaque carbone à 4 liaisons.

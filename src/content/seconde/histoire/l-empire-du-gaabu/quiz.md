@@ -8,9 +8,9 @@ demo: false
 Quelle était l’origine de l’empire du Gaabu ?
 
 - [ ] Un royaume créé par les Portugais au XVIe siècle
-- [x] Une province de l’empire du Mali devenue indépendante
 - [ ] Une colonie du Jolof
 - [ ] Un empire fondé par le Mansa Moussa
+- [x] Une province de l’empire du Mali devenue indépendante
 
 > Le Gaabu est né comme province (marche) de l’empire du Mali au XIIIe siècle, avant de devenir un royaume autonome au XVe siècle, quand le Mali s’effondre.
 
@@ -19,9 +19,9 @@ Quelle était l’origine de l’empire du Gaabu ?
 Où se situait le Gaabu ?
 
 - [ ] Dans la vallée du fleuve Sénégal, au nord
-- [x] Dans le sud du Sénégal (Casamance), la Guinée-Bissau et la Guinée
 - [ ] Autour de Tombouctou
 - [ ] En Éthiopie
+- [x] Dans le sud du Sénégal (Casamance), la Guinée-Bissau et la Guinée
 
 > Le Gaabu est un royaume de l’ouest : Casamance (sud du Sénégal), Guinée-Bissau (capitale Sutu) et Guinée. Il est distinct du Jolof, situé au nord.
 
@@ -29,8 +29,8 @@ Où se situait le Gaabu ?
 
 Quel produit du Gaabu servait de monnaie d’échange vers le Sahel ?
 
-- [ ] Le sel
 - [x] La noix de kola
+- [ ] Le sel
 - [ ] Le blé
 - [ ] Le coton
 
@@ -41,8 +41,8 @@ Quel produit du Gaabu servait de monnaie d’échange vers le Sahel ?
 Comment l’empire du Gaabu disparaît-il ?
 
 - [ ] Il est conquis par la France en 1867
-- [x] Il est détruit par les armées du Fouta-Djalon lors de la bataille de Kansala (1867)
 - [ ] Il rejoint l’empire du Jolof
+- [x] Il est détruit par les armées du Fouta-Djalon lors de la bataille de Kansala (1867)
 - [ ] Il s’effondre à cause d’une éruption volcanique
 
 > En 1867, les Foulani du Fouta-Djalon prennent Kansala et la capitale Sutu : le royaume mandingue est détruit avant même la conquête française du Sénégal.

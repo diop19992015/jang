@@ -7,8 +7,8 @@ demo: false
 
 Dans une série sédimentaire non perturbée, quelle est la règle de superposition ?
 
-- [x] La couche la plus jeune est au-dessus, la plus ancienne en dessous
 - [ ] La couche la plus ancienne est toujours au-dessus
+- [x] La couche la plus jeune est au-dessus, la plus ancienne en dessous
 - [ ] L’ordre dépend du coloris de la carte
 - [ ] Les couches sont toujours dans un ordre aléatoire
 
@@ -29,8 +29,8 @@ Que signifie un contact festonné et irrégulier entre deux séries de roches su
 
 À quoi servent les courbes de niveau sur une carte géologique ?
 
-- [x] À indiquer l’altitude du relief et sa pente
 - [ ] À colorier les roches selon leur âge
+- [x] À indiquer l’altitude du relief et sa pente
 - [ ] À marquer les failles
 - [ ] À mesurer la profondeur des forages
 
@@ -40,8 +40,8 @@ Que signifie un contact festonné et irrégulier entre deux séries de roches su
 
 Quelle est la première étape obligatoire avant toute lecture d’une carte géologique ?
 
-- [x] Lire la légende pour associer chaque coloris à une roche et un âge
 - [ ] Tracer immédiatement la coupe
+- [x] Lire la légende pour associer chaque coloris à une roche et un âge
 - [ ] Compter les courbes de niveau
 - [ ] Relever les coordonnées GPS
 

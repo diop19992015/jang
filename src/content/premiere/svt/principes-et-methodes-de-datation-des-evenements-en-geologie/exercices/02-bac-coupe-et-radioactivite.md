@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Principe de datation et décroissance radioactive
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : appliquez les principes un par un, dans l’ordre où ils s’appliquent.
   - Document 2 : identifiez le couple parent/fils et la demi-vie avant tout calcul.

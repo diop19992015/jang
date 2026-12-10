@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Conte philosophique des Lumières
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Commencez par la structure du conte (naïveté, péripéties, chute-thèse).
   - Nommez les techniques d’ironie avec une citation pour chacune.

@@ -2,7 +2,6 @@
 titre: Sujet type BAC — La concession (No matter…)
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Repérez si l’obstacle est un fait réel ou une hypothèse avant de choisir even if / even though.
   - Respectez les constructions : although + phrase, despite + nom, however + adjectif.

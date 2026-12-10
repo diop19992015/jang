@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Nécessité, obligation, capacité et possibilité
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifiez la fonction avant de choisir l’auxiliaire : obligation, capacité, possibilité ou déduction.
   - Distinguez toujours mustn’t (interdit) de don’t have to (pas obligé).

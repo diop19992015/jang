@@ -48,7 +48,6 @@ Chaque flèche est un **processus** : refroidissement / érosion + cimentation /
 | Falaise des Falémés | Sédimentaire (affleurantes) | couches visibles par l'érosion |
 | Est (Kédougou-Kéniéba) | Métamorphique + magmatique | gneiss, schistes, granites, ceintures vertes |
 | Casamance (Mekambo) | Métamorphique | marbre exploité |
-:::
 
 :::formule Reconnaissance rapide d'une roche au terrain
 | Observation | Famille probable |

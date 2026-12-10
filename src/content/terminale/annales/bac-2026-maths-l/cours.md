@@ -210,7 +210,7 @@ $$
 \boxed{\text{Nombre total de vues après 30 jours} \approx 82\,247 \text{ vues}}
 $$
 
-*Remarque pédagogique :* on n'a **pas** confondu « le nombre de vues du jour 30 » ($v_{30} = 500 \times 1{,}1^{29} \approx 7\,477$) avec le **total cumulé** demandé par le sujet : c'est bien la somme $S_{30}$ qu'il fallait calculer.
+*Remarque pédagogique :* on n'a **pas** confondu « le nombre de vues du jour 30 » ($v_{30} = 500 \times 1{,}1^{29} \approx 7\,932$) avec le **total cumulé** demandé par le sujet : c'est bien la somme $S_{30}$ qu'il fallait calculer.
 
 ### Problème (10 points)
 

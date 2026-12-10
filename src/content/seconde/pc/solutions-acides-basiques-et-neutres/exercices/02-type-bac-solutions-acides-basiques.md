@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Solutions acides, basiques et neutres
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Pour chaque échantillon, donne les deux preuves : couleur au BBT et valeur du pH.
   - pH = −log[H₃O⁺] (sans unité) ; [H₃O⁺] = 10^−pH mol·L⁻¹ ; pH < 7 acide, pH > 7 basique.
@@ -27,13 +26,13 @@ Résultats obtenus :
 1. Définir : (a) un acide ; (b) une base. (1 pt)
 2. Indiquer la nature (acide / neutre / basique) des quatre échantillons et justifier par les résultats de l’essai. (2 pts)
 
-**Partie B — Notion de pH** (4 points)**
+**Partie B — Notion de pH** (4 points)
 
 3. Définir le pH et préciser son unité. (1 pt)
 4. Calculer le pH d’une solution dont $[\mathrm{H_3O^+}] = 10^{-5}\ \mathrm{mol \cdot L^{-1}}$, puis classer cette solution. (1,5 pt)
 5. Donner la concentration en ions oxonium d’une solution de pH 9,2 (la solution de savon C). En déduire qu’elle est bien basique. (1,5 pt)
 
-**Partie C — Le pH dans la vie courante** (3 points)**
+**Partie C — Le pH dans la vie courante** (3 points)
 
 6. Un laboratoire annonce une eau « pure, pH 0 ». Justifier scientifiquement pourquoi cette affirmation est impossible. (1,5 pt)
 7. Rédiger un court paragraphe (6 à 8 lignes) expliquant ce qu’est une pluie acide, ses causes et ses conséquences sur l’environnement au Sénégal, en utilisant au moins deux valeurs de pH. (1,5 pt)

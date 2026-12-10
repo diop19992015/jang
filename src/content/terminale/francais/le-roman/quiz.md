@@ -9,8 +9,8 @@ Dans *L’Étranger* de Camus, qui est le narrateur ?
 
 - [ ] Camus lui-même, qui raconte sa jeunesse en Algérie
 - [ ] Un narrateur anonyme qui sait tout des personnages
-- [x] Meursault, le héros du roman, qui raconte en « je »
 - [ ] Un narrateur qui ne raconte que ce qu’il voit de l’extérieur
+- [x] Meursault, le héros du roman, qui raconte en « je »
 
 > Le *je* du roman est Meursault, pas Camus : c’est la règle d’or du commentaire — jamais de confusion entre l’auteur et le narrateur. Meursault est un narrateur interne : il ne sait que ce qu’il voit et ressent.
 
@@ -31,8 +31,8 @@ Dans *Les Soleils des indépendances*, Fama Doumbouya est :
 
 - [ ] Un explorateur français parti conquérir l’Afrique
 - [ ] Un écrivain qui rédige le récit des indépendances
-- [x] Le dernier chef traditionnel des Diola, écrasé entre tradition et nouveaux pouvoirs
 - [ ] Un soldat de l’armée coloniale
+- [x] Le dernier chef traditionnel des Diola, écrasé entre tradition et nouveaux pouvoirs
 
 > Kourouma raconte la chute de Fama, héros traditionnel pris entre les coutumes qu’il incarne et les pouvoirs modernes. Le roman, publié en 1960, mêle oralité, proverbes et ironie sur les déceptions des indépendances.
 
@@ -41,8 +41,8 @@ Dans *Les Soleils des indépendances*, Fama Doumbouya est :
 Quel terme qualifie le type de roman représenté par *L’Étrange Destin de Wangrin* ?
 
 - [ ] Roman épistolaire
-- [x] Roman picaresque : les aventures d’un anti-héros rusé
 - [ ] Roman policier
+- [x] Roman picaresque : les aventures d’un anti-héros rusé
 - [ ] Roman sentimental
 
 > Wangrin, petit fonctionnaire rusé de l’administration coloniale, survit par l’ironie et l’intelligence : c’est le héros typique du roman picaresque, hérité de la littérature espagnole (Lazarillo de Tormes, Gil Blas).

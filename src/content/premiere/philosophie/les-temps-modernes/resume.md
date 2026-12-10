@@ -30,6 +30,8 @@ $$
 $$
 Le **cogito** est le point certain ; les **idées innées** et la raison sont la source de la connaissance. Critère de vérité : ce qui est **clair et distinct**.
 
+:::
+
 :::formule L’empirisme en trois thèses
 | Auteur | Thèse |
 | --- | --- |

@@ -17,15 +17,15 @@ $$
 
 1. Calculer $u_0$, $u_1$ et $u_2$.
 2. Étudier le sens de variation de $(u_n)$.
-3. Calculer $\lim\limits_{n \to +\infty} u_n$ et en déduire une limite.
+3. Calculer $\lim\limits_{n \to +\infty} u_n$ et conclure sur la convergence de $(u_n)$.
 
-On considère ensuite la suite $(v_n)$ définie par $v_1 = 2$ et, pour tout $n \geq 1$,
+On considère ensuite la suite $(v_n)$ définie par $v_1 = 6$ et, pour tout $n \geq 1$,
 $$
 v_{n+1} = 3\,v_n - 4.
 $$
 
 4. Calculer $v_2$ et $v_3$.
-5. On pose $P(n)$ : « $v_n = 2^{n+1} + 2$ ».
+5. On pose $P(n)$ : « $v_n = 4 \times 3^{n-1} + 2$ ».
    - Vérifier que $P(1)$ est vraie.
    - Démontrer par récurrence que $P(n)$ est vraie pour tout entier $n \geq 1$.
 
@@ -74,27 +74,21 @@ La suite $(u_n)$ **converge vers $2$**. (Cohérence : $(u_n)$ décroît à parti
 
 **4. Premiers termes de $(v_n)$.**
 $$
-v_2 = 3 \, v_1 - 4 = 3 \times 2 - 4 = 2, \qquad v_3 = 3\,v_2 - 4 = 3 \times 2 - 4 = 2.
+v_2 = 3 \, v_1 - 4 = 3 \times 6 - 4 = 14, \qquad v_3 = 3\,v_2 - 4 = 3 \times 14 - 4 = 38.
 $$
 
 **5. Démonstration par récurrence.**
 
-*Initialisation ($n = 1$) :* $P(1)$ affirme $v_1 = 2^{1+1} + 2 = 4 + 2 = 6$. Or $v_1 = 2$ **par définition**.
+*Initialisation ($n = 1$) :* $4 \times 3^{0} + 2 = 4 + 2 = 6 = v_1$ : $P(1)$ est vraie. (On peut aussi contrôler : $4 \times 3 + 2 = 14 = v_2$ et $4 \times 9 + 2 = 38 = v_3$ ✔.)
 
-**Attention** : $P(1)$ est donc **fausse** avec la formule proposée. Reprenons : cherchons la bonne formule. On a $v_1 = 2$, $v_2 = 2$, $v_3 = 2$… la suite est constante ! En effet, si $v_n = 2$ alors $v_{n+1} = 3 \times 2 - 4 = 2$. La bonne propriété est $P(n)$ : « $v_n = 2$ pour tout $n \geq 1$ ».
-
-*Initialisation :* $v_1 = 2$ : $P(1)$ est vraie $ \checkmark$
-
-*Hypothèse :* soit $n \geq 1$ tel que $v_n = 2$.
-
-*Passage de $n$ à $n+1$ :*
+*Hérédité :* soit $n \geq 1$ tel que $P(n)$ soit vraie, c'est-à-dire $v_n = 4 \times 3^{n-1} + 2$. Alors
 $$
-v_{n+1} = 3\,v_n - 4 = 3 \times 2 - 4 = 6 - 4 = 2.
+v_{n+1} = 3\,v_n - 4 = 3\left(4 \times 3^{n-1} + 2\right) - 4 = 4 \times 3^{n} + 6 - 4 = 4 \times 3^{n} + 2.
 $$
-Donc $v_{n+1} = 2$, c'est-à-dire $P(n+1)$.
+C'est exactement $P(n+1)$, puisque $4 \times 3^{(n+1)-1} + 2 = 4 \times 3^{n} + 2$.
 
-*Conclusion :* $P(1)$ est vraie et $P(n) \Rightarrow P(n+1)$ : d'après le **principe de récurrence**, $v_n = 2$ pour tout entier $n \geq 1$. La suite $(v_n)$ est **constante**.
+*Conclusion :* $P(1)$ est vraie et $P(n) \Rightarrow P(n+1)$ pour tout $n \geq 1$ : d'après le **principe de récurrence**, $v_n = 4 \times 3^{n-1} + 2$ pour tout entier $n \geq 1$.
 
 :::remarque Leçon de cet exercice
-Avant de démontrer une formule, **teste-la sur les premiers termes** : si elle échoue dès $n = 1$, c'est qu'elle est fausse — inutile de rédiger la récurrence. Et un terme général qui échoue se corrige souvent en observant $v_1, v_2, v_3$.
+Avant de démontrer une formule, **teste-la sur les premiers termes** : si elle échoue dès $n = 1$, elle est fausse et il est inutile de rédiger la récurrence. Ici, le nombre $2$ est le point fixe de la relation ($2 = 3 \times 2 - 4$) : la suite $w_n = v_n - 2$ vérifie $w_{n+1} = 3\,w_n$, elle est géométrique de raison $3$, ce qui explique la forme $4 \times 3^{n-1} + 2$.
 :::

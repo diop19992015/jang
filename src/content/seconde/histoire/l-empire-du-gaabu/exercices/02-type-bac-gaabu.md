@@ -2,7 +2,6 @@
 titre: "Type BAC — L’empire du Gaabu"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Analyse la carte : position du Gaabu, fleuves, voisinage du Fouta-Djalon.
   - Explique toujours l’économie par les produits et les routes.

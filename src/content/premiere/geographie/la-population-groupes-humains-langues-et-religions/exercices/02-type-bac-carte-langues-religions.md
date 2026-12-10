@@ -1,9 +1,8 @@
 ---
-titre: "BAC — Carte des langues et des religions : commentaire et dissertation"
+titre: "Sujet type BAC — Carte des langues et des religions : commentaire et dissertation"
 description: Sujet d'examen — commentaire de carte et dissertation sur les groupes humains, les langues et les religions.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Décris d'abord la carte : titre, légende, territoire, année.
   - Arrange les zones, puis explique par des causes historiques (routes, empires, colonisation).
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d'examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** Carte schématique de la répartition des religions en Afrique : islam au nord du Sahel et sur la côte swahilie, christianisme en Afrique centrale et australe, religions traditionnelles ensembles dispersés (après 1960, d'après l'ONU).
 

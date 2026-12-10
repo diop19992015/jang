@@ -16,7 +16,7 @@ Elle a rassemblé les documents suivants :
 
 - **D1.** Tableau des exportations d’arachide du Sénégal, 1914-1945 (d’après les annuaires statistiques de la colonie).
 - **D2.** Carte du réseau ferroviaire Dakar-Saint-Louis et Thiès-Kayes, 1925 (Office des chemins de fer de l’Afrique occidentale française).
-- **D3.** Décret créant le Codis (Comité de défense des intérêts du Sénégal), 1936 (Journal officiel de l’A.O.F.).
+- **D3.** Loi de 1933 protégeant l’arachide coloniale sur le marché français (texte officiel).
 - **D4.** Photographie des quais du port de Dakar chargés de sacs d’arachide, vers 1930 (collection postale).
 - **D5.** Témoignage d’un producteur de la région de Thiès sur l’effondrement des prix vers 1930 (recueilli en 1960).
 
@@ -40,7 +40,7 @@ Elle a rassemblé les documents suivants :
 | --- | --- | --- |
 | **D1** | **Statistique** | l’évolution chiffrée des exportations d’arachide (la dépendance, l’effondrement de ~1930) |
 | **D2** | **Carte** | la géographie économique : acheminement de l’arachide vers les ports |
-| **D3** | **Texte officiel** | la décision politique : l’intervention de l’État (Codis, 1936) |
+| **D3** | **Texte officiel** | la décision politique : l’intervention de l’État (protection de l’arachide, 1933) |
 | **D4** | **Photographie** | l’apparence du monde du travail et du commerce portuaire |
 | **D5** | **Témoignage** | la vie quotidienne des producteurs et l’impact humain de la crise |
 
@@ -56,11 +56,11 @@ Le dossier réunit donc les **cinq** types de documents attendus : c’est la va
 | --- | --- | --- |
 | **I. Présenter** | Quelle était l’économie du Sénégal ? | l’arachide (monoculture), le chemin de fer, le port de Dakar (D1, D2, D4) |
 | **II. Expliquer** | Pourquoi cette économie a-t-elle été fragilisée ? | dépendance au marché mondial, guerres (1914-1918, 1939-1945), **crise de 1929** : prix divisé par deux, chômage urbain (D1, D5) |
-| **III. Analyser** | Et alors, quelle réponse ? | intervention de l’État : **Codis (1936)**, prix garanti, modernisation sans droits ; travail forcé et prestations (D3) → ouverture vers 1946 et 1960 |
+| **III. Analyser** | Et alors, quelle réponse ? | intervention de l’État : **protection de l’arachide coloniale (1933)**, Sociétés indigènes de prévoyance, modernisation sans droits ; travail forcé et prestations (D3) → ouverture vers 1946 et 1960 |
 
 **4.** Notice (modèle) :
 
-**Titre :** « De l’arachide au Codis : la vie économique au Sénégal de 1914 à 1945 »
+**Titre :** « De l’arachide à l’intervention de l’État : la vie économique au Sénégal de 1914 à 1945 »
 **Auteur :** Youma, élève de Première, série L
 **Date :** 2024
 **Problématique :** Comment l’économie sénégalaise fondée sur l’arachide a-t-elle traversé les crises de 1914 à 1945 et quelle réponse l’État a-t-il apportée ?
@@ -68,13 +68,13 @@ Le dossier réunit donc les **cinq** types de documents attendus : c’est la va
 
 **5.** Déroulé de l’exposé (10 minutes) :
 - **Introduction : 2 minutes** — accroche (un chiffre : l’arachide représente environ 80 % des exportations), contexte, problématique, annonce du plan.
-- **Développement : 7 minutes** — les trois parties (1 Présenter 2 min, 2 Expliquer 3 min, 3 Analyser 2 min) en citant les documents et les dates clés (1914, 1929, 1936).
+- **Développement : 7 minutes** — les trois parties (1 Présenter 2 min, 2 Expliquer 3 min, 3 Analyser 2 min) en citant les documents et les dates clés (1914, 1929, 1933).
 - **Conclusion : 1 minute** — réponse à la problématique et ouverture sur la loi de 1946 puis l’indépendance de 1960.
 (Un temps de questions-réponses de 2 à 3 minutes peut suivre, hors des 10 minutes.)
 
 **6.** Citations correctes :
 - **D1 :** « Tableau des exportations d’arachide du Sénégal, 1914-1945 », d’après les annuaires statistiques de la colonie du Sénégal, 1946.
-- **D3 :** Décret portant création du Codis, Journal officiel de l’Afrique occidentale française, 1936.
+- **D3 :** Loi de 1933 protégeant l’arachide coloniale, Journal officiel de la République française.
 
 :::remarque À retenir
 Question unique → 4 à 5 documents **variés et cités** → plan présenter/expliquer/analyser → notice complète → oral chronométré de 10 minutes. Un dossier sans problématique est un catalogue : c’est l’erreur qui coûte le plus de points.

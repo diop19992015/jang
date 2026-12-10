@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Tests sur des aliments et équilibre alimentaire
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : reliez chaque couleur à son réactif et à son composé.
   - Document 2 : identifiez les groupes manquants dans la journée.

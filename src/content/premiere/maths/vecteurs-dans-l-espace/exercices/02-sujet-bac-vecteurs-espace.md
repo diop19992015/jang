@@ -3,7 +3,6 @@ titre: "Sujet type BAC — Vecteurs dans l'espace"
 description: Sujet d’examen — coordonnées, alignement, coplanarité, base et distance.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Écris d'abord les vecteurs $\overrightarrow{AB} = B - A$ avant toute conclusion.
   - Pour l'alignement, prends deux vecteurs partant du même point.

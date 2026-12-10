@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Fonctions logarithmiques, parité et équations
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Pour $D_f$, applique la règle du logarithme : l’argument doit être strictement positif pour chaque logarithme.
   - Avant tout calcul de parité, vérifie la symétrie du domaine.

@@ -8,8 +8,8 @@ demo: false
 Dans un repère orthonormé, $M(1\,;\,2)$ est transformé en $M'$ par la translation de vecteur $\vec{u}(3\,;\,-1)$. Quelles sont les coordonnées de $M'$ ?
 
 - [ ] $M'(-2\,;\,3)$
-- [ ] $M'(-2\,;\,1)$
 - [x] $M'(4\,;\,1)$
+- [ ] $M'(-2\,;\,1)$
 - [ ] $M'(3\,;\,2)$
 
 > La translation ajoute les coordonnées du vecteur : $M'(1+3\,;\,2-1) = M'(4\,;\,1)$. Le sens du vecteur est bien $\overrightarrow{MM'} = \vec{u}$, on ne soustrait pas.
@@ -30,8 +30,8 @@ Soit $O(0\,;\,0)$ le centre d’une homothétie de rapport $k$ qui envoie $A(2\,
 Quelle transformation du plan a pour point fixe unique l’origine et envoie $M(x\,;\,y)$ en $M'(-x\,;\,-y)$ ?
 
 - [ ] La translation de vecteur $(-x\,;\,-y)$
-- [x] La symétrie centrale de centre $O$, c’est-à-dire $H(O\,;\,-1)$
 - [ ] L’homothétie $H(O\,;\,1)$
+- [x] La symétrie centrale de centre $O$, c’est-à-dire $H(O\,;\,-1)$
 - [ ] La translation de vecteur nul
 
 > On a $\overrightarrow{OM'} = (-x\,;\,-y) = -\overrightarrow{OM}$, donc $\overrightarrow{OM'} = k\,\overrightarrow{OM}$ avec $k = -1$ : c’est la symétrie centrale de centre $O$. La translation n’a aucun point fixe et $H(O\,;\,1)$ est l’identité.

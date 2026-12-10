@@ -2,7 +2,6 @@
 titre: Sujet type BFEM — Antigènes, anticorps et réponse immunitaire
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Identifie d’abord, dans chaque document, ce qui est étranger (antigène) et ce qui est produit par l’organisme (anticorps).
   - Utilise la chaîne : antigène → lymphocyte B → plasmocyte → anticorps → mémoire.

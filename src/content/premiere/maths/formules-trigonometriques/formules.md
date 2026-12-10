@@ -146,8 +146,8 @@ $$
 :::formule Solutions générales
 | Équation | Condition | Solutions |
 | --- | --- | --- |
-| $\sin x = a$ | $\|a\| \leq 1$ | $x_0 + 2k\pi$ **et** $(\pi - x_0) + 2k\pi$ |
-| $\cos x = a$ | $\|a\| \leq 1$ | $x_0 + 2k\pi$ **et** $(-x_0) + 2k\pi$ |
+| $\sin x = a$ | $\vert a\vert \leq 1$ | $x_0 + 2k\pi$ **et** $(\pi - x_0) + 2k\pi$ |
+| $\cos x = a$ | $\vert a\vert \leq 1$ | $x_0 + 2k\pi$ **et** $(-x_0) + 2k\pi$ |
 | $\tan x = a$ | $a \in \mathbb{R}$ | $x_0 + k\pi$ |
 
 où $x_0$ est une solution particulière dans $[0\,;2\pi[$ et $k \in \mathbb{Z}$.

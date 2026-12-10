@@ -8,9 +8,9 @@ demo: false
 Quelle est la vitesse de conduction d’une grosse fibre nerveuse myélinisée ?
 
 - [ ] $1$ m/s
-- [x] $80$ à $120$ m/s
 - [ ] $0{,}5$ m/s
 - [ ] $1000$ m/s
+- [x] $80$ à $120$ m/s
 
 > Les grosses fibres motrices **myélinisées** conduisent de $80$ à $120$ m/s. Les fibres non myélinisées, elles, ne dépassent pas $2$ m/s.
 
@@ -19,8 +19,8 @@ Quelle est la vitesse de conduction d’une grosse fibre nerveuse myélinisée ?
 Qu’appelle-t-on conduction saltatoire ?
 
 - [ ] Une conduction qui ne nécessite pas d’ions
-- [x] Une conduction qui « saute » d’un nœud de Ranvier au suivant sous la myéline
 - [ ] Une conduction qui ralentit progressivement
+- [x] Une conduction qui « saute » d’un nœud de Ranvier au suivant sous la myéline
 - [ ] Une conduction circulaire autour de l’axone
 
 > Chez les fibres myélinisées, la gaine isole l’axone et les canaux $Na^+$ sont concentrés aux **nœuds de Ranvier** : l’influx passe de nœud en nœud, d’où le nom de conduction **saltatoire**, beaucoup plus rapide.
@@ -41,8 +41,8 @@ Comment calcule-t-on la vitesse de conduction ?
 Que se passe-t-il quand la myéline est détruite, comme dans la sclérose en plaques ?
 
 - [ ] La conduction devient plus rapide
-- [x] La conduction est ralentie, puis bloquée
 - [ ] Le neurone meurt immédiatement
+- [x] La conduction est ralentie, puis bloquée
 - [ ] Le potentiel de repos disparaît
 
 > Sans myéline, l’influx redevient de type **continu** : il est beaucoup plus lent et l’affaiblissement finit par empêcher la dépolarisation du segment suivant → conduction bloquée, d’où les troubles moteurs et sensitifs de la maladie.

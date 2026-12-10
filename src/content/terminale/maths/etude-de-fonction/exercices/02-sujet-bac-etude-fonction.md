@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Étude complète de fonction
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Suis la procédure : domaine, limites, asymptotes, dérivée, variations, représentation.
   - Pour la parité, teste d'abord la symétrie du domaine avant de calculer f(−x).
@@ -123,10 +122,10 @@ Les points critiques sont $x = 0$ et $x = 2$.
 
 Valeurs : $f(0) = \dfrac{0}{-1} = 0$ et $f(2) = \dfrac{4}{1} = 4$.
 
-| $x$ | $-\infty$ | $0$ | $1$ | $2$ | $+\infty$ |
-| --- | --- | --- | --- | --- | --- |
-| $f'(x)$ | $+$ | $0$ | / | $-$ | $0$ | $+$ |
-| $f(x)$ | $-\infty$ | $\nearrow$ | $0$ | $-\infty$ | $+\infty$ | $4$ | $\searrow$ | $\nearrow$ | $+\infty$ |
+| $x$ | $-\infty$ |  | $0$ |  | $1$ |  | $2$ |  | $+\infty$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| $f'(x)$ |  | $+$ | $0$ | $-$ | $\Vert$ | $-$ | $0$ | $+$ |  |
+| $f(x)$ | $-\infty$ | $\nearrow$ | $0$ | $\searrow$ | $-\infty \Vert +\infty$ | $\searrow$ | $4$ | $\nearrow$ | $+\infty$ |
 
 Lecture : sur $]-\infty\,;\,0[$, $f$ croît de $-\infty$ à $f(0) = 0$ ; sur $]0\,;\,1[$, $f$ décroît de $0$ à $-\infty$ (limite en $1^-$) ; sur $]1\,;\,2[$, $f$ décroît de $+\infty$ (limite en $1^+$) à $f(2) = 4$ ; sur $]2\,;\,+\infty[$, $f$ croît de $4$ à $+\infty$.
 

@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Mélanges, séparation et électrolyse
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Classe d'abord chaque substance : phase unique → homogène ; plusieurs phases → hétérogène ; substance unique → corps pur.
   - Pour chaque séparation, identifie l'écart exploité : taille (filtration), miscibilité (décantation), Tébullition (distillation), volatilité (évaporation).

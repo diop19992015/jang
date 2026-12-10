@@ -21,8 +21,8 @@ objectifs:
 :::formule Foyers et vergence
 - $F$ : foyer image, $F'$ : foyer objet, $OF = OF' = f$.
 - $$
-V = \frac{1}{f} \quad (f \text{ en m, } V \text{ en dioptries})
-$$
+  V = \frac{1}{f} \quad (f \text{ en m, } V \text{ en dioptries})
+  $$
 - $f = +0{,}20\ \mathrm{m}$ → $V = +5\ \mathrm{D}$ ; $f = -0{,}25\ \mathrm{m}$ → $V = -4\ \mathrm{D}$.
 :::
 

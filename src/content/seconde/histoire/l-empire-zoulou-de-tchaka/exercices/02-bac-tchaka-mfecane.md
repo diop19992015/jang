@@ -1,9 +1,8 @@
 ---
-titre: "BAC — L’empire zoulou de Tchaka : analyse de documents"
+titre: "Sujet type BAC — L’empire zoulou de Tchaka : analyse de documents"
 description: Sujet d’examen — analyse de documents sur Tchaka et la Mfecane.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifie la nature, l’auteur et la date de chaque document avant de le commenter.
   - Le mot « Mfecane » doit être expliqué avec le mot « recomposition ».
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** « Tchaka défendait à ses guerriers de fuir ; il leur donna des armes courtes pour combattre de près, et il les rangea par bandes d’âge, sous chefs de bandes. » (D’après un récit de voyageur du XIXe siècle.)
 

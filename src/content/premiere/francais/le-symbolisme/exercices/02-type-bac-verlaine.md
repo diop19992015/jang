@@ -2,7 +2,6 @@
 titre: Type BAC — Commentaire d’un poème de Verlaine
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Commencez par nommer le mouvement et sa règle principale : la musique.
   - Analysez les sons AVANT les images, puis montrez qu’ils produisent le même effet.

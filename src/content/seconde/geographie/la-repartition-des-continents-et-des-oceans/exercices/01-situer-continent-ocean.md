@@ -2,7 +2,6 @@
 titre: "Situer continents, océans et mers sur le planisphère"
 difficulte: 1
 type: entrainement
-annee: 2024
 indices:
   - Donne toujours la position par rapport à un repère (« au sud de… », « à l’est de… »).
   - Retiens les deux chiffres : 29 % de terres, 71 % d’eau.

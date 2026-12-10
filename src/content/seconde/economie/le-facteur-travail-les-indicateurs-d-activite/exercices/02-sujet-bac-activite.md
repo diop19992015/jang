@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Indicateurs d’activité du facteur travail
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Découpe les populations avant tout calcul (hiérarchie totale ⊃ 15+ ⊃ active).
   - Taux de chômage : dénominateur = population active. Les autres : 15 ans et plus.

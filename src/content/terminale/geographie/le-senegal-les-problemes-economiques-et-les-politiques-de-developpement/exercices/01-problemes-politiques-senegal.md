@@ -48,4 +48,4 @@ Le Sénégal a une économie primaire lorsqu’il exporte surtout des **produits
 
 **4. Le Sénégal est-il émergent ?**
 
-Le Sénégal n’est pas encore un pays émergent : son **PIB d’environ 30 milliards $** et son **PIB/habitant d’environ 1 700 $** restent bien inférieurs à ceux des grandes puissances émergentes. Mais il est **sur la trajectoire de l’émergence** : croissance de 5 à 7 % par an, pétrole et gaz en production, grands chantiers et intégration régionale (CEDEAO). Tout dépendra de sa capacité à transformer ses ressources et à employer ses jeunes.
+Le Sénégal n’est pas encore un pays émergent : son **PIB d’environ 30 milliards \$** et son **PIB/habitant d’environ 1 700 \$** restent bien inférieurs à ceux des grandes puissances émergentes. Mais il est **sur la trajectoire de l’émergence** : croissance de 5 à 7 % par an, pétrole et gaz en production, grands chantiers et intégration régionale (CEDEAO). Tout dépendra de sa capacité à transformer ses ressources et à employer ses jeunes.

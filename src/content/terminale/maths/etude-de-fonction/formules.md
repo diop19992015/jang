@@ -23,7 +23,7 @@ $$
 :::
 
 :::remarque Exemples
-$x^2$, $|x|$, $\cos x$ : **paires**. $x$, $x^3$, $\sin x$ : **impaaires**. $\dfrac{x}{1+x^2}$ : impaire. $\dfrac{1}{x-1}$ : ni paire ni impaire ($D_f$ non symétrique).
+$x^2$, $|x|$, $\cos x$ : **paires**. $x$, $x^3$, $\sin x$ : **impaires**. $\dfrac{x}{1+x^2}$ : impaire. $\dfrac{1}{x-1}$ : ni paire ni impaire ($D_f$ non symétrique).
 :::
 
 ## Limites et asymptotes

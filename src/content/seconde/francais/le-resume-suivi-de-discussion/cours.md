@@ -35,6 +35,8 @@ $$
 $$
 Exemple : texte de 800 mots → résumé d’environ **200 mots**. Compte les mots de ton brouillon : c’est le seul moyen d’être sûr.
 
+:::
+
 :::methode Résumer en cinq gestes
 1. **Lire deux fois** le texte : repérer la thèse, les arguments, les exemples, la conclusion.
 2. **Souligner les idées principales** et les relier (cause → conséquence).

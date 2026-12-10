@@ -34,7 +34,7 @@ demo: false
 :::
 
 :::formule Le Sénégal : les tirailleurs sénégalais
-**130 000 engagés** · combats en France (Verdun, Douaumont 1916, Chemin des Dames) · promesses d’égalité non tenues → **congrès des tirailleurs de 1921 (Dakar)** → revendications qui mènent à l’indépendance de **1960**.
+**130 000 engagés** · combats en France (Verdun, Douaumont 1916, Chemin des Dames) · promesses d’égalité non tenues → **congrès panafricain de 1919 (Paris)** → revendications qui mènent à l’indépendance de **1960**.
 :::
 
 ## Méthode express

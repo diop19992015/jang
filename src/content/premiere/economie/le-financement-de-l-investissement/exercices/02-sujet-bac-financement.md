@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Choisir le financement d’un investissement d’entreprise
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Calcule d’abord l’autofinancement : c’est toujours la première étape.
   - Compare les sources par le coût, le contrôle et la durée.

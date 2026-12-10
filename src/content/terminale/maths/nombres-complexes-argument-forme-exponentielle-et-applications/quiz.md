@@ -7,10 +7,10 @@ demo: false
 
 Quelle est la forme exponentielle du complexe $z = 2\left(\cos\dfrac{\pi}{3} + i\sin\dfrac{\pi}{3}\right)$ ?
 
-- [x] $z = 2\,e^{i\pi/3}$
 - [ ] $z = e^{i2\pi/3}$
 - [ ] $z = 2\,e^{i\pi/6}$
 - [ ] $z = 2\,e^{-i\pi/3}$
+- [x] $z = 2\,e^{i\pi/3}$
 
 > La forme exponentielle est $z = r\,e^{i\theta}$ avec $r$ le module ($2$) et $\theta$ l'argument ($\pi/3$). Le module reste en facteur, il ne disparaît pas, et l'argument est lu directement dans la forme trigonométrique.
 
@@ -18,8 +18,8 @@ Quelle est la forme exponentielle du complexe $z = 2\left(\cos\dfrac{\pi}{3} + i
 
 Que vaut $(1+i)^4$ ?
 
-- [ ] $4$
 - [x] $-4$
+- [ ] $4$
 - [ ] $4i$
 - [ ] $-4i$
 
@@ -29,8 +29,8 @@ Que vaut $(1+i)^4$ ?
 
 Quelles sont les solutions dans $\mathbb{C}$ de l'équation $z^2 - 2z + 4 = 0$ ?
 
-- [ ] $1 \pm i\sqrt{2}$
 - [x] $1 \pm i\sqrt{3}$
+- [ ] $1 \pm i\sqrt{2}$
 - [ ] $-1 \pm i\sqrt{3}$
 - [ ] $2 \pm i\sqrt{3}$
 

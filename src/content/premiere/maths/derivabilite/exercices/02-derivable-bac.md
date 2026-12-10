@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Nombre dérivé et étude d’un quotient
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Pour $f'(0)$ avec la définition, factorise $h$ dans $h^2 + 3h$.
   - Développe $f$ sous la forme $2 - \dfrac{3}{x + 2}$ avant de dériver : c’est plus simple.

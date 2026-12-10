@@ -135,13 +135,13 @@ Pour déduire un fait **passé**, on utilise **must / can’t / might + have + V
 | **should / ought to** | conseil, devoir moral | *You **should** revise every evening.* (Tu devrais réviser chaque soir.) |
 | **would** | politesse, habitude passée, résultat conditionnel | ***Would** you open the door?* (Ouvririez-vous la porte ?) |
 | **might as well** | « autant faire » | *We **might as well** take the bus.* (Autant prendre le bus.) |
-| **had better** | conseil urgent (meilleur que) | *You**’d better** hurry, the exam starts soon.* (Vaut mieux te presser.) |
+| **had better** | conseil urgent (meilleur que) | *You’d **better** hurry, the exam starts soon.* (Vaut mieux te presser.) |
 :::
 
 :::erreur Attention aux nuances
 1. *should* = conseil : *You **should** see a doctor.* (Tu ferais bien de voir un médecin.)
 2. *must* = obligation : *You **must** see a doctor before travelling.* (Tu dois…)
-3. *had better* s’emploie sans *to* et se contracte : *You**’d better** leave.*
+3. *had better* s’emploie sans *to* et se contracte : *You’d **better** leave.*
 :::
 
 ## Les modaux dans les transformations

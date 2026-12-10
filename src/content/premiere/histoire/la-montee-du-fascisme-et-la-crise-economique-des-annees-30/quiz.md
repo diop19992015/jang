@@ -7,8 +7,8 @@ demo: false
 
 Quel événement marque le début de la crise économique mondiale ?
 
-- [ ] L’entrée en guerre de l’Allemagne
 - [x] L’effondrement de la bourse de New York le 24 octobre 1929 (« jeudi noir »)
+- [ ] L’entrée en guerre de l’Allemagne
 - [ ] Le traité de Versailles
 - [ ] La création de la SDN
 
@@ -29,10 +29,10 @@ Quelles sont les causes profondes de la crise de 1929 ?
 
 Que fait le New Deal de Roosevelt à partir de 1933 ?
 
-- [x] Il fait intervenir l’État : emplois publics, régulation des banques, retraites
 - [ ] Il déclare la guerre à l’Allemagne
 - [ ] Il interdit toute intervention de l’État dans l’économie
 - [ ] Il réduit le chômage à zéro en un an
+- [x] Il fait intervenir l’État : emplois publics, régulation des banques, retraites
 
 > Le **New Deal** (1933) instaure l’**État-providence** américain : travaux publics (TVA), sauvetage des **banques**, assurance chômage et **retraites** (1935). Il atténue la crise sans la faire disparaître : le chômage reste élevé jusqu’en 1939.
 
@@ -40,9 +40,9 @@ Que fait le New Deal de Roosevelt à partir de 1933 ?
 
 Quelles sont les caractéristiques communes des régimes fascistes ?
 
-- [x] Parti unique, chef, propagande, terreur, militarisation, nationalisme
 - [ ] Démocratie parlementaire et liberté de la presse
 - [ ] Économie libérale sans intervention de l’État
 - [ ] Neutralité et pacifisme
+- [x] Parti unique, chef, propagande, terreur, militarisation, nationalisme
 
 > **Italie** (Mussolini, 1922) et **Allemagne** (Hitler, 1933) partagent le **parti unique**, le **chef** adulé, la **propagande**, la **terreur** (Gestapo, OVRA), la **militarisation** et le **nationalisme** — l’Allemagne y ajoute le racisme et l’antisémitisme.

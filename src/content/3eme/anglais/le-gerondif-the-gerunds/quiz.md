@@ -18,8 +18,8 @@ Complétez : *I enjoy ___ English every day.*
 
 Complétez : *She is interested in ___ mathematics.*
 
-- [ ] to study
 - [x] studying
+- [ ] to study
 - [ ] study
 - [ ] she studies
 
@@ -30,9 +30,9 @@ Complétez : *She is interested in ___ mathematics.*
 Dans « He stopped smoking last year », que signifie la phrase ?
 
 - [ ] Il s’est arrêté pour fumer.
-- [x] Il a arrêté de fumer.
 - [ ] Il a essayé de fumer.
 - [ ] Il a continué de fumer.
+- [x] Il a arrêté de fumer.
 
 > *stop + -ing* = **arrêter de faire** une action : *stopped smoking* = il a cessé de fumer. *He stopped **to** smoke* voudrait dire « il s’est arrêté **pour** fumer » (il a fait une pause).
 
@@ -42,7 +42,7 @@ Quelle phrase est correcte ?
 
 - [ ] It’s no use to cry.
 - [ ] How about to go to the beach?
-- [x] It’s worth reading this book.
 - [ ] I want passing the BFEM.
+- [x] It’s worth reading this book.
 
 > *it’s worth* est une expression qui réclame obligatoirement le gérondif : ***worth reading***. Les trois autres sont fautives : *it’s no use **crying***, *How about **going**?*, *I want **to pass** the BFEM* (verbe à infinitif).

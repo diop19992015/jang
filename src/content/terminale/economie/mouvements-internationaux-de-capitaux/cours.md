@@ -22,6 +22,8 @@ prerequis:
 :::remarque À quoi ça sert au BAC ?
 « Quels sont les effets des IDE sur un pays en développement ? » est un classique de la dissertation. Ce chapitre distingue les **formes** de capitaux (IDE, prêts, portefeuille), donne les **avantages** et les **risques** pour le pays hôte, et fournit des exemples concrets (usines chinoises, banques marocaines au Sénégal) pour illustrer une réponse qui sort du lot.
 
+:::
+
 ## Les formes de mouvements de capitaux
 
 :::definition Mouvements internationaux de capitaux
@@ -48,6 +50,8 @@ L'**IDE** est l'acquisition, par un agent non-résident, d'une **participation d
 
 C'est pourquoi les pays en développement privilégient les IDE : ce sont des **capitaux stables** (balance de base, Chapitre 8).
 
+:::
+
 ## Les sources et destinations des capitaux
 
 :::formule La cartographie des flux
@@ -69,8 +73,12 @@ $$
 
 Ces entrées financent le **déficit du compte courant** et alimentent les **réserves** de la BCEAO.
 
+:::
+
 :::remarque Une question régulière : d'où viennent les capitaux ?
 Les capitaux proviennent de l'**épargne** des pays créanciers : entreprises qui cherchent des débouchés, banques qui cherchent des placements, États qui prêtent (coopération), ménages qui placent. Le pays hôte les attire par son **marché**, sa **main-d'œuvre**, ses **ressources** et son **climat des affaires**.
+
+:::
 
 ## Les effets des IDE sur le pays hôte
 
@@ -107,6 +115,8 @@ Les capitaux proviennent de l'**épargne** des pays créanciers : entreprises qu
 
 :::exemple Le cas du Sénégal
 Les IDE chinois et marocains ont permis de financer des infrastructures et des usines, créant des emplois et diffusant des techniques ; en contrepartie, une partie des profits repart vers l'étranger et certaines filières dépendent de commandes étrangères. L'enjeu sénégalais : négocier un **contenu local** (sous-traitance, formation, transfert de technologie) pour que l'investissement profite durablement à l'économie.
+
+:::
 
 ## La fuite des capitaux et la volatilité
 

@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Solution aqueuse acide
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Distingue toujours le gaz HCl (chlorure d'hydrogène) de sa solution (acide chlorhydrique).
   - Écrivons la dissolution avec H2O à gauche et H3O+ à droite ; vérifie charges et atomes.

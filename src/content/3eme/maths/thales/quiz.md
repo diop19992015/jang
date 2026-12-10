@@ -8,8 +8,8 @@ demo: false
 Dans la configuration de Thalès, si $(MN) \parallel (BC)$ avec $M \in [AB]$ et $N \in [AC]$, quelle égalité est correcte ?
 
 - [ ] $\dfrac{AM}{MB} = \dfrac{AN}{AC}$
-- [x] $\dfrac{AM}{AB} = \dfrac{AN}{AC}$
 - [ ] $\dfrac{AM}{AN} = \dfrac{AB}{AC}$
+- [x] $\dfrac{AM}{AB} = \dfrac{AN}{AC}$
 - [ ] $\dfrac{AM}{BC} = \dfrac{MN}{AB}$
 
 > Le théorème de Thalès donne $\dfrac{AM}{AB} = \dfrac{AN}{AC} = \dfrac{MN}{BC}$. Les rapports partent toujours du point d'intersection $A$.
@@ -20,8 +20,8 @@ Un triangle $ABC$ a $AB=6$ cm et $AC=9$ cm. $M \in [AB]$ tel que $AM=2$ cm, et $
 
 - [ ] $2$ cm
 - [ ] $2{,}5$ cm
-- [x] $3$ cm
 - [ ] $4{,}5$ cm
+- [x] $3$ cm
 
 > On écrit $\dfrac{AM}{AB}=\dfrac{AN}{AC}$, soit $\dfrac{2}{6}=\dfrac{AN}{9}$. Donc $AN=\dfrac{2\times 9}{6}=3$ cm.
 
@@ -40,8 +40,8 @@ On agrandit un carré de côté $4$ cm avec un coefficient $k=2$. Quelle est l'a
 
 Dans une figure où $M \in [AB]$, $N \in [AC]$, on a $AM=3$ cm, $MB=6$ cm, $AN=4$ cm et $AC=12$ cm. Que peut-on conclure ?
 
-- [ ] $(MN)$ est parallèle à $(BC)$, car $AM=AN$
 - [x] $(MN)$ est parallèle à $(BC)$, d'après la réciproque de Thalès
+- [ ] $(MN)$ est parallèle à $(BC)$, car $AM=AN$
 - [ ] $(MN)$ n'est pas parallèle à $(BC)$, car $AM \neq AN$
 - [ ] On ne peut rien conclure sans connaître $MN$
 

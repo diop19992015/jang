@@ -2,7 +2,6 @@
 titre: Type BFEM — Missions, explorations et conquêtes de l’Afrique
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Repère d’abord les dates et les noms propres des documents.
   - Pour la question de cours, réponds en trois parties : causes, action des explorateurs, lien avec la colonisation.

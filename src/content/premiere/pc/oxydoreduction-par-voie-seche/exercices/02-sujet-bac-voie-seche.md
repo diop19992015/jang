@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Nombres d’oxydation, métallurgie et corrosion
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Partie A : pose l’inconnue, applique SOMR = charge, compare avant/après.
   - Partie B : méthode d’extraction justifiée par l’échelle de réactivité.
@@ -11,7 +10,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC scientifique, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** « Le permanganate de potassium est utilisé comme oxydant en chimie analytique ; le bichromate de potassium, lui, contient du chrome à l’état d’oxydation +6 et sert d’oxydant dans de nombreux dosages. » (D’après un manuel de chimie.)
 

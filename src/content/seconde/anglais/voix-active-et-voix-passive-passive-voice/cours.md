@@ -54,6 +54,8 @@ $$
 $$
 Exemple avec *write* : *is written, was written, has been written, will be written, can be written.*
 
+:::
+
 :::methode Transformer en trois gestes
 1. **Repérer le COD** de l’actif : il devient le **sujet** du passif.
 2. **Conjuguer BE** au même temps que le verbe actif.
@@ -84,6 +86,8 @@ $$
 
 :::remarque Quel passif choisir ?
 Les deux sont corrects. Le premier met la **chose** en avant, le second la **personne** : dans un contexte humain, on préfère souvent le passif 2 (*The pupils were given…*), plus naturel en anglais.
+
+:::
 
 :::exemple Les verbes les plus fréquents au BAC
 | Verbe | Actif | Passif 1 (chose) | Passif 2 (personne) |

@@ -8,8 +8,8 @@ demo: false
 En quelle année et par quel traité l’UEMOA a-t-elle été créée ?
 
 - [ ] 1960, par le traité de Ouagadougou
-- [x] 1994, par le traité de Dakar, après la dévaluation du franc CFA
 - [ ] 1975, par le traité de Lagos
+- [x] 1994, par le traité de Dakar, après la dévaluation du franc CFA
 - [ ] 2000, par l’adoption du marché unique
 
 > L’UEMOA est née le **10 janvier 1994** à Dakar, dans le contexte de la **dévaluation de 50 % du franc CFA** du 12 janvier 1994. Le traité de Lagos (1975) fonde la CEDEAO.
@@ -18,8 +18,8 @@ En quelle année et par quel traité l’UEMOA a-t-elle été créée ?
 
 Quels sont les quatre organes de l’UEMOA et leur rôle ?
 
-- [x] Conseil des ministres (décide), Commission (exécute), BCEAO (monnaie), Cour de justice (juge)
 - [ ] Assemblée nationale (vote), Président (gouverne), Armée (protège), Police (contrôle)
+- [x] Conseil des ministres (décide), Commission (exécute), BCEAO (monnaie), Cour de justice (juge)
 - [ ] FMI (prête), Banque mondiale (aide), OMC (libéralise), ONU (arbitre)
 - [ ] Parlement (décide), Gouvernement (exécute), Banque (investit), Police (contrôle)
 
@@ -30,9 +30,9 @@ Quels sont les quatre organes de l’UEMOA et leur rôle ?
 Quelles sont les principales réalisations de l’UEMOA ?
 
 - [ ] Libre circulation des armes, monnaie unique dollar, traité de libre-échange avec la Chine
-- [x] Libre circulation des biens et des personnes, droit OHADA, plans d’ajustement structurel et convergence macroéconomique
 - [ ] Création d’une armée commune, suppression de tous les impôts, visa unique
 - [ ] Abandon du franc CFA et adoption de l’euro
+- [x] Libre circulation des biens et des personnes, droit OHADA, plans d’ajustement structurel et convergence macroéconomique
 
 > L’Union a supprimé les droits de douane internes, adopté un **tarif extérieur commun** (2000), ouvert la **circulation des personnes**, s’appuie sur le **droit OHADA** (actes uniformes depuis 1993) et a encadré les économies par des **plans d’ajustement structurel** puis des critères de convergence (inflation ≤ 3 %, déficit ≤ 3 % du PIB, dette ≤ 70 % du PIB).
 

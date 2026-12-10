@@ -3,7 +3,6 @@ titre: "Sujet type BAC — Trigonométrie"
 description: Sujet d’examen — formules d’addition, duplication, équations et inéquations trigonométriques.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Décompose les angles non usuels en somme ou différence d'angles remarquables.
   - Choisis la forme de $\cos 2a$ qui utilise directement la donnée de l'énoncé.

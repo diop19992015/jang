@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Structure de la matière et quantité de matière
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifie d'abord chaque espèce : neutre (atome/molécule) ou chargée (ion).
   - Covalente = partage ; octet 8 (H : 2) ; compte les doublets libres.

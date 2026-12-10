@@ -229,13 +229,13 @@ $$
 **4. Équivalence des congruences.** — **0,5 pt**
 
 $$
-y \equiv 7x + 5\,[26] \;\\Longleftrightarrow\\; 15y \equiv 105x + 75\,[26]
+y \equiv 7x + 5\,[26] \;\Longleftrightarrow\; 15y \equiv 105x + 75\,[26]
 $$
 
 Or $105 \equiv 1\,[26]$ et $75 \equiv -3\,[26]$, donc :
 
 $$
-y \equiv 7x + 5\,[26] \;\\Longleftrightarrow\\; 15y \equiv x - 3\,[26] \;\\Longleftrightarrow\\; \boxed{x \equiv 15y + 3\,[26]}
+y \equiv 7x + 5\,[26] \;\Longleftrightarrow\; 15y \equiv x - 3\,[26] \;\Longleftrightarrow\; \boxed{x \equiv 15y + 3\,[26]}
 $$
 
 *(15 est bien l'inverse de 7 modulo 26, car $7 \times 15 = 105 = 4 \times 26 + 1$.)*
@@ -339,7 +339,7 @@ $$
 « Être sûr à au moins 99 % » signifie que la probabilité est supérieure ou égale à 0,99 :
 
 $$
-p_n \geqslant 0{,}99 \;\\Longleftrightarrow\\; \left(\frac{47}{90}\right)^{n} \leqslant 0{,}01 \;\\Longleftrightarrow\\; n \geqslant \frac{\ln 0{,}01}{\ln \frac{47}{90}} \simeq 7{,}09
+p_n \geqslant 0{,}99 \;\Longleftrightarrow\; \left(\frac{47}{90}\right)^{n} \leqslant 0{,}01 \;\Longleftrightarrow\; n \geqslant \frac{\ln 0{,}01}{\ln \frac{47}{90}} \simeq 7{,}09
 $$
 
 La plus petite valeur de $n$ est donc :
@@ -371,7 +371,7 @@ $$
 **1. a) L'hyperbole $\mathcal{H}$.** — **0,25 pt + 0,25 pt**
 
 $$
-x^{2} - 2x - 4y^{2} = 0 \;\\Longleftrightarrow\\; (x - 1)^{2} - 4y^{2} = 1 \;\\Longleftrightarrow\\; \frac{(x - 1)^{2}}{1^{2}} - \frac{y^{2}}{\left(\frac{1}{2}\right)^{2}} = 1
+x^{2} - 2x - 4y^{2} = 0 \;\Longleftrightarrow\; (x - 1)^{2} - 4y^{2} = 1 \;\Longleftrightarrow\; \frac{(x - 1)^{2}}{1^{2}} - \frac{y^{2}}{\left(\frac{1}{2}\right)^{2}} = 1
 $$
 
 La courbe $\mathcal{H}$ est l'hyperbole de centre $\boxed{\Omega(1\,;\,0)}$ et d'excentricité :
@@ -463,7 +463,7 @@ $$
 Dans le repère $(O\,;\,\vec{u},\,\vec{v})$ :
 
 $$
-X^{2} - X - 4Y^{2} = 0 \;\\Longleftrightarrow\\; \left(X - \frac{1}{2}\right)^{2} - 4Y^{2} = \frac{1}{4} \;\\Longleftrightarrow\\; \frac{\left(X - \frac{1}{2}\right)^{2}}{\left(\frac{1}{2}\right)^{2}} - \frac{Y^{2}}{\left(\frac{1}{4}\right)^{2}} = 1
+X^{2} - X - 4Y^{2} = 0 \;\Longleftrightarrow\; \left(X - \frac{1}{2}\right)^{2} - 4Y^{2} = \frac{1}{4} \;\Longleftrightarrow\; \frac{\left(X - \frac{1}{2}\right)^{2}}{\left(\frac{1}{2}\right)^{2}} - \frac{Y^{2}}{\left(\frac{1}{4}\right)^{2}} = 1
 $$
 
 C'est bien une hyperbole. Dans le repère $(O\,;\,\vec{u},\,\vec{v})$ :
@@ -599,13 +599,13 @@ Cette limite représente l'aire du domaine non borné délimité par $(C_1)$, l'
 - Cas où $n$ est impair :
 
 $$
-\lim_{x \to -\infty} (2 + x)^{n} = -\infty \quad \text{et} \quad \lim_{x \to -\infty} e^{-x} = +\infty \;\\Longrightarrow\\; \lim_{x \to -\infty} f_n(x) = -\infty
+\lim_{x \to -\infty} (2 + x)^{n} = -\infty \quad \text{et} \quad \lim_{x \to -\infty} e^{-x} = +\infty \;\Longrightarrow\; \lim_{x \to -\infty} f_n(x) = -\infty
 $$
 
 - Cas où $n$ est pair :
 
 $$
-\lim_{x \to -\infty} (2 + x)^{n} = +\infty \quad \text{et} \quad \lim_{x \to -\infty} e^{-x} = +\infty \;\\Longrightarrow\\; \lim_{x \to -\infty} f_n(x) = +\infty
+\lim_{x \to -\infty} (2 + x)^{n} = +\infty \quad \text{et} \quad \lim_{x \to -\infty} e^{-x} = +\infty \;\Longrightarrow\; \lim_{x \to -\infty} f_n(x) = +\infty
 $$
 
 — **0,25 pt**
@@ -699,7 +699,7 @@ $$
 En prenant $x = n - 1$ :
 
 $$
-\frac{f_{n+1}(n - 1)}{f_n(n - 1)} = \frac{2 + n - 1}{n + 1} = 1 \;\\Longrightarrow\\; f_{n+1}(n - 1) = f_n(n - 1)
+\frac{f_{n+1}(n - 1)}{f_n(n - 1)} = \frac{2 + n - 1}{n + 1} = 1 \;\Longrightarrow\; f_{n+1}(n - 1) = f_n(n - 1)
 $$
 
 Or $y_{n+1} = f_{n+1}((n + 1) - 2) = f_{n+1}(n - 1)$, donc :

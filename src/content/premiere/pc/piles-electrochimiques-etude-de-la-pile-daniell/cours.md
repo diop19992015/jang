@@ -57,19 +57,19 @@ Elle est constituée de deux **demi-piles** reliées par un **pont salin**.
 :::formule Les deux demi-piles
 | Demi-pile | Électrode | Réaction | Remarque |
 | --- | --- | --- | --- |
-| Zinc | lame de $\\mathrm{Zn}$ (anode, $−$) | $\\mathrm{Zn \\rightarrow Zn^{2+} + 2\\ e^-}$ | oxydation, le Zn se dissout |
-| Cuivre | lame de $\\mathrm{Cu}$ (cathode, $+$) | $\\mathrm{Cu^{2+} + 2\\ e^- \\rightarrow Cu}$ | réduction, dépôt de Cu |
+| Zinc | lame de $\mathrm{Zn}$ (anode, $−$) | $\mathrm{Zn \rightarrow Zn^{2+} + 2\\ e^-}$ | oxydation, le Zn se dissout |
+| Cuivre | lame de $\mathrm{Cu}$ (cathode, $+$) | $\mathrm{Cu^{2+} + 2\\ e^- \rightarrow Cu}$ | réduction, dépôt de Cu |
 :::
 
 :::methode Décrire la pile Daniell en 4 phrases
-1. **Anode (−)** : la lame de zinc s’oxyde, $\\mathrm{Zn \\rightarrow Zn^{2+} + 2e^-}$ : les ions $\\mathrm{Zn^{2+}}$ passent dans la solution, les électrons partent dans le fil.
-2. **Circuit extérieur** : les électrons circulent du zinc vers le cuivre : un voltmètre placé en dérivation mesure $\\mathcal{E} = 1{,}10\\ \\mathrm{V}$.
-3. **Cathode (+)** : l’ion $\\mathrm{Cu^{2+}}$ de la solution capte les électrons et se dépose sur la lame : $\\mathrm{Cu^{2+} + 2e^- \\rightarrow Cu}$.
-4. **Fermeture ionique** : le pont salin laisse circuler les ions ($\\mathrm{NO_3^-}$ vers l’anode, $\\mathrm{K^+}$ vers la cathode) pour compenser l’excès de charge : le circuit est fermé.
+1. **Anode (−)** : la lame de zinc s’oxyde, $\mathrm{Zn \rightarrow Zn^{2+} + 2e^-}$ : les ions $\mathrm{Zn^{2+}}$ passent dans la solution, les électrons partent dans le fil.
+2. **Circuit extérieur** : les électrons circulent du zinc vers le cuivre : un voltmètre placé en dérivation mesure $\mathcal{E} = 1{,}10\ \mathrm{V}$.
+3. **Cathode (+)** : l’ion $\mathrm{Cu^{2+}}$ de la solution capte les électrons et se dépose sur la lame : $\mathrm{Cu^{2+} + 2e^- \rightarrow Cu}$.
+4. **Fermeture ionique** : le pont salin laisse circuler les ions ($\mathrm{NO_3^-}$ vers l’anode, $\mathrm{K^+}$ vers la cathode) pour compenser l’excès de charge : le circuit est fermé.
 :::
 
 :::remarque Remarque : le bilan matière
-Au fil du temps, la lame de zinc **se dégrade** (elle se dissout) et la lame de cuivre **gagne en masse** (dépôt de cuivre). La solution de $\\mathrm{ZnSO_4}$ s’enrichit en $\\mathrm{Zn^{2+}}$ et la solution de $\\mathrm{CuSO_4}$ se décolorate (les ions bleus $\\mathrm{Cu^{2+}}$ sont consommés).
+Au fil du temps, la lame de zinc **se dégrade** (elle se dissout) et la lame de cuivre **gagne en masse** (dépôt de cuivre). La solution de $\mathrm{ZnSO_4}$ s’enrichit en $\mathrm{Zn^{2+}}$ et la solution de $\mathrm{CuSO_4}$ se décolorate (les ions bleus $\mathrm{Cu^{2+}}$ sont consommés).
 :::
 
 :::exemple Voltage mesuré
@@ -85,12 +85,12 @@ C’est la différence de potentiel mesurée au bornes d’un voltmètre à trè
 ## Le pont salin
 
 :::definition Pont salin
-Le **pont salin** est un tube en U contenant une solution concentrée d’électrolyte (généralement $\\mathrm{KNO_3}$ ou $\\mathrm{NaCl}$) saturée en gélatine, qui relie les deux demi-solutions.
+Le **pont salin** est un tube en U contenant une solution concentrée d’électrolyte (généralement $\mathrm{KNO_3}$ ou $\mathrm{NaCl}$) saturée en gélatine, qui relie les deux demi-solutions.
 :::
 
 :::methode À quoi sert le pont salin ?
 1. **Fermer le circuit** : le courant ne peut pas circuler dans le fil si les solutions ne sont pas reliées ioniquement.
-2. **Maintenir l’électroneutralité** : à l’anode, l’accumulation de $\\mathrm{Zn^{2+}}$ est compensée par l’arrivée d’anions ($\\mathrm{NO_3^-}$) ; à la cathode, la perte de $\\mathrm{Cu^{2+}}$ est compensée par l’arrivée de cations ($\\mathrm{K^+}$).
+2. **Maintenir l’électroneutralité** : à l’anode, l’accumulation de $\mathrm{Zn^{2+}}$ est compensée par l’arrivée d’anions ($\mathrm{NO_3^-}$) ; à la cathode, la perte de $\mathrm{Cu^{2+}}$ est compensée par l’arrivée de cations ($\mathrm{K^+}$).
 3. **Éviter le mélange rapide** des deux solutions (diffusion limitée).
 :::
 
@@ -114,7 +114,7 @@ Pour la pile Daniell : le zinc est la borne **négative**, le cuivre la borne **
 1. Écrire les deux demi-équations possibles.
 2. Identifier l’espèce qui **s’oxyde** (perd des électrons) : c’est l’**anode (−)**.
 3. Identifier l’espèce qui se **réduit** (gagne les électrons) : c’est la **cathode (+)**.
-4. Relier les deux électrodes par un voltmètre : l’aiguille donne le sens, la valeur donne $\\mathcal{E}$.
+4. Relier les deux électrodes par un voltmètre : l’aiguille donne le sens, la valeur donne $\mathcal{E}$.
 :::
 
 :::formule Force électromotrice et réaction spontanée
@@ -124,11 +124,11 @@ $$
 \mathcal{E} > 0 \quad (\text{ou } \Delta G < 0)
 $$
 
-Pour la pile Daniell : $\\mathcal{E} = 1{,}10\\ \\mathrm{V} > 0$ : la réaction $\\mathrm{Zn + Cu^{2+} \\rightarrow Zn^{2+} + Cu}$ est spontanée.
+Pour la pile Daniell : $\mathcal{E} = 1{,}10\ \mathrm{V} > 0$ : la réaction $\mathrm{Zn + Cu^{2+} \rightarrow Zn^{2+} + Cu}$ est spontanée.
 :::
 
-:::remarque Ce qui détermine $\\mathcal{E}$
-La valeur de $\\mathcal{E}$ dépend de la **nature des deux couples** (réactivité des couples redox, chapitre suivant) et, dans une moindre mesure, des concentrations. Elle ne dépend **pas** de la taille des électrodes : doubler la lame ne change pas la tension mesurée.
+:::remarque Ce qui détermine $\mathcal{E}$
+La valeur de $\mathcal{E}$ dépend de la **nature des deux couples** (réactivité des couples redox, chapitre suivant) et, dans une moindre mesure, des concentrations. Elle ne dépend **pas** de la taille des électrodes : doubler la lame ne change pas la tension mesurée.
 :::
 
 ## Piles usuelles
@@ -136,11 +136,11 @@ La valeur de $\\mathcal{E}$ dépend de la **nature des deux couples** (réactivi
 :::formule Les piles du quotidien (à connaître)
 | Pile | Réaction globale | Tension |
 | --- | --- | --- |
-| Daniell (modèle) | $\\mathrm{Zn + Cu^{2+} \\rightarrow Zn^{2+} + Cu}$ | $1{,}10\\ \\mathrm{V}$ |
-| Pile Leclanché (pile « salée ») | $\\mathrm{Zn + 2MnO_2 + 2NH_4^+ \\rightarrow Zn^{2+} + Mn_2O_3 + 2NH_3 + H_2O}$ | $1{,}5\\ \\mathrm{V}$ |
-| Pile alcaline | même principe, électrolyte basique | $1{,}5\\ \\mathrm{V}$ |
-| Pile bouton (oxyde d’argent) | $\\mathrm{Zn + Ag_2O \\rightarrow ZnO + 2Ag}$ | $1{,}5\\ \\mathrm{V}$ |
-| Accumulateur (batterie plomb-acide) | $\\mathrm{Pb + PbO_2 + 2H_2SO_4 \\rightarrow 2PbSO_4 + 2H_2O}$ | $2{,}1\\ \\mathrm{V}$ par élément |
+| Daniell (modèle) | $\mathrm{Zn + Cu^{2+} \rightarrow Zn^{2+} + Cu}$ | $1{,}10\ \mathrm{V}$ |
+| Pile Leclanché (pile « salée ») | $\mathrm{Zn + 2MnO_2 + 2NH_4^+ \rightarrow Zn^{2+} + Mn_2O_3 + 2NH_3 + H_2O}$ | $1{,}5\ \mathrm{V}$ |
+| Pile alcaline | même principe, électrolyte basique | $1{,}5\ \mathrm{V}$ |
+| Pile bouton (oxyde d’argent) | $\mathrm{Zn + Ag_2O \rightarrow ZnO + 2Ag}$ | $1{,}5\ \mathrm{V}$ |
+| Accumulateur (batterie plomb-acide) | $\mathrm{Pb + PbO_2 + 2H_2SO_4 \rightarrow 2PbSO_4 + 2H_2O}$ | $2{,}1\ \mathrm{V}$ par élément |
 :::
 
 :::remarque Piles et accumulateurs au Sénégal
@@ -155,7 +155,7 @@ Une pile **consomme** une réaction chimique spontanée pour **produire** du cou
 
 - Une pile convertit l’**énergie chimique** en **énergie électrique** grâce à un redox séparé.
 - **Anode (−) = oxydation** ; **cathode (+) = réduction** ; électrons de − vers + dans le circuit extérieur.
-- Pile Daniell : $\\mathrm{Zn \\rightarrow Zn^{2+} + 2e^-}$ (anode) et $\\mathrm{Cu^{2+} + 2e^- \\rightarrow Cu}$ (cathode) ; $\\mathcal{E} = 1{,}10\\ \\mathrm{V}$.
+- Pile Daniell : $\mathrm{Zn \rightarrow Zn^{2+} + 2e^-}$ (anode) et $\mathrm{Cu^{2+} + 2e^- \rightarrow Cu}$ (cathode) ; $\mathcal{E} = 1{,}10\ \mathrm{V}$.
 - Le **pont salin** ferme le circuit par les **ions** et maintient l’électroneutralité.
 - Le zinc se dissout, le cuivre se dépose : bilan matière visible.
-- Piles usuelles : $1{,}5\\ \\mathrm{V}$ (Leclanché, alcaline), accumulateur rechargeable.
+- Piles usuelles : $1{,}5\ \mathrm{V}$ (Leclanché, alcaline), accumulateur rechargeable.

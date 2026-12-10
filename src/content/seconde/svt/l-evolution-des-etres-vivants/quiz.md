@@ -18,8 +18,8 @@ Combien de cavités a le cœur d’un mammifère ?
 
 Quel mécanisme défend Darwin ?
 
-- [ ] La transmission des caractères acquis par l’usage
 - [x] La sélection naturelle de la variation préexistante
+- [ ] La transmission des caractères acquis par l’usage
 - [ ] La création de variations par le besoin
 - [ ] L’usage et le disusage des organes
 
@@ -29,8 +29,8 @@ Quel mécanisme défend Darwin ?
 
 Selon Lamarck, comment le cou de la girafe s’est-il allongé ?
 
-- [x] Par l’effort constant pour atteindre les feuilles hautes, puis transmission
 - [ ] Par sélection des girafes à long cou
+- [x] Par l’effort constant pour atteindre les feuilles hautes, puis transmission
 - [ ] Par mutation soudaine
 - [ ] Il est toujours resté court
 
@@ -41,8 +41,8 @@ Selon Lamarck, comment le cou de la girafe s’est-il allongé ?
 Que dit la théorie synthétique de l’évolution ?
 
 - [ ] Le milieu crée les mutations dont l’organisme a besoin
-- [ ] L’évolution est due uniquement au hasard
 - [x] La variation génétique (mutations, brassage) subit la sélection naturelle sur le long terme
+- [ ] L’évolution est due uniquement au hasard
 - [ ] Les caractères acquis se transmettent
 
 > La théorie synthétique (néo-darwinisme) combine génétique et darwinisme : mutations et brassage créent la diversité, la sélection naturelle trie, et l’isolement des populations mène à de nouvelles espèces.

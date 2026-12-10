@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Analyse de la structure d’un écosystème
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Exploite chaque document : tableau, photographie, coupe.
   - Nomme les facteurs climatiques, édaphiques et biotiques avant d'analyser.

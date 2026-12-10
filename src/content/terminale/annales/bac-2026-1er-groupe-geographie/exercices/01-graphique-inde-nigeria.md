@@ -71,8 +71,8 @@ $$
 ### Étape 2 — interprétation (4 points)
 
 - **Décrire** : l'Inde croît de 9,1 % en 2021 puis 8,2 % en 2023 (léger ralentissement, niveau élevé) ; le Nigeria passe de 3,6 % à 2,9 % (créissance faible et décroissante).
-- **Comparer** : la croissance indienne est **presque trois fois** celle du Nigeria en 2023 ; l'Inde dégage un excédent commercial qui augmente (+56,7 → +106,5 Mds $) alors que le déficit nigérian se creuse (−32,3 → −36,4 Mds $).
-- **Expliquer avec le document 2** : l'Inde combine un **dividende démographique** (plus de 60 % de moins de 25 ans), un marché intérieur immense et des recettes de services informatiques et de la diaspora → exportations de services et devises. Le Nigeria dépend du pétrole : ses exportations (52,7 Mds $) ne couvrent pas ses importations (89,1 Mds $), ce qui révèle une **économie extravertie et peu diversifiée**.
+- **Comparer** : la croissance indienne est **presque trois fois** celle du Nigeria en 2023 ; l'Inde dégage un excédent commercial qui augmente (+56,7 → +106,5 Mds \$) alors que le déficit nigérian se creuse (−32,3 → −36,4 Mds \$).
+- **Expliquer avec le document 2** : l'Inde combine un **dividende démographique** (plus de 60 % de moins de 25 ans), un marché intérieur immense et des recettes de services informatiques et de la diaspora → exportations de services et devises. Le Nigeria dépend du pétrole : ses exportations (52,7 Mds \$) ne couvrent pas ses importations (89,1 Mds \$), ce qui révèle une **économie extravertie et peu diversifiée**.
 - **Conclure** : démographie jeune et diversification = leviers ; dépendance aux seuls hydrocarbures = faiblesse — le même enseignement que le sujet 2026 sur la Chine et les États-Unis.
 
 **Barème** : description 1 · comparaison 1 · explication 1 · conclusion 1 → **4 pts**.

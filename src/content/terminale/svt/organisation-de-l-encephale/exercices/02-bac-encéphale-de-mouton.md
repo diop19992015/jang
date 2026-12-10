@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Étude d’un encéphale de mouton
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Commencez par identifier le repère le plus facile : le bulbe rachidien.
   - Une lésion fait disparaître une fonction : la zone est nécessaire.

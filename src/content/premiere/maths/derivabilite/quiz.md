@@ -7,8 +7,8 @@ demo: false
 
 Que vaut la limite $\lim_{h \to 0} \dfrac{(2 + h)^2 - 4}{h}$ ?
 
-- [ ] $0$
 - [x] $4$
+- [ ] $0$
 - [ ] $2$
 - [ ] La limite n’existe pas
 
@@ -40,9 +40,9 @@ Que vaut la dérivée de $f(x) = (x + 1)(x - 3)$ calculée avec la formule du pr
 
 $f(x) = \dfrac{1}{x}$. Que peut-on dire de $f$ en $x = 0$ ?
 
-- [x] $f$ n’est pas définie en $0$ : elle n’est pas dérivable en $0$
 - [ ] $f'(0) = 0$
 - [ ] $f'(0) = -1$
+- [x] $f$ n’est pas définie en $0$ : elle n’est pas dérivable en $0$
 - [ ] $f$ est dérivable en $0$ avec $f'(0) = +\infty$
 
 > Le domaine de $f$ est $\mathbb{R}^*$ : $0$ n’en fait pas partie. Une fonction n’est dérivable en un point que si elle y est d’abord définie : ici, $f$ n’est tout simplement pas définie en $0$.

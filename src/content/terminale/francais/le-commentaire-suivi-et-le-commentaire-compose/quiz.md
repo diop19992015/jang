@@ -8,9 +8,9 @@ demo: false
 Quelle est la différence entre commentaire suivi et commentaire composé ?
 
 - [ ] Le commentaire suivi ne comporte aucune citation
-- [x] Le commentaire suivi analyse le texte en séquences, dans son ordre ; le commentaire composé regroupe les observations en axes thématiques
 - [ ] Le commentaire composé ne traite jamais de la forme
 - [ ] Le commentaire suivi est réservé aux séries L, le composé à toutes les séries
+- [x] Le commentaire suivi analyse le texte en séquences, dans son ordre ; le commentaire composé regroupe les observations en axes thématiques
 
 > Le linéaire suit le texte phrase à phrase, avec des transitions ; le composé construit deux ou trois axes (ce que le texte dit → comment → pourquoi). La méthode d’analyse, elle, reste identique dans les deux cas.
 
@@ -18,8 +18,8 @@ Quelle est la différence entre commentaire suivi et commentaire composé ?
 
 Quelle est l’ordre correct des cinq temps de l’introduction de commentaire ?
 
-- [ ] Problématique → auteur → annonce de plan → extrait → amorce
 - [x] Amorce → situation du texte → énonciation rapide → problématique → annonce de plan
+- [ ] Problématique → auteur → annonce de plan → extrait → amorce
 - [ ] Annonce de plan → amorce → problématique → biographie → conclusion
 - [ ] Extrait → analyse des figures → problématique → amorce → annonce de plan
 
@@ -31,8 +31,8 @@ Un texte écrit en première personne, avec des images et une adresse au lecteur
 
 - [ ] Comique
 - [ ] Descriptif
-- [x] Lyrique
 - [ ] Épique
+- [x] Lyrique
 
 > La subjectivité (*je*), l’émotion et les images, souvent accompagnées d’une apostrophe, sont les marques du registre lyrique. Le narratif suppose un récit à la troisième personne, le descriptif un tableau sans émotion marquée, le comique un dispositif visant au rire.
 

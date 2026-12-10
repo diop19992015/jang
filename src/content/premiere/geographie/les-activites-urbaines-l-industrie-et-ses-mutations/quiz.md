@@ -18,9 +18,9 @@ Qu’est-ce qu’un critère de localisation industrielle ?
 
 Pourquoi l’industrie sénégalaise se concentre-t-elle autour de Dakar ?
 
-- [x] À cause du port, de la main-d’œuvre, des marchés et des capitaux
 - [ ] Parce qu’on y cultive du blé
 - [ ] Parce qu’elle y extrait du pétrole
+- [x] À cause du port, de la main-d’œuvre, des marchés et des capitaux
 - [ ] Parce que l’État y interdit l’agriculture
 
 > Le **port** (import/export), la **main-d’œuvre** nombreuse, les **banques** et les **marchés urbains** expliquent la concentration de l’ouest dakarois et de Thiès.
@@ -29,10 +29,10 @@ Pourquoi l’industrie sénégalaise se concentre-t-elle autour de Dakar ?
 
 Qu’est-ce que la délocalisation ?
 
-- [x] Le transfert de la production vers un pays à moindre coût
 - [ ] La fermeture définitive de toute usine
 - [ ] Le déplacement du chef d’entreprise
 - [ ] L’interdiction de produire
+- [x] Le transfert de la production vers un pays à moindre coût
 
 > La **délocalisation** déplace les étapes les moins rentables (textile, assemblage) vers des pays où la main-d’œuvre est moins chère : c’est une **mutation**, pas une disparition.
 
@@ -40,9 +40,9 @@ Qu’est-ce que la délocalisation ?
 
 Quel est un pôle industriel majeur du Sénégal ?
 
-- [x] Le pôle gazier de Taïba, près de Thiès
 - [ ] Le Delta du Nil
 - [ ] Le Corn Belt
+- [x] Le pôle gazier de Taïba, près de Thiès
 - [ ] Les pampas argentines
 
 > **Taïba** (région de Thiès) concentre les activités liées au **gaz offshore** : énergie et pétrochimie, à proximité des axes routiers et du marché dakarois.

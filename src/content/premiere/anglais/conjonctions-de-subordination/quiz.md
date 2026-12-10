@@ -19,9 +19,9 @@ Quelle phrase exprime correctement « tu échoueras sauf si tu révises » ?
 « ……… you hurry, you will miss the bus. » Quelle conjonction convient ?
 
 - [ ] Although
-- [x] Unless
 - [ ] Because
 - [ ] So that
+- [x] Unless
 
 > La phrase signifie « **sauf si** tu te dépêches » : condition négative → ***Unless***. *Although* exprimerait une concession (« bien que tu te dépêches »), *because* une cause, *so that* un but.
 
@@ -29,8 +29,8 @@ Quelle phrase exprime correctement « tu échoueras sauf si tu révises » ?
 
 Quelle phrase est correcte ?
 
-- [ ] Although he was tired, but he finished the work.
 - [x] Although he was tired, he finished the work.
+- [ ] Although he was tired, but he finished the work.
 - [ ] Because it was hot, so we opened the windows.
 - [ ] He finished the work, although but he was tired.
 
@@ -42,7 +42,7 @@ Quelle phrase est correcte ?
 
 - [ ] so as to
 - [ ] such that
-- [ ] so … that
 - [x] so that
+- [ ] so … that
 
 > Le but (« **pour que** tous les élèves puissent comprendre ») s’exprime avec ***so that*** + proposition complète (*all the pupils could understand*). *So as to* demande un infinitif (*so as to **understand***), *So… that* exprimerait une **conséquence constatée** (*He spoke **so** slowly **that** nobody understood*), et *such* se construit avec un nom (*such a slow speech*).

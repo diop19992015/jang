@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Dérivation, tangente et Rolle
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Sépare bien les questions : calcul par la définition, puis théorèmes, puis étude.
   - Écris toujours « f est dérivable donc continue » quand une question le demande.
@@ -135,11 +134,11 @@ $$
 
 Le signe de $g'(x)$ (produit de deux facteurs qui s'annulent en $0$ et $3$) :
 
-| $x$ | $-\infty$ | $0$ | $3$ | $+\infty$ |
-| --- | --- | --- | --- | --- |
-| $x$ | $-$ | $0$ | $+$ | $+$ |
-| $x - 3$ | $-$ | $-$ | $0$ | $+$ |
-| $g'(x)$ | $+$ | $0$ | $-$ | $0$ | $+$ |
+| $x$ | $-\infty$ |  | $0$ |  | $3$ |  | $+\infty$ |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| $x$ |  | $-$ | $0$ | $+$ |  | $+$ |  |
+| $x - 3$ |  | $-$ |  | $-$ | $0$ | $+$ |  |
+| $g'(x)$ |  | $+$ | $0$ | $-$ | $0$ | $+$ |  |
 
 - $g'(x) > 0$ sur $]-\infty\,;\,0[$ et $]3\,;\,+\infty[$ ;
 - $g'(x) = 0$ en $0$ et $3$ ;
@@ -147,9 +146,9 @@ Le signe de $g'(x)$ (produit de deux facteurs qui s'annulent en $0$ et $3$) :
 
 **6. Tableau de variations et nombre de solutions de $g(x) = 0$.**
 
-| $x$ | $-\infty$ | $0$ | $3$ | $+\infty$ |
-| --- | --- | --- | --- | --- |
-| $g'(x)$ | $+$ | $0$ | $-$ | $0$ | $+$ |
+| $x$ | $-\infty$ |  | $0$ |  | $3$ |  | $+\infty$ |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| $g'(x)$ |  | $+$ | $0$ | $-$ | $0$ | $+$ |  |
 | $g(x)$ | $-\infty$ | $\nearrow$ | $2$ | $\searrow$ | $-\frac{5}{2}$ | $\nearrow$ | $+\infty$ |
 
 Valeurs : $g(0) = 2$ et $g(3) = -\dfrac{5}{2}$ ; limites : $g(x) \to -\infty$ en $-\infty$ et $g(x) \to +\infty$ en $+\infty$ (degré impair, coefficient positif).

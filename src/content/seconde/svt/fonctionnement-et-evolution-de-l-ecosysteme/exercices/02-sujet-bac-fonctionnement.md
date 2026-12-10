@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Fonctionnement et évolution d’un écosystème
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Classe les facteurs avant de les exploiter.
   - Interprète le graphique en comparant les deux productivités.

@@ -61,10 +61,10 @@ $\dfrac{u_{n+1}}{u_n} = q$ **ne dépend pas de $n$** (et $u_n \neq 0$). Exemple 
 :::formule Théorème des géométriques
 | Raison $q$ | Comportement de $(u_n)$ |
 | --- | --- |
-| $\|q\| < 1$ | converge : $u_n \to 0$ |
+| $\vert q\vert < 1$ | converge : $u_n \to 0$ |
 | $q = -1$ | oscille entre $u_0$ et $-u_0$ : divergente |
 | $q = 1$ | constante : converge vers $u_0$ |
-| $\|q\| > 1$ | diverge (sauf $u_0 = 0$ : suite nulle) |
+| $\vert q\vert > 1$ | diverge (sauf $u_0 = 0$ : suite nulle) |
 :::
 
 :::remarque Cas $q$ négatif

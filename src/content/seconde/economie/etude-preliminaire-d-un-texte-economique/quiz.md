@@ -29,10 +29,10 @@ Que doit-on faire d’un chiffre relevé dans le texte ?
 
 Combien de parties doit compter un plan d’étude de texte ?
 
-- [x] Deux ou trois, aux titres signifiants
 - [ ] Une seule, résumant tout le texte
 - [ ] Quatre ou cinq, pour être complet
 - [ ] Autant que le texte a de paragraphes
+- [x] Deux ou trois, aux titres signifiants
 
 > Le correcteur attend 2 à 3 parties maximum, ordonnées logiquement, avec des titres en phrases qui répondent au sujet — jamais un découpage au nombre de paragraphes.
 
@@ -41,8 +41,8 @@ Combien de parties doit compter un plan d’étude de texte ?
 Quelle est la différence entre une idée principale et une idée secondaire ?
 
 - [ ] Aucune : ce sont deux noms pour la même chose
-- [x] La principale porte le raisonnement ; la secondaire la précise ou l’illustre
 - [ ] La secondaire est plus importante pour la note
 - [ ] La principale vient toujours à la fin du texte
+- [x] La principale porte le raisonnement ; la secondaire la précise ou l’illustre
 
 > L’idée principale est une affirmation autonome (elle devient une partie) ; l’idée secondaire (exemple, chiffre, justification) s’y rattache et ne devient jamais une partie à part entière.

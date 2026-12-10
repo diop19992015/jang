@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Fécondation : analyse de documents
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : replacez chaque observation dans l’ordre chronologique de la fécondation.
   - Document 2 : reliez chaque ligne à une barrière de la monospermie.

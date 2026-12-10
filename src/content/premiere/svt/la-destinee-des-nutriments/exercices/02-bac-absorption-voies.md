@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Absorption intestinale et voies de distribution
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : rapprochez chaque structure de sa fonction.
   - Document 2 : comparez le contenu en glucose du sang avant et après l’absorption.

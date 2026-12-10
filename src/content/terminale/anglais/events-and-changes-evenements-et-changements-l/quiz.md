@@ -8,8 +8,8 @@ demo: false
 Quelle phrase est correctement datée pour l’indépendance du Sénégal ?
 
 - [ ] Senegal has gained its independence in 1960.
-- [x] Senegal gained its independence in 1960.
 - [ ] Senegal is gaining its independence in 1960.
+- [x] Senegal gained its independence in 1960.
 - [ ] Senegal had gained its independence in 1960.
 
 > La date *in 1960* est un fait achevé et terminé : on utilise le **past simple** (*gained*). Le present perfect s’emploie avec *since / for* et une conséquence présente, pas avec une date passée close.
@@ -18,8 +18,8 @@ Quelle phrase est correctement datée pour l’indépendance du Sénégal ?
 
 Complétez : « The United Nations ______ in 1945. »
 
-- [ ] was found
 - [x] was founded
+- [ ] was found
 - [ ] has founded
 - [ ] is founding
 
@@ -41,8 +41,8 @@ Quelle phrase exprime le mieux « L’Afrique a beaucoup changé depuis 2000 » 
 Dans « People were celebrating when the president arrived », quelle est la structure reconnaît-on ?
 
 - [ ] Deux past simples
-- [x] Un past continuous en arrière-plan, un past simple pour l’événement court
 - [ ] Un present perfect et un futur
+- [x] Un past continuous en arrière-plan, un past simple pour l’événement court
 - [ ] Un past perfect et un past simple
 
 > *were celebrating* (passé continu) décrit l’action longue en cours ; *arrived* (passé simple) est l’événement soudain qui l’interrompt. C’est la paire classique *past continuous + past simple* du récit.

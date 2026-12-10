@@ -35,6 +35,8 @@ $$
 \text{wish} + \begin{cases} \text{prétérit} & \text{situation actuelle} \\ \text{had + pp} & \text{passé (regret)} \\ \text{would + inf} & \text{reproche / changement souhaité} \end{cases}
 $$
 
+:::
+
 :::methode Choisir le temps en trois gestes
 1. **Quelle est la réalité ?** Présent, passé, ou comportement qui dérange ?
 2. **Que veut-on ?** Changer le présent → prétérit ; réparer le passé → *had + pp* ; faire changer quelqu’un → *would*.

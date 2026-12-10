@@ -2,7 +2,6 @@
 titre: "Régions tempérées : comparer les climats"
 difficulte: 1
 type: entrainement
-annee: 2024
 indices:
   - Trois climats : océanique (doux), méditerranéen (été sec), continental (hiver froid).
   - Amplitude < 10 °C = océanique ; > 20 °C = continental.

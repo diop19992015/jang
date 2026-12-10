@@ -2,7 +2,6 @@
 titre: "1789 : causes, étapes et principes de la Révolution française"
 difficulte: 1
 type: entrainement
-annee: 2024
 indices:
   - Quatre causes : finances, ordres, politique, Lumières.
   - Ne confonds pas 14 juillet (Bastille), 4 août (privilèges) et 26 août (Déclaration).

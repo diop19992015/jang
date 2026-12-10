@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Identifier et analyser les investissements d’une entreprise
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Définis toujours investissement avant de classer.
   - Justifie chaque classement par ce qui change : quantité, coût, qualité, état.

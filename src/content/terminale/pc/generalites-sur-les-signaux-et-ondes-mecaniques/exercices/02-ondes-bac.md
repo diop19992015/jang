@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Ondes mécaniques : célérité, écho et superposition
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Choisis la bonne célérité selon le milieu de propagation.
   - Pour l’écho, rappelle l’aller-retour : $d = v\Delta t/2$.

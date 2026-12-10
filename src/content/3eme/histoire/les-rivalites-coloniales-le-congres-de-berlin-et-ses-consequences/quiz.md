@@ -20,8 +20,8 @@ Quelle décision du congrès de Berlin a le plus déclenché la course aux colon
 
 - [ ] L’abolition de la traite des esclaves
 - [ ] La liberté de navigation sur le Congo et le Niger
-- [x] Le principe d’occupation effective (articles 34 et 35)
 - [ ] La reconnaissance du Liberia
+- [x] Le principe d’occupation effective (articles 34 et 35)
 
 > L’occupation effective oblige chaque puissance à exercer une autorité réelle sur le territoire qu’elle annonce : chacun se dépêche donc de « prendre possession » avant les autres. C’est le mécanisme de la course à l’Afrique.
 

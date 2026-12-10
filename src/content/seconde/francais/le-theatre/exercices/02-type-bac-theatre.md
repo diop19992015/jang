@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Scène de théâtre
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Situez la scène dans l’intrigue avant d’analyser les répliques.
   - Commentez systématiquement les didascalies : elles font partie du texte.

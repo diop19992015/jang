@@ -7,8 +7,8 @@ demo: false
 
 Comment la période propre d’un pendule élastique varie-t-elle si l’on augmente la masse ?
 
-- [ ] Elle diminue
 - [x] Elle augmente, proportionnellement à $\sqrt{m}$
+- [ ] Elle diminue
 - [ ] Elle ne change pas
 - [ ] Elle double exactement
 
@@ -18,10 +18,10 @@ Comment la période propre d’un pendule élastique varie-t-elle si l’on augm
 
 Que se passe-t-il à l’amplitude d’un oscillateur amorti au fil du temps ?
 
-- [x] Elle décroît exponentiellement selon $A(t) = A_0 e^{-\alpha t}$
 - [ ] Elle reste constante
 - [ ] Elle diminue linéairement
 - [ ] Elle augmente puis s’arrête brutalement
+- [x] Elle décroît exponentiellement selon $A(t) = A_0 e^{-\alpha t}$
 
 > Les frottements dissipent l’énergie à chaque cycle : l’enveloppe de l’oscillation est une exponentielle décroissante de coefficient $\alpha$.
 
@@ -41,8 +41,8 @@ Pourquoi la période d’un pendule élastique est-elle indépendante de l’amp
 Dans l’analogie mécanique-électrique, quelle grandeur électrique correspond à la masse ?
 
 - [ ] La capacité
-- [x] L’inductance $L$
 - [ ] La résistance
+- [x] L’inductance $L$
 - [ ] La charge
 
 > La masse est l’inertie du système (elle s’oppose aux variations de vitesse) ; l’inductance s’oppose aux variations de courant. On a $m \leftrightarrow L$ et $k \leftrightarrow 1/C$.

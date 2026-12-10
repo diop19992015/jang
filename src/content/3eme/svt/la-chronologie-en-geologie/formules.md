@@ -95,4 +95,3 @@ $\text{âge} \propto \dfrac{\text{fille}}{\text{parent}}$ : plus le rapport fill
 | Bassin sédimentaire | Crétacé – Tertiaire | craie, marnes, sables |
 | Phosphates de Taïba | Tertiaire ($\approx 50$ Ma) | roche sédimentaire chimique |
 | Falaise des Falémés | affleurements du bassin | couches et fossiles (rudistes) |
-:::

@@ -8,9 +8,9 @@ demo: false
 Quel est le critère qui permet d’affirmer sans risque qu’une roche est sédimentaire ?
 
 - [ ] Sa couleur foncée
-- [x] La présence de fossiles ou de stratification
 - [ ] La présence de grands cristaux
 - [ ] Sa grande dureté
+- [x] La présence de fossiles ou de stratification
 
 > Les **fossiles** (coquilles, empreintes) et la **stratification** (couches) ne se rencontrent que dans les roches **sédimentaires**, formées par dépôt de sédiments : c’est le critère décisif.
 
@@ -18,8 +18,8 @@ Quel est le critère qui permet d’affirmer sans risque qu’une roche est séd
 
 Comment reconnaît-on une roche magmatique ?
 
-- [ ] À ses couches parallèles
 - [x] À ses cristaux entrelacés, sans stratification ni fossiles
+- [ ] À ses couches parallèles
 - [ ] À ses feuillets faciles à séparer
 - [ ] À la présence de coquilles
 
@@ -30,8 +30,8 @@ Comment reconnaît-on une roche magmatique ?
 Quelle transformation fait passer du calcaire au marbre ?
 
 - [ ] Le dépôt au fond de la mer
-- [x] La métamorphose sous l’effet de la pression et de la chaleur
 - [ ] La cristallisation d’un magma
+- [x] La métamorphose sous l’effet de la pression et de la chaleur
 - [ ] L’érosion et le transport
 
 > Le **marbre** est un **calcaire métamorphisé** : sous l’effet de la **chaleur** et de la **pression**, les cristaux de calcite se recristallisent et les fossiles disparaissent.
@@ -40,9 +40,9 @@ Quelle transformation fait passer du calcaire au marbre ?
 
 Quelle roche présente une schistosité (feuillets) ?
 
+- [x] Le schiste
 - [ ] Le granite
 - [ ] Le calcaire
-- [x] Le schiste
 - [ ] Le basalte
 
 > La **schistosité** est la caractéristique des roches **métamorphiques** comme le schiste : les minéraux plats (micas) s’alignent sous la pression et donnent des feuillets.

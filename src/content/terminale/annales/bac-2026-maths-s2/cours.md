@@ -444,7 +444,7 @@ $$
 Pour $x \geqslant 0$, on pose $t = 1 + 2e^{x}$ :
 
 $$
-t = 1 + 2e^{x} \;\\Longrightarrow\\; e^{x} = \frac{t - 1}{2} \;\\Longrightarrow\\; x = \ln\frac{t - 1}{2}
+t = 1 + 2e^{x} \;\Longrightarrow\; e^{x} = \frac{t - 1}{2} \;\Longrightarrow\; x = \ln\frac{t - 1}{2}
 $$
 
 $$
@@ -484,7 +484,7 @@ $$
 *En $-1$* : supposons $x < 0$, alors $f(x) = x + \ln\left|\dfrac{3x - 3}{x + 1}\right|$ et :
 
 $$
-\lim_{x \to -1} \left|\frac{3x - 3}{x + 1}\right| = +\infty \;\\Longrightarrow\\; \boxed{\lim_{x \to -1} f(x) = +\infty}
+\lim_{x \to -1} \left|\frac{3x - 3}{x + 1}\right| = +\infty \;\Longrightarrow\; \boxed{\lim_{x \to -1} f(x) = +\infty}
 $$
 
 **La droite d'équation $x = -1$ est asymptote verticale à $(C_f)$.**

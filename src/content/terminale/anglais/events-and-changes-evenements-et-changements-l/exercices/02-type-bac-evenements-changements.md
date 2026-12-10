@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Colonisation, langues et Afrique contemporaine
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Dans le texte, distingue les dates closes (past simple) des situations ouvertes (present perfect).
   - Pour la traduction, choisis d’abord le temps français implicite puis la structure anglaise.

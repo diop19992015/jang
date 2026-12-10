@@ -8,8 +8,8 @@ demo: false
 Quelles sont les trois grandes régions de l’encéphale ?
 
 - [ ] La moelle épinière, les nerfs et les méninges
-- [x] Le cerveau, le cervelet et le tronc cérébral
 - [ ] Le cortex, le thalamus et l’hypophyse
+- [x] Le cerveau, le cervelet et le tronc cérébral
 - [ ] Les hémisphères, les méninges et le LCR
 
 > L’encéphale, logé dans la cavité crânienne, comprend le **cerveau**, le **cervelet** et le **tronc cérébral**. La moelle épinière, elle, appartient au système nerveux central mais reste dans la colonne vertébrale.
@@ -18,8 +18,8 @@ Quelles sont les trois grandes régions de l’encéphale ?
 
 Quelle est la position de la substance grise dans le cortex cérébral ?
 
-- [ ] Elle est au centre, entourée de substance blanche
 - [x] Elle est en surface, sous les méninges
+- [ ] Elle est au centre, entourée de substance blanche
 - [ ] Elle est absente du cerveau
 - [ ] Elle est confondue avec le liquide céphalo-rachidien
 
@@ -29,8 +29,8 @@ Quelle est la position de la substance grise dans le cortex cérébral ?
 
 Quel liquide amortit les chocs mécaniques de l’encéphale ?
 
-- [ ] Le sang artériel
 - [x] Le liquide céphalo-rachidien
+- [ ] Le sang artériel
 - [ ] La lymphe
 - [ ] Le liquide synovial
 
@@ -40,8 +40,8 @@ Quel liquide amortit les chocs mécaniques de l’encéphale ?
 
 Un sujet dont on détruit le bulbe rachidien présente un arrêt respiratoire. Que conclure ?
 
-- [ ] Le bulbe contrôle la vision
 - [x] Le bulbe est nécessaire aux fonctions vitales comme la respiration
+- [ ] Le bulbe contrôle la vision
 - [ ] Le bulbe commande les mouvements volontaires
 - [ ] Le bulbe sert uniquement à l’équilibre
 

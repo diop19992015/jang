@@ -7,8 +7,8 @@ demo: false
 
 « Look! The pupils ……… (run) in the playground. »
 
-- [ ] *run*
 - [x] *are running*
+- [ ] *run*
 - [ ] *have run*
 - [ ] *runs*
 
@@ -19,8 +19,8 @@ demo: false
 « I ……… never ……… (be) to Gorée, but I ……… (visit) Saint-Louis last year. »
 
 - [ ] *have / been / have visited*
-- [x] *have / been / visited*
 - [ ] *am / be / visited*
+- [x] *have / been / visited*
 - [ ] *have / been / was visiting*
 
 > *Never* (expérience de vie) commande le **present perfect** : *have never **been***. Mais *last year* est un repère **révolu** → **prétérit** : ***visited***. C’est la règle d’or : passé daté = prétérit, jamais de present perfect avec *yesterday / last year / in 2020*.

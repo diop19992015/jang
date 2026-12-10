@@ -46,9 +46,9 @@ $$
 | Asymptote | $y = 0$ est asymptote horizontale **à gauche** |
 :::
 
-:::formule Réciproque (fonction $ln$)
+:::formule Réciproque (fonction $\ln$)
 $$
-e^{ln(x)} = x \;\;(x > 0), \qquad ln(e^t) = t
+e^{\ln(x)} = x \;\;(x > 0), \qquad \ln(e^t) = t
 $$
 
 $x \mapsto e^x$ est bijective de $\mathbb{R}$ sur $]0\,;\,+\infty[$.
@@ -83,7 +83,7 @@ Formes $\dfrac{\infty}{\infty}$ ou $\infty \times 0$ : **factoriser par $e^x$** 
 
 :::remarque Ordre de grandeur en $+\infty$
 $$
-ln\,x \;\ll\; x^n \;\ll\; e^x
+\ln\,x \;\ll\; x^n \;\ll\; e^x
 $$
 :::
 
@@ -93,7 +93,7 @@ $$
 $$
 e^x = k \iff
 \begin{cases}
-x = ln(k) & \text{si } k > 0\\
+x = \ln(k) & \text{si } k > 0\\
 \varnothing & \text{si } k \leq 0
 \end{cases}
 $$
@@ -103,7 +103,7 @@ e^{u(x)} = e^{v(x)} \iff u(x) = v(x)
 $$
 
 $$
-e^{u(x)} = k\,e^{v(x)} \;(k > 0) \iff u(x) = v(x) + ln(k)
+e^{u(x)} = k\,e^{v(x)} \;(k > 0) \iff u(x) = v(x) + \ln(k)
 $$
 :::
 
@@ -112,12 +112,12 @@ $$
 a\,(e^x)^2 + b\,e^x + c = 0
 $$
 
-Poser $X = e^x$ (avec $X > 0$) : résoudre $aX^2 + bX + c = 0$, **éliminer** les racines nulles ou négatives, puis $x = ln(X)$.
+Poser $X = e^x$ (avec $X > 0$) : résoudre $aX^2 + bX + c = 0$, **éliminer** les racines nulles ou négatives, puis $x = \ln(X)$.
 :::
 
 :::formule Exemple type
 $$
-e^{2x} - 3e^x + 2 = 0 \iff (e^x - 1)(e^x - 2) = 0 \iff x = 0 \;\text{ ou }\; x = ln(2)
+e^{2x} - 3e^x + 2 = 0 \iff (e^x - 1)(e^x - 2) = 0 \iff x = 0 \;\text{ ou }\; x = \ln(2)
 $$
 :::
 
@@ -131,8 +131,8 @@ e^u < e^v \iff u < v
 $$
 
 $$
-e^x < k \;(k > 0) \iff x < ln(k), \qquad
-e^x > k \;(k > 0) \iff x > ln(k)
+e^x < k \;(k > 0) \iff x < \ln(k), \qquad
+e^x > k \;(k > 0) \iff x > \ln(k)
 $$
 
 Pour $k \leq 0$ : $e^x \leq k$ est **jamais** vérifié ; $e^x \geq k$ est **toujours** vérifié.
@@ -171,6 +171,6 @@ $$
 - $e^x > 0$ toujours ; $e^0 = 1$ ; $(e^x)' = e^x$ ; croissante.
 - $e^{x+y} = e^x e^y$, $e^{x-y} = e^x/e^y$, $(e^x)^n = e^{nx}$, $e^{-x} = 1/e^x$.
 - $\lim_{-\infty} e^x = 0$ (asymptote $y = 0$ à gauche) ; $e^x \to +\infty$ en $+\infty$.
-- $e^x = k$ : solution $ln(k)$ seulement si $k > 0$.
+- $e^x = k$ : solution $\ln(k)$ seulement si $k > 0$.
 - $e^u = e^v \iff u = v$ ; $e^u < e^v \iff u < v$.
 - Croissance comparée : $x^n/e^x \to 0$ en $+\infty$ ; $x^n e^x \to 0$ en $-\infty$.

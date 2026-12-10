@@ -7,8 +7,8 @@ demo: false
 
 Quelle est la première étape de la méthode du dossier historique ?
 
-- [ ] Classer les documents par thème
 - [x] Choisir et formuler un sujet précis
+- [ ] Classer les documents par thème
 - [ ] Rédiger la conclusion
 - [ ] Copier les documents dans le cahier
 
@@ -18,9 +18,9 @@ Quelle est la première étape de la méthode du dossier historique ?
 
 Un discours prononcé par Lat Dior en 1880 est une source :
 
+- [x] Primaire, car il est contemporain des événements étudiés
 - [ ] Secondaire, car il vient d'un chef africain
 - [ ] Primaire et secondaire à la fois
-- [x] Primaire, car il est contemporain des événements étudiés
 - [ ] Inutilisable, car il est partial
 
 > Une source primaire est produite **pendant** les événements (ici, un document de 1880 sur les faits de l'époque). Sa partialité se commente, mais elle ne l'empêche pas d'être primaire.

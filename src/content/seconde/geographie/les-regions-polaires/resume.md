@@ -24,6 +24,8 @@ Froid intense (−20 à −50 °C) · **jour polaire** en été et **nuit polair
 :::formule Ressources et enjeux
 **Pétrole et gaz** (Sibérie, Alaska) · **poissons** · **eau douce** des calottes (90 % du total mondial) · tourisme et science. Enjeu majeur : le **réchauffement** fait fondre la glace (ours menacé, **passage du Nord** ouvert) → traités et coopération internationale.
 
+:::
+
 ## Méthode express
 
 1. **Distinguer** Arctique (mer) et Antarctique (continent).

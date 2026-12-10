@@ -2,7 +2,6 @@
 titre: "Type BAC — Les facteurs d’émergence et leurs limites"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Décris les documents avec leurs chiffres avant de les interpréter.
   - Structure toujours la réponse : facteurs d’un côté, limites de l’autre.
@@ -52,11 +51,11 @@ Carte du monde montrant les BRICS (Brésil, Russie, Inde, Chine, Afrique du Sud)
 
 **1. Description des ordres de grandeur.**
 
-Les émergents affichent des **PIB considérables** (Chine : 18 000 milliards $) mais des **revenus par habitant modestes** (Chine : 12 600 $, Inde : 2 500 $). Leur **croissance** est nettement supérieure à celle des pays riches : 6 à 8 % par an pour la Chine, 6 % pour l’Inde, contre 2 % pour les États-Unis. Le Sénégal croît à 5 % mais sur une base très faible (28 milliards $).
+Les émergents affichent des **PIB considérables** (Chine : 18 000 milliards \$) mais des **revenus par habitant modestes** (Chine : 12 600 \$, Inde : 2 500 \$). Leur **croissance** est nettement supérieure à celle des pays riches : 6 à 8 % par an pour la Chine, 6 % pour l’Inde, contre 2 % pour les États-Unis. Le Sénégal croît à 5 % mais sur une base très faible (28 milliards \$).
 
 **2. Chine : émergente, pas développée.**
 
-La Chine est **émergente** car son PIB est le deuxième mondial (18 000 milliards $) et sa croissance atteint 6 à 8 % par an. Mais elle n’est pas encore **développée** : son PIB/habitant (12 600 $) reste environ six fois inférieur à celui des États-Unis (80 000 $), et la richesse y est très inégalement répartie.
+La Chine est **émergente** car son PIB est le deuxième mondial (18 000 milliards \$) et sa croissance atteint 6 à 8 % par an. Mais elle n’est pas encore **développée** : son PIB/habitant (12 600 \$) reste environ six fois inférieur à celui des États-Unis (80 000 $), et la richesse y est très inégalement répartie.
 
 **3. Comparaison des croissances.**
 
@@ -80,7 +79,7 @@ La carte montre que les émergents investissent dans des **infrastructures et de
 
 **8. Synthèse (exemple).**
 
-Oui, les pays émergents sont de nouvelles puissances : la Chine est la deuxième économie mondiale et le premier exportateur, l’Inde pourrait devenir la première population et pèse dans l’informatique, les BRICS réclament une place au FMI et à la Banque mondiale — le monde devient donc multipolaire. Mais cette puissance reste incomplète : les revenus par habitant sont encore faibles (12 600 $ en Chine contre 80 000 $ aux États-Unis), la pauvreté et les inégalités persistent, l’économie dépend des exportations et de technologies étrangères, et les droits restent limités. Les émergents sont donc de **nouvelles puissances économiques en devenir**, pas encore des pays développés à part entière.
+Oui, les pays émergents sont de nouvelles puissances : la Chine est la deuxième économie mondiale et le premier exportateur, l’Inde pourrait devenir la première population et pèse dans l’informatique, les BRICS réclament une place au FMI et à la Banque mondiale — le monde devient donc multipolaire. Mais cette puissance reste incomplète : les revenus par habitant sont encore faibles (12 600 \$ en Chine contre 80 000 \$ aux États-Unis), la pauvreté et les inégalités persistent, l’économie dépend des exportations et de technologies étrangères, et les droits restent limités. Les émergents sont donc de **nouvelles puissances économiques en devenir**, pas encore des pays développés à part entière.
 
 **Barème indicatif (10 points)**
 - Q1 : 1,5 pt (PIB 0,5, revenu 0,5, croissance 0,5)

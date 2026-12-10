@@ -1,9 +1,8 @@
 ---
-titre: "BAC — Les inégalités de développement : analyse de documents"
+titre: "Sujet type BAC — Les inégalités de développement : analyse de documents"
 description: Sujet d’examen — analyse de documents sur les inégalités de développement dans le monde.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Analyse toujours chaque document : nature, message, chiffres clés.
   - Explique les écarts par des causes précises (éducation, histoire, ressources, stabilité).
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** Tableau des indicateurs (données indicatives) :
 

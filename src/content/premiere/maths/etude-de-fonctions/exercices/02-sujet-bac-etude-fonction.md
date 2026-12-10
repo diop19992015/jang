@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Étude complète d’une fonction rationnelle
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Commence par le domaine, puis les limites aux bornes $x \to 2^-$ et $x \to 2^+$.
   - Division euclidienne : $x^2 + 4 = (x - 2)(x + 2) + 8$, d’où $f(x) = x + 2 + \dfrac{8}{x - 2}$.
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet type BAC — session 2023 (barème : 10 points)**
+**Sujet type BAC (barème : 10 points)**
 
 Soit $f$ la fonction définie sur $\mathbb{R} \setminus \{2\}$ par
 $$

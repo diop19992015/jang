@@ -2,7 +2,6 @@
 titre: "Type BAC — Le royaume d’Axoum"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifie la nature de chaque document (monnaie, stèle, récit).
   - Pour chaque document, donne un intérêt ET une limite.

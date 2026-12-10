@@ -7,8 +7,8 @@ demo: false
 
 Soient $f(x) = 3x - 1$ et $g(x) = x^2$. Que vaut $(g \circ f)(2)$ ?
 
-- [ ] $37$
 - [x] $25$
+- [ ] $37$
 - [ ] $35$
 - [ ] $16$
 
@@ -19,9 +19,9 @@ Soient $f(x) = 3x - 1$ et $g(x) = x^2$. Que vaut $(g \circ f)(2)$ ?
 $f(x) = \sqrt{x-1}$ est définie sur $[1\,;\,+\infty[$ et $g(t) = \ln t$ est définie sur $]0\,;\,+\infty[$. Quel est l'ensemble de définition de $g \circ f$ ?
 
 - [ ] $[1\,;\,+\infty[$
-- [x] $]1\,;\,+\infty[$
 - [ ] $]0\,;\,+\infty[$
 - [ ] $]-\infty\,;\,1[$
+- [x] $]1\,;\,+\infty[$
 
 > Il faut $x \geq 1$ (domaine de $f$) **et** $\sqrt{x-1} > 0$ (domaine de $g$), soit $x > 1$. Le point $x=1$ est exclu car $\ln 0$ n'existe pas.
 
@@ -30,9 +30,9 @@ $f(x) = \sqrt{x-1}$ est définie sur $[1\,;\,+\infty[$ et $g(t) = \ln t$ est dé
 $f$ est décroissante et $g$ est décroissante sur les intervalles concernés. Que peut-on dire de $g \circ f$ ?
 
 - [ ] Elle est décroissante.
-- [x] Elle est croissante.
 - [ ] On ne peut pas conclure.
 - [ ] Elle est constante.
+- [x] Elle est croissante.
 
 > Deux décroissances composées donnent une croissance : le nombre de fonctions décroissantes est pair (2). $x \mapsto -x$ puis $t \mapsto -t$ illustrent le cas : $(-(-x)) = x$.
 

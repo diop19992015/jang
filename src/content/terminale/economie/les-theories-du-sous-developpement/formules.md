@@ -49,8 +49,8 @@ Si le prix d'exportation baisse, la **quantité** à vendre augmente à importat
 :::exemple Le Sénégal à travers les trois théories
 **Données fictives pour l'exercice :**
 - revenu par habitant : 1 700 $ ; taux d'épargne : 13 % du PIB ; taux d'investissement : 22 % du PIB ;
-- prix du phosphate exporté : 100 $/tonne en 2020, 95 $/tonne en 2024 ;
-- prix des machines importées : 1 000 $/tonne en 2020, 1 150 $/tonne en 2024.
+- prix du phosphate exporté : 100 \$/tonne en 2020, 95 \$/tonne en 2024 ;
+- prix des machines importées : 1 000 \$/tonne en 2020, 1 150 \$/tonne en 2024.
 
 **1. Avec Nurkse :** le taux d'épargne (13 %) reste faible : une large part des revenus part dans la consommation (nourriture, logement), l'investissement dépend de l'épargne extérieure (aide, IDE, dette). Tant que le revenu ne monte pas, l'épargne ne monte pas : le **cercle vicieux** continue de s'auto-renforcer.
 

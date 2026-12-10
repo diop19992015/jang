@@ -7,9 +7,9 @@ demo: false
 
 Quels sont les quatre éléments de l’arc réflexe ?
 
-- [x] Récepteur, voie sensitive, centre nerveux, voie motrice avec effecteur
 - [ ] Cerveau, cervelet, bulbe, moelle
 - [ ] Dendrites, axone, myéline, synapse
+- [x] Récepteur, voie sensitive, centre nerveux, voie motrice avec effecteur
 - [ ] Muscle, tendon, os, nerf
 
 > L’arc réflexe suit toujours le même trajet : le **récepteur** capte le stimulus, la **voie sensitive** le transmet au **centre nerveux** (moelle), la **voie motrice** et l’**effecteur** (muscle) assurent la réponse.
@@ -19,8 +19,8 @@ Quels sont les quatre éléments de l’arc réflexe ?
 Dans le réflexe rotulien, quelle est la réponse observée après la percussion du tendon patellaire ?
 
 - [ ] Le pied part vers le bas
-- [x] La jambe se tend (extension du genou)
 - [ ] La cuisse se contracte sans mouvement
+- [x] La jambe se tend (extension du genou)
 - [ ] Aucune réponse n’a lieu
 
 > La percussion étire le quadriceps : le réflexe provoque sa **contraction**, ce qui tend la jambe (extension du genou). Ce réflexe inné permet d’évaluer l’intégrité de la voie sensitive et motrice du membre inférieur.
@@ -30,8 +30,8 @@ Dans le réflexe rotulien, quelle est la réponse observée après la percussion
 Quelle différence fondamentale entre réflexe inné et réflexe conditionnel ?
 
 - [ ] L’inné est plus lent que le conditionnel
-- [x] L’inné est présent dès la naissance et spinal ; le conditionnel est acquis par association et cérébral
 - [ ] Le conditionnel ne nécessite pas de centre nerveux
+- [x] L’inné est présent dès la naissance et spinal ; le conditionnel est acquis par association et cérébral
 - [ ] Les deux sont d’origine génétique
 
 > Le réflexe **inné** (rotulien, retrait) est inscrit dans le patrimoine génétique et intégré par la moelle ou le bulbe. Le réflexe **conditionnel** se construit par association répétée et dépend du **cerveau** ; il peut s’éteindre s’il n’est plus répété.

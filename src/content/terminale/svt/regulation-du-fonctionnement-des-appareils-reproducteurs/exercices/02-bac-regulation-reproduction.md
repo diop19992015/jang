@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Régulation hormonale de la reproduction : analyse de documents
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : replacez chaque hormone dans l’axe hypothalamus–hypophyse–gonades.
   - Document 2 : comparez témoin et expérience pour déduire le rôle de chaque hormone.

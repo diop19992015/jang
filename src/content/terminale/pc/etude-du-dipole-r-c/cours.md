@@ -16,6 +16,8 @@ source: https://samacours.com/programmes/terminale/sciences
 :::remarque À quoi ça sert au BAC ?
 Le dipôle R-C est le pendant du dipôle R-L : le BAC y cherche la **constante de temps** $\tau = RC$, l'expression de $u_C(t)$ pendant la charge et la décharge, et l'interprétation du graphique. C'est un chapitre court à méthode fixe : écrire les deux équations ($u_C(0)$ et $u_C(\infty)$), calculer $\tau$, puis appliquer la formule exponentielle. On le retrouve aussi dans les filtres RC (traitement du signal) et les circuits de temporisation.
 
+:::
+
 ## Rappels sur le condensateur
 
 :::formule Capacité et charge

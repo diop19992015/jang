@@ -8,9 +8,9 @@ demo: false
 Quelle est la première étape de la méthode de dissertation ?
 
 - [ ] Rédiger la conclusion pour savoir où l’on va
-- [x] Analyser le sujet : souligner les mots-clés, identifier le type, le reformuler
 - [ ] Citer immédiatement Senghor et Molière
 - [ ] Écrire le plan détaillé sans avoir lu la question
+- [x] Analyser le sujet : souligner les mots-clés, identifier le type, le reformuler
 
 > On ne peut pas répondre à ce qu’on n’a pas compris : les mots-clés (*libre, sans, respecter*) et le type de sujet (problème, citation, thèse/antithèse) déterminent tout le reste. La reformulation du sujet en marge est le contrôle ultime de la compréhension.
 
@@ -42,7 +42,7 @@ Dans une discussion, quelle est la bonne manière de réfuter une objection ?
 
 - [ ] L’ignorer pour passer directement à son propre avis
 - [ ] Écrire « je ne suis pas d’accord, c’est mon opinion »
-- [x] L’exposer honnêtement, montrer sa limite (logique ou factuelle) avec un contre-exemple, puis affirmer sa thèse renforcée
 - [ ] La recopier en entier pour montrer qu’on l’a lue
+- [x] L’exposer honnêtement, montrer sa limite (logique ou factuelle) avec un contre-exemple, puis affirmer sa thèse renforcée
 
 > Réfuter, c’est d’abord comprendre (*« on peut soutenir que… »*), puis montrer la faille (*« toutefois, cet argument ne tient que si… »*). L’objection abattue sans exposition fait perdre des points : le correcteur veut voir que tu connais l’autre point de vue.

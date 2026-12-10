@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Texte argumentatif
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Commencez par la thèse, son contexte et son destinataire.
   - Analysez chaque connecteur en donnant sa fonction exacte.

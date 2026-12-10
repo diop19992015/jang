@@ -49,14 +49,14 @@ $\dfrac{1}{\sqrt{2}}=\dfrac{\sqrt{2}}{2}$ et $\dfrac{3}{\sqrt{5}}=\dfrac{3\sqrt{
 :::formule Tableau de définition
 | $x$ | $x\geq 0$ | $x<0$ |
 | --- | --- | --- |
-| $\|x\|$ | $x$ | $-x$ |
+| $\vert x\vert$ | $x$ | $-x$ |
 :::
 
 | Inégalité | Équivalent |
 | --- | --- |
-| $\|x\|=a$ ($a\geq0$) | $x=a$ ou $x=-a$ |
-| $\|x\|\leq a$ | $-a\leq x\leq a$ |
-| $\|x\|\geq a$ | $x\leq -a$ ou $x\geq a$ |
+| $\vert x\vert=a$ ($a\geq0$) | $x=a$ ou $x=-a$ |
+| $\vert x\vert\leq a$ | $-a\leq x\leq a$ |
+| $\vert x\vert\geq a$ | $x\leq -a$ ou $x\geq a$ |
 
 ## Intervalles
 

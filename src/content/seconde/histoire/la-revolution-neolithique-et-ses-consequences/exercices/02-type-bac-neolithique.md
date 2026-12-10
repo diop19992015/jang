@@ -2,7 +2,6 @@
 titre: "Type BAC — La révolution néolithique et ses conséquences"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Commence par définir le terme avant toute analyse.
   - Pour les conséquences, utilise le plan en cascade (cause → effet → effet).

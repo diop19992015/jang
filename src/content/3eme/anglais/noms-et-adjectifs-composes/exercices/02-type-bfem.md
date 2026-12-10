@@ -2,7 +2,6 @@
 titre: Type BFEM — Noms et adjectifs composés
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Dans un texte, cherche d’abord les groupes de deux mots qui forment une seule idée (bus stop, hard-working…).
   - Pour le pluriel, identifie le nom principal puis vérifie s’il n’y a pas un -in-law ou un irrégulier.

@@ -18,9 +18,9 @@ Quelle est la formule du déterminisme naturaliste ?
 
 Qui écrit *Germinal* (1885) ?
 
+- [x] Émile Zola
 - [ ] Balzac
 - [ ] Flaubert
-- [x] Émile Zola
 - [ ] Maupassant
 
 > **Zola** publie *Germinal* en 1885 : c’est l’un des 20 romans des ***Rougon-Macquart***, cycle « Histoire naturelle et sociale d’une famille sous le Second Empire ». Balzac écrit *La Comédie humaine*, Flaubert *Madame Bovary*.
@@ -29,8 +29,8 @@ Qui écrit *Germinal* (1885) ?
 
 Quel est le meilleur critère pour reconnaître un texte naturaliste ?
 
-- [ ] Il est écrit en vers
 - [x] Il accumule les détails techniques et explique le personnage par son hérédité ou son milieu
+- [ ] Il est écrit en vers
 - [ ] Il raconte une histoire vraisemblable
 - [ ] Il parle de la bourgeoisie de province
 
@@ -40,8 +40,8 @@ Quel est le meilleur critère pour reconnaître un texte naturaliste ?
 
 Que fut le groupe de Médan ?
 
-- [x] Un cercle d’écrivains réuni chez Zola en 1879-1880, qui publia les *Soirées de Médan* (Maupassant, Huysmans…)
 - [ ] Une revue de poésie parnassienne
+- [x] Un cercle d’écrivains réuni chez Zola en 1879-1880, qui publia les *Soirées de Médan* (Maupassant, Huysmans…)
 - [ ] Une société secrète de naturalistes allemands
 - [ ] L’édition d’un seul roman de Zola
 

@@ -1,9 +1,8 @@
 ---
-titre: "BAC — Les facteurs du climat : analyse de documents"
+titre: "Sujet type BAC — Les facteurs du climat : analyse de documents"
 description: Sujet d’examen — analyse de relevés météo et de documents sur les facteurs du climat.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifie la nature de chaque document avant de le commenter.
   - Calcule toujours les amplitudes avant de conclure (max − min).
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** Tableau des températures moyennes :
 

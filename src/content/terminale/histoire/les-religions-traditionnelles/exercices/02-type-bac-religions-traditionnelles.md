@@ -2,7 +2,6 @@
 titre: Type BAC — Les religions traditionnelles d’Afrique noire
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 = texte ethnologique : repère le mot-clé « esprits » et la fonction « protéger le groupe ».
   - Document 2 = témoignage sénégalais : repère le mot « ancêtres » et la cohabitation avec l’islam.

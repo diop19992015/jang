@@ -32,7 +32,7 @@ source: https://samacours.com/programmes/terminale/sciences
 
 :::formule Motifs de polymères
 - **Cellulose** : unité anhydroglucose $\mathrm{C_6H_{10}O_5}$, $M_m = 162$ g·mol$^{-1}$, riches en fonctions $\mathrm{-OH}$.
-- **Laine (kératine)** : acides aminés reliés par des **liaisons peptidiques** $\mathrm{-CO{-}NH{-}$.
+- **Laine (kératine)** : acides aminés reliés par des **liaisons peptidiques** $\mathrm{-CO{-}NH{-}}$.
 - **Nylon 6,6** : polyamide, $\left[-\mathrm{NH{-}(CH_2)_6{-}NH{-}CO{-}(CH_2)_4{-}CO}-\right]_n$.
 - **Polyester (PET)** : $\left[-\mathrm{O{-}(CH_2)_2{-}O{-}CO{-}C_6H_4{-}CO}-\right]_n$.
 :::
@@ -57,7 +57,7 @@ source: https://samacours.com/programmes/terminale/sciences
 - **Fibre textile** : filament très fin, filable en étoffe.
 - **Cellulose** : polymère naturel du glucose, constituante du coton et du lin.
 - **Kératine** : protéine de la laine et des cheveux.
-- **Liaison peptidique** : liaison $\mathrm{-CO{-}NH{-}$ entre acides aminés.
+- **Liaison peptidique** : liaison $\mathrm{-CO{-}NH{-}}$ entre acides aminés.
 - **Hygrométrie** : capacité d’une fibre à absorber l’humidité.
 - **Polyamide** : polymère à liaisons amides (nylon).
 - **Polyester** : polymère à fonctions ester (PET).

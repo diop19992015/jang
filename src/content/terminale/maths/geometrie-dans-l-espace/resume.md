@@ -55,7 +55,7 @@ $$
 | Translation | $\vec{OM'} = \vec{OM} + \vec{v}$ | isométrie directe |
 | Symétrie orthogonale d'un plan | $\Pi$ = médiatrice de $[MM']$ | isométrie indirecte |
 | Rotation | axe + angle (main droite) | isométrie directe |
-| Homothétie | $\vec{OM'} = k\vec{OM}$ | similitude ($\times |k|$) |
+| Homothétie | $\vec{OM'} = k\vec{OM}$ | similitude ($\times \vert k\vert$) |
 
 Deux symétries de plans parallèles = translation ; de plans sécents = rotation.
 :::

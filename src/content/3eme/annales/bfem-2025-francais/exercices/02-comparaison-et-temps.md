@@ -48,7 +48,7 @@ a) Forme **impersonnelle** : *il* est un sujet vide de sens (on ne peut pas dire
 b) Forme **négative** : la négation *ne… pas* (ici *ne… aucun*) encadre le verbe ; le sujet *aucun élève* est déterminé, la phrase est personnelle **et** négative.
 
 **3.**
-a) « **C'est par le travail qu'**on réussit. »
+a) « **C'est par le travail qu'on** réussit. »
 b) « **C'est l'hivernage qui** faisait des nuits insomnies. » (ou *C'est avec l'hivernage que…*)
 
 **4.** Pour *former* (3ᵉ pers. du pluriel) :

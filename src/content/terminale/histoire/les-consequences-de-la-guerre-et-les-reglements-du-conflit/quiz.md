@@ -8,8 +8,8 @@ demo: false
 Quand l’Organisation des Nations Unies entre-t-elle en vigueur ?
 
 - [ ] Le 26 juin 1944, à New York
-- [ ] Le 8 mai 1945, à Berlin
 - [x] Le 24 octobre 1945, après la signature de la Charte à San Francisco
+- [ ] Le 8 mai 1945, à Berlin
 - [ ] Le 10 décembre 1948, avec la Déclaration des droits de l’homme
 
 > La Charte est signée le 26 juin 1945 à San Francisco, mais l’ONU entre réellement en vigueur le **24 octobre 1945** : c’est cette date qui est fêtée chaque année comme « journée de l’ONU ».
@@ -18,8 +18,8 @@ Quand l’Organisation des Nations Unies entre-t-elle en vigueur ?
 
 Quelles décisions sont prises à la conférence de Yalta (4-11 février 1945) ?
 
-- [ ] Le bombardement atomique du Japon
 - [x] Le découpage de l’Allemagne en quatre zones d’occupation et le principe des réparations
+- [ ] Le bombardement atomique du Japon
 - [ ] La création de l’ONU et le procès de Nuremberg
 - [ ] Le débarquement de Normandie
 
@@ -41,8 +41,8 @@ Quel est l’apport principal du procès de Nuremberg (1945-1946) ?
 Pourquoi l’ONU est-elle souvent paralysée dès les années 1950 ?
 
 - [ ] Parce que l’Allemagne et le Japon refusent d’y adhérer
-- [x] Parce que les cinq membres permanents du Conseil de sécurité disposent d’un droit de veto
 - [ ] Parce que l’ONU n’a aucun siège permanent
 - [ ] Parce que la Société des Nations a refusé de la dissoudre
+- [x] Parce que les cinq membres permanents du Conseil de sécurité disposent d’un droit de veto
 
 > Le Conseil de sécurité compte cinq membres permanents (États-Unis, URSS/Russie, Royaume-Uni, France, Chine) dotés d’un **droit de veto** : dès que les blocs s’opposent, aucune résolution contraignante ne peut être adoptée.

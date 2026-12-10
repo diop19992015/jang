@@ -1,9 +1,8 @@
 ---
-titre: "BAC — Structures de la population : analyse de documents"
+titre: "Sujet type BAC — Structures de la population : analyse de documents"
 description: Sujet d’examen — analyse de pyramides des âges et de documents sur les structures de population.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Nomme toujours le type de pyramide avant de la décrire.
   - Chaque comparaison doit s’appuyer sur deux chiffres.
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** Structure par âge de trois pays (en % de la population, 2023) :
 

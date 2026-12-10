@@ -59,7 +59,7 @@ n = 2050 - 2023 = 27 \text{ ans}
 $$
 
 $$
-P_{2050} = 27{,}2 \times (1 + 0{,}0379)^{27} = 27{,}2 \times 2{,}754 \simeq 74{,}9 \text{ millions d'habitants}
+P_{2050} = 27{,}2 \times (1 + 0{,}0379)^{27} \approx 27{,}2 \times 2{,}730 \simeq 74{,}3 \text{ millions d'habitants}
 $$
 
 Le Niger passerait d'environ **27,2 à 75 millions d'habitants** : sa population serait **multipliée par près de 3** en 27 ans.

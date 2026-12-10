@@ -89,7 +89,7 @@
 | Sénégal | 1 606 | 0,16 cm |
 | Niger | 593 | 0,06 cm |
 
-*Interprétation* : le graphique fait apparaître trois groupes : des pays riches (États-Unis, 70 159 $ ; Allemagne, 51 237 $), des pays émergents (Chine, 12 572 $ ; Brésil, 7 754 $) et des pays pauvres d'Afrique (Sénégal, 1 606 $ ; Niger, 593 $). Un Américain dispose en moyenne d'un revenu environ **118 fois** supérieur à celui d'un Nigérien : les écarts de richesse sont considérables.
+*Interprétation* : le graphique fait apparaître trois groupes : des pays riches (États-Unis, 70 159 \$ ; Allemagne, 51 237 \$), des pays émergents (Chine, 12 572 \$ ; Brésil, 7 754 \$) et des pays pauvres d'Afrique (Sénégal, 1 606 \$ ; Niger, 593 \$). Un Américain dispose en moyenne d'un revenu environ **118 fois** supérieur à celui d'un Nigérien : les écarts de richesse sont considérables.
 
 **3. Analyse des inégalités** *(07 points)*
 

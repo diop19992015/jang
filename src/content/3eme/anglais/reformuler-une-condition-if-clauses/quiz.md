@@ -8,9 +8,9 @@ demo: false
 Quelle phrase est correctement reformulée à partir de « If you don't revise, you will fail » ?
 
 - [ ] Unless you don't revise, you will fail
-- [x] Unless you revise, you will fail
 - [ ] Unless you will revise, you will fail
 - [ ] If unless you revise, you will fail
+- [x] Unless you revise, you will fail
 
 > *Unless* remplace *if… not* : la négation disparaît puisqu'elle est déjà dans *unless*. On écrit donc *Unless you revise, you will fail* (à moins que tu ne révises, tu échoueras).
 

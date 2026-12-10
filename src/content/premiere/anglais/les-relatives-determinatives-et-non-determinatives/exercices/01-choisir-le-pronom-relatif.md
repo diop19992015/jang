@@ -48,15 +48,15 @@ indices:
 
 **7.** *Dakar is the city **where** my brother works.* — lieu → ***where*** (on dirait aussi *in which*).
 
-**8.** *My sister**, who lives in France,** is a nurse.* — je n’en ai qu’une : l’information est secondaire → **deux virgules**, non déterminative.
+**8.** *My **sister, who lives in France,** is a nurse.* — je n’en ai qu’une : l’information est secondaire → **deux virgules**, non déterminative.
 
 **9.** *The pupils **who worked hard** passed the exam.* — restriction (seuls les travailleurs) → **aucune virgule**.
 
-**10.** *My father**, who is a farmer,** wakes up early.* — information connue de tous → **virgules**, non déterminative.
+**10.** *My **father, who is a farmer,** wakes up early.* — information connue de tous → **virgules**, non déterminative.
 
 **11.** → *The boy **who/that** came to see me is my cousin.* — *what* n’a pas d’antécédent : on emploie ***who / that***.
 
-**12.** → *My car**, which** is red, was bought last year.* — entre virgules : ***which*** (jamais *that*).
+**12.** → *My **car, which** is red, was bought last year.* — entre virgules : ***which*** (jamais *that*).
 
 **13.** → *The man **with whom** I spoke is the headmaster.* — préposition + ***whom*** (jamais *that* après une préposition).
 

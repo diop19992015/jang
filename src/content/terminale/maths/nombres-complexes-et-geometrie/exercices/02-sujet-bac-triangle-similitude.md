@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Alignement, cercle et similitude directe
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Écris les affixes des points avant tout : M(x ; y) ↦ z_M = x + iy.
   - Pour l'alignement, calcule le quotient des affixes des vecteurs et montre qu'il est réel.

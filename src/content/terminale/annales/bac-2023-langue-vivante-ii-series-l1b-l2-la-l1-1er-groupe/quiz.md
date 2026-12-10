@@ -41,8 +41,8 @@ Que signifie le pronom « it » dans le paragraphe 2 (item 13) ?
 Dans la phrase « Educating women is a (16) (necessary)… », quelle forme est correcte et pourquoi ?
 
 - [ ] necessary : l'adjectif après « is »
-- [x] necessity : le sujet du verbe « is » doit être un nom
 - [ ] necessarily : l'adverbe modifie le verbe
 - [ ] necessaries : le pluriel s'impose
+- [x] necessity : le sujet du verbe « is » doit être un nom
 
 > Après le verbe être, il faut un nom : **necessity** (item 16 du corrigé officiel). « Necessary » est l'adjectif (une solution nécessaire) ; « necessarily » est un adverbe ; « necessaries » n'existe pas dans ce contexte. De même, « (17) (educated) » → **uneducated** et « (19) (strong) » → **strongly**.

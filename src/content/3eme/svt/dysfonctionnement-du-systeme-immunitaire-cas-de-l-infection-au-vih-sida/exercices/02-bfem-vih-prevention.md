@@ -2,7 +2,6 @@
 titre: Sujet type BFEM — Infection au VIH : mécanisme, stades et prévention
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Lis le document sur le cycle en repérant d'abord la fixation : tout part du récepteur CD4.
   - Pour les stades, appuie-toi sur le tableau des taux de LT4 et sur la durée des phases.

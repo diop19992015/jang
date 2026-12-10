@@ -7,8 +7,8 @@ demo: false
 
 Simplifier $e^3 \times e^{-5}$ :
 
-- [ ] $e^{15}$
 - [x] $e^{-2}$
+- [ ] $e^{15}$
 - [ ] $e^{-2/15}$
 - [ ] $1$
 
@@ -18,12 +18,12 @@ Simplifier $e^3 \times e^{-5}$ :
 
 Combien de solutions a l'équation $e^{2x} = -4$ ?
 
-- [ ] Une : $x = ln(-4)$
-- [ ] Deux
+- [ ] Une : $x = \ln(-4)$
 - [x] Aucune
+- [ ] Deux
 - [ ] Infinité
 
-> Pour tout réel $x$, $e^{2x} > 0$ : l'exponentielle ne peut jamais valoir un nombre négatif. L'équation n'admet donc aucune solution (et $ln(-4)$ n'est pas défini).
+> Pour tout réel $x$, $e^{2x} > 0$ : l'exponentielle ne peut jamais valoir un nombre négatif. L'équation n'admet donc aucune solution (et $\ln(-4)$ n'est pas défini).
 
 ## Question
 

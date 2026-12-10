@@ -72,10 +72,10 @@ $$
 Produit scalaire :
 
 $$
-\overrightarrow{AB}\cdot\overrightarrow{AC}=3\times(-3)+4\times7=-9+19=10.
+\overrightarrow{AB}\cdot\overrightarrow{AC}=3\times(-3)+4\times7=-9+28=19.
 $$
 
-b) Le produit scalaire vaut $10>0$ : l’angle $\widehat{BAC}$ est **aigu**. Le triangle $ABC$ n’est pas rectangle en $A$ (cela ne dit rien sur les autres angles).
+b) Le produit scalaire vaut $19>0$ : l’angle $\widehat{BAC}$ est **aigu**. Le triangle $ABC$ n’est pas rectangle en $A$ (cela ne dit rien sur les autres angles).
 
 **6.** On utilise la relation d’Al-Khachi avec l’angle en $B$ :
 

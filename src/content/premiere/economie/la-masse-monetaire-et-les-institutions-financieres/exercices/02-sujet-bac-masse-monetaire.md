@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Masse monétaire, contreparties et institutions financières
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Commence par classer chaque actif : paiement immédiat (M1) ou délai (M2/M3).
   - Pour les contreparties, distingue banque centrale (avoirs) et banque commerciale (créance).

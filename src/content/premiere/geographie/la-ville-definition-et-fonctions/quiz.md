@@ -7,9 +7,9 @@ demo: false
 
 Qu’est-ce qui distingue fondamentalement une ville d’un village ?
 
-- [x] La prédominance des activités non agricoles et des fonctions de commandement
 - [ ] La présence d’une école
 - [ ] Le nombre d’arbres
+- [x] La prédominance des activités non agricoles et des fonctions de commandement
 - [ ] La distance de la capitale
 
 > Une ville concentre **population, commerces, services et commandement** : c’est la nature des **activités** (industrie, commerce, administration) qui fait la différence, pas la taille seule.
@@ -18,10 +18,10 @@ Qu’est-ce qui distingue fondamentalement une ville d’un village ?
 
 Combien de fonctions peut-on citer pour définir la ville ?
 
-- [x] Six : administrative, économique, commerciale, religieuse, culturelle, touristique
 - [ ] Une seule : le commerce
 - [ ] Trois, et elles sont toujours présentes
 - [ ] Zéro, la ville n’a pas de fonction
+- [x] Six : administrative, économique, commerciale, religieuse, culturelle, touristique
 
 > On distingue les fonctions **administrative, économique, commerciale, religieuse, culturelle et touristique** : chaque ville combine plusieurs d’entre elles.
 
@@ -29,9 +29,9 @@ Combien de fonctions peut-on citer pour définir la ville ?
 
 Pourquoi Touba est-elle devenue une grande ville ?
 
-- [x] Grâce à sa fonction religieuse (mosquée, moussemba) et commerciale
 - [ ] Parce qu’elle est la capitale politique du Sénégal
 - [ ] Parce qu’elle est un port maritime
+- [x] Grâce à sa fonction religieuse (mosquée, moussemba) et commerciale
 - [ ] Parce qu’elle abrite le parlement
 
 > **Touba** n’est pas une capitale : c’est un pôle **religieux** (lieu de pèlerinage) et **marchand**, qui attire des centaines de milliers de visiteurs chaque année — la hiérarchie urbaine reflète aussi la culture.
@@ -40,8 +40,8 @@ Pourquoi Touba est-elle devenue une grande ville ?
 
 Quel est le rang de Dakar dans la hiérarchie urbaine sénégalaise ?
 
-- [x] Une métropole nationale et internationale (≈ 3,2 millions d’habitants)
 - [ ] Une petite ville touristique
+- [x] Une métropole nationale et internationale (≈ 3,2 millions d’habitants)
 - [ ] Une ville moyenne régionale
 - [ ] Un bourg administratif
 

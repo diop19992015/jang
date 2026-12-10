@@ -48,7 +48,7 @@ $$
 
 Contrairement au carbone ou à l’azote, le phosphore **ne possède pas de forme gazeuse** : son cycle est un cycle **géochimique lent**. La roche s’érode, le phosphate se libère dans le sol, est prélevé par les plantes, transmis dans la chaîne alimentaire, puis rendu au sol par les déjections et les détritus. L’apport massif d’engrais phosphatés et le ruissellement vers la mer créent l’**eutrophisation** des eaux côtières (algues, manque d’oxygène).
 
-:::conseil Contexte sénégalais
+:::remarque Contexte sénégalais
 Dans les **Niayes** (périmètres maraîchers de Dakar et Thiès) et les zones de culture du **mil, du riz et de l’arachide**, les sols sont souvent pauvres en phosphore : l’apport d’engrais phosphatés est la condition d’une bonne récolte — à condition de doser juste.
 :::
 
@@ -155,7 +155,7 @@ La gestion des déchets suit une **hiérarchie** (du meilleur au pire) :
 
 Les **plastiques biodégradables** (à base d’amidon de manioc ou de canne) et les **matières biosourcées** constituent des pistes de substitution, sans pour autant justifier le gaspillage.
 
-:::conseil Contexte sénégalais
+:::remarque Contexte sénégalais
 Le Sénégal a interdit progressivement les **sacs plastiques fins** (loi de 2015 puis interdiction de mise sur le marché) et développe le **tri à la source** avec les coopératives de ramassage de Dékar : ces exemples font de très bonnes preuves dans un exposé ou une dissertation.
 :::
 

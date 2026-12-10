@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Dissertation et discussion
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifie d’abord le type de sujet et le sens exact de « le seul maître ».
   - Construis une problématique qui contient une difficulté (opposition ou condition).
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet de BAC (série L et S, session 2023, sujet adapté) :**
+**Sujet type BAC (séries L et S) :**
 
 > **« L’expérience est le seul maître de l’homme. »**
 

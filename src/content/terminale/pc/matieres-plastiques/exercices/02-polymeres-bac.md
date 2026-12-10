@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Reconnaître un polymère et ses déchets
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifie la fonction qui a réagi dans chaque monomère.
   - Compare les masses molaires avant d’appliquer $n = M/M_m$.

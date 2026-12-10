@@ -7,8 +7,8 @@ demo: false
 
 Quelle est la formule générale de la série des alcanes ?
 
-- [x] $C_nH_{2n+2}$
 - [ ] $C_nH_{2n}$
+- [x] $C_nH_{2n+2}$
 - [ ] $C_nH_{2n-2}$
 - [ ] $C_nH_n$
 
@@ -42,7 +42,7 @@ Quel est le principal danger d’une combustion incomplète du gaz dans une cuis
 
 - [ ] La production d’eau qui dégrade les murs
 - [ ] La production de dioxyde de carbone inodore
-- [x] La production de monoxyde de carbone $CO$, gaz toxique et inodore
 - [ ] La disparition du dioxygène de l’air sans autre conséquence
+- [x] La production de monoxyde de carbone $CO$, gaz toxique et inodore
 
 > Sans assez de dioxygène, le gaz forme du monoxyde de carbone $CO$ : incolore, inodore, il se fixe sur le sang et peut provoquer l’intoxication voire la mort. C’est pourquoi il faut aérer la cuisine et ne jamais laisser tourner un groupe électrogène à l’intérieur.

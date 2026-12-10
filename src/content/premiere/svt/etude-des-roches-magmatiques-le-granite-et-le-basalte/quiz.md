@@ -19,8 +19,8 @@ D’où vient la texture du granite (gros cristaux visibles) ?
 Pourquoi le basalte est-il plus sombre que le granite ?
 
 - [ ] Parce qu’il s’est refroidi à la nuit
-- [x] Parce qu’il est riche en fer et magnésium (olivine, pyroxène)
 - [ ] Parce qu’il contient des fossiles brûlés
+- [x] Parce qu’il est riche en fer et magnésium (olivine, pyroxène)
 - [ ] Parce qu’il vient du manteau alors que le granite vient de la croûte
 
 > La couleur sombre du **basalte** reflète sa **composition** : pauvre en silice, riche en minéraux ferromagnésiens foncés (olivine, pyroxène). Le granite, riche en quartz et feldspath clairs, est clair.

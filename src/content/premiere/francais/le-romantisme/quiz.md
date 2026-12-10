@@ -7,9 +7,9 @@ demo: false
 
 Quel événement explique le mieux la mélancolie du romantisme après 1830 ?
 
-- [x] Le retour de la monarchie après 1815 et la déception des idéaux de liberté
 - [ ] La Révolution française de 1789
 - [ ] La publication de l’Encyclopédie
+- [x] Le retour de la monarchie après 1815 et la déception des idéaux de liberté
 - [ ] La guerre de 1914
 
 > Après l’**Empire**, la **Restauration** (1815-1830) ramène les rois et la censure : les romantiques, qui ont cru en la liberté, sont **déçus**. D’où la nostalgie, la solitude et la nuit qui dominent la poésie après 1830.
@@ -18,9 +18,9 @@ Quel événement explique le mieux la mélancolie du romantisme après 1830 ?
 
 Dans « Ô temps, suspends ton vol ! » de Lamartine, quels procédés dominent ?
 
-- [x] Une apostrophe adressée au temps et une hyperbole
 - [ ] Une strophe didactique et une ironie
 - [ ] Un discours indirect libre
+- [x] Une apostrophe adressée au temps et une hyperbole
 - [ ] Une allégorie satirique
 
 > *« Ô temps »* est une **apostrophe** (interpellation directe) ; vouloir arrêter le vol du temps est une **hyperbole** (exagération). L’ensemble relève du registre **élégiaque** : la prière au temps traduit le deuil.
@@ -30,8 +30,8 @@ Dans « Ô temps, suspends ton vol ! » de Lamartine, quels procédés dominent 
 Quel ouvrage est le manifeste du drame romantique ?
 
 - [ ] *Hernani*
-- [x] La préface de *Cromwell* (1827)
 - [ ] *Les Méditations*
+- [x] La préface de *Cromwell* (1827)
 - [ ] *Le Rouge et le Noir*
 
 > La **préface de *Cromwell*** (1827) théorise la **mêlée des genres** et la liberté des règles. *Hernani* (1830) est la mise en pratique qui déclenche la « bataille », mais le manifeste écrit est bien la préface.

@@ -90,6 +90,8 @@ $$
 | Oxygène dissous | > 8 mg·L$^{-1}$ | < 4 mg·L$^{-1}$ |
 | pH | 6,5 – 8,5 | valeur extrême |
 
+:::
+
 :::formule Eutrophisation
 $$
 \text{Nitrates/ phosphates} \longrightarrow \text{prolifération d’algues}
@@ -116,4 +118,3 @@ Le platine et le rhodium convertissent $\mathrm{CO}$ et $\mathrm{NO}$ en espèce
 | Déchets | tri, compostage, recyclage | réduction à la source |
 | CFC | fluides de substitution | accord de Montréal (1987) |
 | Climat | efficacité énergétique | accord de Paris (2015) |
-:::

@@ -19,8 +19,8 @@ Que signifie la devise classique « plaire et instruire » ?
 Combien de temps l’action doit-elle durer selon l’unité de temps classique ?
 
 - [ ] Une heure
-- [x] Vingt-quatre heures au maximum
 - [ ] Une semaine
+- [x] Vingt-quatre heures au maximum
 - [ ] Trois jours
 
 > L’**unité de temps** limite l’action à **une journée (24 heures)**, pour que le spectateur croie à l’histoire. L’**unité d’action** impose une seule intrigue et l’**unité de lieu** un seul décor — les trois règles du théâtre classique.

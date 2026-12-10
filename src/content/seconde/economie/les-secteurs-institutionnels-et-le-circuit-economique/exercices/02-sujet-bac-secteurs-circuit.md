@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Secteurs institutionnels et circuit économique
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Classe toujours par activité principale puis ressource principale.
   - Dans le circuit, donne le flux ET sa contrepartie monétaire.

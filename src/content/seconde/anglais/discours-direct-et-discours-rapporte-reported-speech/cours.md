@@ -96,6 +96,8 @@ Quand le **verbe introducteur est au passé** (*said, told, explained*), les tem
 :::remarque L’introducteur au présent
 *I **know** you **are** right.* → *He **knows** I **am** right.* — le recul est lié au **passé de l’introducteur** (*said*), pas au discours en soi. Si l’introducteur reste au présent ou si la nouvelle est toujours vraie, les temps **ne bougent pas**.
 
+:::
+
 :::piege Deux reculs inutiles
 - ✗ *He said he had had no time* (si le direct était déjà *had no time* au passé simple…) → retenez : on ne recule **qu’une fois**, et seulement si le temps le permet (*had seen* ne devient pas *had had seen*).
 - ✗ *She told me she **has** been ill* (après *told*) → *she **had been** ill*, sauf si l’état dure encore **et** que l’on veut l’insister (cas toléré : *she has been ill* pour une nouvelle toujours valable).

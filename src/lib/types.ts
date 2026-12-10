@@ -100,7 +100,9 @@ export const MATIERES_DU_NIVEAU: Record<NiveauId, MatiereId[]> = {
     "geographie",
     "economie",
     "anglais",
-    "philosophie",
+    // Pas de philosophie : son passage en Première est suspendu (programme officiel,
+    // note de 2006) ; la matière s'enseigne en Terminale. Les chapitres de Première
+    // restent en brouillon dans src/content/premiere/philosophie.
     "pc",
     "svt",
   ],

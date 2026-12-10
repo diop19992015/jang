@@ -1,5 +1,5 @@
 ---
-titre: Limite et continuité
+titre: Limites et continuité
 accroche: Limites et opérations · Continuité et prolongement · Théorème des valeurs intermédiaires
 series: L, S1, S3
 ordre: 4

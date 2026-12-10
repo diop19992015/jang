@@ -8,8 +8,8 @@ demo: false
 Que signifie le principe d’actualisme en paléogéographie ?
 
 - [ ] Les milieux actuels sont identiques à ceux du passé, sans aucun changement
-- [x] Le présent est la clé du passé : les mêmes indices donnent les mêmes milieux, hier et aujourd’hui
 - [ ] Seuls les fossiles permettent de reconstituer le passé
+- [x] Le présent est la clé du passé : les mêmes indices donnent les mêmes milieux, hier et aujourd’hui
 - [ ] Le passé géologique est totalement irréconnaissable
 
 > L’**actualisme** (uniformitarisme) fonde la paléogéographie : on interprète les anciennes roches avec les **modèles des milieux actuels** (un sable à ondes de ripple indique un courant faible, hier comme aujourd’hui). Cela ne veut pas dire que rien ne change : ce sont les **lois d’observation** qui restent les mêmes.
@@ -19,9 +19,9 @@ Que signifie le principe d’actualisme en paléogéographie ?
 Une couche d’argiles grises contenant des ammonites repose sur des sables rouges à traces de pas. Que faut-il en déduire ?
 
 - [ ] Une érosion a effacé le milieu continental
-- [x] Une transgression marine : la mer a gagné sur le continent, les fossiles marins étant au-dessus des roches continentales
 - [ ] Une régression : la mer s’est retirée
 - [ ] Les sables sont d’origine marine
+- [x] Une transgression marine : la mer a gagné sur le continent, les fossiles marins étant au-dessus des roches continentales
 
 > Les **ammonites** sont des fossiles de **mer ouverte** : leur présence au-dessus de sables continentaux (rouges, oxydés, à traces de pas) prouve que la mer a **envahi** l’ancien littoral : c’est une **transgression**. La **régression**, c’est l’inverse (roches continentales au-dessus de roches marines).
 

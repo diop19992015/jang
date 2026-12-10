@@ -1,7 +1,7 @@
 ---
 titre: Systèmes d’équations et d’inéquations
 accroche: Systèmes de 3 ou 4 équations (pivot de Gauss) · Systèmes d’inéquations à 2 inconnues · Problèmes d’optimisation
-series: L, S1, S3, S2, S4, S5
+series: L
 ordre: 1
 duree: 45
 demo: false

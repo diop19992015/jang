@@ -2,7 +2,6 @@
 titre: Sujet type BFEM — Hydrocarbures, combustion et utilisation
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Applique la règle des séries : x = 2n+2 → alcane, x = 2n → alcène, x = 2n-2 → alcyne.
   - Écris l’équation, équilibre-la (C, puis H, puis O), puis compte les atomes des deux côtés.

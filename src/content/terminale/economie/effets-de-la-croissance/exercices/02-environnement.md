@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Croissance, environnement et développement durable
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Argumente en deux temps : effets positifs puis coûts écologiques.
   - Donne un exemple concret pour chaque coût (pêche, phosphates, déchets).

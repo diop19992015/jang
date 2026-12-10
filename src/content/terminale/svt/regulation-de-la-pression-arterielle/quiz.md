@@ -18,10 +18,10 @@ Quelle est la formule qui relie pression artérielle, débit cardiaque et résis
 
 Que font les barorécepteurs quand la pression artérielle augmente ?
 
-- [x] Ils envoient des impulsions au bulbe qui active le nerf vague, faisant baisser la PA
 - [ ] Ils déclenchent la sécrétion d’adrénaline
 - [ ] Ils ferment les artères
 - [ ] Ils ne réagissent pas aux variations de pression
+- [x] Ils envoient des impulsions au bulbe qui active le nerf vague, faisant baisser la PA
 
 > Les **barorécepteurs** (carotide, aorte) sont étirés par la montée de pression : leur message augmente l’activité du **nerf vague** (cœur ralentit) et diminue le sympathique (artères se dilatent) → la PA **redescend**. C’est une rétroaction négative.
 
@@ -29,9 +29,9 @@ Que font les barorécepteurs quand la pression artérielle augmente ?
 
 Quelle est la durée typique de la régulation nerveuse de la PA ?
 
-- [x] Quelques secondes
 - [ ] Quelques jours
 - [ ] Plusieurs mois
+- [x] Quelques secondes
 - [ ] Elle est immédiate et permanente sans délai
 
 > La voie **nerveuse** est la plus rapide : les barorécepteurs, le bulbe et les nerfs interviennent en **quelques secondes**. Les hormones interviennent en minutes et la régulation rénale en heures ou jours.

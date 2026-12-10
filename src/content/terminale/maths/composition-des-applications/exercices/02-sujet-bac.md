@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Fonctions composées, domaine et variations
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Pour la composition, commence par calculer (g∘f)(x) avant toute étude.
   - Le domaine se traite en deux temps : domaine de f, puis f(x) ∈ D_g.

@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Étude, tracé et résolution graphique avec paramètre
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Écris $f(x) = x + \dfrac{4}{x}$ : le terme $x$ donne l’asymptote oblique, le terme $\dfrac{4}{x}$ les limites en $0$.
   - $f'(x) = 1 - \dfrac{4}{x^2} = \dfrac{(x - 2)(x + 2)}{x^2}$ : les racines sont $-2$ et $2$.
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet type BAC — session 2023 (barème : 10 points)**
+**Sujet type BAC (barème : 10 points)**
 
 Soit $f$ la fonction définie sur $\mathbb{R} \setminus \{0\}$ par
 $$

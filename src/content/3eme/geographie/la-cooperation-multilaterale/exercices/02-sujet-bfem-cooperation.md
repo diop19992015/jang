@@ -2,7 +2,6 @@
 titre: Type BFEM — La coopération multilatérale et le Sénégal
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Repère d'abord les sigles et les dates dans les documents.
   - Pour « portée et limites », rédige deux paragraphes distincts avec un exemple concret.

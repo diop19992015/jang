@@ -2,7 +2,6 @@
 titre: Sujet type BFEM — Statistiques complètes
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Dans la partie A, rappelle-toi que la somme des fréquences doit valoir exactement 1.
   - Dans la partie B, chaque angle est égal à 360° multiplié par la fréquence.

@@ -16,10 +16,10 @@
 
 | Question | Résultat clé |
 | --- | --- |
-| A | $\left\|\frac{z_1}{z_2}\right\|=\frac{\|z_1\|}{\|z_2\|}$, $\arg(z_1z_2)=\arg z_1+\arg z_2\;[2\pi]$ |
+| A | $\left\vert \frac{z_1}{z_2}\right\vert=\frac{\vert z_1\vert}{\vert z_2\vert}$, $\arg(z_1z_2)=\arg z_1+\arg z_2\;[2\pi]$ |
 | B.1 | $\beta = i$ (système $-4x^2+12x-8=0$ et $-x^3+5x^2-5x+1=0$) |
 | B.2 | $g(z)=z^2+(4-4i)z-1-8i$, $\Delta'=1$ → $P(z)=(z-i)(z+3-2i)(z+1-2i)$ |
-| B.3 | $z=\frac12(-1+i)$ → $\|z\|=\frac{\sqrt2}{2}$, $\arg z=\frac{3\pi}{4}$ → $(\overrightarrow{AB};\overrightarrow{AC})=\frac{3\pi}{4}$ |
+| B.3 | $z=\frac12(-1+i)$ → $\vert z\vert=\frac{\sqrt2}{2}$, $\arg z=\frac{3\pi}{4}$ → $(\overrightarrow{AB};\overrightarrow{AC})=\frac{3\pi}{4}$ |
 | B.4 | $a=-\frac12+\frac12i$, $b=-\frac12+\frac72i$ ; $k=\frac{\sqrt2}{2}$, $\theta=\frac{3\pi}{4}$ |
 | B.4c | $(\mathcal{C}') : x^2+(y-1)^2=2$ (centre $C(0;1)$, rayon $\sqrt2$) |
 

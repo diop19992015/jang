@@ -7,8 +7,8 @@ demo: false
 
 En quelle année et dans quelle ville la CEDEAO a-t-elle été créée ?
 
-- [ ] 1994 à Ouagadougou
 - [x] 1975 à Lagos
+- [ ] 1994 à Ouagadougou
 - [ ] 2002 à Addis-Abeba
 - [ ] 1992 à Maastricht
 
@@ -18,8 +18,8 @@ En quelle année et dans quelle ville la CEDEAO a-t-elle été créée ?
 
 Quel est le niveau d’intégration de la CEDEAO ?
 
-- [ ] Une simple zone de libre-échange
 - [x] Un marché commun : libre circulation des personnes, des biens, des services et des capitaux
+- [ ] Une simple zone de libre-échange
 - [ ] Une union économique et monétaire avec une monnaie unique déjà en circulation
 - [ ] Une organisation militaire sans volet économique
 
@@ -30,9 +30,9 @@ Quel est le niveau d’intégration de la CEDEAO ?
 Quelle organisation regroupe le Sénégal, la Côte d’Ivoire, le Bénin, le Togo, le Burkina Faso, le Mali, le Niger et la Guinée-Bissau avec le franc CFA ?
 
 - [ ] La CEDEAO
-- [x] L’UEMOA
 - [ ] L’Union européenne
 - [ ] L’ASEAN
+- [x] L’UEMOA
 
 > L’**UEMOA** (Union économique et monétaire ouest-africaine), créée le **10 janvier 1994**, réunit **8 États** autour du **franc CFA** (XOF), arrimé à l’euro et géré par la **BCEAO**. Tous ces pays appartiennent aussi à la CEDEAO.
 
@@ -41,8 +41,8 @@ Quelle organisation regroupe le Sénégal, la Côte d’Ivoire, le Bénin, le To
 Quel est le niveau d’intégration le plus avancé atteint par l’Union européenne ?
 
 - [ ] Une union douanière seulement
-- [x] Une union économique et monétaire, avec l’euro pour 20 États
 - [ ] Un marché commun sans monnaie
+- [x] Une union économique et monétaire, avec l’euro pour 20 États
 - [ ] Une zone de libre-échange
 
 > L’**UE** est une **union économique et monétaire** : marché intérieur (4 libertés), coordination des politiques et **euro** pour 20 des 27 membres. C’est le niveau d’intégration le plus élevé, que la CEDEAO n’a pas encore atteint.

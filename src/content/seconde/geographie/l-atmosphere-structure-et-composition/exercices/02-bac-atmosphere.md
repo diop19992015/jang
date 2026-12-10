@@ -1,9 +1,8 @@
 ---
-titre: "BAC — L’atmosphère : analyse de documents"
+titre: "Sujet type BAC — L’atmosphère : analyse de documents"
 description: Sujet d’examen — analyse de schéma de l’atmosphère et de documents sur la couche d’ozone.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Sur un schéma vertical, lis l’échelle d’altitude avant de répondre.
   - Distingue toujours « couche d’ozone » (UV) et « effet de serre » (réchauffement).
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** Schéma vertical de l’atmosphère : troposphère (0-12 km), stratosphère (12-50 km) avec la couche d’ozone (15-35 km), mésosphère (50-85 km), thermosphère (85-1 000 km) ; courbe de température en pointillés.
 

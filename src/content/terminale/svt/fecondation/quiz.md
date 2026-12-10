@@ -8,9 +8,9 @@ demo: false
 Où se déroule la fécondation chez la femme ?
 
 - [ ] Dans l’ovaire
-- [x] Dans la trompe de Fallope
 - [ ] Dans l’utérus
 - [ ] Dans le vagin
+- [x] Dans la trompe de Fallope
 
 > L’ovulation libère l’ovocyte dans le **pavillon de la trompe de Fallope** ; c’est dans le tiers supérieur de la **trompe** (l’ampoule) que les spermatozoïdes rencontrent l’ovocyte, **12 à 24 heures** après l’ovulation. L’utérus n’est le lieu que de la **nidation**, une semaine plus tard.
 
@@ -19,8 +19,8 @@ Où se déroule la fécondation chez la femme ?
 Quel est le nombre de chromosomes d’un œuf fécondé chez l’homme ?
 
 - [ ] 23
-- [ ] 44
 - [x] 46
+- [ ] 44
 - [ ] 92
 
 > L’ovule et le spermatozoïde sont **haploïdes** ($n = 23$). Leur fusion donne un œuf **diploïde** : $23 + 23 = \mathbf{46}$ chromosomes, comme toutes les cellules somatiques. Le nombre de chromosomes est restauré — c’est le rôle de la fécondation après la réduction méiotique.
@@ -41,8 +41,8 @@ Quel mécanisme assure la monospermie, c’est-à-dire l’entrée d’un seul s
 Quel est le stade de l’embryon au moment de la nidation, environ 7 à 10 jours après la fécondation ?
 
 - [ ] La morula
-- [x] Le blastocyste
 - [ ] L’œuf à 2 cellules
 - [ ] Le gamète
+- [x] Le blastocyste
 
 > Après la **segmentation** (mitoses sans croissance), l’embryon passe par la **morula** (amas de 16 cellules, $\approx 3$ jours) puis forme le **blastocyste** ($5$–$6$ jours) : une cavité, la **môle embryonnaire** (future partie embryonnaire) et le **trophoblaste** (futur placenta). C’est le blastocyste qui s’implante dans l’**endomètre** : c’est la **nidation**.

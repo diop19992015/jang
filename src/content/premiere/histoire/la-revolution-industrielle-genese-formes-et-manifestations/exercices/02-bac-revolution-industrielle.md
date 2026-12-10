@@ -1,8 +1,7 @@
 ---
-titre: "BAC — La révolution industrielle : analyse de documents"
+titre: "Sujet type BAC — La révolution industrielle : analyse de documents"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Analyse d’abord la nature et la date de chaque document, puis ce qu’il apporte.
   - Relie toujours le document au cours : genèse, formes, manifestations.
@@ -11,7 +10,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** « En cinquante ans, Manchester est passée de 20 000 à plus de 300 000 habitants. Les ouvriers logent dans des caves où deux familles partagent une pièce ; le choléra y revient chaque année. » (D’après un rapport sanitaire, 1842.)
 

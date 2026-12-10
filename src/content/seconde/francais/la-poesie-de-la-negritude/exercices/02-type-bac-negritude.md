@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Poésie de la négritude
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Situez l’auteur, l’année et le mouvement avant toute analyse.
   - Nommez le verset, l’incantation et les images avec une citation chacun.

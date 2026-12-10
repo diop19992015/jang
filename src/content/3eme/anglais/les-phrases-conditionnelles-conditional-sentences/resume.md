@@ -48,7 +48,7 @@ objectifs:
 2. ~~*If I would have money…*~~ → *If I had money, I would buy a bike.*
 3. ~~*If he had revised, he would pass*~~ → *If he had revised, he **would have** passed.*
 4. ~~*If I was you…*~~ (à l’écrit) → *If I **were** you…*
-5. Oublier la virgule : ~~*If it rains we will stay*~~ → *If it rains**,** we will stay.*
+5. Oublier la virgule : ~~*If it rains we will stay*~~ → *If it **rains,** we will stay.*
 :::
 
 ## Vocabulaire

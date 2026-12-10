@@ -59,8 +59,8 @@ Quand un marqueur est présent, il impose presque toujours son temps : *yesterda
 | Il n’était pas encore arrivé | *He **hadn’t arrived** yet.* |
 | Quand j’aurai fini… | *When I **finish**…* (jamais *will finish*) |
 | Avant, j’habitais à Saint-Louis | *I **used to** live in Saint-Louis.* |
-| Je vais le faire (décision) | *I**’m going to** do it.* |
-| Je le ferai (sur le moment) | *I**’ll** do it.* |
+| Je vais le faire (décision) | ***I’m going to** do it.* |
+| Je le ferai (sur le moment) | ***I’ll** do it.* |
 
 ## Choisir le temps en 5 étapes
 

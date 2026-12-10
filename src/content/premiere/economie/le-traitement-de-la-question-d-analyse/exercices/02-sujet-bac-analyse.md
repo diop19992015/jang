@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Traitement complet d’une question d’analyse
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Lis d’abord le verbe de chaque question et le nombre de points.
   - Ici : thèse (rôle du crédit) / antithèse (limites et coûts) / synthèse (régulation).
@@ -11,7 +10,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC économique, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** « Entre 2013 et 2023, le crédit bancaire à l’économie de la zone UEMOA a progressé d’environ 7 % par an en moyenne, porté par le crédit aux entreprises et au secteur immobilier. Le taux d’intérêt moyen pratiqué par les banques sénégalaises se situe entre 10 % et 18 % par an. » (D’après les rapports de la BCEAO.)
 

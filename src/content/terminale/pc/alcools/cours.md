@@ -17,6 +17,8 @@ source: https://samacours.com/programmes/terminale/sciences
 :::remarque À quoi ça sert au BAC ?
 Les alcools sont le chapitre pivot de la chimie organique du BAC : le programme en fait la **fonction charnière** entre les alcanes (oxydation) et les composés carbonylés (aldéhydes, acides). Les questions types : classer un alcool (primaire, secondaire, tertiaire), écrire l’équation de son **oxydation ménagée**, exploiter une **déshydratation** pour préparer un alcène, et écrire une **estérification**. Trois équations à maîtriser sur le bout des doigts, et la nomenclature (suffixe **-ol**) qui va avec.
 
+:::
+
 ## Classification et nomenclature
 
 :::definition Alcool
@@ -173,7 +175,7 @@ Les esters sont à l’origine des odeurs fruitées : parfums, arômes alimentai
 :::methode Écrire une estérification
 1. Dessiner l’acide : couper la liaison $O-H$ de l’acide et le $H$ du –OH de l’alcool.
 2. Associer : l’oxygène de l’alcool attaque le carbone du $C=O$ → $R-COO-R'$.
-3. Ne pas oublier la **molécule d’eau** formée et le signe $\\rightleftharpoons$.
+3. Ne pas oublier la **molécule d’eau** formée et le signe $\rightleftharpoons$.
 4. Indiquer le catalyseur $H_2SO_4$ concentré au-dessus de la flèche.
 :::
 
@@ -204,5 +206,5 @@ L’éthanol est produit à partir de la **canne à sucre** et de la bagasse (bi
 - Propriétés : liaisons hydrogène (ébullition élevée), miscibilité des petits alcools avec l’eau.
 - Oxydation ménagée ($KMnO_4$ dilué) : 1° → aldéhyde → acide carboxylique ; 2° → cétone ; 3° → **NR**.
 - Déshydratation ($H_2SO_4$, chauffage) → alcène (règle de Saytzeff) ; réaction d’élimination.
-- Estérification : acide + alcool $\\rightleftharpoons$ ester + eau, catalyse $H_2SO_4$ (réversible).
+- Estérification : acide + alcool $\rightleftharpoons$ ester + eau, catalyse $H_2SO_4$ (réversible).
 - Le permanganate se **décolore** avec un alcool oxydable : base du test d’identification.

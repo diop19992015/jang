@@ -18,8 +18,8 @@ Dans un montage en série de trois lampes, une lampe grille. Que se passe-t-il ?
 
 Quel est le sens conventionnel du courant à l’extérieur d’un générateur ?
 
-- [ ] De la borne négative vers la borne positive
 - [x] De la borne positive vers la borne négative
+- [ ] De la borne négative vers la borne positive
 - [ ] Dans les deux sens simultanément
 - [ ] Du centre du générateur vers l’extérieur
 
@@ -41,8 +41,8 @@ $q = 60\ \mathrm{C}$ traversent une section de fil pendant $t = 15\ \mathrm{s}$.
 Dans une installation domestique, les prises sont montées :
 
 - [ ] en série, pour économiser le fil
-- [x] en dérivation, pour que chaque appareil fonctionne indépendamment
 - [ ] en série, afin que le courant soit le même partout
+- [x] en dérivation, pour que chaque appareil fonctionne indépendamment
 - [ ] ni en série ni en dérivation, les prises sont isolées
 
 > Les prises sont en **dérivation** : chaque branche est indépendante, la coupure d’un appareil n’affecte pas les autres. C’est aussi plus sûr : une seule branche peut être coupée par un disjoncteur.

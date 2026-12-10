@@ -37,7 +37,7 @@ Les mots suivants rendent la phrase **négative en sens** → le tag devient **p
 :::piege Les trois pièges les plus fréquents au BAC
 1. ***I am*** → ***aren’t I*** : il n’existe pas de *amn’t* dans l’anglais standard.
 2. ***Let’s*** → ***shall we*** mais ***Let us*** → ***will you*** : l’apostrophe change tout.
-3. *You **have** a car* → ***don’t you*** (verbe lexical) vs *You**’ve** finished* → ***haven’t you*** (auxiliaire).
+3. *You **have** a car* → ***don’t you*** (verbe lexical) vs ***You’ve** finished* → ***haven’t you*** (auxiliaire).
 :::
 
 ## Intonation et réponses

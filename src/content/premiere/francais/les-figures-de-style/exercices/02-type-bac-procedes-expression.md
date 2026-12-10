@@ -2,7 +2,6 @@
 titre: Type BAC — Analyser les procédés d’expression d’un texte
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Classez les figures par familles (analogie, substitution, opposition, sonorités) plutôt que de les lister.
   - Pour chaque figure : citation + nom + définition + effet, toujours dans le même ordre.

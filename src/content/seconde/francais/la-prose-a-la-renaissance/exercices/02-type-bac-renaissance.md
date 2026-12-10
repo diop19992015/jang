@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Commentaire d’un texte de la Renaissance
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifiez d’abord le type de prose (d’idées ou narrative) et l’auteur.
   - Analysez les registres (sérieux, comique) : leur mélange est signe de Renaissance.

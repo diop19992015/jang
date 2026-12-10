@@ -7,8 +7,8 @@ demo: false
 
 Quel est le bon ordre des zones éco-climatiques du nord au sud au Sénégal ?
 
-- [x] Sahélienne → soudanienne → guinéenne
 - [ ] Guinéenne → soudanienne → sahélienne
+- [x] Sahélienne → soudanienne → guinéenne
 - [ ] Soudanienne → guinéenne → sahélienne
 - [ ] Sahélienne → guinéenne → soudanienne
 
@@ -29,8 +29,8 @@ Quelle végétation caractérise l’écosystème sahélien ?
 
 Le parc du Djoudj est avant tout important pour :
 
-- [ ] La production de riz
 - [x] Les oiseaux migrateurs et la biodiversité
+- [ ] La production de riz
 - [ ] L’exploitation du pétrole
 - [ ] L’industrie textile
 

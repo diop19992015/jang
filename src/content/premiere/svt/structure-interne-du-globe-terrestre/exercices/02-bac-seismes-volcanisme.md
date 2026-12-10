@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Séismes, coupe du globe et volcanisme
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : identifiez l’ordre d’arrivée P puis S, et lisez le délai.
   - Document 2 : associez chaque couche à sa limite et à sa nature (liquide ou solide).

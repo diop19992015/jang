@@ -18,10 +18,10 @@ Le polynôme $P(z) = z^{3} - (4 + 11i)z^{2} + (-33 + 32i)z + 60 + 27i$ admet $3i
 
 Dans le sondage, $p(A_1) = 0{,}47$ (déclare voter A), $p(A_2/A_1) = 0{,}9$ et $p(A_2/B_1) = 0{,}2$. Quelle est la probabilité qu'une personne choisie vote effectivement pour le candidat A ?
 
+- [x] $0{,}529$, soit 529 chances sur 1000 : on confirme l'agent
 - [ ] $0{,}423$, car on ne retient que les personnes qui disent vrai
 - [ ] $0{,}47$, car c'est l'intention de vote déclarée
 - [ ] $0{,}471$, car c'est la probabilité de voter pour B
-- [x] $0{,}529$, soit 529 chances sur 1000 : on confirme l'agent
 
 > La formule des probabilités totales donne $p(A_2) = p(A_1)p(A_2/A_1) + p(B_1)p(A_2/B_1) = 0{,}47 \times 0{,}9 + 0{,}53 \times 0{,}2 = 0{,}423 + 0{,}106 = 0{,}529$. L'agent a donc raison. Les autres propositions oublient une branche de l'arbre ou confondent intention déclarée et vote réel.
 

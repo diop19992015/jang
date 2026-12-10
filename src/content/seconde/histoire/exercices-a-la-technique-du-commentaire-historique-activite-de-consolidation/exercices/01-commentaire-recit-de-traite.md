@@ -3,7 +3,6 @@ titre: "Commentaire : un récit de traite atlantique"
 description: Appliquer la méthode du commentaire à une source écrite.
 difficulte: 1
 type: entrainement
-annee: 2024
 series: L, S1, S2, S3, S4, S5
 ordre: 1
 duree: 15

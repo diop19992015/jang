@@ -2,7 +2,6 @@
 titre: Type BAC — Commentaire d’un extrait de Mariama Bâ
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Situez Mariama Bâ (Sénégal, 1979, roman épistolaire) avant d’analyser.
   - Montrez que la lettre est un outil politique : elle s’adresse à toutes les femmes.

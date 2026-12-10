@@ -2,7 +2,6 @@
 titre: Type BFEM — Accords, participe passé et orthographe d’usage
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Repère d’abord l’auxiliaire du verbe : être, avoir ou verbe pronominal.
   - Cherche le COD et dis-toi s’il est placé avant ou après le verbe.

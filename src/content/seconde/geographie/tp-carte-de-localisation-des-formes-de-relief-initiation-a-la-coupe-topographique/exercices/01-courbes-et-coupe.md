@@ -2,7 +2,6 @@
 titre: "TP : lire une ligne de niveau et préparer une coupe"
 difficulte: 1
 type: entrainement
-annee: 2024
 indices:
   - Lignes serrées = pente raide ; espacées = pente douce.
   - Coupe : axe horizontal (distance), axe vertical (altitude en m).

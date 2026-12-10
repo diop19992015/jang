@@ -2,7 +2,6 @@
 titre: "Classer les moyens de connaissance de l’Univers"
 difficulte: 1
 type: entrainement
-annee: 2024
 indices:
   - Distingue toujours : observer depuis la Terre / observer depuis l’espace / aller sur place.
   - Pour chaque outil, pose la question « où est-il placé ? ».

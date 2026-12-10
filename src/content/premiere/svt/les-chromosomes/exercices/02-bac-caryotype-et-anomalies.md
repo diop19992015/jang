@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Caryotype et anomalies chromosomiques
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : comptez les paires avant de comparer à la formule normale.
   - Document 2 : reliez chaque formule à l’origine (n + 1 ou n − 1).

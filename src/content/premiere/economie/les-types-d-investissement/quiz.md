@@ -29,10 +29,10 @@ Une entreprise remplace une presse usée par une presse identique. De quel type 
 
 Quelle est la différence entre investissement brut et investissement net ?
 
-- [x] Le net est le brut diminué des amortissements (consommation de capital)
 - [ ] Le net est le brut multiplié par 2
 - [ ] Ils sont identiques
 - [ ] Le brut concerne le public, le net le privé
+- [x] Le net est le brut diminué des amortissements (consommation de capital)
 
 > $I_{net} = I_{brut} - \text{amortissements}$. Les biens s’usent : l’investissement **brut** entretient et développe le capital, le **net** ne retient que l’augmentation **réelle**. Si le net est négatif, le capital se dégrade faute de remplacement.
 
@@ -41,8 +41,8 @@ Quelle est la différence entre investissement brut et investissement net ?
 La construction d’une nouvelle usine de transformation de riz est un investissement :
 
 - [ ] de remplacement
-- [x] de capacité
 - [ ] de modernisation
+- [x] de capacité
 - [ ] immatériel
 
 > Une **nouvelle** usine **accroît le volume** de production possible : c’est un investissement de **capacité** (et il est **matériel**, puisqu’il porte sur un bâtiment et des machines). La rénovation de l’ancienne usine aurait été de la **réhabilitation** ou de la **modernisation**.

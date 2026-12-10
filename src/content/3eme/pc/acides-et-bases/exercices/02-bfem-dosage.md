@@ -2,7 +2,6 @@
 titre: Sujet type BFEM — Acides, bases et dosage
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Utilise le tableau du BBT : jaune = acide, vert = neutre, bleu = basique.
   - La neutralisation écrit toujours : acide + base → sel + eau.

@@ -2,7 +2,6 @@
 titre: Type BAC — La culture musulmane : science, pensée et art
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 = traité scientifique : repère le nom du savant (Ibn Sina), le sujet (médecine) et le public (écoles européennes).
   - Document 2 = description architecturale : repère « minaret », « mihrab », « calligraphie ».

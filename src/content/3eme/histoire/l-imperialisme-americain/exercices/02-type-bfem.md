@@ -2,7 +2,6 @@
 titre: Type BFEM — L’impérialisme américain
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Repère les dates et les noms propres dans chaque document.
   - Pour « situer », utilise : quand ? quelle forme ? quelle puissance après 1945 ?

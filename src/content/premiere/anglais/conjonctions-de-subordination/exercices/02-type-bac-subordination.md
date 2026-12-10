@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Conjonctions de subordination
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifiez la relation (cause, condition, but, concession, temps) avant de choisir la conjonction.
   - Unless = if + négation ; provided that = à condition que ; so that = pour que.
@@ -122,5 +121,5 @@ Pointage :
 3. *Wait before I come back* → ***until***.
 4. *despite he was tired* → ***despite his tiredness*** / ***although** he was tired*.
 5. *provided that you will work* → ***provided that** you work*.
-6. Subordonnée en tête **sans virgule** : *Because it rained we stayed* → *Because it rained**,** we stayed.*
+6. Subordonnée en tête **sans virgule** : *Because it rained we stayed* → *Because it **rained,** we stayed.*
 :::

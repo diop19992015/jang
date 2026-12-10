@@ -241,7 +241,7 @@ $$
 - $x = 1 \Rightarrow y = 4(1) - 2 = 2$
 - $z = -2 - 1 + 2 = -1$
 
-Vérification : $1 - 2 + (-1) = -2$ ✓ ; $2 + 1 + 2 = 6$ ✓ ; $1 - 6 + 1 = -4$ ✓.
+Vérification : $1 - 2 + (-1) = -2$ ✓ ; $2 + 2 + 2 = 6$ ✓ ; $1 - 6 + 1 = -4$ ✓.
 
 **Réponse : $S = \big\{(1\,;\,2\,;\,-1)\big\}$.**
 
@@ -296,7 +296,7 @@ car $\ln x$ croît beaucoup moins vite que x (la limite de $\ln x / x$ en $+\inf
 **2.a.** $\ln x \leqslant 0$ avec $x > 0$ :
 
 $$
-\ln x \leqslant \ln 1 \iff 0 < x \leqslant 1 \quad\text{(ln est croissant)}.
+\ln x \leqslant \ln 1 \iff 0 < x \leqslant 1 \quad\text{(}\ln\text{ est croissante)}.
 $$
 
 **Réponse : $S = \,]0\,;1]$.**

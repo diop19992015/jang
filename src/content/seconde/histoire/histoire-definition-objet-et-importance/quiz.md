@@ -8,9 +8,9 @@ demo: false
 Quelle est la meilleure définition de l’histoire ?
 
 - [ ] L’ensemble de tout ce qui s’est passé depuis la création du monde
-- [x] La science du passé humain établie à partir de documents et de témoignages
 - [ ] La chronologie des événements classés par dates
 - [ ] Le souvenir que les peuples gardent de leur passé
+- [x] La science du passé humain établie à partir de documents et de témoignages
 
 > L’histoire porte sur le passé **humain** et **documenté** : elle explique des faits humains grâce à des preuves. La chronologie n’est qu’un outil et la mémoire un souvenir partiel.
 
@@ -42,7 +42,7 @@ Pourquoi la problématique de l’histoire africaine est-elle particulière ?
 
 - [ ] Parce que l’Afrique n’a jamais eu d’historien
 - [ ] Parce que les événements africains ne sont pas datables
-- [x] Parce que l’écrit arrive tard au sud du Sahara : l’histoire repose beaucoup sur la tradition orale et l’archéologie
 - [ ] Parce que l’Afrique n’a pas laissé de documents
+- [x] Parce que l’écrit arrive tard au sud du Sahara : l’histoire repose beaucoup sur la tradition orale et l’archéologie
 
 > Avant l’islamisation (VIIe siècle), l’écriture est rare en Afrique noire : l’historien y recourt à l’oralité (griots, épopées) et à l’archéologie (outils, poteries, tumulus), confrontées aux chroniques écrites.

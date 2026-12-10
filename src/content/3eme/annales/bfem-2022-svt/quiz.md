@@ -8,9 +8,9 @@ demo: false
 Dans le BFEM 2022, quelle notion correspond à « passage du glucose du néphron vers le sang » ?
 
 - [ ] L'excrétion rénale
-- [x] La réabsorption rénale du glucose
 - [ ] La filtration glomérulaire
 - [ ] La sécrétion tubulaire
+- [x] La réabsorption rénale du glucose
 
 > Le glucose filtré dans l'urine primitive revient dans le sang : c'est la **réabsorption**. La filtration a lieu au glomérule (passage du sang vers le néphron), l'excrétion correspond à l'élimination définitive — les trois autres propositions décrivent donc des sens opposés ou un autre stade.
 
@@ -19,8 +19,8 @@ Dans le BFEM 2022, quelle notion correspond à « passage du glucose du néphron
 Pourquoi les anticorps anti-T₂ ne réagissent-ils pas contre la toxine T₁ ?
 
 - [ ] Parce qu'ils ont été épuisés lors de la première injection.
-- [ ] Parce que la toxine T₁ est détruite avant leur arrivée.
 - [x] Parce qu'un anticorps ne reconnaît que l'antigène qui lui correspond exactement (spécificité).
+- [ ] Parce que la toxine T₁ est détruite avant leur arrivée.
 - [ ] Parce que la seconde injection contient trop d'antigènes.
 
 > C'est la **spécificité** : relation clé / serrure entre un anticorps et son antigène. Les anti-T₂ restent libres car la toxine T₁ n'est pas leur antigène ; ni l'épuisement ni une destruction préalable n'expliqueraient la sélectivité observée au document 1.

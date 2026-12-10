@@ -18,8 +18,8 @@ Quelle est la principale caractéristique de l’économie sénégalaise ?
 
 Qu’est-ce que le Plan Sénégal Émergent (PSE) ?
 
-- [ ] Un plan d’exportation d’arachide
 - [x] Un plan de développement qui vise à transformer l’économie par les secteurs moteurs, le capital humain et les infrastructures
+- [ ] Un plan d’exportation d’arachide
 - [ ] Un accord de libre-échange avec l’Union européenne
 - [ ] Un programme de construction de marchés uniquement
 
@@ -29,9 +29,9 @@ Qu’est-ce que le Plan Sénégal Émergent (PSE) ?
 
 Quel est un défi majeur du Sénégal malgré sa croissance ?
 
-- [x] Le chômage des jeunes : la population est très jeune (42 % de moins de 15 ans) et les emplois manquent
 - [ ] Le vieillissement de la population
 - [ ] L’excédent commercial permanent
+- [x] Le chômage des jeunes : la population est très jeune (42 % de moins de 15 ans) et les emplois manquent
 - [ ] La surpopulation du Sahel
 
 > Avec environ 42 % de moins de 15 ans et une croissance rapide, le Sénégal doit créer des centaines de milliers d’emplois chaque année : le chômage des jeunes est donc le principal défi social de l’émergence.

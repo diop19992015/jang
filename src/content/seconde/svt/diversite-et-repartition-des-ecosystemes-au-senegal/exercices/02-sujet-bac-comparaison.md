@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Comparaison d’écosystèmes sénégalais
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Repère d'abord la position de chaque zone sur le gradient Nord-Sud.
   - Compare avec une grille : climat, sol, peuplement, pressions.

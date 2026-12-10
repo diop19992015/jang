@@ -1,9 +1,8 @@
 ---
-titre: "BAC — TP : calcul, carte et commentaire des densités"
+titre: "Sujet type BAC — TP : calcul, carte et commentaire des densités"
 description: Sujet d’examen — calculs de densités, construction d’une carte et commentaire guidé.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Montre chaque calcul : formule, résultat, unité, interprétation.
   - Pour la carte : borne, teinte, légende, titre, millésime.
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** Tableau des densités de population de sept régions du Sénégal (données indicatives, 2024) :
 

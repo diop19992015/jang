@@ -2,7 +2,6 @@
 titre: Sujet type BFEM — Loupe et vision de l'œil
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Convertis les centimètres en mètres avant d'appliquer la relation des distances.
   - Construis l'image avec deux rayons parmi les trois rayons utiles.

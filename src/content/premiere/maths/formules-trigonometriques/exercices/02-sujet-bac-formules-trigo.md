@@ -3,7 +3,6 @@ titre: "Sujet type BAC — Formules trigonométriques et équations"
 description: Sujet d’examen — formules d’addition, duplication, linéarisation et équations trigonométriques.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Écris la formule avant tout calcul numérique : le correcteur donne des points pour la formule.
   - Pour une identité, transforme le membre le plus compliqué (développer ou linéariser).

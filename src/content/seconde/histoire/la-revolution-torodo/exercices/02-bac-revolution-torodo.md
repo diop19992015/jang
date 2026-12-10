@@ -1,9 +1,8 @@
 ---
-titre: "BAC — La révolution Torodo et la poussée islamique en Afrique de l’Ouest"
+titre: "Sujet type BAC — La révolution Torodo et la poussée islamique en Afrique de l’Ouest"
 description: Sujet d’examen — analyse de documents et dissertation sur 1727.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifie la nature de chaque document avant de le commenter.
   - Le mot « imamat » doit apparaître dans chaque réponse sur le régime.
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** « Les torodos, savants de la religion, se levèrent contre les rois qui ne suivaient point la loi ; ils prirent le pouvoir et régnèrent selon l’ordre de Dieu. » (D’après une chronique de l’Afrique de l’Ouest.)
 

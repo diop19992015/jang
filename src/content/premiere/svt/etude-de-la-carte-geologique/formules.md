@@ -52,7 +52,7 @@ Sans même connaître les âges absolus, on ordonne les terrains : toute roche *
 6. **Colorier** et **légender** : titre, échelles, noms des roches et âges.
 :::
 
-:::forme Erreurs fréquentes à éviter
+:::erreur Erreurs fréquentes à éviter
 - Oublier le relief : la coupe devient fausse.
 - Croiser les couches : interdit dans une série normale.
 - Inverser les âges : le plus jeune reste au-dessus.

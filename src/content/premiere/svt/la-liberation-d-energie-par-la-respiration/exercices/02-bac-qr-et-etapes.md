@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Respiration cellulaire et quotient respiratoire
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : calculez QR avant toute interprétation.
   - Document 2 : situez chaque produit dans la chronologie glycolyse → Krebs → chaîne.

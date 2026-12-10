@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Débat : libre-échange ou protectionnisme ?
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Construis deux colonnes : arguments du libre-échange, arguments du protectionnisme.
   - Mobilise List (industrie naissante) et Ricardo (avantages comparatifs).

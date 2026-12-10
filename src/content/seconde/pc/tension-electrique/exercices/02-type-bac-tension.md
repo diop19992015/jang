@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Mesure des tensions dans un circuit mixte
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Distingue d’abord les dipôles en série de ceux en dérivation avant d’écrire les relations.
   - Les tensions en série s’ajoutent ; en dérivation elles sont égales.

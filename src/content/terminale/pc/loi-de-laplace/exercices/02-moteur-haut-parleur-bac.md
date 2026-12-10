@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Moteur électrique et haut-parleur
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Sépare bien les deux questions : couple du moteur, puis force du haut-parleur.
   - Pour le couple, vérifie que la bobine est perpendiculaire au champ.

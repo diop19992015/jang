@@ -1,8 +1,7 @@
 ---
-titre: "BAC — La révolution russe : analyse de documents"
+titre: "Sujet type BAC — La révolution russe : analyse de documents"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Deux révolutions : février (chute du tsar) et octobre (bolcheviks).
   - Causes : retard, guerre, 1905. Conséquences : URSS (1922).
@@ -11,7 +10,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** « Le 26 février, les ouvriers des usines Putilov se mettent en grève ; le 27, l’armée refuse de tirer sur les manifestants et se range du côté du peuple. » (D’après un récit de la révolution de **février 1917**.)
 

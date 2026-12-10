@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Automatisme et tissu nodal : analyse de documents
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : comparez les trois conditions (intact, sinus détruit, AV détruit).
   - Document 2 : traduisez chaque onde ECG en activité électrique puis en phase.

@@ -17,14 +17,14 @@ $$
 I_+ = I_- = 0 \qquad V_+ = V_- \ (\text{boucle fermée, régime linéaire})
 $$
 
-Sortie bornée : $-E < V_S < +E$ (linéaire) ; sinon $V_S = \\pm E$ (**saturation**).
+Sortie bornée : $-E < V_S < +E$ (linéaire) ; sinon $V_S = \pm E$ (**saturation**).
 :::
 
 :::formule Montages amplificateurs
 | Montage | Entrée | Gain $A_v = V_S/V_e$ |
 | --- | --- | --- |
-| Inverseur | sur $E_-$ | $A_v = -\\dfrac{R_2}{R_1}$ |
-| Non inverseur | sur $E_+$ | $A_v = 1 + \\dfrac{R_2}{R_1}$ |
+| Inverseur | sur $E_-$ | $A_v = -\dfrac{R_2}{R_1}$ |
+| Non inverseur | sur $E_+$ | $A_v = 1 + \dfrac{R_2}{R_1}$ |
 :::
 
 :::formule Montages dérivateur et intégrateur
@@ -36,7 +36,7 @@ $$
 \text{Intégrateur (C en contre-réaction)} : V_S = -\frac{1}{R_1 C}\int V_e\, dt
 $$
 
-Constante de temps : $\\tau = R C$ (en $\\mathrm{s}$).
+Constante de temps : $\tau = R C$ (en $\mathrm{s}$).
 :::
 
 :::formule Vérification du régime
@@ -49,8 +49,8 @@ $$
 
 1. Repérer le montage : entrée sur $E_-$ (inverseur, gain négatif) ou $E_+$ (non inverseur).
 2. Appliquer : $-R_2/R_1$ ou $1 + R_2/R_1$ (gains sans unité).
-3. Calculer $V_S = A_vV_e$ et comparer à $\\pm E$ : sinon saturation.
-4. C à l’entrée → dérivateur ; C en contre-réaction → intégrateur ; $\\tau = RC$.
+3. Calculer $V_S = A_vV_e$ et comparer à $\pm E$ : sinon saturation.
+4. C à l’entrée → dérivateur ; C en contre-réaction → intégrateur ; $\tau = RC$.
 5. Résoudre les nœuds avec $I_+ = I_- = 0$ et $V_+ = V_-$.
 
 :::erreur Les erreurs qui coûtent des points
@@ -70,4 +70,4 @@ $$
 - **Saturation** : sortie collée à $+E$ ou $-E$.
 - **Dérivateur** : sortie ∝ dérivée du signal.
 - **Intégrateur** : sortie ∝ intégrale du signal.
-- **Constante de temps $\\tau = RC$** : échelle de temps du montage.
+- **Constante de temps $\tau = RC$** : échelle de temps du montage.

@@ -18,8 +18,8 @@ Un couple de parents non albinos a un enfant albinos. Que peut-on en conclure ?
 
 Dans le système ABO, quel est le génotype d’un individu de groupe O ?
 
-- [ ] $I^AI^B$
 - [x] $ii$
+- [ ] $I^AI^B$
 - [ ] $I^Ai$
 - [ ] $I^BI^B$
 
@@ -29,8 +29,8 @@ Dans le système ABO, quel est le génotype d’un individu de groupe O ?
 
 Un père hémophile ($X^hY$) et une mère non porteuse ($X^HX^H$) attendent un enfant. Que peut-on prédire ?
 
-- [ ] Tous leurs fils seront hémophiles
 - [x] Toutes leurs filles seront porteuses saines, aucun enfant sera atteint
+- [ ] Tous leurs fils seront hémophiles
 - [ ] Toutes leurs filles seront hémophiles
 - [ ] Ils auront un enfant sur deux atteint, quel que soit le sexe
 

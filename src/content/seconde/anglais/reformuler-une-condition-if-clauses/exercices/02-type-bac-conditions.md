@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Les conditions et les liens logiques
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Reformulez sans jamais changer le sens : if… not ↔ unless, cause ↔ conséquence.
   - Attention à la forme : conjonction + proposition complète, préposition + nom.

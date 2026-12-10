@@ -3,7 +3,6 @@ titre: "Sujet type BAC — Étude de fonctions : images, parité, périodicité"
 description: Sujet d’examen — analyse de fonctions (images, parité, périodicité, composée).
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Pour l’image directe, étudie les variations puis lis le tableau.
   - Pour l’image réciproque, résous l’inégalité dans le domaine de définition.

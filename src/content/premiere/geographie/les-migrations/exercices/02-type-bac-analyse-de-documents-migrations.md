@@ -1,9 +1,8 @@
 ---
-titre: "BAC — Les migrations : analyse de documents"
+titre: "Sujet type BAC — Les migrations : analyse de documents"
 description: Sujet d'examen — analyse de documents et dissertation sur les migrations dans le monde.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifie la nature de chaque document (carte, tableau, extrait).
   - Explique toujours par des couples poussées / tirages.
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d'examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** Carte des principales routes migratoires du monde (d'après l'ONU, 2023) : flèches allant d'Amérique latine vers les États-Unis, d'Afrique du Nord et d'Afrique de l'Ouest vers l'Europe, d'Asie du Sud vers le Golfe, d'Afrique de l'Ouest vers ses voisins.
 

@@ -2,7 +2,6 @@
 titre: Type BFEM — Les tirailleurs sénégalais dans les deux guerres mondiales
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Pour chaque document : date, nature, auteur, message — puis seulement la réponse à la question.
   - Mets-toi à la place d’un élève qui compose un dossier : des documents datés, variés, classés.

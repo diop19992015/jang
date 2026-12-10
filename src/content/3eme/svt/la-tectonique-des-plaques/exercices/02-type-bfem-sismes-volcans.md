@@ -2,7 +2,6 @@
 titre: Sujet type BFEM — Sismes, volcans et dérive des continents
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Commence par localiser la frontière de plaques correspondant à chaque document.
   - Pour Wegener, cite au moins deux preuves distinctes avec leur signification.

@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Micrographies musculaires et unité motrice
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : appliquez la règle « plurinucléé + périphérique + strié ».
   - Document 2 : utilisez le comportement des bandes A et I.

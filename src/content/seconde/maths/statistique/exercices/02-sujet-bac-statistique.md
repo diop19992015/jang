@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Statistique complète
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Construis un tableau d'effectifs et de fréquences à partir des données.
   - Calcule la moyenne pondérée avant les écarts.

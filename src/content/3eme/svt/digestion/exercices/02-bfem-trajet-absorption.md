@@ -2,7 +2,6 @@
 titre: Sujet type BFEM — Trajet et absorption des nutriments
 difficulte: 2
 type: bfem
-annee: 2023
 demo: false
 indices:
   - Relis le trajet des aliments : chaque organe a un rôle précis.

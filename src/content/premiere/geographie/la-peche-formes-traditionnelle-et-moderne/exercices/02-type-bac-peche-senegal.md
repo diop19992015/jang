@@ -1,9 +1,8 @@
 ---
-titre: "BAC — La pêche au Sénégal : analyse de documents"
+titre: "Sujet type BAC — La pêche au Sénégal : analyse de documents"
 description: Sujet d’examen — analyse de documents sur la pêche traditionnelle et moderne.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Analyse chaque document : nature, message, chiffres clés.
   - Explique les apports de la filière ET ses limites (surexploitation, pêche illicite).
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** « Chaque année, les pirogues sénégalaises débarquent environ 300 000 tonnes de poisson à Mbour, Soumbédioune et Kayar, tandis que les chalutiers apportent 150 000 tonnes au port de Dakar. » (d’après le ministère de la Pêche)
 

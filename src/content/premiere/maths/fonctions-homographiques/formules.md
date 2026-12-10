@@ -62,8 +62,8 @@ Le signe de la dérivée est l’opposé de celui de $k$ : constant sur chaque b
 :::formule Tableau de variations ($k > 0$)
 | $x$ | $-\infty$ | | $0$ | | $+\infty$ |
 | --- | --- | --- | --- | --- | --- |
-| $f'(x)$ | | $-$ | ind. | $-$ | |
-| $f(x)$ | $0$ | $\searrow$ | $-\infty$ | $+\infty$ | $\searrow$ | $0$ |
+| $f'(x)$ |  | $-$ | $\Vert$ | $-$ |  |
+| $f(x)$ | $0$ | $\searrow$ | $-\infty \Vert +\infty$ | $\searrow$ | $0$ |
 :::
 
 :::remarque Interdiction de la formulation globale

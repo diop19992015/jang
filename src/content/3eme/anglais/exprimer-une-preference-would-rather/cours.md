@@ -21,7 +21,7 @@ Pour dire ce que l’on aime ou préfère, l’anglais dispose de plusieurs stru
 - *I **love** football.* (J’adore le football.)
 - *I **enjoy** my holidays.* (J’aime mes vacances.)
 - *I **prefer** tea to coffee.* (Je préfère le thé au café.)
-- *I**’d rather** stay at home.* (Je préfère rester à la maison.)
+- ***I’d rather** stay at home.* (Je préfère rester à la maison.)
 
 Les deux grandes familles à maîtriser au BFEM sont **would rather** et **prefer / would prefer**.
 
@@ -38,9 +38,9 @@ Les deux grandes familles à maîtriser au BFEM sont **would rather** et **prefe
 :::
 
 :::exemple Ma préférence
-- *I**’d rather stay** at home this weekend.* (Je préfère rester à la maison ce week-end.)
-- *Moussa**’d rather play** football than study.* (Moussa préfère jouer au football plutôt qu’étudier.)
-- *We**’d rather take** the bus to Saint-Louis.* (Nous préférerions prendre le bus pour Saint-Louis.)
+- ***I’d rather stay** at home this weekend.* (Je préfère rester à la maison ce week-end.)
+- ***Moussa’d rather play** football than study.* (Moussa préfère jouer au football plutôt qu’étudier.)
+- ***We’d rather take** the bus to Saint-Louis.* (Nous préférerions prendre le bus pour Saint-Louis.)
 
 Attention : jamais de *to* après *rather* : ~~*I’d rather to stay*~~ est faux.
 :::
@@ -55,9 +55,9 @@ Pour comparer deux choix, on utilise **than** (que / plutôt que).
 
 :::formule Would rather … than
 **A would rather (do) X than (do) Y**
-- *I**’d rather walk** than **take** a taxi.* (Je préfère marcher plutôt que prendre un taxi.)
-- *Aminata**’d rather read** a book than **watch** TV.* (Aminata préfère lire un regarder la télé.)
-- *I**’d rather revise** at the library than **stay** in the classroom.* (Je préfère réviser à la bibliothèque plutôt qu’en classe.)
+- ***I’d rather walk** than **take** a taxi.* (Je préfère marcher plutôt que prendre un taxi.)
+- ***Aminata’d rather read** a book than **watch** TV.* (Aminata préfère lire un regarder la télé.)
+- ***I’d rather revise** at the library than **stay** in the classroom.* (Je préfère réviser à la bibliothèque plutôt qu’en classe.)
 :::
 
 :::remarque Les deux verbes ont la même forme
@@ -70,9 +70,9 @@ Quand la personne qui préfère et la personne qui agit sont **différentes**, o
 
 :::formule Would rather + sujet + prétérit
 **A would rather (that) B + prétérit (ou had + V3)**
-- *I**’d rather you came** tomorrow.* (Je préférerais que tu viennes demain.)
-- *The teacher**’d rather the pupils sat** quietly.* (Le maître préfère que les élèves se tiennent tranquilles.)
-- *I**’d rather you had come** yesterday.* (Je préférerais que tu eusses été venu hier — regret.)
+- ***I’d rather you came** tomorrow.* (Je préférerais que tu viennes demain.)
+- *The **teacher’d rather the pupils sat** quietly.* (Le maître préfère que les élèves se tiennent tranquilles.)
+- ***I’d rather you had come** yesterday.* (Je préférerais que tu eusses été venu hier — regret.)
 :::
 
 :::piege Deux structures, deux sens

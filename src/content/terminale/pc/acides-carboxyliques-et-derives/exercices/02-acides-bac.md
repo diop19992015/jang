@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Acides carboxyliques, dérivés et polymères
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Traite séparément les parties : acidité, dérivés, puis polymères.
   - Pour le pH, vérifie que $K_a \ll C_0$ avant d’utiliser l’approximation.
@@ -118,7 +117,7 @@ Le polymère obtenu est le **PET**, un polyester : bouteilles d’eau, fibres te
 - Ionisation + expression de $K_a$, $pH = 2{,}9$ avec le détail de l’approximation.
 - Le sel éthanoate de sodium et le mot « faible » justifié par l’ionisation partielle.
 - Les 4 dérivés dans le bon ordre de réactivité.
-- $SOCl_2$ → chlorure d’éthanoïque ; estérification $\\rightleftharpoons$ et saponification $\\rightarrow$ avec les deux produits.
+- $SOCl_2$ → chlorure d’éthanoïque ; estérification $\rightleftharpoons$ et saponification $\rightarrow$ avec les deux produits.
 - Irréversibilité argumentée (ion carboxylate stable + Le Châtelier).
 - Polycondensation définie, équation PET avec eau, deux exemples locaux.
 :::

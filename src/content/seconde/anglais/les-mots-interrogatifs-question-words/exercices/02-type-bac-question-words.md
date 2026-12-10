@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Mots interrogatifs, questions directes et indirectes
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Choisissez le mot selon l’information : personne, possession, lieu, temps, durée, fréquence, quantité.
   - What = choix ouvert, which = choix limité, whose + nom = possession.

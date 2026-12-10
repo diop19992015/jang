@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Les courants de pensée économique
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Structure chaque réponse : définition, auteur, idées, exemple, limite.
   - Ne confonde pas les trois définitions : fais le lien direct avec l'accroche.

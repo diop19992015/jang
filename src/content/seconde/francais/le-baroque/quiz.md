@@ -18,8 +18,8 @@ Quelle est la période du baroque en France ?
 
 Quel est le trait dominant de l’esthétique baroque ?
 
-- [ ] La mesure et la clarté de la phrase
 - [x] Le mouvement, la métamorphose et le goût de l’étonnement
+- [ ] La mesure et la clarté de la phrase
 - [ ] Le respect des trois unités
 - [ ] La description froide et documentée
 
@@ -29,8 +29,8 @@ Quel est le trait dominant de l’esthétique baroque ?
 
 Dans un texte baroque, la tempête ou le naufrage servent avant tout à :
 
-- [ ] Décrire un événement historique précis
 - [x] Figurer l’instabilité du monde et le tumulte des passions
+- [ ] Décrire un événement historique précis
 - [ ] Introduire une morale de fable
 - [ ] Donner un cadre réaliste au récit
 
@@ -41,8 +41,8 @@ Dans un texte baroque, la tempête ou le naufrage servent avant tout à :
 Quelle est la principale différence entre baroque et classicisme ?
 
 - [ ] Le baroque est du théâtre, le classique de la poésie
-- [x] Le baroque recherche le mouvement et l’étonnement, le classicisme la mesure et la clarté
 - [ ] Le baroque est religieux, le classique athée
 - [ ] Il n’y a aucune différence : ce sont deux noms pour la même époque
+- [x] Le baroque recherche le mouvement et l’étonnement, le classicisme la mesure et la clarté
 
 > **Baroque** (1600-1650) : mouvement, métamorphose, virtuosité, étonnement. **Classicisme** (1636-1687) : ordre, raison, vraisemblance, bienséance, « plaire et instruire ». Les deux se chevauchent chronologiquement mais s’opposent par l’idéal de beauté.

@@ -8,7 +8,7 @@ demo: false
 ---
 
 :::remarque À quoi ça sert au BAC ?
-Cette activité de consolidation t’apprend à **constituer un dossier** ou un **exposé** sur l’économie sénégalaise de **1914 à 1945** : arachide, chemin de fer, ports, crise de 1929, Codis, travail forcé. C’est une compétence d’oral (épreuve pratique du BAC) et de commentaire de documents. Tu réunis des **sources**, tu les **classes**, tu **raisonnes** : le programme officiel de Première exige que ton contenu couvre les trois évolutions du chapitre. Les séries L, S1, S2, S3, S4 et S5 travaillent le même chapitre.
+Cette activité de consolidation t’apprend à **constituer un dossier** ou un **exposé** sur l’économie sénégalaise de **1914 à 1945** : arachide, chemin de fer, ports, crise de 1929, protection de l’arachide, travail forcé. C’est une compétence d’oral (épreuve pratique du BAC) et de commentaire de documents. Tu réunis des **sources**, tu les **classes**, tu **raisonnes** : le programme officiel de Première exige que ton contenu couvre les trois évolutions du chapitre. Les séries L, S1, S2, S3, S4 et S5 travaillent le même chapitre.
 :::
 
 ## De quoi parle-t-on ?
@@ -24,7 +24,7 @@ Un **dossier économique** rassemble des documents (statistiques, photographies,
 | **Le chemin de fer et les ports** | cartes, dates de lignes, photos de Dakar |
 | **La guerre (1914-1918, 1939-1945)** | contributions, denrées, tirailleurs |
 | **La crise de 1929** | graphiques de prix, chômage |
-| **L’État et le Codis (1936)** | décrets, textes de loi |
+| **L’État et la protection de l’arachide (1933)** | décrets, textes de loi |
 | **Le travail forcé** | prestations, chantiers |
 :::
 
@@ -40,7 +40,7 @@ Un bon dossier a **une question** : « Comment l’économie sénégalaise est-e
 | **Statistique** | prix de l’arachide 1914-1945 | l’évolution chiffrée |
 | **Carte** | réseau ferroviaire Dakar-Saint-Louis, Thiès-Kayes | la géographie économique |
 | **Photographie** | port de Dakar, usines d’arachide | l’apparence des lieux |
-| **Texte** | décret créant le **Codis** (1936) | la décision politique |
+| **Texte** | loi de **1933** protégeant l’arachide coloniale | la décision politique |
 | **Témoignage** | récits de producteurs, de travailleurs des ports | la vie quotidienne |
 :::
 
@@ -61,7 +61,7 @@ Ne jamais coller des documents **sans source** : titre, auteur, date, origine po
 :::formule Le modèle de notice
 | Élément | Exemple |
 | --- | --- |
-| **Titre** | « De l’arachide au Codis : l’économie sénégalaise de 1914 à 1945 » |
+| **Titre** | « De l’arachide à l’intervention de l’État : l’économie sénégalaise de 1914 à 1945 » |
 | **Auteur** | élève de Première, série L |
 | **Date** | 2024 |
 | **Problématique** | Comment le Sénégal a-t-il traversé les crises de 1914-1945 tout en dépendant d’une seule culture ? |
@@ -73,7 +73,7 @@ Ne jamais coller des documents **sans source** : titre, auteur, date, origine po
 | --- | --- | --- |
 | **I. Présenter** | de quoi parle-t-on ? | l’arachide, les ports, le chemin de fer, les dates 1914-1945 |
 | **II. Expliquer** | pourquoi ? | dépendance au marché, guerres, **crise de 1929** (prix divisé par deux) |
-| **III. Analyser** | et alors ? | intervention de l’État (**Codis**, 1936), modernisation sans droits |
+| **III. Analyser** | et alors ? | intervention de l’État (**protection de l’arachide**, 1933), modernisation sans droits |
 :::
 
 :::exemple Phrase d’introduction
@@ -108,7 +108,7 @@ Une pile de statistiques sans **problématique** ni **fil conducteur** est un ca
 ## Ce qu’il faut retenir
 
 - Un dossier = **question + 4-5 documents variés et cités + plan + bibliographie**.
-- Les thèmes : **arachide**, **chemin de fer** et **ports**, guerres, **crise de 1929**, **Codis** (1936), travail forcé.
+- Les thèmes : **arachide**, **chemin de fer** et **ports**, guerres, **crise de 1929**, **protection de l’arachide coloniale** (1933), travail forcé.
 - Le plan : **présenter** (les actifs) → **expliquer** (la dépendance et la crise) → **analyser** (l’intervention de l’État).
 - L’exposé dure **10 minutes** : 2 d’intro, 7 de développement, 1 de conclusion.
 - Sources obligatoires, transitions, dates précises — et toujours une **ouverture** vers 1960.

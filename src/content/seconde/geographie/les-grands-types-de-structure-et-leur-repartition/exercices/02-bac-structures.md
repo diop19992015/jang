@@ -1,9 +1,8 @@
 ---
-titre: "BAC — Structures géologiques : analyse de documents"
+titre: "Sujet type BAC — Structures géologiques : analyse de documents"
 description: Sujet d’examen — lecture de coupe géologique et répartition des structures.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Sur une coupe : d’abord nommer le pli ou la faille, puis donner la contrainte.
   - Justifie toujours par l’âge des couches (vieilles au cœur de l’anticlinal).
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** Coupe géologique : des couches sédimentaires ondulées ; au centre du pli, des roches cristallines anciennes ; à droite, une cassure avec déplacement vertical.
 

@@ -2,7 +2,6 @@
 titre: Type BAC — Commentaire d’un sonnet parnassien
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Commencez par la structure du sonnet : 14 vers, quatrains, tercets, alexandrins.
   - Montrez que l’absence du « je » est un choix (l’objectivité), pas un oubli.

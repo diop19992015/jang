@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Résumé proportionnel d’un texte
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Compte d’abord les mots du texte, puis calcule la cible avant d’écrire.
   - Découpe le texte en trois mouvements : constat, développement, conclusion.

@@ -8,9 +8,9 @@ demo: false
 Quelle phrase est correctement mise au temps demandé : « I ______ (see) that film last holidays. » ?
 
 - [ ] I have seen that film last holidays.
-- [x] I saw that film last holidays.
 - [ ] I was seeing that film last holidays.
 - [ ] I see that film last holidays.
+- [x] I saw that film last holidays.
 
 > *Last holidays* est une date passée terminée : il faut le **past simple** *saw*. Le present perfect est impossible avec une date précise passée.
 
@@ -19,8 +19,8 @@ Quelle phrase est correctement mise au temps demandé : « I ______ (see) that f
 Quelle est la formation correcte du present perfect à la 3e personne ?
 
 - [ ] She had written
-- [x] She has written
 - [ ] She have written
+- [x] She has written
 - [ ] She is written
 
 > Le present perfect se forme avec **have / has + V3** : à la 3e personne du singulier, on utilise **has** → *She has written* (Elle a écrit). *Had* est réservé au past perfect.
@@ -30,9 +30,9 @@ Quelle est la formation correcte du present perfect à la 3e personne ?
 « When I ______ school, I want to become a teacher. » Quelle forme met le verbe *finish* ?
 
 - [ ] will finish
-- [x] finish
 - [ ] finished
 - [ ] am finishing
+- [x] finish
 
 > Après une subordonnée de temps exprimant le futur (*when*), on emploie le **présent** et jamais *will* : *When I finish school* (Quand j’aurai fini mon année).
 

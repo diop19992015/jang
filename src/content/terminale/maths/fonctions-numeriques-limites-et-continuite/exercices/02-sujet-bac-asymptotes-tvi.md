@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Étude de fonction, asymptotes et existence de solution
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Pour la partie A, factorise le numérateur (x² - 4) avant de conclure.
   - Pour la partie B, traite trois cas : limite finie en 2, comportement à l'infini, puis quotient f(x)/x pour l'asymptote oblique.

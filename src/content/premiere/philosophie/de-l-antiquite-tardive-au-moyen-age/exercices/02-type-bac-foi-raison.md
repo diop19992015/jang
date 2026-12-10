@@ -2,7 +2,6 @@
 titre: Type BAC — La foi peut-elle se justifier par la raison ?
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Définissez « foi » (adhésion à la révélation) et « raison » (pouvoir de démontrer) avant tout.
   - Trois positions à exposer : Augustin (foi d’abord), Averroès (domaines distincts), Thomas (accord).

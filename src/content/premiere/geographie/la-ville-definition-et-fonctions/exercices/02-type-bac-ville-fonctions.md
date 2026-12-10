@@ -1,9 +1,8 @@
 ---
-titre: "BAC — La ville : définition, fonctions et hiérarchie"
+titre: "Sujet type BAC — La ville : définition, fonctions et hiérarchie"
 description: Sujet d’examen — analyse de documents sur la définition et les fonctions de la ville.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Analyse chaque document : nature, message, chiffres clés.
   - Applique les critères (effectif, activités, fonctions) pour classer les villes.
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** « En 2024, la région de Dakar compte environ 3,9 millions d’habitants sur 550 km², avec plus de 60 % des emplois formels du pays, le port en eau profonde, l’aéroport international et quatre universités. » (d’après l’ANSD)
 

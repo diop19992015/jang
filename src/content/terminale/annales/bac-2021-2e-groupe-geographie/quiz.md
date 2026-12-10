@@ -7,8 +7,8 @@ demo: false
 
 Combien de pays composaient la zone euro en 2021, d'après le corrigé du sujet 2021 ?
 
-- [ ] 27 pays, soit tous les membres de l'Union européenne.
 - [x] 19 pays sur les 27 membres de l'Union européenne.
+- [ ] 27 pays, soit tous les membres de l'Union européenne.
 - [ ] 11 pays, les seuls pays fondateurs de 1999.
 - [ ] 15 pays, l'ancien nombre de membres de l'UE.
 
@@ -19,9 +19,9 @@ Combien de pays composaient la zone euro en 2021, d'après le corrigé du sujet 
 Quelle forme de graphique le corrigé recommande-t-il pour la croissance de la zone euro entre 2007 et 2020 ?
 
 - [ ] Une courbe continue, la série étant régulière.
-- [x] Un diagramme en bâtons, adapté aux valeurs négatives et aux années irrégulières.
 - [ ] Un camembert pour montrer la part de chaque année.
 - [ ] Une carte choréthmatique avec des teintes de couleur.
+- [x] Un diagramme en bâtons, adapté aux valeurs négatives et aux années irrégulières.
 
 > Le sujet comporte des valeurs négatives (−4,5 % en 2009, −12,1 % en 2020) et des années non espacées régulièrement : le bâton permet de marquer l'axe zéro et de comparer des années discrètes. Une courbe supposerait une continuité qui n'existe pas.
 
@@ -40,9 +40,9 @@ Quelle est l'amplitude de la croissance du PIB dans la zone euro sur la période
 
 Selon le corrigé, quel événement explique la chute de −12,1 % de la croissance en 2020 ?
 
+- [x] La pandémie de Covid-19, avec ses confinements et l'arrêt du tourisme et des transports.
 - [ ] La crise des subprimes née aux États-Unis en 2007-2008.
 - [ ] La crise des dettes souveraines qui touche la Grèce à partir de 2010.
-- [x] La pandémie de Covid-19, avec ses confinements et l'arrêt du tourisme et des transports.
 - [ ] Le choc pétrolier des années 1970 et la guerre d'Ukraine.
 
 > La chute de 2020 est directement imputée à la Covid-19 (confinements, arrêt du tourisme et des transports), à laquelle l'UE répond par le plan NextGenerationEU de 750 milliards d'euros. Les subprimes expliquent 2009 et les dettes souveraines 2012.

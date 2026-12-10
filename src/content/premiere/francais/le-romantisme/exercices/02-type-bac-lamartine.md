@@ -2,7 +2,6 @@
 titre: Type BAC — Commentaire d’un poème de Lamartine
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Situez Lamartine et *Les Méditations* avant d’analyser le moindre procédé.
   - Analysez l’apostrophe ET la versification : le bon commentaire les lie dans le même paragraphe.

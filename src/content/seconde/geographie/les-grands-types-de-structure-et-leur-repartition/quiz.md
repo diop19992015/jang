@@ -7,8 +7,8 @@ demo: false
 
 Qu’est-ce qu’un anticlinal ?
 
-- [x] Un pli en forme de voûte, dont le centre contient les roches les plus vieilles
 - [ ] Un pli en forme de cuvette, dont le centre contient les roches les plus jeunes
+- [x] Un pli en forme de voûte, dont le centre contient les roches les plus vieilles
 - [ ] Une faille où un bloc descend
 - [ ] Un bassin rempli de sédiments
 
@@ -18,8 +18,8 @@ Qu’est-ce qu’un anticlinal ?
 
 Quelle contrainte crée les failles normales ?
 
-- [x] L’extension : les plaques s’écartent et un bloc descend
 - [ ] La compression : les plaques se percutent
+- [x] L’extension : les plaques s’écartent et un bloc descend
 - [ ] Le cisaillement : les plaques glissent latéralement
 - [ ] L’érosion des couches supérieures
 

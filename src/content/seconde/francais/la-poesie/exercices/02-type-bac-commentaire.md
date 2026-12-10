@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Commentaire composé d’un poème
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Commence par la versification : mètre, rimes, strophes, forme exacte.
   - Identifie la situation d’énonciation : qui parle, à qui, et à quel moment.

@@ -65,10 +65,10 @@ $$
 ## Données clés
 
 :::formule Repères chiffrés (ordres de grandeur)
-- **Chine** : PIB ≈ 18 000 milliards $ (2e), PIB/hab ≈ 12 600 $, population ≈ 1 400 millions.
-- **Inde** : PIB ≈ 3 700 milliards $ (5e), PIB/hab ≈ 2 500 $, population ≈ 1 440 millions (1re).
-- **Brésil** : PIB ≈ 2 200 milliards $ (10e), PIB/hab ≈ 10 000 $.
-- **Sénégal** : PIB ≈ 28 milliards $, PIB/hab ≈ 1 600 $.
+- **Chine** : PIB ≈ 18 000 milliards \$ (2e), PIB/hab ≈ 12 600 \$, population ≈ 1 400 millions.
+- **Inde** : PIB ≈ 3 700 milliards \$ (5e), PIB/hab ≈ 2 500 \$, population ≈ 1 440 millions (1re).
+- **Brésil** : PIB ≈ 2 200 milliards \$ (10e), PIB/hab ≈ 10 000 \$.
+- **Sénégal** : PIB ≈ 28 milliards \$, PIB/hab ≈ 1 600 \$.
 - **États-Unis / France** : PIB/hab ≈ 80 000 $ / 44 000 $.
 :::
 

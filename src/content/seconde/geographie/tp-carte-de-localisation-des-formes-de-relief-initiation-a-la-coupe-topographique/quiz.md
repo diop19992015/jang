@@ -18,9 +18,9 @@ Quelles sont les mentions obligatoires d’une carte de localisation des reliefs
 
 Que signifie des lignes de niveau très serrées sur une carte ?
 
-- [x] Une pente raide
 - [ ] Une plaine parfaitement plate
 - [ ] Un terrain plat
+- [x] Une pente raide
 - [ ] Une rivière
 
 > Les **lignes de niveau** relient les points de même altitude : rapprochées, elles indiquent un changement rapide d’altitude — donc une **pente raide** ; espacées, une pente **douce**.
@@ -29,10 +29,10 @@ Que signifie des lignes de niveau très serrées sur une carte ?
 
 Comment commence-t-on le tracé d’une coupe topographique ?
 
-- [x] En traçant une ligne d’intersection (A-B) sur la carte, puis en reportant les altitudes sur un graphique
 - [ ] En coloriant toute la carte en marron
 - [ ] En écrivant directement le titre
 - [ ] En mesurant la température du lieu
+- [x] En traçant une ligne d’intersection (A-B) sur la carte, puis en reportant les altitudes sur un graphique
 
 > La **ligne A-B** sur la carte donne les points à relever : chaque intersection avec une courbe de niveau est reportée sur un graphique (distance × altitude), puis les points sont reliés pour obtenir le **profil**.
 

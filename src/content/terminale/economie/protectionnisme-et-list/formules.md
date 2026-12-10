@@ -55,7 +55,7 @@ $$
 P = 1\,000 \times (1 + 0{,}25) = \mathbf{1\,250\ \$}
 $$
 
-**2. Décision de l'importateur :** l'équivalent local (1 150 $) est **moins cher** que la machine importée taxée (1 250 $) : l'industrie locale **gagne le marché** — c'est exactement l'objectif de la protection.
+**2. Décision de l'importateur :** l'équivalent local (1 150 \$) est **moins cher** que la machine importée taxée (1 250 \$) : l'industrie locale **gagne le marché** — c'est exactement l'objectif de la protection.
 
 **3. Recettes de l'État** si 10 000 machines sont malgré tout importées :
 $$

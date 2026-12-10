@@ -8,9 +8,9 @@ demo: false
 Selon la loi de la demande, que se passe-t-il à la quantité demandée quand le prix d’un bien augmente ?
 
 - [ ] Elle augmente, les acheteurs achètent davantage
-- [x] Elle diminue : les acheteurs achètent moins ou remplacent le bien
 - [ ] Elle ne change pas : le prix n’a aucun effet
 - [ ] Elle double automatiquement
+- [x] Elle diminue : les acheteurs achètent moins ou remplacent le bien
 
 > La loi de la demande établit une relation **inverse** : $P \uparrow \Rightarrow Q_d \downarrow$. Le bien devenu cher est remplacé par un substitut (effet de substitution) et le même revenu permet d’en acheter moins (effet de revenu).
 
@@ -18,8 +18,8 @@ Selon la loi de la demande, que se passe-t-il à la quantité demandée quand le
 
 Sur un graphique, que signifie un déplacement **le long** de la courbe de demande ?
 
-- [ ] La demande elle-même a augmenté
 - [x] Seul le prix du bien a changé : c’est la quantité demandée qui varie
+- [ ] La demande elle-même a augmenté
 - [ ] Le revenu des ménages a augmenté
 - [ ] La courbe s’est déplacée vers la droite
 
@@ -30,8 +30,8 @@ Sur un graphique, que signifie un déplacement **le long** de la courbe de deman
 Que représente le barème de demande ?
 
 - [ ] Le prix de vente fixé par le producteur
-- [x] Un tableau donnant, pour chaque prix, la quantité que les acheteurs sont prêts à acheter
 - [ ] La liste des biens vendus sur un marché
+- [x] Un tableau donnant, pour chaque prix, la quantité que les acheteurs sont prêts à acheter
 - [ ] Le nombre d’acheteurs présents sur un marché
 
 > Le barème est la forme **numérique** de la demande : il associe chaque niveau de prix à une quantité demandée. Sa représentation graphique donne la courbe de demande, qui descend de la gauche vers la droite.
@@ -41,8 +41,8 @@ Que représente le barème de demande ?
 Pourquoi la courbe de demande est-elle descendante ?
 
 - [ ] Parce que les vendeurs baissent volontairement les prix
-- [x] Parce que les acheteurs achètent moins quand le prix monte (substitution et effet de revenu)
 - [ ] Parce que la production diminue quand les prix augmentent
+- [x] Parce que les acheteurs achètent moins quand le prix monte (substitution et effet de revenu)
 - [ ] Parce que le gouvernement encadre les prix
 
 > La pente descendante traduit la loi de la demande : quand le prix monte, le bien devient cher par rapport aux substituts et le même revenu en achète moins ; quand il baisse, les acheteurs en prennent davantage. C’est l’offre qui concerne la production, pas la demande.

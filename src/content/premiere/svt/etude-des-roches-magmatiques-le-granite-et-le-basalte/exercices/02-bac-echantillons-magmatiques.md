@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Deux échantillons magmatiques à caractériser
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : commencez par la texture, elle conditionne tout le reste.
   - Document 2 : situez chaque roche dans le schéma magma → refroidissement.

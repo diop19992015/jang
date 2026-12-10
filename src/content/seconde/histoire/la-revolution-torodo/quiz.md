@@ -8,8 +8,8 @@ demo: false
 En quelle année et où éclate la révolution Torodo ?
 
 - [ ] En 1444, sur la côte de Gorée
-- [x] En 1727, dans le Fouta Toro (vallée du fleuve Sénégal)
 - [ ] En 1789, à Saint-Louis
+- [x] En 1727, dans le Fouta Toro (vallée du fleuve Sénégal)
 - [ ] En 1856, au Fouta Djallon
 
 > La révolution Torodo éclate en **1727** dans le **Fouta Toro**, vallée moyenne du fleuve Sénégal : les torodos y renversent la dynastie Denianke.
@@ -29,10 +29,10 @@ Qui étaient les « torodos » ?
 
 Quel régime les torodos instaurent-ils après 1727 ?
 
-- [x] Un imamat, c’est-à-dire un État dirigé selon la loi islamique
 - [ ] Une république élue au suffrage universel
 - [ ] Une monarchie héréditaire comme le Jolof
 - [ ] Un État colonial français
+- [x] Un imamat, c’est-à-dire un État dirigé selon la loi islamique
 
 > La révolution fonde un **imamat** : le pouvoir revient à des imams issus des torodos, la **charia** sert de référence et la **zakat** finance l’État.
 
@@ -40,8 +40,8 @@ Quel régime les torodos instaurent-ils après 1727 ?
 
 Quel lien unit la révolution Torodo à l’empire d’El Hadji Omar Tall ?
 
-- [x] Le Fouta Toro, foyer religieux où s’appuiera El Hadji Omar Tall au XIXe siècle
 - [ ] Ils sont contemporains et se sont affrontés en 1727
+- [x] Le Fouta Toro, foyer religieux où s’appuiera El Hadji Omar Tall au XIXe siècle
 - [ ] El Hadji Omar Tall a renversé les torodos en 1727
 - [ ] Aucun : il s’agit de deux régions sans rapport
 

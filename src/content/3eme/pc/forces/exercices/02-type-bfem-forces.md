@@ -2,7 +2,6 @@
 titre: Sujet type BFEM — Forces et équilibre d’une caisse au port de Dakar
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Écris d’abord le poids avec P = m·g et g = 9,8 N/kg, unité N obligatoire.
   - Pour l’équilibre du solide à deux forces, cite les quatre conditions : point d’application, direction, intensité, sens.

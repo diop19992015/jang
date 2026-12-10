@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Les relatives déterminatives et non déterminatives
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - D’abord la fonction dans la relative : sujet, objet, possession, lieu, temps.
   - Ensuite les virgules : information nécessaire = aucune, information secondaire = deux virgules.
@@ -67,9 +66,9 @@ d) *The school **where** I study* (ou *at which*) — lieu → *where*.
 
 **2. (1.5 pts)**
 
-a) *My brother**, who lives in Paris,** is a lawyer.* — **non déterminative** : j’en ai deux, l’info est secondaire → virgules.
+a) *My **brother, who lives in Paris,** is a lawyer.* — **non déterminative** : j’en ai deux, l’info est secondaire → virgules.
 
-b) *Dakar**, which is the capital of Senegal,** is crowded.* — **non déterminative** (info connue) → virgules.
+b) ***Dakar, which is the capital of Senegal,** is crowded.* — **non déterminative** (info connue) → virgules.
 
 c) *The pupils **who revised** passed the exam.* — **déterminative** (seuls ceux qui ont révisé) → **aucune** virgule.
 
@@ -77,7 +76,7 @@ c) *The pupils **who revised** passed the exam.* — **déterminative** (seuls c
 
 a) → *The boy **who/that** came is my friend.* — *what* n’a pas d’antécédent.
 
-b) → *My car**, which** I bought last year, is red.* — entre virgules : jamais *that*.
+b) → *My **car, which** I bought last year, is red.* — entre virgules : jamais *that*.
 
 c) → *The teacher **with whom** I work is kind.* — préposition + *whom* (jamais *who* après *with* en registre soutenu).
 

@@ -1,5 +1,5 @@
 ---
-titre: L'accroissement de la population mondiale et les politiques démographiques
+titre: L’accroissement de la population mondiale et les politiques démographiques
 accroche: Construction de courbes d'évolution
 series: L, S1, S2, S3, S4, S5
 ordre: 3

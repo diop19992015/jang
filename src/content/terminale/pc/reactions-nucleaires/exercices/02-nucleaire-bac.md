@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Radioactivité, énergie de liaison et fission
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Sépare les trois parties : masse-énergie, décroissance, puis réaction nucléaire.
   - Pour la décroissance, choisis $N = N_0/2^n$ si le temps est un multiple de demi-vies.

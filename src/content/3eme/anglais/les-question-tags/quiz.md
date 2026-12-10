@@ -9,8 +9,8 @@ Quel est le question tag correct pour « They play football every Sunday » ?
 
 - [ ] …, plays they ?
 - [ ] …, doesn’t they ?
-- [x] …, don’t they ?
 - [ ] …, aren’t they ?
+- [x] …, don’t they ?
 
 > Le verbe *play* est un verbe simple au présent : on utilise *do/does/did* en tag. La phrase est positive, donc le tag est négatif : *They play football every Sunday, **don’t they** ?*
 
@@ -18,8 +18,8 @@ Quel est le question tag correct pour « They play football every Sunday » ?
 
 Quelle phrase est correcte ?
 
-- [x] I am ready, aren’t I ?
 - [ ] I am ready, amn’t I ?
+- [x] I am ready, aren’t I ?
 - [ ] I am ready, am I not ?
 - [ ] I am ready, isn’t I ?
 
@@ -30,8 +30,8 @@ Quelle phrase est correcte ?
 Tu entends : « She didn’t call you, did she ? » Quelle est la bonne réponse ?
 
 - [ ] Yes, she didn’t.
-- [ ] No, she did.
 - [x] No, she didn’t.
+- [ ] No, she did.
 - [ ] Yes, she doesn’t.
 
 > *Yes* va toujours avec la forme positive et *No* avec la forme négative. Ici, si elle ne t’a pas appelé, tu réponds : **No, she didn’t.** (Non, elle n’a pas appelé.)
@@ -40,9 +40,9 @@ Tu entends : « She didn’t call you, did she ? » Quelle est la bonne réponse
 
 Quel tag complète « Sit down, … ? »
 
+- [x] … will you ?
 - [ ] … don’t you ?
 - [ ] … shall we ?
-- [x] … will you ?
 - [ ] … are you not ?
 
 > Devant un impératif (ordre ou invitation), le tag est toujours **will you ?**, même quand la phrase est négative : *Don’t be late, **will you** ?*

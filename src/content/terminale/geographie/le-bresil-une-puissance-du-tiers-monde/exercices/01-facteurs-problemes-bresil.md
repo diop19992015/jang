@@ -44,7 +44,7 @@ indices:
 
 **3. Une « puissance du tiers monde ».**
 
-Le Brésil est une puissance car il cumule un PIB d’environ 2 200 milliards $ (10e mondial), une population de 215 millions, des ressources immenses et une industrie reconnue (Embraer) : il pèse sur l’économie mondiale et fait partie des BRICS. Mais il reste un pays du tiers-monde car son PIB/habitant n’est que d’environ 10 000 $, six fois inférieur à celui des États-Unis, et ses inégalités, ses favelas et la déforestation révèlent un développement encore incomplet.
+Le Brésil est une puissance car il cumule un PIB d’environ 2 200 milliards \$ (10e mondial), une population de 215 millions, des ressources immenses et une industrie reconnue (Embraer) : il pèse sur l’économie mondiale et fait partie des BRICS. Mais il reste un pays du tiers-monde car son PIB/habitant n’est que d’environ 10 000 \$, six fois inférieur à celui des États-Unis, et ses inégalités, ses favelas et la déforestation révèlent un développement encore incomplet.
 
 **4. Deux leçons pour le Sénégal.**
 

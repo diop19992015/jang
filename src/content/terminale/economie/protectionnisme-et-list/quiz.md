@@ -8,8 +8,8 @@ demo: false
 Que défend Friedrich List ?
 
 - [ ] L'ouverture totale et immédiate de tous les secteurs
-- [x] La protection temporaire des industries naissantes le temps qu'elles deviennent compétitives
 - [ ] L'interdiction définitive de toutes les importations
+- [x] La protection temporaire des industries naissantes le temps qu'elles deviennent compétitives
 - [ ] La spécialisation exclusive dans les matières premières
 
 > **List** soutient qu'une jeune industrie, encore non compétitive face aux concurrents installés, doit être protégée **temporairement** (droits de douane) afin d'acquérir taille, expérience et technologie — avant d'affronter librement le marché mondial.
@@ -18,12 +18,12 @@ Que défend Friedrich List ?
 
 Quel est l'effet d'un droit de douane de 20 % sur une machine à 1 000 $ ?
 
+- [x] Elle passe à 1 200 \$ : $1\,000 \times 1{,}20$, ce qui réduit les importations et protège les producteurs locaux
 - [ ] Elle reste à 1 000 $, la taxe étant payée par l'État
-- [x] Elle passe à 1 200 $ : $1\,000 \times 1{,}20$, ce qui réduit les importations et protège les producteurs locaux
 - [ ] Elle descend à 800 $
 - [ ] Elle passe à 1 220 $
 
-> Le prix importé augmente de la hauteur de la taxe : $P = P_{\text{étranger}} \times (1+t) = 1\,000 \times 1{,}20 = 1\,200\,\$$. Les biens étrangers deviennent moins compétitifs, l'État perçoit la taxe et le consommateur paie plus cher.
+> Le prix importé augmente de la hauteur de la taxe : $P = P_{\text{étranger}} \times (1+t) = 1\,000 \times 1{,}20 = 1\,200\ \text{dollars}$. Les biens étrangers deviennent moins compétitifs, l'État perçoit la taxe et le consommateur paie plus cher.
 
 ## Question
 
@@ -40,8 +40,8 @@ Quelle est la principale critique adressée au protectionnisme ?
 
 Quelle est la différence entre un droit de douane et un quota ?
 
-- [x] Le droit de douane augmente le prix des importations ; le quota fixe une quantité maximale
 - [ ] Le quota augmente le prix ; le droit de douane limite la quantité
+- [x] Le droit de douane augmente le prix des importations ; le quota fixe une quantité maximale
 - [ ] Ce sont deux noms pour la même mesure
 - [ ] Le droit de douane ne concerne que les exportations
 

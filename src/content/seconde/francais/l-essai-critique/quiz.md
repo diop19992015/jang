@@ -7,8 +7,8 @@ demo: false
 
 Quelle est la caractéristique principale de l’essai critique ?
 
-- [ ] Un récit court qui délivre une morale
 - [x] Une réflexion argumentée qui examine une idée et aboutit à un jugement
+- [ ] Un récit court qui délivre une morale
 - [ ] Un traité qui démontre un système sans jamais douter
 - [ ] Un poème qui chante la raison
 
@@ -19,8 +19,8 @@ Quelle est la caractéristique principale de l’essai critique ?
 Quelle est la méthode caractéristique de Montesquieu dans les *Lettres persanes* ?
 
 - [ ] L’ironie seule, sans aucun exemple
-- [x] La comparaison des peuples : il regarde la France avec les yeux des Persans
 - [ ] Le raisonnement par état de nature
+- [x] La comparaison des peuples : il regarde la France avec les yeux des Persans
 - [ ] La fable morale en vers
 
 > Montesquieu pratique la **comparaison** : le regard de l’étranger (Usbek et Rica) relativise les coutumes françaises et rend visible le préjugé. Rousseau raisonne par état de nature, Voltaire par ironie et faits, La Fontaine écrit des fables en vers.
@@ -40,8 +40,8 @@ Quelle est la méthode caractéristique de Montesquieu dans les *Lettres persane
 
 Dans un essai critique, qui est l’« adversaire » ?
 
-- [ ] Le lecteur, que l’auteur cherche à convaincre
 - [x] L’opinion reçue ou le préjugé que le texte combat
+- [ ] Le lecteur, que l’auteur cherche à convaincre
 - [ ] Un personnage de roman
 - [ ] Le censeur qui interdit le livre
 

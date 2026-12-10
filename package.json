@@ -12,7 +12,8 @@
     "test:ai": "tsx --test \"src/lib/ai/**/*.test.ts\"",
     "ai:smoke": "node scripts/ai-smoke.mjs",
     "content:check": "node scripts/check-content.mjs",
-    "content:audit": "node scripts/audit-contenu.mjs"
+    "content:audit": "node scripts/audit-contenu.mjs",
+    "content:qualite": "node scripts/audit-qualite.mjs"
   },
   "dependencies": {
     "@google/genai": "^2.32.0",

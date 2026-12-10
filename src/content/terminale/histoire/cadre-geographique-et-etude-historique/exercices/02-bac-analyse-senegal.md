@@ -4,7 +4,6 @@ description: "Sujet type BAC : analyse de documents sur les civilisations et les
 ordre: 2
 difficulte: 3
 type: bac
-annee: 2023
 demo: false
 duree: 60
 ---

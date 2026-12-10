@@ -7,8 +7,8 @@ demo: false
 
 Une coopérative produit 600 tonnes avec 40 paysans. Quelle est la productivité physique ?
 
-- [ ] 600 tonnes
 - [x] 15 tonnes par paysan
+- [ ] 600 tonnes
 - [ ] 40 tonnes par paysan
 - [ ] 15 tonnes à l’heure
 
@@ -18,8 +18,8 @@ Une coopérative produit 600 tonnes avec 40 paysans. Quelle est la productivité
 
 Comment mesure-t-on la productivité en valeur ?
 
-- [ ] Quantité produite ÷ nombre d’heures
 - [x] Valeur de la production (FCFA) ÷ actifs ou heures travaillées
+- [ ] Quantité produite ÷ nombre d’heures
 - [ ] Salaires versés ÷ production
 - [ ] Prix de vente ÷ nombre de produits
 

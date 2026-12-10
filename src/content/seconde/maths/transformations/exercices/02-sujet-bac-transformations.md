@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Transformations et composition
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Applique les transformations point par point avant de raisonner sur la figure.
   - Pour une composition, respecte l'ordre : d'abord la première transformation.

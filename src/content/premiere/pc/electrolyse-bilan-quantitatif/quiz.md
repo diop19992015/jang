@@ -30,8 +30,8 @@ Que se passe-t-il à la cathode lors de l’électrolyse d’une solution de $\m
 Une solution de $\mathrm{CuSO_4}$ est électrolysée pendant 10 minutes avec un courant de 2,0 A. Quelle masse de cuivre se dépose ($M = 64\ \mathrm{g\cdot mol^{-1}}$, $F = 96\,500\ \mathrm{C\cdot mol^{-1}}$) ?
 
 - [ ] 24 g, car $m = I \times t$
-- [x] Environ 0,40 g : $Q = 1\,200\ \mathrm{C}$, $n = 1\,200/(2 \times 96\,500) = 6{,}2 \times 10^{-3}$ mol
 - [ ] Environ 0,77 g, car on oublie $z = 2$
+- [x] Environ 0,40 g : $Q = 1\,200\ \mathrm{C}$, $n = 1\,200/(2 \times 96\,500) = 6{,}2 \times 10^{-3}$ mol
 - [ ] 6,2 g, car on oublie $F$
 
 > Étapes : $t = 10\ \mathrm{min} = 600\ \mathrm{s}$ puis $Q = I \times t = 2{,}0 \times 600 = 1\,200\ \mathrm{C}$. La réaction $\mathrm{Cu^{2+} + 2e^- \rightarrow Cu}$ donne $z = 2$ : $n = Q/(zF) = 6{,}2 \times 10^{-3}$ mol, soit $m = 6{,}2 \times 10^{-3} \times 64 \approx 0{,}40\ \mathrm{g}$. Sans la conversion minutes → secondes, le résultat serait 60 fois trop grand.

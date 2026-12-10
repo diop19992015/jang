@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Les temps du futur
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Pour chaque vide, cherchez l’indice : décision, plan, preuve, horaire, repère by / at / this time tomorrow.
   - Expliquez toujours votre choix : le correcteur note la justification, pas seulement la forme.

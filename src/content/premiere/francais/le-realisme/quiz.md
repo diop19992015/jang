@@ -18,10 +18,10 @@ Quel est le principe central du réalisme ?
 
 Quelle est la célèbre formule de Flaubert sur le style ?
 
-- [x] « Le mot juste »
 - [ ] « L’art pour l’art »
 - [ ] « De la musique avant toute chose »
 - [ ] « Je est un autre »
+- [x] « Le mot juste »
 
 > Flaubert cherche **« le mot juste »** : une seule formulation acceptable, longuement travaillée. « L’art pour l’art » est le parnasse, « la musique » Verlaine (symbolisme), « Je est un autre » Rimbaud.
 
@@ -40,8 +40,8 @@ Dans le réalisme balzacien, à quoi sert la description d’un intérieur ?
 
 Que désigne le « style indirect libre » ?
 
-- [x] La pensée du personnage exprimée sans introducteur, mêlée à la voix du narrateur
 - [ ] Un discours rapporté avec des guillemets
+- [x] La pensée du personnage exprimée sans introducteur, mêlée à la voix du narrateur
 - [ ] Une lettre lue par un personnage
 - [ ] Une narration à la première personne
 

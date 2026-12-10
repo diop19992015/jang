@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Décomposition de Solow et choix de croissance
 difficulte: 3
 type: bac
-annee: 2022
 indices:
   - Pondère chaque taux avant de soustraire.
   - La somme des trois contributions doit retrouver le taux de croissance donné.

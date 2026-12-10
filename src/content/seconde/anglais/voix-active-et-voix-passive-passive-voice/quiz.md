@@ -8,9 +8,9 @@ demo: false
 Quelle est la bonne transformation de « The teacher praised the pupil » ?
 
 - [ ] *The pupil praised the teacher.*
-- [x] *The pupil was praised by the teacher.*
 - [ ] *The pupil is praised the teacher.*
 - [ ] *The pupil was praised the teacher.*
+- [x] *The pupil was praised by the teacher.*
 
 > En passif, le **COD devient sujet** : *the pupil*, BE au **même temps** que l’actif (*praised* → prétérit → **was**) + **participe passé** (*praised*) + *by + agent*. *The pupil is praised* serait le temps présent ; sans *by*, l’agent disparaît (possible, mais ici il est demandé).
 

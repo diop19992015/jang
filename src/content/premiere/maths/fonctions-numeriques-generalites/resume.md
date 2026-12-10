@@ -50,8 +50,8 @@ En général $(g \circ f) \neq (f \circ g)$.
 | --- | --- |
 | $-f(x)$ | symétrie / axe des abscisses |
 | $f(-x)$ | symétrie / axe des ordonnées |
-| $\|f(x)\|$ | repli des portions sous l’axe |
-| $f(\|x\|)$ | recopie symétrique de la partie droite |
+| $\vert f(x)\vert$ | repli des portions sous l’axe |
+| $f(\vert x\vert)$ | recopie symétrique de la partie droite |
 | $\dfrac{1}{f(x)}$ | zéros de $f$ → asymptotes verticales |
 :::
 

@@ -20,11 +20,17 @@ demo: false
 :::formule Le critère décisif
 **Amplitude thermique** : différence entre le mois le plus chaud et le plus froid. **< 10 °C** = océanique · **15-20 °C** = méditerranéen · **> 20-30 °C** = continental. Plus on s’éloigne de l’océan, plus l’amplitude grandit.
 
+:::
+
 :::formule Végétation et activités
 **Océanique** : forêt de chêne/hêtre, prairies, élevage, blé. **Méditerranéen** : maquis à **sclérophylle**, olivier, **vin**, agrumes, tourisme. **Continental** : taïga de conifères, **grandes céréales** (steppe, terre noire), pétrole et bois.
 
+:::
+
 :::formule Le repère pluie
 Océanique : **800-1 200 mm** répartis. Méditerranéen : **400-800 mm**, **concentrés en hiver** → **sécheresse estivale**. Continental : **500-1 000 mm**, plutôt estivales.
+
+:::
 
 ## Méthode express
 

@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Calcul vectoriel et géométrie
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Exprime tous les vecteurs dans une même base ou par un point commun.
   - Utilise la relation de Chasles pour enchaîner les vecteurs.

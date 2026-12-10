@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Les verbes à particule (phrasal verbs)
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Choisissez d’abord le sens, puis la particule (on/off, up, out, after, in).
   - Vérifiez la séparabilité : pronom toujours entre si le phrasal est séparable.

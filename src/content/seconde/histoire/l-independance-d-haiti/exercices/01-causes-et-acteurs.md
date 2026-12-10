@@ -2,7 +2,6 @@
 titre: "L’indépendance d’Haïti : causes, déroulement et acteurs"
 difficulte: 1
 type: entrainement
-annee: 2024
 indices:
   - Associe trois noms à trois dates : Boukman (1791), Toussaint (1791-1802), Dessalines (1804).
   - N’oublie jamais 1794 puis 1802 : c’est le ressort de la guerre.

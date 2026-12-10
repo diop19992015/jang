@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Calcul dans ℝ
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Élimine les dénominateurs en multipliant par le PPCM.
   - Développe les égalités remarquables avant de réduire.

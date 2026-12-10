@@ -17,6 +17,8 @@ source: https://samacours.com/programmes/terminale/sciences
 :::remarque À quoi ça sert au BAC ?
 L’expérience de Young est **la** démonstration de la nature ondulatoire de la lumière : elle revient presque chaque année au BAC, sous forme de calcul d’interfrange ($e = \lambda D/a$), de tracé de figure interférentielle ou de question de méthode (mesure de $\lambda$). Maîtriser la **différence de marche** $\delta = a\sin i$ et les conditions de renforcement ($\delta = p\lambda$) et d’extinction ($\delta = (2p+1)\lambda/2$) suffit à traiter la quasi-totalité des sujets.
 
+:::
+
 ## Mise en évidence de l’aspect ondulatoire
 
 :::definition Interférences

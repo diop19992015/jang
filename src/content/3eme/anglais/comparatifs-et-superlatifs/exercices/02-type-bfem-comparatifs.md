@@ -2,7 +2,6 @@
 titre: Type BFEM — Comparer en contexte
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Repère d’abord s’il s’agit d’un comparatif (plus/moins/aussi) ou d’un superlatif (le plus).
   - Compte les syllabes de l’adjectif pour choisir entre « -er » et « more ».

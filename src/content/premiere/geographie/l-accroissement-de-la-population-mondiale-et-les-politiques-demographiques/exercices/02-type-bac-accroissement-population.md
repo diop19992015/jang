@@ -1,9 +1,8 @@
 ---
-titre: "BAC — Accroissement de la population et politiques démographiques"
+titre: "Sujet type BAC — Accroissement de la population et politiques démographiques"
 description: Sujet d'examen — analyse de documents et commentaire de courbe sur l'accroissement de la population mondiale.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Lis toujours les unités du tableau : ‰ ou %.
   - Sur une courbe, décris la forme puis chiffre puis explique.
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d'examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** Tableau de la population mondiale (données indicatives) :
 

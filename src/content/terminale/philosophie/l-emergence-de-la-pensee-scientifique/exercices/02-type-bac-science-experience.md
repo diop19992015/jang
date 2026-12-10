@@ -2,7 +2,6 @@
 titre: Sujet type BAC — La science débute-t-elle par l’expérience ?
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Définis « expérience » (observation méthodique) et « débute » (commence par : condition nécessaire ?).
   - Thèse : les sens et l’observation donnent la matière du savoir (Locke, Galilée). Antithèse : la raison structure et vérifie (Descartes, Hume, Kant).

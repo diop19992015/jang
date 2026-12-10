@@ -18,8 +18,8 @@ Un bâton de résine frotté avec de la laine devient électrisé. De quel mode 
 
 Un objet a **gagné** des électrons. Quelle est la charge nette $Q$ de cet objet ?
 
-- [ ] Positive, car les électrons sont ajoutés
 - [x] Négative : l’électron porte la charge $-e$, un excès donne $Q < 0$
+- [ ] Positive, car les électrons sont ajoutés
 - [ ] Nulle, car les charges se compensent
 - [ ] Positive si le nombre d’électrons est pair
 
@@ -30,9 +30,9 @@ Un objet a **gagné** des électrons. Quelle est la charge nette $Q$ de cet obje
 Quelle est la différence fondamentale entre un conducteur et un isolant ?
 
 - [ ] Le conducteur contient plus de charges que l’isolant
-- [x] Dans un conducteur, les électrons sont libres de se déplacer ; dans un isolant, ils sont liés
 - [ ] Le conducteur est toujours en métal, l’isolant toujours en verre
 - [ ] L’isolant ne contient aucune charge électrique
+- [x] Dans un conducteur, les électrons sont libres de se déplacer ; dans un isolant, ils sont liés
 
 > Un corps neutre, conducteur ou isolant, contient autant de charges $+$ que $-$. La différence tient aux **électrons libres** (métaux : le courant passe) ou **liés** (verre, plastique : le courant ne passe pas). L’eau salée et la peau humide conduisent aussi.
 
@@ -40,9 +40,9 @@ Quelle est la différence fondamentale entre un conducteur et un isolant ?
 
 Pourquoi évite-t-on de toucher un fil dénudé sous tension, même s’il semble « juste un fil dans l’air » ?
 
-- [x] Sous forte tension, l’air s’ionise et devient conducteur (arc électrique) ; la peau humaine étant humide conduit aussi, le choc est mortel
 - [ ] L’air contient toujours de l’électricité qui circule
 - [ ] Un fil sous tension chauffe et brûle la main avant le choc
+- [x] Sous forte tension, l’air s’ionise et devient conducteur (arc électrique) ; la peau humaine étant humide conduit aussi, le choc est mortel
 - [ ] Le danger n’existe que si l’on touche deux fils en même temps
 
 > L’air est un isolant, mais au-delà d’environ $1000\ \mathrm{V}$ sur $1\ \mathrm{mm}$, il **s’ionise** et forme un arc conducteur. Combiné à la conduction de la peau humide, le passage du courant traverse le corps : d’où les interdits de sécurité (prises, lignes haute tension).

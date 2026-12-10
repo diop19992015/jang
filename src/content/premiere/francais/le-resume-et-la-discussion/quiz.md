@@ -18,8 +18,8 @@ Quelle est la règle absolue du résumé ?
 
 Que faire des nuances comme « cependant » ou « toutefois » dans un résumé ?
 
-- [x] Les conserver : elles font partie de la pensée de l’auteur
 - [ ] Les supprimer pour gagner des mots
+- [x] Les conserver : elles font partie de la pensée de l’auteur
 - [ ] Les remplacer toutes par « mais »
 - [ ] Les mettre entre guillemets
 
@@ -29,8 +29,8 @@ Que faire des nuances comme « cependant » ou « toutefois » dans un résumé 
 
 Quelle est la structure attendue d’une discussion ?
 
-- [ ] Un résumé du texte en dix lignes
 - [x] Une réponse nette, des arguments avec preuves, une objection et sa réponse, un bilan
+- [ ] Un résumé du texte en dix lignes
 - [ ] Trois parties comme une dissertation
 - [ ] Son opinion personnelle sans exemple
 

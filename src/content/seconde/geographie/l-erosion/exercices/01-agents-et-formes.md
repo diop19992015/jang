@@ -2,7 +2,6 @@
 titre: "L’érosion : agents, formes et lutte"
 difficulte: 1
 type: entrainement
-annee: 2024
 indices:
   - Trois étapes : désagrégation, transport, dépôt.
   - Associe chaque forme à son agent : V = eau, U = glacier, dune = vent, falaise = mer.

@@ -2,7 +2,6 @@
 titre: Type BFEM — Les réseaux de communication au Sénégal
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Sur la carte, commence par repérer les nœuds (Dakar, ports, aéroports) avant de décrire les liaisons.
   - Pour comparer les modes de transport, utilise toujours vitesse, coût et capacité.

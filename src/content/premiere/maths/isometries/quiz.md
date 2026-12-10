@@ -7,8 +7,8 @@ demo: false
 
 Combien de points invariants une translation de vecteur $\vec{v} \neq \vec{0}$ a-t-elle ?
 
-- [ ] Exactement un : l’origine
 - [x] Aucun : tous les points du plan sont déplacés
+- [ ] Exactement un : l’origine
 - [ ] Deux : les points de l’axe
 - [ ] Une infinité : tous les points d’une droite
 
@@ -19,8 +19,8 @@ Combien de points invariants une translation de vecteur $\vec{v} \neq \vec{0}$ a
 Quels sont les points invariants d’une symétrie orthogonale d’axe $(\Delta)$ ?
 
 - [ ] Le centre de la figure
-- [x] Tous les points de l’axe $(\Delta)$
 - [ ] Aucun point
+- [x] Tous les points de l’axe $(\Delta)$
 - [ ] Les points situés à distance 1 de $(\Delta)$
 
 > Dans une symétrie orthogonale, un point $M$ est fixe si et seulement s’il appartient à l’axe : $T(M) = M \iff M \in (\Delta)$. C’est la différence avec la symétrie centrale, qui n’a qu’un seul point fixe.

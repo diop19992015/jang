@@ -61,7 +61,7 @@ $$
 | Mot | Valeur | Place | Exemple |
 | --- | --- | --- | --- |
 | *already* | fait accompli (positif) | avant le pp | *I have **already** revised.* |
-| *yet* | encore (négatif/interrogatif) | **fin** de phrase | *I haven’t revised **yet**.*** |
+| *yet* | encore (négatif/interrogatif) | **fin** de phrase | *I haven’t revised ****yet.*** |
 | *just* | à l’instant | avant le pp | *He has **just** left.* |
 :::
 

@@ -8,9 +8,9 @@ demo: false
 Dans le sujet 2023, que signifie le solde commercial négatif affiché tous les ans de 2016 à 2020 ?
 
 - [ ] Le Sénégal vend plus qu'il n'achète, donc son commerce est excédentaire.
-- [x] Ses importations dépassent ses exportations, soit un déficit commercial structurel.
 - [ ] Sa dette publique est supérieure à son produit intérieur brut.
 - [ ] Ses exportations de pétrole compensent déjà ses importations de biens.
+- [x] Ses importations dépassent ses exportations, soit un déficit commercial structurel.
 
 > Le solde vaut exportations − importations : il est négatif (−1 667 à −2 472 milliards de FCFA) parce que les importations sont presque le double des exportations, avec un taux de couverture de seulement 44 à 51 %. C'est la définition d'un déficit, pas d'un excédent.
 
@@ -29,8 +29,8 @@ Quel objectif chiffré du Plan d'actions prioritaires 2019-2023 le corrigé reti
 
 Que recouvre le « syndrome hollandais » dont le document 2 met en garde le Sénégal ?
 
-- [ ] L'effondrement de la démographie et du marché intérieur.
 - [x] Une dépendance à la rente qui fait décliner les autres secteurs de l'économie.
+- [ ] L'effondrement de la démographie et du marché intérieur.
 - [ ] Une crise du logement et des infrastructures portuaires.
 - [ ] Un déficit commercial compensé par l'endettement extérieur.
 
@@ -41,8 +41,8 @@ Que recouvre le « syndrome hollandais » dont le document 2 met en garde le Sé
 Pourquoi le corrigé propose-t-il un graphique à deux axes pour la consigne 1 ?
 
 - [ ] Parce que la série comporte des valeurs négatives sur les deux grandeurs.
-- [ ] Parce que les années ne sont pas régulièrement espacées.
 - [x] Parce que le solde commercial (milliards de FCFA) et la croissance (%) ont des unités et des ordres de grandeur différents.
+- [ ] Parce que les années ne sont pas régulièrement espacées.
 - [ ] Parce que le sujet interdit de tracer deux courbes séparées.
 
 > Deux grandeurs aux unités différentes sur un même repère exigent deux axes verticaux : barres en millions de FCFA à gauche, courbe en % à droite. Les valeurs négatives ne concernent que le solde commercial, et les années 2016-2020 sont régulières.

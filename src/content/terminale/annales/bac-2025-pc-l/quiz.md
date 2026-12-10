@@ -7,8 +7,8 @@ demo: false
 
 Parmi les produits de la combustion complète du propane, lequel peut créer le problème écologique appelé « effet de serre » ?
 
-- [ ] le monoxyde de carbone
 - [x] le dioxyde de carbone
+- [ ] le monoxyde de carbone
 - [ ] l'ozone
 - [ ] le dioxygène
 
@@ -18,8 +18,8 @@ Parmi les produits de la combustion complète du propane, lequel peut créer le 
 
 Une cellule photoélectrique au césium a une longueur d'onde seuil $\lambda_0 = 660$ nm. Quelles radiations provoquent l'effet photoélectrique : $\lambda_1 = 450$ nm, $\lambda_2 = 750$ nm, $\lambda_3 = 660$ nm ?
 
-- [ ] seulement $\lambda_2 = 750$ nm
 - [x] $\lambda_1 = 450$ nm et $\lambda_3 = 660$ nm
+- [ ] seulement $\lambda_2 = 750$ nm
 - [ ] seulement $\lambda_3 = 660$ nm
 - [ ] aucune de ces trois radiations
 

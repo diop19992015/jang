@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Osmose, diffusion et transport actif
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : comparez d’abord la variation de masse au signe du milieu.
   - Document 2 : repérez le sens du gradient avant de nommer le phénomène.

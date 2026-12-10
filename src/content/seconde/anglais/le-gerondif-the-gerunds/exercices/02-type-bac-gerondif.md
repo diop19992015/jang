@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Le gérondif et les compléments en -ing / to
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifiez d’abord, pour chaque vide, le verbe ou l’expression qui commande la forme.
   - Attention à to préposition (look forward to, be used to) : -ing obligatoire.

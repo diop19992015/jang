@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Champs magnétiques : fil, solénoïde et force
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Distingue bien « champ subi » et « champ créé » : ce ne sont pas les mêmes formules.
   - Pour le champ du fil, $r$ est la distance au fil, pas une longueur de fil.

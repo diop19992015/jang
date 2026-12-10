@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Les modaux (Modals)
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifiez l’idée exacte : obligation, conseil, déduction, regret — puis le temps.
   - Pour le passé : had to (obligation), must have (déduction), should have (regret).

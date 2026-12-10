@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Analyse d’un récit
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Applique le schéma narratif étape par étape avant de rédiger.
   - Analyse la fin en priorité : en nouvelle, tout se joue dans la chute.

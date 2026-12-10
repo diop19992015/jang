@@ -8,8 +8,8 @@ demo: false
 Dans un transformateur idéal, que devient l’intensité si l’on double la tension du secondaire ?
 
 - [ ] Elle double
-- [x] Elle est divisée par deux
 - [ ] Elle ne change pas
+- [x] Elle est divisée par deux
 - [ ] Elle devient nulle
 
 > La puissance est conservée : $U_1I_1 = U_2I_2$, donc $I_1/I_2 = N_2/N_1$. Élever la tension revient à diminuer l’intensité — c’est tout l’intérêt du transport en haute tension.
@@ -18,8 +18,8 @@ Dans un transformateur idéal, que devient l’intensité si l’on double la te
 
 Pourquoi transporte-t-on l’électricité en haute tension ?
 
-- [ ] Pour augmenter l’intensité dans les lignes
 - [x] Pour diminuer l’intensité et donc les pertes $RI^2$
+- [ ] Pour augmenter l’intensité dans les lignes
 - [ ] Parce que le courant y voyage plus vite
 - [ ] Pour augmenter la fréquence du réseau
 
@@ -40,8 +40,8 @@ Combien de joules vaut 1 kWh ?
 
 Quel appareil protège les personnes contre l’électrisation ?
 
-- [ ] Le disjoncteur divisionnaire
 - [x] L’interrupteur différentiel de sensibilité 30 mA
+- [ ] Le disjoncteur divisionnaire
 - [ ] Le compteur d’énergie
 - [ ] Le transformateur d’abaissement
 

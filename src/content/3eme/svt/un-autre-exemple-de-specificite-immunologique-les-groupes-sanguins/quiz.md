@@ -19,8 +19,8 @@ Un patient du groupe B reçoit du sang de groupe A. Que se passe-t-il ?
 Quels sont les anticorps présents dans le plasma d'un individu du groupe O ?
 
 - [ ] Aucun
-- [ ] Uniquement anti-A
 - [x] anti-A et anti-B
+- [ ] Uniquement anti-A
 - [ ] Uniquement anti-B
 
 > Le groupe O n'a **aucun antigène** sur ses hématies : son plasma contient les deux anticorps, anti-A et anti-B. C'est pour cela qu'il ne peut recevoir que du sang O.
@@ -29,10 +29,10 @@ Quels sont les anticorps présents dans le plasma d'un individu du groupe O ?
 
 Quel est le receveur universel, c'est-à-dire celui qui peut recevoir le sang de tous les groupes ABO ?
 
+- [x] Le groupe AB
 - [ ] Le groupe O
 - [ ] Le groupe A
 - [ ] Le groupe B
-- [x] Le groupe AB
 
 > Le groupe AB ne possède **aucun anticorps** dans son plasma : aucun antigène du donneur ne peut y provoquer d'agglutination. À l'inverse, le groupe O est le **donneur** universel, pas le receveur.
 

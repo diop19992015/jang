@@ -2,7 +2,6 @@
 titre: Type BAC — Explication de texte : liberté et vérité
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Dégagez d’abord le thème, puis la thèse, puis les étapes avec leurs connecteurs.
   - Expliquez chaque citation : « ce qui signifie que… ».

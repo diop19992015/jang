@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Les temps du verbe en contexte
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Souligne les marqueurs temporels avant de choisir le temps.
   - Dans la partie transformation, applique d’abord l’ordre : temps de be + V3 (passif).

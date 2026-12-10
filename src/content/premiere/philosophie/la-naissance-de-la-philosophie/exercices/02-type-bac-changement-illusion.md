@@ -2,7 +2,6 @@
 titre: Type BAC — Dissertation : le changement est-il une illusion ?
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Définissez « illusion » : fausse apparence, ou dépendance des sens ?
   - Opposez Héraclite (tout change) et Parménide (l’être ne change pas) : c’est le cœur du sujet.

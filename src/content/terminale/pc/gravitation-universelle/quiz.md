@@ -8,8 +8,8 @@ demo: false
 Que se passe-t-il à la force d’attraction entre deux masses si la distance qui les sépare double ?
 
 - [ ] Elle est divisée par 2
-- [x] Elle est divisée par 4
 - [ ] Elle est multipliée par 2
+- [x] Elle est divisée par 4
 - [ ] Elle ne change pas
 
 > La loi est en $1/r^2$ : si $r$ devient $2r$, la force vaut $F/4$. C’est la loi du carré inverse.
@@ -19,9 +19,9 @@ Que se passe-t-il à la force d’attraction entre deux masses si la distance qu
 Comment varie la pesanteur $g$ lorsque l’on s’élève au-dessus de la surface de la Terre ?
 
 - [ ] Elle augmente
-- [x] Elle diminue
 - [ ] Elle reste constante
 - [ ] Elle devient nulle dès 100 m
+- [x] Elle diminue
 
 > $g = GM/r^2$ : la distance au centre augmente, donc $g$ diminue. À 400 km d’altitude, $g$ vaut encore environ 8,7 m·s$^{-2}$.
 
@@ -29,10 +29,10 @@ Comment varie la pesanteur $g$ lorsque l’on s’élève au-dessus de la surfac
 
 Deux satellites circulent en orbite circulaire à la même altitude autour de la Terre. Que peut-on dire de leurs vitesses ?
 
-- [x] Elles sont égales : la masse du satellite se simplifie dans le calcul
 - [ ] Le satellite le plus lourd va plus vite
 - [ ] Le satellite le plus léger va plus vite
 - [ ] Elles dépendent de la forme des satellites
+- [x] Elles sont égales : la masse du satellite se simplifie dans le calcul
 
 > L’égalité $GMm/r^2 = mv^2/r$ donne $v = \sqrt{GM/r}$ : la masse $m$ disparaît, tous les satellites à la même orbite ont la même vitesse.
 

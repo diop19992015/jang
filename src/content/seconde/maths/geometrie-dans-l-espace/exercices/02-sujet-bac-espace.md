@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Géométrie dans l’espace
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Utilise les vecteurs : directeurs pour les droites, normaux pour les plans.
   - Pour perpendiculaire à un plan, il faut deux droites concourantes.

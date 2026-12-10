@@ -2,7 +2,6 @@
 titre: Type BAC — Commentaire d’un poème de la Négritude
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Commencez par situer l’auteur, le mouvement et l’époque en deux phrases.
   - Analysez toujours la versification AVANT les figures de style, et liez-la au sens.

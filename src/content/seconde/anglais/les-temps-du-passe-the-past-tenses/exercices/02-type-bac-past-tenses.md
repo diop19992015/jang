@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Les temps du passé
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Racontez en deux temps : prétérit pour le récit, past perfect pour l’antériorité.
   - Habitudes : used to (terminée) vs be used to + -ing (actuelle) vs would (récit).

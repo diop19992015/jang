@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Expliquer les effets de style d’un texte
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Commence par repérer la thèse du texte et les mots qui la portent (champ lexical, oppositions).
   - Analyse la construction des phrases : longueur, coordination, ponctuation, rythme.

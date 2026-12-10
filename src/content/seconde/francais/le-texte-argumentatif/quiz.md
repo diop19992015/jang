@@ -8,9 +8,9 @@ demo: false
 Dans « Il faut multiplier les bibliothèques de quartier, car la lecture scolaire baisse », quelle est la thèse ?
 
 - [ ] La lecture scolaire baisse
-- [x] Il faut multiplier les bibliothèques de quartier
 - [ ] *car*
 - [ ] Le quartier n’a pas de bibliothèque
+- [x] Il faut multiplier les bibliothèques de quartier
 
 > La **thèse** est l’idée que le texte veut faire adopter : *il faut multiplier les bibliothèques*. *« La lecture scolaire baisse »* est l’**argument** (la raison qui la soutient, introduite par *car*). Répondre à « pourquoi ? » donne l’argument.
 
@@ -30,9 +30,9 @@ Quelle est la différence entre convaincre et persuader ?
 Que signifie la séquence « Certes, la télévision détend, cependant elle occupe le temps de l’étude » ?
 
 - [ ] Une simple explication
-- [x] Une concession suivie d’une réfutation
 - [ ] Une énumération
 - [ ] Une question rhétorique
+- [x] Une concession suivie d’une réfutation
 
 > *« Certes… »* reconnaît l’objection adverse : c’est la **concession**. *« Cependant… »* l’écarte en opposant une raison plus forte : c’est la **réfutation**. Cette séquence montre que le texte dialogue avec un adversaire implicite.
 
@@ -40,8 +40,8 @@ Que signifie la séquence « Certes, la télévision détend, cependant elle occ
 
 Un texte qui se contente de décrire les causes d’un phénomène, sans défendre d’idée, est :
 
-- [x] Un texte explicatif, non argumentatif
 - [ ] Un texte argumentatif, car il donne des causes
+- [x] Un texte explicatif, non argumentatif
 - [ ] Un texte injonctif
 - [ ] Un texte narratif
 

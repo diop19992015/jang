@@ -7,10 +7,10 @@ demo: false
 
 Qu’est-ce qu’un « pays neuf » ?
 
-- [x] Un pays colonisé récemment dont l’agriculture s’est développée sur des terres immenses
 - [ ] Un pays qui n’a jamais été cultivé
 - [ ] Un pays pauvre en agriculture
 - [ ] Un pays sans population
+- [x] Un pays colonisé récemment dont l’agriculture s’est développée sur des terres immenses
 
 > Les **pays neufs** (États-Unis, Canada, Argentine, Australie) ont conquis leurs terres agricoles récemment : c’est une agriculture **moderne, mécanisée et exportatrice**.
 
@@ -18,8 +18,8 @@ Qu’est-ce qu’un « pays neuf » ?
 
 Quel système domine dans le Corn Belt américain ?
 
-- [x] La grande exploitation céréalière de maïs et de soja
 - [ ] La jachère
+- [x] La grande exploitation céréalière de maïs et de soja
 - [ ] La transhumance
 - [ ] Le maraîchage sous serre
 

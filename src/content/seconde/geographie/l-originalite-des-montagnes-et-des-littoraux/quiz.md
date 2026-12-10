@@ -7,10 +7,10 @@ demo: false
 
 De combien la température baisse-t-elle en moyenne tous les 1 000 m d’altitude ?
 
-- [x] Environ 6 °C
 - [ ] Environ 1 °C
 - [ ] Environ 20 °C
 - [ ] Elle ne baisse pas, elle monte
+- [x] Environ 6 °C
 
 > On retient la règle des **0,6 °C pour 100 m**, soit environ **6 °C par 1 000 m** : c’est ce refroidissement qui crée l’**étagement** des végétations en montagne.
 
@@ -18,8 +18,8 @@ De combien la température baisse-t-elle en moyenne tous les 1 000 m d’altitud
 
 Quelle activité est typique de l’étage alpin ?
 
-- [x] L’alpage d’été et le ski, sur les pelouses d’altitude
 - [ ] La riziculture inondée
+- [x] L’alpage d’été et le ski, sur les pelouses d’altitude
 - [ ] La pêche hauturière
 - [ ] L’extraction de pétrole
 
@@ -29,8 +29,8 @@ Quelle activité est typique de l’étage alpin ?
 
 Quelle est la menace majeure des plages et falaises de Dakar ?
 
-- [x] L’érosion côtière, aggravée par les vagues et la montée des eaux
 - [ ] L’ensablement des ports par le vent du sud
+- [x] L’érosion côtière, aggravée par les vagues et la montée des eaux
 - [ ] La disparition totale des vagues
 - [ ] L’absence de population
 
@@ -40,9 +40,9 @@ Quelle est la menace majeure des plages et falaises de Dakar ?
 
 Quel rôle joue la mangrove de Casamance ?
 
-- [x] Elle sert de nurserie aux poissons et protège le littoral
 - [ ] Elle produit du pétrole
 - [ ] Elle bloque la pêche
 - [ ] Elle sert uniquement au tourisme balnéaire
+- [x] Elle sert de nurserie aux poissons et protège le littoral
 
 > La **mangrove**, forêt sur racines aériennes entre terre et mer, abrite les **jeunes poissons** et **crustacés** (nurserie) et amortit les vagues : sa destruction (défrichement, urbanisation) appauvrit la pêche de Casamance.

@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Limites, continuité et existence de solution
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Rationalise le numérateur en multipliant par $\sqrt{x + 5} + 3$.
   - Pour la continuité en $0$, isole $\sqrt{x + 9} - 3$ en multipliant par le conjugué, puis compare la limite à la valeur $g(0) = k$.

@@ -19,8 +19,8 @@ Complete: "the pressure … her mother"
 Complete: "darker …"
 
 - [ ] that
-- [x] than
 - [ ] then
+- [x] than
 - [ ] as
 
 > A comparative with *-er* is always followed by **than**: *darker than before*. *Then* refers to time, not comparison.
@@ -42,7 +42,7 @@ Which sentence expresses a piece of **advice**?
 
 - [ ] They think they'll have a better chance of a job.
 - [ ] Hydroquinone is a dangerous chemical.
-- [x] My advice would be to embrace natural black skin.
 - [ ] She has blamed herself.
+- [x] My advice would be to embrace natural black skin.
 
 > Advice is introduced by *should*, *ought to* or the expression **My advice would be…** The first sentence states a belief, the second a fact, the fourth an action in the past.

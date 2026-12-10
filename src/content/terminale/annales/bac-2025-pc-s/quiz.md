@@ -7,8 +7,8 @@ demo: false
 
 Dans l'exercice 1 de la S1, le suivi cinétique de l'acide méthanoïque donne $v(\mathrm{AH}) = k[\mathrm{AH}]$ avec $k = 0{,}35\times10^{-2}$ s⁻¹. La concentration initiale vaut $C_0 = 12{,}00\times10^{-3}$ mol.L⁻¹. Quel est le temps de demi-réaction ?
 
-- [ ] 99 s
 - [x] 198 s
+- [ ] 99 s
 - [ ] 286 s
 - [ ] 350 s
 
@@ -19,8 +19,8 @@ Dans l'exercice 1 de la S1, le suivi cinétique de l'acide méthanoïque donne $
 Dans l'exercice 2 de la S2, le dosage pH-métrique de 30 mL de solution d'éthylamine par l'acide chlorhydrique 0,10 mol.L⁻¹ présente un point d'équivalence E pour $V_A = 18$ mL. Quelle est la concentration $C_B$ de la solution d'éthylamine ?
 
 - [ ] 0,046 mol/L
-- [ ] 0,050 mol/L
 - [x] 0,060 mol/L
+- [ ] 0,050 mol/L
 - [ ] 0,100 mol/L
 
 > À l'équivalence, $C_B V_B = C_A V_{A\text{éq}}$, donc $C_B = \dfrac{0{,}10 \times 18}{30} = 0{,}06$ mol/L (valeur du corrigé officiel). 0,046 viendrait de $18/40$, 0,050 d'un oubli du facteur 0,10 et 0,100 est la concentration de l'acide.
@@ -40,9 +40,9 @@ Dans l'exercice 4 de la S2, le dipôle RLC est parcouru par un courant dont l'in
 
 Dans l'exercice 5 de la S2 (fentes de Young), on mesure la distance $d = 38{,}1$ mm entre les milieux des franges brillantes d'ordre 5 et −3, avec $a = 0{,}4$ mm et $D = 3$ m. Quelle longueur d'onde déduit-on ?
 
+- [x] 635 nm
 - [ ] 79 nm
 - [ ] 159 nm
-- [x] 635 nm
 - [ ] 1270 nm
 
 > Entre les ordres 5 et −3, il y a 8 franges : $d = 8\lambda D/a$, donc $\lambda = \dfrac{ad}{8D} = \dfrac{4\times10^{-4} \times 38{,}1\times10^{-3}}{24} = 635$ nm (laser **rouge** du tableau). 159 nm correspondrait à ne compter qu'un écart d'une frange ($\lambda = ad/D/…$), 79 nm à diviser par 8 en trop ou multiplier par 0,25, 1270 nm à l'oubli du facteur 8.

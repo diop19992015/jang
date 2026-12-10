@@ -2,7 +2,6 @@
 titre: Sujet type BAC — La combinaison des facteurs de production
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifie d'abord la relation : complémentarité ou substituabilité.
   - Calcule l'isocoût avec C = wL + rK et lis les intercepts.

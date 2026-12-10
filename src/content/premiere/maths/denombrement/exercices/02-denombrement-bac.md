@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Dénombrement : comités, mots et binôme
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Pour les délégations, la mission 1 et la mission 2 forment deux cas exclusifs : additionne.
   - Pour le nombre de mots, distingue « lettres distinctes » (arrangement) de « répétition autorisée » (p-liste).

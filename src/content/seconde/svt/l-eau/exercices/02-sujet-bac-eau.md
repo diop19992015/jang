@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Cycle et gestion de l’eau
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Complète le schéma en nommant chaque flèche du cycle.
   - Analyse le bilan hydrique en comparant entrées et sorties saison par saison.

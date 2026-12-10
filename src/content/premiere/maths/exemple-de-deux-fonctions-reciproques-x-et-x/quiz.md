@@ -8,8 +8,8 @@ demo: false
 Quelle est la réciproque de $f(x) = x^2$ définie sur $[0\,;+\infty[$ ?
 
 - [ ] $f^{-1}(x) = \dfrac{1}{x^2}$
-- [x] $f^{-1}(x) = \sqrt{x}$
 - [ ] $f^{-1}(x) = -\sqrt{x}$
+- [x] $f^{-1}(x) = \sqrt{x}$
 - [ ] $f^{-1}(x) = x^2$
 
 > La réciproque n'est pas l'inverse multiplicatif : elle s'obtient en résolvant $y = x^2$ avec $x \geq 0$, ce qui donne $x = \sqrt{y}$. Donc $f^{-1}(x) = \sqrt{x}$ sur le domaine $[0\,;+\infty[$ (l'image de $f$).
@@ -42,7 +42,7 @@ Le point $A(2\,;4)$ appartient à la courbe de $f(x) = x^2$ (sur $[0\,;+\infty[$
 
 - [ ] $(-4\,;2)$
 - [ ] $(2\,;-4)$
-- [x] $(4\,;2)$
 - [ ] $(4\,;-2)$
+- [x] $(4\,;2)$
 
 > Les courbes de $f$ et $f^{-1}$ sont symétriques par rapport à la droite $y = x$ : on échange abscisse et ordonnée, $(a\,;b)$ devient $(b\,;a)$. Donc $A(2\,;4)$ correspond à $B(4\,;2)$, ce qui vérifie $2 = \sqrt{4}$.

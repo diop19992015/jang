@@ -2,7 +2,6 @@
 titre: Sujet type BAC — La voix passive
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Repérez le temps du verbe actif avant de construire le passif : be au même temps + participe passé.
   - Dans les questions, l’auxiliaire passe devant le sujet.

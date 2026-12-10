@@ -2,7 +2,6 @@
 titre: "Tectonique des plaques : mouvements et conséquences"
 difficulte: 1
 type: entrainement
-annee: 2024
 indices:
   - Trois frontières : divergence (s’écartent), convergence (percutent), transformante (glissent).
   - Pense aux trois exemples : dorsale, Himalaya, San Andreas.

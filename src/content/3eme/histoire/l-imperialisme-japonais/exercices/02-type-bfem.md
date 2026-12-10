@@ -2,7 +2,6 @@
 titre: Type BFEM — L’impérialisme japonais
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Repère dans chaque document les noms propres et les dates : ce sont eux qui datent le document.
   - Pour la question de cours, utilise la méthode contexte → fait → conséquence.

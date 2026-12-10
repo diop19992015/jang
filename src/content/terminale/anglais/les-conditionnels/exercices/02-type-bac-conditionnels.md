@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Les conditionnels en contexte
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Repère le type de conditionnelle avant de conjuguer : réelle, irréelle au présent, irréelle au passé.
   - Dans la transformation, traduis d’abord l’idée française (si + temps) puis choisis la structure.

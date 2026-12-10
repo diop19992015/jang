@@ -8,9 +8,9 @@ demo: false
 Quelle est la caractéristique principale du conte philosophique ?
 
 - [ ] Un récit merveilleux avec des fées et des génies
-- [x] Un récit court et enjoué qui met en scène des péripéties pour défendre une thèse
 - [ ] Un roman long qui analyse la vie intérieure d’un personnage
 - [ ] Un poème qui chante les louanges du roi
+- [x] Un récit court et enjoué qui met en scène des péripéties pour défendre une thèse
 
 > Le **conte philosophique** est un **apologue** du XVIIIᵉ : récit **court**, héros naïf, péripéties rapides, **ironie** et **chute qui livre la thèse**. Le merveilleux des contes de fées est absent ; c’est le récit qui sert une idée (Voltaire, *Candide*).
 
@@ -19,8 +19,8 @@ Quelle est la caractéristique principale du conte philosophique ?
 Dans *Candide*, la fin « Il faut cultiver notre jardin » exprime :
 
 - [ ] L’optimisme de Leibniz, « tout est au mieux »
-- [x] Une thèse contre l’optimisme : il faut agir et travailler plutôt que tout expliquer
 - [ ] Le désir de quitter l’Europe pour l’Amérique
+- [x] Une thèse contre l’optimisme : il faut agir et travailler plutôt que tout expliquer
 - [ ] L’idée que la politique est inutile
 
 > La chute de *Candide* renverse la théorie de Pangloss (tout est au mieux) : face aux horreurs du monde, la réponse des Lumières n’est pas le pessimisme mais le **travail concret** et la raison active. La thèse du conte tient en cette phrase.

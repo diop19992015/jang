@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Le passé : formes progressives et formes parfaites
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Repérez d’abord le nombre d’actions passées et leur ordre chronologique.
   - was / were + verbe-ing pour le cadre et l’action longue, had + participe passé pour l’action la plus ancienne.

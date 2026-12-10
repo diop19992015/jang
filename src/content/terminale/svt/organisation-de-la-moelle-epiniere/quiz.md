@@ -7,10 +7,10 @@ demo: false
 
 Jusqu’à quel niveau la moelle épinière s’étend-elle dans la colonne vertébrale ?
 
-- [ ] Jusqu’au sacrum
-- [x] Jusqu’au niveau de la deuxième vertèbre lombaire (L2)
-- [ ] Jusqu’à la première vertèbre cervicale
 - [ ] Elle occupe toute la colonne vertébrale
+- [x] Jusqu’au niveau de la deuxième vertèbre lombaire (L2)
+- [ ] Jusqu’au sacrum
+- [ ] Jusqu’à la première vertèbre cervicale
 
 > La moelle s’arrête en général au niveau de **L2** : au-dessous se trouvent seulement des racines nerveuses (queue de cheval). C’est pour cela que la ponction lombaire se fait entre L3 et L5, sans risque pour la moelle.
 
@@ -19,9 +19,9 @@ Jusqu’à quel niveau la moelle épinière s’étend-elle dans la colonne vert
 Quelle est la nature de la racine postérieure d’un nerf rachidien ?
 
 - [ ] Motrice
-- [x] Sensitive
 - [ ] Mixte
 - [ ] Autonome
+- [x] Sensitive
 
 > La racine **postérieure (dorsale)** est sensitive : elle conduit les informations de la périphérie vers la moelle. Elle porte un renflement, le **ganglion sensitif**. La racine antérieure, elle, est motrice.
 
@@ -29,8 +29,8 @@ Quelle est la nature de la racine postérieure d’un nerf rachidien ?
 
 Pourquoi la moelle épinière présente-t-elle un renflement cervical ?
 
-- [ ] Parce qu’elle y est la plus protégée
 - [x] Parce qu’elle y contient plus de neurones destinés aux membres supérieurs
+- [ ] Parce qu’elle y est la plus protégée
 - [ ] Parce que le LCR y est plus abondant
 - [ ] Parce que c’est là qu’elle naît de l’encéphale
 
@@ -40,9 +40,9 @@ Pourquoi la moelle épinière présente-t-elle un renflement cervical ?
 
 Un accident sectionne la racine antérieure d’un nerf. Quel trouble observe-t-on ?
 
-- [ ] Perte de la sensibilité avec mouvement conservé
-- [x] Perte du mouvement avec sensibilité conservée
 - [ ] Perte totale des deux fonctions
 - [ ] Aucun trouble
+- [x] Perte du mouvement avec sensibilité conservée
+- [ ] Perte de la sensibilité avec mouvement conservé
 
 > La racine **antérieure** est motrice : elle transporte les ordres depuis la moelle vers le muscle. Sa section supprime le mouvement mais laisse intacte la sensibilité, qui passe par la racine postérieure.

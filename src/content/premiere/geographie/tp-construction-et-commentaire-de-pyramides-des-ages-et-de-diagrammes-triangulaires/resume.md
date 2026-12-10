@@ -53,7 +53,6 @@ Population ≈ **18 millions** · 0-14 ans ≈ **40 %** · 65+ ≈ **3 %** · ac
 6. **Expliquer** : natalité, espérance de vie, instruction, économie.
 7. **Conclure** : conséquences (école, emploi, retraites) et lien avec le Sénégal.
 
-:::
 
 :::erreur Les erreurs qui coûtent des points
 1. Échelles différentes à gauche et à droite de la pyramide.

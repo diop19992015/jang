@@ -13,7 +13,7 @@ $$
 \text{Taux de pauvreté} = \frac{\text{population sous le seuil}}{\text{population totale}} \times 100
 $$
 
-Seuils mondiaux usuels : **1,90 $** puis **2,15 $** par jour et par personne (PNUD / Banque mondiale).
+Seuils mondiaux usuels : **1,90 \$** puis **2,15 \$** par jour et par personne (PNUD / Banque mondiale).
 :::
 
 :::formule PIB par habitant
@@ -72,12 +72,11 @@ $$
 PIB_{\text{hab}} = \frac{17\,000 \times 10^9}{18 \times 10^6} \approx 944\,000 \ FCFA \approx \mathbf{1\,700 \ \$}
 $$
 
-**2. Classement par revenu :** $1\,550\,\$ \in [1\,136 ; 4\,495]$ → **revenu intermédiaire inférieur**.
+**2. Classement par revenu :** $1\,550\ \text{dollars} \in [1\,136 ; 4\,495]$ → **revenu intermédiaire inférieur**.
 
 **3. Classement par IDH :** $0{,}53 < 0{,}550$ → **IDH faible** (à la limite de la catégorie moyenne).
 
 **4. Commentaire :** le pays est **riche en ressources** (trois produits d'exportation) mais la dépendance à quelques matières premières, un IDH faible (santé et éducation en retard) et un taux de pauvreté de 38 % montrent que la croissance ne se traduit pas encore en **développement** : c'est une économie **sous-développée au sens structurel**.
-:::
 
 ## Méthode de résolution
 

@@ -59,7 +59,7 @@ Le test au bicarbonate distingue un acide carboxylique (effervescence de $CO_2$)
 | Chlorure d’acyle | $RCOCl$ | $SOCl_2$ ou $PCl_5$ | $H_2O$ → acide + $HCl$ |
 | Anhydride | $(RCO)_2O$ | chauffage de deux molécules d’acide | alcool → ester + acide |
 | Ester | $RCOOR'$ | estérification ($R'OH$, $H_2SO_4$) | saponification |
-| Amide | $RCONH_2$ | $NH_3$, puis chauffage (150–200 °C) | $H_3O^+$ ou $OH^-$ + $\\Delta$ |
+| Amide | $RCONH_2$ | $NH_3$, puis chauffage (150–200 °C) | $H_3O^+$ ou $OH^-$ + $\Delta$ |
 :::
 
 :::formule Réactivité décroissante
@@ -102,7 +102,7 @@ $$
 | | Estérification | Saponification |
 | --- | --- | --- |
 | Réactifs | acide + alcool | ester + base ($NaOH$) |
-| Flèche | $\\rightleftharpoons$ (réversible) | $\\rightarrow$ (irréversible) |
+| Flèche | $\rightleftharpoons$ (réversible) | $\rightarrow$ (irréversible) |
 | Produits | ester + eau | sel carboxylate + alcool |
 | Catalyse | $H_2SO_4$ | chauffage en milieu basique |
 :::

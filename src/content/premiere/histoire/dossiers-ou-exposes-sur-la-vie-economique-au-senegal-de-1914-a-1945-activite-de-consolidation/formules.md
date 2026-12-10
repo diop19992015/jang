@@ -5,16 +5,16 @@
 | --- | --- |
 | **1914-1918** | contribution à la guerre : denrées, prestations, ~130 000 tirailleurs |
 | **années 1920** | expansion de l’**arachide** : ~80 % des exportations |
-| **1925** | essor du réseau ferroviaire (Dakar-Saint-Louis, Thiès-Kayes) |
+| **1923** | achèvement du chemin de fer **Thiès-Kayes** (le Dakar-Saint-Louis fonctionne depuis 1885) |
 | **~1930** | **crise de 1929** : prix de l’arachide divisé par **2** |
 | **1931-1936** | chômage urbain à Dakar et Saint-Louis |
-| **1936** | création du **Codis** : rachat à prix garanti |
+| **1933** | protection douanière de l’arachide coloniale sur le marché français |
 | **1939-1945** | nouvelle mobilisation : denrées, inflation, pénuries |
 | **1946** | loi Lamine Guèye : citoyenneté (lien politique-économique) |
 :::
 
 :::remarque Trois dates pour l’exposé
-**1914 (guerre), 1929 (crise), 1936 (Codis).** Elles structurent contribution, crisis et réponse de l’État.
+**1914 (guerre), 1929 (crise), 1933 (protection de l’arachide).** Elles structurent contribution, crise et réponse de l’État.
 :::
 
 ## Les documents de référence
@@ -25,7 +25,7 @@
 | **Statistique** | prix de l’arachide 1914-1945 | l’effondrement de ~1930 |
 | **Carte** | réseau ferroviaire et portuaire | la géographie de l’exportation |
 | **Photographie** | port de Dakar, usines | l’apparence du monde du travail |
-| **Texte officiel** | décret du **Codis** (1936) | l’intervention de l’État |
+| **Texte officiel** | loi de **1933** sur l’arachide coloniale | l’intervention de l’État |
 | **Témoignage** | producteurs, travailleurs des ports | la vie quotidienne |
 :::
 
@@ -46,7 +46,7 @@
 | --- | --- | --- |
 | **I. Présenter** | quoi ? | arachide, ports, chemin de fer, dates 1914-1945 |
 | **II. Expliquer** | pourquoi ? | monoculture, dépendance, guerres, crise de 1929 |
-| **III. Analyser** | et alors ? | Codis (1936), travail forcé, modernisation sans droits → 1960 |
+| **III. Analyser** | et alors ? | protection de l’arachide (1933), travail forcé, modernisation sans droits → 1960 |
 :::
 
 :::formule Tableau — critères de notation d’un dossier
@@ -60,5 +60,5 @@
 :::
 
 :::remarque Le fil conducteur réussi
-« **L’arachide fait la richesse du Sénégal, la crise de 1929 en révèle la fragilité, et le Codis de 1936 montre que l’État doit protéger son économie.** » — Une phrase comme celle-ci résume un dossier entier : elle sert d’introduction, de transition et de conclusion.
+« **L’arachide fait la richesse du Sénégal, la crise de 1929 en révèle la fragilité, et la protection de 1933 montre que l’État doit protéger son économie.** » — Une phrase comme celle-ci résume un dossier entier : elle sert d’introduction, de transition et de conclusion.
 :::

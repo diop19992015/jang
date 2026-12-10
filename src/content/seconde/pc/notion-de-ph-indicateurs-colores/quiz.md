@@ -8,8 +8,8 @@ demo: false
 Quelle affirmation sur le pH est exacte ?
 
 - [ ] Un pH élevé (ex. 12) caractérise une solution acide
-- [x] Un pH inférieur à 7 indique une solution acide ; un pH supérieur à 7, une solution basique
 - [ ] Toutes les solutions ont un pH compris entre 0 et 7
+- [x] Un pH inférieur à 7 indique une solution acide ; un pH supérieur à 7, une solution basique
 - [ ] Le pH vaut toujours la concentration en $\mathrm{H_3O^+}$ en $\mathrm{mol/L}$
 
 > L’échelle va de 0 à 14 : $\mathrm{pH} < 7$ = **acide**, $= 7$ = neutre, $> 7$ = **basique**. Le pH est le **logarithme** décimal opposé de $[\mathrm{H_3O^+}]$ ($\mathrm{pH} = -\log[\mathrm{H_3O^+}]$), pas la concentration elle-même : $\mathrm{pH} = 3$ correspond à $[\mathrm{H_3O^+}] = 10^{-3}\ \mathrm{mol/L}$.
@@ -18,9 +18,9 @@ Quelle affirmation sur le pH est exacte ?
 
 Une solution fait passer le bleu de tournesol du bleu au **rouge**. Que peut-on en déduire ?
 
+- [x] C’est une solution acide (le tournesol est rouge sous $\mathrm{pH} \approx 7$)
 - [ ] C’est une solution basique à $\mathrm{pH} \approx 12$
 - [ ] C’est de l’eau pure
-- [x] C’est une solution acide (le tournesol est rouge sous $\mathrm{pH} \approx 7$)
 - [ ] La solution est concentrée en ions $\mathrm{OH^-}$
 
 > Le bleu de tournesol est **rouge en milieu acide** et vert/bleu en milieu basique. Le virage observé (bleu → rouge) signale un excès d’ions $\mathrm{H_3O^+}$ : solution acide. L’eau pure le laisserait bleu, et une base le ferait virer au vert-bleu.
@@ -29,8 +29,8 @@ Une solution fait passer le bleu de tournesol du bleu au **rouge**. Que peut-on 
 
 Pour mesurer précisément le pH d’une solution au laboratoire, quelle méthode utilise-t-on ?
 
-- [ ] Verser l’indicateur coloré dans le flacon de solution et noter sa couleur
 - [x] Utiliser un pH-mètre (sonde rincée) ou une bandelette de papier pH comparée à l’échelle
+- [ ] Verser l’indicateur coloré dans le flacon de solution et noter sa couleur
 - [ ] Goûter la solution pour évaluer son acidité
 - [ ] Mesurer la masse de la solution avec une balance
 

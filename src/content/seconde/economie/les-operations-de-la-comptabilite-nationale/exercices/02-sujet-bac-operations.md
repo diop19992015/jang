@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Les opérations de la comptabilité nationale
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifie d'abord la famille (biens/services, répartition, financières), puis l'opération exacte.
   - Consommation vs investissement : le bien disparaît-il immédiatement ?

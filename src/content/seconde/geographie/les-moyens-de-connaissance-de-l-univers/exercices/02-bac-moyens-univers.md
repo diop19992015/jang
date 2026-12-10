@@ -1,9 +1,8 @@
 ---
-titre: "BAC — Les moyens de connaissance de l’Univers : analyse de documents"
+titre: "Sujet type BAC — Les moyens de connaissance de l’Univers : analyse de documents"
 description: Sujet d’examen — analyse de documents sur l’observation de l’Univers.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifie la nature, la date et l’échelle de chaque document avant de le commenter.
   - Le mot-clé « distance-lumière » doit apparaître quand on parle de temps de trajet.
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** « Le télescope Hubble, placé en orbite autour de la Terre en 1990, observe hors de l’atmosphère : ses images sont d’une netteté inégalée. » (D’après un dossier scientifique.)
 

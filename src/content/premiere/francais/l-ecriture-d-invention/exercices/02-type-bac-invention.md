@@ -2,7 +2,6 @@
 titre: Type BAC — Écriture d’invention : suite et registre
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Reprenez exactement les temps et l’énonciation du texte donné.
   - Annoncez mentalement votre plan : trois étapes, une chute.

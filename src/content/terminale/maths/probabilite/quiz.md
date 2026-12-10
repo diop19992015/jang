@@ -8,9 +8,9 @@ demo: false
 On lance un dé non truqué une fois. Que vaut la probabilité d'obtenir un nombre premier ?
 
 - [ ] $\dfrac{1}{3}$
-- [x] $\dfrac{1}{2}$
 - [ ] $\dfrac{2}{3}$
 - [ ] $\dfrac{1}{6}$
+- [x] $\dfrac{1}{2}$
 
 > Les issues sont $\{1\,;\,2\,;\,3\,;\,4\,;\,5\,;\,6\}$, soit $6$ issues équiprobables. Les nombres premiers parmi elles sont $2$, $3$ et $5$ : $\mathrm{card}(A) = 3$. Donc $\mathbb{P}(A) = \dfrac{3}{6} = \dfrac{1}{2}$.
 
@@ -29,8 +29,8 @@ Deux dés sont lancés. Quelle est la probabilité que la somme soit égale à $
 
 $\mathbb{P}(A) = 0{,}3$ et $\mathbb{P}(B) = 0{,}5$, avec $A \cap B = \varnothing$. Que vaut $\mathbb{P}(A \cup B)$ ?
 
-- [ ] $1{,}5$
 - [x] $0{,}8$
+- [ ] $1{,}5$
 - [ ] $0{,}2$
 - [ ] $0{,}15$
 

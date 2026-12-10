@@ -1,8 +1,7 @@
 ---
-titre: "BAC — Conférence de Berlin : analyse de documents"
+titre: "Sujet type BAC — Conférence de Berlin : analyse de documents"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Analyse l’Acte général comme un document juridique : qui parle, pour qui, à qui.
   - Souligne l’absence des Africains : c’est une limite majeure.
@@ -11,7 +10,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** « Les puissances signataires… s’engagent à veiller à ce que tout territoire situé hors de leur juridiction soit, pour l’avenir, occupé dans les formes requises pour établir une autorité effective… » (Extrait de l’Acte général de Berlin, 26 février 1885.)
 

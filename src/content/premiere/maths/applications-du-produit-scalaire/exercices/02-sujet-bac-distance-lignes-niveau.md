@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Distance et lignes de niveau
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Pour (AB), cherche un vecteur normal en permutant les coordonnées d’un vecteur directeur.
   - L’aire d’un triangle vaut 1/2 × base × hauteur : la hauteur est la distance du troisième sommet à la base.
@@ -18,7 +17,7 @@ On donne les points $A(1\,;\,1)$, $B(5\,;\,3)$ et $M(2\,;\,5)$.
 1. Déterminer un vecteur directeur, puis un vecteur normal non nul de la droite $(AB)$.
 2. Déterminer l’équation cartésienne de la droite $(AB)$.
 3. Calculer la distance $d\big(M\,;(AB)\big)$.
-4. Déterminer la longueur $\|AB\|$, puis en déduire l’aire du triangle $ABM$.
+4. Déterminer la longueur $AB$, puis en déduire l’aire du triangle $ABM$.
 
 **Partie B — Lignes de niveau et optimisation (4 points)**
 
@@ -69,10 +68,10 @@ $$
 
 *(1 point : 0,5 pour la formule avec valeur absolue, 0,5 pour le résultat)*
 
-**4. Longueur $\|AB\|$ et aire du triangle $ABM$.**
+**4. Longueur $AB$ et aire du triangle $ABM$.**
 
 $$
-\|AB\| = \sqrt{4^2 + 2^2} = \sqrt{16 + 4} = \sqrt{20} = 2\sqrt{5}.
+AB = \sqrt{4^2 + 2^2} = \sqrt{16 + 4} = \sqrt{20} = 2\sqrt{5}.
 $$
 
 L’aire du triangle est $\dfrac{1}{2} \times \text{base} \times \text{hauteur}$, la hauteur étant la distance du troisième sommet $M$ à la droite $(AB)$ :
@@ -81,7 +80,7 @@ $$
 \text{Aire} = \frac{1}{2} \times 2\sqrt{5} \times \frac{7}{\sqrt{5}} = \boxed{7}.
 $$
 
-*(2 points : 1 point pour $\|AB\| = 2\sqrt{5}$, 1 point pour l’aire et son unité carrée)*
+*(2 points : 1 point pour $AB = 2\sqrt{5}$, 1 point pour l’aire et son unité carrée)*
 
 **Partie B**
 

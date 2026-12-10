@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Dénombrement et tableau de sondage
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Traduis chaque phrase de l'énoncé en équation de cardinaux avant tout calcul.
   - Utilise le tableau 2 × 2 pour la partie 1 : les marges sont connues.
@@ -48,29 +47,29 @@ Les zones se remplissent du centre vers l'extérieur :
 - Smartphone et calculatrice **seulement** : $50 - 10 = 40$.
 - Smartphone et ordinateur **seulement** : $30 - 10 = 20$.
 - Calculatrice et ordinateur **seulement** : $20 - 10 = 10$.
-- Smartphone **seul** : $140 - (40 + 20 + 10) = 140 - 80 = 60$.
+- Smartphone **seul** : $140 - (40 + 20 + 10) = 140 - 70 = 70$.
 - Calculatrice **seule** : $90 - (40 + 10 + 10) = 90 - 60 = 30$.
 - Ordinateur **seul** : $60 - (20 + 10 + 10) = 60 - 40 = 20$.
 
-Somme des sept zones : $60 + 30 + 20 + 40 + 20 + 10 + 10 = 190$.
+Somme des sept zones : $70 + 30 + 20 + 40 + 20 + 10 + 10 = 200$.
 
 **2. Au moins un appareil.**
 
 Par le principe d'inclusion-exclusion à trois ensembles :
 
 $$
-\mathrm{card}(S \cup C \cup O) = 140 + 90 + 60 - 50 - 30 - 20 + 10 = 190.
+\mathrm{card}(S \cup C \cup O) = 140 + 90 + 60 - 50 - 30 - 20 + 10 = 200.
 $$
 
-$190$ lycéens possèdent au moins un appareil.
+$200$ lycéens possèdent au moins un appareil (on retrouve bien la somme des sept zones).
 
 **3. Aucun appareil.**
 
 $$
-\mathrm{card}(\overline{S \cup C \cup O}) = 250 - 190 = 60.
+\mathrm{card}(\overline{S \cup C \cup O}) = 250 - 200 = 50.
 $$
 
-$60$ lycéens ne possèdent aucun des trois appareils.
+$50$ lycéens ne possèdent aucun des trois appareils.
 
 **Partie B**
 
@@ -96,25 +95,25 @@ Contrôle : $50 + 90 + 40 + 70 = 250$. ✓
 Ce sont les trois zones « seul » :
 
 $$
-60 + 30 + 20 = 110.
+70 + 30 + 20 = 120.
 $$
 
-$110$ lycéens possèdent exactement un appareil.
+$120$ lycéens possèdent exactement un appareil.
 
-*Vérification par le complémentaire :* au moins un $= 190$ ; au moins deux $= 40 + 20 + 10 + 10 = 80$ ; donc exactement un $= 190 - 80 = 110$. ✓
+*Vérification par le complémentaire :* au moins un $= 200$ ; au moins deux $= 40 + 20 + 10 + 10 = 80$ ; donc exactement un $= 200 - 80 = 120$. ✓
 
 **6. Smartphone sans ordinateur.**
 
 Ce sont les éléments de $S \cap \overline{O}$ : les zones « smartphone seul » et « smartphone + calculatrice seulement » :
 
 $$
-60 + 40 = 100.
+70 + 40 = 110 \qquad (\text{contrôle : } 140 - 30 = 110).
 $$
 
 La proportion demandée vaut
 
 $$
-\frac{100}{250} = 0,4 \quad (40\,\%).
+\frac{110}{250} = 0{,}44 \quad (44\,\%).
 $$
 
 :::methode Ce que le correcteur attend

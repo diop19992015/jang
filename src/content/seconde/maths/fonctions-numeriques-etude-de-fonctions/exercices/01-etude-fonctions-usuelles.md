@@ -74,11 +74,9 @@ Variations : pour $x>0$, $x^2$ croît donc $1/x^2$ décroît ; pour $x<0$, $x^2$
 - Asymptote verticale : $x=1$.
 - Asymptote horizontale : $y=\dfrac{a}{c}=\dfrac{1}{1}=1$.
 - Intersection avec $(Oy)$ : $h(0)=\dfrac{0+2}{0-1}=-2$, donc le point $(0\,;-2)$.
-- Variation : $ad-bc=1\times1-2\times1=-1<0$. La fonction est donc **croissante** sur $]-\infty\,;1[$ et sur $]1\,;+\infty[$ (chaque branche séparément).
+- Variation : on écrit $h(x)=\dfrac{ax+b}{cx+d}$ avec $a=1$, $b=2$, $c=1$, $d=-1$. Le sens de variation est donné par le signe de $ad-bc=1\times(-1)-2\times1=-3<0$ : $h$ est **décroissante** sur $]-\infty\,;1[$ et sur $]1\,;+\infty[$ (chaque intervalle séparément).
 
-Vérification : $h(2)=4$, $h(3)=2{,}5$ : sur $]1\,;+\infty[, la fonction diminue ? Non : $h(2)=4$ puis $h(3)=2{,}5$ : elle diminue. Reprenons le critère : $f(x)=\dfrac{ax+b}{cx+d}$ a pour dérivée $\dfrac{ad-bc}{(cx+d)^2}$. Ici $a=1$, $b=2$, $c=1$, $d=-1$, donc $ad-bc=1\times(-1)-2\times1=-1-2=-3<0$.
-
-La dérivée est négative : $h$ est **décroissante** sur $]-\infty\,;1[$ et sur $]1\,;+\infty[$. Cohérent : $h(2)=4>h(3)=2{,}5$. ✔
+Vérification : $h(2)=4$ et $h(3)=2{,}5$, donc $h(2)>h(3)$ : la fonction diminue bien sur $]1\,;+\infty[$. ✔
 
 **5.** $k(x)=\sqrt{x+4}$ : la racine exige $x+4\geq0$, donc
 

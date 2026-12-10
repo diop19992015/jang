@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Le facteur capital
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Expose les deux approches avant de comparer : définition, rémunération, vision.
   - Écris la formule du coefficient et garde l'unité FCFA/actif.

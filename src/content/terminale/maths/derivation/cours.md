@@ -139,12 +139,14 @@ $f$ est dérivable sur $\mathbb{R}$ et $f'(x)=3x^2-3=3(x-1)(x+1)$.
 
 $f'(x)>0$ sur $]-\infty\,;\,-1[$, $f'(x)<0$ sur $]-1\,;\,1[$, $f'(x)>0$ sur $]1\,;\,+\infty[$.
 
-| $x$ | $-\infty$ | $-1$ | $1$ | $+\infty$ |
-| --- | --- | --- | --- | --- |
-| $f'(x)$ | $+$ | $0$ | $-$ | $0$ | $+$ |
+| $x$ | $-\infty$ |  | $-1$ |  | $1$ |  | $+\infty$ |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| $f'(x)$ |  | $+$ | $0$ | $-$ | $0$ | $+$ |  |
 | $f(x)$ | $-\infty$ | $\nearrow$ | $3$ | $\searrow$ | $-1$ | $\nearrow$ | $+\infty$ |
 
 $f$ admet un maximum local $f(-1)=3$ et un minimum local $f(1)=-1$. Les limites sont $\lim_{x\to-\infty}f(x)=-\infty$ et $\lim_{x\to+\infty}f(x)=+\infty$.
+
+:::
 
 :::erreur Ne pas confondre extremum et maximum global
 Un extremum local ne décrit le comportement de $f$ que **au voisinage** du point. Ici $3$ est un maximum local mais pas un maximum global, puisque $f(x) \to +\infty$ quand $x \to +\infty$.

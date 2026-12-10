@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Lire les classifications internationales des pays
 difficulte: 3
 type: bac
-annee: 2022
 indices:
   - Identifie toujours le critère avant de classer.
   - Rappelle les seuils puis situe la valeur donnée.
@@ -20,7 +19,7 @@ indices:
 | Pays C | 4 200 $ | 0,61 |
 | Pays D | 12 000 $ | 0,72 |
 
-La Banque mondiale retient les seuils suivants de RNB par habitant : revenu faible ≤ 1 135 $ ; revenu intermédiaire inférieur de 1 136 à 4 495 $ ; revenu intermédiaire supérieur de 4 496 à 13 935 $ ; revenu élevé > 13 935 $. Le PNUD retient : IDH ≥ 0,800 très élevé ; 0,700 à 0,799 élevé ; 0,550 à 0,699 moyen ; < 0,550 faible. » *(Données fictives.)*
+La Banque mondiale retient les seuils suivants de RNB par habitant : revenu faible ≤ 1 135 \$ ; revenu intermédiaire inférieur de 1 136 à 4 495 \$ ; revenu intermédiaire supérieur de 4 496 à 13 935 \$ ; revenu élevé > 13 935 \$. Le PNUD retient : IDH ≥ 0,800 très élevé ; 0,700 à 0,799 élevé ; 0,550 à 0,699 moyen ; < 0,550 faible. » *(Données fictives.)*
 
 **Partie A — Classer (5 points)**
 
@@ -41,10 +40,10 @@ La Banque mondiale retient les seuils suivants de RNB par habitant : revenu faib
 **Partie A**
 
 **1.** Classement par le RNB par habitant :
-- **Pays A** (950 $) → ≤ 1 135 $ → **revenu faible** ;
-- **Pays B** (1 550 $) → 1 136-4 495 $ → **revenu intermédiaire inférieur** ;
-- **Pays C** (4 200 $) → 1 136-4 495 $ → **revenu intermédiaire inférieur** ;
-- **Pays D** (12 000 $) → 4 496-13 935 $ → **revenu intermédiaire supérieur**.
+- **Pays A** (950 \$) → ≤ 1 135 \$ → **revenu faible** ;
+- **Pays B** (1 550 \$) → 1 136-4 495 \$ → **revenu intermédiaire inférieur** ;
+- **Pays C** (4 200 \$) → 1 136-4 495 \$ → **revenu intermédiaire inférieur** ;
+- **Pays D** (12 000 \$) → 4 496-13 935 \$ → **revenu intermédiaire supérieur**.
 
 Aucun des quatre pays n'est à revenu élevé (> 13 935 $).
 
@@ -54,7 +53,7 @@ Aucun des quatre pays n'est à revenu élevé (> 13 935 $).
 - **Pays C** (0,61) → 0,550-0,699 → **IDH moyen** ;
 - **Pays D** (0,72) → 0,700-0,799 → **IDH élevé**.
 
-**3.** Le **Pays D** a l'IDH le plus élevé (0,72) et c'est aussi celui qui a le revenu le plus élevé (12 000 $) : les deux classements sont ici **cohérents**. La question trouve toutefois son intérêt dans le Pays C : avec un revenu proche de celui du Pays D (4 200 $ contre 12 000 $), son IDH (0,61) est nettement plus bas — c'est la preuve que **richesse et développement humain ne varient pas toujours proportionnellement**.
+**3.** Le **Pays D** a l'IDH le plus élevé (0,72) et c'est aussi celui qui a le revenu le plus élevé (12 000 \$) : les deux classements sont ici **cohérents**. La question trouve toutefois son intérêt dans le Pays C : avec un revenu proche de celui du Pays D (4 200 \$ contre 12 000 $), son IDH (0,61) est nettement plus bas — c'est la preuve que **richesse et développement humain ne varient pas toujours proportionnellement**.
 
 **Partie B**
 

@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Équation du second degré et optimisation
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Traduis l'énoncé en équation du second degré puis calcule Δ.
   - Utilise les relations de Viète pour les questions sans résolution complète.

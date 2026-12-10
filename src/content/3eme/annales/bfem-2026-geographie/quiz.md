@@ -42,7 +42,7 @@ Parmi les impacts du charbon sur l'environnement, lequel N'EST PAS mentionné da
 
 - [ ] Les émissions de CO₂ aggravant le réchauffement climatique
 - [ ] La pollution de l'air par le SO₂, les NOx et les particules fines
-- [x] La disparition des espèces marines par surexploitation des océans
 - [ ] La pression sur les ressources en eau des centrales
+- [x] La disparition des espèces marines par surexploitation des océans
 
 > Le document parle de CO₂, de polluants atmosphériques (SO₂, NOx, particules fines), de la destruction des habitats par les mines à ciel ouvert, de la pollution des eaux de surface et de la consommation d'eau des centrales — jamais de surexploitation des océans.

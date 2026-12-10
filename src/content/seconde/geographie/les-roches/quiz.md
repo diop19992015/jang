@@ -7,8 +7,8 @@ demo: false
 
 À quelle famille appartient le granite ?
 
-- [x] Aux roches magmatiques plutoniques, refroidies lentement sous terre
 - [ ] Aux roches sédimentaires déposées en couches
+- [x] Aux roches magmatiques plutoniques, refroidies lentement sous terre
 - [ ] Aux roches métamorphiques transformées par la pression
 - [ ] Aux roches organiques formées de coquilles
 
@@ -18,8 +18,8 @@ demo: false
 
 Quel signe permet d’identifier une roche sédimentaire ?
 
-- [x] Des couches (strates) et parfois des fossiles
 - [ ] Des cristaux gros et brillants
+- [x] Des couches (strates) et parfois des fossiles
 - [ ] Une couleur toujours noire
 - [ ] La présence de magma en fusion
 
@@ -29,10 +29,10 @@ Quel signe permet d’identifier une roche sédimentaire ?
 
 Comment obtient-on le marbre à partir du calcaire ?
 
-- [x] Par métamorphisme : le calcaire est transformé par la chaleur et la pression
 - [ ] Par refroidissement rapide d’un magma
 - [ ] Par dépôt de sédiments en mer
 - [ ] Par érosion du granit
+- [x] Par métamorphisme : le calcaire est transformé par la chaleur et la pression
 
 > Le **marbre** est un calcaire **métamorphique** : enfoui, il subit **chaleur et pression**, qui recristallisent ses grains. C’est la transformation qui change la roche, pas l’origine.
 
@@ -40,9 +40,9 @@ Comment obtient-on le marbre à partir du calcaire ?
 
 Quelle ressource minière majeure exploite le Sénégal dans la région de Taïba ?
 
-- [x] Le phosphate, utilisé pour fabriquer des engrais
 - [ ] Le pétrole brut
 - [ ] Le diamant
 - [ ] Le charbon
+- [x] Le phosphate, utilisé pour fabriquer des engrais
 
 > Les **phosphates** de **Taïba** et Matam sont des roches **sédimentaires** riches en phosphore : transformées en **engrais**, elles nourrissent les cultures de mil et d’arachide et constituent un poste d’exportation du pays.

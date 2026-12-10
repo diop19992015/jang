@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Dosage acide fort / base forte et courbe
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Traite les trois temps du dosage : avant équivalence, à l’équivalence, après équivalence.
   - À chaque étape, n’oublie pas de diviser par le volume total $V_a + V_b$.

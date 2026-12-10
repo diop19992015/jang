@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Mouvement paramétré et ellipse
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Pour la partie A, dérive chaque composante puis étudie le signe des composantes du vecteur vitesse.
   - Pour la vitesse, calcule la norme du vecteur vitesse ; elle n'est pas constante ici.
@@ -130,7 +129,7 @@ $$
 PF' = 10 - 4 = 6.
 $$
 
-**Contrôle :** $PF + PF' = 4 + 6 = 10 = 2a$ ✓. Notons que $PF = 4 = c$ : ce point est particulier (il est sur la directrice gauche ? non : $PF = 4$ simplement admissible car $a - c = 1 \leq PF \leq a + c = 9$).
+**Contrôle :** $PF + PF' = 4 + 6 = 10 = 2a$ ✓. La valeur $PF = 4$ est bien possible : pour tout point d’une ellipse, la distance à un foyer est comprise entre $a - c = 1$ et $a + c = 9$.
 
 :::methode Ce que le correcteur attend
 - Vecteur vitesse **complet** $(x'\,;\,y')$ et non une seule composante.

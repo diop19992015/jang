@@ -9,8 +9,8 @@ Combien de gamètes haploïdes sont produits à partir d’une seule cellule ger
 
 - [ ] 1
 - [ ] 2
-- [x] 4
 - [ ] 8
+- [x] 4
 
 > La méiose comporte **deux divisions successives** sans réplication intermédiaire : la division I donne 2 cellules haploïdes, la division II donne **4 cellules haploïdes** à partir de la cellule initiale. Chez l’homme, chacune contient $n = 23$ chromosomes.
 
@@ -19,8 +19,8 @@ Combien de gamètes haploïdes sont produits à partir d’une seule cellule ger
 Que se sépare-t-il pendant l’anaphase I de la méiose ?
 
 - [ ] Les chromatides sœurs
-- [x] Les chromosomes homologues
 - [ ] Les centromères seulement
+- [x] Les chromosomes homologues
 - [ ] Les globules polaires
 
 > En **anaphase I**, les deux chromosomes **homologues** d’une paire se séparent et partent vers les pôles opposés : chaque cellule fille reçoit un seul chromosome de chaque paire, ce qui réalise la **réduction** $2n \to n$. La séparation des **chromatides sœurs** n’a lieu qu’en **anaphase II**.
@@ -40,8 +40,8 @@ Quel est le bilan de l’ovogenèse à partir d’un ovocyte primaire ?
 
 Quelle différence distingue fondamentalement la spermatogenèse de l’ovogenèse ?
 
-- [ ] La spermatogenèse n’utilise pas la méiose
 - [x] La spermatogenèse produit 4 gamètes par cellule, l’ovogenèse 1 seul ovule avec des globules polaires
+- [ ] La spermatogenèse n’utilise pas la méiose
 - [ ] L’ovogenèse se déroule dans les tubes séminifères
 - [ ] La spermatogenèse s’arrête à la ménopause
 

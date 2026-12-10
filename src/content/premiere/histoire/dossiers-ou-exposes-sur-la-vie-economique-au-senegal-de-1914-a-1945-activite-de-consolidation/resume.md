@@ -24,7 +24,7 @@ demo: false
 | **Chemins de fer et ports** | Dakar-Saint-Louis, Thiès-Kayes ; port de Dakar |
 | **Guerres** | denrées, prestations, contributions 1914-1918 et 1939-1945 |
 | **Crise de 1929** | prix de l’arachide divisé par **2** (~1930) |
-| **Codis** | créé en **1936** : prix garanti |
+| **Protection de 1933** | taxe sur les oléagineux étrangers : débouché assuré pour l’arachide coloniale |
 | **Travail forcé** | prestations et corvées |
 :::
 
@@ -33,7 +33,7 @@ demo: false
 | --- | --- | --- |
 | **I. Présenter** | quoi ? | arachide, ports, chemin de fer, dates 1914-1945 |
 | **II. Expliquer** | pourquoi ? | dépendance au marché, guerres, crise de 1929 |
-| **III. Analyser** | et alors ? | intervention de l’État (Codis 1936), modernisation sans droits |
+| **III. Analyser** | et alors ? | intervention de l’État (protection de 1933), modernisation sans droits |
 :::
 
 :::formule Le temps de l’exposé (≈ 10 min)
@@ -57,7 +57,7 @@ demo: false
 1. Documents **sans source** (plagiat).
 2. Dossier sans **problématique** : catalogue de chiffres.
 3. Une seule famille de documents (tout statistique).
-4. Oublier les **dates clés** : 1914, 1929, 1936, 1945.
+4. Oublier les **dates clés** : 1914, 1929, 1933, 1945.
 5. Lire son texte en entier ou dépasser 10 minutes.
 :::
 
@@ -68,7 +68,7 @@ demo: false
 - **Problématique** : question centrale de l’exposé.
 - **Monoculture** : dépendance à une seule culture (arachide).
 - **Source** : origine d’un document (auteur, date).
-- **Codis** : office de commercialisation de l’arachide (1936).
+- **Sociétés indigènes de prévoyance (SIP)** : caisses rurales dirigées par l’administration, qui avancent semences et crédit aux paysans.
 - **Prestation** : travail gratuit imposé.
 - **Transition** : phrase qui relie deux parties.
 - **Ouverture** : dernière phrase qui relie à un autre sujet (1960).

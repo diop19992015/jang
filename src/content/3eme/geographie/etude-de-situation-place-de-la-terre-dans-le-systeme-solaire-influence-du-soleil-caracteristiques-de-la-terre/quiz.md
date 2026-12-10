@@ -8,9 +8,9 @@ demo: false
 À quelle distance environ la Terre se trouve-t-elle du Soleil ?
 
 - [ ] 384 000 km, la distance Terre–Lune
-- [x] 150 millions de km, soit 1 unité astronomique (1 UA)
 - [ ] 15 millions de km, très proche du Soleil
 - [ ] 1 milliard de km, à la limite du système solaire
+- [x] 150 millions de km, soit 1 unité astronomique (1 UA)
 
 > La Terre est la 3e planète, à environ **150 millions de km** du Soleil (1 UA). Les 384 000 km correspondent à la distance Terre–Lune.
 
@@ -18,8 +18,8 @@ demo: false
 
 Quel mouvement de la Terre explique l'alternance du jour et de la nuit ?
 
-- [ ] La révolution autour du Soleil
 - [x] La rotation de la Terre sur elle-même en 24 heures
+- [ ] La révolution autour du Soleil
 - [ ] L'inclinaison de l'axe terrestre à 23,5°
 - [ ] Le déplacement de la Lune autour de la Terre
 
@@ -31,8 +31,8 @@ Le 21 juin, quelles sont les saisons dans les deux hémisphères ?
 
 - [ ] Hiver au nord, été au sud, partout pareil ensuite
 - [ ] Printemps partout
-- [x] Été dans l'hémisphère nord, hiver dans l'hémisphère sud
 - [ ] Les deux hémisphères ont la même saison
+- [x] Été dans l'hémisphère nord, hiver dans l'hémisphère sud
 
 > Le 21 juin est le solstice d'été : l'hémisphère nord, bien éclairé, vit l'été pendant que l'hémisphère sud vit l'hiver. Les saisons sont inversées entre les deux hémisphères.
 

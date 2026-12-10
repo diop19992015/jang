@@ -18,9 +18,9 @@ Dans un repère orthogonal, les coordonnées du point $M$ sont $(-4\,;\,5)$. Dan
 
 Quelle est la distance entre $A(2\,;\,-1)$ et $B(5\,;\,3)$ ?
 
+- [x] $5$ unités
 - [ ] $\sqrt{7}$ unités
 - [ ] $7$ unités
-- [x] $5$ unités
 - [ ] $25$ unités
 
 > On calcule : $AB = \sqrt{(5-2)^2 + (3-(-1))^2} = \sqrt{3^2 + 4^2} = \sqrt{9+16} = \sqrt{25} = 5$. On retrouve le triplet pythagoricien $3$–$4$–$5$.
@@ -30,8 +30,8 @@ Quelle est la distance entre $A(2\,;\,-1)$ et $B(5\,;\,3)$ ?
 Quelles sont les coordonnées du milieu $M$ du segment $[AB]$ avec $A(-2\,;\,5)$ et $B(6\,;\,-1)$ ?
 
 - [ ] $M(4\,;\,4)$
-- [ ] $M(-8\,;\,6)$
 - [x] $M(2\,;\,2)$
+- [ ] $M(-8\,;\,6)$
 - [ ] $M(2\,;\,-2)$
 
 > On moyenne les abscisses : $(-2+6)/2 = 2$, puis les ordonnées : $(5+(-1))/2 = 2$. Donc $M(2\,;\,2)$.
@@ -41,8 +41,8 @@ Quelles sont les coordonnées du milieu $M$ du segment $[AB]$ avec $A(-2\,;\,5)$
 Quelle est l’image du point $P(3\,;\,-4)$ par la symétrie par rapport à l’axe des ordonnées ?
 
 - [ ] $(-3\,;\,4)$
-- [ ] $(-3\,;\,-4)$
-- [ ] $(3\,;\,4)$
+- [ ] $(4\,;\,-3)$
 - [x] $(-3\,;\,-4)$
+- [ ] $(3\,;\,4)$
 
 > La symétrie par rapport à l’axe des ordonnées inverse le sens horizontal : on change le signe de l’abscisse, l’ordonnée reste $-4$. Donc $P(3\,;\,-4) \mapsto (-3\,;\,-4)$.

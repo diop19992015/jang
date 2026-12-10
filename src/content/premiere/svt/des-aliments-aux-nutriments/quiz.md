@@ -7,9 +7,9 @@ demo: false
 
 Quelle est la définition exacte de la digestion ?
 
-- [x] L’ensemble des transformations mécaniques et chimiques qui transforment les aliments complexes en nutriments simples absorbables
 - [ ] Le passage des nutriments du tube digestif vers le sang
 - [ ] La destruction des aliments par les bactéries du côlon
+- [x] L’ensemble des transformations mécaniques et chimiques qui transforment les aliments complexes en nutriments simples absorbables
 - [ ] La mastication des aliments dans la bouche uniquement
 
 > La **digestion** réduit les aliments en nutriments simples par la mastication (mécanique) et les enzymes (chimique). Le passage dans le sang est l’**absorption**, qui vient après.
@@ -19,9 +19,9 @@ Quelle est la définition exacte de la digestion ?
 Que fait l’amylase salivaire sur l’amidon ?
 
 - [ ] Elle le transforme en acides aminés
-- [x] Elle le transforme en maltose par hydrolyse
 - [ ] Elle l’émulsionne en gouttelettes
 - [ ] Elle le transporte jusqu’à l’intestin grêle
+- [x] Elle le transforme en maltose par hydrolyse
 
 > L’**amylase salivaire** hydrolyse partiellement l’**amidon** en **maltose** (et dextrines) dès la bouche. C’est la maltase de la paroi intestinale qui finira le travail en glucose.
 
@@ -29,8 +29,8 @@ Que fait l’amylase salivaire sur l’amidon ?
 
 Pourquoi la pepsine agit-elle dans l’estomac et non dans l’intestin grêle ?
 
-- [x] Parce qu’elle a besoin d’un milieu très acide (pH ≈ 1,5 à 2) assuré par l’acide chlorhydrique
 - [ ] Parce que l’intestin grêle ne contient pas de protéines
+- [x] Parce qu’elle a besoin d’un milieu très acide (pH ≈ 1,5 à 2) assuré par l’acide chlorhydrique
 - [ ] Parce qu’elle est détruite par la bile
 - [ ] Parce qu’elle n’existe que dans la salive
 

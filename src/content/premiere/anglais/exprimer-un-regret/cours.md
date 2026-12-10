@@ -89,7 +89,7 @@ $$
 | ***I regret to inform / to say*** | annonce défavorable | *I **regret to inform** you that you failed.* | j’ai le regret de vous informer |
 | ***I regret having done*** | regret sur une action | *He **regretted having spoken**.* | il regretta d’avoir parlé |
 | ***It’s a pity / What a shame !*** | regret impersonnel | *It’s **a pity** you missed it.* | dommage ! |
-| ***I’d rather have*** + pp | regret de préférence | *I**’d rather have waited**.* | j’aurais mieux fait d’attendre |
+| ***I’d rather have*** + pp | regret de préférence | ***I’d rather have waited**.* | j’aurais mieux fait d’attendre |
 | ***I’m disappointed*** | déception | *I’m **disappointed with** the result.* | je suis déçu |
 :::
 

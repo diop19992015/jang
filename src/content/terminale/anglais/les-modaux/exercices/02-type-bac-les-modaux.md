@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Les modaux en contexte
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Dans le texte, lis toute la phrase avant de choisir : l’idée (obligation, certitude, conseil) guide le modal.
   - Pour les transformations, traduis d’abord l’idée française par le modal anglais correspondant.

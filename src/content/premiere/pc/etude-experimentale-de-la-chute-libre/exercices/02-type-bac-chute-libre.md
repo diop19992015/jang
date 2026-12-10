@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Étude expérimentale de la chute libre
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Commence par rappeler les lois : v = gt et h = ½gt², puis v² = 2gz.
   - Pour le graphique, cherche la pente : g = 2 × pente si on trace h en fonction de t².

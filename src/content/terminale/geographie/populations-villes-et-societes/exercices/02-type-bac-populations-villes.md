@@ -2,7 +2,6 @@
 titre: "Type BAC — Populations, villes et sociétés en Amérique du Nord"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Décris les documents avec leurs chiffres avant d’expliquer.
   - Pour chaque question de comparaison, utilise les trois pays : États-Unis, Canada, Mexique.

@@ -7,8 +7,8 @@ demo: false
 
 Une force $F = 40\ \mathrm{N}$ s’applique à $d = 0{,}25\ \mathrm{m}$ de l’axe, perpendiculairement au bras. Quel est son moment ?
 
-- [ ] $160\ \mathrm{N \cdot m}$
 - [x] $M = F \cdot d = 40 \times 0{,}25 = 10\ \mathrm{N \cdot m}$
+- [ ] $160\ \mathrm{N \cdot m}$
 - [ ] $10\ \mathrm{N}$
 - [ ] $0{,}00625\ \mathrm{N \cdot m}$
 
@@ -19,8 +19,8 @@ Une force $F = 40\ \mathrm{N}$ s’applique à $d = 0{,}25\ \mathrm{m}$ de l’a
 Quelle est la condition d’équilibre d’un solide mobile autour d’un axe ?
 
 - [ ] Que la somme des forces soit nulle : $\sum \vec{F} = \vec{0}$
-- [x] Que la somme des moments soit nulle : $\sum M = 0$
 - [ ] Que les forces soient toutes horizontales
+- [x] Que la somme des moments soit nulle : $\sum M = 0$
 - [ ] Que le solide soit immobile dans tous les référentiels
 
 > Autour d’un axe, le solide peut tourner : l’équilibre impose $\sum M = 0$, soit moments antihoraire = moments horaire. La condition $\sum \vec{F} = \vec{0}$ traite les solides libres (translation) ; elle est nécessaire mais pas toujours suffisante ici.
@@ -40,9 +40,9 @@ Deux forces de $20\ \mathrm{N}$, de sens opposés, parallèles, dont les droites
 
 Un treuil a un bras de manivelle $R = 40\ \mathrm{cm}$ et la corde s’enroule au rayon $r = 5\ \mathrm{cm}$. Quelle effort pour soulever $P = 320\ \mathrm{N}$ ?
 
-- [x] $F = P \cdot r/R = 320 \times 5/40 = 40\ \mathrm{N}$
 - [ ] $F = P \cdot R/r = 2560\ \mathrm{N}$
 - [ ] $F = P = 320\ \mathrm{N}$
+- [x] $F = P \cdot r/R = 320 \times 5/40 = 40\ \mathrm{N}$
 - [ ] $F = 1280\ \mathrm{N}$
 
 > Le treuil amplifie la force : $F = P \cdot r/R = 320 \times (5/40) = 40\ \mathrm{N}$. Le bras de manivelle ($R$) est au **dénominateur** : plus il est long, plus l’effort est faible. Toute machine simple gagne en force au prix d’un déplacement plus long.

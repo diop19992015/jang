@@ -18,8 +18,8 @@ Quel événement fait de l'Inde le « joyau de la couronne » britannique ?
 
 Qu'est-ce que le traité de Nankin (1842) a imposé à la Chine ?
 
-- [ ] L'annexion totale du pays par la Grande-Bretagne
 - [x] L'ouverture de cinq ports et la cession de Hong Kong
+- [ ] L'annexion totale du pays par la Grande-Bretagne
 - [ ] Le protectorat français sur l'Annam
 - [ ] Le départ de toutes les puissances étrangères
 
@@ -30,8 +30,8 @@ Qu'est-ce que le traité de Nankin (1842) a imposé à la Chine ?
 Quelle est la particularité de l'impérialisme russe en Asie ?
 
 - [ ] Il se fait uniquement par des comptoirs maritimes
-- [ ] Il n'a jamais touché à l'Asie centrale
 - [x] Il avance par voie de terre, de l'Oural au Pacifique, avec des colons
+- [ ] Il n'a jamais touché à l'Asie centrale
 - [ ] Il concerne uniquement l'Inde
 
 > La Russie conquiert la **Sibérie** à partir de 1581, atteint le Pacifique (Vladivostok, 1860), annexe l'Asie centrale (1860-1880) et bâtit le **transsibérien** (1891) : une expansion continue, par voie de terre.
@@ -41,8 +41,8 @@ Quelle est la particularité de l'impérialisme russe en Asie ?
 La France a créé son empire d'Indochine autour de :
 
 - [ ] Plassey et Calcutta
-- [ ] Hong Kong et Shanghai
 - [x] Sài Gòn, le Cambodge et l'Annam
+- [ ] Hong Kong et Shanghai
 - [ ] Moscou et Vladivostok
 
 > L'Indochine française naît de la prise de **Sài Gòn** (1859), du protectorat sur le **Cambodge** (1863) puis sur l'**Annam** et le **Tonkin** (1883-1884) : l'ensemble est érigé en Union indochine en **1887**.

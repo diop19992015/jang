@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Faut-il obéir à la société ?
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Définis « obéir » (reconnaître une règle comme légitime) et « société » (ensemble des normes et institutions).
   - Thèse : sans normes, pas de vie possible (Durkheim, Rousseau). Antithèse : certaines normes oppriment (Becker, Sartre).

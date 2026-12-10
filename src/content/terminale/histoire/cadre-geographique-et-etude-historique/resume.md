@@ -1,5 +1,5 @@
 ---
-titre: "Cadre géographique et étude historique — L'essentiel"
+titre: Cadre géographique et étude historique
 accroche: "Le socle conceptuel et méthodologique du cours d'histoire : ce qu'il faut absolument retenir avant d'aborder les grandes questions du programme de Terminale."
 series: L, S1, S2, S3, S4, S5
 ordre: 11

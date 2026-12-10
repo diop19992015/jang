@@ -2,7 +2,6 @@
 titre: Sujet type BFEM — Transformation des roches et métamorphisme
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Lis d'abord la légende de la coupe : elle donne la nature de chaque roche.
   - Pour chaque transformation, écris la chaîne complète roche mère → agent → roche fille.

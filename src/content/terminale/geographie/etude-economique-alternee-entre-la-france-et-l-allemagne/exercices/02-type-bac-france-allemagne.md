@@ -2,7 +2,6 @@
 titre: "Type BAC — Étude économique alternée : la France et l’Allemagne"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Applique strictement la méthode : décrire, comparer, expliquer, bilanner.
   - Utilise les chiffres du tableau pour chaque comparaison.
@@ -53,7 +52,7 @@ Carte de l’UE : flèches épaisses entre la France et l’Allemagne (leur comm
 
 **1. Description des ordres de grandeur.**
 
-L’Allemagne est plus **nombreuse** (84 millions contre 68 millions d’habitants) et plus **riche** : son PIB atteint environ 4 600 milliards $ contre 3 000 pour la France, soit environ une fois et demie plus. Le PIB par habitant confirme l’écart (55 000 $ contre 44 000 $), tout en montrant que les deux pays restent des économies riches.
+L’Allemagne est plus **nombreuse** (84 millions contre 68 millions d’habitants) et plus **riche** : son PIB atteint environ 4 600 milliards \$ contre 3 000 pour la France, soit environ une fois et demie plus. Le PIB par habitant confirme l’écart (55 000 \$ contre 44 000 $), tout en montrant que les deux pays restent des économies riches.
 
 **2. Les soldes commerciaux.**
 

@@ -3,7 +3,6 @@ titre: "Sujet type BAC — Barycentre et concours"
 description: Sujet d’examen — barycentres, médianes, alignement et coplanarité.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Écris toujours la définition du barycentre (somme des coefficients non nulle) avant de calculer.
   - Pour le concours, exprime le même point comme barycentre de deux droites différentes.

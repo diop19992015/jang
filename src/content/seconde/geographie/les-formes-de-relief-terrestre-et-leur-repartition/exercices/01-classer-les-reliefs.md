@@ -2,7 +2,6 @@
 titre: "Classer et situer les formes de relief"
 difficulte: 1
 type: entrainement
-annee: 2024
 indices:
   - Seuils : plaine < 200 m ; plateau 200-1 000 m ; montagne > 1 000 m.
   - Les hautes montagnes suivent les frontières de plaques.

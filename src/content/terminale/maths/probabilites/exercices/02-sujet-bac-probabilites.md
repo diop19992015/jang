@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Conditionnelle, indépendance et probabilités totales
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Nomme les événements et traduis chaque phrase de l'énoncé en probabilités.
   - Suis l'ordre des questions : chaque partie utilise les résultats de la précédente.

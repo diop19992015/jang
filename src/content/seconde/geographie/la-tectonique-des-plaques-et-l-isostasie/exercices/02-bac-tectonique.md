@@ -1,9 +1,8 @@
 ---
-titre: "BAC — Tectonique des plaques : analyse de documents"
+titre: "Sujet type BAC — Tectonique des plaques : analyse de documents"
 description: Sujet d’examen — analyse de schéma et de documents sur les mouvements des plaques.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Sur un schéma, lis d’abord les flèches : elles donnent le type de frontière.
   - Associe systématiquement : type → mouvement → relief → conséquence.
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** Schéma transversal d’une plaque en subduction : une plaque océanique plonge sous une plaque continentale ; fosse océanique, arc volcanique, séismes à différentes profondeurs.
 

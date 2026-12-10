@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Fonction affine et mise en situation
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Modélise le coût par une fonction affine : partie fixe + partie variable.
   - Pour l'équation de droite, calcule le coefficient directeur puis l'ordonnée à l'origine.
@@ -93,7 +92,7 @@ $$
 5800+300x\leq20000 \iff 300x\leq14200 \iff x\leq\frac{14200}{300}\approx47{,}33.
 $$
 
-Comme la distance doit être positive et que l’on ne livre pas une fraction de kilomètre au-delà du budget, la distance maximale est **47 km** (avec un budget résiduel de $20000-5800-300\times47=200$ FCFA).
+Comme la distance doit être positive et que l’on ne livre pas une fraction de kilomètre au-delà du budget, la distance maximale est **47 km** (avec un budget résiduel de $20000-5800-300\times47=100$ FCFA).
 
 :::remarque Ce que le correcteur attend
 - L’expression du coût avec les trois composantes (1 point).

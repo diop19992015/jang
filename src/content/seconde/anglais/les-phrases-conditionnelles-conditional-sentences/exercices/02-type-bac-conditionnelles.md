@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Les phrases conditionnelles
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Repérez le type avant de construire : condition aux temps de la condition, conséquence aux temps de la conséquence.
   - Jamais de will ni de would après if ; participe passé correct après had.

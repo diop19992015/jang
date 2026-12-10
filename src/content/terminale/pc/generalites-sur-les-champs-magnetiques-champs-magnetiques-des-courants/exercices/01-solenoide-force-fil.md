@@ -50,7 +50,7 @@ $$
 
 Le champ intérieur est uniforme, d’intensité **13 mT** (environ 250 fois le champ magnétique terrestre).
 
-**3. Sens de $\vec{B}**
+**3. Sens de $\vec{B}$**
 
 On applique la règle de la main droite : les doigts s’enroulent dans le sens du courant dans les spires (sens des aiguilles d’une montre vu de face), le pouce donne le sens de $\vec{B}$ à l’intérieur. Le champ est donc dirigé **vers l’observateur**, c’est-à-dire **sortant du plan** de la bobine.
 

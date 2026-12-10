@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Sommes-nous responsables de nos actes ?
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Le sujet mélange anthropologie (pouvoir d’agir) et axiologie (valeur de la responsabilité) : annonce les deux temps.
   - Oppose libre arbitre et déterminisme, puis dépasse par la responsabilité comme conquête.

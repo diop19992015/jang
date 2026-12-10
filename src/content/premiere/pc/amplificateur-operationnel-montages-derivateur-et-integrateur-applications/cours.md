@@ -23,9 +23,9 @@ L’**amplificateur opérationnel** (op-amp) est un composant à trois bornes es
 :::formule Propriétés de l’amplificateur idéal
 | Propriété | Valeur idéale | Conséquence en pratique |
 | --- | --- | --- |
-| Impédance d’entrée | $Z_e = +\\infty$ | aucun courant d’entrée : $I_+ = I_- = 0$ |
+| Impédance d’entrée | $Z_e = +\infty$ | aucun courant d’entrée : $I_+ = I_- = 0$ |
 | Tension différentielle d’entrée | $V_+ - V_- \\to 0$ | **règle de l’égalité des potentiels** |
-| Gain en boucle ouverte | $A = +\\infty$ | en boucle fermée, $V_S$ est imposé par la contre-réaction |
+| Gain en boucle ouverte | $A = +\infty$ | en boucle fermée, $V_S$ est imposé par la contre-réaction |
 | Tension de sortie | bornée par les alimentations $+E$, $-E$ | régime **saturé** possible |
 :::
 
@@ -65,7 +65,7 @@ $$
 \boxed{A_v = \frac{V_S}{V_e} = -\frac{R_2}{R_1}}
 $$
 
-Le signal de sortie est **inversé** ($180\\degree$ de déphasage).
+Le signal de sortie est **inversé** ($180\degree$ de déphasage).
 :::
 
 :::formule Montage non inverseur
@@ -75,25 +75,25 @@ $$
 \boxed{A_v = \frac{V_S}{V_e} = 1 + \frac{R_2}{R_1}}
 $$
 
-Sortie **dans le même sens** que l’entrée, gain toujours $\\geq 1$.
+Sortie **dans le même sens** que l’entrée, gain toujours $\geq 1$.
 :::
 
 :::methode Calculer un gain
 1. Identifier le montage : entrée sur $E_-$ → inverseur ; sur $E_+$ → non inverseur.
 2. Identifier $R_1$ (entrée) et $R_2$ (contre-réaction).
 3. Appliquer la formule : $-R_2/R_1$ ou $1 + R_2/R_1$ (gains **sans unité**).
-4. Vérifier la saturation : $V_S = A_v \\times V_e$ doit rester entre $-E$ et $+E$.
+4. Vérifier la saturation : $V_S = A_v \times V_e$ doit rester entre $-E$ et $+E$.
 :::
 
-:::exemple Inverseur : $R_1 = 10\\ \\mathrm{k\\Omega}$, $R_2 = 100\\ \\mathrm{k\\Omega}$, $V_e = 0{,}2\\ \\mathrm{V}$
+:::exemple Inverseur : $R_1 = 10\ \mathrm{k\Omega}$, $R_2 = 100\ \mathrm{k\Omega}$, $V_e = 0{,}2\ \mathrm{V}$
 $$
 A_v = -\frac{R_2}{R_1} = -\frac{100}{10} = -10 \qquad V_S = -10 \times 0{,}2 = -2{,}0\ \mathrm{V}
 $$
 
-Alimentations $\\pm 12\\ \\mathrm{V}$ : $-2{,}0\\ \\mathrm{V}$ est dans l’interval → régime **linéaire** ✓.
+Alimentations $\pm 12\ \mathrm{V}$ : $-2{,}0\ \mathrm{V}$ est dans l’interval → régime **linéaire** ✓.
 :::
 
-:::forme Saturation : même montage, $V_e = 2{,}0\\ \\mathrm{V}$
+:::exemple Saturation : même montage, $V_e = 2{,}0\ \mathrm{V}$
 :::
 
 :::formule Cas de la saturation
@@ -101,7 +101,7 @@ $$
 V_S = -10 \times 2{,}0 = -20\ \mathrm{V} \quad \text{impossible si } E = 12\ \mathrm{V}
 $$
 
-La sortie vaut donc $V_S = -E = -12\\ \\mathrm{V}$ : régime **saturé**, le gain $-10$ ne s’applique plus.
+La sortie vaut donc $V_S = -E = -12\ \mathrm{V}$ : régime **saturé**, le gain $-10$ ne s’applique plus.
 :::
 
 ## Les montages dérivateur et intégrateur
@@ -131,7 +131,7 @@ $$
 \tau = R C \qquad (\mathrm{s})
 $$
 
-Le choix de $\\tau$ conditionne la bande de fréquences traitée : $\\tau$ doit être grand devant la période du signal pour le dérivateur (petit $\\tau$) et l’intégrateur (grand $\\tau$).
+Le choix de $\tau$ conditionne la bande de fréquences traitée : $\tau$ doit être grand devant la période du signal pour le dérivateur (petit $\tau$) et l’intégrateur (grand $\tau$).
 :::
 
 :::methode Reconnaître dérivateur ou intégrateur
@@ -140,7 +140,7 @@ Le choix de $\\tau$ conditionne la bande de fréquences traitée : $\\tau$ doit 
 3. Mémo : le C **entrée** = « d » pour **d**érivation ; C **réaction** = « i » pour **i**ntégration.
 :::
 
-:::exemple Dérivateur : $R_2 = 10\\ \\mathrm{k\\Omega}$, $C = 1\\ \\mathrm{\\mu F}$, signal en dent de scie de pente $10\\ \\mathrm{V \\cdot s^{-1}}$
+:::exemple Dérivateur : $R_2 = 10\ \mathrm{k\Omega}$, $C = 1\ \mathrm{\mu F}$, signal en dent de scie de pente $10\ \mathrm{V \cdot s^{-1}}$
 $$
 V_S = -R_2 C \frac{dV_e}{dt} = -10^{4} \times 10^{-6} \times 10 = -0{,}1\ \mathrm{V}
 $$
@@ -155,14 +155,14 @@ La sortie est une tension constante tant que la pente est constante (la dérivé
 :::
 
 :::piege Le gain n’est pas la tension de sortie
-$A_v$ est un rapport **sans unité** : c’est $V_S/V_e$. La tension de sortie s’obtient en multipliant par $V_e$ et doit toujours être confrontée aux alimentations $\\pm E$ pour détecter la saturation.
+$A_v$ est un rapport **sans unité** : c’est $V_S/V_e$. La tension de sortie s’obtient en multipliant par $V_e$ et doit toujours être confrontée aux alimentations $\pm E$ pour détecter la saturation.
 :::
 
 ## Ce qu’il faut retenir
 
-- Amplificateur idéal : $I_+ = I_- = 0$ et $V_+ = V_-$ (boucle fermée) ; sortie bornée par $\\pm E$.
+- Amplificateur idéal : $I_+ = I_- = 0$ et $V_+ = V_-$ (boucle fermée) ; sortie bornée par $\pm E$.
 - Inverseur : $A_v = -R_2/R_1$ ; non inverseur : $A_v = 1 + R_2/R_1$.
-- Vérifier le régime : $|V_S| \\leq E$ sinon saturation ($V_S = \\pm E$).
-- Dérivateur (C à l’entrée) : $V_S = -R_2C\\,dV_e/dt$ ; intégrateur (C en réaction) : $V_S = -\\frac{1}{R_1C}\\int V_e dt$.
-- Constante de temps $\\tau = RC$ en secondes.
+- Vérifier le régime : $|V_S| \leq E$ sinon saturation ($V_S = \pm E$).
+- Dérivateur (C à l’entrée) : $V_S = -R_2C\,dV_e/dt$ ; intégrateur (C en réaction) : $V_S = -\frac{1}{R_1C}\int V_e dt$.
+- Constante de temps $\tau = RC$ en secondes.
 - Gains sans unités ; tensions en volts ; résistances en ohms, condensateurs en farads.

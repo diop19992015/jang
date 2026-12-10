@@ -1,25 +1,24 @@
 ---
-titre: "BAC — Vie économique au Sénégal de 1914 à 1945 : analyse de documents"
+titre: "Sujet type BAC — Vie économique au Sénégal de 1914 à 1945 : analyse de documents"
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Trois temps : présenter (actifs), expliquer (dépendance et crise), analyser (réponse de l'État).
-  - Dates obligatoires : 1914, 1929, 1936, 1945 ; chiffre clé : ~80 % des exportations.
+  - Dates obligatoires : 1914, 1929, 1933, 1945 ; chiffre clé : ~80 % des exportations.
   - Chaque document cité avec son type, sa source et sa date.
 ---
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)** — les documents sont des textes de travail rédigés pour l’exercice.
 
 **Document A.** « En 1914, l’arachide représente environ 80 % des exportations du Sénégal : c’est la quasi-totalité des recettes douanières de la colonie. » (D’après les annuaires statistiques du Sénégal, 1919.)
 
 **Document B.** « De 1914 à 1918, la métropole réquisitionne les denrées, impose les prestations de routes et mobilise environ 130 000 tirailleurs sénégalais ; les femmes assurent le ravitaillement des postes. » (D’après un manuel d’histoire du Sénégal.)
 
-**Document C.** « Vers 1930, le prix de l’arachide est divisé par deux ; le chômage touche Dakar et Saint-Louis, et les producteurs du Peanut Basin ne peuvent plus rembourser leurs avances. » (Rapport économique, 1935.)
+**Document C.** « Vers 1930, le prix de l’arachide est divisé par deux ; le chômage touche Dakar et Saint-Louis, et les producteurs du bassin arachidier ne peuvent plus rembourser leurs avances. » (Rapport économique, 1935.)
 
-**Document D.** « Le décret de 1936 institue un comité de défense des intérêts du Sénégal, chargé d’organiser la commercialisation de l’arachide et de soutenir les prix aux producteurs. » (Journal officiel de l’A.O.F., 1936.)
+**Document D.** « À partir de 1933, une taxe frappe en France les oléagineux étrangers : l’arachide des colonies, ainsi protégée, retrouve un débouché assuré. Dans les cercles, les Sociétés indigènes de prévoyance avancent les semences aux paysans. » (D’après une histoire économique de l’AOF.)
 
 **Questions.**
 
@@ -49,13 +48,13 @@ indices:
 
 **Partie B**
 
-**4.** Le document C décrit l’**effondrement des prix de l’arachide** vers **1930** : le prix est **divisé par deux**, ce qui signifie que les producteurs, dépendants d’un cours mondial qu’ils ne contrôlent pas, perdent la moitié de leurs revenus. Origine : la **crise économique mondiale de 1929** (krach de Wall Street, contraction de la demande internationale, chute des cours des matières premières) qui se transmet au Sénégal par le seul canal par lequel l’économie coloniale est reliée au monde : l’**exportation de l’arachide**. Conséquences immédiates : le chômage urbain (Dakar, Saint-Louis), l’impossibilité de rembourser les **avances** consenties par les comptoirs, l’appauvrissement du Peanut Basin — le tout parce que l’économie est **monoproduit** (lien direct avec le document A).
+**4.** Le document C décrit l’**effondrement des prix de l’arachide** vers **1930** : le prix est **divisé par deux**, ce qui signifie que les producteurs, dépendants d’un cours mondial qu’ils ne contrôlent pas, perdent la moitié de leurs revenus. Origine : la **crise économique mondiale de 1929** (krach de Wall Street, contraction de la demande internationale, chute des cours des matières premières) qui se transmet au Sénégal par le seul canal par lequel l’économie coloniale est reliée au monde : l’**exportation de l’arachide**. Conséquences immédiates : le chômage urbain (Dakar, Saint-Louis), l’impossibilité de rembourser les **avances** consenties par les comptoirs, l’appauvrissement du bassin arachidier — le tout parce que l’économie est **monoproduit** (lien direct avec le document A).
 
-**5.** Le document D apporte la **réponse politique** à la crise : le décret de **1936** crée le **Codis**, un organe public chargé d’**organiser la commercialisation** de l’arachide et de **soutenir les prix** versés aux producteurs. Intérêt pour les producteurs : ils obtiennent un **prix garanti** qui les protège de la volatilité du marché mondial, un **débouché assuré** pour leur récolte et, indirectement, un soutien au crédit qui leur était refusé après 1930. C’est le passage d’un **laisser-faire**colonial à une **intervention de l’État** : l’autorité reconnaît que le marché seul ne suffit plus à maintenir l’économie et la paix sociale de la colonie.
+**5.** Le document D apporte la **réponse politique** à la crise : à partir de **1933**, la France **taxe les oléagineux étrangers**, ce qui réserve à l’arachide coloniale le marché métropolitain ; sur place, les **Sociétés indigènes de prévoyance** (SIP) avancent les **semences** aux paysans. Intérêt pour les producteurs : un **débouché assuré**, des prix moins exposés à la concurrence mondiale et des semences pour ne pas abandonner les champs. Limite : les SIP, alimentées par des cotisations obligatoires et dirigées par l’administration, sont aussi vécues comme une contrainte. C’est le passage d’un **laisser-faire** colonial à une **intervention de l’État** : l’autorité reconnaît que le marché seul ne suffit plus à maintenir l’économie et la paix sociale de la colonie.
 
 **Partie C**
 
-**6.** Synthèse rédigée (modèle) : « De 1914 à 1945, l’économie sénégalaise est d’abord **dépendante** : l’arachide concentre environ 80 % des exportations et la quasi-totalité des recettes douanières (document A), ce qui soumet tout le pays aux cours mondiaux. Cette dépendance se renforce pendant les guerres : de 1914 à 1918, la métropole réquisitionne les denrées, impose les prestations et mobilise 130 000 tirailleurs, tandis que l’arrière assure le ravitaillement (document B) — le Sénégal finance la guerre sans en tirer de droits. Puis la **crise de 1929** frappe : vers 1930, le prix de l’arachide est divisé par deux, le chômage gagne Dakar et Saint-Louis et les producteurs ne peuvent plus rembourser leurs avances (document C) : une économie monoproduit ne dispose d’aucun amortisseur. Face à cette situation, l’État colonial **intervient** : le décret de 1936 institue le Codis, qui organise la commercialisation et soutient les prix aux producteurs (document D). En trente ans, le Sénégal est donc passé d’une économie laissée au seul marché, et d’abord sacrifiée aux besoins de la métropole, à une économie **encadrée par la puissance publique** — première étape d’une affirmation économique qui trouvera son aboutissement avec la loi Lamine Guèye de 1946 et l’indépendance de 1960. »
+**6.** Synthèse rédigée (modèle) : « De 1914 à 1945, l’économie sénégalaise est d’abord **dépendante** : l’arachide concentre environ 80 % des exportations et la quasi-totalité des recettes douanières (document A), ce qui soumet tout le pays aux cours mondiaux. Cette dépendance se renforce pendant les guerres : de 1914 à 1918, la métropole réquisitionne les denrées, impose les prestations et mobilise 130 000 tirailleurs, tandis que l’arrière assure le ravitaillement (document B) — le Sénégal finance la guerre sans en tirer de droits. Puis la **crise de 1929** frappe : vers 1930, le prix de l’arachide est divisé par deux, le chômage gagne Dakar et Saint-Louis et les producteurs ne peuvent plus rembourser leurs avances (document C) : une économie monoproduit ne dispose d’aucun amortisseur. Face à cette situation, l’État colonial **intervient** : la France protège à partir de 1933 l’arachide coloniale sur son marché et les Sociétés indigènes de prévoyance avancent les semences (document D). En trente ans, le Sénégal est donc passé d’une économie laissée au seul marché, et d’abord sacrifiée aux besoins de la métropole, à une économie **encadrée par la puissance publique** — première étape d’une affirmation économique qui trouvera son aboutissement avec la loi Lamine Guèye de 1946 et l’indépendance de 1960. »
 
 :::formule Barème détaillé
 | Partie | Question | Points |
@@ -70,5 +69,5 @@ indices:
 :::
 
 :::remarque Ce que le correcteur attend
-Les **dates clés** (1914-1918, 1929, 1930, 1936, 1945), le **chiffre** de 80 %, la chaîne explicative **monoculture → dépendance → crise → intervention de l’État**, et une synthèse construite sur le plan **présenter / expliquer / analyser**. Une copie qui se contente de résumer les documents l’un après l’autre — sans problème ni lien — plafonne à la moitié des points. Oublier le **Codis (1936)** ou la **crise de 1929** prive la copie de son fil conducteur.
+Les **dates clés** (1914-1918, 1929, 1930, 1933, 1945), le **chiffre** de 80 %, la chaîne explicative **monoculture → dépendance → crise → intervention de l’État**, et une synthèse construite sur le plan **présenter / expliquer / analyser**. Une copie qui se contente de résumer les documents l’un après l’autre — sans problème ni lien — plafonne à la moitié des points. Oublier le **protection de l’arachide (1933)** ou la **crise de 1929** prive la copie de son fil conducteur.
 :::

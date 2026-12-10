@@ -7,9 +7,9 @@ demo: false
 
 Qu’est-ce qu’une culture commerciale ?
 
-- [x] Une production destinée à la vente, souvent à l’exportation
 - [ ] Une production destinée à l’autoconsommation
 - [ ] Une culture pratiquée uniquement dans les pays riches
+- [x] Une production destinée à la vente, souvent à l’exportation
 - [ ] Une culture qui ne dépend jamais du marché
 
 > La **culture commerciale** (ou de **rente**) est produite pour le **marché**, souvent mondial : arachide, cacao, coton, café.
@@ -18,8 +18,8 @@ Qu’est-ce qu’une culture commerciale ?
 
 Quelle est la différence entre une plantation et un domaine ?
 
-- [x] La plantation est grande, à travail salarié et souvent étrangère ; le domaine est local et hérité de la colonisation
 - [ ] La plantation produit du vivrier, le domaine produit de l’exportation
+- [x] La plantation est grande, à travail salarié et souvent étrangère ; le domaine est local et hérité de la colonisation
 - [ ] Aucune différence, ce sont deux synonymes
 - [ ] Le domaine est toujours plus petit qu’une jachère
 

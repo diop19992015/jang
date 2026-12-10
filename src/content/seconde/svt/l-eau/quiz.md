@@ -40,9 +40,9 @@ Quel phénomène recharge les nappes phréatiques ?
 
 Quelle mesure est la plus directe pour réduire le gaspillage d’eau dans l’irrigation au Sénégal ?
 
-- [x] Installer un système d’irrigation goutte-à-goutte
 - [ ] Creuser des puits plus profonds sans réglementation
 - [ ] Déverser plus d’eau pour « rincer » les sols
 - [ ] Supprimer les retenues de brousse
+- [x] Installer un système d’irrigation goutte-à-goutte
 
 > Le goutte-à-goutte apporte l’eau directement à la racine, en quantité maîtrisée : il réduit fortement les pertes par évaporation et ruissellement, face à la rareté de la ressource.

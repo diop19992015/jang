@@ -1,9 +1,8 @@
 ---
-titre: "BAC — Les roches : analyse de documents"
+titre: "Sujet type BAC — Les roches : analyse de documents"
 description: Sujet d’examen — analyse de photos de roches et de ressources minières du Sénégal.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifie la nature du document (photo, schéma, tableau) avant de le commenter.
   - Pour chaque roche : famille → origine → preuve (cristaux, strates, transformation).
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** Photographies de trois roches : A1 = roche claire à gros cristaux ; A2 = roche sombre, fine, sans cristal visible ; A3 = roche en couches plates contenant des coquilles.
 

@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Réponse immunitaire : analyse de documents
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 : identifiez chaque acteur par sa position dans la cascade.
   - Document 2 : comparez les courbes primaire et secondaire (délai, amplitude).

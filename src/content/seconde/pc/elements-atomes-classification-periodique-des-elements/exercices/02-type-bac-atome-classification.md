@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Structure de l’atome et classification périodique
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Pour tout calcul : A = Z + N ; atome neutre → électrons = Z ; ion → charge = Z − électrons.
   - Structure électronique : 2, 8, 8, 2 pour Z ≤ 20, somme des électrons = Z.

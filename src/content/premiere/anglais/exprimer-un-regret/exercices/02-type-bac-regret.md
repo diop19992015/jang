@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Exprimer un regret
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Repérez le repère : présent (prétérit), passé (had + pp) ou habitude (would).
   - Should have + pp = j’aurais dû ; shouldn’t have + pp = tu n’aurais pas dû.

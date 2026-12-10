@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Lettre officielle de réclamation
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Choisis d’abord le registre soutenu et vérifie que tout y reste (vouvoiement, conditionnel, politesse).
   - Structure le corps en trois mouvements : contexte → faits précis → demande.
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet de BAC (session 2023, sujet adapté) :**
+**Sujet type BAC :**
 
 Vous êtes élève de terminale dans un quartier périphérique de votre ville. Depuis plusieurs semaines, les lampadaires de votre rue sont hors service : les habitants ne peuvent plus circuler le soir, et des incidents se sont produits. Le règlement de votre commune prévoit une procédure de réclamation écrite.
 

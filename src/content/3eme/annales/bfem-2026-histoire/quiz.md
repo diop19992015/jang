@@ -8,9 +8,9 @@ demo: false
 Quelle est la principale cause idéologique de la guerre froide ?
 
 - [ ] Le partage de l'Allemagne en quatre zones
-- [x] L'affrontement entre le capitalisme américain et le communisme soviétique
 - [ ] La création de l'ONU en 1945
 - [ ] La conférence de Bandung de 1955
+- [x] L'affrontement entre le capitalisme américain et le communisme soviétique
 
 > Le corrigé distingue une cause idéologique (économie de marché et démocratie libérale contre économie planifiée et parti unique) d'une cause politique et stratégique (rideau de fer, doctrine Truman, plan Marshall).
 
@@ -18,8 +18,8 @@ Quelle est la principale cause idéologique de la guerre froide ?
 
 Quelle a été la conséquence directe du blocus de Berlin (1948-1949) ?
 
-- [ ] La création de l'OTAN en 1949
 - [x] Le partage durable de l'Allemagne en RFA et en RDA
+- [ ] La création de l'OTAN en 1949
 - [ ] La fin de la guerre froide
 - [ ] Le retrait des Soviétiques d'Europe de l'Est
 
@@ -30,8 +30,8 @@ Quelle a été la conséquence directe du blocus de Berlin (1948-1949) ?
 Parmi ces causes de la décolonisation, laquelle est **interne** ?
 
 - [ ] La Charte de l'ONU de 1945
-- [ ] La Seconde Guerre mondiale
 - [x] L'action des syndicats et des partis politiques africains
+- [ ] La Seconde Guerre mondiale
 - [ ] Le doute des opinions métropolitaines
 
 > Les causes internes se jouent dans les colonies : l'action des syndicats, associations, intellectuels et partis, ainsi que la diffusion du mot d'ordre d'indépendance. Tout ce qui vient de l'extérieur (guerres, ONU, superpuissances, opinions métropolitaines) est externe.
@@ -41,8 +41,8 @@ Parmi ces causes de la décolonisation, laquelle est **interne** ?
 Quelle a été la stratégie de la France face à la volonté d'indépendance, selon le corrigé ?
 
 - [ ] Une guerre menée partout jusqu'en 1960
-- [x] Une succession de réformes pour maîtriser un processus devenu inévitable
 - [ ] Un refus catégorique jusqu'au référendum de 1958
+- [x] Une succession de réformes pour maîtriser un processus devenu inévitable
 - [ ] L'abandon immédiat de ses colonies après 1945
 
 > Brazzaville (1944), l'Union française (1946), la loi-cadre Defferre (1956) et la Communauté (1958) forment une chaîne de réformes progressives ; la France a aussi mené des guerres ailleurs (Indochine, Algérie).

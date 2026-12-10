@@ -51,7 +51,7 @@ Préalable : $E$ doit être **symétrique** par rapport à $0$.
 :::formule Cas usuels
 | Fonction | Domaine | Parité |
 | --- | --- | --- |
-| $x^2$, $x^4$, $\|x\|$, $\cos x$ | $\mathbb{R}$ (symétrique) | paire |
+| $x^2$, $x^4$, $\vert x\vert$, $\cos x$ | $\mathbb{R}$ (symétrique) | paire |
 | $x$, $x^3$, $\sin x$, $\dfrac{1}{x}$ | $\mathbb{R}$ ou $\mathbb{R}^*$ | impaire |
 | $x^2 + x$, $e^x$ | $\mathbb{R}$ | ni pair ni impair |
 | $\ln x$ | $]0\,;\,+\infty[$ | ni pair ni impair (domaine non symétrique) |

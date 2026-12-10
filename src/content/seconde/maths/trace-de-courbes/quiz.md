@@ -8,8 +8,8 @@ demo: false
 Quel est l’ensemble de définition de $f(x)=\sqrt{x}$ ?
 
 - [ ] $\mathbb{R}$
-- [x] $[0\,;+\infty[$
 - [ ] $\mathbb{R}^*$
+- [x] $[0\,;+\infty[$
 - [ ] $]0\,;+\infty[$
 
 > La racine carrée d’un nombre négatif n’est pas un réel : on prend donc $x\geq0$, ce qui donne l’intervalle $[0\,;+\infty[$, origine comprise.
@@ -29,8 +29,8 @@ Quelle est la forme de la courbe de $y=|x|$ ?
 
 Pourquoi ne relie-t-on pas les deux branches de $y=1/x$ ?
 
-- [ ] Par manque de place
 - [x] Parce que $x=0$ est interdit et que l’axe des ordonnées est une asymptote
+- [ ] Par manque de place
 - [ ] Parce que la courbe est paire
 - [ ] Parce que $1/x$ est toujours positif
 
@@ -41,8 +41,8 @@ Pourquoi ne relie-t-on pas les deux branches de $y=1/x$ ?
 Combien de solutions a $x^2=25$ si on les lit sur le graphique de $y=x^2$ et de $y=25$ ?
 
 - [ ] Une seule, $x=5$
-- [x] Deux : $x=-5$ et $x=5$
 - [ ] Aucune
+- [x] Deux : $x=-5$ et $x=5$
 - [ ] Quatre
 
 > La parabole coupe l’horizontale $y=25$ en deux points : $(-5\,;25)$ et $(5\,;25)$. Le parabole est symétrique, donc les solutions viennent par paires.

@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Marché du riz : équilibre et interventions publiques
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Construis le tableau croisé offre/demande avant de tracer.
   - Distingue un changement de prix (le long des courbes) d’un déplacement de courbe.

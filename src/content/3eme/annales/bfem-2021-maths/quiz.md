@@ -8,8 +8,8 @@ demo: false
 Quelle est la valeur du réel $A=(2-\sqrt5)(2+\sqrt5)^2$ ?
 
 - [ ] $2-\sqrt5$
-- [x] $-2-\sqrt5$
 - [ ] $-2+\sqrt5$
+- [x] $-2-\sqrt5$
 - [ ] $-4-\sqrt5$
 
 > On regroupe : $A=\big[(2-\sqrt5)(2+\sqrt5)\big](2+\sqrt5)=(4-5)(2+\sqrt5)=-2-\sqrt5$.
@@ -18,10 +18,10 @@ Quelle est la valeur du réel $A=(2-\sqrt5)(2+\sqrt5)^2$ ?
 
 Que vaut $x=\dfrac{-1}{3-2\sqrt2}$ ?
 
-- [x] $-3-2\sqrt2$
 - [ ] $3+2\sqrt2$
 - [ ] $-3+2\sqrt2$
 - [ ] $3-2\sqrt2$
+- [x] $-3-2\sqrt2$
 
 > On multiplie par le conjugué $3+2\sqrt2$ : $x=\dfrac{-(3+2\sqrt2)}{9-8}=-3-2\sqrt2$.
 

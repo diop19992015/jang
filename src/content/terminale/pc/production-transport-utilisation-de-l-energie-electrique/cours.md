@@ -18,6 +18,8 @@ source: https://samacours.com/programmes/terminale/sciences
 :::remarque À quoi ça sert au BAC ?
 Ce premier chapitre de la série **L** relie la physique à la vie courante : le courant qui sort de votre prise. Le BAC y pose des calculs sur l’**alternateur** ($e = NB\mathcal{S}\omega\sin\omega t$), le **transformateur** ($U_1/U_2 = N_1/N_2$), les **pertes en ligne** ($P = RI^2$) et la **facture d’électricité** (kWh). Les questions de rédaction portent sur les dangers de l’électricité et sur les centrales : elles se préparent avec les bons mots (rendement, énergie primaire, délestage).
 
+:::
+
 ## Production : l’alternateur
 
 :::definition Alternateur
@@ -25,7 +27,7 @@ Un **alternateur** transforme l’énergie mécanique en énergie électrique **
 :::
 
 :::formule Tension induite
-Une bobine de $N$ spires, de surface $\\mathcal{S}$, tournant à la pulsation $\\omega$ dans un champ $B$ :
+Une bobine de $N$ spires, de surface $\mathcal{S}$, tournant à la pulsation $\omega$ dans un champ $B$ :
 
 $$
 \boxed{e(t) = N\,B\,\mathcal{S}\,\omega\,\sin(\omega t)}
@@ -35,19 +37,19 @@ $$
 | --- | --- | --- |
 | Tension induite | $e$ | volt (V) |
 | Champ magnétique | $B$ | tesla (T) |
-| Surface de la bobine | $\\mathcal{S}$ | m$^{2}$ |
-| Pulsation | $\\omega$ | rad·s$^{-1}$ |
+| Surface de la bobine | $\mathcal{S}$ | m$^{2}$ |
+| Pulsation | $\omega$ | rad·s$^{-1}$ |
 
-Tension maximale : $E_m = NB\\mathcal{S}\\omega$ ; valeur efficace : $E = E_m/\\sqrt{2}$.
+Tension maximale : $E_m = NB\mathcal{S}\omega$ ; valeur efficace : $E = E_m/\sqrt{2}$.
 :::
 
 :::remarque Fréquence du réseau
-En France et au Sénégal, le réseau alternatif fonctionne à **50 Hz** : la turbine tourne à la même cadence que la tension ($f = 50$ Hz, soit $\omega = 2\\pi f = 314$ rad·s$^{-1}$). Si l’on veut une tension plus grande, on augmente $N$, $B$, $\\mathcal{S}$ ou la vitesse de rotation.
+En France et au Sénégal, le réseau alternatif fonctionne à **50 Hz** : la turbine tourne à la même cadence que la tension ($f = 50$ Hz, soit $\omega = 2\pi f = 314$ rad·s$^{-1}$). Si l’on veut une tension plus grande, on augmente $N$, $B$, $\mathcal{S}$ ou la vitesse de rotation.
 :::
 
 :::erreur Les erreurs qui coûtent des points
-1. Confondre valeur maximale ($E_m$) et valeur efficace ($E = E_m/\\sqrt{2}$).
-2. Oublier $\\omega = 2\\pi f$ quand la fréquence est donnée en Hz.
+1. Confondre valeur maximale ($E_m$) et valeur efficace ($E = E_m/\sqrt{2}$).
+2. Oublier $\omega = 2\pi f$ quand la fréquence est donnée en Hz.
 3. Dire que l’alternateur crée de l’énergie : il la **transforme** (mécanique → électrique).
 :::
 
@@ -73,7 +75,7 @@ $$
 
 **Élever la tension, c’est diminuer l’intensité** (et inversement).
 
-Avec rendement $\\eta$ :
+Avec rendement $\eta$ :
 $$
 \eta = \frac{U_2\,I_2}{U_1\,I_1} \times 100
 \qquad (\eta \approx 95\ \text{à}\ 98\ \%)
@@ -86,23 +88,23 @@ $$
 N_2 = N_1 \times \frac{U_2}{U_1} = 50\,000 \times \frac{400}{20\,000} = 1\,000\ \text{spires}
 $$
 
-Si $I_1 = 5$ A, alors $I_2 = I_1 \\times U_1/U_2 = 5 \\times 50 = 250$ A.
+Si $I_1 = 5$ A, alors $I_2 = I_1 \times U_1/U_2 = 5 \times 50 = 250$ A.
 :::
 
 :::piege « Le transformateur fonctionne en courant continu »
-Non : il exige un courant **variable** pour induire une tension dans le secondaire ($\\mathcal{E} = -L\\,\\mathrm{d}i/\\mathrm{d}t$). Sur le courant continu, le transformateur ne fait rien — d’où l’usage du continueur de courant dans les lignes à courant continu haute tension.
+Non : il exige un courant **variable** pour induire une tension dans le secondaire ($\mathcal{E} = -L\,\mathrm{d}i/\mathrm{d}t$). Sur le courant continu, le transformateur ne fait rien — d’où l’usage du continueur de courant dans les lignes à courant continu haute tension.
 :::
 
 ## Transport : lignes haute tension et pertes
 
 :::formule Pertes Joule dans une ligne
-Toute ligne a une résistance $R_{\\text{ligne}}$ : les pertes en chaleur valent
+Toute ligne a une résistance $R_{\text{ligne}}$ : les pertes en chaleur valent
 
 $$
 \boxed{P_{\text{pertes}} = R_{\text{ligne}}\,I^{2}} \quad (\text{W})
 $$
 
-Pour transporter une puissance $P$, l’intensité dans la ligne est $I = P/U$ (en monophasé $I = P/(U\\cos\\varphi)$) : plus la tension est grande, plus l’intensité est faible.
+Pour transporter une puissance $P$, l’intensité dans la ligne est $I = P/U$ (en monophasé $I = P/(U\cos\varphi)$) : plus la tension est grande, plus l’intensité est faible.
 :::
 
 :::formule Pourquoi le transport en haute tension ?
@@ -129,7 +131,7 @@ Les pertes sont **en $1/U^{2}$** : en multipliant la tension par 10, on divise l
 3. **Répartition** : transformateurs abaisseurs en plusieurs étapes, jusqu’à 230 V.
 4. **Utilisation** : appareils qui restituent l’énergie (chaleur, lumière, mouvement).
 
-Le bilan : $E_{\text{primaire}} \\times \\eta_{\\text{centrale}} \\times \\eta_{\\text{transport}} \\times \\eta_{\\text{appareil}} = E_{\text{utile}}$.
+Le bilan : $E_{\text{primaire}} \times \eta_{\text{centrale}} \times \eta_{\text{transport}} \times \eta_{\text{appareil}} = E_{\text{utile}}$.
 :::
 
 :::remarque Rendement du réseau
@@ -161,7 +163,7 @@ Sur 30 jours : $132$ kWh. À 100 F le kWh, la facture d’énergie s’élève �
 :::
 
 :::formule Puissance souscrite et ampérage
-L’abonnement d’un logement est défini par une intensité maximale $I_{\\max}$ :
+L’abonnement d’un logement est défini par une intensité maximale $I_{\max}$ :
 $$
 P_{\text{souscrite}} = U \times I_{\max}
 $$
@@ -182,11 +184,11 @@ Un abonnement de 15 A à 230 V autorise $P = 3{,}45$ kW : dépasser cette valeur
 1. Oublier le 3,6 : $1\ \text{kWh} = 3{,}6$ MJ, et non $10^{6}$ J.
 2. Calculer une facture en W au lieu de kWh.
 3. Confondre disjoncteur (protège les **câbles**) et différentiel (protège les **personnes**).
-4. Donner $P = UI$ dans un circuit avec moteur sans mentionner $\\cos\\varphi$.
+4. Donner $P = UI$ dans un circuit avec moteur sans mentionner $\cos\varphi$.
 :::
 
 :::remarque Danger du courant électrique
-Le courant alternatif devient dangereux à partir de quelques dizaines de milliampères : $\\approx 30$ mA peuvent provoquer une **fibrillation cardiaque**. Les gestes de premier secours : **couper le courant** avant de toucher la victime, puis appeler les secours. L’eau et les surfaces humides diminuent la résistance du corps et aggravent le danger.
+Le courant alternatif devient dangereux à partir de quelques dizaines de milliampères : $\approx 30$ mA peuvent provoquer une **fibrillation cardiaque**. Les gestes de premier secours : **couper le courant** avant de toucher la victime, puis appeler les secours. L’eau et les surfaces humides diminuent la résistance du corps et aggravent le danger.
 :::
 
 ## Les centrales électriques
@@ -206,7 +208,7 @@ $$
 \boxed{\eta = \frac{E_{\text{électrique}}}{E_{\text{primaire}}}\times 100}
 $$
 
-Thermique classique : $\\eta \\approx 35$ à 45 % ; hydraulique : $\\eta \\approx 85$ % ; éolien et solaire : pas de « combustion », mais un facteur de charge à considérer.
+Thermique classique : $\eta \approx 35$ à 45 % ; hydraulique : $\eta \approx 85$ % ; éolien et solaire : pas de « combustion », mais un facteur de charge à considérer.
 :::
 
 :::remarque Au Sénégal
@@ -219,10 +221,10 @@ Critères : disponibilité, coût, rendement, impact environnemental, sécurité
 
 ## Ce qu’il faut retenir
 
-- Alternateur : $e = NB\\mathcal{S}\\omega\\sin\\omega t$ ; valeur efficace $E_m/\\sqrt{2}$ ; réseau à 50 Hz.
+- Alternateur : $e = NB\mathcal{S}\omega\\sin\omega t$ ; valeur efficace $E_m/\sqrt{2}$ ; réseau à 50 Hz.
 - Transformateur : $U_1/U_2 = N_1/N_2$, $I_1/I_2 = N_2/N_1$ ; alterne uniquement.
-- Pertes en ligne : $P_{\\text{pertes}} = RI^2$ avec $I = P/U$ → pertes en $1/U^2$ : on transporte en **haute tension**.
+- Pertes en ligne : $P_{\text{pertes}} = RI^2$ avec $I = P/U$ → pertes en $1/U^2$ : on transporte en **haute tension**.
 - Chaîne : production → transformateur élévateur → lignes HT → transformateurs abaisseurs → 230 V.
-- Facture : $E = Pt$ en kWh ($1$ kWh $= 3{,}6$ MJ) ; abonnement lié à $P_{\\text{souscrite}} = UI_{\\max}$.
+- Facture : $E = Pt$ en kWh ($1$ kWh $= 3{,}6$ MJ) ; abonnement lié à $P_{\text{souscrite}} = UI_{\max}$.
 - Sécurité : terre, disjoncteur (câbles), différentiel 30 mA (personnes) ; $30$ mA peut être mortel.
-- Centrales : rendement $\\eta = E_{\\text{électrique}}/E_{\\text{primaire}}$ ; au Sénégal : thermique + éolien (Taïba) + solaire, mix en développement.
+- Centrales : rendement $\eta = E_{\text{électrique}}/E_{\text{primaire}}$ ; au Sénégal : thermique + éolien (Taïba) + solaire, mix en développement.

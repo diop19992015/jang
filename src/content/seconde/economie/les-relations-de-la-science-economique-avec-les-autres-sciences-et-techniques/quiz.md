@@ -20,8 +20,8 @@ Parmi les techniques suivantes, laquelle sert à ENREGISTRER les opérations éc
 
 - [ ] La statistique
 - [ ] L’informatique
-- [x] La comptabilité
 - [ ] La géographie
+- [x] La comptabilité
 
 > La comptabilité est le langage chiffré de l’économie : elle enregistre opération par opération et établit les comptes (entreprise, comptabilité nationale).
 
@@ -41,8 +41,8 @@ L’indice des prix à la consommation (IPC) est un produit de…
 Pourquoi la science économique est-elle dite « pluridisciplinaire » ?
 
 - [ ] Parce qu’elle est devenue une science exacte comme les mathématiques
-- [x] Parce qu’elle s’enrichit des apports de plusieurs sciences (histoire, sociologie, droit…) et techniques
 - [ ] Parce qu’elle n’a aucun lien avec les autres disciplines
 - [ ] Parce qu’elle dépend uniquement de la statistique
+- [x] Parce qu’elle s’enrichit des apports de plusieurs sciences (histoire, sociologie, droit…) et techniques
 
 > L’économie étudie des comportements humains réels : elle emprunte analyses et méthodes aux autres sciences, et garde néanmoins son objet propre (rareté, choix).

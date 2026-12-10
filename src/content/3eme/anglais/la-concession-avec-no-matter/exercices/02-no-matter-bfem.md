@@ -2,7 +2,6 @@
 titre: Type BFEM — La concession avec no matter
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Repère d’abord l’idée de concession (« peu importe, quel que, quoi que »).
   - Choisis le mot interrogatif : what (chose), who (personne), where (lieu), how (degré), which (choix).

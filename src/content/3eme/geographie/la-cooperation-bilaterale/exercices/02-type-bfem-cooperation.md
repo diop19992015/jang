@@ -2,7 +2,6 @@
 titre: Type BFEM — Coopération bilatérale et partenaires du Sénégal
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Identifie d’abord le nombre de parties (deux pays ? organisation ?) avant tout classement.
   - Dans le bilan, cite systématiquement un avantage ET une limite, avec un exemple.

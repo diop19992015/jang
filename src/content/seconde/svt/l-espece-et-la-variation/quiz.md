@@ -7,9 +7,9 @@ demo: false
 
 Quel est le critère décisif pour dire que deux individus appartiennent à la même espèce ?
 
+- [x] Ils peuvent se reproduire et donner une descendance fertile
 - [ ] Ils ont la même couleur
 - [ ] Ils vivent au même endroit
-- [x] Ils peuvent se reproduire et donner une descendance fertile
 - [ ] Ils ont le même poids
 
 > La ressemblance ne suffit pas : le critère décisif est la possibilité de se reproduire entre eux et d’obtenir des descendants capables eux-mêmes de se reproduire.
@@ -18,10 +18,10 @@ Quel est le critère décisif pour dire que deux individus appartiennent à la m
 
 Le bronzage d’un pêcheur de Saint-Louis est :
 
-- [x] une variation non héréditaire (acquise)
 - [ ] une variation héréditaire
 - [ ] une mutation
 - [ ] une espèce nouvelle
+- [x] une variation non héréditaire (acquise)
 
 > Le bronzage est dû à l’exposition au soleil, pas aux gènes : il ne se transmet pas aux descendants. C’est une variation non héréditaire.
 

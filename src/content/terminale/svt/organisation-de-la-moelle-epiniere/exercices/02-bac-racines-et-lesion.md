@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Racines nerveuses et lésion de la moelle
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Le document 1 décrit une expérience de coupe de racine : identifiez la variable testée.
   - Le document 2 est clinique : reliez le niveau de la lésion aux membres touchés.

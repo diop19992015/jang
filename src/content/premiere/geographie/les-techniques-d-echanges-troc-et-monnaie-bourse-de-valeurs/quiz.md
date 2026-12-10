@@ -8,8 +8,8 @@ demo: false
 Quel est le principal défaut du troc ?
 
 - [ ] Il nécessite l’usage d’une monnaie
-- [x] Il exige la double coïncidence des besoins : chacun doit vouloir exactement ce que l’autre propose
 - [ ] Il interdit les échanges entre villages
+- [x] Il exige la double coïncidence des besoins : chacun doit vouloir exactement ce que l’autre propose
 - [ ] Il ne concerne que les produits périssables
 
 > Le **troc** est un échange direct bien contre bien : sans **double coïncidence des besoins**, il ne peut avoir lieu. C’est la **monnaie** qui supprime cette contrainte en servant d’intermédiaire.
@@ -18,8 +18,8 @@ Quel est le principal défaut du troc ?
 
 Quelles sont les trois fonctions de la monnaie ?
 
-- [ ] Épargne, crédit, investissement
 - [x] Unité de compte, instrument d’échange, réserve de valeur
+- [ ] Épargne, crédit, investissement
 - [ ] Impôt, salaire, taxe
 - [ ] Achat, vente, don
 

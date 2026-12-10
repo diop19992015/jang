@@ -7,8 +7,8 @@ demo: false
 
 Comment agit la pilule contraceptive combinée ?
 
-- [ ] En tuant les spermatozoïdes dans le vagin
 - [x] En bloquant l’ovulation par rétroaction négative sur l’hypophyse
+- [ ] En tuant les spermatozoïdes dans le vagin
 - [ ] En empêchant l’implantation de l’embryon uniquement
 - [ ] En détruisant les trompes de Fallope
 
@@ -18,9 +18,9 @@ Comment agit la pilule contraceptive combinée ?
 
 Quelle est la seule méthode contraceptive qui protège aussi des infections sexuellement transmissibles ?
 
+- [x] Le préservatif
 - [ ] La pilule
 - [ ] Le stérilet
-- [x] Le préservatif
 - [ ] L’implant
 
 > Le **préservatif** (masculin ou féminin) est une **barrière physique** : il empêche le contact entre les fluides infectés (VIH, gonocoque, chlamydia…) et donc transmettre ou contracter une IST. Aucune méthode hormonale ni chirurgicale n’offre cette protection.
@@ -30,8 +30,8 @@ Quelle est la seule méthode contraceptive qui protège aussi des infections sex
 Quel est le délai maximum d’action de la pilule du lendemain ?
 
 - [ ] 12 heures
-- [x] 72 heures (120 heures pour l’ulipristal)
 - [ ] 7 jours
+- [x] 72 heures (120 heures pour l’ulipristal)
 - [ ] 30 jours
 
 > La **contraception d’urgence** hormonale doit être prise dans les **72 heures** (lévonorgestrel) ou **120 heures** (ulipristal) après le rapport : elle freine ou retarde l’**ovulation**. Une fois la nidation installée (vers 6–7 jours), elle est inefficace — ce n’est pas un avortif.

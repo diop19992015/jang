@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Commentaire d’un essai critique
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Posez la question que le texte examine avant de donner sa thèse.
   - Nommez la méthode de l’auteur (comparaison, ironie, raisonnement) avec des preuves.

@@ -54,7 +54,7 @@ Pour $x > 0$ (sauf mention contraire) :
 | $f(x)$ | $F(x)$ (une primitive) |
 | --- | --- |
 | $x^n$ ($n \neq -1$) | $\dfrac{x^{n+1}}{n+1}$ |
-| $\dfrac{1}{x}$ | $\ln\|x\|$ |
+| $\dfrac{1}{x}$ | $\ln\vert x\vert$ |
 | $e^x$ | $e^x$ |
 | $e^{kx}$ | $\dfrac{1}{k} e^{kx}$ |
 | $\sin x$ | $-\cos x$ |

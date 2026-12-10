@@ -28,7 +28,7 @@ $$
 | *mustn’t* | interdiction | *You **mustn’t** enter.* | vous ne devez pas entrer |
 | *don’t have to* | absence d’obligation | *I **don’t have to** stay.* | je n’ai pas à rester |
 | *should / ought to* | conseil, devoir moral | *You **should revise**.* | tu devrais réviser |
-| *had better* | conseil pressant | *You**’d better hurry**.* | dépêche-toi |
+| *had better* | conseil pressant | ***You’d better hurry**.* | dépêche-toi |
 | *shall* | offre, suggestion (*I/we*) | ***Shall** I help ?* | veux-tu que j’aide ? |
 | *will* | volition, promesse, futur | *I **will help**.* | je t’aiderai |
 | *would* | habitude passée, politesse | *He **would wait**.* | il avait l’habitude d’attendre |

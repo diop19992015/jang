@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Étude préliminaire d’un tableau statistique
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Annote d'abord : titre, source, unités, période.
   - Calcule avec la formule écrite, garde les unités et commente chaque chiffre.

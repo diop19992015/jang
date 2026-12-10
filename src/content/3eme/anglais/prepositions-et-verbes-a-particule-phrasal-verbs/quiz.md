@@ -8,9 +8,9 @@ demo: false
 Complétez : *The lesson begins ___ eight o’clock.*
 
 - [ ] in
-- [x] at
 - [ ] on
 - [ ] of
+- [x] at
 
 > *at* s’emploie avec les heures précises : *at eight o’clock* (à huit heures). *in* s’emploie avec les mois, années et parties du jour (*in the morning*), *on* avec les jours et les dates (*on Monday*).
 
@@ -31,8 +31,8 @@ Dans « Fatou looks after her little brother », que signifie le phrasal verb *l
 
 - [ ] regarder après
 - [ ] chercher
-- [x] s’occuper de
 - [ ] attendre avec impatience
+- [x] s’occuper de
 
 > *look after* = **s’occuper de**, garder. Le sens est global et ne se déduit pas des mots séparément : *look* seul veut dire « regarder », et « attendre avec impatience » est *look forward to*, « chercher » est *look for*.
 

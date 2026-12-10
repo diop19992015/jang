@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Exprimer une préférence
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Would rather + verbe nu ; would prefer to + infinitif ; prefer A to B ; enjoy + -ing.
   - Distinguez le goût général (prefer, like) du choix ponctuel (would prefer, would rather).
@@ -90,7 +89,7 @@ d) → ***I prefer** English to French.* — *prefer* est déjà un verbe : on n
 
 **5. (1.5 pts) — Exemple de réponse :**
 
-The question is a **choice question**: it asks the pupil to compare two options and say which one he or she **prefers**. The answer *Yes, I like studying* is wrong because it replies to a **yes/no question** that was never asked, and it uses a simple verb of liking instead of a structure of preference. Two correct answers: *I **would rather** study in the morning* / *I **prefer studying** in the evening **to studying** in the morning* (or simply *I**’d prefer** the morning, thanks*).
+The question is a **choice question**: it asks the pupil to compare two options and say which one he or she **prefers**. The answer *Yes, I like studying* is wrong because it replies to a **yes/no question** that was never asked, and it uses a simple verb of liking instead of a structure of preference. Two correct answers: *I **would rather** study in the morning* / *I **prefer studying** in the evening **to studying** in the morning* (or simply *I’d **prefer** the morning, thanks*).
 
 **6. (3 pts) — Exemple de réponse :**
 
@@ -116,6 +115,6 @@ Pointage :
 2. *prefer A **than** B* → ***prefer A to B***.
 3. *enjoy / mind / can’t stand **to** do* → ***-ing***.
 4. *I am prefer* → ***I prefer***.
-5. Réponse *Yes, I do* à une question de choix → *I**’d rather**… / I **prefer… to**…*.
+5. Réponse *Yes, I do* à une question de choix → ***I’d rather**… / I **prefer… to**…*.
 6. *I would like reading* (pour « je préférerais ») → ***I would prefer to** read* / ***I’d rather** read*.
 :::

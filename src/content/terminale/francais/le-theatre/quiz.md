@@ -7,8 +7,8 @@ demo: false
 
 Que sont les « didascalies » dans une pièce ?
 
-- [ ] Les paroles échangées entre deux personnages
 - [x] Les indications de l’auteur : geste, ton, décor (« il murmure », « à part »)
+- [ ] Les paroles échangées entre deux personnages
 - [ ] Les divisions de la pièce en cinq grandes parties
 - [ ] Les répliques d’un personnage secondaire
 
@@ -30,9 +30,9 @@ Quel est le principe de la « stichomythie » ?
 Dans *Horace* de Corneille, quel est le ressort du tragique ?
 
 - [ ] Un amour heureux qui s’achève par un mariage
-- [x] Un déchirement entre le devoir envers Rome et le sentiment
 - [ ] La vengeance d’un esprit contre un vivant
 - [ ] L’attente vaine d’un messager qui n’arrive jamais
+- [x] Un déchirement entre le devoir envers Rome et le sentiment
 
 > Le tragique cornélien naît d’un choix impossible : Horace doit servir Rome alors qu’il aime l’Albine, et Camille paie de sa vie le refus d’oublier son fiancé. Devoir et sentiment s’affrontent dans un héros qui choisit.
 
@@ -42,7 +42,7 @@ En attendant Godot de Beckett illustre quel courant ?
 
 - [ ] Le théâtre classique du XVIIᵉ siècle
 - [ ] Le drame romantique de Hugo
-- [x] Le théâtre de l’absurde : une attente vaine où « rien ne se passe »
 - [ ] La tragédie africaine du pouvoir
+- [x] Le théâtre de l’absurde : une attente vaine où « rien ne se passe »
 
 > Vladimir et Estragon attendent Godot qui ne vient jamais : deux actes quasi identiques, un décor dépouillé, un langage réduit. Le théâtre de l’absurde fait rire et réfléchir sur la condition humaine.

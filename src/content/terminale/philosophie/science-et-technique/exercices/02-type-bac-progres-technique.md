@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Le progrès technique est-il un progrès ?
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Définis « progrès technique » (amélioration des moyens) et « progrès » (amélioration du vivre ensemble).
   - Thèse : il soulage et libère (Descartes, Bacon). Antithèse : il crée de nouveaux maux (Heidegger, les dérives).

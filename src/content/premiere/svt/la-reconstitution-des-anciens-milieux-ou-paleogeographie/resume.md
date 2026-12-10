@@ -21,6 +21,8 @@ $$
 $$
 Le présent est la **clé du passé** : les mêmes indices donnent les mêmes milieux, hier et aujourd’hui.
 
+:::
+
 :::formule Les cinq familles d’indices
 | Indice | Ce qu’on observe | Milieu déduit |
 | --- | --- | --- |

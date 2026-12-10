@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Solutions aqueuses : concentration, préparation et dilution
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Convertis tous les volumes en litres avant tout calcul (÷ 1000 pour mL → L).
   - c = n/V avec n = m/M ; la masse à peser : m = c·V·M.

@@ -2,7 +2,6 @@
 titre: Type BAC — L’expansion et l’organisation du monde musulman
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Document 1 = récit de conquête : repère la date (711), le chef (Tariq) et le lieu (Gibraltar / Espagne).
   - Document 2 = texte sur l’organisation : repère « impôt », « dhimmi », « arabe », « dinar ».

@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Acides α-aminés, chiralité et protéines
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Sépare les trois parties : asymétrie, formes ioniques, puis liaison peptidique.
   - Pour la chiralité, applique rigoureusement le critère des quatre substituants différents.

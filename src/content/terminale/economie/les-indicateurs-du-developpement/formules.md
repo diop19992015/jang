@@ -23,7 +23,7 @@ PIB_{\text{hab}} = \frac{PIB}{\text{population}}
 PNB_{\text{hab}} = \frac{PNB}{\text{population}}
 $$
 
-Conversion : $1\,\text{milliard} = 10^9$, $1\,\text{million} = 10^6$, $1\,\$ \approx 555\ \text{FCFA}$.
+Conversion : $1\,\text{milliard} = 10^9$, $1\,\text{million} = 10^6$, $1\ \text{dollar} \approx 555\ \text{FCFA}$.
 :::
 
 ## Les formules sociales
@@ -109,7 +109,6 @@ $$
 **4. Interprétation croisée :** revenu **faible** (1 700 $), santé **moyenne** (68 ans), éducation **très en retard** (6 ans de scolarité) : le développement humain est tiré vers le bas par l'**éducation** — priorité de politique publique.
 
 **5. Limites :** le PIB/habitant ne dit rien des **inégalités** (38 % de pauvres coexistent avec le PIB moyen) ni du **travail informel** ; l'IDH est une **moyenne** qui masque les écarts ville/campagne.
-:::
 
 ## Méthode de résolution
 
@@ -127,5 +126,5 @@ $$
 :::
 
 :::remarque Vérification
-Un IDH de 0,41 avec un PIB/habitant de 1 700 $ est cohérent : le revenu (0,04) est très loin de la cible de 40 000 $ et tire l'indice vers le bas malgré une santé acceptable (0,80).
+Un IDH de 0,41 avec un PIB/habitant de 1 700 \$ est cohérent : le revenu (0,04) est très loin de la cible de 40 000 \$ et tire l'indice vers le bas malgré une santé acceptable (0,80).
 :::

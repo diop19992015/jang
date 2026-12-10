@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Amplificateur opérationnel et amplification d’une tension
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifie le montage : signal sur E− = inverseur, sur E+ = non inverseur, sortie sur E− sans résistor = suiveur.
   - Écris le gain avec son signe, puis Us = G·Ue avec l’unité V.

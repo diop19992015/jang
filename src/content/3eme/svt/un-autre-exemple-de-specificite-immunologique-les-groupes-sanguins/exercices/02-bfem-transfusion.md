@@ -2,7 +2,6 @@
 titre: Sujet type BFEM — Groupes sanguins, agglutination et transfusion
 difficulte: 3
 type: bfem
-annee: 2023
 indices:
   - Lis d'abord chaque document en repérant les antigènes et les anticorps.
   - Pour le test d'agglutination, applique la règle : une agglutination signifie que l'antigène est présent.

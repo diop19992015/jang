@@ -7,8 +7,8 @@ demo: false
 
 Que vaut $\vec{u} \wedge \vec{v}$ si $\vec{u}$ et $\vec{v}$ sont colinéaires ?
 
-- [ ] Un vecteur de norme $\|\vec{u}\| \|\vec{v}\|$
 - [x] Le vecteur nul $\vec{0}$
+- [ ] Un vecteur de norme $\|\vec{u}\| \|\vec{v}\|$
 - [ ] Un vecteur orthogonal à $\vec{u}$ de norme 1
 - [ ] Cela dépend de l'angle entre $\vec{u}$ et $\vec{v}$
 
@@ -18,8 +18,8 @@ Que vaut $\vec{u} \wedge \vec{v}$ si $\vec{u}$ et $\vec{v}$ sont colinéaires ?
 
 Quelle est la norme du produit vectoriel $\vec{u} \wedge \vec{v}$ ?
 
-- [ ] $\|\vec{u}\| \|\vec{v}\| \cos \theta$
 - [x] $\|\vec{u}\| \|\vec{v}\| |\sin \theta|$
+- [ ] $\|\vec{u}\| \|\vec{v}\| \cos \theta$
 - [ ] $\|\vec{u}\| + \|\vec{v}\|$
 - [ ] $\|\vec{u}\| \|\vec{v}\|$
 
@@ -30,8 +30,8 @@ Quelle est la norme du produit vectoriel $\vec{u} \wedge \vec{v}$ ?
 Que signifie $[\vec{AB}, \vec{AC}, \vec{AD}] = 0$ ?
 
 - [ ] Le tétraèdre $ABCD$ a un volume nul
-- [x] Les points $A$, $B$, $C$, $D$ sont coplanaires
 - [ ] Les vecteurs sont deux à deux orthogonaux
+- [x] Les points $A$, $B$, $C$, $D$ sont coplanaires
 - [ ] $ABCD$ est un rectangle
 
 > Le produit mixte vaut le volume signé du parallélépipède ; il est nul si et seulement si les trois vecteurs sont coplanaires, c'est-à-dire si les quatre points appartiennent à un même plan (cas limites : alignements inclus).
@@ -40,8 +40,8 @@ Que signifie $[\vec{AB}, \vec{AC}, \vec{AD}] = 0$ ?
 
 Deux symétries orthogonales de plans **parallèles** composées donnent :
 
-- [ ] Une rotation
 - [x] Une translation
+- [ ] Une rotation
 - [ ] Une symétrie centrale
 - [ ] Une homothétie
 

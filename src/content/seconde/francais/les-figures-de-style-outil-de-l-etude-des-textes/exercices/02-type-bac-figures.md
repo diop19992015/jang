@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Figures de style et analyse de texte
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Répondez à chaque question en trois temps : citation, nom, effet.
   - Pour l’analyse complète, reliez chaque figure au thème du texte.

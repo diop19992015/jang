@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Mesure de l’intensité, incertitudes et loi des nœuds
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Écris toujours I = q/t avec les unités, et convertis les minutes en secondes.
   - Pour l’ampèremètre : en série, calibre > valeur attendue, mesure avec incertitude.

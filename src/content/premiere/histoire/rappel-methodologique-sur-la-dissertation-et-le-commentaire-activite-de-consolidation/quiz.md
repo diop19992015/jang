@@ -8,9 +8,9 @@ demo: false
 Quels sont les quatre éléments obligatoires d’une introduction de dissertation ?
 
 - [ ] Le plan détaillé, la bibliographie, l’auteur, la page
-- [x] L’accroche, le contexte, la problématique et l’annonce du plan
 - [ ] La conclusion, les notes de bas de page, le titre, la date
 - [ ] Un résumé du cours, une définition, un dessin, un exemple
+- [x] L’accroche, le contexte, la problématique et l’annonce du plan
 
 > L’introduction doit **accrocher**, **situ**, poser la **problématique** et **annoncer** les parties : c’est la carte que le correcteur suit pendant toute la copie.
 
@@ -19,8 +19,8 @@ Quels sont les quatre éléments obligatoires d’une introduction de dissertati
 Dans un commentaire de documents, par quoi commence-t-on pour chaque document ?
 
 - [ ] Par sa critique totale
-- [x] Par sa nature, sa date et son auteur
 - [ ] Par une paraphrase complète
+- [x] Par sa nature, sa date et son auteur
 - [ ] Par la conclusion du devoir
 
 > On présente d’abord le document : **nature** (texte, carte, photo, tableau), **date**, **origine** — puis on en analyse le contenu et on le relie au cours.
@@ -29,9 +29,9 @@ Dans un commentaire de documents, par quoi commence-t-on pour chaque document ?
 
 Que faut-il éviter absolument dans une dissertation d’histoire ?
 
+- [x] Énumérer des dates sans les relier par une argumentation
 - [ ] Citer des dates
 - [ ] Utiliser des exemples
-- [x] Énumérer des dates sans les relier par une argumentation
 - [ ] Répondre à la question posée
 
 > Une succession de dates sans lien logique n’est pas un raisonnement : chaque date doit **prouver** une idée-directrice (« 1884 montre que l’État reconnaît les syndicats »).
@@ -40,8 +40,8 @@ Que faut-il éviter absolument dans une dissertation d’histoire ?
 
 Que signifie « analyser les limites d’un document » ?
 
-- [x] Dire ce qu’il ne montre pas ou ce qu’il veut prouver
 - [ ] Copier le document en entier
+- [x] Dire ce qu’il ne montre pas ou ce qu’il veut prouver
 - [ ] Donner son avis personnel sur l’histoire
 - [ ] Le traduire dans une autre langue
 

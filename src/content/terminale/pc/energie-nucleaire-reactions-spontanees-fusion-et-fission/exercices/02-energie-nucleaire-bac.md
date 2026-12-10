@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Radioactivité, énergie de masse et sources d’énergie
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Sépare les trois parties : décroissance, masse-énergie, puis rédaction.
   - Pour la décroissance, choisis $N = N_0/2^n$ si le temps est un multiple de demi-vies.
@@ -53,7 +52,7 @@ $$
 A_{0} = \lambda N_{0} = 1{,}6 \times 10^{-5} \times 3{,}072 \times 10^{17} = 4{,}9 \times 10^{12}\ \text{Bq}
 $$
 
-**4.** La **demi-vie** est le temps nécessaire pour que la moitié des noyaux présents se désintègre. La décroissance est **exponentielle** car le nombre de noyaux qui disparaît par unité de temps est proportionnel au nombre de noyaux restants ($\mathrm{d}N/\mathrm{d}t = -\lambda N$) : chaque noyau a la même probabilité de se désintégrer, indépendamment de son âge. Le graphique $N(t)$ est donc une courbe décroissante de pente initiale $-\\lambda N_0$, jamais une droite.
+**4.** La **demi-vie** est le temps nécessaire pour que la moitié des noyaux présents se désintègre. La décroissance est **exponentielle** car le nombre de noyaux qui disparaît par unité de temps est proportionnel au nombre de noyaux restants ($\mathrm{d}N/\mathrm{d}t = -\lambda N$) : chaque noyau a la même probabilité de se désintégrer, indépendamment de son âge. Le graphique $N(t)$ est donc une courbe décroissante de pente initiale $-\lambda N_0$, jamais une droite.
 
 **Partie B**
 
@@ -65,7 +64,7 @@ $$
 E = 18{,}6 \times 1{,}60 \times 10^{-13} = 3{,}0 \times 10^{-12}\ \text{J}
 $$
 
-**6.** L’**énergie de liaison** $E_b$ est l’énergie qu’il faut fournir pour séparer totalement un noyau en ses protons et ses neutrons isolés. Elle correspond au défaut de masse multiplié par $c^2$ : $E_b = (Zm_p + Nm_n - m_{\text{noyau}})c^2$. L’énergie par nucléon $E_b/A$ croît avec $A$ jusqu’à un **maximum d’environ 8,8 MeV** vers $A \\approx 60$ (fer, nickel), puis diminue lentement : les noyaux les plus stables sont ceux qui se situent au sommet de la courbe.
+**6.** L’**énergie de liaison** $E_b$ est l’énergie qu’il faut fournir pour séparer totalement un noyau en ses protons et ses neutrons isolés. Elle correspond au défaut de masse multiplié par $c^2$ : $E_b = (Zm_p + Nm_n - m_{\text{noyau}})c^2$. L’énergie par nucléon $E_b/A$ croît avec $A$ jusqu’à un **maximum d’environ 8,8 MeV** vers $A \approx 60$ (fer, nickel), puis diminue lentement : les noyaux les plus stables sont ceux qui se situent au sommet de la courbe.
 
 **Partie C**
 

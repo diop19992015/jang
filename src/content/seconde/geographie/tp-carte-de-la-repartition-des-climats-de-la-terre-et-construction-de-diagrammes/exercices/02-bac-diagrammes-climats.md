@@ -1,9 +1,8 @@
 ---
-titre: "BAC — Carte des climats et diagrammes : analyse de documents"
+titre: "Sujet type BAC — Carte des climats et diagrammes : analyse de documents"
 description: Sujet d’examen — construction et lecture de diagramme ombrothermique et commentaire de carte.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Tableau → diagramme → type de climat : jamais sauter une étape.
   - Sur la carte : titre, légende, bandes de latitude, puis explication.
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** Tableau climatique de deux stations :
 

@@ -19,8 +19,8 @@ En quelle année les treize colonies britanniques déclarent-elles leur indépen
 Quelle est la principale cause de la rupture entre les colonies et l’Angleterre ?
 
 - [ ] L’interdiction d’immigrer en Amérique
-- [x] Des taxes imposées par Londres sans représentation des colonies au Parlement
 - [ ] La volonté des colons d’abolir l’esclavage
+- [x] Des taxes imposées par Londres sans représentation des colonies au Parlement
 - [ ] La conquête de la colonie par la France
 
 > Après 1763, l’Angleterre fait payer sa dette aux colonies ; les colons refusent le principe « **pas de taxe sans représentants** » : c’est le cœur du conflit.
@@ -30,8 +30,8 @@ Quelle est la principale cause de la rupture entre les colonies et l’Angleterr
 Quel pays apporte un soutien décisient aux colons américains ?
 
 - [ ] L’Espagne seule
-- [x] La France, notamment à partir de 1778
 - [ ] Le Portugal
+- [x] La France, notamment à partir de 1778
 - [ ] La Prusse
 
 > La **France** envoie argent, troupes et marine : sans elle, la victoire de **Yorktown (1781)** serait improbable — mais cette aide coûte cher et prépare la crise financière de 1789.
@@ -40,9 +40,9 @@ Quel pays apporte un soutien décisient aux colons américains ?
 
 Quelle est une limite de la révolution américaine ?
 
-- [x] L’esclavage est maintenu, jusqu’à son abolition en 1865
 - [ ] Le roi d’Angleterre reste au pouvoir aux États-Unis
 - [ ] La Constitution interdit l’élection des représentants
+- [x] L’esclavage est maintenu, jusqu’à son abolition en 1865
 - [ ] Les femmes obtiennent le droit de vote en 1776
 
 > Les principes de 1776 restent inappliqués pour de nombreux groupes : l’**esclavage** perdure (jusqu’en 1865), les **femmes** et les **Amérindiens** sont exclus.

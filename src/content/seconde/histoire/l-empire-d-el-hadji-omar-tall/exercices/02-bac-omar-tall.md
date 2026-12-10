@@ -1,9 +1,8 @@
 ---
-titre: "BAC — L’empire d’El Hadji Omar Tall, analyse de documents"
+titre: "Sujet type BAC — L’empire d’El Hadji Omar Tall, analyse de documents"
 description: Sujet d’examen — analyse de documents et dissertation sur la poussée islamique.
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Identifie la nature, l’auteur et la date de chaque document avant de le commenter.
   - Le mot-clé « jihad » doit être expliqué, pas seulement cité.
@@ -12,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Sujet d’examen — BAC, session 2023 (barème : 20 points)**
+**Sujet type BAC (barème : 20 points)**
 
 **Document A.** « Omar, après avoir vu la maison du Prophète, revint par la mer ; à son retour, il enseignait la doctrine nouvelle et les jeunes gens de tout le pays accouraient auprès de lui. » (D’après une chronique de l’Afrique de l’Ouest, XIXe siècle.)
 

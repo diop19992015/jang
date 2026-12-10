@@ -7,10 +7,10 @@ demo: false
 
 Quels sont les piliers de la « révolution verte » ?
 
-- [x] Semences améliorées, engrais, irrigation, mécanisation
 - [ ] Jachère, brûlis, transhumance, talités
 - [ ] Seulement l’exportation de produits tropicaux
 - [ ] La réduction de toutes les surfaces cultivées
+- [x] Semences améliorées, engrais, irrigation, mécanisation
 
 > La **révolution verte** combine **intrants** (semences, engrais), **eau** (irrigation) et **machines** pour élever fortement les rendements.
 

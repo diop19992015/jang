@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Taux, indice et analyse de la valeur ajoutée
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Sépare bien les calculs en valeur et les calculs en volume.
   - Utilise $k_{valeur} = k_{volume} \times k_{prix}$ comme contrôle.

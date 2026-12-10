@@ -19,8 +19,8 @@ Quelle phrase est correctement construite à la première conditionnelle ?
 « If I ______ time, I would travel around Senegal. » Quelle forme du verbe *have* convient ?
 
 - [ ] will have
-- [x] had
 - [ ] have
+- [x] had
 - [ ] would have
 
 > La deuxième conditionnelle (hypothèse irréelle au présent) utilise le **past simple** après *if* : *If I had time…* ; la conséquence prend *would travel*. *Would* ne va jamais après *if*.
@@ -41,8 +41,8 @@ Quelle phrase exprime un regret passé (3e conditionnelle) ?
 Que signifie « You will fail unless you revise » ?
 
 - [ ] Tu réussiras si tu révises.
-- [x] Tu rateras sauf si tu révises (= if you don’t revise).
 - [ ] Tu rateras même si tu révises.
+- [x] Tu rateras sauf si tu révises (= if you don’t revise).
 - [ ] Tu réussiras à moins que tu révises.
 
 > **Unless** = *if… not* : « sauf si ». *Unless you revise* = *if you don’t revise* → tu rateras sauf si tu révises. L’équivalence *unless = if… not* est un classique du BAC.

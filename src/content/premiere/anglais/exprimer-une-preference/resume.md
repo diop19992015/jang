@@ -26,7 +26,7 @@ $$
 \textbf{would rather} + \text{base verbale} \quad(\text{jamais } to + \text{infinitif})
 $$
 - *I **would rather** **wait*** ✔ · ✗ *would rather to wait*
-- *I**’d rather not** go out* (refus poli) · *Would you rather **stay** or **go** ?*
+- ***I’d rather not** go out* (refus poli) · *Would you rather **stay** or **go** ?*
 :::
 
 :::formule Les goûts + -ing

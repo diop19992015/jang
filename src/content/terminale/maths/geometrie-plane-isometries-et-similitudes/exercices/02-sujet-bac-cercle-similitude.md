@@ -2,7 +2,6 @@
 titre: Sujet type BAC — Angles dans un cercle et similitudes
 difficulte: 3
 type: bac
-annee: 2023
 indices:
   - Pour la partie A, utilise les angles inscrits soutenant le même arc [BC].
   - Pour la partie B, utilise la puissance du point A : AB × AC = AD × AE.

@@ -18,8 +18,8 @@ Quelle écriture représente correctement la dissolution de l’hydroxyde de sod
 
 Une solution contient plus d’ions $\mathrm{OH^-}$ que d’ions $\mathrm{H_3O^+}$. Que peut-on en conclure ?
 
-- [ ] C’est une solution acide
 - [x] C’est une solution basique : le bleu de tournesol y vire au vert puis au jaune
+- [ ] C’est une solution acide
 - [ ] C’est de l’eau pure
 - [ ] C’est une solution concentrée en $\mathrm{H_3O^+}$
 
@@ -31,8 +31,8 @@ On verse de la soude dans une solution de sulfate de cuivre $\mathrm{CuSO_4}$. Q
 
 - [ ] Solution reste bleue, aucune réaction : $\mathrm{CuSO_4 + NaOH}$ ne réagit pas
 - [ ] Dégagement de gaz, équation $\mathrm{Cu^{2+} + 2\,Na^+ \rightarrow CuNa_2}$
-- [x] Précipité **bleu** : $\mathrm{Cu^{2+}(aq) + 2\,OH^-(aq) \rightarrow Cu(OH)_2(s)}$
 - [ ] Précipité blanc : $\mathrm{Cu^{2+} + OH^- \rightarrow CuOH(s)}$
+- [x] Précipité **bleu** : $\mathrm{Cu^{2+}(aq) + 2\,OH^-(aq) \rightarrow Cu(OH)_2(s)}$
 
 > Les ions $\mathrm{OH^-}$ de la soude réagissent avec les ions cuivre : il se forme l’hydroxyde de cuivre $\mathrm{Cu(OH)_2}$, **insoluble**, qui précipite en **bleu**. Il faut **2** $\mathrm{OH^-}$ pour neutraliser la charge $+2$ du cuivre — l’écriture $\mathrm{CuOH}$ ignore la valence du métal.
 
@@ -41,8 +41,8 @@ On verse de la soude dans une solution de sulfate de cuivre $\mathrm{CuSO_4}$. Q
 Quels hydroxydes métalliques restent dissous dans l’eau ?
 
 - [ ] $\mathrm{Cu(OH)_2}$ et $\mathrm{Fe(OH)_3}$
-- [ ] $\mathrm{Al(OH)_3}$ et $\mathrm{Zn(OH)_2}$
 - [x] $\mathrm{NaOH}$ et $\mathrm{KOH}$ (hydroxydes des métaux alcalins)
+- [ ] $\mathrm{Al(OH)_3}$ et $\mathrm{Zn(OH)_2}$
 - [ ] Tous les hydroxydes métalliques sont insolubles
 
 > Seuls les hydroxydes des métaux **alcalins** ($\mathrm{Na^+}$, $\mathrm{K^+}$) et l’ammoniaque sont **solubles** : avec eux, pas de précipité. Tous les autres ($\mathrm{Cu(OH)_2}$ bleu, $\mathrm{Fe(OH)_3}$ brun, $\mathrm{Al(OH)_3}$ blanc…) forment un dépôt — c’est justement le test d’identification des ions métalliques.
