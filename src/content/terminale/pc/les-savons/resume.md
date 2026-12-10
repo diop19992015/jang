@@ -1,7 +1,7 @@
 ---
 titre: C3. Les savons
 accroche: Réaction de saponification · Action lavante d’un savon
-series: L
+series: L2
 ordre: 8
 duree: 50
 demo: false

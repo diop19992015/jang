@@ -1,7 +1,7 @@
 ---
 titre: Les ratios du commerce international
 accroche: Taux de couverture, degré d'ouverture, pénétration et termes de l'échange.
-series: L
+series: L2
 ordre: 9
 duree: 35
 demo: false

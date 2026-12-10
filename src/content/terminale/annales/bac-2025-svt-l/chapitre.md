@@ -6,7 +6,7 @@ duree: 240
 demo: false
 statut: publie
 partie: SVT
-series: L
+series: L2
 source: https://officedubac.sn/wp-content/uploads/2025/07/Sujet-SVT-L2-1er-groupe.pdf
 objectifs:
   - Décrire l'organisation de l'ovocyte II et le déroulement de la fécondation chez les Mammifères.

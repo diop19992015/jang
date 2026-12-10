@@ -1,7 +1,7 @@
 ---
 titre: P5. Aspect corpusculaire de la lumière ; dualité onde-corpuscule
 accroche: Effet photoélectrique · Le photon · Dualité onde-corpuscule
-series: L
+series: L2
 ordre: 5
 duree: 40
 demo: false

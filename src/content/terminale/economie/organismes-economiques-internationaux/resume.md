@@ -1,7 +1,7 @@
 ---
 titre: Organismes économiques internationaux
 accroche: FMI, Banque mondiale, OMC, organisations régionales et leurs rôles face aux crises.
-series: L
+series: L2
 ordre: 14
 duree: 40
 demo: false

@@ -1,7 +1,7 @@
 ---
 titre: La mesure de la consommation
 accroche: Niveau de vie et pouvoir d’achat · Budget type et coefficients budgétaires · Propensions moyenne et marginale à consommer
-series: L, S1, S2, S3, S4, S5
+series: L2
 ordre: 10
 duree: 20
 demo: false

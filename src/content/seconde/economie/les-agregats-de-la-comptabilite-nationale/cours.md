@@ -1,7 +1,7 @@
 ---
 titre: Les agrégats de la comptabilité nationale
 accroche: Prix du marché et coûts des facteurs · PIB, PNB, revenu national · PNB par habitant
-series: L, S1, S2, S3, S4, S5
+series: L2
 ordre: 8
 duree: 60
 demo: false

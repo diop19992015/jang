@@ -6,7 +6,7 @@ duree: 240
 demo: false
 statut: publie
 partie: Physique-Chimie
-series: L
+series: L2
 source: https://officedubac.sn/wp-content/uploads/2024/07/SCIENECES-PHYSIQUES-L2-1ER-GR-24.pdf
 objectifs:
   - Lire un texte de vulgarisation scientifique et en extraire définitions, avantages et inconvénients.

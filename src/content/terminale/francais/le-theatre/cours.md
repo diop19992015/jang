@@ -131,7 +131,7 @@ Le théâtre africain s’inscrit dans deux héritages : les **traditions orales
 
 **Bernard Dadié, *Monsieur Thôgô-Gnini*** : comédie ivoirienne (1958) qui se moque des airs de grandeur, de l’arrivisme et de ceux qui méprisent leur culture. Le théâtre de Dadié mêle proverbes, chants et personnages comiques issus de la société populaire.
 
-**Cheikh Aliou Ndao, *L’Exil d’Albouri*** : tragédie historique sénégalaise. Elle met en scène Ali Bur Ndiaye, damel du Cayor, arraché à son pouvoir et à son pays par la colonisation : l’**exil** y devient le sacrifice d’un chef qui accepte la défaite plutôt que la compromission, au service de la mémoire et de la résistance.
+**Cheikh Aliou Ndao, *L’Exil d’Albouri*** : tragédie historique sénégalaise. Elle met en scène Albouri Ndiaye, bourba (roi) du Djolof, qui choisit de quitter son royaume avec son peuple plutôt que de se soumettre à la conquête coloniale française (1890) : l’**exil** y devient le sacrifice d’un chef qui refuse la compromission, au service de la mémoire et de la résistance.
 
 :::remarque Ce qui distingue ces pièces
 Badian **tragédie**, N’Débéka et Dadié **comédie satirique**, Ndao **tragédie historique** : le théâtre africain utilise toute la gamme des genres pour penser le pouvoir, la tradition et la colonisation. Une comparaison avec une pièce française (Corneille, Sartre) fait toujours un excellent plan.

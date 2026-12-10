@@ -1,7 +1,7 @@
 ---
 titre: Les théories du sous-développement
 accroche: Cercle vicieux de Nurkse, étapes de Rostow et thèse des termes de l'échange.
-series: L
+series: L2
 ordre: 5
 duree: 35
 demo: false

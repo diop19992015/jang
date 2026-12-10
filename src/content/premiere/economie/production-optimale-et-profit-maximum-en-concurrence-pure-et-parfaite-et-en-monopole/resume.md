@@ -1,7 +1,7 @@
 ---
 titre: Production optimale et profit maximum en concurrence pure et parfaite et en monopole
 accroche: Prix d’équilibre · Production optimale · Profit maximum
-series: L, S1, S2, S3, S4, S5
+series: L2
 ordre: 8
 duree: 45
 demo: false

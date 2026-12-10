@@ -14,6 +14,7 @@ import {
 } from "lucide-react";
 import { useMemo } from "react";
 
+import { SerieAPreciser, SerieBac } from "@/components/dashboard/serie-bac";
 import { Counter } from "@/components/effects/reveal";
 import { useContent } from "@/components/providers/content-provider";
 import { useNotes } from "@/components/providers/notes-provider";
@@ -26,6 +27,7 @@ import { Badge, EmptyState, ProgressBar, Ring, Stat } from "@/components/ui/prim
 import { fr } from "@/lib/i18n/fr";
 import { chapitreHref, matiereHref } from "@/lib/routes";
 import { MATIERES_META, ORDRE_MATIERES, matiereAccent } from "@/lib/subjects";
+import { SERIE_LABELS } from "@/lib/types";
 import { cn, daysUntil, formatRelative, truncate } from "@/lib/utils";
 
 export function DashboardView() {
@@ -87,7 +89,7 @@ export function DashboardView() {
         <div>
           <p className="text-[0.7rem] font-semibold uppercase tracking-[0.18em] text-[var(--accent)]">
             {profile?.examen ?? "Révisions"} · {fr.niveaux[profile?.niveau ?? "terminale"]}
-            {profile?.serie ? ` ${profile.serie}` : ""}
+            {profile?.serie ? ` ${SERIE_LABELS[profile.serie]}` : ""}
           </p>
           <h1 className="mt-1.5 font-display text-[clamp(1.6rem,1.2rem+1.8vw,2.3rem)] font-semibold leading-tight text-ink">
             {fr.tableau.bonjour}
@@ -105,6 +107,8 @@ export function DashboardView() {
           </ButtonLink>
         </div>
       </section>
+
+      {profile && <SerieAPreciser profile={profile} />}
 
       <div className="grid grid-cols-1 gap-4 lg:grid-cols-[1.35fr_1fr]">
         {/* Compte à rebours + progression */}
@@ -290,6 +294,9 @@ export function DashboardView() {
           })}
         </div>
       </section>
+
+      {/* Épreuves du BAC de la série (séries littéraires) */}
+      {profile && <SerieBac profile={profile} />}
 
       {/* Notes récentes */}
       <section className="grid grid-cols-1 gap-4 lg:grid-cols-[1fr_0.8fr]">

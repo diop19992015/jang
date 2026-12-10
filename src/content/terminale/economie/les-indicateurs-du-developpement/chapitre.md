@@ -1,7 +1,7 @@
 ---
 titre: Les indicateurs du développement
 accroche: Indicateurs économiques, sociaux et composites (IDH, IPH) pour mesurer le développement.
-series: L
+series: L2
 ordre: 6
 duree: 40
 demo: false

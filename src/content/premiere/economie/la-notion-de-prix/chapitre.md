@@ -1,7 +1,7 @@
 ---
 titre: La notion de prix
 accroche: Programme officiel — Chapitre 1 — Prix et marché.
-series: L, S1, S2, S3, S4, S5
+series: L2
 ordre: 2
 duree: 45
 demo: false

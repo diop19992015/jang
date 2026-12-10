@@ -11,6 +11,7 @@ import { Badge, Chip, EmptyState } from "@/components/ui/primitives";
 import { fr } from "@/lib/i18n/fr";
 import { chapitreHref } from "@/lib/routes";
 import { MATIERES_META, ORDRE_MATIERES, matiereAccent, matieresDuNiveau } from "@/lib/subjects";
+import { SERIE_LABELS } from "@/lib/types";
 import { cn } from "@/lib/utils";
 import type { MatiereId } from "@/lib/types";
 
@@ -48,7 +49,7 @@ export function CoursesView() {
   return (
     <div className="space-y-5">
       <PageHeader
-        eyebrow={profile ? `${fr.niveaux[profile.niveau]}${profile.serie ? ` · ${profile.serie}` : ""}` : undefined}
+        eyebrow={profile ? `${fr.niveaux[profile.niveau]}${profile.serie ? ` · ${SERIE_LABELS[profile.serie]}` : ""}` : undefined}
         title={fr.cours.title}
         description={fr.cours.subtitle}
         breadcrumb={[{ label: fr.nav.tableau, href: "/tableau-de-bord" }, { label: fr.nav.cours }]}

@@ -8,6 +8,7 @@ import type { ReactNode } from "react";
 import "katex/contrib/mhchem";
 
 import { slugify } from "@/lib/markdown/sections";
+import { rehypeSensEcriture } from "@/lib/markdown/sens-ecriture";
 import { remarkStackFormulas } from "@/lib/markdown/stack-formulas";
 import { cn } from "@/lib/utils";
 
@@ -94,7 +95,7 @@ export function Markdown({
 
   const plugins: Pick<Options, "remarkPlugins" | "rehypePlugins"> = {
     remarkPlugins: [remarkGfm, remarkMath, remarkStackFormulas],
-    rehypePlugins: [[rehypeKatex, { strict: false, trust: false, throwOnError: false }]],
+    rehypePlugins: [[rehypeKatex, { strict: false, trust: false, throwOnError: false }], rehypeSensEcriture],
   };
 
   if (inline) {

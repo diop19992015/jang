@@ -1,7 +1,7 @@
 ---
 titre: Étude préliminaire d’un tableau statistique
 accroche: Vocabulaire statistique de base · Construire un tableau · Lire le titre, la source et les chiffres · Classer les informations en plan
-series: L, S1, S2, S3, S4, S5
+series: L2
 ordre: 9
 duree: 80
 demo: false

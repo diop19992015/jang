@@ -7,7 +7,7 @@ import { createChapitreAction } from "@/app/admin/actions";
 import { Button } from "@/components/ui/button";
 import { fr } from "@/lib/i18n/fr";
 import { MATIERES_META, ORDRE_MATIERES } from "@/lib/subjects";
-import { NIVEAU_LABELS, NIVEAUX, SERIES, niveauADesSeries } from "@/lib/types";
+import { SERIE_LABELS, NIVEAU_LABELS, NIVEAUX, SERIES, niveauADesSeries } from "@/lib/types";
 import { useState } from "react";
 
 export function NewChapterForm() {
@@ -99,7 +99,7 @@ export function NewChapterForm() {
                   className="inline-flex items-center gap-1.5 text-[0.78rem] text-ink-soft"
                 >
                   <input type="checkbox" name="series" value={serie} defaultChecked />
-                  {serie}
+                  {SERIE_LABELS[serie]}
                 </label>
               ))}
             </div>

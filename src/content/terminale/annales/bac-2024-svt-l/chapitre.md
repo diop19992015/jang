@@ -6,7 +6,7 @@ duree: 240
 demo: false
 statut: publie
 partie: SVT
-series: L
+series: L2
 source: https://officedubac.sn/wp-content/uploads/2024/07/SVT-L2-1ER-GR.pdf
 objectifs:
   - Décrire les deux fonctions du testicule et expliquer la régulation du taux de testostérone par rétrocontrôle négatif.

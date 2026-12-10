@@ -17,24 +17,26 @@ import { Button } from "@/components/ui/button";
 import { GlassCard } from "@/components/ui/glass-card";
 import { fr } from "@/lib/i18n/fr";
 import { cn } from "@/lib/utils";
+import { SERIE_DETAIL } from "@/lib/series";
 import {
   NIVEAU_LABELS,
   SERIES,
+  SERIES_L,
   examenDuNiveau,
   niveauADesSeries,
+  serieDuProfil,
   type NiveauId,
   type SerieId,
 } from "@/lib/types";
 
-/** Courte présentation de chaque série, pour l'étape « série ». */
-const SERIE_DETAIL: Record<SerieId, string> = {
-  L: "Lettres : français renforcé, philosophie, langues.",
-  S1: "Maths renforcées, physique-chimie et SVT.",
-  S2: "Sciences expérimentales : SVT dominante.",
-  S3: "Maths et physique-chimie en équilibre.",
-  S4: "Voie technique : maths appliquées et physique.",
-  S5: "Voie technique : organisation des données et gestion.",
-};
+/** Séries proposées, regroupées : littéraires puis scientifiques et techniques. */
+const GROUPES_SERIES: { titre: string; series: readonly SerieId[] }[] = [
+  { titre: fr.commencer.seriesLitteraires, series: SERIES_L },
+  {
+    titre: fr.commencer.seriesScientifiques,
+    series: SERIES.filter((serie) => !(SERIES_L as readonly string[]).includes(serie)),
+  },
+];
 
 const NIVEAU_OPTIONS: {
   id: NiveauId;
@@ -85,7 +87,7 @@ export function OnboardingFlow({
     (profile?.niveau ?? (initialNiveau as NiveauId) ?? "terminale") as NiveauId,
   );
   const [serie, setSerie] = useState<SerieId | null>(
-    (profile?.serie ?? (initialSerie as SerieId) ?? "S1") as SerieId | null,
+    profile?.serie ?? serieDuProfil(initialSerie) ?? "S1",
   );
   const [objectif, setObjectif] = useState(profile?.objectif ?? "");
   const [dateExamen, setDateExamen] = useState(profile?.dateExamen ?? "");
@@ -122,6 +124,7 @@ export function OnboardingFlow({
       prenom: prenom.trim(),
       niveau,
       serie: aUneSerie ? serie : null,
+      serieAPreciser: false,
       dateExamen: dateExamen || null,
       examen,
       objectif: objectif.trim() || null,
@@ -248,8 +251,13 @@ export function OnboardingFlow({
                 {fr.commencer.serie}
               </h2>
               <p className="mt-1 text-[0.78rem] text-ink-muted">{fr.commencer.serieAide}</p>
-              <div className="mt-4 grid gap-2 sm:grid-cols-3">
-                {SERIES.map((option) => (
+              {GROUPES_SERIES.map((groupe) => (
+              <div key={groupe.titre} className="mt-4">
+              <p className="mb-2 text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-ink-muted">
+                {groupe.titre}
+              </p>
+              <div className="grid gap-2 sm:grid-cols-3">
+                {groupe.series.map((option) => (
                   <button
                     key={option}
                     type="button"
@@ -271,6 +279,8 @@ export function OnboardingFlow({
                   </button>
                 ))}
               </div>
+              </div>
+              ))}
 
               <label className="mt-5 block">
                 <span className="mb-1.5 block text-[0.76rem] font-medium text-ink-soft">

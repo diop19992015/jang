@@ -1,7 +1,7 @@
 ---
 titre: Lois statistiques de la transmission des caractères héréditaires
 accroche: Monohybridisme · Dihybridisme · Interprétation chromosomique · Cartes factorielles
-series: S2, S4, S5, S1, S3, L
+series: S2, S4, S5, S1, S3
 ordre: 28
 duree: 80
 demo: false

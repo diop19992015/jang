@@ -1,7 +1,7 @@
 ---
 titre: La répartition de la population active
 accroche: Secteurs primaire, secondaire et tertiaire · Secteur moderne et secteur informel
-series: L, S1, S2, S3, S4, S5
+series: L2
 ordre: 12
 duree: 20
 demo: false

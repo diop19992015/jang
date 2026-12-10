@@ -6,7 +6,7 @@ duree: 240
 demo: false
 statut: publie
 partie: Physique-Chimie
-series: L
+series: L2
 source: https://officedubac.sn/wp-content/uploads/2025/07/SPCH-L2-1er-gr-2025.pdf
 objectifs:
   - Lire un texte sur l'estérification et en extraire définitions, inconvénients et avantages.

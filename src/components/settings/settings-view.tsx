@@ -32,7 +32,8 @@ import { Button } from "@/components/ui/button";
 import { GlassCard } from "@/components/ui/glass-card";
 import { Badge } from "@/components/ui/primitives";
 import { fr } from "@/lib/i18n/fr";
-import { NIVEAUX, SERIES, niveauADesSeries, type NiveauId, type SerieId } from "@/lib/types";
+import { SERIE_DETAIL } from "@/lib/series";
+import { SERIE_LABELS, NIVEAUX, SERIES, estSerieL, niveauADesSeries, type NiveauId, type SerieId } from "@/lib/types";
 import { cn } from "@/lib/utils";
 
 interface BeforeInstallPromptEvent extends Event {
@@ -150,6 +151,7 @@ export function SettingsView() {
       prenom: prenom.trim(),
       niveau,
       serie: niveauADesSeries(niveau) ? serie : null,
+      serieAPreciser: false,
       dateExamen: dateExamen || null,
       objectif: objectif.trim() || null,
     });
@@ -207,7 +209,7 @@ export function SettingsView() {
   return (
     <div className="space-y-5">
       <PageHeader
-        eyebrow={profile ? `${fr.niveaux[profile.niveau]}${profile.serie ? ` · ${profile.serie}` : ""}` : undefined}
+        eyebrow={profile ? `${fr.niveaux[profile.niveau]}${profile.serie ? ` · ${SERIE_LABELS[profile.serie]}` : ""}` : undefined}
         title={fr.reglages.title}
         description={fr.reglages.subtitle}
         breadcrumb={[{ label: fr.nav.tableau, href: "/tableau-de-bord" }, { label: fr.nav.reglages }]}
@@ -368,12 +370,26 @@ export function SettingsView() {
                   className="input py-1.5 text-[0.8rem] disabled:opacity-50"
                 >
                   <option value="">{fr.series.aucune}</option>
-                  {SERIES.map((option) => (
-                    <option key={option} value={option}>
-                      {fr.series[option]}
-                    </option>
-                  ))}
+                  <optgroup label={fr.commencer.seriesLitteraires}>
+                    {SERIES.filter((option) => estSerieL(option)).map((option) => (
+                      <option key={option} value={option}>
+                        {fr.series[option]}
+                      </option>
+                    ))}
+                  </optgroup>
+                  <optgroup label={fr.commencer.seriesScientifiques}>
+                    {SERIES.filter((option) => !estSerieL(option)).map((option) => (
+                      <option key={option} value={option}>
+                        {fr.series[option]}
+                      </option>
+                    ))}
+                  </optgroup>
                 </select>
+                {serie && (
+                  <span className="mt-1 block text-[0.7rem] leading-relaxed text-ink-muted">
+                    {SERIE_DETAIL[serie]}
+                  </span>
+                )}
               </label>
             </div>
 

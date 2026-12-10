@@ -1,7 +1,7 @@
 ---
 titre: Les conceptions du rôle de l’État
 accroche: État-gendarme, État-providence et État d’une classe : trois visions qui déterminent l’action économique de l’État.
-series: L
+series: L2
 ordre: 18
 duree: 30
 demo: false

@@ -1,7 +1,7 @@
 ---
 titre: Génétique et transmission des caractères
 accroche: Lois de Mendel, brassage génétique, croisements tests et hérédité humaine liée au sexe.
-series: L, S1, S2, S3, S4, S5
+series: S1, S2, S3, S4, S5
 ordre: 1
 duree: 50
 coefficient: 4

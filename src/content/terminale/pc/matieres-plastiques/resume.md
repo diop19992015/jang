@@ -1,7 +1,7 @@
 ---
 titre: C1. Matières plastiques
 accroche: Polymérisation · Degré de polymérisation · Plastiques et déchets
-series: L
+series: L2
 ordre: 6
 duree: 50
 demo: false

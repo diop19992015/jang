@@ -1,7 +1,7 @@
 ---
 titre: La division cellulaire et les chromosomes
 accroche: Étapes de la mitose · Cycle cellulaire · Formule chromosomique · Anomalies chromosomiques
-series: L, S1, S3
+series: L2, S1, S3
 ordre: 5
 duree: 60
 demo: false

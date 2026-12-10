@@ -1,7 +1,7 @@
 ---
 titre: Mouvements internationaux de capitaux
 accroche: Investissement direct étranger, prêts, IDE, IED et effets sur les pays en développement.
-series: L
+series: L2
 ordre: 13
 duree: 35
 demo: false

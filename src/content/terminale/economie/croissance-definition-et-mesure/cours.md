@@ -1,7 +1,7 @@
 ---
 titre: Définition et mesure de la croissance
 accroche: Sens strict et large de la croissance, phases du cycle économique et calcul des taux de croissance.
-series: L
+series: L2
 ordre: 1
 duree: 35
 demo: false

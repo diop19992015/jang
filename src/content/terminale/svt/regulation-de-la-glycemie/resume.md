@@ -1,7 +1,7 @@
 ---
 titre: Régulation de la glycémie
 accroche: Valeur moyenne de la glycémie · Systèmes hypoglycémiant et hyperglycémiant · Régulation nerveuse · Le diabète
-series: S2, S4, S5, S1, S3, L
+series: S2, S4, S5, S1, S3, L2
 ordre: 16
 duree: 40
 demo: false

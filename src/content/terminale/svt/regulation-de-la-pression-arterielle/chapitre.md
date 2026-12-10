@@ -1,7 +1,7 @@
 ---
 titre: Régulation de la pression artérielle
 accroche: "Tissu cardiaque et activité du cœur · Pression artérielle : variations et régulation · L’hypertension artérielle"
-series: S1, S3, L
+series: S1, S3, L2
 ordre: 40
 duree: 60
 demo: false

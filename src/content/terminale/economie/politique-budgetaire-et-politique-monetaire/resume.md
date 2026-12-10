@@ -1,7 +1,7 @@
 ---
 titre: Politique budgétaire et politique monétaire
 accroche: Deux politiques, deux instruments, un même objectif : stabiliser et développer l’économie — relance ou austérité, taux directeur ou dépenses.
-series: L
+series: L2
 ordre: 20
 duree: 35
 demo: false

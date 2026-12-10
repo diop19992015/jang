@@ -1,7 +1,7 @@
 ---
 titre: P1. Production, transport, utilisation de l’énergie électrique
 accroche: Alternateur et transformateur · Lignes haute tension et pertes en ligne · Installation domestique, facturation, dangers · Les centrales électriques
-series: L
+series: L2
 ordre: 1
 duree: 50
 demo: false

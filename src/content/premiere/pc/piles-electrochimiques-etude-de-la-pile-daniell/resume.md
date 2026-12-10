@@ -1,7 +1,7 @@
 ---
 titre: "C6. Piles électrochimiques : étude de la pile Daniell"
 accroche: Demi-piles et pont salin · Polarité et force électromotrice · Piles usuelles
-series: L
+series: L2
 ordre: 11
 duree: 40
 demo: false

@@ -17,7 +17,7 @@ import {
   removeStorage,
   writeStorage,
 } from "@/lib/storage";
-import { examenDuNiveau, type Profile } from "@/lib/types";
+import { examenDuNiveau, serieDuProfil, type Profile } from "@/lib/types";
 
 interface ProfileContextValue {
   profile: Profile | null;
@@ -64,6 +64,17 @@ function isValidProfile(value: unknown): value is Profile {
   );
 }
 
+/**
+ * Anciens profils : la série unique « L » devient L2 (aucun chapitre perdu)
+ * et l'élève est invité à préciser sa série littéraire.
+ */
+export function migrerSerie(profile: Profile): Profile {
+  const brute: unknown = profile.serie;
+  const serie = serieDuProfil(brute);
+  if (serie === brute) return profile;
+  return { ...profile, serie, serieAPreciser: brute === "L" ? true : profile.serieAPreciser };
+}
+
 export function ProfileProvider({ children }: { children: ReactNode }) {
   const [profile, setProfile] = useState<Profile | null>(null);
   const [ready, setReady] = useState(false);
@@ -71,7 +82,10 @@ export function ProfileProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     const load = () => {
       const stored = readStorage<unknown>(STORAGE_KEYS.profile, null);
-      if (isValidProfile(stored)) setProfile(stored);
+      if (!isValidProfile(stored)) return;
+      const migre = migrerSerie(stored);
+      if (migre !== stored) writeStorage(STORAGE_KEYS.profile, migre);
+      setProfile(migre);
     };
     const timer = window.setTimeout(() => {
       load();

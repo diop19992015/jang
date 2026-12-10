@@ -1,7 +1,7 @@
 ---
 titre: Les difficultés de l’intégration en Afrique
 accroche: Échanges intra-africains faibles, organisations qui se chevauchent, mono-exportations et barrières non tarifaires freinent l’intégration.
-series: L
+series: L2
 ordre: 17
 duree: 30
 demo: false

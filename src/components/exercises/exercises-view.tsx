@@ -17,6 +17,7 @@ import { MATIERES_META, ORDRE_MATIERES, matieresDuNiveau } from "@/lib/subjects"
 import { cn } from "@/lib/utils";
 import {
   DIFFICULTES,
+  SERIE_LABELS,
   EXERCICE_TYPES,
   MATIERES,
   type Difficulte,
@@ -147,7 +148,7 @@ export function ExercisesView({
       <PageHeader
         eyebrow={
           profile
-            ? `${fr.niveaux[profile.niveau]}${profile.serie ? ` · ${profile.serie}` : ""}`
+            ? `${fr.niveaux[profile.niveau]}${profile.serie ? ` · ${SERIE_LABELS[profile.serie]}` : ""}`
             : undefined
         }
         title={fr.exercices.title}

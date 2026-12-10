@@ -1,7 +1,7 @@
 ---
 titre: La mesure de l’investissement
 accroche: Taux d’investissement moyen et marginal · Efficacité marginale
-series: L, S1, S2, S3, S4, S5
+series: L2
 ordre: 18
 duree: 20
 demo: false

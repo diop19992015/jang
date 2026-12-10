@@ -1,7 +1,7 @@
 ---
 titre: L’offre
 accroche: Barème et courbe d’offre · Loi de l’offre
-series: L, S1, S2, S3, S4, S5
+series: L2
 ordre: 4
 duree: 20
 demo: false

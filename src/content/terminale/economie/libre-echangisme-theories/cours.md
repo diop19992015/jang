@@ -1,7 +1,7 @@
 ---
 titre: Libre-échange : les théories
 accroche: Avantages absolus de Smith, avantages comparatifs de Ricardo et théorie HOS.
-series: L
+series: L2
 ordre: 11
 duree: 35
 demo: false

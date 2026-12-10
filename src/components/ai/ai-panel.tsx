@@ -37,7 +37,7 @@ import { SidePanel } from "@/components/ui/modal";
 import { fr } from "@/lib/i18n/fr";
 import { cn, formatRelative, uid } from "@/lib/utils";
 import type { AiMode, MatiereId, NiveauId, SerieId } from "@/lib/types";
-import { NIVEAUX, SERIES } from "@/lib/types";
+import { SERIE_LABELS, NIVEAUX, SERIES } from "@/lib/types";
 import { matieresDuNiveau } from "@/lib/subjects";
 
 const MODES: { id: AiMode; label: string; icon: typeof Sparkles }[] = [
@@ -235,7 +235,7 @@ export function AiPanel() {
     (chapitre) => chapitre.id === context.chapitreId,
   );
 
-  const contexteLabel = `${fr.niveaux[context.niveau]}${context.serie ? ` · ${context.serie}` : ""}${
+  const contexteLabel = `${fr.niveaux[context.niveau]}${context.serie ? ` · ${SERIE_LABELS[context.serie]}` : ""}${
     dernierChapitre ? ` · ${dernierChapitre.titre}` : ""
   }`;
 

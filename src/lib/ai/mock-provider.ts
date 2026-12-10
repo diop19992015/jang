@@ -1,6 +1,6 @@
 import { mockAnswer, type ChatRequest } from "@/lib/ai/chat";
 import type { AiProvider, AiProviderRequest } from "@/lib/ai/provider";
-import { MATIERES, SERIES, type MatiereId, type SerieId } from "@/lib/types";
+import { MATIERES, lireSeries, type MatiereId, type SerieId } from "@/lib/types";
 
 /** Motif reconnaissable dans le libellé de matière envoyé par la route. */
 const MATIERE_MOTS: Record<MatiereId, string> = {
@@ -13,6 +13,11 @@ const MATIERE_MOTS: Record<MatiereId, string> = {
   anglais: "anglais",
   philosophie: "philosophie",
   economie: "économie",
+  latin: "latin",
+  grec: "grec",
+  arabe: "arabe",
+  civilisation: "civilisation",
+  espagnol: "espagnol",
   annales: "annales",
 };
 
@@ -69,12 +74,12 @@ function toChatRequest(request: AiProviderRequest): ChatRequest {
 
   const chapitreMatch = /chapitre\s*:\s*«\s*([^»]+)\s*»/i.exec(contextePart);
   const niveauMatch = /niveau\s*:\s*(3ème|2nde|1ère|Terminale)/i.exec(contextePart);
-  const serieMatch = /série\s+(L|S1|S2|S3|S4|S5)\b/i.exec(contextePart);
+  const serieMatch = /série\s+(L1a|L1b|L['’]1|L2|LA|S1|S2|S3|S4|S5)(?![\w'’])/i.exec(contextePart);
   const matiereMatch = /matière\s*:\s*([^\n]+)/i.exec(contextePart);
 
   const niveau = (niveauMatch?.[1] ?? "Terminale").toLowerCase();
   const matiereRaw = (matiereMatch?.[1] ?? "").toLowerCase();
-  const serie = serieMatch?.[1]?.toUpperCase() as SerieId | undefined;
+  const serie: SerieId | undefined = serieMatch ? lireSeries(serieMatch[1])[0] : undefined;
 
   return {
     messages,
@@ -87,7 +92,7 @@ function toChatRequest(request: AiProviderRequest): ChatRequest {
           : niveau.startsWith("1")
             ? "premiere"
             : "terminale",
-      serie: serie && (SERIES as readonly string[]).includes(serie) ? serie : null,
+      serie: serie ?? null,
       matiere:
         (MATIERES as readonly MatiereId[]).find((id) =>
           matiereRaw.includes(MATIERE_MOTS[id]),

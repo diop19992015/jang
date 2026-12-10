@@ -1,7 +1,7 @@
 ---
 titre: "P2. Énergie nucléaire : réactions spontanées, fusion et fission"
 accroche: Radioactivité et période · Défaut de masse, énergie libérée · Fission et fusion
-series: L
+series: L2
 ordre: 2
 duree: 40
 demo: false

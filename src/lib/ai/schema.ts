@@ -46,7 +46,8 @@ export const chatRequestSchema = z.object({
   contexte: z
     .object({
       niveau: z.enum(NIVEAUX),
-      serie: z.enum(SERIES).nullish(),
+      // Ancienne série unique « L » (pages ouvertes avant la mise à jour) : L2.
+      serie: z.preprocess((value) => (value === "L" ? "L2" : value), z.enum(SERIES).nullish()),
       matiere: z.enum(MATIERES).nullish(),
     })
     .nullish(),

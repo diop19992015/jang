@@ -1,7 +1,7 @@
 ---
 titre: Organisation de la moelle épinière
 accroche: Localisation et protection de la moelle épinière · Anatomie externe de la moelle épinière
-series: S2, S4, S5, S1, S3, L
+series: S2, S4, S5, S1, S3, L2
 ordre: 2
 duree: 40
 demo: false

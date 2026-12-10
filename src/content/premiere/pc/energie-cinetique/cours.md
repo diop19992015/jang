@@ -1,7 +1,7 @@
 ---
 titre: P3. Énergie cinétique
 accroche: Translation et rotation · Moment d’inertie · Théorème de l’énergie cinétique
-series: L, S1, S2, S3, S4, S5
+series: L2, S1, S2, S3, S4, S5
 ordre: 3
 duree: 40
 demo: false

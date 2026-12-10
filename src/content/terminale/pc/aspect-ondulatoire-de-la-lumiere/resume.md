@@ -1,7 +1,7 @@
 ---
 titre: P4. Aspect ondulatoire de la lumière
 accroche: Diffraction · Interférences lumineuses
-series: L
+series: L2
 ordre: 4
 duree: 40
 demo: false

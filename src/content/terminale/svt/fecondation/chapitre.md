@@ -1,7 +1,7 @@
 ---
 titre: Fécondation
 accroche: Déroulement de la fécondation · Monospermie
-series: S1, S3, L
+series: S1, S3, L2
 ordre: 46
 duree: 20
 demo: false

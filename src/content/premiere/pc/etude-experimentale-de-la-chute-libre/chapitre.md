@@ -1,7 +1,7 @@
 ---
 titre: P1. Étude expérimentale de la chute libre
 accroche: Lois de la chute libre · Équations horaires · Relation v² = 2gz
-series: L
+series: L2
 ordre: 1
 duree: 40
 demo: false

@@ -1,7 +1,7 @@
 ---
 titre: Régulation du fonctionnement des appareils reproducteurs
 accroche: Fonctions des testicules et des ovaires · Régulation chez l’homme · Régulation chez la femme
-series: S2, S4, S5, S1, S3, L
+series: S2, S4, S5, S1, S3, L2
 ordre: 23
 duree: 20
 demo: false

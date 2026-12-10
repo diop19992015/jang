@@ -7,6 +7,7 @@ import {
   NIVEAUX,
   SERIES,
   chapterKey,
+  lireSeries,
   type ChapterMeta,
   type Chapitre,
   type ContentIndex,
@@ -74,10 +75,9 @@ function listDirectories(dir: string): string[] {
 function normalizeSeries(value: unknown, niveau: NiveauId): SerieId[] {
   if (niveau === "3eme") return [];
   const raw = Array.isArray(value) ? value : typeof value === "string" ? value.split(/[,;]/) : [];
-  const series = raw
-    .map((item) => String(item).trim())
-    .filter((item): item is SerieId => (SERIES as readonly string[]).includes(item));
-  return Array.from(new Set(series));
+  const series = raw.flatMap((item) => lireSeries(String(item)));
+  // Ordre stable (celui de SERIES), quel que soit l'ordre d'écriture.
+  return SERIES.filter((serie) => series.includes(serie));
 }
 
 function normalizeDifficulte(value: unknown): Difficulte {

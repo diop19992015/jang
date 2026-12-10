@@ -30,7 +30,7 @@ import {
 import { DirectiveBlocks } from "@/components/markdown/directives";
 import { Button } from "@/components/ui/button";
 import { fr } from "@/lib/i18n/fr";
-import { SERIES, type SerieId } from "@/lib/types";
+import { SERIE_LABELS, SERIES, type SerieId } from "@/lib/types";
 import { cn } from "@/lib/utils";
 
 export interface EditorFile {
@@ -473,7 +473,7 @@ export function ChapterEditor({
                       })
                     }
                   />
-                  {serie}
+                  {SERIE_LABELS[serie]}
                 </label>
               ))}
             </div>

@@ -13,12 +13,54 @@ export type NiveauId = (typeof NIVEAUX)[number];
 /**
  * Séries du cursus sénégalais.
  *
- * `L` regroupe les séries littéraires (L1a, L1b, L'1, L2, LA) ; les séries
- * scientifiques et techniques sont conservées une par une car les programmes
- * de mathématiques, de physique-chimie et de SVT diffèrent entre elles.
+ * Les séries littéraires sont distinctes car leurs matières diffèrent
+ * (épreuves du BAC, Office du bac) :
+ * - L1a : grec, latin ou arabe classique ; pas de sciences ni d'économie ;
+ * - L1b : latin ou arabe classique, LV2 ;
+ * - L'1 (identifiant `Lp1`) : langues vivantes renforcées (LV1 et LV2) ;
+ * - L2  : histoire-géographie dominante, sciences de la nature
+ *         (physique-chimie ou SVT) et LV2 ou économie ;
+ * - LA  : franco-arabe (langue et littérature arabes, civilisation
+ *         arabo-islamique ; français en LV1, anglais en LV2).
+ * Les mathématiques (épreuve commune), le français, la philosophie et
+ * l'histoire-géographie suivent le même programme dans toutes les séries L.
+ * Les séries scientifiques et techniques sont distinctes car leurs programmes
+ * de mathématiques, de physique-chimie et de SVT diffèrent.
  */
-export const SERIES = ["L", "S1", "S2", "S3", "S4", "S5"] as const;
+export const SERIES = ["L1a", "L1b", "Lp1", "L2", "LA", "S1", "S2", "S3", "S4", "S5"] as const;
 export type SerieId = (typeof SERIES)[number];
+
+/** Séries littéraires. */
+export const SERIES_L = ["L1a", "L1b", "Lp1", "L2", "LA"] as const satisfies readonly SerieId[];
+
+export function estSerieL(serie: SerieId | null | undefined): boolean {
+  return !!serie && (SERIES_L as readonly string[]).includes(serie);
+}
+
+/**
+ * Lit une série écrite dans le contenu ou l'administration.
+ * `L` (ancienne série unique) vaut toutes les séries littéraires ;
+ * `L'1` s'écrit aussi `L’1` ou `Lp1` ; `L1` vaut L1a et L1b.
+ */
+export function lireSeries(value: string): SerieId[] {
+  const brut = value.trim().replace(/^L['’]1$/i, "Lp1");
+  if (brut === "L") return [...SERIES_L];
+  if (brut === "L1") return ["L1a", "L1b"];
+  const exact = SERIES.find((serie) => serie.toLowerCase() === brut.toLowerCase());
+  return exact ? [exact] : [];
+}
+
+/**
+ * Série d'un profil enregistré. L'ancienne série unique `L` devient `L2` :
+ * c'est la série L qui voit le plus de chapitres, donc l'élève ne perd rien ;
+ * il est invité à préciser sa série.
+ */
+export function serieDuProfil(value: unknown): SerieId | null {
+  if (value === "L") return "L2";
+  return typeof value === "string" && (SERIES as readonly string[]).includes(value)
+    ? (value as SerieId)
+    : null;
+}
 
 /**
  * Matières du cursus officiel sénégalais, de la 3ème à la Terminale.
@@ -34,6 +76,11 @@ export const MATIERES = [
   "anglais",
   "philosophie",
   "economie",
+  "latin",
+  "grec",
+  "arabe",
+  "civilisation",
+  "espagnol",
   "annales",
 ] as const;
 export type MatiereId = (typeof MATIERES)[number];
@@ -56,7 +103,11 @@ export const NIVEAU_LABELS: Record<NiveauId, string> = {
 };
 
 export const SERIE_LABELS: Record<SerieId, string> = {
-  L: "L",
+  L1a: "L1a",
+  L1b: "L1b",
+  Lp1: "L'1",
+  L2: "L2",
+  LA: "LA",
   S1: "S1",
   S2: "S2",
   S3: "S3",
@@ -74,6 +125,11 @@ export const MATIERE_LABELS: Record<MatiereId, string> = {
   anglais: "Anglais",
   philosophie: "Philosophie",
   economie: "Économie",
+  latin: "Latin",
+  grec: "Grec ancien",
+  arabe: "Arabe",
+  civilisation: "Civilisation arabo-islamique",
+  espagnol: "Espagnol",
   annales: "Annales",
 };
 
@@ -100,6 +156,12 @@ export const MATIERES_DU_NIVEAU: Record<NiveauId, MatiereId[]> = {
     "geographie",
     "economie",
     "anglais",
+    // Matières propres aux séries littéraires (L1a, L1b, L'1, L2, LA).
+    "latin",
+    "grec",
+    "arabe",
+    "civilisation",
+    "espagnol",
     // Pas de philosophie : son passage en Première est suspendu (programme officiel,
     // note de 2006) ; la matière s'enseigne en Terminale. Les chapitres de Première
     // restent en brouillon dans src/content/premiere/philosophie.
@@ -114,6 +176,11 @@ export const MATIERES_DU_NIVEAU: Record<NiveauId, MatiereId[]> = {
     "economie",
     "anglais",
     "philosophie",
+    "latin",
+    "grec",
+    "arabe",
+    "civilisation",
+    "espagnol",
     "pc",
     "svt",
     "annales",
@@ -224,6 +291,8 @@ export interface Profile {
   prenom: string;
   niveau: NiveauId;
   serie: SerieId | null;
+  /** Ancienne série « L » convertie : l'élève doit préciser sa série L. */
+  serieAPreciser?: boolean;
   dateExamen: string | null;
   examen: "BAC" | "BFEM" | null;
   objectif: string | null;

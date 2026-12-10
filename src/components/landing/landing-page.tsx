@@ -73,7 +73,7 @@ const LEVELS: {
   },
   {
     niveau: "terminale" as const,
-    serie: "L",
+    serie: "L2",
     label: `${fr.niveaux.terminale} L`,
     exam: "BAC",
     description:

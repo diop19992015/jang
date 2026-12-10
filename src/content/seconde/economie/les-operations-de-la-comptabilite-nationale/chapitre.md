@@ -1,7 +1,7 @@
 ---
 titre: Les opérations de la comptabilité nationale
 accroche: Opérations sur biens et services · Opérations de répartition · Opérations financières
-series: L, S1, S2, S3, S4, S5
+series: L2
 ordre: 7
 duree: 20
 demo: false

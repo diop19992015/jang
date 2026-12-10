@@ -1,7 +1,7 @@
 ---
 titre: Réponse immunitaire
 accroche: Réponse non spécifique · Immunité à médiation humorale · Immunité à médiation cellulaire
-series: S2, S4, S5, S1, S3, L
+series: S2, S4, S5, S1, S3, L2
 ordre: 18
 duree: 20
 demo: false

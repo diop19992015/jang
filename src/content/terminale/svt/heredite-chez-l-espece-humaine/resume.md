@@ -1,7 +1,7 @@
 ---
 titre: Hérédité chez l’espèce humaine
 accroche: Arbre généalogique · Hérédité autosomale (albinisme, groupes sanguins) · Hérédité liée au sexe (hémophilie, daltonisme) · Anomalies et bioéthique
-series: S2, S4, S5, S1, S3, L
+series: S2, S4, S5, S1, S3, L2
 ordre: 29
 duree: 60
 demo: false

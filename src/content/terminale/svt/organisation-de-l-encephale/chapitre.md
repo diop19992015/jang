@@ -1,7 +1,7 @@
 ---
 titre: Organisation de l’encéphale
 accroche: Localisation et protection de l’encéphale · Organisation externe et interne (encéphale de mouton)
-series: S2, S4, S5, S1, S3, L
+series: S2, S4, S5, S1, S3, L2
 ordre: 1
 duree: 40
 demo: false

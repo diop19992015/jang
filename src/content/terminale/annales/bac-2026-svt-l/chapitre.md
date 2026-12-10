@@ -6,7 +6,7 @@ duree: 240
 demo: false
 statut: publie
 partie: SVT
-series: L
+series: L2
 source: https://officedubac.sn/wp-content/uploads/2026/07/SVT-L2-1ER-GR-26.pdf
 objectifs:
   - Décrire le déroulement de la réaction inflammatoire et les quatre étapes de la phagocytose.

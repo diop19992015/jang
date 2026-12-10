@@ -157,6 +157,41 @@
   --accent-glow: rgba(217, 70, 239, 0.34);
   --border-accent: rgba(240, 171, 252, 0.36);
 }
+.accent-latin {
+  --accent: #fcd34d;
+  --accent-strong: #f59e0b;
+  --accent-soft: rgba(245, 158, 11, 0.14);
+  --accent-glow: rgba(245, 158, 11, 0.34);
+  --border-accent: rgba(245, 158, 11, 0.38);
+}
+.accent-grec {
+  --accent: #7dd3fc;
+  --accent-strong: #0ea5e9;
+  --accent-soft: rgba(14, 165, 233, 0.14);
+  --accent-glow: rgba(14, 165, 233, 0.34);
+  --border-accent: rgba(14, 165, 233, 0.38);
+}
+.accent-arabe {
+  --accent: #6ee7b7;
+  --accent-strong: #10b981;
+  --accent-soft: rgba(16, 185, 129, 0.14);
+  --accent-glow: rgba(16, 185, 129, 0.34);
+  --border-accent: rgba(16, 185, 129, 0.38);
+}
+.accent-civilisation {
+  --accent: #bef264;
+  --accent-strong: #84cc16;
+  --accent-soft: rgba(132, 204, 22, 0.14);
+  --accent-glow: rgba(132, 204, 22, 0.34);
+  --border-accent: rgba(132, 204, 22, 0.38);
+}
+.accent-espagnol {
+  --accent: #fdba74;
+  --accent-strong: #f97316;
+  --accent-soft: rgba(249, 115, 22, 0.14);
+  --accent-glow: rgba(249, 115, 22, 0.34);
+  --border-accent: rgba(249, 115, 22, 0.38);
+}
 .accent-annales {
   --accent: #cbd5e1;
   --accent-strong: #475569;
@@ -218,6 +253,36 @@
   --accent-strong: #c026d3;
   --accent-soft: rgba(162, 28, 175, 0.1);
   --accent-glow: rgba(162, 28, 175, 0.2);
+}
+[data-theme="clair"] .accent-latin {
+  --accent: #b45309;
+  --accent-strong: #d97706;
+  --accent-soft: rgba(180, 83, 9, 0.1);
+  --accent-glow: rgba(180, 83, 9, 0.2);
+}
+[data-theme="clair"] .accent-grec {
+  --accent: #0369a1;
+  --accent-strong: #0284c7;
+  --accent-soft: rgba(3, 105, 161, 0.1);
+  --accent-glow: rgba(3, 105, 161, 0.2);
+}
+[data-theme="clair"] .accent-arabe {
+  --accent: #047857;
+  --accent-strong: #059669;
+  --accent-soft: rgba(4, 120, 87, 0.1);
+  --accent-glow: rgba(4, 120, 87, 0.2);
+}
+[data-theme="clair"] .accent-civilisation {
+  --accent: #4d7c0f;
+  --accent-strong: #65a30d;
+  --accent-soft: rgba(77, 124, 15, 0.1);
+  --accent-glow: rgba(77, 124, 15, 0.2);
+}
+[data-theme="clair"] .accent-espagnol {
+  --accent: #c2410c;
+  --accent-strong: #ea580c;
+  --accent-soft: rgba(194, 65, 12, 0.1);
+  --accent-glow: rgba(194, 65, 12, 0.2);
 }
 [data-theme="clair"] .accent-annales {
   --accent: #334155;
@@ -484,6 +549,12 @@ button, [role="button"] {
   margin-top: 0;
 }
 
+/* Blocs majoritairement en arabe : le plugin rehypeSensEcriture leur donne
+   dir="rtl" ; ils s'alignent alors à droite, comme un texte arabe. */
+.prose-etude [dir="rtl"] {
+  text-align: start;
+}
+
 /* Variante en ligne : aucun bloc, la mise en forme reste dans le flux. */
 .prose-etude.prose-inline {
   display: inline;
@@ -553,25 +624,25 @@ button, [role="button"] {
 
 .prose-etude ul,
 .prose-etude ol {
-  padding-left: 1.35em;
+  padding-inline-start: 1.35em;
   margin-block: 0.9em;
 }
 
 .prose-etude ul {
   list-style: none;
-  padding-left: 1.1em;
+  padding-inline-start: 1.1em;
 }
 
 .prose-etude ul > li {
   position: relative;
-  padding-left: 0.35em;
+  padding-inline-start: 0.35em;
   margin-block: 0.4em;
 }
 
 .prose-etude ul > li::before {
   content: "";
   position: absolute;
-  left: -0.85em;
+  inset-inline-start: -0.85em;
   top: 0.72em;
   width: 5px;
   height: 5px;
@@ -586,7 +657,7 @@ button, [role="button"] {
 
 .prose-etude ol > li {
   margin-block: 0.4em;
-  padding-left: 0.25em;
+  padding-inline-start: 0.25em;
 }
 
 .prose-etude ol > li::marker {
@@ -657,7 +728,7 @@ button, [role="button"] {
 .prose-etude td {
   padding: 0.65em 0.8em;
   border-bottom: 1px solid var(--border);
-  text-align: left;
+  text-align: start;
 }
 
 .prose-etude th {

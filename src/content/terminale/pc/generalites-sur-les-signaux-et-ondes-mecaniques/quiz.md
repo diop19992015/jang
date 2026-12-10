@@ -1,5 +1,5 @@
 ---
-titre: Quiz — P8. Signaux et ondes mécaniques
+titre: Quiz — P3. Signaux et ondes mécaniques
 demo: false
 ---
 

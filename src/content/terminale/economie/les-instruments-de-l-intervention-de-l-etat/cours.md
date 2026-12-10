@@ -1,7 +1,7 @@
 ---
 titre: Les instruments de l’intervention de l’État
 accroche: Budget, monnaie, plan, secteur public et réglementation : cinq instruments par lesquels l’État agit sur l’économie.
-series: L
+series: L2
 ordre: 19
 duree: 30
 demo: false

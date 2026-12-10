@@ -1,4 +1,4 @@
-import { AI_MODE_LABELS, type AiMode, type MatiereId, type NiveauId, type SerieId } from "@/lib/types";
+import { AI_MODE_LABELS, SERIE_LABELS, type AiMode, type MatiereId, type NiveauId, type SerieId } from "@/lib/types";
 
 /** Longueur maximale de l'extrait de cours envoyé au modèle. */
 export const MAX_EXCERPT_CHARS = 4000;
@@ -20,6 +20,11 @@ const MATIERE_LABEL: Record<MatiereId, string> = {
   anglais: "Anglais",
   philosophie: "Philosophie",
   economie: "Économie (et comptabilité)",
+  latin: "Latin (langue et civilisation romaines)",
+  grec: "Grec ancien (langue et civilisation grecques)",
+  arabe: "Arabe (langue et littérature arabes)",
+  civilisation: "Civilisation arabo-islamique",
+  espagnol: "Espagnol (langue vivante II)",
   annales: "Annales du BFEM et du BAC (sujets officiels corrigés)",
 };
 
@@ -56,7 +61,7 @@ export function extractCourseExcerpt(markdown: string, max = MAX_EXCERPT_CHARS):
 
 /** Bloc de contexte ajouté au message de l'élève, à chaque requête. */
 export function buildContextBlock(context: CourseContext): string {
-  const serie = context.serie ? `série ${context.serie}` : "sans série";
+  const serie = context.serie ? `série ${SERIE_LABELS[context.serie]}` : "sans série";
   const matiere = context.matiere ? MATIERE_LABEL[context.matiere] : "toutes les matières";
   const chapitre = context.chapitreTitre
     ? `« ${context.chapitreTitre} »`

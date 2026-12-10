@@ -1,7 +1,7 @@
 ---
 titre: Commentaire dirigé d’un texte économique
 accroche: Analyser le document, répondre aux questions avec le cours, construire introduction, développement et conclusion.
-series: L
+series: L2
 ordre: 21
 duree: 35
 demo: false

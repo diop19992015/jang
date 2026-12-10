@@ -1,7 +1,7 @@
 ---
 titre: "Exemple de dysfonctionnement du système immunitaire : l’infection au VIH/sida"
 accroche: Présentation du virus · L’infection à VIH · Contamination et prévention
-series: S2, S4, S5, S1, S3, L
+series: S2, S4, S5, S1, S3, L2
 ordre: 19
 duree: 40
 demo: false

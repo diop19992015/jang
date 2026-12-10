@@ -42,7 +42,7 @@ Texte écrit pour être **joué** : répliques (paroles), didascalies (indicatio
 | Badian, *La Mort de Chaka* | tragédie africaine | pouvoir, solitude du chef, trahison |
 | N’Débéka, *Le Président* | comédie satirique | moquerie du pouvoir et des courtisans |
 | Dadié, *Monsieur Thôgô-Gnini* | comédie ivoirienne | ridicules, arrivisme, proverbes |
-| Ndao, *L’Exil d’Albouri* | tragédie historique | exil du damel du Cayor, résistance |
+| Ndao, *L’Exil d’Albouri* | tragédie historique | exil du bourba du Djolof, résistance |
 :::
 
 ## Méthode express

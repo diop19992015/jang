@@ -1,7 +1,7 @@
 ---
 titre: Dérivation
 accroche: Nombre dérivé, tangente, dérivées usuelles et étude des variations d'une fonction.
-series: L, S1, S2, S3, S4, S5
+series: S1, S2, S3, S4, S5
 ordre: 1
 duree: 50
 coefficient: 3

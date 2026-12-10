@@ -1,7 +1,7 @@
 ---
 titre: Les facteurs de la croissance
 accroche: Travail, capital et progrès technique : d'où vient la croissance ?
-series: L
+series: L2
 ordre: 2
 duree: 35
 demo: false

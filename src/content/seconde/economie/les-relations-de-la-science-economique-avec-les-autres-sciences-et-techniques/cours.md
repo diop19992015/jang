@@ -1,7 +1,7 @@
 ---
 titre: Les relations de la science économique avec les autres sciences et techniques
 accroche: Programme officiel — Chapitre 1 — L’objet et les méthodes de la science économique.
-series: L, S1, S2, S3, S4, S5
+series: L2
 ordre: 3
 duree: 45
 demo: false

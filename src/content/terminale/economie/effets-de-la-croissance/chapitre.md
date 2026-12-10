@@ -1,7 +1,7 @@
 ---
 titre: Les effets de la croissance
 accroche: Emploi, consommation, structure productive et coûts écologiques de la croissance.
-series: L
+series: L2
 ordre: 3
 duree: 30
 demo: false

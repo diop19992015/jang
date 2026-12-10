@@ -1,7 +1,7 @@
 ---
 titre: C4. Les composés organiques oxygénés
 accroche: Reconnaissance des fonctions · Alcools, aldéhydes, cétones, acides, esters · Tests d’identification
-series: L
+series: L2
 ordre: 9
 duree: 40
 demo: false

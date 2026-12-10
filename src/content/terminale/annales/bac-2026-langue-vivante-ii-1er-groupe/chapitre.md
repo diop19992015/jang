@@ -6,7 +6,7 @@ duree: 120
 demo: false
 statut: publie
 partie: Anglais
-series: L, S1, S2, S3, S4, S5
+series: L1b, L'1, L2, LA, S1, S2, S3, S4, S5
 source: https://samacours.com/classe/terminale/matiere/anglais/manuel/annales/bac-2026-langue-vivante-ii-1er-groupe
 objectifs:
   - Comprendre un texte documentaire sur l'enregistrement des enfants au Sénégal.

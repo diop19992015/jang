@@ -1,7 +1,7 @@
 ---
 titre: L’UEMOA
 accroche: Une union économique et monétaire ouest-africaine fondée en 1994 autour du marché unique, du franc CFA et d’institutions communes.
-series: L
+series: L2
 ordre: 16
 duree: 30
 demo: false
