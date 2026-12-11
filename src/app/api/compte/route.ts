@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 
 import { fournisseursActifs } from "@/lib/account/oauth";
+import { codeEnabled } from "@/lib/account/otp";
 import { offres, paywallActif } from "@/lib/billing/plans";
 import { readAccountSession, ACCOUNT_COOKIE } from "@/lib/account/session";
 import { viewerFromAccount } from "@/lib/account/viewer";
@@ -13,7 +14,7 @@ export const dynamic = "force-dynamic";
 
 /**
  * État du compte : connecté ?, offre, échéance, limites, offres à vendre et
- * connexions Google / Apple disponibles.
+ * connexions disponibles (Google / Apple, code par e-mail ou SMS).
  */
 export async function GET(request: Request) {
   const compte = readAccountSession(request);
@@ -25,6 +26,7 @@ export async function GET(request: Request) {
   return json({
     comptesOuverts,
     fournisseurs,
+    parCode: comptesOuverts && !compte && codeEnabled(),
     connecte: Boolean(compte),
     identifiant: compte?.identifiant ?? null,
     plan: viewer.droits.plan,

@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 
 import { AttemptLimiter } from "@/lib/admin/attempts";
-import { parseIdentifiant } from "@/lib/account/otp";
+import { parseIdentifiant, sendCode, verifyCode } from "@/lib/account/otp";
 import { createAccountToken, verifyAccountToken } from "@/lib/account/session";
 
 test("jeton de compte : aller-retour, falsification et expiration", () => {
@@ -40,4 +40,47 @@ test("tentatives : blocage après N échecs, levée après la fenêtre", () => {
   assert.equal(limiter.allowed("autre-ip"), true);
   now = 1500;
   assert.equal(limiter.allowed("ip"), true);
+});
+
+test("sans Supabase : aucun code simulé, envoi et vérification refusés", async () => {
+  const avant = { url: process.env.SUPABASE_URL, pub: process.env.NEXT_PUBLIC_SUPABASE_URL };
+  delete process.env.SUPABASE_URL;
+  delete process.env.NEXT_PUBLIC_SUPABASE_URL;
+  try {
+    const awa = parseIdentifiant("awa@exemple.sn")!;
+    await assert.rejects(sendCode(awa), /indisponibles/);
+    await assert.rejects(verifyCode(awa, "123456"), /indisponibles/);
+  } finally {
+    if (avant.url !== undefined) process.env.SUPABASE_URL = avant.url;
+    if (avant.pub !== undefined) process.env.NEXT_PUBLIC_SUPABASE_URL = avant.pub;
+  }
+});
+
+test("code e-mail fermé tant que AUTH_EMAIL n'est pas à 1 (SMTP requis)", async () => {
+  const cles = ["SUPABASE_URL", "SUPABASE_ANON_KEY", "SUPABASE_SERVICE_ROLE_KEY", "AUTH_EMAIL"] as const;
+  const avant = Object.fromEntries(cles.map((cle) => [cle, process.env[cle]]));
+  Object.assign(process.env, {
+    SUPABASE_URL: "https://projet.supabase.co",
+    SUPABASE_ANON_KEY: "anon",
+    SUPABASE_SERVICE_ROLE_KEY: "service",
+  });
+  delete process.env.AUTH_EMAIL;
+  let appels = 0;
+  const fetcher = (async () => {
+    appels += 1;
+    return new Response("{}", { status: 200 });
+  }) as typeof fetch;
+  try {
+    const awa = parseIdentifiant("awa@exemple.sn")!;
+    await assert.rejects(sendCode(awa, fetcher), /e-mail n'est pas encore ouverte/);
+    assert.equal(appels, 0);
+    process.env.AUTH_EMAIL = "1";
+    await sendCode(awa, fetcher);
+    assert.equal(appels, 1);
+  } finally {
+    for (const cle of cles) {
+      if (avant[cle] === undefined) delete process.env[cle];
+      else process.env[cle] = avant[cle];
+    }
+  }
 });

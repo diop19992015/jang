@@ -20,7 +20,7 @@ import { isProduction, optionalEnv, supabaseConfig, type Env } from "@/lib/env";
  *    sans le vérificateur du cookie, un code volé ou imposé ne sert à rien.
  *
  * Les fournisseurs s'activent dans le tableau de bord Supabase (voir README).
- * Sans Supabase, en développement uniquement : connexion simulée.
+ * Sans Supabase configuré : aucun bouton, aucune connexion simulée.
  */
 
 export type Fournisseur = "google" | "apple";
@@ -80,22 +80,16 @@ export function pageRetour(suite: string | null | undefined): "/commencer" | "/c
   return suite === "commencer" ? "/commencer" : "/compte";
 }
 
-/** Connexion simulée : développement sans Supabase uniquement. */
-export function simulationOauth(env: Env = process.env): boolean {
-  return !supabaseConfig(env) && !isProduction(env);
-}
-
 let cache: { valeur: Fournisseur[]; expire: number } | null = null;
 
 /**
  * Fournisseurs activés dans Supabase Auth (`/auth/v1/settings`, public),
- * gardés 5 minutes. En cas d'erreur : aucun, le bouton e-mail reste.
+ * gardés 5 minutes (30 s si aucun). En cas d'erreur : aucun.
  */
 export async function fournisseursActifs(
   fetcher: typeof fetch = fetch,
   now = Date.now(),
 ): Promise<Fournisseur[]> {
-  if (simulationOauth()) return [...FOURNISSEURS];
   const config = supabaseConfig();
   if (!config) return [];
   if (cache && cache.expire > now) return cache.valeur;
@@ -105,14 +99,20 @@ export async function fournisseursActifs(
       headers: { apikey: config.anonKey },
       signal: AbortSignal.timeout(5_000),
     });
-    if (!response.ok) return [];
+    if (!response.ok) {
+      console.warn(JSON.stringify({ scope: "oauth", etape: "reglages", status: response.status }));
+      return [];
+    }
     const body = (await response.json().catch(() => null)) as {
       external?: Record<string, unknown>;
     } | null;
     const valeur = FOURNISSEURS.filter((fournisseur) => body?.external?.[fournisseur] === true);
-    cache = { valeur, expire: now + 5 * 60 * 1000 };
+    // Liste vide gardée 30 s seulement : un fournisseur qu'on vient d'activer
+    // dans Supabase apparaît presque tout de suite.
+    cache = { valeur, expire: now + (valeur.length > 0 ? 5 * 60 : 30) * 1000 };
     return valeur;
-  } catch {
+  } catch (caught) {
+    console.warn(JSON.stringify({ scope: "oauth", etape: "reglages", erreur: String(caught) }));
     return [];
   }
 }
@@ -168,13 +168,15 @@ export async function echangerCode(
 }
 
 /**
- * Origine publique de l'application : `APP_URL` si elle est définie, sinon
- * celle de la requête (y compris derrière un tunnel ou un proxy). Supabase
- * n'accepte de toute façon que les adresses de retour qu'on lui a déclarées.
+ * Origine publique de l'application. En production : `APP_URL` si elle est
+ * définie. En développement, ou sans `APP_URL` : celle de la requête (y
+ * compris derrière un tunnel ou un proxy), pour pouvoir tester depuis un
+ * téléphone via le lien Cloudflare. Supabase n'accepte de toute façon que
+ * les adresses de retour qu'on lui a déclarées.
  */
-export function origine(request: Request): string {
-  const configuree = optionalEnv("APP_URL").replace(/\/+$/, "");
-  if (configuree) return configuree;
+export function origine(request: Request, env: Env = process.env): string {
+  const configuree = optionalEnv("APP_URL", env).replace(/\/+$/, "");
+  if (configuree && isProduction(env)) return configuree;
   const url = new URL(request.url);
   const host = request.headers.get("x-forwarded-host") ?? request.headers.get("host") ?? url.host;
   const proto = request.headers.get("x-forwarded-proto")?.split(",")[0]?.trim() || url.protocol.slice(0, -1);

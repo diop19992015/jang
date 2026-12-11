@@ -1,7 +1,6 @@
 import { NextResponse } from "next/server";
 
 import {
-  NOMS_FOURNISSEURS,
   OAUTH_COOKIE,
   OAUTH_MAX_AGE,
   OAUTH_SUITE_COOKIE,
@@ -11,11 +10,10 @@ import {
   fournisseursActifs,
   origine,
   pageRetour,
-  simulationOauth,
   urlAutorisation,
 } from "@/lib/account/oauth";
-import { ACCOUNT_COOKIE, accountCookieOptions, createAccountToken } from "@/lib/account/session";
-import { accountsEnabled, devUserId } from "@/lib/server/store";
+import { accountCookieOptions } from "@/lib/account/session";
+import { accountsEnabled } from "@/lib/server/store";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -33,17 +31,6 @@ export async function GET(
 
   if (!estFournisseur(fournisseur) || !accountsEnabled()) return echec();
   if (!(await fournisseursActifs()).includes(fournisseur)) return echec();
-
-  // Développement sans Supabase : compte simulé, pour essayer le parcours.
-  if (simulationOauth()) {
-    const { token } = createAccountToken(
-      devUserId(`${fournisseur}:simulation`),
-      `Compte ${NOMS_FOURNISSEURS[fournisseur]} (simulation)`,
-    );
-    const response = NextResponse.redirect(new URL(`${retour}?connexion=ok`, base));
-    response.cookies.set(ACCOUNT_COOKIE, token, accountCookieOptions());
-    return response;
-  }
 
   const { verifier, challenge } = creerPkce();
   const response = NextResponse.redirect(

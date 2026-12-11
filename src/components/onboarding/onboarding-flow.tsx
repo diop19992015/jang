@@ -9,11 +9,13 @@ import {
   Loader2,
   Check,
   GraduationCap,
+  LogOut,
   Sparkles,
   Target,
 } from "lucide-react";
 
 import { Connexion } from "@/components/account/account-view";
+import { useSortieAccueil } from "@/components/account/sortie-accueil";
 import { viderCacheExercices } from "@/components/exercises/use-exercice-details";
 import { useAccount } from "@/components/providers/account-provider";
 import { useProfile } from "@/components/providers/profile-provider";
@@ -95,7 +97,8 @@ export function OnboardingFlow({
   const router = useRouter();
   const { toast } = useUi();
   const { profile, ready, saveProfile, updateProfile } = useProfile();
-  const { etat: compte, rafraichir } = useAccount();
+  const { etat: compte, rafraichir, deconnecter } = useAccount();
+  const sortie = useSortieAccueil();
   // Première étape, pour un nouvel élève : créer un compte ou continuer en invité.
   const [choixCompteFait, setChoixCompteFait] = useState(false);
   const annonce = useRef(false);
@@ -124,10 +127,13 @@ export function OnboardingFlow({
 
   const dernier = step === etapes.length - 1;
 
-  // Nouvel élève : on attend l'état du compte pour ne pas montrer le niveau
+  // On attend l'état du compte pour ne pas montrer le niveau
   // puis basculer sur l'étape du compte.
-  const attente = !profile && compte.chargement;
-  const etapeCompteListee = !profile && compte.comptesOuverts;
+  const attente = compte.chargement;
+  // Proposée à tout élève non connecté, même s'il a déjà un parcours en
+  // invité sur cet appareil ; listée (cochée) s'il vient de se connecter ici.
+  const etapeCompteListee =
+    compte.comptesOuverts && (!compte.connecte || choixCompteFait || connexion === "ok");
   const surEtapeCompte = etapeCompteListee && !compte.connecte && !choixCompteFait;
   const etapesAffichees = etapeCompteListee ? [fr.compte.creerCompte, ...etapes] : etapes;
   const etapeAffichee = surEtapeCompte ? 0 : step + (etapeCompteListee ? 1 : 0);
@@ -199,6 +205,29 @@ export function OnboardingFlow({
           </p>
         </div>
 
+        {/* Connecté : on peut changer de compte ou repartir sans compte. Sans
+            ce lien, un élève connecté sans parcours ne trouvait aucune
+            déconnexion (la page Compte renvoie ici tant que le parcours manque). */}
+        {!attente && compte.connecte && (
+          <p className="-mt-4 mb-6 flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-[0.78rem] text-ink-muted">
+            <span>
+              {fr.compte.connecteEn} {compte.identifiant}
+            </span>
+            <button
+              type="button"
+              onClick={async () => {
+                await deconnecter();
+                setChoixCompteFait(false);
+                router.replace("/commencer");
+              }}
+              className="inline-flex items-center gap-1 rounded-full border border-line px-2.5 py-1 font-medium text-ink-soft transition-colors hover:text-ink"
+            >
+              <LogOut size={12} aria-hidden="true" />
+              {fr.compte.deconnexion}
+            </button>
+          </p>
+        )}
+
         {/* Progression */}
         {!attente && (
         <ol className="mb-6 flex items-center justify-center gap-2" aria-label="Étapes">
@@ -240,12 +269,13 @@ export function OnboardingFlow({
             <Connexion
               onConnecte={compteCree}
               fournisseurs={compte.fournisseurs ?? []}
+              parCode={compte.parCode ?? false}
               erreurInitiale={connexion === "echec" ? fr.compte.connexionEchec : null}
               suite="commencer"
             />
             <div className="mt-4 flex items-start justify-between gap-2">
               {/* Retour à l'accueil, d'où l'élève est venu. */}
-              <Button variant="quiet" onClick={() => router.push("/")}>
+              <Button variant="quiet" onClick={sortie.demander}>
                 <ArrowLeft size={15} aria-hidden="true" />
                 {fr.actions.retour}
               </Button>
@@ -477,6 +507,7 @@ export function OnboardingFlow({
           {fr.accueil.footerPrivacy} · {fr.app.demoNotice.split(".")[0]}.
         </p>
       </div>
+      {sortie.dialogue}
     </main>
   );
 }

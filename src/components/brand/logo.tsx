@@ -1,17 +1,14 @@
-import Link from "next/link";
+import { LienAccueil } from "@/components/account/sortie-accueil";
 
 /**
  * Logo Jàng (identité « Cahier ») : un « J » dans un carré à l'encre bleue,
  * le mot souligné d'un trait de stylo rouge. Les couleurs suivent le thème
  * (cahier ou tableau noir) grâce aux jetons --stylo, --logo-mot et --marge.
+ * Connecté, un clic propose d'abord la déconnexion (voir `LienAccueil`).
  */
 export function Logo({ compact = false }: { compact?: boolean }) {
   return (
-    <Link
-      href="/"
-      className="group inline-flex items-center gap-2.5"
-      aria-label="Jàng — accueil"
-    >
+    <LienAccueil className="group inline-flex items-center gap-2.5" ariaLabel="Jàng — accueil">
       <span className="flex h-9 w-9 items-center justify-center rounded-[0.65rem] bg-[var(--stylo)] font-display text-[1.35rem] font-black text-[var(--stylo-contrast)] transition-transform group-hover:-rotate-6">
         J
       </span>
@@ -37,6 +34,6 @@ export function Logo({ compact = false }: { compact?: boolean }) {
           </svg>
         </span>
       )}
-    </Link>
+    </LienAccueil>
   );
 }

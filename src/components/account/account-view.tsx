@@ -35,11 +35,14 @@ async function postJson(url: string, body: unknown): Promise<{ ok: boolean; data
 export function Connexion({
   onConnecte,
   fournisseurs,
+  parCode,
   erreurInitiale,
   suite,
 }: {
   onConnecte: () => Promise<void>;
   fournisseurs: ("google" | "apple")[];
+  /** Code par e-mail (ou SMS) proposé : seulement avec un envoi configuré. */
+  parCode: boolean;
   erreurInitiale: string | null;
   /** Page où revenir après Google ou Apple (par défaut : Compte). */
   suite?: "commencer";
@@ -82,9 +85,15 @@ export function Connexion({
     <GlassCard className="p-5 sm:p-6">
       <h2 className="font-display text-[1.05rem] font-semibold text-ink">{t.creerCompte}</h2>
 
-      {etape === "identifiant" && <ConnexionExterne actifs={fournisseurs} suite={suite} />}
+      {etape === "identifiant" && (
+        <ConnexionExterne actifs={fournisseurs} suite={suite} separateur={parCode} />
+      )}
 
-      {etape === "identifiant" ? (
+      {!parCode && fournisseurs.length === 0 && (
+        <p className="mt-3 text-[0.8rem] text-ink-muted">{t.fermes}</p>
+      )}
+
+      {!parCode ? null : etape === "identifiant" ? (
         <form onSubmit={envoyer} className="mt-4 space-y-3">
           <label className="block">
             <span className="mb-1 block text-[0.72rem] text-ink-muted">{t.identifiant}</span>
@@ -260,6 +269,7 @@ export function AccountView({
         <Connexion
           onConnecte={onConnecte}
           fournisseurs={etat.fournisseurs ?? []}
+          parCode={etat.parCode ?? false}
           erreurInitiale={connexion === "echec" ? t.connexionEchec : null}
         />
       ) : (

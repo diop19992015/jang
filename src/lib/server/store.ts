@@ -1,6 +1,4 @@
-import { createHash } from "node:crypto";
-
-import { isProduction, supabaseConfig } from "@/lib/env";
+import { supabaseConfig } from "@/lib/env";
 
 /**
  * Couche de données serveur : quota IA, abonnements, paiements, données
@@ -9,8 +7,8 @@ import { isProduction, supabaseConfig } from "@/lib/env";
  * - `SupabaseStore` : PostgREST avec la clé service_role (serveur uniquement).
  *   Les écritures sensibles passent par des fonctions SQL atomiques
  *   (`consume_ai_quota`, `apply_payment`, voir supabase/schema.sql).
- * - `MemoryStore` : développement local sans base. Jamais utilisé pour des
- *   comptes en production (voir `accountsEnabled`).
+ * - `MemoryStore` : développement local sans base (quota IA). Jamais utilisé
+ *   pour des comptes (voir `accountsEnabled`).
  *
  * Aucun SDK : quelques appels `fetch`, faciles à lire et à tester.
  */
@@ -245,7 +243,9 @@ export class SupabaseStore implements Store {
       method: init.method ?? "GET",
       headers: {
         apikey: this.serviceKey,
-        Authorization: `Bearer ${this.serviceKey}`,
+        // Ancienne clé service_role (JWT « eyJ… ») : aussi en Bearer. Nouvelle
+        // clé secrète (« sb_secret_… ») : ce n'est pas un JWT, l'en-tête apikey suffit.
+        ...(this.serviceKey.startsWith("eyJ") ? { Authorization: `Bearer ${this.serviceKey}` } : {}),
         "Content-Type": "application/json",
         Accept: "application/json",
         ...(init.prefer ? { Prefer: init.prefer } : {}),
@@ -390,8 +390,11 @@ export class SupabaseStore implements Store {
 const globalStore = globalThis as unknown as { __jangStore?: Store };
 
 export function getStore(): Store {
-  if (globalStore.__jangStore) return globalStore.__jangStore;
   const config = supabaseConfig();
+  const enCache = globalStore.__jangStore;
+  // Les clés Supabase ajoutées à .env.local pendant que `next dev` tourne
+  // remplacent le magasin mémoire sans redémarrage.
+  if (enCache && !(enCache.kind === "memory" && config)) return enCache;
   const store = config ? new SupabaseStore(config.url, config.serviceKey) : new MemoryStore();
   // Conservé sur globalThis : survit au rechargement à chaud en développement.
   globalStore.__jangStore = store;
@@ -404,15 +407,10 @@ export function setStoreForTests(store: Store | undefined) {
 }
 
 /**
- * Les comptes exigent une base persistante en production. En développement,
- * le magasin mémoire suffit pour essayer le parcours complet.
+ * Les comptes sont de vrais comptes Supabase Auth, en développement comme en
+ * production : sans Supabase configuré, la création de compte est fermée
+ * (aucune simulation).
  */
 export function accountsEnabled(): boolean {
-  return getStore().kind === "supabase" || !isProduction();
-}
-
-/** Identifiant stable d'un compte de développement (sans Supabase). */
-export function devUserId(identifiant: string): string {
-  const hex = createHash("sha256").update(`dev:${identifiant.toLowerCase()}`).digest("hex");
-  return `${hex.slice(0, 8)}-${hex.slice(8, 12)}-4${hex.slice(13, 16)}-a${hex.slice(17, 20)}-${hex.slice(20, 32)}`;
+  return getStore().kind === "supabase";
 }

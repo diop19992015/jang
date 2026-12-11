@@ -1,7 +1,4 @@
-import { randomInt } from "node:crypto";
-
-import { isProduction, supabaseConfig } from "@/lib/env";
-import { devUserId } from "@/lib/server/store";
+import { supabaseConfig } from "@/lib/env";
 
 /**
  * Connexion sans mot de passe : un code à 6 chiffres envoyé par e-mail (ou
@@ -10,9 +7,7 @@ import { devUserId } from "@/lib/server/store";
  * Supabase Auth (GoTrue) : POST /auth/v1/otp puis POST /auth/v1/verify.
  * Le modèle d'e-mail « Magic Link » de Supabase doit contenir {{ .Token }}
  * pour envoyer un code plutôt qu'un lien (voir README).
- *
- * Sans Supabase, en développement uniquement : le code est affiché dans la
- * console du serveur.
+ * Sans Supabase configuré, les comptes sont fermés : aucun code simulé.
  */
 
 export type Identifiant =
@@ -43,25 +38,34 @@ export class OtpError extends Error {
   }
 }
 
-const devCodes = new Map<string, { code: string; expires: number }>();
-
 export function smsEnabled(): boolean {
   return process.env.AUTH_SMS === "1";
 }
 
+/**
+ * Codes par e-mail : à n'activer (`AUTH_EMAIL=1`) qu'avec un serveur SMTP
+ * configuré dans Supabase. L'envoi intégré de Supabase ne sert qu'aux membres
+ * du projet et ne permet pas de mettre `{{ .Token }}` dans les modèles.
+ */
+export function emailEnabled(): boolean {
+  return process.env.AUTH_EMAIL === "1";
+}
+
+/** Le formulaire « code à 6 chiffres » est-il proposé ? */
+export function codeEnabled(): boolean {
+  return emailEnabled() || smsEnabled();
+}
+
 export async function sendCode(identifiant: Identifiant, fetcher: typeof fetch = fetch): Promise<void> {
   if (identifiant.type === "phone" && !smsEnabled() && supabaseConfig()) {
-    throw new OtpError("La connexion par SMS n'est pas encore ouverte. Utilise ton e-mail.");
+    throw new OtpError("La connexion par SMS n'est pas encore ouverte.");
+  }
+  if (identifiant.type === "email" && !emailEnabled() && supabaseConfig()) {
+    throw new OtpError("La connexion par e-mail n'est pas encore ouverte.");
   }
 
   const config = supabaseConfig();
-  if (!config) {
-    if (isProduction()) throw new OtpError("Comptes indisponibles.", 503);
-    const code = String(randomInt(0, 1_000_000)).padStart(6, "0");
-    devCodes.set(identifiant.valeur, { code, expires: Date.now() + 10 * 60 * 1000 });
-    console.info(`[jang] Code de connexion (développement) pour ${identifiant.valeur} : ${code}`);
-    return;
-  }
+  if (!config) throw new OtpError("Comptes indisponibles.", 503);
 
   const response = await fetcher(`${config.url}/auth/v1/otp`, {
     method: "POST",
@@ -90,15 +94,7 @@ export async function verifyCode(
   if (!/^\d{6}$/.test(code)) throw new OtpError("Le code contient 6 chiffres.");
 
   const config = supabaseConfig();
-  if (!config) {
-    if (isProduction()) throw new OtpError("Comptes indisponibles.", 503);
-    const entry = devCodes.get(identifiant.valeur);
-    if (!entry || entry.expires < Date.now() || entry.code !== code) {
-      throw new OtpError("Code incorrect ou expiré.", 401);
-    }
-    devCodes.delete(identifiant.valeur);
-    return { userId: devUserId(identifiant.valeur) };
-  }
+  if (!config) throw new OtpError("Comptes indisponibles.", 503);
 
   const response = await fetcher(`${config.url}/auth/v1/verify`, {
     method: "POST",

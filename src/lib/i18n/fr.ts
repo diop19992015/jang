@@ -637,6 +637,8 @@ export const fr = {
     changer: "Changer d'adresse",
     deconnexion: "Se déconnecter",
     connecteEn: "Connecté avec",
+    quitterTitre: "Te déconnecter ?",
+    resterConnecte: "Rester connecté",
     plan: "Offre actuelle",
     plans: { essai: "Invité", gratuit: "Gratuit", premium: "Premium" },
     actifJusquAu: "Premium actif jusqu'au",

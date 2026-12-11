@@ -107,7 +107,7 @@ test("échange du code : utilisateur Supabase, refus et réponse incomplète", a
   });
 });
 
-test("fournisseurs activés : lus dans les réglages Supabase, simulés en développement", async () => {
+test("fournisseurs activés : lus dans les réglages Supabase, aucun sans Supabase", async () => {
   await avecEnv(SUPABASE, async () => {
     viderCacheFournisseurs();
     const reglages = (async () =>
@@ -121,10 +121,12 @@ test("fournisseurs activés : lus dans les réglages Supabase, simulés en déve
     assert.deepEqual(await fournisseursActifs(panne, 0), []);
   });
 
+  // Aucune simulation, même en développement : pas de Supabase, pas de bouton.
   await avecEnv(
     { SUPABASE_URL: undefined, NEXT_PUBLIC_SUPABASE_URL: undefined, NODE_ENV: "development" },
     async () => {
-      assert.deepEqual(await fournisseursActifs(), ["google", "apple"]);
+      viderCacheFournisseurs();
+      assert.deepEqual(await fournisseursActifs(), []);
     },
   );
 });
@@ -137,8 +139,12 @@ test("origine publique : APP_URL, sinon en-têtes du proxy, sinon la requête", 
     assert.equal(origine(tunnel), "https://abc.trycloudflare.com");
     assert.equal(origine(new Request("http://localhost:3101/x")), "http://localhost:3101");
   });
-  await avecEnv({ APP_URL: "https://jang.sn/" }, () => {
+  await avecEnv({ APP_URL: "https://jang.sn/", NODE_ENV: "production" }, () => {
     assert.equal(origine(new Request("http://localhost:3101/x")), "https://jang.sn");
+  });
+  // En développement, l'adresse réellement utilisée l'emporte sur APP_URL.
+  await avecEnv({ APP_URL: "https://jang.sn/", NODE_ENV: "development" }, () => {
+    assert.equal(origine(new Request("http://localhost:3101/x")), "http://localhost:3101");
   });
 });
 

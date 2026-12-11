@@ -36,6 +36,8 @@ export interface AccountState {
   comptesOuverts: boolean;
   /** Connexions Google / Apple activées (vide si aucune ou déjà connecté). */
   fournisseurs: ("google" | "apple")[];
+  /** Connexion par code (e-mail ou SMS) ouverte. */
+  parCode: boolean;
   connecte: boolean;
   identifiant: string | null;
   plan: PlanId;
@@ -62,6 +64,7 @@ const INITIAL: AccountState = {
   chargement: true,
   comptesOuverts: false,
   fournisseurs: [],
+  parCode: false,
   connecte: false,
   identifiant: null,
   plan: "essai",

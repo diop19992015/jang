@@ -27,8 +27,15 @@ function secret(): string {
   });
 }
 
+/**
+ * Version du jeton, incluse dans la signature. Passée à 2 au retrait des
+ * comptes de développement simulés : leurs jetons (et tout jeton antérieur)
+ * ne sont plus acceptés, l'élève se reconnecte une fois avec un vrai compte.
+ */
+const VERSION_JETON = "v2";
+
 function sign(payload: string): string {
-  return createHmac("sha256", secret()).update(payload).digest("base64url");
+  return createHmac("sha256", secret()).update(`${VERSION_JETON}.${payload}`).digest("base64url");
 }
 
 export function createAccountToken(

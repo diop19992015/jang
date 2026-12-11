@@ -69,9 +69,12 @@ const BOUTONS: Record<
 export function ConnexionExterne({
   actifs,
   suite,
+  separateur = true,
 }: {
   actifs: readonly FournisseurConnexion[];
   suite?: "commencer";
+  /** « ou » avant le formulaire e-mail ; absent si l'e-mail n'est pas proposé. */
+  separateur?: boolean;
 }) {
   const plateforme = usePlateforme();
   if (!plateforme) return null;
@@ -98,11 +101,13 @@ export function ConnexionExterne({
           );
         })}
       </div>
-      <div className="my-5 flex items-center gap-3 text-[0.72rem] text-ink-muted" aria-hidden="true">
-        <span className="h-px flex-1 bg-[var(--border)]" />
-        {t.ouEmail}
-        <span className="h-px flex-1 bg-[var(--border)]" />
-      </div>
+      {separateur && (
+        <div className="my-5 flex items-center gap-3 text-[0.72rem] text-ink-muted" aria-hidden="true">
+          <span className="h-px flex-1 bg-[var(--border)]" />
+          {t.ouEmail}
+          <span className="h-px flex-1 bg-[var(--border)]" />
+        </div>
+      )}
     </div>
   );
 }

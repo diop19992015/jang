@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowLeft, Compass } from "lucide-react";
 
+import { LienAccueil } from "@/components/account/sortie-accueil";
 import { fr } from "@/lib/i18n/fr";
 
 export default function NotFound() {
@@ -27,13 +28,10 @@ export default function NotFound() {
           <ArrowLeft size={14} aria-hidden="true" />
           {fr.commun.retourTableau}
         </Link>
-        <Link
-          href="/"
-          className="inline-flex items-center gap-1.5 rounded-full border border-line px-4 py-2 text-[0.82rem] text-ink-soft transition-colors hover:border-line-strong hover:text-ink"
-        >
+        <LienAccueil className="inline-flex items-center gap-1.5 rounded-full border border-line px-4 py-2 text-[0.82rem] text-ink-soft transition-colors hover:border-line-strong hover:text-ink">
           <Compass size={14} aria-hidden="true" />
           {fr.nav.accueil}
-        </Link>
+        </LienAccueil>
       </div>
     </main>
   );
