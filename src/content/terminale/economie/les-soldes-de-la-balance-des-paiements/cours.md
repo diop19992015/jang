@@ -1,7 +1,7 @@
 ---
 titre: Les soldes de la balance des paiements
 accroche: Soldes commercial, des opérations courantes, de base et position monétaire extérieure.
-series: L2
+series: L2, STEG
 ordre: 8
 duree: 40
 demo: false

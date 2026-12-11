@@ -1,7 +1,7 @@
 ---
 titre: "Nombres complexes : forme algébrique et représentation géométrique"
 accroche: Partie réelle, partie imaginaire, conjugué · Affixe d’un point, d’un vecteur · Module
-series: S1, S3
+series: S1, S3, STIDD
 ordre: 16
 duree: 45
 demo: false

@@ -1,7 +1,7 @@
 ---
 titre: Le crédit
 accroche: Définition et instruments du crédit · Marché monétaire et marché financier
-series: L2
+series: L2, STEG
 ordre: 23
 duree: 30
 demo: false

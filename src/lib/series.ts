@@ -7,11 +7,13 @@ export const SERIE_DETAIL: Record<SerieId, string> = {
   Lp1: "Langues modernes : LV1 et LV2 renforcées (oral de LV1), français dominant.",
   L2: "Sciences sociales : histoire-géographie et philosophie dominantes, sciences et économie (option).",
   LA: "Franco-arabe : langue et littérature arabes, civilisation arabo-islamique, français en LV1.",
-  S1: "Maths renforcées, physique-chimie et SVT.",
-  S2: "Sciences expérimentales : SVT dominante.",
-  S3: "Maths et physique-chimie en équilibre.",
-  S4: "Voie technique : maths appliquées et physique.",
-  S5: "Voie technique : organisation des données et gestion.",
+  S1: "Sciences exactes : maths et physique-chimie renforcées.",
+  S2: "Sciences expérimentales : SVT dominante, avec maths et physique-chimie.",
+  S3: "Sciences et techniques (lycée technique) : maths, physique-chimie et technologie.",
+  S4: "Sciences et technologies de l’agriculture et de l’environnement.",
+  S5: "Sciences et technologies du produit agroalimentaire.",
+  STEG: "Économie et gestion : gestion comptable et financière, économie et maths dominantes.",
+  STIDD: "Technologie industrielle (ex-T1 et T2) : maths, physique-chimie et technologie.",
 };
 
 /** Une épreuve du premier groupe du BAC pour une série. */

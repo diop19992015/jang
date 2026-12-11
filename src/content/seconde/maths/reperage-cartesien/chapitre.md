@@ -1,7 +1,7 @@
 ---
 titre: Repérage cartésien
 accroche: Abscisse et mesure algébrique · Coordonnées et colinéarité · Équations de droites
-series: S1, S2, S3, S4, S5
+series: S1, S2, S3, S4, S5, STIDD
 ordre: 10
 duree: 45
 demo: false

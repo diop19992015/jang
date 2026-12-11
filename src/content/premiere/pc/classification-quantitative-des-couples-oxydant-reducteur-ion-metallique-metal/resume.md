@@ -1,7 +1,7 @@
 ---
 titre: C8. Classification quantitative des couples oxydant-réducteur ion métallique/métal
 accroche: Pile Daniell et force électromotrice · Électrode à hydrogène · Potentiels standard
-series: S1, S2, S3, S4, S5
+series: S1, S2, S3, S4, S5, STIDD
 ordre: 30
 duree: 60
 demo: false

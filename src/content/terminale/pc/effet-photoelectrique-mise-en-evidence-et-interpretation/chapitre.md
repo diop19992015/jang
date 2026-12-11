@@ -1,7 +1,7 @@
 ---
 titre: "P13. Effet photoélectrique : mise en évidence et interprétation"
 accroche: Seuil photoélectrique · Le photon, E = h·ν · Dualité onde-corpuscule
-series: S1, S2, S3, S4, S5
+series: S1, S2, S3, S4, S5, STIDD
 ordre: 23
 duree: 40
 demo: false

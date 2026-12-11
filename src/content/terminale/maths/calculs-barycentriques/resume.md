@@ -1,7 +1,7 @@
 ---
 titre: Calculs barycentriques
 accroche: Fonctions associées à des points pondérés · Applications affines et conservation du barycentre
-series: S1, S3
+series: S1, S3, STIDD
 ordre: 27
 duree: 45
 demo: false

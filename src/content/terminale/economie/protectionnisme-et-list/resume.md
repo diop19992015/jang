@@ -1,7 +1,7 @@
 ---
 titre: Protectionnisme et théorie de List
 accroche: Industrie naissante, droits de douane, quotas et débat appliqué au Sénégal.
-series: L2
+series: L2, STEG
 ordre: 12
 duree: 40
 demo: false

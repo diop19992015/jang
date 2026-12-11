@@ -1,7 +1,7 @@
 ---
 titre: Vecteurs dans l’espace
 accroche: Colinéarité et coplanarité · Bases, repères et coordonnées
-series: S1, S3
+series: S1, S3, STIDD
 ordre: 18
 duree: 45
 demo: false

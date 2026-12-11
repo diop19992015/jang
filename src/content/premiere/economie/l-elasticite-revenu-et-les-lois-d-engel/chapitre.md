@@ -1,7 +1,7 @@
 ---
 titre: L’élasticité-revenu et les lois d’Engel
 accroche: Programme officiel — Chapitre 2 — Consommation et épargne des ménages.
-series: L2
+series: L2, STEG
 ordre: 11
 duree: 20
 demo: false

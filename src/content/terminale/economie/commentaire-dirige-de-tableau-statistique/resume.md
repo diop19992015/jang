@@ -1,7 +1,7 @@
 ---
 titre: Commentaire dirigé d’un tableau statistique
 accroche: Lire, calculer, représenter et rédiger l’analyse d’un tableau sur les échanges extérieurs.
-series: L2
+series: L2, STEG
 ordre: 22
 duree: 35
 demo: false

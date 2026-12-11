@@ -1,7 +1,7 @@
 ---
 titre: "Fonctions numériques : généralités"
 accroche: Ensemble de définition et sens de variation · Parité et symétries · Résolution graphique
-series: S1, S2, S3, S4, S5
+series: S1, S2, S3, S4, S5, STIDD
 ordre: 18
 duree: 45
 demo: false

@@ -1,7 +1,7 @@
 ---
 titre: Dossiers ou exposés sur la vie économique au Sénégal de 1914 à 1945 (activité de consolidation)
 accroche: Programme officiel — Le Sénégal de 1914 à 1945.
-series: L, S1, S2, S3, S4, S5
+series: L1a, L1b, L'1, L2, LA, S1, S2, S3, S4, S5, STEG, STIDD
 ordre: 23
 duree: 20
 demo: false

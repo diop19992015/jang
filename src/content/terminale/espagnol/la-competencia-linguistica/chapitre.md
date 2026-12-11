@@ -1,7 +1,7 @@
 ---
 titre: La competencia lingüística
 accroche: Perífrasis verbales · Voz pasiva y voz activa · Estilo indirecto · Reformular una estructura
-series: L1b, L'1, L2
+series: L1b, L'1, L2, STEG
 ordre: 1
 duree: 55
 demo: false

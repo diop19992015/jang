@@ -3,7 +3,8 @@ import { dayKey } from "@/lib/ai/limiter";
 import type { QuotaEntry } from "@/lib/server/store";
 
 /**
- * Construit les compteurs de quota à consommer pour un message.
+ * Construit les compteurs de quota à consommer pour un message (aucun pour
+ * une offre illimitée).
  *
  * - Compte connecté : jour + mois du compte (le quota suit l'élève sur tous
  *   ses appareils et ne se contourne pas en effaçant les cookies).
@@ -23,6 +24,7 @@ export function quotaEntries(input: {
   const finJour = dayKey(new Date(now.getTime() + 2 * 24 * 60 * 60 * 1000));
   const finMois = dayKey(new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth() + 1, 2)));
   const { ia } = input.droits;
+  if (!ia) return [];
 
   if (input.userId) {
     return [

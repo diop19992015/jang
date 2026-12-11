@@ -13,6 +13,13 @@ const MATIERE_MOTS: Record<MatiereId, string> = {
   anglais: "anglais",
   philosophie: "philosophie",
   economie: "économie",
+  gestion: "gestion",
+  construction: "construction mécanique",
+  agronomie: "agriculture",
+  agroalimentaire: "agroalimentaire",
+  droit: "droit",
+  management: "management",
+  informatique: "informatique de gestion",
   latin: "latin",
   grec: "grec",
   arabe: "arabe",
@@ -74,7 +81,7 @@ function toChatRequest(request: AiProviderRequest): ChatRequest {
 
   const chapitreMatch = /chapitre\s*:\s*«\s*([^»]+)\s*»/i.exec(contextePart);
   const niveauMatch = /niveau\s*:\s*(3ème|2nde|1ère|Terminale)/i.exec(contextePart);
-  const serieMatch = /série\s+(L1a|L1b|L['’]1|L2|LA|S1|S2|S3|S4|S5)(?![\w'’])/i.exec(contextePart);
+  const serieMatch = /série\s+(L1a|L1b|L['’]1|L2|LA|S1|S2|S3|S4|S5|STEG|STIDD)(?![\w'’])/i.exec(contextePart);
   const matiereMatch = /matière\s*:\s*([^\n]+)/i.exec(contextePart);
 
   const niveau = (niveauMatch?.[1] ?? "Terminale").toLowerCase();

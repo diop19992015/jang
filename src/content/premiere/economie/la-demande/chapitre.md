@@ -1,7 +1,7 @@
 ---
 titre: La demande
 accroche: Barème et courbe de demande · Loi de la demande
-series: L2
+series: L2, STEG
 ordre: 3
 duree: 20
 demo: false

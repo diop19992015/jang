@@ -8,7 +8,8 @@
  * L'espace /admin est exclu : les contenus doivent toujours être frais.
  */
 
-const VERSION = "jang-v1";
+// À changer à chaque refonte visuelle : les anciens caches sont alors purgés.
+const VERSION = "jang-v2";
 const STATIC_CACHE = `${VERSION}-static`;
 const PAGES_CACHE = `${VERSION}-pages`;
 

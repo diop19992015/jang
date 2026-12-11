@@ -1,7 +1,7 @@
 ---
 titre: Les techniques de calcul
 accroche: Taux de croissance et coefficient multiplicateur · Indice et part relative · Passer de la valeur au volume
-series: L2
+series: L2, STEG
 ordre: 15
 duree: 20
 demo: false

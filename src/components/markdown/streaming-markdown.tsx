@@ -1,13 +1,27 @@
+import { memo } from "react";
+
 import { Markdown } from "@/components/markdown/markdown";
+import { decouperFlux, normaliserReponseIA } from "@/lib/markdown/reponse-ia";
+
+/** Ne se redessine que lorsqu'une nouvelle ligne est terminée. */
+const PartieStable = memo(function PartieStable({
+  texte,
+  compact,
+}: {
+  texte: string;
+  compact: boolean;
+}) {
+  return <Markdown compact={compact}>{texte}</Markdown>;
+});
 
 /**
- * Rendu Markdown + KaTeX pendant un flux.
+ * Réponse de l'assistant, rendue en Markdown + KaTeX, y compris pendant le flux.
  *
- * Pendant la réponse, seuls les blocs terminés (séparés par une ligne vide)
- * passent par Markdown/KaTeX. Le bloc en cours reste du texte brut : une
- * formule à moitié reçue n'est jamais interprétée, puis re-rendue à chaque
- * morceau, ce qui évite le clignotement. À la fin du flux, tout est rendu
- * normalement.
+ * Le texte est d'abord remis en forme (`normaliserReponseIA`) pour que les
+ * symboles de Gemini (`**`, `\(`, `$$`…) deviennent du gras et des formules.
+ * Pendant la réponse, les lignes terminées sont rendues aussitôt ; seule la
+ * ligne en train d'arriver reste en texte simple, sans ses symboles, et une
+ * formule à moitié reçue n'est jamais affichée.
  */
 export function StreamingMarkdown({
   content,
@@ -18,18 +32,16 @@ export function StreamingMarkdown({
   streaming: boolean;
   compact?: boolean;
 }) {
-  if (!streaming) return <Markdown compact={compact}>{content}</Markdown>;
+  if (!streaming) return <Markdown compact={compact}>{normaliserReponseIA(content)}</Markdown>;
 
-  const cut = content.lastIndexOf("\n\n");
-  const stable = cut > 0 ? content.slice(0, cut) : "";
-  const tail = cut > 0 ? content.slice(cut) : content;
+  const { stable, enCours } = decouperFlux(content);
 
   return (
     <>
-      {stable && <Markdown compact={compact}>{stable}</Markdown>}
-      {tail && (
-        <div className="prose-etude whitespace-pre-wrap text-[0.94rem] leading-[1.7]">
-          {tail}
+      {stable && <PartieStable texte={normaliserReponseIA(stable)} compact={compact} />}
+      {enCours && (
+        <div className="prose-etude text-[0.94rem] leading-[1.7]">
+          <p className="my-2">{enCours}</p>
         </div>
       )}
     </>

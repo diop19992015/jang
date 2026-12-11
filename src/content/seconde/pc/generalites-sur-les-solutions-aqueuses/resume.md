@@ -1,7 +1,7 @@
 ---
 titre: C6. Généralités sur les solutions aqueuses
 accroche: Soluté, solvant, rôle de l’eau · Concentrations et solubilité · Préparation et dilution
-series: S1, S2, S3, S4, S5
+series: S1, S2, S3, S4, S5, STIDD
 ordre: 31
 duree: 40
 demo: false

@@ -1,7 +1,7 @@
 ---
 titre: C5. Réactions chimiques. Équation-bilan
 accroche: Réactifs et produits · Conservation de la masse · Équation-bilan et bilan molaire
-series: S1, S2, S3, S4, S5
+series: S1, S2, S3, S4, S5, STIDD
 ordre: 30
 duree: 50
 demo: false

@@ -12,12 +12,16 @@ export const metadata: Metadata = {
 export default async function ComptePage({
   searchParams,
 }: {
-  searchParams: Promise<{ paiement?: string; echec?: string }>;
+  searchParams: Promise<{ paiement?: string; echec?: string; connexion?: string }>;
 }) {
-  const { paiement, echec } = await searchParams;
+  const { paiement, echec, connexion } = await searchParams;
   return (
     <PageTransition>
-      <AccountView paiementId={paiement ?? null} echec={echec === "1"} />
+      <AccountView
+        paiementId={paiement ?? null}
+        echec={echec === "1"}
+        connexion={connexion === "ok" || connexion === "echec" ? connexion : null}
+      />
     </PageTransition>
   );
 }

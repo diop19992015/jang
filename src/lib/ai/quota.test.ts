@@ -9,7 +9,7 @@ const now = new Date("2026-12-09T10:00:00Z");
 
 test("compte connecté : compteurs jour + mois rattachés au compte", () => {
   const entries = quotaEntries({
-    droits: droitsPour("premium", {}),
+    droits: droitsPour("gratuit", {}),
     userId: "u1",
     deviceId: "d1",
     ipHash: "ip",
@@ -19,6 +19,17 @@ test("compte connecté : compteurs jour + mois rattachés au compte", () => {
     entries.map((entry) => entry.cle),
     ["u:u1:j:2026-12-09", "u:u1:m:2026-12"],
   );
+});
+
+test("Premium : aucun compteur, l'assistant est illimité", () => {
+  const entries = quotaEntries({
+    droits: droitsPour("premium", {}),
+    userId: "u1",
+    deviceId: "d1",
+    ipHash: null,
+    now,
+  });
+  assert.deepEqual(entries, []);
 });
 
 test("essai : appareil + IP, pour ne pas contourner en effaçant le cookie", () => {

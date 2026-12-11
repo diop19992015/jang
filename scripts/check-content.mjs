@@ -32,6 +32,13 @@ const MATIERES = [
   "anglais",
   "philosophie",
   "economie",
+  "gestion",
+  "construction",
+  "agronomie",
+  "agroalimentaire",
+  "droit",
+  "management",
+  "informatique",
   "latin",
   "grec",
   "arabe",
@@ -40,7 +47,7 @@ const MATIERES = [
   "annales",
 ];
 // « L » vaut toutes les séries littéraires ; L'1 s'écrit aussi L’1 ou Lp1 ; L1 = L1a + L1b.
-const SERIES = ["L", "L1", "L1a", "L1b", "L'1", "L’1", "Lp1", "L2", "LA", "S1", "S2", "S3", "S4", "S5"];
+const SERIES = ["L", "L1", "L1a", "L1b", "L'1", "L’1", "Lp1", "L2", "LA", "S1", "S2", "S3", "S4", "S5", "STEG", "STIDD"];
 const TYPES = ["entrainement", "bac", "bfem"];
 const REQUIRED = ["chapitre.md", "resume.md", "cours.md", "formules.md", "quiz.md"];
 

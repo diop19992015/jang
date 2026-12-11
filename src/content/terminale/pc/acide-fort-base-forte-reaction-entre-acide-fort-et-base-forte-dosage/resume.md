@@ -1,7 +1,7 @@
 ---
 titre: C6. Acide fort – Base forte – Réaction entre acide fort et base forte ; dosage
 accroche: pH d’un acide fort, d’une base forte · Courbe de dosage · Point d’équivalence
-series: S1, S2, S3, S4, S5
+series: S1, S2, S3, S4, S5, STIDD
 ordre: 31
 duree: 70
 demo: false

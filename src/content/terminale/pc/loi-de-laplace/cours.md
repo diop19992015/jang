@@ -1,7 +1,7 @@
 ---
 titre: P7. Loi de Laplace
 accroche: Force de Laplace · Moteur électrique · Haut-parleur
-series: S1, S2, S3, S4, S5
+series: S1, S2, S3, S4, S5, STIDD
 ordre: 17
 duree: 50
 demo: false

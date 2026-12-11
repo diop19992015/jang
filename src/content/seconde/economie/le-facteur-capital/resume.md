@@ -1,7 +1,7 @@
 ---
 titre: Le facteur capital
 accroche: Approches libérale et marxiste du capital · Coefficient de capital · Productivité moyenne et efficacité marginale du capital
-series: L2
+series: L2, STEG
 ordre: 14
 duree: 40
 demo: false

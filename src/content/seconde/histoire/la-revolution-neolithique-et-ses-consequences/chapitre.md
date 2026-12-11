@@ -1,7 +1,7 @@
 ---
 titre: La révolution néolithique et ses conséquences
 accroche: Programme officiel — La préhistoire africaine.
-series: L, S1, S2, S3, S4, S5
+series: L1a, L1b, L'1, L2, LA, S1, S2, S3, S4, S5, STEG, STIDD
 ordre: 5
 duree: 20
 demo: false

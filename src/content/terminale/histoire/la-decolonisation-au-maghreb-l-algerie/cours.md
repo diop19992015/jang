@@ -1,7 +1,7 @@
 ---
 titre: "La décolonisation au Maghreb : l’Algérie"
 accroche: "Programme officiel — Le monde contemporain : décolonisation et affirmation du Tiers-monde."
-series: L, S1, S2, S3, S4, S5
+series: L1a, L1b, L'1, L2, LA, S1, S2, S3, S4, S5, STEG, STIDD
 ordre: 8
 duree: 30
 demo: false

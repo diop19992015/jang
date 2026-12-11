@@ -1,7 +1,7 @@
 ---
 titre: La balance des paiements
 accroche: Définition, structure et principes d'enregistrement de la balance des paiements.
-series: L2
+series: L2, STEG
 ordre: 7
 duree: 30
 demo: false

@@ -1,7 +1,7 @@
 ---
 titre: "Transformations ponctuelles : rappels et compléments"
 accroche: Homothétie et translation · Propriété caractéristique · Expression analytique
-series: S1, S3
+series: S1, S3, STIDD
 ordre: 16
 duree: 45
 demo: false

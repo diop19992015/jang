@@ -1,7 +1,7 @@
 ---
 titre: P4. Gravitation universelle
 accroche: Loi de la gravitation · Champ de gravitation · Satellites et planètes
-series: S1, S2, S3, S4, S5
+series: S1, S2, S3, S4, S5, STIDD
 ordre: 14
 duree: 60
 demo: false

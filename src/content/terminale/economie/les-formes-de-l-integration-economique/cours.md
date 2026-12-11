@@ -1,7 +1,7 @@
 ---
 titre: Les formes de l’intégration économique
 accroche: De la zone de libre-échange à l’union économique, l’intégration rapproche les marchés et les productions.
-series: L2
+series: L2, STEG
 ordre: 15
 duree: 30
 demo: false

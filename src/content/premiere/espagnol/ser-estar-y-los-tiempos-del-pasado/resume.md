@@ -1,7 +1,7 @@
 ---
 titre: Ser, estar y los tiempos del pasado
 accroche: Ser ou estar · Le présent irrégulier · Pretérito indefinido et imperfecto · Mettre une phrase au passé
-series: L1b, L'1, L2
+series: L1b, L'1, L2, STEG
 ordre: 2
 duree: 50
 demo: false

@@ -15,6 +15,7 @@ import { useNotes } from "@/components/providers/notes-provider";
 import { useProfile } from "@/components/providers/profile-provider";
 import { useUi } from "@/components/providers/ui-provider";
 import { fr } from "@/lib/i18n/fr";
+import { normaliserReponseIA } from "@/lib/markdown/reponse-ia";
 import { STORAGE_KEYS, readStorage, writeStorage } from "@/lib/storage";
 import { uid } from "@/lib/utils";
 import type {
@@ -43,7 +44,8 @@ interface AiContextValue {
   errorCode: string | null;
   /** Diagnostic serveur : Gemini demandé mais clé absente. */
   note: string | null;
-  remaining: number;
+  /** Messages restants aujourd'hui ; `null` : illimité (Premium). */
+  remaining: number | null;
   /** Identifiant du fournisseur qui répond (`mock` en démonstration). */
   provider: string;
   send: (
@@ -85,7 +87,7 @@ export function AiProvider({ children }: { children: ReactNode }) {
   const [conversations, setConversations] = useState<AiConversation[]>([]);
   const [conversationId, setConversationId] = useState<string | null>(null);  const [mode, setModeState] = useState<AiMode>("question");
   const [context, setContextState] = useState<StudyContext>(DEFAULT_CONTEXT);
-  const [remaining, setRemaining] = useState(DEFAULT_REMAINING);
+  const [remaining, setRemaining] = useState<number | null>(DEFAULT_REMAINING);
   const [provider, setProvider] = useState("mock");
   const [streaming, setStreaming] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -148,10 +150,12 @@ export function AiProvider({ children }: { children: ReactNode }) {
     fetch("/api/ai/chat", { cache: "no-store" })
       .then((response) => (response.ok ? response.json() : null))
       .then(
-        (data: { provider?: string; remaining?: number; note?: string | null } | null) => {
+        (data: { provider?: string; remaining?: number | null; note?: string | null } | null) => {
           if (cancelled || !data) return;
           if (typeof data.provider === "string") setProvider(data.provider);
-          if (typeof data.remaining === "number") setRemaining(data.remaining);
+          if (typeof data.remaining === "number" || data.remaining === null) {
+            setRemaining(data.remaining);
+          }
           if (typeof data.note === "string") setNote(data.note);
         },
       )
@@ -274,8 +278,11 @@ export function AiProvider({ children }: { children: ReactNode }) {
           throw new Error(payload?.error ?? fr.ai.erreur);
         }
 
-        const remoteRemaining = Number(response.headers.get("x-ai-remaining"));
-        if (Number.isFinite(remoteRemaining)) setRemaining(remoteRemaining);
+        const remoteRemaining = response.headers.get("x-ai-remaining");
+        if (remoteRemaining === "illimite") setRemaining(null);
+        else if (remoteRemaining && Number.isFinite(Number(remoteRemaining))) {
+          setRemaining(Number(remoteRemaining));
+        }
         const remoteProvider = response.headers.get("x-ai-provider");
         if (remoteProvider) setProvider(remoteProvider);
 
@@ -369,7 +376,7 @@ export function AiProvider({ children }: { children: ReactNode }) {
     (message: AiMessage) => {
       createNote({
         titre: `Réponse IA — ${context.chapitreTitre ?? "révision"}`,
-        contenu: message.content,
+        contenu: normaliserReponseIA(message.content),
         chapitreId: context.chapitreId,
         etiquettes: ["IA"],
       });

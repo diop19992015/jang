@@ -1,7 +1,7 @@
 ---
 titre: P7. Énergie électrique mise en jeu dans un circuit électrique
 accroche: Puissance reçue ou fournie par un dipôle · Effet Joule et rendement · Loi de Pouillet
-series: S1, S2, S3, S4, S5
+series: S1, S2, S3, S4, S5, STIDD
 ordre: 18
 duree: 60
 demo: false

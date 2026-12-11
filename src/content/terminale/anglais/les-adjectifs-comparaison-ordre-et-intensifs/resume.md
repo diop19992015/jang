@@ -1,7 +1,7 @@
 ---
 titre: "Les adjectifs : comparaison, ordre et intensifs"
 accroche: Comparatifs et superlatifs · Ordre des adjectifs · Intensifs (very, so, such, too, enough) · Adjectifs possessifs
-series: L, S1, S2, S3, S4, S5
+series: L1a, L1b, L'1, L2, LA, S1, S2, S3, S4, S5, STEG, STIDD
 ordre: 11
 duree: 45
 demo: false

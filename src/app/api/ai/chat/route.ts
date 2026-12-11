@@ -44,7 +44,7 @@ function quotaMessage(viewer: Viewer): string {
     case "essai":
       return "Limite de l'essai atteinte. Crée un compte gratuit (page Compte) pour continuer demain avec plus de messages.";
     case "gratuit":
-      return "Limite gratuite atteinte. Passe en Premium (page Compte) pour poser plus de questions, ou reviens demain.";
+      return "Limite gratuite atteinte. Passe en Premium (page Compte) pour poser tes questions sans limite, ou reviens demain.";
     default:
       return "Limite atteinte pour aujourd'hui. Reviens demain, ou continue avec tes fiches de révision.";
   }
@@ -112,7 +112,8 @@ export async function POST(request: Request) {
     images.push(decoded);
   }
 
-  // 3. Une requête à la fois, puis quota en base (jour + mois, selon l'offre).
+  // 3. Une requête à la fois, puis quota en base (jour + mois, selon l'offre ;
+  //    aucun pour Premium, illimité).
   const compte = readAccountSession(request);
   const viewer = await viewerFromAccount(compte);
   const guardId = compte ? `u:${compte.userId}` : `a:${session.id}`;
@@ -125,35 +126,39 @@ export async function POST(request: Request) {
     );
   }
 
-  let decision: { ok: boolean; restant: number };
-  try {
-    decision = await getStore().consumeQuota(
-      quotaEntries({
-        droits: viewer.droits,
-        userId: compte?.userId ?? null,
-        deviceId: session.id,
-        ipHash: compte ? null : ipHashOf(request),
-      }),
-      coutMessage({ images: images.length }),
-    );
-  } catch (caught) {
-    inFlight.end(guardId);
-    const status = caught instanceof StoreError ? caught.status : 503;
-    return jsonError(
-      new AiError("overload", "Service momentanément indisponible. Réessaie dans un instant.", {
-        status: status >= 500 ? 503 : status,
-      }),
-    );
-  }
+  // `null` : messages illimités.
+  let remaining: number | null = null;
+  if (viewer.droits.ia) {
+    let decision: { ok: boolean; restant: number };
+    try {
+      decision = await getStore().consumeQuota(
+        quotaEntries({
+          droits: viewer.droits,
+          userId: compte?.userId ?? null,
+          deviceId: session.id,
+          ipHash: compte ? null : ipHashOf(request),
+        }),
+        coutMessage({ images: images.length }),
+      );
+    } catch (caught) {
+      inFlight.end(guardId);
+      const status = caught instanceof StoreError ? caught.status : 503;
+      return jsonError(
+        new AiError("overload", "Service momentanément indisponible. Réessaie dans un instant.", {
+          status: status >= 500 ? 503 : status,
+        }),
+      );
+    }
 
-  if (!decision.ok) {
-    inFlight.end(guardId);
-    return jsonError(new AiError("quota", quotaMessage(viewer), { status: 429 }), {
-      remaining: decision.restant,
-      plan: viewer.droits.plan,
-    });
+    if (!decision.ok) {
+      inFlight.end(guardId);
+      return jsonError(new AiError("quota", quotaMessage(viewer), { status: 429 }), {
+        remaining: decision.restant,
+        plan: viewer.droits.plan,
+      });
+    }
+    remaining = decision.restant;
   }
-  const remaining = decision.restant;
 
   try {
     // 4. Contexte scolaire reconstruit côté serveur.
@@ -302,7 +307,7 @@ export async function POST(request: Request) {
         "Content-Type": "text/plain; charset=utf-8",
         "Cache-Control": "no-store, no-transform",
         "x-ai-provider": provider.id,
-        "x-ai-remaining": String(remaining),
+        "x-ai-remaining": remaining === null ? "illimite" : String(remaining),
         "x-ai-quality": profile.quality,
         "x-ai-plan": viewer.droits.plan,
       },
@@ -327,8 +332,10 @@ export async function GET(request: Request) {
   const compte = readAccountSession(request);
   const viewer = await viewerFromAccount(compte);
 
-  let remaining = viewer.droits.ia.jour;
-  if (session || compte) {
+  const limites = viewer.droits.ia;
+  // `null` : messages illimités (Premium).
+  let remaining: number | null = limites?.jour ?? null;
+  if (limites && (session || compte)) {
     try {
       remaining = await getStore().peekQuota(
         quotaEntries({
@@ -347,8 +354,8 @@ export async function GET(request: Request) {
     {
       provider: resolveProvider().id,
       plan: viewer.droits.plan,
-      limite: viewer.droits.ia.jour,
-      limiteMois: viewer.droits.ia.mois,
+      limite: limites?.jour ?? null,
+      limiteMois: limites?.mois ?? null,
       remaining,
       messageMax: MAX_MESSAGE_LENGTH,
       // Diagnostic : Gemini demandé mais non activé (clé absente).

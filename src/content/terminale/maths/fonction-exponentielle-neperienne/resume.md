@@ -1,7 +1,7 @@
 ---
 titre: Fonction exponentielle népérienne
 accroche: Programme officiel — Analyse.
-series: S1, S3
+series: S1, S3, STIDD
 ordre: 23
 duree: 45
 demo: false

@@ -1,7 +1,7 @@
 ---
 titre: Le prix d’équilibre
 accroche: Détermination graphique
-series: L2
+series: L2, STEG
 ordre: 5
 duree: 20
 demo: false

@@ -1,7 +1,7 @@
 ---
 titre: Le Coran et les fondements de l’islam
 accroche: "Programme officiel — Étude des civilisations : la civilisation musulmane."
-series: L, S1, S2, S3, S4, S5
+series: L1a, L1b, L'1, L2, LA, S1, S2, S3, S4, S5, STEG, STIDD
 ordre: 16
 duree: 20
 demo: false

@@ -1,7 +1,7 @@
 ---
 titre: Le rôle de l’investissement dans le développement
 accroche: Multiplicateur d’investissement · Accélérateur
-series: L2
+series: L2, STEG
 ordre: 20
 duree: 20
 demo: false

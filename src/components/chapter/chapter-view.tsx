@@ -22,7 +22,7 @@ import {
 import { PremiumLock } from "@/components/billing/premium-lock";
 import { ExerciseCard } from "@/components/chapter/exercise-card";
 import { QuizRunner } from "@/components/chapter/quiz-runner";
-import { DirectiveBlocks } from "@/components/markdown/directives";
+import { DirectiveBlocks, estARetenir } from "@/components/markdown/directives";
 import { useAi } from "@/components/providers/ai-provider";
 import { useNotes } from "@/components/providers/notes-provider";
 import { useProgress } from "@/components/providers/progress-provider";
@@ -471,6 +471,13 @@ export function ChapterView({
                   ) : (
                     sections.map((section, index) => (
                       <GlassCard key={section.id} className="scroll-mt-32 p-5 sm:p-6 lg:scroll-mt-28">
+                        {/* L'essentiel du chapitre : un trait de surligneur en bordure. */}
+                        {estARetenir(section.title) && (
+                          <span
+                            className="pointer-events-none absolute inset-y-5 left-0 w-1 rounded-r-full bg-[var(--surligneur)]"
+                            aria-hidden="true"
+                          />
+                        )}
                         <div className="mb-3 flex flex-wrap items-start justify-between gap-2">
                           <h2
                             id={section.id}
@@ -479,7 +486,11 @@ export function ChapterView({
                             <span className="mr-2 font-mono text-[0.7rem] text-[var(--accent)]">
                               {String(index + 1).padStart(2, "0")}
                             </span>
-                            {section.title}
+                            {estARetenir(section.title) ? (
+                              <span className="surligne">{section.title}</span>
+                            ) : (
+                              section.title
+                            )}
                           </h2>
                           <button
                             type="button"

@@ -1,7 +1,7 @@
 ---
 titre: C7. Acides et bases faibles – couples acide-base – constante d’acidité et classification des couples
 accroche: Couple acide-base · Constante d’acidité Ka et pKa · Classification des couples
-series: S1, S2, S3, S4, S5
+series: S1, S2, S3, S4, S5, STIDD
 ordre: 32
 duree: 80
 demo: false

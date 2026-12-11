@@ -32,7 +32,7 @@ export default async function AdminLayout({
   return (
     <div className="mx-auto flex min-h-dvh w-full max-w-6xl flex-col px-4 py-5 sm:px-6">
       <header className="glass mb-5 flex flex-wrap items-center gap-3 rounded-2xl px-4 py-3">
-        <span className="flex h-9 w-9 items-center justify-center rounded-xl border border-line-strong bg-[var(--accent-soft)] font-display text-sm font-bold text-[var(--accent)]">
+        <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[var(--stylo)] font-display text-sm font-black text-[var(--stylo-contrast)]">
           J
         </span>
         <div className="min-w-0">

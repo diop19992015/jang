@@ -1,7 +1,7 @@
 ---
 titre: Tracé de courbes
 accroche: Tableaux de valeurs · Courbes de x², x³, 1/x, √x et |x|
-series: L
+series: L1a, L1b, L'1, L2, LA, STEG
 ordre: 8
 duree: 45
 demo: false

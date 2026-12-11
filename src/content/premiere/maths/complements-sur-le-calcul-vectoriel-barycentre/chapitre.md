@@ -1,7 +1,7 @@
 ---
 titre: "Compléments sur le calcul vectoriel : barycentre"
 accroche: Barycentre de plus de trois points · Homogénéité, barycentres partiels · Équations paramétriques de droites
-series: S1, S3
+series: S1, S3, STIDD
 ordre: 14
 duree: 45
 demo: false

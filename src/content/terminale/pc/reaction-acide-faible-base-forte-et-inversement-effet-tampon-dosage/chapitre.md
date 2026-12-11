@@ -1,7 +1,7 @@
 ---
 titre: C8. Réaction acide faible / base forte (et inversement), effet tampon ; dosage
 accroche: Dosage d’un acide faible · Demi-équivalence et pKa · Solutions tampons
-series: S1, S2, S3, S4, S5
+series: S1, S2, S3, S4, S5, STIDD
 ordre: 33
 duree: 70
 demo: false

@@ -1,7 +1,7 @@
 ---
 titre: "Géométrie plane : isométries et similitudes"
 accroche: Angles orientés · Points cocycliques · Rappels sur les isométries · Similitudes directes
-series: S1, S3
+series: S1, S3, STIDD
 ordre: 28
 duree: 45
 demo: false

@@ -1,7 +1,7 @@
 ---
 titre: Calcul vectoriel
 accroche: Consolidation des acquis sur les vecteurs · Combinaisons linéaires · Barycentre de deux et de trois points
-series: S1, S2, S3, S4, S5
+series: S1, S2, S3, S4, S5, STIDD
 ordre: 9
 duree: 45
 demo: false

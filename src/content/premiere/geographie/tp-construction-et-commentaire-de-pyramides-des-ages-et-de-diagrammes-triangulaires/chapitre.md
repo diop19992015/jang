@@ -1,7 +1,7 @@
 ---
 titre: "TP : construction et commentaire de pyramides des âges et de diagrammes triangulaires"
 accroche: Structures socioprofessionnelles
-series: L, S1, S2, S3, S4, S5
+series: L1a, L1b, L'1, L2, LA, S1, S2, S3, S4, S5, STEG, STIDD
 ordre: 6
 duree: 20
 

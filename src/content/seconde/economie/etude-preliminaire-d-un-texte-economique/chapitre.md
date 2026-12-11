@@ -1,7 +1,7 @@
 ---
 titre: Étude préliminaire d’un texte économique
 accroche: "Lire activement : souligner, définir, expliquer les chiffres · Découper le texte en idées principales et secondaires · Classer les idées titrées en plan"
-series: L2
+series: L2, STEG
 ordre: 4
 duree: 60
 demo: false

@@ -1,7 +1,7 @@
 ---
 titre: P12. Interférences lumineuses
 accroche: Fentes de Young · Différence de marche, interfrange · Aspect ondulatoire de la lumière
-series: S1, S2, S3, S4, S5
+series: S1, S2, S3, S4, S5, STIDD
 ordre: 22
 duree: 60
 demo: false

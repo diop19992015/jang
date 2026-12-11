@@ -1,7 +1,7 @@
 ---
 titre: Préfixes et suffixes
 accroche: Préfixes négatifs (un-, in-, dis-, im-) · Préfixes de sens (re-, mis-, over-, pre-) · Suffixes des noms, adjectifs, verbes et adverbes · Deviner le sens d’un mot
-series: L, S1, S2, S3, S4, S5
+series: L1a, L1b, L'1, L2, LA, S1, S2, S3, S4, S5, STEG, STIDD
 ordre: 14
 duree: 45
 demo: false

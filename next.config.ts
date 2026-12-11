@@ -14,6 +14,9 @@ const nextConfig: NextConfig = {
   experimental: {
     agentUpgrade: "security",
   },
+  // Développement seulement : autorise l'ouverture via un tunnel Cloudflare
+  // (test sur téléphone). Sans effet sur le site construit.
+  allowedDevOrigins: ["*.trycloudflare.com"],
   turbopack: {
     rules: {
       "*.css": {

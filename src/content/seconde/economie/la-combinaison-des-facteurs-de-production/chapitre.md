@@ -1,7 +1,7 @@
 ---
 titre: La combinaison des facteurs de production
 accroche: Complémentarité et substituabilité · Isoquant · Intensité capitalistique · Combinaison optimale et isocoût
-series: L2
+series: L2, STEG
 ordre: 15
 duree: 60
 demo: false

@@ -48,7 +48,7 @@ export default async function FicheResumePage({
         <header className="border-b border-line pb-5">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div className="flex items-center gap-2.5">
-              <span className="flex h-9 w-9 items-center justify-center rounded-xl border border-line-strong bg-[var(--accent-soft)] font-display text-base font-bold text-[var(--accent)]">
+              <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[var(--stylo)] font-display text-base font-black text-[var(--stylo-contrast)] print:border print:border-[#1d3b8f] print:bg-transparent print:text-[#1d3b8f]">
                 J
               </span>
               <div className="leading-tight">

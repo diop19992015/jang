@@ -1,7 +1,7 @@
 ---
 titre: Notion de fonction
 accroche: Image et antécédent · Ensemble de définition · Parité
-series: L
+series: L1a, L1b, L'1, L2, LA, STEG
 ordre: 3
 duree: 45
 demo: false

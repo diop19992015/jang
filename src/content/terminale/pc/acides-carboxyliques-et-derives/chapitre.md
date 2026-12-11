@@ -1,7 +1,7 @@
 ---
 titre: C3. Acides carboxyliques et dérivés
 accroche: Groupe carboxyle et nomenclature · Chlorures d’acyle, anhydrides, esters, amides · Estérification et saponification · Polyesters et polyamides
-series: S1, S2, S3, S4, S5
+series: S1, S2, S3, S4, S5, STIDD
 ordre: 28
 duree: 50
 demo: false

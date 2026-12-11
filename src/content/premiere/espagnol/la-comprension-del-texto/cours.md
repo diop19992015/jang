@@ -1,7 +1,7 @@
 ---
 titre: La comprensión del texto
 accroche: Escoger un título · Ordenar y relacionar · Verdadero o falso justificado · El vocabulario de la prensa
-series: L1b, L'1, L2
+series: L1b, L'1, L2, STEG
 ordre: 1
 duree: 45
 demo: false

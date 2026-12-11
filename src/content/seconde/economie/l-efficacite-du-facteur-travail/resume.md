@@ -1,7 +1,7 @@
 ---
 titre: L’efficacité du facteur travail
 accroche: Productivité physique · Productivité en valeur · Productivité marginale
-series: L2
+series: L2, STEG
 ordre: 13
 duree: 40
 demo: false

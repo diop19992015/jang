@@ -1,7 +1,7 @@
 ---
 titre: Le sous-développement : notions et caractéristiques
 accroche: Définir le sous-développement, ses caractéristiques et les classifications des pays.
-series: L2
+series: L2, STEG
 ordre: 4
 duree: 30
 demo: false

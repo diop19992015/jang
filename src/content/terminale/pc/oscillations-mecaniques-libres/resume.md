@@ -1,7 +1,7 @@
 ---
 titre: P11. Oscillations mécaniques libres
 accroche: Pendule élastique, période propre · Oscillations amorties · Analogie électrique-mécanique
-series: S1, S2, S3, S4, S5
+series: S1, S2, S3, S4, S5, STIDD
 ordre: 21
 duree: 40
 demo: false

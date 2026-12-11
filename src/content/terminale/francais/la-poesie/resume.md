@@ -1,7 +1,7 @@
 ---
 titre: La poésie
 accroche: Boileau, L’Art poétique ; Victor Hugo, Les Contemplations ; La Fontaine, Fables · Senghor, Chants d’ombre ; Léon-Gontran Damas, Pigments ; David Diop, Coups de pilon · Toujours tenir compte de la versification
-series: L, S1, S2, S3, S4, S5
+series: L1a, L1b, L'1, L2, LA, S1, S2, S3, S4, S5, STEG, STIDD
 ordre: 2
 duree: 45
 demo: false

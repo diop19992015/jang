@@ -15,7 +15,18 @@ import { UiProvider } from "@/components/providers/ui-provider";
 function ServiceWorker() {
   useEffect(() => {
     if (!("serviceWorker" in navigator)) return;
-    if (process.env.NODE_ENV !== "production") return;
+    if (process.env.NODE_ENV !== "production") {
+      // En développement, les fichiers gardent le même nom d'une version à
+      // l'autre : un service worker resté d'un essai en production servirait
+      // d'anciens styles. On le retire, avec ses caches.
+      navigator.serviceWorker
+        .getRegistrations()
+        .then((registrations) => Promise.all(registrations.map((r) => r.unregister())))
+        .then(() => ("caches" in window ? caches.keys() : []))
+        .then((cles) => Promise.all(cles.map((cle) => caches.delete(cle))))
+        .catch(() => {});
+      return;
+    }
     const register = () => {
       navigator.serviceWorker.register("/sw.js", { scope: "/" }).catch(() => {
         /* l'application reste utilisable sans service worker */

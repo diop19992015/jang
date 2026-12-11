@@ -1,7 +1,7 @@
 ---
 titre: Série à deux variables
 accroche: Nuage de points et point moyen · Covariance · Droites de régression et corrélation
-series: S1, S3
+series: S1, S3, STIDD
 ordre: 22
 duree: 45
 demo: false

@@ -1,7 +1,7 @@
 ---
 titre: P14. Réflexion de la lumière
 accroche: Réflexion diffuse et spéculaire · Lois de la réflexion · Image dans un miroir plan
-series: S1, S2, S3, S4, S5
+series: S1, S2, S3, S4, S5, STIDD
 ordre: 24
 duree: 50
 demo: false

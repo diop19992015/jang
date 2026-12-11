@@ -1,7 +1,7 @@
 ---
 titre: "Fonctions numériques : généralités"
 accroche: Image directe, image réciproque · Fonctions bornées, parité, périodicité · Fonctions associées et composées
-series: S1, S3
+series: S1, S3, STIDD
 ordre: 30
 duree: 45
 demo: false

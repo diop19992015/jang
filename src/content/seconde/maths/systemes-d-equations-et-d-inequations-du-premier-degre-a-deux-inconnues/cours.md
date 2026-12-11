@@ -1,7 +1,7 @@
 ---
 titre: Systèmes d’équations et d’inéquations du premier degré à deux inconnues
 accroche: Systèmes de 2 ou 3 équations à 2 inconnues · Régionnement du plan · Programmation linéaire
-series: S1, S2, S3, S4, S5
+series: S1, S2, S3, S4, S5, STIDD
 ordre: 21
 duree: 45
 demo: false

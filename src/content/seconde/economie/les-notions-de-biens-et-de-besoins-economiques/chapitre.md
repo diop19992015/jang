@@ -1,7 +1,7 @@
 ---
 titre: Les notions de biens et de besoins économiques
 accroche: Acte économique et acte non économique · Objet de la science économique · Classement des biens · Classement des besoins
-series: L2
+series: L2, STEG
 ordre: 1
 duree: 30
 demo: false

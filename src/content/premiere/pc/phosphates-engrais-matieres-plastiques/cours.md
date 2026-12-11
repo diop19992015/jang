@@ -1,7 +1,7 @@
 ---
 titre: C12. Thèmes : phosphates, engrais, matières plastiques
 accroche: Phosphates du Sénégal · Formulation et dosage des engrais · Matières plastiques et environnement
-series: S1, S2, S3, S4, S5
+series: S1, S2, S3, S4, S5, STIDD
 ordre: 34
 duree: 20
 demo: false

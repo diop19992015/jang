@@ -1,7 +1,7 @@
 ---
 titre: C4. Mole, grandeurs molaires
 accroche: Mole et constante d’Avogadro · Masse molaire · Volume molaire des gaz, densité
-series: S1, S2, S3, S4, S5
+series: S1, S2, S3, S4, S5, STIDD
 ordre: 29
 duree: 40
 demo: false

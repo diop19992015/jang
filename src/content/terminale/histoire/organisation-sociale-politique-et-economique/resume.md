@@ -1,7 +1,7 @@
 ---
 titre: Organisation sociale, politique et économique
 accroche: "L'essentiel à retenir sur l'organisation sociale, politique et économique des sociétés d'Afrique subsaharienne avant la colonisation."
-series: L, S1, S2, S3, S4, S5
+series: L1a, L1b, L'1, L2, LA, S1, S2, S3, S4, S5, STEG, STIDD
 ordre: 12
 duree: 12
 demo: false

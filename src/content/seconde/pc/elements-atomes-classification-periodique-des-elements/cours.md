@@ -1,7 +1,7 @@
 ---
 titre: C2. Éléments, atomes, classification périodique des éléments
 accroche: Structure de l’atome, isotopes · Structure électronique · Classification périodique et ions
-series: S1, S2, S3, S4, S5
+series: S1, S2, S3, S4, S5, STIDD
 ordre: 27
 duree: 50
 demo: false

@@ -15,8 +15,6 @@ import {
   RotateCcw,
   Sparkles,
   Square,
-  ThumbsDown,
-  ThumbsUp,
   Trash2,
   X,
 } from "lucide-react";
@@ -54,6 +52,15 @@ const PLACEHOLDERS: Record<AiMode, string> = {
   interroger: fr.ai.placeholderInterroger,
 };
 
+/** Relances proposées sous la dernière réponse. */
+const RELANCES = {
+  autre: "Explique autrement, plus simplement, avec les mots du programme sénégalais.",
+  similaire: "Propose-moi un exercice similaire, sans donner la solution tout de suite.",
+} as const;
+
+/** Le quota restant n'est affiché que lorsqu'il devient utile de le savoir. */
+const SEUIL_QUOTA = 3;
+
 /** Réduit une photo à 1 600 px de côté et la convertit en data URL. */
 async function compressImage(file: File): Promise<string> {
   const dataUrl = await new Promise<string>((resolve, reject) => {
@@ -86,6 +93,12 @@ async function compressImage(file: File): Promise<string> {
 
 const MAX_IMAGES = 3;
 
+/**
+ * Assistant IA : un espace volontairement sobre. Le contexte tient dans le
+ * sous-titre, les modes ne s'affichent qu'au début d'une conversation et les
+ * actions n'accompagnent que la dernière réponse : l'élève lit la réponse,
+ * pas l'interface.
+ */
 export function AiPanel() {
   const { aiOpen, setAiOpen } = useUi();
   const {
@@ -114,13 +127,12 @@ export function AiPanel() {
 
   const [prompt, setPrompt] = useState("");
   const [images, setImages] = useState<string[]>([]);
-  const [votes, setVotes] = useState<Record<string, "up" | "down">>({});
   const [showHistory, setShowHistory] = useState(false);
   const [showContext, setShowContext] = useState(false);
   const [busyImage, setBusyImage] = useState(false);
   const scrollRef = useRef<HTMLDivElement | null>(null);
   const fileRef = useRef<HTMLInputElement | null>(null);
-  const cameraRef = useRef<HTMLInputElement | null>(null);
+  const inputRef = useRef<HTMLTextAreaElement | null>(null);
   const [online, setOnline] = useState(true);
 
   useEffect(() => {
@@ -193,15 +205,6 @@ export function AiPanel() {
     await send(outgoing, { images: attached });
   };
 
-  const voter = async (messageId: string, vote: "up" | "down") => {
-    setVotes((current) => ({ ...current, [messageId]: vote }));
-    await fetch("/api/ai/feedback", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ vote, mode }),
-    }).catch(() => null);
-  };
-
   const copier = async (content: string) => {
     try {
       await navigator.clipboard.writeText(content);
@@ -211,24 +214,14 @@ export function AiPanel() {
     }
   };
 
-  const quick = async (kind: "autre" | "exemple" | "similaire" | "indice") => {
+  const relancer = async (kind: keyof typeof RELANCES) => {
     if (streaming) return;
-    if (kind === "indice") {
-      await send(fr.ai.indiceEnvoye, { hintOnly: true });
-      return;
-    }
-    const text =
-      kind === "autre"
-        ? "Explique autrement, plus simplement, avec les mots du programme sénégalais."
-        : kind === "exemple"
-          ? "Donne un exemple concret et résolu, étape par étape."
-          : "Propose-moi un exercice similaire, sans donner la solution tout de suite.";
-    await send(text);
+    await send(RELANCES[kind]);
   };
 
-  const suggestion = async (text: string) => {
-    if (streaming) return;
-    await send(text);
+  const choisirMode = (id: AiMode) => {
+    setMode(id);
+    inputRef.current?.focus();
   };
 
   const dernierChapitre = chapitres.find(
@@ -249,17 +242,40 @@ export function AiPanel() {
     void send(dernierUtilisateur.content);
   };
 
+  // `remaining` vaut null en Premium (illimité) : rien à afficher.
+  const quota =
+    remaining === null
+      ? null
+      : remaining === 0
+        ? fr.ai.limiteAtteinte
+        : remaining === 1
+          ? fr.ai.limiteUn
+          : remaining <= SEUIL_QUOTA
+            ? fr.ai.limite.replace("{n}", String(remaining))
+            : null;
+
   return (
     <SidePanel
       open={aiOpen}
       onClose={() => setAiOpen(false)}
       title={fr.ai.title}
-      subtitle={fr.ai.subtitle}
-      icon={<Sparkles size={17} aria-hidden="true" />}
-      badge={
-        provider === "mock" ? fr.commun.demo : provider === "gemini" ? fr.ai.fournisseurGemini : undefined
+      subtitle={
+        <button
+          type="button"
+          onClick={() => setShowContext((current) => !current)}
+          aria-expanded={showContext}
+          title={fr.ai.changerContexte}
+          className="inline-flex max-w-full items-center gap-1 transition-colors hover:text-ink"
+        >
+          <span className="truncate">{contexteLabel}</span>
+          <ChevronDown
+            size={12}
+            className={cn("shrink-0 transition-transform", showContext && "rotate-180")}
+            aria-hidden="true"
+          />
+        </button>
       }
-      badgeTone={provider === "mock" ? "demo" : "accent"}
+      badge={provider === "mock" ? fr.commun.demo : undefined}
       headerActions={
         <>
           <button
@@ -285,29 +301,6 @@ export function AiPanel() {
       }
       footer={
         <form onSubmit={handleSubmit} className="px-3 pb-3 pt-2.5">
-          <div className="mb-2 flex flex-wrap items-center gap-1">
-            {MODES.map((item) => {
-              const Icon = item.icon;
-              return (
-                <button
-                  key={item.id}
-                  type="button"
-                  onClick={() => setMode(item.id)}
-                  aria-pressed={mode === item.id}
-                  className={cn(
-                    "inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-[0.68rem] transition-colors",
-                    mode === item.id
-                      ? "border-[var(--border-accent)] bg-[var(--accent-soft)] text-[var(--accent)]"
-                      : "border-line text-ink-muted hover:text-ink",
-                  )}
-                >
-                  <Icon size={11} aria-hidden="true" />
-                  {item.label}
-                </button>
-              );
-            })}
-          </div>
-
           {images.length > 0 && (
             <div className="mb-2 flex flex-wrap items-center gap-1.5">
               {images.map((image, index) => (
@@ -330,17 +323,16 @@ export function AiPanel() {
                   </button>
                 </div>
               ))}
-              <span className="self-center text-[0.62rem] text-ink-muted">
-                {images.length}/{MAX_IMAGES}
-              </span>
             </div>
           )}
 
-          <div className="flex items-end gap-1.5 rounded-2xl border border-line bg-[var(--bg-elevated)] px-2 py-1.5">
+          {/* Le contour de la zone de saisie remplace l'anneau de focus du champ. */}
+          <div className="flex items-end gap-1 rounded-2xl border border-line bg-[var(--bg-elevated)] px-1.5 py-1.5 transition-colors focus-within:border-[var(--accent)]">
+            {/* Sur téléphone, ce bouton propose aussi l'appareil photo. */}
             <button
               type="button"
               onClick={() => fileRef.current?.click()}
-              className="icon-btn h-8 w-8 shrink-0 border-transparent bg-transparent"
+              className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg text-ink-muted transition-colors hover:bg-[var(--surface)] hover:text-ink disabled:opacity-50"
               aria-label={fr.ai.joindre}
               title={fr.ai.joindre}
               disabled={busyImage}
@@ -351,17 +343,8 @@ export function AiPanel() {
                 <ImageIcon size={15} aria-hidden="true" />
               )}
             </button>
-            <button
-              type="button"
-              onClick={() => cameraRef.current?.click()}
-              className="icon-btn h-8 w-8 shrink-0 border-transparent bg-transparent"
-              aria-label={fr.ai.prendrePhoto}
-              title={fr.ai.prendrePhoto}
-              disabled={busyImage}
-            >
-              <Camera size={15} aria-hidden="true" />
-            </button>
             <textarea
+              ref={inputRef}
               value={prompt}
               onChange={(event) => setPrompt(event.target.value)}
               data-autofocus
@@ -372,8 +355,9 @@ export function AiPanel() {
                 }
               }}
               rows={1}
+              style={{ outline: "none" }}
               placeholder={PLACEHOLDERS[mode]}
-              className="max-h-28 min-h-[2rem] flex-1 resize-none bg-transparent px-1 py-1.5 text-[0.84rem] text-ink outline-none placeholder:text-ink-muted"
+              className="field-sizing-content max-h-28 min-h-[2rem] flex-1 resize-none bg-transparent px-1 py-1.5 text-[0.88rem] text-ink outline-none placeholder:text-ink-muted"
               aria-label={fr.ai.placeholder}
             />
             {streaming ? (
@@ -397,20 +381,13 @@ export function AiPanel() {
             )}
           </div>
 
-          {(mode === "correction" || images.length > 0) && (
-            <p className="mt-1.5 text-[0.62rem] leading-snug text-ink-muted">
-              {fr.ai.rappelPhoto}
-            </p>
+          {images.length > 0 && (
+            <p className="mt-1.5 text-[0.66rem] leading-snug text-ink-muted">{fr.ai.rappelPhoto}</p>
           )}
 
-          <div className="mt-1.5 flex items-center justify-between gap-2 text-[0.62rem] text-ink-muted">
-            <span className="truncate">{contexteLabel}</span>
-            <span className={cn("shrink-0", remaining === 0 && "text-amber-400")}>
-              {remaining === 0
-                ? fr.ai.limiteAtteinte
-                : fr.ai.limite.replace("{n}", String(remaining))}
-            </span>
-          </div>
+          {quota && (
+            <p className="mt-1.5 text-center text-[0.66rem] text-ink-muted">{quota}</p>
+          )}
 
           <input
             ref={fileRef}
@@ -420,140 +397,109 @@ export function AiPanel() {
             className="hidden"
             onChange={handleFile}
           />
-          <input
-            ref={cameraRef}
-            type="file"
-            accept="image/*"
-            capture="environment"
-            className="hidden"
-            onChange={handleFile}
-          />
         </form>
       }
     >
-      {/* Pastille de contexte */}
-      <div className="border-b border-line px-3 py-2">
-        <button
-          type="button"
-          onClick={() => setShowContext((current) => !current)}
-          aria-expanded={showContext}
-          className="flex w-full items-center gap-2 rounded-xl border border-line bg-[var(--surface)] px-2.5 py-1.5 text-left transition-colors hover:border-line-strong"
-        >
-          <GraduationCap size={13} className="shrink-0 text-[var(--accent)]" aria-hidden="true" />
-          <span className="min-w-0 flex-1 truncate text-[0.7rem] text-ink-soft">
-            {contexteLabel}
-          </span>
-          <span className="shrink-0 text-[0.6rem] uppercase tracking-[0.1em] text-ink-muted">
-            {fr.ai.contexte}
-          </span>
-          <ChevronDown
-            size={12}
-            className={cn("shrink-0 text-ink-muted transition-transform", showContext && "rotate-180")}
-            aria-hidden="true"
-          />
-        </button>
+      {showContext && (
+        <div className="grid gap-2 border-b border-line px-4 py-3">
+          <label className="grid grid-cols-[4.5rem_1fr] items-center gap-2 text-[0.7rem] text-ink-muted">
+            <span>{fr.ai.niveau}</span>
+            <select
+              value={context.niveau}
+              onChange={(event) => {
+                const niveau = event.target.value as NiveauId;
+                setContext({
+                  niveau,
+                  matiere:
+                    context.matiere && matieresDuNiveau(niveau).includes(context.matiere)
+                      ? context.matiere
+                      : null,
+                  chapitreId: null,
+                  chapitreTitre: null,
+                });
+              }}
+              className="input py-1 text-[0.76rem]"
+            >
+              {NIVEAUX.map((niveau) => (
+                <option key={niveau} value={niveau}>
+                  {fr.niveaux[niveau]}
+                </option>
+              ))}
+            </select>
+          </label>
 
-        {showContext && (
-          <div className="mt-2 grid gap-2 rounded-xl border border-line bg-[var(--bg-elevated)] p-2.5">
-            <label className="grid grid-cols-[4.5rem_1fr] items-center gap-2 text-[0.68rem] text-ink-muted">
-              <span>{fr.ai.niveau}</span>
+          {context.niveau !== "3eme" && (
+            <label className="grid grid-cols-[4.5rem_1fr] items-center gap-2 text-[0.7rem] text-ink-muted">
+              <span>{fr.ai.serie}</span>
               <select
-                value={context.niveau}
-                onChange={(event) => {
-                  const niveau = event.target.value as NiveauId;
-                  setContext({
-                    niveau,
-                    matiere:
-                      context.matiere && matieresDuNiveau(niveau).includes(context.matiere)
-                        ? context.matiere
-                        : null,
-                    chapitreId: null,
-                    chapitreTitre: null,
-                  });
-                }}
-                className="input py-1 text-[0.74rem]"
-              >
-                {NIVEAUX.map((niveau) => (
-                  <option key={niveau} value={niveau}>
-                    {fr.niveaux[niveau]}
-                  </option>
-                ))}
-              </select>
-            </label>
-
-            {context.niveau !== "3eme" && (
-              <label className="grid grid-cols-[4.5rem_1fr] items-center gap-2 text-[0.68rem] text-ink-muted">
-                <span>{fr.ai.serie}</span>
-                <select
-                  value={context.serie ?? ""}
-                  onChange={(event) =>
-                    setContext({
-                      serie: (event.target.value || null) as SerieId | null,
-                      chapitreId: null,
-                      chapitreTitre: null,
-                    })
-                  }
-                  className="input py-1 text-[0.74rem]"
-                >
-                  <option value="">{fr.series.aucune}</option>
-                  {SERIES.map((serie) => (
-                    <option key={serie} value={serie}>
-                      {fr.series[serie]}
-                    </option>
-                  ))}
-                </select>
-              </label>
-            )}
-
-            <label className="grid grid-cols-[4.5rem_1fr] items-center gap-2 text-[0.68rem] text-ink-muted">
-              <span>{fr.ai.matiere}</span>
-              <select
-                value={context.matiere ?? ""}
+                value={context.serie ?? ""}
                 onChange={(event) =>
                   setContext({
-                    matiere: (event.target.value || null) as MatiereId | null,
+                    serie: (event.target.value || null) as SerieId | null,
                     chapitreId: null,
                     chapitreTitre: null,
                   })
                 }
-                className="input py-1 text-[0.74rem]"
+                className="input py-1 text-[0.76rem]"
               >
-                <option value="">{fr.matieres.toutes}</option>
-                {matieresDuNiveau(context.niveau).map((matiere) => (
-                  <option key={matiere} value={matiere}>
-                    {fr.matieres[matiere]}
+                <option value="">{fr.series.aucune}</option>
+                {SERIES.map((serie) => (
+                  <option key={serie} value={serie}>
+                    {fr.series[serie]}
                   </option>
                 ))}
               </select>
             </label>
+          )}
 
-            <label className="grid grid-cols-[4.5rem_1fr] items-center gap-2 text-[0.68rem] text-ink-muted">
-              <span>{fr.ai.chapitre}</span>
-              <select
-                value={context.chapitreId ?? ""}
-                onChange={(event) => {
-                  const chapitre = chapitresDisponibles.find(
-                    (item) => item.id === event.target.value,
-                  );
-                  setContext({
-                    chapitreId: chapitre?.id ?? null,
-                    chapitreTitre: chapitre?.titre ?? null,
-                    matiere: chapitre?.matiere ?? context.matiere,
-                  });
-                }}
-                className="input py-1 text-[0.74rem]"
-              >
-                <option value="">{fr.ai.aucunChapitre}</option>
-                {chapitresDisponibles.map((chapitre) => (
-                  <option key={chapitre.id} value={chapitre.id}>
-                    {chapitre.titre}
-                  </option>
-                ))}
-              </select>
-            </label>
-          </div>
-        )}
-      </div>
+          <label className="grid grid-cols-[4.5rem_1fr] items-center gap-2 text-[0.7rem] text-ink-muted">
+            <span>{fr.ai.matiere}</span>
+            <select
+              value={context.matiere ?? ""}
+              onChange={(event) =>
+                setContext({
+                  matiere: (event.target.value || null) as MatiereId | null,
+                  chapitreId: null,
+                  chapitreTitre: null,
+                })
+              }
+              className="input py-1 text-[0.76rem]"
+            >
+              <option value="">{fr.matieres.toutes}</option>
+              {matieresDuNiveau(context.niveau).map((matiere) => (
+                <option key={matiere} value={matiere}>
+                  {fr.matieres[matiere]}
+                </option>
+              ))}
+            </select>
+          </label>
+
+          <label className="grid grid-cols-[4.5rem_1fr] items-center gap-2 text-[0.7rem] text-ink-muted">
+            <span>{fr.ai.chapitre}</span>
+            <select
+              value={context.chapitreId ?? ""}
+              onChange={(event) => {
+                const chapitre = chapitresDisponibles.find(
+                  (item) => item.id === event.target.value,
+                );
+                setContext({
+                  chapitreId: chapitre?.id ?? null,
+                  chapitreTitre: chapitre?.titre ?? null,
+                  matiere: chapitre?.matiere ?? context.matiere,
+                });
+              }}
+              className="input py-1 text-[0.76rem]"
+            >
+              <option value="">{fr.ai.aucunChapitre}</option>
+              {chapitresDisponibles.map((chapitre) => (
+                <option key={chapitre.id} value={chapitre.id}>
+                  {chapitre.titre}
+                </option>
+              ))}
+            </select>
+          </label>
+        </div>
+      )}
 
       {showHistory ? (
         <div className="flex min-h-0 flex-1 flex-col">
@@ -578,191 +524,139 @@ export function AiPanel() {
                 {fr.ai.aucuneConversation}
               </p>
             ) : (
-              <ul className="space-y-1.5">
-                {conversations.map((conversation) => {
-                  const chapitre = chapitres.find(
-                    (item) => item.id === conversation.chapitreId,
-                  );
-                  return (
-                    <li key={conversation.id}>
-                      <button
-                        type="button"
-                        onClick={() => {
-                          loadConversation(conversation.id);
-                          setShowHistory(false);
-                        }}
-                        className="w-full rounded-xl border border-line bg-[var(--surface)] px-3 py-2 text-left transition-colors hover:border-line-strong"
-                      >
-                        <span className="block truncate text-[0.78rem] text-ink">
-                          {conversation.titre}
-                        </span>
-                        <span className="mt-0.5 block truncate text-[0.66rem] text-ink-muted">
-                          {chapitre ? `${chapitre.titre} · ` : ""}
-                          {formatRelative(conversation.updatedAt)}
-                        </span>
-                      </button>
-                    </li>
-                  );
-                })}
+              <ul className="space-y-1">
+                {conversations.map((conversation) => (
+                  <li key={conversation.id}>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        loadConversation(conversation.id);
+                        setShowHistory(false);
+                      }}
+                      className="w-full rounded-xl px-3 py-2 text-left transition-colors hover:bg-[var(--surface)]"
+                    >
+                      <span className="block truncate text-[0.8rem] text-ink">
+                        {conversation.titre}
+                      </span>
+                      <span className="mt-0.5 block truncate text-[0.66rem] text-ink-muted">
+                        {formatRelative(conversation.updatedAt)}
+                      </span>
+                    </button>
+                  </li>
+                ))}
               </ul>
             )}
           </div>
         </div>
       ) : (
-        <div ref={scrollRef} className="min-h-0 flex-1 overflow-y-auto px-3 py-3">
+        <div ref={scrollRef} className="min-h-0 flex-1 overflow-y-auto px-4 py-4">
           {messages.length === 0 ? (
-            <div className="flex flex-col items-center px-2 py-6 text-center">
-              <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[var(--accent-soft)] text-[var(--accent)]">
-                <Sparkles size={22} aria-hidden="true" />
-              </span>
-              <p className="mt-3 font-display text-[1rem] font-semibold text-ink">
+            <div className="flex min-h-full flex-col justify-center py-4">
+              <p className="text-center font-display text-[1.05rem] font-semibold text-ink">
                 {fr.ai.bienvenueTitre}
               </p>
-              <p className="mt-1.5 max-w-xs text-[0.78rem] leading-relaxed text-ink-muted">
-                {fr.ai.bienvenueTexte}
-              </p>
-              <div className="mt-4 grid w-full gap-1.5">
-                {[fr.ai.suggestion1, fr.ai.suggestion2, fr.ai.suggestion3].map((text) => (
-                  <button
-                    key={text}
-                    type="button"
-                    onClick={() => suggestion(text)}
-                    className="rounded-xl border border-line bg-[var(--surface)] px-3 py-2 text-left text-[0.76rem] text-ink-soft transition-colors hover:border-line-strong hover:text-ink"
-                  >
-                    {text}
-                  </button>
-                ))}
-              </div>
-            </div>
-          ) : (
-            <ul className="space-y-3">
-              {messages.map((message, index) => {
-                const isUser = message.role === "user";
-                const isLast = index === messages.length - 1;
-                return (
-                  <li key={message.id} className={cn("flex", isUser ? "justify-end" : "justify-start")}>
-                    <div
+              <div className="mx-auto mt-5 grid w-full max-w-xs gap-1">
+                {MODES.map((item) => {
+                  const Icon = item.icon;
+                  return (
+                    <button
+                      key={item.id}
+                      type="button"
+                      onClick={() => choisirMode(item.id)}
+                      aria-pressed={mode === item.id}
                       className={cn(
-                        "max-w-[92%] rounded-2xl px-3 py-2.5",
-                        isUser
-                          ? "rounded-br-md bg-[var(--accent-strong)] text-[var(--accent-contrast)]"
-                          : "rounded-bl-md border border-line bg-[var(--surface)]",
+                        "flex items-center gap-3 rounded-xl px-3.5 py-2.5 text-left text-[0.86rem] transition-colors",
+                        mode === item.id
+                          ? "bg-[var(--accent-soft)] text-[var(--accent)]"
+                          : "text-ink-soft hover:bg-[var(--surface)] hover:text-ink",
                       )}
                     >
-                      {message.imageUrl && (
-                        // eslint-disable-next-line @next/next/no-img-element
-                        <img
-                          src={message.imageUrl}
-                          alt={fr.ai.photoAjoutee}
-                          className="mb-2 max-h-40 rounded-lg object-contain"
-                        />
-                      )}
-                      {isUser ? (
-                        <p className="whitespace-pre-wrap text-[0.82rem] leading-relaxed">
+                      <Icon size={16} className="shrink-0" aria-hidden="true" />
+                      {item.label}
+                    </button>
+                  );
+                })}
+              </div>
+              <p className="mt-8 text-center text-[0.68rem] text-ink-muted">{fr.ai.mentionIA}</p>
+            </div>
+          ) : (
+            <ul className="space-y-6">
+              {messages.map((message, index) => {
+                const isLast = index === messages.length - 1;
+
+                if (message.role === "user") {
+                  return (
+                    <li key={message.id} className="flex justify-end">
+                      <div className="max-w-[85%] rounded-2xl rounded-br-md bg-[var(--accent-soft)] px-3.5 py-2 text-ink">
+                        {message.imageUrl && (
+                          // eslint-disable-next-line @next/next/no-img-element
+                          <img
+                            src={message.imageUrl}
+                            alt={fr.ai.photoAjoutee}
+                            className="mb-2 max-h-40 rounded-lg object-contain"
+                          />
+                        )}
+                        <p className="whitespace-pre-wrap text-[0.86rem] leading-relaxed">
                           {message.content}
                         </p>
-                      ) : (
-                        <>
-                          {message.content ? (
-                            <StreamingMarkdown
-                              content={message.content}
-                              streaming={streaming && isLast}
-                              compact
-                            />
-                          ) : enAttente && isLast ? (
-                            <p className="flex items-center gap-2 py-0.5 text-[0.78rem] text-ink-muted">
-                              <Loader2 size={13} className="animate-spin" aria-hidden="true" />
-                              {fr.ai.streaming}
-                            </p>
-                          ) : null}
+                      </div>
+                    </li>
+                  );
+                }
 
-                          {!streaming && message.content && (
-                            <div className="mt-2 border-t border-line pt-2">
-                              <div className="flex flex-wrap gap-1">
-                                <button
-                                  type="button"
-                                  onClick={() => quick("autre")}
-                                  className="rounded-full border border-line px-2 py-0.5 text-[0.64rem] text-ink-muted transition-colors hover:text-ink"
-                                >
-                                  {fr.ai.expliqueAutrement}
-                                </button>
-                                <button
-                                  type="button"
-                                  onClick={() => quick("exemple")}
-                                  className="rounded-full border border-line px-2 py-0.5 text-[0.64rem] text-ink-muted transition-colors hover:text-ink"
-                                >
-                                  {fr.ai.donneExemple}
-                                </button>
-                                <button
-                                  type="button"
-                                  onClick={() => quick("similaire")}
-                                  className="rounded-full border border-line px-2 py-0.5 text-[0.64rem] text-ink-muted transition-colors hover:text-ink"
-                                >
-                                  {fr.ai.exerciceSimilaire}
-                                </button>
-                                <button
-                                  type="button"
-                                  onClick={() => quick("indice")}
-                                  className="rounded-full border border-line px-2 py-0.5 text-[0.64rem] text-ink-muted transition-colors hover:text-ink"
-                                >
-                                  {fr.ai.indice}
-                                </button>
-                                <button
-                                  type="button"
-                                  onClick={() => copier(message.content)}
-                                  className="inline-flex items-center gap-1 rounded-full border border-line px-2 py-0.5 text-[0.64rem] text-ink-muted transition-colors hover:text-ink"
-                                  aria-label={fr.ai.copier}
-                                >
-                                  <Copy size={10} aria-hidden="true" />
-                                  {fr.ai.copier}
-                                </button>
-                                <button
-                                  type="button"
-                                  onClick={() => saveToNotes(message)}
-                                  className="inline-flex items-center gap-1 rounded-full border border-line px-2 py-0.5 text-[0.64rem] text-[var(--accent)] transition-colors hover:border-[var(--border-accent)]"
-                                >
-                                  <NotebookPen size={10} aria-hidden="true" />
-                                  {fr.ai.enregistrer}
-                                </button>
-                                <button
-                                  type="button"
-                                  onClick={() => voter(message.id, "up")}
-                                  aria-pressed={votes[message.id] === "up"}
-                                  aria-label={fr.ai.avisUtile}
-                                  title={fr.ai.avisUtile}
-                                  className={cn(
-                                    "inline-flex h-[1.35rem] w-[1.55rem] items-center justify-center rounded-full border border-line transition-colors",
-                                    votes[message.id] === "up"
-                                      ? "border-[var(--border-accent)] text-[var(--accent)]"
-                                      : "text-ink-muted hover:text-ink",
-                                  )}
-                                >
-                                  <ThumbsUp size={10} aria-hidden="true" />
-                                </button>
-                                <button
-                                  type="button"
-                                  onClick={() => voter(message.id, "down")}
-                                  aria-pressed={votes[message.id] === "down"}
-                                  aria-label={fr.ai.avisInutile}
-                                  title={fr.ai.avisInutile}
-                                  className={cn(
-                                    "inline-flex h-[1.35rem] w-[1.55rem] items-center justify-center rounded-full border border-line transition-colors",
-                                    votes[message.id] === "down"
-                                      ? "border-[var(--border-accent)] text-[var(--accent)]"
-                                      : "text-ink-muted hover:text-ink",
-                                  )}
-                                >
-                                  <ThumbsDown size={10} aria-hidden="true" />
-                                </button>
-                              </div>
-                              <p className="mt-1.5 text-[0.6rem] leading-snug text-ink-muted">
-                                {fr.ai.mentionIA}
-                              </p>
-                            </div>
-                          )}
-                        </>
-                      )}
-                    </div>
+                return (
+                  <li key={message.id}>
+                    {message.content ? (
+                      <StreamingMarkdown
+                        content={message.content}
+                        streaming={streaming && isLast}
+                        compact
+                      />
+                    ) : enAttente && isLast ? (
+                      <p className="flex items-center gap-2 py-0.5 text-[0.8rem] text-ink-muted">
+                        <Loader2 size={13} className="animate-spin" aria-hidden="true" />
+                        {fr.ai.streaming}
+                      </p>
+                    ) : null}
+
+                    {isLast && !streaming && message.content && (
+                      <div className="mt-2 flex items-center gap-4 whitespace-nowrap text-[0.74rem] text-ink-muted">
+                        <button
+                          type="button"
+                          onClick={() => relancer("autre")}
+                          className="transition-colors hover:text-ink"
+                        >
+                          {fr.ai.expliqueAutrement}
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => relancer("similaire")}
+                          className="transition-colors hover:text-ink"
+                        >
+                          {fr.ai.exerciceSimilaire}
+                        </button>
+                        <span className="ml-auto flex items-center">
+                          <button
+                            type="button"
+                            onClick={() => copier(message.content)}
+                            className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg text-ink-muted transition-colors hover:bg-[var(--surface)] hover:text-ink disabled:opacity-50"
+                            aria-label={fr.ai.copier}
+                            title={fr.ai.copier}
+                          >
+                            <Copy size={13} aria-hidden="true" />
+                          </button>
+                          <button
+                            type="button"
+                            onClick={() => saveToNotes(message)}
+                            className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg text-ink-muted transition-colors hover:bg-[var(--surface)] hover:text-ink disabled:opacity-50"
+                            aria-label={fr.ai.enregistrer}
+                            title={fr.ai.enregistrer}
+                          >
+                            <NotebookPen size={13} aria-hidden="true" />
+                          </button>
+                        </span>
+                      </div>
+                    )}
                   </li>
                 );
               })}
@@ -770,13 +664,13 @@ export function AiPanel() {
           )}
 
           {!online && (
-            <p className="mb-2 rounded-xl border border-amber-400/30 bg-amber-400/10 px-3 py-2 text-[0.72rem] text-amber-300">
+            <p className="mt-3 rounded-xl border border-amber-400/30 bg-amber-400/10 px-3 py-2 text-[0.74rem] text-amber-700 [[data-theme=sombre]_&]:text-amber-300">
               {fr.ai.horsConnexion}
             </p>
           )}
 
           {error && (
-            <div className="mt-2 flex flex-wrap items-center gap-2 rounded-xl border border-red-400/30 bg-red-400/10 px-3 py-2 text-[0.72rem] text-red-300">
+            <div className="mt-3 flex flex-wrap items-center gap-2 rounded-xl border border-red-400/30 bg-red-400/10 px-3 py-2 text-[0.74rem] text-red-600 [[data-theme=sombre]_&]:text-red-300">
               <span className="min-w-0 flex-1">{error}</span>
               {/* Réessayer n'a pas de sens sur un quota épuisé : on le masque. */}
               {dernierUtilisateur && errorCode !== "quota" && (
@@ -784,7 +678,7 @@ export function AiPanel() {
                   type="button"
                   onClick={reessayer}
                   disabled={streaming}
-                  className="inline-flex items-center gap-1 rounded-full border border-red-400/40 px-2 py-0.5 font-medium text-red-200 transition-colors hover:bg-red-400/10 disabled:opacity-50"
+                  className="inline-flex items-center gap-1 rounded-full border border-red-400/40 px-2 py-0.5 font-medium transition-colors hover:bg-red-400/10 disabled:opacity-50"
                 >
                   <RotateCcw size={11} aria-hidden="true" />
                   {fr.ai.reessayer}
@@ -794,27 +688,8 @@ export function AiPanel() {
           )}
 
           {note && (
-            <p className="mt-2 rounded-xl border border-amber-400/30 bg-amber-400/10 px-3 py-2 text-[0.68rem] leading-snug text-amber-300">
-              {note}
-            </p>
+            <p className="mt-3 text-[0.7rem] leading-snug text-ink-muted">{note}</p>
           )}
-        </div>
-      )}
-
-      {messages.length > 0 && !streaming && !showHistory && (
-        <div className="flex items-center justify-between gap-2 border-t border-line px-3 py-1.5 text-[0.62rem] text-ink-muted">
-          <button
-            type="button"
-            onClick={() => send(fr.ai.indiceEnvoye, { hintOnly: true })}
-            className="inline-flex items-center gap-1 transition-colors hover:text-ink"
-          >
-            <Lightbulb size={11} aria-hidden="true" />
-            {fr.ai.indice}
-          </button>
-          <span className="inline-flex items-center gap-1">
-            <RotateCcw size={10} aria-hidden="true" />
-            {provider === "mock" ? fr.ai.quotaDemo : fr.ai.quotaReel}
-          </span>
         </div>
       )}
     </SidePanel>

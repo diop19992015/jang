@@ -1,7 +1,7 @@
 ---
 titre: Définition et rôle de la comptabilité nationale
 accroche: Définition · Intérêt · Limites
-series: L2
+series: L2, STEG
 ordre: 5
 duree: 20
 demo: false

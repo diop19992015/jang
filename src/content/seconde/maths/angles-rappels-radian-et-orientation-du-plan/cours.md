@@ -1,7 +1,7 @@
 ---
 titre: "Angles : rappels, radian et orientation du plan"
 accroche: Longueur d’un arc et radian · Angle inscrit et quadrilatères inscriptibles · Angles orientés et relation de Chasles
-series: S1, S2, S3, S4, S5
+series: S1, S2, S3, S4, S5, STIDD
 ordre: 11
 duree: 45
 demo: false

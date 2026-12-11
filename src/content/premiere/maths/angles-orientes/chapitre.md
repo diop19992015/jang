@@ -1,7 +1,7 @@
 ---
 titre: Angles orientés
 accroche: Mesures et mesure principale · Relation de Chasles
-series: S1, S3
+series: S1, S3, STIDD
 ordre: 23
 duree: 45
 demo: false

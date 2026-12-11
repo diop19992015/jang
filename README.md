@@ -85,12 +85,12 @@ valeurs de repli ne servent qu'en développement.
 
 | Variable | Rôle |
 | --- | --- |
-| `APP_URL` | URL publique https (retours de paiement) |
+| `APP_URL` | URL publique https (retours de paiement et de connexion Google / Apple) |
 | `ADMIN_SECRET`, `AI_SESSION_SECRET`, `ACCOUNT_SESSION_SECRET` | Secrets HMAC des cookies auteur, appareil et compte |
 | `ADMIN_EMAIL`, `ADMIN_PASSWORD`, `ADMIN_DISABLED` | Espace auteur |
 | `CONTENT_EDITING` | `disk` / `off` ; par défaut, écriture autorisée en développement seulement |
 | `AI_PROVIDER`, `GEMINI_API_KEY`, `GEMINI_MODEL`, `GEMINI_MODEL_LITE` | Assistant IA |
-| `AI_ESSAI_*`, `AI_GRATUIT_*`, `AI_PREMIUM_*`, `AI_COUT_PHOTO` | Quotas IA par offre (jour, mois) |
+| `AI_ESSAI_*`, `AI_GRATUIT_*`, `AI_COUT_PHOTO` | Quotas IA de l'essai et du compte gratuit (jour, mois) ; Premium est illimité |
 | `SUPABASE_URL`, `SUPABASE_ANON_KEY`, `SUPABASE_SERVICE_ROLE_KEY` | Base (comptes, quota, abonnements) |
 | `AUTH_SMS` | `1` pour autoriser la connexion par SMS |
 | `PAYMENT_PROVIDER`, `WAVE_API_KEY`, `WAVE_WEBHOOK_SECRET` | Paiement |
@@ -131,6 +131,32 @@ identifiant.
 
 Dans Supabase → Authentication → Email Templates, le modèle **Magic Link** doit
 contenir `{{ .Token }}` pour envoyer un code plutôt qu'un lien.
+
+#### Connexion Google et Apple (`src/lib/account/oauth.ts`)
+
+La page Compte propose **Continuer avec Google** sur Android, **Continuer avec
+Apple** (compte iCloud) sur iPhone et iPad, les deux sur ordinateur, puis
+l'e-mail. Un bouton n'apparaît que si son fournisseur est activé dans Supabase.
+Le flux passe par Supabase Auth en PKCE, côté serveur : `/api/compte/oauth/google`
+(ou `apple`) → Google ou Apple → `/api/compte/oauth/retour` → cookie
+`jang_compte`. Le profil est créé par le trigger `on_auth_user_created`. Sans
+Supabase, en développement, la connexion est simulée.
+
+Configuration (tableau de bord Supabase, aucune variable à ajouter) :
+
+1. **Authentication → URL Configuration → Redirect URLs** : ajouter
+   `<APP_URL>/api/compte/oauth/retour`.
+2. **Google** : dans Google Cloud Console → APIs & Services → Credentials, créer
+   un *OAuth client ID* de type *Web application* avec pour URI de redirection
+   autorisée `https://<projet>.supabase.co/auth/v1/callback`. Coller le Client
+   ID et le Client Secret dans Supabase → Authentication → Providers → Google.
+3. **Apple** (compte Apple Developer payant) : créer un *App ID* avec *Sign in
+   with Apple*, puis un *Services ID* (domaine de l'app, retour
+   `https://<projet>.supabase.co/auth/v1/callback`) et une clé *.p8*. Dans
+   Supabase → Providers → Apple : Services ID, Team ID, Key ID et clé ; la clé
+   secrète générée expire au bout de 6 mois et doit être renouvelée.
+
+En production, définir `APP_URL` : l'adresse de retour en dépend.
 
 Le mode sans compte reste disponible. Une fois connecté, progression, notes
 (suppressions comprises) et profil sont fusionnés entre appareils

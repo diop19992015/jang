@@ -1,7 +1,7 @@
 ---
 titre: Le comportement du consommateur
 accroche: Courbe d'indifférence · Équilibre du consommateur · Biens complémentaires et substituables
-series: L2
+series: L2, STEG
 ordre: 13
 duree: 30
 demo: false

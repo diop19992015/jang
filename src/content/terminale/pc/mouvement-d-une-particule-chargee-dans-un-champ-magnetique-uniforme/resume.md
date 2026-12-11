@@ -1,7 +1,7 @@
 ---
 titre: P6. Mouvement d’une particule chargée dans un champ magnétique uniforme
 accroche: Force de Lorentz · Rayon et période de la trajectoire · Déflexion magnétique
-series: S1, S2, S3, S4, S5
+series: S1, S2, S3, S4, S5, STIDD
 ordre: 16
 duree: 60
 demo: false

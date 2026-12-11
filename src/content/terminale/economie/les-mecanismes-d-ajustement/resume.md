@@ -1,7 +1,7 @@
 ---
 titre: Les mécanismes d'ajustement
 accroche: Contrôle des changes, modification des parités et compensation des déficits.
-series: L2
+series: L2, STEG
 ordre: 10
 duree: 30
 demo: false

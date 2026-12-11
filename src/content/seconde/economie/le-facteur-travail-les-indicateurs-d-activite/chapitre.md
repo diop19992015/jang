@@ -1,7 +1,7 @@
 ---
 titre: "Le facteur travail : les indicateurs d’activité"
 accroche: Population active occupée et inoccupée · Taux d’activité, d’occupation et de chômage · Charge de la population active
-series: L2
+series: L2, STEG
 ordre: 11
 duree: 60
 demo: false

@@ -24,12 +24,16 @@ test("offres par défaut : 1 500 FCFA / 30 j et 4 000 FCFA / 90 j", () => {
   assert.equal(trouverOffre("gratuit-a-vie", {}), null);
 });
 
-test("limites IA par plan, surchargeables", () => {
+test("limites IA par plan, surchargeables ; Premium illimité", () => {
   assert.deepEqual(limitesIa("essai", {}), { jour: 3, mois: 30 });
   assert.deepEqual(limitesIa("gratuit", {}), { jour: 5, mois: 60 });
-  assert.deepEqual(limitesIa("premium", {}), { jour: 20, mois: 300 });
-  assert.equal(limitesIa("premium", { AI_DAILY_LIMIT: "12" }).jour, 12);
-  assert.equal(limitesIa("premium", { AI_PREMIUM_MOIS: "abc" }).mois, 300);
+  assert.deepEqual(limitesIa("gratuit", { AI_GRATUIT_JOUR: "8", AI_GRATUIT_MOIS: "abc" }), {
+    jour: 8,
+    mois: 60,
+  });
+  // Les anciennes variables de plafond Premium n'ont plus d'effet.
+  assert.equal(limitesIa("premium", {}), null);
+  assert.equal(limitesIa("premium", { AI_PREMIUM_JOUR: "20", AI_DAILY_LIMIT: "12" }), null);
 });
 
 test("une photo coûte 3 messages", () => {

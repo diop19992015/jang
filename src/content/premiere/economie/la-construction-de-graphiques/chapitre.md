@@ -1,7 +1,7 @@
 ---
 titre: La construction de graphiques
 accroche: Courbe · Diagrammes à barres, circulaire et à bâtons · Histogramme
-series: L2
+series: L2, STEG
 ordre: 16
 duree: 60
 demo: false

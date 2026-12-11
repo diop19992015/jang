@@ -1,7 +1,7 @@
 ---
 titre: Arithmétique
 accroche: Diviseurs, nombres premiers, PGCD et PPCM · Théorème de Gauss, identité de Bezout · Systèmes de numération · Congruences
-series: S1, S3
+series: S1, S3, STIDD
 ordre: 18
 duree: 45
 demo: false

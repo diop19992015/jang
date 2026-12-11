@@ -1,7 +1,7 @@
 ---
 titre: La mesure de l’investissement
 accroche: Taux d’investissement moyen et marginal · Efficacité marginale
-series: L2
+series: L2, STEG
 ordre: 18
 duree: 20
 demo: false

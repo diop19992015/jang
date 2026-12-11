@@ -1,7 +1,7 @@
 ---
 titre: Les relations Est-Ouest
 accroche: "Les blocs · Les crises : Berlin, Corée, Cuba · Du rapprochement à la chute du mur de Berlin"
-series: L, S1, S2, S3, S4, S5
+series: L1a, L1b, L'1, L2, LA, S1, S2, S3, S4, S5, STEG, STIDD
 ordre: 2
 duree: 45
 demo: false

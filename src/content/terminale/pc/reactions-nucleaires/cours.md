@@ -1,7 +1,7 @@
 ---
 titre: P15. Réactions nucléaires
 accroche: Énergie de liaison, équivalence masse-énergie · Radioactivité et loi de décroissance · Fission et fusion · Protection contre les rayonnements
-series: S1, S2, S3, S4, S5
+series: S1, S2, S3, S4, S5, STIDD
 ordre: 25
 duree: 80
 demo: false

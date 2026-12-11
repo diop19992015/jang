@@ -1,7 +1,7 @@
 ---
 titre: P6. Dipôles actifs
 accroche: Force électromotrice et résistance interne · Association de générateurs · Loi de Pouillet
-series: S1, S2, S3, S4, S5
+series: S1, S2, S3, S4, S5, STIDD
 ordre: 16
 duree: 40
 demo: false

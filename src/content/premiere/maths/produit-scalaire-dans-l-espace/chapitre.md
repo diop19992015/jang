@@ -1,7 +1,7 @@
 ---
 titre: Produit scalaire dans l’espace
 accroche: Orthogonalité · Expression analytique
-series: S1, S3
+series: S1, S3, STIDD
 ordre: 19
 duree: 45
 demo: false

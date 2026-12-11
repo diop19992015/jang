@@ -1,7 +1,7 @@
 ---
 titre: Primitives
 accroche: Définition et ensemble des primitives · Primitives des fonctions usuelles
-series: S1, S3
+series: S1, S3, STIDD
 ordre: 34
 duree: 45
 demo: false

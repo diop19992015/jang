@@ -1,7 +1,7 @@
 ---
 titre: C4. Le benzène
 accroche: Structure du noyau benzénique · Additions et substitutions
-series: S1, S2, S3, S4, S5
+series: S1, S2, S3, S4, S5, STIDD
 ordre: 26
 duree: 30
 demo: false

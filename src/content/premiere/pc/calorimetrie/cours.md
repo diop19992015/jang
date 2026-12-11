@@ -1,7 +1,7 @@
 ---
 titre: P4. Calorimétrie
 accroche: Chaleur et température · Quantité de chaleur, calorimètre · Chaleur latente
-series: S1, S2, S3, S4, S5
+series: S1, S2, S3, S4, S5, STIDD
 ordre: 15
 duree: 60
 demo: false

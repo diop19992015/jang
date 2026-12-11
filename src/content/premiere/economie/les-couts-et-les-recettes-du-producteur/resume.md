@@ -1,7 +1,7 @@
 ---
 titre: Les coûts et les recettes du producteur
 accroche: Coût total, fixe, variable et coûts moyens · Recette totale, moyenne et marginale
-series: L2
+series: L2, STEG
 ordre: 7
 duree: 45
 demo: false

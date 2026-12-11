@@ -1,7 +1,7 @@
 ---
 titre: L’offre
 accroche: Barème et courbe d’offre · Loi de l’offre
-series: L2
+series: L2, STEG
 ordre: 4
 duree: 20
 demo: false

@@ -1,7 +1,7 @@
 ---
 titre: P5. Généralités sur les champs magnétiques – Champs magnétiques des courants
 accroche: Vecteur champ magnétique · Champ d’un solénoïde · Champ magnétique terrestre
-series: S1, S2, S3, S4, S5
+series: S1, S2, S3, S4, S5, STIDD
 ordre: 15
 duree: 60
 demo: false

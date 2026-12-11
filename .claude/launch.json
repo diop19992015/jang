@@ -10,6 +10,22 @@
         "$env:ACCOUNT_SESSION_SECRET='secret-local-factice-uniquement-pour-tester-0123'; $env:AI_PROVIDER='mock'; $env:PAYWALL='on'; npx next start -p 3101"
       ],
       "port": 3101
+    },
+    {
+      "name": "jang-prod-ia",
+      "runtimeExecutable": "pwsh",
+      "runtimeArgs": [
+        "-NoProfile",
+        "-Command",
+        "$env:PAYWALL='on'; npx next start -p 3101"
+      ],
+      "port": 3101
+    },
+    {
+      "name": "jang-dev-ia",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["next", "dev", "-p", "3101"],
+      "port": 3101
     }
   ]
 }

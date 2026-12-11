@@ -1,7 +1,7 @@
 ---
 titre: Les formes de marché
 accroche: Tableau de Stackelberg · Concurrence pure et parfaite · Monopole
-series: L2
+series: L2, STEG
 ordre: 6
 duree: 45
 demo: false

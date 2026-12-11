@@ -1,7 +1,7 @@
 ---
 titre: Fonctions puissances et croissances comparées
 accroche: Logarithme et exponentielle de base a
-series: S1, S3
+series: S1, S3, STIDD
 ordre: 24
 duree: 45
 demo: false

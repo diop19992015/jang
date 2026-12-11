@@ -1,7 +1,7 @@
 ---
 titre: Situation de proportionnalité
 accroche: "Pourcentages : augmentation et diminution de t % · Échelles · Mouvement uniforme"
-series: L
+series: L1a, L1b, L'1, L2, LA, STEG
 ordre: 2
 duree: 45
 demo: false

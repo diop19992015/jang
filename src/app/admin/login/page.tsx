@@ -27,7 +27,7 @@ export default async function AdminLoginPage({
     <main className="mx-auto flex min-h-dvh w-full max-w-md flex-col justify-center px-5 py-12">
       <div className="glass rounded-3xl p-6 sm:p-8">
         <div className="flex items-center gap-3">
-          <span className="flex h-11 w-11 items-center justify-center rounded-2xl border border-line-strong bg-[var(--accent-soft)] font-display text-lg font-bold text-[var(--accent)]">
+          <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[var(--stylo)] font-display text-lg font-black text-[var(--stylo-contrast)]">
             J
           </span>
           <div>

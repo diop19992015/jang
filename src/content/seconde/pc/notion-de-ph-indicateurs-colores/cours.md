@@ -1,7 +1,7 @@
 ---
 titre: C9. Notion de pH – Indicateurs colorés
 accroche: Mesure du pH · Indicateurs colorés · Principe d’un dosage acido-basique
-series: S1, S2, S3, S4, S5
+series: S1, S2, S3, S4, S5, STIDD
 ordre: 34
 duree: 60
 demo: false

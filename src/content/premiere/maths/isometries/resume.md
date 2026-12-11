@@ -1,7 +1,7 @@
 ---
 titre: Isométries
 accroche: Définition et propriétés · Points invariants · Composition de deux isométries
-series: S1, S3
+series: S1, S3, STIDD
 ordre: 17
 duree: 45
 demo: false

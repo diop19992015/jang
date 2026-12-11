@@ -1,7 +1,7 @@
 ---
 titre: "P8. Condensateurs : capacité, énergie emmagasinée"
 accroche: Charge et décharge · Capacité · Énergie emmagasinée
-series: S1, S2, S3, S4, S5
+series: S1, S2, S3, S4, S5, STIDD
 ordre: 19
 duree: 40
 demo: false

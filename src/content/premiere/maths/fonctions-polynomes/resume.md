@@ -1,7 +1,7 @@
 ---
 titre: Fonctions polynômes
 accroche: Second degré · Troisième degré · Fonctions bicarrées
-series: L
+series: L1a, L1b, L'1, L2, LA, STEG
 ordre: 8
 duree: 45
 demo: false

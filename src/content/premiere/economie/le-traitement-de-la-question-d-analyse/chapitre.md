@@ -1,7 +1,7 @@
 ---
 titre: Le traitement de la question d’analyse
 accroche: "Introduction : accroche, problématique, plan · Développement · Conclusion : réponse et ouverture"
-series: L2
+series: L2, STEG
 ordre: 25
 duree: 60
 demo: false

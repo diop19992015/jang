@@ -6,7 +6,7 @@ import { fr } from "@/lib/i18n/fr";
 export default function NotFound() {
   return (
     <main className="mx-auto flex min-h-dvh w-full max-w-xl flex-col items-center justify-center px-5 py-16 text-center">
-      <span className="flex h-14 w-14 items-center justify-center rounded-2xl border border-line-strong bg-[var(--accent-soft)] font-display text-xl font-bold text-[var(--accent)]">
+      <span className="flex h-14 w-14 items-center justify-center rounded-2xl bg-[var(--stylo)] font-display text-xl font-black text-[var(--stylo-contrast)]">
         J
       </span>
       <p className="mt-6 font-mono text-[0.7rem] uppercase tracking-[0.24em] text-[var(--accent)]">

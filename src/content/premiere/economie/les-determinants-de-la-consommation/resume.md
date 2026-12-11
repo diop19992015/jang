@@ -1,7 +1,7 @@
 ---
 titre: Les déterminants de la consommation
 accroche: Le prix et le revenu · Effet de démonstration · Effet cliquet
-series: L2
+series: L2, STEG
 ordre: 12
 duree: 30
 demo: false

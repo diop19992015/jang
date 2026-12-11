@@ -1,7 +1,7 @@
 ---
 titre: Droites, plans, sphère
 accroche: Représentation paramétrique d’une droite · Équation cartésienne d’un plan · Équation d’une sphère
-series: S1, S3
+series: S1, S3, STIDD
 ordre: 20
 duree: 45
 demo: false

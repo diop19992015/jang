@@ -22,6 +22,7 @@ import {
   NIVEAU_LABELS,
   SERIES,
   SERIES_L,
+  SERIES_TECHNO,
   examenDuNiveau,
   niveauADesSeries,
   serieDuProfil,
@@ -29,13 +30,18 @@ import {
   type SerieId,
 } from "@/lib/types";
 
-/** Séries proposées, regroupées : littéraires puis scientifiques et techniques. */
+/** Séries proposées, regroupées : littéraires, scientifiques, technologiques. */
 const GROUPES_SERIES: { titre: string; series: readonly SerieId[] }[] = [
   { titre: fr.commencer.seriesLitteraires, series: SERIES_L },
   {
     titre: fr.commencer.seriesScientifiques,
-    series: SERIES.filter((serie) => !(SERIES_L as readonly string[]).includes(serie)),
+    series: SERIES.filter(
+      (serie) =>
+        !(SERIES_L as readonly string[]).includes(serie) &&
+        !(SERIES_TECHNO as readonly string[]).includes(serie),
+    ),
   },
+  { titre: fr.commencer.seriesTechno, series: SERIES_TECHNO },
 ];
 
 const NIVEAU_OPTIONS: {
@@ -138,7 +144,7 @@ export function OnboardingFlow({
     <main className="wrap flex min-h-dvh flex-col justify-center py-10">
       <div className="mx-auto w-full max-w-2xl">
         <div className="mb-8 text-center">
-          <span className="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl border border-line-strong bg-[var(--accent-soft)] font-display text-xl font-bold text-[var(--accent)]">
+          <span className="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl bg-[var(--stylo)] font-display text-xl font-black text-[var(--stylo-contrast)]">
             J
           </span>
           <p className="mt-3 text-[0.68rem] font-semibold uppercase tracking-[0.2em] text-[var(--accent)]">

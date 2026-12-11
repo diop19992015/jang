@@ -12,43 +12,43 @@
   color-scheme: dark;
 
   /* Fonds : ardoise vert-noir */
-  --bg: #17231f;
-  --bg-elevated: #1c2925;
-  --surface-solid: #1f2d28;
+  --bg: #121c19;
+  --bg-elevated: #17231f;
+  --surface-solid: #1a2723;
   --surface: rgba(237, 237, 230, 0.045);
   --surface-strong: rgba(237, 237, 230, 0.08);
   --surface-hover: rgba(237, 237, 230, 0.11);
   --overlay: rgba(10, 17, 15, 0.74);
 
   /* Traits de craie */
-  --border: rgba(237, 237, 230, 0.12);
-  --border-strong: rgba(237, 237, 230, 0.22);
-  --border-accent: rgba(169, 193, 245, 0.45);
+  --border: rgba(237, 237, 230, 0.14);
+  --border-strong: rgba(237, 237, 230, 0.26);
+  --border-accent: rgba(191, 210, 251, 0.5);
 
-  /* Texte craie (contrastes AA vérifiés sur --bg) */
-  --text: #edede6;
-  --text-soft: #cdd3ce;
-  --text-muted: #a5afa9;
-  --text-inverse: #17231f;
+  /* Texte craie : contrastes renforcés (AAA pour le texte courant) */
+  --text: #fafaf5;
+  --text-soft: #e2e7e3;
+  --text-muted: #bec8c2;
+  --text-inverse: #121c19;
 
   /* Accent par défaut : craie bleue */
-  --accent: #a9c1f5;
-  --accent-strong: #a9c1f5;
-  --accent-contrast: #17231f;
-  --accent-soft: rgba(169, 193, 245, 0.13);
-  --accent-glow: rgba(169, 193, 245, 0.2);
+  --accent: #bfd2fb;
+  --accent-strong: #bfd2fb;
+  --accent-contrast: #121c19;
+  --accent-soft: rgba(191, 210, 251, 0.14);
+  --accent-glow: rgba(191, 210, 251, 0.2);
 
   /* Cahier : marge, surligneur, lignes Séyès */
-  --marge: #f08a8a;
+  --marge: #f7a3a3;
   --surligneur: #ffe45c;
-  --surligneur-ink: #17231f;
+  --surligneur-ink: #121c19;
   /* Logo : craie bleue sur ardoise */
-  --stylo: #a9c1f5;
-  --stylo-contrast: #17231f;
-  --logo-mot: #edede6;
-  --regle: rgba(237, 237, 230, 0.1);
+  --stylo: #bfd2fb;
+  --stylo-contrast: #121c19;
+  --logo-mot: #fafaf5;
+  --regle: rgba(237, 237, 230, 0.09);
   --regle-fine: rgba(237, 237, 230, 0.035);
-  --marge-trait: rgba(240, 138, 138, 0.55);
+  --marge-trait: rgba(247, 163, 163, 0.6);
 
   /* Ombres */
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
@@ -209,6 +209,55 @@
   --accent-glow: rgba(132, 204, 22, 0.34);
   --border-accent: rgba(132, 204, 22, 0.38);
 }
+.accent-gestion {
+  --accent: #5eead4;
+  --accent-strong: #14b8a6;
+  --accent-soft: rgba(20, 184, 166, 0.14);
+  --accent-glow: rgba(20, 184, 166, 0.34);
+  --border-accent: rgba(94, 234, 212, 0.36);
+}
+.accent-construction {
+  --accent: #7dd3fc;
+  --accent-strong: #0ea5e9;
+  --accent-soft: rgba(14, 165, 233, 0.14);
+  --accent-glow: rgba(14, 165, 233, 0.34);
+  --border-accent: rgba(125, 211, 252, 0.36);
+}
+.accent-agronomie {
+  --accent: #fde047;
+  --accent-strong: #eab308;
+  --accent-soft: rgba(234, 179, 8, 0.14);
+  --accent-glow: rgba(234, 179, 8, 0.34);
+  --border-accent: rgba(253, 224, 71, 0.36);
+}
+.accent-agroalimentaire {
+  --accent: #fca5a5;
+  --accent-strong: #ef4444;
+  --accent-soft: rgba(239, 68, 68, 0.14);
+  --accent-glow: rgba(239, 68, 68, 0.34);
+  --border-accent: rgba(252, 165, 165, 0.36);
+}
+.accent-droit {
+  --accent: #a5b4fc;
+  --accent-strong: #6366f1;
+  --accent-soft: rgba(99, 102, 241, 0.14);
+  --accent-glow: rgba(99, 102, 241, 0.34);
+  --border-accent: rgba(165, 180, 252, 0.36);
+}
+.accent-management {
+  --accent: #fdba74;
+  --accent-strong: #f97316;
+  --accent-soft: rgba(249, 115, 22, 0.14);
+  --accent-glow: rgba(249, 115, 22, 0.34);
+  --border-accent: rgba(253, 186, 116, 0.36);
+}
+.accent-informatique {
+  --accent: #bef264;
+  --accent-strong: #84cc16;
+  --accent-soft: rgba(132, 204, 22, 0.14);
+  --accent-glow: rgba(132, 204, 22, 0.34);
+  --border-accent: rgba(190, 242, 100, 0.36);
+}
 .accent-espagnol {
   --accent: #fdba74;
   --accent-strong: #f97316;
@@ -302,6 +351,48 @@
   --accent-soft: rgba(77, 124, 15, 0.1);
   --accent-glow: rgba(77, 124, 15, 0.2);
 }
+[data-theme="clair"] .accent-gestion {
+  --accent: #0f766e;
+  --accent-strong: #0d9488;
+  --accent-soft: rgba(15, 118, 110, 0.1);
+  --accent-glow: rgba(15, 118, 110, 0.2);
+}
+[data-theme="clair"] .accent-construction {
+  --accent: #0369a1;
+  --accent-strong: #0284c7;
+  --accent-soft: rgba(3, 105, 161, 0.1);
+  --accent-glow: rgba(3, 105, 161, 0.2);
+}
+[data-theme="clair"] .accent-agronomie {
+  --accent: #a16207;
+  --accent-strong: #ca8a04;
+  --accent-soft: rgba(161, 98, 7, 0.1);
+  --accent-glow: rgba(161, 98, 7, 0.2);
+}
+[data-theme="clair"] .accent-agroalimentaire {
+  --accent: #b91c1c;
+  --accent-strong: #dc2626;
+  --accent-soft: rgba(185, 28, 28, 0.1);
+  --accent-glow: rgba(185, 28, 28, 0.2);
+}
+[data-theme="clair"] .accent-droit {
+  --accent: #4338ca;
+  --accent-strong: #4f46e5;
+  --accent-soft: rgba(67, 56, 202, 0.1);
+  --accent-glow: rgba(67, 56, 202, 0.2);
+}
+[data-theme="clair"] .accent-management {
+  --accent: #c2410c;
+  --accent-strong: #ea580c;
+  --accent-soft: rgba(194, 65, 12, 0.1);
+  --accent-glow: rgba(194, 65, 12, 0.2);
+}
+[data-theme="clair"] .accent-informatique {
+  --accent: #4d7c0f;
+  --accent-strong: #65a30d;
+  --accent-soft: rgba(77, 124, 15, 0.1);
+  --accent-glow: rgba(77, 124, 15, 0.2);
+}
 [data-theme="clair"] .accent-espagnol {
   --accent: #c2410c;
   --accent-strong: #ea580c;
@@ -337,8 +428,15 @@
   --radius-card: 1.1rem;
 }
 
-* {
-  border-color: var(--border);
+/* Couleur de bordure par défaut, dans la couche de base : les utilitaires
+   (border-[var(--border-accent)], border-red-400/25…) doivent pouvoir la
+   remplacer. Hors couche, elle l'emportait sur tous. */
+@layer base {
+  *,
+  ::before,
+  ::after {
+    border-color: var(--border);
+  }
 }
 
 html {
@@ -473,6 +571,24 @@ button, [role="button"] {
 .group:hover .pointilles,
 .group:focus-visible .pointilles {
   border-color: var(--stylo);
+}
+
+/* Blocs de cours ---------------------------------------------------------- */
+
+/* Remarque : écrite dans la marge, au stylo rouge. */
+.bloc-marge {
+  border-left: 2px solid var(--marge);
+  padding: 0.15rem 0 0.15rem 1rem;
+}
+
+/* Définition, « À retenir » : passées au surligneur. */
+.bloc-surligne {
+  background: color-mix(in srgb, var(--surligneur) 16%, transparent);
+  border-color: color-mix(in srgb, var(--surligneur) 70%, var(--text) 8%);
+}
+[data-theme="sombre"] .bloc-surligne {
+  background: color-mix(in srgb, var(--surligneur) 8%, transparent);
+  border-color: color-mix(in srgb, var(--surligneur) 40%, transparent);
 }
 
 /* Coup de surligneur sur un mot. */
@@ -764,7 +880,7 @@ mark {
 .prose-etude pre {
   padding: 1rem 1.1rem;
   border-radius: 0.9rem;
-  background: #111b18;
+  background: #0e1714;
   border: 1px solid var(--border);
   overflow-x: auto;
   font-size: 0.86rem;
@@ -1053,7 +1169,7 @@ mark {
 }
 
 [data-theme="sombre"] .btn-primary {
-  color: #111a17;
+  color: #0e1714;
 }
 
 .btn-primary:hover:not(:disabled) {

@@ -1,7 +1,7 @@
 ---
 titre: Le comportement du consommateur
 accroche: Fonction d’utilité · Droite de budget · Choix optimal
-series: L2
+series: L2, STEG
 ordre: 13
 duree: 20
 demo: false

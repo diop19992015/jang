@@ -1,7 +1,7 @@
 ---
 titre: P1. Phénomènes d’électrisation
 accroche: Électrisation par frottement, contact, influence · Interprétation électronique, Q = n·e · Conducteurs et isolants
-series: S1, S2, S3, S4, S5
+series: S1, S2, S3, S4, S5, STIDD
 ordre: 11
 duree: 30
 demo: false

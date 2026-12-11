@@ -32,7 +32,8 @@ export interface Droits {
   plan: PlanId;
   /** Cours complets et corrigés de tous les chapitres. */
   contenuComplet: boolean;
-  ia: LimitesIa;
+  /** Messages à l'assistant ; `null` : illimité (Premium). */
+  ia: LimitesIa | null;
 }
 
 function entier(raw: string | undefined, fallback: number): number {
@@ -61,14 +62,14 @@ export function trouverOffre(id: string, env: Env = process.env): Offre | null {
   return offres(env).find((offre) => offre.id === id) ?? null;
 }
 
-export function limitesIa(plan: PlanId, env: Env = process.env): LimitesIa {
+/**
+ * Limites de l'assistant par offre. Premium est illimité : seule reste la
+ * règle d'une réponse à la fois par élève (voir `InFlightGuard`).
+ */
+export function limitesIa(plan: PlanId, env: Env = process.env): LimitesIa | null {
   switch (plan) {
     case "premium":
-      return {
-        // AI_DAILY_LIMIT : nom historique, conservé pour compatibilité.
-        jour: entier(env.AI_PREMIUM_JOUR ?? env.AI_DAILY_LIMIT, 20),
-        mois: entier(env.AI_PREMIUM_MOIS, 300),
-      };
+      return null;
     case "gratuit":
       return {
         jour: entier(env.AI_GRATUIT_JOUR, 5),

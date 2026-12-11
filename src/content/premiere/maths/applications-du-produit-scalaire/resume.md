@@ -1,7 +1,7 @@
 ---
 titre: Applications du produit scalaire
 accroche: Distance d’un point à une droite · Lignes de niveau
-series: S1, S3
+series: S1, S3, STIDD
 ordre: 15
 duree: 45
 demo: false

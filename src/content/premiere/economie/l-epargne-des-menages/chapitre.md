@@ -1,7 +1,7 @@
 ---
 titre: L’épargne des ménages
 accroche: Formes de l’épargne · Propensions moyenne et marginale à épargner · Déterminants de l’épargne
-series: L2
+series: L2, STEG
 ordre: 14
 duree: 40
 demo: false

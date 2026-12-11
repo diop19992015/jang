@@ -1,7 +1,7 @@
 ---
 titre: Géométrie dans l’espace
 accroche: Produit vectoriel, produit mixte · Transformations élémentaires de l’espace
-series: S1, S3
+series: S1, S3, STIDD
 ordre: 29
 duree: 45
 demo: false

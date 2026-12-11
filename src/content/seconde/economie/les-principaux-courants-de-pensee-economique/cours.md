@@ -1,7 +1,7 @@
 ---
 titre: Les principaux courants de pensée économique
 accroche: "Classiques : science des richesses · Marxistes : anatomie du corps social · Néoclassiques : science de l’échange et des choix"
-series: L2
+series: L2, STEG
 ordre: 2
 duree: 20
 demo: false

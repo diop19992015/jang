@@ -1,7 +1,7 @@
 ---
 titre: "Le facteur travail : les indicateurs démographiques"
 accroche: Taux de croissance démographique · Taux de natalité et de mortalité · Accroissement naturel et migration nette
-series: L2
+series: L2, STEG
 ordre: 10
 duree: 60
 demo: false

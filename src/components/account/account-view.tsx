@@ -4,6 +4,7 @@ import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { Check, CloudCheck, CloudOff, Loader2, LogOut, Mail, RefreshCw, Sparkles } from "lucide-react";
 
+import { ConnexionExterne } from "@/components/account/connexion-externe";
 import { viderCacheExercices } from "@/components/exercises/use-exercice-details";
 import { useAccount } from "@/components/providers/account-provider";
 import { useUi } from "@/components/providers/ui-provider";
@@ -30,13 +31,21 @@ async function postJson(url: string, body: unknown): Promise<{ ok: boolean; data
   return { ok: response.ok, data };
 }
 
-function Connexion({ onConnecte }: { onConnecte: () => Promise<void> }) {
+function Connexion({
+  onConnecte,
+  fournisseurs,
+  erreurInitiale,
+}: {
+  onConnecte: () => Promise<void>;
+  fournisseurs: ("google" | "apple")[];
+  erreurInitiale: string | null;
+}) {
   const { toast } = useUi();
   const [identifiant, setIdentifiant] = useState("");
   const [code, setCode] = useState("");
   const [etape, setEtape] = useState<"identifiant" | "code">("identifiant");
   const [pending, setPending] = useState(false);
-  const [erreur, setErreur] = useState<string | null>(null);
+  const [erreur, setErreur] = useState<string | null>(erreurInitiale);
 
   const envoyer = async (event: FormEvent) => {
     event.preventDefault();
@@ -67,8 +76,9 @@ function Connexion({ onConnecte }: { onConnecte: () => Promise<void> }) {
 
   return (
     <GlassCard className="p-5 sm:p-6">
-      <h2 className="font-display text-[1.05rem] font-semibold text-ink">{t.connexion}</h2>
-      <p className="mt-1 text-[0.78rem] leading-relaxed text-ink-muted">{t.connexionTexte}</p>
+      <h2 className="font-display text-[1.05rem] font-semibold text-ink">{t.creerCompte}</h2>
+
+      {etape === "identifiant" && <ConnexionExterne actifs={fournisseurs} />}
 
       {etape === "identifiant" ? (
         <form onSubmit={envoyer} className="mt-4 space-y-3">
@@ -84,7 +94,6 @@ function Connexion({ onConnecte }: { onConnecte: () => Promise<void> }) {
               onChange={(event) => setIdentifiant(event.target.value)}
               placeholder="prenom@exemple.com"
             />
-            <span className="mt-1 block text-[0.66rem] text-ink-muted">{t.identifiantAide}</span>
           </label>
           <Button type="submit" size="md" disabled={pending}>
             {pending ? <Loader2 size={14} className="animate-spin" aria-hidden="true" /> : <Mail size={14} aria-hidden="true" />}
@@ -130,7 +139,10 @@ function Connexion({ onConnecte }: { onConnecte: () => Promise<void> }) {
       )}
 
       {erreur && (
-        <p role="alert" className="mt-3 rounded-lg border border-red-400/30 bg-red-500/10 px-3 py-2 text-[0.76rem] text-red-200">
+        <p
+          role="alert"
+          className="mt-3 rounded-lg border border-red-400/30 bg-red-500/10 px-3 py-2 text-[0.76rem] text-red-700 [[data-theme=sombre]_&]:text-red-200"
+        >
           {erreur}
         </p>
       )}
@@ -138,13 +150,34 @@ function Connexion({ onConnecte }: { onConnecte: () => Promise<void> }) {
   );
 }
 
-export function AccountView({ paiementId, echec }: { paiementId: string | null; echec: boolean }) {
+export function AccountView({
+  paiementId,
+  echec,
+  connexion,
+}: {
+  paiementId: string | null;
+  echec: boolean;
+  /** Retour de Google ou d'Apple. */
+  connexion: "ok" | "echec" | null;
+}) {
   const router = useRouter();
   const { toast } = useUi();
   const { etat, sync, rafraichir, deconnecter, synchroniser } = useAccount();
   const [achat, setAchat] = useState<string | null>(null);
   const [messagePaiement, setMessagePaiement] = useState<string | null>(null);
   const verifie = useRef(false);
+  const annonce = useRef(false);
+
+  // Retour de Google ou d'Apple : message, puis adresse nettoyée.
+  useEffect(() => {
+    if (!connexion || annonce.current || etat.chargement) return;
+    annonce.current = true;
+    if (connexion === "ok" && etat.connecte) {
+      toast(t.connexionOk, "success");
+      viderCacheExercices();
+    }
+    router.replace("/compte", { scroll: false });
+  }, [connexion, etat.chargement, etat.connecte, router, toast]);
 
   // Retour de Wave : on vérifie (et rapproche) le paiement côté serveur.
   useEffect(() => {
@@ -209,7 +242,7 @@ export function AccountView({ paiementId, echec }: { paiementId: string | null; 
 
   return (
     <div className="space-y-5">
-      <PageHeader title={t.title} description={t.subtitle} />
+      <PageHeader title={t.title} />
 
       {messagePaiement && (
         <p role="status" className="rounded-xl border border-[var(--border-accent)] bg-[var(--accent-soft)] px-4 py-3 text-[0.8rem] text-ink">
@@ -220,7 +253,11 @@ export function AccountView({ paiementId, echec }: { paiementId: string | null; 
       {!etat.comptesOuverts ? (
         <GlassCard className="p-5 text-[0.8rem] text-ink-muted">{t.fermes}</GlassCard>
       ) : !etat.connecte ? (
-        <Connexion onConnecte={onConnecte} />
+        <Connexion
+          onConnecte={onConnecte}
+          fournisseurs={etat.fournisseurs ?? []}
+          erreurInitiale={connexion === "echec" ? t.connexionEchec : null}
+        />
       ) : (
         <GlassCard className="p-5 sm:p-6">
           <div className="flex flex-wrap items-start justify-between gap-3">
@@ -273,9 +310,11 @@ export function AccountView({ paiementId, echec }: { paiementId: string | null; 
           </p>
         )}
         <p className="mt-2 text-[0.76rem] text-ink-muted">
-          {t.limites
-            .replace("{jour}", String(etat.limites.jour))
-            .replace("{mois}", String(etat.limites.mois))}
+          {etat.limites
+            ? t.limites
+                .replace("{jour}", String(etat.limites.jour))
+                .replace("{mois}", String(etat.limites.mois))
+            : t.limitesIllimite}
         </p>
 
         {etat.paywall && etat.paiement && (

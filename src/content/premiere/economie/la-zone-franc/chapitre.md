@@ -1,7 +1,7 @@
 ---
 titre: La zone franc
 accroche: Historique · Mécanismes et principes
-series: L2
+series: L2, STEG
 ordre: 24
 duree: 40
 demo: false

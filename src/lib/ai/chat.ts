@@ -102,17 +102,19 @@ export function mockAnswer(request: ChatRequest): string {
     return `${FR_REFUS}\n\nJe peux t'aider sur **${matiere || "toutes les matières du programme"}** : pose-moi une question sur ${chapitre}, ou envoie-moi ton exercice.`;
   }
 
+  // Réponses de démonstration : neutres, valables pour toutes les matières
+  // (sciences comme séries L), et annoncées comme telles dès la première ligne.
   if (hintOnly) {
     return [
       `**Indice — ${chapitre}**`,
       "",
-      "1. Relis l'énoncé et note ce qui est **donné** et ce qui est **demandé**.",
-      "2. Repère la propriété du cours qui relie ces deux informations.",
-      "3. Écris la relation littérale avant de remplacer par les valeurs.",
+      AVIS_DEMO,
       "",
-      "> Je ne donne pas la solution : essaie ces trois étapes, puis montre-moi ton brouillon.",
+      "1. Relis la consigne et note ce qui est **donné** et ce qui est **demandé**.",
+      "2. Retrouve dans ton cours la notion ou la méthode qui s'y rapporte.",
+      "3. Écris une première idée, même incomplète.",
       "",
-      "*Réponse de démonstration (« DÉMO »), aucune clé API configurée.*",
+      "Je ne donne pas la solution : essaie ces trois étapes, puis montre-moi ton brouillon.",
     ].join("\n");
   }
 
@@ -120,21 +122,19 @@ export function mockAnswer(request: ChatRequest): string {
     return [
       `**Correction guidée — ${chapitre}** ${image ? "📷 *(photo bien reçue)*" : ""}`.trim(),
       "",
-      "**Étape 1 — Ce que dit l'énoncé**",
-      "Identifie les données et la grandeur cherchée. Note les unités.",
+      AVIS_DEMO,
       "",
-      "**Étape 2 — La méthode du programme**",
-      "Écris la relation générale, puis isole l'inconnue **avant** tout calcul numérique.",
+      "**Étape 1 — La consigne**",
+      "Reformule avec tes mots ce qui est demandé.",
       "",
-      "**Étape 3 — Le calcul**",
-      "$$X = \\frac{\\text{grandeur donnée}}{\\text{coefficient}}$$",
+      "**Étape 2 — Ce que dit le cours**",
+      "Repère la définition, la règle ou la méthode utile.",
+      "",
+      "**Étape 3 — Ta réponse**",
+      "Compare-la, étape par étape, avec la méthode du cours.",
       "",
       "**Étape 4 — Vérification**",
-      "Contrôle l'ordre de grandeur et l'unité du résultat.",
-      "",
-      "> ⚠️ Erreur fréquente : oublier de convertir les unités (cm → m, min → s).",
-      "",
-      `Pour une correction complète, configure une clé API dans \`.env.local\` (voir README). En attendant, ceci est une **réponse de démonstration (« DÉMO »)**.`,
+      "Relis : ta réponse répond-elle bien à la question posée ?",
     ].join("\n");
   }
 
@@ -142,11 +142,11 @@ export function mockAnswer(request: ChatRequest): string {
     return [
       `**Interrogation — ${chapitre}**`,
       "",
+      AVIS_DEMO,
+      "",
       "Question 1 : donne la **définition** de la notion principale de ce chapitre, avec un exemple.",
       "",
-      "> Réponds, puis je corrige et j'enchaîne avec une deuxième question.",
-      "",
-      "*Démonstration (« DÉMO »).*",
+      "Réponds, puis je corrige et j'enchaîne avec une deuxième question.",
     ].join("\n");
   }
 
@@ -154,41 +154,35 @@ export function mockAnswer(request: ChatRequest): string {
     return [
       `## ${chapitre}`,
       "",
-      "**L'idée principale.** Ce chapitre relie une notion de cours à une méthode de calcul. Retiens d'abord la définition, puis la formule, puis l'application.",
+      AVIS_DEMO,
+      "",
+      "**L'idée principale.** Commence par le résumé du chapitre : il tient en un écran.",
       "",
       "**À savoir par cœur**",
-      "- La définition exacte, avec ses hypothèses.",
-      "- La formule et les unités.",
-      "- Une méthode type en trois étapes.",
-      "",
-      "**Exemple**",
-      "$$f'(a) = \\lim_{h \\to 0} \\frac{f(a+h) - f(a)}{h}$$",
-      "",
-      "On calcule le taux d'accroissement, on simplifie, puis on passe à la limite.",
-      "",
-      "*Réponse de démonstration (« DÉMO »). Configure `AI_PROVIDER` pour une réponse complète.*",
+      "- Les définitions et les notions clés.",
+      "- Les méthodes ou les exemples types du cours.",
+      "- La partie « Ce qu'il faut retenir », en fin de chapitre.",
     ].join("\n");
   }
 
   return [
     `**${question || "Ta question"}**`,
     "",
-    "Bonne question ! Voici la démarche attendue au Sénégal.",
+    AVIS_DEMO,
     "",
-    "**1. La notion**",
-    `Dans ${chapitre}, on part toujours de la définition du cours, puis on applique une méthode.`,
+    "**1. Ce que dit le cours**",
+    `Dans ${chapitre}, repars de la définition ou de l'idée principale.`,
     "",
-    "**2. La formule clé**",
-    "$$\\Delta = \\text{valeur finale} - \\text{valeur initiale}$$",
+    "**2. La méthode**",
+    "Applique la méthode vue en classe, étape par étape.",
     "",
-    "**3. Application**",
-    "Remplace par les valeurs de ton énoncé, en gardant les unités du système international.",
-    "",
-    "> Astuce : écris la relation littérale, encadre le résultat, vérifie l'unité.",
-    "",
-    "*Ceci est une **réponse de démonstration (« DÉMO »)** : aucune clé API n'est configurée sur ce serveur.*",
+    "**3. Vérifie**",
+    "Relis ta réponse avec le résumé du chapitre.",
   ].join("\n");
 }
 
+const AVIS_DEMO =
+  "> **Mode démonstration (« DÉMO »)** : l'assistant n'est pas encore branché sur ce serveur. Voici seulement la forme d'une réponse.";
+
 const FR_REFUS =
-  "Je suis Jàng, ton assistant de révision. Je réponds uniquement aux questions de Maths, de Physique-Chimie et de SVT.";
+  "Je suis Jàng, ton assistant de révision. Je réponds aux questions sur tes cours et tes exercices.";

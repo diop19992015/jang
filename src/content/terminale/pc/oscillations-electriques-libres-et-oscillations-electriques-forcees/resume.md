@@ -1,7 +1,7 @@
 ---
 titre: P10. Oscillations électriques libres et oscillations électriques forcées
 accroche: Oscillations libres d’un circuit (L, C) · Régime forcé d’un circuit (R, L, C) · Impédance, résonance, bande passante · Puissance moyenne et facteur de puissance
-series: S1, S2, S3, S4, S5
+series: S1, S2, S3, S4, S5, STIDD
 ordre: 20
 duree: 90
 demo: false

@@ -1,7 +1,7 @@
 ---
 titre: Séries statistiques à deux variables
 accroche: Nuage de points · Ajustement à main levée · Méthode de Mayer
-series: L
+series: L1a, L1b, L'1, L2, LA, STEG
 ordre: 12
 duree: 45
 demo: false

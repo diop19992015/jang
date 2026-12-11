@@ -1,7 +1,7 @@
 ---
 titre: P2. Généralités sur le courant électrique
 accroche: Circuit et symboles normalisés · Montages en série et en dérivation · Effets, sens et nature du courant
-series: S1, S2, S3, S4, S5
+series: S1, S2, S3, S4, S5, STIDD
 ordre: 12
 duree: 30
 demo: false

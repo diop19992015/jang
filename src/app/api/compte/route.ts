@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 
+import { fournisseursActifs } from "@/lib/account/oauth";
 import { offres, paywallActif } from "@/lib/billing/plans";
 import { readAccountSession, ACCOUNT_COOKIE } from "@/lib/account/session";
 import { viewerFromAccount } from "@/lib/account/viewer";
@@ -10,12 +11,20 @@ import { accountsEnabled } from "@/lib/server/store";
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
-/** État du compte : connecté ?, offre, échéance, limites, offres à vendre. */
+/**
+ * État du compte : connecté ?, offre, échéance, limites, offres à vendre et
+ * connexions Google / Apple disponibles.
+ */
 export async function GET(request: Request) {
   const compte = readAccountSession(request);
-  const viewer = await viewerFromAccount(compte);
+  const comptesOuverts = accountsEnabled();
+  const [viewer, fournisseurs] = await Promise.all([
+    viewerFromAccount(compte),
+    comptesOuverts && !compte ? fournisseursActifs() : Promise.resolve([]),
+  ]);
   return json({
-    comptesOuverts: accountsEnabled(),
+    comptesOuverts,
+    fournisseurs,
     connecte: Boolean(compte),
     identifiant: compte?.identifiant ?? null,
     plan: viewer.droits.plan,

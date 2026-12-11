@@ -1,7 +1,7 @@
 ---
 titre: Les formes et les fonctions de la monnaie
 accroche: Le troc · L’évolution des formes de la monnaie · Les fonctions de la monnaie
-series: L2
+series: L2, STEG
 ordre: 21
 duree: 40
 

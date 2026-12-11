@@ -34,11 +34,14 @@ import type { Offre, PlanId } from "@/lib/billing/plans";
 export interface AccountState {
   chargement: boolean;
   comptesOuverts: boolean;
+  /** Connexions Google / Apple activées (vide si aucune ou déjà connecté). */
+  fournisseurs: ("google" | "apple")[];
   connecte: boolean;
   identifiant: string | null;
   plan: PlanId;
   actifJusquAu: string | null;
-  limites: { jour: number; mois: number };
+  /** Limites de l'assistant ; `null` : illimité (Premium). */
+  limites: { jour: number; mois: number } | null;
   contenuComplet: boolean;
   paywall: boolean;
   paiement: "wave" | "simulation" | null;
@@ -58,6 +61,7 @@ interface AccountContextValue {
 const INITIAL: AccountState = {
   chargement: true,
   comptesOuverts: false,
+  fournisseurs: [],
   connecte: false,
   identifiant: null,
   plan: "essai",

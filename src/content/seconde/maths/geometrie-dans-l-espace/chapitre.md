@@ -1,7 +1,7 @@
 ---
 titre: Géométrie dans l’espace
 accroche: Perspective cavalière · Positions relatives de droites et de plans · Orthogonalité dans l’espace
-series: S1, S2, S3, S4, S5
+series: S1, S2, S3, S4, S5, STIDD
 ordre: 15
 duree: 45
 demo: false

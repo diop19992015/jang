@@ -33,7 +33,7 @@ import { GlassCard } from "@/components/ui/glass-card";
 import { Badge } from "@/components/ui/primitives";
 import { fr } from "@/lib/i18n/fr";
 import { SERIE_DETAIL } from "@/lib/series";
-import { SERIE_LABELS, NIVEAUX, SERIES, estSerieL, niveauADesSeries, type NiveauId, type SerieId } from "@/lib/types";
+import { SERIE_LABELS, NIVEAUX, SERIES, estSerieL, estSerieTechno, niveauADesSeries, type NiveauId, type SerieId } from "@/lib/types";
 import { cn } from "@/lib/utils";
 
 interface BeforeInstallPromptEvent extends Event {
@@ -378,7 +378,16 @@ export function SettingsView() {
                     ))}
                   </optgroup>
                   <optgroup label={fr.commencer.seriesScientifiques}>
-                    {SERIES.filter((option) => !estSerieL(option)).map((option) => (
+                    {SERIES.filter((option) => !estSerieL(option) && !estSerieTechno(option)).map(
+                      (option) => (
+                        <option key={option} value={option}>
+                          {fr.series[option]}
+                        </option>
+                      ),
+                    )}
+                  </optgroup>
+                  <optgroup label={fr.commencer.seriesTechno}>
+                    {SERIES.filter((option) => estSerieTechno(option)).map((option) => (
                       <option key={option} value={option}>
                         {fr.series[option]}
                       </option>
@@ -463,7 +472,9 @@ export function SettingsView() {
                 </p>
               </div>
               <div className="rounded-xl border border-line bg-[var(--surface)] px-3 py-2.5">
-                <p className="font-display text-lg font-semibold text-ink">{remaining}</p>
+                <p className="font-display text-lg font-semibold text-ink">
+                  {remaining === null ? "∞" : remaining}
+                </p>
                 <p className="text-[0.64rem] uppercase tracking-[0.12em] text-ink-muted">
                   {fr.reglages.quotaIa}
                 </p>

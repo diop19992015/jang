@@ -1,7 +1,7 @@
 ---
 titre: Étude de fonctions
 accroche: Asymptotes et symétries · Fonctions polynômes, rationnelles, irrationnelles, trigonométriques
-series: S1, S3
+series: S1, S3, STIDD
 ordre: 33
 duree: 45
 demo: false

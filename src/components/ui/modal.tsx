@@ -176,7 +176,8 @@ interface PanelProps {
   open: boolean;
   onClose: () => void;
   title: string;
-  subtitle?: string;
+  /** Texte ou élément (ex. le contexte cliquable de l'assistant). */
+  subtitle?: ReactNode;
   badge?: string;
   /** Ton du badge : `demo` (ambre) par défaut, `accent` pour un fournisseur réel. */
   badgeTone?: "demo" | "accent";
@@ -225,7 +226,7 @@ export function SidePanel({
         aria-labelledby={titleId}
         tabIndex={-1}
         className={cn(
-          "glass-strong absolute inset-0 flex flex-col overflow-hidden border-line-strong",
+          "absolute inset-0 flex flex-col overflow-hidden border-line-strong bg-[var(--surface-solid)] shadow-[var(--shadow-lg)]",
           "animate-sheet-up",
           "md:inset-y-3 md:right-3 md:left-auto md:w-[min(27rem,42vw)] md:rounded-3xl md:border",
           "md:animate-panel-in",
@@ -255,7 +256,7 @@ export function SidePanel({
               )}
             </div>
             {subtitle && (
-              <p className="mt-0.5 truncate text-[0.72rem] text-ink-muted">{subtitle}</p>
+              <div className="mt-0.5 truncate text-[0.72rem] text-ink-muted">{subtitle}</div>
             )}
           </div>
           <div className="flex shrink-0 items-center gap-1">

@@ -1,7 +1,7 @@
 ---
 titre: Le financement de l’investissement
 accroche: Autofinancement · Emprunt, émission de titres, aide, crédit-bail
-series: L2
+series: L2, STEG
 ordre: 19
 duree: 20
 demo: false

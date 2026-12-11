@@ -1,7 +1,7 @@
 ---
 titre: "Fonctions numériques : étude de fonctions"
 accroche: Partie entière · Fonctions x², ax² + bx + c, x³ · Fonctions inverse, homographiques et racine carrée
-series: S1, S2, S3, S4, S5
+series: S1, S2, S3, S4, S5, STIDD
 ordre: 19
 duree: 45
 demo: false

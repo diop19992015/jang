@@ -1,7 +1,7 @@
 ---
 titre: El ensayo y la civilización hispánica
 accroche: Construire un ensayo · Connecteurs et expressions de l'opinion · España democrática y las autonomías · América Latina y África
-series: L1b, L'1, L2
+series: L1b, L'1, L2, STEG
 ordre: 2
 duree: 55
 demo: false

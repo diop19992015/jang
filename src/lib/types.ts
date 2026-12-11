@@ -26,12 +26,39 @@ export type NiveauId = (typeof NIVEAUX)[number];
  * l'histoire-géographie suivent le même programme dans toutes les séries L.
  * Les séries scientifiques et techniques sont distinctes car leurs programmes
  * de mathématiques, de physique-chimie et de SVT diffèrent.
+ *
+ * Séries technologiques (lycées techniques, orientation par la CNOT) :
+ * - STEG  : sciences et technologies de l'économie et de la gestion
+ *           (ex-série G) : gestion comptable et financière, économie, maths ;
+ * - STIDD : sciences et technologies industrielles du développement durable
+ *           (remplace T1 et T2, décret de 2022) : maths, physique-chimie
+ *           et technologie industrielle.
  */
-export const SERIES = ["L1a", "L1b", "Lp1", "L2", "LA", "S1", "S2", "S3", "S4", "S5"] as const;
+export const SERIES = [
+  "L1a",
+  "L1b",
+  "Lp1",
+  "L2",
+  "LA",
+  "S1",
+  "S2",
+  "S3",
+  "S4",
+  "S5",
+  "STEG",
+  "STIDD",
+] as const;
 export type SerieId = (typeof SERIES)[number];
 
 /** Séries littéraires. */
 export const SERIES_L = ["L1a", "L1b", "Lp1", "L2", "LA"] as const satisfies readonly SerieId[];
+
+/** Séries technologiques des lycées techniques. */
+export const SERIES_TECHNO = ["STEG", "STIDD"] as const satisfies readonly SerieId[];
+
+export function estSerieTechno(serie: SerieId | null | undefined): boolean {
+  return !!serie && (SERIES_TECHNO as readonly string[]).includes(serie);
+}
 
 export function estSerieL(serie: SerieId | null | undefined): boolean {
   return !!serie && (SERIES_L as readonly string[]).includes(serie);
@@ -76,6 +103,13 @@ export const MATIERES = [
   "anglais",
   "philosophie",
   "economie",
+  "gestion",
+  "construction",
+  "agronomie",
+  "agroalimentaire",
+  "droit",
+  "management",
+  "informatique",
   "latin",
   "grec",
   "arabe",
@@ -113,6 +147,8 @@ export const SERIE_LABELS: Record<SerieId, string> = {
   S3: "S3",
   S4: "S4",
   S5: "S5",
+  STEG: "STEG",
+  STIDD: "STIDD",
 };
 
 export const MATIERE_LABELS: Record<MatiereId, string> = {
@@ -125,6 +161,13 @@ export const MATIERE_LABELS: Record<MatiereId, string> = {
   anglais: "Anglais",
   philosophie: "Philosophie",
   economie: "Économie",
+  gestion: "Gestion comptable et financière",
+  construction: "Construction mécanique",
+  agronomie: "Sciences et techniques agricoles",
+  agroalimentaire: "Technologie agroalimentaire",
+  droit: "Droit",
+  management: "Management des organisations",
+  informatique: "Informatique de gestion",
   latin: "Latin",
   grec: "Grec ancien",
   arabe: "Arabe",
@@ -145,7 +188,12 @@ export const MATIERES_DU_NIVEAU: Record<NiveauId, MatiereId[]> = {
     "histoire",
     "geographie",
     "economie",
+    "gestion",
+    "droit",
+    "management",
+    "informatique",
     "anglais",
+    "espagnol",
     "pc",
     "svt",
   ],
@@ -155,6 +203,11 @@ export const MATIERES_DU_NIVEAU: Record<NiveauId, MatiereId[]> = {
     "histoire",
     "geographie",
     "economie",
+    "gestion",
+    // Matières propres à la série STEG.
+    "droit",
+    "management",
+    "informatique",
     "anglais",
     // Matières propres aux séries littéraires (L1a, L1b, L'1, L2, LA).
     "latin",
@@ -174,6 +227,13 @@ export const MATIERES_DU_NIVEAU: Record<NiveauId, MatiereId[]> = {
     "histoire",
     "geographie",
     "economie",
+    "gestion",
+    "construction",
+    "agronomie",
+    "agroalimentaire",
+    "droit",
+    "management",
+    "informatique",
     "anglais",
     "philosophie",
     "latin",

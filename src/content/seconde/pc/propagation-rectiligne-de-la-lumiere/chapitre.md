@@ -1,7 +1,7 @@
 ---
 titre: P13. Propagation rectiligne de la lumière
 accroche: Sources et récepteurs · Ombre et pénombre · Chambre noire, éclipses
-series: S1, S2, S3, S4, S5
+series: S1, S2, S3, S4, S5, STIDD
 ordre: 23
 duree: 30
 demo: false
