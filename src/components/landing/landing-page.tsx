@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect } from "react";
-import { ArrowRight, Check, ShieldCheck } from "lucide-react";
+import { ArrowRight, Check, Settings, ShieldCheck } from "lucide-react";
 
 import { Logo } from "@/components/brand/logo";
 import { Reveal } from "@/components/effects/reveal";
@@ -13,34 +13,12 @@ import { ButtonLink } from "@/components/ui/button";
 import { SectionHeading } from "@/components/ui/primitives";
 import { fr } from "@/lib/i18n/fr";
 
-type LigneSommaire = {
-  cle: string;
-  label: string;
-  exam: string;
-  href: string;
-};
-
-/* Les niveaux, présentés comme le sommaire d'un cahier. */
-const SOMMAIRE: LigneSommaire[] = [
-  { cle: "3eme", label: fr.niveaux["3eme"], exam: "BFEM", href: "/commencer?niveau=3eme" },
-  {
-    cle: "seconde-premiere",
-    label: "Seconde · Première",
-    exam: "BAC",
-    href: "/commencer?niveau=seconde",
-  },
-  {
-    cle: "terminale-s",
-    label: `${fr.niveaux.terminale} S`,
-    exam: "BAC",
-    href: "/commencer?niveau=terminale&serie=S1",
-  },
-  {
-    cle: "terminale-l",
-    label: `${fr.niveaux.terminale} L`,
-    exam: "BAC",
-    href: "/commencer?niveau=terminale&serie=L2",
-  },
+/* Les niveaux, présentés comme le sommaire d'un cahier (texte seul, sans lien). */
+const SOMMAIRE = [
+  { label: fr.niveaux["3eme"], exam: "BFEM" },
+  { label: "Seconde · Première", exam: "BAC" },
+  { label: `${fr.niveaux.terminale} S`, exam: "BAC" },
+  { label: `${fr.niveaux.terminale} L`, exam: "BAC" },
 ];
 
 export function LandingPage() {
@@ -101,8 +79,8 @@ export function LandingPage() {
               </div>
             </div>
 
-            {/* Les niveaux, en sommaire : chaque ligne mène au choix du parcours. */}
-            <nav aria-labelledby="titre-sommaire" className="lg:max-w-md">
+            {/* Les niveaux, en sommaire. */}
+            <section aria-labelledby="titre-sommaire" className="lg:max-w-md">
               <h2
                 id="titre-sommaire"
                 className="note-main text-[2.1rem] text-[var(--stylo)]"
@@ -111,23 +89,14 @@ export function LandingPage() {
               </h2>
               <ul className="mt-2">
                 {SOMMAIRE.map((ligne) => (
-                  <li key={ligne.cle}>
-                    <Link
-                      href={ligne.href}
-                      className="group flex items-baseline gap-2.5 rounded-md py-3 focus-visible:outline-offset-4"
-                    >
-                      <span className="font-display text-[1.15rem] font-extrabold text-ink transition-colors group-hover:text-[var(--stylo)]">
-                        {ligne.label}
-                      </span>
-                      <span className="pointilles min-w-6 flex-1 -translate-y-1" aria-hidden="true" />
-                      <span className="text-[0.85rem] font-bold text-[var(--marge)]">
-                        {ligne.exam}
-                      </span>
-                    </Link>
+                  <li key={ligne.label} className="flex items-baseline gap-2.5 py-3">
+                    <span className="font-display text-[1.15rem] font-extrabold text-ink">{ligne.label}</span>
+                    <span className="pointilles min-w-6 flex-1 -translate-y-1" aria-hidden="true" />
+                    <span className="text-[0.85rem] font-bold text-[var(--marge)]">{ligne.exam}</span>
                   </li>
                 ))}
               </ul>
-            </nav>
+            </section>
           </div>
         </div>
       </section>
@@ -204,11 +173,18 @@ export function LandingPage() {
         <div className="wrap flex flex-col gap-6 py-10 sm:flex-row sm:items-start sm:justify-between">
           <Logo />
 
-          <nav aria-label="Pied de page" className="text-[0.88rem] text-ink-muted">
-            <Link href="/reglages" className="hover:text-ink">
+          {/* Seul lien du pied de page : les réglages d'apparence, accessibles sans parcours. */}
+          {/* Styles posés hors de `.btn` et couleur sur le span : les règles globales
+              `.btn` et `a { color: inherit }` l'emporteraient sur les utilitaires. */}
+          <Link
+            href="/apparence"
+            className="inline-flex self-start rounded-full border border-[var(--border-accent)] bg-[var(--accent-soft)] px-5 py-2.5 transition-colors hover:border-[var(--accent)]"
+          >
+            <span className="inline-flex items-center gap-2 text-[0.95rem] font-semibold text-[var(--accent)]">
+              <Settings size={17} aria-hidden="true" />
               {fr.nav.reglages}
-            </Link>
-          </nav>
+            </span>
+          </Link>
         </div>
         <div className="wrap flex flex-col gap-2 border-t border-line py-5 text-[0.78rem] text-ink-muted sm:flex-row sm:items-center sm:justify-between">
           <span>

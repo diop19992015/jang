@@ -116,10 +116,104 @@ function Section({
   );
 }
 
+/** Thème, taille du texte, animations et mode léger : aussi seul sur /apparence. */
+export function SectionApparence() {
+  const { settings, lite, autoLite, setSetting } = useSettings();
+  return (
+    <Section
+      icon={<Palette size={17} aria-hidden="true" />}
+      title={fr.reglages.apparence}
+      description={fr.reglages.apparenceAide}
+    >
+      <div className="space-y-4">
+        <div>
+          <p className="mb-1.5 flex items-center gap-1.5 text-[0.78rem] font-medium text-ink-soft">
+            {fr.reglages.theme}
+            {lite && (
+              <span className="inline-flex items-center gap-1 text-[0.62rem] text-ink-muted">
+                <Zap size={10} aria-hidden="true" />
+                {fr.reglages.modeLegerActif}
+              </span>
+            )}
+          </p>
+          <Segmented
+            label={fr.reglages.theme}
+            value={settings.theme}
+            onChange={(value) => setSetting("theme", value)}
+            options={[
+              { value: "clair", label: fr.reglages.themeClair },
+              { value: "sombre", label: fr.reglages.themeSombre },
+              { value: "systeme", label: fr.reglages.themeSysteme },
+            ]}
+          />
+        </div>
+
+        <div>
+          <p className="mb-1.5 flex items-center gap-1.5 text-[0.78rem] font-medium text-ink-soft">
+            <Type size={12} aria-hidden="true" />
+            {fr.reglages.tailleTexte}
+          </p>
+          <Segmented
+            label={fr.reglages.tailleTexte}
+            value={settings.tailleTexte}
+            onChange={(value) => setSetting("tailleTexte", value)}
+            options={[
+              { value: "petit", label: fr.reglages.petit },
+              { value: "normal", label: fr.reglages.normal },
+              { value: "grand", label: fr.reglages.grand },
+            ]}
+          />
+        </div>
+
+        <div>
+          <p className="mb-1.5 text-[0.78rem] font-medium text-ink-soft">
+            {fr.reglages.animations}
+          </p>
+          <Segmented
+            label={fr.reglages.animations}
+            value={settings.animations}
+            onChange={(value) => setSetting("animations", value)}
+            options={[
+              { value: "auto", label: fr.reglages.animationsAuto },
+              { value: "reduites", label: fr.reglages.animationsReduites },
+            ]}
+          />
+        </div>
+
+        <div>
+          <p className="mb-1.5 flex items-center gap-1.5 text-[0.78rem] font-medium text-ink-soft">
+            <Zap size={12} aria-hidden="true" />
+            {fr.reglages.modeLeger}
+          </p>
+          <Segmented
+            label={fr.reglages.modeLeger}
+            value={settings.modeLeger}
+            onChange={(value) => setSetting("modeLeger", value)}
+            options={[
+              { value: "auto", label: fr.reglages.modeAuto },
+              { value: "actif", label: fr.reglages.modeActif },
+              { value: "inactif", label: fr.reglages.modeInactif },
+            ]}
+          />
+          <p className="mt-1.5 text-[0.66rem] leading-relaxed text-ink-muted">
+            {fr.reglages.modeLegerAide}
+          </p>
+          {autoLite && (
+            <p className="mt-1 inline-flex items-center gap-1 text-[0.66rem] text-emerald-700 [[data-theme=sombre]_&]:text-emerald-300">
+              <Check size={11} aria-hidden="true" />
+              {fr.reglages.modeLegerDetecte}
+            </p>
+          )}
+        </div>
+      </div>
+    </Section>
+  );
+}
+
 export function SettingsView() {
   const router = useRouter();
   const { profile, updateProfile, resetProfile } = useProfile();
-  const { settings, lite, autoLite, setSetting, reset: resetSettings } = useSettings();
+  const { settings, reset: resetSettings } = useSettings();
   const { progress, reset: resetProgress } = useProgress();
   const { notes, reset: resetNotes } = useNotes();
   const { conversations, remaining } = useAi();
@@ -222,93 +316,7 @@ export function SettingsView() {
       />
 
       <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
-        <Section
-          icon={<Palette size={17} aria-hidden="true" />}
-          title={fr.reglages.apparence}
-          description={fr.reglages.apparenceAide}
-        >
-          <div className="space-y-4">
-            <div>
-              <p className="mb-1.5 flex items-center gap-1.5 text-[0.78rem] font-medium text-ink-soft">
-                {fr.reglages.theme}
-                {lite && (
-                  <span className="inline-flex items-center gap-1 text-[0.62rem] text-ink-muted">
-                    <Zap size={10} aria-hidden="true" />
-                    {fr.reglages.modeLegerActif}
-                  </span>
-                )}
-              </p>
-              <Segmented
-                label={fr.reglages.theme}
-                value={settings.theme}
-                onChange={(value) => setSetting("theme", value)}
-                options={[
-                  { value: "clair", label: fr.reglages.themeClair },
-                  { value: "sombre", label: fr.reglages.themeSombre },
-                  { value: "systeme", label: fr.reglages.themeSysteme },
-                ]}
-              />
-            </div>
-
-            <div>
-              <p className="mb-1.5 flex items-center gap-1.5 text-[0.78rem] font-medium text-ink-soft">
-                <Type size={12} aria-hidden="true" />
-                {fr.reglages.tailleTexte}
-              </p>
-              <Segmented
-                label={fr.reglages.tailleTexte}
-                value={settings.tailleTexte}
-                onChange={(value) => setSetting("tailleTexte", value)}
-                options={[
-                  { value: "petit", label: fr.reglages.petit },
-                  { value: "normal", label: fr.reglages.normal },
-                  { value: "grand", label: fr.reglages.grand },
-                ]}
-              />
-            </div>
-
-            <div>
-              <p className="mb-1.5 text-[0.78rem] font-medium text-ink-soft">
-                {fr.reglages.animations}
-              </p>
-              <Segmented
-                label={fr.reglages.animations}
-                value={settings.animations}
-                onChange={(value) => setSetting("animations", value)}
-                options={[
-                  { value: "auto", label: fr.reglages.animationsAuto },
-                  { value: "reduites", label: fr.reglages.animationsReduites },
-                ]}
-              />
-            </div>
-
-            <div>
-              <p className="mb-1.5 flex items-center gap-1.5 text-[0.78rem] font-medium text-ink-soft">
-                <Zap size={12} aria-hidden="true" />
-                {fr.reglages.modeLeger}
-              </p>
-              <Segmented
-                label={fr.reglages.modeLeger}
-                value={settings.modeLeger}
-                onChange={(value) => setSetting("modeLeger", value)}
-                options={[
-                  { value: "auto", label: fr.reglages.modeAuto },
-                  { value: "actif", label: fr.reglages.modeActif },
-                  { value: "inactif", label: fr.reglages.modeInactif },
-                ]}
-              />
-              <p className="mt-1.5 text-[0.66rem] leading-relaxed text-ink-muted">
-                {fr.reglages.modeLegerAide}
-              </p>
-              {autoLite && (
-                <p className="mt-1 inline-flex items-center gap-1 text-[0.66rem] text-emerald-300">
-                  <Check size={11} aria-hidden="true" />
-                  {fr.reglages.modeLegerDetecte}
-                </p>
-              )}
-            </div>
-          </div>
-        </Section>
+        <SectionApparence />
 
         <Section
           icon={<User size={17} aria-hidden="true" />}
