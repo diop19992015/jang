@@ -11,7 +11,6 @@ import { useUi } from "@/components/providers/ui-provider";
 import { GlassCard } from "@/components/ui/glass-card";
 import { ButtonLink } from "@/components/ui/button";
 import { SectionHeading } from "@/components/ui/primitives";
-import type { StatsAccueil } from "@/lib/content/loader";
 import { fr } from "@/lib/i18n/fr";
 
 type LigneSommaire = {
@@ -44,7 +43,7 @@ const SOMMAIRE: LigneSommaire[] = [
   },
 ];
 
-export function LandingPage({ stats }: { stats: StatsAccueil }) {
+export function LandingPage() {
   const { etat: compte } = useAccount();
   const { setIntroDone } = useUi();
   // Le haut de page s'affiche d'emblée (plus d'introduction minutée) : sur un
@@ -54,10 +53,6 @@ export function LandingPage({ stats }: { stats: StatsAccueil }) {
   }, [setIntroDone]);
 
   const nombre = (valeur: number) => valeur.toLocaleString("fr-FR").replace(/\s/g, " ");
-  const chiffres = [
-    { valeur: stats.chapitres, libelle: fr.accueil.statChapitres },
-    { valeur: stats.exercices, libelle: fr.accueil.statExercices },
-  ].filter((chiffre) => chiffre.valeur > 0);
 
   const offreMensuelle = compte.offres.find((offre) => offre.jours === 30) ?? compte.offres[0];
   const autresOffres = compte.offres.filter((offre) => offre !== offreMensuelle);
@@ -78,28 +73,6 @@ export function LandingPage({ stats }: { stats: StatsAccueil }) {
       >
         <div className="wrap flex h-16 items-center gap-4">
           <Logo />
-
-          <nav className="ml-6 hidden items-center gap-1 md:flex" aria-label="Sections">
-            <Link href="/cours" className="nav-link">
-              {fr.nav.cours}
-            </Link>
-            <Link href="/resumes" className="nav-link">
-              {fr.nav.resumes}
-            </Link>
-            <Link href="/exercices" className="nav-link">
-              {fr.nav.exercices}
-            </Link>
-            <Link href="/notes" className="nav-link">
-              {fr.nav.notes}
-            </Link>
-          </nav>
-
-          <div className="ml-auto flex items-center gap-2">
-            <ButtonLink href="/commencer" size="sm" variant="primary">
-              {fr.actions.commencer}
-              <ArrowRight size={14} aria-hidden="true" />
-            </ButtonLink>
-          </div>
         </div>
       </header>
 
@@ -126,18 +99,6 @@ export function LandingPage({ stats }: { stats: StatsAccueil }) {
                   <ArrowRight size={17} aria-hidden="true" />
                 </ButtonLink>
               </div>
-
-              {/* Les chiffres clés, une seule fois sur la page. */}
-              <ul className="mt-7 flex flex-wrap items-baseline gap-x-6 gap-y-2 text-[0.92rem] text-ink-muted">
-                {chiffres.map(({ valeur, libelle }) => (
-                  <li key={libelle}>
-                    <span className="font-display text-[1.2rem] font-extrabold text-[var(--stylo)]">
-                      {nombre(valeur)}
-                    </span>{" "}
-                    {libelle}
-                  </li>
-                ))}
-              </ul>
             </div>
 
             {/* Les niveaux, en sommaire : chaque ligne mène au choix du parcours. */}
@@ -153,7 +114,6 @@ export function LandingPage({ stats }: { stats: StatsAccueil }) {
                   <li key={ligne.cle}>
                     <Link
                       href={ligne.href}
-                      aria-label={`${ligne.label}, ${ligne.exam}, ${stats.niveaux[ligne.cle] ?? 0} ${fr.accueil.statChapitres}`}
                       className="group flex items-baseline gap-2.5 rounded-md py-3 focus-visible:outline-offset-4"
                     >
                       <span className="font-display text-[1.15rem] font-extrabold text-ink transition-colors group-hover:text-[var(--stylo)]">
@@ -163,24 +123,18 @@ export function LandingPage({ stats }: { stats: StatsAccueil }) {
                       <span className="text-[0.85rem] font-bold text-[var(--marge)]">
                         {ligne.exam}
                       </span>
-                      <span className="w-9 text-right text-[0.9rem] tabular-nums text-ink-muted">
-                        {stats.niveaux[ligne.cle] ?? 0}
-                      </span>
                     </Link>
                   </li>
                 ))}
               </ul>
-              <p className="mt-1 text-right text-[0.8rem] text-ink-muted">
-                {fr.accueil.sommaireLegende}
-              </p>
             </nav>
           </div>
         </div>
       </section>
 
-      {/* La section des offres sert d'appel final quand elle existe ; sinon,
-          un appel court. Jamais les deux à la suite. */}
-      {compte.paywall && offreMensuelle ? (
+      {/* Un seul appel « Commencer », en haut. Les offres ne gardent que le
+          bouton Premium. */}
+      {compte.paywall && offreMensuelle && (
         <section className="wrap pb-20 pt-6 sm:pt-10">
           <Reveal>
             <SectionHeading title={fr.accueil.tarifsTitle} />
@@ -204,10 +158,6 @@ export function LandingPage({ stats }: { stats: StatsAccueil }) {
                     </li>
                   ))}
                 </ul>
-                <ButtonLink href="/commencer" variant="ghost" className="mt-7 justify-center">
-                  {fr.accueil.tarifGratuitCta}
-                  <ArrowRight size={15} aria-hidden="true" />
-                </ButtonLink>
               </GlassCard>
             </Reveal>
 
@@ -248,47 +198,13 @@ export function LandingPage({ stats }: { stats: StatsAccueil }) {
             </Reveal>
           </div>
         </section>
-      ) : (
-        <section className="wrap pb-20 pt-6">
-          <Reveal>
-            <div className="glass-strong rounded-[var(--radius-card)] px-6 py-12 text-center sm:px-12 sm:py-16">
-              <h2 className="mx-auto max-w-2xl font-display text-[clamp(1.7rem,1.2rem+2.4vw,2.8rem)] font-extrabold leading-[1.08] text-ink">
-                {fr.accueil.ctaTitle}
-              </h2>
-              <div className="mt-7 flex justify-center">
-                <ButtonLink href="/commencer" size="lg" magnetic>
-                  {fr.actions.commencer}
-                  <ArrowRight size={17} aria-hidden="true" />
-                </ButtonLink>
-              </div>
-            </div>
-          </Reveal>
-        </section>
       )}
 
       <footer className="border-t border-line">
         <div className="wrap flex flex-col gap-6 py-10 sm:flex-row sm:items-start sm:justify-between">
           <Logo />
 
-          <nav
-            aria-label="Pied de page"
-            className="grid grid-cols-2 gap-x-10 gap-y-2 text-[0.88rem] text-ink-muted sm:grid-cols-3"
-          >
-            <Link href="/tableau-de-bord" className="hover:text-ink">
-              {fr.nav.tableau}
-            </Link>
-            <Link href="/cours" className="hover:text-ink">
-              {fr.nav.cours}
-            </Link>
-            <Link href="/resumes" className="hover:text-ink">
-              {fr.nav.resumes}
-            </Link>
-            <Link href="/exercices" className="hover:text-ink">
-              {fr.nav.exercices}
-            </Link>
-            <Link href="/notes" className="hover:text-ink">
-              {fr.nav.notes}
-            </Link>
+          <nav aria-label="Pied de page" className="text-[0.88rem] text-ink-muted">
             <Link href="/reglages" className="hover:text-ink">
               {fr.nav.reglages}
             </Link>

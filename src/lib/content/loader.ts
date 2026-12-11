@@ -8,7 +8,6 @@ import {
   NIVEAUX,
   SERIES,
   chapterKey,
-  estSerieL,
   lireSeries,
   type ChapterMeta,
   type Chapitre,
@@ -385,43 +384,6 @@ export function getContentIndexPublie(): { json: string; version: string } {
   indexPublie = { source: chapitres, json, version };
   return indexPublie;
 }
-
-/** Chiffres de la page d'accueil, calculés côté serveur (sans l'index). */
-export function getStatsAccueil() {
-  const chapitres = getChapitres();
-  const cours = chapitres.filter((chapitre) => chapitre.matiere !== "annales");
-  const annales = chapitres.filter((chapitre) => chapitre.matiere === "annales");
-  const annees = annales
-    .map((chapitre) => Number(/20\d\d/.exec(chapitre.slug)?.[0]))
-    .filter(Number.isFinite);
-  const parCarte = (filtre: (chapitre: Chapitre) => boolean) => cours.filter(filtre).length;
-  const aLaFamille = (chapitre: Chapitre, litteraire: boolean) =>
-    chapitre.series.length === 0 ||
-    chapitre.series.some((serie) => estSerieL(serie) === litteraire);
-  return {
-    chapitres: cours.length,
-    matieres: new Set(cours.map((chapitre) => chapitre.matiere)).size,
-    exercices: chapitres.reduce((total, chapitre) => total + chapitre.exercices.length, 0),
-    annales: annales.length,
-    annalesBac: annales.filter((chapitre) => chapitre.niveau === "terminale").length,
-    annalesBfem: annales.filter((chapitre) => chapitre.niveau === "3eme").length,
-    anneesAnnales: [...new Set(annees)].sort((a, b) => b - a),
-    niveaux: {
-      "3eme": parCarte((chapitre) => chapitre.niveau === "3eme"),
-      "seconde-premiere": parCarte(
-        (chapitre) => chapitre.niveau === "seconde" || chapitre.niveau === "premiere",
-      ),
-      "terminale-s": parCarte(
-        (chapitre) => chapitre.niveau === "terminale" && aLaFamille(chapitre, false),
-      ),
-      "terminale-l": parCarte(
-        (chapitre) => chapitre.niveau === "terminale" && aLaFamille(chapitre, true),
-      ),
-    } as Record<string, number>,
-  };
-}
-
-export type StatsAccueil = ReturnType<typeof getStatsAccueil>;
 
 /** Exercices par identifiant (chargement à la demande). */
 export function getExercicesParIds(ids: string[]): Exercice[] {
