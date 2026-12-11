@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 import { Logo } from "@/components/brand/logo";
-import { SectionApparence } from "@/components/settings/settings-view";
+import { ApparenceEnregistrable } from "@/components/settings/apparence-enregistrable";
 import { PageTransition } from "@/components/ui/page-transition";
 import { fr } from "@/lib/i18n/fr";
 
@@ -25,7 +25,7 @@ export default function ApparencePage() {
       </header>
       <main className="wrap max-w-2xl py-8 sm:py-12">
         <h1 className="sr-only">{fr.reglages.apparence}</h1>
-        <SectionApparence />
+        <ApparenceEnregistrable />
       </main>
     </PageTransition>
   );

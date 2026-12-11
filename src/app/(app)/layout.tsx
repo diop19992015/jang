@@ -1,5 +1,12 @@
+import { BubbleDock } from "@/components/bubbles/bubble-dock";
 import { AppShell } from "@/components/shell/app-shell";
 
+/** Espace des cours : c'est seulement ici que vivent l'assistant et le bloc-notes. */
 export default function AppLayout({ children }: { children: React.ReactNode }) {
-  return <AppShell>{children}</AppShell>;
+  return (
+    <>
+      <AppShell>{children}</AppShell>
+      <BubbleDock />
+    </>
+  );
 }

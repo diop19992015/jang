@@ -15,6 +15,7 @@ import {
 } from "lucide-react";
 
 import { Connexion } from "@/components/account/account-view";
+import { FenetreInvite } from "@/components/account/fenetre-invite";
 import { useSortieAccueil } from "@/components/account/sortie-accueil";
 import { viderCacheExercices } from "@/components/exercises/use-exercice-details";
 import { useAccount } from "@/components/providers/account-provider";
@@ -99,6 +100,7 @@ export function OnboardingFlow({
   const { profile, ready, saveProfile, updateProfile } = useProfile();
   const { etat: compte, rafraichir, deconnecter } = useAccount();
   const sortie = useSortieAccueil();
+  const [fenetreInvite, setFenetreInvite] = useState(false);
   // Première étape, pour un nouvel élève : créer un compte ou continuer en invité.
   const [choixCompteFait, setChoixCompteFait] = useState(false);
   const annonce = useRef(false);
@@ -154,16 +156,22 @@ export function OnboardingFlow({
     setStep((current) => Math.min(etapes.length - 1, current + 1));
   };
 
-  // Depuis le niveau, Retour ramène au choix compte / invité (s'il a été proposé).
+  // Retour remonte étape par étape : examen → série → niveau → choix compte /
+  // invité (s'il a été proposé) → accueil (avec proposition de déconnexion si
+  // l'élève est connecté).
   const retourAuCompte = step === 0 && etapeCompteListee && !compte.connecte;
 
   const precedent = () => {
     setError(null);
+    if (step > 0) {
+      setStep((current) => Math.max(0, current - 1));
+      return;
+    }
     if (retourAuCompte) {
       setChoixCompteFait(false);
       return;
     }
-    setStep((current) => Math.max(0, current - 1));
+    sortie.demander();
   };
 
   const terminer = () => {
@@ -280,7 +288,7 @@ export function OnboardingFlow({
                 {fr.actions.retour}
               </Button>
               <div className="flex flex-col items-end">
-                <Button variant="quiet" onClick={() => setChoixCompteFait(true)}>
+                <Button variant="quiet" onClick={() => setFenetreInvite(true)}>
                   {fr.commencer.invite}
                   <ArrowRight size={15} aria-hidden="true" />
                 </Button>
@@ -484,7 +492,7 @@ export function OnboardingFlow({
           )}
 
           <div className="mt-6 flex items-center justify-between gap-2">
-            <Button variant="quiet" onClick={precedent} disabled={step === 0 && !retourAuCompte}>
+            <Button variant="quiet" onClick={precedent}>
               <ArrowLeft size={15} aria-hidden="true" />
               {fr.actions.retour}
             </Button>
@@ -508,6 +516,14 @@ export function OnboardingFlow({
         </p>
       </div>
       {sortie.dialogue}
+      <FenetreInvite
+        ouverte={fenetreInvite}
+        onFermer={() => setFenetreInvite(false)}
+        onContinuer={() => {
+          setFenetreInvite(false);
+          setChoixCompteFait(true);
+        }}
+      />
     </main>
   );
 }

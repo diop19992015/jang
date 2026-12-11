@@ -18,7 +18,7 @@ import { openStream, type StreamStart } from "@/lib/ai/stream";
 import { SYSTEM_PROMPT } from "@/lib/ai/system-prompt";
 import { chapitreOuvert } from "@/lib/content/access";
 import { getChapitreById } from "@/lib/content/loader";
-import { requireSecret } from "@/lib/env";
+import { isProduction, requireSecret } from "@/lib/env";
 import { clientIp, hashIp } from "@/lib/server/ip";
 import { getStore, StoreError } from "@/lib/server/store";
 import type { NiveauId, SerieId } from "@/lib/types";
@@ -66,6 +66,15 @@ export async function POST(request: Request) {
   if (!session) {
     return jsonError(
       new AiError("session", "Session expirée. Recharge la page pour continuer.", { status: 401 }),
+    );
+  }
+
+  // Aucune réponse de démonstration servie aux élèves : sans Gemini configuré,
+  // l'assistant est indisponible en production (le mode local reste pour le
+  // développement et les tests).
+  if (isProduction() && resolveProvider().id === "mock") {
+    return jsonError(
+      new AiError("provider", "L'assistant n'est pas encore disponible.", { status: 503 }),
     );
   }
 

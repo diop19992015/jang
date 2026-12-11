@@ -48,6 +48,8 @@ export interface AccountState {
   paywall: boolean;
   paiement: "wave" | "simulation" | null;
   offres: Offre[];
+  /** Limites comparées : invité, compte gratuit (Premium : illimité). */
+  comparatif: { chapitresInvite: number; iaInvite: number; iaGratuit: number };
 }
 
 type SyncState = "inactif" | "en-cours" | "ok" | "erreur";
@@ -74,6 +76,7 @@ const INITIAL: AccountState = {
   paywall: false,
   paiement: null,
   offres: [],
+  comparatif: { chapitresInvite: 2, iaInvite: 3, iaGratuit: 5 },
 };
 
 const AccountContext = createContext<AccountContextValue | null>(null);

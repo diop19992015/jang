@@ -1,6 +1,5 @@
 "use client";
 
-import { usePathname } from "next/navigation";
 import {
   useCallback,
   useRef,
@@ -167,33 +166,20 @@ function Bubble({ id, label, badge, open, onClick, icon }: BubbleProps) {
   );
 }
 
+/**
+ * Bulles de l'assistant et du bloc-notes. Montées uniquement dans l'espace
+ * des cours (`src/app/(app)/layout.tsx`) : ni sur l'accueil, ni pendant la
+ * création du compte, ni sur la page Apparence ou l'espace auteur.
+ */
 export function BubbleDock() {
-  const pathname = usePathname();
-  const { aiOpen, notesOpen, setAiOpen, setNotesOpen, introDone } = useUi();
+  const { aiOpen, notesOpen, setAiOpen, setNotesOpen } = useUi();
   const ready = useMounted();
 
-  // Pendant l'introduction de l'accueil, les bulles restent invisibles.
-  // Dans l'espace auteur, on garde une interface dépouillée.
-  const masquer = pathname.startsWith("/admin") || (pathname === "/" && !introDone);
-  // Sur l'accueil en petit écran, les bulles recouvraient les boutons et les
-  // titres des sections : la page vitrine s'en passe.
-  const accueil = pathname === "/";
-
   if (!ready) return null;
-  // Ni notes ni assistant dans l'espace auteur, ni pendant la création du
-  // compte et du parcours (/commencer) : l'élève reste concentré sur ses choix.
-  if (pathname.startsWith("/admin") || pathname.startsWith("/commencer")) return null;
 
   return (
     <>
-      <div
-        className={cn(
-          "transition-opacity duration-500",
-          masquer && "pointer-events-none opacity-0",
-          accueil && "max-lg:hidden",
-        )}
-        aria-hidden={masquer || undefined}
-      >
+      <div>
         <Bubble
           id="notes"
           label={fr.notes.title}

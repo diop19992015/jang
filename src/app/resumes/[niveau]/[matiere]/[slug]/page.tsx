@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound, redirect } from "next/navigation";
 import { CalendarDays, Clock, Target } from "lucide-react";
 
+import { BubbleDock } from "@/components/bubbles/bubble-dock";
 import { DirectiveBlocks } from "@/components/markdown/directives";
 import { ResumeActions } from "@/components/resumes/resume-actions";
 import { Badge } from "@/components/ui/primitives";
@@ -132,6 +133,11 @@ export default async function FicheResumePage({
       <p className="no-print mt-4 text-center text-[0.68rem] text-ink-muted">
         {fr.resumes.astucePdf}
       </p>
+      {/* Fiche de cours : assistant et bloc-notes restent à portée (« Enregistrer
+          dans mes notes » ouvre le bloc-notes). */}
+      <div className="no-print">
+        <BubbleDock />
+      </div>
     </main>
   );
 }

@@ -1609,3 +1609,48 @@ html.lenis body {
     min-height: 2.5rem;
   }
 }
+
+/* Éditeur du bloc-notes (TipTap) : mêmes styles que l'affichage, plus les
+   cases à cocher et le texte d'invite. */
+.editeur-note {
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+.editeur-note:focus {
+  outline: none;
+}
+.editeur-note p.is-editor-empty:first-child::before {
+  content: attr(data-placeholder);
+  float: left;
+  height: 0;
+  color: var(--text-muted);
+  pointer-events: none;
+}
+.editeur-note ul[data-type="taskList"] {
+  padding-inline-start: 0.1em;
+}
+.editeur-note ul[data-type="taskList"] > li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5em;
+  padding-inline-start: 0;
+}
+.editeur-note ul[data-type="taskList"] > li::before {
+  content: none;
+}
+.editeur-note ul[data-type="taskList"] > li > label {
+  margin-top: 0.15em;
+  flex-shrink: 0;
+  user-select: none;
+}
+.editeur-note ul[data-type="taskList"] > li > div {
+  flex: 1;
+  min-width: 0;
+}
+.editeur-note ul[data-type="taskList"] > li > div > p {
+  margin: 0;
+}
+.editeur-note ul[data-type="taskList"] > li[data-checked="true"] > div {
+  color: var(--text-muted);
+  text-decoration: line-through;
+}

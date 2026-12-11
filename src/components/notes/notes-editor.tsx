@@ -1,44 +1,15 @@
 "use client";
 
-import {
-  ArrowLeft,
-  Check,
-  Download,
-  Eye,
-  ListChecks,
-  Palette,
-  Pencil,
-  Pin,
-  PinOff,
-  Printer,
-  Tag,
-  Trash2,
-  X,
-} from "lucide-react";
-import { useEffect, useMemo, useRef, useState } from "react";
+import { ArrowLeft, Check, Download, Pin, PinOff, Printer, Tag, Trash2, X } from "lucide-react";
+import { useEffect, useMemo, useState } from "react";
 
-import { Markdown } from "@/components/markdown/markdown";
+import { EditeurNote } from "@/components/notes/editeur-note";
 import { useContent } from "@/components/providers/content-provider";
 import { useNotes } from "@/components/providers/notes-provider";
 import { useUi } from "@/components/providers/ui-provider";
 import { fr } from "@/lib/i18n/fr";
 import { NOTE_COULEURS, type Note, type NoteCouleur } from "@/lib/types";
 import { cn, formatRelative } from "@/lib/utils";
-
-const PALETTE: { label: string; insert: string; suffix?: string }[] = [
-  { label: fr.notes.paletteFraction, insert: "\\frac{a}{b}" },
-  { label: fr.notes.paletteIntegrale, insert: "\\int_{a}^{b} f(x)\\,\\mathrm{d}x" },
-  { label: fr.notes.paletteLimite, insert: "\\lim_{x \\to 0}" },
-  { label: fr.notes.paletteSomme, insert: "\\sum_{k=0}^{n}" },
-  { label: fr.notes.paletteRacine, insert: "\\sqrt{x}" },
-  { label: fr.notes.paletteVecteur, insert: "\\vec{u}" },
-  { label: fr.notes.paletteDerivee, insert: "f'(x)" },
-  { label: fr.notes.paletteChimie, insert: "\\ce{CH4 + 2 O2 -> CO2 + 2 H2O}" },
-  { label: fr.notes.paletteGras, insert: "**gras**" },
-  { label: fr.notes.paletteTitre, insert: "## Titre" },
-  { label: fr.notes.paletteListe, insert: "- élément" },
-  { label: fr.notes.paletteCheckbox, insert: "- [ ] à faire" },
-];
 
 const COULEURS: Record<NoteCouleur, { dot: string; border: string; label: string }> = {
   neutre: { dot: "bg-slate-400", border: "border-line", label: "Neutre" },
@@ -60,15 +31,11 @@ export function NotesEditor({
   const { chapitres } = useContent();
   const { toast } = useUi();
 
-  const [vue, setVue] = useState<"edition" | "apercu">(compact ? "edition" : "edition");
   const [tagInput, setTagInput] = useState("");
-  const [showPalette, setShowPalette] = useState(false);
-  const textareaRef = useRef<HTMLTextAreaElement | null>(null);
 
   useEffect(() => {
     const timer = window.setTimeout(() => {
       setTagInput("");
-      setShowPalette(false);
     }, 0);
     return () => window.clearTimeout(timer);
   }, [note.id]);
@@ -77,26 +44,6 @@ export function NotesEditor({
     () => chapitres.find((item) => item.id === note.chapitreId) ?? null,
     [chapitres, note.chapitreId],
   );
-
-  const insert = (snippet: string) => {
-    const textarea = textareaRef.current;
-    if (!textarea) {
-      updateNote(note.id, { contenu: `${note.contenu}${note.contenu ? "\n\n" : ""}${snippet}` });
-      return;
-    }
-    const start = textarea.selectionStart ?? note.contenu.length;
-    const end = textarea.selectionEnd ?? start;
-    const before = note.contenu.slice(0, start);
-    const after = note.contenu.slice(end);
-    const block = snippet.startsWith("\\ce{") ? `$$\n${snippet}\n$$` : snippet;
-    const next = `${before}${block}${after}`;
-    updateNote(note.id, { contenu: next });
-    requestAnimationFrame(() => {
-      textarea.focus();
-      const cursor = start + block.length;
-      textarea.setSelectionRange(cursor, cursor);
-    });
-  };
 
   const addTag = () => {
     const value = tagInput.trim();
@@ -170,115 +117,35 @@ export function NotesEditor({
         </button>
       </div>
 
-      <div className="flex items-center gap-1 border-b border-line px-3 py-1.5">
-        <div className="flex rounded-lg border border-line p-0.5">
-          <button
-            type="button"
-            onClick={() => setVue("edition")}
-            aria-pressed={vue === "edition"}
-            className={cn(
-              "inline-flex items-center gap-1 rounded-md px-2 py-0.5 text-[0.66rem] transition-colors",
-              vue === "edition" ? "bg-[var(--accent-soft)] text-[var(--accent)]" : "text-ink-muted",
-            )}
-          >
-            <Pencil size={10} aria-hidden="true" />
-            {fr.notes.edition}
-          </button>
-          <button
-            type="button"
-            onClick={() => setVue("apercu")}
-            aria-pressed={vue === "apercu"}
-            className={cn(
-              "inline-flex items-center gap-1 rounded-md px-2 py-0.5 text-[0.66rem] transition-colors",
-              vue === "apercu" ? "bg-[var(--accent-soft)] text-[var(--accent)]" : "text-ink-muted",
-            )}
-          >
-            <Eye size={10} aria-hidden="true" />
-            {fr.notes.apercu}
-          </button>
-        </div>
-
-        <button
-          type="button"
-          onClick={() => setShowPalette((current) => !current)}
-          aria-expanded={showPalette}
-          className={cn(
-            "inline-flex items-center gap-1 rounded-lg border border-line px-2 py-1 text-[0.66rem] transition-colors",
-            showPalette ? "text-[var(--accent)]" : "text-ink-muted hover:text-ink",
-          )}
-        >
-          <Palette size={11} aria-hidden="true" />
-          <span className="hidden sm:inline">{fr.notes.palette}</span>
-        </button>
-
-        <button
-          type="button"
-          onClick={() => insert("- [ ] ")}
-          className="icon-btn h-6 w-6 border-transparent bg-transparent"
-          aria-label={fr.notes.paletteCheckbox}
-          title={fr.notes.paletteCheckbox}
-        >
-          <ListChecks size={12} aria-hidden="true" />
-        </button>
-
-        <div className="ml-auto flex items-center gap-1">
-          {NOTE_COULEURS.map((couleur) => (
-            <button
-              key={couleur}
-              type="button"
-              onClick={() => updateNote(note.id, { couleur })}
-              aria-label={`Couleur ${COULEURS[couleur].label}`}
-              aria-pressed={note.couleur === couleur}
-              className={cn(
-                "h-3.5 w-3.5 rounded-full border-2 transition-transform",
-                COULEURS[couleur].dot,
-                note.couleur === couleur ? "scale-125 border-ink" : "border-transparent",
-              )}
-            />
-          ))}
-        </div>
-
-        <span className="ml-1 shrink-0 text-[0.6rem] text-ink-muted">
-          {syncState === "saving" ? fr.notes.sauvegardeEnCours : fr.notes.sauvegarde}
-        </span>
-      </div>
-
-      {showPalette && (
-        <div className="flex flex-wrap gap-1 border-b border-line bg-[var(--surface)] px-3 py-2">
-          {PALETTE.map((item) => (
-            <button
-              key={item.label}
-              type="button"
-              onClick={() => insert(item.insert)}
-              className="rounded-full border border-line px-2 py-0.5 text-[0.64rem] text-ink-soft transition-colors hover:border-[var(--border-accent)] hover:text-[var(--accent)]"
-            >
-              {item.label}
-            </button>
-          ))}
-          <p className="w-full pt-1 text-[0.6rem] text-ink-muted">{fr.notes.aide}</p>
-        </div>
-      )}
-
-      <div className="min-h-0 flex-1 overflow-y-auto">
-        {vue === "edition" ? (
-          <textarea
-            ref={textareaRef}
-            value={note.contenu}
-            onChange={(event) => updateNote(note.id, { contenu: event.target.value })}
-            placeholder={fr.notes.contenuPlaceholder}
-            aria-label={fr.notes.contenuPlaceholder}
-            spellCheck
-            className={cn(
-              "h-full min-h-[16rem] w-full resize-none bg-transparent px-3.5 py-3 font-mono text-[0.78rem] leading-[1.75] text-ink-soft outline-none placeholder:text-ink-muted",
-              compact && "min-h-[10rem] text-[0.76rem]",
-            )}
-          />
-        ) : (
-          <div className="px-3.5 py-3">
-            <Markdown compact={compact}>{note.contenu || fr.notes.vide}</Markdown>
-          </div>
-        )}
-      </div>
+      <EditeurNote
+        noteId={note.id}
+        contenu={note.contenu}
+        onChange={(contenu) => updateNote(note.id, { contenu })}
+        compact={compact}
+        outilsFin={
+          <>
+            <div className="ml-auto flex items-center gap-1">
+              {NOTE_COULEURS.map((couleur) => (
+                <button
+                  key={couleur}
+                  type="button"
+                  onClick={() => updateNote(note.id, { couleur })}
+                  aria-label={`Couleur ${COULEURS[couleur].label}`}
+                  aria-pressed={note.couleur === couleur}
+                  className={cn(
+                    "h-3.5 w-3.5 rounded-full border-2 transition-transform",
+                    COULEURS[couleur].dot,
+                    note.couleur === couleur ? "scale-125 border-ink" : "border-transparent",
+                  )}
+                />
+              ))}
+            </div>
+            <span className="ml-1 hidden shrink-0 text-[0.6rem] text-ink-muted sm:inline">
+              {syncState === "saving" ? fr.notes.sauvegardeEnCours : fr.notes.sauvegarde}
+            </span>
+          </>
+        }
+      />
 
       <div className="space-y-2 border-t border-line px-3 py-2">
         <div className="flex flex-wrap items-center gap-1">

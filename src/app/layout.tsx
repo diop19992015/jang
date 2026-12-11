@@ -6,7 +6,6 @@ import "./globals.css";
 
 import { AppProviders } from "@/components/providers";
 import { ContentProvider } from "@/components/providers/content-provider";
-import { BubbleDock } from "@/components/bubbles/bubble-dock";
 import { CommandPalette } from "@/components/command-palette";
 import { OverflowWatcher } from "@/components/markdown/overflow-watcher";
 import { getContentIndexPublie } from "@/lib/content/loader";
@@ -113,7 +112,6 @@ export default async function RootLayout({ children }: { children: React.ReactNo
             <div className="mesh-bg" aria-hidden="true" />
             <div className="grain" aria-hidden="true" />
             {children}
-            <BubbleDock />
             <CommandPalette />
             <OverflowWatcher />
           </ContentProvider>

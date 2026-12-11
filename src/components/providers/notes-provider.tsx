@@ -42,18 +42,32 @@ interface NotesContextValue {
 
 const NotesContext = createContext<NotesContextValue | null>(null);
 
+/** Ancien texte de bienvenue (Markdown à apprendre) : remplacé au chargement. */
+const ANCIEN_CONTENU_BIENVENUE =
+  "## Comment ça marche\n\n- Écris en **Markdown** : titres, listes, cases à cocher.\n- Insère des formules avec `$…$` ou `$$…$$` : $f'(x) = 2x$.\n- Utilise la palette de symboles pour les fractions, intégrales et équations chimiques.\n\n> Astuce DÉMO : depuis un cours ou une réponse de l'IA, clique sur « Enregistrer dans mes notes ».\n\n- [x] Créer mon parcours\n- [ ] Réviser un chapitre\n- [ ] Faire un quiz";
+
 const WELCOME_NOTE: Note = {
   id: "note-bienvenue",
   titre: "Bienvenue dans ton bloc-notes",
   contenu:
-    "## Comment ça marche\n\n- Écris en **Markdown** : titres, listes, cases à cocher.\n- Insère des formules avec `$…$` ou `$$…$$` : $f'(x) = 2x$.\n- Utilise la palette de symboles pour les fractions, intégrales et équations chimiques.\n\n> Astuce DÉMO : depuis un cours ou une réponse de l'IA, clique sur « Enregistrer dans mes notes ».\n\n- [x] Créer mon parcours\n- [ ] Réviser un chapitre\n- [ ] Faire un quiz",
-  etiquettes: ["démo", "prise en main"],
+    "Écris ici comme dans un cahier. Les boutons au-dessus mettent en **gras**, font des listes, des cases à cocher et des formules comme $f'(x) = 2x$.\n\nDepuis un cours ou une réponse de l'assistant, « Enregistrer dans mes notes » range le passage ici.\n\n- [x] Créer mon parcours\n- [ ] Réviser un chapitre\n- [ ] Faire un quiz",
+  etiquettes: ["prise en main"],
   chapitreId: null,
   couleur: "indigo",
   epinglee: true,
   createdAt: new Date().toISOString(),
   updatedAt: new Date().toISOString(),
 };
+
+/** Retire l'étiquette « démo » et l'ancien texte de la note de bienvenue. */
+function migrerBienvenue(note: Note): Note {
+  if (note.id !== WELCOME_NOTE.id) return note;
+  const avant = note.etiquettes ?? [];
+  const etiquettes = avant.filter((etiquette) => etiquette !== "démo");
+  const contenu = note.contenu === ANCIEN_CONTENU_BIENVENUE ? WELCOME_NOTE.contenu : note.contenu;
+  if (etiquettes.length === avant.length && contenu === note.contenu) return note;
+  return { ...note, etiquettes, contenu };
+}
 
 function isValidNote(value: unknown): value is Note {
   if (!value || typeof value !== "object") return false;
@@ -90,7 +104,7 @@ export function NotesProvider({ children }: { children: ReactNode }) {
         writeStorage(key, [WELCOME_NOTE]);
       } else {
         const stored = readStorage<unknown[]>(key, []);
-        setNotes(stored.filter(isValidNote));
+        setNotes(stored.filter(isValidNote).map(migrerBienvenue));
       }
       setReady(true);
     }, 0);
@@ -99,13 +113,13 @@ export function NotesProvider({ children }: { children: ReactNode }) {
       if (event.key !== key || !event.newValue) return;
       try {
         const parsed = JSON.parse(event.newValue) as unknown[];
-        setNotes(parsed.filter(isValidNote));
+        setNotes(parsed.filter(isValidNote).map(migrerBienvenue));
       } catch {
         /* ignore */
       }
     };
     const onSynced = () => {
-      setNotes(readStorage<unknown[]>(key, []).filter(isValidNote));
+      setNotes(readStorage<unknown[]>(key, []).filter(isValidNote).map(migrerBienvenue));
     };
     window.addEventListener("storage", onStorage);
     window.addEventListener(STORAGE_SYNCED_EVENT, onSynced);

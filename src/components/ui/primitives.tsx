@@ -23,14 +23,6 @@ export function Badge({
   return <span className={cn(tones[tone], className)}>{children}</span>;
 }
 
-export function DemoTag({ className }: { className?: string }) {
-  return (
-    <Badge tone="demo" className={className}>
-      DÉMO
-    </Badge>
-  );
-}
-
 export function Chip({
   children,
   active,
