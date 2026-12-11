@@ -28,6 +28,8 @@ export type Fournisseur = "google" | "apple";
 export const FOURNISSEURS: readonly Fournisseur[] = ["google", "apple"];
 
 export const OAUTH_COOKIE = "jang_oauth";
+/** Page de retour après la connexion (parcours « Commencer » ou page Compte). */
+export const OAUTH_SUITE_COOKIE = "jang_oauth_suite";
 export const OAUTH_MAX_AGE = 10 * 60;
 
 export const NOMS_FOURNISSEURS: Record<Fournisseur, string> = {
@@ -68,6 +70,14 @@ export function lireCookieOauth(valeur: string | null): { fournisseur: Fournisse
   const verifier = valeur.slice(point + 1);
   if (point <= 0 || !estFournisseur(fournisseur) || !/^[\w-]{43,128}$/.test(verifier)) return null;
   return { fournisseur, verifier };
+}
+
+/**
+ * Page où revenir après Google ou Apple. Liste fermée : jamais une adresse
+ * reçue telle quelle (pas de redirection ouverte).
+ */
+export function pageRetour(suite: string | null | undefined): "/commencer" | "/compte" {
+  return suite === "commencer" ? "/commencer" : "/compte";
 }
 
 /** Connexion simulée : développement sans Supabase uniquement. */

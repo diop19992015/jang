@@ -1,6 +1,13 @@
 import { NextResponse } from "next/server";
 
-import { OAUTH_COOKIE, echangerCode, lireCookieOauth, origine } from "@/lib/account/oauth";
+import {
+  OAUTH_COOKIE,
+  OAUTH_SUITE_COOKIE,
+  echangerCode,
+  lireCookieOauth,
+  origine,
+  pageRetour,
+} from "@/lib/account/oauth";
 import {
   ACCOUNT_COOKIE,
   accountCookieOptions,
@@ -19,12 +26,16 @@ export const dynamic = "force-dynamic";
 export async function GET(request: Request) {
   const base = origine(request);
   const code = new URL(request.url).searchParams.get("code");
-  const pkce = lireCookieOauth(readCookie(request.headers.get("cookie"), OAUTH_COOKIE));
+  const cookies = request.headers.get("cookie");
+  const pkce = lireCookieOauth(readCookie(cookies, OAUTH_COOKIE));
+  const retour = pageRetour(readCookie(cookies, OAUTH_SUITE_COOKIE));
 
   const fin = (etat: "ok" | "echec") => {
-    const response = NextResponse.redirect(new URL(`/compte?connexion=${etat}`, base));
+    const response = NextResponse.redirect(new URL(`${retour}?connexion=${etat}`, base));
     // Le vérificateur ne sert qu'une fois.
-    response.cookies.set(OAUTH_COOKIE, "", { ...accountCookieOptions(0), path: "/api/compte/oauth" });
+    const efface = { ...accountCookieOptions(0), path: "/api/compte/oauth" };
+    response.cookies.set(OAUTH_COOKIE, "", efface);
+    response.cookies.set(OAUTH_SUITE_COOKIE, "", efface);
     return response;
   };
 

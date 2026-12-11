@@ -4,11 +4,13 @@ import {
   NOMS_FOURNISSEURS,
   OAUTH_COOKIE,
   OAUTH_MAX_AGE,
+  OAUTH_SUITE_COOKIE,
   cookieOauth,
   creerPkce,
   estFournisseur,
   fournisseursActifs,
   origine,
+  pageRetour,
   simulationOauth,
   urlAutorisation,
 } from "@/lib/account/oauth";
@@ -25,7 +27,9 @@ export async function GET(
 ) {
   const { fournisseur } = await params;
   const base = origine(request);
-  const echec = () => NextResponse.redirect(new URL("/compte?connexion=echec", base));
+  const suite = new URL(request.url).searchParams.get("suite");
+  const retour = pageRetour(suite);
+  const echec = () => NextResponse.redirect(new URL(`${retour}?connexion=echec`, base));
 
   if (!estFournisseur(fournisseur) || !accountsEnabled()) return echec();
   if (!(await fournisseursActifs()).includes(fournisseur)) return echec();
@@ -36,7 +40,7 @@ export async function GET(
       devUserId(`${fournisseur}:simulation`),
       `Compte ${NOMS_FOURNISSEURS[fournisseur]} (simulation)`,
     );
-    const response = NextResponse.redirect(new URL("/compte?connexion=ok", base));
+    const response = NextResponse.redirect(new URL(`${retour}?connexion=ok`, base));
     response.cookies.set(ACCOUNT_COOKIE, token, accountCookieOptions());
     return response;
   }
@@ -45,9 +49,8 @@ export async function GET(
   const response = NextResponse.redirect(
     urlAutorisation(fournisseur, `${base}/api/compte/oauth/retour`, challenge),
   );
-  response.cookies.set(OAUTH_COOKIE, cookieOauth(fournisseur, verifier), {
-    ...accountCookieOptions(OAUTH_MAX_AGE),
-    path: "/api/compte/oauth",
-  });
+  const temporaire = { ...accountCookieOptions(OAUTH_MAX_AGE), path: "/api/compte/oauth" };
+  response.cookies.set(OAUTH_COOKIE, cookieOauth(fournisseur, verifier), temporaire);
+  response.cookies.set(OAUTH_SUITE_COOKIE, retour === "/commencer" ? "commencer" : "compte", temporaire);
   return response;
 }

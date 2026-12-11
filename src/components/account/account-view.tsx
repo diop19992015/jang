@@ -31,14 +31,18 @@ async function postJson(url: string, body: unknown): Promise<{ ok: boolean; data
   return { ok: response.ok, data };
 }
 
-function Connexion({
+/** Création de compte / connexion : page Compte et fin de « Choisir mon niveau ». */
+export function Connexion({
   onConnecte,
   fournisseurs,
   erreurInitiale,
+  suite,
 }: {
   onConnecte: () => Promise<void>;
   fournisseurs: ("google" | "apple")[];
   erreurInitiale: string | null;
+  /** Page où revenir après Google ou Apple (par défaut : Compte). */
+  suite?: "commencer";
 }) {
   const { toast } = useUi();
   const [identifiant, setIdentifiant] = useState("");
@@ -78,7 +82,7 @@ function Connexion({
     <GlassCard className="p-5 sm:p-6">
       <h2 className="font-display text-[1.05rem] font-semibold text-ink">{t.creerCompte}</h2>
 
-      {etape === "identifiant" && <ConnexionExterne actifs={fournisseurs} />}
+      {etape === "identifiant" && <ConnexionExterne actifs={fournisseurs} suite={suite} />}
 
       {etape === "identifiant" ? (
         <form onSubmit={envoyer} className="mt-4 space-y-3">

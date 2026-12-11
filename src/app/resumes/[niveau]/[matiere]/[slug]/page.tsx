@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import { CalendarDays, Clock, Target } from "lucide-react";
 
 import { DirectiveBlocks } from "@/components/markdown/directives";
 import { ResumeActions } from "@/components/resumes/resume-actions";
 import { Badge } from "@/components/ui/primitives";
+import { getViewer } from "@/lib/account/viewer";
+import { chapitreOuvert } from "@/lib/content/access";
 import { getChapitre, toMeta } from "@/lib/content/loader";
 import { fr } from "@/lib/i18n/fr";
 import { formatDate } from "@/lib/utils";
@@ -34,6 +36,10 @@ export default async function FicheResumePage({
   const { niveau, matiere, slug } = await params;
   const chapitre = getChapitre(niveau, matiere, slug);
   if (!chapitre || !chapitre.hasResume) notFound();
+  // Mode invité, hors chapitres d'essai : la page du chapitre affiche le verrou.
+  if (!chapitreOuvert((await getViewer()).droits, chapitre.id)) {
+    redirect(`/chapitre/${niveau}/${matiere}/${slug}`);
+  }
 
   const meta = toMeta(chapitre);
   const aujourdhui = formatDate(new Date());

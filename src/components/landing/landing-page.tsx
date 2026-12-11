@@ -16,7 +16,7 @@ import { fr } from "@/lib/i18n/fr";
 /* Les niveaux, présentés comme le sommaire d'un cahier (texte seul, sans lien). */
 const SOMMAIRE = [
   { label: fr.niveaux["3eme"], exam: "BFEM" },
-  { label: "Seconde · Première", exam: "BAC" },
+  { label: "Seconde · Première", exam: "" },
   { label: `${fr.niveaux.terminale} S`, exam: "BAC" },
   { label: `${fr.niveaux.terminale} L`, exam: "BAC" },
 ];
@@ -51,6 +51,19 @@ export function LandingPage() {
       >
         <div className="wrap flex h-16 items-center gap-4">
           <Logo />
+          {/* Réglages d'apparence, accessibles sans parcours, toujours à portée
+              de pouce (en-tête collant). Styles hors de `.btn` et couleur sur le
+              span : les règles globales `.btn` et `a { color: inherit }`
+              l'emporteraient sur les utilitaires. */}
+          <Link
+            href="/apparence"
+            className="ml-auto inline-flex rounded-full border border-[var(--border-accent)] bg-[var(--accent-soft)] px-4 py-2 transition-colors hover:border-[var(--accent)]"
+          >
+            <span className="inline-flex items-center gap-2 text-[0.9rem] font-semibold text-[var(--accent)]">
+              <Settings size={16} aria-hidden="true" />
+              {fr.nav.reglages}
+            </span>
+          </Link>
         </div>
       </header>
 
@@ -92,7 +105,9 @@ export function LandingPage() {
                   <li key={ligne.label} className="flex items-baseline gap-2.5 py-3">
                     <span className="font-display text-[1.15rem] font-extrabold text-ink">{ligne.label}</span>
                     <span className="pointilles min-w-6 flex-1 -translate-y-1" aria-hidden="true" />
-                    <span className="text-[0.85rem] font-bold text-[var(--marge)]">{ligne.exam}</span>
+                    {ligne.exam && (
+                      <span className="text-[0.85rem] font-bold text-[var(--marge)]">{ligne.exam}</span>
+                    )}
                   </li>
                 ))}
               </ul>
@@ -172,19 +187,6 @@ export function LandingPage() {
       <footer className="border-t border-line">
         <div className="wrap flex flex-col gap-6 py-10 sm:flex-row sm:items-start sm:justify-between">
           <Logo />
-
-          {/* Seul lien du pied de page : les réglages d'apparence, accessibles sans parcours. */}
-          {/* Styles posés hors de `.btn` et couleur sur le span : les règles globales
-              `.btn` et `a { color: inherit }` l'emporteraient sur les utilitaires. */}
-          <Link
-            href="/apparence"
-            className="inline-flex self-start rounded-full border border-[var(--border-accent)] bg-[var(--accent-soft)] px-5 py-2.5 transition-colors hover:border-[var(--accent)]"
-          >
-            <span className="inline-flex items-center gap-2 text-[0.95rem] font-semibold text-[var(--accent)]">
-              <Settings size={17} aria-hidden="true" />
-              {fr.nav.reglages}
-            </span>
-          </Link>
         </div>
         <div className="wrap flex flex-col gap-2 border-t border-line py-5 text-[0.78rem] text-ink-muted sm:flex-row sm:items-center sm:justify-between">
           <span>

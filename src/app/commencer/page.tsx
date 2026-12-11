@@ -12,12 +12,16 @@ export const metadata: Metadata = {
 export default async function CommencerPage({
   searchParams,
 }: {
-  searchParams: Promise<{ niveau?: string; serie?: string }>;
+  searchParams: Promise<{ niveau?: string; serie?: string; connexion?: string }>;
 }) {
   const params = await searchParams;
   return (
     <PageTransition>
-      <OnboardingFlow initialNiveau={params.niveau} initialSerie={params.serie} />
+      <OnboardingFlow
+        initialNiveau={params.niveau}
+        initialSerie={params.serie}
+        connexion={params.connexion === "ok" || params.connexion === "echec" ? params.connexion : null}
+      />
     </PageTransition>
   );
 }

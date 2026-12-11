@@ -71,6 +71,12 @@ export function ExerciseCard({
         <ListChecks size={16} className="mt-1 shrink-0 text-ink-muted" aria-hidden="true" />
       </header>
 
+      {exercice.exerciceVerrouille ? (
+        <div className="px-4 py-3">
+          <PremiumLock titre={fr.premium.invite} texte={fr.premium.inviteTexte} cta={fr.premium.inviteCta} />
+        </div>
+      ) : (
+      <>
       <div className="px-4 py-3">
         <p className="mb-1.5 text-[0.62rem] font-semibold uppercase tracking-[0.14em] text-ink-muted">
           {fr.exercices.enonce}
@@ -161,6 +167,8 @@ export function ExerciseCard({
           </div>
         )}
       </div>
+      </>
+      )}
     </article>
   );
 }

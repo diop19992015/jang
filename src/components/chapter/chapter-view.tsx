@@ -174,6 +174,29 @@ export function ChapterView({
     toast(fr.chapitre.nouvelleNote, "success");
   };
 
+  // Mode invité, hors chapitres d'essai : rien du chapitre n'a été envoyé.
+  if (chapitre.chapitreVerrouille) {
+    return (
+      <div className={cn("space-y-5", matiereAccent(chapitre.matiere))}>
+        <Breadcrumb
+          items={[
+            { label: fr.nav.tableau, href: "/tableau-de-bord" },
+            { label: fr.niveaux[chapitre.niveau] },
+            { label: fr.matieres[chapitre.matiere], href: `/matiere/${chapitre.niveau}/${chapitre.matiere}` },
+            { label: chapitre.titre },
+          ]}
+        />
+        <header>
+          <Badge tone="accent">{fr.matieres[chapitre.matiere]}</Badge>
+          <h1 className="mt-2 font-display text-[clamp(1.55rem,1.15rem+2vw,2.35rem)] font-semibold leading-[1.12] text-ink">
+            {chapitre.titre}
+          </h1>
+        </header>
+        <PremiumLock titre={fr.premium.invite} texte={fr.premium.inviteTexte} cta={fr.premium.inviteCta} />
+      </div>
+    );
+  }
+
   return (
     <div className={cn("space-y-5", matiereAccent(chapitre.matiere))}>
       <Breadcrumb

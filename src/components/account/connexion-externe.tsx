@@ -66,7 +66,13 @@ const BOUTONS: Record<
  * Boutons « Continuer avec Google / Apple » adaptés à l'appareil. Rien n'est
  * affiché si aucune connexion de l'appareil n'est activée.
  */
-export function ConnexionExterne({ actifs }: { actifs: readonly FournisseurConnexion[] }) {
+export function ConnexionExterne({
+  actifs,
+  suite,
+}: {
+  actifs: readonly FournisseurConnexion[];
+  suite?: "commencer";
+}) {
   const plateforme = usePlateforme();
   if (!plateforme) return null;
   const boutons = boutonsConnexion(plateforme, actifs);
@@ -80,7 +86,7 @@ export function ConnexionExterne({ actifs }: { actifs: readonly FournisseurConne
           return (
             <a
               key={fournisseur}
-              href={`/api/compte/oauth/${fournisseur}`}
+              href={`/api/compte/oauth/${fournisseur}${suite ? `?suite=${suite}` : ""}`}
               className={cn("flex h-11 items-center justify-center rounded-xl px-4 transition-colors", fond)}
             >
               {/* La couleur du texte est sur le span : la règle globale `a { color: inherit }` l'emporterait. */}

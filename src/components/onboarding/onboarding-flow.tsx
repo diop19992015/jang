@@ -1,18 +1,23 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import {
   ArrowLeft,
   ArrowRight,
   CalendarDays,
+  Loader2,
   Check,
   GraduationCap,
   Sparkles,
   Target,
 } from "lucide-react";
 
+import { Connexion } from "@/components/account/account-view";
+import { viderCacheExercices } from "@/components/exercises/use-exercice-details";
+import { useAccount } from "@/components/providers/account-provider";
 import { useProfile } from "@/components/providers/profile-provider";
+import { useUi } from "@/components/providers/ui-provider";
 import { Button } from "@/components/ui/button";
 import { GlassCard } from "@/components/ui/glass-card";
 import { fr } from "@/lib/i18n/fr";
@@ -80,12 +85,20 @@ const NIVEAU_OPTIONS: {
 export function OnboardingFlow({
   initialNiveau,
   initialSerie,
+  connexion,
 }: {
   initialNiveau?: string;
   initialSerie?: string;
+  /** Retour de Google ou d'Apple. */
+  connexion?: "ok" | "echec" | null;
 }) {
   const router = useRouter();
+  const { toast } = useUi();
   const { profile, ready, saveProfile, updateProfile } = useProfile();
+  const { etat: compte, rafraichir } = useAccount();
+  // Première étape, pour un nouvel élève : créer un compte ou continuer en invité.
+  const [choixCompteFait, setChoixCompteFait] = useState(false);
+  const annonce = useRef(false);
 
   const [step, setStep] = useState(0);
   const [prenom, setPrenom] = useState(profile?.prenom ?? "");
@@ -111,6 +124,21 @@ export function OnboardingFlow({
 
   const dernier = step === etapes.length - 1;
 
+  // Nouvel élève : on attend l'état du compte pour ne pas montrer le niveau
+  // puis basculer sur l'étape du compte.
+  const attente = !profile && compte.chargement;
+  const etapeCompteListee = !profile && compte.comptesOuverts;
+  const surEtapeCompte = etapeCompteListee && !compte.connecte && !choixCompteFait;
+  const etapesAffichees = etapeCompteListee ? [fr.compte.creerCompte, ...etapes] : etapes;
+  const etapeAffichee = surEtapeCompte ? 0 : step + (etapeCompteListee ? 1 : 0);
+
+  // Retour de Google ou d'Apple : message, puis on poursuit avec le niveau.
+  useEffect(() => {
+    if (connexion !== "ok" || annonce.current || compte.chargement || !compte.connecte) return;
+    annonce.current = true;
+    toast(fr.compte.connexionOk, "success");
+  }, [connexion, compte.chargement, compte.connecte, toast]);
+
   const suivant = () => {
     setError(null);
     if (step === 0 && aUneSerie && !serie) {
@@ -120,8 +148,15 @@ export function OnboardingFlow({
     setStep((current) => Math.min(etapes.length - 1, current + 1));
   };
 
+  // Depuis le niveau, Retour ramène au choix compte / invité (s'il a été proposé).
+  const retourAuCompte = step === 0 && etapeCompteListee && !compte.connecte;
+
   const precedent = () => {
     setError(null);
+    if (retourAuCompte) {
+      setChoixCompteFait(false);
+      return;
+    }
     setStep((current) => Math.max(0, current - 1));
   };
 
@@ -138,6 +173,12 @@ export function OnboardingFlow({
     if (profile) updateProfile(payload);
     else saveProfile(payload);
     router.push("/tableau-de-bord");
+  };
+
+  const compteCree = async () => {
+    viderCacheExercices();
+    await rafraichir();
+    setChoixCompteFait(true);
   };
 
   return (
@@ -159,35 +200,65 @@ export function OnboardingFlow({
         </div>
 
         {/* Progression */}
+        {!attente && (
         <ol className="mb-6 flex items-center justify-center gap-2" aria-label="Étapes">
-          {etapes.map((label, index) => (
+          {etapesAffichees.map((label, index) => (
             <li key={label} className="flex items-center gap-2">
               <span
                 className={cn(
                   "flex h-6 w-6 items-center justify-center rounded-full border text-[0.66rem] font-semibold transition-colors",
-                  index < step && "border-emerald-400/40 bg-emerald-400/15 text-emerald-300",
-                  index === step && "border-[var(--border-accent)] bg-[var(--accent-soft)] text-[var(--accent)]",
-                  index > step && "border-line text-ink-muted",
+                  index < etapeAffichee && "border-emerald-400/40 bg-emerald-400/15 text-emerald-300",
+                  index === etapeAffichee && "border-[var(--border-accent)] bg-[var(--accent-soft)] text-[var(--accent)]",
+                  index > etapeAffichee && "border-line text-ink-muted",
                 )}
-                aria-current={index === step ? "step" : undefined}
+                aria-current={index === etapeAffichee ? "step" : undefined}
               >
-                {index < step ? <Check size={11} /> : index + 1}
+                {index < etapeAffichee ? <Check size={11} /> : index + 1}
               </span>
               <span
                 className={cn(
                   "hidden text-[0.7rem] sm:block",
-                  index === step ? "text-ink" : "text-ink-muted",
+                  index === etapeAffichee ? "text-ink" : "text-ink-muted",
                 )}
               >
                 {label}
               </span>
-              {index < etapes.length - 1 && (
+              {index < etapesAffichees.length - 1 && (
                 <span className="ml-1 h-px w-5 bg-line-strong" aria-hidden="true" />
               )}
             </li>
           ))}
         </ol>
+        )}
 
+        {attente ? (
+          <div className="flex justify-center py-10 text-ink-muted">
+            <Loader2 size={18} className="animate-spin" aria-label={fr.commun.chargement} />
+          </div>
+        ) : surEtapeCompte ? (
+          <div>
+            <Connexion
+              onConnecte={compteCree}
+              fournisseurs={compte.fournisseurs ?? []}
+              erreurInitiale={connexion === "echec" ? fr.compte.connexionEchec : null}
+              suite="commencer"
+            />
+            <div className="mt-4 flex items-start justify-between gap-2">
+              {/* Retour à l'accueil, d'où l'élève est venu. */}
+              <Button variant="quiet" onClick={() => router.push("/")}>
+                <ArrowLeft size={15} aria-hidden="true" />
+                {fr.actions.retour}
+              </Button>
+              <div className="flex flex-col items-end">
+                <Button variant="quiet" onClick={() => setChoixCompteFait(true)}>
+                  {fr.commencer.invite}
+                  <ArrowRight size={15} aria-hidden="true" />
+                </Button>
+                <p className="mt-0.5 pr-3 text-[0.72rem] text-ink-muted">{fr.commencer.inviteAide}</p>
+              </div>
+            </div>
+          </div>
+        ) : (
         <GlassCard strong className="p-5 sm:p-7">
           {step === 0 && (
             <div>
@@ -383,7 +454,7 @@ export function OnboardingFlow({
           )}
 
           <div className="mt-6 flex items-center justify-between gap-2">
-            <Button variant="quiet" onClick={precedent} disabled={step === 0}>
+            <Button variant="quiet" onClick={precedent} disabled={step === 0 && !retourAuCompte}>
               <ArrowLeft size={15} aria-hidden="true" />
               {fr.actions.retour}
             </Button>
@@ -400,6 +471,7 @@ export function OnboardingFlow({
             )}
           </div>
         </GlassCard>
+        )}
 
         <p className="mt-6 text-center text-[0.68rem] leading-relaxed text-ink-muted">
           {fr.accueil.footerPrivacy} · {fr.app.demoNotice.split(".")[0]}.

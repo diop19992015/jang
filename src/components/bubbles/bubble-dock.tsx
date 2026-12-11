@@ -180,7 +180,9 @@ export function BubbleDock() {
   const accueil = pathname === "/";
 
   if (!ready) return null;
-  if (pathname.startsWith("/admin")) return null;
+  // Ni notes ni assistant dans l'espace auteur, ni pendant la création du
+  // compte et du parcours (/commencer) : l'élève reste concentré sur ses choix.
+  if (pathname.startsWith("/admin") || pathname.startsWith("/commencer")) return null;
 
   return (
     <>

@@ -32,6 +32,12 @@ export interface Droits {
   plan: PlanId;
   /** Cours complets et corrigés de tous les chapitres. */
   contenuComplet: boolean;
+  /**
+   * Mode invité (sans compte, quand la création de compte est ouverte) :
+   * seuls les chapitres d'essai s'ouvrent, avec tout ce qui s'y rattache
+   * (résumé, cours, formules, exercices, quiz).
+   */
+  limiteInvite: boolean;
   /** Messages à l'assistant ; `null` : illimité (Premium). */
   ia: LimitesIa | null;
 }
@@ -107,10 +113,19 @@ export function paywallActif(env: Env = process.env): boolean {
   return (env.PAYMENT_PROVIDER ?? "").trim() !== "";
 }
 
-export function droitsPour(plan: PlanId, env: Env = process.env): Droits {
+/**
+ * `comptesOuverts` : sans création de compte possible, l'invité n'aurait
+ * aucun moyen de lever la limite ; elle ne s'applique donc pas.
+ */
+export function droitsPour(
+  plan: PlanId,
+  env: Env = process.env,
+  comptesOuverts = true,
+): Droits {
   return {
     plan,
     contenuComplet: plan === "premium" || !paywallActif(env),
+    limiteInvite: plan === "essai" && comptesOuverts,
     ia: limitesIa(plan, env),
   };
 }

@@ -8,10 +8,12 @@ import { cn } from "@/lib/utils";
 export function PremiumLock({
   titre,
   texte,
+  cta,
   className,
 }: {
   titre?: string;
   texte?: string;
+  cta?: string;
   className?: string;
 }) {
   return (
@@ -31,7 +33,7 @@ export function PremiumLock({
         className="mt-3 inline-flex items-center gap-1.5 rounded-full bg-[var(--accent-strong)] px-3 py-1.5 text-[0.74rem] font-medium text-[var(--accent-contrast)]"
       >
         <Sparkles size={12} aria-hidden="true" />
-        {fr.premium.cta}
+        {cta ?? fr.premium.cta}
       </Link>
     </div>
   );

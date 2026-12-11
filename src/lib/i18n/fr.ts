@@ -250,6 +250,8 @@ export const fr = {
     obligatoire: "Choisis une option pour continuer.",
     dateRequise: "Indique une date d'examen (ou choisis « Pas d'examen »).",
     creer: "Créer mon parcours",
+    invite: "Continuer en mode invité",
+    inviteAide: "Accès limité",
     deja: "Tu as déjà un parcours :",
     modifier: "Modifier mes choix",
     terminerSansDate: "Passer cette étape",
@@ -616,6 +618,9 @@ export const fr = {
     corrigeTexte:
       "Essaie d'abord avec les indices ou demande un coup de pouce à l'assistant. Le corrigé complet est inclus dans Premium.",
     cta: "Voir les offres",
+    invite: "Chapitre réservé aux comptes",
+    inviteTexte: "Crée un compte gratuit pour ouvrir tous les chapitres.",
+    inviteCta: "Créer mon compte",
   },
   compte: {
     title: "Mon compte",
@@ -633,7 +638,7 @@ export const fr = {
     deconnexion: "Se déconnecter",
     connecteEn: "Connecté avec",
     plan: "Offre actuelle",
-    plans: { essai: "Essai sans compte", gratuit: "Gratuit", premium: "Premium" },
+    plans: { essai: "Invité", gratuit: "Gratuit", premium: "Premium" },
     actifJusquAu: "Premium actif jusqu'au",
     prolonger: "Prolonger",
     acheter: "Payer avec Wave",

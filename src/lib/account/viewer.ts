@@ -2,7 +2,7 @@ import { cookies } from "next/headers";
 
 import { droitsPour, planDepuisAbonnement, type Droits } from "@/lib/billing/plans";
 import { ACCOUNT_COOKIE, verifyAccountToken, type AccountSession } from "@/lib/account/session";
-import { getStore } from "@/lib/server/store";
+import { accountsEnabled, getStore } from "@/lib/server/store";
 
 /**
  * « Qui regarde ? » — calculé côté serveur à chaque requête.
@@ -26,7 +26,7 @@ export async function viewerFromAccount(compte: AccountSession | null): Promise<
     }
   }
   const plan = planDepuisAbonnement(Boolean(compte), actifJusquAu);
-  return { compte, actifJusquAu, droits: droitsPour(plan) };
+  return { compte, actifJusquAu, droits: droitsPour(plan, process.env, accountsEnabled()) };
 }
 
 /** Pour les Server Components / pages (cookies de next/headers). */

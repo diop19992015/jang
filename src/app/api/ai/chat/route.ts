@@ -16,6 +16,7 @@ import { anonymize, readEleveSession, SESSION_SECRET_ENV } from "@/lib/ai/sessio
 import { selectProfile } from "@/lib/ai/settings";
 import { openStream, type StreamStart } from "@/lib/ai/stream";
 import { SYSTEM_PROMPT } from "@/lib/ai/system-prompt";
+import { chapitreOuvert } from "@/lib/content/access";
 import { getChapitreById } from "@/lib/content/loader";
 import { requireSecret } from "@/lib/env";
 import { clientIp, hashIp } from "@/lib/server/ip";
@@ -163,7 +164,11 @@ export async function POST(request: Request) {
   try {
     // 4. Contexte scolaire reconstruit côté serveur.
     const chapitre = body.chapitreId ? getChapitreById(body.chapitreId) : null;
-    const excerpt = chapitre ? extractCourseExcerpt(chapitre.resume || chapitre.cours) : "";
+    // Invité hors chapitres d'essai : pas d'extrait du chapitre verrouillé.
+    const excerpt =
+      chapitre && chapitreOuvert(viewer.droits, chapitre.id)
+        ? extractCourseExcerpt(chapitre.resume || chapitre.cours)
+        : "";
 
     const niveau = (chapitre?.niveau ?? body.contexte?.niveau ?? "terminale") as NiveauId;
     const serie = (chapitre?.series[0] ?? body.contexte?.serie ?? null) as SerieId | null;

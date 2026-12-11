@@ -9,6 +9,7 @@ import {
   fournisseursActifs,
   lireCookieOauth,
   origine,
+  pageRetour,
   urlAutorisation,
   viderCacheFournisseurs,
 } from "@/lib/account/oauth";
@@ -139,4 +140,12 @@ test("origine publique : APP_URL, sinon en-têtes du proxy, sinon la requête", 
   await avecEnv({ APP_URL: "https://jang.sn/" }, () => {
     assert.equal(origine(new Request("http://localhost:3101/x")), "https://jang.sn");
   });
+});
+
+test("page de retour : liste fermée, jamais une adresse reçue", () => {
+  assert.equal(pageRetour("commencer"), "/commencer");
+  assert.equal(pageRetour("compte"), "/compte");
+  assert.equal(pageRetour(null), "/compte");
+  assert.equal(pageRetour("https://exemple.com"), "/compte");
+  assert.equal(pageRetour("//exemple.com"), "/compte");
 });
