@@ -46,3 +46,135 @@ Dans un commentaire, après avoir écrit « l’auteur utilise une anaphore », 
 - [ ] Donner la biographie de l’auteur
 
 > La méthode est toujours la même : nommer → citer → expliquer l’effet. Une figure simplement listée sans analyse ne vaut aucun point : le correcteur cherche la relation entre le procédé et le sens du texte.
+
+## Question
+
+Qu’est-ce qu’un synonyme ?
+
+- [ ] Un signe de ponctuation
+- [ ] Un mot qui se prononce en deux syllabes
+- [x] Un mot de sens voisin d’un autre
+- [ ] Un mot de sens contraire
+
+> *Demeure* et *maison* sont des synonymes, avec une nuance de registre.
+
+## Question
+
+Quel est l’antonyme de « généreux » ?
+
+- [ ] Bienveillant
+- [ ] Charitable
+- [x] Avare
+- [ ] Large
+
+> L’**antonyme** est le mot de sens contraire.
+
+## Question
+
+À quel registre de langue appartient le mot « bouquin » ?
+
+- [ ] Soutenu
+- [ ] Scientifique
+- [ ] Courant très officiel
+- [x] Familier
+
+> *Livre* est courant, *ouvrage* plus soutenu, *bouquin* familier.
+
+## Question
+
+Qu’est-ce qu’une connotation ?
+
+- [x] Un sens associé qui s’ajoute au sens premier d’un mot
+- [ ] La définition grammaticale du mot
+- [ ] Son nombre de lettres
+- [ ] Sa place dans le dictionnaire
+
+> La *colombe* désigne un oiseau et évoque aussi la paix.
+
+## Question
+
+« Il n’est pas sot. » (pour dire qu’il est intelligent) : quelle figure ?
+
+- [x] Une litote
+- [ ] Une personnification
+- [ ] Une hyperbole
+- [ ] Une anaphore
+
+> La **litote** dit moins pour faire entendre plus, souvent par la négation du contraire.
+
+## Question
+
+« Il nous a quittés » (pour « il est mort ») : quelle figure ?
+
+- [ ] Une comparaison
+- [x] Un euphémisme
+- [ ] Une gradation
+- [ ] Un oxymore
+
+> L’**euphémisme** atténue une réalité pénible.
+
+## Question
+
+« Je meurs de faim. » Quelle figure ?
+
+- [ ] Une antithèse
+- [x] Une hyperbole
+- [ ] Une allégorie
+- [ ] Une litote
+
+> L’**hyperbole** exagère pour frapper.
+
+## Question
+
+Quel exemple est un oxymore ?
+
+- [ ] La ville dort
+- [ ] Fort comme un lion
+- [ ] Il pleut, il pleut, il pleut
+- [x] Un silence assourdissant
+
+> L’**oxymore** réunit dans la même expression deux termes contradictoires.
+
+## Question
+
+Qu’est-ce qu’une gradation ?
+
+- [x] Une suite de termes d’intensité croissante ou décroissante
+- [ ] Une comparaison sans comparé
+- [ ] La répétition d’un son unique
+- [ ] La suppression du verbe
+
+> *Va, cours, vole* : l’intensité monte.
+
+## Question
+
+Quel est l’effet le plus fréquent des points de suspension ?
+
+- [ ] Annoncer une liste officielle
+- [x] Laisser une pensée inachevée : hésitation, émotion ou sous-entendu
+- [ ] Indiquer une citation exacte
+- [ ] Marquer une question directe
+
+> L’effet précis se déduit toujours du contexte.
+
+## Question
+
+À quoi sert souvent le deux-points ?
+
+- [ ] Marquer une exclamation
+- [ ] Terminer un texte
+- [ ] Remplacer un accord
+- [x] Annoncer une explication, une liste ou une parole rapportée
+
+> Il met en attente puis en relief ce qui suit.
+
+## Question
+
+Qu’est-ce qu’une subordonnée ?
+
+- [ ] Une figure d’opposition
+- [x] Une proposition qui dépend d’une autre
+- [ ] Un mot de sens contraire
+- [ ] Une phrase sans verbe conjugué obligatoirement
+
+> *Je sais qu’il viendra* : *qu’il viendra* dépend de *je sais*.

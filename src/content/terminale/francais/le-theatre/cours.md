@@ -37,7 +37,7 @@ Le théâtre se distingue du roman et du poème par trois exigences :
 | Didascalie | Indication de l’auteur : geste, ton, décor (*« à part », « il sourit »*) |
 | Monologue | Un seul personnage parle, seul en scène |
 | Aparté | Un personnage parle pour lui-même, les autres n’entendent pas |
-| Stichomythie | Échange rapide d’une réplique par un mot (*« Non. — Oui. »*) |
+| Stichomythie | Échange rapide de répliques très brèves, souvent vers pour vers (*« Non. — Oui. »*) |
 | Tirade | Longue réplique qui expose une pensée |
 | Théâtre dans le théâtre | Scène jouée à l’intérieur de la pièce |
 :::
@@ -76,7 +76,7 @@ Ces règles, défendues par Boileau, seront violées au XIXᵉ siècle par Hugo.
 
 ## Le classicisme : Corneille, *Horace* (1640)
 
-**La pièce** : Rome affronte Albe. Romulus exige un combat entre trois frères romains (les Horaces) et trois frères albins (les Curiaces). Horace, seul survivant romain, doit tuer sa sœur Camille, qui pleure le fiancé albain qu’il a tué, puis rendre les armes au dictateur.
+**La pièce** : Rome affronte Albe. Pour éviter une guerre générale, les deux cités confient leur sort à un combat entre trois frères romains (les Horaces) et trois frères albains (les Curiaces). Horace, seul survivant romain, doit tuer sa sœur Camille, qui pleure le fiancé albain qu’il a tué, puis répondre de ce meurtre devant le roi Tulle.
 
 Les marques du **tragique classique** :
 
@@ -87,7 +87,7 @@ Les marques du **tragique classique** :
 - le **vers** : alexandrins, répliques en tirades, pathétique contenu.
 
 :::exemple Le conflit cornélien
-Horace aime l’Albine, mais il doit servir Rome : devoir et amour s’opposent. Camille, elle, refuse d’accepter la mort de son fiancé et paie sa franchise de la vie. Le tragique naît d’un **choix impossible**, pas d’un coup du sort.
+Horace a épousé Sabine, une Albaine, mais il doit combattre Albe pour Rome : devoir et liens de famille s’opposent. Camille, elle, refuse d’accepter la mort de son fiancé et paie sa franchise de la vie. Le tragique naît d’un **choix impossible**, pas d’un coup du sort.
 :::
 
 :::methode Reconnaître une tragédie classique
@@ -101,7 +101,7 @@ Horace aime l’Albine, mais il doit servir Rome : devoir et amour s’opposent.
 
 **Victor Hugo, *Hernani* (1830)** : la représentation du premier soir provoque la « bataille d’Hernani » entre classiques et romantiques. La pièce rompt volontairement avec les règles : mélange des registres (tragédie, aventure, humour), personnages populaires, vers souples et variés (hendécasyllabes, alexandrins mêlés), action romanesque. La **préface de *Cromwell* (1827)** avait posé le principe : le génie est libre, les unités de temps et de lieu cèdent devant la vérité de la vie.
 
-**Alfred de Musset, *Lorenzaccio* (1834)** : drame historique à Florence, au XVe siècle. Lorenzo, personnage ambigu, feint de corrompre pour devenir le tyran et délivrer la cité : « il a joué un rôle jusqu’à y perdre son âme ». La pièce mêle monologues, scènes de foule et débat d’idées : le romantisme devient analyse politique et psychologique.
+**Alfred de Musset, *Lorenzaccio* (1834)** : drame historique à Florence, au XVIe siècle. Lorenzo, personnage ambigu, joue le débauché et se fait le complice du duc Alexandre de Médicis pour l’approcher et l’assassiner ; à force de porter ce masque, il finit par s’y perdre. La pièce mêle monologues, scènes de foule et débat d’idées : le romantisme devient analyse politique et psychologique.
 
 :::remarque Classique et romantique en une phrase
 Le classique (Corneille) **réunit** le devoir et la gloire dans un héros fort ; le romantique (Hugo, Musset) montre un **individu libre, tourmenté, souvent seul** face à une société qu’il juge.
@@ -109,11 +109,11 @@ Le classique (Corneille) **réunit** le devoir et la gloire dans un héros fort 
 
 ## Le théâtre du XXᵉ siècle : Anouilh, Sartre, Beckett
 
-**Jean Anouilh, *Antigone* (1944)** : reprise du mythe grec. Antigone affirme le droit au deuil et à la conscience contre la loi de Créon. La pièce mêle **registre antique** (alexandrins, chœur) et **registre moderne** (répliques quotidiennes, ironie) : c’est une tragédie moderne sur la pureté, l’âge ingrat et le refus de se plier au monde.
+**Jean Anouilh, *Antigone* (1944)** : reprise du mythe grec. Antigone affirme le droit au deuil et à la conscience contre la loi de Créon. La pièce écrite en prose, mêle **héritage antique** (Prologue, Chœur) et **ton moderne** (répliques quotidiennes, anachronismes, ironie) : c’est une tragédie moderne sur la pureté, l’âge ingrat et le refus de se plier au monde.
 
 **Jean-Paul Sartre, *Les Mouches* (1943)** : réécriture du mythe d’Oreste. Écrit sous l’Occupation, le drame défend la **liberté** : Oreste tient son existence de lui-même et refuse de la recevoir des dieux ou de la foule. Thème central de l’existentialisme sartrien : l’homme est responsable de ses choix.
 
-**Samuel Beckett, *En attendant Godot* (1953)** : deux actes quasi identiques. Vladimir et Estragon attendent Godot, qui ne vient jamais. « Rien ne se passe, deux fois. » Le théâtre de l’**absurde** naît de cette attente vaine : la langue devient râlerie et comédie, les gestes répétés, le décor dépouillé. Le spectateur rit et comprend en même temps la condition humaine.
+**Samuel Beckett, *En attendant Godot* (1953)** : deux actes quasi identiques. Vladimir et Estragon attendent Godot, qui ne vient jamais. Selon la formule du critique Vivian Mercier, « rien ne se passe, deux fois ». Le théâtre de l’**absurde** naît de cette attente vaine : la langue devient râlerie et comédie, les gestes répétés, le décor dépouillé. Le spectateur rit et comprend en même temps la condition humaine.
 
 :::erreur Ce qu’il ne faut pas dire
 1. « Beckett invente le théâtre » : il renouvelle le théâtre en **le dépouillant** (deux personnages, un arbre, un chemin).
@@ -129,7 +129,7 @@ Le théâtre africain s’inscrit dans deux héritages : les **traditions orales
 
 **Maxime N’Débéka, *Le Président*** : comédie **satirique** des années 1970. Elle moque le pouvoir présidentiel africain, ses adulateurs et ses courtisans : le rire devient un instrument de critique politique, dans la lignée de la farce et du théâtre populaire.
 
-**Bernard Dadié, *Monsieur Thôgô-Gnini*** : comédie ivoirienne (1958) qui se moque des airs de grandeur, de l’arrivisme et de ceux qui méprisent leur culture. Le théâtre de Dadié mêle proverbes, chants et personnages comiques issus de la société populaire.
+**Bernard Dadié, *Monsieur Thôgô-Gnini*** : comédie ivoirienne (1970) qui se moque des airs de grandeur, de l’arrivisme et de ceux qui méprisent leur culture. Le théâtre de Dadié mêle proverbes, chants et personnages comiques issus de la société populaire.
 
 **Cheikh Aliou Ndao, *L’Exil d’Albouri*** : tragédie historique sénégalaise. Elle met en scène Albouri Ndiaye, bourba (roi) du Djolof, qui choisit de quitter son royaume avec son peuple plutôt que de se soumettre à la conquête coloniale française (1890) : l’**exil** y devient le sacrifice d’un chef qui refuse la compromission, au service de la mémoire et de la résistance.
 

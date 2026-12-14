@@ -32,8 +32,8 @@ Récit **en prose**, long et inventé, qui raconte l’histoire de personnages d
 | --- | --- | --- |
 | Prévost, *Manon Lescaut* (1731) | XVIIIᵉ | 1ʳᵉ personne, récit rétrospectif, amour-passion, roman psychologique |
 | Camus, *L’Étranger* (1942) | XXᵉ | *je* détaché, phrases courtes, absurde, procès de Meursault |
-| Kourouma, *Les Soleils des indépendances* (1960) | indépendances | oralité, ironie, chute de Fama, critique des pouvoirs |
-| Hampâté Bâ, *L’Étrange Destin de Wangrin* (1987) | XXᵉ | picaresque, ruse de Wangrin, proverbes, critique de la colonisation |
+| Kourouma, *Les Soleils des indépendances* (1968) | indépendances | oralité, ironie, chute de Fama, critique des pouvoirs |
+| Hampâté Bâ, *L’Étrange Destin de Wangrin* (1973) | XXᵉ | picaresque, ruse de Wangrin, proverbes, critique de la colonisation |
 :::
 
 :::formule Les genres du roman

@@ -46,3 +46,135 @@ Dans un texte qui avance « L’école doit enseigner l’oral… cependant l’
 - [ ] Ajouter ton opinion sur le débat
 
 > *Cependant* marque une nuance qui appartient au raisonnement de l’auteur : la supprimer transforme une démonstration nuancée en affirmation unilatérale. Un résumé conserve toujours les relations logiques — cause, conséquence, opposition, concession.
+
+## Question
+
+Dans quel ordre présenter les idées dans un résumé ?
+
+- [ ] En commençant toujours par la fin
+- [ ] Des moins importantes aux plus importantes
+- [x] Dans l’ordre du texte
+- [ ] Dans un ordre alphabétique
+
+> Le résumé respecte la progression du raisonnement de l’auteur.
+
+## Question
+
+Qu’est-ce que reformuler ?
+
+- [ ] Recopier la phrase entre guillemets
+- [ ] Ajouter un commentaire personnel
+- [ ] Supprimer tous les connecteurs
+- [x] Redire une idée avec ses propres mots sans en changer le sens
+
+> La reformulation montre la compréhension tout en restant fidèle.
+
+## Question
+
+Qui s’exprime dans un résumé ?
+
+- [ ] L’élève donne son avis à la première personne
+- [x] On garde le point de vue de l’auteur, sans commenter
+- [ ] Le correcteur
+- [ ] Un journaliste imaginaire
+
+> On n’écrit pas « l’auteur dit que » à chaque phrase, et jamais « je pense que ».
+
+## Question
+
+Quelle idée doit toujours être conservée ?
+
+- [ ] L’exemple secondaire
+- [ ] La répétition
+- [x] L’idée principale
+- [ ] L’anecdote
+
+> Elle porte le sens du texte.
+
+## Question
+
+Quel connecteur exprime la conséquence ?
+
+- [ ] Bien que
+- [x] Donc
+- [ ] Cependant
+- [ ] Par exemple
+
+> *Donc*, *ainsi*, *par conséquent* annoncent une conséquence.
+
+## Question
+
+Quel connecteur exprime la cause ?
+
+- [ ] Ensuite
+- [ ] Enfin
+- [x] Car
+- [ ] Pourtant
+
+> *Car*, *parce que*, *puisque* introduisent une cause.
+
+## Question
+
+Un texte de 600 mots doit être résumé au tiers. Quelle longueur viser ?
+
+- [ ] Environ 300 mots
+- [ ] Environ 400 mots
+- [ ] Environ 60 mots
+- [x] Environ 200 mots
+
+> 600 ÷ 3 = 200.
+
+## Question
+
+Que devient « Ne pars pas ! » au style indirect ?
+
+- [ ] Elle affirma qu’il partira.
+- [x] Elle le supplia de ne pas partir.
+- [ ] Elle dit : « Ne pars pas ! »
+- [ ] Elle lui demanda s’il partait pas.
+
+> Un impératif se rapporte souvent avec *de* suivi de l’infinitif.
+
+## Question
+
+Comment rapporter « Réussiras-tu ? » demanda-t-elle ?
+
+- [ ] Elle lui demanda que réussiras-tu.
+- [ ] Elle demanda s’il réussira-t-il.
+- [x] Elle lui demanda s’il réussirait.
+- [ ] Elle affirma qu’il avait réussi.
+
+> La question devient une subordonnée en *si* ; le futur devient conditionnel après un verbe au passé.
+
+## Question
+
+Que faire d’une répétition dans le texte source ?
+
+- [ ] La reproduire à l’identique
+- [ ] La remplacer par une opinion
+- [ ] La développer davantage
+- [x] La condenser en une seule expression de l’idée
+
+> Condenser, c’est dire une fois ce qui est répété.
+
+## Question
+
+Pourquoi lire le texte deux fois avant d’écrire ?
+
+- [ ] Pour allonger le temps de l’épreuve
+- [x] Pour comprendre le sens puis repérer la structure logique
+- [ ] Pour l’apprendre par cœur et le recopier
+- [ ] Pour chercher des fautes chez l’auteur
+
+> La deuxième lecture repère les connecteurs et la hiérarchie des idées.
+
+## Question
+
+Quelle faute trahit le plus le texte ?
+
+- [ ] Raccourcir une phrase redondante
+- [ ] Remplacer un mot par un synonyme exact
+- [ ] Enlever un exemple illustratif
+- [x] Supprimer une concession qui nuance la thèse
+
+> Sans la nuance, l’auteur semble dire autre chose.

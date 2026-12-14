@@ -38,8 +38,8 @@
 | --- | --- | --- | --- | --- |
 | Prévost, *Manon Lescaut* | 1ʳᵉ personne, récit rétrospectif | phrases longues, analyse du cœur | amour-passion, fatalité, société | XVIIIᵉ, préromantisme |
 | Camus, *L’Étranger* | 1ʳᵉ personne, focalisation interne | phrases courtes, sobres | absurde, refus de l’hypocrisie, mort | 1942, absurde |
-| Kourouma, *Les Soleils des indépendances* | 3ᵉ personne | oralité, proverbes, ironie | tradition, pouvoir, déception | 1960, indépendances |
-| Hampâté Bâ, *L’Étrange Destin de Wangrin* | 3ᵉ personne | gestes et paroles, proverbes | ruse, colonisation, tradition | 1987, roman picaresque |
+| Kourouma, *Les Soleils des indépendances* | 3ᵉ personne | oralité, proverbes, ironie | tradition, pouvoir, déception | 1968, indépendances |
+| Hampâté Bâ, *L’Étrange Destin de Wangrin* | 3ᵉ personne | gestes et paroles, proverbes | ruse, colonisation, tradition | 1973, roman picaresque |
 
 :::remarque Le programme impose une œuvre française et une œuvre africaine
 Prépare **toujours les deux** : la comparaison est le meilleur sujet, car elle fait voir ce qui relève du genre commun (roman) et ce qui relève de chaque époque et de chaque culture.

@@ -67,7 +67,7 @@ La réponse aux trois questions détermine le registre, la formule d’appel et 
 ```
 Dakar, le 14 novembre 2026
 
-Cher Awa,
+Chère Awa,
 
 [Paragraphe 1 : raison de la lettre]
 [Paragraphe 2 : développement]
@@ -128,7 +128,7 @@ Genre littéraire où le récit ou l’argumentation passe par des lettres : le 
 :::
 
 :::exemple *Une si longue lettre* de Mariama Bâ
-Ramatoulaye écrit à son amie Awa après la mort de son époux Modou : la lettre devient **confession, analyse et plaidoyer**. L’épistolaire permet ici trois choses que le récit classique n’aurait pas : l’**intimité** (le lecteur est dans la confidence), la **liberté de ton** (on dit ce qu’un narrateur devrait justifier), et la **distance critique** (le *tu* lointain d’Awa sert de confident).
+Ramatoulaye écrit à son amie Aïssatou après la mort de son époux Modou : la lettre devient **confession, analyse et plaidoyer**. L’épistolaire permet ici trois choses que le récit classique n’aurait pas : l’**intimité** (le lecteur est dans la confidence), la **liberté de ton** (on dit ce qu’un narrateur devrait justifier), et la **distance critique** (le *tu* lointain d’Aïssatou sert de confident).
 :::
 
 :::remarque Ce qu’il faut retenir de l’épistolaire

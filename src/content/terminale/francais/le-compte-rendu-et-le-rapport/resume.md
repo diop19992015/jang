@@ -52,7 +52,7 @@ $$
 4. Rédiger un **bloc unique** sans titres ni listes.
 5. S’arrêter aux **résultats** sans analyse dans un rapport.
 6. Proposer des recommandations **décrochées** de l’analyse.
-7. Écrire *« nous avons pensé que… »* : le rendu de compte est impersonnel.
+7. Écrire *« nous avons pensé que… »* : le compte rendu est impersonnel.
 :::
 
 ## Vocabulaire
@@ -68,4 +68,4 @@ $$
 - **Constat** : description de ce qui est, sans jugement.
 - **Bilan** : résumé final de l’activité.
 - **Style impersonnel** : tournures *il a été décidé, le rapport établit*.
-- **Précision** : dates, chiffres, noms propres à la place des vagueurs.
+- **Précision** : dates, chiffres, noms propres à la place des approximations.

@@ -28,7 +28,7 @@ objectifs:
 
 :::formule La progression type
 1. Annonce de la **thèse**.
-2. Présentation des **arguments** (du plus fort au plus solide).
+2. Présentation des **arguments** (du moins fort au plus fort).
 3. Traitement des **objections** (*cependant, on pourrait objecter que…*).
 4. **Confirmation** de la thèse.
 5. **Conclusion** : bilan + ouverture.

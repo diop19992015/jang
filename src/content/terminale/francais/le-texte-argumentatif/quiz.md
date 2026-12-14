@@ -46,3 +46,135 @@ Dans « Certes, la lecture est difficile à prendre d’habitude, mais elle rest
 - [ ] Présenter la thèse de l’auteur
 
 > *Certes… mais* est une **concession** : on reconnaît ce que l’adversaire a de vrai, puis on maintient la thèse. C’est un procédé classique du traitement des objections.
+
+## Question
+
+Qu’est-ce que la thèse d’un texte ?
+
+- [ ] Un exemple tiré de la vie quotidienne
+- [ ] La dernière virgule
+- [x] La position défendue par l’auteur
+- [ ] La liste des connecteurs
+
+> La thèse est l’opinion que les arguments cherchent à faire accepter.
+
+## Question
+
+Quel est le rôle d’un exemple ?
+
+- [ ] Remplacer la thèse
+- [ ] Annoncer l’auteur
+- [ ] Contredire le titre sans raison
+- [x] Illustrer un argument par un cas concret
+
+> L’argument donne une raison ; l’exemple la rend concrète.
+
+## Question
+
+Qu’est-ce qu’une objection ?
+
+- [ ] Le titre du texte
+- [x] Un argument opposé à la thèse
+- [ ] Une preuve en faveur de la thèse
+- [ ] Un synonyme de conclusion
+
+> L’anticiper permet ensuite de la réfuter.
+
+## Question
+
+Que signifie réfuter ?
+
+- [ ] Résumer le texte
+- [ ] Répéter l’argument adverse
+- [ ] Donner un exemple sans lien
+- [x] Montrer qu’un argument adverse est faux ou insuffisant
+
+> Une réfutation s’appuie sur des raisons, pas sur un simple désaccord.
+
+## Question
+
+À quoi fait appel le *logos* ?
+
+- [ ] Au hasard
+- [ ] À la réputation de l’orateur
+- [x] À la raison
+- [ ] Aux émotions
+
+> Le **logos** correspond aux preuves et au raisonnement.
+
+## Question
+
+À quoi fait appel le *pathos* ?
+
+- [ ] Aux chiffres uniquement
+- [ ] À la mise en page
+- [x] Aux émotions du destinataire
+- [ ] À la grammaire
+
+> Le **pathos** touche la sensibilité : pitié, peur, indignation.
+
+## Question
+
+Qu’est-ce que l’*ethos* ?
+
+- [ ] Une figure d’opposition
+- [ ] Le plan d’un rapport
+- [ ] Un type de rime
+- [x] L’image de sérieux et de crédibilité que l’orateur donne de lui-même
+
+> On croit plus volontiers un auteur qui paraît honnête et compétent.
+
+## Question
+
+Quel connecteur introduit une opposition ?
+
+- [x] Cependant
+- [ ] Car
+- [ ] Par exemple
+- [ ] C’est pourquoi
+
+> *Cependant*, *mais*, *néanmoins* marquent l’opposition.
+
+## Question
+
+Qu’est-ce qu’un apologue ?
+
+- [x] Un récit qui sert à faire comprendre une idée ou une morale
+- [ ] Un résumé de documents
+- [ ] Une liste de chiffres
+- [ ] Une lettre officielle
+
+> La fable et le conte philosophique sont des apologues.
+
+## Question
+
+Lequel de ces textes relève surtout de la persuasion ?
+
+- [ ] « La séance est ouverte à 9 heures. »
+- [x] « Imaginez cet enfant seul, sans livre, les yeux pleins de regrets ! »
+- [ ] « 40 % des classes n’ont pas de bibliothèque, selon le relevé cité. »
+- [ ] « Si A entraîne B, et B entraîne C, alors A entraîne C. »
+
+> L’image émouvante et l’exclamation visent les sentiments. Les données sont ici un simple exemple.
+
+## Question
+
+Pourquoi « Les jeunes ne lisent jamais » est-il un argument fragile ?
+
+- [ ] Parce qu’elle cite une source
+- [x] Parce que la généralisation absolue est facile à contredire
+- [ ] Parce qu’elle est trop courte pour être une phrase
+- [ ] Parce qu’elle contient un verbe
+
+> Un seul contre-exemple suffit à la mettre en défaut ; il faut nuancer.
+
+## Question
+
+Quel genre est illustré par les *Essais* de Montaigne ?
+
+- [ ] Le roman policier
+- [ ] La tragédie
+- [ ] Le sonnet
+- [x] L’essai, réflexion argumentée et personnelle en prose
+
+> Montaigne y examine librement des idées à partir de son expérience.

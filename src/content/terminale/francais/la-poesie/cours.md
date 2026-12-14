@@ -129,7 +129,7 @@ Mouvement du XVIIᵉ siècle qui prône la **raison**, les **règles** (bienséa
 
 :::exemple « Le Corbeau et le Renard »
 *« Sans mentir, si votre ramage / Se rapporte à votre plumage, / Vous êtes le phénix des hôtes de ces bois. »*
-Le renard **flatte** le corbeau : la comparaison *comme le phénix* est un compliment exagéré qui prépare la chute. La morale — *tout flatteur vit aux dépens de celui qui l’écoute* — se trouve dans le récit même : la fable est une leçon déguisée en histoire.
+Le renard **flatte** le corbeau : la métaphore *le phénix des hôtes de ces bois* est un compliment exagéré qui prépare la chute. La morale — *tout flatteur vit aux dépens de celui qui l’écoute* — se trouve dans le récit même : la fable est une leçon déguisée en histoire.
 :::
 
 :::methode Commentaire une fable au BAC
@@ -142,10 +142,10 @@ Le renard **flatte** le corbeau : la comparaison *comme le phénix* est un compl
 ## Le romantisme : Hugo et *Les Contemplations*
 
 :::definition Les Contemplations
-Recueil de Victor Hugo publié en **1856**, sous-titré *Autant en emporte le vent*. Il est autobiographique : il raconte la vie du poète, son bonheur et son drame — la noyade de sa fille **Léopoldine** en 1843.
+Recueil de Victor Hugo publié en **1856**. Il est autobiographique : il raconte la vie du poète, son bonheur et son drame — la noyade de sa fille **Léopoldine** en 1843.
 :::
 
-Le recueil est divisé en deux grandes parties : *Pauca meae* (« peu de choses pour moi ») et *Ce que dit la bouche d’ombre*. Les livres II (*Les Feuilles d’automne*) et IV (*L’Année terrible*) traversent la douleur, la mémoire, la nature, Dieu et l’histoire.
+Le recueil est divisé en deux grandes parties, *Autrefois* (1830-1843) et *Aujourd’hui* (1843-1856), et en six livres. La mort de Léopoldine sépare ces deux époques ; le livre IV, *Pauca meae* (« quelques vers pour ma fille »), lui est consacré. Le recueil traverse la douleur, la mémoire, la nature, Dieu et l’histoire.
 
 Les caractéristiques de la poésie hugolienne :
 
@@ -154,8 +154,8 @@ Les caractéristiques de la poésie hugolienne :
 - un **je** intime qui fait de la poésie un journal de l’âme ;
 - l’ambition d’écrire **tout** : le quotidien, le politique, le sacré.
 
-:::exemple « Demain, dès l’aube » (Les Contemplations, IV, 1)
-L’élévation du ton, les images de la nature (*blanchit la campagne*, *forêt*, *montagne*) et la promesse finale (*« un bouquet de houx vert et de bruyère en fleur »*) font de ce quatrain une **élégie** : le voyage du poète est un pèlerinage vers la tombe de Léopoldine. Le rythme régulier, presque machinal, exprime l’obstination du deuil.
+:::exemple « Demain, dès l’aube » (Les Contemplations, IV, 14)
+L’élévation du ton, les images de la nature (*blanchit la campagne*, *forêt*, *montagne*) et la promesse finale (*« un bouquet de houx vert et de bruyère en fleur »*) font de ces trois quatrains une **élégie** : le voyage du poète est un pèlerinage vers la tombe de Léopoldine. Le rythme régulier, presque machinal, exprime l’obstination du deuil.
 :::
 
 :::erreur Trois fautes classiques sur Hugo
@@ -170,9 +170,9 @@ L’élévation du ton, les images de la nature (*blanchit la campagne*, *forêt
 Mouvement littéraire fondé dans les années 1930 par **Léopold Sédar Senghor**, **Léon-Gontran Damas** et **Aimé Césaire** : il affirme la valeur des cultures noires et de leur héritage face au colonialisme.
 :::
 
-**Senghor, *Chants d’ombre* (1945)** : premier recueil du poète, président du Sénégal et fondateur de la négritude. Il chante la mémoire de l’Afrique, la nuit, la veillée, la danse et le jazz. La célèbre formule *« L’émotion est nègre, comme la raison hellène »* résume sa poétique : le rythme et l’émotion sont les forces propres de la poésie noire. Le vers mêle la précision du lexique français aux temps forts de la oralité africaine.
+**Senghor, *Chants d’ombre* (1945)** : premier recueil du poète, président du Sénégal et fondateur de la négritude. Il chante la mémoire de l’Afrique, la nuit, la veillée, la danse et le jazz. Sa formule célèbre *« L’émotion est nègre, comme la raison hellène »*, tirée d’un essai de 1939 (*Ce que l’homme noir apporte*), éclaire sa poétique : le rythme et l’émotion sont les forces propres de la poésie noire. Le vers mêle la précision du lexique français aux temps forts de l’oralité africaine.
 
-**Léon-Gontran Damas, *Pigments* (1937)** : poésie **engagée** et ironique. Damas invente des mots (*déniaisé*), joue sur les rythmes du **jazz**, dénonce l’assimilation et affirme la fierté noire. Sa langue, syncopée, rompt avec la phrase classique.
+**Léon-Gontran Damas, *Pigments* (1937)** : poésie **engagée** et ironique. Damas joue avec les mots et les répétitions, reprend les rythmes du **jazz**, dénonce l’assimilation et affirme la fierté noire. Sa langue, syncopée, rompt avec la phrase classique.
 
 **David Diop, *Coups de pilon* (1956)** : une poésie **violente** contre la colonisation. Le rythme du pilon africain, les images brutales, les villages incendiés et l’appel à la révolte font de Diop la voix la plus radicale de la négritude : la poésie y devient arme de libération.
 

@@ -88,7 +88,7 @@ Les tournures *mais, cependant, soudain, alors, hélas* marquent souvent la basc
 | La Fontaine, *Fables* | XVIIᵉ, classicisme | mœurs, sagesse | allégorie, vers souples, morale |
 | Hugo, *Les Contemplations* | 1856, romantisme | deuil, mémoire, Dieu | *je* intime, images puissantes |
 | Senghor, *Chants d’ombre* | 1945, négritude | Afrique, nuit, jazz | rythme, émotion, mémoire |
-| Damas, *Pigments* | 1937, négritude | fierté noire, anti-assimilation | mots-valises, syncopie, jazz |
+| Damas, *Pigments* | 1937, négritude | fierté noire, anti-assimilation | répétitions, syncopes, jazz |
 | Diop, *Coups de pilon* | 1956, négritude | anti-colonialisme | images violentes, rythme du pilon |
 :::
 

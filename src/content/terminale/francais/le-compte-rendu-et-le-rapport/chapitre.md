@@ -8,7 +8,7 @@ demo: false
 statut: publie
 objectifs:
   - Distinguer le compte rendu et le rapport
-  - Maîtriser le style du rendu de compte : connecteurs et mise en page
+  - Maîtriser le style du compte rendu : connecteurs et mise en page
   - Structurer un compte rendu ou un rapport de façon claire
   - Rédiger un compte rendu complet à partir d’un modèle
 partie: Rendre compte et communiquer

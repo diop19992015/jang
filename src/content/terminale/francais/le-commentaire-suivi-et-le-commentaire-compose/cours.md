@@ -84,7 +84,7 @@ Les quatre questions qui encadrent tout texte : **qui parle ?** (locuteur) · **
 :::
 
 :::exemple Énonciation d’un extrait de *Une si longue lettre*
-Le texte est une **lettre** : le locuteur est Ramatoulaye, qui écrit à son amie Awa ; la visée est de se confier et de comprendre ; le temps employé (imparfait, passé simple) installe le souvenir. L’effet est une **intimité** immédiate : le lecteur devient témoin d’une confidence, ce qui donne au récit sa force de vérité.
+Le texte est une **lettre** : le locuteur est Ramatoulaye, qui écrit à son amie Aïssatou ; la visée est de se confier et de comprendre ; le temps employé (imparfait, passé simple) installe le souvenir. L’effet est une **intimité** immédiate : le lecteur devient témoin d’une confidence, ce qui donne au récit sa force de vérité.
 :::
 
 ## Étape 3 : exploiter les ressources de la langue

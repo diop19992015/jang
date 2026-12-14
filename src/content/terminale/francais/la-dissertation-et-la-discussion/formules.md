@@ -68,7 +68,7 @@ Pose la question de la partie II à la partie I : si elle n’ajoute rien, c’e
 :::
 
 :::formule Modèle de paragraphe
-*La parole fonde l’humanité, car c’est par elle que l’homme nomme le monde. Ainsi, dans* Une si longue lettre*, Ramatoulaye écrit à Awa pour reconstruire, par les mots, le lien brisé par la mort et l’injustice. Ce qui montre que la lettre est un acte : écrire, c’est déjà agir sur autrui. Dès lors, la parole ne s’oppose à l’action que si l’on sépare ce qui, dans la vie, ne doit jamais l’être.*
+*La parole fonde l’humanité, car c’est par elle que l’homme nomme le monde. Ainsi, dans* Une si longue lettre*, Ramatoulaye écrit à Aïssatou pour reconstruire, par les mots, le lien brisé par la mort et l’injustice. Ce qui montre que la lettre est un acte : écrire, c’est déjà agir sur autrui. Dès lors, la parole ne s’oppose à l’action que si l’on sépare ce qui, dans la vie, ne doit jamais l’être.*
 :::
 
 ## Les plans de l’introduction et de la conclusion

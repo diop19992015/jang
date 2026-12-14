@@ -90,3 +90,91 @@ Quelle affirmation sur Senghor est juste ?
 - [ ] Senghor n’a jamais entendu parler du surréalisme
 
 > Senghor dialogue avec le surréalisme sans s’y fondre : pour lui, la parole poétique africaine unit déjà le visible et l’invisible, grâce au rythme et à l’image analogique. La négritude reste un mouvement autonome.
+
+## Question
+
+Quel mouvement, né à Zurich en 1916, précède le surréalisme ?
+
+- [ ] Le naturalisme
+- [ ] Le Parnasse
+- [x] Dada
+- [ ] Le classicisme
+
+> Dada pratique la provocation et le refus des règles.
+
+## Question
+
+Quel penseur de l’inconscient inspire les surréalistes ?
+
+- [ ] Auguste Comte
+- [ ] René Descartes
+- [ ] Nicolas Boileau
+- [x] Sigmund Freud
+
+> La découverte de l’inconscient et l’interprétation des rêves les marquent fortement.
+
+## Question
+
+Quel livre Breton écrit-il avec Philippe Soupault ?
+
+- [ ] Alcools
+- [x] Les Champs magnétiques
+- [ ] Capitale de la douleur
+- [ ] Le Paysan de Paris
+
+> Publié en 1920, il est le premier grand essai d’écriture automatique.
+
+## Question
+
+Quel roman de Breton, paru en 1928, illustre le hasard objectif ?
+
+- [ ] Corps et biens
+- [ ] Manon Lescaut
+- [x] Nadja
+- [ ] L’Étranger
+
+> Breton y raconte sa rencontre avec une femme mystérieuse dans Paris.
+
+## Question
+
+Qui écrit *Le Paysan de Paris* ?
+
+- [ ] René Char
+- [x] Louis Aragon
+- [ ] Robert Desnos
+- [ ] Guillaume Apollinaire
+
+> Aragon y fait surgir le merveilleux dans la ville moderne.
+
+## Question
+
+Quel poète était célèbre pour ses « sommeils » hypnotiques et ses jeux de mots ?
+
+- [ ] David Diop
+- [ ] Jean de La Fontaine
+- [x] Robert Desnos
+- [ ] Victor Hugo
+
+> Desnos, résistant, est mort en déportation en 1945.
+
+## Question
+
+Quelle caractéristique formelle est fréquente dans la poésie surréaliste ?
+
+- [ ] Le sonnet régulier obligatoire
+- [ ] La prose administrative
+- [ ] La règle des trois unités
+- [x] Le vers libre, souvent sans ponctuation
+
+> La liberté de la forme accompagne la liberté de l’imagination.
+
+## Question
+
+Quelle œuvre Aimé Césaire publie-t-il en 1939 ?
+
+- [ ] Calligrammes
+- [x] Cahier d’un retour au pays natal
+- [ ] Feuillets d’Hypnos
+- [ ] Chants d’ombre
+
+> Breton découvre Césaire en Martinique en 1941 et salue son œuvre.

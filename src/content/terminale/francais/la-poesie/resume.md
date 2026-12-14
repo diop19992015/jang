@@ -35,7 +35,7 @@ Texte écrit en **vers**, découpé en **strophes**, riche en figures de style, 
 | La Fontaine | *Fables* (1668-1694) | animaux allégoriques + morale |
 | Victor Hugo | *Les Contemplations* (1856) | autobiographie, mort de Léopoldine, élégie |
 | Senghor | *Chants d’ombre* (1945) | négritude, mémoire africaine, rythme |
-| L.-G. Damas | *Pigments* (1937) | engagement, jazz, mots-valises |
+| L.-G. Damas | *Pigments* (1937) | engagement, jazz, répétitions |
 | David Diop | *Coups de pilon* (1956) | poésie violente contre la colonisation |
 :::
 

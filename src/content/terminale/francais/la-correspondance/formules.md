@@ -82,7 +82,7 @@ La **date**, l’**appel**, une **politesse complète**, une **signature** — p
 | --- | --- |
 | Genre | roman **épistolaire** : tout le récit est une lettre |
 | Émettrice | **Ramatoulaye**, veuve de Modou |
-| Destinataire | **Awa**, son amie fidèle |
+| Destinataire | **Aïssatou**, son amie fidèle |
 | Sujet | deuil, abandon, condition des femmes, amitié |
 | Apport de la forme | intimité de la confidence · liberté de ton · distance critique |
 :::

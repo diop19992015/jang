@@ -59,12 +59,12 @@ La correspondance est l’art d’écrire une **lettre** : un texte **adressé**
 
 - **Correspondance** : ensemble des lettres échangées.
 - **Épistolaire** : genre littéraire où le récit passe par des lettres.
-- **Destinataire / allocataire** : celui à qui la lettre est adressée.
+- **Destinataire / allocutaire** : celui à qui la lettre est adressée.
 - **Registre** : niveau de langue choisi (familier, courant, soutenu).
 - **Formule d’appel** : mots qui ouvrent la lettre (*Cher…, Madame…*).
 - **Formule de politesse** : formule consacrée qui clôt la lettre.
 - **Conditionnel** : temps de la diplomatie (*je souhaiterais, je pourrais*).
-- **Confident** : personne à qui l’on se confie (Awa dans *Une si longue lettre*).
+- **Confident** : personne à qui l’on se confie (Aïssatou dans *Une si longue lettre*).
 - **Intimité** : caractère privé, confidentiel de la lettre.
 - **Vouvoiement / tutoiement** : marque de distance ou de proximité.
 - **Objet** : raison de la lettre, à indiquer dans les lettres officielles.

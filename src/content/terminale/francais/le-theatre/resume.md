@@ -25,7 +25,7 @@ Texte écrit pour être **joué** : répliques (paroles), didascalies (indicatio
 | Didascalie | Indication de l’auteur (geste, ton, décor) |
 | Monologue | Un personnage seul parle |
 | Aparté | Parole pour soi-même, inaudible des autres |
-| Stichomythie | Échange rapide, une réplique pour un mot |
+| Stichomythie | Échange rapide de répliques très brèves, souvent vers pour vers |
 | Tirade | Longue réplique d’explication ou de passion |
 | Acte / scène | Division de la pièce / entrée ou sortie d’un personnage |
 :::
@@ -71,7 +71,7 @@ Texte écrit pour être **joué** : répliques (paroles), didascalies (indicatio
 - **Dénouement** : résolution du conflit.
 - **Catastrophe** : mort du héros en fin de tragédie.
 - **Unités** : temps (24 h), lieu (un décor), action (une seule intrigue).
-- **Bienséance** : pas de violence ni de bas-plein sur scène.
+- **Bienséance** : pas de violence ni de scène choquante sur le plateau.
 - **Héros cornélien** : personnage fort, déchiré entre devoir et sentiment.
 - **Registre** : ton dominant (tragique, comique, satirique, pathétique).
 - **Théâtre de l’absurde** : théâtre de l’attente vaine et du non-sens (Beckett).

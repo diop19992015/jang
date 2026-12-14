@@ -72,7 +72,7 @@ Un discours politique commence souvent par des preuves (convaincre) puis s’adr
 
 :::formule La progression classique
 1. **Annonce de la thèse** (souvent dans l’introduction).
-2. **Présentation des arguments** (du plus fort au plus solide, ou par progression).
+2. **Présentation des arguments** (du moins fort au plus fort, ou par progression).
 3. **Traitement des objections** : *cependant, on pourrait objecter que…* (concession ou réfutation).
 4. **Confirmation** : rappel de la thèse renforcée (*nous l’avons montré…*).
 5. **Conclusion** : bilan + ouverture.

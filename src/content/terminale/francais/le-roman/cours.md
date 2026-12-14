@@ -30,7 +30,7 @@ Le roman combine toujours les mêmes éléments :
 - des **thèmes** (l’amour, la liberté, la colonisation, la mort…).
 
 :::exemple Ce qui fait un roman
-*Les Soleils des indépendances* raconte la chute de Fama Doumbouya, dernier chef traditionnel des Diola de Tiona : un personnage (Fama), un cadre (l’Afrique des années 1960), une intrigue (sa descente jusqu’à la mort), des thèmes (tradition, pouvoir, déception). Change un seul de ces éléments et ce n’est plus le même roman.
+*Les Soleils des indépendances* raconte la chute de Fama Doumbouya, dernier héritier des princes malinké du Horodougou : un personnage (Fama), un cadre (l’Afrique des années 1960), une intrigue (sa descente jusqu’à la mort), des thèmes (tradition, pouvoir, déception). Change un seul de ces éléments et ce n’est plus le même roman.
 :::
 
 ## Les composantes du récit
@@ -121,16 +121,16 @@ Le doute sur la date, l’absence de larmes, la phrase courte : Camus donne un *
 
 ## Le roman africain : Kourouma et Hampâté Bâ
 
-### Ahmadou Kourouma, *Les Soleils des indépendances* (1960)
+### Ahmadou Kourouma, *Les Soleils des indépendances* (1968)
 
-Publié au moment des indépendances africaines, le roman raconte **Fama Doumbouya**, dernier chef traditionnel des Diola, écrasé entre les traditions qu’il incarne et les nouveaux pouvoirs.
+Publié après les indépendances africaines, le roman raconte **Fama Doumbouya**, dernier héritier des princes malinké du Horodougou, écrasé entre les traditions qu’il incarne et les nouveaux pouvoirs.
 
-- l’**oralité** : proverbes, répétitions, formules du griot (« C’est ainsi », « Il faut croire… ») ;
+- l’**oralité** : proverbes, répétitions, adresses directes au lecteur à la manière d’un griot ;
 - l’**ironie** mordante sur les nouvelles élites et les promesses trahies ;
 - une **structure en trois parties** qui suit la chute du héros, de la faveur à la mort ;
 - un **lexique africain** intégré sans traduction : le roman fait entendre sa culture.
 
-### Amadou Hampâté Bâ, *L’Étrange Destin de Wangrin* (1987)
+### Amadou Hampâté Bâ, *L’Étrange Destin de Wangrin* (1973)
 
 Le roman raconte **Wangrin**, interprète et petit fonctionnaire de l’administration coloniale, rusé et cultivé, qui survit par l’intelligence et l’ironie.
 

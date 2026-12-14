@@ -199,7 +199,7 @@ Exercice où l’on **confronte explicitement** des thèses adverses avant de ch
 :::
 
 :::exemple Paragraphe complet
-*La parole fonde l’humanité, car c’est par elle que l’homme nomme le monde et transmet sa mémoire. Ainsi, dans* Une si longue lettre*, Ramatoulaye écrit à Awa non pour se plaindre, mais pour reconstruire, par les mots, le lien brisé par la mort et l’injustice. Ce qui montre que la lettre est un acte : écrire, ici, c’est déjà agir sur autrui. Dès lors, la parole ne se distingue de l’action que si l’on sépare ce qui, dans la vie, ne doit jamais l’être.*
+*La parole fonde l’humanité, car c’est par elle que l’homme nomme le monde et transmet sa mémoire. Ainsi, dans* Une si longue lettre*, Ramatoulaye écrit à Aïssatou non pour se plaindre, mais pour reconstruire, par les mots, le lien brisé par la mort et l’injustice. Ce qui montre que la lettre est un acte : écrire, ici, c’est déjà agir sur autrui. Dès lors, la parole ne se distingue de l’action que si l’on sépare ce qui, dans la vie, ne doit jamais l’être.*
 :::
 
 :::erreur Les fautes de rédaction les plus chères

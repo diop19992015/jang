@@ -65,7 +65,7 @@ $$
 
 - **Énonciation** : acte de produire un discours (locuteur, destinataire, circonstances).
 - **Locuteur** : celui qui parle (*je*).
-- **Destinataire / allocataire** : celui à qui l’on parle (*tu, vous*).
+- **Destinataire / allocutaire** : celui à qui l’on parle (*tu, vous*).
 - **Apostrophe** : adresse directe à un personnage ou au lecteur.
 - **Séquence** : unité de sens d’une analyse linéaire.
 - **Problématique** : question précise à laquelle le commentaire répond.

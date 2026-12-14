@@ -40,7 +40,7 @@ Qui fait quoi, et pour quand. *« Le comité pédagogique remettra ses propositi
 - Recommandations : *« Il est proposé de… » · « Le rapport recommande… » · « Il serait souhaitable de… »*
 :::
 
-## Le style du rendu de compte
+## Le style du compte rendu
 
 :::formule Tableau de référence
 | À faire | Exemple | À éviter |

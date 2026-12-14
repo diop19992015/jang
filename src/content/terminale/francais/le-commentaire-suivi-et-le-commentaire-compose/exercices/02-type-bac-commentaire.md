@@ -68,7 +68,7 @@ Le registre est **polémique et solennel** : les questions rhétoriques et les o
 
 **6. Lien avec le programme (1,5 pt).**
 
-Le texte reprend le débat sur l’**oralité et l’héritage africain** : l’enfant qui apprend *à saluer, à raconter, à réfléchir* avant l’école, c’est le monde des proverbes et des contes que Mariama Bâ met en scène dans *Une si longue lettre*, où la parole transmise par les femmes fonde une communauté. Senghor, lui, a fait de la sagesse orale le fondement d’une négritude ouverte sur l’universel : *« l’accumulation des voix »* est exactement sa civilisation de l’Universel. Le texte rejoint donc la démarche du programme : ni renier le français, ni effacer la langue maternelle.
+Le texte reprend le débat sur l’**oralité et l’héritage africain** : l’enfant qui apprend *à saluer, à raconter, à réfléchir* avant l’école, c’est le monde des proverbes et des contes que Mariama Bâ met en scène dans *Une si longue lettre*, où la parole transmise par les femmes fonde une communauté. Senghor, lui, a fait de la sagesse orale le fondement d’une négritude ouverte sur l’universel : l’« accumulation des voix » dont parle le texte rejoint son idée d’une civilisation de l’Universel. Le texte rejoint donc la démarche du programme : ni renier le français, ni effacer la langue maternelle.
 
 **Problématique et plan.**
 

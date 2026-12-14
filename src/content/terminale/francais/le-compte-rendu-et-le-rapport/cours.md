@@ -84,7 +84,7 @@ $$
 - Réécrire un **débat d’idées** : le rapport s’appuie sur des faits.
 :::
 
-## Le style du rendu de compte
+## Le style du compte rendu
 
 :::formule Les caractéristiques du style
 | Caractéristique | À faire | À éviter |
@@ -104,12 +104,12 @@ $$
 :::
 
 :::remarque Le passif et le nominal servent ici
-*« La proposition a été adoptée »* (passif) met en relief la décision et non l’auteur ; *« l’adoption de la proposition »* (nominal) allège la phrase. Le rendu de compte est le seul exercice où ces tournures sont systématiquement bienvenues.
+*« La proposition a été adoptée »* (passif) met en relief la décision et non l’auteur ; *« l’adoption de la proposition »* (nominal) allège la phrase. Le compte rendu est le seul exercice où ces tournures sont systématiquement bienvenues.
 :::
 
 ## Connecteurs et mise en page
 
-:::formule Les connecteurs du rendu de compte
+:::formule Les connecteurs du compte rendu
 | Fonction | Connecteurs |
 | --- | --- |
 | Ordonner | *d’abord, ensuite, enfin, puis* |
