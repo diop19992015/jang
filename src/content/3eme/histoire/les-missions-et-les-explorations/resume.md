@@ -31,7 +31,7 @@ objectifs:
 :::formule Chronologie à maîtriser
 | Date | Repère |
 | --- | --- |
-| 1827-1828 | **Caillié** part de Rufisque et atteint **Tombouctou** |
+| 1827-1828 | **Caillié** part du Rio Nunez et atteint **Tombouctou** |
 | 1830-1831 | Les frères Lander : le **Niger** rejoint l’océan |
 | 1850-1855 | **Barth** traverse le Sahel |
 | 1852-1856 | **Livingstone** remonte le **Zambezi** ; chutes Victoria (1855) |

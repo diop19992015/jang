@@ -46,3 +46,135 @@ Quelle est la voix passive correcte de « Le maître de Saint-Louis corrige les 
 - [x] Les copies sont corrigées par le maître de Saint-Louis.
 
 > À la voix passive, le COD de l’active (*les copies*) devient le sujet, le verbe devient *être* au même temps + participe passé accordé (*sont corrigées*), et l’agent se place après *par*.
+
+## Question
+
+Quel mode exprime une action réelle, certaine ?
+
+- [x] L'indicatif
+- [ ] Le subjonctif
+- [ ] Le conditionnel
+- [ ] L'impératif
+
+> L'indicatif présente les faits comme réels : *Il pleut*, *Il a plu*, *Il pleuvra*.
+
+## Question
+
+Dans « Il faut que tu révises », à quel mode est le verbe *révises* ?
+
+- [ ] Indicatif présent
+- [x] Subjonctif présent
+- [ ] Conditionnel présent
+- [ ] Impératif présent
+
+> Après *il faut que* (nécessité), on emploie le subjonctif.
+
+## Question
+
+Quelle est la forme correcte : « Je doute qu'il ___ à l'heure » (venir) ?
+
+- [ ] vient
+- [ ] viendra
+- [x] vienne
+- [ ] viendrait
+
+> Le doute après *que* entraîne le subjonctif : *qu'il vienne*.
+
+## Question
+
+Dans « Pourriez-vous fermer la porte ? », quelle est la valeur du conditionnel ?
+
+- [ ] Une hypothèse
+- [x] La politesse
+- [ ] Une information non confirmée
+- [ ] Une action passée
+
+> Le conditionnel adoucit une demande : c'est le conditionnel de politesse.
+
+## Question
+
+Dans « Selon la radio, le ministre serait à Thiès », quelle est la valeur du conditionnel ?
+
+- [ ] La politesse
+- [ ] Un ordre
+- [x] Une information non confirmée
+- [ ] Une habitude
+
+> Le journaliste rapporte une information sans la garantir.
+
+## Question
+
+Complétez : « Si j'avais le temps, je ___ davantage » (lire).
+
+- [ ] lis
+- [ ] lirai
+- [x] lirais
+- [ ] lise
+
+> *Si* + imparfait → conditionnel présent dans la principale : *je lirais*.
+
+## Question
+
+Quelle est la valeur de l'imparfait dans « Chaque matin, il marchait jusqu'au collège » ?
+
+- [ ] Une action unique et terminée
+- [x] Une habitude dans le passé
+- [ ] Une action future
+- [ ] Un ordre
+
+> L'imparfait exprime une action répétée (*chaque matin*) ou une description dans le passé.
+
+## Question
+
+Quel temps exprime une action passée antérieure à une autre action passée ?
+
+- [ ] Le futur antérieur
+- [ ] L'imparfait
+- [x] Le plus-que-parfait
+- [ ] Le présent
+
+> *Il avait fini ses devoirs quand sa mère est rentrée* : *avait fini* se passe avant *est rentrée*.
+
+## Question
+
+Quel temps emploie-t-on surtout dans un récit écrit pour les actions de premier plan ?
+
+- [ ] Le passé composé
+- [x] Le passé simple
+- [ ] Le futur simple
+- [ ] Le subjonctif présent
+
+> Dans un récit littéraire, le passé simple raconte les actions principales ; l'imparfait décrit l'arrière-plan.
+
+## Question
+
+Quelle est la voix de la phrase « Les élèves se réjouissent des vacances » ?
+
+- [ ] Active
+- [ ] Passive
+- [x] Pronominale
+- [ ] Impersonnelle
+
+> Le verbe est construit avec le pronom *se* : c'est la voix pronominale.
+
+## Question
+
+Quelle est la voix active de « La lettre a été écrite par Ramatoulaye » ?
+
+- [ ] Ramatoulaye écrit la lettre.
+- [x] Ramatoulaye a écrit la lettre.
+- [ ] Ramatoulaye écrira la lettre.
+- [ ] La lettre écrit Ramatoulaye.
+
+> L'auxiliaire *être* est au passé composé (*a été*) : le verbe actif se met aussi au passé composé.
+
+## Question
+
+Quelle est la terminaison du conditionnel présent à la 1re personne du pluriel (chanter) ?
+
+- [ ] nous chanterons
+- [x] nous chanterions
+- [ ] nous chantions
+- [ ] nous chantâmes
+
+> Conditionnel = base du futur (*chanter-*) + terminaisons de l'imparfait (*-ions*).

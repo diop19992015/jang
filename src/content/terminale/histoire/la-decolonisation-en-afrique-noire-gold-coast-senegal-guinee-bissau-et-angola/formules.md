@@ -23,7 +23,7 @@
 | janv. 1957 | Création de l’**UGTAN** (centrale syndicale) | Mamadou Dia |
 | 1957 | Mamadou Dia vice-président du conseil de gouvernement | Dia |
 | avr. 1958 | Création de l’**UPS** (BPS + PSAS) | Senghor + Lamine Guèye |
-| sept. 1958 | Création du **PAI** (indépendance immédiate) | Majhmout Diop |
+| sept. 1957 | Création du **PAI** (indépendance immédiate) | Majhmout Diop |
 | 28 sept. 1958 | Référendum : le Sénégal vote « **oui** » | UPS |
 | 25 nov. 1958 | Proclamation de la **République du Sénégal** autonome | Mamadou Dia |
 | déc. 1958 | Congrès de **Bamako** : projet de Fédération du Mali | Senghor, Keïta |
@@ -49,7 +49,7 @@
 | SFIO / PSS / PSAS | 1923 → 1958 | Lamine Guèye | Fonctionnaires, citadins | Évolution dans le cadre français |
 | UDS | 1946 | Section sénégalaise du RDA | Instituteurs, syndicalistes | Autonomie, puis indépendance |
 | BDS → BPS | 1948 → 1956 | Senghor, Mamadou Dia | Paysans, campagnes | Évolution, fédération |
-| PAI | 1958 | Majhmout Diop | Intellectuels radicaux | Indépendance immédiate |
+| PAI | 1957 | Majhmout Diop | Intellectuels radicaux | Indépendance immédiate |
 | **UPS** | 1958 | Senghor (Lamine Guèye rallié) | Majorité du pays | Indépendance négociée |
 :::
 

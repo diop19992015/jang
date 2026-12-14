@@ -30,7 +30,7 @@ Une dissertation qui ne mobilise qu’une dimension est notée incomplète. L’
 | --- | --- | --- | --- |
 | Moyen Âge | XIᵉ-XVe s. | poésie courtoise, théâtre | *La Chanson de Roland*, Villon |
 | Renaissance | 1450-1600 | humanisme | Rabelais, Montaigne, Du Bellay, Ronsard |
-| Baroque | 1580-1650 | virtuosité, mouvement | Concini, Saint-Amant, Corneille jeune |
+| Baroque | 1580-1650 | virtuosité, mouvement | Sponde, d’Aubigné, Saint-Amant, Corneille jeune |
 | Classicisme | 1600-1687 | règles, raison | Corneille, Racine, Molière, La Fontaine, Boileau |
 | Lumières | 1715-1789 | raison, critique | Montesquieu, Voltaire, Rousseau, Diderot |
 | Romantisme | 1800-1850 | émotion, liberté | Hugo, Lamartine, Musset |

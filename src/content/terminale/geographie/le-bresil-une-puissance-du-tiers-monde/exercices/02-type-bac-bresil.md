@@ -14,14 +14,14 @@ indices:
 
 | Indicateur | Brésil | États-Unis | Sénégal |
 | --- | --- | --- | --- |
-| Population | 215 millions | 335 millions | 18 millions |
+| Population | 212 millions | 335 millions | 18 millions |
 | PIB | 2 200 milliards $ | 27 000 milliards $ | 28 milliards $ |
 | PIB/habitant | 10 000 $ | 80 000 $ | 1 600 $ |
 | Exportations | soja, fer, pétrole, café | technologies, céréales, pétrole | thon, arachide, phosphates |
 
 **Document 2 — Texte**
 
-« Entre 2003 et 2012, environ 25 millions de Brésiliens sont sortis de la pauvreté grâce aux transferts du Bolsa Família et à la création d’emplois. Mais plus de 11 millions d’habitants vivent encore en favelas, où la violence et le manque de services publics demeurent. » (d’après un manuel de géographie)
+« Entre 2003 et 2012, environ 25 millions de Brésiliens sont sortis de la pauvreté grâce aux transferts du Bolsa Família et à la création d’emplois. Mais plus de 16 millions d’habitants vivent encore en favelas, où la violence et le manque de services publics demeurent. » (d’après un manuel de géographie)
 
 **Document 3 — Carte**
 
@@ -50,7 +50,7 @@ Carte du Brésil : en vert, la forêt amazonienne (déforestation signalée par 
 
 **1. Position du Brésil.**
 
-Le Brésil se situe entre les deux extrêmes : avec un PIB de 2 200 milliards \$, il est une **grande puissance économique** (10e mondial), loin devant le Sénégal (28 milliards \$) mais très loin derrière les États-Unis (27 000 milliards \$). Sa population (215 millions) est considérable, mais son revenu par habitant (10 000 \$) le classe encore parmi les pays à **revenu intermédiaire**.
+Le Brésil se situe entre les deux extrêmes : avec un PIB de 2 200 milliards \$, il est une **grande puissance économique** (10e mondial), loin devant le Sénégal (28 milliards \$) mais très loin derrière les États-Unis (27 000 milliards \$). Sa population (212 millions) est considérable, mais son revenu par habitant (10 000 \$) le classe encore parmi les pays à **revenu intermédiaire**.
 
 **2. L’écart avec les États-Unis.**
 
@@ -66,11 +66,11 @@ Le texte relève la **sortie de la pauvreté d’environ 25 millions de personne
 
 **5. Le Bolsa Família, modèle de développement.**
 
-C’est un transfert social **conditionnel** : les familles pauvreté reçoivent une aide à condition que les enfants soient scolarisés et vaccinés. Le programme réduit la pauvreté immédiatement tout en investissant dans le **capital humain** (éducation, santé) de demain : c’est un modèle copé dans plus de 60 pays.
+C’est un transfert social **conditionnel** : les familles pauvres reçoivent une aide à condition que les enfants soient scolarisés et vaccinés. Le programme réduit la pauvreté immédiatement tout en investissant dans le **capital humain** (éducation, santé) de demain : c’est un modèle imité par de nombreux pays.
 
 **6. Le problème révélé.**
 
-Le texte révèle la **pauvreté urbaine** : malgré les progrès, plus de 11 millions d’habitants vivent en favelas, sans services publics suffisants ni sécurité — les inégalités internes freinent le développement.
+Le texte révèle la **pauvreté urbaine** : malgré les progrès, plus de 16 millions d’habitants vivent en favelas, sans services publics suffisants ni sécurité — les inégalités internes freinent le développement.
 
 **7. Les richesses de la carte.**
 
@@ -78,7 +78,7 @@ La carte signale : la **forêt amazonienne** (biodiversité, bois), les **cultur
 
 **8. Synthèse (exemple).**
 
-Le Brésil est devenu une grande puissance : 10e PIB mondial, 5e territoire, 215 millions d’habitants, membre des BRICS et du G20, 1er exportateur de soja, fer et café, industrie d’envergure (Embraer) et énergie quasi renouvelable. Ses progrès sociaux sont réels : 25 millions de personnes sorties de la pauvreté, classes moyennes en expansion. Mais cette puissance reste **incomplète** : un PIB/habitant de 10 000 $ seulement, des inégalités parmi les plus fortes du monde, 11 millions d’habitants en favelas, la violence et la déforestation de l’Amazonie. Le Brésil est donc une **grande puissance émergente, encore fragile et très inégalitaire** : il pèse sur le monde sans avoir achevé son développement.
+Le Brésil est devenu une grande puissance : 10e PIB mondial, 5e territoire, 212 millions d’habitants, membre des BRICS et du G20, 1er exportateur de soja et de café, 2e exportateur de minerai de fer, industrie d’envergure (Embraer) et énergie quasi renouvelable. Ses progrès sociaux sont réels : 25 millions de personnes sorties de la pauvreté, classes moyennes en expansion. Mais cette puissance reste **incomplète** : un PIB/habitant de 10 000 $ seulement, des inégalités parmi les plus fortes du monde, 11 millions d’habitants en favelas, la violence et la déforestation de l’Amazonie. Le Brésil est donc une **grande puissance émergente, encore fragile et très inégalitaire** : il pèse sur le monde sans avoir achevé son développement.
 
 **Barème indicatif (10 points)**
 - Q1 : 1,5 pt (position intermédiaire, chiffres cités)

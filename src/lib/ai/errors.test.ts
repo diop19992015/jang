@@ -53,3 +53,15 @@ test("un code d'erreur numérique n'est pas confondu avec un code de sécurité"
   const error = toAiError({ status: 500, code: 42, message: "internal" });
   assert.equal(error.code, "overload");
 });
+
+test("une demande trop forte sur le modèle devient une surcharge réessayable", () => {
+  const error = toAiError({
+    status: 503,
+    error: {
+      code: "service_unavailable",
+      message: "gemini-3.5-flash-lite is currently experiencing high demand.",
+    },
+  });
+  assert.equal(error.code, "overload");
+  assert.equal(error.status, 503);
+});

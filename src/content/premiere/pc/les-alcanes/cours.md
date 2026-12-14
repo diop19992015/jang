@@ -61,8 +61,8 @@ $$
 | Propriété | Évolution avec $n$ |
 | --- | --- |
 | Masse molaire | augmente |
-| Point d’ébullition | augmente ($\mathrm{CH_4}$ : $-161\ \degreeC$ ; $\mathrm{C_5H_{12}}$ : $36\ \degreeC$) |
-| État à $20\ \degreeC$ | $n \leq 4$ : gaz ; $5 \leq n \leq 17$ : liquide ; $n \geq 18$ : solide |
+| Point d’ébullition | augmente ($\mathrm{CH_4}$ : $-161\ {}^{\circ}\mathrm{C}$ ; $\mathrm{C_5H_{12}}$ : $36\ {}^{\circ}\mathrm{C}$) |
+| État à $20\ {}^{\circ}\mathrm{C}$ | $n \leq 4$ : gaz ; $5 \leq n \leq 17$ : liquide ; $n \geq 18$ : solide |
 | Densité | toujours $< 1$ (flottent sur l’eau) |
 :::
 

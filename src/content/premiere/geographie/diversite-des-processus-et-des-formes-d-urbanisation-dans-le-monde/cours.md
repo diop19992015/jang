@@ -121,7 +121,7 @@ Ne présentez pas la ville comme seulement négative : elle offre **emplois, san
 | Part de Dakar dans la population | ≈ **1/5** |
 | Croissance urbaine | ≈ **2,5 à 3 %/an** |
 | Habitat précaire | fortes proportions dans les quartiers périphériques |
-| Aménagements | **Diamniadio, Tivaouane Peulh, autoroute A1** |
+| Aménagements | **Diamniadio, Tivaouane Peulh, autoroute à péage** |
 
 :::
 

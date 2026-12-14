@@ -14,7 +14,7 @@ indices:
 
 **Document A.** « Les cours des actions de la société General Electric chutent de 316 à 8 dollars entre 1929 et 1932 ; des milliers de banques ferment. » (Tableau d’après la bourse de New York.)
 
-**Document B.** « Six millions d’Américains sont sans emploi en 1932. Des chômeurs vendent des journaux pour une pièce ; les bidonvilles s’étendent. » (Photographie et légende de presse, 1932.)
+**Document B.** « Douze millions d’Américains sont sans emploi en 1932. Des chômeurs vendent des journaux pour une pièce ; les bidonvilles s’étendent. » (Photographie et légende de presse, 1932.)
 
 **Document C.** « Je proclame à la nation entière un nouvel engagement : le gouvernement fera immédiatement pour les chômeurs ce que le gouvernement fera pour lui-même. » (Discours d’investiture de **Franklin D. Roosevelt**, **4 mars 1933**.)
 
@@ -46,7 +46,7 @@ Le document A mesure l’**effondrement financier** : une action réputée solid
 
 **3. Ce que le document B montre (2 pts).**
 
-Le document B montre la **dimension sociale** de la crise : **6 millions de chômeurs** en 1932, des hommes réduits à mendier ou à vendre un journal pour une pièce, des **bidonvilles** (« Hoovervilles ») qui s’étendent aux portes des villes. La crise n’est pas seulement statistique : elle détruit la dignité et la cohésion sociale, ruine les classes moyennes et installe la **misère** de masse. C’est cette détresse qui nourrit le désespoir des électeurs et explique, en Allemagne notamment, le succès des extrêmes.
+Le document B montre la **dimension sociale** de la crise : **12 millions de chômeurs** aux États-Unis en 1932, des hommes réduits à mendier ou à vendre un journal pour une pièce, des **bidonvilles** (« Hoovervilles ») qui s’étendent aux portes des villes. La crise n’est pas seulement statistique : elle détruit la dignité et la cohésion sociale, ruine les classes moyennes et installe la **misère** de masse. C’est cette détresse qui nourrit le désespoir des électeurs et explique, en Allemagne notamment, le succès des extrêmes.
 
 **4. La politique du document C (3 pts).**
 
@@ -58,7 +58,7 @@ Le document D révèle que la crise est **mondiale** : le Sénégal, colonie de 
 
 **6. Synthèse (7 pts).**
 
-La crise de 1929 a transformé l’économie, la société et la politique, en Occident comme dans les colonies. Sur le plan **économique**, le « jeudi noir » du **24 octobre 1929** sanctionne la **surproduction** et la **spéculation** : les cours s’effondrent (General Electric : 316 → 8 dollars), les **banques** font faillite, le **commerce mondial** est divisé par deux en 1932 — le protectionnisme (loi Smoot-Hawley, 1930) achève d’asphyxier les échanges. Sur le plan **social**, le **chômage** atteint 6 millions aux États-Unis et en Allemagne : misère, bidonvilles, discrédit des démocraties. Sur le plan **politique**, deux réponses s’opposent : le **New Deal** de **Roosevelt** (1933), qui invente l’**État-providence** (travaux publics, banques, retraites), et les **dictatures**, qui relancent l’économie par le **réarmement** — **Mussolini** depuis **1922**, **Hitler** chancelier depuis **janvier 1933**. Dans les **colonies**, la crise frappe par les prix : l’**arachide** du Sénégal s’effondre, le chômage touche Dakar, et la protection de l’arachide coloniale (1933) tente de soutenir les producteurs. Ainsi, d’une bulle boursière naissent un nouveau rôle de l’État et un ordre mondial qui, vers 1939, bascule vers la guerre.
+La crise de 1929 a transformé l’économie, la société et la politique, en Occident comme dans les colonies. Sur le plan **économique**, le « jeudi noir » du **24 octobre 1929** sanctionne la **surproduction** et la **spéculation** : les cours s’effondrent (General Electric : 316 → 8 dollars), les **banques** font faillite, le **commerce mondial** est divisé par deux en 1932 — le protectionnisme (loi Smoot-Hawley, 1930) achève d’asphyxier les échanges. Sur le plan **social**, le **chômage** atteint 12 millions aux États-Unis et 6 millions en Allemagne : misère, bidonvilles, discrédit des démocraties. Sur le plan **politique**, deux réponses s’opposent : le **New Deal** de **Roosevelt** (1933), qui invente l’**État-providence** (travaux publics, banques, retraites), et les **dictatures**, qui relancent l’économie par le **réarmement** — **Mussolini** depuis **1922**, **Hitler** chancelier depuis **janvier 1933**. Dans les **colonies**, la crise frappe par les prix : l’**arachide** du Sénégal s’effondre, le chômage touche Dakar, et la protection de l’arachide coloniale (1933) tente de soutenir les producteurs. Ainsi, d’une bulle boursière naissent un nouveau rôle de l’État et un ordre mondial qui, vers 1939, bascule vers la guerre.
 
 :::erreur Les erreurs qui coûtent des points
 1. Confondre **cause** (surproduction, spéculation) et **étincelle** (jeudi noir).

@@ -26,7 +26,7 @@ Au-delà de $\mathrm{M^{n+}/M}$, de nombreux couples interviennent en solution a
 :::formule Les couples à connaître
 | Couple $\mathrm{Ox/Red}$ | Demi-équation de réduction | Remarque |
 | --- | --- | --- |
-| $\mathrm{Fe^{3+}/Fe^{2+}}$ | $\mathrm{Fe^{3+} + e^- \rightarrow Fe^{2+}}$ | solution jaune → incolore |
+| $\mathrm{Fe^{3+}/Fe^{2+}}$ | $\mathrm{Fe^{3+} + e^- \rightarrow Fe^{2+}}$ | solution jaune orangé → vert pâle |
 | $\mathrm{I_2/I^-}$ | $\mathrm{I_2 + 2\,e^- \rightleftharpoons 2\,I^-}$ | base de l’**iodométrie** |
 | $\mathrm{Br_2/Br^-}$ | $\mathrm{Br_2 + 2\,e^- \rightleftharpoons 2\,Br^-}$ | |
 | $\mathrm{Cl_2/Cl^-}$ | $\mathrm{Cl_2 + 2\,e^- \rightleftharpoons 2\,Cl^-}$ | |

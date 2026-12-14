@@ -2,7 +2,7 @@
 
 :::formule Définitions électroniques
 $$
-\text{Oxydation : } \mathrm{X \rightarrow X^{n+} + n\\ e^-} \qquad \text{Réduction : } \mathrm{Y^{m+} + m\\ e^- \rightarrow Y}
+\text{Oxydation : } \mathrm{X \rightarrow X^{n+} + n\ e^-} \qquad \text{Réduction : } \mathrm{Y^{m+} + m\ e^- \rightarrow Y}
 $$
 
 | Processus | Électrons | Degré d’oxydation | Terme associé |
@@ -43,25 +43,25 @@ Dans les réactions classiques (combustion, rouille) : l’oxydation s’accompa
 
 :::formule Structure d’un couple
 $$
-\mathrm{Ox + n\\ e^- \rightleftharpoons Red} \qquad \text{couple } \mathrm{Ox/Red}
+\mathrm{Ox + n\ e^- \rightleftharpoons Red} \qquad \text{couple } \mathrm{Ox/Red}
 $$
 
 | Couple | Demi-équation (réduction) |
 | --- | --- |
-| $\mathrm{Zn^{2+}/Zn}$ | $\mathrm{Zn^{2+} + 2\\ e^- \rightleftharpoons Zn}$ |
-| $\mathrm{Cu^{2+}/Cu}$ | $\mathrm{Cu^{2+} + 2\\ e^- \rightleftharpoons Cu}$ |
+| $\mathrm{Zn^{2+}/Zn}$ | $\mathrm{Zn^{2+} + 2\ e^- \rightleftharpoons Zn}$ |
+| $\mathrm{Cu^{2+}/Cu}$ | $\mathrm{Cu^{2+} + 2\ e^- \rightleftharpoons Cu}$ |
 | $\mathrm{Ag^+/Ag}$ | $\mathrm{Ag^+ + e^- \rightleftharpoons Ag}$ |
 | $\mathrm{Fe^{3+}/Fe^{2+}}$ | $\mathrm{Fe^{3+} + e^- \rightleftharpoons Fe^{2+}}$ |
-| $\mathrm{Cl_2/Cl^-}$ | $\mathrm{Cl_2 + 2\\ e^- \rightleftharpoons 2\\ Cl^-}$ |
+| $\mathrm{Cl_2/Cl^-}$ | $\mathrm{Cl_2 + 2\ e^- \rightleftharpoons 2\ Cl^-}$ |
 :::
 
 :::formule Réaction redox complète : exemple du couple Zn/Cu
 $$
-\mathrm{Zn \rightarrow Zn^{2+} + 2\\ e^-} \quad \text{(oxydation, }\mathrm{Zn^{2+}/Zn})
+\mathrm{Zn \rightarrow Zn^{2+} + 2\ e^-} \quad \text{(oxydation, }\mathrm{Zn^{2+}/Zn})
 $$
 
 $$
-\mathrm{Cu^{2+} + 2\\ e^- \rightarrow Cu} \quad \text{(réduction, }\mathrm{Cu^{2+}/Cu})
+\mathrm{Cu^{2+} + 2\ e^- \rightarrow Cu} \quad \text{(réduction, }\mathrm{Cu^{2+}/Cu})
 $$
 
 $$
@@ -93,27 +93,27 @@ Dans **toute** réaction redox : ce qui perd des électrons (oxydation) est **co
 
 :::formule Exemple détaillé : $\mathrm{Cr_2O_7^{2-} \rightarrow Cr^{3+}}$
 $$
-\mathrm{Cr_2O_7^{2-} \rightarrow 2\\ Cr^{3+}} \quad \text{(Cr équilibré)}
+\mathrm{Cr_2O_7^{2-} \rightarrow 2\ Cr^{3+}} \quad \text{(Cr équilibré)}
 $$
 
 $$
-\mathrm{Cr_2O_7^{2-} \rightarrow 2\\ Cr^{3+} + 7\\ H_2O} \quad \text{(7 O)}
+\mathrm{Cr_2O_7^{2-} \rightarrow 2\ Cr^{3+} + 7\ H_2O} \quad \text{(7 O)}
 $$
 
 $$
-\mathrm{Cr_2O_7^{2-} + 14\\ H^+ \rightarrow 2\\ Cr^{3+} + 7\\ H_2O} \quad \text{(14 H)}
+\mathrm{Cr_2O_7^{2-} + 14\ H^+ \rightarrow 2\ Cr^{3+} + 7\ H_2O} \quad \text{(14 H)}
 $$
 
 $$
-\mathrm{Cr_2O_7^{2-} + 14\\ H^+ + 6\\ e^- \rightarrow 2\\ Cr^{3+} + 7\\ H_2O} \quad \text{(charge : } -2 + 14 - 6 = +6 = 2 \times +3)
+\mathrm{Cr_2O_7^{2-} + 14\ H^+ + 6\ e^- \rightarrow 2\ Cr^{3+} + 7\ H_2O} \quad \text{(charge : } -2 + 14 - 6 = +6 = 2 \times +3)
 $$
 :::
 
 :::formule Exemples simples
 | Demi-équation | Sens |
 | --- | --- |
-| $\mathrm{Zn \rightarrow Zn^{2+} + 2\\ e^-}$ | oxydation ($\mathrm{e^-}$ à droite) |
-| $\mathrm{Zn^{2+} + 2\\ e^- \rightarrow Zn}$ | réduction ($\mathrm{e^-}$ à gauche) |
+| $\mathrm{Zn \rightarrow Zn^{2+} + 2\ e^-}$ | oxydation ($\mathrm{e^-}$ à droite) |
+| $\mathrm{Zn^{2+} + 2\ e^- \rightarrow Zn}$ | réduction ($\mathrm{e^-}$ à gauche) |
 | $\mathrm{Fe^{2+} \rightarrow Fe^{3+} + e^-}$ | oxydation |
 | $\mathrm{Ag^+ + e^- \rightarrow Ag}$ | réduction |
 :::

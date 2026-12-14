@@ -54,7 +54,7 @@ $$
 | --- | --- | --- |
 | Rémunération des facteurs | production → ménages | salaire d’un ouvrier, profit d’une PME |
 | Prélèvement obligatoire | agents → APU | impôt, TVA, cotisation |
-| Transfert courant | APU ↔ ménages ou RDM | Bourse de solidarité, aide internationale |
+| Transfert courant | APU ↔ ménages ou RDM | bourse de sécurité familiale, aide internationale |
 
 :::remarque Revenu disponible
 Le revenu que le ménage peut **réellement** consommer ou épargner après impôts reçus/payer et transferts : c’est lui qui décide de la consommation des ménages.

@@ -32,7 +32,7 @@
 | Indicateur | Valeur |
 | --- | --- |
 | Captifs par navire | 200 à 400 |
-| Durée | 3 à 6 semaines |
+| Durée | 1 à 3 mois |
 | Mortalité en mer | 10 à 20 % |
 | Mortalité totale (capture + marche + mer) | jusqu’à 50 % selon les régions |
 :::

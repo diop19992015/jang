@@ -36,7 +36,7 @@ Nombre de chromosomes **inchangé** ; l’information génétique est **conserv�
 ## Formules chromosomiques à connaître
 
 :::formule Espèce humaine
-| Individu | Formule complète | 2n | Sex chromosomes |
+| Individu | Formule complète | 2n | Chromosomes sexuels |
 | --- | --- | --- | --- |
 | Femme | **46, XX** | 46 | XX |
 | Homme | **46, XY** | 46 | XY |

@@ -6,10 +6,10 @@
 | ~10 000 av. J.-C. | premières cultures du **Proche-Orient** (blé, orge) |
 | ~8000 av. J.-C. | premiers villages permanents, première poterie |
 | ~5000 av. J.-C. | agriculture en **Égypte** (Nil) |
-| ~5000 av. J.-C. | culture de l’**igname** en Afrique de l’Ouest |
+| ~3000-1000 av. J.-C. | **igname** et riz africain en Afrique de l’Ouest |
 | ~3000-2000 av. J.-C. | **mil** et **sorgho** au Sahel |
 | ~3000 av. J.-C. | **teff** et enset en Éthiopie |
-| ~3000-1000 av. J.-C. | mégalithes en Afrique (Sine-Saloum, Égypte, Sahara) |
+| ~5000-3000 av. J.-C. | premiers monuments funéraires de pierre au Sahara |
 :::
 
 :::remarque Chaque foyer est autonome
@@ -67,11 +67,11 @@ Si le sujet demande « les conséquences », construis un plan **en cascade** : 
 | Site / région | Témoignage |
 | --- | --- |
 | **Falémé** (sud-est) | poteries et outils néolithiques |
-| **Sine-Saloum** | **mégalithes** et tumulus funéraires (UNESCO, 2006) |
+| **Sine-Saloum** | amas coquilliers ; plus tard, cercles mégalithiques de l’âge du fer (UNESCO, 2006) |
 | Vallée du fleuve Sénégal | sépultures, stations de taille |
 | Plateaux du centre | vestiges de cultures anciennes (mil, sorgho) |
 :::
 
-:::remarque Les mégalithes, héritage du Néolithique
-Les grandes pierres dressées du **Sine-Saloum** (allées couvertes, stèles) marquent le passage d’une société mobile à une société **attachée à son sol** et à ses ancêtres : c’est la signature architecturale du Néolithique africain.
+:::remarque Les mégalithes, un héritage plus tardif
+Les cercles de pierres dressées du **Sine-Saloum** datent de l’âge du fer (IIIe s. av. J.-C. – XVIe s.) : ils prolongent l’attachement au sol et aux ancêtres né avec la sédentarisation néolithique.
 :::

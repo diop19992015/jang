@@ -26,9 +26,10 @@ Dans un milieu homogène et transparent, la lumière avance en **ligne droite** 
 :::
 
 :::formule Ombre et pénombre
-- **Ombre propre** : zone ne recevant **aucun** rayon de la source.
+- **Ombre portée** : zone ne recevant **aucun** rayon de la source.
+- **Ombre propre** : partie de l’objet lui-même qui n’est pas éclairée (face tournée à l’opposé de la source).
 - **Pénombre** : zone recevant **une partie** des rayons (source étendue).
-- Source **ponctuelle** : ombre propre seule (pas de pénombre).
+- Source **ponctuelle** : ombre portée seule (pas de pénombre).
 :::
 
 :::formule Chambre noire
@@ -46,7 +47,7 @@ Boîte close avec un **petit orifice** : image de l’extérieur **renversée** 
 
 1. Pour un tracé : poser l’échelle, convertir les distances (en $\mathrm{cm}$), placer source/objet/écran.
 2. Tracer les rayons **limite** (par les bords) en **lignes droites** avec une règle.
-3. Nommer **ombre propre** et **pénombre** ; indiquer les zones sombres.
+3. Nommer **ombre portée** et **pénombre** ; indiquer les zones sombres.
 4. Pour une éclipse : écrire l’alignement des trois corps dans le bon ordre.
 5. Vérifier : l’image de la chambre noire est toujours **inversée**.
 
@@ -63,7 +64,7 @@ Boîte close avec un **petit orifice** : image de l’extérieur **renversée** 
 - **Récepteur lumineux** : corps qui reçoit et renvoie la lumière.
 - **Rayon rectiligne** : trajectoire droite de la lumière.
 - **Faisceau divergent / parallèle** : rayons s’écartant / parallèles.
-- **Ombre propre** : zone sans aucune lumière de la source.
+- **Ombre portée** : zone sans aucune lumière de la source.
 - **Pénombre** : zone recevant une partie des rayons.
 - **Chambre noire** : boîte à orifice donnant une image inversée.
 - **Éclipse** : alignement Soleil–Terre–Lune ou Soleil–Lune–Terre.

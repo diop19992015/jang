@@ -46,3 +46,135 @@ Quelle affirmation distingue correctement élément, composé et mélange ?
 - [ ] Tout corps pur est nécessairement un composé
 
 > Un **élément** ne contient qu’une sorte d’atomes ($\mathrm{Fe}$) ; un **composé** est formé d’atomes liés dans des proportions **fixes** ($\mathrm{H_2O}$ : toujours 2 H pour 1 O) ; un **mélange** associe des substances **non liées** aux proportions **variables** (air : 78 % d’$\mathrm{N_2}$, 21 % d’$\mathrm{O_2}$…). Un corps pur peut être élément **ou** composé.
+
+## Question
+
+Qu'est-ce qu'un corps pur ?
+
+- [ ] Un mélange de plusieurs substances.
+- [x] Une substance constituée d'une seule espèce chimique.
+- [ ] Un liquide transparent.
+- [ ] Une solution aqueuse.
+
+> L'eau distillée est un corps pur ; l'eau du robinet est un mélange.
+
+## Question
+
+Comment reconnaît-on qu'un liquide est un corps pur ?
+
+- [ ] Il est incolore.
+- [x] Sa température de changement d'état reste constante (palier) et égale à une valeur caractéristique.
+- [ ] Il est inodore.
+- [ ] Il conduit le courant.
+
+> L'eau pure bout à $100\ °\mathrm{C}$ sous pression normale et se solidifie à $0\ °\mathrm{C}$.
+
+## Question
+
+Quelle technique sépare le sable de l'eau ?
+
+- [x] La filtration
+- [ ] La distillation
+- [ ] L'électrolyse
+- [ ] L'évaporation du sable
+
+> Le filtre retient le solide insoluble ; le liquide qui passe est le filtrat.
+
+## Question
+
+Quelle technique sépare l'eau et l'huile ?
+
+- [ ] La filtration
+- [x] La décantation (ampoule à décanter)
+- [ ] La dissolution
+- [ ] L'aimantation
+
+> Les deux liquides non miscibles forment deux phases que l'on sépare.
+
+## Question
+
+Quelle technique permet d'obtenir de l'eau pure à partir d'eau salée ?
+
+- [ ] La filtration
+- [ ] La décantation
+- [x] La distillation
+- [ ] L'aimantation
+
+> L'eau s'évapore, puis la vapeur se condense dans le réfrigérant ; le sel reste dans le ballon.
+
+## Question
+
+Comment sépare-t-on de la limaille de fer mélangée à du sable ?
+
+- [ ] Par filtration
+- [x] Avec un aimant
+- [ ] Par distillation
+- [ ] Par électrolyse
+
+> Le fer est attiré par l'aimant, le sable non.
+
+## Question
+
+L'air est :
+
+- [ ] un corps pur simple
+- [ ] un corps pur composé
+- [x] un mélange homogène de gaz
+- [ ] un mélange hétérogène
+
+> L'air contient environ $78\ \%$ de diazote et $21\ \%$ de dioxygène.
+
+## Question
+
+L'eau est-elle un corps pur simple ou composé ?
+
+- [ ] Simple, car elle est liquide.
+- [x] Composé, car elle est formée de deux éléments (hydrogène et oxygène).
+- [ ] Un mélange, car elle contient de l'oxygène.
+- [ ] Simple, car elle est transparente.
+
+> L'électrolyse décompose l'eau en dihydrogène et dioxygène.
+
+## Question
+
+Quel gaz se dégage à la cathode (borne $-$) lors de l'électrolyse de l'eau ?
+
+- [x] Le dihydrogène
+- [ ] Le dioxygène
+- [ ] Le dioxyde de carbone
+- [ ] Le diazote
+
+> Le volume de dihydrogène obtenu est le double de celui du dioxygène.
+
+## Question
+
+Comment teste-t-on la présence de dihydrogène ?
+
+- [ ] Il ranime une bûchette incandescente.
+- [x] Il produit une légère détonation (« pop ») au contact d'une flamme.
+- [ ] Il trouble l'eau de chaux.
+- [ ] Il bleuit le sulfate de cuivre anhydre.
+
+> Le dioxygène, lui, ranime une bûchette incandescente.
+
+## Question
+
+Quel test met en évidence la présence d'eau ?
+
+- [ ] L'eau de chaux qui se trouble
+- [x] Le sulfate de cuivre anhydre, blanc, qui devient bleu
+- [ ] La flamme qui devient jaune
+- [ ] Le papier pH qui devient rouge
+
+> Le sulfate de cuivre anhydre est un réactif caractéristique de l'eau.
+
+## Question
+
+Qu'est-ce qui distingue un mélange d'un corps pur composé ?
+
+- [ ] Le mélange a toujours une seule phase.
+- [x] Dans un mélange, les proportions sont variables ; dans un composé, la composition est fixe.
+- [ ] Le composé est toujours solide.
+- [ ] Il n'y a aucune différence.
+
+> L'eau a toujours la formule $\mathrm{H_2O}$, alors qu'on peut sucrer un thé plus ou moins.

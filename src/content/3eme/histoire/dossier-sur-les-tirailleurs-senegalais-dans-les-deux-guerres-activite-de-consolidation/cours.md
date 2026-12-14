@@ -82,7 +82,7 @@ Elle montre le **double déchaînement** des tirailleurs : fidèles à la France
 | Ce que la France y gagne | Ce que l’Afrique y gagne… et ce qui lui est refusé |
 | --- | --- |
 | Des soldats nombreux, courageux, sur tous les fronts (1916, 1940, 1944) | Une fierté, une mémoire (Verdun, Monte Cassino) et une expérience de la citoyenneté |
-| Le maintien de son empire en temps de guerre | Le **22 février 1946** : citoyenneté française ; **loi Lamine Guèye (10 mai 1946)** |
+| Le maintien de son empire en temps de guerre | La **loi Lamine Guèye (7 mai 1946)** : citoyenneté française pour les anciens sujets coloniaux |
 | Des victoires :1918, 1945 | Mais les promesses lentes : Thiaroye (1944) montre que l’égalité n’existe pas encore |
 :::
 
@@ -109,7 +109,7 @@ Des tirailleurs deviennent ensuite des acteurs de la vie politique sénégalaise
 :::
 
 :::remarque Un chapitre qui relie deux programmes
-Au BFEM, ce sujet permet de croiser l’histoire mondiale (les deux guerres) et l’histoire du Sénégal : **Thiaroye (1944)**, la citoyenneté (**22 février 1946**), la **loi Lamine Guèye (1946)**, le **BDS de Senghor (1947)** et l’**indépendance (6 avril 1960)**. C’est ce croisement qui fait la richesse de la réponse attendue.
+Au BFEM, ce sujet permet de croiser l’histoire mondiale (les deux guerres) et l’histoire du Sénégal : **Thiaroye (1944)**, la citoyenneté par la **loi Lamine Guèye (7 mai 1946)**, le **BDS de Senghor (1948)** et l’**indépendance (accords du 4 avril 1960)**. C’est ce croisement qui fait la richesse de la réponse attendue.
 :::
 
 ## Méthode 1 : constituer un dossier à partir de documents

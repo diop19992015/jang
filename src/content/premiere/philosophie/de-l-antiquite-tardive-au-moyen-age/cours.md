@@ -14,7 +14,7 @@ source: https://samacours.com/programmes/premiere/philosophie
 ---
 
 :::remarque À quoi ça sert au BAC ?
-Ce chapitre couvre **deux moments clés** de l’histoire de la philosophie : les **écoles hellénistiques** (Épicure, Zénon, Sextus Empiricus) qui cherchent le bonheur et la liberté face à la peur, et la **philosophie médiévale** (Augustin, Boèce, Thomas d’Aquain, Averroès) qui pense la foi et la raison. Au BAC, il sert surtout deux types de sujets : « la sagesse consiste-t-elle à se retirer du monde ? », « la foi peut-elle se justifier par la raison ? » et « faut-il douter pour connaître ? ». Connaître les arguments des deux camps — y compris les apports arabes (Averroès, Avicenne) et africains (Augustin d’Hippone, né en Afrique) — fait la différence dans une copie de mention.
+Ce chapitre couvre **deux moments clés** de l’histoire de la philosophie : les **écoles hellénistiques** (Épicure, Zénon, Sextus Empiricus) qui cherchent le bonheur et la liberté face à la peur, et la **philosophie médiévale** (Augustin, Boèce, Thomas d’Aquin, Averroès) qui pense la foi et la raison. Au BAC, il sert surtout deux types de sujets : « la sagesse consiste-t-elle à se retirer du monde ? », « la foi peut-elle se justifier par la raison ? » et « faut-il douter pour connaître ? ». Connaître les arguments des deux camps — y compris les apports arabes (Averroès, Avicenne) et africains (Augustin d’Hippone, né en Afrique) — fait la différence dans une copie de mention.
 :::
 
 ## Les écoles hellénistiques : trois réponses au bonheur
@@ -28,7 +28,7 @@ Après Alexandre le Grand (IVᵉ-IIIᵉ siècles av. J.-C.), le citoyen n’est 
 | --- | --- | --- | --- | --- |
 | **Épicurisme** | Épicure (341-270 av. J.-C.) | « Cache-toi ! » | le **plaisir mesuré**, l’**absence de douleur** (*ataraxie*) | se retirer, cultiver l’amitié |
 | **Stoïcisme** | Zénon de Citium (IVᵉ-IIIᵉ av. J.-C.) | « Supporte ! » | la **vertu**, la raison, distinguer ce qui dépend de nous | rester dans le monde, accepter |
-| **Scepticisme** | Pyrrhon (IVᵉ-IIIᵉ av. J.-C.) | « Suspend ton jugement » | l’**epochè** (suspension), l’absence d’opinion | ne rien affirmer, rester en paix |
+| **Scepticisme** | Pyrrhon (IVᵉ-IIIᵉ av. J.-C.) | « Suspends ton jugement » | l’**epochè** (suspension), l’absence d’opinion | ne rien affirmer, rester en paix |
 :::
 
 :::formule L’épicurisme : le plaisir sans excès
@@ -50,7 +50,7 @@ Après Alexandre le Grand (IVᵉ-IIIᵉ siècles av. J.-C.), le citoyen n’est 
 - ***Epochè*** : suspendre son assentiment — ni vrai, ni faux, pour chaque thèse.
 - Argument : pour toute thèse, on trouve une **thèse opposée aussi défendable** (le célèbre *diallèle*).
 - Conséquence : l’absence d’opinions donne la **paix de l’âme** (*ataraxie*), comme chez Épicure.
-- Devise de **Sextus Empiricus** (IIᵉ siècle) : *« Suspend ton jugement et tu seras tranquille. »*
+- Idée de **Sextus Empiricus** (IIᵉ siècle) : la tranquillité (*ataraxie*) suit la suspension du jugement « comme l’ombre suit le corps ».
 - Lien avec le doute moderne (**Descartes**), qui en fera un **moyen** de connaître, non une fin.
 :::
 
@@ -71,7 +71,7 @@ Après Alexandre le Grand (IVᵉ-IIIᵉ siècles av. J.-C.), le citoyen n’est 
 ## La philosophie médiévale : foi et raison
 
 :::definition La question médiévale
-Le Moyen Âge chrétien, puis musulman, se pose une question unique : **comment la raison peut-elle servir (ou comprendre) la foi ?** Trois positions majeures se répondent : Augustin (la foi précède et cherche à comprendre), Averroès (double vérité), Thomas d’Aquain (accord et complémentarité).
+Le Moyen Âge chrétien, puis musulman, se pose une question unique : **comment la raison peut-elle servir (ou comprendre) la foi ?** Trois positions majeures se répondent : Augustin (la foi précède et cherche à comprendre), Averroès (double vérité), Thomas d’Aquin (accord et complémentarité).
 :::
 
 :::formule Les trois grandes positions
@@ -80,7 +80,7 @@ Le Moyen Âge chrétien, puis musulman, se pose une question unique : **comment 
 | **Augustin d’Hippone** (354-430, Afrique du Nord) | la **foi précède** : « pour comprendre, crois d’abord » | *crede ut intelligas* | Antiquité tardive |
 | **Boèce** (480-524) | la **philosophie console** : la vraie liberté est intérieure | *La Consolation de la philosophie* | début du Moyen Âge |
 | **Averroès** (Ibn Rushd, 1126-1198, Cordoue) | **deux vérités possibles** : raisonnement et révélation coexistent (thèse nuancée) | la raison démontre, la foi enseigne | essor arabe |
-| **Thomas d’Aquain** (1225-1274) | **accord** : la foi et la raison sont deux voies distinctes mais non contradictoires | *« La grâce ne détruit pas la nature, elle la perfectionne »* | XIIIᵉ siècle |
+| **Thomas d’Aquin** (1225-1274) | **accord** : la foi et la raison sont deux voies distinctes mais non contradictoires | *« La grâce ne détruit pas la nature, elle la perfectionne »* | XIIIᵉ siècle |
 | **Guillaume d’Ockham** (1285-1347) | la raison a ses **limites** : « on ne doit pas multiplier les êtres » | rasoir d’Ockham | fin du Moyen Âge |
 :::
 
@@ -91,7 +91,7 @@ Le Moyen Âge chrétien, puis musulman, se pose une question unique : **comment 
 - Figure de l’**Afrique antique** : né à Tagaste (Algérie), il illustre la philosophie africaine bien avant la colonisation.
 :::
 
-:::formule Thomas d’Aquain : les cinq voies
+:::formule Thomas d’Aquin : les cinq voies
 | Voie | Principe | Idée |
 | --- | --- | --- |
 | 1. Le **moteur immobile** | tout mouvement a une cause | un premier moteur non mû |
@@ -156,6 +156,6 @@ Le Moyen Âge chrétien, puis musulman, se pose une question unique : **comment 
 - **Scepticisme** (Pyrrhon, Sextus Empiricus) : *epochè*, suspension du jugement, paix de l’âme — ancêtre du doute méthodique.
 - **Augustin** : la foi précède et cherche à comprendre ; le mal est défaut de bien ; le temps est distension de l’âme ; penseur **africain** de l’Antiquité tardive.
 - **Averroès et Avicenne** : la philosophie **arabe** transmet et discute Aristote ; double instruction.
-- **Thomas d’Aquain** : accord foi/raison, cinq voies, « la grâce perfectionne la nature ».
+- **Thomas d’Aquin** : accord foi/raison, cinq voies, « la grâce perfectionne la nature ».
 - **Ockham** : limites de la raison, rasoir (économie d’hypothèses).
 - Au BAC : toujours **définir**, **situer**, **opposer deux thèses** puis **distinguer les domaines** dans la conclusion.

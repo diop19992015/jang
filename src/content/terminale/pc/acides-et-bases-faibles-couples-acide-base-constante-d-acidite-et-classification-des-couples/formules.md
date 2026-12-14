@@ -123,7 +123,7 @@ $$
 | --- | --- | --- |
 | acide fort / base forte | 7 | bleu de bromothymol, tournesol |
 | acide fort / base faible | $< 7$ (sel acide) | orange de méthyle, rouge de méthyle |
-| acide faible / base forte | $> 7$ (sel basique) | phénolphtaléin |
+| acide faible / base forte | $> 7$ (sel basique) | phénolphtaléine |
 | acide faible / base faible | selon $pK_a$ / $pK_b$ | étude préalable |
 :::
 

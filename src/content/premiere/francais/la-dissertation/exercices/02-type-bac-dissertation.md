@@ -36,12 +36,12 @@ Vous répondrez à cette question dans un devoir organisé, en vous appuyant sur
 **II. Non : la contrainte peut féconder l’art (4 pts)**
 - Concession : la censure, l’exil, la maladie ont produit des chefs-d’œuvre → exemple : **Senghor** emprisonné (1940-1941) écrit *Cahier de retour* ; **Flaubert** devant le procès de *Madame Bovary* (1857) : la contrainte force à la précision.
 - Réfutation : mais ces œuvres naissent **malgré** la contrainte, pas **grâce** à elle : elles sont des **réponses** à l’oppression — ce qui confirme que la liberté est la norme. L’art résiste, il ne naît pas de la censure.
-- Autre exemple : **Cabral** — « la culture est le fondement de la liberté » : l’art devient alors un outil de **conquête** de la liberté.
+- Autre exemple : **Cabral** — « la libération nationale est nécessairement un acte de culture » : l’art devient alors un outil de **conquête** de la liberté.
 
 **III. En réalité : une liberté intérieure (4 pts)**
 - Dernière nuance : l’essentiel n’est pas l’absence extérieure d’interdits mais l’**indépendance de l’écrivain** : **Flaubert** (« Madame Bovary, c’est moi »), **Montaigne** (*Essais* : le retrait n’est pas l’indifférence).
 - Synthèse : l’art a besoin d’une liberté **extérieure** (publier) **et intérieure** (ne pas mentir) — et il peut, même captif, préparer la liberté des autres.
-- Citation de clôture : **Senghor**, « civilisation de l’universel », ou **Cabral** (« la culture est le fondement de la liberté »), expliquée en deux phrases.
+- Citation de clôture : **Senghor**, « civilisation de l’universel », ou **Cabral** (« la libération nationale est nécessairement un acte de culture »), expliquée en deux phrases.
 
 :::methode Ce que le correcteur attend
 - Définition des trois termes dans l’introduction.

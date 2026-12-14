@@ -75,7 +75,7 @@ Une **culture de rente** est une culture destinée à produire un **revenu** (un
 :::
 
 :::exemple La zone arachidière du Sénégal
-Historiquement, le **Sénégal** fut le premier producteur mondial d’arachide (début du XXe siècle). La culture occupe l’arc des **Terres Neuves** (Thiès, Diourbel, Louga, Kaolack, Fatick) entre **400 et 800 mm de pluies**, sur des sols sableux. Elle est vendue aux **marchés de l’arachide** (Kaolack, Touba Toulde) puis traitée à **Dakar, Thiès et Kaolack**.
+Historiquement, le **Sénégal** fut l’un des premiers exportateurs mondiaux d’arachide (première moitié du XXe siècle). La culture occupe le **bassin arachidier** (Thiès, Diourbel, Louga, Kaolack, Kaffrine, Fatick) entre **400 et 800 mm de pluies**, sur des sols sableux. Elle est vendue aux **marchés de l’arachide** (Kaolack, Kaffrine, Diourbel) puis traitée dans les huileries de **Dakar** et de **Kaolack**, ou exportée en graines.
 
 :::
 
@@ -94,7 +94,7 @@ Historiquement, le **Sénégal** fut le premier producteur mondial d’arachide 
 :::
 
 :::piege Le piège de « c’est rentable pour tout le monde »
-Les cultures commerciales enrichissent l’**exportation**, mais exposent le pays aux **chocs de prix** : quand le cours du cacao ou de l’arachide chute, les recettes du pays et les revenus des paysans s’effondrent. Le Sénégal a d’ailleurs **libéralisé le marché de l’arachide en 2014** (fin du monopole de la commercialisation publique, création de la CNIAA) pour organiser mieux la filière.
+Les cultures commerciales enrichissent l’**exportation**, mais exposent le pays aux **chocs de prix** : quand le cours du cacao ou de l’arachide chute, les recettes du pays et les revenus des paysans s’effondrent. Le Sénégal a d’ailleurs **libéralisé la filière arachide** à partir des années 1990 (interprofession **CNIA** créée en 1992, privatisation de la SONACOS en 2005) ; l’État fixe toutefois chaque année un **prix plancher** payé au producteur.
 
 :::
 
@@ -117,11 +117,11 @@ Les cultures commerciales enrichissent l’**exportation**, mais exposent le pay
 :::formule La filière arachide en bref
 | Élément | Repère |
 | --- | --- |
-| Place historique | 1er producteur mondial au début du XXe siècle |
-| Zone | **Thiès, Diourbel, Louga, Kaolack, Fatick** (400-800 mm) |
-| Traitement | huileries de **Dakar, Thiès, Kaolack** |
-| Marchés | **Kaolack, Touba Toulde, Thiès** |
-| Réforme | **2014** : fin du monopole de commercialisation, création de la **CNIAA** |
+| Place historique | l’un des premiers exportateurs mondiaux au début du XXe siècle |
+| Zone | **bassin arachidier** : Thiès, Diourbel, Louga, Kaolack, Kaffrine, Fatick (400-800 mm) |
+| Traitement | huileries de **Dakar** et **Kaolack**, exportation de graines (Chine) |
+| Marchés | **Kaolack, Kaffrine, Diourbel** |
+| Organisation | libéralisation : interprofession **CNIA** (1992), privatisation de la SONACOS (2005), **prix plancher** fixé chaque année |
 | Autres cultures de vente | **coton** (Casamance), **mangue, oignon, tomate** d’exportation |
 | Place dans l’économie | l’agriculture ≈ 15-16 % du PIB, ≈ 30 % des actifs |
 
@@ -139,4 +139,4 @@ Les cultures commerciales enrichissent l’**exportation**, mais exposent le pay
 - Grandes cultures : **arachide, cacao, café, coton, palmier à huile, caoutchouc, canne à sucre, banane**.
 - Localisation : **climat chaud et humide**, main-d’œuvre, **accès au port**.
 - Problèmes : **cours instables**, **monoculture**, précarité, épuisement des sols.
-- Sénégal : **zone arachidière** (Thiès-Diourbel-Kaolack), **libéralisation de 2014 (CNIAA)**, coton de Casamance.
+- Sénégal : **zone arachidière** (Thiès-Diourbel-Kaolack), **libéralisation de la filière (CNIA, 1992)**, coton de Casamance.

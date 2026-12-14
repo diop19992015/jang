@@ -29,8 +29,8 @@ objectifs:
 | Doctrine | Représentant / repère |
 | --- | --- |
 | Raciale | Gobineau, Chamberlain |
-| **Civilisatrice** | **Jules Ferry** (1883) |
-| Démographique | Ratzel (« place au soleil ») |
+| **Civilisatrice** | **Jules Ferry** (1885) |
+| Démographique | Ratzel (« espace vital ») |
 | Évangélisation | missions chrétiennes |
 | Économique | industriels et banquiers |
 :::
@@ -47,7 +47,7 @@ objectifs:
 
 1. Annonce le **triptyque** : causes, doctrines, méthodes.
 2. Causes : commence par l’**économie**, termine par l’**idéologie**.
-3. Doctrines : cite toujours **Jules Ferry** et sa phrase de 1883.
+3. Doctrines : cite toujours **Jules Ferry** et sa phrase de 1885.
 4. Méthodes : associe chaque méthode à un **exemple** (Sénégal : traité + guerre).
 5. Ouvre sur les **résistances** (Lat Dior) pour enchaîner avec le chapitre suivant.
 

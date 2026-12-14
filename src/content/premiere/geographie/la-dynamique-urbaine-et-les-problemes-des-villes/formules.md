@@ -52,8 +52,8 @@ Dans les villes du Sud, la **population** croît plus vite que les **emplois for
 :::formule Leviers et exemples sénégalais
 | Levier | Exemple Sénégal |
 | --- | --- |
-| Planification | **PUDC de Dakar** |
-| Transports | **gares BLMT, autoroute A1** |
+| Planification | **PDU Dakar 2035** |
+| Transports | **TER et BRT, autoroute à péage** |
 | Ville nouvelle | **Diamniadio, Tivaouane Peulh** |
 | Logement | programmes sociaux, lotissements |
 | Assainissement | déchets, égouts |
@@ -77,5 +77,5 @@ Dans les villes du Sud, la **population** croît plus vite que les **emplois for
 2. « Bidonville » non défini.
 3. Oublier le **calvaire des transports** (chiffre > 1 h).
 4. Confondre **métropolisation** et **étalement**.
-5. Aucun aménagement cité (PUDC, Diamniadio, BLMT).
+5. Aucun aménagement cité (PDU, Diamniadio, TER).
 :::

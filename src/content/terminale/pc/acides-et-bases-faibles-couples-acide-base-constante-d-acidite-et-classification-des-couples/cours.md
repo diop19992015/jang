@@ -188,7 +188,7 @@ Quatre situations de dosage (chacune un chapitre différent) :
 | --- | --- | --- |
 | acide fort / base forte | 7 | bleu de bromothymol, tournesol |
 | acide fort / base faible | $< 7$ (sel acide) | orange ou rouge de méthyle |
-| acide faible / base forte | $> 7$ (sel basique) | **phénolphtaléin** |
+| acide faible / base forte | $> 7$ (sel basique) | **phénolphtaléine** |
 
 Le principe reste le même : **zone de virage dans la portion verticale** de la courbe.
 :::

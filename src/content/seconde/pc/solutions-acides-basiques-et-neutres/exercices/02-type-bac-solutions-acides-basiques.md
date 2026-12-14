@@ -10,16 +10,16 @@ indices:
 
 ## Énoncé
 
-**Contexte.** Dans le cadre d’une enquête sur la qualité de l’eau buée dans un quartier de Dakar, des élèves de Seconde préparent quatre échantillons : (A) l’eau du robinet, (B) un jus de citron frais, (C) une solution de savon, (D) une eau distillée. Ils réalisent l’essai au bleu de bromothymol et mesurent le pH de chaque échantillon à l’aide d’un papier indicateur.
+**Contexte.** Dans le cadre d’une enquête sur la qualité de l’eau de boisson dans un quartier de Dakar, des élèves de Seconde préparent quatre échantillons : (A) l’eau du robinet, (B) un jus de citron frais, (C) une solution de savon, (D) une eau distillée. Ils réalisent l’essai au bleu de bromothymol et mesurent le pH de chaque échantillon à l’aide d’un papier indicateur.
 
 Résultats obtenus :
 
 | Échantillon | Couleur avec le BBT | pH mesuré |
 | --- | --- | --- |
-| A — eau du robinet | bleu | $7{,}0$ |
-| B — jus de citron | rouge | $2{,}4$ |
-| C — solution de savon | jaune | $9{,}2$ |
-| D — eau distillée | bleu | $7{,}0$ |
+| A — eau du robinet | vert | $7{,}0$ |
+| B — jus de citron | jaune | $2{,}4$ |
+| C — solution de savon | bleu | $9{,}2$ |
+| D — eau distillée | vert | $7{,}0$ |
 
 **Partie A — Acides, bases et essai au BBT** (3 points)
 
@@ -49,10 +49,10 @@ Résultats obtenus :
 
 **2. Nature des échantillons.**
 
-- **A — eau du robinet** : couleur **bleue** et pH $7{,}0$ → **neutre** (le BBT est bleu au neutre, pH $= 7$).
-- **B — jus de citron** : couleur **rouge** et pH $2{,}4 < 7$ → **acide** (acide citrique, le BBT vire au rouge).
-- **C — solution de savon** : couleur **jaune** et pH $9{,}2 > 7$ → **basique** (le BBT vire au jaune, le savon libère $\mathrm{OH^-}$).
-- **D — eau distillée** : couleur **bleue** et pH $7{,}0$ → **neutre** (référence du laboratoire).
+- **A — eau du robinet** : couleur **verte** et pH $7{,}0$ → **neutre** (le BBT est vert au neutre, pH $= 7$).
+- **B — jus de citron** : couleur **jaune** et pH $2{,}4 < 7$ → **acide** (acide citrique, le BBT vire au jaune).
+- **C — solution de savon** : couleur **bleue** et pH $9{,}2 > 7$ → **basique** (le BBT vire au bleu, le savon libère $\mathrm{OH^-}$).
+- **D — eau distillée** : couleur **verte** et pH $7{,}0$ → **neutre** (référence du laboratoire).
 
 *(2 pts : 0,5 pt par échantillon, couleur et pH utilisés comme preuves.)*
 
@@ -78,7 +78,7 @@ $$
 [\mathrm{H_3O^+}] = 10^{-\mathrm{pH}} = 10^{-9{,}2} \approx 6{,}3 \times 10^{-10}\ \mathrm{mol \cdot L^{-1}}
 $$
 
-Cette concentration est **extrêmement faible** ($10^{-9{,}2} \ll 10^{-7}$) : la solution contient très peu d’ions oxonium, donc beaucoup d’ions hydroxyde ($\mathrm{pOH} = 14 - 9{,}2 = 4{,}8$) — elle est bien **basique**, ce que confirmait la couleur **jaune** au BBT.
+Cette concentration est **extrêmement faible** ($10^{-9{,}2} \ll 10^{-7}$) : la solution contient très peu d’ions oxonium, donc beaucoup d’ions hydroxyde ($\mathrm{pOH} = 14 - 9{,}2 = 4{,}8$) — elle est bien **basique**, ce que confirmait la couleur **bleue** au BBT.
 
 *(1,5 pt : expression $10^{-9{,}2}\ \mathrm{mol \cdot L^{-1}}$ (1 pt) + déduction basique par comparaison à $10^{-7}$ ou par pOH (0,5 pt).)*
 
@@ -102,9 +102,9 @@ Une pluie acide est une pluie dont le pH est **inférieur à 5**, alors que les 
 :::
 
 :::erreur Pièges classiques
-1. Inverser les couleurs : rouge = acide, jaune = basique, bleu = neutre.
+1. Inverser les couleurs : jaune = acide, bleu = basique, vert = neutre.
 2. Dire que pH élevé = acide (c’est pH **faible** = acide).
 3. Donner une unité au pH ou oublier $\mathrm{mol \cdot L^{-1}}$ sur $[\mathrm{H_3O^+}]$.
 4. Écrire $[\mathrm{H_3O^+}] = 10^{9{,}2}$ au lieu de $10^{-9{,}2}$.
-5. Conclure « le BBT est bleu donc c’est acide » : bleu = **neutre**.
+5. Conclure « le BBT est vert donc c’est acide » : vert = **neutre**.
 :::

@@ -151,25 +151,25 @@ $$
 :::formule Indicateurs à connaître
 | Indicateur | Couleur acide | Couleur basique | pH de virage |
 | --- | --- | --- | --- |
-| Rouge de méthyle | **rouge** | jaune | 4,3 |
-| Orange de méthyle | rouge | **jaune** | 3,3 – 4,5 |
-| Phénolphtaléin | **incolore** | **rose** | 8 – 10 |
+| Rouge de méthyle | **rouge** | jaune | 4,2 – 6,2 |
+| Orange de méthyle (hélianthine) | rouge | **jaune** | 3,1 – 4,4 |
+| Phénolphtaléine | **incolore** | **rose** | 8 – 10 |
 | Bleu de bromothymol | jaune | **bleu** | 6,0 – 7,6 |
 | Tournesol | rouge | bleu | 5 – 8 |
-| Curcumine | jaune | rouge | 6 – 8 |
+| Curcumine | jaune | rouge | 7,4 – 8,6 |
 
-Le **bleu de bromothymol** (zone 6 – 7,6) convient aux milieux proches de la neutralité ; la **phénolphtaléin** aux dosages en milieu basique ; le **rouge de méthyle** aux milieux très acides.
+Le **bleu de bromothymol** (zone 6 – 7,6) convient aux milieux proches de la neutralité ; la **phénolphtaléine** aux dosages en milieu basique ; le **rouge de méthyle** et l’hélianthine aux dosages dont l’équivalence est acide.
 :::
 
 :::methode Choisir un indicateur
 1. Repérer le pH auquel on veut voir le virage (souvent le pH du **point d’équivalence** du dosage).
 2. Vérifier que le pH de virage de l’indicateur est **compris dans la zone de variation rapide** de la courbe de dosage.
-3. Sinon, changer d’indicateur (exemple : dosage acide fort / base forte d’équivalence 7 → bleu de bromothymol ou tournesol ; acide faible / base forte d’équivalence basique → phénolphtaléin).
+3. Sinon, changer d’indicateur (exemple : dosage acide fort / base forte d’équivalence 7 → bleu de bromothymol ou tournesol ; acide faible / base forte d’équivalence basique → phénolphtaléine).
 :::
 
 :::erreur Les erreurs qui coûtent des points
 1. Nommer l’indicateur sans dire **dans quel sens** il vire (rouge → jaune, incolore → rose).
-2. Utiliser la phénolphtaléin pour un virage acide : elle est incolore en dessous de pH 8, elle ne « voit » rien.
+2. Utiliser la phénolphtaléine pour un virage acide : elle est incolore en dessous de pH 8, elle ne « voit » rien.
 3. Confondre **pH de virage** et **zone de virage** (un point vs un intervalle).
 :::
 
@@ -186,4 +186,4 @@ Les indicateurs naturels existent : le **jus de chou rouge** (rouge en acide, bl
 - Une unité de pH = un facteur 10 en concentration.
 - Papier indicateur (±0,5) vs pH-mètre (±0,01) ; toujours comparer à l’échelle colorée.
 - Indicateur : couple HIn / In$^-$, couleur acide ≠ couleur basique, zone de virage $\pm 1$ unité.
-- Choisir l’indicateur selon le pH du point d’équivalence : rouge de méthyle (acide), phénolphtaléin (basique), bleu de bromothymol (neutre).
+- Choisir l’indicateur selon le pH du point d’équivalence : rouge de méthyle (acide), phénolphtaléine (basique), bleu de bromothymol (neutre).

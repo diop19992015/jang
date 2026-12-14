@@ -5,7 +5,7 @@
 | --- | --- | --- |
 | Paléolithique | jusqu’à ~10 000 av. J.-C. | bifaces et nucléus de **quartz** |
 | Néolithique | ~5000 → ~500 av. J.-C. | poteries, mil, sorgho, bovins, villages |
-| Mégalithes | ~1000 av. J.-C. → quelques siècles | tumulus, allées couvertes, stèles du **Sine-Saloum** |
+| Mégalithes | IIIe s. av. J.-C. → XVIe s. | cercles de pierres dressées et tumulus du **Sine-Saloum** |
 | Âge du fer | ~500 av. J.-C. → VIIIe siècle | ferraille, outils, armes |
 | Protohistoire | VIIIe-Xe siècle | **Tekrour**, chroniques arabes |
 | Histoire | Xe siècle → | royaumes du Sénégal, écriture arabe |
@@ -22,7 +22,7 @@ Le littoral, les fleuves (Sénégal, Casamance) et les plateaux concentrent les 
 | --- | --- | --- |
 | **Falémé** (sud-est) | Paléolithique-Néolithique | bifaces, nucléus, poteries |
 | Vallée du fleuve Sénégal | Néolithique-âge du fer | sépultures, stations de taille |
-| **Sine-Saloum** (ouest) | Néolithique récent | **mégalithes** (UNESCO 2006) |
+| **Sine-Saloum** (ouest) | âge du fer | **cercles mégalithiques** (UNESCO 2006) |
 | Plateaux du centre | Néolithique | poteries, villages |
 | Littoral et îles | Néolithique | coquillages, cueillette marine |
 :::
@@ -33,9 +33,9 @@ Le littoral, les fleuves (Sénégal, Casamance) et les plateaux concentrent les 
 | Donnée | Détail |
 | --- | --- |
 | Situation | entre les fleuves Sine et Saloum, ouest du Sénégal |
-| Formes | tumulus, allées couvertes, stèles gravées |
+| Formes | cercles de pierres dressées, pierres-lyres, tumulus |
 | Fonction | sépultures collectives, culte des ancêtres |
-| Datation | Néolithique récent → début de l’âge du fer |
+| Datation | âge du fer : IIIe s. av. J.-C. → XVIe s. |
 | Statut | **patrimoine mondial de l’UNESCO (2006)** |
 :::
 

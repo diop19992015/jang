@@ -46,3 +46,135 @@ Quelle paire de connecteurs appartient au registre soutenu à utiliser au BAC ?
 - [ ] *plus, donc, mais*
 
 > ***However, therefore, although, moreover, besides*** sont les connecteurs **soutenus** attendus dans le writing du BAC : ils montrent la maîtrise du raisonnement. *And, so, but, also* sont neutres (courants à l’oral) ; *plus, donc, mais* sont des mots français.
+
+## Question
+
+Complétez : « The match was cancelled because ……… the rain. »
+
+- [ ] that
+- [x] of
+- [ ] for
+- [ ] to
+
+> *Because of* + nom ; *because* + proposition.
+
+## Question
+
+Que signifie *in addition* ?
+
+- [ ] Cependant
+- [x] De plus
+- [ ] Donc
+- [ ] Bien que
+
+> Il introduit un argument supplémentaire.
+
+## Question
+
+Que signifie *therefore* ?
+
+- [ ] Pourtant
+- [x] Par conséquent
+- [ ] Par exemple
+- [ ] Ensuite
+
+> C'est un connecteur de conséquence du registre soutenu.
+
+## Question
+
+Complétez : « She works hard ……… pass her exams. »
+
+- [ ] so that
+- [x] in order to
+- [ ] because
+- [ ] although
+
+> *In order to* + base verbale ; *so that* + sujet + verbe.
+
+## Question
+
+Complétez : « Ziguinchor is humid, ……… Matam is very dry. »
+
+- [ ] because
+- [x] whereas
+- [ ] so
+- [ ] in addition
+
+> *Whereas* oppose deux faits : « tandis que ».
+
+## Question
+
+Complétez : « You will fail ……… you work harder. » (à moins que)
+
+- [ ] if
+- [x] unless
+- [ ] so
+- [ ] because
+
+> *Unless* = *if … not*.
+
+## Question
+
+Complétez : « Call me ……… you arrive. » (dès que)
+
+- [ ] although
+- [x] as soon as
+- [ ] in spite of
+- [ ] whereas
+
+> *As soon as* est suivi du présent quand il a une valeur future.
+
+## Question
+
+Complétez : « The flight was delayed ……… bad weather. »
+
+- [ ] although
+- [x] due to
+- [ ] so that
+- [ ] unless
+
+> *Due to* + nom exprime la cause.
+
+## Question
+
+Quelle expression présente deux points de vue opposés dans une rédaction ?
+
+- [ ] First… then…
+- [x] On the one hand… on the other hand…
+- [ ] As soon as… then…
+- [ ] Because… so…
+
+> Elle structure une argumentation équilibrée.
+
+## Question
+
+Quel connecteur annonce la fin d'une rédaction ?
+
+- [ ] Firstly
+- [ ] For example
+- [x] In conclusion
+- [ ] Moreover
+
+> On peut aussi utiliser *To sum up* ou *All in all*.
+
+## Question
+
+Complétez : « ……… the heat, the pupils kept working. »
+
+- [ ] Although
+- [x] Despite
+- [ ] Because
+- [ ] So that
+
+> *Despite* + nom ; *although* + proposition.
+
+## Question
+
+Complétez : « Some fruits, ……… mangoes and papayas, grow well in Casamance. »
+
+- [ ] such
+- [x] such as
+- [ ] so as
+- [ ] like as
+
+> *Such as* introduit des exemples.

@@ -46,3 +46,135 @@ Quelle phrase est correcte ?
 - [ ] so … that
 
 > Le but (« **pour que** tous les élèves puissent comprendre ») s’exprime avec ***so that*** + proposition complète (*all the pupils could understand*). *So as to* demande un infinitif (*so as to **understand***), *So… that* exprimerait une **conséquence constatée** (*He spoke **so** slowly **that** nobody understood*), et *such* se construit avec un nom (*such a slow speech*).
+
+## Question
+
+Que signifie *although* ?
+
+- [ ] Parce que
+- [x] Bien que
+- [ ] Afin que
+- [ ] Dès que
+
+> *Although he was tired, he worked.*
+
+## Question
+
+Quelle phrase est correcte ?
+
+- [ ] *Despite it rained, we played.*
+- [x] *Despite the rain, we played.*
+- [ ] *Although the rain, we played.*
+- [ ] *Despite of the rain, we played.*
+
+> *Despite* + nom ou *-ing* ; *although* + proposition.
+
+## Question
+
+Complète : *I will call you as soon as I ……… home.*
+
+- [ ] *will arrive*
+- [x] *arrive*
+- [ ] *arrived*
+- [ ] *am arriving tomorrow*
+
+> Après une conjonction de temps, le présent remplace le futur.
+
+## Question
+
+Que signifie *until* ?
+
+- [ ] Depuis que
+- [x] Jusqu'à ce que
+- [ ] Pendant que
+- [ ] Avant que
+
+> *Wait until the bell rings.*
+
+## Question
+
+Que signifie *since* dans *Since you are here, help me* ?
+
+- [ ] Depuis
+- [x] Puisque
+- [ ] Jusqu'à
+- [ ] Bien que
+
+> *Since* exprime ici la cause.
+
+## Question
+
+Que signifie *in case* dans *Take an umbrella in case it rains* ?
+
+- [ ] Parce que
+- [x] Au cas où
+- [ ] À moins que
+- [ ] Dès que
+
+> *In case* exprime une précaution.
+
+## Question
+
+Complète : *It was ……… a good film that we watched it twice.*
+
+- [ ] *so*
+- [x] *such*
+- [ ] *too*
+- [ ] *very*
+
+> *Such* (+ *a*) + adjectif + nom + *that* ; *so* + adjectif seul + *that*.
+
+## Question
+
+Que signifie *while* dans *I read while she cooked* ?
+
+- [ ] Bien que
+- [x] Pendant que
+- [ ] Jusqu'à ce que
+- [ ] Afin que
+
+> *While* peut aussi signifier « alors que » (opposition).
+
+## Question
+
+Que signifie *provided that* ?
+
+- [ ] Parce que
+- [x] À condition que
+- [ ] Bien que
+- [ ] Sauf si
+
+> *I will lend it to you provided that you return it.*
+
+## Question
+
+Quelle phrase est correctement ponctuée ?
+
+- [ ] *We stayed home, because it rained.*
+- [x] *Because it rained, we stayed home.*
+- [ ] *Because it rained we, stayed home.*
+- [ ] *Because, it rained we stayed home.*
+
+> Subordonnée en tête : virgule après elle.
+
+## Question
+
+Que signifie *even though* ?
+
+- [ ] Parce que
+- [ ] Alors donc
+- [x] Même si, bien que (en insistant sur l'opposition)
+- [ ] Pour que
+
+> *Even though* renforce *although* : *Even though he is rich, he lives simply.*
+
+## Question
+
+Complète : *He studies hard ……… he can pass the exam.*
+
+- [ ] *because of*
+- [x] *so that*
+- [ ] *although*
+- [ ] *unless*
+
+> *So that* exprime le but et introduit une proposition.

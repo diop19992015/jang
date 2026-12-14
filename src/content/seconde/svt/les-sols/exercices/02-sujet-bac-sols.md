@@ -17,13 +17,13 @@ On étudie trois parcelles agricoles au Sénégal.
 | Parcelle | Région | Observations |
 | --- | --- | --- |
 | P1 | Matam (nord-est) | sol clair et léger, couverture végétale clairsemée, ravines après les pluies |
-| P2 | Casamance (sud) | sol rouge, forêt dense, récoltes de cacao |
+| P2 | Casamance (sud) | sol rouge, forêt dense, vergers de manguiers et palmiers à huile |
 | P3 | Niayes (périurbaine de Dakar) | sol avec fine croûte blanche, maraîchage sous irrigation |
 
 **Document 2 — Pratiques**
 
 - P1 : surpâturage et coupe des buissons pour le charbon ;
-- P2 : fumure organique et ombrage des cacaoyers ;
+- P2 : fumure organique et maintien du couvert arboré ;
 - P3 : irrigation goutte-à-goutte, apport de compost.
 
 **1.** Identifier pour chaque parcelle le type de sol (latérite, sableux, salin), en donnant deux arguments tirés du document 1.
@@ -46,7 +46,7 @@ On étudie trois parcelles agricoles au Sénégal.
 
 **1.** - **P1 (Matam)** : sol **sableux**. Arguments : sol clair et léger qui caractérise les sables du sahel ; situation dans le nord-est (zone sahélienne, 200–400 mm de pluies) avec une végétation clairsemée typique de ces sols pauvres.
 
-- **P2 (Casamance)** : sol **latérite (ferralitique)**. Arguments : couleur rouge révélatrice de la richesse en fer ; localisation dans le sud humide et présence d’une forêt dense (le cacao exige un sol profond de zone humide).
+- **P2 (Casamance)** : sol **latérite (ferralitique)**. Arguments : couleur rouge révélatrice de la richesse en fer ; localisation dans le sud humide et présence d’une forêt dense (les vergers et le palmier à huile exigent un sol profond de zone humide).
 
 - **P3 (Niayes)** : sol **salin**. Arguments : la fine croûte blanche est une accumulation de sels ; situation littorale des Niayes où l’évaporation et l’eau saumâtre remontent les sels.
 
@@ -58,7 +58,7 @@ On étudie trois parcelles agricoles au Sénégal.
 | P2 | absente (voire fertilité entretenue) | aucune : pratiques favorables (fumure, ombrage) |
 | P3 | risque de salinisation (croûte blanche) | irrigation (les sels remontent par évaporation) si drainage insuffisant |
 
-**3.** L’horizon A de P2 est riche en **humus** : cette matière organique noire, issue des déchets végétaux décomposés, retient l’eau et libère lentement les éléments minéraux (azote, phosphore, potassium) dont les cacaoyers ont besoin. La pratique **fumure organique** (apport de fumier ou de compost) alimente directement cet horizon : elle reconstitue l’humus apporté naturellement par la forêt, ce qui maintient la structure du sol et sa capacité à nourrir les plantes — d’où des récoltes de cacao régulières.
+**3.** L’horizon A de P2 est riche en **humus** : cette matière organique noire, issue des déchets végétaux décomposés, retient l’eau et libère lentement les éléments minéraux (azote, phosphore, potassium) dont les arbres fruitiers ont besoin. La pratique **fumure organique** (apport de fumier ou de compost) alimente directement cet horizon : elle reconstitue l’humus apporté naturellement par la forêt, ce qui maintient la structure du sol et sa capacité à nourrir les plantes — d’où des vergers de manguiers et palmiers à huile régulières.
 
 **4.** - Le **compost** restitue la matière organique consommée par les cultures maraîchères intensives : il maintient la fertilité de l’horizon A sans excès de produits chimiques.
 - Le **goutte-à-goutte** apporte l’eau juste à la racine, en quantité contrôlée : il limite l’évaporation en surface, qui fait remonter et concentrer les sels (phénomène de salinisation propre aux sols littoraux des Niayes). Il économise en plus une ressource rare (l’eau douce) périphérique de Dakar.

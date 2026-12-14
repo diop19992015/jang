@@ -31,8 +31,8 @@ $$
 | Milieu | Ion dominant | Tournesol |
 | --- | --- | --- |
 | Acide | $\mathrm{H_3O^+}$ | rouge |
-| Neutre | $\mathrm{H_3O^+} = \mathrm{OH^-}$ | bleu |
-| **Basique** | $\mathrm{OH^-}$ | **vert puis jaune** |
+| Neutre | $\mathrm{H_3O^+} = \mathrm{OH^-}$ | violet |
+| **Basique** | $\mathrm{OH^-}$ | **bleu** |
 
 $\mathrm{OH^-}$ : anion charge $-1$, fourni par un hydroxyde (ou une base captant un proton : $\mathrm{B + H_2O \rightarrow BH^+ + OH^-}$).
 :::
@@ -57,7 +57,7 @@ $$
 ## Méthode express
 
 1. **Dissoudre un hydroxyde** : formule → cation + $\mathrm{OH^-}$ × indice → vérifier la neutralité des charges.
-2. **Qualifier un milieu** : base si $[\mathrm{OH^-}] > [\mathrm{H_3O^+}]$ ; tournesol vert/jaune, sensation savonneuse.
+2. **Qualifier un milieu** : base si $[\mathrm{OH^-}] > [\mathrm{H_3O^+}]$ ; tournesol bleu, sensation savonneuse.
 3. **Précipitation** : repérer l’ion métallique (couleur de la solution) + ajouter $\mathrm{OH^-}$ → écrire ion + $\mathrm{OH^-} \rightarrow \mathrm{M(OH)_n(s)}$ avec l’état $\mathrm{(s)}$.
 4. **Couleurs** : bleu = cuivre, brun = fer(III), blanc = aluminium/zinc.
 5. Vérifier : charges équilibrées, indices respectés, solubles ($\mathrm{Na^+}$, $\mathrm{K^+}$) ne précipitent pas.
@@ -79,4 +79,4 @@ $$
 - **Précipitation** : formation d’un solide insoluble dans une solution.
 - **Précipité** : dépôt solide issu de la réaction (état $\mathrm{(s)}$).
 - **Hydroxyde métallique** : composé $\mathrm{M(OH)_n}$ (souvent insoluble).
-- **Tournesol** : indicateur coloré (rouge en milieu acide, vert/jaune en milieu basique).
+- **Tournesol** : indicateur coloré (rouge en milieu acide, bleu en milieu basique).

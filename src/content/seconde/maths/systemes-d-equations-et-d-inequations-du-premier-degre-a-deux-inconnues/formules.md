@@ -50,7 +50,7 @@ $$
 :::
 
 :::formule Procédure
-1. Regionner toutes les contraintes (dont $x\geq0$, $y\geq0$ si présentes).
+1. Représenter dans le plan toutes les contraintes (dont $x\geq0$, $y\geq0$ si présentes).
 2. Déterminer les sommets du polygone admissible.
 3. Calculer $z$ en chaque sommet.
 4. Le plus grand $z$ (resp. le plus petit) est le maximum (resp. le minimum) — **atteint en un sommet**.

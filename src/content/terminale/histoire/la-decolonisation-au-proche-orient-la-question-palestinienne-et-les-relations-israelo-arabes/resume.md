@@ -20,7 +20,7 @@ objectifs:
 | **29 nov. 1947** | Résolution 181 de l’ONU : **partage** (56 % juifs / 43 % arabes / Jérusalem internationale) |
 | **14 mai 1948** | Proclamation de l’**indépendance d’Israël** (Ben-Guerion) |
 | 1948-1949 | Guerre arabo-israélienne : **700 000 réfugiés (Nakba)**, armistices de 1949 (Israël : 78 %) |
-| 1956 | Crise de Suez : Nasser, soutien USA-URSS contre FR-GB |
+| 1956 | Crise de Suez : Nasser nationalise le canal ; l’expédition franco-britannico-israélienne recule sous la pression des USA et de l’URSS |
 | **5-10 juin 1967** | **Guerre des Six Jours** : Sinaï, Gaza, Cisjordanie, Jérusalem-Est, Golan occupés ; résolution 242 |
 | oct. 1973 | **Guerre d’Octobre (Yom Kippour)** : choc pétrolier, négociations |
 | sept. 1978 | **Accords de Camp David** : paix Israël-Égypte (Sadate, Begin, Carter) |

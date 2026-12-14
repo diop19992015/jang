@@ -82,7 +82,7 @@ function ProfileCard() {
       aria-label="Voir mon profil et mes réglages"
     >
       <div className="flex items-center gap-2.5">
-        <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-[var(--accent-soft)] text-xs font-semibold text-[var(--accent)]">
+        <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[var(--ia-violet)] text-xs font-bold text-[var(--ia-violet-ink)]">
           {(profile.prenom || "É").slice(0, 1).toUpperCase()}
         </span>
         <span className="min-w-0 flex-1">
@@ -134,15 +134,14 @@ function SidebarSubjects() {
               <Link
                 href={matiereHref(profile.niveau, matiere)}
                 className={cn(
-                  "group flex items-center gap-2.5 rounded-lg px-3 py-2 text-[0.82rem] text-ink-muted transition-colors hover:bg-[var(--surface)] hover:text-ink",
+                  "group flex items-center gap-2.5 rounded-full px-3 py-2 text-[0.82rem] text-ink-muted transition-colors hover:bg-[var(--surface)] hover:text-ink",
                   matiereAccent(matiere),
                 )}
               >
-                <span className="h-1.5 w-1.5 rounded-full bg-[var(--accent-strong)]" />
+                <span className="h-2 w-2 rounded-full bg-[var(--accent-strong)] shadow-[0_0_0_3px_var(--accent-soft)]" />
                 <span className="flex-1 truncate">
                   {fr.matieres[`${matiere}Court` as const]}
                 </span>
-                <span className="text-[0.65rem] tabular-nums text-ink-muted">{count}</span>
               </Link>
             </li>
           );
@@ -182,15 +181,12 @@ export function Sidebar() {
                     href={item.href}
                     aria-current={isActive ? "page" : undefined}
                     className={cn(
-                      "relative flex items-center gap-3 rounded-xl px-3 py-2.5 text-[0.86rem] font-medium transition-colors",
+                      "relative flex items-center gap-3 rounded-full px-3 py-2.5 text-[0.86rem] font-semibold transition-colors",
                       isActive
-                        ? "bg-[var(--accent-soft)] text-ink"
+                        ? "bg-[var(--accent)] text-[var(--accent-contrast)] shadow-[var(--shadow-sm)]"
                         : "text-ink-muted hover:bg-[var(--surface)] hover:text-ink",
                     )}
                   >
-                    {isActive && (
-                      <span className="absolute left-0 top-1/2 h-5 w-[2px] -translate-y-1/2 rounded-full bg-[var(--accent-strong)]" />
-                    )}
                     <NavIcon name={item.icon} />
                     {fr.nav[item.key]}
                   </Link>
@@ -261,7 +257,7 @@ export function TopBar() {
 
         <div className="ml-auto flex items-center gap-1.5">
           {offline && (
-            <span className="hidden items-center gap-1.5 rounded-full border border-amber-400/30 bg-amber-400/10 px-2.5 py-1 text-[0.68rem] text-amber-300 sm:flex">
+            <span className="hidden items-center gap-1.5 rounded-full border bord-jaune bg-[var(--ia-jaune-soft)] px-2.5 py-1 text-[0.68rem] text-[var(--ia-jaune-fort)] sm:flex">
               <WifiOff size={12} aria-hidden="true" />
               {fr.commun.horsLigne}
             </span>
@@ -330,7 +326,7 @@ export function MobileNav() {
   const active = useActiveHref();
   return (
     <nav
-      className="fixed inset-x-0 bottom-0 z-50 border-t border-line bg-[var(--bg)]/85 pb-[env(safe-area-inset-bottom)] backdrop-blur-xl lg:hidden"
+      className="fixed inset-x-3 bottom-3 z-50 rounded-[1.4rem] border border-line bg-[var(--bg)]/92 pb-[env(safe-area-inset-bottom)] shadow-[var(--shadow-md)] backdrop-blur-xl lg:hidden"
       aria-label="Navigation mobile"
     >
       <ul className="mx-auto flex max-w-md items-stretch justify-between px-2 py-1.5">
@@ -348,8 +344,8 @@ export function MobileNav() {
               >
                 <span
                   className={cn(
-                    "flex h-8 w-8 items-center justify-center rounded-lg transition-colors",
-                    isActive && "bg-[var(--accent-soft)]",
+                    "flex h-8 w-8 items-center justify-center rounded-full transition-colors",
+                    isActive && "bg-[var(--accent)] text-[var(--accent-contrast)] shadow-[var(--shadow-sm)]",
                   )}
                 >
                   <NavIcon name={item.icon} size={17} />
@@ -461,15 +457,19 @@ export function PageHeader({
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div className="max-w-2xl">
           {eyebrow && (
-            <p className="mb-2 text-[0.68rem] font-semibold uppercase tracking-[0.2em] text-[var(--accent)]">
+            <p className="mb-2.5 inline-flex items-center gap-1.5 rounded-full border border-[var(--border-accent)] bg-[var(--accent-soft)] px-2.5 py-1 text-[0.6rem] font-bold uppercase tracking-[0.16em] text-[var(--accent)]">
+              <span
+                className="h-1.5 w-1.5 rounded-full bg-[var(--accent-strong)]"
+                aria-hidden="true"
+              />
               {eyebrow}
             </p>
           )}
-          <h1 className="font-display text-[clamp(1.6rem,1.2rem+1.6vw,2.4rem)] font-semibold leading-[1.1] text-ink">
+          <h1 className="text-balance font-display text-[clamp(1.65rem,1.25rem+1.7vw,2.55rem)] font-black leading-[1.04] tracking-[-0.02em] text-ink">
             {title}
           </h1>
           {description && (
-            <p className="mt-2 max-w-xl text-[0.9rem] leading-relaxed text-ink-muted">
+            <p className="mt-2.5 max-w-xl text-[0.9rem] leading-relaxed text-ink-muted">
               {description}
             </p>
           )}

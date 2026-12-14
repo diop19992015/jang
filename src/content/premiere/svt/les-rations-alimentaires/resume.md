@@ -39,7 +39,7 @@ $$
 | Anémie | **fer** | fatigue, pâleur |
 | Kwashiorkor | **protéines** | œdèmes, amaigrissement musculaire |
 | Marasme | protéines + énergie | amaigrissement extrême |
-| Scurvie | **vitamine C** | saignements des gencives |
+| Scorbut | **vitamine C** | saignements des gencives |
 | Rachitisme | **vitamine D** + calcium | os déformés |
 | Goitre | **iode** | gonflement de la thyroïde |
 :::

@@ -114,8 +114,8 @@ L’**échelle stratigraphique** est l’échelle de temps géologique, divisée
 | --- | --- | --- | --- |
 | **Précambrienne** | — | 4,6 Ga → 541 Ma | vie simple, formation des continents |
 | **Paléozoïque** | Cambrien → Permien | 541 → 252 Ma | mer des schistes, premiers vertébrés |
-| **Mésozoïque** | Trias → Crétacé | 252 → 66 Ma | dinosaures, **phosphates** du Crétacé |
-| **Cénozoïque** | Paléogène → Quaternaire | 66 Ma → aujourd’hui | mammifères, hominiens, glaciations |
+| **Mésozoïque** | Trias → Crétacé | 252 → 66 Ma | dinosaures, ouverture de l’Atlantique |
+| **Cénozoïque** | Paléogène → Quaternaire | 66 Ma → aujourd’hui | mammifères, **phosphates** de l’Éocène au Sénégal, hominiens, glaciations |
 :::
 
 :::remarque Repères utiles

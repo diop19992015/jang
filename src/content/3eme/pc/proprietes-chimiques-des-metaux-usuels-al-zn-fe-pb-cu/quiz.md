@@ -46,3 +46,135 @@ Pourquoi les pylônes et les rails de la ligne Dakar-Saint-Louis sont-ils peints
 - [ ] Pour que le fer se déplace plus facilement des autres métaux
 
 > La **corrosion** du fer exige la présence d’**eau** et de **dioxygène**. La peinture et le graissage forment une barrière qui empêche ces deux corps d’atteindre le métal : c’est le moyen de protection le plus utilisé sur les ouvrages métalliques.
+
+## Question
+
+Parmi $Al$, $Zn$, $Fe$, $Pb$ et $Cu$, quel métal est le plus réactif ?
+
+- [x] L'aluminium $Al$
+- [ ] Le cuivre $Cu$
+- [ ] Le plomb $Pb$
+- [ ] Le fer $Fe$
+
+> Dans la série $Al$, $Zn$, $Fe$, $Pb$, $(H)$, $Cu$, l'aluminium est le plus à gauche : c'est le plus réactif.
+
+## Question
+
+Quels métaux réagissent avec l'acide chlorhydrique dilué à froid ?
+
+- [ ] Le cuivre et le plomb.
+- [x] L'aluminium, le zinc et le fer.
+- [ ] Tous les métaux.
+- [ ] Aucun métal.
+
+> Seuls les métaux placés **avant** l'hydrogène réagissent : $Al$, $Zn$ et $Fe$. Le plomb réagit très peu et le cuivre pas du tout.
+
+## Question
+
+Quel gaz se dégage quand le zinc réagit avec l'acide chlorhydrique ?
+
+- [ ] Le dioxygène
+- [ ] Le dioxyde de carbone
+- [x] Le dihydrogène
+- [ ] Le chlore
+
+> $Zn + 2\,HCl \longrightarrow ZnCl_2 + H_2$ : le gaz dégagé est le dihydrogène.
+
+## Question
+
+Comment reconnaît-on le dihydrogène au laboratoire ?
+
+- [ ] Il trouble l'eau de chaux.
+- [ ] Il rallume une bûchette incandescente.
+- [x] Il produit une petite détonation à l'approche d'une flamme.
+- [ ] Il bleuit le sulfate de cuivre anhydre.
+
+> Le dihydrogène brûle avec une légère détonation (« aboiement ») au contact d'une flamme.
+
+## Question
+
+On plonge un clou de fer dans une solution bleue de sulfate de cuivre. Qu'observe-t-on ?
+
+- [ ] Rien ne se passe.
+- [ ] La solution devient plus bleue.
+- [ ] Un dégagement de dioxygène.
+- [x] Un dépôt rouge de cuivre sur le clou et la solution qui se décolore.
+
+> Le fer, plus réactif, déplace le cuivre : $Fe + CuSO_4 \longrightarrow FeSO_4 + Cu$.
+
+## Question
+
+On plonge une lame de cuivre dans une solution de sulfate de fer. Que se passe-t-il ?
+
+- [x] Rien, car le cuivre est moins réactif que le fer.
+- [ ] Du fer se dépose sur la lame.
+- [ ] Du dihydrogène se dégage.
+- [ ] La lame de cuivre disparaît.
+
+> Un métal ne peut déplacer qu'un métal **moins** réactif. Le cuivre, moins réactif que le fer, ne réagit pas.
+
+## Question
+
+Qu'est-ce qu'une oxydation pour un métal ?
+
+- [ ] Un gain d'électrons.
+- [ ] Un gain de protons.
+- [x] Une perte d'électrons.
+- [ ] Une fusion du métal.
+
+> Le métal qui s'oxyde **cède des électrons** et devient un ion positif. La réduction, à l'inverse, est un gain d'électrons.
+
+## Question
+
+Dans $Fe \longrightarrow Fe^{2+} + 2\,e^-$, combien d'électrons chaque atome de fer perd-il ?
+
+- [ ] $1$
+- [x] $2$
+- [ ] $3$
+- [ ] $0$
+
+> L'atome de fer cède $2$ électrons et devient l'ion $Fe^{2+}$.
+
+## Question
+
+Quels sont les deux agents nécessaires à la formation de la rouille ?
+
+- [ ] Le dioxygène seul.
+- [ ] L'eau seule.
+- [x] L'eau et le dioxygène de l'air.
+- [ ] Le dihydrogène et l'eau.
+
+> Le fer rouille sous l'action combinée de l'eau et du dioxygène. Le sel (air marin) accélère la corrosion.
+
+## Question
+
+Qu'est-ce que la galvanisation d'un objet en fer ?
+
+- [ ] Le peindre en rouge.
+- [ ] Le graisser.
+- [x] Le recouvrir d'une couche de zinc.
+- [ ] Le chauffer très fort.
+
+> Le zinc, plus réactif que le fer, se corrode à sa place et le protège (clous, tôles de toiture).
+
+## Question
+
+Pourquoi la rouille ne protège-t-elle pas le fer, contrairement à l'oxyde d'aluminium ?
+
+- [ ] Parce qu'elle est imperméable.
+- [ ] Parce qu'elle conduit l'électricité.
+- [x] Parce qu'elle est poreuse et laisse passer l'air et l'eau.
+- [ ] Parce qu'elle est trop dure.
+
+> La rouille est poreuse et s'effrite : l'air et l'eau continuent d'atteindre le fer, jusqu'à sa destruction.
+
+## Question
+
+De quoi est fait l'acier inoxydable ?
+
+- [ ] De cuivre pur.
+- [x] D'un alliage de fer, de chrome et de nickel.
+- [ ] De fer recouvert de peinture.
+- [ ] D'aluminium et de plomb.
+
+> L'ajout de chrome et de nickel au fer donne un alliage qui ne rouille pas : l'acier inoxydable (couverts, éviers).

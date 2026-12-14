@@ -46,3 +46,135 @@ Dans l'impérialisme mondial, les États-Unis sont une puissance :
 - [ ] Qui a perdu sa première place industrielle en 1890
 
 > L'impérialisme américain outre-mer date de **1898**, après le partage de l'Afrique. Les États-Unis sont d'abord une puissance continentale (Monroé, Ouest), puis économique, culturelle et militaire : première superpuissance **après 1945**.
+
+## Question
+
+Quel président américain a proclamé la doctrine « L'Amérique aux Américains » ?
+
+- [ ] Theodore Roosevelt
+- [x] James Monroe
+- [ ] Abraham Lincoln
+- [ ] Franklin D. Roosevelt
+
+> La doctrine de Monroe (1823) interdit aux Européens d'intervenir dans les Amériques.
+
+## Question
+
+À quel pays les États-Unis achètent-ils la Louisiane en 1803 ?
+
+- [ ] À l'Espagne
+- [ ] Au Royaume-Uni
+- [x] À la France
+- [ ] Au Mexique
+
+> Napoléon Bonaparte vend la Louisiane aux États-Unis, qui doublent ainsi leur territoire.
+
+## Question
+
+Quels territoires les États-Unis gagnent-ils après la guerre contre le Mexique (1846-1848) ?
+
+- [x] Le Texas et la Californie
+- [ ] Cuba et Porto Rico
+- [ ] L'Alaska et Hawaï
+- [ ] Les Philippines
+
+> Le Mexique perd près de la moitié de son territoire, dont la Californie, au profit des États-Unis.
+
+## Question
+
+Quelle guerre met fin à l'esclavage aux États-Unis ?
+
+- [ ] La guerre hispano-américaine
+- [ ] La guerre d'indépendance
+- [x] La guerre de Sécession (1861-1865)
+- [ ] La Première Guerre mondiale
+
+> La victoire du Nord industriel sur le Sud esclavagiste abolit l'esclavage et ouvre la voie à l'essor industriel.
+
+## Question
+
+À partir de quand les États-Unis deviennent-ils la première puissance industrielle du monde ?
+
+- [ ] Dès 1803
+- [x] Vers 1890
+- [ ] En 1945 seulement
+- [ ] En 1929
+
+> Vers 1890, la production industrielle américaine dépasse celle du Royaume-Uni.
+
+## Question
+
+Quel événement déclenche la guerre hispano-américaine de 1898 ?
+
+- [ ] L'achat de l'Alaska
+- [ ] Le krach de Wall Street
+- [ ] L'attaque de Pearl Harbor
+- [x] L'explosion du cuirassé américain *Maine* à La Havane
+
+> L'explosion du *Maine* en février 1898, attribuée à l'Espagne, sert de prétexte à la guerre.
+
+## Question
+
+Que permet l'amendement Platt (1901) aux États-Unis ?
+
+- [ ] Abolir l'esclavage.
+- [x] Contrôler Cuba et y intervenir, malgré son indépendance.
+- [ ] Acheter la Louisiane.
+- [ ] Créer l'OTAN.
+
+> Cuba devient un protectorat de fait ; les États-Unis y gardent notamment la base de Guantánamo.
+
+## Question
+
+Que désigne la politique du « big stick » (gros bâton) de Theodore Roosevelt ?
+
+- [ ] Une politique de non-intervention totale.
+- [ ] Une aide économique sans condition.
+- [x] Le recours à la menace et à la force militaire en Amérique latine.
+- [ ] La vente d'armes à l'Europe.
+
+> Avec le corollaire Roosevelt (1904), les États-Unis se posent en « gendarmes » du continent américain.
+
+## Question
+
+Quel grand ouvrage, contrôlé par les États-Unis, est ouvert en 1914 en Amérique centrale ?
+
+- [ ] Le canal de Suez
+- [x] Le canal de Panamá
+- [ ] Le chemin de fer transsibérien
+- [ ] Le pont de Brooklyn
+
+> Les États-Unis obtiennent la zone du canal en 1903 ; le canal ouvre en 1914 et relie l'Atlantique au Pacifique.
+
+## Question
+
+Quand les Philippines, prises à l'Espagne en 1898, deviennent-elles indépendantes ?
+
+- [ ] En 1898
+- [ ] En 1918
+- [x] En 1946
+- [ ] En 1960
+
+> Les Philippines restent sous contrôle américain jusqu'en 1946.
+
+## Question
+
+Quel plan américain de 1947 aide à la reconstruction de l'Europe et étend l'influence des États-Unis ?
+
+- [x] Le plan Marshall
+- [ ] Le New Deal
+- [ ] Le plan Schlieffen
+- [ ] Le plan Dawes
+
+> Le plan Marshall apporte des milliards de dollars à l'Europe de l'Ouest et l'ancre dans le camp américain.
+
+## Question
+
+Lequel de ces exemples relève du pilier **culturel** de l'hégémonie américaine ?
+
+- [ ] Les bases militaires
+- [ ] Le dollar
+- [ ] L'OTAN
+- [x] Le cinéma d'Hollywood
+
+> Hollywood, la musique et l'« American way of life » diffusent le modèle américain dans le monde : c'est le « soft power ».

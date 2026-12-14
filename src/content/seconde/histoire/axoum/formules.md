@@ -43,7 +43,7 @@ Les **pièces d’or, d’argent et de bronze** d’Axoum portent le nom du roi,
 | Donnée | Détail |
 | --- | --- |
 | Nature | monuments **funéraires** en granit |
-| Hauteur maximale | **33 m** (stèle de Drum), ~500 tonnes |
+| Hauteur maximale | **33 m** (la Grande Stèle, aujourd’hui brisée au sol), ~500 tonnes |
 | Décor | façade sculptée imitant **portes et fenêtres** à étages |
 | Ce qu’elles prouvent | hiérarchie, spécialisation artisanale, pouvoir royal |
 :::

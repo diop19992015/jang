@@ -24,7 +24,7 @@ Le tableau ci-dessous donne la cotation de la BRVM (données indicatives) :
 | Valeur | Cours (FCFA) | Variation sur la veille |
 | --- | --- | --- |
 | Sonatel | 20 000 | + 1,5 % |
-| Port Autonome de Dakar | 9 500 | − 0,8 % |
+| BOA Sénégal | 5 000 | − 0,8 % |
 | BRVM Composite (indice) | 230 | + 0,6 % |
 
 3. Quelle valeur a le plus progressé ? Quelle valeur a baissé ?
@@ -36,9 +36,9 @@ Le tableau ci-dessous donne la cotation de la BRVM (données indicatives) :
 
 **2.** Le troc aurait exigé la **double coïncidence des besoins** : il faudrait que Fatou trouve un marchand qui veuille exactement son mil **et** qui lui offre une robe en échange. Or le vendeur de robe veut probablement du poisson, pas du mil : l’échange serait long à conclure, difficile à stocker (le mil se détériore) et impossible à décomposer pour un achat partiel. C’est précisément ce que la **monnaie** supprime.
 
-**3.** La valeur la plus progressée est **Sonatel** avec **+ 1,5 %** (20 000 FCFA), devant l’indice. La valeur qui a baissé est le **Port Autonome de Dakar** : − 0,8 % (9 500 FCFA).
+**3.** La valeur la plus progressée est **Sonatel** avec **+ 1,5 %** (20 000 FCFA), devant l’indice. La valeur qui a baissé est **BOA Sénégal** : − 0,8 % (5 000 FCFA).
 
-**4.** La **BRVM Composite** a été en **hausse** (+ 0,6 %) : c’est un indice de synthèse, donc l’ensemble du marché a progressé. Cette hausse traduit une **confiance** des investisseurs, un climat favorable aux entreprises de l’UEMOA ; la baisse du Port Autonome, elle, peut traduire une nouvelle défavorable propre à cette société (baisse du trafic, annonce de résultat), sans remettre en cause la tendance générale.
+**4.** La **BRVM Composite** a été en **hausse** (+ 0,6 %) : c’est un indice de synthèse, donc l’ensemble du marché a progressé. Cette hausse traduit une **confiance** des investisseurs, un climat favorable aux entreprises de l’UEMOA ; la baisse de BOA Sénégal, elle, peut traduire une nouvelle défavorable propre à cette banque (résultats décevants, par exemple), sans remettre en cause la tendance générale.
 
 :::remarque Vérification
 Ta réponse est complète si elle identifie les **3 fonctions** avec un exemple pour chacune, mentionne la **double coïncidence des besoins**, et lit la cotation en comparant les **variations en %** à l’**indice BRVM Composite**.

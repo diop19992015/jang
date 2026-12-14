@@ -42,7 +42,7 @@ En Occident, on a longtemps dit : pas d’écrit, pas de philosophie. Or penser 
 | 1961 | **Frantz Fanon**, *Les Damnés de la terre* | libération par la violence décoloniale |
 | 1964 | **Nkrumah**, *Consciencism* | unifier héritage africain, islam, christianisme |
 | 1969 | **Mbiti**, *African Religions and Philosophy* | l’ontologie de la communauté (« je suis parce que nous sommes ») |
-| 1970s | **Cabral**, *La Révolution en Guinée-Bissau*, discours de recensement | la culture comme fondement de la liberté |
+| 1970 | **Cabral**, « Libération nationale et culture » (conférence de Syracuse) | la libération comme « acte de culture » |
 | 1970s-2000s | **Paulin Hountondji**, **Tsenay Serequeberhan**, **V.Y. Mudimbe** | débat sur l’oralité et l’identité de la philosophie africaine |
 
 :::exemple La négritude, première étape
@@ -50,7 +50,7 @@ Senghor, premier président du Sénégal, écrit dans *Nation et voie africaine 
 :::
 
 :::exemple Cabral, la culture et le peuple
-Amílcar Cabral rappelle dans son discours de recensement (1972) : « Nous sommes peuple de culture et en même temps culture de peuple. » La culture n’est pas un ornement : elle est la **force motrice** de la lutte pour l’indépendance et de la reconstruction nationale.
+Amílcar Cabral l’affirme dans sa conférence « Libération nationale et culture » (1970) : « la libération nationale est nécessairement un acte de culture ». La culture n’est pas un ornement : elle est la **force motrice** de la lutte pour l’indépendance et de la reconstruction nationale.
 :::
 
 ## Les débats et controverses
@@ -92,7 +92,7 @@ L’individu n’existe pas séparément de la lignée, du clan et des ancêtres
 
 - La philosophie africaine a deux sources : la **sagesse orale** (proverbes, mythes, rites) et les **auteurs modernes** (Senghor, Fanon, Nkrumah, Mbiti, Cabral, Hountondji).
 - **Senghor** : la négritude est un humanisme africain, au service de la « civilisation de l’universel ».
-- **Cabral** : la culture est le fondement de la liberté et de la libération des peuples.
+- **Cabral** : la libération nationale est « nécessairement un acte de culture ».
 - **Mbiti** : « Je suis parce que nous sommes » — l’être est communauté.
 - **Nkrumah** : le *Consciencism* unifie héritage africain, islam et christianisme.
 - Les **quatre débats** : existence d’une philosophie africaine, oralité, communauté contre individualisme, ethnophilosophie contre pensée critique.

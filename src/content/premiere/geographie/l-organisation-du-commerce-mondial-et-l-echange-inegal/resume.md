@@ -36,7 +36,7 @@ source: https://samacours.com/programmes/premiere/geographie
 | Pôle | Pays moteurs |
 | --- | --- |
 | Europe | Allemagne, France, Pays-Bas |
-| Amérique du Nord | États-Unis, Canada, Mexique (ACEG) |
+| Amérique du Nord | États-Unis, Canada, Mexique (ACEUM) |
 | Asie orientale | **Chine**, Japon, Corée du Sud, Vietnam |
 
 Les 10 premiers pays = plus de **50 %** des échanges ; l’Afrique ≈ **3 à 4 %** seulement.
@@ -44,7 +44,7 @@ Les 10 premiers pays = plus de **50 %** des échanges ; l’Afrique ≈ **3 à 4
 :::
 
 :::formule Le Sénégal dans les échanges
-- **Exportations** : or, phosphates, poisson, arachide, huitres, ciment.
+- **Exportations** : or, phosphates, pétrole (depuis 2024), poisson, arachide, ciment.
 - **Importations** : produits pétroliers, machines, riz, blé, biens de consommation.
 - **Solde déficitaire** ; premiers partenaires : **UE** (France), Chine, États-Unis, **CEDEAO**.
 - **Port de Dakar** : ≈ 20 Mt, transit du Mali, Guinée, Gambie ; **zone franc** (franc CFA arrimé à l’euro).

@@ -46,3 +46,135 @@ Quel rôle le Sénégal joue-t-il dans ce système ?
 - [x] Il fournit des matières premières comme l’arachide et fournit des tirailleurs
 
 > Le Sénégal est intégré en position **périphérique** : arachide, coton, cire d’un côté, tissus importés et main-d’œuvre militaire de l’autre — un bilan colonial ambivalent.
+
+## Question
+
+Quel roman d'Émile Zola (1885) décrit la vie et la grève des mineurs ?
+
+- [ ] *L'Assommoir*
+- [x] *Germinal*
+- [ ] *Nana*
+- [ ] *Les Misérables*
+
+> Il illustre la littérature sociale née de l'industrialisation.
+
+## Question
+
+Quel écrivain anglais dénonce la misère urbaine dans *Oliver Twist* ?
+
+- [ ] Shakespeare
+- [x] Charles Dickens
+- [ ] Rudyard Kipling
+- [ ] Walter Scott
+
+> Il décrit le travail des enfants et les quartiers pauvres de Londres.
+
+## Question
+
+Quel texte Marx et Engels publient-ils en 1848 ?
+
+- [ ] *Le Capital*
+- [x] Le *Manifeste du parti communiste*
+- [ ] *De la démocratie en Amérique*
+- [ ] *Du contrat social*
+
+> Il appelle les prolétaires de tous les pays à s'unir.
+
+## Question
+
+Quelle loi française autorise les syndicats en 1884 ?
+
+- [ ] La loi Le Chapelier
+- [x] La loi Waldeck-Rousseau
+- [ ] La loi Ferry
+- [ ] La loi Falloux
+
+> La loi Le Chapelier (1791) les avait au contraire interdits.
+
+## Question
+
+Comment appelle-t-on les ouvriers anglais qui brisent des machines dans les années 1810 ?
+
+- [ ] Les chartistes
+- [x] Les luddites
+- [ ] Les syndicalistes
+- [ ] Les socialistes utopiques
+
+> Ils voient dans les machines la cause du chômage.
+
+## Question
+
+Qu'est-ce que l'exode rural ?
+
+- [ ] Le retour des citadins à la campagne
+- [x] Le départ massif des paysans vers les villes industrielles
+- [ ] L'émigration vers l'Amérique seulement
+- [ ] La création de nouveaux villages
+
+> Les usines attirent une main-d'œuvre venue des campagnes.
+
+## Question
+
+Qu'est-ce que le prolétariat ?
+
+- [ ] Les propriétaires d'usines
+- [x] Les ouvriers qui ne possèdent que leur force de travail
+- [ ] Les paysans propriétaires
+- [ ] Les nobles
+
+> Il s'oppose à la bourgeoisie qui possède les moyens de production.
+
+## Question
+
+Quelle organisation ouvrière internationale est fondée à Londres en 1864 ?
+
+- [ ] La SDN
+- [x] L'Association internationale des travailleurs (Première Internationale)
+- [ ] L'ONU
+- [ ] La CGT
+
+> Marx participe à sa direction.
+
+## Question
+
+Quel chancelier allemand crée les premières assurances sociales obligatoires dans les années 1880 ?
+
+- [ ] Guillaume II
+- [x] Otto von Bismarck
+- [ ] Adolf Hitler
+- [ ] Friedrich Engels
+
+> Il veut aussi affaiblir l'influence des socialistes.
+
+## Question
+
+Que décide en France la loi de 1841 sur le travail des enfants ?
+
+- [ ] Elle rend l'école obligatoire
+- [x] Elle interdit le travail des enfants de moins de 8 ans dans les manufactures
+- [ ] Elle autorise le travail de nuit
+- [ ] Elle crée la retraite
+
+> C'est la première loi sociale française, peu appliquée faute de contrôle.
+
+## Question
+
+Quelle conséquence démographique accompagne l'industrialisation en Europe au XIXe siècle ?
+
+- [ ] Une baisse de la population
+- [x] Une forte croissance de la population et une émigration massive vers les autres continents
+- [ ] La disparition des villes
+- [ ] L'arrêt des migrations
+
+> Des dizaines de millions d'Européens émigrent, surtout vers l'Amérique.
+
+## Question
+
+Pourquoi l'artisanat textile africain décline-t-il au XIXe siècle ?
+
+- [ ] Parce que le coton disparaît
+- [x] À cause de la concurrence des tissus industriels européens bon marché
+- [ ] Parce que les artisans deviennent tous fonctionnaires
+- [ ] Parce que les tissus sont interdits
+
+> Les produits manufacturés envahissent les marchés africains.

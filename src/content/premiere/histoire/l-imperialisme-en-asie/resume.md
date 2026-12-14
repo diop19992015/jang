@@ -39,7 +39,7 @@ objectifs:
 :::
 
 :::formule Le Japon et la Russie
-**1853** Perry ouvre le Japon · **1868** Restauration **Meiji** · **1895** victoire sur la Chine · **1905** victoire sur la Russie · **1910** annexion de la **Corée**. La Russie : **1858-1860** Amur et Port-Arthur, **transsibérien**, défaite de **1905**.
+**1853** Perry ouvre le Japon · **1868** Restauration **Meiji** · **1895** victoire sur la Chine · **1905** victoire sur la Russie · **1910** annexion de la **Corée**. La Russie : **1858-1860** Amour et Oussouri (Vladivostok), **1898** Port-Arthur, **transsibérien**, défaite de **1905**.
 :::
 
 ## Méthode express

@@ -13,9 +13,9 @@ import { cn, formatRelative } from "@/lib/utils";
 
 const COULEURS: Record<NoteCouleur, { dot: string; border: string; label: string }> = {
   neutre: { dot: "bg-slate-400", border: "border-line", label: "Neutre" },
-  indigo: { dot: "bg-indigo-400", border: "border-indigo-400/40", label: "Indigo" },
-  ambre: { dot: "bg-amber-400", border: "border-amber-400/40", label: "Ambre" },
-  emeraude: { dot: "bg-emerald-400", border: "border-emerald-400/40", label: "Émeraude" },
+  indigo: { dot: "bg-[var(--ia-violet)]", border: "bord-violet", label: "Violet" },
+  ambre: { dot: "bg-[var(--ia-jaune)]", border: "bord-jaune", label: "Jaune" },
+  emeraude: { dot: "bg-[var(--ia-menthe)]", border: "bord-menthe", label: "Menthe" },
 };
 
 export function NotesEditor({
@@ -109,7 +109,7 @@ export function NotesEditor({
               onBack?.();
             }
           }}
-          className="icon-btn h-7 w-7 hover:text-red-400"
+          className="icon-btn h-7 w-7 hover:text-[var(--ia-corail-fort)]"
           aria-label={fr.actions.supprimer}
           title={fr.actions.supprimer}
         >
@@ -210,7 +210,7 @@ export function NotesEditor({
 
         {chapitre && (
           <p className="text-[0.62rem] text-ink-muted">
-            <Check size={10} className="mr-1 inline text-emerald-400" aria-hidden="true" />
+            <Check size={10} className="mr-1 inline text-[var(--ia-menthe-fort)]" aria-hidden="true" />
             {fr.commun.chapitre} : {chapitre.titre}
           </p>
         )}

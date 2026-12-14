@@ -12,7 +12,7 @@ objectifs:
 ---
 
 :::remarque À quoi ça sert au BAC ?
-L’optique des lentilles est un classique du BAC : tracer la construction de l’image avec deux rayons particuliers, calculer l’image avec la relation de conjugaison $1/\overline{OF'} + 1/\overline{OI'} = 1/f$, déterminer la vergence $V = 1/f$, puis appliquer tout cela à la correction de la vue (myopie, hypermétropie). Le contexte « lunettes et santé de l’œil » est très fréquent au Sénégal comme ailleurs : savoir dire quelle lentille corrige quelle vue fait gagner des points rapides.
+L’optique des lentilles est un classique du BAC : tracer la construction de l’image avec deux rayons particuliers, calculer l’image avec la relation de conjugaison $1/\overline{OA'} - 1/\overline{OA} = 1/f$, déterminer la vergence $V = 1/f$, puis appliquer tout cela à la correction de la vue (myopie, hypermétropie). Le contexte « lunettes et santé de l’œil » est très fréquent au Sénégal comme ailleurs : savoir dire quelle lentille corrige quelle vue fait gagner des points rapides.
 :::
 
 ## Les lentilles minces
@@ -22,7 +22,7 @@ Une **lentille mince** est un système optique centré, de faible épaisseur, fo
 :::
 
 :::remarque Terminologie
-- **Foyer objectif $F$** : point de l’axe optique d’où semblent provenir les rayons parallèles à l’axe (lentille divergente) ou où ils convergent (lentille convergente).
+- **Foyer objet $F$** : point de l’axe optique d’où semblent provenir les rayons parallèles à l’axe (lentille divergente) ou où ils convergent (lentille convergente).
 - **Foyer image $F'$** : point où convergent les rayons parallèles à l’axe (convergente) ou d’où ils semblent diverger (divergente).
 - **Distance focale** $f = \overline{OF'}$ : en mètres ($\mathrm{m}$).
 - **Centre optique** $O$ : centre de la lentille mince.
@@ -58,7 +58,7 @@ $$
 :::
 
 :::remarque Pour une lentille divergente
-1. Rayon parallèle à l’axe → son prolongement passe par $F$ (foyer objet).
+1. Rayon parallèle à l’axe → il ressort comme s’il venait du foyer image $F'$, situé du côté de l’objet pour une lentille divergente.
 2. Rayon par $O$ → sans déviation.
 L’image est **virtuelle, droite et plus petite** que l’objet.
 :::
@@ -75,42 +75,42 @@ L’image est **virtuelle, droite et plus petite** que l’objet.
 
 :::formule Relation de conjugaison
 $$
-\boxed{\frac{1}{\overline{OF'}} + \frac{1}{\overline{OI'}} = \frac{1}{f} = V}
+\boxed{\frac{1}{\overline{OA'}} - \frac{1}{\overline{OA}} = \frac{1}{f} = V}
 $$
 
-- $\overline{OF'}$ : distance objet-sol (objet → centre optique), en $\mathrm{m}$ ;
-- $\overline{OI'}$ : distance image-sol, en $\mathrm{m}$ ;
-- $f$ : distance focale en $\mathrm{m}$ (signe : $f > 0$ convergente, $f < 0$ divergente) ;
-- distances **avec leur signe** : positif côté de l’image (à droite), négatif côté de l’objet (à gauche).
+- $\overline{OA}$ : position de l’objet $A$ par rapport au centre optique, en $\mathrm{m}$ (négative pour un objet placé avant la lentille) ;
+- $\overline{OA'}$ : position de l’image $A'$, en $\mathrm{m}$ ;
+- $f = \overline{OF'}$ : distance focale en $\mathrm{m}$ ($f > 0$ convergente, $f < 0$ divergente) ;
+- distances **avec leur signe** : le sens positif est celui de la lumière (de gauche à droite).
 :::
 
 :::methode Calculer une image
 1. Convertir toutes les distances en **mètres**.
 2. Écrire la relation de conjugaison avec les signes.
-3. Isoler $1/\overline{OI'}$ puis calculer $\overline{OI'}$.
-4. Signe de $\overline{OI'}$ : positif → image **réelle** (côté opposé à l’objet) ; négatif → image **virtuelle** (même côté).
-5. Grossissement $G = \dfrac{\overline{OI'}}{\overline{OF'}}$ : $|G| > 1$ → agrandie ; $G > 0$ → image droite ; $G < 0$ → image renversée.
+3. Isoler $1/\overline{OA'} = 1/f + 1/\overline{OA}$ puis calculer $\overline{OA'}$.
+4. Signe de $\overline{OA'}$ : positif → image **réelle** (après la lentille) ; négatif → image **virtuelle** (du même côté que l’objet).
+5. Grandissement $\gamma = \dfrac{\overline{A'B'}}{\overline{AB}} = \dfrac{\overline{OA'}}{\overline{OA}}$ : $|\gamma| > 1$ → agrandie ; $\gamma > 0$ → image droite ; $\gamma < 0$ → image renversée.
 :::
 
 :::exemple Calcul type BAC
-Lentille convergente de $f = +10\ \mathrm{cm} = 0{,}10\ \mathrm{m}$, objet à $\overline{OF'} = 15\ \mathrm{cm} = 0{,}15\ \mathrm{m}$ :
+Lentille convergente de $f = +10\ \mathrm{cm} = 0{,}10\ \mathrm{m}$, objet placé $15\ \mathrm{cm}$ avant la lentille : $\overline{OA} = -0{,}15\ \mathrm{m}$.
 
 $$
-\frac{1}{\overline{OI'}} = \frac{1}{f} - \frac{1}{\overline{OF'}} = \frac{1}{0{,}10} - \frac{1}{0{,}15} = 10 - 6{,}67 = 3{,}33\ \mathrm{m^{-1}}
+\frac{1}{\overline{OA'}} = \frac{1}{f} + \frac{1}{\overline{OA}} = \frac{1}{0{,}10} + \frac{1}{-0{,}15} = 10 - 6{,}67 = 3{,}33\ \mathrm{m^{-1}}
 $$
 
 $$
-\overline{OI'} = \frac{1}{3{,}33} = 0{,}30\ \mathrm{m} = 30\ \mathrm{cm}
+\overline{OA'} = \frac{1}{3{,}33} = 0{,}30\ \mathrm{m} = 30\ \mathrm{cm}
 $$
 
-$\overline{OI'} > 0$ : image **réelle**, renversée, $G = 30/15 = +2$ en valeur absolue… ici $G = \overline{OI'}/\overline{OF'} = 0{,}30/0{,}15 = +2$ (signe négatif en convention stricte : renversée, donc $G = -2$ selon le repère). L’image est **2 fois plus grande** que l’objet.
+$\overline{OA'} > 0$ : image **réelle**. Grandissement : $\gamma = \dfrac{\overline{OA'}}{\overline{OA}} = \dfrac{0{,}30}{-0{,}15} = -2$ : l’image est **renversée** et **2 fois plus grande** que l’objet.
 :::
 
 :::erreur Les erreurs qui coûtent des points
 1. Utiliser les centimètres dans la relation : il faut des **mètres** (ou convertir $f$ en dioptries avec des mètres).
 2. Oublier le signe de $f$ pour une lentille divergente ($f$ négatif).
-3. Confondre $\overline{OF'}$ (objet) et $\overline{OI'}$ (image) dans la formule.
-4. Dire « image renversée » quand $\overline{OI'} < 0$ est en fait le critère de **virtualité** (le renversement se lit sur le signe du grossissement).
+3. Confondre $\overline{OA}$ (objet), $\overline{OA'}$ (image) et $\overline{OF'}$ (foyer image), ou oublier le signe moins devant $1/\overline{OA}$.
+4. Dire « image renversée » quand $\overline{OA'} < 0$ : ce signe indique une image **virtuelle** ; le renversement se lit sur le signe du grandissement $\gamma$.
 :::
 
 ## L’œil et la vision
@@ -156,7 +156,7 @@ Une lentille convergente ne grossit pas toujours : avec un objet au-delà de $F$
 
 - Vergence : $V = 1/f$, en dioptries ($\mathrm{D} = \mathrm{m^{-1}}$) ; $V > 0$ convergente, $V < 0$ divergente.
 - Construction : rayon parallèle → par $F'$ ; rayon par $O$ → sans déviation.
-- Conjugaison : $1/\overline{OF'} + 1/\overline{OI'} = 1/f$, distances en mètres et **avec signes**.
-- Image réelle ($\overline{OI'} > 0$, renversée) ; image virtuelle ($\overline{OI'} < 0$, droite, agrandie).
+- Conjugaison : $1/\overline{OA'} - 1/\overline{OA} = 1/f$, distances en mètres et **avec signes**.
+- Image réelle ($\overline{OA'} > 0$) ; image virtuelle ($\overline{OA'} < 0$) ; grandissement $\gamma = \overline{OA'}/\overline{OA}$ (négatif : image renversée).
 - Myopie → lentille divergente ; hypermétropie → lentille convergente.
 - Toujours écrire les unités : $\mathrm{m}$, $\mathrm{cm}$ convertis, $\mathrm{D}$ pour $V$.

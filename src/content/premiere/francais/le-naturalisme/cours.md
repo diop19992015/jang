@@ -52,7 +52,7 @@ Ne confonds pas la **fatalité tragique** (le héros qui subit sa malédiction) 
 :::
 
 :::definition Le groupe de Médan
-Réunion de sept jeunes écrivains à **Médan** (1879-1880), chez Zola, autour de la publication des ***Soirées de Médan*** (1880) : **Maupassant, Huysmans, Hennique, Aicard, Céard, Valabrègue**. La nouvelle y devient le laboratoire du naturalisme.
+Réunion de jeunes écrivains à **Médan** (1879-1880), chez Zola, autour de la publication des ***Soirées de Médan*** (1880) : **Maupassant, Huysmans, Céard, Hennique et Paul Alexis**. La nouvelle y devient le laboratoire du naturalisme.
 :::
 
 :::exemple *L’Assommoir* et *Germinal*

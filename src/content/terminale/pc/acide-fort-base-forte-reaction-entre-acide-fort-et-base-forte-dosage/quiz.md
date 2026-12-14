@@ -41,8 +41,140 @@ Comment calcule-t-on le pH après avoir versé plus de base que nécessaire (exc
 Quel indicateur convient pour visualiser l’équivalence d’un dosage acide fort / base forte ?
 
 - [x] Le bleu de bromothymol (virage 6,0 – 7,6), car le virage est à pH 7
-- [ ] La phénolphtaléin (virage 8 – 10), car elle est très sensible
-- [ ] Le rouge de méthyle, car il vire vers pH 4
+- [ ] La phénolphtaléine (virage 8 – 10), car elle est très sensible
+- [ ] Le rouge de méthyle, car il vire en milieu acide
 - [ ] Aucun : ces dosages ne nécessitent pas d’indicateur
 
-> L’indicateur doit virer dans la zone verticale de la courbe, c’est-à-dire autour de pH 7. Le bleu de bromothymol (6,0 – 7,6) est idéal ; la phénolphtaléin ne vire qu’à 8 – 10, bien après le point d’équivalence.
+> L’indicateur doit virer dans la zone verticale de la courbe, c’est-à-dire autour de pH 7. Le bleu de bromothymol (6,0 – 7,6) est idéal ; la phénolphtaléine ne vire qu’à 8 – 10, bien après le point d’équivalence.
+
+## Question
+
+Quel est le pH d'une solution d'hydroxyde de sodium à $0{,}01\ \mathrm{mol\cdot L^{-1}}$, à $25\ {}^{\circ}\mathrm{C}$ ?
+
+- [ ] $2$
+- [ ] $7$
+- [x] $12$
+- [ ] $14$
+
+> $pH = 14 + \log 0{,}01 = 14 - 2 = 12$.
+
+## Question
+
+Qu'est-ce qu'un acide fort ?
+
+- [ ] Un acide très concentré
+- [x] Un acide qui réagit totalement avec l'eau
+- [ ] Un acide qui ne réagit pas avec l'eau
+- [ ] Un acide de pH toujours égal à 0
+
+> Exemple : le chlorure d'hydrogène, dont la solution est l'acide chlorhydrique.
+
+## Question
+
+On dilue 10 fois une solution d'acide chlorhydrique de pH 1. Quel est le nouveau pH ?
+
+- [ ] $0$
+- [ ] $1$
+- [x] $2$
+- [ ] $10$
+
+> La concentration passe de $0{,}1$ à $0{,}01\ \mathrm{mol\cdot L^{-1}}$.
+
+## Question
+
+Quel est le pH d'une solution d'acide chlorhydrique à $5 \times 10^{-3}\ \mathrm{mol\cdot L^{-1}}$ ?
+
+- [ ] $1{,}5$
+- [x] $2{,}3$
+- [ ] $3{,}0$
+- [ ] $5{,}0$
+
+> $pH = -\log(5 \times 10^{-3}) \approx 2{,}3$.
+
+## Question
+
+On dose $V_a = 20\ \mathrm{mL}$ d'acide chlorhydrique à $0{,}1\ \mathrm{mol\cdot L^{-1}}$ par de la soude à $0{,}2\ \mathrm{mol\cdot L^{-1}}$. Quel volume de soude faut-il verser à l'équivalence ?
+
+- [ ] $5\ \mathrm{mL}$
+- [x] $10\ \mathrm{mL}$
+- [ ] $20\ \mathrm{mL}$
+- [ ] $40\ \mathrm{mL}$
+
+> $V_b = C_aV_a / C_b = 0{,}1 \times 20 / 0{,}2 = 10\ \mathrm{mL}$.
+
+## Question
+
+Quelle est l'équation de la réaction entre un acide fort et une base forte ?
+
+- [ ] $H_2O \rightarrow H^+ + OH^-$
+- [x] $H_3O^+ + OH^- \rightarrow 2\,H_2O$
+- [ ] $Na^+ + Cl^- \rightarrow NaCl$
+- [ ] $H_3O^+ + Cl^- \rightarrow HCl + H_2O$
+
+> Les ions $Na^+$ et $Cl^-$ sont spectateurs.
+
+## Question
+
+On mélange $10\ \mathrm{mL}$ d'acide chlorhydrique à $0{,}1\ \mathrm{mol\cdot L^{-1}}$ et $5\ \mathrm{mL}$ de soude à $0{,}1\ \mathrm{mol\cdot L^{-1}}$. Quel est le pH du mélange ?
+
+- [ ] $7$
+- [x] Environ $1{,}5$
+- [ ] Environ $12{,}5$
+- [ ] Environ $3$
+
+> Il reste $0{,}5\ \mathrm{mmol}$ d'ions $H_3O^+$ dans $15\ \mathrm{mL}$ : $[H_3O^+] \approx 0{,}033\ \mathrm{mol\cdot L^{-1}}$.
+
+## Question
+
+Comment repère-t-on graphiquement le point d'équivalence sur la courbe $pH = f(V_b)$ ?
+
+- [ ] Au début de la courbe
+- [x] Par la méthode des tangentes parallèles, au milieu du saut de pH
+- [ ] Au point où le pH vaut 14
+- [ ] Au point où la courbe est horizontale
+
+> On trace deux tangentes parallèles de part et d'autre du saut et la parallèle équidistante.
+
+## Question
+
+Pourquoi ajouter de l'eau distillée dans le bécher avant un dosage ne change-t-il pas le volume équivalent ?
+
+- [ ] Parce que l'eau est basique
+- [x] Parce que la quantité de matière d'acide à doser reste la même
+- [ ] Parce que l'eau réagit avec la soude
+- [ ] Parce que le pH ne change pas
+
+> L'équivalence dépend des quantités de matière, pas des concentrations.
+
+## Question
+
+Quels ions sont spectateurs dans le dosage de l'acide chlorhydrique par la soude ?
+
+- [ ] $H_3O^+$ et $OH^-$
+- [x] $Na^+$ et $Cl^-$
+- [ ] $H_3O^+$ et $Na^+$
+- [ ] $OH^-$ et $Cl^-$
+
+> Ils ne participent pas à la réaction.
+
+## Question
+
+Que dégage la réaction entre un acide fort et une base forte ?
+
+- [ ] Un gaz
+- [x] De la chaleur : elle est exothermique
+- [ ] Un précipité
+- [ ] De la lumière
+
+> La température du mélange augmente légèrement.
+
+## Question
+
+Quelle précaution est indispensable quand on manipule des solutions concentrées d'acide ou de base ?
+
+- [ ] Les goûter pour vérifier
+- [x] Porter des lunettes et des gants, et verser l'acide dans l'eau
+- [ ] Les chauffer avant usage
+- [ ] Les mélanger rapidement à mains nues
+
+> Verser l'eau dans l'acide concentré peut provoquer des projections.

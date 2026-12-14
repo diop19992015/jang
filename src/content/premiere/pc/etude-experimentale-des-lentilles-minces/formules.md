@@ -49,57 +49,57 @@ Ex. : $V = -2{,}5\ \mathrm{D} \Rightarrow f = 1/(-2{,}5) = -0{,}40\ \mathrm{m} =
 :::
 
 :::formule Caractères de l’image
-| Position de l’objet | Image | Grossissement |
+| Position de l’objet | Image | Grandissement |
 | --- | --- | --- |
-| $d > f$ (au-delà de $F$) | réelle, renversée | $G < 0$ |
+| $d > f$ (au-delà de $F$) | réelle, renversée | $\gamma < 0$ |
 | $d = f$ | à l’infini | — |
-| $d < f$ (entre $O$ et $F$) | virtuelle, droite | $G > 0$, $\vert G\vert > 1$ |
+| $d < f$ (entre $O$ et $F$) | virtuelle, droite | $\gamma > 0$, $\vert \gamma\vert > 1$ |
 :::
 
 ## Relation de conjugaison
 
 :::formule Conjugaison
 $$
-\frac{1}{\overline{OF'}} + \frac{1}{\overline{OI'}} = \frac{1}{f} = V
+\frac{1}{\overline{OA'}} - \frac{1}{\overline{OA}} = \frac{1}{f} = V
 $$
 
-- $\overline{OF'}$ : distance objet-sol (en $\mathrm{m}$, avec signe).
-- $\overline{OI'}$ : distance image-sol (en $\mathrm{m}$, avec signe).
-- Signes : côté image (à droite) positif, côté objet (à gauche) négatif.
+- $\overline{OA}$ : position de l’objet (en $\mathrm{m}$, négative si l’objet est avant la lentille).
+- $\overline{OA'}$ : position de l’image (en $\mathrm{m}$, avec signe).
+- Signes : sens positif = sens de la lumière (de gauche à droite).
 :::
 
-:::formule Interprétation du signe de $\overline{OI'}$
-| $\overline{OI'}$ | Image |
+:::formule Interprétation du signe de $\overline{OA'}$
+| $\overline{OA'}$ | Image |
 | --- | --- |
-| $> 0$ | **réelle** (autre côté de la lentille, renversée) |
-| $< 0$ | **virtuelle** (même côté que l’objet, droite) |
+| $> 0$ | **réelle** (après la lentille) |
+| $< 0$ | **virtuelle** (même côté que l’objet) |
 :::
 
-:::formule Grossissement
+:::formule Grandissement
 $$
-G = \frac{\overline{OI'}}{\overline{OF'}}
+\gamma = \frac{\overline{A'B'}}{\overline{AB}} = \frac{\overline{OA'}}{\overline{OA}}
 $$
 
-| $G$ | Caractère |
+| $\gamma$ | Caractère |
 | --- | --- |
-| $G < 0$ | image **renversée** |
-| $G > 0$ | image **droite** |
-| $\vert G\vert > 1$ | **agrandie** |
-| $\vert G\vert < 1$ | **diminuée** |
+| $\gamma < 0$ | image **renversée** |
+| $\gamma > 0$ | image **droite** |
+| $\vert \gamma\vert > 1$ | **agrandie** |
+| $\vert \gamma\vert < 1$ | **diminuée** |
 :::
 
 :::exemple Type BAC : loupe
-Loupe $f = +5\ \mathrm{cm} = 0{,}05\ \mathrm{m}$, objet à $d = 4\ \mathrm{cm} = 0{,}04\ \mathrm{m}$ :
+Loupe $f = +5\ \mathrm{cm} = 0{,}05\ \mathrm{m}$, objet placé $4\ \mathrm{cm}$ avant la lentille : $\overline{OA} = -0{,}04\ \mathrm{m}$.
 
 $$
-\frac{1}{\overline{OI'}} = \frac{1}{0{,}05} - \frac{1}{0{,}04} = 20 - 25 = -5\ \mathrm{m^{-1}}
+\frac{1}{\overline{OA'}} = \frac{1}{0{,}05} + \frac{1}{-0{,}04} = 20 - 25 = -5\ \mathrm{m^{-1}}
 $$
 
 $$
-\overline{OI'} = -0{,}20\ \mathrm{m} = -20\ \mathrm{cm}
+\overline{OA'} = -0{,}20\ \mathrm{m} = -20\ \mathrm{cm}
 $$
 
-$\overline{OI'} < 0$ : image **virtuelle**, droite. Grossissement : $G = (-20)/4 = -5$… en convention où $\overline{OF'} = +0{,}04\ \mathrm{m}$, $G = -0{,}20/0{,}04 = -5$ : l’image est 5 fois plus grande et renversée **en apparence droite car virtuelle** : on retient $|G| = 5$ (agrandie 5 fois).
+$\overline{OA'} < 0$ : image **virtuelle**. Grandissement : $\gamma = \dfrac{-0{,}20}{-0{,}04} = +5$ : l’image est **droite** et **5 fois plus grande** que l’objet.
 :::
 
 ## L’œil et la correction
@@ -138,12 +138,12 @@ $$
 | --- | --- |
 | Distance | $1\ \mathrm{cm} = 0{,}01\ \mathrm{m}$ ; $1\ \mathrm{mm} = 0{,}001\ \mathrm{m}$ |
 | Vergence | $V(\mathrm{D}) = 1/f(\mathrm{m})$ ; $f(\mathrm{cm}) = 100/V$ |
-| Grossissement | sans unité |
+| Grandissement $\gamma$ | sans unité |
 :::
 
 :::remarque Contrôle rapide
 - $V = +10\ \mathrm{D}$ donne $f = 10\ \mathrm{cm}$ : cohérent pour une forte convergente.
 - $V = -4\ \mathrm{D}$ → $f = -25\ \mathrm{cm}$ : lentille divergente, signe négatif conservé.
-- Si $\overline{OF'} = 20\ \mathrm{cm}$ et $f = 10\ \mathrm{cm}$ : $1/\overline{OI'} = 1/0{,}1 - 1/0{,}2 = 5$ → $\overline{OI'} = 0{,}2\ \mathrm{m} = 20\ \mathrm{cm}$ réelle, $|G| = 1$ (image de taille égale à $2f$).
+- Si $\overline{OA} = -20\ \mathrm{cm}$ et $f = 10\ \mathrm{cm}$ : $1/\overline{OA'} = 1/0{,}1 + 1/(-0{,}2) = 5$ → $\overline{OA'} = 0{,}2\ \mathrm{m} = 20\ \mathrm{cm}$, image réelle, $\gamma = -1$ (objet à $2f$ : image renversée de même taille).
 - Une image virtuelle n’est **pas** formée sur un écran : elle n’est visible qu’en regardant à travers la lentille.
 :::

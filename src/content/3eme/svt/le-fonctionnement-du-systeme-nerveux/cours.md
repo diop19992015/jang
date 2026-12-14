@@ -153,7 +153,7 @@ La surface du cerveau, le **cerveau** ou **cortex cérébral**, est parcourue de
 | --- | --- |
 | **Aire sensitive** | Réception et interprétation des sensations (toucher, douleur, vue, ouïe…) |
 | **Aire motrice** | Commande volontaire des muscles |
-| **Aires de association** | Mémoire, langage, raisonnement ; elles relient les aires entre elles |
+| **Aires d’association** | Mémoire, langage, raisonnement ; elles relient les aires entre elles |
 :::
 
 :::methode Localiser une information sur le schéma du cerveau

@@ -137,7 +137,7 @@ Dans un repère, les coordonnées se manipulent coordonnée par coordonnée :
 - $\overrightarrow{AB} = (x_B - x_A\,;\,y_B - y_A\,;\,z_B - z_A)$ ;
 - milieu : $M\left(\dfrac{x_A + x_B}{2}\,;\,\dfrac{y_A + y_B}{2}\,;\,\dfrac{z_A + z_B}{2}\right)$ ;
 - centre de gravité : $G\left(\dfrac{x_A + x_B + x_C}{3}\,;\,\dfrac{y_A + y_B + y_C}{3}\,;\,\dfrac{z_A + z_B + z_C}{3}\right)$ ;
-- dans un repère **orthonormé** : $\overline{AB} = \sqrt{(x_B - x_A)^2 + (y_B - y_A)^2 + (z_B - z_A)^2}$ (théorème de Pythagore appliqué deux fois).
+- dans un repère **orthonormé** : $AB = \sqrt{(x_B - x_A)^2 + (y_B - y_A)^2 + (z_B - z_A)^2}$ (théorème de Pythagore appliqué deux fois).
 :::
 
 :::methode Passer du vecteur aux coordonnées
@@ -150,7 +150,7 @@ Dans un repère, les coordonnées se manipulent coordonnée par coordonnée :
 :::exemple Lecture de coordonnées
 Dans un repère $(O\,;\,\vec{i}\,;\,\vec{j}\,;\,\vec{k})$, on a $\overrightarrow{OM} = 2\vec{i} - \vec{j} + 3\vec{k}$ : les coordonnées de $M$ sont $\boxed{(2\,;\,-1\,;\,3)}$.
 
-Si $A(1\,;\,2\,;\,3)$ et $B(4\,;\,6\,;\,8)$, le milieu de $[AB]$ est $\left(\dfrac{5}{2}\,;\,4\,;\,\dfrac{11}{2}\right)$ et $\overline{AB} = \sqrt{9 + 16 + 25} = \sqrt{50} = 5\sqrt{2}$.
+Si $A(1\,;\,2\,;\,3)$ et $B(4\,;\,6\,;\,8)$, le milieu de $[AB]$ est $\left(\dfrac{5}{2}\,;\,4\,;\,\dfrac{11}{2}\right)$ et $AB = \sqrt{9 + 16 + 25} = \sqrt{50} = 5\sqrt{2}$.
 :::
 
 :::erreur Les erreurs qui coûtent des points

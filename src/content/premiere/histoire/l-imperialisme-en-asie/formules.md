@@ -6,7 +6,7 @@
 | **1840-1842** | guerre de l’opium | **traité de Nankin** : 5 ports ouverts, Hong Kong cédé, indemnités |
 | 1844 | traité de **Wampoa** (France) | droits commerciaux français en Chine |
 | **1856-1860** | 2e guerre de l’opium | traités de **Tianjin** et de **Pékin**, nouveaux ports, Pékin ouvert |
-| 1858-1860 | traités avec la **Russie** | Amur, Port-Arthur |
+| 1858-1860 | traités avec la **Russie** | Amour, Oussouri (Port-Arthur : 1898) |
 | 1885 | **Indochine française** | menaces au Sud de la Chine |
 | **1894-1895** | guerre sino-japonaise | **traité de Shimonoseki** : Taïwan au Japon, ouverture du Fujian |
 | **1898** | « **année de la Chine** » | sphères d’influence russe, allemande, française, britannique, japonaise |
@@ -45,7 +45,7 @@
 :::formule La Russie en quatre dates
 | Date | Événement |
 | --- | --- |
-| 1858-1860 | traités chinois : **Amur**, **Port-Arthur** |
+| 1858-1860 | traités chinois : **Amour**, **Oussouri** (Vladivostok) ; Port-Arthur en 1898 |
 | 1891 | début du **transsibérien** |
 | 1896-1903 | pénétration en **Mandchourie** |
 | **1904-1905** | défaite contre le **Japon** |

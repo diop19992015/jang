@@ -80,7 +80,7 @@ Réflexion des peuples d’Afrique sur l’homme, la communauté, le monde et le
 | Auteur | Idée-clé |
 | --- | --- |
 | **Senghor** (1906-2001) | la négritude, l’émotion comme voie de connaissance, l’universel par l’Afrique |
-| **Cabral** (1924-1973) | « la culture est le fondement de la liberté » |
+| **Cabral** (1924-1973) | « la libération nationale est nécessairement un acte de culture » |
 | **Mbiti** (1931-2019) | « Je suis parce que nous sommes » : l’être est communauté |
 | **Cheikh Anta Diop** (1923-1986) | l’unité culturelle de l’Afrique nègre |
 | **Hountondji** (1940-2024) | la philosophie africaine doit être **savante et écrite**, non une « tradition » figée |

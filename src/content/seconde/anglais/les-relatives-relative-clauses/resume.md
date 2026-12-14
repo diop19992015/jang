@@ -29,7 +29,7 @@ objectifs:
 | --- | --- | --- |
 | *dont* + sujet | ***whose** + nom* | *l’élève **dont le père** → whose father* |
 | *dont* + COD | ***that/which**…* | *le livre **dont je parle** → the book (that) I talk about* |
-| *où* (lieu) | ***where*** | *la ville **où je nais** → the town where I was born* |
+| *où* (lieu) | ***where*** | *la ville **où je suis né** → the town where I was born* |
 | *le jour où* | ***when*** / zéro | *the day (when) we met* |
 :::
 

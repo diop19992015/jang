@@ -50,7 +50,7 @@ Un pays peut **croître** sans que la population progresse : les richesses profi
 | **IDH** | santé + éducation + niveau de vie | indice de 0 à 1 |
 | **Espérance de vie (ESP)** | durée de vie moyenne | années |
 | **Taux d’alphabétisation** | part des adultes qui savent lire et écrire | % |
-| **Mortalité infantile (moins de 5 ans)** | santé des enfants | ‰ (pour mille) |
+| **Mortalité infanto-juvénile (moins de 5 ans)** | santé des enfants | ‰ (pour mille) |
 | **Accès à l’eau potable** | cadre de vie | % de la population |
 | **Taux d’équipement en téléphones** | accès à la modernité | pour 1 000 habitants |
 
@@ -63,7 +63,7 @@ L’indice de développement humain combine trois dimensions :
 - **un niveau d’éducation** (scolarisation, années d’études) ;
 - **un niveau de vie décent** (revenu national par habitant).
 
-Valeurs retenues au BAC : **0 à 0,499 = faible**, **0,500 à 0,699 = moyen**, **0,700 à 0,799 = élevé**, **0,800 à 1 = très élevé**.
+Seuils du PNUD : **0 à 0,549 = faible**, **0,550 à 0,699 = moyen**, **0,700 à 0,799 = élevé**, **0,800 à 1 = très élevé**.
 
 :::
 
@@ -121,7 +121,7 @@ Les mots **Nord** et **Sud** décrivent une répartition géographique approxima
 | PIB par habitant | **≈ 1 700 USD** |
 | Espérance de vie | **≈ 68 ans** |
 | Part des moins de 15 ans | **≈ 40 %** de la population |
-| Capitale | **Dakar** (≈ 3,2 millions d’habitants) |
+| Capitale | **Dakar** (≈ 4 millions d’habitants dans la région) |
 
 :::
 

@@ -46,3 +46,135 @@ Le second axe d’un commentaire porte en général sur…
 - [ ] Le résumé du texte, mouvement par mouvement
 
 > Le plan type oppose l’Axe I « ce que le texte dit » à l’Axe II « comment le texte le dit » : procédés d’écriture, champs lexicaux, registres et évolution du ton.
+
+## Question
+
+Quelle est la différence entre un commentaire composé et un résumé ?
+
+- [ ] Il n'y en a aucune.
+- [x] Le commentaire analyse comment le texte produit du sens ; le résumé reformule seulement son contenu.
+- [ ] Le résumé est plus long que le commentaire.
+- [ ] Le commentaire ne cite jamais le texte.
+
+> Commenter, c'est expliquer ce que dit le texte et surtout comment il le dit (procédés, effets).
+
+## Question
+
+Pourquoi faut-il lire le texte au moins deux fois ?
+
+- [ ] Pour l'apprendre par cœur.
+- [x] Une fois pour comprendre le sens, une fois pour repérer les procédés au crayon.
+- [ ] Pour gagner du temps.
+- [ ] Pour le recopier sur la copie.
+
+> La seconde lecture, crayon en main, permet de relever figures, champs lexicaux et changements de ton.
+
+## Question
+
+Qu'est-ce qu'un champ lexical ?
+
+- [ ] Un mot rare.
+- [x] L'ensemble des mots qui se rapportent à un même thème.
+- [ ] La liste des personnages.
+- [ ] Le titre du texte.
+
+> Repérer un champ lexical (de la nature, de la peur, de la famille…) permet de dégager le thème dominant.
+
+## Question
+
+Comment présenter correctement une citation dans un commentaire ?
+
+- [ ] Sans guillemets et sans explication.
+- [x] Entre guillemets, exacte, puis expliquée.
+- [ ] En la modifiant pour qu'elle soit plus courte.
+- [ ] En la plaçant uniquement en conclusion.
+
+> La citation est une preuve : elle doit être exacte et toujours suivie d'une analyse.
+
+## Question
+
+Que signifie « tonalité lyrique » ?
+
+- [x] L'expression des sentiments personnels de l'auteur ou du narrateur.
+- [ ] Un ton qui fait rire.
+- [ ] Un ton qui critique la société.
+- [ ] Un ton neutre et scientifique.
+
+> Le registre lyrique utilise souvent la première personne, les exclamations et un vocabulaire des émotions.
+
+## Question
+
+Quelle tonalité cherche à émouvoir le lecteur en suscitant la pitié ?
+
+- [ ] Comique
+- [x] Pathétique
+- [ ] Épique
+- [ ] Satirique
+
+> Le registre pathétique montre la souffrance pour toucher le lecteur.
+
+## Question
+
+Quelle tonalité se moque des défauts d'une personne ou de la société pour les critiquer ?
+
+- [ ] Lyrique
+- [ ] Tragique
+- [x] Satirique
+- [ ] Élégiaque
+
+> La satire critique en ridiculisant, souvent avec ironie et exagération.
+
+## Question
+
+Que doit contenir la contextualisation au début de l'introduction ?
+
+- [ ] Le plan détaillé.
+- [x] L'auteur, l'œuvre, l'époque et le sujet de l'extrait.
+- [ ] Une opinion personnelle sur l'auteur.
+- [ ] Toutes les citations du texte.
+
+> Situer le texte aide le correcteur à comprendre le cadre de l'analyse.
+
+## Question
+
+Dans « La ville dort sous la lune », quelle figure de style est employée ?
+
+- [ ] Une comparaison
+- [ ] Une hyperbole
+- [x] Une personnification
+- [ ] Une litote
+
+> La ville reçoit une action humaine (*dormir*) : c'est une personnification.
+
+## Question
+
+Qu'est-ce qu'un « mouvement » du texte ?
+
+- [ ] Un déplacement des personnages uniquement.
+- [x] Une étape du texte, une partie qui forme une unité de sens.
+- [ ] Le nombre de lignes.
+- [ ] La ponctuation.
+
+> Repérer les mouvements permet de comprendre la progression du texte.
+
+## Question
+
+Quelle erreur faut-il éviter dans la conclusion d'un commentaire ?
+
+- [ ] Faire un bilan des axes.
+- [ ] Répondre à la problématique.
+- [x] Ajouter une idée nouvelle jamais analysée.
+- [ ] Proposer une ouverture.
+
+> La conclusion rassemble ce qui a été démontré ; elle peut s'ouvrir sur une autre œuvre, mais sans nouvelle analyse.
+
+## Question
+
+Que signifie « analyser un procédé » ?
+
+- [ ] Le nommer seulement.
+- [ ] Le recopier.
+- [x] Le nommer, le citer, puis expliquer l'effet qu'il produit sur le lecteur.
+- [ ] Le souligner en rouge.
+
+> Exemple : « L'anaphore de "Femme nue" insiste sur l'admiration du poète pour la femme africaine. »

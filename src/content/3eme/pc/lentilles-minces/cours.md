@@ -42,8 +42,8 @@ Une image réelle est celle où les rayons **passent vraiment** (on peut la rece
 ## Foyers, distance focale et vergence
 
 :::definition Les foyers principaux
-- **F** est le foyer image : c'est l'image du point situé à l'infini. Pour une lentille convergente, F est **réel** (c'est là que convergent les rayons parallèles) ; pour une lentille divergente, F est **virtuel**.
-- **F'** est le foyer objet : il est placé de l'autre côté de O, à la même distance.
+- **F'** est le foyer image : c'est l'image d'un point situé à l'infini sur l'axe. Pour une lentille convergente, F' est **réel** (c'est là que convergent les rayons parallèles) ; pour une lentille divergente, F est **virtuel**.
+- **F** est le foyer objet : il est placé de l'autre côté de O, à la même distance.
 - On a $OF = OF' = f$, où $f$ est la **distance focale** (en mètres).
 :::
 
@@ -65,7 +65,7 @@ $$
 ## Construction des images
 
 :::methode Les trois rayons utiles
-1. Le rayon **parallèle à l'axe optique** ressort en passant par F (convergente) ou semble venir de F (divergente).
+1. Le rayon **parallèle à l'axe optique** ressort en passant par F' (convergente) ou semble venir de F' (divergente).
 2. Le rayon **passant par F** ressort **parallèle à l'axe**.
 3. Le rayon **passant par le centre optique O** continue **sans dévier**.
 
@@ -75,7 +75,7 @@ Le point d'intersection des rayons sortants donne l'image $A'B'$ ; s'il n'y a pa
 :::formule Cas d'une lentille convergente, objet réel
 | Position de l'objet | Position de l'image | Nature | Taille |
 | --- | --- | --- | --- |
-| Au-delà de $2F$ | Entre $F$ et $O$ | réelle, renversée | réduite |
+| Au-delà de $2F$ | Entre $F'$ et $2F'$ | réelle, renversée | réduite |
 | En $2F$ | En $2F$ (autre côté) | réelle, renversée | même taille |
 | Entre $F$ et $2F$ | Au-delà de $2F'$ | réelle, renversée | agrandie |
 | En $F$ | À l'infini | — | — |
@@ -154,7 +154,7 @@ L'œil est formé d'un système optique (cornée et cristallin) qui joue le rôl
 
 - Une lentille **convergente** est épaisse au centre, $f > 0$, $V > 0$ ; une **divergente** est mince au centre, $f < 0$, $V < 0$.
 - **Vergence** : $V = 1/f$, en dioptries.
-- Trois rayons de construction : parallèle → passe par F ; passe par F → sort parallèle ; passe par O → sans dévier.
+- Trois rayons de construction : parallèle → passe par F' ; passe par F → sort parallèle ; passe par O → sans dévier.
 - Convergente + objet réel au-delà de $2F$ : image réelle, renversée, réduite ; entre $F$ et $O$ : image virtuelle, droite, agrandie (loupe). Divergente : toujours virtuelle, droite, réduite.
 - Relation : $\dfrac{1}{f} = \dfrac{1}{OA} + \dfrac{1}{OA'}$, en mètres, avec le signe de $f$ et de $OA'$.
 - Myopie → lunette divergente ; hypermétropie et presbytie → lunette convergente.

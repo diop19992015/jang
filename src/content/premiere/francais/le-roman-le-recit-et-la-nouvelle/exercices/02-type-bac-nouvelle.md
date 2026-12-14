@@ -39,7 +39,7 @@ Texte : extrait d’une nouvelle (sujet type, séries L, S1 à S5).
 *« Plus tard, elle comprendrait… »* est une **prolepse** (ou annonce) : le narrateur saute en avant dans le temps et annonce un événement futur. Elle crée un **suspense** et une ironie dramatique : le lecteur sait qu’Aïcha comprendra, mais ignore ce qu’elle comprendra.
 
 **3. (1,5 pt)**
-Le narrateur est **hétérodiagétique** et le point de vue est **limité** : tout est vu à travers Aïcha. Indices : (a) on ne connaît que ses réactions (*« ne répondit rien »*), aucune pensée de la mère n’est rapportée ; (b) la prolepse elle-même est formulée depuis l’avenir d’Aïcha (*« elle comprenderait »*).
+Le narrateur est **hétérodiégétique** et le point de vue est **limité** : tout est vu à travers Aïcha. Indices : (a) on ne connaît que ses réactions (*« ne répondit rien »*), aucune pensée de la mère n’est rapportée ; (b) la prolepse elle-même est formulée depuis l’avenir d’Aïcha (*« elle comprenderait »*).
 
 **4. (1,5 pt)**
 La focalisation limitée crée une **complicité** avec Aïcha : le lecteur reste avec elle dans le silence, sans explication extérieure. Elle produit aussi un **effet de manque** : puisque le narrateur ne dit pas ce que pense la mère, le silence devient le sujet même du récit — c’est le deuil qu’on ne peut pas dire.

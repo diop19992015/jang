@@ -80,13 +80,9 @@ export function SubjectView({
               <p className="text-[0.7rem] font-semibold uppercase tracking-[0.16em] text-ink-muted">
                 {fr.matiere.progression}
               </p>
-              <p className="font-display text-lg font-semibold text-ink">{valeur} %</p>
+              <p className="font-display text-lg font-black text-ink">{valeur} %</p>
             </div>
             <ProgressBar className="mt-2" value={valeur} label={meta.label} />
-          </div>
-          <div className="flex items-center gap-2">
-            <span className="badge">{fr.matiere.chapitresCount.replace("{n}", String(chapitres.length))}</span>
-            <span className="badge">{chapitres.reduce((total, item) => total + item.exerciceCount, 0)} {fr.commun.exercices}</span>
           </div>
         </div>
       </GlassCard>
@@ -120,13 +116,13 @@ export function SubjectView({
             const visite = progress.visites[chapitre.id];
             return (
               <li key={chapitre.id}>
-                <GlassCard className="group p-4 sm:p-5" spotlight>
+                <GlassCard className="fiche-matiere group p-4 sm:p-5" spotlight>
                   <div className="flex items-start gap-3.5">
                     <span
                       className={cn(
-                        "mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border font-mono text-[0.76rem]",
+                        "mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-full border font-mono text-[0.76rem]",
                         statut === "maitrise"
-                          ? "border-emerald-400/40 bg-emerald-400/10 text-emerald-300"
+                          ? "bord-menthe bg-[var(--ia-menthe-soft)] text-[var(--ia-menthe-fort)]"
                           : statut === "en-cours"
                             ? "border-[var(--border-accent)] bg-[var(--accent-soft)] text-[var(--accent)]"
                             : "border-line bg-[var(--surface)] text-ink-muted",
@@ -169,10 +165,6 @@ export function SubjectView({
                             {fr.chapitre.cours}
                           </span>
                         )}
-                        <span className="inline-flex items-center gap-1">
-                          <ListChecks size={11} aria-hidden="true" />
-                          {fr.chapitre.exercicesCount.replace("{n}", String(chapitre.exerciceCount))}
-                        </span>
                         {visite && (
                           <span className="inline-flex items-center gap-1 text-[var(--accent)]">
                             {fr.actions.reprendre}

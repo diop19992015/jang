@@ -5,7 +5,7 @@
 | --- | --- | --- |
 | 1869 | Ouverture du **canal de Suez** | La route de l’Inde se raccourcit : elle se dispute |
 | 1880-1884 | Course aux colonies | Chaque puissance signe des traités et envoie des missions |
-| **13 février 1884 – 26 février 1885** | **Congrès de Berlin** | Règles du partage de l’Afrique |
+| **15 novembre 1884 – 26 février 1885** | **Congrès de Berlin** | Règles du partage de l’Afrique |
 | 1885 | Création de l’**État indépendant du Congo** | Léopold II est reconnu à Berlin |
 | 1895 | Création de l’**AOF** | Fédération française de huit colonies |
 | 1898 | **Crise de Fachoda** | France vs Grande-Bretagne sur le Nil |

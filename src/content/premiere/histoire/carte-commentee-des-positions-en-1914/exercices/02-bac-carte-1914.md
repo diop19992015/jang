@@ -15,7 +15,7 @@ indices:
 **Document : carte** « L’Afrique au 1er janvier 1914 » (échelle 1/30 000 000).
 
 Légende de la carte :
-- **France** (rouge) : AOF (Sénégal, Mauritanie, Guinée, Côte d’Ivoire, Dahomey, Soudan, Haute-Volta, Niger), AEF, Madagascar, Tunisie, Djibouti ;
+- **France** (rouge) : AOF (Sénégal, Mauritanie, Guinée, Côte d’Ivoire, Dahomey, Haut-Sénégal-et-Niger, territoire militaire du Niger), AEF, Madagascar, Tunisie, Djibouti ;
 - **Grande-Bretagne** (bleu) : Égypte, Soudan, Kenya, Ouganda, Nigeria, Gold Coast, Rhodésie, Afrique du Sud ;
 - **Allemagne** (vert) : Tanzanie, Namibie, Cameroun, Togo ;
 - **Belgique** (jaune) : Congo ;

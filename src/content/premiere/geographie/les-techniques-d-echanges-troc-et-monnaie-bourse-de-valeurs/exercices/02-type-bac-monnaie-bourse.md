@@ -20,11 +20,11 @@ indices:
 | Valeur | Cours (FCFA) | Variation annuelle |
 | --- | --- | --- |
 | Sonatel (Orange Sénégal) | 20 000 | + 4,2 % |
-| Port Autonome de Dakar | 9 500 | − 1,1 % |
-| Ciments du Sahel | 7 200 | + 2,3 % |
+| BOA Sénégal | 5 000 | − 1,1 % |
+| TotalEnergies Marketing Sénégal | 2 300 | + 2,3 % |
 | Indice BRVM Composite | 230 | + 3,0 % |
 
-**Document C.** « La zone franc regroupe huit pays utilisant le franc CFA, monnaie arrimée à l’euro et gérée par la BCEAO ; la convertibilité est garantie, ce qui assure la stabilité des prix. » (d’après la BCEAO)
+**Document C.** « L’UEMOA regroupe huit pays utilisant le franc CFA, monnaie arrimée à l’euro et gérée par la BCEAO ; la convertibilité est garantie, ce qui assure la stabilité des prix. » (d’après la BCEAO)
 
 **Partie A. Étude des documents A et C** (8 points)
 1. Identifiez les trois fonctions de la monnaie citées au document A. (3 pts)
@@ -60,11 +60,11 @@ L’**action** est un titre de **propriété** : en achetant une action de Sonat
 
 **5. Interprétation des variations (3 pts).**
 
-L’indice BRVM Composite progresse de **+ 3,0 %** en 2023 : le marché dans son global a **monté**, signe de **confiance** des investisseurs envers les entreprises de l’UEMOA. **Sonatel** (+ 4,2 %) et **Ciments du Sahel** (+ 2,3 %) surperforment, tandis que le **Port Autonome de Dakar** recule (− 1,1 %), ce qui peut s’expliquer par une baisse du trafic ou une dépense d’investissement lourde. La hausse de l’indice montre que la bourse est un **baromètre** de l’économie, pas un simple jeu de spéculation.
+L’indice BRVM Composite progresse de **+ 3,0 %** en 2023 : le marché dans son global a **monté**, signe de **confiance** des investisseurs envers les entreprises de l’UEMOA. **Sonatel** (+ 4,2 %) et **TotalEnergies Marketing Sénégal** (+ 2,3 %) progressent, tandis que **BOA Sénégal** recule (− 1,1 %), ce qui peut s’expliquer par des résultats décevants ou une nouvelle propre à cette banque. La hausse de l’indice montre que la bourse est un **baromètre** de l’économie, pas un simple jeu de spéculation.
 
 **6. Synthèse (6 pts).**
 
-Les techniques d’échange ont profondément modernisé l’économie sénégalaise. D’abord, la **monnaie** a supprimé les contraintes du **troc** : le **franc CFA**, arrimé à l’euro et géré par la **BCEAO**, offre une stabilité qui rassure les épargnants et les investisseurs étrangers, condition des échanges. Ensuite, les **instruments de paiement** ont évolué : espèces, chèque, carte, puis le **mobile money** (Orange, Wave), qui permet de payer et transférer de l’argent **sans compte bancaire** — un basculement décisif dans un pays où une grande partie de la population n’était pas bancarisée. Enfin, la **BRVM** (Abidjan, 1998) offre une place boursière régionale où sont cotées les grandes entreprises sénégalaises : **Sonatel**, **Port Autonome de Dakar**, **SONES**, **Ciments du Sahel**. Acheter une action, c’est financer directement l’investissement de ces sociétés (extension du réseau, modernisation du port), donc créer des emplois et des infrastructures. Ainsi, du troc à la bourse, l’économie sénégalaise s’est dotée d’outils performants : la monnaie stabilise, le mobile finance, la bourse investit.
+Les techniques d’échange ont profondément modernisé l’économie sénégalaise. D’abord, la **monnaie** a supprimé les contraintes du **troc** : le **franc CFA**, arrimé à l’euro et géré par la **BCEAO**, offre une stabilité qui rassure les épargnants et les investisseurs étrangers, condition des échanges. Ensuite, les **instruments de paiement** ont évolué : espèces, chèque, carte, puis le **mobile money** (Orange, Wave), qui permet de payer et transférer de l’argent **sans compte bancaire** — un basculement décisif dans un pays où une grande partie de la population n’était pas bancarisée. Enfin, la **BRVM** (Abidjan, ouverte en 1998) offre une place boursière régionale où sont cotées des entreprises sénégalaises : **Sonatel**, **TotalEnergies Marketing Sénégal**, **BOA Sénégal**. Acheter une action, c’est financer directement l’investissement de ces sociétés (extension du réseau, modernisation du port), donc créer des emplois et des infrastructures. Ainsi, du troc à la bourse, l’économie sénégalaise s’est dotée d’outils performants : la monnaie stabilise, le mobile finance, la bourse investit.
 
 :::erreur Les erreurs qui coûtent des points
 1. Confondre **action** (propriété, dividendes) et **obligation** (dette, intérêt).

@@ -24,7 +24,7 @@ indices:
 | Montagne | > 1 000 m | Everest (8 849 m) |
 | Dépression | < 0 m | Caspie (−28 m) |
 
-**Document C.** Carte du Sénégal : plateaux du Fouta Djallon (1 538 m), plaines de Casamance et des Niayes, fleuves et barrages.
+**Document C.** Carte du Sénégal et de ses voisins : Fouta-Djalon guinéen (1 538 m), collines de Kédougou (≈ 600 m), plaines de Casamance et des Niayes, fleuves et barrages.
 
 **Partie A. Étude du document A** (6 points)
 1. Identifiez la nature du document A et son système de lecture. (2 pts)
@@ -61,15 +61,15 @@ Ces bandes correspondent aux **frontières de plaques** : l’Himalaya naît de 
 
 **5. Le relief du Sénégal (3 pts).**
 
-Le Sénégal alterne **plateaux** et **plaines**. Au nord-ouest, les **plateaux** du **Fouta Djallon** et du Boundou, sur socle ancien, s’élèvent jusqu’à **1 538 m** ; au sud et sur le littoral, les **plaines basses** (Casamance, Niayes) se situent sous 50 m, avec des dépressions et marécages au delta. Entre les deux, les bassins fluviaux de la vallée du fleuve forment des plaines agricoles. Le pays n’a donc ni haute montagne ni volcans.
+Le Sénégal alterne **bas plateaux** et **plaines**. Au sud-est, les collines de Kédougou, sur socle ancien, atteignent environ **600 m** (contreforts du **Fouta-Djalon** guinéen) ; à l’est et au centre s’étendent les bas plateaux du Boundou et du Ferlo ; au sud et sur le littoral, les **plaines basses** (Casamance, Niayes) se situent sous 50 m, avec des dépressions et marécages au delta. Entre les deux, les bassins fluviaux de la vallée du fleuve forment des plaines agricoles. Le pays n’a donc ni haute montagne ni volcans.
 
 **6. Le « château d’eau » (3 pts).**
 
-Le Fouta Djallon est appelé château d’eau parce que ses **plateaux élevés** captent les pluies de l’**hivernage** grâce à leur altitude et à leur position face aux vents humides ; les eaux s’infilrent dans les roches fissurées puis ressortent en **sources**, alimentant les fleuves **Sénégal**, **Gambie** et **Casamance** tout au long de l’année. Ce régime régulier permet de remplir les **barrages** (Manantali, Kaolack) et de garantir l’eau potable, l’irrigation et l’hydroélectricité — d’où l’importance stratégique du relief pour tout l’Ouest africain (**CEDEAO**).
+Le Fouta-Djalon, en Guinée, est appelé château d’eau parce que ses **plateaux élevés** captent les pluies de l’**hivernage** grâce à leur altitude et à leur position face aux vents humides ; les eaux s’infilrent dans les roches fissurées puis ressortent en **sources**, alimentant les fleuves **Sénégal** et **Gambie** tout au long de l’année. Ce régime régulier permet de remplir les **barrages** (Manantali, au Mali) et de garantir l’eau potable, l’irrigation et l’hydroélectricité — d’où l’importance stratégique du relief pour tout l’Ouest africain (**CEDEAO**).
 
 **7. Synthèse (6 pts).**
 
-Le relief commande les activités humaines au Sénégal. **Sur les plateaux** du Fouta Djallon et du Boundou (200-1 538 m), le socle ancien et les pentes modérées orientent l’**élevage** (bovins, ovins) et la culture de l’**arachide** et du mil ; ces hauteurs captent aussi l’eau : elles alimentent les fleuves et les **barrages**, pilier de l’irrigation et de l’**hydroélectricité**. **Dans les plaines** de Casamance et des Niayes (< 50 m), les sols fins et humides permettent la **riziculture**, le **maraîchage** (marchés de Dakar) et les mangroves, riches en poissons ; le littoral accueille **plages, ports et tourisme** (Saly). **Enfin**, les dépressions et les zones sableuses du Ferlo imposent l’élevage nomade et la lutte contre les **dunes**. Ainsi, du plateau à la plaine, le relief détermine la production, l’eau, les transports et l’installation des populations : lire une carte d’altitude, c’est déjà comprendre l’économie du pays.
+Le relief commande les activités humaines au Sénégal. **Sur les bas plateaux** du Boundou et du Ferlo, les sols sableux et les pentes faibles orientent l’**élevage** (bovins, ovins) et la culture de l’**arachide** et du mil ; plus au sud, le **Fouta-Djalon** guinéen capte l’eau qui alimente les fleuves et les **barrages**, pilier de l’irrigation et de l’**hydroélectricité**. **Dans les plaines** de Casamance et des Niayes (< 50 m), les sols fins et humides permettent la **riziculture**, le **maraîchage** (marchés de Dakar) et les mangroves, riches en poissons ; le littoral accueille **plages, ports et tourisme** (Saly). **Enfin**, les dépressions et les zones sableuses du Ferlo imposent l’élevage nomade et la lutte contre les **dunes**. Ainsi, du plateau à la plaine, le relief détermine la production, l’eau, les transports et l’installation des populations : lire une carte d’altitude, c’est déjà comprendre l’économie du pays.
 
 :::erreur Les erreurs qui coûtent des points
 1. Commencer un commentaire **sans la légende ni le titre**.

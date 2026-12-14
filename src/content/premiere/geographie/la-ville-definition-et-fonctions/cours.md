@@ -29,7 +29,7 @@ Espace où se concentrent une **population nombreuse**, des **activités non agr
 | **Activités** | majorité non agricole | commerces, usines, administrations |
 | **Fonctions** | centre de commandement | préfecture, évêché, université |
 | **Densité** | habitat serré, immeubles | centre-ville de Dakar |
-| **Centralité** | rayonnement sur un arrière-pays | Thiès pour les Terres Neuves |
+| **Centralité** | rayonnement sur un arrière-pays | Kaolack pour le bassin arachidier |
 
 :::
 

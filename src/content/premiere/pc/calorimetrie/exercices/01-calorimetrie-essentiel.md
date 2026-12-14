@@ -10,13 +10,13 @@ indices:
 
 ## Énoncé
 
-On prend $c_{\text{eau}} = 4180\ \mathrm{J \cdot kg^{-1} \cdot K^{-1}}$, $c_{\text{cuivre}} = 385\ \mathrm{J \cdot kg^{-1} \cdot K^{-1}}$, $c_{\text{aluminium}} = 900\ \mathrm{J \cdot kg^{-1} \cdot K^{-1}}$. Toutes les températures sont en $\degreeC$.
+On prend $c_{\text{eau}} = 4180\ \mathrm{J \cdot kg^{-1} \cdot K^{-1}}$, $c_{\text{cuivre}} = 385\ \mathrm{J \cdot kg^{-1} \cdot K^{-1}}$, $c_{\text{aluminium}} = 900\ \mathrm{J \cdot kg^{-1} \cdot K^{-1}}$. Toutes les températures sont en ${}^{\circ}\mathrm{C}$.
 
-1. Calculer la chaleur nécessaire pour échauffer $1{,}5\ \mathrm{kg}$ d’eau de $15\ \degreeC$ à $75\ \degreeC$.
-2. Calculer la chaleur cédée par $0{,}20\ \mathrm{kg}$ de cuivre qui refroidit de $90\ \degreeC$ à $30\ \degreeC$ (donner le signe).
-3. On plonge une pièce d’aluminium de $0{,}50\ \mathrm{kg}$ à $200\ \degreeC$ dans $2{,}0\ \mathrm{kg}$ d’eau à $20\ \degreeC$ (calorimètre négligé). Calculer la température finale $T_f$ du mélange.
-4. Calculer la chaleur nécessaire pour faire fondre $0{,}40\ \mathrm{kg}$ de glace à $0\ \degreeC$ ($L_f = 3{,}34 \times 10^{6}\ \mathrm{J \cdot kg^{-1}}$).
-5. Calculer la chaleur nécessaire pour vaporiser $0{,}15\ \mathrm{kg}$ d’eau à $100\ \degreeC$ ($L_v = 2{,}26 \times 10^{6}\ \mathrm{J \cdot kg^{-1}}$).
+1. Calculer la chaleur nécessaire pour échauffer $1{,}5\ \mathrm{kg}$ d’eau de $15\ {}^{\circ}\mathrm{C}$ à $75\ {}^{\circ}\mathrm{C}$.
+2. Calculer la chaleur cédée par $0{,}20\ \mathrm{kg}$ de cuivre qui refroidit de $90\ {}^{\circ}\mathrm{C}$ à $30\ {}^{\circ}\mathrm{C}$ (donner le signe).
+3. On plonge une pièce d’aluminium de $0{,}50\ \mathrm{kg}$ à $200\ {}^{\circ}\mathrm{C}$ dans $2{,}0\ \mathrm{kg}$ d’eau à $20\ {}^{\circ}\mathrm{C}$ (calorimètre négligé). Calculer la température finale $T_f$ du mélange.
+4. Calculer la chaleur nécessaire pour faire fondre $0{,}40\ \mathrm{kg}$ de glace à $0\ {}^{\circ}\mathrm{C}$ ($L_f = 3{,}34 \times 10^{5}\ \mathrm{J \cdot kg^{-1}}$).
+5. Calculer la chaleur nécessaire pour vaporiser $0{,}15\ \mathrm{kg}$ d’eau à $100\ {}^{\circ}\mathrm{C}$ ($L_v = 2{,}26 \times 10^{6}\ \mathrm{J \cdot kg^{-1}}$).
 6. Combien de temps faut-il à un chauffe-eau de $1000\ \mathrm{W}$ pour fournir la chaleur de la question 1 ?
 7. Convertir le résultat de la question 1 en $\mathrm{kWh}$ ($1\ \mathrm{kWh} = 3{,}6 \times 10^{6}\ \mathrm{J}$).
 
@@ -57,7 +57,7 @@ $$
 $$
 
 $$
-8810\,T_f = 257\,200 \Rightarrow T_f = \frac{257\,200}{8810} \approx 29{,}2\ \degreeC
+8810\,T_f = 257\,200 \Rightarrow T_f = \frac{257\,200}{8810} \approx 29{,}2\ {}^{\circ}\mathrm{C}
 $$
 
 $20 < 29{,}2 < 200$ : résultat plausible ✓ (l’eau, très énergivore, a à peine chauffé).
@@ -65,7 +65,7 @@ $20 < 29{,}2 < 200$ : résultat plausible ✓ (l’eau, très énergivore, a à 
 **4. Fonte de la glace.**
 
 $$
-Q = m L_f = 0{,}40 \times 3{,}34 \times 10^{6} = 1{,}336 \times 10^{6}\ \mathrm{J}
+Q = m L_f = 0{,}40 \times 3{,}34 \times 10^{5} = 1{,}336 \times 10^{5}\ \mathrm{J}
 $$
 
 **5. Vaporisation de l’eau.**

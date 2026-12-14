@@ -64,8 +64,8 @@ Plus l’acide est fort, plus sa base conjuguée est **faible** (inerte vis-à-v
 | Dosage | $pH_{\text{éq}}$ | Indicateur |
 | --- | --- | --- |
 | acide fort / base forte | 7 | bleu de bromothymol |
-| acide fort / base faible | < 7 | orange / rouge de méthyle |
-| acide faible / base forte | > 7 | phénolphtaléin |
+| acide fort / base faible | < 7 | hélianthine / rouge de méthyle |
+| acide faible / base forte | > 7 | phénolphtaléine |
 :::
 
 ## Méthode express

@@ -4,7 +4,7 @@ difficulte: 1
 type: entrainement
 indices:
   - Relie chaque couleur à un ion : Cu²+ bleu (solution), Fe³+ jaune, Fe(OH)₃ brun-rouge, Cu(OH)₂ bleu.
-  - Flamme : Na⁺ jaune intense, K⁺ violet (verre bleu), Ca²⁺ rouge-orchidée, Cu²⁺ vert-bleu.
+  - Flamme : Na⁺ jaune intense, K⁺ violet (verre bleu), Ca²⁺ rouge brique, Cu²⁺ vert-bleu.
   - Une précipitation produit un solide (s) : écris l’équation avec les états (aq) et (s).
 ---
 
@@ -52,7 +52,7 @@ Certains ions, projetés dans une flamme chaude, **émettent une lumière d’un
 
 **5. Couleurs attendues.**
 
-(a) $\mathrm{Na^+}$ : **jaune intense** ; (b) $\mathrm{K^+}$ : **violet** ; (c) $\mathrm{Ca^{2+}}$ : **rouge-orchidée** ; (d) $\mathrm{Cu^{2+}}$ : **vert-bleu**.
+(a) $\mathrm{Na^+}$ : **jaune intense** ; (b) $\mathrm{K^+}$ : **violet** ; (c) $\mathrm{Ca^{2+}}$ : **rouge brique** ; (d) $\mathrm{Cu^{2+}}$ : **vert-bleu**.
 
 **6. Nettoyage du fil et verre bleu.**
 

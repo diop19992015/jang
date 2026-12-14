@@ -35,7 +35,7 @@ indices:
 - Objection à traiter : si la raison suffit, pourquoi des mathématiciens se trompent-ils sur le réel ? Parce qu’elle doit être **appliquée** — d’où le dépassement.
 
 **III. En réalité, la science organise expérience et raison dans un travail critique (4 pt).**
-- **Bachelard** : elle commence par une **rupture** avec l’opinion — « le premier acte de l’esprit scientifique est de rompre avec l’opinion » : ni sens ni raison seuls, mais examen.
+- **Bachelard** : elle commence par une **rupture** avec l’opinion — « on ne peut rien fonder sur l’opinion : il faut d’abord la détruire » : ni sens ni raison seuls, mais examen.
 - **Popper** : la science procède par **hypothèses réfutables** (falsifiabilité) : l’expérience ne confirme pas, elle **infirme** — elle est le juge, pas le berceau.
 - **Kuhn** : elle progrèse par **paradigmes** — l’expérience est toujours lue dans un cadre théorique qui se révolutionne.
 - Conclusion : l’expérience **ouvre** la science, la raison la **construit**, la critique la **garde vivante** — la vérité scientifique est un **processus**, pas un amas de faits.

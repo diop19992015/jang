@@ -67,6 +67,15 @@ test("AI_PROVIDER=gemini avec une clé sélectionne Gemini", () => {
   assert.equal(provider.id, "gemini");
 });
 
+test("le client Gemini est réutilisé d'une requête à l'autre", () => {
+  const env = {
+    NODE_ENV: "test",
+    GEMINI_API_KEY: "clé-de-test",
+    GEMINI_MODEL: "gemini-test",
+  } as NodeJS.ProcessEnv;
+  assert.equal(resolveProvider("gemini", env), resolveProvider("gemini", env));
+});
+
 test("une valeur de fournisseur inconnue retombe sur la démonstration", () => {
   const provider = resolveProvider("openai", {
     NODE_ENV: "test",

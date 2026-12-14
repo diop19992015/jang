@@ -45,4 +45,136 @@ Comment équilibre-t-on la charge de la demi-équation $\mathrm{MnO_4^- \rightar
 - [ ] En ajoutant $5\ \mathrm{H^+}$ côté réactif
 - [ ] Aucun électron n’est nécessaire
 
-> Après équilibrage des atomes : $\mathrm{MnO_4^- + 8\\ H^+ \rightarrow Mn^{2+} + 4\\ H_2O}$. Charge à gauche : $-1 + 8 = +7$ ; à droite : $+2$ → il manque $5\ \mathrm{e^-}$ **à gauche** (côté le plus positif) pour obtenir $+2$ des deux côtés : réduction de Mn(+7) à Mn(+2).
+> Après équilibrage des atomes : $\mathrm{MnO_4^- + 8\ H^+ \rightarrow Mn^{2+} + 4\ H_2O}$. Charge à gauche : $-1 + 8 = +7$ ; à droite : $+2$ → il manque $5\ \mathrm{e^-}$ **à gauche** (côté le plus positif) pour obtenir $+2$ des deux côtés : réduction de Mn(+7) à Mn(+2).
+
+## Question
+
+Qu'est-ce qu'une réduction ?
+
+- [ ] Une perte d'électrons
+- [x] Un gain d'électrons
+- [ ] Une perte de protons
+- [ ] Une combustion
+
+> L'oxydant capte les électrons : il est réduit.
+
+## Question
+
+Qu'appelle-t-on un oxydant ?
+
+- [ ] Une espèce qui cède des électrons
+- [x] Une espèce capable de capter des électrons
+- [ ] Une espèce qui contient forcément de l'oxygène
+- [ ] Un métal
+
+> Le réducteur, lui, cède des électrons.
+
+## Question
+
+Dans $\mathrm{Zn + Cu^{2+} \rightarrow Zn^{2+} + Cu}$, quelle espèce est réduite ?
+
+- [ ] $\mathrm{Zn}$
+- [x] $\mathrm{Cu^{2+}}$
+- [ ] $\mathrm{Zn^{2+}}$
+- [ ] $\mathrm{Cu}$
+
+> $\mathrm{Cu^{2+}}$ gagne 2 électrons et devient $\mathrm{Cu}$.
+
+## Question
+
+Dans le couple $\mathrm{Fe^{3+}/Fe^{2+}}$, quel est l'oxydant ?
+
+- [ ] $\mathrm{Fe^{2+}}$
+- [x] $\mathrm{Fe^{3+}}$
+- [ ] $\mathrm{Fe}$
+- [ ] Les électrons
+
+> On écrit toujours le couple sous la forme Ox/Red.
+
+## Question
+
+Quelle est la demi-équation du couple $\mathrm{Cu^{2+}/Cu}$ ?
+
+- [ ] $\mathrm{Cu^{2+} + e^- \rightleftharpoons Cu}$
+- [x] $\mathrm{Cu^{2+} + 2\ e^- \rightleftharpoons Cu}$
+- [ ] $\mathrm{Cu + 2\ e^- \rightleftharpoons Cu^{2+}}$
+- [ ] $\mathrm{Cu^{2+} \rightleftharpoons Cu + 2\ e^-}$
+
+> Les charges doivent être égales des deux côtés.
+
+## Question
+
+Quel est le réducteur conjugué du dichlore $\mathrm{Cl_2}$ ?
+
+- [ ] $\mathrm{Cl^+}$
+- [x] $\mathrm{Cl^-}$
+- [ ] $\mathrm{HCl}$
+- [ ] $\mathrm{Cl}$
+
+> $\mathrm{Cl_2 + 2\ e^- \rightleftharpoons 2\ Cl^-}$.
+
+## Question
+
+Quel est le réducteur du couple $\mathrm{MnO_4^-/Mn^{2+}}$ ?
+
+- [ ] $\mathrm{MnO_4^-}$
+- [x] $\mathrm{Mn^{2+}}$
+- [ ] $\mathrm{H^+}$
+- [ ] $\mathrm{H_2O}$
+
+> L'oxydant est écrit en premier.
+
+## Question
+
+On plonge une lame de zinc dans une solution bleue de sulfate de cuivre. Qu'observe-t-on au bout d'un moment ?
+
+- [ ] La lame se recouvre d'un dépôt blanc et la solution devient plus bleue
+- [x] Un dépôt rouge de cuivre se forme sur la lame et la solution se décolore
+- [ ] Rien ne se passe
+- [ ] Un gaz se dégage et la solution devient jaune
+
+> Les ions $\mathrm{Cu^{2+}}$ (bleus) sont réduits en cuivre métallique.
+
+## Question
+
+Équilibrer : $\mathrm{x\ Ag^+ + Cu \rightarrow x\ Ag + Cu^{2+}}$. Que vaut $x$ ?
+
+- [ ] 1
+- [x] 2
+- [ ] 3
+- [ ] 4
+
+> Le cuivre cède 2 électrons, chaque ion argent en capte 1.
+
+## Question
+
+Quel précipité les ions $\mathrm{Cu^{2+}}$ donnent-ils avec la soude ?
+
+- [ ] Un précipité blanc
+- [x] Un précipité bleu
+- [ ] Un précipité rouille
+- [ ] Un précipité vert
+
+> C'est l'hydroxyde de cuivre(II) $\mathrm{Cu(OH)_2}$.
+
+## Question
+
+Quel précipité les ions $\mathrm{Fe^{2+}}$ donnent-ils avec la soude ?
+
+- [ ] Rouille
+- [x] Vert
+- [ ] Bleu
+- [ ] Blanc qui reste blanc
+
+> Les ions $\mathrm{Fe^{3+}}$ donnent un précipité couleur rouille.
+
+## Question
+
+Dans une équation-bilan d'oxydoréduction, que deviennent les électrons ?
+
+- [ ] Ils apparaissent du côté des produits
+- [x] Ils n'apparaissent pas : ceux cédés par le réducteur sont tous captés par l'oxydant
+- [ ] Ils apparaissent du côté des réactifs
+- [ ] Ils sont remplacés par des protons
+
+> On multiplie les demi-équations pour égaliser le nombre d'électrons.

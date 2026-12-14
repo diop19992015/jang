@@ -13,7 +13,7 @@ indices:
 On donne la réaction :
 
 $$
-\mathrm{Zn + 2\\ H^+ \rightarrow Zn^{2+} + H_2}
+\mathrm{Zn + 2\ H^+ \rightarrow Zn^{2+} + H_2}
 $$
 
 1. Définir oxydation et réduction au sens électronique.
@@ -39,7 +39,7 @@ Dans $\mathrm{Zn}$ (état libre) : degré $= 0$. Dans $\mathrm{Zn^{2+}}$ : degr�
 **3. Demi-équation d’oxydation du zinc.**
 
 $$
-\mathrm{Zn \rightarrow Zn^{2+} + 2\\ e^-}
+\mathrm{Zn \rightarrow Zn^{2+} + 2\ e^-}
 $$
 
 Les électrons sont du côté **produit** (perte) : charge $0 = +2 - 2$ ✓.
@@ -47,7 +47,7 @@ Les électrons sont du côté **produit** (perte) : charge $0 = +2 - 2$ ✓.
 **4. Demi-équation de réduction de $\mathrm{H^+}$.**
 
 $$
-\mathrm{2\\ H^+ + 2\\ e^- \rightarrow H_2}
+\mathrm{2\ H^+ + 2\ e^- \rightarrow H_2}
 $$
 
 Les ions hydrogène (degré $+1$) gagnent $2\ \mathrm{e^-}$ pour former $\mathrm{H_2}$ (degré 0) : réduction. Les électrons sont à gauche (gain).
@@ -60,7 +60,7 @@ Les ions hydrogène (degré $+1$) gagnent $2\ \mathrm{e^-}$ pour former $\mathrm
 **6. Couple $\mathrm{Zn^{2+}/Zn}$.**
 
 $$
-\mathrm{Zn^{2+} + 2\\ e^- \rightleftharpoons Zn}
+\mathrm{Zn^{2+} + 2\ e^- \rightleftharpoons Zn}
 $$
 
 Forme réduction : l’oxydant $\mathrm{Zn^{2+}}$ capte deux électrons pour donner le métal $\mathrm{Zn}$.
@@ -84,19 +84,19 @@ $$
 Étape 2 — Oxygènes (4 O à gauche) : ajouter $4\ \mathrm{H_2O}$ à droite :
 
 $$
-\mathrm{MnO_4^- \rightarrow Mn^{2+} + 4\\ H_2O}
+\mathrm{MnO_4^- \rightarrow Mn^{2+} + 4\ H_2O}
 $$
 
 Étape 3 — Hydrogènes (8 H à droite) : ajouter $8\ \mathrm{H^+}$ à gauche :
 
 $$
-\mathrm{MnO_4^- + 8\\ H^+ \rightarrow Mn^{2+} + 4\\ H_2O}
+\mathrm{MnO_4^- + 8\ H^+ \rightarrow Mn^{2+} + 4\ H_2O}
 $$
 
 Étape 4 — Charge : à gauche $-1 + 8 = +7$ ; à droite $+2$ → ajouter $5\ \mathrm{e^-}$ à gauche :
 
 $$
-\mathrm{MnO_4^- + 8\\ H^+ + 5\\ e^- \rightarrow Mn^{2+} + 4\\ H_2O}
+\mathrm{MnO_4^- + 8\ H^+ + 5\ e^- \rightarrow Mn^{2+} + 4\ H_2O}
 $$
 
 Vérification : charge $-1 + 8 - 5 = +2 = +2$ ✓ ; 1 Mn, 4 O, 8 H ✓. C’est une **réduction** (Mn de +7 à +2).

@@ -3,7 +3,7 @@
 :::formule Chronologie
 | Période | Courant | Repères |
 | --- | --- | --- |
-| 1600-1650 | **Baroque** | Saint-Amant, Concini, Théophile |
+| 1600-1650 | **Baroque** | Saint-Amant, Théophile de Viau, Sponde |
 | 1636-1687 | **Classicisme** | Corneille, Racine, Molière, Boileau |
 | 1580-1650 | chevauchement | Corneille jeune, Cyrano |
 :::

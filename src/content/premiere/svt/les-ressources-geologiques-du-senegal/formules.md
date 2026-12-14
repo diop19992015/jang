@@ -55,7 +55,7 @@ Les calcaires coralliens et coquilliers de la presqu’île sont à la base des 
 :::formule Les minerais du Sénégal
 | Minerai | Gisement | Élément utile | Devenir |
 | --- | --- | --- | --- |
-| Phosphates | Taïba, Lam-Lhim, Matam | phosphore (P) | **engrais**, export |
+| Phosphates | Taïba, Lam-Lam, Matam | phosphore (P) | **engrais**, export |
 | Or | Kédougou, Saraya (région de l’est) | Au | réserve de valeur |
 | Fer | Namadioune, Saldé | Fe | acier |
 | Manganèse | Djbel Mabo | Mn | alliages, batteries |

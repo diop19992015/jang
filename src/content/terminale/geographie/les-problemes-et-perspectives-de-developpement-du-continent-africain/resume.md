@@ -13,7 +13,7 @@ demo: false
 - Superficie : **30 millions de km²** (2e continent) ; population : **1,4 milliard**, la plus jeune du monde.
 - PIB : environ **3 % du PIB mondial** ; PIB/habitant moyen : environ **2 000 $**.
 - Environ **60 % des pauvres du monde** vivent en Afrique.
-- **30 % des réserves mondiales de minerais**, 15 % du pétrole, la plus vaste terre arable du monde.
+- **30 % des réserves mondiales de minerais**, environ 7 % des réserves de pétrole, 60 % des terres arables encore non cultivées du monde.
 :::
 
 :::formule Les problèmes (les huit freins)
@@ -35,18 +35,18 @@ demo: false
 | Ressources | cobalt (RDC), pétrole (Nigeria, Angola) |
 | Jeunesse | dividende démographique |
 | Croissance | Sénégal, Côte d’Ivoire, Éthiopie : plus de 5 %/an |
-| Intégration | CEDEAO (400 M d’habitants), UA, ZLECAf |
+| Intégration | CEDEAO (350 M d’habitants), UA, ZLECAf |
 | Numérique | Kenya : M-Pesa, « Silicon Savannah » |
 | Énergie | Inga (RDC), solaire du Sahel |
 | Coopération plurielle | Chine, Turquie, Inde, UE |
 :::
 
 :::formule Les organisations
-**UA** (Union africaine, Addis-Abeba) · **CEDEAO** (marché commun ouest-africain, 15 pays) · **SADC** (Afrique australe) · **EAC** (Afrique de l’Est) · **ZLECAf** (zone de libre-échange continentale, 2021).
+**UA** (Union africaine, Addis-Abeba) · **CEDEAO** (marché commun ouest-africain, 12 pays) · **SADC** (Afrique australe) · **EAC** (Afrique de l’Est) · **ZLECAf** (zone de libre-échange continentale, 2021).
 :::
 
 :::formule Le Sénégal, exemple de perspective
-Croissance **5 à 7 %**, pétrole et gaz (Grande Côte, Sangomar), autoroutes, port de Nianing, zones industrielles, plan **Sénégal émergent** → transformer les ressources en développement humain. Défis : emploi des jeunes, éducation, urbanisation de Dakar.
+Croissance **5 à 7 %**, pétrole et gaz (Grand Tortue Ahmeyim, Sangomar), autoroutes, port de Ndayane, zones industrielles, plan **Sénégal émergent** → transformer les ressources en développement humain. Défis : emploi des jeunes, éducation, urbanisation de Dakar.
 :::
 
 ## Méthode express

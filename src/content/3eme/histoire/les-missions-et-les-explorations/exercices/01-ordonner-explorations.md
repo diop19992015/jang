@@ -35,7 +35,7 @@ indices:
 
 | Explorateur | Date clé | Lieu / fait marquant |
 | --- | --- | --- |
-| René Caillié | 1827-1828 | Part de Rufisque (Sénégal) et atteint Tombouctou, dont il revient vivant |
+| René Caillié | 1827-1828 | Part du Rio Nunez (Guinée actuelle) et atteint Tombouctou, dont il revient vivant |
 | David Livingstone | 1852-1856 | Remonte le Zambezi et découvre les chutes Victoria (1855) |
 | Henry Morton Stanley | 1871 puis 1874-1877 | Retrouve Livingstone à Oujiji, puis traverse l’Afrique jusqu’au Congo |
 | Pierre Savorgnan de Brazza | 1875-1878 | Remonte l’Ogooué et obtient le Congo français (traité de Makoko, 1880) |

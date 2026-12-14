@@ -25,7 +25,7 @@ objectifs:
 
 :::formule Les cinq étapes de la transmission
 $$
-\text{influx} \to Ca^{2+} \text{ entre} \to \text{exocytose} \to \text{fixation sur récepteurs} \to \text{réponse} \to \text{dégradation/recapturation}
+\text{influx} \to Ca^{2+} \text{ entre} \to \text{exocytose} \to \text{fixation sur récepteurs} \to \text{réponse} \to \text{dégradation/recapture}
 $$
 :::
 
@@ -57,7 +57,7 @@ Les vésicules ne sont qu’en amont, les récepteurs qu’en aval.
 1. Dire que l’influx traverse directement la fente : c’est un message **chimique**.
 2. Oublier le rôle du **calcium** dans l’exocytose.
 3. Inverser présynaptique et postsynaptique (les vésicules sont en amont).
-4. Confondre dégradation enzymatique et recapturation : les deux existent.
+4. Confondre dégradation enzymatique et recapture : les deux existent.
 5. Affirmer que la synapse accélère : elle ajoute une **latence** (elle ralentit), mais permet l’intégration.
 :::
 
@@ -67,6 +67,6 @@ Les vésicules ne sont qu’en amont, les récepteurs qu’en aval.
 - **Neurotransmetteur** : molécule chimique du message (acétylcholine, dopamine, sérotonine…).
 - **Récepteur** : protéine postsynaptique spécifique.
 - **Exocytose** : libération des vésicules dans la fente.
-- **EPSP / IPSP** : potentiel postsynaptique excitateur / inhibiteur.
+- **PPSE / PPSI** : potentiel postsynaptique excitateur / inhibiteur.
 - **Latence synaptique** : temps ajouté par le passage synaptique.
 - **Curare** : antagoniste des récepteurs à l’acétylcholine.

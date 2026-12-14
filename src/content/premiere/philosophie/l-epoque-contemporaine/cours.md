@@ -26,7 +26,7 @@ Ce chapitre ferme le cours d’histoire de la philosophie et nourrit les sujets 
 | --- | --- | --- | --- |
 | **Hegel** (1770-1831) | idéalisme allemand | l’histoire est le progrès de la **liberté** : l’Esprit se réalise | « l’Histoire du monde est le progrès de la conscience de la liberté » |
 | **Marx** (1818-1883) | matérialisme | la base **matérielle** (économique) détermine les idées ; la lutte des classes fait l’histoire | « ce n’est pas la conscience qui détermine la vie, mais la vie qui détermine la conscience » |
-| **Kierkegaard** (1813-1855) | existentialisme | l’**existence** précède l’essence ; la foi est un **saut** face à l’angoisse | « le doute a ses raisons, la foi a ses raisons » |
+| **Kierkegaard** (1813-1855) | existentialisme chrétien | l’**existence** singulière prime sur le système ; la foi est un **saut** face à l’angoisse | « l’angoisse est le vertige de la liberté » |
 | **Nietzsche** (1844-1900) | nihilisme / vitalisme | Dieu est mort ; il faut créer des valeurs ; la **volonté de puissance** | « ce qui ne me tue pas me rend plus fort » |
 | **Freud** (1856-1939) | psychanalyse | l’**inconscient** gouverne la conscience ; l’homme n’est pas « maître chez lui » | « le moi n’est pas maître dans sa propre maison » |
 | **Darwin** (sciences) | — | l’évolution par sélection naturelle | les espèces changent, l’homme s’inscrit dans la nature |
@@ -85,7 +85,7 @@ Face au silence de l’univers (« le divorce entre l’homme et sa vie »), **C
 | Penseur | Pays / époque | Thèse | Formule / œuvre |
 | --- | --- | --- | --- |
 | **Léopold Sédar Senghor** (1906-2001) | Sénégal, Négritude | la **raison** n’est qu’une modalité de l’esprit : l’**émotion** et le rythme sont la voie africaine du réel | « l’émotion est nègre, comme la raison hellène » ; la négritude comme « ensemble des valeurs de civilisation du monde noir » |
-| **Amílcar Cabral** (1924-1980) | Guinée-Bissau, lutte de libération | la **culture** est le fondement du peuple et de la liberté ; un peuple qui nie sa culture se suicide | « le pouvoir naît du peuple et doit servir le peuple » ; retour aux sources |
+| **Amílcar Cabral** (1924-1973) | Guinée-Bissau, lutte de libération | la libération nationale est « nécessairement un acte de culture » | « Libération nationale et culture » (1970) ; retour aux sources |
 | **John Mbiti** (1931-2019) | Kenya, philosophie bantoue | le temps africain : le présent est dense, le passé coexiste, le futur est court | « *Sasa* et *zamani* » : le temps est un **présent collectif** |
 :::
 

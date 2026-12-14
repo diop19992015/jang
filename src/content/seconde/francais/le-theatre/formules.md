@@ -22,7 +22,7 @@ Dans un commentaire, une didascalie se commente comme une phrase : elle donne le
 | Personnages | rois, princes, nobles | bourgeois, valets, cocottes | homme ordinaire |
 | Conflit | devoir contre amour, destin | défauts, malentendus | l’homme contre la société |
 | Ton | plainte, solennité, invocations | raillerie, jeux de mots | tension, gravité |
-| Fin | mort sur scène | mariage, réconciliation | sacrifice, sombre |
+| Fin | mort (racontée hors scène) | mariage, réconciliation | sacrifice, sombre |
 | Vers | alexandrin, vers nobles | vers prosaïques, dialogue vif | vers libres ou prose |
 | Repères | Racine, Corneille | Molière, Marivaux | V. Hugo, *Hernani* |
 :::

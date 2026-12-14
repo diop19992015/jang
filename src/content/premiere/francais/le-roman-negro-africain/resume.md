@@ -17,7 +17,7 @@ objectifs:
 :::formule Les trois périodes
 | Période | Dates | Ton | Repères |
 | --- | --- | --- | --- |
-| **Consentement** | 1930-1950 | ambivalent, progrès et doute | Mongo-Beti, *Villa de mon oncle* |
+| **Consentement** | 1930-1950 | ambivalent, progrès et doute | Ousmane Socé, *Karim* (1935) |
 | **Procès de la colonisation** | 1950-1960 | dénonciation | Sembène, *Les Bouts de bois de Dieu* ; K. H. Kane, *L’Aventure ambiguë* |
 | **Désenchantement** | 1960-… | amertume, satire | Kourouma, *Les Soleils des indépendances* ; Bâ, *Une si longue lettre* ; Sembène, *Xala* |
 :::

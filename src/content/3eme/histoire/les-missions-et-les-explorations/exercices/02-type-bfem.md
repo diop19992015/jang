@@ -12,7 +12,7 @@ indices:
 
 **Document 1**
 
-« En février 1828, le Français René Caillié entra dans Tombouctou. Déguisé en commerçant musulman, vêtu comme les habitants, il vécut quelques semaines dans la cité, la décrivit, puis repartit pour le Sénégal. Il fut le premier Européen à revenir vivant de Tombouctou. »
+« Parti en 1827 des bords du Rio Nunez, le Français René Caillié entra dans Tombouctou le 20 avril 1828. Déguisé en commerçant musulman, vêtu comme les habitants, il séjourna dans la cité, la décrivit, puis repartit vers le nord à travers le Sahara jusqu’au Maroc. Il fut le premier Européen à revenir vivant de Tombouctou. »
 
 *D’après le récit de voyage de René Caillié.*
 
@@ -39,7 +39,7 @@ indices:
 
 ## Solution
 
-**1.** René Caillié atteint Tombouctou en **1828** (il part en 1827) ; il part du **Sénégal**, plus précisément de **Rufisque**.
+**1.** René Caillié atteint Tombouctou en **1828** (il part en 1827) ; il part des bords du **Rio Nunez** (Guinée actuelle), après s’être préparé au Sénégal.
 
 **2.** Il se déguise en **commerçant musulman** et s’habille comme les habitants. Cela montre que l’exploration ne se fait pas en touriste : il faut se fondre dans les populations locales, maîtriser la langue et la religion du pays pour circuler sans être repéré — les explorateurs dépendent des populations qu’ils visitent.
 
@@ -52,7 +52,7 @@ indices:
 Les missions et les explorations du XIXe siècle ont préparé la colonisation à plusieurs niveaux. D’abord, les explorateurs ont **cartographié** l’intérieur de l’Afrique : fleuves, routes et cités, jusqu’alors inconnus des Européens, sont relevés et dessinés sur les cartes. Ensuite, ils ont signé des **traités** avec les chefs locaux, souvent mal compris, qui donnaient à l’Europe un prétexte de protectorat. Enfin, les **missionnaires** ont créé des écoles et des dispensaires : en diffusant la langue et les valeurs européennes, ils ont préparé l’acceptation de la domination. Explorateur qui prépare, missionnaire qui évangélise et enseigne, soldat qui fait respecter les traités : ces trois acteurs ouvrent la voie aux « vingt ans de conquêtes » (1880-1900), puis au partage décidé par le congrès de Berlin en 1884-1885.
 
 :::methode Ce que le correcteur attend
-- **Partie A (6 pts)** : 1828 et Rufisque/Sénégal (1 pt) ; commerçant musulman + justification sur les conditions de voyage (2 pts) ; Stanley retrouve Livingstone + journaliste (2 pt) ; traités appuyés par les troupes coloniales / Sénégal porte d’entrée (1 pt).
+- **Partie A (6 pts)** : 1828 et Rio Nunez (1 pt) ; commerçant musulman + justification sur les conditions de voyage (2 pts) ; Stanley retrouve Livingstone + journaliste (2 pt) ; traités appuyés par les troupes coloniales / Sénégal porte d’entrée (1 pt).
 - **Partie B (4 pts)** : idée de cartographie (1 pt), traités avec les chefs (1 pt), rôle des missionnaires et écoles (1 pt), conclusion reliant explorations → conquêtes 1880-1900 et Berlin 1884-1885 (1 pt).
 :::
 

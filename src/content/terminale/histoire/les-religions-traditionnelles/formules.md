@@ -26,10 +26,10 @@
 | --- | --- | --- |
 | Animisme | D’où vient ce malheur ? | Le *nyama* (force vitale) chez les Bambara |
 | Fétiche | Comment se protéger ? | Amulettes des guerriers, fétiches de protection du village |
-| Totémisme | Qui sommes-nous ? | Le serpent *Ndax-Jom* des Sérères (Fatick) |
+| Totémisme | Qui sommes-nous ? | Le serpent, associé aux *pangool* sérères, qu’on ne tue pas |
 | Culte des ancêtres | Qui nous protège depuis l’autre monde ? | Offrandes, danses funèbres, autels familiaux |
-| Culte du créateur | Qui a fait le monde ? | *Jomal* chez les Diola (il se retire, laissant les esprits) |
-| Sorcellerie | Qui nuit en secret ? | Les *rabs* chez les Wolof, le *guëu* (sorcellerie) |
+| Culte du créateur | Qui a fait le monde ? | *Emitaï* chez les Diola, *Roog* chez les Sérères |
+| Sorcellerie | Qui nuit en secret ? | Le *dëmm* (sorcier) chez les Wolof |
 :::
 
 ## Les acteurs et les lieux sacrés
@@ -54,7 +54,7 @@ Le **bois sacré**, l’**arbre totémique**, la **source**, la **case à palabr
 | Étape | Exemples de rites | But social |
 | --- | --- | --- |
 | Naissance | Nommage, présentation aux ancêtres, premières coupes de cheveux | Inscrire l’enfant dans le lignage |
-| **Initiation** | Circoncision, *lamniso* (Diola), entrée en société secrète | Transmettre les secrets, faire des adultes |
+| **Initiation** | Circoncision, *bukut* (Diola), *ndut* (Sérères), entrée en société secrète | Transmettre les secrets, faire des adultes |
 | Mariage | Dot, cérémonies, alliance de deux lignages | Reproduire et unir la parentèle |
 | Mort | Veillée, funérailles, culte du défunt | Accompagner l’âme et perpétuer le lien |
 :::
@@ -64,10 +64,10 @@ Le **bois sacré**, l’**arbre totémique**, la **source**, la **case à palabr
 :::formule Quatre exemples à maîtriser
 | Peuple | Croyance / rite emblématique | Ce qu’il illustre |
 | --- | --- | --- |
-| **Diola** (Casamance) | Terre sacrée, esprits *nias*, rituel *khomb*, bois sacrés | La religion de la **terre** et de la riziculture |
-| **Sérères** | *Fatiq* (destin), serpent totem *Ndax-Jom*, ancêtres | Le **totémisme** et le culte des ancêtres |
-| **Wolof** | Rite du **ndëpp** (délivrance contre les *rabs*) | La religion au service de la **cohésion sociale** |
-| **Bambara / Mandingues** | Sociétés secrètes N’ tomo, Komo, Dooma, Koré | L’**initiation** et la transmission du savoir |
+| **Diola** (Casamance) | Terre sacrée, dieu Emitaï, autels *boekin*, roi d’Oussouye, bois sacrés | La religion de la **terre** et de la riziculture |
+| **Sérères** | Dieu **Roog**, *pangool* (ancêtres, serpent), saltigués du Xooy | Le **totémisme** et le culte des ancêtres |
+| **Wolof** | Rite du **ndëpp** (apaiser un *rab*, guérir le malade) | La religion au service de la **cohésion sociale** |
+| **Bambara / Mandingues** | Sociétés secrètes N’domo, Komo, Kono, Korè | L’**initiation** et la transmission du savoir |
 :::
 
 :::remarque Le Sénégal, terre de tolérance religieuse

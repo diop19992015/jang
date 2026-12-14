@@ -23,13 +23,13 @@ objectifs:
 | --- | --- | --- | --- |
 | Sahélienne | nord (Matam) | 100-400 mm | élevage extensif, mil, niébé |
 | Soudanienne | centre (Kaolack, Diourbel) | 400-800 mm | arachide, mil, sorgho |
-| Guinéenne | sud-est et Casamance | 800-1 500 mm | riz, cacao, café, agrumes |
+| Guinéenne | sud-est et Casamance | 800-1 500 mm | riz, agrumes, mangues, anacarde |
 :::
 
 :::formule Les milieux et leurs activités
 - **Nord sahélien** : plaines sableuses, sécheresse → élevage transhumant.
 - **Bassin arachidier** (centre) : arachide et mil, sols fersiallitiques.
-- **Niayes** (côte) : terres irriguées par le Lac de Guiers → maraîchage et arachide : le « jardin maraîcher ».
+- **Niayes** (côte) : cuvettes humides entre les dunes, nappe peu profonde → maraîchage : le « jardin maraîcher ».
 - **Littoral, Saloum et Casamance** : mangroves, bolongs, riziculture et pêche.
 - **Sud-est (Kédougou)** : forêts, cultures vivrières, or.
 :::
@@ -42,16 +42,16 @@ objectifs:
 | Zone dense | Zone clairsemée |
 | --- | --- |
 | Péninsule du Cap-Vert (Dakar : > 1 000 hab./km²) | nord-est (Matam, Guidimaka) |
-| Plateau de Thiès, Niayes | centre-est (ferme du Niayolo) |
+| Plateau de Thiès, Niayes | Ferlo (centre-nord) |
 | Fleuves et Casamance | steppes du nord |
-| Côte et bolongs (pêche, maraîchage) | zones sables du nord-ouest |
+| Côte et bolongs (pêche, maraîchage) | Sénégal oriental (Tambacounda) |
 
 **Facteurs** : eau et sols fertiles, climat, littoral et port de Dakar, histoire agricole (arachide), ressources (or, forêts).
 :::
 
 :::formule La population sénégalaise
 - Environ **18 millions** d’habitants, **42 % de moins de 15 ans** (très jeune).
-- **Urbanisation ≈ 49 %** ; Dakar et sa banlieue concentrent plus du tiers des habitants.
+- **Urbanisation ≈ 49 %** ; la région de Dakar regroupe plus d’un habitant sur cinq.
 - Groupes : **Wolof** (majoritaire), Serer, Peul, Toucouleur, Diola, Mandingue, Soninké.
 :::
 

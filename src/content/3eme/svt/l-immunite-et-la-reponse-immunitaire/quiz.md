@@ -46,3 +46,135 @@ Pourquoi la vaccination protège-t-elle contre une maladie ?
 - [ ] Elle injecte des anticorps qui restent éternellement dans le sang
 
 > La vaccination expose l’organisme à un antigène inoffensif : une première réponse a lieu et des lymphocytes mémoire sont créés. Au second contact, la réponse est rapide et abondante : la maladie est évitée.
+
+## Question
+
+Quelles cellules sécrètent les anticorps ?
+
+- [ ] Les globules rouges
+- [ ] Les neurones
+- [x] Les plasmocytes, issus des lymphocytes B
+- [ ] Les plaquettes
+
+> Après contact avec l'antigène, les lymphocytes B se transforment en plasmocytes qui fabriquent les anticorps.
+
+## Question
+
+Quelle forme a une molécule d'anticorps ?
+
+- [x] Une forme en Y
+- [ ] Une forme en spirale
+- [ ] Une forme ronde
+- [ ] Une forme en étoile
+
+> L'anticorps est une protéine en forme de Y ; ses extrémités reconnaissent un antigène précis.
+
+## Question
+
+Que se passe-t-il lors de l'agglutination ?
+
+- [ ] Les anticorps se transforment en antigènes.
+- [x] Les anticorps regroupent les microbes en amas, plus faciles à phagocyter.
+- [ ] Les microbes se multiplient plus vite.
+- [ ] Le sang devient plus fluide.
+
+> En se fixant sur plusieurs microbes à la fois, les anticorps forment des amas que les phagocytes éliminent facilement.
+
+## Question
+
+Que signifie « neutraliser » un antigène ?
+
+- [ ] Le transformer en anticorps.
+- [ ] Le rendre plus dangereux.
+- [ ] Le faire grandir.
+- [x] Le bloquer pour qu'il ne puisse plus infecter les cellules ou agir.
+
+> L'anticorps se fixe sur le virus ou la toxine et l'empêche d'agir.
+
+## Question
+
+Comment s'appelle l'action des cellules qui englobent et digèrent les microbes ?
+
+- [ ] La sécrétion
+- [x] La phagocytose
+- [ ] La transfusion
+- [ ] La vaccination
+
+> Les phagocytes (polynucléaires, macrophages) englobent les microbes puis les digèrent : c'est la phagocytose.
+
+## Question
+
+Lors d'un **premier** contact avec un antigène, combien de temps faut-il pour que la réponse spécifique soit efficace ?
+
+- [ ] Quelques secondes.
+- [ ] Une heure.
+- [x] Plusieurs jours.
+- [ ] Plusieurs années.
+
+> La réponse spécifique est lente au premier contact : il faut plusieurs jours pour produire suffisamment d'anticorps.
+
+## Question
+
+Que se passe-t-il lors d'un **second** contact avec le même antigène ?
+
+- [x] La réponse est plus rapide et plus forte, grâce aux lymphocytes mémoire.
+- [ ] La réponse est plus lente.
+- [ ] Il n'y a aucune réponse.
+- [ ] L'organisme fabrique des antigènes.
+
+> Les lymphocytes mémoire reconnaissent l'antigène : anticorps plus nombreux et plus vite produits. C'est la base de la vaccination.
+
+## Question
+
+Quels sont les signes de la réaction inflammatoire ?
+
+- [ ] Pâleur et froid.
+- [ ] Fièvre et toux uniquement.
+- [ ] Démangeaisons seulement.
+- [x] Rougeur, chaleur, gonflement et douleur.
+
+> Après une blessure, l'inflammation se manifeste par une rougeur, une chaleur, un gonflement et une douleur : c'est une réponse innée.
+
+## Question
+
+Lequel de ces éléments est un antigène ?
+
+- [ ] Un anticorps du sang.
+- [x] Une molécule à la surface d'un microbe.
+- [ ] Un lymphocyte B.
+- [ ] Un globule blanc de l'organisme.
+
+> Un antigène est une substance étrangère reconnue par l'organisme, comme les molécules de surface d'un microbe ou d'un greffon.
+
+## Question
+
+Quelles cellules détruisent directement les cellules infectées par un virus ?
+
+- [ ] Les globules rouges
+- [ ] Les plasmocytes
+- [x] Les lymphocytes T cytotoxiques (T8)
+- [ ] Les plaquettes
+
+> Les lymphocytes T8 reconnaissent et détruisent les cellules infectées ; les anticorps agissent plutôt sur les microbes libres.
+
+## Question
+
+Les anticorps tuent-ils directement les microbes ?
+
+- [ ] Oui, ils les digèrent.
+- [ ] Oui, ils les empoisonnent.
+- [x] Non : ils les neutralisent ou les regroupent, puis les phagocytes les éliminent.
+- [ ] Non, ils n'ont aucun rôle.
+
+> L'anticorps marque et bloque l'antigène ; l'élimination finale est assurée par la phagocytose ou le complément.
+
+## Question
+
+Le lysozyme contenu dans les larmes détruit certaines bactéries. À quel type d'immunité appartient-il ?
+
+- [x] À l'immunité innée
+- [ ] À l'immunité adaptative
+- [ ] À la vaccination
+- [ ] À la sérothérapie
+
+> Le lysozyme agit contre de nombreuses bactéries, immédiatement et sans mémoire : c'est une défense innée.

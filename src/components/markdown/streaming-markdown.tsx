@@ -23,7 +23,7 @@ const PartieStable = memo(function PartieStable({
  * ligne en train d'arriver reste en texte simple, sans ses symboles, et une
  * formule à moitié reçue n'est jamais affichée.
  */
-export function StreamingMarkdown({
+export const StreamingMarkdown = memo(function StreamingMarkdown({
   content,
   streaming,
   compact = false,
@@ -46,4 +46,4 @@ export function StreamingMarkdown({
       )}
     </>
   );
-}
+});

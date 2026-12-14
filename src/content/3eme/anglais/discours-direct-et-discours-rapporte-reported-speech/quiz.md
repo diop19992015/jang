@@ -46,3 +46,135 @@ Il a demandé : « Are you ready? » → quelle phrase rapportée ?
 - [ ] He asked that I was ready.
 
 > Une question **fermée** (oui/non) se rapporte avec **if** ou **whether**, suivis d’une phrase à l’**ordre direct** : *if I was ready* — plus d’inversion. Le décalage transforme *are* en *was*.
+
+## Question
+
+Au discours rapporté (verbe introducteur au passé), que devient le présent simple ?
+
+- [ ] Le futur
+- [x] Le prétérit simple
+- [ ] Le présent continu
+- [ ] Il ne change pas
+
+> *« I like rice »* → *He said (that) he liked rice.*
+
+## Question
+
+Que devient *will* au discours rapporté introduit par un verbe au passé ?
+
+- [ ] shall
+- [ ] can
+- [x] would
+- [ ] must not
+
+> *« I will come »* → *She said she would come.*
+
+## Question
+
+Que devient *can* au discours rapporté introduit par un verbe au passé ?
+
+- [x] could
+- [ ] may
+- [ ] will
+- [ ] should
+
+> *« I can swim »* → *He said he could swim.*
+
+## Question
+
+Que devient le prétérit simple au discours rapporté introduit par un verbe au passé ?
+
+- [ ] Le présent
+- [ ] Le futur
+- [x] Le past perfect (*had* + participe passé)
+- [ ] Il disparaît
+
+> *« I saw the film »* → *She said she had seen the film.*
+
+## Question
+
+Que devient *tomorrow* au discours rapporté ?
+
+- [ ] yesterday
+- [x] the next day / the following day
+- [ ] today
+- [ ] the day before
+
+> Les repères de temps changent : *tomorrow → the next day*, *yesterday → the day before*.
+
+## Question
+
+Que devient *here* au discours rapporté ?
+
+- [x] there
+- [ ] this
+- [ ] where
+- [ ] now
+
+> *Here → there*, *this → that*, *now → then*.
+
+## Question
+
+Rapportez : « I am tired, » said Awa.
+
+- [ ] Awa said that I am tired.
+- [x] Awa said that she was tired.
+- [ ] Awa said that she is tired yesterday.
+- [ ] Awa told that she was tired.
+
+> Le pronom change (*I → she*) et le présent devient prétérit (*am → was*).
+
+## Question
+
+Quelle est la différence entre *say* et *tell* ?
+
+- [ ] Il n'y en a aucune.
+- [x] *Tell* est suivi d'un complément de personne (*tell someone*) ; *say* non.
+- [ ] *Say* est suivi d'un complément de personne ; *tell* non.
+- [ ] *Tell* ne s'emploie qu'au présent.
+
+> *He told me that…* / *He said that…* (ou *He said to me that…*).
+
+## Question
+
+Rapportez : « Close the door, » she said to me.
+
+- [ ] She said me close the door.
+- [x] She told me to close the door.
+- [ ] She told me that close the door.
+- [ ] She told to me closing the door.
+
+> Un ordre se rapporte avec *tell + personne + to + base verbale*.
+
+## Question
+
+Rapportez : « What time is it? » he asked.
+
+- [ ] He asked what time is it.
+- [x] He asked what time it was.
+- [ ] He asked what time was it.
+- [ ] He asked that what time it was.
+
+> Dans une question rapportée, on reprend l'ordre sujet + verbe, sans point d'interrogation.
+
+## Question
+
+Rapportez : « Do you speak Wolof? » she asked me.
+
+- [ ] She asked me do I speak Wolof.
+- [ ] She asked me that I spoke Wolof.
+- [x] She asked me if I spoke Wolof.
+- [ ] She asked me did I speak Wolof.
+
+> Une question fermée (yes/no) se rapporte avec *if* ou *whether*.
+
+## Question
+
+Que devient *must* (obligation) au discours rapporté au passé ?
+
+- [ ] can
+- [x] had to (ou *must*, qui peut rester)
+- [ ] will
+- [ ] may
+
+> *« You must study »* → *He said I had to study.*

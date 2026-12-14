@@ -10,21 +10,21 @@ demo: false
 ## L’essentiel du chapitre
 
 :::formule La fiche d’identité
-**El Hadji Omar Tall** (1797-1864) : érudit et chef de guerre **pulaar** né au **Fouta Toro** (Sénégal). Il fonde un empire du Fouta Toro au fleuve **Niger** par le **jihad de 1852**.
+**El Hadji Omar Tall** (1797-1864) : érudit et chef de guerre **pulaar** né au **Fouta Toro** (Sénégal). Depuis Dinguiraye, il fonde par le **jihad de 1852** un empire allant du haut Sénégal au fleuve **Niger**.
 :::
 
 :::formule Les quatre étapes de sa vie
 1. **Éducation** dans les écoles coraniques du **Fouta Toro**.
 2. **Pèlerinage à La Mecque** (années 1820) → titre d’**El Hadji**, confrérie **tidjane**.
 3. Retour au Fouta Toro : **maître** et prédicateur de la réforme.
-4. **Jihad de 1852** → conquêtes : Fouta Toro, Ségou (1861), Djenné, Timbuktu.
+4. **Jihad de 1852** → conquêtes : Kaarta (Nioro), Ségou (1861), Macina (1862).
 :::
 
 :::formule L’empire
 | Élément | Détail |
 | --- | --- |
 | Fondation | **jihad de 1852** |
-| Étendue | Fouta Toro → Kaarta → Ségou → Djenné → Timbuktu |
+| Étendue | Dinguiraye → Kaarta → Ségou → Macina (Hamdallahi) |
 | Pouvoir | autorité **religieuse et militaire** du chef |
 | Armée | **talibés** (disciples) et régiments |
 | Ressources | commerce du fleuve, butins, **zakat** |
@@ -46,7 +46,7 @@ demo: false
 
 :::erreur Les erreurs qui coûtent des points
 1. Oublier le titre d’**El Hadji** : il vient du pèlerinage, c’est sa légitimité.
-2. Confondre **1727** (révolution Torodo) et **1852** (jihad d’Omar Tall).
+2. Confondre **1776** (révolution Torodo) et **1852** (jihad d’Omar Tall).
 3. Présenter l’empire comme une simple guerre : c’est une **réforme religieuse** devenue État.
 4. Dire que son empire a duré jusqu’à la colonisation : il est **morcelé dès 1864**.
 5. Confondre Omar Tall avec les empires du Soudan médiévaux (Mali, Songhaï) : il est du **XIXe siècle**.

@@ -58,8 +58,8 @@ Le **vignoble méditerranéen** (Espagne, Italie, France du Sud) exploite les é
 :::formule Les contrastes de densité
 | Zone | Densité | Raison |
 | --- | --- | --- |
-| **Très dense** (> 100 hab./km²) | plaine d’Europe du Nord, Îles-Britanniques, Bénélux, Italie du Nord | histoire industrielle, sols fertiles, climat doux |
-| **Dense** (50-100) | France, Allemagne, Espagne | villes, agriculture, industrie |
+| **Très dense** (> 100 hab./km²) | plaine d’Europe du Nord (Allemagne), Îles-Britanniques, Bénélux, Italie du Nord | histoire industrielle, sols fertiles, climat doux |
+| **Moyennement dense** (50-100) | Espagne, Grèce, Irlande, une grande partie de la France | villes, agriculture, industrie |
 | **Moyenne** | Europe centrale | relief, climat continental |
 | **Faible** (< 30) | nord de la Scandinavie, nord de la Russie, montagnes | froid, relief, isolement |
 :::

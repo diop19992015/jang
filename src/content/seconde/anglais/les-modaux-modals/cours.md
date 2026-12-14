@@ -106,7 +106,7 @@ $$
 $$
 
 - *You **should have revised**.* — tu aurais dû réviser (tu ne l’as pas fait).
-- *He **must have left**.* — il a sûrement parti.
+- *He **must have left**.* — il est sûrement parti.
 - *She **can’t have forgotten**.* — elle n’a pas pu oublier.
 :::
 

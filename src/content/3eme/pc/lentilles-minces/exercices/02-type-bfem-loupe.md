@@ -31,12 +31,12 @@ Un élève utilise une lentille convergente de distance focale $f = 15\ \mathrm{
 
 **1. Repérage des points.**
 
-$f = 15\ \mathrm{cm}$ donc $OF = OF' = 15\ \mathrm{cm}$ : on place $F$ à $15\ \mathrm{cm}$ de $O$ du côté de l'image, et $F'$ à $15\ \mathrm{cm}$ de $O$ du côté de l'objet. Les points $2F$ et $2F'$ sont à $30\ \mathrm{cm}$ de $O$ de part et d'autre.
+$f = 15\ \mathrm{cm}$ donc $OF = OF' = 15\ \mathrm{cm}$ : on place $F$ (foyer objet) à $15\ \mathrm{cm}$ de $O$ du côté de l'objet, et $F'$ (foyer image) à $15\ \mathrm{cm}$ de $O$ du côté de l'image. Les points $2F$ et $2F'$ sont à $30\ \mathrm{cm}$ de $O$ de part et d'autre.
 
 **2. Construction et nature de l'image.**
 
 On trace depuis l'extrémité $B$ de l'objet :
-- le rayon **parallèle à l'axe optique**, qui ressort en passant par $F$ ;
+- le rayon **parallèle à l'axe optique**, qui ressort en passant par $F'$ ;
 - le rayon **passant par le centre optique $O$**, qui continue sans dévier.
 
 Ces deux rayons se rencontrent du côté de l'image : le point d'intersection est $B'$. L'objet étant entre $F$ ($15\ \mathrm{cm}$) et $2F$ ($30\ \mathrm{cm}$), l'image se forme **au-delà de $2F'$**, donc elle est **réelle**, **renversée** et **agrandie**.

@@ -14,7 +14,7 @@ source: https://samacours.com/programmes/premiere/svt
 ---
 
 :::remarque À quoi ça sert au BAC ?
-Ce chapitre est le prolongement direct de la datation : une fois qu’on sait **dans quel ordre** les couches se sont déposées, il faut dire **où et comment** elles se sont formées. Le BAC propose presque chaque année une **coupe sédimentaire avec fossiles** et demande de reconstituer le milieu (marin, lacustre, continental, désertique) en s’appuyant sur les indices. C’est aussi le seul chapitre où le Sénégal entre en bloc : bouclier ouest-africain, bassin sénégalo-mauritanien, phosphates du Campanien — trois repères à connaître par cœur.
+Ce chapitre est le prolongement direct de la datation : une fois qu’on sait **dans quel ordre** les couches se sont déposées, il faut dire **où et comment** elles se sont formées. Le BAC propose presque chaque année une **coupe sédimentaire avec fossiles** et demande de reconstituer le milieu (marin, lacustre, continental, désertique) en s’appuyant sur les indices. C’est aussi le seul chapitre où le Sénégal entre en bloc : bouclier ouest-africain, bassin sénégalo-mauritanien, phosphates de l’Éocène — trois repères à connaître par cœur.
 :::
 
 ## De quoi parle la paléogéographie ?
@@ -33,7 +33,7 @@ On interprète le passé à partir de ce qu’on observe aujourd’hui : les **m
 | Famille | Exemple d’indice | Milieu déduit |
 | --- | --- | --- |
 | **Granulométrie** | sables grossiers, galets = fort courant ; argiles = eau calme | rivière, plage / fond de mer tranquille |
-| **Structures sédimentaires** | stratification oblique (paléocourant), ondes de ripple, fissures de dessiccation | courant, émergement |
+| **Structures sédimentaires** | stratification oblique (paléocourant), ondes de ripple, fissures de dessiccation | courant, émersion |
 | **Coloration** | rouge/ocre (oxydation), gris-bleu (réduction), noir (matière organique) | continental aride / marin réduit / lac marécageux |
 | **Fossiles** | ammonites, foraminifères = mer ; restes de plantes, vertébrés = terre | marin ouvert / continental |
 | **Composition chimique** | évaporites (sel, gypse), carbonates, matière organique | lagune évaporitique, récif, marais |
@@ -46,7 +46,7 @@ On interprète le passé à partir de ce qu’on observe aujourd’hui : les **m
 | Sables fins, ondes de ripple | courant faible : berge, dune subaquatique |
 | Argiles, stratification fine horizontale | **eau calme** : fond de lac, mer profonde |
 | Calcaire à coquilles abondantes | **mer chaude, peu profonde** (plateforme) |
-| Fissures de dessiccation, rillmarks | **émergement** : littoral exposé |
+| Fissures de dessiccation, rillmarks | **émersion** : littoral exposé |
 :::
 
 :::methode Reconstituer un milieu en cinq étapes
@@ -79,27 +79,27 @@ Le Sénégal repose sur deux grandes unités : au **nord-est et à l’est**, un
 :::formule Les grandes étapes de l’histoire géologique du Sénégal
 | Ère / période | Événement | Roches / manifestations actuelles |
 | --- | --- | --- |
-| **Archéen-Proterozoïque** (> 2 Ga) | formation du **bouclier ouest-africain** (craton de Man-Leo), orogenèse birrimienne puis **pan-africaine** (~600 Ma) | gneiss, granites, schistes cristallins de l’est et du sud-est |
-| **Paléozoïque** (541-252 Ma) | ouverture du **bassin sénégalo-mauritanien**, dépôts marins puis continentaux | grès, quartzites, schistes (nord-est) |
-| **Mésozoïque** : ouverture de l’Atlantique (Crétacé, ~130-66 Ma) | rupture du Gondwana, mer envahit l’ouest, dépôts transgressifs | grès du **Cénomanien** (~100 Ma), craies du Sénonien, **phosphates** du Campanien-Maastrichtien (~72-66 Ma) autour de **Thiès** |
-| **Cénozoïque** (66 Ma-…) | retrait de la mer, dépôts continentaux et littoraux | marnes, calcaires coquilliers du **Cap-Vert**, argiles |
+| **Archéen-Protérozoïque** (> 2 Ga) | formation du **bouclier ouest-africain** (craton de Man-Leo), orogenèse éburnéenne (roches du Birimien) puis **panafricaine** (~600 Ma) | gneiss, granites, schistes cristallins de l’est et du sud-est |
+| **Paléozoïque** (541-252 Ma) | dépôts marins puis continentaux en bordure du bouclier | grès, quartzites, schistes (est et sud-est) |
+| **Mésozoïque** : ouverture de l’Atlantique (Crétacé, ~130-66 Ma) | rupture du Gondwana, mer envahit l’ouest, dépôts transgressifs | grès du **Cénomanien** (~100 Ma), craies du Sénonien |
+| **Cénozoïque** (66 Ma-…) | mer encore présente à l’Éocène, puis retrait de la mer et dépôts continentaux | **phosphates** de l’Éocène (Lutétien, ~45 Ma) autour de **Thiès**, marnes, calcaires, argiles |
 | **Quaternaire** | climats secs et humides alternés, dunes, mangroves | dunes de la Casamance et du nord, mangroves actuelles, sols ferrugineux |
 :::
 
 :::formule Trois repères sénégalais à connaître
-1. **Le bouclier ouest-africain** : socle cristallin précambrien (gnéiss, granites du Birrimien) — c’est le socle ancien qui affleure à l’est (Kédougou, Tambacounda).
-2. **Le bassin sénégalo-mauritanien** : bassin sédimentaire de marge, alimenté au Phanérozoïque — grès paléozoïques puis sédiments crétacés et tertiaires.
-3. **Les phosphates du Sénégal** (bassin de Thiès, Campanien-Maastrichtien, ~70 Ma) : roche sédimentaire marine riche en matière organique, exploité pour les engrais — le gisement de **Thiès**, **Mako** et **Paléos** illustre un milieu marin peu profonde et **productif**.
+1. **Le bouclier ouest-africain** : socle cristallin précambrien (gneiss, granites du Birimien) — c’est le socle ancien qui affleure à l’est (Kédougou, Tambacounda).
+2. **Le bassin sénégalo-mauritanien** : bassin sédimentaire de marge, formé avec l’ouverture de l’Atlantique — sédiments du Mésozoïque au Quaternaire (Crétacé, Éocène phosphaté…).
+3. **Les phosphates du Sénégal** (région de Thiès, Éocène, Lutétien, ~45 Ma) : roche sédimentaire marine riche en phosphore, exploitée pour les engrais — les gisements de **Taïba**, **Tobène** et **Lam-Lam** (région de Thiès) et celui de **Matam** témoignent d’un milieu marin peu profond et **productif**.
 :::
 
 :::remarque Ce que racontent les phosphates de Thiès
-Les phosphates se forment dans des eaux marines **froides, riches en nutriments** et peu profondes (upwelling) : la matière organique s’accumule sur un fond marin à sédimentation lente, puis se transforme en apatite. Leur présence prouve donc, pour le Sénégal du Crétacé terminal, une **mer ouverte et productive** sur le lieu où se trouve aujourd’hui la région de Thiès — le pays était alors partiellement immergé.
+Les phosphates se forment dans des eaux marines **froides, riches en nutriments** et peu profondes (upwelling) : la matière organique s’accumule sur un fond marin à sédimentation lente, puis se transforme en apatite. Leur présence prouve donc, pour le Sénégal de l’Éocène, une **mer ouverte et productive** sur le lieu où se trouve aujourd’hui la région de Thiès — le pays était alors partiellement immergé.
 :::
 
 :::piege Les pièges du sujet sénégalais
-1. Situer les phosphates au **Crétacé** (~70 Ma), pas au Précambrien ni au Quaternaire.
+1. Situer les phosphates à l’**Éocène** (Lutétien, ~45 Ma), pas au Crétacé, au Précambrien ni au Quaternaire.
 2. Confondre le **socle précambrien** (roches cristallines anciennes, à l’est) et le **bassin sédimentaire** (roches sédimentaires, à l’ouest) : le Sénégal est un pays de **deux unités**.
-3. Croire que la **mer actuelle** est la seule mer du pays : le Crétacé a noyé une grande partie du territoire (transgression).
+3. Croire que la **mer actuelle** est la seule mer du pays : au Crétacé puis à l’Éocène, la mer a recouvert une grande partie de l’ouest du territoire (transgressions).
 4. Oublier l’ouverture de l’**Atlantique** : c’est elle qui crée le bassin et ses sédiments (dérive des continents).
 :::
 
@@ -115,7 +115,7 @@ Les phosphates se forment dans des eaux marines **froides, riches en nutriments*
 :::methode Les trois exercices classiques
 1. **Définir** : paléogéographie, actualisme, transgression, régression, milieu de dépôt.
 2. **Interpréter une coupe** : granulosité + fossiles → milieu, puis changement de milieu (transgression/régression).
-3. **Situer le Sénégal** : bouclier ouest-africain, bassin sénégalo-mauritanien, phosphates du Campanien (~70 Ma).
+3. **Situer le Sénégal** : bouclier ouest-africain, bassin sénégalo-mauritanien, phosphates de l’Éocène (Lutétien, ~45 Ma).
 4. **Rédiger une justification** : toujours « observation → interprétation → milieu ».
 :::
 
@@ -129,8 +129,8 @@ Les phosphates se forment dans des eaux marines **froides, riches en nutriments*
 
 - La **paléogéographie** reconstitue les anciens milieux par le principe d’**actualisme** : le présent est la clé du passé.
 - Cinq familles d’indices : **granulosité**, **structures**, **coloration**, **fossiles**, **composition chimique** — toujours en croiser au moins **deux**.
-- **Transgression** = la mer gagne sur le continent (fossiles marins au-dessus de roches continentales) ; **régession** = la mer retire.
+- **Transgression** = la mer gagne sur le continent (fossiles marins au-dessus de roches continentales) ; **régression** = la mer se retire.
 - **Sénégal** : bouclier ouest-africain précambrien à l’est, bassin sénégalo-mauritanien à l’ouest.
 - **Ouverture de l’Atlantique** (Crétacé) : grès du Cénomanien, craies du Sénonien.
-- **Phosphates du Campanien (~70 Ma)** autour de Thiès : mer ouverte et productive — preuve que le Sénégal était partiellement immergé.
+- **Phosphates de l’Éocène (Lutétien, ~45 Ma)** autour de Thiès : mer ouverte et productive — preuve que le Sénégal était partiellement immergé.
 - Au BAC : **observation → interprétation → milieu**, avec datation à chaque étape.

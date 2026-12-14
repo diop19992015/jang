@@ -46,3 +46,135 @@ Qui occupe les trois fonctions clés après l’indépendance de 1960 ?
 - [ ] Senghor seul président de la République et président du Conseil
 
 > En 1960, le régime est parlementaire et « bicéphale » : Senghor est élu président de la République le 5 septembre 1960, Mamadou Dia est président du Conseil, Lamine Guèye préside l’Assemblée nationale. Ce n’est qu’après la crise de décembre 1962 que Senghor devient le seul chef de l’État.
+
+## Question
+
+Qui sont les deux députés du Sénégal élus le 21 octobre 1945 ?
+
+- [ ] Blaise Diagne et Galandou Diouf
+- [x] Lamine Guèye et Léopold Sédar Senghor
+- [ ] Mamadou Dia et Majhmout Diop
+- [ ] Modibo Keïta et Sékou Touré
+
+> Lamine Guèye et Senghor sont élus à l'Assemblée constituante française en 1945.
+
+## Question
+
+Sur quel électorat Senghor et le BDS s'appuient-ils ?
+
+- [ ] Uniquement sur les habitants de Dakar.
+- [x] Sur les paysans et le monde rural.
+- [ ] Sur les colons européens.
+- [ ] Sur les militaires français.
+
+> Lamine Guèye garde les villes (Dakar, Saint-Louis) ; Senghor conquiert les campagnes, ce qui fait sa force électorale.
+
+## Question
+
+Que permet la loi-cadre Defferre du 23 juin 1956 ?
+
+- [ ] L'indépendance immédiate du Sénégal.
+- [x] Le suffrage universel, le collège unique et des conseils de gouvernement élus.
+- [ ] La création de la Fédération du Mali.
+- [ ] La suppression des partis politiques.
+
+> La loi-cadre donne aux territoires une autonomie interne et une première africanisation du pouvoir.
+
+## Question
+
+Quel parti naît en 1958 de l'union des partisans de Senghor et de Lamine Guèye ?
+
+- [ ] Le PAI
+- [ ] Le RDA
+- [x] L'UPS (Union progressiste sénégalaise)
+- [ ] La SFIO
+
+> En 1958, le BPS de Senghor et le parti de Lamine Guèye fusionnent dans l'UPS.
+
+## Question
+
+Qu'a voté le Sénégal au référendum du 28 septembre 1958 ?
+
+- [x] « Oui » à la Communauté française proposée par de Gaulle.
+- [ ] « Non », comme la Guinée.
+- [ ] Il n'a pas voté.
+- [ ] L'indépendance immédiate.
+
+> Le « oui » fait du Sénégal une République autonome au sein de la Communauté (25 novembre 1958).
+
+## Question
+
+Quels territoires forment la Fédération du Mali en 1959 ?
+
+- [ ] Le Sénégal et la Guinée
+- [ ] Le Sénégal et la Mauritanie
+- [x] Le Sénégal et le Soudan français
+- [ ] Le Sénégal et la Côte d'Ivoire
+
+> La Fédération du Mali réunit le Sénégal et le Soudan français (actuel Mali).
+
+## Question
+
+Que se passe-t-il le 20 août 1960 ?
+
+- [ ] La création du BDS.
+- [ ] Le référendum.
+- [x] L'éclatement de la Fédération du Mali : le Sénégal devient indépendant seul.
+- [ ] L'arrestation de Mamadou Dia.
+
+> Des désaccords entre dirigeants sénégalais et soudanais provoquent la rupture de la Fédération.
+
+## Question
+
+Quelle date est célébrée comme fête de l'indépendance du Sénégal ?
+
+- [ ] Le 20 août
+- [x] Le 4 avril
+- [ ] Le 28 septembre
+- [ ] Le 25 novembre
+
+> Le 4 avril 1960 sont signés à Paris les accords de transfert des compétences : c'est la date de la fête nationale.
+
+## Question
+
+Qui est le premier président de la République du Sénégal ?
+
+- [ ] Mamadou Dia
+- [ ] Lamine Guèye
+- [ ] Abdou Diouf
+- [x] Léopold Sédar Senghor
+
+> Senghor est élu président le 5 septembre 1960 ; Mamadou Dia est président du Conseil.
+
+## Question
+
+Quel régime politique la constitution du 26 août 1960 met-elle en place ?
+
+- [ ] Une monarchie.
+- [x] Un régime parlementaire avec un exécutif à deux têtes.
+- [ ] Un régime militaire.
+- [ ] Un régime à parti unique dirigé par Dia seul.
+
+> Le pouvoir est partagé entre le président de la République (Senghor) et le président du Conseil (Dia).
+
+## Question
+
+Que se passe-t-il en décembre 1962 ?
+
+- [ ] Le Sénégal entre à l'ONU.
+- [ ] Le Sénégal rejoint la Guinée.
+- [x] Une crise oppose Senghor et Mamadou Dia, qui est arrêté.
+- [ ] Senghor démissionne.
+
+> Après la crise de 1962, la constitution du 7 mars 1963 instaure un régime présidentiel.
+
+## Question
+
+Que réclame le PAI de Majhmout Diop ?
+
+- [ ] Le maintien de la colonisation.
+- [ ] L'union avec la France.
+- [x] L'indépendance immédiate.
+- [ ] Le retour de la Fédération du Mali.
+
+> Fondé en 1957, le PAI, d'inspiration marxiste, appelle à voter « non » en 1958 et réclame l'indépendance tout de suite.

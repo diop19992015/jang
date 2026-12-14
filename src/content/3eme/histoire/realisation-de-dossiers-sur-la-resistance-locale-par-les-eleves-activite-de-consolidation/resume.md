@@ -31,7 +31,7 @@ Un dossier = **sujet choisi** + **documents cherchés** + **documents classés**
 :::formule Les acteurs de la résistance locale
 | Acteur | Rôle | Repère |
 | --- | --- | --- |
-| Lat Dior | damel du Cayor | mort le 18 octobre 1886 |
+| Lat Dior | damel du Cayor | mort le 27 octobre 1886 à Dékhelé |
 | Maba Diakhou Bâ | imam du Rip | tué en juillet 1867 |
 | Samory Touré | empire wassoulou | capturé en 1898, mort le 2 juin 1900 |
 | El Hadj Omar Tall | royaume toucouleur | mort à Bandiagara en 1864 |

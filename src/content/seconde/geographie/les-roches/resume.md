@@ -28,7 +28,7 @@ Détritiques (**grès**, argile) · chimiques (**calcaire**, sel, **phosphate**)
 :::
 
 :::formule Les métamorphiques
-Calcaire → **marbre** · argile → **schiste/gneiss** · schiste → **ardoise**. Conditions : **chaleur** et **pression** dans les chaînes de montagnes.
+Calcaire → **marbre** · argile → **ardoise** → **schiste** → **gneiss** (chaleur et pression croissantes). Conditions : **chaleur** et **pression** dans les chaînes de montagnes.
 
 :::
 
@@ -38,7 +38,7 @@ Calcaire → **marbre** · argile → **schiste/gneiss** · schiste → **ardois
 :::
 
 :::formule Le Sénégal
-**Phosphates** (Taïba, engrais) · **or** (Kédougou, Sabodala) · **sables noirs** (Tidjikja) · **sel** (Palmarin) · granit et grès du **bâtiment**.
+**Phosphates** (Taïba, engrais) · **or** (Kédougou, Sabodala) · **sables noirs** (Grande Côte) · **sel** (Palmarin) · granit et grès du **bâtiment**.
 
 :::
 

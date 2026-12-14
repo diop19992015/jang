@@ -66,8 +66,8 @@ $$
 | Milieu | Ion dominant | Propriétés |
 | --- | --- | --- |
 | Acide | $\mathrm{H_3O^+}$ | tournesol rouge, réagit sur les métaux |
-| Neutre (eau pure) | $\mathrm{H_3O^+} = \mathrm{OH^-}$ | tournesol bleu |
-| **Basique** | $\mathrm{OH^-}$ | tournesol **vert puis jaune**, sensation savonneuse |
+| Neutre (eau pure) | $\mathrm{H_3O^+} = \mathrm{OH^-}$ | tournesol violet (teinte intermédiaire) |
+| **Basique** | $\mathrm{OH^-}$ | tournesol **bleu**, sensation savonneuse |
 
 Les bases libèrent $\mathrm{OH^-}$ soit par dissociation (hydroxydes), soit en **captant un proton** de l’eau :
 
@@ -168,7 +168,7 @@ Une solution **trouble** n’est plus homogène : le solide formé sédimente. O
 ## Ce qu’il faut retenir
 
 - **$\mathrm{NaOH}$ (soude)** : base forte, très soluble ; dissolution $\mathrm{NaOH \rightarrow Na^+ + OH^-}$ ; lessives et savon — **caustique**, manipulation protégée.
-- **Ion hydroxyde** $\mathrm{OH^-}$ : anion de charge $-1$ ; solution **basique** = $[\mathrm{OH^-}] > [\mathrm{H_3O^+}]$ ; tournesol vert puis jaune.
+- **Ion hydroxyde** $\mathrm{OH^-}$ : anion de charge $-1$ ; solution **basique** = $[\mathrm{OH^-}] > [\mathrm{H_3O^+}]$ ; tournesol bleu.
 - **Dissociation** : l’indice multiplie les $\mathrm{OH^-}$ ($\mathrm{Ca(OH)_2 \rightarrow Ca^{2+} + 2\,OH^-}$).
 - **Précipitation** : ion métallique + $\mathrm{OH^-} \rightarrow$ hydroxyde **insoluble** $\mathrm{(s)}$ — couleurs : $\mathrm{Cu^{2+}}$ bleu, $\mathrm{Fe^{3+}}$ brun, $\mathrm{Al^{3+}/Zn^{2+}}$ blanc.
 - **Solubles** : $\mathrm{NaOH}$, $\mathrm{KOH}$, ammoniac ; tous les autres hydroxydes métalliques forment un dépôt.

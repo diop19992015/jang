@@ -39,7 +39,7 @@ indices:
 | Eau d’un forage | **R** (à condition de ne pas surpomper) | bassin sénégalo-mauritanien, tout le pays | boisson, irrigation |
 | Pétrole | **NR** | offshore (bassin sénégalo-mauritanien, Sangomar) | carburant, industrie |
 | Sable de construction | **R** (prélèvement modéré) | littoral, carrières, fleuve | béton, maçonnerie |
-| Phosphates | **NR** | Taïba, Lam-Lhim, Matam | **engrais**, exportation |
+| Phosphates | **NR** | Taïba, Lam-Lam, Matam | **engrais**, exportation |
 
 **3. Économiser l’eau souterraine.**
 

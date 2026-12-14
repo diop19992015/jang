@@ -100,7 +100,7 @@ $$
 | Biens et services | Entreprises → Ménages | Dépenses de consommation |
 | Facteurs de production | Ménages → Entreprises | Salaires, profits, revenus |
 | Biens publics | APU → Ménages | Impôts et taxes prélevés |
-| Transferts sociaux | APU → Ménages | Bourse de solidarité, subventions |
+| Transferts sociaux | APU → Ménages | bourse de sécurité familiale, subventions |
 | Exportations | Entreprises/production nationale → RDM | Recettes en devises |
 | Importations | RDM → économie nationale | Dépenses en devises |
 :::

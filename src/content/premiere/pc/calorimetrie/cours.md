@@ -18,12 +18,12 @@ La calorimétrie est la partie « thermique » du programme : calculer $Q = mc\D
 ## Chaleur et température
 
 :::definition Température et énergie thermique
-La **température** ($T$, en $\degreeC$ ou $\mathrm{K}$) mesure l’agitation moyenne des molécules ; la **chaleur** ($Q$, en $\mathrm{J}$) est l’énergie **transmise** d’un corps à un autre par effet thermique. Deux corps peuvent avoir la même température mais des énergies thermiques différentes (il faut connaître les masses et les capacités calorifiques).
+La **température** ($T$, en ${}^{\circ}\mathrm{C}$ ou $\mathrm{K}$) mesure l’agitation moyenne des molécules ; la **chaleur** ($Q$, en $\mathrm{J}$) est l’énergie **transmise** d’un corps à un autre par effet thermique. Deux corps peuvent avoir la même température mais des énergies thermiques différentes (il faut connaître les masses et les capacités calorifiques).
 :::
 
 :::formule Conversion d’échelles de température
 $$
-\theta\ (\degreeC) = T\ (\mathrm{K}) - 273{,}15 \qquad \Delta T (\mathrm{K}) = \Delta T (\degreeC)
+\theta\ ({}^{\circ}\mathrm{C}) = T\ (\mathrm{K}) - 273{,}15 \qquad \Delta T (\mathrm{K}) = \Delta T ({}^{\circ}\mathrm{C})
 $$
 
 Une **différence** de température a la même valeur en kelvins et en degrés Celsius : on peut l’utiliser telle quelle dans $Q = mc\Delta T$.
@@ -47,7 +47,7 @@ $$
 | Chaleur échangée | $Q$ | $\mathrm{J}$ |
 | Masse | $m$ | $\mathrm{kg}$ |
 | Capacité massique (capacité calorifique) | $c$ | $\mathrm{J \cdot kg^{-1} \cdot K^{-1}}$ |
-| Variation de température | $\Delta T = T_f - T_i$ | $\mathrm{K}$ (ou $\degreeC$) |
+| Variation de température | $\Delta T = T_f - T_i$ | $\mathrm{K}$ (ou ${}^{\circ}\mathrm{C}$) |
 :::
 
 :::formule Capacités calorifiques à connaître
@@ -63,12 +63,12 @@ $$
 
 :::methode Calculer une quantité de chaleur
 1. Identifier le sens : corps qui **donne** la chaleur ($Q < 0$) ou qui **reçoit** ($Q > 0$).
-2. Convertir en SI : $m$ en $\mathrm{kg}$, $\Delta T = T_{\text{finale}} - T_{\text{initiale}}$ en $\mathrm{K}$ ou $\degreeC$.
+2. Convertir en SI : $m$ en $\mathrm{kg}$, $\Delta T = T_{\text{finale}} - T_{\text{initiale}}$ en $\mathrm{K}$ ou ${}^{\circ}\mathrm{C}$.
 3. Appliquer $Q = mc\Delta T$ et donner l’unité $\mathrm{J}$.
 4. Vérifier le signe : un corps qui se refroidit a $\Delta T < 0$, donc $Q < 0$ (il cède de la chaleur).
 :::
 
-:::exemple Chauffer $2{,}0\ \mathrm{kg}$ d’eau de $20\ \degreeC$ à $80\ \degreeC$
+:::exemple Chauffer $2{,}0\ \mathrm{kg}$ d’eau de $20\ {}^{\circ}\mathrm{C}$ à $80\ {}^{\circ}\mathrm{C}$
 $$
 Q = mc\Delta T = 2{,}0 \times 4180 \times (80 - 20) = 2{,}0 \times 4180 \times 60 = 501\,600\ \mathrm{J} \approx 5{,}0 \times 10^{5}\ \mathrm{J}
 $$
@@ -108,7 +108,7 @@ $$
 5. Vérifier : $T_f$ doit être **entre** les deux températures initiales.
 :::
 
-:::exemple Mélange : $0{,}50\ \mathrm{kg}$ de cuivre à $100\ \degreeC$ dans $1{,}0\ \mathrm{kg}$ d’eau à $20\ \degreeC$ ($c_{Cu} = 385\ \mathrm{J \cdot kg^{-1} \cdot K^{-1}}$, calorimètre négligé)
+:::exemple Mélange : $0{,}50\ \mathrm{kg}$ de cuivre à $100\ {}^{\circ}\mathrm{C}$ dans $1{,}0\ \mathrm{kg}$ d’eau à $20\ {}^{\circ}\mathrm{C}$ ($c_{Cu} = 385\ \mathrm{J \cdot kg^{-1} \cdot K^{-1}}$, calorimètre négligé)
 $$
 0{,}50 \times 385 \times (T_f - 100) + 1{,}0 \times 4180 \times (T_f - 20) = 0
 $$
@@ -116,10 +116,10 @@ $$
 192{,}5\,T_f - 19\,250 + 4180\,T_f - 83\,600 = 0 \Rightarrow 4372{,}5\,T_f = 102\,850
 $$
 $$
-T_f \approx 23{,}5\ \degreeC
+T_f \approx 23{,}5\ {}^{\circ}\mathrm{C}
 $$
 
-Le résultat est bien entre 20 et 100 $\degreeC$ ✓ (le cuivre, à petit $c$, n’a que peu refroidi l’eau).
+Le résultat est bien entre 20 et 100 ${}^{\circ}\mathrm{C}$ ✓ (le cuivre, à petit $c$, n’a que peu refroidi l’eau).
 :::
 
 :::piege Signes des $\Delta T$
@@ -147,8 +147,8 @@ $$
 :::formule Chaleurs latentes de l’eau (à connaître)
 | Transition | $L$ ($\mathrm{J \cdot kg^{-1}}$) | Sens |
 | --- | --- | --- |
-| Vaporisation (liquide → gaz) à $100\ \degreeC$ | $L_v = 2{,}26 \times 10^{6}$ | absorbée (chauffage) |
-| Solidification (liquide → solide) à $0\ \degreeC$ | $L_f = 3{,}34 \times 10^{6}$ | libérée (refroidissement) |
+| Vaporisation (liquide → gaz) à $100\ {}^{\circ}\mathrm{C}$ | $L_v = 2{,}26 \times 10^{6}$ | absorbée (chauffage) |
+| Solidification (liquide → solide) à $0\ {}^{\circ}\mathrm{C}$ | $L_f = 3{,}34 \times 10^{5}$ | libérée (refroidissement) |
 :::
 
 :::formule Courbe de chauffe d’un corps pur
@@ -159,25 +159,25 @@ $$
 Pendant les changements d’état, $T$ **reste constante** (palier sur la courbe) : l’énergie va à la rupture des liaisons, pas à l’agitation.
 :::
 
-:::exemple Évaporer $0{,}10\ \mathrm{kg}$ d’eau à $100\ \degreeC$
+:::exemple Évaporer $0{,}10\ \mathrm{kg}$ d’eau à $100\ {}^{\circ}\mathrm{C}$
 $$
 Q = mL_v = 0{,}10 \times 2{,}26 \times 10^{6} = 2{,}26 \times 10^{5}\ \mathrm{J}
 $$
 
-C’est **quatre fois plus** que pour chauffer cette même eau de 0 à 100 $\degreeC$ ($4{,}18 \times 10^{4}\ \mathrm{J}$) : les transitions d’état sont très coûteuses en énergie.
+C’est **quatre fois plus** que pour chauffer cette même eau de 0 à 100 ${}^{\circ}\mathrm{C}$ ($4{,}18 \times 10^{4}\ \mathrm{J}$) : les transitions d’état sont très coûteuses en énergie.
 :::
 
 :::remarque Applications au Sénégal
 - Les **chauffe-eau solaires** (thermosiphon) des hôtels et ménages chauffent l’eau avec le soleil : dimensionner, c’est calculer $Q = mc\Delta T$.
 - L’**évaporation** de l’eau du fleuve Gambie ou des bolongs rafraîchit l’air : c’est la chaleur latente de vaporisation qui absorbe l’énergie.
-- La glace des **poches réfrigérantes** fond à $0\ \degreeC$ en absorbant $L_f$ : elle garde les produits frais sans changer de température.
+- La glace des **poches réfrigérantes** fond à $0\ {}^{\circ}\mathrm{C}$ en absorbant $L_f$ : elle garde les produits frais sans changer de température.
 :::
 
 ## Ce qu’il faut retenir
 
-- Température ($\degreeC$, $\mathrm{K}$) ≠ chaleur ($Q$, $\mathrm{J}$) ; $\Delta T$ en $\mathrm{K}$ ou $\degreeC$ (même valeur).
+- Température (${}^{\circ}\mathrm{C}$, $\mathrm{K}$) ≠ chaleur ($Q$, $\mathrm{J}$) ; $\Delta T$ en $\mathrm{K}$ ou ${}^{\circ}\mathrm{C}$ (même valeur).
 - Chaleur sensible : $Q = mc\Delta T$ ; $c_{\text{eau}} = 4180\ \mathrm{J \cdot kg^{-1} \cdot K^{-1}}$.
 - Calorimètre : $Q_{\text{cédé}} + Q_{\text{reçu}} = 0$ ; $T_f$ forcément entre les températures initiales.
-- Chaleur latente : $Q = mL$ ; $L_v(\text{eau}) = 2{,}26 \times 10^6\ \mathrm{J \cdot kg^{-1}}$, $L_f = 3{,}34 \times 10^6\ \mathrm{J \cdot kg^{-1}}$.
+- Chaleur latente : $Q = mL$ ; $L_v(\text{eau}) = 2{,}26 \times 10^6\ \mathrm{J \cdot kg^{-1}}$, $L_f = 3{,}34 \times 10^5\ \mathrm{J \cdot kg^{-1}}$.
 - Pendant un changement d’état : température **constante**.
 - Toujours : masses en $\mathrm{kg}$, énergies en $\mathrm{J}$, signes vérifiés.

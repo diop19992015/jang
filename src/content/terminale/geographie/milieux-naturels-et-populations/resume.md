@@ -31,8 +31,8 @@ demo: false
 :::
 
 :::formule Les contrastes de densité
-- **Très dense** (> 100 hab./km²) : Bénélux, Îles-Britanniques, plaine d’Europe du Nord, Italie du Nord.
-- **Dense** (50-100) : France, Allemagne, Espagne.
+- **Très dense** (> 100 hab./km²) : Bénélux, Îles-Britanniques, plaine d’Europe du Nord (Allemagne), Italie du Nord.
+- **Moyennement dense** (50-100) : Espagne, Grèce, Irlande, une grande partie de la France.
 - **Faible** (< 30) : nord scandinave, nord de la Russie, montagnes.
 
 Facteurs : **climat tempéré et plaines** · **histoire industrielle** (Ruhr, Midlands) · **villes et capitales** (Paris, Londres, Moscou) · **littoral** (ports, tourisme).

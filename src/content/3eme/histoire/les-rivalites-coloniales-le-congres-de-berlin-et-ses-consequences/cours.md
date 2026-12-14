@@ -47,10 +47,10 @@ Les rivalités provoquent des tensions graves entre puissances européennes.
 En 1898, l’expédition Marchand (France) et les troupes du général Kitchener (Grande-Bretagne) se rencontrent à Fachoda, au Soudan. Chaque pays veut contrôler le Nil. La France, mal soutenue, retire ses troupes : la crise se règle diplomatiquement. Elle montre que les puissances préfèrent la négociation à la guerre — mais le risque existe.
 :::
 
-## Le congrès de Berlin (13 février 1884 – 26 février 1885)
+## Le congrès de Berlin (15 novembre 1884 – 26 février 1885)
 
 :::definition Congrès de Berlin
-Réunion diplomatique réunie à Berlin à l’initiative du chancelier allemand **Otto von Bismarck**, du 13 février 1884 au 26 février 1885, qui fixe les règles du partage de l’Afrique entre puissances européennes.
+Réunion diplomatique réunie à Berlin à l’initiative du chancelier allemand **Otto von Bismarck**, du 15 novembre 1884 au 26 février 1885, qui fixe les règles du partage de l’Afrique entre puissances européennes.
 :::
 
 :::formule Qui était présent à Berlin ?
@@ -110,7 +110,7 @@ L’AOF est une fédération de huit colonies (Sénégal, Mauritanie, Guinée, C
 ## Ce qu’il faut retenir
 
 - Les rivalités coloniales ont des causes **économiques, politiques, stratégiques et idéologiques**.
-- Le **congrès de Berlin** (13 février 1884 – 26 février 1885), présidé par **Bismarck**, réunit 14 puissances : **aucun Africain n’est invité**.
+- Le **congrès de Berlin** (15 novembre 1884 – 26 février 1885), présidé par **Bismarck**, réunit 14 puissances : **aucun Africain n’est invité**.
 - Ses décisions : **libre-échange, liberté du Congo et du Niger, occupation effective, abolition de la traite**, reconnaissance du Congo de Léopold II.
 - Conséquences : **partage rapide** de l’Afrique, **frontières artificielles**, course aux colonies, **résistances africaines**, exploitation économique.
 - En 1914, seuls **l’Éthiopie et le Liberia** sont indépendants.

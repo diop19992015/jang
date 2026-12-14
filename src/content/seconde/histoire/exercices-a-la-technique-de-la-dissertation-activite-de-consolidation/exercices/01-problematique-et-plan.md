@@ -38,7 +38,7 @@ indices:
 
 **Partie C — introduction rédigée (exemple).**
 
-« Plus de 99 % de l’histoire de l’humanité se déroule avant l’invention de l’écriture : c’est le Paléolithique, l’âge de la pierre taillée. Pendant des centaines de milliers d’années, de petits groupes d’hommes circulent, taillent la pierre et apprivoisent le feu, sans laisser de textes. Comment décrire une société qui n’a rien écrit ? **Comment vivent les chasseurs-cueilleurs du Paléolithique ?** Nous montrerons d’abord l’organisation de leur société (bande, nomadisme, demi-travail), puis leurs techniques (taille de la pierre, feu), enfin leur vie culturelle (art, parures, sépultures). »
+« Plus de 99 % de l’histoire de l’humanité se déroule avant l’invention de l’écriture : c’est le Paléolithique, l’âge de la pierre taillée. Pendant des centaines de milliers d’années, de petits groupes d’hommes circulent, taillent la pierre et apprivoisent le feu, sans laisser de textes. Comment décrire une société qui n’a rien écrit ? **Comment vivent les chasseurs-cueilleurs du Paléolithique ?** Nous montrerons d’abord l’organisation de leur société (bande, nomadisme, division du travail), puis leurs techniques (taille de la pierre, feu), enfin leur vie culturelle (art, parures, sépultures). »
 
 :::remarque Vérification
 Un plan est valide si chaque partie peut se résumer en **une phrase** et si chaque partie possède au moins **un exemple daté**. Sinon, recommence le tableau brouillon.

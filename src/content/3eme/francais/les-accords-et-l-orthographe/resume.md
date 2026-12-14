@@ -38,15 +38,15 @@ objectifs:
 :::formule Les pluriels irréguliers
 | Terminaison | Pluriel | Exemple | Exceptions |
 | --- | --- | --- | --- |
-| *-eau, -au* | *-eaux* | *tableaux, journaux* | *bleus, pneus, lieux* |
+| *-eau, -au* | *-eaux, -aux* | *tableaux, tuyaux* | *landaus, sarraus* |
 | *-eu* | *-eux* | *cheveux, jeux* | *bleus, pneus* |
-| *-al* | *-aux* | *chevaux, journaux* | *bals, carnavals, festivals, opéras* |
-| *-ail* | *-ails* | *détails, seuils* | *travaux, coraux, émaux* |
+| *-al* | *-aux* | *chevaux, journaux* | *bals, carnavals, festivals, chacals* |
+| *-ail* | *-ails* | *détails, éventails* | *travaux, coraux, émaux* |
 | *-ou* | *-oux* | *bijoux, genoux, choux, cailloux, hiboux, joujoux* | tous les autres : *clous, trous* |
 :::
 
 :::formule Les homophones
-*à* (préposition) / *a* (avoir) · *et* (liaison) / *est* (être) · *ou* (alternation) / *où* (lieu, temps) · *son* (déterminant) / *sont* (être) / *s’en* (pronom) · *ce* / *se* · *leur* (singulier) / *leurs* (pluriel).
+*à* (préposition) / *a* (avoir) · *et* (liaison) / *est* (être) · *ou* (choix) / *où* (lieu, temps) · *son* (déterminant) / *sont* (être) / *s’en* (pronom) · *ce* / *se* · *leur* (singulier) / *leurs* (pluriel).
 :::
 
 ## Méthode express

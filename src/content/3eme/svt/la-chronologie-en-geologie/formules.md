@@ -94,4 +94,4 @@ $\text{âge} \propto \dfrac{\text{fille}}{\text{parent}}$ : plus le rapport fill
 | Socle de Kédougou | précambrien ($> 600$ Ma) | gneiss, granites, ceintures vertes |
 | Bassin sédimentaire | Crétacé – Tertiaire | craie, marnes, sables |
 | Phosphates de Taïba | Tertiaire ($\approx 50$ Ma) | roche sédimentaire chimique |
-| Falaise des Falémés | affleurements du bassin | couches et fossiles (rudistes) |
+| Falaises de Popenguine | affleurements du bassin (Crétacé terminal, Paléocène) | couches et fossiles marins |

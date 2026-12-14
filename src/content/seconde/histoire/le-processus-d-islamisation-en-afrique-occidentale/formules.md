@@ -36,7 +36,7 @@ Si le sujet dit « expliquez le processus », **reprends les trois étapes du ti
 | XVe siècle | Askia Mohamed : islam **d’État** au Songhaï |
 | 1591 | le Maroc envahit le Songhaï : diffusion par les savants exilés |
 | XVIIe siècle | Fouta-Toro : royaume peul **tidiane** |
-| 1883 | Cheikh Ahmadou Bamba fonde **Touba** (mouridisme) |
+| 1883-1887 | Cheikh Ahmadou Bamba fonde le **mouridisme**, puis **Touba** (1887) |
 :::
 
 ## L’impact en tableaux

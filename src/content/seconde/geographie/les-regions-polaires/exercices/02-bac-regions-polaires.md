@@ -18,7 +18,7 @@ indices:
 | | Pôle Nord | Pôle Sud |
 | --- | --- | --- |
 | Nature | océan | continent |
-| Glace | banquise | calotte (3-4 km) |
+| Glace | banquise | calotte (jusqu’à 4 km) |
 | Population | Inuit | aucune |
 
 **Document B.** « La banquise d’été a perdu plus de la moitié de sa surface en quarante ans ; les ours polaires doivent marcher plus loin pour chasser, et de nouveaux navires circulent désormais entre l’Europe et la Chine par le Nord. » (D’après un rapport climatique.)
@@ -63,7 +63,7 @@ Les bases (Vostok, McMurdo) servent d’**observatoires** : elles mesurent les t
 
 **6. Synthèse (6 pts).**
 
-Marginales par leur climat, les régions polaires sont au cœur des enjeux mondiaux. **Climat d’abord** : elles concentrent le froid extrême (−89 °C), les **calottes** et le **pergélisol**, et elles abritent 90 % de l’**eau douce** de la planète : leur conservation conditionne donc le niveau des mers. **Ensuite, le réchauffement** y est amplifié : la banquise et les glaciers fondent, ce qui menace la **faune** (ours polaire) et les peuples autochtones (**Inuit**), mais aussi ouvre des ressources convoitées — **pétrole et gaz** de la Sibérie et de l’Alaska, poissons des mers du Nord — et de nouvelles **routes** : le **passage du Nord** raccourcit les échanges entre l’Europe et l’Asie. **Enfin**, cette convoitise appelle la **coopération** : le **traité sur l’Antarctique** (1959) y interdit les armes et les revendications, le **Conseil de l’Arctique** coordonne les pays du Nord et les accords climatiques (COP) tentent de freiner la fonte. Les pôles, derniers territoires quasi vierges, sont ainsi devenus un miroir des responsabilités et des solidarités mondiales.
+Marginales par leur climat, les régions polaires sont au cœur des enjeux mondiaux. **Climat d’abord** : elles concentrent le froid extrême (−89 °C), les **calottes** et le **pergélisol**, et elles abritent environ 70 % de l’**eau douce** de la planète : leur conservation conditionne donc le niveau des mers. **Ensuite, le réchauffement** y est amplifié : la banquise et les glaciers fondent, ce qui menace la **faune** (ours polaire) et les peuples autochtones (**Inuit**), mais aussi ouvre des ressources convoitées — **pétrole et gaz** de la Sibérie et de l’Alaska, poissons des mers du Nord — et de nouvelles **routes** : le **passage du Nord** raccourcit les échanges entre l’Europe et l’Asie. **Enfin**, cette convoitise appelle la **coopération** : le **traité sur l’Antarctique** (1959) y interdit les armes et les revendications, le **Conseil de l’Arctique** coordonne les pays du Nord et les accords climatiques (COP) tentent de freiner la fonte. Les pôles, derniers territoires quasi vierges, sont ainsi devenus un miroir des responsabilités et des solidarités mondiales.
 
 :::erreur Les erreurs qui coûtent des points
 1. Confondre **banquise** (mer) et **calotte** (terre).

@@ -3,9 +3,9 @@
 :::formule Tableau de référence acide / base / sel
 | Type | Espèce libérée dans l’eau | pH | Couleur BBT | Exemples |
 | --- | --- | --- | --- | --- |
-| **Acide** | $\mathrm{H_3O^+}$ (oxonium) | $< 7$ | rouge | $\mathrm{HCl}$, $\mathrm{H_2SO_4}$, $\mathrm{CH_3COOH}$ |
-| **Base** | $\mathrm{OH^-}$ (hydroxyde) | $> 7$ | jaune | $\mathrm{NaOH}$, $\mathrm{NH_3}$, $\mathrm{Ca(OH)_2}$ |
-| **Sel neutre** | — | $= 7$ | bleu | $\mathrm{NaCl}$, $\mathrm{KNO_3}$ |
+| **Acide** | $\mathrm{H_3O^+}$ (oxonium) | $< 7$ | jaune | $\mathrm{HCl}$, $\mathrm{H_2SO_4}$, $\mathrm{CH_3COOH}$ |
+| **Base** | $\mathrm{OH^-}$ (hydroxyde) | $> 7$ | bleu | $\mathrm{NaOH}$, $\mathrm{NH_3}$, $\mathrm{Ca(OH)_2}$ |
+| **Sel neutre** | — | $= 7$ | vert | $\mathrm{NaCl}$, $\mathrm{KNO_3}$ |
 
 | Grandeur | Symbole | Unité |
 | --- | --- | --- |
@@ -34,9 +34,9 @@ $$
 :::formule Gamme de couleurs
 | Couleur observée | Milieu | Plage de pH (repère) | Exemple testé |
 | --- | --- | --- | --- |
-| **Rouge** | acide | $\mathrm{pH < 6{,}3}$ | jus de citron |
-| **Bleu** | neutre | $6{,}5 \leq \mathrm{pH} \leq 7{,}5$ | eau distillée |
-| **Jaune** | basique | $\mathrm{pH > 7{,}6}$ | solution de savon |
+| **Jaune** | acide | $\mathrm{pH < 6{,}0}$ | jus de citron |
+| **Vert** | neutre | $6{,}0 \leq \mathrm{pH} \leq 7{,}6$ | eau distillée |
+| **Bleu** | basique | $\mathrm{pH > 7{,}6}$ | solution de savon |
 
 | Étape | Opération | Précaution |
 | --- | --- | --- |
@@ -74,11 +74,11 @@ $$
 :::formule Échelle de pH de 0 à 14
 | Intervalle | Milieu | Couleur BBT | Repères |
 | --- | --- | --- | --- |
-| $0 - 2$ | très acide | rouge | estomac $\approx 1{,}5$, citron $\approx 2$ |
-| $3 - 6$ | acide | rouge | vinaigre $\approx 3$, café $\approx 5$ |
-| $\approx 7$ | **neutre** | bleu | eau distillée $7$, eau du robinet $\approx 7$ |
-| $8 - 11$ | basique | jaune | eau de mer $\approx 8$, savon $\approx 9$, ammoniac $\approx 11$ |
-| $12 - 14$ | très basique | jaune | eau de Javel $\approx 12$, soude $\approx 14$ |
+| $0 - 2$ | très acide | jaune | estomac $\approx 1{,}5$, citron $\approx 2$ |
+| $3 - 6$ | acide | jaune | vinaigre $\approx 3$, café $\approx 5$ |
+| $\approx 7$ | **neutre** | vert | eau distillée $7$, eau du robinet $\approx 7$ |
+| $8 - 11$ | basique | bleu | eau de mer $\approx 8$, savon $\approx 9$, ammoniac $\approx 11$ |
+| $12 - 14$ | très basique | bleu | eau de Javel $\approx 12$, soude $\approx 14$ |
 
 $$
 \mathrm{pH} < 7 \Rightarrow \text{acide} \qquad \mathrm{pH} = 7 \Rightarrow \text{neutre} \qquad \mathrm{pH} > 7 \Rightarrow \text{basique}

@@ -15,7 +15,7 @@ indices:
 
 Sujet : **« La foi peut-elle se justifier par la raison ? »**
 
-Vous répondrez en vous appuyant sur les textes et les auteurs du programme (Augustin, Boèce, Averroès, Thomas d’Aquain, Ockham, Senghor…).
+Vous répondrez en vous appuyant sur les textes et les auteurs du programme (Augustin, Boèce, Averroès, Thomas d’Aquin, Ockham, Senghor…).
 
 **Barème indicatif :**
 - Analyse des termes et problématique : 4 points
@@ -31,7 +31,7 @@ Vous répondrez en vous appuyant sur les textes et les auteurs du programme (Aug
 
 **I. Oui : la raison peut préparer et fonder la foi (8 pts)**
 - Argument 1 — **Augustin** (354-430, Afrique du Nord) : *crede ut intelligas* — « pour comprendre, crois d’abord » : la foi n’est pas l’irrationnel, elle est le **commencement** d’une compréhension qui approfondit sans cesse (« crois pour que tu comprennes »).
-- Argument 2 — **Thomas d’Aquain** (1225-1274) : les **cinq voies** démontrent rationnellement l’existence de Dieu à partir du monde sensible (moteur immobile, cause première, contingent, degrés, finalité) : la foi a un **fondement rationnel**.
+- Argument 2 — **Thomas d’Aquin** (1225-1274) : les **cinq voies** démontrent rationnellement l’existence de Dieu à partir du monde sensible (moteur immobile, cause première, contingent, degrés, finalité) : la foi a un **fondement rationnel**.
 - Argument 3 — **Boèce** (480-524) : la philosophie console et reconstruit la liberté intérieure : la raison sert le salut de l’homme.
 
 **II. Non : la foi précède la raison et la dépasse (4 pts)**

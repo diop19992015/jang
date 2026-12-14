@@ -46,3 +46,135 @@ Une transition $n = 4 \to n = 2$ de l’hydrogène émet un photon de 2,55 eV. Q
 - [ ] 255 nm
 
 > $\lambda = 1240/2{,}55 = 486$ nm, dans le bleu : c’est la raie $H_\beta$ de la série de Balmer.
+
+## Question
+
+Que vaut l'énergie du niveau $n = 2$ de l'atome d'hydrogène ?
+
+- [ ] $-13{,}6\ \mathrm{eV}$
+- [x] $-3{,}4\ \mathrm{eV}$
+- [ ] $-6{,}8\ \mathrm{eV}$
+- [ ] $0$
+
+> $E_2 = -13{,}6 / 4$.
+
+## Question
+
+Quelle énergie faut-il fournir pour ioniser un atome d'hydrogène pris dans son état fondamental ?
+
+- [ ] $3{,}4\ \mathrm{eV}$
+- [x] $13{,}6\ \mathrm{eV}$
+- [ ] $1{,}51\ \mathrm{eV}$
+- [ ] $0\ \mathrm{eV}$
+
+> L'électron passe du niveau $n = 1$ au niveau $n = \infty$, d'énergie nulle.
+
+## Question
+
+Quelle est l'énergie du photon émis lors de la transition $n = 3 \to n = 2$ ?
+
+- [ ] $3{,}4\ \mathrm{eV}$
+- [x] Environ $1{,}89\ \mathrm{eV}$
+- [ ] $1{,}51\ \mathrm{eV}$
+- [ ] $12{,}1\ \mathrm{eV}$
+
+> $\Delta E = -1{,}51 - (-3{,}4) = 1{,}89\ \mathrm{eV}$, soit environ $656\ \mathrm{nm}$ (raie rouge).
+
+## Question
+
+Pourquoi le spectre d'émission d'un gaz est-il formé de raies ?
+
+- [ ] Parce que le gaz est froid
+- [x] Parce que les niveaux d'énergie de l'atome sont quantifiés
+- [ ] Parce que la lumière est blanche
+- [ ] Parce que le gaz absorbe toute la lumière
+
+> Seules certaines différences d'énergie, donc certaines longueurs d'onde, sont possibles.
+
+## Question
+
+Un atome d'hydrogène à l'état fondamental reçoit un photon de $5\ \mathrm{eV}$. Que se passe-t-il ?
+
+- [ ] Il est ionisé
+- [x] Rien : le photon n'est pas absorbé, car $5\ \mathrm{eV}$ ne correspond à aucune transition
+- [ ] Il passe au niveau $n = 2$
+- [ ] Il émet deux photons
+
+> La transition $1 \to 2$ exige exactement $10{,}2\ \mathrm{eV}$.
+
+## Question
+
+Dans quel domaine se trouvent les raies de la série de Lyman ?
+
+- [ ] Le visible
+- [x] L'ultraviolet
+- [ ] L'infrarouge
+- [ ] Les ondes radio
+
+> Elles correspondent aux retours vers le niveau $n = 1$.
+
+## Question
+
+Qu'est-ce que l'état fondamental d'un atome ?
+
+- [ ] Son état le plus énergétique
+- [x] Son état de plus basse énergie, le plus stable
+- [ ] Son état ionisé
+- [ ] Son état à haute température
+
+> Les autres états sont des états excités.
+
+## Question
+
+Que représente un diagramme des niveaux d'énergie ?
+
+- [ ] Les positions des électrons dans l'espace
+- [x] Les valeurs d'énergie permises de l'atome, et les transitions possibles entre elles
+- [ ] La masse de l'atome
+- [ ] La charge du noyau
+
+> Une flèche vers le bas représente une émission.
+
+## Question
+
+Quel est l'intérêt de l'analyse spectrale de la lumière des étoiles ?
+
+- [ ] Mesurer leur masse directement
+- [x] Identifier les éléments chimiques présents dans leur atmosphère
+- [ ] Connaître leur âge exact
+- [ ] Mesurer leur distance au Soleil
+
+> Chaque élément a ses raies caractéristiques, comme une empreinte.
+
+## Question
+
+Un photon de longueur d'onde $486\ \mathrm{nm}$ correspond à quelle énergie ?
+
+- [ ] Environ $1{,}9\ \mathrm{eV}$
+- [x] Environ $2{,}55\ \mathrm{eV}$
+- [ ] Environ $3{,}4\ \mathrm{eV}$
+- [ ] Environ $10{,}2\ \mathrm{eV}$
+
+> $E = 1240 / 486 \approx 2{,}55\ \mathrm{eV}$ : c'est la transition $4 \to 2$.
+
+## Question
+
+Quel physicien a proposé un modèle de l'atome d'hydrogène à niveaux d'énergie quantifiés, en 1913 ?
+
+- [ ] Isaac Newton
+- [x] Niels Bohr
+- [ ] Ernest Rutherford
+- [ ] John Dalton
+
+> Son modèle explique les raies du spectre de l'hydrogène.
+
+## Question
+
+Que se passe-t-il si un électron de $12\ \mathrm{eV}$ (et non un photon) heurte un atome d'hydrogène dans son état fondamental ?
+
+- [ ] Rien, car il faut exactement $10{,}2\ \mathrm{eV}$
+- [x] L'atome peut passer au niveau $n = 2$ en prenant $10{,}2\ \mathrm{eV}$, l'électron gardant le reste
+- [ ] L'atome est forcément ionisé
+- [ ] L'électron est absorbé entièrement
+
+> Contrairement à un photon, un électron peut céder une partie seulement de son énergie.

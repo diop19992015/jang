@@ -19,7 +19,7 @@ source: https://samacours.com/programmes/premiere/mathematiques
 :::formule Définition
 Une **isométrie** transforme chaque segment en un segment de **même longueur** :
 $$
-\overline{AB} = \overline{A'B'} \qquad \text{pour tout couple de points } A,\ B.
+AB = A'B' \qquad \text{pour tout couple de points } A,\ B.
 $$
 
 :::
@@ -34,7 +34,7 @@ Longueurs · angles · aires · alignement · parallélisme.
 | --- | --- | --- |
 | **Translation** de vecteur $\vec{v}$ | oui (directe) | **aucun** (si $\vec{v} \neq \vec{0}$) |
 | **Rotation** de centre $O$, d’angle $\alpha$ | oui (directe) | $O$ **seul** |
-| **Symétrie centrale** de centre $O$ | non (indirecte) | $O$ **seul** |
+| **Symétrie centrale** de centre $O$ | oui (directe : rotation d’angle $\pi$) | $O$ **seul** |
 | **Symétrie orthogonale** d’axe $(\Delta)$ | non (indirecte) | tous les points de $(\Delta)$ |
 
 :::
@@ -44,9 +44,9 @@ La composée de deux isométries est **toujours une isométrie**.
 
 | $T_1$ \ $T_2$ | Translation | Rotation | Symétrie orthog. |
 | --- | --- | --- | --- |
-| Translation | Translation | Rotation | Symétrie orthog. |
-| Rotation | Rotation | Rotation | Symétrie orthog. |
-| Symétrie orthog. | Symétrie orthog. | Symétrie orthog. | Translation ou symétrie centrale |
+| Translation | Translation | Rotation | Symétrie orthog. ou glissée |
+| Rotation | Rotation | Rotation ou translation | Symétrie orthog. ou glissée |
+| Symétrie orthog. | Symétrie orthog. ou glissée | Symétrie orthog. ou glissée | Translation ou rotation |
 
 :::
 
@@ -79,8 +79,9 @@ La composée de deux isométries est **toujours une isométrie**.
 - **Isométrie** : transformation conservant toutes les distances.
 - **Point invariant** (ou point fixe) : point tel que $T(M) = M$.
 - **Ensemble des points invariants** : l’axe pour une symétrie orthogonale, le centre pour une rotation ou une symétrie centrale, vide pour une translation.
-- **Transformation directe** : conserve le sens de parcours (translation, rotation).
-- **Transformation indirecte** : inverse le sens de parcours (symétries).
+- **Transformation directe** : conserve le sens de parcours (translation, rotation, symétrie centrale).
+- **Transformation indirecte** : inverse le sens de parcours (symétrie orthogonale, symétrie glissée).
+- **Symétrie glissée** : symétrie orthogonale suivie d’une translation de vecteur non nul parallèle à son axe ; aucun point invariant.
 - **Composition** : application d’une transformation après une autre ($T_2 \circ T_1$).
 - **Vecteur de translation** : déplacement commun à tous les points.
 - **Centre et angle de rotation** : point fixe et amplitude du tour.

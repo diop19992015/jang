@@ -51,7 +51,7 @@ L’amplitude de Tambacounda est de **9 °C** (34 − 25). Elle dépasse celle d
 
 **3. La fraîcheur du Fouta Djallon (3 pts).**
 
-Le Fouta Djallon, bien que de même latitude que les plaines sénégalaises, est un **relief** qui culmine autour de **1 500 m** : comme l’air se refroidit d’environ **6,5 °C par kilomètre**, l’altitude lui fait gagner près de **10 °C** de fraîcheur par rapport au niveau de la mer. C’est le facteur **altitude** qui agit ici, indépendant de la latitude — d’où des températures moyennes nettement plus basses et une végétation plus verte.
+Le Fouta-Djalon, en Guinée, bien que situé à une latitude proche de celle du sud du Sénégal, est un **relief** qui culmine autour de **1 500 m** : comme l’air se refroidit d’environ **6,5 °C par kilomètre**, l’altitude lui fait gagner près de **10 °C** de fraîcheur par rapport au niveau de la mer. C’est le facteur **altitude** qui agit ici, indépendant de la latitude — d’où des températures moyennes nettement plus basses et une végétation plus verte.
 
 **4. Le phénomène du document B (3 pts).**
 
@@ -63,7 +63,7 @@ L’**harmattan** est un **vent du nord-est** qui descend du **Sahara** en saiso
 
 **6. Synthèse (6 pts).**
 
-Les facteurs du climat expliquent la diversité des milieux du Sénégal. La **latitude** (12-17° N) donne la base chaude du pays, mais la répartition des pluies vient des **vents** : en été, la **mousson** de l’Atlantique apporte l’humidité de l’**hivernage**, ce qui permet au sud (Casamance, Niokolo-Koba) d’être plus verdoyant que le nord sahélien. L’**altitude** du **Fouta Djallon** (1 500 m, ≈ −10 °C) crée un massif frais, berceau des fleuves (Sénégal, Gambie, Casamance). La **continentalité** oppose le littoral de **Dakar** (amplitude 5 °C, tempéré par l’océan et le courant des **Canaries**) à l’intérieur de **Tambacounda** (amplitude 9 °C, étés très chauds, hiver sous l’**harmattan**). Enfin, la **nature du sol** différencie les espaces : sables littoraux, terres de Niokolo-Koba, marécages du delta. Cette diversité — du sahélien au subéquatorial — commande l’agriculture (mil, arachide, riz), l’élevage et la localisation des populations.
+Les facteurs du climat expliquent la diversité des milieux du Sénégal. La **latitude** (12-17° N) donne la base chaude du pays, mais la répartition des pluies vient des **vents** : en été, la **mousson** de l’Atlantique apporte l’humidité de l’**hivernage**, ce qui permet au sud (Casamance, Niokolo-Koba) d’être plus verdoyant que le nord sahélien. L’**altitude** du **Fouta Djallon** (1 500 m, ≈ −10 °C) crée un massif frais, berceau des fleuves Sénégal et Gambie. La **continentalité** oppose le littoral de **Dakar** (amplitude 5 °C, tempéré par l’océan et le courant des **Canaries**) à l’intérieur de **Tambacounda** (amplitude 9 °C, étés très chauds, hiver sous l’**harmattan**). Enfin, la **nature du sol** différencie les espaces : sables littoraux, terres de Niokolo-Koba, marécages du delta. Cette diversité — du sahélien au subéquatorial — commande l’agriculture (mil, arachide, riz), l’élevage et la localisation des populations.
 
 :::erreur Les erreurs qui coûtent des points
 1. Ne pas **calculer** l’amplitude avant de comparer deux stations.

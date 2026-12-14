@@ -60,9 +60,9 @@
 :::remarque Généralisation
 Pour $n$ couples de gènes **indépendants** et à dominance complète :
 $$
-\text{gamètes} = 2^n \qquad \text{classes phénotypiques F2} = 3^n \qquad \text{effectifs F2} = 4^n
+\text{gamètes} = 2^n \qquad \text{phénotypes F2} = 2^n \qquad \text{génotypes F2} = 3^n \qquad \text{combinaisons de gamètes} = 4^n
 $$
-$n = 2$ : $4$ gamètes, $9$ classes… en réalité $3^2 = 9$ combinaisons de phénotypes, $4^2 = 16$ zygotes.
+$n = 2$ : $4$ gamètes, $2^2 = 4$ phénotypes ($9:3:3:1$), $3^2 = 9$ génotypes, $4^2 = 16$ combinaisons de gamètes.
 :::
 
 ## Interprétation chromosomique des lois

@@ -64,7 +64,7 @@ Les causes sont de trois ordres.
 
 **5. La création de l'URSS.**
 
-L'URSS (Union des républiques socialistes soviétiques) est proclamée le **30 décembre 1922** par la réunion de quatre républiques : la **Russie** (RSFSR), l'**Ukraine**, la **Biélorussie** et la **Transcaucalie**. C'est une **fédération** de républiques socialistes, chacune dotée d'une certaine autonomie, mais placée sous l'autorité du **Parti communiste unique** dirigé depuis Moscou. L'URSS organise une économie planifiée au service de la construction du socialisme : elle devient, après la Première Guerre mondiale et la guerre civile, un nouveau grand pays sur la scène internationale.
+L'URSS (Union des républiques socialistes soviétiques) est proclamée le **30 décembre 1922** par la réunion de quatre républiques : la **Russie** (RSFSR), l'**Ukraine**, la **Biélorussie** et la **Transcaucasie**. C'est une **fédération** de républiques socialistes, chacune dotée d'une certaine autonomie, mais placée sous l'autorité du **Parti communiste unique** dirigé depuis Moscou. L'URSS organise une économie planifiée au service de la construction du socialisme : elle devient, après la Première Guerre mondiale et la guerre civile, un nouveau grand pays sur la scène internationale.
 
 *Barème : 1 pt pour la date exacte (30 décembre 1922) ; 1 pt pour les républiques fondatrices ; 1 pt pour la nature du régime (fédération socialiste à parti unique).*
 

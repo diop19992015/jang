@@ -115,7 +115,7 @@ $$
 
 La solution est nettement basique, comme l’attend d’un excès de soude (le pH tend vers 13,1 qui est celui du titrant pur à 0,1 mol·L$^{-1}$).
 
-**9.** On choisit le **bleu de bromothymol** (zone de virage 6,0 – 7,6) ou le **tournesol** : le pH d’équivalence de ce dosage fort/fort vaut 7, donc l’indicateur doit virer autour de 7, dans la portion verticale de la courbe. La phénolphtaléin (virage 8 – 10) serait trop tardive et fausserait le relevé du volume équivalent.
+**9.** On choisit le **bleu de bromothymol** (zone de virage 6,0 – 7,6) ou le **tournesol** : le pH d’équivalence de ce dosage fort/fort vaut 7, donc l’indicateur doit virer autour de 7, dans la portion verticale de la courbe. La phénolphtaléine (virage 8 – 10) serait trop tardive et fausserait le relevé du volume équivalent.
 
 :::methode Ce que le correcteur attend
 - $pH_{\text{initial}} = 0{,}7$ avec $\log 2 = 0{,}3$.

@@ -46,3 +46,135 @@ Quelle organisation internationale est créée en 1945 pour maintenir la paix da
 - [ ] Le pacte de Varsovie
 
 > L’ONU est créée le 26 juin 1945 à San Francisco et entre en vigueur le 24 octobre 1945 : elle remplace la SDN, jugée impuissante. La SDN datait de 1920 et le pacte de Varsovie (1955) est le traité militaire du bloc soviétique.
+
+## Question
+
+Pourquoi le traité de Versailles (1919) est-il une cause lointaine de la Deuxième Guerre mondiale ?
+
+- [ ] Parce qu'il favorise l'Allemagne.
+- [x] Parce que les Allemands le jugent humiliant et veulent le remettre en cause.
+- [ ] Parce qu'il crée l'ONU.
+- [ ] Parce qu'il donne des colonies à l'Allemagne.
+
+> Les Allemands parlent d'un « diktat » : Hitler exploite cette rancœur pour justifier sa politique de revanche.
+
+## Question
+
+Quand Hitler devient-il chancelier d'Allemagne ?
+
+- [ ] Le 1er septembre 1939
+- [ ] Le 28 juin 1919
+- [x] Le 30 janvier 1933
+- [ ] Le 8 mai 1945
+
+> Nommé chancelier en 1933, Hitler installe rapidement une dictature totalitaire.
+
+## Question
+
+Que signe l'Allemagne avec l'URSS le 23 août 1939 ?
+
+- [ ] Un traité de paix définitif.
+- [x] Un pacte de non-agression (pacte germano-soviétique).
+- [ ] Une alliance contre l'Italie.
+- [ ] La capitulation de l'URSS.
+
+> Ce pacte protège Hitler à l'est : une semaine plus tard, il envahit la Pologne.
+
+## Question
+
+Quel pays l'Italie de Mussolini envahit-elle en 1935 ?
+
+- [ ] La Pologne
+- [ ] La France
+- [x] L'Éthiopie
+- [ ] Le Sénégal
+
+> L'agression contre l'Éthiopie montre l'impuissance de la SDN face aux dictatures.
+
+## Question
+
+Quand la France signe-t-elle l'armistice avec l'Allemagne ?
+
+- [x] Le 22 juin 1940
+- [ ] Le 18 juin 1940
+- [ ] Le 6 juin 1944
+- [ ] Le 11 novembre 1918
+
+> Après la défaite, le maréchal Pétain signe l'armistice ; le régime de Vichy collabore avec l'Allemagne.
+
+## Question
+
+Quel événement du 18 juin 1940 lance la Résistance française ?
+
+- [ ] Le débarquement de Normandie
+- [ ] L'armistice
+- [x] L'appel du général de Gaulle depuis Londres
+- [ ] La création de l'ONU
+
+> De Gaulle appelle les Français à continuer le combat : c'est le début de la France libre.
+
+## Question
+
+Quel événement fait entrer les États-Unis dans la guerre ?
+
+- [ ] L'invasion de la Pologne
+- [ ] La bataille de Stalingrad
+- [x] L'attaque japonaise sur Pearl Harbor, le 7 décembre 1941
+- [ ] Le bombardement d'Hiroshima
+
+> Le Japon attaque la flotte américaine à Hawaï : les États-Unis déclarent la guerre au Japon, puis à l'Allemagne et à l'Italie.
+
+## Question
+
+Quelle bataille marque le tournant de la guerre à l'Est (1942-1943) ?
+
+- [x] Stalingrad
+- [ ] Verdun
+- [ ] Monte Cassino
+- [ ] Pearl Harbor
+
+> La capitulation allemande à Stalingrad (février 1943) marque le début du recul allemand.
+
+## Question
+
+Quelles villes japonaises sont détruites par la bombe atomique en août 1945 ?
+
+- [ ] Tokyo et Kyoto
+- [ ] Pékin et Shanghai
+- [x] Hiroshima et Nagasaki
+- [ ] Osaka et Kobe
+
+> Les bombes des 6 et 9 août 1945 conduisent à la capitulation du Japon le 2 septembre 1945.
+
+## Question
+
+Qu'est-ce que la Shoah ?
+
+- [ ] Un traité de paix.
+- [ ] Une bataille navale.
+- [x] Le génocide d'environ $6$ millions de Juifs par les nazis.
+- [ ] Une conférence internationale.
+
+> Les nazis organisent l'extermination systématique des Juifs d'Europe, notamment dans les camps d'extermination.
+
+## Question
+
+Quelles sont les deux superpuissances qui dominent le monde après 1945 ?
+
+- [ ] La France et le Royaume-Uni
+- [x] Les États-Unis et l'URSS
+- [ ] L'Allemagne et le Japon
+- [ ] La Chine et l'Inde
+
+> L'Europe est affaiblie : les États-Unis et l'URSS dominent le monde, ce qui mène à la guerre froide.
+
+## Question
+
+Quelle loi abolit le travail forcé dans les colonies françaises en 1946 ?
+
+- [ ] La loi Lamine Guèye
+- [ ] La loi-cadre Defferre
+- [x] La loi Houphouët-Boigny du 11 avril 1946
+- [ ] Les accords d'Évian
+
+> Défendue par le député ivoirien Félix Houphouët-Boigny, elle met fin au travail forcé ; la loi Lamine Guèye (7 mai 1946) donne la citoyenneté.

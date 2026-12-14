@@ -60,7 +60,7 @@ Le **test à la flamme** (ou essai de flamme) consiste à projeter un peu de sub
 | --- | --- |
 | $\mathrm{Na^+}$ (sodium) | **jaune intense** (très sensible) |
 | $\mathrm{K^+}$ (potassium) | **violet** (via un verre bleu car le jaune du sodium le masque) |
-| $\mathrm{Ca^{2+}}$ (calcium) | **rouge-orchidée** (rouge orangé) |
+| $\mathrm{Ca^{2+}}$ (calcium) | **rouge brique** (rouge orangé) |
 | $\mathrm{Ba^{2+}}$ (baryum) | vert-jaune |
 | $\mathrm{Cu^{2+}}$ (cuivre) | **vert-bleu** |
 | $\mathrm{Sr^{2+}}$ (strontium) | rouge carmin |
@@ -127,7 +127,7 @@ $\mathrm{Al(OH)_3}$ et $\mathrm{Zn(OH)_2}$ (précipités **blancs**) se **rediss
 
 :::methode Caractériser un ion inconnu
 1. **Observer** la solution : couleur (cuivre bleu, fer III jaune) ou incolore.
-2. **Essai à la flamme** si cation métallique (sodium jaune, potassium violet, calcium orchidée, cuivre vert-bleu).
+2. **Essai à la flamme** si cation métallique (sodium jaune, potassium violet, calcium rouge brique, cuivre vert-bleu).
 3. **Ajouter un réactif** : $\mathrm{NaOH}$ (précipité + couleur), puis excès de $\mathrm{NaOH}$ (précipité blanc soluble → $\mathrm{Al^{3+}}$/$\mathrm{Zn^{2+}}$).
 4. **Décrire** chaque observation : « précipité bleu », « dégagement de gaz », « solution décolorée » — puis écrire l’équation.
 5. Conclusion : l’ion est identifié par la **couleur + comportement**, jamais par un seul critère.
@@ -143,7 +143,7 @@ $\mathrm{Al(OH)_3}$ et $\mathrm{Zn(OH)_2}$ (précipités **blancs**) se **rediss
 ## Ce qu’il faut retenir
 
 - **Couleur de l’ion en solution** : $\mathrm{Cu^{2+}}$ bleu, $\mathrm{Fe^{3+}}$ jaune, $\mathrm{Fe^{2+}}$ vert pâle, $\mathrm{MnO_4^-}$ violet ; $\mathrm{Na^+}$, $\mathrm{K^+}$, $\mathrm{Ca^{2+}}$, $\mathrm{Cl^-}$, $\mathrm{SO_4^{2-}}$ : incolores.
-- **Test à la flamme** : sodium **jaune intense**, potassium **violet** (verre bleu), calcium **rouge-orchidée**, cuivre **vert-bleu** ; nettoyer le fil, flamme bleue.
+- **Test à la flamme** : sodium **jaune intense**, potassium **violet** (verre bleu), calcium **rouge brique**, cuivre **vert-bleu** ; nettoyer le fil, flamme bleue.
 - **Précipitation** : ion + réactif → composé **insoluble (s)** ; $\mathrm{Fe(OH)_3}$ brun-rouge, $\mathrm{Cu(OH)_2}$ bleu, $\mathrm{Mg(OH)_2}$ blanc, $\mathrm{Al(OH)_3}$/$\mathrm{Zn(OH)_2}$ blancs **solubles en excès de NaOH**.
 - Chaque observation se décrit (couleur du précipité, gaz dégagé) et se traduit par une **équation bilan avec états**.
 - L’identification combine toujours **couleur + essai à la flamme + réaction** — un seul critère ne suffit pas.

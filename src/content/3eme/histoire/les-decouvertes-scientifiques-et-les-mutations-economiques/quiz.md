@@ -45,4 +45,136 @@ Quel équipement est ouvert en 1869 et raccourcit considérablement la route mar
 - [x] Le canal de Suez
 - [ ] Le tunnel sous la Manche
 
-> Le canal de Suez est inauguré en 1869 : il relie la Méditerranée à la mer Rouge. Le canal de Panama, lui, n’est achevé qu’en 1915.
+> Le canal de Suez est inauguré en 1869 : il relie la Méditerranée à la mer Rouge. Le canal de Panama, lui, n’est ouvert qu’en 1914.
+
+## Question
+
+Quelle énergie domine la première révolution industrielle ?
+
+- [ ] L'électricité
+- [ ] Le pétrole
+- [x] Le charbon, avec la machine à vapeur
+- [ ] Le nucléaire
+
+> La première révolution industrielle (vers 1760-1840, en Angleterre) repose sur le charbon et la vapeur.
+
+## Question
+
+Qui invente l'ampoule électrique à incandescence en 1879 ?
+
+- [x] Thomas Edison
+- [ ] Graham Bell
+- [ ] Karl Benz
+- [ ] Guglielmo Marconi
+
+> L'ampoule d'Edison permet l'éclairage électrique des villes et des maisons.
+
+## Question
+
+Quelle invention de 1876 est due à Graham Bell ?
+
+- [ ] Le cinéma
+- [ ] La dynamo
+- [x] Le téléphone
+- [ ] L'avion
+
+> Le téléphone révolutionne les communications à distance.
+
+## Question
+
+Qui construit la première automobile à moteur à essence, en 1885 ?
+
+- [ ] Henry Ford
+- [x] Karl Benz
+- [ ] Les frères Wright
+- [ ] Thomas Edison
+
+> Benz construit la première automobile ; Ford la rend accessible grâce au travail à la chaîne (1913).
+
+## Question
+
+Qu'apporte la chaîne de montage de Ford en 1913 ?
+
+- [ ] Elle rend les voitures plus chères.
+- [x] Elle permet de produire en grande série à moindre coût.
+- [ ] Elle supprime le besoin d'ouvriers.
+- [ ] Elle fonctionne à la vapeur.
+
+> Le travail à la chaîne divise les tâches : la Ford T devient une voiture populaire.
+
+## Question
+
+Quel événement de 1903 ouvre l'ère de l'aviation ?
+
+- [ ] Le premier vol en montgolfière
+- [x] Le premier vol motorisé des frères Wright
+- [ ] Le premier vol de Blériot au-dessus de la Manche
+- [ ] L'ouverture du canal de Panama
+
+> Les frères Wright réalisent le premier vol d'un avion à moteur aux États-Unis.
+
+## Question
+
+Quelle invention de 1895 est due aux frères Lumière ?
+
+- [ ] Le téléphone
+- [ ] L'ampoule
+- [x] Le cinématographe
+- [ ] La radio
+
+> Les frères Lumière présentent les premières projections de cinéma à Paris en 1895.
+
+## Question
+
+Quelle nouvelle industrie se développe grâce aux colorants, aux engrais et à la dynamite ?
+
+- [ ] Le textile
+- [x] La chimie
+- [ ] L'agriculture
+- [ ] La pêche
+
+> La chimie fournit colorants, engrais, explosifs (dynamite de Nobel, 1867) et médicaments.
+
+## Question
+
+Quels pays dépassent le Royaume-Uni et dominent l'industrie mondiale vers 1914 ?
+
+- [ ] La France et l'Italie
+- [x] L'Allemagne et les États-Unis
+- [ ] La Russie et le Japon
+- [ ] L'Espagne et le Portugal
+
+> L'Allemagne et les États-Unis deviennent les premières puissances industrielles grâce à l'acier, la chimie et l'électricité.
+
+## Question
+
+À quoi sert principalement le pétrole à partir de la fin du XIXe siècle ?
+
+- [x] À alimenter les moteurs à explosion (essence, gazole).
+- [ ] À fabriquer de l'acier.
+- [ ] À produire de la vapeur pour les locomotives uniquement.
+- [ ] À fabriquer du papier.
+
+> Le pétrole devient le carburant de l'automobile et, plus tard, de l'aviation.
+
+## Question
+
+Que permet la dynamo de Gramme (1870) ?
+
+- [ ] Fabriquer de l'acier.
+- [ ] Extraire le pétrole.
+- [x] Produire du courant électrique en grande quantité.
+- [ ] Faire voler les avions.
+
+> La dynamo transforme le mouvement en électricité : on peut alimenter usines, tramways et éclairage.
+
+## Question
+
+Quelle conséquence les transports rapides ont-ils sur l'économie vers 1900 ?
+
+- [ ] Ils isolent les pays les uns des autres.
+- [ ] Ils réduisent le commerce mondial.
+- [x] Ils favorisent une première mondialisation des échanges.
+- [ ] Ils mettent fin à l'industrie.
+
+> Chemins de fer, paquebots, canaux de Suez (1869) et de Panama (1914) accélèrent le commerce entre continents.

@@ -3,7 +3,7 @@
 | Position | Pronom | Ce qu’il sait | Effet |
 | --- | --- | --- | --- |
 | Homodiégétique (interne) | *je, nous* | ce qu’il voit, entend, ressent | intimité, subjectivité |
-| Hétérodiagétique (externe) | *il* | tout (omniscient) ou presque | distance, bilan, ironie |
+| Hétérodiégétique (externe) | *il* | tout (omniscient) ou presque | distance, bilan, ironie |
 | Personnage témoin | *il* / *je* | une partie de l’action | doute, relativité |
 | Narrateur absent | *il* | rien de plus qu’un observateur | objectivité apparente |
 

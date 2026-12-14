@@ -46,3 +46,135 @@ Pourquoi le coton absorbe-t-il bien l’eau ?
 - [ ] Parce qu’il est fabriqué à partir du pétrole
 
 > Les fonctions alcool $\mathrm{-OH}$ de la cellulose forment des liaisons hydrogène avec l’eau : c’est l’hygrométrie forte des fibres végétales.
+
+## Question
+
+Quelle odeur dégage la laine en brûlant ?
+
+- [ ] Une odeur de papier brûlé
+- [x] Une odeur de cheveu ou de corne brûlés
+- [ ] Une odeur de vinaigre
+- [ ] Aucune odeur
+
+> La laine est formée de protéines, comme les cheveux.
+
+## Question
+
+À partir de quels monomères obtient-on le nylon 6,6 ?
+
+- [ ] L'éthylène et le chlore
+- [x] L'hexane-1,6-diamine et l'acide hexanedioïque (acide adipique)
+- [ ] Le glucose seul
+- [ ] Le styrène
+
+> Leur polycondensation élimine de l'eau et forme des liaisons amide.
+
+## Question
+
+Quel chimiste a mis au point le nylon dans les années 1930 ?
+
+- [ ] Louis Pasteur
+- [x] Wallace Carothers
+- [ ] Antoine Lavoisier
+- [ ] Marie Curie
+
+> Il travaillait pour l'entreprise DuPont.
+
+## Question
+
+Pourquoi un vêtement en polyester sèche-t-il vite ?
+
+- [ ] Parce qu'il est épais
+- [x] Parce que ses fibres absorbent très peu d'eau
+- [ ] Parce qu'il est en coton
+- [ ] Parce qu'il contient du sel
+
+> Il est en revanche moins agréable par forte chaleur humide.
+
+## Question
+
+Pourquoi repasse-t-on les tissus synthétiques à basse température ?
+
+- [ ] Pour économiser l'électricité seulement
+- [x] Parce que leurs fibres thermoplastiques peuvent fondre
+- [ ] Parce qu'ils ne se froissent jamais
+- [ ] Parce qu'ils brûlent sans flamme
+
+> Le coton et le lin supportent des températures plus élevées.
+
+## Question
+
+La cellulose est un polymère naturel de quelle molécule ?
+
+- [ ] Un acide aminé
+- [x] Le glucose
+- [ ] L'éthylène
+- [ ] Le glycérol
+
+> Elle forme les parois des cellules végétales.
+
+## Question
+
+Une cellulose a une masse molaire de $324\,000\ \mathrm{g\cdot mol^{-1}}$. Quel est son degré de polymérisation (motif $C_6H_{10}O_5$, $162\ \mathrm{g\cdot mol^{-1}}$) ?
+
+- [ ] $200$
+- [x] $2\,000$
+- [ ] $20\,000$
+- [ ] $162$
+
+> $n = 324\,000 / 162$.
+
+## Question
+
+De quelle matière première est issue la viscose (rayonne) ?
+
+- [ ] Du pétrole
+- [x] De la cellulose du bois, transformée chimiquement
+- [ ] De la laine
+- [ ] Du charbon
+
+> C'est une fibre artificielle, et non synthétique.
+
+## Question
+
+Quelle fibre synthétique imite la laine ?
+
+- [ ] Le nylon
+- [x] L'acrylique (polyacrylonitrile)
+- [ ] La viscose
+- [ ] Le lin
+
+> Elle est légère, chaude et ne feutre pas.
+
+## Question
+
+Quel est l'intérêt d'un tissu mélangé polyester-coton ?
+
+- [ ] Il est plus lourd
+- [x] Il associe le confort du coton à la résistance et au séchage rapide du polyester
+- [ ] Il ne peut pas être lavé
+- [ ] Il est imperméable à l'air
+
+> Il se froisse aussi moins qu'un tissu en coton pur.
+
+## Question
+
+Quelle société encadre la culture du coton au Sénégal ?
+
+- [ ] La SONATEL
+- [x] La SODEFITEX
+- [ ] La SENELEC
+- [ ] La SDE
+
+> Le coton est surtout cultivé dans le sud-est du pays.
+
+## Question
+
+Que risque un pull en laine lavé à l'eau très chaude et frotté fortement ?
+
+- [ ] De devenir plus grand
+- [x] De rétrécir et de feutrer
+- [ ] De changer de couleur seulement
+- [ ] De fondre
+
+> Les écailles des fibres de laine s'accrochent entre elles.

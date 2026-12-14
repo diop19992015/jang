@@ -57,3 +57,124 @@ En quelle année le Prophète ﷺ est-il décédé ?
 - [ ] 661
 
 > Après le pèlerinage d'adieu, il décède à Médine en 632 (an 11 de l'Hégire).
+
+## Question
+
+En quelle année est né le Prophète Muhammad ﷺ, selon la tradition ?
+
+- [ ] 610
+- [x] Vers 570, l'« Année de l'éléphant »
+- [ ] 622
+- [ ] 632
+
+> Il naît à La Mecque, dans la tribu de Quraych.
+
+## Question
+
+Où a eu lieu la première révélation, en 610 ?
+
+- [ ] À Médine
+- [x] Dans la grotte de Hira, près de La Mecque
+- [ ] À Jérusalem
+- [ ] À Taïf
+
+> L'ange Jibrîl lui transmet les premiers versets.
+
+## Question
+
+Qui fut la première personne à croire au message du Prophète ﷺ ?
+
+- [ ] Abû Bakr
+- [x] Khadîja, son épouse
+- [ ] Ali
+- [ ] Omar
+
+> Elle le soutient dès la première révélation.
+
+## Question
+
+Qui sont les Muhâjirûn ?
+
+- [ ] Les habitants de Médine
+- [x] Les musulmans qui ont émigré de La Mecque vers Médine
+- [ ] Les tribus juives de Médine
+- [ ] Les Quraychites
+
+> Ils ont quitté leurs biens pour suivre le Prophète.
+
+## Question
+
+Qu'est-ce que la mu'âkhât ?
+
+- [ ] Un impôt
+- [x] La fraternisation entre un émigré et un Ansârî, qui partagent leurs biens
+- [ ] Une bataille
+- [ ] Une prière
+
+> Elle soude la jeune communauté de Médine.
+
+## Question
+
+Quelle bataille a lieu en 625 au pied d'une montagne proche de Médine ?
+
+- [ ] Badr
+- [x] Uhud
+- [ ] Khandaq
+- [ ] Hunayn
+
+> Les musulmans y subissent un revers.
+
+## Question
+
+Pourquoi la bataille de 627 est-elle appelée bataille du Fossé (Khandaq) ?
+
+- [ ] Parce qu'elle se déroule dans une vallée
+- [x] Parce que les musulmans creusent une tranchée pour défendre Médine
+- [ ] Parce qu'elle a lieu dans un puits
+- [ ] Parce qu'elle se déroule en mer
+
+> L'idée est attribuée à Salmân al-Fârisî.
+
+## Question
+
+Que conclut le Prophète ﷺ avec les Quraych en 628 ?
+
+- [ ] Le pacte de Médine
+- [x] Le traité de Hudaybiya, une trêve
+- [ ] La fraternisation
+- [ ] Le serment d'Aqaba
+
+> La trêve permet la diffusion pacifique de l'islam.
+
+## Question
+
+En quelle année le Prophète ﷺ entre-t-il à La Mecque ?
+
+- [ ] 622
+- [x] 630
+- [ ] 610
+- [ ] 624
+
+> Il y entre presque sans combat et purifie la Kaaba des idoles.
+
+## Question
+
+Comment s'appelait Médine avant l'Hégire ?
+
+- [ ] Taïf
+- [x] Yathrib
+- [ ] Khaybar
+- [ ] Tabûk
+
+> Elle devient « la ville du Prophète » (Madînat an-Nabî).
+
+## Question
+
+Qui devient le premier calife après la mort du Prophète ﷺ ?
+
+- [ ] Omar
+- [x] Abû Bakr
+- [ ] Othman
+- [ ] Ali
+
+> Il est choisi en 632 par les compagnons réunis.

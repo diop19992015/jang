@@ -13,7 +13,7 @@ objectifs:
 ---
 
 :::remarque À quoi ça sert au BAC ?
-Toute la biologie cellulaire du BAC repose sur des **données expérimentales** : micrographies, résultats de centrifugation, autocographies. Savoir dire « quelle technique produit ce résultat » est un classique : grossissement et résolution du microscope, rôle de la coloration, principe de la centrifugation différentielle et logique du traceur radioactif. C’est aussi le chapitre qui vous permet d’expliquer un protocole complet.
+Toute la biologie cellulaire du BAC repose sur des **données expérimentales** : micrographies, résultats de centrifugation, autoradiographies. Savoir dire « quelle technique produit ce résultat » est un classique : grossissement et résolution du microscope, rôle de la coloration, principe de la centrifugation différentielle et logique du traceur radioactif. C’est aussi le chapitre qui vous permet d’expliquer un protocole complet.
 :::
 
 ## Le prélèvement et la coloration
@@ -27,7 +27,7 @@ Le **prélèvement** consiste à prélever une partie d’organisme ou de cellul
 | --- | --- | --- |
 | Prélèvement | obtenir le matériel biologique | frottis de sang, coupe de tissu, racine d’oignon |
 | Fixation | coller les cellules sur la lame | alcool, flamme douce |
-| **Coloration** | révéler les constituants invisibles | colorant = **dye** choisi selon la cible |
+| **Coloration** | révéler les constituants invisibles | colorant choisi selon la cible |
 | Montage | observer | lame + lamelle, immersion si besoin |
 :::
 
@@ -41,7 +41,7 @@ Le **prélèvement** consiste à prélever une partie d’organisme ou de cellul
 :::
 
 :::remarque Vivant ou mort ?
-Une **coloration** tue presque toujours les cellules : elle n’est possible que sur cellules fixées. Pour étudier une cellule **vivante**, on observe sans coloration (ex. : mouvements de l’eau dans les cellules végétales) ou avec des marqueurs non toxiques. C’est le sens de la mention « étude de la cellule **vivante** ».
+La plupart des **colorations** (fuchsine, éosine, hémalun) exigent une **fixation**, qui tue les cellules. Pour étudier une cellule **vivante**, on observe sans coloration (ex. : mouvements de l’eau dans les cellules végétales) ou avec des **colorants vitaux** très dilués, non toxiques : **rouge neutre** (vacuoles), **vert Janus** (mitochondries). C’est le sens de la mention « étude de la cellule **vivante** ».
 :::
 
 :::erreur Attention
@@ -78,7 +78,7 @@ Pour vérifier qu’un constituant est bien isolé, on dose une **activité enzy
 ## Les traceurs radioactifs
 
 :::definition Traceur radioactif
-Un **traceur radioactif** est un isotope instable (¹⁴C, ³H, ³²P, ³⁵S) introduit dans une réaction biologique, dont la radioactivité permet de **suivre le parcours** d’une substance grâce à la détection (autocographie, comptage).
+Un **traceur radioactif** est un isotope instable (¹⁴C, ³H, ³²P, ³⁵S) introduit dans une réaction biologique, dont la radioactivité permet de **suivre le parcours** d’une substance grâce à la détection (autoradiographie, comptage).
 :::
 
 :::formule Les isotopes utiles
@@ -93,11 +93,11 @@ Un **traceur radioactif** est un isotope instable (¹⁴C, ³H, ³²P, ³⁵S) i
 :::methode Logique d’une expérience au traceur
 1. **Introduire** la substance marquée dans le milieu (ex. : ¹⁴CO₂).
 2. **Laisser réagir** un temps donné (parfois puis prélèvements successifs).
-3. **Localiser** la radioactivité (autocographie : argent révélé sur la plaque, ou comptage).
+3. **Localiser** la radioactivité (autoradiographie : argent révélé sur la plaque, ou comptage).
 4. **Interpréter** : la radioactivité suit la substance ; un témoin sans traceur ne donne aucun signal.
 :::
 
-:::exemple L’autocographie d’Engelman
+:::exemple L’autoradiographie d’Engelman
 Une bactérie phototrophe est éclairée par un **microfaisceau rouge** ne couvrant qu’une partie de son corps : les bactéries se rassemblent uniquement dans la zone éclairée par le rouge. Conclusion : elles utilisent la lumière rouge, donc possèdent des pigments captant cette longueur d’onde. L’observation du comportement, couplée à la localisation de la radioactivité, révèle le site d’une réaction.
 :::
 
@@ -136,7 +136,7 @@ La résolution limite la finesse d’image : elle dépend de la **longueur d’o
 
 ## Ce qu’il faut retenir
 
-- **Prélèvement → fixation → coloration → montage** : la coloration révèle un constituant par affinité chimique et nécessite des cellules fixées.
+- **Prélèvement → fixation → coloration → montage** : la coloration révèle un constituant par affinité chimique ; elle nécessite le plus souvent des cellules fixées, sauf avec un colorant vital (rouge neutre, vert Janus).
 - **Centrifugation différentielle** : vitesses croissantes → noyau, mitochondries, ribosomes, surnageant ; contrôle par marqueur enzymatique.
 - **Traceurs radioactifs** (¹⁴C, ³H, ³²P, ³⁵S) : même chimie, signal détectable → on suit le parcours d’une substance, avec témoin.
 - **Microscope optique** : lumière, ×1 000, cellules vivantes possibles ; **microscope électronique** : électrons, ×500 000, ultrastructure.

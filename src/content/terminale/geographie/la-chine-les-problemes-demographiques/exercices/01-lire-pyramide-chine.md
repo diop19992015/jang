@@ -30,7 +30,7 @@ indices:
 
 - **Base étroite** : il y a peu d’enfants parce que la natalité est tombée à environ 1,2 enfant par femme, sous l’effet de la politique de l’enfant unique puis du coût de la vie en ville.
 - **Saillie au milieu** : les générations de 40 à 60 ans sont nombreuses, car elles sont nées avant l’application stricte de la politique (fin des années 1970).
-- **Sommet qui s’élargit** : plus de 20 % de la population a plus de 65 ans et l’espérance de vie atteint 78 ans : la population vieillit, ce qui va peser sur les retraites et les soins.
+- **Sommet qui s’élargit** : plus de 20 % de la population a plus de 60 ans et l’espérance de vie atteint 78 ans : la population vieillit, ce qui va peser sur les retraites et les soins.
 
 **2. Phases de la politique.**
 

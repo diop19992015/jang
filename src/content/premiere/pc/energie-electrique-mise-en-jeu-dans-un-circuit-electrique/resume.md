@@ -29,12 +29,18 @@ $$
 $1\ \mathrm{kWh} = 3{,}6 \times 10^{6}\ \mathrm{J}$.
 :::
 
-:::formule Loi de Pouillet (puissance dissipée)
+:::formule Puissance dissipée (effet Joule)
 $$
 P = R I^{2} = \frac{U^{2}}{R} = U I
 $$
 
 Chaque forme est équivalente via la loi d’Ohm $U = RI$.
+:::
+
+:::formule Loi de Pouillet (circuit série)
+$$
+I = \frac{E - E'}{R + r + r'}
+$$
 :::
 
 :::formule Rendement
@@ -56,7 +62,7 @@ Générateur : $P = U_{\text{gén}}I$ ; récepteurs : $P = UI$.
 ## Méthode express
 
 1. Convertir : $P$ en W, $t$ en s (J) ou $P$ en kW et $t$ en h (kWh).
-2. $P = UI$ dès que l’on a $U$ et $I$ ; sinon Pouillet : $RI^2$ ou $U^2/R$.
+2. $P = UI$ dès que l’on a $U$ et $I$ ; sinon $RI^2$ ou $U^2/R$.
 3. $W = Pt$ ; pour un coût : $W$ en kWh × prix du kWh.
 4. Rendement : $\eta = P_{\text{utile}}/P_{\text{fournie}} \times 100\ \mathrm{\%}$.
 5. Chaleur Joule : $P_J = RI^2$ ; vérifier $\sum P$ du circuit.
@@ -76,6 +82,7 @@ Générateur : $P = U_{\text{gén}}I$ ; récepteurs : $P = UI$.
 - **Générateur** : dipôle qui fournit la puissance.
 - **Récepteur** : dipôle qui reçoit la puissance.
 - **Effet Joule** : dissipation de chaleur par un conducteur sous courant.
-- **Loi de Pouillet** : $P = RI^2 = U^2/R$.
+- **Loi de Pouillet** : $I = (E - E')/(R + r + r')$ dans un circuit série.
+- **Loi de Joule** : $P = RI^2 = U^2/R$.
 - **Rendement** : rapport puissance utile / puissance fournie.
-- **kWh** : unité commerciale d’énergie (EDD/SENELEC).
+- **kWh** : unité commerciale d’énergie (facture Senelec).

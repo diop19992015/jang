@@ -4,10 +4,10 @@
 | Indicateur | Formule ou unité | Interprétation |
 | --- | --- | --- |
 | **PIB par habitant** | PIB ÷ population, en USD | richesse produite par personne |
-| **IDH** | indice 0 à 1 (santé, éducation, revenu) | ≥ 0,800 = très élevé ; < 0,500 = faible |
+| **IDH** | indice 0 à 1 (santé, éducation, revenu) | ≥ 0,800 = très élevé ; < 0,550 = faible |
 | **Espérance de vie** | années | > 80 ans = pays riches ; ≈ 68 ans = Sénégal |
 | **Taux d’alphabétisation** | % des adultes | faible = éducation insuffisante |
-| **Mortalité infantile** | ‰ (moins de 5 ans) | forte = santé précaire |
+| **Mortalité infanto-juvénile** | ‰ (moins de 5 ans) | forte = santé précaire |
 | **Accès à l’eau potable** | % de la population | cadre de vie |
 | **Équipement en téléphones** | pour 1 000 hab. | accès à la modernité |
 
@@ -25,7 +25,7 @@ $$
 :::
 
 :::remarque Les seuils de l’IDH à connaître par cœur
-**0 - 0,499** : développement **faible** · **0,500 - 0,699** : **moyen** · **0,700 - 0,799** : **élevé** · **0,800 - 1** : **très élevé**.
+**0 - 0,549** : développement **faible** · **0,550 - 0,699** : **moyen** · **0,700 - 0,799** : **élevé** · **0,800 - 1** : **très élevé**.
 
 :::
 
@@ -36,7 +36,7 @@ $$
 | Très développés | Norvège, Suisse, États-Unis, Japon | IDH > 0,800 | services, haute technologie |
 | Émergents | Chine, Brésil, Inde | IDH moyen à élevé | forte croissance, inégalités internes |
 | Intermédiaires | Sénégal, Maroc, Kenya | revenus moyens | développement incomplet |
-| PMA | Tchad, Niger, Haïti | IDH < 0,500 | pauvreté, faible industrie |
+| PMA | Tchad, Niger, Somalie | IDH < 0,550 | pauvreté, faible industrie |
 
 ## Chronologie succincte
 

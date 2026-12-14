@@ -114,7 +114,7 @@ Texte argumentatif écrit par des penseurs africains, d’abord pour répondre a
 | **Cheikh Anta Diop** | *Antériorité des civilisations nègres* (1967), *Nations nègres et culture* | l’Afrique a une civilisation ancienne et une science à elle |
 | **Senghor** | *Liberté I*, *Nation et voie africaine du socialisme* | la négritude est un humanisme ; « civilisation de l’universel » |
 | **Aimé Césaire** | *Discours sur le colonialisme* (1950) | la « mission civilisatrice » masque la barbarie |
-| **Amílcar Cabral** | discours de recensement (1972) | « la culture est le fondement de la liberté » |
+| **Amílcar Cabral** | « Libération nationale et culture » (conférence, 1970) | « la libération nationale est nécessairement un acte de culture » |
 | **Frantz Fanon** | *Peau noire, masques blancs* (1952), *Les Damnés de la terre* (1961) | décoloniser l’esprit et la révolte |
 | **Paulin Hountondji** | *Tradition orale et philosophie africaine* | penser avec l’oralité, mais savamment et par écrit |
 :::

@@ -25,7 +25,7 @@ indices:
 
 1. Définir : *complémentarité*, *substituabilité*.
 
-2. À partir du document 1, expliquer en quoi les ouvriers et les machines sont ici à la fois complémentaires et substituables, puis calculer le coefficient de capital ($K/L$, en FCFA par ouvrier) dans les deux modes (arrondir à la dizaine de milliers).
+2. À partir du document 1, expliquer en quoi les ouvriers et les machines sont ici à la fois complémentaires et substituables, puis calculer l’intensité capitalistique ($K/L$, en FCFA par ouvrier) dans les deux modes (arrondir à la dizaine de milliers).
 
 **Partie B — Choix de la combinaison (6 points)**
 
@@ -49,7 +49,7 @@ indices:
 
 - **Substituabilité** : entre les deux modes, à production constante (1 000 cartons), le capital **remplace** du travail : passer du mode A au mode B fait passer les ouvriers de 60 à 20 pour des machines passant de 4 à 16. La substitution est donc réelle, quoique limitée (20 ouvriers restent nécessaires).
 
-Coefficient de capital ($k = K/L$, valeur du capital par ouvrier ; ici $K$ mesuré par le coût mensuel des machines) :
+Intensité capitalistique ($k = K/L$, valeur du capital par ouvrier ; ici $K$ mesuré par le coût mensuel des machines) :
 
 - Mode A : $k = \dfrac{4 \times 200\,000}{60} = \dfrac{800\,000}{60} \approx \mathbf{13\,000 \text{ FCFA par ouvrier}}$
 

@@ -91,7 +91,7 @@ Conclusion : défaut combiné → ICSI discutée après échec des mesures d’h
 - **Caryogamie** : fusion des deux pronuclei.
 - **Polyspermie** : entrée de plusieurs spermatozoïdes (bloquée par la réaction corticale).
 - **Zone pellucide / granules corticaux** : barrière de l’ovule.
-- **Oligo- / asthénozoospermie / teratozoospermie** : défauts de nombre / mobilité / forme.
+- **Oligo- / asthénozoospermie / tératozoospermie** : défauts de nombre / mobilité / forme.
 - **Spermiogramme** : examen du sperme.
 - **Hystérosalpingographie** : radiographie des trompes.
 - **FIV / ICSI** : fécondation in vitro / injection intracytoplasmique.

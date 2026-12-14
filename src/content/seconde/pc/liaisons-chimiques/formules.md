@@ -88,7 +88,7 @@ Puis : **attraction électrostatique** $\mathrm{Na^+} \cdots \mathrm{Cl^-}$ = li
 | Structure | **réseau cubique**, coordination 6-6 (6 voisins opposés) |
 | Formule | $\mathrm{NaCl}$ = formule **empirique** (rapport 1 : 1) — **pas de molécules** |
 | Charge nette | **nulle** ($n(\mathrm{Na^+}) = n(\mathrm{Cl^-})$) |
-| Point de fusion | élevé ($\approx 978°\mathrm{C}$) : forces ioniques fortes |
+| Point de fusion | élevé ($\approx 801°\mathrm{C}$) : forces ioniques fortes |
 | Conductivité (solide) | **nulle** : ions figés |
 | Conductivité (fondu/dissous) | **oui** : ions mobiles |
 :::

@@ -70,7 +70,7 @@ Ne confonds pas la **cause première** (surproduction + spéculation) et le **d�
 | Domaine | Conséquence |
 | --- | --- |
 | **Industrielle** | chute de la production : ~ -50 % aux États-Unis en 1932 |
-| **Chômage** | ~ 6 millions de chômeurs aux États-Unis (1932) ; ~ 6 en Allemagne |
+| **Chômage** | ~ 12 millions de chômeurs aux États-Unis (1932) ; ~ 6 millions en Allemagne |
 | **Financière** | faillites bancaires (~ 10 000 banques) |
 | **Commerciale** | échange mondiaux divisés par deux (1929-1932) : « guerre des tarifs » |
 | **Sociale** | misère, bidonvilles, montée des extrêmes |
@@ -103,7 +103,7 @@ Le New Deal atténue la crise mais ne la **guérit** pas : le chômage reste él
 | | **Italie** | **Allemagne** |
 | --- | --- | --- |
 | **Chef** | **Benito Mussolini** | **Adolf Hitler** |
-| **Arrivée au pouvoir** | **mars 1922** (marche sur Rome) | **janvier 1933** (nommé chancelier) |
+| **Arrivée au pouvoir** | **octobre 1922** (marche sur Rome) | **janvier 1933** (nommé chancelier) |
 | **Parti** | Parti fasciste | NSDAP (parti nazi) |
 | **Idéologie** | nationalisme, corporatisme | **racisme**, antisémitisme, « espace vital » |
 | **Régime** | dictature, parti unique | dictature, parti unique, terreur |
@@ -133,7 +133,7 @@ L’effondrement du prix de l’**arachide** (vers 1930) réduit les revenus des
 ## Ce qu’il faut retenir
 
 - **Crise de 1929** : surproduction, spéculation, crédit facile → « **jeudi noir** » du **24 octobre 1929**.
-- **Conséquences** : chômage (6 millions aux États-Unis et en Allemagne), faillites, commerce mondial divisé par deux.
+- **Conséquences** : chômage (12 millions aux États-Unis, 6 millions en Allemagne), faillites, commerce mondial divisé par deux.
 - **Réponses** : protectionnisme, **New Deal** de **Roosevelt** (1933), relance par les **armements**.
 - **Fascismes** : **Italie** (Mussolini, **1922**), **Allemagne** (Hitler, **1933**), Japon : parti unique, chef, propagande, terreur, militarisation.
 - **Sénégal** : prix de l’**arachide** divisé par deux, chômage urbain, protection de l’arachide coloniale (**1933**) — la colonie dépend du marché mondial.

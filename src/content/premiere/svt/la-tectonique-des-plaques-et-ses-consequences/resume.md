@@ -52,8 +52,8 @@ Preuve décisive : les **anomalies magnétiques symétriques** des fonds marins 
 
 :::formule Le Sénégal et la tectonique
 1. **Ouverture de l’Atlantique** (Crétacé ~130-100 Ma) : rupture du Gondwana → **marge passive** sénégalaise.
-2. Le **bassin sénégalo-mauritanien** reçoit grès et **phosphates** (~70 Ma) : les sédiments de la dérive font le paysage géologique du pays.
-3. Aujourd’hui : **aucune frontière active** → pas de volcan, séismes rares et faibles.
+2. Le **bassin sénégalo-mauritanien** reçoit les grès du Crétacé puis les **phosphates** de l’Éocène (~45 Ma) : les sédiments de la dérive font le paysage géologique du pays.
+3. Aujourd’hui : **aucune frontière active** → pas de volcan actif, séismes rares et faibles.
 :::
 
 ## Méthode express

@@ -137,7 +137,7 @@ La pêche industrielle est plus productive mais elle **puise** dans la ressource
 | **SUREP** | assainissement, salubrité des débarcadères |
 | **Coopératives et armements** | mutualiser bateaux et équipements |
 | **Aquaculture** | élevage de crevettes, tilapia, algues |
-| **Contrôle de la pêche illicite** | patrols, conventions internationales |
+| **Contrôle de la pêche illicite** | patrouilles, conventions internationales |
 | **Accords de pêche** | partenariat UE–Afrique de l’Ouest |
 | **Transformation locale** | usines, congélation, fumage |
 

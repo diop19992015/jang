@@ -46,3 +46,135 @@ Un courant électrique transporte $120\ \text{C}$ en $60\ \text{s}$. Quelle est 
 - [ ] $7200\ \text{A}$
 
 > L'intensité vaut $I = q/t = 120/60 = 2\ \text{A}$. Le temps était déjà en secondes : aucune conversion n'était nécessaire.
+
+## Question
+
+Deux corps portent chacun une charge négative. Que se passe-t-il quand on les approche ?
+
+- [ ] Ils s'attirent.
+- [x] Ils se repoussent.
+- [ ] Rien, ils restent immobiles.
+- [ ] Ils deviennent neutres.
+
+> Deux charges de **même signe** se repoussent ; deux charges de signes contraires s'attirent.
+
+## Question
+
+Un corps chargé positivement et un corps chargé négativement sont rapprochés. Que se passe-t-il ?
+
+- [x] Ils s'attirent.
+- [ ] Ils se repoussent.
+- [ ] Ils échangent des protons.
+- [ ] Rien ne se passe.
+
+> Charges de signes différents : **attraction**.
+
+## Question
+
+Lequel de ces matériaux est un **isolant** électrique ?
+
+- [ ] Le cuivre
+- [ ] L'aluminium
+- [x] Le plastique
+- [ ] Le corps humain
+
+> Dans un isolant (plastique, caoutchouc, verre, bois sec), les charges ne circulent pas. Les métaux et le corps humain sont conducteurs.
+
+## Question
+
+Une boule métallique neutre touche une règle chargée négativement. Quelle charge prend la boule ?
+
+- [ ] Une charge positive.
+- [ ] Aucune charge.
+- [x] Une charge négative.
+- [ ] Une charge qui change de signe sans arrêt.
+
+> Électrisation par **contact** : le corps touché prend une charge de **même signe** que le corps électrisé.
+
+## Question
+
+Comment appelle-t-on l'électrisation d'un conducteur par un corps chargé approché **sans contact** ?
+
+- [ ] Électrisation par frottement
+- [ ] Électrisation par contact
+- [ ] Neutralisation
+- [x] Électrisation par influence
+
+> Par **influence**, le corps chargé attire ou repousse les charges du conducteur à distance, sans le toucher.
+
+## Question
+
+Quelle est la valeur de la charge élémentaire $e$ ?
+
+- [x] $1{,}6 \times 10^{-19}$ C
+- [ ] $1{,}6 \times 10^{19}$ C
+- [ ] $9{,}8$ C
+- [ ] $6{,}02 \times 10^{23}$ C
+
+> $e = 1{,}6 \times 10^{-19}$ C : c'est la valeur (absolue) de la charge d'un électron.
+
+## Question
+
+Un corps a gagné $n = 5 \times 10^{10}$ électrons. Quelle est la valeur absolue de sa charge ?
+
+- [ ] $8 \times 10^{29}$ C
+- [ ] $3{,}2 \times 10^{-9}$ C
+- [x] $8 \times 10^{-9}$ C
+- [ ] $5 \times 10^{-9}$ C
+
+> $q = n \times e = 5 \times 10^{10} \times 1{,}6 \times 10^{-19} = 8 \times 10^{10 - 19} = 8 \times 10^{-9}$ C.
+
+## Question
+
+Une quantité d'électricité de $30$ C traverse un circuit en $1$ minute. Quelle est l'intensité du courant ?
+
+- [ ] $30$ A
+- [ ] $1\,800$ A
+- [ ] $2$ A
+- [x] $0{,}5$ A
+
+> On convertit : $1$ min $= 60$ s. $I = \dfrac{q}{t} = \dfrac{30}{60} = 0{,}5$ A.
+
+## Question
+
+À combien d'ampères correspondent $250$ mA ?
+
+- [ ] $25$ A
+- [x] $0{,}25$ A
+- [ ] $2{,}5$ A
+- [ ] $250\,000$ A
+
+> $1$ A $= 1\,000$ mA, donc $250$ mA $= 0{,}25$ A.
+
+## Question
+
+Quel est le sens conventionnel du courant à l'extérieur du générateur ?
+
+- [ ] De la borne $-$ vers la borne $+$.
+- [ ] Il change de sens à chaque seconde.
+- [x] De la borne $+$ vers la borne $-$.
+- [ ] Il n'y a pas de sens.
+
+> Par convention, le courant sort par la borne $+$ du générateur, traverse le circuit et revient par la borne $-$.
+
+## Question
+
+On frotte une tige métallique tenue à la main : elle n'attire pas les petits papiers. Pourquoi ?
+
+- [ ] Les métaux ne peuvent jamais être chargés.
+- [ ] Il faut la frotter avec de l'eau.
+- [ ] Le métal est un isolant.
+- [x] Le métal est conducteur : les charges s'écoulent par la main et le corps.
+
+> Le métal et le corps humain sont conducteurs : la charge part vers le sol. Avec un manche isolant, la tige resterait électrisée.
+
+## Question
+
+Un courant de $2$ A circule pendant $10$ s. Quelle quantité d'électricité a traversé le circuit ?
+
+- [ ] $5$ C
+- [ ] $0{,}2$ C
+- [ ] $12$ C
+- [x] $20$ C
+
+> $q = I \times t = 2 \times 10 = 20$ C.

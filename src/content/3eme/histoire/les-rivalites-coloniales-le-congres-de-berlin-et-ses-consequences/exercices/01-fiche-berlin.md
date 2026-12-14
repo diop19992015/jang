@@ -30,7 +30,7 @@ indices:
 ## Solution
 
 **1.**
-- Dates : **du 13 février 1884 au 26 février 1885**.
+- Dates : **du 15 novembre 1884 au 26 février 1885**.
 - Lieu : **Berlin** (Allemagne).
 - Président : **Otto von Bismarck**.
 - Puissances représentées : **14** (avec les États-Unis).

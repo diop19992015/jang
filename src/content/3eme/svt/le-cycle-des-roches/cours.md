@@ -34,7 +34,7 @@ Une roche **sédimentaire** se forme par l'accumulation de **débris** (sables, 
 :::
 
 :::exemple Roches sédimentaires au Sénégal
-Le **bassin sédimentaire sénégalais** en est un bel exemple : craie et marnes du Crétacé, sables du Tertiaire, et surtout les **phosphates de Taïba**, roche sédimentaire chimique extraite pour l'engrais. Les falaises, comme celle des **Falémés**, mettent ces couches en évidence.
+Le **bassin sédimentaire sénégalais** en est un bel exemple : craie et marnes du Crétacé, sables du Tertiaire, et surtout les **phosphates de Taïba**, roche sédimentaire chimique extraite pour l'engrais. Les falaises, comme celles de **Popenguine**, mettent ces couches en évidence.
 :::
 
 :::erreur Ne pas confondre origine et famille
@@ -136,8 +136,8 @@ Il n'y a **pas de début ni de fin** : on peut passer d'une famille à l'autre d
 - À l'**est** (Kédougou) et en **Casamance** : le socle ancien montre des roches **métamorphiques** (gneiss, schistes, marbre de Mekambo) et des roches **magmatiques** anciennes (granites, ceintures vertes).
 - Ces roches témoignent d'un **cycle complet** vieille de plusieurs centaines de millions d'années : dépôt → enfouissement → métamorphisme → soulèvement → érosion.
 
-:::exemple La falaise des Falémés
-La falaise des Falémés (Casamance) est un lieu privilégié : l'érosion découpe les couches sédimentaires du bassin sénégalais et met à nu des roches de différentes époques, comme des pages d'un livre géologique empilées. C'est le cycle sédimentaire en action, visible à ciel ouvert.
+:::exemple Les falaises de Popenguine
+Les falaises de Popenguine (Petite-Côte) sont un lieu privilégié : l'érosion marine découpe les couches sédimentaires du bassin sénégalais et met à nu des roches de différentes époques, comme des pages d'un livre géologique empilées. C'est le cycle sédimentaire en action, visible à ciel ouvert.
 :::
 
 ## Ce qu'il faut retenir
@@ -146,4 +146,4 @@ La falaise des Falémés (Casamance) est un lieu privilégié : l'érosion déco
 - Seules les roches **sédimentaires** contiennent des **fossiles** et sont en **couches**.
 - Le cycle des roches est une **boucle sans début ni fin**, entretenue par l'**énergie interne** (tectonique, magmatisme) et l'**énergie solaire** (érosion).
 - Enchaînements à maîtriser : magma → granite ; érosion → sédiment ; enfouissement → métamorphisme ; fusion → magma.
-- Au Sénégal : bassin sédimentaire (phosphates de Taïba, falaise des Falémés) à l'ouest, socle métamorphique et magmatique ancien à l'est.
+- Au Sénégal : bassin sédimentaire (phosphates de Taïba, falaises de Popenguine) à l'ouest, socle métamorphique et magmatique ancien à l'est.

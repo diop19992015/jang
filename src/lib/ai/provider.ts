@@ -30,7 +30,7 @@ export interface AiUsage {
 }
 
 export interface AiProviderRequest {
-  /** Questions courtes → `lite` ; corrections et explications → `full`. */
+  /** Questions, explications et corrections écrites → `lite` ; photos → `full`. */
   quality: AiQuality;
   systemInstruction: string;
   messages: AiTurn[];

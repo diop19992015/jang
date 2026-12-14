@@ -46,3 +46,135 @@ Quel événement marque le début de l’ère spatiale ?
 - [x] Le lancement de Spoutnik en 1957
 
 > **1957** : l’URSS lance **Spoutnik**, le premier **satellite artificiel** — c’est le début de l’ère spatiale, suivie par Gagarine (1961) et la Lune (1969).
+
+## Question
+
+Qui utilise une lunette en 1609 pour observer le ciel, découvrant les satellites de Jupiter ?
+
+- [ ] Isaac Newton
+- [x] Galilée
+- [ ] Youri Gagarine
+- [ ] Neil Armstrong
+
+> Il voit aussi les reliefs de la Lune.
+
+## Question
+
+Qui est le premier homme à voler dans l'espace, en 1961 ?
+
+- [ ] Neil Armstrong
+- [x] Youri Gagarine
+- [ ] Galilée
+- [ ] Thomas Pesquet
+
+> C'était un cosmonaute soviétique.
+
+## Question
+
+En quelle année l'homme marche-t-il pour la première fois sur la Lune ?
+
+- [ ] 1957
+- [ ] 1961
+- [x] 1969
+- [ ] 1998
+
+> C'est la mission américaine Apollo 11, avec Neil Armstrong.
+
+## Question
+
+Quelle est la vitesse de la lumière dans le vide ?
+
+- [ ] $300\ \mathrm{km/s}$
+- [ ] $3\,000\ \mathrm{km/h}$
+- [x] Environ $300\,000\ \mathrm{km/s}$
+- [ ] Elle est infinie.
+
+> Rien ne va plus vite.
+
+## Question
+
+Qu'est-ce qu'une année-lumière ?
+
+- [ ] Une durée d'un an
+- [x] La distance parcourue par la lumière en un an
+- [ ] L'âge d'une étoile
+- [ ] Le temps mis par la Terre pour tourner sur elle-même
+
+> Elle vaut environ $9\,500$ milliards de kilomètres.
+
+## Question
+
+Quelle est l'étoile la plus proche de la Terre après le Soleil ?
+
+- [ ] L'étoile polaire
+- [x] Proxima du Centaure
+- [ ] Sirius
+- [ ] Mars
+
+> Elle est à environ $4{,}2$ années-lumière.
+
+## Question
+
+Que capte un radiotélescope ?
+
+- [ ] La lumière visible seulement
+- [x] Les ondes radio émises par les astres
+- [ ] Le son des planètes
+- [ ] Les séismes
+
+> Ces ondes traversent les nuages, contrairement à la lumière visible.
+
+## Question
+
+Quel télescope spatial a été lancé en décembre 2021 pour observer l'Univers en infrarouge ?
+
+- [ ] Hubble
+- [x] James Webb
+- [ ] Spoutnik
+- [ ] Galilée
+
+> Il succède au télescope Hubble, en orbite depuis 1990.
+
+## Question
+
+À quoi servent les satellites d'observation de la Terre ?
+
+- [ ] À observer uniquement les étoiles.
+- [x] À suivre la météo, les cultures, les côtes et les feux de brousse.
+- [ ] À produire de l'électricité pour les villes.
+- [ ] À mesurer la profondeur des fosses par sonar.
+
+> C'est la télédétection.
+
+## Question
+
+Comment s'appelle le premier satellite sénégalais, lancé en 2024 ?
+
+- [ ] Spoutnik
+- [x] GAINDESAT-1A
+- [ ] Hubble
+- [ ] Apollo
+
+> Ce petit satellite sert notamment à l'observation de la Terre.
+
+## Question
+
+Pourquoi construit-on les grands observatoires en altitude et dans des régions sèches ?
+
+- [ ] Pour être plus près des étoiles.
+- [x] Pour avoir moins d'atmosphère, de nuages et de lumières artificielles.
+- [ ] Parce qu'il y fait plus chaud.
+- [ ] Pour capter le son des astres.
+
+> Le désert d'Atacama, au Chili, en accueille plusieurs.
+
+## Question
+
+Combien de temps environ met la lumière de la Lune pour nous parvenir ?
+
+- [ ] $8$ minutes
+- [x] Environ $1$ seconde
+- [ ] $1$ heure
+- [ ] $1$ an
+
+> La Lune est à environ $384\,000\ \mathrm{km}$ de la Terre.

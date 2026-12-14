@@ -36,8 +36,8 @@
 :::formule Les formes d’entraide
 | Forme | Principe |
 | --- | --- |
-| **Talité** | travail collectif, le propriétaire offre le repas |
-| **Gagnage** | service rendu aujourd’hui, rendu demain |
+| **Santaane** | travail collectif, le propriétaire offre le repas |
+| **Entraide réciproque** | service rendu aujourd’hui, rendu demain |
 | **Corvée communautaire** | travaux d’intérêt commun (mare, abreuvoir) |
 
 :::

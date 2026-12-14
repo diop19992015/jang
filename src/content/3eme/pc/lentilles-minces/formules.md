@@ -3,7 +3,7 @@
 | | Convergente | Divergente |
 | --- | --- | --- |
 | Forme | plus épaisse au centre | plus mince au centre |
-| Action sur les rayons parallèles | les converge vers $F$ | les diverge (semblent venir de $F$) |
+| Action sur les rayons parallèles | les converge vers $F'$ | les diverge (semblent venir de $F'$) |
 | Signe de $f$ | $f > 0$ | $f < 0$ |
 | Signe de $V$ | $V > 0$ | $V < 0$ |
 | Images produites | réelles ou virtuelles | toujours virtuelles, droites, réduites |
@@ -13,7 +13,7 @@
 
 :::formule Les points remarquables
 - $O$ : centre optique.
-- $F$ : foyer image (du côté de l'image), $F'$ : foyer objet.
+- $F$ : foyer objet (du côté de l'objet), $F'$ : foyer image.
 - $OF = OF' = f$ (distance focale, en m).
 - $2F$ et $2F'$ : points à deux fois la distance focale.
 :::
@@ -58,7 +58,7 @@ $g < 1$ : image réduite ; $g = 1$ : image de même taille ; $g > 1$ : image agr
 
 | Position de l'objet | Position de l'image | Nature | Taille | Grossissement |
 | --- | --- | --- | --- | --- |
-| Au-delà de $2F$ | entre $F$ et $O$ | réelle, renversée | réduite | $g < 1$ |
+| Au-delà de $2F$ | entre $F'$ et $2F'$ | réelle, renversée | réduite | $g < 1$ |
 | En $2F$ | en $2F$ (autre côté) | réelle, renversée | identique | $g = 1$ |
 | Entre $F$ et $2F$ | au-delà de $2F'$ | réelle, renversée | agrandie | $g > 1$ |
 | En $F$ | à l'infini | — | — | — |
@@ -70,7 +70,7 @@ Si $OA < 0$ (objet virtuel, du côté de l'image), le signe change dans la relat
 
 ## Les trois rayons de construction
 
-1. Rayon **parallèle à l'axe** → passe par $F$ (convergente) ou son prolongement passe par $F$ (divergente).
+1. Rayon **parallèle à l'axe** → passe par $F'$ (convergente) ou son prolongement passe par $F'$ (divergente).
 2. Rayon **passant par $F$** → ressort **parallèle à l'axe**.
 3. Rayon **passant par $O$** → **sans dévier**.
 

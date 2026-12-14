@@ -37,7 +37,7 @@ Production **vendue** et souvent **exportée** sur le **marché mondial** : l’
 :::
 
 :::formule Repères Sénégal — l’arachide
-Zone : **Thiès, Diourbel, Louga, Kaolack, Fatick** (400-800 mm) · 1er producteur mondial au début du XXe siècle · marchés : **Kaolack, Touba Toulde** · huileries : **Dakar, Thiès** · réforme **2014** (fin du monopole, **CNIAA**) · autres ventes : **coton** (Casamance), mangue, oignon, tomate.
+Zone : **bassin arachidier** (Thiès, Diourbel, Louga, Kaolack, Kaffrine, Fatick ; 400-800 mm) · l’un des premiers exportateurs mondiaux au début du XXe siècle · marchés : **Kaolack, Kaffrine** · huileries : **Dakar, Kaolack** · libéralisation (**CNIA**, 1992) et **prix plancher** annuel · autres ventes : **coton** (Casamance), mangue, oignon, tomate.
 
 :::
 

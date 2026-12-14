@@ -46,3 +46,135 @@ Dans une expérience, le tube contenant de l’amidon + amylase salivaire donnan
 - [ ] La solution contient des protéines
 
 > L’**iode** colore l’amidon en bleu-noir : une coloration **nulle** signifie qu’il n’en reste plus, donc que l’**amylase** l’a transformé (maltose). L’enzyme n’étant pas consommée, on retrouve son action à chaque mesure.
+
+## Question
+
+Que donne la digestion complète des protéines ?
+
+- [ ] Du glucose
+- [x] Des acides aminés
+- [ ] Des acides gras
+- [ ] Du glycérol
+
+> Les protéines sont des chaînes d'acides aminés.
+
+## Question
+
+Que donne la digestion des lipides ?
+
+- [ ] Du maltose
+- [x] Des acides gras et du glycérol
+- [ ] Des acides aminés
+- [ ] Du glucose
+
+> Sous l'action de la lipase, après émulsion par la bile.
+
+## Question
+
+Quel est le rôle de la bile ?
+
+- [ ] Digérer l'amidon
+- [x] Émulsionner les graisses en fines gouttelettes
+- [ ] Digérer les protéines
+- [ ] Absorber l'eau
+
+> La bile ne contient pas d'enzyme : elle facilite l'action de la lipase.
+
+## Question
+
+Quel organe fabrique la bile ?
+
+- [ ] Le pancréas
+- [x] Le foie
+- [ ] L'estomac
+- [ ] La rate
+
+> Elle est stockée dans la vésicule biliaire.
+
+## Question
+
+Quel réactif met en évidence l'amidon ?
+
+- [ ] La liqueur de Fehling
+- [x] L'eau iodée, qui donne une coloration bleu-violet
+- [ ] L'eau de chaux
+- [ ] Le sulfate de cuivre
+
+> Sans amidon, l'eau iodée reste jaune-orangé.
+
+## Question
+
+Quel test révèle la présence de maltose ou de glucose ?
+
+- [ ] L'eau iodée
+- [x] La liqueur de Fehling chauffée, qui donne un précipité rouge brique
+- [ ] Le papier pH
+- [ ] L'eau de chaux
+
+> Ce sont des sucres réducteurs.
+
+## Question
+
+À quelle température les enzymes digestives humaines agissent-elles le mieux ?
+
+- [ ] $0\ {}^{\circ}\mathrm{C}$
+- [x] Environ $37\ {}^{\circ}\mathrm{C}$
+- [ ] $70\ {}^{\circ}\mathrm{C}$
+- [ ] $100\ {}^{\circ}\mathrm{C}$
+
+> C'est la température du corps.
+
+## Question
+
+Que devient une enzyme chauffée à $100\ {}^{\circ}\mathrm{C}$ ?
+
+- [ ] Elle devient plus active
+- [x] Elle est détruite (dénaturée) et n'agit plus
+- [ ] Elle se transforme en glucose
+- [ ] Elle ne change pas
+
+> Les enzymes sont des protéines sensibles à la chaleur.
+
+## Question
+
+Où se fait l'essentiel de l'absorption des nutriments ?
+
+- [ ] Dans l'estomac
+- [x] Dans l'intestin grêle
+- [ ] Dans la bouche
+- [ ] Dans l'œsophage
+
+> Le gros intestin absorbe surtout de l'eau.
+
+## Question
+
+À quoi servent les villosités intestinales ?
+
+- [ ] À broyer les aliments
+- [x] À augmenter la surface d'absorption
+- [ ] À fabriquer la bile
+- [ ] À produire l'acide de l'estomac
+
+> Leur paroi fine et richement irriguée facilite le passage vers le sang.
+
+## Question
+
+Sur quel substrat agit la lactase ?
+
+- [ ] L'amidon
+- [x] Le lactose, qu'elle coupe en glucose et galactose
+- [ ] Les protéines du lait
+- [ ] Les lipides
+
+> Un manque de lactase rend le lait difficile à digérer.
+
+## Question
+
+Lequel de ces phénomènes est une digestion mécanique ?
+
+- [ ] L'action de la pepsine
+- [x] La mastication des aliments par les dents
+- [ ] L'hydrolyse de l'amidon
+- [ ] L'action de la lipase
+
+> La digestion chimique, elle, est due aux enzymes.

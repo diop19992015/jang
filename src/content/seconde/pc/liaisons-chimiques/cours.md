@@ -143,7 +143,7 @@ $$
 - L’ensemble est un **réseau cubique régulier** : chaque ion $\mathrm{Na^+}$ est entouré de 6 ions $\mathrm{Cl^-}$ et inversement (coordination 6-6).
 - Il n’existe **pas de molécule de NaCl** isolée : la formule $\mathrm{NaCl}$ est la **formule empirique** (rapport 1 : 1 dans tout le cristal).
 - Le cristal est **neutre** : autant de $\mathrm{Na^+}$ que de $\mathrm{Cl^-}$.
-- Conséquences : état **solide**, **conductivité nulle** à froid (ions figés), **conductrice si fondu ou dissous** (ions mobiles), **point de fusion élevé** (978 °C) — beaucoup d’énergie est nécessaire pour séparer les ions du réseau.
+- Conséquences : état **solide**, **conductivité nulle** à froid (ions figés), **conductrice si fondu ou dissous** (ions mobiles), **point de fusion élevé** (801 °C) — beaucoup d’énergie est nécessaire pour séparer les ions du réseau.
 :::
 
 :::exemple Le sel gemme, réseau de NaCl

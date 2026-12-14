@@ -10,7 +10,7 @@ demo: false
 ## L’essentiel du chapitre
 
 :::formule La crise de 1929 en une formule
-**Surproduction + spéculation + crédit facile** → « **jeudi noir** » (**24 octobre 1929**, New York) → faillites bancaires → chômage (6 millions aux États-Unis) → commerce mondial **divisé par deux** → protectionnisme.
+**Surproduction + spéculation + crédit facile** → « **jeudi noir** » (**24 octobre 1929**, New York) → faillites bancaires → chômage (12 millions aux États-Unis) → commerce mondial **divisé par deux** → protectionnisme.
 :::
 
 :::formule Les réponses à la crise
@@ -25,7 +25,7 @@ demo: false
 | | Italie | Allemagne |
 | --- | --- | --- |
 | **Chef** | **Mussolini** | **Hitler** |
-| **Pouvoir** | **mars 1922** (marche sur Rome) | **janvier 1933** |
+| **Pouvoir** | **octobre 1922** (marche sur Rome) | **janvier 1933** |
 | **Caractères** | parti unique, chef, propagande, terreur, militarisation | + **racisme**, antisémitisme, « espace vital » |
 :::
 
@@ -54,7 +54,7 @@ Prix de l’**arachide** divisé par deux (~ 1930) · chômage à **Dakar** et *
 - **Jeudi noir** : 24 octobre 1929, effondrement de la bourse de New York.
 - **Spéculation** : achat d’actions à crédit dans l’espoir de revendre cher.
 - **Protectionnisme** : hausse des droits de douane pour protéger son marché.
-- **Chômage** : population sans emploi ; 6 millions aux États-Unis en 1932.
+- **Chômage** : population sans emploi ; 12 millions aux États-Unis en 1932.
 - **New Deal** : politique de Roosevelt (1933) : État-providence.
 - **Fascisme** : régime autoritaire, nationaliste, parti unique.
 - **Nazisme** : fascisme allemand, raciste et antisémite (NSDAP).

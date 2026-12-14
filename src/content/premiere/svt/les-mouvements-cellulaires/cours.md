@@ -53,7 +53,7 @@ La **locomotion amiboïde** est un déplacement par formation de prolongements c
 | Organite | Nombre | Structure | Mouvement | Exemple |
 | --- | --- | --- | --- | --- |
 | **Flagelle** | 1 ou 2 | long, battant en ondulation | propulsion en avant | **spermatozoïde**, Euglène, bactéries |
-| **Cils** | nombreux | courts, alignés | battements synchronisés, style « vague » | infusorés ciliés, cellules à cils vibratiles (trachée) |
+| **Cils** | nombreux | courts, alignés | battements synchronisés, style « vague » | infusoires ciliés, cellules à cils vibratiles (trachée) |
 | **Pseudopodes** | temporaires | prolongements cytoplasmiques | impulsion/traction | amibe, leucocytes |
 :::
 
@@ -100,7 +100,7 @@ Séries photographiques successives : à t0 la cellule est arrondie ; à t1 un p
 
 ## Ce qu’il faut retenir
 
-- **Mouvements extracellulaires** : déplacement de la cellule — amibe et leucocytes (**pseudopodes**, impulsion/traction), spermatozoïde et infusorés (**flagelle**, ondulation), cellules ciliées (**cils**).
+- **Mouvements extracellulaires** : déplacement de la cellule — amibe et leucocytes (**pseudopodes**, impulsion/traction), spermatozoïde et euglène (**flagelle**, ondulation), paramécie et cellules ciliées (**cils**).
 - **Mouvements intracellulaires** : déplacement du contenu — **cyclose**, positionnement des chloroplastes, transport de vésicules, migration des chromatides à l’anaphase.
 - Toute locomotion repose sur des **protéines contractiles** et le **cytosquelette**, avec dépense d’énergie (**ATP**).
 - Applications : spermogramme (flagelle), réponse immunitaire (leucocytes amiboïdes), mouvements ciliés de la trachée.

@@ -46,3 +46,135 @@ Quelle phrase signifie « Je devrais réviser mes leçons » ?
 - [ ] I cans revise my lessons.
 
 > Le conseil s’exprime avec **should** + verbe nu : *I **should** revise my lessons.* Jamais *should to*, et *can* ne prend jamais de *-s*.
+
+## Question
+
+Quelle forme suit un modal (*can*, *must*, *may*…) ?
+
+- [ ] *to* + base verbale
+- [x] La base verbale sans *to*
+- [ ] Le gérondif
+- [ ] Le prétérit
+
+> *She can swim.* / *You must go.*
+
+## Question
+
+Les modaux prennent-ils un *-s* à la 3e personne du singulier ?
+
+- [ ] Oui, toujours.
+- [x] Non, jamais.
+- [ ] Seulement *can*.
+- [ ] Seulement au passé.
+
+> *He can*, *she must*, *it may* : les modaux sont invariables.
+
+## Question
+
+Quel modal exprime la capacité ?
+
+- [x] can
+- [ ] must
+- [ ] should
+- [ ] may
+
+> *I can speak English.* Au passé : *could*.
+
+## Question
+
+Quel semi-modal remplace *can* au futur ?
+
+- [ ] must to
+- [x] will be able to
+- [ ] will can
+- [ ] would can
+
+> *Can* n'a pas de futur : *I will be able to drive next year.*
+
+## Question
+
+Quel semi-modal remplace *must* au passé ?
+
+- [ ] musted
+- [x] had to
+- [ ] must have
+- [ ] should
+
+> *Yesterday I had to walk to school.*
+
+## Question
+
+Quel modal exprime une permission polie ?
+
+- [ ] must
+- [x] may
+- [ ] should
+- [ ] will
+
+> *May I come in?* — plus poli que *Can I come in?*
+
+## Question
+
+Que signifie « You should see a doctor » ?
+
+- [ ] Tu dois absolument voir un médecin, c'est la loi.
+- [x] Tu devrais voir un médecin.
+- [ ] Tu peux voir un médecin.
+- [ ] Tu as vu un médecin.
+
+> *Should* exprime un conseil.
+
+## Question
+
+Que signifie « He must be tired after the match » ?
+
+- [ ] Il est obligé d'être fatigué.
+- [x] Il doit être fatigué (c'est très probable).
+- [ ] Il ne peut pas être fatigué.
+- [ ] Il était fatigué.
+
+> *Must* exprime aussi une forte probabilité, une déduction.
+
+## Question
+
+Que signifie « She can't be at school; it's Sunday » ?
+
+- [x] Elle ne peut pas être à l'école (c'est impossible).
+- [ ] Elle ne sait pas aller à l'école.
+- [ ] Elle n'a pas le droit d'aller à l'école.
+- [ ] Elle doit aller à l'école.
+
+> *Can't* exprime une impossibilité logique, une déduction négative.
+
+## Question
+
+Complétez : « You ___ wear a uniform at our school; it's compulsory. »
+
+- [ ] may
+- [x] have to
+- [ ] needn't
+- [ ] could
+
+> *Have to* exprime une obligation venant d'une règle extérieure.
+
+## Question
+
+Que signifie « You needn't bring food » ?
+
+- [ ] Tu dois apporter de la nourriture.
+- [x] Ce n'est pas la peine d'apporter de la nourriture.
+- [ ] Tu ne dois surtout pas apporter de nourriture.
+- [ ] Tu as apporté de la nourriture.
+
+> *Needn't* = absence de nécessité (comme *don't have to*).
+
+## Question
+
+Quelle phrase est correcte ?
+
+- [ ] She musts go now.
+- [ ] She must to go now.
+- [x] She must go now.
+- [ ] She must going now.
+
+> Modal invariable + base verbale sans *to*.

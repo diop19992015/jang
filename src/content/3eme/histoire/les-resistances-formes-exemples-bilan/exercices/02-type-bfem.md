@@ -12,7 +12,7 @@ indices:
 
 **Document 1**
 
-« Le damel du Cayor Lat Dior refusa de signer le traité qui plaçait son royaume sous le contrôle français. En 1884, il lança un appel aux armes et rassembla les guerriers du Cayor, du Djolof et des Sérères. En 1886, lorsque les Français entreprirent de construire le chemin de fer à travers le Cayor, il attaqua les chantiers et tomba au combat à Ngayo-Joor. »
+« Le damel du Cayor Lat Dior accepta d’abord, en 1879, le projet de chemin de fer Dakar–Saint-Louis, puis le refusa : il comprit que la voie ferrée livrerait son royaume aux Français. Destitué en 1882, il poursuivit la lutte. La ligne fut inaugurée en 1885 et, le 27 octobre 1886, Lat Dior tomba au combat à Dékhelé. »
 
 *D’après un récit d’histoire du Sénégal.*
 
@@ -29,8 +29,8 @@ indices:
 *D’après un manuel d’histoire de 3ᵉ.*
 
 **Partie A.** (5 points)
-1. D’après le document 1, quel titre politique porte Lat Dior ? Quels territoires rassemble-t-il lors de la levée de 1884 ? (1,5 pt)
-2. Quelle construction les Français imposent-ils au Cayor en 1886 et quelle est la conséquence pour Lat Dior ? (1,5 pt)
+1. D’après le document 1, quel titre politique porte Lat Dior ? Quelle attitude adopte-t-il face au projet de chemin de fer ? (1,5 pt)
+2. Pourquoi Lat Dior s’oppose-t-il au chemin de fer, et comment se termine sa résistance ? (1,5 pt)
 3. Cite deux méthodes de résistance de Samory Touré dans le document 2. (2 pts)
 
 **Partie B.** (3 points)
@@ -41,9 +41,9 @@ indices:
 
 ## Solution
 
-**1.** Lat Dior est le **damel du Cayor** (roi du Cayor). Lors de la levée de 1884, il rassemble les guerriers du **Cayor**, du **Djolof** et des **Sérères** : la résistance fédère plusieurs royaumes voisins.
+**1.** Lat Dior est le **damel du Cayor** (roi du Cayor). Il **accepte d’abord** le projet de chemin de fer (1879), puis le **refuse** quand il en mesure le danger.
 
-**2.** Les Français construisent le **chemin de fer Dakar–Saint-Louis** à travers le Cayor. Lat Dior attaque les chantiers pour l’empêcher et **meurt au combat en 1886 à Ngayo-Joor** : le Cayor est ensuite soumis.
+**2.** Le **chemin de fer Dakar–Saint-Louis** permettrait aux Français de contrôler le Cayor. Destitué en 1882, Lat Dior continue la lutte et **meurt au combat à Dékhelé le 27 octobre 1886** : le Cayor est ensuite soumis.
 
 **3.** Deux méthodes parmi : (1) la **diplomatie** : il négocie avec les Britanniques et les Portugais pour acheter des armes ; (2) la **guerre** et la **retraite en profondeur** : il retire ses populations vers l’intérieur pour épuiser l’ennemi ; (3) l’**organisation économique** : il fait fabriquer des armes dans ses ateliers.
 
@@ -51,16 +51,16 @@ indices:
 
 **5. Paragraphe attendu (modèle).**
 
-Les Africains ont résisté à la colonisation par des formes variées. Beaucoup ont choisi la résistance **militaire** : au Sénégal, le damel du Cayor **Lat Dior** combat de 1861 à 1886 et meurt à Ngayo-Joor, tandis que **Samory Touré** conduit près de seize ans de guerre avec l’empire wassoulou (1882-1898). D’autres ont pratiqué la résistance **diplomatique**, comme Samory qui négocie avec les Britanniques, ou la résistance **religieuse**, comme **Maba Diakhou Bâ** et **Al Hadj Omar Tall** avec leurs guerres saintes. Enfin, la résistance **économique** consiste à refuser impôts et corvées. Si ces résistances ont échoué militairement, elles ont ralenti la conquête et légué aux peuples africains les héros de leurs indépendances.
+Les Africains ont résisté à la colonisation par des formes variées. Beaucoup ont choisi la résistance **militaire** : au Sénégal, le damel du Cayor **Lat Dior** combat de 1861 à 1886 et meurt à Dékhelé, tandis que **Samory Touré** conduit près de seize ans de guerre avec l’empire wassoulou (1882-1898). D’autres ont pratiqué la résistance **diplomatique**, comme Samory qui négocie avec les Britanniques, ou la résistance **religieuse**, comme **Maba Diakhou Bâ** et **Al Hadj Omar Tall** avec leurs guerres saintes. Enfin, la résistance **économique** consiste à refuser impôts et corvées. Si ces résistances ont échoué militairement, elles ont ralenti la conquête et légué aux peuples africains les héros de leurs indépendances.
 
 :::methode Ce que le correcteur attend
-- **Partie A (5 pts)** : damel du Cayor + Cayor/Djolof/Sérères (1,5 pt) ; chemin de fer + mort en 1886 (1,5 pt) ; deux méthodes de Samory avec justification (2 pts).
+- **Partie A (5 pts)** : damel du Cayor + acceptation puis refus du chemin de fer (1,5 pt) ; raison du refus + mort à Dékhelé en 1886 (1,5 pt) ; deux méthodes de Samory avec justification (2 pts).
 - **Partie B (3 pts)** : échec militaire avec un exemple (1,5 pt), acquis (ralentissement + mémoire des héros) (1,5 pt).
 - **Partie C (2 pts)** : au moins **deux formes** citées (1 pt) et **deux exemples africains** avec dates ou lieux (1 pt).
 :::
 
 :::erreur Les erreurs qui coûtent des points
 1. Donner une liste de noms sans les rattacher à une **forme** de résistance : le barème demande formes + exemples.
-2. Confondre les dates : levée de **1884**, mort de Lat Dior **1886**, capture de Samory **1898**.
+2. Confondre les dates : chemin de fer inauguré en **1885**, mort de Lat Dior **1886**, capture de Samory **1898**.
 3. Écrire un bilan uniquement négatif : n’oublie jamais le **ralentissement de la conquête** et la **mémoire des héros**.
 :::

@@ -57,7 +57,7 @@ d) **Investissement** : la rénovation prolonge la vie productive de l’usine (
 
 **4.** - **Prélèvement obligatoire** : somme prélevée par l’administration sur les revenus ou les opérations (impôt, TVA, cotisation), avec contrepartie collective (services publics).
 
-- **Transfert** : versement effectué sans contrepartie individuelle (Bourse de solidarité, subvention, aide internationale).
+- **Transfert** : versement effectué sans contrepartie individuelle (bourse de sécurité familiale, subvention, aide internationale).
 
 - **Revenu disponible** : ce qui reste au ménage après prélèvements payés et transferts reçus — la base de sa consommation et de son épargne.
 

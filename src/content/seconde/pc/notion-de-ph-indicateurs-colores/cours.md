@@ -73,13 +73,13 @@ Un **indicateur coloré** est une substance organique qui **change de couleur** 
 :::formule Indicateurs et domaines de virage
 | Indicateur | Milieu acide | Milieu basique | Virage autour de |
 | --- | --- | --- | --- |
-| Bleu de tournesol | **rouge** | **vert puis bleu** | $\mathrm{pH} \approx 7$ |
+| Bleu de tournesol | **rouge** | **bleu** | $\mathrm{pH} \approx 7$ |
 | Orange de méthyle | **rouge** | **jaune** | $\mathrm{pH} \approx 4$ |
 | Phénolphtaléine | **incolore** | **rose** | $\mathrm{pH} \approx 9$ |
 | Thymol bleu | **jaune** | **bleu** | $\mathrm{pH} \approx 8$ |
 
 - $\mathrm{pH} < 7$ : le bleu de tournesol est **rouge** → solution acide.
-- $\mathrm{pH} > 7$ : il devient **vert puis bleu** → solution basique.
+- $\mathrm{pH} > 7$ : il est **bleu** → solution basique.
 :::
 
 :::methode Utiliser un indicateur
@@ -155,7 +155,7 @@ Contrôler l’**acidité d’une eau** (environnement, aquaculture), doser un *
 
 - **pH** : mesure de l’acidité — $\mathrm{pH} < 7$ acide, $= 7$ neutre, $> 7$ basique ; $\mathrm{pH} = -\log[\mathrm{H_3O^+}]$ (pH faible = beaucoup d’$\mathrm{H_3O^+}$).
 - **Mesure** : pH-mètre ou papier pH (échelle de couleurs) ; jamais l’indicateur versé dans le flacon.
-- **Indicateurs** : bleu de tournesol rouge (acide) ↔ vert-bleu (basique) ; orange de méthyle rouge ↔ jaune ; phénolphtaléine incolore ↔ rose — chacun a un **domaine de virage**.
+- **Indicateurs** : bleu de tournesol rouge (acide) ↔ bleu (basique) ; orange de méthyle rouge ↔ jaune ; phénolphtaléine incolore ↔ rose — chacun a un **domaine de virage**.
 - **Dosage** : solution titrée + indicateurs → arrêt au **virage persistant** → $c_1V_1 = c_2V_2$ (rapport $1:1$) ou rapport des coefficients sinon.
 - Méthode : prélever précisément → titrer goutte à goutte → virage stable → calcul avec unités → essais répétés.
 - Au BAC : lire un pH, nommer l’indicateur adapté et calculer une concentration par titrage.

@@ -70,7 +70,7 @@ Dans un pays où la fécondité est de 4 à 6 enfants, les **jeunes en âge d'en
 | Région de Dakar | ≈ **1/5** de la population nationale |
 | Émigration extra-africaine | **France**, Italie, Mauritanie, Espagne |
 | Immigration | **Maliens, Guinéens, Guinéens-Bissau, Libanais** |
-| Cadre juridique | **CEDEAO** : libre circulation des personnes dans les 15 États membres |
+| Cadre juridique | **CEDEAO** : libre circulation des personnes dans les 12 États membres |
 | Politique nationale | **PAVT**, décentralisation, création de **Diamniadio** |
 
 :::

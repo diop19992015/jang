@@ -32,7 +32,7 @@ Votre travail doit comporter :
 **3. Le plan.**
 - **I. Thèse — elle semble donnée** : le libre arbitre (Descartes), la dignité et l’autonomie (Kant) : nul n’a besoin d’apprendre à être libre.
 - **II. Antithèse — tout la conteste** : déterminisme (Spinoza : « ils se croient libres… »), inconscient (Freud), société (Durkheim).
-- **III. Dépassement — elle est une conquête** : l’acte libre vient de tout le moi (Bergson), l’homme se fait par ses choix (Sartre), la culture fonde la liberté (Cabral) : elle grandit avec la connaissance et l’éducation.
+- **III. Dépassement — elle est une conquête** : l’acte libre vient de tout le moi (Bergson), l’homme se fait par ses choix (Sartre), la libération est « un acte de culture » (Cabral) : elle grandit avec la connaissance et l’éducation.
 
 :::remarque Ce que le correcteur vérifie
 Définitions **distinctes** des trois termes, question formulée en phrase interrogative, plan **en trois parties** avec auteurs : trois points — et si la question n’est pas formulée, la moitié de l’analyse manque.

@@ -25,7 +25,7 @@ Dépend de la **latitude** (chaud aux tropiques), de l’**altitude** (**−0,6 
 :::
 
 :::formule Zones de pression du globe
-**Basses à l’équateur** (air chaud qui monte, **pluies**, ITCZ) · **hautes à 30°** (air descend, **déserts**) · **basses à 60°** (pertes tempérées) · **hautes aux pôles** (froid, sec).
+**Basses à l’équateur** (air chaud qui monte, **pluies**, ITCZ) · **hautes à 30°** (air descend, **déserts**) · **basses à 60°** (perturbations tempérées) · **hautes aux pôles** (froid, sec).
 
 :::
 

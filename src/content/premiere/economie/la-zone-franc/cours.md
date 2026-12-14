@@ -45,11 +45,11 @@ Un ménage dakarois paie en **billets BCEAO** (marqués « Franc CFA »), une en
 | **26 décembre 1945** | création du **franc CFA** (Colonies Françaises d’Afrique) | monnaie unique des colonies françaises |
 | **1948** | création de la **BEAC** pour l’Afrique centrale ; deux zones monétaires | CFA ouest / CFA cent |
 | **1960** | indépendances des pays d’Afrique de l’Ouest | le Sénégal **garde** le franc CFA |
-| **1962** | création de la **BCEAO** (siège à Dakar) | banque centrale propre de l’UEMOA |
+| **1962** | traité de l’**UMOA** : la **BCEAO** (créée en 1959) devient la banque centrale commune | siège transféré de Paris à **Dakar** dans les années 1970 |
 | **1973** | accords de coopération monétaire | « franc CFA » devient « franc de la Communauté Financière Africaine » |
 | **12 janvier 1994** | **dévaluation de 50 %** du franc CFA | prix à l’exportation plus compétitifs, inflation importée |
 | **1999** | adoption de l’**euro** par la France | le franc CFA s’aligne sur l’euro |
-| **2019-2020** | accords d’**Ouagadougou** : réforme et futur **Eco** | retrait des représentants français des instances, changement de nom |
+| **2019-2020** | accord signé à **Abidjan** (21 décembre 2019) : réforme et futur **Eco** | retrait des représentants français des instances, changement de nom |
 | **À partir de 2021** | période de **convergence** des économies de l’UEMOA | objectif : adopter l’Eco quand les critères sont remplis |
 :::
 
@@ -93,7 +93,7 @@ $$
 :::
 
 :::remarque Les réserves de change
-Le principe historique voulait qu’une part des réserves de change des pays membres soit **déposée** au Trésor français (20 % à l’origine), puis progressivement **mutualisée** (2005). C’est l’un des points les plus discutés de la zone : garantie de confiance pour les uns, atteinte à la souveraineté pour les autres.
+Jusqu’à la réforme de 2019, la BCEAO devait **déposer** au moins **50 %** de ses réserves de change sur le compte d’opérations du Trésor français. La réforme a supprimé cette obligation et prévu la fermeture du compte. C’est l’un des points les plus discutés de la zone : garantie de confiance pour les uns, atteinte à la souveraineté pour les autres.
 :::
 
 :::exemple Une politique monétaire pour huit pays
@@ -129,15 +129,14 @@ Non : la stabilité monétaire est une **valeur réelle** pour le Sénégal (inf
 | Déficit public | **< 3 %** du PIB |
 | Dette publique | **< 70 %** du PIB |
 | Inflation | **< 3 %** par an |
-| Réserves de change | **≥ 3 mois** d’importations |
-| Stabilité de la parité | respect de la parité fixe |
-| Disciplines budgétaires | mécanisme de surveillance multilatérale |
+| Masse salariale | **≤ 35 %** des recettes fiscales |
+| Pression fiscale | **≥ 20 %** du PIB |
 :::
 
-:::formule Ce que change la réforme (accords d’Ouagadougou, 2019-2020)
+:::formule Ce que change la réforme (accord d’Abidjan, 2019-2020)
 $$
 \text{Zone franc} \xrightarrow{\text{réforme}} \text{Eco (UEMOA)} :
-\begin{cases} \text{retrait des représentants français des instances} \\ \text{changement de nom} \\ \text{mutation de la garantie vers l’UEMOA} \\ \text{démantèlement des comptes d’opérations} \end{cases}
+\begin{cases} \text{retrait des représentants français des instances} \\ \text{fin du dépôt des réserves au Trésor français} \\ \text{changement de nom prévu (Eco)} \\ \text{garantie française et parité fixe maintenues} \end{cases}
 $$
 :::
 
@@ -156,7 +155,7 @@ Le Sénégal figure parmi les pays qui peinent à respecter **tous** les critèr
 ## Ce qu’il faut retenir
 
 - La zone franc regroupe les pays utilisant le **franc CFA** sous **garantie française** : parité fixe et convertibilité.
-- **1945** : création du franc CFA · **1962** : BCEAO (siège à **Dakar**) · **1994** : dévaluation de 50 % · **1999** : alignement sur l’**euro** · **2019-2020** : réforme vers l’**Eco**.
+- **1945** : création du franc CFA · **1962** : traité de l’UMOA, BCEAO banque centrale commune (siège à **Dakar**) · **1994** : dévaluation de 50 % · **1999** : alignement sur l’**euro** · **2019-2020** : réforme vers l’**Eco**.
 - Parité : **1 € = 655,957 FCFA**, fixe depuis 1999.
 - Principe clé : **politique monétaire unique** (une BCEAO pour 8 pays de l’UEMOA).
 - Avantages : **stabilité des prix**, confiance, convertibilité, attractivité.

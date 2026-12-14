@@ -46,3 +46,135 @@ Combien d'empires s'effondrent à la fin de la Première Guerre mondiale ?
 - [ ] Trois : les empires russe, allemand et britannique
 
 > En 1917-1918, quatre empires disparaissent : l'empire russe (révolution), l'empire austro-hongrois (démembrement), l'empire allemand (abdication du kaiser) et l'empire ottoman. Leurs chutes redessinent la carte de l'Europe et du Moyen-Orient.
+
+## Question
+
+Quels pays forment la Triple Alliance en 1914 ?
+
+- [ ] La France, la Russie et le Royaume-Uni
+- [x] L'Allemagne, l'Autriche-Hongrie et l'Italie
+- [ ] Les États-Unis, le Japon et la Chine
+- [ ] La Serbie, la Belgique et la France
+
+> La Triple Alliance date de 1882 ; l'Italie la quittera pour rejoindre l'Entente en 1915.
+
+## Question
+
+Pourquoi appelle-t-on les Balkans la « poudrière de l'Europe » ?
+
+- [ ] Parce qu'on y fabriquait la poudre à canon.
+- [x] Parce que les rivalités nationalistes et impérialistes y créaient des tensions explosives.
+- [ ] Parce que la région était déserte.
+- [ ] Parce que c'était une colonie française.
+
+> Serbes, Autrichiens et Russes s'y affrontent pour l'influence : une étincelle peut déclencher la guerre.
+
+## Question
+
+Qui assassine l'archiduc François-Ferdinand à Sarajevo ?
+
+- [ ] Un soldat allemand
+- [x] Gavrilo Princip, un nationaliste serbe de Bosnie
+- [ ] Un espion français
+- [ ] Le tsar Nicolas II
+
+> L'attentat du 28 juin 1914 pousse l'Autriche-Hongrie à déclarer la guerre à la Serbie, et les alliances entraînent l'Europe dans le conflit.
+
+## Question
+
+Comment appelle-t-on la forme de combat qui domine sur le front occidental de 1915 à 1917 ?
+
+- [ ] La guerre éclair
+- [ ] La guérilla
+- [x] La guerre des tranchées
+- [ ] La guerre navale
+
+> Les soldats s'enterrent dans des tranchées ; les offensives font d'énormes pertes pour quelques kilomètres.
+
+## Question
+
+Quelle bataille de 1916 dure près de dix mois et devient le symbole de la guerre pour la France ?
+
+- [x] Verdun
+- [ ] Sarajevo
+- [ ] Tsushima
+- [ ] Stalingrad
+
+> De février à décembre 1916, Verdun fait des centaines de milliers de morts et de blessés.
+
+## Question
+
+Quand les États-Unis entrent-ils en guerre ?
+
+- [ ] En août 1914
+- [ ] En novembre 1918
+- [x] En avril 1917
+- [ ] En juin 1919
+
+> Les États-Unis entrent en guerre le 6 avril 1917, notamment à cause de la guerre sous-marine allemande.
+
+## Question
+
+Où et quand est signé l'armistice qui met fin aux combats ?
+
+- [ ] À Versailles, le 28 juin 1919
+- [x] À Rethondes, le 11 novembre 1918
+- [ ] À Sarajevo, le 28 juin 1914
+- [ ] À Brest-Litovsk, en mars 1918
+
+> L'armistice est signé dans un wagon, en forêt de Compiègne (Rethondes). Le traité de paix vient en 1919.
+
+## Question
+
+Que perd l'Allemagne par le traité de Versailles ?
+
+- [ ] Rien, elle est déclarée victorieuse.
+- [ ] Seulement son empereur.
+- [x] L'Alsace-Lorraine, ses colonies, une grande partie de son armée, et elle doit payer des réparations.
+- [ ] Toute l'Europe de l'Est.
+
+> L'Allemagne est déclarée responsable de la guerre : elle perd territoires et colonies et doit payer des réparations.
+
+## Question
+
+Que devient le Cameroun, colonie allemande, après la guerre ?
+
+- [ ] Il devient indépendant.
+- [ ] Il reste allemand.
+- [x] Il est placé sous mandat de la SDN, partagé entre la France et le Royaume-Uni.
+- [ ] Il est annexé par la Russie.
+
+> Les colonies allemandes (Cameroun, Togo, Tanganyika…) sont confiées aux vainqueurs sous forme de mandats.
+
+## Question
+
+Quelle organisation internationale est créée en 1920 pour maintenir la paix ?
+
+- [ ] L'ONU
+- [ ] L'OTAN
+- [x] La Société des Nations (SDN)
+- [ ] L'OUA
+
+> Inspirée par le président américain Wilson, la SDN siège à Genève, mais les États-Unis n'y entrent pas.
+
+## Question
+
+Qu'appelle-t-on une « guerre totale » ?
+
+- [x] Une guerre qui mobilise toutes les ressources : soldats, économie, civils, colonies et propagande.
+- [ ] Une guerre qui dure une seule journée.
+- [ ] Une guerre sans armes.
+- [ ] Une guerre limitée aux soldats professionnels.
+
+> Entre 1914 et 1918, toute la société est mobilisée : usines d'armement, femmes au travail, colonies, propagande.
+
+## Question
+
+Comment le Sénégal participe-t-il à l'économie de guerre de la France ?
+
+- [ ] En fabriquant des avions.
+- [x] En fournissant des soldats, de l'arachide et en mettant à disposition le port de Dakar.
+- [ ] En prêtant de l'argent aux États-Unis.
+- [ ] Il n'y participe pas.
+
+> Outre les tirailleurs, la colonie fournit des produits agricoles et son port sert de base stratégique.

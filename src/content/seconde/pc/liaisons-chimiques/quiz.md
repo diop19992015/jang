@@ -45,4 +45,136 @@ Quelle affirmation sur le cristal de chlorure de sodium est exacte ?
 - [x] C’est un **réseau** d’ions $\mathrm{Na^+}$ et $\mathrm{Cl^-}$ (coordination 6-6), neutre, formule empirique $\mathrm{NaCl}$, conducteur seulement si fondu ou dissous
 - [ ] Il est conducteur car les électrons circulent entre les molécules
 
-> Dans le réseau, il n’existe **aucune molécule** : $\mathrm{NaCl}$ indique seulement le rapport 1 : 1. À froid, les ions sont **figés** : pas de conductivité. Fondu ou dissous, les ions deviennent mobiles et assurent la conduction. Le cristal est neutre (autant de cations que d’anions) et son point de fusion est élevé ($\approx 978°\mathrm{C}$).
+> Dans le réseau, il n’existe **aucune molécule** : $\mathrm{NaCl}$ indique seulement le rapport 1 : 1. À froid, les ions sont **figés** : pas de conductivité. Fondu ou dissous, les ions deviennent mobiles et assurent la conduction. Le cristal est neutre (autant de cations que d’anions) et son point de fusion est élevé ($\approx 801°\mathrm{C}$).
+
+## Question
+
+Qu'est-ce qu'une liaison covalente ?
+
+- [ ] Un transfert complet d'électrons d'un atome à un autre.
+- [x] La mise en commun d'un doublet d'électrons entre deux atomes.
+- [ ] Une attraction entre deux noyaux.
+- [ ] Une liaison entre deux ions de même signe.
+
+> Chaque atome apporte un électron au doublet liant.
+
+## Question
+
+Combien de liaisons covalentes forme habituellement un atome de carbone ?
+
+- [ ] $1$
+- [ ] $2$
+- [ ] $3$
+- [x] $4$
+
+> Le carbone a $4$ électrons de valence : il lui en manque $4$ pour l'octet.
+
+## Question
+
+Combien de liaisons covalentes forme un atome d'azote dans $\mathrm{NH_3}$ ?
+
+- [ ] $1$
+- [ ] $2$
+- [x] $3$
+- [ ] $4$
+
+> L'azote a $5$ électrons de valence : $8 - 5 = 3$ liaisons, et il garde un doublet libre.
+
+## Question
+
+Quelle liaison relie les deux atomes de la molécule de diazote $\mathrm{N_2}$ ?
+
+- [ ] Une liaison simple
+- [ ] Une liaison double
+- [x] Une liaison triple
+- [ ] Une liaison ionique
+
+> $\mathrm{N \equiv N}$ : chaque azote met en commun trois électrons.
+
+## Question
+
+Quelle liaison relie les deux atomes de la molécule de dioxygène $\mathrm{O_2}$ ?
+
+- [ ] Simple
+- [x] Double
+- [ ] Triple
+- [ ] Ionique
+
+> $\mathrm{O=O}$ : chaque oxygène a besoin de deux électrons pour compléter son octet.
+
+## Question
+
+Quelle est la formule développée de la molécule de méthane $\mathrm{CH_4}$ ?
+
+- [x] Un carbone central relié à quatre hydrogènes par des liaisons simples.
+- [ ] Un carbone relié à deux hydrogènes par des liaisons doubles.
+- [ ] Quatre carbones reliés à un hydrogène.
+- [ ] Un hydrogène central relié à quatre carbones.
+
+> Le carbone forme $4$ liaisons et chaque hydrogène $1$.
+
+## Question
+
+Qu'est-ce que l'électronégativité ?
+
+- [ ] Le nombre d'électrons d'un atome.
+- [x] La tendance d'un atome à attirer vers lui les électrons d'une liaison.
+- [ ] La charge d'un ion.
+- [ ] La masse d'un électron.
+
+> Dans $\mathrm{H-Cl}$, le chlore, plus électronégatif, attire le doublet.
+
+## Question
+
+Dans la liaison $\mathrm{H-Cl}$, quel atome porte la charge partielle négative $\delta-$ ?
+
+- [ ] L'hydrogène
+- [x] Le chlore
+- [ ] Les deux
+- [ ] Aucun
+
+> Le chlore est plus électronégatif : $\mathrm{H^{\delta+}-Cl^{\delta-}}$.
+
+## Question
+
+La liaison $\mathrm{Cl-Cl}$ est :
+
+- [x] covalente non polaire
+- [ ] covalente polarisée
+- [ ] ionique
+- [ ] métallique
+
+> Deux atomes identiques ont la même électronégativité : le doublet est partagé équitablement.
+
+## Question
+
+Quel type de composé forme généralement un métal associé à un non-métal ?
+
+- [ ] Une molécule covalente
+- [x] Un composé ionique
+- [ ] Un gaz noble
+- [ ] Un métal pur
+
+> Le métal cède des électrons au non-métal : il se forme des ions de signes opposés.
+
+## Question
+
+Pourquoi le sel solide ne conduit-il pas le courant, alors que l'eau salée le conduit ?
+
+- [ ] Parce que le sel solide ne contient pas d'ions.
+- [x] Parce que dans le solide les ions sont figés ; dissous, ils deviennent mobiles.
+- [ ] Parce que l'eau pure est très conductrice.
+- [ ] Parce que le sel se transforme en métal dans l'eau.
+
+> Le courant dans une solution est dû au déplacement des ions.
+
+## Question
+
+Combien de doublets liants et non liants y a-t-il autour de l'atome de chlore dans $\mathrm{HCl}$ ?
+
+- [ ] $2$ liants et $2$ non liants
+- [x] $1$ liant et $3$ non liants
+- [ ] $3$ liants et $1$ non liant
+- [ ] $4$ liants
+
+> Le chlore a $7$ électrons de valence : $1$ dans la liaison, $6$ en trois doublets libres.

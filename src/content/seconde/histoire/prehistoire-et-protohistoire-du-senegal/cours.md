@@ -23,7 +23,7 @@ Le Sénégal est le seul pays dont tu peux montrer les vestiges sur une **carte*
 | --- | --- | --- |
 | Paléolithique | jusqu’à ~10 000 av. J.-C. | outils de pierre taillée (**quartz**) |
 | Néolithique | ~5000 av. J.-C. → ~300 | poteries, élevage, agriculture (mil, sorgho) |
-| Mégalithes | ~1000 av. J.-C. → quelques siècles | tumulus, allées couvertes, stèles |
+| Mégalithes | IIIe s. av. J.-C. → XVIe s. (âge du fer) | cercles de pierres dressées, tumulus |
 | Âge du fer | ~500 av. J.-C. → VIIIe siècle | métallurgie du fer, premiers villages |
 | Protohistoire | VIIIe-Xe siècle | premières descriptions écrites (chroniques arabes) |
 :::
@@ -39,7 +39,7 @@ Le Sénégal est un pays **sablonneux** et humide : les vestiges organiques (os,
 | --- | --- | --- |
 | **Falémé** (sud-est) | Paléolithique → Néolithique | bifaces, nucléus, poteries |
 | Vallée du fleuve Sénégal | Néolithique → âge du fer | sépultures, stations de taille |
-| **Sine-Saloum** | Néolithique récent | **mégalithes** et tumulus (UNESCO 2006) |
+| **Sine-Saloum** | âge du fer | **cercles mégalithiques** et tumulus (UNESCO 2006) |
 | Plateaux du centre-est | Néolithique | poteries, outils agricoles |
 | Îles et littoral | Néolithique | coquillages marins, sites de cueillette |
 :::
@@ -75,9 +75,9 @@ Du grec *megas* (« grand ») et *lithos* (« pierre ») : grande pierre dressé
 | Caractéristique | Détail |
 | --- | --- |
 | Localisation | entre les fleuves **Sine** et **Saloum** (ouest du Sénégal) |
-| Formes | **tumulus** (terre + pierres), **allées couvertes**, **stèles** |
+| Formes | **cercles de pierres dressées** (pierres-lyres, pierres frontales), **tumulus** |
 | Fonction | sépultures collectives, culte des ancêtres |
-| Époque | Néolithique récent → début de l’âge du fer |
+| Époque | âge du fer : IIIe s. av. J.-C. → XVIe s. |
 | Reconnaissance | inscrits au **patrimoine mondial de l’UNESCO en 2006** |
 :::
 
@@ -148,6 +148,6 @@ Le Sénégal du Néolithique et de la protohistoire n’est pas isolé : les tec
 - **Préhistoire** = sans écriture ; **protohistoire** = décrit par des sources extérieures, avant l’écriture locale.
 - Le Sénégal livre des outils de **pierre taillée** (quartz) en **Falémé** et dans la vallée du fleuve.
 - Le **Néolithique** y apporte mil, sorgho, élevage de bovins, poterie et sédentarisation.
-- Les **mégalithes du Sine-Saloum** (allées couvertes, stèles, tumulus) : patrimoine mondial **UNESCO 2006**, preuve de sociétés organisées.
+- Les **cercles mégalithiques du Sine-Saloum** (pierres dressées autour de sépultures, IIIe s. av. J.-C. – XVIe s.) : patrimoine mondial **UNESCO 2006**, preuve de sociétés organisées.
 - L’**âge du fer** prépare les grands royaumes ; le **VIIIe-Xe siècle** ouvre l’histoire écrite (Tekrour, chroniques arabes).
 - Méthode : situer → décrire les vestiges → dater → expliquer.

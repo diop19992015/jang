@@ -46,3 +46,135 @@ Pourquoi dit-on que le dosage au permanganate est « auto-indiqué » ?
 - [ ] Parce qu’aucune mesure de volume n’est nécessaire
 
 > Le permanganate en excès colore la solution en **mauve** : au point d’équivalence, la dernière goutte versée a consommé tout le réducteur et la teinte mauve **persiste** (ou disparaît, selon le sens) : le changement de couleur **indique** le point d’équivalence sans indicateur ajouté. L’amidon, lui, sert d’indicateur en **iodométrie** (complexe bleu avec $\mathrm{I_2}$).
+
+## Question
+
+Combien d'électrons sont échangés dans la demi-équation de réduction de l'ion dichromate $\mathrm{Cr_2O_7^{2-}}$ en $\mathrm{Cr^{3+}}$ ?
+
+- [ ] 3
+- [x] 6
+- [ ] 7
+- [ ] 14
+
+> $\mathrm{Cr_2O_7^{2-} + 14\,H^+ + 6\,e^- \rightarrow 2\,Cr^{3+} + 7\,H_2O}$.
+
+## Question
+
+Quelle est la couleur d'une solution de permanganate de potassium ?
+
+- [ ] Orange
+- [x] Violette (mauve)
+- [ ] Verte
+- [ ] Bleue
+
+> Les ions $\mathrm{Mn^{2+}}$ formés sont pratiquement incolores.
+
+## Question
+
+Lors de la réduction de l'ion dichromate, comment évolue la couleur de la solution ?
+
+- [ ] Du violet à l'incolore
+- [x] De l'orange au vert
+- [ ] Du bleu au rouge
+- [ ] Elle ne change pas
+
+> Les ions $\mathrm{Cr^{3+}}$ donnent une teinte verte.
+
+## Question
+
+Quel réactif met en évidence le diiode en donnant une coloration bleu foncé ?
+
+- [ ] La phénolphtaléine
+- [x] L'empois d'amidon
+- [ ] L'eau de chaux
+- [ ] Le sulfate de cuivre anhydre
+
+> Le diiode en solution est brun-jaune ; avec l'amidon, il devient bleu foncé.
+
+## Question
+
+Quelle quantité de matière contient $20\ \mathrm{mL}$ d'une solution à $0{,}10\ \mathrm{mol \cdot L^{-1}}$ ?
+
+- [ ] $2\ \mathrm{mol}$
+- [x] $2{,}0 \times 10^{-3}\ \mathrm{mol}$
+- [ ] $0{,}2\ \mathrm{mol}$
+- [ ] $5 \times 10^{-3}\ \mathrm{mol}$
+
+> $n = c \times V = 0{,}10 \times 0{,}020$.
+
+## Question
+
+On dilue $10\ \mathrm{mL}$ d'une solution à $1{,}0\ \mathrm{mol \cdot L^{-1}}$ pour obtenir $100\ \mathrm{mL}$. Quelle est la nouvelle concentration ?
+
+- [ ] $10\ \mathrm{mol \cdot L^{-1}}$
+- [x] $0{,}10\ \mathrm{mol \cdot L^{-1}}$
+- [ ] $0{,}01\ \mathrm{mol \cdot L^{-1}}$
+- [ ] $1{,}0\ \mathrm{mol \cdot L^{-1}}$
+
+> $c_1 V_1 = c_2 V_2$.
+
+## Question
+
+Que signifie l'équivalence d'un dosage ?
+
+- [ ] Les deux solutions ont le même volume
+- [x] Les réactifs ont été mélangés dans les proportions stœchiométriques
+- [ ] La solution devient neutre
+- [ ] Il ne reste plus d'eau
+
+> Avant, l'un des réactifs est en défaut ; après, il est en excès.
+
+## Question
+
+Lors d'un dosage, $n(\mathrm{MnO_4^-}) = 2 \times 10^{-4}\ \mathrm{mol}$ ont été versées à l'équivalence. Combien d'ions $\mathrm{Fe^{2+}}$ ont réagi ?
+
+- [ ] $2 \times 10^{-4}\ \mathrm{mol}$
+- [x] $1 \times 10^{-3}\ \mathrm{mol}$
+- [ ] $4 \times 10^{-5}\ \mathrm{mol}$
+- [ ] $5 \times 10^{-4}\ \mathrm{mol}$
+
+> $1\ \mathrm{MnO_4^-}$ réagit avec $5\ \mathrm{Fe^{2+}}$.
+
+## Question
+
+Quelle demi-équation décrit l'oxydation des ions fer(II) ?
+
+- [ ] $\mathrm{Fe^{3+} + e^- \rightarrow Fe^{2+}}$
+- [x] $\mathrm{Fe^{2+} \rightarrow Fe^{3+} + e^-}$
+- [ ] $\mathrm{Fe \rightarrow Fe^{2+} + 2\,e^-}$
+- [ ] $\mathrm{Fe^{2+} + 2\,e^- \rightarrow Fe}$
+
+> Une oxydation libère des électrons.
+
+## Question
+
+Dans quel ordre équilibre-t-on une demi-équation en milieu acide ?
+
+- [ ] Charges, puis H, puis O
+- [x] Les atomes autres que O et H, puis O avec $\mathrm{H_2O}$, puis H avec $\mathrm{H^+}$, enfin les charges avec $e^-$
+- [ ] On ajoute uniquement des électrons
+- [ ] On ajoute uniquement de l'eau
+
+> Cette méthode fonctionne pour tous les couples usuels.
+
+## Question
+
+Dans la réaction $\mathrm{I_2 + 2\,S_2O_3^{2-} \rightarrow 2\,I^- + S_4O_6^{2-}}$, quelle espèce est réduite ?
+
+- [ ] $\mathrm{S_2O_3^{2-}}$
+- [x] $\mathrm{I_2}$
+- [ ] $\mathrm{S_4O_6^{2-}}$
+- [ ] $\mathrm{I^-}$
+
+> $\mathrm{I_2}$ capte des électrons et devient $\mathrm{I^-}$.
+
+## Question
+
+Pourquoi acidifie-t-on la solution lors d'un dosage par le permanganate ?
+
+- [ ] Pour colorer la solution
+- [x] Parce que la réduction de $\mathrm{MnO_4^-}$ en $\mathrm{Mn^{2+}}$ consomme des ions $\mathrm{H^+}$
+- [ ] Pour diluer la solution
+- [ ] Pour éviter toute réaction
+
+> $\mathrm{MnO_4^- + 8\,H^+ + 5\,e^- \rightarrow Mn^{2+} + 4\,H_2O}$.

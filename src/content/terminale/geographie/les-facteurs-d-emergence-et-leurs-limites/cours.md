@@ -99,7 +99,7 @@ Un pays émergent n’est pas un pays développé : le **PIB/habitant** de la Ch
 ## Le Sénégal et l’émergence
 
 :::remarque Le Sénégal face aux émergents
-Le Sénégal n’est pas un pays émergent : son PIB (environ 28 milliards $) reste modeste et sa croissance dépend des matières premières (pétrole, gaz, phosphates). Mais il attire les investissements des **grands émergents** : Chine (ports, chemin de fer), Turquie (bâtiment), Inde (pharmacie), Brésil (fertilisants). Les pays émergents sont donc désormais des **partenaires et des concurrents** de l’Afrique : ils diversifient les coopérations au-delà de l’Europe et des États-Unis.
+Le Sénégal n’est pas un pays émergent : son PIB (environ 30 milliards $) reste modeste et sa croissance dépend des matières premières (pétrole, gaz, phosphates). Mais il attire les investissements des **grands émergents** : Chine (autoroutes, parc industriel), Turquie (bâtiment, stade, aéroport), Inde et Indonésie (chimie : ICS). Les pays émergents sont donc désormais des **partenaires et des concurrents** de l’Afrique : ils diversifient les coopérations au-delà de l’Europe et des États-Unis.
 :::
 
 ## Ce qu’il faut retenir

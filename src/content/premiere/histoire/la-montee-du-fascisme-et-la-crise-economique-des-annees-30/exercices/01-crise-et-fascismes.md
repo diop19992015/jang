@@ -10,9 +10,9 @@ indices:
 
 ## Énoncé
 
-**Partie A.** Classe chaque élément dans la bonne catégorie (cause / conséquence / réponse à la crise) : surproduction, chômage de 6 millions, New Deal, protectionnisme, spéculation, faillites bancaires.
+**Partie A.** Classe chaque élément dans la bonne catégorie (cause / conséquence / réponse à la crise) : surproduction, chômage de masse, New Deal, protectionnisme, spéculation, faillites bancaires.
 
-**Partie B.** Complète la chronologie : mars 1922, 24 octobre 1929, 1930, janvier 1933, 1933 (protection de l’arachide coloniale), 1er septembre 1939.
+**Partie B.** Complète la chronologie : octobre 1922, 24 octobre 1929, 1930, janvier 1933, 1933 (protection de l’arachide coloniale), 1er septembre 1939.
 
 **Partie C.** Expliquez en trois phrases le mécanisme du krach de 1929.
 
@@ -25,14 +25,14 @@ indices:
 | Catégorie | Éléments |
 | --- | --- |
 | **Cause** | **surproduction**, **spéculation** |
-| **Conséquence** | **chômage** de 6 millions, **faillites** bancaires |
+| **Conséquence** | **chômage** de masse, **faillites** bancaires |
 | **Réponse** | **New Deal**, **protectionnisme** |
 
 **Partie B.**
 
 | Date | Événement |
 | --- | --- |
-| **mars 1922** | **Mussolini** au pouvoir (marche sur Rome) |
+| **octobre 1922** | **Mussolini** au pouvoir (marche sur Rome) |
 | **24 octobre 1929** | « **jeudi noir** » à New York |
 | **1930** | loi **Smoot-Hawley** : protectionnisme américain |
 | **janvier 1933** | **Hitler** chancelier ; **New Deal** de Roosevelt |

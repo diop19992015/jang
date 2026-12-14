@@ -52,7 +52,7 @@ Le solide se dissocie complètement en ions sodium et ions hydroxyde, mobiles da
 
 **3. Pourquoi basique ?**
 
-Parce que la solution contient des ions **hydroxyde $\mathrm{OH^-}$ en excès** par rapport à l’eau pure : $[\mathrm{OH^-}] > [\mathrm{H_3O^+}]$. C’est cette majorité d’ions $\mathrm{OH^-}$ qui confère les propriétés basiques (tournesol vert/jaune, sensation savonneuse).
+Parce que la solution contient des ions **hydroxyde $\mathrm{OH^-}$ en excès** par rapport à l’eau pure : $[\mathrm{OH^-}] > [\mathrm{H_3O^+}]$. C’est cette majorité d’ions $\mathrm{OH^-}$ qui confère les propriétés basiques (tournesol bleu, sensation savonneuse).
 
 *(1 pt : relation $[\mathrm{OH^-}] > [\mathrm{H_3O^+}]$ ou équivalent « présence d’$\mathrm{OH^-}$ libérés par la base ».)*
 

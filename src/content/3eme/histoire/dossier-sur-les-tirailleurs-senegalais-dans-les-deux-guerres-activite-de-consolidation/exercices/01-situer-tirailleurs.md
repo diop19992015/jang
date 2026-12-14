@@ -30,7 +30,7 @@ Du plus ancien au plus récent :
 - b) Loi du tirage au sort dans les colonies ;
 - c) Mission de recrutement de Blaise Diagne ;
 - d) Débarquement des Alliés en Afrique du Nord ;
-- e) Décret de citoyenneté du 22 février 1946 ;
+- e) Loi Lamine Guèye accordant la citoyenneté française ;
 - f) Création du BDS par Senghor.
 
 **Exercice 3. Nature des documents** (2 points).
@@ -60,8 +60,8 @@ Verdun et le Chemin des Dames appartiennent à la Première Guerre mondiale ; Mo
 2. c) **Mission de recrutement de Blaise Diagne** — 1918.
 3. d) **Débarquement des Alliés en Afrique du Nord** — novembre 1942.
 4. a) **Mutinerie de Thiaroye** — 30 novembre - 2 décembre 1944.
-5. e) **Décret de citoyenneté** — 22 février 1946.
-6. f) **Création du BDS par Senghor** — 1947.
+5. e) **Loi Lamine Guèye (citoyenneté)** — 7 mai 1946.
+6. f) **Création du BDS par Senghor** — 1948.
 
 **Exercice 3 — Natures et intérêts des documents :**
 

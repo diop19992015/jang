@@ -14,9 +14,9 @@ objectifs:
 :::formule La Chine en chiffres
 - Population : environ **1 410 millions** → **2e** pays du monde (l’Inde l’a dépassée en 2023).
 - Croissance : proche de zéro, voire **négative** depuis 2022.
-- Natalité : environ **10 ‰** ; espérance de vie : **78 ans**.
-- Plus de **20 %** de la population a plus de 65 ans.
-- Répartition : **ligne Aigle-Ténéré** — Est très dense (94 % des habitants), Ouest quasi vide.
+- Natalité : environ **6 ‰** (2023) ; espérance de vie : **78 ans**.
+- Environ **15 %** de la population a plus de 65 ans (plus de 20 % a plus de 60 ans).
+- Répartition : **ligne Heihe-Tengchong** — Est très dense (94 % des habitants), Ouest quasi vide.
 :::
 
 :::formule Les quatre problèmes
@@ -72,7 +72,7 @@ objectifs:
 - **Planification familiale** : politique volontaire d’information et de moyens (Sénégal).
 - **Dividende démographique** : richesse créée si la population jeune est scolarisée et employée.
 - **Travailleurs migrants** : ruraux partis travailler dans les villes sans résidence officielle (*hukou*).
-- **Ligne Aigle-Ténéré** : frontière de peuplement Est/Ouest de la Chine.
+- **Ligne Heihe-Tengchong** (ligne Hu) : frontière de peuplement Est/Ouest de la Chine.
 - **Déséquilibre des sexes** : excédent de garçons (115 pour 100 filles).
 - **Transition démographique** : passage d’une forte à une faible natalité.
 - **Pyramide des âges** : graphique de la structure des âges.

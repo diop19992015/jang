@@ -20,9 +20,9 @@ Réflexion des peuples d’Afrique sur l’homme, le monde et la communauté, n�
 | Auteur | Idée-clé | Citation |
 | --- | --- | --- |
 | **Senghor** | négritude, humanisme africain | « L’émotion est nègre, comme la raison hellène. » |
-| **Cabral** | culture = liberté | « La culture est le fondement de la liberté. » |
+| **Cabral** | libération = acte de culture | « La libération nationale est nécessairement un acte de culture. » |
 | **Mbiti** | l’être est communauté | « Je suis parce que nous sommes. » |
-| **Nkrumah** | *Consciencism* : unifier les héritages | « Sans conscience, pas de liberté. » |
+| **Nkrumah** | *Consciencism* : unifier les héritages | *L’Afrique doit s’unir* (titre de son livre de 1963) |
 | **Fanon** | décoloniser l’esprit | « Les damnés de la terre » |
 :::
 

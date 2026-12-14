@@ -21,7 +21,7 @@ source: https://samacours.com/programmes/terminale/sciences
 $$
 RCOOH \rightleftharpoons RCOO^- + H^+
 \qquad
-K_a = \frac{[RCO^-][H^+]}{[RCOOH]},
+K_a = \frac{[RCOO^-][H^+]}{[RCOOH]},
 \qquad
 pK_a = -\log K_a
 $$
@@ -62,7 +62,7 @@ $$
 n\,\text{diacide} + n\,\text{diol} \rightarrow [\text{polyester}]_n + n\,H_2O
 $$
 
-PET (teréphtalique + glycol), nylon 6,6 (adipique + diamine) : polyesters et polyamides.
+PET (acide téréphtalique + éthylène-glycol), nylon 6,6 (adipique + diamine) : polyesters et polyamides.
 :::
 
 ## Méthode express

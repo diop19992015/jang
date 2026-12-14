@@ -67,7 +67,7 @@ $$
 $$
 :::
 
-:::formule Relation d’Al-Khachi
+:::formule Relation d’Al-Kashi
 Dans le triangle $ABC$ ($a=BC$, $b=AC$, $c=AB$) :
 
 $$

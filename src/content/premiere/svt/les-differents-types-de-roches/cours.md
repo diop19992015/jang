@@ -76,9 +76,9 @@ $$
 :::
 
 :::remarque Des roches sous les pieds au Sénégal
-- **Granites et gneiss** (chaîne panafricaine, est) : roches dures des plateaux, utilisées en granulats.
+- **Granites et gneiss** (socle du Sénégal oriental, région de Kédougou) : roches dures et anciennes.
 - **Sables, grès, calcaires, argiles** (bassin sénégalo-mauritanien) : sédimentaires, sources de phosphates, de ciment et de briques.
-- **Basaltes** (Cap-Vert, Bandia) : magmatiques de surface.
+- **Basaltes** (presqu’île du Cap-Vert à Dakar, Diack) : magmatiques de surface, utilisés en granulats.
 - **Schistes et marbres** : métamorphiques, plus rares, témoins des transformations profondes.
 :::
 

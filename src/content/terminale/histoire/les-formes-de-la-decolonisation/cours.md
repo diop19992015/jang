@@ -123,7 +123,7 @@ Ne dis pas que l’Algérie a obtenu son indépendance « pacifiquement » : ell
 :::methode Comparer les deux voies en cinq points
 1. **Le moyen** : négociation et lois / combats et guérilla.
 2. **Les dates** : Inde 1947, Sénégal 1960 / Indochine 1946-1954, Algérie 1954-1962.
-3. **Le coût** : quasi nul / centaines de milliers de morts.
+3. **Le coût** : en général plus faible (le partage de l’Inde fait pourtant des centaines de milliers de morts) / centaines de milliers de morts.
 4. **Le rôle de la métropole** : elle accorde / elle cède sous la pression.
 5. **La suite** : coopération (Sénégal-France) ou rupture et traumas (Algérie).
 :::

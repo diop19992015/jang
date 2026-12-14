@@ -62,7 +62,7 @@ $$
 | Espace | Densité approximative |
 | --- | --- |
 | **Région de Dakar** | ≈ **4 500 hab/km²** |
-| **Thiès, Diourbel, Kaolack** (Terres Neuves) | ≈ 100 – 200 hab/km² |
+| **Thiès, Diourbel, Kaolack** (bassin arachidier) | ≈ 200 – 400 hab/km² |
 | **Moyenne nationale** | ≈ **90 hab/km²** |
 | **Casamance (Ziguinchor, Kolda)** | ≈ 60 – 90 hab/km² |
 | **Sahel (Matam, Kédougou, Tambacounda)** | **< 30 hab/km²** |
@@ -70,7 +70,7 @@ $$
 :::
 
 :::remarque Ce qu’il faut retenir sur le Sénégal
-Deux pôles tirent la population : le **bassin dakarois** (métropole, emplois, services) et l’**arc des Terres Neuves** (milieu sahélien-octropical, culture de l’arachide et du mil, pluies 400-800 mm). Le **Nord-Est** (Matam, Kédougou) et les **forêts de Casamance** restent des marges peu denses, pour des raisons de milieu et d’éloignement.
+Deux pôles tirent la population : le **bassin dakarois** (métropole, emplois, services) et le **bassin arachidier** (milieu sahélo-soudanien, culture de l’arachide et du mil, pluies 400-800 mm). Le **Nord-Est** (Matam, Kédougou) et les **forêts de Casamance** restent des marges peu denses, pour des raisons de milieu et d’éloignement.
 
 :::
 

@@ -104,8 +104,8 @@ $$
 
 | Combinaison | $k$ | Caractère | Exemple |
 | --- | --- | --- | --- |
-| Capitaliste intensive | élevé | peu d’actifs, beaucoup de machines | banque, pétrochimie |
-| Travail intensive | faible | beaucoup d’actifs, peu de machines | agriculture familiale, artisanat |
+| Intensive en capital | élevé | peu d’actifs, beaucoup de machines | banque, pétrochimie |
+| Intensive en travail | faible | beaucoup d’actifs, peu de machines | agriculture familiale, artisanat |
 :::
 
 :::methode Interpréter une intensité
@@ -115,7 +115,7 @@ $$
 :::
 
 :::exemple Cas sénégalais
-Une banque dakaroise (informatique, sièges) est intensivement capitalistique ; une coopérative de maraîchage travail intensive. Les salaires plus bas au Sénégal incitent à recourir au travail, tandis que le crédit cher limite l’achat de machines — d’où l’enjeu du financement de l’investissement.
+Une banque dakaroise (informatique, sièges) est intensive en capital ; une coopérative de maraîchage est intensive en travail. Les salaires plus bas au Sénégal incitent à recourir au travail, tandis que le crédit cher limite l’achat de machines — d’où l’enjeu du financement de l’investissement.
 :::
 
 ## L’isocoût et la combinaison optimale

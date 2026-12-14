@@ -72,8 +72,8 @@ En **1324**, le Mansa Moussa se rend à La Mecque avec une suite de milliers de 
 | --- | --- | --- |
 | **Fouta-Toro** | XVIIe siècle | royaume peul **tidiane** (marabouts) |
 | **Cayor, Jolof** | XVIIe-XVIIIe s. | islamisation des élites, marabouts du Cayor |
-| **Fouta-Djalon** | XVIIIe siècle | révolution torodo (chapitre 20) |
-| **Touba, mouridisme** | 1883 | Cheikh Ahmadou Bamba : islam éducatif |
+| **Fouta-Djalon** et **Fouta Toro** | XVIIIe siècle | jihad du Fouta-Djalon (années 1720) ; révolution torodo du Fouta Toro (1776) |
+| **Touba, mouridisme** | 1883 (Touba fondée en 1887) | Cheikh Ahmadou Bamba : islam éducatif |
 :::
 
 ## Impact : ce que l’islam change

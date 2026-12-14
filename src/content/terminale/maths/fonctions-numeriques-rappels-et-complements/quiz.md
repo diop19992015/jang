@@ -46,3 +46,135 @@ Pour prolonger par continuité en 0 la fonction $g(x) = \dfrac{e^x - 1}{x}$ ($x 
 - [ ] La limite n'existe pas
 
 > Limite remarquable : $\lim\limits_{x \to 0} \dfrac{e^x - 1}{x} = 1$. Poser $g(0) = 1$ rend $g$ continue en $0$ — c'est exactement la définition du prolongement par continuité.
+
+## Question
+
+Que vaut $\lim\limits_{x \to 0} \dfrac{\sin(3x)}{x}$ ?
+
+- [ ] $1$
+- [x] $3$
+- [ ] $0$
+- [ ] $\dfrac{1}{3}$
+
+> $\dfrac{\sin 3x}{x} = 3 \times \dfrac{\sin 3x}{3x}$.
+
+## Question
+
+Que vaut $\lim\limits_{x \to 0} \dfrac{e^{2x} - 1}{x}$ ?
+
+- [ ] $1$
+- [x] $2$
+- [ ] $0$
+- [ ] $e^{2}$
+
+> $\dfrac{e^{2x} - 1}{x} = 2 \times \dfrac{e^{2x} - 1}{2x}$.
+
+## Question
+
+Que vaut $\lim\limits_{x \to 0} \dfrac{\ln(1 + 2x)}{x}$ ?
+
+- [ ] $1$
+- [x] $2$
+- [ ] $0$
+- [ ] $\ln 2$
+
+> On pose $X = 2x$.
+
+## Question
+
+Que vaut $\lim\limits_{x \to 0} \dfrac{1 - \cos x}{x^2}$ ?
+
+- [ ] $0$
+- [x] $\dfrac{1}{2}$
+- [ ] $1$
+- [ ] $2$
+
+> $1 - \cos x = 2\sin^2\dfrac{x}{2}$.
+
+## Question
+
+Quelle est la réciproque de $f(x) = 2x + 1$ ?
+
+- [ ] $f^{-1}(x) = 2x - 1$
+- [x] $f^{-1}(x) = \dfrac{x - 1}{2}$
+- [ ] $f^{-1}(x) = \dfrac{1}{2x + 1}$
+- [ ] $f^{-1}(x) = \dfrac{x + 1}{2}$
+
+> On résout $y = 2x + 1$ en $x$.
+
+## Question
+
+Comment sont placées les courbes de $f$ et de $f^{-1}$ dans un repère orthonormé ?
+
+- [ ] Symétriques par rapport à l'axe des abscisses
+- [x] Symétriques par rapport à la droite d'équation $y = x$
+- [ ] Symétriques par rapport à l'origine
+- [ ] Confondues
+
+> Le point $(a\,;\,b)$ de $\mathcal{C}_f$ correspond au point $(b\,;\,a)$ de $\mathcal{C}_{f^{-1}}$.
+
+## Question
+
+$f$ est continue et strictement croissante sur $[a\,;\,b]$. Quelle est l'image de cet intervalle ?
+
+- [ ] $[f(b)\,;\,f(a)]$
+- [x] $[f(a)\,;\,f(b)]$
+- [ ] $\mathbb{R}$
+- [ ] $[a\,;\,b]$
+
+> Toute valeur entre $f(a)$ et $f(b)$ est atteinte une seule fois.
+
+## Question
+
+Quelle valeur faut-il donner en $0$ pour prolonger par continuité $x \mapsto \dfrac{\sin x}{x}$ ?
+
+- [ ] $0$
+- [x] $1$
+- [ ] $\pi$
+- [ ] On ne peut pas la prolonger
+
+> C'est la limite de référence en $0$.
+
+## Question
+
+Que peut-on dire d'une fonction continue sur un segment $[a\,;\,b]$ ?
+
+- [ ] Elle est forcément croissante
+- [x] Elle est bornée et atteint son minimum et son maximum
+- [ ] Elle s'annule forcément
+- [ ] Elle est forcément dérivable
+
+> Son image est un segment.
+
+## Question
+
+Par dichotomie, on encadre une solution dans $[0\,;\,1]$. Quelle est l'amplitude de l'encadrement après 10 étapes ?
+
+- [ ] $\dfrac{1}{10}$
+- [x] $\dfrac{1}{1\,024}$
+- [ ] $\dfrac{1}{100}$
+- [ ] $\dfrac{1}{20}$
+
+> L'amplitude est divisée par $2$ à chaque étape : $2^{-10}$.
+
+## Question
+
+Sur quel ensemble la fonction racine carrée est-elle continue ?
+
+- [ ] $\mathbb{R}$
+- [x] $[0\,;\,+\infty[$
+- [ ] $]0\,;\,+\infty[$ seulement
+- [ ] $]-\infty\,;\,0]$
+
+> Elle est continue en $0$, mais pas dérivable en $0$.
+
+## Question
+
+Combien de solutions réelles l'équation $x^3 + x - 1 = 0$ possède-t-elle ?
+
+- [ ] Aucune
+- [x] Une seule
+- [ ] Deux
+- [ ] Trois
+
+> $f(x) = x^3 + x - 1$ est strictement croissante sur $\mathbb{R}$ et va de $-\infty$ à $+\infty$.

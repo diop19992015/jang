@@ -56,8 +56,8 @@ $$
 :::formule Symbole
 | Repère | Rôle |
 | --- | --- |
-| $+$ | entrée non inverteuse (sortie de même signe) |
-| $-$ | entrée inverteuse (sortie de signe opposé) |
+| $+$ | entrée non inverseuse (sortie de même signe) |
+| $-$ | entrée inverseuse (sortie de signe opposé) |
 | $S$ | sortie |
 | $+V$, $-V$ | alimentation (borne haute, borne basse) |
 :::

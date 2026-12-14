@@ -42,7 +42,7 @@ Le Sénégal a une économie primaire lorsqu’il exporte surtout des **produits
 
 **3. Trois résultats du PSE.**
 
-- La mise en production du **pétrole de Sangomar** et du **gaz de la Grande Côte** (à partir de 2024), qui apporte de nouvelles recettes.
+- La mise en production du **pétrole de Sangomar** et du **gaz de Grand Tortue Ahmeyim** (à partir de fin 2024), qui apporte de nouvelles recettes.
 - Les grands chantiers d’infrastructures : **aéroport AIBD** (Blaise Diagne), **ville nouvelle de Diamniadio**, **train TER** et autoroutes.
 - Une **croissance soutenue** de 5 à 7 % par an, supérieure à la moyenne mondiale, avec une amélioration des recettes fiscales.
 

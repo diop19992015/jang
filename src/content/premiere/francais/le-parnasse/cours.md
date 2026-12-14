@@ -24,12 +24,12 @@ Mouvement poétique français des années 1860-1885, regroupé autour de la revu
 :::formule Les dates-clés
 | Date | Événement |
 | --- | --- |
+| 1852 | *Émaux et camées* de Gautier ; *Poèmes antiques* de Leconte de Lisle |
 | 1857 | *Les Fleurs du mal* de Baudelaire (précurseur) |
-| 1866 | 1ʳᵉ recueil du *Parnasse contemporain* |
-| 1852-1870 | *Émaux et perles* de Gautier |
-| 1871 | *Les Sept Iambes et autres strophes* de Leconte de Lisle |
-| 1873 | *Idylles héroïques* de Heredia |
-| 1885 | *Poèmes antiques* de Leconte de Lisle ; mort de Baudelaire |
+| 1862 | *Poèmes barbares* de Leconte de Lisle |
+| 1866 | 1ᵉʳ recueil du *Parnasse contemporain* (puis 1871 et 1876) |
+| 1867 | mort de Baudelaire |
+| 1893 | *Les Trophées* de Heredia |
 :::
 
 :::remarque Le nom vient de la montagne
@@ -62,9 +62,9 @@ Théophile Gautier, dans la préface de *Mademoiselle de Maupin* (1835), écrit 
 :::formule Les trois maîtres
 | Auteur | Dates | Œuvre | Caractéristiques |
 | --- | --- | --- | --- |
-| **Théophile Gautier** | 1811-1872 | *Émaux et perles* (1852) | précision du détail, beauté plastique, émail des vers |
+| **Théophile Gautier** | 1811-1872 | *Émaux et camées* (1852) | précision du détail, beauté plastique, émail des vers |
 | **Leconte de Lisle** | 1818-1894 | *Poèmes antiques* (1852), *Poèmes barbares* (1862) | antiquité exotique, spleen, description savante |
-| **José-Maria de Heredia** | 1842-1905 | *Les Trophées* (1889) | sonnets archéologiques, éclat des tableaux |
+| **José-Maria de Heredia** | 1842-1905 | *Les Trophées* (1893) | sonnets archéologiques, éclat des tableaux |
 :::
 
 :::exemple Leconte de Lisle, *Le Soir*
@@ -101,7 +101,7 @@ Le Parnasse s’intéresse à l’**exotisme** : Inde, Grèce, Proche-Orient, cl
 
 - Le **Parnasse** (1866-1885), autour de la revue *Le Parnasse contemporain*, prône **« l’art pour l’art »**.
 - Ses principes : **la forme avant tout**, le **désintéressement**, l’**objectivité**, le **travail du poète**.
-- Trois maîtres : **Gautier** (*Émaux et perles*), **Leconte de Lisle** (*Poèmes antiques*), **Heredia** (*Les Trophées*).
+- Trois maîtres : **Gautier** (*Émaux et camées*), **Leconte de Lisle** (*Poèmes antiques*), **Heredia** (*Les Trophées*).
 - À lire : **sonnets**, strophes régulières, vers justes, rimes riches, lexique savant, **personnifications**, absence du *je*.
 - Le Parnasse succède au **romantisme** et annonce le **symbolisme** ; **Baudelaire** en est le précurseur.
 - Au BAC : objet décrit → forme parfaite → distance avec le moi → effet de tableau.

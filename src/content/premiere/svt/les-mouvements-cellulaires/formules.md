@@ -5,7 +5,7 @@
 | --- | --- | --- | --- | --- |
 | Amiboïde | amibe, leucocytes | **pseudopodes** | impulsion → adhérence → traction | recherche de nourriture, défense (phagocytose) |
 | Flagellaire | spermatozoïde, Euglène | **flagelle** | ondulation | fécondation, déplacement |
-| Ciliaire | infusorés, trachée | **cils** | battements en vague | locomotion, évacuation du mucus |
+| Ciliaire | infusoires, trachée | **cils** | battements en vague | locomotion, évacuation du mucus |
 | Bactérienne | bactéries péritriches | flagelles rotatifs | essieu / vis | migration vers les nutriments |
 :::
 

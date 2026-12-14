@@ -61,7 +61,7 @@ Une **stèle** est une grande pierre dressée, souvent gravée, servant de monum
 | Caractéristique | Détail |
 | --- | --- |
 | Matériau | granit des hauts plateaux |
-| Hauteur | jusqu’à **33 mètres** pour la plus grande (stèle de Drum) |
+| Hauteur | jusqu’à **33 mètres** pour la plus grande (la Grande Stèle, aujourd’hui brisée au sol) |
 | Décor | imitations de **portes et fenêtres** à étages (façade de bois) |
 | Fonction | sépultures des nobles et des rois |
 | Démontage | la « stèle d’Axoum » actuelle à Rome est un retour d’Italie (2005) |

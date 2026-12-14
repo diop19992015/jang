@@ -30,7 +30,7 @@ Quelles sont les trois grandes voies de la traite arabe ?
 ## Question
 Quelle est une conséquence majeure de la traite arabe en Afrique ?
 
-- [x] Le dépeuplement de certaines régions et la multiplication des guerres de capturation
+- [x] Le dépeuplement de certaines régions et la multiplication des guerres de capture
 - [ ] L’industrialisation rapide des cités côtières
 - [ ] La disparition totale de l’esclavage dans les royaumes africains
 - [ ] La création d’États-nations modernes au XVe siècle
@@ -46,3 +46,135 @@ Quelle différence majeure distingue la traite arabe de la traite atlantique ?
 - [ ] Elle s’arrête au XVe siècle, en même temps que les grandes découvertes
 
 > La traite arabe débute au VIIe siècle et passe par le Sahara, la mer Rouge et l’océan Indien, tandis que la traite atlantique débute au XVe siècle et traverse l’Atlantique vers l’Amérique.
+
+## Question
+
+Combien de temps environ la traite arabe a-t-elle duré ?
+
+- [ ] Un siècle
+- [ ] Trois siècles
+- [x] Plus de douze siècles
+- [ ] Cinquante ans
+
+> Elle commence au VIIe siècle et se poursuit jusqu'au XIXe, voire au début du XXe siècle.
+
+## Question
+
+Quelle île de l'océan Indien abrite au XIXe siècle l'un des plus grands marchés d'esclaves ?
+
+- [ ] Madagascar
+- [x] Zanzibar
+- [ ] Maurice
+- [ ] Gorée
+
+> Le marché est fermé en 1873 sous la pression britannique.
+
+## Question
+
+Quel marchand swahili-arabe du XIXe siècle est célèbre pour ses razzias en Afrique centrale ?
+
+- [ ] Ibn Battuta
+- [x] Tippu Tip
+- [ ] Mansa Moussa
+- [ ] Tchaka
+
+> Il commerce l'ivoire et les captifs jusqu'au bassin du Congo.
+
+## Question
+
+Quelle grande révolte d'esclaves africains éclate en Irak au IXe siècle ?
+
+- [ ] La révolte de Spartacus
+- [x] La révolte des Zanj
+- [ ] La révolte de Saint-Domingue
+- [ ] La révolte des Cipayes
+
+> Elle dure près de quinze ans (869-883) dans la région de Bassora.
+
+## Question
+
+Pourquoi les femmes étaient-elles nombreuses parmi les captifs de la traite arabe ?
+
+- [ ] Parce qu'elles travaillaient dans les mines.
+- [x] Parce qu'elles étaient recherchées comme domestiques et concubines.
+- [ ] Parce qu'elles servaient dans l'armée.
+- [ ] Parce qu'elles étaient libérées à l'arrivée.
+
+> La traite atlantique, elle, déportait surtout des hommes pour les plantations.
+
+## Question
+
+Quelle pratique cruelle de la traite arabe causait une très forte mortalité ?
+
+- [ ] Le tatouage
+- [x] La castration des captifs destinés à devenir eunuques
+- [ ] La vaccination
+- [ ] Le baptême forcé
+
+> Beaucoup d'enfants mouraient de cette opération.
+
+## Question
+
+Comment s'appellent les communautés d'origine africaine installées en Inde ?
+
+- [ ] Les Créoles
+- [x] Les Siddis
+- [ ] Les Marrons
+- [ ] Les Swahilis
+
+> Certains, comme Malik Ambar, ont occupé de hautes fonctions.
+
+## Question
+
+Quelles cités côtières d'Afrique de l'Est s'enrichissent avec ce commerce ?
+
+- [ ] Dakar et Saint-Louis
+- [x] Kilwa, Mombasa et Zanzibar
+- [ ] Tombouctou et Gao
+- [ ] Alexandrie et Carthage
+
+> La culture swahilie mêle apports africains, arabes et persans.
+
+## Question
+
+Quel moyen de transport utilisait la traite à travers le Sahara ?
+
+- [ ] Le train
+- [x] Les caravanes de dromadaires, avec des captifs à pied
+- [ ] Les bateaux à vapeur
+- [ ] Les chevaux uniquement
+
+> La traversée était mortelle pour une partie des captifs.
+
+## Question
+
+Pourquoi la traite arabe a-t-elle laissé moins de descendants visibles que la traite atlantique ?
+
+- [ ] Parce qu'elle a déporté moins de personnes.
+- [x] Parce que les eunuques n'avaient pas d'enfants, la mortalité était forte et beaucoup de descendants se sont fondus dans la population.
+- [ ] Parce qu'elle a été interdite dès le début.
+- [ ] Parce que les captifs revenaient en Afrique.
+
+> Elle n'en a pas moins touché plusieurs millions de personnes.
+
+## Question
+
+Quelle puissance européenne combat la traite dans l'océan Indien au XIXe siècle ?
+
+- [ ] Le Portugal
+- [x] Le Royaume-Uni
+- [ ] L'Espagne
+- [ ] La Russie
+
+> Ce combat sert aussi de justification à son expansion coloniale.
+
+## Question
+
+Quel principe l'islam impose-t-il en théorie sur la mise en esclavage ?
+
+- [ ] On peut asservir n'importe qui.
+- [x] Un musulman libre ne doit pas être réduit en esclavage.
+- [ ] Seuls les Arabes peuvent être asservis.
+- [ ] L'esclavage est interdit dès le VIIe siècle.
+
+> Les marchands visaient donc surtout des populations non musulmanes, règle souvent bafouée.

@@ -34,7 +34,7 @@ indices:
 
 **Partie B — Calculs et interprétation (6 points)**
 
-3. Calculer le coefficient de capital des deux ateliers et comparer leur intensité capitalistique.
+3. Calculer l’intensité capitalistique ($K/L$) des deux ateliers et les comparer.
 
 4. Calculer la productivité moyenne du capital de chaque atelier.
 
@@ -54,7 +54,7 @@ indices:
 
 **Partie B**
 
-**3.** Coefficient de capital ($k = K/L$) :
+**3.** Intensité capitalistique ($k = K/L$) :
 
 - Atelier A : $400 \div 80 = \mathbf{5 \text{ millions FCFA par actif}}$
 - Atelier B : $100 \div 50 = \mathbf{2 \text{ millions FCFA par actif}}$

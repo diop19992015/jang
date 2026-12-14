@@ -69,7 +69,7 @@ La **science économique** étudie comment les individus, les entreprises et l�
 :::
 
 :::exemple Le rôle de l’État
-Au Sénégal, l’État répond en partie à « pour qui produire ? » par les transferts sociaux (Bourse de solidarité, cantines) et les biens publics (routes, écoles) que le marché ne fournit pas seul.
+Au Sénégal, l’État répond en partie à « pour qui produire ? » par les transferts sociaux (bourse de sécurité familiale, cantines) et les biens publics (routes, écoles) que le marché ne fournit pas seul.
 :::
 
 ## Classement des biens

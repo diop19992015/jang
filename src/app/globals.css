@@ -23,7 +23,7 @@
   /* Traits de craie */
   --border: rgba(237, 237, 230, 0.14);
   --border-strong: rgba(237, 237, 230, 0.26);
-  --border-accent: rgba(191, 210, 251, 0.5);
+  --border-accent: rgba(179, 167, 255, 0.5);
 
   /* Texte craie : contrastes renforcés (AAA pour le texte courant) */
   --text: #fafaf5;
@@ -31,20 +31,20 @@
   --text-muted: #bec8c2;
   --text-inverse: #121c19;
 
-  /* Accent par défaut : craie bleue */
-  --accent: #bfd2fb;
-  --accent-strong: #bfd2fb;
-  --accent-contrast: #121c19;
-  --accent-soft: rgba(191, 210, 251, 0.14);
-  --accent-glow: rgba(191, 210, 251, 0.2);
+  /* Accent par défaut : violet Jàng */
+  --accent: #b3a7ff;
+  --accent-strong: #8f8af4;
+  --accent-contrast: #14122b;
+  --accent-soft: rgba(143, 138, 244, 0.18);
+  --accent-glow: rgba(143, 138, 244, 0.42);
 
   /* Cahier : marge, surligneur, lignes Séyès */
-  --marge: #f7a3a3;
-  --surligneur: #ffe45c;
+  --marge: #ff7a68;
+  --surligneur: #ffd84d;
   --surligneur-ink: #121c19;
-  /* Logo : craie bleue sur ardoise */
-  --stylo: #bfd2fb;
-  --stylo-contrast: #121c19;
+  /* Logo : violet sur ardoise */
+  --stylo: #b3a7ff;
+  --stylo-contrast: #14122b;
   --logo-mot: #fafaf5;
   --regle: rgba(237, 237, 230, 0.09);
   --regle-fine: rgba(237, 237, 230, 0.035);
@@ -57,7 +57,7 @@
   --shadow-glow: 0 0 0 1px var(--border-accent), 0 18px 50px -26px var(--accent-glow);
 
   --blur-glass: 20px;
-  --radius-card: 1.1rem;
+  --radius-card: 1.4rem;
 
   --font-scale: 1;
   --mesh-opacity: 1;
@@ -65,6 +65,26 @@
   /* Décor : poussière de craie */
   --grain-opacity: 0.05;
   --vignette: radial-gradient(120% 90% at 50% 0%, transparent 50%, rgba(8, 14, 12, 0.4) 100%);
+
+  /* Assistant IA : palette « tableau coloré » — violet, jaune, corail, menthe.
+     `-ink` = texte sur la couleur pleine, `-fort` = couleur lisible sur le fond,
+     `-soft` = teinte de fond. */
+  --ia-violet: #7c6cf0;
+  --ia-violet-ink: #ffffff;
+  --ia-violet-fort: #a99bff;
+  --ia-violet-soft: rgba(124, 108, 240, 0.2);
+  --ia-jaune: #ffd84d;
+  --ia-jaune-ink: #241c02;
+  --ia-jaune-fort: #ffd84d;
+  --ia-jaune-soft: rgba(255, 216, 77, 0.16);
+  --ia-corail: #ff6f5e;
+  --ia-corail-ink: #2b0704;
+  --ia-corail-fort: #ff9086;
+  --ia-corail-soft: rgba(255, 111, 94, 0.16);
+  --ia-menthe: #7fe3c3;
+  --ia-menthe-ink: #04231a;
+  --ia-menthe-fort: #7fe3c3;
+  --ia-menthe-soft: rgba(127, 227, 195, 0.16);
 }
 
 /* Cahier (thème clair, par défaut) ---------------------------------------- */
@@ -82,7 +102,7 @@
 
   --border: rgba(29, 36, 51, 0.11);
   --border-strong: rgba(29, 36, 51, 0.2);
-  --border-accent: rgba(29, 59, 143, 0.35);
+  --border-accent: rgba(91, 75, 214, 0.35);
 
   /* Encre */
   --text: #1d2433;
@@ -90,18 +110,18 @@
   --text-muted: #5b6070;
   --text-inverse: #ffffff;
 
-  /* Accent par défaut : stylo bleu */
-  --accent: #1d3b8f;
-  --accent-strong: #1d3b8f;
+  /* Accent par défaut : violet Jàng */
+  --accent: #5b4bd6;
+  --accent-strong: #5b4bd6;
   --accent-contrast: #ffffff;
-  --accent-soft: rgba(29, 59, 143, 0.08);
-  --accent-glow: rgba(29, 59, 143, 0.18);
+  --accent-soft: rgba(91, 75, 214, 0.1);
+  --accent-glow: rgba(91, 75, 214, 0.22);
 
-  --marge: #d2393f;
-  --surligneur: #ffe45c;
+  --marge: #e8503f;
+  --surligneur: #ffd23f;
   --surligneur-ink: #1d2433;
-  /* Logo : stylo bleu */
-  --stylo: #1d3b8f;
+  /* Logo : violet sur papier */
+  --stylo: #5b4bd6;
   --stylo-contrast: #ffffff;
   --logo-mot: #1d3b8f;
   --regle: #b5c7e4;
@@ -115,6 +135,24 @@
 
   --vignette: none;
   --grain-opacity: 0.03;
+
+  /* Assistant IA — palette lisible sur papier */
+  --ia-violet: #5b4bd6;
+  --ia-violet-ink: #ffffff;
+  --ia-violet-fort: #4a3cc4;
+  --ia-violet-soft: rgba(91, 75, 214, 0.1);
+  --ia-jaune: #ffd23f;
+  --ia-jaune-ink: #241c02;
+  --ia-jaune-fort: #8a6a00;
+  --ia-jaune-soft: rgba(255, 210, 63, 0.32);
+  --ia-corail: #e8503f;
+  --ia-corail-ink: #ffffff;
+  --ia-corail-fort: #c93c2c;
+  --ia-corail-soft: rgba(232, 80, 63, 0.12);
+  --ia-menthe: #12a585;
+  --ia-menthe-ink: #ffffff;
+  --ia-menthe-fort: #0b7f66;
+  --ia-menthe-soft: rgba(18, 165, 133, 0.12);
 }
 
 /* Accent par matière ------------------------------------------------------ */
@@ -429,7 +467,7 @@
 }
 
 /* Couleur de bordure par défaut, dans la couche de base : les utilitaires
-   (border-[var(--border-accent)], border-red-400/25…) doivent pouvoir la
+   (border-[var(--border-accent)], .bord-corail…) doivent pouvoir la
    remplacer. Hors couche, elle l'emportait sur tous. */
 @layer base {
   *,
@@ -440,6 +478,8 @@
 }
 
 html {
+  /* Réglage « Taille du texte » : tout est en rem, donc tout suit. */
+  font-size: calc(100% * var(--font-scale));
   scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
 }
@@ -448,7 +488,7 @@ body {
   background-color: var(--bg);
   color: var(--text);
   font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
-  font-size: calc(1rem * var(--font-scale));
+  font-size: 1rem;
   line-height: 1.6;
   min-height: 100dvh;
   overflow-x: hidden;
@@ -628,23 +668,22 @@ mark {
 .glass {
   position: relative;
   background:
-    linear-gradient(158deg, var(--surface-strong) 0%, var(--surface) 55%, transparent 130%);
-  border: 1px solid var(--border);
+    linear-gradient(180deg, var(--surface-strong) 0%, var(--surface) 100%);
+  border: 1px solid var(--border-strong);
   border-radius: var(--radius-card);
   box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.07),
-    inset 0 0 0 1px rgba(255, 255, 255, 0.015),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1),
     var(--shadow-md);
-  backdrop-filter: blur(var(--blur-glass)) saturate(150%);
-  -webkit-backdrop-filter: blur(var(--blur-glass)) saturate(150%);
+  backdrop-filter: blur(calc(var(--blur-glass) * 0.55)) saturate(145%);
+  -webkit-backdrop-filter: blur(calc(var(--blur-glass) * 0.55)) saturate(145%);
 }
 
 .glass-strong {
   background:
-    linear-gradient(160deg, var(--surface-strong) 0%, var(--surface) 60%, var(--bg-elevated) 140%);
+    linear-gradient(180deg, var(--surface-strong) 0%, var(--bg-elevated) 100%);
   border: 1px solid var(--border-strong);
-  backdrop-filter: blur(28px) saturate(160%);
-  -webkit-backdrop-filter: blur(28px) saturate(160%);
+  backdrop-filter: blur(22px) saturate(150%);
+  -webkit-backdrop-filter: blur(22px) saturate(150%);
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.1),
     var(--shadow-lg);
@@ -652,18 +691,32 @@ mark {
 
 .glass-hover {
   transition:
-    transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
     border-color 0.35s ease,
     background-color 0.35s ease,
-    box-shadow 0.45s ease;
+    box-shadow 0.35s ease;
 }
 
 .glass-hover:hover {
-  border-color: var(--border-strong);
-  transform: translateY(-3px);
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--border-strong));
+  transform: translateY(-2px);
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.1),
-    0 28px 60px -30px rgba(0, 0, 0, 0.8);
+    0 24px 50px -28px rgba(0, 0, 0, 0.8);
+}
+
+/* Onglet d'encre en haut d'une fiche : reprend la couleur de la matière. */
+.fiche-matiere::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 1.35rem;
+  z-index: 2;
+  width: 2.6rem;
+  height: 0.3rem;
+  border-radius: 0 0 999px 999px;
+  background: var(--accent-strong);
+  opacity: 0.9;
 }
 
 .panel {
@@ -1073,21 +1126,21 @@ mark {
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
-  padding: 0.2rem 0.55rem;
+  padding: 0.22rem 0.6rem;
   border-radius: 999px;
-  font-size: 0.68rem;
-  font-weight: 600;
+  font-size: 0.66rem;
+  font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  border: 1px solid var(--border);
-  background: var(--surface);
-  color: var(--text-muted);
+  border: 1px solid var(--border-strong);
+  background: var(--surface-strong);
+  color: var(--text-soft);
 }
 
 .badge-demo {
-  color: #fcd34d;
-  border-color: rgba(252, 211, 77, 0.4);
-  background: rgba(245, 158, 11, 0.14);
+  color: var(--ia-jaune-fort);
+  border-color: color-mix(in srgb, var(--ia-jaune) 45%, transparent);
+  background: var(--ia-jaune-soft);
 }
 
 .badge-accent {
@@ -1096,29 +1149,57 @@ mark {
   background: var(--accent-soft);
 }
 
+/* Pastille d'examen (BFEM / BAC) : corail Jàng. */
+.badge-examen {
+  color: var(--ia-corail-fort);
+  border-color: color-mix(in srgb, var(--ia-corail) 45%, transparent);
+  background: var(--ia-corail-soft);
+}
+
+/* Filets en palette Jàng : mêmes mélanges que les pastilles, pour habiller
+   les cadres (erreurs, indices, consignes) sans écrire color-mix en JSX. */
+.bord-violet {
+  border-color: color-mix(in srgb, var(--ia-violet) 45%, transparent);
+}
+.bord-jaune {
+  border-color: color-mix(in srgb, var(--ia-jaune) 45%, transparent);
+}
+.bord-corail {
+  border-color: color-mix(in srgb, var(--ia-corail) 45%, transparent);
+}
+.bord-menthe {
+  border-color: color-mix(in srgb, var(--ia-menthe) 42%, transparent);
+}
+
 .chip {
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
-  padding: 0.4rem 0.8rem;
+  padding: 0.45rem 0.9rem;
   border-radius: 999px;
-  border: 1px solid var(--border);
-  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  background: var(--surface-strong);
   color: var(--text-soft);
-  font-size: 0.82rem;
-  font-weight: 500;
-  transition: all 0.25s ease;
+  font-size: 0.8rem;
+  font-weight: 600;
+  transition:
+    color 0.2s ease,
+    border-color 0.2s ease,
+    background-color 0.2s ease,
+    transform 0.2s ease;
 }
 
 .chip:hover {
   color: var(--text);
-  border-color: var(--border-strong);
+  border-color: var(--border-accent);
+  transform: translateY(-1px);
 }
 
 .chip[data-active="true"] {
-  color: var(--accent);
-  border-color: var(--border-accent);
-  background: var(--accent-soft);
+  color: var(--accent-contrast);
+  border-color: color-mix(in srgb, var(--accent-strong) 70%, transparent);
+  background: var(--accent-strong);
+  box-shadow: 0 8px 18px -12px var(--accent-glow);
 }
 
 .kbd {
@@ -1141,20 +1222,24 @@ mark {
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
-  border-radius: 0.8rem;
-  font-weight: 600;
+  border-radius: 999px;
+  font-weight: 700;
   font-size: 0.92rem;
   line-height: 1;
-  padding: 0.8rem 1.25rem;
+  padding: 0.8rem 1.3rem;
   border: 1px solid transparent;
   cursor: pointer;
   transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.25s ease,
-    border-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
+    border-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
   white-space: nowrap;
 }
 
+.btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
 .btn:active {
-  transform: scale(0.975);
+  transform: translateY(0) scale(0.975);
 }
 
 .btn:disabled {
@@ -1165,16 +1250,39 @@ mark {
 .btn-primary {
   background: var(--accent-strong);
   color: var(--accent-contrast);
-  box-shadow: 0 12px 30px -14px var(--accent-glow);
+  border-color: color-mix(in srgb, var(--accent-strong) 55%, #000);
+  box-shadow:
+    0 3px 0 color-mix(in srgb, var(--accent-strong) 65%, #000),
+    0 16px 30px -18px var(--accent-glow);
 }
 
 [data-theme="sombre"] .btn-primary {
-  color: #0e1714;
+  color: var(--accent-contrast);
+  border-color: color-mix(in srgb, var(--accent-strong) 70%, #000);
 }
 
 .btn-primary:hover:not(:disabled) {
+  filter: brightness(1.06);
+  box-shadow:
+    0 4px 0 color-mix(in srgb, var(--accent-strong) 65%, #000),
+    0 20px 36px -18px var(--accent-glow);
+}
+
+/* Variante en violet Jàng : appel à l'action principal (accueil, premium).
+   Définie après .btn-primary pour lui passer devant à spécificité égale. */
+.btn-violet {
+  background: var(--ia-violet);
+  color: var(--ia-violet-ink);
+  border-color: color-mix(in srgb, var(--ia-violet) 60%, #000);
+  box-shadow:
+    0 3px 0 color-mix(in srgb, var(--ia-violet) 60%, #000),
+    0 16px 30px -18px var(--ia-violet-soft);
+}
+.btn-violet:hover:not(:disabled) {
   filter: brightness(1.08);
-  box-shadow: 0 16px 40px -14px var(--accent-glow);
+  box-shadow:
+    0 4px 0 color-mix(in srgb, var(--ia-violet) 60%, #000),
+    0 20px 36px -18px var(--ia-violet-soft);
 }
 
 .btn-ghost {
@@ -1205,17 +1313,18 @@ mark {
   justify-content: center;
   width: 2.4rem;
   height: 2.4rem;
-  border-radius: 0.75rem;
-  border: 1px solid var(--border);
-  background: var(--surface);
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface-strong);
   color: var(--text-soft);
   transition: all 0.2s ease;
 }
 
 .icon-btn:hover {
   color: var(--text);
-  border-color: var(--border-strong);
+  border-color: var(--border-accent);
   background: var(--surface-hover);
+  transform: translateY(-1px);
 }
 
 /* Dans la couche components : les utilitaires Tailwind (pl-9, py-2…) peuvent la surcharger. */
@@ -1312,25 +1421,17 @@ mark {
 .animate-sheet-up { animation: sheetUp 0.38s cubic-bezier(0.22, 1, 0.36, 1) both; }
 .animate-panel-in { animation: panelIn 0.4s cubic-bezier(0.22, 1, 0.36, 1) both; }
 
+/* Retours de statut en palette Jàng : les variables -fort/-soft sont déjà
+   adaptées à chaque thème, plus besoin d'override « clair ». */
 .badge-success {
-  color: #34d399;
-  border-color: rgba(52, 211, 153, 0.38);
-  background: rgba(16, 185, 129, 0.12);
+  color: var(--ia-menthe-fort);
+  border-color: color-mix(in srgb, var(--ia-menthe) 42%, transparent);
+  background: var(--ia-menthe-soft);
 }
 .badge-warning {
-  color: #fbbf24;
-  border-color: rgba(251, 191, 36, 0.38);
-  background: rgba(245, 158, 11, 0.12);
-}
-[data-theme="clair"] .badge-success {
-  color: #047857;
-  border-color: rgba(4, 120, 87, 0.3);
-  background: rgba(4, 120, 87, 0.08);
-}
-[data-theme="clair"] .badge-warning {
-  color: #92400e;
-  border-color: rgba(146, 64, 14, 0.3);
-  background: rgba(180, 83, 9, 0.08);
+  color: var(--ia-jaune-fort);
+  border-color: color-mix(in srgb, var(--ia-jaune) 45%, transparent);
+  background: var(--ia-jaune-soft);
 }
 
 .animate-float { animation: floatY 8s ease-in-out infinite; }
@@ -1654,3 +1755,365 @@ html.lenis body {
   color: var(--text-muted);
   text-decoration: line-through;
 }
+
+/* ==========================================================================
+   ASSISTANT IA — « tableau coloré »
+   L'assistant est l'endroit le plus vivant de l'application : cartes colorées,
+   bulles violettes, pastilles d'action. Tout est scoppé sous .ia-panel pour
+   ne jamais déborder sur le reste de l'app.
+   ========================================================================== */
+
+.ia-panel {
+  --ia-radius: 1.15rem;
+}
+
+/* En-tête du panneau : une liseré de couleur signale l'espace IA. */
+.ia-panel > header {
+  position: relative;
+}
+.ia-panel > header::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  bottom: -1px;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    var(--ia-violet),
+    var(--ia-jaune),
+    var(--ia-corail),
+    var(--ia-menthe)
+  );
+  opacity: 0.85;
+}
+
+/* --- Écran d'accueil : les quatre modes en cartes colorées --------------- */
+.ia-modes {
+  display: grid;
+  gap: 0.6rem;
+}
+
+.ia-mode {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+  padding: 0.7rem 0.85rem;
+  border: 1px solid var(--border);
+  border-radius: var(--ia-radius);
+  background: var(--surface);
+  color: var(--text-soft);
+  font-size: 0.86rem;
+  font-weight: 500;
+  text-align: left;
+  transition:
+    transform 0.18s ease,
+    box-shadow 0.18s ease,
+    background-color 0.18s ease,
+    color 0.18s ease;
+}
+.ia-mode:hover {
+  transform: translateY(-1px);
+  color: var(--text);
+}
+.ia-mode:active {
+  transform: translateY(0);
+}
+
+/* Chaque mode porte sa couleur : l'icône en pastille pleine. */
+.ia-mode__icone {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 2.1rem;
+  height: 2.1rem;
+  border-radius: 0.75rem;
+  transition: transform 0.18s ease;
+}
+.ia-mode:hover .ia-mode__icone {
+  transform: scale(1.06);
+}
+
+.ia-mode[data-couleur="violet"] .ia-mode__icone {
+  background: var(--ia-violet);
+  color: var(--ia-violet-ink);
+}
+.ia-mode[data-couleur="jaune"] .ia-mode__icone {
+  background: var(--ia-jaune);
+  color: var(--ia-jaune-ink);
+}
+.ia-mode[data-couleur="corail"] .ia-mode__icone {
+  background: var(--ia-corail);
+  color: var(--ia-corail-ink);
+}
+.ia-mode[data-couleur="menthe"] .ia-mode__icone {
+  background: var(--ia-menthe);
+  color: var(--ia-menthe-ink);
+}
+
+/* Mode sélectionné : la carte prend sa couleur en fond. */
+.ia-mode[aria-pressed="true"][data-couleur="violet"] {
+  background: var(--ia-violet-soft);
+  border-color: var(--ia-violet);
+  color: var(--text);
+}
+.ia-mode[aria-pressed="true"][data-couleur="jaune"] {
+  background: var(--ia-jaune-soft);
+  border-color: var(--ia-jaune);
+  color: var(--text);
+}
+.ia-mode[aria-pressed="true"][data-couleur="corail"] {
+  background: var(--ia-corail-soft);
+  border-color: var(--ia-corail);
+  color: var(--text);
+}
+.ia-mode[aria-pressed="true"][data-couleur="menthe"] {
+  background: var(--ia-menthe-soft);
+  border-color: var(--ia-menthe);
+  color: var(--text);
+}
+
+/* --- Bulles de conversation --------------------------------------------- */
+/* Élève : bulle pleine violette, comme sur la maquette. */
+.ia-bulle-eleve {
+  background: var(--ia-violet);
+  color: var(--ia-violet-ink);
+  border-radius: var(--ia-radius) var(--ia-radius) 0.35rem var(--ia-radius);
+  padding: 0.6rem 0.85rem;
+  box-shadow: 0 10px 24px -18px var(--ia-violet);
+}
+.ia-bulle-eleve img {
+  border-color: rgba(255, 255, 255, 0.35);
+}
+
+/* Assistant : carte claire sur fond sombre, lisible et posée. */
+.ia-bulle-ia {
+  position: relative;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--ia-radius) var(--ia-radius) var(--ia-radius) 0.35rem;
+  padding: 0.7rem 0.85rem 0.75rem;
+}
+
+/* Pastille d'identité de l'assistant, en haut à gauche de la bulle. */
+.ia-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.4rem;
+  height: 1.4rem;
+  border-radius: 999px;
+  background: var(--ia-violet);
+  color: var(--ia-violet-ink);
+  flex-shrink: 0;
+}
+
+/* --- Pastilles d'action -------------------------------------------------- */
+.ia-pastille {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.32rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--text-soft);
+  font-size: 0.74rem;
+  font-weight: 500;
+  transition: all 0.18s ease;
+}
+.ia-pastille:hover {
+  background: var(--ia-violet-soft);
+  border-color: var(--ia-violet);
+  color: var(--text);
+  transform: translateY(-1px);
+}
+
+/* Pastille « nouvelle conversation » / action d'en-tête déjà en icon-btn. */
+
+/* --- Zone de saisie ------------------------------------------------------ */
+.ia-saisie {
+  border-radius: var(--ia-radius);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  transition:
+    border-color 0.18s ease,
+    box-shadow 0.18s ease;
+}
+.ia-saisie:focus-within {
+  border-color: var(--ia-violet);
+  box-shadow: 0 0 0 3px var(--ia-violet-soft);
+}
+
+.ia-envoyer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 0.7rem;
+  background: var(--ia-violet);
+  color: var(--ia-violet-ink);
+  transition:
+    transform 0.15s ease,
+    filter 0.15s ease;
+}
+.ia-envoyer:hover:not(:disabled) {
+  transform: scale(1.05);
+  filter: brightness(1.08);
+}
+.ia-envoyer:disabled {
+  opacity: 0.4;
+}
+
+/* --- Bandeau de quota ---------------------------------------------------- */
+.ia-quota {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  background: var(--ia-jaune-soft);
+  color: var(--ia-jaune-fort);
+  font-size: 0.68rem;
+  font-weight: 600;
+}
+
+/* --- Écran d'accueil : titre -------------------------------------------- */
+.ia-titre {
+  font-family: var(--font-display), var(--font-inter), sans-serif;
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+.ia-titre span {
+  color: var(--ia-violet-fort);
+}
+
+/* ==========================================================================
+   TABLEAU DE BORD — fiches colorées et dessins d'élèves
+   Couleurs fixes (indépendantes du thème) : les aplats pastel restent
+   lisibles sur l'ardoise comme sur le papier, et les dessins gardent leur
+   encre sombre.
+   ========================================================================== */
+
+.carte-aplat {
+  --carte-ink: #17130c;
+  position: relative;
+  overflow: hidden;
+  border-radius: 1.6rem;
+  border: 1px solid color-mix(in srgb, var(--carte-ink) 16%, transparent);
+  background: var(--carte-bg);
+  color: var(--carte-ink);
+  box-shadow:
+    0 24px 48px -32px rgba(0, 0, 0, 0.7),
+    inset 0 1px 0 rgba(255, 255, 255, 0.28);
+}
+
+.carte-jaune {
+  --carte-bg: #f6c945;
+  --carte-ink: #1a1508;
+}
+.carte-menthe {
+  --carte-bg: #9fdfc9;
+  --carte-ink: #10201b;
+}
+.carte-corail {
+  --carte-bg: #f26a5a;
+  --carte-ink: #220d09;
+}
+.carte-violet {
+  --carte-bg: #8f8af4;
+  --carte-ink: #14122b;
+}
+
+.carte-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  white-space: nowrap;
+  font-size: 0.6rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  opacity: 0.72;
+}
+
+.pastille-jour {
+  display: inline-flex;
+  height: 1.6rem;
+  width: 1.6rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  border: 1.5px solid color-mix(in srgb, var(--carte-ink) 22%, transparent);
+  color: color-mix(in srgb, var(--carte-ink) 68%, transparent);
+  font-size: 0.56rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.pastille-jour[data-active="true"] {
+  border-color: var(--carte-ink);
+  background: var(--carte-ink);
+  color: var(--carte-bg);
+}
+
+.pastille-jour[data-today="true"] {
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--carte-ink) 32%, transparent);
+}
+
+/* Bouton sombre posé sur un aplat coloré. */
+.bouton-encre {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  border-radius: 999px;
+  background: #17171a;
+  padding: 0.5rem 0.9rem;
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: #fffaf0;
+  transition:
+    transform 0.2s ease,
+    background-color 0.2s ease;
+}
+.bouton-encre:hover {
+  background: #000;
+  transform: translateY(-1px);
+}
+
+/* Contour discret reprenant l'encre de la fiche. */
+.bouton-contour {
+  border: 1.5px solid color-mix(in srgb, var(--carte-ink) 30%, transparent);
+  color: var(--carte-ink);
+}
+.bouton-contour:hover {
+  background: color-mix(in srgb, var(--carte-ink) 10%, transparent);
+}
+
+/* Feuille libre dans la carte des notes : lignes de cahier discrètes. */
+.notes-page {
+  min-height: 3rem;
+  border-radius: 0.75rem;
+  background-image:
+    linear-gradient(
+      to right,
+      transparent 1.45rem,
+      color-mix(in srgb, var(--marge) 34%, transparent) 1.45rem,
+      color-mix(in srgb, var(--marge) 34%, transparent) calc(1.45rem + 1px),
+      transparent calc(1.45rem + 1px)
+    ),
+    repeating-linear-gradient(
+      to bottom,
+      transparent 0,
+      transparent 1.6rem,
+      color-mix(in srgb, var(--regle) 65%, transparent) 1.6rem,
+      color-mix(in srgb, var(--regle) 65%, transparent) calc(1.6rem + 1px)
+    );
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 68%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 0%, #000 68%, transparent 100%);
+}
+

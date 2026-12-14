@@ -34,7 +34,7 @@ Le **spermatozoïde** et l’**ovule** sont **haploïdes** : $n = 23$ chromosome
 
 *Féminins* : (a) **trompes bouchées** ou obstruées, souvent après une infection sexuellement transmissible (chlamydia, gonocoque) ; (b) **absence d’ovulation** (anovulation liée par exemple au syndrome des ovaires polykystiques) ; (c) **endomètre défavorable** empêchant l’implantation, ou **glaire cervicale hostile** immobilisant les spermatozoïdes.
 
-*Masculins* : (a) **oligozoospermie** (nombre de spermatozoïdes trop faible) ; (b) **asthénozoospermie** (mobilité insuffisante) ; (c) **teratozoospermie** (trop de formes anormales) ou obstacle mécanique (canal déférent bouché, varicocèle).
+*Masculins* : (a) **oligozoospermie** (nombre de spermatozoïdes trop faible) ; (b) **asthénozoospermie** (mobilité insuffisante) ; (c) **tératozoospermie** (trop de formes anormales) ou obstacle mécanique (canal déférent bouché, varicocèle).
 
 **5. Azoospermie et recours.**
 

@@ -17,13 +17,12 @@ Une résistance armée s’appuie sur une identité culturelle ; la résistance 
 :::formule Chronologie des résistances
 | Date | Résistant | Lieu | Événement |
 | --- | --- | --- | --- |
-| 1850s-1860s | **Sidya Njie** | Futa Toro (Sénégal) | refus de la pénétration française |
+| années 1870 | **Sidya Ndaté Yalla Diop** | Waalo (Sénégal) | prince rebelle, déporté au Gabon (1877) |
 | 1871-1886 | **Lat Dior** | Cayor (Sénégal) | guerre de brousse, mort au combat |
 | 1879-1900 | **Rabih az-Zubayr** | Tchad | résistance jusqu’à la conquête |
 | 1882-1898 | **Samory Touré** | Wassoulou (Guinée-Mali) | capturé en 1898 |
 | 1890-1894 | **Béhanzin** | Dahomey | guerre contre la France |
-| 1896 | **Méli** | Mossi | résistance au Soudan français |
-| 1903 | **Aline Sitoé Diata** | Casamance (Sénégal) | résistance au Cercle de Casamance |
+| 1896-1897 | **Mogho Naaba Wobgo** | Mossi | défense de Ouagadougou, exil en Gold Coast |
 :::
 
 :::formule Les résultats de la résistance armée

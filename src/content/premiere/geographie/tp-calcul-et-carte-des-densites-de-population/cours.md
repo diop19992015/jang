@@ -99,7 +99,7 @@ $$
 | **25 à 100** | clair | **Saint-Louis, Casamance, Thiès rural** |
 | **< 25** | très clair | **Tambacounda, Matam, Kédougou, Casamance forestière** |
 
-Lecture : une seule tache très foncée (le **bassin dakarois**) entourée d’un arc dense (Terres Neuves) qui s’efface vers le Nord-Est sahélien.
+Lecture : une seule tache très foncée (le **bassin dakarois**) entourée d’un arc dense (bassin arachidier) qui s’efface vers le Nord-Est sahélien.
 
 :::
 
@@ -115,7 +115,7 @@ Si tu places toutes les bornes entre 0 et 100, Dakar (7 090) disparaît du syst�
 2. **Distinguer** : zones denses / zones clairsemées, avec **au moins deux chiffres**.
 3. **Comparer** : à la moyenne (mondiale ≈ 60, sénégalaise ≈ 91), entre régions (rapport chiffré).
 4. **Expliquer** : milieu (climat, eau, sols) + histoire + économie + villes.
-5. **Conclure** : le peuplement est concentré ; au Sénégal, tension entre le littoral, les Terres Neuves et le Sahel.
+5. **Conclure** : le peuplement est concentré ; au Sénégal, tension entre le littoral, le bassin arachidier et le Sahel.
 
 :::
 

@@ -38,7 +38,7 @@ Les électrons $\pi$ des trois doubles liaisons ne sont pas localisés entre deu
 **4. Hydrogénation.**
 
 $$
-\mathrm{C_6H_6 + 3\\ H_2 \xrightarrow[\Delta]{Ni} C_6H_{12}}
+\mathrm{C_6H_6 + 3\ H_2 \xrightarrow[\Delta]{Ni} C_6H_{12}}
 $$
 
 Conditions : catalyseur **nickel** et **chauffage** ; produit : **cyclohexane** ($\mathrm{C_6H_{12}}$).
@@ -50,7 +50,7 @@ C’est une **addition** : trois molécules de $\mathrm{H_2}$ s’ajoutent aux t
 **6. Nitration.**
 
 $$
-\mathrm{C_6H_6 + HNO_3 \xrightarrow{H_2SO_4\\ concentré} C_6H_5NO_2 +\\ H_2O}
+\mathrm{C_6H_6 + HNO_3 \xrightarrow{H_2SO_4\ concentré} C_6H_5NO_2 +\ H_2O}
 $$
 
 Un hydrogène du cycle est remplacé par le groupe nitro $\mathrm{-NO_2}$ : c’est une **substitution** (nitrobenzène + eau).

@@ -63,7 +63,7 @@ Dans une série de roches sédimentaires non perturbée, les strates plus **jeun
 :::
 
 :::exemple Lecture rapide de la carte du bassin sénégalo-mauritanien
-Sur les feuilles de la carte géologique du Sénégal, les teintes du **Crétacé supérieur** (calcaires, marnes, argiles) occupent l’ouest, tandis que le **Précambrien** (bouclier ouest-africain) affleure à l’est. Le contact net entre les deux traduit une **discordance** : le bouclier ancien a été érodé avant la mer du Crétacé de venir le recouvrir.
+Sur les feuilles de la carte géologique du Sénégal, les teintes des terrains **sédimentaires** du bassin (surtout tertiaires et quaternaires : sables, argiles, calcaires et marnes de l’Éocène ; le Crétacé supérieur n’affleure qu’au horst de Ndiass) couvrent l’ouest et le centre, tandis que le **Précambrien** (bouclier ouest-africain) affleure au sud-est, vers Kédougou. Le contact entre les deux traduit une **discordance** : le socle ancien a été érodé avant d’être recouvert par les sédiments.
 :::
 
 ## Réaliser une coupe géologique
@@ -99,4 +99,4 @@ Sur les feuilles de la carte géologique du Sénégal, les teintes du **Crétac�
 - **Lecture** : repérer, appliquer la règle du **superposé (jeune au-dessus)**, identifier contacts concordants, discordants et failles.
 - **Coupe** : profil → tableau de relevés → échelles → relief → projection verticale des contacts → coloriage et légende.
 - Les discordances témoignent d’une **érosion** puis d’un **nouveau dépôt** : elles racontent une interruption de l’histoire géologique.
-- Au Sénégal, la carte met en évidence le contraste entre le **bouclier Précambrien** de l’est et les **sédiments crétacés** du bassin sénégalo-mauritanien à l’ouest.
+- Au Sénégal, la carte met en évidence le contraste entre le **bouclier précambrien** du sud-est et les **sédiments** (surtout tertiaires et quaternaires) du bassin sénégalo-mauritanien à l’ouest.

@@ -3,7 +3,7 @@
 :::formule Les trois périodes
 | Période | Dates | Thème | Tonalité | Repères |
 | --- | --- | --- | --- | --- |
-| Consentement | 1930-1950 | tradition / modernité, l’école | ambivalence | Mongo-Beti, *Villa de mon oncle* (1959) |
+| Consentement | 1930-1950 | tradition / modernité, l’école | ambivalence | Ousmane Socé, *Karim* (1935) |
 | Procès de la colonisation | 1950-1960 | violence, travail forcé, aliénation | dénonciation | Sembène, *Les Bouts de bois de Dieu* (1960) ; K. H. Kane, *L’Aventure ambiguë* (1961) |
 | Désenchantement | 1960-… | dictature, corruption, femme | amertume, satire | Kourouma (1968), Bâ (1979), Sembène, *Xala* (1973) |
 :::
@@ -23,7 +23,7 @@
 | Ahmadou Kourouma | Côte d’Ivoire | 1927-2003 | *Les Soleils des indépendances* (1968), *Allah n’est pas obligé* (2000) | dictature, guerres |
 | Mariama Bâ | Sénégal | 1929-1981 | *Une si longue lettre* (1979) | condition de la femme, patriarcat |
 | Birago Diop | Sénégal | 1906-1989 | *Les Contes d’Amadou Koumba* (1947) | tradition orale en français |
-| Mongo-Beti | Cameroun | 1932-2002 | *Villa de mon oncle* (1959) | l’évolué, l’ironie |
+| Mongo Beti | Cameroun | 1932-2001 | *Le Pauvre Christ de Bomba* (1956) | l’ironie contre la mission coloniale |
 | Aminata Sow Fall | Sénégal | 1941- | *La Grève des bâtards* (1979) | pouvoir, démagogie |
 
 :::formule Une phrase par auteur
@@ -42,7 +42,7 @@
 | Tradition vs modernité | le village qui découvre l’école, la ville | *L’Aventure ambiguë* |
 | La femme | mariage forcé, polygamie, solidarité | *Une si longue lettre* |
 | Le pouvoir | dictature, corruption, démagogie | *Xala*, *Les Soleils des indépendances* |
-| L’école | diplôme, coupure avec les siens | l’évolué (Mongo-Beti) |
+| L’école | diplôme, coupure avec les siens | l’évolué (Ousmane Socé, *Karim*) |
 | La ville | exode, solitude, enrichissement | Sembène |
 | L’oralité | proverbes, contes, griots | Birago Diop, Titinga Pacéré |
 :::

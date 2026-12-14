@@ -65,7 +65,7 @@ Ne présente pas Tchaka comme un « chef noir » dirigeant « l’Afrique » : s
 | Domaine | Réforme |
 | --- | --- |
 | **Armée** | abolition de la fuite, attaque au **corps à corps**, régiments par âge |
-| **Arme** | remplacement du long javelot par le **couteau de jet court** (précis, pour le combat rapproché) |
+| **Arme** | remplacement du long javelot par la **sagaie courte d’estoc (iklwa)** (précis, pour le combat rapproché) |
 | **Organisation** | **régiments** (*impi*) groupés par tranche d’âge, casernes et discipline |
 | **État** | centralisation du pouvoir, rois imposés, interdiction de quitter le territoire |
 | **Économie** | grands troupeaux, butins, contrôle des routes et des marchés |
@@ -81,7 +81,7 @@ Les jeunes sont regroupés dans des **régiments** qui vivent ensemble, sous dis
 | --- | --- |
 | **Attaque de front** | l’aile gauche charge pour attirer l’ennemi |
 | **Encerclement** | les ailes se referment en croissant (« corne de buffle ») |
-| **Combat rapproché** | couteau de jet court, discipline, discipline collective |
+| **Combat rapproché** | sagaie courte d’estoc (iklwa), discipline, discipline collective |
 | **Poursuite** | l’ennemi en fuite est poursuivi sans relâche |
 :::
 
@@ -127,7 +127,7 @@ Ne dis pas que l’Afrique australe était « en désordre » : la Mfecane a des
 | 1828-1840 | règne de **Dingane** : tensions, perte de territoires |
 | 1840 | **Mpande** puis ses fils gouvernent un royaume réduit |
 | **1879** | guerre anglo-zouloue : victoire zouloue à **Isandlwana**, défaite à **Ulundi** |
-| 1897 | le Zoulouland est annexé par la **colonie britannique** |
+| 1887 | le Zoulouland est annexé par la **Grande-Bretagne** (rattaché au Natal en 1897) |
 :::
 
 :::erreur Attention à ne pas confondre
@@ -175,7 +175,7 @@ Le programme oppose volontairement des modèles : **confédérations** (Jolof), 
 
 - **Tchaka** règne sur les Zoulous de **1818 à 1828**, en Afrique australe (KwaZulu-Natal).
 - Il s’appuie d’abord sur le chef **Dingiswayo** (Mthethwa), puis centralise le pouvoir.
-- Ses **réformes** : armée de **régiments** par âge, **couteau de jet court**, encerclement (« corne de buffle »), discipline.
+- Ses **réformes** : armée de **régiments** par âge, **sagaie courte d’estoc (iklwa)**, encerclement (« corne de buffle »), discipline.
 - Ses conquêtes déclenchent la **Mfecane** : guerres, migrations, fondation de nouveaux royaumes (Ndebele, Swazi, Sotho).
 - Tchaka est **assassiné en 1828** : l’empire se réduit ensuite, malgré la victoire de **1879** contre les Britanniques (Isandlwana).
 - Comparaison : un royaume **militaire** à ne pas confondre avec le Jolof (confédération) ou l’empire d’Omar Tall (État religieux).

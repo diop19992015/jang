@@ -14,10 +14,10 @@
 | BM | Banque mondiale (BIRD + IDA) | 1944 | Washington | ~189 États | financement du développement |
 | OMC | Organisation mondiale du commerce | 1995 | Genève | 166 États | libéralisation des échanges |
 | UA | Union africaine | 2002 | Addis-Abeba | 55 États | intégration et paix en Afrique |
-| CEDEAO | Communauté économique des États de l'Afrique de l'Ouest | 1975 | Abuja | 15 États | marché commun de l'Afrique de l'Ouest |
-| UEMOA | Union économique et monétaire ouest-africaine | 1994 | Dakar | 8 États | monnaie commune (franc CFA) et politiques économiques |
-| OMVS | Organisation pour la mise en valeur du fleuve Sénégal | 1972 | Dakar | Sénégal, Mauritanie, Mali | eau et électricité du bassin |
-| OMVG | Organisation pour la mise en valeur du fleuve Gambie | 1977 | Dakar | Sénégal, Gambie, Guinée-Bissau | gestion du bassin du fleuve Gambie |
+| CEDEAO | Communauté économique des États de l'Afrique de l'Ouest | 1975 | Abuja | 12 États | marché commun de l'Afrique de l'Ouest |
+| UEMOA | Union économique et monétaire ouest-africaine | 1994 | Ouagadougou | 8 États | monnaie commune (franc CFA) et politiques économiques |
+| OMVS | Organisation pour la mise en valeur du fleuve Sénégal | 1972 | Dakar | Sénégal, Mauritanie, Mali, Guinée (2006) | eau et électricité du bassin |
+| OMVG | Organisation pour la mise en valeur du fleuve Gambie | 1978 | Dakar | Sénégal, Gambie, Guinée, Guinée-Bissau | gestion du bassin du fleuve Gambie |
 | ABN | Autorité du bassin du Niger | 1964 | Niamey | 9 États | coopération autour du fleuve Niger |
 | COMESA | Communauté des États d'Afrique australe et orientale | 1994 | Lusaka | 21 États | marché commun de l'Est africain |
 | SADC | Communauté de développement de l'Afrique australe | 1992 | Gaborone | 16 États | intégration de l'Afrique australe |
@@ -52,7 +52,7 @@ Un seul « non » d'un des 5 membres permanents suffit à bloquer une résolutio
 | 1975 | création de la CEDEAO à Lagos |
 | 1994 | traité de l'UEMOA signé à Dakar |
 | 1995 | création de l'OMC (Genève) |
-| 9 juillet 2002 | création de l'UA à Addis-Abeba |
+| 9 juillet 2002 | lancement de l'UA à Durban (siège : Addis-Abeba) |
 | 2003 | le Sénégal atteint le point d'achèvement de l'allègement de la dette (PPTE) |
 | 2015 | accord de Paris sur le climat |
 | 2015-2030 | Objectifs de développement durable (ODD) |

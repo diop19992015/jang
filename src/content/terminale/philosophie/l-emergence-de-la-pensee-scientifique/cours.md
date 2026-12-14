@@ -88,7 +88,7 @@ Obstacle **épistémologique** = ce qui **s’oppose** à l’acquisition du sav
 | **Vieillissement scientifique** | une vérité devient obstacle quand une autre naît | la mécanique newtonienne face à Einstein |
 
 :::formule Le maître-mot de Bachelard : la rupture
-« Le premier acte de l’esprit scientifique est de **rompre** avec l’opinion. » La science ne naît pas d’une accumulation paisible : elle exige une **conversion** — dépasser l’évidence, douter de l’immédiat, apprendre à **déconstruire** avant de construire.
+« On ne peut rien fonder sur l’opinion : il faut d’abord la **détruire**. » (Bachelard) La science ne naît pas d’une accumulation paisible : elle exige une **conversion** — dépasser l’évidence, douter de l’immédiat, apprendre à **déconstruire** avant de construire.
 :::
 
 :::exemple Einstein contre l’évidence

@@ -91,7 +91,7 @@ Les tumulus de **Sine Ngayène** (Sine-Saloum) ont montré que des sociétés co
 | --- | --- | --- |
 | Chroniques arabes | *El-Bekri* (XIe s.), *Ibn Battouta* (XIVe s.), *Tarikh es-Soudan* | premières descriptions écrites de l’Afrique de l’Ouest |
 | Sources européennes | récits des Portugais (XVe s.), registres coloniaux | la période des traites et de la colonisation |
-| Numismatique | monnaies d’or du Ghana et du Mali | preuve des échanges lointains |
+| Numismatique | dinars d’or frappés au Maghreb avec l’or du Soudan | preuve des échanges lointains |
 | Iconographie | gravures, photographies, cartes anciennes | le visage des sociétés passées |
 :::
 

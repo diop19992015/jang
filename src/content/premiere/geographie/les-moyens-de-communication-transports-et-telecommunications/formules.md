@@ -61,7 +61,7 @@ Plus le tonnage transporté augmente, plus le coût par tonne-kilomètre baisse.
 | Réseau | Repère |
 | --- | --- |
 | **Port de Dakar** | > **20 millions de tonnes** ; eaux profondes ; transit du Mali, Guinée, Gambie |
-| **Ligne de fer Dakar–Bamako** | **1 287 km** ; fret arachide, coton, phosphates |
+| **Ligne de fer Dakar–Bamako** | **1 287 km** ; ligne coloniale très dégradée, relance en projet |
 | **Aéroport AIBD** | mis en service en **2020**, au sud de Dakar |
 | **Routes** | axe **Dakar–Thiès–Touba** et **Dakar–Kaolack** les plus fréquentés |
 | **Fleuve Sénégal** | transport fluvial vers **Saint-Louis** |
@@ -90,7 +90,7 @@ Plus le tonnage transporté augmente, plus le coût par tonne-kilomètre baisse.
 | Abonnés mobile | ≈ 6 milliards | couverture > 99 % |
 | Utilisateurs internet | ≈ 5,3 milliards (67 %) | ≈ 60 % |
 | Support principal | fibre, 4G/5G | **mobile** (le fixe a été sauté) |
-| Innovation locale | — | **mobile money** (Orange, Wave, Free, Yas) |
+| Innovation locale | — | **mobile money** (Orange Money, Wave, Mixx by Yas) |
 
 :::
 
@@ -98,6 +98,6 @@ Plus le tonnage transporté augmente, plus le coût par tonne-kilomètre baisse.
 1. Confondre **transport** (personnes, marchandises) et **télécommunication** (information).
 2. Citer un chiffre **sans unité ni année**.
 3. Comparer deux modes **sans critères** (coût, rapidité, volume).
-4. Dire que l’aérien domine le commerce : c’est le **maritime** (≈ 80 % en valeur).
+4. Dire que l’aérien domine le commerce : c’est le **maritime** (≈ 80 % des volumes).
 5. Oublier le **Sénégal** (port de Dakar, Dakar–Bamako, AIBD, mobile money) dans une réponse sur les réseaux.
 :::

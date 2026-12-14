@@ -22,7 +22,7 @@ Le **Gaabu** (ou Kaabu, Kabu) est un royaume **mandingue** né comme **province*
 | --- | --- |
 | Nom | **Gaabu** (Kaabu) : probablement lié à l’idée de « province » ou de « frontière » du Mali |
 | Origine | province de l’**empire du Mali** (XIIIe-XVe siècle) |
-| Capitale | **Sutu** (Sin), en Guinée-Bissau actuelle |
+| Capitale | **Kansala**, dans l’est de la Guinée-Bissau actuelle |
 | Population | majoritairement **mandingues** (Mandinga, Diola, Balante…) |
 | Territoire | Casamance, Guinée-Bissau, Guinée |
 | Fin | **1867** : bataille de **Kansala** |
@@ -46,13 +46,13 @@ Le Gaabu est longtemps une **marche** (province frontière) du Mali, chargée de
 
 :::methode Décrire le Gaabu en quatre points
 1. **Origine** : province du Mali, puis royaume indépendant (XVe siècle).
-2. **Capitale** : Sutu, sur une route commerciale de l’ouest.
+2. **Capitale** : Kansala, sur une route commerciale de l’ouest.
 3. **Économie** : agriculture, élevage, **or**, **noix de kola**, commerce avec les Portugais.
 4. **Chute** : Kansala (1867), pression du Fouta-Djalon.
 :::
 
 :::erreur Attention
-Ne confonds pas le **Gaabu** et le **Jolof** : deux royaumes différents. Le Gaabu est **mandingue**, au sud (Casamance, Guinée-Bissau) ; le Jolof est **wolof**, au nord (vallée du fleuve Sénégal). Leurs capitales sont Sutu et Jolof.
+Ne confonds pas le **Gaabu** et le **Jolof** : deux royaumes différents. Le Gaabu est **mandingue**, au sud (Casamance, Guinée-Bissau) ; le Jolof est **wolof**, au nord (vallée du fleuve Sénégal). Leurs capitales sont Kansala et Jolof.
 :::
 
 ## La vie économique
@@ -82,11 +82,11 @@ La **noix de kola**, stimulante, circule depuis la Guinée jusqu’au Sahel : el
 | **Pression du Fouta-Djalon** | le royaume peul islamisé s’étend vers l’est et le nord |
 | **Guerres d’esclavage** | le commerce atlantique affaiblit et divise |
 | **Vassalisations** | certains districts se rallient aux Foulani |
-| **Bataille de Kansala (1867)** | les armées du Fouta-Djalon prennent la capitale **Sutu** et détruisent le royaume |
+| **Bataille de Kansala (1867)** | les armées du Fouta-Djalon prennent la capitale **Kansala** et détruisent le royaume |
 :::
 
 :::exemple Ce qui se passe en 1867
-En **1867**, les armées du **Fouta-Djalon** (Foulani musulmans) remontent la Casamance et s’emparent de **Kansala**, près de la capitale **Sutu**. Le Gaabu est **détruit** : son territoire passe sous influence peule, tandis que les populations se dispersent ou se replient. C’est la fin d’un royaume mandingue qui avait survécu à la chute du Mali.
+En **1867**, les armées du **Fouta-Djalon** (Foulani musulmans) remontent la Casamance et s’emparent de la capitale, **Kansala**, après un long siège. Le Gaabu est **détruit** : son territoire passe sous influence peule, tandis que les populations se dispersent ou se replient. C’est la fin d’un royaume mandingue qui avait survécu à la chute du Mali.
 :::
 
 :::remarque Une chute avant la colonisation
@@ -107,7 +107,7 @@ Le Gaabu disparaît en **1867**, soit avant la conquête définitive du Sénéga
 
 :::methode Rédiger « Décrivez l’empire du Gaabu »
 1. **Situer** : Casamance, Guinée-Bissau, Guinée — sud du Sénégal.
-2. **Origine** : province du Mali → indépendance au XVe siècle, capitale **Sutu**.
+2. **Origine** : province du Mali → indépendance au XVe siècle, capitale **Kansala**.
 3. **Économie** : or, kola, agriculture, commerce portugais.
 4. **Chute** : **Kansala (1867)** face au Fouta-Djalon.
 5. **Héritage** : mandingue, griots, groupes actuels de Casamance.
@@ -138,13 +138,13 @@ Le Sénégal du nord (Jolof, Cayor, Waalo) est **wolof** et riverain du fleuve ;
 | **Chroniques** (écrites) | dates de la chute, noms de rois | rares avant le XIXe siècle |
 | **Tradition orale** (griots) | fondateurs, batailles, généalogies | embellissement possible |
 | Récits **portugais** (XVIe s.) | commerce, produits, ports | regard européen centré sur le commerce |
-| **Archéologie** | vestiges de **Sutu**, poteries, forges | ne nomme personne |
+| **Archéologie** | vestiges de **Kansala**, poteries, forges | ne nomme personne |
 :::
 
 :::methode Rédiger la chute du Gaabu en deux causes
 1. **Extérieure** : le **Fouta-Djalon** (peul, islamisé, militarisé) s’étend et prend **Kansala** en 1867.
 2. **Intérieure** : vassalisations de districts, effets de la **traite atlantique**, affaiblissement des mansas.
-3. **Conséquence** : destruction de **Sutu**, dispersion des élites, passage sous influence peule.
+3. **Conséquence** : destruction de **Kansala**, dispersion des élites, passage sous influence peule.
 4. **Ouverture** : quelques années plus tard, la France achève la conquête du Sénégal.
 :::
 
@@ -155,8 +155,8 @@ Ne fais pas du Gaabu un simple « vassal du Mali » : il a été **indépendant 
 ## Ce qu’il faut retenir
 
 - Le **Gaabu** : royaume **mandingue**, ancienne **province du Mali**, indépendant au XVe siècle.
-- Territoire : **Casamance**, **Guinée-Bissau**, **Guinée** ; capitale **Sutu**.
+- Territoire : **Casamance**, **Guinée-Bissau**, **Guinée** ; capitale **Kansala**.
 - Économie : mil, riz, élevage, **or**, **noix de kola**, commerce avec les **Portugais**.
 - Organisation : le **mansa**, provinces, sociétés mandingue, peule et diola, castes de griots et forgerons.
-- Chute : pression du **Fouta-Djalon** → bataille de **Kansala (1867)**, destruction de Sutu.
+- Chute : pression du **Fouta-Djalon** → bataille de **Kansala (1867)**, destruction de la capitale.
 - Héritage : langue **mandingue** en Casamance, mémoire des griots, groupes actuels.

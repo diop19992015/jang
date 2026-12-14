@@ -75,7 +75,7 @@ Lamartine, *Le Lac* (1817) : l’apostrophe *« Ô temps, suspends ton vol ! »*
 
 :::formule Le drame romantique (Hugo)
 Manifeste : **préface de *Cromwell*** (1827).
-- **Mêlée des genres** : tragique + comique, vers libre + prose.
+- **Mêlée des genres** : tragique + comique ; alexandrin assoupli (Hugo) ou prose (Musset).
 - **Héros populaire** ou historique, non plus roi de tragédie.
 - **Liberté des unités** : temps long, lieux multiples.
 - **Shakespeare** comme modèle ; **Hernani** (1830) fait scandale.

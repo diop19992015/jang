@@ -29,7 +29,7 @@ objectifs:
 
 :::formule Les obstacles épistémologiques (Bachelard)
 Obstacles **intrinsèques** à l’esprit : l’**opinion** (croire avant d’examiner), l’**évidence** (ne plus vérifier), l’**expérience première** (les images de l’enfance), le **vieillissement** (une vérité devenue préjugé).
-Maître-mot : **la rupture** — « le premier acte de l’esprit scientifique est de rompre avec l’opinion ».
+Maître-mot : **la rupture** — « on ne peut rien fonder sur l’opinion : il faut d’abord la détruire ».
 :::
 
 :::formule Les principes de la science

@@ -15,8 +15,8 @@
 
 :::remarque Ressources de l’Afrique
 - **Minerais** : environ 30 % des réserves mondiales — cobalt (RDC), platine (Afrique du Sud), diamant, or, manganèse.
-- **Énergie** : 15 % du pétrole (Nigeria, Angola, Algérie), gaz (Algérie, Mozambique), hydroélectricité (Inga, barrage).
-- **Terre** : la plus vaste surface de terres arables au monde, climats variés (tropical, sahélien, méditerranéen).
+- **Énergie** : environ 7 % des réserves de pétrole (Libye, Nigeria, Algérie, Angola), gaz (Algérie, Mozambique), hydroélectricité (Inga, barrage).
+- **Terre** : environ 60 % des terres arables encore non cultivées du monde, climats variés (tropical, sahélien, méditerranéen).
 - **Eau** : fleuves Congo, Nil, Niger, Limpopo ; soleil abondant → énergie solaire.
 :::
 
@@ -64,7 +64,7 @@ $$
 | Organisation | Membres / rôle | Intérêt |
 | --- | --- | --- |
 | **UA** | 55 pays, siège Addis-Abeba | paix, politique continentale |
-| **CEDEAO** | 15 pays ouest-africains | libre circulation, marché de 400 M, projet de monnaie (e-co) |
+| **CEDEAO** | 12 pays ouest-africains | libre circulation, marché de 350 M, projet de monnaie (e-co) |
 | **SADC** | Afrique australe | Afrique du Sud, développement régional |
 | **EAC** | Kenya, Tanzanie, Ouganda… | intégration est-africaine |
 | **ZLECAf** | 54 pays signataires (2021) | 1er marché du monde par nombre de pays |
@@ -81,7 +81,7 @@ $$
 | Croissance | 5 à 7 % par an |
 | PIB | environ 28 milliards $ |
 | PIB/habitant | environ 1 600 $ |
-| Ressources | phosphates, pétrole et gaz (Grande Côte, Sangomar), pêche, arachide, solaire |
+| Ressources | phosphates, pétrole et gaz (Grand Tortue Ahmeyim, Sangomar), pêche, arachide, solaire |
 | Objectif | plan « Sénégal émergent » : transformation industrielle, emploi, éducation |
 :::
 

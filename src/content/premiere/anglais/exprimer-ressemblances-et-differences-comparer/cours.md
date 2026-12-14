@@ -47,7 +47,7 @@ En anglais contemporain, la norme du BAC reste ***than*** : *bigger **than** Dak
 1. ✗ *more easier than* → double marquage → ✓ ***easier than***.
 2. ✗ *Dakar is more big than* → ✓ ***bigger than***.
 3. ✗ *as more big as* → ✓ ***as big as***.
-4. ✗ *less big than* est correct, mais *less* + **nom dénombrable** est fautif : *less pupils* → ***fewer pupils***.
+4. *less* + adjectif est correct (*less crowded than*), mais *less* + **nom dénombrable** est fautif : *less pupils* → ***fewer pupils***.
 5. ✗ *more better* → ***better*** (irrégulier).
 :::
 
@@ -77,7 +77,7 @@ $$
 $$
 - *Dakar is **not as big as** Lagos.* (pas aussi grand que)
 - *Lagos is **bigger than** Dakar.* (plus grand que)
-- *Dakar is **less big than** Lagos.* (moins grand que)
+- *Dakar is **less crowded than** Lagos.* (moins encombré que)
 :::
 
 ## La comparaison dans le discours
@@ -113,7 +113,7 @@ $$
 
 :::methode Les cinq exercices classiques
 1. **Compléter** : choisir *than / as… as / while / unlike / the more…* selon le sens.
-2. **Transformer** : *Dakar is big; Thiès isn’t* → *Thiès is less big than Dakar* / *not as big as*.
+2. **Transformer** : *Dakar is big; Thiès isn’t* → *Thiès is not as big as Dakar* / *Thiès is smaller than Dakar*.
 3. **Corriger** : repérer *more easy, as big as, than* mal placés, *while* + nom.
 4. **Relier** : insérer un connecteur logique entre deux phrases de contraste.
 5. **Réinvestir** : comparer deux villes, deux écoles ou deux méthodes de révision en 8 à 10 phrases.

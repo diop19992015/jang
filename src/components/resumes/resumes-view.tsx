@@ -8,7 +8,6 @@ import {
   FileText,
   Printer,
   Search,
-  Sparkles,
 } from "lucide-react";
 
 import { useContent } from "@/components/providers/content-provider";
@@ -131,10 +130,10 @@ export function ResumesView() {
               return (
                 <section key={id} className={matiereAccent(id)}>
                   <div className="mb-2.5 flex items-center gap-2">
-                    <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-[var(--accent-soft)] text-[0.8rem] text-[var(--accent)]">
+                    <span className="flex h-7 w-7 items-center justify-center rounded-xl border border-[var(--border-accent)] bg-[var(--accent-soft)] text-[0.8rem] text-[var(--accent)]">
                       {meta.symbol}
                     </span>
-                    <h2 className="font-display text-[1.02rem] font-semibold text-ink">
+                    <h2 className="font-display text-[1.02rem] font-bold text-ink">
                       {meta.label}
                     </h2>
                     <span className="text-[0.68rem] text-ink-muted">
@@ -145,7 +144,7 @@ export function ResumesView() {
                   <ul className="grid gap-2.5 sm:grid-cols-2">
                     {entries.map((chapitre) => (
                       <li key={chapitre.id}>
-                        <GlassCard spotlight className="group flex h-full flex-col p-4">
+                        <GlassCard spotlight className="fiche-matiere group flex h-full flex-col p-4">
                           <div className="flex items-start justify-between gap-2">
                             <Link
                               href={resumeHref(chapitre)}
@@ -165,10 +164,6 @@ export function ResumesView() {
                             <span className="inline-flex items-center gap-1">
                               <Clock size={10} aria-hidden="true" />
                               {fr.cours.tempsLecture.replace("{n}", String(chapitre.duree))}
-                            </span>
-                            <span className="inline-flex items-center gap-1">
-                              <Sparkles size={10} aria-hidden="true" />
-                              {chapitre.exerciceCount} {fr.commun.exercices}
                             </span>
                             <span className="ml-auto flex items-center gap-2">
                               <Link

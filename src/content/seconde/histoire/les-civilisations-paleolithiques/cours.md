@@ -44,7 +44,7 @@ Les hommes du Paléolithique vivent de **cueillette**, de **chasse**, de **pêch
 | --- | --- |
 | **Organisation** | petites **bandes** de 20 à 50 personnes, parenté |
 | **Mobilité** | **nomadisme** : déplacements suivant les saisons et le gibier |
-| **Demi-travail** | hommes : chasse ; femmes et enfants : cueillette, pêche, préparation |
+| **Division du travail** | hommes : chasse ; femmes et enfants : cueillette, pêche, préparation |
 | **Habitement** | abris rocheux, huttes de branches, foyers aménagés |
 | **Économie** | aucun stock, partage immédiat des ressources |
 | **Croyances** | culte des ancêtres, sépultures, croyances à l’au-delà |
@@ -65,7 +65,7 @@ Dès ~1 million d’années en Afrique (site de **Wonderwerk**, Afrique du Sud),
 | --- | --- | --- | --- |
 | Inférieur | **biface** (hache de poche) | couper, abattre, fouiller | silex, basalte, quartz |
 | Moyen | **racloir**, **pointe** | dépouiller, dorer | silex monté sur bois |
-| Supérieur | **burin**, **aiguille à cran**, pointe | graver, coudre, chasser | pierre et **os** |
+| Supérieur | **burin**, **aiguille à chas**, pointe | graver, coudre, chasser | pierre et **os** |
 :::
 
 :::methode Reconnaître un outil sur un document
@@ -110,7 +110,7 @@ Au Sénégal, le Paléolithique est surtout connu par des **stations de taille**
 
 :::methode Rédiger la réponse « vie paléolithique »
 1. **Définir** : pierre taillée, chasseurs-cueilleurs.
-2. **Décrire** : bande, nomadisme, demi-travail, foyers.
+2. **Décrire** : bande, nomadisme, division du travail, foyers.
 3. **Donner deux techniques** : taille des bifaces, maîtrise du feu.
 4. **Terminer** par une limite : aucune agriculture, aucune écriture → d’où le passage au Néolithique.
 :::

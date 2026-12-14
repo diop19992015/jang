@@ -95,7 +95,7 @@ L'énergie libérée par la respiration cellulaire sert à :
 - le fonctionnement du **cerveau** et des **organes**.
 
 :::exemple L'effort et les « crampes »
-Pendant un sprint, le muscle a besoin d'ATP très vite. Si l'apport d'oxygène ne suit pas, la cellule bascule partiellement sur une voie **sans oxygène** (fermentation) qui produit de l'**acide lactate** : c'est la sensation de brûlure et de fatigue musculaire. Le retour au calme permet d'évacuer l'acide lactate et de refaire des stocks d'ATP.
+Pendant un sprint, le muscle a besoin d'ATP très vite. Si l'apport d'oxygène ne suit pas, la cellule bascule partiellement sur une voie **sans oxygène** (fermentation) qui produit de l'**acide lactique** : c'est la sensation de brûlure et de fatigue musculaire. Le retour au calme permet d'évacuer l'acide lactique et de refaire des stocks d'ATP.
 :::
 
 :::piege Deux respirations, deux rôles
@@ -133,4 +133,4 @@ $$
 - L'énergie est libérée **progressivement** puis stockée dans l'**ATP**.
 - $1$ mole de glucose libère environ $2\,870$ kJ et produit environ **$38$ moles d'ATP**.
 - L'ATP fournit l'énergie du travail musculaire, de la température, de la croissance et des synthèses.
-- Sans oxygène, la cellule bascule sur la **fermentation** (acide lactate) : voie d'urgence, moins efficace.
+- Sans oxygène, la cellule bascule sur la **fermentation** (acide lactique) : voie d'urgence, moins efficace.

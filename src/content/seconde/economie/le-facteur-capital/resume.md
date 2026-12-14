@@ -1,6 +1,6 @@
 ---
 titre: Le facteur capital
-accroche: Approches libérale et marxiste du capital · Coefficient de capital · Productivité moyenne et efficacité marginale du capital
+accroche: Approches libérale et marxiste du capital · Intensité capitalistique et coefficient de capital · Productivité moyenne et efficacité marginale du capital
 series: L2, STEG
 ordre: 14
 duree: 40
@@ -8,7 +8,7 @@ demo: false
 statut: publie
 objectifs:
   - Approches libérale et marxiste du capital
-  - Coefficient de capital
+  - Intensité capitalistique et coefficient de capital
   - Productivité moyenne et efficacité marginale du capital
 partie: Chapitre 3 — La production
 source: https://samacours.com/programmes/seconde/economie
@@ -28,11 +28,13 @@ Biens servant à produire : **capital fixe** (machines, bâtiments) + **circulan
 | Vision | capital et travail collaborent | domination de classe par la propriété |
 :::
 
-:::formule Coefficient de capital
+:::formule Intensité capitalistique et coefficient de capital
 $$
 k = \frac{K}{L} \text{ (FCFA par actif)}
+\qquad
+v = \frac{K}{Y} \text{ (sans unité)}
 $$
-$k$ élevé → production capitaliste intensive ; $k$ faible → travail intensif.
+$k$ élevé → production intensive en capital ; $k$ faible → production intensive en travail.
 :::
 
 :::formule Productivité et efficacité du capital
@@ -56,7 +58,7 @@ Elle **décroît** à travail fixe ; on investit tant que : efficacité marginal
 :::erreur Les erreurs qui coûtent des points
 1. Confondre argent et capital (l’argent ne produit rien par lui-même).
 2. Dire que Marx nie les machines : il conteste la **propriété**, pas l’outil.
-3. Mélanger coefficient de capital et productivité (mesure de l’intensité vs rendement).
+3. Confondre intensité capitalistique ($K/L$) et coefficient de capital ($K/Y$), ou les mélanger avec la productivité.
 4. Calculer sans unité (FCFA/actif) ou comparer des périodes différentes.
 5. Oublier le décroissement : l’efficacité marginale, pas la productivité moyenne, décroît.
 :::
@@ -66,7 +68,8 @@ Elle **décroît** à travail fixe ; on investit tant que : efficacité marginal
 - **Capital fixe / circulant** : équipements durables / matières et stocks.
 - **Intérêt** : rémunération du capital (approche libérale).
 - **Plus-value** : excédent du travail sur le salaire (approche marxiste).
-- **Coefficient de capital** : $K/L$ (capital par actif).
+- **Intensité capitalistique** : $K/L$ (capital par actif).
+- **Coefficient de capital** : $K/Y$ (capital par unité produite).
 - **Productivité moyenne du capital** : production ÷ capital.
 - **Efficacité marginale du capital** : Δ production ÷ Δ capital.
 - **Intensité capitalistique** : degré de mécanisation (coefficient élevé).

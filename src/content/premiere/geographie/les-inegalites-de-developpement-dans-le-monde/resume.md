@@ -21,17 +21,17 @@ demo: false
 | IDH | santé + éducation + niveau de vie | 0 à 1 |
 | Espérance de vie | durée de vie moyenne | années |
 | Alphabétisation | adultes qui savent lire/écrire | % |
-| Mortalité infantile (< 5 ans) | santé des enfants | ‰ |
+| Mortalité infanto-juvénile (< 5 ans) | santé des enfants | ‰ |
 
 :::
 
 :::formule Les paliers de l’IDH
-Faible < 0,500 · Moyen 0,500-0,699 · Élevé 0,700-0,799 · Très élevé ≥ 0,800.
+Faible < 0,550 · Moyen 0,550-0,699 · Élevé 0,700-0,799 · Très élevé ≥ 0,800.
 
 :::
 
 :::formule Repères Sénégal
-Population **≈ 18 millions** · superficie **196 722 km²** · densité **≈ 90 hab/km²** · PIB/hab **≈ 1 700 USD** · ESP **≈ 68 ans** · moins de 15 ans **≈ 40 %** · **Dakar** ≈ 3,2 millions d’habitants.
+Population **≈ 18 millions** · superficie **196 722 km²** · densité **≈ 90 hab/km²** · PIB/hab **≈ 1 700 USD** · ESP **≈ 68 ans** · moins de 15 ans **≈ 40 %** · **Dakar** ≈ 4 millions d’habitants (région).
 
 :::
 
@@ -61,4 +61,4 @@ Population **≈ 18 millions** · superficie **196 722 km²** · densité **≈ 
 - **Extrême pauvreté** : revenu inférieur à ≈ 2,15 USD par jour.
 - **Nord / Sud** : vocabulaire ancien pour pays riches / pays pauvres.
 - **Espérance de vie** : durée de vie moyenne à la naissance.
-- **Mortalité infantile** : décès d’enfants de moins de 5 ans pour 1 000 naissances.
+- **Mortalité infanto-juvénile** : décès d’enfants de moins de 5 ans pour 1 000 naissances vivantes (la **mortalité infantile** ne compte que les moins de 1 an).

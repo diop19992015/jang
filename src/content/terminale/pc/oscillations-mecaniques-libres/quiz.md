@@ -16,7 +16,7 @@ Comment la période propre d’un pendule élastique varie-t-elle si l’on augm
 
 ## Question
 
-Que se passe-t-il à l’amplitude d’un oscillateur amorti au fil du temps ?
+Que devient l’amplitude d’un oscillateur amorti au fil du temps ?
 
 - [ ] Elle reste constante
 - [ ] Elle diminue linéairement
@@ -46,3 +46,135 @@ Dans l’analogie mécanique-électrique, quelle grandeur électrique correspond
 - [ ] La charge
 
 > La masse est l’inertie du système (elle s’oppose aux variations de vitesse) ; l’inductance s’oppose aux variations de courant. On a $m \leftrightarrow L$ et $k \leftrightarrow 1/C$.
+
+## Question
+
+Quelle est la période d'un pendule élastique de masse $0{,}1\ \mathrm{kg}$ et de raideur $10\ \mathrm{N\cdot m^{-1}}$ ?
+
+- [ ] Environ $0{,}063\ \mathrm{s}$
+- [x] Environ $0{,}63\ \mathrm{s}$
+- [ ] Environ $6{,}3\ \mathrm{s}$
+- [ ] $1\ \mathrm{s}$
+
+> $T_0 = 2\pi\sqrt{0{,}01} = 0{,}2\pi$.
+
+## Question
+
+Quelle est l'équation différentielle d'un pendule élastique horizontal non amorti ?
+
+- [ ] $\ddot{x} + \dfrac{m}{k}\,x = 0$
+- [x] $\ddot{x} + \dfrac{k}{m}\,x = 0$
+- [ ] $\dot{x} + k\,x = 0$
+- [ ] $\ddot{x} = g$
+
+> Sa solution est sinusoïdale de pulsation $\omega_0 = \sqrt{k/m}$.
+
+## Question
+
+Quelle est la période d'un pendule simple de longueur $1\ \mathrm{m}$ ($g = 9{,}8\ \mathrm{m\cdot s^{-2}}$) ?
+
+- [ ] Environ $1\ \mathrm{s}$
+- [x] Environ $2\ \mathrm{s}$
+- [ ] Environ $6{,}3\ \mathrm{s}$
+- [ ] Environ $0{,}5\ \mathrm{s}$
+
+> $T_0 = 2\pi\sqrt{1 / 9{,}8} \approx 2{,}0\ \mathrm{s}$.
+
+## Question
+
+Que devient la période d'un pendule simple si l'on multiplie sa longueur par 4 ?
+
+- [ ] Elle est multipliée par 4
+- [x] Elle double
+- [ ] Elle est divisée par 2
+- [ ] Elle ne change pas
+
+> $T_0$ est proportionnelle à $\sqrt{L}$.
+
+## Question
+
+La période d'un pendule simple dépend-elle de la masse suspendue ?
+
+- [ ] Oui, elle augmente avec la masse
+- [x] Non, elle ne dépend que de la longueur et de $g$ (pour de petites oscillations)
+- [ ] Oui, elle diminue avec la masse
+- [ ] Oui, elle est proportionnelle à la masse
+
+> C'est une différence avec le pendule élastique.
+
+## Question
+
+Quelle est l'énergie mécanique d'un oscillateur de raideur $20\ \mathrm{N\cdot m^{-1}}$ et d'amplitude $0{,}1\ \mathrm{m}$ ?
+
+- [ ] $2\ \mathrm{J}$
+- [x] $0{,}1\ \mathrm{J}$
+- [ ] $1\ \mathrm{J}$
+- [ ] $0{,}2\ \mathrm{J}$
+
+> $E = \frac{1}{2}k A^2 = 0{,}5 \times 20 \times 0{,}01$.
+
+## Question
+
+En quelle position la vitesse d'un pendule élastique est-elle maximale ?
+
+- [ ] Aux positions extrêmes
+- [x] Au passage par la position d'équilibre
+- [ ] À mi-chemin entre l'équilibre et l'extrémité
+- [ ] Elle est constante
+
+> À l'équilibre, toute l'énergie est sous forme cinétique.
+
+## Question
+
+Un oscillateur a une amplitude de $0{,}1\ \mathrm{m}$ et une pulsation de $10\ \mathrm{rad\cdot s^{-1}}$. Quelle est sa vitesse maximale ?
+
+- [ ] $0{,}01\ \mathrm{m\cdot s^{-1}}$
+- [x] $1\ \mathrm{m\cdot s^{-1}}$
+- [ ] $10\ \mathrm{m\cdot s^{-1}}$
+- [ ] $100\ \mathrm{m\cdot s^{-1}}$
+
+> $v_{\max} = A\,\omega_0$.
+
+## Question
+
+Quelle masse faut-il pour qu'un ressort de raideur $k$ oscille avec une période de $1\ \mathrm{s}$, si $k = 4\pi^2\ \mathrm{N\cdot m^{-1}}$ ?
+
+- [ ] $4\ \mathrm{kg}$
+- [x] $1\ \mathrm{kg}$
+- [ ] $0{,}25\ \mathrm{kg}$
+- [ ] $2\pi\ \mathrm{kg}$
+
+> $m = k T^2 / (4\pi^2)$.
+
+## Question
+
+Quel est le rôle des amortisseurs d'une voiture ?
+
+- [ ] Augmenter les oscillations
+- [x] Amortir rapidement les oscillations de la caisse après un choc
+- [ ] Accélérer la voiture
+- [ ] Refroidir le moteur
+
+> Ils dissipent l'énergie en chaleur.
+
+## Question
+
+Comment varie la période d'un pendule simple transporté sur la Lune ?
+
+- [ ] Elle diminue
+- [x] Elle augmente, car $g$ y est plus faible
+- [ ] Elle ne change pas
+- [ ] Elle devient nulle
+
+> $g_{Lune} \approx 1{,}6\ \mathrm{m\cdot s^{-2}}$.
+
+## Question
+
+Pourquoi des soldats rompent-ils le pas pour traverser un pont ?
+
+- [ ] Pour aller plus vite
+- [x] Pour éviter d'exciter le pont à sa fréquence propre et de provoquer une résonance dangereuse
+- [ ] Pour faire moins de bruit
+- [ ] Pour se reposer
+
+> La résonance peut produire des oscillations de très grande amplitude.

@@ -53,13 +53,13 @@ La réplique hurlée dit la panique du père ; la didascalie *« (À part.) »* 
 :::formule Les trois genres théâtraux
 | Genre | Sujet | Personnages | Ton et fin | Auteurs |
 | --- | --- | --- | --- | --- |
-| **Tragédie** | conflit noble (devoir, pouvoir, destin) | rois, princes, nobles | tons graves, plainte, mort sur scène | Racine, Corneille |
+| **Tragédie** | conflit noble (devoir, pouvoir, destin) | rois, princes, nobles | tons graves, plainte, mort (racontée, hors scène) | Racine, Corneille |
 | **Comédie** | défauts et travers du quotidien | bourgeois, valets, mari trompé | rire, dénouement heureux | Molière, Marivaux |
 | **Drame** | conflit d’un homme face à la société | personnages ordinaires | tension, souffrance, fin souvent sombre | Victor Hugo, *Hernani* |
 :::
 
 :::definition Tragédie
-Pièce en vers qui met en scène des **nobles** confrontés à un **devoir impossible** (devoir d’État contre amour), souvent sous l’emprise d’un **destin** ; le héros meurt sur scène après une **plainte**.
+Pièce en vers qui met en scène des **nobles** confrontés à un **devoir impossible** (devoir d’État contre amour), souvent sous l’emprise d’un **destin** ; le héros finit souvent par mourir après une **plainte**, mais sa mort est racontée, jamais montrée (bienséance).
 :::
 
 :::definition Comédie
@@ -73,7 +73,7 @@ Pièce née au XIXᵉ siècle, qui oppose un **héros ordinaire** à une force p
 :::methode Caractériser le genre d’une pièce en trois questions
 1. **Qui** est le personnage principal ? (noble → tragique ; bourgeois ou valet → comique ; homme ordinaire → dramatique.)
 2. **Quel conflit** ? (devoir impossible ; défaut ridicule ; duel avec la société.)
-3. **Comment ça finit** ? (mort sur scène ; mariage/réconciliation ; souffrance ou sacrifice.)
+3. **Comment ça finit** ? (mort racontée ; mariage/réconciliation ; souffrance ou sacrifice.)
 :::
 
 :::piege « Tragique » n’est pas « dramatique » au quotidien

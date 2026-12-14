@@ -22,7 +22,7 @@
 | --- | --- | --- | --- | --- |
 | Sahélienne | nord (Matam, Kanel) | 8-9 mois de sécheresse | 100-400 mm | élevage, mil, niébé |
 | Soudanienne | centre (Kaolack, Diourbel, Tambacounda) | mousson juil.-oct. | 400-800 mm | arachide, mil, sorgho |
-| Guinéenne | sud-est (Kédougou), Casamance | saison humide longue | 800-1 500 mm | riz, cacao, café, agrumes |
+| Guinéenne | sud-est (Kédougou), Casamance | saison humide longue | 800-1 500 mm | riz, agrumes, mangues, anacarde |
 :::
 
 :::formule Les isohyètes clés
@@ -36,7 +36,7 @@
 | --- | --- | --- | --- |
 | Sahélien | nord | élevage extensif, mil | Matam, Matam |
 | Bassin arachidier | centre | arachide, mil, sorgho | Kaolack, Diourbel, Touba |
-| Niayes | côte (Dakar-Saint-Louis) | maraîchage, arachide irriguée | Niayes, Lac de Guiers |
+| Niayes | côte (Dakar-Saint-Louis) | maraîchage irrigué (nappe peu profonde) | Niayes |
 | Littoral et deltas | Saloum, Casamance | pêche, riz, mangroves | Mbour, Ziguinchor |
 | Fleuves | frontières | riz, élevage, transport | Saint-Louis, Tambacounda |
 | Sud-est forestier | Kédougou, Saraya | forêts, cultures, or | Kédougou |
@@ -62,7 +62,7 @@
 | Niayes et côte | moyenne-forte | maraîchage, pêche, tourisme |
 | Fleuves (Sénégal, Casamance) | moyenne | eau, agriculture, frontières |
 | Nord-est (Matam, Guidimaka) | faible | sécheresse, sols pauvres |
-| Centre-est (Niayolo) | faible | élevage extensif |
+| Ferlo (centre-nord) | faible | élevage extensif |
 :::
 
 :::formule Facteurs du peuplement
@@ -89,7 +89,7 @@ $$
 :::remarque Comparaison utile
 | | Sénégal | Chine |
 | --- | --- | --- |
-| Peuplement | littoral dense, intérieur clairsemé | Est dense, Ouest vide (Aigle-Ténéré) |
+| Peuplement | littoral dense, intérieur clairsemé | Est dense, Ouest vide (ligne Heihe-Tengchong) |
 | Cause | climat, activités, port | climat, eau, histoire |
 | Leçon | concentrer les services sans tout déplacer | aménager l’intérieur |
 :::

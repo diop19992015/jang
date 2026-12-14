@@ -17,8 +17,8 @@ indices:
 | Cayor | ? | grand royaume côtier, futur royaume de Lat Dior |
 | Waalo | Brak | ? |
 | Baol | ? | révolte de 1549 |
-| Sine-Saloum | Salpe | ? |
-| Fouta | ? | vassal du Bourba |
+| Sine | Bour Sine | ? |
+| Saloum | ? | royaume du Sud, sur le fleuve Saloum |
 
 **Partie B.** Expliquez en trois phrases en quoi le Jolof était une « confédération ».
 
@@ -33,10 +33,10 @@ indices:
 | **Cayor** | **Damel** | révolté de 1549, futur royaume de Lat Dior |
 | **Waalo** | Brak | **riziculture** dans les plaines du fleuve Sénégal |
 | **Baol** | **Teigne** | coalitionnaire avec le Cayor à Danki |
-| **Sine-Saloum** | Salpe | royaume sérère-wolof du Sud |
-| **Fouta** | **Almamy** | vassal du Bourba, vallée du fleuve |
+| **Sine** | Bour Sine | royaume **sérère** du Sud |
+| **Saloum** | **Bour Saloum** | royaume du Sud, sur le fleuve Saloum |
 
-**Partie B.** Le Jolof était une **confédération** parce que les royaumes membres (Waalo, Cayor, Baol, Sine-Saloum, Fouta) gardaient leur **autonomie** : chacun avait son roi, son titre (Damel, Brak, Teigne), ses coutumes et gouvernait au quotidien. Ils reconnaissaient toutefois un **chef commun**, le **Bourba Jolof**, élu par la noblesse, qui recevait un **tribut** et pouvait lever une armée commune en cas de guerre. On compare souvent ce système à la **féodalité européenne** : un suzerain, des vassaux puissants — ce qui explique aussi la fragilité de l’édifice.
+**Partie B.** Le Jolof était une **confédération** parce que les royaumes membres (Waalo, Cayor, Baol, Sine, Saloum) gardaient leur **autonomie** : chacun avait son roi, son titre (Damel, Brak, Teigne), ses coutumes et gouvernait au quotidien. Ils reconnaissaient toutefois un **chef commun**, le **Bourba Jolof**, élu par la noblesse, qui recevait un **tribut** et pouvait lever une armée commune en cas de guerre. On compare souvent ce système à la **féodalité européenne** : un suzerain, des vassaux puissants — ce qui explique aussi la fragilité de l’édifice.
 
 **Partie C.** Vers **1549**, les royaumes du **Cayor** (Damel) et du **Baol** (Teigne), las des luttes de succession et des tributs, se révoltent contre le Bourba Jolof. Ils affrontent son armée lors de la **bataille de Danki** et remportent la victoire. La confédération **se disloque** : chaque royaume redevient pleinement indépendant, et le Jolof n’est plus qu’un royaume réduit. Conséquence majeure : divisés, les royaumes wolofs ne pourront plus s’unir face à la conquête européenne, qui s’achèvera au XIXe siècle.
 

@@ -46,3 +46,135 @@ Quelle phrase exprime un regret passé (type 3) ?
 - [ ] If it rains, the roads become flooded.
 
 > Le type 3 associe **past perfect (had + V3)** dans la condition et **would have + participe passé** dans la conséquence : *If Moussa had revised, he would have passed*. C’est le seul schéma qui exprime un regret sur un fait révolu.
+
+## Question
+
+Quelle est la structure du type 0 (vérité générale) ?
+
+- [x] If + présent, présent
+- [ ] If + présent, will + base verbale
+- [ ] If + prétérit, would + base verbale
+- [ ] If + past perfect, would have + participe passé
+
+> *If you heat water to 100 °C, it boils.*
+
+## Question
+
+Complétez : « If I ___ rich, I would build a school. »
+
+- [ ] am
+- [ ] will be
+- [x] were
+- [ ] had been
+
+> Type 2 (hypothèse irréelle au présent) : *if* + prétérit ; *were* à toutes les personnes.
+
+## Question
+
+Complétez : « If she had revised, she ___ the exam. »
+
+- [ ] will pass
+- [ ] would pass
+- [x] would have passed
+- [ ] passes
+
+> Type 3 : *if* + past perfect, *would have* + participe passé.
+
+## Question
+
+Quel type exprime une condition possible, réalisable dans le futur ?
+
+- [ ] Type 0
+- [x] Type 1
+- [ ] Type 2
+- [ ] Type 3
+
+> *If it rains, we will stay at home.*
+
+## Question
+
+Peut-on mettre *will* dans la subordonnée en *if* (type 1) ?
+
+- [ ] Oui, toujours.
+- [x] Non, on met le présent après *if*.
+- [ ] Oui, si le sujet est *I*.
+- [ ] Seulement à la forme négative.
+
+> On dit *If it rains*, et non *If it will rain*.
+
+## Question
+
+Que signifie « If I were you, I would apologise » ?
+
+- [ ] Si j'étais toi, je ne dirais rien.
+- [x] À ta place, je m'excuserais.
+- [ ] Tu t'es excusé.
+- [ ] Je m'excuse auprès de toi.
+
+> *If I were you* sert à donner un conseil.
+
+## Question
+
+Complétez : « If you ___ the button, the machine starts. »
+
+- [x] press
+- [ ] pressed
+- [ ] will press
+- [ ] had pressed
+
+> Type 0 : un fait toujours vrai, présent dans les deux propositions.
+
+## Question
+
+Complétez : « We will miss the train if we ___ hurry. »
+
+- [ ] won't
+- [x] don't
+- [ ] didn't
+- [ ] wouldn't
+
+> Type 1 négatif : *if* + présent (*don't hurry*).
+
+## Question
+
+Que remplace *unless* dans une phrase conditionnelle ?
+
+- [ ] if
+- [x] if … not
+- [ ] when
+- [ ] because
+
+> *Unless you work, you'll fail* = *If you don't work, you'll fail.*
+
+## Question
+
+Complétez : « If they had left earlier, they ___ late. »
+
+- [ ] won't be
+- [ ] wouldn't be
+- [x] wouldn't have been
+- [ ] aren't
+
+> Type 3 négatif : regret ou reproche sur le passé.
+
+## Question
+
+Quelle phrase est au type 2 ?
+
+- [ ] If you call me, I'll come.
+- [x] If I had a car, I would drive to Saint-Louis.
+- [ ] If you had called, I would have come.
+- [ ] If you heat ice, it melts.
+
+> *If* + prétérit, *would* + base verbale : situation imaginaire au présent.
+
+## Question
+
+La proposition en *if* peut-elle être placée après la principale ?
+
+- [ ] Non, jamais.
+- [x] Oui ; on ne met alors pas de virgule.
+- [ ] Oui, mais il faut supprimer *if*.
+- [ ] Seulement au type 3.
+
+> *I will come if you call me.* / *If you call me, I will come.*

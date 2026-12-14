@@ -34,9 +34,9 @@ $$
 Ex. : ampoule $60\ \mathrm{W}$ sous $220\ \mathrm{V}$ : $I = 60/220 = 0{,}27\ \mathrm{A}$. Chauffage $2000\ \mathrm{W}$ : $I \approx 9{,}1\ \mathrm{A}$ (câble de section adaptée).
 :::
 
-## Loi de Pouillet et effet Joule
+## Effet Joule et loi de Pouillet
 
-:::formule Loi de Pouillet
+:::formule Puissance dissipée par effet Joule
 $$
 \boxed{P = R I^{2} = \frac{U^{2}}{R} = UI}
 $$
@@ -46,6 +46,14 @@ $$
 | $P = RI^2$ | $R$ et $I$ connus (courant imposé) |
 | $P = U^2/R$ | $U$ et $R$ connus (tension imposée) |
 | $P = UI$ | $U$ et $I$ connus (mesures directes) |
+:::
+
+:::formule Loi de Pouillet
+$$
+\boxed{I = \frac{E - E'}{R + r + r'}}
+$$
+
+Dans un circuit **série** formé d’un générateur ($E$, $r$), d’un récepteur ($E'$, $r'$) et d’un conducteur ohmique $R$, l’intensité est la même partout. Sans récepteur ($E' = 0$) : $I = \dfrac{E}{R + r}$. Avec plusieurs dipôles : $I = \dfrac{\sum E - \sum E'}{\sum R}$.
 :::
 
 :::formule Chaleur dissipée sur un temps donné

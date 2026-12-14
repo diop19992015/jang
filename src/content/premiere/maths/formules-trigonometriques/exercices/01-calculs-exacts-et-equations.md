@@ -17,7 +17,7 @@ indices:
 
 ## Solution
 
-**1.** On décompose $15° = 45° - 30°$ et on applique la formule de cosinus (où le signe est l’inverse de celui de l’angle) :
+**1.** On décompose $15° = 45° - 30°$ et on applique la formule de cosinus (dans $\cos(\alpha \pm \beta)$, le signe du milieu est l’opposé de celui entre $\alpha$ et $\beta$) :
 $$
 \cos 15° = \cos 45°\cos 30° + \sin 45°\sin 30°
 = \frac{\sqrt{2}}{2}\cdot\frac{\sqrt{3}}{2} + \frac{\sqrt{2}}{2}\cdot\frac{1}{2}

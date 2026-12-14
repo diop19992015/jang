@@ -46,3 +46,135 @@ Que permet d’observer le microscope électronique que le microscope optique ne
 - [ ] La division du noyau
 
 > L’**appareil de Golgi** reçoit les protéines du réticulum endoplasmique, les transforme, les trie et les envoie soit vers la membrane (sécrétion), soit vers d’autres organites. Les mitochondries produisent l’ATP et les chloroplastes assurent la photosynthèse.
+
+## Question
+
+Quel est le rôle de la membrane plasmique ?
+
+- [ ] Produire l'ATP
+- [x] Délimiter la cellule et contrôler ses échanges avec le milieu
+- [ ] Contenir l'ADN
+- [ ] Faire la photosynthèse
+
+> Elle est sélectivement perméable.
+
+## Question
+
+Où se trouve l'information génétique d'une cellule eucaryote ?
+
+- [ ] Dans la membrane
+- [x] Principalement dans le noyau
+- [ ] Dans la vacuole
+- [ ] Dans la paroi
+
+> Les mitochondries et les chloroplastes contiennent aussi un peu d'ADN.
+
+## Question
+
+Quel organite fabrique les protéines ?
+
+- [ ] Le lysosome
+- [x] Le ribosome
+- [ ] La vacuole
+- [ ] Le centriole
+
+> Les ribosomes sont libres ou fixés au réticulum endoplasmique.
+
+## Question
+
+Quel organite réalise la photosynthèse ?
+
+- [ ] La mitochondrie
+- [x] Le chloroplaste
+- [ ] Le noyau
+- [ ] L'appareil de Golgi
+
+> Il contient la chlorophylle.
+
+## Question
+
+De quoi est faite la paroi d'une cellule végétale ?
+
+- [ ] De protéines
+- [x] De cellulose
+- [ ] De lipides
+- [ ] De peptidoglycane
+
+> Elle donne à la cellule une forme rigide.
+
+## Question
+
+Quel est le rôle des lysosomes ?
+
+- [ ] Fabriquer des lipides
+- [x] Digérer des substances à l'intérieur de la cellule
+- [ ] Stocker l'ADN
+- [ ] Produire de la chlorophylle
+
+> Ils contiennent des enzymes digestives.
+
+## Question
+
+Qu'est-ce que le nucléole ?
+
+- [ ] Un organite du cytoplasme
+- [x] Une zone du noyau où se forment les ribosomes
+- [ ] La membrane du noyau
+- [ ] Un chromosome
+
+> Il est bien visible au microscope dans le noyau.
+
+## Question
+
+Qu'est-ce qui distingue une cellule eucaryote d'une cellule procaryote ?
+
+- [ ] La présence de ribosomes
+- [x] La présence d'un vrai noyau entouré d'une enveloppe
+- [ ] La présence d'une membrane plasmique
+- [ ] La présence de cytoplasme
+
+> Les bactéries sont des procaryotes : leur ADN est libre dans le cytoplasme.
+
+## Question
+
+Que contient la grande vacuole d'une cellule végétale ?
+
+- [ ] De l'ADN
+- [x] Une solution d'eau, de sels, de sucres et de pigments
+- [ ] Des ribosomes
+- [ ] De l'air
+
+> Elle joue un rôle dans la turgescence de la cellule.
+
+## Question
+
+Quel est le rôle du réticulum endoplasmique rugueux ?
+
+- [ ] Réaliser la photosynthèse
+- [x] Synthétiser des protéines grâce aux ribosomes fixés sur sa membrane, puis les transporter
+- [ ] Digérer les bactéries
+- [ ] Produire l'ATP
+
+> Les protéines passent ensuite par l'appareil de Golgi.
+
+## Question
+
+Par où les substances passent-elles entre le noyau et le cytoplasme ?
+
+- [ ] Par la paroi
+- [x] Par les pores de l'enveloppe nucléaire
+- [ ] Par les lysosomes
+- [ ] Par les chloroplastes
+
+> L'ARN messager sort du noyau par ces pores.
+
+## Question
+
+Quel organite trouve-t-on dans une cellule animale mais pas dans une cellule végétale ?
+
+- [ ] La mitochondrie
+- [x] Le centriole
+- [ ] Le ribosome
+- [ ] L'appareil de Golgi
+
+> Les centrioles participent à la formation du fuseau de division.

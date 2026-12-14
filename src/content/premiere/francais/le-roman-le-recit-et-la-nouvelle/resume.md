@@ -23,7 +23,7 @@ objectifs:
 | Notion | Repère |
 | --- | --- |
 | Homodiégétique | le narrateur vit l’histoire (*je*) |
-| Hétérodiagétique | le narrateur est hors de l’histoire (*il*) |
+| Hétérodiégétique | le narrateur est hors de l’histoire (*il*) |
 | Point de vue limité | on suit **un seul** personnage |
 | Point de vue omniscient | le narrateur sait tout, pensées comprises |
 | Point de vue objectif | ni pensées ni commentaire (caméra) |
@@ -44,7 +44,7 @@ objectifs:
 ## Méthode express
 
 1. **Situer** le texte : auteur, œuvre, époque, courant, genre.
-2. **Repérer le narrateur** : *je* ou *il ?* homodiégétique ou hétérodiagétique ?
+2. **Repérer le narrateur** : *je* ou *il ?* homodiégétique ou hétérodiégétique ?
 3. **Déterminer la focalisation** : un seul personnage (limité) ou tous (omniscient) ou aucun (objectif) ?
 4. **Analyser le temps** : temps dominants (imparfait, passé simple), anachronies, rythme.
 5. **Identifier la forme du discours** : direct, indirect, indirect libre.

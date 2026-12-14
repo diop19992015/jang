@@ -46,3 +46,135 @@ Quel royaume nubien a hérité de la civilisation égyptienne et construit ses p
 - [ ] Le royaume d’Axoum
 
 > Koush s’est même emparé de l’Égypte au VIIIe siècle av. J.-C. (XXVe dynastie) et a bâti ses pyramides à Méroé : la continuité culturelle entre l’Égypte et l’Afrique noire est bien réelle.
+
+## Question
+
+Dans quel ouvrage de 1954 Cheikh Anta Diop défend-il l'origine africaine de la civilisation égyptienne ?
+
+- [ ] *L'Aventure ambiguë*
+- [x] *Nations nègres et culture*
+- [ ] *Les Soleils des indépendances*
+- [ ] *Une si longue lettre*
+
+> Ce livre a profondément marqué l'historiographie africaine.
+
+## Question
+
+Quelle université porte le nom de Cheikh Anta Diop ?
+
+- [ ] L'université Gaston-Berger de Saint-Louis
+- [x] L'université de Dakar
+- [ ] L'université de Ziguinchor
+- [ ] L'université de Thiès
+
+> L'UCAD porte son nom depuis 1987, après son décès en 1986.
+
+## Question
+
+Quel colloque de l'UNESCO, en 1974, a débattu du peuplement de l'Égypte ancienne ?
+
+- [ ] Le colloque de Bandung
+- [x] Le colloque du Caire
+- [ ] Le colloque de Berlin
+- [ ] Le colloque de Dakar
+
+> Cheikh Anta Diop et Théophile Obenga y ont présenté leurs arguments.
+
+## Question
+
+Quel historien congolais a collaboré avec Cheikh Anta Diop sur la parenté linguistique ?
+
+- [ ] Joseph Ki-Zerbo
+- [x] Théophile Obenga
+- [ ] Amadou Hampâté Bâ
+- [ ] Djibril Tamsir Niane
+
+> Il a comparé l'égyptien ancien à de nombreuses langues africaines.
+
+## Question
+
+Quel nom les anciens Égyptiens donnaient-ils à leur pays ?
+
+- [ ] Koush
+- [x] Kemet
+- [ ] Punt
+- [ ] Nubie
+
+> Kemet signifie « la (terre) noire » ; Cheikh Anta Diop y voyait une référence à ses habitants.
+
+## Question
+
+Quelle langue sénégalaise Cheikh Anta Diop a-t-il comparée à l'égyptien ancien ?
+
+- [ ] Le portugais
+- [x] Le wolof
+- [ ] L'anglais
+- [ ] L'arabe
+
+> Il y relevait des ressemblances de vocabulaire et de grammaire.
+
+## Question
+
+Quelle dynastie égyptienne est formée de pharaons venus du royaume de Koush ?
+
+- [ ] La Ire dynastie
+- [ ] La XVIIIe dynastie
+- [x] La XXVe dynastie
+- [ ] La dynastie des Ptolémées
+
+> Ces « pharaons noirs » régnent sur l'Égypte au VIIIe-VIIe siècle av. J.-C.
+
+## Question
+
+Où se trouve la source du Nil Bleu ?
+
+- [ ] Au Sénégal
+- [x] En Éthiopie (lac Tana)
+- [ ] En Égypte
+- [ ] Au Maroc
+
+> Le Nil Blanc vient de la région des Grands Lacs ; les deux se rejoignent à Khartoum.
+
+## Question
+
+Qui a déchiffré les hiéroglyphes en 1822 ?
+
+- [ ] Hérodote
+- [x] Jean-François Champollion
+- [ ] Cheikh Anta Diop
+- [ ] Napoléon
+
+> Il s'est appuyé sur la pierre de Rosette.
+
+## Question
+
+Quel site sénégalais, classé à l'UNESCO en 2006, témoigne d'un culte funéraire ancien ?
+
+- [ ] L'île de Gorée
+- [x] Les cercles mégalithiques de Sine Ngayène et Wanar
+- [ ] Le lac Rose
+- [ ] Le parc du Djoudj
+
+> Ces pierres dressées marquent des sépultures.
+
+## Question
+
+Quel historien grec du Ve siècle av. J.-C. a décrit les Égyptiens dans ses *Histoires* ?
+
+- [ ] Platon
+- [x] Hérodote
+- [ ] Homère
+- [ ] Aristote
+
+> Cheikh Anta Diop citait ses descriptions parmi ses arguments.
+
+## Question
+
+Quelle démarche est attendue pour étudier la parenté entre l'Égypte et le reste de l'Afrique ?
+
+- [ ] Affirmer sans preuve.
+- [x] Confronter des arguments géographiques, historiques, linguistiques et culturels appuyés sur des sources.
+- [ ] Ne retenir que les légendes.
+- [ ] Étudier uniquement l'architecture.
+
+> Un historien croise toujours plusieurs types de sources.

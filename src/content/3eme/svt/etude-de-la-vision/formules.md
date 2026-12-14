@@ -55,14 +55,14 @@ L'acuité mesure la **netteté** ; le périmètre mesure l'**étendue** du champ
 | Défaut | Position de l'image | Vision gênée | Cause | Correction |
 | --- | --- | --- | --- | --- |
 | Emmétropie (normal) | Sur la rétine | Aucune | Œil normal | Aucune |
-| Myopie | Devant la rétine | De loin | Œil trop long / réfraction forte | Verres **convergents** |
-| Hypermétropie | Derrière la rétine | De près | Œil trop court / réfraction faible | Verres **divergents** |
+| Myopie | Devant la rétine | De loin | Œil trop long / réfraction forte | Verres **divergents** |
+| Hypermétropie | Derrière la rétine | De près | Œil trop court / réfraction faible | Verres **convergents** |
 | Presbytie | Derrière (près) | Lecture (avec l'âge) | Cristallin peu souple | Verres convergents |
 | Astigmatisme | Image déformée | Toutes distances | Cornée irrégulière | Verres cylindriques |
 :::
 
 :::remarque Règle mnémotechnique
-Image **devant** la rétine → il faut **ramener** l'image en arrière → verre **convergent**. Image **derrière** → il faut la **repousser** en avant → verre **divergent**.
+Image **devant** la rétine (œil trop convergent) → il faut **repousser** l'image vers l'arrière → verre **divergent**. Image **derrière** la rétine (œil pas assez convergent) → il faut la **ramener** vers l'avant → verre **convergent**.
 :::
 
 ## Autres pathologies

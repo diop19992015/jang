@@ -35,4 +35,4 @@ Trois flèches forment un triangle : A) de Nantes vers la côte du Sénégal ; B
 
 3. La traite est triangulaire parce que le navire effectue un **cercle complet** : il part d’Europe chargé de marchandises d’échange, les troque contre des captifs sur la côte africaine, débarque ces captifs aux Amériques, puis repart vers l’Europe chargé de produits des plantations. Sans le **retour** (étape C), il n’y aurait pas de profit — d’où le schéma en triangle et non en ligne.
 
-4. Pour l’Afrique : le **dépeuplement** de plusieurs millions de personnes et la multiplication des **guerres de capturation** (avec instabilité politique). Pour l’Europe : l’**enrichissement des ports négriers** (Nantes, Liverpool, Bordeaux) et l’**accumulation de capital** qui alimente le développement industriel.
+4. Pour l’Afrique : le **dépeuplement** de plusieurs millions de personnes et la multiplication des **guerres de capture** (avec instabilité politique). Pour l’Europe : l’**enrichissement des ports négriers** (Nantes, Liverpool, Bordeaux) et l’**accumulation de capital** qui alimente le développement industriel.

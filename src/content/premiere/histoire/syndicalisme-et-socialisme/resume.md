@@ -34,11 +34,11 @@ demo: false
 | 1884 | syndicats **légalisés** en France |
 | 1895 | **CGT** |
 | 1905 | **SFIO** (Jaurès) |
-| 1936 | **40 heures** (accords de Matignon) |
+| 1936 | **40 heures** et congés payés (Front populaire) |
 :::
 
 :::formule Le Sénégal
-Associations et **confrèries** · mutuelles de paysans (arachide) · syndicats d’ouvriers et de fonctionnaires · **presse** des élites · grèves du XXe siècle → préparation de l’**indépendance (1960)**.
+Associations et **confréries** · mutuelles de paysans (arachide) · syndicats d’ouvriers et de fonctionnaires · **presse** des élites · grèves du XXe siècle → préparation de l’**indépendance (1960)**.
 :::
 
 ## Méthode express

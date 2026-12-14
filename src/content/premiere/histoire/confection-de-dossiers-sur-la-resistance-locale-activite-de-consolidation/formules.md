@@ -36,11 +36,11 @@ Une citation **sans guillemets** ni **sans source** = plagiat. Et une source doi
 ## Modèle de plan d’exposé
 
 :::formule Le plan à trois temps
-| Partie | Questions | Exemple : Aline Sitoé Diata |
+| Partie | Questions | Exemple : Aline Sitoé Diatta |
 | --- | --- | --- |
-| **1. Présenter** | qui ? où ? quand ? | épouse de Tiémoko, Casamance, 1903 |
-| **2. Expliquer** | pourquoi ? | refus du Cercle, réquisitions, traités |
-| **3. Analyser** | comment ? suites ? | prise d’armes, capture, figure nationale |
+| **1. Présenter** | qui ? où ? quand ? | jeune prêtresse de Kabrousse (Basse-Casamance), 1942-1943 |
+| **2. Expliquer** | pourquoi ? | réquisitions de riz et de bétail, culture imposée de l’arachide, guerre |
+| **3. Analyser** | comment ? suites ? | désobéissance non violente, arrestation (1943), mort à Tombouctou (1944), figure nationale |
 :::
 
 :::formule Les phrases de liaison

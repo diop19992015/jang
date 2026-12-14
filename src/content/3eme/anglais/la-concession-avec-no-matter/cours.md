@@ -44,7 +44,7 @@ Les deux structures (*no matter…* et *-ever*) traduisent la même idée : « p
 | **no matter what** | quoi que, quoi qu’il arrive | *No matter what you say, I will go.* (Quoi que tu dises, j’irai.) |
 | **no matter who** | qui que ce soit | *No matter who calls, I am busy.* (Qui que ce soit qui appelle, je suis occupé.) |
 | **no matter where** | où que | *No matter where you sit, you can see.* (Où que tu t’asses, tu peux voir.) |
-| **no matter when** | quand que | *No matter when you come, I will wait.* (Quand que tu viennes, j’attendrai.) |
+| **no matter when** | à quelque moment que, peu importe quand | *No matter when you come, I will wait.* (Quel que soit le moment où tu viendras, j’attendrai.) |
 | **no matter how** | comment que, quel que | *No matter how hard it is, I will try.* (Quelle que soit la difficulté, j’essayerai.) |
 | **no matter which** | lequel que, quel que | *No matter which book you choose, read it.* (Quel livre que tu choisisses, lis-le.) |
 :::
@@ -71,7 +71,7 @@ Le même mot interrogatif + **-ever** donne un mot de concession : *what → wha
 | *what* | **whatever** | quoi que, tout ce que |
 | *who* | **whoever** | qui que ce soit, quiconque |
 | *where* | **wherever** | où que, partout où |
-| *when* | **whenever** | chaque fois que, quand que |
+| *when* | **whenever** | chaque fois que, à quelque moment que |
 | *how* | **however** | cependant, quel que… |
 | *which* | **whichever** | quel que, lequel que |
 :::

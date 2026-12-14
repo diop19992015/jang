@@ -65,21 +65,21 @@ Le **bleu de bromothymol** est un **indicateur coloré** : il change de couleur 
 :::formule Les couleurs de l’essai
 | Couleur obtenue | Milieu | Interprétation |
 | --- | --- | --- |
-| **Rouge** | **acide** | $\mathrm{pH < 7}$ (environ $< 6{,}3$) |
-| **Bleu** | **neutre** | $\mathrm{pH \approx 7}$ (environ $6{,}5 \leq \mathrm{pH} \leq 7{,}5$) |
-| **Jaune** | **basique** | $\mathrm{pH > 7}$ (environ $> 7{,}6$) |
+| **Jaune** | **acide** | $\mathrm{pH < 7}$ (environ $< 6{,}0$) |
+| **Vert** | **neutre** | $\mathrm{pH \approx 7}$ (environ $6{,}0 \leq \mathrm{pH} \leq 7{,}6$) |
+| **Bleu** | **basique** | $\mathrm{pH > 7}$ (environ $> 7{,}6$) |
 
 | Étapes du test | Observations |
 | --- | --- |
 | 1. Prélever un peu de solution | ne jamais tremper la pipette dans deux produits |
 | 2. Ajouter 2-3 gouttes de BBT | agiter doucement |
-| 3. Comparer à la gamme de référence | rouge / bleu / jaune |
+| 3. Comparer à la gamme de référence | jaune / vert / bleu |
 :::
 
 :::methode Réaliser un essai au BBT
 1. **Prélever** une petite quantité de solution dans un tube propre.
 2. **Ajouter 2 ou 3 gouttes** de solution de bleu de bromothymol (jamais l’inverse).
-3. **Observer** la couleur : rouge → acide ; bleu → neutre ; jaune → basique.
+3. **Observer** la couleur : jaune → acide ; vert → neutre ; bleu → basique.
 4. **Comparer** systématiquement à une **gamme de référence** (témoin neutre) : la lumière et la concentration influencent la teinte.
 5. **Consigner** l’observation puis conclure (« le milieu est acide »).
 :::
@@ -92,8 +92,8 @@ Le **bleu de bromothymol** est un **indicateur coloré** : il change de couleur 
 :::
 
 :::erreur Les erreurs qui coûtent des points
-1. Inverser les couleurs : rouge = **acide**, jaune = **basique**, bleu = **neutre**.
-2. Annoncer « le BBT est rouge donc la solution est basique ».
+1. Inverser les couleurs : jaune = **acide**, bleu = **basique**, vert = **neutre**.
+2. Annoncer « le BBT est jaune donc la solution est basique ».
 3. Oublier le **prélèvement** : on teste toujours un échantillon, jamais le flacon entier.
 4. Conclure sans préciser la nature du milieu **et** la couleur observée.
 :::
@@ -107,9 +107,9 @@ Le **pH** est un **nombre** qui mesure l’acidité d’une solution aqueuse : p
 :::formule L’échelle du pH (0 à 14)
 | pH | Milieu | Couleur BBT | Exemples |
 | --- | --- | --- | --- |
-| $0$ à $6{,}3$ | **acide** | rouge | jus de citron $\approx 2$, vinaigre $\approx 3$, café $\approx 5$ |
-| $\approx 7$ ($6{,}5 \text{ – } 7{,}5$) | **neutre** | bleu | eau distillée $7$, eau du robinet $\approx 7$ |
-| $7{,}6$ à $14$ | **basique** | jaune | savon $\approx 9$, ammoniac $\approx 11$, soude $\approx 14$ |
+| $0$ à $6{,}3$ | **acide** | jaune | jus de citron $\approx 2$, vinaigre $\approx 3$, café $\approx 5$ |
+| $\approx 7$ ($6{,}5 \text{ – } 7{,}5$) | **neutre** | vert | eau distillée $7$, eau du robinet $\approx 7$ |
+| $7{,}6$ à $14$ | **basique** | bleu | savon $\approx 9$, ammoniac $\approx 11$, soude $\approx 14$ |
 
 $$
 \mathrm{pH} = -\log\!\left(\frac{[\mathrm{H_3O^+}]}{1\ \mathrm{mol \cdot L^{-1}}}\right)
@@ -136,7 +136,7 @@ On peut aussi mesurer l’acidité par le **pOH**, qui caractérise les ions $\m
 1. Inverser la logique : **pH faible = acide fort** (et non pH élevé).
 2. Oublier le **signe moins** : $\mathrm{pH} = -\log[\mathrm{H_3O^+}]$ ; avec $[\mathrm{H_3O^+}] = 10^{-2}$, on écrit $\mathrm{pH} = 2$ (et non $-2$).
 3. Confondre l’unité : le pH est **sans unité**, la concentration est en $\mathrm{mol \cdot L^{-1}}$.
-4. Placer un milieu basique à gauche de l’échelle (le jaune est à **droite**, pH $> 7$).
+4. Placer un milieu basique à gauche de l’échelle (le bleu est à **droite**, pH $> 7$).
 :::
 
 ## Le pH dans la vie courante
@@ -144,16 +144,16 @@ On peut aussi mesurer l’acidité par le **pOH**, qui caractérise les ions $\m
 :::formule Repères du pH autour de nous
 | Milieu | pH | Nature | Couleur BBT |
 | --- | --- | --- | --- |
-| Acide de l’estomac | $\approx 1{,}5$ | très acide | rouge |
-| Jus de citron | $\approx 2$ | acide | rouge |
-| Vinaigre | $\approx 3$ | acide | rouge |
-| Café, boisson gazeuse | $\approx 5$ | acide | rouge |
-| Eau du robinet (Dakar) | $\approx 7$ | neutre | bleu |
-| Sang humain | $\approx 7{,}4$ | presque neutre (légèrement basique) | bleu |
-| Eau de mer | $\approx 8{,}1$ | basique | jaune |
-| Savon | $\approx 9$ | basique | jaune |
-| Eau de Javel | $\approx 12$ | très basique | jaune |
-| Soude $\mathrm{NaOH}$ | $\approx 14$ | très basique | jaune |
+| Acide de l’estomac | $\approx 1{,}5$ | très acide | jaune |
+| Jus de citron | $\approx 2$ | acide | jaune |
+| Vinaigre | $\approx 3$ | acide | jaune |
+| Café, boisson gazeuse | $\approx 5$ | acide | jaune |
+| Eau du robinet (Dakar) | $\approx 7$ | neutre | vert |
+| Sang humain | $\approx 7{,}4$ | presque neutre (légèrement basique) | vert |
+| Eau de mer | $\approx 8{,}1$ | basique | bleu |
+| Savon | $\approx 9$ | basique | bleu |
+| Eau de Javel | $\approx 12$ | très basique | bleu |
+| Soude $\mathrm{NaOH}$ | $\approx 14$ | très basique | bleu |
 :::
 
 :::exemple Trois situations d’enquête
@@ -183,7 +183,7 @@ L’eau distillée a exactement $\mathrm{pH} = 7$ : elle sert de **référence**
 :::
 
 :::formule Plan type pour analyser un échantillon
-**Axe I — L’observation** : quelle couleur après l’essai au BBT (rouge / bleu / jaune) ?
+**Axe I — L’observation** : quelle couleur après l’essai au BBT (jaune / vert / bleu) ?
 **Axe II — Le chiffre** : quel pH ? ($< 7$ acide, $= 7$ neutre, $> 7$ basique) ; quelle $[\mathrm{H_3O^+}]$ ?
 **Axe III — La conclusion** : nature du milieu + preuve (couleur **et** pH) + application concrète (eau, alimentation, environnement).
 :::
@@ -191,14 +191,14 @@ L’eau distillée a exactement $\mathrm{pH} = 7$ : elle sert de **référence**
 :::formule Questions de contrôle
 1. Ai-je bien **prélevé** l’échantillon avant de verser le BBT ?
 2. Ai-je comparé à la **gamme de référence** ?
-3. Le pH est-il cohérent avec la couleur (rouge $< 7$, jaune $> 7$) ?
+3. Le pH est-il cohérent avec la couleur (jaune $< 7$, bleu $> 7$) ?
 4. J’ai-je donné l’**unité** pour $[\mathrm{H_3O^+}]$ ($\mathrm{mol \cdot L^{-1}}$) et rappelé que le pH est **sans unité** ?
 5. Ma conclusion cite-t-elle les **deux preuves** (couleur + pH) ?
 :::
 
 ## Ce qu’il faut retenir
 
-- **Acide** $\rightarrow$ libère $\mathrm{H_3O^+}$ (pH $< 7$, BBT **rouge**) ; **base** $\rightarrow$ libère $\mathrm{OH^-}$ (pH $> 7$, BBT **jaune**) ; **neutre** (pH $= 7$, BBT **bleu**).
+- **Acide** $\rightarrow$ libère $\mathrm{H_3O^+}$ (pH $< 7$, BBT **jaune**) ; **base** $\rightarrow$ libère $\mathrm{OH^-}$ (pH $> 7$, BBT **bleu**) ; **neutre** (pH $= 7$, BBT **vert**).
 - **Acide + base → sel neutre + eau** (neutralisation) : $\mathrm{HCl + NaOH \rightarrow NaCl + H_2O}$.
 - **Essai au BBT** : prélever, 2-3 gouttes, comparer à la gamme — l’indicateur **révèle** sans transformer.
 - **pH = $-\log[\mathrm{H_3O^+}]$** (sans unité) ; $[\mathrm{H_3O^+}] = 10^{-\mathrm{pH}}\ \mathrm{mol \cdot L^{-1}}$ ; $\mathrm{pH + pOH = 14}$ à $25\ °\mathrm{C}$.

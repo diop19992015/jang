@@ -17,7 +17,7 @@ prerequis:
 ---
 
 :::remarque Le texte de référence
-Au Sénégal, les relations de travail sont régies par le **Code du travail** (loi n° 97-17 du 1er décembre 1997), complété par les **conventions collectives** de chaque branche et par le contrat lui-même. Les litiges sont portés devant le **tribunal du travail**, après une tentative de conciliation devant l’**inspection du travail**.
+Au Sénégal, les relations de travail sont régies par le **Code du travail** (celui de 1997, loi n° 97-17, a été remplacé par un nouveau Code du travail adopté en 2026), complété par les **conventions collectives** de chaque branche et par le contrat lui-même. Les litiges sont portés devant le **tribunal du travail**, après une tentative de conciliation devant l’**inspection du travail**.
 :::
 
 ## La notion de contrat de travail

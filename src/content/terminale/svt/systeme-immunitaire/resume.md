@@ -35,7 +35,7 @@ $$
 :::
 
 :::formule Organisation des organes
-| Primaux (maturation) | Secondaires (rencontre avec l’antigène) |
+| Primaires (maturation) | Secondaires (rencontre avec l’antigène) |
 | --- | --- |
 | **Moelle osseuse** (LB + toutes les cellules) | **Ganglions** (filtre de la lymphe) |
 | **Thymus** (LT) | **Rate** (filtre du sang), muqueuses (amygdales, plaques de Peyer) |
@@ -43,7 +43,7 @@ $$
 
 :::formule Les cellules
 - **Phagocytes** (macrophages, neutrophiles) : dévorent les pathogènes, présentent l’antigène.
-- **Lymphocytes B** : sécrètent les **anticorps** (immunité **humorale**).
+- **Lymphocytes B** : devenus plasmocytes, sécrètent les **anticorps** (immunité **humorale**).
 - **LT auxiliaires (CD4)** : coordonnent la réponse.
 - **LT cytotoxiques (CD8)** : détruisent les cellules infectées (immunité **cellulaire**).
 - **Cellules NK** : tueuses naturelles des cellules anormales.

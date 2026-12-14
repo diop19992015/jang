@@ -161,6 +161,7 @@ export function SectionApparence() {
               { value: "petit", label: fr.reglages.petit },
               { value: "normal", label: fr.reglages.normal },
               { value: "grand", label: fr.reglages.grand },
+              { value: "tresGrand", label: fr.reglages.tresGrand },
             ]}
           />
         </div>
@@ -199,7 +200,7 @@ export function SectionApparence() {
             {fr.reglages.modeLegerAide}
           </p>
           {autoLite && (
-            <p className="mt-1 inline-flex items-center gap-1 text-[0.66rem] text-emerald-700 [[data-theme=sombre]_&]:text-emerald-300">
+            <p className="mt-1 inline-flex items-center gap-1 text-[0.66rem] text-[var(--ia-menthe-fort)]">
               <Check size={11} aria-hidden="true" />
               {fr.reglages.modeLegerDetecte}
             </p>
@@ -506,7 +507,7 @@ export function SettingsView() {
                 variant="quiet"
                 size="sm"
                 onClick={effacerTout}
-                className="text-red-300 hover:text-red-200"
+                className="text-[var(--ia-corail-fort)] hover:text-[var(--ia-corail)]"
               >
                 <Trash2 size={13} aria-hidden="true" />
                 {fr.reglages.effacerDonnees}

@@ -21,7 +21,7 @@ demo: false
 :::
 
 :::formule Les trois idées-clés
-- **Doute méthodique** (Parties I-II) : douter de tout pour trouver l’indubitable — le rêve, le malin génie.
+- **Doute méthodique** (Parties I-II et IV) : douter de tout pour trouver l’indubitable — les sens, les erreurs de raisonnement, le rêve.
 - **Cogito** (Partie IV) : « Je pense, donc je suis » — première certitude.
 - **Utilité** (Partie VI) : l’homme « maître et possesseur de la nature » — la science sert la vie.
 :::

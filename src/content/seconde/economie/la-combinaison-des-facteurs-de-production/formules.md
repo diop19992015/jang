@@ -112,14 +112,14 @@ L’entreprise choisit le facteur devenu **relativement moins cher** : c’est l
 
 ## Intensité capitalistique
 
-:::formule Coefficient de capital
+:::formule Intensité capitalistique
 $$
 k = \frac{K}{L} \quad (\text{FCFA par actif})
 $$
 | Combinaison | $k$ | Contexte type | Exemple sénégalais |
 | --- | --- | --- | --- |
-| Capitaliste intensive | élevé | capital abondant / travail cher | banque, industrie pétrolière |
-| Travail intensive | faible | travail abondant / capital rare | agriculture familiale, commerce de rue |
+| Intensive en capital | élevé | capital abondant / travail cher | banque, industrie pétrolière |
+| Intensive en travail | faible | travail abondant / capital rare | agriculture familiale, commerce de rue |
 :::
 
 :::erreur Erreurs fréquentes

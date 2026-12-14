@@ -155,7 +155,7 @@ On mesure le rapport entre l'élément **parent** restant et l'élément **fille
 - Le **socle précambrien** de l'est (Kédougou) a plus de **$600$ millions d'années** : c'est le plus ancien.
 - Les **ceintures vertes** et granites témoignent d'une chaîne de montagnes **pan-africaine** ($\approx 600$ Ma).
 - Le **bassin sédimentaire** sénégalais conserve des couches du **Crétacé** et du **Tertiaire** (craie, marnes, sables, **phosphates de Taïba**).
-- Les **falaises** (Falémés, murs de Dakar) exposent ces couches où l'on trouve des **fossiles** (rudistes, nummulites) permettant de les dater.
+- Les **falaises** (Popenguine, presqu'île de Dakar) exposent ces couches où l'on trouve des **fossiles** (foraminifères, nummulites, dents de requins) permettant de les dater.
 
 :::exemple Les phosphates de Taïba dans le temps
 Les phosphates se sont déposés au **Tertiaire** (Éocène, il y a environ $50$ millions d'années) dans une mer peu profonde qui recouvrait l'ouest du Sénégal. Leur datation repose à la fois sur la **superposition** (couches) et sur les **fossiles** (nummulites) contenus dans les couches voisines.

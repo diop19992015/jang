@@ -48,7 +48,7 @@ Les conquêtes arabes du VIIe siècle s’arrêtent au **Maghreb** : l’islam p
 | XIe s. | **Almoravides** (Ibn Yasin) : poussée au Sahara ; islamisation des cités marchandes |
 | XIIIe - XVe s. | Âge d’or des empires : Moussa du Mali (**1324**), Askia Mohammed, université de **Sankore** à Tombouctou |
 | XVIe - XIXe s. | Diffusion dans les royaumes (Cayor, Sine…) ; **confréries** : **Tijaniyya** (Ahmad al-Tijanī, 1737-1815) |
-| XIXe - XXe s. | Sénégal : **mouridisme** d’**Ahmadou Bamba** (1853-1927), **layènes**, **khadrisme** ; islam populaire et marabouts |
+| XIXe - XXe s. | Sénégal : **mouridisme** d’**Ahmadou Bamba** (1853-1927), **layènes**, **qadiriyya** ; islam populaire et marabouts |
 :::
 
 ### Les effets de l’islam
@@ -59,7 +59,7 @@ Les conquêtes arabes du VIIe siècle s’arrêtent au **Maghreb** : l’islam p
 - **Commerciaux** : monnaies d’or islamiques, caravanes, lettres de change.
 
 :::remarque Le cas sénégalais
-Au Sénégal, l’islam est arrivé **par les routes commerciales** et par les marabouts, jamais par la conquête. Il a cohabité avec les religions traditionnelles : les royaumes du Cayor et du Sine se sont **islamisés progressivement** (XVIIIe-XIXe s.), en gardant leurs coutumes. Les grandes confréries d’aujourd’hui — **tijanisme** (Ibrahim Niasse, Kaolack), **mouridisme** (Cheikh Ahmadou Bamba, Touba), **khadrisme**, **layènes** — descendent de cette diffusion pacifique et enracinée. C’est la raison de la **tolérance religieuse** sénégalaise : l’islam y est majoritaire sans être coercitif.
+Au Sénégal, l’islam est arrivé **par les routes commerciales** et par les marabouts, pacifiquement pour l’essentiel ; au XIXe siècle, des jihads (El Hadj Omar Tall, Maba Diakhou Bâ) l’ont aussi étendu par les armes. Il a cohabité avec les religions traditionnelles : les royaumes du Cayor et du Sine se sont **islamisés progressivement** (XVIIIe-XIXe s.), en gardant leurs coutumes. Les grandes confréries d’aujourd’hui — **tijanisme** (Ibrahim Niasse, Kaolack), **mouridisme** (Cheikh Ahmadou Bamba, Touba), **qadiriyya**, **layènes** — descendent de cette diffusion lente et enracinée. C’est la raison de la **tolérance religieuse** sénégalaise : l’islam y est majoritaire sans être coercitif.
 :::
 
 ## L’influence du christianisme
@@ -93,7 +93,7 @@ Minoritaire (environ 4 % de la population), le christianisme est **pleinement in
 | --- | --- |
 | 1957 | **Ghana** : première indépendance d’Afrique noire (**Nkrumah**) |
 | 1958 | Guinée de **Sékou Touré** refuse la Communauté française |
-| **1960** | « **Année de l’Afrique** » : 17 indépendances, dont le **Sénégal** (4 juin 1960, **Senghor**) et le **Mali** (22 septembre 1960) |
+| **1960** | « **Année de l’Afrique** » : 17 indépendances, dont le **Sénégal** (4 avril 1960, **Senghor**) et le **Mali** (22 septembre 1960) |
 | 1963 | Création de l’**OUA** à Addis-Abeba (unité, solidarité, règlement des différends) |
 | 1975 | Création de la **CEDEAO** (ouest-africains) |
 | 2002 | Union africaine (héritière de l’OUA) |
@@ -144,7 +144,7 @@ Face à la pénétration européenne, les réponses sont multiples : **Lat Dior*
 ## Ce qu’il faut retenir
 
 - L’Afrique noire a connu de **grands royaumes** avant la colonisation : **Ghana** (VIIe-XIIe s.), **Mali** (Soundiata, 1235 ; Moussa, 1324), **Songhaï** (Askia Mohammed, XVe-XVIe s.), Ashanti et royaumes wolofs.
-- L’**islam** s’est diffusé **par le commerce** : il a apporté l’écriture arabe, les universités (Tombouctou), le droit charia et les confréries ; au Sénégal : tijanisme, **mouridisme** (Bamba), khadrisme, layènes.
+- L’**islam** s’est diffusé **par le commerce** : il a apporté l’écriture arabe, les universités (Tombouctou), le droit charia et les confréries ; au Sénégal : tijanisme, **mouridisme** (Bamba), qadiriyya, layènes.
 - Le **christianisme** s’est implanté en Éthiopie (IVe s.), puis avec les Portugais (XVe-XVIe s.) et les missionnaires (XIXe s.) : écoles, hôpitaux, Églises africaines — et une influence sur l’acculturation coloniale.
-- La **décolonisation** (Ghana 1957, « année de l’Afrique » **1960**, Sénégal 4 juin 1960, OUA 1963) a créé des États-nations dans les frontières de Berlin, entre héritage religieux, négritude et défis du développement.
+- La **décolonisation** (Ghana 1957, « année de l’Afrique » **1960**, Sénégal 4 avril 1960, OUA 1963) a créé des États-nations dans les frontières de Berlin, entre héritage religieux, négritude et défis du développement.
 - À retenir : l’évolution de l’Afrique noire est une **superposition de strates** (traditions → islam → christianisme → colonisation → indépendances) et non une suite de ruptures.

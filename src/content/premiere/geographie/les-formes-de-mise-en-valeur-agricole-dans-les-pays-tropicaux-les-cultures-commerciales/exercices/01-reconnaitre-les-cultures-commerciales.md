@@ -47,7 +47,7 @@ Les produits commerciaux sont vendus sur le **marché mondial** : il faut les tr
 
 **4. Zone et lieux de commercialisation.**
 
-La zone arachidière correspond à l’arc des **Terres Neuves** : **Thiès, Diourbel, Louga, Kaolack et Fatick**, entre 400 et 800 mm de pluies. Les principaux marchés sont **Kaolack** et **Touba Toulde** ; le traitement se fait dans les huileries de **Dakar, Thiès et Kaolack**, et l’exportation depuis le **port de Dakar**.
+La zone arachidière correspond au **bassin arachidier** : **Thiès, Diourbel, Louga, Kaolack, Kaffrine et Fatick**, entre 400 et 800 mm de pluies. Les principaux marchés sont **Kaolack** et **Kaffrine** ; le traitement se fait dans les huileries de **Dakar** et de **Kaolack**, et l’exportation depuis le **port de Dakar**.
 
 :::remarque Vérification
 Ta réponse est complète si les **quatre cultures** sont correctement associées à leur produit, si la **proximité du port** est expliquée par les coûts de transport et la fragilité des produits, et si la zone sénégalaise est citée avec deux marchés.

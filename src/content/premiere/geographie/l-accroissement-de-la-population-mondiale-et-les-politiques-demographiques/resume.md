@@ -49,7 +49,7 @@ $$
 
 ## Méthode express
 
-1. **Calculer** : natalité − mortalité = accroissance (en ‰), puis ÷ 10 pour avoir le %.
+1. **Calculer** : natalité − mortalité = accroissement naturel (en ‰), puis ÷ 10 pour avoir le %.
 2. **Construire la courbe** : titre, axe X = années, axe Y = population, graduation régulière, points, courbe lisse.
 3. **Décrire** : tendance générale et étapes (lente, rapide, ralentissement).
 4. **Quantifier** : valeurs de début et de fin, facteur multiplicatif (× 8 entre 1800 et 2022).

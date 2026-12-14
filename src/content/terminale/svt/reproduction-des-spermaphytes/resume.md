@@ -32,7 +32,7 @@ Puis : **ovule → graine**, **ovaire → fruit**, pétales et étamines **chute
 :::
 
 :::formule La double fécondation
-- spermatozoïde + gamète femelle → **oïsperme** ($2n$) → **embryon**.
+- spermatozoïde + gamète femelle → **zygote** (œuf principal) ($2n$) → **embryon**.
 - spermatozoïde + 2 noyaux polaires → **albumen** ($3n$) → réserves.
 :::
 

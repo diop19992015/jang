@@ -60,7 +60,7 @@ Le véhicule traverse la frontière **plusieurs fois** avant d’être terminé 
 :::
 
 :::remarque Le Sénégal et l’intégration régionale
-- **CEDEAO** (1975) : marché commun de 15 États, libre circulation des personnes.
+- **CEDEAO** (1975) : marché commun de 12 États, libre circulation des personnes.
 - **UEMOA / UEMOA** : monnaie commune (franc CFA) pour 8 pays dont le Sénégal.
 - **UA** (2002) : projet de marché commun continental (ZLECAf).
 

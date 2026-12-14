@@ -21,7 +21,7 @@ indices:
 
 **Document 3 — Le Sénégal.**
 
-Le Sénégal repose sur une marge ouest-africaine : grès et phosphates du Crétacé (~70 Ma) affleurent dans la région de Thiès ; aucune activité volcanique ni séisme notable n’y est enregistré aujourd’hui.
+Le Sénégal repose sur une marge ouest-africaine : des phosphates de l’Éocène (~45 Ma), déposés sur des sédiments du Crétacé, sont exploités dans la région de Thiès ; aucune activité volcanique ni séisme notable n’y est enregistré aujourd’hui.
 
 **Questions.**
 
@@ -43,7 +43,7 @@ Quatre preuves : (1) l’**emboîtement** des côtes africaine et sud-américain
 
 **3. Le Sénégal et la tectonique (document 3).**
 
-Les grès et **phosphates du Crétacé** (~70 Ma) sont les dépôts du **bassin sénégalo-mauritanien**, créé lors de l’**ouverture de l’Atlantique** : la rupture du Gondwana a séparé l’Afrique de l’Amérique et ouvert une mer le long des côtes. Le document décrit donc une **marge passive** : une marge sédimentaire **sans frontière active** — ce qui explique l’absence de volcanisme et de séismes notables aujourd’hui.
+Les sédiments du Crétacé et les **phosphates de l’Éocène** (~45 Ma) sont des dépôts du **bassin sénégalo-mauritanien**, qui s’est développé avec l’**ouverture de l’Atlantique** : la rupture du Gondwana a séparé l’Afrique de l’Amérique et ouvert une mer le long des côtes. Le document décrit donc une **marge passive** : une marge sédimentaire **sans frontière active** — ce qui explique l’absence de volcanisme et de séismes notables aujourd’hui.
 
 **4. Moteur et vitesse.**
 

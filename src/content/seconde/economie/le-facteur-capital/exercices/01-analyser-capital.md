@@ -20,7 +20,7 @@ a) « Le capital est un rapport social de propriété des moyens de production. 
 b) « Le capital est rémunéré par l’intérêt. »
 c) « Le profit vient de la plus-value. »
 
-**3.** Une entreprise possède un capital de 150 millions FCFA et emploie 75 actifs. Calculer le coefficient de capital et interpréter.
+**3.** Une entreprise possède un capital de 150 millions FCFA et emploie 75 actifs. Calculer l’intensité capitalistique et interpréter.
 
 **4.** Cette entreprise produit pour 600 millions FCFA. Calculer sa productivité moyenne du capital (en FCFA produits par FCFA investi).
 
@@ -44,13 +44,13 @@ b) **Libérale** : les libéraux considèrent le capital comme un facteur rémun
 
 c) **Marxiste** : la plus-value (valeur créée − salaire) est, chez Marx, l’origine du profit.
 
-**3.** Coefficient de capital :
+**3.** Intensité capitalistique :
 
 $$
 k = \frac{K}{L} = \frac{150\,000\,000}{75} = \mathbf{2\,000\,000 \text{ FCFA par actif}}
 $$
 
-**Interprétation** : chaque actif dispose d’un capital de 2 millions de FCFA : l’entreprise est **moyennement capitaliste intensive** — l’équipement par travailleur est significatif (comparaison possible avec un concurrent ou un secteur pour juger).
+**Interprétation** : chaque actif dispose d’un capital de 2 millions de FCFA : l’entreprise est **moyennement intensive en capital** — l’équipement par travailleur est significatif (comparaison possible avec un concurrent ou un secteur pour juger).
 
 **4.** Productivité moyenne du capital :
 

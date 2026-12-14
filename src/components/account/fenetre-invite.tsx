@@ -27,8 +27,8 @@ function Colonne({
       className={cn(
         "rounded-xl border px-3 py-2.5",
         ton === "limite" && "border-line",
-        ton === "gratuit" && "border-[var(--border-accent)] bg-[var(--accent-soft)]",
-        ton === "premium" && "border-amber-400/50 bg-amber-400/10",
+        ton === "gratuit" && "bord-violet bg-[var(--ia-violet-soft)]",
+        ton === "premium" && "bord-jaune bg-[var(--ia-jaune-soft)]",
       )}
     >
       <p className="flex items-center gap-1.5 text-[0.8rem] font-semibold text-ink">
@@ -41,7 +41,7 @@ function Colonne({
             {ton === "limite" ? (
               <Minus size={12} className="mt-0.5 shrink-0 text-ink-muted" aria-hidden="true" />
             ) : (
-              <Check size={12} className="mt-0.5 shrink-0 text-emerald-600" aria-hidden="true" />
+              <Check size={12} className="mt-0.5 shrink-0 text-[var(--ia-menthe-fort)]" aria-hidden="true" />
             )}
             {ligne}
           </li>
@@ -81,13 +81,13 @@ export function FenetreInvite({
         <Colonne
           ton="gratuit"
           titre={t.inviteGratuit}
-          icone={<UserRound size={13} className="text-[var(--accent)]" aria-hidden="true" />}
+          icone={<UserRound size={13} className="text-[var(--ia-violet-fort)]" aria-hidden="true" />}
           lignes={[t.inviteTousChapitres, n(t.inviteIa, iaGratuit), t.inviteSauvegarde]}
         />
         <Colonne
           ton="premium"
           titre={t.invitePremium}
-          icone={<Crown size={13} className="text-amber-600" aria-hidden="true" />}
+          icone={<Crown size={13} className="text-[var(--ia-jaune-fort)]" aria-hidden="true" />}
           lignes={[t.inviteCent, t.inviteIllimite]}
         />
       </div>

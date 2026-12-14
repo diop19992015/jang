@@ -6,7 +6,7 @@
 | **Géologie** | science de la Terre : étude de sa composition, de sa structure, de son histoire |
 | **Minéral** | corps naturel, inorganique, solide, à composition chimique définie et structure cristalline |
 | **Roche** | assemblage naturel de minéraux ou de leurs produits d’altération |
-| **Fossil** | reste ou trace d’organisme antérieur conservé dans la roche sédimentaire |
+| **Fossile** | reste ou trace d’organisme antérieur conservé dans la roche sédimentaire |
 | **Affleurement** | portion de roche découverte à la surface du sol |
 | **Échantillon** | prélèvement de roche, numéroté et localisé |
 :::

@@ -46,3 +46,135 @@ Quelle est la meilleure protection contre un rayonnement $\gamma$ ?
 - [ ] Aucune protection n’est nécessaire
 
 > Les photons $\gamma$ sont très pénétrants : il faut un écran dense et épais (plomb, béton). Le papier arrête les $\alpha$ et quelques mm d’aluminium les $\beta$.
+
+## Question
+
+Combien de neutrons contient le noyau ${}^{235}_{92}\mathrm{U}$ ?
+
+- [ ] $92$
+- [x] $143$
+- [ ] $235$
+- [ ] $327$
+
+> $N = A - Z = 235 - 92$.
+
+## Question
+
+Que sont deux isotopes ?
+
+- [ ] Des noyaux de même nombre de masse et de numéros atomiques différents
+- [x] Des noyaux de même numéro atomique $Z$ mais de nombres de masse $A$ différents
+- [ ] Des noyaux identiques
+- [ ] Des électrons de même énergie
+
+> Exemple : l'uranium 235 et l'uranium 238.
+
+## Question
+
+Quelles grandeurs se conservent dans une réaction nucléaire (lois de Soddy) ?
+
+- [ ] La masse et le volume
+- [x] Le nombre de nucléons $A$ et le nombre de charge $Z$
+- [ ] Uniquement le nombre de neutrons
+- [ ] La température
+
+> Ces lois permettent d'identifier le noyau produit.
+
+## Question
+
+Quel noyau est produit par la désintégration $\alpha$ de ${}^{238}_{92}\mathrm{U}$ ?
+
+- [ ] ${}^{238}_{93}\mathrm{Np}$
+- [x] ${}^{234}_{90}\mathrm{Th}$
+- [ ] ${}^{234}_{92}\mathrm{U}$
+- [ ] ${}^{242}_{94}\mathrm{Pu}$
+
+> $A$ diminue de 4 et $Z$ de 2.
+
+## Question
+
+Que se passe-t-il dans le noyau lors d'une désintégration $\beta^-$ ?
+
+- [ ] Un proton se transforme en neutron
+- [x] Un neutron se transforme en proton, avec émission d'un électron
+- [ ] Le noyau perd deux protons et deux neutrons
+- [ ] Le noyau émet seulement un photon
+
+> $Z$ augmente de 1, $A$ ne change pas.
+
+## Question
+
+Quelle fraction d'un échantillon radioactif reste-t-il après trois demi-vies ?
+
+- [ ] $1/3$
+- [ ] $1/6$
+- [x] $1/8$
+- [ ] $1/9$
+
+> $N = N_0 / 2^3$.
+
+## Question
+
+L'iode 131 a une demi-vie de 8 jours. Quelle fraction reste-t-il au bout de 24 jours ?
+
+- [ ] La moitié
+- [ ] Le quart
+- [x] Le huitième
+- [ ] Rien
+
+> 24 jours correspondent à trois demi-vies.
+
+## Question
+
+Quel isotope sert à dater les restes d'êtres vivants de moins de 50 000 ans environ ?
+
+- [ ] L'uranium 238
+- [x] Le carbone 14, de demi-vie environ 5 730 ans
+- [ ] L'iode 131
+- [ ] Le cobalt 60
+
+> Après la mort, le carbone 14 n'est plus renouvelé.
+
+## Question
+
+Quelle est l'unité de l'activité d'une source radioactive ?
+
+- [ ] Le joule
+- [x] Le becquerel (une désintégration par seconde)
+- [ ] Le watt
+- [ ] Le volt
+
+> L'activité diminue avec le temps comme le nombre de noyaux.
+
+## Question
+
+Qu'est-ce que le défaut de masse d'un noyau ?
+
+- [ ] La masse des électrons
+- [x] La différence entre la somme des masses des nucléons séparés et la masse du noyau
+- [ ] La masse d'un proton
+- [ ] La masse perdue par évaporation
+
+> Il correspond à l'énergie de liaison $E = \Delta m\,c^2$.
+
+## Question
+
+Comment contrôle-t-on la réaction en chaîne dans un réacteur nucléaire ?
+
+- [ ] En ajoutant de l'uranium
+- [x] Avec des barres de contrôle (bore, cadmium) qui absorbent une partie des neutrons
+- [ ] En augmentant la température
+- [ ] En supprimant l'eau de refroidissement
+
+> Chaque fission ne doit déclencher en moyenne qu'une nouvelle fission.
+
+## Question
+
+Pourquoi la fusion nucléaire exige-t-elle des températures de plusieurs millions de degrés ?
+
+- [ ] Pour fondre les noyaux
+- [x] Pour que les noyaux, chargés positivement, aient assez d'énergie pour vaincre leur répulsion électrique
+- [ ] Pour produire des neutrons
+- [ ] Pour éviter les rayonnements
+
+> C'est le cas au cœur des étoiles comme le Soleil.

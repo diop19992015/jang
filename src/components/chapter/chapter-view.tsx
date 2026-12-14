@@ -23,7 +23,7 @@ import { PremiumLock } from "@/components/billing/premium-lock";
 import { ExerciseCard } from "@/components/chapter/exercise-card";
 import { QuizRunner } from "@/components/chapter/quiz-runner";
 import { DirectiveBlocks, estARetenir } from "@/components/markdown/directives";
-import { useAi } from "@/components/providers/ai-provider";
+import { useAiContexte } from "@/components/providers/ai-provider";
 import { useNotes } from "@/components/providers/notes-provider";
 import { useProgress } from "@/components/providers/progress-provider";
 import { useUi } from "@/components/providers/ui-provider";
@@ -59,7 +59,7 @@ export function ChapterView({
 }) {
   const { progress, touchChapitre, setStatut } = useProgress();
   const { notesForChapitre, createNote, setActiveId } = useNotes();
-  const { setContext } = useAi();
+  const { setContext } = useAiContexte();
   const { setAiOpen, setNotesOpen, toast } = useUi();
 
   const [selectedTab, setSelectedTab] = useState<{
@@ -121,7 +121,6 @@ export function ChapterView({
     /** Libellé court pour le téléphone, où les cinq onglets doivent tenir sur une ligne. */
     short?: string;
     icon: typeof BookOpen;
-    count?: number;
     disabled?: boolean;
   }[] = [
     { id: "resume", label: fr.chapitre.resume, icon: FileText, disabled: !chapitre.hasResume },
@@ -131,14 +130,12 @@ export function ChapterView({
       id: "exercices",
       label: fr.chapitre.exercices,
       icon: ListChecks,
-      count: chapitre.exercices.length,
       disabled: chapitre.exercices.length === 0,
     },
     {
       id: "quiz",
       label: fr.chapitre.quiz,
       icon: Sparkles,
-      count: chapitre.quiz.length,
       disabled: chapitre.quiz.length === 0,
     },
   ];
@@ -188,7 +185,7 @@ export function ChapterView({
         />
         <header>
           <Badge tone="accent">{fr.matieres[chapitre.matiere]}</Badge>
-          <h1 className="mt-2 font-display text-[clamp(1.55rem,1.15rem+2vw,2.35rem)] font-semibold leading-[1.12] text-ink">
+          <h1 className="mt-2 font-display text-[clamp(1.55rem,1.15rem+2vw,2.35rem)] font-black leading-[1.06] tracking-[-0.02em] text-ink">
             {chapitre.titre}
           </h1>
         </header>
@@ -219,7 +216,7 @@ export function ChapterView({
                 <Badge tone="warning">{fr.matiere.enPreparation}</Badge>
               )}
             </div>
-            <h1 className="mt-2 font-display text-[clamp(1.55rem,1.15rem+2vw,2.35rem)] font-semibold leading-[1.12] text-ink">
+            <h1 className="mt-2 font-display text-[clamp(1.55rem,1.15rem+2vw,2.35rem)] font-black leading-[1.06] tracking-[-0.02em] text-ink">
               {chapitre.titre}
             </h1>
             {chapitre.accroche && (
@@ -231,7 +228,7 @@ export function ChapterView({
             <button
               type="button"
               onClick={demanderIa}
-              className="inline-flex items-center gap-1.5 rounded-full bg-[var(--accent-strong)] px-3.5 py-2 text-[0.78rem] font-semibold text-[var(--accent-contrast)] transition-transform hover:-translate-y-0.5"
+              className="inline-flex items-center gap-1.5 rounded-full border border-[var(--border-accent)] bg-[var(--accent-strong)] px-3.5 py-2 text-[0.78rem] font-bold text-[var(--accent-contrast)] shadow-[var(--shadow-sm)] transition-transform hover:-translate-y-0.5"
             >
               <Sparkles size={13} aria-hidden="true" />
               {fr.chapitre.demanderIa}
@@ -249,14 +246,6 @@ export function ChapterView({
           <span className="inline-flex items-center gap-1">
             <Clock size={12} aria-hidden="true" />
             {fr.chapitre.duree} : {fr.chapitre.minutes.replace("{n}", String(chapitre.duree))}
-          </span>
-          <span className="inline-flex items-center gap-1">
-            <ListChecks size={12} aria-hidden="true" />
-            {chapitre.exercices.length} {fr.commun.exercices}
-          </span>
-          <span className="inline-flex items-center gap-1">
-            <Sparkles size={12} aria-hidden="true" />
-            {chapitre.quiz.length} {fr.commun.questions}
           </span>
           {chapitre.objectifs.length > 0 && (
             <span className="inline-flex items-center gap-1">
@@ -302,7 +291,7 @@ export function ChapterView({
                 className={cn(
                   "min-h-10 rounded-full border px-3 py-1 text-[0.68rem] transition-colors sm:min-h-0 sm:px-2.5",
                   statut === option
-                    ? "border-[var(--border-accent)] bg-[var(--accent-soft)] text-[var(--accent)]"
+                    ? "border-transparent bg-[var(--accent)] text-[var(--accent-contrast)] shadow-[var(--shadow-sm)]"
                     : "border-line text-ink-muted hover:text-ink",
                 )}
               >
@@ -338,21 +327,12 @@ export function ChapterView({
                 className={cn(
                   "flex min-h-12 min-w-0 flex-col items-center justify-center gap-0.5 rounded-xl px-0.5 py-1.5 text-center text-[0.7rem] font-medium leading-tight transition-colors sm:inline-flex sm:min-h-0 sm:flex-row sm:gap-1.5 sm:px-3 sm:text-[0.78rem]",
                   actif
-                    ? "bg-[var(--accent-soft)] text-[var(--accent)]"
+                    ? "bg-[var(--accent)] text-[var(--accent-contrast)] shadow-[var(--shadow-sm)]"
                     : "text-ink-muted hover:bg-[var(--surface)] hover:text-ink",
                   item.disabled && "cursor-not-allowed opacity-40",
                 )}
               >
-                {/* Téléphone : le nombre est une pastille sur l'icône, pour
-                    laisser toute la largeur au libellé (jamais tronqué). */}
-                <span className="relative inline-flex">
-                  <Icon size={13} aria-hidden="true" />
-                  {typeof item.count === "number" && item.count > 0 && (
-                    <span className="absolute -top-1.5 left-3 rounded-full bg-[var(--surface-hover)] px-1 text-[0.58rem] leading-tight tabular-nums sm:hidden">
-                      {item.count}
-                    </span>
-                  )}
-                </span>
+                <Icon size={13} aria-hidden="true" />
                 <span className="flex max-w-full items-center gap-1">
                   {item.short ? (
                     <>
@@ -361,11 +341,6 @@ export function ChapterView({
                     </>
                   ) : (
                     item.label
-                  )}
-                  {typeof item.count === "number" && item.count > 0 && (
-                    <span className="hidden rounded-full bg-[var(--surface-hover)] px-1.5 text-[0.62rem] tabular-nums sm:inline">
-                      {item.count}
-                    </span>
                   )}
                 </span>
               </button>
@@ -386,7 +361,7 @@ export function ChapterView({
                 className={cn(
                   "inline-flex min-h-10 shrink-0 items-center gap-1 rounded-full border px-3 py-1 text-[0.68rem] whitespace-nowrap transition-colors sm:min-h-0 sm:px-2",
                   activeSection === section.id
-                    ? "border-[var(--border-accent)] bg-[var(--accent-soft)] text-[var(--accent)]"
+                    ? "border-transparent bg-[var(--accent)] text-[var(--accent-contrast)]"
                     : "border-line text-ink-muted hover:text-ink",
                 )}
               >

@@ -57,8 +57,8 @@ Elle est constituée de deux **demi-piles** reliées par un **pont salin**.
 :::formule Les deux demi-piles
 | Demi-pile | Électrode | Réaction | Remarque |
 | --- | --- | --- | --- |
-| Zinc | lame de $\mathrm{Zn}$ (anode, $−$) | $\mathrm{Zn \rightarrow Zn^{2+} + 2\\ e^-}$ | oxydation, le Zn se dissout |
-| Cuivre | lame de $\mathrm{Cu}$ (cathode, $+$) | $\mathrm{Cu^{2+} + 2\\ e^- \rightarrow Cu}$ | réduction, dépôt de Cu |
+| Zinc | lame de $\mathrm{Zn}$ (anode, $−$) | $\mathrm{Zn \rightarrow Zn^{2+} + 2\ e^-}$ | oxydation, le Zn se dissout |
+| Cuivre | lame de $\mathrm{Cu}$ (cathode, $+$) | $\mathrm{Cu^{2+} + 2\ e^- \rightarrow Cu}$ | réduction, dépôt de Cu |
 :::
 
 :::methode Décrire la pile Daniell en 4 phrases

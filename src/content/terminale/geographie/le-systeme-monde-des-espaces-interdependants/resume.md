@@ -45,7 +45,7 @@ objectifs:
 :::
 
 :::formule Les organisations
-**ONU** (paix) · **OMC** (commerce) · **FMI** (finance) · **Banque mondiale** (développement) · **UA** (Afrique) · **CEDEAO** (marché commun ouest-africain, 15 États) · **UE** (marché intérieur).
+**ONU** (paix) · **OMC** (commerce) · **FMI** (finance) · **Banque mondiale** (développement) · **UA** (Afrique) · **CEDEAO** (marché commun ouest-africain, 12 États) · **UE** (marché intérieur).
 :::
 
 ## Méthode express

@@ -31,12 +31,12 @@
 :::formule Les minerais du Sénégal
 | Ressource | Nature de la roche | Gisement | Usage |
 | --- | --- | --- | --- |
-| **Phosphates** | sédimentaire marine | **Taïba**, Matam, Mekambo | **engrais** (mil, arachide), export |
+| **Phosphates** | sédimentaire marine | **Taïba**, Matam, Thiès (Lam-Lam) | **engrais** (mil, arachide), export |
 | **Or** | veines dans les roches anciennes | **Kédougou** (Sabodala, Bantako) | monnaie, devises |
-| **Sables noirs** | sédimentaire bitumineux | **Tidjikja** (Adrar) | énergie (prospection) |
+| **Sables noirs** | sédimentaire (zircon, ilménite) | **Grande Côte** (Diogo) | exportation |
 | **Fer** | magmatique / métamorphique | Falémé (sud-est) | métallurgie |
-| **Sel** | évaporite | **Palmarin**, bordj | saliculture, alimentation |
-| **Granit / grès** | magmatique / sédimentaire | Fouta, Casamance | **bâtiment** |
+| **Sel** | évaporite | **Kaolack**, lac Rose, Palmarin | saliculture, alimentation |
+| **Granit / grès** | magmatique / sédimentaire | Kédougou, Casamance | **bâtiment** |
 :::
 
 :::formule Le littoral et les matériaux

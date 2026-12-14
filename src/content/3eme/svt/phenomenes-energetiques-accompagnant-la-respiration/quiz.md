@@ -42,7 +42,139 @@ Que se passe-t-il quand une cellule manque d'oxygène pendant un effort intense 
 
 - [ ] La respiration cellulaire s'arrête définitivement
 - [ ] La cellule produit plus de dioxyde de carbone qu'à l'accoutumée
-- [x] La cellule bascule sur la fermentation, qui produit de l'acide lactate
+- [x] La cellule bascule sur la fermentation, qui produit de l'acide lactique
 - [ ] Le glucose se transforme directement en ATP sans aucune réaction
 
-> Sans oxygène suffisant, la cellule utilise la **fermentation** : elle libère beaucoup moins d'ATP et produit de l'**acide lactate**, à l'origine de la brûlure musculaire pendant l'effort.
+> Sans oxygène suffisant, la cellule utilise la **fermentation** : elle libère beaucoup moins d'ATP et produit de l'**acide lactique**, à l'origine de la brûlure musculaire pendant l'effort.
+
+## Question
+
+Dans l'équation de la respiration cellulaire, combien de molécules de dioxygène sont consommées par molécule de glucose ?
+
+- [ ] $1$
+- [ ] $12$
+- [x] $6$
+- [ ] $3$
+
+> $\text{C}_6\text{H}_{12}\text{O}_6 + 6\,\text{O}_2 \longrightarrow 6\,\text{CO}_2 + 6\,\text{H}_2\text{O}$ + énergie.
+
+## Question
+
+Quelle est la différence entre respiration pulmonaire et respiration cellulaire ?
+
+- [x] La pulmonaire renouvelle l'air des poumons ; la cellulaire dégrade le glucose dans les cellules.
+- [ ] Ce sont deux noms du même phénomène.
+- [ ] La cellulaire se fait dans les alvéoles.
+- [ ] La pulmonaire produit l'ATP.
+
+> La respiration pulmonaire (ventilation et échanges gazeux) apporte l'$\text{O}_2$ ; la respiration cellulaire l'utilise pour produire de l'énergie.
+
+## Question
+
+Quel est le rôle de l'ATP ?
+
+- [ ] C'est un déchet de la respiration.
+- [x] Stocker l'énergie libérée et la restituer quand la cellule en a besoin.
+- [ ] Transporter le dioxygène dans le sang.
+- [ ] Digérer le glucose.
+
+> L'ATP est la « monnaie énergétique » de la cellule : elle se forme avec l'énergie libérée et se dégrade pour la fournir.
+
+## Question
+
+Que se passe-t-il quand la cellule utilise l'énergie de l'ATP ?
+
+- [ ] L'ATP se transforme en glucose.
+- [ ] L'ATP produit du dioxygène.
+- [x] L'ATP se transforme en ADP en libérant de l'énergie.
+- [ ] L'ATP disparaît sans rien libérer.
+
+> $\text{ATP} \to \text{ADP} + \text{énergie}$ : cette énergie sert à la contraction musculaire, aux synthèses…
+
+## Question
+
+Quelle énergie libère environ la respiration d'une mole de glucose ($180$ g) ?
+
+- [ ] $28$ kJ
+- [x] $2\,870$ kJ
+- [ ] $180$ kJ
+- [ ] $38$ kJ
+
+> La dégradation complète d'une mole de glucose libère environ $2\,870$ kJ.
+
+## Question
+
+Combien de moles d'ATP produit environ la respiration d'une mole de glucose ?
+
+- [ ] $2$
+- [ ] $6$
+- [x] $38$
+- [ ] $180$
+
+> La respiration produit environ $38$ ATP par glucose, beaucoup plus que la fermentation ($2$ ATP).
+
+## Question
+
+Comment l'énergie du glucose est-elle libérée pendant la respiration cellulaire ?
+
+- [x] Progressivement, par une série de réactions.
+- [ ] D'un seul coup, comme une explosion.
+- [ ] Uniquement la nuit.
+- [ ] Sans aucune réaction chimique.
+
+> L'énergie est libérée par étapes, ce qui permet à la cellule d'en capter une partie sous forme d'ATP.
+
+## Question
+
+Quels sont les réactifs de la respiration cellulaire ?
+
+- [ ] Le dioxyde de carbone et l'eau.
+- [ ] L'ATP et l'ADP.
+- [x] Le glucose et le dioxygène.
+- [ ] L'urée et l'eau.
+
+> Le glucose et le dioxygène sont consommés ; le $\text{CO}_2$ et l'eau sont produits.
+
+## Question
+
+Sous quelle forme une partie de l'énergie de la respiration est-elle perdue ?
+
+- [ ] Sous forme de lumière.
+- [x] Sous forme de chaleur, qui maintient la température du corps.
+- [ ] Sous forme de son.
+- [ ] Sous forme de glucose.
+
+> Une grande partie de l'énergie libérée se dissipe en chaleur : c'est elle qui maintient notre corps à environ $37\,°\text{C}$.
+
+## Question
+
+Quelle est la masse d'une mole de glucose $\text{C}_6\text{H}_{12}\text{O}_6$ ?
+
+- [ ] $24$ g
+- [ ] $96$ g
+- [x] $180$ g
+- [ ] $342$ g
+
+> $6 \times 12 + 12 \times 1 + 6 \times 16 = 72 + 12 + 96 = 180$ g/mol.
+
+## Question
+
+Pourquoi la fréquence respiratoire augmente-t-elle pendant un effort ?
+
+- [ ] Parce que les muscles produisent du dioxygène.
+- [x] Parce que les muscles consomment plus d'énergie, donc plus de dioxygène et de glucose.
+- [ ] Parce que le sang devient plus froid.
+- [ ] Parce que le cœur s'arrête.
+
+> L'effort augmente les besoins en énergie : il faut apporter plus d'$\text{O}_2$ et éliminer plus de $\text{CO}_2$.
+
+## Question
+
+Pourquoi appelle-t-on les mitochondries les « centrales énergétiques » de la cellule ?
+
+- [ ] Parce qu'elles fabriquent le glucose.
+- [ ] Parce qu'elles stockent l'urine.
+- [x] Parce que la respiration cellulaire s'y déroule et y produit la plus grande partie de l'ATP.
+- [ ] Parce qu'elles produisent de l'électricité.
+
+> La dégradation complète du glucose en présence d'oxygène se fait surtout dans les mitochondries.

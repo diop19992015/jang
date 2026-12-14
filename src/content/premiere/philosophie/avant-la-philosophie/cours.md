@@ -34,7 +34,7 @@ Le mythe répond à d’autres questions que la science : **d’où venons-nous 
 :::
 
 :::exemple Les sagesses anciennes
-- **Égypte** : les *Enseignements* de Ptahhotep (IIIᵉ av. J.-C.) : sagesse du juste juge, de la mesure, de la parole vraie — Cheikh Anta Diop y voit une source africaine de la réflexion.
+- **Égypte** : les *Enseignements* de Ptahhotep (IIIᵉ millénaire av. J.-C.) : sagesse du juste juge, de la mesure, de la parole vraie — Cheikh Anta Diop y voit une source africaine de la réflexion.
 - **Proche-Orient** : la *Bible*, les *Proverbes* (« la crainte de l’Éternel est le commencement de la sagesse »), le *Livres de Job* : la souffrance du juste qui **questionne** Dieu.
 - **Grèce archaïque** : les *Maximes* de la pythie de Delphes (« connais-toi toi-même »), Hésiode (*Les Travaux et les Jours*).
 - **Afrique orale** : proverbes wolofs, peuls, serers — la goutte d’eau creuse la pierre ; le conseil des anciens.

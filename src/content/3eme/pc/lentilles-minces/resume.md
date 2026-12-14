@@ -19,7 +19,7 @@ objectifs:
 :::
 
 :::formule Foyers et vergence
-- $F$ : foyer image, $F'$ : foyer objet, $OF = OF' = f$.
+- $F$ : foyer objet, $F'$ : foyer image, $OF = OF' = f$.
 - $$
   V = \frac{1}{f} \quad (f \text{ en m, } V \text{ en dioptries})
   $$
@@ -37,7 +37,7 @@ Signes : $OA > 0$ (objet réel) ; $OA' > 0$ (image réelle, derrière) ; $OA' < 
 :::formule Images d'une lentille convergente
 | Objet | Image | Nature | Taille |
 | --- | --- | --- | --- |
-| Au-delà de $2F$ | entre $F$ et $O$ | réelle, renversée | réduite |
+| Au-delà de $2F$ | entre $F'$ et $2F'$ | réelle, renversée | réduite |
 | Entre $F$ et $2F$ | au-delà de $2F'$ | réelle, renversée | agrandie |
 | Entre $O$ et $F$ | même côté | virtuelle, droite | agrandie (loupe) |
 
@@ -45,7 +45,7 @@ Divergente : **toujours** virtuelle, droite, réduite.
 :::
 
 :::formule Les trois rayons
-1. Parallèle à l'axe → passe par $F$ (ou semble en venir).
+1. Parallèle à l'axe → passe par $F'$ (ou semble en venir).
 2. Passe par $F$ → sort parallèle à l'axe.
 3. Passe par $O$ → sans dévier.
 :::
@@ -80,7 +80,7 @@ L'œil forme sur la rétine une image réelle, renversée et réduite.
 
 - **Lentille mince** : élément optique transparent dont on néglige l'épaisseur.
 - **Centre optique O** : milieu de la lentille, sur l'axe optique.
-- **Foyer image F** : image du point à l'infini ; **foyer objet F'** : son symétrique par rapport à O.
+- **Foyer image F'** : image d'un point à l'infini sur l'axe ; **foyer objet F** : son symétrique par rapport à O.
 - **Distance focale f** : distance $OF$, en mètres.
 - **Vergence V** : $1/f$, en dioptries (D).
 - **Image réelle** : formée par les rayons eux-mêmes, recevable sur un écran, renversée.

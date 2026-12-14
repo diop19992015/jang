@@ -58,7 +58,7 @@ L’Allemagne et les États-Unis dépassent le Royaume-Uni : le centre du monde 
 2. Oublier la date **1870** (début) ou **1914** (fin) de la deuxième révolution industrielle.
 3. Citer « l’électricité » comme industrie au lieu d’énergie (l’énergie fournit la force, l’industrie fabrique les produits).
 4. Attribuer l’automobile à Ford : c’est **Benz** qui construit la première (1885) ; Ford la rend abordable (chaîne de montage, 1913).
-5. Écrire « Canal de Panama 1869 » : c’est **Suez 1869**, Panama **1915**.
+5. Écrire « Canal de Panama 1869 » : c’est **Suez 1869**, Panama **1914**.
 :::
 
 ## Vocabulaire

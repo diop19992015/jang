@@ -54,7 +54,7 @@ $$
 
 - **Réseau cubique** : chaque ion entouré de 6 ions de signe opposé (6-6).
 - **Pas de molécules** : $\mathrm{NaCl}$ = formule **empirique** (rapport 1 : 1).
-- Cristal **neutre**, point de fusion **élevé** ($978°\mathrm{C}$), conduction : **nulle à froid**, **oui si fondu ou dissous** (ions mobiles).
+- Cristal **neutre**, point de fusion **élevé** ($801°\mathrm{C}$), conduction : **nulle à froid**, **oui si fondu ou dissous** (ions mobiles).
 :::
 
 ## Méthode express

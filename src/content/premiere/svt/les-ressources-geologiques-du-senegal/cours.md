@@ -72,15 +72,15 @@ Les matières organiques accumulées au fond des mers anciennes, enfouies sous d
 :::formule Ce qui entre dans les murs
 | Matériau | Origine géologique | Utilisation |
 | --- | --- | --- |
-| **Calcaire** | sédimentaire (presqu’île de Dakar, Thiès) | ciment, chaux |
+| **Calcaire** | sédimentaire (Rufisque–Bargny, Bandia, Pout) | ciment, chaux |
 | **Sable** | sédiments marins et fluviatiles (littoral, Niayes, Falémé) | béton, maçonnerie |
-| **Granite et gneiss** | roches cristallines de l’est (Dakar–Bambilor, Sine-Saloum ?) | ballast, moellons, granulats |
+| **Basalte** | roche volcanique (Dakar, carrières de Diack) | ballast, granulats, routes |
 | **Argiles** | sédiments fins | briques, tuiles, céramique |
-| **Laterite** | altération des roches en climat chaud | briques compressées, remblais |
+| **Latérite** | altération des roches en climat chaud | briques compressées, remblais |
 :::
 
 :::remarque Les carrières de la presqu’île
-La falaise de la presqu’île de Dakar fournit **calcaire et sable** depuis longtemps. Une exploitation durable exige une **réhabilitation** des carrières (remblaiement, reboisement) pour éviter érosion et dégradation des paysages.
+La région de Dakar et de Thiès (Rufisque, Bargny, Bandia, Pout) fournit **calcaire et sable** depuis longtemps. Une exploitation durable exige une **réhabilitation** des carrières (remblaiement, reboisement) pour éviter érosion et dégradation des paysages.
 :::
 
 ## 4. Les minerais
@@ -88,8 +88,8 @@ La falaise de la presqu’île de Dakar fournit **calcaire et sable** depuis lon
 :::formule Le patrimoine minier sénégalais
 | Minerais | Gisement emblématique | Utilisation |
 | --- | --- | --- |
-| **Phosphates** | **Taïba, Lam-Lhim, Matam** (bassin sénégalo-mauritanien) | engrais agricoles, exportation |
-| **Or** | région de Kédougou–Saraya (Niokolo-Koba) | bijouterie, réserve monétaire |
+| **Phosphates** | **Taïba, Lam-Lam, Matam** (bassin sénégalo-mauritanien) | engrais agricoles, exportation |
+| **Or** | région de Kédougou–Saraya (Sabodala, Mako) | bijouterie, réserve monétaire |
 | **Fer (hématite)** | Namadioune, Saldé (basse vallée du Sénégal) | sidérurgie |
 | **Manganèse** | Djbel Mabo | acier, batteries |
 | **Kaolin, grenat, zircon, rutile** | sables et terres rouges | céramique, industrie |
@@ -123,6 +123,6 @@ Les phosphates constituent la **première source de revenus miniers** du pays : 
 - Les ressources géologiques se classent en **renouvelables** (eau, sable) et **non renouvelables** (pétrole, phosphates, minerais).
 - **Eau** : fleuves, lac de Guiers, Niayes et **nappes** du bassin sénégalo-mauritanien ; salinité = problème majeur du littoral.
 - **Énergie fossile** : pétrole et gaz offshore du bassin sénégalo-mauritanien (Sangomar).
-- **Matériaux** : calcaire (ciment), sable (béton), granit (granulats), argiles (briques), latérite.
+- **Matériaux** : calcaire (ciment), sable (béton), basalte et calcaire (granulats), argiles (briques), latérite.
 - **Minerais** : phosphates de **Taïba** (premier produit minier), or (Kédougou), fer, manganèse, kaolin.
 - Gérer = connaître, exploiter rationnellement, substituer, réhabiliter.

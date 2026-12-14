@@ -31,14 +31,14 @@ objectifs:
 | Machine à vapeur | **Watt**, 1769 |
 | Charbon | bassins du Nord, Newcastle |
 | Coton | **Manchester**, « Cotonopolis » |
-| Usine | Ironbridge, 1779 |
-| Chemins de fer | 1825 (Londres-Manchester, 1830) |
+| Usine | Cromford (Arkwright), 1771 |
+| Chemins de fer | 1825 (Liverpool-Manchester, 1830) |
 :::
 
 :::formule Les manifestations
 - **Économiques** : production de masse, baisse des prix, capitalisme industriel.
 - **Sociales** : **bourgeoisie** et **prolétariat**, travail des enfants, journées de 14 h.
-- **Urbaines** : Manchester × 8, faubourgs insalubres, choléra.
+- **Urbaines** : Manchester : ~22 000 hab. en 1773, ~300 000 en 1851, faubourgs insalubres, choléra.
 - **Politiques** : Chartisme (1838), socialisme, syndicalisme.
 :::
 

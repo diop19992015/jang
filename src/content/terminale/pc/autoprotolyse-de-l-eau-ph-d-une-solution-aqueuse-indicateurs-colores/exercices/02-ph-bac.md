@@ -33,7 +33,7 @@ Trois solutions aqueuses sont préparées :
 **Partie C — Indicateurs colorés (3 points)**
 
 8. Définir la zone de virage d’un indicateur acido-basique coloré. **(1 pt)**
-9. On dose la solution A par une solution de soude. Le pH au point d’équivalence vaut 7. Quel indicateur convient le mieux : rouge de méthyle (virage 4,3) ou phénolphtaléin (virage 8 – 10) ? Justifier. **(1 pt)**
+9. On dose la solution A par une solution de soude. Le pH au point d’équivalence vaut 7. Quel indicateur convient le mieux : rouge de méthyle (zone de virage 4,2 – 6,2), phénolphtaléine (8 – 10) ou bleu de bromothymol (6,0 – 7,6) ? Justifier. **(1 pt)**
 10. On fait bouillir de l’eau pure puis on la refroidit à 25 °C : son pH est de 7. Que vaut son pH juste après ébullition (à 100 °C, $K_w \approx 5{,}1 \times 10^{-13}$) ? Le justifier. **(1 pt)**
 
 ## Solution
@@ -98,9 +98,9 @@ Les deux concentrations sont donc « liées » : l’une ne peut croître sans q
 
 **Partie C**
 
-**8.** La **zone de virage** d’un indicateur est l’intervalle de pH sur lequel l’indicateur change de couleur (de sa forme acide HIn à sa forme basique In$^-$). Elle s’étend en général sur $\pm 1$ unité autour du pH de virage : par exemple, la phénolphtaléin vire d’incolore à rose entre pH 8 et pH 10.
+**8.** La **zone de virage** d’un indicateur est l’intervalle de pH sur lequel l’indicateur change de couleur (de sa forme acide HIn à sa forme basique In$^-$). Elle s’étend en général sur $\pm 1$ unité autour du pH de virage : par exemple, la phénolphtaléine vire d’incolore à rose entre pH 8 et pH 10.
 
-**9.** Le **rouge de méthyle** convient (phénolphtaléin exclue) : son pH de virage (4,3) est situé dans la zone où le pH varie rapidement lors du dosage acide fort / base forte ; surtout, il vire de rouge à jaune **avant** le point d’équivalence, alors que la phénolphtaléin (virage 8 – 10) ne vire que **bien après** le point d’équivalence à pH 7, ce qui fausserait la mesure du volume équivalent. Pour un dosage acide fort / base forte d’équivalence 7, on peut aussi, et mieux, employer le **bleu de bromothymol** (virage 6,0 – 7,6) ou le tournesol, dont la zone de virage embrasse le pH 7. L’essentiel : la zone de virage doit être comprise dans la partie **verticale** de la courbe de dosage.
+**9.** Le **bleu de bromothymol** convient le mieux : sa zone de virage (6,0 – 7,6) contient le pH d’équivalence 7 et se trouve au milieu de la partie **verticale** de la courbe de dosage. Pour des solutions assez concentrées (vers $0{,}1\ \mathrm{mol\cdot L^{-1}}$), le saut de pH s’étend environ de pH 4 à pH 10 : le rouge de méthyle et la phénolphtaléine virent donc aussi dans le saut, mais de part et d’autre de l’équivalence, avec une précision moindre. L’essentiel : la zone de virage doit être comprise dans la partie **verticale** de la courbe de dosage.
 
 **10.** À 100 °C, $K_w = [H_3O^+][OH^-] \approx 5{,}1 \times 10^{-13}$. Dans l’eau pure, $[H_3O^+] = [OH^-] = \sqrt{K_w}$ :
 
@@ -119,6 +119,6 @@ Le pH de l’eau pure à 100 °C est donc d’environ **6,1**, inférieur à 7 :
 - $pH(\text{A}) = 2{,}3$, $pH(\text{B}) = 11{,}3$ avec les conversions complètes.
 - $[OH^-]_A = 2{,}0 \times 10^{-12}$, $[H_3O^+]_B = 5{,}0 \times 10^{-12}$ mol·L$^{-1}$.
 - L’argument « $K_w$ constant à T fixe » pour lier $[H_3O^+]$ et $[OH^-]$.
-- Indicateur choisi avec le critère de la zone de virage (phénolphtaléin écartée pour un virage à 7).
+- Indicateur choisi avec le critère de la zone de virage (bleu de bromothymol, dont la zone contient pH 7).
 - pH ≈ 6,1 à 100 °C et la conclusion « neutre = $[H_3O^+] = [OH^-]$, pas pH 7 ».
 :::

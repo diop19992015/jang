@@ -60,7 +60,7 @@ L’Himalaya résulte d’une **collision** entre la plaque indienne et la plaqu
 **5. L’ouverture de l’Atlantique et le Sénégal.**
 
 1. La rupture du Gondwana (Crétacé, ~130-100 Ma) crée une **marge passive** le long des côtes sénégalaises : le Sénégal n’est aujourd’hui sur aucune frontière active.
-2. Le nouveau **bassin sénégalo-mauritanien** reçoit les sédiments : grès du Cénomanien (~100 Ma), puis **phosphates** du Campanien (~70 Ma) — les roches du pays sont les enfants de la dérive.
+2. Le nouveau **bassin sénégalo-mauritanien** reçoit les sédiments : grès du Cénomanien (~100 Ma), puis **phosphates** de l’Éocène (Lutétien, ~45 Ma) — les roches du pays sont les enfants de la dérive.
 3. Les **fonds océaniques voisins** (dorsale atlantique) s’éloignent encore : l’Atlantique continue de s’élargir, alors que le Sénégal reste en retrait, sans volcan ni séisme notable.
 
 :::remarque Vérification

@@ -39,7 +39,7 @@ Vous répondrez en vous appuyant sur les textes et les auteurs du programme (Soc
 
 **III. En réalité : une obéissance examinée (4 pts)**
 - Dépassement par **distinction** : obéir **à la loi** (l’ordre commun) ≠ obéir **à toute loi** (l’arbitraire). La conscience ne dissout pas la loi : elle la **juge** — et peut **suspendre** l’obéissance face à l’injustice manifeste, en acceptant la **responsabilité** de son acte.
-- Croisement africain : **Senghor** (« civilisation de l’universel ») — les droits universels (dignité, liberté) servent de critère ; **Cabral** (« la culture est le fondement de la liberté ») — un peuple qui a conscience de lui-même ne se soumet pas à une loi qui le déshumanise.
+- Croisement africain : **Senghor** (« civilisation de l’universel ») — les droits universels (dignité, liberté) servent de critère ; **Cabral** (« la libération nationale est nécessairement un acte de culture ») — un peuple qui a conscience de lui-même ne se soumet pas à une loi qui le déshumanise.
 - Conclusion : « faut-il » reçoit une réponse **conditionnelle** : oui, par défaut ; non, face à l’injustice **prouvée** — et jamais par commodité.
 
 :::methode Ce que le correcteur attend

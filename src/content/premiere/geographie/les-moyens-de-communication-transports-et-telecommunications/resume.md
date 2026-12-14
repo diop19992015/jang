@@ -35,10 +35,10 @@ Le **conteneur** est **intermodal** : il passe du navire au camion sans recharge
 :::formule Repères clés
 | Indicateur | Valeur |
 | --- | --- |
-| Part du maritime dans le commerce mondial | ≈ **80 %** en valeur |
+| Part du maritime dans le commerce mondial | ≈ **80 %** en volume |
 | Plus grand port du monde | **Shanghai** (> 40 millions de TEU) |
 | Port de **Dakar** | > **20 millions de tonnes** |
-| Part de l’aérien dans les échanges | ≈ **1 %** en valeur (mais 30 % de la haute technologie) |
+| Part de l’aérien dans les échanges | < **1 %** en volume (mais ≈ 35 % en valeur) |
 | Abonnés mobile dans le monde | ≈ **6 milliards** |
 | Utilisateurs d’internet | ≈ **5,3 milliards** (≈ 67 %) |
 
@@ -46,10 +46,10 @@ Le **conteneur** est **intermodal** : il passe du navire au camion sans recharge
 
 :::formule Le Sénégal connecté
 - **Port de Dakar** : transit du Mali, de la Guinée, de la Gambie ; eaux profondes.
-- **Ligne Dakar–Bamako** (1 287 km) : fret arachide, coton, phosphates.
+- **Ligne Dakar–Bamako** (1 287 km) : ligne coloniale très dégradée, relance en projet.
 - **Aéroport AIBD** (Blaise Diagne), au sud de Dakar.
 - **Mobile** : couverture > 99 %, accès internet ≈ 60 % via le mobile.
-- **Mobile money** : paiements et transferts par téléphone (Orange, Wave, Free, Yas).
+- **Mobile money** : paiements et transferts par téléphone (Orange Money, Wave, Mixx by Yas).
 
 :::
 
@@ -63,7 +63,7 @@ Axe **Dakar–Thiès–Touba** et **Dakar–Kaolack** très desservis ; **Nord-E
 1. **Lire** la carte : titre, légende, année, échelle.
 2. **Décrire** : quels réseaux ? quels nœuds (villes) ? quels corridors ?
 3. **Comparer** deux modes par **coût**, **rapidité**, **volume** (et toujours justifier).
-4. **Calculer** un rapport si un tableau est donné (« 80 % en valeur »).
+4. **Calculer** un rapport si un tableau est donné (« 80 % en volume »).
 5. **Expliquer** : relief, histoire (axe Dakar–Bamako), coût, urbanisation.
 6. **Exemple sénégalais** : port de Dakar, AIBD, mobile money.
 7. **Conclure** : les réseaux favorisent les pôles déjà favorisés.

@@ -48,7 +48,7 @@ Ni tout objectif ni tout subjectif : le beau se **rencontre dans l’œuvre** ma
 | Kant (*Critique de la faculté de juger*) | « Le beau est ce qui plaît universellement sans concept. » | jugement désintéressé |
 | Bachelard | l’image poétique naît quand elle « retentit » | l’expérience de l’œuvre |
 | Senghor | « L’émotion est nègre, comme la raison hellène. » | l’art et l’émotion africains |
-| Cabral | « La culture est le fondement de la liberté. » | création et identité |
+| Cabral | « La libération nationale est nécessairement un acte de culture. » | création et identité |
 | Picasso | « Une vie entière pour peindre comme un enfant. » | création comme inventeur |
 
 ## Plans types

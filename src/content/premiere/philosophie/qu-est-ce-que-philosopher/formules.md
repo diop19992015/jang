@@ -37,7 +37,7 @@ Si un sujet hésite, **dis-le** : la première tâche est de le classer.
 | Proverbe | Idée philosophique |
 | --- | --- |
 | « Je suis parce que nous sommes » (Mbiti) | l’identité est relationnelle : le « je » suppose le « nous » |
-| « La culture est le fondement de la liberté » (Cabral) | pas de libération sans conscience culturelle |
+| « La libération nationale est nécessairement un acte de culture » (Cabral) | pas de libération sans conscience culturelle |
 | « L’émotion est nègre, comme la raison hellène » (Senghor) | deux voies complémentaires de connaissance |
 | « Jëfëf njariñ » (wolof : la goutte d’eau creuse la pierre) | la persévérance transforme le réel |
 :::

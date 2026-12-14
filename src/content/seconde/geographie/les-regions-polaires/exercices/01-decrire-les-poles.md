@@ -31,7 +31,7 @@ indices:
 | Critère | Arctique | Antarctique |
 | --- | --- | --- |
 | Nature | **océan** entouré de terres | **continent** entouré d’océan |
-| Glace | **banquise** (mer gelée, 1-3 m) | **calotte glaciaire** (3-4 km) |
+| Glace | **banquise** (mer gelée, 1-3 m) | **calotte glaciaire** (jusqu’à plus de 4 km) |
 | Faune emblématique | **ours polaire**, phoque, renne | **manchot**, éléphant de mer |
 
 **Partie B.** La **nuit polaire** est une période de six mois pendant laquelle le soleil ne se lève pas au-delà du cercle polaire en hiver. Elle vient de l’**inclinaison de l’axe terrestre** (23°27′) : en hiver, l’hémisphère concerné s’écarte du soleil et les hautes latitudes restent dans l’ombre. À l’inverse, en été, la même inclinaison donne le **jour polaire**, soleil permanent. Ces deux extrêmes se succèdent et expliquent la brutalité du climat polaire.

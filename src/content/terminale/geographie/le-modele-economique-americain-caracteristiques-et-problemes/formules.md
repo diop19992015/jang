@@ -7,7 +7,7 @@
 | PIB/habitant | plus de 80 000 $ | niveau de vie très élevé |
 | Population | 335 millions | 3e mondiale, immense marché intérieur |
 | Défenses | 900 milliards $/an | 1re armée du monde |
-| Recherche | 30 % des publications | domination scientifique |
+| Recherche | environ 15 % des publications, prix Nobel | excellence scientifique |
 | Exportations de services | 1re place mondiale | logiciels, brevets, films, universités |
 :::
 

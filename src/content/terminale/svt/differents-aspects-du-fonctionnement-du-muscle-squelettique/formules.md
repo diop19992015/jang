@@ -41,7 +41,7 @@ $$
 $$
 E_{\text{chimique}} = W_{\text{mécanique}} + Q_{\text{chaleur}}
 $$
-Environ $25\,\%$ de l’énergie devient de la chaleur, le reste sert au travail (et au rendement des pompes ioniques).
+Environ $75\,\%$ de l’énergie devient de la chaleur ; seulement $20$ à $25\,\%$ environ sert au travail mécanique (c’est le rendement du muscle).
 :::
 
 :::formule Les deux pics de chaleur

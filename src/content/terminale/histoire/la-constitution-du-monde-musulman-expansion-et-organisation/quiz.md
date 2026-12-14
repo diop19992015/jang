@@ -46,3 +46,135 @@ Comment le Sénégal est-il devenu musulman ?
 - [ ] Pendant la colonisation française
 
 > Le Sénégal n’a jamais fait partie de l’empire musulman : l’islam y est arrivé **par les routes commerciales**, puis par les **confréries** (mouridisme, tijanisme…). Il fait aujourd’hui partie du monde musulman (membre de l’**OCI**) par la foi et la culture.
+
+## Question
+
+Qui devient le premier calife à la mort de Mohamed, en 632 ?
+
+- [ ] Omar
+- [x] Abou Bakr
+- [ ] Ali
+- [ ] Othman
+
+> Il doit affronter la *ridda*, la révolte de tribus arabes.
+
+## Question
+
+Que signifie le mot « calife » ?
+
+- [ ] Roi
+- [x] Successeur (du Prophète)
+- [ ] Juge
+- [ ] Guerrier
+
+> Le calife détient un pouvoir politique, militaire et religieux.
+
+## Question
+
+Sous quel calife les musulmans remportent-ils la bataille du Yarmouk (636) ?
+
+- [ ] Abou Bakr
+- [x] Omar
+- [ ] Ali
+- [ ] Moawiya
+
+> Omar conquiert aussi Jérusalem et l'Égypte.
+
+## Question
+
+Quelle est la capitale des califes omayyades à partir de 661 ?
+
+- [ ] Bagdad
+- [x] Damas
+- [ ] Le Caire
+- [ ] Cordoue
+
+> Avec eux, le califat devient héréditaire.
+
+## Question
+
+Qui dirige la conquête de l'Hispanie à partir de 711 ?
+
+- [ ] Saladin
+- [x] Tariq ibn Ziyad
+- [ ] Haroun al-Rachid
+- [ ] Abd al-Rahman III
+
+> Le nom de Gibraltar vient de « Djebel Tariq », la montagne de Tariq.
+
+## Question
+
+Quelle bataille de 751 fixe la limite orientale de l'expansion musulmane ?
+
+- [ ] Poitiers
+- [ ] Siffin
+- [x] Talas, face aux Chinois
+- [ ] Karbalâ
+
+> Elle se déroule en Asie centrale.
+
+## Question
+
+Quelle dynastie fonde Bagdad en 762 ?
+
+- [ ] Les Omayyades
+- [x] Les Abbassides
+- [ ] Les Ottomans
+- [ ] Les Fatimides
+
+> Les Abbassides remplacent les Omayyades en 750.
+
+## Question
+
+Qui détruit Bagdad en 1258 ?
+
+- [ ] Les croisés
+- [x] Les Mongols
+- [ ] Les Ottomans
+- [ ] Les Byzantins
+
+> Le dernier calife abbasside de Bagdad est tué.
+
+## Question
+
+Que se passe-t-il en 1453 ?
+
+- [ ] La chute de Bagdad
+- [x] La prise de Constantinople par les Ottomans
+- [ ] La bataille de Poitiers
+- [ ] L'abolition du califat
+
+> Constantinople devient Istanbul, capitale de l'Empire ottoman.
+
+## Question
+
+Quand le califat est-il aboli ?
+
+- [ ] En 1258
+- [ ] En 1453
+- [x] En 1924
+- [ ] En 1948
+
+> Mustafa Kemal l'abolit après la fin de l'Empire ottoman.
+
+## Question
+
+Qu'est-ce que la *jizya* ?
+
+- [ ] L'aumône obligatoire des musulmans
+- [x] L'impôt payé par les non-musulmans protégés
+- [ ] La monnaie d'or des califes
+- [ ] Le pèlerinage à La Mecque
+
+> L'aumône obligatoire des musulmans est la *zakat*.
+
+## Question
+
+Quel courant de l'islam naît après la bataille de Siffin (657) ?
+
+- [ ] Le sunnisme
+- [ ] Le chiisme
+- [x] Le kharidjisme
+- [ ] Le soufisme
+
+> Pour les kharidjites, tout croyant vertueux peut gouverner.

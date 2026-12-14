@@ -57,7 +57,7 @@ $$
 
 :::formule Échelle des formes oxydantes
 $$
-\mathrm{F_2 > Cl_2 > Br_2 > I_2 > Fe^{3+} > Cu^{2+} > H^+ > Zn^{2+} > Al^{3+} > \dots}
+\mathrm{F_2 > Cl_2 > Br_2 > Fe^{3+} > I_2 > Cu^{2+} > H^+ > Zn^{2+} > Al^{3+} > \dots}
 $$
 
 - $\mathrm{Cl_2 + 2\,Br^- \rightarrow 2\,Cl^- + Br_2}$ : **oui** ($\mathrm{Cl_2}$ est meilleur oxydant).

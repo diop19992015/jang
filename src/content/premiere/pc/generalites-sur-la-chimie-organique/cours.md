@@ -101,7 +101,7 @@ Deux composés sont **isomères** s’ils ont la **même formule brute** mais de
 - Butane : $\mathrm{CH_3-CH_2-CH_2-CH_3}$ (4 carbones en ligne)
 - Isobutane (2-méthylpropane) : $\mathrm{CH_3-CH(CH_3)-CH_3}$ (chaîne ramifiée)
 
-Même formule brute $\mathrm{C_4H_{10}}$, mais points d’ébullition différents (butane $-0{,}5\ \degreeC$, isobutane $-11{,}7\ \degreeC$) : ce sont bien deux corps distincts.
+Même formule brute $\mathrm{C_4H_{10}}$, mais points d’ébullition différents (butane $-0{,}5\ {}^{\circ}\mathrm{C}$, isobutane $-11{,}7\ {}^{\circ}\mathrm{C}$) : ce sont bien deux corps distincts.
 :::
 
 :::piege Même formule ≠ même corps

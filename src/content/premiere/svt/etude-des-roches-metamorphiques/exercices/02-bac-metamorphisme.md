@@ -51,7 +51,7 @@ L’intrusion de magma a provoqué un **métamorphisme de contact** : la **chale
 
 **4. Remontée des gneiss (document 3).**
 
-Formés en **profondeur** lors de l’orogenèse panafricaine, les gneiss et schistes ont été **soulevés** : d’une part la **tectonique** (chevauchements, soulèvement de la chaîne) les a portés vers la surface, d’autre part l’**érosion** (vent, eau) a retiré les roches qui les recouvraient. C’est ainsi que des roches nées à plusieurs dizaines de kilomètres de profondeur affleurent aujourd’hui dans l’est du Sénégal.
+Formés en **profondeur** lors d’anciennes orogenèses (éburnéenne, il y a environ 2 milliards d’années, puis panafricaine et hercynienne dans les Mauritanides), les gneiss et schistes ont été **soulevés** : d’une part la **tectonique** (chevauchements, soulèvement de la chaîne) les a portés vers la surface, d’autre part l’**érosion** (vent, eau) a retiré les roches qui les recouvraient. C’est ainsi que des roches nées à plusieurs dizaines de kilomètres de profondeur affleurent aujourd’hui dans le sud-est du Sénégal.
 
 **Barème global (10 points)**
 

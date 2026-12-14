@@ -12,7 +12,7 @@ demo: false
 :::formule Le Sénégal en chiffres
 - PIB : environ **30 milliards \$** ; PIB/habitant : environ **1 700 \$**.
 - Croissance : **5 à 7 %/an** ; population : environ **18 millions**, **42 % de moins de 15 ans**.
-- Structure : primaire ≈ 15-20 % du PIB mais **plus de 60 % de l’emploi** ; tertiaire ≈ 50 %.
+- Structure : primaire ≈ 15-20 % du PIB mais **environ 30 % de l’emploi** ; tertiaire ≈ 50 %.
 - Urbanisation : environ **49 %** (Dakar hypertrophié).
 :::
 
@@ -31,7 +31,7 @@ demo: false
 | Politique | Contenu |
 | --- | --- |
 | **Plan Sénégal Émergent (PSE)** | secteurs moteurs + capital humain + cadre de vie |
-| **Pétrole et gaz** | Sangomar, Grande Côte : financer écoles, routes, hôpitaux |
+| **Pétrole et gaz** | Sangomar (pétrole), GTA (gaz) : financer écoles, routes, hôpitaux |
 | **Infrastructures** | autoroutes, AIBD (Blaise Diagne), ville de Diamniadio, TER |
 | **Agriculture** | riz de Richard-Toll, maraîchage des Niayes, coopératives |
 | **Pêche** | thon, sardines, transformation locale |

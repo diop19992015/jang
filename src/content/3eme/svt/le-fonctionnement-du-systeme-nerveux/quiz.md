@@ -23,7 +23,7 @@ Dans un neurone, quelle partie conduit le message vers un autre neurone ?
 - [ ] Le corps cellulaire
 - [ ] Le liquide céphalo-rachidien
 
-> Les dendrites **réçoivent** le message, le corps cellulaire l'intègre, puis l'axone le conduit jusqu'aux terminaisons nerveuses, qui le transmettent à la synapse.
+> Les dendrites **reçoivent** le message, le corps cellulaire l'intègre, puis l'axone le conduit jusqu'aux terminaisons nerveuses, qui le transmettent à la synapse.
 
 ## Question
 
@@ -46,3 +46,135 @@ Quelle est le rôle principal du cortex moteur ?
 - [ ] Contrôler la respiration
 
 > L'aire **motrice** du cortex envoie les ordres de mouvement volontaires aux muscles ; l'aire **sensitive** reçoit les sensations, le cervelet assure l'équilibre et le bulbe rachidien contrôle la respiration.
+
+## Question
+
+Lequel de ces comportements est **inné** ?
+
+- [ ] Faire du vélo.
+- [ ] Écrire son nom.
+- [x] Retirer brusquement la main d'un objet brûlant.
+- [ ] Jouer d'un instrument.
+
+> Le réflexe de retrait est présent dès la naissance et automatique : il ne s'apprend pas.
+
+## Question
+
+Lequel de ces comportements est **acquis** ?
+
+- [x] Nager.
+- [ ] Cligner des yeux devant une poussière.
+- [ ] La succion chez le nouveau-né.
+- [ ] Retirer le pied d'une épine.
+
+> Nager s'apprend par l'expérience et l'entraînement : c'est un comportement acquis, volontaire.
+
+## Question
+
+Quel est le rôle des dendrites d'un neurone ?
+
+- [ ] Fabriquer la myéline.
+- [x] Recevoir le message nerveux.
+- [ ] Contracter les muscles.
+- [ ] Stocker le sang.
+
+> Le message entre par les dendrites, passe par le corps cellulaire puis part le long de l'axone.
+
+## Question
+
+Quel est le rôle de la gaine de myéline autour de l'axone ?
+
+- [ ] Elle produit le message nerveux.
+- [ ] Elle relie le neurone au muscle.
+- [x] Elle isole l'axone et accélère la conduction du message.
+- [ ] Elle digère les neurotransmetteurs.
+
+> La myéline joue le rôle d'un isolant : le message circule plus vite.
+
+## Question
+
+Dans quel sens un neurone sensitif conduit-il le message ?
+
+- [x] Du récepteur vers le centre nerveux.
+- [ ] Du centre nerveux vers le muscle.
+- [ ] Du muscle vers la peau.
+- [ ] Dans les deux sens à la fois.
+
+> Le neurone sensitif transmet l'information captée par le récepteur (peau, œil…) vers la moelle épinière ou le cerveau.
+
+## Question
+
+Quel neurone transmet l'ordre du centre nerveux vers le muscle ?
+
+- [ ] Le neurone sensitif
+- [x] Le neurone moteur
+- [ ] L'interneurone de la rétine
+- [ ] Le neurone olfactif
+
+> Le neurone moteur conduit le message du centre nerveux vers l'effecteur (muscle).
+
+## Question
+
+Comment le message passe-t-il d'un neurone à un autre au niveau d'une synapse ?
+
+- [ ] Par un contact direct des deux axones.
+- [ ] Par le sang.
+- [x] Grâce à un neurotransmetteur libéré par le premier neurone.
+- [ ] Par l'air.
+
+> À la synapse, le message électrique devient chimique : le neurotransmetteur transmet l'information au neurone suivant.
+
+## Question
+
+Quel organe assure l'équilibre et la coordination des mouvements ?
+
+- [ ] Le bulbe rachidien
+- [ ] La moelle épinière
+- [x] Le cervelet
+- [ ] Le cœur
+
+> Le cervelet coordonne les mouvements et maintient l'équilibre (marcher, courir sans tomber).
+
+## Question
+
+Quel organe contrôle des fonctions vitales comme la respiration et le rythme cardiaque ?
+
+- [x] Le bulbe rachidien
+- [ ] Le cervelet
+- [ ] Le cortex visuel
+- [ ] La rétine
+
+> Le bulbe rachidien commande les fonctions vitales automatiques : une lésion à ce niveau peut être mortelle.
+
+## Question
+
+Quel est le centre nerveux d'un réflexe comme le retrait de la main ?
+
+- [ ] Le cerveau
+- [x] La moelle épinière
+- [ ] Le cervelet
+- [ ] Le muscle
+
+> La moelle épinière reçoit le message sensitif et renvoie directement l'ordre moteur ; le cerveau n'est informé qu'après.
+
+## Question
+
+Dans quel sens circule le message nerveux le long d'un neurone ?
+
+- [ ] Dans les deux sens.
+- [x] Dans un seul sens : des dendrites vers les terminaisons de l'axone.
+- [ ] De l'axone vers les dendrites.
+- [ ] Au hasard.
+
+> Le message circule toujours dans le même sens dans un neurone ; l'aller et le retour de l'arc réflexe utilisent deux neurones différents.
+
+## Question
+
+Pourquoi l'alcool est-il dangereux au volant ?
+
+- [ ] Il rend la vue plus perçante.
+- [ ] Il accélère les réflexes.
+- [x] Il ralentit les réflexes et perturbe la coordination des mouvements.
+- [ ] Il n'a aucun effet sur le système nerveux.
+
+> L'alcool agit sur le système nerveux : temps de réaction plus long, coordination et jugement altérés.

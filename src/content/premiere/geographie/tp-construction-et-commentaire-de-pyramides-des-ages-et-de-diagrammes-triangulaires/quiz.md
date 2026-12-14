@@ -46,3 +46,135 @@ Le Sénégal, avec 40 % de moins de 15 ans, présente quelle forme de pyramide ?
 - [ ] Un triangle équilatéral parfait
 
 > La base large (40 % de 0-14 ans) et le sommet étroit (3 % de 65+) donnent une pyramide **régulière**, signe d’une population jeune en forte croissance.
+
+## Question
+
+Que place-t-on sur l'axe vertical d'une pyramide des âges ?
+
+- [ ] Les effectifs
+- [x] Les tranches d'âge
+- [ ] Les années
+- [ ] Les régions
+
+> Les plus jeunes en bas, les plus âgés en haut.
+
+## Question
+
+Que lit-on sur l'axe horizontal d'une pyramide des âges ?
+
+- [ ] Les tranches d'âge
+- [x] Les effectifs ou les pourcentages de chaque tranche
+- [ ] Les dates de naissance
+- [ ] Les revenus
+
+> L'axe part du centre vers la gauche et vers la droite.
+
+## Question
+
+Pourquoi construit-on souvent une pyramide en pourcentages plutôt qu'en effectifs ?
+
+- [ ] Pour qu'elle soit plus jolie
+- [x] Pour pouvoir comparer des pays de tailles différentes
+- [ ] Parce que les effectifs sont secrets
+- [ ] Pour éviter les calculs
+
+> On rapporte chaque tranche à la population totale.
+
+## Question
+
+Une tranche d'âge compte 300 000 personnes sur une population de 6 000 000. Quel pourcentage représente-t-elle ?
+
+- [ ] 0,5 %
+- [x] 5 %
+- [ ] 20 %
+- [ ] 50 %
+
+> $\frac{300\,000}{6\,000\,000} \times 100 = 5$ %.
+
+## Question
+
+Quelle est la règle de base d'un diagramme triangulaire ?
+
+- [ ] Les trois valeurs sont égales
+- [x] Les trois composantes d'un point totalisent toujours 100 %
+- [ ] Chaque valeur dépasse 50 %
+- [ ] Les valeurs sont en milliers
+
+> On peut ainsi déduire la troisième valeur des deux autres.
+
+## Question
+
+Que signifie un point placé au centre d'un diagramme triangulaire ?
+
+- [ ] Une composante vaut 100 %
+- [x] Les trois composantes sont à peu près égales, environ 33 % chacune
+- [ ] Les valeurs sont nulles
+- [ ] Le point est mal placé
+
+> Plus un point s'approche d'un sommet, plus cette composante domine.
+
+## Question
+
+Un pays compte 5 % d'actifs dans l'agriculture, 20 % dans l'industrie et 75 % dans les services. De quel type de pays s'agit-il ?
+
+- [ ] Un pays rural peu développé
+- [x] Un pays développé, à économie tertiaire
+- [ ] Un pays sans services
+- [ ] Un pays exclusivement agricole
+
+> Son point se place près du sommet « services ».
+
+## Question
+
+Que révèle un point proche du sommet « agriculture » d'un triangle socioprofessionnel ?
+
+- [ ] Un pays très industrialisé
+- [x] Un pays où la majorité des actifs travaille encore dans l'agriculture
+- [ ] Un pays sans agriculteurs
+- [ ] Un pays de services
+
+> C'est le cas de nombreux pays du Sahel.
+
+## Question
+
+Dans quel ordre commente-t-on une pyramide des âges ?
+
+- [ ] Conclure, puis décrire
+- [x] Présenter le document, décrire la forme, expliquer les causes, puis conclure
+- [ ] Expliquer sans décrire
+- [ ] Recopier les chiffres
+
+> On part toujours de ce qu'on observe avant d'expliquer.
+
+## Question
+
+Pourquoi le sommet d'une pyramide est-il étroit ?
+
+- [ ] Parce que les personnes âgées émigrent toutes
+- [x] Parce que la mortalité réduit les effectifs aux âges élevés
+- [ ] Parce qu'on ne compte pas les personnes âgées
+- [ ] Parce que les naissances diminuent
+
+> Plus l'espérance de vie est longue, plus le sommet s'élargit.
+
+## Question
+
+Pourquoi les femmes sont-elles plus nombreuses que les hommes au sommet de la pyramide ?
+
+- [ ] Parce qu'il naît plus de filles
+- [x] Parce que l'espérance de vie des femmes est plus longue que celle des hommes
+- [ ] Parce que les hommes émigrent tous
+- [ ] Parce qu'on oublie de compter les hommes
+
+> Il naît pourtant un peu plus de garçons que de filles.
+
+## Question
+
+Quelle largeur choisit-on habituellement pour les tranches d'âge d'une pyramide ?
+
+- [ ] 1 mois
+- [x] 5 ans
+- [ ] 25 ans
+- [ ] 50 ans
+
+> Toutes les tranches doivent avoir la même amplitude.

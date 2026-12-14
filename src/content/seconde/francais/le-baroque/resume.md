@@ -33,7 +33,7 @@ Le **baroque** est le mouvement de la **première moitié du XVIIᵉ siècle** (
 :::
 
 :::formule Repères d’auteurs
-**Saint-Amant** (*Le Naufrage*, *La Solitude*) · **Concini** (Agresto, *Le Passant*) · **Théophile de Viau** · en peinture : **le Bernin**, Caravage, Rubens.
+**Saint-Amant** (*La Solitude*) · **Théophile de Viau** · **Jean de Sponde** (*Sonnets de la mort*) · **Agrippa d’Aubigné** (*Les Tragiques*) · en peinture : **le Bernin**, Caravage, Rubens.
 :::
 
 ## Méthode express

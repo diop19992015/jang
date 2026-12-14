@@ -44,7 +44,7 @@ indices:
 | Sartre | existentialisme | l’existence précède l’essence : l’homme se fait par ses choix. |
 | Camus | absurdisme | le monde est absurde ; il faut répondre par la révolte — « il faut imaginer Sisyphe heureux ». |
 | Senghor | négritude (Sénégal) | l’émotion est une voie du réel autant que la raison ; la négritude vise un universel enrichi. |
-| Cabral | décolonisation (Guinée-Bissau) | la culture est le fondement du peuple et de la liberté : la décolonisation est d’abord culturelle. |
+| Cabral | décolonisation (Guinée-Bissau) | la libération nationale est « un acte de culture » : la décolonisation est aussi culturelle. |
 | Mbiti | philosophie bantoue (Kenya) | le temps africain est un présent collectif dense (*sasa*), le passé (*zamani*) coexistant avec lui. |
 
 **2. « Condamné à être libre »**

@@ -63,5 +63,5 @@
 :::
 
 :::remarque Le Sénégal, laboratoire du débat
-Le Sénégal réunit ce que le chapitre oppose : cultures africaines multiples, **islam** (tijanisme, mouridisme, khadrisme), **francophonie** et droits de l’homme (universalisme), **négritude** de Senghor (diversité) → il illustre la « civilisation de l’universel ».
+Le Sénégal réunit ce que le chapitre oppose : cultures africaines multiples, **islam** (tijanisme, mouridisme, qadiriyya), **francophonie** et droits de l’homme (universalisme), **négritude** de Senghor (diversité) → il illustre la « civilisation de l’universel ».
 :::

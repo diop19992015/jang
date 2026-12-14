@@ -46,3 +46,135 @@ Quelle phrase est correcte ?
 - [ ] *they off*
 
 > ***Turn off*** est **séparable** : avec un pronom, il passe **entre** le verbe et la particule → ***turn them off*** (✗ *turn off them*). La particule reste collée au verbe, le pronom la remplace comme objet.
+
+## Question
+
+Complétez : « The exam starts ……… 8 o'clock ……… Monday. »
+
+- [ ] in / at
+- [x] at / on
+- [ ] on / in
+- [ ] at / in
+
+> *At* + heure ; *on* + jour.
+
+## Question
+
+Complétez : « I was born ……… 2009. »
+
+- [ ] on
+- [x] in
+- [ ] at
+- [ ] since
+
+> *In* + année, mois ou saison.
+
+## Question
+
+Complétez : « You must hand in your essay ……… Friday. » (au plus tard vendredi)
+
+- [ ] until
+- [x] by
+- [ ] since
+- [ ] during
+
+> *By* : « au plus tard » ; *until* : « jusqu'à ».
+
+## Question
+
+Complétez : « Many pupils are interested ……… computers. »
+
+- [ ] on
+- [x] in
+- [ ] at
+- [ ] for
+
+> *Interested in*.
+
+## Question
+
+Complétez : « It depends ……… the weather. »
+
+- [ ] of
+- [x] on
+- [ ] from
+- [ ] at
+
+> *Depend on* : « dépendre de ».
+
+## Question
+
+Que signifie « She gave up smoking » ?
+
+- [ ] Elle a recommencé à fumer.
+- [x] Elle a arrêté de fumer.
+- [ ] Elle a offert des cigarettes.
+- [ ] Elle fume beaucoup.
+
+> *Give up* : « renoncer à, abandonner ».
+
+## Question
+
+Que signifie « My grandmother looks after my little brother » ?
+
+- [ ] Ma grand-mère cherche mon petit frère.
+- [x] Ma grand-mère s'occupe de mon petit frère.
+- [ ] Ma grand-mère regarde derrière mon petit frère.
+- [ ] Ma grand-mère ressemble à mon petit frère.
+
+> *Look after* : « s'occuper de » ; *look like* : « ressembler à ».
+
+## Question
+
+Complétez : « The car broke ……… on the way to Touba. »
+
+- [ ] up
+- [x] down
+- [ ] out
+- [ ] off
+
+> *Break down* : « tomber en panne ».
+
+## Question
+
+Complétez : « We have run ……… of sugar; can you buy some? »
+
+- [ ] away
+- [x] out
+- [ ] off
+- [ ] over
+
+> *Run out of* : « ne plus avoir de, être à court de ».
+
+## Question
+
+Quelle phrase est correcte ?
+
+- [ ] Turn off it, please.
+- [x] Turn it off, please.
+- [ ] Turn off, it please.
+- [ ] It turn off, please.
+
+> Avec un pronom complément, la particule se place après le pronom.
+
+## Question
+
+Que signifie « Can you pick me up at the station? » ?
+
+- [ ] Peux-tu me laisser à la gare ?
+- [x] Peux-tu venir me chercher à la gare ?
+- [ ] Peux-tu me porter à la gare ?
+- [ ] Peux-tu m'attendre à la gare ?
+
+> *Pick somebody up* : « aller chercher quelqu'un ».
+
+## Question
+
+Complétez : « The meeting has been put ……… until next week. » (reportée)
+
+- [ ] on
+- [x] off
+- [ ] up
+- [ ] in
+
+> *Put off* : « reporter » ; *put on* : « mettre (un vêtement) ».

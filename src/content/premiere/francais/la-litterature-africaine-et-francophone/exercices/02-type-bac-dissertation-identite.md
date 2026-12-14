@@ -31,7 +31,7 @@ Vous répondrez à cette question dans un devoir organisé, en vous appuyant sur
 **I. Oui : le passé est le socle de l’identité (8 pts)**
 - Argument 1 — **psychologique** : on ne peut se penser sans racines → exemple : **Senghor** et la négritude : affirmer la mémoire africaine (veillée, contes, griots) rend possible la fierté et l’action. Citation : « L’émotion est nègre, comme la raison hellène. » (expliquée : le passé donne une voix).
 - Argument 2 — **historique** : un peuple sans mémoire est gouverné par d’autres → exemple : **Cheikh Anta Diop**, *Antériorité des civilisations nègres* (1967) : prouver l’ancienneté des civilisations africaines, c’est rendre aux peuples le droit de se gouverner.
-- Argument 3 — **moral** : la culture est un devoir → exemple : **Cabral** — « Nous sommes peuple de culture et en même temps culture de peuple. » La mémoire collective fonde la liberté.
+- Argument 3 — **moral** : la culture est un devoir → exemple : **Cabral** — « la libération nationale est nécessairement un acte de culture ». La mémoire collective fonde la liberté.
 
 **II. Non : le passé peut être un obstacle (4 pts)**
 - Concession : certaines coutumes oppriment — **Mariama Bâ**, *Une si longue lettre* (1979) : la tradition du mariage et de la polygamie enferme les femmes.
@@ -41,7 +41,7 @@ Vous répondrez à cette question dans un devoir organisé, en vous appuyant sur
 **III. En réalité : se construire, c’est choisir son passé (4 pts)**
 - Dernière nuance : le passé n’est pas un bloc : on le **relit**, on le **tri** (mémoire active). **Fanon** (*Peau noire, masques blancs*, 1952) montre qu’il faut décoloniser l’esprit pour que le passé serve.
 - Synthèse : connaître son passé est nécessaire **à condition** de le regarder librement — ni amnésie ni culte.
-- Citation de clôture : **Senghor** (« civilisation de l’universel ») ou **Cabral** (« la culture est le fondement de la liberté »), expliquée en deux phrases.
+- Citation de clôture : **Senghor** (« civilisation de l’universel ») ou **Cabral** (« la libération nationale est nécessairement un acte de culture »), expliquée en deux phrases.
 
 :::methode Ce que le correcteur attend
 - Une **définition** décomposée des trois termes du sujet.

@@ -23,7 +23,7 @@ Une poudre blanche colore la flamme du bec Bunsen en **jaune intense**. Qu’en 
 - [ ] Elle contient du cuivre $\mathrm{Cu^{2+}}$
 - [ ] La flamme est jaune à cause du bec Bunsen : aucune conclusion possible
 
-> Le test à la flamme est caractéristique : $\mathrm{Na^+}$ → **jaune intense**, $\mathrm{K^+}$ → violet (à travers un verre bleu), $\mathrm{Ca^{2+}}$ → rouge-orchidée, $\mathrm{Cu^{2+}}$ → vert-bleu. Une flamme jaune sans autre couleur indique un composé de sodium — par exemple le chlorure de sodium (sel de table).
+> Le test à la flamme est caractéristique : $\mathrm{Na^+}$ → **jaune intense**, $\mathrm{K^+}$ → violet (à travers un verre bleu), $\mathrm{Ca^{2+}}$ → rouge brique, $\mathrm{Cu^{2+}}$ → vert-bleu. Une flamme jaune sans autre couleur indique un composé de sodium — par exemple le chlorure de sodium (sel de table).
 
 ## Question
 
@@ -46,3 +46,135 @@ Quelle observation caractérise l’ion ammonium $\mathrm{NH_4^+}$ en présence 
 - [ ] Il n’y a aucune observation visible
 
 > $\mathrm{NH_4^+(aq) + OH^-(aq) \longrightarrow NH_3(g) + H_2O}$ : le gaz dégagé a une odeur **piquante** caractéristique (ammoniac). Ce n’est pas une précipitation ni un changement de couleur : le critère est le **dégagement gazeux** odorant. Le carbonate, lui, donnerait un dégagement de $\mathrm{CO_2}$ (effervescence sans odeur).
+
+## Question
+
+Quelle est la couleur d'une solution contenant des ions cuivre $\mathrm{Cu^{2+}}$ ?
+
+- [ ] Jaune
+- [x] Bleue
+- [ ] Violette
+- [ ] Incolore
+
+> Les ions $\mathrm{Cu^{2+}}$ donnent une solution bleue, comme le sulfate de cuivre.
+
+## Question
+
+Quelle est la couleur d'une solution d'ions permanganate $\mathrm{MnO_4^-}$ ?
+
+- [ ] Bleue
+- [ ] Verte
+- [x] Violette
+- [ ] Rouge
+
+> Le permanganate de potassium donne une solution violette.
+
+## Question
+
+On ajoute de la soude à une solution : il se forme un précipité brun-rouge. Quel ion est présent ?
+
+- [ ] $\mathrm{Cu^{2+}}$
+- [ ] $\mathrm{Fe^{2+}}$
+- [x] $\mathrm{Fe^{3+}}$
+- [ ] $\mathrm{Zn^{2+}}$
+
+> Il se forme de l'hydroxyde de fer III, $\mathrm{Fe(OH)_3}$, brun-rouge (couleur rouille).
+
+## Question
+
+On ajoute de la soude à une solution : il se forme un précipité vert. Quel ion est présent ?
+
+- [ ] $\mathrm{Fe^{3+}}$
+- [x] $\mathrm{Fe^{2+}}$
+- [ ] $\mathrm{Cu^{2+}}$
+- [ ] $\mathrm{Al^{3+}}$
+
+> L'hydroxyde de fer II, $\mathrm{Fe(OH)_2}$, est vert.
+
+## Question
+
+Quel réactif permet de mettre en évidence les ions chlorure $\mathrm{Cl^-}$ ?
+
+- [ ] La soude
+- [x] Le nitrate d'argent
+- [ ] Le chlorure de baryum
+- [ ] La phénolphtaléine
+
+> Il se forme un précipité blanc de chlorure d'argent, qui noircit à la lumière.
+
+## Question
+
+Quel réactif permet de mettre en évidence les ions sulfate $\mathrm{SO_4^{2-}}$ ?
+
+- [ ] Le nitrate d'argent
+- [x] Le chlorure de baryum
+- [ ] L'eau de chaux
+- [ ] La soude
+
+> Il se forme un précipité blanc de sulfate de baryum.
+
+## Question
+
+Quelle couleur de flamme caractérise les ions potassium $\mathrm{K^+}$ ?
+
+- [ ] Jaune intense
+- [x] Violette (observée à travers un verre bleu)
+- [ ] Verte
+- [ ] Rouge brique
+
+> Le verre bleu filtre la lumière jaune parasite due au sodium.
+
+## Question
+
+Quelle couleur de flamme caractérise les ions calcium $\mathrm{Ca^{2+}}$ ?
+
+- [ ] Violette
+- [ ] Bleue
+- [x] Rouge brique (rouge orangé)
+- [ ] Jaune intense
+
+> Le test de flamme permet d'identifier certains cations métalliques.
+
+## Question
+
+On verse un acide sur une roche calcaire : une effervescence se produit. Quel ion est mis en évidence ?
+
+- [ ] $\mathrm{Cl^-}$
+- [ ] $\mathrm{SO_4^{2-}}$
+- [x] $\mathrm{CO_3^{2-}}$
+- [ ] $\mathrm{NH_4^+}$
+
+> Les ions carbonate libèrent du dioxyde de carbone en milieu acide.
+
+## Question
+
+Quel gaz trouble l'eau de chaux ?
+
+- [ ] Le dioxygène
+- [ ] Le dihydrogène
+- [x] Le dioxyde de carbone
+- [ ] L'ammoniac
+
+> L'eau de chaux se trouble en présence de $\mathrm{CO_2}$.
+
+## Question
+
+Quelle équation décrit la formation du précipité d'hydroxyde de cuivre ?
+
+- [ ] $\mathrm{Cu^{2+} + OH^- \longrightarrow CuOH}$
+- [x] $\mathrm{Cu^{2+} + 2\,OH^- \longrightarrow Cu(OH)_2}$
+- [ ] $\mathrm{Cu + 2\,OH^- \longrightarrow Cu(OH)_2}$
+- [ ] $\mathrm{Cu^{2+} + 2\,H^+ \longrightarrow CuH_2}$
+
+> Il faut deux ions hydroxyde pour neutraliser les deux charges positives de $\mathrm{Cu^{2+}}$.
+
+## Question
+
+Pourquoi le test à la flamme du sodium gêne-t-il l'observation des autres ions ?
+
+- [ ] Parce qu'il éteint la flamme.
+- [x] Parce que sa couleur jaune intense masque les autres couleurs.
+- [ ] Parce qu'il rend la flamme invisible.
+- [ ] Parce qu'il produit de la fumée noire.
+
+> D'où l'usage d'un verre bleu pour observer le violet du potassium.

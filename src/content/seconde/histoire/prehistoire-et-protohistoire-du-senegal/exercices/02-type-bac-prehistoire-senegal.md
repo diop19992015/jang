@@ -10,7 +10,7 @@ indices:
 
 ## Énoncé
 
-**Document A.** « Des tumulus et des allées couvertes, constitués de grandes pierres, abritent des sépultures collectives ; plusieurs de ces ensembles ont été inscrits au patrimoine mondial de l’UNESCO. » (D’après les dossiers de candidature du Sénégal.)
+**Document A.** « Des cercles de grandes pierres dressées entourent des sépultures, parfois collectives ; plusieurs de ces ensembles ont été inscrits au patrimoine mondial de l’UNESCO. » (D’après les dossiers de candidature du Sénégal.)
 
 **Document B.** « Dès le VIIIe siècle, les géographes arabes signalent le royaume de Tekrour, sur les rives du fleuve Sénégal, ainsi que l’or et les esclaves qui en partent vers le nord. » (D’après El-Bekri.)
 

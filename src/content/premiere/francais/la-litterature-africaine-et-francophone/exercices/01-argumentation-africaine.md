@@ -22,11 +22,11 @@ Pour chacun des sujets de dissertation suivants, donnez : (a) une **définition*
 (a) *Définitions* : **culture** = ensemble des savoirs, des valeurs et des pratiques d’un peuple ; **liberté** = capacité d’agir et de penser par soi-même.
 
 (b) *Arguments et exemples* :
-- **Argument 1 (moral)** : la culture donne à un peuple les mots pour se penser → exemple : **Amílcar Cabral**, discours de recensement (1972) : « Nous sommes peuple de culture et en même temps culture de peuple » — sans culture, le peuple perd sa liberté avant même l’indépendance.
+- **Argument 1 (moral)** : la culture donne à un peuple les mots pour se penser → exemple : **Amílcar Cabral**, « Libération nationale et culture » (1970) : se libérer, c’est d’abord reconquérir sa culture — sans elle, le peuple perd sa liberté avant même l’indépendance.
 - **Argument 2 (historique)** : la colonisation détruit d’abord la culture pour dominer → exemple : **Cheikh Anta Diop**, *Antériorité des civilisations nègres* (1967) : prouver l’histoire africaine, c’est rendre aux peuples la fierté et donc la liberté de se gouverner.
 - *Objection* : la culture peut aussi enfermer (coutumes oppressives, par ex. le patriarcat dénoncé par **Mariama Bâ**, *Une si longue lettre*, 1979). *Réponse* : distinguer la **culture** (transmission) et l’**usage** qu’on en fait : on peut critiquer une coutume sans renier sa culture.
 
-(c) *Citation* : **Cabral** — « La culture est le fondement de la liberté. » (expliquée : sans socle culturel, l’indépendance politique reste vide).
+(c) *Citation* : **Cabral** — « La libération nationale est nécessairement un acte de culture. » (expliquée : sans socle culturel, l’indépendance politique reste vide).
 
 **Sujet 2 — « Faut-il écrire dans la langue imposée par le colonisateur ? »**
 

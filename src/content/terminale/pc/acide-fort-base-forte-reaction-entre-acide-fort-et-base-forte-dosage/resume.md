@@ -30,7 +30,7 @@ $$
 \boxed{H^+ + OH^- \rightarrow H_2O}
 $$
 
-Réaction **totale** ; le sel formé ($NaCl$…) est **neutre** (neutration de l’eau par aucun de ses ions).
+Réaction **totale** ; le sel formé ($NaCl$…) est **neutre** (aucun de ses ions ne réagit avec l’eau).
 :::
 
 :::formule Point d’équivalence
@@ -68,7 +68,7 @@ pH croissant en « S » : lente avant l’équivalence, **verticale** à l’éq
 2. Diviser l’excès par $V_a$ au lieu de $V_a + V_b$.
 3. Oublier de convertir mL en L (ou inversement) avant le calcul des moles.
 4. Confondre point d’équivalence (théorique, $n$ égaux) et point final (virage observé).
-5. Choisir la phénolphtaléin pour un virage à pH 7.
+5. Choisir la phénolphtaléine pour un virage à pH 7.
 :::
 
 ## Vocabulaire

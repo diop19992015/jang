@@ -68,7 +68,7 @@ Sur les 29 pays, seulement **6 sont africains** (Côte-de-l’Or, Éthiopie, Lib
 | **Alfred Sauvy** | France | Invente l’expression « Tiers-monde » (1952) |
 | **Kwame Nkrumah** | Ghana | Indépendance du Ghana (1957), panafricanisme |
 | **Sékou Touré** | Guinée | « Non » au référendum de 1958, indépendance |
-| **Léopold Sédar Senghor** | Sénégal | À Bandoeng (1955), artisan de l’unité africaine |
+| **Léopold Sédar Senghor** | Sénégal | Salue Bandoeng (1955) comme une « levée d’écrou », artisan de l’unité africaine |
 :::
 
 ## Les textes à citer

@@ -42,7 +42,7 @@ Le **taux d’intérêt** est le prix d’équilibre : il monte si la demande d�
 :::formule Deux familles d’instruments
 | Instrument de **paiement** (on paie) | Instrument de **crédit** (on paiera) |
 | --- | --- |
-| billet de banque, chèque, carte à débit, virement | **lettre de change**, **billet à ordre**, carte à crédit, relevé de compte |
+| billet de banque, chèque, carte à débit, virement | **lettre de change**, **billet à ordre**, carte de crédit |
 
 L’**escompte** transforme une créance future (lettre de change) en liquidités immédiates, contre une décote.
 :::

@@ -24,7 +24,7 @@ indices:
 
 **Document 3 — Gîtes.**
 
-Les massifs granitiques affleurent dans l’est du Sénégal ; les basaltes se rencontrent dans l’archipel du Cap-Vert.
+Les massifs granitiques affleurent dans l’est du Sénégal ; les basaltes se rencontrent dans la presqu’île du Cap-Vert (Dakar).
 
 **Questions.**
 

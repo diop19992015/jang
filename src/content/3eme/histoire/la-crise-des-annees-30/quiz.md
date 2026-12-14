@@ -46,3 +46,135 @@ Quelle est la mesure phare de Roosevelt pour lutter contre le chômage et relanc
 - [ ] Le réarmement immédiat du pays
 
 > Le New Deal (à partir du 4 mars 1933) fait de l'État le moteur de l'économie : sauvetage des banques, chantiers (routes, écoles, barrages) créant des emplois, réglementation de la production, puis sécurité sociale en 1935. Le chômage diminue sans être supprimé avant la reprise liée à la guerre.
+
+## Question
+
+Quel jour appelle-t-on le « jeudi noir » ?
+
+- [x] Le 24 octobre 1929
+- [ ] Le 29 octobre 1929
+- [ ] Le 4 mars 1933
+- [ ] Le 30 janvier 1933
+
+> Le 24 octobre 1929, des millions d'actions sont vendues à Wall Street : c'est le début de la panique.
+
+## Question
+
+Qu'est-ce que la spéculation boursière ?
+
+- [ ] Épargner son argent dans une banque.
+- [x] Acheter des actions dans l'espoir de les revendre plus cher rapidement.
+- [ ] Produire plus de marchandises.
+- [ ] Payer ses impôts.
+
+> Dans les années 1920, beaucoup d'Américains achètent des actions à crédit : les cours montent artificiellement.
+
+## Question
+
+Que signifie « surproduction » ?
+
+- [ ] Les usines ne produisent pas assez.
+- [ ] Les prix augmentent trop vite.
+- [x] On produit plus de marchandises que les consommateurs ne peuvent en acheter.
+- [ ] Les ouvriers travaillent trop.
+
+> Les stocks s'accumulent, les prix chutent, les entreprises licencient puis font faillite.
+
+## Question
+
+Quel président américain était au pouvoir au moment du krach de 1929 ?
+
+- [ ] Franklin D. Roosevelt
+- [x] Herbert Hoover
+- [ ] Woodrow Wilson
+- [ ] Theodore Roosevelt
+
+> Hoover pense que la crise se réglera d'elle-même ; il est battu par Roosevelt en 1932.
+
+## Question
+
+Quel est le principe du New Deal de Roosevelt ?
+
+- [ ] L'État ne doit jamais intervenir dans l'économie.
+- [x] L'État intervient pour relancer l'économie et protéger les plus fragiles.
+- [ ] Il faut fermer toutes les banques définitivement.
+- [ ] Il faut supprimer les syndicats.
+
+> Le New Deal (à partir de 1933) combine aide aux banques, grands travaux, réglementation et sécurité sociale.
+
+## Question
+
+Quelle loi américaine de 1935 crée la sécurité sociale (retraites, assurance chômage) ?
+
+- [ ] La loi Smoot-Hawley
+- [ ] La loi Lamine Guèye
+- [x] Le Social Security Act
+- [ ] Le plan Marshall
+
+> Le Social Security Act de 1935 est la grande réforme sociale du New Deal.
+
+## Question
+
+Que prévoit la loi Smoot-Hawley de 1930 ?
+
+- [x] Une forte hausse des droits de douane aux États-Unis.
+- [ ] La création de la sécurité sociale.
+- [ ] Les congés payés.
+- [ ] L'interdiction du travail des enfants.
+
+> Ce protectionnisme provoque des représailles des autres pays et fait chuter le commerce mondial.
+
+## Question
+
+Quelles mesures sociales le Front populaire adopte-t-il en France en 1936 ?
+
+- [ ] Le travail forcé et la censure.
+- [ ] La suppression des syndicats.
+- [x] Les congés payés et la semaine de 40 heures.
+- [ ] La conscription dans les colonies.
+
+> Les accords de Matignon augmentent aussi les salaires et reconnaissent les conventions collectives.
+
+## Question
+
+Quelle conséquence politique la crise a-t-elle en Allemagne ?
+
+- [ ] Le retour de l'empereur Guillaume II.
+- [ ] Le renforcement de la démocratie.
+- [x] La montée du nazisme et l'arrivée d'Hitler au pouvoir en 1933.
+- [ ] L'adhésion de l'Allemagne au New Deal.
+
+> Chômage massif et misère favorisent les partis extrémistes : Hitler devient chancelier le 30 janvier 1933.
+
+## Question
+
+Comment la crise touche-t-elle les colonies africaines comme le Sénégal ?
+
+- [ ] Elle ne les touche pas.
+- [x] Les prix des produits exportés, comme l'arachide, s'effondrent et les paysans s'appauvrissent.
+- [ ] Elle les enrichit grâce au protectionnisme.
+- [ ] Elle provoque leur indépendance immédiate.
+
+> Les métropoles achètent moins et moins cher : la chute du cours de l'arachide ruine de nombreux paysans sénégalais.
+
+## Question
+
+Pourquoi la crise américaine se propage-t-elle à l'Europe ?
+
+- [ ] Parce que l'Europe n'avait aucun lien avec les États-Unis.
+- [ ] Parce que l'Europe avait déjà adopté le New Deal.
+- [ ] Parce que le Japon envahit l'Europe.
+- [x] Parce que les banques américaines rapatrient les capitaux prêtés à l'Europe, surtout à l'Allemagne.
+
+> Privées de crédits américains, les banques européennes font faillite en 1931 (Autriche, Allemagne).
+
+## Question
+
+Combien de chômeurs compte environ l'Allemagne en 1932 ?
+
+- [ ] $60\,000$
+- [ ] $600\,000$
+- [x] $6$ millions
+- [ ] $60$ millions
+
+> Avec environ $6$ millions de chômeurs, l'Allemagne est l'un des pays les plus touchés par la crise.

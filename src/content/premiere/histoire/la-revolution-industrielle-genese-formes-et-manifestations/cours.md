@@ -59,8 +59,8 @@ Ne dis pas que la révolution industrielle a commencé en France ou en Allemagne
 | **Machine à vapeur** (Watt, 1769) | l’énergie ne dépend plus de l’eau ni du vent | locomotives, machines-outils |
 | **Charbon** | combustible abondant qui alimente usines et foyers | bassins du Nord (Ruhr, Newcastle) |
 | **Filature et tissage mécaniques** | le coton devient le premier secteur | Manchester, Lille |
-| **Usine** | grands bâtiments, division du travail, horaires | 1re usine : **Ironbridge** (1779) |
-| **Chemins de fer** (1825) | transport rapide des marchandises et des hommes | **Londres-Manchester** (1830) |
+| **Usine** | grands bâtiments, division du travail, horaires | 1re filature : **Cromford** (Arkwright, 1771) |
+| **Chemins de fer** (1825) | transport rapide des marchandises et des hommes | **Liverpool-Manchester** (1830) |
 :::
 
 :::methode Décrire une manifestation industrielle

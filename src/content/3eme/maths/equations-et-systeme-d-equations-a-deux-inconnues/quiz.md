@@ -46,3 +46,135 @@ Un bus de Dakar à Thiès vend 40 billets pour 75 000 F. Billets d’adulte : 25
 - [x] 25
 
 > Avec $x + y = 40$ et $2500x + 1500y = 75\,000$, on trouve $x = 15$ et $y = 25$. Vérification : $15 \times 2500 + 25 \times 1500 = 37\,500 + 37\,500 = 75\,000$ F. ✓
+
+## Question
+
+Le couple $(2\,; 3)$ est-il solution du système $x + y = 5$ et $x - y = -1$ ?
+
+- [x] Oui, il vérifie les deux équations.
+- [ ] Non, il ne vérifie que la première équation.
+- [ ] Non, il ne vérifie que la seconde équation.
+- [ ] Non, il ne vérifie aucune des deux équations.
+
+> $2 + 3 = 5$ ✓ et $2 - 3 = -1$ ✓. Le couple vérifie **les deux** équations : c'est la solution du système.
+
+## Question
+
+Quelle est la solution du système $x + y = 10$ et $x - y = 4$ ?
+
+- [ ] $(3\,; 7)$
+- [ ] $(6\,; 4)$
+- [x] $(7\,; 3)$
+- [ ] $(5\,; 5)$
+
+> En additionnant membre à membre : $2x = 14$, donc $x = 7$. Puis $y = 10 - 7 = 3$. Vérification : $7 - 3 = 4$. ✓
+
+## Question
+
+Quelle est la solution du système $y = 2x$ et $x + y = 9$ ?
+
+- [ ] $(2\,; 7)$
+- [x] $(3\,; 6)$
+- [ ] $(6\,; 3)$
+- [ ] $(4{,}5\,; 9)$
+
+> Substitution : $x + 2x = 9$, soit $3x = 9$ et $x = 3$. Puis $y = 2 \times 3 = 6$.
+
+## Question
+
+Lequel de ces couples est une solution de l'équation $2x + y = 7$ ?
+
+- [ ] $(2\,; 2)$
+- [ ] $(3\,; 2)$
+- [ ] $(0\,; 6)$
+- [x] $(1\,; 5)$
+
+> $2 \times 1 + 5 = 7$ ✓. Les autres donnent $6$, $8$ et $6$. Une équation à deux inconnues a une infinité de solutions ; $(1\,; 5)$ en est une.
+
+## Question
+
+Quelle est la solution du système $3x + 2y = 12$ et $x - 2y = -4$ ?
+
+- [x] $(2\,; 3)$
+- [ ] $(3\,; 2)$
+- [ ] $(4\,; 0)$
+- [ ] $(2\,; -3)$
+
+> En additionnant les deux équations, les $y$ s'éliminent : $4x = 8$, donc $x = 2$. Puis $2 - 2y = -4$, soit $y = 3$.
+
+## Question
+
+Les deux droites associées à un système sont **parallèles** (et distinctes). Combien le système a-t-il de solutions ?
+
+- [ ] Une seule.
+- [ ] Deux.
+- [x] Aucune.
+- [ ] Une infinité.
+
+> La solution d'un système correspond au point d'intersection des droites. Des droites parallèles distinctes ne se coupent pas : **aucune** solution.
+
+## Question
+
+Combien de solutions a le système $x + y = 3$ et $2x + 2y = 6$ ?
+
+- [ ] Aucune.
+- [ ] Une seule.
+- [ ] Deux.
+- [x] Une infinité.
+
+> La seconde équation est la première multipliée par $2$ : les deux droites sont **confondues**, donc tous leurs points sont des solutions.
+
+## Question
+
+$3$ stylos et $2$ cahiers coûtent $1\,300$ F ; $1$ stylo et $2$ cahiers coûtent $900$ F. Quel est le prix d'un stylo ?
+
+- [ ] $300$ F
+- [x] $200$ F
+- [ ] $350$ F
+- [ ] $400$ F
+
+> En soustrayant la seconde équation de la première : $2$ stylos coûtent $1\,300 - 900 = 400$ F, donc un stylo coûte $200$ F (et un cahier $350$ F).
+
+## Question
+
+La somme de deux nombres est $50$ et leur différence est $12$. Quels sont ces nombres ?
+
+- [ ] $25$ et $25$
+- [ ] $38$ et $12$
+- [ ] $30$ et $20$
+- [x] $31$ et $19$
+
+> $x + y = 50$ et $x - y = 12$. En additionnant : $2x = 62$, $x = 31$, puis $y = 19$. Vérification : $31 - 19 = 12$. ✓
+
+## Question
+
+On résout $y = 7 - x$ et $y = 10 - 2x$ par la méthode de **comparaison**. Quelle équation obtient-on ?
+
+- [ ] $7 - x = 10$
+- [x] $7 - x = 10 - 2x$
+- [ ] $7 + 10 = x + 2x$
+- [ ] $y = 17 - 3x$
+
+> On égale les deux expressions de $y$ : $7 - x = 10 - 2x$, d'où $x = 3$ puis $y = 4$.
+
+## Question
+
+On a trouvé $x = 4$ et $y = -1$. Comment écrit-on la solution du système ?
+
+- [ ] $(-1\,; 4)$
+- [x] $(4\,; -1)$
+- [ ] $\{4\} \cup \{-1\}$
+- [ ] $x + y = 3$
+
+> La solution est un **couple** écrit dans l'ordre des inconnues : $(x\,; y) = (4\,; -1)$.
+
+## Question
+
+Les droites d'équations $y = x + 1$ et $y = -x + 5$ se coupent en un point. Lequel ?
+
+- [ ] $(3\,; 2)$
+- [ ] $(1\,; 2)$
+- [x] $(2\,; 3)$
+- [ ] $(0\,; 1)$
+
+> On résout $x + 1 = -x + 5$ : $2x = 4$, $x = 2$, puis $y = 2 + 1 = 3$. Le point d'intersection est $(2\,; 3)$.

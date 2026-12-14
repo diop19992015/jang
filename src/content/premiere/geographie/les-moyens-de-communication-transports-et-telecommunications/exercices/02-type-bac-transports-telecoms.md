@@ -17,10 +17,10 @@ indices:
 
 | Mode | Part en volume | Part en valeur | Coût relatif (USD/t.km) |
 | --- | --- | --- | --- |
-| Maritime | 90 % | 80 % | 0,01 |
-| Routier | 5 % | 10 % | 0,10 |
-| Ferroviaire | 4 % | 8 % | 0,05 |
-| Aérien | 1 % | 2 % | 0,25 |
+| Maritime | 80 % | 65 % | 0,01 |
+| Routier | 12 % | 3 % | 0,10 |
+| Ferroviaire | 7 % | 2 % | 0,05 |
+| Aérien | < 1 % | 30 % | 0,25 |
 
 **Document B.** « Le port de Dakar, situé sur la pointe ouest de l’Afrique, est un port en eaux profondes qui assure le transit du Mali, de la Guinée, de la Guinée-Bissau et de la Gambie ; son trafic dépasse 20 millions de tonnes. » (d’après le Port Autonome de Dakar)
 
@@ -48,7 +48,7 @@ Le document A est un **tableau de données chiffrées** (tableau comparatif des 
 
 **2. Maritime vs aérien (3 pts).**
 
-Le maritime assure **90 %** des volumes mais seulement **80 %** de la valeur, à un coût de **0,01 USD/t.km** ; l’aérien ne pèse que **1 %** des volumes et **2 %** de la valeur, à **0,25 USD/t.km**, soit **25 fois plus cher**. Ainsi, l’aérien est vingt-cinq fois plus coûteux par tonne transportée, mais le maritime déplace vingt-cinq fois plus de marchandises : les deux modes sont complémentaires, le premier pour les gros volumes, le second pour les produits rapides et chers.
+Le maritime assure **80 %** des volumes et environ **65 %** de la valeur, à un coût de **0,01 USD/t.km** ; l’aérien pèse moins de **1 %** des volumes mais environ **30 %** de la valeur, à **0,25 USD/t.km**, soit **25 fois plus cher**. L’aérien transporte donc des produits légers et très chers (électronique, médicaments, produits frais), tandis que le maritime déplace les gros volumes à bas coût : les deux modes sont complémentaires, le premier pour les marchandises lourdes, le second pour les produits rapides et chers.
 
 **3. Domination du maritime (3 pts).**
 

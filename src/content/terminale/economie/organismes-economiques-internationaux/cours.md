@@ -99,13 +99,13 @@ L'**OMC**, créée en 1995 (succède au GATT), est l'organisation qui **régule 
 | Organisation | Rôle |
 | --- | --- |
 | **UEMOA** | union monétaire de 8 pays d'Afrique de l'Ouest : franc CFA, **BCEAO**, tarifs communs, libre circulation |
-| **CEDEAO** | communauté de 15 pays : marché commun, libre circulation des personnes, énergie, sécurité |
+| **CEDEAO** | communauté de 12 pays : marché commun, libre circulation des personnes, énergie, sécurité |
 | **UA** (Union africaine) | organisation continentale : paix, intégration, Agenda 2063 |
 | **OCDE, G20** | forums des pays riches et émergents qui fixent des règles (fiscalité, climat) |
 :::
 
 :::remarque Le cas particulier de la zone franc
-Le Sénégal partage sa monnaie avec la **BCEAO** (15 pays de l'UEMOA) : la politique monétaire est **commune**, garantie (historiquement) puis ancrée à l'euro. C'est l'illustration concrète d'une organisation régionale qui encadre les taux de change et les réserves.
+Le Sénégal partage sa monnaie avec la **BCEAO** (8 pays de l'UEMOA) : la politique monétaire est **commune**, garantie (historiquement) puis ancrée à l'euro. C'est l'illustration concrète d'une organisation régionale qui encadre les taux de change et les réserves.
 
 :::
 

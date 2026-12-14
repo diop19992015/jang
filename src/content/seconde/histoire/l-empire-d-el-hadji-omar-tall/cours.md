@@ -15,7 +15,7 @@ demo: false
 ## Qui est El Hadji Omar Tall ?
 
 :::definition El Hadji Omar Tall
-**El Hadji Omar Tall** (1797-1864) est un érudit et un chef de guerre **pulaar** originaire du **Fouta Toro** (vallée du fleuve Sénégal). Parti faire le **pèlerinage à La Mecque**, il revient avec le titre d’**El Hadji** et l’autorité religieuse de la confrérie **tidjane** : il lance un **jihad** en 1852 qui fonde un vaste empire dans le Soudan occidental, du Fouta Toro au fleuve Niger.
+**El Hadji Omar Tall** (1797-1864) est un érudit et un chef de guerre **pulaar** originaire du **Fouta Toro** (vallée du fleuve Sénégal). Parti faire le **pèlerinage à La Mecque**, il revient avec le titre d’**El Hadji** et l’autorité religieuse de la confrérie **tidjane** : installé à **Dinguiraye** (Fouta-Djalon), il lance en 1852 un **jihad** qui fonde un vaste empire dans le Soudan occidental, du haut Sénégal au fleuve Niger.
 :::
 
 :::formule La fiche de repère
@@ -26,7 +26,7 @@ demo: false
 | Formation | écoles coraniques du Fouta Toro, études religieuses |
 | Pèlerinage | **La Mecque** (années 1820) : titre d’El Hadji, confrérie **tidjane** |
 | Jihad | **1852**, départ du Fouta Toro |
-| Empire | Fouta Toro, Kaarta, Ségou, Djenné, Timbuktu |
+| Empire | Dinguiraye, Kaarta, Ségou, Macina (Hamdallahi, Djenné) |
 | Mort | **1864**, dans la région du Niger |
 | Héritage | l’empire se disloque en plusieurs États après sa mort |
 :::
@@ -39,14 +39,14 @@ demo: false
 ## La formation : du Fouta Toro à La Mecque
 
 :::methode Les quatre étapes de sa formation
-1. **Éducation** : il naît et se forme dans le **Fouta Toro**, foyer religieux depuis la révolution Torodo (1727).
+1. **Éducation** : il naît et se forme dans le **Fouta Toro**, foyer religieux depuis la révolution Torodo (1776).
 2. **Études** : il approfondit la doctrine dans les écoles coraniques et devient maître.
 3. **Pèlerinage** : dans les années 1820, il part à **La Mecque** ; sur le retour, il se lie à la confrérie **tidjane** (Tijaniyya), en pleine expansion en Afrique de l’Ouest.
 4. **Retour** : il revient au Fouta Toro comme **marabout respecté**, prêchant la réforme et la purification de la pratique religieuse.
 :::
 
 :::exemple Ce qu’il rapporte du pèlerinage
-Omar Tall revient avec le **titre d’El Hadji**, des textes religieux, l’affiliation à la confrérie tidjane et une méthode d’enseignement nouvelle. Il devient **professeur** au Fouta Toro, où ses cours attirent de nombreux disciples — futurs cadres de son empire. Le pèlerinage fait de lui un **savant international**, en relation avec le monde arabe.
+Omar Tall revient avec le **titre d’El Hadji**, des textes religieux, l’affiliation à la confrérie tidjane et une méthode d’enseignement nouvelle. Après de longs séjours à Sokoto, au Macina et à Ségou, il s’installe comme **professeur** au Fouta-Djalon (Diégounko, puis Dinguiraye), où ses cours attirent de nombreux disciples — futurs cadres de son empire. Le pèlerinage fait de lui un **savant international**, en relation avec le monde arabe.
 
 :::
 
@@ -81,7 +81,7 @@ Le **jihad** est d’abord un **effort religieux** : dans le programme, il dési
 | **1852** | jihad dans le **Fouta Toro** : victoire sur les imams locaux |
 | 1854-1860 | conquête du **Kaarta** et de la région du fleuve **Niger** |
 | 1861 | prise de **Ségou**, capitale du royaume toucouleur |
-| 1861-1863 | prise de **Djenné** puis de **Timbuktu** |
+| 1862 | prise de **Hamdallahi**, capitale du **Macina** (et de Djenné) ; échec devant **Tombouctou** en 1863 |
 | **1864** | mort d’Omar Tall, empire fragile |
 :::
 
@@ -92,11 +92,11 @@ Le **jihad** est d’abord un **effort religieux** : dans le programme, il dési
 | **Religion** | islam tidjane, charia, prédication, écoles coraniques |
 | **Armée** | troupes de disciples (**talibés**) et soldats devenus régiments |
 | **Économie** | agriculture du fleuve, commerce transsaharien (or, sel, tissus) |
-| **Capitales** | plusieurs capitales successives, du Fouta Toro au Niger |
+| **Capitales** | plusieurs capitales successives : Dinguiraye, Nioro, Ségou, Hamdallahi |
 :::
 
 :::remarque Une économie de conquête
-L’empire contrôle les **routes commerciales** du fleuve Niger : Djenné et Timbuktu, villes marchandes, financent l’État. Les butins de guerre et la zakat complètent les ressources. C’est le même ressort économique que les empires du Soudan (Ghana, Mali, Songhaï) étudiés plus tôt.
+L’empire contrôle les **routes commerciales** du fleuve Niger : Ségou et Djenné, villes marchandes, financent l’État. Les butins de guerre et la zakat complètent les ressources. C’est le même ressort économique que les empires du Soudan (Ghana, Mali, Songhaï) étudiés plus tôt.
 
 :::
 
@@ -105,7 +105,7 @@ L’empire contrôle les **routes commerciales** du fleuve Niger : Djenné et Ti
 :::formule La fin de l’empire
 | Étape | Détail |
 | --- | --- |
-| Résistances | villes prises (Ségou, Timbuktu) se révoltent, alliances ennemies |
+| Résistances | le Macina se soulève (1863), appuyé par les Kounta de Tombouctou ; alliances ennemies |
 | Surmenage | l’empire est trop vaste pour être contrôlé depuis une capitale unique |
 | **1864** | mort d’**El Hadji Omar Tall** dans la région du Niger |
 | Dislocation | le royaume se morcelle en plusieurs États dirigés par ses proches |
@@ -141,7 +141,7 @@ El Hadji Omar Tall est **né au Fouta Toro**, dans le Sénégal actuel : son jih
 1. **Situer** : 1797-1864, Fouta Toro, Afrique de l’Ouest.
 2. **Formation** : écoles du Fouta Toro → **La Mecque** → confrérie tidjane.
 3. **Jihad de 1852** : causes religieuses et politiques.
-4. **Expansion** : Fouta Toro → Ségou → Djenné → Timbuktu.
+4. **Expansion** : Dinguiraye → Kaarta (Nioro) → Ségou → Macina (Hamdallahi).
 5. **Chute et héritage** : mort en 1864, morcellement, États toucouleurs.
 :::
 
@@ -150,7 +150,7 @@ El Hadji Omar Tall est **né au Fouta Toro**, dans le Sénégal actuel : son jih
 - **El Hadji Omar Tall** (1797-1864), né au **Fouta Toro** (Sénégal), est le grand chef de la poussée islamique du XIXe siècle.
 - Sa légitimité vient du **pèlerinage à La Mecque** (titre d’El Hadji) et de la confrérie **tidjane**.
 - En **1852**, il déclare le **jihad** et renverse les autorités du Fouta Toro.
-- Son empire s’étend du Fouta Toro au **Niger** : **Ségou** (1861), **Djenné**, **Timbuktu**.
+- Son empire s’étend du haut Sénégal au **Niger** : **Nioro** (Kaarta), **Ségou** (1861), **Hamdallahi** (Macina, 1862).
 - L’empire réunit pouvoir religieux, armée de disciples et contrôle des **routes commerciales**.
 - Sa mort en **1864** entraîne le **morcellement** de l’empire en plusieurs États toucouleurs.
 - Héritage : expansion de la confrérie **tidjane**, essor des écoles coraniques, modèle du **jihad** comme facteur de création d’États.

@@ -25,10 +25,10 @@ Conséquence : population et économie se concentrent là où l’eau et la terr
 :::formule Ethnies et langues
 | Famille linguistique | Répartition | Exemples |
 | --- | --- | --- |
-| **Bantoue** | Afrique centrale et australe (majoritaire) | Swahili, zulu, yoruba, ewe |
+| **Bantoue** | Afrique centrale et australe (majoritaire) | Swahili, zulu, lingala, kikongo |
 | **Nilo-saharienne** | Sahel et Soudan | Kanuri, songhaï, dinka |
-| **Mandé / kwa / atlantique** | Afrique de l’Ouest | Bambara, wolof, sérère, peul |
-| Langues officielles héritées | Tout le continent | **français, anglais, portugais, arabe** |
+| **Mandé / kwa / atlantique** | Afrique de l’Ouest | Bambara, malinké (mandé) ; yoruba, ewe (kwa) ; wolof, sérère, peul (atlantique) |
+| Langues officielles | Tout le continent | **français, anglais, portugais** (héritées de la colonisation), arabe, swahili |
 :::
 
 ## Les quatre périodes et leurs repères
@@ -38,7 +38,7 @@ Conséquence : population et économie se concentrent là où l’eau et la terr
 | --- | --- | --- |
 | Préhistoire et antiquité | Jusqu’au IVe s. | **Olduvai**, Omo : berceau de l’humanité (Homo sapiens) ; néolithique ; **Nok** (fer) ; Aksum, Nubie |
 | Royaumes et empires | IVe - XVIe s. | **Empire du Ghana** (IVe-XIe s.), **Mali** (XIIIe-XVe s., Soundjata), **Songhai** (XVe-XVIe s.) ; **Kilwa**, Swahili ; **Great Zimbabwe** |
-| Traite et contacts européens | XVe - XIXe s. | **Traite atlantique** des Noirs (début XVIe s.) ; royaumes du Bénin ; royaumes du Sénégal (Jolof, Cayor, Djolof) |
+| Traite et contacts européens | XVe - XIXe s. | **Traite atlantique** des Noirs (début XVIe s.) ; royaumes du Bénin ; royaumes du Sénégal (Jolof, Cayor, Baol, Waalo) |
 | Colonisation et décolonisation | 1885 - aujourd’hui | **Conférence de Berlin** (1884-1885), résistances (Samori Touré, Béhanzin), **1960** (17 indépendances), **OUA (1963)** |
 :::
 
@@ -65,8 +65,8 @@ Conséquence : population et économie se concentrent là où l’eau et la terr
 | Position | **Extrême ouest** de l’Afrique, pointe du continent |
 | Fleuves | **Sénégal** (frontière nord), **Gambie** (enclave), **Casamance** (sud) |
 | Climats | Sahel au nord (région de Saint-Louis, Matam), savane centre, zone soudanienne et humide au sud |
-| Villes | **Dakar** (cap-vert, capitale), Saint-Louis, Thiès, Kaolack, Saint-Louis |
+| Villes | **Dakar** (cap-vert, capitale), Saint-Louis, Thiès, Kaolack, Ziguinchor |
 | Population | Peuples wolof (majoritaire), sérère, peul, toucouleur, diola, mandingue |
-| Religion | Islam (tijanisme, mouridisme, khadrisme), christianisme, religions traditionnelles |
+| Religion | Islam (confréries tidjane, mouride, qadiriyya, layène), christianisme, religions traditionnelles |
 | Rôle historique | Carrefour atlantique : traite, échanges, puis siège de l’AOF et laboratoire de la décolonisation |
 :::

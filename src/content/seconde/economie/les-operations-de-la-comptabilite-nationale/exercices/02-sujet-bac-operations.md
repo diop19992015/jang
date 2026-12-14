@@ -17,7 +17,7 @@ indices:
 3. Une entreprise exporte des conserves de poisson pour 300 millions FCFA.
 4. L’État prélève 500 millions FCFA de TVA.
 5. Une entreprise emprunte 20 millions FCFA à une banque pour agrandir son usine.
-6. Un ménage reçoit 300 000 FCFA de Bourse de solidarité.
+6. Un ménage reçoit 100 000 FCFA par an de bourse de sécurité familiale.
 7. Une banque collecte 50 millions FCFA de dépôts d’épargnants.
 
 **1.** Définir : *production*, *consommation*, *investissement*.
@@ -50,7 +50,7 @@ indices:
 
 **4.** Les opérations 5 et 7 forment la chaîne du financement : la banque **collecte l’épargne** des ménages (op. 7 : dépôts) et la **retransforme en crédit** (op. 5) auprès de l’entreprise qui veut agrandir son usine. Sans ces opérations financières, l’épargne resterait dormante et l’entreprise ne pourrait pas acheter ses machines : c’est l’intermédiation financière qui relie l’épargne disponible des ménages à l’investissement des entreprises, moteur de la production future.
 
-**5.** L’opération 4 est un **prélèvement obligatoire** : l’État prend une partie des revenus (TVA payée par tous) en contrepartie de services publics collectifs (écoles, routes, santé) — elle **réduit** le revenu disponible. L’opération 6 est un **transfert** : l’État verse une somme (Bourse de solidarité) **sans contrepartie individuelle** — elle **augmente** le revenu disponible d’un ménage modeste. Ensemble, ils illustrent la redistribution : les prélèvements financent les transferts, qui relèvent les revenus des ménages les moins dotés et soutiennent ainsi leur consommation.
+**5.** L’opération 4 est un **prélèvement obligatoire** : l’État prend une partie des revenus (TVA payée par tous) en contrepartie de services publics collectifs (écoles, routes, santé) — elle **réduit** le revenu disponible. L’opération 6 est un **transfert** : l’État verse une somme (bourse de sécurité familiale) **sans contrepartie individuelle** — elle **augmente** le revenu disponible d’un ménage modeste. Ensemble, ils illustrent la redistribution : les prélèvements financent les transferts, qui relèvent les revenus des ménages les moins dotés et soutiennent ainsi leur consommation.
 
 :::remarque Ce que le correcteur attend
 - Trois définitions exactes (1,5 points).

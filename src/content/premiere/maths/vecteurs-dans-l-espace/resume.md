@@ -42,7 +42,7 @@ $(\vec{u}\,;\,\vec{v}\,;\,\vec{w})$ base $\iff$ vecteurs **non coplanaires** $\i
 :::formule Repère et distances
 Repère $(O\,;\,\vec{u}\,;\,\vec{v}\,;\,\vec{w})$ : origine + base. Repère **orthonormé** :
 $$
-\overline{AB} = \sqrt{(x_B - x_A)^2 + (y_B - y_A)^2 + (z_B - z_A)^2}
+AB = \sqrt{(x_B - x_A)^2 + (y_B - y_A)^2 + (z_B - z_A)^2}
 $$
 :::
 

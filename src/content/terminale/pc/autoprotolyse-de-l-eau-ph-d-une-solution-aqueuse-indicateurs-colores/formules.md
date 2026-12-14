@@ -107,23 +107,23 @@ $$
 :::formule Tableau des indicateurs
 | Indicateur | Couleur acide | Couleur basique | $pH_v$ |
 | --- | --- | --- | --- |
-| Orange de méthyle | rouge | jaune | 3,3 – 4,5 |
-| Rouge de méthyle | rouge | jaune | 4,3 |
+| Orange de méthyle (hélianthine) | rouge | jaune | 3,1 – 4,4 |
+| Rouge de méthyle | rouge | jaune | 4,2 – 6,2 |
 | Tournesol | rouge | bleu | 5 – 8 |
 | Bleu de bromothymol | jaune | bleu | 6,0 – 7,6 |
-| Phénolphtaléin | incolore | rose | 8 – 10 |
+| Phénolphtaléine | incolore | rose | 8 – 10 |
 | Vert de brome | jaune | bleu | 4,0 – 5,6 |
 
-Exemple : virage d’un dosage à pH 8,3 → **phénolphtaléin** (virage incolore → rose à 8 – 10).
+Exemple : virage d’un dosage à pH 8,3 → **phénolphtaléine** (virage incolore → rose à 8 – 10).
 :::
 
 :::remarque Indicateurs naturels
-Jus de chou rouge (rouge en acide / bleu en base), curcumine (jaune → rouge, virage ≈ 6 – 8), Betterave, bougainvillier : utilisables pour une mesure qualitative du pH (expériences scolaires au Sénégal).
+Jus de chou rouge (rouge en acide / bleu en base), curcumine (jaune → rouge, virage ≈ 7,4 – 8,6), betterave, bougainvillier : utilisables pour une mesure qualitative du pH (expériences scolaires au Sénégal).
 :::
 
 :::remarque Choix de l’indicateur pour un dosage
 L’indicateur convient si sa **zone de virage** est comprise dans la portion **verticale** de la courbe de dosage :
 - acide fort / base forte : équivalence pH 7 → bleu de bromothymol ou tournesol ;
-- base forte / acide faible : équivalence acide (pH ≈ 5) → orange de méthyle ;
-- acide faible / base forte : équivalence basique (pH ≈ 9) → phénolphtaléin.
+- base faible / acide fort : équivalence acide (pH ≈ 5) → rouge de méthyle ;
+- acide faible / base forte : équivalence basique (pH ≈ 9) → phénolphtaléine.
 :::

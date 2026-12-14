@@ -32,14 +32,14 @@ objectifs:
 :::
 
 :::formule Repères du Sénégal
-**Fouta Djallon** : 1 538 m (plateaux) · **Niayes** : < 50 m · **Casamance** : plaines ≈ 0 m · **Almadies** : falaises du Cap-Vert · **Ferlo** : dunes.
+**Kédougou** : ≈ 600 m (point culminant du Sénégal) · **Fouta-Djalon** (Guinée) : 1 538 m · **Niayes** : < 50 m · **Casamance** : plaines ≈ 0 m · **Almadies** : falaises du Cap-Vert · **Ferlo** : dunes.
 
 :::
 
 ## Méthode express
 
 1. **Titre, légende, échelle** avant tout dessin.
-2. **Orthographe** : Fouta Djallon, Niokolo-Koba, Casamance.
+2. **Orthographe** : Fouta-Djalon (ou Djallon), Niokolo-Koba, Casamance.
 3. **Reporter** les altitudes sur deux axes, puis **relier** les points.
 4. **Ombrer** le sous-sol et signer l’**exagération verticale**.
 5. **Relire** : la forme correspond-elle bien aux lignes de niveau ?

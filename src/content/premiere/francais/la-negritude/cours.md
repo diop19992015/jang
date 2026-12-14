@@ -86,7 +86,7 @@ Créé par **Césaire** en 1935, sur le modèle de *négritude* (trait de « nè
 :::
 
 :::exemple Lire un poème en une analyse
-David Diop, *Coups de pilon* : l’**anaphore** « Le pilon tonne / le pilon frappe » reproduit le **rythme du geste** ; le pilon devient métaphore du travail forcé et de l’oppression. Le **vers libre** refuse la métrique coloniale : la forme elle-même est un acte de résistance.
+David Diop, *Coups de pilon* (1956) : le titre évoque le **geste répété** du pilon qui écrase le mil ; dans « Afrique », l’**anaphore** « Afrique mon Afrique / Afrique des fiers guerriers… » martèle l’appel au continent et à sa dignité. Le **vers libre** refuse la métrique coloniale : la forme elle-même est un acte de résistance.
 :::
 
 :::piege Trois pièges du commentaire de Négritude

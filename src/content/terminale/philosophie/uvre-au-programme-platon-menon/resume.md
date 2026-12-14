@@ -25,7 +25,7 @@ demo: false
 :::
 
 :::formule La méthode de Socrate : la maïeutique
-Le maître **ne transmet pas** : il pose des questions pour faire **accoucher** la compréhension de l’autre. « Je suis comme une sage-femme : je suis stérile, mais j’aide les autres à enfanter. » L’enseignement est un **dialogue**, pas une récitation.
+Le maître **ne transmet pas** : il pose des questions pour faire **accoucher** la compréhension de l’autre. Dans le *Théétète*, Socrate se compare à une sage-femme : stérile lui-même, il aide les autres à enfanter. L’enseignement est un **dialogue**, pas une récitation.
 :::
 
 ## Méthode express

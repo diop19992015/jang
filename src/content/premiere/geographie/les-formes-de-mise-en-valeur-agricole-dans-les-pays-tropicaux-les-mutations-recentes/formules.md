@@ -31,9 +31,9 @@
 | --- | --- |
 | **1960-1980** | aménagements rizicoles de la vallée du fleuve (Richard-Toll) |
 | **1970s** | sécheresses → appels à la « révolution verte », forages |
-| **1980s-1990s** | libéralisation, retrait de l’État, coopératives |
-| **2000s** | PSE agricole : soutien aux intrants et au foncier |
-| **2014** | libéralisation du marché de l’arachide, création de la **CNIAA** |
+| **1980s-1990s** | libéralisation, retrait de l’État, interprofession arachide **CNIA** (1992) |
+| **2008-2014** | GOANA (2008) puis PRACAS (2014, volet agricole du PSE) : soutien aux intrants |
+| **2021** | lancement du **PROCASEF** (cadastre et sécurisation foncière) |
 | **2020s** | assurance récolte, mobile banking, agriculture biologique |
 
 :::
@@ -51,7 +51,7 @@
 :::
 
 :::remarque Les leviers du changement
-**Coopératives** (pouvoir de négociation) · **PAF** (titres fonciers) · **crédit et micro-assurance** (protection contre la sécheresse) · **agro-industrie** (huileries, sucrerie) · **téléphonie mobile** (prix, paiements).
+**Coopératives** (pouvoir de négociation) · **PROCASEF** (cadastre, actes fonciers) · **crédit et micro-assurance** (protection contre la sécheresse) · **agro-industrie** (huileries, sucrerie) · **téléphonie mobile** (prix, paiements).
 
 :::
 

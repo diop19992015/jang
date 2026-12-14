@@ -19,7 +19,7 @@ objectifs:
 | Fleuve Casamance | riz, bolongs, pêche |
 | Delta du Saloum | pêche, mangroves, parc national |
 | Lac de Guiers | **eau potable de Dakar**, riziculture |
-| Nappes phréatiques | villages, petits irrigations |
+| Nappes phréatiques | villages, petite irrigation |
 | Pluies (mousson) | agriculture pluviale, 100-1 500 mm |
 :::
 
@@ -27,7 +27,7 @@ objectifs:
 - **Manantali** (barrage sur le fleuve Sénégal, au Mali) : électricité + régularisation du débit pour l’irrigation.
 - **Diama** (en embouchure) : bloque l’intrusion d’eau de mer → protège l’irrigation.
 - **Conduite du Lac de Guiers** (≈ 180 km) : eau potable de Dakar.
-- **Usines de dessalement** : complètent l’alimentation de Dakar.
+- **Dessalement de l’eau de mer** (usine des Mamelles) : compléter l’alimentation de Dakar.
 :::
 
 :::formule Eau et production alimentaire
@@ -46,7 +46,7 @@ objectifs:
 :::formule Les problèmes de l’eau
 | Problème | Exemple |
 | --- | --- |
-| Sécheresses récurrentes | 1970-1990, 2020-2023 → récoltes en baisse |
+| Sécheresses récurrentes | 1970-1990, puis 2011-2012 → récoltes en baisse |
 | Irrégularité des pluies | mousson variable |
 | Stress hydrique urbain | Dakar : rationnement, dessalement |
 | Salinisation | eau de mer dans les nappes (Diama la freine) |
@@ -55,7 +55,7 @@ objectifs:
 :::
 
 :::formule Les solutions
-**Stockage** (Manantali) · **irrigation** (vallée, Niayes) · **dessalement** · **économie d’eau** (goutte-à-goutte) · **assainissement** · **reboisement** · **coopération** (OMVS : Sénégal-Mali-Mauritanie ; CILSS).
+**Stockage** (Manantali) · **irrigation** (vallée, Niayes) · **dessalement** · **économie d’eau** (goutte-à-goutte) · **assainissement** · **reboisement** · **coopération** (OMVS : Sénégal, Mali, Mauritanie, Guinée ; CILSS).
 :::
 
 ## Méthode express

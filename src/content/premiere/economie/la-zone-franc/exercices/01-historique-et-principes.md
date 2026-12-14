@@ -29,10 +29,10 @@ indices:
 **1.** La **zone franc** est l’ensemble des pays qui utilisent une monnaie commune **garantie et convertissable** par la France : le franc CFA (XOF pour l’Afrique de l’Ouest, émis par la **BCEAO**) et le franc CFP. Le Sénégal en est membre depuis **1945** : sa monnaie a une valeur **fixe** et peut être échangée librement contre toute devise grâce à la garantie française.
 
 **2.**
-- **1962** : création de la **BCEAO**, banque centrale des huit pays de l’UEMOA, siège à **Dakar**.
+- **1962** : traité de l’**UMOA** ; la **BCEAO**, créée en 1959, devient la banque centrale commune (aujourd’hui des huit pays de l’UEMOA, siège à **Dakar**).
 - **1994** : **dévaluation de 50 %** du franc CFA (12 janvier), pour restaurer la compétitivité-prix après la chute des cours.
 - **1999** : adoption de l’**euro** par la France : le franc CFA est aligné sur l’euro, parité fixe de **1 € = 655,957 FCFA**.
-- **2019-2020** : accords d’**Ouagadougou** : réforme de la zone franc (retrait des représentants français des instances) et préparation de la monnaie **Eco**.
+- **2019-2020** : accord signé à **Abidjan** le 21 décembre 2019 : réforme de la zone franc (retrait des représentants français des instances) et préparation de la monnaie **Eco**.
 
 **3.** Les quatre principes : (1) la **parité fixe** avec l’euro ; (2) la **convertibilité garantie** par la France ; (3) la **transférabilité libre** des capitaux et profits ; (4) la **politique monétaire unique**, conduite par la seule BCEAO pour toute la zone.
 

@@ -4,7 +4,7 @@ difficulte: 3
 type: bac
 indices:
   - Trace à l’échelle : convertis les distances en cm, puis divise par le facteur d’échelle.
-  - Rayons droits passant par les bords de la source et de l’objet ; nomme ombre propre et pénombre.
+  - Rayons droits passant par les bords de la source et de l’objet ; nomme ombre portée et pénombre.
   - Pour les éclipses, écris l’alignement complet dans le bon ordre.
 ---
 
@@ -15,8 +15,8 @@ indices:
 **Partie A — Ombre sur le mur** (4 points)
 
 1. Donner la distance totale lampe–mur. (0,5 pt)
-2. Décrire les deux rayons à tracer pour délimiter l’**ombre propre** du stylo sur le mur. (1,5 pt)
-3. Calculer la hauteur de l’ombre propre sur le mur (rapport de similitude : l’objet est à $40\ \mathrm{cm}$ de la source et à $100\ \mathrm{cm}$ de la source au total). (1,5 pt)
+2. Décrire les deux rayons à tracer pour délimiter l’**ombre portée** du stylo sur le mur. (1,5 pt)
+3. Calculer la hauteur de l’ombre portée sur le mur (rapport de similitude : l’objet est à $40\ \mathrm{cm}$ de la source et à $100\ \mathrm{cm}$ de la source au total). (1,5 pt)
 4. Quelle zone du mur reçoit une lumière partielle ? Nommer cette zone. (0,5 pt)
 
 **Partie B — Chambre noire** (3 points)
@@ -43,11 +43,11 @@ $$
 
 La distance totale entre la lampe et le mur est $100\ \mathrm{cm}$.
 
-**2. Les rayons de l’ombre propre.**
+**2. Les rayons de l’ombre portée.**
 
-L’ombre propre est délimitée par les rayons **limites** passant par les **deux bords de la source** (haut et bas de la lampe) et **tangentant le stylo** : ils touchent le bord supérieur du stylo puis continuent en ligne droite jusqu’au mur. Le haut de l’ombre propre sur le mur est donné par le rayon passant par le haut de la lampe et le haut du stylo ; le bas de l’ombre propre par le rayon passant par le bas de la lampe et le bas du stylo. Tous ces rayons sont **rectilignes** (propagation rectiligne).
+L’ombre portée est délimitée par les rayons **limites** passant par les **deux bords de la source** (haut et bas de la lampe) et **tangentant le stylo** : ils touchent le bord supérieur du stylo puis continuent en ligne droite jusqu’au mur. Le haut de l’ombre portée sur le mur est donné par le rayon passant par le haut de la lampe et le haut du stylo ; le bas de l’ombre portée par le rayon passant par le bas de la lampe et le bas du stylo. Tous ces rayons sont **rectilignes** (propagation rectiligne).
 
-**3. Hauteur de l’ombre propre.**
+**3. Hauteur de l’ombre portée.**
 
 Le triangle formé par la source et l’écran a pour base $D = 100\ \mathrm{cm}$ ; l’objet est à $d_1 = 40\ \mathrm{cm}$ de la source. Par **similitude** :
 
@@ -55,17 +55,17 @@ $$
 \frac{h_{\text{ombre}}}{D} = \frac{h_s}{d_1} \quad \text{(pour la source)} \Rightarrow \text{mais ici l’objet est opaque}
 $$
 
-L’ombre propre sur le mur correspond au cône formé par les rayons passant par les bords du stylo :
+L’ombre portée sur le mur correspond au cône formé par les rayons passant par les bords du stylo :
 
 $$
 \frac{h_{\text{ombre}}}{d_2 + d_1} = \frac{h_o}{d_1} \Rightarrow h_{\text{ombre}} = h_o \times \frac{D}{d_1} = 15 \times \frac{100}{40} = 37{,}5\ \mathrm{cm}
 $$
 
-L’ombre propre du stylo mesure $37{,}5\ \mathrm{cm}$ de haut sur le mur. (Si l’on demandait l’ombre de l’objet seul sans source étendue, c’est bien ce rapport de similitude qui s’applique : le cône d’ombre part du bord du stylo.)
+L’ombre portée du stylo mesure $37{,}5\ \mathrm{cm}$ de haut sur le mur. (Si l’on demandait l’ombre de l’objet seul sans source étendue, c’est bien ce rapport de similitude qui s’applique : le cône d’ombre part du bord du stylo.)
 
 **4. La pénombre.**
 
-Les zones situées **autour** de l’ombre propre, recevant une **partie** seulement des rayons de la lampe (ceux passant d’un seul côté de l’obstacle), constituent la **pénombre** : l’y, l’image du stylo est floue et partielle.
+Les zones situées **autour** de l’ombre portée, recevant une **partie** seulement des rayons de la lampe (ceux passant d’un seul côté de l’obstacle), constituent la **pénombre** : l’y, l’image du stylo est floue et partielle.
 
 **5. Chambre noire.**
 
@@ -92,7 +92,7 @@ Parce que le plan de l’orbite de la Lune est **incliné** d’environ $5°$ su
 
 **10. Observateur en pénombre.**
 
-Dans la **pénombre** de la Lune, l’observateur ne reçoit qu’une **partie** de la lumière solaire : il voit une éclipse **partielle** du Soleil (un croissant de Soleil reste visible). Seuls les observateurs dans l’**ombre propre** voient une éclipse totale (ou annulaire).
+Dans la **pénombre** de la Lune, l’observateur ne reçoit qu’une **partie** de la lumière solaire : il voit une éclipse **partielle** du Soleil (un croissant de Soleil reste visible). Seuls les observateurs dans l’**ombre portée** voient une éclipse totale (ou annulaire).
 
 :::methode Ce que le correcteur attend
 - Le **rapport de similitude** posé : $h_o/d_1 = h_{\text{ombre}}/D$.
@@ -105,5 +105,5 @@ Dans la **pénombre** de la Lune, l’observateur ne reçoit qu’une **partie**
 1. Oublier d’additionner $d_1 + d_2$ pour la distance source–écran ($100\ \mathrm{cm}$).
 2. Intervertir éclipse de Lune et éclipse de Soleil.
 3. Dire que l’image de la chambre noire est droite.
-4. Confondre pénombre (lumière partielle) et ombre propre (aucune lumière).
+4. Confondre pénombre (lumière partielle) et ombre portée (aucune lumière).
 :::

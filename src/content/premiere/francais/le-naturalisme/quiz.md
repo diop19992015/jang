@@ -45,4 +45,136 @@ Que fut le groupe de Médan ?
 - [ ] Une société secrète de naturalistes allemands
 - [ ] L’édition d’un seul roman de Zola
 
-> Les ***Soirées de Médan*** (1880) rassemblent sept jeunes auteurs autour de Zola, dont **Maupassant** et **Huysmans** : la nouvelle y devient le laboratoire du naturalisme. Ce n’est ni une revue parnassienne ni une association étrangère.
+> Les ***Soirées de Médan*** (1880) rassemblent, autour de Zola, cinq jeunes auteurs, dont **Maupassant** et **Huysmans** : la nouvelle y devient le laboratoire du naturalisme. Ce n’est ni une revue parnassienne ni une association étrangère.
+
+## Question
+
+De quel savant Zola s'inspire-t-il pour définir le roman expérimental ?
+
+- [ ] Isaac Newton
+- [x] Claude Bernard, auteur de l'*Introduction à l'étude de la médecine expérimentale* (1865)
+- [ ] Charles Darwin uniquement
+- [ ] Louis Pasteur
+
+> Zola transpose la méthode expérimentale au roman.
+
+## Question
+
+À quel philosophe et critique emprunte-t-on la triade « race, milieu, moment » ?
+
+- [ ] Auguste Comte
+- [x] Hippolyte Taine
+- [ ] Karl Marx
+- [ ] Voltaire
+
+> Les naturalistes y substituent souvent l'hérédité à la « race ».
+
+## Question
+
+Combien de romans compte le cycle des *Rougon-Macquart* ?
+
+- [ ] 10
+- [x] 20
+- [ ] 30
+- [ ] 5
+
+> Il paraît de 1871 à 1893.
+
+## Question
+
+Quel roman de Zola montre les ravages de l'alcoolisme chez la blanchisseuse Gervaise ?
+
+- [ ] *Germinal*
+- [x] *L'Assommoir*
+- [ ] *Nana*
+- [ ] *La Bête humaine*
+
+> L'assommoir est le cabaret où l'on boit.
+
+## Question
+
+Dans quel milieu se déroule *Germinal* ?
+
+- [ ] Les grands magasins parisiens
+- [x] Les mines de charbon du Nord de la France
+- [ ] Le monde paysan de la Beauce
+- [ ] Les chemins de fer
+
+> Étienne Lantier y mène une grève de mineurs.
+
+## Question
+
+Quel roman de Zola (1883) décrit l'univers des grands magasins ?
+
+- [ ] *L'Assommoir*
+- [x] *Au Bonheur des Dames*
+- [ ] *Germinal*
+- [ ] *Nana*
+
+> Il montre la naissance du commerce moderne.
+
+## Question
+
+Quelle nouvelle de Maupassant paraît dans *Les Soirées de Médan* (1880) ?
+
+- [ ] *Le Horla*
+- [x] *Boule de suif*
+- [ ] *La Parure*
+- [ ] *Bel-Ami*
+
+> Elle rend Maupassant célèbre.
+
+## Question
+
+Quel article de Zola, publié en 1898, prend la défense du capitaine Dreyfus ?
+
+- [ ] *Le Roman expérimental*
+- [x] « J'accuse…! »
+- [ ] *Thérèse Raquin*
+- [ ] *Les Soirées de Médan*
+
+> Il paraît dans le journal *L'Aurore*.
+
+## Question
+
+Quels écrivains annoncent le naturalisme avec *Germinie Lacerteux* (1865) ?
+
+- [ ] Balzac et Stendhal
+- [x] Les frères Goncourt
+- [ ] Hugo et Lamartine
+- [ ] Verlaine et Rimbaud
+
+> Ils étudient avec précision la vie d'une servante.
+
+## Question
+
+Quel roman de Huysmans (1884) marque sa rupture avec le naturalisme ?
+
+- [ ] *Germinal*
+- [x] *À rebours*
+- [ ] *Nana*
+- [ ] *Bel-Ami*
+
+> Des Esseintes y fuit le réel dans un monde artificiel.
+
+## Question
+
+Quel type de narrateur domine dans le roman naturaliste ?
+
+- [ ] Un narrateur qui intervient sans cesse pour juger
+- [x] Un narrateur impersonnel qui semble s'effacer derrière les faits
+- [ ] Un narrateur fantastique
+- [ ] Un narrateur en vers
+
+> Il imite l'objectivité du savant.
+
+## Question
+
+Quel thème la *Bête humaine* (1890) associe-t-elle au monde du chemin de fer ?
+
+- [ ] La vie des grands magasins
+- [x] L'hérédité criminelle et la violence meurtrière
+- [ ] Le jeu de cartes
+- [ ] La poésie
+
+> Jacques Lantier porte en lui une pulsion de meurtre héréditaire.

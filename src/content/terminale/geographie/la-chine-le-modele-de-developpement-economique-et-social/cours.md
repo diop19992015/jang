@@ -18,7 +18,7 @@ Ce chapitre est le cœur de la partie chinoise : il revient en **étude de docum
 | --- | --- | --- |
 | 1949 | Révolution maoïste | régime communiste, économie planifiée, Grand Bond en avant (1958-1961) : famine |
 | 1966-1976 | Révolution culturelle | chaos, isolement, fin de l’éducation |
-| **1978** | **Réformes de Deng Xiaoping** | « pour s’enrichir, c’est glorieux » : ouverture et marché |
+| **1978** | **Réformes de Deng Xiaoping** | « s’enrichir est glorieux » (formule attribuée à Deng) : ouverture et marché |
 | 1980 | Zones économiques spéciales | Shenzhen, Zhuhai : usines pour l’export |
 | 1990-2000 | Entrée dans l’OMC (2001) | explosion des exportations |
 | 2010 | 2e PIB mondial | rattrapage des États-Unis |
@@ -97,7 +97,7 @@ Le modèle est **hybride** : l’économie est largement de marché (usines priv
 :::
 
 :::remarque La Chine au Sénégal
-La Chine est un partenaire majeur du Sénégal : **port en eau profonde de Nianing/Dakar**, **chemin de fer Dakar-Bamako** réhabilité, autoroutes, stade Léopold Sédar Senghor, **zones industrielles**, coopération sanitaire et bourses d’études. Elle finance aussi des infrastructures dans toute l’Afrique via la **Belt and Road** (« les routes de la soie »). Pour le Sénégal, c’est une **diversification des partenaires** : moins de dépendance à l’Europe, mais attention aux dettes et à la qualité des emplois créés.
+La Chine est un partenaire majeur du Sénégal : **autoroute Ila Touba**, **parc industriel de Diamniadio**, Musée des civilisations noires, Grand Théâtre national, stade de l’Amitié (aujourd’hui stade Léopold Sédar Senghor), **zones industrielles**, coopération sanitaire et bourses d’études. Elle finance aussi des infrastructures dans toute l’Afrique via la **Belt and Road** (« les routes de la soie »). Pour le Sénégal, c’est une **diversification des partenaires** : moins de dépendance à l’Europe, mais attention aux dettes et à la qualité des emplois créés.
 :::
 
 :::methode Traiter « le modèle chinois est-il transposable ? »

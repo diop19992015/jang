@@ -43,7 +43,7 @@ Les **courants de convection** du manteau, chauffés par le noyau, entraînent l
 | --- | --- | --- | --- |
 | **Divergence** | les plaques **s’écartent** | dorsale de l’Atlantique | vallée de fissure, volcans basaltiques |
 | **Convergence** | les plaques **se rapprochent** | collision Inde-Asie | **chaînes de montagnes**, fosses océaniques |
-| **Transformante** | elles **glissent** latéralement | faille de San Andreas | **séismes** profonds, pas de volcans |
+| **Transformante** | elles **glissent** latéralement | faille de San Andreas | **séismes** superficiels, pas de volcans |
 :::
 
 :::formule Les marges de plaques
@@ -117,8 +117,8 @@ Le Sénégal appartient au **craton ouest-africain**, une ancienne partie stable
 
 :::
 
-:::exemple Un exemple concret : le Fouta Djallon
-Le massif du Fouta Djallon (1 500 m) repose sur une croûte continentale **épaisse** qui s’est enfoncée dans le manteau comme un radeau chargé. Son érosion ancienne par les pluies et les fleuves a creusé ses vallées ; l’équilibre isostatique maintient sa hauteur tant que la masse n’est pas trop retirée — d’où les **monts du Fouta**, sources des grands fleuves ouest-africains (Sénégal, Gambie, Casamance).
+:::exemple Un exemple concret : le Fouta-Djalon (Guinée)
+Le massif guinéen du Fouta-Djalon (1 538 m) repose sur une croûte continentale **épaisse** qui s’est enfoncée dans le manteau comme un radeau chargé. Son érosion ancienne par les pluies et les fleuves a creusé ses vallées ; l’équilibre isostatique maintient sa hauteur tant que la masse n’est pas trop retirée — d’où les **monts du Fouta**, sources de grands fleuves ouest-africains (Sénégal, Gambie).
 
 :::
 
@@ -164,4 +164,4 @@ Les plaques ne se déplacent que de **quelques centimètres par an** : c’est l
 - Conséquences : **séismes** et **volcans** concentrés aux frontières ; zones clés : Ring of Fire, Alpes-Himalaya, rift est-africain.
 - La **subduction** crée fosses et îles volcaniques ; la **collision** crée les hautes montagnes (Himalaya).
 - L’**isostasie** : équilibre d’Archimède entre croûte et manteau ; croûte continentale **épaisse et légère**, océanique **fine et dense**.
-- Le **Sénégal** est stable (craton ouest-africain) : pas de volcans ni de grands séismes ; coopération **CEDEAO/UA** en cas de catastrophe.
+- Le **Sénégal** est stable (craton ouest-africain) : pas de volcan actif (les Mamelles de Dakar sont des volcans éteints) ni de grands séismes ; coopération **CEDEAO/UA** en cas de catastrophe.

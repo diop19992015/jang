@@ -46,3 +46,135 @@ $f$ est une application affine et $G$ est le barycentre de $(A\,;\,2)$ et $(B\,;
 - [ ] Rien : les applications affines ne conservent pas les barycentres
 
 > Le théorème de conservation dit que l'image du barycentre est le barycentre des images **avec les mêmes masses** : $(f(A)\,;\,2)$ et $(f(B)\,;\,3)$. Les masses $2$ et $3$ sont différentes, donc ce n'est pas un milieu.
+
+## Question
+
+Quel est le barycentre de $(A\,;\,1)$ et $(B\,;\,1)$ ?
+
+- [ ] Le point $A$
+- [x] Le milieu de $[AB]$
+- [ ] Le point $B$
+- [ ] Il n'existe pas
+
+> On l'appelle aussi isobarycentre de $A$ et $B$.
+
+## Question
+
+$G$ est le barycentre de $(A\,;\,1)$ et $(B\,;\,3)$. Quelle relation vérifie $G$ ?
+
+- [ ] $\overrightarrow{AG} = \dfrac{1}{4}\overrightarrow{AB}$
+- [x] $\overrightarrow{AG} = \dfrac{3}{4}\overrightarrow{AB}$
+- [ ] $\overrightarrow{AG} = 3\,\overrightarrow{AB}$
+- [ ] $\overrightarrow{AG} = \dfrac{1}{3}\overrightarrow{AB}$
+
+> $\overrightarrow{AG} = \dfrac{m_B}{m_A + m_B}\overrightarrow{AB}$ : $G$ est plus proche du point le plus lourd.
+
+## Question
+
+Le barycentre de $(A\,;\,2)$ et $(B\,;\,-2)$ existe-t-il ?
+
+- [ ] Oui, c'est le milieu de $[AB]$
+- [x] Non, car la somme des masses est nulle
+- [ ] Oui, c'est le point $A$
+- [ ] Oui, c'est le point $B$
+
+> Il faut que $\sum m_i \neq 0$.
+
+## Question
+
+Que devient le barycentre si l'on multiplie toutes les masses par un même réel $k \neq 0$ ?
+
+- [ ] Il est multiplié par $k$
+- [x] Il ne change pas
+- [ ] Il n'existe plus
+- [ ] Il devient le milieu
+
+> C'est l'homogénéité du barycentre.
+
+## Question
+
+$G$ est le barycentre de $(A\,;\,2)$ et $(B\,;\,-1)$. Quelle relation est vraie ?
+
+- [ ] $G$ est le milieu de $[AB]$
+- [x] $\overrightarrow{AG} = -\overrightarrow{AB}$ : $A$ est le milieu de $[GB]$
+- [ ] $G = B$
+- [ ] $\overrightarrow{AG} = 2\,\overrightarrow{AB}$
+
+> $\overrightarrow{AG} = \dfrac{-1}{2 - 1}\overrightarrow{AB}$.
+
+## Question
+
+Avec $A(0\,;\,0)$ de masse 1, $B(4\,;\,0)$ de masse 1 et $C(0\,;\,4)$ de masse 2, quelles sont les coordonnées du barycentre ?
+
+- [ ] $(2\,;\,2)$
+- [x] $(1\,;\,2)$
+- [ ] $(4\,;\,8)$
+- [ ] $(1\,;\,1)$
+
+> $x_G = 4 / 4$ et $y_G = 8 / 4$.
+
+## Question
+
+Quelles sont les coordonnées du centre de gravité du triangle $A(1\,;\,2)$, $B(3\,;\,4)$, $C(5\,;\,0)$ ?
+
+- [ ] $(9\,;\,6)$
+- [x] $(3\,;\,2)$
+- [ ] $(2\,;\,3)$
+- [ ] $(3\,;\,3)$
+
+> Ce sont les moyennes des coordonnées des sommets.
+
+## Question
+
+Pour tout point $M$, que vaut $\overrightarrow{MA} + \overrightarrow{MB} + \overrightarrow{MC}$ si $G$ est l'isobarycentre de $A$, $B$, $C$ ?
+
+- [ ] $\vec{0}$
+- [x] $3\,\overrightarrow{MG}$
+- [ ] $\overrightarrow{MG}$
+- [ ] $\overrightarrow{AG}$
+
+> C'est la réduction d'une somme vectorielle.
+
+## Question
+
+Pour les points pondérés $(A\,;\,1)$ et $(B\,;\,-1)$, que vaut $\overrightarrow{MA} - \overrightarrow{MB}$ ?
+
+- [ ] $2\,\overrightarrow{MA}$
+- [x] Le vecteur constant $\overrightarrow{BA}$, indépendant de $M$
+- [ ] $\vec{0}$
+- [ ] $\overrightarrow{MI}$ où $I$ est le milieu de $[AB]$
+
+> Quand la somme des masses est nulle, la somme vectorielle est constante.
+
+## Question
+
+Quel est l'ensemble des points $M$ tels que $\|\overrightarrow{MA} + \overrightarrow{MB}\| = 6$, avec $I$ milieu de $[AB]$ ?
+
+- [ ] La droite $(AB)$
+- [x] Le cercle de centre $I$ et de rayon $3$
+- [ ] Le cercle de centre $I$ et de rayon $6$
+- [ ] La médiatrice de $[AB]$
+
+> $\overrightarrow{MA} + \overrightarrow{MB} = 2\,\overrightarrow{MI}$, donc $MI = 3$.
+
+## Question
+
+Quel est l'isobarycentre des quatre sommets d'un parallélogramme ?
+
+- [ ] Un de ses sommets
+- [x] Son centre, intersection des diagonales
+- [ ] Le milieu d'un côté
+- [ ] Il n'existe pas
+
+> On le montre en regroupant les sommets opposés deux à deux.
+
+## Question
+
+Lorsque $a$ et $b$ varient (avec $a + b \neq 0$), quel ensemble décrivent les barycentres de $(A\,;\,a)$ et $(B\,;\,b)$ ?
+
+- [ ] Le segment $[AB]$ seulement
+- [x] La droite $(AB)$
+- [ ] Un cercle
+- [ ] Le plan tout entier
+
+> Il faut des masses positives pour rester sur le segment $[AB]$.

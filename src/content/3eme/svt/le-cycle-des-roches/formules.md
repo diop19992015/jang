@@ -45,7 +45,7 @@ Chaque flèche est un **processus** : refroidissement / érosion + cimentation /
 | Région | Famille dominante | Roches et sites |
 | --- | --- | --- |
 | Ouest / centre (bassin sédimentaire) | Sédimentaire | craie, marnes, sables, **phosphates de Taïba** |
-| Falaise des Falémés | Sédimentaire (affleurantes) | couches visibles par l'érosion |
+| Falaises de Popenguine | Sédimentaire (affleurantes) | couches visibles par l'érosion |
 | Est (Kédougou-Kéniéba) | Métamorphique + magmatique | gneiss, schistes, granites, ceintures vertes |
 | Casamance (Mekambo) | Métamorphique | marbre exploité |
 

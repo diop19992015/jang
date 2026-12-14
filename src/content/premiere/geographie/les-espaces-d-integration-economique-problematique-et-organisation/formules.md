@@ -7,7 +7,7 @@
 | **1975** | Création de la **CEDEAO** à **Lagos** (28 mai) |
 | **1991** | Création du **Mercosur** (Amérique du Sud) |
 | **1992** | Traité de **Maastricht** : naissance de l’**Union européenne** |
-| **1994** | Création de l’**UEMOA** (10 janvier) et de l’**ALENA** (aujourd’hui ACEG) |
+| **1994** | Création de l’**UEMOA** (10 janvier) et de l’**ALENA** (aujourd’hui ACEUM) |
 | **1994** | Entrée en vigueur de l’**euro** (monnaie fictive), billets en 2002 |
 | **2002** | Création de l’**Union africaine** (UA) |
 | **2012** | Traité de l’**UEMOA** réformé ; monnaie unique annoncée |
@@ -22,8 +22,8 @@
 | Nom complet | Communauté économique des États de l’Afrique de l’Ouest |
 | Création | **28 mai 1975**, Lagos |
 | Siège | **Abuja** (Nigeria) |
-| Membres | **15 États** |
-| Marché | ≈ **420 millions** d’habitants |
+| Membres | **12 États** (15 avant le départ du Mali, du Burkina Faso et du Niger en 2025) |
+| Marché | ≈ **370 millions** d’habitants (12 pays) |
 | Niveau | **Marché commun** |
 | Objectifs | libre circulation des personnes, des biens, des services, des capitaux ; monnaie unique (ECO) |
 
@@ -47,7 +47,7 @@
 | --- | --- |
 | Création | Traité de Rome **1957** (CEE), Maastricht **1992** (UE) |
 | Membres | **27 États** |
-| Monnaie | **euro** (20 pays depuis 2023) |
+| Monnaie | **euro** (21 pays depuis 2026) |
 | Niveau | **Union économique et monétaire** |
 | Institutions | Conseil européen, Commission, Parlement, Cour de justice, **BCE** |
 | Marché intérieur | libre circulation des 4 libertés |
@@ -68,8 +68,8 @@
 | Bloc | Date | Membres | Niveau | Monnaie |
 | --- | --- | --- | --- | --- |
 | **UE** | 1957 / 1992 | 27 | union économique et monétaire | euro |
-| **ACEG** (ex-ALENA) | 1994 | 3 | libre-échange | dollar, peso, dollar canadien |
-| **CEDEAO** | 1975 | 15 | marché commun | franc CFA, cedi, naira… (ECO à venir) |
+| **ACEUM** (ex-ALENA) | 1994 | 3 | libre-échange | dollar, peso, dollar canadien |
+| **CEDEAO** | 1975 | 12 (15 avant 2025) | marché commun | franc CFA, cedi, naira… (ECO à venir) |
 | **UEMOA** | 1994 | 8 | union douanière et monétaire | **franc CFA** |
 | **UA** | 2002 | 55 | organisation politique | — |
 | **ASEAN** | 1967 | 10 | marché commun | monnaies nationales |
@@ -78,7 +78,7 @@
 :::
 
 :::remarque CEDEAO et UEMOA : deux cercles concentriques
-Les 8 pays de l’**UEMOA** sont aussi membres de la **CEDEAO**. L’UEMOA va plus loin sur le plan **monétaire** (franc CFA unique), la CEDEAO va plus loin sur le plan **géographique** (15 membres, libre circulation des personnes). Le **Sénégal** siège dans les deux.
+Les 8 pays de l’**UEMOA** sont aussi membres de la **CEDEAO**. L’UEMOA va plus loin sur le plan **monétaire** (franc CFA unique), la CEDEAO va plus loin sur le plan **géographique** (12 membres, libre circulation des personnes). Le **Sénégal** siège dans les deux.
 
 :::
 
@@ -102,7 +102,7 @@ Les 8 pays de l’**UEMOA** sont aussi membres de la **CEDEAO**. L’UEMOA va pl
 | --- | --- |
 | Adhésions | **CEDEAO** (membre fondateur, 1975) et **UEMOA** (1994) |
 | Monnaie | **franc CFA** (XOF), arrimé à l’euro |
-| Marché régional | ≈ 420 millions d’habitants (CEDEAO) |
+| Marché régional | ≈ 350 millions d’habitants (CEDEAO) |
 | Transit | **port de Dakar** pour le Mali, la Guinée, la Gambie |
 | Corridor | **Dakar – Bamako**, axe routier structurant |
 | Partenariat | accord de coopération avec l’**UE** (premier partenaire commercial) |

@@ -5,7 +5,7 @@ type: bfem
 indices:
   - Commence par écrire le trajet de la lumière dans l'ordre, sans sauter d'étape.
   - Pour chaque défaut, situe l'image par rapport à la rétine avant de choisir le verre.
-  - Dans la rédaction, utilise les mots exacts : acuité, périmètre, myopie, convergent.
+  - Dans la rédaction, utilise les mots exacts : acuité, périmètre, myopie, divergent.
 ---
 
 ## Énoncé
@@ -18,7 +18,7 @@ On étudie la vision de trois élèves pendant la visite médicale de leur écol
 | --- | --- | --- | --- |
 | Adama | $10/10$ | $190°$ | Aucun |
 | Ndeye | $10/10$ | $190°$ | Aucun (lecture seule, à $48$ ans) |
-| Serigne | $7/10$ | $190°$ | Convergents |
+| Serigne | $7/10$ | $190°$ | Divergents |
 
 **Document 2.** Description du trajet de la lumière dans l'œil d'Adama : la lumière entre, traverse la pupille puis le cristallin, traverse le corps vitré et forme une image nette sur la rétine ; le nerf optique conduit ensuite le message au cerveau.
 
@@ -34,7 +34,7 @@ $$
 $$
 
 **Partie C — Question de rédaction notée** (4 points)
-4. Expliquez pourquoi Serigne porte des lunettes convergentes, en situant la position de l'image dans son œil et en précisant le rôle des verres. Ensuite, donnez la différence entre l'acuité de Ndeye et son besoin de lunettes pour lire.
+4. Expliquez pourquoi Serigne porte des lunettes divergentes, en situant la position de l'image dans son œil et en précisant le rôle des verres. Ensuite, donnez la différence entre l'acuité de Ndeye et son besoin de lunettes pour lire.
 
 ## Solution
 
@@ -56,15 +56,15 @@ $$
 
 **4. Explication rédigée.** (4 pts)
 
-Serigne est **myope** : son acuité de loin est insuffisante ($7/10$). Dans un œil myope, la réfraction est trop forte ou l'œil est trop long, si bien que l'image des objets lointains se forme **devant la rétine** au lieu de se former dessus ; l'image perçue est donc floue. Les lunettes **convergentes** corrigent ce défaut : leurs lentilles (plus épaisses au centre) dévient davantage les rayons lumineux, ce qui repousse l'image **jusque sur la rétine** et rétablit la netteté.
+Serigne est **myope** : son acuité de loin est insuffisante ($7/10$). Dans un œil myope, la réfraction est trop forte ou l'œil est trop long, si bien que l'image des objets lointains se forme **devant la rétine** au lieu de se former dessus ; l'image perçue est donc floue. Les lunettes **divergentes** corrigent ce défaut : leurs lentilles (plus minces au centre) écartent les rayons lumineux, ce qui repousse l'image vers l'arrière **jusque sur la rétine** et rétablit la netteté.
 
 Concernant Ndeye : son acuité est normale ($10/10$) pour la vision de loin, mais elle a $48$ ans et perd progressivement la capacité d'accommodation (le cristallin devient moins souple) : c'est la **presbytie**, qui gêne uniquement la lecture de près et se corrige avec des verres convergents de lecture. Acuité normale de loin et besoin de verres pour lire ne se contredisent donc pas.
 
-Barème : 1 pt pour le nom du défaut (myopie), 1 pt pour la position de l'image (devant la rétine), 1 pt pour le rôle des verres convergents, 1 pt pour la distinction vision de loin / lecture de près chez Ndeye.
+Barème : 1 pt pour le nom du défaut (myopie), 1 pt pour la position de l'image (devant la rétine), 1 pt pour le rôle des verres divergents, 1 pt pour la distinction vision de loin / lecture de près chez Ndeye.
 
 :::remarque Ce que le correcteur attend
 - Les définitions **d'acuité** et de **périmètre** bien distinguées.
 - Le trajet de la lumière complet et dans l'ordre.
-- L'association **myopie → image devant la rétine → verres convergents**.
+- L'association **myopie → image devant la rétine → verres divergents**.
 - Une rédaction en phrases complètes, avec les mots du programme.
 :::

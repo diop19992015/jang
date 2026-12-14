@@ -46,3 +46,135 @@ Quel est le rôle principal des lymphocytes T cytotoxiques (CD8) ?
 - [x] À filtrer le sang et à répondre aux antigènes sanguins
 
 > La **rate** est un organe lymphoïde **secondaire** qui filtre le **sang** (et non la lymphe, comme les ganglions) : elle détruit les globules rouges usés et héberge des lymphocytes qui réagissent aux antigènes circulants dans le sang. Les lymphocytes B y mûrissent aussi avant leur migration définitive.
+
+## Question
+
+Quelle est la première barrière contre les microbes ?
+
+- [ ] Les anticorps
+- [x] La peau et les muqueuses
+- [ ] Les lymphocytes T
+- [ ] La rate
+
+> Le mucus, les larmes et l'acidité de l'estomac complètent cette protection.
+
+## Question
+
+Quel est le rôle des cellules NK ?
+
+- [ ] Produire des anticorps
+- [x] Détruire les cellules infectées ou cancéreuses sans reconnaissance spécifique préalable
+- [ ] Transporter le dioxygène
+- [ ] Produire la lymphe
+
+> Elles font partie de l'immunité innée.
+
+## Question
+
+Qu'est-ce qu'un organe lymphoïde primaire ?
+
+- [ ] Un organe où les lymphocytes rencontrent l'antigène
+- [x] Un organe où les lymphocytes se forment et mûrissent
+- [ ] Un organe qui filtre l'urine
+- [ ] Un organe digestif
+
+> Ce sont la moelle osseuse et le thymus.
+
+## Question
+
+Lequel est un organe lymphoïde secondaire ?
+
+- [ ] Le thymus
+- [x] Un ganglion lymphatique
+- [ ] La moelle osseuse
+- [ ] Le foie
+
+> La rate et les amygdales sont aussi des organes secondaires.
+
+## Question
+
+Quel type d'immunité assurent les anticorps ?
+
+- [ ] L'immunité cellulaire
+- [x] L'immunité humorale
+- [ ] L'immunité innée seule
+- [ ] Aucune immunité
+
+> Les anticorps circulent dans les « humeurs » (sang, lymphe).
+
+## Question
+
+Quel type d'immunité assurent les lymphocytes T cytotoxiques ?
+
+- [ ] L'immunité humorale
+- [x] L'immunité cellulaire
+- [ ] L'immunité passive
+- [ ] L'immunité vaccinale seulement
+
+> Ils détruisent directement les cellules infectées.
+
+## Question
+
+Qu'est-ce qu'un pathogène ?
+
+- [ ] Un globule blanc
+- [x] Un agent capable de provoquer une maladie
+- [ ] Un anticorps
+- [ ] Une hormone
+
+> Virus, bactéries, champignons et parasites peuvent être pathogènes.
+
+## Question
+
+Quelles cellules sanguines sont les plus nombreuses parmi les globules blancs ?
+
+- [ ] Les lymphocytes
+- [x] Les granulocytes neutrophiles
+- [ ] Les monocytes
+- [ ] Les cellules NK
+
+> Ce sont des phagocytes très actifs.
+
+## Question
+
+Que deviennent les monocytes lorsqu'ils quittent le sang pour les tissus ?
+
+- [ ] Des globules rouges
+- [x] Des macrophages
+- [ ] Des plaquettes
+- [ ] Des lymphocytes B
+
+> Ils phagocytent et présentent les antigènes.
+
+## Question
+
+Que signifie qu'une réponse immunitaire est spécifique ?
+
+- [ ] Elle agit contre tous les microbes
+- [x] Elle est dirigée contre un antigène précis
+- [ ] Elle est toujours immédiate
+- [ ] Elle n'a pas de mémoire
+
+> C'est le propre de l'immunité adaptative.
+
+## Question
+
+Qu'est-ce qu'une maladie auto-immune ?
+
+- [ ] Une infection par un virus
+- [x] Une maladie où le système immunitaire attaque les constituants de l'organisme lui-même
+- [ ] Un déficit en globules rouges
+- [ ] Une allergie au pollen seulement
+
+> Le diabète de type 1 en est un exemple.
+
+## Question
+
+Qu'est-ce qu'une allergie ?
+
+- [ ] Une absence de réponse immunitaire
+- [x] Une réaction excessive du système immunitaire contre une substance habituellement inoffensive
+- [ ] Une maladie héréditaire du sang
+- [ ] Une infection bactérienne
+
+> Le pollen, la poussière ou certains aliments peuvent en être la cause.

@@ -49,7 +49,7 @@ L'**ATP** stocke l'énergie libérée et la restitue au moment où la cellule en
 2. Équilibrer : $6$ $\text{CO}_2$, $6$ $\text{H}_2\text{O}$, $6$ $\text{O}_2$.
 3. Nommer le lieu : cytoplasme et **mitochondries**.
 4. Expliquer le devenir de l'énergie : captée par l'**ATP**, utilisée pour le travail musculaire, la chaleur, la croissance.
-5. Si la question porte sur l'effort : sans $\text{O}_2$ suffisant → fermentation → acide lactate.
+5. Si la question porte sur l'effort : sans $\text{O}_2$ suffisant → fermentation → acide lactique.
 
 :::erreur Les erreurs qui coûtent des points
 1. Inverser réactifs et produits : l'$\text{O}_2$ est **consommé**, le $\text{CO}_2$ est **produit**.
@@ -66,6 +66,6 @@ L'**ATP** stocke l'énergie libérée et la restitue au moment où la cellule en
 - **ATP** (adénosine triphosphate) : molécule qui stocke l'énergie.
 - **ADP** (adénosine diphosphate) : forme appauvrie de l'ATP.
 - **Énergie libre** : énergie directement utilisable par la cellule.
-- **Fermentation** : dégradation du glucose **sans oxygène** (moins d'ATP, acide lactate).
+- **Fermentation** : dégradation du glucose **sans oxygène** (moins d'ATP, acide lactique).
 - **Acide lactate** : déchet de l'effort musculaire sans oxygène suffisant.
 - **Équation bilan** : équation chimique équilibrée du bilan d'une transformation.

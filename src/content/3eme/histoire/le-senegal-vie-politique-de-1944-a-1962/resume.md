@@ -31,7 +31,7 @@ objectifs:
 - **Lamine Guèye** : SFIO, puis Parti socialiste sénégalais (PSS/PSAS) — électorat urbain (Dakar, Saint-Louis).
 - **Léopold Sédar Senghor** + **Mamadou Dia** : **BDS** (1948) → BPS (1956) → **UPS** (1958) — électorat rural.
 - **UDS** : section sénégalaise du **RDA** (1946).
-- **PAI** (1958, Majhmout Diop) : indépendance immédiate.
+- **PAI** (1957, Majhmout Diop) : indépendance immédiate.
 :::
 
 :::formule Marche vers l’indépendance en 4 étapes

@@ -32,8 +32,8 @@ $$
 
 **2. Demi-équations.**
 
-- Oxydation (anode) : $\mathrm{Zn \rightarrow Zn^{2+} + 2\\ e^-}$
-- Réduction (cathode) : $\mathrm{Cu^{2+} + 2\\ e^- \rightarrow Cu}$
+- Oxydation (anode) : $\mathrm{Zn \rightarrow Zn^{2+} + 2\ e^-}$
+- Réduction (cathode) : $\mathrm{Cu^{2+} + 2\ e^- \rightarrow Cu}$
 
 **3. Polarité.**
 

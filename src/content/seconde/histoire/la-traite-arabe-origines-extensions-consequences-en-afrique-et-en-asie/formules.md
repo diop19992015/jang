@@ -50,7 +50,7 @@
 :::formule Les conséquences en une ligne
 | Afrique | Asie |
 | --- | --- |
-| dépeuplement · guerres · royaumes négriers · enrichissement des ports | soldats (Mamelouks) · eunuques · communautés africaines |
+| dépeuplement · guerres · royaumes négriers · enrichissement des ports | soldats (garde noire) · eunuques · communautés africaines |
 :::
 
 :::remarque Le mot de la fin

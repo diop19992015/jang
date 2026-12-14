@@ -125,7 +125,7 @@ Cas particuliers :
 
 :::methode Identifier une transformation
 1. Écrire $f(z) = az + b$ en identifiant $a$ et $b$.
-2. Calculer $|a|$ (rapport) et $\operator{Arg}(a)$ (angle).
+2. Calculer $|a|$ (rapport) et $\operatorname{Arg}(a)$ (angle).
 3. Si $|a| = 1$, c'est une isométrie directe ; sinon, il y a dilatation.
 4. $b$ donne la translation — on peut aussi trouver le **point fixe** en résolvant $z^* = az^* + b$, c'est-à-dire $z^* = \dfrac{b}{1 - a}$ (quand $a \neq 1$) : c'est le centre de la rotation combinée à l'homothétie.
 :::

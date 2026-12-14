@@ -8,7 +8,7 @@
 | Aldéhyde | $\mathrm{-CHO}$ | éthanal | $\mathrm{CH_3CHO}$ | -al |
 | Cétone | $\mathrm{>C=O}$ | propanone | $\mathrm{CH_3COCH_3}$ | -one |
 | Acide carboxylique | $\mathrm{-COOH}$ | acide éthanoïque | $\mathrm{CH_3COOH}$ | -oïque |
-| Ester | $\mathrm{-COO-}$ | méthyléthanoate | $\mathrm{CH_3COOCH_3}$ | -oate |
+| Ester | $\mathrm{-COO-}$ | éthanoate de méthyle | $\mathrm{CH_3COOCH_3}$ | -oate |
 :::
 
 :::remarque Aldéhyde ou cétone ? La position du C=O
@@ -19,7 +19,7 @@
 
 :::formule Exemples d’isomérie fonctionnelle
 $$
-\mathrm{CH_3CH_2CHO \\ (propanal,\\ aldéhyde)} \qquad \mathrm{CH_3COCH_3 \\ (propanone,\\ cétone)}
+\mathrm{CH_3CH_2CHO \ (propanal,\ aldéhyde)} \qquad \mathrm{CH_3COCH_3 \ (propanone,\ cétone)}
 $$
 
 Les deux ont la formule $\mathrm{C_3H_6O}$ mais des propriétés chimiques distinctes (Fehling positif / négatif).
@@ -37,7 +37,7 @@ L’aldéhyde se transforme en **acide carboxylique** : c’est une oxydation fa
 
 :::formule Liqueur de Fehling : principe
 $$
-\mathrm{R-CHO + 2\\ Cu^{2+} + 5\\ OH^- \xrightarrow{\Delta} R-COO^- + Cu_2O \downarrow + 3\\ H_2O}
+\mathrm{R-CHO + 2\ Cu^{2+} + 5\ OH^- \xrightarrow{\Delta} R-COO^- + Cu_2O \downarrow + 3\ H_2O}
 $$
 
 | Composant | Rôle |

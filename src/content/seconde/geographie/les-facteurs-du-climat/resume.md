@@ -17,7 +17,7 @@ demo: false
 | Facteur | Effet | Exemple sénégalais |
 | --- | --- | --- |
 | **Latitude** | angle des rayons (facteur **dominant**) | nord sec vs sud humide |
-| **Altitude** | **−6,5 °C/km** | Fouta Djallon (1 500 m) |
+| **Altitude** | **−6,5 °C/km** | Fouta-Djalon guinéen (1 500 m), voisin du Sénégal |
 | **Sol** | sable = vif, forêt = tempéré | littoral, Niokolo-Koba |
 | **Continentalité** | loin de la mer → amplitude forte | Tambacounda vs Dakar |
 | **Courants** | chaud = humide ; froid = sec | **Canaries**, Golfe de Guinée |

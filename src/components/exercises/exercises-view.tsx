@@ -11,7 +11,7 @@ import { ChargementContenu } from "@/components/ui/chargement-contenu";
 import { useProfile } from "@/components/providers/profile-provider";
 import { PageHeader } from "@/components/shell/app-shell";
 import { GlassCard } from "@/components/ui/glass-card";
-import { Badge, Chip, EmptyState } from "@/components/ui/primitives";
+import { Chip, EmptyState } from "@/components/ui/primitives";
 import { fr } from "@/lib/i18n/fr";
 import { chapitreHref } from "@/lib/routes";
 import { MATIERES_META, ORDRE_MATIERES, matieresDuNiveau } from "@/lib/subjects";
@@ -59,7 +59,7 @@ export function ExercisesView({
   initialQuery?: string;
 }) {
   const { profile } = useProfile();
-  const { pret, exercicesPourProfil, chapitresProfil, getChapitre } = useContent();
+  const { pret, exercicesPourProfil, chapitresProfil } = useContent();
 
   const [matiere, setMatiere] = useState<MatiereId | "toutes">(
     parseMatiere(initialMatiere),
@@ -89,6 +89,12 @@ export function ExercisesView({
     [chapitres, matiere],
   );
 
+  /** Titres par identifiant : évite un parcours des 848 chapitres par carte. */
+  const titresChapitres = useMemo(
+    () => new Map(chapitres.map((chapitre) => [chapitre.id, chapitre.titre])),
+    [chapitres],
+  );
+
   const exercices = useMemo(() => {
     if (!profile) return [];
     const needle = query.trim().toLowerCase();
@@ -101,7 +107,7 @@ export function ExercisesView({
         if (!needle) return true;
         // Recherche sur le titre de l'exercice et du chapitre (l'énoncé n'est
         // plus envoyé dans l'index global, pour alléger la page).
-        const titreChapitre = getChapitre(exercice.chapitreId)?.titre ?? "";
+        const titreChapitre = titresChapitres.get(exercice.chapitreId) ?? "";
         return `${exercice.titre} ${titreChapitre}`.toLowerCase().includes(needle);
       })
       .sort((a, b) => {
@@ -111,7 +117,7 @@ export function ExercisesView({
   }, [
     profile,
     exercicesPourProfil,
-    getChapitre,
+    titresChapitres,
     matiere,
     chapitreId,
     difficulte,
@@ -160,11 +166,6 @@ export function ExercisesView({
           { label: fr.nav.tableau, href: "/tableau-de-bord" },
           { label: fr.nav.exercices },
         ]}
-        actions={
-          <Badge tone="accent">
-            {fr.exercices.count.replace("{n}", String(exercices.length))}
-          </Badge>
-        }
       />
 
       <GlassCard className="p-4">
@@ -324,13 +325,13 @@ export function ExercisesView({
                 className="inline-flex items-center gap-1 text-[0.68rem] text-ink-muted transition-colors hover:text-ink"
               >
                 <span className="h-1 w-1 rounded-full bg-[var(--accent)]" aria-hidden="true" />
-                {getChapitre(meta.chapitreId)?.titre ?? meta.chapitreSlug}
+                {titresChapitres.get(meta.chapitreId) ?? meta.chapitreSlug}
               </Link>
               {exercice ? (
                 <ExerciseCard
                   exercice={exercice}
                   index={index}
-                  chapitreTitre={getChapitre(exercice.chapitreId)?.titre}
+                  chapitreTitre={titresChapitres.get(exercice.chapitreId)}
                 />
               ) : (
                 <GlassCard className="p-4">

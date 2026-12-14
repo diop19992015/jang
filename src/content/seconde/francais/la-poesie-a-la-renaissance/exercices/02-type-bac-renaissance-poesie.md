@@ -1,79 +1,93 @@
 ---
-titre: Sujet type BAC — Commentaire d’un sonnet de la Renaissance
+titre: Sujet type BAC — Commentaire d’une ode de Ronsard
 difficulte: 3
 type: bac
 indices:
-  - Identifiez la forme (sonnet = 14 vers, 2 quatrains + 2 tercets) et les rimes avant tout.
-  - Situez l’auteur : Ronsard, Pléiade, imitation de Pétrarque et des Antiques.
-  - Expliquez la carpe diem en la reliant au temps qui passe (thème central).
+  - Comptez les vers et les strophes, puis relevez le schéma des rimes avant de nommer la forme.
+  - Situez l’auteur : Ronsard, Pléiade, imitation des Antiques (Horace) et de Pétrarque.
+  - Expliquez le carpe diem en le reliant au temps qui passe (thème central).
 ---
 
 ## Énoncé
 
-Pierre de Ronsard, *Amours* (1552) :
+Pierre de Ronsard, « Ode à Cassandre » (publiée en 1553 à la suite des *Amours*), orthographe modernisée :
 
 > Mignonne, allons voir si la rose
 > Qui ce matin avait déclose
-> Sa robe de pourpre au soleil,
-> A point perdu cette veine
-> Qu’on voyait apparoître en sa couronne de givre,
-> Ou si l’on vous dit vérité :
-> Cueillez, cueillez la jeunesse
-> Ainsi que la fleur de lis.
+> Sa robe de pourpre au Soleil,
+> A point perdu cette vêprée
+> Les plis de sa robe pourprée,
+> Et son teint au vôtre pareil.
+>
+> Las ! voyez comme en peu d’espace,
+> Mignonne, elle a dessus la place,
+> Las ! las ! ses beautés laissé choir !
+> Ô vraiment marâtre Nature,
+> Puisqu’une telle fleur ne dure
+> Que du matin jusques au soir !
+>
+> Donc, si vous me croyez, mignonne,
+> Tandis que votre âge fleuronne
+> En sa plus verte nouveauté,
+> Cueillez, cueillez votre jeunesse :
+> Comme à cette fleur la vieillesse
+> Fera ternir votre beauté.
 
-*Rappel : Ronsard (1524-1585) est le chef de file de la Pléiade ; ce poème relève de la tradition du carpe diem, héritée des Latins (Horace).*
+*Vocabulaire : « vêprée » = le soir ; « fleuronne » = fleurit.*
+
+*Rappel : Ronsard (1524-1585) est, avec Du Bellay, le chef de file de la Pléiade ; ce poème relève de la tradition du carpe diem, héritée du poète latin Horace.*
 
 **On demande un commentaire composé en trois parties, introduit et conclu.**
 
 **Partie I — La forme et la situation** (3 points)
-1. Déterminez la forme du poème (nombre de vers par strophe, rimes) et la situation d’énonciation (locuteur, destinataire).
-2. Dégagez le thème du poème en une phrase (problématique possible).
+1. Déterminez la forme du poème (nombre de strophes et de vers, mètre, rimes) et la situation d’énonciation (locuteur, destinataire).
+2. Dégagez le thème du poème en une phrase et proposez une problématique.
 
 **Partie II — Les procédés** (3 points)
-3. Analysez la comparaison filée de la rose et son effet.
-4. Expliquez l’impératif final (« Cueillez, cueillez la jeunesse ») et la répétition qu’il contient.
+3. Analysez la comparaison entre la rose et la jeune femme, et son effet.
+4. Expliquez l’impératif final (« Cueillez, cueillez votre jeunesse ») et la répétition qu’il contient.
 
-**Partie III — Le projet pléiadin** (4 points)
+**Partie III — Le projet de la Pléiade** (4 points)
 5. Montrez que ce poème illustre le programme de la Pléiade (imitation des Antiques, langue enrichie).
-6. Pourquoi ce texte peut-il aussi servir à une discussion sur le rapport des jeunes à leur temps ?
+6. Pourquoi ce texte peut-il aussi servir à une discussion sur le rapport des jeunes au temps ?
 
 ## Solution
 
 **1. Forme et énonciation (1,5 pt).**
 
-Le poème est en **trois strophes** : deux de quatre vers et une de deux (structure brève, qui presse la conclusion). Les rimes croisées (*rose / déclose* en A) et l’alternance des finales donnent une **musique régulière**, typique de la chanson amoureuse de la Renaissance ; on est proche du **sonnet** (14 vers chez Ronsard dans la version complète). **Locuteur** : un *je* amoureux qui **tutoie** (*mignonne, cueillez*). **Destinataire** : une jeune femme aimée. **Moment** : le matin, devant une rose qui commence à faner — un instant fugace.
+Le poème est une **ode** de **trois sizains** (strophes de six vers) en **octosyllabes**. Chaque strophe suit le schéma **AABCCB** (*rose / déclose*, *Soleil / pareil*, *vêprée / pourprée*) : deux rimes suivies et des vers 3 et 6 qui se répondent, ce qui donne une **musique de chanson**. Le poème avance en trois temps : l’invitation (strophe 1), le constat de la rose fanée (strophe 2), la leçon (strophe 3, ouverte par *Donc*). **Locuteur** : le poète amoureux, présent dans *« si vous me croyez »*. **Destinataire** : une jeune femme, la *« mignonne »*, qu’il **vouvoie** (*vôtre, voyez, cueillez*). **Moment** : du matin au soir d’une seule journée, temps très bref qui figure toute une vie.
 
 **2. Thème et problématique (1,5 pt).**
 
-Thème : la ***carpe diem*** — il faut profiter du présent et de la jeunesse, car le temps fait faner la rose comme la beauté. Problématique possible : *« Comment Ronsard fait-il d’un conseil amoureux une méditation sur le temps ? »*
+Thème : le ***carpe diem*** — il faut profiter du présent et de la jeunesse, car le temps fait faner la beauté comme la rose. Problématique possible : *« Comment Ronsard fait-il d’une invitation galante une méditation sur la fuite du temps ? »*
 
-**3. La comparaison filée (1,5 pt).**
+**3. La comparaison de la rose et de la jeune femme (1,5 pt).**
 
-La rose est **comparée à la jeune femme** — et même **personnifiée** : elle *« déclose sa robe de pourpre »* (image du vêtement, métaphore de la fleur ouverte). La comparaison se développe en fil continu : si la rose du matin a déjà perdu sa *« veine »* (sa couleur fraîche), alors la jeune fille aussi fanera. L’**effet** : rendre sensible et douce une vérité dure (le temps détruit), par une image charmante qui **adoucit** l’avertissement — c’est le crédit de la galanterie à la Pléiade.
+La rose est **personnifiée** : elle a une *« robe de pourpre »* et un *« teint »* *« au vôtre pareil »*, ce qui l’égale d’emblée à la jeune femme. La strophe 2 montre la fleur fanée en un seul jour, et la strophe 3 tire la conclusion par la **comparaison** explicite *« Comme à cette fleur la vieillesse / Fera ternir votre beauté »*. **Effet** : une vérité dure (la beauté est mortelle) est rendue sensible et douce par une image charmante ; l’exclamation *« Ô vraiment marâtre Nature »* ajoute une note de plainte.
 
 **4. L’impératif et la répétition (1,5 pt).**
 
-*« Cueillez, cueillez la jeunesse »* : l’**impératif** double (répété) transforme le constat en **ordre amoureux** pressant ; la répétition (anaphore dans la dernière strophe) mime l’**urgence** : il n’y a pas de temps à perdre. Le verbe *cueillir* relie la fin au début (cueillir la rose) : le poème se referme sur son propre geste. L’impératif donne au lecteur l’impression d’une leçon **immédiate** et partagée (le *vous* de la dernière strophe élargit la destination).
+*« Cueillez, cueillez votre jeunesse »* : l’**impératif**, redoublé, transforme le constat en **conseil pressant** ; la répétition mime l’**urgence**. Le verbe *cueillir* reprend l’image de la fleur : la jeune femme doit « cueillir » sa jeunesse comme on cueille une rose avant qu’elle ne fane. Le poème se referme ainsi sur l’image qui l’a ouvert.
 
-**5. Le projet pléiadin (2 pt).**
+**5. Le projet de la Pléiade (2 pts).**
 
-- **Imitation des Antiques** : le *carpe diem* vient d’**Horace** (*Carpe diem, quam minimum credula postero*) : Ronsard adapte la leçon latine à une maîtresse du XVIᵉ siècle — c’est exactement le programme d’imitation des *Odes* (1550).
-- **Langue enrichie** : le lexique précieux (*déclose, pourpre, veine, couronne de givre*) montre le français traité avec le soin d’une langue savante ; les images galantes (la *robe* de la rose) relèvent de l’héritage **pétrarquiste** (Italie).
-- Ainsi le poème est une **démonstration pratique** du manifeste de Du Bellay : le français rivalise avec le latin dans l’élégance.
+- **Imitation des Antiques** : le *carpe diem* vient d’**Horace** (*Carpe diem, quam minimum credula postero*, « cueille le jour, sans te fier au lendemain ») : Ronsard adapte la leçon latine à la poésie amoureuse française.
+- **Langue enrichie** : le lexique choisi (*déclose, pourprée, vêprée, fleuronne*) et la forme lyrique de l’**ode** montrent un français travaillé comme une langue savante.
+- Le poème applique donc le manifeste de Du Bellay (1549) : le français peut rivaliser avec le latin en élégance.
 
-**6. Portée et discussion (2 pt).**
+**6. Portée et discussion (2 pts).**
 
-Le texte se prête à la discussion : thèse *« Il faut profiter de sa jeunesse »* ; arguments **pour** (le temps passe, les occasions se perdent — la rose qui fane), arguments **contre** (la jeunesse se prépare aussi par le travail : on ne « cueille » que ce que l’on a semé ; la technologie modernise les usages du temps) ; jugement personnel motivé : le *carpe diem* reste un avertissement utile **à condition** de ne pas confondre plaisir immédiat et projection. La répétition *cueillez, cueillez* sert alors d’appel à l’action partagé : le poème devient un conseil de méthode.
+Le texte se prête à la discussion : thèse *« Il faut profiter de sa jeunesse »* ; arguments **pour** (le temps passe, les occasions se perdent, comme la rose qui fane en un jour) ; arguments **contre** (la jeunesse se prépare aussi par l’effort : on ne récolte que ce que l’on a semé) ; jugement personnel motivé : le *carpe diem* reste un avertissement utile **à condition** de ne pas confondre plaisir immédiat et projet de vie.
 
 :::methode Ce que le correcteur attend
-- Les mots exacts : **chanson/sonnet, carpe diem, comparaison filée, personnification, impératif, anaphore/répétition, Pléiade, Horace, Pétrarque**.
+- Les mots exacts : **ode, sizain, octosyllabe, carpe diem, personnification, comparaison, impératif, répétition, Pléiade, Horace**.
 - Une **problématique**, l’annonce de trois axes, une conclusion.
 - Des **citations courtes** et expliquées.
 :::
 
 :::erreur Les fautes qui coûtent des points ici
-1. Analyser sans avoir **compté les vers** ni nommé la forme.
-2. Oublier **l’énonciation** (locuteur, tutoiement, destinataire).
+1. Appeler ce poème un **sonnet** : il compte 18 vers en trois sizains, c’est une **ode**.
+2. Oublier **l’énonciation** (le poète, le vouvoiement de la « mignonne »).
 3. Dire « la rose est une métaphore » sans parler de **l’effet** (adoucir l’avertissement).
-4. Ne pas relier à la **Pléiade** ni à l’imitation des Latins.
+4. Ne pas relier le poème à la **Pléiade** ni à l’imitation des Latins.
 :::

@@ -17,11 +17,11 @@
 | Août 1944 | Débarquement de **Provence**, libération de la France |
 | **30 nov.-2 déc. 1944** | **Mutinerie de Thiaroye** (Dakar) : répression, une trentaine de morts |
 | 1945 | Procès des tirailleurs de Thiaroye ; victoire alliée (2 septembre 1945) |
-| 22 févr. 1946 | Décret de **citoyenneté française** pour les anciens sujets coloniaux |
-| 10 mai 1946 | **Loi Lamine Guèye** : égalité des droits des fonctionnaires |
-| 1947 | Création du **BDS** par Léopold Sédar Senghor |
+| 11 avril 1946 | Loi Houphouët-Boigny : abolition du travail forcé |
+| 7 mai 1946 | **Loi Lamine Guèye** : citoyenneté française pour les anciens sujets coloniaux |
+| 1948 | Création du **BDS** par Léopold Sédar Senghor |
 | 1956 | Loi-cadre Defferre : autonomies partielles |
-| 6 avril 1960 | Indépendance du Sénégal |
+| 4 avril 1960 | Accords d’indépendance du Sénégal (date de la fête nationale) |
 :::
 
 ## Les deux guerres à travers les tirailleurs
@@ -43,7 +43,7 @@
 | **Tirailleurs sénégalais** | Soldats de toute l’Afrique française au service de la France |
 | **Blaise Diagne** | Député du Sénégal ; mission de recrutement de 1918, obtient l’égalité de traitement |
 | **Général de Gaulle** | Chef de la France libre, que rejoignent de nombreux tirailleurs en 1942 |
-| **Léopold Sédar Senghor** | Député depuis 1945, fonde le BDS en 1947 |
+| **Léopold Sédar Senghor** | Député depuis 1945, fonde le BDS en 1948 |
 | **Camp de Thiaroye (Dakar)** | Lieu de la mutinerie des tirailleurs (nov.-déc. 1944) |
 | **Verdun / Chemin des Dames** | Batailles de 1916 et 1917 (Première Guerre) |
 | **Monte Cassino (Italie)** | Bataille de 1944 (Deuxième Guerre) |

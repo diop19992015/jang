@@ -51,7 +51,7 @@ d) **Non économique** : entraide gratuite, acte de solidarité sans contreparti
 | --- | --- |
 | Que produire ? | décider de produire du riz et du niébé plutôt que du coton selon les besoins alimentaires |
 | Comment produire ? | cultiver avec des tracteurs ou par travail humain (main-d’œuvre abondante) |
-| Pour qui produire ? | répartir : transferts sociaux (Bourse de solidarité), exportations, consommation des ménages |
+| Pour qui produire ? | répartir : transferts sociaux (bourse de sécurité familiale), exportations, consommation des ménages |
 
 **3.** a) **Bien privé** (l’eau du robinet : rival — ce que je consomme, un autre ne le consomme pas ; exclusif au compteur).
 

@@ -46,3 +46,135 @@ Quelle est la bonne façon de discuter la thèse d’un texte ?
 - [ ] Donner son avis en contredisant l’auteur sans raison
 
 > Une discussion suit le mouvement : thèse de l’auteur → ton avis → tes raisons → un exemple concret (ton collège, ta ville). Un avis sans justification ni exemple ne vaut pas de points.
+
+## Question
+
+Qu'est-ce qu'un argument ?
+
+- [ ] Un fait concret qui illustre une idée.
+- [x] Une raison qui justifie la thèse.
+- [ ] La conclusion du texte.
+- [ ] Le titre du texte.
+
+> L'argument explique *pourquoi* l'auteur pense ce qu'il pense ; l'exemple le prouve concrètement.
+
+## Question
+
+Qu'est-ce qu'un exemple dans un texte argumentatif ?
+
+- [x] Un fait concret qui illustre ou prouve un argument.
+- [ ] L'opinion générale de l'auteur.
+- [ ] Une question posée au lecteur.
+- [ ] Un mot de liaison.
+
+> *Par exemple*, *ainsi*, *c'est le cas de…* annoncent souvent un exemple.
+
+## Question
+
+Quel connecteur introduit une conséquence ?
+
+- [ ] Car
+- [ ] Mais
+- [x] Donc
+- [ ] Par exemple
+
+> *Donc*, *ainsi*, *c'est pourquoi* marquent la conséquence ; *car*, *parce que* marquent la cause.
+
+## Question
+
+À quelle personne rédige-t-on le résumé d'un texte ?
+
+- [ ] À la 1re personne, en donnant son opinion.
+- [x] En respectant l'énonciation du texte, sans ajouter son propre avis.
+- [ ] Toujours à la 2e personne du pluriel.
+- [ ] En s'adressant au correcteur.
+
+> Le résumé reformule fidèlement le texte comme si l'auteur le disait en plus court.
+
+## Question
+
+Peut-on recopier des phrases entières du texte dans le résumé ?
+
+- [ ] Oui, c'est conseillé.
+- [x] Non, il faut reformuler avec ses propres mots.
+- [ ] Oui, si elles sont longues.
+- [ ] Oui, à condition de les mettre au début.
+
+> Le résumé montre qu'on a compris le texte : on reformule, on ne copie pas.
+
+## Question
+
+Que faut-il conserver dans un résumé ?
+
+- [ ] Uniquement les exemples.
+- [x] La thèse, les arguments, l'ordre et les liens logiques du texte.
+- [ ] Son opinion personnelle.
+- [ ] Les citations d'auteurs.
+
+> Le résumé garde la structure du raisonnement, en plus court.
+
+## Question
+
+Quelle erreur change le sens du texte dans un résumé ?
+
+- [ ] Reformuler une phrase.
+- [ ] Supprimer un exemple.
+- [x] Transformer « certains jeunes » en « tous les jeunes ».
+- [ ] Respecter le nombre de mots.
+
+> Il faut respecter les nuances de l'auteur : *certains* ≠ *tous*, *peut* ≠ *doit*.
+
+## Question
+
+Comment compte-t-on les mots d'un résumé ?
+
+- [ ] On ne compte que les noms.
+- [x] On compte chaque mot, y compris les articles et les petits mots (*le*, *de*, *et*).
+- [ ] On compte les lignes.
+- [ ] On ne compte que les verbes.
+
+> *L'école* compte pour deux mots ; *c'est-à-dire* compte pour un seul.
+
+## Question
+
+Dans la discussion, qu'est-ce que « réfuter » une thèse ?
+
+- [x] S'y opposer en montrant qu'elle est fausse ou insuffisante.
+- [ ] La recopier.
+- [ ] L'approuver totalement.
+- [ ] La résumer.
+
+> On peut approuver, réfuter ou nuancer la thèse, mais toujours avec des arguments.
+
+## Question
+
+Quelle est la meilleure introduction pour la discussion ?
+
+- [ ] « Je ne sais pas quoi penser. »
+- [x] Rappeler la thèse de l'auteur, puis annoncer sa propre position.
+- [ ] Recopier la conclusion du texte.
+- [ ] Commencer directement par un exemple.
+
+> Exemple : « L'auteur affirme que… Je partage en partie ce point de vue, car… »
+
+## Question
+
+Quel connecteur permet de nuancer son avis ?
+
+- [ ] De plus
+- [x] Toutefois
+- [ ] Donc
+- [ ] D'abord
+
+> *Toutefois*, *cependant*, *néanmoins* permettent d'apporter une nuance ou une réserve.
+
+## Question
+
+Quel exemple est le plus pertinent dans une discussion sur l'usage du téléphone par les élèves ?
+
+- [ ] « C'est comme ça. »
+- [x] « Dans mon collège, les élèves qui consultent leur téléphone en classe suivent moins bien le cours. »
+- [ ] « Les téléphones existent. »
+- [ ] « Tout le monde pense comme moi. »
+
+> Un bon exemple est concret, précis et lié à l'argument qu'il illustre.

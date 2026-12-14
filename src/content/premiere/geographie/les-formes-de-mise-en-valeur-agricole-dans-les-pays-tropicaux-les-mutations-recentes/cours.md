@@ -28,7 +28,7 @@ Ensemble des **techniques agricoles modernes** diffusées depuis les années 196
 | **Semences** | variétés locales | **semences améliorées** hybrides |
 | **Fertilisation** | cendres, fumier | **engrais** de synthèse |
 | **Eau** | pluies seulement | **irrigation** (périmètres, forages) |
-| **Travail** | daba, talités | **tracteur**, mécanisation |
+| **Travail** | daba, santaane | **tracteur**, mécanisation |
 | **Défense** | pratiques culturales | **pesticides** |
 | **Commercialisation** | marché villageois | **coopératives**, contrats, export |
 | **Information** | parole des aînés | **mobile**, coopératives, conseil agronomique |
@@ -64,9 +64,9 @@ Le Sénégal dispose de plus de **20 000 hectares irrigués** : la **vallée du 
 | Mutation | Ce qu’elle apporte | Exemple sénégalais |
 | --- | --- | --- |
 | **Coopératives** | stockage, négociation, crédit | coopératives d’arachide de Kaolack |
-| **Appui à l’investissement** | financement des intrants | PSE agricole, programmes de l’État |
-| **Réforme foncière** | sécuriser la terre | **PAF** (appui au foncier rural) |
-| **Micro-assurance** | protection contre la sécheresse | assurance récolte, PSE |
+| **Appui à l’investissement** | financement des intrants | GOANA (2008), PRACAS (2014), subventions aux intrants |
+| **Réforme foncière** | sécuriser la terre | **PROCASEF** (cadastre et sécurisation foncière, depuis 2021) |
+| **Micro-assurance** | protection contre la sécheresse | assurance agricole indicielle |
 | **Agro-industrie** | transformation locale | huileries, usines de transformation du poisson |
 | **Marchés modernes** | accès rapide à l’information | prix affichés sur mobile |
 
@@ -95,9 +95,9 @@ Moderniser coûte **cher** : intrants, machines, irrigation. Beaucoup de petits 
 | Irrigation | **Richard-Toll, Dagana, Niayes** (> 20 000 ha) |
 | Maraîchage de contre-saison | **Niayes** : tomate, oignon, piment vers Dakar |
 | Coopératives | arachide de **Kaolack**, riz de Casamance |
-| Appui au foncier | **PAF** : titres fonciers pour sécuriser |
-| Agro-industrie | huileries, sucrerie de **Cognac-Debi** (canne) |
-| Réforme du marché | **CNIAA** (2014) pour l’arachide |
+| Appui au foncier | **PROCASEF** : cadastre et actes fonciers pour sécuriser |
+| Agro-industrie | huileries, sucrerie de **Richard-Toll** (canne) |
+| Organisation du marché | interprofession **CNIA** (1992), **prix plancher** de l’arachide |
 | Part des actifs agricoles | ≈ **30 %**, en baisse lente |
 
 :::
@@ -110,7 +110,7 @@ Moderniser coûte **cher** : intrants, machines, irrigation. Beaucoup de petits 
 ## Ce qu’il faut retenir
 
 - La **révolution verte** (semences, engrais, irrigation, mécanisation) augmente les rendements mais crée des dépendances.
-- Les grandes mutations : **irrigation**, **coopératives**, **sécurisation foncière (PAF)**, **agro-industrie**, **téléphonie mobile**.
-- Au Sénégal : **vallée du fleuve Sénégal** (riz, canne), **Niayes** (maraîchage), **CNIAA** (arachide).
+- Les grandes mutations : **irrigation**, **coopératives**, **sécurisation foncière (PROCASEF)**, **agro-industrie**, **téléphonie mobile**.
+- Au Sénégal : **vallée du fleuve Sénégal** (riz, canne), **Niayes** (maraîchage), **CNIA** (interprofession de l’arachide).
 - Limite : **coût des intrants**, **inégalité d’accès**, **eau**, **pollution**.
 - Le BAC attend toujours : mutation + **exemple sénégalais chiffré** + **limites**.

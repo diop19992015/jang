@@ -19,7 +19,7 @@ objectifs:
 | **Géologie** | science de la Terre : composition, structure, histoire, ressources, risques |
 | **Minéral** | substance naturelle inorganique, solide, à composition définie |
 | **Roche** | assemblage naturel de minéraux (granite, basalte, calcaire) |
-| **Fossil** | trace ou restes d’organismes passé conservés dans la roche |
+| **Fossile** | trace ou restes d’organismes passés conservés dans la roche |
 | **Affleurement** | roche visible en surface, dégagée par l’érosion ou les travaux |
 :::
 
@@ -51,7 +51,7 @@ $$
 2. Nommer la branche de la géologie adaptée au document : fossile → paléontologie ; plis/failles → structurale ; puits → hydrogéologie ; granite/basalte → pétrologie.
 3. Citer les buts : histoire, ressources, risques, aménagement, environnement.
 4. Décrire la méthode : relevé terrain → échantillon → observation laboratoire → carte ou coupe.
-5. Illustrer par un exemple sénégalais (phosphates de Taïba, basaltes du Bandia, falaises de Dakar).
+5. Illustrer par un exemple sénégalais (phosphates de Taïba, basaltes des Mamelles, falaises de Dakar).
 
 :::erreur Les erreurs qui coûtent des points
 1. Confondre **minéral** (substance chimique) et **roche** (mélange de minéraux).
@@ -65,7 +65,7 @@ $$
 - **Géologie** : science qui étudie la Terre et ses ressources.
 - **Minéral** : espèce minérale naturelle à composition définie.
 - **Roche** : assemblage de minéraux.
-- **Fossil** : reste ou trace d’organisme passé.
+- **Fossile** : reste ou trace d’organisme passé.
 - **Affleurement** : roche affleurant à la surface.
 - **Échantillon** : prélèvement de roche identifié.
 - **Carte géologique** : plan des formations rocheuses affleurantes.

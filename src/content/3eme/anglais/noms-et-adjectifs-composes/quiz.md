@@ -46,3 +46,135 @@ Comment écrit-on correctement « les sacs d’école » ?
 - [x] school bags
 
 > Attention : la réponse correcte est bien ***school bags*** (écrits séparément) : au pluriel, le *-s* se place sur le **nom principal**, *bag*. ~~*schools bags*~~ (deux pluriels) et ~~*school bag*~~ (singulier) sont fautifs.
+
+## Question
+
+Dans un nom composé anglais, quel mot porte le sens principal ?
+
+- [ ] Le premier
+- [x] Le dernier
+- [ ] Les deux à égalité
+- [ ] Aucun
+
+> *A football* est un ballon (*ball*) ; *a bookshop* est un magasin (*shop*).
+
+## Question
+
+Que signifie *a bus driver* ?
+
+- [ ] un bus de chauffeur
+- [x] un chauffeur de bus
+- [ ] un bus conduit
+- [ ] un conducteur de taxi
+
+> On lit le nom composé de droite à gauche : *driver* de *bus*.
+
+## Question
+
+Quel est le pluriel de *toothbrush* ?
+
+- [ ] teethbrush
+- [ ] teethbrushes
+- [x] toothbrushes
+- [ ] toothsbrush
+
+> Seul le dernier nom prend la marque du pluriel.
+
+## Question
+
+Quel est le pluriel de *passer-by* ?
+
+- [ ] passer-bys
+- [x] passers-by
+- [ ] passers-bies
+- [ ] passer-by
+
+> Dans ce type de composé, c'est le nom principal (*passer*) qui prend le pluriel.
+
+## Question
+
+Complétez : « It's a ___ walk. » (une marche de dix minutes)
+
+- [ ] ten minutes
+- [ ] ten-minutes
+- [x] ten-minute
+- [ ] ten's minute
+
+> Dans un adjectif composé avec un nombre, le nom reste au singulier.
+
+## Question
+
+Que signifie *a well-known singer* ?
+
+- [ ] un chanteur bien payé
+- [x] un chanteur célèbre
+- [ ] un chanteur en bonne santé
+- [ ] un chanteur inconnu
+
+> *Well-known* = bien connu, célèbre.
+
+## Question
+
+Que signifie *blue-eyed* ?
+
+- [x] aux yeux bleus
+- [ ] aux cheveux bleus
+- [ ] habillé en bleu
+- [ ] triste
+
+> Adjectif + nom + *-ed* : *blue-eyed*, *long-haired*, *kind-hearted*.
+
+## Question
+
+Quel adjectif composé est formé avec un participe présent ?
+
+- [ ] well-dressed
+- [x] good-looking
+- [ ] blue-eyed
+- [ ] home-made
+
+> *Good-looking* (beau, belle) : adjectif + verbe en *-ing*.
+
+## Question
+
+Que signifie *home-made* ?
+
+- [ ] fabriqué en usine
+- [x] fait maison
+- [ ] acheté au marché
+- [ ] importé
+
+> *Home-made bread* = pain fait maison.
+
+## Question
+
+Comment dit-on « une fille de douze ans » ?
+
+- [ ] a twelve years old girl
+- [x] a twelve-year-old girl
+- [ ] a girl twelve-years-old
+- [ ] a twelve-years-old girl
+
+> Adjectif composé avec traits d'union et *year* au singulier.
+
+## Question
+
+Que signifie *a coffee cup* ?
+
+- [x] une tasse à café
+- [ ] une tasse de café pleine
+- [ ] du café en tasse
+- [ ] une cafetière
+
+> *A cup of coffee* = une tasse remplie de café ; *a coffee cup* = une tasse prévue pour le café.
+
+## Question
+
+Quel mot est un nom composé ?
+
+- [ ] beautiful
+- [ ] quickly
+- [x] sunglasses
+- [ ] happiness
+
+> *Sun* + *glasses* = lunettes de soleil.

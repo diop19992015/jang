@@ -42,7 +42,7 @@ Pendant la Guerre froide (1947-1989), le monde était bipolaire : deux superpuis
 
 **3. Organisations du Sénégal.**
 
-- La **CEDEAO** (créée en 1975) : marché commun ouest-africain qui garantit la libre circulation des personnes et des biens entre 15 États, dont le Sénégal ; elle favorise les échanges régionaux.
+- La **CEDEAO** (créée en 1975) : marché commun ouest-africain qui garantit la libre circulation des personnes et des biens entre 12 États, dont le Sénégal ; elle favorise les échanges régionaux.
 - L’**Union africaine** (2002) : organisation politique du continent qui poursuit l’intégration africaine (paix, développement, projet de monnaie commune) ; le Sénégal y siège avec les 55 États membres.
 
 **4. Facteurs de l’interdépendance.**

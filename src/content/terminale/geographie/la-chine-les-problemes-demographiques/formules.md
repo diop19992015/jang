@@ -4,15 +4,15 @@
 | Indicateur | Chine | Sénégal (repère) |
 | --- | --- | --- |
 | Population | 1 410 millions (2e) | 18 millions |
-| Natalité | environ 10 ‰ | environ 37 ‰ |
+| Natalité | environ 6 ‰ | environ 37 ‰ |
 | Croissance naturelle | proche de zéro | environ 2,5 %/an |
 | Espérance de vie | 78 ans | environ 68 ans |
 | Part des 65 ans et + | plus de 20 % | environ 3 % |
 | Part des moins de 15 ans | environ 17 % | environ 42 % |
 :::
 
-:::remarque La ligne Aigle-Ténéré
-Imaginée par le géographe Hu Huanyuan, elle sépare l’**Est** (plaines, littoral, mégalopoles, 94 % de la population) de l’**Ouest** (déserts, montagnes, 6 %). Explication : climat (monsons à l’est), eau, sols fertiles, histoire et littoral.
+:::remarque La ligne Heihe-Tengchong (ligne Hu)
+Tracée en 1935 par le géographe Hu Huanyong, elle sépare l’**Est** (plaines, littoral, mégalopoles, 94 % de la population) de l’**Ouest** (déserts, montagnes, 6 %). Explication : climat (moussons à l’est), eau, sols fertiles, histoire et littoral.
 :::
 
 ## Les problèmes démographiques
@@ -20,7 +20,7 @@ Imaginée par le géographe Hu Huanyuan, elle sépare l’**Est** (plaines, litt
 :::formule Problèmes et conséquences
 | Problème | Donnée | Conséquence |
 | --- | --- | --- |
-| Vieillissement | 20 %+ de plus de 65 ans | retraites, soins, main-d’œuvre rare |
+| Vieillissement | 15 % de plus de 65 ans, plus de 20 % de plus de 60 ans | retraites, soins, main-d’œuvre rare |
 | Déséquilibre des sexes | 115 garçons pour 100 filles | célibats forcés, tensions sociales |
 | Migrations internes | 300 millions de migrants | bidonvilles, campagnes dépeuplées |
 | Natalité trop basse | 1,2 enfant par femme | population qui décroît depuis 2022 |

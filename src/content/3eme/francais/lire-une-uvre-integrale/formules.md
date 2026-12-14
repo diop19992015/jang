@@ -9,7 +9,7 @@
 | Distinction | Prix Noma 1980 |
 | Traductions | anglais (1981, *So Long a Letter*), wolof (2016, *Bataaxal bu gudde nii*), plus de 20 langues |
 | Autre œuvre | *Un chant écarlate* (1981) |
-| Cadre | Dakar, pendant le mirasse de Ramatoulaye |
+| Cadre | Dakar, pendant le deuil de veuve de Ramatoulaye |
 
 ## Les personnages et leurs liens
 

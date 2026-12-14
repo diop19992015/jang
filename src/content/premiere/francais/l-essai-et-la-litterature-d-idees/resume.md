@@ -49,7 +49,7 @@ Texte en prose qui expose une **réflexion** et défend une **thèse** avec des 
 | **Cheikh Anta Diop** | l’Afrique a ses civilisations et sa science |
 | **Senghor** | négritude = humanisme africain, « civilisation de l’universel » |
 | **Césaire** | *Discours sur le colonialisme* (1950) : la mission civilisatrice masque la barbarie |
-| **Cabral** | « la culture est le fondement de la liberté » |
+| **Cabral** | « la libération nationale est nécessairement un acte de culture » |
 | **Fanon** | décoloniser l’esprit (*Peau noire, masques blancs*) |
 | **Hountondji** | penser l’Afrique par écrit, sans mythifier l’oralité |
 :::

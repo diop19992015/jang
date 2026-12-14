@@ -50,7 +50,7 @@ La liberté n’est pas **malgré** la société, mais **avec** elle : les norme
 | Asch | les sujets suivent le groupe contre l’évidence | le conformisme |
 | Sartre | « L’homme est condamné à être libre » | refuser le suivisme, assumer |
 | Kant | l’autonomie : obéir à la loi que l’on se donne | distinguer conformité et conformisme |
-| Cabral | « La culture est le fondement de la liberté. » | la déviance des peuples colonisés |
+| Cabral | « La libération nationale est nécessairement un acte de culture. » | la déviance des peuples colonisés |
 
 ## Plans types
 

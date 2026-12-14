@@ -36,17 +36,21 @@ $$
 Les deux reconnaissent le rôle des biens d’équipement ; elles divergent sur la **propriété** et sur l’origine du profit (rémunération du risque vs prélèvement sur le travail).
 :::
 
-## Coefficient de capital
+## Intensité capitalistique et coefficient de capital
 
-:::formule Formule
+:::formule Formules
 $$
 k = \frac{K}{L}
 \qquad \text{unité : FCFA par actif (ou par heure)}
 $$
+$$
+v = \frac{K}{Y}
+\qquad \text{sans unité : capital nécessaire pour produire 1 FCFA}
+$$
 :::
 
 :::remarque Interprétation
-- **$k$ élevé** : forte mécanisation, peu d’actifs par machine (production **capitaliste intensive**) : ex. banque, industrie.
+- **$k$ élevé** : forte mécanisation, peu d’actifs par machine (production **intensive en capital**) : ex. banque, industrie.
 - **$k$ faible** : peu d’équipement, main-d’œuvre abondante : ex. agriculture familiale, artisanat.
 - Comparer $k$ entre secteurs ou années dit la **stratégie d’équipement** de l’économie.
 :::

@@ -55,9 +55,9 @@ Fécondation d’un ovule par **un seul spermatozoïde** : mécanisme qui **excl
 :::
 
 :::formule Les trois barrières à la polyspermie
-1. **Barrière de prévention** : la **réaction acrosomique** du premier spermatozoïde modifie la zone pellucide (perte des récepteurs) : les autres spermatozoïdes ne peuvent plus s’y fixer.
-2. **Barrière corticale** : 1 à 2 minutes après la pénétration, les **granules corticaux** de l’ovule libèrent des enzymes qui durcissent la membrane vitelline et détachent la zone pellucide.
-3. **Blocage électrique** : changement rapide du **potentiel de membrane** de l’ovule (depolarisation) pendant quelques minutes.
+1. **Blocage électrique (rapide)** : dès la fusion du premier spermatozoïde, la membrane de l’ovocyte se **dépolarise** en quelques secondes, ce qui gêne la fusion d’autres spermatozoïdes (mécanisme surtout démontré chez l’oursin).
+2. **Réaction corticale** : en quelques minutes, les **granules corticaux** de l’ovocyte fusionnent avec sa membrane et libèrent leurs enzymes sous la zone pellucide.
+3. **Zone pellucide modifiée (réaction zonale)** : ces enzymes **durcissent** la zone pellucide et **détruisent ses récepteurs** : les autres spermatozoïdes ne peuvent plus s’y fixer ni la traverser.
 :::
 
 :::formule Ce qui se passe si la monospermie échoue
@@ -172,7 +172,7 @@ Toute grossesse (naturelle ou par FIV) suit ce calendrier : sans **nidation**, p
 
 - La **fécondation** a lieu dans la **trompe** : ovule $n$ + spermatozoïde $n$ → **œuf $2n$** ($23 + 23 = 46$).
 - Étapes : **réaction acrosomique** (enzymes) → pénétration de la zone pellucide → fusion des membranes → **fusion des noyaux** → segmentation (mitoses).
-- La **monospermie** est assurée par 3 barrières : modification de la **zone pellucide**, **barrière corticale** (granules corticaux), **blocage électrique** ; sans elle : polyspermie $3n/4n$, embryon non viable.
+- La **monospermie** est assurée par 3 barrières : **blocage électrique** rapide, **réaction corticale** (granules corticaux), **zone pellucide modifiée** ; sans elle : polyspermie $3n/4n$, embryon non viable.
 - Sans spermatozoïde, pas d’activation : l’ovule ne termine pas la **méiose II** et dégénère en $\approx 24$–$48$ h.
 - Suite : **morula** → **blastocyste** → **nidation** vers 7–10 jours ; le trophoblaste donne le placenta.
 - Applications : **FIV/ICSI** (monospermie artificielle), contraception (stérilet, spermicides).

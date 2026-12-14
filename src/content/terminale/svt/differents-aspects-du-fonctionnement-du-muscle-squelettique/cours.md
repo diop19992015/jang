@@ -65,7 +65,7 @@ Le potentiel d’action musculaire n’est pas le muscle qui « fabrique » de l
 
 :::formule Production de chaleur
 $$
-\text{contraction} \Rightarrow \text{libération de chaleur} \quad (\text{environ } 25\,\% \text{ de l'énergie})
+\text{contraction} \Rightarrow \text{libération de chaleur} \quad (\text{environ } 75\,\% \text{ de l'énergie})
 $$
 :::
 

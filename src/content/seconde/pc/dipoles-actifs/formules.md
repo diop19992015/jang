@@ -58,7 +58,15 @@ Utile pour augmenter la **capacité** (autonomie) sans changer la tension.
 - En opposition, les résistances internes s’ajoutent quand même : le circuit reste dissipatif.
 :::
 
-## Puissance et énergie (loi de Pouillet)
+:::formule Loi de Pouillet
+$$
+I = \frac{\mathcal{E}}{R + r}
+$$
+
+Pour un générateur ($\mathcal{E}$, $r$) branché sur un conducteur ohmique $R$ : $U = \mathcal{E} - rI$ et $U = RI$, donc $RI = \mathcal{E} - rI$.
+:::
+
+## Puissance et énergie
 
 :::formule Puissance
 $$

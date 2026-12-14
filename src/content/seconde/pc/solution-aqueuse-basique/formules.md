@@ -69,7 +69,7 @@ $$
 :::formule Tableau comparatif
 | Test | Solution basique | Solution acide |
 | --- | --- | --- |
-| Bleu de tournesol | vert puis **jaune** | **rouge** |
+| Bleu de tournesol | **bleu** | **rouge** |
 | Sensation au toucher (diluée) | **savonneuse** | âcre |
 | Métal ($\mathrm{Zn}$) | pas (ou très lent) de $\mathrm{H_2}$ | bulles de $\mathrm{H_2}$ |
 | Conductivité | conductrice (ions) | conductrice (ions) |

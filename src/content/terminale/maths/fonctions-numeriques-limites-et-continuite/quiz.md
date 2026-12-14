@@ -46,3 +46,135 @@ Pour montrer que l'équation $x^3 + x - 1 = 0$ admet une solution dans $[0\,;\,1
 - [x] Utiliser le théorème des valeurs intermédiaires avec la continuité de $f$ sur $[0\,;\,1]$
 
 > $f(0) = -1$ et $f(1) = 1$ ont des signes contraires, mais cela ne suffit pas : il faut la **continuité** de $f$ (polynôme, donc continue) et le TVI pour conclure à l'existence. La dérivée sert ensuite à l'unicité ($f' > 0$).
+
+## Question
+
+Que vaut $\lim\limits_{x \to +\infty} \dfrac{2x^2 + 1}{x^2 - 3}$ ?
+
+- [ ] $0$
+- [x] $2$
+- [ ] $+\infty$
+- [ ] $-\dfrac{1}{3}$
+
+> En $+\infty$, on garde les termes de plus haut degré : $\dfrac{2x^2}{x^2}$.
+
+## Question
+
+Que vaut $\lim\limits_{x \to +\infty} \dfrac{x + 1}{x^2}$ ?
+
+- [x] $0$
+- [ ] $1$
+- [ ] $+\infty$
+- [ ] Elle n'existe pas
+
+> Le degré du dénominateur est plus grand.
+
+## Question
+
+Que vaut $\lim\limits_{x \to 0} \dfrac{\sqrt{x + 1} - 1}{x}$ ?
+
+- [ ] $0$
+- [x] $\dfrac{1}{2}$
+- [ ] $1$
+- [ ] $+\infty$
+
+> On multiplie par le conjugué : $\dfrac{x}{x(\sqrt{x + 1} + 1)} = \dfrac{1}{\sqrt{x + 1} + 1}$.
+
+## Question
+
+Quelle asymptote horizontale admet la courbe de $f(x) = \dfrac{3x - 1}{x + 2}$ ?
+
+- [ ] $y = -\dfrac{1}{2}$
+- [x] $y = 3$
+- [ ] $y = 0$
+- [ ] $x = -2$
+
+> $x = -2$ est, elle, une asymptote verticale.
+
+## Question
+
+Quelle asymptote oblique admet la courbe de $f(x) = \dfrac{x^2 + 1}{x}$ ?
+
+- [ ] $y = 1$
+- [x] $y = x$
+- [ ] $y = x + 1$
+- [ ] $y = 2x$
+
+> $f(x) - x = \dfrac{1}{x} \to 0$.
+
+## Question
+
+Que vaut $\lim\limits_{x \to +\infty} \dfrac{\sin x}{x}$ ?
+
+- [x] $0$
+- [ ] $1$
+- [ ] $+\infty$
+- [ ] Elle n'existe pas
+
+> $-\dfrac{1}{x} \leq \dfrac{\sin x}{x} \leq \dfrac{1}{x}$ : on applique le théorème des gendarmes.
+
+## Question
+
+Pourquoi l'équation $x^3 + x - 1 = 0$ a-t-elle une seule solution dans $[0\,;\,1]$ ?
+
+- [ ] Parce que $f(0) = f(1)$
+- [x] Parce que $f$ est continue, strictement croissante, et que $f(0) < 0 < f(1)$
+- [ ] Parce que c'est un polynôme de degré 3
+- [ ] Parce que $f(1) = 1$
+
+> La stricte monotonie garantit l'unicité.
+
+## Question
+
+Quelle valeur de $a$ rend continue en $1$ la fonction définie par $f(x) = x^2$ si $x \leq 1$ et $f(x) = ax + 1$ si $x > 1$ ?
+
+- [ ] $a = 1$
+- [x] $a = 0$
+- [ ] $a = 2$
+- [ ] $a = -1$
+
+> Il faut $a \times 1 + 1 = 1^2$.
+
+## Question
+
+Lequel de ces cas est une forme indéterminée ?
+
+- [ ] $+\infty + (+\infty)$
+- [x] $+\infty - (+\infty)$
+- [ ] $2 \times (+\infty)$
+- [ ] $\dfrac{1}{+\infty}$
+
+> Les autres formes indéterminées sont $0 \times \infty$, $\dfrac{\infty}{\infty}$ et $\dfrac{0}{0}$.
+
+## Question
+
+Que vaut $\lim\limits_{x \to +\infty} (x^2 - x)$ ?
+
+- [ ] $0$
+- [x] $+\infty$
+- [ ] $-\infty$
+- [ ] $1$
+
+> On factorise : $x^2\left(1 - \dfrac{1}{x}\right)$.
+
+## Question
+
+Que vaut $\lim\limits_{x \to 0^{-}} \dfrac{1}{x}$ ?
+
+- [ ] $+\infty$
+- [x] $-\infty$
+- [ ] $0$
+- [ ] $1$
+
+> $\dfrac{1}{x}$ est négatif pour $x < 0$.
+
+## Question
+
+La fonction partie entière $x \mapsto E(x)$ est-elle continue en $1$ ?
+
+- [ ] Oui
+- [x] Non : sa limite à gauche en $1$ vaut $0$ alors que $E(1) = 1$
+- [ ] Oui, car elle est croissante
+- [ ] Elle n'est pas définie en $1$
+
+> Elle est discontinue en chaque entier.

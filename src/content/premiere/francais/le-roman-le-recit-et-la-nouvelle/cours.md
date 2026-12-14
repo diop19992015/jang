@@ -26,7 +26,7 @@ Le **récit** est l’ensemble des énoncés (verbes au passé principalement) q
 | --- | --- | --- | --- |
 | **Roman** | long (plusieurs centaines de pages) | plusieurs histoires entremêlées, personnages multiples, époques | *L’Aventure ambiguë* de Cheikh Hamidou Kane |
 | **Nouvelle** | courte (quelques pages) | une seule intrigue, un seul personnage principal, un dénouement brutal | *La Fiancée* de Sembène Ousmane |
-| **Récit** | variable | raconte des faits enchaînés, avec un narrateur | *Le Soleil des indépendances* d’Ahmadou Kourouma |
+| **Récit** | variable | raconte des faits enchaînés, avec un narrateur | *Les Soleils des indépendances* d’Ahmadou Kourouma |
 :::
 
 :::erreur Attention
@@ -43,7 +43,7 @@ Le **narrateur** est celui qui raconte le récit. Il n’est pas forcément l’
 | Position | Nom | Ce qu’il sait | Exemple |
 | --- | --- | --- | --- |
 | Il vit l’histoire qu’il raconte | **Homodiégétique** (interne) | seulement ce qu’il voit et entend | *Je* de *Voyage au bout de la nuit* |
-| Il est hors de l’histoire | **Hétérodiagétique** (externe) | tout ou presque | narrateur omniscient de *Madame Bovary* |
+| Il est hors de l’histoire | **Hétérodiégétique** (externe) | tout ou presque | narrateur omniscient de *Madame Bovary* |
 | Il est un personnage secondaire | **Personnage témoin** | une partie de l’action | *Le Grand Meaulnes* |
 :::
 
@@ -155,7 +155,7 @@ L’indirect libre mêle la voix du narrateur et celle du personnage : c’est l
 ## Ce qu’il faut retenir
 
 - **Récit** = art de raconter ; **roman** = forme longue ; **nouvelle** = intrigue courte et dénouement brutal.
-- Le **narrateur** n’est pas l’auteur : homodiégétique (dans l’histoire) ou hétérodiagétique (hors de l’histoire).
+- Le **narrateur** n’est pas l’auteur : homodiégétique (dans l’histoire) ou hétérodiégétique (hors de l’histoire).
 - Trois points de vue : **première personne**, **troisième limité**, **troisième omniscient** (+ objectif).
 - Le temps du récit se lit avec **l’ordre** (analepse, prolepse), **la durée** (scène, ellipse, pause) et **la fréquence** (itératif, singulatif).
 - Les paroles : **direct**, **indirect**, **indirect libre**.

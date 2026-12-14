@@ -30,7 +30,7 @@ Centre valorisé ↔ **quartiers précaire** ↔ lotissements des classes moyenn
 :::
 
 :::formule Repères Sénégal
-Calvaire des déplacements (**> 1 heure**) · **PUDC de Dakar** · **gares BLMT** · **autoroute A1** · ville nouvelle **Diamniadio** · habitat précaire en périphérie.
+Calvaire des déplacements (**> 1 heure**) · **PDU Dakar 2035** · **TER et BRT** · **autoroute à péage** · ville nouvelle **Diamniadio** · habitat précaire en périphérie.
 
 :::
 
@@ -40,7 +40,7 @@ Calvaire des déplacements (**> 1 heure**) · **PUDC de Dakar** · **gares BLMT*
 2. **Lister les problèmes** avec une manifestation concrète chacun.
 3. **Analyser l’espace** : ségrégation, bidonvilles, périurbain.
 4. **Chiffrer** : temps de trajet, croissance, part d’informel.
-5. **Citer les solutions** : PUDC, transports, logements, ville nouvelle.
+5. **Citer les solutions** : PDU, transports, logements, ville nouvelle.
 6. **Conclure** : la ville du Sud est un enjeu d’aménagement, pas seulement un problème.
 
 :::erreur Les erreurs qui coûtent des points
@@ -58,6 +58,6 @@ Calvaire des déplacements (**> 1 heure**) · **PUDC de Dakar** · **gares BLMT*
 - **Métropolisation** : concentration dans la grande ville.
 - **Périurbainisation** : croissance autour de la ville.
 - **Calvaire** : parcours domicile-travail excessivement long.
-- **PUDC** : plan d’urbanisme de développement et de cadastre.
+- **PDU** : plan directeur d’urbanisme (Dakar, horizon 2035).
 - **Ville nouvelle** : urbanisation planifiée (Diamniadio).
 - **Gouvernance** : capacité des autorités à planifier et financer.

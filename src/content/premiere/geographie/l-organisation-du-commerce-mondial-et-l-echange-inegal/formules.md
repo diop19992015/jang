@@ -4,7 +4,7 @@
 | --- | --- |
 | **1947** | Création du **GATT** (Accord général sur les tarifs douaniers et le commerce) |
 | **1ᵉʳ janvier 1995** | Création de l’**OMC** (Organisation mondiale du commerce), siège à **Genève** |
-| **1994** | Création de l’**ALENA** (aujourd’hui **ACEG** : États-Unis, Canada, Mexique) |
+| **1994** | Création de l’**ALENA** (aujourd’hui **ACEUM** : États-Unis, Canada, Mexique) |
 | **1995** | Adhésion du **Sénégal** à l’OMC |
 | **2001** | Adhésion de la **Chine** à l’OMC : accélération de la mondialisation |
 | **2015** | Adoption des **ODD** (17 objectifs, horizon 2030) |
@@ -54,7 +54,7 @@
 | Pôle | Pays moteurs | Caractéristique |
 | --- | --- | --- |
 | **Europe** | Allemagne, France, Pays-Bas | 1ᵉʳ pôle ; échanges surtout intracommunautaires |
-| **Amérique du Nord** | États-Unis, Canada, Mexique | **ACEG** (ex-ALENA) |
+| **Amérique du Nord** | États-Unis, Canada, Mexique | **ACEUM** (ex-ALENA) |
 | **Asie orientale** | **Chine**, Japon, Corée du Sud, Vietnam | « atelier du monde », 1ᵉʳ exportateur |
 
 :::
@@ -69,7 +69,7 @@ Les **10 premiers pays** réalisent plus de **50 %** des échanges mondiaux ; l�
 :::formule Repères à citer en dissertation
 | Postes | Contenu / valeur |
 | --- | --- |
-| **Exportations** | or, phosphates, poisson, arachide, huitres, ciment |
+| **Exportations** | or, phosphates, pétrole (depuis 2024), poisson, arachide, ciment |
 | **Importations** | produits pétroliers, machines, riz, blé, biens de consommation |
 | **Solde commercial** | **déficitaire** |
 | **Partenaires** | UE (France en tête), Chine, États-Unis, **CEDEAO** |

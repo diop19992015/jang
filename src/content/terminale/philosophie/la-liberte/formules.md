@@ -34,7 +34,7 @@ Ni liberté absolue (les contraintes sont réelles) ni esclave intégral (elles 
 | Bergson (*Données immédiates*) | l’acte libre vient de tout le moi | liberté créatrice |
 | Sartre (*L’existentialisme est un humanisme*) | « L’homme est condamné à être libre. » | responsabilité totale |
 | Freud | « Là où était le ça, le moi doit advenir. » | l’inconscient et la lucidité |
-| Cabral | « La culture est le fondement de la liberté. » | liberté des peuples |
+| Cabral | « La libération nationale est nécessairement un acte de culture. » | liberté des peuples |
 | Mbiti | « Je suis parce que nous sommes. » | liberté et communauté |
 
 ## Plans types

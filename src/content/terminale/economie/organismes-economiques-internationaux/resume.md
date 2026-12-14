@@ -79,7 +79,7 @@ Débat : discipline **contre** appauvrissement et perte de souveraineté.
 - **GATT** : accord général sur les tarifs douaniers, ancêtre de l'OMC.
 - **UEMOA** : union monétaire de l'Afrique de l'Ouest (franc CFA).
 - **BCEAO** : banque centrale des pays de la zone franc ouest-africaine.
-- **CEDEAO** : marché commun de 15 pays d'Afrique de l'Ouest.
+- **CEDEAO** : marché commun de 12 pays d'Afrique de l'Ouest.
 - **UA** : Union africaine, intégration continentale.
 - **Plan d'ajustement structurel** : programme de réformes imposé aux emprunteurs.
 

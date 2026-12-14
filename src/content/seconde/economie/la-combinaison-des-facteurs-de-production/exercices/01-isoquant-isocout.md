@@ -5,7 +5,7 @@ type: entrainement
 indices:
   - Complémentarité : besoin des deux ensemble ; substituabilité : l'un remplace l'autre à production constante.
   - Isoquant = quantité constante ; isocoût = coût constant.
-  - Coefficient de capital = K/L avec FCFA par actif.
+  - Intensité capitalistique = K/L, en FCFA par actif.
 ---
 
 ## Énoncé
@@ -25,7 +25,7 @@ c) Expliquer la convexité de la courbe en une phrase.
 
 **3.** Une entreprise consacre 900 000 FCFA aux facteurs, avec un salaire moyen $w = 45\,000$ FCFA et un coût du capital $r = 90\,000$ FCFA. Calculer les intercepts de sa droite d’isocoût sur les deux axes.
 
-**4.** Calculer le coefficient de capital ($K/L$) de deux ateliers :
+**4.** Calculer l’intensité capitalistique ($K/L$) de deux ateliers :
 
 - atelier A : $K = 180$ millions FCFA, $L = 60$ actifs ;
 - atelier B : $K = 50$ millions FCFA, $L = 50$ actifs.

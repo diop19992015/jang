@@ -27,7 +27,7 @@ $$
 $$
 I_t = \frac{V_t}{V_0} \times 100 \qquad ; \qquad T = I_t - 100 \qquad ; \qquad k = \frac{I_t}{100}
 $$
-$Q108{,}5 \Rightarrow +8{,}5 \ \%$ ; $Q92 \Rightarrow -8 \ \%$.
+$I = 108{,}5 \Rightarrow +8{,}5 \ \%$ ; $I = 92 \Rightarrow -8 \ \%$.
 :::
 
 :::formule Part relative

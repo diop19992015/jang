@@ -23,7 +23,7 @@ La **traite atlantique** est la déportation, par voie maritime, de **millions d
 | --- | --- |
 | **Origines** | grandes découvertes, besoin de main-d’œuvre, économie de plantations |
 | **Déroulement** | le triangle : Europe → Afrique → Amérique → Europe |
-| **Résistances** | fuites, révoltes, maroons, soulèvements (Haïti 1791) |
+| **Résistances** | fuites, révoltes, marronnage, soulèvements (Haïti 1791) |
 | **Conséquences** | pour l’Afrique, l’Europe et l’Amérique |
 :::
 
@@ -57,7 +57,7 @@ Ne pas dire que les Européens « ont inventé » l’esclavage : l’esclavage 
 
 :::formule Les horreurs de la traversée (Middle Passage)
 - **200 à 400 captifs** serrés dans la cale, attachés deux par deux.
-- Durée de la traversée : **3 à 6 semaines**.
+- Durée de la traversée : **1 à 3 mois** (souvent environ deux mois).
 - Maladies, soif, suffocation : **10 à 20 % de mortalité** pendant la traversée ; autant lors de la marche vers la côte.
 - Les captifs qui se révoltent sont jetés à la mer.
 :::
@@ -94,7 +94,7 @@ Jamais une dissertation ne doit affirmer que les esclaves « ont subi sans réag
 :::formule Les conséquences
 | Continent | Conséquences |
 | --- | --- |
-| **Afrique** | dépeuplement (plusieurs millions de personnes), guerres de capturation, instabilité politique, retard économique, fragmentation des sociétés |
+| **Afrique** | dépeuplement (plusieurs millions de personnes), guerres de capture, instabilité politique, retard économique, fragmentation des sociétés |
 | **Europe** | enrichissement des ports (Nantes, Liverpool, Bordeaux), accumulation du capital, développement de l’industrie |
 | **Amérique** | mise en place des plantations, métissage culturel, apports africains (musique, langues, techniques agricoles), société racialiste |
 :::
@@ -163,7 +163,7 @@ Un schéma du triangle sans légende ne vaut rien : **nomme toujours les trois f
 - La traite atlantique va du **XVe siècle au XIXe siècle**, en lien avec la colonisation des Amériques.
 - Son moteur : l’**économie de plantations** et le besoin de main-d’œuvre après la décimation des Amérindiens.
 - Structure : le **triangle** Europe → Afrique → Amérique → Europe (armes/tissus → esclaves → sucre/coton).
-- La **Middle Passage** : 3 à 6 semaines, conditions effroyables, 10 à 20 % de mortalité.
-- Les résistances sont **permanentes** : fuites, maroons, révoltes, révolution haïtienne (1791-1804).
+- Le **Middle Passage** : 1 à 3 mois, conditions effroyables, 10 à 20 % de mortalité.
+- Les résistances sont **permanentes** : fuites, marronnage, révoltes, révolution haïtienne (1791-1804).
 - Conséquences : **dépeuplement de l’Afrique**, enrichissement de l’Europe, sociétés métissées et racialistes en Amérique.
 - Le **Sénégal** (Gorée, Saint-Louis) est un lieu de mémoire majeur de la traite.

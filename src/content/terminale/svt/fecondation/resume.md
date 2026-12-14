@@ -23,7 +23,7 @@ Le sexe est fixé au moment de la fécondation ($X$ ou $Y$ fourni par le spermat
 1. **Rencontre** dans le **trompe** ($\approx 12$–$24$ h après l’ovulation).
 2. **Réaction acrosomique** : les enzymes de l’**acrosome** percent la **zone pellucide**.
 3. **Pénétration** et **fusion des membranes** plasmiques.
-4. **Monospermie** : barrière corticale (1–2 min).
+4. **Monospermie** : blocage électrique, puis réaction corticale (quelques minutes) qui modifie la zone pellucide.
 5. **Ovocyte** termine la **méiose II**.
 6. **Fusion des noyaux** ($n + n \to 2n$) → **œuf**.
 7. **Segmentation** : premières **mitoses** (24–30 h).
@@ -32,9 +32,9 @@ Le sexe est fixé au moment de la fécondation ($X$ ou $Y$ fourni par le spermat
 :::formule La monospermie : 3 barrières
 | Barrière | Mécanisme | Moment |
 | --- | --- | --- |
-| **Zone pellucide modifiée** | récepteurs détruits par la réaction acrosomique | immédiat |
-| **Barrière corticale** | granules corticaux durcissent la membrane | 1–2 min |
-| **Blocage électrique** | dépolarisation de la membrane | quelques minutes |
+| **Blocage électrique** | dépolarisation de la membrane de l’ovocyte | quelques secondes |
+| **Réaction corticale** | exocytose des granules corticaux | quelques minutes |
+| **Zone pellucide modifiée** | les enzymes corticales durcissent la zone et détruisent ses récepteurs | à la suite de la réaction corticale |
 Sans elle : **polyspermie** $\to 3n/4n \to$ embryon **non viable**.
 :::
 
@@ -54,7 +54,7 @@ Ovulation → fécondation $\le 24$ h · vie de l’œuf $24$–$48$ h · survie
 1. Situer : **trompe de Fallope**, 12–24 h après l’ovulation.
 2. Dérouler dans l’ordre : acrosome → pénétration → fusion → **fusion des noyaux** → mitoses.
 3. Calculer : $n + n = 2n$ ($23 + 23 = 46$).
-4. Expliquer la monospermie par les **3 barrières** (zone pellucide, cortex, potentiel).
+4. Expliquer la monospermie par les **3 barrières** (potentiel de membrane, réaction corticale, zone pellucide).
 5. Donner la suite : morula → blastocyste → nidation.
 6. Citer une application : FIV/ICSI, stérilet, spermicides.
 

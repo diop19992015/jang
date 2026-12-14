@@ -45,4 +45,136 @@ Quel auteur est le théoricien des règles classiques avec *L’Art poétique* (
 - [x] Boileau
 - [ ] Corneille
 
-> **Nicolas Boileau**, *L’Art poétique* (1674) : il fixe les règles (bienséance, vraisemblance) et impose la **clarté** (*« Ce qui se conçoit bien s’énonce clairement »*). Molière est le maître de la comédie, La Fontaine des fables, Corneille de la tragédie.
+> **Nicolas Boileau**, *L’Art poétique* (1674) : il fixe les règles (bienséance, vraisemblance) et impose la **clarté** (*« Ce que l’on conçoit bien s’énonce clairement »*). Molière est le maître de la comédie, La Fontaine des fables, Corneille de la tragédie.
+
+## Question
+
+Quelles sont les trois unités de la tragédie classique ?
+
+- [ ] Unité de rime, de vers et de strophe
+- [x] Unité d'action, de temps et de lieu
+- [ ] Unité de genre, d'auteur et de public
+- [ ] Unité de style, de ton et de morale
+
+> Elles concentrent l'action pour la rendre plus forte.
+
+## Question
+
+Qu'impose la règle de bienséance ?
+
+- [ ] De respecter l'orthographe
+- [x] De ne rien montrer sur scène qui choque le goût du public (violence, mort)
+- [ ] D'écrire en prose
+- [ ] De jouer en plein air
+
+> Les morts sont donc racontées, pas montrées.
+
+## Question
+
+Que demande la règle de vraisemblance ?
+
+- [ ] Que l'histoire soit vraie.
+- [x] Que l'action paraisse crédible au spectateur.
+- [ ] Que les personnages soient des dieux.
+- [ ] Que la pièce dure trois heures.
+
+> Le vrai peut parfois ne pas être vraisemblable, disait Boileau.
+
+## Question
+
+Quel dilemme vit Rodrigue dans *Le Cid* de Corneille (1637) ?
+
+- [ ] Entre la richesse et la pauvreté
+- [x] Entre son amour pour Chimène et l'honneur de sa famille
+- [ ] Entre deux royaumes
+- [ ] Entre la ville et la campagne
+
+> Il doit venger son père en tuant celui de Chimène.
+
+## Question
+
+Quelle force mène Phèdre à sa perte dans la tragédie de Racine (1677) ?
+
+- [ ] L'ambition politique
+- [x] Une passion coupable et fatale
+- [ ] La pauvreté
+- [ ] La guerre
+
+> Chez Racine, la passion est une fatalité qui détruit.
+
+## Question
+
+Quel vice Molière dénonce-t-il dans *Tartuffe* ?
+
+- [ ] L'avarice
+- [x] L'hypocrisie religieuse
+- [ ] La paresse
+- [ ] La gourmandise
+
+> Tartuffe feint la dévotion pour s'emparer des biens d'Orgon.
+
+## Question
+
+Comment s'appelle l'avare de la comédie de Molière ?
+
+- [ ] Tartuffe
+- [x] Harpagon
+- [ ] Alceste
+- [ ] Rodrigue
+
+> Sa cassette d'argent compte plus que sa famille.
+
+## Question
+
+Quel auteur antique La Fontaine prend-il pour modèle dans ses *Fables* ?
+
+- [ ] Homère
+- [x] Ésope
+- [ ] Virgile
+- [ ] Cicéron
+
+> Il en tire des récits plaisants qui portent une morale.
+
+## Question
+
+Qui fonde l'Académie française en 1635 ?
+
+- [ ] Louis XIV
+- [x] Le cardinal de Richelieu
+- [ ] Molière
+- [ ] Napoléon
+
+> Elle veille sur la langue et publie un dictionnaire.
+
+## Question
+
+Comment est construite une tragédie classique ?
+
+- [ ] En deux actes en prose
+- [x] En cinq actes, en alexandrins
+- [ ] En un seul acte chanté
+- [ ] En tableaux sans dialogue
+
+> Molière écrit aussi certaines comédies en vers, d'autres en prose.
+
+## Question
+
+Quel est l'idéal humain du classicisme ?
+
+- [ ] Le héros révolté
+- [x] L'« honnête homme », cultivé, mesuré et sociable
+- [ ] Le poète maudit
+- [ ] Le savant enfermé
+
+> Il évite tout excès et sait plaire en société.
+
+## Question
+
+Quel effet la tragédie doit-elle produire sur le spectateur, selon Aristote ?
+
+- [ ] Le faire rire aux éclats
+- [x] La catharsis : purger ses passions par la terreur et la pitié
+- [ ] L'endormir
+- [ ] Lui apprendre l'histoire de France
+
+> Le spectateur se libère de ses passions en les voyant sur scène.

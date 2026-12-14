@@ -77,7 +77,7 @@ $$
 
 b) Le produit scalaire vaut $19>0$ : l’angle $\widehat{BAC}$ est **aigu**. Le triangle $ABC$ n’est pas rectangle en $A$ (cela ne dit rien sur les autres angles).
 
-**6.** On utilise la relation d’Al-Khachi avec l’angle en $B$ :
+**6.** On utilise la relation d’Al-Kashi avec l’angle en $B$ :
 
 $$
 AC^2=AB^2+BC^2-2\times AB\times BC\times\cos B

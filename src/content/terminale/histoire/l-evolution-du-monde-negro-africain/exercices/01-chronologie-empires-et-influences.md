@@ -41,7 +41,7 @@ h) Conquête de l’Égypte par les Arabes
 | 3 | Pèlerinage du **mansa Moussa** à La Mecque | 1324 |
 | 4 | Bataille de **Tondibi** : fin de l’Empire du Songhaï | 1591 |
 | 5 | Indépendance du **Ghana** (Nkrumah) | 1957 |
-| 6 | Indépendance du **Sénégal** (Senghor) | 4 juin 1960 |
+| 6 | Indépendance du **Sénégal** (Senghor) | 4 avril 1960 |
 | 7 | Création de l’**OUA** (Addis-Abeba) | 1963 |
 
 **Partie B — tableau complété**

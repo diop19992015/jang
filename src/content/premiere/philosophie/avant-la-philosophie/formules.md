@@ -20,7 +20,7 @@ Le mythe **pose déjà les grandes questions** (origine, destin, justice des die
 :::formule Repères par civilisation
 | Civilisation | Œuvre / source | Apport |
 | --- | --- | --- |
-| **Égypte** | *Enseignements* de Ptahhotep (IIIᵉ av. J.-C.) | mesure, justice, maîtrise de la parole |
+| **Égypte** | *Enseignements* de Ptahhotep (IIIᵉ millénaire av. J.-C.) | mesure, justice, maîtrise de la parole |
 | **Proche-Orient** | *Proverbes*, *Job* (Bible) | sagesse de la conduite ; le juste qui **questionne** |
 | **Grèce archaïque** | maximes de Delphes, Hésiode | « connais-toi toi-même », « rien de trop » |
 | **Afrique orale** | proverbes wolofs, peuls, serers | expérience collective, transmission des repères |

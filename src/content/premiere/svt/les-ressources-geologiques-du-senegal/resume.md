@@ -19,7 +19,7 @@ objectifs:
 | --- | --- |
 | **Eau** | fleuves Sénégal, Gambie, Casamance ; lac de Guiers ; nappes du bassin ; dessalement |
 | **Énergie** | pétrole et gaz offshore (Sangomar, GTA) ; solaire et éolien |
-| **Matériaux** | calcaire (ciment), sable (béton), granit (granulats), argiles (briques) |
+| **Matériaux** | calcaire (ciment), sable (béton), basalte et calcaire (granulats), argiles (briques) |
 | **Minerais** | phosphates de Taïba, or de Kédougou, fer, manganèse, kaolin |
 :::
 
@@ -37,7 +37,7 @@ $$
 :::formule Risques de mauvaise gestion
 | Pratique | Conséquence |
 | --- | --- |
-| Surpompage des nappes | intrusion d’eau **salée**, puits assoiffés |
+| Surpompage des nappes | intrusion d’eau **salée**, puits qui s’assèchent |
 | Prélèvement de sable sur les plages | **érosion côtière** |
 | Rejets non traités | pollution des eaux → maladies hydriques (choléra, typhoïde) |
 :::

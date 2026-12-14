@@ -46,3 +46,135 @@ Quelles sont les conséquences majeures de la Seconde Guerre mondiale ?
 - [ ] La crise de 1929 et le New Deal
 
 > Le bilan : **50 à 60 millions de morts**, la **Shoah** (6 millions de juifs), l’**ONU** (24 oct. 1945), la **guerre froide** entre États-Unis et URSS et les **décolonisations** — dont l’indépendance du **Sénégal en 1960**.
+
+## Question
+
+Comment appelle-t-on la stratégie allemande d'offensives rapides associant chars et avions ?
+
+- [ ] La guerre de position
+- [x] La *Blitzkrieg* (guerre éclair)
+- [ ] La guerre froide
+- [ ] La guérilla
+
+> Elle permet la défaite de la Pologne puis de la France.
+
+## Question
+
+Qui lance depuis Londres l'appel du 18 juin 1940 à poursuivre le combat ?
+
+- [ ] Le maréchal Pétain
+- [x] Le général de Gaulle
+- [ ] Winston Churchill
+- [ ] Jean Moulin
+
+> Il fonde la France libre.
+
+## Question
+
+Quel maréchal dirige le régime de Vichy ?
+
+- [ ] Foch
+- [x] Philippe Pétain
+- [ ] Joffre
+- [ ] Leclerc
+
+> Le régime collabore avec l'Allemagne nazie.
+
+## Question
+
+Quelle base américaine le Japon attaque-t-il le 7 décembre 1941 ?
+
+- [ ] Midway
+- [x] Pearl Harbor
+- [ ] Guam
+- [ ] Manille
+
+> Les États-Unis entrent en guerre le lendemain.
+
+## Question
+
+Quelle bataille, achevée en février 1943 par la capitulation allemande, marque le tournant à l'Est ?
+
+- [ ] Koursk
+- [x] Stalingrad
+- [ ] Moscou
+- [ ] Leningrad
+
+> L’armée de Paulus est encerclée puis capturée.
+
+## Question
+
+Quelle bataille navale de juin 1942 marque le tournant dans le Pacifique ?
+
+- [ ] Tsushima
+- [x] Midway
+- [ ] Trafalgar
+- [ ] Jutland
+
+> Le Japon y perd quatre porte-avions.
+
+## Question
+
+Quel général commande les Français libres à Bir Hakeim en 1942 ?
+
+- [ ] Leclerc
+- [x] Koenig
+- [ ] Juin
+- [ ] de Lattre de Tassigny
+
+> Sa résistance retarde l'avance de Rommel en Libye.
+
+## Question
+
+Sur quelles villes japonaises les États-Unis lancent-ils des bombes atomiques en août 1945 ?
+
+- [ ] Tokyo et Osaka
+- [x] Hiroshima et Nagasaki
+- [ ] Kyoto et Kobe
+- [ ] Okinawa et Iwo Jima
+
+> Le Japon capitule le 2 septembre 1945.
+
+## Question
+
+Qu'est-ce que la Shoah ?
+
+- [ ] Une bataille
+- [x] L'extermination systématique d'environ 6 millions de Juifs d'Europe par les nazis
+- [ ] Un traité de paix
+- [ ] Une opération militaire alliée
+
+> C'est un génocide.
+
+## Question
+
+Quel est le plus grand des camps d'extermination nazis ?
+
+- [ ] Dachau
+- [x] Auschwitz-Birkenau
+- [ ] Buchenwald
+- [ ] Drancy
+
+> Plus d'un million de personnes y sont assassinées.
+
+## Question
+
+Où sont jugés les principaux dirigeants nazis à partir de novembre 1945 ?
+
+- [ ] À Berlin
+- [x] À Nuremberg
+- [ ] À La Haye
+- [ ] À Genève
+
+> On y définit le crime contre l'humanité.
+
+## Question
+
+Dans quelle ville la Charte des Nations unies est-elle signée en juin 1945 ?
+
+- [ ] New York
+- [x] San Francisco
+- [ ] Genève
+- [ ] Yalta
+
+> L'ONU entre officiellement en fonction le 24 octobre 1945.

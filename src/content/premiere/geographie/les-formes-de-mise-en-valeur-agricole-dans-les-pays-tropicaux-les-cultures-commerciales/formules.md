@@ -42,10 +42,10 @@
 :::formule Dates clés
 | Date | Événement |
 | --- | --- |
-| **fin XIXe – début XXe** | le Sénégal devient 1er producteur mondial d’arachide |
+| **fin XIXe – début XXe** | le Sénégal devient l’un des premiers exportateurs mondiaux d’arachide |
 | **1960s** | création des sociétés de commercialisation (étatiques) |
 | **1970s** | crise de la sécheresse, effondrement des rendements |
-| **2014** | **libéralisation** du marché : fin du monopole, création de la **CNIAA** |
+| **1992-2005** | **libéralisation** : interprofession **CNIA** (1992), privatisation de la SONACOS (2005) |
 | **2020s** | appui aux coopératives, à la trituration locale, filière bio |
 
 :::

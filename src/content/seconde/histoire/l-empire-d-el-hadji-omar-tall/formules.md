@@ -5,16 +5,16 @@
 | --- | --- |
 | **1797** | naissance d’Omar Tall au **Fouta Toro** |
 | années 1820 | **pèlerinage à La Mecque**, titre d’**El Hadji**, confrérie tidjane |
-| années 1830-1850 | maître au Fouta Toro, prédication de la réforme |
+| années 1830-1840 | séjours à Sokoto, au Macina et à Ségou, puis enseignement au Fouta-Djalon |
 | **1852** | **jihad** : rupture avec les autorités du Fouta Toro |
 | 1854-1860 | conquêtes du Kaarta et de la région du **Niger** |
-| **1861** | prise de **Ségou** ; puis **Djenné** et **Timbuktu** |
+| **1861** | prise de **Ségou** ; en 1862, conquête du **Macina** (Hamdallahi) |
 | **1864** | mort d’Omar Tall, **morcellement** de l’empire |
 | 1880-1890 | la France achève la conquête du Soudan occidental |
 :::
 
 :::remarque Deux dates, un lien
-**1727 (Torodo)** → **1852 (Omar Tall)** : le Fouta Toro, foyer de la réforme de 1727, produit un siècle plus tard son plus grand chef. Ce lien fait souvent l’objet d’une question de cours.
+**1776 (Torodo)** → **1852 (Omar Tall)** : le Fouta Toro, foyer de la réforme de 1776, produit trois quarts de siècle plus tard son plus grand chef. Ce lien fait souvent l’objet d’une question de cours.
 
 :::
 
@@ -46,7 +46,7 @@
 | 1852 | **Fouta Toro** (victoire sur les imams locaux) |
 | 1854-1860 | **Kaarta**, région du fleuve **Niger** |
 | **1861** | **Ségou** (ancien royaume toucouleur) |
-| 1861-1863 | **Djenné**, puis **Timbuktu** |
+| 1862-1864 | **Macina** (Hamdallahi), révolte puis mort d’Omar |
 :::
 
 :::formule L’organisation de l’empire
@@ -61,7 +61,7 @@
 :::methode Lire une carte de l’empire d’Omar Tall
 1. **Situe** le Fouta Toro (point de départ, vallée du fleuve Sénégal).
 2. **Suis** l’expansion vers le sud-est : Kaarta, Ségou (fleuve Niger).
-3. **Repère** les villes marchandes : Djenné, Timbuktu (commerce transsaharien).
+3. **Repère** les villes marchandes : Ségou, Djenné (commerce du Niger).
 4. **Explique** pourquoi ces villes comptent : elles financent l’État.
 
 :::
@@ -72,7 +72,7 @@
 | Étape | Conséquence |
 | --- | --- |
 | Mort d’Omar Tall (**1864**) | plus de chef unique |
-| Révoltes des villes | Ségou et Timbuktu se réaffirment |
+| Révoltes | le Macina se soulève, appuyé par les Kounta de Tombouctou |
 | Rivalités des proches | l’empire se morcelle en **États toucouleurs** |
 | Conquête française | les États morcelés seront conquis un par un |
 :::
@@ -80,13 +80,13 @@
 :::formule Ce qui reste après lui
 - la **confrérie tidjane**, répandue dans toute la région ;
 - les **écoles coraniques** et l’usage de l’écriture ;
-- les **États toucouleurs** (Fouta Toro, Ségou) au XIXe siècle ;
-- le **jihad** comme mode de formation des États, étudié avec la révolution Torodo (1727).
+- les **États toucouleurs** (Ségou, Nioro, Bandiagara) au XIXe siècle ;
+- le **jihad** comme mode de formation des États, étudié avec la révolution Torodo (1776).
 :::
 
 :::erreur Les erreurs qui coûtent des points
 1. Affirmer que l’empire d’Omar Tall a « duré jusqu’en 1900 » : il est morcelé **en 1864**.
-2. Oublier **Ségou (1861)** et **Timbuktu** : ce sont les grandes prises à citer.
+2. Oublier **Ségou (1861)** et **Hamdallahi (1862)** : ce sont les grandes prises à citer.
 3. Présenter l’armée comme une armée de professionnels : elle repose d’abord sur les **talibés**.
 4. Négliger le rôle du **commerce du fleuve** dans le financement de l’empire.
 :::

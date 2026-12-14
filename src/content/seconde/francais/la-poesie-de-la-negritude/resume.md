@@ -24,12 +24,12 @@ Mouvement francophone né à Paris, forgé par **Césaire** (*L’Étudiant noir
 | Auteur | Origine | Œuvre clé | Ton |
 | --- | --- | --- | --- |
 | **Césaire** | Martinique | *Cahier d’un retour au pays natal* (1939) | révolte, verset |
-| **Senghor** | **Saint-Louis (Sénégal)** | *Éthiopiques* (1945) | célébration, dialogue |
+| **Senghor** | **Joal (Sénégal)** | *Chants d’ombre* (1945), *Éthiopiques* (1956) | célébration, dialogue |
 | **Damas** | Guyane | *Pigments* (1937) | dérision, créole |
 :::
 
 :::formule Les dates fondateurs
-**1935** *L’Étudiant noir* (le mot est lancé) · **1937** *Pigments* · **1939** *Cahier* · **1941** *Tropiques* · **1945** *Éthiopiques* · **1947** *Présence africaine*.
+**1935** *L’Étudiant noir* (le mot est lancé) · **1937** *Pigments* · **1939** *Cahier* · **1941** *Tropiques* · **1945** *Chants d’ombre* · **1947** *Présence africaine* · **1956** *Éthiopiques*.
 :::
 
 :::formule Les formes de la poésie

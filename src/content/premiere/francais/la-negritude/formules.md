@@ -22,7 +22,7 @@
 | Aimé Césaire | 1913-2008, Martinique | *Cahier d’un retour au pays natal* (1939), *Discours sur le colonialisme* (1950) | dénonciation | « On me parle de civilisation, je parle d’ouvrierisation et d’humanisation » |
 | L. S. Senghor | 1906-2001, Sénégal | *Chants d’ombre* (1945), *Œuvre poétique* | chant, mémoire | « L’émotion est nègre, comme la raison hellène » |
 | Léon-Gontran Damas | 1912-1978, Guyane | *Pigments* (1937) | ironie, jazz | « Je suis nègre » |
-| David Diop | 1927-1960, Sénégal | *Coups de pilon* (1956) | violence anticoloniale | « Le pilon tonne sur l’air du soir » |
+| David Diop | 1927-1960, Sénégal | *Coups de pilon* (1956) | violence anticoloniale | « Afrique mon Afrique » |
 
 :::formule Une phrase pour les distinguer
 **Césaire dénonce, Senghor chante, Damas ironise, Diop frappe.** — Une même cause, quatre écritures.
@@ -41,7 +41,7 @@
 :::
 
 :::formule Procédés du poème de Négritude
-- **Anaphore** : martèlement du geste et du mot (*« Le pilon tonne / le pilon frappe »*).
+- **Anaphore** : martèlement du mot et de l’appel (*« Afrique mon Afrique / Afrique des fiers guerriers… »*).
 - **Vers libre** : refus de la métrique imposée.
 - **Oralité** : rythme de la phrase africaine, proverbes, répétitions.
 - **Personnification** : la mer, la nuit, le pays deviennent des êtres.

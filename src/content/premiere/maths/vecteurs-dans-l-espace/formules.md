@@ -83,7 +83,7 @@ $$
 
 :::formule Distance dans un repère orthonormé
 $$
-\boxed{\overline{AB} = \sqrt{(x_B - x_A)^2 + (y_B - y_A)^2 + (z_B - z_A)^2}}
+\boxed{AB = \sqrt{(x_B - x_A)^2 + (y_B - y_A)^2 + (z_B - z_A)^2}}
 $$
 :::
 

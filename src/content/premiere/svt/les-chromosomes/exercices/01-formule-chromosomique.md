@@ -5,7 +5,7 @@ type: entrainement
 indices:
   - Comptez les centromères, jamais les chromatides.
   - Distinguez cellule somatique (2n) et gamète (n).
-  - Ajoutez toujours les sex chromosomes précisés dans l’énoncé.
+  - Ajoutez toujours les chromosomes sexuels précisés dans l’énoncé.
 ---
 
 ## Énoncé
@@ -29,7 +29,7 @@ indices:
 
 - **Chromosome** : fil d’ADN associé à des protéines (histones), unité de transmission de l’information génétique, visible seulement lors de la division cellulaire.
 - **Caryotype** : photographie des chromosomes d’une cellule, appairés et rangés par taille décroissante.
-- **Autosomes** : chromosomes non sexuels (paires 1 à 22) ; les paires 23 sont les sex chromosomes.
+- **Autosomes** : chromosomes non sexuels (paires 1 à 22) ; la 23ᵉ paire est celle des chromosomes sexuels.
 - **Non-disjonction** : absence de séparation des chromosomes pendant l’anaphase, à l’origine de gamètes anormaux.
 
 **2. Formules des sujets sains.**

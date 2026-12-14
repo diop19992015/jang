@@ -46,3 +46,135 @@ Quelle affirmation est correcte ?
 - [ ] Le préservatif ne sert à rien si on se sent bien
 
 > Les trois voies de transmission sont **sexuelle, sanguine et mère-enfant** — pas les contacts sociaux ni les insectes. Un traitement efficace rend la charge virale **indétectable** : le virus n’est plus transmissible (**I=I**), même s’il reste présent sous forme de provirus (pas de guérison). Le préservatif reste la barrière de référence en l’absence de traitement.
+
+## Question
+
+Quel est le rôle de la transcriptase inverse du VIH ?
+
+- [ ] Couper les protéines virales
+- [x] Copier l'ARN viral en ADN
+- [ ] Fixer le virus à la cellule
+- [ ] Détruire les anticorps
+
+> C'est la particularité des rétrovirus.
+
+## Question
+
+Quelle molécule de la membrane du lymphocyte le VIH reconnaît-il ?
+
+- [ ] L'hémoglobine
+- [x] La molécule CD4
+- [ ] Le récepteur à l'insuline
+- [ ] Un anticorps
+
+> La glycoprotéine gp120 du virus se fixe sur CD4.
+
+## Question
+
+Qu'est-ce qu'un provirus ?
+
+- [ ] Un virus atténué de vaccin
+- [x] L'ADN viral intégré dans le génome de la cellule hôte
+- [ ] Une protéine de l'enveloppe
+- [ ] Un anticorps anti-VIH
+
+> Il peut rester silencieux longtemps.
+
+## Question
+
+Que signifie être séropositif au VIH ?
+
+- [ ] Être malade du SIDA
+- [x] Avoir dans le sang des anticorps dirigés contre le VIH, signe d'une infection
+- [ ] Être vacciné contre le VIH
+- [ ] Être guéri
+
+> Le dépistage recherche ces anticorps.
+
+## Question
+
+Pourquoi un test de dépistage fait trop tôt après une prise de risque peut-il être négatif ?
+
+- [ ] Parce que le virus disparaît vite
+- [x] Parce que les anticorps ne sont pas encore produits en quantité détectable
+- [ ] Parce que le test ne détecte que les bactéries
+- [ ] Parce que le VIH ne se multiplie pas
+
+> On parle de fenêtre sérologique, de quelques semaines.
+
+## Question
+
+Qu'est-ce qu'une infection opportuniste ?
+
+- [ ] Une infection par le VIH lui-même
+- [x] Une infection due à un microbe habituellement peu dangereux, qui profite de l'affaiblissement immunitaire
+- [ ] Une infection vaccinale
+- [ ] Une maladie héréditaire
+
+> La tuberculose et la pneumocystose en sont des exemples.
+
+## Question
+
+Que font les traitements antirétroviraux ?
+
+- [ ] Ils éliminent définitivement le virus
+- [x] Ils bloquent la multiplication du virus et permettent de préserver les lymphocytes T4
+- [ ] Ils détruisent les lymphocytes infectés
+- [ ] Ils remplacent les anticorps
+
+> Pris correctement, ils rendent la charge virale indétectable.
+
+## Question
+
+Que signifie le slogan « indétectable = intransmissible » ?
+
+- [ ] Le virus a disparu de l'organisme
+- [x] Une personne traitée dont la charge virale est indétectable ne transmet pas le VIH par voie sexuelle
+- [ ] Le test de dépistage ne fonctionne plus
+- [ ] Le préservatif devient dangereux
+
+> Le traitement est aussi un outil de prévention.
+
+## Question
+
+Comment prévenir la transmission du VIH de la mère à l'enfant ?
+
+- [ ] En évitant tout contact avec le bébé
+- [x] En traitant la mère par antirétroviraux pendant la grossesse et l'allaitement
+- [ ] En vaccinant le bébé à la naissance
+- [ ] Ce n'est pas possible
+
+> Le risque devient alors très faible.
+
+## Question
+
+Lequel de ces gestes ne transmet pas le VIH ?
+
+- [ ] Un rapport sexuel non protégé
+- [ ] Le partage d'une seringue
+- [x] Une poignée de main
+- [ ] Une transfusion de sang contaminé
+
+> La salive, la sueur ou les moustiques ne transmettent pas le virus.
+
+## Question
+
+Pourquoi la destruction des lymphocytes T4 affaiblit-elle toutes les défenses spécifiques ?
+
+- [ ] Parce qu'ils fabriquent les globules rouges
+- [x] Parce qu'ils activent à la fois les lymphocytes B et les lymphocytes T cytotoxiques
+- [ ] Parce qu'ils produisent la fièvre
+- [ ] Parce qu'ils sont les seuls globules blancs
+
+> Ce sont les « chefs d'orchestre » de la réponse immunitaire.
+
+## Question
+
+Quelle est la durée moyenne de la phase asymptomatique sans traitement ?
+
+- [ ] Quelques jours
+- [x] Plusieurs années (souvent 8 à 10 ans)
+- [ ] Toute la vie, sans jamais évoluer
+- [ ] Quelques heures
+
+> La personne est contagieuse même sans signes.

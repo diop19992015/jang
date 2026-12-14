@@ -26,11 +26,11 @@ Profil : horizon A (humus, vie) → horizon B (argile) → horizon C → roche m
 :::formule Types de sols du Sénégal
 | Type | Où | Culture typique |
 | --- | --- | --- |
-| Latérite (ferralitique) | sud humide | cacao, riz |
+| Latérite (ferralitique) | sud humide | palmier à huile, fruits, riz |
 | Sableux | sahel (nord) | mil, sorgho |
 | Argileux | bas-fonds, vallées | riz de pluie |
 | Hydromorphe | delta, Niayes | riz irrigué, maraîchage |
-| Salin | littoral | date, riz tolérant |
+| Salin | littoral | riz tolérant au sel |
 :::
 
 :::formule Dégradation et gestion

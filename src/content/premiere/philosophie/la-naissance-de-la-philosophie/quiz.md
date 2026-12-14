@@ -46,3 +46,135 @@ Quel est l’apport décisif de Démocrite ?
 - [ ] Il nie toute matière au profit de l’esprit
 
 > **Démocrite** : le réel est fait d’**atomes** (indivisibles) qui se distinguent par leur forme et se combinent dans le **vide** ; rien ne naît ni ne périt, tout est rencontres et séparations. C’est la première physique **matérialiste** — et elle répond à Parménide en gardant l’être (les atomes) tout en sauvant le changement (les combinaisons).
+
+## Question
+
+Dans quelle cité d'Ionie naît la première école philosophique grecque ?
+
+- [ ] Athènes
+- [x] Milet
+- [ ] Sparte
+- [ ] Rome
+
+> Thalès, Anaximandre et Anaximène en sont les représentants.
+
+## Question
+
+Quel est le principe de toute chose selon Thalès ?
+
+- [ ] Le feu
+- [x] L'eau
+- [ ] L'air
+- [ ] Le nombre
+
+> C'est une explication naturelle et non mythique.
+
+## Question
+
+Quel est le principe de toute chose selon Anaximène ?
+
+- [ ] L'eau
+- [x] L'air
+- [ ] Les atomes
+- [ ] L'apeiron
+
+> L'air se condense ou se raréfie pour former les choses.
+
+## Question
+
+Que désigne l'*apeiron* chez Anaximandre ?
+
+- [ ] Le feu
+- [x] L'illimité, l'indéterminé d'où tout naît
+- [ ] Le nombre
+- [ ] L'esprit
+
+> Il n'est aucun des éléments connus.
+
+## Question
+
+Quelle formule résume la pensée de Pythagore et de son école ?
+
+- [ ] « Tout coule »
+- [x] « Tout est nombre »
+- [ ] « Ce qui est, est »
+- [ ] « Tout est eau »
+
+> L'harmonie du cosmos s'exprime en rapports numériques.
+
+## Question
+
+Quelle formule attribue-t-on à Héraclite ?
+
+- [ ] « Tout est nombre »
+- [x] « Tout coule » (*panta rhei*)
+- [ ] « Ce qui est, est »
+- [ ] « L'homme est la mesure de toute chose »
+
+> Le monde est en perpétuel changement.
+
+## Question
+
+Quel disciple de Parménide imagine le paradoxe d'Achille et de la tortue ?
+
+- [ ] Démocrite
+- [x] Zénon d'Élée
+- [ ] Thalès
+- [ ] Pythagore
+
+> Il veut montrer que le mouvement est contradictoire.
+
+## Question
+
+Quelles sont les quatre « racines » selon Empédocle ?
+
+- [ ] Le chaud, le froid, le sec, l'humide
+- [x] La terre, l'eau, l'air et le feu
+- [ ] Les atomes, le vide, l'âme, Dieu
+- [ ] Le nombre, l'harmonie, l'âme, le corps
+
+> L'Amour les unit, la Haine les sépare.
+
+## Question
+
+Que signifie le mot grec *atomos* ?
+
+- [ ] Petit
+- [x] Insécable, qui ne peut être divisé
+- [ ] Éternel
+- [ ] Vide
+
+> Pour Démocrite, les atomes sont les plus petites parties de la matière.
+
+## Question
+
+Quel philosophe fait de l'Esprit (*noûs*) le principe qui ordonne le monde ?
+
+- [ ] Démocrite
+- [x] Anaxagore
+- [ ] Thalès
+- [ ] Héraclite
+
+> L'esprit met de l'ordre dans le mélange initial.
+
+## Question
+
+Comment appelle-t-on les philosophes grecs antérieurs à Socrate ?
+
+- [ ] Les sophistes
+- [x] Les présocratiques
+- [ ] Les stoïciens
+- [ ] Les scolastiques
+
+> Ils s'intéressent surtout à la nature (*physis*).
+
+## Question
+
+Quelle éclipse Thalès aurait-il prédite selon la tradition ?
+
+- [ ] Celle de l'an 1000
+- [x] Une éclipse de soleil en 585 av. J.-C.
+- [ ] Une éclipse de lune en 399 av. J.-C.
+- [ ] Aucune
+
+> Ce récit illustre le savoir astronomique attribué aux Milésiens.

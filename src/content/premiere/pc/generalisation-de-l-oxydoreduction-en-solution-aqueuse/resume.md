@@ -18,7 +18,7 @@ source: https://samacours.com/programmes/premiere/sciences
 :::formule Les couples hors métal/métal
 | Couple | Demi-équation | Particularité |
 | --- | --- | --- |
-| $\mathrm{Fe^{3+}/Fe^{2+}}$ | $\mathrm{Fe^{3+} + e^- \rightarrow Fe^{2+}}$ | jaune → incolore |
+| $\mathrm{Fe^{3+}/Fe^{2+}}$ | $\mathrm{Fe^{3+} + e^- \rightarrow Fe^{2+}}$ | jaune orangé → vert pâle |
 | $\mathrm{I_2/I^-}$ | $\mathrm{I_2 + 2\,e^- \rightleftharpoons 2\,I^-}$ | iodométrie |
 | $\mathrm{MnO_4^-/Mn^{2+}}$ | $\mathrm{MnO_4^- + 8\,H^+ + 5\,e^- \rightarrow Mn^{2+} + 4\,H_2O}$ | milieu acide, mauve → incolore |
 | $\mathrm{Cr_2O_7^{2-}/Cr^{3+}}$ | $\mathrm{Cr_2O_7^{2-} + 14\,H^+ + 6\,e^- \rightarrow 2\,Cr^{3+} + 7\,H_2O}$ | orange → vert |

@@ -44,9 +44,9 @@ indices:
 
 **3. Le paradoxe africain.**
 
-L’Afrique détient environ **30 % des réserves mondiales de minerais** (cobalt, or, diamant), 15 % du pétrole et la plus vaste terre arable du monde, mais environ **60 % des pauvres du monde** y vivent. Ce paradoxe s’explique par l’**échange inégal** : le continent exporte des matières premières à bas prix et importe des produits manufacturés chers, ce qui limite ses recettes et son financement du développement.
+L’Afrique détient environ **30 % des réserves mondiales de minerais** (cobalt, or, diamant), environ 7 % des réserves de pétrole et environ 60 % des terres arables encore non cultivées du monde, mais environ **60 % des pauvres du monde** y vivent. Ce paradoxe s’explique par l’**échange inégal** : le continent exporte des matières premières à bas prix et importe des produits manufacturés chers, ce qui limite ses recettes et son financement du développement.
 
 **4. Deux organisations d’intégration.**
 
-- La **CEDEAO** : marché commun de 15 pays d’Afrique de l’Ouest (dont le Sénégal), qui organise la libre circulation des personnes, des biens et un projet de monnaie commune.
+- La **CEDEAO** : marché commun de 12 pays d’Afrique de l’Ouest (dont le Sénégal), qui organise la libre circulation des personnes, des biens et un projet de monnaie commune.
 - La **ZLECAf** : zone de libre-échange africaine continentale (2021), qui supprime les droits de douane entre 54 pays pour créer un vaste marché intérieur. (On peut aussi citer l’**UA** : Union africaine, coordination politique du continent, siège à Addis-Abeba.)

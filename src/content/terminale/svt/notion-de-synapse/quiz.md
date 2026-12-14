@@ -46,3 +46,135 @@ Un chasseur utilise une fléchette au curare : l’animal est paralysé mais son
 - [ ] Le curare empêche la production de myéline
 
 > Le curare se fixe sur les récepteurs à acétylcholine **sans les activer** : les récepteurs sont occupés et le neurotransmetteur ne peut plus agir. Comme la conduction nerveuse reste intacte, le blocage est bien **synaptique**.
+
+## Question
+
+Quel neurotransmetteur est libéré à la jonction entre un nerf moteur et un muscle squelettique ?
+
+- [ ] L'adrénaline
+- [x] L'acétylcholine
+- [ ] La dopamine
+- [ ] L'insuline
+
+> Cette synapse s'appelle la plaque motrice.
+
+## Question
+
+Quel ion déclenche l'exocytose des vésicules dans le bouton présynaptique ?
+
+- [ ] Le sodium
+- [x] Le calcium
+- [ ] Le chlore
+- [ ] Le fer
+
+> L'arrivée du potentiel d'action ouvre des canaux à calcium.
+
+## Question
+
+Quel est le rôle de l'acétylcholinestérase ?
+
+- [ ] Fabriquer l'acétylcholine
+- [x] Dégrader l'acétylcholine dans la fente synaptique
+- [ ] Ouvrir les canaux à calcium
+- [ ] Fixer le curare
+
+> Elle arrête la transmission et permet un nouveau message.
+
+## Question
+
+Que provoque un pesticide organophosphoré qui bloque l'acétylcholinestérase ?
+
+- [ ] Une paralysie flasque immédiate par manque d'acétylcholine
+- [x] Une accumulation d'acétylcholine et des contractions incontrôlées
+- [ ] Aucun effet
+- [ ] Une amélioration de la mémoire
+
+> C'est pourquoi ces produits sont dangereux pour l'homme.
+
+## Question
+
+Comment le message nerveux est-il codé dans la fente synaptique ?
+
+- [ ] Par la fréquence des potentiels d'action
+- [x] Par la quantité (concentration) de neurotransmetteur libéré
+- [ ] Par la couleur du neurotransmetteur
+- [ ] Par la longueur de la fente
+
+> Dans l'axone, il est codé en fréquence de potentiels d'action.
+
+## Question
+
+Qu'est-ce qu'un potentiel postsynaptique excitateur (PPSE) ?
+
+- [ ] Une hyperpolarisation de la membrane postsynaptique
+- [x] Une légère dépolarisation de la membrane postsynaptique
+- [ ] Un potentiel d'action présynaptique
+- [ ] Une libération de calcium
+
+> S'il atteint le seuil, il déclenche un potentiel d'action.
+
+## Question
+
+Qu'est-ce qu'un potentiel postsynaptique inhibiteur (PPSI) ?
+
+- [ ] Une dépolarisation qui déclenche un potentiel d'action
+- [x] Une hyperpolarisation qui éloigne la membrane du seuil
+- [ ] Une absence totale de neurotransmetteur
+- [ ] Une contraction musculaire
+
+> Il diminue la probabilité d'un potentiel d'action.
+
+## Question
+
+Qu'appelle-t-on la sommation temporelle ?
+
+- [ ] L'addition de potentiels venant de plusieurs synapses en même temps
+- [x] L'addition de potentiels postsynaptiques successifs arrivant rapidement par une même synapse
+- [ ] La dégradation du neurotransmetteur
+- [ ] La conduction saltatoire
+
+> La sommation spatiale additionne des potentiels venant de synapses différentes.
+
+## Question
+
+Que fait le neurone postsynaptique en intégrant les messages reçus ?
+
+- [ ] Il les transmet tous sans changement
+- [x] Il fait la somme des PPSE et des PPSI et émet un potentiel d'action si le seuil est atteint
+- [ ] Il les supprime tous
+- [ ] Il les renvoie vers le neurone présynaptique
+
+> C'est l'intégration neuronale.
+
+## Question
+
+Quelle est la largeur approximative de la fente synaptique ?
+
+- [ ] Quelques millimètres
+- [x] Quelques dizaines de nanomètres
+- [ ] Quelques centimètres
+- [ ] Quelques micromètres
+
+> Le neurotransmetteur la traverse par diffusion en une fraction de milliseconde.
+
+## Question
+
+Pourquoi la transmission synaptique produit-elle un retard ?
+
+- [ ] Parce que la fente est très large
+- [x] Parce qu'elle fait intervenir des étapes chimiques (exocytose, diffusion, fixation)
+- [ ] Parce que le potentiel d'action s'arrête
+- [ ] Parce que l'axone est myélinisé
+
+> Ce délai synaptique est d'environ $0{,}5\ \mathrm{ms}$.
+
+## Question
+
+Comment certaines drogues agissent-elles sur les synapses ?
+
+- [ ] Elles détruisent la moelle épinière
+- [x] Elles imitent, bloquent ou prolongent l'action de neurotransmetteurs
+- [ ] Elles accélèrent la conduction dans l'axone
+- [ ] Elles n'ont aucun effet sur le cerveau
+
+> Elles perturbent notamment le système de récompense (dopamine).

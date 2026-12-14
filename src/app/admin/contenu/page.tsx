@@ -97,12 +97,12 @@ export default async function AdminContentPage({
                 </p>
                 <div className="flex shrink-0 items-center gap-1">
                   {chapitre.statut === "brouillon" && (
-                    <span className="badge border-amber-400/40 bg-amber-400/10 text-amber-200">
+                    <span className="badge badge-warning">
                       {fr.admin.brouillon}
                     </span>
                   )}
                   {chapitre.enPreparation && (
-                    <span className="badge border-amber-400/40 bg-amber-400/10 text-amber-200">
+                    <span className="badge badge-warning">
                       {fr.matiere.enPreparation}
                     </span>
                   )}

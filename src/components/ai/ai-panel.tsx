@@ -38,11 +38,16 @@ import type { AiMode, MatiereId, NiveauId, SerieId } from "@/lib/types";
 import { SERIE_LABELS, NIVEAUX, SERIES } from "@/lib/types";
 import { matieresDuNiveau } from "@/lib/subjects";
 
-const MODES: { id: AiMode; label: string; icon: typeof Sparkles }[] = [
-  { id: "question", label: fr.ai.poser, icon: Sparkles },
-  { id: "correction", label: fr.ai.corriger, icon: Camera },
-  { id: "expliquer", label: fr.ai.expliquer, icon: GraduationCap },
-  { id: "interroger", label: fr.ai.interroger, icon: Lightbulb },
+const MODES: {
+  id: AiMode;
+  label: string;
+  icon: typeof Sparkles;
+  couleur: "violet" | "jaune" | "corail" | "menthe";
+}[] = [
+  { id: "question", label: fr.ai.poser, icon: Sparkles, couleur: "violet" },
+  { id: "correction", label: fr.ai.corriger, icon: Camera, couleur: "jaune" },
+  { id: "expliquer", label: fr.ai.expliquer, icon: GraduationCap, couleur: "corail" },
+  { id: "interroger", label: fr.ai.interroger, icon: Lightbulb, couleur: "menthe" },
 ];
 
 const PLACEHOLDERS: Record<AiMode, string> = {
@@ -94,6 +99,29 @@ async function compressImage(file: File): Promise<string> {
 const MAX_IMAGES = 3;
 
 /**
+ * Petit compteur pendant l'attente : au-delà de quelques secondes, l'élève
+ * voit que le travail avance au lieu de croire que l'assistant est bloqué.
+ */
+function AttenteReflexion() {
+  const [secondes, setSecondes] = useState(0);
+
+  useEffect(() => {
+    const timer = window.setInterval(() => setSecondes((current) => current + 1), 1000);
+    return () => window.clearInterval(timer);
+  }, []);
+
+  return (
+    <p className="flex items-center gap-2 py-0.5 text-[0.8rem] text-ink-muted">
+      <Loader2 size={13} className="animate-spin" aria-hidden="true" />
+      {fr.ai.reflexion}
+      {secondes >= 3 && (
+        <span className="text-[0.68rem] tabular-nums opacity-70">· {secondes} s</span>
+      )}
+    </p>
+  );
+}
+
+/**
  * Assistant IA : un espace volontairement sobre. Le contexte tient dans le
  * sous-titre, les modes ne s'affichent qu'au début d'une conversation et les
  * actions n'accompagnent que la dernière réponse : l'élève lit la réponse,
@@ -131,6 +159,7 @@ export function AiPanel() {
   const [showContext, setShowContext] = useState(false);
   const [busyImage, setBusyImage] = useState(false);
   const scrollRef = useRef<HTMLDivElement | null>(null);
+  const stickToBottom = useRef(true);
   const fileRef = useRef<HTMLInputElement | null>(null);
   const inputRef = useRef<HTMLTextAreaElement | null>(null);
   const [online, setOnline] = useState(true);
@@ -156,9 +185,26 @@ export function AiPanel() {
 
   useEffect(() => {
     const element = scrollRef.current;
-    if (!element) return;
-    element.scrollTo({ top: element.scrollHeight, behavior: "smooth" });
+    if (!element || !stickToBottom.current) return;
+    // Défilement instantané : `smooth` relançait une animation à chaque
+    // morceau reçu, ce qui rendait le flux saccadé et coûteux.
+    element.scrollTop = element.scrollHeight;
   }, [messages, streaming]);
+
+  // À l'ouverture, on revient en bas de la conversation.
+  useEffect(() => {
+    if (!aiOpen) return;
+    stickToBottom.current = true;
+    const element = scrollRef.current;
+    if (element) element.scrollTop = element.scrollHeight;
+  }, [aiOpen]);
+
+  const handleScroll = () => {
+    const element = scrollRef.current;
+    if (!element) return;
+    stickToBottom.current =
+      element.scrollHeight - element.scrollTop - element.clientHeight < 96;
+  };
 
   const chapitresDisponibles = useMemo(
     () =>
@@ -202,6 +248,7 @@ export function AiPanel() {
     setPrompt("");
     const attached = images;
     setImages([]);
+    stickToBottom.current = true;
     await send(outgoing, { images: attached });
   };
 
@@ -259,6 +306,7 @@ export function AiPanel() {
       open={aiOpen}
       onClose={() => setAiOpen(false)}
       title={fr.ai.title}
+      className="ia-panel"
       subtitle={
         <button
           type="button"
@@ -327,12 +375,12 @@ export function AiPanel() {
           )}
 
           {/* Le contour de la zone de saisie remplace l'anneau de focus du champ. */}
-          <div className="flex items-end gap-1 rounded-2xl border border-line bg-[var(--bg-elevated)] px-1.5 py-1.5 transition-colors focus-within:border-[var(--accent)]">
+          <div className="ia-saisie flex items-end gap-1 px-1.5 py-1.5">
             {/* Sur téléphone, ce bouton propose aussi l'appareil photo. */}
             <button
               type="button"
               onClick={() => fileRef.current?.click()}
-              className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg text-ink-muted transition-colors hover:bg-[var(--surface)] hover:text-ink disabled:opacity-50"
+              className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg text-ink-muted transition-colors hover:bg-[var(--surface-hover)] hover:text-ink disabled:opacity-50"
               aria-label={fr.ai.joindre}
               title={fr.ai.joindre}
               disabled={busyImage}
@@ -373,7 +421,7 @@ export function AiPanel() {
               <button
                 type="submit"
                 disabled={(!prompt.trim() && images.length === 0) || remaining === 0 || !online}
-                className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-[var(--accent-strong)] text-[var(--accent-contrast)] disabled:opacity-40"
+                className="ia-envoyer shrink-0"
                 aria-label={fr.ai.envoyer}
               >
                 <ArrowUp size={15} aria-hidden="true" />
@@ -386,7 +434,9 @@ export function AiPanel() {
           )}
 
           {quota && (
-            <p className="mt-1.5 text-center text-[0.66rem] text-ink-muted">{quota}</p>
+            <p className="mt-1.5 flex justify-center">
+              <span className="ia-quota">{quota}</span>
+            </p>
           )}
 
           <input
@@ -511,7 +561,7 @@ export function AiPanel() {
               <button
                 type="button"
                 onClick={clearHistory}
-                className="inline-flex items-center gap-1 text-[0.68rem] text-ink-muted transition-colors hover:text-red-400"
+                className="inline-flex items-center gap-1 text-[0.68rem] text-ink-muted transition-colors hover:text-[var(--ia-corail-fort)]"
               >
                 <Trash2 size={12} aria-hidden="true" />
                 {fr.actions.supprimer}
@@ -549,13 +599,17 @@ export function AiPanel() {
           </div>
         </div>
       ) : (
-        <div ref={scrollRef} className="min-h-0 flex-1 overflow-y-auto px-4 py-4">
+        <div
+          ref={scrollRef}
+          onScroll={handleScroll}
+          className="min-h-0 flex-1 overflow-y-auto px-4 py-4"
+        >
           {messages.length === 0 ? (
             <div className="flex min-h-full flex-col justify-center py-4">
-              <p className="text-center font-display text-[1.05rem] font-semibold text-ink">
+              <p className="ia-titre text-center">
                 {fr.ai.bienvenueTitre}
               </p>
-              <div className="mx-auto mt-5 grid w-full max-w-xs gap-1">
+              <div className="ia-modes mx-auto mt-5 w-full max-w-xs">
                 {MODES.map((item) => {
                   const Icon = item.icon;
                   return (
@@ -564,14 +618,12 @@ export function AiPanel() {
                       type="button"
                       onClick={() => choisirMode(item.id)}
                       aria-pressed={mode === item.id}
-                      className={cn(
-                        "flex items-center gap-3 rounded-xl px-3.5 py-2.5 text-left text-[0.86rem] transition-colors",
-                        mode === item.id
-                          ? "bg-[var(--accent-soft)] text-[var(--accent)]"
-                          : "text-ink-soft hover:bg-[var(--surface)] hover:text-ink",
-                      )}
+                      data-couleur={item.couleur}
+                      className="ia-mode"
                     >
-                      <Icon size={16} className="shrink-0" aria-hidden="true" />
+                      <span className="ia-mode__icone" aria-hidden="true">
+                        <Icon size={16} />
+                      </span>
                       {item.label}
                     </button>
                   );
@@ -587,7 +639,7 @@ export function AiPanel() {
                 if (message.role === "user") {
                   return (
                     <li key={message.id} className="flex justify-end">
-                      <div className="max-w-[85%] rounded-2xl rounded-br-md bg-[var(--accent-soft)] px-3.5 py-2 text-ink">
+                      <div className="ia-bulle-eleve max-w-[85%]">
                         {message.imageUrl && (
                           // eslint-disable-next-line @next/next/no-img-element
                           <img
@@ -606,57 +658,68 @@ export function AiPanel() {
 
                 return (
                   <li key={message.id}>
-                    {message.content ? (
-                      <StreamingMarkdown
-                        content={message.content}
-                        streaming={streaming && isLast}
-                        compact
-                      />
-                    ) : enAttente && isLast ? (
-                      <p className="flex items-center gap-2 py-0.5 text-[0.8rem] text-ink-muted">
-                        <Loader2 size={13} className="animate-spin" aria-hidden="true" />
-                        {fr.ai.streaming}
-                      </p>
-                    ) : null}
+                    <div className="ia-bulle-ia">
+                      <span className="ia-avatar absolute -top-1.5 -left-1.5" aria-hidden="true">
+                        <Sparkles size={9} />
+                      </span>
+                      {message.content ? (
+                        <StreamingMarkdown
+                          content={message.content}
+                          streaming={streaming && isLast}
+                          compact
+                        />
+                      ) : enAttente && isLast ? (
+                        <AttenteReflexion />
+                      ) : null}
 
-                    {isLast && !streaming && message.content && (
-                      <div className="mt-2 flex items-center gap-4 whitespace-nowrap text-[0.74rem] text-ink-muted">
-                        <button
-                          type="button"
-                          onClick={() => relancer("autre")}
-                          className="transition-colors hover:text-ink"
-                        >
-                          {fr.ai.expliqueAutrement}
-                        </button>
-                        <button
-                          type="button"
-                          onClick={() => relancer("similaire")}
-                          className="transition-colors hover:text-ink"
-                        >
-                          {fr.ai.exerciceSimilaire}
-                        </button>
-                        <span className="ml-auto flex items-center">
+                      {isLast && !streaming && message.content && (
+                        <div className="mt-3 flex flex-wrap items-center gap-2 whitespace-nowrap">
+                          {message.content.includes("La réponse s'est interrompue") && (
+                            <button
+                              type="button"
+                              onClick={reessayer}
+                              className="ia-pastille"
+                            >
+                              {fr.ai.reessayer}
+                            </button>
+                          )}
                           <button
                             type="button"
-                            onClick={() => copier(message.content)}
-                            className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg text-ink-muted transition-colors hover:bg-[var(--surface)] hover:text-ink disabled:opacity-50"
-                            aria-label={fr.ai.copier}
-                            title={fr.ai.copier}
+                            onClick={() => relancer("autre")}
+                            className="ia-pastille"
                           >
-                            <Copy size={13} aria-hidden="true" />
+                            {fr.ai.expliqueAutrement}
                           </button>
                           <button
                             type="button"
-                            onClick={() => saveToNotes(message)}
-                            className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg text-ink-muted transition-colors hover:bg-[var(--surface)] hover:text-ink disabled:opacity-50"
-                            aria-label={fr.ai.enregistrer}
-                            title={fr.ai.enregistrer}
+                            onClick={() => relancer("similaire")}
+                            className="ia-pastille"
                           >
-                            <NotebookPen size={13} aria-hidden="true" />
+                            {fr.ai.exerciceSimilaire}
                           </button>
-                        </span>
-                      </div>
-                    )}
+                          <span className="ml-auto flex items-center">
+                            <button
+                              type="button"
+                              onClick={() => copier(message.content)}
+                              className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg text-ink-muted transition-colors hover:bg-[var(--surface-hover)] hover:text-ink disabled:opacity-50"
+                              aria-label={fr.ai.copier}
+                              title={fr.ai.copier}
+                            >
+                              <Copy size={13} aria-hidden="true" />
+                            </button>
+                            <button
+                              type="button"
+                              onClick={() => saveToNotes(message)}
+                              className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg text-ink-muted transition-colors hover:bg-[var(--surface-hover)] hover:text-ink disabled:opacity-50"
+                              aria-label={fr.ai.enregistrer}
+                              title={fr.ai.enregistrer}
+                            >
+                              <NotebookPen size={13} aria-hidden="true" />
+                            </button>
+                          </span>
+                        </div>
+                      )}
+                    </div>
                   </li>
                 );
               })}
@@ -664,13 +727,13 @@ export function AiPanel() {
           )}
 
           {!online && (
-            <p className="mt-3 rounded-xl border border-amber-400/30 bg-amber-400/10 px-3 py-2 text-[0.74rem] text-amber-700 [[data-theme=sombre]_&]:text-amber-300">
+            <p className="mt-3 rounded-xl border bord-jaune bg-[var(--ia-jaune-soft)] px-3 py-2 text-[0.74rem] text-[var(--ia-jaune-fort)]">
               {fr.ai.horsConnexion}
             </p>
           )}
 
           {error && (
-            <div className="mt-3 flex flex-wrap items-center gap-2 rounded-xl border border-red-400/30 bg-red-400/10 px-3 py-2 text-[0.74rem] text-red-600 [[data-theme=sombre]_&]:text-red-300">
+            <div className="mt-3 flex flex-wrap items-center gap-2 rounded-xl border bord-corail bg-[var(--ia-corail-soft)] px-3 py-2 text-[0.74rem] text-[var(--ia-corail-fort)]">
               <span className="min-w-0 flex-1">{error}</span>
               {/* Réessayer n'a pas de sens sur un quota épuisé : on le masque. */}
               {dernierUtilisateur && errorCode !== "quota" && (
@@ -678,7 +741,7 @@ export function AiPanel() {
                   type="button"
                   onClick={reessayer}
                   disabled={streaming}
-                  className="inline-flex items-center gap-1 rounded-full border border-red-400/40 px-2 py-0.5 font-medium transition-colors hover:bg-red-400/10 disabled:opacity-50"
+                  className="inline-flex items-center gap-1 rounded-full border bord-corail px-2 py-0.5 font-medium transition-colors hover:bg-[var(--ia-corail-soft)] disabled:opacity-50"
                 >
                   <RotateCcw size={11} aria-hidden="true" />
                   {fr.ai.reessayer}

@@ -222,7 +222,7 @@ La plupart de l’énergie utilisée au Sénégal vient de combustibles fossiles
 | Pétrole, gaz | fossile | raffinerie de Dakar, GPL des cuisinières |
 | Fioul, charbon | fossile | centrales thermiques |
 | Solaire | renouvelable | panneaux dans les régions hors réseau |
-| Hydraulique | renouvelable | barrages (Manantali, Kaolack) |
+| Hydraulique | renouvelable | barrages (Manantali, Félou) |
 :::
 
 :::remarque Pourquoi favoriser le solaire ?

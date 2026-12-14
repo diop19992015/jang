@@ -22,7 +22,7 @@ Grands blancs (planteurs) · petits blancs · **gens de couleur** (affranchis pr
 | --- | --- |
 | **août 1791** | révolte générale (**Bois Caïman**, Boukman) |
 | **1794** | France : **abolition** de l’esclavage |
-| 1791-1802 | **Toussaint Louverture** au pouvoir (constitution de 1801) |
+| 1793-1802 | **Toussaint Louverture** s’impose puis gouverne (constitution de 1801) |
 | 1802 | expédition Leclerc : Toussaint déporté († 1803) |
 | **1er janvier 1804** | indépendance : **Dessalines**, république d’**Haïti** |
 :::

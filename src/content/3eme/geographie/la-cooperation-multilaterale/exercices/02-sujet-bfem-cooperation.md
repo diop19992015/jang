@@ -50,7 +50,7 @@ C'est la coopération menée **simultanément par trois États ou plus** à trav
 **2. Deux organisations régionales africaines (2 pts).**
 
 - L'**Union africaine (UA)**, créée en **2002** à Addis-Abeba (55 États).
-- La **CEDEAO**, créée en **1975** à Lagos (15 États d'Afrique de l'Ouest).
+- La **CEDEAO**, créée en **1975** à Lagos (12 États d'Afrique de l'Ouest).
 - On accepte aussi l'**UEMOA**, créée en **1994** (traité signé à Dakar).
 
 (1 pt par organisation correctement datée ; la mention « régionale africaine » doit être respectée : ONU et FMI sont mondiaux.)

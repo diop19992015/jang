@@ -21,7 +21,7 @@ Plus un métal est **à gauche**, plus il est **réactif** : il s’oxyde facile
 :::
 
 :::formule Action des acides à froid (HCl dilué)
-- Métal **avant** $(H)$ : $Al$, $Zn$, $Fe$ → dégagement de dioxygène $H_2$ (bulles).
+- Métal **avant** $(H)$ : $Al$, $Zn$, $Fe$ → dégagement de dihydrogène $H_2$ (bulles).
 - Métal **après** $(H)$ : $Pb$, $Cu$ → **aucune réaction**.
 
 $$
@@ -75,7 +75,7 @@ La rouille ($Fe_2O_3 \cdot 3\,H_2O$) est **poreuse** : elle laisse passer l’ai
 5. **Protection** : choisir une barrière (peinture, graissage) ou un métal plus réactif (zinc galvanisé).
 
 :::erreur Les erreurs qui coûtent des points
-1. Dire que l’aluminium se corrose « facilement » : il forme une couche d’oxyde $Al_2O_3$ **protectrice**, il ne se détruit pas.
+1. Dire que l’aluminium se corrode « facilement » : il forme une couche d’oxyde $Al_2O_3$ **protectrice**, il ne se détruit pas.
 2. Affirmer que le cuivre ou le plomb réagissent avec HCl dilué à froid : ils sont **après** $(H)$, il n’y a aucune réaction.
 3. Oublier l’eau dans l’explication de la rouille : $O_2$ seul ne suffit pas.
 4. Confondre **oxydation** (perte d’électrons) et **réduction** (gain d’électrons).

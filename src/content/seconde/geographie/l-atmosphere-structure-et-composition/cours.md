@@ -61,7 +61,7 @@ L’**atmosphère** est l’enveloppe gazeuse qui entoure la Terre. Elle est com
 :::
 
 :::exemple Pourquoi la température change-t-elle ?
-Dans la **troposphère**, l’air se refroidit avec l’altitude (environ **−6,5 °C par km**) : c’est pourquoi il fait froid sur les **montagnes** (le Fouta Djallon, le Plateau du Bondoun, culminent à plus de 1 500 m). Dans la **stratosphère**, l’air se **réchauffe** car l’**ozone** absorbe les rayons UV du Soleil.
+Dans la **troposphère**, l’air se refroidit avec l’altitude (environ **−6,5 °C par km**) : c’est pourquoi il fait froid sur les **montagnes** (le Fouta-Djalon, en Guinée voisine, dépasse 1 500 m). Dans la **stratosphère**, l’air se **réchauffe** car l’**ozone** absorbe les rayons UV du Soleil.
 
 :::
 

@@ -33,7 +33,7 @@ Les poètes de la Renaissance sont souvent des **précepteurs** ou des **secrét
 ## Clément Marot et l’école lyonnaise
 
 :::definition Marot et l’école lyonnaise
-**Clément Marot** (1496-1544), valet de chambre de François Iᵉʳ, renouvelle la langue poétique par une **élegance légère**, un humorisme doux et la traduction des psaumes. Autour de Lyon, l’**école lyonnaise** (Maurice Sève, Pontus de Tyard, Olivier de Magny, Louise Labé) cultive l’élégance, la complaisance amoureuse et la confidence.
+**Clément Marot** (1496-1544), valet de chambre de François Iᵉʳ, renouvelle la langue poétique par une **élégance légère**, un humour doux et la traduction des psaumes. Autour de Lyon, l’**école lyonnaise** (Maurice Scève, Pontus de Tyard, Olivier de Magny, Louise Labé) cultive l’élégance, la complaisance amoureuse et la confidence.
 :::
 
 :::formule Les traits de la poésie de Marot et de Lyon
@@ -72,7 +72,7 @@ Groupe de **sept poètes** du XVIᵉ siècle — dont **Joachim Du Bellay** et *
 :::
 
 :::exemple Ronsard, sonnet (extrait type)
-*« Mignonne, allons voir si la rose… »* — octosyllabes, rimes croisées, comparaison de l’amour à la rose : la **carpe diem** (« cueille le jour ») sert d’avertissement au temps qui passe. Ronsard unit **élégance savante** et **émotion simple**.
+*« Mignonne, allons voir si la rose… »* — ode en sizains d’octosyllabes (rimes AABCCB), comparaison de la jeune femme à la rose : le **carpe diem** (« cueille le jour ») sert d’avertissement au temps qui passe. Ronsard unit **élégance savante** et **émotion simple**.
 :::
 
 :::erreur Attention
@@ -86,7 +86,7 @@ La Pléiade n’est pas un mouvement religieux ni une académie : c’est un **g
 | --- | --- | --- |
 | **Sonnet** | 14 vers, 2 quatrains + 2 tercets, italien (Pétrarque) | Ronsard, Du Bellay, Labé |
 | **Ode** | chant d’élévation, strophes libres ou régulières, louange | Ronsard, *Odes* |
-| **Blason** | poème qui célèbre une partie du corps féminin | Marot (*Le Blason du beau tétin*), Théophile |
+| **Blason** | poème qui célèbre une partie du corps féminin | Marot (*Le Blason du beau tétin*), Maurice Scève (*Le Sourcil*) |
 | **Contre-blason** | poème qui moque la même partie | satire du blason |
 | **Épigramme** | vers bref, esprit, pointe finale | Marot |
 | **Élégie / chanson** | plainte amoureuse, mélancolie | Labé, Du Bellay |
@@ -120,7 +120,7 @@ Marot lance le **blason** ; d’autres poètes répondent en **contre-blason**. 
 
 ## Ce qu’il faut retenir
 
-- **Marot et l’école lyonnaise** (1530-1540) : élégance, légèreté, humour doux, psaumes ; à Lyon, Sève, Tyard, Magny, **Louise Labé**.
+- **Marot et l’école lyonnaise** (1530-1540) : élégance, légèreté, humour doux, psaumes ; à Lyon, Scève, Tyard, Magny, **Louise Labé**.
 - **La Pléiade** (1549-1550) : **Du Bellay** et **Ronsard**, manifeste *Défense et illustration de la langue française* : enrichir le français, imiter les Antiques et l’Italie.
 - **Formes** : **sonnet** (14 vers, italien), **ode** (chant d’élévation), **blason** (corps féminin) et contre-blason, épigramme, élégie.
 - Ronsard : **carpe diem** et musique du vers (*Mignonne, allons voir si la rose*).

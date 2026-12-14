@@ -26,7 +26,7 @@ Ensemble des actions menées **simultanément par trois États ou plus** à trav
 
 :::exemple Bilatéral ou multilatéral ?
 - Le Sénégal et le Brésil signent un accord de coopération agricole → **bilatéral**.
-- Les 15 États de la CEDEAO décident ensemble de la libre circulation des personnes → **multilatéral**.
+- Les 12 États de la CEDEAO décident ensemble de la libre circulation des personnes → **multilatéral**.
 - L'Assemblée générale de l'ONU adopte une résolution votée par la communauté internationale → **multilatéral**.
 :::
 
@@ -77,21 +77,21 @@ Après 1945, deux grandes institutions financières sont nées à **Bretton Wood
 ### L'Union africaine (UA)
 
 :::definition Union africaine
-Créée le **9 juillet 2002** à **Addis-Abeba** (Éthiopie), en remplacement de l'Organisation de l'unité africaine (OUA, créée en 1963). Elle regroupe les **55 États africains** et poursuit la paix, l'intégration économique et le développement du continent, notamment à travers l'**Agenda 2063**.
+Lancée le **9 juillet 2002** à Durban (Afrique du Sud), avec son siège à **Addis-Abeba** (Éthiopie), en remplacement de l'Organisation de l'unité africaine (OUA, créée en 1963). Elle regroupe les **55 États africains** et poursuit la paix, l'intégration économique et le développement du continent, notamment à travers l'**Agenda 2063**.
 :::
 
 ### La CEDEAO
 
 :::definition CEDEAO
-Communauté économique des États de l'Afrique de l'Ouest, créée le **28 mai 1975** à **Lagos** (Nigeria). Ses **15 États membres** sont le Bénin, le Burkina Faso, le Cap-Vert, la Côte d'Ivoire, la Gambie, le Ghana, la Guinée, la Guinée-Bissau, le Liberia, le Mali, le Niger, le Nigeria, le **Sénégal**, la Sierra Leone et le Togo. Objectifs : marché commun, libre circulation des personnes et des biens, monnaie unique (l'**ECO**), paix et sécurité régionales.
+Communauté économique des États de l'Afrique de l'Ouest, créée le **28 mai 1975** à **Lagos** (Nigeria). Elle compte **12 États membres** depuis janvier 2025 : le Bénin, le Cap-Vert, la Côte d'Ivoire, la Gambie, le Ghana, la Guinée, la Guinée-Bissau, le Liberia, le Nigeria, le **Sénégal**, la Sierra Leone et le Togo. Le **Mali**, le **Burkina Faso** et le **Niger**, regroupés dans l'Alliance des États du Sahel (AES), l'ont quittée : elle en comptait 15 auparavant. Objectifs : marché commun, libre circulation des personnes et des biens, monnaie unique (l'**ECO**), paix et sécurité régionales.
 :::
 
 :::formule Les autres organisations régionales importantes
 | Organisation | Siège / Création | Rôle |
 | --- | --- | --- |
-| UEMOA | traité signé à **Dakar** le 22 septembre 1994 | union monétaire de 8 pays de l'Afrique de l'Ouest (franc CFA) : coordonner les politiques économiques et monétaires |
-| OMVS | siège à **Dakar** | mise en valeur du fleuve Sénégal (Sénégal, Mauritanie, Mali) : eau, électricité (barrages de Manantali et de Diama) |
-| OMVG | siège à **Dakar** | mise en valeur du fleuve Gambie (Sénégal, Gambie, Guinée-Bissau) |
+| UEMOA | traité signé à **Dakar** le 10 janvier 1994 ; siège à **Ouagadougou** | union monétaire de 8 pays de l'Afrique de l'Ouest (franc CFA) : coordonner les politiques économiques et monétaires |
+| OMVS | siège à **Dakar** | mise en valeur du fleuve Sénégal (Sénégal, Mauritanie, Mali, et Guinée depuis 2006) : eau, électricité (barrages de Manantali et de Diama) |
+| OMVG | siège à **Dakar** | mise en valeur du fleuve Gambie (Sénégal, Gambie, Guinée, Guinée-Bissau) |
 | Autorité du bassin du Niger | siège à Niamey | coopération autour du fleuve Niger (9 pays) |
 | COMESA | siège à Lusaka | marché commun de l'Afrique de l'Est et australe |
 | SADC | siège à Gaborone | développement et intégration de l'Afrique australe |
@@ -104,7 +104,7 @@ Communauté économique des États de l'Afrique de l'Ouest, créée le **28 mai 
 :::remarque Le Sénégal, acteur de la coopération multilatérale
 - Membre des **Nations unies depuis 1960**, ainsi que de l'OMS, de l'UNICEF, de la FAO, du PNUD et de l'UNESCO.
 - Membre **fondateur de l'OUA (1963)** puis de l'**Union africaine (2002)** : le Sénégal a d'ailleurs présidé l'UA en 2016-2017.
-- Membre de la **CEDEAO depuis 1975** et de l'**UEMOA depuis 1994** : le traité fondateur de l'UEMOA a été signé à **Dakar** le 22 septembre 1994.
+- Membre de la **CEDEAO depuis 1975** et de l'**UEMOA depuis 1994** : le traité fondateur de l'UEMOA a été signé à **Dakar** le 10 janvier 1994.
 - Le Sénégal **héberge le siège de l'OMVS et de l'OMVG** : sa capitale est donc un siège de décision pour toute l'Afrique de l'Ouest.
 - En **2003**, le Sénégal a atteint le **point d'achèvement de l'initiative d'allègement de la dette des pays pauvres** (PPTE), avec le FMI et la Banque mondiale : une partie de sa dette a été annulée.
 - De nombreux projets sénégalais sont financés par la coopération multilatérale : routes et écoles avec la Banque mondiale, vaccinations avec l'OMS et l'UNICEF, agriculture et eau avec le PNUD et l'Union européenne.
@@ -123,7 +123,7 @@ Communauté économique des États de l'Afrique de l'Ouest, créée le **28 mai 
 :::exemple La coopération multilatérale en action
 - Les campagnes de vaccination coordonnées par l'**OMS** et l'**UNICEF** ont permis d'éradiquer la polio dans presque tout le monde et de distribuer des vaccins contre la COVID-19 via l'initiative **COVAX**.
 - Le programme de la **FAO** et du **PAM** apporte une aide alimentaire aux populations du Sahel touchées par la sécheresse.
-- Grâce à l'**OMVS**, le Sénégal, la Mauritanie et le Mali partagent l'eau et l'électricité produits par les barrages : c'est la coopération multilatérale au service du développement.
+- Grâce à l'**OMVS**, le Sénégal, la Mauritanie, le Mali (et la Guinée) partagent l'eau et l'électricité produits par les barrages : c'est la coopération multilatérale au service du développement.
 :::
 
 ## Les limites de la coopération multilatérale
@@ -147,7 +147,7 @@ Croire que les organisations internationales suppriment les conflits et les iné
 1. Confondre **ONU** (Nations unies, 1945, 193 États) et **UA** (Union africaine, 2002, 55 États africains).
 2. Inverser les sièges : l'ONU siège à **New York**, l'UA à **Addis-Abeba**, la CEDEAO a été créée à **Lagos**, l'OMC à **Genève**.
 3. Dire que « tous les pays sont égaux au Conseil de sécurité » : les 5 membres permanents ont le **veto**.
-4. Oublier que la CEDEAO regroupe **15 pays d'Afrique de l'Ouest** et non toute l'Afrique.
+4. Oublier que la CEDEAO regroupe **12 pays d'Afrique de l'Ouest** et non toute l'Afrique.
 :::
 
 ## Méthode : présenter une organisation internationale
@@ -159,7 +159,7 @@ Croire que les organisations internationales suppriment les conflits et les iné
 5. **Portée et limites** : ce qu'elle réussit, ce qu'elle ne peut pas faire.
 
 :::exemple Application : présenter la CEDEAO en cinq points
-1. Créée le 28 mai 1975 à Lagos. 2. 15 États d'Afrique de l'Ouest, dont le Sénégal. 3. Libre circulation des personnes et des biens, marché commun, paix et sécurité. 4. Secrétariat à Abuja (Nigeria). 5. Portée : la CEDEAO a organisé des opérations de maintien de la paix (ECOMOG) ; limites : les États gardent leur souveraineté et les décisions avancent lentement.
+1. Créée le 28 mai 1975 à Lagos. 2. 12 États d'Afrique de l'Ouest, dont le Sénégal. 3. Libre circulation des personnes et des biens, marché commun, paix et sécurité. 4. Secrétariat à Abuja (Nigeria). 5. Portée : la CEDEAO a organisé des opérations de maintien de la paix (ECOMOG) ; limites : les États gardent leur souveraineté et les décisions avancent lentement.
 :::
 
 ## Ce qu'il faut retenir
@@ -167,6 +167,6 @@ Croire que les organisations internationales suppriment les conflits et les iné
 - La coopération **multilatérale** réunit **trois États ou plus** à travers une organisation internationale.
 - L'**ONU** (1945, New York, 193 États) est l'organisation universelle ; son **Conseil de sécurité** détient le monopole de la paix et le **droit de veto** appartient aux 5 membres permanents.
 - Le **FMI** et la **Banque mondiale** (1944, Washington) financent ; l'**OMC** (1995, Genève) organise le commerce.
-- En Afrique : l'**UA** (2002, Addis-Abeba, 55 pays) et la **CEDEAO** (1975, Lagos, 15 pays) ; à Dakar siège l'**OMVS**.
+- En Afrique : l'**UA** (2002, Addis-Abeba, 55 pays) et la **CEDEAO** (1975, Lagos, 12 pays) ; à Dakar siège l'**OMVS**.
 - Portée : paix, développement, règles communes, aide aux crises. Limites : veto, inégalité des voix, souveraineté, lenteur, conditionnalité.
 - Le Sénégal est membre de l'ONU, de l'UA, de la CEDEAO et de l'UEMOA : la coopération multilatérale agit concrètement sur son territoire.

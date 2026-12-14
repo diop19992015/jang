@@ -46,3 +46,135 @@ On augmente l’intensité d’un stimulus musculaire : la force de contraction 
 - [ ] De la fatigue du nerf
 
 > C’est le **recrutement** : plus le stimulus est intense, plus d’unités motrices entrent en jeu, jusqu’à ce que toutes soient actives (plateau). Le **tout ou rien**, lui, décrit le comportement d’un neurone unique.
+
+## Question
+
+Qu'est-ce que la rhéobase ?
+
+- [ ] La durée minimale d'un stimulus
+- [x] L'intensité minimale d'un courant de longue durée capable d'exciter la fibre
+- [ ] La vitesse de conduction
+- [ ] Le potentiel de repos
+
+> C'est le seuil d'intensité.
+
+## Question
+
+Qu'est-ce que la chronaxie ?
+
+- [ ] L'intensité égale à la rhéobase
+- [x] La durée minimale d'un courant d'intensité double de la rhéobase pour exciter la fibre
+- [ ] Le délai synaptique
+- [ ] La durée du potentiel d'action
+
+> Plus la chronaxie est courte, plus le tissu est excitable.
+
+## Question
+
+Lequel de ces stimuli peut exciter un nerf ?
+
+- [ ] Seulement la lumière
+- [x] Un choc électrique, un pincement, la chaleur ou un produit chimique
+- [ ] Seulement le son
+- [ ] Aucun stimulus extérieur
+
+> Le stimulus électrique est le plus utilisé en laboratoire car il est facile à doser.
+
+## Question
+
+Pourquoi le stimulus électrique est-il préféré en laboratoire ?
+
+- [ ] Parce qu'il détruit le nerf
+- [x] Parce que son intensité et sa durée se règlent précisément et qu'il abîme peu le nerf
+- [ ] Parce que c'est le seul qui marche
+- [ ] Parce qu'il colore le nerf
+
+> On peut le répéter sans léser la fibre.
+
+## Question
+
+Qu'appelle-t-on la conductibilité du tissu nerveux ?
+
+- [ ] Sa capacité à fabriquer des hormones
+- [x] Sa capacité à propager l'influx nerveux
+- [ ] Sa capacité à se contracter
+- [ ] Sa capacité à se diviser
+
+> L'influx se propage sans perdre d'intensité.
+
+## Question
+
+Quelle fibre conduit le plus vite l'influx ?
+
+- [ ] Une fibre fine non myélinisée
+- [x] Une grosse fibre myélinisée
+- [ ] Une fibre fine myélinisée
+- [ ] Toutes conduisent à la même vitesse
+
+> Elle peut atteindre $100\ \mathrm{m/s}$ ou plus.
+
+## Question
+
+Un stimulus trop bref, même intense, ne provoque pas de réponse. Pourquoi ?
+
+- [ ] Parce que le nerf est mort
+- [x] Parce que le stimulus doit durer un temps minimal pour être efficace
+- [ ] Parce que l'intensité est trop forte
+- [ ] Parce que la myéline bloque tout
+
+> L'efficacité dépend à la fois de l'intensité et de la durée.
+
+## Question
+
+Quelle est l'unité de base du tissu nerveux ?
+
+- [ ] Le muscle
+- [x] Le neurone
+- [ ] Le globule blanc
+- [ ] L'os
+
+> Les cellules gliales l'accompagnent et le protègent.
+
+## Question
+
+Deux stimuli sous le seuil appliqués très rapidement l'un après l'autre peuvent-ils provoquer une réponse ?
+
+- [ ] Non, jamais
+- [x] Oui, leurs effets peuvent s'additionner (sommation)
+- [ ] Oui, mais seulement dans un muscle mort
+- [ ] Non, ils s'annulent
+
+> Leurs effets locaux s'additionnent s'ils sont assez rapprochés.
+
+## Question
+
+Un influx parcourt $1{,}2\ \mathrm{m}$ en $0{,}01\ \mathrm{s}$. Quelle est la vitesse de conduction ?
+
+- [ ] $12\ \mathrm{m/s}$
+- [x] $120\ \mathrm{m/s}$
+- [ ] $1{,}2\ \mathrm{m/s}$
+- [ ] $0{,}12\ \mathrm{m/s}$
+
+> $v = 1{,}2 / 0{,}01 = 120\ \mathrm{m/s}$ : c'est une grosse fibre myélinisée.
+
+## Question
+
+Qu'est-ce qu'un nerf ?
+
+- [ ] Un seul neurone
+- [x] Un ensemble de nombreuses fibres nerveuses (axones) regroupées en faisceaux
+- [ ] Un muscle
+- [ ] Un vaisseau sanguin
+
+> Il est entouré d'une gaine de tissu conjonctif.
+
+## Question
+
+Quel est le temps de latence d'un nerf ?
+
+- [ ] La durée du potentiel d'action
+- [x] Le délai entre la stimulation et l'apparition de la réponse enregistrée plus loin
+- [ ] La durée de la période réfractaire
+- [ ] Le temps de repos du nerf
+
+> Il dépend de la distance et de la vitesse de conduction.

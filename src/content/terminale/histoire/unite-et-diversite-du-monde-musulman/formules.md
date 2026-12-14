@@ -33,7 +33,7 @@ Califat aboli en **1924** (fin de l’Empire ottoman) : l’unité du monde musu
 :::formule Madhabs : fondateurs et foyers
 | École | Fondateur | Dates | Doctrine | Foyer |
 | --- | --- | --- | --- | --- |
-| **Malikite** | **Mâlik ibn Anas** | 711-785 | *Muwatta’*, coutume de Médine | Maghreb, **Afrique de l’Ouest**, **Sénégal** |
+| **Malikite** | **Mâlik ibn Anas** | 711-795 | *Muwatta’*, coutume de Médine | Maghreb, **Afrique de l’Ouest**, **Sénégal** |
 | **Hanafite** | **Abû Hanîfa** | 699-767 | Raisonnement, analogie large | Irak, Turquie, Asie centrale, Inde |
 | **Chaféite** | **Al-Châfi‘î** | 767-820 | Synthèse raison / hadith | Égypte, Syrie, Asie du Sud-Est |
 | **Hanbalite** | **Ahmad ibn Hanbal** | 780-855 | Rigueur, texte littéral | Arabie, courant **wahhabite** |
@@ -49,7 +49,7 @@ Elles n’ont jamais été des « religions » : elles appliquent la **même cha
 | Date | Courant | Représentants / événements |
 | --- | --- | --- |
 | XIXe s. | **Réformisme** | **al-Afghani** (1839-1897), **Mohammed Abduh** (1849-1905) : sources + modernité |
-| 1905-1975 | Pensée rénovatrice | **Malik ibn Nabi** (Algérie) ; **Iqbal** (1877-1938, Pakistan) |
+| 1905-1973 | Pensée rénovatrice | **Malik ibn Nabi** (Algérie) ; **Iqbal** (1877-1938, Pakistan) |
 | **1928** | **Frères musulmans** | Hassan al-Banna (Égypte) : islam politique |
 | 1966 | Exécution de **Sayyid Qutb** | Radialisation d’une branche du mouvement |
 | **1979** | Révolution iranienne | **Khomeyni** : République islamique, charia au pouvoir |
@@ -83,6 +83,6 @@ Elles n’ont jamais été des « religions » : elles appliquent la **même cha
 :::formule Le Sénégal : diversité et unité
 | Unité | Diversité |
 | --- | --- |
-| Islam **sunnite malikite**, Coran en arabe, 5 piliers, OCI depuis 1969 | Confréries : **mouridisme** (Touba), **tijanisme** (Kaolack), **khadrisme**, **layènes** ; christianisme (~4 %) et religions traditionnelles |
+| Islam **sunnite malikite**, Coran en arabe, 5 piliers, OCI depuis 1969 | Confréries : **mouridisme** (Touba), **tijanisme** (Kaolack), **qadiriyya**, **layènes** ; christianisme (~4 %) et religions traditionnelles |
 | **Laïcité** : liberté de culte absolue, État neutre | **Tolérance** : fêtes partagées, marabouts moraux sans pouvoir politique, teranga |
 :::

@@ -24,7 +24,7 @@
 | **Racloir** | moyen | dépouiller les peaux | silex |
 | **Pointe** | moyen-supérieur | arme de chasse (lance) | silex monté sur bois |
 | **Burin** | supérieur | graver l’os et la pierre | silex |
-| **Aiguille à cran** | supérieur | coudre les peaux | os |
+| **Aiguille à chas** | supérieur | coudre les peaux | os |
 :::
 
 :::remarque Le quartz au Sénégal

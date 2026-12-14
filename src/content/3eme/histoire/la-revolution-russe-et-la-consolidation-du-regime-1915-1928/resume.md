@@ -42,7 +42,7 @@ objectifs:
 
 1. « Expliquez les causes de 1917 » : causes profondes (autocratie, arriération, misère paysanne) + cause déclenchante (échecs et pertes de la guerre 1914-1917) + événement (grèves de février 1917).
 2. « Distinguez février et octobre » : février = chute du tsar, mouvement populaire ; octobre = prise de pouvoir d'un parti, les bolcheviques.
-3. « Décrivez la création de l'URSS » : date (30 décembre 1922), membres fondateurs (Russie, Ukraine, Biélorussie, Transcaucalie), nature (fédération socialiste à parti unique).
+3. « Décrivez la création de l'URSS » : date (30 décembre 1922), membres fondateurs (Russie, Ukraine, Biélorussie, Transcaucasie), nature (fédération socialiste à parti unique).
 4. Toujours citer **trois dates** minimum dans une rédaction.
 
 :::erreur Les erreurs qui coûtent des points

@@ -21,7 +21,7 @@ Chapitre clé de la partie nord-américaine, il revient très souvent à l’**�
 | PIB | environ 27 000 milliards $ | 1re |
 | PIB par habitant | plus de 80 000 $ | parmi les premiers |
 | Population | 335 millions | 3e (après Chine, Inde) |
-| Recherche scientifique | plus de 30 % des publications mondiales | 1er |
+| Recherche scientifique | environ 15 % des publications mondiales, 1er pour les prix Nobel | 1er ou 2e (avec la Chine) |
 | Dépenses militaires | environ 900 milliards $/an | 1er, très loin devant |
 | Exportations de services et de technologies | films, logiciels, brevets, universités | 1er |
 :::

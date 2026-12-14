@@ -39,7 +39,7 @@ La région est un demi-plan. Droite **pleine** si $\leq$ ou $\geq$, **discontinu
 
 :::formule Programmation linéaire
 Optimiser $z=ax+by$ sous des contraintes :
-1. Regionner le plan.
+1. Représenter la région admissible dans le plan.
 2. Trouver les sommets du polygone admissible.
 3. Calculer $z$ en chaque sommet.
 4. Lire le maximum (ou minimum).

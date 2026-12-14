@@ -37,5 +37,5 @@ indices:
 **Partie C.** Une bande paléolithique compte de **20 à 50 personnes**, unies par la parenté, et se déplace au rythme des saisons (**nomadisme**) pour suivre le gibier. Son économie est de **prélèvement** : cueillette, chasse, pêche et charognage, sans agriculture ni stock. Le travail est partagé : les hommes chassent les grands mammifères, tandis que les femmes et les enfants cueillent, pêchent et préparent les aliments. Le groupe s’installe dans les **abris rocheux** ou des huttes autour d’un **foyer**, qui sert aussi à cuire la pierre et à fabriquer les outils du lendemain. Enfin, la mémoire se transmet par l’**oralité** et les croyances s’expriment par les sépultures et les parures.
 
 :::remarque Vérification
-Une bonne réponse contient au moins cinq mots du cours : **bande, nomadisme, prélèvement, demi-travail, foyer, oralité**. S’il en manque trois, relis le tableau de la société paléolithique.
+Une bonne réponse contient au moins cinq mots du cours : **bande, nomadisme, prélèvement, division du travail, foyer, oralité**. S’il en manque trois, relis le tableau de la société paléolithique.
 :::

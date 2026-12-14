@@ -46,3 +46,135 @@ Dans la discussion, quelle preuve est la plus attendue en premier ?
 - [ ] Une définition du dictionnaire
 
 > Le correcteur cherche d’abord un **appui textuel** (idée, exemple, argument de l’auteur), puis une **connaissance littéraire** (auteur, œuvre, date). La définition du dictionnaire et la statistique non vérifiable ne remplacent jamais l’un ou l’autre.
+
+## Question
+
+Dans un résumé, quelle tolérance est généralement admise sur le nombre de mots ?
+
+- [ ] Aucune tolérance
+- [x] Environ 10 % en plus ou en moins
+- [ ] 50 %
+- [ ] Le double
+
+> Il faut indiquer le nombre de mots à la fin du résumé.
+
+## Question
+
+Comment compte-t-on « l'école » dans un résumé ?
+
+- [ ] Un mot
+- [x] Deux mots (l' + école)
+- [ ] Trois mots
+- [ ] Zéro mot
+
+> Les mots élidés comptent pour un mot chacun.
+
+## Question
+
+Que doit-on respecter dans un résumé ?
+
+- [x] L'ordre des idées du texte et le système d'énonciation de l'auteur
+- [ ] Son propre avis
+- [ ] Uniquement les exemples
+- [ ] L'ordre alphabétique
+
+> Le résumé est une réduction fidèle du texte.
+
+## Question
+
+Que faire des exemples dans un résumé ?
+
+- [ ] Les recopier tous
+- [x] Les supprimer ou les généraliser, sauf s'ils sont indispensables à la compréhension
+- [ ] Les inventer
+- [ ] Les placer à la fin
+
+> L'essentiel, ce sont les idées et leurs liens logiques.
+
+## Question
+
+Peut-on recopier des phrases entières du texte dans un résumé ?
+
+- [ ] Oui, c'est conseillé
+- [x] Non, il faut reformuler avec ses propres mots
+- [ ] Oui, si elles sont courtes
+- [ ] Oui, entre guillemets
+
+> On peut garder les mots clés impossibles à remplacer.
+
+## Question
+
+Quelle est la première étape pour réussir un résumé ?
+
+- [ ] Compter les mots
+- [x] Lire attentivement le texte pour dégager la thèse et le plan de l'argumentation
+- [ ] Écrire directement le résumé
+- [ ] Donner son avis
+
+> On repère ensuite les connecteurs et les étapes du raisonnement.
+
+## Question
+
+Sur quoi porte la discussion ?
+
+- [ ] Sur un point de grammaire
+- [x] Sur une idée ou une affirmation du texte, indiquée par la consigne
+- [ ] Sur la biographie de l'auteur
+- [ ] Sur un sujet libre
+
+> Il faut répondre précisément à la question posée.
+
+## Question
+
+Dans la discussion, peut-on donner son avis personnel ?
+
+- [ ] Non, jamais
+- [x] Oui, mais en le justifiant par des arguments et des exemples précis
+- [ ] Oui, sans justification
+- [ ] Seulement en conclusion
+
+> Un avis non argumenté n'a pas de valeur.
+
+## Question
+
+Que doit contenir l'introduction de la discussion ?
+
+- [ ] Le résumé complet du texte
+- [x] La présentation du thème, la reprise de l'idée à discuter, la problématique et l'annonce du plan
+- [ ] La conclusion
+- [ ] Une liste d'exemples
+
+> Elle doit être courte et précise.
+
+## Question
+
+Quel type d'exemples est le plus apprécié dans une discussion ?
+
+- [ ] Des exemples inventés
+- [x] Des exemples précis tirés de la littérature, de l'histoire ou de l'actualité
+- [ ] Des exemples sans lien avec le sujet
+- [ ] Aucun exemple
+
+> Ils prouvent la culture et la rigueur de l'élève.
+
+## Question
+
+Dans un résumé, faut-il conserver les connecteurs logiques ?
+
+- [ ] Non, ils sont inutiles
+- [x] Oui, car ils montrent l'enchaînement des idées
+- [ ] Seulement les connecteurs de temps
+- [ ] Il faut tous les supprimer
+
+> Ils assurent la cohérence du texte réduit.
+
+## Question
+
+Que faut-il faire si l'on n'est pas d'accord avec l'auteur dans la discussion ?
+
+- [ ] Insulter l'auteur
+- [x] Réfuter ses arguments de façon argumentée et respectueuse
+- [ ] Ne rien écrire
+- [ ] Changer de sujet
+
+> La discussion est un débat d'idées.

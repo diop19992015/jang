@@ -46,3 +46,135 @@ Dans un repère orthonormé, $A$ a pour affixe $1+2i$ et $B$ a pour affixe $4+6i
 - [x] $3 + 4i$
 
 > L'affixe du vecteur $\vec{AB}$ est $z_B - z_A = (4+6i) - (1+2i) = 3 + 4i$. On retient « arrivée moins départ » ; $5$ est la longueur $AB = |3+4i|$, pas l'affixe.
+
+## Question
+
+Que vaut $(2 + 3i) + (1 - 5i)$ ?
+
+- [ ] $3 + 8i$
+- [x] $3 - 2i$
+- [ ] $1 + 8i$
+- [ ] $2 - 15i$
+
+> On additionne parties réelles et parties imaginaires.
+
+## Question
+
+Que vaut $(2 + 3i)(1 - 2i)$ ?
+
+- [ ] $2 - 6i$
+- [ ] $2 - i$
+- [x] $8 - i$
+- [ ] $-4 - i$
+
+> $2 - 4i + 3i - 6i^2 = 2 - i + 6$.
+
+## Question
+
+Quel est le conjugué de $3 - 2i$ ?
+
+- [ ] $-3 + 2i$
+- [x] $3 + 2i$
+- [ ] $-3 - 2i$
+- [ ] $2 - 3i$
+
+> On change le signe de la partie imaginaire.
+
+## Question
+
+Que vaut $\dfrac{1}{i}$ ?
+
+- [ ] $i$
+- [x] $-i$
+- [ ] $1$
+- [ ] $-1$
+
+> $\dfrac{1}{i} = \dfrac{-i}{-i^2} = -i$.
+
+## Question
+
+Quelle est la forme algébrique de $\dfrac{1 + 2i}{1 - i}$ ?
+
+- [ ] $\dfrac{1 + 3i}{2}$
+- [x] $\dfrac{-1 + 3i}{2}$
+- [ ] $-1 + 3i$
+- [ ] $\dfrac{3 + i}{2}$
+
+> On multiplie par le conjugué $1 + i$ : $\dfrac{(1 + 2i)(1 + i)}{2} = \dfrac{-1 + 3i}{2}$.
+
+## Question
+
+Que vaut $i^{2026}$ ?
+
+- [ ] $1$
+- [x] $-1$
+- [ ] $i$
+- [ ] $-i$
+
+> $i^4 = 1$ et $2026 = 4 \times 506 + 2$, donc $i^{2026} = i^2$.
+
+## Question
+
+Quel est le module de $(3 + 4i)(1 + i)$ ?
+
+- [ ] $7$
+- [x] $5\sqrt{2}$
+- [ ] $10$
+- [ ] $25$
+
+> $|z_1z_2| = |z_1||z_2| = 5 \times \sqrt{2}$.
+
+## Question
+
+Que vaut $z + \overline{z}$ pour $z = x + iy$ ?
+
+- [ ] $2iy$
+- [x] $2x$
+- [ ] $x^2 + y^2$
+- [ ] $0$
+
+> $z - \overline{z} = 2iy$.
+
+## Question
+
+Quelle est la solution de $z + 2\overline{z} = 3 - i$ ?
+
+- [ ] $z = 1 - i$
+- [x] $z = 1 + i$
+- [ ] $z = 3 - i$
+- [ ] $z = -1 + i$
+
+> Avec $z = x + iy$ : $3x - iy = 3 - i$, donc $x = 1$ et $y = 1$.
+
+## Question
+
+Quelles sont les coordonnées du point image de $-2 + i$ ?
+
+- [ ] $(1\,;\,-2)$
+- [x] $(-2\,;\,1)$
+- [ ] $(2\,;\,-1)$
+- [ ] $(-2\,;\,i)$
+
+> La partie réelle donne l'abscisse, la partie imaginaire l'ordonnée.
+
+## Question
+
+Quel est l'ensemble des points d'affixe $z$ tels que $\operatorname{Re}(z) = 0$ ?
+
+- [ ] L'axe des abscisses
+- [x] L'axe des ordonnées
+- [ ] Le cercle unité
+- [ ] La droite $y = x$
+
+> Ce sont les imaginaires purs.
+
+## Question
+
+Que vaut $z\,\overline{z}$ pour $z = 1 + 2i$ ?
+
+- [ ] $1 - 4i$
+- [x] $5$
+- [ ] $-3$
+- [ ] $\sqrt{5}$
+
+> $z\,\overline{z} = |z|^2 = 1 + 4$.

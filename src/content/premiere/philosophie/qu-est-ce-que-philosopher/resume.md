@@ -39,7 +39,7 @@ objectifs:
 :::
 
 :::formule L’apport africain
-Senghor (négritude, « l’émotion est nègre, comme la raison hellène ») · Cabral (« la culture est le fondement de la liberté ») · Mbiti (« Je suis parce que nous sommes ») · Cheikh Anta Diop (unité culturelle de l’Afrique) · Hountondji (une philosophie africaine **savante et écrite**).
+Senghor (négritude, « l’émotion est nègre, comme la raison hellène ») · Cabral (« la libération nationale est nécessairement un acte de culture ») · Mbiti (« Je suis parce que nous sommes ») · Cheikh Anta Diop (unité culturelle de l’Afrique) · Hountondji (une philosophie africaine **savante et écrite**).
 :::
 
 ## Méthode express

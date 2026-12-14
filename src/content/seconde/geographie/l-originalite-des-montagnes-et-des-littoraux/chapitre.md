@@ -10,7 +10,7 @@ statut: publie
 objectifs:
   - Expliquer en quoi la montagne constitue un milieu en étages
   - Caractériser le littoral comme un espace à la fois riche et fragile
-  - Situer et décrire la montagne du Fouta Djallon au Sénégal
+  - Situer et décrire le Fouta-Djalon, montagne guinéenne voisine du Sénégal
   - Lire un profil topographique et un document de côte
 partie: Les « régions naturelles » du globe et leurs potentialités
 source: https://samacours.com/programmes/seconde/geographie

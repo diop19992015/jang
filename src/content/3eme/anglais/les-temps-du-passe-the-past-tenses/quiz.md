@@ -46,3 +46,135 @@ Dans « We were walking home when it started to rain », quelle est la fonction 
 - [ ] Il exprime une condition impossible.
 
 > *started* est au prétérit simple : c’est l’action courte qui se produit pendant l’action longue (*were walking*, prétérit continu). C’est le schéma classique « long + when + bref ».
+
+## Question
+
+Quel est le prétérit de *go* ?
+
+- [ ] goed
+- [x] went
+- [ ] gone
+- [ ] going
+
+> *Go – went – gone* : verbe irrégulier.
+
+## Question
+
+Quel est le prétérit de *buy* ?
+
+- [ ] buyed
+- [ ] buyt
+- [x] bought
+- [ ] boughten
+
+> *Buy – bought – bought.*
+
+## Question
+
+Quelle est la forme négative de « She played football » ?
+
+- [ ] She didn't played football.
+- [x] She didn't play football.
+- [ ] She not played football.
+- [ ] She doesn't played football.
+
+> *Didn't* + base verbale : la marque du passé est portée par *did*.
+
+## Question
+
+Complétez : « ___ you watch the match yesterday? »
+
+- [ ] Do
+- [x] Did
+- [ ] Were
+- [ ] Have
+
+> Question au prétérit simple : *Did* + sujet + base verbale.
+
+## Question
+
+Quel temps décrit une action en cours à un moment précis du passé ?
+
+- [ ] Le prétérit simple
+- [x] Le prétérit continu (*was/were* + -ing)
+- [ ] Le present perfect
+- [ ] Le past perfect
+
+> *At 8 p.m. I was reading.*
+
+## Question
+
+Complétez : « When I arrived, the film ___ already ___. »
+
+- [ ] has … started
+- [x] had … started
+- [ ] was … starting
+- [ ] did … start
+
+> Le past perfect exprime une action antérieure à une autre action passée.
+
+## Question
+
+Que signifie *used to* dans « I used to live in Ziguinchor » ?
+
+- [ ] Je suis habitué à vivre à Ziguinchor.
+- [x] Avant, je vivais à Ziguinchor (ce n'est plus le cas).
+- [ ] Je vais vivre à Ziguinchor.
+- [ ] Je vis à Ziguinchor depuis longtemps.
+
+> *Used to* + base verbale : habitude ou état passé révolu.
+
+## Question
+
+Complétez : « I ___ my homework yet. »
+
+- [ ] didn't finish
+- [x] haven't finished
+- [ ] hadn't finish
+- [ ] don't finish
+
+> *Yet* s'emploie avec le present perfect : lien avec le présent.
+
+## Question
+
+Quel marqueur de temps s'emploie avec le prétérit simple ?
+
+- [ ] since
+- [ ] already
+- [x] ago
+- [ ] yet
+
+> *Two years ago*, *yesterday*, *last week*, *in 2010* → prétérit simple.
+
+## Question
+
+Complétez : « She ___ in Dakar since 2015. »
+
+- [ ] lives
+- [ ] lived
+- [x] has lived
+- [ ] is living
+
+> *Since* + point de départ : action commencée dans le passé qui dure encore → present perfect.
+
+## Question
+
+Quel est le participe passé de *write* ?
+
+- [ ] wrote
+- [x] written
+- [ ] writed
+- [ ] writing
+
+> *Write – wrote – written.*
+
+## Question
+
+Complétez : « While I ___ dinner, the lights went out. »
+
+- [ ] cooked
+- [x] was cooking
+- [ ] have cooked
+- [ ] cook
+
+> Action longue en cours (prétérit continu) interrompue par une action courte (prétérit simple).

@@ -81,7 +81,7 @@ Ne confonds pas **colonie** (administration directe) et **sphère d’influence*
 :::formule La Russie : la poussée vers le Sud et l’Est
 | Date | Événement |
 | --- | --- |
-| 1858-1860 | traités avec la Chine : **Amur** et **Port-Arthur** |
+| 1858-1860 | traités avec la Chine : rive gauche de l’**Amour** et **Oussouri** (Vladivostok) ; **Port-Arthur** loué en 1898 |
 | 1891 | début du **transsibérien** |
 | 1896-1903 | penetration en **Mandchourie** |
 | 1904-1905 | défaite contre le **Japon** |
@@ -102,7 +102,7 @@ Le Japon n’a **jamais été colonisé** : il devient lui-même une puissance i
 | --- | --- | --- |
 | **1840-1842** | guerre de l’opium | **traité de Nankin** : 5 ports ouverts, Hong Kong cédé |
 | 1856-1860 | 2e guerre de l’opium | traités de Tianjin et Pékin, nouveaux ports |
-| 1858-1860 | traités avec la **Russie** | Amur, Port-Arthur |
+| 1858-1860 | traités avec la **Russie** | Amour, Oussouri (Port-Arthur : 1898) |
 | 1885 | **Indochine française** | menaces au Sud |
 | 1894-1895 | défaite contre le **Japon** | traité de Shimonoseki : Taïwan |
 | **1898** | « **année de la Chine** » | sphères d’influence : Russie, Allemagne, France, GB, Japon |

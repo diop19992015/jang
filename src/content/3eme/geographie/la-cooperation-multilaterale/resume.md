@@ -35,10 +35,10 @@ objectifs:
 | Organisation | Créée en | Siège | Membres |
 | --- | --- | --- | --- |
 | UA (Union africaine) | 2002 (remplace l'OUA de 1963) | Addis-Abeba | 55 États africains |
-| CEDEAO | 1975 (Lagos) | Abuja | 15 États de l'Afrique de l'Ouest, dont le Sénégal |
-| UEMOA | 1994 (traité signé à Dakar) | Dakar | 8 pays de l'Afrique de l'Ouest (franc CFA) |
-| OMVS | 1972 | Dakar | Sénégal, Mauritanie, Mali (fleuve Sénégal) |
-| OMVG | 1977 | Dakar | Sénégal, Gambie, Guinée-Bissau (fleuve Gambie) |
+| CEDEAO | 1975 (Lagos) | Abuja | 12 États de l'Afrique de l'Ouest, dont le Sénégal |
+| UEMOA | 1994 (traité signé à Dakar) | Ouagadougou | 8 pays de l'Afrique de l'Ouest (franc CFA) |
+| OMVS | 1972 | Dakar | Sénégal, Mauritanie, Mali, Guinée (fleuve Sénégal) |
+| OMVG | 1978 | Dakar | Sénégal, Gambie, Guinée, Guinée-Bissau (fleuve Gambie) |
 :::
 
 :::formule Portée et limites
@@ -58,7 +58,7 @@ objectifs:
 1. Confondre **ONU** (1945, New York) et **UA** (2002, Addis-Abeba) ; l'UA n'est pas l'ONU africaine.
 2. Oublier le **veto** : dire que tous les membres du Conseil de sécurité sont égaux est faux.
 3. Inverser les sièges : FMI et Banque mondiale à **Washington**, OMC à **Genève**, UNESCO à **Paris**.
-4. Dire que la CEDEAO comprend « toute l'Afrique » : elle compte **15 pays d'Afrique de l'Ouest**.
+4. Dire que la CEDEAO comprend « toute l'Afrique » : elle compte **12 pays d'Afrique de l'Ouest**.
 5. Affirmer que l'ONU « empêche toutes les guerres » : elle les réduit, sans les supprimer.
 :::
 

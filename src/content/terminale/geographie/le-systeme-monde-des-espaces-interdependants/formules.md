@@ -65,7 +65,7 @@
 | Banque mondiale | 1944 | financement du développement | « revenu intermédiaire » |
 | GATT → OMC | 1947 / 1995 | règles du commerce | membre depuis 2001 |
 | Union africaine | 2002 | intégration politique africaine | membre |
-| CEDEAO | 1975 | marché commun ouest-africain | 15 États, libre circulation |
+| CEDEAO | 1975 | marché commun ouest-africain | 12 États, libre circulation |
 | Union européenne | 1957/1993 | marché intérieur, euro | partenaire, PPE, bailleur |
 :::
 

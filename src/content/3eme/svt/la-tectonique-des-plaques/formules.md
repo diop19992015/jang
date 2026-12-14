@@ -102,6 +102,6 @@ Le volume de lithosphère reste constant : c'est un cycle permanent.
 | Repère | Ce qu'il faut dire |
 | --- | --- |
 | Bassin sédimentaire sénégalais | couches du Crétacé et du Tertiaire, riches en phosphates (Taïba) |
-| Falaise des Falémés | érosion qui découpe les roches anciennes de Casamance |
+| Falaises de Popenguine | érosion qui découpe les couches sédimentaires du bassin |
 | Socle précambrien (Kédougou) | témoins d'une tectonique très ancienne, roches métamorphiques |
 | Côte atlantique | marge passive : pas de séismes majeurs, pas de volcans actifs |

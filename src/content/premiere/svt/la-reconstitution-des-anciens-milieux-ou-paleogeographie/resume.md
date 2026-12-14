@@ -27,7 +27,7 @@ Le présent est la **clé du passé** : les mêmes indices donnent les mêmes mi
 | Indice | Ce qu’on observe | Milieu déduit |
 | --- | --- | --- |
 | **Granulosité** | galets/sables grossiers vs argiles | courant fort vs eau calme |
-| **Structures** | stratification oblique, ondes de ripple, fissures de dessiccation | rivière, courant faible, émergement |
+| **Structures** | stratification oblique, ondes de ripple, fissures de dessiccation | rivière, courant faible, émersion |
 | **Coloration** | rouge (oxydation) / gris-bleu (réduction) / noir (matière organique) | continental aride / marin réduit / lac marécageux |
 | **Fossiles** | ammonites, foraminifères vs restes de plantes | mer ouverte / terre ferme |
 | **Chimie** | évaporites, carbonates | lagune évaporitique / mer chaude |
@@ -35,22 +35,22 @@ Le présent est la **clé du passé** : les mêmes indices donnent les mêmes mi
 
 :::formule Transgression et régression
 - **Transgression** : la mer **gagne** sur le continent → fossiles marins au-dessus de roches continentales.
-- **Régression** : la mer **retire** → roches continentales au-dessus de roches marines.
+- **Régression** : la mer **se retire** → roches continentales au-dessus de roches marines.
 :::
 
 :::formule L’histoire géologique du Sénégal
 | Époque | Événement | Roches actuelles |
 | --- | --- | --- |
-| Précambrien (> 2 Ga) | **bouclier ouest-africain**, orogenèse birrimienne puis pan-africaine | gneiss, granites à l’est |
-| Paléozoïque | **bassin sénégalo-mauritanien** | grès, quartzites (nord-est) |
-| Crétacé (~130-66 Ma) | **ouverture de l’Atlantique**, transgressions | grès du Cénomanien (~100 Ma), craies du Sénonien, **phosphates du Campanien (~70 Ma)** (Thiès) |
-| Cénozoïque-Quaternaire | retrait de la mer, climats alternés | calcaires coquilliers du Cap-Vert, dunes, mangroves |
+| Précambrien (> 2 Ga) | **bouclier ouest-africain**, orogenèse éburnéenne (roches du Birimien) puis panafricaine | gneiss, granites au sud-est |
+| Paléozoïque | dépôts en bordure du bouclier | grès, quartzites (est, sud-est) |
+| Crétacé (~130-66 Ma) | **ouverture de l’Atlantique**, transgressions | grès du Cénomanien (~100 Ma), craies du Sénonien |
+| Cénozoïque-Quaternaire | mer à l’Éocène, puis retrait de la mer et climats alternés | **phosphates de l’Éocène (~45 Ma)** (Thiès), dunes, mangroves |
 :::
 
 :::formule Les trois repères sénégalais
 1. **Bouclier ouest-africain** : socle cristallin précambrien (est du pays).
 2. **Bassin sénégalo-mauritanien** : bassin sédimentaire de marge atlantique.
-3. **Phosphates de Thiès** (~70 Ma) : marine, peu profonde et productive (upwelling) → le Sénégal était partiellement immergé.
+3. **Phosphates de Thiès** (Éocène, ~45 Ma) : marine, peu profonde et productive (upwelling) → le Sénégal était partiellement immergé.
 :::
 
 ## Méthode express
@@ -67,7 +67,7 @@ Le présent est la **clé du passé** : les mêmes indices donnent les mêmes mi
 2. Un seul indice par couche : il faut **croiser** granulosité + fossiles au minimum.
 3. Rouge = réduction et gris = oxydation (inversion fréquente).
 4. Fossiles marins dans des sables = « erreur » : non, c’est une **transgression**.
-5. Phosphates placés au mauvais âge : ils sont du **Campanien (~70 Ma)**.
+5. Phosphates placés au mauvais âge : ils sont de l’**Éocène** (Lutétien, ~45 Ma), pas du Crétacé.
 6. Confondre socle précambrien (cristallin, est) et bassin sédimentaire (ouest).
 :::
 
@@ -83,4 +83,4 @@ Le présent est la **clé du passé** : les mêmes indices donnent les mêmes mi
 - **Bouclier ouest-africain** : socle cristallin précambrien.
 - **Bassin sénégalo-mauritanien** : grand bassin sédimentaire de marge.
 - **Upwelling** : remontée d’eaux froides et riches en nutriments (phosphates).
-- **Crétacé / Sénonien / Campanien** : étages du Crétacé (repères du Sénégal).
+- **Crétacé / Cénomanien / Sénonien** : période et étages du Crétacé ; **Éocène / Lutétien** : époque et étage des phosphates du Sénégal.

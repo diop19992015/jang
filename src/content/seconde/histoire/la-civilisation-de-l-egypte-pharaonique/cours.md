@@ -111,7 +111,7 @@ Le calcul de l’année de **365 jours** est une invention égyptienne, pas roma
 | Domaine | Lien |
 | --- | --- |
 | **Nubie** (Koush) | royaume voisin et rival, source d’**or** et de soldats |
-| Religion | symboles partagés (le **falcon**, l’uraeus) avec l’Afrique subsaharienne |
+| Religion | traits partagés avec l’Afrique subsaharienne (royauté sacrée, culte des ancêtres) |
 | Échanges | ivoire, ébène, peaux viennent du sud |
 | Histoire | Cheikh Anta Diop (Sénégal) défend l’unité culturelle africaine de l’Égypte |
 :::

@@ -24,7 +24,7 @@ demo: false
 :::
 
 :::formule Le circuit du captif
-**Capture** (guerres, raids) → **marche** vers les marchés (« traite des rivières ») → **vente** (Saint-Louis, Gorée) → **embarquement** → **Middle Passage** (3 à 6 semaines) → **plantations** aux Amériques.
+**Capture** (guerres, raids) → **marche** vers les marchés (« traite des rivières ») → **vente** (Saint-Louis, Gorée) → **embarquement** → **Middle Passage** (1 à 3 mois) → **plantations** aux Amériques.
 :::
 
 :::formule Les acteurs partagés

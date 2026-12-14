@@ -84,7 +84,7 @@ Deux composés sont **isomères** lorsqu’ils ont la **même formule brute** ma
 - Même formule brute : les deux molécules contiennent $4\ \mathrm{C}$ et $10\ \mathrm{H}$ → $\mathrm{C_4H_{10}}$.
 - Structures différentes : chaîne **linéaire** pour le butane, chaîne **ramifiée** pour le 2-méthylpropane.
 
-Les conditions sont réunies : ce sont bien des **isomères de chaîne**. Leur différence de structure explique leurs points d’ébullition différents ($-0{,}5\ \degreeC$ pour le butane, $-11{,}7\ \degreeC$ pour le 2-méthylpropane).
+Les conditions sont réunies : ce sont bien des **isomères de chaîne**. Leur différence de structure explique leurs points d’ébullition différents ($-0{,}5\ {}^{\circ}\mathrm{C}$ pour le butane, $-11{,}7\ {}^{\circ}\mathrm{C}$ pour le 2-méthylpropane).
 
 **8. Propanal et propanone.**
 

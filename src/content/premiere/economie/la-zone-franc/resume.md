@@ -26,10 +26,10 @@ Le **Sénégal** utilise le **franc CFA** (XOF), émis par la **BCEAO** (siège 
 | Date | Événement |
 | --- | --- |
 | **1945** | création du **franc CFA** |
-| **1962** | création de la **BCEAO** |
+| **1962** | traité de l’**UMOA** : la **BCEAO** devient banque centrale commune |
 | **1994** | **dévaluation de 50 %** |
 | **1999** | alignement sur l’**euro** : 1 € = 655,957 FCFA |
-| **2019-2020** | accords d’Ouagadougou : vers l’**Eco** |
+| **2019-2020** | accord d’Abidjan : vers l’**Eco** |
 :::
 
 :::formule Les quatre principes
@@ -50,7 +50,7 @@ Le **Sénégal** utilise le **franc CFA** (XOF), émis par la **BCEAO** (siège 
 
 :::formule Vers l’Eco (réforme 2019-2020)
 $$
-\text{Critères : déficit} < 3\%\ \text{PIB},\ \text{dette} < 70\%\ \text{PIB},\ \text{inflation} < 3\%,\ \text{réserves} > 3\ \text{mois d'importations}
+\text{Critères : déficit} < 3\%\ \text{PIB},\ \text{dette} < 70\%\ \text{PIB},\ \text{inflation} < 3\%
 $$
 Objectif : nommer la monnaie **Eco** et retirer les représentants français des instances de la BCEAO.
 :::
@@ -80,7 +80,7 @@ Objectif : nommer la monnaie **Eco** et retirer les représentants français des
 - **UEMOA** : Union Économique et Monétaire Ouest-Africaine (8 pays).
 - **Parité fixe** : taux de change qui ne varie pas (1 € = 655,957 FCFA).
 - **Convertibilité** : possibilité d’échanger la monnaie en toute devise.
-- **Comptes d’opérations** : comptes tenus au Trésor français pour la garantie.
+- **Comptes d’opérations** : comptes tenus au Trésor français pour la garantie (dépôt obligatoire des réserves supprimé par la réforme de 2019).
 - **Dévaluation** : baisse volontaire de la valeur d’une monnaie.
 - **Ajustement asymétrique** : un seul taux monétaire pour des conjonctures différentes.
 - **Eco** : nom prévu de la monnaie de l’UEMOA après la réforme.

@@ -16,8 +16,8 @@
 | Altitude | Remarque |
 | --- | --- |
 | 0 m (niveau de la mer) | pression **1013 hPa**, air dense |
-| 2 000 m (Fouta Djallon) | pression ≈ 800 hPa, air plus rare |
-| 5 500 m (monts du Fouta les plus hauts) | air pauvre en oxygène utile |
+| 2 000 m (hauts plateaux d’Éthiopie) | pression ≈ 800 hPa, air plus rare |
+| 5 500 m (près du sommet du Kilimandjaro) | air pauvre en oxygène utile |
 | 10-12 km | **limite** de la troposphère |
 :::
 

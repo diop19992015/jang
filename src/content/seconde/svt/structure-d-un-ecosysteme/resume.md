@@ -33,7 +33,7 @@ $$
 | --- | --- |
 | Eau disponible | Végétation dense → savane → steppe |
 | Lumière | Stratification du couvert végétal |
-| Sol | Espèces halophiles, gophiles… |
+| Sol | Espèces halophiles, psammophiles… |
 | Activité humaine | Dégradation, espèces pionnières |
 :::
 

@@ -6,15 +6,15 @@ $$
 $$
 
 $$
-\mathcal{E} = 1{,}10\ \mathrm{V} \quad (\text{à } 25\ \degreeC)
+\mathcal{E} = 1{,}10\ \mathrm{V} \quad (\text{à } 25\ {}^{\circ}\mathrm{C})
 $$
 :::
 
 :::formule Demi-équations des deux électrodes
 | Électrode | Nom | Demi-équation | Sens des $e^-$ |
 | --- | --- | --- | --- |
-| Lame de Zn | **anode (−)** | $\mathrm{Zn \rightarrow Zn^{2+} + 2\\ e^-}$ | les $e^-$ **quittent** la lame |
-| Lame de Cu | **cathode (+)** | $\mathrm{Cu^{2+} + 2\\ e^- \rightarrow Cu}$ | les $e^-$ **arrivent** sur la lame |
+| Lame de Zn | **anode (−)** | $\mathrm{Zn \rightarrow Zn^{2+} + 2\ e^-}$ | les $e^-$ **quittent** la lame |
+| Lame de Cu | **cathode (+)** | $\mathrm{Cu^{2+} + 2\ e^- \rightarrow Cu}$ | les $e^-$ **arrivent** sur la lame |
 :::
 
 :::formule Sens de circulation

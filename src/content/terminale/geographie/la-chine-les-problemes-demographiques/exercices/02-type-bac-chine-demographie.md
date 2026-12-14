@@ -13,7 +13,7 @@ indices:
 **Document 1 — Deux pyramides des âges**
 
 - **Pyramide A (Chine, 1975)** : base très large (plus de 40 % de moins de 15 ans), forme en « sapin ».
-- **Pyramide B (Chine, 2025)** : base étroite (moins de 18 % de moins de 15 ans), forte saillie entre 35 et 60 ans, sommet qui s’élargit (environ 20 % de plus de 65 ans).
+- **Pyramide B (Chine, 2025)** : base étroite (moins de 18 % de moins de 15 ans), forte saillie entre 35 et 60 ans, sommet qui s’élargit (environ 15 % de plus de 65 ans).
 
 **Document 2 — Tableau : politique démographique chinoise**
 

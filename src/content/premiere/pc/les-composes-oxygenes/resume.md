@@ -20,7 +20,7 @@ objectifs:
 | Aldéhyde | $\mathrm{-CHO}$ (bout) | éthanal | -al |
 | Cétone | $\mathrm{>C=O}$ (milieu) | propanone | -one |
 | Acide carboxylique | $\mathrm{-COOH}$ | acide éthanoïque | -oïque |
-| Ester | $\mathrm{-COO-}$ | méthyléthanoate | -oate |
+| Ester | $\mathrm{-COO-}$ | éthanoate de méthyle | -oate |
 :::
 
 :::formule Oxydation de l’aldéhyde
@@ -33,7 +33,7 @@ L’aldéhyde est **réducteur** (H sur le C=O) ; la cétone ne l’est pas.
 
 :::formule Liqueur de Fehling (aldéhydes)
 $$
-\mathrm{R-CHO + 2\\ Cu^{2+} + 5\\ OH^- \xrightarrow{\Delta} R-COO^- + Cu_2O \downarrow + 3\\ H_2O}
+\mathrm{R-CHO + 2\ Cu^{2+} + 5\ OH^- \xrightarrow{\Delta} R-COO^- + Cu_2O \downarrow + 3\ H_2O}
 $$
 
 - Précipité **rouge brique** ($\mathrm{Cu_2O}$) → aldéhyde **présent**.

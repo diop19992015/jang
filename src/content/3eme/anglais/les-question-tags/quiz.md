@@ -46,3 +46,135 @@ Quel tag complète « Sit down, … ? »
 - [ ] … are you not ?
 
 > Devant un impératif (ordre ou invitation), le tag est toujours **will you ?**, même quand la phrase est négative : *Don’t be late, **will you** ?*
+
+## Question
+
+Quel est le question tag de « She is a teacher » ?
+
+- [ ] is she?
+- [x] isn't she?
+- [ ] doesn't she?
+- [ ] wasn't she?
+
+> Phrase affirmative → tag négatif avec le même auxiliaire (*is → isn't*).
+
+## Question
+
+Quel est le question tag de « You aren't hungry » ?
+
+- [x] are you?
+- [ ] aren't you?
+- [ ] do you?
+- [ ] were you?
+
+> Phrase négative → tag affirmatif.
+
+## Question
+
+Quel est le question tag de « He went to Dakar » ?
+
+- [ ] wasn't he?
+- [ ] doesn't he?
+- [x] didn't he?
+- [ ] went he?
+
+> Sans auxiliaire au prétérit simple, on reprend avec *did*.
+
+## Question
+
+Quel est le question tag de « I am late » ?
+
+- [ ] amn't I?
+- [x] aren't I?
+- [ ] am not I?
+- [ ] isn't I?
+
+> Exception : *I am …, aren't I?*
+
+## Question
+
+Quel est le question tag de « They have finished » ?
+
+- [ ] don't they?
+- [x] haven't they?
+- [ ] didn't they?
+- [ ] aren't they?
+
+> L'auxiliaire *have* est repris dans le tag.
+
+## Question
+
+Quel est le question tag de « She can swim » ?
+
+- [ ] doesn't she?
+- [x] can't she?
+- [ ] can she?
+- [ ] isn't she?
+
+> On reprend le modal : *can → can't*.
+
+## Question
+
+Quel est le question tag de « Let's go to the beach » ?
+
+- [ ] don't we?
+- [x] shall we?
+- [ ] will you?
+- [ ] do we?
+
+> Après *Let's*, le tag est toujours *shall we?*
+
+## Question
+
+Quel est le question tag de « Nobody called » ?
+
+- [ ] didn't they?
+- [x] did they?
+- [ ] did he?
+- [ ] didn't nobody?
+
+> *Nobody* donne un sens négatif : tag affirmatif, repris par *they*.
+
+## Question
+
+Quel est le question tag de « There is a problem » ?
+
+- [ ] isn't it?
+- [x] isn't there?
+- [ ] is there?
+- [ ] doesn't it?
+
+> Avec *there is*, on reprend *there* dans le tag.
+
+## Question
+
+Quel est le question tag de « She never eats meat » ?
+
+- [ ] doesn't she?
+- [x] does she?
+- [ ] isn't she?
+- [ ] never she?
+
+> *Never* rend la phrase négative : le tag est affirmatif.
+
+## Question
+
+Quel est le question tag de « You will help me » ?
+
+- [ ] will you?
+- [x] won't you?
+- [ ] don't you?
+- [ ] aren't you?
+
+> *Will → won't*.
+
+## Question
+
+À quoi sert un question tag prononcé avec une intonation descendante ?
+
+- [ ] À poser une vraie question dont on ne connaît pas la réponse.
+- [x] À demander confirmation de ce que l'on pense déjà.
+- [ ] À donner un ordre.
+- [ ] À exprimer la colère.
+
+> Intonation descendante : on attend l'accord de l'interlocuteur ; montante : vraie question.

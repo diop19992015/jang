@@ -46,3 +46,135 @@ Un condensateur de 10 $\mu$F est associé à une résistance de 200 k$\Omega$. Q
 - [ ] 200 s
 
 > $\tau = RC = 200 \times 10^{3} \times 10 \times 10^{-6} = 2$ s. Le régime permanent est atteint après environ 10 s.
+
+## Question
+
+Quelle charge porte un condensateur de $10\ \mu\mathrm{F}$ soumis à une tension de $12\ \mathrm{V}$ ?
+
+- [ ] $120\ \mathrm{C}$
+- [x] $1{,}2 \times 10^{-4}\ \mathrm{C}$
+- [ ] $1{,}2\ \mathrm{C}$
+- [ ] $8{,}3 \times 10^{-7}\ \mathrm{C}$
+
+> $q = C\,u = 10 \times 10^{-6} \times 12$.
+
+## Question
+
+Quelle énergie est stockée dans ce condensateur ?
+
+- [ ] $1{,}2 \times 10^{-4}\ \mathrm{J}$
+- [x] $7{,}2 \times 10^{-4}\ \mathrm{J}$
+- [ ] $1{,}44 \times 10^{-3}\ \mathrm{J}$
+- [ ] $72\ \mathrm{J}$
+
+> $W = \frac{1}{2}C u^2 = 0{,}5 \times 10^{-5} \times 144$.
+
+## Question
+
+Quelle est la constante de temps d'un circuit avec $R = 1\ \mathrm{k\Omega}$ et $C = 100\ \mu\mathrm{F}$ ?
+
+- [ ] $0{,}01\ \mathrm{s}$
+- [x] $0{,}1\ \mathrm{s}$
+- [ ] $1\ \mathrm{s}$
+- [ ] $100\ \mathrm{s}$
+
+> $\tau = RC = 10^{3} \times 10^{-4}$.
+
+## Question
+
+Au bout de combien de temps considère-t-on qu'un condensateur est pratiquement chargé ?
+
+- [ ] $\tau$
+- [ ] $2\tau$
+- [x] $5\tau$
+- [ ] $100\tau$
+
+> À $5\tau$, la tension atteint plus de $99\,\%$ de sa valeur finale.
+
+## Question
+
+Avec $\mathcal{E} = 12\ \mathrm{V}$ et $R = 1\ \mathrm{k\Omega}$, quelle est l'intensité du courant au tout début de la charge ?
+
+- [ ] $0$
+- [x] $12\ \mathrm{mA}$
+- [ ] $12\ \mathrm{A}$
+- [ ] $1{,}2\ \mathrm{mA}$
+
+> Au départ, $u_C = 0$ : $i = \mathcal{E} / R$.
+
+## Question
+
+Que vaut le courant à la fin de la charge ?
+
+- [ ] $\mathcal{E} / R$
+- [x] Pratiquement zéro
+- [ ] Il devient infini
+- [ ] Il change de signe
+
+> Le condensateur chargé se comporte comme un interrupteur ouvert en régime permanent.
+
+## Question
+
+Comment détermine-t-on graphiquement $\tau$ sur la courbe de charge $u_C(t)$ ?
+
+- [ ] À l'instant où $u_C = 0$
+- [x] Par l'abscisse du point où la tangente à l'origine coupe l'asymptote $u_C = \mathcal{E}$, ou à $u_C = 0{,}63\,\mathcal{E}$
+- [ ] À l'instant où $u_C = \mathcal{E}$ exactement
+- [ ] Par la pente de l'asymptote
+
+> Les deux méthodes donnent la même valeur.
+
+## Question
+
+Quelle relation lie l'intensité du courant et la tension du condensateur ?
+
+- [ ] $i = C\,u_C$
+- [x] $i = C\,\dfrac{du_C}{dt}$
+- [ ] $i = u_C / C$
+- [ ] $i = R\,C$
+
+> Elle découle de $i = dq/dt$ et de $q = C\,u_C$.
+
+## Question
+
+Que se passe-t-il si l'on double la résistance du circuit ?
+
+- [ ] La charge est deux fois plus rapide
+- [x] La charge est deux fois plus lente
+- [ ] La tension finale double
+- [ ] Rien ne change
+
+> $\tau$ est proportionnelle à $R$.
+
+## Question
+
+Pourquoi la tension aux bornes d'un condensateur ne peut-elle pas varier brusquement ?
+
+- [ ] Parce que le condensateur est isolant
+- [x] Parce que cela demanderait un transfert instantané de charge, donc un courant infini
+- [ ] Parce que la résistance l'interdit
+- [ ] Parce que le générateur est faible
+
+> La tension $u_C$ est une fonction continue du temps.
+
+## Question
+
+Que vaut la tension pendant la décharge au bout d'une constante de temps ?
+
+- [ ] $0{,}63\,U_0$
+- [x] Environ $0{,}37\,U_0$
+- [ ] $U_0 / 2$ exactement
+- [ ] $0$
+
+> $e^{-1} \approx 0{,}37$.
+
+## Question
+
+Quelle application utilise la décharge rapide d'un condensateur ?
+
+- [ ] Un fer à repasser
+- [x] Le flash d'un appareil photo
+- [ ] Une boussole
+- [ ] Un thermomètre
+
+> Le condensateur libère son énergie en un temps très court.

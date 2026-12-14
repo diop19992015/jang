@@ -51,7 +51,7 @@ Dans le document, les billets, les comptes à vue et les comptes mobile money co
 **6.** La **BCEAO** (Banque Centrale des États de l’Afrique de l’Ouest) a son **siège à Dakar** et dessert les **huit pays de l’UEMOA** (Sénégal, Côte d’Ivoire, Bénin, Burkina Faso, Guinée-Bissau, Mali, Niger, Togo). Ses trois missions : (1) **émettre** le franc CFA et en garantir la valeur (parité avec l’euro) ; (2) **superviser** les banques et garantir la stabilité du système (réserves obligatoires, contrôle des risques) ; (3) **conduire la politique monétaire** pour assurer la **stabilité des prix** et soutenir l’économie de l’Union.
 
 **7.** Trois acteurs avec leur rôle :
-- **Banques commerciales** (BAO, BICIS, Crédit Agricole du Sénégal) : collectent l’épargne, accordent les crédits, assurent les paiements ;
+- **Banques commerciales** (CBAO, SUNU Bank, La Banque Agricole) : collectent l’épargne, accordent les crédits, assurent les paiements ;
 - **Institutions de microfinance** (caisses villageoises, mutuelles) : épargne et petits crédits pour les populations peu bancarisées ;
 - **Opérateurs de paiement** (Wave, Orange Money) : comptes téléphoniques, transferts et paiements par mobile, sous supervision de la BCEAO.
 (D’autres réponses acceptées : BRVM — financement par titres —, assurances — mutualisation des risques.)

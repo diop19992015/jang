@@ -55,7 +55,7 @@ Remplacer l’autorité des maîtres et des livres par l’**examen individuel d
 :::formule Les trois grandes idées
 | Idée | Explication | Repère dans l’œuvre |
 | --- | --- | --- |
-| **Le doute méthodique** | douter de tout pour trouver l’indubitable | Partie I-II : le rêve, le malin génie |
+| **Le doute méthodique** | douter de tout pour trouver l’indubitable | Parties I-II (savoirs reçus) et IV : les sens, les erreurs de raisonnement, le rêve — le malin génie n’apparaît que dans les *Méditations* (1641) |
 | **Le cogito** | « je pense, donc je suis » : la première certitude | Partie IV |
 | **Le réalisme scientifique** | l’homme comme « maître et possesseur de la nature » | Partie VI |
 :::

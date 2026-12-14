@@ -46,3 +46,135 @@ Quelle phrase contient une faute ?
 - [ ] Personne n’est venu au cours de français.
 
 > *Plusieurs* appelle le pluriel : *Plusieurs élèves **ont** leur cahier*. *Chacun*, *personne* et *on* restent au singulier, et un sujet composé avec *et* prend un verbe au pluriel.
+
+## Question
+
+Complétez : « Les filles sont ___ au marché » (aller).
+
+- [ ] allé
+- [ ] allés
+- [x] allées
+- [ ] aller
+
+> Avec l'auxiliaire *être*, le participe passé s'accorde avec le sujet (*les filles* : féminin pluriel).
+
+## Question
+
+Complétez : « Elle a ___ ses devoirs » (finir).
+
+- [x] fini
+- [ ] finie
+- [ ] finis
+- [ ] finies
+
+> Avec *avoir*, pas d'accord quand le COD (*ses devoirs*) est placé après le verbe.
+
+## Question
+
+Complétez : « Les lettres qu'elle a ___ sont longues » (écrire).
+
+- [ ] écrit
+- [ ] écrits
+- [x] écrites
+- [ ] écrire
+
+> Le COD *qu'* (= les lettres) est placé avant le verbe : le participe s'accorde au féminin pluriel.
+
+## Question
+
+Quelle phrase est correcte ?
+
+- [ ] Chacun ont son cahier.
+- [x] Chacun a son cahier.
+- [ ] Chacun ont leurs cahiers.
+- [ ] Chacuns a son cahier.
+
+> *Chacun* est singulier : verbe et déterminant au singulier.
+
+## Question
+
+Quelle phrase est correcte ?
+
+- [ ] Aminata et Moussa arrive demain.
+- [x] Aminata et Moussa arrivent demain.
+- [ ] Aminata et Moussa arrivant demain.
+- [ ] Aminata et Moussa arrives demain.
+
+> Un sujet composé de deux noms reliés par *et* entraîne le pluriel.
+
+## Question
+
+Quel est le pluriel de *travail* ?
+
+- [ ] travails
+- [x] travaux
+- [ ] travailx
+- [ ] travails ou travailles
+
+> *Travail* fait partie des exceptions en *-ail* qui font *-aux*, comme *corail* et *émail*.
+
+## Question
+
+Quel est le pluriel de *pneu* ?
+
+- [ ] pneux
+- [x] pneus
+- [ ] pneaux
+- [ ] pneu
+
+> *Pneu* et *bleu* sont des exceptions : ils prennent un *s* au pluriel.
+
+## Question
+
+Complétez : « Moussa ___ un livre ___ la main. »
+
+- [ ] à … a
+- [ ] a … a
+- [x] a … à
+- [ ] à … à
+
+> *A* est le verbe *avoir* (on peut dire *avait*) ; *à* est une préposition, avec un accent grave.
+
+## Question
+
+Complétez : « ___ vas-tu ? Au marché ___ à la boutique ? »
+
+- [ ] Ou … où
+- [x] Où … ou
+- [ ] Ou … ou
+- [ ] Où … où
+
+> *Où* (avec accent) indique le lieu ; *ou* (sans accent) indique un choix (= *ou bien*).
+
+## Question
+
+Complétez : « Les élèves ___ contents de ___ résultats. »
+
+- [ ] son … sont
+- [x] sont … leurs
+- [ ] sont … leur
+- [ ] son … leurs
+
+> *Sont* = verbe *être* (on peut dire *étaient*) ; *leurs* s'accorde avec *résultats*, au pluriel.
+
+## Question
+
+Quelle phrase est correcte ?
+
+- [ ] Elle est devenue médecins.
+- [x] Elles sont devenues professeures.
+- [ ] Elles sont devenu professeures.
+- [ ] Elles sont devenus professeures.
+
+> Avec *être*, le participe passé *devenues* s'accorde avec le sujet *elles* (féminin pluriel).
+
+## Question
+
+Complétez : « Plusieurs élèves ___ réussi. »
+
+- [ ] a
+- [x] ont
+- [ ] à
+- [ ] on
+
+> *Plusieurs* entraîne le pluriel : *ont* (verbe *avoir*). *On* est un pronom, *à* une préposition.

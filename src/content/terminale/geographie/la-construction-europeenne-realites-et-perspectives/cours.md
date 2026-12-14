@@ -21,7 +21,7 @@ La construction européenne est un sujet récurrent : **étude de documents** (c
 | 1968 | Union douanière | suppression des droits de douane entre membres |
 | 1979 | Système monétaire européen | préparation d’une monnaie unique |
 | 1993 | **Union européenne** (traité de Maastricht) | marché unique, citoyenneté européenne, coopération politique et judiciaire |
-| 1999/2002 | **L’euro** | monnaie unique (12 pays d’abord, aujourd’hui 20) |
+| 1999/2002 | **L’euro** | monnaie unique (12 pays d’abord, 21 depuis 2026) |
 | 2004-2013 | Élargissements | passage de 15 à 28 pays (Pays de l’Est) |
 | 2020 | **Brexit** | départ du Royaume-Uni : 27 États membres |
 :::
@@ -59,7 +59,7 @@ L’intégration progresse **par vagues** et tous les pays n’avancent pas au m
 | Domaine | Réalisation | Bénéfice concret |
 | --- | --- | --- |
 | **Marché** | marché unique de 450 millions de consommateurs | 1re zone commerciale du monde |
-| **Monnaie** | euro (20 pays) | stabilité, prix comparables, voyage facilité |
+| **Monnaie** | euro (21 pays) | stabilité, prix comparables, voyage facilité |
 | **Circulation** | espace Schengen | frontières supprimées entre la plupart des pays |
 | **Politiques communes** | PAC (agriculture), politique régionale, Erasmus | aides aux agriculteurs, réduction des écarts, échanges d’étudiants |
 | **Droit** | citoyenneté européenne, charte des droits | droit de vote aux élections locales, protection |
@@ -100,7 +100,7 @@ Parmi les perspectives : le **renforcement de la défense commune**, la **transi
 | Partenariat économique | accord de partenariat économique : exportations sénégalaises (pêche, arachide) sans droits de douane |
 | Aides au développement | le reste du monde finance une part du budget sénégalais |
 | Coopération | énergie, éducation, migrations |
-| Institution | la CDEAO dialogue avec l’UE ; l’UE est le 1er partenaire commercial du Sénégal |
+| Institution | la CEDEAO dialogue avec l’UE ; l’UE est le 1er partenaire commercial du Sénégal |
 :::
 
 :::methode Bilan « réalités et perspectives » au BAC

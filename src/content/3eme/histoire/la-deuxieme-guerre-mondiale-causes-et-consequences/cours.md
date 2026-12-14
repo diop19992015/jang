@@ -128,8 +128,8 @@ Près de **100 000 tirailleurs sénégalais** et des centaines de milliers de so
 
 - **Le sacrifice des soldats coloniaux** : les tirailleurs sénégalais combattent en 1939-1940, en Afrique, en Italie (1944) et en France (1944). Or, au retour, ils retrouvent l’inégalité et l’injustice : c’est le cas de la **mutinerie du camp de Thiaroye (Dakar), du 30 novembre au 2 décembre 1944**, violemment réprimée.
 - **La Conférence de Brazzaville (janvier-février 1944)** : les gouverneurs coloniaux y reconnaissent que le statut des colonies doit évoluer. C’est un premier pas vers la décolonisation.
-- **Avancées juridiques** : le décret du **22 février 1946** accorde la citoyenneté française aux anciens sujets coloniaux ; la **loi Lamine Guèye du 10 mai 1946** donne aux fonctionnaires des colonies les mêmes droits qu’à ceux de la métropole.
-- **Le Sénégal se mobilise** : les anciens tirailleurs et les intellectuels s’engagent. **Léopold Sédar Senghor**, député depuis 1945, fonde le **Bloc démocratique sénégalais (BDS) en 1947**. La vie politique sénégalaise s’accélère jusqu’à l’indépendance du **Sénégal le 6 avril 1960** (voir le chapitre « Le Sénégal, vie politique de 1944 à 1962 »).
+- **Avancées juridiques** : la loi du **11 avril 1946** abolit le travail forcé ; la **loi Lamine Guèye du 7 mai 1946** accorde la citoyenneté française à tous les ressortissants des colonies.
+- **Le Sénégal se mobilise** : les anciens tirailleurs et les intellectuels s’engagent. **Léopold Sédar Senghor**, député depuis 1945, fonde le **Bloc démocratique sénégalais (BDS) en 1948**. La vie politique sénégalaise s’accélère jusqu’à l’indépendance du **Sénégal en 1960** (accords du 4 avril 1960) (voir le chapitre « Le Sénégal, vie politique de 1944 à 1962 »).
 - **Mémoire** : le souvenir des tirailleurs, notamment à **Thiaroye** et au **monument aux morts de Dakar**, rappelle que l’Afrique a payé un lourd tribut à cette guerre.
 
 :::methode Analyser un document d’histoire au BFEM

@@ -50,7 +50,7 @@ Un même peuple peut avoir **plusieurs cultures** (langues, ethnies) et faire pa
 | Approche | Auteur(s) | Idée principale |
 | --- | --- | --- |
 | **Historique** | **Michelet**, **Guizot** (XIXe s.) | La civilisation est le **progrès** de l’humanité : l’histoire raconte la montée de la liberté et de la raison |
-| **Géographique** | **Montesquieu**, **Ratzel** | Le **climat**, le milieu physique et la **territoire** façonnent les mœurs et les institutions |
+| **Géographique** | **Montesquieu**, **Ratzel** | Le **climat**, le milieu physique et le **territoire** façonnent les mœurs et les institutions |
 | **Ethnologique** | **Kroeber**, **Tylor** | La civilisation est l’ensemble des **cultures** accumulées et transmises (le mot « culture » au sens large) |
 | **Sociologique** | **Durkheim**, **Weber** | La civilisation repose sur des **institutions** et des **valeurs** partagées (solidarité, religion, droit) |
 | **Universitaire moderne** | **Fernand Braudel** | Une civilisation est un **« espace culturel »** durable : terres, langues, religions, mentalités qui se répandent au-delà des États |

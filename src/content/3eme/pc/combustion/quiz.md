@@ -46,3 +46,135 @@ En hiver, un chauffage défectueux dans une pièce mal ventilée libère du mono
 - [ ] Il est plus lourd que l'air et s'accumule au plafond
 
 > Le monoxyde de carbone est un gaz **incolore et inodore** : rien ne permet de le détecter. Il se fixe sur l'hémoglobine (avec une affinité bien supérieure à celle du dioxyde de carbone), ce qui empêche le sang de transporter l'oxygène. D'où l'importance d'un appareil entretenu et d'une aération.
+
+## Question
+
+Dans la combustion du butane d'une bouteille de gaz, quel est le combustible ?
+
+- [x] Le butane
+- [ ] Le dioxygène
+- [ ] Le dioxyde de carbone
+- [ ] L'eau
+
+> Le combustible est le corps qui brûle : le butane. Le dioxygène de l'air est le comburant.
+
+## Question
+
+Quels sont les produits de la combustion **complète** d'un hydrocarbure ?
+
+- [ ] Du monoxyde de carbone et du carbone.
+- [ ] Du dihydrogène et du dioxygène.
+- [x] Du dioxyde de carbone et de l'eau.
+- [ ] Uniquement de l'eau.
+
+> Avec assez de dioxygène, le carbone donne $CO_2$ et l'hydrogène donne $H_2O$.
+
+## Question
+
+Comment met-on en évidence le dioxyde de carbone produit par une combustion ?
+
+- [ ] Il rallume une allumette incandescente.
+- [ ] Il bleuit le sulfate de cuivre anhydre.
+- [ ] Il produit une détonation.
+- [x] Il trouble l'eau de chaux.
+
+> Le $CO_2$ trouble l'eau de chaux (précipité blanc). C'est le test caractéristique de ce gaz.
+
+## Question
+
+Comment met-on en évidence l'eau formée lors d'une combustion ?
+
+- [ ] Elle trouble l'eau de chaux.
+- [x] Elle fait bleuir le sulfate de cuivre anhydre (blanc).
+- [ ] Elle fait jaunir le BBT.
+- [ ] Elle éteint la flamme.
+
+> Le sulfate de cuivre anhydre, blanc, devient **bleu** au contact de l'eau.
+
+## Question
+
+La flamme d'un réchaud est bleue et ne fume pas. De quelle combustion s'agit-il ?
+
+- [x] D'une combustion complète.
+- [ ] D'une combustion incomplète.
+- [ ] D'une combustion sans dioxygène.
+- [ ] D'une explosion.
+
+> Flamme **bleue** : dioxygène suffisant, combustion complète. Une flamme jaune et fumante signale une combustion incomplète.
+
+## Question
+
+Dans l'équation $C_3H_8 + \ldots\,O_2 \longrightarrow 3\,CO_2 + 4\,H_2O$, quel coefficient faut-il devant $O_2$ ?
+
+- [ ] $3$
+- [ ] $4$
+- [ ] $7$
+- [x] $5$
+
+> À droite : $3 \times 2 + 4 \times 1 = 10$ atomes d'oxygène. Il faut donc $5\,O_2$ à gauche ($5 \times 2 = 10$).
+
+## Question
+
+D'après l'équation $2\,C_4H_{10} + 13\,O_2 \longrightarrow 8\,CO_2 + 10\,H_2O$, combien de molécules de $CO_2$ forment $2$ molécules de butane ?
+
+- [ ] $4$
+- [x] $8$
+- [ ] $10$
+- [ ] $13$
+
+> Chaque molécule de butane contient $4$ atomes de carbone : $2 \times 4 = 8$ molécules de $CO_2$.
+
+## Question
+
+Quelle précaution évite l'intoxication au monoxyde de carbone ?
+
+- [ ] Fermer portes et fenêtres pendant qu'un brasero chauffe la pièce.
+- [ ] Faire fonctionner un groupe électrogène dans la chambre.
+- [x] Aérer les pièces où fonctionne un appareil à combustion et ne jamais y laisser un brasero en pièce fermée.
+- [ ] Sentir l'air pour détecter le gaz.
+
+> Le $CO$ est incolore et inodore : seule une bonne aération (et un détecteur) protège. On ne peut pas le sentir.
+
+## Question
+
+Lors d'une combustion incomplète, une fumée noire se dépose sur les objets. De quoi s'agit-il ?
+
+- [ ] De dioxyde de carbone.
+- [ ] D'eau.
+- [x] De carbone (suie).
+- [ ] De dioxygène.
+
+> La suie est du **carbone** non brûlé, formé quand le dioxygène manque.
+
+## Question
+
+Que faut-il réunir pour qu'une combustion démarre ?
+
+- [ ] Uniquement un combustible.
+- [ ] Un combustible et de l'eau.
+- [ ] Du dioxyde de carbone et de la chaleur.
+- [x] Un combustible, un comburant et une source de chaleur.
+
+> C'est le **triangle du feu** : combustible, comburant (dioxygène) et énergie d'activation (flamme, étincelle). Supprimer l'un des trois éteint le feu.
+
+## Question
+
+Quel produit de combustion est un gaz à effet de serre qui contribue au réchauffement climatique ?
+
+- [x] Le dioxyde de carbone $CO_2$
+- [ ] Le dioxygène $O_2$
+- [ ] Le diazote $N_2$
+- [ ] La vapeur d'eau des nuages uniquement
+
+> Le $CO_2$ rejeté par la combustion du bois, du charbon, du pétrole et du gaz renforce l'effet de serre.
+
+## Question
+
+Quelle est la formule de l'alcane à $3$ atomes de carbone (propane), de formule générale $C_nH_{2n+2}$ ?
+
+- [ ] $C_3H_6$
+- [x] $C_3H_8$
+- [ ] $C_3H_{10}$
+- [ ] $C_3H_3$
+
+> Pour $n = 3$ : $2n + 2 = 8$, donc $C_3H_8$.

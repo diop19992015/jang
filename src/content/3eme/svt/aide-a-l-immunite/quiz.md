@@ -46,3 +46,135 @@ Pourquoi les antibiotiques ne sont-ils pas efficaces contre les virus ?
 - [ ] Parce qu'ils ne peuvent pas atteindre les cellules de l'organisme
 
 > Les antibiotiques visent des mécanismes propres aux **bactéries** (paroi, synthèse de l'ADN…), que les **virus** n'ont pas. Contre un virus, seule l'**immunité acquise** (anticorps, lymphocytes) ou la **vaccination** peut protéger l'organisme.
+
+## Question
+
+Que contient un vaccin ?
+
+- [ ] Des anticorps prêts à agir.
+- [x] Un antigène rendu inoffensif (microbe tué, atténué ou fragment).
+- [ ] Des antibiotiques.
+- [ ] Des globules rouges.
+
+> Le vaccin apporte un **antigène** inoffensif : l'organisme fabrique lui-même ses anticorps et des lymphocytes mémoire.
+
+## Question
+
+Que contient un sérum utilisé en sérothérapie ?
+
+- [x] Des anticorps déjà fabriqués.
+- [ ] Un microbe atténué.
+- [ ] Des lymphocytes mémoire.
+- [ ] Du glucose.
+
+> Le sérum apporte des **anticorps** prêts à neutraliser l'antigène : la protection est immédiate mais brève.
+
+## Question
+
+Un élève non vacciné se blesse profondément avec un objet rouillé et souillé de terre. Que faut-il faire en urgence contre le tétanos ?
+
+- [ ] Attendre que la plaie guérisse seule.
+- [ ] Prendre des vitamines.
+- [x] Injecter un sérum antitétanique (et commencer la vaccination).
+- [ ] Faire seulement un vaccin, qui agit en quelques minutes.
+
+> En urgence, seul le sérum protège **immédiatement**. Le vaccin, lent à agir, assure ensuite une protection durable.
+
+## Question
+
+Pourquoi fait-on des rappels de vaccin ?
+
+- [ ] Parce que le premier vaccin était raté.
+- [ ] Pour guérir la maladie.
+- [ ] Pour remplacer les anticorps de la mère.
+- [x] Pour réactiver la mémoire immunitaire et maintenir la protection.
+
+> Chaque rappel déclenche une réponse plus rapide et plus forte, grâce aux lymphocytes mémoire.
+
+## Question
+
+Quelle est la caractéristique de l'immunité innée ?
+
+- [ ] Elle est spécifique d'un seul antigène.
+- [x] Elle est présente dès la naissance et non spécifique.
+- [ ] Elle nécessite un vaccin.
+- [ ] Elle produit des lymphocytes mémoire.
+
+> L'immunité innée (peau, muqueuses, phagocytose, inflammation) agit contre tous les intrus, sans mémoire.
+
+## Question
+
+Quelles sont les deux caractéristiques de l'immunité acquise ?
+
+- [ ] Elle est non spécifique et sans mémoire.
+- [ ] Elle est héréditaire et immédiate.
+- [x] Elle est spécifique d'un antigène et possède une mémoire.
+- [ ] Elle ne concerne que la peau.
+
+> L'immunité acquise vise un antigène précis (anticorps, lymphocytes B et T) et garde la mémoire de la rencontre.
+
+## Question
+
+Un enfant guéri de la rougeole ne l'attrape plus. De quel type d'immunisation s'agit-il ?
+
+- [x] Naturelle active
+- [ ] Naturelle passive
+- [ ] Artificielle active
+- [ ] Artificielle passive
+
+> L'organisme a rencontré lui-même l'antigène (naturel) et a fabriqué ses propres défenses avec mémoire (actif).
+
+## Question
+
+Sur quels microbes les antibiotiques sont-ils efficaces ?
+
+- [ ] Sur les virus.
+- [x] Sur les bactéries.
+- [ ] Sur tous les microbes.
+- [ ] Sur les cellules du corps.
+
+> Les antibiotiques détruisent les bactéries ou bloquent leur multiplication. Ils sont sans effet sur les virus (grippe, rougeole, VIH).
+
+## Question
+
+Se laver les mains et protéger une plaie aide quel type d'immunité ?
+
+- [ ] L'immunité acquise, en fabriquant des anticorps.
+- [x] L'immunité innée, en empêchant l'entrée des microbes.
+- [ ] Aucune immunité.
+- [ ] L'immunité passive.
+
+> L'hygiène renforce la première barrière (peau, muqueuses) : moins de microbes pénètrent dans l'organisme.
+
+## Question
+
+Combien de temps dure la protection apportée par un sérum ?
+
+- [ ] Toute la vie.
+- [ ] Plusieurs dizaines d'années.
+- [x] Quelques semaines seulement.
+- [ ] Elle ne commence qu'après un mois.
+
+> Les anticorps injectés sont éliminés peu à peu et aucune mémoire n'est créée : la protection est brève.
+
+## Question
+
+Que forment la peau et les muqueuses face aux microbes ?
+
+- [x] Une barrière naturelle de l'immunité innée.
+- [ ] Une réponse spécifique à un antigène.
+- [ ] Un vaccin naturel.
+- [ ] Des anticorps.
+
+> Peau et muqueuses (avec le mucus, les larmes, l'acidité de l'estomac) empêchent la plupart des microbes d'entrer.
+
+## Question
+
+Pourquoi vaccine-t-on avant toute exposition plutôt qu'au moment de l'infection ?
+
+- [ ] Parce que le vaccin est dangereux pendant une maladie.
+- [ ] Parce que le vaccin agit immédiatement.
+- [x] Parce que la protection par le vaccin met du temps à s'installer.
+- [ ] Parce que le vaccin remplace l'hygiène.
+
+> Après un vaccin, il faut plusieurs jours à quelques semaines pour produire anticorps et lymphocytes mémoire : c'est une mesure de **prévention**.

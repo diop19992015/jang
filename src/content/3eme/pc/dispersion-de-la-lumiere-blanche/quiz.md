@@ -46,3 +46,135 @@ Quelles sont les conditions pour observer un arc-en-ciel ?
 - [ ] Un soleil zénithal à midi avec de la brume
 
 > Il faut que la lumière du Soleil traverse les gouttes de pluie situées devant l'observateur, le Soleil étant derrière lui. Les gouttes jouent alors le rôle de prismes : on voit le spectre, rouge en haut, violet en bas.
+
+## Question
+
+Quelle couleur est la **moins** déviée par un prisme ?
+
+- [ ] Le violet
+- [ ] Le vert
+- [x] Le rouge
+- [ ] Le bleu
+
+> Le rouge est la couleur la moins déviée ; le violet est la plus déviée.
+
+## Question
+
+Quelle couleur est la **plus** déviée par un prisme ?
+
+- [x] Le violet
+- [ ] Le rouge
+- [ ] Le jaune
+- [ ] L'orange
+
+> Le violet, de plus courte longueur d'onde, est le plus dévié. Il se trouve à l'opposé du rouge dans le spectre.
+
+## Question
+
+Combien de couleurs distingue-t-on traditionnellement dans le spectre de la lumière blanche ?
+
+- [ ] $3$
+- [ ] $5$
+- [x] $7$
+- [ ] $12$
+
+> Rouge, orange, jaune, vert, bleu, indigo, violet : $7$ couleurs, qui passent en réalité de l'une à l'autre sans coupure.
+
+## Question
+
+Un disque de Newton peint aux couleurs de l'arc-en-ciel tourne très vite. Quelle couleur voit-on ?
+
+- [ ] Rouge
+- [ ] Noir
+- [ ] Toutes les couleurs séparées
+- [x] Blanc (ou gris clair)
+
+> L'œil superpose les couleurs : on retrouve la lumière blanche. C'est la **recomposition** de la lumière.
+
+## Question
+
+Un objet opaque paraît vert en lumière blanche. Que fait-il de la lumière qu'il reçoit ?
+
+- [ ] Il absorbe le vert et renvoie les autres couleurs.
+- [x] Il renvoie (diffuse) le vert et absorbe les autres couleurs.
+- [ ] Il fabrique de la lumière verte.
+- [ ] Il transmet toute la lumière.
+
+> Un corps opaque a la couleur de la lumière qu'il **réfléchit** ; il absorbe le reste.
+
+## Question
+
+Pourquoi un objet blanc paraît-il blanc en lumière blanche ?
+
+- [ ] Parce qu'il absorbe toutes les couleurs.
+- [ ] Parce qu'il ne reçoit aucune lumière.
+- [ ] Parce qu'il transforme les couleurs en blanc.
+- [x] Parce qu'il renvoie toutes les couleurs.
+
+> Un objet blanc réfléchit toutes les couleurs reçues ; leur mélange redonne du blanc.
+
+## Question
+
+Pourquoi un objet noir paraît-il noir ?
+
+- [x] Il absorbe toutes les couleurs et n'en renvoie presque aucune.
+- [ ] Il renvoie toutes les couleurs.
+- [ ] Il renvoie seulement le violet.
+- [ ] Il transmet la lumière.
+
+> Le noir correspond à une absence de lumière renvoyée : l'objet absorbe tout (c'est pourquoi il chauffe au soleil).
+
+## Question
+
+On place un filtre rouge devant une lampe de lumière blanche. Quelle lumière traverse le filtre ?
+
+- [ ] De la lumière blanche.
+- [ ] De la lumière verte.
+- [x] Principalement de la lumière rouge.
+- [ ] Aucune lumière.
+
+> Un corps transparent coloré **transmet** sa couleur et absorbe les autres : le filtre rouge laisse passer le rouge.
+
+## Question
+
+À combien de mètres correspond $1$ nanomètre ($1$ nm) ?
+
+- [ ] $10^{-3}$ m
+- [ ] $10^{-6}$ m
+- [ ] $10^{9}$ m
+- [x] $10^{-9}$ m
+
+> $1\ \mathrm{nm} = 10^{-9}\ \mathrm{m}$, soit un milliardième de mètre. Les longueurs d'onde visibles vont d'environ $380$ à $750$ nm.
+
+## Question
+
+Une lumière a une longueur d'onde de $700$ nm. Quelle est sa couleur ?
+
+- [x] Rouge
+- [ ] Violet
+- [ ] Bleu
+- [ ] Vert
+
+> Le rouge s'étend d'environ $620$ à $750$ nm : $700$ nm est une lumière rouge.
+
+## Question
+
+Dans un arc-en-ciel, quelle couleur se trouve sur le bord extérieur (en haut) ?
+
+- [ ] Le violet
+- [ ] Le vert
+- [x] Le rouge
+- [ ] Le bleu
+
+> Dans l'arc principal, le rouge est à l'extérieur et le violet à l'intérieur.
+
+## Question
+
+Que fait réellement le prisme à la lumière blanche ?
+
+- [ ] Il colore la lumière avec le verre.
+- [ ] Il fabrique des couleurs nouvelles.
+- [ ] Il absorbe toutes les couleurs sauf le rouge.
+- [x] Il sépare des couleurs déjà présentes dans la lumière blanche.
+
+> La lumière blanche contient déjà toutes les couleurs. Le prisme les dévie différemment et les **sépare** ; un second prisme inversé les réunit.

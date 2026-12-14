@@ -5,7 +5,7 @@ type: entrainement
 indices:
   - Lignes serrées = pente raide ; espacées = pente douce.
   - Coupe : axe horizontal (distance), axe vertical (altitude en m).
-  - Orthographe : Fouta Djallon (Dj, double l), Casamance (avec s).
+  - Orthographe : Fouta-Djalon (ou Fouta Djallon), Casamance (avec s).
 ---
 
 ## Énoncé
@@ -38,7 +38,7 @@ indices:
 
 **Partie C.** On commence par tracer la **ligne d’intersection A-B** sur la carte, avec un crayon et une règle. On marque ensuite tous les points où cette ligne **croise une courbe de niveau**, en notant l’altitude correspondante à chaque point. Enfin, on reporte ces points sur un **graphique** : la distance parcourue sur l’axe horizontal, l’altitude sur l’axe vertical ; on les **relie** par une courbe continue, on **ombre** le sous-sol et on ajoute le titre, les échelles et la mention d’**exagération verticale**.
 
-**Partie D.** Deux toponymes à écrire sans faute : le **Fouta Djallon** (avec « D » majuscule et un double « l »), massif de **plateaux** du nord-ouest du Sénégal dont le point culminant atteint environ **1 538 m** ; et la **Casamance** (avec un « s » final), région du sud composée de **plaines basses** (≈ 0 à 50 m) et de mangroves, consacrées à la **riziculture**. On pourrait aussi citer **Niokolo-Koba** (avec tiret), massif classé, ou les **Almadies** (pluriel), falaises de la presqu’île du Cap-Vert.
+**Partie D.** Deux toponymes à écrire sans faute : le **Fouta-Djalon** (« D » majuscule ; la graphie « Djallon » est aussi admise), massif de **plateaux** de Guinée, au sud-est du Sénégal, dont le point culminant atteint environ **1 538 m** ; et la **Casamance** (avec un « s » final), région du sud composée de **plaines basses** (≈ 0 à 50 m) et de mangroves, consacrées à la **riziculture**. On pourrait aussi citer **Niokolo-Koba** (avec tiret), parc national, ou les **Almadies** (pluriel), falaises de la presqu’île du Cap-Vert.
 
 :::remarque Vérification
 Ta réponse est complète si elle contient : **serrées = raide**, les **cinq mentions**, les **étapes de la coupe** (A-B → report → courbe → ombrage → légende), et deux toponymes **correctement orthographiés** avec leur relief/altitude.

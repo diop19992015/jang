@@ -23,7 +23,7 @@ La Négro-renaissance (Harlem, années 1920) ouvre la question de la négritude,
 | Repère | Ce qu’il faut retenir |
 | --- | --- |
 | **Great Migration** | migration massive des Noirs du Sud vers les villes du Nord (1910-1930) |
-| **Harlem** | quartier de New-York, capitale culturelle noire |
+| **Harlem** | quartier de New York, capitale culturelle noire |
 | **Ségrégation** | lois Jim Crow : séparation obligatoire des races dans le Sud |
 | **Lynchage** | meurtres racistes, arme de terreur |
 | **NAACP** | association pour le progrès des Noirs (fondée 1909) |

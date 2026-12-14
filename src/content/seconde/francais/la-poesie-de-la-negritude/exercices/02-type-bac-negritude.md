@@ -10,7 +10,7 @@ indices:
 
 ## Énoncé
 
-Léopold Sédar Senghor, *Éthiopiques* (1945), extrait :
+Texte d’entraînement écrit pour cet exercice à la manière de Senghor (ce n’est pas une citation de l’auteur) :
 
 > « Ce soir, je veux chanter pour ceux qui n’ont pas de voix.
 > Pour le pêcheur de Saint-Louis qui attend la marée,
@@ -19,7 +19,7 @@ Léopold Sédar Senghor, *Éthiopiques* (1945), extrait :
 > Je veux chanter la grâce noire, la beauté que l’on nie,
 > Et dire que la parole est la plus belle des armes. »
 
-*Rappel : Senghor (1906-2001), né à Saint-Louis, publie Éthiopiques en 1945 ; il est l’un des trois fondateurs de la négritude avec Césaire et Damas.*
+*Rappel : Senghor (1906-2001), né à Joal, publie *Chants d’ombre* en 1945 et *Éthiopiques* en 1956 ; il est l’un des trois fondateurs de la négritude avec Césaire et Damas.*
 
 **On demande un commentaire composé en trois parties, introduit et conclu.**
 
@@ -45,7 +45,7 @@ Léopold Sédar Senghor, *Éthiopiques* (1945), extrait :
 
 **2. Le mouvement et ses indices (2 pts).**
 
-Le texte appartient à la **négritude** (Senghor, *Éthiopiques*, 1945). Indices : 1) la célébration de la **beauté noire** (« la grâce noire, la beauté que l’on nie ») — le refus du préjugé racial est le cœur du mouvement ; 2) l’ancrage dans **l’Afrique et Saint-Louis** (le pêcheur, l’arachide, l’école de la nuit) : la terre et le peuple deviennent matière poétique. Le ton **célébrateur** (contraire à l’invective de Césaire) est la signature de Senghor.
+Le texte, écrit à la manière de Senghor, relève de la **négritude**. Indices : 1) la célébration de la **beauté noire** (« la grâce noire, la beauté que l’on nie ») — le refus du préjugé racial est le cœur du mouvement ; 2) l’ancrage dans **l’Afrique et Saint-Louis** (le pêcheur, l’arachide, l’école de la nuit) : la terre et le peuple deviennent matière poétique. Le ton **célébrateur** (contraire à l’invective de Césaire) est la signature de Senghor.
 
 **3. L’énumération et l’anaphore (2 pts).**
 
@@ -69,7 +69,7 @@ Le texte appartient à la **négritude** (Senghor, *Éthiopiques*, 1945). Indice
 :::
 
 :::erreur Les fautes qui coûtent des points ici
-1. Analyser sans **situer** (Senghor, Saint-Louis, 1945, négritude).
+1. Analyser sans **situer** le texte (négritude, manière de Senghor, années 1930-1960).
 2. Donner « anaphore » sans montrer **son effet** (incantation, collectif).
 3. Oublier la **thèse sur la poésie** : c’est la dernière phrase.
 4. Dans la partie C, réciter la critique **sans nuance** : le but du combat reste intouché.

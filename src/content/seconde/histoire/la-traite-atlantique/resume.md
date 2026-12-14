@@ -28,7 +28,7 @@ demo: false
 :::
 
 :::formule Les résistances
-Fuites · **maroons** (communautés en fuite) · résistance passive · révoltes (**Saint-Domingue, 1791**) · abolitionnisme.
+Fuites · **marronnage** (communautés d’esclaves fugitifs) · résistance passive · révoltes (**Saint-Domingue, 1791**) · abolitionnisme.
 :::
 
 :::formule Les conséquences
@@ -41,7 +41,7 @@ Fuites · **maroons** (communautés en fuite) · résistance passive · révolte
 
 1. Ancre les dates : **XVe s. début, XVIIIe s. apogée, XIXe s. abolition**.
 2. Dessine ou décris le **triangle** en trois lignes : c’est le cœur du sujet.
-3. Cite le **Middle Passage** : 3 à 6 semaines, 10-20 % de mortalité.
+3. Cite le **Middle Passage** : 1 à 3 mois, 10-20 % de mortalité.
 4. Développe **trois résistances** minimum (fuite, maroon, révolte).
 5. Finis par les **conséquences sur trois continents** et par le **Sénégal** (Gorée, Saint-Louis).
 

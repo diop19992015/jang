@@ -3,9 +3,9 @@
 | Auteur | Dates / repères | Œuvre | Thèse | Citation |
 | --- | --- | --- | --- | --- |
 | Léopold Sédar Senghor | 1906-2001, Sénégal, 1ᵉʳ président | *Œuvre poétique*, *Liberté I* | négritude, humanisme africain | « L’émotion est nègre, comme la raison hellène. » |
-| Amílcar Cabral | 1924-1973, Guinée-Bissau | discours de recensement (1972) | la culture fonde la liberté | « La culture est le fondement de la liberté. » |
+| Amílcar Cabral | 1924-1973, Guinée-Bissau | « Libération nationale et culture » (1970) | se libérer, c’est reconquérir sa culture | « La libération nationale est nécessairement un acte de culture. » |
 | John Mbiti | 1931-2019, Kenya | *African Religions and Philosophy* (1969) | l’être est communauté | « Je suis parce que nous sommes. » |
-| Kwame Nkrumah | 1909-1972, Ghana | *Consciencism* (1964) | unifier héritage africain, islam, christianisme | « Sans conscience, pas de liberté. » |
+| Kwame Nkrumah | 1909-1972, Ghana | *Consciencism* (1964) | unifier héritage africain, islam, christianisme | *L’Afrique doit s’unir* (titre de son livre de 1963) |
 | Frantz Fanon | 1925-1961, Martinique/Algérie | *Les Damnés de la terre* (1961) | décoloniser l’esprit et le corps | « Le monde n’est pas divisible. » |
 | Paulin Hountondji | 1940-2024, Bénin | *Tradition oral et philosophie africaine* | la philosophie africaine doit être savante et écrite | critique de l’ethnophilosophie |
 | Aimé Césaire | 1913-2008, Martinique | *Discours sur le colonialisme* (1950) | la mission civilisatrice masque la barbarie | « On me parle de civilisation, je parle d’ouvrierisation et d’humanisation. » |
@@ -41,7 +41,7 @@
 
 :::formule Plan analytique — « Qu’est-ce que la culture ? »
 **I.** Définition : culture = ensemble des comportements acquis, savoirs, arts et normes d’une société (Lévi-Strauss, Cabral).
-**II.** Ses fonctions : identité, transmission, liberté (Cabral : « la culture est le fondement de la liberté »).
+**II.** Ses fonctions : identité, transmission, liberté (Cabral : « la libération nationale est nécessairement un acte de culture »).
 **III.** Ses limites et son enjeu : se fermer par la coutume, c’est mourir ; se confondre avec l’uniformisation, c’est se perdre — d’où la « civilisation de l’universel » (Senghor).
 :::
 

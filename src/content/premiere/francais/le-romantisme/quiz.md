@@ -46,3 +46,135 @@ Quelle affirmation sur Hugo est exacte ?
 - [ ] Hugo est un poète parnassien
 
 > *Les Contemplations* (1856) alternent l’élégie intime (la noyade de **Léopoldine** en 1843) et la poésie engagée, dans un vers souvent **classique** (alexandrin, octosyllabe). C’est un romantique, pas un parnassien — et il a écrit des romans (*Les Misérables*).
+
+## Question
+
+Quel recueil de Lamartine (1820) est considéré comme le premier grand recueil romantique ?
+
+- [ ] *Les Contemplations*
+- [x] *Méditations poétiques*
+- [ ] *Les Nuits*
+- [ ] *Les Destinées*
+
+> Il contient le célèbre poème « Le Lac ».
+
+## Question
+
+Quelle pièce de Victor Hugo provoque une « bataille » en 1830 ?
+
+- [ ] *Cromwell*
+- [x] *Hernani*
+- [ ] *Ruy Blas*
+- [ ] *Lorenzaccio*
+
+> Classiques et romantiques s'affrontent dans la salle.
+
+## Question
+
+Qu'appelle-t-on le « mal du siècle » ?
+
+- [ ] Une épidémie
+- [x] La mélancolie et le désenchantement d'une jeunesse qui ne trouve pas sa place après l'Empire
+- [ ] La critique de la religion
+- [ ] Le goût de la science
+
+> Musset l'analyse dans *La Confession d'un enfant du siècle* (1836).
+
+## Question
+
+Quel drame d'Alfred de Musset (1834) met en scène un jeune homme qui veut tuer le tyran de Florence ?
+
+- [ ] *Hernani*
+- [x] *Lorenzaccio*
+- [ ] *Chatterton*
+- [ ] *Ruy Blas*
+
+> Il est écrit en prose.
+
+## Question
+
+Quel recueil Victor Hugo écrit-il en exil contre Napoléon III ?
+
+- [ ] *Les Orientales*
+- [x] *Les Châtiments* (1853)
+- [ ] *Les Feuilles d'automne*
+- [ ] *Méditations poétiques*
+
+> Hugo vit en exil à Jersey puis à Guernesey.
+
+## Question
+
+Quel rôle la nature joue-t-elle dans la poésie romantique ?
+
+- [ ] Elle est absente
+- [x] Elle est confidente du poète et reflète ses sentiments
+- [ ] Elle est décrite de façon scientifique
+- [ ] Elle est toujours hostile
+
+> Dans « Le Lac », Lamartine demande à la nature de garder le souvenir de son amour.
+
+## Question
+
+Quel écrivain annonce le romantisme avec *René* (1802), récit d'un héros mélancolique ?
+
+- [ ] Victor Hugo
+- [x] Chateaubriand
+- [ ] Balzac
+- [ ] Zola
+
+> René incarne le « vague des passions ».
+
+## Question
+
+Quel grand roman de Victor Hugo (1862) raconte l'histoire de Jean Valjean ?
+
+- [ ] *Notre-Dame de Paris*
+- [x] *Les Misérables*
+- [ ] *Quatrevingt-treize*
+- [ ] *Le Rouge et le Noir*
+
+> Il dénonce la misère et l'injustice sociale.
+
+## Question
+
+Quelle pièce d'Alfred de Vigny (1835) fait du poète une victime de la société ?
+
+- [ ] *Hernani*
+- [x] *Chatterton*
+- [ ] *Lorenzaccio*
+- [ ] *Cromwell*
+
+> Le jeune poète Chatterton se suicide, incompris.
+
+## Question
+
+Quel registre domine dans la poésie de la perte et du deuil ?
+
+- [ ] Le registre comique
+- [x] Le registre élégiaque
+- [ ] Le registre épique
+- [ ] Le registre didactique
+
+> L'élégie est une plainte mélancolique.
+
+## Question
+
+Que rejette le drame romantique ?
+
+- [ ] La mise en scène
+- [x] Les règles classiques, notamment les unités de temps et de lieu
+- [ ] Les personnages
+- [ ] Les dialogues
+
+> Il revendique la liberté de l'art.
+
+## Question
+
+Quelle figure du poète les romantiques développent-ils ?
+
+- [ ] Le poète simple artisan
+- [x] Le poète « mage » ou guide, chargé d'éclairer le peuple
+- [ ] Le poète scientifique
+- [ ] Le poète muet
+
+> Hugo voit le poète comme un prophète.

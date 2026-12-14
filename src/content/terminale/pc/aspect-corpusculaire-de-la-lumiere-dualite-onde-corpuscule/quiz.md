@@ -46,3 +46,135 @@ Que prouve l’existence d’un seuil photoélectrique ?
 - [x] Que l’énergie lumineuse est quantifiée en photons
 
 > Le seuil montre qu’un seul photon doit fournir toute l’énergie d’arrachement : l’énergie est échangée par quanta de $h\nu$, ce que le modèle ondulatoire classique ne peut pas expliquer.
+
+## Question
+
+Quelle est l'énergie d'un photon de longueur d'onde $400\ \mathrm{nm}$ ?
+
+- [ ] $1{,}6\ \mathrm{eV}$
+- [x] $3{,}1\ \mathrm{eV}$
+- [ ] $4{,}0\ \mathrm{eV}$
+- [ ] $400\ \mathrm{eV}$
+
+> $E = 1240 / 400 = 3{,}1\ \mathrm{eV}$.
+
+## Question
+
+Quelle est l'énergie d'un photon de fréquence $5 \times 10^{14}\ \mathrm{Hz}$ ?
+
+- [ ] $5 \times 10^{14}\ \mathrm{J}$
+- [x] Environ $3{,}3 \times 10^{-19}\ \mathrm{J}$
+- [ ] $6{,}63 \times 10^{-34}\ \mathrm{J}$
+- [ ] Environ $1{,}3 \times 10^{-48}\ \mathrm{J}$
+
+> $E = h\nu = 6{,}63 \times 10^{-34} \times 5 \times 10^{14}$.
+
+## Question
+
+Quelles sont les caractéristiques d'un photon ?
+
+- [ ] Une masse et une charge positives
+- [x] Une masse nulle, une charge nulle, et il se déplace à la vitesse de la lumière
+- [ ] Une charge négative
+- [ ] Une vitesse nulle
+
+> Il transporte une énergie $h\nu$.
+
+## Question
+
+Un métal a un travail d'extraction de $2{,}25\ \mathrm{eV}$. Quelle est sa longueur d'onde seuil ?
+
+- [ ] Environ $250\ \mathrm{nm}$
+- [x] Environ $551\ \mathrm{nm}$
+- [ ] Environ $800\ \mathrm{nm}$
+- [ ] Environ $2\,790\ \mathrm{nm}$
+
+> $\lambda_0 = 1240 / 2{,}25 \approx 551\ \mathrm{nm}$.
+
+## Question
+
+Ce métal est éclairé à $400\ \mathrm{nm}$. Quelle est l'énergie cinétique maximale des électrons émis ?
+
+- [ ] $3{,}1\ \mathrm{eV}$
+- [x] Environ $0{,}85\ \mathrm{eV}$
+- [ ] $2{,}25\ \mathrm{eV}$
+- [ ] Aucun électron n'est émis
+
+> $E_c^{\max} = 3{,}1 - 2{,}25 = 0{,}85\ \mathrm{eV}$.
+
+## Question
+
+Quelle est alors la valeur du potentiel d'arrêt $U_0$ ?
+
+- [ ] $3{,}1\ \mathrm{V}$
+- [x] $0{,}85\ \mathrm{V}$
+- [ ] $2{,}25\ \mathrm{V}$
+- [ ] $0\ \mathrm{V}$
+
+> $eU_0 = E_c^{\max}$ : en électronvolts, la valeur est la même.
+
+## Question
+
+Quelle courbe obtient-on en traçant $E_c^{\max}$ en fonction de la fréquence $\nu$ ?
+
+- [ ] Une parabole
+- [x] Une droite de pente $h$, qui coupe l'axe des fréquences en $\nu_0$
+- [ ] Une hyperbole
+- [ ] Une droite horizontale
+
+> C'est ainsi que Millikan a mesuré la constante de Planck.
+
+## Question
+
+Qui a interprété l'effet photoélectrique par la notion de photon, en 1905 ?
+
+- [ ] Isaac Newton
+- [x] Albert Einstein
+- [ ] Marie Curie
+- [ ] Niels Bohr
+
+> Il a reçu le prix Nobel de physique en 1921 pour ce travail.
+
+## Question
+
+Qu'appelle-t-on la dualité onde-corpuscule ?
+
+- [ ] Le fait que la lumière n'est qu'une onde
+- [x] Le fait que la lumière se comporte comme une onde (interférences) ou comme un flux de photons (effet photoélectrique) selon l'expérience
+- [ ] Le fait que la lumière n'existe pas
+- [ ] Le fait que les électrons sont des ondes sonores
+
+> Les deux aspects sont complémentaires.
+
+## Question
+
+Quelle relation, proposée par Louis de Broglie, associe une onde à une particule de quantité de mouvement $p$ ?
+
+- [ ] $\lambda = p / h$
+- [x] $\lambda = h / p$
+- [ ] $\lambda = h\,p$
+- [ ] $\lambda = c / p$
+
+> Elle explique la diffraction des électrons.
+
+## Question
+
+Quel rayonnement transporte les photons les plus énergétiques ?
+
+- [ ] L'infrarouge
+- [ ] La lumière rouge
+- [x] L'ultraviolet
+- [ ] Les ondes radio
+
+> L'énergie augmente quand la longueur d'onde diminue.
+
+## Question
+
+Que vaut $3\ \mathrm{eV}$ en joules ?
+
+- [ ] $3\ \mathrm{J}$
+- [x] $4{,}8 \times 10^{-19}\ \mathrm{J}$
+- [ ] $1{,}6 \times 10^{-19}\ \mathrm{J}$
+- [ ] $3 \times 10^{-34}\ \mathrm{J}$
+
+> $1\ \mathrm{eV} = 1{,}6 \times 10^{-19}\ \mathrm{J}$.

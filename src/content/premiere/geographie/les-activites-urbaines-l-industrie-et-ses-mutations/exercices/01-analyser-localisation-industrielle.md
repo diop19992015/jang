@@ -10,7 +10,7 @@ indices:
 
 ## Énoncé
 
-Une usine de conserverie de poisson s’installe dans la zone industrielle de l’ouest dakarois. Documents disponibles : le port de Dakar (5 km), la route nationale n° 1, 300 ouvriers recrutés localement, une centrale électrique, des marchés de Dakar à proximité, un avantage fiscal de l’État dans la zone industrielle.
+Une usine de conserverie de poisson s’installe dans la zone industrielle de Dakar (Hann-Mbao). Documents disponibles : le port de Dakar (5 km), la route nationale n° 1, 300 ouvriers recrutés localement, une centrale électrique, des marchés de Dakar à proximité, un avantage fiscal de l’État dans la zone industrielle.
 
 1. Cite les critères de localisation qui ressortent de ce document.
 2. Classe ces critères en **technico-économiques** et **politiques**.

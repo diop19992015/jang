@@ -10,6 +10,7 @@ import { CommandPalette } from "@/components/command-palette";
 import { OverflowWatcher } from "@/components/markdown/overflow-watcher";
 import { getContentIndexPublie } from "@/lib/content/loader";
 import { fr } from "@/lib/i18n/fr";
+import { ECHELLE_TEXTE } from "@/lib/taille-texte";
 
 const inter = Inter({
   subsets: ["latin", "latin-ext"],
@@ -89,7 +90,7 @@ const themeScript = `(function(){try{
   root.dataset.theme = theme;
   root.dataset.lite = lite ? 'true' : 'false';
   root.dataset.animations = s.animations === 'reduites' ? 'reduites' : 'auto';
-  root.style.setProperty('--font-scale', s.tailleTexte === 'petit' ? '0.94' : s.tailleTexte === 'grand' ? '1.1' : '1');
+  root.style.setProperty('--font-scale', String(${JSON.stringify(ECHELLE_TEXTE)}[s.tailleTexte] || 1));
 }catch(e){}})();`;
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {

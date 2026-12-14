@@ -28,7 +28,7 @@ Comment écrire l’histoire d’un continent longtemps **privé d’écriture**
 :::formule Les autres sources
 - **Chroniques arabes** : El-Bekri (XIe s.), Ibn Battouta (XIVe s.), Tarikh es-Soudan.
 - **Sources européennes** : récits portugais (XVe s.), archives coloniales.
-- **Numismatique** : monnaies d’or du Ghana et du Mali.
+- **Numismatique** : dinars d’or frappés au Maghreb avec l’or du Ghana et du Mali.
 - **Iconographie** : gravures, photographies, cartes anciennes.
 :::
 

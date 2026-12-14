@@ -4,7 +4,7 @@ difficulte: 1
 type: entrainement
 indices:
   - Isole les rayons limite passant par les bords de l’objet et de la source.
-  - Source étendue : ombre propre + pénombre ; source ponctuelle : ombre propre seule.
+  - Source étendue : ombre portée + pénombre ; source ponctuelle : ombre portée seule.
   - Pour la chambre noire : l’image est toujours inversée.
 ---
 
@@ -24,7 +24,7 @@ indices:
 
 **Partie C. Ombre et pénombre**
 
-7. Définir l’ombre propre et la pénombre.
+7. Définir l’ombre portée et la pénombre.
 8. Une source étendue (lampe de bureau) éclaire un stylo placé devant un mur : décrire les zones d’ombre formées sur le mur.
 9. Que se passe-t-il pour l’ombre d’un objet si on remplace la lampe par une source ponctuelle ?
 
@@ -63,18 +63,18 @@ Dans un milieu homogène et transparent, la lumière se propage en **ligne droit
 
 Le Soleil, bien qu’étendu, est **très loin** : les rayons qui atteignent la Terre sont pratiquement **parallèles**, ce qui revient à traiter le Soleil comme un point (source ponctuelle) dans les tracés.
 
-**7. Ombre propre et pénombre.**
+**7. Ombre portée et pénombre.**
 
-- **Ombre propre** : zone qui ne reçoit **aucun** rayon lumineux de la source → obscurité totale.
+- **Ombre portée** : zone qui ne reçoit **aucun** rayon lumineux de la source → obscurité totale.
 - **Pénombre** : zone qui ne reçoit qu’**une partie** des rayons de la source → lumière atténuée.
 
 **8. Stylo devant un mur.**
 
-La lampe étant étendue, le stylo projette sur le mur une tache d’**ombre propre** centrale (aucun rayon ne la atteint), entourée d’une zone de **pénombre** où une partie des rayons passe de part et d’autre du stylo : l’ombre y est floue et partielle.
+La lampe étant étendue, le stylo projette sur le mur une tache d’**ombre portée** centrale (aucun rayon ne la atteint), entourée d’une zone de **pénombre** où une partie des rayons passe de part et d’autre du stylo : l’ombre y est floue et partielle.
 
 **9. Source ponctuelle.**
 
-Avec une source ponctuelle, il n’y a qu’une seule origine pour les rayons : l’ombre est une zone d’**ombre propre** nette, **sans pénombre** (celle-ci est réduite à rien).
+Avec une source ponctuelle, il n’y a qu’une seule origine pour les rayons : l’ombre est une zone d’**ombre portée** nette, **sans pénombre** (celle-ci est réduite à rien).
 
 **10. Chambre noire.**
 

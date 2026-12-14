@@ -23,17 +23,18 @@ Ce chapitre est un **thème d’exposé et de visite** : on ne te demande pas de
 Le **phosphate** est un élément indispensable à la vie : il entre dans la structure de l’ADN, des membranes (phospholipides) et de l’os (apatite osseuse). Dans le sol, il se trouve sous forme de **roche phosphatée**, insoluble, qui doit être transformée pour être absorbée par les plantes.
 
 - **Mineral utile** : l’**apatite**, de formule $\mathrm{Ca_5(PO_4)_3(F,Cl,OH)}$, corps pur naturellement associé à d’autres minéraux (carbonates, silices).
-- **Teneur** : on exprime la richesse d’une roche phosphatée en $\mathrm{P_2O_5}$ (anhydride phosphorique) ; les roches de qualité engraisse contiennent 15 à 30 % de $\mathrm{P_2O_5}$.
+- **Teneur** : on exprime la richesse d’une roche phosphatée en $\mathrm{P_2O_5}$ (anhydride phosphorique) ; les roches exploitables contiennent 15 à 30 % de $\mathrm{P_2O_5}$.
 
 ### Les gisements du Sénégal
 
-Le Sénégal est l’un des premiers producteurs mondiaux de phosphates. Les gisements se trouvent dans le **bassin de Taïba–Linguère**, au nord-est de Dakar (région de Thiès–Louga) :
+Le Sénégal est l’un des premiers producteurs mondiaux de phosphates. Les principaux gisements se trouvent dans la **région de Thiès**, au nord-est de Dakar ; un autre est exploité dans la **région de Matam** :
 
 | Gisement | Localisation | Particularité |
 | --- | --- | --- |
-| **Taïba** | Département de Thiès | Mise en exploitation dès 1960, minerai à forte teneur |
-| **Sossé** | Région de Louga | Exploitation à ciel ouvert |
-| **Linguère** | Département de Linguère | Réserves de longue durée |
+| **Taïba** | Près de Mboro (région de Thiès) | Exploité depuis 1960, aujourd’hui par les ICS ; phosphate de calcium |
+| **Tobène** | Voisin de Taïba | Exploité par les ICS ; réserves importantes |
+| **Lam-Lam** | Près de Thiès | Exploité par la SSPT (Société sénégalaise des phosphates de Thiès) |
+| **Matam** (Ndendory–Ouali Diala) | Nord-est du pays | Production depuis 2008 |
 
 Le minerai est extrait à ciel ouvert, concassé, puis traité pour donner deux familles de produits :
 
@@ -175,7 +176,7 @@ Avant la visite (usine de traitement, exploitation phosphatée, centre de tri), 
 
 ## Ce qu’il faut retenir
 
-- Les **phosphates du Sénégal** (bassin de Taïba–Linguère) sont exploités à ciel ouvert et transformés en **engrais phosphatés** et en **acide phosphorique**.
+- Les **phosphates du Sénégal** (Taïba, Tobène, Lam-Lam, Matam) sont exploités à ciel ouvert et transformés en **engrais phosphatés** et en **acide phosphorique**.
 - Le **cycle du phosphore** est un cycle lent **sans phase gazeuse** : son excès dans les eaux provoque l’**eutrophisation**.
 - Un engrais azoté, phosphaté ou potassique apporte N, $\mathrm{P_2O_5}$ ou $\mathrm{K_2O}$ ; une formule **NPK** donne les teneurs massiques en %.
 - La **dose** = besoin en élément ÷ teneur de l’engrais ; l’apport se multiplie ensuite par la surface.

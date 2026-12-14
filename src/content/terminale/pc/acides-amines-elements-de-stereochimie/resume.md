@@ -50,7 +50,7 @@ Condensation **acide + amine → amide + eau** : identique à la polycondensatio
 :::
 
 :::formule Du dipeptide à la protéine
-Dipeptide (2 aminés, 1 liaison) → triptide (3, 2) → polypeptide → **protéine** (> 50 aminés, repli 3D).
+Dipeptide (2 acides aminés, 1 liaison) → tripeptide (3, 2) → polypeptide → **protéine** (> 50 acides aminés, repli 3D).
 :::
 
 ## Méthode express

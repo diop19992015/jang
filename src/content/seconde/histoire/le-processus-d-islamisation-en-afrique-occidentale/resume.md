@@ -31,7 +31,7 @@ objectifs:
 | 1324 | pèlerinage de **Mansa Moussa** |
 | XVe siècle | Askia Mohamed : islam d’État au Songhaï |
 | XVIIe-XVIIIe s. | islamisation du **Sénégal** (Fouta-Toro, Cayor) |
-| 1883 | fondation de **Touba** (mouridisme) |
+| 1887 | fondation de **Touba** (mouridisme né vers 1883) |
 :::
 
 :::formule L’impact en quatre domaines

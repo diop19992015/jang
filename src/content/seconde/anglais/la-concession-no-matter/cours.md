@@ -41,7 +41,7 @@ $$
 | *no matter **what*** | ***whatever*** | quoi que, quel que soit | *Whatever you say, I won’t change my mind.* |
 | *no matter **who*** | ***whoever*** | qui que | *Whoever knocks, do not open.* |
 | *no matter **where*** | ***wherever*** | où que | *Wherever you go, I’ll follow.* |
-| *no matter **when*** | ***whenever*** | quand que, chaque fois que | *Whenever you call, I’m busy.* |
+| *no matter **when*** | ***whenever*** | peu importe quand, chaque fois que | *Whenever you call, I’m busy.* |
 | *no matter **how*** | ***however*** + adj/adv | quelle que soit la manière | *However hard he tries, he fails.* |
 :::
 

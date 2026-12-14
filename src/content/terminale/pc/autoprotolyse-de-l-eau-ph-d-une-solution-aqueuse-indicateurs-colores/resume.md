@@ -58,8 +58,8 @@ $$
 :::formule Indicateurs colorés
 | Indicateur | Acide | Basique | Virage |
 | --- | --- | --- | --- |
-| Rouge de méthyle | rouge | jaune | 4,3 |
-| Phénolphtaléin | incolore | rose | 8 – 10 |
+| Rouge de méthyle | rouge | jaune | 4,2 – 6,2 |
+| Phénolphtaléine | incolore | rose | 8 – 10 |
 | Bleu de bromothymol | jaune | bleu | 6,0 – 7,6 |
 
 Zone de virage ≈ $pH_v \pm 1$ unité.
@@ -78,7 +78,7 @@ Zone de virage ≈ $pH_v \pm 1$ unité.
 1. Oublier $[OH^-] = K_w/[H^+]$ : croire qu’une base ne contient pas de $H^+$.
 2. Calculer $pH = -\log$ d’une concentration autre que $[H^+]$ (ex. $\log[OH^-]$ donne $pOH$).
 3. Lire « pH 3 » comme « 3 fois plus acide que pH 4 » : c’est **10 fois** (logarithmique).
-4. Proposer la phénolphtaléin pour un virage à pH 4 (elle reste incolore).
+4. Proposer la phénolphtaléine pour un virage à pH 4 (elle reste incolore).
 5. Dire que $K_w$ dépend des concentrations : elle ne dépend que de la **température**.
 :::
 

@@ -12,7 +12,7 @@ indices:
 
 **Sujet type BAC (barème : 20 points)**
 
-**Document A.** « Il faut dire ouvertement qu’aux races supérieures appartient le droit de civiliser les races inférieures. » (Jules Ferry, discours à la Chambre des députés, 1883.)
+**Document A.** « Il faut dire ouvertement qu’en effet les races supérieures ont un droit vis-à-vis des races inférieures […]. Elles ont le devoir de civiliser les races inférieures. » (Jules Ferry, discours à la Chambre des députés, 28 juillet 1885.)
 
 **Document B.** Tableau : importations françaises de coton brut :
 
@@ -42,7 +42,7 @@ indices:
 
 **1. Nature, auteur, date (2 pts).**
 
-C’est un **discours politique** prononcé à la **Chambre des députés** par **Jules Ferry**, ministre français, en **1883** : une source écrite, officielle, dont le but est de convaincre les parlementaires d’approuver la politique coloniale.
+C’est un **discours politique** prononcé à la **Chambre des députés** par **Jules Ferry**, ancien président du Conseil redevenu député, le **28 juillet 1885** : une source écrite, officielle, dont le but est de convaincre les parlementaires d’approuver la politique coloniale.
 
 **2. Ce que la phrase justifie (3 pts).**
 
@@ -62,11 +62,11 @@ Le document illustre la méthode du **traité** et de la **division** : Faidherb
 
 **6. Synthèse (6 pts).**
 
-L’impérialisme repose sur des **causes** variées et combinées : d’abord **économique** — matières premières (le coton importé multiplié par cinq entre 1860 et 1913, l’**arachide** du Sénégal), débouchés pour les produits industriels, capitaux à placer — puis **démographique** (population européenne en explosion), **stratégique** (ports, canal de Suez), **politique** (rivalité franco-allemande, prestige national) et **idéologique**. Deux grandes **doctrines** justifient l’entreprise : la **mission civilisatrice**, dont la phrase de **Jules Ferry (1883)** est le manifeste, et la prétendue supériorité raciale. Les **méthodes** sont multiples : **traités** imposés, négociations et protectorats, **conquête militaire**, bombardement des ports, **division pour mieux régner**, puis administration avec impôts et code de l’**indigénat**. Le Sénégal en est l’illustration avec la « conquête pacifique » de **Faidherbe (1854)** — traités avec le Cayor, puis intervention armée. Mais toute conquête provoque des **résistances** : **Lat Dior** au Cayor, **Aline Sitoé Diata** en Casamance, **Sidya Njie** au Futa Toro, qui montrent que la domination européenne ne fut jamais acceptée unilatéralement.
+L’impérialisme repose sur des **causes** variées et combinées : d’abord **économique** — matières premières (le coton importé multiplié par cinq entre 1860 et 1913, l’**arachide** du Sénégal), débouchés pour les produits industriels, capitaux à placer — puis **démographique** (population européenne en explosion), **stratégique** (ports, canal de Suez), **politique** (rivalité franco-allemande, prestige national) et **idéologique**. Deux grandes **doctrines** justifient l’entreprise : la **mission civilisatrice**, dont la phrase de **Jules Ferry (1885)** est le manifeste, et la prétendue supériorité raciale. Les **méthodes** sont multiples : **traités** imposés, négociations et protectorats, **conquête militaire**, bombardement des ports, **division pour mieux régner**, puis administration avec impôts et code de l’**indigénat**. Le Sénégal en est l’illustration avec la « conquête pacifique » de **Faidherbe (1854)** — traités avec le Cayor, puis intervention armée. Mais toute conquête provoque des **résistances** : **Lat Dior** au Cayor, **Sidya Ndaté Yalla Diop** au Waalo, **Cheikh Ahmadou Bamba** et ses disciples, qui montrent que la domination européenne ne fut jamais acceptée unilatéralement.
 
 :::erreur Les erreurs qui coûtent des points
 1. Confondre **cause** (intérêt), **doctrine** (argument) et **méthode** (moyen).
-2. Citer Ferry sans dire **1883** ni « mission civilisatrice ».
+2. Citer Ferry sans dire **1885** ni « mission civilisatrice ».
 3. Lire le tableau sans **calculer** (× 4,7).
 4. Omettre les **résistances** : elles font partie du programme.
 :::

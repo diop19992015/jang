@@ -46,3 +46,135 @@ Quelle est la devise des Lumières, reprise par Kant ?
 - [ ] « Je pense, donc je suis »
 
 > ***Sapere aude*** (« Ose penser par toi-même ») résume l’esprit des Lumières : la **raison** et le **doute** contre les préjugés. « Écrasez l’infâme » est la devise de Voltaire contre l’intolérance, « plaire et instruire » est la devise classique du XVIIᵉ siècle.
+
+## Question
+
+Entre quelles dates situe-t-on généralement le siècle des Lumières en France ?
+
+- [ ] 1515-1600
+- [x] 1715-1789
+- [ ] 1830-1870
+- [ ] 1914-1945
+
+> De la mort de Louis XIV à la Révolution française.
+
+## Question
+
+Qui dirige l'*Encyclopédie* ?
+
+- [ ] Voltaire et Rousseau
+- [x] Diderot et d'Alembert
+- [ ] Montesquieu et Molière
+- [ ] Hugo et Balzac
+
+> Elle rassemble les savoirs de l'époque pour combattre l'ignorance.
+
+## Question
+
+Quelle doctrine le précepteur Pangloss défend-il dans *Candide* ?
+
+- [ ] Le pessimisme absolu
+- [x] L'optimisme : « tout est au mieux » dans le meilleur des mondes possibles
+- [ ] Le fatalisme oriental
+- [ ] La révolution
+
+> Voltaire ridiculise cette philosophie en accumulant les catastrophes.
+
+## Question
+
+Quel conte philosophique de Voltaire a pour héros un sage babylonien ?
+
+- [ ] *Candide*
+- [x] *Zadig*
+- [ ] *Micromégas*
+- [ ] *L'Ingénu*
+
+> Zadig affronte l'injustice et les caprices de la fortune.
+
+## Question
+
+Que dénonce Voltaire dans l'épisode du nègre de Surinam (*Candide*) ?
+
+- [ ] La guerre de Sept Ans
+- [x] L'esclavage et la cruauté des colons
+- [ ] Le théâtre classique
+- [ ] La religion musulmane
+
+> L'esclave mutilé dit : « C'est à ce prix que vous mangez du sucre en Europe. »
+
+## Question
+
+Quel procédé Montesquieu emploie-t-il dans « De l'esclavage des nègres » (*L'Esprit des lois*) ?
+
+- [ ] Le lyrisme amoureux
+- [x] L'ironie : il feint de défendre l'esclavage avec des arguments absurdes
+- [ ] Le récit fantastique
+- [ ] La description objective
+
+> L'absurdité des arguments condamne l'esclavage.
+
+## Question
+
+Quel ouvrage de Rousseau (1762) porte sur l'éducation d'un enfant ?
+
+- [ ] *Du contrat social*
+- [x] *Émile ou De l'éducation*
+- [ ] *Les Confessions*
+- [ ] *Candide*
+
+> Rousseau veut une éducation proche de la nature.
+
+## Question
+
+Quelle affaire judiciaire pousse Voltaire à écrire le *Traité sur la tolérance* (1763) ?
+
+- [ ] L'affaire Dreyfus
+- [x] L'affaire Calas
+- [ ] Le procès de Louis XVI
+- [ ] L'affaire du collier
+
+> Jean Calas, protestant, avait été exécuté injustement.
+
+## Question
+
+Quel roman de Diderot met en scène un valet et son maître qui dialoguent en voyageant ?
+
+- [ ] *La Religieuse*
+- [x] *Jacques le fataliste*
+- [ ] *Zadig*
+- [ ] *Les Lettres persanes*
+
+> Le roman joue avec le lecteur et interroge la liberté.
+
+## Question
+
+Quel grand événement les idées des Lumières contribuent-elles à préparer ?
+
+- [ ] La Renaissance
+- [x] La Révolution française de 1789
+- [ ] Les croisades
+- [ ] La Première Guerre mondiale
+
+> La Déclaration des droits de l'homme reprend leurs principes.
+
+## Question
+
+Quelle formule résume le combat de Voltaire contre le fanatisme ?
+
+- [ ] « Fais ce que voudras »
+- [x] « Écrasez l'infâme »
+- [ ] « Que sais-je ? »
+- [ ] « Plaire et instruire »
+
+> L'« infâme » désigne l'intolérance et la superstition.
+
+## Question
+
+Quelle est la forme des *Liaisons dangereuses* de Laclos (1782) ?
+
+- [ ] Une pièce de théâtre
+- [x] Un roman épistolaire
+- [ ] Un conte philosophique
+- [ ] Un recueil de fables
+
+> L'histoire se lit à travers les lettres des personnages.

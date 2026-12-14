@@ -9,7 +9,7 @@
 | *no matter what* | quoi que, peu importe quoi | *No matter what you do, do it well.* |
 | *no matter who* | qui que ce soit | *No matter who enters, knock first.* |
 | *no matter where* | où que, peu importe où | *No matter where you are, call me.* |
-| *no matter when* | quand que, peu importe quand | *No matter when you start, finish today.* |
+| *no matter when* | peu importe quand, à quelque moment que | *No matter when you start, finish today.* |
 | *no matter how* | comment que, quel que | *No matter how fast you run, be careful.* |
 | *no matter which* | quel que, lequel que | *No matter which class you join, work hard.* |
 
@@ -25,7 +25,7 @@ Remplace *no matter* par **peu importe** : si la phrase a du sens, la structure 
 | *what* | **whatever** | quoi que, tout ce que | *Whatever happens, stay calm.* |
 | *who* | **whoever** | qui que ce soit | *Whoever wins, shake his hand.* |
 | *where* | **wherever** | où que, partout où | *Wherever you go, remember home.* |
-| *when* | **whenever** | chaque fois que, quand que | *Whenever you need help, ask me.* |
+| *when* | **whenever** | chaque fois que, à quelque moment que | *Whenever you need help, ask me.* |
 | *how* | **however** | quel que…, cependant | *However difficult it is, try.* |
 | *which* | **whichever** | quel que, n’importe lequel | *Whichever seat you take, be quiet.* |
 

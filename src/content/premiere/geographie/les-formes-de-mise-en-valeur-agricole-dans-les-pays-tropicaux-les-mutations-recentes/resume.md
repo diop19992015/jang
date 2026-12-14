@@ -22,14 +22,14 @@ Techniques modernes diffusées depuis les années 1960 : **semences améliorées
 | --- | --- | --- |
 | Eau | pluies | **irrigation** |
 | Semences | locales | **améliorées** |
-| Travail | daba, talités | **tracteur** |
+| Travail | daba, santaane | **tracteur** |
 | Vente | marché villageois | **coopératives, export** |
 | Information | aînés | **téléphone mobile** |
 
 :::
 
 :::formule Repères Sénégal
-Irrigation **> 20 000 ha** · **Richard-Toll** (riz, canne à sucre) · **Niayes** (tomate, oignon, piment pour Dakar) · bas-fonds de **Casamance** · **PAF** (sécurisation foncière) · **CNIAA** (arachide, 2014) · actifs agricoles ≈ **30 %**.
+Irrigation **> 20 000 ha** · **Richard-Toll** (riz, canne à sucre) · **Niayes** (tomate, oignon, piment pour Dakar) · bas-fonds de **Casamance** · **PROCASEF** (sécurisation foncière, 2021) · **CNIA** (interprofession arachide, 1992) · actifs agricoles ≈ **30 %**.
 
 :::
 
@@ -46,7 +46,7 @@ Irrigation **> 20 000 ha** · **Richard-Toll** (riz, canne à sucre) · **Niayes
 1. Confondre **révolution verte** et **agriculture biologique**.
 2. Citer l’irrigation **sans exemple** (Richard-Toll, Niayes).
 3. Présenter la modernisation **sans limites** (coût, dette, eau).
-4. Oublier les **mutations sociales** (coopératives, PAF, mobile).
+4. Oublier les **mutations sociales** (coopératives, foncier, mobile).
 5. Répondre sans **chiffre** (rendements, hectares).
 :::
 

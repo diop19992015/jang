@@ -46,3 +46,135 @@ Quel est le rôle du fil de terre et de l’interrupteur différentiel ?
 - [ ] Empêcher les lampes de griller par surcharge
 
 > Si un conducteur actif touche la masse métallique d’un appareil, la **mise à la terre** évacue le courant au sol et fait sauter le disjoncteur. L’**interrupteur différentiel** compare le courant d’aller et de retour : toute différence (fuite, passage par le corps humain) déclenche la coupure — protections complémentaires contre l’électrocution.
+
+## Question
+
+Quel est le rôle du générateur dans un circuit ?
+
+- [ ] Consommer l'énergie électrique.
+- [x] Fournir l'énergie électrique au circuit.
+- [ ] Ouvrir le circuit.
+- [ ] Mesurer l'intensité.
+
+> Pile, batterie, panneau solaire ou prise du secteur sont des générateurs.
+
+## Question
+
+Lequel de ces dipôles est un récepteur ?
+
+- [ ] Une pile
+- [ ] Une batterie qui alimente un circuit
+- [x] Une lampe
+- [ ] Un panneau solaire
+
+> Le récepteur convertit l'énergie électrique en une autre forme (lumière, chaleur, mouvement).
+
+## Question
+
+Qu'est-ce qu'un court-circuit ?
+
+- [ ] Un circuit très court.
+- [x] Une liaison directe entre les bornes d'un dipôle par un fil sans résistance.
+- [ ] Un circuit ouvert.
+- [ ] Un circuit en série.
+
+> Le courant passe par le fil et non par le dipôle ; si c'est le générateur, l'intensité devient très grande.
+
+## Question
+
+Dans un circuit en série, la tension du générateur :
+
+- [ ] est la même aux bornes de chaque lampe
+- [x] se partage entre les différents récepteurs
+- [ ] s'ajoute à celle des lampes
+- [ ] est nulle
+
+> Loi d'additivité des tensions : $U = U_1 + U_2$.
+
+## Question
+
+Deux lampes sont en dérivation sur une pile de $4{,}5\ \mathrm{V}$. Quelle tension règne aux bornes de chaque lampe ?
+
+- [ ] $2{,}25\ \mathrm{V}$
+- [x] $4{,}5\ \mathrm{V}$
+- [ ] $9\ \mathrm{V}$
+- [ ] $0\ \mathrm{V}$
+
+> En dérivation, toutes les branches ont la même tension.
+
+## Question
+
+Quel organe protège une installation contre les surintensités ?
+
+- [ ] L'interrupteur différentiel
+- [x] Le fusible ou le disjoncteur
+- [ ] La prise de terre
+- [ ] La lampe
+
+> Il coupe le circuit si l'intensité dépasse une valeur dangereuse.
+
+## Question
+
+Quel est le rôle de l'interrupteur dans un circuit ?
+
+- [ ] Augmenter la tension.
+- [x] Ouvrir ou fermer le circuit pour arrêter ou permettre le passage du courant.
+- [ ] Mesurer le courant.
+- [ ] Produire de l'énergie.
+
+> Interrupteur ouvert : circuit ouvert, pas de courant.
+
+## Question
+
+On ajoute une lampe en série dans un circuit. Comment évolue l'éclat des lampes ?
+
+- [ ] Il augmente.
+- [x] Il diminue.
+- [ ] Il ne change pas.
+- [ ] Les lampes s'éteignent toujours.
+
+> La tension se partage entre plus de récepteurs et l'intensité diminue.
+
+## Question
+
+On ajoute une lampe identique en dérivation. Que devient l'éclat de la première lampe ?
+
+- [x] Il reste le même.
+- [ ] Il diminue fortement.
+- [ ] Il double.
+- [ ] La lampe s'éteint.
+
+> Chaque branche reçoit la même tension ; c'est le générateur qui débite davantage.
+
+## Question
+
+Pourquoi relie-t-on la carcasse métallique d'un réfrigérateur à la terre ?
+
+- [ ] Pour qu'il refroidisse mieux.
+- [x] Pour qu'en cas de défaut, le courant de fuite passe par la terre et non par l'utilisateur.
+- [ ] Pour augmenter sa consommation.
+- [ ] Pour éviter le bruit.
+
+> Associée à un différentiel, la prise de terre protège contre l'électrocution.
+
+## Question
+
+Quel est le symbole normalisé d'un générateur de tension continue (pile) ?
+
+- [ ] Un cercle avec une croix
+- [x] Deux traits parallèles de longueurs différentes (le plus long pour la borne $+$)
+- [ ] Un rectangle
+- [ ] Un triangle avec une barre
+
+> Le cercle avec une croix représente une lampe ; le rectangle, un résistor ; le triangle avec une barre, une diode.
+
+## Question
+
+Dans un circuit, le courant se partage puis se rejoint. De quel type de montage s'agit-il ?
+
+- [ ] En série
+- [x] En dérivation
+- [ ] En court-circuit
+- [ ] En circuit ouvert
+
+> Les points où le courant se partage ou se rejoint sont des nœuds.

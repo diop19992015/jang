@@ -82,7 +82,7 @@ Descartes doute de tout (les sens trompent, le monde peut être un rêve) mais i
 :::
 
 :::piege Le piège de la généralisation
-Dire « l’homme est… » sans **préciser** de quel homme on parle (l’homme en général, l’homme africain, l’homme contemporain) est une faute : la pensée de Senghor (« l’homme noir est un homme de participation ») ou de Cabral (« la culture est le fondement de la liberté ») oblige à **situer** l’universalité.
+Dire « l’homme est… » sans **préciser** de quel homme on parle (l’homme en général, l’homme africain, l’homme contemporain) est une faute : la pensée de Senghor (« l’homme noir est un homme de participation ») ou de Cabral (« la libération nationale est nécessairement un acte de culture ») oblige à **situer** l’universalité.
 :::
 
 ## L’interrogation axiologique

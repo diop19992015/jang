@@ -29,7 +29,7 @@ source: https://samacours.com/programmes/premiere/geographie
 :::
 
 :::formule Formes d’entraide au Sénégal
-**Talité** (travail collectif contre repas) · **gagnage** (service rendu en échange d’un futur service) · **travail familial**.
+**Santaane** (travail collectif contre repas) · **entraide réciproque** (service rendu en échange d’un futur service) · **travail familial**.
 
 :::
 
@@ -44,14 +44,14 @@ Cultures vivrières : **mil, sorgho, riz, maïs, niébé** · zone arachidière 
 2. **Décrire le système** : outils, main-d’œuvre, technique (jachère, bas-fonds…).
 3. **Donner le milieu** : pluviométrie, sol, relief.
 4. **Expliquer les limites** : productivité, sol appauvri, climat, marché.
-5. **Relier au Sénégal** : mil de Thiès, riz de Casamance, talités.
+5. **Relier au Sénégal** : mil de Thiès, riz de Casamance, santaane.
 6. **Conclure** : système adapté mais insuffisant → d’où les mutations récentes.
 
 :::erreur Les erreurs qui coûtent des points
 1. Dire que l’agriculture traditionnelle est « au stade primitif » : utilise **vivrière** et **adaptée au milieu**.
 2. Décrire sans **ni produit, ni outil, ni milieu**.
 3. Confondre **jachère** (parcelle au repos) et **brûlis** (destruction de la végétation).
-4. Oublier les **formes d’entraide** (talités, gagnage).
+4. Oublier les **formes d’entraide** (santaane, entraide réciproque).
 5. Aucun chiffre : cite les rendements (mil ≈ 400-800 kg/ha) et la part des actifs agricoles (≈ 30 %).
 :::
 
@@ -63,5 +63,5 @@ Cultures vivrières : **mil, sorgho, riz, maïs, niébé** · zone arachidière 
 - **Brûlis** : destruction de la végétation par le feu pour fertiliser le sol.
 - **Bas-fond** : terrain humide, inondable, propice au riz.
 - **Transhumance** : déplacement saisonnier des troupeaux.
-- **Talité / gagnage** : formes d’entraide villageoise.
+- **Santaane / entraide réciproque** : formes d’entraide villageoise.
 - **Rendement** : production récoltée par unité de surface (kg/ha).

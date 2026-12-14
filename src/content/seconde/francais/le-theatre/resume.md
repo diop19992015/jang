@@ -31,7 +31,7 @@ objectifs:
 :::formule Les trois genres
 | Genre | Personnages | Conflit | Fin |
 | --- | --- | --- | --- |
-| **Tragédie** | rois, princes | devoir impossible, destin | mort sur scène, plainte |
+| **Tragédie** | rois, princes | devoir impossible, destin | mort racontée, plainte |
 | **Comédie** | bourgeois, valets | défauts et travers | rire, mariage, réconciliation |
 | **Drame** | homme ordinaire | l’homme contre la société | tension, fin souvent sombre |
 :::

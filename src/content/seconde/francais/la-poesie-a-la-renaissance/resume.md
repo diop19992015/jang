@@ -15,7 +15,7 @@ objectifs:
 :::formule Deux groupes, deux tons
 | Groupe | Période | Ton | Repères |
 | --- | --- | --- | --- |
-| **Marot / école lyonnaise** | 1530-1545 | élégance, légèreté, humour | Marot, Sève, Tyard, Magny, **Louise Labé** |
+| **Marot / école lyonnaise** | 1530-1545 | élégance, légèreté, humour | Marot, Scève, Tyard, Magny, **Louise Labé** |
 | **La Pléiade** | 1549-1560 | ampleur, savoir, émotion | **Du Bellay**, **Ronsard** |
 :::
 
@@ -32,7 +32,7 @@ objectifs:
 | **Sonnet** | 14 vers (2 quatrains + 2 tercets) | amour, louange (Ronsard, Labé) |
 | **Ode** | strophes, chant d’élévation | louange, célébration (Ronsard) |
 | **Blason** | louange d’une partie du corps | jeu galant (Marot) |
-| **Contre-blason** | moquerie de la même partie | satire (Théophile) |
+| **Contre-blason** | moquerie de la même partie | satire (Marot, *Le Blason du laid tétin*) |
 | **Épigramme** | vers bref, pointe d’esprit | Marot |
 :::
 
@@ -40,7 +40,7 @@ objectifs:
 - **Marot** (1496-1544) : valet de chambre de François Iᵉʳ, élégant, humoriste, traducteur des psaumes.
 - **Louise Labé** : sonnets d’amour passionné, à Lyon.
 - **Du Bellay** : le théoricien (*Défense*), puis *Les Regrets* (mélancolie de Rome).
-- **Ronsard** : l’ampleur de l’ode, la musique du sonnet, la *carpe diem*.
+- **Ronsard** : l’ampleur de l’ode, la musique du sonnet, le *carpe diem*.
 :::
 
 ## Méthode express
@@ -63,7 +63,7 @@ objectifs:
 ## Vocabulaire
 
 - **Renaissance** : renouveau des lettres du XVIᵉ siècle (1450-1600).
-- **École lyonnaise** : poètes de Lyon autour de Maurice Sève ; élégance et confidence.
+- **École lyonnaise** : poètes de Lyon autour de Maurice Scève ; élégance et confidence.
 - **Pléiade** : groupe de sept poètes (Du Bellay, Ronsard) et son manifeste.
 - **Blason** : poème louant une partie du corps ; **contre-blason**, sa parodie.
 - **Ode** : chant lyrique d’élévation, souvent d’inspiration antique.

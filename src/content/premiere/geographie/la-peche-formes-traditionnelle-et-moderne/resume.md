@@ -27,7 +27,7 @@ Débarquements **≈ 400 000-500 000 t/an** · poisson = **65-70 % des protéine
 | Problème | Réponse |
 | --- | --- |
 | Surexploitation | quotas, contrôle |
-| Pêche illicite | patrols, conventions |
+| Pêche illicite | patrouilles, conventions |
 | Carburant cher | coopératives, mutualisation |
 | Milieux dégradés | protection des mangroves |
 | Produits bruts | usines de fumage, séchage, boîtes |

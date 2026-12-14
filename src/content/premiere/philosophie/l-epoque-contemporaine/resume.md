@@ -22,7 +22,7 @@ source: https://samacours.com/programmes/premiere/philosophie
 | --- | --- |
 | **Hegel** | l’histoire est le progrès de la conscience de la liberté |
 | **Marx** | la base matérielle détermine les idées (superstructure, idéologie, lutte des classes) |
-| **Kierkegaard** | l’existence précède l’essence ; la foi est un saut face à l’angoisse |
+| **Kierkegaard** | l’existence singulière prime sur le système ; la foi est un saut face à l’angoisse |
 | **Nietzsche** | « Dieu est mort » : perte des valeurs (nihilisme), volonté de puissance |
 | **Freud** | l’**inconscient** gouverne la conscience : « le moi n’est pas maître chez lui » |
 :::
@@ -55,7 +55,7 @@ Les idées de la classe dominante paraissent **universelles** alors qu’elles s
 | Penseur | Pays | Thèse | Formule |
 | --- | --- | --- | --- |
 | **Senghor** | Sénégal | la négritude : l’**émotion** est une voie du réel autant que la raison ; l’universel enrichi des différences | « l’émotion est nègre, comme la raison hellène » |
-| **Cabral** | Guinée-Bissau | la **culture** fonde le peuple et la liberté : nier sa culture, c’est se suicider | retour aux sources, pouvoir au peuple |
+| **Cabral** | Guinée-Bissau | la libération nationale est « un acte de culture » | retour aux sources |
 | **Mbiti** | Kenya | le temps africain : un **présent collectif** dense (*sasa*), un passé (*zamani*) toujours là, un futur court | *sasa* / *zamani* |
 :::
 
@@ -90,7 +90,7 @@ Les idées de la classe dominante paraissent **universelles** alors qu’elles s
 - **Base / superstructure** : conditions matérielles / idées, droit, État (Marx).
 - **Inconscient** : vie psychique hors de la conscience (Freud).
 - **Nihilisme** : perte de toute valeur (Nietzsche).
-- **Existentialisme** : l’existence précède l’essence (Kierkegaard, Sartre).
+- **Existentialisme** : l’existence précède l’essence (Sartre), dans la lignée de Kierkegaard.
 - **Dasein** : l’homme comme « être-là », être qui se questionne (Heidegger).
 - **Absurde** : divorce entre l’homme et le monde, le silence de l’univers (Camus).
 - **Phénoménologie** : description des phénomènes tels qu’ils apparaissent (Husserl).

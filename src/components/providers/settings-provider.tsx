@@ -11,6 +11,7 @@ import {
 } from "react";
 
 import { STORAGE_KEYS, readStorage, writeStorage } from "@/lib/storage";
+import { echelleTexte } from "@/lib/taille-texte";
 import type { Settings } from "@/lib/types";
 
 /** Identité visuelle en vigueur. L'ancien thème sombre était enregistré sur
@@ -70,10 +71,7 @@ function applySettings(settings: Settings, lite: boolean) {
   root.dataset.theme = theme;
   root.dataset.lite = lite ? "true" : "false";
   root.dataset.animations = settings.animations === "reduites" ? "reduites" : "auto";
-  root.style.setProperty(
-    "--font-scale",
-    settings.tailleTexte === "petit" ? "0.94" : settings.tailleTexte === "grand" ? "1.1" : "1",
-  );
+  root.style.setProperty("--font-scale", String(echelleTexte(settings.tailleTexte)));
 
   const themeColor = theme === "clair" ? "#fbfaf4" : "#17231f";
   document

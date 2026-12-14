@@ -33,7 +33,7 @@ Concentration de **population nombreuse**, d’**activités non agricoles** et d
 :::
 
 :::formule Repères
-Population urbaine du Sénégal ≈ **49 %** · **55 communes** environ · Dakar ≈ **1/5 de la population** · ville = **centralité** sur un arrière-pays.
+Population urbaine du Sénégal ≈ **49 %** · Dakar ≈ **1/5 de la population** · ville = **centralité** sur un arrière-pays.
 
 :::
 

@@ -18,13 +18,13 @@ objectifs:
 | PIB | environ 3 000 milliards $ | environ 4 600 milliards $ |
 | PIB/habitant | environ 44 000 $ | environ 55 000 $ |
 | Exportations | environ 800 milliards $ | environ 1 600 milliards $ |
-| Solde commercial | déficit | excédent (1er mondial) |
+| Solde commercial | déficit | excédent (parmi les premiers mondiaux) |
 :::
 
 :::formule Deux modèles économiques
 | | France | Allemagne |
 | --- | --- | --- |
-| Modèle | capitalisme de l’État, dirigisme | économie sociale de marché |
+| Modèle | capitalisme d’État, dirigisme | économie sociale de marché |
 | État | fort (grandes entreprises nationales) | régulateur, concurrence libre |
 | Industries | luxe (LVMH), aéronautique (Airbus), pharmaceutique, nucléaire | automobile (VW, BMW), machines-outils, chimie |
 | Marché du travail | 35 h, protection forte | négociation par branche |
@@ -36,17 +36,17 @@ objectifs:
 - **Part du PIB de l’UE** : France ≈ 17 %, Allemagne ≈ 25 % → ensemble **plus de 40 %**.
 - **1er contributeur net** au budget : l’Allemagne ; la France est 2e.
 - **Couple moteur** : toutes les grandes décisions (euro, Maastricht, Lisbonne) se négocient d’abord Paris-Berlin.
-- France : membre fondateur (1957), Allemagne : membre fondateur (1951 et 1957).
+- France et Allemagne (RFA) : membres fondateurs de la CECA (1951) et de la CEE (1957).
 :::
 
 :::formule Le poids dans le monde
 | | France | Allemagne |
 | --- | --- | --- |
-| Commerce | 5e exportateur mondial | 3e exportateur mondial |
+| Commerce | parmi les 10 premiers exportateurs mondiaux | 3e exportateur mondial |
 | Diplomatie | membre permanent du Conseil de sécurité (veto) | puissance économique et normative |
 | Armée | 1re puissance militaire européenne | puissance civile, OTAN |
 | Culture | francophonie, 1er pays touristique | Goethe-Institut, leadership UE |
-| Aide au développement | 1er % du RNB | plus gros montant en Europe |
+| Aide au développement | parmi les 5 premiers donateurs mondiaux | 2e donateur mondial, 1er en Europe |
 :::
 
 :::formule Leurs échanges mutuels
@@ -63,7 +63,7 @@ Ils sont **premiers partenaires commerciaux** l’un de l’autre : chaînes de 
 
 :::erreur Les erreurs qui coûtent des points
 1. Comparer des **PIB totaux sans normaliser** (tenir compte de la population).
-2. Dire « la France n’exporte pas » : elle est 5e exportateur mondiale, mais avec des **services et du haut de gamme**.
+2. Dire « la France n’exporte pas » : elle figure parmi les 10 premiers exportateurs mondiaux, mais avec des **services et du haut de gamme**.
 3. Confondre **solde commercial** (exportations − importations) et **PIB**.
 4. Oublier la **dimension politique** : veto français à l’ONU, premier contributeur allemand au budget de l’UE.
 :::

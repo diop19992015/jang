@@ -66,7 +66,7 @@ Dire que la traite arabe a « commencé » avec la traite atlantique : elle est 
 :::
 
 :::remarque Les acteurs de la traite
-Les **marchands arabes et swahilies**, les **sultans des cités côtières** et les **commerçants indiens** participent au commerce. Les **marchands africains** des terres intérieures fournissent les captifs : la traite s’appuie donc aussi sur des **royaumes africains** et des capturations internes, souvent liées aux guerres.
+Les **marchands arabes et swahilies**, les **sultans des cités côtières** et les **commerçants indiens** participent au commerce. Les **marchands africains** des terres intérieures fournissent les captifs : la traite s’appuie donc aussi sur des **royaumes africains** et des captures internes, souvent liées aux guerres.
 
 :::
 
@@ -81,14 +81,14 @@ Ne présente pas le monde musulman comme un bloc uni : les circuits, les acteurs
 | Domaine | Conséquences |
 | --- | --- |
 | **Démographie** | Dépeuplement des régions côtières et des terres intérieures ; disparité d’hommes |
-| **Politique** | Montée de royaumes négriers, guerres de capturation, instabilité |
+| **Politique** | Montée de royaumes négriers, guerres de capture, instabilité |
 | **Économique** | Enrichissement des cités swahilies et des ports arabes, traite d’échanges (tissus, armes, perles) |
 | **Social** | Esclavage intégré à la société musulmane, esclaves employés dans l’armée et l’administration |
 | **Asie** | Essor des ports (Zanzibar, Mascate, Aden), implantation de communautés africaines en Asie |
 :::
 
 :::exemple Les eunuques et les soldats
-En Asie et au Maghreb, des captifs africains deviennent **soldats d’élite** (les Mamelouks en Égypte) ou **eunuques** : l’esclavage oriental n’est pas seulement agricole, il est aussi **militaire et domestique**.
+En Asie et au Maghreb, des captifs africains deviennent **soldats** (comme la garde noire des sultans du Maroc) ou **eunuques** : l’esclavage oriental n’est pas seulement agricole, il est aussi **militaire et domestique**.
 
 :::
 
@@ -152,6 +152,6 @@ Ne confonds pas **importance** et **volume** : la traite arabe est plus *ancienn
 - La traite arabe part du **VIIe siècle**, avec l’expansion de l’islam : elle est **plus ancienne** que la traite atlantique.
 - Trois routes : **Sahara** (Maghreb, Égypte), **mer Rouge**, **océan Indien** (côte swahilie → Arabie, Inde, Perse).
 - Acteurs : marchands arabes, swahilies et indiens, mais aussi **royaumes africains** fournisseurs de captifs.
-- Conséquences : dépeuplement, guerres de capturation, enrichissement des cités portuaires, essor de Zanzibar.
-- En **Asie**, les captifs deviennent soldats (Mamelouks), eunuques ou esclaves domestiques.
+- Conséquences : dépeuplement, guerres de capture, enrichissement des cités portuaires, essor de Zanzibar.
+- En **Asie**, les captifs deviennent soldats (garde noire des sultans), eunuques ou esclaves domestiques.
 - À maîtriser : le **tableau comparatif** avec la traite atlantique (dates, routes, volumes, mortalité).

@@ -46,3 +46,135 @@ Quel procédé industriel repose sur l’électrolyse ?
 - [ ] Le fours à arc, qui fondent les minerais sans courant électrique
 
 > L’électrolyse du chlorure de sodium aqueux libère $\mathrm{Cl_2}$ à l’anode, $\mathrm{H_2}$ à la cathode et forme $\mathrm{NaOH}$ : c’est le procédé **chlore-soude**, qui fournit le chlore du traitement de l’eau et la soude. Les autres procédés cités ne sont pas des électrolyses (la distillation est une séparation physique, la synthèse de l’ammoniac une réaction catalytique).
+
+## Question
+
+Quelle conversion d'énergie réalise une électrolyse ?
+
+- [ ] Énergie chimique → énergie électrique
+- [x] Énergie électrique → énergie chimique
+- [ ] Énergie thermique → énergie électrique
+- [ ] Énergie lumineuse → énergie chimique
+
+> La pile fait l'inverse : elle transforme l'énergie chimique en énergie électrique.
+
+## Question
+
+Quelle réaction a lieu à l'anode d'un électrolyseur ?
+
+- [ ] Une réduction, au pôle −
+- [x] Une oxydation, au pôle +
+- [ ] Une réduction, au pôle +
+- [ ] Aucune
+
+> L'anode est reliée à la borne + du générateur.
+
+## Question
+
+Une réaction d'électrolyse est-elle spontanée ?
+
+- [ ] Oui, toujours
+- [x] Non, elle est imposée par le générateur
+- [ ] Oui, si la solution est chaude
+- [ ] Seulement en milieu acide
+
+> Sans générateur, la réaction s'arrête.
+
+## Question
+
+Un courant de $3{,}0\ \mathrm{A}$ circule pendant $20\ \mathrm{min}$. Quelle quantité d'électricité a traversé l'électrolyseur ?
+
+- [ ] $60\ \mathrm{C}$
+- [x] $3\,600\ \mathrm{C}$
+- [ ] $1\,200\ \mathrm{C}$
+- [ ] $36\ \mathrm{C}$
+
+> $Q = I \times t = 3{,}0 \times 1\,200\ \mathrm{s}$.
+
+## Question
+
+À quelle quantité de matière d'électrons correspond $Q = 9\,650\ \mathrm{C}$ ?
+
+- [ ] $1\ \mathrm{mol}$
+- [x] $0{,}10\ \mathrm{mol}$
+- [ ] $0{,}010\ \mathrm{mol}$
+- [ ] $10\ \mathrm{mol}$
+
+> $n(e^-) = Q/F = 9\,650 / 96\,500$.
+
+## Question
+
+Que vaut la constante de Faraday ?
+
+- [ ] $6{,}02 \times 10^{23}\ \mathrm{C \cdot mol^{-1}}$
+- [x] $96\,500\ \mathrm{C \cdot mol^{-1}}$
+- [ ] $1{,}6 \times 10^{-19}\ \mathrm{C}$
+- [ ] $9{,}8\ \mathrm{C \cdot mol^{-1}}$
+
+> C'est la charge d'une mole d'électrons.
+
+## Question
+
+On électrolyse une solution de nitrate d'argent avec $I = 1{,}0\ \mathrm{A}$ pendant $965\ \mathrm{s}$ ($M(\mathrm{Ag}) = 108\ \mathrm{g \cdot mol^{-1}}$). Quelle masse d'argent se dépose ?
+
+- [ ] $0{,}54\ \mathrm{g}$
+- [x] $1{,}08\ \mathrm{g}$
+- [ ] $10{,}8\ \mathrm{g}$
+- [ ] $2{,}16\ \mathrm{g}$
+
+> $n(e^-) = 965 / 96\,500 = 0{,}010\ \mathrm{mol}$ ; $\mathrm{Ag^+ + e^- \rightarrow Ag}$ donc $n(\mathrm{Ag}) = 0{,}010\ \mathrm{mol}$.
+
+## Question
+
+$0{,}20\ \mathrm{mol}$ d'électrons ont circulé lors d'un dépôt de zinc ($\mathrm{Zn^{2+} + 2\,e^- \rightarrow Zn}$, $M = 65\ \mathrm{g \cdot mol^{-1}}$). Quelle masse de zinc s'est déposée ?
+
+- [ ] $13\ \mathrm{g}$
+- [x] $6{,}5\ \mathrm{g}$
+- [ ] $3{,}25\ \mathrm{g}$
+- [ ] $0{,}2\ \mathrm{g}$
+
+> $n(\mathrm{Zn}) = 0{,}20 / 2 = 0{,}10\ \mathrm{mol}$, donc $m = 0{,}10 \times 65$.
+
+## Question
+
+Une solution contient des ions $\mathrm{Ag^+}$ et $\mathrm{Cu^{2+}}$. Lequel est réduit en premier à la cathode ?
+
+- [x] $\mathrm{Ag^+}$
+- [ ] $\mathrm{Cu^{2+}}$
+- [ ] Les deux en même temps
+- [ ] Aucun
+
+> L'ion le plus oxydant est réduit en premier.
+
+## Question
+
+Lors de l'électrolyse d'une solution de sulfate de sodium avec des électrodes inertes, quelle espèce s'oxyde à l'anode ?
+
+- [ ] L'ion sulfate $\mathrm{SO_4^{2-}}$
+- [x] L'eau, avec dégagement de dioxygène
+- [ ] L'ion sodium $\mathrm{Na^+}$
+- [ ] Le platine de l'électrode
+
+> Les ions sulfate et nitrate ne s'oxydent pas dans ces conditions.
+
+## Question
+
+Quel gaz se dégage à la cathode lors de l'électrolyse de l'eau acidifiée ?
+
+- [ ] Le dioxygène
+- [x] Le dihydrogène
+- [ ] Le dichlore
+- [ ] Le dioxyde de carbone
+
+> $\mathrm{2\,H^+ + 2\,e^- \rightarrow H_2}$.
+
+## Question
+
+Quelle formule donne directement la masse déposée à la cathode ?
+
+- [ ] $m = \dfrac{z F}{M I t}$
+- [x] $m = \dfrac{M I t}{z F}$
+- [ ] $m = M I t z F$
+- [ ] $m = \dfrac{I t}{M}$
+
+> On combine $Q = It$, $n = Q/(zF)$ et $m = nM$.

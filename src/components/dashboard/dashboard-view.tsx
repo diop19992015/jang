@@ -4,16 +4,20 @@ import Link from "next/link";
 import {
   ArrowRight,
   BookOpen,
-  CalendarDays,
+  Check,
   ChevronRight,
+  Clock,
   Flame,
   NotebookPen,
+  Plus,
   Sparkles,
+  Sun,
   Target,
   TrendingUp,
 } from "lucide-react";
 import { useMemo } from "react";
 
+import { EleveFete, Etoile, FilleOrdinateur, GarconLivre } from "@/components/dashboard/etudiants";
 import { SerieAPreciser, SerieBac } from "@/components/dashboard/serie-bac";
 import { Counter } from "@/components/effects/reveal";
 import { useContent } from "@/components/providers/content-provider";
@@ -23,8 +27,6 @@ import { useProfile } from "@/components/providers/profile-provider";
 import { useProgress } from "@/components/providers/progress-provider";
 import { useUi } from "@/components/providers/ui-provider";
 import { GlassCard } from "@/components/ui/glass-card";
-import { ButtonLink } from "@/components/ui/button";
-import { Badge, EmptyState, ProgressBar, Ring, Stat } from "@/components/ui/primitives";
 import { fr } from "@/lib/i18n/fr";
 import { chapitreHref, matiereHref } from "@/lib/routes";
 import { MATIERES_META, ORDRE_MATIERES, matiereAccent } from "@/lib/subjects";
@@ -33,20 +35,15 @@ import { cn, daysUntil, formatRelative, truncate } from "@/lib/utils";
 
 export function DashboardView() {
   const { profile } = useProfile();
-  const { pret, chapitresProfil, chapitres, exercicesPourProfil } = useContent();
+  const { pret, chapitresProfil } = useContent();
   const { progress, streak, week, mastery, setStatut } = useProgress();
-  const { notes, setActiveId } = useNotes();
+  const { notes, createNote, setActiveId } = useNotes();
   const { setNotesOpen, setAiOpen } = useUi();
 
   const chapitresDuProfil = useMemo(
     () => (profile ? chapitresProfil(profile) : []),
     [profile, chapitresProfil],
   );
-  const exercices = useMemo(
-    () => (profile ? exercicesPourProfil(profile) : []),
-    [profile, exercicesPourProfil],
-  );
-
   const restants = profile ? daysUntil(profile.dateExamen) : null;
   const global = mastery(chapitresDuProfil);
 
@@ -81,242 +78,264 @@ export function DashboardView() {
     };
   }).filter((item) => item.total > 0);
 
-  const matiereDuProchain = prochain ? chapitres.find((item) => item.id === prochain.id)?.matiere : null;
-
   if (!pret) return <ChargementContenu />;
-
   return (
     <div className="space-y-6">
       {/* En-tête */}
       <section className="flex flex-wrap items-start justify-between gap-4">
-        <div>
-          <p className="text-[0.7rem] font-semibold uppercase tracking-[0.18em] text-[var(--accent)]">
+        <div className="min-w-0">
+          <p className="text-[0.64rem] font-bold uppercase tracking-[0.22em] text-[var(--accent)]">
             {profile?.examen ?? "Révisions"} · {fr.niveaux[profile?.niveau ?? "terminale"]}
             {profile?.serie ? ` ${SERIE_LABELS[profile.serie]}` : ""}
           </p>
-          <h1 className="mt-1.5 font-display text-[clamp(1.6rem,1.2rem+1.8vw,2.3rem)] font-semibold leading-tight text-ink">
+          <h1 className="mt-1.5 font-display text-[clamp(1.8rem,1.3rem+2.2vw,2.6rem)] font-black leading-[1.05] text-ink">
             {fr.tableau.bonjour}
-            {profile?.prenom ? `, ${profile.prenom}` : ""} 👋
+            {profile?.prenom ? (
+              <>
+                , <span className="surligne">{profile.prenom}</span>
+              </>
+            ) : null}{" "}
+            <span aria-hidden="true">👋</span>
           </h1>
-          <p className="mt-1 max-w-xl text-[0.88rem] text-ink-muted">{fr.tableau.sousTitre}</p>
+          <p className="mt-2 max-w-xl text-[0.86rem] text-ink-muted">{fr.tableau.sousTitre}</p>
         </div>
-        <div className="flex flex-wrap gap-2">
-          <ButtonLink href="/cours" variant="ghost" size="sm">
-            <BookOpen size={14} aria-hidden="true" />
-            {fr.nav.cours}
-          </ButtonLink>
-          <ButtonLink href="/exercices" variant="ghost" size="sm">
-            {fr.nav.exercices}
-          </ButtonLink>
-        </div>
+
+        <Link
+          href="/reglages"
+          className="relative hidden h-12 w-12 shrink-0 place-items-center rounded-full border-[3px] border-[var(--ia-jaune)] bg-[var(--ia-violet)] font-display text-lg font-black text-[var(--ia-violet-ink)] shadow-[var(--shadow-md)] transition-transform hover:-translate-y-0.5 sm:grid"
+          aria-label="Mon profil et mes réglages"
+          title="Profil et réglages"
+        >
+          {(profile?.prenom || "É").slice(0, 1).toUpperCase()}
+          <span className="absolute -bottom-0.5 -right-0.5 h-3.5 w-3.5 rounded-full border-2 border-[var(--bg)] bg-[var(--ia-menthe)]" />
+        </Link>
       </section>
 
       {profile && <SerieAPreciser profile={profile} />}
 
-      <div className="grid grid-cols-1 gap-4 lg:grid-cols-[1.35fr_1fr]">
-        {/* Compte à rebours + progression */}
-        <GlassCard className="relative overflow-hidden p-5 sm:p-6">
-          <div className="pointer-events-none absolute -right-16 -top-16 h-48 w-48 rounded-full bg-[radial-gradient(closest-side,var(--accent-glow),transparent)] opacity-50 blur-2xl" />
-          <div className="relative flex flex-wrap items-start justify-between gap-4">
-            <div>
-              <p className="flex items-center gap-1.5 text-[0.66rem] font-semibold uppercase tracking-[0.16em] text-ink-muted">
-                <CalendarDays size={12} aria-hidden="true" />
-                {fr.tableau.compteRebours}
-              </p>
-              {restants === null ? (
-                <p className="mt-2 max-w-[18rem] text-[0.84rem] leading-relaxed text-ink-soft">
-                  {fr.tableau.sansDate}
-                </p>
-              ) : restants > 0 ? (
-                <p className="mt-1 flex items-baseline gap-2">
-                  <span className="font-display text-[3.2rem] font-semibold leading-none text-ink">
-                    <Counter value={restants} />
-                  </span>
-                  <span className="text-[0.8rem] text-ink-muted">
-                    {fr.tableau.joursRestants.replace("{examen}", profile?.examen ?? "examen")}
-                  </span>
-                </p>
-              ) : (
-                <p className="mt-2 font-display text-xl font-semibold text-[var(--accent)]">
-                  {restants === 0 ? fr.tableau.jourJ : fr.tableau.examenPasse}
-                </p>
-              )}
-            </div>
-            <Ring value={global} size={86} stroke={6}>
-              <span className="font-display text-lg font-semibold text-ink">{global}%</span>
-            </Ring>
-          </div>
-
-          <div className="relative mt-5 grid grid-cols-3 gap-3 border-t border-line pt-4">
-            <Stat value={maitrises} label={fr.tableau.chapitresMaitrises} />
-            <Stat value={chapitresDuProfil.length} label={fr.commun.chapitres} />
-            <Stat value={exercices.length} label={fr.commun.exercices} />
-          </div>
-
-          {profile?.objectif && (
-            <p className="relative mt-4 inline-flex items-center gap-1.5 rounded-full border border-line bg-[var(--surface)] px-2.5 py-1 text-[0.68rem] text-ink-muted">
-              <Target size={11} aria-hidden="true" />
-              {fr.tableau.objectif} : {profile.objectif}
+      {/* Mosaïque du jour */}
+      <div className="grid gap-4 lg:grid-cols-[1.35fr_1fr]">
+        {/* Fiche jaune : compte à rebours + prochain chapitre */}
+        <section className="carte-aplat carte-jaune flex min-h-[21rem] flex-col p-5 sm:p-6">
+          <div className="relative z-10 max-w-[58%]">
+            <p className="carte-eyebrow">
+              <Sun size={12} aria-hidden="true" />
+              {fr.tableau.aujourdhui}
             </p>
-          )}
-        </GlassCard>
 
-        {/* Série d'étude */}
-        <GlassCard className="p-5 sm:p-6">
-          <div className="flex items-start justify-between">
-            <div>
-              <p className="flex items-center gap-1.5 text-[0.66rem] font-semibold uppercase tracking-[0.16em] text-ink-muted">
+            {restants === null ? (
+              <p className="mt-3 text-[0.82rem] font-semibold leading-snug opacity-80">
+                {fr.tableau.ajouterDate}{" "}
+                <Link href="/reglages" className="underline decoration-2 underline-offset-2">
+                  {fr.nav.reglages}
+                </Link>
+              </p>
+            ) : restants > 0 ? (
+              <p className="mt-2 flex flex-wrap items-end gap-x-2 gap-y-1">
+                <span className="font-display text-[3.6rem] font-black leading-[0.8] tracking-[-0.05em]">
+                  J-<Counter value={restants} />
+                </span>
+                <span className="pb-1.5 text-[0.62rem] font-bold uppercase tracking-[0.14em] opacity-70">
+                  {fr.tableau.avantExamen.replace("{examen}", profile?.examen ?? "examen")}
+                </span>
+              </p>
+            ) : restants === 0 ? (
+              <p className="mt-2 font-display text-[1.9rem] font-black leading-tight">
+                {fr.tableau.jourJ}
+              </p>
+            ) : (
+              <p className="mt-2 font-display text-[1.5rem] font-black leading-tight opacity-80">
+                {fr.tableau.examenPasse}
+              </p>
+            )}
+          </div>
+
+          <div className="relative z-10 mt-auto max-w-[58%] pt-6">
+            {prochain ? (
+              <>
+                <p className="text-[0.58rem] font-bold uppercase tracking-[0.18em] opacity-60">
+                  {fr.tableau.prochain}
+                </p>
+                <h2 className="mt-1 font-display text-[1.15rem] font-extrabold leading-tight sm:text-[1.3rem]">
+                  {prochain.titre}
+                </h2>
+                <p className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-0.5 text-[0.7rem] font-semibold opacity-75">
+                  <span>{fr.matieres[prochain.matiere]}</span>
+                  <span aria-hidden="true">·</span>
+                  <span className="inline-flex items-center gap-1">
+                    <Clock size={11} aria-hidden="true" />
+                    {fr.chapitre.minutes.replace("{n}", String(prochain.duree))}
+                  </span>
+                </p>
+                <div className="mt-3 flex flex-wrap items-center gap-2">
+                  <Link href={chapitreHref(prochain)} className="bouton-encre">
+                    {progress.statuts[prochain.id] ? fr.actions.reprendre : fr.actions.demarrer}
+                    <ArrowRight size={13} aria-hidden="true" />
+                  </Link>
+                  <button
+                    type="button"
+                    onClick={() => setStatut(prochain.id, "maitrise")}
+                    className="bouton-contour inline-flex h-9 w-9 items-center justify-center rounded-full transition-colors"
+                    aria-label={fr.chapitre.marquerMaitrise}
+                    title={fr.chapitre.marquerMaitrise}
+                  >
+                    <Check size={15} aria-hidden="true" />
+                  </button>
+                </div>
+              </>
+            ) : (
+              <p className="text-[0.82rem] font-semibold opacity-80">{fr.tableau.aucunChapitre}</p>
+            )}
+          </div>
+
+          <FilleOrdinateur className="pointer-events-none absolute -bottom-7 -right-3 w-[45%] max-w-[16rem] sm:right-[1%]" />
+          <Etoile className="absolute right-[44%] top-6 h-5 w-5 opacity-60" />
+          <span className="note-main pointer-events-none absolute right-[9%] top-7 rotate-6 text-[0.95rem] opacity-60">
+            {fr.tableau.encouragement}
+          </span>
+        </section>
+
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-1">
+          {/* Fiche menthe : série d'étude */}
+          <section className="carte-aplat carte-menthe flex min-h-[11rem] flex-col justify-between p-5">
+            <div className="relative z-10 max-w-[64%]">
+              <p className="carte-eyebrow">
                 <Flame size={12} aria-hidden="true" />
                 {fr.tableau.serieEtude}
               </p>
-              <p className="mt-1.5 font-display text-2xl font-semibold text-ink">
+              <p className="mt-1.5 font-display text-[1.4rem] font-black leading-tight">
                 {streak > 0
-                  ? (streak === 1
-                      ? fr.tableau.serieEtudeJour
-                      : fr.tableau.serieEtudeJours
-                    ).replace("{n}", String(streak))
+                  ? (streak === 1 ? fr.tableau.serieEtudeJour : fr.tableau.serieEtudeJours).replace(
+                      "{n}",
+                      String(streak),
+                    )
                   : fr.tableau.serieEtudeAucune}
               </p>
-              <p className="mt-1 text-[0.74rem] text-ink-muted">{fr.tableau.serieEtudeTexte}</p>
             </div>
-            <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-amber-400/10 text-amber-300">
-              <Flame size={19} aria-hidden="true" />
-            </span>
-          </div>
 
-          <div className="mt-4 grid grid-cols-7 gap-1.5">
-            {week.map((day) => (
-              <div key={day.date} className="flex flex-col items-center gap-1">
-                <span
-                  className={cn(
-                    "flex h-8 w-8 items-center justify-center rounded-lg border text-[0.68rem] font-medium transition-colors",
-                    day.active
-                      ? "border-emerald-400/40 bg-emerald-400/15 text-emerald-300"
-                      : "border-line bg-[var(--surface)] text-ink-muted",
-                    day.today && "ring-1 ring-[var(--accent)]",
-                  )}
-                  title={day.date}
-                >
-                  {day.label}
-                </span>
+            <div className="relative z-10 mt-3 max-w-[64%]">
+              <div className="flex gap-1">
+                {week.map((day) => (
+                  <span
+                    key={day.date}
+                    className="pastille-jour"
+                    data-active={day.active ? "true" : undefined}
+                    data-today={day.today ? "true" : undefined}
+                    title={day.date}
+                  >
+                    {day.label}
+                  </span>
+                ))}
               </div>
-            ))}
-          </div>
-          <p className="mt-2 text-center text-[0.62rem] uppercase tracking-[0.14em] text-ink-muted">
-            {fr.tableau.activite}
-          </p>
-        </GlassCard>
+              <p className="mt-1.5 text-[0.56rem] font-bold uppercase tracking-[0.14em] opacity-60">
+                {fr.tableau.activite}
+              </p>
+            </div>
+
+            <GarconLivre className="pointer-events-none absolute -bottom-6 -right-2 w-[42%] max-w-[9rem]" />
+          </section>
+
+          {/* Fiche corail : progression globale */}
+          <section className="carte-aplat carte-corail flex min-h-[11rem] flex-col justify-between p-5">
+            <div className="relative z-10 max-w-[64%]">
+              <p className="carte-eyebrow">
+                <TrendingUp size={12} aria-hidden="true" />
+                {fr.tableau.progressionGlobale}
+              </p>
+              <p className="mt-0.5 font-display text-[2.7rem] font-black leading-none tracking-[-0.04em]">
+                {global}%
+              </p>
+              <p className="mt-1 text-[0.68rem] font-bold uppercase tracking-[0.08em] opacity-70">
+                {maitrises} {fr.tableau.chapitresMaitrises}
+              </p>
+            </div>
+
+            {profile?.objectif && (
+              <p className="relative z-10 mt-2 inline-flex max-w-[64%] items-center gap-1 truncate text-[0.62rem] font-semibold opacity-75">
+                <Target size={11} aria-hidden="true" />
+                {fr.tableau.objectif} : {profile.objectif}
+              </p>
+            )}
+
+            <EleveFete className="pointer-events-none absolute -bottom-7 -right-2 w-[42%] max-w-[9.5rem]" />
+          </section>
+        </div>
       </div>
-
-      {/* Prochain chapitre */}
-      {prochain ? (
-        <GlassCard
-          className={cn("relative overflow-hidden p-5 sm:p-6", matiereDuProchain && matiereAccent(matiereDuProchain))}
-          spotlight
-        >
-          <div className="flex flex-wrap items-start justify-between gap-4">
-            <div className="min-w-0">
-              <p className="flex items-center gap-1.5 text-[0.66rem] font-semibold uppercase tracking-[0.16em] text-[var(--accent)]">
-                <Sparkles size={12} aria-hidden="true" />
-                {fr.tableau.prochain}
-              </p>
-              <h2 className="mt-1.5 font-display text-xl font-semibold text-ink">{prochain.titre}</h2>
-              <p className="mt-1 max-w-xl text-[0.82rem] leading-relaxed text-ink-muted">
-                {prochain.accroche || fr.tableau.prochainTexte}
-              </p>
-              <div className="mt-3 flex flex-wrap items-center gap-2">
-                <Badge tone="accent">{fr.matieres[prochain.matiere]}</Badge>
-                <Badge>{fr.chapitre.minutes.replace("{n}", String(prochain.duree))}</Badge>
-                {progress.statuts[prochain.id] === "en-cours" && (
-                  <Badge tone="warning">{fr.statuts["en-cours"]}</Badge>
-                )}
-              </div>
-            </div>
-            <div className="flex flex-wrap gap-2">
-              <ButtonLink href={chapitreHref(prochain)} size="sm">
-                {progress.statuts[prochain.id] ? fr.actions.reprendre : fr.actions.demarrer}
-                <ArrowRight size={14} aria-hidden="true" />
-              </ButtonLink>
-              <button
-                type="button"
-                onClick={() => {
-                  setStatut(prochain.id, "maitrise");
-                }}
-                className="rounded-full border border-line px-3 py-1.5 text-[0.74rem] text-ink-soft transition-colors hover:border-line-strong hover:text-ink"
-              >
-                {fr.chapitre.marquerMaitrise}
-              </button>
-            </div>
-          </div>
-        </GlassCard>
-      ) : (
-        <EmptyState
-          title={fr.tableau.aucunChapitre}
-          description={fr.commun.introuvableTexte}
-          action={<ButtonLink href="/reglages" size="sm">{fr.nav.reglages}</ButtonLink>}
-        />
-      )}
 
       {/* Progression par matière */}
       <section>
-        <div className="mb-3 flex items-end justify-between">
-          <h2 className="font-display text-lg font-semibold text-ink">{fr.tableau.progression}</h2>
-          <Link href="/cours" className="inline-flex items-center gap-1 text-[0.74rem] text-[var(--accent)]">
-            {fr.tableau.voirTout}
+        <div className="mb-3 flex items-end justify-between gap-3">
+          <h2 className="font-display text-lg font-black text-ink">{fr.tableau.progression}</h2>
+          <Link
+            href="/cours"
+            className="inline-flex shrink-0 items-center gap-1 whitespace-nowrap text-[0.72rem] font-semibold text-[var(--accent)]"
+          >
+            <span className="hidden sm:inline">{fr.tableau.voirTout}</span>
+            <span className="sm:hidden">{fr.actions.toutVoir}</span>
             <ChevronRight size={13} aria-hidden="true" />
           </Link>
         </div>
-        <div className="grid gap-3 sm:grid-cols-3">
-          {parMatiere.map((entry) => {
-            const meta = MATIERES_META[entry.matiere];
-            return (
-              <Link
-                key={entry.matiere}
-                href={matiereHref(profile!.niveau, entry.matiere)}
-                className={cn(
-                  "glass glass-hover block p-4",
-                  matiereAccent(entry.matiere),
-                )}
-              >
-                <div className="flex items-center justify-between">
-                  <span className="font-display text-[0.92rem] font-semibold text-ink">
+
+        <GlassCard className="p-4 sm:p-5">
+          <div className="grid gap-x-8 gap-y-3.5 sm:grid-cols-2">
+            {parMatiere.map((entry) => {
+              const meta = MATIERES_META[entry.matiere];
+              return (
+                <Link
+                  key={entry.matiere}
+                  href={matiereHref(profile!.niveau, entry.matiere)}
+                  className={cn(
+                    "group flex items-center gap-3 rounded-lg py-0.5 transition-colors",
+                    matiereAccent(entry.matiere),
+                  )}
+                >
+                  <span
+                    className="h-2.5 w-2.5 shrink-0 rounded-full bg-[var(--accent-strong)]"
+                    aria-hidden="true"
+                  />
+                  <span className="w-32 shrink-0 truncate text-[0.76rem] font-medium text-ink sm:w-28">
                     {meta.label}
                   </span>
-                  <span className="font-mono text-lg text-[var(--accent)]" aria-hidden="true">
-                    {meta.symbol}
+                  <span className="h-2 flex-1 overflow-hidden rounded-full bg-[var(--surface-hover)]">
+                    <span
+                      className="block h-full rounded-full bg-[var(--accent-strong)] transition-[width] duration-700"
+                      style={{ width: `${entry.valeur}%` }}
+                    />
                   </span>
-                </div>
-                <div className="mt-3">
-                  <ProgressBar value={entry.valeur} showLabel label={meta.label} />
-                </div>
-                <p className="mt-2 text-[0.7rem] text-ink-muted">
-                  {entry.maitrises} / {entry.total} {fr.tableau.chapitresMaitrises}
-                </p>
-              </Link>
-            );
-          })}
-        </div>
+                  <span className="w-9 shrink-0 text-right text-[0.68rem] font-semibold tabular-nums text-ink-muted">
+                    {entry.valeur}%
+                  </span>
+                </Link>
+              );
+            })}
+          </div>
+        </GlassCard>
       </section>
 
       {/* Épreuves du BAC de la série (séries littéraires) */}
       {profile && <SerieBac profile={profile} />}
 
-      {/* Notes récentes */}
-      <section className="grid grid-cols-1 gap-4 lg:grid-cols-[1fr_0.8fr]">
-        <GlassCard className="p-5">
-          <div className="flex items-center justify-between">
-            <h2 className="flex items-center gap-2 font-display text-[1rem] font-semibold text-ink">
+      {/* Notes et raccourcis */}
+      <section className="grid grid-cols-1 gap-4 lg:grid-cols-[1.2fr_0.8fr]">
+        <GlassCard className="flex flex-col p-5">
+          <div className="flex items-center justify-between gap-3">
+            <h2 className="flex items-center gap-2 font-display text-[1rem] font-black text-ink">
               <NotebookPen size={16} className="text-[var(--accent)]" aria-hidden="true" />
               {fr.tableau.notesRecentes}
             </h2>
-            <Link href="/notes" className="-my-2 inline-flex min-h-10 items-center px-1 text-[0.72rem] text-[var(--accent)] sm:my-0 sm:min-h-0">
+            <Link
+              href="/notes"
+              className="-my-2 inline-flex min-h-10 items-center gap-0.5 px-1 text-[0.72rem] font-semibold text-[var(--accent)] sm:my-0 sm:min-h-0"
+            >
               {fr.actions.toutVoir}
+              <ChevronRight size={13} aria-hidden="true" />
             </Link>
           </div>
+
           {notesRecentes.length === 0 ? (
             <p className="mt-3 text-[0.8rem] text-ink-muted">{fr.tableau.aucuneNote}</p>
           ) : (
-            <ul className="mt-3 space-y-1.5">
+            <ul className="mt-3 space-y-2">
               {notesRecentes.map((note) => (
                 <li key={note.id}>
                   <button
@@ -325,15 +344,21 @@ export function DashboardView() {
                       setActiveId(note.id);
                       setNotesOpen(true);
                     }}
-                    className="w-full rounded-xl border border-line bg-[var(--surface)] px-3 py-2 text-left transition-colors hover:border-line-strong"
+                    className="group flex w-full items-start gap-3 rounded-2xl border border-line bg-[var(--surface)] p-3 text-left transition-colors hover:border-line-strong"
                   >
-                    <span className="block truncate text-[0.8rem] font-medium text-ink">
-                      {note.titre || fr.notes.nouvelle}
+                    <span
+                      className="mt-1 h-2.5 w-2.5 shrink-0 rounded-full bg-[var(--accent-strong)]"
+                      aria-hidden="true"
+                    />
+                    <span className="min-w-0 flex-1">
+                      <span className="block truncate text-[0.8rem] font-semibold text-ink">
+                        {note.titre || fr.notes.nouvelle}
+                      </span>
+                      <span className="mt-0.5 block truncate text-[0.68rem] text-ink-muted">
+                        {truncate(note.contenu, 80) || fr.notes.vide}
+                      </span>
                     </span>
-                    <span className="mt-0.5 block truncate text-[0.68rem] text-ink-muted">
-                      {truncate(note.contenu, 80) || fr.notes.vide}
-                    </span>
-                    <span className="mt-0.5 block text-[0.62rem] text-ink-muted">
+                    <span className="shrink-0 text-[0.6rem] text-ink-muted">
                       {formatRelative(note.updatedAt)}
                     </span>
                   </button>
@@ -341,33 +366,70 @@ export function DashboardView() {
               ))}
             </ul>
           )}
+
+          <div aria-hidden="true" className="notes-page mt-4 hidden flex-1 lg:block" />
+
+          <div className="mt-auto pt-4">
+            <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-dashed border-line-strong bg-[var(--surface-hover)]/40 px-3.5 py-3">
+              <p className="note-main text-[0.95rem] leading-snug text-ink-muted">
+                {fr.tableau.astuceNote}
+              </p>
+              <button
+                type="button"
+                onClick={() => {
+                  createNote();
+                  setNotesOpen(true);
+                }}
+                className="inline-flex items-center gap-1 rounded-full bg-[var(--accent)] px-3 py-1.5 text-[0.7rem] font-bold text-[var(--accent-contrast)] transition-transform hover:-translate-y-0.5"
+              >
+                <Plus size={13} aria-hidden="true" />
+                {fr.notes.nouvelle}
+              </button>
+            </div>
+          </div>
         </GlassCard>
 
-        <div className="space-y-3">
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-1">
           <button
             type="button"
             onClick={() => setAiOpen(true)}
-            className="glass glass-hover flex w-full items-center gap-3 p-4 text-left"
+            className="carte-aplat carte-violet group flex min-h-[8.5rem] flex-col justify-between p-5 text-left transition-transform hover:-translate-y-0.5"
           >
-            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[var(--accent-soft)] text-[var(--accent)]">
-              <Sparkles size={18} aria-hidden="true" />
+            <span className="flex items-start justify-between gap-3">
+              <span>
+                <span className="carte-eyebrow">Assistant</span>
+                <span className="mt-1 block font-display text-[1.3rem] font-black leading-tight">
+                  {fr.ai.title}
+                </span>
+              </span>
+              <Sparkles size={26} className="shrink-0 opacity-70" aria-hidden="true" />
             </span>
-            <span className="min-w-0 flex-1">
-              <span className="block text-[0.86rem] font-medium text-ink">{fr.ai.title}</span>
-              <span className="block truncate text-[0.72rem] text-ink-muted">{fr.ai.subtitle}</span>
+            <span className="mt-2 block max-w-[85%] text-[0.72rem] font-medium leading-snug opacity-75">
+              {fr.ai.subtitle}
             </span>
-            <ArrowRight size={14} className="text-ink-muted" aria-hidden="true" />
+            <span className="mt-3 inline-flex items-center gap-1 text-[0.72rem] font-bold">
+              {fr.actions.continuer}
+              <ArrowRight size={13} aria-hidden="true" />
+            </span>
           </button>
 
-          <Link href="/resumes" className="glass glass-hover flex items-center gap-3 p-4">
-            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-emerald-400/10 text-emerald-300">
-              <TrendingUp size={18} aria-hidden="true" />
+          <Link
+            href="/resumes"
+            className="glass glass-hover flex min-h-[7rem] flex-col justify-between p-5"
+          >
+            <span className="flex items-center gap-2 font-display text-[1.02rem] font-black text-ink">
+              <span className="grid h-8 w-8 place-items-center rounded-xl bg-[var(--ia-menthe-soft)] text-[var(--ia-menthe-fort)]">
+                <BookOpen size={16} aria-hidden="true" />
+              </span>
+              {fr.nav.resumes}
             </span>
-            <span className="min-w-0 flex-1">
-              <span className="block text-[0.86rem] font-medium text-ink">{fr.nav.resumes}</span>
-              <span className="block truncate text-[0.72rem] text-ink-muted">{fr.resumes.subtitle}</span>
+            <span className="mt-2 text-[0.72rem] leading-snug text-ink-muted">
+              {fr.resumes.subtitle}
             </span>
-            <ArrowRight size={14} className="text-ink-muted" aria-hidden="true" />
+            <span className="mt-3 inline-flex items-center gap-1 text-[0.72rem] font-semibold text-[var(--accent)]">
+              {fr.actions.toutVoir}
+              <ArrowRight size={13} aria-hidden="true" />
+            </span>
           </Link>
         </div>
       </section>

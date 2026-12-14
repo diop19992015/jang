@@ -14,7 +14,7 @@
 
 :::remarque Trois formulations à mémoriser
 - Socrate : « Je sais que je ne sais rien. » (*Apologie de Socrate*)
-- Bergson : « Le sens commun n’est pas commun. » (*Le Rire*)
+- Voltaire : « Le sens commun n’est pas si commun. » (*Dictionnaire philosophique*)
 - Descartes : « Il faut douter de tout ce qui est seulement un peu douteux. » (*Méditations*)
 :::
 
@@ -36,7 +36,7 @@
 | Hegel | « La philosophie est l’étude de l’absolu. » | une définition idéaliste |
 | Marx | « Les philosophes n’ont fait qu’interpréter le monde… » (*Thèses sur Feuerbach*) | la philosophie doit le transformer |
 | Husserl | « Aux choses mêmes ! » | la rigueur phénoménologique |
-| Bergson (*Le Rire*) | « Le sens commun n’est pas commun. » | le sens commun n’échappe pas à la contradiction |
+| Voltaire (*Dictionnaire philosophique*) | « Le sens commun n’est pas si commun. » | le sens commun n’échappe pas à la contradiction |
 | Pascal (*Pensées*) | « Le cœur a ses raisons que la raison ne connaît point. » | la foi n’est pas l’absence de raison |
 | Kant (*Critique de la raison pure*) | « J’ai dû supprimer la science pour faire place à la foi. » | le rapport foi/raison |
 | Mbiti (*African Religions and Philosophy*) | « Je suis parce que nous sommes, et parce que nous sommes, je suis. » | l’homme africain comme être communautaire |

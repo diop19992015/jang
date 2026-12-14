@@ -125,8 +125,8 @@ Le **point d’équivalence** est au milieu de la portion verticale ; son abscis
 | Dosage | $pH_{\text{éq}}$ | Indicateur adapté |
 | --- | --- | --- |
 | Acide fort / base forte | 7 | bleu de bromothymol (6,0 – 7,6), tournesol |
-| Base forte / acide faible | < 7 | orange de méthyle, rouge de méthyle |
-| Acide faible / base forte | > 7 | phénolphtaléin (8 – 10) |
+| Acide fort / base faible | < 7 | rouge de méthyle, hélianthine |
+| Acide faible / base forte | > 7 | phénolphtaléine (8 – 10) |
 
 Critère : la **zone de virage** doit être comprise dans la portion **verticale** de la courbe.
 :::

@@ -61,7 +61,7 @@ $$
 2. Oublier la fixation avant coloration : les cellules ne resteraient pas en place.
 3. Inverser l’ordre de sédimentation : le noyau se dépose **en premier** (le plus gros).
 4. Confondre grossissement (×) et résolution (µm) : c’est la résolution qui limite l’observation.
-5. Observer des cellules vivantes après coloration : la coloration suppose des cellules **fixées**.
+5. Croire qu’on ne peut jamais colorer une cellule vivante : les **colorants vitaux** (rouge neutre, vert Janus) le permettent ; les autres colorants supposent des cellules **fixées**.
 :::
 
 ## Vocabulaire
@@ -74,6 +74,6 @@ $$
 - **Pellet / précipité** : dépôt formé au fond du tube.
 - **Surnageant** : liquide au-dessus du pellet.
 - **Traceur radioactif** : isotope instable rendant une substance détectable.
-- **Autocographie** : localisation de la radioactivité sur une émulsion.
+- **Autoradiographie** : localisation de la radioactivité sur une émulsion.
 - **Résolution** : distance minimale entre deux points séparés.
 - **Grossissement** : rapport entre la taille apparente et la taille réelle.

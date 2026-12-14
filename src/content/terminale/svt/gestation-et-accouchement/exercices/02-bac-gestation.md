@@ -55,7 +55,7 @@ Au microscope : (1) une masse de 32 cellules pleines, sans cavité ; (2) une vé
 
 **3. Document 3.**
 
-- De 8 h à 16 h : phase de **dilation** (col passant de $2$ à $10$ cm), durée $\approx 8$ h — c’est la phase la plus longue ; rupture des eaux à 14 h.
+- De 8 h à 16 h : phase de **dilatation** (col passant de $2$ à $10$ cm), durée $\approx 8$ h — c’est la phase la plus longue ; rupture des eaux à 14 h.
 - De 16 h à 16 h 45 : phase d’**expulsion** ($\approx 45$ min), associant contractions et poussées : naissance du bébé.
 - De 16 h 45 à 17 h 15 : phase de **délivrance** ($\approx 30$ min), expulsion du placenta (« masse rouge »).
 - Origine des contractions : en fin de grossesse, l’**ocytocine** (hypophyse) et les **prostaglandines** (utérus) stimulent le myomètre ; l’appui de la tête sur le **col** amplifie encore la sécrétion d’ocytocine — une **rétroaction positive** qui augmente en intensité ($3 \to 6$ contractions/10 min) jusqu’à la naissance.

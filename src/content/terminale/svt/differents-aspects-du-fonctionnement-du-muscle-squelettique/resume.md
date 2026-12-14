@@ -38,7 +38,7 @@ L’électricité **précède** toujours la contraction.
 
 :::formule Thermique
 $$
-\text{énergie chimique} = \text{travail} + \text{chaleur} \quad (\approx 25\,\% \text{ en chaleur})
+\text{énergie chimique} = \text{travail} + \text{chaleur} \quad (\approx 75\,\% \text{ en chaleur})
 $$
 Chaleur immédiate + chaleur de récupération (dette d’oxygène).
 :::

@@ -46,3 +46,135 @@ Que se passe-t-il si l’intensité d’un stimulus augmente une fois le seuil d
 - [ ] À produire la myéline
 
 > La pompe **$Na^+/K^+$-ATPase** rejette $3$ $Na^+$ et fait entrer $2$ $K^+$ en consommant de l’ATP : elle entretient les différences de concentration qui rendent possible le potentiel de repos et les futures actions. Elle ne déclenche pas la PA elle-même.
+
+## Question
+
+Avec quel appareil enregistre-t-on le potentiel de repos d'une fibre ?
+
+- [ ] Un thermomètre
+- [x] Un oscilloscope relié à deux électrodes, dont une placée à l'intérieur de la fibre
+- [ ] Un microscope optique
+- [ ] Un spirographe
+
+> On mesure la différence de potentiel entre l'intérieur et l'extérieur.
+
+## Question
+
+Quel ion est le plus concentré à l'intérieur de la cellule au repos ?
+
+- [ ] Le sodium $Na^+$
+- [x] Le potassium $K^+$
+- [ ] Le chlore $Cl^-$
+- [ ] Le calcium $Ca^{2+}$
+
+> Le sodium est au contraire plus concentré à l'extérieur.
+
+## Question
+
+Quelle est l'amplitude typique d'un potentiel d'action ?
+
+- [ ] $1\ \mathrm{mV}$
+- [x] Environ $100\ \mathrm{mV}$ (de $-70$ à $+30\ \mathrm{mV}$)
+- [ ] $1\ \mathrm{V}$
+- [ ] $10\ \mathrm{V}$
+
+> Elle est la même pour tous les potentiels d'action d'une fibre.
+
+## Question
+
+Quelle est la durée d'un potentiel d'action ?
+
+- [ ] Quelques secondes
+- [x] Quelques millisecondes
+- [ ] Quelques minutes
+- [ ] Une heure
+
+> Il est suivi d'une courte période réfractaire.
+
+## Question
+
+Qu'est-ce que la période réfractaire ?
+
+- [ ] La période où la fibre est la plus excitable
+- [x] Le court moment après un potentiel d'action pendant lequel la fibre ne peut pas répondre à une nouvelle stimulation
+- [ ] Le temps de conduction
+- [ ] Le potentiel de repos
+
+> Elle limite la fréquence des potentiels d'action.
+
+## Question
+
+Comment l'intensité d'un stimulus est-elle codée dans une fibre nerveuse ?
+
+- [ ] Par l'amplitude des potentiels d'action
+- [x] Par la fréquence des potentiels d'action
+- [ ] Par la vitesse de conduction
+- [ ] Par la durée du potentiel de repos
+
+> L'amplitude reste constante : c'est la loi du tout ou rien.
+
+## Question
+
+Que signifie la loi du « tout ou rien » pour une fibre nerveuse isolée ?
+
+- [ ] La fibre répond toujours, quelle que soit l'intensité
+- [x] En dessous du seuil, aucune réponse ; au-dessus, un potentiel d'action d'amplitude maximale
+- [ ] La réponse augmente progressivement avec l'intensité
+- [ ] La fibre ne répond jamais
+
+> Le nerf entier, formé de nombreuses fibres, ne suit pas cette loi.
+
+## Question
+
+Pourquoi la réponse d'un nerf entier augmente-t-elle avec l'intensité de stimulation ?
+
+- [ ] Parce que chaque fibre donne un potentiel plus grand
+- [x] Parce que de plus en plus de fibres, aux seuils différents, sont recrutées
+- [ ] Parce que la vitesse diminue
+- [ ] Parce que le nerf se raccourcit
+
+> Quand toutes les fibres répondent, la réponse atteint un plateau.
+
+## Question
+
+Quelle est l'origine du potentiel de repos ?
+
+- [ ] Une entrée massive de sodium
+- [x] La répartition inégale des ions de part et d'autre de la membrane et sa perméabilité au potassium
+- [ ] La présence de myéline
+- [ ] La contraction du neurone
+
+> La pompe sodium-potassium entretient cette inégalité.
+
+## Question
+
+Que montre la repolarisation sur le tracé d'un potentiel d'action ?
+
+- [ ] L'entrée de sodium
+- [x] La sortie de potassium qui ramène la membrane vers le potentiel de repos
+- [ ] L'arrêt de la pompe
+- [ ] La libération de neurotransmetteur
+
+> Elle suit immédiatement le pic de dépolarisation.
+
+## Question
+
+Quelle substance bloque les canaux sodium et empêche les potentiels d'action ?
+
+- [ ] Le glucose
+- [x] La tétrodotoxine (toxine du poisson-globe)
+- [ ] L'acétylcholine
+- [ ] Le calcium
+
+> Elle provoque une paralysie.
+
+## Question
+
+Que devient le potentiel de repos si l'on bloque la pompe sodium-potassium pendant longtemps ?
+
+- [ ] Il devient plus négatif
+- [x] Il diminue progressivement, car les gradients d'ions ne sont plus entretenus
+- [ ] Il reste parfaitement stable
+- [ ] Il devient un potentiel d'action permanent
+
+> La pompe consomme de l'ATP.

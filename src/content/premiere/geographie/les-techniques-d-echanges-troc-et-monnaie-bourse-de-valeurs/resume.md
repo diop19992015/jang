@@ -33,9 +33,9 @@ Monnaie-**marchandise** (sel, coquillages) → **métal** (pièces, franc CFA) �
 
 :::formule Le système monétaire sénégalais
 - Émission : **BCEAO** (Banque centrale des États de l’Afrique de l’Ouest), siège Dakar.
-- Monnaie : **franc CFA** (XOF), **arrêté à l’euro**, convertibilité garantie.
-- Banques commerciales : BOA, Ecobank, BICIS, UBA… → crédits, épargne, comptes.
-- **Mobile money** : Orange, Wave, Free, Yas → paiements et transferts sans compte bancaire.
+- Monnaie : **franc CFA** (XOF), **arrimé à l’euro**, convertibilité garantie.
+- Banques commerciales : BOA, Ecobank, SUNU Bank (ex-BICIS), UBA… → crédits, épargne, comptes.
+- **Mobile money** : Orange Money, Wave, Mixx by Yas → paiements et transferts sans compte bancaire.
 
 :::
 
@@ -43,8 +43,8 @@ Monnaie-**marchandise** (sel, coquillages) → **métal** (pièces, franc CFA) �
 - **Action** = titre de propriété (l’actionnaire touche des **dividendes**).
 - **Obligation** = titre de **dette** (l’emprunteur verse un intérêt).
 - **Cotation** = prix d’un titre à une date donnée ; **indice** = synthèse du marché.
-- **BRVM** (Bourse régionale des valeurs mobilières), créée en **1998** à **Abidjan** : regroupe les 8 pays de l’UEMOA.
-- Entreprises sénégalaises cotées : **Sonatel (Orange)**, **Port Autonome de Dakar**, **SONES**, **Ciments du Sahel**.
+- **BRVM** (Bourse régionale des valeurs mobilières), créée en **1996** et ouverte en **1998** à **Abidjan** : regroupe les 8 pays de l’UEMOA.
+- Entreprises sénégalaises cotées : **Sonatel (Orange)**, **TotalEnergies Marketing Sénégal**, **BOA Sénégal**.
 - Autres places : **NYSE** (New York), **Nasdaq**, **Londres**, **Euronext** (Paris).
 
 :::
@@ -52,8 +52,8 @@ Monnaie-**marchandise** (sel, coquillages) → **métal** (pièces, franc CFA) �
 :::formule L’évolution des techniques d’échange
 | Époque | Technique |
 | --- | --- |
-| Antiquité | **troc** (double coïncidence des besoins) |
-| Moyen Âge | monnaie-métal, monnaie-papier |
+| Avant la monnaie | **troc** (double coïncidence des besoins) |
+| Antiquité et Moyen Âge | monnaie-métal, puis monnaie-papier (Chine) |
 | XXᵉ siècle | chèque, carte bancaire |
 | XXIᵉ siècle | **mobile money**, paiement instantané |
 
@@ -85,8 +85,8 @@ Monnaie-**marchandise** (sel, coquillages) → **métal** (pièces, franc CFA) �
 - **Unité de compte / instrument d’échange / réserve de valeur** : les trois fonctions de la monnaie.
 - **Monnaie fiduciaire** : valeur fondée sur la confiance (billets).
 - **Monnaie scripturale** : valeur inscrite sur un compte (chèque, virement).
-- **BCEAO** : banque centrale de la zone franc (émission du franc CFA).
+- **BCEAO** : banque centrale des huit pays de l’UEMOA (émission du franc CFA).
 - **Action / actionnaire / dividende** : propriété d’entreprise, détenteur, part du bénéfice.
 - **Obligation** : titre de dette avec intérêt.
 - **Cotation / indice / capitalisation** : prix, synthèse, valeur totale du marché.
-- **BRVM** : bourse régionale des pays de l’UEMOA (Abidjan, 1998).
+- **BRVM** : bourse régionale des pays de l’UEMOA (Abidjan, ouverte en 1998).

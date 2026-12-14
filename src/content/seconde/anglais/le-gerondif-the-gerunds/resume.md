@@ -31,7 +31,7 @@ Règle : après **toute préposition**, **-ing** (ou nom) — jamais l’infinit
 :::
 
 :::formule Les verbes à double sens
-- *remember **-ing*** (souvenir d’un fait passé) / *remember **to*** (n’oublier pas de).
+- *remember **-ing*** (souvenir d’un fait passé) / *remember **to*** (ne pas oublier de).
 - *stop **-ing*** (cesser l’habitude) / *stop **to*** (s’arrêter **pour**).
 - *try **-ing*** (essayer une méthode) / *try **to*** (faire un effort).
 :::

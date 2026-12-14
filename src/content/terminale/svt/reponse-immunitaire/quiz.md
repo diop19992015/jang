@@ -46,3 +46,135 @@ Pourquoi la réponse secondaire est-elle plus rapide et plus intense ?
 - [x] Parce que des lymphocytes mémoires spécifiques sont déjà présents
 
 > Lors du premier contact, des **lymphocytes mémoires** spécifiques ont été formés. Au deuxième contact, ils se divisent **immédiatement** en plasmocytes : en $2$–$3$ jours au lieu de $7$–$10$, le titre d’anticorps est vingt fois plus élevé et la protection dure des années. C’est le principe de la **vaccination**.
+
+## Question
+
+Quels sont les quatre signes de l'inflammation ?
+
+- [ ] Fièvre, toux, fatigue, frissons
+- [x] Rougeur, chaleur, douleur, gonflement
+- [ ] Pâleur, froid, démangeaison, sécheresse
+- [ ] Saignement, cicatrice, croûte, bleu
+
+> Ils traduisent l'afflux de sang et de cellules immunitaires.
+
+## Question
+
+Qu'est-ce que la phagocytose ?
+
+- [ ] La production d'anticorps
+- [x] L'englobement et la digestion d'un microbe par un phagocyte
+- [ ] La lyse d'une cellule infectée par un lymphocyte T
+- [ ] La production de fièvre
+
+> Les macrophages et les granulocytes en sont capables.
+
+## Question
+
+Qu'est-ce qu'un antigène ?
+
+- [ ] Un globule blanc
+- [x] Une molécule reconnue comme étrangère, qui déclenche une réponse immunitaire spécifique
+- [ ] Un médicament
+- [ ] Un anticorps
+
+> Il peut appartenir à un microbe, à une greffe ou à une toxine.
+
+## Question
+
+Quelle est la forme d'un anticorps ?
+
+- [ ] Une sphère
+- [x] Un Y formé de quatre chaînes protéiques, avec deux sites de fixation de l'antigène
+- [ ] Un filament très long
+- [ ] Un anneau
+
+> Les extrémités variables sont spécifiques d'un antigène.
+
+## Question
+
+Que forme un anticorps avec son antigène ?
+
+- [ ] Une nouvelle cellule
+- [x] Un complexe immun qui neutralise l'antigène et facilite sa phagocytose
+- [ ] Un virus
+- [ ] Une toxine
+
+> Le complexe est ensuite éliminé.
+
+## Question
+
+Quel est le rôle des lymphocytes T auxiliaires (T4) ?
+
+- [ ] Produire des anticorps
+- [x] Activer les lymphocytes B et T cytotoxiques par des interleukines
+- [ ] Détruire directement les bactéries
+- [ ] Transporter l'oxygène
+
+> Ce sont les cellules cibles du VIH.
+
+## Question
+
+Où se forment et mûrissent les lymphocytes T ?
+
+- [ ] Ils se forment et mûrissent dans la rate
+- [x] Ils naissent dans la moelle osseuse et mûrissent dans le thymus
+- [ ] Ils naissent dans le foie
+- [ ] Ils naissent dans les ganglions et mûrissent dans le cœur
+
+> Les lymphocytes B mûrissent dans la moelle osseuse.
+
+## Question
+
+Qu'est-ce que la sélection clonale ?
+
+- [ ] La destruction de tous les lymphocytes
+- [x] L'activation et la multiplication des seuls lymphocytes qui reconnaissent l'antigène présent
+- [ ] Le clonage d'un individu
+- [ ] La production de globules rouges
+
+> Elle explique la spécificité de la réponse.
+
+## Question
+
+Pourquoi un greffon venant d'une autre personne est-il souvent rejeté ?
+
+- [ ] Parce qu'il manque de sang
+- [x] Parce que ses molécules du CMH sont reconnues comme étrangères par les lymphocytes T
+- [ ] Parce qu'il contient des anticorps
+- [ ] Parce qu'il est trop petit
+
+> On donne des immunosuppresseurs pour limiter le rejet.
+
+## Question
+
+Quel rôle jouent les ganglions lymphatiques ?
+
+- [ ] Ils produisent les hormones
+- [x] Ce sont des lieux de rencontre entre les antigènes et les lymphocytes
+- [ ] Ils filtrent l'urine
+- [ ] Ils fabriquent les globules rouges
+
+> Ils gonflent souvent lors d'une infection.
+
+## Question
+
+Qu'est-ce que le soi ?
+
+- [ ] Un microbe
+- [x] L'ensemble des molécules propres à l'individu, tolérées par son système immunitaire
+- [ ] Un vaccin
+- [ ] Un organe
+
+> Il est caractérisé notamment par les molécules du CMH.
+
+## Question
+
+Que fait un macrophage après avoir phagocyté un microbe ?
+
+- [ ] Il meurt immédiatement
+- [x] Il présente des fragments de l'antigène aux lymphocytes T
+- [ ] Il produit des anticorps
+- [ ] Il se transforme en lymphocyte B
+
+> C'est la présentation de l'antigène, qui déclenche la réponse spécifique.

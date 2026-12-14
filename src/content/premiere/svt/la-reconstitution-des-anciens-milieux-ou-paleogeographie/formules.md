@@ -7,7 +7,7 @@
 | Sables fins, ondes de ripple | courant **faible** | berge, platier |
 | Argiles, stratification fine horizontale | dépôt en **eau calme** | fond de lac, mer profonde |
 | Calcaire à nombreuses coquilles, coraux | eau **chaude, claire, peu profonde** | plateforme carbonatée, récif |
-| Fissures de dessiccation, rillmarks | **émergement** | littoral, plaine exposée |
+| Fissures de dessiccation, rillmarks | **émersion** | littoral, plaine exposée |
 | Évaporites (sel, gypse) | **évaporation** dépassant l’apport | lagune, mer fermée |
 | Argiles noires riches en matière organique | **réduction**, apports organiques | marais, fond lacustre stagnant |
 | Ocre, rouges, nodules de fer | **oxydation** (contact de l’air) | plaine continentale, climat chaud |
@@ -34,27 +34,27 @@
 
 :::remarque Un exemple type de séquence
 Graviers → sables stratifiés (fleuve) ; argiles grises à ammonites (mer ouverte) ; calcaire coquillier (plateforme chaude) ; argiles rouges fissurées (plaine aride).
-Lecture : **transgression** (le fleuve est noyé) puis **régression** (la mer retire et le milieu s’aridise) — deux changements prouverts par la succession des indices, pas par une seule couche.
+Lecture : **transgression** (le fleuve est noyé) puis **régression** (la mer se retire et le milieu s’aridise) — deux changements prouverts par la succession des indices, pas par une seule couche.
 :::
 
 :::formule L’histoire géologique du Sénégal — les trois unités
 | Unité | Âge | Nature | Où (aujourd’hui) |
 | --- | --- | --- | --- |
-| **Bouclier ouest-africain** | Archéen-Proterozoïque (> 2 Ga), orogenèse pan-africaine ~600 Ma | socle **cristallin** : gneiss, granites, schistes | est et sud-est (Kédougou, Tambacounda) |
-| **Bassin sénégalo-mauritanien** | Paléozoïque → Cénozoïque | **sédiments** de marge : grès, craies, phosphates | nord-est et ouest |
+| **Bouclier ouest-africain** | Archéen-Protérozoïque (> 2 Ga), orogenèse pan-africaine ~600 Ma | socle **cristallin** : gneiss, granites, schistes | est et sud-est (Kédougou, Tambacounda) |
+| **Bassin sénégalo-mauritanien** | Mésozoïque → Cénozoïque | **sédiments** de marge : grès, craies, phosphates | nord-est et ouest |
 | **Marge atlantique / Quaternaire** | Crétacé (ouverture de l’Atlantique) → actuel | transgressions, dunes, mangroves | littoral, Casamance |
 :::
 
 :::formule Repères datés du Sénégal
 $$
-\sim 2 \text{ Ga (Birrimien)} \;\to\; \sim 600 \text{ Ma (pan-africain)} \;\to\; \sim 100 \text{ Ma (Cénomanien)} \;\to\; \sim 70 \text{ Ma (phosphates)} \;\to\; \text{Quaternaire (dunes, mangroves)}
+\sim 2 \text{ Ga (Birimien)} \;\to\; \sim 600 \text{ Ma (pan-africain)} \;\to\; \sim 100 \text{ Ma (Cénomanien)} \;\to\; \sim 45 \text{ Ma (phosphates)} \;\to\; \text{Quaternaire (dunes, mangroves)}
 $$
 :::
 
 :::erreur Les erreurs qui coûtent des points
 1. Conclure « mer » sans citer **deux** indices de la coupe.
 2. Inverser transgression et régression : transgression = la **mer gagne**.
-3. Donner un âge sans unité (Ma, Ga) ou dater les phosphates du Précambrien.
+3. Donner un âge sans unité (Ma, Ga) ou dater les phosphates du Précambrien ou du Crétacé (ils sont de l’Éocène).
 4. Décrire le Sénégal sans distinguer **socle** (est) et **bassin** (ouest).
 5. Oublier l’ouverture de l’**Atlantique** comme moteur des dépôts crétacés.
 :::

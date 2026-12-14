@@ -46,3 +46,135 @@ Quel est le déterminant principal de la consommation ?
 - [ ] La taille du panier
 
 > Le **revenu** fixe le niveau général de consommation : $Y \uparrow \Rightarrow C \uparrow$. Les prix orientent surtout la **répartition** du budget entre les biens. C’est aussi pourquoi une pmc élevée fait des transferts sociaux un instrument de relance très efficace.
+
+## Question
+
+Le prix d'un bien baisse. Qu'est-ce que l'effet de revenu ?
+
+- [ ] Le bien remplace les autres
+- [x] Le pouvoir d'achat du consommateur augmente, ce qui lui permet de consommer plus
+- [ ] Le revenu nominal augmente
+- [ ] Le consommateur épargne tout
+
+> La baisse du prix équivaut à un gain de revenu réel.
+
+## Question
+
+Qu'est-ce que l'effet de substitution ?
+
+- [ ] La hausse du revenu
+- [x] Le bien devenu relativement moins cher remplace d'autres biens dans la consommation
+- [ ] L'imitation des voisins
+- [ ] Le refus de réduire sa consommation
+
+> Le consommateur change la composition de ses achats.
+
+## Question
+
+Que devient la consommation quand le revenu augmente ?
+
+- [ ] Elle baisse
+- [x] Elle augmente
+- [ ] Elle reste fixe
+- [ ] Elle devient nulle
+
+> Le revenu est le principal déterminant de la consommation.
+
+## Question
+
+Pourquoi les transferts sociaux vers les ménages modestes ont-ils un fort effet sur la consommation ?
+
+- [ ] Parce que ces ménages épargnent tout
+- [x] Parce que leur propension marginale à consommer est élevée
+- [ ] Parce qu'ils ne paient pas de TVA
+- [ ] Parce qu'ils achètent à l'étranger
+
+> Ils dépensent presque tout le revenu supplémentaire.
+
+## Question
+
+Quelle est l'origine de l'effet de démonstration ?
+
+- [ ] Psychologique (habitude)
+- [x] Sociale (imitation des autres)
+- [ ] Technique (progrès)
+- [ ] Monétaire (taux d'intérêt)
+
+> On consomme pour montrer un statut.
+
+## Question
+
+Quelle est l'origine de l'effet de cliquet ?
+
+- [ ] L'imitation des voisins
+- [x] L'habitude : on refuse de réduire un niveau de vie acquis
+- [ ] La publicité
+- [ ] La hausse des taux d'intérêt
+
+> La consommation résiste à la baisse du revenu.
+
+## Question
+
+Quelle situation illustre l'effet de démonstration ?
+
+- [ ] Un ménage garde son loyer malgré une baisse de salaire
+- [x] Un ménage s'endette pour organiser une cérémonie aussi grande que celle de ses voisins
+- [ ] Un ménage profite d'une baisse du prix du riz
+- [ ] Un ménage épargne en prévision de la rentrée
+
+> La dépense est dictée par le regard des autres.
+
+## Question
+
+Quelle situation illustre l'effet de cliquet ?
+
+- [ ] Un ménage achète plus de riz quand son prix baisse
+- [x] Un ménage dont le revenu baisse garde ses abonnements et l'école privée des enfants
+- [ ] Un ménage imite la tenue de ses voisins
+- [ ] Un ménage reçoit une bourse
+
+> On puise dans l'épargne plutôt que de réduire son train de vie.
+
+## Question
+
+Quelle est la conséquence possible de l'effet de démonstration ?
+
+- [ ] Une hausse de l'épargne
+- [x] Une baisse de l'épargne et une hausse de l'endettement
+- [ ] Une baisse des prix
+- [ ] Une hausse des exportations
+
+> La consommation dépasse ce que permet le revenu.
+
+## Question
+
+Que devient la propension marginale à consommer quand le revenu augmente ?
+
+- [ ] Elle augmente
+- [x] Elle diminue
+- [ ] Elle reste égale à 1
+- [ ] Elle double
+
+> Une part croissante du revenu supplémentaire est épargnée.
+
+## Question
+
+Quel est l'effet d'un crédit à la consommation plus facile à obtenir ?
+
+- [ ] La consommation baisse
+- [x] La consommation augmente
+- [ ] L'épargne augmente forcément
+- [ ] Les prix baissent
+
+> Les ménages peuvent acheter avant d'avoir le revenu.
+
+## Question
+
+Le prix d'un bien augmente. Que devient en général sa consommation ?
+
+- [ ] Elle augmente
+- [x] Elle diminue
+- [ ] Elle ne change jamais
+- [ ] Elle devient infinie
+
+> Les effets de revenu et de substitution jouent alors en sens inverse.

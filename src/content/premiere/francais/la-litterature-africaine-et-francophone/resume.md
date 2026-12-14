@@ -32,7 +32,7 @@ Césaire (*La Tragédie du roi Christophe*, 1963), Soyinka (*Une danse de la for
 | **Cheikh Anta Diop** | l’Afrique a ses civilisations et sa science |
 | **Césaire** | *Discours sur le colonialisme* (1950) : la mission civilisatrice masque la barbarie |
 | **Fanon** | décoloniser l’esprit (*Peau noire, masques blancs*) |
-| **Cabral** | « la culture est le fondement de la liberté » |
+| **Cabral** | « la libération nationale est nécessairement un acte de culture » |
 | **Hountondji** | penser l’Afrique savamment, sans mythifier l’oralité |
 :::
 

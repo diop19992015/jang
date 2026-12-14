@@ -14,7 +14,7 @@ indices:
    - a) Périmètre rizicole aménagé à Richard-Toll.
    - b) Semences de mil plus productives distribuées aux paysans.
    - c) Regroupement de paysans pour vendre l’arachide à Kaolack.
-   - d) Titre foncier délivré à un agriculteur par le PAF.
+   - d) Acte foncier délivré à un agriculteur grâce au cadastre rural (PROCASEF).
    - e) Prix de l’arachide affiché sur un téléphone portable.
 
 2. Explique en trois phrases pourquoi l’irrigation augmente fortement les rendements.
@@ -30,7 +30,7 @@ indices:
 - a) **Eau / irrigation** : aménagement de bassins et canaux dans la vallée du fleuve Sénégal.
 - b) **Techniques / semences** : variétés améliorées, tolérantes à la sécheresse.
 - c) **Organisation / commercialisation** : coopérative, qui négocie les prix et mutualise le stockage.
-- d) **Foncier** : sécurisation de la terre par l’appui au foncier rural (PAF), condition de l’investissement.
+- d) **Foncier** : sécurisation de la terre par le cadastre rural (PROCASEF), condition de l’investissement.
 - e) **Information** : la téléphonie mobile donne accès aux cours du marché en temps réel.
 
 **2. Pourquoi l’irrigation augmente les rendements.**

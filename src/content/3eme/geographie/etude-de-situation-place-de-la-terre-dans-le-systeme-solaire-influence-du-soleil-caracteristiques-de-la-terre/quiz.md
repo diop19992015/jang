@@ -46,3 +46,135 @@ Quelle est la latitude de l'équateur et quelle est sa particularité ?
 - [ ] 15° : c'est la largeur d'un fuseau horaire
 
 > L'**équateur** est le parallèle de **0°** de latitude : il divise la Terre en hémisphère nord et hémisphère sud. C'est le plus grand parallèle du globe.
+
+## Question
+
+Qu'est-ce que le Soleil ?
+
+- [ ] Une planète
+- [x] Une étoile
+- [ ] Un satellite
+- [ ] Une comète
+
+> Le Soleil est une étoile : il produit sa propre lumière et sa chaleur. Les planètes, elles, tournent autour de lui.
+
+## Question
+
+Combien de planètes compte le système solaire ?
+
+- [ ] $6$
+- [x] $8$
+- [ ] $9$
+- [ ] $12$
+
+> Mercure, Vénus, Terre, Mars, Jupiter, Saturne, Uranus et Neptune.
+
+## Question
+
+Quelle est la position de la Terre dans le système solaire ?
+
+- [ ] Première planète à partir du Soleil
+- [ ] Deuxième planète
+- [x] Troisième planète, entre Vénus et Mars
+- [ ] Cinquième planète
+
+> La Terre est la 3e planète à partir du Soleil, à environ $150$ millions de km.
+
+## Question
+
+Combien de temps la Terre met-elle pour faire un tour complet autour du Soleil ?
+
+- [ ] $24$ heures
+- [ ] $30$ jours
+- [x] Environ $365$ jours et $6$ heures
+- [ ] $10$ ans
+
+> C'est la révolution : elle dure environ $365{,}25$ jours, d'où une année bissextile tous les quatre ans.
+
+## Question
+
+Quelles sont les deux causes des saisons ?
+
+- [ ] La rotation de la Terre et la Lune.
+- [x] L'inclinaison de l'axe de la Terre et sa révolution autour du Soleil.
+- [ ] La distance variable entre la Terre et la Lune.
+- [ ] Les vents et les nuages.
+
+> L'axe incliné de $23{,}5°$ fait varier, au cours de l'année, la hauteur du Soleil et la durée du jour.
+
+## Question
+
+Que se passe-t-il le jour d'un équinoxe ?
+
+- [x] Le jour et la nuit ont la même durée partout sur la Terre.
+- [ ] La nuit dure $24$ heures partout.
+- [ ] C'est le jour le plus long de l'année.
+- [ ] La Terre s'arrête de tourner.
+
+> Aux équinoxes (vers le 21 mars et le 23 septembre), le jour et la nuit durent chacun environ $12$ heures.
+
+## Question
+
+Quel méridien sert d'origine pour mesurer les longitudes ?
+
+- [ ] L'équateur
+- [ ] Le tropique du Cancer
+- [x] Le méridien de Greenwich
+- [ ] Le méridien de Dakar
+
+> Le méridien de Greenwich (près de Londres) a pour longitude $0°$.
+
+## Question
+
+À quelle latitude se trouvent les tropiques ?
+
+- [ ] $0°$
+- [x] Environ $23{,}5°$ nord et sud
+- [ ] $45°$ nord et sud
+- [ ] $90°$ nord et sud
+
+> Les tropiques du Cancer (N) et du Capricorne (S) limitent la zone où le Soleil peut passer à la verticale.
+
+## Question
+
+Combien de degrés de longitude correspondent à un décalage d'une heure ?
+
+- [ ] $1°$
+- [ ] $10°$
+- [x] $15°$
+- [ ] $24°$
+
+> $360° \div 24\ \text{h} = 15°$ par heure : c'est la largeur d'un fuseau horaire.
+
+## Question
+
+Il est $12$ h à Greenwich. Quelle heure solaire est-il dans un lieu situé à $45°$ est ?
+
+- [ ] $9$ h
+- [ ] $12$ h
+- [x] $15$ h
+- [ ] $18$ h
+
+> $45° \div 15° = 3$ h. À l'est, on ajoute : $12 + 3 = 15$ h.
+
+## Question
+
+Pourquoi fait-il plus chaud à l'équateur qu'aux pôles ?
+
+- [ ] Parce que l'équateur est plus proche du Soleil.
+- [x] Parce que les rayons du Soleil y arrivent presque à la verticale et concentrent leur énergie.
+- [ ] Parce qu'il y a plus de nuages aux pôles qu'à l'équateur.
+- [ ] Parce que la Terre tourne plus vite aux pôles.
+
+> Aux pôles, les rayons arrivent de biais : la même énergie se répartit sur une plus grande surface.
+
+## Question
+
+Le 21 décembre, quelle saison commence dans l'hémisphère sud ?
+
+- [ ] L'hiver
+- [ ] Le printemps
+- [ ] L'automne
+- [x] L'été
+
+> Les saisons sont inversées entre les deux hémisphères : solstice d'hiver au nord, solstice d'été au sud.

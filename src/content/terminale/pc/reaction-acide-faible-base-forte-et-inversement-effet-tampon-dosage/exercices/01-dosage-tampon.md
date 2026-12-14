@@ -70,7 +70,7 @@ $$
 \boxed{pH = 14 - 5{,}3 = 8{,}7}
 $$
 
-Le pH d’équivalence est bien **supérieur à 7** : le sel d’éthanoate hydrolyse l’eau en produisant des $OH^-$. L’indicateur adapté est la **phénolphtaléin** (virage 8 – 10).
+Le pH d’équivalence est bien **supérieur à 7** : le sel d’éthanoate hydrolyse l’eau en produisant des $OH^-$. L’indicateur adapté est la **phénolphtaléine** (virage 8 – 10).
 
 **4. pH à la demi-équivalence.**
 

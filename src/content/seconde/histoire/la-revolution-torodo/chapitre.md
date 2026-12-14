@@ -7,8 +7,8 @@ duree: 20
 demo: false
 statut: publie
 objectifs:
-  - Situer le Fouta Toro avant 1727 et ses tensions sociales
-  - Expliquer la révolution Torodo de 1727
+  - Situer le Fouta Toro avant 1776 et ses tensions sociales
+  - Expliquer la révolution Torodo de 1776
   - Décrire l’organisation du nouvel État
   - Analyser la place de la révolution dans la poussée islamique en Afrique de l’Ouest et son héritage
 partie: L’Afrique du XVIIIe siècle à la veille de la poussée impérialiste

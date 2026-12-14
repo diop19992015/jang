@@ -38,8 +38,8 @@ indices:
 
 **1. Demi-équations.**
 
-- Anode (oxydation) : $\mathrm{Zn \rightarrow Zn^{2+} + 2\\ e^-}$
-- Cathode (réduction) : $\mathrm{Cu^{2+} + 2\\ e^- \rightarrow Cu}$
+- Anode (oxydation) : $\mathrm{Zn \rightarrow Zn^{2+} + 2\ e^-}$
+- Cathode (réduction) : $\mathrm{Cu^{2+} + 2\ e^- \rightarrow Cu}$
 
 **2. Réaction globale et sens des électrons.**
 

@@ -23,7 +23,7 @@ Le magma en profondeur perd sa chaleur lentement : les cristaux ont le temps de 
 | Taille des cristaux | grands, visibles à l’œil nu | microscopiques (ou verre) |
 | Couleur | claire (quartz, feldspath) | **sombre** (olivine, pyroxène) |
 | Densité | ≈ 2,7 | ≈ 3 (plus lourd) |
-| Exemple sénégalais | massifs de l’est, granulats | **Cap-Vert**, Bandia |
+| Exemple sénégalais | massifs du sud-est (Kédougou) | presqu’île du **Cap-Vert** (Dakar), Diack |
 | Exemple d’usage | pavage, ballast, monument | ballast, terrassement, fondations |
 :::
 

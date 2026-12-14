@@ -10,7 +10,7 @@ demo: false
 ## L’essentiel du chapitre
 
 :::formule La fiche d’identité
-**Révolution Torodo** : en **1727**, dans le **Fouta Toro** (vallée moyenne du fleuve Sénégal), les **torodos** (marabouts et érudits pulaar) renversent la dynastie **Denianke** et instaurent un **imamat**, État dirigé selon la **loi islamique**.
+**Révolution Torodo** : en **1776**, dans le **Fouta Toro** (vallée moyenne du fleuve Sénégal), les **torodos** (marabouts et érudits pulaar) renversent la dynastie **Denianke** et instaurent un **imamat**, État dirigé selon la **loi islamique**.
 :::
 
 :::formule Les trois causes
@@ -20,7 +20,7 @@ demo: false
 :::
 
 :::formule Ce que change la révolution
-| Avant 1727 | Après 1727 |
+| Avant 1776 | Après 1776 |
 | --- | --- |
 | dynastie Denianke | **imamat** (imams issus des torodos) |
 | pouvoir traditionnel | pouvoir fondé sur la **loi islamique** |
@@ -33,14 +33,14 @@ demo: false
 
 ## Méthode express
 
-1. **Situer** : Fouta Toro, vallée du fleuve Sénégal, 1727.
+1. **Situer** : Fouta Toro, vallée du fleuve Sénégal, 1776.
 2. **Nommer les acteurs** : les **torodos** (Toroɓe), marabouts pulaar.
 3. **Citer le régime renversé** : la dynastie **Denianke**.
 4. **Décrire le régime nouveau** : imamat, charia, imams, **zakat**.
 5. **Conclure par l’importance** : poussée islamique + lien avec El Hadji Omar Tall.
 
 :::erreur Les erreurs qui coûtent des points
-1. Oublier la date **1727** ou le lieu **Fouta Toro** (confondu avec le Fouta Djallon).
+1. Oublier la date **1776** ou le lieu **Fouta Toro** (confondu avec le Fouta Djallon).
 2. Appeler les dirigeants « rois wolofs » : ce sont des **imams torodos**.
 3. Présenter la révolution comme une révolte populaire moderne : c’est un **changement d’élite et de régime** au nom de la religion.
 4. Rester sur la révolution sans montrer son **suite** (poussée islamique, El Hadji Omar Tall).
@@ -55,6 +55,6 @@ demo: false
 - **Charia** : loi religieuse islamique.
 - **Zakat** : aumône religieuse, impôt islamique.
 - **Marabout** : lettré musulman, maître de la religion.
-- **Denianke** : dynastie qui régnait sur le Fouta Toro avant 1727.
+- **Denianke** : dynastie qui régnait sur le Fouta Toro avant 1776.
 - **Jihad** : effort (souvent armé) au nom de la réforme religieuse.
 - **Poussée islamique** : vague de réformes et d’États musulmans en Afrique de l’Ouest (XVIIIe-XIXe s.).

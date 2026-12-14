@@ -71,7 +71,7 @@ Les explorateurs ne marchent pas seuls. Ils sont accompagnés de **guides, inter
 
 ### René Caillié (1800-1838)
 
-Parti de **Rufisque (Sénégal)** en 1827, il se fait passer pour un commerçant musulman, atteint **Tombouctou en février 1828** et revient en Europe : il est le premier Européen à en revenir vivant. Sa réussite tient à sa préparation et à l’appui des populations qu’il traverse.
+Préparé au Sénégal (Saint-Louis, séjour chez les Brakna), il part en avril 1827 de **Kakondy, sur le Rio Nunez** (Guinée actuelle), se fait passer pour un commerçant musulman, atteint **Tombouctou le 20 avril 1828** et revient en Europe par le Sahara et le Maroc : il est le premier Européen à en revenir vivant. Sa réussite tient à sa préparation et à l’appui des populations qu’il traverse.
 
 ### David Livingstone (1813-1873)
 
@@ -127,7 +127,7 @@ Ces conquêtes se déroulent après le **congrès de Berlin (1884-1885)**, qui f
 
 Le Sénégal tient une place à part dans l’histoire des explorations :
 
-- **René Caillié** part de Rufisque en 1827 ; le Sénégal est le point de départ de l’exploration du Soudan occidental ;
+- **René Caillié** se prépare au Sénégal (Saint-Louis) avant de partir du Rio Nunez en 1827 ; le Sénégal est la base de l’exploration du Soudan occidental ;
 - le gouverneur **Faidherbe (1854-1861)** fait du Sénégal la base des expéditions françaises vers l’intérieur (Cayor, Djolof, Saint-Louis) ;
 - les missionnaires spiritans et protestants s’installent au Sénégal et en Casamance dès la seconde moitié du XIXe siècle et y créent les premières écoles ;
 - les missions militaires vers le Soudan (Voulet-Chanoine, 1898-1900) partent du Sénégal : c’est pourquoi la colonie du Sénégal est appelée la **« porte de l’Afrique-Occidentale française »**.

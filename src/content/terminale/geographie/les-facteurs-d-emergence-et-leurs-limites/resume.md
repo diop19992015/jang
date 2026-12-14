@@ -23,7 +23,7 @@ demo: false
 | Pays | Force principale | Repère |
 | --- | --- | --- |
 | Chine | industrie, export, technologie | 2e PIB mondial, 1er exportateur |
-| Inde | services, informatique, jeunesse | 2e population mondiale |
+| Inde | services, informatique, jeunesse | 1re population mondiale (depuis 2023) |
 | Brésil | agriculture, mines, pétrole | 10e PIB mondial |
 | Russie | gaz et pétrole | puissance énergétique |
 | Afrique du Sud | mines, finance | porte d’entrée de l’Afrique |
@@ -51,7 +51,7 @@ demo: false
 :::
 
 :::formule Le Sénégal et les émergents
-PIB d’environ 28 milliards $ (pas un pays émergent) mais investissements **chinois** (ports, fer), **turcs** (bâtiment), **indiens** (pharmacie), **brésiliens** (fertilisants) : les émergents diversifient la coopération africaine au-delà de l’Europe et des États-Unis.
+PIB d’environ 30 milliards $ (pas un pays émergent) mais investissements **chinois** (autoroutes, parc industriel), **turcs** (bâtiment, stade), **indiens** (chimie : ICS) : les émergents diversifient la coopération africaine au-delà de l’Europe et des États-Unis.
 :::
 
 ## Méthode express

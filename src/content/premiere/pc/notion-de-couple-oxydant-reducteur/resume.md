@@ -15,11 +15,11 @@ objectifs:
 
 :::formule Oxydation et réduction
 $$
-\text{Oxydation : perte d'électrons} \quad (\mathrm{X \rightarrow X^{n+} + n\\ e^-})
+\text{Oxydation : perte d'électrons} \quad (\mathrm{X \rightarrow X^{n+} + n\ e^-})
 $$
 
 $$
-\text{Réduction : gain d'électrons} \quad (\mathrm{Y^{m+} + m\\ e^- \rightarrow Y})
+\text{Réduction : gain d'électrons} \quad (\mathrm{Y^{m+} + m\ e^- \rightarrow Y})
 $$
 
 - Oxydation → degré d’oxydation **augmente** ; réduction → il **diminue**.
@@ -28,7 +28,7 @@ $$
 
 :::formule Couple oxydant-réducteur
 $$
-\mathrm{Ox + n\\ e^- \rightleftharpoons Red} \qquad \text{noté } \mathrm{Ox/Red}
+\mathrm{Ox + n\ e^- \rightleftharpoons Red} \qquad \text{noté } \mathrm{Ox/Red}
 $$
 
 | | Oxydant | Réducteur |
@@ -44,7 +44,7 @@ $$
 $$
 
 $$
-\mathrm{Zn^{2+} + 2\\ e^- \rightleftharpoons Zn} \qquad \mathrm{Fe^{3+} + e^- \rightleftharpoons Fe^{2+}}
+\mathrm{Zn^{2+} + 2\ e^- \rightleftharpoons Zn} \qquad \mathrm{Fe^{3+} + e^- \rightleftharpoons Fe^{2+}}
 $$
 :::
 
@@ -58,7 +58,7 @@ Zn = **réducteur** (s’oxyde, perd $2\ \mathrm{e^-}$) ; $\mathrm{Cu^{2+}}$ = *
 
 :::formule Demi-équation équilibrée (milieu acide)
 $$
-\mathrm{MnO_4^- + 8\\ H^+ + 5\\ e^- \rightarrow Mn^{2+} + 4\\ H_2O}
+\mathrm{MnO_4^- + 8\ H^+ + 5\ e^- \rightarrow Mn^{2+} + 4\ H_2O}
 $$
 
 Électrons à **gauche** = réduction ; à **droite** = oxydation.

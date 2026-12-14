@@ -17,7 +17,7 @@ indices:
 
 **Document B.** Coupe topographique correspondante : profil allant de 50 m à 1 400 m puis redescendant à 100 m ; exagération verticale 1/500.
 
-**Document C.** Carte du Sénégal : Fouta Djallon (1 538 m), Niayes (< 50 m), fleuves et barrages (Manantali, Kaolack).
+**Document C.** Carte du Sénégal et de ses voisins : collines de Kédougou (≈ 600 m), Fouta-Djalon guinéen (1 538 m), Niayes (< 50 m), fleuves et barrages (Manantali, Diama).
 
 **Partie A. Étude du document A** (6 points)
 1. Identifiez la nature du document et sa légende de référence. (2 pts)
@@ -63,7 +63,7 @@ L’**exagération verticale** est le fait d’amplifier l’axe des hauteurs pa
 
 **7. Synthèse (6 pts).**
 
-La connaissance du relief explique l’occupation des terres au Sénégal. Sur les **plateaux** du Fouta Djallon et du Boundou (200 à **1 538 m**), le socle ancien et les pentes modérées favorisent l’**élevage** et les cultures de sècheresse (**mil**, **arachide**) ; ces hauteurs captent aussi les pluies de l’hivernage et alimentent les fleuves et **barrages** (Manantali, Kaolack), ce qui irrigue les plaines. Dans les **plaines** des **Niayes** (< 50 m) et de **Casamance**, les terres basses, humides et fertiles sont consacrées au **maraîchage** (marchés de Dakar) et à la **riziculture**, tandis que les zones marécageuses abritent les **mangroves**, pépinières de poissons. Enfin, les reliefs sableux du **Ferlo** imposent l’élevage extensif et la lutte contre les **dunes**. Le relief agit donc comme une grille de lecture : il détermine l’eau, les cultures, l’élevage et la localisation des villes.
+La connaissance du relief explique l’occupation des terres au Sénégal. Sur les **bas plateaux** du Boundou et du Ferlo et les collines de Kédougou (environ **600 m** au plus), les sols pauvres et les pentes modérées favorisent l’**élevage** et les cultures de sècheresse (**mil**, **arachide**) ; le **Fouta-Djalon** guinéen voisin alimente les fleuves et les **barrages** (Manantali, Diama), ce qui irrigue les plaines. Dans les **plaines** des **Niayes** (< 50 m) et de **Casamance**, les terres basses, humides et fertiles sont consacrées au **maraîchage** (marchés de Dakar) et à la **riziculture**, tandis que les zones marécageuses abritent les **mangroves**, pépinières de poissons. Enfin, les reliefs sableux du **Ferlo** imposent l’élevage extensif et la lutte contre les **dunes**. Le relief agit donc comme une grille de lecture : il détermine l’eau, les cultures, l’élevage et la localisation des villes.
 
 **8. Importance de la coupe (2 pts).**
 

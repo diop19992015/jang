@@ -105,7 +105,7 @@ Trois choses distinctes : le **syndicalisme** agit dans l’usine, le **socialis
 | --- | --- |
 | Journée de 8 heures en 1889 (symbole du 1er mai) | internationale |
 | Lois sur les retraites ouvrières | France, 1910 |
-| **40 heures** hebdomadaires | France, 1936 (accords de Matignon) |
+| **40 heures** hebdomadaires | France, 1936 (loi du Front populaire, après les accords de Matignon) |
 | Sécurité sociale | France, 1945 |
 :::
 
@@ -114,7 +114,7 @@ Trois choses distinctes : le **syndicalisme** agit dans l’usine, le **socialis
 :::formule L’action collective au Sénégal
 | Forme | Exemple sénégalais |
 | --- | --- |
-| **Associations** | confrèries, associations de paysans (arachide), mutuelles |
+| **Associations** | confréries, associations de paysans (arachide), mutuelles |
 | **Syndicats** | syndicats d’ouvriers et de fonctionnaires (Dakar, Saint-Louis) |
 | **Presse** | journaux d’élites africaines (au XIXe-XXe s.) |
 | **Grèves** | grèves des cheminots et fonctionnaires au XXe siècle |

@@ -16,7 +16,7 @@ Carte du Sénégal avec trois isohyètes : 400 mm au nord (passant par Matam), 8
 
 **Document 2 — Carte de la densité de population**
 
-Carte en trois teintes : très foncée pour la péninsule du Cap-Vert (Dakar), foncée pour le plateau de Thiès, les Niayes, la côte et les fleuves, claire pour le nord-est (Matam, Guidimaka) et le centre-est (ferme du Niayolo).
+Carte en trois teintes : très foncée pour la péninsule du Cap-Vert (Dakar), foncée pour le plateau de Thiès, les Niayes, la côte et les fleuves, claire pour le nord-est (Matam, Guidimaka) et le Ferlo (centre-nord).
 
 **Document 3 — Tableau : occupation des sols et activités**
 
@@ -24,8 +24,8 @@ Carte en trois teintes : très foncée pour la péninsule du Cap-Vert (Dakar), f
 | --- | --- | --- |
 | Nord sahélien | sables pauvres | élevage extensif, mil |
 | Bassin arachidier | fersiallitiques | arachide, mil, sorgho |
-| Niayes | sols irrigués | maraîchage, arachide irriguée |
-| Casamance | sols fertiles, mangroves | riz, pêche, cacao |
+| Niayes | sols irrigués | maraîchage irrigué |
+| Casamance | sols fertiles, mangroves | riz, pêche, anacarde |
 | Sud-est (Kédougou) | sols forestiers | cultures vivrières, or |
 
 ---
@@ -59,7 +59,7 @@ La **mousson** est le vent d’ouest humide qui traverse l’Atlantique et appor
 
 **3. Pluies et cultures.**
 
-Les zones où les pluies dépassent **400 mm** permettent l’**arachide** et le **mil** (bassin arachidier, soudanien), tandis que les régions dépassant **800 mm** (Casamance, sud-est) autorisent les cultures plus exigeantes comme le **riz**, le **cacao** et le **café**. À l’inverse, sous 400 mm, seuls l’élevage extensif et le mil résistant subsistent.
+Les zones où les pluies dépassent **400 mm** permettent l’**arachide** et le **mil** (bassin arachidier, soudanien), tandis que les régions dépassant **800 mm** (Casamance, sud-est) autorisent les cultures plus exigeantes comme le **riz**, les **agrumes** et l’**anacarde** (noix de cajou). À l’inverse, sous 400 mm, seuls l’élevage extensif et le mil résistant subsistent.
 
 **4. Le peuplement.**
 
@@ -84,7 +84,7 @@ Oui, le Sénégal est un espace très inégalement peuplé et aménagé. Le peup
 **Barème indicatif (10 points)**
 - Q1 : 1,5 pt (gradient nord-sud 0,75, chiffres 0,75)
 - Q2 : 1 pt (vent d’ouest, saison juil.-oct.)
-- Q3 : 1,5 pt (400 mm → arachide/mil 0,75, 800 mm → riz/cacao 0,75)
+- Q3 : 1,5 pt (400 mm → arachide/mil 0,75, 800 mm → riz/anacarde 0,75)
 - Q4 : 1,5 pt (zones denses 0,75, zones claires 0,75)
 - Q5 : 1 pt (capitale, port, emplois)
 - Q6 : 0,5 pt (sécheresse, sols pauvres)

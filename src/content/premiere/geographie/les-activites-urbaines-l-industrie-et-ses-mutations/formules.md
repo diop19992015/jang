@@ -4,8 +4,8 @@
 | Branche | Transformation | Exemple sénégalais |
 | --- | --- | --- |
 | **Agroalimentaire** | produits agricoles et de la pêche | huileries, conserveries |
-| **Cimenterie** | pierre → ciment | Kaolack, Thiès |
-| **Énergie / hydrocarbures** | gaz, pétrole | **pôle gazier de Taïba** |
+| **Cimenterie** | calcaire → ciment | Rufisque, Pout (Thiès) |
+| **Énergie / hydrocarbures** | gaz, pétrole | **Sangomar** (pétrole), gaz offshore, raffinerie de Mbao |
 | **Textile / cuir** | fibres, peaux → vêtements | ateliers de Dakar |
 | **Matériaux** | acier, bois, verre | construction |
 | **Chimie** | produits chimiques | engrais, peintures |
@@ -19,7 +19,7 @@
 | **Main-d’œuvre** | qui va travailler ? | Dakar, Thiès |
 | **Transport** | comment acheminer ? | port de Dakar |
 | **Matières premières** | où sont les matières ? | sucrerie près de la canne |
-| **Énergie** | quelle électricité, quel prix ? | Taïba (gaz) |
+| **Énergie** | quelle électricité, quel prix ? | centrales thermiques, éolien de Taïba Ndiaye |
 | **Capitaux** | qui finance ? | banques de Dakar |
 | **Aménagement** | quelles zones d’accueil ? | zones industrielles, ZES |
 
@@ -57,7 +57,7 @@
 :::
 
 :::remarque Les pôles du Sénégal
-**Dakar-ouest** (agroalimentaire, métallurgie, port) · **Thiès** (cimenterie, textile, pôle gazier de **Taïba**) · **Kaolack** (cimenterie, transformation de l’arachide) · **Diamniadio** (nouvelles zones industrielles).
+**Dakar-Rufisque** (agroalimentaire, raffinerie, cimenterie, port) · **région de Thiès** (cimenteries de Pout et Kirène, phosphates et chimie de **Taïba-Mboro**) · **Kaolack** (huilerie d’arachide, sel) · **Diamniadio** (nouvelles zones industrielles).
 
 :::
 

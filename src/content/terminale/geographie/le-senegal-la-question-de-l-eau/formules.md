@@ -18,7 +18,7 @@
 | Barrage de Manantali | fleuve Sénégal (Mali) | électricité, régularisation, irrigation |
 | Barrage de Diama | embouchure du fleuve Sénégal | blocage de l’eau de mer (anti-salinisation) |
 | Conduite du Lac de Guiers | nord → Dakar | eau potable (≈ 180 km) |
-| Usines de dessalement | Dakar | eau potable complémentaire |
+| Dessalement (usine des Mamelles) | Dakar | eau potable complémentaire |
 | Forages et puits | Sahel et villages | eau potable locale |
 :::
 

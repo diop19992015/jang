@@ -10,7 +10,7 @@
 | **1884** | loi **Waldeck-Rousseau** : syndicats autorisés | France |
 | 1895 | création de la **CGT** | France |
 | 1906 | **Charte d’Amiens** (autonomie du syndicalisme) | France |
-| 1936 | **40 heures** et congés payés (accords de Matignon) | France |
+| 1936 | **40 heures** et congés payés (lois du Front populaire) ; hausses de salaires (accords de Matignon) | France |
 | 1945 | **Sécurité sociale** | France |
 :::
 
@@ -76,5 +76,5 @@
 :::
 
 :::remarque Une phrase de synthèse
-« Si le syndicalisme européen est né dans les usines de Manchester, le Sénégal a développé ses propres formes d’action collective — confrèries, coopératives, presse et syndicats — qui ont préparé la conquête de l’indépendance en 1960. »
+« Si le syndicalisme européen est né dans les usines de Manchester, le Sénégal a développé ses propres formes d’action collective — confréries, coopératives, presse et syndicats — qui ont préparé la conquête de l’indépendance en 1960. »
 :::

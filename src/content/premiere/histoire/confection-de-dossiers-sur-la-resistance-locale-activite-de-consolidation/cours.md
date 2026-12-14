@@ -10,7 +10,7 @@ objectifs:
 ---
 
 :::remarque À quoi ça sert au BAC ?
-Cette activité de consolidation t’apprend à **constituer un dossier** et à le présenter à l’oral — une compétence évaluée au BAC (oral, épreuve pratique) et utile pour tout commentaire de documents. Tu apprends à **chercher des sources**, à les **classer**, à **rédiger une présentation** et à **répondre aux questions** sur une résistance locale sénégalaise : Lat Dior au Cayor, Aline Sitoé Diata en Casamance, Sidya Njie au Futa Toro. Les séries L, S1, S2, S3, S4 et S5 travaillent le même chapitre.
+Cette activité de consolidation t’apprend à **constituer un dossier** et à le présenter à l’oral — une compétence évaluée au BAC (oral, épreuve pratique) et utile pour tout commentaire de documents. Tu apprends à **chercher des sources**, à les **classer**, à **rédiger une présentation** et à **répondre aux questions** sur une résistance locale sénégalaise : Lat Dior au Cayor, Sidya Ndaté Yalla Diop au Waalo, Aline Sitoé Diatta en Casamance. Les séries L, S1, S2, S3, S4 et S5 travaillent le même chapitre.
 :::
 
 ## De quoi parle-t-on ?
@@ -53,8 +53,8 @@ Un dossier sans source n’existe pas : chaque document porte son **titre**, son
 | **Témoignage** | la mémoire | récits de familles, griots |
 :::
 
-:::exemple Dossier : Aline Sitoé Diata
-Thème : « La résistance de Casamance en 1903 ». Documents : rapport administratif de 1903 ; carte de la Casamance ; photographie du Cercle ; article de presse contemporain ; extrait du livre d’histoire sénégalais. Problématique : « Comment une femme a-t-elle organisé la résistance à la pénétration française en Casamance ? »
+:::exemple Dossier : Aline Sitoé Diatta
+Thème : « Aline Sitoé Diatta et la résistance de la Casamance (1942-1943) ». Documents : extrait d’un ouvrage d’historien ; carte de la Basse-Casamance (Kabrousse, Ziguinchor) ; témoignage recueilli auprès d’anciens de Kabrousse ; photographie d’un lieu de mémoire (le stade de Ziguinchor qui porte son nom) ; article de presse sur une commémoration. Problématique : « Comment une jeune prêtresse a-t-elle organisé, sans armes, le refus des réquisitions coloniales en Casamance, et pourquoi est-elle devenue une figure nationale ? »
 :::
 
 :::erreur Attention
@@ -113,8 +113,8 @@ Une succession de dates sans **problématique** ni **fil conducteur** est un cat
 | Région | Résistant | Dates | Angle |
 | --- | --- | --- | --- |
 | **Cayor** | **Lat Dior** | 1871-1886 | guerre de brousse, voie ferrée |
-| **Futa Toro** | **Sidya Njie** | 1850s-1860s | refus de la pénétration |
-| **Casamance** | **Aline Sitoé Diata** | 1903 | résistance féminine |
+| **Waalo** | **Sidya Ndaté Yalla Diop** | années 1870 | prince formé par les Français, puis rebelle déporté |
+| **Casamance** | **Aline Sitoé Diatta** | 1942-1943 | résistance non violente d’une femme prêtresse |
 | **Baol** | rois du Baol | 1850s-1860s | traités et alliances |
 | **Sénégal** | **Cheikh Ahmadou Bamba** | 1895-1902 | résistance culturelle, exil |
 | **Touba** | mourides | dès 1880s | résistance spirituelle |
@@ -130,5 +130,5 @@ Une succession de dates sans **problématique** ni **fil conducteur** est un cat
 - Chaque document porte **titre, auteur, date, origine** — sans exception.
 - Le plan suit toujours : **présenter → expliquer → analyser → conclure**.
 - L’exposé dure environ **10 minutes** : 2 d’intro, 8 de développement, 1 de conclusion.
-- Les sujets sénégalais : **Lat Dior**, **Aline Sitoé Diata**, **Sidya Njie**, **Ahmadou Bamba**.
+- Les sujets sénégalais : **Lat Dior**, **Sidya Ndaté Yalla Diop**, **Ahmadou Bamba**, **Aline Sitoé Diatta**.
 - Répondre aux questions : **reformuler, idée, exemple** — jamais un « je ne sais pas » nu.

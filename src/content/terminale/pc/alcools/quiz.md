@@ -46,3 +46,135 @@ Que devient la solution de permanganate de potassium si on l’ajoute à un alco
 - [ ] Elle produit un dégagement de gaz inodore
 
 > Le $MnO_4^-$ (violet) oxyde l’alcool et se réduit en $Mn^{2+}$ presque incolore : la décoloration révèle la présence d’un alcool primaire ou secondaire oxydable.
+
+## Question
+
+Quel est le nom de $CH_3-CH_2-CH_2-OH$ ?
+
+- [ ] Propan-2-ol
+- [x] Propan-1-ol
+- [ ] Propanal
+- [ ] Propanone
+
+> Le groupe $-OH$ est porté par le carbone 1.
+
+## Question
+
+Quelle est la classe du 2-méthylpropan-2-ol $(CH_3)_3C-OH$ ?
+
+- [ ] Primaire
+- [ ] Secondaire
+- [x] Tertiaire
+- [ ] Ce n'est pas un alcool
+
+> Le carbone fonctionnel est lié à trois atomes de carbone.
+
+## Question
+
+Quelle est la formule générale d'un alcool saturé non cyclique ?
+
+- [ ] $C_nH_{2n}O$
+- [x] $C_nH_{2n+2}O$
+- [ ] $C_nH_{2n}O_2$
+- [ ] $C_nH_{2n+1}$
+
+> Exemple : l'éthanol $C_2H_6O$.
+
+## Question
+
+Combien d'alcools isomères ont pour formule brute $C_4H_{10}O$ ?
+
+- [ ] Deux
+- [ ] Trois
+- [x] Quatre
+- [ ] Six
+
+> Butan-1-ol, butan-2-ol, 2-méthylpropan-1-ol et 2-méthylpropan-2-ol.
+
+## Question
+
+Que produit l'oxydation ménagée d'un alcool secondaire ?
+
+- [ ] Un aldéhyde
+- [x] Une cétone
+- [ ] Un acide carboxylique
+- [ ] Un alcène
+
+> Le propan-2-ol donne la propanone.
+
+## Question
+
+Quel test distingue un aldéhyde d'une cétone ?
+
+- [ ] Le test à la DNPH, positif pour les deux
+- [x] La liqueur de Fehling, qui donne un précipité rouge brique avec l'aldéhyde seulement
+- [ ] Le papier pH
+- [ ] L'eau de chaux
+
+> Le réactif de Schiff et le réactif de Tollens permettent aussi de les distinguer.
+
+## Question
+
+Quel résultat donne la DNPH avec un aldéhyde ou une cétone ?
+
+- [ ] Une solution incolore
+- [x] Un précipité jaune orangé
+- [ ] Un dégagement gazeux
+- [ ] Un précipité blanc
+
+> Ce test caractérise le groupe carbonyle.
+
+## Question
+
+Que devient une solution acidifiée de dichromate de potassium qui oxyde un alcool ?
+
+- [ ] Elle reste orange
+- [x] Elle passe de l'orange au vert
+- [ ] Elle devient rose
+- [ ] Elle devient bleue
+
+> Les ions dichromate sont réduits en ions chrome(III), verts.
+
+## Question
+
+Quelle est l'équation de la fermentation alcoolique du glucose ?
+
+- [ ] $C_6H_{12}O_6 + 6\,O_2 \rightarrow 6\,CO_2 + 6\,H_2O$
+- [x] $C_6H_{12}O_6 \rightarrow 2\,C_2H_5OH + 2\,CO_2$
+- [ ] $C_2H_5OH \rightarrow C_2H_4 + H_2O$
+- [ ] $C_6H_{12}O_6 \rightarrow 6\,C + 6\,H_2O$
+
+> Elle est réalisée par des levures, sans dioxygène.
+
+## Question
+
+Que produit le chauffage de l'éthanol vers $140\ {}^{\circ}\mathrm{C}$ en présence d'acide sulfurique ?
+
+- [ ] De l'éthylène
+- [x] Un éther-oxyde, l'éthoxyéthane
+- [ ] De l'acide éthanoïque
+- [ ] Du méthanol
+
+> C'est une déshydratation intermoléculaire ; vers $170\ {}^{\circ}\mathrm{C}$, on obtient de l'éthylène.
+
+## Question
+
+Que donne la déshydratation du butan-2-ol, d'après la règle de Saytzeff ?
+
+- [ ] Du but-1-ène majoritaire
+- [x] Du but-2-ène majoritaire
+- [ ] Du butane
+- [ ] De la butanone
+
+> L'alcène le plus substitué se forme en plus grande quantité.
+
+## Question
+
+Que produit l'action du sodium sur l'éthanol ?
+
+- [ ] De l'éthylène et de l'eau
+- [x] De l'éthanolate de sodium et du dihydrogène
+- [ ] De l'acide éthanoïque
+- [ ] Du dioxyde de carbone
+
+> La réaction est moins vive qu'avec l'eau.

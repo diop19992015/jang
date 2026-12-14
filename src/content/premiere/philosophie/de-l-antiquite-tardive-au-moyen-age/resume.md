@@ -20,7 +20,7 @@ source: https://samacours.com/programmes/premiere/philosophie
 | --- | --- | --- | --- |
 | **Épicurisme** | Épicure | le plaisir mesuré, l’***ataraxie*** (absence de trouble) | « Cache-toi ! » |
 | **Stoïcisme** | Zénon (Épictète, Sénèque) | la **vertu** : distinguer ce qui dépend de nous | « Supporte ! » |
-| **Scepticisme** | Pyrrhon (Sextus Empiricus) | l’***epochè*** : suspension du jugement | « Suspend ton jugement » |
+| **Scepticisme** | Pyrrhon (Sextus Empiricus) | l’***epochè*** : suspension du jugement | « Suspends ton jugement » |
 :::
 
 :::formule Épicure : les trois catégories de désirs
@@ -42,7 +42,7 @@ $$
 | --- | --- | --- |
 | **Augustin** (354-430, Afrique) | la foi **précède** : crois pour comprendre | *crede ut intelligas* |
 | **Averroès** (1126-1198, Cordoue) | raison et révélation : **domaines distincts** | la raison démontre, la foi enseigne |
-| **Thomas d’Aquain** (1225-1274) | **accord** : deux voies complémentaires | « la grâce perfectionne la nature » |
+| **Thomas d’Aquin** (1225-1274) | **accord** : deux voies complémentaires | « la grâce perfectionne la nature » |
 | **Ockham** (1285-1347) | la raison a des **limites** | rasoir d’Ockham |
 :::
 

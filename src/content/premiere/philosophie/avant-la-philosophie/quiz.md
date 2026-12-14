@@ -46,3 +46,135 @@ Quelle est la meilleure réponse au sujet « La philosophie est-elle née en Gr�
 - [x] Oui comme forme d’examen argumenté, mais sur une matière héritée d’autres civilisations : la naissance est un croisement
 
 > Le devoir de mention **distingue** : la **forme** (l’argument, la réfutation, la cause naturelle) naît en Grèce ; la **matière** (savoirs, sagesses) est héritée (Égypte, Afrique, Orient). Conclure par le **dialogue des civilisations** (Senghor) évite les deux écueils : naïveté nationaliste et relativisme plat.
+
+## Question
+
+Qu'est-ce qu'un mythe ?
+
+- [ ] Une démonstration mathématique
+- [x] Un récit sacré qui explique l'origine du monde ou des choses par l'action d'êtres surnaturels
+- [ ] Un texte scientifique
+- [ ] Une loi votée
+
+> Il se transmet par la tradition et ne se discute pas.
+
+## Question
+
+Quel poète grec raconte l'origine des dieux dans la *Théogonie* ?
+
+- [ ] Platon
+- [x] Hésiode
+- [ ] Thalès
+- [ ] Aristote
+
+> Il ordonne les généalogies divines.
+
+## Question
+
+Quelle maxime était inscrite au temple d'Apollon à Delphes ?
+
+- [ ] « Je pense, donc je suis »
+- [x] « Connais-toi toi-même »
+- [ ] « Ose penser par toi-même »
+- [ ] « Tout coule »
+
+> Socrate en fait le point de départ de la philosophie.
+
+## Question
+
+Qu'est-ce qu'une sagesse au sens traditionnel ?
+
+- [ ] Une théorie scientifique
+- [x] Un ensemble de conseils de vie transmis par les anciens, souvent sous forme de maximes et de proverbes
+- [ ] Un traité de logique
+- [ ] Une loi de l'État
+
+> Elle enseigne comment bien vivre, sans toujours démontrer.
+
+## Question
+
+Quel philosophe est traditionnellement considéré comme le premier à expliquer le monde par un principe naturel ?
+
+- [ ] Socrate
+- [x] Thalès de Milet
+- [ ] Platon
+- [ ] Descartes
+
+> Pour lui, le principe de toute chose est l'eau.
+
+## Question
+
+Que signifie le mot grec *logos* ?
+
+- [ ] Le mythe
+- [x] La parole rationnelle, le discours argumenté, la raison
+- [ ] La guerre
+- [ ] Le dieu
+
+> Le passage au *logos* marque la naissance de la philosophie.
+
+## Question
+
+Quel ouvrage de Cheikh Anta Diop (1967) défend l'antériorité des civilisations africaines ?
+
+- [ ] *Nations nègres et culture*
+- [x] *Antériorité des civilisations nègres : mythe ou vérité historique ?*
+- [ ] *Peau noire, masques blancs*
+- [ ] *La Philosophie bantoue*
+
+> Il y insiste sur l'héritage de l'Égypte ancienne.
+
+## Question
+
+Qu'appelle-t-on le « miracle grec » ?
+
+- [ ] Une guérison célèbre
+- [x] L'idée que la philosophie et la science seraient nées soudainement en Grèce, sans héritage
+- [ ] Une victoire militaire
+- [ ] Un mythe d'Homère
+
+> Cette thèse est discutée : la Grèce a aussi reçu des civilisations voisines.
+
+## Question
+
+Quelle différence fondamentale sépare le proverbe de l'argument philosophique ?
+
+- [ ] Le proverbe est toujours faux
+- [x] Le proverbe affirme sans démontrer ; l'argument donne des raisons qui peuvent être discutées
+- [ ] L'argument est plus court
+- [ ] Le proverbe est écrit en grec
+
+> La philosophie soumet les affirmations à l'examen.
+
+## Question
+
+Quel personnage biblique incarne le juste qui interroge Dieu sur le sens de sa souffrance ?
+
+- [ ] Moïse
+- [x] Job
+- [ ] David
+- [ ] Salomon
+
+> Le livre de *Job* fait partie de la littérature de sagesse.
+
+## Question
+
+Que transmettent les maximes de Ptahhotep dans l'Égypte ancienne ?
+
+- [ ] Des calculs astronomiques
+- [x] Des règles de conduite : mesure, justice, maîtrise de la parole
+- [ ] Des lois militaires
+- [ ] Des recettes médicales
+
+> C'est l'un des plus anciens textes de sagesse connus.
+
+## Question
+
+Quels poèmes d'Homère racontent la guerre de Troie et le retour d'Ulysse ?
+
+- [ ] La *Théogonie* et *Les Travaux et les Jours*
+- [x] L'*Iliade* et l'*Odyssée*
+- [ ] La *République* et le *Banquet*
+- [ ] Les *Métamorphoses*
+
+> Ils fondent la culture grecque avant la philosophie.

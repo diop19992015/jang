@@ -8,7 +8,7 @@ demo: false
 ---
 
 :::remarque À quoi ça sert au BAC ?
-Ce chapitre **classe les paysages** du globe : plaines, plateaux, montagnes, dépressions — et leur **répartition** (cartes de densité, de zones sismiques, d’altitude). On te demande souvent un **commentaire de carte** (« Découvrez la répartition des hautes montagnes ») ou une question de cours (« Classez les grandes formes de relief »). Mots-clés : **plaine**, **plateau**, **montagne**, **cuvette/dépression**, **répartition en bandes**. Le Sénégal y trouve ses plateaux (Fouta) et ses plaines (Casamance, Niayes). Les séries L, S1, S2, S3, S4 et S5 travaillent le même chapitre.
+Ce chapitre **classe les paysages** du globe : plaines, plateaux, montagnes, dépressions — et leur **répartition** (cartes de densité, de zones sismiques, d’altitude). On te demande souvent un **commentaire de carte** (« Découvrez la répartition des hautes montagnes ») ou une question de cours (« Classez les grandes formes de relief »). Mots-clés : **plaine**, **plateau**, **montagne**, **cuvette/dépression**, **répartition en bandes**. Le Sénégal, pays bas, y trouve ses bas plateaux (Ferlo, Boundou) et ses plaines (Casamance, Niayes). Les séries L, S1, S2, S3, S4 et S5 travaillent le même chapitre.
 
 :::
 
@@ -22,7 +22,7 @@ Le **relief** est la configuration en hauteur de la surface terrestre : alternan
 | Forme | Altitude / forme | Exemple |
 | --- | --- | --- |
 | **Plaine** | basse (< 200 m), plate | vallée du fleuve Sénégal, Niayes |
-| **Plateau** | surélevé, **table** (200-1 000 m) | **Fouta Djallon**, Boundou |
+| **Plateau** | surélevé, **table** (200-1 000 m) | **Fouta-Djalon** (Guinée), Deccan |
 | **Montagne** | > 1 000 m, pentes fortes | **Himalaya**, Fouta (1 500 m) |
 | **Cuvette / dépression** | en creux, parfois < 0 m | **Caspie** (−28 m), Chott |
 | **Massif** | ensemble de montagnes | massif du Fouta |
@@ -49,7 +49,7 @@ Le **relief** est la configuration en hauteur de la surface terrestre : alternan
 :::formule Les fonctions de la montagne
 | Fonction | Exemple |
 | --- | --- |
-| **Ressource en eau** : château d’eau, sources, hydroélectricité | Fouta Djallon → fleuves Sénégal, Gambie, Casamance |
+| **Ressource en eau** : château d’eau, sources, hydroélectricité | Fouta-Djalon (Guinée) → fleuves Sénégal, Gambie |
 | **Barrages** | **Manantali**, **Kaolack** (Bamboung) |
 | **Climat frais**, tourisme, pâturages d’altitude | Alpes, Fouta |
 | **Risques** : avalanches, séismes, glissements | Himalaya, Alpes |
@@ -103,10 +103,10 @@ Les hautes montagnes ne sont pas réparties **au hasard** : elles suivent les **
 | Forme | Situation | Altitude | Caractère |
 | --- | --- | --- | --- |
 | **Plaines littorales** | côte (Niayes, Casamance) | < 50 m | sables, mangroves |
-| **Plateaux** | Fouta Djallon, Boundou | 200-**1 538 m** | socle ancien, rapides |
+| **Bas plateaux** | Boundou, Ferlo, est du pays | < 200 m | sables et grès |
 | **Bassins** | vallée du fleuve | 0-100 m | terres agricoles |
 | **Dépressions / marécages** | delta, Casamance | ~0 m | riz, mangrove |
-| **Reliefs résiduels** | saddles, collines | local | sabliers, termitières géantes |
+| **Collines du sud-est** | Kédougou (contreforts du Fouta-Djalon) | ≈ 600 m au plus | socle ancien, point culminant du pays |
 :::
 
 :::formule Le pays en trois bandes
@@ -118,7 +118,7 @@ Les hautes montagnes ne sont pas réparties **au hasard** : elles suivent les **
 :::
 
 :::exemple Pourquoi le Fouta est-il un château d’eau ?
-Les **plateaux** du Fouta Djallon, élevés (**1 538 m**) sur un socle résistant, captent les pluies de l’hivernage et les restituent tout au long de l’année : c’est de là que naissent le fleuve **Sénégal**, la **Gambie** et la **Casamance**. Le relief dicte ainsi l’hydrologie de trois pays (Sénégal, Gambie, Guinée).
+Les **plateaux** du Fouta-Djalon, en Guinée, élevés (**1 538 m**) sur un socle résistant, captent les pluies de l’hivernage et les restituent tout au long de l’année : c’est de là que naissent le fleuve **Sénégal** (par le Bafing) et la **Gambie**. Un seul massif commande ainsi l’eau de plusieurs pays (Guinée, Mali, Sénégal, Mauritanie, Gambie).
 
 :::
 
@@ -158,5 +158,5 @@ Une copie qui se limite à « il y a des montagnes au nord et des plaines au sud
 - Montagnes : **Himalaya** (Everest 8 849 m), Andes, Alpes, Atlas, **Fouta Djallon** (1 538 m).
 - La **répartition** suit la tectonique : hautes montagnes aux **frontières de plaques**, plateaux anciens au **centre des continents**.
 - Les cartes d’altitude, de séismes et de volcans **se superposent** : elles disent la même histoire.
-- Le Sénégal : **plaines** littorales et de Casamance, **plateaux** du Fouta (château d’eau), bassins fluviaux.
-- L’eau du pays vient des **plateaux du Fouta** : relief = ressource.
+- Le Sénégal : pays **bas** (≈ 600 m au plus, vers Kédougou) : **plaines** littorales et de Casamance, **bas plateaux** (Ferlo, Boundou), bassins fluviaux.
+- L’eau des fleuves Sénégal et Gambie vient du **Fouta-Djalon** guinéen : relief = ressource.

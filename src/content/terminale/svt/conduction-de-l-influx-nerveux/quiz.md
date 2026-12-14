@@ -46,3 +46,135 @@ Que se passe-t-il quand la myéline est détruite, comme dans la sclérose en pl
 - [ ] Le potentiel de repos disparaît
 
 > Sans myéline, l’influx redevient de type **continu** : il est beaucoup plus lent et l’affaiblissement finit par empêcher la dépolarisation du segment suivant → conduction bloquée, d’où les troubles moteurs et sensitifs de la maladie.
+
+## Question
+
+Deux électrodes sont distantes de $6\ \mathrm{cm}$ et le délai entre les deux signaux est de $2\ \mathrm{ms}$. Quelle est la vitesse de conduction ?
+
+- [ ] $3\ \mathrm{m/s}$
+- [x] $30\ \mathrm{m/s}$
+- [ ] $300\ \mathrm{m/s}$
+- [ ] $12\ \mathrm{m/s}$
+
+> $v = 0{,}06 / 0{,}002 = 30\ \mathrm{m/s}$.
+
+## Question
+
+Qu'est-ce qu'un nœud de Ranvier ?
+
+- [ ] Le corps cellulaire d'un neurone
+- [x] Une interruption de la gaine de myéline le long de l'axone
+- [ ] Une synapse
+- [ ] Un récepteur sensoriel
+
+> C'est là que se forment les potentiels d'action dans une fibre myélinisée.
+
+## Question
+
+Quelles cellules forment la gaine de myéline des nerfs ?
+
+- [ ] Les globules blancs
+- [x] Les cellules de Schwann
+- [ ] Les neurones moteurs
+- [ ] Les cellules musculaires
+
+> Dans le système nerveux central, ce sont les oligodendrocytes.
+
+## Question
+
+Comment varie la vitesse de conduction avec le diamètre de la fibre ?
+
+- [ ] Elle diminue quand le diamètre augmente
+- [x] Elle augmente avec le diamètre
+- [ ] Elle ne dépend pas du diamètre
+- [ ] Elle s'annule au-delà d'un certain diamètre
+
+> Les grosses fibres myélinisées sont les plus rapides.
+
+## Question
+
+Pourquoi la conduction saltatoire est-elle économe en énergie ?
+
+- [ ] Parce qu'elle ne nécessite aucun ion
+- [x] Parce que les échanges d'ions n'ont lieu qu'au niveau des nœuds de Ranvier
+- [ ] Parce qu'elle est plus lente
+- [ ] Parce qu'elle se fait sans potentiel d'action
+
+> Les pompes ioniques ont moins de travail à fournir.
+
+## Question
+
+Quel effet a un anesthésique local sur un nerf ?
+
+- [ ] Il accélère la conduction
+- [x] Il bloque la conduction de l'influx dans la zone traitée
+- [ ] Il augmente le nombre de potentiels d'action
+- [ ] Il détruit la myéline
+
+> La douleur n'est plus transmise au cerveau.
+
+## Question
+
+Dans un neurone, dans quel sens l'influx se propage-t-il naturellement ?
+
+- [ ] De l'axone vers les dendrites
+- [x] Des dendrites vers le corps cellulaire puis le long de l'axone
+- [ ] Dans les deux sens à la fois
+- [ ] Au hasard
+
+> Au niveau d'une fibre isolée stimulée au milieu, il peut toutefois partir dans les deux sens.
+
+## Question
+
+Que devient la vitesse de conduction quand la température baisse ?
+
+- [ ] Elle augmente
+- [x] Elle diminue
+- [ ] Elle reste la même
+- [ ] Elle devient infinie
+
+> Le froid ralentit les mouvements d'ions.
+
+## Question
+
+Pourquoi un potentiel d'action ne diminue-t-il pas en se propageant le long de l'axone ?
+
+- [ ] Parce qu'il est électrique comme dans un fil de cuivre
+- [x] Parce qu'il est régénéré en chaque point (ou à chaque nœud) de la fibre
+- [ ] Parce que l'axone est très court
+- [ ] Parce que la myéline l'amplifie
+
+> Sa propagation est dite « sans décrément ».
+
+## Question
+
+Une fibre non myélinisée conduit à $1\ \mathrm{m/s}$. Combien de temps l'influx met-il pour parcourir $50\ \mathrm{cm}$ ?
+
+- [ ] $0{,}05\ \mathrm{s}$
+- [x] $0{,}5\ \mathrm{s}$
+- [ ] $5\ \mathrm{s}$
+- [ ] $50\ \mathrm{s}$
+
+> $t = d/v = 0{,}5/1 = 0{,}5\ \mathrm{s}$.
+
+## Question
+
+Que se passe-t-il si l'on écrase un nerf entre deux électrodes ?
+
+- [ ] La conduction est accélérée
+- [x] L'influx ne passe plus au-delà de la zone lésée
+- [ ] L'influx change de sens
+- [ ] Rien ne change
+
+> La fibre doit être intacte pour conduire l'influx.
+
+## Question
+
+Pourquoi les réflexes de protection utilisent-ils surtout des fibres myélinisées ?
+
+- [ ] Parce qu'elles sont plus fines
+- [x] Parce qu'elles conduisent l'influx très rapidement
+- [ ] Parce qu'elles ne consomment pas d'oxygène
+- [ ] Parce qu'elles sont plus courtes
+
+> Une réponse rapide limite les blessures.

@@ -87,7 +87,7 @@ En série, chaque lampe reçoit une **part** de la tension ($U_1 + U_2 = U$), do
 | --- | --- | --- |
 | **Fusible** | fond (circuit ouvert) si l’intensité dépasse sa valeur graduelle | en tête de circuit, avant les appareils |
 | **Disjoncteur** | **coupe automatiquement** le circuit en cas de surintensité ou de fuite à la terre ; remise en marche manuelle | tableau électrique |
-| **Interrupteur différentiel** | coupe si courant d’aller ≠ courant de retour (**fuite à la terre**, choc risqué) | tableau, 300 mA (général) |
+| **Interrupteur différentiel** | coupe si courant d’aller ≠ courant de retour (**fuite à la terre**, choc risqué) | tableau, 30 mA (protection des personnes) |
 | **Mise à la terre** | évacue les fuites de courant d’un appareil métallique vers le sol | borne de terre (fils vert-jaune) |
 :::
 

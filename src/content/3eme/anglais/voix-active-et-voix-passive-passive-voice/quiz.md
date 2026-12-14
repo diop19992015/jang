@@ -46,3 +46,135 @@ Dans « The letter will be posted tomorrow », quel élément indique le temps ?
 - [x] *will*
 
 > Le temps vient du verbe *will be* (futur simple) : *will + be + participe passé*. *Posted* est le participe passé (V3), inchangé quel que soit le temps ; *be* change de forme (*is, was, will be*).
+
+## Question
+
+Comment se forme la voix passive ?
+
+- [ ] have + participe passé
+- [x] be + participe passé
+- [ ] do + base verbale
+- [ ] be + -ing
+
+> *The house is built.* L'auxiliaire *be* se conjugue au temps de la phrase active.
+
+## Question
+
+Quel mot introduit le complément d'agent ?
+
+- [ ] from
+- [ ] of
+- [x] by
+- [ ] with
+
+> *The song was sung by Youssou Ndour.*
+
+## Question
+
+Mettez au passif : « Fatou writes the letter. »
+
+- [ ] The letter is wrote by Fatou.
+- [x] The letter is written by Fatou.
+- [ ] The letter was written by Fatou.
+- [ ] The letter written by Fatou.
+
+> Présent simple : *is* + participe passé (*written*).
+
+## Question
+
+Mettez au passif : « The workers are building a bridge. »
+
+- [ ] A bridge is built by the workers.
+- [x] A bridge is being built by the workers.
+- [ ] A bridge was built by the workers.
+- [ ] A bridge has building by the workers.
+
+> Présent continu → *is being* + participe passé.
+
+## Question
+
+Mettez au passif : « They have repaired the road. »
+
+- [ ] The road was repaired.
+- [x] The road has been repaired.
+- [ ] The road is repaired.
+- [ ] The road had repaired.
+
+> Present perfect → *has been* + participe passé.
+
+## Question
+
+Mettez au passif : « Someone will clean the room. »
+
+- [ ] The room will cleaned.
+- [x] The room will be cleaned.
+- [ ] The room is cleaned.
+- [ ] The room would be clean.
+
+> Futur → *will be* + participe passé ; *someone* disparaît.
+
+## Question
+
+Quand peut-on supprimer le complément d'agent ?
+
+- [ ] Jamais.
+- [x] Quand il est inconnu, évident ou sans importance (*people, someone, they*).
+- [ ] Seulement au présent.
+- [ ] Seulement quand l'agent est une personne célèbre.
+
+> *English is spoken in Ghana* (par les gens : inutile de le préciser).
+
+## Question
+
+Mettez au passif : « You must do your homework. »
+
+- [ ] Your homework must done.
+- [x] Your homework must be done.
+- [ ] Your homework must being done.
+- [ ] Your homework is must done.
+
+> Modal → modal + *be* + participe passé.
+
+## Question
+
+Quelle phrase est à la voix passive ?
+
+- [ ] The pupils clean the yard.
+- [x] The yard is cleaned every Friday.
+- [ ] They are cleaning the yard.
+- [ ] Clean the yard!
+
+> *Be* + participe passé : le sujet subit l'action.
+
+## Question
+
+Mettez au passif : « People speak French in Senegal. »
+
+- [ ] French speaks in Senegal.
+- [x] French is spoken in Senegal.
+- [ ] French was spoke in Senegal.
+- [ ] French is speaking in Senegal.
+
+> L'agent *people* est sans importance : on le supprime.
+
+## Question
+
+Mettez à l'actif : « The match was won by our team. »
+
+- [x] Our team won the match.
+- [ ] Our team wins the match.
+- [ ] Our team has won the match.
+- [ ] The match won our team.
+
+> *Was won* (prétérit passif) → *won* (prétérit actif).
+
+## Question
+
+Quelle est la question passive correcte ?
+
+- [ ] Was built the school in 2019?
+- [x] When was the school built?
+- [ ] When the school was built?
+- [ ] When did the school built?
+
+> À la forme interrogative, l'auxiliaire *be* passe devant le sujet.

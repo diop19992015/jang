@@ -29,7 +29,7 @@ objectifs:
 | Genre | **Roman épistolaire** (tout le roman est une lettre) |
 | Prix | **Prix Noma 1980** |
 | Destinataire de la lettre | **Aïssatou**, aux États-Unis |
-| Narratrice | **Ramatoulaye**, pendant le **mirasse** (40 jours de deuil) |
+| Narratrice | **Ramatoulaye**, pendant son **deuil de veuve** (quatre mois et dix jours) |
 :::
 
 :::formule Deux couples, deux réactions
@@ -60,7 +60,7 @@ objectifs:
 ## Vocabulaire
 
 - **Roman épistolaire** : roman écrit sous forme de lettres.
-- **Mirasse** : retraite de deuil de quarante jours imposée à la veuve.
+- **Mirasse** : partage de l’héritage du défunt, qui dévoile aussi ses secrets.
 - **Narrateur / narratrice** : celui ou celle qui raconte l’histoire.
 - **Thèse** : opinion défendue dans un avis ou une dissertation.
 - **Argument** : raison qui soutient la thèse.

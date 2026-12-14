@@ -26,7 +26,7 @@ Ce chapitre est le cœur de la partie « L’Afrique » : il revient presque à 
 :::
 
 :::remarque Un paradoxe : le continent le plus riche en ressources ?
-L’Afrique détient environ **30 % des réserves mondiales de minerais** (cobalt, platine, diamant, or), **15 % du pétrole**, d’immenses forêts, un soleil et une eau considérables (fleuve Congo, Nil, Niger) et la **terre arable la plus vaste** du monde. Pourtant, elle reste la partie du monde la plus pauvre : c’est le **paradoxe africain**, au cœur du débat sur l’échange inégal.
+L’Afrique détient environ **30 % des réserves mondiales de minerais** (cobalt, platine, diamant, or), **environ 7 % des réserves de pétrole**, d’immenses forêts, un soleil et une eau considérables (fleuve Congo, Nil, Niger) et environ **60 % des terres arables encore non cultivées** du monde. Pourtant, elle reste la partie du monde la plus pauvre : c’est le **paradoxe africain**, au cœur du débat sur l’échange inégal.
 :::
 
 ## Les problèmes du développement
@@ -80,7 +80,7 @@ Si la gouvernance compte (corruption, conflits), l’explication est **structure
 | Organisation | Rôle | Exemple |
 | --- | --- | --- |
 | **UA** (Union africaine) | politique continentale, paix | siège à Addis-Abeba |
-| **CEDEAO** | marché commun ouest-africain | 15 pays, libre circulation, monnaie projetée |
+| **CEDEAO** | marché commun ouest-africain | 12 pays, libre circulation, monnaie projetée |
 | **SADC** | développement austral | Afrique du Sud |
 | **EAC** | communauté d’Afrique de l’Est | Kenya, Tanzanie, Ouganda |
 | **ZLECAf** | zone de libre-échange continentale (2021) | 1er marché du monde par nombre de pays |
@@ -88,7 +88,7 @@ Si la gouvernance compte (corruption, conflits), l’explication est **structure
 :::
 
 :::remarque Le Sénégal, laboratoire des perspectives
-Le Sénégal illustre les leviers africains : **croissance soutenue** (entre 5 et 7 % par an), découvertes de **pétrole et de gaz** (Grande Côte, Sangomar), projets d’infrastructures (autoroutes, port en eau profonde de Nianing, AVE), **zones industrielles** et un plan « **Sénégal émergent** » visant à transformer les ressources en développement humain. Ses défis restent l’emploi des jeunes, l’éducation et la maîtrise de l’urbanisation de Dakar.
+Le Sénégal illustre les leviers africains : **croissance soutenue** (entre 5 et 7 % par an), découvertes de **pétrole et de gaz** (Grand Tortue Ahmeyim, Sangomar), projets d’infrastructures (autoroutes, port en eau profonde de Ndayane, TER Dakar-Diamniadio), **zones industrielles** et un plan « **Sénégal émergent** » visant à transformer les ressources en développement humain. Ses défis restent l’emploi des jeunes, l’éducation et la maîtrise de l’urbanisation de Dakar.
 :::
 
 :::methode Traiter « l’Afrique peut-elle échapper au sous-développement ? »

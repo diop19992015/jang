@@ -46,3 +46,135 @@ Que sont le Coran et la sunna ?
 - [ ] Deux collections de hadiths écrites avant la naissance de Mohamed
 
 > Après 632, les musulmans s’appuient sur le **Coran** (révélé entre 610 et 632, mis par écrit ensuite) et sur la **sunna**, transmise par les **hadiths** : c’est le double héritage de Mohamed, étudié au chapitre suivant.
+
+## Question
+
+Que signifie le mot *jahiliyya* ?
+
+- [ ] La guerre sainte
+- [x] L'âge de l'ignorance, avant l'islam
+- [ ] L'émigration vers Médine
+- [ ] La communauté des croyants
+
+> C'est ainsi que les musulmans désignent l'Arabie préislamique.
+
+## Question
+
+Dans quelle région d'Arabie se trouvent La Mecque et Médine ?
+
+- [ ] Le Yémen
+- [x] Le Hedjaz
+- [ ] Le Rub al-Khali
+- [ ] L'Oman
+
+> Le Hedjaz est situé sur les routes des caravanes, le long de la mer Rouge.
+
+## Question
+
+À quelle tribu appartiennent les puissants marchands de La Mecque ?
+
+- [ ] Les Aws
+- [x] Les Quraych
+- [ ] Les Khazraj
+- [ ] Les Ghassanides
+
+> Mohamed est né dans le clan des Banu Hachim, qui fait partie des Quraych.
+
+## Question
+
+Vers quelle date naît Mohamed ?
+
+- [ ] Vers 470
+- [x] Vers 570
+- [ ] Vers 610
+- [ ] Vers 622
+
+> La tradition la place l'« année de l'Éléphant ».
+
+## Question
+
+Qui est la première épouse de Mohamed ?
+
+- [ ] Aïcha
+- [x] Khadija
+- [ ] Fatima
+- [ ] Hafsa
+
+> Riche commerçante, elle est aussi la première à croire en sa mission.
+
+## Question
+
+Où Mohamed reçoit-il la première révélation, en 610 ?
+
+- [ ] Dans la Kaaba
+- [x] Dans la grotte de Hira, près de La Mecque
+- [ ] À Médine
+- [ ] À Jérusalem
+
+> Selon la tradition, l'ange Gabriel (Jibril) lui transmet le message.
+
+## Question
+
+Que désigne « l'année du chagrin », en 619 ?
+
+- [ ] La défaite d'Uhud
+- [x] L'année de la mort de Khadija et d'Abu Talib
+- [ ] Le boycott des Hachimites
+- [ ] L'exode en Abyssinie
+
+> Mohamed perd alors son épouse et son oncle protecteur.
+
+## Question
+
+Que crée l'Hégire de 622 à Médine ?
+
+- [ ] Le califat omayyade
+- [x] La *oumma*, la communauté des croyants, et le point de départ du calendrier musulman
+- [ ] La Kaaba
+- [ ] Le premier empire musulman d'Afrique
+
+> Le calendrier de l'Hégire est lunaire.
+
+## Question
+
+Quelle bataille de 624 est la première grande victoire des musulmans ?
+
+- [ ] Uhud
+- [x] Badr
+- [ ] Le Yarmouk
+- [ ] Siffin
+
+> Uhud, en 625, est au contraire un revers.
+
+## Question
+
+Que permet la paix de Houdaybiya, en 628 ?
+
+- [ ] La destruction des idoles
+- [x] Une trêve avec les Mecquois, qui autorise le pèlerinage l'année suivante
+- [ ] La mort de Mohamed
+- [ ] La conquête de l'Égypte
+
+> Elle reconnaît la communauté musulmane comme une force politique.
+
+## Question
+
+Que se passe-t-il en 630 ?
+
+- [ ] L'Hégire
+- [x] Mohamed entre à La Mecque presque sans combat et fait détruire les idoles de la Kaaba
+- [ ] La première révélation
+- [ ] La bataille de Badr
+
+> La Kaaba devient le sanctuaire de l'islam.
+
+## Question
+
+Où meurt Mohamed, en 632 ?
+
+- [ ] À La Mecque
+- [x] À Médine
+- [ ] À Jérusalem
+- [ ] À Damas
+
+> Il prononce peu avant le « discours de l'adieu ».

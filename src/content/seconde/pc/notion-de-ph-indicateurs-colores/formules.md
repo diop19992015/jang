@@ -43,7 +43,7 @@ En solution aqueuse à $25°\mathrm{C}$ : $[\mathrm{H_3O^+}] \times [\mathrm{OH^
 :::formule Tableau des indicateurs
 | Indicateur | Couleur en milieu acide | Couleur en milieu basique | Domaine de virage |
 | --- | --- | --- | --- |
-| Bleu de tournesol | **rouge** | vert puis **bleu** | $\mathrm{pH} \approx 5{,}8 - 8$ |
+| Bleu de tournesol | **rouge** | **bleu** | $\mathrm{pH} \approx 5{,}8 - 8$ |
 | Orange de méthyle | **rouge** | **jaune** | $\mathrm{pH} \approx 3{,}1 - 4{,}4$ |
 | Phénolphtaléine | **incolore** | **rose** | $\mathrm{pH} \approx 8{,}3 - 10$ |
 | Thymol bleu | **jaune** | **bleu** | $\mathrm{pH} \approx 6{,}0 - 7{,}6$ |

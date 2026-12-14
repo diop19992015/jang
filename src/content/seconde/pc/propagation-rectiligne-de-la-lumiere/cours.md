@@ -12,7 +12,7 @@ objectifs:
 ---
 
 :::remarque À quoi ça sert au BAC ?
-La propagation rectiligne de la lumière est le chapitre d’optique le plus rapide à traiter au BAC, mais il tombe presque chaque année : tracer une ombre à l’échelle, nommer pénombre et ombre propre, expliquer une éclipse ou une chambre noire. Les points y sont immédiats si les tracés sont soignés.
+La propagation rectiligne de la lumière est le chapitre d’optique le plus rapide à traiter au BAC, mais il tombe presque chaque année : tracer une ombre à l’échelle, nommer pénombre et ombre portée, expliquer une éclipse ou une chambre noire. Les points y sont immédiats si les tracés sont soignés.
 :::
 
 ## Sources et récepteurs
@@ -53,7 +53,7 @@ Les faisceaux qui émanent d’une source **ponctuelle** forment un faisceau **d
 1. Choisir une échelle ($1\ \mathrm{cm} \leftrightarrow 1\ \mathrm{m}$).
 2. Placer la source, l’objet et l’écran à leur distance réelle convertie.
 3. Tracer les deux rayons **limite** passant par les bords de l’objet.
-4. L’intersection de ces rayons avec l’écran délimite l’**ombre propre** ; les rayons passant aux bords de la source dessinent la **pénombre**.
+4. L’intersection de ces rayons avec l’écran délimite l’**ombre portée** ; les rayons passant aux bords de la source dessinent la **pénombre**.
 :::
 
 :::erreur Les erreurs qui coûtent des points
@@ -64,15 +64,16 @@ Les faisceaux qui émanent d’une source **ponctuelle** forment un faisceau **d
 
 ## Ombre et pénombre
 
-:::formule Ombre propre et pénombre
+:::formule Ombre portée et pénombre
 | Zone | Définition | Lumière |
 | --- | --- | --- |
-| **Ombre propre** | zone qui ne reçoit **aucun** rayon de la source | **aucune** lumière |
+| **Ombre portée** | zone qui ne reçoit **aucun** rayon de la source | **aucune** lumière |
+| **Ombre propre** | partie de l’objet lui-même que la source n’éclaire pas | aucune lumière directe |
 | **Pénombre** | zone qui ne reçoit qu’**une partie** des rayons de la source | lumière **partielle** |
 :::
 
 :::exemple Cas d’une source ponctuelle
-Avec une source **ponctuelle**, il n’y a que de l’**ombre propre** : la pénombre est réduite à rien (point).
+Avec une source **ponctuelle**, il n’y a que de l’**ombre portée** : la pénombre est réduite à rien (point).
 :::
 
 :::exemple Une lampe et une bougie
@@ -80,7 +81,7 @@ Une source **étendue** (lampe de bureau) devant un obstacle (stylo) crée : une
 :::
 
 :::remarque Soleil étendu ou ponctuel ?
-Au BAC, on traite souvent le Soleil comme une source **ponctuelle** (rayons parallèles) : l’ombre du pilote d’avion est alors une tache nette sans pénombre. Pour une lampe proche, on considère une source **étendue** : ombre propre + pénombre.
+Au BAC, on traite souvent le Soleil comme une source **ponctuelle** (rayons parallèles) : l’ombre du pilote d’avion est alors une tache nette sans pénombre. Pour une lampe proche, on considère une source **étendue** : ombre portée + pénombre.
 :::
 
 ## Chambre noire
@@ -104,7 +105,7 @@ Le principe est celui de l’**appareil photo** : l’objectif remplace l’orif
 :::
 
 :::formule Éclipse de Soleil
-**Le Soleil → la Lune → la Terre** : la Lune projette son ombre sur la Terre. Elle n’est visible que depuis la zone atteinte par l’**ombre propre** de la Lune (très localisée) ; les observateurs en **pénombre** voient une éclipse partielle.
+**Le Soleil → la Lune → la Terre** : la Lune projette son ombre sur la Terre. Elle n’est visible que depuis la zone atteinte par l’**ombre portée** de la Lune (très localisée) ; les observateurs en **pénombre** voient une éclipse partielle.
 :::
 
 :::remarque Pourquoi une éclipse n’a-elle pas lieu tous les mois ?
@@ -120,7 +121,7 @@ L’éclipse annulaire de Soleil du 21 juin 2020 était visible depuis Dakar : l
 - Dans un milieu homogène, la lumière se propage en **ligne droite** (rayons rectilignes).
 - Sources **primaires** (Soleil, LED) et **secondaires** (Lune, mur) ; on voit un objet parce qu’il renvoie la lumière.
 - Faisceau **divergent** (source proche) ou **parallèle** (Soleil).
-- Source étendue : **ombre propre** (aucune lumière) + **pénombre** (lumière partielle) ; source ponctuelle : ombre propre seule.
+- Source étendue : **ombre portée** (aucune lumière) + **pénombre** (lumière partielle) ; source ponctuelle : ombre portée seule.
 - **Chambre noire** : image renversée par un petit orifice → preuve de la propagation rectiligne ; principe de l’appareil photo.
 - **Éclipse de Lune** : Terre entre Soleil et Lune (ombre terrestre) ; **éclipse de Soleil** : Lune entre Soleil et Terre (ombre lunaire + pénombre).
 - Tracer toujours **à l’échelle**, avec les rayons droits et les zones nommées.

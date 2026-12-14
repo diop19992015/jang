@@ -28,7 +28,7 @@ demo: false
 - Égypte : blé et lin sur le Nil (~5000 av. J.-C.).
 - **Sahel** : **mil perlé** et **sorgho** (~3000-2000 av. J.-C.).
 - **Éthiopie** : teff, enset (~3000 av. J.-C.).
-- **Afrique de l’Ouest** : igname, riz (~5000 av. J.-C.).
+- **Afrique de l’Ouest** : igname, riz africain (~3000-1000 av. J.-C.).
 :::
 
 :::formule Les conséquences en cascade
@@ -52,7 +52,7 @@ Pierre **polie** (hache, herminette) · **poterie** cuite au feu · fibres tiss�
 2. **Dater** : ~10 000 av. J.-C. au Proche-Orient ; ~3000-2000 av. J.-C. au Sahel.
 3. **Citer trois foyers** dont au moins un africain (Sahel : mil, sorgho).
 4. **Enchaîner les conséquences** : villages → surplus → échanges → hiérarchies → conflits.
-5. **Illustrer au Sénégal** : Falémé (poteries), Sine-Saloum (mégalithes, UNESCO 2006).
+5. **Illustrer au Sénégal** : Falémé (poteries, haches polies) ; les mégalithes du Sine-Saloum sont plus tardifs (âge du fer).
 
 :::erreur Les erreurs qui coûtent des points
 1. Confondre **Néolithique** (pierre polie + agriculture) et **Paléolithique** (pierre taillée).

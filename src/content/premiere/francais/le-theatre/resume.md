@@ -37,7 +37,7 @@ objectifs:
 :::
 
 :::formule Du drame romantique au moderne
-- **Drame romantique** (Hugo, préface de *Cromwell*, 1827) : mêlée des genres, vers libre + prose, héros populaire, réalité brute, Shakespeare comme modèle.
+- **Drame romantique** (Hugo, préface de *Cromwell*, 1827) : mêlée des genres, alexandrin assoupli ou prose, héros populaire, réalité brute, Shakespeare comme modèle.
 - **Théâtre moderne** : boulevard (Feydeau), symbolisme (Maeterlinck), **absurde** (Beckett, *En attendant Godot*), **théâtre épique** (Brecht — distanciation, politique).
 :::
 

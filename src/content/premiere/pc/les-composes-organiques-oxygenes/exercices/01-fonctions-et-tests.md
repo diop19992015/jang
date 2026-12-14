@@ -78,7 +78,7 @@ Vérification : C : 2 = 2 ✓ ; H : 6 = 6 ✓ ; O : 7 = 4 + 3 ✓.
 
 **8. Acétate d’éthyle.**
 
-L’acétate d’éthyle est utilisé comme **solvant** (dissolvant de vernis, de peintures, démaquillant) grâce à sa volatilité et son odeur agréable (parfum de poire) : on le retrouve aussi dans les parfums et les adhésifs.
+L’acétate d’éthyle est utilisé comme **solvant** (dissolvant de vernis, de peintures, démaquillant) grâce à sa volatilité et son odeur fruitée : on le retrouve aussi dans les parfums et les adhésifs.
 
 :::remarque Contrôle des résultats
 - Chaque fonction identifiée correspond bien au groupe repéré dans la formule.

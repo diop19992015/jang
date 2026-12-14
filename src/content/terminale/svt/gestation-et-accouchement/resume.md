@@ -25,7 +25,7 @@ Blastocyste = **embryoblaste** (embryon) + **trophoblaste** (placenta).
 $$
 \text{sang maternel} \xleftrightarrow{\text{villosités}} \text{sang fœtal (cordon : 2 artères + 1 veine)}
 $$
-Passent : glucose, acides aminés, $O_2$, **IgG**. Ne passent pas : globules rouges, la plupart des virus.
+Passent : glucose, acides aminés, $O_2$, **IgG**. Ne passent pas : globules rouges. Mais l’alcool, la nicotine, certains médicaments et virus (rubéole, VIH) passent aussi.
 :::
 
 :::formule Les hormones de la grossesse
@@ -38,13 +38,13 @@ Passent : glucose, acides aminés, $O_2$, **IgG**. Ne passent pas : globules rou
 
 :::formule L’accouchement
 $$
-\text{dilation (col 0} \to 10\ \text{cm)} \to \text{expulsion} \to \text{délivrance (placenta)}
+\text{dilatation (col 0} \to 10\ \text{cm)} \to \text{expulsion} \to \text{délivrance (placenta)}
 $$
 Déclenchement : **rétroaction positive** (appui de la tête → contractions → ocytocine → contractions plus fortes).
 :::
 
 :::formule Repères de grossesse
-Nidation $\approx 7$ j · organogenèse = 1re moitié · mouvements $\approx 16$–$18$ sem. · **terme $\approx 40$ semaines** ($37$–$42$).
+Nidation $\approx 7$ j · organogenèse = 2 premiers mois · mouvements $\approx 16$–$18$ sem. · **terme $\approx 40$ semaines** ($37$–$42$).
 :::
 
 ## Méthode express

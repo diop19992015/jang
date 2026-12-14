@@ -14,7 +14,7 @@ indices:
 
 **Document B.** « Vers 1549, les rois du Cayor et du Baol se levèrent contre le Bourba et le battirent ; depuis ce jour, chaque royaume est maître de lui-même. » (D’après la tradition orale wolof.)
 
-**Document C.** Carte : la vallée du fleuve Sénégal, avec les royaumes du Jolof (Waalo, Cayor, Baol, Sine-Saloum, Fouta), le fleuve, la capitale Jolof et les routes commerciales.
+**Document C.** Carte : le Sénégal actuel, avec les royaumes de la confédération (Jolof, Waalo, Cayor, Baol, Sine, Saloum), le fleuve Sénégal, la capitale Jolof et les routes commerciales.
 
 **Partie A.** (4 points)
 1. Identifiez la nature de chaque document.
@@ -46,7 +46,7 @@ Le document B apporte la **date et l’événement** : vers 1549, la révolte du
 
 **4. Rédaction (2 pts).**
 
-L’empire du Jolof est une **confédération de royaumes wolofs** fondée vers **1360** dans la vallée du fleuve Sénégal. Le **Bourba Jolof**, souverain élu, reçoit un tribut et des guerriers des royaumes membres : le **Waalo** (Brak), le **Cayor** (Damel), le **Baol** (Teigne), le **Sine-Saloum** (Salpe) et le **Fouta** (Almamy). Chaque royaume reste autonome, ce qui rappelle la féodalité. L’économie repose sur l’agriculture (mil, sorgho, **riziculture du Waalo**), l’élevage de bovins et le **commerce du fleuve** (or, sel, tissus). Les luttes de succession et les volontés d’autonomie mènent à la **bataille de Danki (1549)** : l’empire se disloque. Ses héritages sont considérables : les titres princiers, la langue **wolof** et la mémoire des **griots**.
+L’empire du Jolof est une **confédération de royaumes wolofs** fondée vers **1360** au cœur du pays wolof (Jolof). Le **Bourba Jolof**, souverain élu, reçoit un tribut et des guerriers des royaumes membres : le **Waalo** (Brak), le **Cayor** (Damel), le **Baol** (Teigne), le **Sine** et le **Saloum** (Bour). Chaque royaume reste autonome, ce qui rappelle la féodalité. L’économie repose sur l’agriculture (mil, sorgho, **riziculture du Waalo**), l’élevage de bovins et le **commerce du fleuve** (or, sel, tissus). Les luttes de succession et les volontés d’autonomie mènent à la **bataille de Danki (1549)** : l’empire se disloque. Ses héritages sont considérables : les titres princiers, la langue **wolof** et la mémoire des **griots**.
 
 **Barème.**
 - Question 1 : 2 pts (écrite 0,5, orale 0,5, cartographique 0,5, cohérence 0,5).

@@ -84,10 +84,10 @@ La dictée et les questions d’accord reviennent presque chaque année au BFEM 
 :::formule Les pluriels à connaître
 | Règle | Singulier | Pluriel | Exceptions |
 | --- | --- | --- | --- |
-| *-eau, -au* → *-eaux* | tableau, journal | tableaux, journaux | *bleu → bleus*, *pneu → pneus*, *lieu → lieux* |
-| *-eu* → *-eux* | cheveu, jeu | cheveux, jeux | *bleu, pneu* (voir ci-dessus) |
-| *-al* → *-aux* | cheval, journal | chevaux, journaux | *bal → bals*, *carnaval → carnavals*, *festival → festivals*, *chacal → chacals*, *opéra → opéras*, *pastel → pastels* |
-| *-ail* → *-ails* | détail, seuil | détails, seuils | *travail → travaux*, *corail → coraux*, *émail → émaux* |
+| *-eau, -au* → *-eaux, -aux* | tableau, tuyau | tableaux, tuyaux | *landau → landaus*, *sarrau → sarraus* |
+| *-eu* → *-eux* | cheveu, jeu, lieu | cheveux, jeux, lieux | *bleu → bleus*, *pneu → pneus* |
+| *-al* → *-aux* | cheval, journal | chevaux, journaux | *bal → bals*, *carnaval → carnavals*, *festival → festivals*, *chacal → chacals*, *récital → récitals*, *régal → régals* |
+| *-ail* → *-ails* | détail, éventail | détails, éventails | *travail → travaux*, *corail → coraux*, *émail → émaux* |
 | mots en *-ou* | bijou, genou, chou, caillou, hibou, joujou | bijoux, genoux, choux, cailloux, hiboux, joujoux | tous les autres : *clou → clous*, *trou → trous* |
 | mots invariables | après-midi | après-midi | aussi : *des ciseaux, des lunettes, des vacances, des funérailles* (toujours au pluriel) |
 :::

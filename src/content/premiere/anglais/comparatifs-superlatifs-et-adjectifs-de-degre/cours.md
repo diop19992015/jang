@@ -143,7 +143,7 @@ $$
 
 :::methode Les quatre exercices classiques
 1. **Compléter** : choisir *-er / more / the most / as… as / enough / too* selon la longueur et le sens.
-2. **Transformer** : *Dakar is big; Thiès is not as big* → *Thiès is less big than Dakar*.
+2. **Transformer** : *Dakar is big; Thiès is not as big* → *Thiès is smaller than Dakar* (ou *not as big as Dakar*).
 3. **Corriger** : repérer *more better, the most tallest, gooder, enough big*.
 4. **Réinvestir** : comparer deux villes, deux méthodes de révision dans une rédaction de 8 à 10 phrases.
 :::

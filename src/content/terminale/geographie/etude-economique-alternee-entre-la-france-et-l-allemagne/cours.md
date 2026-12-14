@@ -36,7 +36,7 @@ France et Allemagne ont été **rivales trois guerres en un siècle** (1870, 191
 :::formule Deux modèles de capitalisme
 | Critère | France | Allemagne |
 | --- | --- | --- |
-| **Modèle** | capitalisme de l’État, dirigisme | économie sociale de marché |
+| **Modèle** | capitalisme d’État, dirigisme | économie sociale de marché |
 | **Rôle de l’État** | fort (planification, grandes entreprises nationales) | garant des règles, mais concurrence libre |
 | **Entreprises** | multinationales (Total, LVMH, Airbus) | PME et ETI d’excellence (SAP, Siemens, BMW) |
 | **Marché du travail** | 35 h, protection forte | négociation par branche, compromis social |
@@ -75,7 +75,7 @@ Chaque grande décision européenne se négocie d’abord entre la France et l�
 | Domaine | France | Allemagne |
 | --- | --- | --- |
 | **PIB mondial** | environ 3 % | environ 4,5 % |
-| **Commerce** | 5e exportateur mondial | 3e exportateur mondial |
+| **Commerce** | parmi les 10 premiers exportateurs mondiaux | 3e exportateur mondial |
 | **Diplomatie** | membre permanent du Conseil de sécurité de l’ONU (veto) | puissance économique, voix allemande |
 | **Armée** | 1re puissance militaire d’Europe (dissuasion nucléaire) | puissance civile, investissements croissants |
 | **Culture** | francophonie, tourisme 1er mondial | Goethe-Institut, leadership européen |

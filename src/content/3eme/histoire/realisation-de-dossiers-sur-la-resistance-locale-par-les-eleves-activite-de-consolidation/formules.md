@@ -50,7 +50,7 @@
 | 1861 | Maba Diakhou Bâ agit dans le Rip |
 | 1864 | Mort d'El Hadj Omar Tall à Bandiagara |
 | 1867 | Mort de Maba Diakhou Bâ (juillet) |
-| 1886 | Mort de Lat Dior (18 octobre) |
+| 1886 | Mort de Lat Dior (27 octobre, Dékhelé) |
 | 1898 | Capturation de Samory Touré |
 | 1900 | Mort de Samory Touré en captivité (2 juin) |
 :::

@@ -18,7 +18,7 @@ Vous présenterez à l’oral, en **10 minutes**, un dossier intitulé : **« La
 
 - **Document 1.** « Le damel Lat Dior s’opposa à la pose de la voie ferrée traversant le Cayor et refusa l’administration du Cercle. » (Extrait d’un récit historique.)
 - **Document 2.** Carte : « Le Cayor et Saint-Louis, 1880 » (échelle 1/1 000 000).
-- **Document 3.** « Le 27 octobre 1886, Lat Dior tomba au combat près de Maka. » (Rapport militaire français, 1886.)
+- **Document 3.** « Le 27 octobre 1886, Lat Dior tomba au combat à Dékhelé. » (Rapport militaire français, 1886.)
 - **Document 4.** Tableau : dates des traités imposés au Cayor entre 1851 et 1886.
 
 **Barème :**
@@ -46,19 +46,19 @@ Vous présenterez à l’oral, en **10 minutes**, un dossier intitulé : **« La
 **Sources citées (4 points).**
 
 - Document 1 : « Récit historique sur le Cayor », auteur moderne, ouvrage d’histoire sénégalaise.
-- Document 2 : Carte « Le Cayor et Saint-Louis, 1880 », échelle 1/1 000 000, service cartographique de l’AOF.
-- Document 3 : Rapport militaire français sur la bataille de Maka, **27 octobre 1886**, archives militaires.
+- Document 2 : Carte « Le Cayor et Saint-Louis, 1880 », échelle 1/1 000 000, d’après un atlas historique du Sénégal.
+- Document 3 : Rapport militaire français sur le combat de Dékhelé, **27 octobre 1886**, archives militaires.
 - Document 4 : Tableau des traités franco-cayoriens (1851-1886), dressé d’après les textes diplomatiques.
 
 **Plan en trois parties (6 points).**
 
 - **I. Présenter** — *qui ? où ? quand ?* : **Lat Dior**, damel (roi) du **Cayor**, royaume wolof entre **Saint-Louis** et le **Fleuve** ; résistance de **1871 à 1886**. Idée-directrice : un souverain africain qui refuse l’annexion de son royaume.
 - **II. Expliquer** — *pourquoi ?* : refus de la **voie ferrée** traversant le Cayor, opposition aux **traités** imposés depuis 1851 (tableau), aux **Cercles** et aux **impôts** ; alliances avec le **Futa Toro** et les princes wolof. Idée-directrice : la résistance répond à une menace directe sur la souveraineté et le territoire.
-- **III. Analyser** — *comment ? suites ?* : guerre de **brousse** de 1871 à 1886, alliances changeantes, **mort au combat le 27 octobre 1886** près de Maka ; issue : annexion du Cayor ; portée : **martyr** et figure nationale, cité dans les manuels et les commémorations sénégalaises. Idée-directrice : une défaite militaire qui devient une victoire de la mémoire.
+- **III. Analyser** — *comment ? suites ?* : guerre de **brousse** de 1871 à 1886, alliances changeantes, **mort au combat le 27 octobre 1886** à Dékhelé ; issue : annexion du Cayor ; portée : **martyr** et figure nationale, cité dans les manuels et les commémorations sénégalaises. Idée-directrice : une défaite militaire qui devient une victoire de la mémoire.
 
 **Contenu historique exact (4 points).**
 
-Dates : 1851 (premier traité), **1871** (début de la résistance), **1886** (mort). Lieux : **Cayor**, **Maka**, **Saint-Louis**. Noms : **Lat Dior**, damel du Cayor ; alliés du **Futa Toro**. Enjeu précis : la **voie ferrée** Saint-Louis-Kayes et l’administration en **Cercles**. Résultat : le Cayor est rattaché à l’AOF ; Lat Dior reste le symbole de la résistance sénégalaise, aux côtés d’Aline Sitoé Diata et de Samory Touré.
+Dates : 1851 (premier traité), **1871** (début de la résistance), **1886** (mort). Lieux : **Cayor**, **Maka**, **Saint-Louis**. Noms : **Lat Dior**, damel du Cayor ; alliés du **Futa Toro**. Enjeu précis : la **voie ferrée** Saint-Louis-Kayes et l’administration en **Cercles**. Résultat : le Cayor est rattaché à l’AOF ; Lat Dior reste le symbole de la résistance sénégalaise, aux côtés d’Aline Sitoé Diatta et de Samory Touré.
 
 **Oral (2 points).**
 

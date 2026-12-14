@@ -46,3 +46,135 @@ Quelle phrase est correcte ?
 - [x] It’s worth reading this book.
 
 > *it’s worth* est une expression qui réclame obligatoirement le gérondif : ***worth reading***. Les trois autres sont fautives : *it’s no use **crying***, *How about **going**?*, *I want **to pass** the BFEM* (verbe à infinitif).
+
+## Question
+
+Quelle forme suit une préposition (*of*, *in*, *at*, *before*…) ?
+
+- [ ] La base verbale
+- [ ] *to* + base verbale
+- [x] Le gérondif (verbe en -ing)
+- [ ] Le participe passé
+
+> *She is good at drawing.* / *Before leaving, close the door.*
+
+## Question
+
+Complétez : « ___ is good for your health. » (swim)
+
+- [ ] Swim
+- [ ] To swimming
+- [x] Swimming
+- [ ] Swam
+
+> Un gérondif peut être sujet de la phrase.
+
+## Question
+
+Complétez : « I don't mind ___ the dishes. » (wash)
+
+- [ ] wash
+- [ ] to wash
+- [x] washing
+- [ ] washed
+
+> *Mind*, *enjoy*, *finish*, *avoid*, *keep* sont suivis du gérondif.
+
+## Question
+
+Complétez : « He decided ___ medicine. » (study)
+
+- [ ] studying
+- [x] to study
+- [ ] study
+- [ ] studied
+
+> *Decide*, *want*, *hope*, *plan* sont suivis de *to* + base verbale.
+
+## Question
+
+Que signifie « He stopped to smoke » ?
+
+- [ ] Il a arrêté de fumer.
+- [x] Il s'est arrêté pour fumer.
+- [ ] Il ne fume jamais.
+- [ ] Il fumait en marchant.
+
+> *Stop + to* = s'arrêter pour faire autre chose ; *stop + -ing* = cesser une activité.
+
+## Question
+
+Complétez : « I look forward to ___ you. » (see)
+
+- [ ] see
+- [x] seeing
+- [ ] saw
+- [ ] be seeing to
+
+> Dans *look forward to*, *to* est une préposition : il est suivi du gérondif.
+
+## Question
+
+Complétez : « She is used to ___ early. » (get up)
+
+- [ ] get up
+- [x] getting up
+- [ ] got up
+- [ ] gets up
+
+> *Be used to* + gérondif : « avoir l'habitude de ».
+
+## Question
+
+Complétez : « Would you mind ___ the window? » (open)
+
+- [ ] to open
+- [ ] open
+- [x] opening
+- [ ] opened
+
+> *Would you mind + -ing* : demande polie (« Cela vous dérangerait-il de… ? »).
+
+## Question
+
+Quelle phrase est correcte ?
+
+- [ ] It's no use to cry.
+- [x] It's no use crying.
+- [ ] It's no use cry.
+- [ ] It's no use cried.
+
+> *It's no use* (« ça ne sert à rien de ») est suivi du gérondif.
+
+## Question
+
+Que signifie « I remember locking the door » ?
+
+- [x] Je me souviens d'avoir fermé la porte à clé.
+- [ ] Je dois penser à fermer la porte.
+- [ ] J'ai oublié de fermer la porte.
+- [ ] Je ferme la porte chaque jour.
+
+> *Remember + -ing* : souvenir d'une action passée ; *remember + to* : ne pas oublier de faire.
+
+## Question
+
+Complétez : « Thank you for ___ me. » (help)
+
+- [ ] help
+- [ ] to help
+- [x] helping
+- [ ] helped
+
+> Après la préposition *for*, on emploie le gérondif.
+
+## Question
+
+Complétez : « He avoided ___ the question. » (answer)
+
+- [ ] to answer
+- [x] answering
+- [ ] answer
+- [ ] answered
+
+> *Avoid* est toujours suivi du gérondif.

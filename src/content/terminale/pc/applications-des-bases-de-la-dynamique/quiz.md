@@ -46,3 +46,135 @@ Dans un virage de rayon $r$, quelle est la direction de la force nette dans le r
 - [x] Vers le centre du virage (force centripète)
 
 > En mouvement circulaire uniforme, la force nette est centripète, égale à $mv^2/r$. Elle est fournie par le frottement des pneus, la réaction ou la tension selon les cas.
+
+## Question
+
+Un objet est lâché sans vitesse initiale d'une hauteur de $20\ \mathrm{m}$ ($g = 10\ \mathrm{m\cdot s^{-2}}$). Quelle est la durée de sa chute ?
+
+- [ ] $1\ \mathrm{s}$
+- [x] $2\ \mathrm{s}$
+- [ ] $4\ \mathrm{s}$
+- [ ] $20\ \mathrm{s}$
+
+> $t = \sqrt{2h/g} = \sqrt{4} = 2\ \mathrm{s}$.
+
+## Question
+
+Quelle est la vitesse de cet objet en arrivant au sol ?
+
+- [ ] $10\ \mathrm{m\cdot s^{-1}}$
+- [x] $20\ \mathrm{m\cdot s^{-1}}$
+- [ ] $40\ \mathrm{m\cdot s^{-1}}$
+- [ ] $200\ \mathrm{m\cdot s^{-1}}$
+
+> $v = g\,t = 10 \times 2 = 20\ \mathrm{m\cdot s^{-1}}$.
+
+## Question
+
+Une balle est lancée verticalement vers le haut à $20\ \mathrm{m\cdot s^{-1}}$ ($g = 10\ \mathrm{m\cdot s^{-2}}$). Quelle hauteur maximale atteint-elle ?
+
+- [ ] $10\ \mathrm{m}$
+- [x] $20\ \mathrm{m}$
+- [ ] $40\ \mathrm{m}$
+- [ ] $200\ \mathrm{m}$
+
+> $H = v_0^2 / 2g = 400 / 20 = 20\ \mathrm{m}$.
+
+## Question
+
+En chute libre, la durée de chute dépend-elle de la masse de l'objet ?
+
+- [ ] Oui, un objet lourd tombe plus vite
+- [x] Non, tous les objets ont la même accélération $g$
+- [ ] Oui, un objet léger tombe plus vite
+- [ ] Cela dépend de la couleur
+
+> En pratique, la résistance de l'air peut ralentir les objets légers.
+
+## Question
+
+Dans le mouvement d'un projectile sans frottement, comment est le mouvement horizontal ?
+
+- [ ] Uniformément accéléré
+- [x] Rectiligne uniforme
+- [ ] Circulaire
+- [ ] Immobile
+
+> Aucune force horizontale n'agit sur le projectile.
+
+## Question
+
+Pour quel angle de tir la portée est-elle maximale sur un sol horizontal ?
+
+- [ ] $30^{\circ}$
+- [x] $45^{\circ}$
+- [ ] $60^{\circ}$
+- [ ] $90^{\circ}$
+
+> $\sin 2\theta$ est maximal pour $2\theta = 90^{\circ}$.
+
+## Question
+
+Quelle est la portée d'un projectile lancé à $20\ \mathrm{m\cdot s^{-1}}$ sous $45^{\circ}$ ($g = 10\ \mathrm{m\cdot s^{-2}}$) ?
+
+- [ ] $20\ \mathrm{m}$
+- [x] $40\ \mathrm{m}$
+- [ ] $80\ \mathrm{m}$
+- [ ] $400\ \mathrm{m}$
+
+> $D = v_0^2 \sin 90^{\circ} / g = 400 / 10 = 40\ \mathrm{m}$.
+
+## Question
+
+Un mobile glisse sans frottement sur un plan incliné de $30^{\circ}$ ($g = 10\ \mathrm{m\cdot s^{-2}}$). Quelle est son accélération ?
+
+- [ ] $10\ \mathrm{m\cdot s^{-2}}$
+- [x] $5\ \mathrm{m\cdot s^{-2}}$
+- [ ] $8{,}7\ \mathrm{m\cdot s^{-2}}$
+- [ ] $0$
+
+> $a = g \sin\alpha = 10 \times 0{,}5$.
+
+## Question
+
+Quelle est la trajectoire d'un électron qui entre dans un champ électrique uniforme perpendiculairement aux lignes de champ ?
+
+- [ ] Une droite
+- [x] Une parabole
+- [ ] Un cercle
+- [ ] Une hélice
+
+> C'est le même type de mouvement qu'un projectile dans le champ de pesanteur.
+
+## Question
+
+Un électron est accéléré sans vitesse initiale par une tension de $100\ \mathrm{V}$. Quelle énergie cinétique acquiert-il ?
+
+- [ ] $100\ \mathrm{J}$
+- [x] $1{,}6 \times 10^{-17}\ \mathrm{J}$ (soit $100\ \mathrm{eV}$)
+- [ ] $1{,}6 \times 10^{-19}\ \mathrm{J}$
+- [ ] $9{,}1 \times 10^{-31}\ \mathrm{J}$
+
+> $E_c = eU$, d'après le théorème de l'énergie cinétique.
+
+## Question
+
+Que vaut l'accélération d'un mobile en mouvement circulaire uniforme de vitesse $v$ sur un cercle de rayon $r$ ?
+
+- [ ] $0$
+- [x] $v^2 / r$, dirigée vers le centre
+- [ ] $v \times r$, tangente au cercle
+- [ ] $g$
+
+> Elle est centripète : la vitesse change de direction.
+
+## Question
+
+Une voiture aborde un virage plat de rayon $50\ \mathrm{m}$ avec un coefficient d'adhérence $\mu = 0{,}5$ ($g = 10\ \mathrm{m\cdot s^{-2}}$). Quelle est sa vitesse maximale ?
+
+- [ ] Environ $5\ \mathrm{m\cdot s^{-1}}$
+- [x] Environ $16\ \mathrm{m\cdot s^{-1}}$ (près de $57\ \mathrm{km/h}$)
+- [ ] Environ $50\ \mathrm{m\cdot s^{-1}}$
+- [ ] Environ $250\ \mathrm{m\cdot s^{-1}}$
+
+> $v_{\max} = \sqrt{0{,}5 \times 10 \times 50} = \sqrt{250} \approx 15{,}8\ \mathrm{m\cdot s^{-1}}$.

@@ -22,7 +22,7 @@ objectifs:
 $$
 \text{dendrites} \to \text{corps cellulaire} \to \text{axone} \to \text{terminaisons nerveuses}
 $$
-- **Dendrites** : réçoivent le message.
+- **Dendrites** : reçoivent le message.
 - **Axone** : le conduit (gaine de myéline = isolation, vitesse).
 - Trois types : **sensitif** (récepteur → centre), **moteur** (centre → effecteur), **interneurone** (synapses).
 :::
@@ -50,7 +50,7 @@ Réponse **innée, involontaire, automatique et rapide** : le cerveau n'intervie
 :::formule Les aires du cortex
 - **Aire sensitive** : réception des sensations.
 - **Aire motrice** : commande volontaire des muscles.
-- **Aires de association** : mémoire, langage, raisonnement.
+- **Aires d’association** : mémoire, langage, raisonnement.
 :::
 
 ## Méthode express

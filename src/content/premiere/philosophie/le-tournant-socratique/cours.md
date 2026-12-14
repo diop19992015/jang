@@ -13,7 +13,7 @@ objectifs:
 ---
 
 :::remarque À quoi ça sert au BAC ?
-Ce chapitre est le **cœur du programme** : Socrate, Platon et Aristote reviennent dans presque tous les sujets (justice, vérité, bonheur, État, connaissance). Trois outils font la différence : maîtriser la **méthode socratique** (maïeutique, « je ne sais que je ne sais rien »), connaître les **doctrines de Platon** (idées, allégorie de la caverne, justice, caverne) et celles d’**Aristote** (vertu = juste milieu, syllogisme, homme politique), et savoir **dialoguer les deux** : Platon contre les sophistes, Aristote contre Platon. Un devoir qui oppose correctement sophistes et Socrate, puis Platon et Aristote, est un devoir structuré.
+Ce chapitre est le **cœur du programme** : Socrate, Platon et Aristote reviennent dans presque tous les sujets (justice, vérité, bonheur, État, connaissance). Trois outils font la différence : maîtriser la **méthode socratique** (maïeutique, « je sais que je ne sais rien »), connaître les **doctrines de Platon** (idées, allégorie de la caverne, justice, caverne) et celles d’**Aristote** (vertu = juste milieu, syllogisme, homme politique), et savoir **dialoguer les deux** : Platon contre les sophistes, Aristote contre Platon. Un devoir qui oppose correctement sophistes et Socrate, puis Platon et Aristote, est un devoir structuré.
 :::
 
 ## Les sophistes
@@ -53,7 +53,7 @@ Philosophe d’Athènes qui ne **rien écrit**, interroge les citoyens dans les 
 :::
 
 :::formule La maxime et ses conséquences
-- **« Je ne sais que je ne sais rien »** (d’après l’*Apologie de Socrate*) : reconnaître son ignorance est le **commencement** du savoir — l’humilité intellectuelle comme méthode.
+- **« Je sais que je ne sais rien »** (d’après l’*Apologie de Socrate*) : reconnaître son ignorance est le **commencement** du savoir — l’humilité intellectuelle comme méthode.
 - **« Connais-toi toi-même »** (maxime de Delphes reprise par Socrate) : examiner sa propre pensée avant de juger celle des autres.
 - **« Nul n’est méchant volontairement »** : qui fait le mal, le fait par **ignorance** du bien → la vertu est un **savoir**.
 :::
@@ -125,7 +125,7 @@ Disciple de Platon, fondateur du **Lycée**. Contre la théorie des idées, il s
 ## Ce qu’il faut retenir
 
 - **Sophistes** : l’homme est la mesure ; le discours persuade ; le juste est l’intérêt du plus fort (Protagoras, Gorgias, Thrasymaque).
-- **Socrate** : maïeutique, ironie, définition ; « je ne sais que je ne sais rien » ; la vertu est un savoir ; il meurt pour la loi.
+- **Socrate** : maïeutique, ironie, définition ; « je sais que je ne sais rien » ; la vertu est un savoir ; il meurt pour la loi.
 - **Platon** : idées éternelles, allégorie de la caverne (opinion → savoir), âme tripartite, cité des gardiens, l’Éros.
 - **Aristote** : forme dans les choses, quatre causes, vertu = juste milieu, bonheur = activité vertueuse, syllogisme, l’homme est politique.
 - Le grand débat : **Platon contre Aristote** (lieu des formes, connaissance, politique, éthique).

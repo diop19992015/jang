@@ -37,7 +37,7 @@ objectifs:
 :::
 
 :::formule Les sujets sénégalais
-**Lat Dior** (Cayor, 1871-1886) · **Aline Sitoé Diata** (Casamance, 1903) · **Sidya Njie** (Futa Toro) · **Cheikh Ahmadou Bamba** (exil 1895-1902, résistance culturelle).
+**Lat Dior** (Cayor, 1871-1886) · **Sidya Ndaté Yalla Diop** (Waalo, années 1870) · **Aline Sitoé Diatta** (Casamance, 1942-1943) · **Cheikh Ahmadou Bamba** (exil 1895-1902, résistance culturelle).
 :::
 
 ## Méthode express

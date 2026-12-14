@@ -53,7 +53,7 @@ $$
 :::
 
 :::formule Repères physiques
-- Radioactivité : $N' = -\lambda N$ donc $N = N_0 e^{-\lambda t}$, durée de vie $T = \dfrac{\ln 2}{\lambda}$.
+- Radioactivité : $N' = -\lambda N$ donc $N = N_0 e^{-\lambda t}$, demi-vie $T = \dfrac{\ln 2}{\lambda}$.
 - Circuit $RC$ : $q' + \dfrac{q}{RC} = \dfrac{E}{R}$ donc $q = CE\left(1 - e^{-t/RC}\right)$.
 - Pendule / circuit $LC$ : $y'' + \omega^2 y = 0$ donc $y = A\cos(\omega t + \varphi)$.
 :::
@@ -70,7 +70,7 @@ $$
 :::erreur Les erreurs qui coûtent des points
 - Oublier la constante $k$ (ou $k_2$) : la solution doit être **générale** avant d'utiliser la condition initiale.
 - Exposant de signe erroné : $y' + ay = 0$ donne $e^{-ax}$, et $y' - 2y = 4$ donne $e^{2x}$.
-- Cas $\Delta < 0$ : écrire $e^{\alpha x}$ devant **et** garder $\beta$ dans le cosine et le sinus ($\cos(\beta x)$, pas $\cos x$).
+- Cas $\Delta < 0$ : écrire $e^{\alpha x}$ devant **et** garder $\beta$ dans le cosinus et le sinus ($\cos(\beta x)$, pas $\cos x$).
 - Confondre les solutions : une équation du second ordre a **deux** constantes, il faut **deux** conditions.
 :::
 

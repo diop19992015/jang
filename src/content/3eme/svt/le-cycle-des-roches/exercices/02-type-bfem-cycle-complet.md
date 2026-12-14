@@ -12,7 +12,7 @@ indices:
 
 **Document 1.** Schéma du cycle des roches. Le schéma comporte trois zones représentant les familles de roches (magmatiques, sédimentaires, métamorphiques) et un réservoir « magma ». Les flèches portent les mentions suivantes, à placer : *érosion et transport*, *refroidissement*, *enfouissement, pression et température*, *fusion*, *cimentation*, *soulèvement et érosion*.
 
-**Document 2.** Description d'un échantillon : « Roche en couches, contenant des fossiles de rudistes. Elle affleure dans la falaise des Falémés. »
+**Document 2.** Description d'un échantillon : « Roche en couches, contenant des fossiles de coquillages marins. Elle affleure dans les falaises de Popenguine. »
 
 **Document 3.** « Les phosphates de Taïba, roche sédimentaire, sont exploités pour fabriquer des engrais. » (extrait).
 
@@ -43,8 +43,8 @@ Trajet complet du magma à la roche sédimentaire : le magma **refroidit** en pr
 
 C'est une roche **sédimentaire**. Deux critères :
 - elle est organisée en **couches** (strates), caractéristique des dépôts successifs ;
-- elle contient des **fossiles** (rudistes), qui ne se conservent que dans les roches sédimentaires, seules à s'être formées à basse température.
-L'affleurement en **falaise des Falémés** confirme : c'est l'érosion qui découpe les couches du bassin sédimentaire sénégalais.
+- elle contient des **fossiles** (coquillages marins), qui ne se conservent que dans les roches sédimentaires, seules à s'être formées à basse température.
+L'affleurement dans les **falaises de Popenguine** confirme : c'est l'érosion qui découpe les couches du bassin sédimentaire sénégalais.
 
 **3. Sédimentaire → métamorphique → magmatique.**
 
@@ -53,7 +53,7 @@ L'affleurement en **falaise des Falémés** confirme : c'est l'érosion qui déc
 
 **4. Roche sédimentaire sénégalaise.**
 
-Les **phosphates de Taïba** sont une roche sédimentaire : ils se sont formés par **précipitation chimique** et accumulation de débris dans une mer ancienne qui recouvrait le Sénégal au Tertiaire, puis leur exploitation fournit les **engrais**. Autre exemple : la **craie** (formée de micro-organismes calcaires) ou le **grès** et les **marnes** du bassin sédimentaire ; la falaise des Falémés en expose les couches.
+Les **phosphates de Taïba** sont une roche sédimentaire : ils se sont formés par **précipitation chimique** et accumulation de débris dans une mer ancienne qui recouvrait le Sénégal au Tertiaire, puis leur exploitation fournit les **engrais**. Autre exemple : la **craie** (formée de micro-organismes calcaires) ou le **grès** et les **marnes** du bassin sédimentaire ; les falaises de Popenguine en exposent les couches.
 
 **5. Les deux énergies du cycle.**
 

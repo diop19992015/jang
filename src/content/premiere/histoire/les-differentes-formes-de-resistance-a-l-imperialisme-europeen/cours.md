@@ -12,7 +12,7 @@ objectifs:
 ---
 
 :::remarque À quoi ça sert au BAC ?
-Ce chapitre répond à la question que tout sujet colonial finit par poser : **« Les Africains ont-ils résisté ? »** Il faut distinguer les **trois formes** de résistance (armée, culturelle, passive), en donner des **exemples précis** — **Lat Dior**, **Aline Sitoé Diata**, **Samory Touré**, les **confrèries** — et montrer que la résistance accompagne la conquête **de bout en bout**. Une copie qui présente les peuples colonisés comme passifs perd la moitié des points. Les séries L, S1, S2, S3, S4 et S5 travaillent le même chapitre.
+Ce chapitre répond à la question que tout sujet colonial finit par poser : **« Les Africains ont-ils résisté ? »** Il faut distinguer les **trois formes** de résistance (armée, culturelle, passive), en donner des **exemples précis** — **Lat Dior**, **Aline Sitoé Diatta**, **Samory Touré**, les **confréries** — et montrer que la résistance accompagne la conquête **de bout en bout**. Une copie qui présente les peuples colonisés comme passifs perd la moitié des points. Les séries L, S1, S2, S3, S4 et S5 travaillent le même chapitre.
 :::
 
 ## De quoi parle-t-on ?
@@ -24,9 +24,9 @@ La **résistance à l’impérialisme** est l’ensemble des actions menées par
 :::formule Les trois formes du programme
 | Forme | Principe | Exemples |
 | --- | --- | --- |
-| **Résistance armée** | combat militaire contre les troupes coloniales | **Lat Dior**, **Samory Touré**, **Aline Sitoé Diata**, **Béhanzin** |
-| **Résistance culturelle** | préserver langues, religions, coutumes | **confrèries**, islamisation, pratiques traditionnelles |
-| **Résistance passive** | sabotage, ralentissement, non-coopération | refus d’impôt, faux renseignements, travail lent |
+| **Résistance armée** | combat militaire contre les troupes coloniales | **Lat Dior**, **Samory Touré**, **Béhanzin**, **Rabih** |
+| **Résistance culturelle** | préserver langues, religions, coutumes | **confréries**, islamisation, pratiques traditionnelles |
+| **Résistance passive** | sabotage, ralentissement, non-coopération | refus d’impôt, faux renseignements, travail lent, désobéissance d’**Aline Sitoé Diatta** (1942-1943) |
 :::
 
 :::remarque Une résistance permanente
@@ -39,12 +39,11 @@ La résistance n’est pas un événement isolé : elle est **permanente**, des 
 | Résistant | Région / pays | Dates | Issue |
 | --- | --- | --- | --- |
 | **Lat Dior** | Cayor (Sénégal) | 1871-1886 | chute en 1886 |
-| **Sidya Njie** | Futa Toro | 1850s-1860s | résistance au Sénégal |
-| **Aline Sitoé Diata** | Casamance | 1903 | emprisonnée, figure nationale |
+| **Sidya Ndaté Yalla Diop** | Waalo (Sénégal) | années 1870 | capturé, déporté au Gabon (1877) |
 | **Samory Touré** | Wassoulou (Guinée, Mali) | 1882-1898 | capturé en 1898 |
 | **Béhanzin** | Dahomey | 1890-1894 | déchu en 1894 |
 | **Rabih az-Zubayr** | Tchad | 1879-1900 | tué en 1900 |
-| **Méli** | Mossi (Burkina) | 1896 | résistance au Soudan français |
+| **Mogho Naaba Wobgo** | Mossi (Burkina) | 1896-1897 | Ouagadougou prise, exil en Gold Coast |
 :::
 
 :::methode Présenter une résistance armée
@@ -68,14 +67,14 @@ Ne dis jamais que la résistance armée a « échoué donc n’a servi à rien �
 :::formule Les formes de résistance culturelle
 | Forme | Ce qu’elle préserve | Exemple |
 | --- | --- | --- |
-| **Religion** | islam, pratiques | **confrèries** (Tijaniyya, Muridiyya), marabouts |
+| **Religion** | islam, pratiques | **confréries** (Tijaniyya, Muridiyya), marabouts |
 | **Langue** | langues nationales | wolof, pulaar, sérère, diola |
 | **Droit coutumier** | chefs, tribunaux traditionnels | conseils des sages |
 | **Arts et mémoire** | griots, musique, épopées | récits des royaumes |
 | **Éducation** | écoles coraniques | confréries |
 :::
 
-:::exemple Les confrèries au Sénégal
+:::exemple Les confréries au Sénégal
 Les **confréries** (Tijaniyya, Mourides fondés par **Cheikh Ahmadou Bamba**) sont à la fois spiritualité et organisation : elles maintiennent la cohésion sociale, l’éducation et le droit propres, malgré l’administration coloniale — la **dévotion** et les **tirages du chapelet** deviennent des marqueurs d’identité. Cheikh Ahmadou Bamba (1853-1927) incarne la résistance **spirituelle** : exil à Gabon (1895-1902), puis œuvre d’éducation.
 :::
 
@@ -100,6 +99,10 @@ La résistance culturelle est la plus **durable** : même après la conquête mi
 Face à l’impôt de **capitation** et aux réquisitions de bétail, des paysans quittent les villages ou cachent leurs troupeaux : l’administration doit envoyer des escortes armées. Ces micro-résistances, invisibles dans les livres officielles, sont pourtant **partout** dans les rapports coloniaux.
 :::
 
+:::exemple Aline Sitoé Diatta (Casamance, 1942-1943)
+Née vers **1920** à **Kabrousse** (Basse-Casamance), Aline Sitoé Diatta devient prêtresse et appelle les paysans à **refuser les réquisitions** de riz et de bétail, la culture imposée de l’arachide et l’enrôlement forcé pendant la Seconde Guerre mondiale. Sa résistance est **non violente** : arrêtée le **8 mai 1943**, elle est déportée à **Tombouctou**, où elle meurt en **1944**. Elle est aujourd’hui une **figure nationale**.
+:::
+
 :::piege Le piège de la « résistance inexistante »
 Jamais une copie ne doit écrire que les peuples africains « ont subi sans réagir ». Le correcteur cherche précisément les **trois formes** : si tu les nommes toutes avec un exemple, tu as le sujet.
 :::
@@ -116,14 +119,14 @@ Jamais une copie ne doit écrire que les peuples africains « ont subi sans réa
 :::
 
 :::remarque Le Sénégal, terre de résistance
-Lat Dior (armée), Aline Sitoé Diata (armée), Cheikh Ahmadou Bamba (spirituelle), les paysans du Casamance (passive) : le Sénégal réunit les **trois formes** du programme — et forme les élites qui obtiendront l’indépendance en **1960**.
+Lat Dior (armée), Cheikh Ahmadou Bamba (culturelle et spirituelle), Aline Sitoé Diatta et les paysans de Casamance (passive, non violente) : le Sénégal réunit les **trois formes** du programme — et forme les élites qui obtiendront l’indépendance en **1960**.
 :::
 
 ## Ce qu’il faut retenir
 
 - Trois formes : **armée**, **culturelle**, **passive** — toujours les nommer avec un exemple.
-- Résistances armées : **Lat Dior** (Cayor, 1871-1886), **Samory Touré** (1882-1898), **Béhanzin** (Dahomey), **Aline Sitoé Diata** (Casamance, 1903).
+- Résistances armées : **Lat Dior** (Cayor, 1871-1886), **Samory Touré** (1882-1898), **Béhanzin** (Dahomey), **Sidya Ndaté Yalla Diop** (Waalo, années 1870).
 - Résistance culturelle : **confréries**, langues, droit coutumier, **Cheikh Ahmadou Bamba**.
-- Résistance passive : refus d’impôt, faux renseignements, travail lent, exil.
+- Résistance passive : refus d’impôt, faux renseignements, travail lent, exil, désobéissance d’**Aline Sitoé Diatta** (Casamance, 1942-1943).
 - Même vaincues, les résistances **ralentissent** la conquête et deviennent des **symboles**.
 - La résistance se prolonge dans le **nationalisme** et l’**indépendance de 1960**.

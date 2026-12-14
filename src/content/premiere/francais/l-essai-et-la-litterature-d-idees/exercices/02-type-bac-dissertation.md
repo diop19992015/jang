@@ -31,7 +31,7 @@ Vous répondrez à cette question dans un devoir organisé, en vous appuyant sur
 **I. Oui : l’écrivain est un témoin qui engage sa parole (8 pts)**
 - Argument 1 — **morale** : l’écrivain détient une langue que les sans-voix n’ont pas → exemple : **Césaire**, *Discours sur le colonialisme* (1950) : « On me parle de civilisation, je parle d’ouvrierisation et d’humanisation. »
 - Argument 2 — **historique** : l’histoire montre que les écrivains ont marqué les combats → exemple : **Voltaire** et l’affaire Calas ; **Senghor** et la négritude ; **Fanon** et la décolonisation.
-- Argument 3 — **d’autorité** : **Cabral** — « Nous sommes peuple de culture et en même temps culture de peuple » : la culture (donc l’écriture) est le fondement de la liberté.
+- Argument 3 — **d’autorité** : **Cabral** — « la libération nationale est nécessairement un acte de culture » : la culture (donc l’écriture) est une arme de libération.
 
 **II. Non : la prise de position peut nuire à l’œuvre (4 pts)**
 - Concession : l’engagement peut devenir **propagande** ; l’écriture qui sert un parti perd son indépendance (débat sur le «roman-thèse »).
@@ -41,7 +41,7 @@ Vous répondrez à cette question dans un devoir organisé, en vous appuyant sur
 **III. En réalité : une exigence, pas un ordre (4 pts)**
 - Dernière nuance : l’écrivain n’a pas **toujours** l’obligation de parler ; il doit parfois taire pour laisser place à l’**universalité** de l’art — Senghor, « civilisation de l’universel ».
 - Synthèse : l’écrivain prend position quand l’**humain** est en cause ; sinon, son devoir est de chercher la vérité.
-- Citation de clôture : **Cabral** (« la culture est le fondement de la liberté ») ou **Senghor** (négritude et humanisme africain), expliquée en deux phrases.
+- Citation de clôture : **Cabral** (« la libération nationale est nécessairement un acte de culture ») ou **Senghor** (négritude et humanisme africain), expliquée en deux phrases.
 
 :::methode Ce que le correcteur attend
 - Une **définition** des termes du sujet dans l’introduction.

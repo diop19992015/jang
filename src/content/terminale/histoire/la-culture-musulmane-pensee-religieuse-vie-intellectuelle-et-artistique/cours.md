@@ -139,7 +139,7 @@ La civilisation musulmane n’a pas seulement **conservé** la science grecque :
 :::
 
 :::remarque Une science au service de la société
-La civilisation musulmane ne sépare pas le savoir et l’utilité : l’**hôpital** soigne gratuitement, les **fontaines** publient l’eau aux pèlerins, la **zakat** finance l’éducation et les pauvres. C’est ce caractère **social et caritatif** qui frappe les Européens lors des traductions de **Tolède** (XIIe siècle) — et nourrit l’image d’une civilisation de la cité.
+La civilisation musulmane ne sépare pas le savoir et l’utilité : l’**hôpital** soigne gratuitement, les **fontaines** offrent l’eau aux passants et aux pèlerins, la **zakat** finance l’éducation et les pauvres. C’est ce caractère **social et caritatif** qui frappe les Européens lors des traductions de **Tolède** (XIIe siècle) — et nourrit l’image d’une civilisation de la cité.
 :::
 
 ## Ce qu’il faut retenir

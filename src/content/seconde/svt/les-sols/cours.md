@@ -49,11 +49,11 @@ Un sol comporte deux parties :
 :::formule Les grands types de sols sénégalais
 | Type de sol | Localisation | Caractéristiques | Usages |
 | --- | --- | --- | --- |
-| Sols ferralitiques (latérites) | sud humide : Casamance, Falemme | rouges, riches en fer, acides, lessivés par les pluies | cacao, riz, forêt |
+| Sols ferralitiques (latérites) | sud humide : Casamance, Falemme | rouges, riches en fer, acides, lessivés par les pluies | palmier à huile, arbres fruitiers, riz, forêt |
 | Sols sableux | nord et sahel (Matam, Podor) | pauvres, légers, drainage rapide, pauvreté en matière organique | mil, sorgho, élevage |
 | Sols argileux (hydro-morphes) | vallées du fleuve, casamance intérieure | riches mais lourds, rétention d’eau bonne, inondables | riz de pluie et de bas-fond |
 | Sols hydromorphes / limoneux | delta du Sénégal, Niayes | inondés ou humides en saison, très fertiles | riz, maraîchage, pêche |
-| Sols salins (psammophiles/halophiles) | littoral, Niayes, bordures du fleuve | riches en sels, difficiles pour la plupart des cultures | date palmiers, riz tolérant, élevage |
+| Sols salins (halomorphes) | littoral, Niayes, bordures du fleuve | riches en sels, difficiles pour la plupart des cultures | tannes souvent nues ; riz tolérant au sel, élevage |
 | Sols calcaires (cuirasses) | localisés (bordures, Thiès) | durs, caillouteux | pastoralisme |
 :::
 

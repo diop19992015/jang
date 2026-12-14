@@ -40,9 +40,141 @@ Une solution a un pOH de 3 à 25 °C. Quelle est sa nature ?
 
 Quel indicateur choisit-on pour visualiser le point d’équivalence d’un dosage dont le pH d’équivalence est de 9 ?
 
-- [ ] Rouge de méthyle (virage à 4,3)
-- [ ] Orange de méthyle (virage à 3,3)
-- [x] Phénolphtaléin (virage incolore → rose, 8 – 10)
+- [ ] Rouge de méthyle (zone de virage 4,2 – 6,2)
+- [ ] Orange de méthyle (zone de virage 3,1 – 4,4)
+- [x] Phénolphtaléine (virage incolore → rose, 8 – 10)
 - [ ] Un indicateur qui vire à pH 2
 
-> Le pH de virage doit être proche du pH d’équivalence : la phénolphtaléin vire entre 8 et 10, donc dans la zone verticale de la courbe à pH 9. Le rouge de méthyle aurait déjà viré bien avant.
+> Le pH de virage doit être proche du pH d’équivalence : la phénolphtaléine vire entre 8 et 10, donc dans la zone verticale de la courbe à pH 9. Le rouge de méthyle aurait déjà viré bien avant.
+
+## Question
+
+Quel est le pH de l'eau pure à $25\ {}^{\circ}\mathrm{C}$ ?
+
+- [ ] $0$
+- [x] $7$
+- [ ] $14$
+- [ ] $10$
+
+> $[H_3O^+] = [OH^-] = 10^{-7}\ \mathrm{mol\cdot L^{-1}}$.
+
+## Question
+
+Que vaut $[H_3O^+]$ dans une solution de pH 3 ?
+
+- [ ] $3\ \mathrm{mol\cdot L^{-1}}$
+- [x] $10^{-3}\ \mathrm{mol\cdot L^{-1}}$
+- [ ] $10^{3}\ \mathrm{mol\cdot L^{-1}}$
+- [ ] $10^{-11}\ \mathrm{mol\cdot L^{-1}}$
+
+> $[H_3O^+] = 10^{-pH}$.
+
+## Question
+
+Quel est le pH d'une solution où $[OH^-] = 10^{-2}\ \mathrm{mol\cdot L^{-1}}$, à $25\ {}^{\circ}\mathrm{C}$ ?
+
+- [ ] $2$
+- [x] $12$
+- [ ] $7$
+- [ ] $14$
+
+> $pOH = 2$, donc $pH = 14 - 2 = 12$.
+
+## Question
+
+Une solution de pH 4 contient combien de fois plus d'ions $H_3O^+$ qu'une solution de pH 6 ?
+
+- [ ] 2 fois
+- [ ] 10 fois
+- [x] 100 fois
+- [ ] 1 000 fois
+
+> Chaque unité de pH correspond à un facteur 10.
+
+## Question
+
+De quoi dépend la valeur du produit ionique de l'eau $K_w$ ?
+
+- [ ] Du volume d'eau
+- [x] De la température
+- [ ] De la couleur de la solution
+- [ ] De la pression atmosphérique seulement
+
+> Il vaut $10^{-14}$ à $25\ {}^{\circ}\mathrm{C}$ et augmente avec la température.
+
+## Question
+
+À $100\ {}^{\circ}\mathrm{C}$, l'eau pure a un pH d'environ 6,1. Est-elle acide ?
+
+- [ ] Oui, car son pH est inférieur à 7
+- [x] Non, elle reste neutre car $[H_3O^+] = [OH^-]$
+- [ ] Non, elle devient basique
+- [ ] Oui, car elle bout
+
+> Le pH de neutralité dépend de la température.
+
+## Question
+
+Que devient le pH d'une solution acide qu'on dilue fortement avec de l'eau pure ?
+
+- [ ] Il diminue
+- [x] Il augmente et se rapproche de 7 sans le dépasser
+- [ ] Il dépasse 7
+- [ ] Il reste constant
+
+> Une solution acide ne devient jamais basique par dilution.
+
+## Question
+
+Quelle est la couleur du bleu de bromothymol dans une solution de pH 7 ?
+
+- [ ] Jaune
+- [x] Vert
+- [ ] Bleu
+- [ ] Rose
+
+> Le vert est la teinte intermédiaire dans sa zone de virage.
+
+## Question
+
+Quelle est la couleur de la phénolphtaléine dans une solution de pH 5 ?
+
+- [ ] Rose
+- [x] Incolore
+- [ ] Jaune
+- [ ] Bleue
+
+> Elle ne devient rose qu'au-dessus de pH 8 environ.
+
+## Question
+
+Qu'est-ce qu'un indicateur coloré acido-basique ?
+
+- [ ] Un acide fort
+- [x] Un couple acide faible / base faible dont les deux formes ont des couleurs différentes
+- [ ] Un sel neutre
+- [ ] Un métal
+
+> La forme qui prédomine dépend du pH.
+
+## Question
+
+Comment mesure-t-on le pH avec précision ?
+
+- [ ] Avec du papier pH
+- [x] Avec un pH-mètre étalonné
+- [ ] Avec un thermomètre
+- [ ] Au goût
+
+> Le papier pH ne donne qu'une valeur approchée.
+
+## Question
+
+Quel est le pOH d'une solution de pH 9 à $25\ {}^{\circ}\mathrm{C}$ ?
+
+- [ ] $9$
+- [x] $5$
+- [ ] $14$
+- [ ] $23$
+
+> $pOH = 14 - pH$.

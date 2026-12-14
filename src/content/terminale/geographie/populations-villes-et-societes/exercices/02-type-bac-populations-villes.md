@@ -12,7 +12,7 @@ indices:
 
 **Document 1 — Carte de la densité de population**
 
-Carte de l’Amérique du Nord en trois teintes : foncée pour les zones très peuplées (sud-est des États-Unis, Californie, Mexique central, bord des Grands Lacs), teinte moyenne pour les Grandes Plaines et le sud du Canada, très claire pour le nord du Canada, l’Alaska et les déserts de l’Ouest.
+Carte de l’Amérique du Nord en trois teintes : foncée pour les zones très peuplées (nord-est des États-Unis, Californie, Mexique central, bord des Grands Lacs), teinte moyenne pour les Grandes Plaines et le sud du Canada, très claire pour le nord du Canada, l’Alaska et les déserts de l’Ouest.
 
 **Document 2 — Tableau : grandes agglomérations**
 
@@ -50,7 +50,7 @@ Carte de l’Amérique du Nord en trois teintes : foncée pour les zones très p
 
 **1. Description de la répartition.**
 
-La population est très inégalement répartie : les zones très peuplées (teinte foncée) se concentrent au **sud-est des États-Unis**, en **Californie**, sur la bordure des **Grands Lacs** et surtout au **Mexique central** ; les zones moyennement peuplées s’étendent sur les **Grandes Plaines** et le **sud du Canada** ; enfin, le **nord du Canada, l’Alaska et les déserts de l’Ouest** sont presque vides (moins de 10 habitants au km²).
+La population est très inégalement répartie : les zones très peuplées (teinte foncée) se concentrent au **nord-est des États-Unis**, en **Californie**, sur la bordure des **Grands Lacs** et surtout au **Mexique central** ; les zones moyennement peuplées s’étendent sur les **Grandes Plaines** et le **sud du Canada** ; enfin, le **nord du Canada, l’Alaska et les déserts de l’Ouest** sont presque vides (moins de 10 habitants au km²).
 
 **2. Le nord du Canada.**
 

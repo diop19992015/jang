@@ -10,7 +10,7 @@ demo: false
 ## L’essentiel du chapitre
 
 :::formule La fiche d’identité
-**Gaabu** (Kaabu) : royaume **mandingue**, ancienne province de l’**empire du Mali**, devenu indépendant au **XVe siècle** ; capitale **Sutu** (Guinée-Bissau) ; territoire : **Casamance**, Guinée-Bissau, Guinée ; détruit en **1867** (Kansala).
+**Gaabu** (Kaabu) : royaume **mandingue**, ancienne province de l’**empire du Mali**, devenu indépendant au **XVe siècle** ; capitale **Kansala** (Guinée-Bissau) ; territoire : **Casamance**, Guinée-Bissau, Guinée ; détruit en **1867** (Kansala).
 :::
 
 :::formule L’organisation
@@ -30,7 +30,7 @@ demo: false
 :::
 
 :::formule La chute
-Pression du **Fouta-Djalon** (royaume peul islamisé) + guerres d’esclavage + vassalisations → **bataille de Kansala (1867)** : chute de la capitale **Sutu**, destruction du royaume.
+Pression du **Fouta-Djalon** (royaume peul islamisé) + guerres d’esclavage + vassalisations → **bataille de Kansala (1867)** : chute de la capitale, destruction du royaume.
 :::
 
 :::formule L’héritage
@@ -41,14 +41,14 @@ Langue **mandingue** encore parlée en Casamance · groupes Diola, Balante, Mand
 
 1. **Situer** : sud du Sénégal + Guinée-Bissau + Guinée.
 2. **Origine** : province du Mali → royaume autonome (XVe siècle).
-3. **Nommer** : mansas, capitale **Sutu**, mandingues.
+3. **Nommer** : mansas, capitale **Kansala**, mandingues.
 4. **Économie** : or, kola, riz, Portugais.
 5. **Chute et héritage** : Kansala 1867, mandingue en Casamance.
 
 :::erreur Les erreurs qui coûtent des points
 1. Confondre le **Gaabu** (mandingue, sud) et le **Jolof** (wolof, nord).
 2. Oublier qu’il est d’abord une **province du Mali** : c’est son origine.
-3. Donner la mauvaise capitale : c’est **Sutu**, pas Koumbi-Saleh ni Niani.
+3. Donner la mauvaise capitale : c’est **Kansala**, pas Koumbi-Saleh ni Niani.
 4. Date de chute : **1867** (Kansala), pas 1549 (Danki) ni 1591 (Tondibi).
 5. Présenter sa chute comme une conquête **française** : c’est le **Fouta-Djalon** qui le détruit.
 :::
@@ -57,7 +57,7 @@ Langue **mandingue** encore parlée en Casamance · groupes Diola, Balante, Mand
 
 - **Gaabu / Kaabu** : royaume mandingue de Casamance et Guinée-Bissau.
 - **Mansa** : titre des rois mandingues (Gaabu, Mali).
-- **Sutu** : capitale du Gaabu.
+- **Kansala** : capitale du Gaabu.
 - **Mandingue** : langue et peuple du Mali occidental.
 - **Noix de kola** : fruit stimulant, monnaie d’échange.
 - **Kansala (1867)** : bataille qui détruit le Gaabu.

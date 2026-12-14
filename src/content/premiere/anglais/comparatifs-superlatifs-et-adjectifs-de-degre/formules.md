@@ -34,7 +34,7 @@ $$
 | --- | --- | --- | --- |
 | Inégalité | *adj + -er / more + **than*** | *Dakar is **bigger than** Thiès.* | plus… que |
 | Égalité | ***as + adj + as*** | *Thiès is **as big as** Dakar.* | aussi… que |
-| Infériorité | ***less + adj + than*** / *not as… as* | *Thiès is **less big than** Dakar.* | moins… que |
+| Infériorité | ***less + adj + than*** / *not as… as* | *Thiès is **less crowded than** Dakar.* | moins… que |
 | Extrême | ***the** -est / the most **+ in / of*** | *the biggest city **in** Senegal* | le plus… de… |
 :::
 

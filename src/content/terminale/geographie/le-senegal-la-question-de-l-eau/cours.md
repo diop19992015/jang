@@ -23,7 +23,7 @@ L’eau est un sujet récurrent au BAC sénégalais : **exercice cartographique*
 | **Fleuve Casamance** | sud | eau douce et saumâtre (bolongs) | riziculture, pêche, mangroves |
 | **Delta du Saloum** | centre-ouest | eau douce mêlée à l’eau de mer | pêche, mangroves, parc national |
 | **Lac de Guiers** | nord (Richard-Toll) | lac d’eau douce alimenté par le fleuve | **eau potable de Dakar**, riziculture |
-| **Nappes phréatiques** | plusieurs régions | eaux souterraines | eau potable, petits irrigations |
+| **Nappes phréatiques** | plusieurs régions | eaux souterraines | eau potable, petite irrigation |
 | **Pluies (mousson)** | juillet-octobre | 100 à 1 500 mm selon les zones | agriculture pluviale |
 :::
 
@@ -76,7 +76,7 @@ Dans la vallée du fleuve Sénégal, les cultures de **riz** et de **canne à su
 :::formule Les problèmes de l’eau au Sénégal
 | Problème | Manifestation | Conséquence |
 | --- | --- | --- |
-| **Sécheresses récurrentes** | 1970-1990, puis 2020-2023 | baisses de récoltes, insécurité alimentaire |
+| **Sécheresses récurrentes** | 1970-1990, puis crises plus courtes (2011-2012) | baisses de récoltes, insécurité alimentaire |
 | **Irrégularité des pluies** | mousson variable | agriculture pluviale fragile |
 | **Stress hydrique urbain** | Dakar : demande > offre | rationnement, châteaux d’eau, dessalement |
 | **Salinisation** | eau de mer dans les nappes et le fleuve | sols impropre à l’irrigation (Diama) |
@@ -108,12 +108,12 @@ Le pays a des fleuves, mais la ressource est **irrégulière** (sécheresses), *
 | **Économie d’eau** | goutte-à-goutte, champs de bords de champs | moins de gaspillage |
 | **Assainissement** | usines de traitement | eau salubre, réutilisation |
 | **Reboisement** | arbres et haies | sols protégés, pluies retenues |
-| **Coopération** | OMVS (Sénégal, Mali, Mauritanie), CILSS | partage des fleuves, lutte contre la sécheresse |
+| **Coopération** | OMVS (Sénégal, Mali, Mauritanie, Guinée), CILSS | partage des fleuves, lutte contre la sécheresse |
 | **Éducation** | sensibilisation | changement des comportements |
 :::
 
 :::formule Les organisations de l’eau
-- **OMVS** (Organisation de la mise en valeur du fleuve Sénégal) : Sénégal, Mali, Mauritanie — gèrent Manantali et Diama, partagent le fleuve.
+- **OMVS** (Organisation de la mise en valeur du fleuve Sénégal) : Sénégal, Mali, Mauritanie et, depuis 2006, Guinée — gèrent Manantali et Diama, partagent le fleuve.
 - **CILSS** : Comité permanent inter-États de lutte contre la sécheresse (pays du Sahel).
 - **ONEA** (Office national de l’eau et de l’assainissement) : production et distribution de l’eau potable au Sénégal.
 - **PALETH** : programme d’appui à l’agriculture et à la sécurité alimentaire.

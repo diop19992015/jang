@@ -20,7 +20,7 @@ objectifs:
 
 :::formule Les cinq étapes
 $$
-\text{influx} \rightarrow Ca^{2+} \rightarrow \text{exocytose} \rightarrow \text{récepteurs} \rightarrow V_{\text{post}} \rightarrow \text{dégradation/recapturation}
+\text{influx} \rightarrow Ca^{2+} \rightarrow \text{exocytose} \rightarrow \text{récepteurs} \rightarrow V_{\text{post}} \rightarrow \text{dégradation/recapture}
 $$
 :::
 
@@ -28,8 +28,8 @@ $$
 $$
 V_{\text{post}} \propto \text{neurotransmetteur libéré} \times \text{récepteurs occupés}
 $$
-- **EPSP** : excitation (dépolarisation).
-- **IPSP** : inhibition (hyperpolarisation).
+- **PPSE** : excitation (dépolarisation).
+- **PPSI** : inhibition (hyperpolarisation).
 - **Sommation** : addition des effets → atteinte du seuil.
 :::
 
@@ -68,7 +68,7 @@ Chaque synapse coûte $0{,}5$ à $2$ ms.
 ## Vocabulaire
 
 - **Gap junction** : jonction électrique (canaux connexines).
-- **EPSP / IPSP** : potentiels postsynaptiques excitateur / inhibiteur.
+- **PPSE / PPSI** : potentiels postsynaptiques excitateur / inhibiteur.
 - **Sommation spatiale/temporelle** : addition de synapses simultanées / rapprochées.
 - **Antagoniste** : bloqueur d’un récepteur.
 - **Neurotransmetteur** : ACh, dopamine, GABA, glutamate, sérotonine.

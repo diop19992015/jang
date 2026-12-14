@@ -46,3 +46,135 @@ Quelle est la meilleure protection contre un rayonnement $\gamma$ ?
 - [ ] Aucune protection n’est nécessaire
 
 > Les photons $\gamma$ sont très pénétrants : il faut un écran dense et épais (plomb, béton). Le papier arrête les $\alpha$ et quelques mm d’aluminium les $\beta$.
+
+## Question
+
+Le défaut de masse du noyau d'hélium 4 vaut environ $0{,}0304\ \mathrm{u}$. Quelle est son énergie de liaison ?
+
+- [ ] Environ $7\ \mathrm{MeV}$
+- [x] Environ $28{,}3\ \mathrm{MeV}$
+- [ ] Environ $931{,}5\ \mathrm{MeV}$
+- [ ] Environ $0{,}03\ \mathrm{MeV}$
+
+> $E_b = 0{,}0304 \times 931{,}5$.
+
+## Question
+
+Quelle est alors l'énergie de liaison par nucléon de l'hélium 4 ?
+
+- [ ] Environ $28{,}3\ \mathrm{MeV}$
+- [x] Environ $7{,}1\ \mathrm{MeV}$
+- [ ] Environ $14{,}2\ \mathrm{MeV}$
+- [ ] Environ $1{,}8\ \mathrm{MeV}$
+
+> $\varepsilon = 28{,}3 / 4$.
+
+## Question
+
+Quel critère permet de comparer la stabilité de deux noyaux ?
+
+- [ ] Leur masse totale
+- [x] Leur énergie de liaison par nucléon : le plus stable a la plus grande
+- [ ] Leur nombre d'électrons
+- [ ] Leur couleur
+
+> Les noyaux autour du fer 56 sont les plus stables.
+
+## Question
+
+Quelle est la constante radioactive du carbone 14, de demi-vie 5 730 ans ?
+
+- [ ] $5\,730\ \mathrm{an^{-1}}$
+- [x] Environ $1{,}21 \times 10^{-4}\ \mathrm{an^{-1}}$
+- [ ] Environ $0{,}693\ \mathrm{an^{-1}}$
+- [ ] Environ $8{,}3 \times 10^{-3}\ \mathrm{an^{-1}}$
+
+> $\lambda = \ln 2 / T_{1/2} = 0{,}693 / 5\,730$.
+
+## Question
+
+L'activité d'un échantillon est passée au quart de sa valeur initiale. Combien de temps s'est-il écoulé ?
+
+- [ ] Une demi-vie
+- [x] Deux demi-vies
+- [ ] Quatre demi-vies
+- [ ] Huit demi-vies
+
+> $1/4 = (1/2)^2$.
+
+## Question
+
+Qui a découvert la radioactivité naturelle, en 1896 ?
+
+- [ ] Albert Einstein
+- [x] Henri Becquerel
+- [ ] Ernest Rutherford
+- [ ] Enrico Fermi
+
+> Il l'a observée avec des sels d'uranium.
+
+## Question
+
+Quels éléments Pierre et Marie Curie ont-ils découverts en 1898 ?
+
+- [ ] L'uranium et le thorium
+- [x] Le polonium et le radium
+- [ ] Le plutonium et l'américium
+- [ ] Le carbone et l'azote
+
+> Marie Curie a reçu deux prix Nobel, en physique et en chimie.
+
+## Question
+
+Que devient le numéro atomique lors d'une désintégration $\beta^+$ ?
+
+- [ ] Il augmente de 1
+- [x] Il diminue de 1
+- [ ] Il diminue de 2
+- [ ] Il ne change pas
+
+> Un proton se transforme en neutron avec émission d'un positon.
+
+## Question
+
+Que change une émission $\gamma$ dans le noyau ?
+
+- [ ] Son nombre de protons
+- [x] Rien dans sa composition : le noyau excité perd de l'énergie en émettant un photon
+- [ ] Son nombre de neutrons
+- [ ] Son nombre de masse
+
+> Elle accompagne souvent les désintégrations $\alpha$ et $\beta$.
+
+## Question
+
+Quelle particule de masse presque nulle accompagne l'électron dans la désintégration $\beta^-$ ?
+
+- [ ] Un proton
+- [x] Un antineutrino
+- [ ] Un neutron
+- [ ] Un photon visible
+
+> Son existence explique la répartition de l'énergie entre les particules émises.
+
+## Question
+
+Quel est un usage médical des radio-isotopes ?
+
+- [ ] La fabrication des médicaments contre la fièvre
+- [x] La radiothérapie des cancers et la scintigraphie (imagerie)
+- [ ] Le dosage du sucre dans le sang
+- [ ] La mesure de la tension artérielle
+
+> L'iode 131 sert par exemple à étudier et traiter la thyroïde.
+
+## Question
+
+Pourquoi les déchets nucléaires posent-ils un problème durable ?
+
+- [ ] Parce qu'ils explosent
+- [x] Parce que certains restent radioactifs pendant des milliers d'années
+- [ ] Parce qu'ils sont trop légers
+- [ ] Parce qu'ils sont inodores
+
+> Ils doivent être isolés et stockés sous surveillance.

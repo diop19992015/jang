@@ -106,7 +106,7 @@ Un **excès** d’électrons donne $Q < 0$ ; un **déficit** donne $Q > 0$. Oubl
 :::
 
 :::remarque Pourquoi l’air est-il un isolant… sauf si ?
-L’air est un isolant : il bloque le passage des charges. Mais sous une **forte tension**, il peut être « percé » : l’air s’ionise et devient conducteur — c’est l’**arc électrique** (étincelle, éclair). Distance d’étincelle : environ $1\ \mathrm{mm}$ pour $1000\ \mathrm{V}$ — d’où l’interdiction de toucher une prise, danger mortel.
+L’air est un isolant : il bloque le passage des charges. Mais sous une **forte tension**, il peut être « percé » : l’air s’ionise et devient conducteur — c’est l’**arc électrique** (étincelle, éclair). Dans l’air sec, il faut environ $3\,000\ \mathrm{V}$ pour une étincelle de $1\ \mathrm{mm}$. La tension du secteur ne fait pas jaillir d’étincelle à distance, mais le contact avec un fil sous tension est mortel : le corps humain conduit le courant.
 :::
 
 :::exemple Décharge par conduction

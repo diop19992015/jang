@@ -88,7 +88,7 @@ Une **carence** est l’apport insuffisant d’un nutriment : l’organisme ne r
 | **Anémie** | **fer** (viande, poisson, niébé) | fatigue, pâleur, essoufflement |
 | **Kwashiorkor** | **protéines** | œdèmes, amaigrissement musculaire, cheveux roux |
 | **Marasme** | protéines **et** énergie | amaigrissement extrême, peau plissée |
-| **Scurvie** | **vitamine C** (agrumes) | saignements des gencives, retards de cicatrisation |
+| **Scorbut** | **vitamine C** (agrumes) | saignements des gencives, retards de cicatrisation |
 | **Rachitisme** | **vitamine D** + calcium | os déformés chez l’enfant |
 | **Goitre** | **iode** (sel iodé) | gonflement de la thyroïde |
 :::
@@ -109,5 +109,5 @@ Le **sel iodé** est imposé pour prévenir le **goitre** et les troubles neurol
 - La **ration alimentaire** = aliments de **24 h** ; elle doit couvrir l’**énergie** (kcal), la **matière** (protéines, vitamines, sels minéraux, eau) et les **6 groupes**.
 - Méthode : relever → additionner → comparer aux **besoins** → vérifier les groupes → conclure.
 - **Excès** → surpoids, obésité, diabète, hypertension (trop de glucides, lipides, sel).
-- **Carence** → anémie (fer), kwashiorkor (protéines), marasme (énergie + protéines), scurvie (vitamine C), goitre (iode).
+- **Carence** → anémie (fer), kwashiorkor (protéines), marasme (énergie + protéines), scorbut (vitamine C), goitre (iode).
 - Une ration équilibrée est **variée** : céréale + légumineuse ou poisson + fruit + peu de sel et de sucre.

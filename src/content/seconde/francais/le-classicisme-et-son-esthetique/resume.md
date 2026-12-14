@@ -28,7 +28,7 @@ Le **classicisme** (1636-1687, siècle de Louis XIV) est l’esthétique de la *
 :::
 
 :::formule La devise et les auteurs
-- **« Plaire et instruire »** (Horace) : l’œuvre est utile et agréable ; Boileau : *« Ce qui se conçoit bien s’énonce clairement. »*
+- **« Plaire et instruire »** (Horace) : l’œuvre est utile et agréable ; Boileau : *« Ce que l’on conçoit bien s’énonce clairement. »*
 - **Corneille** : l’honneur et le devoir (*Le Cid*).
 - **Racine** : la passion et la fatalité (*Phèdre*).
 - **Molière** : le rire qui corrige (*Tartuffe*, *L’Avare*).

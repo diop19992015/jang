@@ -95,7 +95,7 @@ Devant un juge, l’avocat invoque l’enfance, le milieu, l’inconscient. Le j
 :::
 
 :::remarque Une réponse africaine : la responsabilité partagée
-Chez **Mbiti** et dans l’*ubuntu*, la responsabilité n’est pas seulement individuelle : « je suis responsable de mon frère ». **Cabral** fait de la culture le fondement de la liberté des peuples : la responsabilité a une dimension **collective** — chacun répond de la communauté qui le forme.
+Chez **Mbiti** et dans l’*ubuntu*, la responsabilité n’est pas seulement individuelle : « je suis responsable de mon frère ». **Cabral** voit dans la libération des peuples « un acte de culture » : la responsabilité a une dimension **collective** — chacun répond de la communauté qui le forme.
 :::
 
 :::erreur Les erreurs qui coûtent des points

@@ -107,7 +107,7 @@ L’interdépendance ne supprime pas les inégalités : les pays riches **comman
 | **FMI** | stabilité financière, prêts aux États | prêteur en cas de crise |
 | **Banque mondiale** | financement du développement | classe le Sénégal « pays à revenu intermédiaire » |
 | **UA** (Union africaine) | intégration politique de l’Afrique | siège à Addis-Abeba ; Sénégal membre |
-| **CEDEAO** (1975) | marché commun ouest-africain, libre circulation | Sénégal : 15 États membres, monnaie commune projetée |
+| **CEDEAO** (1975) | marché commun ouest-africain, libre circulation | Sénégal : 12 États membres, monnaie commune projetée |
 | **UE** | plus grand marché intérieur du monde | partenaire commercial et bailleur de fonds du Sénégal |
 :::
 

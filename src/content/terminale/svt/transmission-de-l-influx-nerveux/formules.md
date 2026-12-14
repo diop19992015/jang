@@ -11,7 +11,7 @@
 | Fente | oui | non (canaux gap) |
 | Latence | $0{,}5$–$2$ ms | quasi nulle |
 | Sens | unidirectionnel | bidirectionnel |
-| Intégration | oui (EPSP/IPSP) | non |
+| Intégration | oui (PPSE/PPSI) | non |
 | Exemple | cerveau, plaque neuromusculaire | myocarde |
 :::
 
@@ -24,7 +24,7 @@
 | 2 | Entrée de $Ca^{2+}$ | traceurs $^{45}$Ca, marqueurs calciques |
 | 3 | Exocytose | dosage du neurotransmetteur, microscopy électronique |
 | 4 | Fixation aux récepteurs | potentiel postsynaptique (trace B) |
-| 5 | Dégradation/recapturation | mesure de la durée de la réponse, dosage enzymatique |
+| 5 | Dégradation/recapture | mesure de la durée de la réponse, dosage enzymatique |
 :::
 
 :::formule Lecture d’une latence
@@ -35,7 +35,7 @@ Exemple : $2{,}5$ ms $- 0{,}5$ ms $= 2$ ms par synapse.
 :::
 
 :::remarque Sommation
-- **Temporelle** : stimulations rapprochées → les EPSP s’additionnent avant la dégradation du neurotransmetteur.
+- **Temporelle** : stimulations rapprochées → les PPSE s’additionnent avant la dégradation du neurotransmetteur.
 - **Spatiale** : plusieurs synapses actives en même temps convergent sur le même corps cellulaire.
 Le seuil atteint → déclenchement d’un PA sur l’axone du neurone postsynaptique.
 :::
@@ -51,7 +51,7 @@ Le seuil atteint → déclenchement d’un PA sur l’axone du neurone postsynap
 | Enzyme de dégradation | inhibition | réponse prolongée | organophosphates |
 | Fréquence | ↑ | sommation → réponse ↑ | alta fréquence d’activation |
 | Température | ↓ | transmission ralentie | refroidissement d’une préparation |
-| O₂ / glucose | ↓ | ATP insuffisant, synthèse et recapturation altérées | choc hypoxique |
+| O₂ / glucose | ↓ | ATP insuffisant, synthèse et recapture altérées | choc hypoxique |
 :::
 
 :::formule Expérience type : localiser un blocage
@@ -71,7 +71,7 @@ Lors d’un paludisme grave (*Plasmodium falciparum*), l’hyperthermie et les t
 
 - **Présynaptique / postsynaptique** : en amont / en aval de la fente.
 - **Exocytose** : libération des vésicules.
-- **EPSP / IPSP** : potentiels postsynaptiques.
+- **PPSE / PPSI** : potentiels postsynaptiques.
 - **Sommation** : addition des effets synaptiques.
 - **Latence synaptique** : temps du passage chimique ($0{,}5$–$2$ ms).
 - **Antagoniste / agoniste** : bloqueur / activateur d’un récepteur.

@@ -93,7 +93,7 @@ pH = \frac{1}{2}\left(pK_a(RNH_3^+) - \log C_{\text{sel}}\right)
 pK_a(RNH_3^+) = 14 - pK_b(RNH_2)
 $$
 
-Le milieu est **acide** (sel d’acide fort et de base faible) : l’indicateur adapté est le **rouge de méthyle** ou l’orange de méthyle (virage vers pH ≈ 3–4).
+Le milieu est **acide** (sel d’acide fort et de base faible) : l’indicateur adapté est le **rouge de méthyle** ou l’hélianthine (zones de virage 4,2 – 6,2 et 3,1 – 4,4).
 :::
 
 :::formule Réactions marquantes

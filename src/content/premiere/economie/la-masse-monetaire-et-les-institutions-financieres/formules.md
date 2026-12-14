@@ -64,7 +64,7 @@ Le **crédit** est le canal dominant : c’est lui qui fait « travailler » l�
 | Niveau | Acteur | Fonction principale | Produits |
 | --- | --- | --- | --- |
 | **Émission** | **BCEAO** | monnaie centrale, stabilité des prix, supervision | billets, pièces, réserves obligatoires |
-| **Intermédiation bancaire** | BAO, BICIS, CAS, SGC | collecter l’épargne, financer | comptes, crédits, chèques |
+| **Intermédiation bancaire** | CBAO, SUNU Bank, Ecobank, La Banque Agricole | collecter l’épargne, financer | comptes, crédits, chèques |
 | **Microfinance** | caisses villageoises, mutuelles, IMF | inclusions des ruraux | petits crédits, épargne locale |
 | **Paiement** | Wave, Orange Money, YUP | transferts par téléphone | comptes téléphoniques, QR |
 | **Marché financier** | **BRVM** (Abidjan) | financement long des entreprises | actions, obligations |

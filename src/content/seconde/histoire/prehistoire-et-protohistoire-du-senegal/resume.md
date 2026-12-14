@@ -19,7 +19,7 @@ demo: false
 | --- | --- |
 | Paléolithique | outils de **quartz** (Falémé) |
 | Néolithique | poteries, mil, sorgho, élevage de bovins, villages |
-| Mégalithes | **Sine-Saloum** : tumulus, allées couvertes, stèles |
+| Mégalithes | **Sine-Saloum** : cercles de pierres dressées, tumulus (âge du fer) |
 | Âge du fer | métallurgie, grands villages fortifiés |
 | Protohistoire | **Tekrour**, chroniques arabes (VIIIe-Xe s.) |
 :::
@@ -42,7 +42,7 @@ demo: false
 
 1. **Situer** le site sur la carte (région, fleuve le plus proche).
 2. **Décrire** les vestiges : pierre, poterie, tombe, fer.
-3. **Dater** : Néolithique (quelques milliers d’années), mégalithes, âge du fer.
+3. **Dater** : Néolithique (quelques milliers d’années), puis âge du fer et mégalithes (IIIe s. av. J.-C. – XVIe s.).
 4. **Expliquer** : ce que le vestige prouve (sédentarisation, hiérarchie, culte).
 5. **Conclure** par l’ouverture : Tekrour → chroniques arabes → histoire écrite.
 
@@ -59,9 +59,9 @@ demo: false
 - **Préhistoire** : période sans écriture, documentée par l’archéologie.
 - **Protohistoire** : transition entre préhistoire et histoire, décrite par des sources étrangères.
 - **Néolithique** : pierre polie, agriculture, sédentarité.
-- **Mégalithe** : grande pierre dressée (tumulus, stèle, allée couverte).
+- **Mégalithe** : grande pierre dressée (cercle de pierres, pierre-lyre).
 - **Tumulus** : tertre artificiel couvrant une tombe.
-- **Allée couverte** : tombe mégalithique à couloir de pierres.
+- **Cercle mégalithique** : ensemble de pierres dressées en cercle, associé à des sépultures.
 - **Stèle** : pierre dressée, souvent gravée.
 - **Âge du fer** : période de la métallurgie du fer.
 - **Tekrour** : royaume de la vallée du fleuve Sénégal, premier cité par les chroniques arabes.

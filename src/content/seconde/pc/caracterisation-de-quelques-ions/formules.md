@@ -24,7 +24,7 @@ La couleur observée dépend de l’**état** : $\mathrm{Cu^{2+}}$ est bleu **en
 | --- | --- | --- |
 | $\mathrm{Na^+}$ | **jaune intense** | très sensible, masque les autres |
 | $\mathrm{K^+}$ | **violet** | observer à travers le verre bleu |
-| $\mathrm{Ca^{2+}}$ | rouge-orchidée | — |
+| $\mathrm{Ca^{2+}}$ | rouge brique | — |
 | $\mathrm{Ba^{2+}}$ | vert-jaune | — |
 | $\mathrm{Cu^{2+}}$ | vert-bleu | — |
 | $\mathrm{Sr^{2+}}$ | rouge carmin | — |

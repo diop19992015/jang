@@ -4,7 +4,7 @@
 | Indicateur | Valeur |
 | --- | --- |
 | Superficie | environ 8,5 millions de km² (5e) |
-| Population | environ 215 millions (7e) |
+| Population | environ 212 millions (7e) |
 | Densité | environ 25 hab./km², concentrée sur le littoral |
 | PIB | environ 2 200 milliards $ (10e) |
 | PIB/habitant | environ 10 000 $ |
@@ -27,7 +27,7 @@
 | Ressources | minerais, pétrole, forêt, eau | Carajás (fer), pré-sel de Santos |
 | Agriculture | grande culture d’exportation | 1er mondial : soja, sucre, café, poulet, jus d’orange |
 | Élevage | 1er cheptel bovin | bœuf et cuir |
-| Main-d’œuvre | population nombreuse, classe moyenne | 215 millions, 100 millions de nouveaux consommateurs |
+| Main-d’œuvre | population nombreuse, classe moyenne | 212 millions d’habitants, des dizaines de millions de nouveaux consommateurs |
 | Marché intérieur | consommation de masse | 7e marché mondial |
 | Industrie | aéronautique, automobile, agroalimentaire | Embraer : 3e constructeur mondial |
 | Énergie | hydraulique et biomasse | Itaipu (avec le Paraguay) |
@@ -53,7 +53,7 @@
 | Problème | Manifestation |
 | --- | --- |
 | Inégalités | parmi les plus fortes au monde ; Nordeste vs Sud-Est |
-| Pauvreté urbaine | favelas (plus de 11 millions d’habitants) |
+| Pauvreté urbaine | favelas (plus de 16 millions d’habitants) |
 | Violence | taux d’homicides parmi les plus élevés |
 | Environnement | déforestation de l’Amazonie |
 | Dépendance | cours du soja, du minerai, du pétrole |

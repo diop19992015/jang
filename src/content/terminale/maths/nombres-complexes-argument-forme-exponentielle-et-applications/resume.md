@@ -46,7 +46,7 @@ $$
 u_k = r^{1/n}\,e^{i(\theta + 2k\pi)/n}, \qquad k = 0, 1, \dots, n-1
 $$
 
-$u_n$ solutions, même module $r^{1/n}$, arguments en progression de raison $\dfrac{2\pi}{n}$ : sommets d'un polygone régulier.
+Les $n$ solutions ont le même module $r^{1/n}$, arguments en progression de raison $\dfrac{2\pi}{n}$ : sommets d'un polygone régulier.
 :::
 
 :::formule Équation du second degré à coefficients réels

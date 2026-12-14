@@ -15,13 +15,13 @@ $$
 | Masse | $m$ | $\mathrm{kg}$ |
 | Capacité massique | $c$ | $\mathrm{J \cdot kg^{-1} \cdot K^{-1}}$ |
 | Chaleur latente | $L$ | $\mathrm{J \cdot kg^{-1}}$ |
-| Variation de température | $\Delta T$ | $\mathrm{K}$ ou $\degreeC$ |
+| Variation de température | $\Delta T$ | $\mathrm{K}$ ou ${}^{\circ}\mathrm{C}$ |
 :::
 
 :::formule Capacités massiques $c$ ($\mathrm{J \cdot kg^{-1} \cdot K^{-1}}$)
 | Substance | $c$ |
 | --- | --- |
-| Eau | $4180 \\ (\approx 4200)$ |
+| Eau | $4180 \ (\approx 4200)$ |
 | Verre | $840$ |
 | Aluminium | $900$ |
 | Fer | $450$ |
@@ -32,18 +32,18 @@ $$
 :::formule Chaleurs latentes de l’eau
 | Transition | $L$ ($\mathrm{J \cdot kg^{-1}}$) |
 | --- | --- |
-| Vaporisation à $100\ \degreeC$ ($L_v$) | $2{,}26 \times 10^{6}$ |
-| Fusion à $0\ \degreeC$ ($L_f$) | $3{,}34 \times 10^{6}$ |
-| Solidification (libère $L_f$) | $3{,}34 \times 10^{6}$ |
+| Vaporisation à $100\ {}^{\circ}\mathrm{C}$ ($L_v$) | $2{,}26 \times 10^{6}$ |
+| Fusion à $0\ {}^{\circ}\mathrm{C}$ ($L_f$) | $3{,}34 \times 10^{5}$ |
+| Solidification (libère $L_f$) | $3{,}34 \times 10^{5}$ |
 | Condensation (libère $L_v$) | $2{,}26 \times 10^{6}$ |
 :::
 
 :::remarque Échelles de température
 $$
-\theta (\degreeC) = T (\mathrm{K}) - 273{,}15
+\theta ({}^{\circ}\mathrm{C}) = T (\mathrm{K}) - 273{,}15
 $$
 
-Différence : $\Delta T$ en $\mathrm{K}$ = $\Delta T$ en $\degreeC$ (utilisable tel quel). Conversion d’énergie : $1\ \mathrm{cal} = 4{,}18\ \mathrm{J}$, $1\ \mathrm{kWh} = 3{,}6 \times 10^{6}\ \mathrm{J}$.
+Différence : $\Delta T$ en $\mathrm{K}$ = $\Delta T$ en ${}^{\circ}\mathrm{C}$ (utilisable tel quel). Conversion d’énergie : $1\ \mathrm{cal} = 4{,}18\ \mathrm{J}$, $1\ \mathrm{kWh} = 3{,}6 \times 10^{6}\ \mathrm{J}$.
 :::
 
 ## Calorimétrie
@@ -83,10 +83,10 @@ Chaque palier (fusion, vaporisation) se fait à $T$ constante : on ajoute $mL$, 
 :::formule Ordres de grandeur utiles
 | Situation | $Q$ |
 | --- | --- |
-| Chauffer $1\ \mathrm{kg}$ d’eau de $1\ \degreeC$ | $4{,}2 \times 10^{3}\ \mathrm{J}$ |
-| Chauffer $1\ \mathrm{kg}$ d’eau de 20 à $80\ \degreeC$ | $2{,}5 \times 10^{5}\ \mathrm{J}$ |
-| Faire bouillir $1\ \mathrm{kg}$ d’eau à $100\ \degreeC$ | $2{,}26 \times 10^{6}\ \mathrm{J}$ |
-| Fonder $1\ \mathrm{kg}$ de glace à $0\ \degreeC$ | $3{,}34 \times 10^{6}\ \mathrm{J}$ |
+| Chauffer $1\ \mathrm{kg}$ d’eau de $1\ {}^{\circ}\mathrm{C}$ | $4{,}2 \times 10^{3}\ \mathrm{J}$ |
+| Chauffer $1\ \mathrm{kg}$ d’eau de 20 à $80\ {}^{\circ}\mathrm{C}$ | $2{,}5 \times 10^{5}\ \mathrm{J}$ |
+| Faire bouillir $1\ \mathrm{kg}$ d’eau à $100\ {}^{\circ}\mathrm{C}$ | $2{,}26 \times 10^{6}\ \mathrm{J}$ |
+| Faire fondre $1\ \mathrm{kg}$ de glace à $0\ {}^{\circ}\mathrm{C}$ | $3{,}34 \times 10^{5}\ \mathrm{J}$ |
 :::
 
 :::remarque Contrôle rapide

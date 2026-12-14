@@ -15,10 +15,10 @@ demo: false
 **La société traditionnelle = parenté + coutume + économie de subsistance.** Le **lignage** (descendance d'un ancêtre commun) est l'unité sociale, économique et juridique. Le **chef** gouverne avec le **conseil des anciens**, sous l'autorité de la **coutume**. L'**économie** est agraire et artisanale, mais reliée par le **commerce transsaharien** (or, sel, esclaves) aux circuits anciens.
 :::
 
-- **Ordre social :** famille élargie et lignage (terre, éducation, justice, héritage) ; **castes** héréditaires (nobles, hommes libres, griots, forgerons, esclaves) dans le Soudan occidental et le Sénégal ; **associations d'âge** (kaad) et **sociétés secrètes** (Poro, Sande, N'tomo) pour l'initiation et l'ordre.
-- **Ordre politique :** pouvoir **concerté et encadré par la coutume** (le chef conseille, concilie, n'est pas souverain absolu) ; **royaumes et empires** structurés (Ghana, Mali, Songhaï, Ashanti, royaumes wolofs Cayor, Baol, Sine-Saloum).
+- **Ordre social :** famille élargie et lignage (terre, éducation, justice, héritage) ; **castes** héréditaires (nobles, hommes libres, griots, forgerons, esclaves) dans le Soudan occidental et le Sénégal ; **associations d'âge** (*maas* chez les Wolof) et **sociétés secrètes** (Poro, Sande, N'domo) pour l'initiation et l'ordre.
+- **Ordre politique :** pouvoir **concerté et encadré par la coutume** (le chef conseille, concilie, n'est pas souverain absolu) ; **royaumes et empires** structurés (Ghana, Mali, Songhaï, Ashanti, royaumes wolofs (Cayor, Baol, Waalo) et sérères (Sine, Saloum)).
 - **Ordre économique :** agriculture vivrière (mil, sorgho, riz, manioc) + élevage ; artisanat (poterie, tissage, métal, vannerie) ; marchés hebdomadaires, marchands **Dioula**, **commerce transsaharien** (or vers le nord, sel vers le sud, caravanes berbères, villes de Tombouctou, Djenné, Gao).
-- **Imbriquation :** le social, le politique et le religieux sont indissociables — le lignage donne la terre, le chef répartit, le griot garde la mémoire, les devins interprètent les ancêtres.
+- **Imbrication :** le social, le politique et le religieux sont indissociables — le lignage donne la terre, le chef répartit, le griot garde la mémoire, les devins interprètent les ancêtres.
 
 ## Méthode express
 

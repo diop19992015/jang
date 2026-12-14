@@ -46,3 +46,135 @@ La transformation $f$ définie par $f(z) = iz + 2$ est :
 - [ ] une rotation d'angle $2$ autour de l'origine.
 
 > Ici $a = i = e^{i\pi/2}$ : $|a| = 1$ (aucune homothétie, le rapport vaut $1$) et $\operatorname{Arg}(a) = \dfrac{\pi}{2}$ (rotation d'un quart de tour). Le terme constant $b = 2$ ajoute la translation. Ce n'est pas une « simple translation » puisque $a \neq 1$, ni une homothétie puisque l'argument de $a$ est non nul.
+
+## Question
+
+Quelle est la distance $AB$ si $z_A = 1 + i$ et $z_B = 4 + 5i$ ?
+
+- [ ] $3$
+- [ ] $4$
+- [x] $5$
+- [ ] $7$
+
+> $|z_B - z_A| = |3 + 4i| = \sqrt{9 + 16}$.
+
+## Question
+
+Quelle est l'affixe du milieu de $[AB]$ si $z_A = 2 + i$ et $z_B = 4 + 3i$ ?
+
+- [ ] $6 + 4i$
+- [x] $3 + 2i$
+- [ ] $1 + i$
+- [ ] $2 + 2i$
+
+> $z_M = \dfrac{z_A + z_B}{2}$.
+
+## Question
+
+$ABCD$ est un parallélogramme. Quelle est l'affixe de $D$ ?
+
+- [ ] $z_D = z_A + z_B - z_C$
+- [x] $z_D = z_A + z_C - z_B$
+- [ ] $z_D = z_B + z_C - z_A$
+- [ ] $z_D = \dfrac{z_A + z_C}{2}$
+
+> $\overrightarrow{AB} = \overrightarrow{DC}$ donne $z_B - z_A = z_C - z_D$.
+
+## Question
+
+Quel est l'ensemble des points d'affixe $z$ tels que $|z - 1| = |z - i|$ ?
+
+- [ ] Le cercle de centre $1$
+- [x] La médiatrice du segment joignant les points d'affixes $1$ et $i$, c'est-à-dire la droite $y = x$
+- [ ] L'axe des abscisses
+- [ ] Le point d'affixe $1 + i$
+
+> Ce sont les points équidistants de deux points.
+
+## Question
+
+Si $\dfrac{z_C - z_A}{z_B - z_A} = i$, quelle est la nature du triangle $ABC$ ?
+
+- [ ] Équilatéral
+- [x] Rectangle et isocèle en $A$
+- [ ] Rectangle en $B$
+- [ ] Quelconque
+
+> Le module $1$ donne $AC = AB$ et l'argument $\dfrac{\pi}{2}$ donne l'angle droit.
+
+## Question
+
+Si $\dfrac{z_C - z_A}{z_B - z_A} = e^{i\pi/3}$, quelle est la nature du triangle $ABC$ ?
+
+- [ ] Rectangle isocèle
+- [x] Équilatéral
+- [ ] Aplati
+- [ ] Isocèle rectangle en $B$
+
+> $AC = AB$ et l'angle en $A$ vaut $\dfrac{\pi}{3}$.
+
+## Question
+
+Quel est le point fixe de la transformation $f(z) = 2z + 3$ ?
+
+- [ ] $z = 3$
+- [x] $z = -3$
+- [ ] $z = \dfrac{3}{2}$
+- [ ] Il n'y en a pas
+
+> $z = 2z + 3$ donne $z = -3$.
+
+## Question
+
+Quelle est la transformation $f(z) = z + 2 - i$ ?
+
+- [ ] Une rotation
+- [x] La translation de vecteur d'affixe $2 - i$
+- [ ] Une homothétie de rapport $2$
+- [ ] Une symétrie centrale
+
+> $a = 1$ : il n'y a ni rotation ni homothétie.
+
+## Question
+
+Quelle est la transformation $f(z) = -z + 4$ ?
+
+- [ ] La translation de vecteur $4$
+- [x] La symétrie centrale de centre le point d'affixe $2$
+- [ ] La rotation d'angle $\dfrac{\pi}{2}$
+- [ ] L'homothétie de rapport $4$
+
+> Son point fixe est $\dfrac{4}{1 - (-1)} = 2$, et $a = -1 = e^{i\pi}$.
+
+## Question
+
+Quelle est l'écriture complexe de la rotation de centre $O$ et d'angle $\dfrac{\pi}{2}$ ?
+
+- [ ] $z' = -z$
+- [x] $z' = iz$
+- [ ] $z' = z + i$
+- [ ] $z' = 2z$
+
+> $e^{i\pi/2} = i$.
+
+## Question
+
+Quelle est l'image d'un cercle de rayon $2$ par $f(z) = 2iz + 1$ ?
+
+- [ ] Un cercle de rayon $2$
+- [x] Un cercle de rayon $4$
+- [ ] Une droite
+- [ ] Un cercle de rayon $1$
+
+> Le rayon est multiplié par $|2i| = 2$.
+
+## Question
+
+Quelle est l'écriture complexe de l'homothétie de centre $O$ et de rapport $3$ ?
+
+- [ ] $z' = z + 3$
+- [x] $z' = 3z$
+- [ ] $z' = 3iz$
+- [ ] $z' = \dfrac{z}{3}$
+
+> Le rapport réel $3$ n'introduit aucune rotation.

@@ -6,11 +6,11 @@
 | **26 décembre 1945** | création du **franc CFA** | monnaie des colonies françaises d’Afrique |
 | **1948** | deux zones monétaires (BEAC / BCEAO) | CFA cent / CFA ouest |
 | **1960** | indépendances, maintien du franc CFA | choix de la stabilité |
-| **1962** | création de la **BCEAO** (Dakar) | banque centrale de l’Afrique de l’Ouest |
+| **1962** | traité de l’**UMOA** | la **BCEAO** (créée en 1959, siège à Dakar) devient banque centrale commune |
 | **1973** | accords monétaires, sigle « CFA » élargi | Communauté Financière Africaine |
 | **12 janvier 1994** | **dévaluation de 50 %** | compétitivité-prix, inflation importée |
 | **1er janvier 1999** | adoption de l’euro | parité figée 1 € = 655,957 FCFA |
-| **2019-2020** | accords d’**Ouagadougou** | réforme, futur **Eco** |
+| **2019-2020** | accord d’**Abidjan** (21 décembre 2019) | réforme, futur **Eco** |
 :::
 
 :::remarque Trois dates pour toute réponse
@@ -83,15 +83,14 @@ La zone franc achète la **stabilité** au prix de l’**autonomie** : c’est u
 | Déficit public | **< 3 %** du PIB |
 | Dette publique | **< 70 %** du PIB |
 | Inflation | **< 3 %** par an |
-| Réserves de change | **≥ 3 mois** d’importations |
-| Parité de change | stabilité respectée |
-| Surveillance | mécanisme multilatéral de discipline |
+| Masse salariale | **≤ 35 %** des recettes fiscales |
+| Pression fiscale | **≥ 20 %** du PIB |
 :::
 
 :::formule Ce que la réforme change
 $$
 \text{Franc CFA} \xrightarrow{\text{réforme}} \text{Eco} :
-\begin{cases} \text{nom nouveau} \\ \text{retrait des représentants français} \\ \text{garantie confiée à l'UEMOA} \\ \text{fin des comptes d'opérations} \end{cases}
+\begin{cases} \text{nom nouveau prévu} \\ \text{retrait des représentants français} \\ \text{fin du dépôt des réserves en France} \\ \text{garantie française et parité maintenues} \end{cases}
 $$
 :::
 

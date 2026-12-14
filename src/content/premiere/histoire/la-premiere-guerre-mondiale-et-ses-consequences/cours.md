@@ -18,7 +18,7 @@ La **Première Guerre mondiale** est un conflit mondial qui oppose de **1914 à 
 :::
 
 :::formule Les deux camps en 1914
-| Triple-Entente | Triple-Alliance |
+| Triple-Entente et alliés | Empires centraux |
 | --- | --- |
 | **France** | **Allemagne** |
 | **Grande-Bretagne** | **Autriche-Hongrie** |
@@ -36,7 +36,7 @@ Dès l’été 1914, les **tirailleurs sénégalais** sont mobilisés : ils comb
 | Origine | Détail |
 | --- | --- |
 | **M**ilitarisation | courses aux armements, service militaire obligatoire |
-| **A**lliiances | Triple-Alliance (1882) / Triple-Entente (1907) : blocs verrouillés |
+| **A**lliances | Triple-Alliance (1882) / Triple-Entente (1907) : blocs verrouillés |
 | **I**mpérialismes | rivalités coloniales (Maroc 1905, 1911) |
 | **R**ivalités nationales | panslavisme, nationalismes dans les Balkans |
 :::
@@ -139,7 +139,7 @@ Les **tirailleurs sénégalais** forment environ **130 000 hommes** mobilisés p
 ## Ce qu’il faut retenir
 
 - **Origines** : M.A.I.R. (militarisation, alliances, impérialismes, rivalités nationales) + étincelle de **Sarajevo (28 juin 1914)**.
-- **Deux camps** : Triple-Entente (France, GB, Russie) contre Triple-Alliance (Allemagne, Autriche-Hongrie, OTTOMAN).
+- **Deux camps** : Triple-Entente (France, GB, Russie) contre Empires centraux (Allemagne, Autriche-Hongrie, Empire ottoman) ; l’Italie, membre de la Triple-Alliance, rejoint l’Entente en 1915.
 - **Guerre** : guerre de mouvement (Marne, 1914) → **tranchées** (Verdun, Somme, 1916) → **guerre totale** → entrée des **États-Unis (1917)** → **armistice du 11 novembre 1918**.
 - **Conséquences** : ~10 millions de morts, **4 empires disparus**, traité de **Versailles** (1919, article 231), **SDN** (1920).
 - **Sénégal** : les **tirailleurs sénégalais** (130 000 engagés) combattent en France — mémoire et promesses non tenues qui nourrissent le nationalisme.

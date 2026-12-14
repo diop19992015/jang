@@ -16,7 +16,7 @@ objectifs:
 $$
 \text{Résumé} = \frac{\text{texte}}{4} + \text{ordre respecté} + \text{rien d’ajouté} - \text{avis personnel}
 $$
-Toutes les **idées principales**, dans l’**ordre du texte**, en environ **le quart des mots**, sans **aucun jugement**.
+Toutes les **idées principales**, dans l’**ordre du texte**, en environ **le quart des mots**, sans **aucun jugement**, avec la **voix du texte** (pas de « l’auteur dit que »).
 :::
 
 :::formule Hiérarchiser pour réduire
@@ -41,7 +41,7 @@ Toutes les **idées principales**, dans l’**ordre du texte**, en environ **le 
 :::
 
 :::formule Phrases de liaison
-*Selon l’auteur… / En effet… / Toutefois… / En effet, on peut objecter que… / Ainsi, l’idée est juste à condition de…*
+Pour la discussion : *Selon l’auteur… / En effet… / Toutefois… / On peut objecter que… / Ainsi, l’idée est juste à condition de…*
 :::
 
 ## Méthode express

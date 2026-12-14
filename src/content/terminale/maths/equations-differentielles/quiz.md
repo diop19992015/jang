@@ -46,3 +46,135 @@ Quelle est la solution générale de $y'' + y = 6$ ?
 - [ ] $y = 6\big(\alpha \cos x + \beta \sin x\big)$
 
 > Homogène : $r^2 + 1 = 0$ donc $y_h = \alpha \cos x + \beta \sin x$. Second membre $6$ : on cherche une solution **constante** $y_p = c$ ; en substituant dans $y'' + y = 6$ : $0 + c = 6$, donc $c = 6$. Solution générale : $y = \alpha \cos x + \beta \sin x + 6$.
+
+## Question
+
+Quelle est la solution générale de $y' + 2x\,y = 0$ ?
+
+- [ ] $y = K\,e^{-2x}$
+- [x] $y = K\,e^{-x^2}$
+- [ ] $y = K\,e^{x^2}$
+- [ ] $y = K\,x^2$
+
+> $A(x) = x^2$ est une primitive de $a(x) = 2x$.
+
+## Question
+
+Quelle est la solution générale de $y' - y = 2$ ?
+
+- [ ] $y = K\,e^{-x} + 2$
+- [x] $y = K\,e^{x} - 2$
+- [ ] $y = K\,e^{x} + 2$
+- [ ] $y = 2\,e^{x}$
+
+> La constante $-2$ est solution particulière : $0 - (-2) = 2$.
+
+## Question
+
+Quelle solution de $y' + 3y = 0$ vérifie $y(0) = 2$ ?
+
+- [ ] $y = 3e^{-2x}$
+- [x] $y = 2e^{-3x}$
+- [ ] $y = 2e^{3x}$
+- [ ] $y = e^{-3x} + 1$
+
+> $K = y(0) = 2$.
+
+## Question
+
+Quelle est la solution générale de $y'' - 5y' + 6y = 0$ ?
+
+- [ ] $y = \alpha e^{-2x} + \beta e^{-3x}$
+- [x] $y = \alpha e^{2x} + \beta e^{3x}$
+- [ ] $y = (\alpha + \beta x)e^{5x}$
+- [ ] $y = \alpha\cos 6x + \beta\sin 6x$
+
+> $r^2 - 5r + 6 = (r - 2)(r - 3)$.
+
+## Question
+
+Quelle est la solution générale de $y'' + 2y' + 2y = 0$ ?
+
+- [ ] $y = \alpha e^{x} + \beta e^{-2x}$
+- [x] $y = e^{-x}(\alpha\cos x + \beta\sin x)$
+- [ ] $y = e^{x}(\alpha\cos x + \beta\sin x)$
+- [ ] $y = (\alpha + \beta x)e^{-x}$
+
+> $\Delta = 4 - 8 = -4$ : racines $-1 \pm i$.
+
+## Question
+
+Quelle est une solution particulière de $y'' - y = e^{2x}$ ?
+
+- [ ] $y_p = e^{2x}$
+- [x] $y_p = \dfrac{1}{3}e^{2x}$
+- [ ] $y_p = \dfrac{1}{2}e^{2x}$
+- [ ] $y_p = x\,e^{2x}$
+
+> $c = \dfrac{1}{2^2 - 1} = \dfrac{1}{3}$, car $2$ n'est pas racine de $r^2 - 1 = 0$.
+
+## Question
+
+Quelle solution de $y'' + 4y = 0$ vérifie $y(0) = 0$ et $y'(0) = 2$ ?
+
+- [ ] $y = \cos 2x$
+- [x] $y = \sin 2x$
+- [ ] $y = 2\sin 2x$
+- [ ] $y = 2x$
+
+> $y = \alpha\cos 2x + \beta\sin 2x$ avec $\alpha = 0$ et $2\beta = 2$.
+
+## Question
+
+Quelles sont les racines de l'équation caractéristique de $y'' + 3y' - 4y = 0$ ?
+
+- [ ] $-1$ et $4$
+- [x] $1$ et $-4$
+- [ ] $3$ et $-4$
+- [ ] $2$ et $-2$
+
+> $r^2 + 3r - 4 = (r - 1)(r + 4)$.
+
+## Question
+
+Quelles sont les solutions de $y'' = 0$ ?
+
+- [ ] Les constantes seulement
+- [x] Les fonctions affines $y = \alpha x + \beta$
+- [ ] Les exponentielles
+- [ ] Les fonctions sinusoïdales
+
+> L'équation caractéristique $r^2 = 0$ a une racine double nulle.
+
+## Question
+
+La fonction $y = x\,e^{x}$ est-elle solution de $y'' - 2y' + y = 0$ ?
+
+- [ ] Non
+- [x] Oui, car $1$ est racine double de l'équation caractéristique
+- [ ] Seulement si $x > 0$
+- [ ] Seulement pour $x = 1$
+
+> Avec $\Delta = 0$, les solutions sont $(\alpha + \beta x)e^{x}$.
+
+## Question
+
+Quelle est la période des solutions de $y'' + 9y = 0$ ?
+
+- [ ] $\dfrac{2\pi}{9}$
+- [x] $\dfrac{2\pi}{3}$
+- [ ] $3\pi$
+- [ ] $9$
+
+> $\omega = 3$ et $T = 2\pi / \omega$.
+
+## Question
+
+Que donne la solution générale d'une équation avec second membre ?
+
+- [ ] Seulement une solution particulière
+- [x] La somme de la solution générale de l'équation homogène et d'une solution particulière
+- [ ] Le produit des deux
+- [ ] La dérivée de la solution homogène
+
+> $y = y_h + y_p$.

@@ -34,7 +34,7 @@ De l’extérieur vers l’intérieur :
 1. Le **grain de pollen** dépose sur le **stigmate** (pollinisation).
 2. Il **germine** et forme un **tube pollinique** qui descend dans le **style**.
 3. Le tube pénètre dans l’ovaire par le **micropyle** et libère **deux spermatozoïdes**.
-4. **Fécondation 1** : spermatozoïde + gamète femelle → **oïsperme** ($2n$) → **embryon**.
+4. **Fécondation 1** : spermatozoïde + gamète femelle → **zygote** (œuf principal) ($2n$) → **embryon**.
 5. **Fécondation 2** : spermatozoïde + 2 noyaux polaires → **albumen** ($3n$).
 6. L’ovule fécondé devient la **graine**, l’ovaire devient le **fruit**.
 :::
@@ -44,7 +44,7 @@ De l’extérieur vers l’intérieur :
 | --- | --- | --- |
 | Spermatozoïde | 1 | 1 |
 | Cible | **gamète femelle** ($n$) | **2 noyaux polaires** ($n + n$) |
-| Produit | **oïsperme** → embryon ($2n$) | **albumen** ($3n$) |
+| Produit | **zygote** (œuf principal) → embryon ($2n$) | **albumen** ($3n$) |
 | Rôle | la future plante | **réserves** pour l’embryon |
 | Ploïdie | $n + n = 2n$ | $n + 2n = 3n$ |
 :::

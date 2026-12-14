@@ -45,7 +45,7 @@ $$
 \text{sang maternel (lacunes)} \xleftrightarrow{\text{membrane choriale + villosités}} \text{sang fœtal (capillaires du cordon)}
 $$
 - Passent : **glucose, acides aminés, acides gras, $O_2$, anticorps IgG** (protection passive).
-- Ne passent pas (ou mal) : globules rouges, spermatozoïdes, la plupart des virus et médicaments.
+- Ne passent pas normalement : les globules rouges et les grosses molécules. **Attention** : de nombreuses substances franchissent le placenta — alcool, nicotine, certains médicaments — ainsi que certains virus (rubéole, VIH) et parasites (toxoplasme).
 - Rejetés : urée, $CO_2$ de l’embryon.
 :::
 
@@ -82,9 +82,9 @@ En l’absence de grossesse, le corps jaune dégénère et les règles reviennen
 :::formule Les grandes étapes
 | Moment | Événement |
 | --- | --- |
-| 1re moitié | **organogenèse** : tous les organes se forment — période la plus sensible aux toxiques (alcool, médicaments, infections) |
+| $1^\text{er}$–$2^\text{e}$ mois | **organogenèse** : tous les organes se forment — période la plus sensible aux toxiques (alcool, médicaments, infections) |
 | $10^\text{e}$ semaine | le fœtus mesure $\approx 4$ cm ; diagnostic d’anomalies possible par **échographie** |
-| $16^\text{e}$–$18^\text{e}$ semaine | premiers **mouvements** ressentis par la mère (quickenings) |
+| $16^\text{e}$–$18^\text{e}$ semaine | premiers **mouvements** ressentis par la mère |
 | $20^\text{e}$ semaine | échographie morphologique, audition du fœtus |
 | $38^\text{e}$–$40^\text{e}$ semaine (terme) | fœtus $\approx 50$ cm, $\approx 3{,}5$ kg, prêt pour la naissance |
 :::
@@ -137,4 +137,4 @@ Les **consultations prénatales** (au moins quatre, avec prise de tension, pesé
 - Le **trophoblaste** forme le **placenta** (échanges avec le sang maternel) ; l’**embryoblaste** forme le fœtus.
 - Hormones : **HCG** (maintient le corps jaune, test de grossesse), **progestérone** (maintient l’endomètre), **œstrogènes** (croissance utérine).
 - Vie intra-utérine : organogenèse précoce (sensible aux toxiques), croissance, anticorps maternels (**IgG**), liquide amniotique protecteur.
-- Accouchement : **dilation → expulsion → délivrance**, déclenché par une **rétroaction positive** impliquant ocytocine et prostaglandines.
+- Accouchement : **dilatation → expulsion → délivrance**, déclenché par une **rétroaction positive** impliquant ocytocine et prostaglandines.

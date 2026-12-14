@@ -16,7 +16,7 @@ objectifs:
 - **PIB/habitant** : plus de **80 000 $**.
 - **Population** : 335 millions (3e mondiale).
 - **Dépenses militaires** : environ **900 milliards $/an** (1er, devant la Chine).
-- **Recherche** : plus de 30 % des publications scientifiques mondiales.
+- **Recherche** : environ 15 % des publications scientifiques mondiales (au coude-à-coude avec la Chine), et le plus grand nombre de prix Nobel.
 :::
 
 :::formule Les six pôles de puissance
@@ -39,7 +39,7 @@ objectifs:
 | --- | --- |
 | Endettement public | plus de 100 % du PIB |
 | Inégalités | 1 % très riche, 40 millions de pauvres |
-| Santé chère | assurance privée, 1 sans couverture sur 25 |
+| Santé chère | assurance privée, environ 8 % de la population sans couverture |
 | Délocalisations et chômage | ceinture manufacturière ruinée (Détroit) |
 | Crises financières | subprimes 2008 : crise mondiale |
 | Déficit commercial | importations financées par emprunt |

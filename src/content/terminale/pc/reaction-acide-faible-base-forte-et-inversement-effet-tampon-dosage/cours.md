@@ -180,4 +180,4 @@ Dans le sang, le $CO_2$ excédentaire est éliminé par les poumons (respiration
 - **Demi-équivalence : $pH = pK_a$** (relation d’Henderson-Hasselbalch).
 - Tampon = acide faible + base conjuguée ; $pH \approx pK_a$ ; efficace dans $pK_a \pm 1$ ; absorption des $H^+$ et $OH^-$ ajoutés.
 - Applications : sang (7,4), eau de mer, sols, antiacides.
-- Indicateur : **phénolphtaléin** (virage 8 – 10) pour le cas acide faible / base forte.
+- Indicateur : **phénolphtaléine** (virage 8 – 10) pour le cas acide faible / base forte.

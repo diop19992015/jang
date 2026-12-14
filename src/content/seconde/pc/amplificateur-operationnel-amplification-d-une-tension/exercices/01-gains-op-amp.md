@@ -37,7 +37,7 @@ indices:
 
 **1. Les bornes.**
 
-L’amplificateur opérationnel a trois bornes utiles : l’entrée **non inverteuse** ($E+$), l’entrée **inverteuse** ($E-$) et la **sortie** ($S$). Il est alimenté par deux tensions ($+V$ et $-V$).
+L’amplificateur opérationnel a trois bornes utiles : l’entrée **non inverseuse** ($E+$), l’entrée **inverseuse** ($E-$) et la **sortie** ($S$). Il est alimenté par deux tensions ($+V$ et $-V$).
 
 **2. Les hypothèses.**
 

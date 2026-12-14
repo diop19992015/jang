@@ -46,3 +46,135 @@ Une fonction $f$ admet un maximum local de valeur $3$ en $x = 1$, et $f(x) \to -
 - [ ] Trois
 
 > L’horizontale $y = 3$ touche la courbe exactement au sommet $(1\,;\,3)$ : c’est une **tangence**, donc une solution unique. Pour $f(x) = 0$, il y en aurait deux (une de chaque côté du sommet).
+
+## Question
+
+En quel point la courbe de $f(x) = x^2 - 3x + 2$ coupe-t-elle l'axe des ordonnées ?
+
+- [ ] $(2\,;\,0)$
+- [x] $(0\,;\,2)$
+- [ ] $(1\,;\,0)$
+- [ ] $(0\,;\,-3)$
+
+> On calcule $f(0)$.
+
+## Question
+
+En quels points la courbe de $f(x) = x^2 - 3x + 2$ coupe-t-elle l'axe des abscisses ?
+
+- [ ] En $x = -1$ et $x = -2$
+- [x] En $x = 1$ et $x = 2$
+- [ ] En $x = 0$ et $x = 3$
+- [ ] Nulle part
+
+> On résout $f(x) = 0$.
+
+## Question
+
+En un point où $f'(a) = 0$, comment est la tangente à la courbe ?
+
+- [ ] Verticale
+- [x] Horizontale
+- [ ] Parallèle à $y = x$
+- [ ] Il n'y a pas de tangente
+
+> Son coefficient directeur est $f'(a) = 0$.
+
+## Question
+
+$f$ croît de $-\infty$ à $5$ sur $]-\infty\,;\,1]$, puis décroît de $5$ vers $0$ (sans l'atteindre) sur $[1\,;\,+\infty[$. Combien de solutions a $f(x) = 3$ ?
+
+- [ ] Une
+- [x] Deux
+- [ ] Aucune
+- [ ] Trois
+
+> $3$ est atteint une fois sur chaque branche.
+
+## Question
+
+Avec la même fonction, combien de solutions a $f(x) = -1$ ?
+
+- [ ] Deux
+- [x] Une
+- [ ] Aucune
+- [ ] Trois
+
+> Sur $[1\,;\,+\infty[$, $f$ reste strictement positive.
+
+## Question
+
+À quoi ressemble la courbe de $f(x) = \dfrac{x^2 - 1}{x - 1}$ ?
+
+- [ ] À une parabole
+- [x] À la droite $y = x + 1$ privée du point $(1\,;\,2)$
+- [ ] À une hyperbole
+- [ ] À la droite $y = x + 1$ complète
+
+> $f$ n'est pas définie en $1$ : la courbe a un « trou ».
+
+## Question
+
+Comment obtient-on la courbe de $x \mapsto -f(x)$ à partir de celle de $f$ ?
+
+- [ ] Par symétrie par rapport à l'axe des ordonnées
+- [x] Par symétrie par rapport à l'axe des abscisses
+- [ ] Par translation vers le bas
+- [ ] Par symétrie par rapport à l'origine
+
+> Chaque ordonnée change de signe.
+
+## Question
+
+Comment obtient-on la courbe de $x \mapsto f(-x)$ à partir de celle de $f$ ?
+
+- [ ] Par symétrie par rapport à l'axe des abscisses
+- [x] Par symétrie par rapport à l'axe des ordonnées
+- [ ] Par translation vers la gauche
+- [ ] Elle est identique
+
+> Le point $(x\,;\,y)$ devient $(-x\,;\,y)$.
+
+## Question
+
+Comment obtient-on la courbe de $x \mapsto f(x) + 2$ ?
+
+- [ ] Translation de $2$ unités vers la droite
+- [x] Translation de $2$ unités vers le haut
+- [ ] Translation de $2$ unités vers le bas
+- [ ] Agrandissement de rapport $2$
+
+> Translation de vecteur $2\,\vec{j}$.
+
+## Question
+
+Comment obtient-on la courbe de $x \mapsto f(x - 3)$ ?
+
+- [ ] Translation de $3$ unités vers la gauche
+- [x] Translation de $3$ unités vers la droite
+- [ ] Translation de $3$ unités vers le haut
+- [ ] Symétrie par rapport à $x = 3$
+
+> Translation de vecteur $3\,\vec{i}$.
+
+## Question
+
+Sur un intervalle, $f(x) - g(x) > 0$. Que peut-on dire des courbes ?
+
+- [ ] Elles se coupent
+- [x] La courbe de $f$ est au-dessus de celle de $g$
+- [ ] La courbe de $f$ est en dessous de celle de $g$
+- [ ] Elles sont parallèles
+
+> On étudie le signe de la différence.
+
+## Question
+
+Pour $x > 0$, quelle est la valeur minimale de $g(x) = x + \dfrac{1}{x}$ ?
+
+- [ ] $0$
+- [x] $2$, atteinte en $x = 1$
+- [ ] $1$, atteinte en $x = 1$
+- [ ] Il n'y a pas de minimum
+
+> $g'(x) = 1 - \dfrac{1}{x^2}$ s'annule en $1$ en changeant de signe.

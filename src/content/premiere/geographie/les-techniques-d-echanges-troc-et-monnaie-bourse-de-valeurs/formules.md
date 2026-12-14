@@ -2,14 +2,15 @@
 
 | Date | Événement |
 | --- | --- |
-| **Antiquité** | le **troc** domine : échange direct, double coïncidence des besoins |
+| **Avant la monnaie** | échanges par **troc** : échange direct, double coïncidence des besoins |
 | **VIIᵉ siècle av. J.-C.** | premières **monnaies-métal** frappées (Lydie) |
-| **XIIIᵉ siècle** | apparition de la **monnaie-papier** en Chine |
+| **XIᵉ siècle** | apparition de la **monnaie-papier** en Chine |
 | **1945** | création du **franc CFA** (Colonies françaises d’Afrique) |
 | **1960** | indépendances : le franc CFA reste la monnaie des jeunes États |
-| **1994** | réforme du franc CFA : **arrimage à l’euro** (1 € = 655,957 F CFA), création de l’UEMOA |
-| **1998** | création de la **BRVM** (Bourse régionale des valeurs mobilières) à **Abidjan** |
-| **2002** | remplacement des billets en euros dans la zone franc |
+| **1994** | **dévaluation** de 50 % du franc CFA, création de l’**UEMOA** |
+| **1999** | **arrimage à l’euro** (1 € = 655,957 F CFA) |
+| **1998** | ouverture de la **BRVM** (Bourse régionale des valeurs mobilières, créée en 1996) à **Abidjan** |
+| **2002** | billets et pièces en euros en Europe ; le franc CFA garde sa parité fixe |
 | **2010-2020** | essor du **mobile money** au Sénégal (Orange Money, Wave) |
 
 ## La monnaie : formules et définitions
@@ -37,7 +38,7 @@ $$
 :::
 
 :::remarque Le cours légal
-La monnaie a **cours légal** : tout créancier est tenu de l’accepter. Dans la zone franc, le **franc CFA** (XOF) est arrimé à l’euro au taux de **655,957 F CFA = 1 €** et sa convertibilité est garantie : c’est ce qui explique sa stabilité.
+La monnaie a **cours légal** : tout créancier est tenu de l’accepter. Dans l’UEMOA, le **franc CFA** (XOF) est arrimé à l’euro au taux de **655,957 F CFA = 1 €** et sa convertibilité est garantie : c’est ce qui explique sa stabilité.
 
 :::
 
@@ -82,7 +83,7 @@ La monnaie a **cours légal** : tout créancier est tenu de l’accepter. Dans l
 :::formule Les grandes places boursières
 | Place | Ville / pays | Particularité |
 | --- | --- | --- |
-| **BRVM** | **Abidjan** (Côte d’Ivoire) | bourse de l’**UEMOA** (8 pays), créée en **1998** |
+| **BRVM** | **Abidjan** (Côte d’Ivoire) | bourse de l’**UEMOA** (8 pays), créée en **1996**, ouverte en **1998** |
 | **NYSE** | New York (États-Unis) | 1ᵉʳ marché mondial |
 | **Nasdaq** | États-Unis | entreprises technologiques |
 | **Londres** | Royaume-Uni | 1ᵉʳ marché européen |
@@ -91,7 +92,7 @@ La monnaie a **cours légal** : tout créancier est tenu de l’accepter. Dans l
 :::
 
 :::remarque Entreprises sénégalaises cotées à la BRVM
-**Sonatel (Orange Sénégal)**, **Port Autonome de Dakar**, **Société nationale des Eaux du Sénégal (SONES)**, **Ciments du Sahel**, **Compagnie sucrière sénégalaise**. Acheter une action de Sonatel, c’est acheter une partie de l’entreprise et toucher des dividendes si elle prospère.
+**Sonatel (Orange Sénégal)**, **TotalEnergies Marketing Sénégal**, **BOA Sénégal**. Acheter une action de Sonatel, c’est acheter une partie de l’entreprise et toucher des dividendes si elle prospère.
 
 :::
 

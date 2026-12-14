@@ -132,7 +132,7 @@ $$
 :::
 
 :::exemple Le Sénégal et la zone franc
-Le Sénégal partage ses réserves de change avec la **BCEAO** (15 pays de l'UEMOA) : les réserves de la zone franc servent à garantir la parité du franc CFA. Une amélioration de la PME signifie que la zone accumule des avoirs (utiles face aux chocs), une dégradation signifie qu'elle utilise ses réserves pour financer ses importations ou défendre la parité.
+Le Sénégal partage ses réserves de change avec la **BCEAO** (8 pays de l'UEMOA) : les réserves de la zone franc servent à garantir la parité du franc CFA. Une amélioration de la PME signifie que la zone accumule des avoirs (utiles face aux chocs), une dégradation signifie qu'elle utilise ses réserves pour financer ses importations ou défendre la parité.
 :::
 
 ## Synthèse : les quatre soldes en un tableau

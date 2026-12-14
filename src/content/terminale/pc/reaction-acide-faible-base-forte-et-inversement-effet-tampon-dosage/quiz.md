@@ -46,3 +46,135 @@ Pourquoi le sang peut-il absorber un faible apport d’acide sans changer de pH 
 - [x] Parce qu’il contient des couples tampons ($H_2CO_3/HCO_3^-$, phosphates) qui réagissent avec les $H^+$ ajoutés
 
 > Les ions bicarbonate et phosphate forment des couples tampons : les $H^+$ ajoutés réagissent avec $HCO_3^-$ ou $HPO_4^{2-}$ pour donner des espèces faibles, ce qui maintient le pH à 7,4 ± 0,05. La régulation respiratoire et rénale complète ce rôle chimique.
+
+## Question
+
+Quel est le pH initial d'une solution d'acide éthanoïque à $0{,}1\ \mathrm{mol\cdot L^{-1}}$ ($K_a = 1{,}8 \times 10^{-5}$) ?
+
+- [ ] $1$
+- [x] Environ $2{,}9$
+- [ ] $4{,}75$
+- [ ] $7$
+
+> $[H_3O^+] = \sqrt{K_aC} \approx 1{,}3 \times 10^{-3}\ \mathrm{mol\cdot L^{-1}}$.
+
+## Question
+
+On dose $20\ \mathrm{mL}$ d'acide éthanoïque par de la soude à $0{,}1\ \mathrm{mol\cdot L^{-1}}$ ; l'équivalence est obtenue pour $10\ \mathrm{mL}$. Quelle est la concentration de l'acide ?
+
+- [ ] $0{,}1\ \mathrm{mol\cdot L^{-1}}$
+- [x] $0{,}05\ \mathrm{mol\cdot L^{-1}}$
+- [ ] $0{,}2\ \mathrm{mol\cdot L^{-1}}$
+- [ ] $0{,}01\ \mathrm{mol\cdot L^{-1}}$
+
+> $C_a = C_b V_{b,eq} / V_a = 0{,}1 \times 10 / 20$.
+
+## Question
+
+Quelle est la constante de la réaction entre l'acide éthanoïque ($pK_a = 4{,}75$) et les ions hydroxyde ?
+
+- [ ] $K = 10^{-9{,}25}$
+- [x] $K = 10^{9{,}25}$
+- [ ] $K = 10^{4{,}75}$
+- [ ] $K = 1$
+
+> $K = K_a / K_e = 10^{14 - 4{,}75}$ : la réaction est totale.
+
+## Question
+
+Quel pH lit-on à la demi-équivalence du dosage de l'acide éthanoïque par la soude ?
+
+- [ ] $7$
+- [x] $4{,}75$
+- [ ] $8{,}7$
+- [ ] $2{,}9$
+
+> À la demi-équivalence, $pH = pK_a$.
+
+## Question
+
+On dose de l'ammoniac par de l'acide chlorhydrique. Quel est le pH à l'équivalence ?
+
+- [ ] Égal à 7
+- [x] Inférieur à 7, car l'ion ammonium est un acide faible
+- [ ] Supérieur à 7
+- [ ] Égal à 14
+
+> Pour $0{,}05\ \mathrm{mol\cdot L^{-1}}$ d'ions ammonium, il vaut environ $5{,}3$.
+
+## Question
+
+Quel indicateur choisir pour le dosage de l'ammoniac par l'acide chlorhydrique ?
+
+- [ ] La phénolphtaléine
+- [x] Le rouge de méthyle
+- [ ] Aucun indicateur ne convient
+- [ ] L'eau de chaux
+
+> Sa zone de virage (4,2 – 6,2) contient le pH d'équivalence.
+
+## Question
+
+Qu'est-ce qu'une solution tampon ?
+
+- [ ] Une solution de pH égal à 7
+- [x] Une solution dont le pH varie peu par ajout modéré d'acide, de base, ou par dilution
+- [ ] Une solution d'acide fort
+- [ ] Une solution qui change de couleur
+
+> Elle est formée d'un acide faible et de sa base conjuguée en quantités voisines.
+
+## Question
+
+Comment préparer une solution tampon de pH 4,75 ?
+
+- [ ] En dissolvant du sel de cuisine dans l'eau
+- [x] En mélangeant des quantités égales d'acide éthanoïque et d'éthanoate de sodium
+- [ ] En mélangeant de l'acide chlorhydrique et de la soude en quantités égales
+- [ ] En diluant de l'acide éthanoïque seul
+
+> Le pH vaut alors le $pK_a$ du couple.
+
+## Question
+
+Un mélange contient 10 fois plus de base $A^-$ que d'acide $HA$ ($pK_a = 4{,}75$). Quel est son pH ?
+
+- [ ] $3{,}75$
+- [x] $5{,}75$
+- [ ] $4{,}75$
+- [ ] $14{,}75$
+
+> $pH = pK_a + \log 10$.
+
+## Question
+
+Que devient le pH d'une solution tampon qu'on dilue modérément ?
+
+- [ ] Il chute fortement
+- [x] Il reste pratiquement le même
+- [ ] Il monte jusqu'à 14
+- [ ] Il devient égal à 7
+
+> Le rapport $[A^-] / [HA]$ ne change pas.
+
+## Question
+
+Quel couple tamponne le sang humain vers pH 7,4 ?
+
+- [ ] $NH_4^+ / NH_3$
+- [x] Le couple dioxyde de carbone dissous / ion hydrogénocarbonate
+- [ ] $HCl / Cl^-$
+- [ ] $H_2O / OH^-$
+
+> Le pH sanguin doit rester entre 7,35 et 7,45.
+
+## Question
+
+Quelle est l'allure de la courbe de dosage autour de la demi-équivalence ?
+
+- [ ] Un saut brutal
+- [x] Une zone où le pH varie peu : l'effet tampon
+- [ ] Une droite verticale
+- [ ] Une chute du pH
+
+> On y trouve un point d'inflexion.

@@ -12,7 +12,7 @@ demo: false
 :::formule Les clés de la répartition des populations
 **Climat tempéré** · **sols fertiles** des plaines · **eau** (fleuves, Grands Lacs) · **ressources** (pétrole, or) · **histoire et ports**.
 
-Résultat : très peuplé = sud-est des États-Unis, Californie, Mexique central, bord des Grands Lacs ; vide = nord canadien, Alaska, déserts de l’Ouest.
+Résultat : très peuplé = nord-est des États-Unis, Californie, Mexique central, bord des Grands Lacs ; vide = nord canadien, Alaska, déserts de l’Ouest.
 :::
 
 :::formule L’Amérique du Nord en chiffres
@@ -29,8 +29,8 @@ Résultat : très peuplé = sud-est des États-Unis, Californie, Mexique central
 - **Banlieue** : résidentiel pavillonnaire autour de la ville.
 - **Métropole** : ville qui commande un vaste territoire (New York, Mexico, Toronto).
 - **Ville-monde** : métropole tournée vers la décision mondiale (New York : Wall Street, ONU).
-- **Megalopole** : chaîne de métropoles (BosWash : Boston-Washington).
-- **Ville-née** : ville créée par une ressource (Houston, Las Vegas).
+- **Mégalopole** : chaîne de métropoles (BosWash : Boston-Washington).
+- **Ville champignon** : ville créée par une ressource (Houston, Las Vegas).
 :::
 
 :::formule Les problèmes urbains
@@ -72,7 +72,7 @@ Résultat : très peuplé = sud-est des États-Unis, Californie, Mexique central
 - **Urbanisation** : part croissante de la population vivant en ville.
 - **Métropolisation** : concentration des fonctions de commandement dans les grandes villes.
 - **Ville-monde** : métropole présente sur l’échelle mondiale (finance, décision).
-- **Megalopole** : chaine continue de métropoles et de banlieues.
+- **Mégalopole** : chaîne continue de métropoles et de banlieues.
 - **Ségrégation socio-spatiale** : séparation de la ville entre quartiers riches et quartiers pauvres.
 - **Ghetto** : quartier d’un groupe social ou ethnique ségrégué.
 - **Bidonville / colonia populaire** : habitat précaire en périphérie des villes mexicaines.

@@ -46,3 +46,135 @@ Quel volume occupe $0{,}5\ \mathrm{mol}$ de dioxyde de carbone à $0°\mathrm{C}
 - [ ] $22{,}4\ \mathrm{L}$
 
 > À $0°\mathrm{C}$, le volume molaire d’un **gaz** vaut $22{,}4\ \mathrm{L/mol}$ : $V = 0{,}5 \times 22{,}4 = 11{,}2\ \mathrm{L}$. Le piège est de prendre $22{,}4\ \mathrm{L}$ pour n’importe quelle quantité (comme si $n$ valait toujours $1\ \mathrm{mol}$), ou d’oublier que cette règle ne vaut que pour un gaz à l’état gazeux.
+
+## Question
+
+Qu'est-ce qu'un cation ?
+
+- [x] Un ion chargé positivement, qui a perdu des électrons.
+- [ ] Un ion chargé négativement.
+- [ ] Une molécule neutre.
+- [ ] Un atome qui a gagné des protons.
+
+> Exemples : $\mathrm{Na^+}$, $\mathrm{Ca^{2+}}$, $\mathrm{Fe^{3+}}$.
+
+## Question
+
+Qu'est-ce qu'un anion ?
+
+- [ ] Un ion positif
+- [x] Un ion négatif, qui a gagné des électrons
+- [ ] Un atome neutre
+- [ ] Un noyau
+
+> Exemples : $\mathrm{Cl^-}$, $\mathrm{O^{2-}}$, $\mathrm{SO_4^{2-}}$.
+
+## Question
+
+Un ion possède $11$ protons et $10$ électrons. Quelle est sa charge ?
+
+- [ ] $-1$
+- [x] $+1$
+- [ ] $+11$
+- [ ] $0$
+
+> Charge $= 11 - 10 = +1$ (c'est l'ion $\mathrm{Na^+}$).
+
+## Question
+
+Un ion $\mathrm{S^{2-}}$ provient d'un atome de soufre ($Z = 16$). Combien d'électrons possède-t-il ?
+
+- [ ] $14$
+- [ ] $16$
+- [x] $18$
+- [ ] $32$
+
+> L'atome a $16$ électrons ; l'ion en a gagné $2$.
+
+## Question
+
+Lequel de ces ions est polyatomique ?
+
+- [ ] $\mathrm{Na^+}$
+- [ ] $\mathrm{Cl^-}$
+- [x] $\mathrm{SO_4^{2-}}$
+- [ ] $\mathrm{Fe^{3+}}$
+
+> Un ion polyatomique contient plusieurs atomes liés.
+
+## Question
+
+Combien de doublets liants y a-t-il dans la molécule d'ammoniac $\mathrm{NH_3}$ ?
+
+- [ ] $1$
+- [ ] $2$
+- [x] $3$
+- [ ] $4$
+
+> Trois liaisons simples N–H ; l'azote porte aussi un doublet libre.
+
+## Question
+
+Combien d'électrons l'atome d'hydrogène doit-il avoir sur sa couche externe pour être stable ?
+
+- [x] $2$ (règle du duet)
+- [ ] $8$
+- [ ] $1$
+- [ ] $18$
+
+> L'hydrogène n'a qu'une couche K, saturée à deux électrons.
+
+## Question
+
+Quelle est la masse molaire de l'acide sulfurique $\mathrm{H_2SO_4}$ ($H = 1$, $S = 32$, $O = 16\ \mathrm{g/mol}$) ?
+
+- [ ] $49\ \mathrm{g/mol}$
+- [x] $98\ \mathrm{g/mol}$
+- [ ] $96\ \mathrm{g/mol}$
+- [ ] $114\ \mathrm{g/mol}$
+
+> $2 \times 1 + 32 + 4 \times 16 = 98\ \mathrm{g/mol}$.
+
+## Question
+
+Combien de molécules contient $0{,}2\ \mathrm{mol}$ de dioxyde de carbone ?
+
+- [ ] $0{,}2$
+- [x] $1{,}2 \times 10^{23}$
+- [ ] $6{,}02 \times 10^{23}$
+- [ ] $3 \times 10^{24}$
+
+> $N = 0{,}2 \times 6{,}02 \times 10^{23} \approx 1{,}2 \times 10^{23}$.
+
+## Question
+
+Quelle masse de dioxyde de carbone correspond à $0{,}5\ \mathrm{mol}$ ($M = 44\ \mathrm{g/mol}$) ?
+
+- [ ] $88\ \mathrm{g}$
+- [x] $22\ \mathrm{g}$
+- [ ] $44\ \mathrm{g}$
+- [ ] $0{,}011\ \mathrm{g}$
+
+> $m = n \times M = 0{,}5 \times 44$.
+
+## Question
+
+Quelle est la formule du composé ionique formé d'ions $\mathrm{Ca^{2+}}$ et $\mathrm{Cl^-}$ ?
+
+- [ ] $\mathrm{CaCl}$
+- [x] $\mathrm{CaCl_2}$
+- [ ] $\mathrm{Ca_2Cl}$
+- [ ] $\mathrm{Ca_2Cl_3}$
+
+> Il faut deux ions chlorure pour compenser la charge $2+$ du calcium.
+
+## Question
+
+Quelle est la quantité de matière contenue dans $11{,}2\ \mathrm{L}$ de dihydrogène à $0\ °\mathrm{C}$ et $1013\ \mathrm{hPa}$ ?
+
+- [ ] $2\ \mathrm{mol}$
+- [x] $0{,}5\ \mathrm{mol}$
+- [ ] $11{,}2\ \mathrm{mol}$
+- [ ] $250\ \mathrm{mol}$
+
+> $n = \dfrac{V}{V_m} = \dfrac{11{,}2}{22{,}4} = 0{,}5\ \mathrm{mol}$.

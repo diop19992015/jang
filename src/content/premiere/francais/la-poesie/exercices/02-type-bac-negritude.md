@@ -12,7 +12,7 @@ indices:
 
 **Commentaire composé (séries L, S1 à S5) — 20 points.**
 
-Texte : David Diop, *Coups de pilon* (1956), extrait.
+Texte : poème écrit **à la manière de** David Diop (*Coups de pilon*, 1956) pour cet exercice — ce n’est pas un extrait authentique.
 
 > « Le pilon tonne sur l’air du soir
 > Le pilon tonne et le village s’endort
@@ -38,11 +38,11 @@ Vous montrerez comment ce poème transforme un geste quotidien en acte de résis
 ## Solution
 
 **1. (2 pts)**
-Le texte appartient à la **Négritude** : mouvement littéraire né dans les années 1930 à Paris, fondé par **Senghor, Césaire et Damas**, qui affirme la valeur des cultures noires face au colonialisme. David Diop (1927-1960) en est la voix la plus violente ; *Coups de pilon* paraît en **1956**, à la veille des indépendances.
+Le texte appartient à la **Négritude** : mouvement littéraire né dans les années 1930 à Paris, fondé par **Senghor, Césaire et Damas**, qui affirme la valeur des cultures noires face au colonialisme. David Diop (1927-1960) en est la voix la plus violente ; *Coups de pilon* paraît en **1956**, à la veille des indépendances ; le texte proposé imite sa manière.
 
 **2. (4 pts)**
 - **Mètre** : les vers sont irréguliers, majoritairement **décasyllabes** et **alexandrins tronqués** ; le poète refuse la régularité classique — le vers « casse » comme le geste du pilon.
-- **Structure** : une seule **strophe** de 7 vers ; absence de rimes riches, rimes approximatives (*soir / fort*), ce qui donne un effet de **prose rythmée**, plus proche du cri que du chant.
+- **Structure** : une seule **strophe** de 7 vers ; absence de rimes riches, rimes approximatives (*soir / s’endort*), ce qui donne un effet de **prose rythmée**, plus proche du cri que du chant.
 - **Procédé dominant** : l’**anaphore** — *« Le pilon tonne / le pilon frappe / le pilon qui… »* : le même segment revient en tête de vers, martèlement mécanique. On peut parler d’**énumération** et de **répétition**.
 
 **3. (4 pts)**
@@ -55,9 +55,9 @@ L’**anaphore** reproduit le **rythme du pilon** : la répétition est le geste
 
 **5. (6 pts)** — *Éléments attendus :*
 
-*Introduction :* David Diop, poète de la Négritude mort à trente-deux ans, publie *Coups de pilon* en 1956. Dans cet extrait, un geste quotidien du village africain — piler le grain — devient le symbole d’une oppression et d’une résistance. Comment le poète transforme-t-il, par la seule force de la forme, un travail en acte politique ? Nous verrons d’abord une poétique du martèlement (I), puis une violence des images (II), enfin un poème qui fait du rythme une arme de combat (III).
+*Introduction :* David Diop, poète de la Négritude mort à trente-trois ans, publie *Coups de pilon* en 1956. Dans ce poème écrit à sa manière, un geste quotidien du village africain — piler le grain — devient le symbole d’une oppression et d’une résistance. Comment le poète transforme-t-il, par la seule force de la forme, un travail en acte politique ? Nous verrons d’abord une poétique du martèlement (I), puis une violence des images (II), enfin un poème qui fait du rythme une arme de combat (III).
 
-*Conclusion :* Ce poème prouve que chez Diop, la forme est le message : l’anaphore est le pilon, les images sont les blessures, et le vers libre est la liberté reconquise. La Négritude y trouve sa formule la plus radicale — non plus chanter, mais frapper.
+*Conclusion :* Ce poème, fidèle à la manière de Diop, montre que la forme est le message : l’anaphore est le pilon, les images sont les blessures, et le vers libre est la liberté reconquise. La Négritude y trouve sa formule la plus radicale — non plus chanter, mais frapper.
 
 :::erreur Les erreurs qui coûtent des points
 1. Citer « Le pilon tonne » **sans** analyser l’anaphore.

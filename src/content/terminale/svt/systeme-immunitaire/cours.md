@@ -60,8 +60,8 @@ Ne pas confondre **antigène** (la molécule étrangère) et **pathogène** (l�
 :::formule Les organes lymphoïdes primaires et secondaires
 | Type | Organe | Rôle |
 | --- | --- | --- |
-| **Primaux** (centraux) | **Moelle osseuse** | production de toutes les cellules sanguines ; maturation des lymphocytes B |
-| Primaux | **Thymus** | maturation des lymphocytes **T** (disparaît partiellement après la puberté) |
+| **Primaires** (centraux) | **Moelle osseuse** | production de toutes les cellules sanguines ; maturation des lymphocytes B |
+| Primaires | **Thymus** | maturation des lymphocytes **T** (disparaît partiellement après la puberté) |
 | **Secondaires** (périphériques) | **Ganglions lymphatiques** | filtration de la lymphe, rencontre antigène/lymphocytes |
 | Secondaires | **Rate** (splénome) | filtration du sang, débat des globules rouges usés, réponse aux antigènes sanguins |
 | Secondaires | **Muqueuses** (amygdales, plaques de Peyer, appendice) | première ligne des réponses des muqueuses |

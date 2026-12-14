@@ -46,3 +46,135 @@ Pourquoi dit-on que les réseaux de communication jouent un rôle dans le systè
 - [x] Parce qu'ils permettent la circulation des marchandises, des personnes et des informations à l'échelle planétaire
 
 > Les réseaux (routes, ports, aéroports, câbles) sont les « circuits » du système-monde : ils relient les lieux de production aux lieux de consommation et diffusent les informations, créant à la fois des richesses et des inégalités entre zones desservies et enclavées.
+
+## Question
+
+Quel mode de transport est le moins cher pour transporter de grandes quantités sur de longues distances ?
+
+- [ ] L'avion
+- [ ] La route
+- [x] Le transport maritime
+- [ ] La moto
+
+> Les navires transportent d'énormes quantités à faible coût : c'est la base du commerce mondial.
+
+## Question
+
+Quel est le principal atout du transport routier ?
+
+- [x] Sa souplesse : il permet le porte-à-porte.
+- [ ] Il est le plus rapide sur de longues distances.
+- [ ] Il transporte plus que les navires.
+- [ ] Il ne coûte rien.
+
+> Le camion va partout où il y a une route, mais il coûte cher sur de longues distances et pollue.
+
+## Question
+
+Quel mode de transport convient le mieux pour des matières premières lourdes à l'intérieur d'un pays ?
+
+- [ ] L'avion
+- [x] Le chemin de fer
+- [ ] La moto
+- [ ] Le vélo
+
+> Le train transporte de grandes quantités à faible coût : phosphates, ciment, céréales.
+
+## Question
+
+Quel est le nom de l'aéroport international du Sénégal ouvert en 2017 ?
+
+- [ ] Aéroport Léopold Sédar Senghor
+- [x] Aéroport international Blaise Diagne (AIBD)
+- [ ] Aéroport de Ziguinchor
+- [ ] Aéroport de Saint-Louis
+
+> Situé à environ $47$ km de Dakar, l'AIBD a remplacé l'aéroport de Dakar-Yoff.
+
+## Question
+
+Quelle ligne ferroviaire, ouverte en 1885, est l'une des plus anciennes d'Afrique de l'Ouest ?
+
+- [x] Dakar–Saint-Louis
+- [ ] Dakar–Bamako
+- [ ] Le TER Dakar–Diamniadio
+- [ ] Thiès–Touba
+
+> Construite à l'époque coloniale, elle traversait le Cayor (ce qui explique la résistance de Lat Dior).
+
+## Question
+
+Qu'est-ce que le TER au Sénégal ?
+
+- [ ] Un nouvel aéroport.
+- [ ] Une autoroute à péage.
+- [x] Un train express régional qui relie Dakar à Diamniadio.
+- [ ] Un câble sous-marin.
+
+> Le Train express régional facilite les déplacements quotidiens dans l'agglomération de Dakar.
+
+## Question
+
+Qu'appelle-t-on l'« hinterland » d'un port ?
+
+- [ ] La mer devant le port.
+- [x] L'arrière-pays desservi par le port.
+- [ ] Les bateaux étrangers.
+- [ ] La douane.
+
+> L'hinterland du port de Dakar s'étend jusqu'au Mali, pays sans façade maritime.
+
+## Question
+
+À quoi servent les câbles sous-marins qui arrivent à Dakar ?
+
+- [ ] À transporter du pétrole.
+- [ ] À fournir de l'électricité à l'Europe.
+- [x] À relier le Sénégal au réseau Internet mondial.
+- [ ] À mesurer la profondeur de l'océan.
+
+> Les câbles en fibre optique transportent l'essentiel des données Internet entre les continents.
+
+## Question
+
+Qu'est-ce qu'une zone « enclavée » ?
+
+- [ ] Une zone très bien reliée aux grandes villes.
+- [x] Une zone isolée, difficile d'accès par manque de routes ou de moyens de communication.
+- [ ] Une zone côtière.
+- [ ] Une zone industrielle.
+
+> En saison des pluies, certaines pistes rurales sont coupées et des villages se retrouvent isolés.
+
+## Question
+
+Quel service s'est largement répandu au Sénégal grâce à la téléphonie mobile ?
+
+- [ ] La télévision par satellite uniquement.
+- [x] Le paiement et le transfert d'argent par téléphone (mobile money).
+- [ ] Le courrier postal.
+- [ ] Le télégraphe.
+
+> Le mobile money permet d'envoyer de l'argent, de payer des factures ou des achats sans compte bancaire.
+
+## Question
+
+Quel problème touche souvent les transports routiers au Sénégal ?
+
+- [x] Des routes dégradées, des embouteillages et de nombreux accidents.
+- [ ] L'absence totale de véhicules.
+- [ ] Un excès de trains.
+- [ ] L'interdiction des camions.
+
+> L'entretien des routes, la sécurité routière et la congestion de Dakar sont de vrais défis.
+
+## Question
+
+Qu'est-ce qu'un « nœud » dans un réseau de communication ?
+
+- [ ] Un accident de la route.
+- [x] Un lieu où se croisent et se connectent les voies : ville, port, aéroport, gare.
+- [ ] Une route en mauvais état.
+- [ ] Un câble cassé.
+
+> Les nœuds organisent les flux : Dakar, avec son port et sa proximité avec l'AIBD, est le principal nœud du pays.

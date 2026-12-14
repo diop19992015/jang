@@ -46,3 +46,135 @@ Quelle est la thèse de Freud sur la conscience ?
 - [ ] Il n’y a que des actes libres et des actes inconscients
 
 > **Freud** distingue inconscient, préconscient et conscient : des désirs refoulés agissent sous la conscience sans que nous le sachions (lapsus, rêve, symptôme). L’homme n’est donc pas « maître chez lui » — mais la psychanalyse est un **travail de compréhension** qui libère, pas un fatalisme.
+
+## Question
+
+Quelle phrase ouvre le *Manifeste du parti communiste* (1848) de Marx et Engels ?
+
+- [ ] « Dieu est mort »
+- [x] « L'histoire de toute société jusqu'à nos jours est l'histoire de la lutte des classes »
+- [ ] « Je pense, donc je suis »
+- [ ] « L'existence précède l'essence »
+
+> Le moteur de l'histoire est le conflit entre classes sociales.
+
+## Question
+
+Dans quel ouvrage Nietzsche annonce-t-il que « Dieu est mort » ?
+
+- [ ] *Ainsi parlait Zarathoustra* uniquement
+- [x] *Le Gai Savoir* (1882)
+- [ ] *Le Capital*
+- [ ] *L'Être et le Néant*
+
+> La formule signifie l'effondrement des valeurs traditionnelles.
+
+## Question
+
+Selon Freud, quelles sont les trois instances de l'appareil psychique ?
+
+- [ ] Raison, courage, appétit
+- [x] Le ça, le moi et le surmoi
+- [ ] L'âme, le corps et l'esprit
+- [ ] La matière, la forme et la fin
+
+> Le moi doit composer entre les pulsions et les interdits.
+
+## Question
+
+Comment Freud appelle-t-il les rêves dans *L'Interprétation des rêves* (1900) ?
+
+- [ ] Des illusions sans valeur
+- [x] La « voie royale » vers la connaissance de l'inconscient
+- [ ] Des messages des dieux
+- [ ] Des souvenirs exacts
+
+> Le rêve réalise de manière déguisée un désir refoulé.
+
+## Question
+
+Que signifie la formule de Sartre « l'homme est condamné à être libre » ?
+
+- [ ] L'homme est en prison
+- [x] L'homme ne peut pas échapper à sa liberté ni à la responsabilité de ses choix
+- [ ] L'homme n'a aucun choix
+- [ ] La liberté est une punition divine
+
+> Même ne pas choisir est encore un choix.
+
+## Question
+
+Dans quel essai (1942) Camus développe-t-il l'idée de l'absurde à partir d'un héros grec ?
+
+- [ ] *L'Étranger*
+- [x] *Le Mythe de Sisyphe*
+- [ ] *La Peste*
+- [ ] *Huis clos*
+
+> Sisyphe roule éternellement son rocher.
+
+## Question
+
+Quelle expression Hannah Arendt forge-t-elle à propos du procès d'Eichmann ?
+
+- [ ] « La volonté de puissance »
+- [x] « La banalité du mal »
+- [ ] « Le surhomme »
+- [ ] « La lutte des classes »
+
+> Le mal extrême peut être commis par des hommes ordinaires qui ne pensent pas.
+
+## Question
+
+Quel philosophe a écrit *Le Principe responsabilité* (1979), sur nos devoirs envers les générations futures ?
+
+- [ ] Heidegger
+- [x] Hans Jonas
+- [ ] Nietzsche
+- [ ] Husserl
+
+> La puissance de la technique impose une nouvelle éthique.
+
+## Question
+
+Quel philosophe danois est considéré comme le précurseur de l'existentialisme ?
+
+- [ ] Hegel
+- [x] Søren Kierkegaard
+- [ ] Marx
+- [ ] Husserl
+
+> Il écrit : « L'angoisse est le vertige de la liberté. »
+
+## Question
+
+Selon Marx, que désigne la « superstructure » ?
+
+- [ ] Les usines et les machines
+- [x] Les institutions et les idées (droit, État, religion, morale) qui reposent sur la base économique
+- [ ] Les classes sociales pauvres
+- [ ] La nature
+
+> La base matérielle détermine en grande partie la superstructure.
+
+## Question
+
+Quelle célèbre formule de Marx qualifie la religion ?
+
+- [ ] « Le sel de la terre »
+- [x] « L'opium du peuple »
+- [ ] « La voie royale »
+- [ ] « La lumière naturelle »
+
+> Elle console de la misère réelle sans la supprimer.
+
+## Question
+
+Quel philosophe fonde la phénoménologie ?
+
+- [ ] Freud
+- [x] Edmund Husserl
+- [ ] Marx
+- [ ] Camus
+
+> Il veut revenir « aux choses mêmes ».

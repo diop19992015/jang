@@ -62,7 +62,7 @@ Née le **1ᵉʳ janvier 1995** du GATT (accord de 1947), l’**Organisation mon
 | Pôle | Pays moteurs | Spécificité |
 | --- | --- | --- |
 | **Europe** | Allemagne, France, Pays-Bas | 1ᵉʳ pôle d’échanges ; l’UE commerce surtout avec elle-même |
-| **Amérique du Nord** | États-Unis, Canada, Mexique | forte intégration régionale (ACEG, ex-ALENA) |
+| **Amérique du Nord** | États-Unis, Canada, Mexique | forte intégration régionale (ACEUM, ex-ALENA) |
 | **Asie orientale** | **Chine**, Japon, Corée du Sud, Vietnam | « atelier du monde », 1ᵉʳ exportateur mondial |
 
 :::
@@ -89,7 +89,7 @@ Un pays peut être **exportateur net** (il vend plus qu’il n’achète) sans �
 :::formule Le commerce extérieur du Sénégal
 | Postes | Contenu principal |
 | --- | --- |
-| **Exportations** | or, phosphates, poisson et produits de la pêche, arachide et huile d’arachide, huitres et crevettes, ciment |
+| **Exportations** | or, acide phosphorique et phosphates, produits pétroliers (pétrole brut depuis 2024), poisson et produits de la pêche, arachide et huile d’arachide, ciment, zircon |
 | **Importations** | produits **pétroliers**, machines et équipements, denrées alimentaires (riz, blé), biens de consommation |
 | **Solde** | **déficitaire** : le Sénégal importe plus qu’il n’exporte |
 | **Premiers partenaires** | Union européenne (France en tête), Chine, États-Unis, pays de la **CEDEAO** |

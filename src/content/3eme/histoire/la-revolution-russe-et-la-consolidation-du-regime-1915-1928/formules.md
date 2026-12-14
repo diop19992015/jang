@@ -65,7 +65,7 @@
 ## L'URSS et les acteurs
 
 :::formule Création de l'URSS (30 décembre 1922)
-- **Républiques fondatrices** : Russie (RSFSR), Ukraine, Biélorussie, Transcaucalie.
+- **Républiques fondatrices** : Russie (RSFSR), Ukraine, Biélorussie, Transcaucasie.
 - **Structure** : fédération de républiques, chacune divisée en soviets autonomes.
 - **Direction** : Parti communiste unique, dirigé depuis Moscou.
 - **Idéologie** : marxisme-léninisme, économie planifiée à partir de 1928.

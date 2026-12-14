@@ -35,7 +35,7 @@ On enregistre simultanément le potentiel :
 
 **1. Document 1 et étapes.**
 
-Le renflement terminal est le **bouton présynaptique** : il contient les **vésicules** de neurotransmetteur et des **mitochondries** (énergie). L’espace de $30$ nm est la **fente synaptique** ; la membrane récepteur est la membrane **postsynaptique**. Les points noirs qui entrent sont des ions **calcium**. Étapes : (1) l’influx dépolarise le bouton ; (2) les canaux au $Ca^{2+}$ s’ouvrent et le calcium entre ; (3) le $Ca^{2+}$ déclenche l’**exocytose** des vésicules dans la fente ; (4) le neurotransmetteur se fixe sur les **récepteurs** ; (5) ouverture des canaux ioniques → réponse postsynaptique, puis dégradation et recapturation.
+Le renflement terminal est le **bouton présynaptique** : il contient les **vésicules** de neurotransmetteur et des **mitochondries** (énergie). L’espace de $30$ nm est la **fente synaptique** ; la membrane récepteur est la membrane **postsynaptique**. Les points noirs qui entrent sont des ions **calcium**. Étapes : (1) l’influx dépolarise le bouton ; (2) les canaux au $Ca^{2+}$ s’ouvrent et le calcium entre ; (3) le $Ca^{2+}$ déclenche l’**exocytose** des vésicules dans la fente ; (4) le neurotransmetteur se fixe sur les **récepteurs** ; (5) ouverture des canaux ioniques → réponse postsynaptique, puis dégradation et recapture.
 
 **2. Document 2.**
 

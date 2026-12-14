@@ -43,7 +43,7 @@ $$
 Si $\vec{u}\perp\vec{v}$ : $\|\vec{u}+\vec{v}\|^2=\|\vec{u}\|^2+\|\vec{v}\|^2$ (Pythagore).
 :::
 
-:::formule Relation d’Al-Khachi
+:::formule Relation d’Al-Kashi
 $$
 a^2=b^2+c^2-2bc\cos A
 $$
@@ -62,7 +62,7 @@ $$
 1. Oublier le cosinus dans $\vec{u}\cdot\vec{v}=\|\vec{u}\|\|\vec{v}\|\cos\theta$.
 2. Donner le produit scalaire comme vecteur.
 3. Prendre $\cos\theta=\vec{u}\cdot\vec{v}$ sans diviser par les normes.
-4. Oublier le signe moins de $2bc\cos A$ dans la relation d’Al-Khachi.
+4. Oublier le signe moins de $2bc\cos A$ dans la relation d’Al-Kashi.
 5. Résoudre $\vec{u}\cdot\vec{v}=0$ avec un vecteur nul et conclure à tort à la perpendicularité.
 :::
 

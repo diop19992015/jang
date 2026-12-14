@@ -36,7 +36,7 @@ source: https://samacours.com/programmes/premiere/anglais
 $$
 \text{not as … as} = \text{less … than} \quad(\text{pas aussi … que} = \text{moins … que})
 $$
-*Thiès is **not as big as** Dakar* = *Thiès is **less big than** Dakar*.
+*Thiès is **not as big as** Dakar* = *Thiès is **smaller than** Dakar*.
 :::
 
 :::formule Différences à ne pas confondre

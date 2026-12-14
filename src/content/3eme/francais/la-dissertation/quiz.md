@@ -46,3 +46,135 @@ Quel est l’ordre exact des quatre mouvements de l’introduction ?
 - [x] Accroche → définition → problématique → annonce du plan
 
 > L’introduction va du général au précis : on accroche le lecteur, on définit les mots-clés, on pose la question (problématique), puis on annonce le plan. La conclusion suit l’ordre inverse : bilan, réponse, ouverture.
+
+## Question
+
+Que contient la partie « antithèse » d'un plan dialectique ?
+
+- [ ] Les arguments qui soutiennent l'affirmation du sujet.
+- [x] Les arguments qui s'opposent à l'affirmation du sujet ou la nuancent.
+- [ ] La conclusion du devoir.
+- [ ] L'accroche de l'introduction.
+
+> Thèse (oui), antithèse (non), synthèse (réponse nuancée) : c'est le plan dialectique.
+
+## Question
+
+Quand le plan en trois parties est-il le plus adapté ?
+
+- [ ] Quand le sujet est une simple question de vocabulaire.
+- [x] Quand le sujet contient un absolu (*toujours*, *jamais*, *tous*) qui appelle une nuance.
+- [ ] Quand on manque de temps.
+- [ ] Quand on n'a pas d'exemple.
+
+> La troisième partie (synthèse) permet de dépasser l'opposition et de nuancer l'affirmation trop générale.
+
+## Question
+
+Quel est le rôle de l'accroche dans l'introduction ?
+
+- [x] Attirer l'attention du lecteur et amener le sujet.
+- [ ] Donner la réponse définitive.
+- [ ] Résumer tout le développement.
+- [ ] Poser une question au correcteur.
+
+> L'accroche peut être une citation, un fait d'actualité, une situation de la vie courante en lien avec le sujet.
+
+## Question
+
+Qu'est-ce que la problématique ?
+
+- [ ] La liste des exemples.
+- [ ] Le titre de la première partie.
+- [x] La question centrale à laquelle le devoir va répondre.
+- [ ] La phrase de conclusion.
+
+> La problématique reformule le sujet sous forme de question et guide tout le devoir.
+
+## Question
+
+Quels sont les trois temps de la conclusion ?
+
+- [ ] Accroche, définition, annonce du plan.
+- [x] Bilan, réponse claire au sujet, ouverture.
+- [ ] Thèse, antithèse, synthèse.
+- [ ] Exemple, citation, transition.
+
+> La conclusion récapitule, répond nettement et ouvre sur une question voisine.
+
+## Question
+
+Comment se construit un paragraphe argumentatif ?
+
+- [ ] Un exemple sans explication.
+- [x] Une idée, sa justification, un exemple, puis une transition.
+- [ ] Une liste de mots-clés.
+- [ ] Une seule phrase très longue.
+
+> « Phrase-phare » → justification (*car*, *en effet*) → exemple concret → transition.
+
+## Question
+
+Quel connecteur introduit une opposition ?
+
+- [ ] De plus
+- [ ] Ensuite
+- [x] Cependant
+- [ ] Par exemple
+
+> *Cependant*, *toutefois*, *mais*, *en revanche* marquent une opposition ; *de plus* ajoute une idée.
+
+## Question
+
+Quel connecteur introduit un exemple ?
+
+- [ ] Donc
+- [x] Ainsi, par exemple
+- [ ] Néanmoins
+- [ ] En conclusion
+
+> *Par exemple*, *ainsi*, *notamment* annoncent une illustration concrète.
+
+## Question
+
+Quel exemple est le plus efficace dans une dissertation ?
+
+- [ ] « Beaucoup de gens pensent cela. »
+- [x] Un exemple précis et vérifiable, tiré de la vie réelle ou d'une lecture.
+- [ ] « Tout le monde le sait. »
+- [ ] Un exemple sans lien avec l'idée.
+
+> Un bon exemple est précis (lieu, personne, œuvre) et prouve l'idée qu'il illustre.
+
+## Question
+
+Quelle forme doit avoir le développement ?
+
+- [ ] Des listes à puces.
+- [ ] Un tableau.
+- [x] Des paragraphes rédigés, séparés par des alinéas.
+- [ ] Une seule ligne par partie.
+
+> Le correcteur attend un texte rédigé : chaque paragraphe développe une idée.
+
+## Question
+
+Que faut-il faire dans les dernières minutes de l'épreuve ?
+
+- [ ] Commencer une troisième partie.
+- [x] Relire pour corriger l'orthographe, vérifier les connecteurs et le respect du plan.
+- [ ] Recopier le sujet.
+- [ ] Effacer l'introduction.
+
+> Une relecture attentive évite de perdre des points sur la langue.
+
+## Question
+
+Que signifie « définir les mots-clés » dans l'introduction ?
+
+- [ ] Recopier le dictionnaire entier.
+- [x] Préciser le sens des mots importants du sujet pour bien délimiter la réflexion.
+- [ ] Donner son opinion personnelle.
+- [ ] Citer un auteur au hasard.
+
+> Bien définir les termes évite le hors-sujet et prépare la problématique.

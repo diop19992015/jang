@@ -10,7 +10,7 @@ demo: false
 ## L’essentiel du chapitre
 
 :::formule Les deux pôles
-**Arctique** (pôle Nord) : **océan** gelé, banquise, **Inuit**, ours polaire. **Antarctique** (pôle Sud) : **continent** glacé, calotte de 3-4 km, **aucun habitant**, manchots, bases scientifiques. Le Sud est **plus froid** (record **−89 °C**).
+**Arctique** (pôle Nord) : **océan** gelé, banquise, **Inuit**, ours polaire. **Antarctique** (pôle Sud) : **continent** glacé, calotte épaisse d’environ 2 km en moyenne, **aucun habitant**, manchots, bases scientifiques. Le Sud est **plus froid** (record **−89 °C**).
 :::
 
 :::formule Le climat
@@ -22,7 +22,7 @@ Froid intense (−20 à −50 °C) · **jour polaire** en été et **nuit polair
 :::
 
 :::formule Ressources et enjeux
-**Pétrole et gaz** (Sibérie, Alaska) · **poissons** · **eau douce** des calottes (90 % du total mondial) · tourisme et science. Enjeu majeur : le **réchauffement** fait fondre la glace (ours menacé, **passage du Nord** ouvert) → traités et coopération internationale.
+**Pétrole et gaz** (Sibérie, Alaska) · **poissons** · **eau douce** des calottes (≈ 70 % du total mondial) · tourisme et science. Enjeu majeur : le **réchauffement** fait fondre la glace (ours menacé, **passage du Nord** ouvert) → traités et coopération internationale.
 
 :::
 

@@ -46,3 +46,135 @@ Dans « Look! The children are playing in the yard », pourquoi utilise-t-on le 
 - [ ] Parce que *yard* est un nom de lieu.
 
 > L’exclamation *Look!* invite à regarder une action en cours : c’est le cas typique du présent continu (am/is/are + -ing). Le nombre du sujet et le nom ne choisissent jamais le temps tout seuls.
+
+## Question
+
+Quand emploie-t-on le présent simple ?
+
+- [ ] Pour une action en cours au moment où l'on parle.
+- [x] Pour une habitude, une vérité générale ou un fait permanent.
+- [ ] Pour une action terminée hier.
+- [ ] Pour une action future certaine uniquement.
+
+> *I go to school every day.* / *The sun rises in the east.*
+
+## Question
+
+Complétez : « My brother ___ in a bank. » (work)
+
+- [ ] work
+- [x] works
+- [ ] working
+- [ ] is work
+
+> 3e personne du singulier au présent simple : on ajoute *-s*.
+
+## Question
+
+Quelle est la forme de *watch* à la 3e personne du singulier ?
+
+- [ ] watchs
+- [x] watches
+- [ ] watchies
+- [ ] watch
+
+> Verbes en *-ch, -sh, -s, -x, -o* : on ajoute *-es*.
+
+## Question
+
+Quelle est la forme de *study* à la 3e personne du singulier ?
+
+- [ ] studys
+- [x] studies
+- [ ] studyes
+- [ ] study
+
+> Consonne + *y* → *-ies*.
+
+## Question
+
+Quelle est la forme négative de « He likes fish » ?
+
+- [ ] He don't like fish.
+- [ ] He doesn't likes fish.
+- [x] He doesn't like fish.
+- [ ] He not likes fish.
+
+> *Doesn't* + base verbale : le *-s* passe sur l'auxiliaire.
+
+## Question
+
+Quel mot accompagne souvent le présent continu ?
+
+- [ ] usually
+- [ ] every day
+- [x] now / at the moment
+- [ ] never
+
+> *She is reading now.*
+
+## Question
+
+Quel verbe ne s'emploie normalement pas au présent continu ?
+
+- [ ] run
+- [ ] eat
+- [x] know
+- [ ] write
+
+> Les verbes d'état (*know, like, want, believe*) s'emploient au présent simple.
+
+## Question
+
+Quel est le gérondif de *swim* ?
+
+- [ ] swiming
+- [x] swimming
+- [ ] swimmming
+- [ ] swimeing
+
+> Consonne-voyelle-consonne : on double la consonne finale.
+
+## Question
+
+Complétez : « Listen! Somebody ___ at the door. »
+
+- [ ] knocks
+- [x] is knocking
+- [ ] knocked
+- [ ] knock
+
+> *Listen!* indique une action en cours : présent continu.
+
+## Question
+
+Complétez : « Water ___ at 100 °C. »
+
+- [x] boils
+- [ ] is boiling
+- [ ] boil
+- [ ] boiled
+
+> Vérité générale : présent simple.
+
+## Question
+
+Quel adverbe de fréquence signifie « toujours » ?
+
+- [x] always
+- [ ] sometimes
+- [ ] seldom
+- [ ] never
+
+> *Always > usually > often > sometimes > seldom > never*.
+
+## Question
+
+Où se place l'adverbe de fréquence avec un verbe ordinaire ?
+
+- [ ] Après le verbe.
+- [x] Avant le verbe (mais après *be*).
+- [ ] À la fin de la phrase, toujours.
+- [ ] Avant le sujet, toujours.
+
+> *She often reads.* / *She is often late.*

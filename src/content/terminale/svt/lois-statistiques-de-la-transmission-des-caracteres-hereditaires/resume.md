@@ -45,7 +45,7 @@ $$
 | **Ségrégation** | anaphase I : homologues ($A$ et $a$) séparés → 1 allèle par gamète |
 | **Indépendance** | anaphase I : orientation **aléatoire** de chaque paire → $2^n$ gamètes |
 | **Brassage intrachromosomique** | **crossing-over** en prophase I : dissocie les gènes liés |
-Pour $n$ gènes indépendants : $2^n$ gamètes, $3^n$ phénotypes en F2.
+Pour $n$ gènes indépendants : $2^n$ gamètes, $2^n$ phénotypes et $3^n$ génotypes en F2.
 :::
 
 :::formule Carte factorielle

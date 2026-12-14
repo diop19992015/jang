@@ -430,6 +430,6 @@ export interface ProgressState {
 export interface Settings {
   theme: "sombre" | "clair" | "systeme";
   modeLeger: "auto" | "actif" | "inactif";
-  tailleTexte: "petit" | "normal" | "grand";
+  tailleTexte: "petit" | "normal" | "grand" | "tresGrand";
   animations: "auto" | "reduites";
 }

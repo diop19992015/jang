@@ -5,7 +5,7 @@
 | --- | --- | --- |
 | 1821 | Fondation de la Société de géographie de Paris | Elle finance les expéditions |
 | 1822-1825 | Denham et Clapperton | Lac Tchad, Bornou |
-| 1827 | Départ de **René Caillié** depuis Rufisque | Il part du Sénégal |
+| 1827 | Départ de **René Caillié** depuis le Rio Nunez | Il s’est préparé au Sénégal |
 | 1828 | Caillié à **Tombouctou** | Premier Européen revenu vivant |
 | 1830-1831 | Frères Lander | Le Niger se jette dans le golfe de Guinée |
 | 1850-1855 | Heinrich Barth | Le Sahel et Tombouctou |
@@ -46,7 +46,7 @@
 :::formule Qui est qui ?
 | Acteur | Rôle |
 | --- | --- |
-| **René Caillié** (France) | Rufisque → Tombouctou (1828), premier revenu vivant |
+| **René Caillié** (France) | Rio Nunez → Tombouctou (1828), premier revenu vivant |
 | **David Livingstone** (Écosse) | Missionnaire, Zambezi, chutes Victoria, lutte contre la traite |
 | **Henry Morton Stanley** (GB) | Retrouve Livingstone (1871), traverse l’Afrique, sert Léopold II |
 | **P. Savorgnan de Brazza** (France) | Ogooué, Brazzaville, Congo français |
@@ -70,5 +70,5 @@
 :::
 
 :::remarque Les missions au Sénégal
-Le Sénégal est le **point de départ** des explorations françaises vers le Soudan : Caillié en part (Rufisque, 1827), les missions militaires de 1898-1900 en partent aussi. Les missionnaires (Spiritans, protestants de la Bâle en Casamance) y créent les premières écoles de l’intérieur du pays.
+Le Sénégal est le **point de départ** des explorations françaises vers le Soudan : Caillié s’y prépare (Saint-Louis), les missions militaires de 1898-1900 en partent aussi. Les missionnaires (Spiritans, protestants de la Bâle en Casamance) y créent les premières écoles de l’intérieur du pays.
 :::

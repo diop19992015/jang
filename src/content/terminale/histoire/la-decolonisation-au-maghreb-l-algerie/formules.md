@@ -55,7 +55,7 @@
 | --- | --- |
 | **Ferhat Abbas** | Manifeste de 1943, UDMA (1946), légaliste puis rallié au FLN |
 | **Messali Hadj** | Chef du MTLD (1946), pionnier du nationalisme, exclu du FLN en 1953 |
-| **Ahmed Ben Bella** | Membre du « groupe des six » fondateur du FLN, premier président de l’Algérie (1963) |
+| **Ahmed Ben Bella** | Un des « neuf chefs historiques » du FLN (il ne fait pas partie du « groupe des six » de l’intérieur), premier président de l’Algérie (1963) |
 | **Larbi Ben M'hidi** | Chef militaire du FLN, arrêté et mort en détention (1957) |
 | **Krim Belkacem** | Chef du FLN, négociateur des accords d’Évian |
 | **Charles de Gaulle** | Président de la Ve République (1958-1969), autodétermination, accords d’Évian |

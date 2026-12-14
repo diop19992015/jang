@@ -4,7 +4,7 @@ difficulte: 1
 type: entrainement
 indices:
   - Formule → cation + OH⁻ × indice ; vérifie la neutralité des charges.
-  - Solution basique : [OH⁻] > [H3O⁺] ; tournesol vert puis jaune.
+  - Solution basique : [OH⁻] > [H3O⁺] ; tournesol bleu.
   - Précipité : ion métallique + OH⁻ → M(OH)n(s) avec la couleur : Cu bleu, Fe(III) brun, Al/Zn blanc.
 ---
 
@@ -86,7 +86,7 @@ Chaque fois, les charges s’équilibrent : $+1/-1$, $+2/2\times(-1)$, $+3/3\tim
 
 **8. Tournesol en milieu basique.**
 
-Le bleu de tournesol passe du **bleu au vert, puis au jaune** : ce virage signale un excès d’ions $\mathrm{OH^-}$. (Il deviendrait **rouge** en milieu acide.)
+Le tournesol prend une teinte **bleue** : cette couleur signale un excès d’ions $\mathrm{OH^-}$. (Il deviendrait **rouge** en milieu acide.)
 
 **9. Précipitation.**
 

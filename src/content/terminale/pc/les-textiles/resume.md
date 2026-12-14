@@ -19,7 +19,7 @@ source: https://samacours.com/programmes/terminale/sciences
 | Famille | Exemples | Composé principal |
 | --- | --- | --- |
 | Naturelle végétale | coton, lin, jute | cellulose ($\mathrm{C_6H_{10}O_5}$) |
-| Naturelle animale | laine, soie | protéine (kératine, soie) |
+| Naturelle animale | laine, soie | protéines (kératine de la laine, fibroïne de la soie) |
 | Artificielle | rayonne, acétate | cellulose transformée |
 | Synthétique | nylon, polyester, acrylique | polyamide, polyester, polyacrylonitrile |
 :::

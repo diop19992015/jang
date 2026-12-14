@@ -46,3 +46,135 @@ Pour la réaction $\mathrm{N_2 + 3\,H_2 \rightarrow 2\,NH_3}$, quelle affirmatio
 - [ ] Les coefficients n’ont de sens qu’avec des volumes de gaz
 
 > Les coefficients donnent des rapports de **moles**, pas de masses : $1:3:2$ en moles. L’option « $1\ \mathrm{g}$ avec $3\ \mathrm{g}$ » confond masse et mole ; « $3\ \mathrm{mol}$ de $\mathrm{N_2}$ » inverse le rapport ; et les coefficients s’appliquent aussi aux espèces non gazeuses.
+
+## Question
+
+Qu'est-ce qu'un réactif ?
+
+- [x] Une espèce chimique consommée au cours de la réaction.
+- [ ] Une espèce chimique formée au cours de la réaction.
+- [ ] Un appareil de mesure.
+- [ ] Une espèce qui ne participe pas à la réaction.
+
+> Les réactifs sont écrits à gauche de la flèche, les produits à droite.
+
+## Question
+
+Lequel de ces signes indique une transformation chimique ?
+
+- [ ] La fonte de la glace
+- [ ] La dissolution du sucre
+- [x] L'apparition d'un gaz qui trouble l'eau de chaux
+- [ ] L'évaporation de l'eau
+
+> Une nouvelle espèce ($\mathrm{CO_2}$) apparaît : c'est une transformation chimique.
+
+## Question
+
+Que doit-on conserver quand on équilibre une équation chimique ?
+
+- [ ] Le nombre de molécules
+- [x] Le nombre d'atomes de chaque élément et les charges
+- [ ] Le volume des gaz
+- [ ] La couleur des espèces
+
+> Les atomes se réorganisent mais ne disparaissent pas.
+
+## Question
+
+Comment équilibre-t-on une équation ?
+
+- [ ] En modifiant les indices des formules.
+- [x] En ajustant uniquement les coefficients placés devant les formules.
+- [ ] En ajoutant de nouvelles espèces.
+- [ ] En supprimant des atomes.
+
+> Modifier un indice changerait l'espèce chimique elle-même.
+
+## Question
+
+Quelle est l'équation équilibrée de la formation de l'eau ?
+
+- [ ] $\mathrm{H_2 + O_2 \rightarrow H_2O}$
+- [x] $\mathrm{2\,H_2 + O_2 \rightarrow 2\,H_2O}$
+- [ ] $\mathrm{H_2 + O \rightarrow H_2O_2}$
+- [ ] $\mathrm{2\,H + O_2 \rightarrow H_2O}$
+
+> $4$ atomes H et $2$ atomes O de chaque côté.
+
+## Question
+
+Équilibrez : $\mathrm{\dots\,Fe + \dots\,O_2 \rightarrow \dots\,Fe_2O_3}$.
+
+- [ ] $\mathrm{2\,Fe + 3\,O_2 \rightarrow Fe_2O_3}$
+- [x] $\mathrm{4\,Fe + 3\,O_2 \rightarrow 2\,Fe_2O_3}$
+- [ ] $\mathrm{2\,Fe + O_2 \rightarrow Fe_2O_3}$
+- [ ] $\mathrm{3\,Fe + 2\,O_2 \rightarrow Fe_2O_3}$
+
+> $4$ atomes Fe et $6$ atomes O de chaque côté.
+
+## Question
+
+Équilibrez la combustion du carbone : $\mathrm{C + O_2 \rightarrow \dots}$
+
+- [x] $\mathrm{C + O_2 \rightarrow CO_2}$
+- [ ] $\mathrm{C + O_2 \rightarrow 2\,CO_2}$
+- [ ] $\mathrm{2\,C + O_2 \rightarrow CO_2}$
+- [ ] $\mathrm{C + 2\,O_2 \rightarrow CO_2}$
+
+> Combustion complète : $1$ C et $2$ O de chaque côté.
+
+## Question
+
+Que dit la loi de Lavoisier ?
+
+- [ ] Rien ne se perd, tout se crée.
+- [x] Au cours d'une réaction chimique, la masse totale se conserve.
+- [ ] Le volume des gaz se conserve toujours.
+- [ ] Le nombre de molécules se conserve.
+
+> « Rien ne se perd, rien ne se crée, tout se transforme. »
+
+## Question
+
+Dans $\mathrm{2\,H_2 + O_2 \rightarrow 2\,H_2O}$, combien de moles de dioxygène réagissent avec $4\ \mathrm{mol}$ de dihydrogène ?
+
+- [ ] $1\ \mathrm{mol}$
+- [x] $2\ \mathrm{mol}$
+- [ ] $4\ \mathrm{mol}$
+- [ ] $8\ \mathrm{mol}$
+
+> Rapport des coefficients : $\dfrac{n(\mathrm{H_2})}{2} = \dfrac{n(\mathrm{O_2})}{1}$.
+
+## Question
+
+Dans $\mathrm{N_2 + 3\,H_2 \rightarrow 2\,NH_3}$, quelle quantité d'ammoniac obtient-on avec $3\ \mathrm{mol}$ de diazote (dihydrogène en excès) ?
+
+- [ ] $3\ \mathrm{mol}$
+- [x] $6\ \mathrm{mol}$
+- [ ] $1{,}5\ \mathrm{mol}$
+- [ ] $9\ \mathrm{mol}$
+
+> $1\ \mathrm{mol}$ de $\mathrm{N_2}$ donne $2\ \mathrm{mol}$ de $\mathrm{NH_3}$.
+
+## Question
+
+On fait réagir $12\ \mathrm{g}$ de carbone avec $32\ \mathrm{g}$ de dioxygène : tout réagit. Quelle masse de $\mathrm{CO_2}$ obtient-on ?
+
+- [ ] $20\ \mathrm{g}$
+- [x] $44\ \mathrm{g}$
+- [ ] $32\ \mathrm{g}$
+- [ ] $384\ \mathrm{g}$
+
+> Conservation de la masse : $12 + 32 = 44\ \mathrm{g}$.
+
+## Question
+
+Qu'appelle-t-on le réactif limitant ?
+
+- [ ] Le réactif présent en plus grande quantité.
+- [x] Le réactif entièrement consommé, qui arrête la réaction.
+- [ ] Le produit formé en premier.
+- [ ] Un catalyseur.
+
+> Quand il est épuisé, la réaction s'arrête ; l'autre réactif est en excès.

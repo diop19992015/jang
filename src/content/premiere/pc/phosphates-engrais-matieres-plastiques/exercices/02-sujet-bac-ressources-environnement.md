@@ -12,7 +12,7 @@ indices:
 
 **Document 1 — La production phosphatée du Sénégal**
 
-Le Sénégal figure parmi les premiers producteurs mondiaux de phosphates. Les gisements de Taïba, Sossé et Linguère sont exploités à ciel ouvert. Le minerai, riche en apatite $\mathrm{Ca_5(PO_4)_3(F,Cl,OH)}$, est soit exporté brut, soit transformé en engrais phosphatés et en acide phosphorique utilisé dans l’industrie alimentaire (additif E338) et dans la fabrication d’engrais.
+Le Sénégal figure parmi les premiers producteurs mondiaux de phosphates. Les gisements de Taïba, Tobène et Lam-Lam (région de Thiès) sont exploités à ciel ouvert. Le minerai, riche en apatite $\mathrm{Ca_5(PO_4)_3(F,Cl,OH)}$, est soit exporté brut, soit transformé en engrais phosphatés et en acide phosphorique utilisé dans l’industrie alimentaire (additif E338) et dans la fabrication d’engrais.
 
 **Document 2 — Excès d’engrais et eaux côtières**
 
@@ -34,7 +34,7 @@ Chaque année, des milliers de tonnes de déchets plastiques sont produites dans
 
 **1. Le minerai phosphaté.**
 
-C’est l’**apatite**, de formule $\mathrm{Ca_5(PO_4)_3(F,Cl,OH)}$ ; elle se trouve dans les gisements de **Taïba, Sossé et Linguère** (bassin de Taïba–Louga). *(2 pts)*
+C’est l’**apatite**, de formule $\mathrm{Ca_5(PO_4)_3(F,Cl,OH)}$ ; elle se trouve dans les gisements de **Taïba, Tobène et Lam-Lam** (région de Thiès). *(2 pts)*
 
 **2. Le cycle géochimique.**
 

@@ -106,8 +106,8 @@ $$
 
 :::formule Le Sénégal et la tectonique
 1. **Ouverture de l’Atlantique** (Crétacé, ~130-100 Ma) : la rupture du Gondwana sépare l’Afrique de l’Amérique → une **marge passive** se forme le long des côtes sénégalaises.
-2. Les **sédiments** (grès du Cénomanien, phosphates du Campanien ~70 Ma) s’accumulent dans le nouveau **bassin sénégalo-mauritanien** — preuve que la dérive a créé le paysage géologique du Sénégal.
-3. Aujourd’hui : **aucune frontière active** sur le territoire → pas de volcan, séismes rares et faibles ; les chaînes sénégalaises les plus proches (Guinée, Fouta-Djalon) sont les témoins de ces anciennes dislocations.
+2. Les **sédiments** (grès du Cénomanien, puis phosphates de l’Éocène ~45 Ma) s’accumulent dans le nouveau **bassin sénégalo-mauritanien** — preuve que la dérive a créé le paysage géologique du Sénégal.
+3. Aujourd’hui : **aucune frontière active** sur le territoire → pas de volcan actif, séismes rares et faibles ; les chaînes sénégalaises les plus proches (Guinée, Fouta-Djalon) sont les témoins de ces anciennes dislocations.
 :::
 
 :::remarque Une conséquence souvent oubliée : l’isostasie
@@ -139,5 +139,5 @@ Les continents « flottent » sur l’asthénosphère selon le principe d’**Ar
 - **Tectonique des plaques (1963-1968)** : lithosphère fragmentée en ~15 plaques, moteur = **convection du manteau** ; preuve décisive = **anomalies magnétiques** des fonds marins.
 - **Trois frontières** : divergente (accrétion, effusif), convergente (subduction/collision, séismes profonds, explosif ou montagnes), transformante (glissement, séismes superficiels, pas de volcans).
 - **Conséquences** : séismes, volcans, chaînes de montagnes, bassins, ressources (phosphates, pétrole).
-- **Sénégal** : marge passive née de l’**ouverture de l’Atlantique** (Crétacé) → grès et phosphates du Crétacé ; aucune frontière active aujourd’hui.
+- **Sénégal** : marge passive née de l’**ouverture de l’Atlantique** (Crétacé) → sédiments du Crétacé puis phosphates de l’Éocène (~45 Ma) ; aucune frontière active aujourd’hui.
 - Au BAC : chaque affirmation = un **mécanisme + un exemple** ; toujours séparer les types de frontières et leurs conséquences.

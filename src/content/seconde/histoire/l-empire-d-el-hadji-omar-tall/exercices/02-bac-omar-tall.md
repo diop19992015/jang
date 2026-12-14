@@ -15,12 +15,12 @@ indices:
 
 **Document A.** « Omar, après avoir vu la maison du Prophète, revint par la mer ; à son retour, il enseignait la doctrine nouvelle et les jeunes gens de tout le pays accouraient auprès de lui. » (D’après une chronique de l’Afrique de l’Ouest, XIXe siècle.)
 
-**Document B.** Carte : l’Afrique de l’Ouest montrant le Fouta Toro (fleuve Sénégal), le fleuve Niger, Ségou, Djenné, Timbuktu et les axes du commerce transsaharien.
+**Document B.** Carte : l’Afrique de l’Ouest montrant le Fouta Toro (fleuve Sénégal), le fleuve Niger, Nioro, Ségou, Djenné, Hamdallahi et les axes du commerce avec le Sahara.
 
 **Partie A. Étude des documents** (8 points)
 1. Identifiez la nature du document A et sa valeur pour l’historien. (2 pts)
 2. Expliquez ce que signifie « il enseignait la doctrine nouvelle » et d’où vient l’autorité d’Omar Tall. (3 pts)
-3. D’après le document B, expliquez pourquoi la conquête de Ségou, Djenné et Timbuktu donne à l’empire ses ressources. (3 pts)
+3. D’après le document B, expliquez pourquoi la conquête de Ségou et du Macina (Djenné) donne à l’empire ses ressources. (3 pts)
 
 **Partie B. Connaissances** (6 points)
 4. Citez trois dates clés de la vie d’Omar Tall avec leur événement. (3 pts)
@@ -43,7 +43,7 @@ Le document A est une **source écrite** : une **chronique** rédigée au XIXe s
 
 **3. Les ressources de l’empire (3 pts).**
 
-Le document B montre que Ségou, Djenné et Timbuktu sont posées sur le **fleuve Niger** et sur les **axes du commerce transsaharien** (or, sel, tissus). En s’emparant de ces **villes marchandes**, Omar Tall contrôle les recettes du commerce entre le Sahara et la savane : les taxes, les marchés et les routes financent son armée et son administration. C’est pourquoi ces prises (notamment **Ségou en 1861**) sont décisives : elles transforment un mouvement religieux en **puissance économique et militaire**.
+Le document B montre que Ségou et Djenné sont situées dans la vallée du **Niger**, sur les **axes du commerce avec le Sahara** (or, sel, tissus). En s’emparant de ces **villes marchandes**, Omar Tall contrôle les recettes du commerce entre le Sahara et la savane : les taxes, les marchés et les routes financent son armée et son administration. C’est pourquoi ces prises (notamment **Ségou en 1861**) sont décisives : elles transforment un mouvement religieux en **puissance économique et militaire**.
 
 **4. Trois dates clés (3 pts).**
 
@@ -60,11 +60,11 @@ Le document B montre que Ségou, Djenné et Timbuktu sont posées sur le **fleuv
 
 **Problématique :** en quoi l’empire d’El Hadji Omar Tall illustre-t-il la poussée islamique en Afrique de l’Ouest ?
 
-**Plan.** I. **Une réforme religieuse** : né au Fouta Toro en 1797, formé aux écoles coraniques puis à **La Mecque**, Omar Tall revient avec l’autorité de la confrérie tidjane et le titre d’**El Hadji** : sa force est d’abord intellectuelle et spirituelle. II. **Un jihad devenu État** : en **1852**, il applique au Fouta Toro ce que la révolution Torodo de 1727 avait esquissé ; ses conquêtes (Ségou 1861, Djenné, Timbuktu) lui donnent les villes marchandes et les routes qui financent l’empire, unifié par la charia. III. **Un héritage durable** : mort en **1864**, il laisse des États toucouleurs et une confrérie tidjane qui structurent encore la région ; son modèle montre que l’islam est, au XIXe siècle, un **facteur de création d’États** en Afrique. **Conclusion :** ainsi, bien avant la poussée impérialiste, l’Afrique de l’Ouest se dote de grands États musulmans — le Fouta Toro en est le berceau.
+**Plan.** I. **Une réforme religieuse** : né au Fouta Toro en 1797, formé aux écoles coraniques puis à **La Mecque**, Omar Tall revient avec l’autorité de la confrérie tidjane et le titre d’**El Hadji** : sa force est d’abord intellectuelle et spirituelle. II. **Un jihad devenu État** : en **1852**, il étend au Soudan occidental le modèle d’État islamique que la révolution Torodo de 1776 avait installé au Fouta Toro ; ses conquêtes (Kaarta, Ségou 1861, Macina 1862) lui donnent les villes marchandes et les routes qui financent l’empire, unifié par la charia. III. **Un héritage durable** : mort en **1864**, il laisse des États toucouleurs et une confrérie tidjane qui structurent encore la région ; son modèle montre que l’islam est, au XIXe siècle, un **facteur de création d’États** en Afrique. **Conclusion :** ainsi, bien avant la poussée impérialiste, l’Afrique de l’Ouest se dote de grands États musulmans — le Fouta Toro en est le berceau.
 
 :::erreur Les erreurs qui coûtent des points
 1. Citer « El Hadji » sans expliquer le **pèlerinage à La Mecque**.
-2. Confondre **1727** (Torodo) et **1852** (jihad d’Omar Tall).
+2. Confondre **1776** (Torodo) et **1852** (jihad d’Omar Tall).
 3. Faire une dissertation **sans plan annoncé**.
 4. Oublier l’**économie** (commerce du fleuve) : le barème lui consacre 3 points.
 :::

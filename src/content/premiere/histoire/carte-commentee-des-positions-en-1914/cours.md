@@ -47,7 +47,7 @@ La **France** tient un empire d’un seul tenant, de l’**Algérie** au **Congo
 :::
 
 :::erreur Attention
-Ne confonds pas **AOF** (Afrique-Occidentale française : Sénégal, Mauritanie, Guinée, Côte d’Ivoire, Dahomey, Soudan, Haute-Volta, Niger) et **AEF** (Afrique-Équatoriale française : Gabon, Congo, Oubangui-Chari, Tchad). Une carte les distingue par deux couleurs différentes.
+Ne confonds pas **AOF** (Afrique-Occidentale française : Sénégal, Mauritanie, Guinée, Côte d’Ivoire, Dahomey, Haut-Sénégal-et-Niger, territoire militaire du Niger) et **AEF** (Afrique-Équatoriale française : Gabon, Congo, Oubangui-Chari, Tchad). Une carte les distingue par deux couleurs différentes.
 :::
 
 ## II. Expliquer : pourquoi ce basculement ?

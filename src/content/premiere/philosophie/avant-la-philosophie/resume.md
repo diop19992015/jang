@@ -21,7 +21,7 @@ objectifs:
 :::
 
 :::formule Ce qu’il faut savoir avant la philosophie
-- **Égypte** : *Enseignements* de Ptahhotep (IIIᵉ av. J.-C.) — mesure, parole vraie, justice.
+- **Égypte** : *Enseignements* de Ptahhotep (IIIᵉ millénaire av. J.-C.) — mesure, parole vraie, justice.
 - **Proche-Orient** : sagesse biblique (*Proverbes*, *Job* : le juste qui questionne).
 - **Grèce archaïque** : maximes de Delphes (« connais-toi toi-même »), Hésiode.
 - **Afrique orale** : proverbes (« la goutte d’eau creuse la pierre »), le conseil des anciens.

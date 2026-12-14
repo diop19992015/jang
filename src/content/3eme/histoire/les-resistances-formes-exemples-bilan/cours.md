@@ -50,8 +50,8 @@ Les résistances **classiques** (XIXe siècle) sont militaires et politiques : c
 | Dates | Résistant / révolte | Région | Issue |
 | --- | --- | --- | --- |
 | 1848-1864 | **Al Hadj Omar Tall** | Empire toucouleur (Ségou, Kaarta) | Il assiège Médine (1857) ; meurt en 1864 |
-| 1861-1886 | **Lat Dior** | Cayor et Djolof (Sénégal) | Tué en 1886 à Ngayo-Joor |
-| 1860-1871 | **Maba Diakhou Bâ** | Casamance, Baol (Sénégal) | Battu à Fass (1869), tué en 1871 |
+| 1861-1886 | **Lat Dior** | Cayor (Sénégal) | Tué le 27 octobre 1886 à Dékhelé |
+| 1861-1867 | **Maba Diakhou Bâ** | Rip et Saloum (Sénégal) | Tué le 18 juillet 1867 à Somb |
 | 1882-1898 | **Samory Touré** | Empire wassoulou (Guinée, Mali) | Capturé en 1898, mort en déportation en 1900 |
 | 1890-1894 | **Béhanzin** | Dahomey (actuel Bénin) | Déporté à la Martinique en 1894 |
 | 1898-1900 | Révolte de **Rabah** | Bornou (Tchad) | Battu en 1900 |
@@ -71,19 +71,19 @@ Le Sénégal est un des meilleurs exemples du programme : quatre grandes figures
 | Figure | Période | Ce qu’elle a fait | Issue |
 | --- | --- | --- | --- |
 | **Al Hadj Omar Tall** | 1848-1864 | Guerre sainte toucouleur ; siège de Médine (1857) | Mort en 1864 à Bandiagara |
-| **Maba Diakhou Bâ** | 1860-1871 | État religieux (imamat) en Casamance et au Baol ; guerre sainte | Battu à **Fass (1869)** ; tué le 18 juillet 1871 à **Sérikounda** |
-| **Lat Dior** | 1861-1886 | Damel du Cayor : refuse le protectorat, alliance avec Maba, **levée de 1884** | Tué en **1886 à Ngayo-Joor** en défendant le Cayor |
+| **Maba Diakhou Bâ** | 1861-1867 | État religieux (imamat) dans le Rip et le Saloum ; guerre sainte | Tué le **18 juillet 1867 à Somb** (bataille de Fandane-Thiouthioune) face au roi du Sine |
+| **Lat Dior** | 1861-1886 | Damel du Cayor : refuse le protectorat, alliance avec Maba, **refus du chemin de fer** | Tué le **27 octobre 1886 à Dékhelé** en défendant le Cayor |
 | **Samory Touré** | 1882-1898 | Empire wassoulou : guerre contre les Français, alliances diplomatiques | Capturé en **septembre 1898**, déporté, mort en 1900 |
 :::
 
-### La levée de 1884 et la fin de Lat Dior
+### Le chemin de fer et la fin de Lat Dior
 
-En **1884**, alors que s’ouvre le congrès de Berlin, **Lat Dior** lance un appel aux armes : c’est la **levée de 1884**. Il rassemble des guerriers du Cayor, du Djolof et des Sérères et reprend la lutte ouverte contre l’avancée française. Les Français, soutenus par les chefs qu’ils ont installés, lancent en 1886 la construction du **chemin de fer Dakar–Saint-Louis** à travers le Cayor : Lat Dior attaque les chantiers et tombe au combat à **Ngayo-Joor en 1886**.
+En **1879**, **Lat Dior** accepte d’abord le projet de **chemin de fer Dakar–Saint-Louis**, puis il le refuse : il comprend que la voie ferrée livrera le Cayor aux Français. Ceux-ci le destituent en **1882** et inaugurent la ligne en **1885**. Lat Dior poursuit la lutte et tombe au combat à **Dékhelé, le 27 octobre 1886** ; le Cayor est ensuite soumis.
 
 :::piege Ne confonds pas les dates sénégalaises
-- Fass : **1869** (défaite de Maba Diakhou Bâ).
-- Levée de l’appel de Lat Dior : **1884**.
-- Mort de Lat Dior : **1886** (Ngayo-Joor).
+- Mort de Maba Diakhou Bâ : **1867** (Somb).
+- Chemin de fer Dakar–Saint-Louis : **1885**.
+- Mort de Lat Dior : **1886** (Dékhelé).
 - Capture de Samory : **1898**.
 Une inversion de dates fait perdre toute la question.
 :::
@@ -119,7 +119,7 @@ Même vaincues, les résistances montrent que la colonisation n’a jamais été
 
 :::erreur Les erreurs qui coûtent des points
 1. Citer des noms sans dates ni lieux : « Samory a résisté » ne suffit pas, écris **empire wassoulou, 1882-1898**.
-2. Confondre les figures : **Maba Diakhou Bâ** est un marabout (Casamance/Baol), **Lat Dior** est le damel du Cayor, **Samory** dirige l’empire wassoulou.
+2. Confondre les figures : **Maba Diakhou Bâ** est un marabout (Rip, Saloum), **Lat Dior** est le damel du Cayor, **Samory** dirige l’empire wassoulou.
 3. Écrire que les Africains n’ont pas résisté : les exemples prouvent le contraire.
 4. Faire un bilan à sens unique : toujours montrer **échecs militaires ET acquis politiques**.
 :::
@@ -128,5 +128,5 @@ Même vaincues, les résistances montrent que la colonisation n’a jamais été
 
 - Résister, c’est **combattre, négocier, refuser, préserver** : quatre formes (militaire, diplomatique, religieuse, économique et culturelle).
 - En Afrique : Al Hadj Omar, Béhanzin, Rabah, révolte Maji Maji, résistance des Héréros.
-- Au Sénégal : **Al Hadj Omar (Médine, 1857)**, **Maba Diakhou Bâ (Fass, 1869 ; tué en 1871)**, **Lat Dior (levée de 1884 ; mort en 1886)**, **Samory Touré (capturé en 1898)**.
+- Au Sénégal : **Al Hadj Omar (Médine, 1857)**, **Maba Diakhou Bâ (tué à Somb en 1867)**, **Lat Dior (refus du chemin de fer ; mort à Dékhelé en 1886)**, **Samory Touré (capturé en 1898)**.
 - Bilan : échec militaire face à la désunion et à l’écart d’armes, mais **ralentissement de la conquête** et **mémoire fondatrice** pour la décolonisation.

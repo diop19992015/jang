@@ -57,11 +57,11 @@ Exemple : 4 600 ÷ 19 000 × 100 ≈ **24 %** pour l’Allemagne (ordre de grand
 :::formule Puissances globales comparées
 | Dimension | France | Allemagne |
 | --- | --- | --- |
-| Économique | 5e exportateur, 3e attractivité | 3e exportateur, 4e PIB mondial |
+| Économique | top 10 des exportateurs, 1re destination des investissements étrangers en Europe | 3e exportateur, 3e PIB mondial |
 | Politique | veto permanent ONU, membre du G7/G20 | G7/G20, voix allemande dans l’UE |
 | Militaire | nucléaire, interventions (Sahel), 1re armée d’Europe | puissance civile, investissements croissants |
 | Culturelle | francophonie, tourisme, gastronomie | Goethe-Institut, sciences, édition |
-| Développement | 1er % du RNB | plus gros montant d’aide européenne |
+| Développement | parmi les 5 premiers donateurs mondiaux | 2e donateur mondial, 1er en Europe |
 :::
 
 :::formule Méthode de l’étude économique alternée

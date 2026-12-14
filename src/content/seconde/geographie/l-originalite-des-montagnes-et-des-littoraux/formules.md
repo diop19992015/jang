@@ -84,4 +84,4 @@ $$
 - Activités : terrasses, **élevage**, hydroélectricité, tourisme ; risques : **avalanches**, érosion.
 - Littoral : plages, **falaises**, estuaires, **mangroves** ; pêche, tourisme, ports.
 - Menaces : **érosion côtière**, envasement, destruction des mangroves ; réponses : digues, protection, **CEDEAO**.
-- Sénégal : **Fouta** (montagne d’élevage) et côte de Dakar à **Casamance** (tourisme, pêche, mangrove).
+- Sénégal et voisins : **Fouta-Djalon** guinéen (montagne d’élevage) et côte sénégalaise de Dakar à la **Casamance** (tourisme, pêche, mangrove).

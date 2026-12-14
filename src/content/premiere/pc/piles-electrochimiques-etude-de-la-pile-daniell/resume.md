@@ -32,8 +32,8 @@ $$
 
 | Demi-pile | Électrode | Demi-équation |
 | --- | --- | --- |
-| Zinc | anode $−$ | $\mathrm{Zn \rightarrow Zn^{2+} + 2\\ e^-}$ |
-| Cuivre | cathode $+$ | $\mathrm{Cu^{2+} + 2\\ e^- \rightarrow Cu}$ |
+| Zinc | anode $−$ | $\mathrm{Zn \rightarrow Zn^{2+} + 2\ e^-}$ |
+| Cuivre | cathode $+$ | $\mathrm{Cu^{2+} + 2\ e^- \rightarrow Cu}$ |
 :::
 
 :::formule Rôle du pont salin

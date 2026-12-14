@@ -2,14 +2,13 @@
 
 | Date | Événement |
 | --- | --- |
-| 1857 | *Les Fleurs du mal* — Baudelaire, précurseur |
-| 1852 | *Émaux et perles* — Gautier |
+| 1852 | *Émaux et camées* — Gautier |
 | 1852 | *Poèmes antiques* — Leconte de Lisle |
-| 1866 | 1ʳᵉ *Parnasse contemporain* |
+| 1857 | *Les Fleurs du mal* — Baudelaire, précurseur |
+| 1866 | 1ᵉʳ *Parnasse contemporain* |
 | 1871 | 2ᵉ *Parnasse contemporain* |
-| 1873 | *Idylles héroïques* — Heredia |
 | 1876 | 3ᵉ *Parnasse contemporain* |
-| 1889 | *Les Trophées* — Heredia |
+| 1893 | *Les Trophées* — Heredia |
 
 :::formule Le mouvement en une phrase
 Après l’émotion romantique, le Parnasse impose la **forme parfaite** et l’**objet** : la poésie devient un métier d’orfèvre, entre 1866 et 1885.
@@ -34,9 +33,9 @@ Gautier, préface de *Mademoiselle de Maupin* (1835) : « L’art n’a pas d’
 
 | Auteur | Dates | Œuvres | Traits | Exemple |
 | --- | --- | --- | --- | --- |
-| Théophile Gautier | 1811-1872 | *Émaux et perles* (1852) | beauté plastique, couleurs, précision | descriptions d’œuvres d’art |
+| Théophile Gautier | 1811-1872 | *Émaux et camées* (1852) | beauté plastique, couleurs, précision | descriptions d’œuvres d’art |
 | Leconte de Lisle | 1818-1894 | *Poèmes antiques* (1852), *Poèmes barbares* (1862) | antiquité, exotisme, spleen | *Le Soir*, *Surya* |
-| José-Maria de Heredia | 1842-1905 | *Les Trophées* (1889) | sonnets archéologiques, éclat | tableaux de bataille et de temples |
+| José-Maria de Heredia | 1842-1905 | *Les Trophées* (1893) | sonnets archéologiques, éclat | tableaux de bataille et de temples |
 
 ## Repères de lecture : le sonnet parnassien
 

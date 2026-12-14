@@ -37,7 +37,7 @@ La **pression démographique** augmente la demande en terres : chaque paysan doi
 
 **3. Formes d’entraide.**
 
-La **talité** (travail collectif contre le repas offert par le propriétaire) et le **gagnage** (service rendu aujourd’hui, rendu demain). On les pratique notamment en **Casamance** (Kolda, Ziguinchor) et dans les régions de **Thiès** et **Kaolack**.
+Le **santaane** (en wolof : travail collectif à l’appel d’un paysan, qui offre le repas) et l’**entraide réciproque** (service rendu aujourd’hui, rendu demain). On les pratique dans tout le Sénégal rural, notamment dans le bassin arachidier (**Thiès**, **Diourbel**, **Kaolack**).
 
 **4. Deux arguments de faible productivité.**
 
@@ -45,5 +45,5 @@ La **talité** (travail collectif contre le repas offert par le propriétaire) e
 - L’outillage est réduit (**daba, faucille**) et les engrais organiques seulement : le travail humain ne permet pas d’exploiter de grandes superficies, ni de faire face aux aléas climatiques (pluies irrégulières).
 
 :::remarque Vérification
-Ta réponse est complète si elle associe les **quatre systèmes**, explique la **durée de jachère** par la démographie, et cite **talité/gagnage** avec une région sénégalaise.
+Ta réponse est complète si elle associe les **quatre systèmes**, explique la **durée de jachère** par la démographie, et cite **santaane / entraide réciproque** avec une région sénégalaise.
 :::

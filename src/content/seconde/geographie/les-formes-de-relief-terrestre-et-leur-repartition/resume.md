@@ -13,7 +13,7 @@ demo: false
 | Forme | Repère d’altitude | Exemple |
 | --- | --- | --- |
 | **Plaine** | < **200 m**, plate | vallée du fleuve, Niayes |
-| **Plateau** | 200-1 000 m, **table** | **Fouta Djallon**, Boundou |
+| **Plateau** | 200-1 000 m, **table** | **Fouta-Djalon** (Guinée) |
 | **Montagne** | > **1 000 m**, pentes | Himalaya, Fouta (1 538 m) |
 | **Dépression / cuvette** | en creux, parfois < 0 m | **Caspie** (−28 m) |
 :::
@@ -29,7 +29,7 @@ Hautes montagnes = **frontières de plaques** (ceinture alpine + Ring of Fire) �
 :::
 
 :::formule Le Sénégal en trois bandes
-**Nord** : plateaux sableux (élevage, mil) · **Centre** : plateaux et bassins (arachide) · **Sud** : plaines basses et marécages (riz, mangrove). Le **Fouta Djallon** (1 538 m) = château d’eau des fleuves Sénégal, Gambie, Casamance.
+**Nord** : plateaux sableux (élevage, mil) · **Centre** : plateaux et bassins (arachide) · **Sud** : plaines basses et marécages (riz, mangrove). Point culminant ≈ **600 m** (collines de Kédougou, au sud-est). Le **Fouta-Djalon** voisin (Guinée, 1 538 m) = château d’eau des fleuves Sénégal et Gambie.
 
 :::
 
@@ -39,7 +39,7 @@ Hautes montagnes = **frontières de plaques** (ceinture alpine + Ring of Fire) �
 2. **Nommer** les montagnes du programme avec leur point culminant.
 3. **Expliquer la répartition** : tectonique (frontières) vs anciens cratons.
 4. **Lire une carte d’altitude** : titre, légende, couleurs, relief dominant.
-5. **Situer le Sénégal** : Fouta (plateaux) vs Casamance (plaines).
+5. **Situer le Sénégal** : pays bas (≈ 600 m au plus, vers Kédougou) ; l’eau de ses fleuves vient du Fouta-Djalon guinéen.
 
 :::erreur Les erreurs qui coûtent des points
 1. Confondre **plateau** (table) et **montagne** (pointe, pentes).

@@ -67,7 +67,7 @@ objectifs:
 :::erreur Les erreurs qui coûtent des points
 1. Dire « métaphore » alors que *comme* est présent : c’est une **comparaison**.
 2. Donner la figure **sans son effet** (« effet : rendre l’idée plus forte, plus sensible ou plus émouvante »).
-3. Confondre **paronymes** (*compliment / complément*, mots différents) et **homonymes** (*un livre / un livre*, un seul mot, plusieurs sens).
+3. Confondre **paronymes** (*compliment / complément*, mots différents) et **homonymes** (*un livre / une livre* : même forme, sens différents).
 4. Affirmer « c’est du langage familier, donc c’est une faute » : le familier est un **niveau** adapté à la conversation, pas une faute.
 5. Oublier le **radical** quand on analyse un mot : *inattendu* → radical *attendu*, pas *attendre*.
 :::

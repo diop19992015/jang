@@ -244,7 +244,8 @@ export function OnboardingFlow({
               <span
                 className={cn(
                   "flex h-6 w-6 items-center justify-center rounded-full border text-[0.66rem] font-semibold transition-colors",
-                  index < etapeAffichee && "border-emerald-400/40 bg-emerald-400/15 text-emerald-300",
+                  index < etapeAffichee &&
+                  "border-[var(--ia-menthe)] bg-[var(--ia-menthe-soft)] text-[var(--ia-menthe-fort)]",
                   index === etapeAffichee && "border-[var(--border-accent)] bg-[var(--accent-soft)] text-[var(--accent)]",
                   index > etapeAffichee && "border-line text-ink-muted",
                 )}
@@ -301,7 +302,7 @@ export function OnboardingFlow({
           {step === 0 && (
             <div>
               <h2 className="flex items-center gap-2 font-display text-lg font-semibold text-ink">
-                <GraduationCap size={18} className="text-[var(--accent)]" aria-hidden="true" />
+                <GraduationCap size={18} className="text-[var(--ia-violet-fort)]" aria-hidden="true" />
                 {fr.commencer.niveau}
               </h2>
               <div className="mt-4 grid gap-2 sm:grid-cols-2">
@@ -319,7 +320,7 @@ export function OnboardingFlow({
                     className={cn(
                       "rounded-2xl border px-4 py-3 text-left transition-colors",
                       niveau === option.id && !option.disabled
-                        ? "border-[var(--border-accent)] bg-[var(--accent-soft)]"
+                        ? "border-[var(--ia-violet)] bg-[var(--ia-violet-soft)]"
                         : "border-line bg-[var(--surface)] hover:border-line-strong",
                       option.disabled && "cursor-not-allowed opacity-45",
                     )}
@@ -328,7 +329,7 @@ export function OnboardingFlow({
                       <span className="font-display text-[0.98rem] font-semibold text-ink">
                         {option.label}
                       </span>
-                      <span className="badge">{option.examen}</span>
+                      <span className="badge badge-examen">{option.examen}</span>
                     </span>
                     <span className="mt-0.5 block text-[0.74rem] text-ink-muted">
                       {option.detail}
@@ -362,7 +363,7 @@ export function OnboardingFlow({
           {step === 1 && aUneSerie && (
             <div>
               <h2 className="flex items-center gap-2 font-display text-lg font-semibold text-ink">
-                <Sparkles size={18} className="text-[var(--accent)]" aria-hidden="true" />
+                <Sparkles size={18} className="text-[var(--ia-jaune-fort)]" aria-hidden="true" />
                 {fr.commencer.serie}
               </h2>
               <p className="mt-1 text-[0.78rem] text-ink-muted">{fr.commencer.serieAide}</p>
@@ -381,7 +382,7 @@ export function OnboardingFlow({
                     className={cn(
                       "rounded-2xl border px-4 py-4 text-left transition-colors",
                       serie === option
-                        ? "border-[var(--border-accent)] bg-[var(--accent-soft)]"
+                        ? "border-[var(--ia-violet)] bg-[var(--ia-violet-soft)]"
                         : "border-line bg-[var(--surface)] hover:border-line-strong",
                     )}
                   >
@@ -418,13 +419,13 @@ export function OnboardingFlow({
           {dernier && (
             <div>
               <h2 className="flex items-center gap-2 font-display text-lg font-semibold text-ink">
-                <CalendarDays size={18} className="text-[var(--accent)]" aria-hidden="true" />
+                <CalendarDays size={18} className="text-[var(--ia-corail-fort)]" aria-hidden="true" />
                 {fr.commencer.examen}
               </h2>
               <p className="mt-1 text-[0.78rem] text-ink-muted">{fr.commencer.examenAide}</p>
 
               <div className="mt-4 grid gap-3 sm:grid-cols-2">
-                <div className="rounded-2xl border border-[var(--border-accent)] bg-[var(--accent-soft)] px-4 py-3">
+                <div className="rounded-2xl border border-[var(--ia-violet)] bg-[var(--ia-violet-soft)] px-4 py-3">
                   <p className="text-[0.62rem] uppercase tracking-[0.14em] text-ink-muted">
                     {fr.commencer.examenType}
                   </p>
@@ -471,7 +472,7 @@ export function OnboardingFlow({
                   <span className="text-ink-muted" aria-hidden="true">
                     ·
                   </span>
-                  <span className="inline-flex items-center gap-1 text-[var(--accent)]">
+                  <span className="inline-flex items-center gap-1 text-[var(--ia-corail-fort)]">
                     <Target size={12} aria-hidden="true" />
                     {examen ?? "—"}
                   </span>
@@ -486,7 +487,7 @@ export function OnboardingFlow({
           )}
 
           {error && (
-            <p className="mt-3 rounded-xl border border-amber-400/30 bg-amber-400/10 px-3 py-2 text-[0.74rem] text-amber-300">
+            <p className="mt-3 rounded-xl border border-[color-mix(in_srgb,var(--ia-jaune)_45%,transparent)] bg-[var(--ia-jaune-soft)] px-3 py-2 text-[0.74rem] text-[var(--ia-jaune-fort)]">
               {error}
             </p>
           )}
@@ -497,12 +498,12 @@ export function OnboardingFlow({
               {fr.actions.retour}
             </Button>
             {dernier ? (
-              <Button onClick={terminer} disabled={!ready}>
+              <Button onClick={terminer} disabled={!ready} className="btn-violet">
                 {profile ? fr.commencer.modifier : fr.commencer.creer}
                 <Check size={15} aria-hidden="true" />
               </Button>
             ) : (
-              <Button onClick={suivant}>
+              <Button onClick={suivant} className="btn-violet">
                 {fr.actions.suivant}
                 <ArrowRight size={15} aria-hidden="true" />
               </Button>

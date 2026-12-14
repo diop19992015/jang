@@ -42,7 +42,7 @@ Rédige trois phrases : ton opinion, une preuve tirée du livre, une nuance.
 
 **B. Le résumé en cinq lignes (modèle)**
 
-Le roman s’ouvre à Dakar, où Ramatoulaye passe le mirasse après la mort de son
+Le roman s’ouvre à Dakar, où Ramatoulaye vit son deuil de veuve après la mort de son
 mari Modou. Elle découvre que Modou avait pris une seconde épouse, Binetou, sans
 l’en informer. Pendant son deuil, elle écrit à son amie Aïssatou, elle-même
 divorcée après le remariage de Mawdo. Elle raconte son mariage, ses enfants et

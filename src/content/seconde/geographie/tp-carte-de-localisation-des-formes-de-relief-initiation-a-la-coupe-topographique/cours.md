@@ -28,12 +28,12 @@ Une **carte de localisation** consiste à reporter sur un fond de carte les form
 | **Légende** | plaine (vert), plateau (jaune), montagne (marron) |
 | **Échelle** | ex. 1/5 000 000 |
 | **Réseau** | équateur, parallèles, méridiens |
-| **Reliefs** | Fouta Djallon, Boundou, Niayes, Casamance |
+| **Reliefs** | collines de Kédougou, Boundou, Ferlo, Niayes, Casamance |
 | **Toile** | finition : hachures, couleur, lisibilité |
 :::
 
 :::methode Localiser un relief en cinq points
-1. **Lire** le nom exact et son orthographe (Fouta Djallon, deux l).
+1. **Lire** le nom exact et son orthographe (Niokolo-Koba, Casamance).
 2. **Repérer** ses coordonnées (12-17° N, 11-18° O pour le Sénégal).
 3. **Reporter** le point ou la zone sur le fond de carte.
 4. **Ombrer** ou colorier selon la légende (altitude).
@@ -44,7 +44,7 @@ Une **carte de localisation** consiste à reporter sur un fond de carte les form
 :::formule Les toponymes à ne pas se tromper
 | Mot | Orthographe correcte | Erreur fréquente |
 | --- | --- | --- |
-| Fouta **Djallon** | avec « D » et double « l » | « Djalon » |
+| Fouta-**Djalon** | « Dj » (« Djallon » est aussi admis) | « Fouta Jalon » |
 | **Niokolo-Koba** | tiret | « Niokolokoba » |
 | **Casamance** | avec « s » | « Casamance » sans s |
 | **Almadies** | pluriel | « Almadi » |
@@ -93,7 +93,7 @@ Une **coupe topographique** est un dessin en **coupe verticale** le long d’une
 :::
 
 :::exemple Une coupe type : du littoral au Fouta
-Au départ : **plaine** littorale (< 50 m) → puis **plateau** qui monte par paliers (200-500 m) → **reliefs** du Fouta jusqu’à **1 538 m** → redescendre vers la vallée du fleuve. La courbe traduit les **lignes de niveau** de la carte : là où elles sont serrées, la pente est raide ; là où elles sont espacées, le terrain est doux.
+Au départ : **plaine** littorale (< 50 m) → puis **bas plateaux** qui montent doucement (50-200 m) → **collines** de Kédougou (≈ 600 m) → au-delà de la frontière, le **Fouta-Djalon** guinéen jusqu’à **1 538 m**. La courbe traduit les **lignes de niveau** de la carte : là où elles sont serrées, la pente est raide ; là où elles sont espacées, le terrain est doux.
 
 :::
 
@@ -107,7 +107,7 @@ Sur une coupe, l’axe vertical est souvent **agrandi** (exagération) pour rend
 :::formule Ce qu’on peut cartographier au Sénégal
 | Forme | Localisation | Repère d’altitude |
 | --- | --- | --- |
-| **Plateaux** | Fouta Djallon, Boundou | 200 → **1 538 m** |
+| **Collines et bas plateaux** | Kédougou (sud-est), Boundou | < 200 m à ≈ **600 m** |
 | **Plaines** | vallée du fleuve, Niayes | < 200 m |
 | **Marécages / dépressions** | delta, Casamance | ≈ 0 m |
 | **Falaises** | presqu’île du Cap-Vert (Almadies) | 0-50 m |
@@ -157,5 +157,5 @@ Une coupe sans échelle ni unités n’est pas un document scientifique : le cor
 - Lignes de niveau **serrées** = pente **raide** ; **espacées** = pente **douce**.
 - Formes de profil : montagne, **plateau** (haut plat), plaine, dépression, gorge.
 - Mentionner l’**exagération verticale** de l’échelle.
-- Toponymes du Sénégal : **Fouta Djallon**, Niokolo-Koba, Casamance, Almadies, Ziguinchor.
-- Repères d’altitude : Fouta **1 538 m**, plaines < 200 m, Niayes < 50 m.
+- Toponymes : **Fouta-Djalon** (Guinée), Niokolo-Koba, Casamance, Almadies, Ziguinchor.
+- Repères d’altitude : Kédougou ≈ **600 m** (point culminant du Sénégal), Fouta-Djalon **1 538 m** (Guinée), plaines < 200 m, Niayes < 50 m.

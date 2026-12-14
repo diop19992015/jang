@@ -28,7 +28,7 @@ L’Amérique du Nord compte environ **580 millions d’habitants** (États-Unis
 :::formule La répartition en trois grands ensembles
 | Ensemble | Caractéristiques | Exemples |
 | --- | --- | --- |
-| **Très peuplés** | > 50 hab./km² | sud-est des États-Unis, Californie, Mexique central, bord des Grands Lacs |
+| **Très peuplés** | > 50 hab./km² | nord-est des États-Unis, Californie, Mexique central, bord des Grands Lacs |
 | **Peuplés** | 10 à 50 hab./km² | Grandes Plaines, sud du Canada, Texas |
 | **Faiblement peuplés** | < 10 hab./km² | nord du Canada, Alaska, déserts de l’Ouest, Sierra Madre |
 :::
@@ -63,8 +63,8 @@ Croissance de la part de la population vivant en ville et extension de la surfac
 | **Banlieue** | résidentiel autour de la ville, pavillons | ceinture des banlieues américaines |
 | **Métropole** | grande ville qui commande un vaste territoire | New York, Los Angeles, Mexico, Toronto |
 | **Ville-monde** | métropole tournée vers le monde (finance, décision) | New York (Wall Street), Toronto |
-| **Megalopole** | enchaînement de métropoles | BosWash (Boston-Washington), Texas Triangle, sud du Canada |
-| **Ville-née** | ville créée par une ressource ou une usine | Las Vegas, Houston, Witwatersrand |
+| **Mégalopole** | enchaînement de métropoles | BosWash (Boston-Washington), Texas Triangle, sud du Canada |
+| **Ville champignon** | ville créée par une ressource ou une usine | Las Vegas, Houston, Fort McMurray |
 :::
 
 :::exemple Les grandes métropoles
@@ -74,7 +74,7 @@ Croissance de la part de la population vivant en ville et extension de la surfac
 - **Toronto, Montréal** : pôles économiques du Canada anglophone et francophone.
 :::
 
-:::definition Megalopole
+:::definition Mégalopole
 Bandes urbaines continues où s’enchaînent plusieurs métropoles et leurs banlieues, formant un immense espace urbanisé.
 :::
 
@@ -128,7 +128,7 @@ Le Mexique connaît une **urbanisation rapide** qui dépasse la croissance des l
 
 ## Ce qu’il faut retenir
 
-- Les populations se concentrent dans les **zones tempérées, fertiles et littorales** : sud-est des États-Unis, vallée du Mississippi, bord des Grands Lacs, Mexique central ; le nord et les déserts restent vides.
+- Les populations se concentrent dans les **zones tempérées, fertiles et littorales** : nord-est des États-Unis, vallée du Mississippi, bord des Grands Lacs, Mexique central ; le nord et les déserts restent vides.
 - L’Amérique du Nord est un continent de **migrants** : sociétés métissées, multiculturelles, nées de vagues successives.
 - L’**urbanisation** y dépasse 80 % : villes-centres, banlieues, métropoles, villes-mondes (New York), **megalopoles** (BosWash).
 - Les grandes villes souffrent de **ségrégation socio-spatiale**, de pauvreté, de trafic et de pollution ; le Mexique souffre d’urbanisation rapide et de déficit de logements.

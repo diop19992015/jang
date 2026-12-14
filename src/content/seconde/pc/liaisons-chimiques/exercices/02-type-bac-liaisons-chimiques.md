@@ -72,7 +72,7 @@ La liaison ionique résulte d’un **transfert complet** d’électrons :
 
 **7. Deux propriétés liées au réseau.**
 
-- **Point de fusion élevé** ($\approx 978°\mathrm{C}$) : les ions du réseau cubique sont fortement liés ; il faut beaucoup d’énergie pour les séparer.
+- **Point de fusion élevé** ($\approx 801°\mathrm{C}$) : les ions du réseau cubique sont fortement liés ; il faut beaucoup d’énergie pour les séparer.
 - **Conductivité** : nulle à l’état solide (les ions sont **figés** dans le réseau), mais **bonne si le sel est fondu ou dissous dans l’eau** (les ions $\mathrm{Na^+}$ et $\mathrm{Cl^-}$ deviennent mobiles et transportent le courant).
 
 (Également valable : solide cristallin, soluble dans l’eau, formule empirique 1:1, réseau neutre.)

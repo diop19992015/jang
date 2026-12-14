@@ -62,7 +62,7 @@ Le double collège disparaît vraiment avec la **loi-cadre du 23 juin 1956**.
 | **SFIO** (socialistes français) puis **PSS / PSAS** | Lamine Guèye | Fonctionnaires, citadins (Dakar, Saint-Louis) | Évolution vers plus de droits dans le cadre français |
 | **UDS** (Union démocratique sénégalaise, 1946) | section sénégalaise du **RDA** | Instituteurs, syndicalistes | Autonomie puis indépendance |
 | **BDS** (Bloc démocratique sénégalais, 1948) | Senghor et Mamadou Dia | Paysans, campagnes, chefs religieux | Évolution progressive, puis fédération africaine |
-| **PAI** (Parti africain de l’indépendance, 1958) | Majhmout Diop | Intellectuels radicaux | Indépendance immédiate |
+| **PAI** (Parti africain de l’indépendance, 1957) | Majhmout Diop | Intellectuels radicaux | Indépendance immédiate |
 :::
 
 En **1948**, rupture : Senghor quitte la SFIO et fonde avec Mamadou Dia le **BDS**. Lamine Guèye garde les villes, Senghor conquiert les campagnes : cette stratégie rurale lui donnera la victoire aux élections de **1951**.
@@ -81,7 +81,7 @@ Au fil des fusions, la vie politique s’éclaircit :
 
 - **décembre 1956** : le BDS fusionne avec d’autres mouvements et devient le **BPS** (Bloc populaire sénégalais) ;
 - **avril 1958** : le BPS et le **PSAS** de Lamine Guèye se réunissent et créent l’**UPS (Union progressiste sénégalaise)** : la grande unité Senghor - Lamine Guèye est faite ;
-- **septembre 1958** : création du **PAI**, opposition marxiste qui réclame l’indépendance immédiate ;
+- **septembre 1957** : création du **PAI**, opposition marxiste qui réclame l’indépendance immédiate ;
 - **1958** : le référendum divise : l’UPS fait campagne pour le « oui », l’UGTAN et le PAI pour le « non ».
 
 :::remarque Un peu de syndicalisme

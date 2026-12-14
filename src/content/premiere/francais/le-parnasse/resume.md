@@ -27,9 +27,9 @@ Le **Parnasse** est le mouvement poétique des années **1860-1885**, réuni aut
 :::formule Les trois maîtres
 | Auteur | Œuvre | Ton |
 | --- | --- | --- |
-| **Gautier** | *Émaux et perles* (1852) | beauté plastique, précision du détail |
+| **Gautier** | *Émaux et camées* (1852) | beauté plastique, précision du détail |
 | **Leconte de Lisle** | *Poèmes antiques* (1852) | antiquité exotique, tableaux savants |
-| **Heredia** | *Les Trophées* (1889) | sonnets archéologiques, éclat |
+| **Heredia** | *Les Trophées* (1893) | sonnets archéologiques, éclat |
 :::
 
 :::formule La place dans l’histoire

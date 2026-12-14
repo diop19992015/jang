@@ -50,7 +50,7 @@ Un chromosome = 1 centromère ; après réplication, 1 chromosome = **2 chromati
 
 1. Repérer la phase du cycle : chromosomes invisibles = **interphase** ; chromatides séparées en deux groupes = **anaphase**.
 2. Compter les **centromères** (jamais les chromatides) pour donner le nombre de chromosomes.
-3. Écrire la formule : nombre → 2n ou n → sex chromosomes.
+3. Écrire la formule : nombre → 2n ou n → chromosomes sexuels.
 4. Expliquer une anomalie : non-disjonction → gamète n+1 → zygote 2n+1 → signes cliniques.
 5. Rappeler le bilan de la mitose : 2n → 2n (division de conservation), contre la méiose : 2n → n (division de réduction).
 

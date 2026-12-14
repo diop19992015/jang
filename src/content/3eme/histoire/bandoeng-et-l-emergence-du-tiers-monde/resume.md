@@ -43,7 +43,7 @@ Expression créée en **1952** par **Alfred Sauvy** : ensemble des pays d’Asie
 - Indépendances : Inde (1947), Ghana (1957), Guinée (1958), **1960 : année de l’Afrique** (dix-sept pays).
 - **1963** : création de l’OUA (Organisation de l’unité africaine).
 - Le Tiers-monde pèse à l’**ONU** et réclame développement et coopération.
-- **Sénégal** : Senghor à Bandoeng (1955), ONU (28 sept. 1960), OUA (1963), soutien aux mouvements de libération.
+- **Sénégal** : Senghor salue Bandoeng (1955), ONU (28 sept. 1960), OUA (1963), soutien aux mouvements de libération.
 :::
 
 ## Méthode express

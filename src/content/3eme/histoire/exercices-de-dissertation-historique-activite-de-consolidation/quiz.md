@@ -46,3 +46,135 @@ Quel connecteur introduit correctement une antithèse ?
 - [ ] Par exemple
 
 > « Toutefois », « néanmoins » et « en revanche » marquent l’opposition : ils sont donc réservés aux transitions de contre-argument. « En effet » explique (thèse), « de plus » ajoute, « par exemple » introduit une preuve.
+
+## Question
+
+Quelle est la première étape quand on découvre un sujet de dissertation ?
+
+- [ ] Rédiger directement la conclusion.
+- [x] Analyser le sujet : mots-clés, verbe d'ordre, limites de temps et d'espace.
+- [ ] Recopier la leçon.
+- [ ] Choisir un plan au hasard.
+
+> On ne peut pas répondre à une question qu'on n'a pas comprise : l'analyse du sujet vient toujours en premier.
+
+## Question
+
+Combien de parties comporte habituellement le développement d'une dissertation historique ?
+
+- [ ] Une seule
+- [ ] Cinq
+- [x] Trois (parfois deux)
+- [ ] Dix
+
+> Le plan classique comporte trois parties, chacune organisée autour d'une idée.
+
+## Question
+
+Que contient une bonne introduction ?
+
+- [x] Une amorce, le contexte, la problématique et l'annonce du plan.
+- [ ] Toutes les dates de la leçon.
+- [ ] La réponse détaillée et tous les arguments.
+- [ ] Une opinion personnelle.
+
+> L'introduction présente le sujet, pose la question et annonce le chemin suivi.
+
+## Question
+
+Que faut-il éviter dans la conclusion ?
+
+- [ ] Répondre clairement à la question.
+- [ ] Faire un bilan.
+- [x] Introduire un nouvel argument.
+- [ ] Proposer une ouverture.
+
+> La conclusion répond, fait le bilan et ouvre : elle n'apporte pas d'argument nouveau.
+
+## Question
+
+Que signifie être « hors sujet » ?
+
+- [ ] Écrire trop court.
+- [x] Ne pas répondre à la question posée, par exemple en racontant toute la leçon.
+- [ ] Faire des fautes d'orthographe.
+- [ ] Utiliser des dates.
+
+> Un devoir hors sujet perd l'essentiel des points, même s'il contient des connaissances exactes.
+
+## Question
+
+Un sujet porte sur « Les causes de la Première Guerre mondiale (1871-1914) ». Que faut-il éviter ?
+
+- [ ] Parler de la course aux armements.
+- [ ] Évoquer les alliances.
+- [ ] Citer l'attentat de Sarajevo.
+- [x] Raconter la bataille de Verdun (1916).
+
+> Verdun se situe après 1914 : c'est en dehors des limites chronologiques du sujet.
+
+## Question
+
+Que demande un sujet qui commence par « Montrez que… » ?
+
+- [ ] De comparer deux pays.
+- [ ] De raconter une biographie.
+- [x] De prouver une affirmation à l'aide d'arguments et d'exemples.
+- [ ] De donner son opinion personnelle.
+
+> « Montrez que » pose une thèse : le devoir doit la démontrer avec des faits datés.
+
+## Question
+
+À quoi sert une transition entre deux parties ?
+
+- [ ] À répéter l'introduction.
+- [x] À faire le bilan de la partie précédente et à annoncer la suivante.
+- [ ] À donner une date supplémentaire.
+- [ ] À remplacer la conclusion.
+
+> La transition relie les parties et montre la logique du raisonnement.
+
+## Question
+
+Comment se construit un paragraphe du développement ?
+
+- [x] Une idée, son explication, une preuve datée, puis une justification.
+- [ ] Une liste de dates sans phrase.
+- [ ] Une seule phrase très longue.
+- [ ] Une citation sans commentaire.
+
+> Idée → explication → preuve (fait daté, exemple) → lien avec le sujet : c'est le paragraphe argumenté.
+
+## Question
+
+Quelle formulation est à éviter dans une dissertation historique ?
+
+- [ ] « En 1885, la conférence de Berlin… »
+- [ ] « Ainsi, on peut affirmer que… »
+- [ ] « Cependant, il faut nuancer… »
+- [x] « Je pense personnellement que… »
+
+> La dissertation historique est un raisonnement appuyé sur des faits, pas l'expression d'une opinion personnelle.
+
+## Question
+
+Que faire pendant les dix dernières minutes de l'épreuve ?
+
+- [ ] Commencer une nouvelle partie.
+- [ ] Rendre la copie sans relire.
+- [x] Relire : dates, orthographe, annonce du plan et conclusion.
+- [ ] Recopier le sujet.
+
+> La relecture permet de corriger des erreurs qui coûtent des points faciles.
+
+## Question
+
+Que demande un sujet qui commence par « Quelles sont les conséquences… » ?
+
+- [ ] Les causes de l'événement.
+- [x] Les effets, les résultats de l'événement.
+- [ ] La biographie des acteurs.
+- [ ] Une comparaison avec un autre pays.
+
+> Le verbe d'ordre oriente le plan : les conséquences sont ce que l'événement a provoqué (politiques, économiques, sociales…).

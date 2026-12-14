@@ -35,7 +35,7 @@ $$
 \cos(\alpha - \beta) = \cos\alpha\cos\beta + \sin\alpha\sin\beta
 $$
 
-**Le signe de $\cos$ est l’inverse de celui de l’angle.**
+**Dans $\cos(\alpha \pm \beta)$, le signe du milieu est l’opposé de celui entre $\alpha$ et $\beta$.**
 
 :::
 

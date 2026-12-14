@@ -25,8 +25,8 @@ indices:
 | Croyance ou pratique | Exemple sénégalais |
 | --- | --- |
 | Religion de la terre et des rizières | ? |
-| Rite de délivrance contre la sorcellerie | ? |
-| Serpent totem | ? |
+| Rite de guérison qui apaise un esprit *rab* | ? |
+| Serpent associé aux esprits des ancêtres | ? |
 | Sociétés secrètes et masques | ? |
 
 **Partie C.** Classe les rites suivants dans l’ordre de la vie : mariage, initiation, naissance, funérailles. Puis explique en une phrase pourquoi l’initiation est le plus important des quatre pour la société.
@@ -45,10 +45,10 @@ indices:
 
 | Croyance ou pratique | Exemple sénégalais |
 | --- | --- |
-| Religion de la terre et des rizières | Les **Diola** du Casamance : esprits *nias*, rituel du *khomb*, bois sacrés |
-| Rite de délivrance contre la sorcellerie | Le **ndëpp** chez les **Wolof** (contre les *rabs*) |
-| Serpent totem | Le **Ndax-Jom** des **Sérères**, vénéré autour de Fatick |
-| Sociétés secrètes et masques | Les **Bambara** : N’ tomo, Komo, Dooma, Koré |
+| Religion de la terre et des rizières | Les **Diola** de Casamance : dieu Emitaï, autels *boekin*, bois sacrés |
+| Rite de guérison qui apaise un esprit *rab* | Le **ndëpp** chez les **Wolof** et les **Lébou** |
+| Serpent associé aux esprits des ancêtres | Les *pangool* des **Sérères** : le serpent qui les incarne ne doit pas être tué |
+| Sociétés secrètes et masques | Les **Bambara** : N’domo, Komo, Kono, Korè |
 
 **Partie C — l’ordre des rites**
 

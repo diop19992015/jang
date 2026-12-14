@@ -150,7 +150,7 @@ $$
 :::
 
 :::remarque Le Sénégal et le volcanisme
-Le Sénégal est une **marge passive** de l’Atlantique : **aucun volcan actif** sur le territoire, aucune subduction. On y observe pourtant les traces de l’énergie interne : **basaltes anciens** liés à l’ouverture de l’Atlantique (Crétacé), **sources thermales** (témoins du gradient géothermique) et des **sills** (intrusions basaltiques) dans les bassins. Les volcans actifs les plus proches sont les **Canaries** (point chaud) au nord-ouest.
+Le Sénégal est une **marge passive** de l’Atlantique : **aucun volcan actif** sur le territoire, aucune subduction. On y observe pourtant les traces de l’énergie interne : **roches volcaniques** de la presqu’île du Cap-Vert (basaltes de la fin du Tertiaire à Gorée et au Cap Manuel, volcan des **Mamelles** au Quaternaire, éteint depuis environ 600 000 ans), **sources thermales** (témoins du gradient géothermique) et des **sills** (intrusions basaltiques) dans les bassins. Les volcans actifs les plus proches sont ceux de l’archipel du **Cap-Vert** (le Fogo est entré en éruption en 2014-2015), à environ 600 km à l’ouest.
 :::
 
 :::piege Les pièges du volcanisme

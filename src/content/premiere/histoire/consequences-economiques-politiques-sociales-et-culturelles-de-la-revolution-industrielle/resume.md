@@ -28,7 +28,7 @@ demo: false
 
 :::formule Société
 - **Deux classes** : bourgeoisie industrielle / **prolétariat**.
-- **Urbanisation** : exode rural, faubourgs, insalubrité (Manchester × 15).
+- **Urbanisation** : exode rural, faubourgs, insalubrité (Manchester : ~22 000 hab. en 1773, ~300 000 en 1851).
 - **Travail** : 14 à 16 heures, femmes et enfants, accidents.
 - **Réponse ouvrière** : mutuelles, **syndicats**, **grèves**.
 :::

@@ -32,7 +32,15 @@ $$
 | Dérivation | $\mathcal{E} = \mathcal{E}_1 = \mathcal{E}_2$, capacité ajoutée |
 :::
 
-:::formule Puissances (loi de Pouillet)
+:::formule Loi de Pouillet
+$$
+I = \frac{\mathcal{E}}{R + r}
+$$
+
+Pour un générateur ($\mathcal{E}$, $r$) branché sur un conducteur ohmique $R$ : $U = \mathcal{E} - rI$ et $U = RI$, donc $RI = \mathcal{E} - rI$.
+:::
+
+:::formule Puissances
 $$
 P_{\text{récepteur}} = U \cdot I \qquad P_{\text{générateur}} = \mathcal{E} \cdot I
 $$
@@ -75,5 +83,6 @@ Ex. : $P = 1{,}1\ \mathrm{kW}$ pendant $2\ \mathrm{h} \Rightarrow W = 2{,}2\ \ma
 - **Court-circuit** : $U = 0$, $I = \mathcal{E}/r$.
 - **Générateur idéal** : $r = 0\ \Omega$.
 - **Puissance** $P$ : énergie par unité de temps, en watts ($\mathrm{W}$).
-- **Loi de Pouillet** : $P = UI$.
+- **Loi de Pouillet** : $I = \mathcal{E}/(R + r)$.
+- **Puissance reçue** : $P = UI$.
 - **Énergie** $W = Pt$ : en $\mathrm{J}$ ou $\mathrm{kWh}$.

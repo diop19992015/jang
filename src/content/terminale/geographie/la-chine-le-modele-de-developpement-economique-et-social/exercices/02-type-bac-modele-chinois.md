@@ -26,7 +26,7 @@ indices:
 
 **Document 3 — Carte et texte**
 
-Carte des projets chinois en Afrique : autoroutes, ports, chemins de fer, zones industrielles ; en note : « La Chine finance aussi des infrastructures au Sénégal : port en eau profonde de Nianing, chemin de fer Dakar-Bamako. » Texte : « Les critiques pointent le coût de la dette et la concurrence des entreprises chinoises pour les artisans locaux. »
+Carte des projets chinois en Afrique : autoroutes, ports, chemins de fer, zones industrielles ; en note : « La Chine finance aussi des infrastructures au Sénégal : autoroute Ila Touba, parc industriel de Diamniadio. » Texte : « Les critiques pointent le coût de la dette et la concurrence des entreprises chinoises pour les artisans locaux. »
 
 ---
 
@@ -75,7 +75,7 @@ Les infrastructures (ports, TGV, autoroutes, villes) réduisent les coûts de tr
 
 **7. Bénéfices et risques pour le Sénégal.**
 
-- Bénéfices : infrastructures modernes (port en eau profonde de Nianing, chemin de fer Dakar-Bamako), emplois, zones industrielles, diversification des partenaires au-delà de l’Europe.
+- Bénéfices : infrastructures modernes (autoroute Ila Touba, parc industriel de Diamniadio), emplois, zones industrielles, diversification des partenaires au-delà de l’Europe.
 - Risques : **endettement** du pays, **concurrence** des entreprises chinoises qui pèse sur les artisans locaux, qualité et conditions des emplois créés.
 
 **8. Synthèse (exemple).**

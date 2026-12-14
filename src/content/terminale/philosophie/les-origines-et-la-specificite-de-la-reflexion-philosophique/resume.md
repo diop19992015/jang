@@ -29,7 +29,7 @@ Réflexion **rationnelle, méthodique et universelle** sur les questions les plu
 :::formule Sens commun vs philosophie
 - **Sens commun** : opinion transmise, proverbes, contradictions, relativité culturelle.
 - **Philosophie** : questionnement, démonstration, universalité.
-- Bergson : « Le sens commun n’est pas commun. »
+- Voltaire : « Le sens commun n’est pas si commun. »
 :::
 
 :::formule La raison face aux trois autres discours

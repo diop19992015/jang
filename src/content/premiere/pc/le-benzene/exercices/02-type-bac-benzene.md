@@ -50,7 +50,7 @@ Le cycle est un **hexagone régulier plan** ; les six carbones et les six hydrog
 **4. Hydrogénation.**
 
 $$
-\mathrm{C_6H_6 + 3\\ H_2 \xrightarrow[\Delta]{Ni} C_6H_{12}}
+\mathrm{C_6H_6 + 3\ H_2 \xrightarrow[\Delta]{Ni} C_6H_{12}}
 $$
 
 Conditions : catalyseur **nickel** (Ni) et **chauffage** ($\Delta$) ; produit : **cyclohexane**.
@@ -66,7 +66,7 @@ Non : $\mathrm{C_6H_{12}}$ pour le cyclohexane contre $\mathrm{C_6H_6}$ pour le 
 **7. Nitration.**
 
 $$
-\mathrm{C_6H_6 + HNO_3 \xrightarrow{H_2SO_4\\ concentré} C_6H_5NO_2 +\\ H_2O}
+\mathrm{C_6H_6 + HNO_3 \xrightarrow{H_2SO_4\ concentré} C_6H_5NO_2 +\ H_2O}
 $$
 
 Catalyseur : acide sulfurique concentré ; sous-produit : **eau** ; produit organique : **nitrobenzène** ($\mathrm{-NO_2}$ remplace un H).

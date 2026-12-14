@@ -28,7 +28,7 @@ Ce qu’ils **n’expliquent pas** : sur quoi fonder une justice commune si tout
 :::formule Les maximes socratiques
 | Maxime | Sens | Usage au BAC |
 | --- | --- | --- |
-| « Je ne sais que je ne sais rien » | l’humilité comme point de départ | éducation, vérité, doute |
+| « Je sais que je ne sais rien » | l’humilité comme point de départ | éducation, vérité, doute |
 | « Connais-toi toi-même » | examiner sa pensée avant de juger | morale, devoir |
 | « Nul n’est méchant volontairement » | le mal vient de l’ignorance du bien | liberté, responsabilité, éducation |
 :::

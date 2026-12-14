@@ -33,7 +33,7 @@ objectifs:
 - **Lamine Guèye** : SFIO/PSS, loi du 7 mai 1946, électorat urbain.
 - **Léopold Sédar Senghor** : BDS (1948) → BPS (1956) → **UPS** (1958), premier président (1960).
 - **Mamadou Dia** : vice-président du conseil de gouvernement (1957), premier ministre (1960-1962).
-- **Majhmout Diop** : **PAI** (1958), indépendance immédiate.
+- **Majhmout Diop** : **PAI** (1957), indépendance immédiate.
 - **Sembène Ousmane** : écrivain, *Les Bouts de bois de Dieu* (grève des cheminots).
 :::
 

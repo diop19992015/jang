@@ -98,8 +98,8 @@ $$
 Quand un magma s’injecte dans les roches environnantes, sa **chaleur** « cuit » les roches voisines : elles se recristallisent dans un rayon de quelques centimètres à quelques kilomètres. On dit que le calcaire est « cuit » en **marbre** : c’est le cas des marbres issus du contact avec les granites.
 :::
 
-:::remarque Le métamorphisme régional et les chaînes panafricaines
-Dans les chaînes de montagnes, des kilomètres de sédiments sont **enfouis, plissés et comprimés** : la pression augmente avec la profondeur et la température aussi. C’est ainsi que les argiles deviennent des **schistes** et **gneiss** : les roches cristallines de l’est du Sénégal (chaîne panafricaine) sont le témoignage d’un **métamorphisme régional** ancien.
+:::remarque Le métamorphisme régional et les chaînes de montagnes
+Dans les chaînes de montagnes, des kilomètres de sédiments sont **enfouis, plissés et comprimés** : la pression augmente avec la profondeur et la température aussi. C’est ainsi que les argiles deviennent des **schistes** et **gneiss** : les roches cristallines du sud-est du Sénégal (socle de Kédougou et chaîne des Mauritanides) sont le témoignage d’un **métamorphisme régional** ancien.
 :::
 
 :::formule L’échelle d’intensité métamorphique

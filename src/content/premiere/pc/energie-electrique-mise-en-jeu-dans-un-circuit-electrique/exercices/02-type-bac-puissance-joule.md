@@ -1,9 +1,9 @@
 ---
-titre: Sujet type BAC — Puissance, loi de Pouillet et rendement
+titre: Sujet type BAC — Puissance, effet Joule et rendement
 difficulte: 3
 type: bac
 indices:
-  - Identifie d’abord quelles grandeurs sont données : U, I ou R → choisis la forme de Pouillet adaptée.
+  - Identifie d’abord quelles grandeurs sont données : U, I ou R → choisis la forme de la puissance adaptée.
   - Convertis toujours le temps en secondes pour les joules, ou reste en kWh avec kW et heures.
   - Pour le rendement : η = P_utile/P_fournie, et P_fournie = P_utile + P_pertes.
 ---
@@ -87,7 +87,7 @@ $$
 
 **7. Effet de la double intensité.**
 
-La loi de Pouillet est en $I^{2}$ : si $I$ est doublé, $P_J$ est **quadruplé** ($2^{2} = 4$) :
+La puissance Joule est en $I^{2}$ : si $I$ est doublé, $P_J$ est **quadruplé** ($2^{2} = 4$) :
 
 $$
 P_J' = R(2I)^{2} = 4RI^{2} = 4 \times 12 = 48\ \mathrm{W}
@@ -116,7 +116,7 @@ $$
 Dans un fil, l’effet Joule dissipe $P_J = RI^{2}$ : pour un courant $I$ donné, plus la résistance du fil est faible, moins il chauffe et moins d’énergie est perdue ($W = RI^{2}t$). C’est aussi ce qui évite les surchauffes (les fils fins ont une grande $R$ et chauffent dangereusement). D’où l’usage de cuivre de section adaptée dans les installations électriques.
 
 :::methode Ce que le correcteur attend
-- Les trois formes de Pouillet choisies selon les données ($P_L/U$, $U/R$, $RI^2$).
+- Les trois formes de la puissance choisies selon les données ($P_L/U$, $U/R$, $RI^2$).
 - Bilan de puissance vérifié chiffrément ($\sum P_{\text{reçues}} = P_{\text{gén}}$).
 - Temps converti en secondes pour les joules, en heures avec des kW pour les kWh.
 - La loi en $I^{2}$ explicitée pour justifier le quadruplement.

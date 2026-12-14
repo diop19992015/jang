@@ -39,7 +39,7 @@ $$
 - $V^{eq} = 25$ mL, $C_{A^-} = 0{,}05$ M ;
 - $K_b = 10^{-14}/(1{,}8 \times 10^{-5}) = 5{,}6 \times 10^{-10}$ ;
 - $[OH^-] = \sqrt{5{,}6 \times 10^{-10} \times 0{,}05} = 5{,}3 \times 10^{-6}$ mol·L$^{-1}$ ;
-- $pOH = 5{,}3$ → $pH = 8{,}7$ → indicateur : **phénolphtaléin**.
+- $pOH = 5{,}3$ → $pH = 8{,}7$ → indicateur : **phénolphtaléine**.
 :::
 
 ## Demi-équivalence et Henderson

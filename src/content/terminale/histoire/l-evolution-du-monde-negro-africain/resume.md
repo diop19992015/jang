@@ -22,10 +22,10 @@ objectifs:
 :::
 
 :::formule L’islam : diffusion et effets
-- **Diffusion** : par les **marchands** transsahariens (VIIe s. → XIXe s.), jamais par la conquête.
+- **Diffusion** : par les **marchands** transsahariens (VIIe s. → XIXe s.), surtout pacifiquement ; au XIXe s., des jihads (Ousmane dan Fodio, El Hadj Omar Tall) l’étendent aussi par les armes.
 - **Repères** : Qarawiyyin (859), Al-Azhar (970), Almoravides (XIe s.), université de **Sankore** (Tombouctou).
 - **Effets** : écriture **arabe**, écoles et universités, droit **charia**, confréries, légitimation des rois.
-- **Sénégal** : tijanisme (Ibrahim Niasse), **mouridisme** (Cheikh Ahmadou Bamba, 1853-1927), khadrisme, layènes → tolérance religieuse.
+- **Sénégal** : tijanisme (Ibrahim Niasse), **mouridisme** (Cheikh Ahmadou Bamba, 1853-1927), qadiriyya, layènes → tolérance religieuse.
 :::
 
 :::formule Le christianisme : trois phases
@@ -33,7 +33,7 @@ objectifs:
 | --- | --- | --- |
 | Éthiopie ancienne | IVe s. (Aksum) | Une Église africaine autonome |
 | Période portugaise | XVe - XVIe s. | Mission, églises (Kongo, 1491), mais aussi traite |
-| Missionnats modernes | XIXe - XXe s. | Écoles, hôpitaux, Églises africaines (kimbanguisme, 1921) |
+| Missions modernes | XIXe - XXe s. | Écoles, hôpitaux, Églises africaines (kimbanguisme, 1921) |
 :::
 
 :::formule La décolonisation en dates
@@ -41,7 +41,7 @@ objectifs:
 | --- | --- |
 | 1957 | **Ghana** de Nkrumah : première indépendance |
 | 1958 | Guinée de **Sékou Touré** |
-| **4 juin 1960** | **Sénégal** (Senghor) ; 1960 = « année de l’Afrique » (17 indépendances) |
+| **4 avril 1960** | **Sénégal** (Senghor) ; 1960 = « année de l’Afrique » (17 indépendances) |
 | 22 sept. 1960 | **Mali** (Modibo Keïta) |
 | 1963 | **OUA** (Addis-Abeba) : unité et solidarité africaines |
 :::

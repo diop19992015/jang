@@ -14,10 +14,10 @@ objectifs:
 
 :::formule Le Brésil en chiffres
 - Superficie : environ **8,5 millions de km²** (5e mondial).
-- Population : environ **215 millions** (7e), **87 % urbains**.
+- Population : environ **212 millions** (7e), **87 % urbains**.
 - PIB : environ **2 200 milliards $** (10e mondial).
 - PIB/habitant : environ **10 000 $** (revenu intermédiaire).
-- Régions : Amazonie (forêt), bouclil brésilien (plateaux), littoral (villes), Nordeste semi-aride.
+- Régions : Amazonie (forêt), bouclier brésilien (plateaux), littoral (villes), Nordeste semi-aride.
 :::
 
 :::formule Les facteurs d’émergence
@@ -26,16 +26,16 @@ objectifs:
 | Ressources naturelles | minerai de Carajás, pétrole de Santos, forêt amazonienne, eau |
 | Agriculture mondiale | 1er exportateur de soja, sucre, café, poulet (Cerrado) |
 | Élevage | 1er cheptel bovin du monde |
-| Main-d’œuvre et marché | 215 millions d’habitants, classes moyennes |
+| Main-d’œuvre et marché | 212 millions d’habitants, classes moyennes |
 | Industrie | Embraer (3e aéronautique), automobile, agroalimentaire |
-| Énergie | quasi 100 % renouvelable (Itaipu, biomasse) |
+| Énergie | électricité renouvelable à près de 90 % (Itaipu, biomasse) |
 | Recherche | Embrapa qui a transformé le Cerrado |
 :::
 
 :::formule Les progrès du développement
 - **25 millions** de personnes sorties de la pauvreté (2003-2012).
 - Plus de **50 %** de la population dans les classes moyennes.
-- **Bolsa Família** : transferts sociaux conditionnés à la scolarisation et à la santé (copié dans plus de 60 pays).
+- **Bolsa Família** : transferts sociaux conditionnés à la scolarisation et à la santé (un modèle imité par de nombreux pays).
 - Universités publiques gratuites, quasi-scolarisation du primaire.
 :::
 
@@ -43,7 +43,7 @@ objectifs:
 | Problème | Exemple |
 | --- | --- |
 | Inégalités | parmi les plus fortes du monde (Gini) |
-| Pauvreté et favelas | plus de 11 millions d’habitants en favelas |
+| Pauvreté et favelas | plus de 16 millions d’habitants en favelas |
 | Violence | taux d’homicides parmi les plus élevés |
 | Environnement | déforestation de l’Amazonie |
 | Dépendance | cours du soja, du minerai et du pétrole |

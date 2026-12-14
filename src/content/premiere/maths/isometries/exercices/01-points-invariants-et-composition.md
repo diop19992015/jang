@@ -28,11 +28,11 @@ $$
 
 **2.** La symétrie orthogonale d’axe $(\Delta)$ a pour points invariants **tous les points de $(\Delta)$**, c’est-à-dire tous les points de coordonnées $(x\,;\,0)$.
 
-Pour $A(2\,;\,1)$, le projeté orthogonal sur $(\Delta)$ est $H(2\,;\,0)$ ; comme $\overline{AH} = \overline{HA'}$, on obtient
+Pour $A(2\,;\,1)$, le projeté orthogonal sur $(\Delta)$ est $H(2\,;\,0)$ ; comme $AH = HA'$, on obtient
 $$
 S(A) = \boxed{(2\,;\,-1)}.
 $$
-Vérification : $S$ conserve les distances, $\overline{OA} = \sqrt{5} = \overline{OS(A)}$ ✓.
+Vérification : $S$ conserve les distances, $OA = \sqrt{5} = OS(A)$ ✓.
 
 **3.** La rotation de centre $O$ a pour unique point invariant **le centre $O$ lui-même** (tout point distinct de $O$ est déplacé).
 
@@ -40,9 +40,9 @@ La rotation directe de $90°$ envoie $(x\,;\,y)$ sur $(-y\,;\,x)$, donc
 $$
 R(A) = \boxed{(-1\,;\,2)}.
 $$
-Vérification : $\overline{OA} = \sqrt{2^2 + 1^2} = \sqrt{5}$ et $\overline{OR(A)} = \sqrt{(-1)^2 + 2^2} = \sqrt{5}$ : la distance est conservée ✓.
+Vérification : $OA = \sqrt{2^2 + 1^2} = \sqrt{5}$ et $OR(A) = \sqrt{(-1)^2 + 2^2} = \sqrt{5}$ : la distance est conservée ✓.
 
-**4.** $S \circ T$ est la composée d’une transformation **directe** (translation) et d’une transformation **indirecte** (symétrie) : le résultat est donc **indirect**, c’est-à-dire une **symétrie orthogonale**. Plus précisément, composer une translation avec une symétrie orthogonale donne une symétrie orthogonale d’axe **parallèle** à celui de $S$ (ici parallèle à l’axe des abscisses), décalé de la moitié du vecteur perpendiculaire.
+**4.** $S \circ T$ est la composée d’une transformation **directe** (translation) et d’une transformation **indirecte** (symétrie) : le résultat est donc **indirect**. Calculons-le : $T$ envoie $(x\,;\,y)$ sur $(x + 3\,;\,y + 4)$, puis $S$ envoie ce point sur $(x + 3\,;\,-y - 4)$. Cette transformation n’a **aucun point invariant** (il faudrait $x + 3 = x$) : ce n’est donc pas une symétrie orthogonale. C’est une **symétrie glissée** : la symétrie d’axe $y = -2$ suivie de la translation de vecteur $(3\,;\,0)$, parallèle à cet axe. On n’obtiendrait une symétrie orthogonale que si $\vec{v}$ était **perpendiculaire** à $(\Delta)$.
 
 **5.** $(\Delta_1)$ et $(\Delta_2)$ sont **parallèles**, à distance $d = 4$. D’après la règle, $S_1 \circ S_2$ est une **translation** de norme
 $$

@@ -62,6 +62,18 @@ interface AiContextValue {
 
 const AiContext = createContext<AiContextValue | null>(null);
 
+/**
+ * Contexte séparé pour les actions de navigation : les cartes d'exercices et
+ * le chapitre n'ont besoin que de `setContext`. Les abonner au contexte
+ * complet les faisait redessiner à chaque morceau de réponse streaming.
+ */
+interface AiContexteValue {
+  setContext: (context: Partial<StudyContext>) => void;
+  askAboutChapter: (chapterId: string, chapterTitre: string, matiere: MatiereId) => void;
+}
+
+const AiContexte = createContext<AiContexteValue | null>(null);
+
 const DEFAULT_CONTEXT: StudyContext = {
   niveau: "terminale",
   serie: "S1",
@@ -234,6 +246,39 @@ export function AiProvider({ children }: { children: ReactNode }) {
       const controller = new AbortController();
       abortRef.current = controller;
 
+      const decoder = new TextDecoder();
+      let buffer = "";
+      let frame: number | null = null;
+      let demo = provider === "mock";
+
+      // Les morceaux arrivent souvent par dizaines : on ne redessine qu'une
+      // fois par image, au lieu de relancer tout le panneau à chaque paquet.
+      const publish = () => {
+        frame = null;
+        setMessages((current) =>
+          current.map((message) =>
+            message.id === assistantMessage.id
+              ? { ...message, content: buffer, demo }
+              : message,
+          ),
+        );
+      };
+      const schedule = () => {
+        if (frame !== null) return;
+        if (typeof window === "undefined") {
+          publish();
+          return;
+        }
+        frame = window.requestAnimationFrame(publish);
+      };
+      const flush = () => {
+        if (frame !== null) {
+          window.cancelAnimationFrame(frame);
+          frame = null;
+        }
+        if (buffer) publish();
+      };
+
       const post = () =>
         fetch("/api/ai/chat", {
           method: "POST",
@@ -284,35 +329,28 @@ export function AiProvider({ children }: { children: ReactNode }) {
           setRemaining(Number(remoteRemaining));
         }
         const remoteProvider = response.headers.get("x-ai-provider");
-        if (remoteProvider) setProvider(remoteProvider);
+        if (remoteProvider) {
+          setProvider(remoteProvider);
+          demo = remoteProvider === "mock";
+        }
 
         const reader = response.body?.getReader();
         if (!reader) throw new Error(fr.ai.erreur);
-        const decoder = new TextDecoder();
-        let buffer = "";
 
         while (true) {
           const { done, value } = await reader.read();
           if (done) break;
           buffer += decoder.decode(value, { stream: true });
-          setMessages((current) =>
-            current.map((message) =>
-              message.id === assistantMessage.id
-                ? {
-                    ...message,
-                    content: buffer,
-                    demo: (remoteProvider ?? provider) === "mock",
-                  }
-                : message,
-            ),
-          );
+          schedule();
         }
 
+        flush();
         saveConversation(
           [...history, { ...assistantMessage, content: buffer }],
           conversationId,
         );
       } catch (caught) {
+        flush();
         if ((caught as Error).name === "AbortError") {
           setMessages((current) =>
             current.map((message) =>
@@ -333,6 +371,7 @@ export function AiProvider({ children }: { children: ReactNode }) {
           );
         }
       } finally {
+        flush();
         setStreaming(false);
         abortRef.current = null;
       }
@@ -444,13 +483,30 @@ export function AiProvider({ children }: { children: ReactNode }) {
     ],
   );
 
-  return <AiContext.Provider value={value}>{children}</AiContext.Provider>;
+  const contexteValue = useMemo(
+    () => ({ setContext, askAboutChapter }),
+    [setContext, askAboutChapter],
+  );
+
+  return (
+    <AiContext.Provider value={value}>
+      <AiContexte.Provider value={contexteValue}>{children}</AiContexte.Provider>
+    </AiContext.Provider>
+  );
 }
 
 export function useAi() {
   const context = useContext(AiContext);
   if (!context) {
     throw new Error("useAi doit être utilisé dans <AiProvider>");
+  }
+  return context;
+}
+
+export function useAiContexte() {
+  const context = useContext(AiContexte);
+  if (!context) {
+    throw new Error("useAiContexte doit être utilisé dans <AiProvider>");
   }
   return context;
 }

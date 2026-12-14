@@ -46,9 +46,9 @@ La formule est **47, XX, +21** : 47 chromosomes au total, deux chromosomes X (se
 
 **3. Classement des sujets A, B et C.**
 
-- **C (46, XY)** est le sujet **sain** : 46 chromosomes, dont une paire de sex chromosomes XY normale.
+- **C (46, XY)** est le sujet **sain** : 46 chromosomes, dont une paire de chromosomes sexuels XY normale.
 - **A (45, X)** présente une **monosomie** ($2n − 1$) : il manque un chromosome sexuel ; c’est le **syndrome de Turner**, dû à la perte d’un chromosome X (mécanisme n − 1).
-- **B (47, XXY)** présente une **trisomie** des sex chromosomes ($2n + 1$) : un chromosome supplémentaire issu d’une **non-disjonction** (gamète n + 1) ; c’est le **syndrome de Klinefelter**.
+- **B (47, XXY)** présente une **trisomie** des chromosomes sexuels ($2n + 1$) : un chromosome supplémentaire issu d’une **non-disjonction** (gamète n + 1) ; c’est le **syndrome de Klinefelter**.
 
 **4. Dépistage prénatal.**
 

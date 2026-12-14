@@ -73,7 +73,15 @@ Même tension, courants qui s’ajoutent : utile pour **augmenter la capacité**
 - En **opposition** : $\mathcal{E} = 0\ \mathrm{V}$ (les piles se neutralisent), mais $r = r_1 + r_2$ persiste.
 :::
 
-## La loi de Pouillet (puissance et énergie)
+:::formule Loi de Pouillet
+$$
+I = \frac{\mathcal{E}}{R + r}
+$$
+
+Pour un générateur ($\mathcal{E}$, $r$) branché sur un conducteur ohmique $R$ : $U = \mathcal{E} - rI$ et $U = RI$, donc $RI = \mathcal{E} - rI$.
+:::
+
+## Puissance et énergie
 
 :::formule Puissance délivrée par un générateur
 $$
@@ -115,7 +123,7 @@ $$
 - Fer à repasser : $P = 220 \times 5 = 1100\ \mathrm{W} = 1{,}1\ \mathrm{kW}$.
 - Lampadaire solaire de $40\ \mathrm{W}$ allumé $6\ \mathrm{h}$ : $W = 40 \times 21600 = 864\ 000\ \mathrm{J} \approx 0{,}24\ \mathrm{kWh}$.
 
-Bilan de Pouillet pour le générateur : $\mathcal{E}I = UI + rI^2$ — l’énergie fournie se répartit entre le récepteur ($UI$) et la dissipation interne ($rI^2$).
+Bilan des puissances du générateur : $\mathcal{E}I = UI + rI^2$ — l’énergie fournie se répartit entre le récepteur ($UI$) et la dissipation interne ($rI^2$).
 :::
 
 :::remarque L’énergie solaire au Sénégal
@@ -133,6 +141,7 @@ Un panneau de $250\ \mathrm{W}$ installé à Dakar produit environ $1{,}5\ \math
 - Générateur réel : $U = \mathcal{E} - rI$ ; à vide $U = \mathcal{E}$, en charge $U < \mathcal{E}$, court-circuit $I_{\text{cc}} = \mathcal{E}/r$.
 - $\mathcal{E}$ en volts, $r$ en ohms : les mêmes unités que $U$ et $R$.
 - Générateurs en série (même sens) : f.e.m. et résistances internes s’ajoutent ; en opposition, les f.e.m. se soustraient.
-- **Loi de Pouillet** : $P = UI$ pour un récepteur, $P = \mathcal{E}I$ pour le générateur, $P = RI^2 = U^2/R$ par déduction.
+- **Loi de Pouillet** : $I = \dfrac{\mathcal{E}}{R + r}$ pour un générateur branché sur une résistance.
+- **Puissances** : $P = UI$ pour un récepteur, $P = \mathcal{E}I$ pour le générateur, $P = RI^2 = U^2/R$ par déduction.
 - Énergie : $W = Pt$ (en $\mathrm{J}$), $1\ \mathrm{kWh} = 3{,}6 \times 10^{6}\ \mathrm{J}$.
 - Toujours vérifier les ordres de grandeur et écrire les unités.

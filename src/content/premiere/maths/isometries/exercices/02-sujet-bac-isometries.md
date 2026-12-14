@@ -4,7 +4,7 @@ description: Sujet d’examen — isométries du plan, points invariants et comp
 difficulte: 3
 type: bac
 indices:
-  - Identifie la transformation à partir de ses points invariants : aucun → translation, un → rotation ou symétrie centrale, une droite → symétrie orthogonale.
+  - Identifie la transformation à partir de ses points invariants : aucun → translation (ou symétrie glissée), un → rotation ou symétrie centrale, une droite → symétrie orthogonale.
   - Écris toujours la formule de conservation des longueurs avant de conclure.
   - Pour composer, donne d’abord la nature du résultat, puis ses paramètres (2d ou 2α).
 ---
@@ -13,7 +13,7 @@ indices:
 
 **Partie A — Propriétés et reconnaissance (5 points)**
 
-On donne le triangle $ABC$ d’images $A'$, $B'$, $C'$ par une transformation $T$ du plan : $\overline{A'B'} = 6$, $\overline{B'C'} = 8$, $\overline{A'C'} = 10$, et $\widehat{A'B'C'} = 90°$.
+On donne le triangle $ABC$ d’images $A'$, $B'$, $C'$ par une transformation $T$ du plan : $A'B' = 6$, $B'C' = 8$, $A'C' = 10$, et $\widehat{A'B'C'} = 90°$.
 
 1. Que peut-on dire de $\widehat{ABC}$ ? Justifier. (2 pts)
 2. On suppose de plus que $A(1\,;\,2)$ et $A'(5\,;\,5)$. Si $T$ est une translation, quel est son vecteur ? Cette translation a-t-elle des points invariants ? (1,5 pt)
@@ -44,7 +44,7 @@ Si $T$ est la symétrie orthogonale d’axe $(\Delta)$, ses points invariants so
 
 **4. Nature de $S \circ R$ (2 pts).**
 
-$R$ (rotation) est **directe** : elle conserve le sens de parcours. $S$ (symétrie orthogonale) est **indirecte** : elle inverse le sens de parcours. La composée $S \circ R$ comporte **une seule** transformation indirecte : le nombre d’indirectes est **impair**, donc le résultat est **indirect**, c’est-à-dire une **symétrie orthogonale**.
+$R$ (rotation) est **directe** : elle conserve le sens de parcours. $S$ (symétrie orthogonale) est **indirecte** : elle inverse le sens de parcours. La composée $S \circ R$ comporte **une seule** transformation indirecte : le nombre d’indirectes est **impair**, donc le résultat est **indirect** : c’est une **symétrie orthogonale** si le centre de $R$ est sur l’axe de $S$, une **symétrie glissée** sinon. Ce n’est en aucun cas une translation ni une rotation.
 
 **5. Composition de deux axes parallèles (3 pts).**
 
@@ -59,5 +59,5 @@ et sa direction est **perpendiculaire** aux deux axes. Précisons le vecteur : s
 2. Oublier le facteur **2** : axes à distance $d$ → translation de norme $2d$.
 3. Donner « tous les points du plan » comme points invariants d’une translation (c’est l’identité seulement).
 4. Ne pas justifier le type (direct/indirect) lors d’une composition.
-5. Écrire une conclusion sans **formule de conservation** ($\overline{AB} = \overline{A'B'}$ ou $\widehat{ABC} = \widehat{A'B'C'}$).
+5. Écrire une conclusion sans **formule de conservation** ($AB = A'B'$ ou $\widehat{ABC} = \widehat{A'B'C'}$).
 :::

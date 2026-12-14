@@ -46,3 +46,135 @@ Quelle est la solution générale de $y'' + 4y = 0$ ?
 - [ ] $y = (k_1 + k_2 x)\,e^{2x}$
 
 > L'équation caractéristique $X^2 + 4 = 0$ a pour racines $\pm 2i$ ($\Delta = -16 < 0$, $\alpha = 0$, $\beta = 2$) : la solution fait intervenir $\cos(2x)$ et $\sin(2x)$. Avec $X^2 = 4$ ($X = \pm 2$ réels) on aurait eu $e^{\pm 2x}$, mais $X^2 = -4$ n'a pas de solution réelle.
+
+## Question
+
+Quelle est la solution de $y' = 2y$ telle que $y(0) = 3$ ?
+
+- [ ] $y = 2e^{3x}$
+- [x] $y = 3e^{2x}$
+- [ ] $y = 3e^{-2x}$
+- [ ] $y = e^{2x} + 3$
+
+> $y = y(0)\,e^{\lambda x}$ avec $\lambda = 2$.
+
+## Question
+
+Quelle est la solution générale de $y' + y = 0$ ?
+
+- [ ] $y = k\,e^{x}$
+- [x] $y = k\,e^{-x}$, $k \in \mathbb{R}$
+- [ ] $y = k\,x$
+- [ ] $y = e^{-x} + k$
+
+> Ici $a = 1$.
+
+## Question
+
+Quelle est la solution générale de $y' + 2y = 6$ ?
+
+- [ ] $y = k\,e^{2x} + 3$
+- [x] $y = k\,e^{-2x} + 3$
+- [ ] $y = k\,e^{-2x} + 6$
+- [ ] $y = 3\,e^{-2x}$
+
+> La constante $b / a = 3$ est une solution particulière.
+
+## Question
+
+Quelle solution de $y' + 2y = 6$ vérifie $y(0) = 5$ ?
+
+- [ ] $y = 5e^{-2x} + 3$
+- [x] $y = 2e^{-2x} + 3$
+- [ ] $y = 3e^{-2x} + 2$
+- [ ] $y = 5e^{-2x}$
+
+> $k + 3 = 5$, donc $k = 2$.
+
+## Question
+
+Vers quelle valeur tendent toutes les solutions de $y' + 2y = 6$ quand $x \to +\infty$ ?
+
+- [ ] $0$
+- [x] $3$
+- [ ] $6$
+- [ ] $+\infty$
+
+> Le terme $k\,e^{-2x}$ tend vers $0$.
+
+## Question
+
+Quelle est la solution générale de $y'' - 4y = 0$ ?
+
+- [ ] $y = k_1\cos 2x + k_2\sin 2x$
+- [x] $y = k_1 e^{2x} + k_2 e^{-2x}$
+- [ ] $y = (k_1 + k_2 x)e^{2x}$
+- [ ] $y = k\,e^{4x}$
+
+> L'équation caractéristique $X^2 - 4 = 0$ a pour racines $2$ et $-2$.
+
+## Question
+
+Quelle est la solution générale de $y'' - 2y' + y = 0$ ?
+
+- [ ] $y = k_1 e^{x} + k_2 e^{-x}$
+- [x] $y = (k_1 + k_2 x)\,e^{x}$
+- [ ] $y = k_1\cos x + k_2\sin x$
+- [ ] $y = k\,e^{2x}$
+
+> $X^2 - 2X + 1 = (X - 1)^2$ : racine double $1$.
+
+## Question
+
+Quelle est la solution générale de $y'' + 2y' + 5y = 0$ ?
+
+- [ ] $y = k_1 e^{-x} + k_2 e^{2x}$
+- [x] $y = e^{-x}(k_1\cos 2x + k_2\sin 2x)$
+- [ ] $y = e^{2x}(k_1\cos x + k_2\sin x)$
+- [ ] $y = (k_1 + k_2 x)e^{-x}$
+
+> $\Delta = 4 - 20 = -16$, racines $-1 \pm 2i$.
+
+## Question
+
+Quelle solution de $y'' + 9y = 0$ vérifie $y(0) = 1$ et $y'(0) = 0$ ?
+
+- [ ] $y = \sin 3x$
+- [x] $y = \cos 3x$
+- [ ] $y = e^{3x}$
+- [ ] $y = \cos 9x$
+
+> $y = k_1\cos 3x + k_2\sin 3x$ avec $k_1 = 1$ et $3k_2 = 0$.
+
+## Question
+
+Quelle est la solution générale de $y'' + y = 2$ ?
+
+- [ ] $y = k_1\cos x + k_2\sin x$
+- [x] $y = 2 + k_1\cos x + k_2\sin x$
+- [ ] $y = 2x + k$
+- [ ] $y = k_1 e^{x} + k_2 e^{-x} + 2$
+
+> La constante $B / q = 2$ est une solution particulière.
+
+## Question
+
+Une population vérifie $P' = 0{,}02\,P$ ($t$ en années). Au bout de combien de temps double-t-elle ?
+
+- [ ] $20$ ans
+- [x] Environ $35$ ans
+- [ ] $50$ ans
+- [ ] $2$ ans
+
+> $e^{0{,}02t} = 2$ donne $t = \ln 2 / 0{,}02 \approx 34{,}7$.
+
+## Question
+
+La fonction $y = e^{3x}$ est-elle solution de $y' = 3y$ ?
+
+- [ ] Non
+- [x] Oui, car $y' = 3e^{3x} = 3y$
+- [ ] Seulement pour $x = 0$
+- [ ] Seulement pour $x > 0$
+
+> Vérifier une solution consiste à la remplacer dans l'équation.

@@ -25,7 +25,7 @@ indices:
 
 **Partie C. Puissance et énergie**
 
-8. Écrire la loi de Pouillet et donner l’unité de la puissance.
+8. Écrire la relation qui donne la puissance reçue par un récepteur et donner son unité.
 9. Calculer la puissance d’une lampe de $U = 12\ \mathrm{V}$ traversée par $I = 0{,}5\ \mathrm{A}$.
 10. Calculer l’énergie consommée par cette lampe pendant $t = 30\ \mathrm{min}$.
 11. Un radiateur de $2000\ \mathrm{W}$ fonctionne $3\ \mathrm{h}$. Calculer l’énergie en $\mathrm{kWh}$.
@@ -87,7 +87,7 @@ $$
 
 L’équivalent a $\mathcal{E} = 24\ \mathrm{V}$ et $r = 0{,}5\ \Omega$.
 
-**8. Loi de Pouillet.**
+**8. Puissance reçue.**
 
 $$
 P = U \cdot I

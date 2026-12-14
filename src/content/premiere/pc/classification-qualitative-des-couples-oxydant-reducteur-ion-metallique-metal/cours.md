@@ -92,7 +92,7 @@ $$
 Du **meilleur oxydant** au plus faible :
 
 $$
-\mathrm{F_2 > Cl_2 > Br_2 > I_2 > Fe^{3+} > Cu^{2+} > H^+ > Zn^{2+}}
+\mathrm{F_2 > Cl_2 > Br_2 > Fe^{3+} > I_2 > Cu^{2+} > H^+ > Zn^{2+}}
 $$
 
 Conséquence : le $\mathrm{Cl_2}$ oxyde les $\mathrm{Br^-}$ et les $\mathrm{I^-}$ ; l’$\mathrm{I_2}$, lui, n’oxyde pas les $\mathrm{Cl^-}$. Le sens de la réaction va toujours de l’**oxydant fort** vers l’**oxydant faible**.
@@ -131,6 +131,6 @@ Si les deux couples sont **séparés** dans deux demi-piles reliées par un pont
 - Comparer deux couples, c’est comparer les **formes réduites** (meilleur réducteur) et les **formes oxydantes** (meilleur oxydant).
 - **Règle** : le meilleur oxydant attaque le meilleur réducteur — la réaction va des espèces fortes vers les espèces faibles.
 - Échelle des métaux : $\mathrm{K > Ca > Na > Mg > Al > Zn > Fe > Sn > Pb > (H_2) > Cu > Hg > Ag > Au}$.
-- Échelle des oxydants : $\mathrm{F_2 > Cl_2 > Br_2 > I_2 > Fe^{3+} > Cu^{2+} > H^+ > Zn^{2+}}$.
+- Échelle des oxydants : $\mathrm{F_2 > Cl_2 > Br_2 > Fe^{3+} > I_2 > Cu^{2+} > H^+ > Zn^{2+}}$.
 - Toujours justifier une prévision par la comparaison des couples, puis **équilibrer** (atomes, charges, électrons).
 - Deux espèces faibles ne réagissent jamais pour donner deux espèces fortes : le sens de la réaction est imposé.

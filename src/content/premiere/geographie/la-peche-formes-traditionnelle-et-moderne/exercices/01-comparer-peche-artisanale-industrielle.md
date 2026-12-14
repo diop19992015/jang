@@ -50,7 +50,7 @@ Le **courant froid des Canaries** remonte le littoral sénégalais en apportant 
 **4. Deux problèmes et une mesure.**
 
 - **Surexploitation** : certains stocks (sardine, thiof) diminuent faute de laisser se reconstituer les populations de poissons → mesure : **quotas et contrôles de la CEPS**.
-- **Pêche illicite** : des navires étrangers pêchent sans autorisation dans la zone économique exclusive → mesure : **patrols et conventions internationales**, mais aussi développement de l’**aquaculture** pour produire localement (crevettes, tilapia).
+- **Pêche illicite** : des navires étrangers pêchent sans autorisation dans la zone économique exclusive → mesure : **patrouilles et conventions internationales**, mais aussi développement de l’**aquaculture** pour produire localement (crevettes, tilapia).
 
 :::remarque Vérification
 Ta réponse est complète si le tableau comporte les **quatre critères**, si trois débarcadères sont cités avec leur particularité, et si le **courant des Canaries** est explicitement mentionné.

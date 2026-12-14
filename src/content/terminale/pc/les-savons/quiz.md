@@ -46,3 +46,135 @@ Que se passe-t-il quand on lave avec du savon dans une eau très calcaire ?
 - [ ] Le glycérol se dépose sur les tissus
 
 > Le savon de sodium réagit avec $\mathrm{Ca^{2+}}$ : il se forme un précipité insoluble, le savon est perdu et un dépôt gris se dépose sur le linge.
+
+## Question
+
+Quelle est la nature chimique d'un savon ?
+
+- [ ] Un alcool
+- [x] Un carboxylate de sodium ou de potassium à longue chaîne carbonée
+- [ ] Un ester
+- [ ] Un acide fort
+
+> Exemple : le stéarate de sodium $C_{17}H_{35}COONa$.
+
+## Question
+
+Quelle base donne des savons mous ?
+
+- [ ] La soude $NaOH$
+- [x] La potasse $KOH$
+- [ ] L'ammoniac
+- [ ] La chaux
+
+> La soude donne des savons durs.
+
+## Question
+
+Quelle masse de soude faut-il pour saponifier une mole de triglycéride ($M_{NaOH} = 40\ \mathrm{g\cdot mol^{-1}}$) ?
+
+- [ ] $40\ \mathrm{g}$
+- [ ] $80\ \mathrm{g}$
+- [x] $120\ \mathrm{g}$
+- [ ] $160\ \mathrm{g}$
+
+> Il faut trois moles de soude.
+
+## Question
+
+Pourquoi chauffe-t-on à reflux pendant une saponification ?
+
+- [ ] Pour arrêter la réaction
+- [x] Pour accélérer la réaction sans perdre de réactifs ni de produits
+- [ ] Pour obtenir de l'ester
+- [ ] Pour éliminer la soude
+
+> Les vapeurs se condensent et retombent dans le ballon.
+
+## Question
+
+Qu'est-ce que le relargage ?
+
+- [ ] L'ajout de soude
+- [x] L'ajout d'eau salée qui fait précipiter le savon, peu soluble dans l'eau salée
+- [ ] Le chauffage du savon
+- [ ] Le rinçage du linge
+
+> Le savon solide est ensuite récupéré par filtration.
+
+## Question
+
+Quel sous-produit de la saponification est utilisé en cosmétique ?
+
+- [ ] Le sel
+- [x] Le glycérol
+- [ ] L'éthanol
+- [ ] Le dioxyde de carbone
+
+> Il est hydratant pour la peau.
+
+## Question
+
+Que sont les micelles ?
+
+- [ ] Des cristaux de sel
+- [x] Des agrégats de molécules de savon dont les queues hydrophobes emprisonnent la graisse
+- [ ] Des bulles de gaz
+- [ ] Des bactéries
+
+> Les têtes hydrophiles, tournées vers l'eau, permettent d'évacuer la graisse.
+
+## Question
+
+Pourquoi une solution de savon est-elle légèrement basique ?
+
+- [ ] Parce qu'elle contient de la soude en excès obligatoirement
+- [x] Parce que l'ion carboxylate est une base faible
+- [ ] Parce que le savon est un acide
+- [ ] Parce que l'eau devient basique en moussant
+
+> Son pH est souvent compris entre 9 et 10.
+
+## Question
+
+Que se passe-t-il si l'on ajoute un acide à une solution de savon ?
+
+- [ ] Le savon devient plus efficace
+- [x] Il se forme un acide gras insoluble et le savon perd son pouvoir lavant
+- [ ] Il se forme du glycérol
+- [ ] Rien ne se passe
+
+> $RCOO^- + H_3O^+ \rightarrow RCOOH + H_2O$.
+
+## Question
+
+Pourquoi le savon mousse-t-il mal dans l'eau de mer ?
+
+- [ ] Parce qu'elle est trop froide
+- [x] Parce que ses ions calcium et magnésium forment des précipités avec le savon
+- [ ] Parce qu'elle est acide
+- [ ] Parce qu'elle ne contient pas d'eau
+
+> Les détergents de synthèse ne présentent pas cet inconvénient.
+
+## Question
+
+Quelle huile peut servir à fabriquer du savon au Sénégal ?
+
+- [ ] Le pétrole brut
+- [x] L'huile d'arachide, de palme ou le beurre de karité
+- [ ] L'huile de moteur
+- [ ] L'essence
+
+> Ce sont des triglycérides d'origine végétale.
+
+## Question
+
+Comment le savon facilite-t-il le mouillage des tissus ?
+
+- [ ] Il augmente la tension superficielle de l'eau
+- [x] Il abaisse la tension superficielle de l'eau
+- [ ] Il épaissit l'eau
+- [ ] Il chauffe l'eau
+
+> L'eau pénètre alors mieux entre les fibres.

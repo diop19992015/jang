@@ -7,7 +7,16 @@ import type { AiProvider, AiProviderId } from "@/lib/ai/provider";
  *
  * `AI_PROVIDER=gemini` + `GEMINI_API_KEY` → Gemini.
  * Sinon (valeur absente, inconnue ou clé manquante) → démonstration locale.
+ *
+ * Le client Gemini est gardé en mémoire : le recréer à chaque requête
+ * reconstruisait un client HTTP et perdait la connexion déjà ouverte, ce qui
+ * ajoutait une poignée de main TLS avant chaque réponse. Le cache vit dans
+ * `globalThis` pour survivre au rechargement à chaud en développement.
  */
+const globalGemini = globalThis as {
+  __jangGemini?: { signature: string; provider: GeminiProvider };
+};
+
 export function resolveProvider(
   id: string | undefined = process.env.AI_PROVIDER,
   env: NodeJS.ProcessEnv = process.env,
@@ -15,7 +24,20 @@ export function resolveProvider(
   const normalized = (id ?? "mock").toLowerCase() as AiProviderId | string;
   if (normalized === "gemini") {
     const apiKey = env.GEMINI_API_KEY ?? "";
-    if (apiKey) return new GeminiProvider(apiKey, env);
+    if (apiKey) {
+      const signature = [
+        apiKey,
+        env.GEMINI_MODEL ?? "",
+        env.GEMINI_MODEL_LITE ?? "",
+      ].join("|");
+      if (globalGemini.__jangGemini?.signature !== signature) {
+        globalGemini.__jangGemini = {
+          signature,
+          provider: new GeminiProvider(apiKey, env),
+        };
+      }
+      return globalGemini.__jangGemini.provider;
+    }
     avertirCleAbsente();
   }
   return new MockProvider();

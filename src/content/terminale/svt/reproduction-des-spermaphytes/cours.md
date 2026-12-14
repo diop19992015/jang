@@ -53,7 +53,7 @@ La **corolle** attire les vecteurs de pollinisation : insectes (entomogamie), ve
 :::formule Les étapes, du stigmate à l’ovule
 1. **Pollinisation** : le grain de pollen dépose sur le **stigmate** (vent, insecte, eau ou main de l’agriculteur).
 2. **Germination du grain de pollen** : il forme un **tube pollinique** qui descend dans le **style**, guidé par des signaux chimiques de l’ovule.
-3. Le tube pénètre dans l’**ovaire** par le **micropyle** et dépose **deux spermatozoïdes** dans la **gamète femelle**.
+3. Le tube pénètre dans l’**ovaire** par le **micropyle** et dépose **deux spermatozoïdes** dans le **gamète femelle** (oosphère).
 4. **Double fécondation** (caractéristique des angiospermes).
 :::
 
@@ -61,12 +61,12 @@ La **corolle** attire les vecteurs de pollinisation : insectes (entomogamie), ve
 
 :::formule Schéma légendé — la double fécondation
 $$
-\text{1 spermatozoïde} + \text{gamète femelle (}n\text{)} \to \textbf{oïsperme} \ (2n) \to \textbf{embryon}
+\text{1 spermatozoïde} + \text{gamète femelle (}n\text{)} \to \textbf{zygote} \ (2n) \to \textbf{embryon}
 $$
 $$
 \text{1 spermatozoïde} + \text{2 noyaux polaires (}n + n\text{)} \to \textbf{albumen} \ (3n) \to \text{réserve de l'embryon}
 $$
-- **Œuf (oïsperme)** : cellule diploïde qui se divise par mitose → **embryon**.
+- **Œuf principal (zygote)** : cellule diploïde qui se divise par mitose → **embryon**.
 - **Albumen (endosperme)** : tissu triploïde qui nourrit l’embryon pendant la graine et la germination.
 :::
 

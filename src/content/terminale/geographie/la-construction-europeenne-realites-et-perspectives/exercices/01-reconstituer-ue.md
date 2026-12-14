@@ -48,7 +48,7 @@ indices:
 **3. Quatre réalisations.**
 
 - Le **marché unique** : 450 millions de consommateurs peuvent acheter et vendre librement, ce qui élargit le marché des entreprises.
-- L’**euro** : 20 pays partagent la même monnaie, ce qui facilite les comparaisons de prix et les voyages.
+- L’**euro** : 21 pays partagent la même monnaie, ce qui facilite les comparaisons de prix et les voyages.
 - **Schengen** : les frontières internes ont été supprimées, on voyage sans passeport dans la plupart des pays.
 - **Erasmus** : les étudiants peuvent étudier dans un autre pays membre, ce qui favorise les échanges culturels et la mobilité.
 

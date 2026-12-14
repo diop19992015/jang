@@ -20,7 +20,7 @@ $$
 :::
 
 :::formule Fonctions continues
-Polynômes (sur $\mathbb{R}$) ; $\dfrac{1}{x}$ (hors $0$) ; $\sqrt{x}$ ($x \geq 0$) ; $\ln x$ ($x > 0$) ; continuïté stable par **somme, produit, quotient, composition**.
+Polynômes (sur $\mathbb{R}$) ; $\dfrac{1}{x}$ (hors $0$) ; $\sqrt{x}$ ($x \geq 0$) ; $\ln x$ ($x > 0$) ; continuité stable par **somme, produit, quotient, composition**.
 :::
 
 :::formule Prolongement

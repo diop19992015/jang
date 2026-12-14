@@ -25,7 +25,7 @@ $$
 | *no matter what* | *whatever* | quoi que |
 | *no matter who* | *whoever* | qui que |
 | *no matter where* | *wherever* | où que |
-| *no matter when* | *whenever* | quand que |
+| *no matter when* | *whenever* | peu importe quand |
 | *no matter how* + adj/adv | *however* + adj/adv | quelle que soit la manière / quel que soit |
 :::
 

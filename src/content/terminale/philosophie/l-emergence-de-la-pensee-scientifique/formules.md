@@ -34,7 +34,7 @@ L’expérience fournit la **matière**, la raison en fait la **forme** : « ce 
 | Obstacle savant | une vérité devenue obstacle | Newton face à Einstein | révolution, nouveau paradigme |
 
 :::formule Bachelard, *La Formation de l’esprit scientifique* (1938)
-« Le premier acte de l’esprit scientifique est de **rompre** avec l’opinion. »
+« On ne peut rien fonder sur l’opinion : il faut d’abord la **détruire**. » (Bachelard)
 La science n’est pas un prolongement du sens commun : c’est un travail **contraire** à l’immédiat — déconstruire avant de construire.
 :::
 

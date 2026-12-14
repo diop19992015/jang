@@ -33,7 +33,7 @@ demo: false
 **Indices :**
 - indice 1 : origines = colonisation des Amériques + économie de plantations ;
 - indice 2 : déroulement = le triangle et la Middle Passage ;
-- indice 3 : résistances = fuites, maroons, Saint-Domingue (1791), abolitionnisme.
+- indice 3 : résistances = fuites, marronnage, Saint-Domingue (1791), abolitionnisme.
 
 ## Solution
 
@@ -43,8 +43,8 @@ demo: false
 
 **II. Le déroulement.** La traite s’organise en **triangle** : de l’Europe vers l’Afrique partent tissus, armes et poudre ; d’Afrique vers l’Amérique circulent les **captifs**, au cours du **Middle Passage** ; de l’Amérique vers l’Europe reviennent sucre, coton et tabac. La traversée dure **trois à six semaines**, avec des captifs enchaînés dans des cales surpeuplées : la mortalité atteint **10 à 20 %** en mer, autant pendant la capture et la marche. Au XVIIIe siècle, l’apogée : des centaines de navires négriers quittent chaque année les ports européens.
 
-**III. Les résistances.** Les captifs ne se sont jamais résignés : **fuites** du navire et de la plantation, création de communautés **maroons** en fuite (Jamaique, Suriname), **résistance passive** (sabotage, ralentissement), puis **révoltes armées**. La plus importante est la révolte de **Saint-Domingue en 1791**, menée par Boukman puis Toussaint Louverture, qui aboutit à l’**indépendance d’Haïti en 1804** : la première révolution noire abolit l’esclavage dans la colonie. En Europe, le mouvement **abolitionniste** gagne du terrain (interdiction britannique en 1807).
+**III. Les résistances.** Les captifs ne se sont jamais résignés : **fuites** du navire et de la plantation, création de communautés **marronnage** en fuite (Jamaique, Suriname), **résistance passive** (sabotage, ralentissement), puis **révoltes armées**. La plus importante est la révolte de **Saint-Domingue en 1791**, menée par Boukman puis Toussaint Louverture, qui aboutit à l’**indépendance d’Haïti en 1804** : la première révolution noire abolit l’esclavage dans la colonie. En Europe, le mouvement **abolitionniste** gagne du terrain (interdiction britannique en 1807).
 
-**IV. Les conséquences.** Pour l’**Afrique**, la traite entraîne le **dépeuplement** de millions de personnes, des guerres de capturation, une instabilité politique durable et un frein au développement. Pour l’**Europe**, elle enrichit les ports négriers (Nantes, Liverpool, Bordeaux) et fournit le **capital** qui alimente l’industrie. Pour l’**Amérique**, elle institue les plantations, une société **racialiste**, mais aussi un riche **métissage** culturel : langues, musiques, techniques agricoles africaines survivent dans les Caraïbes et au Brésil.
+**IV. Les conséquences.** Pour l’**Afrique**, la traite entraîne le **dépeuplement** de millions de personnes, des guerres de capture, une instabilité politique durable et un frein au développement. Pour l’**Europe**, elle enrichit les ports négriers (Nantes, Liverpool, Bordeaux) et fournit le **capital** qui alimente l’industrie. Pour l’**Amérique**, elle institue les plantations, une société **racialiste**, mais aussi un riche **métissage** culturel : langues, musiques, techniques agricoles africaines survivent dans les Caraïbes et au Brésil.
 
 **Conclusion.** La traite atlantique fut un système organisé, meurtrier et rentable, qui a enrichi l’Europe, dépeuplé l’Afrique et structuré l’Amérique : son héritage, tragique, reste au cœur de la mémoire des trois continents — comme en témoigne Gorée, haut-lieu de mémoire au Sénégal.

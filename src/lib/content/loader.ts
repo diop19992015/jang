@@ -39,7 +39,6 @@ import { splitSections } from "@/lib/markdown/sections";
  */
 
 const CONTENT_ROOT = path.join(process.cwd(), "src", "content");
-const CONTENT_CACHE = process.env.NODE_ENV === "production";
 
 function readIfExists(filePath: string): string | null {
   try {
@@ -264,12 +263,86 @@ function scan(): Chapitre[] {
   });
 }
 
-let memoryCache: Chapitre[] | null = null;
+/**
+ * Contenus en mémoire.
+ *
+ * En production, le cache vit tant que le serveur tourne. En développement
+ * aussi : sans lui, chaque page relisait et ré-analysait les 5 900 fichiers
+ * Markdown (plusieurs secondes par requête, y compris pour la page Exercices
+ * et la banque d'exercices). La surveillance de `src/content` vide le cache
+ * dès qu'un fichier change, donc les modifications restent visibles au
+ * rechargement suivant. Si la surveillance récursive n'est pas disponible,
+ * on retombe sur un cache de quelques secondes.
+ */
+interface EtatContenus {
+  chapitres: Chapitre[] | null;
+  generation: number;
+  expiration: number;
+  surveillance: fs.FSWatcher | null;
+  sansSurveillance: boolean;
+}
+
+const globalContenus = globalThis as { __jangContenus?: EtatContenus };
+const etatContenus: EtatContenus =
+  globalContenus.__jangContenus ??
+  (globalContenus.__jangContenus = {
+    chapitres: null,
+    generation: 0,
+    expiration: 0,
+    surveillance: null,
+    sansSurveillance: false,
+  });
+
+function viderContenus() {
+  etatContenus.chapitres = null;
+  etatContenus.generation += 1;
+}
+
+function surveillerContenus() {
+  if (etatContenus.surveillance) return;
+  if (process.env.NODE_ENV === "production") return;
+  // Les tests et les scripts ne doivent pas laisser un `fs.watch` actif
+  // (il empêche le processus de se terminer) : cache court à la place.
+  if (process.env.NODE_ENV !== "development") {
+    etatContenus.sansSurveillance = true;
+    return;
+  }
+  try {
+    etatContenus.surveillance = fs.watch(CONTENT_ROOT, { recursive: true }, viderContenus);
+    etatContenus.expiration = 0;
+    etatContenus.sansSurveillance = false;
+    etatContenus.surveillance.on("error", () => {
+      etatContenus.surveillance?.close();
+      etatContenus.surveillance = null;
+      etatContenus.sansSurveillance = true;
+      viderContenus();
+      etatContenus.expiration = Date.now() + 5_000;
+    });
+  } catch {
+    // Surveillance récursive indisponible (vieux Linux) : cache court.
+    etatContenus.sansSurveillance = true;
+    etatContenus.expiration = Date.now() + 5_000;
+  }
+}
 
 function allChapitres(): Chapitre[] {
-  if (CONTENT_CACHE && memoryCache) return memoryCache;
+  surveillerContenus();
+  const chapitresEnCache = etatContenus.chapitres;
+  if (
+    chapitresEnCache &&
+    (etatContenus.expiration === 0 || Date.now() < etatContenus.expiration)
+  ) {
+    return chapitresEnCache;
+  }
+  const generation = etatContenus.generation;
   const chapitres = scan();
-  memoryCache = chapitres;
+  // Si un fichier a changé pendant la lecture, on ne garde pas ce résultat.
+  if (generation === etatContenus.generation) {
+    etatContenus.chapitres = chapitres;
+    if (etatContenus.sansSurveillance) {
+      etatContenus.expiration = Date.now() + 5_000;
+    }
+  }
   return chapitres;
 }
 

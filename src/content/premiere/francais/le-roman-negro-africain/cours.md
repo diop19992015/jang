@@ -25,8 +25,8 @@ Roman écrit par des auteurs d’Afrique noire et de la diaspora, publié à par
 :::formule La chronologie en trois grandes périodes
 | Période | Dates | Thème dominant | Repères |
 | --- | --- | --- | --- |
-| **Romans de consentement** | 1930-1950 | la « mission civilisatrice », le progrès | Mongo-Beti, *Villa de mon oncle* |
-| **Romans du procès de la colonisation** | 1950-1960 | la dénonciation, la violence du système | Sembène, *Les Bouts de bois de Dieu* ; Kourouma, *Le Soleil des indépendances* |
+| **Romans de consentement** | 1930-1950 | la « mission civilisatrice », le progrès | Ousmane Socé, *Karim* (1935) |
+| **Romans du procès de la colonisation** | 1950-1960 | la dénonciation, la violence du système | Sembène, *Les Bouts de bois de Dieu* ; Oyono, *Une vie de boy* (1956) |
 | **Romans du désenchantement** | 1960-… | la déception après les indépendances, la dictature, la corruption | Kourouma, *Les Soleils des indépendances* ; Bâ, *Une si longue lettre* ; Sembène, *Xala* |
 :::
 
@@ -51,8 +51,8 @@ Premier roman africain publié (années 1930-1950), souvent écrit en français 
 - **Écriture** : français académique, récit linéaire, peu d’oralité.
 :::
 
-:::exemple Mongo-Beti, *Villa de mon oncle* (1959)
-Un « évolué » rentre au village avec les codes de la civilisation : la maison en ciment devient le symbole d’une réussite qui isole. Le roman est encore **ironique** mais pas encore révolté : c’est la marque du consentement.
+:::exemple Ousmane Socé, *Karim* (1935)
+Karim, jeune Saint-Louisien, se ruine pour séduire Marième, puis découvre à Dakar l’attrait des modes européennes avant de revenir aux valeurs de son milieu. Le roman hésite entre fascination et méfiance pour la modernité coloniale, sans révolte ouverte : c’est la marque du consentement.
 :::
 
 ## Le procès de la colonisation
@@ -87,7 +87,7 @@ Après 1960, le roman africain ne s’attaque plus au colon mais aux **nouveaux 
 :::formule Les thèmes du désenchantement
 | Thème | Traitement | Repère |
 | --- | --- | --- |
-| La **dictature** | démagogie, peur, disparitions | Kourouma, *Le Soleil des indépendances* |
+| La **dictature** | démagogie, peur, disparitions | Oyono, *Une vie de boy* (1956) |
 | La **corruption** | l’argent, le « xala » (malédiction) | Sembène, *Xala* (1973) |
 | La **femme** | critique du système patriarcal | Mariama Bâ, *Une si longue lettre* (1979) |
 | L’**exil et l’Occident** | l’intellectuel écartelé | Kourouma, *Allah n’est pas obligé* (2000) |

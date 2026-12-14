@@ -60,7 +60,7 @@ Les droits précèdent l’État (Locke : vitaux avant tout contrat). L’État 
 | Montesquieu (*L’Esprit des lois*) | « Le pouvoir arrête le pouvoir. » | séparation des pouvoirs |
 | Kant | la paix perpétuelle par les États et le droit | mondialisation et droit |
 | Senghor | « La personne humaine est le fondement de l’État. » | humanisme africain |
-| Cabral | « La culture est le fondement de la liberté. » | État postcolonial |
+| Cabral | « La libération nationale est nécessairement un acte de culture. » | État postcolonial |
 | Nkrumah | l’unité africaine comme condition de la souveraineté | contre la domination |
 
 ## Plans types

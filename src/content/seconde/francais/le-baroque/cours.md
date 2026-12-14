@@ -10,7 +10,7 @@ objectifs:
 ---
 
 :::remarque À quoi ça sert au BAC ?
-Le baroque (première moitié du XVIIᵉ siècle) est un corpus fréquent au commentaire : poètes comme Concini, Saint-Amant, Théophile de Viau, ou textes de Cirano de Bergerac. Les questions attendues : **caractéristiques du baroque** (mouvement, métamorphose, virtuosité, étonnement), **figures dominantes** (hyperbole, métaphore filée, antithèse) et **opposition au classicisme**. Savoir nommer le baroque et prouver ses traits par des citations fait gagner des points dans toutes les séries du BAC (L, S1 à S5).
+Le baroque (première moitié du XVIIᵉ siècle) est un corpus fréquent au commentaire : poètes comme Saint-Amant, Théophile de Viau, Jean de Sponde ou Agrippa d’Aubigné, ou textes de Cyrano de Bergerac. Les questions attendues : **caractéristiques du baroque** (mouvement, métamorphose, virtuosité, étonnement), **figures dominantes** (hyperbole, métaphore filée, antithèse) et **opposition au classicisme**. Savoir nommer le baroque et prouver ses traits par des citations fait gagner des points dans toutes les séries du BAC (L, S1 à S5).
 :::
 
 ## Qu’est-ce que le baroque ?
@@ -28,7 +28,7 @@ Le mot vient du portugais *barroco* (perle irrégulière) : le baroque aime ce q
 | --- | --- |
 | Peinture | **Le Bernin** (sculpture), Caravage (lumière), Rubens |
 | Musique | montées et chutes, contrepoint |
-| Littérature | **Saint-Amant**, **Concini** (Agresto), **Théophile de Viau**, Angélique de Saint-Jean |
+| Littérature | **Saint-Amant**, **Théophile de Viau**, **Jean de Sponde**, **Agrippa d’Aubigné** (*Les Tragiques*, 1616), Tristan L’Hermite |
 | Théâtre | jeunesse de Corneille (*L’Illusion comique*) |
 :::
 
@@ -45,8 +45,8 @@ Le mot vient du portugais *barroco* (perle irrégulière) : le baroque aime ce q
 | **Duel** | lumière/ombre, eau/feu | antithèses permanentes |
 :::
 
-:::exemple « Le Naufrage » de Saint-Amant (image type)
-*« La mer en furie, les flots qui se déchirent, le navire comme un jouet »* : l’image de la tempête est le cœur du baroque — elle dit le **désordre du monde** et le **mouvement total** qui emporte tout.
+:::exemple La tempête, image type du baroque
+Les poètes baroques peignent volontiers la mer en furie, les flots déchaînés, le navire ballotté comme un jouet : l’image de la tempête est le cœur du baroque — elle dit le **désordre du monde** et le **mouvement total** qui emporte tout.
 :::
 
 :::remarque La toile de fond : les guerres de religion
@@ -115,7 +115,7 @@ Non : il faut d’abord **ressentir** le mouvement (la tempête, la course, l’
 ## Ce qu’il faut retenir
 
 - Le **baroque** (1600-1650) : mouvement, métamorphose, virtuosité, goût de l’étonnement.
-- Repères : **Saint-Amant, Concini, Théophile de Viau** ; en peinture, le Bernin et Caravage.
+- Repères : **Saint-Amant, Théophile de Viau, Sponde, d’Aubigné** ; en peinture, le Bernin et Caravage.
 - Figures dominantes : **hyperbole, antithèse, métaphore filée, personnification, paradoxe**.
 - Motif fétiche : la **tempête, le naufrage, le tourbillon**, la transformation de la matière.
 - Le **duel** permanent (lumière/ombre, eau/feu) dit l’instabilité du monde.

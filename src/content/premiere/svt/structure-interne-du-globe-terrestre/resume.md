@@ -60,7 +60,7 @@ $$
 Contextes : **subduction** (ceinture de feu, explosif), **dorsale** (effusif), **point chaud** (Hawaï, Canaries).
 
 :::formule Le cas du Sénégal
-**Marge passive** : aucun volcan actif ; basaltes anciens de l’ouverture de l’Atlantique (Crétacé), **sources thermales** (gradient géothermique), sills basaltiques. Volcans actifs les plus proches : **Canaries** (point chaud).
+**Marge passive** : aucun volcan actif ; volcans éteints de la presqu’île du Cap-Vert (Tertiaire, puis **Mamelles** au Quaternaire), **sources thermales** (gradient géothermique), sills basaltiques. Volcans actifs les plus proches : archipel du **Cap-Vert** (Fogo, éruption de 2014-2015).
 :::
 
 ## Méthode express

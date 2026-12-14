@@ -105,7 +105,7 @@ Les charges $\delta+$ et $\delta-$ sont des charges **partielles**, **inférieur
 
 **12. Trois propriétés du cristal.**
 
-1. **Point de fusion élevé** ($\approx 978°\mathrm{C}$) : il faut beaucoup d’énergie pour séparer les ions du réseau.
+1. **Point de fusion élevé** ($\approx 801°\mathrm{C}$) : il faut beaucoup d’énergie pour séparer les ions du réseau.
 2. **Conductivité nulle à l’état solide**, mais **conducteur si fondu ou dissous** : seuls les ions **mobiles** transportent le courant.
 3. **Pas de molécules** : c’est un **réseau** cubique d’ions (coordination 6-6), de formule empirique $\mathrm{NaCl}$, électriquement **neutre** (autant de $\mathrm{Na^+}$ que de $\mathrm{Cl^-}$).
 

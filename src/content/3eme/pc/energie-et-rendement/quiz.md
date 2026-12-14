@@ -46,3 +46,135 @@ Quand un grille-pain est branché, quelle transformation d’énergie se produit
 - [ ] Chimique → lumineuse
 
 > L’appareil consomme de l’énergie électrique qui se transforme presque entièrement en chaleur par **effet Joule** : c’est ce qui fait chauffer les résistances du grille-pain.
+
+## Question
+
+À combien de joules correspond $1\ kWh$ ?
+
+- [ ] $1\,000\ J$
+- [ ] $3\,600\ J$
+- [x] $3{,}6 \times 10^6\ J$
+- [ ] $60\ J$
+
+> $1\ kWh = 1\,000\ W \times 3\,600\ s = 3\,600\,000\ J = 3{,}6 \times 10^6\ J$.
+
+## Question
+
+Un objet de masse $2\ kg$ se déplace à $3\ m/s$. Quelle est son énergie cinétique ?
+
+- [x] $9\ J$
+- [ ] $3\ J$
+- [ ] $18\ J$
+- [ ] $6\ J$
+
+> $E_c = \dfrac{1}{2} m v^2 = \dfrac{1}{2} \times 2 \times 3^2 = 9\ J$.
+
+## Question
+
+Une voiture de $1\,000\ kg$ roule à $10\ m/s$. Quelle est son énergie cinétique ?
+
+- [ ] $5\,000\ J$
+- [ ] $10\,000\ J$
+- [ ] $100\,000\ J$
+- [x] $50\,000\ J$
+
+> $E_c = \dfrac{1}{2} \times 1\,000 \times 10^2 = 500 \times 100 = 50\,000\ J$.
+
+## Question
+
+Un appareil fonctionne sous $220\ V$ et est traversé par un courant de $0{,}5\ A$. Quelle est sa puissance ?
+
+- [ ] $440\ W$
+- [x] $110\ W$
+- [ ] $220{,}5\ W$
+- [ ] $0{,}0023\ W$
+
+> $P = U \times I = 220 \times 0{,}5 = 110\ W$.
+
+## Question
+
+Une lampe de $100\ W$ fonctionne pendant $60\ s$. Quelle énergie consomme-t-elle ?
+
+- [ ] $160\ J$
+- [ ] $1{,}67\ J$
+- [x] $6\,000\ J$
+- [ ] $100\ J$
+
+> $W = P \times t = 100 \times 60 = 6\,000\ J$ (durée en secondes).
+
+## Question
+
+Une lampe de $60\ W$ reste allumée $5\ h$. Quelle énergie consomme-t-elle en $kWh$ ?
+
+- [x] $0{,}3\ kWh$
+- [ ] $300\ kWh$
+- [ ] $12\ kWh$
+- [ ] $3\ kWh$
+
+> $P = 0{,}06\ kW$ et $t = 5\ h$ : $W = 0{,}06 \times 5 = 0{,}3\ kWh$.
+
+## Question
+
+Un élève trouve un rendement de $120\ \%$ pour un moteur. Que peut-on conclure ?
+
+- [ ] Le moteur est excellent.
+- [ ] Le moteur crée de l'énergie.
+- [x] Il y a une erreur : un rendement ne peut pas dépasser $100\ \%$.
+- [ ] Il faut multiplier encore par $100$.
+
+> L'énergie utile est toujours inférieure ou égale à l'énergie fournie : $\eta \leq 1$, soit au plus $100\ \%$.
+
+## Question
+
+Un appareil reçoit $500\ J$ et fournit $350\ J$ d'énergie utile. Quelle est l'énergie perdue ?
+
+- [ ] $850\ J$
+- [x] $150\ J$
+- [ ] $0{,}7\ J$
+- [ ] $350\ J$
+
+> $E_{\text{pertes}} = E_{\text{fournie}} - E_{\text{utile}} = 500 - 350 = 150\ J$ (souvent sous forme de chaleur).
+
+## Question
+
+Quelle transformation d'énergie réalise un panneau solaire photovoltaïque ?
+
+- [ ] Énergie électrique → énergie lumineuse
+- [ ] Énergie chimique → énergie électrique
+- [ ] Énergie thermique → énergie cinétique
+- [x] Énergie lumineuse → énergie électrique
+
+> Le panneau reçoit la lumière du Soleil et produit un courant électrique.
+
+## Question
+
+Avant de calculer une énergie cinétique, comment convertit-on une masse de $500\ g$ ?
+
+- [ ] $500\ g = 5\ kg$
+- [ ] $500\ g = 50\ kg$
+- [x] $500\ g = 0{,}5\ kg$
+- [ ] $500\ g = 0{,}05\ kg$
+
+> $1\ kg = 1\,000\ g$, donc $500\ g = 0{,}5\ kg$. Les formules d'énergie demandent des kilogrammes.
+
+## Question
+
+Un objet a une énergie cinétique de $20\ J$ et une énergie potentielle de $30\ J$. Quelle est son énergie mécanique ?
+
+- [ ] $10\ J$
+- [ ] $600\ J$
+- [x] $50\ J$
+- [ ] $1{,}5\ J$
+
+> $E_m = E_c + E_p = 20 + 30 = 50\ J$.
+
+## Question
+
+Si la vitesse d'un objet double, que devient son énergie cinétique ?
+
+- [ ] Elle double.
+- [ ] Elle reste la même.
+- [ ] Elle est divisée par $2$.
+- [x] Elle est multipliée par $4$.
+
+> $E_c = \dfrac{1}{2} m v^2$ : la vitesse est au **carré**. Avec $2v$, on obtient $(2v)^2 = 4v^2$, donc $E_c$ est multipliée par $4$.

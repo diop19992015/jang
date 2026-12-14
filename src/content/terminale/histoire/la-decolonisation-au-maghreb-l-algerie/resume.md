@@ -21,7 +21,7 @@ demo: false
 | 1957 | **Bataille d’Alger** : torture, répression urbaine |
 | juin 1958 | Retour de **De Gaulle** au pouvoir (Ve République) |
 | janv. 1960 | **Semaine des barricades** (ultras contre De Gaulle) |
-| avr. 1961 | Putsch d’Alger ; création de l’**OAS** |
+| févr.-avr. 1961 | Création de l’**OAS** ; putsch des généraux à Alger |
 | 17 oct. 1961 | Répression de la manifestation algérienne à Paris |
 | **18 mars 1962** | **Accords d’Évian** |
 | **5 juillet 1962** | **Indépendance de l’Algérie** |
@@ -40,7 +40,7 @@ demo: false
 :::formule Les acteurs
 - **Messali Hadj** (MTLD) : pionnier du nationalisme, puis critique du FLN.
 - **Ferhat Abbas** (UDMA) : manifeste de 1943, légaliste avant de rallier le FLN.
-- **Le FLN / ALN** (1954) : Krim Belkacem, Larbi Ben M'hidi, Ahmed Ben Bella (« groupe des six »).
+- **Le FLN / ALN** (1954) : le « groupe des six » (Mohamed Boudiaf, Krim Belkacem, Larbi Ben M'hidi, Mostefa Ben Boulaïd, Didouche Mourad, Rabah Bitat) ; Ahmed Ben Bella, chef historique, devient le premier président.
 - **Général De Gaulle** : au pouvoir en 1958, annonce l’autodétermination (1959), signe Évian (1962).
 - **OAS** : armée secrète des ultras, attentats 1961-1962.
 - **Mohammed V** (Maroc), **Habib Bourguiba** (Tunisie) : voie négociée des protectorats.
@@ -49,9 +49,9 @@ demo: false
 :::formule Le bilan chiffré de la guerre (1954-1962)
 - Algériens : des **centaines de milliers de morts** (estimations de 300 000 à 1 million).
 - Français : environ **25 000 à 30 000** morts.
-- Déplacés : près de **2 millions** d’Algériens (campements de regroupement).
+- Déplacés : près de **2 millions** d’Algériens (camps de regroupement).
 - Européens partis en 1962 : **1 million** de pieds-noirs ; abandons des **harkis**.
-- Durée : **6 ans et 7 mois** de guerre.
+- Durée : plus de **7 ans** de guerre (novembre 1954 - mars 1962).
 :::
 
 ## Méthode express

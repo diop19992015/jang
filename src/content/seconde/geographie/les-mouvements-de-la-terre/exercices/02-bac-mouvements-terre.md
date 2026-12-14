@@ -15,9 +15,9 @@ indices:
 
 **Document A.** Schéma de la Terre en orbite autour du Soleil, avec quatre positions annotées (21 mars, 21 juin, 23 septembre, 22 décembre) et l’axe incliné.
 
-**Document B.** « À Dakar, le Soleil se lève vers 6 h 40 en décembre et vers 6 h 30 en juillet ; les jours sont plus longs en été. » (D’après les éphémérides de la Direction de la météorologie nationale.)
+**Document B.** « À Dakar, le Soleil se lève vers 7 h 30 en décembre et vers 6 h 50 en juillet ; les jours sont plus longs en été. » (D’après les éphémérides de la Direction de la météorologie nationale.)
 
-**Document C.** Carte du monde avec les fuseaux horaires et le méridien de Greenwich ; le Sénégal figure au fuseau −1.
+**Document C.** Carte du monde avec les fuseaux horaires et le méridien de Greenwich ; le Sénégal, situé dans le fuseau théorique −1, a pour heure légale celle de Greenwich (UTC+0).
 
 **Partie A. Étude des documents** (8 points)
 1. Identifiez la nature de chaque document. (3 pts)
@@ -49,7 +49,7 @@ La position où les rayons sont **directs sur le tropique du Cancer** correspond
 
 **3. Le fuseau du Sénégal (2 pts).**
 
-Dakar se trouvant au fuseau **−1** (15° Ouest), il est **11 h** à Dakar quand il est **midi à Greenwich** (écart d’1 heure). Paris étant en hiver au fuseau **+1**, l’écart total entre Paris et Dakar est de **2 heures** : quand il est 14 h à Paris, il est **12 h à Dakar**.
+Le Sénégal applique l’**heure de Greenwich** (UTC+0) toute l’année : quand il est **midi à Greenwich**, il est **midi à Dakar**, même si sa longitude (≈ 17° Ouest) le place dans le fuseau théorique −1. Paris étant en hiver à **UTC+1**, l’écart entre Paris et Dakar est de **1 heure** : quand il est 14 h à Paris, il est **13 h à Dakar** (2 heures d’écart en été).
 
 **4. Rotation et révolution (3 pts).**
 
@@ -61,7 +61,7 @@ Le Sénégal (12° à 17° **Nord**) se trouve **entre les tropiques** : les ray
 
 **6. Synthèse (6 pts).**
 
-Les mouvements de la Terre commandent la vie au Sénégal. Par la **rotation**, le pays a son **fuseau horaire** (−1 : le méridien de 15° Ouest le traverse) et l’alternance jour/nuit qui règle les travaux des champs et l’heure de Dakar (2 h d’écart avec Paris). Par la **révolution** et l’inclinaison de l’axe, le Soleil parcoure les tropiques et détermine le seul rythme qui compte ici : celui de l’eau. En été boréal, le zénith solaire déclenche l’**hivernage**, que l’agriculture (mil, arachide, riz de Casamance) attend pour semer ; en hiver, la **saison sèche** impose l’élevage et l’irrigation. Ainsi, loin d’être une notion abstraite, l’astronomie explique le calendrier agricole, social et économique du pays.
+Les mouvements de la Terre commandent la vie au Sénégal. Par la **rotation**, le pays a son **heure** (heure légale de Greenwich, alors que sa longitude le place dans le fuseau théorique −1) et l’alternance jour/nuit qui règle les travaux des champs (1 h d’écart avec Paris en hiver). Par la **révolution** et l’inclinaison de l’axe, le Soleil parcoure les tropiques et détermine le seul rythme qui compte ici : celui de l’eau. En été boréal, le zénith solaire déclenche l’**hivernage**, que l’agriculture (mil, arachide, riz de Casamance) attend pour semer ; en hiver, la **saison sèche** impose l’élevage et l’irrigation. Ainsi, loin d’être une notion abstraite, l’astronomie explique le calendrier agricole, social et économique du pays.
 
 :::erreur Les erreurs qui coûtent des points
 1. Expliquer les saisons par la **distance Terre-Soleil**.

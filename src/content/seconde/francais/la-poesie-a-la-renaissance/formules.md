@@ -23,7 +23,7 @@
 | Modèles | Marot, la Lyre | Horace, Ovide, **Pétrarque** |
 | Langue | français déjà assuré | enrichir le français (manifeste) |
 | Formes | épigramme, ballade, blason | **sonnet**, **ode** |
-| Repères | Marot, Sève, Labé, Magny | Du Bellay, Ronsard |
+| Repères | Marot, Scève, Labé, Magny | Du Bellay, Ronsard |
 :::
 
 :::formule Le manifeste en trois exigences
@@ -40,7 +40,7 @@
 | Sonnet | 14 vers : 2 quatrains + 2 tercets | italien, coupe 8+6 | Ronsard, Labé |
 | Ode | strophes régulières | chant d’élévation, *carpe diem* | Ronsard |
 | Blason | louange d’un membre féminin | comparaisons, galanterie | Marot |
-| Contre-blason | moquerie du même objet | dérision, satire | Théophile de Viau |
+| Contre-blason | moquerie du même objet | dérision, satire | Marot (*Le Blason du laid tétin*) |
 | Épigramme | vers bref | pointe d’esprit | Marot |
 | Élégie / chanson | plainte amoureuse | mélancolie, dialogue | Louise Labé |
 :::
@@ -62,7 +62,7 @@ La Renaissance hérite du **sonnet** médiéval et italien, mais elle aussi exp�
 2. Quelle est la forme exacte (nombre de vers, rimes) ?
 3. Quelles figures dominent et quel effet produisent-elles ?
 4. Le texte illustre-t-il le programme pléiadin (français enrichi, Antiques imités) ?
-5. Quel lien avec la *carpe diem*, l’amour ou la patrie ?
+5. Quel lien avec le *carpe diem*, l’amour ou la patrie ?
 :::
 
 :::formule Mots de liaison pour la rédaction

@@ -22,7 +22,7 @@ Mouvement culturel des Noirs américains : écrire, peindre ou jouer, c’est **
 - **Great Migration** : Noirs du Sud vers les villes du Nord.
 - **Ségrégation** (lois Jim Crow) et **lynchage**.
 - **NAACP** (1909) et **W.E.B. Du Bois** : la « double conscience ».
-- **Harlem** (New-York) : capitale culturelle noire.
+- **Harlem** (New York) : capitale culturelle noire.
 :::
 
 :::formule Les arts et les repères

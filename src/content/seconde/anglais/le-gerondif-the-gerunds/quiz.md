@@ -46,3 +46,135 @@ Complétez : *She is used ……… (get) up early every morning.*
 - [x] *to getting*
 
 > ***Be used to*** signifie « être habitué à » : le ***to*** est une **préposition**, donc suivi du gérondif → ***to getting***. Attention à ne pas confondre avec ***used to + base verbale*** (habitude passée : *She used to get up late*).
+
+## Question
+
+Complétez : « I enjoy ……… novels. »
+
+- [ ] to read
+- [x] reading
+- [ ] read
+- [ ] to reading
+
+> *Enjoy* est suivi de *-ing*.
+
+## Question
+
+Complétez : « She decided ……… law at university. »
+
+- [ ] studying
+- [x] to study
+- [ ] study
+- [ ] studied
+
+> *Decide* est suivi de *to* + base verbale.
+
+## Question
+
+Complétez : « He avoided ……… the question. »
+
+- [ ] to answer
+- [x] answering
+- [ ] answer
+- [ ] answered
+
+> *Avoid* est suivi de *-ing*.
+
+## Question
+
+Complétez : « Would you mind ……… the window? »
+
+- [ ] to open
+- [x] opening
+- [ ] open
+- [ ] opened
+
+> *Mind* est suivi de *-ing* : « Cela vous dérangerait-il d'ouvrir… ? »
+
+## Question
+
+Complétez : « The new museum is worth ……… . »
+
+- [ ] to visit
+- [x] visiting
+- [ ] visit
+- [ ] to visiting
+
+> *Be worth* + *-ing* : « valoir la peine de ».
+
+## Question
+
+Complétez : « I can't help ……… when I watch this film. »
+
+- [ ] to laugh
+- [x] laughing
+- [ ] laugh
+- [ ] laughed
+
+> *Can't help* + *-ing* : « ne pas pouvoir s'empêcher de ».
+
+## Question
+
+Complétez : « After many efforts, she managed ……… the exam. »
+
+- [ ] passing
+- [x] to pass
+- [ ] pass
+- [ ] passed
+
+> *Manage* est suivi de *to* + base verbale : « réussir à ».
+
+## Question
+
+Complétez : « Remember ……… the lights before you leave. » (n'oublie pas de)
+
+- [ ] switching off
+- [x] to switch off
+- [ ] switch off
+- [ ] switched off
+
+> *Remember to* : action à faire ; *remember -ing* : souvenir d'un fait passé.
+
+## Question
+
+Complétez : « I remember ……… him at your wedding. » (je me souviens de l'avoir rencontré)
+
+- [ ] to meet
+- [x] meeting
+- [ ] meet
+- [ ] to meeting
+
+> Le souvenir d'une action passée s'exprime avec *-ing*.
+
+## Question
+
+Complétez : « He left without ……… goodbye. »
+
+- [ ] to say
+- [x] saying
+- [ ] say
+- [ ] said
+
+> Après une préposition, on emploie toujours *-ing*.
+
+## Question
+
+Complétez : « ……… every day is good for your health. »
+
+- [ ] Swim
+- [x] Swimming
+- [ ] To swimming
+- [ ] Swam
+
+> Le gérondif peut être sujet du verbe.
+
+## Question
+
+Complétez : « The rain prevented us ……… the match. »
+
+- [ ] to play
+- [x] from playing
+- [ ] of playing
+- [ ] play
+
+> *Prevent somebody from* + *-ing* : « empêcher quelqu'un de ».

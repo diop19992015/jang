@@ -46,3 +46,135 @@ Pourquoi dit-on que l’Afrique est « le berceau de l’humanité » ?
 - [ ] Parce que l’écriture y est née
 
 > Le berceau repose sur les preuves fossiles : les plus anciens ancêtres de l’homme (Toumaï, Lucy) et les plus anciens *Homo sapiens* (Jebel Irhoud, Omo Kibish) sont africains, d’où les migrations ultérieures.
+
+## Question
+
+Dans quel pays a été découvert Toumaï en 2001 ?
+
+- [ ] En Éthiopie
+- [x] Au Tchad
+- [ ] Au Kenya
+- [ ] En Afrique du Sud
+
+> Il a été trouvé dans le désert du Djourab.
+
+## Question
+
+Que signifie « Toumaï » en langue goran ?
+
+- [ ] Grand singe
+- [x] Espoir de vie
+- [ ] Premier homme
+- [ ] Fils du désert
+
+> C'est le nom donné aux enfants nés juste avant la saison sèche.
+
+## Question
+
+En quelle année Lucy a-t-elle été découverte en Éthiopie ?
+
+- [ ] 1924
+- [x] 1974
+- [ ] 2001
+- [ ] 2017
+
+> Elle a été trouvée dans la région de l'Afar, à Hadar.
+
+## Question
+
+À quel groupe appartient Lucy ?
+
+- [ ] *Homo sapiens*
+- [x] Les australopithèques
+- [ ] Les Néandertaliens
+- [ ] *Homo erectus*
+
+> Australopithèque signifie « singe du sud ».
+
+## Question
+
+Qu'est-ce que la bipédie ?
+
+- [ ] La capacité de grimper aux arbres.
+- [x] La marche debout sur deux jambes.
+- [ ] La fabrication d'outils.
+- [ ] La maîtrise du feu.
+
+> C'est l'un des premiers caractères de la lignée humaine.
+
+## Question
+
+Quelles empreintes fossiles de Tanzanie, vieilles d'environ $3{,}6$ millions d'années, prouvent la bipédie ?
+
+- [ ] Les empreintes de Lascaux
+- [x] Les empreintes de Laetoli
+- [ ] Les empreintes de Gorée
+- [ ] Les empreintes du Sahara
+
+> Elles ont été laissées dans de la cendre volcanique.
+
+## Question
+
+Quelle espèce humaine est associée aux premiers outils de pierre taillée (galets aménagés) ?
+
+- [x] *Homo habilis*
+- [ ] *Homo sapiens*
+- [ ] Toumaï
+- [ ] Lucy
+
+> Son nom signifie « homme habile ».
+
+## Question
+
+Quelle espèce humaine maîtrise le feu et fabrique des bifaces ?
+
+- [ ] Les australopithèques
+- [x] *Homo erectus*
+- [ ] Toumaï
+- [ ] *Homo habilis* uniquement
+
+> Elle est aussi la première à sortir d'Afrique.
+
+## Question
+
+Quelle science étudie les fossiles ?
+
+- [ ] La sociologie
+- [x] La paléontologie
+- [ ] La géographie
+- [ ] La démographie
+
+> Les paléoanthropologues étudient plus précisément les fossiles humains.
+
+## Question
+
+Dans quelle grande région d'Afrique de l'Est a-t-on trouvé de nombreux fossiles d'hominidés ?
+
+- [ ] Le delta du Nil
+- [x] La vallée du Rift
+- [ ] Le désert du Namib
+- [ ] Le bassin du Congo
+
+> Les dépôts volcaniques y ont bien conservé et daté les fossiles.
+
+## Question
+
+En quelle année a été annoncée la découverte des fossiles d'*Homo sapiens* de Jebel Irhoud, vieux d'environ $315\,000$ ans ?
+
+- [ ] 1974
+- [ ] 2001
+- [x] 2017
+- [ ] 1950
+
+> Cette découverte au Maroc a vieilli l'âge connu de notre espèce.
+
+## Question
+
+Que montre la répartition des fossiles les plus anciens sur la planète ?
+
+- [ ] Que l'homme est apparu en Europe.
+- [x] Que les premiers hommes sont apparus en Afrique avant de peupler les autres continents.
+- [ ] Que l'homme est apparu partout en même temps.
+- [ ] Que l'Amérique est le berceau de l'humanité.
+
+> Tous les êtres humains actuels ont des ancêtres africains.

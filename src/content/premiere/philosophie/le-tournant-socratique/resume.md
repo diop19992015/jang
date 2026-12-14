@@ -22,7 +22,7 @@ Protagoras (« l’homme est la mesure de toute chose ») · Gorgias (le discour
 - **Maïeutique** : faire naître la vérité par les questions.
 - **Ironie** : feindre l’ignorance pour montrer que l’autre ne sait pas.
 - **Définition** : chercher l’essence (*qu’est-ce que la justice ?*).
-- **« Je ne sais que je ne sais rien »** : l’humilité comme commencement du savoir.
+- **« Je sais que je ne sais rien »** : l’humilité comme commencement du savoir.
 - **« Nul n’est méchant volontairement »** : le mal vient de l’ignorance du bien.
 - Meurt en buvant la **ciguë** pour respecter la loi.
 :::

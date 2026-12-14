@@ -46,3 +46,135 @@ Dans « The old bus broke down on the road », que signifie *broke down* ?
 - [ ] s’est garé
 
 > *break down* = **tomber en panne** (véhicule, machine) ou « se briser ». Ici le sujet est un bus : il a cessé de rouler. On ne traduit jamais mot à mot (*break* = briser, *down* = vers le bas).
+
+## Question
+
+Complétez : « I was born ___ 2011. »
+
+- [ ] on
+- [ ] at
+- [x] in
+- [ ] by
+
+> *In* + année, mois, saison : *in 2011*, *in May*.
+
+## Question
+
+Complétez : « The party is ___ Saturday. »
+
+- [ ] in
+- [x] on
+- [ ] at
+- [ ] to
+
+> *On* + jour ou date : *on Monday*, *on 4 April*.
+
+## Question
+
+Complétez : « She lives ___ Kaolack. »
+
+- [ ] at
+- [x] in
+- [ ] on
+- [ ] to
+
+> *In* + ville ou pays.
+
+## Question
+
+Complétez : « The book is ___ the table. »
+
+- [x] on
+- [ ] in
+- [ ] at
+- [ ] into
+
+> *On* = sur (avec contact).
+
+## Question
+
+Que signifie le phrasal verb *give up* ?
+
+- [ ] donner
+- [x] abandonner, renoncer
+- [ ] monter
+- [ ] rendre
+
+> *He gave up smoking* : il a arrêté de fumer.
+
+## Question
+
+Que signifie *look for* ?
+
+- [ ] regarder
+- [x] chercher
+- [ ] s'occuper de
+- [ ] admirer
+
+> *I'm looking for my keys.*
+
+## Question
+
+Que signifie *turn off* ?
+
+- [ ] allumer
+- [x] éteindre
+- [ ] tourner à gauche
+- [ ] monter le son
+
+> *Turn off the light* ; contraire : *turn on*.
+
+## Question
+
+Que signifie *get up* ?
+
+- [x] se lever
+- [ ] se coucher
+- [ ] partir
+- [ ] monter dans un bus
+
+> *I get up at 6 every morning.*
+
+## Question
+
+Que signifie *find out* ?
+
+- [ ] perdre
+- [x] découvrir, apprendre
+- [ ] sortir
+- [ ] trouver par hasard un objet
+
+> *She found out the truth.*
+
+## Question
+
+Complétez : « Please, ___ your coat. It's cold. »
+
+- [ ] put off
+- [x] put on
+- [ ] put up
+- [ ] put down
+
+> *Put on* = mettre (un vêtement) ; *take off* = enlever.
+
+## Question
+
+Complétez : « He is afraid ___ dogs. »
+
+- [ ] from
+- [ ] about
+- [x] of
+- [ ] with
+
+> *Afraid of* : avoir peur de.
+
+## Question
+
+Complétez : « We arrived ___ the airport at 10. »
+
+- [ ] to
+- [x] at
+- [ ] on
+- [ ] into
+
+> *Arrive at* + lieu précis ; *arrive in* + ville ou pays. Jamais *arrive to*.

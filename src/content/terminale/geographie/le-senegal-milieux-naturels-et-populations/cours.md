@@ -39,10 +39,10 @@ Le Sénégal occupe l’**angle nord-ouest de l’Afrique de l’Ouest** : ouver
 | --- | --- | --- | --- | --- |
 | **Sahélien** | nord (Matam, Matam, Kanel) | plaines sableuses, sols pauvres | semi-aride, pluies < 400 mm | élevage extensif (bovins, ovins), mil |
 | **Soudanien** | centre (Kaolack, Tambacounda) | plaines, sols fersiallitiques | de 400 à 800 mm | arachide, mil, sorgho, élevage |
-| **Guinéen** | sud-est (Kédougou) | sols plus fertiles, forêts | > 800 mm | cacao, café, riz, forêt |
+| **Guinéen** | sud-est (Kédougou) | sols plus fertiles, forêts | > 800 mm | riz, maïs, coton, forêt |
 | **Littoral et delta** | ouest et embouchures | sables, mangroves, bolongs | océanique humide | pêche, riziculture (Saloum, Casamance) |
-| **Niayes** | côte entre Dakar et Saint-Louis | terres basses irriguées | humidité élevée | maraîchage, arachide irriguée |
-| **Casamance** | sud, fleuve Casamance | terres fertiles | guinéen humide | riz, cacao, agrumes, tourisme |
+| **Niayes** | côte entre Dakar et Saint-Louis | terres basses irriguées | humidité élevée | maraîchage irrigué |
+| **Casamance** | sud, fleuve Casamance | terres fertiles | guinéen humide | riz, anacarde, agrumes, tourisme |
 :::
 
 :::formule Les fleuves et l’eau
@@ -56,7 +56,7 @@ Le Sénégal occupe l’**angle nord-ouest de l’Afrique de l’Ouest** : ouver
 :::
 
 :::definition Zone de Niayes
-Bande de terres basses et humides le long de la côte entre Dakar et Saint-Louis, irriguée par les eaux du Lac de Guiers, où se développent le maraîchage et l’arachide : c’est le **jardin maraîcher du Sénégal**.
+Bande de terres basses et humides le long de la côte entre Dakar et Saint-Louis, où des cuvettes humides entre les dunes et une nappe phréatique peu profonde permettent le maraîchage : c’est le **jardin maraîcher du Sénégal**.
 :::
 
 ## Le climat : des pluies qui déterminent tout
@@ -66,7 +66,7 @@ Bande de terres basses et humides le long de la côte entre Dakar et Saint-Louis
 | --- | --- | --- | --- |
 | **Sahélienne** (nord) | saison sèche très longue (8-9 mois) | 100 à 400 mm | élevage, mil, date (niébé) |
 | **Soudanienne** (centre) | saison sèche + mousson (juillet-octobre) | 400 à 800 mm | arachide, mil, sorgho |
-| **Guinéenne** (sud-est, Casamance) | saison humide plus longue | 800 à 1 500 mm | riz, cacao, café, agrumes |
+| **Guinéenne** (sud-est, Casamance) | saison humide plus longue | 800 à 1 500 mm | riz, agrumes, mangues, anacarde |
 :::
 
 :::formule L’isohyète, clef de lecture des milieux
@@ -94,7 +94,7 @@ Les pluies varient fort d’une année à l’autre (sécheresses 1970-1990), ce
 | **Fleuves (Sénégal, Casamance)** | moyenne à forte | eau, agriculture, frontalières |
 | **Nord-est (Matam, Guidimaka)** | faible | climat semi-aride, sols pauvres |
 | **Sud-est (Kédougou, Saraya)** | moyenne | forêts, mines d’or, cultures |
-| **Centre-est (ferme du Niayolo)** | faible | élevage extensif |
+| **Ferlo (centre-nord)** | faible | élevage extensif |
 :::
 
 :::formule Les facteurs de peuplement
@@ -112,7 +112,7 @@ Les pluies varient fort d’une année à l’autre (sécheresses 1970-1990), ce
 - **Effectif** : environ 18 millions d’habitants.
 - **Croissance** : environ 2,5 %/an (doublement en 28 ans).
 - **Jeunesse** : environ **42 % de moins de 15 ans**.
-- **Urbanisation** : environ 49 % (Dakar et sa banlieue = plus du tiers des habitants).
+- **Urbanisation** : environ 49 % (la région de Dakar regroupe plus d’un habitant sur cinq).
 - **Groupes ethniques** : Wolof (majoritaire), Serer, Peul, Toucouleur, Diola, Mandingue, Soninké, Lébou.
 :::
 
@@ -134,10 +134,10 @@ Le peuplement est **très inégal** : la péninsule du Cap-Vert concentre l’es
 | --- | --- | --- |
 | **Péninsule du Cap-Vert** | administration, services, industrie, port, pêche | Dakar, Pikine, Rufisque |
 | **Pôle de Thiès** | universités, industries, arachide | Thiès |
-| **Côte des Niayes** | maraîchage, élevage, arachide irriguée | Niayes, Mbour |
+| **Côte des Niayes** | maraîchage, élevage, arboriculture | Niayes, Mbour |
 | **Bassin arachidier** | arachide, mil | Kaolack, Diourbel, Touba |
 | **Fleuves** | riz, élevage, pêche | Saint-Louis, Tambacounda |
-| **Casamance** | riz, cacao, tourisme | Ziguinchor |
+| **Casamance** | riz, anacarde, tourisme | Ziguinchor |
 | **Nord-est et centre-est** | élevage extensif, or | Matam, Kédougou |
 :::
 
@@ -153,7 +153,7 @@ Le peuplement est **très inégal** : la péninsule du Cap-Vert concentre l’es
 
 - Le Sénégal (196 722 km², 18 millions d’habitants) s’organise du **nord sahélien au sud guinéen**, de la côte à l’intérieur.
 - **Trois zones climatiques** déterminées par les pluies : sahélienne (< 400 mm), soudanienne (400-800 mm), guinéenne (> 800 mm) — la mousson va de juillet à octobre.
-- Les **milieux** : sahélien (élevage, mil), soudanien (arachide), guinéen (riz, cacao), littoral et delta (pêche, mangroves), Niayes (maraîchage), Casamance.
+- Les **milieux** : sahélien (élevage, mil), soudanien (arachide), guinéen (riz, anacarde), littoral et delta (pêche, mangroves), Niayes (maraîchage), Casamance.
 - La population est **très inégalement répartie** : la péninsule du Cap-Vert, Thiès et les Niayes sont denses ; le nord-est et le centre-est sont clairsemés.
 - Facteurs du peuplement : **eau, climat, littoral et port, histoire agricole, ressources**.
 - Le Sénégal est **jeune** (42 % de moins de 15 ans) et **urbain** (≈ 49 %), avec une capitale hypertrophiée (Dakar).

@@ -46,3 +46,135 @@ Quelle est la première étape de la fécondation in vitro après la stimulation
 - [ ] La congélation des embryons
 
 > Après la **stimulation ovarienne** (hormones pour faire mûrir plusieurs follicules), vient la **ponction folliculaire** qui permet de prélever les **ovocytes**. Ils sont ensuite mis en contact avec les spermatozoïdes (fécondation in vitro ou ICSI), suivent une **segmentation** puis sont transférés dans l’utérus.
+
+## Question
+
+Quel micro-organisme est utilisé pour faire lever la pâte à pain ?
+
+- [ ] Une bactérie lactique
+- [x] La levure
+- [ ] Un virus
+- [ ] Une algue
+
+> Sa fermentation alcoolique dégage du dioxyde de carbone.
+
+## Question
+
+Sur quel type de division repose le bouturage ?
+
+- [ ] La méiose
+- [x] La mitose
+- [ ] La fécondation
+- [ ] La conjugaison bactérienne
+
+> Les plantes obtenues sont génétiquement identiques à la plante mère.
+
+## Question
+
+Qu'est-ce qu'un OGM ?
+
+- [ ] Un organisme issu d'un croisement naturel
+- [x] Un organisme dont le génome a été modifié par l'introduction d'un gène étranger
+- [ ] Un organisme malade
+- [ ] Un organisme cloné sans modification
+
+> On parle aussi d'organisme transgénique.
+
+## Question
+
+À quoi sert la PCR ?
+
+- [ ] À couper l'ADN
+- [x] À copier un fragment d'ADN en un très grand nombre d'exemplaires
+- [ ] À colorer les chromosomes
+- [ ] À fusionner deux cellules
+
+> Elle sert aux tests de diagnostic et à l'identification génétique.
+
+## Question
+
+Quel est le rôle d'un plasmide en génie génétique ?
+
+- [ ] Couper l'ADN
+- [x] Servir de vecteur pour introduire un gène dans une bactérie
+- [ ] Amplifier l'ADN
+- [ ] Détruire les bactéries
+
+> L'ADN ligase soude le gène dans le plasmide.
+
+## Question
+
+Quelle enzyme soude un fragment d'ADN dans un plasmide ?
+
+- [ ] L'enzyme de restriction
+- [x] L'ADN ligase
+- [ ] L'amylase
+- [ ] La pepsine
+
+> Les enzymes de restriction, elles, coupent l'ADN.
+
+## Question
+
+Quelle hormone produit-on aujourd'hui grâce à des bactéries génétiquement modifiées ?
+
+- [ ] L'adrénaline
+- [x] L'insuline humaine
+- [ ] La testostérone naturelle
+- [ ] Le cortisol
+
+> Elle sert à traiter les diabétiques.
+
+## Question
+
+Qu'est-ce qu'une cellule souche ?
+
+- [ ] Une cellule morte
+- [x] Une cellule non spécialisée capable de se diviser et de donner divers types de cellules
+- [ ] Un globule rouge
+- [ ] Un gamète
+
+> On les trouve dans l'embryon et dans certains tissus adultes, comme la moelle osseuse.
+
+## Question
+
+Dans le clonage par transfert de noyau, que fait-on à l'ovocyte receveur ?
+
+- [ ] On le féconde
+- [x] On retire son noyau
+- [ ] On double ses chromosomes
+- [ ] On le congèle définitivement
+
+> On y introduit ensuite le noyau d'une cellule du donneur.
+
+## Question
+
+Comment s'appelait la brebis, premier mammifère cloné à partir d'une cellule adulte (1996) ?
+
+- [ ] Laïka
+- [x] Dolly
+- [ ] Lucy
+- [ ] Molly
+
+> Elle est née en Écosse.
+
+## Question
+
+Qu'est-ce que la fécondation in vitro (FIV) ?
+
+- [ ] Une fécondation dans l'utérus
+- [x] Une fécondation réalisée en laboratoire, suivie du transfert de l'embryon dans l'utérus
+- [ ] Un clonage
+- [ ] Une méthode de contraception
+
+> Elle aide des couples ayant des problèmes de fertilité.
+
+## Question
+
+Quelle inquiétude soulèvent les cultures OGM ?
+
+- [ ] Elles sont toujours toxiques
+- [x] La dissémination des gènes modifiés dans l'environnement et la dépendance des agriculteurs aux semences
+- [ ] Elles ne poussent jamais
+- [ ] Elles ne contiennent pas d'ADN
+
+> Leur usage est encadré par la loi dans de nombreux pays.

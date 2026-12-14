@@ -17,14 +17,14 @@ objectifs:
 | *no matter what* | quoi que, peu importe quoi | *No matter what happens, I will go.* |
 | *no matter who* | qui que ce soit | *No matter who calls, I am busy.* |
 | *no matter where* | où que | *No matter where you live, revise.* |
-| *no matter when* | quand que | *No matter when you come, wait here.* |
+| *no matter when* | peu importe quand | *No matter when you come, wait here.* |
 | *no matter how* | quel que, comment que | *No matter how hard it is, try.* |
 | *no matter which* | quel que, lequel que | *No matter which road you take, arrive early.* |
 :::
 
 :::formule Les mots en -ever
 - *what → **whatever*** (quoi que) ; *who → **whoever*** (qui que ce soit)
-- *where → **wherever*** (où que) ; *when → **whenever*** (quand que)
+- *where → **wherever*** (où que) ; *when → **whenever*** (à quelque moment que)
 - *how → **however*** (quel que…, cependant) ; *which → **whichever*** (quel que)
 
 Exemple : ***Whatever you say**, I will not change my mind.* = *No matter what you say…*

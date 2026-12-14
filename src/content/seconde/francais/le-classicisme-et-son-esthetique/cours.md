@@ -26,7 +26,7 @@ $$
 \text{Utile} + \text{dulci} = \text{instruire} + \text{plaire}
 $$
 
-La citation vient d’**Horace** (*Art poétique*) : une œuvre doit être **agréable** (plaire) et **utile** (donner une leçon). Boileau la reprend : *« Ce qui se conçoit bien s’énonce clairement. »*
+La citation vient d’**Horace** (*Art poétique*) : une œuvre doit être **agréable** (plaire) et **utile** (donner une leçon). Boileau la reprend : *« Ce que l’on conçoit bien s’énonce clairement. »*
 :::
 
 :::remarque Le naturel recherché
@@ -82,7 +82,7 @@ Les trois unités sont **des règles d’écriture**, pas des lois naturelles : 
 :::
 
 :::remarque Boileau, la voix des règles
-*« Ce qui se conçoit bien s’énonce clairement et les mots pour le dire arrivent aisément. »* — Boileau impose la **clarté** de l’expression comme condition de la vérité : la raison se lit dans la phrase.
+*« Ce que l’on conçoit bien s’énonce clairement et les mots pour le dire arrivent aisément. »* — Boileau impose la **clarté** de l’expression comme condition de la vérité : la raison se lit dans la phrase.
 :::
 
 ## Le style classique

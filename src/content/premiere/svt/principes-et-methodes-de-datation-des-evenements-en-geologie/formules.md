@@ -73,8 +73,8 @@ Le **carbone 14** (5730 ans) ne peut dater que des matériaux organiques **réce
 | --- | --- | --- | --- |
 | **Précambrienne** | — | 4,6 Ga → 541 Ma | première vie (≈ 3,5 Ga) |
 | **Paléozoïque** | Cambrien → Permien | 541 Ma | explosion animale, premiers vertébrés |
-| **Mésozoïque** | Trias → Crétacé | 252 Ma | dinosaures ; **phosphates** (Crétacé) |
-| **Cénozoïque** | Paléogène → Quaternaire | 66 Ma | mammifères, hominiens |
+| **Mésozoïque** | Trias → Crétacé | 252 Ma | dinosaures ; ouverture de l’Atlantique |
+| **Cénozoïque** | Paléogène → Quaternaire | 66 Ma | mammifères ; **phosphates** (Éocène) ; hominiens |
 :::
 
 :::remarque Se repérer en un clin d’œil

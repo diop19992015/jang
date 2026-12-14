@@ -42,7 +42,139 @@ Quel est un pôle industriel majeur du Sénégal ?
 
 - [ ] Le Delta du Nil
 - [ ] Le Corn Belt
-- [x] Le pôle gazier de Taïba, près de Thiès
+- [x] Le pôle minier et chimique de Taïba-Mboro, dans la région de Thiès
 - [ ] Les pampas argentines
 
-> **Taïba** (région de Thiès) concentre les activités liées au **gaz offshore** : énergie et pétrochimie, à proximité des axes routiers et du marché dakarois.
+> À **Taïba-Mboro**, les Industries chimiques du Sénégal extraient les **phosphates** et les transforment en **acide phosphorique** et en **engrais**, en grande partie exportés.
+
+## Question
+
+Qu'est-ce que le secteur secondaire ?
+
+- [ ] L'agriculture et la pêche
+- [x] L'ensemble des activités de transformation : industrie, mines, bâtiment, énergie
+- [ ] Le commerce et les services
+- [ ] L'administration
+
+> Il transforme les matières premières en produits.
+
+## Question
+
+Qu'est-ce que la désindustrialisation ?
+
+- [ ] La création de nouvelles usines
+- [x] Le recul des emplois et de la place de l'industrie dans une économie
+- [ ] La hausse de la production agricole
+- [ ] La construction de zones industrielles
+
+> Les vieux pays industriels l'ont connue à partir des années 1970.
+
+## Question
+
+Quelle région allemande est un vieux bassin industriel fondé sur le charbon et l'acier ?
+
+- [ ] La Bavière
+- [x] La Ruhr
+- [ ] La Saxe
+- [ ] Le Brandebourg
+
+> Elle a dû se reconvertir vers les services et les technologies.
+
+## Question
+
+Quelle région californienne symbolise les industries de haute technologie ?
+
+- [ ] Le Corn Belt
+- [x] La Silicon Valley
+- [ ] La Ruhr
+- [ ] Le Midwest
+
+> Elle concentre universités, centres de recherche et entreprises du numérique.
+
+## Question
+
+Quelle société raffine le pétrole à Mbao, près de Dakar ?
+
+- [ ] La SONACOS
+- [x] La SAR (Société africaine de raffinage)
+- [ ] La CSS
+- [ ] La Sococim
+
+> Elle traite du pétrole brut pour le marché sénégalais.
+
+## Question
+
+Où se trouve la principale sucrerie du Sénégal ?
+
+- [ ] À Kaolack
+- [x] À Richard-Toll
+- [ ] À Ziguinchor
+- [ ] À Kédougou
+
+> La Compagnie sucrière sénégalaise y cultive la canne à sucre irriguée.
+
+## Question
+
+Quelle société transforme l'arachide en huile au Sénégal ?
+
+- [ ] La SAR
+- [x] La SONACOS
+- [ ] La Sococim
+- [ ] Les ICS
+
+> Elle possède notamment une usine à Kaolack.
+
+## Question
+
+Quel champ pétrolier offshore sénégalais entre en production en 2024 ?
+
+- [ ] Grand Tortue Ahmeyim
+- [x] Sangomar
+- [ ] Taïba
+- [ ] Kayar
+
+> Le Sénégal devient producteur de pétrole.
+
+## Question
+
+Qu'est-ce qu'une zone économique spéciale ?
+
+- [ ] Une réserve naturelle
+- [x] Un espace qui offre des avantages fiscaux et douaniers pour attirer les investisseurs
+- [ ] Un quartier résidentiel
+- [ ] Un marché traditionnel
+
+> Le Sénégal en a créé à Diamniadio et à Sandiara.
+
+## Question
+
+Qu'est-ce que le travail à la chaîne ?
+
+- [ ] Le travail à domicile
+- [x] Une organisation où chaque ouvrier répète une tâche simple sur un produit qui avance devant lui
+- [ ] Le travail en équipe de recherche
+- [ ] Le travail agricole
+
+> Henry Ford l'applique à l'automobile dès 1913.
+
+## Question
+
+Où se trouvent les grandes cimenteries de la région de Dakar et de Thiès ?
+
+- [ ] À Kolda et Sédhiou
+- [x] À Rufisque et à Pout
+- [ ] À Podor et Matam
+- [ ] À Saint-Louis et Louga
+
+> Elles exploitent les calcaires du bassin sédimentaire.
+
+## Question
+
+Que transforment les Industries chimiques du Sénégal près de Mboro ?
+
+- [ ] L'arachide
+- [x] Les phosphates, en acide phosphorique et en engrais
+- [ ] Le pétrole
+- [ ] Le coton
+
+> Le pôle de Taïba-Mboro est l'un des grands sites industriels du pays.

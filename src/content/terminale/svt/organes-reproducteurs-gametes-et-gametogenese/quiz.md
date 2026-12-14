@@ -46,3 +46,135 @@ Quelle est la principale conséquence biologique de la méiose ?
 - [x] La réduction du nombre de chromosomes et le brassage qui crée la variété des gamètes
 
 > La méiose divise par deux la chromatique ($2n \to n$) et, par le **crossing-over** et l’**assortiment indépendant**, génère des gamètes tous **différents** : cette variété, combinée au hasard de la fécondation, est la source de la diversité des individus.
+
+## Question
+
+Où les spermatozoïdes achèvent-ils leur maturation et acquièrent-ils leur mobilité ?
+
+- [ ] Dans la prostate
+- [x] Dans l'épididyme
+- [ ] Dans l'urètre
+- [ ] Dans les vésicules séminales
+
+> Ils y sont stockés avant l'éjaculation.
+
+## Question
+
+Quel est le rôle des vésicules séminales et de la prostate ?
+
+- [ ] Fabriquer les spermatozoïdes
+- [x] Produire le liquide séminal qui nourrit et transporte les spermatozoïdes
+- [ ] Produire la testostérone
+- [ ] Stocker l'urine
+
+> Le sperme est formé des spermatozoïdes et de ce liquide.
+
+## Question
+
+Quelle hormone est produite par les testicules ?
+
+- [ ] Les œstrogènes en majorité
+- [x] La testostérone
+- [ ] La prolactine
+- [ ] L'ocytocine
+
+> Elle est sécrétée par les cellules de Leydig.
+
+## Question
+
+Pourquoi les testicules sont-ils placés dans les bourses, hors de l'abdomen ?
+
+- [ ] Pour être protégés des chocs
+- [x] Parce que la spermatogenèse nécessite une température un peu inférieure à 37 °C
+- [ ] Pour produire plus de testostérone
+- [ ] Pour faciliter la miction
+
+> Une température trop élevée diminue la production de spermatozoïdes.
+
+## Question
+
+Quelles sont les trois parties d'un spermatozoïde ?
+
+- [ ] Noyau, mitochondrie, paroi
+- [x] La tête, la pièce intermédiaire et le flagelle
+- [ ] La tête, le vitellus et la queue
+- [ ] Le noyau, la vacuole et le cil
+
+> La pièce intermédiaire contient des mitochondries.
+
+## Question
+
+Qu'est-ce que l'acrosome ?
+
+- [ ] Une mitochondrie
+- [x] Une vésicule à l'avant de la tête du spermatozoïde, remplie d'enzymes
+- [ ] Le noyau de l'ovule
+- [ ] Une enveloppe de l'ovaire
+
+> Ses enzymes permettent de traverser les enveloppes de l'ovocyte.
+
+## Question
+
+Quel organe héberge le développement de l'embryon ?
+
+- [ ] L'ovaire
+- [x] L'utérus
+- [ ] La trompe
+- [ ] Le vagin
+
+> Sa muqueuse, l'endomètre, accueille la nidation.
+
+## Question
+
+Où se forment les ovocytes ?
+
+- [ ] Dans l'utérus
+- [x] Dans les follicules de l'ovaire
+- [ ] Dans la trompe
+- [ ] Dans le col de l'utérus
+
+> Un follicule mûr libère un ovocyte à l'ovulation.
+
+## Question
+
+Pourquoi l'ovule est-il beaucoup plus gros que le spermatozoïde ?
+
+- [ ] Parce qu'il possède plus de chromosomes
+- [x] Parce qu'il contient des réserves pour les premières divisions de l'embryon
+- [ ] Parce qu'il est diploïde
+- [ ] Parce qu'il a un flagelle
+
+> Les divisions inégales de l'ovogenèse concentrent le cytoplasme dans une seule cellule.
+
+## Question
+
+À quel moment de la vie commence la spermatogenèse ?
+
+- [ ] Pendant la vie fœtale
+- [x] À la puberté
+- [ ] À la naissance
+- [ ] Vers 40 ans
+
+> Elle se poursuit ensuite toute la vie.
+
+## Question
+
+Quelle structure relie l'ovaire à l'utérus ?
+
+- [ ] Le vagin
+- [x] La trompe de Fallope (oviducte)
+- [ ] L'urètre
+- [ ] Le canal déférent
+
+> C'est dans son tiers supérieur qu'a lieu la fécondation.
+
+## Question
+
+Quel conduit transporte les spermatozoïdes de l'épididyme vers l'urètre ?
+
+- [ ] La trompe
+- [x] Le canal déférent
+- [ ] L'uretère
+- [ ] Le col
+
+> Sa section (vasectomie) est une méthode de contraception masculine.

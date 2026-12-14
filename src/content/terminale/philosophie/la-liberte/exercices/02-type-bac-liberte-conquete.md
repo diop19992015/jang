@@ -38,7 +38,7 @@ indices:
 - **Bergson** : l’acte libre vient de **tout le moi** — il suppose la profondeur, l’attention à soi : la liberté se **cultive**.
 - **Sartre** : rien de donné, tout est à faire : « l’homme est ce qu’il se fait » — chaque choix construit ce que je suis.
 - **Kant** (à nouveau) : l’autonomie s’**apprend** — l’éducation morale n’est pas un ornement, c’est le chemin du devoir.
-- **Cabral** : « La culture est le fondement de la liberté » — un peuple se libère en reconnaissant et en créant sa culture : la conquête est aussi **collective**.
+- **Cabral** : « La libération nationale est nécessairement un acte de culture » — un peuple se libère en reconnaissant et en créant sa culture : la conquête est aussi **collective**.
 - Conclusion : la liberté n’est ni un don achevé ni une illusion : elle est la **tâche permanente** de qui se connaît et s’éduque — elle grandit avec la responsabilité assumée.
 
 **Conclusion.** On nous donne les conditions de la liberté, jamais la liberté elle-même : elle se prend dans l’acte, se maintient par la connaissance et se partage avec les autres. C’est pourquoi l’éducation — africaine comme universelle — reste le premier chemin vers elle.
@@ -54,5 +54,5 @@ indices:
 1. Traiter « don » et « conquête » comme un **débat d’idées** sans définir les deux termes.
 2. Rester en **double colonne** (pour/contre) sans troisième partie dépassante.
 3. Oublier la **responsabilité** : la conquête de la liberté engage toujours la réponse à ses actes.
-4. Citer Cabral **sans** le relier à la thèse : « la culture fonde la liberté » doit servir de preuve, pas de décoration.
+4. Citer Cabral **sans** le relier à la thèse : « un acte de culture » doit servir de preuve, pas de décoration.
 :::

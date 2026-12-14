@@ -15,7 +15,7 @@ demo: false
 | **Dates** | **15 novembre 1884 – 26 février 1885** |
 | **Lieu** | Berlin (Allemagne) |
 | **Président** | **Bismarck** |
-| **Participants** | **14 puissances** européennes + États-Unis |
+| **Participants** | **14 États** (dont les États-Unis) |
 | **Objet** | Congo, Niger, règles d’occupation |
 | **Résultat** | **Acte général de Berlin** (26 février 1885) |
 :::
@@ -39,7 +39,7 @@ demo: false
 | Indicateur | Valeur |
 | --- | --- |
 | Durée | 3 mois et 11 jours |
-| Puissances présentes | **14** + États-Unis |
+| États présents | **14** (dont les États-Unis) |
 | Représentants africains | **0** |
 | Afrique sous domination européenne en 1914 | **~90 %** |
 :::

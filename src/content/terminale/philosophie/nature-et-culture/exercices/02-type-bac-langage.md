@@ -37,7 +37,7 @@ indices:
 **III. Le langage fait l’homme en le reliant aux autres (4 pt).**
 - Définition de la communication : le langage est **social** : il s’apprend, se transmet, suppose un interlocuteur — parler, c’est déjà être avec les autres.
 - **Mbiti** : dans la pensée africaine, la parole crée les relations (le proverbe enseigne sans imposer, le griot transmet la mémoire) : le langage est la voix du « nous ».
-- **Cabral** : « La culture est le fondement de la liberté » — la langue et l’oralité sont le socle de l’identité d’un peuple : perdre sa langue, c’est perdre sa liberté.
+- **Cabral** : « La libération nationale est nécessairement un acte de culture » — la langue et l’oralité sont le socle de l’identité d’un peuple : perdre sa langue, c’est perdre sa liberté.
 - Conclusion : le langage fait l’homme parce qu’il est le milieu où la raison devient **partageable** — ni simple miroir ni cage : il est le lieu de l’humanité commune.
 
 **Conclusion.** Le langage ne fabrique pas l’homme comme on fabrique un objet : il est le milieu sans lequel ni sa pensée ni ses relations n’existeraient. C’est pourquoi défendre les langues africaines et apprendre le français, c’est défendre la même chose : la capacité de chaque homme de penser **avec** les autres.

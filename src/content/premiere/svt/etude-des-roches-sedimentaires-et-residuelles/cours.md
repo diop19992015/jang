@@ -73,7 +73,7 @@ $$
 :::
 
 :::remarque Les phosphates, roche organogène exceptionnelle
-Au Crétacé, les mers chaudes du bassin sénégalo-mauritanien accumulaient **os, dents et coprolithes** de poissons, riches en phosphore. Compactés, ces dépôts donnent les **gisements de phosphates** de Taïba, Matam et Lam-Lhim : roche sédimentaire **organogène** devenue premier produit minier du Sénégal.
+À l’Éocène (il y a environ 45 millions d’années), les mers chaudes du bassin sénégalo-mauritanien accumulaient **os, dents et coprolithes** de poissons, riches en phosphore. Compactés, ces dépôts donnent les **gisements de phosphates** de Taïba, Matam et Lam-Lam : roche sédimentaire **organogène** devenue premier produit minier du Sénégal.
 :::
 
 :::erreur Les erreurs qui coûtent des points

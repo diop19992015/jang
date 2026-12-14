@@ -18,7 +18,7 @@
 | 1901 | Puits de pétrole de Spindletop | Énergie |
 | 1903 | Premier vol des frères Wright | Aéronautique |
 | 1908-1913 | Ford T et chaîne de montage | Automobile |
-| 1915 | Canal de Panama | Transports |
+| 1914 | Canal de Panama | Transports |
 :::
 
 :::remarque L’ordre à retenir
@@ -59,7 +59,7 @@ Retiens la chaîne logique : **énergie nouvelle → moteur → industrie nouvel
 | Cinéma | Première projection payante (Paris) | 1895 |
 | Chemin de fer | Réseaux d’acier, locomotives puissantes | Expansion après 1870 |
 | Marine | Paquebots (Titanic), pétroliers | 1912 |
-| Canaux | Suez, Panama | 1869 / 1915 |
+| Canaux | Suez, Panama | 1869 / 1914 |
 :::
 
 ## Les nouveaux foyers industriels

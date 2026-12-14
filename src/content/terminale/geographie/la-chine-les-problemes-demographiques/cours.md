@@ -20,15 +20,15 @@ La Chine est le seul pays du monde à avoir **imposé** sa politique démographi
 | --- | --- |
 | Population | environ 1 410 millions (2e derrière l’Inde depuis 2023) |
 | Superficie | 9,6 millions de km² |
-| Densité | environ 145 hab./km², mais très inégale (ligne Aigle-Ténéré : 94 % à l’est) |
-| Natalité | environ 10 ‰ (très basse) |
+| Densité | environ 145 hab./km², mais très inégale (ligne Heihe-Tengchong : 94 % à l’est) |
+| Natalité | environ 6 ‰ en 2023 (très basse) |
 | Croissance naturelle | proche de zéro, voire négative |
 | Espérance de vie | environ 78 ans |
-| Population âgée | plus de 20 % ont plus de 65 ans |
+| Population âgée | environ 15 % ont plus de 65 ans, plus de 20 % plus de 60 ans |
 :::
 
 :::remarque Une population très inégalement répartie
-La **ligne Aigle-Ténéré** (d’ouest en est) sépare un Ouest quasi vide (déserts, montagnes, Mongolie intérieure) d’un Est très peuplé (plaines du Nord, vallée du Yangtsé, littoral). Cette carte explique les pressions démographiques sur les villes de l’Est : Tokyo-like mégapoles, trafic, logements chers.
+La **ligne Heihe-Tengchong** (du nord-est au sud-ouest) sépare un Ouest quasi vide (déserts, montagnes, Mongolie intérieure) d’un Est très peuplé (plaines du Nord, vallée du Yangtsé, littoral). Cette carte explique les pressions démographiques sur les villes de l’Est : mégapoles, trafic, logements chers.
 :::
 
 ## Les problèmes démographiques de la Chine
@@ -37,7 +37,7 @@ La **ligne Aigle-Ténéré** (d’ouest en est) sépare un Ouest quasi vide (dé
 | Problème | Manifestation | Conséquence |
 | --- | --- | --- |
 | **Surpopulation** (avant 2015) | +800 millions d’habitants en 40 ans | pression sur l’eau, les terres, les villes |
-| **Vieillissement** | plus de 20 % de plus de 65 ans, 100 millions de personnes âgées | retraites, soins, main-d’œuvre qui diminue |
+| **Vieillissement** | environ 15 % de plus de 65 ans, soit plus de 200 millions de personnes | retraites, soins, main-d’œuvre qui diminue |
 | **Déséquilibre des sexes** | environ 115 garçons pour 100 filles (avant 2015) | « célibats forcés », tensions sociales |
 | **Inégalités et migrations** | 300 millions de migrants intérieurs (« travailleurs migrants ») | bidonvilles urbains, campagnes vieillissantes |
 :::
@@ -100,7 +100,7 @@ La Chine est passée de la **peur de trop multiplier** à la **peur de ne plus s
 | --- | --- | --- |
 | Population | 1 410 millions | environ 18 millions |
 | Croissance | proche de zéro | environ 2,5 %/an |
-| Âges | environ 20 % ont plus de 65 ans (vieillissement) | 42 % ont moins de 15 ans (jeunesse) |
+| Âges | environ 15 % ont plus de 65 ans (vieillissement) | 42 % ont moins de 15 ans (jeunesse) |
 | Politique | imposition de l’enfant unique (1979-2015) | incitation à la planification familiale (volontaire) |
 | Défi | vieillissement, main-d’œuvre rare | écoles, emplois, logements pour les jeunes |
 :::

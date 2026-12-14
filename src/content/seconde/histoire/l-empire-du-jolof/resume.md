@@ -10,7 +10,7 @@ demo: false
 ## L’essentiel du chapitre
 
 :::formule La fiche d’identité
-**Empire du Jolof** : confédération de royaumes wolofs, vers **1360** → **1549**, capitale **Jolof** (vallée du fleuve Sénégal, région de Kanel). Chef : **Bourba Jolof**.
+**Empire du Jolof** : confédération de royaumes wolofs, vers **1360** → **1549**, centré sur le **Jolof** (actuelle région de Linguère). Chef : **Bourba Jolof**.
 :::
 
 :::formule Les royaumes membres
@@ -19,8 +19,8 @@ demo: false
 | **Waalo** | **Brak** |
 | **Cayor** | **Damel** |
 | **Baol** | **Teigne** |
-| **Sine-Saloum** | **Salpe** |
-| **Fouta** | **Almamy** |
+| **Sine** | **Bour Sine** |
+| **Saloum** | **Bour Saloum** |
 :::
 
 :::formule L’organisation
@@ -40,9 +40,9 @@ Titres (**Damel, Brak, Teigne**) conservés jusqu’à la colonisation · langue
 
 ## Méthode express
 
-1. **Situer** : vers 1360, fleuve Sénégal, royaumes wolofs.
+1. **Situer** : vers 1360, nord et centre du Sénégal actuel, royaumes wolofs.
 2. **Définir** : « une confédération, pas un État centralisé ».
-3. **Lister** les royaumes avec leurs titres (Damel, Brak, Teigne, Salpe, Almamy).
+3. **Lister** les royaumes avec leurs titres (Damel, Brak, Teigne, Bour Sine, Bour Saloum).
 4. **Décrire l’économie** : champs, bœufs, commerce du fleuve.
 5. **Conclure par la chute** : Danki (1549) + héritage.
 

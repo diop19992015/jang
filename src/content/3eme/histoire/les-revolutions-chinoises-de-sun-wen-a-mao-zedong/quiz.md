@@ -46,3 +46,135 @@ Quel régime Mao Zedong fonde-t-il le 1er octobre 1949 ?
 - [ ] L'Empire Qing restauré
 
 > Le 1er octobre 1949, Mao proclame la République populaire de Chine à Pékin, après sa victoire dans la guerre civile contre Tchang Kaï-chek, qui se replie sur Taïwan.
+
+## Question
+
+Quelle dynastie gouverne la Chine avant la révolution de 1911 ?
+
+- [ ] La dynastie Ming
+- [x] La dynastie mandchoue des Qing
+- [ ] La dynastie Tokugawa
+- [ ] La dynastie Romanov
+
+> Les Qing, d'origine mandchoue, sont accusés de faiblesse face aux étrangers : Sun Wen veut les chasser.
+
+## Question
+
+Quel événement du 10 octobre 1911 déclenche la révolution chinoise ?
+
+- [ ] La Longue Marche
+- [x] Le soulèvement de Wuchang
+- [ ] Le massacre de Shanghai
+- [ ] La révolte des Boxers
+
+> Le soulèvement de Wuchang entraîne la chute de l'empire et la proclamation de la République le 1er janvier 1912.
+
+## Question
+
+Quel parti nationaliste naît de la Tongmenghui de Sun Wen ?
+
+- [ ] Le Parti communiste chinois
+- [x] Le Kuomintang (Guomindang)
+- [ ] Le parti bolchevik
+- [ ] Le Parti du Congrès
+
+> Le Kuomintang (parti nationaliste) est dirigé par Sun Wen, puis par Tchang Kaï-chek.
+
+## Question
+
+Qu'appelle-t-on les « seigneurs de la guerre » en Chine à partir de 1916 ?
+
+- [ ] Les généraux japonais.
+- [x] Des chefs militaires qui se partagent le pays et l'affaiblissent.
+- [ ] Les dirigeants communistes.
+- [ ] Les empereurs mandchous.
+
+> Après la mort de Yuan Shikai (1916), la Chine se morcelle entre chefs militaires rivaux.
+
+## Question
+
+Où et quand le Parti communiste chinois est-il fondé ?
+
+- [x] À Shanghai, en 1921
+- [ ] À Pékin, en 1949
+- [ ] À Wuchang, en 1911
+- [ ] À Yan'an, en 1935
+
+> Le PCC naît à Shanghai en 1921 ; Mao Zedong fait partie des fondateurs.
+
+## Question
+
+Quel dirigeant du Kuomintang fait massacrer les communistes à Shanghai en 1927 ?
+
+- [ ] Sun Wen
+- [ ] Mao Zedong
+- [x] Tchang Kaï-chek
+- [ ] Zhou Enlai
+
+> Tchang Kaï-chek rompt l'alliance avec les communistes : c'est le début de la guerre civile.
+
+## Question
+
+Sur quelle classe sociale Mao Zedong s'appuie-t-il surtout ?
+
+- [ ] Les ouvriers des usines
+- [ ] Les grands propriétaires
+- [x] Les paysans
+- [ ] Les marchands étrangers
+
+> Contrairement au modèle soviétique centré sur les ouvriers, Mao fait des paysans la force de la révolution chinoise.
+
+## Question
+
+Quelle est la destination finale de la Longue Marche (1934-1935) ?
+
+- [ ] Shanghai
+- [ ] Pékin
+- [x] Yan'an, dans le nord-ouest de la Chine
+- [ ] Taïwan
+
+> Partis du Jiangxi, les communistes parcourent environ $12\,000$ km pour échapper au Kuomintang.
+
+## Question
+
+Quel pays envahit la Chine en 1937 ?
+
+- [ ] L'URSS
+- [x] Le Japon
+- [ ] Les États-Unis
+- [ ] La France
+
+> Après la Mandchourie (1931), le Japon attaque toute la Chine en 1937 : communistes et nationalistes s'allient contre lui.
+
+## Question
+
+Où se réfugie Tchang Kaï-chek après la victoire communiste de 1949 ?
+
+- [ ] En Mandchourie
+- [ ] Au Japon
+- [ ] En URSS
+- [x] À Taïwan
+
+> Les nationalistes vaincus se replient à Taïwan, où ils maintiennent la « République de Chine ».
+
+## Question
+
+Où Mao Zedong proclame-t-il la République populaire de Chine ?
+
+- [x] À Pékin, place Tian'anmen
+- [ ] À Shanghai
+- [ ] À Nankin
+- [ ] À Yan'an
+
+> Le 1er octobre 1949, Mao proclame la République populaire de Chine depuis la porte Tian'anmen, à Pékin.
+
+## Question
+
+Pourquoi Sun Wen est-il appelé le « père de la République chinoise » ?
+
+- [ ] Parce qu'il a fondé le Parti communiste.
+- [ ] Parce qu'il a mené la Longue Marche.
+- [x] Parce qu'il a inspiré la révolution de 1911 et été le premier président de la République.
+- [ ] Parce qu'il était le dernier empereur.
+
+> Sun Wen est honoré à la fois par Taïwan et par la Chine populaire comme fondateur de la République.

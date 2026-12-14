@@ -20,7 +20,7 @@ indices:
 
 **2. Expliquez** en trois phrases la distinction épicurienne des trois catégories de désirs, avec un exemple pour chacune.
 
-**3. Reliez** Augustin, Averroès et Thomas d’Aquain : quelle est la position de chacun sur le rapport entre la foi et la raison ?
+**3. Reliez** Augustin, Averroès et Thomas d’Aquin : quelle est la position de chacun sur le rapport entre la foi et la raison ?
 
 **4. Justifiez** cette affirmation : « Le stoïcisme n’est pas la résignation. »
 
@@ -32,7 +32,7 @@ indices:
 | --- | --- | --- | --- |
 | Épicurisme | Épicure (341-270 av. J.-C.) | le plaisir mesuré, l’*ataraxie* (absence de trouble) | « Cache-toi ! » |
 | Stoïcisme | Zénon de Citium | la **vertu** : distinguer ce qui dépend de nous | « Supporte ! » |
-| Scepticisme | Pyrrhon | l’*epochè* : suspension du jugement | « Suspend ton jugement » |
+| Scepticisme | Pyrrhon | l’*epochè* : suspension du jugement | « Suspends ton jugement » |
 
 **2. Les trois catégories de désirs**
 
@@ -42,7 +42,7 @@ indices:
 
 - **Augustin** (354-430) : la foi **précède** — « crois pour comprendre » (*crede ut intelligas*) ; la raison travaille à l’intérieur de l’adhésion.
 - **Averroès** (1126-1198, Cordoue) : raison et révélation relèvent de **domaines distincts** ; la raison démontre pour les savants, la foi enseigne le peuple.
-- **Thomas d’Aquain** (1225-1274) : les deux voies sont **accordées** mais non confondues — « la grâce ne détruit pas la nature, elle la perfectionne ».
+- **Thomas d’Aquin** (1225-1274) : les deux voies sont **accordées** mais non confondues — « la grâce ne détruit pas la nature, elle la perfectionne ».
 
 **4. Le stoïcisme n’est pas la résignation**
 

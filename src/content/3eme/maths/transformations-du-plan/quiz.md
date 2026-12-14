@@ -46,3 +46,135 @@ Un triangle $ABC$ a des côtés de $5$ cm, $6$ cm et $7$ cm. Que deviennent les 
 - [ ] Ils deviennent nuls, la figure étant retournée
 
 > Toutes les transformations du plan étudiées en 3ème conservent les longueurs, les angles et les aires : $A'B' = AB$, $B'C' = BC$, $A'C' = AC$. Seule la position de la figure change.
+
+## Question
+
+À quelle rotation la symétrie de centre $O$ correspond-elle ?
+
+- [ ] À la rotation de centre $O$ et d'angle $90°$.
+- [x] À la rotation de centre $O$ et d'angle $180°$.
+- [ ] À la rotation de centre $O$ et d'angle $360°$.
+- [ ] À aucune rotation.
+
+> Dans une symétrie centrale, $O$ est le milieu de $[MM']$ : $M$ a tourné d'un demi-tour autour de $O$, soit $180°$.
+
+## Question
+
+Quels points restent fixes (sont leur propre image) dans une symétrie d'axe $(d)$ ?
+
+- [ ] Aucun point.
+- [ ] Seulement le centre.
+- [x] Tous les points de l'axe $(d)$.
+- [ ] Tous les points du plan.
+
+> Un point de l'axe est à distance nulle de $(d)$ : son symétrique est lui-même.
+
+## Question
+
+Par une translation, que devient une droite $(AB)$ ?
+
+- [ ] Une droite perpendiculaire à $(AB)$.
+- [ ] Un cercle.
+- [ ] Une droite qui coupe toujours $(AB)$.
+- [x] Une droite $(A'B')$ parallèle à $(AB)$.
+
+> Une translation fait glisser la figure sans la tourner : l'image d'une droite est une droite parallèle (ou confondue).
+
+## Question
+
+Par la rotation de centre $O$ et d'angle $90°$, le point $M$ a pour image $M'$. On sait que $OM = 5$ cm. Que vaut $OM'$ ?
+
+- [x] $5$ cm
+- [ ] $10$ cm
+- [ ] $2{,}5$ cm
+- [ ] $90$ cm
+
+> Une rotation conserve la distance au centre : $OM' = OM = 5$ cm, et $m(\widehat{MOM'}) = 90°$.
+
+## Question
+
+Un segment mesure $6$ cm. Combien mesure son image par une symétrie axiale ?
+
+- [ ] $3$ cm
+- [ ] $12$ cm
+- [x] $6$ cm
+- [ ] Cela dépend de la position de l'axe.
+
+> Toutes les transformations étudiées en 3ème conservent les longueurs : l'image mesure $6$ cm, où que soit l'axe.
+
+## Question
+
+Quelle est l'image du point $A$ par la translation de vecteur $\overrightarrow{AB}$ ?
+
+- [ ] $A$
+- [x] $B$
+- [ ] Le milieu de $[AB]$
+- [ ] Le symétrique de $B$ par rapport à $A$
+
+> Par définition, l'image $A'$ vérifie $\overrightarrow{AA'} = \overrightarrow{AB}$, donc $A' = B$.
+
+## Question
+
+Pour construire le symétrique $M'$ d'un point $M$ par rapport à une droite $(d)$, où doit se trouver $M'$ ?
+
+- [ ] Du même côté de $(d)$ que $M$, à la même distance.
+- [ ] Sur $(d)$.
+- [ ] N'importe où, à la même distance de $(d)$.
+- [x] De l'autre côté de $(d)$, sur la perpendiculaire à $(d)$ passant par $M$, à la même distance.
+
+> $(d)$ est la médiatrice de $[MM']$ : $M'$ est sur la perpendiculaire à $(d)$ passant par $M$, de l'autre côté, à la même distance.
+
+## Question
+
+Un triangle a une aire de $12$ cm². Quelle est l'aire de son image par une rotation ?
+
+- [ ] $24$ cm²
+- [ ] $6$ cm²
+- [ ] $144$ cm²
+- [x] $12$ cm²
+
+> Une rotation conserve les longueurs et les angles, donc aussi les aires : $12$ cm².
+
+## Question
+
+Dans un repère, quelle est l'image du point $(3\,;\,4)$ par la translation de vecteur $\vec{v}(2\,;\,-1)$ ?
+
+- [x] $(5\,;\,3)$
+- [ ] $(1\,;\,5)$
+- [ ] $(6\,;\,-4)$
+- [ ] $(5\,;\,5)$
+
+> On ajoute les coordonnées du vecteur : $(3 + 2\,;\,4 - 1) = (5\,;\,3)$.
+
+## Question
+
+Quelle est l'image du point $(2\,;\,-3)$ par la symétrie de centre $O(0\,;\,0)$ ?
+
+- [ ] $(2\,;\,3)$
+- [ ] $(-2\,;\,-3)$
+- [x] $(-2\,;\,3)$
+- [ ] $(-3\,;\,2)$
+
+> $O$ est le milieu de $[MM']$ : on change le signe des deux coordonnées, $(-2\,;\,3)$.
+
+## Question
+
+Pour démontrer que deux droites sont parallèles, quelle transformation est la plus utile ?
+
+- [ ] Une symétrie axiale quelconque.
+- [x] Une translation (ou une symétrie centrale).
+- [ ] Une rotation de $90°$.
+- [ ] Aucune transformation ne peut servir.
+
+> Une translation et une symétrie centrale transforment une droite en une droite **parallèle**. Une rotation de $90°$ donnerait au contraire une droite perpendiculaire.
+
+## Question
+
+Par la symétrie de centre $O$, le point $M$ a pour image $M'$ et $OM = 4$ cm. Que vaut $MM'$ ?
+
+- [ ] $4$ cm
+- [ ] $2$ cm
+- [ ] $16$ cm
+- [x] $8$ cm
+
+> $O$ est le milieu de $[MM']$ et $OM' = OM = 4$ cm, donc $MM' = 4 + 4 = 8$ cm.

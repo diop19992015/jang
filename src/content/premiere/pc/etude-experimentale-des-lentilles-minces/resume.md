@@ -31,19 +31,19 @@ Intersection = image $A'$.
 
 :::formule Relation de conjugaison
 $$
-\frac{1}{\overline{OF'}} + \frac{1}{\overline{OI'}} = \frac{1}{f}
+\frac{1}{\overline{OA'}} - \frac{1}{\overline{OA}} = \frac{1}{f}
 $$
 
-Distances en **mètres**, avec signes. $\overline{OI'} > 0$ : image réelle ; $\overline{OI'} < 0$ : image virtuelle.
+Distances en **mètres**, avec signes. $\overline{OA'} > 0$ : image réelle ; $\overline{OA'} < 0$ : image virtuelle.
 :::
 
-:::formule Grossissement
+:::formule Grandissement
 $$
-G = \frac{\overline{OI'}}{\overline{OF'}}
+\gamma = \frac{\overline{OA'}}{\overline{OA}}
 $$
 
-- $|G| > 1$ : image **agrandie** ; $|G| < 1$ : **diminuée**.
-- $G > 0$ : image **droite** ; $G < 0$ : image **renversée**.
+- $|\gamma| > 1$ : image **agrandie** ; $|\gamma| < 1$ : **diminuée**.
+- $\gamma > 0$ : image **droite** ; $\gamma < 0$ : image **renversée**.
 :::
 
 :::formule Caractères selon la position de l’objet
@@ -65,15 +65,15 @@ $$
 ## Méthode express
 
 1. Convertir toutes les distances en **mètres**.
-2. Identifier $f$ (signe compris) et $\overline{OF'}$.
-3. Écrire $1/\overline{OI'} = 1/f - 1/\overline{OF'}$, calculer $\overline{OI'}$.
-4. Lire les caractères : signe de $\overline{OI'}$ (réelle/virtuelle) puis $G$ (grossissement, renversement).
+2. Identifier $f$ (signe compris) et $\overline{OA}$ (négatif pour un objet avant la lentille).
+3. Écrire $1/\overline{OA'} = 1/f + 1/\overline{OA}$, calculer $\overline{OA'}$.
+4. Lire les caractères : signe de $\overline{OA'}$ (réelle/virtuelle) puis $\gamma$ (taille, renversement).
 5. Vergence : $V = 1/f$ en dioptries ; correction : myope → négatif, hypermétrope → positif.
 
 :::erreur Les erreurs qui coûtent des points
 1. Calculs en centimètres avec $V$ en dioptries : la vergence impose des **mètres**.
 2. Oublier le signe de $f$ (divergente : $f < 0$).
-3. Inverser $\overline{OF'}$ et $\overline{OI'}$ dans la relation.
+3. Inverser $\overline{OA}$ et $\overline{OA'}$ dans la relation, ou oublier le signe de $\overline{OA}$.
 4. Confondre image réelle (tracée à l’intersection des rayons) et virtuelle (prolongements).
 5. Donner une correction convergente pour un myope.
 :::
@@ -84,8 +84,8 @@ $$
 - **Convergente / divergente** : plus épaisse / plus fine au centre.
 - **Distance focale** $f$ : $\overline{OF'}$, en $\mathrm{m}$.
 - **Vergence** $V = 1/f$ : en dioptries ($\mathrm{D}$).
-- **Foyer objectif $F$ / foyer image $F'$**.
+- **Foyer objet $F$ / foyer image $F'$**.
 - **Conjugaison** : relation reliant distances objet, image et focale.
-- **Grossissement** $G$ : rapport des distances image/objet.
+- **Grandissement** $\gamma = \overline{OA'}/\overline{OA}$ : rapport des tailles image/objet.
 - **Myopie / hypermétropie** : défauts de vision corrigés par lentilles divergentes / convergentes.
 - **Accommodation** : mise au point de l’œil par modification du cristallin.

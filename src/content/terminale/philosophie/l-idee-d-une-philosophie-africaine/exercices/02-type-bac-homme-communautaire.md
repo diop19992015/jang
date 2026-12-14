@@ -36,7 +36,7 @@ indices:
 **III. En réalité, l’homme est relation : la communauté et la liberté se conditionnent (4 pt).**
 - Distinction : la **dépendance** enferme, l’**appartenance** fonde — le « nous » de Mbiti n’est pas un maître mais le sol du « je ».
 - **Senghor** : la « civilisation de l’universel » montre qu’on devient soi-même en dialoguant avec les autres cultures — la relation dépasse le face-à-face.
-- **Cabral** : « La culture est le fondement de la liberté » — c’est parce qu’un peuple possède sa culture collective qu’il peut se libérer : le communautaire rend possible l’autonomie.
+- **Cabral** : « La libération nationale est nécessairement un acte de culture » — c’est parce qu’un peuple possède sa culture collective qu’il peut se libérer : le communautaire rend possible l’autonomie.
 - Conclusion : l’homme est **d’abord relation** : ni isolat ni masse — il se réalise dans une communauté qu’il contribue à transformer.
 
 **Conclusion.** Descartes commence par le « je », Mbiti par le « nous » : les deux voies se rejoignent quand on voit que personne ne se donne seul le sens de sa vie. L’universalisme africain de Senghor invite alors à une humanité où chacun existe **avec** les autres — ce que le monde numérique, qui isole autant qu’il relie, rend plus que jamais nécessaire.

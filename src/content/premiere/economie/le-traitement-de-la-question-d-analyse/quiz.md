@@ -46,3 +46,135 @@ Quelle conclusion est correcte ?
 - [ ] Poser une nouvelle question sans y répondre
 
 > La conclusion a **deux** mouvements : la **réponse** nette à la problématique (résumée et argumentée) et une **ouverture** reliée au sujet. Une conclusion qui répète sans répondre, ou qui ouvre sans rapport avec le sujet, fait perdre des points.
+
+## Question
+
+Qu'est-ce qu'une problématique ?
+
+- [ ] Un résumé des documents
+- [x] Une question précise qui guide l'analyse
+- [ ] La liste des définitions
+- [ ] La conclusion du devoir
+
+> Elle tient en une ou deux phrases.
+
+## Question
+
+Que contient l'introduction d'une question d'analyse ?
+
+- [ ] Uniquement la réponse finale
+- [x] Une accroche, des définitions, la problématique et l'annonce du plan
+- [ ] Tous les chiffres des documents
+- [ ] Une ouverture sur un autre sujet
+
+> Ce sont les quatre temps de l'introduction.
+
+## Question
+
+Que doit contenir la conclusion ?
+
+- [ ] Un nouveau développement
+- [x] La réponse à la problématique et une ouverture
+- [ ] La recopie de l'introduction
+- [ ] Une liste de chiffres
+
+> Elle ferme le raisonnement puis élargit la réflexion.
+
+## Question
+
+Que demande le verbe « distinguer » ?
+
+- [ ] Donner une seule définition
+- [x] Comparer en dégageant les points communs et les différences
+- [ ] Raconter une histoire
+- [ ] Calculer un taux
+
+> On ne se contente pas des différences.
+
+## Question
+
+Que demande le verbe « expliquer » ?
+
+- [ ] Recopier le texte
+- [x] Montrer les causes et les conséquences
+- [ ] Donner son opinion sans argument
+- [ ] Dessiner un graphique
+
+> On établit des liens logiques.
+
+## Question
+
+Que demande le verbe « discuter » ?
+
+- [ ] Définir un terme
+- [x] Présenter les avantages, les limites, puis donner un jugement nuancé
+- [ ] Calculer un résultat
+- [ ] Résumer le document
+
+> Le jugement final doit être argumenté.
+
+## Question
+
+Que faut-il absolument écrire après un calcul ?
+
+- [ ] Rien
+- [x] La méthode et le résultat avec son unité
+- [ ] Une ouverture
+- [ ] La problématique
+
+> Un résultat sans unité perd des points.
+
+## Question
+
+Combien de parties comporte en général le développement ?
+
+- [ ] Une seule
+- [x] Deux ou trois
+- [ ] Six
+- [ ] Dix
+
+> Chaque partie correspond à une grande idée.
+
+## Question
+
+À quoi sert une transition ?
+
+- [ ] À recommencer l'introduction
+- [x] À relier deux parties en résumant l'une et en annonçant l'autre
+- [ ] À donner la réponse finale
+- [ ] À recopier une citation
+
+> Elle assure la cohérence du raisonnement.
+
+## Question
+
+Que demande la consigne « définir » ?
+
+- [ ] Une dissertation complète
+- [x] Une définition précise accompagnée d'un exemple
+- [ ] Un calcul
+- [ ] Un graphique
+
+> L'exemple montre que la notion est comprise.
+
+## Question
+
+Que demande la consigne « montrer que » ?
+
+- [ ] Contester l'affirmation
+- [x] Prouver l'affirmation par des arguments appuyés sur les documents
+- [ ] Donner son avis personnel uniquement
+- [ ] Résumer le cours
+
+> L'affirmation est admise ; il faut la démontrer.
+
+## Question
+
+Quelle est la dernière étape avant de rendre la copie ?
+
+- [ ] Écrire une nouvelle introduction
+- [x] Relire pour corriger les erreurs et vérifier les chiffres et les unités
+- [ ] Ajouter une troisième partie
+- [ ] Supprimer la conclusion
+
+> La relecture évite les fautes qui coûtent des points.

@@ -8,7 +8,7 @@
 | Croissance | 5 à 7 %/an | parmi les plus élevées d’Afrique de l’Ouest |
 | Population | environ 18 millions | 42 % de moins de 15 ans |
 | Taux d’urbanisation | environ 49 % | Dakar = plus du tiers du pays |
-| Emploi du primaire | plus de 60 % | mais seulement 15-20 % du PIB |
+| Emploi du primaire | environ 30 % | mais seulement 15-20 % du PIB |
 | Balance commerciale | déficit structurel | riz, blé, carburants importés |
 | Exportations | arachide, pêche (thon), phosphates, pétrole et gaz | dépendance aux cours |
 :::
@@ -16,7 +16,7 @@
 :::formule La structure économique
 | Secteur | Poids PIB | Emplois | Exemples |
 | --- | --- | --- | --- |
-| Primaire | 15-20 % | 60 %+ | arachide, mil, riz, pêche, élevage, phosphates |
+| Primaire | 15-20 % | environ 30 % | arachide, mil, riz, pêche, élevage, phosphates |
 | Secondaire | 25-30 % | 15-20 % | huile d’arachide, sucre, construction, pétrole/gaz |
 | Tertiaire | ≈ 50 % | 30 % | commerce, banques, télécoms, administration, tourisme |
 :::
@@ -50,7 +50,7 @@
 :::formule Les grands chantiers et résultats
 | Chantier / mesure | Apport |
 | --- | --- |
-| Pétrole de Sangomar (2024) et gaz de la Grande Côte | recettes pour financer le développement |
+| Pétrole de Sangomar (2024) et gaz de Grand Tortue Ahmeyim (GTA) | recettes pour financer le développement |
 | AIBD (aéroport Blaise Diagne) | hub régional, tourisme, commerce |
 | Ville nouvelle de Diamniadio | désengorger Dakar, pôles administratifs et universitaires |
 | TER (train express régional) | désenclaver Dakar et Thies |
@@ -62,7 +62,7 @@
 :::formule Les organisations de l’intégration
 | Organisation | Rôle | Utilité pour le Sénégal |
 | --- | --- | --- |
-| **CEDEAO** | marché commun (15 pays, 400 M d’habitants) | élargir le marché des biens et des personnes |
+| **CEDEAO** | marché commun (12 pays, 350 M d’habitants) | élargir le marché des biens et des personnes |
 | **UEMOA / franc CFA** | union monétaire (8 pays) | stabilité monétaire, change fixe |
 | **ZLECAf** | libre-échange continental (54 pays) | accès à un grand marché |
 | **UA** | Union africaine | politique continentale |

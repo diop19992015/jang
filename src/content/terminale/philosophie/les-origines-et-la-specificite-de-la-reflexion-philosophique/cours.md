@@ -72,11 +72,11 @@ Le sens commun est l’ensemble des croyances, des préjugés et des savoirs d�
 Le sens commun a une **utilité** : il permet d’agir vite, sans réfléchir. Mais il présente trois défauts pour la philosophie :
 
 - il **répète** au lieu de chercher (il transmet sans justifier) ;
-- il est **contradictoire** (« qui aime bien châtie bien » et « les murs ont des oreilles »…) ;
+- il est **contradictoire** (« qui se ressemble s’assemble » et « les contraires s’attirent »…) ;
 - il est **relatif** à une culture donnée (ce qui est « naturel » ici ne l’est pas ailleurs).
 
-:::remarque La formule de Bergson
-Henri Bergson écrit dans *Le Rire* : « Le sens commun n’est pas commun. » L’opinion croit posséder l’évidence, alors que le philosophe sait qu’une évidence doit encore être **démontrée**.
+:::remarque La formule de Voltaire
+Voltaire écrit dans son *Dictionnaire philosophique* (article « Sens commun ») : « Le sens commun n’est pas si commun. » L’opinion croit posséder l’évidence, alors que le philosophe sait qu’une évidence doit encore être **démontrée**.
 :::
 
 :::exemple Deux proverbes qui se contredisent

@@ -68,7 +68,7 @@ Une **mégapole** dépasse **10 millions** d’habitants : Tokyo, Mumbai, Dhaka,
 | Dakar | ≈ **3,2 millions** |
 | Croissance urbaine | ≈ **2,5 à 3 %/an** |
 | Extensions majeures | **Keur Massar, Diamniadio, Bambilor** |
-| Aménagements | **autoroute A1, gares BLMT, port en eau profonde** |
+| Aménagements | **autoroute à péage, TER et BRT, port en eau profonde** |
 
 :::
 

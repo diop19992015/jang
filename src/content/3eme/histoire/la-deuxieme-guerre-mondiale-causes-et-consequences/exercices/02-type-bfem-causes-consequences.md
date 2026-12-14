@@ -49,7 +49,7 @@ Le témoignage évoque la **mutinerie du camp de Thiaroye (Dakar), du 30 novembr
 | --- | --- | --- |
 | 1944 | Communiqué officiel ou article de presse sur la **Conférence de Brazzaville** (janvier-février 1944) | Montre que les puissances coloniales ont commencé, dès la guerre, à envisager l’évolution du statut des colonies : première conséquence politique en Afrique |
 | 30 nov.-2 déc. 1944 | **Témoignage ou photographie des tirailleurs de Thiaroye** | Source primaire sur les conditions de retour des soldats africains et sur l’origine des revendications qui mènent à la décolonisation |
-| 22 février 1946 / 10 mai 1946 | **Texte officiel** : décret de citoyenneté et loi Lamine Guèye | Montre les avancées juridiques obtenues après la guerre, prémisses de la citoyenneté et de l’autonomie politique |
+| 11 avril 1946 / 7 mai 1946 | **Textes officiels** : abolition du travail forcé et loi Lamine Guèye | Montre les avancées juridiques obtenues après la guerre, prémisses de la citoyenneté et de l’autonomie politique |
 
 Justification de la méthode : un bon dossier s’appuie sur des documents **de natures différentes** (texte officiel, témoignage, presse), **datés**, et classés soit par **ordre chronologique**, soit par **thématique** (conséquences humaines, politiques, coloniales). Chaque document doit être présenté en trois phrases : ce que c’est (nature et date), ce qu’il montre (message), et son intérêt pour la problématique.
 

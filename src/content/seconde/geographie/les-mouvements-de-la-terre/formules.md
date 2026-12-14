@@ -47,15 +47,15 @@ $$
 | --- | --- |
 | Latitude | 12° à **17° Nord** (entre tropiques) |
 | Longitude | 11° à 18° **Ouest** |
-| Fuseau | **-1** (heure de Greenwich − 1 h) |
-| Écart avec Paris | **2 h** (3 h en heure d’été) |
-| Méridien national | **15° Ouest** (passant par Louga) |
+| Fuseau théorique | **−1** (d’après la longitude) |
+| Heure légale | **GMT (UTC+0)**, toute l’année, sans heure d’été |
+| Écart avec Paris | **1 h** en hiver, **2 h** en été |
 :::
 
 :::methode Résoudre « quelle heure est-il à Dakar si Paris est à 14 h ? »
-1. Paris (UTC+1 ou +2 en été) ; Dakar (UTC−1).
-2. Différence : **2 h** (été) ou **3 h** (heure d’été).
-3. Donc Dakar est à **12 h** (ou 11 h en heure d’été).
+1. Paris (UTC+1 en hiver, UTC+2 en été) ; Dakar (UTC+0, heure de Greenwich).
+2. Différence : **1 h** en hiver, **2 h** en été.
+3. Donc Dakar est à **13 h** en hiver (12 h en été).
 
 :::
 
@@ -99,5 +99,5 @@ $$
 1. Expliquer les saisons par la **distance Terre-Soleil** (faux : la Terre est plus proche en hiver boréal).
 2. Citer les dates sans dire **équinoxe ou solstice**.
 3. Confondre **latitude** (position nord/sud) et **longitude** (fuseau horaire).
-4. Donner le fuseau du Sénégal à 0 ou +1 : Dakar est bien à **-1**.
+4. Confondre **fuseau théorique** (−1 d’après la longitude) et **heure légale** du Sénégal (GMT, UTC+0).
 :::

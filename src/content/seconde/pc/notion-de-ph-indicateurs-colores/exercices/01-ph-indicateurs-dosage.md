@@ -4,7 +4,7 @@ difficulte: 1
 type: entrainement
 indices:
   - pH < 7 acide, = 7 neutre, > 7 basique ; pH = -log[H3O+].
-  - Indicateur : tournesol rouge (acide) ↔ vert-bleu (basique) ; phénolphtaléine incolore ↔ rose.
+  - Indicateur : tournesol rouge (acide) ↔ bleu (basique) ; phénolphtaléine incolore ↔ rose.
   - Dosage : c1V1 = c2V2 (rapport 1:1), volumes même unité.
 ---
 
@@ -25,7 +25,7 @@ indices:
 
 | Indicateur | Milieu acide | Milieu basique |
 | --- | --- | --- |
-| Bleu de tournesol | ? | vert puis bleu |
+| Bleu de tournesol | ? | bleu |
 | Phénolphtaléine | ? | rose |
 | Orange de méthyle | rouge | ? |
 
@@ -77,7 +77,7 @@ Un **indicateur coloré** est une substance qui **change de couleur** selon l’
 
 | Indicateur | Milieu acide | Milieu basique |
 | --- | --- | --- |
-| Bleu de tournesol | **rouge** | vert puis bleu |
+| Bleu de tournesol | **rouge** | bleu |
 | Phénolphtaléine | **incolore** | rose |
 | Orange de méthyle | rouge | **jaune** |
 

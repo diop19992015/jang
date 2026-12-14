@@ -20,7 +20,7 @@ indices:
 
 ## Solution
 
-**Introduction.** Platon voulait chasser les poètes de sa cité, tandis que Cabral faisait de la culture le fondement de la liberté des peuples. L’art, créé sans contrainte d’usage, a-t-il une **fonction** dans la vie des hommes ? Nous verrons d’abord qu’il semble ne servir à rien d’utile, puis qu’on lui demande pourtant de servir, enfin qu’il est inutile pour être utile : il forme l’homme et la communauté.
+**Introduction.** Platon voulait chasser les poètes de sa cité, tandis que Cabral voyait dans la libération des peuples « un acte de culture ». L’art, créé sans contrainte d’usage, a-t-il une **fonction** dans la vie des hommes ? Nous verrons d’abord qu’il semble ne servir à rien d’utile, puis qu’on lui demande pourtant de servir, enfin qu’il est inutile pour être utile : il forme l’homme et la communauté.
 
 **I. L’art semble ne servir à rien d’utile (3 pt).**
 - Définition : servir = être utile à une fin extérieure ; le beaux-arts vise le beau **en lui-même**.
@@ -30,7 +30,7 @@ indices:
 
 **II. Mais on exige constamment que l’art serve (3 pt).**
 - **Platon** : l’art doit servir la cité juste — sinon il « éloigne de la vérité » (critique des poètes).
-- Fonctions demandées : **éducation** (l’art enseigne), **politique** (Sartre : « l’écrivain est en situation »), **identité** (Cabral : la culture fonde la liberté).
+- Fonctions demandées : **éducation** (l’art enseigne), **politique** (Sartre : « l’écrivain est en situation »), **identité** (Cabral : la libération est « un acte de culture »).
 - Objection à traiter : un art réduit au message devient **propagande** — l’œuvre qui ne sert qu’à convaincre cesse d’être belle. D’où la nécessité du dépassement.
 
 **III. En réalité, l’art est inutile pour être utile (4 pt).**

@@ -10,14 +10,14 @@ demo: false
 ## L’essentiel du chapitre
 
 :::formule Les deux camps
-| Triple-Entente | Triple-Alliance |
+| Triple-Entente et alliés | Empires centraux |
 | --- | --- |
 | France, Grande-Bretagne, Russie | Allemagne, Autriche-Hongrie, Empire ottoman |
 | + Italie (1915), États-Unis (1917) | + Bulgarie (1915) |
 :::
 
 :::formule Les origines (M.A.I.R.) + l’étincelle
-**M**ilitarisation · **A**lliiances (1882/1907) · **I**mpérialismes (Maroc 1905, 1911) · **R**ivalités nationales (Balkans) → étincelle : assassinat de l’**archiduc François-Ferdinand** à **Sarajevo, 28 juin 1914**.
+**M**ilitarisation · **A**lliances (1882/1907) · **I**mpérialismes (Maroc 1905, 1911) · **R**ivalités nationales (Balkans) → étincelle : assassinat de l’**archiduc François-Ferdinand** à **Sarajevo, 28 juin 1914**.
 :::
 
 :::formule La chronologie de la guerre

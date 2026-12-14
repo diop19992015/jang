@@ -46,3 +46,135 @@ Quel appareil protège les personnes contre l’électrisation ?
 - [ ] Le transformateur d’abaissement
 
 > Le différentiel compare le courant entrant et sortant : en cas de fuite vers la terre (par le corps humain), il coupe. Le disjoncteur, lui, protège les câbles contre la surcharge.
+
+## Question
+
+Sur quel phénomène repose le fonctionnement d'un alternateur ?
+
+- [ ] L'effet photoélectrique
+- [x] L'induction électromagnétique
+- [ ] La radioactivité
+- [ ] L'électrolyse
+
+> La rotation d'un aimant devant des bobines y fait varier le flux magnétique.
+
+## Question
+
+Un transformateur a $N_1 = 1\,000$ spires au primaire et $N_2 = 50$ au secondaire. Quelle tension obtient-on au secondaire pour $U_1 = 220\ \mathrm{V}$ ?
+
+- [ ] $4\,400\ \mathrm{V}$
+- [x] $11\ \mathrm{V}$
+- [ ] $22\ \mathrm{V}$
+- [ ] $1\,100\ \mathrm{V}$
+
+> $U_2 = U_1 \times N_2 / N_1$ : c'est un transformateur abaisseur.
+
+## Question
+
+Pourquoi un transformateur ne fonctionne-t-il pas en courant continu ?
+
+- [ ] Parce que le courant continu est trop faible
+- [x] Parce qu'il faut un flux magnétique variable pour induire une tension au secondaire
+- [ ] Parce que le fer fondrait
+- [ ] Parce que le continu n'a pas de tension
+
+> Un courant continu crée un flux constant.
+
+## Question
+
+On transporte $1\ \mathrm{MW}$ sous $20\ \mathrm{kV}$ dans une ligne de $10\ \Omega$. Quelles sont les pertes par effet Joule ?
+
+- [ ] $250\ \mathrm{W}$
+- [x] $25\ \mathrm{kW}$
+- [ ] $500\ \mathrm{W}$
+- [ ] $1\ \mathrm{MW}$
+
+> $I = P / U = 50\ \mathrm{A}$, donc $P_{pertes} = R\,I^2 = 10 \times 2\,500$.
+
+## Question
+
+Par combien sont divisées les pertes si l'on transporte la même puissance sous une tension 10 fois plus élevée ?
+
+- [ ] Par 10
+- [x] Par 100
+- [ ] Par 1 000
+- [ ] Elles ne changent pas
+
+> Les pertes sont proportionnelles à $1 / U^2$.
+
+## Question
+
+Quelle énergie consomme un radiateur de $2\ \mathrm{kW}$ qui fonctionne pendant 3 heures ?
+
+- [ ] $0{,}67\ \mathrm{kWh}$
+- [x] $6\ \mathrm{kWh}$
+- [ ] $5\ \mathrm{kWh}$
+- [ ] $6\,000\ \mathrm{kWh}$
+
+> $E = P \times t = 2 \times 3$.
+
+## Question
+
+Quelle est la tension maximale du secteur, dont la tension efficace vaut $230\ \mathrm{V}$ ?
+
+- [ ] $163\ \mathrm{V}$
+- [x] Environ $325\ \mathrm{V}$
+- [ ] $460\ \mathrm{V}$
+- [ ] $230\ \mathrm{V}$
+
+> $U_{max} = U_{eff} \times \sqrt{2}$.
+
+## Question
+
+Quelle est la période d'une tension alternative de $50\ \mathrm{Hz}$ ?
+
+- [ ] $50\ \mathrm{s}$
+- [x] $20\ \mathrm{ms}$
+- [ ] $2\ \mathrm{ms}$
+- [ ] $0{,}5\ \mathrm{s}$
+
+> $T = 1 / f$.
+
+## Question
+
+Où se trouve le principal parc éolien du Sénégal ?
+
+- [ ] À Saint-Louis
+- [x] À Taïba Ndiaye, dans la région de Thiès
+- [ ] À Ziguinchor
+- [ ] À Kédougou
+
+> D'une puissance d'environ 159 MW, mis en service à partir de 2020, c'est l'un des plus grands d'Afrique de l'Ouest.
+
+## Question
+
+D'où provient une partie de l'électricité d'origine hydraulique consommée au Sénégal ?
+
+- [ ] D'un barrage sur le lac de Guiers
+- [x] Du barrage de Manantali, au Mali, géré dans le cadre de l'OMVS
+- [ ] D'un barrage à Dakar
+- [ ] D'une centrale marémotrice
+
+> L'OMVS regroupe les pays riverains du fleuve Sénégal.
+
+## Question
+
+Quel est le rôle d'un fusible ou d'un disjoncteur divisionnaire ?
+
+- [ ] Protéger les personnes contre les fuites de courant
+- [x] Couper le circuit en cas de surintensité ou de court-circuit, pour protéger l'installation
+- [ ] Augmenter la tension
+- [ ] Mesurer l'énergie consommée
+
+> Le disjoncteur différentiel, lui, protège les personnes.
+
+## Question
+
+À quoi sert la prise de terre d'une installation électrique ?
+
+- [ ] À augmenter la puissance
+- [x] À évacuer vers le sol les courants de fuite des appareils à carcasse métallique
+- [ ] À produire de l'électricité
+- [ ] À économiser l'énergie
+
+> Elle fonctionne avec le disjoncteur différentiel.

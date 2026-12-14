@@ -67,7 +67,7 @@ Plus la roche est **enfouie** (P et T fortes), plus elle est transformée : le m
 ## Le métamorphisme au Sénégal
 
 :::remarque Les roches cristallines de l’est
-Les gneiss et schistes de **Kédougou, Tambacounda et Kolda** témoignent d’un **métamorphisme régional** intense survenu lors de l’**orogenèse panafricaine** (≈ 600 Ma) : des kilomètres de roches ont été enfouis, plissés et transformés, puis remontés à la surface par l’érosion. C’est dans ces roches métamorphiques que circulent les veines d’**or**.
+Les schistes et gneiss de la région de **Kédougou** témoignent d’un **métamorphisme régional** intense survenu lors de l’**orogenèse éburnéenne** (≈ 2 milliards d’années) ; la chaîne des **Mauritanides**, plus à l’ouest, a été déformée plus tard (orogenèses panafricaine et hercynienne). Des kilomètres de roches ont été enfouis, plissés et transformés, puis remontés à la surface par l’érosion. C’est dans les roches birimiennes du socle que circulent les veines d’**or** (Sabodala, Mako).
 :::
 
 :::formule Météo des roches : les trois paramètres

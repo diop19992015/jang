@@ -65,7 +65,7 @@ Compte **le premier vers** du poème : si les vers suivants ont le même nombre 
 | Négritude | 1930-1960 | Senghor, Damas, Césaire, David Diop | dignité et fierté des cultures noires |
 
 :::formule Les citations à connaître
-- Boileau : « Ce qui se conçoit bien s’énonce clairement. »
+- Boileau : « Ce que l’on conçoit bien s’énonce clairement. »
 - Baudelaire : « L’ennui est déjà sans parfum » / *Les Fleurs du mal* (1857).
 - Senghor : « L’émotion est nègre, comme la raison hellène. »
 - Hugo : « Demain, dès l’aube, à l’heure où blanchit la campagne. »

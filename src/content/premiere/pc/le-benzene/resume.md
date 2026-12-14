@@ -14,7 +14,7 @@ objectifs:
 
 :::formule Identité du benzène
 $$
-\mathrm{C_6H_6} \qquad 6\ \mathrm{C}\\ (\mathrm{sp^2}) + 6\ \mathrm{H}
+\mathrm{C_6H_6} \qquad 6\ \mathrm{C}\ (\mathrm{sp^2}) + 6\ \mathrm{H}
 $$
 
 Hexagone **régulier et plan** ; longueurs C–C toutes égales (entre simple et double) grâce à la **résonance** (délocalisation des électrons $\pi$) ; $\angle = 120\degree$.
@@ -22,7 +22,7 @@ Hexagone **régulier et plan** ; longueurs C–C toutes égales (entre simple et
 
 :::formule Hydrogénation (addition)
 $$
-\mathrm{C_6H_6 + 3\\ H_2 \xrightarrow[\Delta]{Ni} C_6H_{12}}
+\mathrm{C_6H_6 + 3\ H_2 \xrightarrow[\Delta]{Ni} C_6H_{12}}
 $$
 
 Cycle brisé → cyclohexane. Nécessite catalyseur et chauffage (cycle stable).
@@ -30,7 +30,7 @@ Cycle brisé → cyclohexane. Nécessite catalyseur et chauffage (cycle stable).
 
 :::formule Nitration (substitution)
 $$
-\mathrm{C_6H_6 + HNO_3 \xrightarrow{H_2SO_4\\ conc.} C_6H_5NO_2 +\\ H_2O}
+\mathrm{C_6H_6 + HNO_3 \xrightarrow{H_2SO_4\ conc.} C_6H_5NO_2 +\ H_2O}
 $$
 
 Un H du cycle est remplacé par $\mathrm{-NO_2}$ : nitrobenzène + eau. Le cycle est **conservé**.

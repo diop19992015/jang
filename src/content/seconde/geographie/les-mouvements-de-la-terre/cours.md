@@ -59,7 +59,7 @@ $$
 :::
 
 :::exemple Le Sénégal et les fuseaux
-Le Sénégal se situe entre **11° et 18° Ouest** : il est dans le **fuseau -1** (heure de Greenwich moins 1 h), celui de Dakar. La France métropolitaine est à **+1** : il y a donc **2 heures d’écart** entre Paris et Dakar (3 en heure d’été). C’est l’application directe du calcul par fuseaux.
+Le Sénégal se situe entre **11° et 18° Ouest** : d’après le calcul (15° = 1 h), il appartient au **fuseau théorique −1**. Mais son **heure légale**, celle des horloges, est l’**heure de Greenwich (GMT, UTC+0)** toute l’année, sans heure d’été. La France métropolitaine est à **UTC+1** en hiver et à **UTC+2** en été : il y a donc **1 heure d’écart** entre Paris et Dakar en hiver, **2 heures** en été. Un pays peut ainsi choisir une heure légale différente de son fuseau théorique.
 
 :::
 
@@ -154,4 +154,4 @@ Sur un schéma d’orbite, l’hémisphère **Nord** est incliné **vers** le So
 - La rotation va de l’**ouest vers l’est** : le Soleil semble aller de l’est à l’ouest.
 - Les **saisons** viennent de l’inclinaison de l’axe (**23°27′**) et du déplacement des rayons directs.
 - Repères : **21 mars, 21 juin, 23 septembre, 22 décembre** ; tropiques à 23°27′.
-- **Sénégal** (12-17° N) : pas de saisons thermiques, mais un cycle **pluvieux** (hivernage d’été) et **fuseau -1** (Dakar).
+- **Sénégal** (12-17° N) : pas de saisons thermiques, mais un cycle **pluvieux** (hivernage d’été) ; heure légale **GMT** (UTC+0), alors que le fuseau théorique est −1.

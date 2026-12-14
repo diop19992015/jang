@@ -27,8 +27,8 @@ export function Toaster() {
           <span
             className={cn(
               "mt-0.5 shrink-0",
-              toast.tone === "success" && "text-emerald-400",
-              toast.tone === "error" && "text-red-400",
+              toast.tone === "success" && "text-[var(--ia-menthe-fort)]",
+              toast.tone === "error" && "text-[var(--ia-corail-fort)]",
               toast.tone === "info" && "text-[var(--accent)]",
             )}
           >

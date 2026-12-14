@@ -38,7 +38,7 @@ $$
 | Échelle (du plus fort au plus faible) | Conséquence |
 | --- | --- |
 | Métaux réducteurs : $\mathrm{K > Ca > Na > Mg > Al > Zn > Fe > Sn > Pb > (H_2) > Cu > Hg > Ag > Au}$ | un métal avant $\mathrm{H_2}$ attaque les acides, sinon non |
-| Oxydants : $\mathrm{F_2 > Cl_2 > Br_2 > I_2 > Fe^{3+} > Cu^{2+} > H^+ > Zn^{2+}}$ | l’oxydant fort oxyde la forme réduite de l’oxydant faible |
+| Oxydants : $\mathrm{F_2 > Cl_2 > Br_2 > Fe^{3+} > I_2 > Cu^{2+} > H^+ > Zn^{2+}}$ | l’oxydant fort oxyde la forme réduite de l’oxydant faible |
 :::
 
 :::formule Écrire la réaction prévue

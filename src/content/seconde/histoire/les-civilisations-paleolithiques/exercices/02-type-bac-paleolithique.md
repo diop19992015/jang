@@ -46,7 +46,7 @@ Les deux documents montrent l’apparition du **symbolisme** : l’homme ne se c
 
 **4. Description rédigée (2 pts).**
 
-Les hommes du Paléolithique sont des **chasseurs-cueilleurs** organisés en **bandes** de 20 à 50 personnes, nomades au fil des saisons. Ils vivent de cueillette, de chasse, de pêche et de charognage, avec un demi-travail entre hommes (chasse) et femmes (cueillette, pêche). Leurs outils de **pierre taillée** (biface, racloir, burin) évoluent avec les périodes, et la **maîtrise du feu** (~1 million d’années en Afrique) transforme la cuisson, la chaleur et la fabrication des outils. Ils s’installent dans des abris rocheux autour de foyers, transmettent leur savoir par **oralité** et témoignent d’un symbolisme par l’art rupestre, les parures et les sépultures. Faute d’agriculture et de sédentarisation, ces sociétés restent mobiles : c’est ce qui les conduira à la révolution néolithique.
+Les hommes du Paléolithique sont des **chasseurs-cueilleurs** organisés en **bandes** de 20 à 50 personnes, nomades au fil des saisons. Ils vivent de cueillette, de chasse, de pêche et de charognage, avec une division du travail entre hommes (chasse) et femmes (cueillette, pêche). Leurs outils de **pierre taillée** (biface, racloir, burin) évoluent avec les périodes, et la **maîtrise du feu** (~1 million d’années en Afrique) transforme la cuisson, la chaleur et la fabrication des outils. Ils s’installent dans des abris rocheux autour de foyers, transmettent leur savoir par **oralité** et témoignent d’un symbolisme par l’art rupestre, les parures et les sépultures. Faute d’agriculture et de sédentarisation, ces sociétés restent mobiles : c’est ce qui les conduira à la révolution néolithique.
 
 **Barème.**
 - Question 1 : 2 pts (nature 1 pt, période 1 pt).

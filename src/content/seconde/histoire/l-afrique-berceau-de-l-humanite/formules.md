@@ -48,7 +48,7 @@ Les généticiens et archéologues s’accordent sur une sortie d’*Homo sapien
 | --- | --- | --- |
 | Paléolithique inférieur | **biface** (hache de poche) | pierre (silex, basalte, quartz) |
 | Paléolithique moyen | **racloir**, pointe | pierre, bois |
-| Paléolithique supérieur | **pointe**, burin, aiguille à cran | pierre, os |
+| Paléolithique supérieur | **pointe**, burin, aiguille à chas | pierre, os |
 :::
 
 :::remarque Le cas du Sénégal

@@ -58,7 +58,7 @@ Pendant la glycolyse anaérobie, l’accumulation de **lactates** s’accompagne
 $$
 \text{énergie chimique des substrats} = \text{travail mécanique} + \text{chaleur}
 $$
-Autrement dit : $E = W + Q$, la chaleur représentant environ $25\,\%$ de l’énergie libérée.
+Autrement dit : $E = W + Q$, la chaleur représentant environ $75\,\%$ de l’énergie libérée (rendement du muscle d’environ $25\,\%$).
 
 :::methode Ce que le correcteur attend
 - Les trois phases du document 2 nommées : anaérobie → transition → aérobie.

@@ -304,8 +304,8 @@ export function ChapterEditor({
           className={cn(
             "flex items-center gap-2 rounded-xl border px-3 py-2 text-[0.76rem]",
             status.tone === "ok"
-              ? "border-emerald-400/30 bg-emerald-500/10 text-emerald-200"
-              : "border-red-400/30 bg-red-500/10 text-red-200",
+              ? "bord-menthe bg-[var(--ia-menthe-soft)] text-[var(--ia-menthe-fort)]"
+              : "bord-corail bg-[var(--ia-corail-soft)] text-[var(--ia-corail-fort)]",
           )}
         >
           {status.tone === "ok" ? (
@@ -334,7 +334,7 @@ export function ChapterEditor({
             {tab.label}
             {tab.dirty && (
               <span
-                className="h-1.5 w-1.5 rounded-full bg-amber-300"
+                className="h-1.5 w-1.5 rounded-full bg-[var(--ia-jaune)]"
                 aria-label="Modifications non enregistrées"
               />
             )}
@@ -355,7 +355,7 @@ export function ChapterEditor({
             <button
               type="button"
               onClick={supprimerFichier}
-              className="inline-flex items-center gap-1 rounded-full border border-line px-2.5 py-1 text-[0.68rem] text-ink-muted transition-colors hover:text-red-200"
+              className="inline-flex items-center gap-1 rounded-full border border-line px-2.5 py-1 text-[0.68rem] text-ink-muted transition-colors hover:text-[var(--ia-corail-fort)]"
             >
               <Trash2 size={11} aria-hidden="true" />
               Supprimer
@@ -556,8 +556,8 @@ export function ChapterEditor({
                     "rounded-full border px-3 py-1 text-[0.72rem] transition-colors",
                     form.statut === statut
                       ? statut === "publie"
-                        ? "border-emerald-400/40 bg-emerald-500/10 text-emerald-200"
-                        : "border-amber-400/40 bg-amber-400/10 text-amber-200"
+                        ? "bord-menthe bg-[var(--ia-menthe-soft)] text-[var(--ia-menthe-fort)]"
+                        : "bord-jaune bg-[var(--ia-jaune-soft)] text-[var(--ia-jaune-fort)]"
                       : "border-line text-ink-muted hover:text-ink",
                   )}
                 >
@@ -574,7 +574,7 @@ export function ChapterEditor({
             <button
               type="button"
               onClick={supprimerChapitre}
-              className="inline-flex items-center gap-1 text-[0.72rem] text-red-300/80 transition-colors hover:text-red-200"
+              className="inline-flex items-center gap-1 text-[0.72rem] text-[var(--ia-corail-fort)] opacity-80 transition-colors hover:opacity-100"
             >
               <Trash2 size={11} aria-hidden="true" />
               Supprimer le chapitre

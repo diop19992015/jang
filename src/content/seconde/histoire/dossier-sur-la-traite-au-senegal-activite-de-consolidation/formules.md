@@ -48,7 +48,7 @@
 | 2. Marche | fleuve et pistes (« traite des rivières ») | marche forcée, mortalité |
 | 3. Étiolement | marchés côtiers | attente, maladies |
 | 4. Vente | Saint-Louis, Gorée | achat, marquage, enchaînement |
-| 5. Traversée | Atlantique (**Middle Passage**) | 3 à 6 semaines, 10-20 % de mortalité |
+| 5. Traversée | Atlantique (**Middle Passage**) | 1 à 3 mois, 10-20 % de mortalité |
 | 6. Vente finale | Antilles, Brésil, Amérique du Nord | travail forcé dans les plantations |
 :::
 

@@ -55,13 +55,13 @@ Sauf si les sujets désignent **une seule et même personne** : *Le directeur et
 
 | Singulier | Pluriel | Règle |
 | --- | --- | --- |
-| *tableau, journal, bateau* | *tableaux, journaux, bateaux* | *-eau, -au → -eaux* |
+| *tableau, tuyau, bateau* | *tableaux, tuyaux, bateaux* | *-eau, -au → -x* |
 | *bleu, pneu* | *bleus, pneus* | exceptions : *-eu → -s* |
 | *cheveu, jeu, lieu* | *cheveux, jeux, lieux* | *-eu → -eux* |
 | *cheval, journal* | *chevaux, journaux* | *-al → -aux* |
-| *bal, carnaval, festival, chacal, choral, opéra, pastel, régal* | *bals, carnavals, festivals…* | exceptions : *-al → -s* |
+| *bal, carnaval, festival, chacal, récital, régal* | *bals, carnavals, festivals…* | exceptions : *-al → -s* |
 | *travail, corail, émail* | *travaux, coraux, émaux* | exceptions : *-ail → -aux* |
-| *détail, seuil, éventail* | *détails, seuils, éventails* | *-ail → -ails* |
+| *détail, rail, éventail* | *détails, rails, éventails* | *-ail → -ails* |
 | *bijou, genou, chou, caillou, hibou, joujou* | *bijoux, genoux, choux, cailloux, hiboux, joujoux* | mots en *-ou → -oux* |
 | *clou, trou* | *clous, trous* | tous les autres mots en *-ou* prennent *-s* |
 | *après-midi* | *après-midi* | invariable |

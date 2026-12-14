@@ -58,4 +58,4 @@ Le granite se forme à l’intérieur de la croûte, où le magma **refroidit le
 
 **5. Exemple sénégalais.**
 
-Le **basalte** de l’**archipel du Cap-Vert** (volcans récents au large de Dakar) : roche sombre à pâte fine, issue d’éruptions volcaniques. On peut aussi citer les basaltes de Bandia.
+Le **basalte** de la **presqu’île du Cap-Vert** (Dakar : Mamelles, Gorée, volcans éteints) : roche sombre à pâte fine, issue d’éruptions volcaniques. On peut aussi citer les basaltes exploités à Diack (région de Thiès).

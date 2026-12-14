@@ -66,7 +66,7 @@ Du roman au théâtre, une même signature : **proverbes, chants, rythme, partic
 | **Cheikh Anta Diop** (Sénégal) | *Antériorité des civilisations nègres* (1967), *Nations nègres et culture* | l’Afrique a ses civilisations et sa science |
 | **Aimé Césaire** | *Discours sur le colonialisme* (1950) | la « mission civilisatrice » masque la barbarie |
 | **Frantz Fanon** | *Peau noire, masques blancs* (1952), *Les Damnés de la terre* (1961) | décoloniser l’esprit, violer la révolte |
-| **Amílcar Cabral** | discours de recensement (1972) | « la culture est le fondement de la liberté » |
+| **Amílcar Cabral** | « Libération nationale et culture » (conférence, 1970) | « la libération nationale est nécessairement un acte de culture » |
 | **Paulin Hountondji** | *Tradition orale et philosophie africaine* | penser l’Afrique savamment, sans mythifier l’oralité |
 | **Senghor** | *Liberté I* | négritude et humanisme africain |
 :::
@@ -81,7 +81,7 @@ Dans le *Discours sur le colonialisme* (1950), Césaire retourne les mots du col
 | Thème | Traitement | Repères |
 | --- | --- | --- |
 | **L’identité** | fierté, aliénation, double conscience | Senghor, Césaire, Fanon, Kane |
-| **La tradition vs modernité** | école, ville, coupure avec les siens | *L’Aventure ambiguë*, Mongo-Beti |
+| **La tradition vs modernité** | école, ville, coupure avec les siens | *L’Aventure ambiguë*, Mongo Beti |
 | **La colonisation et l’histoire** | viol, travail forcé, mémoire | Césaire, Sembène, David Diop |
 | **La femme** | patriarcat, polygamie, solidarité | Mariama Bâ, Aminata Sow Fall |
 | **Le pouvoir** | dictature, corruption, démagogie | Kourouma, Sembène (*Xala*) |

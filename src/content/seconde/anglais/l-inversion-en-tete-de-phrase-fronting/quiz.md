@@ -46,3 +46,135 @@ Quelle phrase est correcte ?
 - [ ] *It was such beautiful day that we admired it.*
 
 > Règle : ***so* + adjectif/adverbe** (*so beautiful*) et ***such* + (a/an) + nom** (*such a beautiful day*). Avec un nom, l’article est obligatoire devant un nom singulier : *such **a** day*. *So a beautiful day* intervertit les deux règles.
+
+## Question
+
+Complétez : « Seldom ……… such a beautiful sunset. »
+
+- [ ] I have seen
+- [x] have I seen
+- [ ] I saw
+- [ ] did I saw
+
+> Adverbe restrictif en tête : auxiliaire + sujet.
+
+## Question
+
+Complétez : « Not only ……… the exam, but he also got the best mark. »
+
+- [ ] he passed
+- [x] did he pass
+- [ ] he did pass
+- [ ] passed he
+
+> Au prétérit simple, on ajoute l'auxiliaire *did*.
+
+## Question
+
+Complétez : « Under no circumstances ……… this door. »
+
+- [ ] you should open
+- [x] should you open
+- [ ] you open
+- [ ] open you
+
+> *Under no circumstances* (en aucun cas) entraîne l'inversion.
+
+## Question
+
+Complétez : « Not until I arrived ……… the truth. »
+
+- [ ] I learnt
+- [x] did I learn
+- [ ] I did learn
+- [ ] learnt I
+
+> L'inversion porte sur la proposition principale.
+
+## Question
+
+Complétez : « No sooner had she arrived ……… it started to rain. »
+
+- [ ] when
+- [x] than
+- [ ] that
+- [ ] then
+
+> *No sooner … than* ; *hardly … when*.
+
+## Question
+
+Complétez : « Little ……… that he was being watched. »
+
+- [ ] he knew
+- [x] did he know
+- [ ] he did know
+- [ ] knew he not
+
+> *Little* en tête signifie « il ne se doutait guère ».
+
+## Question
+
+Complétez : « So beautiful ……… that everyone stopped to look at it. »
+
+- [ ] the dress was
+- [x] was the dress
+- [ ] the dress is being
+- [ ] did the dress be
+
+> *So* + adjectif en tête : verbe *be* + sujet.
+
+## Question
+
+Complétez : « Only by working hard ……… succeed. »
+
+- [ ] you can
+- [x] can you
+- [ ] you could to
+- [ ] can to you
+
+> *Only by* + *-ing* en tête entraîne l'inversion.
+
+## Question
+
+Complétez : « At no time ……… the problem during the meeting. »
+
+- [ ] they mentioned
+- [x] did they mention
+- [ ] they did mention
+- [ ] mentioned they
+
+> *At no time* : « à aucun moment ».
+
+## Question
+
+Dans quel registre emploie-t-on surtout l'inversion après un adverbe négatif ?
+
+- [ ] Dans la conversation familière entre amis
+- [x] Dans un registre soutenu ou pour insister fortement
+- [ ] Uniquement dans les questions
+- [ ] Jamais à l'écrit
+
+> Elle est fréquente dans les discours et la littérature.
+
+## Question
+
+Quelle phrase n'entraîne PAS d'inversion ?
+
+- [ ] Never have I been so happy.
+- [ ] Rarely does she complain.
+- [x] Often she goes to the market.
+- [ ] Seldom do we see him.
+
+> *Often* n'est ni négatif ni restrictif : pas d'inversion.
+
+## Question
+
+Complétez : « Such ……… that nobody could calm him. »
+
+- [ ] his anger was
+- [x] was his anger
+- [ ] his anger did
+- [ ] did his anger
+
+> *Such* + *be* + sujet + *that* : « telle était sa colère que… ».

@@ -46,3 +46,135 @@ Quelles sont les solutions dans $\mathbb{C}$ de l'équation $z^2 + 4z + 8 = 0$ ?
 - [ ] $-4 \pm 4i$
 
 > $\Delta = 16 - 32 = -16 < 0$, donc $z = \dfrac{-4 \pm i\sqrt{16}}{2} = \dfrac{-4 \pm 4i}{2} = -2 \pm 2i$. Attention : le nombre sous la racine est $-\Delta = 16$ (pas $\Delta$), et le tout est divisé par $2a = 2$.
+
+## Question
+
+Quelle est la forme algébrique de $\dfrac{1}{1 + i}$ ?
+
+- [ ] $1 - i$
+- [x] $\dfrac{1 - i}{2}$
+- [ ] $\dfrac{1 + i}{2}$
+- [ ] $-1 + i$
+
+> On multiplie numérateur et dénominateur par $1 - i$.
+
+## Question
+
+Quel est un argument de $2i$ ?
+
+- [ ] $0$
+- [x] $\dfrac{\pi}{2}$
+- [ ] $\pi$
+- [ ] $-\dfrac{\pi}{2}$
+
+> Son point image est sur la partie positive de l'axe des ordonnées.
+
+## Question
+
+Quelle est la forme trigonométrique de $-1 + i$ ?
+
+- [ ] $\sqrt{2}\left(\cos\dfrac{\pi}{4} + i\sin\dfrac{\pi}{4}\right)$
+- [x] $\sqrt{2}\left(\cos\dfrac{3\pi}{4} + i\sin\dfrac{3\pi}{4}\right)$
+- [ ] $2\left(\cos\dfrac{3\pi}{4} + i\sin\dfrac{3\pi}{4}\right)$
+- [ ] $\sqrt{2}\left(\cos\dfrac{\pi}{4} - i\sin\dfrac{\pi}{4}\right)$
+
+> $\cos\theta = -\dfrac{\sqrt{2}}{2}$ et $\sin\theta = \dfrac{\sqrt{2}}{2}$.
+
+## Question
+
+Quelles sont les solutions dans $\mathbb{C}$ de $z^2 = -9$ ?
+
+- [ ] $3$ et $-3$
+- [x] $3i$ et $-3i$
+- [ ] $9i$ et $-9i$
+- [ ] Il n'y en a pas
+
+> $(3i)^2 = -9$.
+
+## Question
+
+Quelles sont les solutions de $z^2 - 2z + 2 = 0$ ?
+
+- [ ] $2 \pm i$
+- [x] $1 + i$ et $1 - i$
+- [ ] $-1 \pm i$
+- [ ] $1$ et $2$
+
+> $\Delta = 4 - 8 = -4$, d'où $z = \dfrac{2 \pm 2i}{2}$.
+
+## Question
+
+Que donne la formule de Moivre pour $(\cos\theta + i\sin\theta)^3$ ?
+
+- [ ] $\cos^3\theta + i\sin^3\theta$
+- [x] $\cos 3\theta + i\sin 3\theta$
+- [ ] $3\cos\theta + 3i\sin\theta$
+- [ ] $\cos\theta + i\sin 3\theta$
+
+> $(e^{i\theta})^3 = e^{3i\theta}$.
+
+## Question
+
+Quelles sont les racines quatrièmes de $1$ ?
+
+- [ ] $1$ et $-1$ seulement
+- [x] $1$, $i$, $-1$ et $-i$
+- [ ] $1$, $2$, $3$ et $4$
+- [ ] $i$ et $-i$ seulement
+
+> Elles forment un carré inscrit dans le cercle unité.
+
+## Question
+
+Que vaut $(1 + i)^8$ ?
+
+- [ ] $8$
+- [x] $16$
+- [ ] $-16$
+- [ ] $16i$
+
+> $(1 + i)^8 = (\sqrt{2})^8 e^{i8\pi/4} = 16\,e^{2i\pi}$.
+
+## Question
+
+Quel est le module de $\dfrac{3 + 4i}{1 + i}$ ?
+
+- [ ] $\dfrac{7}{2}$
+- [x] $\dfrac{5}{\sqrt{2}}$
+- [ ] $5\sqrt{2}$
+- [ ] $5$
+
+> $\left|\dfrac{z_1}{z_2}\right| = \dfrac{|z_1|}{|z_2|}$.
+
+## Question
+
+Un polynôme à coefficients réels admet la racine $2 + i$. Quelle autre racine admet-il forcément ?
+
+- [ ] $-2 - i$
+- [x] $2 - i$
+- [ ] $-2 + i$
+- [ ] $1 + 2i$
+
+> Les racines non réelles vont par paires conjuguées.
+
+## Question
+
+Quels sont la somme et le produit des racines de $z^2 - 4z + 5 = 0$ ?
+
+- [ ] Somme $-4$, produit $5$
+- [x] Somme $4$, produit $5$
+- [ ] Somme $5$, produit $4$
+- [ ] Somme $4$, produit $-5$
+
+> Pour $z^2 + bz + c$, la somme vaut $-b$ et le produit $c$.
+
+## Question
+
+Que vaut $e^{i\pi} + 1$ ?
+
+- [x] $0$
+- [ ] $1$
+- [ ] $2$
+- [ ] $i$
+
+> C'est l'identité d'Euler, puisque $e^{i\pi} = -1$.

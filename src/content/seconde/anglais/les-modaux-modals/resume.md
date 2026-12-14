@@ -32,7 +32,7 @@ $$
 
 :::formule Les modaux au passé
 - *You **should have revised**.* — on aurait dû (regret, reproche).
-- *He **must have left**.* — il a sûrement parti (déduction).
+- *He **must have left**.* — il est sûrement parti (déduction).
 - *She **can’t have forgotten**.* — elle n’a pas pu oublier (déduction négative).
 - *You **could have told** me.* — tu aurais pu (possibilité).
 :::

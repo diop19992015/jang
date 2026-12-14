@@ -28,8 +28,8 @@ objectifs:
 | 1950-1953 | **Guerre de Corée** |
 | 1955 | **Pacte de Varsovie** (réponse à l’OTAN) |
 | 1955 | Conférence de **Bandung** : prélude des non-alignés |
-| oct. 1962 | **Crise de Cuba** : treize jours au bord du gouffre |
 | 13 août 1961 | Construction du **mur de Berlin** |
+| oct. 1962 | **Crise de Cuba** : treize jours au bord du gouffre |
 | 1968 | Traité de non-prolifération nucléaire (TNP) |
 | 1972 | Accords **SALT I** (limitation des armes) |
 | 1975 | Accords d’**Helsinki** |

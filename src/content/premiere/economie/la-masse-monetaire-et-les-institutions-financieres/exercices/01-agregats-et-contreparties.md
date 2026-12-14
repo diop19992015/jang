@@ -13,7 +13,7 @@ indices:
 **Aïssatou**, enseignante à Kaolack, dispose des actifs suivants au 31 décembre :
 
 - 15 000 FCFA en billets BCEAO ;
-- 250 000 FCFA sur son compte à vue de la BAO ;
+- 250 000 FCFA sur son compte à vue de la CBAO ;
 - 1 200 000 FCFA sur un livret d’épargne ;
 - 800 000 FCFA sur un dépôt à terme de 12 mois ;
 - 3 000 000 FCFA en bons du Trésor à 2 ans.
@@ -26,7 +26,7 @@ indices:
 
 **4.** Expliquer ce qu’est une contrepartie de la monnaie, puis donner la contrepartie correspondante dans chacun des deux cas suivants :
 - **(a)** la BCEAO imprime et met en circulation des billets ;
-- **(b)** la BAO accorde un crédit de 5 000 000 FCFA à une entreprise de transport.
+- **(b)** la CBAO accorde un crédit de 5 000 000 FCFA à une entreprise de transport.
 
 **5.** Présenter en trois phrases la BCEAO (siège, zone, missions).
 

@@ -27,7 +27,7 @@ De l’aval vers l’amont :
 | 2 | Entrée de $Ca^{2+}$ | canaux voltage-dépendants au calcium |
 | 3 | **Exocytose** | fusion des vésicules, libération du neurotransmetteur |
 | 4 | **Fixation** | neurotransmetteur + récepteur spécifique (clé-serrure) |
-| 5 | Réponse puis arrêt | EPSP/IPSP, puis dégradation enzymatique ou recapturation |
+| 5 | Réponse puis arrêt | PPSE/PPSI, puis dégradation enzymatique ou recapture |
 :::
 
 :::formule Sens unique de la transmission
@@ -52,14 +52,14 @@ Neurotransmetteur de la plaque neuromusculaire : libérée → contraction ; dé
 :::
 
 :::remarque Facteurs physiologiques
-La transmission dépend aussi de la **température**, du **pH**, de la présence d’**oxygène** et de **glucose** (énergie pour la synthèse et la recapturation) : un choc hypoxique altère rapidement les synapses.
+La transmission dépend aussi de la **température**, du **pH**, de la présence d’**oxygène** et de **glucose** (énergie pour la synthèse et la recapture) : un choc hypoxique altère rapidement les synapses.
 :::
 
 ## Intégration postsynaptique
 
 :::formule Potentiels postsynaptiques
-- **EPSP** : dépolarisation locale, tend vers le seuil.
-- **IPSP** : hyperpolarisation, éloigne du seuil.
+- **PPSE** : dépolarisation locale, tend vers le seuil.
+- **PPSI** : hyperpolarisation, éloigne du seuil.
 - **Sommation spatiale** (synapses convergentes) et **temporelle** (répétitions rapides) : atteinte du seuil → déclenchement du PA.
 :::
 
@@ -74,5 +74,5 @@ Passer une synapse coûte $0{,}5$ à $2$ ms. Une chaîne de $n$ synapses ajoute 
 - **Récepteur** : protéine postsynaptique spécifique.
 - **Exocytose** : libération des vésicules.
 - **Antagoniste** : molécule qui bloque un récepteur sans l’activer.
-- **EPSP / IPSP** : potentiel postsynaptique excitateur / inhibiteur.
+- **PPSE / PPSI** : potentiel postsynaptique excitateur / inhibiteur.
 - **Plaque neuromusculaire** : synapse entre neurone moteur et muscle strié.

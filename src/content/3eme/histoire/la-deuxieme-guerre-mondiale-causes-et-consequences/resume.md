@@ -38,8 +38,8 @@ objectifs:
 :::formule Les conséquences en Afrique et au Sénégal
 - Le sacrifice des **tirailleurs sénégalais** (Thiaroye, nov.-déc. 1944).
 - **Conférence de Brazzaville** (janv.-févr. 1944) : premier pas vers la décolonisation.
-- **22 février 1946** : citoyenneté française ; **loi Lamine Guèye** (10 mai 1946).
-- **1947** : création du BDS par Léopold Sédar Senghor → Sénégal indépendant le **6 avril 1960**.
+- **1946** : abolition du travail forcé (11 avril) ; citoyenneté française par la **loi Lamine Guèye** (7 mai).
+- **1948** : création du BDS par Léopold Sédar Senghor → Sénégal indépendant en **1960** (accords du 4 avril).
 :::
 
 ## Méthode express

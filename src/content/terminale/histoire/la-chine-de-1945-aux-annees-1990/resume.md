@@ -23,7 +23,7 @@ demo: false
 | 1966-1976 | **Révolution culturelle** : gardes rouges, « quatre vieux » |
 | 1971 | La Chine populaire entre à l’**ONU** |
 | févr. 1972 | **Nixon à Pékin** : rapprochement avec les États-Unis |
-| 9 sept. 1976 | Mort de Mao ; chute de la Bande des Quatre (1977) |
+| 9 sept. 1976 | Mort de Mao ; arrestation de la Bande des Quatre (octobre 1976) |
 | 1978-1979 | **Deng Xiaoping** : réformes économiques, normalisation avec les USA |
 | 1980 | Zone économique spéciale de **Shenzhen** |
 | 4 juin 1989 | Répression de **Tiananmen** |
@@ -42,7 +42,7 @@ demo: false
 - Agriculture : **responsabilités aux foyers** (chaque famille garde une part de sa récolte).
 - Économie : entreprises autonomes, marché, **capitaux étrangers**.
 - Ouverture : **zones économiques spéciales** (Shenzhen, 1980).
-- Idéologie : « il est riche, ce n’est pas grave » → le développement passe avant le dogme.
+- Idéologie : « peu importe que le chat soit noir ou blanc, pourvu qu’il attrape les souris » → le développement passe avant le dogme.
 - Politique : le **parti unique est maintenu** (répression de Tiananmen, juin 1989).
 :::
 

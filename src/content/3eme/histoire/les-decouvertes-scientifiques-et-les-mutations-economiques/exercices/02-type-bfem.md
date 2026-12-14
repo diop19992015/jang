@@ -49,7 +49,7 @@ Plan démonstratif (exemple attendu) :
    - Nouvelles machines : automobile (Benz 1885), avion (Wright 1903).
 2. **Un monde rétréci : nouveaux transports et communications** (TH)
    - Télégraphe (1837), téléphone (1876), sans fil (1895), cinéma (1895) : l’information circule à la vitesse de l’électricité.
-   - Chemins de fer, paquebots (Titanic 1912), canaux de Suez (1869) et Panama (1915) : première mondialisation.
+   - Chemins de fer, paquebots (Titanic 1912), canaux de Suez (1869) et Panama (1914) : première mondialisation.
 3. **Une rupture aux conséquences sociales et politiques inégales** (TD)
    - Tout vient de la première révolution : capitalisme, concentration, misère ouvrière existaient déjà — la continuité est réelle.
    - Mais l’écart se creuse : Allemagne et États-Unis dépassent l’Angleterre, naissance d’une société de consommation (automobile), nouveaux monopoles (Standard Oil).

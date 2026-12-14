@@ -57,7 +57,7 @@ Le **conteneur** (boîte métallique standard de 20 ou 40 pieds) est **intermoda
 :::formule Le transport maritime en repères
 | Indicateur | Valeur |
 | --- | --- |
-| Part du **transport maritime** dans le commerce mondial | ≈ **80 %** en valeur, ≈ **90 %** en volume |
+| Part du **transport maritime** dans le commerce mondial | ≈ **80 %** en volume, plus de **70 %** en valeur |
 | Flotte mondiale de porte-conteneurs | ≈ 25 millions de TEU (conteneurs de 20 pieds) |
 | Plus grand port du monde | **Shanghai** (Chine), > 40 millions de TEU |
 | Port de **Dakar** | > **20 millions de tonnes** de trafic total |
@@ -79,7 +79,7 @@ Trois grandes routes structurent le monde : **Europe–Asie** (via Suez), **Tran
 :::formule Le transport aérien en repères
 | Indicateur | Valeur |
 | --- | --- |
-| Part du fret aérien dans le commerce mondial | ≈ **1 %** en valeur, mais **30 %** des échanges de haute technologie |
+| Part du fret aérien dans le commerce mondial | moins de **1 %** en volume, mais ≈ **35 %** en valeur (haute technologie, produits périssables) |
 | Plus grand aéroport du monde | **Dubai** (Émirats arabes unis) |
 | Aéroport du Sénégal | **aéroport international Blaise Diagne (AIBD)**, à Niangolo, au sud de Dakar |
 
@@ -96,7 +96,7 @@ L’avion transporte les produits à **forte valeur** et **périssables** : fleu
 | Réseau | Caractéristique |
 | --- | --- |
 | **Route** | axe **Dakar–Thiès–Touba** et **Dakar–Kaolack–Ziguinchor** ; le bitume dessert surtout le Ouest |
-| **Fer** | ligne **Dakar–Bamako** (1 287 km) : fret (arachide, coton, phosphates) et voyageurs |
+| **Fer** | ligne **Dakar–Bamako** (1 287 km, achevée en 1924), très dégradée, relance en projet ; **TER** Dakar–Diamniadio |
 | **Aérien** | réseau national (Saint-Louis, Ziguinchor, Kaolack) + liaisons internationales |
 | **Port** | **Dakar**, plus grand port d’Afrique de l’Ouest après Abidjan |
 | **Fleuves** | le **Sénégal** (bassin) : transport fluvial vers Saint-Louis |
@@ -137,7 +137,7 @@ Ensemble des techniques permettant de transmettre de l’**information** à dist
 :::
 
 :::exemple L’internet mobile au Sénégal
-Le Sénégal a « sauté » le téléphone fixe : les usagers passent directement par le **mobile**. Les opérateurs (Orange, Wave, Free, Yas) proposent le **mobile money**, paiement et transfert par téléphone, très utilisé dans les quartiers populaires et le commerce de rue. L’internet mobile banalise le **télétravail**, le **e-commerce** et l’**accès à l’information**.
+Le Sénégal a « sauté » le téléphone fixe : les usagers passent directement par le **mobile**. Les opérateurs (Orange, Yas — ex-Free, Expresso) et des fintechs comme Wave proposent le **mobile money**, paiement et transfert par téléphone, très utilisé dans les quartiers populaires et le commerce de rue. L’internet mobile banalise le **télétravail**, le **e-commerce** et l’**accès à l’information**.
 
 :::
 
@@ -167,7 +167,7 @@ Le Sénégal a « sauté » le téléphone fixe : les usagers passent directemen
 1. Confondre **transport** (déplacement) et **télécommunication** (information).
 2. Citer un chiffre **sans unité ni année**.
 3. Donner un **classement** sans le justifier par le critère (valeur, volume, rapidité).
-4. Oublier que **80 %** du commerce mondial passe par **mer**.
+4. Oublier que **80 %** du commerce mondial (en volume) passe par **mer**.
 5. Répondre sur les réseaux **sans exemple sénégalais** (port de Dakar, Dakar–Bamako, mobile money).
 
 :::
@@ -175,9 +175,9 @@ Le Sénégal a « sauté » le téléphone fixe : les usagers passent directemen
 ## Ce qu’il faut retenir
 
 - Les **réseaux** relient les territoires : **transports** (personnes, marchandises) et **télécommunications** (information).
-- Le **maritime** domine le commerce mondial : ≈ **80 %** en valeur, grâce aux **conteneurs** intermodaux.
+- Le **maritime** domine le commerce mondial : ≈ **80 %** des volumes, grâce aux **conteneurs** intermodaux.
 - Le **port de Dakar** (> 20 Mt) est une interface majeure : transit du Mali, de la Guinée, de la Gambie.
-- Le **aérien** ne pèse qu’1 % des échanges, mais transporte les produits à forte valeur et périssables.
+- L’**aérien** pèse moins de 1 % des volumes échangés, mais transporte les produits à forte valeur et périssables.
 - Au Sénégal, l’axe **Dakar–Thiès–Touba** et la ligne **Dakar–Bamako** structurent le territoire ; le Nord-Est et le Sud-Est restent sous-desservis.
 - Les **télécommunications** (mobile, internet, fibre sous-marine) réduisent les distances ; au Sénégal, le **mobile money** transforme l’économie.
 - Les réseaux sont **inégaux** : ils reproduisent et aggravent les écarts de développement.

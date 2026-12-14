@@ -21,7 +21,7 @@ $$
 \text{Homme } 2n = 46, \text{XY} \qquad \text{Femme } 2n = 46, \text{XX} \qquad \text{Gamètes } n = 23
 $$
 - $2n$ = diploïde (cellule somatique) ; $n$ = haploïde (gamète).
-- 22 paires d’**autosomes** + 1 paire de **sex chromosomes**.
+- 22 paires d’**autosomes** + 1 paire de **chromosomes sexuels**.
 :::
 
 :::formule Obtenir un caryotype
@@ -35,7 +35,7 @@ $$
 | --- | --- | --- |
 | Trisomie | $2n + 1$ | **Trisomie 21** : 47, XX ou XY, +21 |
 | Monosomie | $2n − 1$ | Turner : 45, X |
-| Sex chromosomes en plus | $2n + 1$ | Klinefelter : 47, XXY |
+| Chromosomes sexuels en plus | $2n + 1$ | Klinefelter : 47, XXY |
 | Délétion | nombre normal | cri du chat (perte du bras court du 5) |
 :::
 
@@ -49,7 +49,7 @@ $$
 
 1. Compter les **centromères** : c’est le nombre de chromosomes (jamais les chromatides).
 2. Distinguer $2n$ (cellule du corps) et $n$ (gamète).
-3. Ajouter les **sex chromosomes** (XX, XY, X…).
+3. Ajouter les **chromosomes sexuels** (XX, XY, X…).
 4. En cas d’anomalie, donner la formule complète : **47, XX, +21**.
 5. Expliquer par la **non-disjonction** lors de la méiose, puis la fécondation.
 
@@ -58,7 +58,7 @@ $$
 2. Oublier XX/XY dans la formule chromosomique.
 3. Confondre trisomie ($2n + 1$) et monosomie ($2n − 1$).
 4. Donner la formule sans le **compte** ni l’**explication** (non-disjonction).
-5. Confondre autosomes (1 à 22) et sex chromosomes (X, Y).
+5. Confondre autosomes (1 à 22) et chromosomes sexuels (X, Y).
 :::
 
 ## Vocabulaire
@@ -66,9 +66,9 @@ $$
 - **Chromosome** : fil d’ADN associé à des protéines, unité de transmission de l’information génétique.
 - **Caryotype** : photographie des chromosomes appairés et classés.
 - **Autosome** : chromosome non sexuel (paires 1 à 22).
-- **Sex chromosomes** : X et Y, déterminant le sexe.
+- **Chromosomes sexuels** : X et Y, déterminant le sexe.
 - **Homologues** : deux chromosomes d’une même paire (origine paternelle et maternelle).
-- **Formule chromosomique** : nombre de chromosomes et nature des sex chromosomes.
+- **Formule chromosomique** : nombre de chromosomes et nature des chromosomes sexuels.
 - **Diploïde (2n)** : nombre de chromosomes d’une cellule somatique.
 - **Haploïde (n)** : nombre de chromosomes d’un gamète.
 - **Non-disjonction** : séparation défaillante des chromosomes à l’anaphase.

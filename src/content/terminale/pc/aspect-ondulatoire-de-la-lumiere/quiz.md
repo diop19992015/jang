@@ -46,3 +46,135 @@ Que prouve l’alternance des franges claires et sombres ?
 - [ ] Que l’écran absorbe la lumière
 
 > Les interférences résultent de la superposition d’ondes (renforcements et extinctions) : elles sont impossibles à expliquer avec des corpuscules en ligne droite. C’est l’une des preuves de l’aspect ondulatoire.
+
+## Question
+
+Une lumière de longueur d'onde $600\ \mathrm{nm}$ traverse une fente de largeur $a = 0{,}1\ \mathrm{mm}$. Quel est l'écart angulaire $\theta \approx \lambda / a$ ?
+
+- [ ] $6\ \mathrm{rad}$
+- [x] $6 \times 10^{-3}\ \mathrm{rad}$
+- [ ] $6 \times 10^{-7}\ \mathrm{rad}$
+- [ ] $0{,}6\ \mathrm{rad}$
+
+> $\theta = 600 \times 10^{-9} / 10^{-4} = 6 \times 10^{-3}\ \mathrm{rad}$.
+
+## Question
+
+Avec cette fente, l'écran est placé à $D = 2\ \mathrm{m}$. Quelle est la largeur de la tache centrale $L = 2\lambda D / a$ ?
+
+- [ ] $1{,}2\ \mathrm{cm}$
+- [x] $2{,}4\ \mathrm{cm}$
+- [ ] $24\ \mathrm{cm}$
+- [ ] $0{,}24\ \mathrm{mm}$
+
+> $L = 2 \times 6 \times 10^{-7} \times 2 / 10^{-4} = 0{,}024\ \mathrm{m}$.
+
+## Question
+
+Dans l'expérience de Young, $\lambda = 600\ \mathrm{nm}$, $D = 1\ \mathrm{m}$ et $a = 0{,}5\ \mathrm{mm}$. Que vaut l'interfrange ?
+
+- [ ] $0{,}12\ \mathrm{mm}$
+- [x] $1{,}2\ \mathrm{mm}$
+- [ ] $12\ \mathrm{mm}$
+- [ ] $1{,}2\ \mathrm{m}$
+
+> $e = \lambda D / a = 6 \times 10^{-7} \times 1 / 5 \times 10^{-4} = 1{,}2 \times 10^{-3}\ \mathrm{m}$.
+
+## Question
+
+À quelle distance de la frange centrale se trouve la troisième frange brillante ?
+
+- [ ] $e$
+- [ ] $2e$
+- [x] $3e$
+- [ ] $e / 3$
+
+> $x_p = p\,e$ avec $p = 3$.
+
+## Question
+
+Quelle condition les deux sources doivent-elles remplir pour produire des interférences stables ?
+
+- [ ] Avoir des couleurs différentes
+- [x] Être cohérentes : même fréquence et déphasage constant
+- [ ] Être très éloignées
+- [ ] Avoir des intensités très différentes
+
+> On les obtient en éclairant deux fentes avec une même source.
+
+## Question
+
+Quelle condition donne une frange sombre ?
+
+- [ ] $\delta = p\,\lambda$
+- [x] $\delta = (2p + 1)\,\dfrac{\lambda}{2}$
+- [ ] $\delta = 0$
+- [ ] $\delta = 2\lambda$
+
+> Les deux ondes arrivent en opposition de phase.
+
+## Question
+
+Quelles sont les longueurs d'onde de la lumière visible dans le vide ?
+
+- [ ] De $4$ à $8\ \mathrm{mm}$
+- [x] De $400$ à $800\ \mathrm{nm}$ environ
+- [ ] De $4$ à $8\ \mathrm{m}$
+- [ ] De $4$ à $8\ \mathrm{pm}$
+
+> Le violet correspond aux plus courtes, le rouge aux plus longues.
+
+## Question
+
+Quelle est la fréquence d'une radiation de $600\ \mathrm{nm}$ dans le vide ?
+
+- [ ] $5 \times 10^{8}\ \mathrm{Hz}$
+- [x] $5 \times 10^{14}\ \mathrm{Hz}$
+- [ ] $1{,}8 \times 10^{2}\ \mathrm{Hz}$
+- [ ] $2 \times 10^{-15}\ \mathrm{Hz}$
+
+> $\nu = c / \lambda = 3 \times 10^{8} / 6 \times 10^{-7}$.
+
+## Question
+
+Qu'observe-t-on en éclairant les fentes de Young en lumière blanche ?
+
+- [ ] Uniquement des franges noires
+- [x] Une frange centrale blanche entourée de quelques franges irisées
+- [ ] Un écran uniformément noir
+- [ ] Des franges parfaitement identiques sur tout l'écran
+
+> Chaque couleur a son propre interfrange.
+
+## Question
+
+Qu'est-ce qu'une lumière monochromatique ?
+
+- [ ] Une lumière blanche
+- [x] Une lumière formée d'une seule radiation, de longueur d'onde unique
+- [ ] Une lumière très intense
+- [ ] Une lumière invisible
+
+> La lumière d'un laser est pratiquement monochromatique.
+
+## Question
+
+Quelle grandeur reste la même quand la lumière passe de l'air dans le verre ?
+
+- [ ] La longueur d'onde
+- [x] La fréquence
+- [ ] La vitesse
+- [ ] La direction
+
+> La vitesse et la longueur d'onde diminuent dans le verre.
+
+## Question
+
+Comment varie l'interfrange si l'on éloigne l'écran des fentes ?
+
+- [ ] Il diminue
+- [x] Il augmente proportionnellement à $D$
+- [ ] Il reste constant
+- [ ] Il devient nul
+
+> $e = \lambda D / a$.

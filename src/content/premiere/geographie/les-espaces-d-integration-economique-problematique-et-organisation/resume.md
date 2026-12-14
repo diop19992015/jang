@@ -26,24 +26,24 @@ source: https://samacours.com/programmes/premiere/geographie
 
 :::formule CEDEAO — la Communauté économique des États de l’Afrique de l’Ouest
 - Créée le **28 mai 1975** à **Lagos** ; siège à **Abuja** (Nigeria).
-- **15 membres** (Sénégal, Côte d’Ivoire, Nigeria, Ghana, Guinée, Mali…).
+- **12 membres** depuis 2025 (Sénégal, Côte d’Ivoire, Nigeria, Ghana, Guinée…) : le Mali, le Burkina Faso et le Niger sont partis.
 - Marché commun : libre **circulation des personnes**, des biens, des services, des capitaux.
-- ≈ **420 millions** d’habitants ; projet de monnaie unique : **ECO**.
+- ≈ **370 millions** d’habitants ; projet de monnaie unique : **ECO**.
 
 :::
 
 :::formule UEMOA — l’Union économique et monétaire ouest-africaine
 - Créée le **10 janvier 1994** ; siège à **Ouagadougou**.
-- **8 membres**, tous aussi de la CEDEAO (Sénégal, Côte d’Ivoire, Bénin, Togo, Burkina Faso, Mali, Niger, Guinée-Bissau).
+- **8 membres** (Sénégal, Côte d’Ivoire, Bénin, Togo, Burkina Faso, Mali, Niger, Guinée-Bissau) ; depuis 2025, le Mali, le Burkina Faso et le Niger restent dans l’UEMOA mais ont quitté la CEDEAO.
 - Union douanière + monnaie unique : **franc CFA** (XOF), arrimé à l’euro, géré par la **BCEAO**.
 
 :::
 
-:::formule UE, ACEG, UA — les autres espaces
+:::formule UE, ACEUM, UA — les autres espaces
 | Bloc | Date | Membres | Niveau |
 | --- | --- | --- | --- |
-| **UE** | 1957 / 1992 | 27 | union économique et monétaire (euro, 20 pays) |
-| **ACEG** (ex-ALENA) | **1994** | États-Unis, Canada, Mexique | libre-échange |
+| **UE** | 1957 / 1992 | 27 | union économique et monétaire (euro, 21 pays) |
+| **ACEUM** (ex-ALENA) | **1994** | États-Unis, Canada, Mexique | libre-échange |
 | **UA** | 2002 | 55 pays | organisation politique continentale |
 | **ZLECAf** | 2021 | 54 pays | libre-échange continental (≈ 1,3 milliard d’hab.) |
 
@@ -65,7 +65,7 @@ Marché plus grand → **économies d’échelle** · **spécialisation** · **i
 7. **Conclure** : l’intégration atténue les inégalités, elle ne les supprime pas.
 
 :::erreur Les erreurs qui coûtent des points
-1. Confondre **CEDEAO** (1975, 15 membres, Abuja) et **UEMOA** (1994, 8 membres, Ouagadougou) : le Sénégal est membre des deux.
+1. Confondre **CEDEAO** (1975, 12 membres, Abuja) et **UEMOA** (1994, 8 membres, Ouagadougou) : le Sénégal est membre des deux.
 2. Donner le mauvais **niveau** d’intégration (l’UE n’est pas un simple libre-échange).
 3. Écrire une **date approximative** (« vers 1975 »).
 4. Oublier de **situer** l’espace étudié.

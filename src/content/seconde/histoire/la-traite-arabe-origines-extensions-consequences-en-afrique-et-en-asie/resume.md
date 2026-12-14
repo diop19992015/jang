@@ -32,9 +32,9 @@ objectifs:
 :::
 
 :::formule Les conséquences
-- **Afrique** : dépeuplement, guerres de capturation, montée de royaumes négriers.
+- **Afrique** : dépeuplement, guerres de capture, montée de royaumes négriers.
 - **Économie** : enrichissement des cités swahilies (Kilwa, Mombasa, Zanzibar).
-- **Asie** : soldats d’élite (Mamelouks), eunuques, esclaves domestiques.
+- **Asie** : soldats (garde noire des sultans du Maroc), eunuques, esclaves domestiques.
 :::
 
 ## Méthode express
@@ -57,7 +57,7 @@ objectifs:
 
 - **Traite orientale** : autre nom de la traite arabe.
 - **Cités swahilies** : ports de la côte Est africaine (Kilwa, Mombasa, Mogadiscio).
-- **Mamelouks** : soldats d’élite d’origine servile en Égypte.
+- **Garde noire** : troupe de soldats d’origine servile africaine au service des sultans (Abid al-Bukhari au Maroc). Les Mamelouks d’Égypte, eux, étaient surtout d’origine turque et caucasienne.
 - **Eunuques** : esclaves castrés, employés dans le service domestique.
 - **Hégire** : fuite de Mahomet à Médine en 622, début de l’ère musulmane.
 - **Triangle commercial** : circuit atlantique Europe–Afrique–Amérique (à comparer).

@@ -17,7 +17,7 @@ indices:
 
 **Document B.** « Les concentrations de gaz à effet de serre augmentent : le CO₂ de la troposphère piège une part croissante de l’infrarouge reémis par le sol. » (D’après un rapport climatologique.)
 
-**Document C.** Tableau : relevés de la DMN au Sénégal — janvier : harmattan, 24 °C ; juillet : hivernage, 30 °C ; altitude du Fouta Djallon : 1 500 m, 16 °C.
+**Document C.** Tableau : relevés de la DMN au Sénégal — janvier : harmattan, 24 °C ; juillet : hivernage, 30 °C ; en Guinée voisine, Fouta-Djalon à 1 500 m d’altitude : 16 °C.
 
 **Partie A. Étude du document A** (8 points)
 1. Identifiez la nature du document. (2 pts)
@@ -58,7 +58,7 @@ Le **CO₂** se trouve principalement dans la **troposphère** : il piège l’*
 
 **6. Le froid d’altitude (3 pts).**
 
-Dans la **troposphère**, l’air se refroidit d’environ **6,5 °C par kilomètre** : plus on monte, plus il fait froid, car c’est le sol qui chauffe l’air par contact. À **1 500 m** d’altitude (Fouta Djallon), on gagne donc environ 10 °C de refroidissement par rapport au niveau de la mer, d’où 16 °C relevés alors que la plaine sénégalaise affiche 30 °C en juillet : l’altitude explique la fraîcheur des montagnes.
+Dans la **troposphère**, l’air se refroidit d’environ **6,5 °C par kilomètre** : plus on monte, plus il fait froid, car c’est le sol qui chauffe l’air par contact. À **1 500 m** d’altitude (Fouta-Djalon, en Guinée), on gagne donc environ 10 °C de refroidissement par rapport au niveau de la mer, d’où 16 °C relevés alors que la plaine sénégalaise affiche 30 °C en juillet : l’altitude explique la fraîcheur des montagnes.
 
 **7. Synthèse (6 pts).**
 

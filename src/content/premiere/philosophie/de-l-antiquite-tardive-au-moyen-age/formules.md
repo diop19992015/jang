@@ -12,7 +12,7 @@
 | 480-524 | **Boèce** | Rome | la philosophie console, liberté intérieure |
 | 980-1037 | **Avicenne** (Ibn Sina) | Boukhara | essence / existence |
 | 1126-1198 | **Averroès** (Ibn Rushd) | Cordoue | commentaire d’Aristote, domaines de vérité |
-| 1225-1274 | **Thomas d’Aquain** | Paris / Naples | accord foi / raison, cinq voies |
+| 1225-1274 | **Thomas d’Aquin** | Paris / Naples | accord foi / raison, cinq voies |
 | 1285-1347 | **Guillaume d’Ockham** | Oxford | limites de la raison, rasoir |
 :::
 
@@ -21,7 +21,7 @@
 | --- | --- | --- | --- | --- |
 | **Épicurisme** | Épicure | le plaisir mesuré (*ataraxie*) | « Cache-toi ! » | se retirer, l’amitié |
 | **Stoïcisme** | Zénon | la **vertu** (ce qui dépend de nous) | « Supporte ! » | rester dans le monde |
-| **Scepticisme** | Pyrrhon | l’***epochè*** (suspension) | « Suspend ton jugement » | ne rien affirmer |
+| **Scepticisme** | Pyrrhon | l’***epochè*** (suspension) | « Suspends ton jugement » | ne rien affirmer |
 :::
 
 :::formule Le débat foi / raison en quatre positions
@@ -29,11 +29,11 @@
 | --- | --- | --- | --- |
 | **Augustin** | la raison sert-elle la foi ? | la foi **précède** et cherche à comprendre | *crede ut intelligas* (« crois pour comprendre ») |
 | **Averroès** | vérité de la raison ou de la révélation ? | **domaines distincts** : chacun enseigne son public | la raison démontre, la foi enseigne |
-| **Thomas d’Aquain** | foi et raison se contredisent-elles ? | **accord** : deux voies complémentaires | « la grâce ne détruit pas la nature, elle la perfectionne » |
+| **Thomas d’Aquin** | foi et raison se contredisent-elles ? | **accord** : deux voies complémentaires | « la grâce ne détruit pas la nature, elle la perfectionne » |
 | **Ockham** | la raison prouve-t-elle tout ? | elle a ses **limites** | rasoir d’Ockham (ne pas multiplier les êtres) |
 :::
 
-:::formule Les cinq voies de Thomas d’Aquain
+:::formule Les cinq voies de Thomas d’Aquin
 | Voie | Départ dans le monde | Conclusion |
 | --- | --- | --- |
 | 1. Moteur immobile | tout mouvement a un moteur | un **premier moteur** non mû |

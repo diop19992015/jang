@@ -44,7 +44,7 @@ Ne dis pas « l’homme a inventé l’agriculture en un jour ». Les graines on
 | **Égypte** (vallée du Nil) | ~5000 av. J.-C. | blé, lin, élevage |
 | **Sahel** (Afrique de l’Ouest) | ~3000-2000 av. J.-C. | **mil perlé**, **sorgho** |
 | **Éthiopie** | ~3000 av. J.-C. | **teff**, enset, café |
-| **Afrique de l’Ouest** | ~5000 av. J.-C. | **igname**, riz d’Afrique |
+| **Afrique de l’Ouest** | ~3000-1000 av. J.-C. | **igname**, riz d’Afrique |
 :::
 
 :::exemple Le cas sénégalais
@@ -69,7 +69,7 @@ Au Sénégal, les sites néolithiques (poteries de la **Falémé**, sépultures 
 :::methode Rédiger « les conséquences » en cascade
 1. Écris la cause initiale : **agriculture + élevage**.
 2. Enchaîne : chaque conséquence naît de la précédente (agriculture → surplus → échanges → inégalités).
-3. Illustre par un exemple : village néolithique, poterie, mégalithes.
+3. Illustre par un exemple : village néolithique, poterie, hache polie.
 4. Termine par l’**ouverture** : ces inégalités préparent les royaumes et les empires.
 :::
 
@@ -91,7 +91,7 @@ Le Néolithique n’est pas qu’amélioration : il apporte la **fatigue du trav
 
 ## Le Néolithique et le culte des ancêtres
 
-Le sédentaire s’attache à son lieu : il enterre ses morts **dans le village** ou à proximité, élève des **tumulus** et des **mégalithes**. C’est l’origine des grandes constructions funéraires de la préhistoire africaine — dont les **mégalithes du Sine-Saloum** au Sénégal (patrimoine mondial UNESCO, 2006).
+Le sédentaire s’attache à son lieu : il enterre ses morts **dans le village** ou à proximité, élève des **tumulus** et des **mégalithes**. C’est l’origine des grandes constructions funéraires africaines, dont héritent beaucoup plus tard les **cercles mégalithiques du Sine-Saloum** (âge du fer, IIIe s. av. J.-C. – XVIe s. ; patrimoine mondial UNESCO, 2006).
 
 :::remarque Une continuité africaine
 Le Néolithique africain explique les grandes civilisations qui suivront : sans agriculture sahélienne (mil, sorgho), pas de Ghana, pas de Mali, pas de Songhaï. Le berceau de l’humanité est aussi un berceau de l’agriculture.
@@ -149,5 +149,5 @@ L’élevage n’est pas seulement « garder des bêtes » : il change le **stat
 - Elle est **multiple** : Proche-Orient, Égypte, Sahel (mil, sorgho), Éthiopie (teff), Afrique de l’Ouest (igname).
 - Ses conséquences se **chaînent** : villages → démographie → division du travail → surplus → échanges → hiérarchies → conflits.
 - Nouvelles techniques : **pierre polie**, **poterie**, tissage, maisons durables.
-- Au Sénégal : poteries de la **Falémé**, sépultures et **mégalithes du Sine-Saloum** (UNESCO 2006).
+- Au Sénégal : poteries de la **Falémé**, haches polies, premiers villages ; les **mégalithes du Sine-Saloum** sont plus tardifs (âge du fer).
 - Bilan **à deux faces** : confort et sécurité d’un côté, inégalités et guerres de l’autre.

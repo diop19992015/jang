@@ -25,7 +25,7 @@ indices:
 ## Solution
 
 **1. Tableau**
-- **Socrate** : la vertu est un **savoir**, et savoir c’est **savoir qu’on ne sait rien** — « je ne sais que je ne sais rien » (maïeutique) — adversaire : les **sophistes** (Thrasymaque : la justice est l’intérêt du plus fort).
+- **Socrate** : la vertu est un **savoir**, et savoir c’est **savoir qu’on ne sait rien** — « je sais que je ne sais rien » (maïeutique) — adversaire : les **sophistes** (Thrasymaque : la justice est l’intérêt du plus fort).
 - **Platon** : la vraie réalité, ce sont les **idées** éternelles ; le monde sensible est ombre — « hors de la caverne » (*République*) — adversaire : le **sensualisme** et les sophistes (le relativisme d’après Protagoras).
 - **Aristote** : la forme est **dans** les choses ; la vertu est un **juste milieu** — « l’homme est un animal politique » (*Éthique à Nicomaque*) — adversaire : la théorie des **idées séparées** de Platon.
 

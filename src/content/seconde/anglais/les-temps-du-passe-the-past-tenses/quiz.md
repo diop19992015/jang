@@ -46,3 +46,135 @@ demo: false
 - [ ] *were / done*
 
 > *At nine o’clock last night* = un instant précis où une action **était en cours** → **prétérit continu** : ***were + doing***. Le prétérit simple (*did do*) décrirait une action brève et terminée, pas une action en cours à un moment donné.
+
+## Question
+
+Complétez : « We ……… to Gorée Island last summer. »
+
+- [ ] have gone
+- [x] went
+- [ ] go
+- [ ] had go
+
+> Moment passé daté (*last summer*) → prétérit simple.
+
+## Question
+
+Complétez : « I ……… TV when the power cut happened. »
+
+- [ ] watched
+- [x] was watching
+- [ ] have watched
+- [ ] am watching
+
+> L'action en cours au passé (prétérit continu) est interrompue par une action brève (prétérit simple).
+
+## Question
+
+Complétez : « When I arrived, the film ……… already ……… . »
+
+- [ ] has / started
+- [x] had / started
+- [ ] was / start
+- [ ] did / start
+
+> Action antérieure à une autre action passée → *past perfect*.
+
+## Question
+
+Quelle question est correcte ?
+
+- [ ] Did you went to school yesterday?
+- [x] Did you go to school yesterday?
+- [ ] Went you to school yesterday?
+- [ ] Do you went to school yesterday?
+
+> Après *did*, on emploie la base verbale.
+
+## Question
+
+Quel est le prétérit du verbe *to bring* ?
+
+- [ ] bringed
+- [x] brought
+- [ ] brang
+- [ ] brung
+
+> *Bring – brought – brought*.
+
+## Question
+
+Quel est le participe passé de *to write* ?
+
+- [ ] wrote
+- [x] written
+- [ ] writed
+- [ ] wroten
+
+> *Write – wrote – written*.
+
+## Question
+
+Complétez : « I ……… to play football every evening when I was young. »
+
+- [ ] use
+- [x] used
+- [ ] am used
+- [ ] was using
+
+> *Used to* + base verbale : habitude passée terminée.
+
+## Question
+
+Quelle forme négative est correcte ?
+
+- [ ] I didn't used to like fish.
+- [x] I didn't use to like fish.
+- [ ] I wasn't used to like fish.
+- [ ] I usedn't like fish.
+
+> Après *didn't*, *use* perd son *-d*.
+
+## Question
+
+Complétez : « Living in Dakar was hard at first, but I soon got used to ……… in traffic jams. »
+
+- [ ] wait
+- [x] waiting
+- [ ] waited
+- [ ] to wait
+
+> *Get used to* + *-ing* : « s'habituer à ».
+
+## Question
+
+Complétez : « While I ……… my homework, my sister was cooking. »
+
+- [ ] did
+- [x] was doing
+- [ ] had done
+- [ ] have done
+
+> Deux actions simultanées en cours → prétérit continu.
+
+## Question
+
+Complétez : « She ……… for two hours when the bus finally arrived. »
+
+- [ ] waited
+- [x] had been waiting
+- [ ] has been waiting
+- [ ] is waiting
+
+> *Past perfect continuous* : durée d'une action jusqu'à un moment passé.
+
+## Question
+
+Que signifie « Every evening, my grandfather would tell us stories » ?
+
+- [ ] Mon grand-père voudrait nous raconter des histoires.
+- [x] Chaque soir, mon grand-père nous racontait des histoires.
+- [ ] Mon grand-père nous racontera des histoires.
+- [ ] Mon grand-père ne raconte jamais d'histoires.
+
+> *Would* + base verbale peut exprimer une habitude passée dans un récit.

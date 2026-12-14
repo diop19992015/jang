@@ -33,7 +33,7 @@
 :::formule Roman : trois périodes
 | Période | Dates | Repères |
 | --- | --- | --- |
-| Consentement | 1930-1950 | Mongo-Beti, *Villa de mon oncle* |
+| Consentement | 1930-1950 | Ousmane Socé, *Karim* (1935) |
 | Procès | 1950-1960 | Sembène, K. H. Kane |
 | Désenchantement | 1960-… | Kourouma, Bâ, Sembène (*Xala*) |
 :::
@@ -46,7 +46,7 @@
 | Théâtre | Dakar | Théâtre Daniel Sorano (1965) |
 | Essai | Cheikh Anta Diop | *Antériorité des civilisations nègres* (1967) |
 | Essai | Fanon | *Peau noire, masques blancs* (1952) |
-| Essai | Cabral | « la culture est le fondement de la liberté » (1972) |
+| Essai | Cabral | « la libération nationale est nécessairement un acte de culture » (1970) |
 | Essai | Hountondji | critique de l’ethnophilosophie |
 :::
 
@@ -56,7 +56,7 @@
 | Thème | Preuve au BAC |
 | --- | --- |
 | Identité | Senghor (« L’émotion est nègre… »), Fanon, Kane |
-| Tradition vs modernité | *L’Aventure ambiguë*, Mongo-Beti |
+| Tradition vs modernité | *L’Aventure ambiguë*, Mongo Beti |
 | Colonisation / histoire | Césaire, David Diop, Sembène |
 | Femme | Mariama Bâ, Aminata Sow Fall |
 | Pouvoir | Kourouma, Sembène (*Xala*), Aminata Sow Fall (*La Grève des bâtards*) |
@@ -67,7 +67,7 @@
 :::formule Les citations de service
 - **Senghor** : « L’émotion est nègre, comme la raison hellène. » (complémentarité, pas séparation)
 - **Césaire** : « On me parle de civilisation, je parle d’ouvrierisation et d’humanisation. »
-- **Cabral** : « Nous sommes peuple de culture et en même temps culture de peuple. »
+- **Cabral** : « La libération nationale est nécessairement un acte de culture. »
 - **Diop** : l’Afrique a « l’antériorité des civilisations ».
 :::
 

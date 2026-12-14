@@ -22,7 +22,7 @@ indices:
 
 4. Calculer la puissance délivrée par le générateur : $P_G = \mathcal{E} \cdot I$. (1 pt)
 5. Calculer la puissance reçue par le résistor : $P_R = U \cdot I$. (1 pt)
-6. Calculer la puissance dissipée dans la résistance interne $P_r = r \cdot I^2$, puis vérifier la loi de Pouillet : $P_G = P_R + P_r$. (1,5 pt)
+6. Calculer la puissance dissipée dans la résistance interne $P_r = r \cdot I^2$, puis vérifier le bilan des puissances : $P_G = P_R + P_r$. (1,5 pt)
 
 **Partie C — Énergie et association** (3 points)
 
@@ -81,7 +81,7 @@ $$
 P_r = r \cdot I^2 = 0{,}6 \times 1{,}6^2 = 0{,}6 \times 2{,}56 = 1{,}536\ \mathrm{W} \approx 1{,}5\ \mathrm{W}
 $$
 
-Vérification (loi de Pouillet) :
+Vérification (bilan des puissances) :
 
 $$
 P_R + P_r = 36{,}864 + 1{,}536 = 38{,}4\ \mathrm{W} = P_G \quad \checkmark
@@ -119,7 +119,7 @@ Le courant passe de $1{,}6\ \mathrm{A}$ à environ $3{,}1\ \mathrm{A}$ (un peu m
 
 :::methode Ce que le correcteur attend
 - Les formules **écrites puis remplacées** : $I = \mathcal{E}/(R+r)$, $U = \mathcal{E} - rI$ avec les unités.
-- La **vérification** de la loi de Pouillet avec les trois puissances.
+- La **vérification** du bilan des puissances avec les trois puissances.
 - Les conversions de temps explicites ($5\ \mathrm{min} = 300\ \mathrm{s}$).
 - Le bilan : $\mathcal{E}I = UI + rI^2$.
 :::

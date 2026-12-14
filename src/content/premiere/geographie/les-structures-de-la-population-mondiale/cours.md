@@ -67,7 +67,7 @@ Au Sénégal, la base est **très large** : près de **40 %** de la population a
 :::
 
 :::remarque Une pyramide raconte une histoire
-Une **dencoche** à 30-34 ans peut marquer une émigration de jeunes adultes ; une base effilée signale une chute de la natalité (politique de natalité, urbanisation). Au BAC, relie toujours la forme à un **événement** ou à une **cause** (natalité, santé, migrations, guerre).
+Une **encoche** à 30-34 ans peut marquer une émigration de jeunes adultes ; une base effilée signale une chute de la natalité (politique de natalité, urbanisation). Au BAC, relie toujours la forme à un **événement** ou à une **cause** (natalité, santé, migrations, guerre).
 
 :::
 

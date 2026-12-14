@@ -26,7 +26,7 @@ $$
 | Appareil | Branchement | Borne + | Effet d’une erreur |
 | --- | --- | --- | --- |
 | **Ampèremètre** | **en série** (dans la boucle) | dans le sens du courant | court-circuit si en dérivation |
-| **Voltmètre** | **en dérivation** (aux bornes du dipôle) | côté pôle + du générateur | court-circuit si en série (ou mesure faussée) |
+| **Voltmètre** | **en dérivation** (aux bornes du dipôle) | côté pôle + du générateur | en série, il bloque presque le courant (circuit quasi ouvert) |
 
 **Calibre** : supérieur à la valeur estimée ; sinon partir du plus grand ; rapporter la lecture au calibre.
 :::

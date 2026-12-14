@@ -3,7 +3,7 @@ titre: Reconnaître milieux acides, basiques et neutres et calculer un pH
 difficulte: 1
 type: entrainement
 indices:
-  - Acide libère H₃O⁺ (pH < 7, BBT rouge) ; base libère OH⁻ (pH > 7, BBT jaune) ; neutre = pH 7 (BBT bleu).
+  - Acide libère H₃O⁺ (pH < 7, BBT jaune) ; base libère OH⁻ (pH > 7, BBT bleu) ; neutre = pH 7 (BBT vert).
   - pH = −log[H₃O⁺] sans unité ; [H₃O⁺] = 10^−pH en mol·L⁻¹.
   - Essai au BBT : prélever, 2-3 gouttes, comparer à la gamme de référence.
 ---
@@ -19,7 +19,7 @@ indices:
 **Partie B. L’essai au bleu de bromothymol.**
 
 4. Décrire en 4 étapes la réalisation d’un essai au BBT.
-5. Une solution, après ajout de BBT, reste bleue. Que conclut-on ? Le pH est-il inférieur, supérieur ou égal à 7 ?
+5. Une solution, après ajout de BBT, reste verte. Que conclut-on ? Le pH est-il inférieur, supérieur ou égal à 7 ?
 6. Un élève verse 50 mL d’échantillon dans le flacon de BBT. Expliquer l’erreur commise.
 
 **Partie C. Calculs de pH.**
@@ -44,15 +44,15 @@ indices:
 
 **3. Couleurs du BBT.**
 
-(a) Jus de citron : **rouge** (acide). (b) Solution de $\mathrm{NaCl}$ : **bleu** (neutre). (c) Savon : **jaune** (basique). (d) Vinaigre : **rouge** (acide). (e) Soude : **jaune** (basique, très basique d’ailleurs).
+(a) Jus de citron : **jaune** (acide). (b) Solution de $\mathrm{NaCl}$ : **vert** (neutre). (c) Savon : **bleu** (basique). (d) Vinaigre : **jaune** (acide). (e) Soude : **bleu** (basique, très basique d’ailleurs).
 
 **4. Les 4 étapes de l’essai.**
 
-1. **Prélever** un peu de la solution à tester dans un tube propre (pipette dédiée). 2. **Ajouter 2 ou 3 gouttes** de solution de bleu de bromothymol (jamais l’inverse). 3. **Agiter** doucement pour homogénéiser. 4. **Comparer** la couleur obtenue à la gamme de référence : rouge → acide, bleu → neutre, jaune → basique, puis conclure.
+1. **Prélever** un peu de la solution à tester dans un tube propre (pipette dédiée). 2. **Ajouter 2 ou 3 gouttes** de solution de bleu de bromothymol (jamais l’inverse). 3. **Agiter** doucement pour homogénéiser. 4. **Comparer** la couleur obtenue à la gamme de référence : jaune → acide, vert → neutre, bleu → basique, puis conclure.
 
-**5. Interprétation du bleu.**
+**5. Interprétation du vert.**
 
-La solution reste **bleue** : le BBT est bleu en milieu **neutre**, donc le pH est **égal à 7** (plus précisément entre environ 6,5 et 7,5). Le milieu n’est ni acide (rouge) ni basique (jaune).
+La solution reste **verte** : le BBT est vert en milieu **neutre**, donc le pH est **égal à 7** (plus précisément entre environ 6,5 et 7,5). Le milieu n’est ni acide (jaune) ni basique (bleu).
 
 **6. L’erreur de l’élève.**
 
@@ -81,5 +81,5 @@ b) $\mathrm{pH} = 8 \Rightarrow [\mathrm{H_3O^+}] = 10^{-\mathrm{pH}} = 10^{-8}\
 Question 8 : (a) pH $= 1$ → **acide** ; (b) pH $= 6$ → **acide** ; (c) pH $= 10$ → **basique**. Question 9 : (a) pH $= 3$ → **acide** ; (b) pH $= 8$ → **basique**. Règle : pH $< 7$ acide, pH $= 7$ neutre, pH $> 7$ basique.
 
 :::remarque Contrôle des résultats
-Toutes les valeurs de pH sont comprises entre 0 et 14 ✓. Les couleurs du BBT correspondent à la nature des milieux (rouge $< 7$, bleu $\approx 7$, jaune $> 7$) ✓. Les concentrations sont bien en $\mathrm{mol \cdot L^{-1}}$ et le pH sans unité ✓.
+Toutes les valeurs de pH sont comprises entre 0 et 14 ✓. Les couleurs du BBT correspondent à la nature des milieux (jaune $< 7$, vert $\approx 7$, bleu $> 7$) ✓. Les concentrations sont bien en $\mathrm{mol \cdot L^{-1}}$ et le pH sans unité ✓.
 :::

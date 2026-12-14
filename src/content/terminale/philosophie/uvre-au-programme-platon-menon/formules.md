@@ -33,7 +33,7 @@
 | « Je ne sais, moi, ce que c’est. » | Ménon | l’aveu d’ignorance — commencement de la sagesse |
 | « Un homme qui ne sait ni aller ni venir. » | l’aporie | l’impasse de la recherche |
 | « Apprendre, c’est se souvenir. » | la réminiscence | thèse centrale |
-| « Je suis comme une sage-femme. » | la maïeutique | la méthode de Socrate |
+| « Je suis comme une sage-femme. » (image du *Théétète*) | la maïeutique | la méthode appliquée à l’esclave du *Ménon* |
 | « Nul ne fait le mal volontairement. » | la vertu-science | thèse morale |
 
 :::formule Les deux thèses et leurs arguments

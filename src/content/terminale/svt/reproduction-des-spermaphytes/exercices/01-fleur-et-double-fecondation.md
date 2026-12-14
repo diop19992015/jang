@@ -31,7 +31,7 @@ De l’extérieur vers l’intérieur : les **sépales** (calice) protègent le 
 1. Le **grain de pollen** est déposé sur le **stigmate** par le vent, les insectes ou la main de l’agriculteur (**pollinisation**).
 2. Le grain **germine** et forme un **tube pollinique** qui descend le style, guidé par des signaux chimiques.
 3. Le tube pénètre dans l’ovaire par le **micropyle** et libère **deux spermatozoïdes** dans l’ovule.
-4. Le **premier spermatozoïde** féconde la **gamète femelle** → **oïsperme** ($2n$), qui donnera l’**embryon**.
+4. Le **premier spermatozoïde** féconde le **gamète femelle** (oosphère) → **zygote** (œuf principal) ($2n$), qui donnera l’**embryon**.
 5. Le **deuxième spermatozoïde** féconde les **deux noyaux polaires** → **albumen** ($3n$), tissu de réserves pour l’embryon : c’est la **double fécondation**, caractéristique des angiospermes.
 
 **4. Devenir des pièces florales.**

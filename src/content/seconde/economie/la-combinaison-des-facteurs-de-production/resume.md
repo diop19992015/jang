@@ -47,7 +47,7 @@ L’isoquant le plus élevé **tangent** à l’isocoût : production maximale p
 $$
 k = \frac{K}{L} \quad (\text{FCFA par actif})
 $$
-$k$ élevé → capitaliste intensive · $k$ faible → travail intensive.
+$k$ élevé → production intensive en capital · $k$ faible → production intensive en travail.
 :::
 
 ## Méthode express

@@ -21,8 +21,8 @@
 | Élément | Détail | Comparaison européenne |
 | --- | --- | --- |
 | Souverain | **Bourba Jolof**, élu par la noblesse | suzerain / roi |
-| Membres | Waalo, Cayor, Baol, Sine-Saloum, Fouta | principautés / duchés |
-| Titres | Brak, Damel, Teigne, Salpe, Almamy | titres princiers |
+| Membres | Waalo, Cayor, Baol, Sine, Saloum | principautés / duchés |
+| Titres | Brak, Damel, Teigne, Bour Sine, Bour Saloum | titres princiers |
 | Obligations | tribut + contingents militaires | vassalité |
 | Faiblesse | autonomie → révoltes possibles | féodalité |
 :::

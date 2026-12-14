@@ -16,13 +16,13 @@ objectifs:
 
 :::formule Anatomie
 $$
-\text{Dr} \xrightarrow{\text{tricuspide}} \text{VD} \xrightarrow{\text{pulmonaire}} \text{poumons} \to \text{OG} \xrightarrow{\text{mitrale}} \text{VG} \xrightarrow{\text{aorte}} \text{corps}
+\text{OD} \xrightarrow{\text{tricuspide}} \text{VD} \xrightarrow{\text{pulmonaire}} \text{poumons} \to \text{OG} \xrightarrow{\text{mitrale}} \text{VG} \xrightarrow{\text{aorte}} \text{corps}
 $$
 Valvules : tricuspide, mitrale, pulmonaire, aortique.
 :::
 
 :::formule Contrôle du cœur
-- **Vague (parasympathique)** : acétylcholine → ralentissement.
+- **Nerf vague (parasympathique)** : acétylcholine → ralentissement.
 - **Sympathique** : adrénaline → accélération + force ↑.
 - **Barorécepteurs** : PA ↑ → vague ↑ → PA ↓ (rétroaction négative).
 :::

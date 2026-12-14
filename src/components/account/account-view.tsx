@@ -154,7 +154,7 @@ export function Connexion({
       {erreur && (
         <p
           role="alert"
-          className="mt-3 rounded-lg border border-red-400/30 bg-red-500/10 px-3 py-2 text-[0.76rem] text-red-700 [[data-theme=sombre]_&]:text-red-200"
+          className="mt-3 rounded-lg border bord-corail bg-[var(--ia-corail-soft)] px-3 py-2 text-[0.76rem] text-[var(--ia-corail-fort)]"
         >
           {erreur}
         </p>

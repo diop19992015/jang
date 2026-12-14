@@ -42,7 +42,7 @@ indices:
 | --- | --- | --- |
 | **Chiites** | Ali + martyre de **Hussein à Karbalâ (680)** | Iran, Irak, Liban, Azerbaïdjan |
 | **Kharidjites (ibadites)** | Séparation après la bataille de **Siffin (657)** | **Oman**, Djerba, Zanzibar |
-| École **malikite** | **Mâlik ibn Anas** (711-785) | Maghreb, Afrique de l’Ouest, **Sénégal** |
+| École **malikite** | **Mâlik ibn Anas** (711-795) | Maghreb, Afrique de l’Ouest, **Sénégal** |
 | École **chaféite** | **Al-Châfi‘î** (767-820) | Égypte, Syrie, Asie du Sud-Est (Indonésie) |
 
 **Partie C — trois explications**
@@ -51,7 +51,7 @@ indices:
 
 2. L’**islamisme** est une **idéologie politique du XXe siècle** qui veut appliquer la **charia** au pouvoir d’État : il est né avec les **Frères musulmans** (Hassan al-Banna, **1928**) et s’est illustré par la **révolution iranienne de 1979** (Khomeyni). Il se distingue de l’**islam**, religion millénaire de la prière, de la morale et du salut, pratiquée par la très grande majorité des musulmans sans projet de prise de pouvoir : dire « l’islam = islamisme » est une erreur de copie.
 
-3. Le **Sénégal** réunit les deux termes de l’intitulé : **unité** — islam sunnite **malikite**, Coran en arabe, cinq piliers, adhésion à l’OCI depuis 1969 ; **diversité** — confréries multiples (**mouridisme** de Touba, **tijanisme** de Kaolack, **khadrisme**, **layènes**), christianisme et religions traditionnelles, chacun respecté dans le cadre d’un État **laïc** et d’une liberté de culte absolue. C’est la définition même de « une foi, plusieurs cultures ».
+3. Le **Sénégal** réunit les deux termes de l’intitulé : **unité** — islam sunnite **malikite**, Coran en arabe, cinq piliers, adhésion à l’OCI depuis 1969 ; **diversité** — confréries multiples (**mouridisme** de Touba, **tijanisme** de Kaolack, **qadiriyya**, **layènes**), christianisme et religions traditionnelles, chacun respecté dans le cadre d’un État **laïc** et d’une liberté de culte absolue. C’est la définition même de « une foi, plusieurs cultures ».
 
 :::remarque Vérification
 Si tu as placé les écoles dans les « branches », reprends la règle : **branches = sunnites / chiites / kharidjites** ; **écoles = les 4 madhabs, tous sunnites**.

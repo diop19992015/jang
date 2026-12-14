@@ -29,7 +29,7 @@ objectifs:
 :::formule Le travail
 Activité qui transforme la nature pour satisfaire les besoins : **naturel** (vivre) et **social** (travailler avec les autres).
 - **Marx** : sous le capitalisme, il devient **aliénation** (on ne se reconnaît plus dans son œuvre).
-- **Cabral** : le travail et la culture sont le fondement de la liberté des peuples.
+- **Cabral** : la libération des peuples est « un acte de culture ».
 :::
 
 :::formule Le langage

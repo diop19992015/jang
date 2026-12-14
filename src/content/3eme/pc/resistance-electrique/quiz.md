@@ -46,3 +46,135 @@ Dans un montage en **série** de deux résistances, quelle est la relation juste
 - [x] $U = U_1 + U_2$ et $I = I_1 = I_2$
 
 > En série, il n'y a qu'un seul chemin : le courant est le même partout ($I = I_1 = I_2$), tandis que le générateur partage sa tension entre les résistances ($U = U_1 + U_2$).
+
+## Question
+
+Une résistance de $4\ \Omega$ est soumise à une tension de $12\ \text{V}$. Quelle est l'intensité du courant ?
+
+- [ ] $48\ \text{A}$
+- [x] $3\ \text{A}$
+- [ ] $0{,}33\ \text{A}$
+- [ ] $16\ \text{A}$
+
+> $I = \dfrac{U}{R} = \dfrac{12}{4} = 3\ \text{A}$.
+
+## Question
+
+Un conducteur ohmique est traversé par $0{,}5\ \text{A}$ sous une tension de $6\ \text{V}$. Quelle est sa résistance ?
+
+- [ ] $3\ \Omega$
+- [ ] $6{,}5\ \Omega$
+- [x] $12\ \Omega$
+- [ ] $0{,}08\ \Omega$
+
+> $R = \dfrac{U}{I} = \dfrac{6}{0{,}5} = 12\ \Omega$.
+
+## Question
+
+Deux résistances de $10\ \Omega$ et $20\ \Omega$ sont montées en série. Quelle est la résistance équivalente ?
+
+- [x] $30\ \Omega$
+- [ ] $6{,}7\ \Omega$
+- [ ] $200\ \Omega$
+- [ ] $15\ \Omega$
+
+> En série, les résistances s'additionnent : $R_{\text{éq}} = 10 + 20 = 30\ \Omega$.
+
+## Question
+
+Deux résistances de $10\ \Omega$ chacune sont montées en parallèle. Quelle est la résistance équivalente ?
+
+- [ ] $20\ \Omega$
+- [ ] $10\ \Omega$
+- [ ] $100\ \Omega$
+- [x] $5\ \Omega$
+
+> $\dfrac{1}{R_{\text{éq}}} = \dfrac{1}{10} + \dfrac{1}{10} = \dfrac{2}{10}$, donc $R_{\text{éq}} = 5\ \Omega$. En parallèle, la résistance équivalente est plus petite que chaque résistance.
+
+## Question
+
+À combien d'ohms correspondent $2{,}2\ \text{k}\Omega$ ?
+
+- [ ] $22\ \Omega$
+- [ ] $0{,}0022\ \Omega$
+- [x] $2\,200\ \Omega$
+- [ ] $220\ \Omega$
+
+> $1\ \text{k}\Omega = 1\,000\ \Omega$, donc $2{,}2\ \text{k}\Omega = 2\,200\ \Omega$.
+
+## Question
+
+Quelle est l'allure de la caractéristique $U = f(I)$ d'un conducteur ohmique ?
+
+- [ ] Une courbe en forme de cloche.
+- [x] Une droite passant par l'origine.
+- [ ] Une droite horizontale.
+- [ ] Une droite qui ne passe pas par l'origine.
+
+> Pour un conducteur ohmique, $U$ est proportionnelle à $I$ ($U = R \cdot I$) : c'est une droite passant par l'origine, de pente $R$.
+
+## Question
+
+Sur la caractéristique d'un conducteur ohmique, on lit le point $I = 0{,}2\ \text{A}$, $U = 10\ \text{V}$. Quelle est la résistance ?
+
+- [ ] $2\ \Omega$
+- [ ] $0{,}02\ \Omega$
+- [ ] $10{,}2\ \Omega$
+- [x] $50\ \Omega$
+
+> $R = \dfrac{U}{I} = \dfrac{10}{0{,}2} = 50\ \Omega$ (c'est la pente de la droite).
+
+## Question
+
+Deux lampes sont montées en dérivation (parallèle) sur une pile. Quelle grandeur est la même pour les deux lampes ?
+
+- [x] La tension à leurs bornes.
+- [ ] L'intensité qui les traverse, toujours.
+- [ ] Leur résistance, toujours.
+- [ ] Aucune grandeur.
+
+> En parallèle, la **tension** est commune : $U = U_1 = U_2$. En série, c'est l'intensité qui est commune.
+
+## Question
+
+À un nœud, un courant de $0{,}8\ \text{A}$ arrive et se partage en deux branches. L'une reçoit $0{,}3\ \text{A}$. Combien reçoit l'autre ?
+
+- [ ] $1{,}1\ \text{A}$
+- [ ] $0{,}3\ \text{A}$
+- [x] $0{,}5\ \text{A}$
+- [ ] $0{,}8\ \text{A}$
+
+> Loi des nœuds : ce qui arrive repart. $I_2 = 0{,}8 - 0{,}3 = 0{,}5\ \text{A}$.
+
+## Question
+
+Un générateur de $12\ \text{V}$ alimente deux résistances en série. La tension aux bornes de la première est $4{,}5\ \text{V}$. Quelle est la tension aux bornes de la seconde ?
+
+- [ ] $16{,}5\ \text{V}$
+- [ ] $12\ \text{V}$
+- [ ] $4{,}5\ \text{V}$
+- [x] $7{,}5\ \text{V}$
+
+> Loi des mailles : $U = U_1 + U_2$, donc $U_2 = 12 - 4{,}5 = 7{,}5\ \text{V}$.
+
+## Question
+
+Un calcul en parallèle donne $\dfrac{1}{R_{\text{éq}}} = \dfrac{1}{3}$. Que vaut $R_{\text{éq}}$ ?
+
+- [ ] $\dfrac{1}{3}\ \Omega$
+- [x] $3\ \Omega$
+- [ ] $0{,}3\ \Omega$
+- [ ] $9\ \Omega$
+
+> Il faut **retourner** la fraction : si $\dfrac{1}{R_{\text{éq}}} = \dfrac{1}{3}$, alors $R_{\text{éq}} = 3\ \Omega$.
+
+## Question
+
+On remplace un fil par un fil de même matériau et de même longueur, mais de section deux fois plus grande. Que devient sa résistance ?
+
+- [ ] Elle double.
+- [ ] Elle reste la même.
+- [x] Elle est divisée par $2$.
+- [ ] Elle est multipliée par $4$.
+
+> $R = \rho \cdot \dfrac{L}{S}$ : la section est au dénominateur. Doubler $S$ divise $R$ par $2$ (un fil épais conduit mieux).

@@ -5,7 +5,7 @@ $$
 \text{Plaire (dulce)} + \text{instruire (utile)} = \text{l’art classique}
 $$
 - **Horace**, *Art poétique* : origine de la formule.
-- **Boileau**, *L’Art poétique* (1674) : la **clarté** comme condition de la vérité (*« Ce qui se conçoit bien s’énonce clairement »*).
+- **Boileau**, *L’Art poétique* (1674) : la **clarté** comme condition de la vérité (*« Ce que l’on conçoit bien s’énonce clairement »*).
 - **La Fontaine** : *« Je me sers d’animaux pour instruire les hommes. »*
 :::
 

@@ -55,7 +55,7 @@ $$
 \mathrm{CH_3COOH + C_2H_5OH \xrightarrow{H^+} CH_3COOC_2H_5 + H_2O}
 $$
 
-acide éthanoïque + éthanol ⇌ acétate d’éthyle (parfum de poire) + eau. Réaction **réversible**.
+acide éthanoïque + éthanol ⇌ acétate d’éthyle (odeur fruitée) + eau. Réaction **réversible**.
 :::
 
 ## Tests d’identification

@@ -70,11 +70,11 @@ Versailles (1919) → crise de 1929 → montée des fascismes → réarmement �
 | 1941-1942 | Campagne d’Éthiopie et d’Érythrée : l’Italie chassée d’Afrique (1941) |
 | Janv.-févr. 1944 | **Conférence de Brazzaville** : les colonies doivent évoluer |
 | 30 nov.-2 déc. 1944 | **Mutinerie de Thiaroye** (Dakar) : réclamation des soldes des tirailleurs, réprimée |
-| 22 févr. 1946 | Décret : citoyenneté française pour les anciens sujets coloniaux |
-| 10 mai 1946 | **Loi Lamine Guèye** : égalité des droits des fonctionnaires |
-| 1947 | Création du **BDS** par Léopold Sédar Senghor |
+| 11 avril 1946 | Loi Houphouët-Boigny : abolition du travail forcé |
+| 7 mai 1946 | **Loi Lamine Guèye** : citoyenneté française pour les anciens sujets coloniaux |
+| 1948 | Création du **BDS** par Léopold Sédar Senghor |
 | 1956 | Loi-cadre Defferre : premières autonomies |
-| 6 avril 1960 | Indépendance du Sénégal |
+| 4 avril 1960 | Accords d’indépendance du Sénégal (date de la fête nationale) |
 :::
 
 ## Les acteurs

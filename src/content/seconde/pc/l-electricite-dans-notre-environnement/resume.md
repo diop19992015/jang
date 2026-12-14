@@ -47,7 +47,7 @@ $$
 | --- | --- |
 | métaux, peau humide | verre, plastique, caoutchouc, bois sec, air |
 
-L’air isole… sauf forte tension : il s’ionise et forme un **arc électrique** ($\approx 1\ \mathrm{mm}$ d’étincelle pour $1000\ \mathrm{V}$).
+L’air isole… sauf forte tension : il s’ionise et forme un **arc électrique** (dans l’air sec, $\approx 3\,000\ \mathrm{V}$ pour $1\ \mathrm{mm}$ d’étincelle).
 :::
 
 ## Méthode express

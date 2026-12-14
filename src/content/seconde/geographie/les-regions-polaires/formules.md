@@ -6,7 +6,7 @@
 | Nature | **océan** (Atlantique, Pacifique, Arctique) | **continent** (Antarctique) |
 | Terres | Alaska, Canada, Groenland, Sibérie, Scandinavie | îles Australes, péninsule antarctique |
 | Froid | −20 à −40 °C (océan adoucit) | −40 à −80 °C (record **−89 °C**, Vostok) |
-| Glace | **banquise** (mer, 1-3 m) | **calotte** (3-4 km) |
+| Glace | **banquise** (mer, 1-3 m) | **calotte** (≈ 2 km en moyenne, jusqu’à 4,8 km) |
 | Population | **Inuit**, Lapons, cités sibériennes | **aucune** (bases scientifiques) |
 | Faune | ours polaire, phoque, renne, baleine | **manchot**, éléphant de mer, baleine |
 | Enjeu clé | pétrole, **passage du Nord** | **science**, traité de 1959 |
@@ -64,7 +64,7 @@ Trois raisons : c’est un **continent** (la terre se refroidit plus que l’eau
 | --- | --- | --- |
 | **Énergie** | pétrole, gaz (Sibérie, Alaska) | risques, éloignement |
 | **Poisson** | morue, crevette arctique | surpêche |
-| **Eau douce** | calottes (90 % du total) | fonte, accès |
+| **Eau douce** | calottes (≈ 70 % du total) | fonte, accès |
 | **Tourisme** | croisières polaires | pollution, surfréquentation |
 | **Science** | bases, observatoires | coût, climat |
 :::
@@ -82,7 +82,7 @@ Trois raisons : c’est un **continent** (la terre se refroidit plus que l’eau
 1. Dire que l’Antarctique appartient à un pays (il est **internationalement** protégé).
 2. Présenter la fonte de la glace comme **sans conséquence** (passage du Nord, faune).
 3. Confondre **toundra** et **taïga**.
-4. Oublier que 90 % de l’**eau douce** mondiale est dans les calottes.
+4. Oublier qu’environ 70 % de l’**eau douce** mondiale est stockée dans les glaces.
 5. Citer une ressource **sans mentionner son risque** écologique.
 :::
 

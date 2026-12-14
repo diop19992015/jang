@@ -46,3 +46,135 @@ Quel phénomène atmosphérique est caractéristique de la saison sèche au Sén
 - [x] L’harmattan, vent sec chargé de poussières venues du Sahara
 
 > L’**harmattan** est un vent sec et poussiéreux venu du désert : il s’impose pendant la **saison sèche** et se fait sentir dans toute la zone sahélienne, dont le Sénégal.
+
+## Question
+
+Quel est le troisième gaz le plus abondant de l'air sec ?
+
+- [ ] Le dioxyde de carbone
+- [x] L'argon
+- [ ] L'ozone
+- [ ] L'hydrogène
+
+> Il représente environ $0{,}9\ \%$ de l'air sec.
+
+## Question
+
+Quelle est la formule chimique de l'ozone ?
+
+- [ ] $\mathrm{O_2}$
+- [x] $\mathrm{O_3}$
+- [ ] $\mathrm{CO_2}$
+- [ ] $\mathrm{N_2}$
+
+> Il est surtout concentré dans la stratosphère.
+
+## Question
+
+Quels gaz ont détruit une partie de la couche d'ozone avant d'être interdits par le protocole de Montréal ?
+
+- [ ] L'azote et l'argon
+- [x] Les CFC (chlorofluorocarbures)
+- [ ] La vapeur d'eau
+- [ ] Le dioxygène
+
+> Ils étaient utilisés dans les réfrigérateurs et les aérosols.
+
+## Question
+
+Il fait $30\ °\mathrm{C}$ au sol. Quelle température environ règne à $2\ \mathrm{km}$ d'altitude dans la troposphère ?
+
+- [ ] $30\ °\mathrm{C}$
+- [x] Environ $17\ °\mathrm{C}$
+- [ ] Environ $43\ °\mathrm{C}$
+- [ ] $0\ °\mathrm{C}$
+
+> La température baisse d'environ $6{,}5\ °\mathrm{C}$ par kilomètre : $30 - 13 = 17\ °\mathrm{C}$.
+
+## Question
+
+Comment s'appelle la limite entre la troposphère et la stratosphère ?
+
+- [ ] La mésopause
+- [x] La tropopause
+- [ ] L'équateur
+- [ ] La lithosphère
+
+> Elle se situe vers $10$ à $12\ \mathrm{km}$, plus haut à l'équateur qu'aux pôles.
+
+## Question
+
+Quelle serait la température moyenne de la Terre sans effet de serre naturel ?
+
+- [ ] $+15\ °\mathrm{C}$
+- [x] Environ $-18\ °\mathrm{C}$
+- [ ] $+40\ °\mathrm{C}$
+- [ ] $0\ °\mathrm{C}$
+
+> Grâce à l'effet de serre naturel, elle est d'environ $+15\ °\mathrm{C}$.
+
+## Question
+
+Quelle est la pression atmosphérique moyenne au niveau de la mer ?
+
+- [ ] $100\ \mathrm{hPa}$
+- [x] $1\,013\ \mathrm{hPa}$
+- [ ] $10\,000\ \mathrm{hPa}$
+- [ ] $500\ \mathrm{hPa}$
+
+> Elle diminue quand on s'élève en altitude.
+
+## Question
+
+Quel instrument mesure la pression atmosphérique ?
+
+- [ ] Le thermomètre
+- [x] Le baromètre
+- [ ] L'anémomètre
+- [ ] Le pluviomètre
+
+> L'anémomètre mesure la vitesse du vent, le pluviomètre la pluie.
+
+## Question
+
+D'où souffle l'harmattan au Sénégal ?
+
+- [ ] Du sud-ouest, depuis l'océan
+- [x] Du nord-est, depuis le Sahara
+- [ ] Du sud, depuis la forêt
+- [ ] De l'ouest, depuis l'Amérique
+
+> C'est un vent chaud, sec et chargé de poussière.
+
+## Question
+
+Quel vent apporte les pluies de l'hivernage au Sénégal ?
+
+- [ ] L'harmattan
+- [x] La mousson, vent humide venu du sud-ouest (Atlantique)
+- [ ] Le mistral
+- [ ] L'alizé continental
+
+> Elle souffle de juin à octobre environ.
+
+## Question
+
+Dans quelle couche de l'atmosphère se forment les aurores polaires ?
+
+- [ ] La troposphère
+- [ ] La stratosphère
+- [x] La thermosphère
+- [ ] La mésosphère
+
+> Elles naissent de la rencontre entre les particules solaires et les gaz de la haute atmosphère.
+
+## Question
+
+À quelle altitude approximative orbite la Station spatiale internationale ?
+
+- [ ] $10\ \mathrm{km}$
+- [ ] $50\ \mathrm{km}$
+- [x] Environ $400\ \mathrm{km}$
+- [ ] $36\,000\ \mathrm{km}$
+
+> Elle se trouve dans la thermosphère.

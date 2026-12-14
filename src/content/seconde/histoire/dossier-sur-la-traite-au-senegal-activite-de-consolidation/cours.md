@@ -79,7 +79,7 @@ La traite au Sénégal est le fait de **tous** : Européens, royaumes africains 
 2. **Marche** vers les marchés : la « traite des rivières » (le fleuve Sénégal).
 3. **Étiolement et vente** sur les places de Saint-Louis, Gorée, Joal.
 4. **Embarquement** dans les cales des navires négriers.
-5. **Traversée** de l’Atlantique : le **Middle Passage** (3 à 6 semaines).
+5. **Traversée** de l’Atlantique : le **Middle Passage** (1 à 3 mois selon la destination).
 6. **Vente** aux Antilles, au Brésil ou aux Amériques du Nord.
 :::
 

@@ -12,7 +12,7 @@ objectifs:
 ---
 
 :::remarque À quoi ça sert au BAC ?
-La négritude est un corpus national au BAC sénégalais : Senghor (né à Saint-Louis) tombe en commentaire et en dissertation dans toutes les séries (L, S1 à S5). Trois exigences reviennent : **connaître les trois fondateurs** (Senghor, Césaire, Damas), **nommer les textes et revues fondateurs**, et **expliquer le combat** (fierté noire, refus de la colonisation) avec ses **critiques**. Un commentaire qui cite *Cahier d’un retour au pays natal* ou *Éthiopiques* sans situer le mouvement perd la moitié des points.
+La négritude est un corpus national au BAC sénégalais : Senghor (né à Joal) tombe en commentaire et en dissertation dans toutes les séries (L, S1 à S5). Trois exigences reviennent : **connaître les trois fondateurs** (Senghor, Césaire, Damas), **nommer les textes et revues fondateurs**, et **expliquer le combat** (fierté noire, refus de la colonisation) avec ses **critiques**. Un commentaire qui cite *Cahier d’un retour au pays natal* ou *Éthiopiques* sans situer le mouvement perd la moitié des points.
 :::
 
 ## Qu’est-ce que la négritude ?
@@ -25,7 +25,7 @@ La **négritude** est le mouvement littéraire et intellectuel né à Paris dans
 | Auteur | Origine | Œuvres clés | Trait |
 | --- | --- | --- | --- |
 | **Aimé Césaire** (1913-2008) | Martinique | *Cahier d’un retour au pays natal* (1939), *Discours sur le colonialisme* (1950) | la révolte, l’invective, le verset |
-| **Léopold Sédar Senghor** (1906-2001) | **Saint-Louis (Sénégal)** | *Éthiopiques* (1945), *Œuvre poétique complète* | la sagesse, la sensualité, le dialogue des cultures |
+| **Léopold Sédar Senghor** (1906-2001) | **Joal (Sénégal)** | *Chants d’ombre* (1945), *Hosties noires* (1948), *Éthiopiques* (1956) | la sagesse, la sensualité, le dialogue des cultures |
 | **Léon-Gontran Damas** (1912-1978) | Guyane | *Pigments* (1937), *Black-Label* (1956) | la langue parlée, la dérision, le rhythme du créole |
 :::
 
@@ -42,13 +42,15 @@ La négritude n’est pas « de la poésie pour être noire » : c’est un **co
 :::formule Les dates à connaître
 | Date | Texte / revue | Portée |
 | --- | --- | --- |
-| 1931 | *Les Écrivains noirs* (revue) | premiers rassemblements à Paris |
+| 1931 | *La Revue du monde noir* | premiers rassemblements à Paris |
 | 1935 | ***L’Étudiant noir*** | **Césaire** forge le mot *négritude* |
 | 1937 | Damas, ***Pigments*** | premier recueil du mouvement |
 | 1939 | Césaire, ***Cahier d’un retour au pays natal*** | texte fondateur, verset |
 | 1941-1945 | ***Tropiques*** (Césaire) | revue antillaise de résistance |
-| 1945 | Senghor, ***Éthiopiques*** | poésie africaine en français |
+| 1945 | Senghor, ***Chants d’ombre*** | poésie africaine en français |
 | 1947 | ***Présence africaine*** | tribune internationale du monde noir |
+| 1948 | Senghor, *Anthologie de la nouvelle poésie nègre et malgache* | préface de Sartre, « Orphée noir » |
+| 1956 | Senghor, ***Éthiopiques*** | la maturité du poète |
 :::
 
 :::definition Le mot « négritude »
@@ -74,12 +76,12 @@ Né en **1935** dans *L’Étudiant noir* : Césaire reprend le mot péjoratif �
 | **Images denses** | métaphores filées, accumulations | tout le mouvement |
 :::
 
-:::exemple Césaire, *Cahier* (extrait type)
-*« Je veux qu’on me parle de moi / d’où je suis / de ma vie d’aujourd’hui / d’où je suis / de ma famille / d’où je suis / des piroguiers de mon sang »* — anaphore d’*où je suis*, questions, filiation du sang : la **quête des racines** devient rythme.
+:::exemple Césaire, *Cahier d’un retour au pays natal* (1939)
+*« Ma bouche sera la bouche des malheurs qui n’ont point de bouche »* — répétition de *bouche*, futur de l’engagement : le poète se fait **porte-parole** des opprimés, la parole poétique devient un combat.
 :::
 
-:::exemple Senghor, « Éthiopiques » (extrait type)
-*« Sœurs de notre race, sœurs de notre cœur… »* — apostrophe collective, sensuel et solennel : Senghor célèbre la beauté noire avec une musique de la répétition.
+:::exemple Senghor, « Femme noire » (*Chants d’ombre*, 1945)
+*« Femme nue, femme noire / Vêtue de ta couleur qui est vie »* — apostrophe, répétition, ton sensuel et solennel : Senghor célèbre la beauté noire avec une musique de la répétition.
 :::
 
 :::remarque Le surréalisme de Césaire
@@ -152,8 +154,8 @@ On peut reprocher à la négritude son **formalisme** ou son **essentialisme** s
 ## Ce qu’il faut retenir
 
 - **Négritude** : mot forgé par **Césaire** en **1935** (*L’Étudiant noir*) ; mouvement francophone des années 1930-1950.
-- **Trois fondateurs** : **Césaire** (révolte, *Cahier*), **Senghor** (Saint-Louis, *Éthiopiques*, dialogue des cultures), **Damas** (*Pigments*).
-- **Textes et revues** : *L’Étudiant noir* (1935), *Pigments* (1937), *Cahier* (1939), *Tropiques*, *Éthiopiques* (1945), *Présence africaine* (1947).
+- **Trois fondateurs** : **Césaire** (révolte, *Cahier*), **Senghor** (Joal, *Chants d’ombre*, *Éthiopiques*, dialogue des cultures), **Damas** (*Pigments*).
+- **Textes et revues** : *L’Étudiant noir* (1935), *Pigments* (1937), *Cahier* (1939), *Tropiques*, *Chants d’ombre* (1945), *Éthiopiques* (1956), *Présence africaine* (1947).
 - **Formes** : **verset**, incantation, répétitions, lexique sensoriel, emprunts aux langues noires, images denses.
 - **Combat** : refus du préjugé, mémoire, reconnaissance culturelle, libération politique.
 - **Critiques** : essentialisme, « émotion nègre contre raison hellène », repli identitaire — nuancer sans trahir le but.

@@ -5,7 +5,7 @@ type: bac
 indices:
   - Document 1 : replacez chaque fraction dans l’ordre des vitesses de centrifugation.
   - Document 2 : le témoin et l’expérience ne diffèrent que par le traceur.
-  - Document 3 : lisez l’autocographie comme une carte de localisation.
+  - Document 3 : lisez l’autoradiographie comme une carte de localisation.
 ---
 
 ## Énoncé
@@ -33,7 +33,7 @@ Des algues reçoivent du ¹⁴CO₂ pendant 10 minutes. Un tube témoin reçoit 
 
 **Document 3 — Localisation du marqueur.**
 
-L’autocographie d’une feuille traitée au ¹⁴CO₂ montre une radioactivité intense au niveau des **chloroplastes** des cellules du parenchyme.
+L’autoradiographie d’une feuille traitée au ¹⁴CO₂ montre une radioactivité intense au niveau des **chloroplastes** des cellules du parenchyme.
 
 **Questions.**
 
@@ -60,7 +60,7 @@ Le ¹⁴C apparaît d’abord dans les **composés à 3 carbones** (12 400 cpm) 
 
 **3. Localisation (document 3).**
 
-La radioactivité est confinée dans les **chloroplastes** : le CO₂ marqué est donc incorporé dans ces organites. C’est le lieu de la réaction étudiée (photosynthèse) : la technique combine **traceur** et **autocographie** pour localiser précisément la biosynthèse.
+La radioactivité est confinée dans les **chloroplastes** : le CO₂ marqué est donc incorporé dans ces organites. C’est le lieu de la réaction étudiée (photosynthèse) : la technique combine **traceur** et **autoradiographie** pour localiser précisément la biosynthèse.
 
 **4. Non-perturbation du traceur.**
 

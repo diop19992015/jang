@@ -38,7 +38,7 @@ indices:
 
 - **Métropole** : grande ville qui concentre des fonctions de commandement (économique, politique, culturelle) sur un vaste territoire → **New York**, Mexico, Toronto.
 - **Ville-monde** : métropole dont les fonctions agissent sur la planète entière (finance, décision internationale) → **New York** (Wall Street, siège des Nations unies).
-- **Megalopole** : enchaînement continu de métropoles et de banlieues formant un immense espace urbanisé → **BosWash** (Boston-Washington), ou le Texas Triangle.
+- **Mégalopole** : enchaînement continu de métropoles et de banlieues formant un immense espace urbanisé → **BosWash** (Boston-Washington), ou le Texas Triangle.
 
 **3. Problèmes urbains.**
 

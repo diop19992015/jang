@@ -87,7 +87,7 @@ C’est le cas le plus important du programme : le Sénégal obtient son indépe
 - **1951** : victoire du **BDS** aux élections ;
 - **1952** : **Code du travail d’Outre-mer** après la grève de 1952 ;
 - **1955** : Senghor est **secrétaire d’État** en France : premières responsabilités africaines ;
-- **1956** : le BDS devient **BPS** (Parti socialiste sénégalais) ; création de l’**UGTAN** (1957) : centrale syndicale de Mamadou Dia.
+- **1956** : le BDS devient le **BPS** (Bloc populaire sénégalais) ; **1957** : création de l’**UGTAN**, centrale syndicale panafricaine animée par Sékou Touré.
 
 ### Étape 3 — L’autonomie et la République (1956-1958)
 

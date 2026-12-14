@@ -60,4 +60,4 @@ $$
 - Écrire l'équation-bilan non équilibrée (2 H de part et d'autre, 2 O, 1 Ca).
 - Utiliser $M_{\text{air}} = 29$ au lieu de la masse molaire du gaz pour la densité.
 - Donner $P = F/t$ au lieu de $P = F \times v$.
-- Confondre l'œil myope (verre convergent !) et l'œil hypermétrope.
+- Confondre l'œil myope (verre divergent) et l'œil hypermétrope (verre convergent).

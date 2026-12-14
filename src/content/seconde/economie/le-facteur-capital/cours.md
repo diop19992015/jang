@@ -1,6 +1,6 @@
 ---
 titre: Le facteur capital
-accroche: Approches libérale et marxiste du capital · Coefficient de capital · Productivité moyenne et efficacité marginale du capital
+accroche: Approches libérale et marxiste du capital · Intensité capitalistique et coefficient de capital · Productivité moyenne et efficacité marginale du capital
 series: L2, STEG
 ordre: 14
 duree: 40
@@ -8,14 +8,14 @@ demo: false
 statut: publie
 objectifs:
   - Approches libérale et marxiste du capital
-  - Coefficient de capital
+  - Intensité capitalistique et coefficient de capital
   - Productivité moyenne et efficacité marginale du capital
 partie: Chapitre 3 — La production
 source: https://samacours.com/programmes/seconde/economie
 ---
 
 :::remarque À quoi ça sert au BAC ?
-Le capital est le deuxième facteur de production, et le chapitre alterne cours (les deux approches libérale et marxiste) et calculs (coefficient de capital, productivité du capital). Savoir opposer proprement les deux conceptions — puis calculer et interpréter ratio et productivités — répond aux questions les plus classiques de la partie « facteurs de production ».
+Le capital est le deuxième facteur de production, et le chapitre alterne cours (les deux approches libérale et marxiste) et calculs (intensité capitalistique, coefficient de capital, productivité du capital). Savoir opposer proprement les deux conceptions — puis calculer et interpréter ratio et productivités — répond aux questions les plus classiques de la partie « facteurs de production ».
 :::
 
 ## Qu’est-ce que le capital ?
@@ -69,10 +69,10 @@ Pour **Marx**, le capital n’est pas d’abord une somme de biens mais un **rap
 Ne pas caricaturer : Marx **ne nie pas** l’existence des biens d’équipement — il conteste la lecture neutre du capital en insistant sur la **propriété** et la **plus-value**. Le bon copie expose chaque position avant de la commenter.
 :::
 
-## Le coefficient de capital
+## Intensité capitalistique et coefficient de capital
 
-:::definition Coefficient de capital
-Le **coefficient de capital** (ou intensité capitalistique) mesure la quantité de capital employée **par unité de travail** : il indique si la production est plus ou moins mécanisée.
+:::definition Intensité capitalistique
+L’**intensité capitalistique** mesure la quantité de capital employée **par unité de travail** : elle indique si la production est plus ou moins mécanisée.
 :::
 
 :::formule Formule
@@ -85,20 +85,38 @@ $$
 $k = 500\,000$ FCFA par actif → chaque actif dispose d’un demi-million de capital.
 :::
 
-:::methode Calculer et interpréter un coefficient
+:::methode Calculer et interpréter l’intensité capitalistique
 1. Choisir l’unité de $K$ (FCFA, équipements) et de $L$ (actifs ou heures).
 2. Calculer $K / L$, **garder l’unité** (FCFA/actif).
 3. Comparer deux entreprises, secteurs ou années.
-4. Interpréter : $k$ élevé → production **capitaliste intensive** (peu d’actifs, beaucoup de machines) ; $k$ faible → production **travail intensive** (main-d’œuvre abondante).
+4. Interpréter : $k$ élevé → production **intensive en capital** (peu d’actifs, beaucoup de machines) ; $k$ faible → production **intensive en travail** (main-d’œuvre abondante).
 :::
 
 :::exemple Au Sénégal
-Une banque (postes informatiques, sièges, systèmes) a un coefficient de capital élevé ; une coopérative de maraîchage, un coefficient faible (outils simples, nombreux actifs). Le Sénégal, doté d’un capital rare et d’un travail abondant, a un coefficient global modeste — d’où l’intérêt d’**investir** pour équiper les actifs.
+Une banque (postes informatiques, sièges, systèmes) a une intensité capitalistique élevée ; une coopérative de maraîchage, une intensité faible (outils simples, nombreux actifs). Le Sénégal, doté d’un capital rare et d’un travail abondant, a une intensité capitalistique globale modeste — d’où l’intérêt d’**investir** pour équiper les actifs.
 :::
 
 :::erreur Attention
 - Garder la cohérence des unités : capital en FCFA ÷ actifs → FCFA/actif.
-- Le coefficient mesure la **quantité de capital par unité de travail**, pas la productivité — les deux se distinguent dans l’interprétation.
+- L’intensité capitalistique mesure la **quantité de capital par unité de travail**, pas la productivité — les deux se distinguent dans l’interprétation.
+:::
+
+:::definition Coefficient de capital
+Le **coefficient de capital** rapporte le capital à la **production** : il indique combien de FCFA de capital sont nécessaires pour produire 1 FCFA de richesse.
+:::
+
+:::formule Formule
+$$
+v = \frac{K}{Y}
+\qquad
+\text{avec } K = \text{capital},\ Y = \text{production (même unité monétaire)}
+$$
+
+Un atelier qui emploie 300 millions FCFA de capital pour produire 100 millions FCFA par an a un coefficient de capital $v = 3$ : il faut 3 FCFA de capital pour produire 1 FCFA. C’est l’**inverse de la productivité moyenne du capital** ($Y/K = 1/3$).
+:::
+
+:::erreur Ne pas confondre
+$K/L$ (capital **par actif**, en FCFA/actif) = intensité capitalistique · $K/Y$ (capital **par unité produite**, sans unité) = coefficient de capital.
 :::
 
 ## Productivité moyenne et efficacité marginale du capital
@@ -153,7 +171,8 @@ Plus de capital par actif (coefficient élevé) → productivité souvent plus �
 - **Capital fixe / circulant** : équipements durables / matières et stocks.
 - **Intérêt** : rémunération du capital selon les libéraux.
 - **Plus-value** : excédent prélevé sur le travail selon Marx.
-- **Coefficient de capital** : capital par unité de travail ($K/L$).
+- **Intensité capitalistique** : capital par unité de travail ($K/L$).
+- **Coefficient de capital** : capital nécessaire pour produire une unité ($K/Y$).
 - **Productivité moyenne du capital** : production ÷ capital.
 - **Efficacité marginale du capital** : Δ production ÷ Δ capital.
 
@@ -161,6 +180,6 @@ Plus de capital par actif (coefficient élevé) → productivité souvent plus �
 
 - Le capital = biens de production (fixe et circulant), pas l’argent ni le patrimoine improductif.
 - Libéraux : capital facteur neutre rémunéré par l’intérêt. Marx : capital rapport social de propriété, valorisé par la plus-value.
-- Coefficient de capital $k = K/L$ : intensité capitalistique (FCFA par actif).
+- Intensité capitalistique $k = K/L$ (FCFA par actif) ; coefficient de capital $v = K/Y$ (inverse de la productivité moyenne du capital).
 - Productivité moyenne = production/K ; efficacité marginale = Δ production/ΔK, décroissante à facteurs fixes.
 - Règle d’investissement : investir tant que l’efficacité marginale du capital > taux d’intérêt.

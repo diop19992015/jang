@@ -23,7 +23,7 @@
 
 :::formule « À quoi sert l’art ? » : pour / contre / synthèse
 - **Pour l’art inutile** : il enseigne le désintéressement (Kant), élève l’âme (Platon).
-- **Pour l’art utile** : il éduque, unit et libère (Cabral : « La culture est le fondement de la liberté »).
+- **Pour l’art utile** : il éduque, unit et libère (Cabral : « La libération nationale est nécessairement un acte de culture »).
 - **Synthèse** : l’art est **inutile pour être utile** — il forme le regard qui rend sensibles les autres valeurs.
 :::
 
@@ -37,7 +37,7 @@
 | Hegel | l’art est une « figure sensible de l’absolu » | l’art dit une vérité |
 | Sartre | « L’écrivain est en situation dans son époque » | l’art engagé |
 | Senghor | « L’émotion est nègre, comme la raison hellène. » | l’art et l’émotion africains |
-| Cabral | « La culture est le fondement de la liberté. » | l’art comme identité et résistance |
+| Cabral | « La libération nationale est nécessairement un acte de culture. » | l’art comme identité et résistance |
 | Duchamp | le *ready-made* : l’objet courant en œuvre | la frontière de l’art |
 
 ## Plans types

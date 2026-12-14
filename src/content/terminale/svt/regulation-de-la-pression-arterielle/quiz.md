@@ -46,3 +46,135 @@ Quand parle-t-on d’hypertension artérielle ?
 - [ ] Quand la fréquence cardiaque dépasse 100 min⁻¹
 
 > L’**HTA** se définit par une PA **$\geq 140/90$ mmHg** relevée à plusieurs reprises au repos. Une mesure isolée ne suffit pas : l’effort ou le stress peuvent faire monter transitoirement la pression.
+
+## Question
+
+Un débit cardiaque de $5\ \mathrm{L/min}$ et une fréquence de 70 battements par minute donnent quel volume d'éjection environ ?
+
+- [ ] $7\ \mathrm{mL}$
+- [x] $71\ \mathrm{mL}$
+- [ ] $350\ \mathrm{mL}$
+- [ ] $5\ \mathrm{mL}$
+
+> $5\,000 / 70 \approx 71\ \mathrm{mL}$.
+
+## Question
+
+Que se passe-t-il lors d'une chute de la pression artérielle (hémorragie) ?
+
+- [ ] Le cœur ralentit
+- [x] Le système sympathique accélère le cœur et resserre les vaisseaux
+- [ ] Les vaisseaux se dilatent
+- [ ] La sécrétion d'ADH diminue
+
+> Ces réactions tendent à faire remonter la pression.
+
+## Question
+
+Quel nerf ralentit le cœur quand la pression augmente ?
+
+- [ ] Le nerf sympathique
+- [x] Le nerf vague (parasympathique)
+- [ ] Le nerf optique
+- [ ] Le nerf sciatique
+
+> Il libère de l'acétylcholine sur le nœud sinusal.
+
+## Question
+
+Qu'est-ce que la vasoconstriction ?
+
+- [ ] L'élargissement des vaisseaux
+- [x] Le rétrécissement du diamètre des vaisseaux, qui augmente la résistance
+- [ ] La destruction des vaisseaux
+- [ ] La fabrication de nouveaux vaisseaux
+
+> Elle fait monter la pression artérielle.
+
+## Question
+
+Quel organe sécrète la rénine quand la pression baisse ?
+
+- [ ] Le cœur
+- [x] Le rein
+- [ ] Le foie
+- [ ] Le pancréas
+
+> Elle déclenche la formation d'angiotensine, vasoconstrictrice.
+
+## Question
+
+Pourquoi faut-il limiter le sel quand on est hypertendu ?
+
+- [ ] Parce que le sel fait baisser la pression
+- [x] Parce que le sodium retient l'eau et augmente le volume sanguin
+- [ ] Parce que le sel bloque le cœur
+- [ ] Parce que le sel détruit les reins immédiatement
+
+> Moins de sel, c'est moins de volume sanguin et une pression plus basse.
+
+## Question
+
+Comment agissent les bêtabloquants ?
+
+- [ ] Ils accélèrent le cœur
+- [x] Ils ralentissent le cœur et diminuent le débit cardiaque
+- [ ] Ils augmentent le volume sanguin
+- [ ] Ils provoquent une vasoconstriction
+
+> Ils bloquent l'effet de l'adrénaline sur le cœur.
+
+## Question
+
+Pourquoi l'hypertension est-elle appelée « tueur silencieux » ?
+
+- [ ] Parce qu'elle provoque des douleurs violentes
+- [x] Parce qu'elle donne souvent peu de signes alors qu'elle abîme les vaisseaux, le cœur et les reins
+- [ ] Parce qu'elle guérit seule
+- [ ] Parce qu'elle ne touche que les personnes âgées
+
+> Il faut mesurer régulièrement sa tension.
+
+## Question
+
+Quel est l'effet de l'ADH sur la pression artérielle ?
+
+- [ ] Elle la fait baisser
+- [x] Elle la fait monter en augmentant la réabsorption d'eau par le rein
+- [ ] Elle n'a aucun effet
+- [ ] Elle arrête le cœur
+
+> Le volume sanguin augmente.
+
+## Question
+
+Que se passe-t-il quand on passe brutalement de la position couchée à debout ?
+
+- [ ] La pression monte toujours fortement
+- [x] La pression baisse un instant, puis le réflexe barorécepteur la corrige
+- [ ] Le cœur s'arrête
+- [ ] La pression reste parfaitement constante sans aucune régulation
+
+> Un défaut de ce réflexe provoque des vertiges.
+
+## Question
+
+Quel est l'effet de l'adrénaline sur la pression artérielle ?
+
+- [ ] Elle la fait baisser
+- [x] Elle la fait monter (cœur plus rapide et plus fort, vasoconstriction)
+- [ ] Elle n'a aucun effet
+- [ ] Elle la fait baisser puis l'annule
+
+> Elle prépare le corps à l'effort ou au danger.
+
+## Question
+
+Quels centres nerveux intègrent les informations des barorécepteurs ?
+
+- [ ] Le cortex visuel
+- [x] Les centres cardiovasculaires du bulbe rachidien
+- [ ] Le cervelet
+- [ ] La moelle lombaire
+
+> Ils commandent le nerf vague et le système sympathique.

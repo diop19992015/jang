@@ -53,7 +53,7 @@ Ex. : $|Q| = 3{,}2 \times 10^{-10}\ \mathrm{C} \Rightarrow n = \dfrac{3{,}2 \tim
 :::
 
 :::remarque Ordre de grandeur
-Une étincelle de doigt libère $\approx 10\ \mathrm{\mu C}$ ; $1\ \mathrm{C}$ est une charge **considérable** (milliards de milliards d’électrons). Le courant d’une lampe ($1\ \mathrm{A} = 1\ \mathrm{C/s}$) déplace pourtant $1\ \mathrm{C}$ chaque seconde.
+Une décharge électrostatique au bout du doigt met en jeu de l’ordre de $1\ \mathrm{\mu C}$ ; $1\ \mathrm{C}$ est une charge **considérable** (milliards de milliards d’électrons). Le courant d’une lampe ($1\ \mathrm{A} = 1\ \mathrm{C/s}$) déplace pourtant $1\ \mathrm{C}$ chaque seconde.
 :::
 
 ## Modes d’électrisation

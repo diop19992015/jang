@@ -22,19 +22,19 @@ Ce chapitre est la conclusion de la partie « L’Afrique » : il revient en **�
 | Population | environ 18 millions |
 | Taux d’urbanisation | environ 49 % |
 | Taux de chômage des jeunes | environ 15 à 20 % (ordre de grandeur) |
-| Poids du secteur primaire | environ 15 à 20 % du PIB, mais plus de 60 % de l’emploi |
+| Poids du secteur primaire | environ 15 à 20 % du PIB, mais environ 30 % de l’emploi (OIT) |
 :::
 
 :::formule La structure économique
 | Secteur | Poids dans le PIB | Emplois | Activités |
 | --- | --- | --- | --- |
-| **Primaire** | environ 15-20 % | plus de 60 % | arachide, mil, riz, pêche, élevage, phosphates |
+| **Primaire** | environ 15-20 % | environ 30 % | arachide, mil, riz, pêche, élevage, phosphates |
 | **Secondaire** | environ 25-30 % | environ 15-20 % | transformation agroalimentaire (huile d’arachide, sucre), construction, pétrole et gaz récents |
 | **Tertiaire** | environ 50 % | environ 30 % | commerce, transport, banques, administration, tourisme, télécoms |
 :::
 
 :::remarque Une économie encore primaire
-Malgré la croissance, l’économie sénégalaise repose sur l’**exportation de matières premières** : arachide (ouest), phosphates (Taïba), pêche (thon, capitaine), et désormais **pétrole et gaz** (champ de Sangomar, Grande Côte). La transformation reste faible : le pays exporte des produits bruts et importe des produits finis — c’est l’**échange inégal** à l’échelle nationale.
+Malgré la croissance, l’économie sénégalaise repose sur l’**exportation de matières premières** : arachide (ouest), phosphates (Taïba), pêche (thon, capitaine), et désormais **pétrole et gaz** (champ pétrolier de Sangomar, gisement gazier de Grand Tortue Ahmeyim). La transformation reste faible : le pays exporte des produits bruts et importe des produits finis — c’est l’**échange inégal** à l’échelle nationale.
 :::
 
 :::formule Les grands problèmes économiques
@@ -70,7 +70,7 @@ Le Sénégal a des **atouts réels** : position stratégique (Dakar, port), pêc
 | --- | --- | --- |
 | **Plan Sénégal Émergent (PSE)** | transformer l’économie | infrastructures, industrialisation, capital humain |
 | **Plan d’action « Sénégal 2025 »** | continuer le PSE | éducation, emploi, santé |
-| **Plan Sénégal Émergent — pétrole et gaz** | financer le développement | Sangomar, Grande Côte, GTA (gaz) |
+| **Plan Sénégal Émergent — pétrole et gaz** | financer le développement | Sangomar (pétrole), Grand Tortue Ahmeyim — GTA (gaz) |
 | **Agriculture et souveraineté alimentaire** | produire plus | riz de Richard-Toll, maraîchage, coopératives |
 | **Pêche et transformation** | valoriser la ressource | thon, sardines, usines de transformation |
 | **Zones industrielles et libre-échange** | attirer les investissements | Diamniadio, zones franches, aéroport AIBD |
@@ -91,11 +91,11 @@ $$
 :::
 
 :::remarque Les résultats récents
-Le Sénégal affiche une **croissance soutenue** (5 à 7 % par an), des **discoveries de pétrole et de gaz** (Sangomar en production depuis 2024, Grande Côte), de grands chantiers (autoroutes, **aéroport international AIBD** de Blaise Diagne, **ville nouvelle de Diamniadio**, **train TER**) et une amélioration des recettes fiscales. Les défis restent le **chômage des jeunes**, la **diversification** et la **gouvernance**.
+Le Sénégal affiche une **croissance soutenue** (5 à 7 % par an), des **découvertes de pétrole et de gaz** (Sangomar en production depuis 2024, gaz de Grand Tortue Ahmeyim depuis fin 2024), de grands chantiers (autoroutes, **aéroport international AIBD** de Blaise Diagne, **ville nouvelle de Diamniadio**, **train TER**) et une amélioration des recettes fiscales. Les défis restent le **chômage des jeunes**, la **diversification** et la **gouvernance**.
 :::
 
 :::exemple Le pétrole et le gaz, une chance à saisir
-Le champ de **Sangomar** et le gaz de la **Grande Côte** produisent depuis 2024 : les recettes peuvent financer écoles, hôpitaux et routes. Mais attention au **« syndrome des ressources »** : sans diversification, la dépendance au pétrole peut reproduire les défauts des économies de rente (corruption, instabilité des recettes, délaissement de l’agriculture).
+Le champ de **Sangomar** et le gaz de **Grand Tortue Ahmeyim** (GTA) produisent depuis 2024 : les recettes peuvent financer écoles, hôpitaux et routes. Mais attention au **« syndrome des ressources »** : sans diversification, la dépendance au pétrole peut reproduire les défauts des économies de rente (corruption, instabilité des recettes, délaissement de l’agriculture).
 :::
 
 ## Du diagnostic aux solutions : la méthode

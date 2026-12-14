@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { memo, useMemo, useState } from "react";
 import {
   ChevronDown,
   Eye,
@@ -12,15 +12,16 @@ import {
 
 import { PremiumLock } from "@/components/billing/premium-lock";
 import { Markdown } from "@/components/markdown/markdown";
-import { useAi } from "@/components/providers/ai-provider";
+import { useAiContexte } from "@/components/providers/ai-provider";
 import { useUi } from "@/components/providers/ui-provider";
 import { Badge } from "@/components/ui/primitives";
 import { GradeBadge } from "@/components/chapter/difficulty";
 import { fr } from "@/lib/i18n/fr";
+import { matiereAccent } from "@/lib/subjects";
 import { cn } from "@/lib/utils";
 import type { Exercice } from "@/lib/types";
 
-export function ExerciseCard({
+export const ExerciseCard = memo(function ExerciseCard({
   exercice,
   chapitreTitre,
   index,
@@ -31,8 +32,15 @@ export function ExerciseCard({
 }) {
   const [solutionVisible, setSolutionVisible] = useState(false);
   const [indicesVisibles, setIndicesVisibles] = useState(0);
-  const { setContext } = useAi();
+  const { setContext } = useAiContexte();
   const { setAiOpen } = useUi();
+
+  // L'énoncé est le plus gros bloc Markdown : on ne le re-analyse pas quand
+  // l'élève ouvre le corrigé ou un indice.
+  const enonce = useMemo(
+    () => <Markdown compact>{exercice.enonce}</Markdown>,
+    [exercice.enonce],
+  );
 
   const poserQuestion = (hintOnly: boolean) => {
     setContext({
@@ -49,7 +57,7 @@ export function ExerciseCard({
   };
 
   return (
-    <article className="glass overflow-hidden">
+    <article className={cn("glass fiche-matiere overflow-hidden", matiereAccent(exercice.matiere))}>
       <header className="flex flex-wrap items-start justify-between gap-2 border-b border-line px-4 py-3">
         <div className="min-w-0">
           <div className="flex flex-wrap items-center gap-1.5">
@@ -81,7 +89,7 @@ export function ExerciseCard({
         <p className="mb-1.5 text-[0.62rem] font-semibold uppercase tracking-[0.14em] text-ink-muted">
           {fr.exercices.enonce}
         </p>
-        <Markdown compact>{exercice.enonce}</Markdown>
+        {enonce}
       </div>
 
       {exercice.indices.length > 0 && (
@@ -116,9 +124,9 @@ export function ExerciseCard({
               {exercice.indices.slice(0, indicesVisibles).map((indice, position) => (
                 <li
                   key={indice}
-                  className="rounded-xl border border-amber-400/25 bg-amber-400/[0.07] px-3 py-2"
+                  className="rounded-xl border bord-jaune bg-[var(--ia-jaune-soft)] px-3 py-2"
                 >
-                  <p className="text-[0.62rem] font-semibold uppercase tracking-[0.12em] text-amber-300">
+                  <p className="text-[0.62rem] font-semibold uppercase tracking-[0.12em] text-[var(--ia-jaune-fort)]">
                     {fr.exercices.indiceUn} {position + 1}
                   </p>
                   <Markdown compact>{indice}</Markdown>
@@ -155,8 +163,8 @@ export function ExerciseCard({
         )}
 
         {solutionVisible && !exercice.solutionVerrouillee && (
-          <div className="mt-3 rounded-xl border border-emerald-400/25 bg-emerald-400/[0.05] px-3.5 py-2.5">
-            <p className="mb-1.5 text-[0.62rem] font-semibold uppercase tracking-[0.14em] text-emerald-300">
+          <div className="mt-3 rounded-xl border bord-menthe bg-[var(--ia-menthe-soft)] px-3.5 py-2.5">
+            <p className="mb-1.5 text-[0.62rem] font-semibold uppercase tracking-[0.14em] text-[var(--ia-menthe-fort)]">
               {fr.exercices.solution}
             </p>
             {exercice.solution ? (
@@ -171,4 +179,4 @@ export function ExerciseCard({
       )}
     </article>
   );
-}
+});

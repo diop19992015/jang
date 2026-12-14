@@ -6,9 +6,9 @@
 | 1733 | **Flying Shuttle** (métier à tisser de Kay) |
 | 1760-1850 | **Révolution industrielle** en Angleterre |
 | 1769 | **Machine à vapeur** de Watt (brevet) |
-| 1779 | Première usine d’**Ironbridge** (métallurgie) |
+| 1779 | Pont de fer d’**Ironbridge** : symbole de la métallurgie au coke |
 | 1825 | Première ligne de **chemin de fer** (Stockton-Darlington) |
-| 1830 | **Londres-Manchester** : le train devient commercial |
+| 1830 | **Liverpool-Manchester** : le train devient commercial |
 | 1830-1870 | Diffusion en **Belgique, France, Allemagne** |
 | 1838 | **Chartisme** (mouvement ouvrier anglais) |
 | 1842 | Rapport de **Chadwick** sur la misère ouvrière |
@@ -50,7 +50,7 @@
 | --- | --- |
 | **Économique** | production de masse, baisse des prix, commerce mondial |
 | **Social** | bourgeoisie / prolétariat, femmes et enfants, journées de 14 h |
-| **Urbain** | Manchester × 8, faubourgs, insalubrité, choléra |
+| **Urbain** | Manchester : ~22 000 hab. en 1773, ~300 000 en 1851, faubourgs, insalubrité, choléra |
 | **Politique** | Chartisme, lois sur les fabriques, naissance du socialisme |
 | **Culturel** | école obligatoire, presse, littérature sociale (Dickens, Zola) |
 :::

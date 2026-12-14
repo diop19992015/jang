@@ -29,7 +29,7 @@ indices:
 | Site / région | Période | Vestige |
 | --- | --- | --- |
 | **Falémé** (sud-est) | Paléolithique → Néolithique | bifaces, nucléus et poteries en **quartz** |
-| **Sine-Saloum** (ouest) | Néolithique récent → début de l’âge du fer | **mégalithes** : tumulus, allées couvertes, stèles (UNESCO **2006**) |
+| **Sine-Saloum** (ouest) | âge du fer (IIIe s. av. J.-C. → XVIe s.) | **cercles mégalithiques** et tumulus (UNESCO **2006**) |
 | Vallée du fleuve Sénégal | Néolithique → protohistoire | sépultures, stations de taille, puis **Tekrour** |
 
 **Partie B.** Les mégalithes du Sine-Saloum sont des **tombes monumentales** qui supposent des sociétés sédentaires, capables d’organiser le travail et de hiérarchiser leurs membres autour d’un culte des ancêtres. Ils prouvent ainsi l’existence de communautés organisées **bien avant l’écriture** au Sénégal. Enfin, leur classement au **patrimoine mondial de l’UNESCO en 2006** fait d’eux un témoin reconnu de l’histoire ancienne du pays.

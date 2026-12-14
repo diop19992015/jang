@@ -42,7 +42,7 @@ La **mise en valeur** désigne l’ensemble des techniques et des organisations 
 | Critère | Agriculture traditionnelle | Agriculture moderne |
 | --- | --- | --- |
 | **Objectif** | nourrir la famille (vivrier) | produire pour le marché |
-| **Main-d’œuvre** | familiale, communautaire (talités, gaines) | salariée, mécanisée |
+| **Main-d’œuvre** | familiale, communautaire (santaane, entraide réciproque) | salariée, mécanisée |
 | **Outils** | daba, houe, faucille, arc | tracteur, moissonneuse |
 | **Techniques** | jachère, brûlis, associations | engrais, pesticides, irrigation |
 | **Superficie** | petites parcelles | grandes exploitations |
@@ -89,8 +89,8 @@ En Amazonie ou au Congo, le paysan coupe la végétation, la laisse sécher puis
 :::formule Les formes d’entraide
 | Forme | Principe | Lieu |
 | --- | --- | --- |
-| **Talité** | travail collectif contre repas offert par le propriétaire | Sénégal, Casamance |
-| **Gagnage (gagnié)** | on aide un paysan en échange d’un futur service | Sénégal, Mali |
+| **Santaane** (wolof) | travail collectif à l’appel d’un paysan, qui offre le repas | pays wolof, bassin arachidier |
+| **Entraide réciproque** | on aide un voisin aux gros travaux, il rendra le même service | tout le Sénégal rural |
 | **Corvée communautaire** | travaux d’intérêt collectif (mare, champ) | villageois |
 | **Main-d’œuvre familiale** | les membres de la famille travaillent la parcelle | partout |
 
@@ -129,13 +129,13 @@ Ne présente pas le traditionnel comme un système sans défaut : au BAC, on att
 | Zone arachidière historique | **Thiès, Diourbel, Louga, Kaolack** (avec rotation mil/arachide) |
 | Riziculture des bas-fonds | **Casamance, vallée du fleuve** (« barre ») |
 | Élevage | **bovins, ovins, caprins** ; transhumance vers le nord |
-| Formes d’entraide | **talités** (Casamance), **gagnage** |
+| Formes d’entraide | **santaane** (pays wolof), **entraide réciproque** |
 | Part des actifs agricoles | ≈ **30 %** de la population active |
 
 :::
 
 :::exemple Une phrase de synthèse sénégalaise
-« Dans les régions de Thiès et de Kaolack, le paysan cultive le mil en association avec le niébé sur de petites parcelles travaillées à la daba, avec des talités pour les gros travaux : c’est une agriculture vivrière traditionnelle, dont les rendements restent insuffisants face à une population qui grandit. »
+« Dans les régions de Thiès et de Kaolack, le paysan cultive le mil en association avec le niébé sur de petites parcelles travaillées à la daba, avec l’entraide villageoise (santaane) pour les gros travaux : c’est une agriculture vivrière traditionnelle, dont les rendements restent insuffisants face à une population qui grandit. »
 
 :::
 
@@ -144,6 +144,6 @@ Ne présente pas le traditionnel comme un système sans défaut : au BAC, on att
 - La **mise en valeur** dépend du milieu, des techniques, de la main-d’œuvre et du marché.
 - Agriculture traditionnelle = **vivrière**, **familiale**, outils simples (daba), **faible productivité**.
 - Grands systèmes : **jachère**, **brûlis**, **bas-fonds**, **parcours/transhumance**, **agroforesterie**, **associations**.
-- Main-d’œuvre : **talités**, **gagnage**, travail familial.
+- Main-d’œuvre : **santaane**, **entraide réciproque**, travail familial.
 - Limites : sols appauvris, climat, faible accès au marché, exode rural.
 - Sénégal : **mil, sorgho, riz**, zone arachidière (Thiès, Diourbel, Kaolack), riz de Casamance, ≈ **30 % d’actifs agricoles**.

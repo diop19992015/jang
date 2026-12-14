@@ -38,7 +38,7 @@ $$
 $$
 1 \ \text{cellule } 2n \ (46) \xrightarrow{\text{méiose I + II}} 4 \ \text{gamètes } n \ (23)
 $$
-- **Méiose I** : synapse + **crossing-over** puis séparation des **homologues** (réduction).
+- **Méiose I** : appariement des homologues + **crossing-over** puis séparation des **homologues** (réduction).
 - **Méiose II** : séparation des **chromatides** (équation).
 :::
 

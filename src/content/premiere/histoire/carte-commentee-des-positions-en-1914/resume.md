@@ -12,7 +12,7 @@ demo: false
 :::formule L’Afrique en 1914
 | Puissance | Empire |
 | --- | --- |
-| **France** | AOF (Sénégal, Mauritanie, Guinée, Côte d’Ivoire, Dahomey, Soudan, Haute-Volta, Niger), AEF, Madagascar, Tunisie, Maroc, Djibouti |
+| **France** | AOF (Sénégal, Mauritanie, Guinée, Côte d’Ivoire, Dahomey, Haut-Sénégal-et-Niger, territoire militaire du Niger), AEF, Madagascar, Tunisie, Maroc, Djibouti |
 | **Grande-Bretagne** | Égypte, Soudan, Kenya, Ouganda, Nigeria, Gold Coast, Rhodésie, Afrique du Sud, Somalie britannique |
 | **Allemagne** | Tanzanie, Namibie, Cameroun, Togo |
 | **Belgique** | Congo |

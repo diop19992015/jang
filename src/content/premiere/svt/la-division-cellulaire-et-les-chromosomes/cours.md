@@ -60,19 +60,19 @@ La **formule chromosomique** d’une espèce indique le nombre de chromosomes de
 
 :::formule La formule chromosomique de l’espèce humaine
 $$
-2n = 46 \text{ chromosomes} \quad (23 \text{ paires, dont 1 paire de sex chromosomes})
+2n = 46 \text{ chromosomes} \quad (23 \text{ paires, dont 1 paire de chromosomes sexuels})
 $$
 $$
 n = 23 \text{ chromosomes} \quad (\text{gamètes : spermatozoïde et ovule})
 $$
 - Homme : **46, XY** ; Femme : **46, XX**.
-- La 23ᵉ paire est la paire des **sex chromosomes** ; les 22 premières sont les **autosomes**.
+- La 23ᵉ paire est la paire des **chromosomes sexuels** ; les 22 premières sont les **autosomes**.
 :::
 
 :::methode Écrire une formule chromosomique en 3 étapes
 1. Compter le **nombre total** de chromosomes de la cellule (on compte les centromères, pas les chromatides !).
 2. Dire s’il s’agit d’un nombre **diploïde (2n)** ou **haploïde (n)**.
-3. Ajouter les sex chromosomes (XY, XX, X seul…) quand l’énoncé les précise.
+3. Ajouter les chromosomes sexuels (XY, XX, X seul…) quand l’énoncé les précise.
 :::
 
 :::erreur Attention
@@ -123,7 +123,7 @@ Une **anomalie chromosomique** est une modification du nombre (**aberration**) o
 | --- | --- | --- | --- |
 | **Trisomie** | gamète avec un chromosome en plus (n + 1) | 2n + 1 | **Trisomie 21** (47, XX ou XY, +21) : syndrome de Down |
 | **Monosomie** | gamète avec un chromosome en moins (n − 1) | 2n − 1 | **Syndrome de Turner** (45, X) |
-| **Sex chromosomes supplémentaires** | non-disjonction des gonosomes | 2n + 1 | **Syndrome de Klinefelter** (47, XXY) |
+| **Chromosomes sexuels supplémentaires** | non-disjonction des gonosomes | 2n + 1 | **Syndrome de Klinefelter** (47, XXY) |
 | **Délétion** | perte d’un fragment | nombre normal | syndrome du cri du chat (délétion du bras court du chromosome 5) |
 :::
 

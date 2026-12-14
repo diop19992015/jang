@@ -31,7 +31,7 @@ De quel groupe d’aliments cet aliment fait-il partie ? Justifier chaque résul
 
 - **Groupe d’aliments** : ensemble d’aliments ayant une composition et un rôle physiologique comparables.
 - **Aliment complet** : aliment contenant plusieurs groupes d’aliments (protéines, glucides, lipides, vitamines, sels minéraux, eau).
-- **Carence** : insuffisance d’un nutriment dans l’alimentation, source de troubles (anémie, scurvie, retard de croissance).
+- **Carence** : insuffisance d’un nutriment dans l’alimentation, source de troubles (anémie, scorbut, retard de croissance).
 
 **2. Classement.**
 

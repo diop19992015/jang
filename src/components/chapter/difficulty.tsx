@@ -4,6 +4,13 @@ import { cn } from "@/lib/utils";
 import { fr } from "@/lib/i18n/fr";
 import type { Difficulte } from "@/lib/types";
 
+/* Palette Jàng : facile = menthe, moyen = jaune, difficile = corail. */
+const COUL_DIFFICULTE: Record<Difficulte, string> = {
+  1: "var(--ia-menthe-fort)",
+  2: "var(--ia-jaune-fort)",
+  3: "var(--ia-corail-fort)",
+};
+
 export function GradeBadge({ difficulte }: { difficulte: Difficulte }) {
   return (
     <span
@@ -16,8 +23,9 @@ export function GradeBadge({ difficulte }: { difficulte: Difficulte }) {
             key={niveau}
             className={cn(
               "h-1.5 w-1.5 rounded-full",
-              niveau <= difficulte ? "bg-[var(--accent)]" : "bg-line-strong",
+              niveau > difficulte && "bg-line-strong",
             )}
+            style={niveau <= difficulte ? { background: COUL_DIFFICULTE[difficulte] } : undefined}
           />
         ))}
       </span>

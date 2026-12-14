@@ -24,7 +24,7 @@ demo: false
 :::formule La société paléolithique
 - **Bandes** de 20 à 50 personnes, parenté, **nomadisme**.
 - Économie de **prélèvement** : cueillette, chasse, pêche, charognage.
-- **Demi-travail** : hommes chassent ; femmes et enfants cueillent, pêchent.
+- **Division du travail** : hommes chassent ; femmes et enfants cueillent, pêchent.
 - Habitat : abris rocheux, huttes, **foyers**.
 - Transmet par **oralité** : pas d’écriture.
 :::
@@ -34,7 +34,7 @@ demo: false
 | --- | --- | --- |
 | Inférieur | biface (hache de poche) | couper, abattre |
 | Moyen | racloir, pointe montée | dépouiller, chasser |
-| Supérieur | burin, aiguille à cran | graver, coudre |
+| Supérieur | burin, aiguille à chas | graver, coudre |
 :::
 
 :::formule Le symbolisme (Paléolithique supérieur)
@@ -44,7 +44,7 @@ Art rupestre (San, Afrique du Sud) · parures de coquillages (Grotte des Pigeons
 ## Méthode express
 
 1. **Définir** : « pierre taillée, chasseurs-cueilleurs, de 2,5 Ma à 10 000 av. J.-C. »
-2. **Décrire** la société : bande, nomadisme, demi-travail, foyers.
+2. **Décrire** la société : bande, nomadisme, division du travail, foyers.
 3. **Citer deux techniques** : taille des bifaces + maîtrise du feu (~1 Ma, Wonderwerk).
 4. **Donner deux expressions culturelles** : art rupestre, parures, sépultures.
 5. **Situer** : Olduvai, Wonderwerk, Grotte des Pigeons, Falémé (Sénégal).

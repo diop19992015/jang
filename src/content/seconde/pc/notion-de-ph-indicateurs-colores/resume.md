@@ -31,7 +31,7 @@ $$
 :::formule Indicateurs colorés
 | Indicateur | Acide | Basique | Virage |
 | --- | --- | --- | --- |
-| Bleu de tournesol | **rouge** | vert puis **bleu** | $\approx 7$ |
+| Bleu de tournesol | **rouge** | **bleu** | $\approx 7$ |
 | Orange de méthyle | **rouge** | **jaune** | $\approx 4$ |
 | Phénolphtaléine | **incolore** | **rose** | $\approx 9$ |
 

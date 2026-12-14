@@ -60,7 +60,7 @@ $$
 
 **6. Isomères de chaîne.**
 
-Les deux molécules ont la même formule brute $\mathrm{C_4H_{10}}$ (4 C, 10 H) mais la disposition des carbones diffère : le butane est une chaîne **linéaire**, l’isobutane une chaîne **ramifiée**. Structures différentes → **isomères de chaîne**, avec des propriétés différentes (points d’ébullition : $-0{,}5\ \degreeC$ pour le butane, $-11{,}7\ \degreeC$ pour l’isobutane).
+Les deux molécules ont la même formule brute $\mathrm{C_4H_{10}}$ (4 C, 10 H) mais la disposition des carbones diffère : le butane est une chaîne **linéaire**, l’isobutane une chaîne **ramifiée**. Structures différentes → **isomères de chaîne**, avec des propriétés différentes (points d’ébullition : $-0{,}5\ {}^{\circ}\mathrm{C}$ pour le butane, $-11{,}7\ {}^{\circ}\mathrm{C}$ pour l’isobutane).
 
 **7. Méthanol et éthanol.**
 

@@ -83,7 +83,7 @@ Une **faille** est une cassure avec **déplacement** ; une simple **fissure** sa
 :::formule Deux grands cadres
 | Cadre | Caractéristiques | Exemple |
 | --- | --- | --- |
-| **Massif ancien** (plaque stable) | socle **cristallin** (granit, gneiss), érodé, relief tabulaire | **Fouta Djallon**, Niger, Kanem |
+| **Massif ancien** (plaque stable) | socle **cristallin** (granit, gneiss), érodé, relief tabulaire | **Fouta-Djalon** (Guinée), Hoggar, Aïr |
 | **Bassin sédimentaire** | **couches** horizontales ou faiblement plissées | **Casamance**, bassin du Sénégal |
 :::
 
@@ -91,14 +91,14 @@ Une **faille** est une cassure avec **déplacement** ; une simple **fissure** sa
 | Zone | Structure dominante | Âge |
 | --- | --- | --- |
 | **Chaînes jeunes** (Alpes, Himalaya) | plis, chevauchements | tectonique **récente** |
-| **Chaînes anciennes** (Scandinavie, Fouta) | massifs érodés | **paléoïs** (anciennes) |
+| **Chaînes anciennes** (Scandinavie, Fouta-Djalon) | massifs érodés | tectonique **ancienne** |
 | **Océans** | dorsales (fissures), sédiments | actuelle / récente |
 | **Plateaux stables** | cratons, bassins | très anciens (Archaïque) |
 | **Sénégal** | craton + bassins | stable depuis des centaines de millions d’années |
 :::
 
 :::remarque Le Sénégal, entre deux structures
-Le **nord** (Fouta Djallon, Boundou) repose sur d’anciens **massifs cristallins** ; le **sud** (Casamance) sur des **bassins sédimentaires** plus jeunes. Cette dualité commande le paysage (reliefs tabulaires au nord, plaines et mangroves au sud) et les ressources (mines dans les massifs, **phosphates** et eau dans les bassins).
+Le **sud-est** (Kédougou, Sénégal oriental) repose sur un **socle ancien** cristallin, prolongé en Guinée par le massif du Fouta-Djalon ; le reste du pays, soit environ les trois quarts, appartient au **bassin sédimentaire** sénégalo-mauritanien, plus jeune. Cette dualité commande le paysage (collines au sud-est, plaines et bas plateaux ailleurs) et les ressources (or dans le socle ; **phosphates**, hydrocarbures et nappes d’eau dans le bassin).
 
 :::
 
@@ -137,7 +137,7 @@ Un anticlinal n’est pas toujours une montagne : après des millions d’année
 :::formule Deux ensembles, deux paysages
 | Ensemble | Roche | Relief | Économie |
 | --- | --- | --- | --- |
-| **Massifs cristallins** (Fouta, Boundou) | granit, gneiss (dures) | plateaux, rapides, sources | élevage, arachide, **or** de Kédougou |
+| **Socle ancien** (Kédougou ; Fouta-Djalon en Guinée) | granit, gneiss (dures) | collines, rapides, sources | **or** de Kédougou, fer de la Falémé |
 | **Bassins sédimentaires** (Casamance) | argiles, sables, calcaires | plaines, marécages, mangroves | **riz**, maraîchage, **phosphates** |
 :::
 
@@ -157,5 +157,5 @@ Un **bassin sédimentaire** n’est pas forcément une dépression visible : c�
 - **Anticlinal** = voûte ; **synclinal** = creux ; les plus vieilles roches sont au cœur de l’anticlinal.
 - Failles : **normale** (extension), **inverse/chevauchement** (compression), **transformante** (glissement).
 - Deux grands milieux : **massifs anciens** (cristallins, érodés) et **bassins sédimentaires** (couches).
-- Répartition : chaînes **jeunes** (Alpes, Himalaya) vs chaînes **anciennes** (paléïs) vs **cratons stables**.
+- Répartition : chaînes **jeunes** (Alpes, Himalaya) vs chaînes **anciennes** (Fouta-Djalon, Scandinavie) vs **cratons stables**.
 - **Sénégal** : craton ouest-africain au nord (massifs), bassins au sud (Casamance) — un pays géologiquement **stable**.

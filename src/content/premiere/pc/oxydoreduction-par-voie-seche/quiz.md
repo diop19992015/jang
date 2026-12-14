@@ -46,3 +46,135 @@ Une plaque de zinc est fixée sur une coque en acier. Quel est le principe en je
 - [x] Le zinc, meilleur réducteur que le fer, s’oxyde à la place de lui : c’est une protection cathodique par anode sacrificielle
 
 > La protection est **électrochimique** : le couple $\mathrm{Zn^{2+}/Zn}$ étant plus réducteur que $\mathrm{Fe^{2+}/Fe}$, le zinc **s’oxyde** ($\mathrm{Zn \rightarrow Zn^{2+} + 2e^-}$) en présence d’eau et d’oxygène, tandis que l’acier, devenu **cathode**, est épargné. C’est pourquoi la plaque de zinc se ronge : elle remplit volontairement son rôle d’**anode sacrificielle**.
+
+## Question
+
+Quel est le nombre d'oxydation d'un corps simple comme $\mathrm{Fe}$ ou $\mathrm{O_2}$ ?
+
+- [ ] $+1$
+- [x] $0$
+- [ ] $-2$
+- [ ] Il dépend de la masse
+
+> Un élément non combiné a un nombre d'oxydation nul.
+
+## Question
+
+Quel est le nombre d'oxydation du soufre dans l'ion $\mathrm{SO_4^{2-}}$ ?
+
+- [ ] $+4$
+- [x] $+6$
+- [ ] $-2$
+- [ ] $+8$
+
+> $x + 4(-2) = -2$ donne $x = +6$.
+
+## Question
+
+Quel est le nombre d'oxydation de l'azote dans l'ion $\mathrm{NH_4^+}$ ?
+
+- [ ] $+3$
+- [x] $-3$
+- [ ] $+4$
+- [ ] $-4$
+
+> $x + 4(+1) = +1$ donne $x = -3$.
+
+## Question
+
+Quel est le nombre d'oxydation du chrome dans l'ion $\mathrm{Cr_2O_7^{2-}}$ ?
+
+- [ ] $+7$
+- [x] $+6$
+- [ ] $+3$
+- [ ] $+12$
+
+> $2x + 7(-2) = -2$ donne $x = +6$.
+
+## Question
+
+Quel est le nombre d'oxydation du carbone dans $\mathrm{CO_2}$ ?
+
+- [ ] $+2$
+- [x] $+4$
+- [ ] $-4$
+- [ ] $0$
+
+> $x + 2(-2) = 0$.
+
+## Question
+
+Au cours d'une réaction, le nombre d'oxydation d'un élément diminue. Que subit-il ?
+
+- [ ] Une oxydation
+- [x] Une réduction
+- [ ] Une neutralisation
+- [ ] Rien de particulier
+
+> Une diminution du nombre d'oxydation correspond à un gain d'électrons.
+
+## Question
+
+Dans $\mathrm{2\ CuO + C \rightarrow 2\ Cu + CO_2}$, quel est le réducteur ?
+
+- [ ] $\mathrm{CuO}$
+- [x] Le carbone $\mathrm{C}$
+- [ ] $\mathrm{Cu}$
+- [ ] $\mathrm{CO_2}$
+
+> Le nombre d'oxydation du carbone passe de $0$ à $+4$.
+
+## Question
+
+Dans un haut fourneau, quel gaz réduit l'oxyde de fer en fer ?
+
+- [ ] Le dioxygène
+- [x] Le monoxyde de carbone $\mathrm{CO}$
+- [ ] Le diazote
+- [ ] La vapeur d'eau
+
+> $\mathrm{Fe_2O_3 + 3\ CO \rightarrow 2\ Fe + 3\ CO_2}$.
+
+## Question
+
+Dans $\mathrm{Fe_2O_3 + 2\ Al \rightarrow 2\ Fe + Al_2O_3}$, combien d'électrons sont échangés ?
+
+- [ ] 2
+- [x] 6
+- [ ] 3
+- [ ] 4
+
+> Chaque fer passe de $+3$ à $0$ : $2 \times 3 = 6$ électrons.
+
+## Question
+
+Quelles conditions faut-il réunir pour que le fer rouille ?
+
+- [ ] Seulement de la chaleur
+- [x] La présence de dioxygène et d'eau
+- [ ] Seulement de la lumière
+- [ ] Le vide
+
+> Le sel accélère la corrosion, d'où la rouille rapide au bord de la mer.
+
+## Question
+
+En quoi consiste la galvanisation d'une tôle d'acier ?
+
+- [ ] La peindre en rouge
+- [x] La recouvrir d'une couche de zinc
+- [ ] La chauffer fortement
+- [ ] La plonger dans l'eau salée
+
+> Le zinc, plus réducteur que le fer, s'oxyde à sa place.
+
+## Question
+
+Pourquoi ne peut-on pas obtenir l'aluminium en réduisant son oxyde par le carbone ?
+
+- [ ] L'aluminium est trop rare
+- [x] L'aluminium est un meilleur réducteur que le carbone
+- [ ] Le carbone est trop cher
+- [ ] L'oxyde d'aluminium est un gaz
+
+> On l'obtient par électrolyse de l'alumine fondue.

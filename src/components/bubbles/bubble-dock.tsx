@@ -155,7 +155,7 @@ function Bubble({ id, label, badge, open, onClick, icon }: BubbleProps) {
     >
       {icon}
       {badge && !open && (
-        <span className="absolute -right-0.5 -top-0.5 flex h-3.5 w-3.5 items-center justify-center rounded-full border border-[var(--bg)] bg-emerald-400">
+        <span className="absolute -right-0.5 -top-0.5 flex h-3.5 w-3.5 items-center justify-center rounded-full border border-[var(--bg)] bg-[var(--ia-menthe)]">
           <span className="h-1.5 w-1.5 rounded-full bg-[var(--bg)]" />
         </span>
       )}

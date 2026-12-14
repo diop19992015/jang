@@ -57,7 +57,7 @@ Justification : on classe par date de **production** du document : 1886 est ant�
 
 **5. Paragraphe : « La résistance de Lat Dior »**
 
-Lat Dior (Latyr Dior), damel du Cayor, s'oppose dès 1859 à l'expansion française au Sénégal : il refuse le passage des voies de fer qui morcellent son royaume et combat la progression des troupes du général Faidherbe. Il s'allie à Maba Diakhou Bâ, subit plusieurs exils mais reprend à plusieurs fois le trône du Cayor. Le 18 octobre 1886, il est tué au cours d'un affrontement avec les troupes françaises. Par son combat de près de trente ans, il est devenu un héros de la résistance sénégalaise.
+Lat Dior (Latyr Dior), damel du Cayor, s'oppose dès 1859 à l'expansion française au Sénégal : il refuse le passage des voies de fer qui morcellent son royaume et combat la progression des troupes du général Faidherbe. Il s'allie à Maba Diakhou Bâ, subit plusieurs exils mais reprend à plusieurs fois le trône du Cayor. Le 27 octobre 1886, il est tué à Dékhelé au cours d'un affrontement avec les troupes françaises. Par son combat de près de trente ans, il est devenu un héros de la résistance sénégalaise.
 
 :::erreur Piège classique
 Ne confonds pas la **date des faits** (1886 pour la mort de Lat Dior) et la **date de production du document** (1890 pour la gravure) : c'est la date de production qui sert au classement.

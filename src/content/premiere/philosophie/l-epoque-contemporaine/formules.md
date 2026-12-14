@@ -14,7 +14,7 @@
 | 1913-1960 | **Camus** | absurdisme | révolte face à l’absurde |
 | 1906-1975 | **Arendt** | philosophie politique | action, pluralisme, totalitarisme |
 | 1906-2001 | **Senghor** | négritude (Sénégal) | émotion et raison ; universel enrichi |
-| 1924-1980 | **Cabral** | décolonisation (Guinée-Bissau) | la culture fonde la liberté |
+| 1924-1973 | **Cabral** | décolonisation (Guinée-Bissau) | la libération, « acte de culture » |
 | 1931-2019 | **Mbiti** | philosophie bantoue (Kenya) | temps *sasa* / *zamani* |
 :::
 
@@ -44,8 +44,8 @@ Marx ne dit pas que « tout est faux » : il demande d’où viennent les idées
 | --- | --- | --- | --- |
 | Pays | Sénégal | Guinée-Bissau | Kenya |
 | Problème | identité noire face à l’universalisme européen | libération coloniale | temps et histoire africains |
-| Réponse | négritude : émotion + raison, universel enrichi | culture = fondement du peuple et de la liberté | *sasa* (présent dense) / *zamani* (passé) |
-| Formule | « l’émotion est nègre, comme la raison hellène » | « un peuple qui nie sa culture se suicide » | le temps africain est un présent collectif |
+| Réponse | négritude : émotion + raison, universel enrichi | se libérer, c’est reconquérir sa culture | *sasa* (présent dense) / *zamani* (passé) |
+| Formule | « l’émotion est nègre, comme la raison hellène » | « la libération nationale est nécessairement un acte de culture » | le temps africain est un présent collectif |
 :::
 
 :::formule Plan type — « Sommes-nous maîtres de nos techniques ? »

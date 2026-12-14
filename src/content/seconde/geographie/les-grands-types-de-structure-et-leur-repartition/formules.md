@@ -40,7 +40,7 @@ Dans un anticlinal, les couches « plongent » vers l’extérieur ; dans un syn
 | Type | Exemple | État actuel |
 | --- | --- | --- |
 | **Chaîne jeune** (orogenèse récente) | **Himalaya**, Alpes | encore soulevée, **sismique**, élevée |
-| **Chaîne ancienne** (paléïs) | Fouta Djallon, Scandinavie | **érodée**, relief tabulaire |
+| **Chaîne ancienne** | Fouta Djallon, Scandinavie | **érodée**, relief tabulaire |
 | **Bouclier** (socle) | Canada, Sénégal | stable, plat, roches cristallines |
 :::
 
@@ -48,7 +48,7 @@ Dans un anticlinal, les couches « plongent » vers l’extérieur ; dans un syn
 1. **Décrire** : où sont les plis (frontières de plaques) ? où sont les cratons (intérieur des plaques) ?
 2. **Expliquer** : les contraintes se concentrent aux **frontières** ; l’intérieur est **stable**.
 3. **Différencier** les âges : chaînes **jeunes** (actives) vs **anciennes** (érodées).
-4. **Exemplifier** : Himalaya (jeune), Fouta (ancien), Sénégal (craton).
+4. **Exemplifier** : Himalaya (jeune), Fouta-Djalon (ancien), Sénégal (bassin sédimentaire et socle, zone stable).
 
 :::
 
@@ -57,7 +57,7 @@ Dans un anticlinal, les couches « plongent » vers l’extérieur ; dans un syn
 :::formule Les structures sénégalaises
 | Région | Structure | Relief | Ressource |
 | --- | --- | --- | --- |
-| **Fouta Djallon**, Boundou | **massif ancien** cristallin | plateaux, rapides | granit, eau (sources) |
+| **Sénégal oriental** (Kédougou) ; Fouta-Djalon en Guinée | **socle ancien** cristallin | collines, rapides | or, granit, sources des fleuves |
 | **Casamance**, delta | **bassin sédimentaire** | plaines, mangroves | **phosphates**, sols |
 | Bande littorale | dépôts récents | dunes, plages | sable, tourisme |
 | Ensemble | **craton stable** | pas de grande faille | séismes rares |

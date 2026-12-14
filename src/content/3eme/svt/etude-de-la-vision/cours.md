@@ -82,7 +82,7 @@ On est **myope** quand l'image se forme **devant** la rétine : on voit mal de l
 :::
 
 - **Cause** : l'œil est trop long ou la réfraction trop forte.
-- **Correction** : des lunettes à verres **convergents** (lentille épaisse au milieu) qui convergent les rayons plus tôt.
+- **Correction** : des lunettes à verres **divergents** (lentille plus mince au centre) qui écartent les rayons : l'image recule jusque sur la rétine.
 
 ### L'hypermétropie
 
@@ -91,7 +91,7 @@ On est **hypermétrope** quand l'image se forme **derrière** la rétine : on vo
 :::
 
 - **Cause** : l'œil est trop court ou la réfraction trop faible.
-- **Correction** : des lunettes à verres **divergents** (lentille plus épaisse sur les bords).
+- **Correction** : des lunettes à verres **convergents** (lentille plus épaisse au centre) qui rassemblent les rayons plus tôt : l'image avance jusque sur la rétine.
 
 ### La presbytie
 
@@ -102,8 +102,8 @@ La **presbytie** apparaît avec l'âge (vers $45$-$50$ ans) : le cristallin perd
 :::formule Défauts, image et correction
 | Défaut | Position de l'image | Vision gênée | Correction |
 | --- | --- | --- | --- |
-| Myopie | Devant la rétine | De loin | Verres convergents |
-| Hypermétropie | Derrière la rétine | De près | Verres divergents |
+| Myopie | Devant la rétine | De loin | Verres divergents |
+| Hypermétropie | Derrière la rétine | De près | Verres convergents |
 | Presbytie | Derrière la rétine (près) | Lecture de près | Verres convergents |
 :::
 
@@ -137,7 +137,7 @@ Les longues heures devant un téléphone réduisent le clignement des paupières
 
 :::erreur Les erreurs qui coûtent des points
 1. Écrire que l'image est **droite** sur la rétine : elle est inversée et renversée, c'est le cerveau qui la redresse.
-2. Dire que la myopie se corrige avec un verre **divergent** : c'est l'inverse.
+2. Dire que la myopie se corrige avec un verre **convergent** : c'est l'inverse (verre **divergent**).
 3. Confondre **acuité** ($10/10$) et **périmètre** (champ visuel en degrés).
 4. Oublier que la lumière passe par la **pupille**, pas par le nerf optique.
 5. Présenter la presbytie comme un défaut de naissance : c'est un défaut lié à l'âge.
@@ -149,7 +149,7 @@ Les longues heures devant un téléphone réduisent le clignement des paupières
 - L'image sur la rétine est **inversée, renversée et réduite** ; le cerveau la redresse.
 - L'**accommodation** : le cristallin se bombe pour les objets proches.
 - **Acuité visuelle** : netteté ($10/10$ = normal) ; **périmètre** : étendue du champ visuel.
-- **Myopie** : image devant la rétine, verres **convergents**.
-- **Hypermétropie** : image derrière la rétine, verres **divergents**.
+- **Myopie** : image devant la rétine, verres **divergents**.
+- **Hypermétropie** : image derrière la rétine, verres **convergents**.
 - **Presbytie** : le cristallin perd sa souplesse avec l'âge, verres convergents.
 - Hygiène : bonne lumière, distance de lecture, pauses, vitamine A, contrôle médical.

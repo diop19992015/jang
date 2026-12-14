@@ -41,7 +41,7 @@ Une **seule boucle** → **série**.
 | Organe | Détecte | Action |
 | --- | --- | --- |
 | Fusible / disjoncteur | **surintensité** (court-circuit, surcharge) | coupe le circuit |
-| Interrupteur différentiel | **fuite à la terre** ($I_{\text{aller}} \neq I_{\text{retour}}$) | coupe en 300 mA |
+| Interrupteur différentiel | **fuite à la terre** ($I_{\text{aller}} \neq I_{\text{retour}}$) | coupe dès 30 mA de fuite |
 | Mise à la terre | appareil métallique sous tension | évacue le courant au sol → disjoncteur saute |
 :::
 

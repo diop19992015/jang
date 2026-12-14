@@ -34,7 +34,7 @@ Ne jamais écrire « la philosophie est purement objective » **ni** « tout n�
 | Sartre (*L’existentialisme est un humanisme*) | « L’homme est ce qu’il se fait » | philosophie pratique, responsabilité |
 | Heidegger (*Essais et conférences*) | « L’essence de la technique est un danger. » | enjeu contemporain de la technique |
 | Jonas (*Le Principe responsabilité*) | « Agis de telle sorte que les effets de ton action soient compatibles avec la permanence d’une vie humaine sur terre. » | écologie, avenir |
-| Cabral | « La culture est le fondement de la liberté. » | émancipation, Afrique |
+| Cabral | « La libération nationale est nécessairement un acte de culture. » | émancipation, Afrique |
 | Senghor | « La civilisation de l’universel. » | dialogue des cultures |
 | Nkrumah (*Consciencism*) | réunir héritage africain, islam et christianisme | philosophie africaine contemporaine |
 | Mbiti | « Je suis parce que nous sommes. » | universalité autre |

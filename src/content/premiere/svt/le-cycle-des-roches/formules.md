@@ -61,8 +61,8 @@ Le **calcaire** (sédimentaire) est **érodé** → les débris deviennent des *
 :::
 
 :::remarque Le cycle illustré par le Sénégal
-- **Magma → basaltes** du Cap-Vert (volcanisme récent).
+- **Magma → basaltes** de la presqu’île du Cap-Vert (volcans éteints de Dakar).
 - **Érosion → phosphates et calcaires** du bassin sénégalo-mauritanien (sédimentation marine).
-- **Enfouissement → gneiss et schistes** de l’est (chaîne panafricaine, métamorphisme régional).
+- **Enfouissement → gneiss et schistes** du sud-est (socle de Kédougou, Mauritanides : métamorphisme régional).
 Le Sénégal offre ainsi un **cours d’eau complet** du cycle des roches, du magma à l’érosion.
 :::

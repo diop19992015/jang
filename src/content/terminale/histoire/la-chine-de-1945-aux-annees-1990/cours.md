@@ -113,7 +113,7 @@ La photo des gardes rouges brûlant les « quatre vieux » et du portrait géant
 | Agriculture | Responsabilités aux foyers : chaque famille reçoit une quote-part de récolte | Saut de la production alimentaire |
 | Industrie | Autonomie des entreprises, départ du secteur d’État | Fin du plan unique dans certains secteurs |
 | Ouverture | Zones économiques spéciales (Shenzhen, 1980) : capitaux étrangers, libre-échange | **Zones spéciales** attirant les investissements mondiaux |
-| Idéologie | « Voie chinoise », socialisme de marché, « il est riche, ce n’est pas grave » | Déconnexion entre prospérité et parti unique |
+| Idéologie | « Voie chinoise », socialisme de marché, « peu importe que le chat soit noir ou blanc, pourvu qu’il attrape les souris » | Déconnexion entre prospérité et parti unique |
 :::
 
 Deng résume la stratégie par une formule célèbre : « **peu importe que le chat soit blanc ou noir, pourvu qu’il attrape les souris** ». La priorité : le **développement économique**, pas l’idéologie.

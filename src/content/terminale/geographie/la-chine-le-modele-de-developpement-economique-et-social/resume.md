@@ -15,7 +15,7 @@ $$
 $$
 
 - **Avant 1978** : planification, secteurs publics, isolement (Mao).
-- **1978** : « pour s’enrichir, c’est glorieux » — ouverture, initiatives privées, investissements étrangers.
+- **1978** : « s’enrichir est glorieux » (formule attribuée à Deng) — ouverture, initiatives privées, investissements étrangers.
 - **1980** : zones économiques spéciales (**Shenzhen**).
 - **2001** : entrée dans l’**OMC** → explosion des exportations.
 :::
@@ -38,7 +38,7 @@ Le **Parti communiste garde le pouvoir politique** (un seul parti) tandis que l�
 - Croissance d’environ **10 % par an pendant 40 ans**.
 - PIB : de 150 Md \$ (1978) à environ **18 000 Md \$** (2e mondial).
 - **800 millions de personnes sorties de la pauvreté**.
-- **1er exportateur** mondial, 1er réseau de TGV, ports parmi les premiers mondiales.
+- **1er exportateur** mondial, 1er réseau de TGV, ports parmi les premiers mondiaux.
 :::
 
 :::formule Les limites
@@ -52,7 +52,7 @@ Le **Parti communiste garde le pouvoir politique** (un seul parti) tandis que l�
 :::
 
 :::formule La Chine et le Sénégal
-Port en eau profonde de **Nianing**, **chemin de fer Dakar-Bamako**, autoroutes, **zones industrielles**, stade, bourses : la Chine est un partenaire majeur via la **Belt and Road**. Bénéfice : diversification des coopérations. Risques : dettes, qualité des emplois, concurrence pour l’industrie locale.
+**Autoroute Ila Touba**, **parc industriel de Diamniadio**, Musée des civilisations noires, Grand Théâtre national, bourses : la Chine est un partenaire majeur via la **Belt and Road**. Bénéfice : diversification des coopérations. Risques : dettes, qualité des emplois, concurrence pour l’industrie locale.
 :::
 
 ## Méthode express

@@ -12,7 +12,7 @@ objectifs:
 ---
 
 :::remarque À quoi ça sert au BAC ?
-Ce chapitre est la suite directe des circuits : on y calcule la **puissance** reçue ou fournie par un dipôle ($P = UI$), l’**énergie** consommée ($W = UIt$), l’**effet Joule** dans un conducteur ($P_J = RI^2$) et la **loi de Pouillet** ($P = RI^2 = U^2/R$). Le calcul de **rendement** d’un récepteur (lampe, moteur, résistance de chauffage) tombe presque chaque année : c’est un exercice de points garantis si on maîtrise les trois formules de puissance.
+Ce chapitre est la suite directe des circuits : on y calcule la **puissance** reçue ou fournie par un dipôle ($P = UI$), l’**énergie** consommée ($W = UIt$), l’**effet Joule** dans un conducteur ($P_J = RI^2$) et la **loi de Pouillet**, qui donne l’intensité dans un circuit série ($I = \dfrac{E - E'}{R + r + r'}$). Le calcul de **rendement** d’un récepteur (lampe, moteur, résistance de chauffage) tombe presque chaque année : c’est un exercice de points garantis si on maîtrise les trois formules de puissance.
 :::
 
 ## Puissance et énergie électrique
@@ -62,12 +62,12 @@ $$
 W = P \times t = 0{,}06\ \mathrm{kW} \times 4\ \mathrm{h} = 0{,}24\ \mathrm{kWh/jour}
 $$
 
-Sur 30 jours : $7{,}2\ \mathrm{kWh}$ : sur la facture EDI (réseau national sénégalais), c’est directement en francs CFA (prix du kWh).
+Sur 30 jours : $7{,}2\ \mathrm{kWh}$ : sur la facture de la Senelec, c’est directement en francs CFA (prix du kWh).
 :::
 
 :::erreur Les erreurs qui coûtent des points
 1. Oublier de convertir : $t$ en secondes pour les joules, en heures pour les kWh ; $P$ en watts pour les joules.
-2. Utiliser $P = UI$ sur un dipôle où l’on ne connaît que $R$ : utiliser plutôt Pouillet.
+2. Utiliser $P = UI$ sur un dipôle où l’on ne connaît que $R$ : utiliser plutôt $P = RI^2$ ou $P = U^2/R$.
 3. Donner l’énergie en kWh sans préciser, ou confondre kWh (énergie) et kW (puissance).
 :::
 
@@ -118,22 +118,25 @@ $$
 \boxed{P_J = R I^{2}}
 $$
 
-Équivalences (loi de Pouillet) :
+Formes équivalentes (grâce à la loi d’Ohm $U = RI$) :
 
 $$
 P_J = RI^{2} = UI = \frac{U^{2}}{R}
 $$
 :::
 
-:::formule Loi de Pouillet
-$$
-\boxed{P = R I^{2} = \frac{U^{2}}{R}}
-$$
-
 La puissance dissipée dans une résistance est proportionnelle au **carré** de l’intensité : doubler $I$ quadruple la chaleur.
 :::
 
-:::methode Choisir la bonne forme de Pouillet
+:::formule Loi de Pouillet
+$$
+\boxed{I = \frac{E - E'}{R + r + r'}}
+$$
+
+Dans un circuit **série** formé d’un générateur ($E$, $r$), d’un récepteur ($E'$, $r'$) et d’un conducteur ohmique $R$, l’intensité est la même partout. Sans récepteur ($E' = 0$) : $I = \dfrac{E}{R + r}$. Avec plusieurs dipôles : $I = \dfrac{\sum E - \sum E'}{\sum R}$.
+:::
+
+:::methode Choisir la bonne forme de la puissance
 1. $P = RI^2$ si l’on connaît $R$ et $I$ (fil sous courant, chaîne de résistors en série).
 2. $P = U^2/R$ si l’on connaît $U$ et $R$ (résistance aux bornes d’un générateur).
 3. $P = UI$ si l’on connaît $U$ et $I$ (mesures directes).
@@ -170,7 +173,7 @@ Ex. : $U_{\text{gén}} = 12\ \mathrm{V}$, $I = 2\ \mathrm{A}$ : $P_{\text{gén}}
 :::
 
 :::remarque Câblage et pertes (contexte)
-La loi de Pouillet explique les pertes des lignes électriques : pour transporter $P$ sur une grande distance, on augmente $U$ (donc on diminue $I = P/U$), ce qui réduit $RI^2$ dans les câbles. C’est le principe des **hautes tensions** d’EDD/SEA : moins de pertes, donc meilleur rendement du réseau.
+L’effet Joule explique les pertes des lignes électriques : pour transporter $P$ sur une grande distance, on augmente $U$ (donc on diminue $I = P/U$), ce qui réduit $RI^2$ dans les câbles. C’est le principe des **hautes tensions** du réseau de la Senelec : moins de pertes, donc meilleur rendement du réseau.
 :::
 
 :::exemple Chauffage : $R = 44\ \mathrm{\Omega}$ sous $220\ \mathrm{V}$
@@ -186,5 +189,5 @@ En $2\ \mathrm{h}$ : $W = 1{,}1 \times 2 = 2{,}2\ \mathrm{kWh}$.
 - Puissance : $P = UI$ ($\mathrm{W}$) ; énergie : $W = UIt = Pt$ ($\mathrm{J}$ ou $\mathrm{kWh}$ ; $1\ \mathrm{kWh} = 3{,}6 \times 10^{6}\ \mathrm{J}$).
 - Générateur fournit, récepteur reçoit ; dans un circuit : $\sum P_{\text{fournies}} = \sum P_{\text{reçues}}$.
 - Rendement : $\eta = P_{\text{utile}}/P_{\text{fournie}} \times 100\ \mathrm{\%} < 100\ \mathrm{\%}$.
-- Effet Joule : $P_J = RI^2$ ; **loi de Pouillet** : $P = RI^2 = U^2/R = UI$.
-- Choisir la forme de Pouillet selon les grandeurs connues ; $t$ en secondes (J) ou heures (kWh).
+- Effet Joule : $P_J = RI^2 = U^2/R$ ; **loi de Pouillet** (circuit série) : $I = \dfrac{E - E'}{R + r + r'}$.
+- Choisir la forme de la puissance selon les grandeurs connues ; $t$ en secondes (J) ou heures (kWh).

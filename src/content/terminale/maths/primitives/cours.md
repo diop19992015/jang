@@ -94,7 +94,7 @@ $$
 :::exemple Trois calculs types
 - $\displaystyle\int 3x^2\, dx = x^3 + K$ (car $(x^3)' = 3x^2$).
 - $\displaystyle\int \frac{2x}{1+x^2}\, dx = \ln|1+x^2| + K = \ln(1+x^2) + K$ (le dénominateur est positif).
-- $\display\int x e^{x^2}\, dx = \frac{1}{2} e^{x^2} + K$ (on pose $u = x^2$, $u' = 2x$, il manque un facteur $\dfrac{1}{2}$).
+- $\displaystyle\int x e^{x^2}\, dx = \frac{1}{2} e^{x^2} + K$ (on pose $u = x^2$, $u' = 2x$, il manque un facteur $\dfrac{1}{2}$).
 :::
 
 :::piege Les deux pièges classiques

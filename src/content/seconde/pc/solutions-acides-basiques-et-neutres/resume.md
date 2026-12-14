@@ -26,9 +26,9 @@ Neutralisation : $\mathrm{HCl + NaOH \rightarrow NaCl + H_2O}$ (acide + base →
 :::formule Essai au bleu de bromothymol (BBT)
 | Couleur | Milieu | pH |
 | --- | --- | --- |
-| **Rouge** | acide | $< 7$ |
-| **Bleu** | neutre | $\approx 7$ |
-| **Jaune** | basique | $> 7$ |
+| **Jaune** | acide | $< 7$ |
+| **Vert** | neutre | $\approx 7$ |
+| **Bleu** | basique | $> 7$ |
 
 Procédure : **prélever** un échantillon → ajouter **2-3 gouttes** de BBT → agiter → **comparer** à la gamme de référence. L’indicateur révèle le milieu, il ne le transforme pas.
 :::
@@ -63,14 +63,14 @@ Pluie acide : pH $< 5$ ; eau potable : pH voisin de $7$.
 
 ## Méthode express
 
-1. **Classer un échantillon** : ajouter le BBT à un prélèvement → rouge = acide, bleu = neutre, jaune = basique.
-2. **Relier couleur et pH** : rouge $< 7$, bleu $\approx 7$, jaune $> 7$ — toujours les deux preuves.
+1. **Classer un échantillon** : ajouter le BBT à un prélèvement → jaune = acide, vert = neutre, bleu = basique.
+2. **Relier couleur et pH** : jaune $< 7$, vert $\approx 7$, bleu $> 7$ — toujours les deux preuves.
 3. **Calculer un pH** : $[\mathrm{H_3O^+}] = 10^{-3} \Rightarrow \mathrm{pH} = 3$ ; inversement $\mathrm{pH} = 11 \Rightarrow [\mathrm{H_3O^+}] = 10^{-11}\ \mathrm{mol \cdot L^{-1}}$.
 4. **Se repérer** : citron 2, vinaigre 3, eau 7, sang 7,4, savon 9, soude 14.
 5. **Rédiger** : observation (couleur) + mesure (pH) + nature du milieu + conséquence (eau, santé, environnement).
 
 :::erreur Les erreurs qui coûtent des points
-1. Inverser les couleurs du BBT : rouge = acide, jaune = basique.
+1. Inverser les couleurs du BBT : jaune = acide, bleu = basique.
 2. Dire pH élevé = acide fort : c’est **pH faible = acide fort**.
 3. Oublier le signe moins : $\mathrm{pH} = -\log[\mathrm{H_3O^+}]$.
 4. Donner une unité au pH (il est sans unité) ou oublier $\mathrm{mol \cdot L^{-1}}$ pour la concentration.
@@ -83,7 +83,7 @@ Pluie acide : pH $< 5$ ; eau potable : pH voisin de $7$.
 - **Base (alcali)** : libère des ions $\mathrm{OH^-}$.
 - **Sel neutre** : produit d’un acide par une base ($\mathrm{NaCl}$).
 - **Neutralisation** : acide + base → sel neutre + eau.
-- **Bleu de bromothymol (BBT)** : indicateur coloré rouge / bleu / jaune.
+- **Bleu de bromothymol (BBT)** : indicateur coloré jaune / vert / bleu.
 - **Indicateur** : substance qui change de couleur selon le milieu.
 - **pH** : mesure de l’acidité, sans unité.
 - **Ions oxonium $\mathrm{H_3O^+}$ / hydroxyde $\mathrm{OH^-}$** : espèces caractéristiques des acides / bases.

@@ -107,7 +107,7 @@ $$
 :::formule Esters : parfums et solvants
 - Fonction $\mathrm{-COO-}$, suffixe **-oate**.
 - Formation : acide + alcool $\rightleftharpoons$ ester + eau (estérification).
-- Exemple : acétate d’éthyle $\mathrm{CH_3COOC_2H_5}$, odeur de poire, utilisé comme solvant (dissolvant de vernis).
+- Exemple : acétate d’éthyle $\mathrm{CH_3COOC_2H_5}$, odeur fruitée, utilisé comme solvant (dissolvant de vernis).
 :::
 
 ## Les tests d’identification

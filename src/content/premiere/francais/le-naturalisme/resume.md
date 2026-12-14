@@ -30,7 +30,7 @@ $$
 - **Zola**, *Les Rougon-Macquart* — « Histoire naturelle et sociale d’une famille sous le Second Empire » (20 romans).
 - Romans-clés : *L’Assommoir* (1877), *Germinal* (1885), *Nana* (1880).
 - Manifeste : *Le Roman expérimental* (1880).
-- **Groupe de Médan** (1879-1880) : Maupassant, Huysmans, Hennique, Aicard, Céard, Valabrègue → *Soirées de Médan* (1880).
+- **Groupe de Médan** (1879-1880) : Maupassant, Huysmans, Céard, Hennique, Paul Alexis → *Les Soirées de Médan* (1880).
 :::
 
 :::formule Réalisme / naturalisme : la différence

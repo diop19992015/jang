@@ -17,18 +17,18 @@ indices:
 | PIB | 30 milliards $ |
 | PIB/habitant | 1 700 $ |
 | Croissance annuelle | 5 à 7 % |
-| Part du primaire dans l’emploi | plus de 60 % |
+| Part du primaire dans l’emploi | environ 30 % |
 | Exportations | arachide, thon, phosphates, pétrole |
 | Importations | riz, blé, carburants, machines |
 | Population de moins de 15 ans | 42 % |
 
 **Document 2 — Texte**
 
-« Le Plan Sénégal Émergent vise à faire du pays une économie émergente à horizon 2035. Il repose sur les secteurs moteurs (agriculture, pêche, mines, énergie), le capital humain et les infrastructures. Depuis 2024, la production de pétrole (Sangomar) et de gaz (Grande Côte) apporte de nouvelles recettes, tandis que l’aéroport AIBD et la ville de Diamniadio changent le visage du pays. » (d’après un manuel de géographie)
+« Le Plan Sénégal Émergent vise à faire du pays une économie émergente à horizon 2035. Il repose sur les secteurs moteurs (agriculture, pêche, mines, énergie), le capital humain et les infrastructures. Depuis 2024, la production de pétrole (Sangomar) et de gaz (Grand Tortue Ahmeyim) apporte de nouvelles recettes, tandis que l’aéroport AIBD et la ville de Diamniadio changent le visage du pays. » (d’après un manuel de géographie)
 
 **Document 3 — Carte et texte**
 
-Carte de la CEDEAO : 15 pays, plus de 400 millions d’habitants, libre circulation des biens et des personnes. Texte : « Pour un petit pays comme le Sénégal, l’intégration régionale élargit le marché de ses produits et attire davantage d’investissements. » Les échanges entre pays de la CEDEAO restent toutefois limités (environ 15 % du commerce extérieur).
+Carte de la CEDEAO : 12 pays, environ 350 millions d’habitants, libre circulation des biens et des personnes. Texte : « Pour un petit pays comme le Sénégal, l’intégration régionale élargit le marché de ses produits et attire davantage d’investissements. » Les échanges entre pays de la CEDEAO restent toutefois limités (environ 15 % du commerce extérieur).
 
 ---
 
@@ -53,7 +53,7 @@ Carte de la CEDEAO : 15 pays, plus de 400 millions d’habitants, libre circulat
 
 **1. L’économie du Sénégal.**
 
-Le Sénégal a un PIB d’environ **30 milliards \$** pour 18 millions d’habitants, soit un PIB/habitant modeste de **1 700 \$**, mais une croissance **supérieure à 5 %** par an. Son économie reste **primaire** : plus de 60 % des actifs travaillent dans l’agriculture et la pêche, et le pays exporte des matières premières (arachide, thon, phosphates, pétrole) tout en important des produits finis (riz, blé, carburants).
+Le Sénégal a un PIB d’environ **30 milliards \$** pour 18 millions d’habitants, soit un PIB/habitant modeste de **1 700 \$**, mais une croissance **supérieure à 5 %** par an. Son économie reste **primaire** : près d’un actif sur trois travaille dans l’agriculture et la pêche, et le pays exporte des matières premières (arachide, thon, phosphates, pétrole) tout en important des produits finis (riz, blé, carburants).
 
 **2. La balance commerciale déficitaire.**
 
@@ -69,7 +69,7 @@ Le Plan Sénégal Émergent repose sur : les **secteurs moteurs** (agriculture, 
 
 **5. L’apport du pétrole et du gaz.**
 
-Les recettes de **Sangomar** et de la **Grande Côte** (à partir de 2024) fournissent des devises et des taxes supplémentaires qui peuvent financer les écoles, les hôpitaux, les routes et les usines : elles réduisent le recours à l’emprunt et donnent des moyens d’accélérer l’industrialisation et la diversification.
+Les recettes de **Sangomar** et de **Grand Tortue Ahmeyim** (à partir de 2024) fournissent des devises et des taxes supplémentaires qui peuvent financer les écoles, les hôpitaux, les routes et les usines : elles réduisent le recours à l’emprunt et donnent des moyens d’accélérer l’industrialisation et la diversification.
 
 **6. Le risque à éviter.**
 
@@ -77,11 +77,11 @@ Il faut éviter le **« syndrome des ressources »** : la dépendance au pétrol
 
 **7. La CEDEAO comme solution.**
 
-La CEDEAO offre au Sénégal un **marché de plus de 400 millions d’habitants** : ses produits (arachide transformée, poisson, services) y trouvent plus de débouchés, la libre circulation attire les investissements et les entreprises gagnent en taille. Pour un petit pays, l’intégration compense la faiblesse du marché national, même si les échanges intra-régionaux restent encore limités.
+La CEDEAO offre au Sénégal un **marché de environ 350 millions d’habitants** : ses produits (arachide transformée, poisson, services) y trouvent plus de débouchés, la libre circulation attire les investissements et les entreprises gagnent en taille. Pour un petit pays, l’intégration compense la faiblesse du marché national, même si les échanges intra-régionaux restent encore limités.
 
 **8. Synthèse (exemple).**
 
-Oui, le Sénégal peut réussir son émergence, mais elle reste inachevée. Les atouts sont réels : une croissance de 5 à 7 % par an, le pétrole et le gaz en production depuis 2024, des infrastructures majeures (AIBD, Diamniadio, TER), une position stratégique et un cadre de vie politique stable, ainsi que l’appartenance à la CEDEAO qui élargit son marché. Mais les défis sont lourds : un PIB/habitant de seulement 1 700 $, une balance commerciale déficitaire, une économie encore primaire (60 % d’actifs dans le primaire) et surtout le chômage des jeunes dans un pays où 42 % ont moins de 15 ans. L’émergence se jouera donc sur la **transformation industrielle**, l’**éducation**, l’**emploi** et la **bonne gouvernance** des recettes pétrolières : le Sénégal est sur la bonne trajectoire, mais il doit transformer ses ressources et ses jeunes en richesse durable.
+Oui, le Sénégal peut réussir son émergence, mais elle reste inachevée. Les atouts sont réels : une croissance de 5 à 7 % par an, le pétrole et le gaz en production depuis 2024, des infrastructures majeures (AIBD, Diamniadio, TER), une position stratégique et un cadre de vie politique stable, ainsi que l’appartenance à la CEDEAO qui élargit son marché. Mais les défis sont lourds : un PIB/habitant de seulement 1 700 $, une balance commerciale déficitaire, une économie encore primaire (près d’un tiers des actifs dans le primaire) et surtout le chômage des jeunes dans un pays où 42 % ont moins de 15 ans. L’émergence se jouera donc sur la **transformation industrielle**, l’**éducation**, l’**emploi** et la **bonne gouvernance** des recettes pétrolières : le Sénégal est sur la bonne trajectoire, mais il doit transformer ses ressources et ses jeunes en richesse durable.
 
 **Barème indicatif (10 points)**
 - Q1 : 1,5 pt (PIB/revenu 0,5, structure primaire 0,5, croissance 0,5)

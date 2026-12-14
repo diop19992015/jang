@@ -18,14 +18,14 @@ L’amplificateur opérationnel (op-amp) apparaît régulièrement dans les suje
 ## L’amplificateur opérationnel
 
 :::definition Amplificateur opérationnel
-L’**amplificateur opérationnel** (op-amp) est un composant à **trois bornes utiles** : une entrée **non inverteuse** ($E+$), une entrée **inverteuse** ($E-$) et une sortie ($S$). Alimenté par deux tensions ($+V$ et $-V$ ou $+V$ et masse), il amplifie la **différence de tensions** entre ses deux entrées.
+L’**amplificateur opérationnel** (op-amp) est un composant à **trois bornes utiles** : une entrée **non inverseuse** ($E+$), une entrée **inverseuse** ($E-$) et une sortie ($S$). Alimenté par deux tensions ($+V$ et $-V$ ou $+V$ et masse), il amplifie la **différence de tensions** entre ses deux entrées.
 :::
 
 :::formule Symbole et bornes
 | Repère | Signification |
 | --- | --- |
-| $+$ (entrée non inverteuse) | sortie de même signe que l’entrée $+$ |
-| $-$ (entrée inverteuse) | sortie de signe opposé à l’entrée $-$ |
+| $+$ (entrée non inverseuse) | sortie de même signe que l’entrée $+$ |
+| $-$ (entrée inverseuse) | sortie de signe opposé à l’entrée $-$ |
 | $S$ | sortie, tension $U_s$ par rapport à la masse |
 | $+V$, $-V$ (ou $+V$/masse) | alimentation : borne $+V$ au-dessus, $-V$ en dessous |
 :::

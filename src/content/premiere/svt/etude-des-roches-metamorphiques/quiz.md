@@ -38,7 +38,7 @@ Quelle structure caractérise le schiste ?
 
 ## Question
 
-Quel métamorphisme agit autour d’un intrusion de magma ?
+Quel métamorphisme agit autour d’une intrusion de magma ?
 
 - [ ] Le métamorphisme régional
 - [ ] Le métamorphisme dynamique
@@ -46,3 +46,135 @@ Quel métamorphisme agit autour d’un intrusion de magma ?
 - [x] Le métamorphisme de contact
 
 > La **chaleur** d’un magma « cuit » les roches voisines : c’est le métamorphisme **de contact**, local (quelques mètres à quelques kilomètres autour de l’intrusion), qui peut transformer le calcaire en marbre.
+
+## Question
+
+En quelle roche métamorphique le grès (ou le sable) se transforme-t-il ?
+
+- [ ] Le marbre
+- [x] Le quartzite
+- [ ] Le gneiss
+- [ ] Le basalte
+
+> Les grains de quartz recristallisent et se soudent.
+
+## Question
+
+Que devient le granite sous l'effet d'un fort métamorphisme ?
+
+- [ ] Du marbre
+- [x] Du gneiss
+- [ ] De l'argile
+- [ ] Du calcaire
+
+> On parle d'orthogneiss quand la roche d'origine est magmatique.
+
+## Question
+
+Que deviennent les fossiles lors du métamorphisme ?
+
+- [ ] Ils sont mieux conservés
+- [x] Ils sont en général détruits par la recristallisation
+- [ ] Ils se multiplient
+- [ ] Ils deviennent des minéraux de quartz visibles
+
+> C'est pourquoi les roches métamorphiques sont difficiles à dater par les fossiles.
+
+## Question
+
+Le métamorphisme se fait…
+
+- [ ] Après fusion complète de la roche
+- [x] À l'état solide, sans fusion
+- [ ] En surface, à température ambiante
+- [ ] Uniquement dans l'eau
+
+> Si la température devient trop forte, la roche fond : on sort du métamorphisme.
+
+## Question
+
+Qu'est-ce que la foliation d'une roche métamorphique ?
+
+- [ ] Sa couleur
+- [x] L'alignement des minéraux en plans parallèles
+- [ ] La présence de fossiles
+- [ ] Sa teneur en eau
+
+> Elle se forme perpendiculairement à la pression.
+
+## Question
+
+Quelle roche se débite en plaques fines, utilisées autrefois pour les toits ?
+
+- [ ] Le marbre
+- [x] L'ardoise
+- [ ] Le granite
+- [ ] Le quartzite
+
+> L'ardoise provient d'une argile faiblement métamorphisée.
+
+## Question
+
+Dans l'ordre d'un métamorphisme croissant, une argile devient…
+
+- [ ] Gneiss, puis schiste, puis ardoise
+- [x] Ardoise, puis schiste, puis gneiss
+- [ ] Marbre, puis quartzite
+- [ ] Basalte, puis granite
+
+> Plus la pression et la température augmentent, plus les cristaux sont gros.
+
+## Question
+
+Pourquoi le marbre fait-il effervescence avec l'acide chlorhydrique ?
+
+- [ ] Parce qu'il contient du quartz
+- [x] Parce qu'il est formé de calcite, comme le calcaire d'origine
+- [ ] Parce qu'il contient des fossiles
+- [ ] Parce qu'il est poreux
+
+> Le métamorphisme a recristallisé la calcite sans changer sa composition.
+
+## Question
+
+Où se produit surtout le métamorphisme régional ?
+
+- [ ] Au fond des lacs
+- [x] Dans les chaînes de montagnes, où les roches sont enfouies et comprimées
+- [ ] Dans les dunes
+- [ ] À la surface des coulées de lave
+
+> Il touche de très grands volumes de roches.
+
+## Question
+
+Comment appelle-t-on la zone transformée par la chaleur autour d'un pluton ?
+
+- [ ] Une faille
+- [x] Une auréole de métamorphisme (de contact)
+- [ ] Une discordance
+- [ ] Un filon
+
+> La transformation diminue en s'éloignant du magma.
+
+## Question
+
+Quelles roches métamorphiques affleurent dans l'est et le sud-est du Sénégal ?
+
+- [ ] Des calcaires coquilliers
+- [x] Des schistes et des gneiss du socle ancien
+- [ ] Des dunes
+- [ ] Des basaltes récents
+
+> Le socle précambrien (Kédougou) a été déformé lors d'anciennes orogenèses.
+
+## Question
+
+Qu'est-ce qu'un minéral « index » du métamorphisme ?
+
+- [ ] Un minéral présent dans toutes les roches
+- [x] Un minéral qui n'apparaît qu'à certaines conditions de pression et de température
+- [ ] Un fossile marin
+- [ ] Un minéral radioactif
+
+> Le grenat ou le disthène, par exemple, renseignent sur les conditions du métamorphisme.

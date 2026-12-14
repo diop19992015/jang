@@ -46,3 +46,135 @@ Quelle est la valeur finale du courant dans un circuit R-L après plusieurs cons
 - [ ] $\mathcal{E}\times R$
 
 > Une fois le régime permanent atteint, la bobine ne s’oppose plus aux variations ($\mathrm{d}i/\mathrm{d}t = 0$) : le courant est limité uniquement par la résistance, $i = \mathcal{E}/R$.
+
+## Question
+
+Quelle est l'unité du flux magnétique ?
+
+- [ ] Le tesla
+- [x] Le weber (Wb)
+- [ ] Le henry
+- [ ] Le volt
+
+> $1\ \mathrm{Wb} = 1\ \mathrm{T\cdot m^2}$.
+
+## Question
+
+Quel est le flux à travers une spire de surface $0{,}01\ \mathrm{m^2}$ placée perpendiculairement à un champ de $0{,}5\ \mathrm{T}$ ?
+
+- [ ] $0{,}5\ \mathrm{Wb}$
+- [x] $5 \times 10^{-3}\ \mathrm{Wb}$
+- [ ] $50\ \mathrm{Wb}$
+- [ ] $0$
+
+> $\Phi = B\,S\cos 0 = 0{,}5 \times 0{,}01$.
+
+## Question
+
+Le flux à travers un circuit passe de $0{,}02\ \mathrm{Wb}$ à $0$ en $0{,}1\ \mathrm{s}$. Quelle est la valeur de la force électromotrice induite moyenne ?
+
+- [ ] $0{,}002\ \mathrm{V}$
+- [x] $0{,}2\ \mathrm{V}$
+- [ ] $2\ \mathrm{V}$
+- [ ] $0$
+
+> $|e| = \Delta\Phi / \Delta t = 0{,}02 / 0{,}1$.
+
+## Question
+
+On approche le pôle nord d'un aimant d'une bobine fermée. Quelle face la bobine présente-t-elle à l'aimant ?
+
+- [ ] Une face sud, qui attire l'aimant
+- [x] Une face nord, qui repousse l'aimant
+- [ ] Aucune face
+- [ ] Une face qui change sans cesse
+
+> Le courant induit s'oppose au rapprochement : c'est la loi de Lenz.
+
+## Question
+
+Quelle condition est nécessaire pour qu'un courant soit induit dans un circuit fermé ?
+
+- [ ] Un champ magnétique intense et constant
+- [x] Une variation du flux magnétique à travers le circuit
+- [ ] Un courant continu constant dans le circuit
+- [ ] La présence d'un condensateur
+
+> Un aimant immobile près d'une bobine ne produit aucun courant.
+
+## Question
+
+Quel appareil fonctionne grâce à l'induction électromagnétique ?
+
+- [ ] Une pile
+- [x] Un alternateur
+- [ ] Une lampe à incandescence
+- [ ] Un thermomètre
+
+> Les transformateurs et les plaques à induction l'utilisent aussi.
+
+## Question
+
+Quel est l'effet d'une bobine à la fermeture d'un circuit ?
+
+- [ ] Le courant s'établit instantanément
+- [x] Elle retarde l'établissement du courant
+- [ ] Elle empêche définitivement le courant
+- [ ] Elle double le courant
+
+> C'est le phénomène d'auto-induction.
+
+## Question
+
+Quelle énergie stocke une bobine de $0{,}5\ \mathrm{H}$ parcourue par $2\ \mathrm{A}$ ?
+
+- [ ] $0{,}5\ \mathrm{J}$
+- [x] $1\ \mathrm{J}$
+- [ ] $2\ \mathrm{J}$
+- [ ] $4\ \mathrm{J}$
+
+> $W = \frac{1}{2}L i^2 = 0{,}5 \times 0{,}5 \times 4$.
+
+## Question
+
+Quelle est la constante de temps d'un circuit avec $L = 0{,}1\ \mathrm{H}$ et $R = 10\ \Omega$ ?
+
+- [ ] $1\ \mathrm{s}$
+- [x] $0{,}01\ \mathrm{s}$
+- [ ] $100\ \mathrm{s}$
+- [ ] $0{,}1\ \mathrm{s}$
+
+> $\tau = L / R$.
+
+## Question
+
+Quelle est la tension aux bornes d'une bobine d'inductance $L$ et de résistance $r$ ?
+
+- [ ] $u = L\,i$
+- [x] $u = r\,i + L\,\dfrac{di}{dt}$
+- [ ] $u = r / i$
+- [ ] $u = L / r$
+
+> En régime permanent, $di/dt = 0$ et $u = r\,i$.
+
+## Question
+
+Que peut-il se produire à l'ouverture d'un circuit contenant une bobine ?
+
+- [ ] Rien
+- [x] Une surtension qui peut provoquer une étincelle aux bornes de l'interrupteur
+- [ ] Une baisse de la température
+- [ ] Une inversion des pôles du générateur
+
+> On protège le circuit avec une diode montée en parallèle sur la bobine.
+
+## Question
+
+Que sont les courants de Foucault ?
+
+- [ ] Des courants dans les fils de cuivre seulement
+- [x] Des courants induits dans une masse métallique soumise à un champ magnétique variable
+- [ ] Des courants continus de pile
+- [ ] Des courants dans le vide
+
+> Ils servent au chauffage par induction et aux freins électromagnétiques.

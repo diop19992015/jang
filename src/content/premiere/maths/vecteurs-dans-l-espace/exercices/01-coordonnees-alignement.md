@@ -16,7 +16,7 @@ On donne les points $A(1\,;\,2\,;\,3)$, $B(4\,;\,0\,;\,5)$, $C(3\,;\,6\,;\,9)$ e
 2. Montrer que $\vec{u}$ et $\vec{v}$ sont colinéaires.
 3. Déterminer si les points $A$, $B$, $C$ sont alignés.
 4. Soient $P(0\,;\,0\,;\,0)$, $Q(1\,;\,0\,;\,0)$, $R(0\,;\,1\,;\,0)$, $S(2\,;\,3\,;\,1)$ et $S'(2\,;\,3\,;\,0)$. Dire si $P$, $Q$, $R$, $S$ sont coplanaires, puis si $P$, $Q$, $R$, $S'$ le sont.
-5. Soient $U(1\,;\,0\,;\,0)$, $V(0\,;\,1\,;\,0)$, $W(1\,;\,1\,;\,1)$. Montrer que $(\overrightarrow{OU}\,;\,\overrightarrow{OV}\,;\,\overrightarrow{OW})$ est une base de l'espace, puis calculer la longueur $\overline{AB}$.
+5. Soient $U(1\,;\,0\,;\,0)$, $V(0\,;\,1\,;\,0)$, $W(1\,;\,1\,;\,1)$. Montrer que $(\overrightarrow{OU}\,;\,\overrightarrow{OV}\,;\,\overrightarrow{OW})$ est une base de l'espace, puis calculer la longueur $AB$.
 
 ## Solution
 
@@ -75,9 +75,9 @@ La coordonnée $z$ donne $\gamma = 0$, puis $y$ donne $\beta = 0$, puis $x$ donn
 *Longueur.* D'après le théorème de Pythagore dans le repère orthonormé :
 
 $$
-\overline{AB} = \sqrt{3^2 + (-2)^2 + 2^2} = \sqrt{9 + 4 + 4} = \boxed{\sqrt{17}} \approx 4,12.
+AB = \sqrt{3^2 + (-2)^2 + 2^2} = \sqrt{9 + 4 + 4} = \boxed{\sqrt{17}} \approx 4,12.
 $$
 
 :::remarque Vérification
-Réponses attendues : $\overrightarrow{AB} = (3\,;\,-2\,;\,2)$ et $M\left(\frac{5}{2}\,;\,1\,;\,4\right)$ ; $\vec{u} = -2\vec{v}$ donc colinéaires ; $A$, $B$, $C$ non alignés ; $P$, $Q$, $R$, $S$ non coplanaires mais $P$, $Q$, $R$, $S'$ coplanaires ; base vérifiée et $\overline{AB} = \sqrt{17}$.
+Réponses attendues : $\overrightarrow{AB} = (3\,;\,-2\,;\,2)$ et $M\left(\frac{5}{2}\,;\,1\,;\,4\right)$ ; $\vec{u} = -2\vec{v}$ donc colinéaires ; $A$, $B$, $C$ non alignés ; $P$, $Q$, $R$, $S$ non coplanaires mais $P$, $Q$, $R$, $S'$ coplanaires ; base vérifiée et $AB = \sqrt{17}$.
 :::

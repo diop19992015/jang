@@ -46,3 +46,135 @@ Pourquoi dit-on que « la technique est un moyen, pas une fin » ?
 - [ ] Parce que la technique disparaîtra
 
 > Le vaccin et la bombe sortent de la même science : le **moyen** est neutre, les **fins** ne le sont pas. C’est la raison pour laquelle tout sujet technique doit se terminer par la question des **valeurs** — c’est le troisième objectif du chapitre.
+
+## Question
+
+Quelle formule de Descartes exprime l'espoir placé dans la science et la technique ?
+
+- [ ] « L'homme est un roseau pensant »
+- [x] « Nous rendre comme maîtres et possesseurs de la nature »
+- [ ] « Connais-toi toi-même »
+- [ ] « Tout est permis »
+
+> Elle se trouve dans la sixième partie du *Discours de la méthode*.
+
+## Question
+
+Quelle idée est associée à Francis Bacon ?
+
+- [ ] Le savoir est inutile
+- [x] Savoir, c'est pouvoir
+- [ ] La technique détruit l'homme
+- [ ] Il faut revenir à l'état de nature
+
+> On ne commande à la nature qu'en lui obéissant, c'est-à-dire en connaissant ses lois.
+
+## Question
+
+Qu'est-ce que la **technoscience** ?
+
+- [ ] Une science sans application
+- [x] L'union étroite de la recherche scientifique et de ses applications techniques
+- [ ] Une technique artisanale ancienne
+- [ ] Un refus de la science
+
+> Le numérique et les biotechnologies en sont des exemples.
+
+## Question
+
+Que signifie le « principe responsabilité » de Hans Jonas ?
+
+- [ ] Qu'il faut abandonner toute technique
+- [x] Qu'il faut agir de façon à préserver la possibilité d'une vie humaine authentique pour les générations futures
+- [ ] Que seul l'individu présent compte
+- [ ] Que la technique est toujours bonne
+
+> « Agis de façon que les effets de ton action soient compatibles avec la permanence d'une vie authentiquement humaine sur terre. »
+
+## Question
+
+Quel principe juridique s'inspire de l'éthique de la responsabilité face aux risques incertains ?
+
+- [ ] Le principe de plaisir
+- [x] Le principe de précaution
+- [ ] Le principe de concurrence
+- [ ] Le principe d'inertie
+
+> Il invite à prévenir un dommage grave même en l'absence de certitude scientifique.
+
+## Question
+
+Quel mythe grec illustre l'origine de la technique chez l'homme ?
+
+- [ ] Le mythe d'Œdipe
+- [x] Le mythe de Prométhée, qui vole le feu aux dieux
+- [ ] Le mythe de Narcisse
+- [ ] Le mythe d'Icare uniquement
+
+> Platon le raconte dans le *Protagoras*.
+
+## Question
+
+Selon Bergson, comment pourrait-on définir l'homme ?
+
+- [ ] *Homo ludens*
+- [x] *Homo faber*, l'homme qui fabrique
+- [ ] *Homo economicus*
+- [ ] *Homo politicus*
+
+> L'intelligence est d'abord la faculté de fabriquer des outils.
+
+## Question
+
+Que veut dire Rabelais par « science sans conscience n'est que ruine de l'âme » ?
+
+- [ ] Que la science est inutile
+- [x] Que le savoir doit être guidé par la morale
+- [ ] Que la conscience empêche la science
+- [ ] Que l'âme n'existe pas
+
+> La formule est tirée de *Pantagruel* (1532).
+
+## Question
+
+Quel exemple montre les dangers de la technique moderne ?
+
+- [ ] L'invention de l'imprimerie
+- [x] La bombe atomique ou la catastrophe de Tchernobyl
+- [ ] La roue
+- [ ] Le stylo
+
+> La puissance technique peut menacer l'humanité elle-même.
+
+## Question
+
+Quelle est la visée propre de la science ?
+
+- [ ] L'utile
+- [x] Le vrai
+- [ ] Le beau
+- [ ] Le profit
+
+> La technique vise l'utile et l'efficacité.
+
+## Question
+
+Pourquoi parle-t-on d'un « cercle fécond » entre science et technique ?
+
+- [ ] Parce qu'elles s'ignorent
+- [x] Parce que la technique pose des problèmes à la science, qui ouvre à son tour de nouvelles possibilités techniques
+- [ ] Parce que la science n'a besoin d'aucun instrument
+- [ ] Parce que la technique précède toujours la science
+
+> Le télescope a permis à Galilée d'observer les lunes de Jupiter.
+
+## Question
+
+Quel enjeu éthique soulève l'intelligence artificielle ?
+
+- [ ] Aucun
+- [x] La responsabilité des décisions, la vie privée et l'emploi
+- [ ] Le prix de l'électricité seulement
+- [ ] La disparition des mathématiques
+
+> La technique donne des moyens ; aux hommes de choisir les fins.

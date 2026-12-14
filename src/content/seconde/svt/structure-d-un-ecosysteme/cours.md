@@ -92,7 +92,7 @@ Herbes → zébu → lion → détritivores (vautours, termites). La disparition
 | Lumière | Couvert forestier | Stratification : strates herbacée, arbustive, arborée |
 | Eau | Saison sèche / pluies | Migration, estivation, végétation xérophile |
 | Température | Chaleur sahélienne | Métabolisme, répartition latérale |
-| Sol (édaphique) | Sable, argile, salinité | Espèces halophiles (tamarins) ou gophiles |
+| Sol (édaphique) | Sable, argile, salinité | Espèces halophiles (tamaris) ou psammophiles (sols sableux) |
 | Activité humaine | Défrichement, brûlis | Dégradation, espèces pionnières |
 :::
 

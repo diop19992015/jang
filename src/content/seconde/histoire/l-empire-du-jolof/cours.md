@@ -14,7 +14,7 @@ L’empire du Jolof est le **royaume classique du Sénégal** : il tombe presque
 ## Situer le Jolof
 
 :::definition L’empire du Jolof
-L’**empire du Jolof** est une **confédération de royaumes wolofs** fondée vers **1360** dans la région du fleuve Sénégal (actuelle région de Kanel), qui a réuni sous une même autorité les royaumes de **Waalo, Cayor, Baol, Sine-Saloum** et le **Fouta**, avant de se disloquer en **1549**.
+L’**empire du Jolof** est une **confédération de royaumes wolofs** fondée vers **1360** au cœur du pays wolof (le Jolof, actuelle région de Linguère), qui a réuni sous une même autorité les royaumes du **Waalo**, du **Cayor**, du **Baol**, du **Sine** et du **Saloum**, avant de se disloquer en **1549**.
 :::
 
 :::formule La fiche de repère
@@ -22,9 +22,9 @@ L’**empire du Jolof** est une **confédération de royaumes wolofs** fondée v
 | --- | --- |
 | Nom | **Jolof** : la région puis la capitale du souverain |
 | Fondation | vers **1360**, unification des royaumes wolofs par un chef unique |
-| Capitale | **Jolof** (vallée du fleuve Sénégal, région de Kanel) |
+| Capitale | résidence du Bourba au cœur du **Jolof** (actuelle région de Linguère) |
 | Chef suprême | le **Bourba Jolof** (« roi du Jolof ») |
-| Membres | Waalo, Cayor, Baol, Sine-Saloum, Fouta |
+| Membres | Waalo, Cayor, Baol, Sine, Saloum |
 | Fin | **1549** : bataille de **Danki**, séparation des royaumes |
 :::
 
@@ -38,7 +38,7 @@ Une tradition rapporte que le fondateur aurait vaincu un chef local du nom de **
 | Niveau | Titre | Rôle |
 | --- | --- | --- |
 | Souverain suprême | **Bourba Jolof** | chef des royaumes, organise l’armée et la diplomatie |
-| Rois membres | **Damel** (Cayor), **Brak** (Waalo), **Teigne** (Baol), **Salpe** (Sine-Saloum), **Almamy** (Fouta) | gouvernent leurs royaumes, versent un tribut |
+| Rois membres | **Damel** (Cayor), **Brak** (Waalo), **Teigne** (Baol), **Bour Sine** (Sine), **Bour Saloum** (Saloum) | gouvernent leurs royaumes, versent un tribut |
 | Nobles | chefs de provinces et de clans | guerriers, électeurs du souverain |
 | Castes | griots, forgerons | mémoire et métiers spécialisés |
 | Majorité | paysans, éleveurs | mil, sorgho, élevage |
@@ -66,7 +66,7 @@ Le souverain n’est pas toujours héréditaire : il peut être **élu** par les
 | --- | --- |
 | **Agriculture** | mil, sorgho, riz dans les vallées (riziculture du **Waalo**) |
 | **Élevage** | bovins : richesse et statut social des familles |
-| **Commerce** | transsaharien par le fleuve Sénégal : or, sel, tissus, esclaves |
+| **Commerce** | avec le fleuve Sénégal et les routes du Sahara : or, sel, tissus, chevaux, esclaves |
 | **Artisanat** | poterie, tissage, travail du fer (castes de forgerons) |
 :::
 
@@ -105,7 +105,7 @@ Après 1549, les royaumes wolofs affrontés les uns aux autres ne peuvent plus s
 :::
 
 :::methode Rédiger « Décrivez l’empire du Jolof »
-1. **Situer** : vers 1360, vallée du fleuve Sénégal, royaumes wolofs.
+1. **Situer** : vers 1360, nord et centre du Sénégal actuel, royaumes wolofs et sérères.
 2. **Décrire** : confédération, Bourba Jolof, titres des royaumes (Damel, Brak, Teigne).
 3. **Économie** : agriculture, élevage, commerce du fleuve.
 4. **Chute** : autonomie des royaumes → **Danki (1549)**.
@@ -118,7 +118,7 @@ Après 1549, les royaumes wolofs affrontés les uns aux autres ne peuvent plus s
 | Critère | Mali / Songhaï | **Jolof** |
 | --- | --- | --- |
 | Type | empire **centralisé** | **confédération** wolof |
-| Territoire | Sahel et fleuve Niger | vallée du fleuve **Sénégal** |
+| Territoire | Sahel et fleuve Niger | nord et centre du **Sénégal** actuel |
 | Roi | Mansa / Askia | **Bourba Jolof** (élu) |
 | Ressources | or, sel du transsaharien | champs, bœufs, commerce du fleuve |
 | Chute | Tondibi (1591) | **Danki (1549)** |
@@ -148,8 +148,8 @@ Le programme oppose volontairement modèles : **empires centralisés** (Mali, So
 
 ## Ce qu’il faut retenir
 
-- Le **Jolof** : confédération de royaumes wolofs fondée vers **1360**, capitale Jolof, sur le fleuve Sénégal.
-- Chef suprême : le **Bourba Jolof** ; membres : **Waalo** (Brak), **Cayor** (Damel), **Baol** (Teigne), **Sine-Saloum** (Salpe), **Fouta** (Almamy).
+- Le **Jolof** : confédération de royaumes wolofs fondée vers **1360**, centrée sur le Jolof (région de Linguère).
+- Chef suprême : le **Bourba Jolof** ; membres : **Waalo** (Brak), **Cayor** (Damel), **Baol** (Teigne), **Sine** et **Saloum** (Bour).
 - Organisation **confédérale** : autonomie des royaumes, tribut et armée commune — comparaison avec la féodalité.
 - Économie : mil, sorgho, **riziculture du Waalo**, élevage, commerce du fleuve (or, sel, tissus).
 - Chute : luttes de succession et révoltes → **bataille de Danki (1549)** : chaque royaume redevient indépendant.

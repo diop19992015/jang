@@ -18,7 +18,7 @@ indices:
 | Soudanienne | ? | ? | ? |
 | Guinéenne | ? | ? | ? |
 
-2. Classez les espaces suivants par densité décroissante : nord-est (Matam), péninsule du Cap-Vert, Niayes, centre-est (Niayolo).
+2. Classez les espaces suivants par densité décroissante : nord-est (Matam), péninsule du Cap-Vert, Niayes, Ferlo (centre-nord).
 
 3. Expliquez en trois phrases pourquoi Dakar est si dense.
 
@@ -32,11 +32,11 @@ indices:
 | --- | --- | --- | --- |
 | Sahélienne | nord (Matam, Kanel) | 100 à 400 mm | élevage extensif, mil, niébé |
 | Soudanienne | centre (Kaolack, Diourbel, Tambacounda) | 400 à 800 mm | arachide, mil, sorgho |
-| Guinéenne | sud-est (Kédougou) et Casamance | 800 à 1 500 mm | riz, cacao, café, agrumes |
+| Guinéenne | sud-est (Kédougou) et Casamance | 800 à 1 500 mm | riz, agrumes, mangues, anacarde |
 
 **2. Classement par densité décroissante.**
 
-**Péninsule du Cap-Vert (Dakar) → Niayes → nord-est (Matam) → centre-est (Niayolo).**
+**Péninsule du Cap-Vert (Dakar) → Niayes → nord-est (Matam) → Ferlo (centre-nord).**
 
 La péninsule dépasse 1 000 habitants au km² grâce à la capitale et au port ; les Niayes sont denses grâce au maraîchage irrigué ; le nord-est semi-aride et le centre-est steppique sont très faiblement peuplés.
 

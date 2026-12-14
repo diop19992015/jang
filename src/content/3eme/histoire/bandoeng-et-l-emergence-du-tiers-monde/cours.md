@@ -126,7 +126,7 @@ Le Tiers-monde n’est pas un bloc uni : ses pays ont des régimes, des langues 
 
 Le Sénégal, bien que jeune État, joue un rôle actif :
 
-1. **Avant l’indépendance** : des Sénégalais sont au cœur des idées nouvelles — Senghor assiste à **Bandoeng en 1955** et en tire une conviction : les peuples d’Afrique et d’Asie doivent parler d’une seule voix.
+1. **Avant l’indépendance** : des Sénégalais sont au cœur des idées nouvelles — Senghor salue **Bandoeng (1955)** comme une « levée d’écrou » et en tire une conviction : les peuples d’Afrique et d’Asie doivent parler d’une seule voix.
 2. **Le choix de l’unité** : pour ne pas rester un petit État isolé, Senghor mise sur les regroupements — la **Fédération du Mali** (1959-1960), puis le panafricanisme.
 3. **Après l’indépendance (1960)** : le Sénégal entre à l’**ONU** le 28 septembre 1960 et y soutient la fin de la colonisation ; il participe à la création de l’**OUA (1963)**, qui affirme le soutien aux peuples encore colonisés.
 4. **Dans l’esprit de Bandoeng** : le Sénégal défend le **non-alignement** et la solution pacifique des conflits, à l’image de l’Inde de Nehru et de l’Égypte de Nasser.
@@ -149,4 +149,4 @@ Le Sénégal, bien que jeune État, joue un rôle actif :
 - **Bandoeng, 18-24 avril 1955** : 29 pays d’Asie et d’Afrique, Sukarno hôte, Nehru, Nasser, Zhou Enlai ; communiqué du 24 avril condamnant le colonialisme et l’apartheid.
 - La conférence lance le **non-alignement** : Brioni (1956), puis mouvement des non-alignés (**Belgrade, 1961**).
 - Les indépendances s’enchaînent : **1960, année de l’Afrique** (dix-sept pays), OUA en 1963.
-- Le **Sénégal** participe à ce mouvement : Senghor à Bandoeng (1955), adhésion à l’ONU (1960) et à l’OUA (1963), soutien à la décolonisation et au non-alignement.
+- Le **Sénégal** participe à ce mouvement : Senghor salue Bandoeng (1955), adhésion à l’ONU (1960) et à l’OUA (1963), soutien à la décolonisation et au non-alignement.

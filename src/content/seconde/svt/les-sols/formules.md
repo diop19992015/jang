@@ -18,16 +18,16 @@ Altération (climat, eau, racines) + apport de matière organique (déchets anim
 :::formule Carte des sols
 | Sol | Région | Couleur/texture | Culture adaptée |
 | --- | --- | --- | --- |
-| Latérite (ferralitique) | Casamance, Falemme (sud) | rouge, acide | cacao, riz, forêt |
+| Latérite (ferralitique) | Casamance, Falemme (sud) | rouge, acide | palmier à huile, arbres fruitiers, riz, forêt |
 | Sableux | sahel (Matam, Podor) | clair, léger | mil, sorgho, arachide |
 | Argileux | vallées, bas-fonds | lourd, rétient l’eau | riz de pluie |
 | Hydromorphe | delta, Niayes | humide, limoneux | riz irrigué, maraîchage |
-| Salin | littoral | sels en surface | riz tolérant, palmier dattier |
+| Salin | littoral | sels en surface | riz tolérant au sel ; tannes nues |
 :::
 
 :::remarque Observation
 - Rouge → fer (latérite) ; clair → sable ; noir → matière organique ; croûte blanche → sels.
-- Végétation halophile (tamarins) → sol salin ; graminées basses → sahel.
+- Végétation halophile (tamaris) → sol salin ; graminées basses → sahel.
 :::
 
 ## Fertilité

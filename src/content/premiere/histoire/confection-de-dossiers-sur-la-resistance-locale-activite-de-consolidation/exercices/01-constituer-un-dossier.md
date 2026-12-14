@@ -10,7 +10,7 @@ indices:
 
 ## Énoncé
 
-**Partie A.** Rédigez la notice complète d’un dossier sur « La résistance de la Casamance en 1903 (Aline Sitoé Diata) ».
+**Partie A.** Rédigez la notice complète d’un dossier sur « Aline Sitoé Diatta et la résistance de la Casamance (1942-1943) ».
 
 **Partie B.** Choisissez et citez correctement quatre documents de ce dossier (un texte, une carte, une photo, un témoignage).
 
@@ -22,24 +22,26 @@ indices:
 
 **Partie A. Notice.**
 
-- **Titre** : « Aline Sitoé Diata et la résistance de la Casamance en 1903 ».
+- **Titre** : « Aline Sitoé Diatta et la résistance de la Casamance (1942-1943) ».
 - **Auteur** : élève de Première, série L.
-- **Date** : 2024.
-- **Problématique** : « Comment une femme d’autorité a-t-elle organisé la résistance à la pénétration française en Casamance, et quelle place tient-elle dans la mémoire sénégalaise ? »
-- **Documents** : 4 (un texte administratif, une carte, une photographie, un témoignage).
-- **Bibliographie** : ouvrages d’histoire du Sénégal, archives coloniales, manuels de Première.
+- **Date** : année scolaire en cours.
+- **Problématique** : « Comment une jeune prêtresse a-t-elle organisé, sans armes, le refus des réquisitions coloniales en Casamance, et quelle place tient-elle dans la mémoire sénégalaise ? »
+- **Documents** : 4 (un texte d’historien, une carte, une photographie, un témoignage).
+- **Bibliographie** : ouvrages d’histoire du Sénégal, manuels de Première, articles de presse sur les commémorations.
 
 **Partie B. Citations.**
 
-1. Texte : « Rapport sur l’insurrection du Cercle de Casamance », administrateur colonial, 1903, Archives nationales d’Outre-Mer.
-2. Carte : « La Casamance et le Cercle de Ziguinchor », échelle 1/500 000, service cartographique de l’AOF, 1905.
-3. Photo : photographie du poste de Ziguinchor, vers 1903, collection du Musée historique de Dakar.
-4. Témoignage : récit recueilli auprès de descendants, publié dans un ouvrage d’histoire sénégalais contemporain.
+Chaque document porte **titre, auteur, date, origine** ; on complète avec les références exactes des documents réellement trouvés :
+
+1. Texte : extrait d’un ouvrage d’historien sur la Casamance pendant la Seconde Guerre mondiale — auteur, titre, éditeur, année, page.
+2. Carte : « La Basse-Casamance : Kabrousse, Oussouye, Ziguinchor » — atlas ou auteur, échelle, date.
+3. Photo : le stade de Ziguinchor qui porte le nom d’Aline Sitoé Diatta — photographe, date de la prise de vue.
+4. Témoignage : récit recueilli auprès d’anciens de Kabrousse — nom du témoin, date et lieu de l’entretien.
 
 **Partie C. Plan.**
 
-- **I. Présenter** : qui est Aline Sitoé Diata, épouse de Tiémoko, dans la Casamance du début du XXe siècle ; où (Ziguinchor, Cercle de Casamance) et quand (1903). Idée-directrice : une figure d’autorité locale face à l’administration coloniale.
-- **II. Expliquer** : les causes de la résistance — refus de se soumettre au Cercle, réquisitions, traités imposés, menace sur les terres et les coutumes. Idée-directrice : la pénétration française heurte l’ordre politique et foncier de la Casamance.
-- **III. Analyser** : le déroulement (prise des armes, plusieurs mois de résistance, capture), l’issue et la portée : figure de la résistance armée et de la mémoire des femmes africaines. Idée-directrice : une résistance vaincue qui devient symbole.
+- **I. Présenter** : qui est Aline Sitoé Diatta — née vers 1920 à Kabrousse, partie travailler à Ziguinchor puis à Dakar, devenue prêtresse à son retour en Casamance ; où (Basse-Casamance, pays diola) et quand (1942-1943, en pleine Seconde Guerre mondiale). Idée-directrice : une jeune femme qui tire son autorité de la religion traditionnelle.
+- **II. Expliquer** : les causes — réquisitions de riz et de bétail pour l’effort de guerre, culture imposée de l’arachide au détriment du riz, enrôlement forcé. Idée-directrice : la guerre alourdit les exigences coloniales et menace la subsistance des paysans.
+- **III. Analyser** : le déroulement (appel à la désobéissance, refus des réquisitions), la répression (arrestation le 8 mai 1943, déportation à Tombouctou, mort en 1944) et la portée : une figure nationale de la résistance et de la mémoire des femmes africaines. Idée-directrice : une résistance non violente brisée qui devient symbole.
 
 **Partie D.** Un dossier sans source ne peut pas être vérifié : l’histoire exige que chaque document soit **attribuable** — titre, auteur, date, origine — afin que le lecteur puisse en mesurer la **fiabilité** et le **point de vue**. Sans citation, on ne distingue pas un document d’époque d’un texte moderne, ni un rapport de propagande d’un témoignage : l’analyse devient impossible. Enfin, reprendre un texte sans le citer relève du **plagiat**, éliminatoire dans un devoir : la source est le fondement même de la méthode historique.

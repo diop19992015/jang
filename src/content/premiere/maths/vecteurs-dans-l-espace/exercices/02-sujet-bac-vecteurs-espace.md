@@ -17,7 +17,7 @@ On donne les points $A(1\,;\,2\,;\,3)$, $B(3\,;\,4\,;\,5)$, $C(5\,;\,6\,;\,7)$ e
 
 1. Calculer $\overrightarrow{AB}$ et $\overrightarrow{AC}$, puis montrer que les points $A$, $B$, $C$ sont alignés. (2 pts)
 
-2. Calculer le vecteur $\overrightarrow{NP}$, le milieu $M$ du segment $[NP]$ et la longueur $\overline{NP}$. (1,5 pts)
+2. Calculer le vecteur $\overrightarrow{NP}$, le milieu $M$ du segment $[NP]$ et la longueur $NP$. (1,5 pts)
 
 3. Déterminer si les points $O(0\,;\,0\,;\,0)$, $Q(1\,;\,0\,;\,0)$, $R(0\,;\,1\,;\,0)$ et $S(1\,;\,1\,;\,1)$ sont coplanaires. (1,5 pts)
 
@@ -27,7 +27,7 @@ On donne les points $A(1\,;\,2\,;\,3)$, $B(3\,;\,4\,;\,5)$, $C(5\,;\,6\,;\,7)$ e
    - Montrer que $(\vec{u}\,;\,\vec{v}\,;\,\vec{w})$ est une base de l'espace.
    - Déterminer les coordonnées du point $M$ tel que $\overrightarrow{OM} = 2\vec{u} - 6\vec{v} + 5\vec{w}$. (2,5 pts)
 
-5. Dans un repère orthonormé, calculer la longueur $\overline{AB}$ avec $A(2\,;\,-1\,;\,1)$ et $B(4\,;\,3\,;\,-1)$. (2,5 pts)
+5. Dans un repère orthonormé, calculer la longueur $AB$ avec $A(2\,;\,-1\,;\,1)$ et $B(4\,;\,3\,;\,-1)$. (2,5 pts)
 
 ## Solution
 
@@ -52,7 +52,7 @@ M\left(\frac{2 + 4}{2}\,;\,\frac{-1 + 3}{2}\,;\,\frac{4 + 0}{2}\right) = \boxed{
 $$
 
 $$
-\overline{NP} = \sqrt{2^2 + 4^2 + (-4)^2} = \sqrt{4 + 16 + 16} = \sqrt{36} = \boxed{6}
+NP = \sqrt{2^2 + 4^2 + (-4)^2} = \sqrt{4 + 16 + 16} = \sqrt{36} = \boxed{6}
 $$
 
 (0,5 pt chaque : vecteur, milieu, longueur.)
@@ -87,7 +87,7 @@ Donc $M$ a pour coordonnées $\boxed{(1\,;\,-1\,;\,5)}$ dans ce repère (1,25 pt
 
 *Vérification.* La décomposition étant unique (base), les coefficients $2$, $-6$, $5$ **sont** les coordonnées de $M$ : aucune résolution de système n'était nécessaire, il suffisait de développer.
 
-**5. Longueur $\overline{AB}$ (2,5 pts).**
+**5. Longueur $AB$ (2,5 pts).**
 
 $$
 \overrightarrow{AB} = (4 - 2\,;\,3 - (-1)\,;\,-1 - 1) = (2\,;\,4\,;\,-2).
@@ -96,7 +96,7 @@ $$
 Le repère étant **orthonormé**, on applique le théorème de Pythagore sur les coordonnées (1,5 pt) :
 
 $$
-\overline{AB} = \sqrt{2^2 + 4^2 + (-2)^2} = \sqrt{4 + 16 + 4} = \sqrt{24} = \boxed{2\sqrt{6}} \approx 4,90 \ (1 \text{ pt}).
+AB = \sqrt{2^2 + 4^2 + (-2)^2} = \sqrt{4 + 16 + 4} = \sqrt{24} = \boxed{2\sqrt{6}} \approx 4,90 \ (1 \text{ pt}).
 $$
 
 :::erreur Les erreurs qui coûtent des points

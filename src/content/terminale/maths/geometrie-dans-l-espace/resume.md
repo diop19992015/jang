@@ -57,7 +57,7 @@ $$
 | Rotation | axe + angle (main droite) | isométrie directe |
 | Homothétie | $\vec{OM'} = k\vec{OM}$ | similitude ($\times \vert k\vert$) |
 
-Deux symétries de plans parallèles = translation ; de plans sécents = rotation.
+Deux symétries de plans parallèles = translation ; de plans sécants = rotation.
 :::
 
 ## Méthode express

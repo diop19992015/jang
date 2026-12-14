@@ -46,3 +46,135 @@ demo: false
 - [x] *Have / lost*
 
 > La réponse ***No, I haven’t*** impose l’auxiliaire ***have*** : la question doit se former avec *have* → ***Have you lost…?*** (present perfect). Le tag ou la réponse courte indique toujours l’auxiliaire attendu — ici *have*, pas *do, did* ou *be*.
+
+## Question
+
+« She speaks Wolof, ……… ? »
+
+- [ ] isn't she
+- [x] doesn't she
+- [ ] don't she
+- [ ] does she
+
+> Présent simple affirmatif → tag avec *doesn't*.
+
+## Question
+
+« They didn't come, ……… ? »
+
+- [ ] didn't they
+- [x] did they
+- [ ] do they
+- [ ] weren't they
+
+> Phrase négative → tag positif.
+
+## Question
+
+« You can swim, ……… ? »
+
+- [ ] don't you
+- [x] can't you
+- [ ] can you
+- [ ] aren't you
+
+> On reprend le modal de la phrase.
+
+## Question
+
+« He will help us, ……… ? »
+
+- [ ] doesn't he
+- [x] won't he
+- [ ] will he
+- [ ] isn't he
+
+> *Will* → tag *won't*.
+
+## Question
+
+« There is a problem, ……… ? »
+
+- [ ] isn't it
+- [x] isn't there
+- [ ] is there
+- [ ] hasn't it
+
+> *There* est repris dans le tag.
+
+## Question
+
+« Nobody called, ……… ? »
+
+- [ ] didn't they
+- [x] did they
+- [ ] didn't he
+- [ ] did nobody
+
+> *Nobody* est négatif : tag positif, avec *they*.
+
+## Question
+
+« Close the door, ……… ? » (demande polie)
+
+- [ ] don't you
+- [x] will you
+- [ ] do you
+- [ ] shall we
+
+> Après un impératif, on emploie *will you?* ou *would you?*
+
+## Question
+
+« She never eats meat, ……… ? »
+
+- [ ] doesn't she
+- [x] does she
+- [ ] isn't she
+- [ ] never she
+
+> *Never* rend la phrase négative : tag positif.
+
+## Question
+
+« I'm hungry. » — « ……… . » (moi aussi)
+
+- [ ] So I am
+- [x] So am I
+- [ ] Neither am I
+- [ ] Too am I
+
+> *So* + auxiliaire + sujet exprime l'accord positif.
+
+## Question
+
+« I don't like fish. » — « ……… . » (moi non plus)
+
+- [ ] So do I
+- [x] Neither do I
+- [ ] Neither I do
+- [ ] I don't neither
+
+> *Neither* + auxiliaire + sujet exprime l'accord négatif.
+
+## Question
+
+« You haven't seen my keys, have you? » — « No, ……… . »
+
+- [ ] I have
+- [x] I haven't
+- [ ] I didn't
+- [ ] I don't
+
+> La réponse courte reprend l'auxiliaire de la question.
+
+## Question
+
+Que signifie une intonation descendante sur un question tag ?
+
+- [ ] Que l'on pose une vraie question
+- [x] Que l'on attend une confirmation de ce que l'on pense déjà
+- [ ] Que l'on est en colère
+- [ ] Que la phrase est négative
+
+> L'intonation montante indique au contraire une vraie question.

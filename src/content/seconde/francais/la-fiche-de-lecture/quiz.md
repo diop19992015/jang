@@ -46,3 +46,135 @@ Comment caractériser correctement un personnage ?
 - [ ] Donner votre avis sur son comportement
 
 > La caractérisation obéit à la règle **trait + preuve** : *généreux* → « il donne son pain à l’enfant ». On utilise les **cinq angles** (identité, apparence, psychologie, paroles, actions) et l’on relie le personnage à son **rôle** dans l’extrait. Les adjectifs seuls ne sont pas notés.
+
+## Question
+
+Quel ton doit avoir le résumé d'une fiche de lecture ?
+
+- [ ] Un ton passionné et critique
+- [x] Un ton neutre et objectif, sans jugement personnel
+- [ ] Un ton humoristique
+- [ ] Le ton du personnage principal
+
+> Le résumé rapporte l'histoire ; l'intérêt de l'œuvre fait l'objet d'une autre rubrique.
+
+## Question
+
+À quel temps rédige-t-on en général le résumé d'une œuvre ?
+
+- [ ] Au passé simple
+- [x] Au présent
+- [ ] Au futur
+- [ ] Au conditionnel
+
+> Le présent rend le résumé clair et vivant.
+
+## Question
+
+À quel mouvement littéraire appartient Victor Hugo ?
+
+- [ ] Le classicisme
+- [x] Le romantisme
+- [ ] Le surréalisme
+- [ ] La négritude
+
+> Il en est la grande figure en France au XIXᵉ siècle.
+
+## Question
+
+Qui est le personnage principal des *Misérables* ?
+
+- [ ] Quasimodo
+- [x] Jean Valjean, ancien forçat
+- [ ] Julien Sorel
+- [ ] Candide
+
+> Condamné pour le vol d'un pain, il se rachète par la bonté.
+
+## Question
+
+Quel est l'ordre du schéma narratif ?
+
+- [ ] Dénouement, péripéties, situation initiale
+- [x] Situation initiale, élément perturbateur, péripéties, dénouement, situation finale
+- [ ] Élément perturbateur, situation finale, péripéties
+- [ ] Péripéties, situation initiale, dénouement
+
+> Il aide à résumer clairement une histoire.
+
+## Question
+
+Quelle différence y a-t-il entre l'auteur et le narrateur ?
+
+- [ ] Aucune, c'est toujours la même personne.
+- [x] L'auteur est la personne réelle qui écrit ; le narrateur est la voix qui raconte dans le texte.
+- [ ] Le narrateur est toujours le héros.
+- [ ] L'auteur est un personnage du livre.
+
+> Même dans un récit à la première personne, le narrateur n'est pas forcément l'auteur.
+
+## Question
+
+Qu'est-ce qu'un point de vue omniscient ?
+
+- [ ] Le narrateur ne sait rien des personnages.
+- [x] Le narrateur sait tout : les pensées, le passé et l'avenir des personnages.
+- [ ] Le récit est raconté par un seul personnage.
+- [ ] Le narrateur ne décrit que ce qu'on voit.
+
+> On le trouve souvent dans les grands romans du XIXᵉ siècle.
+
+## Question
+
+Que présente la rubrique « intérêt stylistique » d'une fiche de lecture ?
+
+- [ ] Le prix du livre
+- [x] Un procédé d'écriture remarquable de l'œuvre, justifié par un exemple
+- [ ] La biographie de l'éditeur
+- [ ] Un avis du type « c'est intéressant »
+
+> On justifie toujours l'intérêt par une preuve tirée du texte.
+
+## Question
+
+Quelle est la forme d'*Une si longue lettre* de Mariama Bâ (1979) ?
+
+- [ ] Une pièce de théâtre
+- [x] Un roman épistolaire, écrit sous forme de lettre
+- [ ] Un recueil de poèmes
+- [ ] Un essai philosophique
+
+> Ramatoulaye y écrit à son amie Aïssatou.
+
+## Question
+
+Qui a écrit *L'Aventure ambiguë* (1961) ?
+
+- [ ] Ousmane Sembène
+- [x] Cheikh Hamidou Kane
+- [ ] Léopold Sédar Senghor
+- [ ] Birago Diop
+
+> Le roman raconte le déchirement de Samba Diallo entre deux cultures.
+
+## Question
+
+Que précise la rubrique « situation de l'extrait » ?
+
+- [ ] Le prix du livre
+- [x] La place de l'extrait dans l'œuvre : ce qui précède et ce qui suit
+- [ ] L'adresse de l'auteur
+- [ ] Le nombre de pages du livre
+
+> Elle aide à comprendre l'extrait dans son contexte.
+
+## Question
+
+Qu'appelle-t-on le cadre spatio-temporel d'un récit ?
+
+- [ ] Le nombre de personnages
+- [x] Les lieux et l'époque où se déroule l'histoire
+- [ ] Le style de l'auteur
+- [ ] Le titre des chapitres
+
+> Il se relève dans la rubrique de présentation de l'œuvre.

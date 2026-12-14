@@ -25,7 +25,7 @@ Le Soleil est une source **étendue**, mais si loin qu’il est assimilé à un 
 :::formule Zones d’ombre
 | Zone | Rayons reçus | Luminosité | Dépasse en taille l’objet ? |
 | --- | --- | --- | --- |
-| **Ombre propre** | **aucun** | totale (noir) | selon la source |
+| **Ombre portée** | **aucun** | totale (noir) | selon la source |
 | **Pénombre** | **une partie** | atténuée | oui, autour de l’ombre |
 :::
 
@@ -33,11 +33,11 @@ Le Soleil est une source **étendue**, mais si loin qu’il est assimilé à un 
 1. Échelle : $1\ \mathrm{cm} \leftrightarrow 1\ \mathrm{m}$ (ou autre, à préciser).
 2. Distances converties en $\mathrm{cm}$ et portées au crayon.
 3. Rayons **limites** : par le bord supérieur et le bord inférieur de l’objet, **en droite**.
-4. Limites d’ombre propre : intersection des rayons passant par les bords de la **source**.
+4. Limites d’ombre portée : intersection des rayons passant par les bords de la **source**.
 :::
 
 :::remarque Cas particuliers
-- Source **ponctuelle** : pas de pénombre, ombre propre nette.
+- Source **ponctuelle** : pas de pénombre, ombre portée nette.
 - Obstacle **point** : les rayons passant de part et d’autre dessinent un cône d’ombre.
 - Source en face d’un **écran proche** : l’ombre se rétrécit (l’écran est proche de l’objet) ou s’agrandit (écran loin).
 :::
@@ -70,7 +70,7 @@ $$
 | --- | --- | --- |
 | Alignement | Soleil → **Terre** → Lune | Soleil → **Lune** → Terre |
 | Ombre projetée | de la Terre **sur la Lune** | de la Lune **sur la Terre** |
-| Zone visible | là où la **nuit** tombe | dans l’**ombre propre** de la Lune |
+| Zone visible | là où la **nuit** tombe | dans l’**ombre portée** de la Lune |
 | Fréquence | 1 à 3 par an (partielle/totale) | 2 à 5 par an (rare : totale locale) |
 :::
 
@@ -79,7 +79,7 @@ Le plan de l’orbite lunaire est **incliné** ($5°$) sur le plan de l’orbite
 :::
 
 :::remarque Éclipse partielle et pénombre
-Dans une éclipse de Soleil, les observateurs situés dans l’**ombre propre** de la Lune voient une éclipse **totale** (ou annulaire) ; ceux en **pénombre** ne voient qu’une éclipse **partielle** : un croissant de Soleil reste visible.
+Dans une éclipse de Soleil, les observateurs situés dans l’**ombre portée** de la Lune voient une éclipse **totale** (ou annulaire) ; ceux en **pénombre** ne voient qu’une éclipse **partielle** : un croissant de Soleil reste visible.
 :::
 
 ## Conversions et échelles

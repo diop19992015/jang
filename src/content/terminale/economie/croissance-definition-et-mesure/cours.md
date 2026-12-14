@@ -169,7 +169,7 @@ Le revenu moyen progresse donc moins vite que la production totale : c'est le d�
 :::
 
 :::remarque Lecture du tableau
-- La zone **UEMOA** (15 pays de l'Afrique de l'Ouest utilisant le franc CFA) croit de façon plus **stable** que le Sénégal, qui est davantage exposé aux chocs (agriculture pluviale, tourisme, pétrole).
+- La zone **UEMOA** (8 pays de l'Afrique de l'Ouest utilisant le franc CFA) croit de façon plus **stable** que le Sénégal, qui est davantage exposé aux chocs (agriculture pluviale, tourisme, pétrole).
 - En 2020, **tous les pays** ont décroché : la crise du Covid-19 est un choc **mondial**.
 - Depuis, le Sénégal fait partie des économies **les plus dynamiques** d'Afrique grâce aux investissements pétroliers, aux infrastructures et à une demande intérieure portée par la jeunesse.
 :::

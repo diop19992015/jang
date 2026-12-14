@@ -23,7 +23,7 @@ On entend par **parenté** les ressemblances d’origine, de culture ou de conta
 | Type de preuve | Argument | Exemple |
 | --- | --- | --- |
 | **Géographique** | l’Égypte est en **Afrique** | vallée du Nil, désert qui la relie au Sahel |
-| **Culturelle** | symboles, cultes, techniques communs | falciforme, uraeus, culte des ancêtres |
+| **Culturelle** | symboles, cultes, techniques communs | royauté sacrée, totémisme, culte des ancêtres |
 | **Historique** | échanges documentés avec le sud | **Nubie** : or, ivoire, soldats, royaumes voisins |
 :::
 
@@ -65,7 +65,7 @@ Après la chute de l’Égypte pharaonique, le royaume de **Koush** (Napata, pui
 :::formule Symboles et pratiques partagés
 | Domaine | En Égypte | Ailleurs en Afrique |
 | --- | --- | --- |
-| Symbole royal | l’**uraeus** (cobra), le **faucon** | falciforme sérère, culte du faucon chez les Peuls |
+| Symbole royal | l’**uraeus** (cobra), le **faucon** | royauté sacrée des souverains sénégambiens (Buur, Brak, Damel), garants de la prospérité |
 | Culte des **ancêtres** | momies, au-delà | vénération des ancêtres au Sénégal et en Afrique de l’Ouest |
 | Musique | harpe, tambour | harpe des Griots, tambours du Sénégal |
 | Agriculture | blé, lin | mil, sorgho (foyers sahéliens) |

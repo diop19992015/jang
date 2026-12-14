@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useMemo, useState } from "react";
-import { ArrowRight, BookOpen, Clock, ListChecks, Search, Sigma } from "lucide-react";
+import { ArrowRight, BookOpen, Clock, Search, Sigma } from "lucide-react";
 
 import { useContent } from "@/components/providers/content-provider";
 import { ChargementContenu } from "@/components/ui/chargement-contenu";
@@ -111,13 +111,10 @@ export function CoursesView() {
               return (
                 <section key={id} className={matiereAccent(id)}>
                   <div className="mb-2.5 flex items-center gap-2">
-                    <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-[var(--accent-soft)] text-[0.8rem] text-[var(--accent)]">
+                    <span className="flex h-7 w-7 items-center justify-center rounded-xl border border-[var(--border-accent)] bg-[var(--accent-soft)] text-[0.8rem] text-[var(--accent)]">
                       {meta.symbol}
                     </span>
-                    <h2 className="font-display text-[1.02rem] font-semibold text-ink">{meta.label}</h2>
-                    <span className="text-[0.68rem] text-ink-muted">
-                      {entries.length} {fr.commun.chapitres}
-                    </span>
+                    <h2 className="font-display text-[1.02rem] font-bold text-ink">{meta.label}</h2>
                   </div>
 
                   <ul className="grid gap-2.5 sm:grid-cols-2">
@@ -125,7 +122,7 @@ export function CoursesView() {
                       <li key={chapitre.id}>
                         <Link
                           href={`${chapitreHref(chapitre)}?onglet=cours`}
-                          className="glass glass-hover group flex h-full flex-col p-4"
+                          className="glass glass-hover fiche-matiere group flex h-full flex-col p-4"
                         >
                           <div className="flex items-start justify-between gap-2">
                             <h3 className="font-display text-[0.96rem] font-semibold leading-snug text-ink">
@@ -146,10 +143,6 @@ export function CoursesView() {
                             <span className="inline-flex items-center gap-1">
                               <Clock size={10} aria-hidden="true" />
                               {fr.cours.tempsLecture.replace("{n}", String(chapitre.duree))}
-                            </span>
-                            <span className="inline-flex items-center gap-1">
-                              <ListChecks size={10} aria-hidden="true" />
-                              {chapitre.exerciceCount}
                             </span>
                             {chapitre.hasFormules && (
                               <span className="inline-flex items-center gap-1">

@@ -67,7 +67,7 @@
 - **ONU** : membre permanent du Conseil de sécurité (veto).
 - **OMC** : membre depuis 2001.
 - **BRICS** : moteur (avec l’Inde, le Brésil…).
-- **Belt and Road** : 60+ pays, investissements en Afrique (port, chemin de fer au Sénégal).
+- **Belt and Road** : 60+ pays, investissements en Afrique (autoroute, parc industriel, équipements culturels au Sénégal).
 - **Banque asiatique d’investissement dans les infrastructures (AIIB)** : alternative au FMI.
 :::
 
@@ -76,9 +76,9 @@
 :::formule Projets chinois au Sénégal
 | Projet | Intérêt | Risque |
 | --- | --- | --- |
-| Port en eau profonde de Nianing | désengorger Dakar, transbordement | dette, concurrence locale |
-| Chemin de fer Dakar-Bamako | desserte de l’hinterland | sous-traitance chinoise |
-| Autoroutes et stade | modernisation, image | coût de la dette |
+| Autoroute Ila Touba | relier Dakar à Touba, désenclaver le centre | dette, péage |
+| Parc industriel de Diamniadio | emplois, industrialisation | sous-traitance chinoise |
+| Musée des civilisations noires, Grand Théâtre | rayonnement culturel, image | coût d’entretien |
 | Zones industrielles | emplois, industrialisation | salaires bas, concurrence |
 :::
 

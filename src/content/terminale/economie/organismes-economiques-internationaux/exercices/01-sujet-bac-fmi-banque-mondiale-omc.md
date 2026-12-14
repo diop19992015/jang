@@ -30,4 +30,4 @@ Mamadou, élève de Terminale L2 à Thiès, rédige une fiche comparée des troi
 
 **3.** L'**OMC** est créée en **1995** et succède au **GATT** (accord général sur les tarifs douaniers et le commerce depuis 1947). Ses fonctions : **négocier** la réduction des droits de douane, quotas et subventions ; **régler les différends** entre membres (ex. litige sur un dumping) ; assurer la **transparence** des règles commerciales ; **aider** les pays en développement dans les négociations.
 
-**4.** L'**UEMOA** : union monétaire de 8 pays d'Afrique de l'Ouest (franc CFA émis par la BCEAO, tarif extérieur commun, libre circulation). La **CEDEAO** : communauté de 15 pays, marché commun et libre circulation des personnes. (Autre réponse possible : **UA** — intégration continentale, Agenda 2063.)
+**4.** L'**UEMOA** : union monétaire de 8 pays d'Afrique de l'Ouest (franc CFA émis par la BCEAO, tarif extérieur commun, libre circulation). La **CEDEAO** : communauté de 12 pays, marché commun et libre circulation des personnes. (Autre réponse possible : **UA** — intégration continentale, Agenda 2063.)

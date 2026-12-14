@@ -42,7 +42,7 @@ indices:
 **3. Deux aménagements sénégalais.**
 
 - La **ville nouvelle de Diamniadio**, créée pour équilibrer la métropole et accueillir équipements, universités et activités.
-- Les **gares des trains de banlieue (BLMT)** et l’**autoroute A1**, pour désengorger les déplacements vers Dakar. (On peut aussi citer le **PUDC**, plan d’urbanisme de la capitale.)
+- Le **TER** Dakar–Diamniadio, le **BRT** et l’**autoroute à péage**, pour désengorger les déplacements vers Dakar. (On peut aussi citer le **PDU**, plan d’urbanisme de la capitale.)
 
 **4. La ségrégation spatiale.**
 

@@ -52,7 +52,7 @@ $$
 | Composante | Exemple concret au Sénégal |
 | --- | --- |
 | Billets et pièces | billet BCEAO de 10 000 FCFA, pièces de 50 F |
-| Dépôts à vue | solde du compte BAO, du compte Wave ou Orange Money utilisé pour payer |
+| Dépôts à vue | solde du compte CBAO, du compte Wave ou Orange Money utilisé pour payer |
 :::
 
 :::exemple Un paiement au marché de Dakar
@@ -145,7 +145,7 @@ Une **institution financière** est un organisme qui collecte l’épargne, fina
 | Acteur | Rôle | Exemple |
 | --- | --- | --- |
 | **Banque centrale** | émet la monnaie, supervise les banques, conduit la politique monétaire | **BCEAO** (siège à Dakar, UEMOA) |
-| **Banques commerciales** | dépôts, crédits, moyens de paiement | BAO, BICIS, Crédit Agricole du Sénégal |
+| **Banques commerciales** | dépôts, crédits, moyens de paiement | CBAO, SUNU Bank (ex-BICIS), La Banque Agricole |
 | **Institutions de microfinance** | petits crédits et épargne au village | caisses villageoises, caisses mutuelles |
 | **Opérateurs de paiement** | comptes téléphoniques, transferts | **Wave**, **Orange Money** (filiales agréées) |
 | **Marché financier** | financement à long terme par titres | BRVM (Abidjan), marché obligataire UMOA |

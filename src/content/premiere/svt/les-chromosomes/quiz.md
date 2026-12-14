@@ -46,3 +46,135 @@ Quelle est l’origine d’une trisomie 21 ?
 - [ ] Pendant la phase S
 
 > Le **colchicine** bloque la mitose en **métaphase**, moment où les chromosomes sont maximement **condensés** : ils sont courts et épais, idéaux pour le décompte.
+
+## Question
+
+Combien de chromosomes contient une cellule somatique humaine normale ?
+
+- [ ] 23
+- [x] 46
+- [ ] 47
+- [ ] 92
+
+> Elle est diploïde : $2n = 46$.
+
+## Question
+
+Quelle est la formule chromosomique d'une femme saine ?
+
+- [ ] 46, XY
+- [x] 46, XX
+- [ ] 45, X
+- [ ] 47, XXY
+
+> L'homme sain a pour formule 46, XY.
+
+## Question
+
+À quoi sert la colchicine lors de la préparation d'un caryotype ?
+
+- [ ] À colorer les chromosomes
+- [x] À bloquer les divisions en métaphase
+- [ ] À faire éclater les cellules
+- [ ] À répliquer l'ADN
+
+> Les chromosomes sont alors très condensés et faciles à observer.
+
+## Question
+
+Pourquoi place-t-on les cellules dans une solution hypotonique ?
+
+- [ ] Pour les tuer
+- [x] Pour qu'elles gonflent et que les chromosomes s'étalent
+- [ ] Pour colorer l'ADN
+- [ ] Pour arrêter la mitose
+
+> L'eau entre dans les cellules par osmose.
+
+## Question
+
+Comment classe-t-on les chromosomes sur un caryotype ?
+
+- [ ] Par couleur
+- [x] Par paires, par taille décroissante et selon la position du centromère
+- [ ] Au hasard
+- [ ] Par ordre d'apparition
+
+> Les chromosomes sexuels sont placés à la fin.
+
+## Question
+
+Quelle est la formule chromosomique d'un garçon atteint de trisomie 21 ?
+
+- [ ] 46, XY
+- [x] 47, XY, +21
+- [ ] 45, X
+- [ ] 47, XXY
+
+> Il possède trois chromosomes 21 au lieu de deux.
+
+## Question
+
+Quel syndrome est dû à la perte d'une partie du bras court du chromosome 5 ?
+
+- [ ] La trisomie 21
+- [x] Le syndrome du cri du chat
+- [ ] Le syndrome de Turner
+- [ ] Le syndrome de Klinefelter
+
+> C'est une délétion : le nombre de chromosomes reste normal.
+
+## Question
+
+Qu'est-ce qu'une monosomie ?
+
+- [ ] La présence d'un chromosome en plus
+- [x] L'absence d'un chromosome d'une paire
+- [ ] Un chromosome plus long que la normale
+- [ ] Une cellule sans noyau
+
+> Le syndrome de Turner (45, X) en est un exemple.
+
+## Question
+
+Un gamète anormal à 24 chromosomes féconde un gamète normal. Combien de chromosomes aura le zygote ?
+
+- [ ] 46
+- [x] 47
+- [ ] 48
+- [ ] 45
+
+> $24 + 23 = 47$ : c'est une trisomie.
+
+## Question
+
+Quel facteur augmente le risque de trisomie 21 ?
+
+- [ ] Le régime alimentaire du père
+- [x] L'âge avancé de la mère
+- [ ] Le climat
+- [ ] Le groupe sanguin
+
+> Les non-disjonctions sont plus fréquentes lors de la formation des ovules chez les femmes plus âgées.
+
+## Question
+
+Que contiennent les chromosomes ?
+
+- [ ] Des lipides seulement
+- [x] De l'ADN associé à des protéines
+- [ ] Du glucose
+- [ ] De l'ARN de transfert seulement
+
+> L'ADN porte les gènes.
+
+## Question
+
+Quel est le nombre de chromosomes d'un spermatozoïde normal ?
+
+- [ ] 46
+- [x] 23
+- [ ] 22
+- [ ] 24
+
+> Il contient un seul chromosome sexuel : X ou Y.

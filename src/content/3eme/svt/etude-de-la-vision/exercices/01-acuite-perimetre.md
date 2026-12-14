@@ -40,7 +40,7 @@ Moussa a probablement une **myopie** : il voit mal de loin (le tableau, vu du fo
 
 **4. La correction.**
 
-Moussa doit porter des lunettes à verres **convergents** (plus épais au centre). Ces lentilles dévient davantage les rayons lumineux afin que l'image soit formée **sur la rétine** et non plus devant elle.
+Moussa doit porter des lunettes à verres **divergents** (plus minces au centre). Ces lentilles écartent les rayons lumineux, ce qui repousse l'image vers l'arrière : elle se forme **sur la rétine** et non plus devant elle.
 
 **5. Deux règles d'hygiène.**
 

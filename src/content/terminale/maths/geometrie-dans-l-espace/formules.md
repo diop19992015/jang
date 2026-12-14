@@ -133,7 +133,7 @@ $$
 $$
 
 $$
-\text{2 symétries de plans sécents} = \text{rotation d'axe l'intersection}
+\text{2 symétries de plans sécants} = \text{rotation d'axe l'intersection}
 $$
 
 Toute isométrie de l'espace = composition d'au plus **3** symétries orthogonales.

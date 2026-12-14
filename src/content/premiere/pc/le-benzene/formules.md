@@ -33,7 +33,7 @@ Les doubles liaisons ne sont pas fixes entre trois positions : le cycle possède
 
 :::formule Hydrogénation du benzène
 $$
-\mathrm{C_6H_6 + 3\\ H_2 \xrightarrow[\Delta]{Ni} C_6H_{12}}
+\mathrm{C_6H_6 + 3\ H_2 \xrightarrow[\Delta]{Ni} C_6H_{12}}
 $$
 
 | Grandeur | Détail |
@@ -52,7 +52,7 @@ L’addition casse la stabilisation aromatique : elle n’a lieu que sous cataly
 
 :::formule Nitration
 $$
-\mathrm{C_6H_6 + HO-NO_2 \xrightarrow{H_2SO_4\\ concentré} C_6H_5-NO_2 +\\ H_2O}
+\mathrm{C_6H_6 + HO-NO_2 \xrightarrow{H_2SO_4\ concentré} C_6H_5-NO_2 +\ H_2O}
 $$
 
 | Grandeur | Détail |

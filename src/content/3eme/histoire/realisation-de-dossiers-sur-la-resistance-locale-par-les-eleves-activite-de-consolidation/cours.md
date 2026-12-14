@@ -112,7 +112,7 @@ Au XIXᵉ siècle, la France pousse ses comptoirs du Sénégal vers l'intérieur
 
 ### Les grands acteurs de la résistance
 
-- **Lat Dior (Latyr Dior)**, damel (roi) du Cayor : il s'oppose à l'avancée française et aux voies de fer qui coupent son royaume, s'allie à Maba Diakhou Bâ, est exilé puis revient ; il est **tué le 18 octobre 1886** en combattant les troupes françaises.
+- **Lat Dior (Latyr Dior)**, damel (roi) du Cayor : il s'oppose à l'avancée française et aux voies de fer qui coupent son royaume, s'allie à Maba Diakhou Bâ, est exilé puis revient ; il est **tué le 27 octobre 1886 à Dékhelé** en combattant les troupes françaises.
 - **Maba Diakhou Bâ**, imam peul de Nioro du Rip : il mène une résistance religieuse et militaire dans le Rip, s'allie avec Lat Dior ; il est **tué en juillet 1867** au cours d'un affrontement.
 - **Samory Touré** : il fonde l'Empire **wassoulou** (Guinée, Mali, Côte d'Ivoire actuels) et lutte pendant **quarante ans** contre les Français ; **capturé en 1898**, il meurt **en captivité le 2 juin 1900** au Sénégal.
 - À titre de rappel : **El Hadj Omar Tall** (1797-1864), fondateur du royaume toucouleur, mort à Bandiagara en 1864, est une autre grande figure de la résistance de la région.
@@ -125,7 +125,7 @@ Au XIXᵉ siècle, la France pousse ses comptoirs du Sénégal vers l'intérieur
 | 1861 | Maba Diakhou Bâ impose sa loi dans le Rip |
 | 1864 | Mort d'El Hadj Omar Tall à Bandiagara |
 | 1867 | Tué en juillet : Maba Diakhou Bâ |
-| 1886 | Tué le 18 octobre : Lat Dior |
+| 1886 | Tué le 27 octobre à Dékhelé : Lat Dior |
 | 1898 | Capturation de Samory Touré |
 | 1900 | Mort de Samory Touré en captivité (2 juin) |
 :::
@@ -134,7 +134,7 @@ Au XIXᵉ siècle, la France pousse ses comptoirs du Sénégal vers l'intérieur
 - **Nom** : Latyr Dior, dit Lat Dior.
 - **Fonction** : damel (souverain) du Cayor.
 - **Période** : résistance de 1859 à 1886.
-- **Faits** : il s'oppose à la France, s'allie à Maba Diakhou Bâ, subit l'exil, reprend le pouvoir, meurt au combat le 18 octobre 1886.
+- **Faits** : il s'oppose à la France, s'allie à Maba Diakhou Bâ, subit l'exil, reprend le pouvoir, meurt au combat à Dékhelé le 27 octobre 1886.
 - **Document associé** : portrait de Lat Dior, extrait d'un rapport colonial, carte du Cayor.
 - **Portée** : il est aujourd'hui un héros sénégalais de la résistance (une place et une rue de Dakar portent son nom).
 :::

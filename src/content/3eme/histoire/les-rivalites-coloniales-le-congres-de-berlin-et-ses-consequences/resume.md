@@ -22,10 +22,10 @@ objectifs:
 :::formule Le congrès de Berlin
 | Élément | À retenir |
 | --- | --- |
-| Dates | **13 février 1884 – 26 février 1885** |
+| Dates | **15 novembre 1884 – 26 février 1885** |
 | Lieu | Berlin (Allemagne) |
 | Président | **Otto von Bismarck** |
-| Participants | 14 puissances européennes + États-Unis |
+| Participants | 14 États : puissances européennes, Empire ottoman et États-Unis |
 | Africains | **Aucun** n’est invité |
 | Acte | Acte général de Berlin |
 :::

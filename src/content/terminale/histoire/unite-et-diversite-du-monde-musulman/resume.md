@@ -29,14 +29,14 @@ objectifs:
 :::formule Les quatre écoles sunnites
 | École | Fondateur | Foyer |
 | --- | --- | --- |
-| **Malikite** | Mâlik ibn Anas (711-785) | Maghreb et **Afrique de l’Ouest** → **Sénégal** |
+| **Malikite** | Mâlik ibn Anas (711-795) | Maghreb et **Afrique de l’Ouest** → **Sénégal** |
 | **Hanafite** | Abû Hanîfa (699-767) | Turquie, Asie centrale, Inde |
 | **Chaféite** | Al-Châfi‘î (767-820) | Égypte, Indonésie |
 | **Hanbalite** | Ahmad ibn Hanbal (780-855) | Arabie (wahhabisme) |
 :::
 
 :::formule Réformisme, islamisme, organisations
-- **Réformisme** : al-Afghani (1839-1897), Mohammed Abduh (1849-1905), Malik ibn Nabi (1905-1975) — « revenir aux sources » + école moderne.
+- **Réformisme** : al-Afghani (1839-1897), Mohammed Abduh (1849-1905), Malik ibn Nabi (1905-1973) — « revenir aux sources » + école moderne.
 - **Islamisme** : **Frères musulmans** (Hassan al-Banna, **1928**), **Khomeyni** et révolution iranienne (**1979**) : l’islamisme est une idéologie **politique** à ne pas confondre avec la religion.
 - **Ligue islamique mondiale** : **1962**, La Mecque.
 - **OCI** : **1969**, Rabat, 57 membres dont le **Sénégal** (fondateur).
@@ -72,4 +72,4 @@ objectifs:
 - **Frères musulmans** : confrérie-politique égyptienne fondée en 1928.
 - **Ligue islamique mondiale** : association de 1962 (La Mecque).
 - **OCI** : Organisation de la coopération islamique, 1969 (Rabat), 57 membres.
-- **Confrérie** : communauté soufie ; au Sénégal : mouridisme, tijanisme, khadrisme, layènes.
+- **Confrérie** : communauté soufie ; au Sénégal : mouridisme, tijanisme, qadiriyya, layènes.

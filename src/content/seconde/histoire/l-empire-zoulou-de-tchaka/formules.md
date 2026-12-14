@@ -10,7 +10,7 @@
 | **1828** | Tchaka **assassiné** par ses frères |
 | 1828-1879 | royaume affaibli (Dingane, Mpande) |
 | **1879** | guerre anglo-zouloue : **Isandlwana** (victoire), puis **Ulundi** (défaite) |
-| 1897 | annexion britannique du Zoulouland |
+| 1887 | annexion britannique du Zoulouland |
 :::
 
 :::remarque Repère mnémotechnique
@@ -24,7 +24,7 @@
 | Domaine | Avant | Après Tchaka |
 | --- | --- | --- |
 | **Armée** | guerriers de clan, fuite possible | **régiments** permanents, discipline |
-| **Arme** | long javelot (jet de loin) | **couteau de jet court** (corps à corps) |
+| **Arme** | long javelot (jet de loin) | **sagaie courte d’estoc (iklwa)** (corps à corps) |
 | **Tactique** | affrontements dispersés | **encerclement** en croissant |
 | **État** | chefferies indépendantes | **centralisation**, obéissance au roi |
 :::
@@ -41,7 +41,7 @@
 :::methode Rédiger « Présentez les réformes de Tchaka »
 1. **Contexte** : chefferies nguni rivales, appui de **Dingiswayo**.
 2. **Armée** : régiments par âge, casernes, discipline.
-3. **Tactique et arme** : couteau court, encerclement.
+3. **Tactique et arme** : sagaie courte, encerclement.
 4. **Conséquence** : victoires, Mfecane, centralisation de l’État.
 
 :::
@@ -71,7 +71,7 @@ Si le sujet demande « qu’est-ce que la Mfecane ? », réponds en deux phrases
 | 1828-1840 | **Dingane** : royaume contesté, pertes de territoires |
 | 1840 | **Mpande** : royaume réduit mais durable |
 | **1879** | guerre anglo-zouloue : victoire à **Isandlwana**, défaite à **Ulundi** |
-| 1897 | **annexion britannique** |
+| 1887 | **annexion britannique** |
 :::
 
 :::formule Comparaison des royaumes étudiés

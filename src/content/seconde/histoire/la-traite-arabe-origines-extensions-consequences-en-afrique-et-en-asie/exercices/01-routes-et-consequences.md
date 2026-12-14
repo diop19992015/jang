@@ -35,4 +35,4 @@ Les flèches indiquent : 1) un circuit traversant le Sahara vers le Maghreb ; 2)
 
 3. La traite arabe commence au **VIIe siècle** parce que l’**expansion de l’islam** crée un vaste espace commercial unifié, de l’Espagne à l’Inde. Les ports de la mer Rouge et de l’océan Indien deviennent des carrefours où la demande d’esclaves (plantations, mines, armées) est forte. Les royaumes africains, dont Axoum avant l’islam, s’inscrivent dès lors dans ces circuits d’échanges.
 
-4. Deux conséquences : le **dépeuplement** de certaines régions et la multiplication des **guerres de capturation** ; en second lieu, l’**enrichissement des cités portuaires** (Kilwa, Mombasa, Zanzibar) et la montée de royaumes liés au commerce des captifs.
+4. Deux conséquences : le **dépeuplement** de certaines régions et la multiplication des **guerres de capture** ; en second lieu, l’**enrichissement des cités portuaires** (Kilwa, Mombasa, Zanzibar) et la montée de royaumes liés au commerce des captifs.

@@ -31,7 +31,7 @@ demo: false
 :::
 
 :::formule Le Sénégal
-Nord : **massifs cristallins** (Fouta Djallon, Boundou) · Sud : **bassins sédimentaires** (Casamance, phosphates) · ensemble **stable**, sans grande faille active.
+Sud-est : **socle ancien** (Kédougou, or ; prolongé en Guinée par le Fouta-Djalon) · reste du pays (≈ 3/4) : **bassin sédimentaire** (phosphates de Taïba et Thiès, nappes) · ensemble **stable**, sans grande faille active.
 
 :::
 
@@ -41,7 +41,7 @@ Nord : **massifs cristallins** (Fouta Djallon, Boundou) · Sud : **bassins sédi
 2. **Donner la contrainte** : compression (plis, inverses) / extension (normales) / glissement (transformantes).
 3. **Lire une coupe** : sens du pli, ordre des couches.
 4. **Situer** : chaînes jeunes vs anciennes vs cratons.
-5. **Relier au Sénégal** : Fouta (massif) vs Casamance (bassin).
+5. **Relier au Sénégal** : socle ancien du sud-est (Kédougou, or) vs bassin sédimentaire (phosphates, eau).
 
 :::erreur Les erreurs qui coûtent des points
 1. Confondre **anticlinal** (voûte) et **synclinal** (creux).
@@ -60,7 +60,7 @@ Nord : **massifs cristallins** (Fouta Djallon, Boundou) · Sud : **bassins sédi
 - **Faille** : cassure avec déplacement.
 - **Faille normale** : extension ; **inverse** : compression.
 - **Chevauchement** : faille inverse majeure (bloc recouvre).
-- **Massif ancien** : socle cristallin stable (paléïs).
+- **Massif ancien** : socle cristallin stable, très érodé.
 - **Bassin sédimentaire** : zone d’empilement de couches.
 - **Craton** : segment de plaque stable et ancien.
 - **Paléïs** : chaînes de montagnes anciennes, érodées.

@@ -47,9 +47,9 @@ $$
 :::formule Où trouve-t-on chaque famille ?
 | Famille | Lieux au Sénégal | Exemple |
 | --- | --- | --- |
-| Magmatique | Cap-Vert (volcan), Bandia, est du pays | **basalte**, granite |
+| Magmatique | presqu’île du Cap-Vert (volcans éteints), Diack, sud-est du pays | **basalte**, granite |
 | Sédimentaire | bassin sénégalo-mauritanien, littoral | calcaire, sables, **phosphates** |
-| Métamorphique | chaîne panafricaine (est) | gneiss, schistes |
+| Métamorphique | socle du Sénégal oriental, Mauritanides | gneiss, schistes |
 :::
 
 :::remarque Le granite et le gneiss, cousins

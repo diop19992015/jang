@@ -46,3 +46,135 @@ Dans *« Did you ___ to Saint-Louis last holidays ? »*, quelle forme manque ?
 - [ ] did
 
 > Après l’auxiliaire *did*, le verbe principal est à la **base verbale** : *did you go*. Et comme *did* marque déjà le passé, le verbe ne prend rien : ~~*did you went*~~ est doublement fautif.
+
+## Question
+
+Quel mot interrogatif sert à demander un lieu ?
+
+- [ ] When
+- [x] Where
+- [ ] Who
+- [ ] Why
+
+> *Where do you live? — In Thiès.*
+
+## Question
+
+Quel mot interrogatif sert à demander une raison ?
+
+- [ ] How
+- [ ] What
+- [x] Why
+- [ ] Which
+
+> *Why are you late? — Because I missed the bus.*
+
+## Question
+
+Quelle question correspond à la réponse « **My uncle** gave me this book » ?
+
+- [ ] Whom did give you this book?
+- [x] Who gave you this book?
+- [ ] Who did give you this book?
+- [ ] Whose gave you this book?
+
+> Quand on interroge sur le sujet, pas d'auxiliaire *do/did* : *Who gave…?*
+
+## Question
+
+Quel mot interrogatif sert à demander à qui appartient quelque chose ?
+
+- [ ] Who
+- [ ] Which
+- [x] Whose
+- [ ] Whom
+
+> *Whose bag is this? — It's Awa's.*
+
+## Question
+
+Complétez : « ___ much does this shirt cost? »
+
+- [ ] What
+- [x] How
+- [ ] Which
+- [ ] Why
+
+> *How much* : prix ou quantité indénombrable ; *how many* : quantité dénombrable.
+
+## Question
+
+Complétez : « ___ often do you go to the library? »
+
+- [ ] What
+- [x] How
+- [ ] When
+- [ ] Which
+
+> *How often* interroge sur la fréquence.
+
+## Question
+
+Complétez : « ___ old is your brother? »
+
+- [x] How
+- [ ] What
+- [ ] Which
+- [ ] Who
+
+> *How old* sert à demander l'âge.
+
+## Question
+
+Quelle est la différence entre *what* et *which* ?
+
+- [ ] Il n'y en a aucune.
+- [x] *Which* s'emploie quand le choix est limité entre quelques éléments connus.
+- [ ] *What* s'emploie seulement pour les personnes.
+- [ ] *Which* s'emploie seulement pour le temps.
+
+> *Which colour do you prefer, red or blue?*
+
+## Question
+
+Quelle question correspond à « She arrived **at 8 o'clock** » ?
+
+- [ ] Where did she arrive?
+- [ ] How did she arrive?
+- [x] What time did she arrive?
+- [ ] Why did she arrive?
+
+> *What time* / *When* interrogent sur le moment.
+
+## Question
+
+Complétez : « ___ long have you been living in Dakar? »
+
+- [ ] What
+- [x] How
+- [ ] When
+- [ ] Which
+
+> *How long* interroge sur la durée.
+
+## Question
+
+Quelle question correspond à « He goes to school **by bus** » ?
+
+- [ ] Where does he go to school?
+- [x] How does he go to school?
+- [ ] Why does he go to school?
+- [ ] When does he go to school?
+
+> *How* interroge sur le moyen ou la manière.
+
+## Question
+
+Complétez : « ___ did you meet at the party? » (complément de personne)
+
+- [x] Who / Whom
+- [ ] Whose
+- [ ] Which
+- [ ] Where
+
+> *Whom* (soutenu) ou *who* (courant) interroge sur le complément de personne.

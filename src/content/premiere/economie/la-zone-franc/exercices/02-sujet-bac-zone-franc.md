@@ -10,7 +10,7 @@ indices:
 
 ## Énoncé
 
-« Depuis 1945, le Sénégal utilise le franc CFA, monnaie à parité fixe avec la France puis avec l’euro depuis 1999 (1 € = 655,957 FCFA). La BCEAO, siège à Dakar, mène une politique monétaire unique pour les huit pays de l’UEMOA, tandis que la France garantit la convertibilité de la monnaie. Si cette garantie a permis une inflation contenue et la confiance des investisseurs, elle a aussi privé les États membres de la possibilité de dévaluer : lors de la crise de 2008-2009 puis face à la chute des cours des matières premières, l’ajustement s’est fait par la baisse des revenus et des importations. Les accords d’Ouagadougou de 2019-2020 ouvrent la voie à l’Eco, après le respect de critères de convergence comme un déficit public inférieur à 3 % du PIB. »
+« Depuis 1945, le Sénégal utilise le franc CFA, monnaie à parité fixe avec la France puis avec l’euro depuis 1999 (1 € = 655,957 FCFA). La BCEAO, siège à Dakar, mène une politique monétaire unique pour les huit pays de l’UEMOA, tandis que la France garantit la convertibilité de la monnaie. Si cette garantie a permis une inflation contenue et la confiance des investisseurs, elle a aussi privé les États membres de la possibilité de dévaluer : lors de la crise de 2008-2009 puis face à la chute des cours des matières premières, l’ajustement s’est fait par la baisse des revenus et des importations. L’accord signé à Abidjan en décembre 2019 ouvre la voie à l’Eco, après le respect de critères de convergence comme un déficit public inférieur à 3 % du PIB. »
 
 **Partie A — Connaissances** (4 points)
 
@@ -39,9 +39,9 @@ La **zone franc** regroupe les pays qui utilisent une monnaie commune — le **f
 **2. Trois dates (1,5 pt).**
 
 - **26 décembre 1945** : création du **franc CFA** (monnaie des colonies françaises d’Afrique).
-- **1962** : création de la **BCEAO**, banque centrale commune des pays d’Afrique de l’Ouest, siège à Dakar.
+- **1962** : traité de l’**UMOA** ; la **BCEAO** (créée en 1959) devient la banque centrale commune des pays d’Afrique de l’Ouest, siège à Dakar.
 - **12 janvier 1994** : **dévaluation de 50 %** du franc CFA pour restaurer la compétitivité des exportations.
-- (Alternative : **1999**, alignement sur l’euro, 1 € = 655,957 FCFA ; **2019-2020**, accords d’Ouagadougou vers l’Eco.)
+- (Alternative : **1999**, alignement sur l’euro, 1 € = 655,957 FCFA ; **2019-2020**, accord d’Abidjan vers l’Eco.)
 
 **3. Les quatre principes (1,5 pt).**
 

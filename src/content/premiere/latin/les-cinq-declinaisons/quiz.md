@@ -57,3 +57,124 @@ Quel est le génitif pluriel de *civis, is* (le citoyen) ?
 - [ ] civibus
 
 > *Civis* est **parisyllabique** (*civis / civis* : deux syllabes au nominatif et au génitif) : génitif pluriel en **-ium**.
+
+## Question
+
+Quelle est la terminaison de l'ablatif singulier de la 1re déclinaison (*rosa*) ?
+
+- [ ] *-ae*
+- [x] *-ā*
+- [ ] *-am*
+- [ ] *-is*
+
+> *Rosā* : par la rose, avec la rose.
+
+## Question
+
+Quel est l'accusatif singulier de *dominus* ?
+
+- [ ] *domini*
+- [x] *dominum*
+- [ ] *domino*
+- [ ] *dominos*
+
+> 2e déclinaison : accusatif singulier en *-um*.
+
+## Question
+
+Quel est le nominatif pluriel de *dominus* ?
+
+- [ ] *dominos*
+- [x] *domini*
+- [ ] *dominis*
+- [ ] *dominorum*
+
+> *Domini* est aussi le génitif singulier : seul le contexte tranche.
+
+## Question
+
+Quelle est la terminaison du datif et de l'ablatif pluriels de la 3e déclinaison ?
+
+- [ ] *-is*
+- [x] *-ibus*
+- [ ] *-ebus*
+- [ ] *-um*
+
+> *Consulibus* : aux consuls, par les consuls.
+
+## Question
+
+Quel est le génitif singulier de *manus* (la main, 4e déclinaison) ?
+
+- [ ] *mani*
+- [x] *manus*
+- [ ] *manui*
+- [ ] *manum*
+
+> Le dictionnaire donne *manus, us*, f.
+
+## Question
+
+À quelle déclinaison appartient *res, rei* (la chose) ?
+
+- [ ] À la 3e
+- [ ] À la 4e
+- [x] À la 5e
+- [ ] À la 1re
+
+> Génitif en *-ei* : 5e déclinaison.
+
+## Question
+
+Quel est le génitif pluriel de *rosa* ?
+
+- [ ] *rosum*
+- [x] *rosarum*
+- [ ] *rosis*
+- [ ] *rosae*
+
+> 1re déclinaison : génitif pluriel en *-arum*.
+
+## Question
+
+Quel est l'ablatif pluriel de *res* ?
+
+- [ ] *reis*
+- [x] *rebus*
+- [ ] *rerum*
+- [ ] *res*
+
+> 5e déclinaison : datif-ablatif pluriel en *-ebus*.
+
+## Question
+
+Quel est le vocatif de *Brutus* ?
+
+- [ ] *Brutus*
+- [x] *Brute*
+- [ ] *Bruti*
+- [ ] *Bruto*
+
+> Les noms en *-us* de la 2e déclinaison ont un vocatif en *-e* : *Et tu, Brute ?* (formule rendue célèbre par Shakespeare).
+
+## Question
+
+Que signifie *gladio pugnat* ?
+
+- [ ] Il combat l'épée
+- [x] Il combat avec une épée
+- [ ] Il combat pour l'épée
+- [ ] L'épée combat
+
+> L'ablatif exprime ici le moyen.
+
+## Question
+
+Quel est le genre de *agricola* (l'agriculteur), nom de la 1re déclinaison ?
+
+- [ ] Féminin, comme tous les noms de la 1re déclinaison
+- [x] Masculin
+- [ ] Neutre
+- [ ] Il n'a pas de genre
+
+> *Agricola, nauta, poeta* désignent des hommes et sont masculins.

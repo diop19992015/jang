@@ -119,7 +119,7 @@ Organisation internationale créée pour garantir la paix et la sécurité dans 
 | Organe | Rôle | Composition |
 | --- | --- | --- |
 | **Assemblée générale** | débats, résolutions consultatives | tous les États membres (1 état = 1 voix) |
-| **Conseil de sécurité** | décisions contraignantes, maintien de la paix | 15 membres : **5 permanents avec droit de veto** (États-Unis, URSS/Russie, Royaume-Uni, France, Chine) + 10 non permanents |
+| **Conseil de sécurité** | décisions contraignantes, maintien de la paix | 11 membres en 1945, 15 depuis 1965 : **5 permanents avec droit de veto** (États-Unis, URSS/Russie, Royaume-Uni, France, Chine) + 10 non permanents |
 | **Secrétariat général** | administration | Secrétaire général |
 | **CIJ** (La Haye) | règlement pacifique des différends | 15 juges |
 :::

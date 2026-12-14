@@ -28,7 +28,7 @@ objectifs:
 - **Port de Dakar** (Port autonome de Dakar) : l'un des plus importants d'Afrique de l'Ouest ; hinterland allant du Mali à la Guinée-Bissau ; nouveau terminal à Ndayane. Autres ports : Saint-Louis, Kaolack, Ziguinchor.
 - **Aéroport international Blaise Diagne (AIBD)** : ouvert en décembre 2017 à Ndiass (47 km de Dakar) ; a remplacé Dakar-Yoff (Léopold Sédar Senghor) ; liaisons Europe, Afrique, Amérique, fret maraîcher.
 - **Voies ferrées** : Dakar–Saint-Louis (1885, l'une des plus anciennes d'Afrique de l'Ouest), prolongée vers l'intérieur des terres ; **Train express régional (TER)** Dakar–Diamniadio–AIBD.
-- **Télécommunications** : câbles sous-marins **SAT-3** et **ACE** atterrissant à Dakar ; téléphonie mobile (**Orange**/ex-Sonatel) et mobile money très répandus.
+- **Télécommunications** : câbles sous-marins **SAT-3** et **ACE** atterrissant à Dakar ; téléphonie mobile (**Orange** (Sonatel)) et mobile money très répandus.
 :::
 
 :::formule Les problèmes

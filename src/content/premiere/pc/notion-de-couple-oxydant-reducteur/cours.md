@@ -26,7 +26,7 @@ Mémo : **O**xydation = **P**erte d’électrons (**OIL** : Oxidation Is Loss) ;
 
 :::formule Définitions électroniques
 $$
-\text{Oxydation : } \mathrm{X \rightarrow X^{n+} + n\\ e^-} \qquad \text{Réduction : } \mathrm{Y^{m+} + m\\ e^- \rightarrow Y}
+\text{Oxydation : } \mathrm{X \rightarrow X^{n+} + n\ e^-} \qquad \text{Réduction : } \mathrm{Y^{m+} + m\ e^- \rightarrow Y}
 $$
 
 | Processus | Électrons | Degré d’oxydation | Rôle |
@@ -67,22 +67,22 @@ Un **couple oxydant-réducteur** (couple redox) est constitué par une espèce *
 
 :::formule Notation d’un couple
 $$
-\mathrm{Ox + n\\ e^- \rightleftharpoons Red} \qquad \text{écrit } \mathrm{Ox/Red}
+\mathrm{Ox + n\ e^- \rightleftharpoons Red} \qquad \text{écrit } \mathrm{Ox/Red}
 $$
 
 Exemples :
 
 | Couplet $\mathrm{Ox/Red}$ | Demi-équation |
 | --- | --- |
-| $\mathrm{Zn^{2+}/Zn}$ | $\mathrm{Zn^{2+} + 2\\ e^- \rightleftharpoons Zn}$ |
-| $\mathrm{Cu^{2+}/Cu}$ | $\mathrm{Cu^{2+} + 2\\ e^- \rightleftharpoons Cu}$ |
+| $\mathrm{Zn^{2+}/Zn}$ | $\mathrm{Zn^{2+} + 2\ e^- \rightleftharpoons Zn}$ |
+| $\mathrm{Cu^{2+}/Cu}$ | $\mathrm{Cu^{2+} + 2\ e^- \rightleftharpoons Cu}$ |
 | $\mathrm{Fe^{3+}/Fe^{2+}}$ | $\mathrm{Fe^{3+} + e^- \rightleftharpoons Fe^{2+}}$ |
-| $\mathrm{Cl_2/Cl^-}$ | $\mathrm{Cl_2 + 2\\ e^- \rightleftharpoons 2\\ Cl^-}$ |
+| $\mathrm{Cl_2/Cl^-}$ | $\mathrm{Cl_2 + 2\ e^- \rightleftharpoons 2\ Cl^-}$ |
 :::
 
 :::formule Réaction redox complète
 $$
-\underbrace{\mathrm{Zn \rightarrow Zn^{2+} + 2\\ e^-}}_{\text{oxydation (couple }\mathrm{Zn^{2+}/Zn})} + \underbrace{\mathrm{Cu^{2+} + 2\\ e^- \rightarrow Cu}}_{\text{réduction (couple }\mathrm{Cu^{2+}/Cu})}
+\underbrace{\mathrm{Zn \rightarrow Zn^{2+} + 2\ e^-}}_{\text{oxydation (couple }\mathrm{Zn^{2+}/Zn})} + \underbrace{\mathrm{Cu^{2+} + 2\ e^- \rightarrow Cu}}_{\text{réduction (couple }\mathrm{Cu^{2+}/Cu})}
 $$
 
 $$
@@ -125,23 +125,23 @@ Une **demi-équation électronique** décrit une moitié d’une réaction redox
 
 :::formule Méthode d’écriture (cas simple)
 1. Écrire l’espèce et sa forme transformée : $\mathrm{Zn \rightarrow Zn^{2+}}$.
-2. Équilibrer la **charge** en ajoutant des $\mathrm{e^-}$ : $\mathrm{Zn \rightarrow Zn^{2+} + 2\\ e^-}$.
+2. Équilibrer la **charge** en ajoutant des $\mathrm{e^-}$ : $\mathrm{Zn \rightarrow Zn^{2+} + 2\ e^-}$.
 3. Vérifier les **atomes** (ici : 1 Zn des deux côtés ✓).
 
 Réduction correspondante :
 
 $$
-\mathrm{Cu^{2+} + 2\\ e^- \rightarrow Cu}
+\mathrm{Cu^{2+} + 2\ e^- \rightarrow Cu}
 $$
 :::
 
 :::formule Exemples de demi-équations
 | Couple | Demi-équation (réduction) |
 | --- | --- |
-| $\mathrm{Zn^{2+}/Zn}$ | $\mathrm{Zn^{2+} + 2\\ e^- \rightleftharpoons Zn}$ |
+| $\mathrm{Zn^{2+}/Zn}$ | $\mathrm{Zn^{2+} + 2\ e^- \rightleftharpoons Zn}$ |
 | $\mathrm{Ag^+/Ag}$ | $\mathrm{Ag^+ + e^- \rightleftharpoons Ag}$ |
 | $\mathrm{Fe^{3+}/Fe^{2+}}$ | $\mathrm{Fe^{3+} + e^- \rightleftharpoons Fe^{2+}}$ |
-| $\mathrm{MnO_4^-/Mn^{2+}}$ | $\mathrm{MnO_4^- + 8\\ H^+ + 5\\ e^- \rightleftharpoons Mn^{2+} + 4\\ H_2O}$ |
+| $\mathrm{MnO_4^-/Mn^{2+}}$ | $\mathrm{MnO_4^- + 8\ H^+ + 5\ e^- \rightleftharpoons Mn^{2+} + 4\ H_2O}$ |
 :::
 
 :::methode Équilibrer une demi-équation (en solution aqueuse)
@@ -163,7 +163,7 @@ $$
 4. Charge : à gauche $-1 + 8 = +7$ ; à droite $+2$ → ajouter $5\ \mathrm{e^-}$ à gauche :
 
 $$
-\mathrm{MnO_4^- + 8\\ H^+ + 5\\ e^- \rightarrow Mn^{2+} + 4\\ H_2O}
+\mathrm{MnO_4^- + 8\ H^+ + 5\ e^- \rightarrow Mn^{2+} + 4\ H_2O}
 $$
 
 Vérification : charge $-1 + 8 - 5 = +2$ = $+2$ ✓ ; 1 Mn, 4 O, 8 H ✓.
@@ -176,7 +176,7 @@ Une demi-équation avec O ou H **doit** faire intervenir $\mathrm{H_2O}$ (oxygè
 ## Ce qu’il faut retenir
 
 - Oxydation = perte d’électrons (degré d’oxydation augmente) ; réduction = gain d’électrons (il diminue).
-- Couple : $\mathrm{Ox + n\\ e^- \rightleftharpoons Red}$, noté $\mathrm{Ox/Red}$.
+- Couple : $\mathrm{Ox + n\ e^- \rightleftharpoons Red}$, noté $\mathrm{Ox/Red}$.
 - Réducteur = espèce qui **s’oxyde** (fournit $\mathrm{e^-}$) ; oxydant = espèce qui **se réduit** (reçoit $\mathrm{e^-}$).
 - Une réaction redox couple toujours oxydation **et** réduction (électrons échangés).
 - Demi-équations : électrons à gauche pour une réduction, à droite pour une oxydation ; équilibrer atomes ($\mathrm{H_2O}$, $\mathrm{H^+}$) puis charge.

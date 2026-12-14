@@ -42,7 +42,7 @@ $$
 | Demande ↑ | ↑ | ↑ |
 | Demande ↓ | ↓ | ↓ |
 | Offre ↑ | ↓ | ↑ |
-| Offre ↑ | ↑ | ↓ |
+| Offre ↓ | ↑ | ↓ |
 :::
 
 :::formule Prix administré

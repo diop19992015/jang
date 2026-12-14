@@ -76,7 +76,7 @@ Les électrons $\pi$ des trois doubles liaisons sont **délocalisés** sur tout 
 
 :::exemple Hydrogénation du benzène (addition forcée)
 $$
-\mathrm{C_6H_6 + 3\\ H_2 \xrightarrow[\Delta]{Ni} C_6H_{12}} \ \text{(cyclohexane)}
+\mathrm{C_6H_6 + 3\ H_2 \xrightarrow[\Delta]{Ni} C_6H_{12}} \ \text{(cyclohexane)}
 $$
 
 Elle demande un catalyseur et la chaleur : preuve que le cycle est difficile à détruire.
@@ -86,7 +86,7 @@ Elle demande un catalyseur et la chaleur : preuve que le cycle est difficile à 
 
 :::formule Réaction d’addition : hydrogénation
 $$
-\mathrm{C_6H_6 + 3\\ H_2 \xrightarrow{Ni,\ \Delta} C_6H_{12}}
+\mathrm{C_6H_6 + 3\ H_2 \xrightarrow{Ni,\ \Delta} C_6H_{12}}
 $$
 
 Le benzène s’additionne 3 molécules de $\mathrm{H_2}$ **sous catalyseur nickel** et chauffage : le cycle devient un cyclohexane saturé.
@@ -94,7 +94,7 @@ Le benzène s’additionne 3 molécules de $\mathrm{H_2}$ **sous catalyseur nick
 
 :::formule Réaction de substitution : nitration
 $$
-\mathrm{C_6H_6 + HO-NO_2 \xrightarrow{H_2SO_4\\ concentré} C_6H_5-NO_2 +\\ H_2O}
+\mathrm{C_6H_6 + HO-NO_2 \xrightarrow{H_2SO_4\ concentré} C_6H_5-NO_2 +\ H_2O}
 $$
 
 Le groupe $\mathrm{-NO_2}$ (nitro) **remplace** un atome d’hydrogène du cycle : on obtient le **nitrobenzène** + eau. C’est une substitution **électrophile**.
@@ -126,7 +126,7 @@ Le benzène est un solvant **toxique et cancérigène** (leucémie) : son usage 
 
 - Benzène : $\mathrm{C_6H_6}$, cycle de 6 C $\mathrm{sp^2}$, hexagone régulier **plan**, liaisons C–C toutes égales (résonance, délocalisation $\pi$).
 - Stabilité aromatique → le cycle résiste : **substitution** (typique) plutôt qu’addition.
-- Hydrogénation (addition) : $\mathrm{C_6H_6 + 3\\ H_2 \xrightarrow{Ni,\Delta} C_6H_{12}}$.
+- Hydrogénation (addition) : $\mathrm{C_6H_6 + 3\ H_2 \xrightarrow{Ni,\Delta} C_6H_{12}}$.
 - Nitration : $\mathrm{C_6H_6 + HNO_3 \xrightarrow{H_2SO_4} C_6H_5NO_2 + H_2O}$.
 - Halogénation : $\mathrm{C_6H_6 + Br_2 \xrightarrow{FeBr_3} C_6H_5Br + HBr}$.
 - Addition = cycle brisé ; substitution = cycle conservé, un H remplacé.

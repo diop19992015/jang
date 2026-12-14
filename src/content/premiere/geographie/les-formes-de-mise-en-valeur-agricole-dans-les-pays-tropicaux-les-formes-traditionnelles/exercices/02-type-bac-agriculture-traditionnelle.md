@@ -13,7 +13,7 @@ indices:
 
 **Sujet type BAC (barème : 20 points)**
 
-**Document A.** « Dans la région de Kaolack, la famille cultive le mil et le niébé sur une parcelle de 1,5 hectare travaillée à la daba. La jachère, qui durait autrefois huit ans, ne dépasse plus deux ans. Les talités assurent les gros travaux de défrichage. » (d’après un rapport du ministère de l’Agriculture)
+**Document A.** « Dans la région de Kaolack, la famille cultive le mil et le niébé sur une parcelle de 1,5 hectare travaillée à la daba. La jachère, qui durait autrefois huit ans, ne dépasse plus deux ans. L’entraide villageoise (santaane) assure les gros travaux de défrichage. » (texte de synthèse)
 
 **Document B.** Tableau des rendements (données indicatives) :
 
@@ -43,7 +43,7 @@ indices:
 
 **1. Trois caractéristiques (3 pts).**
 
-Le document A montre : une **petite exploitation familiale** (1,5 ha) travaillée avec des **outils traditionnels** (la daba) ; une production **vivrière** associant deux cultures vivrières (**mil et niébé**) ; une technique de fertilité ancienne, la **jachère**, dont la durée se réduit ; enfin une organisation par **talités** (travail collectif contre repas).
+Le document A montre : une **petite exploitation familiale** (1,5 ha) travaillée avec des **outils traditionnels** (la daba) ; une production **vivrière** associant deux cultures vivrières (**mil et niébé**) ; une technique de fertilité ancienne, la **jachère**, dont la durée se réduit ; enfin une organisation par **santaane** (travail collectif contre repas).
 
 **2. Jachère raccourcie : causes et conséquences (4 pts).**
 
@@ -59,12 +59,12 @@ L’agriculture traditionnelle est **peu productive** : sans irrigation, sans en
 
 **5. Synthèse : « Un système adapté mais fragile » (7 pts).**
 
-L’agriculture traditionnelle des pays tropicaux est d’abord **adaptée** : elle utilise les savoir-faire locaux (daba, associations mil/niébé, jachère), s’appuie sur la solidarité villageoise (talités, gagnage) et se nourrit des milieux variés — bas-fonds de Casamance pour le riz, savane pour le mil, parcours pour l’élevage. Elle produit les **vivres essentiels** : mil, sorgho, riz, niébé, qui constituent l’alimentation de base des Sénégalais. Mais ce système est **fragile** : sa productivité est faible (mil : 600 kg/ha contre 3 500 en irrigué), sa fertilité repose sur une jachère devenue trop courte sous l’effet de la démographie, et il reste exposé aux **aléas climatiques** (pluies irrégulières, sécheresses). Enfin, la fuite des jeunes vers les villes prive les exploitations de bras. C’est pourquoi le Sénégal accompagne ce système par des **mutations** : aménagements des bas-fonds, irrigation (vallée du fleuve), coopératives et accès au crédit. L’agriculture traditionnelle reste le socle de l’alimentation, mais son évolution est indispensable.
+L’agriculture traditionnelle des pays tropicaux est d’abord **adaptée** : elle utilise les savoir-faire locaux (daba, associations mil/niébé, jachère), s’appuie sur la solidarité villageoise (santaane, entraide réciproque) et se nourrit des milieux variés — bas-fonds de Casamance pour le riz, savane pour le mil, parcours pour l’élevage. Elle produit les **vivres essentiels** : mil, sorgho, riz, niébé, qui constituent l’alimentation de base des Sénégalais. Mais ce système est **fragile** : sa productivité est faible (mil : 600 kg/ha contre 3 500 en irrigué), sa fertilité repose sur une jachère devenue trop courte sous l’effet de la démographie, et il reste exposé aux **aléas climatiques** (pluies irrégulières, sécheresses). Enfin, la fuite des jeunes vers les villes prive les exploitations de bras. C’est pourquoi le Sénégal accompagne ce système par des **mutations** : aménagements des bas-fonds, irrigation (vallée du fleuve), coopératives et accès au crédit. L’agriculture traditionnelle reste le socle de l’alimentation, mais son évolution est indispensable.
 
 :::erreur Les erreurs qui coûtent des points
 1. Décrire les documents **sans les analyser** (nature, message, chiffres).
 2. Comparer les rendements **sans rapport chiffré** (« 6 fois »).
 3. Expliquer la jachère raccourcie par « la paresse des paysans » au lieu de la **démographie**.
 4. Présenter le traditionnel **sans limites** ni sans **lien avec les mutations**.
-5. Oublier le **Sénégal** (Kaolack, Casamance, talités).
+5. Oublier le **Sénégal** (Kaolack, Casamance, santaane).
 :::

@@ -8,7 +8,7 @@
 | **août 1791** | révolte générale des esclaves (**Bois Caïman**, Boukman) |
 | 1793 | commissaires français : abolition sur place |
 | **1794** | la Convention **abolit l’esclavage** dans toutes les colonies |
-| 1791-1802 | **Toussaint Louverture** gouverne (constitution de 1801) |
+| 1793-1802 | **Toussaint Louverture** s’impose puis gouverne (constitution de 1801) |
 | **1802** | expédition **Leclerc** : Toussaint déporté, mort en 1803 |
 | **1er janvier 1804** | **indépendance** proclamée par **Dessalines** |
 | 1825 | **indemnité** exigée par la France pour reconnaître Haïti |

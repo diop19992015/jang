@@ -3,7 +3,7 @@
 :::formule Tableau des couples fréquents
 | Couple $\mathrm{Ox/Red}$ | Demi-équation | Milieu | Observateur |
 | --- | --- | --- | --- |
-| $\mathrm{Fe^{3+}/Fe^{2+}}$ | $\mathrm{Fe^{3+} + e^- \rightarrow Fe^{2+}}$ | neutre | jaune → incolore |
+| $\mathrm{Fe^{3+}/Fe^{2+}}$ | $\mathrm{Fe^{3+} + e^- \rightarrow Fe^{2+}}$ | neutre | jaune orangé → vert pâle |
 | $\mathrm{I_2/I^-}$ | $\mathrm{I_2 + 2\,e^- \rightleftharpoons 2\,I^-}$ | neutre | brun → incolore (amidon) |
 | $\mathrm{Br_2/Br^-}$ | $\mathrm{Br_2 + 2\,e^- \rightleftharpoons 2\,Br^-}$ | neutre | orange → incolore |
 | $\mathrm{Cl_2/Cl^-}$ | $\mathrm{Cl_2 + 2\,e^- \rightleftharpoons 2\,Cl^-}$ | neutre | jaune-vert → incolore |

@@ -28,13 +28,13 @@ $$
 :::formule Les obstacles — résumé
 | Féminins | Masculins | Autres |
 | --- | --- | --- |
-| trompes bouchées (IST), absence d’ovulation, endomètre défavorable, glaire hostile | oligo- / asthno- / teratozoospermie, azoospermie, varicocèle | anticorps anti-spermatozoïdes, infections sexuelles, tabac/alcool |
+| trompes bouchées (IST), absence d’ovulation, endomètre défavorable, glaire hostile | oligo- / asthéno- / tératozoospermie, azoospermie, varicocèle | anticorps anti-spermatozoïdes, infections sexuelles, tabac/alcool |
 :::
 
 :::formule Recours (PMA)
 | Obstacle | Technique |
 | --- | --- |
-| Léger, glaire | **FIV** |
+| Glaire hostile, défaut léger du sperme | **insémination intra-utérine** |
 | Sperme diminué | **ICSI** (injection du spermatozoïde) |
 | Trompes bouchées | **FIV** (contourne l’obstacle) |
 | Pas d’ovulation | induction hormonale |

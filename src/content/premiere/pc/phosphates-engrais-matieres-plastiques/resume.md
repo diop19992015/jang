@@ -20,8 +20,8 @@ source: https://samacours.com/programmes/premiere/sciences
 | Grandeur | Valeur |
 | --- | --- |
 | Minéral du phosphate | **Apatite** : $\mathrm{Ca_5(PO_4)_3(F,Cl,OH)}$ |
-| Richesse d’une roche engraisse | 15 à 30 % de $\mathrm{P_2O_5}$ |
-| Gisements sénégalais | **Taïba, Sossé, Linguère** (bassin de Taïba–Louga) |
+| Richesse d’une roche exploitable | 15 à 30 % de $\mathrm{P_2O_5}$ |
+| Gisements sénégalais | **Taïba, Tobène, Lam-Lam** (région de Thiès) et **Matam** |
 | Teneur en N de l’urée | 46 % |
 | Teneur en $\mathrm{P_2O_5}$ du superphosphate | 16 à 20 % |
 | Teneur en $\mathrm{K_2O}$ du KCl | 60 % |
@@ -59,7 +59,7 @@ Dose : $\text{Dose (kg/ha)} = \dfrac{\text{besoin en élément (kg/ha)}}{\text{t
 
 ## À retenir en une phrase
 
-- Le **phosphate** du Sénégal (Taïba, Sossé, Linguère) devient **engrais** ou **acide phosphorique** ; son excès pollue les eaux (**eutrophisation**).
+- Le **phosphate** du Sénégal (Taïba, Tobène, Lam-Lam, Matam) devient **engrais** ou **acide phosphorique** ; son excès pollue les eaux (**eutrophisation**).
 - Un **engrais** se choisit par son élément (N, P, K) et se **dose** par proportionnalité : besoin ÷ teneur.
 - Les **plastiques** sont des polymères pétroliers **non biodégradables** : seule la prévention (réduire, réutiliser, trier, recycler) limite la pollution.
 

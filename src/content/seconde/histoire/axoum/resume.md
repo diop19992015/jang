@@ -21,7 +21,7 @@ demo: false
 
 :::formule Les stèles
 - Grandes pierres **dressées**, monuments **funéraires**.
-- Jusqu’à **33 m** et ~500 tonnes (stèle de Drum).
+- Jusqu’à **33 m** et ~500 tonnes (la Grande Stèle, aujourd’hui brisée au sol).
 - Décor imitant des **portes et fenêtres** à étages.
 - Prouvent une société **hiérarchisée** et des artisans spécialisés.
 :::

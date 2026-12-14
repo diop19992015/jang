@@ -38,7 +38,7 @@ Le Japon est un archipel de **quatre grandes îles** (Honshu, Hokkaido, Kyushu, 
 | Pilier | Caractéristique | Exemple |
 | --- | --- | --- |
 | **Ressources humaines** | population travailleuse, discipline, qualification, durée de travail élevée | taux d’épargne très élevé |
-| **Keiretsu** | groupes de entreprises liées (banques, industries, commerce) | Mitsubishi, Toyota, Sony |
+| **Keiretsu** | groupes d’entreprises liées (banques, industries, commerce) | Mitsubishi, Mitsui, Toyota |
 | **Exportations** | croissance par l’export : voitures, électronique, navires | Toyota : 1er constructeur mondial |
 | **Zones industrielles littorales** | usines sur la côte, importation des matières premières, export des produits finis | Tokyo, Osaka, Nagoya |
 | **Recherche et qualité** | forte R&D, normes de qualité, innovation incrémentale | électronique, robots |
@@ -76,7 +76,7 @@ Le Japon est un archipel de **quatre grandes îles** (Honshu, Hokkaido, Kyushu, 
 :::
 
 :::piege Le piège « le Japon est en déclin depuis 1990 »
-Le Japon n’a pas cessé d’être riche : il reste la **4e économie mondiale**, avec un PIB/habitant de 34 000 $ et des leaders mondiaux (Toyota, Sony, Nintendo). Sa croissance est faible et sa dette immense, mais sa puissance technologique et financière demeure : nuance indispensable au BAC.
+Le Japon n’a pas cessé d’être riche : il reste l’une des **cinq premières économies mondiales**, avec un PIB/habitant de 34 000 $ et des leaders mondiaux (Toyota, Sony, Nintendo). Sa croissance est faible et sa dette immense, mais sa puissance technologique et financière demeure : nuance indispensable au BAC.
 :::
 
 :::erreur Les erreurs qui coûtent des points
@@ -111,5 +111,5 @@ Le Japon n’a pas cessé d’être riche : il reste la **4e économie mondiale*
 - Le Japon est une **grande puissance économique sans ressources naturelles** : il importe matières premières et énergie, exporte des produits finis de haute valeur ajoutée.
 - Le modèle repose sur les **ressources humaines**, les **Keiretsu**, les **exportations**, les **zones industrielles littorales**, la **recherche** et le **rôle orienteur de l’État**.
 - Ses **problèmes** : vieillissement démographique, dépendance énergétique, faible croissance et dette publique, concurrence chinoise, catastrophes naturelles.
-- Il reste la **4e économie mondiale** : le déclin est relatif, la puissance technologique persiste.
+- Il reste l’une des **cinq premières économies mondiales** : le déclin est relatif, la puissance technologique persiste.
 - Leçon pour le Sénégal : là où la nature manque, l’**éducation et la qualification** font la richesse — le levier sénégalais est sa **jeunesse** à scolariser et former.

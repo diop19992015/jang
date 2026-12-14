@@ -38,7 +38,7 @@ Trois pouvoirs à séparer : **législatif, exécutif, judiciaire** — « le po
 
 :::formule État, droits, liberté
 - L’État **garantit** les droits, il ne les crée pas.
-- Trois générations de droits : **civiles et politiques** → **sociaux et économiques** → **collectifs des peuples**.
+- Trois générations de droits : **civils et politiques** → **sociaux et économiques** → **collectifs des peuples**.
 - **Locke** : on peut résister à un État qui viole les droits. **Kant** : l’État juste est la condition de la liberté.
 :::
 

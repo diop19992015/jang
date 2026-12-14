@@ -34,7 +34,7 @@ Axe incliné de **23°27′** → le Soleil semble osciller entre les **tropique
 $$
 15° \text{ de longitude} = 1 \text{ heure} \quad ; \quad 1° = 4 \text{ minutes}
 $$
-**Greenwich = 0 h** · plus on va à l’est, plus l’heure est **avancée**. Le **Sénégal** (11-18° O) est au **fuseau -1** : Dakar est en retard d’1 h sur Greenwich et de **2 h** sur Paris.
+**Greenwich = 0 h** · plus on va à l’est, plus l’heure est **avancée**. Le **Sénégal** (11-18° O) est dans le **fuseau théorique −1**, mais son **heure légale** est celle de **Greenwich (UTC+0)** : Dakar a **1 h** de retard sur Paris en hiver, **2 h** en été.
 
 :::
 
@@ -49,7 +49,7 @@ Entre **12° et 17° Nord** : pas de saisons thermiques (toute l’année est ch
 2. **Situer** une date sur le schéma : 21 mars / 21 juin / 23 sept / 22 déc.
 3. **Expliquer les saisons** : inclinaison 23°27′ → rayons directs ou rasants.
 4. **Calculer une heure** : 15° = 1 h ; est = +, ouest = −.
-5. **Relier au Sénégal** : fuseau -1, hivernage d’été.
+5. **Relier au Sénégal** : heure légale GMT (fuseau théorique −1), hivernage d’été.
 
 :::erreur Les erreurs qui coûtent des points
 1. Dire que les saisons viennent de la **distance** Terre-Soleil : elles viennent de l’**inclinaison** de l’axe.

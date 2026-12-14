@@ -27,7 +27,12 @@ const CONFETTI_PIECES = Array.from({ length: 26 }, (_, index) => {
     delay: value(61, 11) * 0.6,
     duration: 1.6 + value(73, 29) * 1.4,
     rotate: value(47, 7) * 360,
-    color: ["var(--accent)", "#34d399", "#fbbf24", "#f472b6"][index % 4],
+    color: [
+      "var(--ia-violet-fort)",
+      "var(--ia-jaune-fort)",
+      "var(--ia-corail-fort)",
+      "var(--ia-menthe-fort)",
+    ][index % 4],
     size: 5 + value(89, 17) * 5,
   };
 });
@@ -106,25 +111,25 @@ export function QuizRunner({
   if (termine) {
     const pourcentage = Math.round((score / questions.length) * 100);
     return (
-      <div className="glass relative overflow-hidden p-6 text-center">
+      <div className="glass fiche-matiere relative overflow-hidden p-6 text-center">
         {reussi && <Confetti />}
         <div className="relative">
           <span
             className={cn(
               "mx-auto flex h-14 w-14 items-center justify-center rounded-2xl",
               reussi
-                ? "bg-emerald-400/15 text-emerald-300"
+                ? "bg-[var(--ia-menthe-soft)] text-[var(--ia-menthe-fort)]"
                 : pourcentage >= 50
-                  ? "bg-amber-400/15 text-amber-300"
-                  : "bg-red-400/10 text-red-300",
+                  ? "bg-[var(--ia-jaune-soft)] text-[var(--ia-jaune-fort)]"
+                  : "bg-[var(--ia-corail-soft)] text-[var(--ia-corail-fort)]",
             )}
           >
             {reussi ? <CircleCheck size={26} /> : <Sparkles size={24} />}
           </span>
-          <p className="mt-3 font-display text-2xl font-semibold text-ink">
+          <p className="mt-3 font-display text-2xl font-black text-ink">
             {formatScore(score, questions.length)}
           </p>
-          <p className="mt-1 font-display text-lg font-semibold text-ink">
+          <p className="mt-1 font-display text-lg font-bold text-ink">
             {reussi ? fr.commun.reussite : pourcentage >= 50 ? fr.commun.partiel : fr.commun.echec}
           </p>
           <p className="mx-auto mt-1.5 max-w-sm text-[0.82rem] leading-relaxed text-ink-muted">
@@ -149,25 +154,21 @@ export function QuizRunner({
   }
 
   return (
-    <div className="glass overflow-hidden">
+    <div className="glass fiche-matiere overflow-hidden">
       <div className="flex items-center justify-between gap-2 border-b border-line px-4 py-2.5">
         <p className="text-[0.68rem] font-semibold uppercase tracking-[0.14em] text-ink-muted">
           {fr.commun.quiz} · {index + 1} / {questions.length}
         </p>
-        <div className="flex gap-1" aria-hidden="true">
-          {questions.map((_, position) => (
-            <span
-              key={position}
-              className={cn(
-                "h-1.5 w-4 rounded-full transition-colors",
-                position < index
-                  ? "bg-[var(--accent)]"
-                  : position === index
-                    ? "bg-[var(--accent-strong)]"
-                    : "bg-line-strong",
-              )}
-            />
-          ))}
+        {/* Barre continue : les quiz vont jusqu'à 20 questions, des pastilles
+            déborderaient sur téléphone. */}
+        <div
+          className="h-1.5 w-24 shrink-0 overflow-hidden rounded-full bg-line-strong sm:w-32"
+          aria-hidden="true"
+        >
+          <span
+            className="block h-full rounded-full bg-[var(--accent)] transition-[width] duration-300"
+            style={{ width: `${((index + (valide ? 1 : 0)) / questions.length) * 100}%` }}
+          />
         </div>
       </div>
 
@@ -188,9 +189,9 @@ export function QuizRunner({
                 disabled={valide}
                 onClick={() => setChoix(position)}
                 className={cn(
-                  "flex w-full items-center gap-2.5 rounded-xl border px-3 py-2.5 text-left text-[0.82rem] transition-colors",
-                  bonne && "border-emerald-400/50 bg-emerald-400/10 text-ink",
-                  mauvaise && "border-red-400/50 bg-red-400/10 text-ink",
+                  "flex w-full items-center gap-2.5 rounded-2xl border px-3 py-2.5 text-left text-[0.82rem] transition-colors",
+                  bonne && "border-[var(--ia-menthe)] bg-[var(--ia-menthe-soft)] text-ink",
+                  mauvaise && "border-[var(--ia-corail)] bg-[var(--ia-corail-soft)] text-ink",
                   !valide && selectionne && "border-[var(--border-accent)] bg-[var(--accent-soft)]",
                   !valide && !selectionne && "border-line bg-[var(--surface)] hover:border-line-strong",
                   valide && !bonne && !mauvaise && "border-line opacity-60",
@@ -200,9 +201,9 @@ export function QuizRunner({
                   className={cn(
                     "flex h-5 w-5 shrink-0 items-center justify-center rounded-full border text-[0.6rem] font-semibold",
                     bonne
-                      ? "border-emerald-400/50 bg-emerald-400/20 text-emerald-300"
+                      ? "border-[var(--ia-menthe)] bg-[var(--ia-menthe-soft)] text-[var(--ia-menthe-fort)]"
                       : mauvaise
-                        ? "border-red-400/50 bg-red-400/20 text-red-300"
+                        ? "border-[var(--ia-corail)] bg-[var(--ia-corail-soft)] text-[var(--ia-corail-fort)]"
                         : selectionne
                           ? "border-[var(--border-accent)] text-[var(--accent)]"
                           : "border-line text-ink-muted",
@@ -223,12 +224,12 @@ export function QuizRunner({
             <p className="flex items-center gap-1.5 text-[0.7rem] font-semibold text-ink">
               {choix === question.bonneReponse ? (
                 <>
-                  <CircleCheck size={13} className="text-emerald-400" aria-hidden="true" />
+                  <CircleCheck size={13} className="text-[var(--ia-menthe-fort)]" aria-hidden="true" />
                   {fr.commun.bonneReponse}
                 </>
               ) : (
                 <>
-                  <CircleAlert size={13} className="text-red-400" aria-hidden="true" />
+                  <CircleAlert size={13} className="text-[var(--ia-corail-fort)]" aria-hidden="true" />
                   {fr.commun.mauvaiseReponse}
                 </>
               )}

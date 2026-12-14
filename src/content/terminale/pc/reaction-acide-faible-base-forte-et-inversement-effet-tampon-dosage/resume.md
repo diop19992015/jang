@@ -60,7 +60,7 @@ $$
 
 $$
 pOH = 5{,}3 \Rightarrow \boxed{pH_{\text{éq}} = 8{,}7}
-\quad\text{(phénolphtaléin)}
+\quad\text{(phénolphtaléine)}
 $$
 :::
 

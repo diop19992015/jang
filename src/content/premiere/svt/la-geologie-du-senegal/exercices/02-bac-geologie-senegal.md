@@ -20,11 +20,11 @@ Coupe A (ouest) : de la surface au fond, sables, argiles, marnes, puis roches cr
 | --- | --- |
 | Taïba | extraction de phosphates à ciel ouvert |
 | Kédougou | exploitation de l’or |
-| Sangomar (large de Dakar) | production de pétrole et de gaz |
+| Sangomar (en mer, au sud de Dakar) | production de pétrole |
 
 **Document 3 — Le littoral dakarois.**
 
-Sur la presqu’île de Dakar, la plage recule d’environ un mètre par an. Les habitants et les entrepreneurs extraient le sable de plage pour fabriquer du béton, et les vagues rongent la falaise. Les mangroves de Casamance, qui amortissaient les vagues, ont régressé.
+Sur la presqu’île de Dakar, la plage recule d’environ un mètre par an. Les habitants et les entrepreneurs extraient le sable de plage pour fabriquer du béton, et de nombreux bâtiments sont construits sur la plage et en haut de la falaise, que les vagues rongent.
 
 **Questions.**
 
@@ -38,21 +38,21 @@ Sur la presqu’île de Dakar, la plage recule d’environ un mètre par an. Les
 **1. Les deux ensembles (document 1).**
 
 - **Coupe A** : une succession de **sédiments** (sables, argiles, marnes) au-dessus de roches profondes : c’est le **bassin sénégalo-mauritanien**, un bassin sédimentaire dont les dépôts vont du **Crétacé au Quaternaire** (roches **jeunes**, < 145 Ma).
-- **Coupe B** : des **gneiss et granites** affleurant, veinés de quartz : c’est la **chaîne panafricaine**, aux roches cristallines **précambriennes** (≈ 600 millions d’années, très anciennes).
+- **Coupe B** : des **gneiss et granites** affleurant, veinés de quartz : c’est le **socle du Sénégal oriental**, aux roches cristallines **précambriennes** (Birimien, plus de 2 milliards d’années, très anciennes).
 
 **2. Activités et ensembles (document 2).**
 
 | Activité | Ensemble | Explication |
 | --- | --- | --- |
 | Phosphates de Taïba | **bassin sédimentaire** | roches sédimentaires marines riches en restes d’os et de coprolithes |
-| Or de Kédougou | **chaîne panafricaine** | l’or est piégé dans les veines de quartz des roches cristallines anciennes |
-| Pétrole de Sangomar | **bassin sédimentaire (offshore)** | matière organique enfouie sous les sédiments, transformée en hydrocarbures |
+| Or de Kédougou | **socle du Sénégal oriental** | l’or est piégé dans les veines de quartz des roches cristallines anciennes |
+| Pétrole de Sangomar | **bassin sédimentaire (en mer)** | matière organique enfouie sous les sédiments, transformée en hydrocarbures |
 
 Ainsi, chaque ressource est **localisée** par la nature des roches : sédiments → phosphates et pétrole ; roches cristallines → or.
 
 **3. Risque côtier (document 3).**
 
-Il s’agit de l’**érosion côtière** : le recul du trait de côte sous l’action des vagues. Deux **facteurs humains** l’aggravent : l’**extraction du sable** de plage pour le béton, qui prive le littoral de sa protection naturelle, et la **destruction des mangroves** de Casamance, qui amortissaient l’énergie des vagues. Mesures proposées : réglementer et interdire l’extraction de sable, mettre en œuvre des enrochements ou digues de protection, replanter les mangroves et réhabiliter les plages.
+Il s’agit de l’**érosion côtière** : le recul du trait de côte sous l’action des vagues. Deux **facteurs humains** l’aggravent : l’**extraction du sable** de plage pour le béton, qui prive le littoral de sa protection naturelle, et les **constructions** sur la plage et en haut de la falaise, qui empêchent le sable de se renouveler et alourdissent la falaise. Mesures proposées : réglementer et interdire l’extraction de sable, interdire les constructions sur le domaine maritime, mettre en œuvre des enrochements ou digues de protection, fixer les dunes par la végétation et réhabiliter les plages.
 
 **4. Prévoir les ressources.**
 

@@ -47,7 +47,7 @@ L’affleurement est la seule fenêtre directe sur le sous-sol : c’est l’end
 :::exemple Trois façons d’avoir un affleurement
 - Érosion naturelle : falaises du littoral de Dakar, berges des fleuves.
 - Travaux humains : carrières de sable, coupes routières.
-- Phénomènes violents : coulées de basalte volcaniques du Bandia, dans le bassin sénégalo-mauritanien.
+- Phénomènes volcaniques anciens : coulées de basalte de la presqu’île du Cap-Vert (Dakar : Mamelles, Gorée).
 :::
 
 ## Les buts de la géologie

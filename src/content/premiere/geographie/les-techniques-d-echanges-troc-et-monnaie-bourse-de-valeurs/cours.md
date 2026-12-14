@@ -53,7 +53,7 @@ Le troc subsiste dans les marchés ruraux : un éleveur échange du lait contre 
 :::
 
 :::remarque Pourquoi la monnaie a-t-elle une valeur ?
-Parce que l’État la **fait accepter** (cours légal) et que la population lui **fait confiance**. Dans la **zone franc**, le **franc CFA** (XOF) est arrimé à l’euro et garanti par le Trésor français : cette garantie assure sa **stabilité** (pas d’hyperinflation) mais suscite aussi le débat sur la **souveraineté monétaire**.
+Parce que l’État la **fait accepter** (cours légal) et que la population lui **fait confiance**. Dans l’**UEMOA**, le **franc CFA** (XOF) est arrimé à l’euro et garanti par le Trésor français : cette garantie assure sa **stabilité** (pas d’hyperinflation) mais suscite aussi le débat sur la **souveraineté monétaire**.
 
 :::
 
@@ -62,9 +62,9 @@ Parce que l’État la **fait accepter** (cours légal) et que la population lui
 :::formule Les acteurs de la monnaie
 | Acteur | Rôle |
 | --- | --- |
-| **Banque centrale** (BCEAO dans la zone franc) | émet la monnaie, gère les taux d’intérêt, veille à la stabilité des prix |
-| **Banques commerciales** (BOA, Ecobank, BICIS…) | collectent l’épargne, accordent des crédits, gèrent les comptes |
-| **Opérateurs télécoms** (Orange, Wave, Free) | **mobile money** : transferts et paiements par téléphone |
+| **Banque centrale** (BCEAO dans l’UEMOA) | émet la monnaie, gère les taux d’intérêt, veille à la stabilité des prix |
+| **Banques commerciales** (BOA, Ecobank, SUNU Bank ex-BICIS…) | collectent l’épargne, accordent des crédits, gèrent les comptes |
+| **Opérateurs télécoms et fintechs** (Orange, Yas, Wave) | **mobile money** : transferts et paiements par téléphone |
 
 :::
 
@@ -117,7 +117,7 @@ Une **bourse de valeurs** est un **marché** où se rencontrent l’**offre** et
 :::
 
 :::exemple Les entreprises sénégalaises à la BRVM
-La **BRVM** (Bourse régionale des valeurs mobilières), créée en **1998** à Abidjan, regroupe les entreprises de huit pays de l’UEMOA. Des sociétés sénégalaises y sont cotées : **Sonatel** (Orange Sénégal), **Port Autonome de Dakar**, **Société nationale des Eaux du Sénégal (SONES)**, **Ciments du Sahel**. Pour l’épargnant sénégalais, acheter une action, c’est acheter une part de ces entreprises.
+La **BRVM** (Bourse régionale des valeurs mobilières), créée en **1996** et ouverte en **1998** à Abidjan, regroupe les entreprises de huit pays de l’UEMOA. Trois sociétés sénégalaises y sont cotées : **Sonatel** (Orange Sénégal), **TotalEnergies Marketing Sénégal** et **BOA Sénégal**. Pour l’épargnant sénégalais, acheter une action, c’est acheter une part de ces entreprises.
 
 :::
 
@@ -144,8 +144,8 @@ La **BRVM** (Bourse régionale des valeurs mobilières), créée en **1998** à 
 :::formule L’évolution des techniques d’échange
 | Époque | Technique | Limite |
 | --- | --- | --- |
-| Antiquité | **troc** | double coïncidence des besoins |
-| Moyen Âge | monnaie-métal, monnaie-papier | poids, falsification |
+| Avant la monnaie | **troc** | double coïncidence des besoins |
+| Antiquité et Moyen Âge | monnaie-métal (dès le VIIᵉ s. av. J.-C.), puis monnaie-papier (Chine) | poids, falsification |
 | XXᵉ siècle | **chèque**, carte bancaire | nécessité d’un compte |
 | XXIᵉ siècle | **mobile money**, paiement instantané | dépendance au réseau et à l’énergie |
 
@@ -161,7 +161,7 @@ Le Sénégal a développé le **mobile money** avant d’avoir massivement la ba
 - Le **troc** exige la double coïncidence des besoins ; la **monnaie** le supprime.
 - Les **3 fonctions** de la monnaie : unité de compte, instrument d’échange, réserve de valeur.
 - Formes de monnaie : marchandise → métal → papier → scripturale → **électronique** (mobile money).
-- Dans la zone franc, la **BCEAO** émet le **franc CFA**, arrimé à l’euro.
+- Dans l’UEMOA, la **BCEAO** émet le **franc CFA**, arrimé à l’euro.
 - La **bourse** met en relation l’offre et la demande de **titres** : **actions** (capital) et **obligations** (dette).
-- La **BRVM** (Abidjan, 1998) est la bourse de l’UEMOA : Sonatel, Port Autonome de Dakar, SONES y sont cotés.
+- La **BRVM** (Abidjan, ouverte en 1998) est la bourse de l’UEMOA : Sonatel, TotalEnergies Marketing Sénégal et BOA Sénégal y sont cotées.
 - La bourse est un **baromètre** de l’économie : une hausse traduit la confiance des investisseurs.

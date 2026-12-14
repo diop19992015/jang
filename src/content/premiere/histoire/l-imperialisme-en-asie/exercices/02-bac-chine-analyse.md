@@ -42,7 +42,7 @@ Document A : **traité** diplomatique du **29 août 1842**, entre la Grande-Bret
 
 **2. Ce que le traité de Nankin impose (3 pts).**
 
-La Chine doit ouvrir **cinq ports** au commerce britannique, céder **Hong Kong** en pleine propriété, verser des **indemnités de guerre** et renoncer au monopole des douanes : le commerce de l’opium est aussi décriminalisé. C’est un **traité inégal** : les clauses profitent exclusivement à la Grande-Bretagne, qui obtient des droits (juridiction consulaire, douanes) que les Chinois n’ont pas chez eux. La Chine perd sa souveraineté commerciale et financière — premier maillon d’une série (traités de Tianjin et Pékin, 1858-1860).
+La Chine doit ouvrir **cinq ports** au commerce britannique, céder **Hong Kong** en pleine propriété, verser des **indemnités de guerre** supprimer le monopole des marchands chinois (le Cohong) et accepter des droits de douane fixés avec Londres ; l’opium, lui, ne sera légalisé qu’après la seconde guerre de l’opium (1858). C’est un **traité inégal** : les clauses profitent exclusivement à la Grande-Bretagne, qui obtient des droits (juridiction consulaire, douanes) que les Chinois n’ont pas chez eux. La Chine perd sa souveraineté commerciale et financière — premier maillon d’une série (traités de Tianjin et Pékin, 1858-1860).
 
 **3. La différence de 1899 (2 pts).**
 

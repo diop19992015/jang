@@ -38,7 +38,7 @@ $$
 M'(x\cos\alpha-y\sin\alpha\,;\ x\sin\alpha+y\cos\alpha)
 $$
 
-$90°\circ$ : $(-y\,;x)$ ; $180°$ : $(-x\,;-y)$ ; $270°$ : $(y\,;-x)$.
+$90°$ : $(-y\,;x)$ ; $180°$ : $(-x\,;-y)$ ; $270°$ : $(y\,;-x)$.
 :::
 
 :::formule Compositions

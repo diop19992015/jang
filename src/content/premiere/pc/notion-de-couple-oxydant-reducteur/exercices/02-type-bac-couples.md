@@ -12,7 +12,7 @@ indices:
 
 **Contexte.** Dans une solution aqueuse, le dichromate de potassium réagit avec le chlorure de sodium en milieu acide. On étudie le couple $\mathrm{Cr_2O_7^{2-}/Cr^{3+}}$ et le couple $\mathrm{Cl_2/Cl^-}$. On donne :
 
-- $\mathrm{Cr_2O_7^{2-} + 14\\ H^+ + 6\\ e^- \rightarrow 2\\ Cr^{3+} + 7\\ H_2O}$
+- $\mathrm{Cr_2O_7^{2-} + 14\ H^+ + 6\ e^- \rightarrow 2\ Cr^{3+} + 7\ H_2O}$
 - degrés d’oxydation : Cr dans $\mathrm{Cr_2O_7^{2-}} = +6$
 
 **Partie A — Définitions et degrés d’oxydation** (3 points)
@@ -60,7 +60,7 @@ C’est une **réduction** : le chrome **gagne** $3\ \mathrm{e^-}$ par atome (le
 **4. Demi-équation du couple $\mathrm{Cl_2/Cl^-}$.**
 
 $$
-\mathrm{Cl_2 + 2\\ e^- \rightleftharpoons 2\\ Cl^-}
+\mathrm{Cl_2 + 2\ e^- \rightleftharpoons 2\ Cl^-}
 $$
 
 Le chlore (degré 0) gagne $2\ \mathrm{e^-}$ pour devenir $\mathrm{Cl^-}$ (degré $-1$) : forme **réduction** du couple.
@@ -68,7 +68,7 @@ Le chlore (degré 0) gagne $2\ \mathrm{e^-}$ pour devenir $\mathrm{Cl^-}$ (degr�
 **5. Demi-équation d’oxydation de $\mathrm{Cl^-}$.**
 
 $$
-\mathrm{2\\ Cl^- \rightarrow Cl_2 + 2\\ e^-}
+\mathrm{2\ Cl^- \rightarrow Cl_2 + 2\ e^-}
 $$
 
 C’est l’inverse de la précédente : les chlorures **perdent** $2\ \mathrm{e^-}$ (oxydation, degré $-1 \\to 0$).
@@ -86,13 +86,13 @@ Charge : $+2 = +3 - 1$ ✓ ; un seul électron est perdu (degré +2 → +3).
 On multiplie la demi-équation du chlorure par 3 pour annuler $6\ \mathrm{e^-}$ :
 
 $$
-\mathrm{6\\ Cl^- \rightarrow 3\\ Cl_2 + 6\\ e^-}
+\mathrm{6\ Cl^- \rightarrow 3\ Cl_2 + 6\ e^-}
 $$
 
 Addition à la réduction du dichromate :
 
 $$
-\mathrm{Cr_2O_7^{2-} + 14\\ H^+ + 6\\ Cl^- \rightarrow 2\\ Cr^{3+} + 7\\ H_2O + 3\\ Cl_2}
+\mathrm{Cr_2O_7^{2-} + 14\ H^+ + 6\ Cl^- \rightarrow 2\ Cr^{3+} + 7\ H_2O + 3\ Cl_2}
 $$
 
 Vérification : charges $-2 + 14 - 6 = +6$ à gauche ; $2 \times +3 = +6$ à droite ✓ ; 2 Cr, 7 O, 14 H, 6 Cl ✓.

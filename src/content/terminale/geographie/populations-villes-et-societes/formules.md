@@ -9,7 +9,7 @@
 :::
 
 :::remarque Une répartition en contrastes
-- **Très peuplé** (> 50 hab./km²) : sud-est des États-Unis, Californie, Mexique central, rives des Grands Lacs.
+- **Très peuplé** (> 50 hab./km²) : nord-est des États-Unis, Californie, Mexique central, rives des Grands Lacs.
 - **Peuplé** (10-50 hab./km²) : Grandes Plaines, Texas, sud du Canada.
 - **Vide** (< 10 hab./km²) : nord du Canada, Alaska, déserts de l’Ouest, Sierra Madre.
 :::
@@ -54,8 +54,8 @@
 | Banlieue | résidentiel autour de la ville | banlieues pavillonnaires |
 | Métropole | ville-commande | New York, Mexico, Toronto |
 | Ville-monde | décision mondiale | New York (Wall Street, ONU) |
-| Megalopole | enchaînement de métropoles | BosWash, Texas Triangle |
-| Ville-née | née d’une ressource | Las Vegas, Houston |
+| Mégalopole | enchaînement de métropoles | BosWash, Texas Triangle |
+| Ville champignon | née d’une ressource | Las Vegas, Houston |
 :::
 
 :::formule Taux d’urbanisation (environ)

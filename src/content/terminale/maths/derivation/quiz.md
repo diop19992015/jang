@@ -46,3 +46,135 @@ Soit $f(x)=x^2+5x$. Quelle est sa fonction dérivée ?
 - [x] $f'(x)=2x+5$
 
 > On dérive terme à terme : $(x^2)'=2x$ et $(5x)'=5$, donc $f'(x)=2x+5$. La dérivation est linéaire : on dérive chaque membre séparément.
+
+## Question
+
+Quelle est la dérivée de $f(x) = (2x + 1)^3$ ?
+
+- [ ] $3(2x + 1)^2$
+- [x] $6(2x + 1)^2$
+- [ ] $2(2x + 1)^3$
+- [ ] $6(2x + 1)$
+
+> $(u^n)' = n\,u^{n-1}\,u'$ avec $u' = 2$.
+
+## Question
+
+Quelle est la dérivée de $f(x) = x\,e^x$ ?
+
+- [ ] $e^x$
+- [x] $(1 + x)\,e^x$
+- [ ] $x\,e^{x-1}$
+- [ ] $(x - 1)\,e^x$
+
+> $(uv)' = u'v + uv'$.
+
+## Question
+
+Quelle est la dérivée de $f(x) = \ln(x^2 + 1)$ ?
+
+- [ ] $\dfrac{1}{x^2 + 1}$
+- [x] $\dfrac{2x}{x^2 + 1}$
+- [ ] $2x \ln(x^2 + 1)$
+- [ ] $\dfrac{x^2 + 1}{2x}$
+
+> $(\ln u)' = u' / u$.
+
+## Question
+
+Quelle est la dérivée de $f(x) = \dfrac{1}{x^2}$ sur $\mathbb{R}^*$ ?
+
+- [ ] $\dfrac{1}{2x}$
+- [x] $-\dfrac{2}{x^3}$
+- [ ] $-\dfrac{1}{x}$
+- [ ] $\dfrac{2}{x^3}$
+
+> $x^{-2}$ a pour dérivée $-2x^{-3}$.
+
+## Question
+
+Quelle est la dérivée de $f(x) = \sqrt{3x + 1}$ sur $\left]-\dfrac{1}{3}\,;\,+\infty\right[$ ?
+
+- [ ] $\dfrac{1}{2\sqrt{3x + 1}}$
+- [x] $\dfrac{3}{2\sqrt{3x + 1}}$
+- [ ] $3\sqrt{3x + 1}$
+- [ ] $\dfrac{3}{\sqrt{3x + 1}}$
+
+> $(\sqrt{u})' = \dfrac{u'}{2\sqrt{u}}$.
+
+## Question
+
+Quelle est la dérivée de $f(x) = \sin(2x)$ ?
+
+- [ ] $\cos(2x)$
+- [x] $2\cos(2x)$
+- [ ] $-2\cos(2x)$
+- [ ] $2\sin(2x)$
+
+> La dérivée de $\sin(ax)$ est $a\cos(ax)$.
+
+## Question
+
+Quelle est la dérivée de $f(x) = \dfrac{x + 1}{x - 1}$ sur $\mathbb{R} \setminus \{1\}$ ?
+
+- [ ] $\dfrac{2}{(x - 1)^2}$
+- [x] $-\dfrac{2}{(x - 1)^2}$
+- [ ] $\dfrac{1}{x - 1}$
+- [ ] $1$
+
+> $\dfrac{1 \times (x - 1) - (x + 1) \times 1}{(x - 1)^2} = \dfrac{-2}{(x - 1)^2}$.
+
+## Question
+
+Quelle est l'équation de la tangente à la courbe de $\ln$ au point d'abscisse $1$ ?
+
+- [ ] $y = x$
+- [x] $y = x - 1$
+- [ ] $y = x + 1$
+- [ ] $y = 1$
+
+> $f(1) = 0$ et $f'(1) = 1$.
+
+## Question
+
+Quelle est la dérivée de $f(x) = e^{-x}$ ?
+
+- [ ] $e^{-x}$
+- [x] $-e^{-x}$
+- [ ] $-x\,e^{-x-1}$
+- [ ] $e^{x}$
+
+> $(e^u)' = u'\,e^u$ avec $u' = -1$.
+
+## Question
+
+Quelle valeur approchée de $\sqrt{4{,}1}$ donne l'approximation affine de $\sqrt{x}$ en $4$ ?
+
+- [ ] $2{,}1$
+- [x] $2{,}025$
+- [ ] $2{,}05$
+- [ ] $2{,}01$
+
+> $f(4 + h) \approx f(4) + f'(4)\,h = 2 + \dfrac{0{,}1}{4}$.
+
+## Question
+
+La fonction $x \mapsto |x|$ est-elle dérivable en $0$ ?
+
+- [ ] Oui, son nombre dérivé vaut $0$
+- [x] Non : elle est continue en $0$, mais ses nombres dérivés à gauche ($-1$) et à droite ($1$) sont différents
+- [ ] Non, car elle n'est pas continue en $0$
+- [ ] Oui, son nombre dérivé vaut $1$
+
+> Une fonction continue n'est pas forcément dérivable.
+
+## Question
+
+Quelle est la dérivée de $f(x) = \cos(x^2)$ ?
+
+- [ ] $-\sin(x^2)$
+- [x] $-2x\sin(x^2)$
+- [ ] $2x\cos(x^2)$
+- [ ] $\sin(2x)$
+
+> $(\cos u)' = -u'\sin u$.

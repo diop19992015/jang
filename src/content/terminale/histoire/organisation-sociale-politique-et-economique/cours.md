@@ -53,7 +53,7 @@ Les castes ne sont pas des « classes » au sens moderne : on ne change pas de c
 
 ### Les associations d'âge et sociétés secrètes
 
-Le passage de l'enfance à l'âge adulte est encadré par des **associations d'âge** (le *kaad* des Wolof) et par des **sociétés secrètes** (le *Poro* chez les Mendé et les Kpelle, le *Sande* des femmes au Liberia, la *N'tomo* et le *Dooma* bambaras). Ces sociétés initient, éduquent, font respecter l'ordre et préservent les secrets du groupe.
+Le passage de l'enfance à l'âge adulte est encadré par des **associations d'âge** (les classes d'âge, ou *maas*, chez les Wolof) et par des **sociétés secrètes** (le *Poro* chez les Mendé et les Kpelle, le *Sande* des femmes au Liberia, le *N'domo* et le *Komo* bambaras). Ces sociétés initient, éduquent, font respecter l'ordre et préservent les secrets du groupe.
 
 ## L'organisation politique
 

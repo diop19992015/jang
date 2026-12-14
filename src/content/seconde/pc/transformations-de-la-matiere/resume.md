@@ -22,7 +22,7 @@ objectifs:
 | gaz → liquide | **condensation** |
 | solide ↔ gaz | **sublimation** / déposition |
 
-- Changement d’état = transformation **physique** (même espèce, nouvelles liaisons moléculaires seulement).
+- Changement d’état = transformation **physique** (même espèce : seules les interactions entre molécules changent).
 - $T_f$ et $T_e$ **constantes** pendant le changement (à pression constante).
 :::
 

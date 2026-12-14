@@ -112,22 +112,23 @@ Le littoral est un **système complet** : dunes, estuaires, mangroves, ports, p�
 
 :::
 
-## La montagne au Sénégal : le Fouta Djallon
+## Une montagne voisine du Sénégal : le Fouta-Djalon
 
 :::formule Le Fouta en un tableau
-| Critère | Le Fouta Djallon |
+| Critère | Le Fouta-Djalon |
 | --- | --- |
+| **Situation** | **Guinée**, au sud-est du Sénégal (contreforts jusqu’à Kédougou) |
 | **Altitude** | jusqu’à **1 538 m** |
-| **Nature** | plateaux et collines sur **socle ancien** (granit, gneiss) |
-| **Climat** | tropical soudanien, pluies d’hivernage |
+| **Nature** | plateaux de **grès** posés sur un **socle ancien** (granit, gneiss) |
+| **Climat** | tropical humide d’altitude, fortes pluies d’hivernage |
 | **Végétation** | savane arbustive, forêts de galerie le long des rivières |
-| **Activités** | **élevage** (ovins, caprins), mil, arachide |
-| **Rôle** | **château d’eau** : naissance du Sénégal, de la Gambie et de la Casamance |
+| **Activités** | **élevage** (bovins N’Dama, petits ruminants), fonio, riz, agrumes |
+| **Rôle** | **château d’eau** : naissance du **Bafing** (branche mère du fleuve Sénégal) et de la **Gambie** |
 | **Risques** | **érosion** des pentes, surexploitation des pâturages |
 :::
 
 :::remarque Une montagne douce, pas des Alpes
-Le Fouta n’a ni neige ni étages alpins : c’est une montagne **tropicale**, dont l’altitude suffit pourtant à capter les pluies. C’est la preuve que l’étagement **s’adapte à la latitude** : au Sénégal, la « montagne » s’arrête à la savane et aux plateaux d’élevage.
+Le Fouta n’a ni neige ni étages alpins : c’est une montagne **tropicale**, dont l’altitude suffit pourtant à capter les pluies. C’est la preuve que l’étagement **s’adapte à la latitude** : en Afrique de l’Ouest, la « montagne » s’arrête à la savane et aux plateaux d’élevage.
 
 :::
 
@@ -169,4 +170,4 @@ La montagne est **occupée** : villages en terrasses, élevage, barrages, touris
 - Risques : **avalanches**, glissements, érosion des pentes.
 - Littoral : **plages, falaises, estuaires, deltas, mangroves** ; activités : **pêche**, **tourisme**, ports, saliculture.
 - Menaces : **érosion côtière**, montée des eaux, envasement, destruction de la **mangrove** ; réponses : digues, protection, coopération **CEDEAO**.
-- Sénégal : **Fouta** (montagne douce, élevage) et **côtes** de Dakar à Casamance (tourisme, pêche, mangrove).
+- Sénégal et voisins : **Fouta-Djalon** guinéen (montagne douce, élevage, château d’eau) et **côtes** sénégalaises de Dakar à la Casamance (tourisme, pêche, mangrove).

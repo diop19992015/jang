@@ -14,7 +14,7 @@ indices:
 
 **Document B.** « En 1867, les Foulani du Fouta envahirent le pays et prirent Kansala ; le royaume du Kaabu fut détruit et le mansa tué. » (D’après une chronique ouest-africaine.)
 
-**Document C.** Carte : le sud du Sénégal et la Guinée-Bissau, avec le territoire du Gaabu (Casamance, Sutu), les routes de l’or et du kola, et le Fouta-Djalon à l’est.
+**Document C.** Carte : le sud du Sénégal et la Guinée-Bissau, avec le territoire du Gaabu (Casamance, Kansala), les routes de l’or et du kola, et le Fouta-Djalon à l’est.
 
 **Partie A.** (4 points)
 1. Identifiez la nature de chaque document.
@@ -46,7 +46,7 @@ Cause **extérieure** : le document B nomme les **Foulani du Fouta-Djalon**, roy
 
 **4. Rédaction (2 pts).**
 
-L’empire du Gaabu est un royaume **mandingue** né comme **province de l’empire du Mali** au XIIIe siècle, devenu indépendant au XVe siècle. Il couvre l’actuelle **Casamance**, la **Guinée-Bissau** et la **Guinée**, avec pour capitale **Sutu**. Sa société réunit mandingues, peuls, diolas et balantes, sous l’autorité du **mansa**, avec des castes de griots et de forgerons. Son économie repose sur l’agriculture (mil, riz, igname), l’élevage, l’**or** et la **noix de kola**, échangés avec les **Portugais** dès le XVIe siècle. Le royaume disparaît en **1867** : les armées du **Fouta-Djalon** prennent **Kansala** et détruisent Sutu. Son héritage survit dans la langue **mandingue** et la mémoire des griots de Casamance.
+L’empire du Gaabu est un royaume **mandingue** né comme **province de l’empire du Mali** au XIIIe siècle, devenu indépendant au XVe siècle. Il couvre l’actuelle **Casamance**, la **Guinée-Bissau** et la **Guinée**, avec pour capitale **Kansala**. Sa société réunit mandingues, peuls, diolas et balantes, sous l’autorité du **mansa**, avec des castes de griots et de forgerons. Son économie repose sur l’agriculture (mil, riz, igname), l’élevage, l’**or** et la **noix de kola**, échangés avec les **Portugais** dès le XVIe siècle. Le royaume disparaît en **1867** : les armées du **Fouta-Djalon** prennent et détruisent **Kansala**, la capitale. Son héritage survit dans la langue **mandingue** et la mémoire des griots de Casamance.
 
 **Barème.**
 - Question 1 : 2 pts (écrite 0,5, écrite 0,5, cartographique 0,5, cohérence 0,5).

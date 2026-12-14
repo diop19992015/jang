@@ -39,9 +39,9 @@ L’**acrosome** est une vésicule située à l’avant du spermatozoïde, form�
 **4. La monospermie.**
 
 La **monospermie** est le phénomène par lequel **un seul spermatozoïde** pénètre l’ovule ; les autres sont exclus. Trois barrières successives :
-- **La zone pellucide modifiée** : les enzymes du premier spermatozoïde altèrent la zone et détruisent ses **récepteurs** : les spermatozoïdes suivants ne peuvent plus s’y fixer ;
-- **La barrière corticale** : 1 à 2 minutes après la pénétration, les **granules corticaux** libèrent des enzymes qui **durcissent** la membrane de l’ovule et détachent la zone pellucide ;
-- **Le blocage électrique** : la **dépolarisation** rapide de la membrane de l’ovule (quelques minutes) empêche la fusion d’une nouvelle membrane de spermatozoïde.
+- **Le blocage électrique** : la **dépolarisation** rapide (quelques secondes) de la membrane de l’ovocyte gêne la fusion d’une nouvelle membrane de spermatozoïde ;
+- **La réaction corticale** : en quelques minutes, les **granules corticaux** de l’ovocyte libèrent leurs enzymes sous la zone pellucide ;
+- **La zone pellucide modifiée** : ces enzymes **durcissent** la zone et détruisent ses **récepteurs** : les spermatozoïdes suivants ne peuvent plus s’y fixer.
 
 **5. Conséquence d’une polyspermie.**
 

@@ -22,7 +22,7 @@ En métaphase, les chromosomes sont **maximumment condensés** : ils sont courts
 | --- | --- |
 | Nombre total | **46 chromosomes** = 23 paires |
 | Autosomes | 22 paires (n° 1 à 22, classés par taille décroissante) |
-| Sex chromosomes | 1 paire : **XX** (femme) ou **XY** (homme) |
+| Chromosomes sexuels | 1 paire : **XX** (femme) ou **XY** (homme) |
 | Un chromosome répliqué | 2 chromatides = **1 seul** chromosome (1 centromère) |
 :::
 

@@ -39,7 +39,7 @@ indices:
 | --- | --- |
 | Voir les chromosomes rouges en mitose | **coloration** à la fuchsine phéniquée |
 | Isoler les mitochondries | **centrifugation différentielle** (fraction à 10 000 × g) |
-| Suivre le parcours du CO₂ | **traceur radioactif** (¹⁴C) et autocographie |
+| Suivre le parcours du CO₂ | **traceur radioactif** (¹⁴C) et autoradiographie |
 | Distinguer une membrane de 8 nm | **microscope électronique** (résolution 0,1 nm) |
 
 **3. Grossissement.**

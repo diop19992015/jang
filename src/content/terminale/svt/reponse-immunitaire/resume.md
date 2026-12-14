@@ -24,7 +24,7 @@ Immédiate, non spécifique, **sans mémoire** ; les macrophages **présentent**
 $$
 \text{LB + antigène (+ LT}_h\text{)} \to \text{plasmocytes} \to \textbf{anticorps} \to \text{neutralisation, opsonisation, complément}
 $$
-Cible : antigènes **libres** (extracellulaires). Le plasmocyte sécrète aussi des **lymphocytes mémoires**.
+Cible : antigènes **libres** (extracellulaires). Les LB activés donnent aussi des **lymphocytes B mémoires**.
 :::
 
 :::formule Réponse cellulaire (LTc)

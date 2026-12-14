@@ -45,7 +45,7 @@ Le magma naît dans le **manteau** et la **base de la croûte**, là où la temp
 | Texture | **cristallin** : gros cristaux visibles | **à pâte fine** : cristaux microscopiques ou absents |
 | Couleur | claire à mi-ton (quartz, feldspath) | **sombre** (minéraux ferromagnésiens) |
 | Minéraux | quartz, feldspath, micas | pyroxène, olivine, plagioclase |
-| Exemples / lieux | massifs de l’est, Dakar–Bambilor | **Cap-Vert**, Bandia, fonds océaniques |
+| Exemples / lieux | massifs du sud-est (Kédougou, Saraya) | presqu’île du **Cap-Vert** (Dakar), Diack, fonds océaniques |
 :::
 
 :::definition Texture
@@ -88,7 +88,7 @@ $$
 :::
 
 :::remarque Le basalte au Sénégal
-Le Sénégal continental est pauvre en roches volcaniques, mais l’**archipel du Cap-Vert** (volcans récents) et les formations de **Bandia** illustrent le basalte. Le basalte est aussi la roche des **fonds océaniques**, là où les plaques s’écartent et où le magma remonte.
+Le Sénégal continental est pauvre en roches volcaniques, mais la **presqu’île du Cap-Vert** (Dakar : Mamelles, Gorée, volcans éteints) et les carrières de **Diack** (région de Thiès) illustrent le basalte. Le basalte est aussi la roche des **fonds océaniques**, là où les plaques s’écartent et où le magma remonte.
 :::
 
 ## Ce qu’il faut retenir

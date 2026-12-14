@@ -38,7 +38,7 @@ Quelle est la base la plus forte ?
 
 ## Question
 
-Que se passe-t-il quand on ajoute du chlorhydrique à une solution de triméthylamine ?
+Que se passe-t-il quand on ajoute de l’acide chlorhydrique à une solution de triméthylamine ?
 
 - [ ] Il se forme $(CH_3)_3N^+Cl^-$ et le $HCl$ est réduit
 - [ ] Il se forme du méthane et de l’azote
@@ -46,3 +46,135 @@ Que se passe-t-il quand on ajoute du chlorhydrique à une solution de triméthyl
 - [ ] Rien : une base ne réagit pas avec un acide
 
 > La base capte le proton : $(CH_3)_3N + HCl \rightarrow (CH_3)_3NH^+Cl^-$. C’est une réaction acido-basique classique donnant un sel ionique soluble.
+
+## Question
+
+Quelle est la classe de la diéthylamine $(C_2H_5)_2NH$ ?
+
+- [ ] Primaire
+- [x] Secondaire
+- [ ] Tertiaire
+- [ ] Ce n'est pas une amine
+
+> L'azote est lié à deux groupes carbonés.
+
+## Question
+
+Quelle est la formule générale d'une amine saturée non cyclique ?
+
+- [ ] $C_nH_{2n}N$
+- [x] $C_nH_{2n+3}N$
+- [ ] $C_nH_{2n+1}N$
+- [ ] $C_nH_{2n+2}N_2$
+
+> Exemple : la méthylamine $CH_5N$.
+
+## Question
+
+Combien d'amines isomères ont pour formule brute $C_2H_7N$ ?
+
+- [ ] Une
+- [x] Deux
+- [ ] Trois
+- [ ] Quatre
+
+> L'éthylamine (primaire) et la diméthylamine (secondaire).
+
+## Question
+
+D'où vient le caractère basique des amines ?
+
+- [ ] De la présence d'ions $OH^-$ dans la molécule
+- [x] Du doublet non liant de l'atome d'azote, qui peut capter un proton
+- [ ] De la présence d'un atome d'oxygène
+- [ ] Du groupe carboxyle
+
+> C'est le même mécanisme que pour l'ammoniac.
+
+## Question
+
+Pourquoi l'aniline est-elle une base plus faible que les amines aliphatiques ?
+
+- [ ] Parce qu'elle contient de l'oxygène
+- [x] Parce que le doublet de l'azote est délocalisé sur le cycle benzénique
+- [ ] Parce qu'elle est plus lourde
+- [ ] Parce qu'elle est insoluble dans tous les solvants
+
+> Ce doublet est donc moins disponible pour capter un proton.
+
+## Question
+
+Une solution de méthylamine à $0{,}1\ \mathrm{mol\cdot L^{-1}}$ a $pK_b = 3{,}4$. Quel est son pH environ ?
+
+- [ ] $13$
+- [x] $11{,}8$
+- [ ] $9{,}2$
+- [ ] $7$
+
+> $[OH^-] = \sqrt{10^{-3{,}4} \times 0{,}1} = 10^{-2{,}2}$, donc $pH = 14 - 2{,}2 = 11{,}8$.
+
+## Question
+
+Quelle odeur caractéristique ont les amines légères ?
+
+- [ ] Une odeur de rose
+- [x] Une odeur de poisson
+- [ ] Aucune odeur
+- [ ] Une odeur de vinaigre
+
+> La triméthylamine est responsable de l'odeur du poisson.
+
+## Question
+
+Quelle couleur prend la phénolphtaléine dans une solution de méthylamine ?
+
+- [ ] Incolore
+- [x] Rose
+- [ ] Jaune
+- [ ] Bleue
+
+> La solution est basique, de pH supérieur à 10.
+
+## Question
+
+Que produit une amine primaire qui réagit avec un chlorure d'acyle ?
+
+- [ ] Un ester
+- [x] Un amide N-substitué
+- [ ] Un alcool
+- [ ] Un alcène
+
+> La réaction est rapide et totale.
+
+## Question
+
+Que produit l'action d'un iodoalcane sur une amine ?
+
+- [ ] Un ester
+- [x] Une amine de classe supérieure (puis un ion ammonium quaternaire)
+- [ ] Un acide carboxylique
+- [ ] De l'ammoniac
+
+> L'amine joue le rôle de nucléophile : c'est la réaction d'Hofmann.
+
+## Question
+
+Quel est le nom de $(C_2H_5)_3N$ ?
+
+- [ ] Éthylamine
+- [ ] Diéthylamine
+- [x] Triéthylamine
+- [ ] Propylamine
+
+> C'est une amine tertiaire.
+
+## Question
+
+Quelle est la formule d'un ion ammonium quaternaire ?
+
+- [ ] $RNH_3^+$
+- [x] $R_4N^+$
+- [ ] $R_3N$
+- [ ] $NH_4^+$
+
+> L'azote est lié à quatre groupes carbonés.

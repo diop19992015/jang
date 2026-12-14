@@ -46,3 +46,135 @@ Quel est le rôle d’un catalyseur ?
 - [ ] Il déplace l’équilibre vers les produits
 
 > Le catalyseur offre un mécanisme alternatif de plus faible $E_a$ : la réaction va plus vite, mais $\Delta H$, la position de l’équilibre et la quantité de catalyseur ne changent pas — il est retrouvé intact à la fin.
+
+## Question
+
+Comment détermine-t-on la vitesse instantanée de formation d'un produit à une date $t$ ?
+
+- [ ] En divisant la concentration finale par la durée totale
+- [x] Par la pente de la tangente à la courbe $c(t)$ à cette date
+- [ ] Par l'aire sous la courbe
+- [ ] Par la valeur de la concentration à cette date
+
+> $v = \dfrac{dc}{dt}$.
+
+## Question
+
+Pourquoi la vitesse d'une réaction diminue-t-elle généralement au cours du temps ?
+
+- [ ] Parce que la température augmente
+- [x] Parce que la concentration des réactifs diminue
+- [ ] Parce que le catalyseur est consommé
+- [ ] Parce que le volume augmente
+
+> Les chocs efficaces entre réactifs deviennent moins fréquents.
+
+## Question
+
+Qu'est-ce que le temps de demi-réaction ?
+
+- [ ] La moitié de la durée totale de la réaction
+- [x] La durée au bout de laquelle l'avancement atteint la moitié de sa valeur finale
+- [ ] La durée nécessaire pour doubler la vitesse
+- [ ] La durée de vie d'un catalyseur
+
+> Il permet de comparer rapidement des cinétiques.
+
+## Question
+
+La concentration d'un réactif passe de $0{,}10$ à $0{,}04\ \mathrm{mol\cdot L^{-1}}$ en $20\ \mathrm{min}$. Quelle est la vitesse moyenne de disparition ?
+
+- [ ] $0{,}06\ \mathrm{mol\cdot L^{-1}\cdot min^{-1}}$
+- [x] $3 \times 10^{-3}\ \mathrm{mol\cdot L^{-1}\cdot min^{-1}}$
+- [ ] $2 \times 10^{-3}\ \mathrm{mol\cdot L^{-1}\cdot min^{-1}}$
+- [ ] $0{,}5\ \mathrm{mol\cdot L^{-1}\cdot min^{-1}}$
+
+> $v = 0{,}06 / 20$.
+
+## Question
+
+Pour la réaction $2\,H_2O_2 \rightarrow 2\,H_2O + O_2$, quelle relation lie les vitesses ?
+
+- [ ] $v(O_2) = 2\,v(H_2O_2)$
+- [x] $v(O_2) = \dfrac{1}{2}\,v(H_2O_2)$
+- [ ] $v(O_2) = v(H_2O_2)$
+- [ ] $v(O_2) = 4\,v(H_2O_2)$
+
+> Il se forme une mole de dioxygène quand deux moles d'eau oxygénée disparaissent.
+
+## Question
+
+Qu'est-ce qu'une trempe ?
+
+- [ ] Un chauffage brutal du mélange
+- [x] Un refroidissement brutal (avec de l'eau glacée) qui bloque pratiquement la réaction avant un dosage
+- [ ] L'ajout d'un catalyseur
+- [ ] Une filtration
+
+> On peut ainsi doser un prélèvement à un instant précis.
+
+## Question
+
+Qu'est-ce que l'énergie d'activation ?
+
+- [ ] L'énergie libérée par la réaction
+- [x] L'énergie minimale que doivent avoir les réactifs lors d'un choc pour réagir
+- [ ] L'énergie du catalyseur
+- [ ] L'énergie de la lumière
+
+> Un catalyseur l'abaisse.
+
+## Question
+
+Qu'est-ce qu'une catalyse hétérogène ?
+
+- [ ] Le catalyseur et les réactifs sont dans la même phase
+- [x] Le catalyseur et les réactifs sont dans des phases différentes (par exemple un solide et des gaz)
+- [ ] La réaction n'a pas de catalyseur
+- [ ] Le catalyseur est une enzyme
+
+> Le pot catalytique des voitures en est un exemple.
+
+## Question
+
+Quel nom donne-t-on aux catalyseurs biologiques ?
+
+- [ ] Les hormones
+- [x] Les enzymes
+- [ ] Les vitamines
+- [ ] Les sels minéraux
+
+> Ce sont des protéines très spécifiques.
+
+## Question
+
+Pourquoi conserve-t-on les aliments au réfrigérateur ?
+
+- [ ] Pour augmenter la vitesse des réactions
+- [x] Parce que la basse température ralentit les réactions de dégradation
+- [ ] Pour les sécher
+- [ ] Pour les rendre plus acides
+
+> La température est un facteur cinétique.
+
+## Question
+
+Qu'est-ce qu'une autocatalyse ?
+
+- [ ] Une réaction sans réactif
+- [x] Une réaction catalysée par l'un de ses propres produits
+- [ ] Une réaction qui s'arrête seule
+- [ ] Une réaction à température constante
+
+> Exemple : les ions $Mn^{2+}$ formés dans l'oxydation de l'acide oxalique par les ions permanganate.
+
+## Question
+
+Pourquoi les aliments cuisent-ils plus vite dans une cocotte-minute ?
+
+- [ ] Parce qu'il y a moins d'eau
+- [x] Parce que l'eau y bout à une température plus élevée
+- [ ] Parce que la pression diminue
+- [ ] Parce qu'on ajoute un catalyseur
+
+> La température dépasse $100\ {}^{\circ}\mathrm{C}$, ce qui accélère les réactions de cuisson.

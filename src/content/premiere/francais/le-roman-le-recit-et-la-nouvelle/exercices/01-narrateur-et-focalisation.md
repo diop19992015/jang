@@ -20,7 +20,7 @@ Pour chacun des extraits, indiquez : (a) la position du narrateur, (b) le point 
 
 **1.** Le narrateur dit **je** et vit l’histoire : position **homodiégétique** (interne). On ne connaît que ce qu’il voit et ressent → **focalisation interne / première personne**. Effet : intimité, subjectivité, le lecteur éprouve l’attente avec le personnage.
 
-**2.** Le narrateur est hors de l’histoire (hétérodiagétique) et rapporte successivement les pensées de **deux** personnages (Fatou, puis son frère) : **troisième personne omniscient**. Effet : le lecteur sait ce que les personnages ignorent l’un de l’autre — d’où un effet de **symétrie** et d’ironie dramatique.
+**2.** Le narrateur est hors de l’histoire (hétérodiégétique) et rapporte successivement les pensées de **deux** personnages (Fatou, puis son frère) : **troisième personne omniscient**. Effet : le lecteur sait ce que les personnages ignorent l’un de l’autre — d’où un effet de **symétrie** et d’ironie dramatique.
 
 **3.** Le narrateur décrit uniquement des **actes observables**, sans aucune pensée ni commentaire : **point de vue objectif** (ou camera). Effet : doute, objectivité apparente ; le lecteur doit interpréter lui-même les motivations de l’homme.
 

@@ -24,7 +24,7 @@ $$
 $$
 
 - **Émission** : $E_p > E_q$, l’atome redescend, photon émis.
-- **Absorption** : $E_p > E_q$, l’atome monte, photon absorbé.
+- **Absorption** : l’atome monte du niveau $E_q$ au niveau $E_p > E_q$, photon absorbé.
 :::
 
 :::formule Niveaux de l’hydrogène

@@ -46,3 +46,135 @@ Quel est le rôle principal des IgA présentes dans le lait maternel ?
 - [ ] Fabriquer le lait dans les alvéoles
 
 > Les **IgA** sont des anticorps sécrétés qui restent dans le tube digestif du nourrisson : ils neutralisent les microbes et complètent l’immunité encore immature du bébé. C’est un cas d’**immunité passive** apportée par la mère, surtout abondante dans le **colostrum**.
+
+## Question
+
+Quelles cellules du sein fabriquent le lait ?
+
+- [ ] Les cellules du tissu adipeux
+- [x] Les cellules des alvéoles de la glande mammaire
+- [ ] Les cellules du mamelon
+- [ ] Les cellules musculaires de la poitrine
+
+> Le lait est ensuite conduit par les canaux galactophores.
+
+## Question
+
+Le volume des seins détermine-t-il la quantité de lait ?
+
+- [ ] Oui, des seins plus gros donnent plus de lait
+- [x] Non, le volume dépend surtout du tissu adipeux
+- [ ] Oui, toujours
+- [ ] Seulement chez les jeunes mères
+
+> C'est la stimulation par les tétées qui règle la production.
+
+## Question
+
+Quel est le rôle des cellules myoépithéliales ?
+
+- [ ] Fabriquer le lait
+- [x] Se contracter autour des alvéoles pour éjecter le lait
+- [ ] Produire de la prolactine
+- [ ] Stocker les graisses
+
+> Elles répondent à l'ocytocine.
+
+## Question
+
+Qu'est-ce que le colostrum ?
+
+- [ ] Le lait produit après six mois
+- [x] Le premier lait, sécrété les premiers jours après l'accouchement, très riche en anticorps
+- [ ] Un lait artificiel
+- [ ] Une hormone de la lactation
+
+> Il protège le nouveau-né contre les infections.
+
+## Question
+
+Jusqu'à quel âge l'OMS recommande-t-elle l'allaitement maternel exclusif ?
+
+- [ ] 1 mois
+- [x] 6 mois
+- [ ] 2 ans
+- [ ] 3 mois
+
+> L'allaitement peut ensuite continuer avec d'autres aliments jusqu'à 2 ans ou plus.
+
+## Question
+
+Pourquoi la production de lait augmente-t-elle avec la fréquence des tétées ?
+
+- [ ] Parce que le bébé apporte du lait
+- [x] Parce que la succion stimule la libération de prolactine
+- [ ] Parce que les tétées font grossir les seins
+- [ ] Parce que la mère boit plus
+
+> Plus le bébé tète, plus la glande produit.
+
+## Question
+
+Quelle chute hormonale permet le démarrage de la lactation après l'accouchement ?
+
+- [ ] La chute de la prolactine
+- [x] La chute des œstrogènes et de la progestérone, après l'expulsion du placenta
+- [ ] La chute de l'ocytocine
+- [ ] La chute de l'insuline
+
+> Ces hormones placentaires freinaient la sécrétion de lait.
+
+## Question
+
+Quel bénéfice l'allaitement apporte-t-il à la mère ?
+
+- [ ] Il augmente le risque de cancer du sein
+- [x] Il aide l'utérus à retrouver sa taille et diminue le risque de certains cancers
+- [ ] Il empêche toute fatigue
+- [ ] Il provoque une nouvelle grossesse
+
+> L'ocytocine libérée pendant la tétée fait aussi contracter l'utérus.
+
+## Question
+
+Pourquoi l'allaitement retarde-t-il souvent le retour des règles ?
+
+- [ ] Parce que le lait contient des hormones sexuelles
+- [x] Parce que la prolactine freine la sécrétion des hormones qui déclenchent l'ovulation
+- [ ] Parce que l'utérus est absent
+- [ ] Parce que le bébé consomme les ovules
+
+> C'est l'aménorrhée de lactation, qui n'est pas une contraception fiable à elle seule.
+
+## Question
+
+Pourquoi le lait maternel est-il adapté au nourrisson ?
+
+- [ ] Parce qu'il est toujours stérile et sans nutriments
+- [x] Parce que sa composition en nutriments, en eau et en anticorps correspond à ses besoins
+- [ ] Parce qu'il contient beaucoup de fer ajouté
+- [ ] Parce qu'il remplace les vaccins
+
+> Il est aussi toujours disponible, à bonne température et sans coût.
+
+## Question
+
+Que peut déclencher le seul cri du bébé chez sa mère ?
+
+- [ ] La production de prolactine uniquement
+- [x] L'éjection du lait par libération d'ocytocine
+- [ ] L'arrêt de la lactation
+- [ ] L'ovulation
+
+> Ce réflexe passe par le système nerveux et l'hypothalamus.
+
+## Question
+
+Quel type de rétroaction gouverne le réflexe d'éjection du lait ?
+
+- [ ] Une rétroaction négative
+- [x] Une rétroaction positive : la succion libère l'ocytocine, qui renforce l'éjection et la tétée
+- [ ] Aucune rétroaction
+- [ ] Une régulation par l'insuline
+
+> Le réflexe s'arrête quand le bébé cesse de téter.

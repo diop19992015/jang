@@ -73,7 +73,7 @@ Un roman épistolaire est un roman écrit sous forme de **lettres** : le personn
 :::
 
 :::exemple Le cadre du récit
-Le roman s’ouvre à **Dakar**, pendant le **mirasse**, la période de quarante jours de deuil que Ramatoulaye doit passer chez elle, la tête recouverte d’un pagne noir. C’est pendant cette retraite qu’elle décide d’écrire à son amie **Aïssatou**, restée aux États-Unis : toute l’œuvre est cette longue lettre.
+Le roman s’ouvre à **Dakar**, après la mort de Modou Fall : Ramatoulaye vit sa **réclusion de veuve** (quatre mois et dix jours de deuil), recluse chez elle. Elle assiste aussi au **mirasse**, le partage de l’héritage qui dévoile les secrets du défunt. C’est pendant cette retraite qu’elle décide d’écrire à son amie **Aïssatou**, restée aux États-Unis : toute l’œuvre est cette longue lettre.
 :::
 
 :::methode Lire un roman épistolaire
@@ -153,7 +153,7 @@ Donner son avis, ce n’est pas dire « j’ai aimé » ou « je n’ai pas aim�
 
 - Lire une œuvre intégrale, c’est suivre l’histoire entière : **situer → résumer → personnages → thèmes → avis**.
 - *Une si longue lettre* de **Mariama Bâ**, publié en **1979** à Dakar, est un **roman épistolaire** primé du **Prix Noma 1980**.
-- Tout le roman est une **lettre de Ramatoulaye à Aïssatou**, écrite pendant le **mirasse**, après la mort de son mari **Modou Fall**.
+- Tout le roman est une **lettre de Ramatoulaye à Aïssatou**, écrite pendant son **deuil de veuve**, après la mort de son mari **Modou Fall**.
 - Deux couples, deux réactions : **Ramatoulaye reste**, **Aïssatou divorce** ; Mawdo et Modou prennent chacun une seconde épouse.
 - Grands thèmes : **polygamie, condition de la femme, éducation, décolonisation des esprits, amitié, amour et famille**.
 - Donner son avis : **thèse → deux arguments → preuves et citations → nuance → conclusion**.

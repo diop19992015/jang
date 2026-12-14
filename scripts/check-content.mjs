@@ -57,6 +57,10 @@ let chapitres = 0;
 let preparations = 0;
 let exercices = 0;
 let questions = 0;
+// Objectif : 15 à 20 questions par quiz de leçon (les annales ne comptent pas).
+const QUIZ_CIBLE = 15;
+let quizLecons = 0;
+let quizCourts = 0;
 
 function fail(file, message) {
   errors.push(`${rel(file)} — ${message}`);
@@ -170,7 +174,24 @@ function checkQuiz(file, raw) {
     .filter(Boolean);
 
   if (blocks.length < 3) {
-    warn(file, `seulement ${blocks.length} question(s) (3 attendues pour la démo)`);
+    warn(file, `seulement ${blocks.length} question(s) (3 minimum)`);
+  }
+  if (!file.split(path.sep).join("/").includes("/annales/")) {
+    quizLecons += 1;
+    if (blocks.length < QUIZ_CIBLE) quizCourts += 1;
+  }
+  const vus = new Set();
+  for (const block of blocks) {
+    // Énoncé + options : deux « Quelle phrase est correcte ? » aux choix
+    // différents ne sont pas des doublons.
+    const enonce = block
+      .split("\n")
+      .filter((l) => !/^\s*>/.test(l))
+      .join(" ")
+      .replace(/\s+/g, " ")
+      .trim();
+    if (vus.has(enonce)) warn(file, `question en double : « ${enonce.slice(0, 60)} »`);
+    vus.add(enonce);
   }
 
   blocks.forEach((block, index) => {
@@ -382,6 +403,7 @@ console.log(`  chapitres : ${chapitres}`);
 console.log(`  en préparation : ${preparations}`);
 console.log(`  exercices : ${exercices}`);
 console.log(`  questions : ${questions}`);
+console.log(`  quiz de leçon à moins de ${QUIZ_CIBLE} questions : ${quizCourts} / ${quizLecons}`);
 
 if (warnings.length) {
   console.log(`\nAvertissements (${warnings.length}) :`);

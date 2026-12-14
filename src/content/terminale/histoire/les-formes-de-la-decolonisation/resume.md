@@ -17,7 +17,7 @@ objectifs:
 | --- | --- | --- |
 | Moyens | Lois, référendums, conférences, accords | Guérilla, insurrection, révolution |
 | Exemples | Inde (1947), Maroc-Tunisie (1956), Guinée (1958), **Sénégal (1960)** | Indochine (1946-1954), **Algérie (1954-1962)**, Kenya, Angola |
-| Coût humain | Quasi nul | Très lourd |
+| Coût humain | Plus faible (sauf les violences du partage de l’Inde) | Très lourd |
 | Rôle de la métropole | Elle accorde / transfère les pouvoirs | Elle cède sous la pression des armes et de l’opinion |
 | Issue | Coopération après l’indépendance | Rupture, parfois trauma durable |
 :::

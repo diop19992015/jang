@@ -36,10 +36,10 @@ $$
 | --- | --- |
 | Masse molaire | augmente |
 | Point d’ébullition | augmente |
-| État à $20\ \degreeC$ | $n \leq 4$ gaz ; $5 \leq n \leq 17$ liquide ; $n \geq 18$ solide |
+| État à $20\ {}^{\circ}\mathrm{C}$ | $n \leq 4$ gaz ; $5 \leq n \leq 17$ liquide ; $n \geq 18$ solide |
 | Densité | $< 1$ (flottent sur l’eau) |
 
-Ex. : méthane $-161\ \degreeC$ (gaz), pentane $+36\ \degreeC$ (liquide), paraffine ($n \geq 18$) solide.
+Ex. : méthane $-161\ {}^{\circ}\mathrm{C}$ (gaz), pentane $+36\ {}^{\circ}\mathrm{C}$ (liquide), paraffine ($n \geq 18$) solide.
 :::
 
 ## Combustion

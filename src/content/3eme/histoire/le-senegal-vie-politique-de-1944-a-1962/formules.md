@@ -22,7 +22,7 @@
 | janv. 1957 | Création de l’UGTAN (centrale syndicale) | UGTAN |
 | 1957 | Mamadou Dia vice-président du conseil de gouvernement | Dia |
 | avril 1958 | Création de l’**UPS** (BPS + PSAS) | Senghor + Lamine Guèye |
-| sept. 1958 | Création du PAI (indépendance immédiate) | Majhmout Diop |
+| sept. 1957 | Création du PAI (indépendance immédiate) | Majhmout Diop |
 | 28 sept. 1958 | Référendum : le Sénégal vote « oui » | UPS |
 | 25 nov. 1958 | Proclamation de la **République du Sénégal** autonome | Dia |
 | 29-30 déc. 1958 | Congrès de Bamako : projet de Fédération du Mali | Senghor, Keïta |
@@ -48,7 +48,7 @@
 | SFIO / PSS / PSAS | 1923 → 1958 | Lamine Guèye | Fonctionnaires, citadins | Évolution dans le cadre français |
 | UDS | 1946 | section sénégalaise du RDA | Instituteurs, syndicalistes | Autonomie, puis indépendance |
 | BDS → BPS | 1948 → 1956 | Senghor, Mamadou Dia | Paysans, campagnes | Évolution progressive, fédération |
-| PAI | 1958 | Majhmout Diop | Intellectuels radicaux | Indépendance immédiate |
+| PAI | 1957 | Majhmout Diop | Intellectuels radicaux | Indépendance immédiate |
 | **UPS** | 1958 | Senghor (Lamine Guèye rallié) | Majorité du pays | Indépendance négociée |
 :::
 
@@ -79,7 +79,7 @@ SFIO (Lamine Guèye) + BDS (Senghor) → **UPS en 1958**. Avant cette union, les
 | **Léopold Sédar Senghor** | Député (1945), fondateur du BDS, président de l’Assemblée fédérale (1959), premier président du Sénégal (1960) |
 | **Mamadou Dia** | Vice-président du conseil de gouvernement (1957), président du Conseil (1960-1962), arrêté en décembre 1962 |
 | **Modibo Keïta** | Chef du gouvernement de la Fédération du Mali (1959-1960), premier président du Mali (1960) |
-| **Majhmout Diop** | Chef du PAI (1958), indépendance immédiate |
+| **Majhmout Diop** | Chef du PAI (1957), indépendance immédiate |
 | **Sembène Ousmane** | Écrivain : *Les Bouts de bois de Dieu* (1960) sur la grève des cheminots |
 :::
 

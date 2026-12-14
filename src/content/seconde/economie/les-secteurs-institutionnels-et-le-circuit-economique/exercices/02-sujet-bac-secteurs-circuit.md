@@ -16,7 +16,7 @@ indices:
 2. Une banque accorde un crédit de 5 millions FCFA à une coopérative.
 3. L’État paie les salaires des enseignants.
 4. Une usine exporte des conserves pour 100 millions FCFA.
-5. Une famille reçoit la Bourse de solidarité.
+5. Une famille reçoit la bourse de sécurité familiale.
 6. La SONES facture l’électricité aux ménages.
 7. Le Sénégal importe des machines pour 200 millions FCFA.
 
@@ -56,9 +56,9 @@ indices:
 - **Opération 6** : flux réel = électricité SONES → ménages ; contrepartie monétaire = facture des ménages → SONES (paiement).
 - **Opération 7** : flux réel = machines du reste du monde → économie nationale ; contrepartie monétaire = 200 millions FCFA en devises du Sénégal → l’exportateur étranger (importation).
 
-**4.** L’opération 3 (salaires) est un **échange avec contrepartie** : l’enseignant fournit un service (son travail) et reçoit un revenu en retour — le flux monétaire paie un facteur de production. L’opération 5 (Bourse de solidarité) est un **transfert sans contrepartie individuelle** : l’État redistribue un revenu prélevé (impôts) sans recevoir aucun bien ni service du bénéficiaire. Les deux sortent du budget de l’État, mais l’une rémunère un facteur, l’autre redistribue — c’est la distinction essentielle entre dépense de fonctionnement (salaires) et transferts sociaux.
+**4.** L’opération 3 (salaires) est un **échange avec contrepartie** : l’enseignant fournit un service (son travail) et reçoit un revenu en retour — le flux monétaire paie un facteur de production. L’opération 5 (bourse de sécurité familiale) est un **transfert sans contrepartie individuelle** : l’État redistribue un revenu prélevé (impôts) sans recevoir aucun bien ni service du bénéficiaire. Les deux sortent du budget de l’État, mais l’une rémunère un facteur, l’autre redistribue — c’est la distinction essentielle entre dépense de fonctionnement (salaires) et transferts sociaux.
 
-**5.** L’État **prélève** (impôts, taxes, cotisations) une partie des revenus circulant dans le circuit, puis **redistribue** : services publics gratuits (éducation, santé, routes) et transferts sociaux (Bourse de solidarité). Sur le circuit, cela crée deux flux : prélèvements des agents → APU, puis APU → agents (services et transferts). Conséquence : l’État **réoriente les flux** vers les usages collectifs et vers les ménages modestes, ce qui soutient la consommation et corrige en partie les inégalités ; mais si les dépenses dépassent les prélèvements, le circuit dégage un déficit public financé par l’endettement.
+**5.** L’État **prélève** (impôts, taxes, cotisations) une partie des revenus circulant dans le circuit, puis **redistribue** : services publics gratuits (éducation, santé, routes) et transferts sociaux (bourse de sécurité familiale). Sur le circuit, cela crée deux flux : prélèvements des agents → APU, puis APU → agents (services et transferts). Conséquence : l’État **réoriente les flux** vers les usages collectifs et vers les ménages modestes, ce qui soutient la consommation et corrige en partie les inégalités ; mais si les dépenses dépassent les prélèvements, le circuit dégage un déficit public financé par l’endettement.
 
 :::remarque Ce que le correcteur attend
 - Trois définitions exactes (1,5 points).

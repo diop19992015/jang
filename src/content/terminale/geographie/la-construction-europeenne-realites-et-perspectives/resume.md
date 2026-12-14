@@ -17,7 +17,7 @@ $$
 - **1951** : CECA — charbon et acier partagés entre six pays.
 - **1957** : traités de Rome, CEE — marché commun.
 - **1993** : traité de Maastricht — Union européenne, marché unique, citoyenneté.
-- **1999/2002** : euro (monnaie unique, aujourd’hui 20 pays).
+- **1999/2002** : euro (monnaie unique, aujourd’hui 21 pays).
 - **2004-2013** : grands élargissements vers l’Est.
 - **2020** : Brexit — départ du Royaume-Uni.
 :::
@@ -35,7 +35,7 @@ $$
 
 :::formule Les réalisations
 - **Marché unique** : 450 millions de consommateurs, libre circulation des biens, services, capitaux, personnes.
-- **Euro** : monnaie de 20 États membres.
+- **Euro** : monnaie de 21 États membres (la Bulgarie l’a adopté en 2026).
 - **Schengen** : frontières supprimées entre la plupart des membres.
 - **PAC** : politique agricole commune (aides aux agriculteurs).
 - **Erasmus** : échanges d’étudiants en Europe.
@@ -46,18 +46,18 @@ $$
 | Limite | Exemple |
 | --- | --- |
 | Divergences économiques | Allemagne riche vs Grèce, Roumanie |
-| Crise de la dette (2010) | austerité en Grèce, Portugal, Irlande |
+| Crise de la dette (2010) | austérité en Grèce, Portugal, Irlande |
 | Brexit (2020) | premier pays sortant |
 | Déficit démocratique | abstention aux élections européennes |
 | Immigration | gestion des frontières extérieures (Méditerranée) |
-| Division étrangère | lignes face à la Russie ou au Moyen-Orient |
+| Divisions en politique étrangère | positions différentes face à la Russie ou au Moyen-Orient |
 :::
 
 :::formule L’UE et le Sénégal
 - **1er partenaire commercial** du Sénégal (pêche, arachide, phosphates exportés).
 - Accords de **partenariat économique** : accès au marché sans droits de douane.
 - Coopération : énergie, éducation, migrations, aide au développement.
-- Dialogue **UE-CDEAO** sur le développement de l’Afrique de l’Ouest.
+- Dialogue **UE-CEDEAO** sur le développement de l’Afrique de l’Ouest.
 :::
 
 ## Méthode express
@@ -80,7 +80,7 @@ $$
 - **CECA** : communauté du charbon et de l’acier (1951).
 - **CEE** : communauté économique européenne (1957), futur marché commun.
 - **Marché unique / marché commun** : libre circulation des biens, services, capitaux, personnes.
-- **Euro** : monnaie unique de 20 États membres (gérée par la BCE).
+- **Euro** : monnaie unique de 21 États membres (gérée par la BCE).
 - **Schengen** : espace de suppression des contrôles aux frontières internes.
 - **PAC** : politique agricole commune.
 - **Erasmus** : programme d’échanges d’étudiants européens.

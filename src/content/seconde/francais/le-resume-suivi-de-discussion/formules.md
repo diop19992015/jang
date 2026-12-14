@@ -38,10 +38,10 @@ La longueur est le critère **objectif** du correcteur : hors fourchette, la not
 :::
 
 :::formule Le test de neutralité
-1. Y a-t-il un *je*, un *nous*, un *à mon avis* ? → **referrer**.
-2. Y a-t-il *« l’auteur a raison »* ? → **referrer** : c’est un avis.
+1. Y a-t-il un *je*, un *nous*, un *à mon avis* ? → **reformuler**.
+2. Y a-t-il *« l’auteur a raison »* ? → **reformuler** : c’est un avis.
 3. Y a-t-il une idée absente du texte ? → **couper**.
-4. Le texte dit-il *« selon l’auteur »* ? → **c’est autorisé** : c’est du rapport, pas du jugement.
+4. Y a-t-il *« l’auteur dit que »* ou *« selon l’auteur »* ? → **reformuler** avec la voix du texte (ces formules servent à la discussion).
 :::
 
 ## La discussion : les règles
@@ -111,5 +111,5 @@ Annonce : *« Cette idée, nous la montrerons d’abord…, puis nous la discute
 :::
 
 :::formule Mots de liaison pour la rédaction
-*Selon l’auteur… / Ce texte soutient que… / En effet… / Toutefois, on peut objecter que… / Ainsi, l’idée du texte est recevable à condition de…*
+Pour la discussion : *Selon l’auteur… / Ce texte soutient que… / En effet… / Toutefois, on peut objecter que… / Ainsi, l’idée du texte est recevable à condition de…*
 :::

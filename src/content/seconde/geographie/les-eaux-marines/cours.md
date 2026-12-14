@@ -161,7 +161,7 @@ Un **courant marin** est un déplacement d’eau, horizontal et vertical, qui tr
 :::
 
 :::exemple Le Sénégal, pays de l’upwelling
-Le long de la côte sénégalaise, les vents d’ouest et la rotation de la Terre chassent l’eau de surface vers le large : une eau **froide et riche en nutriments** remonte du fond. C’est l’**upwelling** (remontée d’eaux profondes). Il explique la présence du **plancton**, puis des bancs de **thon** et de **sardines** : la pêche, première exportation du pays, doit beaucoup à ce courant froid.
+Le long de la côte sénégalaise, les alizés venus du nord, qui soufflent le long de la côte, et la rotation de la Terre chassent l’eau de surface vers le large : une eau **froide et riche en nutriments** remonte du fond. C’est l’**upwelling** (remontée d’eaux profondes). Il explique la présence du **plancton**, puis des bancs de **thon** et de **sardines** : la pêche, première exportation du pays, doit beaucoup à ce courant froid.
 
 :::
 
@@ -179,7 +179,7 @@ Un courant **froid** peut aussi apporter des **brouillards** et, dans les régio
 | **Ports** | **Dakar** (transbordement, un des plus grands d’Afrique de l’Ouest) |
 | **Tourisme balnéaire** | **Saly**, Ngor, Cap-Skiring : plages et surf |
 | **Saliculture** | sel de **Palmarin** et des bordj (évaporation) |
-| **Ressources du sous-sol** | phosphates, sables noirs, sables bitumineux (Tidjikja) |
+| **Ressources du sous-sol** | phosphates, sables noirs (zircon de la Grande Côte), pétrole et gaz en mer (Sangomar, GTA) |
 | **Risques** | **érosion** côtière, submersion des quartiers bas de **Dakar** |
 :::
 

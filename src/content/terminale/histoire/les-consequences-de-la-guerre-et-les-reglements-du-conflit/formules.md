@@ -89,7 +89,7 @@ Trois mots-clés par conférence : **Téhéran = second front**, **Yalta = zones
 | Organe | Composition | Pouvoir |
 | --- | --- | --- |
 | Assemblée générale | Tous les membres | Résolutions consultatives (1 État = 1 voix) |
-| Conseil de sécurité | 15 membres (**5 permanents + veto**) | Décisions contraignantes, maintien de la paix |
+| Conseil de sécurité | 11 membres en 1945, 15 depuis 1965 (**5 permanents + veto**) | Décisions contraignantes, maintien de la paix |
 | Secrétariat général | Secrétaire général | Administration |
 | Cour internationale de Justice | 15 juges (La Haye) | Règlement pacifique des différends |
 :::

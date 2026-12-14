@@ -46,3 +46,135 @@ Pourquoi le royaume d’Axoum décline-t-il aux VIIe-Xe siècles ?
 - [ ] Parce que les stèles ont effondré l’économie
 
 > Deux causes combinées : extérieure (les routes de la mer Rouge et du Nil passent sous contrôle musulman, le commerce se raréfie) et intérieure (déboisement, érosion des sols, affaiblissement de l’État).
+
+## Question
+
+Quel était le principal port du royaume d'Axoum sur la mer Rouge ?
+
+- [ ] Alexandrie
+- [x] Adulis
+- [ ] Carthage
+- [ ] Zanzibar
+
+> Adulis reliait Axoum à l'Égypte romaine, à l'Arabie et à l'Inde.
+
+## Question
+
+Quelle langue écrivait-on à Axoum ?
+
+- [ ] L'arabe
+- [x] Le ge'ez
+- [ ] Le latin
+- [ ] Le swahili
+
+> Le ge'ez reste la langue liturgique de l'Église éthiopienne.
+
+## Question
+
+Vers quel siècle le roi Ezana adopte-t-il le christianisme ?
+
+- [ ] Ier siècle
+- [x] IVe siècle
+- [ ] VIIIe siècle
+- [ ] XIIe siècle
+
+> Les monnaies d'Ezana remplacent alors le croissant et le disque par la croix.
+
+## Question
+
+Qu'est-ce qui montre qu'Axoum était un État puissant et organisé ?
+
+- [ ] L'absence de commerce.
+- [x] La frappe de sa propre monnaie en or, en argent et en bronze.
+- [ ] L'absence de roi.
+- [ ] Le nomadisme de sa population.
+
+> C'est l'un des premiers États d'Afrique subsaharienne à battre monnaie.
+
+## Question
+
+Quels produits africains Axoum exportait-il ?
+
+- [ ] Du coton et du café uniquement
+- [x] De l'or, de l'ivoire, des peaux et de l'encens
+- [ ] Du pétrole et du charbon
+- [ ] Des armes à feu
+
+> Ces produits venaient de l'intérieur de l'Afrique et passaient par Adulis.
+
+## Question
+
+Quel royaume voisin Ezana soumet-il au IVe siècle ?
+
+- [ ] Le Ghana
+- [x] Le royaume de Koush (Méroé)
+- [ ] Le Mali
+- [ ] Le Zimbabwe
+
+> Une inscription d'Ezana raconte son expédition sur le Nil.
+
+## Question
+
+Un auteur du IIIe siècle classe Axoum parmi les quatre grands royaumes du monde. Lesquels sont les trois autres ?
+
+- [ ] Le Ghana, le Mali et le Songhaï
+- [x] Rome, la Perse et la Chine
+- [ ] L'Égypte, la Grèce et Carthage
+- [ ] L'Inde, le Japon et l'Arabie
+
+> Ce classement montre le prestige international d'Axoum.
+
+## Question
+
+Qui fut le premier évêque d'Axoum ?
+
+- [ ] Ezana
+- [x] Frumence
+- [ ] Kaleb
+- [ ] Constantin
+
+> Consacré par le patriarche d'Alexandrie, il lia l'Église éthiopienne à l'Égypte.
+
+## Question
+
+Quel roi d'Axoum intervient au VIe siècle de l'autre côté de la mer Rouge, au Yémen ?
+
+- [ ] Ezana
+- [x] Kaleb
+- [ ] Menelik II
+- [ ] Hailé Sélassié
+
+> Il étend un temps l'influence axoumite en Arabie du Sud.
+
+## Question
+
+Que devient une grande stèle d'Axoum emportée à Rome par l'Italie fasciste en 1937 ?
+
+- [ ] Elle est détruite.
+- [x] Elle est restituée à l'Éthiopie en 2005, puis redressée à Axoum.
+- [ ] Elle reste à Rome.
+- [ ] Elle est vendue à un musée américain.
+
+> Cette restitution est un symbole du retour du patrimoine africain.
+
+## Question
+
+Dans quels pays actuels se trouvait le royaume d'Axoum ?
+
+- [ ] Le Sénégal et le Mali
+- [x] L'Éthiopie et l'Érythrée
+- [ ] L'Égypte et la Libye
+- [ ] Le Kenya et la Tanzanie
+
+> Le royaume occupait les hautes terres du nord de l'Éthiopie.
+
+## Question
+
+Pourquoi l'expansion de l'islam au VIIe siècle affaiblit-elle Axoum ?
+
+- [ ] Parce qu'elle interdit l'agriculture.
+- [x] Parce que les routes commerciales de la mer Rouge passent sous le contrôle de puissances musulmanes.
+- [ ] Parce qu'Axoum devient musulman.
+- [ ] Parce que la population quitte l'Afrique.
+
+> Coupé du grand commerce, le royaume se replie vers l'intérieur.

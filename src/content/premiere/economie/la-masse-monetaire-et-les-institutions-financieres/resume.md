@@ -60,7 +60,7 @@ Remboursement du crédit → la monnaie est **détruite**.
 | Acteur | Rôle |
 | --- | --- |
 | **BCEAO** (Dakar, UEMOA, 8 pays) | émet la monnaie, supervise, politique monétaire |
-| **Banques commerciales** (BAO, BICIS…) | dépôts, crédits, paiements |
+| **Banques commerciales** (CBAO, SUNU Bank…) | dépôts, crédits, paiements |
 | **IMF** (caisses, mutuelles) | épargne et petits crédits au village |
 | **Wave, Orange Money** | opérateurs de **paiement** agréés |
 | **BRVM** (Abidjan) | marché financier de l’UEMOA |

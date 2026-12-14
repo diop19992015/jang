@@ -23,7 +23,7 @@ De bas en haut, on observe :
 
 - socle de gneiss et granites datant d’environ 2 Ga ;
 - grès et quartzites du Paléozoïque ;
-- phosphates du Campanien (~70 Ma) près de Thiès ;
+- phosphates du Lutétien (Éocène, ~45 Ma) près de Thiès ;
 - dunes et mangroves du Quaternaire.
 
 **Questions.**
@@ -50,8 +50,8 @@ Oui. Le niveau 2 (continental) est recouvert par le niveau 3 (marin) : c’est u
 **3. Les repères du document 2.**
 
 - **Gneiss et granites (~2 Ga)** → le **bouclier ouest-africain** : socle cristallin précambrien, ancienne racine des continents (est du pays).
-- **Grès et quartzites du Paléozoïque** → le **bassin sénégalo-mauritanien** : sédiments déposés dans un grand bassin de marge bien avant l’Atlantique.
-- **Phosphates du Campanien (~70 Ma)** → la **transgression crétacée** liée à l’**ouverture de l’Atlantique** : mer productive autour de Thiès, aujourd’hui asséchée.
+- **Grès et quartzites du Paléozoïque** → des **dépôts anciens** de l’est et du sud-est, en bordure du bouclier : une mer bien antérieure à l’ouverture de l’Atlantique.
+- **Phosphates du Lutétien (~45 Ma)** → une **transgression marine de l’Éocène** sur la marge atlantique : mer peu profonde et productive autour de Thiès, aujourd’hui disparue.
 - **Dunes et mangroves du Quaternaire** → les dépôts **récents** : climats secs/humides alternés, littoral actuel.
 
 **4. L’actualisme.**
@@ -67,7 +67,7 @@ Le principe d’actualisme (« le présent est la clé du passé ») permet d’
 
 :::erreur Les erreurs qui coûtent des points
 1. Citer un milieu **sans indices** : la moitié du barème est dans la justification.
-2. Oublier la **régession** : la colonne en finit en milieu continental.
-3. Dater les phosphates du Paléozoïque ou du Quaternaire : c’est le **Campanien (~70 Ma)**.
+2. Oublier la **régression** : la colonne en finit en milieu continental.
+3. Dater les phosphates du Paléozoïque, du Crétacé ou du Quaternaire : c’est l’**Éocène** (Lutétien, ~45 Ma).
 4. Confondre le socle précambrien (gneiss, granites) et le bassin sédimentaire (grès, phosphates).
 :::

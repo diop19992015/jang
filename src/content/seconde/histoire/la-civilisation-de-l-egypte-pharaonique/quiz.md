@@ -46,3 +46,135 @@ Quel est le lien entre l’Égypte et l’Afrique noire ?
 - [ ] Le Nil ne traverse pas l’Afrique
 
 > La Nubie, sur le haut Nil, est le voisin africain de l’Égypte : commerce de l’or, rivalités, mais aussi symboles et cultes partagés. L’Égypte est une civilisation africaine.
+
+## Question
+
+Que désignent les « Deux Terres » dont le pharaon est le maître ?
+
+- [ ] L'Égypte et la Nubie
+- [x] La Haute-Égypte (vallée, au sud) et la Basse-Égypte (delta, au nord)
+- [ ] L'Afrique et l'Asie
+- [ ] La terre et le ciel
+
+> Le pharaon porte la double couronne qui symbolise leur union.
+
+## Question
+
+Quelle était la capitale de l'Égypte sous l'Ancien Empire ?
+
+- [ ] Alexandrie
+- [x] Memphis
+- [ ] Le Caire
+- [ ] Méroé
+
+> Sous le Nouvel Empire, Thèbes devient la grande capitale religieuse.
+
+## Question
+
+À quoi servaient les pyramides de Gizeh ?
+
+- [ ] De greniers à blé
+- [x] De tombeaux pour les pharaons
+- [ ] De temples pour les fidèles
+- [ ] De palais royaux
+
+> La grande pyramide est celle de Khéops.
+
+## Question
+
+Quel était le rôle du scribe ?
+
+- [ ] Cultiver la terre.
+- [x] Écrire, compter, tenir les registres et les impôts pour l'administration.
+- [ ] Combattre dans l'armée.
+- [ ] Construire les bateaux.
+
+> Savoir écrire faisait du scribe un personnage respecté.
+
+## Question
+
+À partir de quelle plante les Égyptiens fabriquaient-ils leur support d'écriture ?
+
+- [ ] Le coton
+- [x] Le papyrus
+- [ ] Le baobab
+- [ ] Le lin
+
+> Le papyrus poussait en abondance dans les marais du delta.
+
+## Question
+
+Pourquoi les Égyptiens momifiaient-ils les morts ?
+
+- [ ] Pour les vendre.
+- [x] Pour conserver le corps nécessaire à la vie dans l'au-delà.
+- [ ] Pour éviter les maladies.
+- [ ] Par tradition militaire.
+
+> Le corps était vidé, séché dans le natron puis enveloppé de bandelettes.
+
+## Question
+
+Quel dieu égyptien règne sur le monde des morts ?
+
+- [ ] Ra
+- [x] Osiris
+- [ ] Amon
+- [ ] Horus
+
+> Le mort est jugé devant lui : son cœur est pesé.
+
+## Question
+
+Quel pharaon tente d'imposer le culte d'un dieu unique, Aton ?
+
+- [ ] Ramsès II
+- [x] Akhénaton
+- [ ] Khéops
+- [ ] Ménès
+
+> Après sa mort, les anciens cultes sont rétablis.
+
+## Question
+
+Quelle femme a régné comme pharaon au XVe siècle av. J.-C. ?
+
+- [ ] Néfertiti
+- [x] Hatchepsout
+- [ ] Cléopâtre Ier
+- [ ] Isis
+
+> Elle a organisé une expédition vers le pays de Pount.
+
+## Question
+
+Quel objet a permis à Champollion de déchiffrer les hiéroglyphes ?
+
+- [ ] Un papyrus médical
+- [x] La pierre de Rosette
+- [ ] Le masque de Toutankhamon
+- [ ] Le sphinx de Gizeh
+
+> Elle porte un même texte en hiéroglyphes, en démotique et en grec.
+
+## Question
+
+Contre quel peuple Ramsès II livre-t-il la bataille de Qadesh ?
+
+- [ ] Les Romains
+- [x] Les Hittites
+- [ ] Les Perses
+- [ ] Les Nubiens
+
+> Elle se conclut par l'un des plus anciens traités de paix connus.
+
+## Question
+
+Qui achève la conquête de l'Égypte en 30 av. J.-C. ?
+
+- [ ] Alexandre le Grand
+- [x] Rome
+- [ ] Les Arabes
+- [ ] Les Perses
+
+> Après la mort de Cléopâtre VII, l'Égypte devient une province romaine.

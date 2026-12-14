@@ -28,7 +28,7 @@ Une **fonction oxygénée** est un groupe d’atomes contenant de l’oxygène q
 | Aldéhyde | $\mathrm{-CHO}$ (en bout de chaîne) | éthanal $\mathrm{CH_3CHO}$ | **-al** |
 | Cétone | $\mathrm{>C=O}$ (au milieu) | propanone $\mathrm{CH_3COCH_3}$ | **-one** |
 | Acide carboxylique | $\mathrm{-COOH}$ | acide éthanoïque $\mathrm{CH_3COOH}$ | **-oïque** |
-| Ester | $\mathrm{-COO-}$ | méthyléthanoate | **-oate** |
+| Ester | $\mathrm{-COO-}$ | éthanoate de méthyle | **-oate** |
 :::
 
 :::methode Reconnaître la fonction en 4 étapes
@@ -67,7 +67,7 @@ L’aldéhyde est **oxydable** : c’est la base des essais caractéristiques (F
 
 :::formule Essai à la liqueur de Fehling
 $$
-\mathrm{R-CHO + 2\\ Cu^{2+} + 5\\ OH^- \rightarrow R-COO^- + Cu_2O \downarrow + 3\\ H_2O}
+\mathrm{R-CHO + 2\ Cu^{2+} + 5\ OH^- \rightarrow R-COO^- + Cu_2O \downarrow + 3\ H_2O}
 $$
 
 | Observation | Signification |

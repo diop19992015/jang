@@ -13,7 +13,7 @@ source: https://samacours.com/programmes/premiere/geographie
 ---
 
 :::remarque À quoi ça sert au BAC ?
-Les espaces d’intégration économique sont un **sujet de conclusion** très fréquent au BAC de géographie : « Les espaces d’intégration économique sont-ils un remède à la mondialisation inégale ? », « Montrez que la CEDEAO renforce la coopération ouest-africaine ». Tu dois **comparer plusieurs organisations** (CEDEAO, UEMOA, UE, ACEG), connaître leurs **dates, membres et objectifs**, et savoir les situer sur une carte. Les séries L, S1, S2, S3, S4 et S5 travaillent le même chapitre.
+Les espaces d’intégration économique sont un **sujet de conclusion** très fréquent au BAC de géographie : « Les espaces d’intégration économique sont-ils un remède à la mondialisation inégale ? », « Montrez que la CEDEAO renforce la coopération ouest-africaine ». Tu dois **comparer plusieurs organisations** (CEDEAO, UEMOA, UE, ACEUM), connaître leurs **dates, membres et objectifs**, et savoir les situer sur une carte. Les séries L, S1, S2, S3, S4 et S5 travaillent le même chapitre.
 
 :::
 
@@ -50,9 +50,9 @@ L’**intégration économique** est le processus par lequel des États réduise
 | --- | --- |
 | Nom | **Communauté économique des États de l’Afrique de l’Ouest** |
 | Création | **28 mai 1975**, à **Lagos** (Nigeria) |
-| Membres | **15 États** (Sénégal, Côte d’Ivoire, Nigeria, Ghana, Guinée, Mali…) |
+| Membres | **12 États** depuis 2025 (Sénégal, Côte d’Ivoire, Nigeria, Ghana, Guinée…) ; le Mali, le Burkina Faso et le Niger l’ont quittée |
 | Siège | **Abuja** (Nigeria) |
-| Marché | ≈ **420 millions** d’habitants |
+| Marché | ≈ **370 millions** d’habitants (12 pays) |
 | Niveau | **Marché commun** : libre circulation des personnes, des biens, des services et des capitaux |
 
 :::
@@ -71,7 +71,7 @@ Le Sénégal est membre fondateur de la CEDEAO. La libre-circulation permet aux 
 :::
 
 :::piege Attention à ne pas confondre
-**CEDEAO** (15 membres, marché commun, siège Abuja) et **UEMOA** (8 membres, union monétaire, siège Ouagadougou) se **chevauchent** : le Sénégal appartient aux deux. L’UEMOA utilise le **franc CFA**, la CEDEAO prépare l’**ECO**.
+**CEDEAO** (12 membres, marché commun, siège Abuja) et **UEMOA** (8 membres, union monétaire, siège Ouagadougou) se **chevauchent** : le Sénégal appartient aux deux. L’UEMOA utilise le **franc CFA**, la CEDEAO prépare l’**ECO**.
 
 :::
 
@@ -100,7 +100,7 @@ L’UEMOA est l’une des unions monétaires les plus avancées d’Afrique : ta
 | --- | --- |
 | Création | Traité de **Rome**, 1957 (CEE) ; traité de Maastricht, 1992 (UE) |
 | Membres | **27 États** (après le départ du Royaume-Uni en 2020) |
-| Monnaie | **euro** (20 pays) |
+| Monnaie | **euro** (21 pays) |
 | Marché intérieur | libre circulation des **personnes**, des **biens**, des **services**, des **capitaux** |
 | Niveau | **Union économique et monétaire** |
 
@@ -122,14 +122,14 @@ L’UE est le seul espace à être devenu une **union économique et monétaire*
 
 :::
 
-## L’ACEG (ex-ALENA) et les autres blocs
+## L’ACEUM (ex-ALENA) et les autres blocs
 
 :::formule Les grands blocs du monde
 | Bloc | Date | Membres | Caractéristique |
 | --- | --- | --- | --- |
 | **UE** | 1957 / 1992 | 27 pays | union économique et monétaire, euro |
-| **ACEG** (ex-ALENA) | **1994** | États-Unis, Canada, Mexique | libre-échange, marché de ≈ 500 millions d’habitants |
-| **CEDEAO** | 1975 | 15 pays | marché commun ouest-africain |
+| **ACEUM** (ex-ALENA) | **1994** | États-Unis, Canada, Mexique | libre-échange, marché de ≈ 500 millions d’habitants |
+| **CEDEAO** | 1975 | 12 pays | marché commun ouest-africain |
 | **UEMOA** | 1994 | 8 pays | union monétaire, franc CFA |
 | **UA** (Union africaine) | **2002** | 55 pays | organisation politique de tout le continent |
 | **ASEAN** | 1967 | 10 pays d’Asie du Sud-Est | marché commun asiatique |
@@ -166,7 +166,7 @@ L’**Union africaine** (2002, siège Addis-Abeba) regroupe les 55 États du con
 :::
 
 :::erreur Les erreurs qui coûtent des points
-1. Confondre **CEDEAO** (15 membres, 1975) et **UEMOA** (8 membres, 1994) : le Sénégal est dans les **deux**.
+1. Confondre **CEDEAO** (12 membres, 1975) et **UEMOA** (8 membres, 1994) : le Sénégal est dans les **deux**.
 2. Donner une **date sans année complète** (« 1975 » et non « 1975 environ »).
 3. Affirmer que l’UE et la CEDEAO ont le **même niveau** d’intégration : l’UE est une union économique et monétaire.
 4. Oublier de **situer** les espaces (carte) dans une question de commentaire.
@@ -177,8 +177,8 @@ L’**Union africaine** (2002, siège Addis-Abeba) regroupe les 55 États du con
 ## Ce qu’il faut retenir
 
 - L’intégration avance par étapes : **libre-échange → union douanière → marché commun → union économique**.
-- **CEDEAO** (1975, Lagos, 15 membres, Abuja) : marché commun ouest-africain, ≈ 420 millions d’habitants, libre circulation des personnes.
+- **CEDEAO** (1975, Lagos, 12 membres, Abuja) : marché commun ouest-africain, ≈ 350 millions d’habitants, libre circulation des personnes.
 - **UEMOA** (1994, 8 membres, Ouagadougou) : union monétaire, **franc CFA**, BCEAO.
 - **UE** (1957/1992, 27 membres, euro) : le modèle le plus abouti, union économique et monétaire.
-- **ACEG** (1994) : États-Unis, Canada, Mexique ; **UA** (2002) : 55 pays ; **ZLECAf** (2021) : marché continental africain.
+- **ACEUM** (1994) : États-Unis, Canada, Mexique ; **UA** (2002) : 55 pays ; **ZLECAf** (2021) : marché continental africain.
 - L’intégration élargit le marché et renforce le poids politique, mais elle ne supprime pas à elle seule l’**échange inégal**.

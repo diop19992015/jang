@@ -47,7 +47,7 @@ Descartes : la technique nous rend **maîtres** de la nature. Heidegger : elle n
 | Kant | la technique obéit à la fin que la raison lui donne | les valeurs donnent les fins |
 | Heidegger | la technique est un « danger » : tout devient stock | critique de la technoscience |
 | Jonas (*Le Principe responsabilité*) | « Agis de telle sorte que les effets de ton action soient compatibles avec la permanence d’une vie humaine sur terre. » | éthique écologique |
-| Cabral | « La culture est le fondement de la liberté. » | technique et autonomie des peuples |
+| Cabral | « La libération nationale est nécessairement un acte de culture. » | technique et autonomie des peuples |
 | Senghor | l’universel technique enrichi par les cultures | développement humain |
 
 ## Plans types

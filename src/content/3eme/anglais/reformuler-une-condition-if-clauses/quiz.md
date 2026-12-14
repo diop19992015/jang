@@ -46,3 +46,135 @@ Dans « Aminata missed the bus because the traffic was heavy in Dakar », quelle
 - [ ] *missed*
 
 > *Because* introduit la cause, placée après le connecteur : c'est *the traffic was heavy in Dakar* (le trafic était dense à Dakar). La première proposition (*Aminata missed the bus*) est la conséquence.
+
+## Question
+
+Reformulez avec *unless* : « If you don't hurry, you'll be late. »
+
+- [x] Unless you hurry, you'll be late.
+- [ ] Unless you don't hurry, you'll be late.
+- [ ] Unless you hurry, you won't be late.
+- [ ] Unless you'll hurry, you'll be late.
+
+> *Unless* contient déjà la négation : *unless* = *if … not*.
+
+## Question
+
+Reformulez avec *if* : « Study hard or you will fail. »
+
+- [ ] If you study hard, you will fail.
+- [x] If you don't study hard, you will fail.
+- [ ] If you studied hard, you would fail.
+- [ ] If you will study hard, you fail.
+
+> Impératif + *or* = *If you don't …, …*
+
+## Question
+
+Reformulez avec *if* : « Without your help, I couldn't finish. »
+
+- [ ] If you help me, I couldn't finish.
+- [x] If you didn't help me, I couldn't finish.
+- [ ] If you helped me, I couldn't finish.
+- [ ] If you don't help me, I couldn't finish.
+
+> *Without* + nom peut se reformuler par une condition négative de type 2.
+
+## Question
+
+Reformulez avec *if* : « I don't have money, so I can't buy a bike. »
+
+- [ ] If I have money, I can buy a bike.
+- [x] If I had money, I could buy a bike.
+- [ ] If I had had money, I could buy a bike.
+- [ ] If I have had money, I would buy a bike.
+
+> Situation irréelle au présent → type 2.
+
+## Question
+
+Reformulez avec *if* : « He didn't come because he was ill. »
+
+- [ ] If he isn't ill, he will come.
+- [ ] If he weren't ill, he would come.
+- [x] If he hadn't been ill, he would have come.
+- [ ] If he wasn't ill, he came.
+
+> Fait passé contraire à la réalité → type 3.
+
+## Question
+
+Que signifie *provided that* ?
+
+- [ ] bien que
+- [x] à condition que
+- [ ] parce que
+- [ ] afin que
+
+> *You can go out provided that you finish your homework.*
+
+## Question
+
+Reformulez avec *as long as* : « You can play if you are careful. »
+
+- [x] You can play as long as you are careful.
+- [ ] You can play as long as you aren't careful.
+- [ ] You can play as long you careful.
+- [ ] As long as you can play, you are careful.
+
+> *As long as* = « du moment que, à condition que ».
+
+## Question
+
+Reformulez avec *otherwise* : « If you don't take an umbrella, you'll get wet. »
+
+- [ ] Take an umbrella, so you'll get wet.
+- [x] Take an umbrella; otherwise, you'll get wet.
+- [ ] Otherwise take an umbrella, you won't get wet.
+- [ ] Don't take an umbrella; otherwise, you'll get wet.
+
+> *Otherwise* = « sinon ».
+
+## Question
+
+Complétez : « ___ it rains, the ceremony will take place outside. »
+
+- [ ] If
+- [x] Unless
+- [ ] Provided
+- [ ] So
+
+> La cérémonie aura lieu dehors sauf s'il pleut.
+
+## Question
+
+Reformulez avec *in case* : « Take a jacket because it might get cold. »
+
+- [x] Take a jacket in case it gets cold.
+- [ ] Take a jacket in case of it gets cold.
+- [ ] Take a jacket in case it will get cold.
+- [ ] In case take a jacket, it gets cold.
+
+> *In case* = « au cas où », suivi du présent pour un sens futur.
+
+## Question
+
+Reformulez avec *but for* : « If it hadn't been for the rain, we would have won. »
+
+- [ ] But for the rain, we will win.
+- [x] But for the rain, we would have won.
+- [ ] But for it rained, we would have won.
+- [ ] But for the rain, we won.
+
+> *But for* + nom = « sans », équivalent de *if it hadn't been for*.
+
+## Question
+
+Reformulez : « If you are tired, you should rest. »
+
+- [ ] Should you tired, rest.
+- [x] Rest if you are tired.
+- [ ] Unless you are tired, you should rest.
+- [ ] If you were tired, you should rested.
+
+> On peut placer la proposition en *if* après la principale sans changer le sens.

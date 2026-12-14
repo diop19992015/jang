@@ -27,7 +27,7 @@
 | **févr. 1972** | **Nixon à Pékin** | Ouverture |
 | 1er janv. 1979 | Normalisation complète des relations USA-Chine | Ouverture |
 | 9 sept. 1976 | **Mort de Mao Zedong** | Transition |
-| 1977 | Chute de la **Bande des Quatre** | Transition |
+| oct. 1976 | Arrestation de la **Bande des Quatre** | Transition |
 | déc. 1978 | 3e plénum du XIe comité : **Deng Xiaoping** au pouvoir | Réformes |
 | 1980 | Création de la zone spéciale de **Shenzhen** | Réformes |
 | 1982 | Nouvelle constitution du parti | Réformes |
@@ -48,7 +48,7 @@
 | **Lin Biao** | Maréchal proclamé successeur de Mao, puis victime d’une purge (1971) |
 | **Deng Xiaoping** | Purgé puis revenu au pouvoir : réformes économiques de 1978, « deuxième génération » |
 | **Nixon / Kissinger** | Rapprochement américain-chinois (1971-1972) |
-| **Bande des Quatre** | Groupe autour de Jiang Qing (épouse de Mao), arrêté en 1977 |
+| **Bande des Quatre** | Groupe autour de Jiang Qing (épouse de Mao), arrêté en octobre 1976 |
 :::
 
 ## Les grandes politiques comparées

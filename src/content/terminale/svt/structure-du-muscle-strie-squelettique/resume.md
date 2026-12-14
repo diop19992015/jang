@@ -30,7 +30,7 @@ $$
 
 :::formule Structure moléculaire
 - **Actine** : filament fin.
-- **Myosine** : filament épais à **têtes** (crossbridges), consomme l’**ATP**.
+- **Myosine** : filament épais à **têtes** (ponts actine-myosine), consomme l’**ATP**.
 - **Réticulum sarcoplasmique** : réserve de $Ca^{2+}$.
 - **Mitochondries** : ATP.
 :::

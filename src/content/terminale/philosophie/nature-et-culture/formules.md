@@ -35,7 +35,7 @@ Dire « il n’y a aucune valeur universelle » est une prétention **universell
 | Aristote | le travail servile empêche le loisir nécessaire à la pensée | travail et liberté |
 | Kant | « Tu dois » : le travail honnête est un devoir | devoir, respect de soi |
 | Marx (*Manuscrits de 1844*) | sous le capitalisme, le travail est **aliénation** | critique de l’économie |
-| Cabral | « La culture est le fondement de la liberté » | travail et libération des peuples |
+| Cabral | « La libération nationale est nécessairement un acte de culture » | travail et libération des peuples |
 | Senghor | l’homme se réalise par la **participation** au travail collectif | travail et communauté |
 
 :::formule Arguments « pour » et « contre » le travail comme valeur

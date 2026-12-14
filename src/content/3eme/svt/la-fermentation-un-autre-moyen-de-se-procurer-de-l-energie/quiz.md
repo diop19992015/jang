@@ -46,3 +46,135 @@ Après un effort intense, pourquoi les muscles font-ils mal ?
 - [ ] Parce qu’ils n’ont plus de glucose à brûler
 
 > En manque d’oxygène, les muscles fermentent le glucose : l’acide lactique s’accumule et provoque crampes et douleurs. Au repos, l’oxygène repris permet d’éliminer cet acide lactique (dette d’oxygène).
+
+## Question
+
+Quels micro-organismes réalisent la fermentation alcoolique ?
+
+- [ ] Les bactéries lactiques
+- [x] Les levures
+- [ ] Les virus
+- [ ] Les globules rouges
+
+> Les levures (champignons microscopiques) transforment le glucose en alcool et en $\text{CO}_2$ sans oxygène.
+
+## Question
+
+Que produit la fermentation lactique ?
+
+- [ ] De l'alcool et du $\text{CO}_2$.
+- [ ] Du $\text{CO}_2$ et de l'eau.
+- [x] De l'acide lactique, sans $\text{CO}_2$.
+- [ ] Du dioxygène.
+
+> Glucose $\to$ $2$ acide lactique + énergie (faible). Il n'y a pas de dégagement de gaz carbonique.
+
+## Question
+
+Dans quelle condition une fermentation se déroule-t-elle ?
+
+- [ ] En présence d'une grande quantité de dioxygène.
+- [x] En absence de dioxygène.
+- [ ] Uniquement à plus de $100\,°\text{C}$.
+- [ ] Uniquement à la lumière.
+
+> La fermentation est une dégradation du glucose **en l'absence d'oxygène**.
+
+## Question
+
+Comparée à la respiration, la fermentation libère :
+
+- [ ] beaucoup plus d'énergie.
+- [ ] autant d'énergie.
+- [x] beaucoup moins d'énergie.
+- [ ] aucune énergie.
+
+> La respiration dégrade complètement le glucose (énergie abondante) ; la fermentation le dégrade partiellement (énergie faible).
+
+## Question
+
+Quels sont les produits de la respiration cellulaire ?
+
+- [x] Du dioxyde de carbone et de l'eau.
+- [ ] De l'alcool et du dioxyde de carbone.
+- [ ] De l'acide lactique.
+- [ ] Du glucose et du dioxygène.
+
+> $\text{C}_6\text{H}_{12}\text{O}_6 + 6\,\text{O}_2 \to 6\,\text{CO}_2 + 6\,\text{H}_2\text{O}$ + énergie abondante.
+
+## Question
+
+Quelle fermentation permet de fabriquer le yaourt et le lait caillé ?
+
+- [ ] La fermentation alcoolique, par les levures.
+- [x] La fermentation lactique, par les bactéries lactiques.
+- [ ] La respiration des vaches.
+- [ ] La photosynthèse.
+
+> Les bactéries lactiques transforment le sucre du lait en acide lactique, qui fait cailler et acidifie le lait.
+
+## Question
+
+Dans l'équation de la fermentation alcoolique, combien de molécules de $\text{CO}_2$ produit une molécule de glucose ?
+
+- [ ] $6$
+- [ ] $1$
+- [x] $2$
+- [ ] $0$
+
+> $\text{C}_6\text{H}_{12}\text{O}_6 \to 2\,\text{C}_2\text{H}_5\text{OH} + 2\,\text{CO}_2$ : on vérifie $6$ carbones de chaque côté ($4 + 2$).
+
+## Question
+
+Pourquoi la fermentation libère-t-elle peu d'énergie ?
+
+- [ ] Parce qu'elle utilise trop d'oxygène.
+- [x] Parce que le glucose n'est dégradé que partiellement : l'alcool ou l'acide lactique contiennent encore de l'énergie.
+- [ ] Parce qu'elle ne concerne pas le glucose.
+- [ ] Parce qu'elle se fait trop vite.
+
+> La dégradation est **incomplète** : une grande partie de l'énergie reste dans les produits (l'alcool peut d'ailleurs brûler).
+
+## Question
+
+Comment montrer que des levures en fermentation dégagent du $\text{CO}_2$ ?
+
+- [x] Le gaz dégagé trouble l'eau de chaux.
+- [ ] Le gaz rallume une allumette.
+- [ ] Le gaz fait bleuir l'eau iodée.
+- [ ] Le gaz est coloré en rouge.
+
+> Le gaz carbonique trouble l'eau de chaux : c'est son test caractéristique.
+
+## Question
+
+Pendant un sprint, les muscles manquent de dioxygène. Comment obtiennent-ils de l'énergie ?
+
+- [ ] Par fermentation alcoolique.
+- [ ] Par photosynthèse.
+- [x] Par fermentation lactique.
+- [ ] Ils n'en obtiennent plus.
+
+> Sans assez d'oxygène, les fibres musculaires fermentent le glucose en acide lactique, ce qui contribue aux douleurs.
+
+## Question
+
+Le vin de palme devient alcoolisé quelques heures après la récolte de la sève. Quel phénomène en est la cause ?
+
+- [ ] La respiration de l'arbre.
+- [ ] La fermentation lactique.
+- [ ] L'évaporation de l'eau.
+- [x] La fermentation alcoolique des sucres par des levures.
+
+> Les levures présentes transforment les sucres de la sève en alcool et en gaz carbonique.
+
+## Question
+
+De quoi la respiration cellulaire a-t-elle besoin, contrairement à la fermentation ?
+
+- [ ] De levures.
+- [ ] D'acide lactique.
+- [ ] D'alcool.
+- [x] De dioxygène.
+
+> La respiration utilise le dioxygène pour oxyder complètement le glucose ; la fermentation s'en passe.

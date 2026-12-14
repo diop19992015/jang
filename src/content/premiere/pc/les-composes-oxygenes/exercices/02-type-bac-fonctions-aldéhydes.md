@@ -59,7 +59,7 @@ C porte la fonction **alcool** (suffixe **-ol**) : c’est l’éthanol (éthano
 A est un **aldéhyde** → essai **positif** : précipité **rouge brique** d’oxyde cuivreux $\mathrm{Cu_2O}$ :
 
 $$
-\mathrm{CH_3CH_2CHO + 2\\ Cu^{2+} + 5\\ OH^- \xrightarrow{\Delta} CH_3CH_2COO^- + Cu_2O \downarrow + 3\\ H_2O}
+\mathrm{CH_3CH_2CHO + 2\ Cu^{2+} + 5\ OH^- \xrightarrow{\Delta} CH_3CH_2COO^- + Cu_2O \downarrow + 3\ H_2O}
 $$
 
 **5. Fehling avec B.**

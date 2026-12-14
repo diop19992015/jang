@@ -4,7 +4,7 @@ difficulte: 3
 type: bac
 indices:
   - Pense à convertir centimètres en mètres avant toute application de la conjugaison.
-  - Le signe de OI' donne la nature : positif = réelle, négatif = virtuelle.
+  - Le signe de OA' donne la nature : positif = réelle, négatif = virtuelle.
   - Pour la vue : myope → divergente (V négatif), hypermétrope → convergente (V positif).
 ---
 
@@ -20,9 +20,9 @@ indices:
 **Partie B — Image de l’objet** (4 points)
 
 3. Donner la relation de conjugaison. (1 pt)
-4. Calculer la distance image-sol $\overline{OI'}$ en mètres. (1,5 pt)
+4. Calculer la position de l’image $\overline{OA'}$ en mètres. (1,5 pt)
 5. Déterminer la nature de l’image (réelle ou virtuelle) et sa position par rapport à $O$. (1 pt)
-6. Calculer le grossissement $G$ puis la hauteur de l’image, et donner tous ses caractères. (0,5 pt)
+6. Calculer le grandissement $\gamma$ puis la hauteur de l’image, et donner tous ses caractères. (0,5 pt)
 
 **Partie C — Vision et correction** (4 points)
 
@@ -50,37 +50,37 @@ $V = +6{,}7\ \mathrm{D} > 0$ (et $f > 0$) : la lentille est **convergente**. Ell
 **3. Relation de conjugaison.**
 
 $$
-\frac{1}{\overline{OF'}} + \frac{1}{\overline{OI'}} = \frac{1}{f}
+\frac{1}{\overline{OA'}} - \frac{1}{\overline{OA}} = \frac{1}{f}
 $$
 
 Toutes les distances sont exprimées en mètres, avec leurs signes.
 
-**4. Distance image-sol.**
+**4. Position de l’image.**
 
-$\overline{OF'} = +25\ \mathrm{cm} = 0{,}25\ \mathrm{m}$ (objet à gauche, mais on travaille ici en valeurs algébrikies : dans le repère choisi, l’objet est à $-0{,}25\ \mathrm{m}$ ; appliquons la relation avec les modules posés côté objet, l’image étant du côté opposé) :
-
-$$
-\frac{1}{\overline{OI'}} = \frac{1}{f} - \frac{1}{\overline{OF'}} = \frac{1}{0{,}15} - \frac{1}{0{,}25} = 6{,}67 - 4 = 2{,}67\ \mathrm{m^{-1}}
-$$
+L’objet est à gauche de $O$ : $\overline{OA} = -25\ \mathrm{cm} = -0{,}25\ \mathrm{m}$.
 
 $$
-\overline{OI'} = \frac{1}{2{,}67} = 0{,}375\ \mathrm{m} = 37{,}5\ \mathrm{cm}
+\frac{1}{\overline{OA'}} = \frac{1}{f} + \frac{1}{\overline{OA}} = \frac{1}{0{,}15} + \frac{1}{-0{,}25} = 6{,}67 - 4 = 2{,}67\ \mathrm{m^{-1}}
+$$
+
+$$
+\overline{OA'} = \frac{1}{2{,}67} = 0{,}375\ \mathrm{m} = 37{,}5\ \mathrm{cm}
 $$
 
 **5. Nature de l’image.**
 
-$\overline{OI'} = +0{,}375\ \mathrm{m} > 0$ : l’image est **réelle**, formée du côté droit de la lentille, à $37{,}5\ \mathrm{cm}$ de $O$. Elle peut être reçue sur un écran.
+$\overline{OA'} = +0{,}375\ \mathrm{m} > 0$ : l’image est **réelle**, formée du côté droit de la lentille, à $37{,}5\ \mathrm{cm}$ de $O$. Elle peut être reçue sur un écran.
 
-**6. Grossissement et caractères.**
-
-$$
-G = \frac{\overline{OI'}}{\overline{OF'}} = \frac{37{,}5}{25} = 1{,}5
-$$
-
-En convention avec signes (objet à gauche : $\overline{OF'} < 0$), $G = -1{,}5$ : l’image est **renversée** et **agrandie** de $1{,}5$ fois. Hauteur de l’image :
+**6. Grandissement et caractères.**
 
 $$
-|AB'| = |G| \times h = 1{,}5 \times 2 = 3\ \mathrm{cm}
+\gamma = \frac{\overline{OA'}}{\overline{OA}} = \frac{0{,}375}{-0{,}25} = -1{,}5
+$$
+
+$\gamma < 0$ : l’image est **renversée** ; $|\gamma| = 1{,}5$ : elle est **agrandie** $1{,}5$ fois. Hauteur de l’image :
+
+$$
+A'B' = |\gamma| \times AB = 1{,}5 \times 2 = 3\ \mathrm{cm}
 $$
 
 L’image fait $3\ \mathrm{cm}$, est réelle, renversée et agrandie.
@@ -119,8 +119,8 @@ Lentille **convergente** de $+2{,}5\ \mathrm{D}$.
 
 :::methode Ce que le correcteur attend
 - La **conversion en mètres** avant toute application de la conjugaison.
-- Le signe de $\overline{OI'}$ donné avec l’interprétation (réelle / virtuelle).
-- Le grossissement avec ses caractères : renversée (signe), agrandie ($|G| > 1$).
+- Le signe de $\overline{OA'}$ donné avec l’interprétation (réelle / virtuelle).
+- Le grandissement avec ses caractères : renversée (signe de $\gamma$), agrandie ($|\gamma| > 1$).
 - Les corrections : **divergente négative** pour le myope, **convergente positive** pour l’hypermetrope.
 - Les résultats avec unités ($\mathrm{m}$, $\mathrm{cm}$, $\mathrm{D}$).
 :::

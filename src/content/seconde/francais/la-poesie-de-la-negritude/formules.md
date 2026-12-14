@@ -8,14 +8,14 @@
 | 1937 | Damas, ***Pigments*** |
 | 1939 | Césaire, ***Cahier d’un retour au pays natal*** |
 | 1941-1945 | ***Tropiques*** (Césaire, Martinique) |
-| 1945 | Senghor, ***Éthiopiques*** |
+| 1945 | Senghor, ***Chants d’ombre*** |
 | 1947 | ***Présence africaine*** (Paris) |
 | 1950 | Césaire, *Discours sur le colonialisme* |
 | 1960 | Senghor, premier président du Sénégal |
 :::
 
 :::remarque Trois lieux pour tout comprendre
-**Paris** (les étudiants, les revues), **la Martinique et la Guyane** (Césaire, Damas), **le Sénégal / Saint-Louis** (Senghor et l’indépendance). La négritude est un mouvement **diasporique** qui revient au pays.
+**Paris** (les étudiants, les revues), **la Martinique et la Guyane** (Césaire, Damas), **le Sénégal** (Senghor, né à Joal, et l’indépendance). La négritude est un mouvement **diasporique** qui revient au pays.
 :::
 
 ## Les trois fondateurs
@@ -23,8 +23,8 @@
 :::formule Tableau comparatif
 | | Césaire | Senghor | Damas |
 | --- | --- | --- | --- |
-| Origine | Martinique | **Saint-Louis (Sénégal)** | Guyane |
-| Œuvre clé | *Cahier* (1939) | *Éthiopiques* (1945) | *Pigments* (1937) |
+| Origine | Martinique | **Joal (Sénégal)** | Guyane |
+| Œuvre clé | *Cahier* (1939) | *Chants d’ombre* (1945), *Éthiopiques* (1956) | *Pigments* (1937) |
 | Forme | **verset**, prose poétique | sonnet, strophes, vers courts | poèmes brefs, créole |
 | Ton | révolte, invective | célébration, sagesse | dérision, satire |
 | Combat | colonialisme, mémoire | dignité, dialogue des cultures | langue parlée, identité |
@@ -32,7 +32,7 @@
 
 :::formule Les mots-clés de chacun
 - **Césaire** : *retour, racines, servitude, piété, négritude, colonialisme*.
-- **Senghor** : *beauté, sagesse, universalisme, humour, émotion, Saint-Louis*.
+- **Senghor** : *beauté, sagesse, universalisme, humour, émotion, Joal*.
 - **Damas** : *pigments, créole, enfance, dérision, identité*.
 :::
 

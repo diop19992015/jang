@@ -4,7 +4,7 @@ difficulte: 1
 type: entrainement
 indices:
   - P = U·I ; W = P·t avec t en secondes pour les joules (ou kW × h pour les kWh).
-  - Loi de Pouillet : P = R·I² = U²/R = U·I.
+  - Effet Joule : P = R·I² = U²/R = U·I.
   - Rendement : η = P_utile / P_fournie × 100 %.
 ---
 

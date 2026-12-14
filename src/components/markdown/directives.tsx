@@ -33,12 +33,12 @@ const CONFIG: Record<
   methode: {
     label: "Méthode",
     icon: <ListChecks size={15} aria-hidden="true" />,
-    tone: "border-sky-400/25 bg-sky-400/[0.06]",
+    tone: "bord-violet bg-[var(--ia-violet-soft)]",
   },
   exemple: {
     label: "Exemple",
     icon: <Lightbulb size={15} aria-hidden="true" />,
-    tone: "border-emerald-400/25 bg-emerald-400/[0.06]",
+    tone: "bord-menthe bg-[var(--ia-menthe-soft)]",
   },
   remarque: {
     label: "Remarque",
@@ -49,12 +49,12 @@ const CONFIG: Record<
   erreur: {
     label: "Erreur fréquente",
     icon: <TriangleAlert size={15} aria-hidden="true" />,
-    tone: "border-red-400/25 bg-red-400/[0.06]",
+    tone: "bord-corail bg-[var(--ia-corail-soft)]",
   },
   piege: {
     label: "Piège classique",
     icon: <TriangleAlert size={15} aria-hidden="true" />,
-    tone: "border-amber-400/25 bg-amber-400/[0.06]",
+    tone: "bord-jaune bg-[var(--ia-jaune-soft)]",
   },
   definition: {
     label: "Définition",

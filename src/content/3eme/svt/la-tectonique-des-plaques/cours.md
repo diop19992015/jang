@@ -174,7 +174,7 @@ La lithosphère est **créée** aux dorsales et **détruite** aux zones de subdu
 - **Chaînes de montagnes** : collision entre deux plaques (l'Himalaya, quand l'Inde est entrée dans l'Eurasie).
 - **Fossées et arc volcanique** : subduction (Andes, Japon).
 - **Bassins sédimentaires** : zones où la croûte s'affaisse, où s'accumulent les sédiments — c'est le cas du **bassin sédimentaire sénégalais**, riche en phosphates (gisement de **Taïba**) et en roches du Crétacé et du Tertiaire.
-- **Falaises** : l'érosion découpe les roches durement cimentées, comme la **falaise des Falémés** en Casamance, où affleurent des roches anciennes.
+- **Falaises** : l'érosion découpe les roches durement cimentées, comme les **falaises de Popenguine** (Petite-Côte), où affleurent des couches du Crétacé terminal et du Paléocène.
 
 :::exemple Le Sénégal, une marge passive
 La côte ouest du Sénégal est une **marge passive** : elle ne connaît ni volcanisme ni séismes importants. Pendant des millions d'années, la mer y a déposé des couches de sédiments (sables, marnes, phosphates) qui constituent les couches géologiques du pays.
@@ -188,4 +188,4 @@ La côte ouest du Sénégal est une **marge passive** : elle ne connaît ni volc
 - Le Sénégal, au cœur de la plaque africaine, n'a **pas de grands séismes** ni de volcans actifs.
 - Wegener (1912) : la **Pangée** s'est fragmentée ; preuves = côtes, fossiles, strates, paléoclimats.
 - Le moteur : les **courants de convection** de l'asthénosphère, alimentés par la chaleur interne de la Terre.
-- La tectonique explique reliefs, chaînes de montagnes, volcans et **bassins sédimentaires** (Taïba, falaise des Falémés).
+- La tectonique explique reliefs, chaînes de montagnes, volcans et **bassins sédimentaires** (Taïba, falaises de Popenguine).

@@ -47,7 +47,7 @@ c) Groupes manquants ou sous-représentés : les **vitamines** (aucun fruit), le
 
 - **Anémie** : manque de **fer** → fatigue et pâleur.
 - **Kwashiorkor** : manque de **protéines** → œdèmes et amaigrissement musculaire.
-- **Goitre** : manque d’**iode** → gonflement de la thyroïde. (Autres : scurvie = vitamine C ; rachitisme = vitamine D + calcium.)
+- **Goitre** : manque d’**iode** → gonflement de la thyroïde. (Autres : scorbut = vitamine C ; rachitisme = vitamine D + calcium.)
 
 **4. Ration de l’enfant.**
 

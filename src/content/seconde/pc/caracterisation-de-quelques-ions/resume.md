@@ -28,7 +28,7 @@ objectifs:
 | --- | --- |
 | $\mathrm{Na^+}$ | **jaune intense** (masque tout) |
 | $\mathrm{K^+}$ | **violet** (regarder via verre bleu) |
-| $\mathrm{Ca^{2+}}$ | rouge-orchidée |
+| $\mathrm{Ca^{2+}}$ | rouge brique |
 | $\mathrm{Cu^{2+}}$ | vert-bleu |
 | $\mathrm{Ba^{2+}}$ | vert-jaune |
 
@@ -59,7 +59,7 @@ $$
 ## Méthode express
 
 1. **Observer** la couleur de la solution (bleu → $\mathrm{Cu^{2+}}$ ; jaune → $\mathrm{Fe^{3+}}$ ; incolore → cations alcalins, $\mathrm{Cl^-}$, $\mathrm{SO_4^{2-}}$…).
-2. **Flamme** (cations) : jaune → sodium ; violet via verre bleu → potassium ; orchidée → calcium ; vert-bleu → cuivre.
+2. **Flamme** (cations) : jaune → sodium ; violet via verre bleu → potassium ; rouge brique → calcium ; vert-bleu → cuivre.
 3. **NaOH goutte à goutte** : noter la couleur du précipité ; puis **excès de NaOH** : précipité blanc qui disparaît → $\mathrm{Al^{3+}}$ ou $\mathrm{Zn^{2+}}$.
 4. **Gaz** : odeur piquante ($\mathrm{NH_3}$) → ammonium ; effervescence ($\mathrm{CO_2}$) → carbonate.
 5. Décrire l’observation **complètement** (couleur, état, gaz) puis écrire l’équation avec états (aq), (s), (g).

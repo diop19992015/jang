@@ -70,8 +70,8 @@ Ne réduis pas l’impérialisme au seul profit : les causes sont **nombreuses e
 | **Économique** | industriels, banquiers | ouvrir des marchés, placer les capitaux |
 :::
 
-:::exemple La phrase de Jules Ferry (1883)
-« Il faut dire ouvertement qu’**aux races supérieures** appartient le droit de civiliser les races inférieures. » Cette phrase illustre la doctrine civilisatrice : elle sert à la fois à justifier la conquête et à fonder l’école coloniale — à prendre comme un **document** à analyser, jamais comme une vérité.
+:::exemple La phrase de Jules Ferry (28 juillet 1885)
+« Il faut dire ouvertement qu’en effet les **races supérieures** ont un droit vis-à-vis des races inférieures […]. Elles ont le devoir de civiliser les races inférieures. » Cette phrase illustre la doctrine civilisatrice : elle sert à la fois à justifier la conquête et à fonder l’école coloniale — à prendre comme un **document** à analyser, jamais comme une vérité.
 :::
 
 :::piege Le piège du jugement anachronique
@@ -113,14 +113,14 @@ Au BAC, on **explique** les doctrines de l’époque, on ne les épouse pas : on
 :::
 
 :::exemple Les résistances au Sénégal
-**Lat Dior** et le Cayor, **Aline Sitoé Diata** (Casamance), **Sidya Njie** (Futa Toro) : les résistances sont **armées** (Lat Dior, 1871-1886), **culturelles** (langues, confrèries) et **passives**. Elles durent tout au long de la conquête — détaillées dans le chapitre consacré aux résistances.
+**Lat Dior** et le Cayor, **Sidya Ndaté Yalla Diop** (Waalo), **Cheikh Ahmadou Bamba**, puis **Aline Sitoé Diatta** (Casamance, 1942-1943) : les résistances sont **armées** (Lat Dior, 1871-1886), **culturelles** (langues, confréries) et **passives**. Elles durent tout au long de la conquête — détaillées dans le chapitre consacré aux résistances.
 :::
 
 ## Ce qu’il faut retenir
 
 - L’impérialisme se comprend en **trois temps** : causes, doctrines, méthodes.
 - **Causes** : matière première et débouchés, démographie, stratégie, rivalités nationales, idéologies.
-- **Doctrines** : supériorité raciale, mission **civilisatrice** (Jules Ferry, 1883), démographie, évangélisation.
+- **Doctrines** : supériorité raciale, mission **civilisatrice** (Jules Ferry, 1885), démographie, évangélisation.
 - **Méthodes** : traités, négociation, **guerre**, bombardement, division, administration.
 - Au **Sénégal** : la « **conquête pacifique** » de **Faidherbe** (1854) mêle traités et forces armées.
-- Toute la conquête provoque des **résistances** : Lat Dior, Aline Sitoé Diata, Sidya Njie.
+- Toute la conquête provoque des **résistances** : Lat Dior, Sidya Ndaté Yalla Diop, Cheikh Ahmadou Bamba.

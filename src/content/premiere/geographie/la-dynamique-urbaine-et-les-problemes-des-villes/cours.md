@@ -96,9 +96,9 @@ L’explication par la « mauvaise gestion » seule est insuffisante : ajoute le
 :::formule Les leviers d’action
 | Levier | Exemple |
 | --- | --- |
-| **Planification** | **PUDC** (plan d’urbanisme), plans de développement communal |
+| **Planification** | **PDU Dakar 2035** (plan directeur d’urbanisme), plans de développement communal |
 | **Logements abordables** | programmes sociaux, lotissements viabilisés |
-| **Transports structurants** | **gares des BLMT**, bus, trains de banlieue |
+| **Transports structurants** | **TER** (Dakar–Diamniadio, 2021), **BRT** (2024), bus |
 | **Villes nouvelles** | **Diamniadio**, Tivaouane Peulh |
 | **Assainissement** | traitement des déchets, égouts |
 | **Décentralisation** | dotations aux communes, fiscalité locale |
@@ -109,9 +109,9 @@ L’explication par la « mauvaise gestion » seule est insuffisante : ajoute le
 :::formule Le Sénégal en action
 | Démarche | Objet |
 | --- | --- |
-| **PUDC de Dakar** | maîtriser l’urbanisation de la capitale |
+| **PDU Dakar 2035** | maîtriser l’urbanisation de la capitale |
 | **Autoroute A1** | désengorger l’accès à Dakar |
-| **Gares des trains de banlieue (BLMT)** | transports collectifs |
+| **TER et BRT** | transports collectifs |
 | **Diamniadio** | ville nouvelle pour équilibrer le territoire |
 | **Programmes de logement** | habitat social et lotissements |
 
@@ -123,5 +123,5 @@ L’explication par la « mauvaise gestion » seule est insuffisante : ajoute le
 - Moteurs : **accroissement naturel, migrations, étalement**.
 - Problèmes : **habitat, emploi, transports, déchets, services, risques, gouvernance**.
 - La ville se **ségrège** : centre valorisé, bidonvilles, lotissements, périurbain.
-- Sénégal : **calvaire des transports**, **Diamniadio**, **PUDC**, gares **BLMT**.
+- Sénégal : **calvaire des transports**, **Diamniadio**, **PDU**, **TER** et **BRT**.
 - Réponse : **planifier, loger, transporter, assainir, décentraliser**.

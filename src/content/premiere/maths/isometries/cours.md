@@ -26,7 +26,7 @@ Une **isométrie** (ou transformation isométrique) du plan est une application 
 
 Pour toute paire de points $A$, $B$ et pour la transformation $T$ :
 $$
-\overline{A'B'} = \overline{AB} \qquad \text{avec } A' = T(A),\ B' = T(B).
+A'B' = AB \qquad \text{avec } A' = T(A),\ B' = T(B).
 $$
 
 :::
@@ -36,7 +36,7 @@ Une isométrie du plan **conserve** :
 
 | Grandeur conservée | Conséquence |
 | --- | --- |
-| les **longueurs** | $\overline{AB} = \overline{A'B'}$ |
+| les **longueurs** | $AB = A'B'$ |
 | les **angles** | $\widehat{ABC} = \widehat{A'B'C'}$ |
 | les **aires** | aire de $ABC$ = aire de $A'B'C'$ |
 | l’**alignement** | trois points alignés restent alignés |
@@ -49,20 +49,20 @@ Une isométrie du plan **conserve** :
 | --- | --- | --- |
 | **Translation** | glissement d’un vecteur $\vec{v}$ | **aucun** (sauf si $\vec{v} = \vec{0}$) |
 | **Symétrie orthogonale** | réflexion rapport à une droite | les points de **l’axe** |
-| **Symétrie centrale** | réflexion rapport à un point | le **centre** seul |
-| **Rotation** | demi-tour ou tour d’angle $\alpha$ autour d’un point | le **centre** seul |
+| **Symétrie centrale** | demi-tour autour d’un point (rotation d’angle $\pi$) | le **centre** seul |
+| **Rotation** | rotation d’angle $\alpha$ autour d’un point | le **centre** seul |
 
 :::
 
 :::remarque Orientation et isométries
-- Les **isométries directes** (translations, rotations) **conservent le sens** de parcours : un triangle parcouru $ABC$ reste parcouru dans le même sens.
-- Les **isométries indirectes** (symétries) **changent le sens** : $ABC$ devient $ACB$.
-- Toute isométrie du plan est soit une translation, soit une rotation, soit une symétrie orthogonale, soit une composition de celles-ci.
+- Les **isométries directes** (translations, rotations, donc aussi la symétrie centrale, rotation d’angle $\pi$) **conservent le sens** de parcours : un triangle parcouru $ABC$ reste parcouru dans le même sens.
+- Les **isométries indirectes** (symétries orthogonales, symétries glissées) **changent le sens** : $ABC$ devient $ACB$.
+- Toute isométrie du plan est une translation, une rotation, une symétrie orthogonale ou une symétrie glissée (symétrie orthogonale suivie d’une translation parallèle à son axe).
 
 :::
 
 :::exemple Reconnaître une isométrie
-Dans un **parallélogramme** $ABCD$, le sommet $D$ est l’image de $B$ par la **symétrie centrale** de centre $O$, le point milieu de $[BD]$ (qui est aussi le milieu de $[AC]$). Les longueurs $\overline{AB} = \overline{CD}$ et l’égalité des angles opposés découlent de cette isométrie, qui conserve toutes les distances.
+Dans un **parallélogramme** $ABCD$, le sommet $D$ est l’image de $B$ par la **symétrie centrale** de centre $O$, le point milieu de $[BD]$ (qui est aussi le milieu de $[AC]$). Les longueurs $AB = CD$ et l’égalité des angles opposés découlent de cette isométrie, qui conserve toutes les distances.
 
 :::
 
@@ -99,7 +99,7 @@ Un point $M$ est **invariant** par la transformation $T$ si $T(M) = M$ : il ne b
 :::
 
 :::exemple Trouver les points invariants d’une composition
-Soit $T$ = symétrie orthogonale d’axe $(\Delta)$ suivie de la translation de vecteur $\vec{v}$ **parallèle** à $(\Delta)$. Un point de $(\Delta)$ est fixé par la symétrie, puis déplacé par la translation : il n’est donc pas invariant. En revanche, un point situé à égale distance « en deçà et au-delà » peut être invariant si $\vec{v} = \vec{0}$. Ici, **aucun point n’est invariant**.
+Soit $T$ la symétrie orthogonale d’axe $(\Delta)$ suivie de la translation de vecteur $\vec{v} \neq \vec{0}$ **parallèle** à $(\Delta)$. Un point de $(\Delta)$ reste en place par la symétrie, puis la translation le déplace : il n’est pas invariant. Un point hors de $(\Delta)$ passe de l’autre côté de l’axe, et la translation, parallèle à l’axe, ne l’y ramène pas : il n’est pas invariant non plus. **Aucun point n’est invariant** : $T$ est une **symétrie glissée**.
 
 :::
 
@@ -108,7 +108,7 @@ Soit $T$ = symétrie orthogonale d’axe $(\Delta)$ suivie de la translation de 
 2. Pour une **translation** : $M' = M + \vec{v}$.
 3. Pour une **symétrie d’axe** $(\Delta)$ : tracer la perpendiculaire, reporter la distance.
 4. Pour une **rotation** : tourner le segment $[OM]$ de l’angle $\alpha$ autour de $O$.
-5. **Vérifier** : $\overline{OM'} = \overline{OM}$ (les distances au centre sont conservées).
+5. **Vérifier** : $OM' = OM$ (les distances au centre sont conservées).
 
 :::
 
@@ -122,16 +122,18 @@ La **composée** de deux isométries est une **isométrie** : si $T_1$ et $T_2$ 
 :::formule Tableau de composition des isométries
 | $T_1$ \ $T_2$ | Translation | Rotation | Symétrie orthogonale |
 | --- | --- | --- | --- |
-| **Translation** | **Translation** | **Rotation** | **Symétrie orthogonale** |
-| **Rotation** | **Rotation** | **Rotation** | **Symétrie orthogonale** |
-| **Symétrie orthogonale** | **Symétrie orthogonale** | **Symétrie orthogonale** | **Translation** ou **symétrie centrale** |
+| **Translation** | **Translation** | **Rotation** | **Symétrie orthogonale** ou **symétrie glissée** |
+| **Rotation** | **Rotation** | **Rotation** ou **translation** | **Symétrie orthogonale** ou **symétrie glissée** |
+| **Symétrie orthogonale** | **Symétrie orthogonale** ou **symétrie glissée** | **Symétrie orthogonale** ou **symétrie glissée** | **Translation** ou **rotation** |
 
 :::
 
 :::remarque Comment lire le tableau
 - **Deux transformations directes** (translation + translation, ou rotation + rotation, ou translation + rotation) → toujours une transformation **directe** (translation ou rotation).
 - **Une directe et une indirecte** (ou deux indirectes) → le résultat est **indirect** si le nombre d’indirectes est **impair**, **direct** s’il est **pair**.
-- **Deux symétries orthogonales** composées : si les axes sont **parallèles**, on obtient une **translation** ; s’ils se **croisent**, on obtient une **rotation**.
+- **Deux symétries orthogonales** composées : si les axes sont **parallèles**, on obtient une **translation** ; s’ils se **croisent**, on obtient une **rotation** (une **symétrie centrale** si les axes sont perpendiculaires).
+- **Deux rotations** d’angles $\alpha$ et $\beta$ donnent une rotation d’angle $\alpha + \beta$, ou une **translation** si $\alpha + \beta$ est un multiple de $2\pi$.
+- Une translation ou une rotation composée avec une symétrie orthogonale donne une **symétrie orthogonale** dans les cas particuliers (vecteur perpendiculaire à l’axe, centre sur l’axe), une **symétrie glissée** sinon.
 
 :::
 
@@ -164,7 +166,7 @@ En général, $T_2 \circ T_1 \neq T_1 \circ T_2$ : la composition n’est **pas 
 - Une **isométrie** conserve **longueurs, angles, aires, alignement et parallélisme**.
 - Trois familles : **translation**, **rotation**, **symétrie** (orthogonale ou centrale).
 - **Points invariants** : translation → **aucun** ; symétrie orthogonale → **l’axe** ; rotation et symétrie centrale → **le centre** seul.
-- Une isométrie est **directe** (translation, rotation : sens conservé) ou **indirecte** (symétrie : sens inversé).
+- Une isométrie est **directe** (translation, rotation, symétrie centrale : sens conservé) ou **indirecte** (symétrie orthogonale, symétrie glissée : sens inversé).
 - La **composée de deux isométries est une isométrie** ; son type se lit dans le tableau de composition.
 - Deux axes **parallèles** → **translation** (norme $2d$) ; deux axes **croisés** d’angle $\alpha$ → **rotation** d’angle $2\alpha$.
 - La composition **n’est pas commutative** : toujours préciser l’ordre.

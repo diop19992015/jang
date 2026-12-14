@@ -3,10 +3,10 @@
 :::formule Tableau de référence — la crise et les dictatures, 1922-1939
 | Date | Événement |
 | --- | --- |
-| **mars 1922** | **Mussolini** au pouvoir en Italie (marche sur Rome) |
+| **octobre 1922** | **Mussolini** au pouvoir en Italie (marche sur Rome) |
 | **24 octobre 1929** | « **jeudi noir** » : chute de la bourse de New York |
 | **1930** | loi **Smoot-Hawley** : protectionnisme américain |
-| **1930-1933** | faillites bancaires, chômage : ~6 millions dans les deux pays |
+| **1930-1933** | faillites bancaires, chômage : ~12 millions aux États-Unis, ~6 millions en Allemagne |
 | **30 janvier 1933** | **Hitler** nommé chancelier d’Allemagne |
 | **1933** | **New Deal** de Roosevelt ; retrait de l’Allemagne de la SDN |
 | **1935** | lois de Nuremberg (antisémitisme) ; Social Security aux États-Unis |
@@ -34,7 +34,7 @@
 :::formule Tableau des conséquences (chiffres)
 | Indicateur | Chiffre | Date |
 | --- | --- | --- |
-| Chômage aux **États-Unis** | ~6 millions | 1932 |
+| Chômage aux **États-Unis** | ~12 millions | 1932 |
 | Chômage en **Allemagne** | ~6 millions | 1932 |
 | Chute de la production US | ~ -50 % | 1932 |
 | Commerce mondial | divisé par **2** | 1929-1932 |
@@ -57,7 +57,7 @@
 | Critère | **Italie** | **Allemagne** | **Japon** |
 | --- | --- | --- | --- |
 | **Chef** | Mussolini | Hitler | cliques militaires |
-| **Pouvoir** | mars **1922** | janvier **1933** | années 1930 |
+| **Pouvoir** | octobre **1922** | janvier **1933** | années 1930 |
 | **Parti** | fasciste | NSDAP (nazi) | aucun (militarisme) |
 | **Idéologie** | nationalisme, corporatisme | **racisme**, antisémitisme, espace vital | expansionnisme, « sphère de coprospérité » |
 | **Méthodes** | parti unique, OVRA | Gestapo, camps | terreur, armée |

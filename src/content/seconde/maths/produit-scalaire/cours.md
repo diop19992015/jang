@@ -129,7 +129,7 @@ $$
 (Pythagore retrouvé : triangle rectangle.)
 :::
 
-:::formule Relation d’Al-Khachi (cosinus)
+:::formule Relation d’Al-Kashi (cosinus)
 Pour un triangle $ABC$ de côtés $a$, $b$, $c$ :
 
 $$

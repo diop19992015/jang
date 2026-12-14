@@ -62,7 +62,7 @@ Un bon paragraphe de dissertation en combine au moins deux.
 | Cheikh Anta Diop | 1923-1986, Sénégal | *Antériorité des civilisations nègres* (1967) | l’Afrique a sa civilisation et sa science | « Nations nègres et culture » |
 | L. S. Senghor | 1906-2001, Sénégal | *Liberté I* | négritude, humanisme africain | « L’émotion est nègre, comme la raison hellène. » |
 | Aimé Césaire | 1913-2008, Martinique | *Discours sur le colonialisme* (1950) | la mission civilisatrice masque la barbarie | « On me parle de civilisation, je parle d’ouvrierisation et d’humanisation. » |
-| A. Cabral | 1924-1973, Guinée-Bissau | discours de recensement (1972) | la culture fonde la liberté | « Nous sommes peuple de culture et en même temps culture de peuple. » |
+| A. Cabral | 1924-1973, Guinée-Bissau | « Libération nationale et culture » (1970) | se libérer, c’est reconquérir sa culture | « La libération nationale est nécessairement un acte de culture. » |
 | Frantz Fanon | 1925-1961 | *Peau noire, masques blancs* (1952) | décoloniser l’esprit | « Le monde n’est pas divisible. » |
 | Paulin Hountondji | 1940-2024, Bénin | *Tradition orale et philosophie africaine* | critique de l’ethnophilosophie | pensée savante et écrite |
 

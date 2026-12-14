@@ -53,7 +53,7 @@
 | **Karité, néré, baobab** | surexploitation | filières, coopératives |
 | **Soleil** (solaires, séchage) | réseau électrique fragile | centrales solaires (Malicounda) |
 | **Parcs** (Niokolo-Koba, Djoudj) | braconnage | patrouilles, CEDEAO |
-| **Barrages** (Kaolack, Manantali) | sédimentation | entretien, coopération |
+| **Barrages** (Diama, Manantali) | sédimentation | entretien, coopération |
 :::
 
 :::methode Rédiger « Présentez les potentialités de la région tropicale »

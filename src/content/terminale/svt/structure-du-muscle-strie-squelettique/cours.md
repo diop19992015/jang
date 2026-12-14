@@ -47,7 +47,7 @@ C’est la plus petite unité répétitive de la myofibrille : c’est elle qui 
 | Élément | Nature | Rôle |
 | --- | --- | --- |
 | **Myofilaments d’actine** (fins) | protéine | se glisse entre les myosines |
-| **Myofilaments de myosine** (épais) | protéine | tire sur l’actine (tête en forme de crossbridge) |
+| **Myofilaments de myosine** (épais) | protéine | tire sur l’actine (ses têtes forment des ponts avec l’actine) |
 | **Disque Z** | jonction | borne le sarcomère |
 | **Bandes A / I** | zone riche en myosine / actine | donnent la striation |
 | **Sarcoplasmique (réticulum)** | réserve de $Ca^{2+}$ | déclenche la contraction |

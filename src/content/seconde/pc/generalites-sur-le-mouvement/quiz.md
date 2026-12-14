@@ -46,3 +46,135 @@ Quelle différence entre translation et rotation d’un solide ?
 - [x] En translation, tous les points ont des trajectoires identiques ; en rotation, tous les points décrivent des cercles autour d’un axe
 
 > En **translation**, chaque point reproduit exactement la même trajectoire (un tiroir qu’on ouvre). En **rotation**, chaque point décrit un cercle autour de l’axe (une roue). Un mouvement combiné peut contenir les deux.
+
+## Question
+
+Qu'est-ce qu'un référentiel ?
+
+- [ ] Une unité de vitesse.
+- [x] Un objet de référence par rapport auquel on étudie le mouvement.
+- [ ] La trajectoire d'un point.
+- [ ] Un appareil de mesure.
+
+> Le mouvement est relatif : on doit toujours préciser le référentiel (sol, train, Soleil…).
+
+## Question
+
+Qu'est-ce que la trajectoire d'un point ?
+
+- [ ] Sa vitesse moyenne.
+- [x] L'ensemble des positions successives occupées par ce point au cours du mouvement.
+- [ ] La durée du mouvement.
+- [ ] La distance entre deux points fixes.
+
+> Elle peut être rectiligne, circulaire ou curviligne.
+
+## Question
+
+Convertissez $72\ \mathrm{km/h}$ en $\mathrm{m/s}$.
+
+- [ ] $259{,}2\ \mathrm{m/s}$
+- [x] $20\ \mathrm{m/s}$
+- [ ] $7{,}2\ \mathrm{m/s}$
+- [ ] $72\ \mathrm{m/s}$
+
+> $72 \div 3{,}6 = 20\ \mathrm{m/s}$.
+
+## Question
+
+Convertissez $15\ \mathrm{m/s}$ en $\mathrm{km/h}$.
+
+- [ ] $4{,}17\ \mathrm{km/h}$
+- [ ] $15\ \mathrm{km/h}$
+- [x] $54\ \mathrm{km/h}$
+- [ ] $150\ \mathrm{km/h}$
+
+> $15 \times 3{,}6 = 54\ \mathrm{km/h}$.
+
+## Question
+
+Un coureur parcourt $400\ \mathrm{m}$ en $50\ \mathrm{s}$. Quelle est sa vitesse moyenne ?
+
+- [ ] $0{,}125\ \mathrm{m/s}$
+- [x] $8\ \mathrm{m/s}$
+- [ ] $20\ \mathrm{m/s}$
+- [ ] $450\ \mathrm{m/s}$
+
+> $v_m = \dfrac{400}{50} = 8\ \mathrm{m/s}$.
+
+## Question
+
+Un car roule à $60\ \mathrm{km/h}$ de moyenne. Combien de temps met-il pour parcourir $180\ \mathrm{km}$ ?
+
+- [ ] $2\ \mathrm{h}$
+- [x] $3\ \mathrm{h}$
+- [ ] $4{,}5\ \mathrm{h}$
+- [ ] $1{,}5\ \mathrm{h}$
+
+> $\Delta t = \dfrac{d}{v} = \dfrac{180}{60} = 3\ \mathrm{h}$.
+
+## Question
+
+Quel mouvement décrit un tiroir que l'on ouvre ?
+
+- [x] Une translation rectiligne
+- [ ] Une rotation
+- [ ] Un mouvement circulaire
+- [ ] Un mouvement oscillant
+
+> Tous ses points ont des trajectoires rectilignes parallèles et identiques.
+
+## Question
+
+Quel mouvement décrit la grande roue d'une fête foraine autour de son axe ?
+
+- [ ] Une translation rectiligne
+- [x] Une rotation autour d'un axe fixe
+- [ ] Un mouvement rectiligne uniforme
+- [ ] Aucun mouvement
+
+> Chaque point de la roue décrit un cercle centré sur l'axe.
+
+## Question
+
+Que vaut $1$ tour en radians ?
+
+- [ ] $\pi\ \mathrm{rad}$
+- [x] $2\pi\ \mathrm{rad}$
+- [ ] $360\ \mathrm{rad}$
+- [ ] $1\ \mathrm{rad}$
+
+> Un tour complet correspond à un angle de $360°$, soit $2\pi$ radians.
+
+## Question
+
+Un disque tourne à la fréquence $f = 2\ \mathrm{Hz}$. Quelle est sa période ?
+
+- [ ] $2\ \mathrm{s}$
+- [x] $0{,}5\ \mathrm{s}$
+- [ ] $4\pi\ \mathrm{s}$
+- [ ] $12{,}6\ \mathrm{s}$
+
+> $T = \dfrac{1}{f} = 0{,}5\ \mathrm{s}$.
+
+## Question
+
+Un ventilateur tourne à $f = 5\ \mathrm{Hz}$. Quelle est sa vitesse angulaire ?
+
+- [ ] $5\ \mathrm{rad/s}$
+- [x] $10\pi \approx 31{,}4\ \mathrm{rad/s}$
+- [ ] $2{,}5\ \mathrm{rad/s}$
+- [ ] $300\ \mathrm{rad/s}$
+
+> $\omega = 2\pi f = 2\pi \times 5 = 10\pi\ \mathrm{rad/s}$.
+
+## Question
+
+Qu'est-ce qu'un mouvement uniforme ?
+
+- [ ] Un mouvement dont la trajectoire est un cercle.
+- [x] Un mouvement dont la vitesse reste constante.
+- [ ] Un mouvement qui s'arrête.
+- [ ] Un mouvement dont la vitesse augmente.
+
+> Un mouvement rectiligne uniforme a une trajectoire droite et une vitesse constante.

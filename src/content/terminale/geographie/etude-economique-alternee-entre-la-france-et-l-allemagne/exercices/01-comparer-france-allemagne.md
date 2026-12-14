@@ -33,7 +33,7 @@ indices:
 | --- | --- | --- |
 | Population | environ 68 millions | environ 84 millions |
 | PIB | environ 3 000 milliards $ | environ 4 600 milliards $ |
-| Solde commercial | déficit structurel | excédent structurel (1er mondial) |
+| Solde commercial | déficit structurel | excédent structurel (parmi les premiers mondiaux) |
 | Spécialité industrielle | aéronautique (Airbus), luxe, pharmaceutique | automobile (VW, BMW), machines-outils, chimie |
 
 **2. Le solde commercial opposé.**

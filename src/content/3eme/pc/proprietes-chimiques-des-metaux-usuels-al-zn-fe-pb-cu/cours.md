@@ -53,7 +53,7 @@ $$
 $$
 :::
 
-- Le **zinc**, le **fer** et l'**aluminium** dégagent du **dioxygène $H_2$** : ils sont placés **avant** l'hydrogène dans la série.
+- Le **zinc**, le **fer** et l'**aluminium** dégagent du **dihydrogène $H_2$** : ils sont placés **avant** l'hydrogène dans la série.
 - Le **cuivre** et le **plomb** ne réagissent **pas** avec HCl à froid : ils sont placés **après** l'hydrogène (le plomb forme une couche protectrice qui arrête la réaction).
 
 :::methode Prédire l'action d'un acide
@@ -170,7 +170,7 @@ Les pylônes électriques et les mâtés de la SONEL, les toitures et les carcas
 :::
 
 :::erreur Les erreurs qui coûtent des points
-1. Dire que l'aluminium se corrose « facilement » : il forme une couche **protectrice**, il ne se détruit pas.
+1. Dire que l'aluminium se corrode « facilement » : il forme une couche **protectrice**, il ne se détruit pas.
 2. Écrire qu'un métal après le cuivre (Ag, Au) réagit avec un acide dilué.
 3. Oublier l'eau dans l'explication de la rouille : $O_2$ seul ne suffit pas.
 4. Confondre **oxydation** (perte d'électrons, le métal s'oxyde) et **réduction** (gain d'électrons).

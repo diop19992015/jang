@@ -8,7 +8,7 @@
 | 1968 | Union douanière | droits de douane supprimés |
 | 1979 | SME | préparation de la monnaie unique |
 | 1993 | UE (Maastricht) | marché unique + citoyenneté + politique étrangère |
-| 1999/2002 | Euro | monnaie unique (20 pays aujourd’hui) |
+| 1999/2002 | Euro | monnaie unique (21 pays aujourd’hui) |
 | 2004-2013 | Élargissement | 15 → 28 pays |
 | 2020 | Brexit | 27 États membres |
 :::
@@ -42,7 +42,7 @@ $$
 | Domaine | Acquis | Chiffre / fait |
 | --- | --- | --- |
 | Commerce | marché unique | 450 millions de consommateurs |
-| Monnaie | euro | 20 pays, 2e monnaie de réserve mondiale |
+| Monnaie | euro | 21 pays, 2e monnaie de réserve mondiale |
 | Voyages | Schengen | frontières internes supprimées |
 | Agriculture | PAC | aides aux agriculteurs, 1re politique commune |
 | Études | Erasmus | 3 millions d’étudiants échangés |
@@ -80,7 +80,7 @@ $$
 | Commerce | 1er partenaire : pêche, arachide, phosphates exportés ; machines importées |
 | Accords | partenariat économique (accès sans droits de douane) |
 | Coopération | énergie, éducation, migrations, aide au développement |
-| Dialogue | UE-CDEAO pour l’intégration ouest-africaine |
+| Dialogue | UE-CEDEAO pour l’intégration ouest-africaine |
 :::
 
 :::remarque Comparaison des modèles d’intégration

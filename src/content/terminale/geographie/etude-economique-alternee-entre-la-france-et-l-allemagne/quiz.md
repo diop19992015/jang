@@ -46,3 +46,135 @@ Quelle spécialité industrielle caractérise surtout la France ?
 - [x] L’aéronautique (Airbus), le luxe et l’industrie pharmaceutique
 
 > La France exporte des Airbus (Toulouse), des produits de luxe (LVMH, L’Oréal), des pharmaceutiques et de l’agroalimentaire. L’Allemagne domine, elle, l’automobile et la machine-outil.
+
+## Question
+
+Quel pays a la population la plus nombreuse ?
+
+- [ ] La France
+- [x] L'Allemagne
+- [ ] Ils ont la même population
+- [ ] On ne peut pas comparer
+
+> L'Allemagne compte environ 84 millions d'habitants, la France environ 68 millions.
+
+## Question
+
+Comment appelle-t-on le modèle économique allemand ?
+
+- [ ] Le capitalisme d'État
+- [x] L'économie sociale de marché
+- [ ] L'économie planifiée
+- [ ] Le libéralisme sans règles
+
+> L'État y joue un rôle de régulateur et les partenaires sociaux négocient par branche.
+
+## Question
+
+Quel trait caractérise le modèle économique français ?
+
+- [ ] L'absence de l'État
+- [x] Un État fort et une tradition de dirigisme
+- [ ] Une économie planifiée de type soviétique
+- [ ] L'absence de services publics
+
+> L'État a longtemps contrôlé de grandes entreprises nationales.
+
+## Question
+
+Quelle industrie est la grande spécialité de l'Allemagne ?
+
+- [ ] Le luxe
+- [x] L'automobile et les machines-outils
+- [ ] Le tourisme
+- [ ] L'agriculture tropicale
+
+> Volkswagen, BMW et Mercedes sont des marques mondiales.
+
+## Question
+
+Que désigne le *Mittelstand* allemand ?
+
+- [ ] Les grandes banques
+- [x] Le tissu de PME industrielles très exportatrices
+- [ ] Les syndicats
+- [ ] Les régions de l'est
+
+> Ces entreprises moyennes sont souvent leaders mondiaux dans leur niche.
+
+## Question
+
+Quel est un point fort de la France dans les services ?
+
+- [ ] Elle n'a aucun service
+- [x] Elle est la première destination touristique du monde
+- [ ] Elle est le premier producteur de voitures
+- [ ] Elle n'exporte pas de services
+
+> Le tourisme, la banque, l'assurance et le luxe sont des points forts.
+
+## Question
+
+Quelle faiblesse touche particulièrement l'Allemagne ?
+
+- [ ] Un déficit commercial énorme
+- [x] Le vieillissement de sa population et sa dépendance énergétique
+- [ ] L'absence d'industrie
+- [ ] Un chômage de masse supérieur à celui de la France
+
+> L'Allemagne fait venir de nombreux travailleurs étrangers.
+
+## Question
+
+Quelles organisations européennes la France et l'Allemagne ont-elles fondées ?
+
+- [ ] L'OTAN et l'ONU
+- [x] La CECA en 1951 et la CEE en 1957
+- [ ] Le FMI et la Banque mondiale
+- [ ] L'OUA et l'UEMOA
+
+> Ce sont les ancêtres de l'Union européenne.
+
+## Question
+
+Quel avantage diplomatique la France possède-t-elle ?
+
+- [ ] Elle dirige l'OTAN
+- [x] Un siège permanent avec droit de veto au Conseil de sécurité de l'ONU
+- [ ] Elle préside l'Union africaine
+- [ ] Elle n'a aucune armée
+
+> L'Allemagne n'est pas membre permanent du Conseil de sécurité.
+
+## Question
+
+Quel projet industriel commun illustre la coopération franco-allemande ?
+
+- [ ] Volkswagen
+- [x] Airbus
+- [ ] Renault
+- [ ] Siemens
+
+> Les pièces d'avions circulent entre usines françaises et allemandes.
+
+## Question
+
+Que représentent la France et l'Allemagne l'une pour l'autre en matière de commerce ?
+
+- [ ] Des concurrents sans échanges
+- [x] Des partenaires commerciaux majeurs, aux chaînes de production imbriquées
+- [ ] Des pays fermés l'un à l'autre
+- [ ] Des fournisseurs d'énergie uniquement
+
+> C'est le cœur du marché unique européen.
+
+## Question
+
+Quelle part du PIB de l'Union européenne les deux pays représentent-ils ensemble ?
+
+- [ ] Environ 10 %
+- [ ] Environ 25 %
+- [x] Plus de 40 %
+- [ ] Plus de 80 %
+
+> L'Allemagne pèse environ un quart du PIB européen, la France environ un sixième.

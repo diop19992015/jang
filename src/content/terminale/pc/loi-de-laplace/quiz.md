@@ -46,3 +46,135 @@ Un haut-parleur convertit :
 - [ ] Le champ magnétique en lumière
 
 > La bobine mobile subit $F = NBLi(t)$ : le courant variable déplace la membrane qui met l’air en vibration. C’est une conversion électrique → mécanique → acoustique.
+
+## Question
+
+Un conducteur de $0{,}2\ \mathrm{m}$, parcouru par $5\ \mathrm{A}$, est placé perpendiculairement à un champ de $0{,}1\ \mathrm{T}$. Quelle force subit-il ?
+
+- [ ] $1\ \mathrm{N}$
+- [x] $0{,}1\ \mathrm{N}$
+- [ ] $10\ \mathrm{N}$
+- [ ] $0{,}01\ \mathrm{N}$
+
+> $F = B\,I\,L = 0{,}1 \times 5 \times 0{,}2$.
+
+## Question
+
+Que devient cette force si le conducteur fait un angle de $30^{\circ}$ avec le champ ?
+
+- [ ] Elle double
+- [x] Elle est divisée par deux
+- [ ] Elle reste la même
+- [ ] Elle s'annule
+
+> $\sin 30^{\circ} = 0{,}5$.
+
+## Question
+
+Quelle est la direction de la force de Laplace ?
+
+- [ ] Parallèle au conducteur
+- [x] Perpendiculaire à la fois au conducteur et au champ magnétique
+- [ ] Parallèle au champ
+- [ ] Toujours verticale
+
+> Son sens se trouve avec la règle des trois doigts de la main droite.
+
+## Question
+
+Que se passe-t-il si l'on inverse le sens du courant ?
+
+- [ ] La force double
+- [x] La force change de sens
+- [ ] La force s'annule
+- [ ] Rien ne change
+
+> Inverser le sens du champ a le même effet.
+
+## Question
+
+Dans l'expérience des rails de Laplace, que fait la tige posée sur les rails quand on ferme le circuit ?
+
+- [ ] Elle chauffe sans bouger
+- [x] Elle roule sous l'effet de la force de Laplace
+- [ ] Elle s'aimante et reste collée
+- [ ] Elle fond
+
+> Le sens du mouvement dépend des sens du courant et du champ.
+
+## Question
+
+Quelle conversion d'énergie réalise un moteur électrique ?
+
+- [ ] Mécanique en électrique
+- [x] Électrique en mécanique
+- [ ] Chimique en électrique
+- [ ] Lumineuse en thermique
+
+> Un générateur réalise la conversion inverse.
+
+## Question
+
+Une bobine de 100 spires, de surface $0{,}01\ \mathrm{m^2}$, parcourue par $1\ \mathrm{A}$, est placée dans un champ de $0{,}2\ \mathrm{T}$ parallèle à son plan. Quel est le couple ?
+
+- [ ] $2\ \mathrm{N\cdot m}$
+- [x] $0{,}2\ \mathrm{N\cdot m}$
+- [ ] $0{,}02\ \mathrm{N\cdot m}$
+- [ ] $0$
+
+> $\mathcal{C} = N\,B\,I\,S = 100 \times 0{,}2 \times 1 \times 0{,}01$.
+
+## Question
+
+Un moteur fournit un couple de $0{,}2\ \mathrm{N\cdot m}$ à $100\ \mathrm{rad\cdot s^{-1}}$. Quelle puissance mécanique développe-t-il ?
+
+- [ ] $2\ \mathrm{W}$
+- [x] $20\ \mathrm{W}$
+- [ ] $200\ \mathrm{W}$
+- [ ] $0{,}002\ \mathrm{W}$
+
+> $P = \mathcal{C}\,\omega$.
+
+## Question
+
+Ce moteur reçoit $25\ \mathrm{W}$ de puissance électrique. Quel est son rendement ?
+
+- [ ] $20\,\%$
+- [x] $80\,\%$
+- [ ] $125\,\%$
+- [ ] $50\,\%$
+
+> $\eta = 20 / 25$.
+
+## Question
+
+Où passe l'énergie perdue par un moteur électrique ?
+
+- [ ] Elle est stockée dans l'aimant
+- [x] Elle est dissipée en chaleur (effet Joule, frottements)
+- [ ] Elle retourne dans la batterie
+- [ ] Elle devient de la lumière visible uniquement
+
+> Le rendement est toujours inférieur à $100\,\%$.
+
+## Question
+
+Que se passe-t-il entre deux fils parallèles parcourus par des courants de même sens ?
+
+- [ ] Ils se repoussent
+- [x] Ils s'attirent
+- [ ] Rien
+- [ ] Ils tournent
+
+> Chaque fil subit la force de Laplace due au champ créé par l'autre.
+
+## Question
+
+Comment fonctionne un haut-parleur ?
+
+- [ ] Un aimant mobile tourne dans une bobine fixe
+- [x] Une bobine parcourue par un courant variable, placée dans le champ d'un aimant, fait vibrer une membrane
+- [ ] Une lampe chauffe l'air
+- [ ] Un condensateur se charge et se décharge seul
+
+> Les vibrations de la membrane produisent le son.

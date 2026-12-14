@@ -43,15 +43,15 @@ L’espace permet une étape **chimique** : c’est ce qui rend possible l’int
 2. **Ouverture des canaux $Ca^{2+}$** → entrée de calcium (mise en évidence par traceurs radioactifs $^{45}$Ca).
 3. **Exocytose** → libération du neurotransmetteur (dosage dans la fente).
 4. **Fixation** → potentiel postsynaptique (mesure B) : déviation graduelle.
-5. **Arrêt** → dégradation par enzyme ou recapturation (mesure de la durée de la réponse).
+5. **Arrêt** → dégradation par enzyme ou recapture (mesure de la durée de la réponse).
 :::
 
 :::formule Potentiel postsynaptique
 $$
 V_{\text{post}} = f(\text{quantité de neurotransmetteur} \times \text{récepteurs occupés})
 $$
-- **EPSP** : dépolarisation, tend vers le seuil.
-- **IPSP** : hyperpolarisation, éloigne du seuil.
+- **PPSE** : dépolarisation, tend vers le seuil.
+- **PPSI** : hyperpolarisation, éloigne du seuil.
 - Plus la fréquence de stimulation est élevée, plus la sommation est importante.
 :::
 

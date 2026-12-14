@@ -46,3 +46,135 @@ Que représente l’onde P sur un électrocardiogramme ?
 - [x] La dépolarisation (contraction) des oreillettes
 
 > L’**onde P** correspond à la dépolarisation des **oreillettes**, donc à leur contraction. Le **complexe QRS** correspond aux ventricules et l’**onde T** à la repolarisation (relâchement) ventriculaire.
+
+## Question
+
+Où se trouve le nœud sinusal ?
+
+- [ ] Dans le ventricule gauche
+- [x] Dans la paroi de l'oreillette droite
+- [ ] Dans l'aorte
+- [ ] Dans la cloison entre les ventricules
+
+> Il donne le rythme de base du cœur.
+
+## Question
+
+Quel est le rôle du nœud auriculo-ventriculaire ?
+
+- [ ] Commander directement le rythme cardiaque
+- [x] Relayer l'excitation vers les ventricules avec un léger retard
+- [ ] Produire du sang
+- [ ] Contracter les oreillettes
+
+> Ce retard laisse aux oreillettes le temps de vider leur sang dans les ventricules.
+
+## Question
+
+Quel est le rôle du faisceau de His et du réseau de Purkinje ?
+
+- [ ] Ralentir le cœur
+- [x] Conduire rapidement l'excitation dans les deux ventricules
+- [ ] Remplir les oreillettes
+- [ ] Fermer les valvules
+
+> Les ventricules se contractent ainsi de façon coordonnée.
+
+## Question
+
+Quelle est la fréquence propre du nœud sinusal ?
+
+- [ ] $20$ à $40$ battements par minute
+- [x] Environ $60$ à $100$ battements par minute
+- [ ] Environ $200$ battements par minute
+- [ ] $5$ battements par minute
+
+> Le nerf vague la ramène vers 70 battements par minute au repos.
+
+## Question
+
+Que représente le complexe QRS sur un électrocardiogramme ?
+
+- [ ] La contraction des oreillettes
+- [x] La dépolarisation et la contraction des ventricules
+- [ ] Le repos du cœur
+- [ ] La fermeture des valvules
+
+> L'onde T correspond à la repolarisation des ventricules.
+
+## Question
+
+Un cœur isolé continue de battre après section de tous ses nerfs. Quel est donc le rôle des nerfs cardiaques ?
+
+- [ ] Ils déclenchent chaque battement
+- [x] Ils modifient seulement la fréquence du cœur
+- [ ] Ils n'ont aucun rôle
+- [ ] Ils fabriquent le sang
+
+> L'automatisme est propre au cœur ; les nerfs le modulent.
+
+## Question
+
+Que se passe-t-il si l'on ligature entre les oreillettes et les ventricules (ligature de Stannius) ?
+
+- [ ] Tout le cœur s'arrête définitivement
+- [x] Les oreillettes gardent le rythme sinusal, les ventricules battent plus lentement selon leur propre rythme
+- [ ] Les ventricules battent plus vite
+- [ ] Les oreillettes s'arrêtent
+
+> Cette expérience montre la hiérarchie des centres d'automatisme.
+
+## Question
+
+À quoi sert un stimulateur cardiaque (pacemaker artificiel) ?
+
+- [ ] À filtrer le sang
+- [x] À envoyer des impulsions électriques régulières quand le tissu nodal fonctionne mal
+- [ ] À remplacer une valvule
+- [ ] À produire de l'adrénaline
+
+> Il remplace le nœud sinusal défaillant.
+
+## Question
+
+Comment appelle-t-on le tissu du cœur responsable de l'automatisme ?
+
+- [ ] Le tissu adipeux
+- [x] Le tissu nodal
+- [ ] Le tissu osseux
+- [ ] Le tissu épithélial
+
+> Il comprend le nœud sinusal, le nœud AV et le faisceau de His.
+
+## Question
+
+Pourquoi un cœur isolé doit-il être placé dans une solution physiologique oxygénée ?
+
+- [ ] Pour le colorer
+- [x] Pour que ses cellules restent vivantes et continuent de fonctionner
+- [ ] Pour le refroidir
+- [ ] Pour empêcher l'automatisme
+
+> La solution apporte sels, glucose et dioxygène.
+
+## Question
+
+Quelle partie du cœur possède l'automatisme le plus rapide ?
+
+- [ ] Le réseau de Purkinje
+- [ ] Le nœud auriculo-ventriculaire
+- [x] Le nœud sinusal
+- [ ] Le faisceau de His
+
+> Le centre le plus rapide impose son rythme aux autres.
+
+## Question
+
+Que montre un tracé d'ECG où les ondes P ne sont pas suivies de complexes QRS ?
+
+- [ ] Un cœur parfaitement normal
+- [x] Un blocage de la conduction entre les oreillettes et les ventricules
+- [ ] Une accélération des ventricules
+- [ ] Une absence d'activité des oreillettes
+
+> L'excitation née dans les oreillettes n'atteint plus les ventricules.

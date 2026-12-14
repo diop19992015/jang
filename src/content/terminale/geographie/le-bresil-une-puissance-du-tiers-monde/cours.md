@@ -20,7 +20,7 @@ Le Brésil est le cas d’école de la **puissance émergente d’Amérique lati
 | Indicateur | Valeur | Place |
 | --- | --- | --- |
 | Superficie | environ 8,5 millions de km² | 5e mondial |
-| Population | environ 215 millions | 7e mondiale |
+| Population | environ 212 millions | 7e mondiale |
 | PIB | environ 2 200 milliards $ | 10e mondial |
 | PIB/habitant | environ 10 000 $ | pays à revenu intermédiaire |
 | Forêt amazonienne | environ 60 % du pays | « poumon vert » |
@@ -39,7 +39,7 @@ Le Brésil occupe près de la **moitié de l’Amérique du Sud**. Son relief : 
 | **Ressources naturelles** | forêt, minerais, pétrole, eau, terres | minerai de Carajás, pétrole de Santos, hydroélectricité (Itaipu) |
 | **Agriculture de grande échelle** | 1er exportateur de sucre, soja, café, poulet, jus d’orange | Cerrado : terre devenue grenier |
 | **Élevage** | 1er cheptel bovin | bœuf, cuir |
-| **Main-d’œuvre abondante** | 215 millions d’habitants, classe moyenne | plus de 100 millions de « nouveaux pauvres » sortis de la pauvreté |
+| **Main-d’œuvre abondante** | 212 millions d’habitants, classe moyenne | des dizaines de millions de personnes entrées dans la classe moyenne |
 | **Marché intérieur** | consommation de masse | 7e marché mondial |
 | **Industries** | aéronautique (Embraer), automobile, pétrole, agroalimentaire | Embraer : 3e constructeur aéronautique |
 | **Énergie** | quasi totale renouvelable (hydraulique, biomasse) | Itaipu (avec le Paraguay) |
@@ -69,7 +69,7 @@ Steppe tropicale réputée pauvre, le **Cerrado** a été transformé par la rec
 :::
 
 :::remarque Le Bolsa Família, modèle de transfert social
-Ce programme d’aide conditionnelle verse une petite somme aux familles pauvres **à condition** que les enfants soient scolarisés et vaccinés. Il a contribué à faire chuter la pauvreté et a été **copié dans plus de 60 pays** — dont des programmes sociaux en Afrique.
+Ce programme d’aide conditionnelle verse une petite somme aux familles pauvres **à condition** que les enfants soient scolarisés et vaccinés. Il a contribué à faire chuter la pauvreté et a inspiré **de nombreux pays** — dont des programmes sociaux en Afrique.
 :::
 
 ## Les problèmes du développement
@@ -79,7 +79,7 @@ Ce programme d’aide conditionnelle verse une petite somme aux familles pauvres
 | --- | --- | --- |
 | **Inégalités** | écarts Nord/Sud, villes/campagnes | l’un des pays les plus inégalitaires (coefficient de Gini) |
 | **Pauvreté** | favelas, Nordeste | environ 30 millions de pauvres |
-| **Favelisation** | bidonvilles sur les pentes (Rio, São Paulo) | plus de 11 millions d’habitants en favelas |
+| **Favelisation** | bidonvilles sur les pentes (Rio, São Paulo) | plus de 16 millions d’habitants en favelas |
 | **Violence** | criminalité élevée | taux d’homicides parmi les plus hauts |
 | **Déforestation** | Amazonie qui régresse | millions d’hectares par an |
 | **Éducation et santé** | qualité inégale | écoles et hôpitaux insuffisants dans le Nord |
@@ -119,7 +119,7 @@ Le Brésil a un PIB total énorme (10e mondial), mais un **PIB/habitant modeste*
 
 ## Ce qu’il faut retenir
 
-- Le Brésil est un **géant** : 8,5 millions de km², 215 millions d’habitants, 10e PIB mondial — mais un PIB/habitant de seulement 10 000 $.
+- Le Brésil est un **géant** : 8,5 millions de km², 212 millions d’habitants, 10e PIB mondial — mais un PIB/habitant de seulement 10 000 $.
 - Ses **facteurs d’émergence** : ressources naturelles immenses (forêt, minerais, pétrole, eau), agriculture devenue mondiale (soja, sucre, café), main-d’œuvre et marché intérieur, industries (Embraer), énergie hydraulique.
 - Ses **progrès** : sortie de 25 millions de pauvres, classes moyennes en expansion, Bolsa Família (modèle social copié dans le monde).
 - Ses **problèmes** : inégalités parmi les plus fortes, favelas, violence, déforestation de l’Amazonie, dépendance aux matières premières.

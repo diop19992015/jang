@@ -3,16 +3,16 @@ titre: Analyser la citation de Cabral sur la culture
 difficulte: 1
 type: entrainement
 indices:
-  - Situe Cabral : Guinée-Bissau, lutte anticoloniale, discours de 1972.
-  - Explique ce que recouvre le mot « culture » chez lui.
+  - Situe Cabral : Guinée-Bissau, lutte anticoloniale, conférence de 1970.
+  - Explique ce que recouvrent « libération nationale » et « acte de culture ».
   - Compare avec une thèse occidentale (par exemple Sartre ou Kant).
 ---
 
 ## Énoncé
 
-Expliquez la citation d’Amílcar Cabral, discours de recensement (1972) :
+Expliquez la citation d’Amílcar Cabral, conférence « Libération nationale et culture » (Syracuse, 1970) :
 
-« La culture est le fondement de la liberté. »
+« La libération nationale est nécessairement un acte de culture. »
 
 Votre analyse doit comporter :
 1. la **situation** (contexte historique) ;
@@ -21,12 +21,12 @@ Votre analyse doit comporter :
 
 ## Solution
 
-**1. Situation.** Cabral écrit ce discours en 1972, pendant la lutte d’indépendance de la Guinée-Bissau et du Cap-Vert contre le Portugal : la culture y est pensée comme une arme de libération, à un moment où le colonisateur prétend « civiliser » les peuples dominés.
+**1. Situation.** Cabral, fondateur du PAIGC, prononce cette conférence le 20 février 1970 à l’université de Syracuse (États-Unis), en hommage à Eduardo Mondlane, dirigeant du FRELIMO assassiné en 1969. La Guinée-Bissau et le Cap-Vert sont alors en pleine guerre de libération contre le Portugal, qui prétend « civiliser » les peuples qu’il domine.
 
-**2. Signification.** « Culture » désigne chez Cabral l’ensemble des comportements, savoirs, arts et normes d’un peuple — ce qui le rend **identifiable** et **créateur**. « Fondement » signifie que la liberté ne se donne pas par décret : elle suppose que le peuple **sache qui il est**, sinon il échange une domination contre une autre. Un peuple sans conscience de sa culture, dit Cabral, est un peuple qui se laisse gouverner par d’autres.
+**2. Signification.** Pour Cabral, la domination coloniale ne tient que si elle **opprime la culture** du peuple dominé : elle lui retire son histoire et sa manière de se penser. La « libération nationale » ne peut donc pas être seulement militaire ou politique : elle est « nécessairement » un « acte de culture », c’est-à-dire la reconquête par un peuple du droit de faire **sa propre histoire** et de créer sa culture. Un pays indépendant dont la culture reste aliénée n’est libre que sur le papier.
 
 **3. Comparaison.** Chez **Kant**, la liberté naît de la **raison** individuelle (« Ose penser ! ») ; chez **Sartre**, de la **responsabilité** du choix personnel. Cabral déplace le critère : la liberté est d’abord **collective** et **culturelle** — elle se construit par l’identité partagée. Les deux thèses se complètent : sans raison, la communauté se soumet ; sans communauté, l’individu reste seul.
 
 :::remarque Ce que le correcteur vérifie
-Situation précise (1972, Guinée-Bissau), sens de « culture » et de « fondement », et une comparaison réelle avec un auteur du programme : trois points avec le canevas « situation → sens → comparaison ».
+Situation précise (1970, lutte de la Guinée-Bissau), sens de « libération » et d’« acte de culture », et une comparaison réelle avec un auteur du programme : trois points avec le canevas « situation → sens → comparaison ».
 :::

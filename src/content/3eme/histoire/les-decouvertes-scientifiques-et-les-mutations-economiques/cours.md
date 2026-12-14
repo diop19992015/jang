@@ -106,14 +106,14 @@ Quand un sujet demande d’expliquer une mutation économique, présente toujour
 
 **Les chemins de fer et les bateaux à vapeur.** Le réseau ferroviaire se développe avec les rails d’acier et des locomotives plus puissantes. Les paquebots à vapeur (Mauretania et Titanic, **1912**) relient les continents en quelques jours, et les pétroliers comme les navires de charge font baisser le coût des échanges.
 
-**Les canaux.** Le **canal de Suez** est ouvert en **1869**, le **canal de Panama** en **1915** : les deux océans sont reliés et le commerce mondial est bouleversé.
+**Les canaux.** Le **canal de Suez** est ouvert en **1869**, le **canal de Panama** en **1914** : les deux océans sont reliés et le commerce mondial est bouleversé.
 
 :::exemple Le monde rétréci en 1914
 En 1914, un télégramme traverse l’Atlantique en quelques minutes, un paquebot fait Liverpool-New York en cinq jours et les marchandises circulent entre les continents par les câbles, les chemins de fer et les canaux. La distance n’est plus un obstacle : c’est la première mondialisation.
 :::
 
 :::piege Deux dates que l’on inverse tout le temps
-- **Suez : 1869** (avant même le début officiel de la deuxième révolution industrielle) ; **Panama : 1915** (après la faillite de la compagnie de Lesseps et la reprise par les Américains).
+- **Suez : 1869** (avant même le début officiel de la deuxième révolution industrielle) ; **Panama : 1914** (après la faillite de la compagnie de Lesseps et la reprise par les Américains).
 - **Titanic : 1912**, et non à la fin du XIXe siècle : le paquebot symbolise l’apogée — puis les limites — de la marine à vapeur.
 
 Retiens-les par leur logique : Suez relie les océans dès que le monde s’industrialise ; Panama vient seulement quand les États-Unis s’imposent.
@@ -150,5 +150,5 @@ Au Sénégal comme en Europe, le chemin de fer et le port relient l’intérieur
 - Ses trois piliers : **électricité**, **pétrole**, **acier** (le charbon reste l’énergie dominante).
 - Ses grandes industries : sidérurgie, chimie, automobile, électricité, aéronautique.
 - Ses communications : télégraphe (1837), téléphone (1876), sans fil (1895), cinéma (1895).
-- Ses transports : chemin de fer, paquebot, automobile, canal de Suez (1869), canal de Panama (1915).
+- Ses transports : chemin de fer, paquebot, automobile, canal de Suez (1869), canal de Panama (1914).
 - Conséquence : l’Allemagne et les États-Unis deviennent les premières puissances industrielles et le monde entre dans la première mondialisation.

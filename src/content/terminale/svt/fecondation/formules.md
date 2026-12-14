@@ -34,9 +34,9 @@ Sexe : **XX** si spermatozoïde $X$, **XY** si spermatozoïde $Y$.
 ## La monospermie
 
 :::formule Schéma légendé — les 3 barrières
-1. **Barrière 1 — zone pellucide modifiée** : les enzymes de l’acrosome du premier spermatozoïde altèrent la zone pellucide et **détruisent les récepteurs** : les autres spermatozoïdes ne peuvent plus s’y fixer (1er spermatozoïde qui pénètre).
-2. **Barrière 2 — barrière corticale** : 1 à 2 minutes après la pénétration, les **granules corticaux** fusionnent avec la membrane et libèrent des enzymes qui **durcissent** la membrane vitelline et détachent la zone pellucide, excluant les spermatozoïdes restants.
-3. **Barrière 3 — blocage électrique** : la dépolarisation rapide du **potentiel de membrane** de l’ovocyte (quelques minutes) empêche la fusion d’une nouvelle membrane de spermatozoïde.
+1. **Barrière 1 — blocage électrique** : la dépolarisation rapide (quelques secondes) de la membrane de l’ovocyte gêne la fusion d’un nouveau spermatozoïde (surtout démontré chez l’oursin).
+2. **Barrière 2 — réaction corticale** : en quelques minutes, les **granules corticaux** fusionnent avec la membrane de l’ovocyte et libèrent leurs enzymes sous la zone pellucide.
+3. **Barrière 3 — zone pellucide modifiée** : ces enzymes **durcissent** la zone pellucide et **détruisent ses récepteurs** : les spermatozoïdes restants ne peuvent plus s’y fixer ni la traverser.
 :::
 
 :::formule Tableau — monospermie vs polyspermie

@@ -49,7 +49,7 @@ Urbanisation, plats de rue très gras et très salés, sodas, sédentarité et �
 | Anémie | **fer** | poisson, viande, niébé, sang | fatigue, pâleur |
 | Kwashiorkor | **protéines** | lait, poisson, œufs, arachide | œdèmes, ventre ballonné, amaigrissement |
 | Marasme | protéines + énergie | ration complète | peau plissée, extrême maigreur |
-| Scurvie | **vitamine C** | citron, mangue, papaye | saignements des gencives |
+| Scorbut | **vitamine C** | citron, mangue, papaye | saignements des gencives |
 | Rachitisme | **vitamine D** + calcium | soleil, poisson, lait | os déformés |
 | Goitre | **iode** | **sel iodé**, poisson de mer | thyroïde gonflée |
 :::

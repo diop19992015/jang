@@ -159,7 +159,7 @@ Le contrôle de l’eau de boisson (SONEES, laboratoires de la Direction de l’
 1. Diviser l’excès par le volume **initial** au lieu du **volume total** ($V_a + V_b$).
 2. Oublier de doubler le volume (dilution) quand on verse un volume non négligeable.
 3. Donner pH d’équivalence 7 pour un dosage impliquant un acide faible (voir chapitre C8).
-4. Proposer la phénolphtaléin pour un virage à 7 (elle vire à 8 – 10, ce serait tardif).
+4. Proposer la phénolphtaléine pour un virage à 7 (elle vire à 8 – 10, ce serait tardif).
 :::
 
 ## Ce qu’il faut retenir

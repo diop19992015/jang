@@ -64,7 +64,7 @@ export function isRetryableStatus(status: number | undefined): boolean {
 }
 
 export function isRetryableMessage(message: string): boolean {
-  return /RESOURCE_EXHAUSTED|UNAVAILABLE|INTERNAL|DEADLINE_EXCEEDED|quota|overloaded|surcharg/i.test(
+  return /RESOURCE_EXHAUSTED|UNAVAILABLE|service_unavailable|INTERNAL|DEADLINE_EXCEEDED|high demand|currently experiencing|quota|overloaded|surcharg/i.test(
     message,
   );
 }

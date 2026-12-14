@@ -26,7 +26,7 @@ Un **résumé** restitue l’essentiel d’un texte en le **réduisant** (en gé
 | **Réduire** | environ **le quart** de la longueur du texte (compter les mots !) |
 | **Garder l’ordre** | les idées dans l’ordre du texte |
 | **Ne rien ajouter** | ni exemple nouveau, ni idée de soi |
-| **Ne pas juger** | aucun *je pense*, aucun *à mon avis* |
+| **Ne pas juger** | aucun *je pense*, aucun *à mon avis*, aucun « l’auteur dit que » : on résume avec la voix du texte |
 :::
 
 :::formule Compter et calculer
@@ -50,7 +50,7 @@ Un résumé n’est **pas** un extrait : on ne peut pas recopier des phrases ent
 :::
 
 :::piege Le piège du « je »
-Même une phrase neutre comme *« l’auteur a raison de… »* est un **avis**. Seule exception : rapporter l’avis du texte (*« Selon l’auteur… »*). Le résumé est **fidèle**, pas **approbateur**.
+Même une phrase neutre comme *« l’auteur a raison de… »* est un **avis**. Évite aussi *« l’auteur dit que… »* ou *« selon l’auteur… »* : le résumé **reprend la voix du texte** (on écrit *« La lecture forme l’esprit »*, pas *« L’auteur pense que la lecture forme l’esprit »*). La formule *« Selon l’auteur… »* sert seulement à rappeler l’idée au début de la **discussion**. Le résumé est **fidèle**, pas **approbateur**.
 :::
 
 ## Choisir et annoncer les idées

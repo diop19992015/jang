@@ -116,8 +116,8 @@ export function NewChapterForm() {
               role="status"
               className={
                 state.ok
-                  ? "text-[0.74rem] text-emerald-300"
-                  : "text-[0.74rem] text-red-300"
+                  ? "text-[0.74rem] text-[var(--ia-menthe-fort)]"
+                  : "text-[0.74rem] text-[var(--ia-corail-fort)]"
               }
             >
               {state.message}

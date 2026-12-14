@@ -106,7 +106,7 @@ $$
 CH_3COO^- + H_2O \rightleftharpoons CH_3COOH + OH^-
 $$
 
-Les $OH^-$ produits rendent la solution **basique** : $pH_{\text{éq}} \approx 8{,}7$ (supérieur à 7). L’indicateur adapté est la **phénolphtaléin** (zone de virage 8 – 10, comprise dans la portion verticale de la courbe). Le bleu de bromothymol (virage ≤ 7,6) aurait déjà trop viré.
+Les $OH^-$ produits rendent la solution **basique** : $pH_{\text{éq}} \approx 8{,}7$ (supérieur à 7). L’indicateur adapté est la **phénolphtaléine** (zone de virage 8 – 10, comprise dans la portion verticale de la courbe). Le bleu de bromothymol (virage ≤ 7,6) aurait déjà trop viré.
 
 **9.** Le $Cl^-$ est la base conjuguée d’un **acide fort** ($HCl$, $K_a$ très grande) : sa $K_b = K_w/K_a$ est négligeable devant 1, il ne capte aucun proton de l’eau et laisse $[H^+] = [OH^-] = 10^{-7}$ : **il est neutre**. L’ion $CH_3COO^-$ est la base conjuguée d’un **acide faible** ($K_a = 1{,}8 \times 10^{-5}$) : $K_b = 10^{-14}/(1{,}8 \times 10^{-5}) = 5{,}6 \times 10^{-10}$, suffisamment grande pour que l’ion capte des protons de l’eau et libère des $OH^-$ : il **hydrolyse l’eau** et rend la solution basique. C’est bien la **force de l’acide conjugué** qui décide de l’inertie ou de l’hydrolyse de la base.
 
@@ -115,6 +115,6 @@ Les $OH^-$ produits rendent la solution **basique** : $pH_{\text{éq}} \approx 8
 - Expression de $K_a$ sans eau au dénominateur et $pK_a = 4{,}75$.
 - $pH = 2{,}9$ pour l’éthanoïque, $pH \approx 5{,}1$ pour le $NH_4Cl$ (calcul $\sqrt{K_aC}$ détaillé).
 - Le sel est acide (base faible + acide fort) argumenté.
-- Classification correcte (seul $HCl$ est fort) ; phénolphtaléin pour pH d’équivalence ≈ 8,7.
+- Classification correcte (seul $HCl$ est fort) ; phénolphtaléine pour pH d’équivalence ≈ 8,7.
 - Explication « $K_b = K_w/K_a$ » pour comparer $Cl^-$ et $CH_3COO^-$.
 :::

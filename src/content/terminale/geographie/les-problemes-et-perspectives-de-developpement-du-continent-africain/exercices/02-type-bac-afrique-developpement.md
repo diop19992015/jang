@@ -22,7 +22,7 @@ indices:
 
 **Document 2 — Texte**
 
-« L’Afrique possède environ 30 % des réserves mondiales de minerais et la plus vaste surface de terres arables du monde. Pourtant, elle exporte des matières premières brutes et importe des produits finis, ce qui la maintient dans une position défavorable dans les échanges mondiaux. » (d’après un manuel de géographie)
+« L’Afrique possède environ 30 % des réserves mondiales de minerais et environ 60 % des terres arables encore non cultivées du monde. Pourtant, elle exporte des matières premières brutes et importe des produits finis, ce qui la maintient dans une position défavorable dans les échanges mondiaux. » (d’après un manuel de géographie)
 
 **Document 3 — Carte et texte**
 

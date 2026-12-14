@@ -35,7 +35,7 @@ indices:
 
 **III. La responsabilité est une exigence universelle et un engagement (4 pt).**
 - **Kant** : la responsabilité vaut universellement — ce que j’admets pour moi, je dois l’admettre pour tout homme (maxime universalisable).
-- **Cabral** : « La culture est le fondement de la liberté » — un peuple responsable de sa culture se responsabilise collectivement ; l’engagement politique suppose des sujets moraux.
+- **Cabral** : « La libération nationale est nécessairement un acte de culture » — un peuple responsable de sa culture se responsabilise collectivement ; l’engagement politique suppose des sujets moraux.
 - Dépassement : la liberté n’est pas un donné mais une **conquête** (connaissance de soi, éducation, maîtrise des causes) : on est d’autant plus responsable qu’on a compris ce qui détermine.
 - Conclusion : nous sommes responsables **en proportion de notre liberté**, qui elle-même se construit — réponse nuancée qui évite et l’illusion absolue et le fatalisme.
 

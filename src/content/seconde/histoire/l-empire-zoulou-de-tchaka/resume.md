@@ -17,7 +17,7 @@ demo: false
 | Domaine | Réforme |
 | --- | --- |
 | **Armée** | **régiments** par âge, casernes, discipline, pas de fuite |
-| **Arme** | **couteau de jet court** pour le combat rapproché |
+| **Arme** | **sagaie courte d’estoc (iklwa)** pour le combat rapproché |
 | **Tactique** | encerclement en croissant (« corne de buffle ») |
 | **État** | centralisation, obéissance au roi |
 :::
@@ -27,7 +27,7 @@ demo: false
 :::
 
 :::formule La fin
-**1828** : Tchaka est **assassiné** par ses frères → royaume affaibli (Dingane, Mpande) → **1879** : victoire zouloue à **Isandlwana** puis défaite face aux Britanniques à **Ulundi** → **1897** : annexion britannique.
+**1828** : Tchaka est **assassiné** par ses frères → royaume affaibli (Dingane, Mpande) → **1879** : victoire zouloue à **Isandlwana** puis défaite face aux Britanniques à **Ulundi** → **1887** : annexion britannique.
 
 :::
 
@@ -55,7 +55,7 @@ demo: false
 - **Régiment (*impi*)** : corps de troupes groupé par tranche d’âge.
 - **Mfecane** : « grand déchaînement », guerres et migrations de l’Afrique australe au XIXe siècle.
 - **Corne de buffle** : tactique d’encerclement en croissant.
-- **Couteau de jet court** : arme de combat rapproché introduite par Tchaka.
+- **Sagaie courte d’estoc (iklwa)** : arme de combat rapproché introduite par Tchaka.
 - **Isandlwana** : victoire zouloue sur les Britanniques (1879).
 - **Ulundi** : défaite zouloue face aux Britanniques (1879).
 - **Mpande, Dingane** : successeurs de Tchaka.

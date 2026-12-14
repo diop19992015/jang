@@ -46,3 +46,135 @@ On sait que $S_{xy} = 12$, $S_{xx} = 4$, $\bar{x} = 2$ et $\bar{y} = 5$. Quelle 
 - [x] $\hat{y} = 3x - 1$
 
 > $b = \dfrac{S_{xy}}{S_{xx}} = \dfrac{12}{4} = 3$, puis $a = \bar{y} - b\bar{x} = 5 - 3 \times 2 = -1$. Donc $\hat{y} = 3x - 1$. Attention à toujours calculer $b$ avant $a$.
+
+## Question
+
+Quelle est la moyenne de la série $2\,;\,4\,;\,6\,;\,8$ ?
+
+- [ ] $4$
+- [x] $5$
+- [ ] $6$
+- [ ] $20$
+
+> $\dfrac{2 + 4 + 6 + 8}{4}$.
+
+## Question
+
+Quelle est la variance de la série $2\,;\,4\,;\,6$ ?
+
+- [ ] $8$
+- [x] $\dfrac{8}{3}$
+- [ ] $4$
+- [ ] $2$
+
+> $\bar{x} = 4$ et $\dfrac{(-2)^2 + 0^2 + 2^2}{3} = \dfrac{8}{3}$.
+
+## Question
+
+Une série a une variance de $4$. Quel est son écart-type ?
+
+- [ ] $16$
+- [x] $2$
+- [ ] $4$
+- [ ] $0{,}5$
+
+> $s = \sqrt{s^2}$.
+
+## Question
+
+Quelle est l'étendue de la série $3\,;\,7\,;\,12$ ?
+
+- [ ] $7$
+- [x] $9$
+- [ ] $12$
+- [ ] $22$
+
+> $12 - 3$.
+
+## Question
+
+Une valeur apparaît 5 fois dans une série de 20 données. Quelle est sa fréquence ?
+
+- [ ] $5$
+- [x] $0{,}25$
+- [ ] $0{,}5$
+- [ ] $4$
+
+> $f = \dfrac{5}{20}$.
+
+## Question
+
+Par quel point passe toujours la droite de régression de $Y$ en $X$ ?
+
+- [ ] L'origine
+- [x] Le point moyen $G(\bar{x}\,;\,\bar{y})$
+- [ ] Le premier point du nuage
+- [ ] Le point le plus haut du nuage
+
+> C'est la conséquence de $a = \bar{y} - b\,\bar{x}$.
+
+## Question
+
+On sait que $\bar{x} = 3$, $\bar{y} = 7$ et $b = 2$. Quelle est l'équation de la droite de régression ?
+
+- [ ] $y = 2x + 7$
+- [x] $y = 2x + 1$
+- [ ] $y = 3x + 7$
+- [ ] $y = 7x + 3$
+
+> $a = 7 - 2 \times 3 = 1$.
+
+## Question
+
+Avec cette droite, quelle valeur de $y$ prévoit-on pour $x = 10$ ?
+
+- [ ] $17$
+- [x] $21$
+- [ ] $27$
+- [ ] $10$
+
+> $y = 2 \times 10 + 1$, en restant prudent si $10$ est loin des données.
+
+## Question
+
+Que signifie un coefficient de corrélation $r = 0{,}98$ ?
+
+- [ ] Il n'y a aucun lien entre les variables
+- [x] Il existe une forte corrélation linéaire positive
+- [ ] $X$ cause $Y$ à $98\,\%$
+- [ ] La corrélation est négative
+
+> Une corrélation ne prouve pas une causalité.
+
+## Question
+
+Que signifie $r = 1$ ?
+
+- [ ] Les points sont très dispersés
+- [x] Les points sont exactement alignés sur une droite croissante
+- [ ] Les points sont alignés sur une droite décroissante
+- [ ] La covariance est nulle
+
+> Pour $r = -1$, la droite serait décroissante.
+
+## Question
+
+Que minimise la méthode des moindres carrés ?
+
+- [ ] La somme des écarts verticaux
+- [x] La somme des carrés des écarts verticaux entre les points et la droite
+- [ ] La distance entre les deux points extrêmes
+- [ ] L'étendue de la série
+
+> Élever au carré évite que les écarts positifs et négatifs se compensent.
+
+## Question
+
+Quel est le lien entre la covariance $\operatorname{cov}(x, y)$ et $S_{xy}$ pour $n$ données ?
+
+- [ ] $\operatorname{cov}(x, y) = n\,S_{xy}$
+- [x] $\operatorname{cov}(x, y) = \dfrac{1}{n}\,S_{xy}$
+- [ ] $\operatorname{cov}(x, y) = S_{xy}^2$
+- [ ] $\operatorname{cov}(x, y) = \sqrt{S_{xy}}$
+
+> Le signe de la covariance est celui de $r$.

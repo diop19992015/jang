@@ -65,7 +65,7 @@ Sujet : *« L’écrivain doit-il toujours prendre position dans les débats de 
 | Thème | Preuves disponibles |
 | --- | --- |
 | Engagement / liberté | Césaire (1950), Senghor, Voltaire (affaire Calas), Cabral |
-| Culture / identité | Cabral (« la culture est le fondement de la liberté »), Cheikh Anta Diop, Mbiti |
+| Culture / identité | Cabral (« la libération nationale est nécessairement un acte de culture »), Cheikh Anta Diop, Mbiti |
 | Art et vérité | Flaubert (« le mot juste »), Hugo (préface de *Cromwell*) |
 | Mémoire / passé | Senghor (*Chants d’ombre*), Mariama Bâ (1979) |
 | Méthode / lecture | Montaigne (*Essais*), la dissertation elle-même |

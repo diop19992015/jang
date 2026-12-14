@@ -14,7 +14,7 @@ objectifs:
 ## L’essentiel du chapitre
 
 :::formule L’op-amp et ses hypothèses
-- Bornes : entrée non inverteuse $+$, entrée inverteuse $-$, sortie $S$ ; alimentation $+V$ / $-V$.
+- Bornes : entrée non inverseuse $+$, entrée inverseuse $-$, sortie $S$ ; alimentation $+V$ / $-V$.
 - Hypothèse A : $I_+ = I_- = 0\ \mathrm{A}$.
 - Hypothèse B (rétroaction négative) : $U_+ = U_-$.
 :::
@@ -60,8 +60,8 @@ Si $G \cdot U_e$ dépasse la tension d’alimentation, l’op-amp **sature** : $
 ## Vocabulaire
 
 - **Amplificateur opérationnel** : composant à $E+$, $E-$, $S$.
-- **Entrée inverteuse $-$** : sortie en signe opposé.
-- **Entrée non inverteuse $+$** : sortie de même signe.
+- **Entrée inverseuse $-$** : sortie en signe opposé.
+- **Entrée non inverseuse $+$** : sortie de même signe.
 - **Rétroaction négative** : liaison sortie → $E-$, indispensable au fonctionnement linéaire.
 - **Gain en tension** $G = U_s/U_e$ : rapport sans unité.
 - **Inversion de phase** : sortie opposée à l’entrée (inverseur).

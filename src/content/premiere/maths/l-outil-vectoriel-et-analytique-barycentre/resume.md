@@ -21,7 +21,7 @@ $$
 \overrightarrow{AB} + \overrightarrow{BC} = \overrightarrow{AC} \qquad \vec{u} \text{ et } \vec{v} \text{ colinéaires} \iff \vec{u} = \lambda\vec{v}
 $$
 
-Milieu de $[AB]$ : $M\left(\dfrac{x_A + x_B}{2}\,;\,\dfrac{y_A + y_B}{2}\right)$ et $\overrightarrow{MA} + \overrightarrow{MB} = 2\overrightarrow{MG}$.
+Milieu $I$ de $[AB]$ : $I\left(\dfrac{x_A + x_B}{2}\,;\,\dfrac{y_A + y_B}{2}\right)$ et, pour tout point $M$, $\overrightarrow{MA} + \overrightarrow{MB} = 2\overrightarrow{MI}$.
 :::
 
 :::formule Barycentre : définition
@@ -46,7 +46,7 @@ $$
 :::
 
 :::formule Alignement et coplanarité
-- $A$, $B$, $C$ alignés $\iff \overrightarrow{AB} \wedge \overrightarrow{BC}$ colinéaires $\iff (x_B - x_A)(y_C - y_A) = (x_C - x_A)(y_B - y_A)$.
+- $A$, $B$, $C$ alignés $\iff \overrightarrow{AB}$ et $\overrightarrow{AC}$ colinéaires $\iff (x_B - x_A)(y_C - y_A) = (x_C - x_A)(y_B - y_A)$.
 - $A$, $B$, $C$, $D$ coplanaires $\iff \exists\, \alpha, \beta : \overrightarrow{AD} = \alpha\,\overrightarrow{AC} + \beta\,\overrightarrow{AB}$.
 :::
 

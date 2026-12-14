@@ -8,7 +8,7 @@ demo: false
 ---
 
 :::remarque À quoi ça sert au BAC ?
-Ce chapitre te donne les **matériaux** du sous-sol : on te demande de **reconnaître** une roche (magmatique, sédimentaire, métamorphique), d’expliquer le **cycle des roches** et de citer des **exemples** utiles au Sénégal (granit du Fouta, grès de la Casamance, **phosphates** de Taïba, sables noirs de Tidjikja). Les documents type sont des **photographies de roches** et des **coupes stratigraphiques** : « Identifiez la roche, justifiez ». Les séries L, S1, S2, S3, S4 et S5 travaillent le même chapitre.
+Ce chapitre te donne les **matériaux** du sous-sol : on te demande de **reconnaître** une roche (magmatique, sédimentaire, métamorphique), d’expliquer le **cycle des roches** et de citer des **exemples** utiles au Sénégal (granit de Kédougou, grès de la Casamance, **phosphates** de Taïba, sables noirs de la Grande Côte). Les documents type sont des **photographies de roches** et des **coupes stratigraphiques** : « Identifiez la roche, justifiez ». Les séries L, S1, S2, S3, S4 et S5 travaillent le même chapitre.
 
 :::
 
@@ -41,7 +41,7 @@ Chaque famille a un **verbe** : les roches magmatiques **fusent** (magma) ; les 
 :::
 
 :::exemple Reconnaître un granite
-Le **granit** est une roche **plutonique** : elle refroidit lentement sous terre, ce qui laisse le temps aux cristaux de **quartz**, de **feldspath** et de **mica** de grandir. On le voit donc à la surface quand l’**érosion** découvre les anciennes chambres magmatiques — c’est le socle du **Fouta Djallon** et des monts du Niokolo-Koba.
+Le **granit** est une roche **plutonique** : elle refroidit lentement sous terre, ce qui laisse le temps aux cristaux de **quartz**, de **feldspath** et de **mica** de grandir. On le voit donc à la surface quand l’**érosion** découvre les anciennes chambres magmatiques — c’est le socle de la région de **Kédougou** (Sénégal oriental), prolongé en Guinée par le Fouta-Djalon.
 
 :::
 
@@ -87,9 +87,9 @@ Dire « toutes les roches en couches sont métamorphiques » est **faux** : les 
 | Roche initiale | Conditions (chaleur, pression) | Roche obtenue |
 | --- | --- | --- |
 | **Calcaire** | chaleur intense | **marbre** |
-| **Argile / schiste** | pression directionnelle | **gneiss** |
+| **Argile** | pression modérée | **ardoise** (toiture) |
 | **Granit** | chaleur et pression | **gneiss** |
-| **Schiste** | très forte pression | **ardoise** (toiture) |
+| **Ardoise / schiste** | chaleur et pression croissantes | **schiste**, puis **gneiss** |
 :::
 
 :::remarque Où voit-on le métamorphisme ?
@@ -124,8 +124,8 @@ Là où les plaques **s’entrechoquent** : chaînes de montagnes (Alpes, Himala
 | --- | --- | --- | --- |
 | **Phosphates** | sédimentaire (marine) | **Taïba**, Matam | **engrais** (exportation) |
 | **Or** | roches anciennes | **Kédougou** (Sud-Est) | 1re mine d’or (Sabodala) |
-| **Sables noirs** | sédimentaires bitumineux | **Tidjikja** (Adrar) | énergie (recherche) |
-| **Sel** | évaporite | **Palmarin**, bordj | saliculture artisanale |
+| **Sables noirs** | sédimentaires (minéraux lourds : zircon, ilménite) | **Grande Côte** (Diogo) | exportation (mine depuis 2014) |
+| **Sel** | évaporite | **Kaolack**, lac Rose, Palmarin | saliculture |
 | **Grès, granit** | construction | tout le pays | bâtiment, moellons |
 | **Sables** | détritiques | littoral, sahara | verre, construction |
 :::
@@ -174,4 +174,4 @@ Le **marbre** est bien issu d’un calcaire sédimentaire, mais il est devenu **
 - Sédimentaires : **grès** (détritique), **calcaire** (organique/chimique), **argile** ; signature : **strates** et **fossiles**.
 - Métamorphiques : **marbre** (de calcaire), **gneiss**, **schiste**, **ardoise**.
 - Le **cycle des roches** : érosion → sédiments → sédimentaire → métamorphique → fusion → magma → magmatique.
-- Sénégal : **phosphates** (Taïba), **or** (Kédougou), **sables noirs** (Tidjikja), **sel** (Palmarin), granit et grès du bâtiment.
+- Sénégal : **phosphates** (Taïba), **or** (Kédougou), **sables noirs** (Grande Côte), **sel** (Palmarin), granit et grès du bâtiment.

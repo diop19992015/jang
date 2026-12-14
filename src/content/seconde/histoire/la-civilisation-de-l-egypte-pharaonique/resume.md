@@ -38,7 +38,7 @@ demo: false
 
 :::formule L’Égypte et l’Afrique
 - **Nubie** (Koush) : or, ivoire, soldats ; rivalité et échanges.
-- Symboles partagés avec l’Afrique subsaharienne (falcon, uraeus).
+- Traits partagés avec l’Afrique subsaharienne (royauté sacrée, culte des ancêtres).
 - **Cheikh Anta Diop** : l’Égypte pharaonique appartient à l’histoire de l’Afrique noire.
 :::
 

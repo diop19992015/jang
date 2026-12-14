@@ -60,7 +60,7 @@ $$
 \mathrm{acide + alcool \xrightarrow{H^+} ester + eau}
 $$
 
-Ex. : acide éthanoïque + éthanol → acétate d’éthyle (odeur de poire) + eau.
+Ex. : acide éthanoïque + éthanol → acétate d’éthyle (odeur fruitée) + eau.
 :::
 
 ## Méthode express

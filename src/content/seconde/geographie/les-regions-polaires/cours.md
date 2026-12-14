@@ -25,7 +25,7 @@ Les **régions polaires** s’étendent au-delà du **cercle polaire** (66°33�
 | Nature | **océan** entouré de terres | **continent** entouré d’océan |
 | Terre | Alaska, Canada, Groenland, Sibérie | **Antarctique** |
 | Froid | froid, mais océan adoucit | **froid extrême** (record −89 °C) |
-| Glace | **banquise** (mer gelée) | **calotte** (3-4 km d’épaisseur) |
+| Glace | **banquise** (mer gelée) | **calotte** (≈ 2 km d’épaisseur en moyenne, plus de 4 km par endroits) |
 | Population | **Inuit**, Lapons, habitants | **aucune** (bases scientifiques) |
 | Faune | ours polaire, phoque, renne | **manchot**, éléphant de mer, baleine |
 :::
@@ -97,7 +97,7 @@ La **toundra** est un « désert froid » : pas d’arbres (le **pergélisol** e
 | --- | --- | --- |
 | **Pétrole et gaz** | Sibérie, Alaska, Canada | énergie, mais risques écologiques |
 | **Poissons** | mers arctiques et australes | alimentation, surpêche possible |
-| **Eau douce** | calottes (90 % de l’eau douce) | réserve mondiale |
+| **Eau douce** | calottes (≈ 70 % de l’eau douce) | réserve mondiale |
 | **Tourisme** | croisières polaires | forte empreinte carbone |
 | **Science** | bases, stations | climat, atmosphère |
 :::

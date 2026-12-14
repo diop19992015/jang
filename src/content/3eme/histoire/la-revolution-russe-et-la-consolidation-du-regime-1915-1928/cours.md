@@ -131,7 +131,7 @@ Lénine compare la NEP à une **retraite** stratégique, « un pas en arrière �
 
 ## La création de l'URSS (30 décembre 1922)
 
-Le **30 décembre 1922**, quatre républiques — la **Russie** (RSFSR), l'**Ukraine**, la **Biélorussie** et la **Transcaucalie** — signent un traité et fondent l'**Union des républiques socialistes soviétiques (URSS)**, fédération de républiques autonomes dirigée depuis Moscou.
+Le **30 décembre 1922**, quatre républiques — la **Russie** (RSFSR), l'**Ukraine**, la **Biélorussie** et la **Transcaucasie** — signent un traité et fondent l'**Union des républiques socialistes soviétiques (URSS)**, fédération de républiques autonomes dirigée depuis Moscou.
 
 :::formule L'URSS en bref
 - Date de création : **30 décembre 1922**.

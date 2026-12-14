@@ -85,9 +85,9 @@ Les chasseurs d’Amazonie (et certaines pratiques traditionnelles) utilisent de
 ## Synapse et intégration nerveuse
 
 :::formule Potentiels postsynaptiques
-- **EPSP** (excitateur) : dépolarisation locale, tend à déclencher un PA.
-- **IPSP** (inhibiteur) : hyperpolarisation, tend à empêcher le PA.
-- **Sommation** : si plusieurs EPSP convergent et atteignent le seuil en même temps, le neurone postsynaptique s’active.
+- **PPSE** (excitateur) : dépolarisation locale, tend à déclencher un PA.
+- **PPSI** (inhibiteur) : hyperpolarisation, tend à empêcher le PA.
+- **Sommation** : si plusieurs PPSE convergent et atteignent le seuil en même temps, le neurone postsynaptique s’active.
 :::
 
 :::remarque Pourquoi tant de synapses ?
@@ -97,7 +97,7 @@ Un neurone cortical reçoit jusqu’à $10\,000$ synapses : c’est ce qui rend 
 ## Ce qu’il faut retenir
 
 - La synapse = **présynaptique + fente + postsynaptique** ; elle assure un passage **unidirectionnel**.
-- Étapes : influx → $Ca^{2+}$ → exocytose du neurotransmetteur → fixation sur les récepteurs → réponse postsynaptique → dégradation/recapturation.
+- Étapes : influx → $Ca^{2+}$ → exocytose du neurotransmetteur → fixation sur les récepteurs → réponse postsynaptique → dégradation/recapture.
 - Le sens unique vient de la localisation des vésicules (uniquement présynaptiques) et des récepteurs (uniquement postsynaptiques).
 - Les facteurs : neurotransmetteur, récepteurs, antagoniste (curare), enzyme (pesticides), état général.
-- La synapse permet **l’intégration** (EPSP/IPSP, sommation) mais ajoute une latence.
+- La synapse permet **l’intégration** (PPSE/PPSI, sommation) mais ajoute une latence.

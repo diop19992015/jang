@@ -4,7 +4,7 @@
 
 | Pilier | Principes clés | Formes concrètes | Exemple |
 |---|---|---|---|
-| Social | Parenté, solidarité, hiérarchie des métiers | Famille élargie, lignage, castes, associations d'âge | Griots et forgerons du Sine ; kaad des Wolof |
+| Social | Parenté, solidarité, hiérarchie des métiers | Famille élargie, lignage, castes, associations d'âge | Griots et forgerons du Sine ; classes d'âge (*maas*) des Wolof |
 | Politique | Pouvoir encadré par la coutume | Chef + conseil des anciens ; royaumes, empires | Cayor, Sine ; Mali, Ashanti |
 | Économique | Subsistance + échanges anciens | Agriculture, élevage, artisanat, marchés, transsaharien | Mil et sorgho ; caravanes de sel et d'or |
 
@@ -35,7 +35,7 @@ Le griot n'est pas « un musicien » : c'est le **dépositaire de la mémoire or
 | VIIIᵉ-Xᵉ s. | Empire du Ghana (« l'empire de l'or ») |
 | v. 1235 | Soundiata Keïta fonde l'Empire du Mali |
 | 1464-1591 | Apogée de l'Empire du Songhaï ; bataille de Tondibi (1591) |
-| XVIIᵉ-XVIIIᵉ s. | Royaumes wolofs (Cayor, Baol, Sine-Saloum), royaume ashanti |
+| XVIIᵉ-XVIIIᵉ s. | Royaumes wolofs (Cayor, Baol, Waalo) et sérères (Sine, Saloum), royaume ashanti |
 | XIXᵉ s. | Êtres coloniaux : résistances (Lat Dior, Samori Touré) |
 
 :::remarque Économie et politique

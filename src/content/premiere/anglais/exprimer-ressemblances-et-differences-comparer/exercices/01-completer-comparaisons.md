@@ -55,7 +55,7 @@ indices:
 
 **8.** ***While** he was revising, his sister was cooking.* — opposition au passé → ***while*** + proposition.
 
-**9.** *Thiès is **not as big as** Dakar.* (ou *Thiès is **less big than** Dakar.*) — négation d’égalité → ***not as… as***.
+**9.** *Thiès is **not as big as** Dakar.* (ou *Thiès is **smaller than** Dakar.*) — négation d’égalité → ***not as… as***.
 
 **10.** ***The more** you read, **the more** you understand.* — proportion : ***the*** devant chaque comparatif + virgule.
 

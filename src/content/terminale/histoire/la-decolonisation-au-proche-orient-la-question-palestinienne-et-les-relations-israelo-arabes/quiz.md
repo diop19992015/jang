@@ -46,3 +46,135 @@ Quel est le principal acquis des accords d’Oslo (1993) ?
 - [ ] La paix entre Israël et l’Égypte
 
 > Oslo (1993) : l’**OLP reconnaît Israël** et Israël reconnaît l’**OLP** ; naissance de l’**Autorité palestinienne** d’Arafat. L’État palestinien n’est toujours pas créé et la paix israélo-égyptienne vient de **Camp David (1978)**.
+
+## Question
+
+Que promet la déclaration Balfour, en 1917 ?
+
+- [ ] L'indépendance d'un État arabe unifié
+- [x] L'établissement d'un « foyer national juif » en Palestine
+- [ ] Le partage de la Palestine par l'ONU
+- [ ] La création de l'OLP
+
+> Le Royaume-Uni s'engage ainsi auprès du mouvement sioniste.
+
+## Question
+
+Quelle puissance administre la Palestine sous mandat de la SDN à partir de 1922 ?
+
+- [ ] La France
+- [x] Le Royaume-Uni
+- [ ] L'Empire ottoman
+- [ ] Les États-Unis
+
+> La France reçoit le mandat sur la Syrie et le Liban.
+
+## Question
+
+Qui proclame l'indépendance d'Israël, le 14 mai 1948 ?
+
+- [ ] Menahem Begin
+- [x] David Ben Gourion
+- [ ] Yitzhak Rabin
+- [ ] Golda Meir
+
+> Les armées arabes voisines attaquent dès le lendemain.
+
+## Question
+
+Quel acte de Nasser déclenche la crise de Suez, en 1956 ?
+
+- [ ] L'attaque d'Israël
+- [x] La nationalisation du canal de Suez
+- [ ] La création de l'OLP
+- [ ] La signature d'un traité avec les États-Unis
+
+> La France, le Royaume-Uni et Israël interviennent, puis se retirent sous la pression américaine et soviétique.
+
+## Question
+
+Que demande la résolution 242 de l'ONU, adoptée après la guerre des Six Jours ?
+
+- [ ] La création immédiate d'un État palestinien
+- [x] Le retrait israélien de territoires occupés et la reconnaissance de tous les États de la région
+- [ ] Le partage de Jérusalem
+- [ ] L'expulsion des réfugiés
+
+> Elle repose sur le principe « la paix contre les territoires ».
+
+## Question
+
+Quelle conséquence économique la guerre d'octobre 1973 provoque-t-elle ?
+
+- [ ] La crise de 1929
+- [x] Le premier choc pétrolier
+- [ ] La fin de la Guerre froide
+- [ ] La création de l'euro
+
+> Les pays arabes producteurs utilisent le pétrole comme arme politique.
+
+## Question
+
+Quels dirigeants signent les accords de Camp David, en 1978 ?
+
+- [ ] Arafat et Rabin
+- [x] Sadate et Begin, sous l'égide de Carter
+- [ ] Nasser et Ben Gourion
+- [ ] Hussein de Jordanie et Rabin
+
+> L'Égypte devient le premier pays arabe à faire la paix avec Israël.
+
+## Question
+
+Quel dirigeant égyptien est assassiné en 1981 ?
+
+- [ ] Nasser
+- [x] Anouar el-Sadate
+- [ ] Hosni Moubarak
+- [ ] Farouk
+
+> Des islamistes lui reprochent la paix avec Israël.
+
+## Question
+
+Que désigne le mot **intifada** ?
+
+- [ ] Un traité de paix
+- [x] Un soulèvement palestinien contre l'occupation israélienne
+- [ ] Le partage de la Palestine
+- [ ] L'exode des Palestiniens en 1948
+
+> La première intifada éclate en 1987, la seconde en 2000.
+
+## Question
+
+Quel mouvement Yasser Arafat fonde-t-il en 1959 ?
+
+- [ ] Le Hamas
+- [x] Le Fatah
+- [ ] Le Hezbollah
+- [ ] Le Baas
+
+> Il dirige ensuite l'OLP et signe les accords d'Oslo.
+
+## Question
+
+Quel Premier ministre israélien, signataire des accords d'Oslo, est assassiné en 1995 ?
+
+- [ ] Menahem Begin
+- [ ] Ariel Sharon
+- [x] Yitzhak Rabin
+- [ ] Shimon Peres
+
+> Il est tué par un extrémiste israélien opposé au processus de paix.
+
+## Question
+
+Quel pays arabe signe la paix avec Israël en 1994 ?
+
+- [ ] La Syrie
+- [x] La Jordanie
+- [ ] Le Liban
+- [ ] L'Irak
+
+> C'est le deuxième traité de paix israélo-arabe après celui avec l'Égypte (1979).

@@ -20,7 +20,7 @@ L’**Égypte pharaonique** est une civilisation **africaine** : géographie (Ni
 | --- | --- | --- |
 | Géographique | le Nil est un fleuve **africain** | Nil Bleu : source en **Éthiopie** |
 | Historique | échanges et royaumes liés | **Nubie**, royaume de **Koush** (pyramides de Méroé) |
-| Culturel | pratiques et symboles communs | culte des **ancêtres**, falciforme, harpe |
+| Culturel | pratiques et symboles communs | culte des **ancêtres**, royauté sacrée, totémisme |
 :::
 
 :::formule L’exemple du Sénégal
@@ -59,7 +59,7 @@ L’**Égypte pharaonique** est une civilisation **africaine** : géographie (Ni
 - **Nubie** : région du haut Nil (Soudan actuel), pays de l’or.
 - **Koush** : royaume nubien, héritier de l’Égypte (Napata, Méroé).
 - **Uraeus** : cobra royal des pharaons.
-- **Falciforme** : sceptre en forme de faucon, symbole de pouvoir.
+- **Royauté sacrée** : le souverain, personnage sacré, est garant de la fertilité et de l’ordre du monde.
 - **Momification** : conservation du corps pour l’au-delà.
 - **Mégalithe** : grande pierre dressée (tombes du Sine-Saloum).
 - **Exposé** : présentation orale structurée d’un dossier.

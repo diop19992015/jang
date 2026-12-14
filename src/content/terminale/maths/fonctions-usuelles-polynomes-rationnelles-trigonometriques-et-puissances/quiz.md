@@ -46,3 +46,135 @@ Que vaut $\displaystyle\lim_{x \to +\infty} \frac{3x^2 + x}{x^2 - 5}$ ?
 - [ ] $\dfrac{1}{3}$
 
 > Les degrés sont égaux ($2 = 2$) : la limite est le rapport des coefficients du plus haut degré, $\dfrac{3}{1} = 3$. La limite vaudrait $0$ si le dénominateur était de plus haut degré, et $+\infty$ si le numérateur l'était.
+
+## Question
+
+Quel est l'ensemble de définition de $f(x) = \sqrt{x - 2}$ ?
+
+- [ ] $\mathbb{R}$
+- [x] $[2\,;\,+\infty[$
+- [ ] $]2\,;\,+\infty[$
+- [ ] $]-\infty\,;\,2]$
+
+> Il faut $x - 2 \geq 0$.
+
+## Question
+
+Comment se factorise $P(x) = x^2 - 5x + 6$ ?
+
+- [ ] $(x + 2)(x + 3)$
+- [x] $(x - 2)(x - 3)$
+- [ ] $(x - 1)(x - 6)$
+- [ ] $(x - 5)(x + 1)$
+
+> $2$ et $3$ ont pour somme $5$ et pour produit $6$.
+
+## Question
+
+Que vaut le discriminant de $x^2 - 4x + 4$ ?
+
+- [ ] $8$
+- [x] $0$
+- [ ] $-16$
+- [ ] $32$
+
+> Le trinôme vaut $(x - 2)^2$ : racine double $2$.
+
+## Question
+
+Quelle asymptote verticale admet la courbe de $f(x) = \dfrac{x + 1}{x - 3}$ ?
+
+- [ ] $x = -1$
+- [x] $x = 3$
+- [ ] $y = 1$
+- [ ] $y = 3$
+
+> Le dénominateur s'annule en $3$, pas le numérateur.
+
+## Question
+
+Quelle asymptote horizontale admet la courbe de $f(x) = \dfrac{2x + 1}{x - 1}$ ?
+
+- [ ] $y = 0$
+- [ ] $y = 1$
+- [x] $y = 2$
+- [ ] $y = -1$
+
+> Les degrés sont égaux : on fait le rapport des coefficients de tête.
+
+## Question
+
+Quelle autre écriture de $(\tan x)'$ est correcte ?
+
+- [ ] $\cos^2 x$
+- [x] $1 + \tan^2 x$
+- [ ] $-\dfrac{1}{\sin^2 x}$
+- [ ] $\tan x$
+
+> $\dfrac{1}{\cos^2 x} = \dfrac{\cos^2 x + \sin^2 x}{\cos^2 x}$.
+
+## Question
+
+Quelle est la période de $x \mapsto \cos(2x)$ ?
+
+- [ ] $2\pi$
+- [x] $\pi$
+- [ ] $4\pi$
+- [ ] $\dfrac{\pi}{2}$
+
+> La période de $\cos(ax)$ est $\dfrac{2\pi}{a}$.
+
+## Question
+
+Quelles sont les solutions de $\sin x = \dfrac{1}{2}$ dans $[0\,;\,2\pi[$ ?
+
+- [ ] $\dfrac{\pi}{6}$ seulement
+- [x] $\dfrac{\pi}{6}$ et $\dfrac{5\pi}{6}$
+- [ ] $\dfrac{\pi}{3}$ et $\dfrac{2\pi}{3}$
+- [ ] $\dfrac{\pi}{6}$ et $\dfrac{7\pi}{6}$
+
+> $\sin(\pi - x) = \sin x$.
+
+## Question
+
+Quelle est la parité des fonctions sinus et cosinus ?
+
+- [ ] Toutes deux paires
+- [x] Sinus est impaire, cosinus est paire
+- [ ] Sinus est paire, cosinus est impaire
+- [ ] Aucune n'a de parité
+
+> $\sin(-x) = -\sin x$ et $\cos(-x) = \cos x$.
+
+## Question
+
+Quelle est la dérivée de $x \mapsto x^{3/2}$ sur $]0\,;\,+\infty[$ ?
+
+- [ ] $\dfrac{2}{3}x^{1/2}$
+- [x] $\dfrac{3}{2}x^{1/2}$
+- [ ] $\dfrac{3}{2}x^{5/2}$
+- [ ] $x^{1/2}$
+
+> $(x^{\alpha})' = \alpha\,x^{\alpha - 1}$.
+
+## Question
+
+Que vaut $\lim\limits_{x \to +\infty} \dfrac{x^3 + 2}{x^2 + 1}$ ?
+
+- [ ] $0$
+- [ ] $1$
+- [x] $+\infty$
+- [ ] $2$
+
+> Le degré du numérateur est plus grand.
+
+## Question
+
+Que vaut $\tan\dfrac{\pi}{4}$ ?
+
+- [ ] $0$
+- [x] $1$
+- [ ] $\dfrac{\sqrt{2}}{2}$
+- [ ] $\sqrt{3}$
+
+> $\sin\dfrac{\pi}{4} = \cos\dfrac{\pi}{4}$.

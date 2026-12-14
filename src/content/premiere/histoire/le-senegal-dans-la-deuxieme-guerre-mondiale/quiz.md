@@ -57,3 +57,124 @@ Que se passe-t-il à Thiaroye le 1er décembre 1944 ?
 - [ ] La proclamation de l’indépendance
 
 > Au camp de **Thiaroye**, près de Dakar, des tirailleurs anciens prisonniers de guerre, rapatriés de France, réclament le paiement de leur solde et de leurs primes. Le **1er décembre 1944**, l’armée française ouvre le feu : des dizaines de soldats sont tués. Le massacre devient un symbole de l’injustice coloniale.
+
+## Question
+
+Quel gouverneur général de l'AOF choisit de rester fidèle à Vichy en 1940 ?
+
+- [ ] Félix Éboué
+- [x] Pierre Boisson
+- [ ] William Ponty
+- [ ] Louis Faidherbe
+
+> Félix Éboué, au Tchad, choisit au contraire la France libre.
+
+## Question
+
+Quel cuirassé français est stationné à Dakar en 1940 ?
+
+- [ ] Le *Titanic*
+- [x] Le *Richelieu*
+- [ ] Le *Charles-de-Gaulle*
+- [ ] Le *Bismarck*
+
+> Il participe à la défense de Dakar en septembre 1940.
+
+## Question
+
+Quel événement de novembre 1942 entraîne le ralliement de l'AOF aux Alliés ?
+
+- [ ] Le débarquement de Normandie
+- [x] Le débarquement allié en Afrique du Nord (opération Torch)
+- [ ] La bataille de Stalingrad
+- [ ] L'appel du 18 juin
+
+> Le Sénégal rentre alors dans la guerre aux côtés des Alliés.
+
+## Question
+
+Que réclament les tirailleurs rapatriés au camp de Thiaroye en 1944 ?
+
+- [ ] L'indépendance immédiate
+- [x] Le paiement de leurs soldes et de leurs primes de démobilisation
+- [ ] De nouvelles armes
+- [ ] Un retour en Europe
+
+> Leur révolte est réprimée dans le sang le 1er décembre 1944.
+
+## Question
+
+Quelle conférence de 1944 promet des réformes aux colonies sans envisager l'indépendance ?
+
+- [ ] La conférence de Berlin
+- [x] La conférence de Brazzaville
+- [ ] La conférence de Bandung
+- [ ] La conférence de Yalta
+
+> Elle est ouverte par le général de Gaulle.
+
+## Question
+
+Quelle loi du 11 avril 1946 abolit le travail forcé dans les colonies françaises ?
+
+- [ ] La loi Lamine Guèye
+- [x] La loi Houphouët-Boigny
+- [ ] La loi Diagne
+- [ ] La loi-cadre Defferre
+
+> Elle porte le nom du député ivoirien qui l'a défendue.
+
+## Question
+
+Quels députés le Sénégal élit-il à l'Assemblée constituante en 1945 ?
+
+- [ ] Blaise Diagne et Galandou Diouf
+- [x] Lamine Guèye et Léopold Sédar Senghor
+- [ ] Mamadou Dia et Abdou Diouf
+- [ ] Valdiodio Ndiaye et Mamadou Dia
+
+> Ils participent à la rédaction des institutions de l'après-guerre.
+
+## Question
+
+Quelle conséquence économique la guerre a-t-elle au Sénégal ?
+
+- [ ] Une période d'abondance
+- [x] Pénuries, rationnement et réquisitions de denrées
+- [ ] La fin des exportations d'arachide pour toujours
+- [ ] L'industrialisation rapide de toutes les villes
+
+> Le blocus et l'effort de guerre appauvrissent la population.
+
+## Question
+
+Pourquoi Dakar est-il un enjeu stratégique pendant la guerre ?
+
+- [ ] Parce que c'est la capitale de la France
+- [x] Parce que son port en eau profonde contrôle l'Atlantique Sud
+- [ ] Parce qu'il possède du pétrole
+- [ ] Parce qu'il est au centre du continent
+
+> Les deux camps veulent contrôler sa base navale.
+
+## Question
+
+Qu'est-ce que la France libre ?
+
+- [ ] Le régime de Vichy
+- [x] Le mouvement de résistance extérieure fondé par de Gaulle à Londres
+- [ ] Un parti politique sénégalais
+- [ ] Une armée allemande
+
+> Une partie de l'Afrique équatoriale la rejoint dès 1940.
+
+## Question
+
+Qu'apporte la loi Lamine Guèye du 7 mai 1946 ?
+
+- [ ] L'indépendance du Sénégal
+- [x] La citoyenneté à tous les ressortissants des territoires d'outre-mer
+- [ ] La création du franc CFA
+- [ ] La fin de l'AOF
+
+> Les anciens « sujets » deviennent citoyens.

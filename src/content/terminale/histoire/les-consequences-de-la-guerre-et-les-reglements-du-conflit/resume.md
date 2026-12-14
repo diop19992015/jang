@@ -41,7 +41,7 @@ objectifs:
 
 :::formule L’ONU en bref
 - Charte signée le **26 juin 1945** (51 États), en vigueur le **24 octobre 1945**.
-- **Assemblée générale** (tous les États), **Conseil de sécurité** (15 membres, dont **5 permanents avec veto** : USA, URSS/Russie, GB, France, Chine), Secrétariat, CIJ de La Haye.
+- **Assemblée générale** (tous les États), **Conseil de sécurité** (11 membres en 1945, 15 depuis 1965, dont **5 permanents avec veto** : USA, URSS/Russie, GB, France, Chine), Secrétariat, CIJ de La Haye.
 - Succède à la SDN, jugée impuissante.
 :::
 

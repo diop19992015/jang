@@ -4,7 +4,7 @@ difficulte: 1
 type: entrainement
 indices:
   - Origines M.A.I.R. + étincelle de Sarajevo (28 juin 1914).
-  - Deux camps : Triple-Entente contre Triple-Alliance.
+  - Deux camps : Triple-Entente contre Empires centraux.
   - Conséquences : Versailles (1919), SDN (1920), tirailleurs sénégalais.
 ---
 
@@ -25,7 +25,7 @@ indices:
 | Origine | Élément |
 | --- | --- |
 | **M**ilitarisation | courses aux armements, service militaire |
-| **A**lliiances | traité de **1907** (Triple-Entente) |
+| **A**lliances | traité de **1907** (Triple-Entente) |
 | **I**mpérialismes | rivalités au **Maroc** (1905, 1911) |
 | **R**ivalités nationales | panslavisme dans les **Balkans** |
 

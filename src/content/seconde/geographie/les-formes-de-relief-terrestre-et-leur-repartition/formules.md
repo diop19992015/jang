@@ -4,7 +4,7 @@
 | Forme | Définition | Seuil / altitude | Exemple mondial | Exemple sénégalais |
 | --- | --- | --- | --- | --- |
 | **Plaine** | basse et plate | **< 200 m** | plaine d’Europe occ. | vallée du fleuve, **Niayes** |
-| **Plateau** | surélevé, sommet plat | 200-1 000 m | plateau du Deccan | **Fouta Djallon**, Boundou |
+| **Plateau** | surélevé, sommet plat | 200-1 000 m | plateau du Deccan | **Fouta-Djalon** (Guinée) |
 | **Montagne** | pentes fortes, sommets | **> 1 000 m** | **Himalaya** | **1 538 m** (Fouta) |
 | **Massif** | groupe de montagnes | — | massif alpin | massif du Fouta |
 | **Cuvette / dépression** | en creux | souvent < 0 m | **Caspie** (−28 m) | dépressions du Ferlo |
@@ -64,16 +64,17 @@
 | Relief | Situation | Altitude | Économie |
 | --- | --- | --- | --- |
 | **Plaines littorales** | côte, Niayes | < 50 m | maraîchage, pêche |
-| **Plateaux** | Fouta, Boundou | 200-**1 538 m** | élevage, arachide, **eau** |
+| **Bas plateaux** | Boundou, est du pays | < 200 m | élevage, arachide, mil |
 | **Bassins fluviaux** | vallée du fleuve | 0-100 m | mil, cultures irriguées |
 | **Plaines basses** | Casamance | ~0 m | **riz**, mangrove |
 | **Reliefs sablonneux** | Ferlo | faibles | élevage, dunes |
+| **Collines du sud-est** | Kédougou | ≈ 600 m au plus | or, élevage, sources |
 :::
 
 :::formule Le château d’eau
 | Élément | Détail |
 | --- | --- |
-| Massif | **Fouta Djallon** (Guinée/nord du Sénégal), **1 538 m** |
+| Massif | **Fouta-Djalon** (Guinée, au sud-est du Sénégal), **1 538 m** |
 | Rôle | capte les pluies d’été, restitue l’eau toute l’année |
 | Fleuves nourris | **Sénégal**, **Gambie**, **Casamance** |
 | Barrages | **Manantali** (Mali), Kaolack/Bamboung (Sénégal) |

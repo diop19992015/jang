@@ -43,8 +43,8 @@ L’Himalaya s’élève encore de quelques millimètres par an : la tectonique 
 | --- | --- | --- |
 | Assemblage de la Pangée / Gondwana | ~300 Ma | socles précambriens réunis |
 | **Ouverture de l’Atlantique** | ~130-100 Ma | rupture Afrique / Amérique, **marge passive** |
-| Sédiments de marge | Crétacé | grès du Cénomanien, **phosphates ~70 Ma** |
-| Frontière active | aujourd’hui | **aucune** : pas de volcan, séismes rares |
+| Sédiments de marge | Crétacé → Éocène | grès du Cénomanien, **phosphates de l’Éocène (~45 Ma)** |
+| Frontière active | aujourd’hui | **aucune** : pas de volcan actif, séismes rares |
 :::
 
 :::exemple Exemple de raisonnement complet

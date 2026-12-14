@@ -39,8 +39,8 @@ objectifs:
 | Figure | Repères | Issue |
 | --- | --- | --- |
 | Al Hadj Omar | Guerre sainte, siège de **Médine (1857)** | Mort en 1864 |
-| **Maba Diakhou Bâ** | Imamat, Casamance et Baol ; battu à **Fass (1869)** | Tué le 18 juillet **1871** à Sérikounda |
-| **Lat Dior** | Damel du Cayor ; **levée de 1884** ; oppose au chemin de fer | Tué en **1886** à Ngayo-Joor |
+| **Maba Diakhou Bâ** | Imamat du Rip et du Saloum ; guerre sainte | Tué le 18 juillet **1867** à Somb |
+| **Lat Dior** | Damel du Cayor ; s’oppose au chemin de fer (inauguré en 1885) | Tué le 27 octobre **1886** à Dékhelé |
 | **Samory Touré** | Empire **wassoulou**, 1882-1898 | Capturé en **septembre 1898**, mort en 1900 |
 :::
 
@@ -61,9 +61,9 @@ objectifs:
 5. Structure de la question de cours : **définition → formes → exemples → bilan**.
 
 :::erreur Les erreurs qui coûtent des points
-1. Citer un nom **sans date ni lieu** : « Lat Dior a résisté » → « Lat Dior, damel du Cayor, tué en **1886** à **Ngayo-Joor** ».
-2. Confondre les figures : **Lat Dior** = Cayor (roi), **Samory** = wassoulou (empereur), **Maba** = marabout (Casamance/Baol).
-3. Inverser les dates : Fass **1869**, appel/levée **1884**, mort de Lat Dior **1886**, capture de Samory **1898**.
+1. Citer un nom **sans date ni lieu** : « Lat Dior a résisté » → « Lat Dior, damel du Cayor, tué en **1886** à **Dékhelé** ».
+2. Confondre les figures : **Lat Dior** = Cayor (roi), **Samory** = wassoulou (empereur), **Maba** = marabout (Rip, Saloum).
+3. Inverser les dates : mort de Maba **1867**, chemin de fer **1885**, mort de Lat Dior **1886**, capture de Samory **1898**.
 4. Faire un bilan uniquement négatif : toujours ajouter le **ralentissement de la conquête** et la **mémoire des héros**.
 5. Oublier que certaines résistances sont **pacifiques** (refus d’impôt, fuite, maintien de la culture).
 :::
@@ -77,6 +77,6 @@ objectifs:
 - **Protectorat** : statut où un chef garde son titre mais perd son pouvoir réel.
 - **Diviser pour régner** : technique des Européans pour affaiblir les résistants.
 - **Empire wassoulou** : État fondé par Samory Touré (Guinée-Mali).
-- **Ngayo-Joor** : lieu de la mort de Lat Dior en 1886.
+- **Dékhelé** : lieu de la mort de Lat Dior, le 27 octobre 1886.
 - **Bilan** : ensemble des réussites et des échecs.
 - **Décolonisation** : processus d’accession à l’indépendance (1960 pour le Sénégal).

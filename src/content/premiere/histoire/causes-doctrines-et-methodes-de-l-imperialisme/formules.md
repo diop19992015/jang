@@ -20,18 +20,18 @@ Dans une dissertation, cite **l’économique en premier** et l’**idéologique
 | Doctrine | Idée-clé | Représentant |
 | --- | --- | --- |
 | **Raciale** | hiérarchie des « races » | Gobineau, Chamberlain |
-| **Civilisatrice** | éduquer et « élever » les peuples | **Jules Ferry** (1883) |
+| **Civilisatrice** | éduquer et « élever » les peuples | **Jules Ferry** (1885) |
 | **Démographique** | peuple proliférant = espace vital | Ratzel |
 | **Évangélisation** | convertir, écoles et hôpitaux | missions protestantes et catholiques |
 | **Économique** | ouvrir les marchés, placer l’argent | banquiers, industriels |
 :::
 
 :::formule La phrase de référence
-« Aux races supérieures appartient le droit de civiliser les races inférieures. » — **Jules Ferry**, 1883.
+« Il faut dire ouvertement qu’en effet les races supérieures ont un droit vis-à-vis des races inférieures […]. Elles ont le devoir de civiliser les races inférieures. » — **Jules Ferry**, Chambre des députés, 28 juillet 1885.
 :::
 
 :::remarque Comment analyser cette phrase
-1. **Citer** exactement et dater (1883).
+1. **Citer** exactement et dater (28 juillet 1885).
 2. **Expliquer** : elle justifie la conquête par une prétendue supériorité.
 3. **Critiquer** : elle traduit l’**idéologie** de l’époque, non une réalité.
 4. **Relier** : elle fonde l’école coloniale et l’administration.
@@ -77,8 +77,8 @@ Dans une dissertation, cite **l’économique en premier** et l’**idéologique
 | Résistant | Région | Forme |
 | --- | --- | --- |
 | **Lat Dior** | Cayor | résistance armée (1871-1886) |
-| **Aline Sitoé Diata** | Casamance | résistance armée (1903) |
-| **Sidya Njie** | Futa Toro | résistance armée |
+| **Sidya Ndaté Yalla Diop** | Waalo | résistance armée (années 1870) |
+| **Aline Sitoé Diatta** | Casamance | résistance non violente (1942-1943) |
 | Confrèries | tout le pays | résistance **culturelle** et spirituelle |
 :::
 

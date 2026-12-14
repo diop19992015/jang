@@ -61,7 +61,7 @@
 | Bergson (*Introduction à la métaphysique*) | « Il faut se mettre à l’intérieur. » | la durée, la métaphysique |
 | Sartre (*L’existentialisme est un humanisme*) | « L’homme est condamné à être libre. » | anthropologie, responsabilité |
 | Mbiti | « Je suis parce que nous sommes. » | métaphysique africaine |
-| Cabral | « La culture est le fondement de la liberté. » | axiologie, valeurs africaines |
+| Cabral | « La libération nationale est nécessairement un acte de culture. » | axiologie, valeurs africaines |
 | Senghor | « L’émotion est nègre, comme la raison hellène. » | dialogue des cultures |
 
 ## Plans types

@@ -26,7 +26,7 @@ objectifs:
 | --- | --- | --- |
 | **Pseudopodes** | impulsion → adhérence → traction | amibe, leucocytes (diapédèse) |
 | **Flagelle** | ondulation | spermatozoïde, Euglène |
-| **Cils** | battements en vague | infusorés, cellules de la trachée |
+| **Cils** | battements en vague | infusoires, cellules de la trachée |
 :::
 
 :::formule Cyclose

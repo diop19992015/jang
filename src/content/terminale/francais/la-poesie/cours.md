@@ -119,7 +119,7 @@ Un texte commence souvent sur un ton et bascule : dans l’élégie, la tristess
 Mouvement du XVIIᵉ siècle qui prône la **raison**, les **règles** (bienséance, vraisemblance), l’imitation des Antiques et une langue claire.
 :::
 
-**Nicolas Boileau, *L’Art poétique* (1674)** est un poème didactique qui donne les règles de la poésie française : « Ce qui se conçoit bien s’énonce clairement et les mots pour le dire arrivent aisément. » Boileau y prône l’imitation des Anciens (Homère, Virgile), le respect des genres, la vraisemblance et la bienséance. La poésie, pour lui, doit être **utile** et **agréable**, jamais gratuite.
+**Nicolas Boileau, *L’Art poétique* (1674)** est un poème didactique qui donne les règles de la poésie française : « Ce que l’on conçoit bien s’énonce clairement et les mots pour le dire arrivent aisément. » Boileau y prône l’imitation des Anciens (Homère, Virgile), le respect des genres, la vraisemblance et la bienséance. La poésie, pour lui, doit être **utile** et **agréable**, jamais gratuite.
 
 **Jean de La Fontaine, *Fables* (1668-1694)** met en scène des animaux allégoriques pour instruire le lecteur :
 

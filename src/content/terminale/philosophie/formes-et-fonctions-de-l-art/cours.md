@@ -65,7 +65,7 @@ Chez **Senghor**, les arts africains (masque, sculpture, musique, griot) ne sép
 
 :::formule « À quoi sert l’art ? » : arguments pour / contre
 - **Pour l’art inutile** : il libère des nécessités, enseigne le désintéressement (Kant), élève l’âme (Platon).
-- **Pour l’art utile** : il éduque, unit, résiste (Cabral : la culture est le fondement de la liberté).
+- **Pour l’art utile** : il éduque, unit, résiste (Cabral : la libération est « un acte de culture »).
 - **Synthèse** : l’art est **inutile pour être utile** à autre chose que lui-même — il forme le regard qui rend utiles les autres choses.
 :::
 

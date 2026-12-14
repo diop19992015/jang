@@ -46,3 +46,135 @@ Quelle est la particularité de la Guinée de Sékou Touré en 1958 ?
 - [ ] Elle a été indépendante en 1960 comme les 17 autres pays africains
 
 > Au référendum sur la Communauté française, la Guinée est le **seul pays à voter « non »** : Sékou Touré obtient l’indépendance immédiate le **2 octobre 1958** — voie négociée, mais rupture totale avec la France.
+
+## Question
+
+Quels moyens caractérisent la **voie négociée** ?
+
+- [ ] La guérilla et l'insurrection
+- [x] Les lois, les référendums, les conférences et les accords
+- [ ] Les attentats et la révolution
+- [ ] L'intervention de l'ONU par les armes
+
+> La métropole transfère alors les pouvoirs.
+
+## Question
+
+Lequel de ces pays a obtenu son indépendance par la **voie armée** ?
+
+- [ ] Le Sénégal
+- [ ] La Tunisie
+- [x] L'Algérie
+- [ ] Le Maroc
+
+> La guerre d'Algérie dure de 1954 à 1962.
+
+## Question
+
+Quel outil juridique prépare la décolonisation négociée de l'Afrique française en 1956 ?
+
+- [ ] Les accords d'Évian
+- [x] La loi-cadre Defferre
+- [ ] La loi Lamine Guèye
+- [ ] L'Acte de Berlin
+
+> Elle accorde une large autonomie interne aux territoires.
+
+## Question
+
+Qu'est-ce qui rend une décolonisation plus violente, comme en Algérie ?
+
+- [ ] L'absence de colons européens
+- [x] Une forte implantation de colons et le refus de négocier de la métropole
+- [ ] Le soutien de l'ONU à la métropole
+- [ ] La présence d'un leader non violent
+
+> En Algérie vivent environ un million d'Européens.
+
+## Question
+
+Quel accord de 1954 met fin à la guerre d'Indochine ?
+
+- [ ] Les accords d'Évian
+- [x] Les accords de Genève
+- [ ] Les accords de Camp David
+- [ ] Les accords d'Oslo
+
+> Le Vietnam est divisé au niveau du 17ᵉ parallèle.
+
+## Question
+
+Que signent la France et la Fédération du Mali le 4 avril 1960 ?
+
+- [ ] Un traité d'alliance militaire
+- [x] Les accords de transfert des pouvoirs
+- [ ] L'acte de création de l'OUA
+- [ ] La fin de la guerre d'Algérie
+
+> Cette date est la fête de l'indépendance au Sénégal.
+
+## Question
+
+Quand le Sénégal devient-il un État indépendant distinct, après l'éclatement de la Fédération du Mali ?
+
+- [ ] Le 4 avril 1960
+- [ ] Le 20 juin 1960
+- [x] Le 20 août 1960
+- [ ] Le 22 septembre 1960
+
+> La Fédération du Mali, indépendante le 20 juin 1960, éclate deux mois plus tard.
+
+## Question
+
+Quand s'achève l'empire colonial portugais en Afrique ?
+
+- [ ] En 1957
+- [ ] En 1960
+- [ ] En 1962
+- [x] En 1974-1975
+
+> L'Angola, le Mozambique et la Guinée-Bissau deviennent indépendants.
+
+## Question
+
+Quel type de dirigeant mène plutôt une décolonisation négociée ?
+
+- [ ] Un chef de guérilla comme Hô Chi Minh
+- [x] Un modéré négociateur comme Nehru ou Senghor
+- [ ] Un chef de l'OAS
+- [ ] Un général de la métropole
+
+> Hô Chi Minh et Ben Bella incarnent au contraire la voie révolutionnaire.
+
+## Question
+
+Comment le contexte de Guerre froide influence-t-il la décolonisation ?
+
+- [ ] Il la ralentit partout
+- [x] Les deux Grands et l'ONU font pression sur les métropoles et certains combattants reçoivent un soutien extérieur
+- [ ] Il n'a aucun effet
+- [ ] Il pousse les colonies à rester dans les empires
+
+> Les États-Unis et l'URSS se disent tous deux anticolonialistes.
+
+## Question
+
+Que se passe-t-il souvent après une indépendance négociée ?
+
+- [ ] Une rupture totale avec l'ancienne métropole
+- [x] Une coopération maintenue avec l'ancienne métropole
+- [ ] Une nouvelle guerre contre la métropole
+- [ ] Le retour de la colonisation
+
+> Le Sénégal garde par exemple des liens étroits avec la France.
+
+## Question
+
+Quel exemple de voie armée concerne l'Afrique de l'Est britannique ?
+
+- [ ] Le Ghana
+- [x] Le Kenya, avec la révolte des Mau Mau
+- [ ] L'Inde
+- [ ] La Tunisie
+
+> Le Kenya devient indépendant en 1963.

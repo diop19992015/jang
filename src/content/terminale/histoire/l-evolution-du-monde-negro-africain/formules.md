@@ -33,7 +33,7 @@
 | XVe - XVIe s. | Université de **Sankore** (Tombouctou) ; **Ahmed Baba** (1556-1632) |
 | 1852 | Voyage d’**Oumar Tall** en terre tijanienne |
 | 1853-1927 | **Cheikh Ahmadou Bamba** : fondation du **mouridisme** (Touba) |
-| XXe s. | Tijanisme (Ibrahim Niasse), khadrisme, layènes : confréries du Sénégal |
+| XXe s. | Tijanisme (Ibrahim Niasse), qadiriyya, layènes : confréries du Sénégal |
 :::
 
 :::formule Les effets de l’islam

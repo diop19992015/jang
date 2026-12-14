@@ -56,14 +56,14 @@ Pour appliquer la charia, les savants ont développé des **écoles** (madhabs) 
 :::formule Les quatre écoles sunnites
 | École | Fondateur | Dates | Foyer principal |
 | --- | --- | --- | --- |
-| **Malikite** | **Mâlik ibn Anas** | 711-785 | Médine, puis le **Maghreb** et **l’Afrique de l’Ouest** (Sénégal) |
+| **Malikite** | **Mâlik ibn Anas** | 711-795 | Médine, puis le **Maghreb** et **l’Afrique de l’Ouest** (Sénégal) |
 | **Hanafite** | **Abû Hanîfa** | 699-767 | Irak, Turquie, Asie centrale, Inde du Nord |
 | **Chaféite** | **Al-Châfi‘î** | 767-820 | Égypte, Syrie, Asie du Sud-Est (Indonésie) |
 | **Hanbalite** | **Ahmad ibn Hanbal** | 780-855 | Arabie ; rigueur, courant **wahhabite** moderne |
 :::
 
 :::exemple Où se situe le Sénégal ?
-Le Sénégal est **malikite** (école de Mâlik ibn Anas), comme le Maghreb et l’Afrique de l’Ouest. On parle souvent de « malikite et soufi » : la pratique sénégalaise unit l’école juridique et les **confréries** (mouridisme, tijanisme, khadrisme, layènes).
+Le Sénégal est **malikite** (école de Mâlik ibn Anas), comme le Maghreb et l’Afrique de l’Ouest. On parle souvent de « malikite et soufi » : la pratique sénégalaise unit l’école juridique et les **confréries** (mouridisme, tijanisme, qadiriyya, layènes).
 :::
 
 :::piege L’école, ce n’est pas une religion
@@ -94,7 +94,7 @@ Face à la colonisation et à la modernité, les penseurs musulmans réagissent 
 | --- | --- | --- |
 | **Djoumal al-Din al-Afghani** | 1839-1897 | Réforme religieuse + unité musulmane contre l’impérialisme |
 | **Mohammed Abduh** | 1849-1905 | Retour aux sources (Coran, sunna) + éducation moderne |
-| **Malik ibn Nabi** | 1905-1975 | Penseur algérien : rénovation de la pensée musulmane |
+| **Malik ibn Nabi** | 1905-1973 | Penseur algérien : rénovation de la pensée musulmane |
 | **Mohammed Iqbal** | 1877-1938 | Poète-philosophe : refondation spirituelle (Pakistans) |
 :::
 

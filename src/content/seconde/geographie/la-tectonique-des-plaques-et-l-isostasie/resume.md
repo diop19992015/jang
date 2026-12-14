@@ -32,7 +32,7 @@ Croûte **continentale** : épaisse (~35 km), dense faible (2,7) → **affleure*
 :::
 
 :::formule Le Sénégal
-Sur le **craton ouest-africain** (plaque stable) : **aucun volcan**, séismes très rares. Risques gérés en coopération **CEDEAO / UA**.
+Sur le **craton ouest-africain** (plaque stable) : **aucun volcan actif** (les Mamelles sont des volcans éteints), séismes très rares. Risques gérés en coopération **CEDEAO / UA**.
 
 :::
 

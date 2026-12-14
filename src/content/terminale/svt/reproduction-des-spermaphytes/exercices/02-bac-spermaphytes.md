@@ -41,7 +41,7 @@ Sur un stigmate de cotonnier : (1) des grains de pollen adhérents ; (2) un long
 
 - **(1)** = **pollinisation** : les grains de pollen ont été déposés sur le **stigmate** (ici par les insectes ou le vent, le cotonnier étant entomogame).
 - **(2)** = **germination du grain de pollen** : il forme un **tube pollinique** qui descend dans le **style** pour rejoindre l’ovaire.
-- **(3)** = **double fécondation** : le premier spermatozoïde fusionne avec la **gamète femelle** → **oïsperme** ($2n$) qui deviendra l’**embryon** ; le deuxième spermatozoïde fusionne avec les **deux noyaux polaires** → **albumen** ($3n$), réserve nourrissant l’embryon. Deux spermatozoïdes sont donc utilisés, deux fusions distinctes ont lieu.
+- **(3)** = **double fécondation** : le premier spermatozoïde fusionne avec le **gamète femelle** (oosphère) → **zygote** (œuf principal) ($2n$) qui deviendra l’**embryon** ; le deuxième spermatozoïde fusionne avec les **deux noyaux polaires** → **albumen** ($3n$), réserve nourrissant l’embryon. Deux spermatozoïdes sont donc utilisés, deux fusions distinctes ont lieu.
 
 **2. Document 2.**
 

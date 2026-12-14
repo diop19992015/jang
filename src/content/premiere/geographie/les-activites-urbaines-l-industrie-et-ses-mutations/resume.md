@@ -34,7 +34,7 @@ Activité de **transformation** des matières premières : agroalimentaire, cime
 :::
 
 :::formule Repères Sénégal
-Industrie ≈ **20 % du PIB** · pôles : **Dakar-ouest, Thiès, Kaolack** · **pôle gazier de Taïba**, sucrerie de **Cognac-Debi**, cimenteries · emploi en grande partie **informel**.
+Industrie ≈ **20 % du PIB** · pôles : **Dakar-Rufisque, Thiès, Kaolack** · **phosphates et chimie de Taïba-Mboro**, sucrerie de **Richard-Toll**, cimenteries de Rufisque et de Pout · emploi en grande partie **informel**.
 
 :::
 

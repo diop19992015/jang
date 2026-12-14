@@ -49,15 +49,15 @@ L’Afrique noire n’est pas « toute l’Afrique » : elle commence au sud du 
 
 ### Un relief et des climats variés
 
-- le **relief** : plateaux (Akan, Katanga), montagnes (Atlas, Éthiopie, Kilimandjaro), bassins (Congo, lac Tchad) ;
+- le **relief** : plateaux (Adamaoua, Katanga), montagnes (massif éthiopien, Kilimandjaro, mont Cameroun), bassins (Congo, lac Tchad) ;
 - les **climats** : équatorial (forêts), tropical (savane), sahélien (steppe), désertique (Sahara) ;
 - l’**eau** : fleuves, lacs (Victoria, Tanganyika, Tchad), nappes phréatiques : la sécheresse est le risque majeur (Sahel).
 
 ### Des populations très diverses
 
-- environ **1 milliard d’habitants** aujourd’hui, des populations très jeunes ;
+- plus de **1,2 milliard d’habitants** aujourd’hui, des populations très jeunes ;
 - trois grandes familles linguistiques : **bantoue** (majoritaire en Afrique centrale et australe), **nilo-saharienne** (Soudan, Sahel), **mandé / kwa** (Afrique de l’Ouest) ;
-- des centaines de **langues** et d’ethnies ; l’**anglais**, le **français**, le **portugais** et l’**arabe** sont les langues officielles héritées de la colonisation ;
+- des centaines de **langues** et d’ethnies ; l’**anglais**, le **français**, le **portugais** sont des langues officielles héritées de la colonisation, à côté de l’**arabe** (Soudan, Tchad, Mauritanie) et du **swahili** ;
 - des religions en brassage : **religions traditionnelles**, **islam** (Nord et Sahel), **christianisme** (sud), syncrétismes.
 
 :::remarque Le Sénégal dans le cadre
@@ -72,7 +72,7 @@ Le Sénégal se situe à l’**extrême ouest** du continent : pointe de l’Afr
 | Type | Exemples | Intérêt | Limite |
 | --- | --- | --- | --- |
 | **Sources orales** | Épopées (Soundjata, *Sunjata*), griots, contes, proverbes, traditions dynastiques | Seule source pour les périodes antérieures à l’écriture | Mutilées par le temps, transmises de génération en génération |
-| **Sources écrites** | Chroniques arabes (Ibn Battouta, Al-Bakri), inscriptions (Nok, Aksum), actes coloniaux, journaux | Dates, noms, récits précis | Beaucoup de civilisations n’ont pas laissé d’écrits |
+| **Sources écrites** | Chroniques arabes (Ibn Battouta, Al-Bakri), inscriptions (Aksum, en guèze), actes coloniaux, journaux | Dates, noms, récits précis | Beaucoup de civilisations n’ont pas laissé d’écrits |
 | **Sources archéologiques** | Fouilles, céramiques, métallurgie, ruines (Great Zimbabwe, Djenné), monnaies | Matériel, techniques, chronologie | Interprétation délicate |
 | **Sources iconographiques** | Masques, sculptures, tissus, peintures rupestres | Vie sociale et religieuse | Nécessitent le contexte |
 :::

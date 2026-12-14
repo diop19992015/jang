@@ -31,8 +31,8 @@ Elle est **inversée** (tête en bas), **renversée** (gauche à droite) et **r�
 :::formule Défauts et corrections
 | Défaut | Image | Gêné à | Verre |
 | --- | --- | --- | --- |
-| Myopie | Devant la rétine | De loin | Convergent |
-| Hypermétropie | Derrière la rétine | De près | Divergent |
+| Myopie | Devant la rétine | De loin | Divergent |
+| Hypermétropie | Derrière la rétine | De près | Convergent |
 | Presbytie | Derrière (près), avec l'âge | Lecture | Convergent |
 :::
 
@@ -44,7 +44,7 @@ Objet loin → cristallin **plat** ; objet proche → cristallin **bombé** (mus
 
 1. Suivre le trajet de la lumière dans l'ordre : cornée → pupille → cristallin → corps vitré → rétine.
 2. Dire où se forme l'image : **devant** la rétine = myopie, **derrière** = hypermétropie.
-3. Choisir le verre : image devant → **convergent** ; image derrière → **divergent**.
+3. Choisir le verre : image devant → **divergent** ; image derrière → **convergent**.
 4. Calculer une acuité : $x/10$ signifie qu'on voit à $x$ m ce qu'un œil normal voit à $10$ m.
 5. Décrire la correction d'un défaut : nom du défaut + cause + position de l'image + type de verre.
 
@@ -65,7 +65,7 @@ Objet loin → cristallin **plat** ; objet proche → cristallin **bombé** (mus
 - **Nerf optique** : apporte le message visuel au cerveau.
 - **Acuité visuelle** : capacité à distinguer deux points proches (fraction /10).
 - **Périmètre** : champ visuel, en degrés.
-- **Myopie** : vision de loin floue (verres convergents).
-- **Hypermétropie** : vision de près floue (verres divergents).
+- **Myopie** : vision de loin floue (verres divergents).
+- **Hypermétropie** : vision de près floue (verres convergents).
 - **Presbytie** : perte d'accommodation liée à l'âge.
 - **Cataracte** : opacité du cristallin, soignée par chirurgie.

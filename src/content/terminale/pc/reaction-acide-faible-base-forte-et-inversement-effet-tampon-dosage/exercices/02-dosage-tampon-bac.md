@@ -111,7 +111,7 @@ $$
 
 Le pH d’équivalence est supérieur à 7 car l’ion éthanoate **hydrolyse l’eau** : $CH_3COO^- + H_2O \rightleftharpoons CH_3COOH + OH^-$ ; les ions $OH^-$ produits rendent le milieu basique. C’est le sel d’une base faible et d’un acide fort : contrairement au cas fort/fort (pH 7), le sel n’est pas neutre.
 
-**7.** La **phénolphtaléin** convient (incolore → rose entre pH 8 et 10) : sa zone de virage contient le pH d’équivalence (8,7) et se situe dans la portion verticale de la courbe de dosage. Le bleu de bromothymol (virage 6,0 – 7,6) aurait viré avant le point d’équivalence et faussé le relevé du volume équivalent.
+**7.** La **phénolphtaléine** convient (incolore → rose entre pH 8 et 10) : sa zone de virage contient le pH d’équivalence (8,7) et se situe dans la portion verticale de la courbe de dosage. Le bleu de bromothymol (virage 6,0 – 7,6) aurait viré avant le point d’équivalence et faussé le relevé du volume équivalent.
 
 **Partie C**
 
@@ -133,6 +133,6 @@ Les protons fortissants deviennent des molécules d’acide faible : la concentr
 - $pH = pK_a = 4{,}75$ à la demi-équivalence ($\log 1 = 0$).
 - $V^{eq} = 50$ mL, $C_{A^-} = 0{,}05$ mol·L$^{-1}$ (dilution explicitée).
 - $pH_{\text{éq}} = 8{,}7$ avec $K_b = K_w/K_a$ et l’explication de l’hydrolyse.
-- Phénolphtaléin justifiée par la zone de virage 8 – 10.
+- Phénolphtaléine justifiée par la zone de virage 8 – 10.
 - Définition du tampon, équation d’absorption des $H^+$, exemple du sang avec rôle physiologique.
 :::

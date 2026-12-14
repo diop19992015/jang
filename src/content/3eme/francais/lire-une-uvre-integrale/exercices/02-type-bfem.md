@@ -41,8 +41,8 @@ seule, debout, au milieu de la cour vide… »
 **2. Destinataire et émetteur**
 
 La lettre est écrite par **Ramatoulaye** (la narratrice) et adressée à son amie
-**Aïssatou**, partie vivre aux États-Unis. Elle écrit pendant le **mirasse**,
-la retraite de deuil de quarante jours.
+**Aïssatou**, partie vivre aux États-Unis. Elle écrit pendant sa **réclusion de veuve**,
+le deuil de quatre mois et dix jours.
 
 **3. Thème dominant**
 

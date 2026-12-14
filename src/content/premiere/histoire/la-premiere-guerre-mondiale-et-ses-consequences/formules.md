@@ -26,7 +26,7 @@
 ## Les camps et les fronts
 
 :::formule Tableau des belligérants
-| Triple-Entrante (Entente) | Triple-Alliance |
+| Triple-Entente et alliés | Empires centraux |
 | --- | --- |
 | France (dès 1914) | Allemagne (dès 1914) |
 | Grande-Bretagne (1914) | Autriche-Hongrie (1914) |

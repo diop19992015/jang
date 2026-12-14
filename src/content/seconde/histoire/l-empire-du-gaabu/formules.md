@@ -7,7 +7,7 @@
 | XVe siècle | chute du Mali : le Gaabu devient **royaume autonome** |
 | XVIe siècle | contacts avec les **Portugais** : or, kola, esclaves |
 | XVIIe-XVIIIe s. | apogée : commerce de Casamance, pouvoir des mansas |
-| **1867** | bataille de **Kansala** : le Fouta-Djalon détruit Sutu et le royaume |
+| **1867** | bataille de **Kansala** : le Fouta-Djalon détruit Kansala et le royaume |
 | 1886 | la France annexe le Cayor : le Sénégal entre dans la colonisation |
 :::
 
@@ -21,7 +21,7 @@
 | Zone actuelle | Apport |
 | --- | --- |
 | **Casamance** (Sénégal) | riz, igname, peuples diola et balante |
-| **Guinée-Bissau** | capitale **Sutu**, ports et comptoirs |
+| **Guinée-Bissau** | capitale **Kansala**, ports et comptoirs |
 | **Guinée** | élevage, or, liaisons vers le Fouta-Djalon |
 :::
 
@@ -59,7 +59,7 @@ Comme le Jolof, le Gaabu touche au **commerce atlantique** dès le XVIe siècle 
 | expansion du **Fouta-Djalon** (Foulani musulmans) | perte des provinces orientales |
 | guerres et **traite atlantique** | affaiblissement des mansas |
 | vassalisations de districts | armée réduite |
-| **Kansala (1867)** : prise de Sutu | fin du royaume, dispersion des élites |
+| **Kansala (1867)** : prise de la capitale | fin du royaume, dispersion des élites |
 :::
 
 :::remarque Une leçon de méthode
@@ -74,7 +74,7 @@ Le Gaabu illustre la règle du chapitre 2 : une chute s’explique toujours par 
 | Groupe | **mandingue** | **wolof** |
 | Territoire | Casamance, Guinée-Bissau | vallée du fleuve Sénégal |
 | Origine | province du **Mali** | confédération (~1360) |
-| Capitale | **Sutu** | Jolof |
+| Capitale | **Kansala** | Jolof |
 | Chute | **Kansala (1867)** | **Danki (1549)** |
 | Adversaire | Fouta-Djalon | royaumes wolofs révoltés |
 :::

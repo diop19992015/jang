@@ -21,7 +21,7 @@ indices:
 | États membres | 27 |
 | Population | environ 450 millions |
 | PIB | environ 17 000 milliards $ |
-| Pays de la zone euro | 20 |
+| Pays de la zone euro | 21 |
 | Échanges intracommunautaires | environ 60 % du commerce des membres |
 
 **Document 3 — Texte**
@@ -62,7 +62,7 @@ L’Union européenne élargit l’intégration économique à la **politique** 
 
 **3. Le Brexit.**
 
-Le **Brexit** (« British exit ») est la sortie du Royaume-Uni de l’Union européenne, votée par référendum en 2016 et effective le 1er janvier 2020 : l’UE passe de 28 à **27 États membres**. C’est le premier pays à avoir quitté l’Union, preuve que l’intégration reste réversible.
+Le **Brexit** (« British exit ») est la sortie du Royaume-Uni de l’Union européenne, votée par référendum en 2016 et effective le 31 janvier 2020 : l’UE passe de 28 à **27 États membres**. C’est le premier pays à avoir quitté l’Union, preuve que l’intégration reste réversible.
 
 **4. Classement des ordres de grandeur.**
 

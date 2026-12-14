@@ -46,3 +46,135 @@ Quel est l’intérêt environnemental de ne pas surdoser un désinfectant ?
 - [ ] Cela rend l’eau plus claire
 
 > Un dosage juste évite les sous-produits de désinfection, la toxicité pour la faune aquatique et la sélection de souches résistantes : c’est le message clé de la partie environnement.
+
+## Question
+
+Quel constituant d'une lessive enlève les salissures grasses ?
+
+- [ ] Le parfum
+- [x] Les tensioactifs
+- [ ] Les azurants optiques
+- [ ] Le colorant
+
+> Comme les savons, ils ont une partie hydrophile et une partie hydrophobe.
+
+## Question
+
+Quel est le rôle des enzymes dans certaines lessives ?
+
+- [ ] Parfumer le linge
+- [x] Dégrader les taches d'origine biologique (sang, œuf, graisses)
+- [ ] Blanchir par oxydation
+- [ ] Adoucir l'eau
+
+> Elles agissent mieux à température modérée.
+
+## Question
+
+Pourquoi a-t-on réduit l'usage des phosphates dans les lessives ?
+
+- [ ] Parce qu'ils sont trop chers
+- [x] Parce qu'ils favorisent l'eutrophisation des cours d'eau
+- [ ] Parce qu'ils tachent le linge
+- [ ] Parce qu'ils sont inflammables
+
+> On les remplace souvent par des zéolithes.
+
+## Question
+
+Comment agissent les azurants optiques ?
+
+- [ ] Ils détruisent les taches
+- [x] Ils absorbent des ultraviolets et réémettent de la lumière bleue, ce qui fait paraître le linge plus blanc
+- [ ] Ils tuent les bactéries
+- [ ] Ils assouplissent le linge
+
+> Ils ne nettoient pas : ils modifient l'apparence.
+
+## Question
+
+Que signifie qu'un produit est bactéricide ?
+
+- [ ] Il empêche seulement la multiplication des bactéries
+- [x] Il tue les bactéries
+- [ ] Il nourrit les bactéries
+- [ ] Il n'agit que sur les virus
+
+> Un produit bactériostatique, lui, empêche leur multiplication.
+
+## Question
+
+Comment faut-il conserver l'eau de Javel ?
+
+- [ ] Au soleil, dans un récipient ouvert
+- [x] À l'abri de la lumière et de la chaleur, dans un récipient fermé et étiqueté
+- [ ] Mélangée à du vinaigre
+- [ ] Dans une bouteille de boisson
+
+> Elle se décompose à la lumière et à la chaleur.
+
+## Question
+
+Pourquoi l'eau oxygénée mousse-t-elle sur une plaie ?
+
+- [ ] Parce qu'elle contient du savon
+- [x] Parce qu'elle se décompose en eau et en dioxygène, réaction catalysée par une enzyme du sang
+- [ ] Parce qu'elle réagit avec le sel
+- [ ] Parce qu'elle bout
+
+> $2\,H_2O_2 \rightarrow 2\,H_2O + O_2$.
+
+## Question
+
+Lequel est un antiseptique à base d'iode ?
+
+- [ ] L'eau de Javel
+- [x] La povidone iodée (Bétadine)
+- [ ] L'ammoniaque
+- [ ] Le vinaigre
+
+> L'iode est actif contre de nombreux micro-organismes.
+
+## Question
+
+Quelle teneur minimale en alcool une solution hydroalcoolique doit-elle avoir pour être efficace ?
+
+- [ ] Environ $10\,\%$
+- [ ] Environ $30\,\%$
+- [x] Au moins $60\,\%$ environ
+- [ ] $100\,\%$ obligatoirement
+
+> Les solutions courantes contiennent de 60 à 80 % d'alcool.
+
+## Question
+
+Pourquoi faut-il porter des gants pour manipuler un désinfectant concentré ?
+
+- [ ] Pour ne pas le salir
+- [x] Parce qu'il peut irriter ou brûler la peau
+- [ ] Pour qu'il agisse plus vite
+- [ ] Parce qu'il est radioactif
+
+> Il faut aussi éviter les projections dans les yeux.
+
+## Question
+
+Pourquoi le lavage des mains au savon protège-t-il des maladies ?
+
+- [ ] Parce que le savon est un antibiotique
+- [x] Parce qu'il décolle les saletés et les microbes, qui sont ensuite éliminés par le rinçage
+- [ ] Parce qu'il colore les microbes
+- [ ] Parce qu'il réchauffe les mains
+
+> Il limite la transmission du choléra, des diarrhées et de nombreuses infections.
+
+## Question
+
+Quel produit de couleur violette est utilisé comme antiseptique en solution diluée ?
+
+- [ ] Le sulfate de cuivre
+- [x] Le permanganate de potassium
+- [ ] Le chlorure de sodium
+- [ ] Le nitrate d'ammonium
+
+> C'est un oxydant puissant.

@@ -14,8 +14,8 @@
 :::formule Les reliefs du Sénégal à localiser
 | Relief | Position | Altitude | Légende conseillée |
 | --- | --- | --- | --- |
-| **Fouta Djallon** | nord-ouest, guinéen | **1 538 m** | marron foncé |
-| **Boundou** | nord-est | 200-400 m | jaune |
+| **Collines de Kédougou** | sud-est (contreforts du Fouta-Djalon guinéen) | ≈ **600 m** | marron |
+| **Boundou** | est (Bakel, Tambacounda) | < 200 m | jaune |
 | **Niayes** | littoral, autour de Dakar | < 50 m | vert |
 | **Vallée du fleuve** | nord | < 200 m | vert |
 | **Casamance** | sud | ≈ 0 m | vert + marais |
@@ -23,7 +23,7 @@
 :::
 
 :::remarque Orthographe : les points perdus d’avance
-**Fouta Djallon** (Dj + double l) · **Niokolo-Koba** (tiret) · **Casamance** (avec s) · **Almadies** (pluriel) · **Ziguinchor**. Une faute sur un toponyme coûte souvent **0,5 à 1 point** : relis chaque nom avant de rendre.
+**Fouta-Djalon** (Dj ; « Djallon » admis) · **Niokolo-Koba** (tiret) · **Casamance** (avec s) · **Almadies** (pluriel) · **Ziguinchor**. Une faute sur un toponyme coûte souvent **0,5 à 1 point** : relis chaque nom avant de rendre.
 
 :::
 

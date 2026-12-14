@@ -119,7 +119,7 @@ Croisement $AaBb \times aabb$ (test-cross dihybride) : $AaBb$ donne 4 gamètes �
 $$
 \underbrace{AaBb}_{\text{2 paires}} \xrightarrow{\text{orientations indépendantes}} 2^2 = 4\ \text{types de gamètes} \xrightarrow{\text{F1} \times \text{F1}} 9:3:3:1
 $$
-Pour $n$ couples de gènes indépendants : $2^n$ types de gamètes et $3^n$ phénotypes dans la F2. Le brassage interchromosomique crée l’**hérédité recombinante** — source de la diversité.
+Pour $n$ couples de gènes indépendants : $2^n$ types de gamètes, $2^n$ phénotypes et $3^n$ génotypes dans la F2 (dominance complète). Le brassage interchromosomique crée l’**hérédité recombinante** — source de la diversité.
 :::
 
 :::remarque Et le brassage intrachromosomique ?

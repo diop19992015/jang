@@ -162,7 +162,7 @@ $$
 N(t) = N_0\,e^{-\lambda t}, \qquad N_0 = N(0).
 $$
 
-La durée de vie $T$ ($N(T) = \dfrac{N_0}{2}$) vaut $T = \dfrac{\ln 2}{\lambda}$.
+La demi-vie $T$ ($N(T) = \dfrac{N_0}{2}$) vaut $T = \dfrac{\ln 2}{\lambda}$.
 :::
 
 :::exemple Charge d'un condensateur (circuit $RC$)

@@ -46,3 +46,135 @@ Qu’est-ce qu’une unité motrice ?
 - [ ] Un disque Z et ses deux bandes adjacentes
 
 > L’**unité motrice** associe un neurone moteur aux fibres qu’il innerve : elles se contractent toutes ensemble. La force d’un muscle dépend du nombre d’unités motrices recrutées.
+
+## Question
+
+Comment s'appelle la membrane d'une fibre musculaire ?
+
+- [ ] La myéline
+- [x] Le sarcolemme
+- [ ] La paroi
+- [ ] La plèvre
+
+> Elle transmet le potentiel d'action musculaire.
+
+## Question
+
+Pourquoi le muscle squelettique paraît-il strié au microscope ?
+
+- [ ] Parce qu'il contient des os
+- [x] Parce que ses myofibrilles alternent des bandes claires et des bandes sombres alignées
+- [ ] Parce qu'il est coloré naturellement
+- [ ] Parce qu'il contient de la graisse
+
+> Les bandes sombres (A) contiennent la myosine.
+
+## Question
+
+Que devient le sarcomère pendant la contraction ?
+
+- [ ] Il s'allonge
+- [x] Il raccourcit, les disques Z se rapprochant
+- [ ] Il reste identique
+- [ ] Il disparaît
+
+> Les filaments d'actine glissent entre les filaments de myosine.
+
+## Question
+
+Que devient la bande A pendant la contraction ?
+
+- [ ] Elle raccourcit fortement
+- [x] Elle garde la même longueur
+- [ ] Elle disparaît
+- [ ] Elle double
+
+> La longueur des filaments de myosine ne change pas.
+
+## Question
+
+Quel ion déclenche la contraction en se fixant sur les filaments fins ?
+
+- [ ] Le sodium
+- [x] Le calcium
+- [ ] Le potassium
+- [ ] Le chlore
+
+> Il est libéré par le réticulum sarcoplasmique.
+
+## Question
+
+Quelle molécule fournit l'énergie de la contraction ?
+
+- [ ] Le glucose directement
+- [x] L'ATP, hydrolysé par les têtes de myosine
+- [ ] Le calcium
+- [ ] L'eau
+
+> Sans ATP, les têtes de myosine restent accrochées : c'est la rigidité cadavérique.
+
+## Question
+
+Qu'appelle-t-on le modèle du glissement des filaments ?
+
+- [ ] Les filaments se raccourcissent eux-mêmes
+- [x] Les filaments d'actine glissent entre ceux de myosine sans changer de longueur
+- [ ] Les filaments se dissolvent
+- [ ] La fibre musculaire se divise
+
+> C'est l'explication du raccourcissement du sarcomère.
+
+## Question
+
+Pourquoi les fibres musculaires contiennent-elles beaucoup de mitochondries ?
+
+- [ ] Pour stocker le calcium
+- [x] Pour produire l'ATP nécessaire à la contraction
+- [ ] Pour fabriquer les filaments
+- [ ] Pour contenir les noyaux
+
+> Les muscles d'endurance en sont particulièrement riches.
+
+## Question
+
+Comment s'appelle la synapse entre un motoneurone et une fibre musculaire ?
+
+- [ ] Le nœud de Ranvier
+- [x] La plaque motrice
+- [ ] Le disque Z
+- [ ] Le sarcomère
+
+> L'acétylcholine y est libérée.
+
+## Question
+
+Qu'est-ce qu'une myofibrille ?
+
+- [ ] Un neurone du muscle
+- [x] Un long cylindre contractile formé d'une succession de sarcomères
+- [ ] Un vaisseau sanguin du muscle
+- [ ] Une cellule musculaire entière
+
+> Une fibre musculaire contient de nombreuses myofibrilles.
+
+## Question
+
+Quelle partie du sarcomère ne contient que des filaments fins ?
+
+- [ ] La bande A
+- [x] La bande I
+- [ ] La zone de chevauchement
+- [ ] La ligne M
+
+> Elle raccourcit lors de la contraction.
+
+## Question
+
+Que stocke le réticulum sarcoplasmique ?
+
+- [ ] De l'ATP
+- [x] Des ions calcium
+- [ ] Du glycogène
+- [ ] Des noyaux
+
+> Il les libère quand le potentiel d'action arrive.

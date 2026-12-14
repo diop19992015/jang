@@ -89,7 +89,7 @@ export function ImportForm() {
                   setFiles((current) => current.filter((item) => item.name !== file.name))
                 }
                 aria-label={`Retirer ${file.name}`}
-                className="text-ink-muted transition-colors hover:text-red-200"
+                className="text-ink-muted transition-colors hover:text-[var(--ia-corail-fort)]"
               >
                 <X size={13} aria-hidden="true" />
               </button>
@@ -124,7 +124,7 @@ export function ImportForm() {
           className="rounded-xl border border-line bg-[var(--surface)] px-3 py-2.5 text-[0.76rem]"
         >
           <p className="flex items-center gap-1.5 text-ink-soft">
-            <Check size={13} className="text-emerald-300" aria-hidden="true" />
+            <Check size={13} className="text-[var(--ia-menthe-fort)]" aria-hidden="true" />
             {fr.admin.importResult
               .replace("{n}", String(outcome.imported))
               .replace("{e}", String(outcome.errors.length))}
@@ -132,7 +132,7 @@ export function ImportForm() {
           {outcome.errors.length > 0 && (
             <ul className="mt-2 space-y-1">
               {outcome.errors.map((message) => (
-                <li key={message} className="flex items-start gap-1.5 text-[0.72rem] text-red-200">
+                <li key={message} className="flex items-start gap-1.5 text-[0.72rem] text-[var(--ia-corail-fort)]">
                   <X size={11} className="mt-0.5 shrink-0" aria-hidden="true" />
                   {message}
                 </li>
@@ -145,7 +145,7 @@ export function ImportForm() {
       {error && (
         <p
           role="alert"
-          className="rounded-xl border border-red-400/30 bg-red-500/10 px-3 py-2 text-[0.76rem] text-red-200"
+          className="rounded-xl border bord-corail bg-[var(--ia-corail-soft)] px-3 py-2 text-[0.76rem] text-[var(--ia-corail-fort)]"
         >
           {error}
         </p>

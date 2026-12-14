@@ -6,19 +6,22 @@ import { ArrowRight, Check, Settings, ShieldCheck } from "lucide-react";
 
 import { Logo } from "@/components/brand/logo";
 import { Reveal } from "@/components/effects/reveal";
+import { Etoile } from "@/components/dashboard/etudiants";
 import { useAccount } from "@/components/providers/account-provider";
 import { useUi } from "@/components/providers/ui-provider";
 import { GlassCard } from "@/components/ui/glass-card";
 import { ButtonLink } from "@/components/ui/button";
 import { SectionHeading } from "@/components/ui/primitives";
 import { fr } from "@/lib/i18n/fr";
+import { cn } from "@/lib/utils";
 
-/* Les niveaux, présentés comme le sommaire d'un cahier (texte seul, sans lien). */
+/* Les niveaux, présentés comme le sommaire d'un cahier — chacun sur sa
+   couleur Jàng, comme les fiches du tableau de bord. */
 const SOMMAIRE = [
-  { label: fr.niveaux["3eme"], exam: "BFEM" },
-  { label: "Seconde · Première", exam: "" },
-  { label: `${fr.niveaux.terminale} S`, exam: "BAC" },
-  { label: `${fr.niveaux.terminale} L`, exam: "BAC" },
+  { label: fr.niveaux["3eme"], exam: "BFEM", couleur: "carte-jaune" },
+  { label: "Seconde · Première", exam: "", couleur: "carte-menthe" },
+  { label: `${fr.niveaux.terminale}\u00a0S`, exam: "BAC", couleur: "carte-violet" },
+  { label: `${fr.niveaux.terminale}\u00a0L`, exam: "BAC", couleur: "carte-corail" },
 ];
 
 export function LandingPage() {
@@ -85,14 +88,14 @@ export function LandingPage() {
               </h1>
 
               <div className="mt-8">
-                <ButtonLink href="/commencer" size="lg" magnetic>
+                <ButtonLink href="/commencer" size="lg" magnetic className="btn-violet">
                   {fr.accueil.cta}
                   <ArrowRight size={17} aria-hidden="true" />
                 </ButtonLink>
               </div>
             </div>
 
-            {/* Les niveaux, en sommaire. */}
+            {/* Les niveaux, en fiches colorées. */}
             <section aria-labelledby="titre-sommaire" className="lg:max-w-md">
               <h2
                 id="titre-sommaire"
@@ -100,14 +103,26 @@ export function LandingPage() {
               >
                 {fr.accueil.sommaire}
               </h2>
-              <ul className="mt-2">
+              <ul className="mt-3 grid gap-2.5 sm:grid-cols-2">
                 {SOMMAIRE.map((ligne) => (
-                  <li key={ligne.label} className="flex items-baseline gap-2.5 py-3">
-                    <span className="font-display text-[1.15rem] font-extrabold text-ink">{ligne.label}</span>
-                    <span className="pointilles min-w-6 flex-1 -translate-y-1" aria-hidden="true" />
-                    {ligne.exam && (
-                      <span className="text-[0.85rem] font-bold text-[var(--marge)]">{ligne.exam}</span>
+                  <li
+                    key={ligne.label}
+                    className={cn(
+                      "carte-aplat flex items-center justify-between gap-3 px-4 py-3.5 transition-transform hover:-translate-y-0.5",
+                      ligne.couleur,
                     )}
+                  >
+                    <span className="font-display text-[1.02rem] font-extrabold leading-tight">
+                      {ligne.label}
+                    </span>
+                    <span className="flex shrink-0 items-center gap-2">
+                      {ligne.exam && (
+                        <span className="text-[0.66rem] font-black uppercase tracking-[0.12em] opacity-65">
+                          {ligne.exam}
+                        </span>
+                      )}
+                      <Etoile className="h-3.5 w-3.5 opacity-70" aria-hidden="true" />
+                    </span>
                   </li>
                 ))}
               </ul>
@@ -169,12 +184,12 @@ export function LandingPage() {
                 <ul className="mt-6 flex-1 space-y-2.5">
                   {fr.accueil.tarifPremiumInclus.map((ligne) => (
                     <li key={ligne} className="flex gap-2.5 text-[0.9rem] leading-snug text-ink-soft">
-                      <Check size={16} className="mt-0.5 shrink-0 text-[var(--accent)]" aria-hidden="true" />
+                      <Check size={16} className="mt-0.5 shrink-0 text-[var(--ia-violet)]" aria-hidden="true" />
                       {ligne}
                     </li>
                   ))}
                 </ul>
-                <ButtonLink href="/compte" variant="primary" className="mt-7 justify-center">
+                <ButtonLink href="/compte" variant="primary" className="btn-violet mt-7 justify-center">
                   {fr.accueil.tarifPremiumCta}
                   <ArrowRight size={15} aria-hidden="true" />
                 </ButtonLink>
