@@ -666,6 +666,129 @@ grant execute on function public.apply_payment(uuid, text, integer, text) to ser
 --   delete from public.ai_quota where expire_le < current_date;
 
 -- ---------------------------------------------------------------------------
+-- Suivi de l'IA et des élèves connectés (page /admin/suivi)
+--
+-- Aucune donnée personnelle : ni texte de message, ni identifiant d'élève
+-- dans ai_appels ; une empreinte anonyme (HMAC) dans presence. Écrit et lu
+-- uniquement par le serveur (service_role) : aucune politique RLS.
+-- ---------------------------------------------------------------------------
+
+create table if not exists public.ai_appels (
+  id bigint generated always as identity primary key,
+  cree_le timestamptz not null default now(),
+  prevu text not null,
+  fournisseur text not null,
+  mode text not null,
+  complexite text not null,
+  statut integer not null,
+  code text,
+  duree_ms integer not null,
+  premier_mot_ms integer,
+  jetons_entree integer,
+  jetons_sortie integer
+);
+create index if not exists ai_appels_cree_idx on public.ai_appels (cree_le);
+
+create table if not exists public.presence (
+  cle text primary key,
+  plan text not null,
+  vu_le timestamptz not null default now()
+);
+create index if not exists presence_vu_idx on public.presence (vu_le);
+
+alter table public.ai_appels enable row level security;
+alter table public.presence enable row level security;
+
+-- Agrégats par minute, heure ou jour et par fournisseur.
+create or replace function public.ai_stats(p_depuis timestamptz, p_pas text)
+returns table (
+  periode timestamptz,
+  fournisseur text,
+  appels bigint,
+  erreurs bigint,
+  debordements bigint,
+  simples bigint,
+  complexes bigint,
+  jetons_entree bigint,
+  jetons_sortie bigint,
+  duree_totale_ms bigint,
+  premier_mot_total_ms bigint,
+  premier_mot_n bigint
+)
+language sql
+stable
+security definer
+set search_path = public
+as $$
+  select
+    date_trunc(p_pas, a.cree_le, 'UTC') as periode,
+    a.fournisseur,
+    count(*),
+    count(*) filter (where a.statut >= 400 or a.code is not null),
+    count(*) filter (where a.prevu <> a.fournisseur),
+    count(*) filter (where a.complexite = 'simple'),
+    count(*) filter (where a.complexite = 'complexe'),
+    coalesce(sum(a.jetons_entree), 0),
+    coalesce(sum(a.jetons_sortie), 0),
+    coalesce(sum(a.duree_ms), 0),
+    coalesce(sum(a.premier_mot_ms), 0),
+    count(a.premier_mot_ms)
+  from ai_appels a
+  where a.cree_le >= p_depuis
+    and p_pas in ('minute', 'hour', 'day')
+  group by 1, 2
+  order by 1;
+$$;
+
+-- Pics par fournisseur, minute par minute : questions par minute et réponses
+-- en cours en même temps (somme des durées de la minute ÷ 60 s).
+create or replace function public.ai_pics(p_depuis timestamptz)
+returns table (fournisseur text, appels_minute_max bigint, simultanes_max numeric)
+language sql
+stable
+security definer
+set search_path = public
+as $$
+  select m.fournisseur, max(m.appels), max(m.duree) / 60000.0
+  from (
+    select a.fournisseur, date_trunc('minute', a.cree_le) as minute,
+      count(*) as appels, sum(a.duree_ms) as duree
+    from ai_appels a
+    where a.cree_le >= p_depuis
+    group by 1, 2
+  ) m
+  group by m.fournisseur;
+$$;
+
+-- Élèves vus dans la fenêtre (connectés maintenant) et depuis minuit UTC.
+create or replace function public.presence_stats(p_fenetre_s integer)
+returns table (plan text, actifs bigint, aujourdhui bigint)
+language sql
+stable
+security definer
+set search_path = public
+as $$
+  select
+    p.plan,
+    count(*) filter (where p.vu_le >= now() - make_interval(secs => p_fenetre_s)),
+    count(*) filter (where p.vu_le >= date_trunc('day', now(), 'UTC'))
+  from presence p
+  where p.vu_le >= least(now() - make_interval(secs => p_fenetre_s), date_trunc('day', now(), 'UTC'))
+  group by p.plan;
+$$;
+
+revoke all on function public.ai_stats(timestamptz, text) from public, anon, authenticated;
+revoke all on function public.presence_stats(integer) from public, anon, authenticated;
+revoke all on function public.ai_pics(timestamptz) from public, anon, authenticated;
+grant execute on function public.ai_pics(timestamptz) to service_role;
+grant execute on function public.ai_stats(timestamptz, text) to service_role;
+grant execute on function public.presence_stats(integer) to service_role;
+
+-- Nettoyage (à planifier avec pg_cron, ou à la main) :
+--   delete from public.ai_appels where cree_le < now() - interval '90 days';
+--   delete from public.presence where vu_le < now() - interval '2 days';
+
+-- ---------------------------------------------------------------------------
 -- Vue de lecture agrégée (facultative)
 -- ---------------------------------------------------------------------------
 

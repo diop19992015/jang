@@ -42,6 +42,132 @@ export interface Payment {
 
 export type SyncKey = "progress" | "notes" | "profile";
 
+/** Un appel à l'IA, pour la page de suivi (jamais le texte, jamais l'élève). */
+export interface AiAppel {
+  /** Fournisseur prévu par la répartition. */
+  prevu: string;
+  /** Fournisseur qui a réellement répondu (différent : débordement). */
+  fournisseur: string;
+  mode: string;
+  complexite: string;
+  statut: number;
+  code: string | null;
+  dureeMs: number;
+  premierMotMs: number | null;
+  jetonsEntree: number | null;
+  jetonsSortie: number | null;
+}
+
+export type PasStats = "minute" | "hour" | "day";
+
+/** Agrégat par période (début, ISO) et par fournisseur. */
+export interface LigneStatsIa {
+  periode: string;
+  fournisseur: string;
+  appels: number;
+  erreurs: number;
+  debordements: number;
+  simples: number;
+  complexes: number;
+  jetonsEntree: number;
+  jetonsSortie: number;
+  dureeTotaleMs: number;
+  premierMotTotalMs: number;
+  premierMotN: number;
+}
+
+/** Pics par fournisseur sur une période, calculés minute par minute. */
+export interface PicIa {
+  fournisseur: string;
+  /** Plus grand nombre de questions reçues en une minute. */
+  appelsMinuteMax: number;
+  /**
+   * Réponses en cours en même temps, en moyenne sur la minute la plus chargée
+   * (somme des durées de la minute ÷ 60 s).
+   */
+  simultanesMax: number;
+}
+
+/** Élèves dont l'appli a signalé sa présence, par offre. */
+export interface LignePresence {
+  plan: string;
+  /** Vus dans la fenêtre demandée (quelques minutes) : connectés maintenant. */
+  actifs: number;
+  /** Vus depuis minuit (UTC, l'heure du Sénégal). */
+  aujourdhui: number;
+}
+
+/** Début de la période contenant `date` (UTC). */
+export function debutPeriode(date: Date, pas: PasStats): string {
+  const d = new Date(date);
+  d.setUTCMilliseconds(0);
+  d.setUTCSeconds(0);
+  if (pas !== "minute") d.setUTCMinutes(0);
+  if (pas === "day") d.setUTCHours(0);
+  return d.toISOString();
+}
+
+/** Agrégation en mémoire, même résultat que la fonction SQL `ai_stats`. */
+export function agregerAppels(
+  appels: (AiAppel & { creeLe: number })[],
+  depuis: Date,
+  pas: PasStats,
+): LigneStatsIa[] {
+  const lignes = new Map<string, LigneStatsIa>();
+  for (const appel of appels) {
+    if (appel.creeLe < depuis.getTime()) continue;
+    const periode = debutPeriode(new Date(appel.creeLe), pas);
+    const cle = `${periode}|${appel.fournisseur}`;
+    let ligne = lignes.get(cle);
+    if (!ligne) {
+      ligne = {
+        periode,
+        fournisseur: appel.fournisseur,
+        appels: 0,
+        erreurs: 0,
+        debordements: 0,
+        simples: 0,
+        complexes: 0,
+        jetonsEntree: 0,
+        jetonsSortie: 0,
+        dureeTotaleMs: 0,
+        premierMotTotalMs: 0,
+        premierMotN: 0,
+      };
+      lignes.set(cle, ligne);
+    }
+    ligne.appels += 1;
+    if (appel.statut >= 400 || appel.code) ligne.erreurs += 1;
+    if (appel.prevu !== appel.fournisseur) ligne.debordements += 1;
+    if (appel.complexite === "simple") ligne.simples += 1;
+    if (appel.complexite === "complexe") ligne.complexes += 1;
+    ligne.jetonsEntree += appel.jetonsEntree ?? 0;
+    ligne.jetonsSortie += appel.jetonsSortie ?? 0;
+    ligne.dureeTotaleMs += appel.dureeMs;
+    if (appel.premierMotMs !== null) {
+      ligne.premierMotTotalMs += appel.premierMotMs;
+      ligne.premierMotN += 1;
+    }
+  }
+  return [...lignes.values()].sort((a, b) => a.periode.localeCompare(b.periode));
+}
+
+/** Pics en mémoire, même résultat que la fonction SQL `ai_pics`. */
+export function calculerPics(lignesMinute: LigneStatsIa[]): PicIa[] {
+  const pics = new Map<string, PicIa>();
+  for (const ligne of lignesMinute) {
+    const pic = pics.get(ligne.fournisseur) ?? {
+      fournisseur: ligne.fournisseur,
+      appelsMinuteMax: 0,
+      simultanesMax: 0,
+    };
+    pic.appelsMinuteMax = Math.max(pic.appelsMinuteMax, ligne.appels);
+    pic.simultanesMax = Math.max(pic.simultanesMax, ligne.dureeTotaleMs / 60_000);
+    pics.set(ligne.fournisseur, pic);
+  }
+  return [...pics.values()];
+}
+
 export interface SyncRecord {
   valeur: unknown;
   updatedAt: string;
@@ -64,6 +190,12 @@ export interface Store {
   failPayment(paymentId: string): Promise<void>;
   getUserData(userId: string): Promise<Partial<Record<SyncKey, SyncRecord>>>;
   putUserData(userId: string, key: SyncKey, valeur: unknown): Promise<void>;
+  recordAiCall(appel: AiAppel): Promise<void>;
+  aiStats(depuis: Date, pas: PasStats): Promise<LigneStatsIa[]>;
+  aiPics(depuis: Date): Promise<PicIa[]>;
+  /** Signal de présence : `cle` est une empreinte anonyme de l'élève. */
+  ping(cle: string, plan: string): Promise<void>;
+  presence(fenetreSecondes: number): Promise<LignePresence[]>;
 }
 
 export class StoreError extends Error {
@@ -86,8 +218,45 @@ export class MemoryStore implements Store {
   private subscriptions = new Map<string, string>();
   private payments = new Map<string, Payment>();
   private data = new Map<string, SyncRecord>();
+  private appels: (AiAppel & { creeLe: number })[] = [];
+  private presences = new Map<string, { plan: string; vuLe: number }>();
 
   constructor(private readonly now: () => number = Date.now) {}
+
+  async recordAiCall(appel: AiAppel) {
+    const maintenant = this.now();
+    this.appels.push({ ...appel, creeLe: maintenant });
+    // Développement : on ne garde que les 31 derniers jours.
+    const limite = maintenant - 31 * 24 * 60 * 60 * 1000;
+    if (this.appels[0] && this.appels[0].creeLe < limite) {
+      this.appels = this.appels.filter((a) => a.creeLe >= limite);
+    }
+  }
+
+  async aiStats(depuis: Date, pas: PasStats) {
+    return agregerAppels(this.appels, depuis, pas);
+  }
+
+  async aiPics(depuis: Date) {
+    return calculerPics(agregerAppels(this.appels, depuis, "minute"));
+  }
+
+  async ping(cle: string, plan: string) {
+    this.presences.set(cle, { plan, vuLe: this.now() });
+  }
+
+  async presence(fenetreSecondes: number) {
+    const maintenant = this.now();
+    const minuit = Date.parse(debutPeriode(new Date(maintenant), "day"));
+    const parPlan = new Map<string, LignePresence>();
+    for (const { plan, vuLe } of this.presences.values()) {
+      const ligne = parPlan.get(plan) ?? { plan, actifs: 0, aujourdhui: 0 };
+      if (vuLe >= maintenant - fenetreSecondes * 1000) ligne.actifs += 1;
+      if (vuLe >= minuit) ligne.aujourdhui += 1;
+      parPlan.set(plan, ligne);
+    }
+    return [...parPlan.values()];
+  }
 
   async consumeQuota(entries: QuotaEntry[], cout: number): Promise<QuotaResult> {
     for (const entry of entries) {
@@ -380,6 +549,89 @@ export class SupabaseStore implements Store {
         updated_at: new Date().toISOString(),
       },
     });
+  }
+
+  async recordAiCall(appel: AiAppel) {
+    await this.request("ai_appels", {
+      method: "POST",
+      prefer: "return=minimal",
+      body: {
+        prevu: appel.prevu,
+        fournisseur: appel.fournisseur,
+        mode: appel.mode,
+        complexite: appel.complexite,
+        statut: appel.statut,
+        code: appel.code,
+        duree_ms: Math.round(appel.dureeMs),
+        premier_mot_ms: appel.premierMotMs === null ? null : Math.round(appel.premierMotMs),
+        jetons_entree: appel.jetonsEntree,
+        jetons_sortie: appel.jetonsSortie,
+      },
+    });
+  }
+
+  async aiStats(depuis: Date, pas: PasStats) {
+    const rows = await this.request<
+      {
+        periode: string;
+        fournisseur: string;
+        appels: number;
+        erreurs: number;
+        debordements: number;
+        simples: number;
+        complexes: number;
+        jetons_entree: number;
+        jetons_sortie: number;
+        duree_totale_ms: number;
+        premier_mot_total_ms: number;
+        premier_mot_n: number;
+      }[]
+    >("rpc/ai_stats", { method: "POST", body: { p_depuis: depuis.toISOString(), p_pas: pas } });
+    return (rows ?? []).map((row) => ({
+      periode: new Date(row.periode).toISOString(),
+      fournisseur: row.fournisseur,
+      appels: Number(row.appels),
+      erreurs: Number(row.erreurs),
+      debordements: Number(row.debordements),
+      simples: Number(row.simples),
+      complexes: Number(row.complexes),
+      jetonsEntree: Number(row.jetons_entree),
+      jetonsSortie: Number(row.jetons_sortie),
+      dureeTotaleMs: Number(row.duree_totale_ms),
+      premierMotTotalMs: Number(row.premier_mot_total_ms),
+      premierMotN: Number(row.premier_mot_n),
+    }));
+  }
+
+  async aiPics(depuis: Date) {
+    const rows = await this.request<
+      { fournisseur: string; appels_minute_max: number; simultanes_max: number }[]
+    >("rpc/ai_pics", { method: "POST", body: { p_depuis: depuis.toISOString() } });
+    return (rows ?? []).map((row) => ({
+      fournisseur: row.fournisseur,
+      appelsMinuteMax: Number(row.appels_minute_max),
+      simultanesMax: Number(row.simultanes_max),
+    }));
+  }
+
+  async ping(cle: string, plan: string) {
+    await this.request("presence?on_conflict=cle", {
+      method: "POST",
+      prefer: "resolution=merge-duplicates,return=minimal",
+      body: { cle, plan, vu_le: new Date().toISOString() },
+    });
+  }
+
+  async presence(fenetreSecondes: number) {
+    const rows = await this.request<{ plan: string; actifs: number; aujourdhui: number }[]>(
+      "rpc/presence_stats",
+      { method: "POST", body: { p_fenetre_s: Math.round(fenetreSecondes) } },
+    );
+    return (rows ?? []).map((row) => ({
+      plan: row.plan,
+      actifs: Number(row.actifs),
+      aujourdhui: Number(row.aujourdhui),
+    }));
   }
 }
 

@@ -131,3 +131,55 @@ test("le routeur aiguille les photos et se replie si DeepSeek tombe", async () =
   const sans = new RoutedProvider(faux("deepseek", panne), null);
   await assert.rejects(collect(sans.stream(request())));
 });
+
+test("la répartition envoie le simple à Gemini, le complexe à DeepSeek, avec débordement", async () => {
+  const { RoutedProvider } = await import("@/lib/ai/routed-provider");
+  const { AiError } = await import("@/lib/ai/errors");
+  const faux = (id: "gemini" | "deepseek", sortie: string | Error) => ({
+    id,
+    async *stream() {
+      if (sortie instanceof Error) throw sortie;
+      yield sortie;
+    },
+  });
+  const sature = new AiError("overload", "x", { status: 503, providerStatus: 429 });
+  const options = { repartition: true };
+
+  const routeur = new RoutedProvider(faux("deepseek", "ds"), faux("gemini", "gm"), options);
+  assert.equal(await collect(routeur.stream(request({ complexite: "simple" }))), "gm");
+  assert.equal(await collect(routeur.stream(request({ complexite: "complexe" }))), "ds");
+  // Sans indication : comportement d'avant (DeepSeek).
+  assert.equal(await collect(routeur.stream(request())), "ds");
+
+  // Gemini gratuit saturé : la question simple déborde chez DeepSeek.
+  const aiguillages: unknown[] = [];
+  const geminiSature = new RoutedProvider(faux("deepseek", "ds"), faux("gemini", sature), options);
+  const texte = await collect(
+    geminiSature.stream(
+      request({ complexite: "simple", onAiguillage: (a) => aiguillages.push(a) }),
+    ),
+  );
+  assert.equal(texte, "ds");
+  assert.deepEqual(aiguillages, [{ prevu: "gemini", fournisseur: "deepseek" }]);
+
+  // DeepSeek saturé : la question complexe part chez Gemini.
+  const deepseekSature = new RoutedProvider(faux("deepseek", sature), faux("gemini", "gm"), options);
+  assert.equal(await collect(deepseekSature.stream(request({ complexite: "complexe" }))), "gm");
+
+  // Répartition coupée (AI_ROUTAGE=deepseek) : tout chez DeepSeek.
+  const toutDeepseek = new RoutedProvider(faux("deepseek", "ds"), faux("gemini", "gm"), {
+    repartition: false,
+  });
+  assert.equal(await collect(toutDeepseek.stream(request({ complexite: "simple" }))), "ds");
+});
+
+test("AI_ROUTAGE=deepseek garde DeepSeek comme fournisseur principal", () => {
+  const provider = resolveProvider("gemini", {
+    NODE_ENV: "test",
+    GEMINI_API_KEY: "g",
+    DEEPSEEK_API_KEY: "d",
+    AI_PROVIDER_TEXTE: "deepseek",
+    AI_ROUTAGE: "deepseek",
+  } as NodeJS.ProcessEnv);
+  assert.equal(provider.id, "deepseek");
+});

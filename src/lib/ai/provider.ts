@@ -13,6 +13,15 @@ export type AiQuality = "lite" | "full";
 
 export type AiThinkingLevel = "low" | "medium" | "high";
 
+/** Question simple (Gemini d'abord) ou complexe (DeepSeek d'abord). */
+export type AiComplexite = "simple" | "complexe";
+
+/** Fournisseur prévu pour la question, et celui qui a réellement répondu. */
+export interface AiAiguillage {
+  prevu: AiProviderId;
+  fournisseur: AiProviderId;
+}
+
 export interface AiTurn {
   role: "user" | "assistant";
   content: string;
@@ -39,7 +48,11 @@ export interface AiProviderRequest {
   thinkingLevel: AiThinkingLevel;
   signal: AbortSignal;
   maxOutputTokens?: number;
+  /** Absente : traitée comme `complexe` (comportement d'avant la répartition). */
+  complexite?: AiComplexite;
   onUsage?: (usage: AiUsage) => void;
+  /** Appelé dès qu'un fournisseur commence à répondre (repli compris). */
+  onAiguillage?: (aiguillage: AiAiguillage) => void;
 }
 
 export interface AiProvider {

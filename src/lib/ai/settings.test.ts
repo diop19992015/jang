@@ -71,3 +71,35 @@ test("l'interrogation reste économique", () => {
   assert.equal(profile.quality, "lite");
   assert.equal(profile.thinkingLevel, "low");
 });
+
+test("répartition : les questions simples vont à Gemini, le raisonnement à DeepSeek", () => {
+  const simple = (message: string, mode: "question" | "expliquer" | "interroger" = "question") =>
+    selectProfile({ mode, messageLength: message.length, hasImages: false, message }).complexite;
+
+  assert.equal(simple("C'est quoi une dérivée ?"), "simple");
+  assert.equal(simple("Qui a écrit Une si longue lettre ?"), "simple");
+  assert.equal(simple("Explique-moi ce chapitre", "expliquer"), "simple");
+  assert.equal(simple("Interroge-moi", "interroger"), "simple");
+
+  assert.equal(simple("Résous l'équation 2x + 3 = 7"), "complexe");
+  assert.equal(simple("Démontre que la suite est croissante"), "complexe");
+  assert.equal(simple("Justifie ta réponse"), "complexe");
+  assert.equal(simple("Combien font 12 × 7 ?"), "complexe");
+  assert.equal(simple("x".repeat(400)), "complexe");
+});
+
+test("répartition : correction et photos vont à DeepSeek, un simple indice à Gemini", () => {
+  const base = { messageLength: 40, message: "mon exercice" };
+  assert.equal(
+    selectProfile({ ...base, mode: "correction", hasImages: false }).complexite,
+    "complexe",
+  );
+  assert.equal(
+    selectProfile({ ...base, mode: "correction", hasImages: false, hintOnly: true }).complexite,
+    "simple",
+  );
+  assert.equal(
+    selectProfile({ ...base, mode: "question", hasImages: true }).complexite,
+    "complexe",
+  );
+});

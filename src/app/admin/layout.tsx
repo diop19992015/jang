@@ -15,6 +15,7 @@ const LIENS = [
   { href: "/admin", label: fr.admin.tableau },
   { href: "/admin/contenu", label: fr.admin.contenus },
   { href: "/admin/import", label: fr.admin.import },
+  { href: "/admin/suivi", label: "Suivi en direct" },
 ];
 
 export default async function AdminLayout({

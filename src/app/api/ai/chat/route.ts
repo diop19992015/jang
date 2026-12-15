@@ -1,10 +1,12 @@
-﻿import { geminiSansCle, resolveProvider } from "@/lib/ai";
+import { geminiSansCle, resolveProvider } from "@/lib/ai";
 import { buildContextBlock, extractCourseExcerpt } from "@/lib/ai/context";
 import { AiError, toAiError } from "@/lib/ai/errors";
 import { coutMessage, InFlightGuard, quotaEntries } from "@/lib/ai/quota";
 import { readAccountSession } from "@/lib/account/session";
 import { viewerFromAccount, type Viewer } from "@/lib/account/viewer";
-import type { AiProvider, AiProviderRequest, AiUsage } from "@/lib/ai/provider";
+import type { AiAiguillage, AiProvider, AiProviderRequest, AiUsage } from "@/lib/ai/provider";
+import { fournisseurPrevu } from "@/lib/ai/routed-provider";
+import { enregistrerAppel } from "@/lib/ai/suivi";
 import {
   MAX_IMAGE_BYTES,
   MAX_MESSAGE_LENGTH,
@@ -211,6 +213,7 @@ export async function POST(request: Request) {
       messageLength: body.message.length,
       hasImages: images.length > 0,
       hintOnly: body.hintOnly,
+      message: body.message,
     });
 
     const provider = resolveProvider();
@@ -225,6 +228,7 @@ export async function POST(request: Request) {
     const garde = setTimeout(abort, GARDE_MS);
 
     let usage: AiUsage = {};
+    let aiguillage: AiAiguillage | null = null;
 
     const providerRequest: AiProviderRequest = {
       quality: profile.quality,
@@ -234,10 +238,21 @@ export async function POST(request: Request) {
       thinkingLevel: profile.thinkingLevel,
       signal: controller.signal,
       maxOutputTokens: profile.maxOutputTokens,
+      complexite: profile.complexite,
       onUsage: (next) => {
         usage = next;
       },
+      onAiguillage: (next) => {
+        aiguillage = next;
+      },
     };
+    const prevu = fournisseurPrevu(provider, providerRequest);
+    // Fournisseur prévu, et celui qui a réellement répondu (repli compris).
+    const suivi = () => ({
+      prevu,
+      fournisseur: (aiguillage as AiAiguillage | null)?.fournisseur ?? prevu,
+      complexite: profile.complexite,
+    });
 
     let streamStart: StreamStart;
     try {
@@ -249,7 +264,7 @@ export async function POST(request: Request) {
       clearTimeout(garde);
       inFlight.end(guardId);
       const error = toAiError(caught);
-      logEvent(session.id, {
+      await logEvent(session.id, {
         mode: body.mode,
         provider,
         quality: profile.quality,
@@ -257,12 +272,14 @@ export async function POST(request: Request) {
         code: error.code,
         providerStatus: error.providerStatus,
         ms: Date.now() - startedAt,
+        ...suivi(),
       });
       return jsonError(error, { remaining });
     }
 
     const encoder = new TextEncoder();
     const { iterator, first } = streamStart;
+    const premierMotMs = first === null ? null : Date.now() - startedAt;
 
     const stream = new ReadableStream<Uint8Array>({
       async start(streamController) {
@@ -273,8 +290,9 @@ export async function POST(request: Request) {
             if (next.done) break;
             streamController.enqueue(encoder.encode(next.value as string));
           }
-          streamController.close();
-          logEvent(session.id, {
+          // Enregistré avant la fermeture : sur un hébergement sans serveur,
+          // la fonction peut s'arrêter dès que la réponse est terminée.
+          await logEvent(session.id, {
             mode: body.mode,
             provider,
             quality: profile.quality,
@@ -282,7 +300,10 @@ export async function POST(request: Request) {
             ms: Date.now() - startedAt,
             inputTokens: usage.inputTokens,
             outputTokens: usage.outputTokens,
+            premierMotMs,
+            ...suivi(),
           });
+          streamController.close();
         } catch (caught) {
           const error = toAiError(caught);
           streamController.enqueue(
@@ -292,8 +313,7 @@ export async function POST(request: Request) {
                 : "\n\n> ⚠️ La réponse s'est interrompue. Réessaie dans un instant.",
             ),
           );
-          streamController.close();
-          logEvent(session.id, {
+          await logEvent(session.id, {
             mode: body.mode,
             provider,
             quality: profile.quality,
@@ -303,7 +323,10 @@ export async function POST(request: Request) {
             ms: Date.now() - startedAt,
             inputTokens: usage.inputTokens,
             outputTokens: usage.outputTokens,
+            premierMotMs,
+            ...suivi(),
           });
+          streamController.close();
         } finally {
           clearTimeout(garde);
           request.signal.removeEventListener("abort", abort);
@@ -321,7 +344,7 @@ export async function POST(request: Request) {
       headers: {
         "Content-Type": "text/plain; charset=utf-8",
         "Cache-Control": "no-store, no-transform",
-        "x-ai-provider": provider.id,
+        "x-ai-provider": suivi().fournisseur,
         "x-ai-remaining": remaining === null ? "illimite" : String(remaining),
         "x-ai-quality": profile.quality,
         "x-ai-plan": viewer.droits.plan,
@@ -330,7 +353,7 @@ export async function POST(request: Request) {
   } catch (caught) {
     inFlight.end(guardId);
     const error = toAiError(caught);
-    logEvent(session.id, {
+    await logEvent(session.id, {
       mode: body.mode,
       provider: null,
       quality: null,
@@ -392,18 +415,24 @@ interface LogFields {
   ms: number;
   inputTokens?: number;
   outputTokens?: number;
+  /** Suivi (/admin/suivi) : absent quand aucun fournisseur n'a été sollicité. */
+  prevu?: string;
+  fournisseur?: string;
+  complexite?: string;
+  premierMotMs?: number | null;
 }
 
 /**
  * Journal minimal : identifiant anonymisé, mode, durée, jetons, code d'erreur.
  * Jamais le texte des messages, jamais les images.
  */
-function logEvent(sessionId: string, fields: LogFields) {
+async function logEvent(sessionId: string, fields: LogFields): Promise<void> {
   const entry = {
     scope: "ai",
     eleve: anonymize(sessionId),
     mode: fields.mode,
-    provider: fields.provider?.id ?? null,
+    provider: fields.fournisseur ?? fields.provider?.id ?? null,
+    prevu: fields.prevu ?? null,
     quality: fields.quality,
     status: fields.status,
     code: fields.code ?? null,
@@ -416,5 +445,19 @@ function logEvent(sessionId: string, fields: LogFields) {
     console.warn(JSON.stringify(entry));
   } else {
     console.info(JSON.stringify(entry));
+  }
+  if (fields.prevu && fields.fournisseur && fields.complexite) {
+    await enregistrerAppel({
+      prevu: fields.prevu,
+      fournisseur: fields.fournisseur,
+      mode: fields.mode,
+      complexite: fields.complexite,
+      statut: fields.status,
+      code: fields.code ?? null,
+      dureeMs: fields.ms,
+      premierMotMs: fields.premierMotMs ?? null,
+      jetonsEntree: fields.inputTokens ?? null,
+      jetonsSortie: fields.outputTokens ?? null,
+    });
   }
 }

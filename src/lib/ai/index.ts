@@ -8,9 +8,10 @@ import type { AiProvider, AiProviderId } from "@/lib/ai/provider";
  * Sélection du fournisseur d'IA.
  *
  * `AI_PROVIDER=gemini` + `GEMINI_API_KEY` → Gemini.
- * `AI_PROVIDER_TEXTE=deepseek` + `DEEPSEEK_API_KEY` → les questions écrites vont
- * à DeepSeek, photos comprises (`AI_PHOTOS=gemini` les garde chez Gemini) ;
- * Gemini sert de secours en cas de panne ou de solde épuisé.
+ * `AI_PROVIDER_TEXTE=deepseek` + `DEEPSEEK_API_KEY` → répartition entre les deux :
+ * questions simples à Gemini, questions complexes et photos à DeepSeek
+ * (`AI_PHOTOS=gemini` garde les photos chez Gemini), chacun servant de secours
+ * à l'autre. `AI_ROUTAGE=deepseek` envoie tout à DeepSeek (Gemini en secours).
  * Sinon (valeur absente, inconnue ou clé manquante) → démonstration locale.
  *
  * Le client Gemini est gardé en mémoire : le recréer à chaque requête
@@ -41,11 +42,10 @@ export function resolveProvider(
     const texteDeepseek = (env.AI_PROVIDER_TEXTE ?? "").toLowerCase() === "deepseek";
     const gemini = apiKey ? geminiCache(apiKey, env) : null;
     if (texteDeepseek && deepseekKey) {
-      return new RoutedProvider(
-        new DeepseekProvider(deepseekKey, env),
-        gemini,
-        (env.AI_PHOTOS ?? "").toLowerCase() === "gemini",
-      );
+      return new RoutedProvider(new DeepseekProvider(deepseekKey, env), gemini, {
+        photosGemini: (env.AI_PHOTOS ?? "").toLowerCase() === "gemini",
+        repartition: (env.AI_ROUTAGE ?? "").toLowerCase() !== "deepseek",
+      });
     }
     if (gemini) return gemini;
     avertirCleAbsente();

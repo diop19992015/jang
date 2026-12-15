@@ -1,5 +1,5 @@
 import type { AiMode } from "@/lib/types";
-import type { AiQuality, AiThinkingLevel } from "@/lib/ai/provider";
+import type { AiComplexite, AiQuality, AiThinkingLevel } from "@/lib/ai/provider";
 
 /**
  * Choix du modèle, du niveau de réflexion et du budget de sortie.
@@ -20,15 +20,56 @@ export interface ProfileInput {
   messageLength: number;
   hasImages: boolean;
   hintOnly?: boolean;
+  /** Texte de l'élève : sert à repérer une question qui demande du raisonnement. */
+  message?: string;
 }
 
 export interface AiProfile {
   quality: AiQuality;
   thinkingLevel: AiThinkingLevel;
   maxOutputTokens: number;
+  /** `simple` → Gemini d'abord ; `complexe` → DeepSeek d'abord. */
+  complexite: AiComplexite;
+}
+
+/**
+ * Consignes qui demandent un raisonnement rédigé (et non une définition) :
+ * « démontre », « résous », « justifie », « calcule »… Le simple nom d'une
+ * notion (« c'est quoi une dérivée ? ») ne suffit pas.
+ */
+const RAISONNEMENT =
+  /\b(d[ée]montr|prouv|r[ée]sou[dst]|justifi|calcul|factoris|d[ée]velopp|simplifi|[ée]tudi|dissertation|commentaire compos|r[ée]dig)/i;
+
+/** Une expression mathématique : signe égal, puissance, racine, ou opération entre nombres. */
+const FORMULE = /[=^√∫∑≤≥]|\d\s*[+\-*/×÷]\s*\d/;
+
+/** Longueur au-delà de laquelle une question est traitée comme un énoncé. */
+export const QUESTION_LONGUE = 320;
+
+export function questionComplexe(message: string): boolean {
+  return message.length > QUESTION_LONGUE || RAISONNEMENT.test(message) || FORMULE.test(message);
+}
+
+/**
+ * Répartition entre les modèles, pour ménager le crédit DeepSeek :
+ * - complexe (DeepSeek) : photos, corrections complètes, énoncés longs,
+ *   consignes de raisonnement ou formules ;
+ * - simple (Gemini) : questions courtes, quiz, explication de chapitre
+ *   (l'extrait de cours est déjà fourni), simple indice.
+ */
+export function complexiteDe(input: ProfileInput): AiComplexite {
+  if (input.hasImages) return "complexe";
+  if (input.mode === "correction") return input.hintOnly ? "simple" : "complexe";
+  if (input.mode === "expliquer" || input.mode === "interroger") return "simple";
+  const message = input.message ?? "";
+  return input.messageLength > QUESTION_LONGUE || questionComplexe(message) ? "complexe" : "simple";
 }
 
 export function selectProfile(input: ProfileInput): AiProfile {
+  return { ...reglages(input), complexite: complexiteDe(input) };
+}
+
+function reglages(input: ProfileInput): Omit<AiProfile, "complexite"> {
   if (input.hasImages) {
     return {
       quality: "full",
@@ -65,7 +106,7 @@ export function selectProfile(input: ProfileInput): AiProfile {
     return { quality: "lite", thinkingLevel: "low", maxOutputTokens: 3_000 };
   }
 
-  if (input.messageLength > 320) {
+  if (input.messageLength > QUESTION_LONGUE) {
     return { quality: "lite", thinkingLevel: "medium", maxOutputTokens: 6_000 };
   }
 
