@@ -44,7 +44,7 @@ interface AiContextValue {
   errorCode: string | null;
   /** Diagnostic serveur : Gemini demandé mais clé absente. */
   note: string | null;
-  /** Messages restants aujourd'hui ; `null` : illimité (Premium). */
+  /** Messages restants aujourd'hui ; `null` : aucun plafond. */
   remaining: number | null;
   /** Identifiant du fournisseur qui répond (`mock` en démonstration). */
   provider: string;
@@ -292,7 +292,7 @@ export function AiProvider({ children }: { children: ReactNode }) {
             hintOnly: options?.hintOnly ?? false,
             history: previous
               .filter((message) => message.content.trim().length > 0)
-              .slice(-20)
+              .slice(-10)
               .map((message) => ({ role: message.role, content: message.content })),
             contexte: {
               niveau: context.niveau,

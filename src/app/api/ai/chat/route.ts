@@ -197,10 +197,11 @@ export async function POST(request: Request) {
       body.message || "Corrige l'exercice en photo."
     }`;
 
-    // 5. Historique : les 10 derniers échanges (20 messages) + le message courant.
+    // 5. Historique : les 5 derniers échanges (10 messages) + le message courant.
+    //    Chaque message renvoie tout l'historique : le limiter borne le coût en tokens.
     const history = body.history
       .filter((message) => message.content.trim().length > 0)
-      .slice(-20)
+      .slice(-10)
       .map((message) => ({ role: message.role, content: message.content }));
 
     const messages = [...history, { role: "user" as const, content: userContent }];

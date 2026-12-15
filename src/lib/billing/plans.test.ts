@@ -31,9 +31,11 @@ test("limites IA par plan, surchargeables ; Premium illimité", () => {
     jour: 8,
     mois: 60,
   });
-  // Les anciennes variables de plafond Premium n'ont plus d'effet.
-  assert.equal(limitesIa("premium", {}), null);
-  assert.equal(limitesIa("premium", { AI_PREMIUM_JOUR: "20", AI_DAILY_LIMIT: "12" }), null);
+  assert.deepEqual(limitesIa("premium", {}), { jour: 30, mois: 600 });
+  assert.deepEqual(limitesIa("premium", { AI_PREMIUM_JOUR: "20", AI_DAILY_LIMIT: "12" }), {
+    jour: 20,
+    mois: 600,
+  });
 });
 
 test("une photo coûte 3 messages", () => {

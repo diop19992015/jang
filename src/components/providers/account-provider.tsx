@@ -42,13 +42,13 @@ export interface AccountState {
   identifiant: string | null;
   plan: PlanId;
   actifJusquAu: string | null;
-  /** Limites de l'assistant ; `null` : illimité (Premium). */
+  /** Limites de l'assistant ; `null` : aucun plafond. */
   limites: { jour: number; mois: number } | null;
   contenuComplet: boolean;
   paywall: boolean;
   paiement: "wave" | "simulation" | null;
   offres: Offre[];
-  /** Limites comparées : invité, compte gratuit (Premium : illimité). */
+  /** Limites comparées : invité, compte gratuit (Premium : plafond plus large). */
   comparatif: { chapitresInvite: number; iaInvite: number; iaGratuit: number };
 }
 

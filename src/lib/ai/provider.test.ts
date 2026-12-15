@@ -83,3 +83,51 @@ test("une valeur de fournisseur inconnue retombe sur la démonstration", () => {
   } as NodeJS.ProcessEnv);
   assert.equal(provider.id, "mock");
 });
+
+test("AI_PROVIDER_TEXTE=deepseek aiguille le texte vers DeepSeek", () => {
+  const provider = resolveProvider("gemini", {
+    NODE_ENV: "test",
+    GEMINI_API_KEY: "g",
+    DEEPSEEK_API_KEY: "d",
+    AI_PROVIDER_TEXTE: "deepseek",
+  } as NodeJS.ProcessEnv);
+  assert.equal(provider.id, "deepseek");
+});
+
+test("sans clé DeepSeek, on reste sur Gemini", () => {
+  const provider = resolveProvider("gemini", {
+    NODE_ENV: "test",
+    GEMINI_API_KEY: "g",
+    AI_PROVIDER_TEXTE: "deepseek",
+  } as NodeJS.ProcessEnv);
+  assert.equal(provider.id, "gemini");
+});
+
+test("le routeur aiguille les photos et se replie si DeepSeek tombe", async () => {
+  const { RoutedProvider } = await import("@/lib/ai/routed-provider");
+  const { AiError } = await import("@/lib/ai/errors");
+  const faux = (id: "gemini" | "deepseek", sortie: string | Error) => ({
+    id,
+    async *stream() {
+      if (sortie instanceof Error) throw sortie;
+      yield sortie;
+    },
+  });
+  const panne = new AiError("overload", "x", { status: 503 });
+
+  const photo = new RoutedProvider(faux("deepseek", "texte"), faux("gemini", "photo"), true);
+  const image = { mimeType: "image/png" as const, data: "AA" };
+  assert.equal(await collect(photo.stream(request({ images: [image] }))), "photo");
+  assert.equal(await collect(photo.stream(request())), "texte");
+
+  const repli = new RoutedProvider(faux("deepseek", panne), faux("gemini", "secours"));
+  assert.equal(await collect(repli.stream(request())), "secours");
+
+  const defaut = new RoutedProvider(faux("deepseek", "texte"), faux("gemini", "photo"));
+  assert.equal(await collect(defaut.stream(request({ images: [image] }))), "texte");
+  const photoPanne = new RoutedProvider(faux("deepseek", panne), faux("gemini", "photo"));
+  assert.equal(await collect(photoPanne.stream(request({ images: [image] }))), "photo");
+
+  const sans = new RoutedProvider(faux("deepseek", panne), null);
+  await assert.rejects(collect(sans.stream(request())));
+});

@@ -7,7 +7,7 @@
  * implémentation et à la déclarer dans `src/lib/ai/index.ts`.
  */
 
-export type AiProviderId = "gemini" | "mock";
+export type AiProviderId = "gemini" | "deepseek" | "mock";
 
 export type AiQuality = "lite" | "full";
 

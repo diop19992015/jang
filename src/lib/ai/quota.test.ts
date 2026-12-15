@@ -21,7 +21,7 @@ test("compte connecté : compteurs jour + mois rattachés au compte", () => {
   );
 });
 
-test("Premium : aucun compteur, l'assistant est illimité", () => {
+test("Premium : compteurs jour et mois avec plafond d'usage raisonnable", () => {
   const entries = quotaEntries({
     droits: droitsPour("premium", {}),
     userId: "u1",
@@ -29,7 +29,13 @@ test("Premium : aucun compteur, l'assistant est illimité", () => {
     ipHash: null,
     now,
   });
-  assert.deepEqual(entries, []);
+  assert.deepEqual(
+    entries.map((e) => [e.cle, e.limite]),
+    [
+      ["u:u1:j:2026-12-09", 30],
+      ["u:u1:m:2026-12", 600],
+    ],
+  );
 });
 
 test("essai : appareil + IP, pour ne pas contourner en effaçant le cookie", () => {

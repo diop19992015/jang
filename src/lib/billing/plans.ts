@@ -69,13 +69,17 @@ export function trouverOffre(id: string, env: Env = process.env): Offre | null {
 }
 
 /**
- * Limites de l'assistant par offre. Premium est illimité : seule reste la
- * règle d'une réponse à la fois par élève (voir `InFlightGuard`).
+ * Limites de l'assistant par offre. Premium a un plafond d'usage raisonnable
+ * (30 messages par jour, 600 par mois par défaut) qui protège le quota de
+ * tokens partagé ; `AI_PREMIUM_JOUR` / `AI_PREMIUM_MOIS` l'ajustent.
  */
 export function limitesIa(plan: PlanId, env: Env = process.env): LimitesIa | null {
   switch (plan) {
     case "premium":
-      return null;
+      return {
+        jour: entier(env.AI_PREMIUM_JOUR, 30),
+        mois: entier(env.AI_PREMIUM_MOIS, 600),
+      };
     case "gratuit":
       return {
         jour: entier(env.AI_GRATUIT_JOUR, 5),

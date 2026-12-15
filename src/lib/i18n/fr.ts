@@ -219,7 +219,7 @@ export const fr = {
     tarifPremiumInclus: [
       "Tous les cours complets",
       "Tous les corrigés et les annales",
-      "Questions illimitées à l'assistant",
+      "Assistant IA beaucoup plus généreux",
       "Tes notes sur tous tes appareils",
     ],
     tarifPremiumCta: "Voir Premium",
@@ -262,7 +262,7 @@ export const fr = {
     inviteSauvegarde: "Progression sauvegardée sur tous tes appareils",
     invitePremium: "Premium",
     inviteCent: "100 % du contenu : cours complets et corrigés détaillés",
-    inviteIllimite: "Assistant illimité",
+    inviteIllimite: "Assistant IA beaucoup plus généreux",
     inviteCreer: "Créer mon compte gratuit",
     inviteContinuer: "Continuer en invité",
     deja: "Tu as déjà un parcours :",
@@ -674,11 +674,11 @@ export const fr = {
     payerSimulation: "Payer (simulation de développement)",
     jours: "jours",
     limites: "Assistant IA : {jour} messages par jour, {mois} par mois. Une photo compte pour 3.",
-    limitesIllimite: "Assistant IA : messages illimités, photos comprises.",
+    limitesIllimite: "Assistant IA : usage généreux, photos comprises.",
     inclus: [
       "Tous les cours complets, du programme 3ème à la Terminale",
       "Tous les corrigés détaillés et les annales BFEM / BAC",
-      "Questions illimitées à l'assistant, correction de tes exercices en photo",
+      "Assistant IA généreux, correction de tes exercices en photo",
       "Progression et notes sauvegardées sur tous tes appareils",
     ],
     renouvellement:
