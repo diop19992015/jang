@@ -18,7 +18,7 @@ import { anonymize, readEleveSession, SESSION_SECRET_ENV } from "@/lib/ai/sessio
 import { selectProfile } from "@/lib/ai/settings";
 import { openStream, type StreamStart } from "@/lib/ai/stream";
 import { SYSTEM_PROMPT } from "@/lib/ai/system-prompt";
-import { verrouChapitre } from "@/lib/content/access";
+import { chapitrePourDroits, verrouChapitre } from "@/lib/content/access";
 import { getChapitreById } from "@/lib/content/loader";
 import { isProduction, requireSecret } from "@/lib/env";
 import { clientIp, hashIp } from "@/lib/server/ip";
@@ -192,7 +192,9 @@ export async function POST(request: Request) {
     const demande = body.chapitreId ? getChapitreById(body.chapitreId) : null;
     // Chapitre d'un autre niveau ou d'une autre série : aucun extrait.
     const chapitre = demande && !verrouChapitre(demande, viewer.droits) ? demande : null;
-    const excerpt = chapitre ? extractCourseExcerpt(chapitre.resume || chapitre.cours) : "";
+    // L'extrait suit les droits : pas de corrigé d'annale pour un compte gratuit.
+    const visible = chapitre ? chapitrePourDroits(chapitre, viewer.droits) : null;
+    const excerpt = visible ? extractCourseExcerpt(visible.resume || visible.cours) : "";
 
     const niveau = (parcours?.niveau ?? chapitre?.niveau ?? body.contexte?.niveau ?? "terminale") as NiveauId;
     const serie = (parcours

@@ -20,6 +20,7 @@ import {
 } from "lucide-react";
 
 import { ContenuFerme } from "@/components/billing/contenu-ferme";
+import { PremiumLock } from "@/components/billing/premium-lock";
 import { ExerciseCard } from "@/components/chapter/exercise-card";
 import { QuizRunner } from "@/components/chapter/quiz-runner";
 import { DirectiveBlocks, estARetenir } from "@/components/markdown/directives";
@@ -233,7 +234,7 @@ export function ChapterView({
               <Sparkles size={13} aria-hidden="true" />
               {fr.chapitre.demanderIa}
             </button>
-            {chapitre.hasResume && (
+            {chapitre.hasResume && !chapitre.corrigeVerrouille && (
               <ButtonLink href={resumeHref(chapitre)} variant="ghost" size="sm">
                 <Printer size={13} aria-hidden="true" />
                 {fr.resumes.imprimerFiche}
@@ -397,14 +398,16 @@ export function ChapterView({
               aria-labelledby="onglet-resume"
               className="space-y-4"
             >
-              {chapitre.resume ? (
+              {chapitre.corrigeVerrouille ? (
+                <PremiumLock titre={fr.premium.annaleFiche} texte={fr.premium.annaleTexte} />
+              ) : chapitre.resume ? (
                 <GlassCard className="p-5 sm:p-6">
                   <DirectiveBlocks markdown={chapitre.resume} />
                 </GlassCard>
               ) : (
                 <p className="text-[0.84rem] text-ink-muted">{fr.commun.aucuneDonnee}</p>
               )}
-              <div className="flex flex-wrap gap-2 no-print">
+              <div className={cn("flex flex-wrap gap-2 no-print", chapitre.corrigeVerrouille && "hidden")}>
                 <ButtonLink href={resumeHref(chapitre)} variant="ghost" size="sm">
                   <Printer size={13} aria-hidden="true" />
                   {fr.resumes.imprimerFiche}
@@ -495,6 +498,9 @@ export function ChapterView({
                         <DirectiveBlocks markdown={section.markdown} />
                       </GlassCard>
                     ))
+                  )}
+                  {chapitre.corrigeVerrouille && (
+                    <PremiumLock titre={fr.premium.annale} texte={fr.premium.annaleTexte} />
                   )}
                 </div>
               )}

@@ -2,7 +2,12 @@ import assert from "node:assert/strict";
 import test from "node:test";
 
 import { droitsPour } from "@/lib/billing/plans";
-import { chapitrePourDroits, exercicePourDroits, verrouChapitre } from "@/lib/content/access";
+import {
+  chapitrePourDroits,
+  exercicePourDroits,
+  retirerCorriges,
+  verrouChapitre,
+} from "@/lib/content/access";
 import { getChapitres } from "@/lib/content/loader";
 
 const PAYANT = { PAYMENT_PROVIDER: "paydunya" };
@@ -98,5 +103,40 @@ test("niveau à choisir ou base injoignable : rien ne s'ouvre", () => {
   assert.equal(
     verrouChapitre(chapitre, droitsPour("gratuit", {}, true, "indisponible")),
     "indisponible",
+  );
+});
+
+test("annales : un compte gratuit reçoit tout le sujet, aucun corrigé", () => {
+  const annales = getChapitres().filter((c) => c.matiere === "annales");
+  assert.ok(annales.length > 70);
+  const gratuit = droitsPour("gratuit", PAYANT);
+  const premium = droitsPour("premium", PAYANT);
+  for (const annale of annales) {
+    const vu = chapitrePourDroits(annale, gratuit);
+    assert.equal(vu.corrigeVerrouille, true, annale.id);
+    assert.equal(vu.resume, "");
+    assert.doesNotMatch(vu.cours, /^#{1,6} .*corrigé(?![a-zà-ÿ])/im, annale.id);
+    // Le début du cours, avec le sujet, reste mot pour mot.
+    assert.ok(vu.cours.length > 700 && annale.cours.startsWith(vu.cours.slice(0, 700)), annale.id);
+    for (const exercice of vu.exercices) {
+      assert.equal(exercice.solution, "");
+      assert.ok(exercice.enonce);
+    }
+    for (const exercice of annale.exercices) {
+      assert.equal(exercicePourDroits(exercice, gratuit).solution, "");
+    }
+    assert.deepEqual(chapitrePourDroits(annale, premium), annale);
+  }
+});
+
+test("retirer les corrigés laisse les parties suivantes et « corriger l'erreur »", () => {
+  const cours = [
+    "# Sujet", "## Partie 1", "### F. Corriger l'erreur", "texte",
+    "### Exercice 1 — corrigé", "secret", "#### Détail", "secret",
+    "## Partie 2", "suite", "## Corrigé du BAC 2024", "### Exercice 2", "secret",
+  ].join("\n");
+  assert.equal(
+    retirerCorriges(cours),
+    ["# Sujet", "## Partie 1", "### F. Corriger l'erreur", "texte", "## Partie 2", "suite"].join("\n"),
   );
 });

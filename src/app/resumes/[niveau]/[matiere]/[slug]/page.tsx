@@ -8,7 +8,7 @@ import { DirectiveBlocks } from "@/components/markdown/directives";
 import { ResumeActions } from "@/components/resumes/resume-actions";
 import { Badge } from "@/components/ui/primitives";
 import { getViewer } from "@/lib/account/viewer";
-import { verrouChapitre } from "@/lib/content/access";
+import { chapitrePourDroits, verrouChapitre } from "@/lib/content/access";
 import { getChapitre, toMeta } from "@/lib/content/loader";
 import { fr } from "@/lib/i18n/fr";
 import { formatDate } from "@/lib/utils";
@@ -39,7 +39,8 @@ export default async function FicheResumePage({
   const chapitre = getChapitre(niveau, matiere, slug);
   if (!chapitre || !chapitre.hasResume) notFound();
   // Chapitre fermé : sa page explique pourquoi et quoi faire.
-  if (verrouChapitre(chapitre, (await getViewer()).droits)) {
+  const { droits } = await getViewer();
+  if (verrouChapitre(chapitre, droits) || chapitrePourDroits(chapitre, droits).corrigeVerrouille) {
     redirect(`/chapitre/${niveau}/${matiere}/${slug}`);
   }
 

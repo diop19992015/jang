@@ -108,7 +108,7 @@ valeurs de repli ne servent qu'en développement.
 
 | Offre | Accès | IA (jour / mois) |
 | --- | --- | --- |
-| Compte gratuit | cours, résumés, formules, quiz, énoncés et indices de son niveau et de sa série ; corrigé du premier exercice de chaque chapitre ; synchronisation entre appareils | 5 / 60 |
+| Compte gratuit | cours, résumés, formules, quiz, énoncés et indices de son niveau et de sa série ; corrigé du premier exercice de chaque chapitre, sauf dans les annales (sujet seul) ; synchronisation entre appareils | 5 / 60 |
 | Premium 30 j (1 500 FCFA) ou 90 j (4 000 FCFA) | tous les corrigés, annales comprises | 30 / 600 |
 
 Principe : **apprendre gratuitement, s'entraîner avec Premium**. Il n'y a pas de

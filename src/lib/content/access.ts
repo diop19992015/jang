@@ -11,7 +11,9 @@ import type { Chapitre, ChapterMeta, Exercice, Verrou } from "@/lib/types";
  * - Sans compte : rien ne s'ouvre (si l'on peut créer un compte).
  * - Avec un compte : seulement le niveau et la série choisis à son ouverture.
  * - Compte gratuit : cours, résumé, formules, quiz, énoncés et indices de tous
- *   ces chapitres, avec le corrigé du premier exercice de chacun.
+ *   ces chapitres, avec le corrigé du premier exercice de chacun. Dans les
+ *   annales : le sujet, les indices, les méthodes et le quiz, mais ni corrigé
+ *   ni fiche de révision (elle donne les réponses).
  * - Premium (ou paywall inactif) : tous les corrigés de ces chapitres.
  */
 
@@ -41,6 +43,29 @@ function exercicePour(
   return { ...exercice, solution: "", solutionVerrouillee: true };
 }
 
+const ANNALES = "annales";
+
+/**
+ * Cours d'une annale sans ses corrigés : chaque partie dont le titre annonce
+ * un corrigé est retirée, jusqu'au titre suivant de même rang ou plus haut.
+ */
+export function retirerCorriges(markdown: string): string {
+  let rangRetire = 0;
+  return markdown
+    .split("\n")
+    .filter((ligne) => {
+      const titre = /^(#{1,6})\s+(.*)$/.exec(ligne);
+      if (titre) {
+        const rang = titre[1].length;
+        if (rangRetire && rang <= rangRetire) rangRetire = 0;
+        if (!rangRetire && /corrigés?(?![a-zà-ÿ])|modèle de réponse/i.test(titre[2])) rangRetire = rang;
+      }
+      return !rangRetire;
+    })
+    .join("\n")
+    .trimEnd();
+}
+
 /** Exercice chargé seul (/api/exercices) : la règle est celle de son chapitre. */
 export function exercicePourDroits(exercice: Exercice, droits: Droits): Exercice {
   const chapitre = getChapitreById(exercice.chapitreId);
@@ -48,16 +73,25 @@ export function exercicePourDroits(exercice: Exercice, droits: Droits): Exercice
     exercice,
     droits,
     verrouChapitre(chapitre ?? exercice, droits),
-    chapitre?.exercices[0]?.id === exercice.id,
+    chapitre?.matiere !== ANNALES && chapitre?.exercices[0]?.id === exercice.id,
   );
 }
 
 export function chapitrePourDroits(chapitre: Chapitre, droits: Droits): Chapitre {
   const verrou = verrouChapitre(chapitre, droits);
   const exercices = chapitre.exercices.map((exercice, index) =>
-    exercicePour(exercice, droits, verrou, index === 0),
+    exercicePour(exercice, droits, verrou, index === 0 && chapitre.matiere !== ANNALES),
   );
-  if (!verrou) return { ...chapitre, exercices };
+  if (!verrou) {
+    if (droits.contenuComplet || chapitre.matiere !== ANNALES) return { ...chapitre, exercices };
+    return {
+      ...chapitre,
+      exercices,
+      resume: "",
+      cours: retirerCorriges(chapitre.cours),
+      corrigeVerrouille: true,
+    };
+  }
   return {
     ...chapitre,
     resume: "",

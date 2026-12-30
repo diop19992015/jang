@@ -17,6 +17,7 @@ import {
 } from "lucide-react";
 import { useMemo } from "react";
 
+import { RappelPremium } from "@/components/billing/rappel-premium";
 import { EleveFete, Etoile, FilleOrdinateur, GarconLivre } from "@/components/dashboard/etudiants";
 import { SerieAPreciser, SerieBac } from "@/components/dashboard/serie-bac";
 import { Counter } from "@/components/effects/reveal";
@@ -111,6 +112,7 @@ export function DashboardView() {
         </Link>
       </section>
 
+      <RappelPremium />
       {profile && <SerieAPreciser profile={profile} />}
 
       {/* Mosaïque du jour */}

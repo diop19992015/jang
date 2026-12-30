@@ -339,6 +339,8 @@ export interface Chapitre extends ChapterMeta {
   cours: string;
   /** Pourquoi le chapitre est fermé : tout le contenu est vide. */
   chapitreVerrouille?: Verrou;
+  /** Annale : corrigé et fiche de révision retirés (réservés à Premium). */
+  corrigeVerrouille?: boolean;
   formules: string;
   exercices: Exercice[];
   quiz: QuizQuestion[];

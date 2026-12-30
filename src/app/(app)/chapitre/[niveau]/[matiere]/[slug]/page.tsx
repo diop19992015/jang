@@ -42,7 +42,9 @@ export default async function ChapitrePage({
   const chapitre = chapitrePourDroits(complet, viewer.droits);
 
   const onglets = ["resume", "cours", "formules", "exercices", "quiz"] as const;
-  const initialTab = onglets.find((item) => item === onglet) ?? "resume";
+  const initialTab = onglets.find((item) => item === onglet) ??
+    // Annale sans corrigé : la fiche est fermée, on ouvre sur le sujet.
+    (chapitre.corrigeVerrouille ? "cours" : "resume");
 
   // Précédent et suivant restent dans la série de l'élève.
   const { programme } = viewer.droits;

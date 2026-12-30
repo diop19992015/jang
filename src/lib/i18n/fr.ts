@@ -637,7 +637,18 @@ export const fr = {
   premium: {
     corrige: "Corrigé réservé aux abonnés Premium",
     corrigeTexte:
-      "Essaie d'abord avec les indices ou demande un coup de pouce à l'assistant. Tous les corrigés sont inclus dans Premium ; celui du premier exercice de chaque chapitre est gratuit.",
+      "Essaie d'abord avec les indices ou demande un coup de pouce à l'assistant. Tous les corrigés sont inclus dans Premium. Dans chaque cours, celui du premier exercice est gratuit.",
+    annale: "Corrigé de l'épreuve réservé aux abonnés Premium",
+    annaleFiche: "Fiche de révision réservée aux abonnés Premium",
+    annaleTexte:
+      "Le sujet complet est gratuit : fais-le d'abord dans le temps imparti. Le corrigé détaillé et la fiche de révision sont inclus dans Premium.",
+    rappel: {
+      bientot: "Ton Premium se termine dans {jours} jours",
+      dernierJour: "Ton Premium se termine dans moins de 24 heures",
+      termine: "Ton Premium est terminé",
+      texte: "Prolonge-le pour garder tous les corrigés. Tes notes et ta progression restent, quoi que tu choisisses.",
+      cta: "Prolonger",
+    },
     cta: "Voir les offres",
   },
   /** Contenu fermé : raison, puis où aller. */

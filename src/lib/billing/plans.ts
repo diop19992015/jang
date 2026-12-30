@@ -7,7 +7,7 @@ import type { Env } from "@/lib/env";
  * Politique : apprendre gratuitement, s'entraîner avec Premium.
  * - `gratuit` : compte créé, sans pass en cours : tout le programme (cours,
  *               résumés, formules, quiz, énoncés, indices) et le corrigé du
- *               premier exercice de chaque chapitre ;
+ *               premier exercice de chaque chapitre (aucun dans les annales) ;
  * - `premium` : tous les corrigés, assistant beaucoup plus généreux. Pass de 30 ou 90 jours payé (prépayé, renouvelé à la main :
  *               le mobile money ne permet pas le prélèvement automatique).
  *
