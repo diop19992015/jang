@@ -257,7 +257,7 @@ export function DashboardView() {
                 {global}%
               </p>
               <p className="mt-1 text-[0.68rem] font-bold uppercase tracking-[0.02em] opacity-70 sm:tracking-[0.08em]">
-                {maitrises} {fr.tableau.chapitresMaitrises}
+                {maitrises} {maitrises > 1 ? fr.tableau.chapitresMaitrises : fr.tableau.chapitreMaitrise}
               </p>
             </div>
 

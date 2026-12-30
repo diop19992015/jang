@@ -303,6 +303,7 @@ export const fr = {
     notesRecentes: "Notes récentes",
     aucuneNote: "Aucune note pour l'instant. Ouvre le bloc-notes pour en créer une.",
     astuceNote: "Une idée ? Note-la avant qu'elle ne file.",
+    chapitreMaitrise: "chapitre maîtrisé",
     chapitresMaitrises: "chapitres maîtrisés",
     chapitresTotal: "{n} chapitres au programme",
     voirTout: "Voir tout mon parcours",
