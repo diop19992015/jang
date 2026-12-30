@@ -15,6 +15,7 @@ import {
   Zap,
 } from "lucide-react";
 
+import { LiensLegaux } from "@/components/legal/liens-legaux";
 import { useInstall } from "@/components/providers/install-provider";
 import { useProfile } from "@/components/providers/profile-provider";
 import { useSettings } from "@/components/providers/settings-provider";
@@ -265,6 +266,8 @@ export function SettingsView() {
                 {fr.reglages.aProposTexte}
               </p>
             </div>
+
+            <LiensLegaux className="border-t border-line pt-2 text-[0.72rem] text-ink-muted" />
 
             <div className="flex flex-wrap items-center justify-between gap-2 border-t border-line pt-3 text-[0.7rem] text-ink-muted">
               <span>

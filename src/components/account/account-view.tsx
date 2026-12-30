@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { Check, CloudCheck, CloudOff, Loader2, LogOut, Mail, RefreshCw, Sparkles } from "lucide-react";
@@ -160,6 +161,18 @@ export function Connexion({
           {erreur}
         </p>
       )}
+
+      <p className="mt-4 text-[0.72rem] leading-relaxed text-ink-muted">
+        {t.accord.avant}{" "}
+        <Link href="/legal/conditions" className="underline underline-offset-2 hover:text-ink">
+          {t.accord.conditions}
+        </Link>{" "}
+        {t.accord.et}{" "}
+        <Link href="/legal/confidentialite" className="underline underline-offset-2 hover:text-ink">
+          {t.accord.confidentialite}
+        </Link>
+        . {t.accord.mineur}
+      </p>
     </GlassCard>
   );
 }
@@ -382,6 +395,12 @@ export function AccountView({
               ))}
             </div>
             <p className="mt-3 text-[0.7rem] leading-relaxed text-ink-muted">{t.renouvellement}</p>
+            <p className="mt-1.5 text-[0.7rem] leading-relaxed text-ink-muted">
+              {t.accordParent}{" "}
+              <Link href="/legal/conditions" className="underline underline-offset-2 hover:text-ink">
+                {t.conditionsVente}
+              </Link>
+            </p>
           </>
         )}
       </GlassCard>

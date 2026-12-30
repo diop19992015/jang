@@ -71,6 +71,7 @@ test("secrets identiques refusés", () => {
 test("Gemini ou paiement sans Supabase : refus de démarrer", () => {
   const problems = productionConfigProblems({ ...prodOk, AI_PROVIDER: "gemini", GEMINI_API_KEY: "k" });
   assert.ok(problems.some((problem) => problem.includes("SUPABASE")));
+  assert.ok(problems.some((problem) => problem.includes("LEGAL_NOM")));
 });
 
 test("simulation de paiement interdite en production", () => {

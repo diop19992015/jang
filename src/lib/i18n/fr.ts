@@ -681,6 +681,16 @@ export const fr = {
     avecGoogle: "Continuer avec Google",
     avecApple: "Continuer avec Apple",
     ouEmail: "ou",
+    accord: {
+      avant: "En créant ton compte, tu acceptes les",
+      conditions: "conditions d'utilisation",
+      et: "et la page",
+      confidentialite: "confidentialité",
+      mineur: "Si tu es mineur, lis-les avec un parent.",
+    },
+    accordParent:
+      "Si tu es mineur, demande l'accord d'un parent avant de payer. Tu peux changer d'avis pendant 7 jours ouvrables.",
+    conditionsVente: "Lire les conditions de vente",
     connexionOk: "Tu es connecté.",
     connexionIndisponible: "La connexion est momentanément indisponible. Réessaie dans un instant.",
     connexionEchec: "Connexion impossible. Réessaie.",
@@ -724,7 +734,8 @@ export const fr = {
       titre: "Supprimer ton compte ?",
       texte:
         "Ton profil, ta progression et tes notes seront effacés pour toujours, sur ce téléphone et dans ton compte. Personne ne pourra les récupérer.",
-      premium: "Ton Premium en cours sera perdu, sans remboursement automatique.",
+      premium:
+        "Ton Premium en cours sera perdu, sans remboursement automatique. Si tu viens de payer, écris-nous avant.",
       ecrire: "Écris {mot} pour confirmer",
       confirmer: "Supprimer pour toujours",
       annuler: "Garder mon compte",

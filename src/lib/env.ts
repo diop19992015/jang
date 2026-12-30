@@ -10,6 +10,8 @@
  * `instrumentation.ts`, les routes et les tests.
  */
 
+import { VARIABLES_EDITEUR } from "@/lib/legal/editeur";
+
 /** Environnement lisible (process.env ou objet de test). */
 export type Env = Readonly<Record<string, string | undefined>>;
 
@@ -161,6 +163,13 @@ export function productionConfigProblems(env: Env = process.env): string[] {
       "SUPABASE_URL, SUPABASE_ANON_KEY et SUPABASE_SERVICE_ROLE_KEY sont obligatoires " +
         "dès que l'IA payante ou le paiement est activé (quota et abonnements en base).",
     );
+  }
+
+  // Dès qu'il y a des comptes, la loi impose de dire qui tient le site.
+  if (needsDatabase) {
+    for (const name of Object.values(VARIABLES_EDITEUR)) {
+      if (!read(name, env)) problems.push(`${name} manquant (affiché dans les pages légales).`);
+    }
   }
 
   const payment = read("PAYMENT_PROVIDER", env).toLowerCase();

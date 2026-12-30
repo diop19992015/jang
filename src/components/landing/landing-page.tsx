@@ -7,6 +7,7 @@ import { ArrowRight, Check, Settings, ShieldCheck } from "lucide-react";
 import { Logo } from "@/components/brand/logo";
 import { Reveal } from "@/components/effects/reveal";
 import { Etoile } from "@/components/dashboard/etudiants";
+import { LiensLegaux } from "@/components/legal/liens-legaux";
 import { useAccount } from "@/components/providers/account-provider";
 import { useUi } from "@/components/providers/ui-provider";
 import { BoutonInstaller } from "@/components/ui/bouton-installer";
@@ -206,6 +207,7 @@ export function LandingPage() {
       <footer className="border-t border-line">
         <div className="wrap flex flex-col gap-6 py-10 sm:flex-row sm:items-start sm:justify-between">
           <Logo />
+          <LiensLegaux className="text-[0.8rem] text-ink-muted" />
         </div>
         <div className="wrap flex flex-col gap-2 border-t border-line py-5 text-[0.78rem] text-ink-muted sm:flex-row sm:items-center sm:justify-between">
           <span>

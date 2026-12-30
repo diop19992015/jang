@@ -559,8 +559,10 @@ Le profil est **local au navigateur** : aucune inscription n'est demandée. Un
 - Progression, notes et profil sont gardés dans le `localStorage` de l'appareil
   et copiés dans la base pour la synchronisation.
 - Données de compte : une adresse e-mail (ou un numéro), rien d'autre. Beaucoup
-  d'élèves sont mineurs : ne pas collecter davantage, et publier une politique
-  de confidentialité avant l'ouverture.
+  d'élèves sont mineurs : ne pas collecter davantage.
+- Pages légales `/legal/mentions`, `/legal/confidentialite` et `/legal/conditions`
+  (textes dans `src/lib/legal/textes.ts`, à mettre à jour avec toute nouvelle
+  donnée). Nom, adresse et contacts viennent des variables `LEGAL_*`.
 - L'adresse IP n'est jamais stockée en clair : seule une empreinte HMAC sert de
   clé de quota journalier, là où les comptes sont fermés.
 - Les appels à l'IA envoient uniquement la question, les images d'exercice, le
@@ -609,5 +611,5 @@ structure des quiz (une bonne réponse, explication), sections « Énoncé » et
 ## Licence
 
 Projet privé. Avant toute vente : relecture humaine des contenus (exactitude),
-vérification de l'origine des corrigés d'annales, mentions légales, CGV et
-politique de confidentialité (voir `docs/analyse-saas.md`).
+vérification de l'origine des corrigés d'annales, déclaration à la CDP et
+relecture des pages légales par un juriste (voir `docs/analyse-saas.md`).
