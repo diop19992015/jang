@@ -2,6 +2,12 @@ import { coutMessage, limiteIpEssai, type Droits } from "@/lib/billing/plans";
 import { dayKey } from "@/lib/ai/limiter";
 import type { QuotaEntry } from "@/lib/server/store";
 
+/** Compteurs d'un compte : messages du jour et du mois en cours. */
+export function clesCompte(userId: string, now: Date): { jour: string; mois: string } {
+  const jour = dayKey(now);
+  return { jour: `u:${userId}:j:${jour}`, mois: `u:${userId}:m:${jour.slice(0, 7)}` };
+}
+
 /**
  * Construit les compteurs de quota à consommer pour un message (aucun pour
  * une offre illimitée).
@@ -27,9 +33,10 @@ export function quotaEntries(input: {
   if (!ia) return [];
 
   if (input.userId) {
+    const cles = clesCompte(input.userId, now);
     return [
-      { cle: `u:${input.userId}:j:${jour}`, limite: ia.jour, expireLe: finJour },
-      { cle: `u:${input.userId}:m:${mois}`, limite: ia.mois, expireLe: finMois },
+      { cle: cles.jour, limite: ia.jour, expireLe: finJour },
+      { cle: cles.mois, limite: ia.mois, expireLe: finMois },
     ];
   }
 

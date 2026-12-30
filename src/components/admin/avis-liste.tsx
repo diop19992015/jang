@@ -5,7 +5,7 @@ import { useState, useTransition, type FormEvent } from "react";
 import { Loader2, Send } from "lucide-react";
 
 import { repondreAvisAction } from "@/app/admin/actions";
-import { IdentiteEleve, nomClasse, nomEleve } from "@/components/admin/identite-eleve";
+import { IdentiteEleve, contactEleve, nomClasse, nomEleve } from "@/components/admin/identite-eleve";
 import { Button } from "@/components/ui/button";
 import type { Eleve } from "@/lib/admin/eleves";
 import { AVIS_MAX, type Avis } from "@/lib/avis/types";
@@ -18,8 +18,16 @@ const DATE = new Intl.DateTimeFormat("fr-FR", {
   timeZone: "Africa/Dakar",
 });
 
-/** Un avis, l'identité de son auteur et la réponse. */
-export function AvisAdmin({ avis, eleve }: { avis: Avis; eleve: Eleve | null }) {
+/** Un avis, l'identité de son auteur et la réponse. `dansFiche` : l'auteur est déjà à l'écran. */
+export function AvisAdmin({
+  avis,
+  eleve = null,
+  dansFiche = false,
+}: {
+  avis: Avis;
+  eleve?: Eleve | null;
+  dansFiche?: boolean;
+}) {
   const [reponse, setReponse] = useState(avis.reponse);
   const [texte, setTexte] = useState(avis.reponse ?? "");
   const [edition, setEdition] = useState(!avis.reponse);
@@ -39,9 +47,13 @@ export function AvisAdmin({ avis, eleve }: { avis: Avis; eleve: Eleve | null }) 
   };
 
   return (
-    <article className="glass rounded-2xl p-4 sm:p-5">
+    <article className={dansFiche ? "border-t border-line pt-3" : "glass rounded-2xl p-4 sm:p-5"}>
       <header className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
-        <h2 className="text-[0.92rem] font-semibold text-ink">{eleve ? nomEleve(eleve) : t.eleveInconnu}</h2>
+        {dansFiche ? (
+          <p className="text-[0.72rem] font-semibold text-ink-soft">{fr.avis.types[avis.type]}</p>
+        ) : (
+          <h2 className="text-[0.92rem] font-semibold text-ink">{eleve ? nomEleve(eleve) : t.eleveInconnu}</h2>
+        )}
         <time dateTime={avis.creeLe} className="text-[0.72rem] text-ink-muted">
           {DATE.format(new Date(avis.creeLe))}
         </time>
@@ -49,17 +61,26 @@ export function AvisAdmin({ avis, eleve }: { avis: Avis; eleve: Eleve | null }) 
       {eleve && (
         <>
           <p className="mt-0.5 break-all text-[0.76rem] text-ink-muted">
-            <span className="font-mono tracking-wider text-ink">{eleve.numero}</span> · {eleve.email}
+            <span className="font-mono tracking-wider text-ink">{eleve.numero}</span> · {contactEleve(eleve)}
             {eleve.parcours ? ` · ${nomClasse(eleve.parcours)}` : ""}
           </p>
           <details className="mt-1.5 text-[0.76rem]">
             <summary className="cursor-pointer text-[var(--accent)]">{t.fiche}</summary>
             <IdentiteEleve eleve={eleve} />
+            <Link
+              href={`/admin/eleves/${eleve.id}`}
+              prefetch={false}
+              className="mt-2 inline-block py-1 text-[var(--accent)] underline underline-offset-2"
+            >
+              {t.ficheComplete}
+            </Link>
           </details>
         </>
       )}
 
-      <p className="mt-3 text-[0.72rem] font-semibold text-ink-soft">{fr.avis.types[avis.type]}</p>
+      {!dansFiche && (
+        <p className="mt-3 text-[0.72rem] font-semibold text-ink-soft">{fr.avis.types[avis.type]}</p>
+      )}
       <p className="mt-1 whitespace-pre-wrap break-words text-[0.9rem] leading-relaxed text-ink">{avis.message}</p>
       {avis.page && (
         <p className="mt-1.5 break-all text-[0.74rem] text-ink-muted">

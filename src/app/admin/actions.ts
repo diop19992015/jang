@@ -5,7 +5,8 @@ import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 
 import { closeAdminSession, openAdminSession, requireAdmin } from "@/lib/admin/auth";
-import { EleveError, changerClasse, chercherEleves, type Recherche } from "@/lib/admin/eleves";
+import { EleveError, changerClasse, listeEnMemoire, oublierListe } from "@/lib/admin/eleves";
+import { lireDemande, organiserEleves, type DemandeListe, type ListeEleves } from "@/lib/admin/groupes-eleves";
 import { verifierCreation } from "@/lib/admin/organisation";
 import { verifyCredentials } from "@/lib/admin/token";
 import { loginAttempts } from "@/lib/admin/attempts";
@@ -253,20 +254,23 @@ export async function deleteChapitreAction(
   }
 }
 
-/** Élèves trouvés par nom, adresse e-mail ou numéro d'élève. */
-export async function chercherElevesAction(
-  saisie: string,
-): Promise<ActionResult & Partial<Recherche>> {
+/**
+ * Liste des élèves après recherche, filtre ou « voir plus ». La recherche
+ * passe par une action, pas par l'adresse de la page : elle contient souvent
+ * un nom ou une adresse e-mail.
+ */
+export async function listerElevesAction(
+  demande: DemandeListe,
+  relire: boolean,
+): Promise<{ ok: true; liste: ListeEleves } | { ok: false; message: string }> {
   await requireAdmin();
   const config = supabaseConfig();
   if (!config) return { ok: false, message: fr.admin.eleves.fermes };
   try {
-    const recherche = await chercherEleves(String(saisie), config, getStore());
-    return recherche.eleves.length
-      ? { ok: true, message: "", ...recherche }
-      : { ok: false, message: fr.admin.eleves.introuvable };
-  } catch (error) {
-    return { ok: false, message: error instanceof EleveError ? error.message : fr.admin.eleves.erreur };
+    const eleves = await listeEnMemoire(config, relire === true);
+    return { ok: true, liste: organiserEleves(eleves, lireDemande(demande)) };
+  } catch {
+    return { ok: false, message: fr.admin.eleves.listeIndisponible };
   }
 }
 
@@ -294,6 +298,7 @@ export async function changerClasseAction(input: {
   if (!supabaseConfig()) return { ok: false, message: fr.admin.eleves.fermes };
   try {
     const apres = await changerClasse(input, getStore());
+    oublierListe();
     // Trace du changement, sans adresse ni prénom.
     console.info(
       JSON.stringify({ scope: "admin", etape: "changement-classe", eleve: input.id, avant: input.avant, apres }),

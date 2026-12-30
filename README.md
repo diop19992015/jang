@@ -127,9 +127,14 @@ Le niveau et la série se choisissent une seule fois, à l'ouverture du compte
 ceux qu'un appareil enverrait. Le serveur ferme tout chapitre d'un autre niveau
 ou d'une autre série, même en Premium et même par son adresse directe. En cas
 d'erreur ou de passage en classe supérieure, seul l'administrateur peut changer
-la classe d'un élève : page `/admin/eleves`, recherche par
-nom, adresse e-mail ou numéro d'élève (celui de sa page Compte, pour départager
-deux élèves du même nom).
+la classe d'un élève, depuis sa fiche.
+
+La page `/admin/eleves` liste tous les élèves par niveau puis par série, avec
+des filtres et une recherche par nom, adresse e-mail, téléphone ou numéro
+d'élève (celui de sa page Compte, pour départager deux élèves du même nom). La
+fiche `/admin/eleves/<identifiant>` réunit ce que l'application sait de
+l'élève ; toute rubrique ajoutée doit être annoncée dans la page de
+confidentialité (`src/lib/legal/textes.ts`).
 
 Un téléphone partagé ne mélange pas les élèves (`src/lib/sync/proprietaire.ts`) :
 quand un autre compte se connecte, les données locales du précédent sont mises

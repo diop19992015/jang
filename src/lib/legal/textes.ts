@@ -75,7 +75,7 @@ function confidentialite(): SectionLegale[] {
           "Des mesures techniques : nombre d'élèves connectés, durée des réponses de l'assistant et erreurs du site. Un code remplace ton identité.",
         ],
         "Ces données servent à te connecter, à retrouver ton travail sur un autre téléphone, à ouvrir Premium, à t'aider si tu nous écris et à réparer les pannes. Rien d'autre.",
-        "Seul le responsable de Kayjang peut voir la fiche d'un élève : nom, adresse e-mail, classe et Premium. Elle sert par exemple à corriger une erreur de classe.",
+        "Seul le responsable de Kayjang peut voir la fiche d'un élève : nom, adresse e-mail ou numéro, profil, classe, progression et résultats de quiz, Premium et paiements, nombre de messages envoyés à l'assistant, messages dans « Ton avis ». Elle sert à t'aider, par exemple à corriger une erreur de classe ou un paiement. Le texte de tes notes n'y est pas affiché.",
         "Quand tu écris dans « Ton avis », ton message n'est pas anonyme : le responsable de Kayjang le lit avec ta fiche, pour te répondre. Les autres élèves ne le voient pas.",
       ],
     },

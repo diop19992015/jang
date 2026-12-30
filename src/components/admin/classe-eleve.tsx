@@ -1,10 +1,11 @@
 "use client";
 
-import { useState, useTransition, type FormEvent } from "react";
-import { ArrowRight, Check, Loader2, Search } from "lucide-react";
+import { useRouter } from "next/navigation";
+import { useState, useTransition } from "react";
+import { ArrowRight, Check, Loader2 } from "lucide-react";
 
-import { changerClasseAction, chercherElevesAction } from "@/app/admin/actions";
-import { IdentiteEleve, nomClasse, nomEleve } from "@/components/admin/identite-eleve";
+import { changerClasseAction } from "@/app/admin/actions";
+import { contactEleve, nomClasse, nomEleve } from "@/components/admin/identite-eleve";
 import { Button } from "@/components/ui/button";
 import { Modal } from "@/components/ui/modal";
 import type { Parcours } from "@/lib/account/parcours";
@@ -22,49 +23,24 @@ import {
 
 const t = fr.admin.eleves;
 
-/** Recherche d'un élève, vérification de son identité, changement de sa classe. */
-export function ClasseEleve() {
-  const [saisie, setSaisie] = useState("");
-  const [trouves, setTrouves] = useState<{ eleves: Eleve[]; incomplete: boolean } | null>(null);
-  const [eleve, setEleve] = useState<Eleve | null>(null);
-  const [niveau, setNiveau] = useState<NiveauId | "">("");
-  const [serie, setSerie] = useState<SerieId | "">("");
+/** Changement de la classe d'un élève, après vérification de son identité. */
+export function ClasseEleve({ eleve, actuel }: { eleve: Eleve; actuel: Parcours }) {
+  const router = useRouter();
+  const [niveau, setNiveau] = useState<NiveauId>(actuel.niveau);
+  const [serie, setSerie] = useState<SerieId | "">(actuel.serie ?? "");
   const [confirmation, setConfirmation] = useState(false);
   const [retour, setRetour] = useState<{ ok: boolean; message: string } | null>(null);
   const [enCours, demarrer] = useTransition();
 
-  const choix: Parcours | null =
-    niveau === ""
+  const choix: Parcours | null = !niveauADesSeries(niveau)
+    ? { niveau, serie: null }
+    : serie === ""
       ? null
-      : !niveauADesSeries(niveau)
-        ? { niveau, serie: null }
-        : serie === ""
-          ? null
-          : { niveau, serie };
-  const actuel = eleve?.parcours ?? null;
-  const inchange =
-    choix !== null && actuel?.niveau === choix.niveau && actuel.serie === choix.serie;
-
-  const afficher = (trouve: Eleve | null) => {
-    setEleve(trouve);
-    setNiveau(trouve?.parcours?.niveau ?? "");
-    setSerie(trouve?.parcours?.serie ?? "");
-  };
-
-  const chercher = (event: FormEvent) => {
-    event.preventDefault();
-    setRetour(null);
-    demarrer(async () => {
-      const resultat = await chercherElevesAction(saisie).catch(() => null);
-      const eleves = resultat?.eleves ?? [];
-      setTrouves({ eleves, incomplete: Boolean(resultat?.incomplete) });
-      afficher(eleves.length === 1 ? eleves[0] : null);
-      if (!resultat?.ok) setRetour({ ok: false, message: resultat?.message ?? t.erreur });
-    });
-  };
+      : { niveau, serie };
+  const inchange = choix !== null && actuel.niveau === choix.niveau && actuel.serie === choix.serie;
 
   const changer = () => {
-    if (!eleve || !actuel || !choix) return;
+    if (!choix) return;
     demarrer(async () => {
       const resultat = await changerClasseAction({
         id: eleve.id,
@@ -74,177 +50,81 @@ export function ClasseEleve() {
       }).catch(() => null);
       setConfirmation(false);
       setRetour({ ok: Boolean(resultat?.ok), message: resultat?.message ?? t.erreur });
-      if (resultat?.ok) {
-        const change = { ...eleve, parcours: choix };
-        afficher(change);
-        setTrouves((avant) =>
-          avant && {
-            ...avant,
-            eleves: avant.eleves.map((item) => (item.id === change.id ? change : item)),
-          },
-        );
-      }
+      if (resultat?.ok) router.refresh();
     });
   };
 
   return (
-    <div className="space-y-4">
-      <form onSubmit={chercher} className="glass rounded-2xl p-4">
+    <div className="space-y-3">
+      <div className="grid gap-3 sm:grid-cols-2">
         <label className="block">
-          <span className="mb-1 block text-[0.74rem] text-ink-muted">{t.recherche}</span>
-          <input
-            type="search"
-            required
-            minLength={3}
-            autoComplete="off"
-            value={saisie}
-            onChange={(event) => setSaisie(event.target.value)}
+          <span className="mb-1 block text-[0.74rem] text-ink-muted">{t.niveau}</span>
+          <select
+            value={niveau}
+            onChange={(event) => setNiveau(event.target.value as NiveauId)}
             className="input"
-          />
+          >
+            {NIVEAUX.map((id) => (
+              <option key={id} value={id}>
+                {NIVEAU_LABELS[id]}
+              </option>
+            ))}
+          </select>
         </label>
-        <p className="mt-1.5 text-[0.72rem] leading-relaxed text-ink-muted">{t.rechercheAide}</p>
-        <Button type="submit" size="sm" className="mt-3" disabled={enCours}>
-          {enCours ? (
-            <Loader2 size={13} className="animate-spin" aria-hidden="true" />
-          ) : (
-            <Search size={13} aria-hidden="true" />
-          )}
-          {t.chercher}
-        </Button>
-      </form>
-
+        {niveauADesSeries(niveau) && (
+          <label className="block">
+            <span className="mb-1 block text-[0.74rem] text-ink-muted">{t.serie}</span>
+            <select
+              value={serie}
+              onChange={(event) => setSerie(event.target.value as SerieId)}
+              className="input"
+            >
+              <option value="" disabled>
+                {t.choisirSerie}
+              </option>
+              {FAMILLES_SERIES.map((famille) => (
+                <optgroup key={famille.libelle} label={famille.libelle}>
+                  {famille.series.map((id) => (
+                    <option key={id} value={id}>
+                      {SERIE_LABELS[id]}
+                    </option>
+                  ))}
+                </optgroup>
+              ))}
+            </select>
+          </label>
+        )}
+      </div>
+      <Button
+        size="sm"
+        disabled={enCours || !choix || inchange}
+        onClick={() => {
+          setRetour(null);
+          setConfirmation(true);
+        }}
+      >
+        {t.changer}
+      </Button>
       {retour && (
         <p
-          role="status"
+          role={retour.ok ? "status" : "alert"}
           className={`text-[0.82rem] ${retour.ok ? "text-[var(--ia-menthe-fort)]" : "text-[var(--ia-corail-fort)]"}`}
         >
           {retour.message}
         </p>
       )}
 
-      {trouves && trouves.eleves.length > 1 && (
-        <section className="glass rounded-2xl p-4">
-          <p className="text-[0.82rem] font-semibold text-ink">
-            {trouves.incomplete
-              ? t.incomplete
-              : t.plusieurs.replace("{n}", String(trouves.eleves.length))}
-          </p>
-          <ul className="mt-2 space-y-1.5">
-            {trouves.eleves.map((item) => (
-              <li key={item.id}>
-                <button
-                  type="button"
-                  aria-pressed={eleve?.id === item.id}
-                  onClick={() => {
-                    setRetour(null);
-                    afficher(item);
-                  }}
-                  className={`w-full rounded-xl border px-3 py-2 text-left ${
-                    eleve?.id === item.id
-                      ? "border-[var(--border-accent)] bg-[var(--accent-soft)]"
-                      : "border-line hover:border-line-strong"
-                  }`}
-                >
-                  <span className="flex flex-wrap items-baseline justify-between gap-x-3 text-[0.84rem] font-semibold text-ink">
-                    {nomEleve(item)}
-                    <span className="font-mono text-[0.76rem] tracking-wider">{item.numero}</span>
-                  </span>
-                  <span className="block break-all text-[0.74rem] text-ink-muted">
-                    {item.email}
-                    {item.parcours ? ` · ${nomClasse(item.parcours)}` : ""}
-                  </span>
-                </button>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
-
-      {eleve && (
-        <section className="glass space-y-4 rounded-2xl p-4" aria-label={eleve.email}>
-          <div>
-            <p className="break-all text-[0.92rem] font-semibold text-ink">
-              {nomEleve(eleve)}
-            </p>
-            <IdentiteEleve eleve={eleve} />
-            <p className="mt-2 text-[0.82rem] text-ink-soft">
-              {actuel ? (
-                <>
-                  {t.classeActuelle} <strong className="text-ink">{nomClasse(actuel)}</strong>
-                </>
-              ) : (
-                t.pasEncore
-              )}
-            </p>
-          </div>
-
-          {actuel && (
-            <>
-              <div className="grid gap-3 sm:grid-cols-2">
-                <label className="block">
-                  <span className="mb-1 block text-[0.74rem] text-ink-muted">{t.niveau}</span>
-                  <select
-                    value={niveau}
-                    onChange={(event) => setNiveau(event.target.value as NiveauId)}
-                    className="input"
-                  >
-                    {NIVEAUX.map((id) => (
-                      <option key={id} value={id}>
-                        {NIVEAU_LABELS[id]}
-                      </option>
-                    ))}
-                  </select>
-                </label>
-                {niveau !== "" && niveauADesSeries(niveau) && (
-                  <label className="block">
-                    <span className="mb-1 block text-[0.74rem] text-ink-muted">{t.serie}</span>
-                    <select
-                      value={serie}
-                      onChange={(event) => setSerie(event.target.value as SerieId)}
-                      className="input"
-                    >
-                      <option value="" disabled>
-                        {t.choisirSerie}
-                      </option>
-                      {FAMILLES_SERIES.map((famille) => (
-                        <optgroup key={famille.libelle} label={famille.libelle}>
-                          {famille.series.map((id) => (
-                            <option key={id} value={id}>
-                              {SERIE_LABELS[id]}
-                            </option>
-                          ))}
-                        </optgroup>
-                      ))}
-                    </select>
-                  </label>
-                )}
-              </div>
-              <Button
-                size="sm"
-                disabled={enCours || !choix || inchange}
-                onClick={() => {
-                  setRetour(null);
-                  setConfirmation(true);
-                }}
-              >
-                {t.changer}
-              </Button>
-            </>
-          )}
-        </section>
-      )}
-
       <Modal
-        open={confirmation && Boolean(eleve && actuel && choix)}
+        open={confirmation && choix !== null}
         onClose={() => !enCours && setConfirmation(false)}
         title={t.confirmerTitre}
         size="sm"
       >
-        {eleve && actuel && choix && (
+        {choix && (
           <>
             <p className="break-all text-[0.9rem] font-semibold text-ink">{nomEleve(eleve)}</p>
             <p className="break-all text-[0.78rem] text-ink-muted">
-              <span className="font-mono tracking-wider text-ink">{eleve.numero}</span> · {eleve.email}
+              <span className="font-mono tracking-wider text-ink">{eleve.numero}</span> · {contactEleve(eleve)}
             </p>
             <p className="mt-2 flex flex-wrap items-center gap-2 text-[0.95rem] font-semibold text-ink">
               {nomClasse(actuel)}
