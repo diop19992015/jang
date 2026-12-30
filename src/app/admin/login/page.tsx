@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 
+import { Marque } from "@/components/brand/logo";
 import { LoginForm } from "@/components/admin/login-form";
 import { getAdminSession } from "@/lib/admin/auth";
 import { adminLoginEnabled } from "@/lib/admin/token";
@@ -27,9 +28,7 @@ export default async function AdminLoginPage({
     <main className="mx-auto flex min-h-dvh w-full max-w-md flex-col justify-center px-5 py-12">
       <div className="glass rounded-3xl p-6 sm:p-8">
         <div className="flex items-center gap-3">
-          <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[var(--stylo)] font-display text-lg font-black text-[var(--stylo-contrast)]">
-            J
-          </span>
+          <Marque className="h-11 w-11" />
           <div>
             <p className="text-[0.62rem] uppercase tracking-[0.22em] text-ink-muted">
               {fr.app.name}

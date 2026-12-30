@@ -6,12 +6,12 @@ import { LienAccueil } from "@/components/account/sortie-accueil";
  * déjà le mot. Couleurs du thème : --stylo (carré), --stylo-contrast (dessin),
  * --marge (pompon).
  */
-function Marque() {
+export function Marque({ className }: { className?: string }) {
   return (
     <svg
       viewBox="0 0 512 512"
       aria-hidden="true"
-      className="h-9 w-9 transition-transform group-hover:-rotate-6"
+      className={className}
     >
       <rect width="512" height="512" rx="112" fill="var(--stylo)" />
       <g transform="translate(0 26)">
@@ -41,7 +41,7 @@ function Marque() {
 export function Logo({ compact = false }: { compact?: boolean }) {
   return (
     <LienAccueil className="group inline-flex items-center gap-2.5" ariaLabel="Kayjang — accueil">
-      <Marque />
+      <Marque className="h-9 w-9 transition-transform group-hover:-rotate-6" />
       {!compact && (
         <span className="flex flex-col leading-none">
           <span className="font-display text-[1.3rem] font-black tracking-tight text-[var(--logo-mot)]">

@@ -102,7 +102,7 @@ self.addEventListener("fetch", (event) => {
           const home = await caches.match("/");
           if (home) return home;
           return new Response(
-            `<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hors ligne</title><body style="font-family:system-ui;background:#06070e;color:#eef1f8;display:grid;place-items:center;min-height:100vh;margin:0;padding:24px;text-align:center"><div><p style="letter-spacing:.2em;font-size:.7rem;color:#a5b0c8">JÀNG</p><h1 style="font-size:1.4rem">Tu es hors ligne</h1><p style="color:#a5b0c8;max-width:32ch">Cette page n'a pas encore été mise en cache. Reconnecte-toi pour la consulter.</p></div></body></html>`,
+            `<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hors ligne</title><body style="font-family:system-ui;background:#06070e;color:#eef1f8;display:grid;place-items:center;min-height:100vh;margin:0;padding:24px;text-align:center"><div><p style="letter-spacing:.2em;font-size:.7rem;color:#a5b0c8">KAYJANG</p><h1 style="font-size:1.4rem">Tu es hors ligne</h1><p style="color:#a5b0c8;max-width:32ch">Cette page n'a pas encore été mise en cache. Reconnecte-toi pour la consulter.</p></div></body></html>`,
             { headers: { "Content-Type": "text/html; charset=utf-8" }, status: 503 },
           );
         }),

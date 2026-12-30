@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft, LogOut, ShieldCheck } from "lucide-react";
 
+import { Marque } from "@/components/brand/logo";
 import { logoutAction } from "@/app/admin/actions";
 import { Remonter } from "@/components/ui/remonter";
 import { getAdminSession } from "@/lib/admin/auth";
@@ -35,9 +36,7 @@ export default async function AdminLayout({
   return (
     <div className="mx-auto flex min-h-dvh w-full max-w-6xl flex-col px-4 py-5 sm:px-6">
       <header className="glass mb-5 flex flex-wrap items-center gap-3 rounded-2xl px-4 py-3">
-        <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[var(--stylo)] font-display text-sm font-black text-[var(--stylo-contrast)]">
-          J
-        </span>
+        <Marque className="h-9 w-9" />
         <div className="min-w-0">
           <p className="font-display text-[0.95rem] font-semibold text-ink">
             {fr.admin.title}
