@@ -7,9 +7,9 @@
       "runtimeArgs": [
         "-NoProfile",
         "-Command",
-        "$env:ACCOUNT_SESSION_SECRET='secret-local-factice-uniquement-pour-tester-0123'; $env:AI_PROVIDER='mock'; $env:PAYWALL='on'; npx next start -p 3101"
+        "$env:ACCOUNT_SESSION_SECRET='secret-local-factice-uniquement-pour-tester-0123'; $env:AI_PROVIDER='mock'; $env:PAYWALL='on'; node scripts/dev-mobile.mjs --prod"
       ],
-      "port": 3101
+      "port": 3000
     },
     {
       "name": "jang-prod-ia",
@@ -17,15 +17,17 @@
       "runtimeArgs": [
         "-NoProfile",
         "-Command",
-        "$env:PAYWALL='on'; npx next start -p 3101"
+        "$env:PAYWALL='on'; node scripts/dev-mobile.mjs --prod"
       ],
-      "port": 3101
+      "port": 3000
     },
     {
       "name": "jang-dev-ia",
-      "runtimeExecutable": "npx",
-      "runtimeArgs": ["next", "dev", "-p", "3101"],
-      "port": 3101
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "scripts/dev-mobile.mjs"
+      ],
+      "port": 3000
     }
   ]
 }

@@ -5,6 +5,7 @@
   "description": "Jàng — révisions BAC & BFEM pour les élèves du Sénégal",
   "scripts": {
     "dev": "next dev",
+    "dev:mobile": "node scripts/dev-mobile.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "eslint",

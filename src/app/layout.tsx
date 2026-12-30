@@ -93,6 +93,17 @@ const themeScript = `(function(){try{
   root.style.setProperty('--font-scale', String(${JSON.stringify(ECHELLE_TEXTE)}[s.tailleTexte] || 1));
 }catch(e){}})();`;
 
+/**
+ * Le navigateur n'envoie `beforeinstallprompt` qu'une fois par chargement, et
+ * souvent avant que React soit prêt : on le capte ici, dès le <head>, puis
+ * InstallProvider le relit (voir install-provider.tsx).
+ */
+const installScript = `(function(){
+  function signaler(){ window.dispatchEvent(new Event('jang:installation')); }
+  window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); window.__jangInstallation = e; signaler(); });
+  window.addEventListener('appinstalled', function(){ window.__jangInstallation = null; window.__jangInstallee = true; signaler(); });
+})();`;
+
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
   const { version } = getContentIndexPublie();
   return (
@@ -106,6 +117,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+        <script dangerouslySetInnerHTML={{ __html: installScript }} />
       </head>
       <body className="min-h-dvh antialiased">
         <AppProviders>

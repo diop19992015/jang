@@ -284,8 +284,20 @@ export function ChapterView({
                 key={option}
                 type="button"
                 onClick={() => {
+                  const avant = statut;
+                  // Un second appui sur « Maîtrisé » retire le marquage.
+                  if (option === "maitrise" && avant === "maitrise") {
+                    setStatut(chapitre.id, "en-cours");
+                    toast("Marquage « maîtrisé » retiré.", "info");
+                    return;
+                  }
                   setStatut(chapitre.id, option);
-                  if (option === "maitrise") toast(fr.chapitre.bravo, "success");
+                  if (option === "maitrise") {
+                    toast(fr.chapitre.bravo, "success", {
+                      label: fr.actions.annuler,
+                      onClick: () => setStatut(chapitre.id, avant),
+                    });
+                  }
                 }}
                 aria-pressed={statut === option}
                 className={cn(

@@ -255,7 +255,7 @@ export function AccountView({
 
   return (
     <div className="space-y-5">
-      <PageHeader title={t.title} />
+      <PageHeader title={t.title} description="Ton compte, ton parcours scolaire et tes données personnelles. L'apparence de l'application est dans Réglages." />
 
       {messagePaiement && (
         <p role="status" className="rounded-xl border border-[var(--border-accent)] bg-[var(--accent-soft)] px-4 py-3 text-[0.8rem] text-ink">

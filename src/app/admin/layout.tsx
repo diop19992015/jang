@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ArrowLeft, LogOut, ShieldCheck } from "lucide-react";
 
 import { logoutAction } from "@/app/admin/actions";
+import { Remonter } from "@/components/ui/remonter";
 import { getAdminSession } from "@/lib/admin/auth";
 import { fr } from "@/lib/i18n/fr";
 
@@ -80,6 +81,7 @@ export default async function AdminLayout({
       </header>
 
       <main className="flex-1 pb-10">{children}</main>
+      <Remonter />
     </div>
   );
 }

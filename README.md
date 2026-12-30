@@ -156,7 +156,7 @@ Configuration (tableau de bord Supabase, aucune variable à ajouter) :
    `.env.local` (Project Settings → API) et redémarrer `npm run dev`.
 1. **Authentication → URL Configuration → Redirect URLs** : ajouter
    `<APP_URL>/api/compte/oauth/retour` ; pour les essais,
-   `http://localhost:3101/api/compte/oauth/retour` et
+   `http://localhost:3000/api/compte/oauth/retour` et
    `https://*.trycloudflare.com/api/compte/oauth/retour` (le lien du tunnel
    change à chaque relance). En développement, l'adresse de retour suit celle
    de la requête, même si `APP_URL` est définie.

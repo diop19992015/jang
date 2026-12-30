@@ -20,6 +20,7 @@ import {
 } from "lucide-react";
 
 import { useContent } from "@/components/providers/content-provider";
+import { BoutonInstaller } from "@/components/ui/bouton-installer";
 import { useProfile } from "@/components/providers/profile-provider";
 import { useProgress } from "@/components/providers/progress-provider";
 import { useSettings } from "@/components/providers/settings-provider";
@@ -77,9 +78,9 @@ function ProfileCard() {
 
   return (
     <Link
-      href="/reglages"
+      href="/compte"
       className="glass glass-hover block rounded-2xl p-3"
-      aria-label="Voir mon profil et mes réglages"
+      aria-label="Voir mon profil"
     >
       <div className="flex items-center gap-2.5">
         <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[var(--ia-violet)] text-xs font-bold text-[var(--ia-violet-ink)]">
@@ -272,6 +273,8 @@ export function TopBar() {
             </span>
           )}
 
+          <BoutonInstaller />
+
           <button
             type="button"
             onClick={() => setPaletteOpen(true)}
@@ -293,19 +296,34 @@ export function TopBar() {
           </button>
 
           <Link
-            href="/reglages"
+            href="/compte"
             className="ml-1 flex min-h-11 min-w-11 items-center justify-center gap-2 rounded-full border border-line bg-[var(--surface)] p-1 text-[0.72rem] text-ink-soft transition-colors hover:border-line-strong sm:min-h-0 sm:min-w-0 sm:justify-start sm:py-1 sm:pl-1 sm:pr-3"
-            aria-label="Mon profil et mes réglages"
-            title="Profil et réglages"
+            aria-label="Mon profil et mon compte"
+            title="Mon profil"
           >
             <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[var(--accent-soft)] text-[0.78rem] font-semibold text-[var(--accent)] sm:h-6 sm:w-6 sm:text-[0.62rem]">
               {ready && profile ? (profile.prenom || "É").slice(0, 1).toUpperCase() : "·"}
             </span>
-            <span className="hidden max-w-[7rem] truncate sm:block">
-              {ready && profile
-                ? `${fr.niveaux[profile.niveau]}${profile.serie ? ` ${profile.serie}` : ""}`
-                : fr.commun.chargement}
+            <span className="hidden max-w-[8rem] flex-col leading-tight sm:flex">
+              <span className="truncate text-[0.7rem] font-medium text-ink">
+                {ready && profile ? profile.prenom || "Mon profil" : fr.commun.chargement}
+              </span>
+              <span className="truncate text-[0.6rem] text-ink-muted">
+                {ready && profile
+                  ? `${fr.niveaux[profile.niveau]}${profile.serie ? ` ${profile.serie}` : ""}`
+                  : ""}
+              </span>
             </span>
+          </Link>
+
+          <Link
+            href="/reglages"
+            className="flex min-h-11 min-w-11 items-center justify-center gap-1.5 rounded-full border border-line bg-[var(--surface)] px-2.5 py-1.5 text-[0.72rem] text-ink-soft transition-colors hover:border-line-strong hover:text-ink sm:min-h-0 sm:min-w-0"
+            aria-label="Réglages"
+            title="Réglages"
+          >
+            <Settings size={15} aria-hidden="true" />
+            <span className="hidden lg:inline">{fr.nav.reglages}</span>
           </Link>
 
           <button

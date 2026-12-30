@@ -9,6 +9,7 @@ import { Reveal } from "@/components/effects/reveal";
 import { Etoile } from "@/components/dashboard/etudiants";
 import { useAccount } from "@/components/providers/account-provider";
 import { useUi } from "@/components/providers/ui-provider";
+import { BoutonInstaller } from "@/components/ui/bouton-installer";
 import { GlassCard } from "@/components/ui/glass-card";
 import { ButtonLink } from "@/components/ui/button";
 import { SectionHeading } from "@/components/ui/primitives";
@@ -58,15 +59,18 @@ export function LandingPage() {
               de pouce (en-tête collant). Styles hors de `.btn` et couleur sur le
               span : les règles globales `.btn` et `a { color: inherit }`
               l'emporteraient sur les utilitaires. */}
-          <Link
-            href="/apparence"
-            className="ml-auto inline-flex rounded-full border border-[var(--border-accent)] bg-[var(--accent-soft)] px-4 py-2 transition-colors hover:border-[var(--accent)]"
-          >
-            <span className="inline-flex items-center gap-2 text-[0.9rem] font-semibold text-[var(--accent)]">
-              <Settings size={16} aria-hidden="true" />
-              {fr.nav.reglages}
-            </span>
-          </Link>
+          <div className="ml-auto flex items-center gap-2">
+            <BoutonInstaller toujours className="py-2 sm:px-4 sm:text-[0.84rem]" />
+            <Link
+              href="/apparence"
+              className="inline-flex rounded-full border border-[var(--border-accent)] bg-[var(--accent-soft)] px-4 py-2 transition-colors hover:border-[var(--accent)]"
+            >
+              <span className="inline-flex items-center gap-2 text-[0.9rem] font-semibold text-[var(--accent)]">
+                <Settings size={16} aria-hidden="true" />
+                {fr.nav.reglages}
+              </span>
+            </Link>
+          </div>
         </div>
       </header>
 

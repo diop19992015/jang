@@ -4,6 +4,7 @@ import { useEffect, type ReactNode } from "react";
 
 import { AccountProvider } from "@/components/providers/account-provider";
 import { AiProvider } from "@/components/providers/ai-provider";
+import { InstallProvider } from "@/components/providers/install-provider";
 import { NotesProvider } from "@/components/providers/notes-provider";
 import { ProfileProvider } from "@/components/providers/profile-provider";
 import { ProgressProvider } from "@/components/providers/progress-provider";
@@ -47,7 +48,7 @@ export function AppProviders({ children }: { children: ReactNode }) {
             <NotesProvider>
               <AccountProvider>
                 <AiProvider>
-                  {children}
+                  <InstallProvider>{children}</InstallProvider>
                   <Toaster />
                   <ServiceWorker />
                   <SmoothScroll />

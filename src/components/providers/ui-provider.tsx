@@ -23,6 +23,7 @@ export interface Toast {
   id: string;
   message: string;
   tone: "info" | "success" | "error";
+  action?: { label: string; onClick: () => void };
 }
 
 interface UiContextValue {
@@ -39,7 +40,7 @@ interface UiContextValue {
   introDone: boolean;
   setIntroDone: (done: boolean) => void;
   toasts: Toast[];
-  toast: (message: string, tone?: Toast["tone"]) => void;
+  toast: (message: string, tone?: Toast["tone"], action?: Toast["action"]) => void;
   dismissToast: (id: string) => void;
 }
 
@@ -128,12 +129,12 @@ export function UiProvider({ children }: { children: ReactNode }) {
     return () => window.removeEventListener("keydown", onKey);
   }, []);
 
-  const toast = useCallback((message: string, tone: Toast["tone"] = "info") => {
-    const item: Toast = { id: uid("toast"), message, tone };
+  const toast = useCallback((message: string, tone: Toast["tone"] = "info", action?: Toast["action"]) => {
+    const item: Toast = { id: uid("toast"), message, tone, action };
     setToasts((current) => [...current, item]);
     setTimeout(() => {
       setToasts((current) => current.filter((entry) => entry.id !== item.id));
-    }, 3800);
+    }, action ? 7000 : 3800);
   }, []);
 
   const dismissToast = useCallback((id: string) => {

@@ -44,3 +44,6 @@ next-env.d.ts
 
 # données locales (votes de l'assistant)
 /.data/
+
+# Lien Cloudflare du moment (scripts/dev-mobile.mjs)
+.lien-mobile.txt

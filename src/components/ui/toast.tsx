@@ -41,6 +41,18 @@ export function Toaster() {
             )}
           </span>
           <p className="flex-1 leading-relaxed text-ink-soft">{toast.message}</p>
+          {toast.action && (
+            <button
+              type="button"
+              onClick={() => {
+                toast.action?.onClick();
+                dismissToast(toast.id);
+              }}
+              className="shrink-0 rounded-full border border-line px-2.5 py-0.5 text-[0.72rem] font-semibold text-[var(--accent)] transition-colors hover:border-line-strong"
+            >
+              {toast.action.label}
+            </button>
+          )}
           <button
             type="button"
             onClick={() => dismissToast(toast.id)}

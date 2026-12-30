@@ -509,7 +509,7 @@ export const fr = {
   },
   reglages: {
     title: "Réglages",
-    subtitle: "Adapte Jàng à ton appareil et à ta façon d'apprendre.",
+    subtitle: "Ce qui concerne ton appareil : apparence, lisibilité et installation de l'application. Ton parcours et tes données sont dans Mon profil.",
     apparence: "Apparence",
     enregistrer: "Enregistrer",
     enregistres: "Réglages enregistrés.",
@@ -650,7 +650,7 @@ export const fr = {
     inviteCta: "Créer mon compte",
   },
   compte: {
-    title: "Mon compte",
+    title: "Mon profil",
     creerCompte: "Crée ton compte",
     avecGoogle: "Continuer avec Google",
     avecApple: "Continuer avec Apple",

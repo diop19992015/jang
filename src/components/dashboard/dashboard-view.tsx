@@ -38,7 +38,7 @@ export function DashboardView() {
   const { pret, chapitresProfil } = useContent();
   const { progress, streak, week, mastery, setStatut } = useProgress();
   const { notes, createNote, setActiveId } = useNotes();
-  const { setNotesOpen, setAiOpen } = useUi();
+  const { setNotesOpen, setAiOpen, toast } = useUi();
 
   const chapitresDuProfil = useMemo(
     () => (profile ? chapitresProfil(profile) : []),
@@ -174,7 +174,14 @@ export function DashboardView() {
                   </Link>
                   <button
                     type="button"
-                    onClick={() => setStatut(prochain.id, "maitrise")}
+                    onClick={() => {
+                      const avant = progress.statuts[prochain.id] ?? "a-faire";
+                      setStatut(prochain.id, "maitrise");
+                      toast(fr.chapitre.bravo, "success", {
+                        label: fr.actions.annuler,
+                        onClick: () => setStatut(prochain.id, avant),
+                      });
+                    }}
                     className="bouton-contour inline-flex h-9 w-9 items-center justify-center rounded-full transition-colors"
                     aria-label={fr.chapitre.marquerMaitrise}
                     title={fr.chapitre.marquerMaitrise}
