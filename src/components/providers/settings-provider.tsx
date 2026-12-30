@@ -73,7 +73,7 @@ function applySettings(settings: Settings, lite: boolean) {
   root.dataset.animations = settings.animations === "reduites" ? "reduites" : "auto";
   root.style.setProperty("--font-scale", String(echelleTexte(settings.tailleTexte)));
 
-  const themeColor = theme === "clair" ? "#fbfaf4" : "#17231f";
+  const themeColor = theme === "clair" ? "#fbfaf4" : "#000000";
   document
     .querySelector('meta[name="theme-color"]')
     ?.setAttribute("content", themeColor);
