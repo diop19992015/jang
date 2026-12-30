@@ -70,9 +70,11 @@ export const ExerciseCard = memo(function ExerciseCard({
             <h3 className="font-display text-[0.98rem] font-semibold text-ink">{exercice.titre}</h3>
           </div>
           <div className="mt-1.5 flex flex-wrap items-center gap-1.5">
-            <Badge tone={exercice.type === "bac" || exercice.type === "bfem" ? "accent" : "neutral"}>
-              {fr.typesExercice[exercice.type]}
-            </Badge>
+            {exercice.type === "bac" || exercice.type === "bfem" ? (
+              <span className="tampon tampon-corail mr-1">{fr.typesExercice[exercice.type]}</span>
+            ) : (
+              <Badge>{fr.typesExercice[exercice.type]}</Badge>
+            )}
             <GradeBadge difficulte={exercice.difficulte} />
             {exercice.annee && <Badge>{fr.exercices.annee.replace("{annee}", String(exercice.annee))}</Badge>}
           </div>

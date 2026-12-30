@@ -330,8 +330,8 @@ export function GarconLivre(props: Props) {
   );
 }
 
-/** L'héroïne aux tresses fête sa note : 18 sur 20. */
-export function EleveFete(props: Props) {
+/** L'héroïne aux tresses fête sa note : 18 sur 20, ou celle qu'on lui donne. */
+export function EleveFete({ note = 18, ...props }: Props & { note?: number }) {
   return (
     <Base viewBox="0 0 260 250" {...props}>
       {/* Tresses qui volent */}
@@ -410,16 +410,21 @@ export function EleveFete(props: Props) {
         <path d="M12 164H64L76 176V244H12Z" fill={PAPIER} />
         <path d="M64 164V176H76Z" fill={PAPIER_OMBRE} />
         <path d="M20 232H50M56 186H66M56 196H66" stroke="#b9b0a0" strokeWidth="2.8" />
-        <path
-          d="M20 180L26 175V195M42 180C42 174 34 174 34 180C34 185 43 186 43 191C43 197 33 197 33 191C33 186 42 185 42 180ZM18 203H46"
+        <path d="M18 202H46" stroke={CORAIL_OMBRE} strokeWidth="3.2" />
+        <g
+          className="note-main"
+          fill={CORAIL_OMBRE}
           stroke={CORAIL_OMBRE}
-          strokeWidth="3.6"
-        />
-        <path
-          d="M20 212C21 207 28 208 27 213C26 218 21 219 20 223H29M39 208C34 208 33 223 39 223C45 223 44 208 39 208Z"
-          stroke={CORAIL_OMBRE}
-          strokeWidth="3"
-        />
+          strokeWidth="0.8"
+          textAnchor="middle"
+        >
+          <text x="32" y="196" fontSize="30">
+            {note}
+          </text>
+          <text x="32" y="224" fontSize="26">
+            20
+          </text>
+        </g>
       </g>
       {/* Bras gauche et main sur la copie */}
       <path d="M76 190C62 200 56 218 60 240L96 250C92 236 93 226 97 216Z" fill={VIOLET} stroke="none" />

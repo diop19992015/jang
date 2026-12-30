@@ -19,6 +19,7 @@ import { useMemo } from "react";
 
 import { RappelPremium } from "@/components/billing/rappel-premium";
 import { EleveFete, Etoile, FilleOrdinateur, GarconLivre } from "@/components/dashboard/etudiants";
+import { QuizDuJour } from "@/components/dashboard/quiz-du-jour";
 import { SerieAPreciser, SerieBac } from "@/components/dashboard/serie-bac";
 import { Counter } from "@/components/effects/reveal";
 import { useContent } from "@/components/providers/content-provider";
@@ -32,12 +33,12 @@ import { fr } from "@/lib/i18n/fr";
 import { chapitreHref, matiereHref } from "@/lib/routes";
 import { MATIERES_META, ORDRE_MATIERES, matiereAccent } from "@/lib/subjects";
 import { SERIE_LABELS } from "@/lib/types";
-import { cn, daysUntil, formatRelative, truncate } from "@/lib/utils";
+import { cn, daysUntil, formatRelative, todayKey, truncate } from "@/lib/utils";
 
 export function DashboardView() {
   const { profile } = useProfile();
   const { pret, chapitresProfil } = useContent();
-  const { progress, streak, week, mastery, setStatut } = useProgress();
+  const { progress, ready, streak, week, mastery, setStatut } = useProgress();
   const { notes, createNote, setActiveId } = useNotes();
   const { setNotesOpen, setAiOpen, toast } = useUi();
 
@@ -134,7 +135,7 @@ export function DashboardView() {
               </p>
             ) : restants > 0 ? (
               <p className="mt-2 flex flex-wrap items-end gap-x-2 gap-y-1">
-                <span className="font-display text-[2.9rem] font-black leading-[0.8] sm:text-[3.6rem] tracking-[-0.05em]">
+                <span className="font-display text-[2.35rem] font-black leading-[0.9] sm:text-[3.1rem]">
                   J-<Counter value={restants} />
                 </span>
                 <span className="pb-1.5 text-[0.62rem] font-bold uppercase tracking-[0.14em] opacity-70">
@@ -272,10 +273,21 @@ export function DashboardView() {
         </div>
       </div>
 
+      {/* La clé change à minuit : un nouveau quiz est alors tiré. */}
+      {ready && profile && (
+        <QuizDuJour
+          key={`${todayKey()}-${profile.niveau}-${profile.serie}`}
+          date={todayKey()}
+          chapitres={chapitresDuProfil}
+        />
+      )}
+
       {/* Progression par matière */}
       <section>
         <div className="mb-3 flex items-end justify-between gap-3">
-          <h2 className="font-display text-lg font-black text-ink">{fr.tableau.progression}</h2>
+          <h2 className="font-display text-[0.95rem] font-black text-ink sm:text-lg">
+            {fr.tableau.progression}
+          </h2>
           <Link
             href="/cours"
             className="inline-flex shrink-0 items-center gap-1 whitespace-nowrap text-[0.72rem] font-semibold text-[var(--accent)]"

@@ -139,7 +139,7 @@ export function SubjectView({
                         {chapitre.enPreparation && (
                           <Badge tone="warning">{fr.matiere.enPreparation}</Badge>
                         )}
-                        {statut === "maitrise" && <Badge tone="success">{fr.statuts.maitrise}</Badge>}
+                        {statut === "maitrise" && <span className="tampon tampon-menthe">{fr.statuts.maitrise}</span>}
                         {statut === "en-cours" && <Badge tone="warning">{fr.statuts["en-cours"]}</Badge>}
                       </div>
                       {chapitre.accroche && (

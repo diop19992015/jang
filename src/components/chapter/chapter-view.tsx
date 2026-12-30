@@ -569,7 +569,12 @@ export function ChapterView({
           {/* QUIZ */}
           {tab === "quiz" && (
             <section role="tabpanel" id="panneau-quiz" aria-labelledby="onglet-quiz">
-              <QuizRunner chapitreId={chapitre.id} questions={chapitre.quiz} />
+              <QuizRunner
+                chapitreId={chapitre.id}
+                questions={chapitre.quiz}
+                onRelire={chapitre.hasResume ? () => setTab("resume") : undefined}
+                suivantHref={suivant ? chapitreHref(suivant) : undefined}
+              />
             </section>
           )}
 

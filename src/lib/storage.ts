@@ -17,6 +17,8 @@ export const STORAGE_KEYS = {
   aiUsage: `${PREFIX}ai-usage`,
   bubbles: `${PREFIX}bubbles`,
   intro: `${PREFIX}intro`,
+  /** Quiz tiré pour la journée. */
+  quizDuJour: `${PREFIX}quiz-du-jour`,
   notesSupprimees: `${PREFIX}notes-supprimees`,
   /** Compte à qui appartiennent les données de cet appareil. */
   proprietaire: `${PREFIX}proprietaire`,
