@@ -1,5 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Kayjang">
   <rect width="512" height="512" rx="112" fill="#1d3b8f"/>
-  <path d="M184 110V354M340 110L192 246M236 206L346 354" fill="none" stroke="#ffffff" stroke-width="60" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M184 436C226 424 284 420 334 428" fill="none" stroke="#e0565b" stroke-width="20" stroke-linecap="round"/>
+  <path d="M256 62L420 112L256 162L92 112Z" fill="#ffffff"/>
+  <path d="M168 136V172C200 192 312 192 344 172V136L256 162Z" fill="#ffffff"/>
+  <path d="M420 112V178" fill="none" stroke="#e0565b" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="420" cy="186" r="13" fill="#e0565b"/>
+  <path d="M139.0 207.0V396.2M240.5 207.0L147.6 303.3M180.3 274.1L230.2 396.2M288.7 207.0H374.7M348.9 207.0V332.6C348.9 377.3 330.0 397.9 305.9 397.9C295.6 397.9 288.7 392.8 283.5 382.4" fill="none" stroke="#ffffff" stroke-width="39.56" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M170 452C214 440 290 438 342 446" fill="none" stroke="#e0565b" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
