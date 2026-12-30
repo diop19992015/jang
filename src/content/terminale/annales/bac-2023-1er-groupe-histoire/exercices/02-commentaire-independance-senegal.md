@@ -13,7 +13,7 @@ indices:
 
 **Document.**
 
-« Au sortir de la Seconde Guerre mondiale, le Sénégal, colonie de l'Union française puis de la Communauté, connaît une intense vie politique. L'école et les élites issues de Dakar, Saint-Louis et Thiès réclament d'abord l'évolution au sein de la France : Léopold Sédar Senghor, élu député en 1945 puis en 1951, plaide pour une communauté fraternelle. Mais la pression des indépendantistes, les événements d'Algérie et l'exemple de la Guinée, qui vote « non » le 28 septembre 1958 et devient indépendante le 2 octobre, changent la donne. Le Sénégal opte pour l'État fédéral au sein de la Mali, proclamé le 4 avril 1959, puis fait sécession et accède à l'indépendance le 20 août 1960, avec Léopold Sédar Senghor comme premier président. »
+« Au sortir de la Seconde Guerre mondiale, le Sénégal, colonie de l'Union française puis de la Communauté, connaît une intense vie politique. L'école et les élites issues de Dakar, Saint-Louis et Thiès réclament d'abord l'évolution au sein de la France : Léopold Sédar Senghor, élu député en 1945 puis en 1951, plaide pour une communauté fraternelle. Mais la pression des indépendantistes, les événements d'Algérie et l'exemple de la Guinée, qui vote « non » le 28 septembre 1958 et devient indépendante le 2 octobre, changent la donne. Le Sénégal opte pour l'État fédéral et rejoint la Fédération du Mali (janvier 1959, premier gouvernement fédéral le 4 avril 1959), puis fait sécession et accède à l'indépendance le 20 août 1960, avec Léopold Sédar Senghor comme premier président. »
 
 *D'après l'historiographie de la décolonisation du Sénégal (UCAD).*
 
