@@ -56,34 +56,70 @@ function texte(...valeurs: unknown[]): string {
   return typeof trouve === "string" ? trouve.trim().slice(0, 120) : "";
 }
 
+type Config = { url: string; serviceKey: string };
+type Fiches = Pick<Store, "getProfil" | "getSubscriptionEnd">;
+
+async function lire<T>(chemin: string, config: Config, fetcher: typeof fetch): Promise<T | null> {
+  const response = await fetcher(`${config.url}${chemin}`, {
+    headers: {
+      apikey: config.serviceKey,
+      ...(config.serviceKey.startsWith("eyJ") ? { Authorization: `Bearer ${config.serviceKey}` } : {}),
+    },
+    cache: "no-store",
+    signal: AbortSignal.timeout(10_000),
+  });
+  if (response.status === 404) return null;
+  if (!response.ok) {
+    console.warn(JSON.stringify({ scope: "admin", etape: "recherche", status: response.status }));
+    throw new EleveError("Recherche impossible pour le moment. Réessaie dans un instant.");
+  }
+  return (await response.json()) as T;
+}
+
+async function ficheEleve(compte: Compte, store: Fiches): Promise<Eleve> {
+  const [profil, premiumJusquAu] = await Promise.all([
+    store.getProfil(compte.id),
+    store.getSubscriptionEnd(compte.id),
+  ]);
+  return {
+    id: compte.id,
+    numero: numeroEleve(compte.id),
+    nom: texte(compte.user_metadata?.full_name, compte.user_metadata?.name),
+    prenom: isProfile(profil) ? texte(profil.prenom) : "",
+    email: texte(compte.email, compte.phone),
+    connexion: CONNEXIONS[compte.app_metadata?.provider ?? ""] ?? "Code",
+    inscritLe: compte.created_at ?? null,
+    vuLe: compte.last_sign_in_at ?? null,
+    premiumJusquAu,
+    parcours: lireParcours(profil),
+  };
+}
+
+/** Fiches des élèves demandés ; un compte supprimé est simplement absent. */
+export async function elevesParId(
+  ids: string[],
+  config: Config,
+  store: Fiches,
+  fetcher: typeof fetch = fetch,
+): Promise<Map<string, Eleve>> {
+  const fiches = await Promise.all(
+    [...new Set(ids)].map(async (id) => {
+      const compte = await lire<Compte>(`/auth/v1/admin/users/${encodeURIComponent(id)}`, config, fetcher);
+      return compte ? ficheEleve(compte, store) : null;
+    }),
+  );
+  return new Map(fiches.filter((fiche) => fiche !== null).map((fiche) => [fiche.id, fiche]));
+}
+
 /** Élèves trouvés par nom, adresse e-mail (même incomplète) ou numéro d'élève. */
 export async function chercherEleves(
   saisie: string,
-  config: { url: string; serviceKey: string },
-  store: Pick<Store, "getProfil" | "getSubscriptionEnd">,
+  config: Config,
+  store: Fiches,
   fetcher: typeof fetch = fetch,
 ): Promise<Recherche> {
   const demande = saisie.trim();
   if (demande.length < 3) throw new EleveError("Écris au moins 3 caractères.");
-
-  const lire = async <T>(chemin: string): Promise<T | null> => {
-    const response = await fetcher(`${config.url}${chemin}`, {
-      headers: {
-        apikey: config.serviceKey,
-        ...(config.serviceKey.startsWith("eyJ")
-          ? { Authorization: `Bearer ${config.serviceKey}` }
-          : {}),
-      },
-      cache: "no-store",
-      signal: AbortSignal.timeout(10_000),
-    });
-    if (response.status === 404) return null;
-    if (!response.ok) {
-      console.warn(JSON.stringify({ scope: "admin", etape: "recherche", status: response.status }));
-      throw new EleveError("Recherche impossible pour le moment. Réessaie dans un instant.");
-    }
-    return (await response.json()) as T;
-  };
 
   let comptes: Compte[];
   const numero = lireNumero(demande);
@@ -91,9 +127,11 @@ export async function chercherEleves(
     const lignes = await lire<{ id: string }[]>(
       `/rest/v1/profiles?select=id&limit=${MAX}` +
         `&id=gte.${numero}-0000-0000-0000-000000000000&id=lte.${numero}-ffff-ffff-ffff-ffffffffffff`,
+      config,
+      fetcher,
     );
     const trouves = await Promise.all(
-      (lignes ?? []).map((ligne) => lire<Compte>(`/auth/v1/admin/users/${ligne.id}`)),
+      (lignes ?? []).map((ligne) => lire<Compte>(`/auth/v1/admin/users/${ligne.id}`, config, fetcher)),
     );
     comptes = trouves.filter((compte) => compte !== null);
   } else {
@@ -101,30 +139,13 @@ export async function chercherEleves(
     // sans tenir compte des majuscules.
     const reponse = await lire<{ users?: Compte[] }>(
       `/auth/v1/admin/users?per_page=${MAX + 1}&filter=${encodeURIComponent(demande.toLowerCase())}`,
+      config,
+      fetcher,
     );
     comptes = reponse?.users ?? [];
   }
 
-  const eleves = await Promise.all(
-    comptes.slice(0, MAX).map(async (compte): Promise<Eleve> => {
-      const [profil, premiumJusquAu] = await Promise.all([
-        store.getProfil(compte.id),
-        store.getSubscriptionEnd(compte.id),
-      ]);
-      return {
-        id: compte.id,
-        numero: numeroEleve(compte.id),
-        nom: texte(compte.user_metadata?.full_name, compte.user_metadata?.name),
-        prenom: isProfile(profil) ? texte(profil.prenom) : "",
-        email: texte(compte.email, compte.phone),
-        connexion: CONNEXIONS[compte.app_metadata?.provider ?? ""] ?? "Code",
-        inscritLe: compte.created_at ?? null,
-        vuLe: compte.last_sign_in_at ?? null,
-        premiumJusquAu,
-        parcours: lireParcours(profil),
-      };
-    }),
-  );
+  const eleves = await Promise.all(comptes.slice(0, MAX).map((compte) => ficheEleve(compte, store)));
   return { eleves, incomplete: comptes.length > MAX };
 }
 

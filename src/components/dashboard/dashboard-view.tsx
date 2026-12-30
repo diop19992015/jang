@@ -17,6 +17,7 @@ import {
 } from "lucide-react";
 import { useMemo } from "react";
 
+import { LienAvis, ReponseAvis } from "@/components/avis/reponse-avis";
 import { RappelPremium } from "@/components/billing/rappel-premium";
 import { EleveFete, Etoile, FilleOrdinateur, GarconLivre } from "@/components/dashboard/etudiants";
 import { SerieAPreciser, SerieBac } from "@/components/dashboard/serie-bac";
@@ -113,6 +114,7 @@ export function DashboardView() {
       </section>
 
       <RappelPremium />
+      <ReponseAvis />
       {profile && <SerieAPreciser profile={profile} />}
 
       {/* Mosaïque du jour */}
@@ -442,6 +444,8 @@ export function DashboardView() {
           </Link>
         </div>
       </section>
+
+      <LienAvis />
     </div>
   );
 }

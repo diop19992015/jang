@@ -10,6 +10,7 @@ import { verifierCreation } from "@/lib/admin/organisation";
 import { verifyCredentials } from "@/lib/admin/token";
 import { loginAttempts } from "@/lib/admin/attempts";
 import type { Parcours } from "@/lib/account/parcours";
+import { AvisError, repondreAvis } from "@/lib/avis/avis";
 import { supabaseConfig } from "@/lib/env";
 import { clientIp } from "@/lib/server/ip";
 import { getStore } from "@/lib/server/store";
@@ -266,6 +267,19 @@ export async function chercherElevesAction(
       : { ok: false, message: fr.admin.eleves.introuvable };
   } catch (error) {
     return { ok: false, message: error instanceof EleveError ? error.message : fr.admin.eleves.erreur };
+  }
+}
+
+/** Réponse à l'avis d'un élève, visible dans sa page « Ton avis ». */
+export async function repondreAvisAction(input: { id: number; reponse: string }): Promise<ActionResult> {
+  await requireAdmin();
+  const config = supabaseConfig();
+  if (!config) return { ok: false, message: fr.admin.eleves.fermes };
+  try {
+    await repondreAvis(input.id, input.reponse, config);
+    return { ok: true, message: fr.admin.avis.envoye };
+  } catch (error) {
+    return { ok: false, message: error instanceof AvisError ? error.message : fr.admin.avis.erreur };
   }
 }
 

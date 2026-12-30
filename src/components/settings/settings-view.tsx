@@ -15,6 +15,7 @@ import {
   Zap,
 } from "lucide-react";
 
+import { LienAvis } from "@/components/avis/reponse-avis";
 import { LiensLegaux } from "@/components/legal/liens-legaux";
 import { useInstall } from "@/components/providers/install-provider";
 import { useProfile } from "@/components/providers/profile-provider";
@@ -285,6 +286,8 @@ export function SettingsView() {
           </div>
         </Section>
       </div>
+
+      <LienAvis />
     </div>
   );
 }

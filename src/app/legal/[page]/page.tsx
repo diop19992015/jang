@@ -59,7 +59,7 @@ export default async function PageLegaleRoute({ params }: Props) {
             {whatsapp && (
               <p>
                 Téléphone et WhatsApp :{" "}
-                <a href={whatsapp} target="_blank" rel="noreferrer" className="font-medium text-ink underline underline-offset-2">
+                <a href={whatsapp} target="_blank" rel="noreferrer" className="whitespace-nowrap font-medium text-ink underline underline-offset-2">
                   {contact.whatsapp}
                 </a>
               </p>

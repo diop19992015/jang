@@ -10,6 +10,7 @@ import {
   ChevronRight,
   Clock,
   FileText,
+  Flag,
   ListChecks,
   NotebookPen,
   Plus,
@@ -32,6 +33,7 @@ import { Breadcrumb } from "@/components/shell/app-shell";
 import { ButtonLink } from "@/components/ui/button";
 import { GlassCard } from "@/components/ui/glass-card";
 import { Badge, ProgressBar } from "@/components/ui/primitives";
+import { signalerHref } from "@/lib/avis/types";
 import { fr } from "@/lib/i18n/fr";
 import { splitSections } from "@/lib/markdown/sections";
 import { chapitreHref, resumeHref } from "@/lib/routes";
@@ -560,6 +562,13 @@ export function ChapterView({
               <QuizRunner chapitreId={chapitre.id} questions={chapitre.quiz} />
             </section>
           )}
+
+          <div className="mt-5 flex justify-center no-print">
+            <ButtonLink href={signalerHref(chapitreHref(chapitre))} variant="quiet" size="sm">
+              <Flag size={13} aria-hidden="true" />
+              {fr.avis.signaler}
+            </ButtonLink>
+          </div>
 
           {/* Navigation voisins */}
           <nav className="mt-6 flex flex-wrap items-stretch justify-between gap-2 no-print" aria-label="Chapitres voisins">

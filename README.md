@@ -560,6 +560,8 @@ Le profil est **local au navigateur** : aucune inscription n'est demandée. Un
   et copiés dans la base pour la synchronisation.
 - Données de compte : une adresse e-mail (ou un numéro), rien d'autre. Beaucoup
   d'élèves sont mineurs : ne pas collecter davantage.
+- Avis des élèves (`/avis`) : table `avis` (`supabase/avis.sql`), lus avec l'identité
+  de l'élève et répondus dans `/admin/avis`.
 - Pages légales `/legal/mentions`, `/legal/confidentialite` et `/legal/conditions`
   (textes dans `src/lib/legal/textes.ts`, à mettre à jour avec toute nouvelle
   donnée). Nom, adresse et contacts viennent des variables `LEGAL_*`.

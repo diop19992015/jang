@@ -60,6 +60,8 @@ export interface AccountState {
   paywall: boolean;
   paiement: "wave" | "simulation" | null;
   offres: Offre[];
+  /** Réponses à ses avis que l'élève n'a pas encore lues. */
+  reponsesAvis: number;
 }
 
 type SyncState = "inactif" | "en-cours" | "ok" | "erreur";
@@ -92,6 +94,7 @@ const INITIAL: AccountState = {
   paywall: false,
   paiement: null,
   offres: [],
+  reponsesAvis: 0,
 };
 
 const AccountContext = createContext<AccountContextValue | null>(null);

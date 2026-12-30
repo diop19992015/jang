@@ -70,11 +70,13 @@ function confidentialite(): SectionLegale[] {
           "Ton compte : ton adresse e-mail (ou ton numéro), et le nom et la photo que Google ou Apple transmettent si tu te connectes avec eux. La photo n'est pas utilisée.",
           "Ton profil : prénom, niveau, série, objectif et date d'examen.",
           "Ton travail : progression, résultats de quiz et notes.",
+          "Tes messages dans « Ton avis » et nos réponses.",
           "Tes paiements : offre, montant, date et état. Jamais ton code secret ni ton numéro de carte.",
           "Des mesures techniques : nombre d'élèves connectés, durée des réponses de l'assistant et erreurs du site. Un code remplace ton identité.",
         ],
         "Ces données servent à te connecter, à retrouver ton travail sur un autre téléphone, à ouvrir Premium, à t'aider si tu nous écris et à réparer les pannes. Rien d'autre.",
         "Seul le responsable de Kayjang peut voir la fiche d'un élève : nom, adresse e-mail, classe et Premium. Elle sert par exemple à corriger une erreur de classe.",
+        "Quand tu écris dans « Ton avis », ton message n'est pas anonyme : le responsable de Kayjang le lit avec ta fiche, pour te répondre. Les autres élèves ne le voient pas.",
       ],
     },
     {
@@ -101,7 +103,7 @@ function confidentialite(): SectionLegale[] {
     {
       titre: "Combien de temps",
       blocs: [
-        "Tes données sont gardées tant que ton compte existe. Quand tu le supprimes, ton compte, ton profil, ton travail et l'historique de tes paiements sont effacés de notre base. Des copies de sauvegarde peuvent exister encore un temps chez notre hébergeur, et le service de paiement garde ses propres traces.",
+        "Tes données sont gardées tant que ton compte existe. Quand tu le supprimes, ton compte, ton profil, ton travail, tes messages et l'historique de tes paiements sont effacés de notre base. Des copies de sauvegarde peuvent exister encore un temps chez notre hébergeur, et le service de paiement garde ses propres traces.",
         "Les mesures techniques sans ton nom peuvent rester.",
       ],
     },
