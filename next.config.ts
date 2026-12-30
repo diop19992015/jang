@@ -16,7 +16,7 @@ const nextConfig: NextConfig = {
   },
   // Développement seulement : autorise l'ouverture via un tunnel Cloudflare
   // (test sur téléphone). Sans effet sur le site construit.
-  allowedDevOrigins: ["*.trycloudflare.com"],
+  allowedDevOrigins: ["*.trycloudflare.com", "*.loca.lt", "192.168.*.*", "10.*.*.*"],
   turbopack: {
     rules: {
       "*.css": {
