@@ -58,7 +58,7 @@ $$
 $$
 \text{Plan} = \sum (\text{objectifs chiffrés par secteur}) + \text{projets} + \text{financements} + \text{suivi}
 $$
-Exemples : **PSE 2014-2018**, **PSE 2.0 2019-2023**, **« New Deal » 2025-2029**.
+Exemples : **PSE 2014-2018**, **PSE 2.0 2019-2023**, **PRES « Jubbanti Koom » 2025-2029**.
 :::
 
 :::formule Le secteur public : bilan à deux faces

@@ -25,7 +25,7 @@ prerequis:
 | Institution | Création | Mission clé | Prêt |
 | --- | --- | --- | --- |
 | **FMI** | 1944 | stabilité monétaire, prêt en dernier ressort | court/moyen, **conditionné** |
-| **Banque mondiale** | 1944 | financer les projets de développement | **long terme**, dons |
+| **Banque mondiale** | 1944 | financer les projets de développement | **long terme**, prêts et dons aux plus pauvres |
 | **OMC** | 1995 | règles du commerce et arbitrage des différends | — |
 :::
 

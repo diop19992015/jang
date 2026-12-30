@@ -27,7 +27,7 @@ prerequis:
 | --- | --- | --- | --- |
 | **Budget** | recettes et dépenses de l’État (loi de finances) | prélever (impôts, taxes, douanes) et dépenser (fonctionnement, investissement) | plus de 6 000 milliards FCFA ; déficit ou excédent |
 | **Monnaie** | masse monétaire, taux d’intérêt, crédit | taux directeur, réserves obligatoires, open market, encadrement du crédit | **BCEAO** (siège à Dakar) ; financement monétaire interdit |
-| **Plan** | objectifs et projets pluriannuels | prioriser, inciter, coordonner | **PSE** (2014-2018), mise à jour (2019-2023), « New Deal » (2025-2029) |
+| **Plan** | objectifs et projets pluriannuels | prioriser, inciter, coordonner | **PSE** (2014-2018), mise à jour (2019-2023), PRES « Jubbanti Koom » (2025-2029) |
 | **Secteur public** | entreprises détenues par l’État | créer / nationaliser, gérer, privatiser | **Senelec**, **ONAS**, **La Poste** |
 | **Réglementation** | règles juridiques et normes | interdire, protéger, orienter, organiser | code du travail, **BSN**, **ARTP**, code des investissements |
 :::

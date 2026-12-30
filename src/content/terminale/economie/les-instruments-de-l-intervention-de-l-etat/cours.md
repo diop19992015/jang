@@ -95,7 +95,7 @@ Modes d’action : **priorisation** (éducation, santé, agriculture…), **proj
 :::
 
 :::exemple Le Plan Sénégal Émergent
-Le **Plan Sénégal Émergent (PSE, 2014-2018)**, prolongé par sa mise à jour (2019-2023), a fixé des objectifs chiffrés de croissance, d’emploi et de transformation structurelle (agro-industrie, énergie, numérique, formation), puis un plan « New Deal » (2025-2029) a repris cette logique de planification stratégique. Le plan ne commande pas toute l’économie (ce n’est pas la planification soviétique) : il **oriente** l’action publique et les investissements.
+Le **Plan Sénégal Émergent (PSE, 2014-2018)**, prolongé par sa mise à jour (2019-2023), a fixé des objectifs chiffrés de croissance, d’emploi et de transformation structurelle (agro-industrie, énergie, numérique, formation), puis le Plan de redressement économique et social (PRES, « Jubbanti Koom », 2025-2029), première étape de l’Agenda Sénégal 2050, a repris cette logique de planification stratégique. Le plan ne commande pas toute l’économie (ce n’est pas la planification soviétique) : il **oriente** l’action publique et les investissements.
 :::
 
 ## Le secteur public
@@ -148,7 +148,7 @@ Le **Bureau sénégalais de normalisation (BSN)** détermine les normes des prod
 | --- | --- | --- | --- |
 | **Budget** | recettes et dépenses votées | dépenser, prélever, déficit/excédent | loi de finances (plus de 6 000 milliards FCFA) |
 | **Monnaie** | masse monétaire et taux | taux directeur, réserves obligatoires | BCEAO (siège à Dakar), crédit aux PME |
-| **Plan** | objectifs et projets pluriannuels | prioriser, inciter, coordonner | Plan Sénégal Émergent, « New Deal » |
+| **Plan** | objectifs et projets pluriannuels | prioriser, inciter, coordonner | Plan Sénégal Émergent, PRES « Jubbanti Koom » |
 | **Secteur public** | entreprises de l’État | créer, gérer, privatiser | Senelec, ONAS, La Poste |
 | **Réglementation** | règles juridiques | interdire, protéger, orienter | code du travail, BSN, ARTP |
 :::
@@ -166,6 +166,6 @@ Le **Bureau sénégalais de normalisation (BSN)** détermine les normes des prod
 - **Cinq instruments** : budget, monnaie, plan, secteur public, réglementation — chacun avec **définition + mode d’action + exemple**.
 - Le **budget** (recettes, dépenses, solde) est l’arme quotidienne : plus de 6 000 milliards de FCFA au Sénégal.
 - La **monnaie** (taux directeur, réserves obligatoires, open market) relève de la **BCEAO**, pas du gouvernement : le financement monétaire du déficit est interdit.
-- Le **plan** oriente sans diriger : PSE (2014-2018), mise à jour (2019-2023), « New Deal » (2025-2029).
+- Le **plan** oriente sans diriger : PSE (2014-2018), mise à jour (2019-2023), PRES « Jubbanti Koom » (2025-2029).
 - Le **secteur public** (Senelec, ONAS, La Poste) garantit les services essentiels, au prix parfois de déficits.
 - La **réglementation** (codes, normes, agences) encadre les marchés : elle est peu coûteuse mais exige l’application.

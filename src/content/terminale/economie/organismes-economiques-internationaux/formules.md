@@ -4,7 +4,7 @@
 $$
 \begin{cases}
 \text{FMI} : & \text{crise} \rightarrow \text{prêt court, conditionné, équilibre extérieur} \\
-\text{Banque mondiale} : & \text{développement} \rightarrow \text{prêt long, projets, dons}
+\text{Banque mondiale} : & \text{développement} \rightarrow \text{prêt long, projets, dons aux plus pauvres}
 \end{cases}
 $$
 :::
