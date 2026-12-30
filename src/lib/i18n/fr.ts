@@ -719,6 +719,17 @@ export const fr = {
     paiementFerme: "Le paiement en ligne n'est pas encore ouvert.",
     synchro: "Synchronisation",
     synchroOk: "Progression et notes synchronisées",
+    suppression: {
+      bouton: "Supprimer mon compte",
+      titre: "Supprimer ton compte ?",
+      texte:
+        "Ton profil, ta progression et tes notes seront effacés pour toujours, sur ce téléphone et dans ton compte. Personne ne pourra les récupérer.",
+      premium: "Ton Premium en cours sera perdu, sans remboursement automatique.",
+      ecrire: "Écris {mot} pour confirmer",
+      confirmer: "Supprimer pour toujours",
+      annuler: "Garder mon compte",
+      erreur: "Suppression impossible pour le moment. Réessaie dans un instant.",
+    },
     synchroErreur: "Synchronisation impossible pour le moment (tes données restent sur ce téléphone).",
     codeEnvoye: "Code envoyé. Regarde ta boîte mail (et les indésirables).",
   },

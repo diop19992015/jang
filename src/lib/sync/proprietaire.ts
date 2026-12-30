@@ -20,6 +20,11 @@ const PERSONNELLES = [
   "jang:v1:ai-context",
 ] as const;
 
+/** Compte supprimé : rien de cet élève ne reste sur l'appareil. */
+export function oublierDonnees() {
+  for (const cle of [...PERSONNELLES, STORAGE_KEYS.proprietaire]) removeStorage(cle);
+}
+
 /**
  * À appeler dès que le compte est connu. Renvoie `true` si les données de
  * l'appareil ont changé d'élève : la page doit alors être rechargée.

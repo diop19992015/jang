@@ -4,6 +4,7 @@ import { useRouter } from "next/navigation";
 import { useMemo, useState } from "react";
 import { CalendarDays, Check, Database, Download, Lock, RotateCcw, Trash2, User } from "lucide-react";
 
+import { SupprimerCompte } from "@/components/account/supprimer-compte";
 import { useAccount } from "@/components/providers/account-provider";
 import { useAi } from "@/components/providers/ai-provider";
 import { useNotes } from "@/components/providers/notes-provider";
@@ -236,6 +237,7 @@ export function ProfilSections() {
               {fr.reglages.effacerDonnees}
             </Button>
           </div>
+          <SupprimerCompte />
         </div>
       </Section>
     </div>
