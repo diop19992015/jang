@@ -47,10 +47,10 @@ test("plateforme : Google sur Android, Apple sur iPhone et iPad, les deux ailleu
   assert.equal(detecterPlateforme("Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"), "autre");
 
   const tous = ["google", "apple"] as const;
-  assert.deepEqual(boutonsConnexion("android", tous), ["google"]);
-  assert.deepEqual(boutonsConnexion("ios", tous), ["apple"]);
+  assert.deepEqual(boutonsConnexion("android", tous), ["google", "apple"]);
+  assert.deepEqual(boutonsConnexion("ios", tous), ["apple", "google"]);
   assert.deepEqual(boutonsConnexion("autre", tous), ["google", "apple"]);
-  // Apple non activé dans Supabase : l'iPhone propose Google plutôt que rien.
+  // Apple non activé dans Supabase : l'iPhone garde Google.
   assert.deepEqual(boutonsConnexion("ios", ["google"]), ["google"]);
   assert.deepEqual(boutonsConnexion("android", ["apple"]), ["apple"]);
   assert.deepEqual(boutonsConnexion("ios", []), []);

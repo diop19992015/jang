@@ -1,9 +1,8 @@
 /**
- * Connexion proposée selon l'appareil : Google sur Android, Apple (compte
- * iCloud) sur iPhone et iPad, les deux ailleurs (ordinateur). Si la connexion
- * habituelle de l'appareil n'est pas activée, on propose celles qui le sont :
- * sans compte rien ne s'ouvre, un élève ne doit jamais rester sans bouton.
- * Module pur.
+ * Connexion proposée selon l'appareil : Google d'abord, sauf sur iPhone et iPad
+ * où Apple (compte iCloud) passe en premier. Les deux restent toujours
+ * visibles : un élève inscrit avec l'un doit retrouver son compte sur un autre
+ * appareil, et sans compte rien ne s'ouvre. Module pur.
  */
 
 export type Plateforme = "android" | "ios" | "autre";
@@ -17,17 +16,16 @@ export function detecterPlateforme(userAgent: string, pointsTactiles = 0): Plate
   return "autre";
 }
 
-const PAR_PLATEFORME: Record<Plateforme, FournisseurConnexion[]> = {
-  android: ["google"],
-  ios: ["apple"],
+const ORDRE: Record<Plateforme, FournisseurConnexion[]> = {
+  android: ["google", "apple"],
+  ios: ["apple", "google"],
   autre: ["google", "apple"],
 };
 
-/** Boutons à afficher : ceux de l'appareil, parmi les connexions activées. */
+/** Boutons à afficher : les connexions activées, celle de l'appareil en premier. */
 export function boutonsConnexion(
   plateforme: Plateforme,
   actifs: readonly FournisseurConnexion[],
 ): FournisseurConnexion[] {
-  const habituels = PAR_PLATEFORME[plateforme].filter((fournisseur) => actifs.includes(fournisseur));
-  return habituels.length > 0 ? habituels : [...actifs];
+  return ORDRE[plateforme].filter((fournisseur) => actifs.includes(fournisseur));
 }

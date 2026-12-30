@@ -139,10 +139,9 @@ inscrit), remplacer le lien par le code `{{ .Token }}`, puis mettre
 
 #### Connexion Google et Apple (`src/lib/account/oauth.ts`)
 
-La page Compte propose **Continuer avec Google** sur Android, **Continuer avec
-Apple** (compte iCloud) sur iPhone et iPad, les deux sur ordinateur, puis
-l'e-mail. Un bouton n'apparaît que si son fournisseur est activé dans Supabase ;
-si celui de l'appareil ne l'est pas, l'autre le remplace (Google sur iPhone).
+La page Compte propose **Continuer avec Google** et **Continuer avec Apple**
+(compte iCloud), Apple en premier sur iPhone et iPad, puis l'e-mail. Un bouton
+n'apparaît que si son fournisseur est activé dans Supabase.
 Le flux passe par Supabase Auth en PKCE, côté serveur : `/api/compte/oauth/google`
 (ou `apple`) → Google ou Apple → `/api/compte/oauth/retour` → cookie
 `jang_compte`. Le profil est créé par le trigger `on_auth_user_created`.
@@ -169,14 +168,19 @@ Configuration (tableau de bord Supabase, aucune variable à ajouter) :
    Client Secret dans Supabase → Authentication → Providers → Google. Le bouton
    apparaît dans l'application sous 5 minutes (ou au redémarrage).
 3. **Apple** (compte Apple Developer payant) : créer un *App ID* avec *Sign in
-   with Apple*, puis un *Services ID* (domaine de l'app, retour
-   `https://<projet>.supabase.co/auth/v1/callback`) et une clé *.p8*. Dans
-   Supabase → Providers → Apple : Services ID, Team ID, Key ID et clé ; la clé
-   secrète générée expire au bout de 6 mois et doit être renouvelée.
+   with Apple*, puis un *Services ID* rattaché à cet App ID (domaine
+   `<projet>.supabase.co`, retour `https://<projet>.supabase.co/auth/v1/callback`)
+   et une clé *.p8*, téléchargeable une seule fois (ne jamais la commiter). Avec
+   l'outil de la page
+   [Login with Apple](https://supabase.com/docs/guides/auth/social-login/auth-apple),
+   générer la clé secrète à partir du Team ID, du Services ID, du Key ID et du
+   fichier. Dans Supabase → Authentication → Providers → Apple : *Client IDs* =
+   Services ID, puis la clé secrète. **Elle expire au bout de 6 mois** : la
+   renouveler avant, sinon la connexion Apple s'arrête.
 
 En production, définir `APP_URL` : l'adresse de retour en dépend.
 
-Le mode sans compte reste disponible. Une fois connecté, progression, notes
+Une fois connecté, progression, notes
 (suppressions comprises) et profil sont fusionnés entre appareils
 (`src/lib/sync/merge.ts`, côté client **et** côté serveur, pour que deux
 téléphones ne s'écrasent pas).
