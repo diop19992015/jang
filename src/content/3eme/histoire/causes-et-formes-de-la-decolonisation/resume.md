@@ -18,7 +18,7 @@ Processus par lequel les peuples colonisés obtiennent leur **indépendance** (1
 :::formule Les 4 causes à citer
 1. **La Seconde Guerre mondiale (1939-1945)** : métropoles ruinées, idéaux de liberté retournés contre la colonisation, conférence de Brazzaville (1944).
 2. **La Charte de l’ONU** (26 juin 1945, en vigueur le 24 octobre 1945) : droit des peuples à **disposer d’eux-mêmes**.
-3. **Les nationalismes** : congrès de Manchester (septembre 1945), RDA (1946), FLN (1954), partis sénégalais (SFIO, BDS).
+3. **Les nationalismes** : congrès de Manchester (octobre 1945), RDA (1946), FLN (1954), partis sénégalais (SFIO, BDS).
 4. **Les tirailleurs et les travailleurs** : Thiaroye (1944), grèves (cheminots 1947-1948), loi Lamine Guèye (7 mai 1946).
 :::
 

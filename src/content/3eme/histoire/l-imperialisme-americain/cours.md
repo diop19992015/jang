@@ -5,13 +5,13 @@ ordre: 12
 duree: 20
 demo: false
 objectifs:
-  - Expliquer l’expansion des États-Unis (doctrine de Monroé, guerre hispano-américaine de 1898)
+  - Expliquer l’expansion des États-Unis (doctrine de Monroe, guerre hispano-américaine de 1898)
   - Identifier les moyens de l’hégémonie américaine : économie, culture, armée
   - Situer l’impérialisme américain dans l’impérialisme mondial
 ---
 
 :::remarque À quoi ça sert au BFEM ?
-Les États-Unis passent en un siècle du statut de jeune république à celui de **première puissance mondiale**. Au BFEM, on vous demande d'expliquer la **doctrine de Monroé**, la **guerre hispano-américaine de 1898**, puis de décrire les **trois moyens de l'hégémonie américaine** (économie, culture, armée) et de la situer dans l'impérialisme mondial — souvent en conclusion de dissertation sur le partage du monde.
+Les États-Unis passent en un siècle du statut de jeune république à celui de **première puissance mondiale**. Au BFEM, on vous demande d'expliquer la **doctrine de Monroe**, la **guerre hispano-américaine de 1898**, puis de décrire les **trois moyens de l'hégémonie américaine** (économie, culture, armée) et de la situer dans l'impérialisme mondial — souvent en conclusion de dissertation sur le partage du monde.
 :::
 
 ## Les États-Unis avant 1898 : un continent à conquérir
@@ -27,13 +27,13 @@ Les États-Unis passent en un siècle du statut de jeune république à celui de
 C'est la croyance, très répandue au XIXᵉ siècle, que les États-Unis ont une **mission providentielle** d'étendre la civilisation « de l'Atlantique au Pacifique ». Elle justifie la conquête de l'Ouest contre les Mexicains et les Indiens.
 :::
 
-## La doctrine de Monroé (1823)
+## La doctrine de Monroe (1823)
 
-:::formule La doctrine de Monroé
+:::formule La doctrine de Monroe
 Proclamée le **2 décembre 1823** par le président **James Monroe** : « **L'Amérique aux Américains** » — l'**Ancien Monde** (Europe) n'a **plus à intervenir** dans les Amériques, et les États-Unis ne s'immisceront pas dans les affaires européennes.
 :::
 
-:::methode Expliquer la doctrine de Monroé
+:::methode Expliquer la doctrine de Monroe
 1. **Contexte** : les peuples d'Amérique latine se libèrent du joug espagnol (1810-1826) ; la Grande-Bretagne et la Russie pourraient y revenir.
 2. **Principe** : le continent américain est la **sphère des États-Unis** ; toute tentative européenne de coloniser ou de reconquérir sera considérée comme une menace.
 3. **Conséquence** : les États-Unis se posent en **gendarmes du continent** — ils appuient les révolutions latino-américaines… mais interviennent aussi chez eux.
@@ -102,14 +102,14 @@ Plus grande **marine** du monde, bases militaires sur tous les continents, **OTA
 :::
 
 :::piege L'Amérique latine n'est pas « libre »
-La doctrine de Monroé promettait de libérer le continent de l'Europe ; le corollaire de 1904 sert au contraire à **contrôler** les pays voisins. Après 1945, l'Amérique latine reste un bastion américain dans la guerre froide (Cuba, Chili, dictatures soutenues).
+La doctrine de Monroe promettait de libérer le continent de l'Europe ; le corollaire de 1904 sert au contraire à **contrôler** les pays voisins. Après 1945, l'Amérique latine reste un bastion américain dans la guerre froide (Cuba, Chili, dictatures soutenues).
 :::
 
 ## Situer l’impérialisme américain dans l’impérialisme mondial
 
 :::methode Répondre « Où situer l'impérialisme américain ? »
 1. **Il est tardif** : il arrive après l'Europe (1898 seulement), à l'âge adulte de l'impérialisme.
-2. **Il est d'abord continental** : conquête de l'Ouest avant l'outre-mer (doctrine de Monroé, 1823).
+2. **Il est d'abord continental** : conquête de l'Ouest avant l'outre-mer (doctrine de Monroe, 1823).
 3. **Il est surtout économique et culturel** : moins de colonies que l'Europe, plus d'influence.
 4. **Il devient dominant après 1945** : devant une Europe ruinée, les États-Unis sont la **première superpuissance** (guerre froide face à l'URSS, 1947-1991).
 :::
@@ -119,7 +119,7 @@ La doctrine de Monroé promettait de libérer le continent de l'Europe ; le coro
 | --- | --- |
 | 1776 | Déclaration d'indépendance |
 | 1803 | Achat de la Louisiane |
-| 1823 | Doctrine de Monroé |
+| 1823 | Doctrine de Monroe |
 | 1846-1848 | Guerre contre le Mexique |
 | 1861-1865 | Guerre de Sécession |
 | 1890 | Première puissance industrielle |
@@ -137,7 +137,7 @@ L'Amérique a **peu de colonies** (Porto Rico, Philippines jusqu'en 1946) : elle
 
 ## Ce qu'il faut retenir
 
-- **Doctrine de Monroé (1823)** : « l'Amérique aux Américains » → les États-Unis se posent en maîtres du continent.
+- **Doctrine de Monroe (1823)** : « l'Amérique aux Américains » → les États-Unis se posent en maîtres du continent.
 - **Destin manifeste** : conquête de l'Ouest (Louisiane 1803, Mexique 1846-1848), guerre de Sécession (1861-1865) qui fait de l'Union une puissance industrielle.
 - **Guerre hispano-américaine (1898)** : victoire en quatre mois, traité de Paris : Porto Rico, Guam, Philippines, contrôle de Cuba → les États-Unis deviennent une puissance outre-mer.
 - **Trois moyens d'hégémonie** : **économie** (dollar, multinationales, plan Marshall), **culture** (Hollywood, anglais, « American way of life »), **armée** (marine, OTAN, nucléaire).

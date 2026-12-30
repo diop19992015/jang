@@ -8,7 +8,7 @@
 | janv.-févr. 1944 | Conférence de **Brazzaville** : évolution promise, indépendance refusée |
 | 26 juin 1945 | Signature de la **Charte de l’ONU** |
 | 24 octobre 1945 | Entrée en vigueur de l’**ONU** |
-| sept. 1945 | **Congrès de Manchester** (5e congrès panafricain) |
+| oct. 1945 | **Congrès de Manchester** (5e congrès panafricain) |
 | 15 août 1947 | Indépendance de l’**Inde** (Gandhi, Nehru) |
 | 7 mai 1946 / 11 avril 1946 | Loi Lamine Guèye (citoyenneté) / loi Houphouët-Boigny (fin du travail forcé) |
 | 6 mars 1957 | Indépendance du **Ghana** (Nkrumah) : 1er pays d’Afrique noire |

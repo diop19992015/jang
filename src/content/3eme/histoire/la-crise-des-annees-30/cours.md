@@ -86,7 +86,7 @@ Les conséquences sociales sont dramatiques : familles chassées de chez elles, 
 
 Chaque pays tente de se sauver seul : c'est la **guerre économique**.
 
-- En **1930**, la loi **Smoot-Hawley** triple les droits de douane aux États-Unis ;
+- En **1930**, la loi **Smoot-Hawley** relève fortement les droits de douane aux États-Unis ;
 - la France, l'Allemagne, la Grande-Bretagne relèvent aussi leurs barrières douanières ;
 - dévaluations successives des monnaies (abandon de l'étalon-or) ;
 - en **juillet 1933**, la **conférence de Londres** échoue : plus aucun pays ne veut coopérer ;

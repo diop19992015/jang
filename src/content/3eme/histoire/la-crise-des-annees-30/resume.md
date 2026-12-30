@@ -25,7 +25,7 @@ objectifs:
 | --- | --- |
 | 24 octobre 1929 | Jeudi noir : début de l'effondrement à New York |
 | 29 octobre 1929 | Mardi noir : krach complet de Wall Street |
-| 1930 | Loi Smoot-Hawley : triple les droits de douane aux États-Unis |
+| 1930 | Loi Smoot-Hawley : relève fortement les droits de douane aux États-Unis |
 | 1931 | Faillites bancaires en Europe (Autriche, Allemagne) |
 | 1932-1933 | Apogée de la crise : chômage record dans tous les pays industrialisés |
 | 30 janvier 1933 | Hitler nommé chancelier d'Allemagne |

@@ -62,7 +62,7 @@ Le double collège disparaît vraiment avec la **loi-cadre du 23 juin 1956**.
 | **SFIO** (socialistes français) puis **PSS / PSAS** | Lamine Guèye | Fonctionnaires, citadins (Dakar, Saint-Louis) | Évolution vers plus de droits dans le cadre français |
 | **UDS** (Union démocratique sénégalaise, 1946) | section sénégalaise du **RDA** | Instituteurs, syndicalistes | Autonomie puis indépendance |
 | **BDS** (Bloc démocratique sénégalais, 1948) | Senghor et Mamadou Dia | Paysans, campagnes, chefs religieux | Évolution progressive, puis fédération africaine |
-| **PAI** (Parti africain de l’indépendance, 1957) | Majhmout Diop | Intellectuels radicaux | Indépendance immédiate |
+| **PAI** (Parti africain de l’indépendance, 1957) | Majhemout Diop | Intellectuels radicaux | Indépendance immédiate |
 :::
 
 En **1948**, rupture : Senghor quitte la SFIO et fonde avec Mamadou Dia le **BDS**. Lamine Guèye garde les villes, Senghor conquiert les campagnes : cette stratégie rurale lui donnera la victoire aux élections de **1951**.

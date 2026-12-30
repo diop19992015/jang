@@ -5,14 +5,14 @@ ordre: 12
 duree: 20
 demo: false
 objectifs:
-  - Expliquer l’expansion des États-Unis (doctrine de Monroé, guerre hispano-américaine de 1898)
+  - Expliquer l’expansion des États-Unis (doctrine de Monroe, guerre hispano-américaine de 1898)
   - Identifier les moyens de l’hégémonie américaine : économie, culture, armée
   - Situer l’impérialisme américain dans l’impérialisme mondial
 ---
 
 ## L’essentiel du chapitre
 
-:::formule La doctrine de Monroé (1823)
+:::formule La doctrine de Monroe (1823)
 - Président **James Monroe** : « **L'Amérique aux Américains** ».
 - L'Europe n'a **plus à intervenir** dans les Amériques ; l'Amérique ne s'immisce pas en Europe.
 - Conséquence : les États-Unis se posent en **maîtres du continent** (corollaire **Roosevelt** en 1904 : « big stick »).
@@ -45,13 +45,13 @@ objectifs:
 
 ## Méthode express
 
-1. **Doctrine de Monroé** : contexte (indépendances latino-américaines) → principe (« l'Amérique aux Américains ») → conséquence (gendarme du continent).
+1. **Doctrine de Monroe** : contexte (indépendances latino-américaines) → principe (« l'Amérique aux Américains ») → conséquence (gendarme du continent).
 2. **1898** : cause (Cuba, Maine) → guerre (avril-août) → traité de Paris → conséquence (empire outre-mer).
 3. **Hégémonie** : toujours citer les **trois piliers** avec un exemple chacun.
 4. **Situer dans l'impérialisme mondial** : tardive (1898), d'abord continentale, surtout économique et culturelle, dominante après **1945**.
 
 :::erreur Les erreurs qui coûtent des points
-1. Oublier que la doctrine de Monroé date de **1823** et vise l'**Europe**, pas l'Amérique latine.
+1. Oublier que la doctrine de Monroe date de **1823** et vise l'**Europe**, pas l'Amérique latine.
 2. Dire que les États-Unis ont **beaucoup de colonies** : ils en ont peu (Porto Rico, Philippines jusqu'en 1946).
 3. Confondre **1898** (guerre hispano-américaine) et **1945** (superpuissance).
 4. Ne citer qu'un pilier de l'hégémonie : il faut **économie + culture + armée**.
@@ -59,7 +59,7 @@ objectifs:
 
 ## Vocabulaire
 
-- **Doctrine de Monroé** : principe de 1823 interdisant à l'Europe d'intervenir dans les Amériques.
+- **Doctrine de Monroe** : principe de 1823 interdisant à l'Europe d'intervenir dans les Amériques.
 - **Destin manifeste** : idéologie de l'expansion vers l'Ouest.
 - **Hégémonie** : domination d'un État sur les autres, surtout par l'influence.
 - **Big stick** (« grosse massue ») : politique de Theodore Roosevelt, parler doucement mais frapper fort.

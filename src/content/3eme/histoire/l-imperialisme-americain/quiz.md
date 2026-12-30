@@ -5,7 +5,7 @@ demo: false
 
 ## Question
 
-Que proclame la doctrine de Monroé en 1823 ?
+Que proclame la doctrine de Monroe en 1823 ?
 
 - [ ] La colonisation de l'Inde par les États-Unis
 - [x] « L'Amérique aux Américains » : l'Europe ne doit plus intervenir dans le continent
@@ -45,7 +45,7 @@ Dans l'impérialisme mondial, les États-Unis sont une puissance :
 - [ ] Coloniale comme la Grande-Bretagne dès le XVIIIᵉ siècle
 - [ ] Qui a perdu sa première place industrielle en 1890
 
-> L'impérialisme américain outre-mer date de **1898**, après le partage de l'Afrique. Les États-Unis sont d'abord une puissance continentale (Monroé, Ouest), puis économique, culturelle et militaire : première superpuissance **après 1945**.
+> L'impérialisme américain outre-mer date de **1898**, après le partage de l'Afrique. Les États-Unis sont d'abord une puissance continentale (Monroe, Ouest), puis économique, culturelle et militaire : première superpuissance **après 1945**.
 
 ## Question
 

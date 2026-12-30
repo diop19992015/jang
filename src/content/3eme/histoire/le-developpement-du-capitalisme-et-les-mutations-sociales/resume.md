@@ -42,7 +42,7 @@ La **concentration** fait grossir les usines, l’**urbanisation** fait grossir 
 1. Définir avant d’expliquer : capitalisme, concentration, trust, bourgeoisie, prolétariat.
 2. Donner **toujours un exemple précis** : Standard Oil pour le trust, Krupp pour la bourgeoisie industrielle.
 3. Pour décrire la condition ouvrière, aller du **travail** (horaires, cadences) au **logement** (insalubrité), puis aux **revendications**.
-4. Finir par le lien logique : misère ouvrière → réactions (luddisme, 1848) → syndicats et socialismes (chapitre suivant).
+4. Finir par le lien logique : misère ouvrière → réactions (luddisme, révoltes de 1848) → syndicats et socialismes (chapitre suivant).
 5. Citer le cas sénégalais quand le sujet le demande : économie arachidière, port de Dakar, main-d’œuvre coloniale.
 
 :::erreur Les erreurs qui coûtent des points

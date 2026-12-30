@@ -17,7 +17,7 @@ indices:
 | 1803 | Guerre hispano-américaine |
 | 1823 | Achat de la Louisiane |
 | 1898 | Bombes atomiques, superpuissance |
-| 1945 | Doctrine de Monroé |
+| 1945 | Doctrine de Monroe |
 
 2. Classe ces événements par ordre chronologique : « amendement Platt », « guerre de Sécession », « plan Marshall », « destin manifeste ».
 3. Explique en deux phrases ce que veut dire « l'Amérique aux Américains ».
@@ -27,7 +27,7 @@ indices:
 **1. Associations date / événement**
 
 - **1803** → achat de la **Louisiane** (à la France de Napoléon Iᵉʳ).
-- **1823** → **doctrine de Monroé** (« l'Amérique aux Américains »).
+- **1823** → **doctrine de Monroe** (« l'Amérique aux Américains »).
 - **1898** → **guerre hispano-américaine** (traité de décembre 1898).
 - **1945** → bombes atomiques (août 1945) et passage au statut de **superpuissance**.
 
@@ -39,8 +39,8 @@ Le « destin manifeste » est l'idéologie qui accompagne toute la conquête de 
 
 **3. « L'Amérique aux Américains »**
 
-Cette formule résume la **doctrine de Monroé (1823)** : l'Europe n'a plus à intervenir ou à coloniser dans les Amériques, le continent est la sphère des États-Unis. Elle marque la volonté des États-Unis de **dominer leur continent** avant de devenir une puissance mondiale.
+Cette formule résume la **doctrine de Monroe (1823)** : l'Europe n'a plus à intervenir ou à coloniser dans les Amériques, le continent est la sphère des États-Unis. Elle marque la volonté des États-Unis de **dominer leur continent** avant de devenir une puissance mondiale.
 
 :::remarque Vérification
-Chaque date du chapitre a « son » événement : 1803 = Louisiane, 1823 = Monroé, 1898 = Espagne, 1945 = superpuissance. Si l'une te paraît vide, reviens sur la chronologie.
+Chaque date du chapitre a « son » événement : 1803 = Louisiane, 1823 = Monroe, 1898 = Espagne, 1945 = superpuissance. Si l'une te paraît vide, reviens sur la chronologie.
 :::

@@ -51,7 +51,7 @@ L’**ONU**, organisation mondiale créée pour garantir la paix, donne une trib
 
 Après la guerre, des **partis politiques** se créent partout en Afrique et en Asie pour réclamer l’indépendance :
 
-- le **congrès de Manchester (septembre 1945)** : 5e congrès panafricain, réuni par George Padmore et Kwame Nkrumah, qui réclame la fin de la colonisation en Afrique ;
+- le **congrès de Manchester (octobre 1945)** : 5e congrès panafricain, réuni par George Padmore et Kwame Nkrumah, qui réclame la fin de la colonisation en Afrique ;
 - le **RDA** (Rassemblement démocratique africain, 1946) autour de Félix Houphouët-Boigny ;
 - le **MNA** (Mouvement national algérien, 1943) de Messali Hadj, puis le **FLN** (1954) ;
 - au Sénégal : la **SFIO** de Lamine Guèye, puis le **BDS** de Senghor (1948) ;

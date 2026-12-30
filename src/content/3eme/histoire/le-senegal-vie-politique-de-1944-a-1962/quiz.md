@@ -53,7 +53,7 @@ Qui sont les deux députés du Sénégal élus le 21 octobre 1945 ?
 
 - [ ] Blaise Diagne et Galandou Diouf
 - [x] Lamine Guèye et Léopold Sédar Senghor
-- [ ] Mamadou Dia et Majhmout Diop
+- [ ] Mamadou Dia et Majhemout Diop
 - [ ] Modibo Keïta et Sékou Touré
 
 > Lamine Guèye et Senghor sont élus à l'Assemblée constituante française en 1945.
@@ -170,7 +170,7 @@ Que se passe-t-il en décembre 1962 ?
 
 ## Question
 
-Que réclame le PAI de Majhmout Diop ?
+Que réclame le PAI de Majhemout Diop ?
 
 - [ ] Le maintien de la colonisation.
 - [ ] L'union avec la France.

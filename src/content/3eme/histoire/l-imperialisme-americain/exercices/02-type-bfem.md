@@ -23,7 +23,7 @@ Sujet de type BFEM — **L'impérialisme américain.**
 2. Quel document traite de la **culture** comme moyen de puissance ? Justifiez. (1 pt)
 
 **Partie B.** (3 points)
-3. Expliquez la **doctrine de Monroé** : date, principe, conséquence. (2 pts)
+3. Expliquez la **doctrine de Monroe** : date, principe, conséquence. (2 pts)
 4. Citez les résultats du **traité de Paris de 1898**. (1 pt)
 
 **Partie C.** (3 points)
@@ -43,7 +43,7 @@ Sujet de type BFEM — **L'impérialisme américain.**
 
 Le **document 3** évoque la culture : il cite « leurs **films** » parmi les moyens de la domination, avec le dollar, les entreprises et les bases militaires. (Le document 3 est une source **secondaire**, écrite en 2018.)
 
-**3. La doctrine de Monroé**
+**3. La doctrine de Monroe**
 
 - **Date** : proclamée le **2 décembre 1823** par le président **James Monroe**.
 - **Principe** : « l'**Amérique aux Américains** » — l'Europe ne doit plus intervenir ni coloniser dans le continent américain.

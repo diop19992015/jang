@@ -6,7 +6,7 @@
 | 1776 | Déclaration d'indépendance |
 | 1789 | Constitution, Washington président |
 | 1803 | Achat de la **Louisiane** |
-| 1823 | **Doctrine de Monroé** |
+| 1823 | **Doctrine de Monroe** |
 | 1846-1848 | Guerre contre le Mexique (Texas, Californie) |
 | 1861-1865 | **Guerre de Sécession**, abolition de l'esclavage |
 | 1890 | Première puissance **industrielle** mondiale |

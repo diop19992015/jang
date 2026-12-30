@@ -34,7 +34,7 @@ Pourquoi le protectionnisme aggrave-t-il la crise ?
 - [ ] Parce qu'il augmente les importations de marchandises étrangères
 - [ ] Parce qu'il oblige les banques à prêter davantage
 
-> La loi Smoot-Hawley (1930) triple les droits de douane ; les autres pays ripostent. Chacun protège son marché, mais le commerce mondial se réduit d'environ un tiers : la dépression s'approfondit. L'échec de la conférence de Londres (1933) montre l'impossibilité de coopérer.
+> La loi Smoot-Hawley (1930) relève fortement les droits de douane ; les autres pays ripostent. Chacun protège son marché, mais le commerce mondial se réduit d'environ un tiers : la dépression s'approfondit. L'échec de la conférence de Londres (1933) montre l'impossibilité de coopérer.
 
 ## Question
 
