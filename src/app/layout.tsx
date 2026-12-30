@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Archivo, Caveat, Inter, JetBrains_Mono } from "next/font/google";
+import { Archivo, Caveat, Dela_Gothic_One, Inter, JetBrains_Mono } from "next/font/google";
 
 import "katex/dist/katex.min.css";
 import "./globals.css";
@@ -18,7 +18,15 @@ const inter = Inter({
   display: "swap",
 });
 
-/** Titres : Archivo, une grotesque franche et lisible. */
+/** Grands titres et gros chiffres : Dela Gothic One, ronde et affirmée (14 Ko). */
+const dela = Dela_Gothic_One({
+  weight: "400",
+  subsets: ["latin"],
+  variable: "--font-dela",
+  display: "swap",
+});
+
+/** Titres courants : Archivo, une grotesque franche et lisible. */
 const archivo = Archivo({
   subsets: ["latin", "latin-ext"],
   variable: "--font-archivo",
@@ -112,7 +120,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
       data-theme="clair"
       data-lite="false"
       data-scroll-behavior="smooth"
-      className={`${inter.variable} ${archivo.variable} ${caveat.variable} ${jetbrains.variable}`}
+      className={`${inter.variable} ${archivo.variable} ${dela.variable} ${caveat.variable} ${jetbrains.variable}`}
       suppressHydrationWarning
     >
       <head>
