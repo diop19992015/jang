@@ -82,7 +82,7 @@ Situation dans laquelle les pays dépendent les uns des autres : ils ont besoin 
 | Dépendance **alimentaire** | un pays importe une part importante de sa nourriture | le Sénégal importe du **riz** et du **blé** : sa sécurité alimentaire dépend des cours mondiaux |
 | Dépendance **énergétique** | un pays importe son énergie | le Sénégal importe une grande partie du pétrole et des produits raffinés |
 | Dépendance **industrielle** | les pièces d'un produit viennent de plusieurs pays | un téléphone est conçu aux États-Unis, assemblé en Asie, avec des minerais d'Afrique |
-| Interdépendance **financière** | la crise d'une bourse se propage partout | la crise de 2009 (Lehman Brothers) a touché l'économie mondiale |
+| Interdépendance **financière** | la crise d'une bourse se propage partout | la crise de 2008 (Lehman Brothers) a touché l'économie mondiale |
 | Interdépendance **sanitaire** | une maladie traverse les frontières | la COVID-19 s'est répandue dans tous les continents en quelques semaines |
 :::
 

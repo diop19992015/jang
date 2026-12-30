@@ -38,7 +38,7 @@ objectifs:
 | Alimentaire | le Sénégal importe **riz** et **blé** : sa nourriture dépend des cours mondiaux |
 | Énergétique | le Sénégal importe une grande partie de son **pétrole** |
 | Industrielle | un téléphone : conception aux États-Unis, assemblage en Asie, minerais d'Afrique |
-| Financière | la crise de 2009 s'est propagée à toute la planète |
+| Financière | la crise de 2008 s'est propagée à toute la planète |
 | Sanitaire | la **COVID-19** a touché tous les continents en quelques semaines |
 :::
 
@@ -62,7 +62,7 @@ objectifs:
 
 1. **Définir** les mots-clés : mondialisation, flux, interdépendance, système-monde.
 2. **Décrire** les quatre flux avec au moins deux chiffres.
-3. **Expliquer** une interdépendance par un exemple concret (riz importé, COVID-19, crise de 2009).
+3. **Expliquer** une interdépendance par un exemple concret (riz importé, COVID-19, crise de 2008).
 4. **Présenter** les défis communs en « défi → pourquoi c'est mondial → réponse ».
 5. **Nuancer** : la mondialisation rapproche les économies mais laisse des inégalités ; conclure par une réponse argumentée.
 
