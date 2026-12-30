@@ -45,7 +45,7 @@ export function QuizDuJour({ date, chapitres }: { date: string; chapitres: Chapt
           contours noirs visibles dans le thème sombre. */}
       <div className="carte-menthe relative w-[6.4rem] shrink-0 bg-[var(--carte-bg)] sm:w-[8.5rem]">
         <FilleOrdinateur
-          viewBox="138 4 150 186"
+          viewBox="150 0 146 182"
           preserveAspectRatio="xMidYMax slice"
           className="pointer-events-none absolute inset-0 h-full w-full"
         />
