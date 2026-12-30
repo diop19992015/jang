@@ -5,7 +5,7 @@ import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 
 import { closeAdminSession, openAdminSession, requireAdmin } from "@/lib/admin/auth";
-import { EleveError, changerClasse, chercherEleve, type Eleve } from "@/lib/admin/eleves";
+import { EleveError, changerClasse, chercherEleves, type Recherche } from "@/lib/admin/eleves";
 import { verifierCreation } from "@/lib/admin/organisation";
 import { verifyCredentials } from "@/lib/admin/token";
 import { loginAttempts } from "@/lib/admin/attempts";
@@ -252,17 +252,17 @@ export async function deleteChapitreAction(
   }
 }
 
-/** Élève ayant exactement cette adresse e-mail. */
-export async function chercherEleveAction(
-  adresse: string,
-): Promise<ActionResult & { eleve?: Eleve }> {
+/** Élèves trouvés par nom, adresse e-mail ou numéro d'élève. */
+export async function chercherElevesAction(
+  saisie: string,
+): Promise<ActionResult & Partial<Recherche>> {
   await requireAdmin();
   const config = supabaseConfig();
   if (!config) return { ok: false, message: fr.admin.eleves.fermes };
   try {
-    const eleve = await chercherEleve(String(adresse), config, getStore());
-    return eleve
-      ? { ok: true, message: "", eleve }
+    const recherche = await chercherEleves(String(saisie), config, getStore());
+    return recherche.eleves.length
+      ? { ok: true, message: "", ...recherche }
       : { ok: false, message: fr.admin.eleves.introuvable };
   } catch (error) {
     return { ok: false, message: error instanceof EleveError ? error.message : fr.admin.eleves.erreur };

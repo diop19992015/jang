@@ -12,6 +12,7 @@ import { PageHeader } from "@/components/shell/app-shell";
 import { Button } from "@/components/ui/button";
 import { GlassCard } from "@/components/ui/glass-card";
 import { Badge } from "@/components/ui/primitives";
+import { numeroEleve } from "@/lib/account/numero";
 import { fr } from "@/lib/i18n/fr";
 
 const t = fr.compte;
@@ -277,7 +278,16 @@ export function AccountView({
           <div className="flex flex-wrap items-start justify-between gap-3">
             <div>
               <p className="text-[0.68rem] uppercase tracking-[0.16em] text-ink-muted">{t.connecteEn}</p>
-              <p className="mt-0.5 text-[0.9rem] font-medium text-ink">{etat.identifiant}</p>
+              <p className="mt-0.5 break-all text-[0.9rem] font-medium text-ink">{etat.identifiant}</p>
+              {etat.compteId && (
+                <p className="mt-2 text-[0.76rem] text-ink-muted">
+                  {t.numero} :{" "}
+                  <strong className="font-mono text-[0.86rem] tracking-wider text-ink">
+                    {numeroEleve(etat.compteId)}
+                  </strong>
+                  <span className="mt-0.5 block text-[0.7rem]">{t.numeroAide}</span>
+                </p>
+              )}
             </div>
             <Button
               variant="ghost"
