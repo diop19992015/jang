@@ -29,7 +29,7 @@
 | Opposition | Paradoxe | *L’absence est ma présence.* |
 | Répétition | Anaphore | *« Je partirai… J’irai… »* |
 | Répétition | Épiphore | *…de l’océan. …de la nuit.* |
-| Répétition | Allitération (C) / Assonance (V) | *le ramage, le remplissage* |
+| Répétition | Allitération (C) / Assonance (V) | *« Pour qui sont ces serpents qui sifflent sur vos têtes ? »* (Racine, [s]) |
 | Pensée | Question rhétorique | *Et pourquoi pas, après tout ?* |
 :::
 

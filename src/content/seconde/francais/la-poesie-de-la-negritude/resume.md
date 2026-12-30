@@ -25,7 +25,7 @@ Mouvement francophone né à Paris, forgé par **Césaire** (*L’Étudiant noir
 | --- | --- | --- | --- |
 | **Césaire** | Martinique | *Cahier d’un retour au pays natal* (1939) | révolte, verset |
 | **Senghor** | **Joal (Sénégal)** | *Chants d’ombre* (1945), *Éthiopiques* (1956) | célébration, dialogue |
-| **Damas** | Guyane | *Pigments* (1937) | dérision, créole |
+| **Damas** | Guyane | *Pigments* (1937) | dérision, jazz |
 :::
 
 :::formule Les dates fondateurs
@@ -36,7 +36,7 @@ Mouvement francophone né à Paris, forgé par **Césaire** (*L’Étudiant noir
 - **Verset** : vers très longs, sans rime (Césaire).
 - **Incantation** : anaphores, répétitions, rythme de la parole.
 - **Lexique sensoriel** : couleurs, odeurs, musiques.
-- **Emprunts** : mots africains, créole, wolof ; néologismes.
+- **Emprunts** : mots africains (wolof, sérère…) ; néologismes.
 :::
 
 :::formule Le combat et ses critiques

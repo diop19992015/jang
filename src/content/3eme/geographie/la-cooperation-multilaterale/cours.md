@@ -106,7 +106,7 @@ Communauté économique des États de l'Afrique de l'Ouest, créée le **28 mai 
 - Membre **fondateur de l'OUA (1963)** puis de l'**Union africaine (2002)** : le Sénégal a d'ailleurs présidé l'UA en 2016-2017.
 - Membre de la **CEDEAO depuis 1975** et de l'**UEMOA depuis 1994** : le traité fondateur de l'UEMOA a été signé à **Dakar** le 10 janvier 1994.
 - Le Sénégal **héberge le siège de l'OMVS et de l'OMVG** : sa capitale est donc un siège de décision pour toute l'Afrique de l'Ouest.
-- En **2003**, le Sénégal a atteint le **point d'achèvement de l'initiative d'allègement de la dette des pays pauvres** (PPTE), avec le FMI et la Banque mondiale : une partie de sa dette a été annulée.
+- En **2004**, le Sénégal a atteint le **point d'achèvement de l'initiative d'allègement de la dette des pays pauvres** (PPTE), avec le FMI et la Banque mondiale : une partie de sa dette a été annulée.
 - De nombreux projets sénégalais sont financés par la coopération multilatérale : routes et écoles avec la Banque mondiale, vaccinations avec l'OMS et l'UNICEF, agriculture et eau avec le PNUD et l'Union européenne.
 :::
 

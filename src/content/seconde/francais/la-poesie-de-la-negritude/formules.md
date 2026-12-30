@@ -25,7 +25,7 @@
 | --- | --- | --- | --- |
 | Origine | Martinique | **Joal (Sénégal)** | Guyane |
 | Œuvre clé | *Cahier* (1939) | *Chants d’ombre* (1945), *Éthiopiques* (1956) | *Pigments* (1937) |
-| Forme | **verset**, prose poétique | sonnet, strophes, vers courts | poèmes brefs, créole |
+| Forme | **verset**, prose poétique | sonnet, strophes, vers courts | poèmes brefs, jazz |
 | Ton | révolte, invective | célébration, sagesse | dérision, satire |
 | Combat | colonialisme, mémoire | dignité, dialogue des cultures | langue parlée, identité |
 :::
@@ -33,7 +33,7 @@
 :::formule Les mots-clés de chacun
 - **Césaire** : *retour, racines, servitude, piété, négritude, colonialisme*.
 - **Senghor** : *beauté, sagesse, universalisme, humour, émotion, Joal*.
-- **Damas** : *pigments, créole, enfance, dérision, identité*.
+- **Damas** : *pigments, jazz, enfance, dérision, identité*.
 :::
 
 ## Les formes et la langue
@@ -45,8 +45,8 @@
 | **Anaphore / répétition** | incantation, martèlement | *où je suis… où je suis…* |
 | **Apostrophe** | adresse à la terre, au pays, au lecteur | *Sœurs de notre race…* |
 | **Métaphore filée** | image qui porte tout un passage | le sang, la terre, la nuit |
-| **Emprunt linguistique** | réenracinement | mots wolof, créole, latins |
-| **Néologisme** | dire l’inédit | mots-valises de Césaire |
+| **Emprunt linguistique** | réenracinement | mots wolof, sérères, rares |
+| **Néologisme** | dire l’inédit | néologismes de Césaire |
 | **Accumulation** | richesse, catalogue sensoriel | couleurs, odeurs, saveurs |
 :::
 

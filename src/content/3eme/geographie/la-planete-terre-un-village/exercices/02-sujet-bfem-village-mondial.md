@@ -22,14 +22,14 @@ Aïssatou est commerçante à Dakar. Elle achète des tissus fabriqués en Chine
 
 **Analyse de documents (8 points).**
 
-*Document 1.* « Depuis 1989, le commerce mondial a été multiplié par trois. Les grandes entreprises produisent dans un pays les pièces qui seront assemblées dans un autre et vendues sur un troisième marché. Ce sont les chaînes de valeur mondiales. »
-(D'après un rapport du Commerce mondial)
+*Document 1.* « Depuis le début des années 1990, le commerce mondial a été multiplié par plus de trois. Les grandes entreprises produisent dans un pays les pièces qui seront assemblées dans un autre et vendues sur un troisième marché. Ce sont les chaînes de valeur mondiales. »
+(Texte d'entraînement, d'après les analyses de l'Organisation mondiale du commerce)
 
 *Document 2.* « Les émissions de gaz à effet de serre ont fait monter la température moyenne de la planète d'environ 1,1 °C depuis l'ère préindustrielle. Le niveau de la mer monte, les sécheresses s'intensifient. L'accord de Paris, signé en 2015, engage les États à limiter le réchauffement à +2 °C, avec un objectif de +1,5 °C. »
-(D'après un rapport du GIEC)
+(Texte d'entraînement, d'après les rapports du GIEC)
 
 *Document 3.* « En 2020, la pandémie de COVID-19 a provoqué la fermeture des frontières, l'arrêt de nombreux vols et une récession économique mondiale. La réponse sanitaire a nécessité la coopération de l'OMS et le partage des vaccins à travers l'initiative COVAX. »
-(D'après l'Organisation mondiale de la santé)
+(Texte d'entraînement, d'après l'Organisation mondiale de la santé)
 
 4. D'après le document 1, à partir de quelle date la mondialisation s'est-elle beaucoup intensifiée ? (1 pt)
 5. Expliquez, d'après ce même document, ce qu'est une « chaîne de valeur mondiale ». (2 pts)
@@ -63,7 +63,7 @@ L'interdépendance est la situation où les pays dépendent les uns des autres (
 
 **4. Date d'accélération (1 pt).**
 
-À partir de **1989** (ou 1989-1991 : chute du mur de Berlin et de l'URSS) (1 pt).
+À partir du **début des années 1990** (1989-1991 : chute du mur de Berlin et de l'URSS) (1 pt).
 
 **5. Les chaînes de valeur mondiales (2 pts).**
 

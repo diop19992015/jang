@@ -23,13 +23,13 @@ Awa et son frère Karim habitent un village de la région de Tambacounda. Chaque
 **Analyse de documents (8 points).**
 
 *Document 1.* « Le port de Dakar, situé à l'extrémité occidentale du continent africain, accueille des navires venus d'Europe, d'Amérique et d'Asie. Il traite des conteneurs, des céréales et des produits pétroliers et dessert un arrière-pays qui va de la Gambie au Mali. Un nouveau terminal est en construction à Ndayane pour augmenter sa capacité. »
-(D'après le Port autonome de Dakar)
+(Texte d'entraînement, d'après le Port autonome de Dakar)
 
 *Document 2.* « Ouvert en décembre 2017, l'aéroport international Blaise Diagne, situé à Ndiass à 47 kilomètres de Dakar, a remplacé l'ancien aéroport de Dakar-Yoff. Il reçoit les vols en provenance d'Europe, d'Afrique et du Moyen-Orient et exporte chaque nuit des produits maraîchers et de la pêche vers les marchés européens. »
-(D'après la presse sénégalaise)
+(Texte d'entraînement, d'après la presse sénégalaise)
 
 *Document 3.* « En 2023, la grande majorité des Sénégalais dispose d'un téléphone mobile. Les câbles sous-marins SAT-3 et ACE atterrissent sur les côtes sénégalaises. Cependant, seules les grandes villes bénéficient d'un accès fiable au haut débit : dans les villages, l'accès reste coûteux et le réseau irrégulier. »
-(D'après un rapport sur le numérique en Afrique de l'Ouest)
+(Texte d'entraînement, d'après un rapport sur le numérique en Afrique de l'Ouest)
 
 4. D'après le document 1, qu'est-ce qu'un hinterland ? Précisez-le pour le port de Dakar. (2 pts)
 5. D'après le document 2, deux avantages du transport aérien pour le Sénégal. (2 pts)

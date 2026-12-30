@@ -27,7 +27,7 @@ On reproche aux écrans de nous avoir désappris à lire longuement. C'est vrai,
 
 **Résumé-modèle :**
 
-Accusés de nous désapprendre la lecture longue, les écrans ne font que rejoindre une longue histoire : le livre n'a jamais été seul. Après la voix vinrent le rouleau, le codex, puis l'archive numérique, et chaque support fut accusé de tuer le précédent, sans que la lecture disparaisse. Ce qui la fait, ce n'est pas le papier : c'est l'attention qu'un esprit consent à donner à un autre esprit, un pari sur l'autre et un temps volé aux affaires. Il ne faut donc pas pleurer le papier, mais défendre l'attention, car un peuple qui la perd perd sa mémoire — et se laisse alors raconter son histoire par d'autres.
+Accusés de nous désapprendre la lecture longue, les écrans ne font que rejoindre une longue histoire : le livre n'a jamais été seul. Après la voix vinrent le rouleau, le codex, puis l'archive numérique, et chaque support fut accusé de tuer le précédent, sans que la lecture disparaisse. Ce qui la fait, ce n'est pas le papier : c'est l'attention qu'un esprit consent à donner à un autre esprit, un pari sur l'autre et un temps volé aux affaires. Il ne faut donc pas pleurer le papier, mais défendre l'attention, car un peuple qui la perd, perd sa mémoire — et se laisse alors raconter son histoire par d'autres.
 
 *(106 mots — marge respectée : 90 à 110.)*
 

@@ -26,7 +26,7 @@ La **négritude** est le mouvement littéraire et intellectuel né à Paris dans
 | --- | --- | --- | --- |
 | **Aimé Césaire** (1913-2008) | Martinique | *Cahier d’un retour au pays natal* (1939), *Discours sur le colonialisme* (1950) | la révolte, l’invective, le verset |
 | **Léopold Sédar Senghor** (1906-2001) | **Joal (Sénégal)** | *Chants d’ombre* (1945), *Hosties noires* (1948), *Éthiopiques* (1956) | la sagesse, la sensualité, le dialogue des cultures |
-| **Léon-Gontran Damas** (1912-1978) | Guyane | *Pigments* (1937), *Black-Label* (1956) | la langue parlée, la dérision, le rhythme du créole |
+| **Léon-Gontran Damas** (1912-1978) | Guyane | *Pigments* (1937), *Black-Label* (1956) | la langue parlée, la dérision, le rythme du jazz |
 :::
 
 :::remarque Un trio parisien
@@ -71,8 +71,8 @@ Né en **1935** dans *L’Étudiant noir* : Césaire reprend le mot péjoratif �
 | **Verset** | vers très longs, sans rime, souffle de la prose | Césaire, *Cahier* |
 | **Incantation** | répétitions, anaphores, rythme de la parole | Senghor, Césaire |
 | **Lexique sensoriel** | couleurs, odeurs, goûts, musique | *Éthiopiques* |
-| **Emprunts aux langues noires** | mots africains, créole, wolof | Damas, Césaire |
-| **Néologismes et mots-valises** | invention par la langue | Césaire (*la piété surnuméraire*) |
+| **Emprunts aux langues noires** | mots africains (wolof, sérère…), termes rares | Senghor, Césaire |
+| **Néologismes** | invention par la langue | Césaire (*« la vieille négritude progressivement se cadavérise »*) |
 | **Images denses** | métaphores filées, accumulations | tout le mouvement |
 :::
 

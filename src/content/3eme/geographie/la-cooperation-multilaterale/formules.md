@@ -53,7 +53,7 @@ Un seul « non » d'un des 5 membres permanents suffit à bloquer une résolutio
 | 1994 | traité de l'UEMOA signé à Dakar |
 | 1995 | création de l'OMC (Genève) |
 | 9 juillet 2002 | lancement de l'UA à Durban (siège : Addis-Abeba) |
-| 2003 | le Sénégal atteint le point d'achèvement de l'allègement de la dette (PPTE) |
+| 2004 | le Sénégal atteint le point d'achèvement de l'allègement de la dette (PPTE) |
 | 2015 | accord de Paris sur le climat |
 | 2015-2030 | Objectifs de développement durable (ODD) |
 :::
@@ -68,7 +68,7 @@ Un seul « non » d'un des 5 membres permanents suffit à bloquer une résolutio
 | CEDEAO | membre depuis 1975 |
 | UEMOA | membre ; traité signé à Dakar en 1994 |
 | OMVS / OMVG | **sièges à Dakar** ; le Sénégal héberge les décisions sur les fleuves Sénégal et Gambie |
-| FMI / Banque mondiale | membres ; allègement de la dette obtenu en 2003 |
+| FMI / Banque mondiale | membres ; allègement de la dette obtenu en 2004 |
 | OMS / UNICEF / PNUD | projets de santé, d'éducation et de développement au Sénégal |
 :::
 
