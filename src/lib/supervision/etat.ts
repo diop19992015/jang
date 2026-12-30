@@ -170,7 +170,9 @@ export function evaluer(
     nom:
       contexte.paiement === "paydunya"
         ? "Paiements PayDunya"
-        : "Paiements Wave",
+        : contexte.paiement === "wave"
+          ? "Paiements Wave"
+          : "Paiements",
     niveau: niveauPaiement,
     etat: contexte.paiementTest
       ? "Mode test"

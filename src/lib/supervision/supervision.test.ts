@@ -60,6 +60,15 @@ test("base injoignable, fournisseur en panne et paiements bloqués déclenchent 
   assert.ok(alertes.some((a) => a.message.includes("DeepSeek")));
 });
 
+test("la carte des paiements nomme le moyen configuré, sans en supposer un", () => {
+  const nom = (paiement: Contexte["paiement"]) =>
+    evaluer(instantaneVide(), contexte({ paiement })).services.find((s) => s.id === "paiements")?.nom;
+  assert.equal(nom("wave"), "Paiements Wave");
+  assert.equal(nom("paydunya"), "Paiements PayDunya");
+  assert.equal(nom(null), "Paiements");
+  assert.equal(nom("simulation"), "Paiements");
+});
+
 test("Gemini proche de sa limite par minute : alerte palier payant", () => {
   const instantane = lireInstantane({ ia: { gemini_15: 15 * 13 } });
   const { alertes } = evaluer(instantane, contexte());
