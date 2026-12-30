@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import {
   Check,
   CircleCheck,
@@ -13,6 +13,7 @@ import {
 import { Markdown } from "@/components/markdown/markdown";
 import { useProgress } from "@/components/providers/progress-provider";
 import { Button } from "@/components/ui/button";
+import { melangerQuestion } from "@/lib/content/quiz";
 import { fr } from "@/lib/i18n/fr";
 import { cn, formatScore } from "@/lib/utils";
 import type { QuizQuestion } from "@/lib/types";
@@ -74,7 +75,13 @@ export function QuizRunner({
   const [score, setScore] = useState(0);
   const [termine, setTermine] = useState(false);
 
-  const question = questions[index];
+  // Autre ordre des choix à chaque nouvel essai.
+  const [essai, setEssai] = useState(0);
+  const melangees = useMemo(
+    () => questions.map((item) => melangerQuestion(item, essai)),
+    [questions, essai],
+  );
+  const question = melangees[index];
   const record = progress.quiz[chapitreId];
   const reussi = questions.length > 0 && score / questions.length >= 0.75;
 
@@ -101,6 +108,7 @@ export function QuizRunner({
   };
 
   const recommencer = () => {
+    setEssai((current) => current + 1);
     setIndex(0);
     setChoix(null);
     setValide(false);
