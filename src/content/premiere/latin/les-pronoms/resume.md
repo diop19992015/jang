@@ -29,5 +29,5 @@ Genre et nombre de l'antécédent ; cas selon sa fonction dans la relative. Rela
 
 1. Traduire *se* par « lui » quand il désigne un autre personnage que le sujet.
 2. Accorder le cas du relatif avec l'antécédent (*civem, qui…* : *qui* reste au nominatif s'il est sujet).
-3. Confondre *quae* (nominatif féminin singulier ou neutre pluriel) : regarde le verbe de la relative.
+3. Confondre *quae* (nominatif féminin singulier ou pluriel, nominatif ou accusatif neutre pluriel) : regarde le verbe de la relative.
 4. Ne pas rendre la nuance péjorative de *iste* chez Cicéron.
