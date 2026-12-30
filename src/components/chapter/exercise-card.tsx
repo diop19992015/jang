@@ -147,7 +147,7 @@ export const ExerciseCard = memo(function ExerciseCard({
             "inline-flex min-h-10 items-center gap-1.5 rounded-full px-3.5 py-1.5 text-[0.74rem] font-medium transition-colors sm:min-h-0 sm:px-3",
             solutionVisible
               ? "border border-line text-ink-soft hover:text-ink"
-              : "bg-[var(--accent-strong)] text-[var(--accent-contrast)]",
+              : "bg-[var(--accent)] text-[var(--accent-contrast)]",
           )}
         >
           {solutionVisible ? <EyeOff size={12} aria-hidden="true" /> : <Eye size={12} aria-hidden="true" />}

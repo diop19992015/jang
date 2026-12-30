@@ -187,14 +187,16 @@ export function useUi() {
   return context;
 }
 
-export function useIsMobile() {
+/** Vrai si l'écran fait au plus `largeurMax` pixels de large (téléphone par défaut). */
+export function useIsMobile(largeurMax = 767) {
+  const requete = `(max-width: ${largeurMax}px)`;
   return useSyncExternalStore(
     (onStoreChange) => {
-      const media = window.matchMedia("(max-width: 767px)");
+      const media = window.matchMedia(requete);
       media.addEventListener("change", onStoreChange);
       return () => media.removeEventListener("change", onStoreChange);
     },
-    () => window.matchMedia("(max-width: 767px)").matches,
+    () => window.matchMedia(requete).matches,
     () => false,
   );
 }
