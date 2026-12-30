@@ -4,7 +4,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { useEffect, useState } from "react";
 
-import { FilleOrdinateur } from "@/components/dashboard/etudiants";
+import { Etudiante } from "@/components/dashboard/etudiants";
 import { useProgress } from "@/components/providers/progress-provider";
 import { fr } from "@/lib/i18n/fr";
 import { choisirQuizDuJour, type TirageQuiz } from "@/lib/quiz-du-jour";
@@ -41,11 +41,11 @@ export function QuizDuJour({ date, chapitres }: { date: string; chapitres: Chapt
       aria-labelledby="quiz-du-jour"
       className="glass relative flex items-stretch gap-5 overflow-hidden pr-4 sm:gap-6 sm:pr-6"
     >
-      {/* L'élève aux tresses, cadrée sur le visage. Le fond menthe garde ses
+      {/* L'étudiante, cadrée sur le visage. Le fond menthe garde ses
           contours noirs visibles dans le thème sombre. */}
       <div className="carte-menthe relative w-[6.4rem] shrink-0 bg-[var(--carte-bg)] sm:w-[8.5rem]">
-        <FilleOrdinateur
-          viewBox="150 0 146 182"
+        <Etudiante
+          viewBox="36 8 128 170"
           preserveAspectRatio="xMidYMax slice"
           className="pointer-events-none absolute inset-0 h-full w-full"
         />

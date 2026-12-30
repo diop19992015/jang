@@ -12,7 +12,7 @@ import {
   X,
 } from "lucide-react";
 
-import { EleveFete, FilleOrdinateur, GarconLivre } from "@/components/dashboard/etudiants";
+import { Etudiant, Etudiante, EtudianteBravo } from "@/components/dashboard/etudiants";
 import { Markdown } from "@/components/markdown/markdown";
 import { useProgress } from "@/components/providers/progress-provider";
 import { Button } from "@/components/ui/button";
@@ -128,9 +128,9 @@ export function QuizRunner({
 
   if (termine) {
     const moyen = !reussi && score / questions.length >= 0.5;
-    const Dessin = moyen ? FilleOrdinateur : GarconLivre;
+    const Dessin = moyen ? Etudiante : Etudiant;
     const dessinClasse =
-      "pointer-events-none absolute bottom-0 right-0 h-auto w-[50%] sm:h-[94%] sm:w-auto";
+      "pointer-events-none absolute bottom-0 right-0 h-auto w-[45%] sm:h-[94%] sm:w-auto";
     return (
       <div
         className={cn(
@@ -208,7 +208,7 @@ export function QuizRunner({
         </div>
 
         {reussi ? (
-          <EleveFete note={Math.round((score / questions.length) * 20)} className={dessinClasse} />
+          <EtudianteBravo note={Math.round((score / questions.length) * 20)} className={dessinClasse} />
         ) : (
           <Dessin className={dessinClasse} />
         )}

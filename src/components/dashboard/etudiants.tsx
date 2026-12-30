@@ -3,435 +3,478 @@ import type { SVGProps } from "react";
 /**
  * Portraits d'élèves du tableau de bord et des résultats de quiz.
  *
- * Trois scènes, deux jeunes adultes : une étudiante aux longues nattes, un
- * étudiant à lunettes. Illustration éditoriale plutôt que dessin animé :
- * proportions réalistes, trait fin, trois valeurs de peau (ombre, ton, lumière)
- * et vêtements d'aujourd'hui. Les couleurs sont fixes (indépendantes du thème) :
- * les fiches colorées qui les portent ne changent pas non plus.
- * Purement décoratives : `aria-hidden` et non focusables.
+ * Deux élèves sénégalais, dessinés façon manga réaliste : contours bruns et
+ * fins, regard travaillé, ombres nettes. Elle : tresses relevées en chignon,
+ * blouse en wax. Lui : l'intello à lunettes, tunique à motifs géométriques et
+ * col brodé. Les tresses sont calculées, ce qui évite d'écrire des centaines
+ * de tracés à la main.
  *
- * Tout est en SVG dans la page : quelques kilo-octets, net sur tous les écrans,
- * et rien à télécharger en plus quand le réseau est faible.
+ * Couleurs fixes, indépendantes du thème : les fiches colorées qui les portent
+ * ne changent pas non plus. Décoratifs : `aria-hidden` et non focusables.
  */
-
-const ENCRE = "#1c1310";
-const PEAU = "#93593a";
-const PEAU_OMBRE = "#6d3d26";
-const PEAU_LUMIERE = "#b57650";
-const LEVRE = "#7a3630";
-const LEVRE_CLAIRE = "#a9574c";
-const OEIL = "#f6eee4";
-const CHEVEU = "#1a1412";
-const CHEVEU_REFLET = "#57453b";
-const VIOLET = "#6d5ce6";
-const VIOLET_OMBRE = "#4a3cb8";
-const VIOLET_CLAIR = "#8d80f7";
-const OR = "#e9b949";
-const CORAIL = "#e2574a";
-const CORAIL_OMBRE = "#b83d33";
-const PAPIER = "#fffaf0";
-const PAPIER_OMBRE = "#ddd3c2";
-const ARDOISE = "#2c2f3a";
 
 type Props = SVGProps<SVGSVGElement>;
 
-function Base({ children, ...props }: Props) {
+const TRAIT = "#32170c";
+const PEAU = "#84512f";
+const OMBRE = "#5f361f";
+const CLAIR = "#ad744b";
+const CHEVEU = "#1f1310";
+const CHEVEU_TRAIT = "#0d0706";
+const CHEVEU_CLAIR = "#6b4a38";
+const INDIGO = "#1a2160";
+const BRIQUE = "#6b2114";
+const OR = "#f2c14b";
+const OR_TRAIT = "#8a5a14";
+const PERLE = "#ef6a4c";
+const PERLE_TRAIT = "#8c2f22";
+
+const n = (valeur: number) => Math.round(valeur * 10) / 10;
+
+/**
+ * Une tresse le long d'une courbe : deux rangs de maillons inclinés, en épi.
+ * `courbe` donne le point pour t de 0 à 1.
+ */
+function tresse(courbe: (t: number) => [number, number], maillons: number, largeur: number) {
+  const pas = 1 / maillons;
+  let ame = "";
+  let mailles = "";
+  let reflets = "";
+  for (let i = 0; i <= maillons; i += 1) {
+    const [x, y] = courbe(i * pas);
+    ame += `${i ? "L" : "M"}${n(x)} ${n(y)}`;
+    if (i === maillons) break;
+    const [ax, ay] = courbe((i + 0.5) * pas);
+    const [bx, by] = courbe((i + 1) * pas);
+    const sens = Math.atan2(by - y, bx - x);
+    const long = Math.hypot(bx - x, by - y) * 0.95;
+    for (const cote of [-1, 1]) {
+      const cx = ax - Math.sin(sens) * cote * largeur * 0.26;
+      const cy = ay + Math.cos(sens) * cote * largeur * 0.26;
+      const angle = sens - cote * 0.62;
+      const dx = Math.cos(angle) * long * 0.62;
+      const dy = Math.sin(angle) * long * 0.62;
+      const forme = `${n(long * 0.62)} ${n(largeur * 0.25)} ${Math.round((angle * 180) / Math.PI)}`;
+      mailles += `M${n(cx - dx)} ${n(cy - dy)}A${forme} 1 1 ${n(cx + dx)} ${n(cy + dy)}A${forme} 1 1 ${n(cx - dx)} ${n(cy - dy)}Z`;
+      reflets += `M${n(cx - dx * 0.5)} ${n(cy - dy * 0.5)}L${n(cx + dx * 0.45)} ${n(cy + dy * 0.45)}`;
+    }
+  }
+  return { ame, mailles, reflets, largeur };
+}
+
+/** Courbe de Bézier passant par un départ, deux poignées et une arrivée. */
+function bezier(a: number[], b: number[], c: number[], d: number[]) {
+  return (t: number): [number, number] => {
+    const u = 1 - t;
+    const mele = (i: number) =>
+      u * u * u * a[i] + 3 * u * u * t * b[i] + 3 * u * t * t * c[i] + t * t * t * d[i];
+    return [mele(0), mele(1)];
+  };
+}
+
+function Tresse({ ame, mailles, reflets, largeur }: ReturnType<typeof tresse>) {
+  return (
+    <g>
+      <path d={ame} stroke={CHEVEU_TRAIT} strokeWidth={largeur * 0.8} />
+      <path d={mailles} fill={CHEVEU} stroke={CHEVEU_TRAIT} strokeWidth="0.9" />
+      <path d={reflets} stroke={CHEVEU_CLAIR} strokeWidth="1.3" />
+    </g>
+  );
+}
+
+/** Œil gauche ; `m = -1` donne le droit (la lumière reste du même côté). */
+function Oeil({ x, y, m = 1, f, rieur }: { x: number; y: number; m?: 1 | -1; f?: boolean; rieur?: boolean }) {
+  return (
+    <g transform={`translate(${x} ${y}) scale(${m * (f ? 1.14 : 1.06)} ${f ? 1.14 : 1.06})`} stroke="none">
+      <path d="M-12.5 1.5C-9 -7.5 4 -9.5 11.5 2.5C6 8 -7 8.5 -12.5 1.5Z" fill="#fffaf5" />
+      <path d="M-12.5 1.5C-9 -7.5 4 -9.5 11.5 2.5C4 -4.5 -6 -4 -12.5 1.5Z" fill="#d9c3b4" />
+      <g transform={`scale(${m} 1)`}>
+        <ellipse cx={-0.5 * m} cy="0" rx="6" ry="7" fill="#3a1a0d" />
+        <path d="M-5.5 2A6 7 0 0 0 5 2C2.5 -0.5 -3 -0.5 -5.5 2Z" fill="#8a4c25" />
+        <circle cx={-0.5 * m} cy="0.2" r="3" fill="#160804" />
+        <ellipse cx="-2.6" cy="-3" rx="2.1" ry="2.4" fill="#fff" />
+        <circle cx="2.4" cy="3" r="1.1" fill="#fff" opacity="0.85" />
+      </g>
+      {rieur && <path d="M-13 3.5C-7 5.5 5 5.8 12 3.5L11 9C4 10.5 -7 10.5 -13 7Z" fill={PEAU} />}
+      <path d={f ? "M-18.5 -2.5C-15 -2 -13.5 -2 -12.5 -3.5C-8 -11.5 5 -13 12.5 3C6 -6 -5 -7 -12 1.5C-14.5 1 -16.5 0 -18.5 -2.5Z" : "M-14 1.5C-9 -10.5 5 -11.5 12.5 3C6 -6 -5 -6.5 -14 1.5Z"} fill="#25100a" />
+      <path d={rieur ? "M-11 4.5C-6 6 4 6.3 10 4.3" : "M-9 6C-5 8.3 3 8.3 8 5.5"} fill="none" stroke={TRAIT} strokeWidth="1.1" strokeLinecap="round" />
+      <path d="M-11 -9.5C-6 -14.5 4 -14 9 -8" fill="none" stroke={OMBRE} strokeWidth="1.3" strokeLinecap="round" />
+    </g>
+  );
+}
+
+/** Visage centré entre les yeux (0, 0), menton vers y = 68. `f` : l'étudiante. */
+function Visage({ f = false, rieur = false }: { f?: boolean; rieur?: boolean }) {
+  const face = f
+    ? "M-43 -26C-46 -4 -44 12 -39 26C-33 42 -18 58 -7 64C-2.5 66 2.5 66 7 64C18 58 33 42 39 26C44 12 46 -4 43 -26C40 -58 -40 -58 -43 -26Z"
+    : "M-45 -26C-47 -4 -46 14 -43 30C-40 44 -28 58 -15 65.5C-7 69.5 7 69.5 15 65.5C28 58 40 44 43 30C46 14 47 -4 45 -26C42 -60 -42 -60 -45 -26Z";
+  return (
+    <g>
+      <path d={face} fill={PEAU} stroke={TRAIT} strokeWidth="1.8" />
+      <g stroke="none">
+        <path d={f ? "M43 -26C46 -4 44 12 39 26C33 42 18 58 7 64C4 65.5 0 66 -3 65.5C13 56 26 42 30 26C35 9 36 -8 33 -26Z" : "M45 -26C47 -4 46 14 43 30C40 44 28 58 15 65.5C9 68.5 2 69 -3 68.5C15 61 31 46 34 29C37 10 38 -8 35 -26Z"} fill={OMBRE} opacity="0.6" />
+        <path d="M-44 -30C-30 -52 30 -52 44 -30C45 -24 45 -18 45 -14C36 -34 -30 -36 -45 -12C-46 -18 -45 -24 -44 -30Z" fill={OMBRE} opacity="0.5" />
+        <ellipse cx="-29" cy="17" rx="11" ry="7" fill="url(#kj-joue)" />
+        <ellipse cx="29" cy="17" rx="11" ry="7" fill="url(#kj-joue)" />
+        <path d="M-38 8C-34 5 -26 6 -23 9C-26 12 -34 13 -38 8Z" fill={CLAIR} opacity="0.65" />
+      </g>
+      {/* Nez */}
+      <g transform={f ? "translate(0 4) scale(0.8 0.86)" : undefined}>
+        <g stroke="none">
+          <path d="M3 -2C4 8 6 16 10 21C12 25 9 28 5 27C4 18 1 8 0 0Z" fill={OMBRE} opacity="0.35" />
+          <path d="M-3.5 4C-4.5 11 -5 16 -4 20C-2 22.5 1 22.5 2 20C1 15 0 9 -0.5 4Z" fill={CLAIR} opacity="0.55" />
+          <path d="M-7 27C-5.5 25.5 -3.5 26 -2.5 27.8C-4 28.6 -6 28.5 -7 27ZM3.5 27.8C4.5 26 6.5 25.5 8 27C7 28.5 5 28.6 3.5 27.8Z" fill="#2a110a" />
+        </g>
+        <path d="M-11 20.5C-15.5 24 -14 29.5 -9 28.8M-3 29.8C-1 31 2 31 4 29.8M12 20.5C16.5 24 15 29.5 10 28.8" fill="none" stroke={TRAIT} strokeWidth="1.3" strokeLinecap="round" />
+      </g>
+      <Oeil x={-20.5} y={0} f={f} rieur={rieur} />
+      <Oeil x={20.5} y={0} m={-1} f={f} rieur={rieur} />
+      <path d={f ? "M-35 -12C-29 -20 -18 -21 -9 -16C-17 -17.5 -27 -16.5 -34 -11ZM35 -12C29 -20 18 -21 9 -16C17 -17.5 27 -16.5 34 -11Z" : "M-36 -12C-31 -20 -18 -21 -8 -15.5L-9 -12C-18 -15.5 -28 -15 -35 -9.5ZM36 -12C31 -20 18 -21 8 -15.5L9 -12C18 -15.5 28 -15 35 -9.5Z"} fill={CHEVEU_TRAIT} stroke="none" />
+      {rieur ? (
+        <g strokeLinecap="round">
+          <path d="M-17 39C-8 42 9 42 18 39C16 51 8 56 0.5 56C-7 56 -15 51 -17 39Z" fill="#6b1f1b" stroke={TRAIT} strokeWidth="1.5" />
+          <path d="M-15.5 40C-7 42.5 8 42.5 16.5 40C16 43.5 15 45.5 14 47C6 48.5 -6 48.5 -13 47C-14.5 45 -15.2 42.5 -15.5 40Z" fill="#fff" />
+          <path d="M-7 54C-4 51 5 51 8 54C3 56.3 -2 56.3 -7 54Z" fill="#d8695f" />
+          <path d="M-8 60C-3 61.5 4 61.5 9 60" fill="none" stroke={OMBRE} strokeWidth="1.5" />
+          <path d="M-20 37C-19 39 -18 40 -16 40M21 37C20 39 19 40 17 40" fill="none" stroke={TRAIT} strokeWidth="1.5" />
+        </g>
+      ) : (
+        <g strokeLinecap="round">
+          <path d="M-14 41C-8 39.5 -3 37.8 0.5 39.3C4 37.8 9 39.5 15 41C9 44.5 -8 44.5 -14 41Z" fill={f ? "#8f3734" : "#6b3527"} />
+          <path d="M-12 42.5C-6 44.5 7 44.5 13 42.5C9 49.5 4 51 0.5 51C-3 51 -8 49.5 -12 42.5Z" fill={f ? "#bf5a52" : "#8d5140"} />
+          <path d="M-5 47.2C-2 46.4 3 46.4 6 47" stroke="#f0ab9c" strokeWidth="1.8" opacity={f ? 0.8 : 0.35} />
+          <path d="M-18 38C-14 42.5 -7 44 0.5 44C8 44 15 42.5 19 38" stroke={TRAIT} strokeWidth="1.6" />
+          <path d="M-4 55.5C-1 56.5 3 56.5 5 55.5" stroke={OMBRE} strokeWidth="1.5" />
+        </g>
+      )}
+    </g>
+  );
+}
+
+/** Le crâne, des tempes au sommet ; la lisière du front est nette. */
+const CALOTTE =
+  "M-46.5 2C-54 -42 -40 -82 0 -82C40 -82 54 -42 46.5 2C46 -16 44 -26 39 -35C26 -44 13 -47 0 -47C-13 -47 -26 -44 -39 -35C-44 -26 -46 -16 -46.5 2Z";
+
+/** Tresses collées, de la lisière du front jusqu'au chignon. */
+const COLLEES = [-1, 1].flatMap((cote) =>
+  [
+    [45, -9, 57, -50, 45, -72],
+    [42, -27, 50, -56, 36, -75],
+    [34.5, -37, 40, -60, 28, -78],
+    [25, -42, 29, -62, 20, -80],
+    [15, -45, 17, -64, 12, -81],
+    [5, -46.5, 6, -64, 4, -81],
+  ].map(([x, y, px, py, qx, qy]) =>
+    tresse(
+      bezier([x * cote, y], [px * cote, py], [qx * cote, qy], [qx * cote * 0.6, -85]),
+      6,
+      10,
+    ),
+  ),
+);
+
+/** Le chignon : des tresses enroulées, de l'extérieur vers le cœur. */
+const CHIGNON = [
+  { rx: 32, ry: 24, maillons: 17, largeur: 17 },
+  { rx: 18, ry: 13, maillons: 11, largeur: 15 },
+  { rx: 6, ry: 3.5, maillons: 5, largeur: 11 },
+].map(({ rx, ry, maillons, largeur }) =>
+  tresse(
+    (t) => [Math.cos(t * Math.PI * 2 + 2) * rx, -106 + Math.sin(t * Math.PI * 2 + 2) * ry],
+    maillons,
+    largeur,
+  ),
+);
+
+/** Fines tresses laissées libres devant les oreilles. */
+const LIBRES = [
+  tresse(bezier([-44, -20], [-60, 4], [-50, 34], [-57, 72]), 12, 7.6),
+  tresse(bezier([44, -20], [60, 4], [50, 34], [57, 72]), 12, 7.6),
+];
+
+function TeteElle({ rieur }: { rieur?: boolean }) {
+  return (
+    <g>
+      <ellipse cy="-106" rx="39" ry="31" fill={CHEVEU} stroke={CHEVEU_TRAIT} strokeWidth="1.8" />
+      {CHIGNON.map((t) => (
+        <Tresse key={t.ame} {...t} />
+      ))}
+      <path d="M-44 -2C-53 -7 -56 4 -53 13C-51 20 -46 23 -42 18ZM44 -2C53 -7 56 4 53 13C51 20 46 23 42 18Z" fill={OMBRE} />
+      <Visage f rieur={rieur} />
+      <path d={CALOTTE} fill={OMBRE} stroke={CHEVEU_TRAIT} strokeWidth="1.8" />
+      {COLLEES.map((t) => (
+        <Tresse key={t.ame} {...t} />
+      ))}
+      {/* Foulard en wax noué au pied du chignon */}
+      <path d="M-33 -88C-16 -77 16 -77 33 -88L37 -77C18 -65 -18 -65 -37 -77Z" fill="url(#kj-wax)" stroke={INDIGO} />
+      <path d="M-33 -85.5C-16 -74.5 16 -74.5 33 -85.5M-36 -79.5C-17 -67.5 17 -67.5 36 -79.5" stroke={OR} strokeWidth="1.4" />
+      {/* Boucles d'oreilles, puis les tresses libres et leurs bagues dorées */}
+      <path d="M-51 21a9 9.5 0 1 0 0.1 0M51 21a9 9.5 0 1 0 0.1 0" stroke={OR_TRAIT} strokeWidth="4.4" />
+      <path d="M-51 21a9 9.5 0 1 0 0.1 0M51 21a9 9.5 0 1 0 0.1 0" stroke={OR} strokeWidth="2.6" />
+      {LIBRES.map((t) => (
+        <Tresse key={t.ame} {...t} />
+      ))}
+      <path d="M-59 52L-51 53V59L-59 58ZM59 52L51 53V59L59 58ZM-61 71L-53 72V78L-61 77ZM61 71L53 72V78L61 77Z" fill={OR} stroke={OR_TRAIT} strokeWidth="1.2" />
+    </g>
+  );
+}
+
+/** Coupe de lui : boucles courtes sur le dessus, au contour bien net. */
+const DESSUS = (() => {
+  const bord = Array.from({ length: 12 }, (_, i) => {
+    const angle = Math.PI * (1.02 + (i / 11) * 0.96);
+    return [Math.cos(angle) * 49, -45 + Math.sin(angle) * 45];
+  });
+  let d = `M-41 -37L${n(bord[0][0])} ${n(bord[0][1])}`;
+  for (let i = 1; i < bord.length; i += 1) {
+    const rayon = n(Math.hypot(bord[i][0] - bord[i - 1][0], bord[i][1] - bord[i - 1][1]) * 0.6);
+    d += `A${rayon} ${rayon} 0 0 1 ${n(bord[i][0])} ${n(bord[i][1])}`;
+  }
+  return `${d}L41 -37C27 -44 13 -46 0 -46C-13 -46 -27 -44 -41 -37Z`;
+})();
+const BOUCLES = [
+  [-54, 40], [-62, 36], [-70, 29], [-78, 18],
+]
+  .flatMap(([y, demi], rang) =>
+    Array.from({ length: Math.floor((demi * 2) / 10.5) + 1 }, (_, i) => {
+      const x = -demi + i * 10.5 + (rang % 2) * 2;
+      return `M${n(x - 3.6)} ${n(y + (x * x) / 260 + 1.5)}a3.8 3.6 0 1 1 5.6 2.2a2 2 0 0 1 -2.4 -2.6`;
+    }),
+  )
+  .join("");
+
+function TeteLui() {
+  return (
+    <g>
+      <path d="M-45 -4C-54 -9 -57 2 -54 12C-52 20 -46 23 -42 18Z" fill={PEAU} />
+      <path d="M45 -4C54 -9 57 2 54 12C52 20 46 23 42 18Z" fill={OMBRE} />
+      <path d="M-50 1C-52 5 -50 11 -47 13M50 1C52 5 50 11 47 13" strokeWidth="1.2" />
+      <Visage />
+      {/* Dégradé des tempes, puis les boucles */}
+      <path d="M-46.5 4C-50 -16 -50 -36 -45 -50L-36 -40C-41 -30 -43 -12 -46.5 4ZM46.5 4C50 -16 50 -36 45 -50L36 -40C41 -30 43 -12 46.5 4Z" fill="#3a2217" stroke="none" />
+      <path d={DESSUS} fill={CHEVEU} stroke={CHEVEU_TRAIT} strokeWidth="1.8" />
+      <path d={BOUCLES} stroke={CHEVEU_CLAIR} strokeWidth="1.7" />
+      {/* Lunettes */}
+      <g stroke="#17120f" transform="translate(0 2.5)">
+        <path d="M-37 -5L-50 -2M37 -5L50 -2" strokeWidth="3.4" />
+        <rect x="-38" y="-12.5" width="33.5" height="29" rx="10.5" fill="#fff" fillOpacity="0.1" strokeWidth="2.6" />
+        <rect x="4.5" y="-12.5" width="33.5" height="29" rx="10.5" fill="#fff" fillOpacity="0.1" strokeWidth="2.6" />
+        <path d="M-4.5 -1C-2 -4 2 -4 4.5 -1" strokeWidth="3.4" />
+        <path d="M-33 7L-27 -8M-29 11L-26.5 5M9.5 7L15.5 -8M13.5 11L16 5" stroke="#fff" strokeWidth="2" opacity="0.6" />
+      </g>
+    </g>
+  );
+}
+
+/** Dégradé des joues et tissus, partagés par les trois dessins. */
+function Defs() {
+  return (
+    <defs>
+      <radialGradient id="kj-joue">
+        <stop offset="0" stopColor="#c8553a" stopOpacity="0.38" />
+        <stop offset="1" stopColor="#c8553a" stopOpacity="0" />
+      </radialGradient>
+      {/* Wax : médaillons perlés et feuilles sur indigo */}
+      <pattern id="kj-wax" width="36" height="36" patternUnits="userSpaceOnUse" patternTransform="rotate(12)" stroke="none">
+        <rect width="36" height="36" fill="#27318a" />
+        <circle cx="18" cy="18" r="14" stroke="#fff1d6" strokeWidth="2.6" strokeLinecap="round" strokeDasharray="0.1 6.183" />
+        <circle cx="18" cy="18" r="10.5" fill="#f2a233" />
+        <path d="M18 8.5L20.5 15.5L27.5 18L20.5 20.5L18 27.5L15.5 20.5L8.5 18L15.5 15.5Z" fill="#c93a2b" />
+        <circle cx="18" cy="18" r="3.2" fill="#fff1d6" />
+        <path d="M0 -7C5 -3 5 3 0 7C-5 3 -5 -3 0 -7ZM36 -7C41 -3 41 3 36 7C31 3 31 -3 36 -7ZM0 29C5 33 5 39 0 43C-5 39 -5 33 0 29ZM36 29C41 33 41 39 36 43C31 39 31 33 36 29Z" fill="#3fb9a4" />
+      </pattern>
+      {/* Motifs géométriques : triangles, chevrons et losanges */}
+      <pattern id="kj-geo" width="24" height="46" patternUnits="userSpaceOnUse" stroke="none">
+        <rect width="24" height="46" fill="#c2452b" />
+        <path d="M0 0H24V13H0Z" fill="#221815" />
+        <path d="M0 12L6 2L12 12ZM12 12L18 2L24 12Z" fill="#fff1d6" />
+        <path d="M3.5 12L6 7.5L8.5 12ZM15.5 12L18 7.5L20.5 12Z" fill="#c2452b" />
+        <path d="M0 13H24V16H0Z" fill="#f2a92f" />
+        <path d="M0 26L6 20L12 26L18 20L24 26" stroke="#f2a92f" strokeWidth="2.6" />
+        <path d="M12 30L18 36.5L12 43L6 36.5ZM0 30L6 36.5L0 43ZM24 30L18 36.5L24 43Z" fill="#221815" />
+        <path d="M12 33L15 36.5L12 40L9 36.5ZM0 33L3 36.5L0 40ZM24 33L21 36.5L24 40Z" fill="#3fb9a4" />
+      </pattern>
+    </defs>
+  );
+}
+
+function Dessin({ children, ...props }: Props) {
   return (
     <svg
       fill="none"
-      stroke={ENCRE}
-      strokeWidth="2"
+      stroke={TRAIT}
+      strokeWidth="1.5"
       strokeLinecap="round"
       strokeLinejoin="round"
       aria-hidden="true"
       focusable="false"
       {...props}
     >
+      <Defs />
       {children}
     </svg>
   );
 }
 
-/** Une natte : contour, mèche, puis la maille en pointillé clair. */
-function Natte({ d, l = 6, bague }: { d: string; l?: number; bague?: [number, number] }) {
+/** Collier de perles, ras de l'encolure. */
+function Collier({ d }: { d: string }) {
   return (
-    <g>
-      <path d={d} strokeWidth={l + 1.6} stroke="#000" />
-      <path d={d} strokeWidth={l} stroke={CHEVEU} />
-      <path
-        d={d}
-        strokeWidth={l * 0.62}
-        stroke={CHEVEU_REFLET}
-        strokeLinecap="butt"
-        strokeDasharray="1.3 3.4"
-      />
-      {bague && (
-        <circle cx={bague[0]} cy={bague[1]} r={l * 0.62} fill={OR} strokeWidth="1.4" />
-      )}
-    </g>
+    <>
+      <path d={d} stroke={PERLE_TRAIT} strokeWidth="4.2" strokeDasharray="0.1 4.8" />
+      <path d={d} stroke={PERLE} strokeWidth="3" strokeDasharray="0.1 4.8" />
+    </>
   );
 }
 
-/**
- * Visage de l'étudiante, centré entre les deux yeux (0, 0), menton vers y = 60.
- * `rire` : grand sourire franc ; sinon, sourire calme.
- */
-function VisageEtudiante({ rire = false }: { rire?: boolean }) {
+/** L'étudiante, ses cahiers contre elle. */
+export function Etudiante(props: Props) {
   return (
-    <g>
-      {/* Oreille et créole */}
-      <path d="M34 -4C41 -8 43 2 41 10C40 17 35 20 32 16Z" fill={PEAU_OMBRE} strokeWidth="1.8" />
-      <circle cx="38" cy="26" r="7.5" stroke={OR} strokeWidth="2.6" />
-      {/* Ovale du visage */}
-      <path
-        d="M-34 -22C-37 0 -36 14 -32 30C-28 45 -16 61 -3 61C12 61 27 46 32 30C36 14 38 -2 35 -22C31 -48 -30 -48 -34 -22Z"
-        fill={PEAU}
-      />
-      <g stroke="none">
-        {/* Ombre du côté droit et sous la pommette */}
-        <path
-          d="M35 -22C38 -2 36 14 32 30C27 46 12 61 -3 61C10 55 18 44 21 32C24 20 29 10 28 -6C27 -18 27 -28 30 -36C33 -32 34 -28 35 -22Z"
-          fill={PEAU_OMBRE}
-        />
-        {/* Lumière : front, pommette, menton */}
-        <path d="M-26 -30C-20 -38 -6 -40 4 -36C-4 -32 -18 -28 -26 -20Z" fill={PEAU_LUMIERE} opacity="0.75" />
-        <path d="M-31 12C-27 8 -19 9 -16 14C-18 21 -25 24 -29 22Z" fill={PEAU_LUMIERE} opacity="0.4" />
-        <path d="M-10 53C-6 50 0 50 3 53C0 57 -7 57 -10 53Z" fill={PEAU_LUMIERE} opacity="0.55" />
-        {/* Nez : arête claire, ombre du côté droit */}
-        <path d="M-7 -4C-8 6 -9 13 -8 19C-5 21 -3 20 -2 18C-4 10 -4 4 -4 -4Z" fill={PEAU_LUMIERE} opacity="0.85" />
-        <path d="M0 -6C0 4 1 12 5 18C8 22 5 26 1 25C-1 18 -3 6 -2 -6Z" fill={PEAU_OMBRE} opacity="0.7" />
-      </g>
-      <path d="M-14 21C-16 25 -12 28 -9 26C-6 29 -1 29 1 26C5 28 8 24 6 20" strokeWidth="1.7" />
-
-      {/* Sourcils */}
-      <path d="M-31 -11C-26 -18 -17 -18 -11 -13C-17 -15 -25 -14 -30 -9Z" fill={CHEVEU} stroke="none" />
-      <path d="M3 -13C10 -19 21 -18 26 -9C20 -14 11 -15 4 -11Z" fill={CHEVEU} stroke="none" />
-
-      {/* Yeux */}
-      {rire ? (
-        <>
-          <path d="M-29 1C-25 -6 -16 -6 -12 1C-17 3.5 -24 3.5 -29 1Z" fill={OEIL} strokeWidth="1.2" />
-          <path d="M4 1C8 -6 18 -6 23 1C18 3.5 9 3.5 4 1Z" fill={OEIL} strokeWidth="1.2" />
-          <circle cx="-20.5" cy="-1" r="3.7" fill="#2b1710" stroke="none" />
-          <circle cx="13" cy="-1" r="3.8" fill="#2b1710" stroke="none" />
-          <circle cx="-21.7" cy="-2.3" r="1.1" fill="#fff" stroke="none" />
-          <circle cx="11.8" cy="-2.3" r="1.1" fill="#fff" stroke="none" />
-          <path d="M-31 1C-26 -7 -16 -7 -11 1.500M3 1.500C8 -7 19 -7 24 1L27.5 -2" strokeWidth="2.5" />
-          <path d="M-25 6.500C-22 7.8 -18 7.8 -15 6.500M8 6.500C12 7.8 16 7.8 19 6.5" stroke={PEAU_OMBRE} strokeWidth="1.2" />
-          <path d="M-28 -6.500C-24 -10.5 -17 -10.5 -13 -6.500M6 -6.500C11 -10.5 19 -10.5 23 -6.5" stroke={PEAU_OMBRE} strokeWidth="1.3" />
-        </>
-      ) : (
-        <>
-          <path d="M-29 1C-25 -6 -16 -6 -12 1C-16 5 -25 5 -29 1Z" fill={OEIL} strokeWidth="1.2" />
-          <path d="M4 1C8 -6 18 -6 23 1C18 5 9 5 4 1Z" fill={OEIL} strokeWidth="1.2" />
-          <circle cx="-21.5" cy="0" r="4.2" fill="#2b1710" stroke="none" />
-          <circle cx="12" cy="0" r="4.3" fill="#2b1710" stroke="none" />
-          <circle cx="-22.8" cy="-1.6" r="1.2" fill="#fff" stroke="none" />
-          <circle cx="10.7" cy="-1.6" r="1.2" fill="#fff" stroke="none" />
-          <path d="M-31 0C-26 -7 -16 -7 -12 1M4 1C8 -7 19 -7 24 0L27.5 -3" strokeWidth="2.5" />
-          <path d="M-28 -6C-24 -10 -17 -10 -13 -6M6 -6C11 -10 19 -10 23 -6" stroke={PEAU_OMBRE} strokeWidth="1.3" />
-        </>
-      )}
-
-      {/* Bouche */}
-      {rire ? (
-        <>
-          <path d="M-21 35C-14 31.5 -7 31 -3 32.500C1 31 9 31.5 16 34.500C13 47 5 50 -2.5 50C-10 50 -18 47 -21 35Z" fill={LEVRE_CLAIRE} strokeWidth="1.3" />
-          <path d="M-18.5 36C-10 34.5 6 34.5 13.5 35.500C11 43 4 45 -2.5 45C-9 45 -16 43 -18.5 36Z" fill="#fff" strokeWidth="1.3" />
-          <path d="M-21 35C-14 31.5 -7 31 -3 32.500C1 31 9 31.5 16 34.500C6 34 -10 34 -21 35Z" fill={LEVRE} strokeWidth="1" />
-          <path d="M-24 34L-21 35M16 34.500L19 32.5" strokeWidth="1.8" />
-          <path d="M-26 31C-27 33 -27 36 -26 38M20 30C21.5 32 21.5 35 21 37" stroke={PEAU_OMBRE} strokeWidth="1.5" />
-        </>
-      ) : (
-        <>
-          <path d="M-17 38C-12 35 -7 33 -4 35C0 33 6 35 12 37C6 40 -10 41 -17 38Z" fill={LEVRE} strokeWidth="1.2" />
-          <path d="M-16 38.500C-10 41 6 40.5 11 37.500C8 46 2 48 -3 48C-8 48 -13 45 -16 38.500Z" fill={LEVRE_CLAIRE} strokeWidth="1.2" />
-          <path d="M-9 43C-6 44.5 -2 44.5 1 43.5" stroke="#c77a6c" strokeWidth="1.8" />
-          <path d="M-19 36.500L-17 38.500C-10 41 6 40.5 12 37L14.5 34.5" strokeWidth="1.8" />
-        </>
-      )}
-    </g>
-  );
-}
-
-/** Racines tirées en arrière, chignon haut, raies fines. */
-function CoiffureEtudiante() {
-  return (
-    <g>
-      <path d="M-20 -58C-32 -74 -20 -95 3 -95C27 -95 37 -76 25 -58Z" fill={CHEVEU} />
-      <path d="M-22 -72C-14 -60 18 -58 30 -72M-20 -80C-6 -68 20 -70 29 -80M-12 -89C-2 -80 14 -80 23 -88" stroke="#000" strokeWidth="1.8" />
-      <path
-        d="M-20 -67C-8 -58 16 -57 27 -67M-22 -76C-10 -64 19 -64 30 -76M-17 -85C-4 -74 16 -75 27 -84M-7 -92C0 -87 10 -87 17 -91"
-        stroke={CHEVEU_REFLET}
-        strokeWidth="2.2"
-        strokeDasharray="3 2.4"
-      />
-      <path
-        d="M-37 6C-46 -30 -36 -64 2 -66C40 -64 48 -28 38 8C37 -8 34 -22 24 -32C8 -40 -14 -38 -27 -28C-34 -20 -36 -8 -37 6Z"
-        fill={CHEVEU}
-      />
-      <path
-        d="M-33 -16C-34 -36 -24 -54 -8 -62M-24 -29C-22 -42 -14 -54 -3 -62M-11 -35C-9 -46 -4 -56 2 -63M3 -36C5 -46 6 -56 6 -63M16 -34C19 -44 16 -56 10 -62M28 -26C32 -38 26 -54 14 -62M36 -10C41 -28 36 -50 20 -61"
-        stroke={CHEVEU_REFLET}
-        strokeWidth="1.9"
-        strokeDasharray="3 2.2"
-      />
-      <path d="M-17 -60C-6 -55 12 -55 23 -59" stroke={ENCRE} strokeWidth="5.6" />
-      <path d="M-17 -60C-6 -55 12 -55 23 -59" stroke={OR} strokeWidth="3" />
-    </g>
-  );
-}
-
-/** L'étudiante au travail, devant son ordinateur. */
-export function FilleOrdinateur(props: Props) {
-  return (
-    <Base viewBox="0 0 360 300" {...props}>
-      <circle cx="226" cy="150" r="126" fill="#fff" opacity="0.2" stroke="none" />
-
-      {/* Nattes dans le dos */}
-      <Natte d="M252 96C274 120 272 160 282 206" />
-      <Natte d="M248 100C266 126 262 166 270 214" />
-      <Natte d="M192 104C178 130 184 166 172 208" />
-
+    <Dessin viewBox="0 0 200 300" {...props}>
       {/* Cou */}
-      <path d="M203 132V178C210 200 238 200 245 178V130Z" fill={PEAU} />
-      <path d="M203 146C214 160 234 158 245 140V168C236 176 214 172 203 158Z" fill={PEAU_OMBRE} stroke="none" />
+      <path d="M88 146C89 170 87 181 77 189L100 216L123 189C113 181 111 170 112 146Z" fill={PEAU} />
+      <path d="M88 156C94 167 106 167 112 156C112 170 114 182 123 189L112 202C112 186 98 180 88 170Z" fill={OMBRE} stroke="none" opacity="0.85" />
+      <path d="M82 192C87 196 92 198 96 198.5M118 192C113 196 108 198 104 198.5" strokeWidth="1" />
 
-      {/* Tee-shirt clair */}
-      <path d="M176 196L202 176C208 194 238 196 246 176L276 196L270 300H180Z" fill={PAPIER} />
-      <path d="M202 176C206 198 240 200 246 176" strokeWidth="5.5" strokeLinecap="butt" stroke={PAPIER_OMBRE} />
-      <path d="M200 178C206 202 242 204 248 178" strokeWidth="1.6" />
-      <path d="M206 184C212 206 234 208 241 184" stroke={OR} strokeWidth="1.6" />
-      <circle cx="224" cy="203" r="2.6" fill={OR} strokeWidth="1" />
+      {/* Bras le long du corps */}
+      <path d="M33 246C30 268 30 288 31 306H46C47 288 50 268 53 248Z" fill={PEAU} />
+      <path d="M46 248H53C50 268 47 288 46 306H40C41 286 43 266 46 248Z" fill={OMBRE} stroke="none" />
 
-      {/* Veste violette */}
-      <path d="M112 300C112 252 122 216 152 203C170 195 188 189 199 180C196 214 204 256 208 300Z" fill={VIOLET} />
-      <path d="M340 300C338 252 330 216 300 203C282 195 262 189 249 180C254 214 246 256 240 300Z" fill={VIOLET} />
-      <path d="M340 300C338 252 330 216 300 203C296 201 291 199 286 197C304 222 310 262 308 300Z" fill={VIOLET_OMBRE} stroke="none" />
-      <path d="M208 300C204 256 196 214 199 180C194 184 188 187 182 190C182 222 188 262 192 300Z" fill={VIOLET_OMBRE} stroke="none" />
-      <path d="M199 180C190 187 180 191 172 194L178 224L190 220L204 246C200 222 197 200 199 180Z" fill={VIOLET_CLAIR} />
-      <path d="M249 180C258 187 270 192 278 195L274 224L261 220L246 246C250 222 252 200 249 180Z" fill={VIOLET_CLAIR} />
-      <path d="M112 300C112 252 122 216 152 203M340 300C338 252 330 216 300 203" />
-      <path d="M146 240C142 258 142 276 144 296M310 238C314 254 315 268 314 280" strokeWidth="1.7" />
+      {/* Blouse cintrée */}
+      <path d="M74 190C62 195 50 197 46 207L60 238C64 252 67 264 67 276L60 306H140L133 276C133 264 136 252 140 238L154 207C150 197 138 195 126 190C118 213 82 213 74 190Z" fill="url(#kj-wax)" stroke={INDIGO} />
+      <path d="M154 207C150 197 138 195 128 191C134 212 130 236 122 256C117 272 118 290 120 306H140L133 276C133 264 136 252 140 238Z" fill={INDIGO} stroke="none" opacity="0.38" />
+      <path d="M74 190C82 213 118 213 126 190" stroke="#f2a93b" strokeWidth="4" />
+      <path d="M71.8 191C80 216.5 120 216.5 128.2 191M76.5 189C84 209.5 116 209.5 123.5 189" stroke={INDIGO} strokeWidth="1.1" />
+      <path d="M46 207C37 217 31 234 28 249C36 254 48 255 57 252L61 236Z" fill="url(#kj-wax)" stroke={INDIGO} />
+      <path d="M29.5 245.5C38 250 49 251 58 248.5" stroke="#f2a93b" strokeWidth="2.6" />
+      <Collier d="M83 187C88 206 112 206 117 187" />
 
-      <Natte d="M190 92C172 128 178 158 164 188C158 204 162 220 158 236" bague={[161, 214]} />
-      <Natte d="M256 88C278 124 270 154 284 184C292 202 286 222 292 240" bague={[288, 212]} />
-
-      {/* Tête légèrement penchée vers l'écran */}
-      <g transform="translate(222 100) rotate(-5)">
-        <VisageEtudiante />
-        <CoiffureEtudiante />
+      <g transform="translate(100 119) scale(0.7 0.75)">
+        <TeteElle />
       </g>
 
-      {/* Table */}
-      <path d="M44 274H366V306H44C28 306 28 274 44 274Z" fill={PAPIER} />
-      <path d="M36 290H366V306H44C38 304 35 298 36 290Z" fill={PAPIER_OMBRE} stroke="none" />
+      {/* Cahiers */}
+      <g transform="rotate(-9 92 262)">
+        <path d="M70 232H122V296H70Z" fill="#fff6e6" stroke="#7a5a3a" />
+        <path d="M66 228H115C117 228 118 229 118 231V296H66Z" fill="#2ba596" stroke="#0f5a51" />
+        <path d="M66 228H73V296H66Z" fill="#1d7f73" stroke="none" />
+        <path d="M81 237H108V250H81Z" fill="#fff6e6" stroke="#0f5a51" strokeWidth="1.1" />
+        <path d="M85 241.5H104M85 245.5H98" stroke="#0f5a51" strokeWidth="1.2" />
+      </g>
 
-      {/* Cahier, avant-bras et main au stylo */}
-      <path d="M196 284L214 268H292L286 286Z" fill="#fff" strokeWidth="1.7" />
-      <path d="M212 280H232M216 275H238" stroke={VIOLET} strokeWidth="1.5" />
-      <path d="M338 262C344 280 336 288 318 288L268 286C262 280 262 268 268 263L312 254Z" fill={VIOLET} />
-      <path d="M340 272C341 282 334 288 318 288L268 286C265 283 264 279 264 276C288 280 318 280 340 272Z" fill={VIOLET_OMBRE} stroke="none" />
-      <path d="M338 262C344 280 336 288 318 288L268 286C262 280 262 268 268 263L312 254" />
-      <path d="M268 264C260 261 252 260 246 263L236 270C233 273 236 277 240 276L236 280C236 284 241 285 244 283C250 286 260 286 267 284Z" fill={PEAU} strokeWidth="1.8" />
-      <path d="M240 276L250 272M244 283L252 278" strokeWidth="1.5" />
-      <path d="M229 283L250 250" stroke={ENCRE} strokeWidth="5" />
-      <path d="M232 278L249 251.5" stroke={CORAIL} strokeWidth="2.6" />
-      <path d="M246 263C241 266 240 270 243 271C247 271 250 268 253 266" fill={PEAU} strokeWidth="1.7" />
-
-      {/* Ordinateur vu de dos */}
-      <path d="M82 278L178 274L196 278C196 282 192 284 188 284H92C86 284 82 282 82 278Z" fill="#8f96a5" />
-      <path d="M62 196C61 191 64 188 69 188L156 184C161 184 164 186 165 191L180 277L78 281Z" fill="#d5dae3" />
-      <path d="M150 184H156C161 184 164 186 165 191L180 277L168 277.500Z" fill="#aeb5c3" stroke="none" />
-      <path d="M69 188L156 184C161 184 164 186 165 191L180 277L78 281L62 196C61 191 64 188 69 188Z" />
-      <path d="M112 226L122 220L132 225L122 231ZM116 229V235C120 238 125 238 128 234.500V227.5" fill={VIOLET} strokeWidth="1.3" />
-
-      {/* Tasse */}
-      <path d="M344 246C356 244 357 262 343 263" strokeWidth="4.5" />
-      <path d="M316 238H346L343 272C342 277 320 277 319 272Z" fill={ARDOISE} />
-      <path d="M322 243L324 268" stroke="#6c7185" strokeWidth="2.4" />
-      <path d="M326 230C322 225 331 221 327 215M336 230C332 225 341 221 337 215" strokeWidth="1.6" opacity="0.6" />
-    </Base>
+      {/* Bras replié */}
+      <path d="M169 246C175 266 176 282 170 290C163 297 152 293 142 289L104 279L107 265L146 272C149 265 148 256 146 250Z" fill={PEAU} />
+      <path d="M173 262C176 276 175 284 170 290C163 297 152 293 142 289L104 279L105 274L146 283C160 287 170 280 173 262Z" fill={OMBRE} stroke="none" />
+      <path d="M154 207C163 217 169 234 172 249C164 254 152 255 143 252L139 236Z" fill="url(#kj-wax)" stroke={INDIGO} />
+      <path d="M154 207C163 217 169 234 172 249C168 251.5 163 253 158 253.5C160 238 158 222 150 209Z" fill={INDIGO} stroke="none" opacity="0.38" />
+      <path d="M170.5 245.5C162 250 151 251 142 248.5" stroke="#f2a93b" strokeWidth="2.6" />
+      <path d="M123 268L120 283.5" stroke={OR_TRAIT} strokeWidth="4.4" />
+      <path d="M123 268L120 283.5" stroke={OR} strokeWidth="2.6" />
+      <path d="M117 267L114 282" stroke={PERLE_TRAIT} strokeWidth="3.8" />
+      <path d="M117 267L114 282" stroke={PERLE} strokeWidth="2.1" />
+      <path d="M109 265.5C101 261.5 94 261 88 263L74 265C70.5 266 70.5 269.5 74 270L86 270L71 273C67.5 274 68 278 71.5 278L86 276.5L75 280C72 281.5 73.5 285 77 284.5C88 284 98 282.5 106 279.5Z" fill={PEAU} />
+      <path d="M86 270L95 269.5M86 276.5L95 275.5M88 263C84 259 80 256.5 78 258C76 260 80 263.5 84 265.5" fill={PEAU} strokeWidth="1.2" />
+    </Dessin>
   );
 }
 
-/** L'étudiant à lunettes, plongé dans son livre. */
-export function GarconLivre(props: Props) {
+/** L'intello à lunettes, sac au dos, prêt à partir en cours. */
+export function Etudiant(props: Props) {
   return (
-    <Base viewBox="0 0 260 240" {...props}>
-      <circle cx="134" cy="128" r="104" fill="#fff" opacity="0.2" stroke="none" />
-
+    <Dessin viewBox="0 0 200 240" {...props}>
       {/* Cou */}
-      <path d="M108 116V166H162V114Z" fill={PEAU_OMBRE} />
+      <path d="M86 98C87 117 84 126 73 132L100 162L127 132C116 126 113 117 114 98Z" fill={PEAU} />
+      <path d="M86 106C93 118 107 118 114 107C113 119 116 126 127 132L114 146C114 132 98 128 86 119Z" fill={OMBRE} stroke="none" opacity="0.85" />
 
-      {/* Pull à col montant */}
-      <path d="M22 246C24 200 36 176 66 166C84 160 98 156 106 148C114 164 154 164 163 148C172 156 186 160 204 166C234 176 246 200 248 246Z" fill={PAPIER} />
-      <path d="M248 246C246 200 234 176 204 166C200 165 196 163 192 162C212 184 218 214 218 246Z" fill={PAPIER_OMBRE} stroke="none" />
-      <path d="M248 246C246 200 234 176 204 166" />
-      <path d="M104 146C102 136 104 130 107 128C118 142 150 142 162 128C166 131 167 138 165 146C156 166 114 166 104 146Z" fill={PAPIER} />
-      <path d="M112 142L115 152M122 146L124 157M135 148V159M147 146L145 157M157 141L154 152" stroke={PAPIER_OMBRE} strokeWidth="2.2" />
+      {/* Bras le long du corps */}
+      <path d="M160 146C169 155 173 178 175 202C176 218 176 232 175 246H155C154 222 151 202 144 184Z" fill="url(#kj-geo)" stroke={BRIQUE} />
+      <path d="M160 146C169 155 173 178 175 202C176 218 176 232 175 246H165C167 212 165 176 156 152Z" fill={BRIQUE} stroke="none" opacity="0.45" />
 
-      {/* Tête */}
-      <g transform="translate(134 78) rotate(3)">
-        <path d="M-36 -2C-43 -6 -45 3 -43 11C-41 18 -37 20 -33 17Z" fill={PEAU} strokeWidth="1.8" />
-        <path d="M37 -2C44 -6 46 3 44 11C42 18 38 20 34 17Z" fill={PEAU_OMBRE} strokeWidth="1.8" />
-        <path
-          d="M-36 -24C-39 0 -38 16 -35 30C-32 46 -18 62 0 62C18 62 32 46 35 30C38 16 39 0 36 -24C32 -50 -32 -50 -36 -24Z"
-          fill={PEAU}
-        />
-        <g stroke="none">
-          <path d="M36 -24C39 0 38 16 35 30C32 46 18 62 0 62C12 56 22 44 24 30C27 18 31 8 30 -6C29 -18 29 -28 32 -36C34 -32 35 -28 36 -24Z" fill={PEAU_OMBRE} />
-          <path d="M-28 -28C-20 -36 -6 -38 4 -35C-6 -31 -20 -26 -28 -18Z" fill={PEAU_LUMIERE} opacity="0.75" />
-          <path d="M-32 16C-28 12 -21 13 -18 17C-20 23 -26 25 -30 24Z" fill={PEAU_LUMIERE} opacity="0.7" />
-          <path d="M-4 0C-5 8 -7 14 -6 20C-3 22 -1 21 0 19C-2 12 -1 6 -1 0Z" fill={PEAU_LUMIERE} opacity="0.85" />
-          <path d="M3 -2C3 8 4 14 8 20C11 24 8 28 4 27C1 20 0 8 1 -2Z" fill={PEAU_OMBRE} opacity="0.7" />
-          {/* Barbe courte et moustache */}
-          <path
-            transform="scale(0.95 0.97)"
-            d="M-36 14C-34 24 -30 31 -23 33C-17 32 -12 29 -6 30.500C-2 32 4 32 8 30.500C14 29 19 32 24 33C31 31 34 24 36 14C38 30 34 46 22 56C10 66 -10 66 -22 56C-34 46 -38 30 -36 14Z"
-            fill={CHEVEU}
-            opacity="0.2"
-          />
-          <path d="M-15 35.500C-10 31 -4 31 1 32.500C6 31 12 31 17 35.500C11 34.5 -9 34.5 -15 35.500Z" fill={CHEVEU} opacity="0.75" />
-          <path d="M-8 53C-4 50.5 6 50.5 10 53C10 59 5 62 1 62C-3 62 -8 59 -8 53Z" fill={CHEVEU} opacity="0.7" />
-        </g>
-        <path d="M-12 22C-14 27 -10 29 -7 27.500C-3 31 4 31 7 27.500C11 29 14 26 12 21" strokeWidth="1.7" />
-        {/* Bouche */}
-        <path d="M-13 39C-8 36.5 -3 35.5 1 37C5 35.5 10 36.5 15 38.500C9 41 -7 41.5 -13 39Z" fill={LEVRE} strokeWidth="1.1" />
-        <path d="M-12 39.500C-7 41.5 9 41 14 39C11 46 5 47 1 47C-4 47 -9 45.5 -12 39.500Z" fill={LEVRE_CLAIRE} strokeWidth="1.1" />
-        <path d="M-15 38L-13 39.300C-7 41.5 9 41 15 38.500L17 36.5" strokeWidth="1.7" />
-        {/* Regard baissé vers le livre */}
-        <path d="M-30 2C-26 -4 -17 -4 -12 2C-17 6 -26 6 -30 2Z" fill={OEIL} strokeWidth="1.2" />
-        <path d="M11 2C16 -4 25 -4 29 2C25 6 16 6 11 2Z" fill={OEIL} strokeWidth="1.2" />
-        <circle cx="-20" cy="2.5" r="3.9" fill="#2b1710" stroke="none" />
-        <circle cx="19" cy="2.5" r="3.9" fill="#2b1710" stroke="none" />
-        <path d="M-31 2C-26 -5 -17 -5 -11 2M10 2C16 -5 25 -5 30 2" strokeWidth="2.4" />
-        <path d="M-33 -12C-27 -18 -17 -17 -10 -12C-17 -13 -26 -13 -32 -8Z" fill={CHEVEU} stroke="none" />
-        <path d="M10 -12C17 -17 27 -18 33 -12L32 -8C26 -13 17 -13 10 -12Z" fill={CHEVEU} stroke="none" />
-        {/* Lunettes fines */}
-        <path
-          d="M-36 -5C-30 -8 -14 -8 -7 -5C-6 6 -10 14 -21 14C-32 14 -36 6 -36 -5ZM7 -5C14 -8 30 -8 36 -5C36 6 32 14 21 14C10 14 6 6 7 -5Z"
-          fill="#fff"
-          fillOpacity="0.06"
-          stroke={ENCRE}
-          strokeWidth="2.4"
-        />
-        <path d="M-7 -3C-3 -6 3 -6 7 -3M-36 -3L-40 -1M36 -3L41 -1" strokeWidth="2.4" />
-        <path d="M-31 -2L-25 -3M13 -2L19 -3" stroke="#fff" strokeWidth="1.6" opacity="0.8" />
-        {/* Coupe courte, dégradé sur les tempes */}
-        <path d="M-36.5 2C-38 -12 -38 -24 -34 -34L-27 -32C-31 -20 -33 -8 -33.5 2ZM36.5 2C38 -12 38 -24 34 -34L27 -32C31 -20 33 -8 33.5 2Z" fill={CHEVEU} opacity="0.75" stroke="none" />
-        <path
-          d="M-38 -18C-44 -36 -38 -50 -30 -56C-24 -66 -10 -70 0 -69C12 -71 26 -66 32 -56C40 -49 44 -36 38 -18C36 -26 33 -31 29 -33C12 -38 -12 -38 -29 -33C-33 -31 -36 -26 -38 -18Z"
-          fill={CHEVEU}
-        />
-        <path
-          d="M-31 -42C-29 -46 -25 -46 -24 -42M-25 -52C-23 -56 -18 -56 -17 -52M-18 -43C-16 -47 -11 -47 -10 -43M-12 -58C-10 -62 -5 -62 -4 -58M-6 -48C-4 -52 1 -52 2 -48M4 -60C6 -64 11 -63 12 -59M8 -44C10 -48 15 -48 16 -44M15 -54C17 -58 22 -57 23 -53M23 -43C25 -47 30 -46 31 -42"
-          stroke={CHEVEU_REFLET}
-          strokeWidth="2"
-        />
+      {/* Tunique */}
+      <path d="M76 131C64 137 48 138 40 146C36 151 33 158 32 166L55 186C59 204 60 224 59 246H141C140 224 141 204 145 186L168 166C167 158 164 151 160 146C152 138 136 137 124 131C118 148 108 156 100 157C92 156 82 148 76 131Z" fill="url(#kj-geo)" stroke={BRIQUE} />
+      <path d="M145 186L168 166C167 158 164 151 160 146C155 141 147 139 139 137C140 170 134 210 126 246H141C140 224 141 204 145 186Z" fill={BRIQUE} stroke="none" opacity="0.35" />
+
+      {/* Sangles du sac */}
+      <path d="M58 139L69 134.5C66 160 67 206 69 246H57C54 206 54 166 58 139Z" fill="#364d78" stroke="#14203a" />
+      <path d="M142 139L131 134.5C134 160 133 206 131 246H143C146 206 146 166 142 139Z" fill="#2c3f63" stroke="#14203a" />
+      <path d="M65 140C62 170 63 210 65 244M135 140C138 170 137 210 135 244" stroke="#7f9ac6" strokeWidth="1" strokeDasharray="3 2.6" />
+
+      {/* Col et plastron brodés */}
+      <path d="M76 131C82 148 92 156 100 157C108 156 118 148 124 131L130 133.5C126 149 117 160 107.5 164V209L100 216L92.5 209V164C83 160 74 149 70 133.5Z" fill="#fff1d6" stroke={BRIQUE} strokeWidth="1.2" />
+      <path d="M73.5 134C78 150 89 159 96 161.5V207L100 211L104 207V161.5C111 159 122 150 126.5 134" stroke="#d99a2b" strokeWidth="1.3" />
+      <path d="M100 167V204" stroke="#d99a2b" strokeWidth="3.2" strokeDasharray="0.1 7" />
+
+      <g transform="translate(100 70) scale(0.64 0.7)">
+        <TeteLui />
       </g>
 
-      {/* Manches */}
-      <path d="M22 246C24 216 30 196 42 184C54 196 62 212 66 230V246Z" fill={PAPIER} />
-      <path d="M248 246C246 216 240 196 228 184C216 196 208 212 204 230V246Z" fill={PAPIER_OMBRE} />
-
-      {/* Livre ouvert, couverture vers nous */}
-      <path d="M50 184C80 176 114 178 135 190C156 178 190 176 220 184V194H50Z" fill={PAPIER} strokeWidth="1.7" />
-      <path d="M62 186C88 181 114 184 135 194C156 184 182 181 208 186" strokeWidth="1.4" />
-      <path d="M44 189C78 182 112 186 135 199V250H48Z" fill={VIOLET} />
-      <path d="M226 189C192 182 158 186 135 199V250H222Z" fill={VIOLET_OMBRE} />
-      <path d="M135 199V250" strokeWidth="3.4" />
-      <path d="M80 206C92 205 104 207 114 211M80 215C88 214.5 96 215.5 104 218" stroke={OR} strokeWidth="2.6" />
-
-      {/* Doigts sur les bords du livre */}
-      <g fill={PEAU} strokeWidth="1.7">
-        <path d="M30 206C32 198 42 196 48 198L62 201C67 203 66 210 61 210L50 209Z" />
-        <path d="M29 215C31 207 42 206 48 207L64 210C69 212 68 219 63 219L50 218Z" />
-        <path d="M30 224C32 216 42 215 48 216L63 219C68 221 67 228 62 228L50 227Z" />
-        <path d="M33 233C35 225 42 224 48 225L59 228C64 230 63 236 58 236L44 237Z" />
+      {/* Bras replié, main sur la sangle */}
+      <path d="M40 146C31 155 23 182 18 206C17 219 26 224 36 218L61 198L52 184L54 170Z" fill="url(#kj-geo)" stroke={BRIQUE} />
+      <path d="M18 206C17 219 26 224 36 218L61 198L57 191.5L36 207C27 212 20 212 18 206Z" fill={BRIQUE} stroke="none" opacity="0.45" />
+      <path d="M52 184L61 198" stroke="#fff1d6" strokeWidth="3.6" />
+      <path d="M50 185L59.5 199.5M53.5 182.5L63 197" stroke={BRIQUE} strokeWidth="1" />
+      <g transform="translate(30 77) scale(0.52)" strokeWidth="2.6">
+        <path d="M43 209C41 198 46 187 56 183C66 180 78 182 84 187C90 194 88 214 82 220C76 226 68 228 62 226Z" fill={PEAU} />
+        <path d="M64 188C72 185 84 184 87 188C89 192 86 195 82 195.5L68 196.5M64 197C74 194 87 193 89 197.5C90 201.5 87 204 83 204.5L68 205.5M64 206C74 203 86 202.5 88 206.5C89 210.5 86 213 82 213.5L68 214.5M65 215C73 212 83 212 84 215.5C85 219 81 221.5 77 222L68 223" fill={PEAU} />
       </g>
-      <g fill={PEAU_OMBRE} strokeWidth="1.7">
-        <path d="M240 206C238 198 228 196 222 198L208 201C203 203 204 210 209 210L220 209Z" />
-        <path d="M241 215C239 207 228 206 222 207L206 210C201 212 202 219 207 219L220 218Z" />
-        <path d="M240 224C238 216 228 215 222 216L207 219C202 221 203 228 208 228L220 227Z" />
-        <path d="M237 233C235 225 228 224 222 225L211 228C206 230 207 236 212 236L226 237Z" />
-      </g>
-    </Base>
+    </Dessin>
   );
 }
 
 /** L'étudiante montre sa copie : 18 sur 20, ou la note qu'on lui donne. */
-export function EleveFete({ note = 18, ...props }: Props & { note?: number }) {
+export function EtudianteBravo({ note = 18, ...props }: Props & { note?: number }) {
   return (
-    <Base viewBox="0 0 260 250" {...props}>
-      <circle cx="142" cy="136" r="108" fill="#fff" opacity="0.18" stroke="none" />
-
-      <Natte d="M168 92C186 116 182 150 190 192" />
-      <Natte d="M112 96C98 122 104 156 94 196" />
-
+    <Dessin viewBox="0 0 210 250" {...props}>
       {/* Cou */}
-      <path d="M120 124V170C126 190 154 190 161 170V122Z" fill={PEAU} />
-      <path d="M120 138C130 152 150 150 161 132V160C152 168 130 164 120 150Z" fill={PEAU_OMBRE} stroke="none" />
+      <path d="M116 136C117 159 115 169 105 177L128 202L151 177C141 169 139 159 140 136Z" fill={PEAU} />
+      <path d="M116 146C122 156 134 156 140 146C140 159 142 170 151 177L140 189C140 174 126 169 116 160Z" fill={OMBRE} stroke="none" opacity="0.85" />
 
-      {/* Tee-shirt */}
-      <path d="M94 188L119 168C126 186 154 188 162 168L190 188L186 256H98Z" fill={PAPIER} />
-      <path d="M119 168C124 190 156 192 162 168" strokeWidth="5.5" strokeLinecap="butt" stroke={PAPIER_OMBRE} />
-      <path d="M117 170C124 194 158 196 164 170" strokeWidth="1.6" />
-      <path d="M124 176C130 198 150 200 157 176" stroke={OR} strokeWidth="1.6" />
-      <circle cx="140" cy="194" r="2.6" fill={OR} strokeWidth="1" />
+      {/* Bras le long du corps */}
+      <path d="M173 236L175 256H193C194 248 194 242 193 234Z" fill={OMBRE} />
 
-      {/* Bras levé, poing serré */}
-      <path d="M190 192C206 178 212 152 211 118L245 114C252 156 246 206 214 240Z" fill={VIOLET} />
-      <path d="M234 115L245 114C252 156 246 206 214 240L206 230C232 200 240 158 234 115Z" fill={VIOLET_OMBRE} stroke="none" />
-      <path d="M190 192C206 178 212 152 211 118L245 114C252 156 246 206 214 240" />
-      <path d="M212 146C220 150 228 150 234 147M208 166C214 170 220 171 226 169" strokeWidth="1.6" />
-      <path d="M208 104H246V119C234 124 220 124 209 121Z" fill={VIOLET_CLAIR} />
-      <path d="M212 104C206 94 204 82 208 74C210 66 217 64 221 67C224 62 231 62 234 66C238 64 243 66 244 71C249 72 250 78 249 84C249 92 247 99 243 104Z" fill={PEAU} />
-      <path d="M243 104C247 99 249 92 249 84C250 78 249 72 244 71C246 84 243 96 236 104Z" fill={PEAU_OMBRE} stroke="none" />
-      <path d="M221 67V80M234 66V80M244 71V82" strokeWidth="1.7" />
-      <path d="M207 84C214 80 226 80 232 85C234 90 230 94 224 93C218 92 214 94 212 98" fill={PEAU} strokeWidth="1.7" />
+      {/* Blouse cintrée */}
+      <path d="M102 178C90 182 79 185 75 193L88 226C91 236 93 244 93 256H163C163 244 165 236 168 226L181 193C177 185 166 182 154 178C146 200 110 200 102 178Z" fill="url(#kj-wax)" stroke={INDIGO} />
+      <path d="M181 193C177 185 166 182 156 179C161 202 156 230 148 256H163C163 244 165 236 168 226Z" fill={INDIGO} stroke="none" opacity="0.38" />
+      <path d="M102 178C110 200 146 200 154 178" stroke="#f2a93b" strokeWidth="3.8" />
+      <path d="M100 179C108 203.5 148 203.5 156 179M104.5 177.5C112 196.5 144 196.5 151.5 177.5" stroke={INDIGO} strokeWidth="1" />
+      <path d="M181 193C190 203 196 220 199 235C191 240 180 241 171 238L167 223Z" fill="url(#kj-wax)" stroke={INDIGO} />
+      <path d="M181 193C190 203 196 220 199 235C195 237.5 190 239 185 239.5C187 224 185 208 177 195Z" fill={INDIGO} stroke="none" opacity="0.38" />
+      <path d="M197.5 231.5C189 236 179 237 170 234.5" stroke="#f2a93b" strokeWidth="2.5" />
+      <Collier d="M111 175C116 193 140 193 145 175" />
 
-      {/* Veste */}
-      <path d="M34 256C36 222 46 204 72 194C90 187 106 181 116 172C113 204 118 230 122 256Z" fill={VIOLET} />
-      <path d="M222 256C222 222 216 200 200 192C188 186 174 181 165 172C169 204 164 230 158 256Z" fill={VIOLET} />
-      <path d="M222 256C222 222 216 200 200 192L190 188C200 210 204 232 202 256Z" fill={VIOLET_OMBRE} stroke="none" />
-      <path d="M222 256C222 222 216 200 200 192" />
-      <path d="M116 172C107 179 98 183 90 186L95 214L107 210L120 236C116 212 114 192 116 172Z" fill={VIOLET_CLAIR} />
-      <path d="M165 172C174 179 184 184 191 187L188 214L176 210L161 236C166 212 168 192 165 172Z" fill={VIOLET_CLAIR} />
-
-      <Natte d="M108 90C92 120 102 148 92 176C87 192 91 206 88 220" bague={[89, 202]} />
-      <Natte d="M172 88C194 118 186 146 196 174C201 188 197 204 200 218" bague={[199, 192]} />
-
-      {/* Tête */}
-      <g transform="translate(140 98) rotate(4) scale(0.96)">
-        <VisageEtudiante rire />
-        <CoiffureEtudiante />
+      <g transform="translate(128 111) scale(0.66 0.71)">
+        <TeteElle rieur />
       </g>
 
-      {/* Avant-bras gauche, main derrière la copie */}
-      <path d="M22 256L40 212L74 220L82 256Z" fill={VIOLET} />
-      <path d="M62 217L74 220L82 256H66Z" fill={VIOLET_OMBRE} stroke="none" />
-      <path d="M36 220L41 204L78 212L76 230Z" fill={VIOLET_CLAIR} />
-      <path d="M42 206C40 196 42 186 48 182H72C78 188 78 200 75 212Z" fill={PEAU_OMBRE} />
+      {/* Bras levé */}
+      <path d="M54 218C51 226 48 231 46 233C45 220 45 208 45.5 196L31 197C30 214 31 236 38 249C47 260 64 254 76 234Z" fill={PEAU} />
+      <path d="M45.5 196C45 208 45 220 46 233C48 231 51 226 54 218L60 222C54 236 48 243 43 241C39 230 38 212 39 196.5Z" fill={OMBRE} stroke="none" />
+      <path d="M75 193C64 200 55 211 49 223C56 233 66 239 77 239L89 223Z" fill="url(#kj-wax)" stroke={INDIGO} />
+      <path d="M51 220C58 229.5 68 235.5 79 235.5" stroke="#f2a93b" strokeWidth="2.5" />
+      <path d="M30.5 207C35 209.5 41 209.5 45.5 207" stroke={OR_TRAIT} strokeWidth="4.4" />
+      <path d="M30.5 207C35 209.5 41 209.5 45.5 207" stroke={OR} strokeWidth="2.6" />
+      <path d="M30.5 213.5C35 216 41 216 45.5 213.5" stroke={PERLE_TRAIT} strokeWidth="3.8" />
+      <path d="M30.5 213.5C35 216 41 216 45.5 213.5" stroke={PERLE} strokeWidth="2.1" />
 
-      {/* Copie notée */}
-      <g transform="rotate(-7 50 150)">
-        <path d="M12 104H68L82 118V198H12Z" fill="#fff" />
-        <path d="M68 104V118H82Z" fill={PAPIER_OMBRE} strokeWidth="1.6" />
-        <path d="M20 184H40M20 176H46M62 132H74M62 141H74M62 150H74" stroke="#c4bbab" strokeWidth="2" />
-        <path d="M19 146H51" stroke={CORAIL_OMBRE} strokeWidth="2.4" />
-        <g className="note-main" fill={CORAIL_OMBRE} stroke="none" textAnchor="middle">
-          <text x="35" y="140" fontSize="33">
-            {note}
-          </text>
-          <text x="35" y="170" fontSize="28">
-            20
-          </text>
+      {/* Copie notée, tenue entre le pouce et les doigts */}
+      <g transform="translate(2.5 40) scale(0.74)" strokeWidth="2">
+        <path d="M38 212C32 202 32 188 37 182H60C63 192 62 204 58 213Z" fill={OMBRE} />
+        <g transform="rotate(-6 48 150)">
+          <path d="M8 104H64L80 120V198H8Z" fill="#fffdf8" stroke="#7a5a3a" />
+          <path d="M64 104V120H80Z" fill="#e4d9c6" stroke="#7a5a3a" strokeWidth="1.6" />
+          <path d="M16 184H34M16 176H40M60 134H72M60 143H72M60 152H72" stroke="#c9bca8" />
+          <path d="M16 147H49" stroke="#cf3f33" strokeWidth="2.4" />
+          <g className="note-main" fill="#cf3f33" stroke="none" textAnchor="middle">
+            <text x="33" y="141" fontSize="33">
+              {note}
+            </text>
+            <text x="33" y="171" fontSize="28">
+              20
+            </text>
+          </g>
         </g>
+        <path d="M39 213C35 202 38 191 45 181C49 175.5 55 178 53.5 184C51 192 54 201 58 212Z" fill={PEAU} />
       </g>
-      <path d="M48 207C46 198 50 184 56 176C60 171 67 174 66 180C64 188 66 198 70 211Z" fill={PEAU} strokeWidth="1.8" />
-      <path d="M57 180C58 177 62 177 62 180" stroke={PEAU_LUMIERE} strokeWidth="1.6" />
-    </Base>
+    </Dessin>
   );
 }
 

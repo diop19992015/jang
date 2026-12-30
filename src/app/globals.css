@@ -682,7 +682,7 @@ button, [role="button"] {
   color: var(--ia-corail-fort);
 }
 
-/* Bulle de l'élève aux tresses : la pointe part vers la gauche, vers elle. */
+/* Bulle de l'étudiante : la pointe part vers la gauche, vers elle. */
 .bulle-parole {
   position: relative;
   display: inline-block;

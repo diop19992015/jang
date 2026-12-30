@@ -18,7 +18,7 @@ import {
 import { useMemo } from "react";
 
 import { RappelPremium } from "@/components/billing/rappel-premium";
-import { EleveFete, Etoile, FilleOrdinateur, GarconLivre } from "@/components/dashboard/etudiants";
+import { Etoile, Etudiant, Etudiante, EtudianteBravo } from "@/components/dashboard/etudiants";
 import { QuizDuJour } from "@/components/dashboard/quiz-du-jour";
 import { SerieAPreciser, SerieBac } from "@/components/dashboard/serie-bac";
 import { Counter } from "@/components/effects/reveal";
@@ -157,9 +157,9 @@ export function DashboardView() {
             {prochain ? (
               <>
                 <p className="text-[0.58rem] font-bold uppercase tracking-[0.06em] opacity-60 sm:tracking-[0.14em]">
-                  <span className="whitespace-nowrap">{fr.tableau.prochain}</span>
+                  {fr.tableau.prochain}
                 </p>
-                <h2 className="mt-1 font-display text-[1.15rem] font-extrabold leading-tight sm:text-[1.3rem]">
+                <h2 className="mt-1 line-clamp-4 font-display text-[1.1rem] font-extrabold leading-tight sm:line-clamp-none sm:text-[1.3rem]">
                   {prochain.titre}
                 </h2>
                 <p className="mt-1 flex flex-wrap items-center gap-x-1.5 gap-y-0.5 text-[0.7rem] sm:gap-x-2 font-semibold opacity-75">
@@ -199,7 +199,7 @@ export function DashboardView() {
             )}
           </div>
 
-          <FilleOrdinateur className="pointer-events-none absolute bottom-0 right-0 h-auto w-[53%] sm:h-[83%] sm:w-auto" />
+          <Etudiante className="pointer-events-none absolute bottom-0 right-1 h-auto w-[40%] sm:right-8 sm:h-[92%] sm:w-auto" />
           <Etoile className="absolute right-[44%] top-6 h-5 w-5 opacity-60" />
           <span className="note-main pointer-events-none absolute right-[9%] top-7 rotate-6 text-[0.95rem] opacity-60">
             {fr.tableau.encouragement}
@@ -243,7 +243,7 @@ export function DashboardView() {
               </p>
             </div>
 
-            <GarconLivre className="pointer-events-none absolute bottom-0 right-0 h-full w-auto" />
+            <Etudiant className="pointer-events-none absolute bottom-0 right-0 h-full w-auto" />
           </section>
 
           {/* Fiche corail : progression globale */}
@@ -268,7 +268,7 @@ export function DashboardView() {
               </p>
             )}
 
-            <EleveFete className="pointer-events-none absolute bottom-0 right-0 h-full w-auto" />
+            <EtudianteBravo className="pointer-events-none absolute bottom-0 right-0 h-full w-auto" />
           </section>
         </div>
       </div>
