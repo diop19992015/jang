@@ -152,24 +152,25 @@ export function DashboardView() {
             )}
           </div>
 
-          <div className="relative z-10 mt-auto max-w-[62%] pt-5 sm:max-w-[58%] sm:pt-6">
+          <div className="relative z-10 mt-auto max-w-[49%] pt-4 sm:max-w-[44%] sm:pt-6">
             {prochain ? (
               <>
-                <p className="whitespace-nowrap text-[0.58rem] font-bold uppercase tracking-[0.1em] opacity-60 sm:tracking-[0.18em]">
-                  {fr.tableau.prochain}
+                <p className="text-[0.58rem] font-bold uppercase tracking-[0.06em] opacity-60 sm:tracking-[0.14em]">
+                  <span className="whitespace-nowrap">{fr.tableau.prochain}</span>
                 </p>
                 <h2 className="mt-1 font-display text-[1.15rem] font-extrabold leading-tight sm:text-[1.3rem]">
                   {prochain.titre}
                 </h2>
-                <p className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-0.5 text-[0.7rem] font-semibold opacity-75">
-                  <span>{fr.matieres[prochain.matiere]}</span>
+                <p className="mt-1 flex flex-wrap items-center gap-x-1.5 gap-y-0.5 text-[0.7rem] sm:gap-x-2 font-semibold opacity-75">
+                  <span className="sm:hidden">{fr.matieres[`${prochain.matiere}Court` as const]}</span>
+                  <span className="hidden sm:inline">{fr.matieres[prochain.matiere]}</span>
                   <span aria-hidden="true">·</span>
-                  <span className="inline-flex items-center gap-1">
+                  <span className="inline-flex items-center gap-1 whitespace-nowrap">
                     <Clock size={11} aria-hidden="true" />
                     {fr.chapitre.minutes.replace("{n}", String(prochain.duree))}
                   </span>
                 </p>
-                <div className="mt-3 flex flex-wrap items-center gap-2">
+                <div className="mt-3 flex items-center gap-1.5 sm:gap-2">
                   <Link href={chapitreHref(prochain)} className="bouton-encre">
                     {progress.statuts[prochain.id] ? fr.actions.reprendre : fr.actions.demarrer}
                     <ArrowRight size={13} aria-hidden="true" />
@@ -184,7 +185,7 @@ export function DashboardView() {
                         onClick: () => setStatut(prochain.id, avant),
                       });
                     }}
-                    className="bouton-contour inline-flex h-9 w-9 items-center justify-center rounded-full transition-colors"
+                    className="bouton-contour inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full transition-colors"
                     aria-label={fr.chapitre.marquerMaitrise}
                     title={fr.chapitre.marquerMaitrise}
                   >
@@ -197,7 +198,7 @@ export function DashboardView() {
             )}
           </div>
 
-          <FilleOrdinateur className="pointer-events-none absolute -bottom-7 -right-3 w-[45%] max-w-[16rem] sm:right-[1%]" />
+          <FilleOrdinateur className="pointer-events-none absolute bottom-0 right-0 h-auto w-[53%] sm:h-[83%] sm:w-auto" />
           <Etoile className="absolute right-[44%] top-6 h-5 w-5 opacity-60" />
           <span className="note-main pointer-events-none absolute right-[9%] top-7 rotate-6 text-[0.95rem] opacity-60">
             {fr.tableau.encouragement}
@@ -206,8 +207,8 @@ export function DashboardView() {
 
         <div className="grid gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-1">
           {/* Fiche menthe : série d'étude */}
-          <section className="carte-aplat carte-menthe flex flex-col justify-between p-4 sm:min-h-[11rem] sm:p-5">
-            <div className="relative z-10 max-w-[64%]">
+          <section className="carte-aplat carte-menthe flex min-h-[8.5rem] flex-col justify-between p-4 sm:min-h-[11rem] sm:p-5">
+            <div className="relative z-10 max-w-[56%]">
               <p className="carte-eyebrow">
                 <Flame size={12} aria-hidden="true" />
                 {fr.tableau.serieEtude}
@@ -241,11 +242,11 @@ export function DashboardView() {
               </p>
             </div>
 
-            <GarconLivre className="pointer-events-none absolute -bottom-6 -right-2 w-[34%] max-w-[9rem] sm:w-[42%]" />
+            <GarconLivre className="pointer-events-none absolute bottom-0 right-0 h-full w-auto" />
           </section>
 
           {/* Fiche corail : progression globale */}
-          <section className="carte-aplat carte-corail flex flex-col justify-between p-4 sm:min-h-[11rem] sm:p-5">
+          <section className="carte-aplat carte-corail flex min-h-[8.5rem] flex-col justify-between p-4 sm:min-h-[11rem] sm:p-5">
             <div className="relative z-10 max-w-[64%]">
               <p className="carte-eyebrow">
                 <TrendingUp size={12} aria-hidden="true" />
@@ -254,7 +255,7 @@ export function DashboardView() {
               <p className="mt-0.5 font-display text-[2rem] font-black leading-none tracking-[-0.04em] sm:text-[2.7rem]">
                 {global}%
               </p>
-              <p className="mt-1 text-[0.68rem] font-bold uppercase tracking-[0.08em] opacity-70">
+              <p className="mt-1 text-[0.68rem] font-bold uppercase tracking-[0.02em] opacity-70 sm:tracking-[0.08em]">
                 {maitrises} {fr.tableau.chapitresMaitrises}
               </p>
             </div>
@@ -266,7 +267,7 @@ export function DashboardView() {
               </p>
             )}
 
-            <EleveFete className="pointer-events-none absolute -bottom-7 -right-2 w-[34%] max-w-[9.5rem] sm:w-[42%]" />
+            <EleveFete className="pointer-events-none absolute bottom-0 right-0 h-full w-auto" />
           </section>
         </div>
       </div>
