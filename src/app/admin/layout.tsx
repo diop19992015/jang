@@ -12,10 +12,11 @@ export const metadata: Metadata = {
 };
 
 const LIENS = [
+  { href: "/admin/supervision", label: "Supervision" },
   { href: "/admin", label: fr.admin.tableau },
   { href: "/admin/contenu", label: fr.admin.contenus },
   { href: "/admin/import", label: fr.admin.import },
-  { href: "/admin/suivi", label: "Suivi en direct" },
+  { href: "/admin/suivi", label: "Suivi IA" },
 ];
 
 export default async function AdminLayout({

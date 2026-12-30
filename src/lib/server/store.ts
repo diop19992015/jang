@@ -1,4 +1,13 @@
 import { supabaseConfig } from "@/lib/env";
+import {
+  lireFil,
+  lireInstantane,
+  lireSeries,
+  type ErreurServeur,
+  type EvenementFil,
+  type Instantane,
+  type SerieJour,
+} from "@/lib/supervision/donnees";
 
 /**
  * Couche de données serveur : quota IA, abonnements, paiements, données
@@ -196,6 +205,10 @@ export interface Store {
   /** Signal de présence : `cle` est une empreinte anonyme de l'élève. */
   ping(cle: string, plan: string): Promise<void>;
   presence(fenetreSecondes: number): Promise<LignePresence[]>;
+  recordServerError(erreur: ErreurServeur): Promise<void>;
+  supervisionInstantane(fenetreSecondes: number): Promise<Instantane>;
+  supervisionSeries(jours: number): Promise<SerieJour[]>;
+  supervisionFil(limite: number): Promise<EvenementFil[]>;
 }
 
 export class StoreError extends Error {
@@ -220,6 +233,9 @@ export class MemoryStore implements Store {
   private data = new Map<string, SyncRecord>();
   private appels: (AiAppel & { creeLe: number })[] = [];
   private presences = new Map<string, { plan: string; vuLe: number }>();
+  /** Jour (AAAA-MM-JJ) → élèves actifs ce jour-là (empreinte → offre). */
+  private activite = new Map<string, Map<string, string>>();
+  private erreurs: (ErreurServeur & { creeLe: number })[] = [];
 
   constructor(private readonly now: () => number = Date.now) {}
 
@@ -242,7 +258,144 @@ export class MemoryStore implements Store {
   }
 
   async ping(cle: string, plan: string) {
-    this.presences.set(cle, { plan, vuLe: this.now() });
+    const maintenant = this.now();
+    this.presences.set(cle, { plan, vuLe: maintenant });
+    const jour = new Date(maintenant).toISOString().slice(0, 10);
+    const actifs = this.activite.get(jour) ?? new Map<string, string>();
+    actifs.set(cle, plan);
+    this.activite.set(jour, actifs);
+  }
+
+  async recordServerError(erreur: ErreurServeur) {
+    this.erreurs.push({ ...erreur, creeLe: this.now() });
+    if (this.erreurs.length > 5000) this.erreurs = this.erreurs.slice(-5000);
+  }
+
+  /** Développement : mêmes calculs que les fonctions SQL `supervision_*`, sans comptes. */
+  async supervisionInstantane(fenetreSecondes: number): Promise<Instantane> {
+    const maintenant = this.now();
+    const minuit = Date.parse(debutPeriode(new Date(maintenant), "day"));
+    const depuis = (ms: number) => maintenant - ms;
+    const enErreur = (a: AiAppel) => a.statut >= 400 || a.code !== null;
+    const appels = (filtre: (a: AiAppel & { creeLe: number }) => boolean) =>
+      this.appels.filter(filtre).length;
+    const heure = depuis(60 * 60 * 1000);
+    const quinze = depuis(15 * 60 * 1000);
+    const derniere = this.appels.filter((a) => a.creeLe >= heure && a.premierMotMs !== null);
+
+    const presence = { essai: 0, gratuit: 0, premium: 0 };
+    for (const { plan, vuLe } of this.presences.values()) {
+      if (vuLe >= depuis(fenetreSecondes * 1000) && plan in presence) {
+        presence[plan as keyof typeof presence] += 1;
+      }
+    }
+
+    const jourIso = (decalage: number) =>
+      new Date(minuit - decalage * 24 * 60 * 60 * 1000).toISOString().slice(0, 10);
+    const actifsSur = (jours: number) => {
+      const cles = new Set<string>();
+      for (let i = 0; i < jours; i += 1) {
+        for (const cle of this.activite.get(jourIso(i))?.keys() ?? []) cles.add(cle);
+      }
+      return cles.size;
+    };
+
+    const payes = [...this.payments.values()].filter((p) => p.statut === "paye");
+    const revenus = (debut: number) =>
+      payes.filter((p) => Date.parse(p.createdAt) >= debut).reduce((t, p) => t + p.montant, 0);
+
+    const erreursJour = this.erreurs.filter((e) => e.creeLe >= depuis(24 * 60 * 60 * 1000));
+    const parChemin = new Map<string, { chemin: string; nombre: number; dernier: string }>();
+    for (const e of erreursJour) {
+      const ligne = parChemin.get(e.chemin) ?? { chemin: e.chemin, nombre: 0, dernier: "" };
+      ligne.nombre += 1;
+      ligne.dernier = new Date(e.creeLe).toISOString();
+      parChemin.set(e.chemin, ligne);
+    }
+
+    return {
+      ia: {
+        minute: appels((a) => a.creeLe >= depuis(60_000)),
+        heure: appels((a) => a.creeLe >= heure),
+        jour: appels((a) => a.creeLe >= minuit),
+        erreursHeure: appels((a) => a.creeLe >= heure && enErreur(a)),
+        gemini15: appels((a) => a.fournisseur === "gemini" && a.creeLe >= quinze),
+        geminiErreurs15: appels((a) => a.fournisseur === "gemini" && a.creeLe >= quinze && enErreur(a)),
+        deepseek15: appels((a) => a.fournisseur === "deepseek" && a.creeLe >= quinze),
+        deepseekErreurs15: appels(
+          (a) => a.fournisseur === "deepseek" && a.creeLe >= quinze && enErreur(a),
+        ),
+        premierMotMs: derniere.length
+          ? Math.round(derniere.reduce((t, a) => t + (a.premierMotMs ?? 0), 0) / derniere.length)
+          : null,
+      },
+      presence,
+      actifs: { jour: actifsSur(1), semaine: actifsSur(7), mois: actifsSur(30) },
+      comptes: { total: 0, jour: 0, semaine: 0 },
+      premiumActifs: [...this.subscriptions.values()].filter((fin) => Date.parse(fin) > maintenant)
+        .length,
+      paiements: {
+        revenusJour: revenus(minuit),
+        revenus30j: revenus(depuis(30 * 24 * 60 * 60 * 1000)),
+        payesJour: payes.filter((p) => Date.parse(p.createdAt) >= minuit).length,
+        bloques: [...this.payments.values()].filter(
+          (p) => p.statut === "en_attente" && Date.parse(p.createdAt) < depuis(30 * 60 * 1000),
+        ).length,
+        echouesJour: [...this.payments.values()].filter(
+          (p) => p.statut === "echoue" && Date.parse(p.createdAt) >= minuit,
+        ).length,
+      },
+      erreurs: {
+        heure: erreursJour.filter((e) => e.creeLe >= heure).length,
+        jour: erreursJour.length,
+      },
+      erreursTop: [...parChemin.values()].sort((a, b) => b.nombre - a.nombre).slice(0, 5),
+    };
+  }
+
+  async supervisionSeries(jours: number): Promise<SerieJour[]> {
+    const minuit = Date.parse(debutPeriode(new Date(this.now()), "day"));
+    const total = Math.min(Math.max(Math.round(jours), 1), 90);
+    const jourDe = (ms: number) => new Date(ms).toISOString().slice(0, 10);
+    return Array.from({ length: total }, (_, i) => {
+      const jour = jourDe(minuit - (total - 1 - i) * 24 * 60 * 60 * 1000);
+      return {
+        jour,
+        actifs: this.activite.get(jour)?.size ?? 0,
+        inscriptions: 0,
+        revenus: [...this.payments.values()]
+          .filter((p) => p.statut === "paye" && p.createdAt.slice(0, 10) === jour)
+          .reduce((t, p) => t + p.montant, 0),
+        questions: this.appels.filter((a) => jourDe(a.creeLe) === jour).length,
+        erreurs: this.erreurs.filter((e) => jourDe(e.creeLe) === jour).length,
+      };
+    });
+  }
+
+  async supervisionFil(limite: number): Promise<EvenementFil[]> {
+    const evenements: EvenementFil[] = [
+      ...[...this.payments.values()].map((p) => ({
+        type: "paiement" as const,
+        quand: p.createdAt,
+        detail: `${p.offre} · ${p.montant} ${p.devise}`,
+        niveau: p.statut,
+      })),
+      ...this.appels
+        .filter((a) => a.statut >= 400 || a.code !== null)
+        .map((a) => ({
+          type: "erreur_ia" as const,
+          quand: new Date(a.creeLe).toISOString(),
+          detail: `${a.fournisseur} · ${a.mode} · ${a.code ?? a.statut}`,
+          niveau: null,
+        })),
+      ...this.erreurs.map((e) => ({
+        type: "erreur_serveur" as const,
+        quand: new Date(e.creeLe).toISOString(),
+        detail: `${e.methode} ${e.chemin} · ${e.message.slice(0, 160)}`,
+        niveau: e.typeRoute,
+      })),
+    ];
+    return evenements.sort((a, b) => b.quand.localeCompare(a.quand)).slice(0, limite);
   }
 
   async presence(fenetreSecondes: number) {
@@ -615,11 +768,51 @@ export class SupabaseStore implements Store {
   }
 
   async ping(cle: string, plan: string) {
-    await this.request("presence?on_conflict=cle", {
+    await this.request("rpc/ping_presence", {
       method: "POST",
-      prefer: "resolution=merge-duplicates,return=minimal",
-      body: { cle, plan, vu_le: new Date().toISOString() },
+      body: { p_cle: cle, p_plan: plan },
     });
+  }
+
+  async recordServerError(erreur: ErreurServeur) {
+    await this.request("journal_erreurs", {
+      method: "POST",
+      prefer: "return=minimal",
+      body: {
+        chemin: erreur.chemin.slice(0, 300),
+        methode: erreur.methode.slice(0, 10),
+        type_route: erreur.typeRoute,
+        message: erreur.message.slice(0, 500),
+        digest: erreur.digest,
+      },
+    });
+  }
+
+  async supervisionInstantane(fenetreSecondes: number) {
+    return lireInstantane(
+      await this.request<unknown>("rpc/supervision_instantane", {
+        method: "POST",
+        body: { p_fenetre_s: Math.round(fenetreSecondes) },
+      }),
+    );
+  }
+
+  async supervisionSeries(jours: number) {
+    return lireSeries(
+      await this.request<unknown>("rpc/supervision_series", {
+        method: "POST",
+        body: { p_jours: Math.round(jours) },
+      }),
+    );
+  }
+
+  async supervisionFil(limite: number) {
+    return lireFil(
+      await this.request<unknown>("rpc/supervision_fil", {
+        method: "POST",
+        body: { p_limite: Math.round(limite) },
+      }),
+    );
   }
 
   async presence(fenetreSecondes: number) {
