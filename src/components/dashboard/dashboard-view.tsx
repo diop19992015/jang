@@ -135,7 +135,7 @@ export function DashboardView() {
               </p>
             ) : restants > 0 ? (
               <p className="mt-2 flex flex-wrap items-end gap-x-2 gap-y-1">
-                <span className="font-display text-[2.35rem] font-black leading-[0.9] sm:text-[3.1rem]">
+                <span className="font-display text-[2.9rem] font-black leading-[0.8] sm:text-[3.6rem] tracking-[-0.05em]">
                   J-<Counter value={restants} />
                 </span>
                 <span className="pb-1.5 text-[0.62rem] font-bold uppercase tracking-[0.14em] opacity-70">
@@ -285,7 +285,7 @@ export function DashboardView() {
       {/* Progression par matière */}
       <section>
         <div className="mb-3 flex items-end justify-between gap-3">
-          <h2 className="font-display text-[0.95rem] font-black text-ink sm:text-lg">
+          <h2 className="font-display text-lg font-black text-ink">
             {fr.tableau.progression}
           </h2>
           <Link

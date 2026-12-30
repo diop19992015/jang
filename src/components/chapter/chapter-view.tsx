@@ -43,16 +43,6 @@ import type {
   StatutChapitre,
 } from "@/lib/types";
 
-/** Un titre long passe dans un corps plus petit : la leçon reste visible dès le premier écran. */
-function classeTitre(titre: string) {
-  return cn(
-    "font-display font-black text-ink",
-    titre.length > 45
-      ? "text-[clamp(1.15rem,0.95rem+1.2vw,1.75rem)] leading-[1.2]"
-      : "text-[clamp(1.5rem,1.1rem+2vw,2.3rem)] leading-[1.1]",
-  );
-}
-
 type TabId = "resume" | "cours" | "formules" | "exercices" | "quiz";
 
 const STATUTS_ORDER: StatutChapitre[] = ["a-faire", "en-cours", "maitrise"];
@@ -196,7 +186,7 @@ export function ChapterView({
         />
         <header>
           <Badge tone="accent">{fr.matieres[chapitre.matiere]}</Badge>
-          <h1 className={cn("mt-2", classeTitre(chapitre.titre))}>
+          <h1 className="mt-2 font-display text-[clamp(1.55rem,1.15rem+2vw,2.35rem)] font-black leading-[1.06] tracking-[-0.02em] text-ink">
             {chapitre.titre}
           </h1>
         </header>
@@ -234,7 +224,7 @@ export function ChapterView({
                 <Badge tone="warning">{fr.matiere.enPreparation}</Badge>
               )}
             </div>
-            <h1 className={classeTitre(chapitre.titre)}>
+            <h1 className="font-display text-[clamp(1.55rem,1.15rem+2vw,2.35rem)] font-black leading-[1.06] tracking-[-0.02em] text-ink">
               {chapitre.titre}
             </h1>
             {chapitre.accroche && (

@@ -510,17 +510,6 @@ h1, h2, h3, h4, h5 {
   text-wrap: balance;
 }
 
-/* Grands titres et gros chiffres. La police n'a qu'une graisse : sans
-   `font-synthesis`, le navigateur l'épaissirait encore. Les titres plus petits
-   et ceux des leçons restent en Archivo, plus reposante à lire. */
-h1,
-.font-display.font-black {
-  font-family: var(--font-dela), var(--font-archivo), sans-serif;
-  font-weight: 400;
-  font-synthesis: none;
-  letter-spacing: -0.01em;
-}
-
 p {
   text-wrap: pretty;
 }
@@ -657,10 +646,9 @@ button, [role="button"] {
   padding-inline: 0.08em;
 }
 [data-theme="sombre"] .surligne {
-  /* Le trait s'arrête avant les bords : la police des titres est haute, un
-     aplat plein recouvrirait la ligne du dessus. */
-  background: linear-gradient(180deg, transparent 17%, var(--surligneur) 17%, var(--surligneur) 91%, transparent 91%);
+  background: var(--surligneur);
   color: var(--surligneur-ink);
+  border-radius: 0.15em;
   padding-inline: 0.15em;
 }
 
