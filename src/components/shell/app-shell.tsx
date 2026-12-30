@@ -388,13 +388,19 @@ function ProfileGate({ children }: { children: ReactNode }) {
   // s'y connecter, et un paiement y revient). On n'attend pas la réponse du
   // serveur pour afficher la page : les contenus, eux, sont retirés côté serveur.
   const compteManquant = etat.compteRequis && !pathname.startsWith("/compte");
+  // Sans profil sur l'appareil, on attend la réponse du compte : un élève déjà
+  // inscrit ne doit pas se voir reproposer le choix du niveau.
+  const aOuvrir =
+    compteManquant ||
+    etat.parcoursRequis ||
+    (!profile && !etat.chargement && !(etat.connecte && etat.profil));
 
   useEffect(() => {
     if (!ready) return;
-    if ((!profile || compteManquant) && !pathname.startsWith("/admin")) {
+    if (aOuvrir && !pathname.startsWith("/admin")) {
       router.replace("/commencer");
     }
-  }, [profile, ready, compteManquant, pathname, router]);
+  }, [ready, aOuvrir, pathname, router]);
 
   if (!ready) {
     return (
@@ -405,7 +411,7 @@ function ProfileGate({ children }: { children: ReactNode }) {
     );
   }
 
-  if (!profile || compteManquant) {
+  if (!profile || aOuvrir) {
     return (
       <div className="flex min-h-[60vh] items-center justify-center">
         <Loader2 size={22} className="animate-spin text-ink-muted" aria-hidden="true" />

@@ -23,6 +23,7 @@ import { useProfile } from "@/components/providers/profile-provider";
 import { useUi } from "@/components/providers/ui-provider";
 import { Button } from "@/components/ui/button";
 import { GlassCard } from "@/components/ui/glass-card";
+import { Modal } from "@/components/ui/modal";
 import { fr } from "@/lib/i18n/fr";
 import { cn } from "@/lib/utils";
 import { SERIE_DETAIL } from "@/lib/series";
@@ -106,18 +107,21 @@ export function OnboardingFlow({
 
   const [step, setStep] = useState(0);
   const [prenom, setPrenom] = useState(profile?.prenom ?? "");
-  const [niveau, setNiveau] = useState<NiveauId>(
-    (profile?.niveau ?? (initialNiveau as NiveauId) ?? "terminale") as NiveauId,
+  // Rien n'est coché d'avance : le choix est définitif, il doit être voulu.
+  const [niveau, setNiveau] = useState<NiveauId | null>(
+    profile?.niveau ?? NIVEAU_OPTIONS.find((option) => option.id === initialNiveau)?.id ?? null,
   );
   const [serie, setSerie] = useState<SerieId | null>(
-    profile?.serie ?? serieDuProfil(initialSerie) ?? "S1",
+    profile?.serie ?? serieDuProfil(initialSerie),
   );
+  const [confirmation, setConfirmation] = useState(false);
+  const [envoi, setEnvoi] = useState(false);
   const [objectif, setObjectif] = useState(profile?.objectif ?? "");
   const [dateExamen, setDateExamen] = useState(profile?.dateExamen ?? "");
   const [error, setError] = useState<string | null>(null);
 
-  const examen = examenDuNiveau(niveau);
-  const aUneSerie = niveauADesSeries(niveau);
+  const examen = niveau ? examenDuNiveau(niveau) : null;
+  const aUneSerie = !niveau || niveauADesSeries(niveau);
 
   const etapes = useMemo(() => {
     const base: string[] = [fr.commencer.niveau];
@@ -130,7 +134,10 @@ export function OnboardingFlow({
 
   // On attend l'état du compte pour ne pas montrer le niveau
   // puis basculer sur l'étape du compte.
-  const attente = compte.chargement;
+  // Déjà inscrit : cette page ne sert qu'à l'ouverture du compte, on n'y
+  // revient pas pour changer de niveau (le serveur le refuserait aussi).
+  const dejaInscrit = compte.connecte && !compte.parcoursRequis;
+  const attente = compte.chargement || dejaInscrit;
   // Obligatoire pour tout élève non connecté, même s'il a déjà un parcours sur
   // cet appareil ; listée (cochée) s'il vient de se connecter ici.
   const vientDeSeConnecter = compte.connecte && (compteFait || connexion === "ok");
@@ -146,15 +153,13 @@ export function OnboardingFlow({
     toast(fr.compte.connexionOk, "success");
   }, [connexion, compte.chargement, compte.connecte, toast]);
 
-  // Déjà inscrit : son parcours est sur cet appareil ou arrive avec la
-  // synchronisation, inutile de lui reposer les questions.
   useEffect(() => {
-    if (vientDeSeConnecter && ready && profile) router.replace("/tableau-de-bord");
-  }, [vientDeSeConnecter, ready, profile, router]);
+    if (dejaInscrit) router.replace("/tableau-de-bord");
+  }, [dejaInscrit, router]);
 
   const suivant = () => {
     setError(null);
-    if (step === 0 && aUneSerie && !serie) {
+    if (etapes[step] === fr.commencer.niveau ? !niveau : aUneSerie && !serie) {
       setError(fr.commencer.obligatoire);
       return;
     }
@@ -172,7 +177,8 @@ export function OnboardingFlow({
     sortie.demander();
   };
 
-  const terminer = () => {
+  const terminer = async () => {
+    if (!niveau) return;
     const payload = {
       prenom: prenom.trim(),
       niveau,
@@ -182,9 +188,38 @@ export function OnboardingFlow({
       examen,
       objectif: objectif.trim() || null,
     };
-    if (profile) updateProfile(payload);
+    if (compte.connecte) {
+      setEnvoi(true);
+      const response = await fetch("/api/compte/parcours", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ ...payload, compteId: compte.compteId }),
+      }).catch(() => null);
+      // 409 : niveau déjà choisi (autre onglet, autre téléphone). Celui du
+      // compte l'emporte, `rafraichir` le récupère.
+      if (!response || (!response.ok && response.status !== 409)) {
+        const data = (await response?.json().catch(() => null)) as { error?: string } | null;
+        setError(data?.error ?? fr.commencer.erreurReseau);
+        setConfirmation(false);
+        setEnvoi(false);
+        return;
+      }
+      if (response.ok) {
+        if (profile) updateProfile(payload);
+        else saveProfile(payload);
+      }
+      viderCacheExercices();
+      const suite = await rafraichir();
+      setEnvoi(false);
+      if (!suite) {
+        setError(fr.commencer.erreurReseau);
+        setConfirmation(false);
+        return;
+      }
+      if (response.status === 409) toast(fr.reglages.parcoursDefinitif);
+    } else if (profile) updateProfile(payload);
     else saveProfile(payload);
-    router.push("/tableau-de-bord");
+    router.replace("/tableau-de-bord");
   };
 
   const compteCree = async () => {
@@ -297,6 +332,11 @@ export function OnboardingFlow({
                 <GraduationCap size={18} className="text-[var(--ia-violet-fort)]" aria-hidden="true" />
                 {fr.commencer.niveau}
               </h2>
+              {compte.connecte && (
+                <p className="mt-1 text-[0.78rem] leading-relaxed text-ink-muted">
+                  {fr.commencer.definitif}
+                </p>
+              )}
               <div className="mt-4 grid gap-2 sm:grid-cols-2">
                 {NIVEAU_OPTIONS.map((option) => (
                   <button
@@ -307,7 +347,6 @@ export function OnboardingFlow({
                     onClick={() => {
                       setNiveau(option.id);
                       if (!niveauADesSeries(option.id)) setSerie(null);
-                      else if (!serie) setSerie("S1");
                     }}
                     className={cn(
                       "rounded-2xl border px-4 py-3 text-left transition-colors",
@@ -452,7 +491,7 @@ export function OnboardingFlow({
                       </span>
                     </>
                   )}
-                  <span>{fr.niveaux[niveau]}</span>
+                  {niveau && <span>{fr.niveaux[niveau]}</span>}
                   {aUneSerie && serie && (
                     <>
                       <span className="text-ink-muted" aria-hidden="true">
@@ -490,8 +529,12 @@ export function OnboardingFlow({
               {fr.actions.retour}
             </Button>
             {dernier ? (
-              <Button onClick={terminer} disabled={!ready} className="btn-violet">
-                {profile ? fr.commencer.modifier : fr.commencer.creer}
+              <Button
+                onClick={() => (compte.connecte ? setConfirmation(true) : void terminer())}
+                disabled={!ready}
+                className="btn-violet"
+              >
+                {profile && !compte.connecte ? fr.commencer.modifier : fr.commencer.creer}
                 <Check size={15} aria-hidden="true" />
               </Button>
             ) : (
@@ -509,6 +552,46 @@ export function OnboardingFlow({
         </p>
       </div>
       {sortie.dialogue}
+      <Modal
+        open={confirmation}
+        onClose={() => !envoi && setConfirmation(false)}
+        title={fr.commencer.confirmerTitre}
+        size="sm"
+      >
+        <p className="text-[0.84rem] leading-relaxed text-ink-soft">{fr.commencer.confirmerTexte}</p>
+        <p className="mt-2 font-display text-[1.3rem] font-black text-ink">
+          {niveau && fr.niveaux[niveau]}
+          {aUneSerie && serie ? ` · ${fr.series[serie]}` : ""}
+        </p>
+        <div className="mt-4 grid gap-2">
+          <Button
+            size="md"
+            className="w-full justify-center"
+            disabled={envoi}
+            onClick={() => void terminer()}
+          >
+            {envoi ? (
+              <Loader2 size={14} className="animate-spin" aria-hidden="true" />
+            ) : (
+              <Check size={14} aria-hidden="true" />
+            )}
+            {fr.commencer.confirmer}
+          </Button>
+          <Button
+            variant="ghost"
+            size="md"
+            className="w-full justify-center"
+            disabled={envoi}
+            data-autofocus
+            onClick={() => {
+              setConfirmation(false);
+              setStep(0);
+            }}
+          >
+            {fr.commencer.corriger}
+          </Button>
+        </div>
+      </Modal>
     </main>
   );
 }

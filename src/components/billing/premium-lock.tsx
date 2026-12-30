@@ -9,11 +9,14 @@ export function PremiumLock({
   titre,
   texte,
   cta,
+  href = "/compte",
   className,
 }: {
   titre: string;
   texte: string;
   cta?: string;
+  /** Où mène le bouton (par défaut : la page Compte et ses offres). */
+  href?: string;
   className?: string;
 }) {
   return (
@@ -29,7 +32,7 @@ export function PremiumLock({
       </p>
       <p className="mt-1 text-[0.76rem] leading-relaxed text-ink-soft">{texte}</p>
       <Link
-        href="/compte"
+        href={href}
         className="mt-3 inline-flex rounded-full bg-[var(--accent-strong)] px-3 py-1.5"
       >
         {/* Couleur sur le span : la règle globale `a { color: inherit }` l'emporterait. */}

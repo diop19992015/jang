@@ -6,6 +6,7 @@ import { offres, paywallActif } from "@/lib/billing/plans";
 import { readAccountSession, ACCOUNT_COOKIE } from "@/lib/account/session";
 import { viewerFromAccount } from "@/lib/account/viewer";
 import { paymentProviderId } from "@/lib/billing/provider";
+import { lireParcours } from "@/lib/account/parcours";
 import { json, sameOrigin, jsonError } from "@/lib/server/http";
 import { accountsEnabled } from "@/lib/server/store";
 
@@ -23,12 +24,19 @@ export async function GET(request: Request) {
     viewerFromAccount(compte),
     comptesOuverts && !compte ? fournisseursActifs() : Promise.resolve([]),
   ]);
+  // Niveau inconnu : mieux vaut une erreur (l'appareil garde ses données) que
+  // proposer à un élève déjà inscrit de choisir de nouveau.
+  if (viewer.droits.programme === "indisponible") return jsonError("Compte indisponible.", 503);
   return json({
     comptesOuverts,
     fournisseurs,
     parCode: comptesOuverts && !compte && codeEnabled(),
     connecte: Boolean(compte),
     identifiant: compte?.identifiant ?? null,
+    compteId: compte?.userId ?? null,
+    // Niveau et série définitifs ; absents tant que l'élève n'a pas choisi.
+    profil: lireParcours(viewer.profil) ? viewer.profil : null,
+    parcoursRequis: viewer.droits.programme === "a-choisir",
     plan: viewer.droits.plan,
     actifJusquAu: viewer.actifJusquAu,
     limites: viewer.droits.ia,

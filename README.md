@@ -108,7 +108,7 @@ valeurs de repli ne servent qu'en développement.
 
 | Offre | Accès | IA (jour / mois) |
 | --- | --- | --- |
-| Compte gratuit | cours, résumés, formules, quiz, énoncés et indices de tout le programme ; corrigé du premier exercice de chaque chapitre ; synchronisation entre appareils | 5 / 60 |
+| Compte gratuit | cours, résumés, formules, quiz, énoncés et indices de son niveau et de sa série ; corrigé du premier exercice de chaque chapitre ; synchronisation entre appareils | 5 / 60 |
 | Premium 30 j (1 500 FCFA) ou 90 j (4 000 FCFA) | tous les corrigés, annales comprises | 30 / 600 |
 
 Principe : **apprendre gratuitement, s'entraîner avec Premium**. Il n'y a pas de
@@ -119,6 +119,20 @@ Le **paywall** ne s'active que si un moyen de paiement est configuré (sinon
 tout reste accessible, comme avant). Il est appliqué **côté serveur** :
 `src/lib/content/access.ts` retire les corrigés avant l'envoi au
 navigateur ; ils ne sont pas simplement masqués.
+
+### Un compte, un niveau, une série (`src/lib/account/parcours.ts`)
+
+Le niveau et la série se choisissent une seule fois, à l'ouverture du compte
+(`POST /api/compte/parcours`), et ne changent plus : la synchronisation ignore
+ceux qu'un appareil enverrait. Le serveur ferme tout chapitre d'un autre niveau
+ou d'une autre série, même en Premium et même par son adresse directe. Pour
+corriger une erreur ou un passage en classe supérieure, il faut modifier la
+ligne `profile` de l'élève dans `user_data`.
+
+Un téléphone partagé ne mélange pas les élèves (`src/lib/sync/proprietaire.ts`) :
+quand un autre compte se connecte, les données locales du précédent sont mises
+de côté et lui reviennent à sa prochaine connexion. Chaque envoi annonce son
+compte ; le serveur refuse (409) celui d'une page ouverte par un autre élève.
 
 ### Comptes (`src/lib/account/`)
 

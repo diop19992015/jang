@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 
 import { SubjectView } from "@/components/subject/subject-view";
 import { PageTransition } from "@/components/ui/page-transition";
+import { getViewer } from "@/lib/account/viewer";
 import { getChapitresPour, toMeta } from "@/lib/content/loader";
 import { fr } from "@/lib/i18n/fr";
 import { MATIERES, NIVEAUX, type MatiereId, type NiveauId } from "@/lib/types";
@@ -30,7 +31,11 @@ export default async function MatierePage({
   if (!(NIVEAUX as readonly string[]).includes(niveau)) notFound();
   if (!(MATIERES as readonly string[]).includes(matiere)) notFound();
 
-  const chapitres = getChapitresPour(niveau as NiveauId, matiere as MatiereId);
+  // Un compte ne voit que son niveau et sa série.
+  const { programme } = (await getViewer()).droits;
+  const parcours = typeof programme === "object" ? programme : null;
+  if (parcours && parcours.niveau !== niveau) redirect("/cours");
+  const chapitres = getChapitresPour(niveau as NiveauId, matiere as MatiereId, parcours?.serie);
   if (!chapitres.length) notFound();
 
   return (

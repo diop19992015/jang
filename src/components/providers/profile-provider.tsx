@@ -82,7 +82,10 @@ export function ProfileProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     const load = () => {
       const stored = readStorage<unknown>(STORAGE_KEYS.profile, null);
-      if (!isValidProfile(stored)) return;
+      if (!isValidProfile(stored)) {
+        setProfile(null);
+        return;
+      }
       const migre = migrerSerie(stored);
       if (migre !== stored) writeStorage(STORAGE_KEYS.profile, migre);
       setProfile(migre);

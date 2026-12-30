@@ -2,8 +2,9 @@
 
 import { useRouter } from "next/navigation";
 import { useMemo, useState } from "react";
-import { CalendarDays, Check, Database, Download, RotateCcw, Trash2, User } from "lucide-react";
+import { CalendarDays, Check, Database, Download, Lock, RotateCcw, Trash2, User } from "lucide-react";
 
+import { useAccount } from "@/components/providers/account-provider";
 import { useAi } from "@/components/providers/ai-provider";
 import { useNotes } from "@/components/providers/notes-provider";
 import { useProfile } from "@/components/providers/profile-provider";
@@ -15,14 +16,12 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/primitives";
 import { fr } from "@/lib/i18n/fr";
 import { SERIE_DETAIL } from "@/lib/series";
-import { NIVEAUX, SERIES, estSerieL, estSerieTechno, niveauADesSeries, type NiveauId, type SerieId } from "@/lib/types";
-
-const NIVEAUX_OPTIONS: NiveauId[] = [...NIVEAUX];
 
 /** Le parcours scolaire et les données personnelles : tout ce qui concerne l'élève, pas l'appareil. */
 export function ProfilSections() {
   const router = useRouter();
   const { profile, updateProfile, resetProfile } = useProfile();
+  const { etat, rafraichir } = useAccount();
   const { settings, reset: resetSettings } = useSettings();
   const { progress, reset: resetProgress } = useProgress();
   const { notes, reset: resetNotes } = useNotes();
@@ -30,8 +29,6 @@ export function ProfilSections() {
   const { toast } = useUi();
 
   const [prenom, setPrenom] = useState(profile?.prenom ?? "");
-  const [niveau, setNiveau] = useState<NiveauId>(profile?.niveau ?? "terminale");
-  const [serie, setSerie] = useState<SerieId | null>(profile?.serie ?? null);
   const [dateExamen, setDateExamen] = useState(profile?.dateExamen ?? "");
   const [objectif, setObjectif] = useState(profile?.objectif ?? "");
 
@@ -43,9 +40,6 @@ export function ProfilSections() {
   const enregistrerParcours = () => {
     updateProfile({
       prenom: prenom.trim(),
-      niveau,
-      serie: niveauADesSeries(niveau) ? serie : null,
-      serieAPreciser: false,
       dateExamen: dateExamen || null,
       objectif: objectif.trim() || null,
     });
@@ -72,13 +66,19 @@ export function ProfilSections() {
     toast(fr.reglages.progressionEffacee, "success");
   };
 
-  const effacerTout = () => {
+  const effacerTout = async () => {
     if (!window.confirm(fr.reglages.effacerConfirmer)) return;
     resetProgress();
     resetNotes();
     resetSettings();
     resetProfile();
     toast(fr.reglages.donneesEffacees, "success");
+    if (etat.connecte) {
+      // Le niveau appartient au compte : il revient avec lui.
+      await rafraichir();
+      router.replace("/tableau-de-bord");
+      return;
+    }
     router.replace("/commencer");
   };
 
@@ -87,7 +87,7 @@ export function ProfilSections() {
       <Section
         icon={<User size={17} aria-hidden="true" />}
         title={fr.reglages.parcours}
-        description={fr.commencer.subtitle}
+        description={fr.reglages.parcoursAide}
         action={
           <Badge tone={profile?.examen === "BAC" ? "accent" : "neutral"}>
             {profile?.examen ?? "—"}
@@ -108,72 +108,27 @@ export function ProfilSections() {
             />
           </label>
 
-          <div className="grid gap-2 sm:grid-cols-2">
-            <label className="block">
-              <span className="mb-1 block text-[0.72rem] text-ink-muted">
-                {fr.reglages.niveau}
-              </span>
-              <select
-                value={niveau}
-                onChange={(event) => {
-                  const next = event.target.value as NiveauId;
-                  setNiveau(next);
-                  if (!niveauADesSeries(next)) setSerie(null);
-                  else if (!serie) setSerie("S1");
-                }}
-                className="input py-1.5 text-[0.8rem]"
-              >
-                {NIVEAUX_OPTIONS.map((option) => (
-                  <option key={option} value={option}>
-                    {fr.niveaux[option]}
-                  </option>
-                ))}
-              </select>
-            </label>
-
-            <label className="block">
-              <span className="mb-1 block text-[0.72rem] text-ink-muted">
-                {fr.reglages.serie}
-              </span>
-              <select
-                value={serie ?? ""}
-                onChange={(event) =>
-                  setSerie((event.target.value || null) as SerieId | null)
-                }
-                disabled={!niveauADesSeries(niveau)}
-                className="input py-1.5 text-[0.8rem] disabled:opacity-50"
-              >
-                <option value="">{fr.series.aucune}</option>
-                <optgroup label={fr.commencer.seriesLitteraires}>
-                  {SERIES.filter((option) => estSerieL(option)).map((option) => (
-                    <option key={option} value={option}>
-                      {fr.series[option]}
-                    </option>
-                  ))}
-                </optgroup>
-                <optgroup label={fr.commencer.seriesScientifiques}>
-                  {SERIES.filter((option) => !estSerieL(option) && !estSerieTechno(option)).map(
-                    (option) => (
-                      <option key={option} value={option}>
-                        {fr.series[option]}
-                      </option>
-                    ),
-                  )}
-                </optgroup>
-                <optgroup label={fr.commencer.seriesTechno}>
-                  {SERIES.filter((option) => estSerieTechno(option)).map((option) => (
-                    <option key={option} value={option}>
-                      {fr.series[option]}
-                    </option>
-                  ))}
-                </optgroup>
-              </select>
-              {serie && (
-                <span className="mt-1 block text-[0.7rem] leading-relaxed text-ink-muted">
-                  {SERIE_DETAIL[serie]}
-                </span>
-              )}
-            </label>
+          {/* Un compte, un niveau, une série : affichés, jamais modifiables ici. */}
+          <div className="rounded-xl border border-line bg-[var(--surface)] px-3 py-2.5">
+            <p className="text-[0.72rem] text-ink-muted">
+              {fr.reglages.niveau}
+              {profile?.serie ? ` · ${fr.reglages.serie}` : ""}
+            </p>
+            <p className="mt-0.5 flex items-center gap-1.5 text-[0.9rem] font-semibold text-ink">
+              <Lock size={13} className="text-ink-muted" aria-hidden="true" />
+              {profile ? fr.niveaux[profile.niveau] : "—"}
+              {profile?.serie ? ` · ${fr.series[profile.serie]}` : ""}
+            </p>
+            {profile?.serie && (
+              <p className="mt-0.5 text-[0.7rem] leading-relaxed text-ink-muted">
+                {SERIE_DETAIL[profile.serie]}
+              </p>
+            )}
+            {etat.connecte && (
+              <p className="mt-1 text-[0.7rem] leading-relaxed text-ink-muted">
+                {fr.reglages.parcoursDefinitif}
+              </p>
+            )}
           </div>
 
           <div className="grid gap-2 sm:grid-cols-2">
@@ -209,9 +164,12 @@ export function ProfilSections() {
               <Check size={14} aria-hidden="true" />
               {fr.actions.enregistrer}
             </Button>
-            <Button variant="quiet" size="sm" onClick={() => router.push("/commencer")}>
-              {fr.commencer.modifier}
-            </Button>
+            {/* Sans comptes (développement local), le choix reste libre. */}
+            {!etat.connecte && (
+              <Button variant="quiet" size="sm" onClick={() => router.push("/commencer")}>
+                {fr.commencer.modifier}
+              </Button>
+            )}
           </div>
         </div>
       </Section>
@@ -271,7 +229,7 @@ export function ProfilSections() {
             <Button
               variant="quiet"
               size="sm"
-              onClick={effacerTout}
+              onClick={() => void effacerTout()}
               className="text-[var(--ia-corail-fort)] hover:text-[var(--ia-corail)]"
             >
               <Trash2 size={13} aria-hidden="true" />

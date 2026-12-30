@@ -19,7 +19,7 @@ import {
   Target,
 } from "lucide-react";
 
-import { PremiumLock } from "@/components/billing/premium-lock";
+import { ContenuFerme } from "@/components/billing/contenu-ferme";
 import { ExerciseCard } from "@/components/chapter/exercise-card";
 import { QuizRunner } from "@/components/chapter/quiz-runner";
 import { DirectiveBlocks, estARetenir } from "@/components/markdown/directives";
@@ -171,7 +171,7 @@ export function ChapterView({
     toast(fr.chapitre.nouvelleNote, "success");
   };
 
-  // Visiteur non connecté : rien du chapitre n'a été envoyé.
+  // Pas connecté, ou autre niveau : rien du chapitre n'a été envoyé.
   if (chapitre.chapitreVerrouille) {
     return (
       <div className={cn("space-y-5", matiereAccent(chapitre.matiere))}>
@@ -189,7 +189,7 @@ export function ChapterView({
             {chapitre.titre}
           </h1>
         </header>
-        <PremiumLock titre={fr.premium.compte} texte={fr.premium.compteTexte} cta={fr.premium.compteCta} />
+        <ContenuFerme verrou={chapitre.chapitreVerrouille} />
       </div>
     );
   }

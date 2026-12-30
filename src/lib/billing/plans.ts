@@ -1,3 +1,4 @@
+import type { Programme } from "@/lib/account/parcours";
 import type { Env } from "@/lib/env";
 
 /**
@@ -39,6 +40,8 @@ export interface Droits {
   contenuComplet: boolean;
   /** Visiteur non connecté alors qu'il peut créer un compte : rien ne s'ouvre. */
   compteRequis: boolean;
+  /** Niveau et série que le compte peut ouvrir. */
+  programme: Programme;
   /** Messages à l'assistant ; `null` : illimité (Premium). */
   ia: LimitesIa | null;
 }
@@ -126,11 +129,13 @@ export function droitsPour(
   plan: PlanId,
   env: Env = process.env,
   comptesOuverts = true,
+  programme: Programme = "libre",
 ): Droits {
   return {
     plan,
     contenuComplet: plan === "premium" || !paywallActif(env),
     compteRequis: plan === "essai" && comptesOuverts,
+    programme,
     ia: limitesIa(plan, env),
   };
 }

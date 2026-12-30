@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 
 import { droitsPour } from "@/lib/billing/plans";
-import { chapitrePourDroits, exercicePourDroits } from "@/lib/content/access";
+import { chapitrePourDroits, exercicePourDroits, verrouChapitre } from "@/lib/content/access";
 import { getChapitres } from "@/lib/content/loader";
 
 const PAYANT = { PAYMENT_PROVIDER: "paydunya" };
@@ -19,7 +19,7 @@ test("sans compte : rien du chapitre ni des exercices n'est envoyé", () => {
   assert.ok(chapitre, "contenu de test introuvable");
   const visiteur = droitsPour("essai", {});
   const vu = chapitrePourDroits(chapitre, visiteur);
-  assert.equal(vu.chapitreVerrouille, true);
+  assert.equal(vu.chapitreVerrouille, "compte");
   assert.equal(vu.resume, "");
   assert.equal(vu.cours, "");
   assert.equal(vu.formules, "");
@@ -29,7 +29,7 @@ test("sans compte : rien du chapitre ni des exercices n'est envoyé", () => {
     ...vu.exercices,
     ...chapitre.exercices.map((item) => exercicePourDroits(item, visiteur)),
   ]) {
-    assert.equal(exercice.exerciceVerrouille, true);
+    assert.equal(exercice.exerciceVerrouille, "compte");
     assert.equal(exercice.enonce, "");
     assert.equal(exercice.solution, "");
     assert.deepEqual(exercice.indices, []);
@@ -67,4 +67,36 @@ test("Premium, paywall inactif ou comptes fermés : tous les corrigés", () => {
       assert.deepEqual(exercicePourDroits(exercice, droits), exercice);
     }
   }
+});
+
+test("un compte n'ouvre que son niveau et sa série, même en Premium", () => {
+  const chapitres = getChapitres();
+  const s2 = droitsPour("premium", PAYANT, true, { niveau: "terminale", serie: "S2" });
+  const dedans = chapitres.find((c) => c.niveau === "terminale" && c.series.includes("S2"))!;
+  const autreSerie = chapitres.find(
+    (c) => c.niveau === "terminale" && c.series.length > 0 && !c.series.includes("S2"),
+  )!;
+  const autreNiveau = chapitres.find((c) => c.niveau === "premiere" && c.series.includes("S2"))!;
+  assert.ok(dedans && autreSerie && autreNiveau, "contenu de test introuvable");
+
+  assert.deepEqual(chapitrePourDroits(dedans, s2), dedans);
+  for (const ferme of [autreSerie, autreNiveau]) {
+    const vu = chapitrePourDroits(ferme, s2);
+    assert.equal(vu.chapitreVerrouille, "hors-parcours");
+    assert.equal(vu.resume + vu.cours + vu.formules, "");
+    assert.deepEqual(vu.quiz, []);
+    for (const exercice of ferme.exercices) {
+      const seul = exercicePourDroits(exercice, s2);
+      assert.equal(seul.exerciceVerrouille, "hors-parcours");
+      assert.equal(seul.enonce + seul.solution, "");
+    }
+  }
+});
+
+test("niveau à choisir ou base injoignable : rien ne s'ouvre", () => {
+  assert.equal(verrouChapitre(chapitre, droitsPour("gratuit", {}, true, "a-choisir")), "parcours");
+  assert.equal(
+    verrouChapitre(chapitre, droitsPour("gratuit", {}, true, "indisponible")),
+    "indisponible",
+  );
 });

@@ -6,6 +6,7 @@ import { useEffect, useMemo, useState } from "react";
 import { EditeurNote } from "@/components/notes/editeur-note";
 import { useContent } from "@/components/providers/content-provider";
 import { useNotes } from "@/components/providers/notes-provider";
+import { useProfile } from "@/components/providers/profile-provider";
 import { useUi } from "@/components/providers/ui-provider";
 import { fr } from "@/lib/i18n/fr";
 import { NOTE_COULEURS, type Note, type NoteCouleur } from "@/lib/types";
@@ -28,7 +29,8 @@ export function NotesEditor({
   compact?: boolean;
 }) {
   const { updateNote, deleteNote, togglePin, exportMarkdown, printNote, syncState } = useNotes();
-  const { chapitres } = useContent();
+  const { chapitres, chapitresProfil } = useContent();
+  const { profile } = useProfile();
   const { toast } = useUi();
 
   const [tagInput, setTagInput] = useState("");
@@ -196,7 +198,7 @@ export function NotesEditor({
               className="input min-w-0 flex-1 truncate px-1.5 py-0.5 text-[0.64rem]"
             >
               <option value="">{fr.notes.aucunChapitre}</option>
-              {chapitres.map((item) => (
+              {(profile ? chapitresProfil(profile) : chapitres).map((item) => (
                 <option key={item.id} value={item.id}>
                   {fr.niveaux[item.niveau]} · {item.titre}
                 </option>

@@ -60,7 +60,7 @@ on peut garantir l'exactitude et l'origine.
 
 | Offre | Prix | Contenu |
 |---|---|---|
-| **Compte gratuit** | 0 | Cours, résumés, formules, quiz, énoncés et indices de tous les chapitres ; corrigé du premier exercice de chaque chapitre ; sauvegarde de la progression et des notes ; 5 messages IA/jour. |
+| **Compte gratuit** | 0 | Cours, résumés, formules, quiz, énoncés et indices de son niveau et de sa série ; corrigé du premier exercice de chaque chapitre ; sauvegarde de la progression et des notes ; 5 messages IA/jour. |
 | **Premium 30 jours** | **1 500 FCFA** | Tous les corrigés, annales comprises ; 30 messages IA/jour, plafonnés à 600/mois. |
 | **Premium 90 jours** | **4 000 FCFA** | Idem, pour la période d'examens. |
 
@@ -138,6 +138,8 @@ Voir la section « Passage en SaaS » du README pour le détail technique et la 
 - Production *fail-closed* : l'application refuse de démarrer sans secrets réels ; plus aucun identifiant
   admin par défaut.
 - Comptes élèves par code envoyé par e-mail (Supabase Auth), Google ou Apple ; compte gratuit obligatoire.
+- Un compte = un niveau et une série, choisis à l'ouverture et définitifs (appliqué par le serveur).
+- Téléphone partagé : les données de chaque élève restent séparées.
 - Synchronisation progression / notes / profil entre appareils.
 - Quota IA en base, atomique, journalier + mensuel, par compte.
 - Offres et droits d'accès vérifiés côté serveur ; corrigés Premium jamais envoyés au navigateur

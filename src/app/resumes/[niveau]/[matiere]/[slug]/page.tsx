@@ -8,6 +8,7 @@ import { DirectiveBlocks } from "@/components/markdown/directives";
 import { ResumeActions } from "@/components/resumes/resume-actions";
 import { Badge } from "@/components/ui/primitives";
 import { getViewer } from "@/lib/account/viewer";
+import { verrouChapitre } from "@/lib/content/access";
 import { getChapitre, toMeta } from "@/lib/content/loader";
 import { fr } from "@/lib/i18n/fr";
 import { formatDate } from "@/lib/utils";
@@ -37,8 +38,8 @@ export default async function FicheResumePage({
   const { niveau, matiere, slug } = await params;
   const chapitre = getChapitre(niveau, matiere, slug);
   if (!chapitre || !chapitre.hasResume) notFound();
-  // Visiteur non connecté : la page du chapitre propose de créer un compte.
-  if ((await getViewer()).droits.compteRequis) {
+  // Chapitre fermé : sa page explique pourquoi et quoi faire.
+  if (verrouChapitre(chapitre, (await getViewer()).droits)) {
     redirect(`/chapitre/${niveau}/${matiere}/${slug}`);
   }
 

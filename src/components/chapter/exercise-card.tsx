@@ -10,6 +10,7 @@ import {
   Sparkles,
 } from "lucide-react";
 
+import { ContenuFerme } from "@/components/billing/contenu-ferme";
 import { PremiumLock } from "@/components/billing/premium-lock";
 import { Markdown } from "@/components/markdown/markdown";
 import { useAiContexte } from "@/components/providers/ai-provider";
@@ -81,7 +82,7 @@ export const ExerciseCard = memo(function ExerciseCard({
 
       {exercice.exerciceVerrouille ? (
         <div className="px-4 py-3">
-          <PremiumLock titre={fr.premium.compte} texte={fr.premium.compteTexte} cta={fr.premium.compteCta} />
+          <ContenuFerme verrou={exercice.exerciceVerrouille} />
         </div>
       ) : (
       <>

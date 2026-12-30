@@ -15,11 +15,15 @@ import {
   STORAGE_KEYS,
   STORAGE_SYNCED_EVENT,
   STORAGE_WRITE_EVENT,
+  figerStockage,
   readStorage,
   writeStorage,
 } from "@/lib/storage";
+import { figerParcours, lireParcours } from "@/lib/account/parcours";
 import { isProfile, mergeNotes, mergeProfile, mergeProgress } from "@/lib/sync/merge";
+import { attribuerDonnees } from "@/lib/sync/proprietaire";
 import type { Offre, PlanId } from "@/lib/billing/plans";
+import type { Profile } from "@/lib/types";
 
 /**
  * État du compte élève + synchronisation des données locales.
@@ -41,6 +45,11 @@ export interface AccountState {
   parCode: boolean;
   connecte: boolean;
   identifiant: string | null;
+  compteId: string | null;
+  /** Profil du compte : son niveau et sa série sont définitifs. */
+  profil: Profile | null;
+  /** Connecté, mais niveau et série pas encore choisis. */
+  parcoursRequis: boolean;
   plan: PlanId;
   actifJusquAu: string | null;
   /** Limites de l'assistant ; `null` : aucun plafond. */
@@ -70,6 +79,9 @@ const INITIAL: AccountState = {
   parCode: false,
   connecte: false,
   identifiant: null,
+  compteId: null,
+  profil: null,
+  parcoursRequis: false,
   plan: "essai",
   actifJusquAu: null,
   limites: { jour: 0, mois: 0 },
@@ -115,14 +127,22 @@ function appliquer(merged: { progress: unknown; notes: unknown; profile: unknown
     writeStorage(STORAGE_KEYS.notesSupprimees, notes.supprimees);
   }
 
-  const profile = mergeProfile(local.profile, merged.profile);
-  if (profile && !isProfile(local.profile)) {
-    writeStorage(STORAGE_KEYS.profile, profile);
-    change = true;
-  }
+  if (appliquerProfil(merged.profile)) change = true;
 
   if (change) window.dispatchEvent(new CustomEvent(STORAGE_SYNCED_EVENT));
   return change;
+}
+
+/** Profil local : le prénom ou l'objectif de l'appareil, le niveau du compte. */
+function appliquerProfil(duCompte: unknown): boolean {
+  const parcours = lireParcours(duCompte);
+  const local = readStorage<unknown>(STORAGE_KEYS.profile, null);
+  const profile = mergeProfile(local, duCompte);
+  if (!parcours || !profile) return false;
+  const fige = figerParcours(profile, parcours);
+  if (JSON.stringify(fige) === JSON.stringify(local)) return false;
+  writeStorage(STORAGE_KEYS.profile, fige);
+  return true;
 }
 
 export function AccountProvider({ children }: { children: ReactNode }) {
@@ -131,12 +151,29 @@ export function AccountProvider({ children }: { children: ReactNode }) {
   const connecte = etat.connecte;
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const enCours = useRef(false);
+  /** Élève dont cette page affiche les données. */
+  const compteAffiche = useRef<string | null>(null);
 
   const rafraichir = useCallback(async () => {
     try {
       const response = await fetch("/api/compte", { cache: "no-store" });
       if (!response.ok) throw new Error(String(response.status));
       const data = (await response.json()) as Omit<AccountState, "chargement">;
+      if (data.compteId) {
+        const autreEleve =
+          compteAffiche.current !== null && compteAffiche.current !== data.compteId;
+        if (attribuerDonnees(data.compteId) || autreEleve) {
+          // Un autre élève vient de se connecter, ici ou dans un autre onglet :
+          // tout relire avec ses données.
+          figerStockage();
+          window.location.reload();
+          return null;
+        }
+        compteAffiche.current = data.compteId;
+      }
+      if (data.profil && appliquerProfil(data.profil)) {
+        window.dispatchEvent(new CustomEvent(STORAGE_SYNCED_EVENT));
+      }
       const next = { ...data, chargement: false };
       setEtat(next);
       return next;
@@ -148,11 +185,21 @@ export function AccountProvider({ children }: { children: ReactNode }) {
 
   const pousser = useCallback(async () => {
     if (enCours.current) return;
+    const compteId = compteAffiche.current;
+    // Un autre onglet a changé d'élève : ces données ne sont plus les siennes.
+    if (!compteId || readStorage(STORAGE_KEYS.proprietaire, compteId) !== compteId) {
+      await rafraichir();
+      return;
+    }
     enCours.current = true;
     setSync("en-cours");
     try {
       const local = snapshot();
-      const body: Record<string, unknown> = { progress: local.progress, notes: local.notes };
+      const body: Record<string, unknown> = {
+        compteId,
+        progress: local.progress,
+        notes: local.notes,
+      };
       if (isProfile(local.profile)) body.profile = local.profile;
       const response = await fetch("/api/compte/donnees", {
         method: "PUT",
@@ -160,6 +207,11 @@ export function AccountProvider({ children }: { children: ReactNode }) {
         body: JSON.stringify(body),
         keepalive: JSON.stringify(body).length < 60_000,
       });
+      if (response.status === 409) {
+        // Refusé : un autre élève est connecté depuis l'ouverture de la page.
+        await rafraichir();
+        return;
+      }
       if (!response.ok) throw new Error(String(response.status));
       appliquer(await response.json());
       setSync("ok");
@@ -168,31 +220,60 @@ export function AccountProvider({ children }: { children: ReactNode }) {
     } finally {
       enCours.current = false;
     }
-  }, []);
+  }, [rafraichir]);
 
   const synchroniser = useCallback(async () => {
     setSync("en-cours");
     try {
       const response = await fetch("/api/compte/donnees", { cache: "no-store" });
       if (!response.ok) throw new Error(String(response.status));
-      appliquer(await response.json());
+      const recues = await response.json();
+      if (recues.compteId !== compteAffiche.current) {
+        await rafraichir();
+        return;
+      }
+      appliquer(recues);
     } catch {
       setSync("erreur");
       return;
     }
     await pousser();
-  }, [pousser]);
+  }, [pousser, rafraichir]);
 
   const deconnecter = useCallback(async () => {
+    // Dernières modifications pas encore envoyées : on les sauve d'abord,
+    // sans bloquer la déconnexion si le réseau traîne.
+    if (timer.current) {
+      clearTimeout(timer.current);
+      timer.current = null;
+      await Promise.race([pousser(), new Promise((resolve) => setTimeout(resolve, 3000))]);
+    }
     await fetch("/api/compte", { method: "DELETE" }).catch(() => undefined);
     setSync("inactif");
     await rafraichir();
-  }, [rafraichir]);
+  }, [pousser, rafraichir]);
 
   // État initial.
   useEffect(() => {
     const id = window.setTimeout(() => void rafraichir(), 0);
     return () => window.clearTimeout(id);
+  }, [rafraichir]);
+
+  // Changement d'élève dans un autre onglet, ou page ressortie de la mémoire
+  // du navigateur par « Retour » : vérifier à qui est le compte.
+  useEffect(() => {
+    const onStorage = (event: StorageEvent) => {
+      if (event.key === STORAGE_KEYS.proprietaire && event.oldValue) void rafraichir();
+    };
+    const onPageShow = (event: PageTransitionEvent) => {
+      if (event.persisted) void rafraichir();
+    };
+    window.addEventListener("storage", onStorage);
+    window.addEventListener("pageshow", onPageShow);
+    return () => {
+      window.removeEventListener("storage", onStorage);
+      window.removeEventListener("pageshow", onPageShow);
+    };
   }, [rafraichir]);
 
   // Connecté : synchronisation initiale, puis envois regroupés.

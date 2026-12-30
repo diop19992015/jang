@@ -209,7 +209,7 @@ export const fr = {
     tarifGratuitPrix: "0 FCFA",
     tarifGratuitSous: "pour toujours",
     tarifGratuitInclus: [
-      "Tous les cours, résumés et quiz",
+      "Tous les cours, résumés et quiz de ton niveau",
       "Tous les exercices, avec des indices",
       "Un exercice corrigé par chapitre",
       "Tes notes sur tous tes appareils",
@@ -228,7 +228,7 @@ export const fr = {
   },
   commencer: {
     title: "Créons ton parcours",
-    subtitle: "Trois questions, trente secondes. Tu pourras tout modifier dans les réglages.",
+    subtitle: "Trois questions, trente secondes. Ton niveau et ta série seront définitifs.",
     step: "Étape {n} sur 3",
     prenom: "Comment tu t'appelles ?",
     prenomPlaceholder: "Ton prénom",
@@ -253,14 +253,20 @@ export const fr = {
     dateRequise: "Indique une date d'examen (ou choisis « Pas d'examen »).",
     creer: "Créer mon parcours",
     compteAide:
-      "Le compte est gratuit : il ouvre tous les cours, résumés et quiz, et garde ta progression sur tous tes appareils.",
-    deja: "Tu as déjà un parcours :",
+      "Le compte est gratuit : il ouvre tous les cours, résumés et quiz de ton niveau, et garde ta progression sur tous tes appareils.",
+    definitif:
+      "Choisis bien : un compte ouvre un seul niveau et une seule série, et ce choix ne pourra plus être changé.",
+    confirmerTitre: "C'est bien ta classe ?",
+    confirmerTexte: "Ce choix est définitif. Ton compte n'ouvrira que les cours de :",
+    confirmer: "Oui, ouvrir mon compte",
+    corriger: "Non, corriger",
+    erreurReseau: "Enregistrement impossible. Vérifie ta connexion et réessaie.",
     modifier: "Modifier mes choix",
     terminerSansDate: "Passer cette étape",
   },
   tableau: {
     serieAPreciser:
-      "Les séries littéraires sont maintenant distinctes (L1a, L1b, L'1, L2, LA) : chacune a ses matières et ses coefficients. Ton parcours affiche la L2 par défaut ; précise ta série dans les réglages.",
+      "Les séries littéraires sont maintenant distinctes (L1a, L1b, L'1, L2, LA) : chacune a ses matières et ses coefficients. Ton parcours affiche la L2 par défaut ; précise ta série.",
     serieAPreciserAction: "Préciser ma série",
     epreuvesBac: "Épreuves du BAC",
     coefficient: "Coefficient",
@@ -522,6 +528,8 @@ export const fr = {
     animationsAuto: "Selon le système",
     animationsReduites: "Réduites",
     parcours: "Mon parcours",
+    parcoursAide: "Ton prénom, ta date d'examen et ton objectif se modifient ici.",
+    parcoursDefinitif: "Le niveau et la série ont été choisis à l'ouverture du compte : ils ne se changent plus.",
     niveau: "Niveau",
     serie: "Série",
     dateExamen: "Date de l'examen",
@@ -631,9 +639,29 @@ export const fr = {
     corrigeTexte:
       "Essaie d'abord avec les indices ou demande un coup de pouce à l'assistant. Tous les corrigés sont inclus dans Premium ; celui du premier exercice de chaque chapitre est gratuit.",
     cta: "Voir les offres",
-    compte: "Connecte-toi pour continuer",
-    compteTexte: "Le compte est gratuit : il ouvre tous les chapitres.",
-    compteCta: "Se connecter",
+  },
+  /** Contenu fermé : raison, puis où aller. */
+  verrous: {
+    compte: {
+      titre: "Connecte-toi pour continuer",
+      texte: "Le compte est gratuit : il ouvre tous les chapitres de ton niveau.",
+      cta: "Se connecter",
+    },
+    parcours: {
+      titre: "Choisis d'abord ton niveau",
+      texte: "Indique ton niveau et ta série pour ouvrir tes chapitres.",
+      cta: "Choisir mon niveau",
+    },
+    "hors-parcours": {
+      titre: "Ce chapitre n'est pas à ton programme",
+      texte: "Ton compte ouvre les chapitres du niveau et de la série choisis à l'inscription.",
+      cta: "Voir mes cours",
+    },
+    indisponible: {
+      titre: "Chapitre momentanément indisponible",
+      texte: "Nous n'arrivons pas à lire ton compte. Réessaie dans un instant.",
+      cta: "Retour au tableau de bord",
+    },
   },
   compte: {
     title: "Mon profil",
@@ -665,7 +693,7 @@ export const fr = {
     limitesIllimite: "Assistant IA : usage généreux, photos comprises.",
     avecPremium: "Avec Premium",
     inclus: [
-      "Tous les corrigés détaillés, de la 3ème à la Terminale",
+      "Tous les corrigés détaillés de ton niveau et de ta série",
       "Tous les sujets de BAC et de BFEM corrigés",
       "Assistant IA beaucoup plus généreux, y compris pour tes exercices en photo",
     ],

@@ -296,6 +296,12 @@ export interface ChapterMeta {
   statut: "brouillon" | "publie";
 }
 
+/**
+ * Contenu fermé : `compte` (pas connecté), `parcours` (niveau à choisir),
+ * `hors-parcours` (autre niveau ou autre série), `indisponible` (base injoignable).
+ */
+export type Verrou = "compte" | "parcours" | "hors-parcours" | "indisponible";
+
 export interface Exercice {
   id: string;
   chapitreId: string;
@@ -313,8 +319,8 @@ export interface Exercice {
   demo: boolean;
   /** Corrigé réservé aux abonnés : `solution` est vide côté navigateur. */
   solutionVerrouillee?: boolean;
-  /** Visiteur non connecté : énoncé, indices et corrigé vides. */
-  exerciceVerrouille?: boolean;
+  /** Pourquoi l'exercice est fermé : énoncé, indices et corrigé vides. */
+  exerciceVerrouille?: Verrou;
 }
 
 /** Exercice sans énoncé ni corrigé : ce qui part dans l'index global. */
@@ -331,8 +337,8 @@ export interface QuizQuestion {
 export interface Chapitre extends ChapterMeta {
   resume: string;
   cours: string;
-  /** Visiteur non connecté : tout le contenu est vide. */
-  chapitreVerrouille?: boolean;
+  /** Pourquoi le chapitre est fermé : tout le contenu est vide. */
+  chapitreVerrouille?: Verrou;
   formules: string;
   exercices: Exercice[];
   quiz: QuizQuestion[];

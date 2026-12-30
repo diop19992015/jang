@@ -1,3 +1,4 @@
+import { figerParcours, lireParcours } from "@/lib/account/parcours";
 import { readAccountSession } from "@/lib/account/session";
 import { json, jsonError, readJson, sameOrigin } from "@/lib/server/http";
 import { getStore, type SyncKey } from "@/lib/server/store";
@@ -19,6 +20,7 @@ export async function GET(request: Request) {
   try {
     const data = await getStore().getUserData(compte.userId);
     return json({
+      compteId: compte.userId,
       progress: data.progress?.valeur ?? null,
       notes: data.notes?.valeur ?? null,
       profile: data.profile?.valeur ?? null,
@@ -46,6 +48,13 @@ export async function PUT(request: Request) {
     return jsonError("Données trop volumineuses ou invalides.", 413);
   }
 
+  // Une page ouverte par un autre élève (téléphone partagé, second onglet) peut
+  // envoyer ses données après le changement de compte : elles n'ont rien à
+  // faire dans celui-ci.
+  if (body.compteId !== compte.userId) {
+    return jsonError("Un autre élève est connecté sur cet appareil.", 409);
+  }
+
   const store = getStore();
   try {
     const stored = await store.getUserData(compte.userId);
@@ -65,8 +74,11 @@ export async function PUT(request: Request) {
     if ("progress" in body) write("progress", mergeProgress(out.progress, body.progress));
     if ("notes" in body) write("notes", mergeNotes(out.notes, body.notes));
     if ("profile" in body) {
+      // Le niveau et la série ne viennent jamais d'ici : ils se choisissent une
+      // seule fois (/api/compte/parcours). Avant ce choix, rien n'est écrit.
+      const parcours = lireParcours(out.profile);
       const profile = mergeProfile(body.profile, out.profile);
-      if (profile) write("profile", profile);
+      if (parcours && profile) write("profile", figerParcours(profile, parcours));
     }
     await Promise.all(writes);
     return json(out);

@@ -34,8 +34,8 @@ import { useUi } from "@/components/providers/ui-provider";
 import { SidePanel } from "@/components/ui/modal";
 import { fr } from "@/lib/i18n/fr";
 import { cn, formatRelative, uid } from "@/lib/utils";
-import type { AiMode, MatiereId, NiveauId, SerieId } from "@/lib/types";
-import { SERIE_LABELS, NIVEAUX, SERIES } from "@/lib/types";
+import type { AiMode, MatiereId } from "@/lib/types";
+import { SERIE_LABELS } from "@/lib/types";
 import { matieresDuNiveau } from "@/lib/subjects";
 
 const MODES: {
@@ -452,55 +452,14 @@ export function AiPanel() {
     >
       {showContext && (
         <div className="grid gap-2 border-b border-line px-4 py-3">
-          <label className="grid grid-cols-[4.5rem_1fr] items-center gap-2 text-[0.7rem] text-ink-muted">
+          {/* Le niveau et la série sont ceux du compte : ils ne se choisissent pas ici. */}
+          <p className="grid grid-cols-[4.5rem_1fr] items-center gap-2 text-[0.7rem] text-ink-muted">
             <span>{fr.ai.niveau}</span>
-            <select
-              value={context.niveau}
-              onChange={(event) => {
-                const niveau = event.target.value as NiveauId;
-                setContext({
-                  niveau,
-                  matiere:
-                    context.matiere && matieresDuNiveau(niveau).includes(context.matiere)
-                      ? context.matiere
-                      : null,
-                  chapitreId: null,
-                  chapitreTitre: null,
-                });
-              }}
-              className="input py-1 text-[0.76rem]"
-            >
-              {NIVEAUX.map((niveau) => (
-                <option key={niveau} value={niveau}>
-                  {fr.niveaux[niveau]}
-                </option>
-              ))}
-            </select>
-          </label>
-
-          {context.niveau !== "3eme" && (
-            <label className="grid grid-cols-[4.5rem_1fr] items-center gap-2 text-[0.7rem] text-ink-muted">
-              <span>{fr.ai.serie}</span>
-              <select
-                value={context.serie ?? ""}
-                onChange={(event) =>
-                  setContext({
-                    serie: (event.target.value || null) as SerieId | null,
-                    chapitreId: null,
-                    chapitreTitre: null,
-                  })
-                }
-                className="input py-1 text-[0.76rem]"
-              >
-                <option value="">{fr.series.aucune}</option>
-                {SERIES.map((serie) => (
-                  <option key={serie} value={serie}>
-                    {fr.series[serie]}
-                  </option>
-                ))}
-              </select>
-            </label>
-          )}
+            <span className="text-[0.76rem] font-medium text-ink">
+              {fr.niveaux[context.niveau]}
+              {context.serie ? ` · ${fr.series[context.serie]}` : ""}
+            </span>
+          </p>
 
           <label className="grid grid-cols-[4.5rem_1fr] items-center gap-2 text-[0.7rem] text-ink-muted">
             <span>{fr.ai.matiere}</span>

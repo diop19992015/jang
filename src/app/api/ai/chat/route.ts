@@ -18,6 +18,7 @@ import { anonymize, readEleveSession, SESSION_SECRET_ENV } from "@/lib/ai/sessio
 import { selectProfile } from "@/lib/ai/settings";
 import { openStream, type StreamStart } from "@/lib/ai/stream";
 import { SYSTEM_PROMPT } from "@/lib/ai/system-prompt";
+import { verrouChapitre } from "@/lib/content/access";
 import { getChapitreById } from "@/lib/content/loader";
 import { isProduction, requireSecret } from "@/lib/env";
 import { clientIp, hashIp } from "@/lib/server/ip";
@@ -134,6 +135,14 @@ export async function POST(request: Request) {
       }),
     );
   }
+  const { programme } = viewer.droits;
+  if (programme === "a-choisir") {
+    return jsonError(
+      new AiError("compte", "Choisis d'abord ton niveau et ta série.", { status: 403 }),
+    );
+  }
+  // Niveau et série du compte ; `null` là où les comptes sont fermés.
+  const parcours = typeof programme === "object" ? programme : null;
   const guardId = compte ? `u:${compte.userId}` : `a:${session.id}`;
 
   if (!inFlight.begin(guardId)) {
@@ -180,11 +189,15 @@ export async function POST(request: Request) {
 
   try {
     // 4. Contexte scolaire reconstruit côté serveur.
-    const chapitre = body.chapitreId ? getChapitreById(body.chapitreId) : null;
+    const demande = body.chapitreId ? getChapitreById(body.chapitreId) : null;
+    // Chapitre d'un autre niveau ou d'une autre série : aucun extrait.
+    const chapitre = demande && !verrouChapitre(demande, viewer.droits) ? demande : null;
     const excerpt = chapitre ? extractCourseExcerpt(chapitre.resume || chapitre.cours) : "";
 
-    const niveau = (chapitre?.niveau ?? body.contexte?.niveau ?? "terminale") as NiveauId;
-    const serie = (chapitre?.series[0] ?? body.contexte?.serie ?? null) as SerieId | null;
+    const niveau = (parcours?.niveau ?? chapitre?.niveau ?? body.contexte?.niveau ?? "terminale") as NiveauId;
+    const serie = (parcours
+      ? parcours.serie
+      : (chapitre?.series[0] ?? body.contexte?.serie ?? null)) as SerieId | null;
     const matiere = chapitre?.matiere ?? body.contexte?.matiere ?? null;
 
     const contextBlock = buildContextBlock({

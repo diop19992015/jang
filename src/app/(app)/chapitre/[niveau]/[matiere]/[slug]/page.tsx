@@ -44,10 +44,14 @@ export default async function ChapitrePage({
   const onglets = ["resume", "cours", "formules", "exercices", "quiz"] as const;
   const initialTab = onglets.find((item) => item === onglet) ?? "resume";
 
+  // Précédent et suivant restent dans la série de l'élève.
+  const { programme } = viewer.droits;
   const freres = getChapitresPour(
     chapitre.niveau as NiveauId,
     chapitre.matiere as MatiereId,
-    (chapitre.series[0] as SerieId | undefined) ?? null,
+    typeof programme === "object"
+      ? programme.serie
+      : ((chapitre.series[0] as SerieId | undefined) ?? null),
   ).map(toMeta);
 
   const position = freres.findIndex((item) => item.id === chapitre.id);

@@ -19,7 +19,7 @@ export function SerieAPreciser({ profile }: { profile: Profile }) {
         <Info size={16} className="mt-0.5 shrink-0 text-[var(--accent)]" aria-hidden="true" />
         {fr.tableau.serieAPreciser}
       </p>
-      <ButtonLink href="/reglages" size="sm">
+      <ButtonLink href="/commencer" size="sm">
         {fr.tableau.serieAPreciserAction}
       </ButtonLink>
     </GlassCard>

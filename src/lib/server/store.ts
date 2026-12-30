@@ -187,6 +187,8 @@ export interface Store {
   consumeQuota(entries: QuotaEntry[], cout: number): Promise<QuotaResult>;
   peekQuota(entries: QuotaEntry[]): Promise<number>;
   getSubscriptionEnd(userId: string): Promise<string | null>;
+  /** Profil seul : lu à chaque ouverture de contenu, sans charger les notes. */
+  getProfil(userId: string): Promise<unknown>;
   createPayment(input: Omit<Payment, "id" | "statut" | "createdAt" | "sessionRef">): Promise<Payment>;
   attachSession(paymentId: string, sessionRef: string): Promise<void>;
   getPayment(paymentId: string): Promise<Payment | null>;
@@ -490,6 +492,10 @@ export class MemoryStore implements Store {
     if (payment && payment.statut === "en_attente") payment.statut = "echoue";
   }
 
+  async getProfil(userId: string) {
+    return this.data.get(`${userId}:profile`)?.valeur ?? null;
+  }
+
   async getUserData(userId: string) {
     const out: Partial<Record<SyncKey, SyncRecord>> = {};
     for (const key of ["progress", "notes", "profile"] as const) {
@@ -680,6 +686,13 @@ export class SupabaseStore implements Store {
       `payments?id=eq.${assertUuid(paymentId, "paiement")}&statut=eq.en_attente`,
       { method: "PATCH", body: { statut: "echoue" } },
     );
+  }
+
+  async getProfil(userId: string) {
+    const rows = await this.request<{ valeur: unknown }[]>(
+      `user_data?select=valeur&cle=eq.profile&user_id=eq.${assertUuid(userId, "utilisateur")}`,
+    );
+    return rows[0]?.valeur ?? null;
   }
 
   async getUserData(userId: string) {
