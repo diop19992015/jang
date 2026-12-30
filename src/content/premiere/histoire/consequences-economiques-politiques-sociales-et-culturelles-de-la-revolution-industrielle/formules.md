@@ -38,7 +38,7 @@ Pour tout sujet sur les conséquences, trace un tableau à **quatre cases** (éc
 | Journée de travail ouvrière | **14 à 16 heures** |
 | Croissance de la fonte anglaise (1788-1847) | **× 30** |
 | Âge d’entrée des enfants dans l’usine | **8 ans** |
-| Population anglaise (1750-1850) | **5 → 21 millions** |
+| Population anglaise (1750-1850) | **5 → 18 millions** |
 :::
 
 :::remarque Lire un tableau chiffré

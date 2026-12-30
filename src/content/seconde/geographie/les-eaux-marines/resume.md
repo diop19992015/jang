@@ -35,7 +35,7 @@ objectifs:
 :::
 
 :::formule Le Sénégal maritime
-Côtes ≈ **500 km** sur l’**Atlantique** · **courant des Canaries** (froid) + **upwelling** → pêche au **thon** (1re exportation) · port de **Dakar** · tourisme (**Saly**), sel, phosphates · risque : **érosion côtière**.
+Côtes ≈ **500 km** sur l’**Atlantique** · **courant des Canaries** (froid) + **upwelling** → pêche (thon, sardinelle ; l’un des premiers produits d’exportation) · port de **Dakar** · tourisme (**Saly**), sel, phosphates · risque : **érosion côtière**.
 
 :::
 

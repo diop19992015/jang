@@ -58,7 +58,7 @@
 :::remarque Les chiffres à retenir
 | Indicateur | Valeur |
 | --- | --- |
-| Population anglaise 1750 → 1850 | **5 → 21 millions** |
+| Population anglaise 1750 → 1850 | **5 → 18 millions** |
 | Journée de travail typique | **14 à 16 heures** |
 | Croissance de Manchester (1760-1810) | environ **× 8** |
 | Premier chemin de fer | **1825** |

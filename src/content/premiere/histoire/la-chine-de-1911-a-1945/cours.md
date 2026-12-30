@@ -73,7 +73,7 @@ La république est proclamée le **1er janvier 1912**, pas en 1911 : 1911 est l�
 | **1927** | rupture : massacre des communistes | guerre civile, **guérilla** rouge |
 | **1928-1934** | Tchang Kaï-chek unifie la Chine | république nationaliste, capitale Nankin |
 | **1934-1936** | la **Longue Marche** | les communistes survivent : Mao s’impose |
-| **1931** | le Japon crée le **Mandchoukouo** | invasion de la Mandchourie |
+| **1931-1932** | le Japon crée le **Mandchoukouo** | invasion de la Mandchourie |
 :::
 
 :::formule Les deux partis chinois
@@ -96,7 +96,7 @@ Le Japon n’est pas un allié de la Chine : il **envahit** la Mandchourie en **
 :::formule La guerre sino-japonaise, 1937-1945
 | Date | Événement |
 | --- | --- |
-| **1931** | invasion de la **Mandchourie** : création du **Mandchoukouo** |
+| **1931-1932** | invasion de la **Mandchourie** : création du **Mandchoukouo** |
 | **7 juillet 1937** | incident du **pont Marco Polo** : début de la guerre totale |
 | **1937** | massacre de **Nankin** : des centaines de milliers de victimes civiles |
 | **1937-1945** | guerre d’usure : le Japon occupe l’est (Pékin, Changhai, Canton), le gouvernement se replie à **Chongqing** |

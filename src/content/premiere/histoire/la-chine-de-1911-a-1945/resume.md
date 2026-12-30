@@ -19,7 +19,7 @@ demo: false
 | **1921** | création du **parti communiste chinois** (Mao) |
 | **1928-1937** | république **nationaliste** (Tchang Kaï-chek) |
 | **1934-1936** | la **Longue Marche** |
-| **1931** | Japon : **Mandchoukouo** |
+| **1931-1932** | Japon : invasion et **Mandchoukouo** |
 | **7 juillet 1937** | guerre sino-japonaise totale |
 | **1945** | victoire sur le Japon |
 :::
@@ -62,7 +62,7 @@ Incident du **pont Marco Polo** (juillet 1937) · massacre de **Nankin** (1937) 
 - **Seigneurs de la guerre** : chefs militaires qui divisent la Chine (1916-1928).
 - **KMT** : parti nationaliste de Tchang Kaï-chek.
 - **PCC** : parti communiste chinois, fondé en 1921.
-- **Mandchoukouo** : État fantoche japonais en Mandchourie (1931).
+- **Mandchoukouo** : État fantoche japonais en Mandchourie (1932).
 - **Longue Marche** : retraite des communistes (1934-1936), épopée de Mao.
 - **Chongqing** : capitale de guerre nationaliste (1937-1945).
 - **Front uni** : alliance provisoire nationalistes-communistes contre le Japon.

@@ -37,7 +37,7 @@ La **révolution industrielle** est la transformation profonde de l’économie 
 
 :::methode Expliquer la genèse en cinq causes
 1. **Une révolution agricole** (XVIIIe s.) : enclosures, nouvelle agriculture (rotation des cultures, charrue de Rotherham) → plus de nourriture, plus de population, main-d’œuvre libérée.
-2. **Une croissance démographique** : la population anglaise passe de 5 à 21 millions entre 1750 et 1850 → marché de consommation et bras disponibles.
+2. **Une croissance démographique** : la population anglaise passe de 5 à 18 millions entre 1750 et 1850 → marché de consommation et bras disponibles.
 3. **Des colonies et un commerce maritime** : l’Empire britannique fournit les **matières premières** (coton des États-Unis, Inde) et les **débouchés** ; les capitaux du commerce triangulaire financent les usines.
 4. **Des richesses naturelles** : **charbon** et **minerai de fer** abondants, cours d’eau pour les moulins, ports (Liverpool, Manchester).
 5. **Une banque et des transports performants** : banques, chemins de fer dès 1825, canaux, une monarchie stable qui protège la **propriété privée** et les **brevets**.

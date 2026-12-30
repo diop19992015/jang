@@ -19,7 +19,7 @@ objectifs:
 
 :::formule La genèse en cinq causes
 1. **Révolution agricole** (enclosures, rotation des cultures).
-2. **Croissance démographique** (5 → 21 millions d’Anglais, 1750-1850).
+2. **Croissance démographique** (5 → 18 millions d’Anglais, 1750-1850).
 3. **Colonies et commerce triangulaire** (coton, capitaux, débouchés).
 4. **Richesses naturelles** (charbon, fer, ports).
 5. **Banques, transports et stabilité politique** (brevets, propriété privée).

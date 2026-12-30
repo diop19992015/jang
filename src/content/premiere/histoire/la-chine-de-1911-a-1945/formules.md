@@ -12,7 +12,7 @@
 | **1924-1927** | **premier front uni** | KMT + PCC |
 | **1927** | rupture et massacres | début de la guerre civile |
 | **1928** | unification nationaliste | Tchang Kaï-chek, capitale Nankin |
-| **1931** | **Mandchoukouo** | invasion japonaise de la Mandchourie |
+| **1931-1932** | **Mandchoukouo** | invasion japonaise de la Mandchourie |
 | **1934-1936** | **Longue Marche** | survie des communistes, Mao au centre |
 | **7 juillet 1937** | pont **Marco Polo** | guerre sino-japonaise totale |
 | **1937** | massacre de **Nankin** | centaines de milliers de victimes civiles |
@@ -52,7 +52,7 @@
 :::formule Tableau de référence — la guerre sino-japonaise
 | Date | Événement | Conséquence |
 | --- | --- | --- |
-| **1931** | invasion de la **Mandchourie** | **Mandchoukouo** (État fantoche) |
+| **1931-1932** | invasion de la **Mandchourie** | **Mandchoukouo** (État fantoche) |
 | **7 juillet 1937** | incident du **pont Marco Polo** | guerre totale |
 | **déc. 1937** | massacre de **Nankin** | ~200 000 à 300 000 victimes civiles |
 | **1937-1945** | occupation de l’est | gouvernement replié à **Chongqing** |

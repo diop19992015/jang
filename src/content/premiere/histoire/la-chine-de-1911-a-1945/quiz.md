@@ -40,12 +40,12 @@ Quelle est la différence entre Tchang Kaï-chek et Mao Tsé-toung ?
 
 Quand le Japon envahit-il la Mandchourie et quelle en est la conséquence directe ?
 
-- [x] En 1931 : création du Mandchoukouo, État fantoche japonais
+- [x] En 1931-1932 : invasion de la Mandchourie et création du Mandchoukouo, État fantoche japonais
 - [ ] En 1937 : la Chine signe un traité d’amitié avec le Japon
 - [ ] En 1911 : le Japon reçoit la Mandchourie à Versailles
 - [ ] En 1945 : la Mandchourie devient japonaise
 
-> En **1931**, le Japon crée le **Mandchoukouo** en Mandchourie : la Chine perd son nord-est. L’invasion se prolonge par la guerre totale de **1937** (pont Marco Polo, massacre de Nankin) jusqu’à la victoire alliée de **1945**.
+> En **1931-1932**, le Japon envahit la Mandchourie et y crée le **Mandchoukouo** : la Chine perd son nord-est. L’invasion se prolonge par la guerre totale de **1937** (pont Marco Polo, massacre de Nankin) jusqu’à la victoire alliée de **1945**.
 
 ## Question
 
