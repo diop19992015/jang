@@ -5,6 +5,7 @@ import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useState, type ReactNode } from "react";
 import {
   BookOpen,
+  ChevronLeft,
   FileText,
   LayoutDashboard,
   ListChecks,
@@ -357,7 +358,7 @@ export function MobileNav() {
                 href={item.href}
                 aria-current={isActive ? "page" : undefined}
                 className={cn(
-                  "flex min-h-14 flex-col items-center justify-center gap-0.5 rounded-xl px-1 py-1 text-[0.72rem] font-medium leading-tight transition-colors",
+                  "flex min-h-14 flex-col items-center justify-center gap-0.5 rounded-xl px-1 py-1 text-[min(0.8rem,3.5vw)] font-medium leading-tight transition-colors",
                   isActive ? "text-[var(--accent)]" : "text-ink-muted hover:text-ink",
                 )}
               >
@@ -430,7 +431,7 @@ export function AppShell({ children }: { children: ReactNode }) {
       <div className="lg:pl-[16.5rem]">
         <TopBar />
         <ProfileGate>
-          <main id="contenu" className="wrap pb-28 pt-6 md:pb-14">
+          <main id="contenu" className="wrap pb-28 pt-4 sm:pt-6 md:pb-14">
             {children}
           </main>
         </ProfileGate>
@@ -445,16 +446,28 @@ export function Breadcrumb({
 }: {
   items: { label: string; href?: string }[];
 }) {
+  // Sur téléphone, le chemin complet prenait jusqu'à deux lignes : on ne garde
+  // que le retour vers la page du dessus.
+  const parent = items.filter((item) => item.href).pop();
   return (
-    <nav aria-label="Fil d'Ariane" className="mb-4">
-      <ol className="flex flex-wrap items-center gap-1.5 text-[0.7rem] text-ink-muted">
+    <nav aria-label="Fil d'Ariane" className="mb-1 sm:mb-4">
+      {parent?.href && (
+        <Link
+          href={parent.href}
+          className="-ml-1.5 inline-flex min-h-10 items-center gap-1 rounded-full pr-3 text-[0.8rem] font-semibold text-[var(--accent)] sm:hidden"
+        >
+          <ChevronLeft size={16} aria-hidden="true" />
+          {parent.label}
+        </Link>
+      )}
+      <ol className="hidden flex-wrap items-center sm:flex gap-1.5 text-[0.7rem] text-ink-muted">
         {items.map((item, index) => (
           <li key={`${item.label}-${index}`} className="flex items-center gap-1.5">
             {index > 0 && <span aria-hidden="true">/</span>}
             {item.href ? (
               <Link
                 href={item.href}
-                className="inline-block rounded py-1.5 transition-colors hover:text-ink sm:py-0"
+                className="inline-block rounded transition-colors hover:text-ink"
               >
                 {item.label}
               </Link>

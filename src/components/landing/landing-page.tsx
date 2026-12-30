@@ -54,23 +54,28 @@ export function LandingPage() {
         className="sticky top-0 z-40 border-b border-line/60 bg-[var(--bg)]/80 backdrop-blur-xl"
         style={{ viewTransitionName: "landing-header" }}
       >
-        <div className="wrap flex h-16 items-center gap-4">
-          <Logo />
-          {/* Réglages d'apparence, accessibles sans parcours, toujours à portée
-              de pouce (en-tête collant). Styles hors de `.btn` et couleur sur le
-              span : les règles globales `.btn` et `a { color: inherit }`
-              l'emporteraient sur les utilitaires. */}
-          <div className="ml-auto flex items-center gap-2">
-            <BoutonInstaller toujours className="py-2 sm:px-4 sm:text-[0.84rem]" />
-            <Link
-              href="/apparence"
-              className="inline-flex rounded-full border border-[var(--border-accent)] bg-[var(--accent-soft)] px-4 py-2 transition-colors hover:border-[var(--accent)]"
-            >
-              <span className="inline-flex items-center gap-2 text-[0.9rem] font-semibold text-[var(--accent)]">
-                <Settings size={16} aria-hidden="true" />
-                {fr.nav.reglages}
-              </span>
-            </Link>
+        <div className="wrap @container/entete">
+          <div className="flex h-16 items-center gap-2 sm:gap-4">
+            <Logo />
+            {/* Réglages d'apparence, accessibles sans parcours, toujours à portée
+                de pouce (en-tête collant). Styles hors de `.btn` et couleur sur le
+                span : la règle globale `.btn` l'emporterait sur les utilitaires.
+                Sur téléphone, « Réglages » se réduit à son icône : le mot
+                dépassait du bord de l'écran. */}
+            <div className="ml-auto flex items-center gap-2">
+              <BoutonInstaller toujours className="py-2 sm:px-4 sm:text-[0.84rem]" />
+              <Link
+                href="/apparence"
+                aria-label={fr.nav.reglages}
+                title={fr.nav.reglages}
+                className="inline-flex min-h-11 min-w-11 shrink-0 items-center justify-center rounded-full border border-[var(--border-accent)] bg-[var(--accent-soft)] transition-colors hover:border-[var(--accent)] sm:min-h-0 sm:px-4 sm:py-2"
+              >
+                <span className="inline-flex items-center gap-2 text-[0.9rem] font-semibold text-[var(--accent)]">
+                  <Settings size={16} aria-hidden="true" />
+                  <span className="hidden sm:inline">{fr.nav.reglages}</span>
+                </span>
+              </Link>
+            </div>
           </div>
         </div>
       </header>
@@ -88,7 +93,7 @@ export function LandingPage() {
               <p className="note-main origin-left -rotate-2 text-[1.65rem] text-[var(--marge)] sm:text-[1.9rem]">
                 {fr.accueil.noteMarge}
               </p>
-              <h1 className="mt-3 max-w-[13ch] font-display text-[clamp(2.4rem,1.5rem+3.2vw,4.25rem)] font-black leading-[1.02] tracking-[-0.025em] text-ink">
+              <h1 className="mt-3 max-w-[13ch] font-display text-[clamp(min(2.4rem,10.6vw),1.5rem+3.2vw,4.25rem)] font-black leading-[1.02] tracking-[-0.025em] text-ink">
                 {fr.accueil.title} <span className="surligne">{fr.accueil.titleAccent}</span>
               </h1>
 

@@ -60,7 +60,7 @@ export function ResumeActions({
         <button
           type="button"
           onClick={() => window.print()}
-          className="inline-flex items-center gap-1.5 rounded-full bg-[var(--accent-strong)] px-3.5 py-1.5 text-[0.76rem] font-semibold text-[var(--accent-contrast)] transition-transform hover:-translate-y-0.5"
+          className="inline-flex items-center gap-1.5 rounded-full bg-[var(--accent)] px-3.5 py-1.5 text-[0.76rem] font-semibold text-[var(--accent-contrast)] transition-transform hover:-translate-y-0.5"
         >
           <Printer size={13} aria-hidden="true" />
           {fr.resumes.imprimerFiche}

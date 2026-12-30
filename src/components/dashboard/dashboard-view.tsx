@@ -19,7 +19,8 @@ import { useMemo } from "react";
 
 import { LienAvis, ReponseAvis } from "@/components/avis/reponse-avis";
 import { RappelPremium } from "@/components/billing/rappel-premium";
-import { EleveFete, Etoile, FilleOrdinateur, GarconLivre } from "@/components/dashboard/etudiants";
+import { Etoile, Etudiant, Etudiante, EtudianteBravo } from "@/components/dashboard/etudiants";
+import { QuizDuJour } from "@/components/dashboard/quiz-du-jour";
 import { SerieAPreciser, SerieBac } from "@/components/dashboard/serie-bac";
 import { Counter } from "@/components/effects/reveal";
 import { useContent } from "@/components/providers/content-provider";
@@ -33,12 +34,12 @@ import { fr } from "@/lib/i18n/fr";
 import { chapitreHref, matiereHref } from "@/lib/routes";
 import { MATIERES_META, ORDRE_MATIERES, matiereAccent } from "@/lib/subjects";
 import { SERIE_LABELS } from "@/lib/types";
-import { cn, daysUntil, formatRelative, truncate } from "@/lib/utils";
+import { cn, daysUntil, formatRelative, todayKey, truncate } from "@/lib/utils";
 
 export function DashboardView() {
   const { profile } = useProfile();
   const { pret, chapitresProfil } = useContent();
-  const { progress, streak, week, mastery, setStatut } = useProgress();
+  const { progress, ready, streak, week, mastery, setStatut } = useProgress();
   const { notes, createNote, setActiveId } = useNotes();
   const { setNotesOpen, setAiOpen, toast } = useUi();
 
@@ -118,10 +119,10 @@ export function DashboardView() {
       {profile && <SerieAPreciser profile={profile} />}
 
       {/* Mosaïque du jour */}
-      <div className="grid gap-4 lg:grid-cols-[1.35fr_1fr]">
+      <div className="grid gap-3 sm:gap-4 lg:grid-cols-[1.35fr_1fr]">
         {/* Fiche jaune : compte à rebours + prochain chapitre */}
-        <section className="carte-aplat carte-jaune flex min-h-[21rem] flex-col p-5 sm:p-6">
-          <div className="relative z-10 max-w-[58%]">
+        <section className="carte-aplat carte-jaune flex flex-col p-4 sm:min-h-[21rem] sm:p-6">
+          <div className="relative z-10 sm:max-w-[58%]">
             <p className="carte-eyebrow">
               <Sun size={12} aria-hidden="true" />
               {fr.tableau.aujourdhui}
@@ -136,7 +137,7 @@ export function DashboardView() {
               </p>
             ) : restants > 0 ? (
               <p className="mt-2 flex flex-wrap items-end gap-x-2 gap-y-1">
-                <span className="font-display text-[3.6rem] font-black leading-[0.8] tracking-[-0.05em]">
+                <span className="font-display text-[2.9rem] font-black leading-[0.8] sm:text-[3.6rem] tracking-[-0.05em]">
                   J-<Counter value={restants} />
                 </span>
                 <span className="pb-1.5 text-[0.62rem] font-bold uppercase tracking-[0.14em] opacity-70">
@@ -154,24 +155,25 @@ export function DashboardView() {
             )}
           </div>
 
-          <div className="relative z-10 mt-auto max-w-[58%] pt-6">
+          <div className="relative z-10 mt-auto max-w-[49%] pt-4 sm:max-w-[44%] sm:pt-6">
             {prochain ? (
               <>
-                <p className="text-[0.58rem] font-bold uppercase tracking-[0.18em] opacity-60">
+                <p className="text-[0.58rem] font-bold uppercase tracking-[0.06em] opacity-60 sm:tracking-[0.14em]">
                   {fr.tableau.prochain}
                 </p>
-                <h2 className="mt-1 font-display text-[1.15rem] font-extrabold leading-tight sm:text-[1.3rem]">
+                <h2 className="mt-1 line-clamp-4 font-display text-[1.1rem] font-extrabold leading-tight sm:line-clamp-none sm:text-[1.3rem]">
                   {prochain.titre}
                 </h2>
-                <p className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-0.5 text-[0.7rem] font-semibold opacity-75">
-                  <span>{fr.matieres[prochain.matiere]}</span>
+                <p className="mt-1 flex flex-wrap items-center gap-x-1.5 gap-y-0.5 text-[0.7rem] sm:gap-x-2 font-semibold opacity-75">
+                  <span className="sm:hidden">{fr.matieres[`${prochain.matiere}Court` as const]}</span>
+                  <span className="hidden sm:inline">{fr.matieres[prochain.matiere]}</span>
                   <span aria-hidden="true">·</span>
-                  <span className="inline-flex items-center gap-1">
+                  <span className="inline-flex items-center gap-1 whitespace-nowrap">
                     <Clock size={11} aria-hidden="true" />
                     {fr.chapitre.minutes.replace("{n}", String(prochain.duree))}
                   </span>
                 </p>
-                <div className="mt-3 flex flex-wrap items-center gap-2">
+                <div className="mt-3 flex items-center gap-1.5 sm:gap-2">
                   <Link href={chapitreHref(prochain)} className="bouton-encre">
                     {progress.statuts[prochain.id] ? fr.actions.reprendre : fr.actions.demarrer}
                     <ArrowRight size={13} aria-hidden="true" />
@@ -186,7 +188,7 @@ export function DashboardView() {
                         onClick: () => setStatut(prochain.id, avant),
                       });
                     }}
-                    className="bouton-contour inline-flex h-9 w-9 items-center justify-center rounded-full transition-colors"
+                    className="bouton-contour inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full transition-colors"
                     aria-label={fr.chapitre.marquerMaitrise}
                     title={fr.chapitre.marquerMaitrise}
                   >
@@ -199,22 +201,22 @@ export function DashboardView() {
             )}
           </div>
 
-          <FilleOrdinateur className="pointer-events-none absolute -bottom-7 -right-3 w-[45%] max-w-[16rem] sm:right-[1%]" />
+          <Etudiante className="pointer-events-none absolute bottom-0 right-1 h-auto w-[40%] sm:right-8 sm:h-[92%] sm:w-auto" />
           <Etoile className="absolute right-[44%] top-6 h-5 w-5 opacity-60" />
           <span className="note-main pointer-events-none absolute right-[9%] top-7 rotate-6 text-[0.95rem] opacity-60">
             {fr.tableau.encouragement}
           </span>
         </section>
 
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-1">
+        <div className="grid gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-1">
           {/* Fiche menthe : série d'étude */}
-          <section className="carte-aplat carte-menthe flex min-h-[11rem] flex-col justify-between p-5">
-            <div className="relative z-10 max-w-[64%]">
+          <section className="carte-aplat carte-menthe flex min-h-[8.5rem] flex-col justify-between p-4 sm:min-h-[11rem] sm:p-5">
+            <div className="relative z-10 max-w-[56%]">
               <p className="carte-eyebrow">
                 <Flame size={12} aria-hidden="true" />
                 {fr.tableau.serieEtude}
               </p>
-              <p className="mt-1.5 font-display text-[1.4rem] font-black leading-tight">
+              <p className="mt-1 font-display text-[1.15rem] font-black leading-tight sm:mt-1.5 sm:text-[1.4rem]">
                 {streak > 0
                   ? (streak === 1 ? fr.tableau.serieEtudeJour : fr.tableau.serieEtudeJours).replace(
                       "{n}",
@@ -224,7 +226,7 @@ export function DashboardView() {
               </p>
             </div>
 
-            <div className="relative z-10 mt-3 max-w-[64%]">
+            <div className="relative z-10 mt-2.5 sm:mt-3 sm:max-w-[64%]">
               <div className="flex gap-1">
                 {week.map((day) => (
                   <span
@@ -238,26 +240,26 @@ export function DashboardView() {
                   </span>
                 ))}
               </div>
-              <p className="mt-1.5 text-[0.56rem] font-bold uppercase tracking-[0.14em] opacity-60">
+              <p className="mt-1.5 hidden text-[0.56rem] font-bold uppercase tracking-[0.14em] opacity-60 sm:block">
                 {fr.tableau.activite}
               </p>
             </div>
 
-            <GarconLivre className="pointer-events-none absolute -bottom-6 -right-2 w-[42%] max-w-[9rem]" />
+            <Etudiant className="pointer-events-none absolute bottom-0 right-0 h-full w-auto" />
           </section>
 
           {/* Fiche corail : progression globale */}
-          <section className="carte-aplat carte-corail flex min-h-[11rem] flex-col justify-between p-5">
+          <section className="carte-aplat carte-corail flex min-h-[8.5rem] flex-col justify-between p-4 sm:min-h-[11rem] sm:p-5">
             <div className="relative z-10 max-w-[64%]">
               <p className="carte-eyebrow">
                 <TrendingUp size={12} aria-hidden="true" />
                 {fr.tableau.progressionGlobale}
               </p>
-              <p className="mt-0.5 font-display text-[2.7rem] font-black leading-none tracking-[-0.04em]">
+              <p className="mt-0.5 font-display text-[2rem] font-black leading-none tracking-[-0.04em] sm:text-[2.7rem]">
                 {global}%
               </p>
-              <p className="mt-1 text-[0.68rem] font-bold uppercase tracking-[0.08em] opacity-70">
-                {maitrises} {fr.tableau.chapitresMaitrises}
+              <p className="mt-1 text-[0.68rem] font-bold uppercase tracking-[0.02em] opacity-70 sm:tracking-[0.08em]">
+                {maitrises} {maitrises > 1 ? fr.tableau.chapitresMaitrises : fr.tableau.chapitreMaitrise}
               </p>
             </div>
 
@@ -268,15 +270,26 @@ export function DashboardView() {
               </p>
             )}
 
-            <EleveFete className="pointer-events-none absolute -bottom-7 -right-2 w-[42%] max-w-[9.5rem]" />
+            <EtudianteBravo className="pointer-events-none absolute bottom-0 right-0 h-full w-auto" />
           </section>
         </div>
       </div>
 
+      {/* La clé change à minuit : un nouveau quiz est alors tiré. */}
+      {ready && profile && (
+        <QuizDuJour
+          key={`${todayKey()}-${profile.niveau}-${profile.serie}`}
+          date={todayKey()}
+          chapitres={chapitresDuProfil}
+        />
+      )}
+
       {/* Progression par matière */}
       <section>
         <div className="mb-3 flex items-end justify-between gap-3">
-          <h2 className="font-display text-lg font-black text-ink">{fr.tableau.progression}</h2>
+          <h2 className="font-display text-lg font-black text-ink">
+            {fr.tableau.progression}
+          </h2>
           <Link
             href="/cours"
             className="inline-flex shrink-0 items-center gap-1 whitespace-nowrap text-[0.72rem] font-semibold text-[var(--accent)]"

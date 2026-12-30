@@ -117,7 +117,7 @@ export function SubjectView({
             return (
               <li key={chapitre.id}>
                 <GlassCard className="fiche-matiere group p-4 sm:p-5" spotlight>
-                  <div className="flex items-start gap-3.5">
+                  <div className="flex flex-wrap items-start gap-x-3.5 gap-y-3 sm:flex-nowrap">
                     <span
                       className={cn(
                         "mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-full border font-mono text-[0.76rem]",
@@ -131,7 +131,7 @@ export function SubjectView({
                       {String(index + 1).padStart(2, "0")}
                     </span>
 
-                    <div className="min-w-0 flex-1">
+                    <div className="min-w-0 flex-1 basis-[calc(100%-3.2rem)] sm:basis-0">
                       <div className="flex flex-wrap items-center gap-1.5">
                         <h2 className="font-display text-[1.02rem] font-semibold text-ink">
                           {chapitre.titre}
@@ -139,7 +139,7 @@ export function SubjectView({
                         {chapitre.enPreparation && (
                           <Badge tone="warning">{fr.matiere.enPreparation}</Badge>
                         )}
-                        {statut === "maitrise" && <Badge tone="success">{fr.statuts.maitrise}</Badge>}
+                        {statut === "maitrise" && <span className="tampon tampon-menthe">{fr.statuts.maitrise}</span>}
                         {statut === "en-cours" && <Badge tone="warning">{fr.statuts["en-cours"]}</Badge>}
                       </div>
                       {chapitre.accroche && (
@@ -191,10 +191,10 @@ export function SubjectView({
                       )}
                     </div>
 
-                    <div className="flex shrink-0 flex-col items-end gap-1.5">
+                    <div className="flex w-full shrink-0 items-center justify-between gap-1.5 pl-[3.125rem] sm:w-auto sm:flex-col sm:items-end sm:pl-0">
                       <Link
                         href={chapitreHref(chapitre)}
-                        className="inline-flex items-center gap-1 rounded-full bg-[var(--accent-strong)] px-3 py-1.5 text-[0.72rem] font-semibold text-[var(--accent-contrast)] transition-transform group-hover:translate-x-0.5"
+                        className="inline-flex min-h-10 items-center gap-1 rounded-full bg-[var(--accent)] px-3 py-1.5 text-[0.72rem] font-semibold text-[var(--accent-contrast)] transition-transform group-hover:translate-x-0.5 sm:min-h-0"
                       >
                         {fr.matiere.commencerChapitre}
                         <ArrowRight size={12} aria-hidden="true" />
@@ -202,7 +202,7 @@ export function SubjectView({
                       {chapitre.hasResume && (
                         <Link
                           href={resumeHref(chapitre)}
-                          className="inline-flex items-center gap-1 text-[0.68rem] text-ink-muted transition-colors hover:text-ink"
+                          className="inline-flex min-h-10 items-center gap-1 text-[0.68rem] text-ink-muted transition-colors hover:text-ink sm:min-h-0"
                         >
                           <FileText size={10} aria-hidden="true" />
                           {fr.resumes.lireFiche}

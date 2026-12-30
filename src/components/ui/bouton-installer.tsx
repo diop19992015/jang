@@ -47,7 +47,8 @@ export function BoutonInstaller({
       title="Installer sur l'écran d'accueil"
     >
       <Download size={14} aria-hidden="true" />
-      <span>
+      {/* Accueil, petit écran et grand texte : l'icône seule (le nom reste lu). */}
+      <span className="@max-[18.5rem]/entete:hidden">
         Installer<span className="hidden sm:inline"> l&apos;app</span>
       </span>
     </button>

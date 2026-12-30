@@ -1,15 +1,18 @@
 "use client";
 
+import Link from "next/link";
 import { useMemo, useState } from "react";
 import {
+  ArrowRight,
   Check,
   CircleCheck,
   CircleAlert,
+  FileText,
   RotateCcw,
-  Sparkles,
   X,
 } from "lucide-react";
 
+import { Etudiant, Etudiante, EtudianteBravo } from "@/components/dashboard/etudiants";
 import { Markdown } from "@/components/markdown/markdown";
 import { useProgress } from "@/components/providers/progress-provider";
 import { Button } from "@/components/ui/button";
@@ -64,15 +67,23 @@ function Confetti() {
 export function QuizRunner({
   chapitreId,
   questions,
+  onRelire,
+  suivantHref,
 }: {
   chapitreId: string;
   questions: QuizQuestion[];
+  /** Ouvre le résumé du chapitre, proposé après un quiz raté. */
+  onRelire?: () => void;
+  /** Chapitre suivant du programme, proposé après un quiz réussi. */
+  suivantHref?: string;
 }) {
   const { recordQuiz, progress } = useProgress();
   const [index, setIndex] = useState(0);
   const [choix, setChoix] = useState<number | null>(null);
   const [valide, setValide] = useState(false);
-  const [score, setScore] = useState(0);
+  /** Juste ou faux, question par question. */
+  const [reponses, setReponses] = useState<boolean[]>([]);
+  const score = reponses.filter(Boolean).length;
   const [termine, setTermine] = useState(false);
 
   // Autre ordre des choix à chaque nouvel essai.
@@ -92,13 +103,12 @@ export function QuizRunner({
   const valider = () => {
     if (choix === null) return;
     setValide(true);
-    if (choix === question.bonneReponse) setScore((current) => current + 1);
+    setReponses((current) => [...current, choix === question.bonneReponse]);
   };
 
   const suivant = () => {
     if (index + 1 >= questions.length) {
-      const finalScore = score;
-      recordQuiz(chapitreId, finalScore, questions.length);
+      recordQuiz(chapitreId, score, questions.length);
       setTermine(true);
       return;
     }
@@ -112,51 +122,96 @@ export function QuizRunner({
     setIndex(0);
     setChoix(null);
     setValide(false);
-    setScore(0);
+    setReponses([]);
     setTermine(false);
   };
 
   if (termine) {
-    const pourcentage = Math.round((score / questions.length) * 100);
+    const moyen = !reussi && score / questions.length >= 0.5;
+    const Dessin = moyen ? Etudiante : Etudiant;
+    const dessinClasse =
+      "pointer-events-none absolute bottom-0 right-0 h-auto w-[45%] sm:h-[94%] sm:w-auto";
     return (
-      <div className="glass fiche-matiere relative overflow-hidden p-6 text-center">
+      <div
+        className={cn(
+          "carte-aplat flex min-h-[22rem] flex-col p-5 sm:min-h-[19rem] sm:p-7",
+          reussi ? "carte-menthe" : moyen ? "carte-jaune" : "carte-violet",
+        )}
+      >
         {reussi && <Confetti />}
-        <div className="relative">
-          <span
-            className={cn(
-              "mx-auto flex h-14 w-14 items-center justify-center rounded-2xl",
-              reussi
-                ? "bg-[var(--ia-menthe-soft)] text-[var(--ia-menthe-fort)]"
-                : pourcentage >= 50
-                  ? "bg-[var(--ia-jaune-soft)] text-[var(--ia-jaune-fort)]"
-                  : "bg-[var(--ia-corail-soft)] text-[var(--ia-corail-fort)]",
-            )}
-          >
-            {reussi ? <CircleCheck size={26} /> : <Sparkles size={24} />}
-          </span>
-          <p className="mt-3 font-display text-2xl font-black text-ink">
-            {formatScore(score, questions.length)}
+        <div className="relative z-10" role="status">
+          <p className="carte-eyebrow">{fr.commun.resultatQuiz}</p>
+          <div className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-2">
+            <p className="font-display text-[3.2rem] font-black leading-none sm:text-[4rem]">
+              {score}
+              <span className="text-[0.5em] opacity-60">/{questions.length}</span>
+            </p>
+            {reussi && <span className="tampon">{fr.statuts.maitrise}</span>}
+          </div>
+          <p className="mt-2 font-display text-[1.35rem] font-black leading-tight">
+            {reussi ? fr.commun.reussite : moyen ? fr.commun.partiel : fr.commun.echec}
           </p>
-          <p className="mt-1 font-display text-lg font-bold text-ink">
-            {reussi ? fr.commun.reussite : pourcentage >= 50 ? fr.commun.partiel : fr.commun.echec}
-          </p>
-          <p className="mx-auto mt-1.5 max-w-sm text-[0.82rem] leading-relaxed text-ink-muted">
+          <p className="mt-1.5 max-w-sm text-[0.84rem] font-medium leading-relaxed sm:max-w-[52%]">
             {reussi
               ? fr.commun.reussiteTexte
-              : pourcentage >= 50
+              : moyen
                 ? fr.commun.partielTexte
                 : fr.commun.echecTexte}
           </p>
-          <p className="mt-2 text-[0.72rem] text-ink-muted">
-            {score} / {questions.length} {fr.commun.questions}
-          </p>
-          <div className="mt-5 flex justify-center gap-2">
-            <Button variant="ghost" onClick={recommencer}>
-              <RotateCcw size={14} aria-hidden="true" />
-              {fr.actions.recommencer}
-            </Button>
-          </div>
         </div>
+
+        <ol className="relative z-10 mt-4 flex max-w-[46%] flex-wrap gap-1.5 sm:max-w-[52%]">
+          {reponses.map((juste, position) => (
+            <li
+              key={position}
+              className={cn(
+                "flex h-6 w-6 items-center justify-center rounded-full border-2 border-[var(--carte-ink)]",
+                juste && "bg-[var(--carte-ink)] text-[var(--carte-bg)]",
+              )}
+            >
+              {juste ? (
+                <Check size={13} strokeWidth={3} aria-hidden="true" />
+              ) : (
+                <X size={13} strokeWidth={3} aria-hidden="true" />
+              )}
+              <span className="sr-only">
+                {(juste ? fr.commun.questionJuste : fr.commun.questionFausse).replace(
+                  "{n}",
+                  String(position + 1),
+                )}
+              </span>
+            </li>
+          ))}
+        </ol>
+
+        <div className="relative z-10 mt-auto flex max-w-[46%] flex-col items-start gap-2 pt-5 sm:max-w-[52%] sm:flex-row sm:flex-wrap">
+          {reussi && suivantHref && (
+            <Link href={suivantHref} className="bouton-encre min-h-10 whitespace-nowrap">
+              {fr.commun.chapitreSuivant}
+              <ArrowRight size={14} aria-hidden="true" />
+            </Link>
+          )}
+          {!reussi && onRelire && (
+            <button type="button" onClick={onRelire} className="bouton-encre min-h-10 whitespace-nowrap">
+              <FileText size={14} aria-hidden="true" />
+              {fr.commun.relireResume}
+            </button>
+          )}
+          <button
+            type="button"
+            onClick={recommencer}
+            className="bouton-contour inline-flex min-h-10 items-center gap-1.5 rounded-full px-3.5 text-[0.76rem] font-bold"
+          >
+            <RotateCcw size={14} aria-hidden="true" />
+            {fr.actions.recommencer}
+          </button>
+        </div>
+
+        {reussi ? (
+          <EtudianteBravo note={Math.round((score / questions.length) * 20)} className={dessinClasse} />
+        ) : (
+          <Dessin className={dessinClasse} />
+        )}
       </div>
     );
   }

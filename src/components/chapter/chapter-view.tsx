@@ -198,7 +198,7 @@ export function ChapterView({
   }
 
   return (
-    <div className={cn("space-y-5", matiereAccent(chapitre.matiere))}>
+    <div className={cn("space-y-3.5 sm:space-y-5", matiereAccent(chapitre.matiere))}>
       <Breadcrumb
         items={[
           { label: fr.nav.tableau, href: "/tableau-de-bord" },
@@ -208,30 +208,37 @@ export function ChapterView({
         ]}
       />
 
-      {/* En-tête du chapitre */}
+      {/* En-tête du chapitre. Sur téléphone il se limite à l'utile, pour que la
+          leçon commence dès le premier écran : la matière est dans le lien de
+          retour, l'assistant dans sa bulle, l'impression en bas du résumé. */}
       <header className="space-y-3">
         <div className="flex flex-wrap items-start justify-between gap-3">
           <div className="min-w-0 max-w-2xl">
-            <div className="flex flex-wrap items-center gap-1.5">
+            <div
+              className={cn(
+                "mb-2 flex-wrap items-center gap-1.5 sm:flex",
+                chapitre.enPreparation ? "flex" : "hidden",
+              )}
+            >
               <Badge tone="accent">{fr.matieres[chapitre.matiere]}</Badge>
               <Badge>{fr.niveaux[chapitre.niveau]}{chapitre.series.length ? ` · ${chapitre.series.join(" / ")}` : ""}</Badge>
               {chapitre.enPreparation && (
                 <Badge tone="warning">{fr.matiere.enPreparation}</Badge>
               )}
             </div>
-            <h1 className="mt-2 font-display text-[clamp(1.55rem,1.15rem+2vw,2.35rem)] font-black leading-[1.06] tracking-[-0.02em] text-ink">
+            <h1 className="font-display text-[clamp(1.55rem,1.15rem+2vw,2.35rem)] font-black leading-[1.06] tracking-[-0.02em] text-ink">
               {chapitre.titre}
             </h1>
             {chapitre.accroche && (
-              <p className="mt-1.5 text-[0.9rem] leading-relaxed text-ink-muted">{chapitre.accroche}</p>
+              <p className="mt-1.5 line-clamp-2 sm:line-clamp-none text-[0.9rem] leading-relaxed text-ink-muted">{chapitre.accroche}</p>
             )}
           </div>
 
-          <div className="flex flex-wrap gap-2">
+          <div className="hidden flex-wrap gap-2 sm:flex">
             <button
               type="button"
               onClick={demanderIa}
-              className="inline-flex items-center gap-1.5 rounded-full border border-[var(--border-accent)] bg-[var(--accent-strong)] px-3.5 py-2 text-[0.78rem] font-bold text-[var(--accent-contrast)] shadow-[var(--shadow-sm)] transition-transform hover:-translate-y-0.5"
+              className="inline-flex items-center gap-1.5 rounded-full border border-[var(--border-accent)] bg-[var(--accent)] px-3.5 py-2 text-[0.78rem] font-bold text-[var(--accent-contrast)] shadow-[var(--shadow-sm)] transition-transform hover:-translate-y-0.5"
             >
               <Sparkles size={13} aria-hidden="true" />
               {fr.chapitre.demanderIa}
@@ -271,17 +278,22 @@ export function ChapterView({
         </GlassCard>
       )}
 
-      {/* Barre de progression + statut */}
-      <GlassCard className="p-3.5">
+      {/* Barre de progression + statut. Sur téléphone, seuls les trois statuts :
+          la barre ne faisait que les répéter. */}
+      <GlassCard className="p-1 sm:p-3.5">
         <div className="flex flex-wrap items-center gap-3">
-          <div className="min-w-[10rem] flex-1">
+          <div className="hidden min-w-[10rem] flex-1 sm:block">
             <div className="mb-1.5 flex items-center justify-between text-[0.66rem] text-ink-muted">
               <span>{fr.chapitre.progression}</span>
               <span className="tabular-nums">{statut === "maitrise" ? 100 : statut === "en-cours" ? 50 : 10} %</span>
             </div>
             <ProgressBar value={statut === "maitrise" ? 100 : statut === "en-cours" ? 50 : 10} label={fr.chapitre.progression} />
           </div>
-          <div className="flex flex-wrap items-center gap-1">
+          <div
+            role="group"
+            aria-label={fr.chapitre.progression}
+            className="flex w-full items-center gap-1 sm:w-auto sm:flex-wrap"
+          >
             {STATUTS_ORDER.map((option) => (
               <button
                 key={option}
@@ -304,10 +316,10 @@ export function ChapterView({
                 }}
                 aria-pressed={statut === option}
                 className={cn(
-                  "min-h-10 rounded-full border px-3 py-1 text-[0.68rem] transition-colors sm:min-h-0 sm:px-2.5",
+                  "min-h-10 flex-1 rounded-full border px-3 py-1 text-[0.68rem] transition-colors sm:min-h-0 sm:flex-none sm:px-2.5",
                   statut === option
                     ? "border-transparent bg-[var(--accent)] text-[var(--accent-contrast)] shadow-[var(--shadow-sm)]"
-                    : "border-line text-ink-muted hover:text-ink",
+                    : "border-transparent text-ink-muted hover:text-ink sm:border-line",
                 )}
               >
                 {fr.statuts[option]}
@@ -559,7 +571,12 @@ export function ChapterView({
           {/* QUIZ */}
           {tab === "quiz" && (
             <section role="tabpanel" id="panneau-quiz" aria-labelledby="onglet-quiz">
-              <QuizRunner chapitreId={chapitre.id} questions={chapitre.quiz} />
+              <QuizRunner
+                chapitreId={chapitre.id}
+                questions={chapitre.quiz}
+                onRelire={chapitre.hasResume ? () => setTab("resume") : undefined}
+                suivantHref={suivant ? chapitreHref(suivant) : undefined}
+              />
             </section>
           )}
 

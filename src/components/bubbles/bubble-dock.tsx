@@ -1,7 +1,9 @@
 "use client";
 
+import { usePathname } from "next/navigation";
 import {
   useCallback,
+  useEffect,
   useRef,
   useState,
   type PointerEvent as ReactPointerEvent,
@@ -20,6 +22,10 @@ import { fr } from "@/lib/i18n/fr";
 import { cn } from "@/lib/utils";
 
 const SIZE = 56;
+/** Bulles plus petites sur téléphone, pour couvrir moins de texte. */
+const SIZE_MOBILE = 48;
+/** Largeur jusqu'à laquelle la barre du bas est affichée (`lg:hidden`). */
+const LARGEUR_BARRE = 1023;
 const EDGE = 16;
 const MOBILE_NAV_SPACE = 78;
 
@@ -28,18 +34,50 @@ function navOffset(isMobile: boolean) {
   return isMobile ? MOBILE_NAV_SPACE - 16 : 0;
 }
 
+/**
+ * Vrai pendant que l'élève descend dans la page : les bulles s'écartent pour
+ * ne pas cacher ce qu'il lit, et reviennent dès qu'il remonte un peu.
+ */
+function useDescente(actif: boolean) {
+  const [descente, setDescente] = useState(false);
+
+  useEffect(() => {
+    if (!actif) return;
+    let dernier = window.scrollY;
+    const onScroll = () => {
+      const y = window.scrollY;
+      if (y < 40) {
+        dernier = y;
+        setDescente(false);
+        return;
+      }
+      // Petit seuil : un doigt qui tremble ne fait pas clignoter les bulles.
+      if (Math.abs(y - dernier) < 12) return;
+      setDescente(y > dernier);
+      dernier = y;
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, [actif]);
+
+  return actif && descente;
+}
+
 interface BubbleProps {
   id: "ai" | "notes";
   label: string;
   badge?: boolean;
   open: boolean;
+  /** Écartée (lecture en cours sur téléphone). */
+  masquee: boolean;
   onClick: () => void;
   icon: React.ReactNode;
 }
 
-function Bubble({ id, label, badge, open, onClick, icon }: BubbleProps) {
+function Bubble({ id, label, badge, open, masquee, onClick, icon }: BubbleProps) {
   const { bubbles, setBubblePosition } = useUi();
-  const isMobile = useIsMobile();
+  const isMobile = useIsMobile(LARGEUR_BARRE);
+  const size = isMobile ? SIZE_MOBILE : SIZE;
   const stored = bubbles[id];
 
   const [dragPosition, setDragPosition] = useState<{ left: number; bottom: number } | null>(null);
@@ -57,7 +95,7 @@ function Bubble({ id, label, badge, open, onClick, icon }: BubbleProps) {
     (position: BubblePosition) => {
       if (typeof window === "undefined") return { left: 0, bottom: 0 };
       const left =
-        position.side === "right" ? window.innerWidth - SIZE - EDGE : EDGE;
+        position.side === "right" ? window.innerWidth - size - EDGE : EDGE;
       const minBottom = isMobile ? MOBILE_NAV_SPACE : 16;
       // Sur téléphone, on décale toutes les bulles de la hauteur de la barre
       // du bas (au lieu de les plaquer au même minimum, ce qui les superposait).
@@ -66,7 +104,7 @@ function Bubble({ id, label, badge, open, onClick, icon }: BubbleProps) {
         bottom: Math.max(minBottom, position.bottom + navOffset(isMobile)),
       };
     },
-    [isMobile],
+    [isMobile, size],
   );
 
   const position = dragPosition ?? resolve(stored);
@@ -93,8 +131,8 @@ function Bubble({ id, label, badge, open, onClick, icon }: BubbleProps) {
     if (!state.moved) return;
 
     const minBottom = isMobile ? MOBILE_NAV_SPACE : 16;
-    const maxBottom = window.innerHeight - SIZE - 16;
-    const maxLeft = window.innerWidth - SIZE - EDGE;
+    const maxBottom = window.innerHeight - size - 16;
+    const maxLeft = window.innerWidth - size - EDGE;
 
     setDragPosition({
       left: Math.min(maxLeft, Math.max(EDGE, state.originLeft + dx)),
@@ -116,7 +154,7 @@ function Bubble({ id, label, badge, open, onClick, icon }: BubbleProps) {
 
     const current = position;
     const side: "left" | "right" =
-      current.left + SIZE / 2 < window.innerWidth / 2 ? "left" : "right";
+      current.left + size / 2 < window.innerWidth / 2 ? "left" : "right";
     const next: BubblePosition = {
       side,
       bottom: Math.round(current.bottom - navOffset(isMobile)),
@@ -144,8 +182,12 @@ function Bubble({ id, label, badge, open, onClick, icon }: BubbleProps) {
       title={label}
       style={style}
       className={cn(
-        "group fixed z-[55] flex touch-none select-none items-center justify-center rounded-full border shadow-lg transition-[transform,box-shadow,background-color] duration-200 no-print",
-        "h-14 w-14",
+        "group fixed z-[55] flex touch-none select-none items-center justify-center rounded-full border shadow-lg transition-[transform,translate,opacity,box-shadow,background-color] duration-200 no-print",
+        isMobile ? "h-12 w-12" : "h-14 w-14",
+        // Au clavier, une bulle écartée revient dès qu'elle reçoit le focus.
+        masquee &&
+          !dragging &&
+          "pointer-events-none translate-y-6 opacity-0 focus-visible:pointer-events-auto focus-visible:translate-y-0 focus-visible:opacity-100",
         dragging ? "scale-110 cursor-grabbing" : "cursor-grab active:scale-95",
         id === "ai"
           ? "border-[var(--border-accent)] bg-[var(--accent-strong)] text-[var(--accent-contrast)] shadow-[0_14px_40px_-12px_var(--accent-glow)]"
@@ -174,24 +216,34 @@ function Bubble({ id, label, badge, open, onClick, icon }: BubbleProps) {
 export function BubbleDock() {
   const { aiOpen, notesOpen, setAiOpen, setNotesOpen } = useUi();
   const ready = useMounted();
+  const isMobile = useIsMobile(LARGEUR_BARRE);
+  const masquee = useDescente(isMobile);
+  const pathname = usePathname();
+  // Sur téléphone, « Notes » est déjà dans la barre du bas : la bulle ne sert
+  // que dans un chapitre, pour noter sans quitter sa lecture.
+  const bulleNotes = !isMobile || pathname.startsWith("/chapitre");
 
   if (!ready) return null;
 
   return (
     <>
       <div>
-        <Bubble
-          id="notes"
-          label={fr.notes.title}
-          open={notesOpen}
-          onClick={() => setNotesOpen(!notesOpen)}
-          icon={<NotebookPen size={21} aria-hidden="true" />}
-        />
+        {bulleNotes && (
+          <Bubble
+            id="notes"
+            label={fr.notes.title}
+            open={notesOpen}
+            masquee={masquee}
+            onClick={() => setNotesOpen(!notesOpen)}
+            icon={<NotebookPen size={21} aria-hidden="true" />}
+          />
+        )}
         <Bubble
           id="ai"
           label={fr.ai.title}
           badge
           open={aiOpen}
+          masquee={masquee}
           onClick={() => setAiOpen(!aiOpen)}
           icon={<Sparkles size={22} aria-hidden="true" />}
         />
