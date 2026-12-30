@@ -11,11 +11,12 @@ import { isProduction, optionalEnv, type Env } from "@/lib/env";
  * - `simulation` : développement uniquement, le paiement est accepté
  *   immédiatement. Interdit en production (voir src/lib/env.ts).
  *
- * Orange Money / Free Money : à ajouter via un agrégateur (PayDunya,
- * CinetPay…) en implémentant la même interface.
+ * - `paydunya` : PayDunya Checkout (facture hébergée). L'élève choisit sur
+ *   la page PayDunya : Wave, Orange Money, Free Money ou carte bancaire.
+ *   Mode test tant que PAYDUNYA_MODE ≠ live.
  */
 
-export type PaymentProviderId = "wave" | "simulation";
+export type PaymentProviderId = "wave" | "paydunya" | "simulation";
 
 export interface CheckoutSession {
   sessionRef: string;
@@ -38,6 +39,8 @@ export interface PaymentProvider {
     montant: number;
     successUrl: string;
     errorUrl: string;
+    /** Adresse de notification serveur à serveur, pour qui en a besoin. */
+    callbackUrl?: string;
   }): Promise<CheckoutSession>;
   retrieve(sessionRef: string): Promise<SessionState>;
 }
@@ -55,6 +58,7 @@ export class PaymentError extends Error {
 export function paymentProviderId(env: Env = process.env): PaymentProviderId | null {
   const value = (env.PAYMENT_PROVIDER ?? "").trim().toLowerCase();
   if (value === "wave") return "wave";
+  if (value === "paydunya") return "paydunya";
   if (value === "simulation" && !isProduction(env)) return "simulation";
   return null;
 }
@@ -183,6 +187,141 @@ export function verifyWaveSignature(input: {
 }
 
 // ---------------------------------------------------------------------------
+// PayDunya
+// ---------------------------------------------------------------------------
+//
+// API HTTP/JSON (d'après le kit Node officiel `paydunya`, v1.0.12) :
+//   POST {base}/checkout-invoice/create  → { response_code: "00", response_text: <url>, token }
+//   GET  {base}/checkout-invoice/confirm/<token>
+//        → { response_code: "00", status, invoice: { total_amount }, custom_data }
+// En-têtes : PAYDUNYA-MASTER-KEY, PAYDUNYA-PRIVATE-KEY, PAYDUNYA-TOKEN.
+// La notification de paiement (callback_url) n'est JAMAIS crue sur parole :
+// on relit toujours la facture chez PayDunya avec nos clés (voir la route
+// /api/paiement/paydunya).
+
+export interface PaydunyaKeys {
+  masterKey: string;
+  privateKey: string;
+  token: string;
+  /** `test` (sandbox) tant que le compte n'est pas validé. */
+  mode: "test" | "live";
+}
+
+export interface PaydunyaInvoice {
+  response_code?: string;
+  response_text?: string;
+  token?: string;
+  status?: string;
+  invoice?: { total_amount?: number | string; token?: string };
+  custom_data?: Record<string, unknown> | unknown[];
+}
+
+const PAYDUNYA_TOKEN = /^[A-Za-z0-9_-]{6,80}$/;
+
+export function paydunyaInvoiceState(token: string, invoice: PaydunyaInvoice): SessionState {
+  const statut = (invoice.status ?? "").toLowerCase();
+  const custom = invoice.custom_data && !Array.isArray(invoice.custom_data) ? invoice.custom_data : {};
+  return {
+    sessionRef: token,
+    paymentId: typeof custom.paiement === "string" ? custom.paiement : null,
+    montant: Number(invoice.invoice?.total_amount ?? 0),
+    // PayDunya au Sénégal encaisse en FCFA (XOF) ; la facture ne le répète pas.
+    devise: "XOF",
+    statut:
+      statut === "completed"
+        ? "paye"
+        : statut === "cancelled" || statut === "failed" || statut === "expired"
+          ? "echoue"
+          : "en_attente",
+  };
+}
+
+export class PaydunyaProvider implements PaymentProvider {
+  readonly id = "paydunya" as const;
+  private readonly base: string;
+
+  constructor(
+    private readonly keys: PaydunyaKeys,
+    private readonly fetcher: typeof fetch = fetch,
+  ) {
+    this.base =
+      keys.mode === "live"
+        ? "https://app.paydunya.com/api/v1/checkout-invoice"
+        : "https://app.paydunya.com/sandbox-api/v1/checkout-invoice";
+  }
+
+  private async call(url: string, init: RequestInit = {}): Promise<PaydunyaInvoice> {
+    const response = await this.fetcher(url, {
+      ...init,
+      headers: {
+        "PAYDUNYA-MASTER-KEY": this.keys.masterKey,
+        "PAYDUNYA-PRIVATE-KEY": this.keys.privateKey,
+        "PAYDUNYA-TOKEN": this.keys.token,
+        "Content-Type": "application/json",
+      },
+      cache: "no-store",
+      signal: AbortSignal.timeout(15_000),
+    });
+    const body = (await response.json().catch(() => null)) as PaydunyaInvoice | null;
+    if (!response.ok || !body || body.response_code !== "00") {
+      console.warn(JSON.stringify({ scope: "paydunya", status: response.status, code: body?.response_code ?? null }));
+      throw new PaymentError("PayDunya est momentanément indisponible. Réessaie dans un instant.");
+    }
+    return body;
+  }
+
+  async createCheckout(input: {
+    paymentId: string;
+    montant: number;
+    successUrl: string;
+    errorUrl: string;
+    callbackUrl?: string;
+  }): Promise<CheckoutSession> {
+    const body = await this.call(`${this.base}/create`, {
+      method: "POST",
+      body: JSON.stringify({
+        invoice: { total_amount: Math.round(input.montant), description: "Jàng Premium" },
+        store: { name: "Jàng" },
+        actions: {
+          return_url: input.successUrl,
+          cancel_url: input.errorUrl,
+          ...(input.callbackUrl ? { callback_url: input.callbackUrl } : {}),
+        },
+        custom_data: { paiement: input.paymentId },
+      }),
+    });
+    const url = body.response_text ?? "";
+    if (!body.token || !url.startsWith("https://")) throw new PaymentError("Réponse PayDunya inattendue.");
+    return { sessionRef: body.token, url };
+  }
+
+  async retrieve(sessionRef: string): Promise<SessionState> {
+    if (!PAYDUNYA_TOKEN.test(sessionRef)) throw new PaymentError("Facture invalide.", 400);
+    return paydunyaInvoiceState(sessionRef, await this.call(`${this.base}/confirm/${sessionRef}`));
+  }
+}
+
+/** Jeton de facture dans une notification PayDunya (JSON ou formulaire `data[...]`). */
+export function paydunyaTokenFromNotification(rawBody: string, contentType: string): string | null {
+  let candidats: unknown[];
+  if (contentType.includes("json")) {
+    type Bloc = { invoice?: { token?: unknown }; token?: unknown };
+    try {
+      const parsed = JSON.parse(rawBody) as Bloc & { data?: Bloc };
+      const data: Bloc = parsed.data ?? parsed;
+      candidats = [data.invoice?.token, data.token, parsed.token];
+    } catch {
+      return null;
+    }
+  } else {
+    const form = new URLSearchParams(rawBody);
+    candidats = [form.get("data[invoice][token]"), form.get("data[token]"), form.get("token")];
+  }
+  const token = candidats.find((valeur) => typeof valeur === "string" && PAYDUNYA_TOKEN.test(valeur));
+  return typeof token === "string" ? token : null;
+}
+
+// ---------------------------------------------------------------------------
 // Simulation (développement)
 // ---------------------------------------------------------------------------
 
@@ -222,11 +361,24 @@ export function getPaymentProvider(): PaymentProvider | null {
     const key = optionalEnv("WAVE_API_KEY");
     return key ? new WaveProvider(key) : null;
   }
+  if (id === "paydunya") {
+    const keys = paydunyaKeys();
+    return keys ? new PaydunyaProvider(keys) : null;
+  }
   if (id === "simulation") {
     globalProviders.__jangSimulation ??= new SimulationProvider();
     return globalProviders.__jangSimulation;
   }
   return null;
+}
+
+export function paydunyaKeys(env: Env = process.env): PaydunyaKeys | null {
+  const masterKey = optionalEnv("PAYDUNYA_MASTER_KEY", env);
+  const privateKey = optionalEnv("PAYDUNYA_PRIVATE_KEY", env);
+  const token = optionalEnv("PAYDUNYA_TOKEN", env);
+  if (!masterKey || !privateKey || !token) return null;
+  const mode = optionalEnv("PAYDUNYA_MODE", env).toLowerCase() === "live" ? "live" : "test";
+  return { masterKey, privateKey, token, mode };
 }
 
 /** URL publique de l'application (retours de paiement). */

@@ -214,7 +214,7 @@ export const fr = {
       "Quelques questions à l'assistant",
     ],
     tarifPremium: "Premium",
-    tarifPremiumSous: "{jours} jours avec Wave, sans abonnement",
+    tarifPremiumSous: "{jours} jours, sans abonnement : Wave, Orange Money ou Free Money",
     tarifPremiumAutre: "ou {montant} FCFA pour {jours} jours",
     tarifPremiumInclus: [
       "Tous les cours complets",
@@ -640,7 +640,7 @@ export const fr = {
   premium: {
     titre: "Réservé aux abonnés Premium",
     texte:
-      "Le résumé, les formules, le quiz et les énoncés restent gratuits. Le cours complet et les corrigés détaillés sont inclus dans Premium (1 500 FCFA / 30 jours, payable avec Wave).",
+      "Le résumé, les formules, le quiz et les énoncés restent gratuits. Le cours complet et les corrigés détaillés sont inclus dans Premium (1 500 FCFA / 30 jours, payable avec Wave, Orange Money ou Free Money).",
     corrige: "Corrigé réservé aux abonnés Premium",
     corrigeTexte:
       "Essaie d'abord avec les indices ou demande un coup de pouce à l'assistant. Le corrigé complet est inclus dans Premium.",
@@ -670,7 +670,7 @@ export const fr = {
     plans: { essai: "Invité", gratuit: "Gratuit", premium: "Premium" },
     actifJusquAu: "Premium actif jusqu'au",
     prolonger: "Prolonger",
-    acheter: "Payer avec Wave",
+    acheter: "Payer (Wave, Orange Money…)",
     payerSimulation: "Payer (simulation de développement)",
     jours: "jours",
     limites: "Assistant IA : {jour} messages par jour, {mois} par mois. Une photo compte pour 3.",

@@ -50,6 +50,8 @@ export async function POST(request: Request) {
       montant: offre.montant,
       successUrl: `${base}/compte?paiement=${payment.id}`,
       errorUrl: `${base}/compte?paiement=${payment.id}&echec=1`,
+      // PayDunya prévient le serveur dès le paiement (sans attendre le retour de l'élève).
+      callbackUrl: provider.id === "paydunya" ? `${base}/api/paiement/paydunya` : undefined,
     });
     await store.attachSession(payment.id, session.sessionRef);
     return json({ url: session.url, paiement: payment.id });

@@ -167,6 +167,14 @@ export function productionConfigProblems(env: Env = process.env): string[] {
   if (payment === "simulation") {
     problems.push("PAYMENT_PROVIDER=simulation est interdit en production.");
   }
+  if (payment === "paydunya") {
+    for (const name of ["PAYDUNYA_MASTER_KEY", "PAYDUNYA_PRIVATE_KEY", "PAYDUNYA_TOKEN"]) {
+      if (!read(name, env)) problems.push(`${name} manquant.`);
+    }
+    if (read("PAYDUNYA_MODE", env).toLowerCase() !== "live") {
+      problems.push("PAYDUNYA_MODE=live est obligatoire en production (sinon aucun vrai paiement).");
+    }
+  }
   if (payment === "wave") {
     if (!read("WAVE_API_KEY", env)) problems.push("WAVE_API_KEY manquant.");
     if (!read("WAVE_WEBHOOK_SECRET", env)) problems.push("WAVE_WEBHOOK_SECRET manquant.");
