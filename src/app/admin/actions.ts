@@ -5,10 +5,14 @@ import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 
 import { closeAdminSession, openAdminSession, requireAdmin } from "@/lib/admin/auth";
+import { EleveError, changerClasse, chercherEleve, type Eleve } from "@/lib/admin/eleves";
 import { verifierCreation } from "@/lib/admin/organisation";
 import { verifyCredentials } from "@/lib/admin/token";
 import { loginAttempts } from "@/lib/admin/attempts";
+import type { Parcours } from "@/lib/account/parcours";
+import { supabaseConfig } from "@/lib/env";
 import { clientIp } from "@/lib/server/ip";
+import { getStore } from "@/lib/server/store";
 import { fr } from "@/lib/i18n/fr";
 import {
   ContentError,
@@ -245,6 +249,44 @@ export async function deleteChapitreAction(
     return { ok: true, message: "Chapitre supprimé." };
   } catch (error) {
     return { ok: false, message: messageOf(error) };
+  }
+}
+
+/** Élève ayant exactement cette adresse e-mail. */
+export async function chercherEleveAction(
+  adresse: string,
+): Promise<ActionResult & { eleve?: Eleve }> {
+  await requireAdmin();
+  const config = supabaseConfig();
+  if (!config) return { ok: false, message: fr.admin.eleves.fermes };
+  try {
+    const eleve = await chercherEleve(String(adresse), config, getStore());
+    return eleve
+      ? { ok: true, message: "", eleve }
+      : { ok: false, message: fr.admin.eleves.introuvable };
+  } catch (error) {
+    return { ok: false, message: error instanceof EleveError ? error.message : fr.admin.eleves.erreur };
+  }
+}
+
+/** Seul moyen de changer le niveau et la série d'un compte déjà ouvert. */
+export async function changerClasseAction(input: {
+  id: string;
+  avant: Parcours;
+  niveau: string;
+  serie: string | null;
+}): Promise<ActionResult> {
+  await requireAdmin();
+  if (!supabaseConfig()) return { ok: false, message: fr.admin.eleves.fermes };
+  try {
+    const apres = await changerClasse(input, getStore());
+    // Trace du changement, sans adresse ni prénom.
+    console.info(
+      JSON.stringify({ scope: "admin", etape: "changement-classe", eleve: input.id, avant: input.avant, apres }),
+    );
+    return { ok: true, message: fr.admin.eleves.change };
+  } catch (error) {
+    return { ok: false, message: error instanceof EleveError ? error.message : fr.admin.eleves.erreur };
   }
 }
 

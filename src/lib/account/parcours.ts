@@ -58,13 +58,17 @@ export function dansParcours(
   return contenu.series.includes(parcours.serie);
 }
 
-/** Profil envoyé par un appareil, avec le niveau et la série du compte. */
+/**
+ * Profil avec le niveau et la série du compte. S'il date d'une autre classe
+ * (changée par l'administrateur), sa date d'examen n'est plus la bonne.
+ */
 export function figerParcours(profil: Profile, parcours: Parcours): Profile {
   return {
     ...profil,
     niveau: parcours.niveau,
     serie: parcours.serie,
     serieAPreciser: false,
+    dateExamen: profil.niveau === parcours.niveau ? (profil.dateExamen ?? null) : null,
     examen: examenDuNiveau(parcours.niveau),
   };
 }

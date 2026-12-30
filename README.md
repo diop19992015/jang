@@ -125,9 +125,9 @@ navigateur ; ils ne sont pas simplement masqués.
 Le niveau et la série se choisissent une seule fois, à l'ouverture du compte
 (`POST /api/compte/parcours`), et ne changent plus : la synchronisation ignore
 ceux qu'un appareil enverrait. Le serveur ferme tout chapitre d'un autre niveau
-ou d'une autre série, même en Premium et même par son adresse directe. Pour
-corriger une erreur ou un passage en classe supérieure, il faut modifier la
-ligne `profile` de l'élève dans `user_data`.
+ou d'une autre série, même en Premium et même par son adresse directe. En cas
+d'erreur ou de passage en classe supérieure, seul l'administrateur peut changer
+la classe d'un élève : page `/admin/eleves`, recherche par adresse e-mail exacte.
 
 Un téléphone partagé ne mélange pas les élèves (`src/lib/sync/proprietaire.ts`) :
 quand un autre compte se connecte, les données locales du précédent sont mises

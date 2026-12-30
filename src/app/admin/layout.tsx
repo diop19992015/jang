@@ -18,6 +18,7 @@ const LIENS = [
   { href: "/admin", label: fr.admin.tableau },
   { href: "/admin/contenu", label: fr.admin.contenus },
   { href: "/admin/import", label: fr.admin.import },
+  { href: "/admin/eleves", label: fr.admin.eleves.titre },
   { href: "/admin/suivi", label: "Suivi IA" },
 ];
 
