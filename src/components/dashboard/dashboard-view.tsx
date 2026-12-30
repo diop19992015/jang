@@ -116,10 +116,10 @@ export function DashboardView() {
       {profile && <SerieAPreciser profile={profile} />}
 
       {/* Mosaïque du jour */}
-      <div className="grid gap-4 lg:grid-cols-[1.35fr_1fr]">
+      <div className="grid gap-3 sm:gap-4 lg:grid-cols-[1.35fr_1fr]">
         {/* Fiche jaune : compte à rebours + prochain chapitre */}
-        <section className="carte-aplat carte-jaune flex min-h-[21rem] flex-col p-5 sm:p-6">
-          <div className="relative z-10 max-w-[58%]">
+        <section className="carte-aplat carte-jaune flex flex-col p-4 sm:min-h-[21rem] sm:p-6">
+          <div className="relative z-10 sm:max-w-[58%]">
             <p className="carte-eyebrow">
               <Sun size={12} aria-hidden="true" />
               {fr.tableau.aujourdhui}
@@ -134,7 +134,7 @@ export function DashboardView() {
               </p>
             ) : restants > 0 ? (
               <p className="mt-2 flex flex-wrap items-end gap-x-2 gap-y-1">
-                <span className="font-display text-[3.6rem] font-black leading-[0.8] tracking-[-0.05em]">
+                <span className="font-display text-[2.9rem] font-black leading-[0.8] sm:text-[3.6rem] tracking-[-0.05em]">
                   J-<Counter value={restants} />
                 </span>
                 <span className="pb-1.5 text-[0.62rem] font-bold uppercase tracking-[0.14em] opacity-70">
@@ -152,10 +152,10 @@ export function DashboardView() {
             )}
           </div>
 
-          <div className="relative z-10 mt-auto max-w-[58%] pt-6">
+          <div className="relative z-10 mt-auto max-w-[62%] pt-5 sm:max-w-[58%] sm:pt-6">
             {prochain ? (
               <>
-                <p className="text-[0.58rem] font-bold uppercase tracking-[0.18em] opacity-60">
+                <p className="whitespace-nowrap text-[0.58rem] font-bold uppercase tracking-[0.1em] opacity-60 sm:tracking-[0.18em]">
                   {fr.tableau.prochain}
                 </p>
                 <h2 className="mt-1 font-display text-[1.15rem] font-extrabold leading-tight sm:text-[1.3rem]">
@@ -204,15 +204,15 @@ export function DashboardView() {
           </span>
         </section>
 
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-1">
+        <div className="grid gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-1">
           {/* Fiche menthe : série d'étude */}
-          <section className="carte-aplat carte-menthe flex min-h-[11rem] flex-col justify-between p-5">
+          <section className="carte-aplat carte-menthe flex flex-col justify-between p-4 sm:min-h-[11rem] sm:p-5">
             <div className="relative z-10 max-w-[64%]">
               <p className="carte-eyebrow">
                 <Flame size={12} aria-hidden="true" />
                 {fr.tableau.serieEtude}
               </p>
-              <p className="mt-1.5 font-display text-[1.4rem] font-black leading-tight">
+              <p className="mt-1 font-display text-[1.15rem] font-black leading-tight sm:mt-1.5 sm:text-[1.4rem]">
                 {streak > 0
                   ? (streak === 1 ? fr.tableau.serieEtudeJour : fr.tableau.serieEtudeJours).replace(
                       "{n}",
@@ -222,7 +222,7 @@ export function DashboardView() {
               </p>
             </div>
 
-            <div className="relative z-10 mt-3 max-w-[64%]">
+            <div className="relative z-10 mt-2.5 sm:mt-3 sm:max-w-[64%]">
               <div className="flex gap-1">
                 {week.map((day) => (
                   <span
@@ -236,22 +236,22 @@ export function DashboardView() {
                   </span>
                 ))}
               </div>
-              <p className="mt-1.5 text-[0.56rem] font-bold uppercase tracking-[0.14em] opacity-60">
+              <p className="mt-1.5 hidden text-[0.56rem] font-bold uppercase tracking-[0.14em] opacity-60 sm:block">
                 {fr.tableau.activite}
               </p>
             </div>
 
-            <GarconLivre className="pointer-events-none absolute -bottom-6 -right-2 w-[42%] max-w-[9rem]" />
+            <GarconLivre className="pointer-events-none absolute -bottom-6 -right-2 w-[34%] max-w-[9rem] sm:w-[42%]" />
           </section>
 
           {/* Fiche corail : progression globale */}
-          <section className="carte-aplat carte-corail flex min-h-[11rem] flex-col justify-between p-5">
+          <section className="carte-aplat carte-corail flex flex-col justify-between p-4 sm:min-h-[11rem] sm:p-5">
             <div className="relative z-10 max-w-[64%]">
               <p className="carte-eyebrow">
                 <TrendingUp size={12} aria-hidden="true" />
                 {fr.tableau.progressionGlobale}
               </p>
-              <p className="mt-0.5 font-display text-[2.7rem] font-black leading-none tracking-[-0.04em]">
+              <p className="mt-0.5 font-display text-[2rem] font-black leading-none tracking-[-0.04em] sm:text-[2.7rem]">
                 {global}%
               </p>
               <p className="mt-1 text-[0.68rem] font-bold uppercase tracking-[0.08em] opacity-70">
@@ -266,7 +266,7 @@ export function DashboardView() {
               </p>
             )}
 
-            <EleveFete className="pointer-events-none absolute -bottom-7 -right-2 w-[42%] max-w-[9.5rem]" />
+            <EleveFete className="pointer-events-none absolute -bottom-7 -right-2 w-[34%] max-w-[9.5rem] sm:w-[42%]" />
           </section>
         </div>
       </div>
