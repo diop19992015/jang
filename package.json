@@ -53,6 +53,9 @@
     "typescript": "^5"
   },
   "overrides": {
+    "micromark-extension-math": {
+      "katex": "$katex"
+    },
     "rehype-katex": {
       "katex": "$katex"
     }
