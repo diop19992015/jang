@@ -41,15 +41,15 @@ const jetbrains = JetBrains_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000"),
   title: {
-    default: "Jàng — Réviser, réussir le BAC et le BFEM",
-    template: "%s · Jàng",
+    default: "Kayjang — Réviser, réussir le BAC et le BFEM",
+    template: "%s · Kayjang",
   },
   description: fr.app.description,
-  applicationName: "Jàng",
+  applicationName: "Kayjang",
   manifest: "/manifest.webmanifest",
   appleWebApp: {
     capable: true,
-    title: "Jàng",
+    title: "Kayjang",
     statusBarStyle: "default",
   },
   formatDetection: { telephone: false },
@@ -60,8 +60,8 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "fr_SN",
-    siteName: "Jàng",
-    title: "Jàng — Réviser, réussir le BAC et le BFEM",
+    siteName: "Kayjang",
+    title: "Kayjang — Réviser, réussir le BAC et le BFEM",
     description: fr.app.description,
   },
   robots: { index: true, follow: true },

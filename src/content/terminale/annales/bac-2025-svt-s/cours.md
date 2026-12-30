@@ -337,4 +337,4 @@ Schéma montrant la régulation de la pression osmotique et/ou de la pression ar
 
 ---
 
-*Source : sujet et corrigé officiels de la session 2025, 1er groupe (Office du Bac, Sénégal) — épreuve de SVT des séries S2, S2A, S4 et S5 ; transcrits pour Jàng d'après les PDF publiés par officedubac.sn.*
+*Source : sujet et corrigé officiels de la session 2025, 1er groupe (Office du Bac, Sénégal) — épreuve de SVT des séries S2, S2A, S4 et S5 ; transcrits pour Kayjang d'après les PDF publiés par officedubac.sn.*

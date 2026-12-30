@@ -79,4 +79,4 @@ La conférence de Bandung (Indonésie, avril 1955) réunit 29 pays d'Afrique et 
 
 ---
 
-*Source : sujet officiel (Direction des Examens et Concours, Sénégal) ; corrigé rédigé et vérifié pour Jàng.*
+*Source : sujet officiel (Direction des Examens et Concours, Sénégal) ; corrigé rédigé et vérifié pour Kayjang.*

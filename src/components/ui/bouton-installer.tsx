@@ -27,7 +27,7 @@ export function BoutonInstaller({
 
   const lancer = async () => {
     if (peutInstaller) {
-      if (await installer()) toast("Jàng est installée sur ton écran d'accueil.", "success");
+      if (await installer()) toast("Kayjang est installée sur ton écran d'accueil.", "success");
     } else if (ios) {
       toast("Touche Partager, puis « Sur l'écran d'accueil ».", "info");
     } else {
@@ -43,7 +43,7 @@ export function BoutonInstaller({
         "flex min-h-11 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full bg-[var(--accent-strong)] px-3 py-1.5 text-[0.74rem] font-semibold text-[var(--accent-contrast)] shadow-[0_0_0_3px_var(--accent-soft)] transition-transform hover:scale-[1.03] sm:min-h-0",
         className,
       )}
-      aria-label="Installer Jàng sur l'écran d'accueil"
+      aria-label="Installer Kayjang sur l'écran d'accueil"
       title="Installer sur l'écran d'accueil"
     >
       <Download size={14} aria-hidden="true" />

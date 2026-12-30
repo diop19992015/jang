@@ -97,4 +97,4 @@ Les inégalités sont d'abord **économiques** : les revenus varient de 593 à p
 
 ---
 
-*Source : sujet officiel (Direction des Examens et Concours, Sénégal) ; corrigé rédigé et vérifié pour Jàng.*
+*Source : sujet officiel (Direction des Examens et Concours, Sénégal) ; corrigé rédigé et vérifié pour Kayjang.*

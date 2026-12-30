@@ -28,7 +28,7 @@ export function SerieAPreciser({ profile }: { profile: Profile }) {
 
 /**
  * Épreuves du BAC de la série littéraire de l'élève : coefficients, matières
- * dominantes, et ce que Jàng couvre ou non (latin, grec, arabe, LV2…).
+ * dominantes, et ce que Kayjang couvre ou non (latin, grec, arabe, LV2…).
  */
 export function SerieBac({ profile }: { profile: Profile }) {
   if (!profile.serie || (profile.niveau !== "terminale" && profile.niveau !== "premiere")) {

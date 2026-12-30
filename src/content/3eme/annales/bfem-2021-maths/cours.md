@@ -245,4 +245,4 @@ Le récipient peut contenir au maximum **1 257 sachets** (on prend la partie ent
 
 ---
 
-*Source : sujet officiel de la session 2021 (Direction des Examens et Concours, Sénégal) ; corrigé rédigé et vérifié pour Jàng.*
+*Source : sujet officiel de la session 2021 (Direction des Examens et Concours, Sénégal) ; corrigé rédigé et vérifié pour Kayjang.*

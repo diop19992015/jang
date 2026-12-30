@@ -55,4 +55,4 @@ Dans les deux cas, la complémentarité annoncée est trahie par l'égoïsme mas
 
 ---
 
-*Source : sujet officiel de la session 2021 (Direction des Examens et Concours, Sénégal) ; corrigé rédigé et vérifié pour Jàng. La source en ligne ne détaille pas de questions de compréhension ni de barème pour cette session : seuls les énoncés de composition, le texte et les points de vigilance sont repris ici.*
+*Source : sujet officiel de la session 2021 (Direction des Examens et Concours, Sénégal) ; corrigé rédigé et vérifié pour Kayjang. La source en ligne ne détaille pas de questions de compréhension ni de barème pour cette session : seuls les énoncés de composition, le texte et les points de vigilance sont repris ici.*

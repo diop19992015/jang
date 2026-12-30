@@ -1,5 +1,5 @@
 /**
- * Modèle de données de Jàng.
+ * Modèle de données de Kayjang.
  *
  * Hiérarchie : Niveau → Série → Matière → Chapitre.
  * La 3ème n'a pas de série ; les séries S1/S2 n'existent qu'au lycée.

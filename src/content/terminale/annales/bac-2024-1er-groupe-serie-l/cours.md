@@ -138,4 +138,4 @@ Depuis ses origines, le roman est suspect : on lui reproche de raconter des hist
 
 ---
 
-*Source : sujet officiel de la session 2024, 1er groupe (Office du Bac, Sénégal) ; plans repris du corrigé officiel, résumé-modèle et introductions rédigés pour Jàng.*
+*Source : sujet officiel de la session 2024, 1er groupe (Office du Bac, Sénégal) ; plans repris du corrigé officiel, résumé-modèle et introductions rédigés pour Kayjang.*

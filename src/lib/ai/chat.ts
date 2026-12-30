@@ -185,4 +185,4 @@ const AVIS_DEMO =
   "> **Mode démonstration (« DÉMO »)** : l'assistant n'est pas encore branché sur ce serveur. Voici seulement la forme d'une réponse.";
 
 const FR_REFUS =
-  "Je suis Jàng, ton assistant de révision. Je réponds aux questions sur tes cours et tes exercices.";
+  "Je suis Kayjang, ton assistant de révision. Je réponds aux questions sur tes cours et tes exercices.";

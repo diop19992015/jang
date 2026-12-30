@@ -4,7 +4,7 @@ import { cn } from "@/lib/utils";
 import { fr } from "@/lib/i18n/fr";
 import type { Difficulte } from "@/lib/types";
 
-/* Palette Jàng : facile = menthe, moyen = jaune, difficile = corail. */
+/* Palette Kayjang : facile = menthe, moyen = jaune, difficile = corail. */
 const COUL_DIFFICULTE: Record<Difficulte, string> = {
   1: "var(--ia-menthe-fort)",
   2: "var(--ia-jaune-fort)",

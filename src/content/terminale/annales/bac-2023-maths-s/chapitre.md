@@ -1,6 +1,6 @@
 ---
 titre: BAC 2023 — Mathématiques (S1, S3)
-accroche: Session 2023, 1er groupe, séries S1, S1A et S3 — similitude et coniques dans le plan complexe, arithmétique modulaire et probabilités, puis problème complet sur $f_m(x) = \frac{1}{2}\ln\frac{m+x}{m-x}$ : bijection réciproque, intégrales et suites de fonctions ; corrigé rédigé par Jàng.
+accroche: Session 2023, 1er groupe, séries S1, S1A et S3 — similitude et coniques dans le plan complexe, arithmétique modulaire et probabilités, puis problème complet sur $f_m(x) = \frac{1}{2}\ln\frac{m+x}{m-x}$ : bijection réciproque, intégrales et suites de fonctions ; corrigé rédigé par Kayjang.
 ordre: 42
 duree: 240
 demo: false

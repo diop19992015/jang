@@ -224,4 +224,4 @@ $$
 
 ---
 
-*Source : sujet officiel et corrigé officiel de la session 2024, 1er groupe, série L2 (Office du Bac, Sénégal) ; transcrits pour Jàng d'après les PDF publiés par officedubac.sn.*
+*Source : sujet officiel et corrigé officiel de la session 2024, 1er groupe, série L2 (Office du Bac, Sénégal) ; transcrits pour Kayjang d'après les PDF publiés par officedubac.sn.*

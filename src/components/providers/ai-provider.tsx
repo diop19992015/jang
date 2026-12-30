@@ -193,7 +193,7 @@ export function AiProvider({ children }: { children: ReactNode }) {
         chapitreId: context.chapitreId,
         titre:
           firstUser?.content.slice(0, 70).replace(/\s+/g, " ").trim() ||
-          "Conversation Jàng",
+          "Conversation Kayjang",
         messages: trimForStorage(currentMessages),
         createdAt: now,
         updatedAt: now,

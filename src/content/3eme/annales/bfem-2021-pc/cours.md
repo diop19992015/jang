@@ -216,4 +216,4 @@ Soit environ **2 h 47 min** (2 h 46 min 40 s).
 
 ---
 
-*Source : sujet officiel de la session 2021 (Direction des Examens et Concours, Sénégal) ; corrigé rédigé et vérifié pour Jàng.*
+*Source : sujet officiel de la session 2021 (Direction des Examens et Concours, Sénégal) ; corrigé rédigé et vérifié pour Kayjang.*

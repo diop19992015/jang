@@ -22,9 +22,9 @@ export interface EpreuveBac {
   coefficient: number;
   /** Matière dominante (au sens de l'Office du bac). */
   dominante: boolean;
-  /** Matière Jàng correspondante, si l'épreuve est couverte. */
+  /** Matière Kayjang correspondante, si l'épreuve est couverte. */
   matiere?: MatiereId;
-  /** Autres matières Jàng qui préparent la même épreuve (option au choix). */
+  /** Autres matières Kayjang qui préparent la même épreuve (option au choix). */
   alternatives?: MatiereId[];
   /** Coefficient de l'épreuve orale associée, s'il y en a une. */
   oral?: number;
@@ -43,25 +43,25 @@ export const EPREUVES_BAC_L: Partial<Record<SerieId, EpreuveBac[]>> = {
     { libelle: "Français", coefficient: 6, dominante: true, matiere: "francais" },
     { libelle: "Philosophie", coefficient: 6, dominante: true, matiere: "philosophie" },
     { libelle: "Grec", coefficient: 5, dominante: true, matiere: "grec" },
-    { libelle: "Latin ou arabe classique", coefficient: 5, dominante: true, matiere: "latin", alternatives: ["arabe"], note: "latin ou arabe sur Jàng" },
+    { libelle: "Latin ou arabe classique", coefficient: 5, dominante: true, matiere: "latin", alternatives: ["arabe"], note: "latin ou arabe sur Kayjang" },
     { libelle: "Histoire-géographie", coefficient: 2, dominante: false, matiere: "histoire" },
-    { libelle: "Langue vivante 1", coefficient: 2, dominante: false, matiere: "anglais", note: "anglais sur Jàng" },
+    { libelle: "Langue vivante 1", coefficient: 2, dominante: false, matiere: "anglais", note: "anglais sur Kayjang" },
     { libelle: "Mathématiques", coefficient: 2, dominante: false, matiere: "maths" },
   ],
   L1b: [
     { libelle: "Français", coefficient: 6, dominante: true, matiere: "francais" },
     { libelle: "Philosophie", coefficient: 6, dominante: true, matiere: "philosophie" },
-    { libelle: "Latin ou arabe classique", coefficient: 5, dominante: true, matiere: "latin", alternatives: ["arabe"], note: "latin ou arabe sur Jàng" },
-    { libelle: "Langue vivante 1", coefficient: 3, dominante: false, matiere: "anglais", note: "anglais sur Jàng" },
+    { libelle: "Latin ou arabe classique", coefficient: 5, dominante: true, matiere: "latin", alternatives: ["arabe"], note: "latin ou arabe sur Kayjang" },
+    { libelle: "Langue vivante 1", coefficient: 3, dominante: false, matiere: "anglais", note: "anglais sur Kayjang" },
     { libelle: "Histoire-géographie", coefficient: 2, dominante: false, matiere: "histoire" },
-    { libelle: "Langue vivante 2", coefficient: 2, dominante: false, matiere: "espagnol", note: "espagnol sur Jàng" },
+    { libelle: "Langue vivante 2", coefficient: 2, dominante: false, matiere: "espagnol", note: "espagnol sur Kayjang" },
     { libelle: "Mathématiques", coefficient: 2, dominante: false, matiere: "maths" },
   ],
   Lp1: [
     { libelle: "Français", coefficient: 6, dominante: true, matiere: "francais" },
     { libelle: "Philosophie", coefficient: 4, dominante: true, matiere: "philosophie" },
-    { libelle: "Langue vivante 1", coefficient: 4, dominante: true, matiere: "anglais", oral: 2, note: "anglais sur Jàng ; plus un oral, coef 2" },
-    { libelle: "Langue vivante 2", coefficient: 4, dominante: true, matiere: "espagnol", note: "espagnol sur Jàng" },
+    { libelle: "Langue vivante 1", coefficient: 4, dominante: true, matiere: "anglais", oral: 2, note: "anglais sur Kayjang ; plus un oral, coef 2" },
+    { libelle: "Langue vivante 2", coefficient: 4, dominante: true, matiere: "espagnol", note: "espagnol sur Kayjang" },
     { libelle: "Histoire-géographie", coefficient: 2, dominante: false, matiere: "histoire" },
     { libelle: "Mathématiques", coefficient: 2, dominante: false, matiere: "maths" },
   ],
@@ -69,7 +69,7 @@ export const EPREUVES_BAC_L: Partial<Record<SerieId, EpreuveBac[]>> = {
     { libelle: "Philosophie", coefficient: 6, dominante: true, matiere: "philosophie" },
     { libelle: "Histoire-géographie", coefficient: 6, dominante: true, matiere: "histoire" },
     { libelle: "Français", coefficient: 5, dominante: true, matiere: "francais" },
-    { libelle: "Langue vivante 1", coefficient: 4, dominante: true, matiere: "anglais", note: "anglais sur Jàng" },
+    { libelle: "Langue vivante 1", coefficient: 4, dominante: true, matiere: "anglais", note: "anglais sur Kayjang" },
     { libelle: "Langue vivante 2 ou économie", coefficient: 2, dominante: false, matiere: "economie", alternatives: ["espagnol"], note: "au choix" },
     { libelle: "Sciences physiques ou SVT", coefficient: 2, dominante: false, matiere: "pc", note: "au choix" },
     { libelle: "Mathématiques", coefficient: 2, dominante: false, matiere: "maths" },
@@ -85,7 +85,7 @@ export const EPREUVES_BAC_L: Partial<Record<SerieId, EpreuveBac[]>> = {
   ],
 };
 
-/** Coefficient au BAC d'une matière Jàng dans une série (si connu). */
+/** Coefficient au BAC d'une matière Kayjang dans une série (si connu). */
 export function coefficientBac(serie: SerieId | null, matiere: MatiereId): number | null {
   if (!serie) return null;
   const epreuves = EPREUVES_BAC_L[serie];

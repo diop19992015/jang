@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Essai manuel de l'assistant Jàng.
+ * Essai manuel de l'assistant Kayjang.
  *
  * Envoie dix exercices types à `POST /api/ai/chat` et affiche les réponses
  * pour un contrôle humain : 3 maths, 3 physique-chimie, 2 SVT et 2 photos.
@@ -205,7 +205,7 @@ async function ask(cookie, payload) {
 }
 
 async function main() {
-  console.log(`Jàng · essai de l'assistant sur ${BASE_URL}\n`);
+  console.log(`Kayjang · essai de l'assistant sur ${BASE_URL}\n`);
 
   let cookie;
   try {

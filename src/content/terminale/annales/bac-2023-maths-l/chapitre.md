@@ -1,6 +1,6 @@
 ---
 titre: BAC 2023 — Mathématiques (série L)
-accroche: Épreuve du 1er groupe, séries L — définitions et suites, probabilités de tirage de billets, puis étude complète de $f(x) = e^{x-1} - x + 1$ avec asymptote oblique et aire par primitive ; corrigé rédigé par Jàng.
+accroche: Épreuve du 1er groupe, séries L — définitions et suites, probabilités de tirage de billets, puis étude complète de $f(x) = e^{x-1} - x + 1$ avec asymptote oblique et aire par primitive ; corrigé rédigé par Kayjang.
 ordre: 41
 duree: 240
 demo: false

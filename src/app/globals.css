@@ -31,7 +31,7 @@
   --text-muted: #bec8c2;
   --text-inverse: #121c19;
 
-  /* Accent par défaut : violet Jàng */
+  /* Accent par défaut : violet Kayjang */
   --accent: #b3a7ff;
   --accent-strong: #8f8af4;
   --accent-contrast: #14122b;
@@ -110,7 +110,7 @@
   --text-muted: #5b6070;
   --text-inverse: #ffffff;
 
-  /* Accent par défaut : violet Jàng */
+  /* Accent par défaut : violet Kayjang */
   --accent: #5b4bd6;
   --accent-strong: #5b4bd6;
   --accent-contrast: #ffffff;
@@ -1149,14 +1149,14 @@ mark {
   background: var(--accent-soft);
 }
 
-/* Pastille d'examen (BFEM / BAC) : corail Jàng. */
+/* Pastille d'examen (BFEM / BAC) : corail Kayjang. */
 .badge-examen {
   color: var(--ia-corail-fort);
   border-color: color-mix(in srgb, var(--ia-corail) 45%, transparent);
   background: var(--ia-corail-soft);
 }
 
-/* Filets en palette Jàng : mêmes mélanges que les pastilles, pour habiller
+/* Filets en palette Kayjang : mêmes mélanges que les pastilles, pour habiller
    les cadres (erreurs, indices, consignes) sans écrire color-mix en JSX. */
 .bord-violet {
   border-color: color-mix(in srgb, var(--ia-violet) 45%, transparent);
@@ -1268,7 +1268,7 @@ mark {
     0 20px 36px -18px var(--accent-glow);
 }
 
-/* Variante en violet Jàng : appel à l'action principal (accueil, premium).
+/* Variante en violet Kayjang : appel à l'action principal (accueil, premium).
    Définie après .btn-primary pour lui passer devant à spécificité égale. */
 .btn-violet {
   background: var(--ia-violet);
@@ -1421,7 +1421,7 @@ mark {
 .animate-sheet-up { animation: sheetUp 0.38s cubic-bezier(0.22, 1, 0.36, 1) both; }
 .animate-panel-in { animation: panelIn 0.4s cubic-bezier(0.22, 1, 0.36, 1) both; }
 
-/* Retours de statut en palette Jàng : les variables -fort/-soft sont déjà
+/* Retours de statut en palette Kayjang : les variables -fort/-soft sont déjà
    adaptées à chaque thème, plus besoin d'override « clair ». */
 .badge-success {
   color: var(--ia-menthe-fort);

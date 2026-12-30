@@ -2,7 +2,7 @@
   "name": "jang",
   "version": "0.1.0",
   "private": true,
-  "description": "Jàng — révisions BAC & BFEM pour les élèves du Sénégal",
+  "description": "Kayjang — révisions BAC & BFEM pour les élèves du Sénégal",
   "scripts": {
     "dev": "next dev",
     "dev:mobile": "node scripts/dev-mobile.mjs",

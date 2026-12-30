@@ -280,8 +280,8 @@ export class PaydunyaProvider implements PaymentProvider {
     const body = await this.call(`${this.base}/create`, {
       method: "POST",
       body: JSON.stringify({
-        invoice: { total_amount: Math.round(input.montant), description: "Jàng Premium" },
-        store: { name: "Jàng" },
+        invoice: { total_amount: Math.round(input.montant), description: "Kayjang Premium" },
+        store: { name: "Kayjang" },
         actions: {
           return_url: input.successUrl,
           cancel_url: input.errorUrl,

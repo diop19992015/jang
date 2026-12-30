@@ -59,7 +59,7 @@ export default async function FicheResumePage({
                 J
               </span>
               <div className="leading-tight">
-                <p className="font-display text-[0.95rem] font-semibold text-ink">Jàng</p>
+                <p className="font-display text-[0.95rem] font-semibold text-ink">Kayjang</p>
                 <p className="text-[0.6rem] uppercase tracking-[0.2em] text-ink-muted">
                   {fr.resumes.fiche}
                 </p>

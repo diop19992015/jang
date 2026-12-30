@@ -79,4 +79,4 @@ La décolonisation **violente** résulte du refus de la métropole de céder, qu
 
 ---
 
-*Source : sujet officiel (Direction des Examens et Concours, Sénégal) ; corrigé rédigé et vérifié pour Jàng.*
+*Source : sujet officiel (Direction des Examens et Concours, Sénégal) ; corrigé rédigé et vérifié pour Kayjang.*

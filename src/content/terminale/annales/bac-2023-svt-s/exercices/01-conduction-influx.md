@@ -20,7 +20,7 @@ La conductibilité est une propriété fondamentale du tissu nerveux. Dans un ex
 
 Ton exposé comprendra une introduction, un développement et une conclusion, illustré par un schéma d'une fibre nerveuse stimulée (à la même échelle, zone dépolarisée, zone réfractaire et nœuds de Ranvier si la fibre est myélinisée).
 
-**Barème indicatif Jàng** : introduction (0,5) ; conduction (1,5) ; non-réversibilité (1,25) ; schéma (0,5) ; conclusion (0,25).
+**Barème indicatif Kayjang** : introduction (0,5) ; conduction (1,5) ; non-réversibilité (1,25) ; schéma (0,5) ; conclusion (0,25).
 
 ## Solution
 

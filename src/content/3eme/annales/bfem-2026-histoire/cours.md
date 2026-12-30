@@ -87,4 +87,4 @@ Le passage souligné montre que les métropoles cherchent à contrôler et à re
 
 ---
 
-*Source : sujet officiel (Direction des Examens et Concours, Sénégal) ; corrigé rédigé et vérifié pour Jàng.*
+*Source : sujet officiel (Direction des Examens et Concours, Sénégal) ; corrigé rédigé et vérifié pour Kayjang.*

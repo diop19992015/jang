@@ -1,7 +1,7 @@
 # Révision express — BAC 2023 SVT (S1, S2, S3, S4, S5)
 
 > Deux épreuves, deux structures : **S1 = 2 h (coef 2)**, **S2 = 4 h (coef 6 ou 5)**.
-> ⚠️ Session **sans corrigé officiel** : les corrigés Jàng donnent la méthode, pas un barème officiel.
+> ⚠️ Session **sans corrigé officiel** : les corrigés Kayjang donnent la méthode, pas un barème officiel.
 
 ## Épreuve S1 — barème (2 h)
 
@@ -80,4 +80,4 @@
 - Sur l'électrophorèse : confondre **hétérozygote (2 bandes)** et **hémizygote (1 bande)** — c'est l'hémizygotie qui prouve la localisation sur le X.
 - Confondre **corticosurrénale (aldostérone, Na⁺)** et **médullosurrénale (adrénaline)** : la NB du document 1 est l'argument d'élimination.
 - Rédiger l'exposé aldostérone **en un seul bloc** : « déclenchement » puis « intervention » sont deux parties distinctes.
-- Donner la réponse d'un document **sans citer ses valeurs** : le barème (Jàng comme officiel) accorde la moitié des points à l'analyse seule.
+- Donner la réponse d'un document **sans citer ses valeurs** : le barème (Kayjang comme officiel) accorde la moitié des points à l'analyse seule.

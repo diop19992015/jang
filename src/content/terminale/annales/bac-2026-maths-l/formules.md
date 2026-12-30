@@ -101,8 +101,8 @@ $$
 \int_1^2 f(x)\,\mathrm{d}x = \frac{10}{3} - 2\ln 2 \approx 1{,}95
 $$
 
-## 9. Points de vigilance (corrigé Jàng)
+## 9. Points de vigilance (corrigé Kayjang)
 
-- **Aucun corrigé officiel** pour la session 2026 (série L) : le corrigé du cours a été rédigé par l'équipe Jàng.
+- **Aucun corrigé officiel** pour la session 2026 (série L) : le corrigé du cours a été rédigé par l'équipe Kayjang.
 - Item 1 : la limite en $-\infty$ est **sans objet** puisque $D_f = \,]0\,;+\infty[$.
 - Item 5 : vérifier toujours la factorisation en **développant** : $(x-1)(x-2)(x+3)$ redonne $x^3 - 7x + 6$.

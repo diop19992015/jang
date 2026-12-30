@@ -6,7 +6,7 @@ import { PageTransition } from "@/components/ui/page-transition";
 export const metadata: Metadata = {
   title: "Réglages",
   description:
-    "Thème, mode léger, taille du texte et installation de Jàng sur ton appareil.",
+    "Thème, mode léger, taille du texte et installation de Kayjang sur ton appareil.",
 };
 
 export default function ReglagesPage() {

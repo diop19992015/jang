@@ -6,13 +6,13 @@
 
 export const fr = {
   app: {
-    name: "Jàng",
-    nameFull: "Jàng — Réviser, réussir",
+    name: "Kayjang",
+    nameFull: "Kayjang — Réviser, réussir",
     tagline: "Réviser plus vite. Réussir le BAC et le BFEM.",
     description:
       "Résumés clairs, cours complets, exercices corrigés, assistant IA et bloc-notes : tout le programme sénégalais, sur ton téléphone.",
     demoNotice:
-      "Contenus rédigés d'après les programmes officiels du Sénégal. Une erreur ? Signale-la à ton professeur ou à l'équipe Jàng.",
+      "Contenus rédigés d'après les programmes officiels du Sénégal. Une erreur ? Signale-la à ton professeur ou à l'équipe Kayjang.",
   },
   nav: {
     accueil: "Accueil",
@@ -276,8 +276,8 @@ export const fr = {
     epreuvesBac: "Épreuves du BAC",
     coefficient: "Coefficient",
     dominante: "matière dominante",
-    surJang: "sur Jàng",
-    pasEncoreSurJang: "pas encore sur Jàng",
+    surJang: "sur Kayjang",
+    pasEncoreSurJang: "pas encore sur Kayjang",
     epreuvesBacNote:
       "Épreuves du premier groupe, d'après l'Office du bac ; total : {total} points, oraux compris (éducation physique à part). Le chiffre est le coefficient.",
     bonjour: "Bonjour",
@@ -410,7 +410,7 @@ export const fr = {
     retourChapitre: "Ouvrir le chapitre",
     objectifs: "Objectifs de la fiche",
     genereLe: "Fiche générée le {date}",
-    source: "Jàng — révisions BAC & BFEM",
+    source: "Kayjang — révisions BAC & BFEM",
     ajouterNotes: "Copier dans mes notes",
     copie: "Fiche copiée dans tes notes.",
   },
@@ -552,7 +552,7 @@ export const fr = {
     notesCount: "{n} notes · {m} conversation(s)",
     version: "Version",
     aPropos: "À propos",
-    aProposTexte: "Jàng est une application de révision pour les collégiens et lycéens du Sénégal.",
+    aProposTexte: "Kayjang est une application de révision pour les collégiens et lycéens du Sénégal.",
     themeAide: "Le thème s'applique immédiatement et reste mémorisé sur cet appareil.",
     apparenceAide: "Adapte les couleurs, la taille du texte et les effets à ton confort de lecture.",
     donneesAide: "Progression, notes, parcours et historique restent dans ce navigateur.",
@@ -561,7 +561,7 @@ export const fr = {
     confirmerProgression: "Réinitialiser ta progression (statuts, quiz, série d'étude) ?",
     progressionEffacee: "Progression réinitialisée.",
     donneesExportees: "Fichier de sauvegarde téléchargé.",
-    installDisponible: "Ton navigateur peut installer Jàng comme une application.",
+    installDisponible: "Ton navigateur peut installer Kayjang comme une application.",
     installNonDisponible: "Sur iPhone : Partager → « Sur l'écran d'accueil ». Sur Android : menu → « Installer l'application ».",
     quotaIa: "Quota IA du jour",
     quotaIaValeur: "{n} messages restants",
@@ -569,7 +569,7 @@ export const fr = {
     parcoursEnregistre: "Parcours mis à jour.",
   },
   ai: {
-    title: "Assistant Jàng",
+    title: "Assistant Kayjang",
     subtitle: "Ton prof particulier, à toute heure",
     nouveau: "Nouvelle conversation",
     historique: "Historique",
@@ -597,8 +597,8 @@ export const fr = {
     limiteAtteinte: "Limite quotidienne atteinte. Reviens demain, ou continue avec tes fiches.",
     /** Avertissement si Gemini est demandé mais la clé manque. */
     cleAbsente: "Clé API absente : réponses de démonstration.",
-    streaming: "Jàng écrit…",
-    reflexion: "Jàng réfléchit…",
+    streaming: "Kayjang écrit…",
+    reflexion: "Kayjang réfléchit…",
     demoReponse: "Réponse de démonstration (aucune clé API configurée).",
     erreur: "L'assistant n'a pas pu répondre. Vérifie ta connexion et réessaie.",
     horsSujet: "Je suis là pour t'aider en Maths, PC et SVT. Pose-moi une question sur ton programme !",

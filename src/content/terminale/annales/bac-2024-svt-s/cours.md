@@ -464,4 +464,4 @@ On en déduit que les macrophages, par sécrétion d'**interleukine**, activent 
 
 ---
 
-*Source : sujets et corrigés officiels de la session 2024, 1er groupe (Office du Bac, Sénégal) — épreuve S1 (séries S1, S1A) et épreuve S2 (séries S2, S2A, S4, S5) ; transcrits pour Jàng d'après les PDF publiés par officedubac.sn.*
+*Source : sujets et corrigés officiels de la session 2024, 1er groupe (Office du Bac, Sénégal) — épreuve S1 (séries S1, S1A) et épreuve S2 (séries S2, S2A, S4, S5) ; transcrits pour Kayjang d'après les PDF publiés par officedubac.sn.*

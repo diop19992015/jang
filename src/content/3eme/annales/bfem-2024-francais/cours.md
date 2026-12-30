@@ -96,4 +96,4 @@
 
 ---
 
-*Source : sujet officiel de la session 2024 (Direction des Examens et Concours, Sénégal) ; corrigé rédigé et vérifié pour Jàng.*
+*Source : sujet officiel de la session 2024 (Direction des Examens et Concours, Sénégal) ; corrigé rédigé et vérifié pour Kayjang.*

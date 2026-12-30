@@ -861,4 +861,4 @@ Ainsi, $(\Gamma)$ est le cercle de centre $\Omega(1\,;\;0)$ et de rayon $1$. —
 
 ---
 
-*Source : sujet officiel et corrigé officiel de la session 2024, 1er groupe, séries S1, S1A, S3 (Office du Bac, Sénégal) ; transcrits pour Jàng d'après les PDF publiés par officedubac.sn.*
+*Source : sujet officiel et corrigé officiel de la session 2024, 1er groupe, séries S1, S1A, S3 (Office du Bac, Sénégal) ; transcrits pour Kayjang d'après les PDF publiés par officedubac.sn.*

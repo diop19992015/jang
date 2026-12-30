@@ -88,4 +88,4 @@ Grâce à Internet, aux satellites et aux smartphones, les réseaux sociaux rend
 
 ---
 
-*Source : sujet officiel (Direction des Examens et Concours, Sénégal) ; corrigé rédigé et vérifié pour Jàng.*
+*Source : sujet officiel (Direction des Examens et Concours, Sénégal) ; corrigé rédigé et vérifié pour Kayjang.*

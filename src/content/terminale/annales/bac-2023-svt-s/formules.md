@@ -1,7 +1,7 @@
 # Repères et méthodes — BAC 2023 SVT (S1, S2, S3, S4, S5)
 
 > Deux épreuves officielles, session **sans corrigé officiel** : repères, formules et méthodes de résolution.
-> Les barèmes sont indicatifs (rédigés par Jàng) : l'Office du Bac n'en a pas publié.
+> Les barèmes sont indicatifs (rédigés par Kayjang) : l'Office du Bac n'en a pas publié.
 
 ## 1. Grilles des épreuves
 

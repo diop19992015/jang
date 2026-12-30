@@ -203,4 +203,4 @@ Avec 10 A, l'appareil est parcouru par un courant trop intense : il **surchauffe
 
 ---
 
-*Source : sujet officiel de la session 2025 (Direction des Examens et Concours, Sénégal) ; corrigé rédigé et vérifié pour Jàng.*
+*Source : sujet officiel de la session 2025 (Direction des Examens et Concours, Sénégal) ; corrigé rédigé et vérifié pour Kayjang.*

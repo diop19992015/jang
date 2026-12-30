@@ -7,7 +7,7 @@ import { PageTransition } from "@/components/ui/page-transition";
 export const metadata: Metadata = {
   title: "Mon profil",
   description:
-    "Connexion, sauvegarde de la progression et abonnement Premium de Jàng.",
+    "Connexion, sauvegarde de la progression et abonnement Premium de Kayjang.",
   robots: { index: false, follow: false },
 };
 

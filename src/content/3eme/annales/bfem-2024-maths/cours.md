@@ -158,4 +158,4 @@ Le GIE peut remplir au maximum **1 860 boîtes** par jour (on prend la partie en
 
 ---
 
-*Source : sujet officiel de la session 2024 (Direction des Examens et Concours, Sénégal) ; corrigé rédigé et vérifié pour Jàng.*
+*Source : sujet officiel de la session 2024 (Direction des Examens et Concours, Sénégal) ; corrigé rédigé et vérifié pour Kayjang.*

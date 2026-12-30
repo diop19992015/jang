@@ -1658,4 +1658,4 @@ Le photon d'énergie $E = 14{,}0$ eV possède une énergie **supérieure à l'é
 
 ---
 
-*Sources : sujets et corrigés officiels de la session 2024, 1er groupe (Office du Bac, Sénégal) — Épreuve S1 : <https://officedubac.sn/wp-content/uploads/2024/07/epreuve-S1.pdf> et <https://officedubac.sn/wp-content/uploads/2024/07/Corrige-du-PC-S1.pdf> ; Épreuve S2 : <https://officedubac.sn/wp-content/uploads/2024/07/Epreuve-S2.pdf> et <https://officedubac.sn/wp-content/uploads/2024/07/corrige-PC-S2.pdf> — transcrits pour Jàng d'après les PDF publiés par officedubac.sn.*
+*Sources : sujets et corrigés officiels de la session 2024, 1er groupe (Office du Bac, Sénégal) — Épreuve S1 : <https://officedubac.sn/wp-content/uploads/2024/07/epreuve-S1.pdf> et <https://officedubac.sn/wp-content/uploads/2024/07/Corrige-du-PC-S1.pdf> ; Épreuve S2 : <https://officedubac.sn/wp-content/uploads/2024/07/Epreuve-S2.pdf> et <https://officedubac.sn/wp-content/uploads/2024/07/corrige-PC-S2.pdf> — transcrits pour Kayjang d'après les PDF publiés par officedubac.sn.*

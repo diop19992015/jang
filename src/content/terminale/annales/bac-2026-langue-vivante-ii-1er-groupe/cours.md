@@ -196,4 +196,4 @@ Father : Because they don't know its importance. It's high time you (22) (sensit
 
 ---
 
-*Source : sujet officiel du baccalauréat sénégalais 2026, 1er groupe, langue vivante II (Office du Bac) ; corrigé officiel (answer key) reproduit d'après Sama Cours ; modèles de production écrite rédigés pour Jàng.*
+*Source : sujet officiel du baccalauréat sénégalais 2026, 1er groupe, langue vivante II (Office du Bac) ; corrigé officiel (answer key) reproduit d'après Sama Cours ; modèles de production écrite rédigés pour Kayjang.*

@@ -1,4 +1,4 @@
-/* Jàng — service worker.
+/* Kayjang — service worker.
  *
  * Stratégies :
  *  - navigation : réseau d'abord, cache en secours (pages déjà visitées) ;
@@ -9,7 +9,7 @@
  */
 
 // À changer à chaque refonte visuelle : les anciens caches sont alors purgés.
-const VERSION = "jang-v2";
+const VERSION = "jang-v3";
 const STATIC_CACHE = `${VERSION}-static`;
 const PAGES_CACHE = `${VERSION}-pages`;
 

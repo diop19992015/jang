@@ -62,7 +62,7 @@ D'abord vous direz, en vous appuyant sur ces propos, comment l'écriture rend co
 
 ## Corrigé du BAC 2021
 
-*Corrigé proposé, rédigé pour Jàng d'après le sujet officiel.*
+*Corrigé proposé, rédigé pour Kayjang d'après le sujet officiel.*
 
 **Coquilles du sujet corrigées** : « nombres d'initiatives » → « nombre d'initiatives » ; « se retrouver au schéma » → « au cinéma » ; « retrouvons les vite » → « retrouvons-les vite » ; un relatif manquant est rétabli entre crochets ; « roman autobiographe » → « autobiographique ».
 
@@ -146,4 +146,4 @@ Pourquoi écrit-on ? Chaque écrivain apporte à cette question sa propre répon
 
 ---
 
-*Source : sujet officiel de la session 2021, 1er groupe (Office du Bac, Sénégal) ; corrigé rédigé et vérifié pour Jàng.*
+*Source : sujet officiel de la session 2021, 1er groupe (Office du Bac, Sénégal) ; corrigé rédigé et vérifié pour Kayjang.*

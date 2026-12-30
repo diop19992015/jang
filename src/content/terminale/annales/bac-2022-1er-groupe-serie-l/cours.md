@@ -60,7 +60,7 @@ Après avoir analysé l'interdépendance ainsi établie entre la poésie, le rê
 
 ## Corrigé du BAC 2022
 
-*Corrigé proposé, rédigé pour Jàng d'après le sujet officiel.*
+*Corrigé proposé, rédigé pour Kayjang d'après le sujet officiel.*
 
 **Orthographe rétablie** : « Vallery-Radot » (le sujet écrit « Valléry-Radot »).
 
@@ -143,4 +143,4 @@ On se représente souvent le poète comme un rêveur, la tête dans les étoiles
 
 ---
 
-*Source : sujet officiel de la session 2022, 1er groupe (Office du Bac, Sénégal) ; corrigé rédigé et vérifié pour Jàng.*
+*Source : sujet officiel de la session 2022, 1er groupe (Office du Bac, Sénégal) ; corrigé rédigé et vérifié pour Kayjang.*

@@ -7,7 +7,7 @@ import { fr } from "@/lib/i18n/fr";
 
 export const metadata: Metadata = {
   title: "Apparence",
-  description: "Thème, taille du texte, animations et mode léger de Jàng.",
+  description: "Thème, taille du texte, animations et mode léger de Kayjang.",
   robots: { index: false, follow: false },
 };
 

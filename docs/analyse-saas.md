@@ -1,4 +1,4 @@
-# Jàng — analyse de la valeur SaaS
+# Kayjang — analyse de la valeur SaaS
 
 *Rédigée le 9 décembre 2026, à partir du code et du contenu du dépôt. Les chiffres de marché et de
 prix marqués « à vérifier » viennent de sources publiques non officielles et doivent être confirmés
@@ -6,7 +6,7 @@ avant de servir à une décision.*
 
 ## 1. En une phrase
 
-Jàng a déjà ce qui coûte le plus cher à produire (un programme complet 3ème → Terminale, aligné sur les
+Kayjang a déjà ce qui coûte le plus cher à produire (un programme complet 3ème → Terminale, aligné sur les
 séries sénégalaises, avec exercices corrigés, quiz et un tuteur IA en français) ; il lui manquait ce qui
 transforme un site en produit payant : des comptes, un quota fiable, un paiement local et un contenu dont
 on peut garantir l'exactitude et l'origine.

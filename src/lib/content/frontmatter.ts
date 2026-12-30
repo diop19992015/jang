@@ -1,6 +1,6 @@
 /**
  * Lecteur de frontmatter YAML minimaliste (sous-ensemble suffisant pour les
- * contenus Jàng) : scalaires, listes en bloc, listes en ligne, booléens,
+ * contenus Kayjang) : scalaires, listes en bloc, listes en ligne, booléens,
  * nombres, chaînes multi-lignes `|` et `>`.
  *
  * Aucune dépendance externe : le même code tourne côté serveur et dans les

@@ -17,7 +17,7 @@ import { fr } from "@/lib/i18n/fr";
 import { cn } from "@/lib/utils";
 
 /* Les niveaux, présentés comme le sommaire d'un cahier — chacun sur sa
-   couleur Jàng, comme les fiches du tableau de bord. */
+   couleur Kayjang, comme les fiches du tableau de bord. */
 const SOMMAIRE = [
   { label: fr.niveaux["3eme"], exam: "BFEM", couleur: "carte-jaune" },
   { label: "Seconde · Première", exam: "", couleur: "carte-menthe" },
@@ -209,7 +209,7 @@ export function LandingPage() {
         </div>
         <div className="wrap flex flex-col gap-2 border-t border-line py-5 text-[0.78rem] text-ink-muted sm:flex-row sm:items-center sm:justify-between">
           <span>
-            © {new Date().getFullYear()} Jàng — {fr.accueil.footer}
+            © {new Date().getFullYear()} Kayjang — {fr.accueil.footer}
           </span>
           <span className="inline-flex items-center gap-1.5">
             <ShieldCheck size={12} aria-hidden="true" />

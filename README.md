@@ -1,4 +1,4 @@
-# Jàng — Réviser, réussir le BAC et le BFEM
+# Kayjang — Réviser, réussir le BAC et le BFEM
 
 Application web de révision avec IA intégrée pour les élèves du Sénégal, de la
 3ème à la Terminale : 770 chapitres du programme officiel (10 matières, séries

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Lance le serveur Jàng ET un lien Cloudflare public vers lui, pour tester
+ * Lance le serveur Kayjang ET un lien Cloudflare public vers lui, pour tester
  * sur smartphone (HTTPS : installation de l'app, connexion Google…).
  *
  *   node scripts/dev-mobile.mjs            → next dev sur le port 3000

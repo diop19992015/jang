@@ -280,4 +280,4 @@ soit **plus d'un an** — la pile tient environ 17 mois.
 
 ---
 
-*Source : sujet officiel du BFEM 2026 (Direction des Examens et Concours, Sénégal) ; corrigé détaillé vérifié pour Jàng.*
+*Source : sujet officiel du BFEM 2026 (Direction des Examens et Concours, Sénégal) ; corrigé détaillé vérifié pour Kayjang.*

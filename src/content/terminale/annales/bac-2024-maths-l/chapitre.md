@@ -1,6 +1,6 @@
 ---
 titre: BAC 2024 — Mathématiques (série L)
-accroche: Épreuve du 1er groupe, séries L — QCM, logarithmes et systèmes, probabilités, puis problème complet d'étude de fonction avec primitive ; corrigé rédigé par Jàng.
+accroche: Épreuve du 1er groupe, séries L — QCM, logarithmes et systèmes, probabilités, puis problème complet d'étude de fonction avec primitive ; corrigé rédigé par Kayjang.
 ordre: 26
 duree: 240
 demo: false

@@ -847,4 +847,4 @@ $$
 
 ---
 
-*Source : sujet officiel et corrigé officiel (« Esquisse de corrigé ») de la session 2026, 1er groupe, séries S1, S1A, S3 (Office du Bac, Sénégal) ; transcrits pour Jàng d'après les PDF publiés par officedubac.sn.*
+*Source : sujet officiel et corrigé officiel (« Esquisse de corrigé ») de la session 2026, 1er groupe, séries S1, S1A, S3 (Office du Bac, Sénégal) ; transcrits pour Kayjang d'après les PDF publiés par officedubac.sn.*

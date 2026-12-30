@@ -145,7 +145,7 @@ export class GeminiProvider implements AiProvider {
             input: this.buildInput(request),
             system_instruction: request.systemInstruction,
             stream: true,
-            // Mode sans état : l'historique vient de Jàng, rien n'est conservé
+            // Mode sans état : l'historique vient de Kayjang, rien n'est conservé
             // côté Google au-delà de la requête.
             store: false,
             generation_config: {

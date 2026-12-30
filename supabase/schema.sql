@@ -1,5 +1,5 @@
 -- ===========================================================================
--- Jàng — schéma Supabase
+-- Kayjang — schéma Supabase
 --
 -- Les contenus restent lus dans `src/content/` (Markdown + frontmatter).
 -- La base porte les comptes, abonnements, paiements, quota IA et données

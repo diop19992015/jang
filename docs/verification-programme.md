@@ -1,6 +1,6 @@
 # Vérification de la couverture du programme officiel
 
-Vérification faite le 10 décembre 2026. On a comparé les 770 chapitres de Jàng (3ème 137, Seconde 165, Première 219, Terminale 249) avec les programmes officiels publiés par l'Office du Bac. Chaque chapitre a un cours, une fiche de résumé, un quiz et des exercices : aucune coquille vide.
+Vérification faite le 10 décembre 2026. On a comparé les 770 chapitres de Kayjang (3ème 137, Seconde 165, Première 219, Terminale 249) avec les programmes officiels publiés par l'Office du Bac. Chaque chapitre a un cours, une fiche de résumé, un quiz et des exercices : aucune coquille vide.
 
 ## Sources
 
@@ -39,7 +39,7 @@ Attention : sur le site, les fichiers SVT et anglais sont inversés. Le fichier 
   - Des exemples de vers étaient faux (un alexandrin présenté comme un hendécasyllabe ou un octosyllabe).
   - Mise en gras cassée (`**` affichés) dans le chapitre « Les modaux » de Terminale.
 
-- **Badge « Session »** : les 712 exercices « type BAC/BFEM » rédigés par Jàng n'affichent plus de badge « Session 2023 ». Ce badge est réservé aux vrais sujets de la section Annales. Dans 86 énoncés hors Annales, la mention « Sujet d'examen — BAC, session 20xx » est devenue « Sujet type BAC ».
+- **Badge « Session »** : les 712 exercices « type BAC/BFEM » rédigés par Kayjang n'affichent plus de badge « Session 2023 ». Ce badge est réservé aux vrais sujets de la section Annales. Dans 86 énoncés hors Annales, la mention « Sujet d'examen — BAC, session 20xx » est devenue « Sujet type BAC ».
 
 ## Relecture d'exactitude, de la 3e à la Terminale (10 décembre 2026)
 
@@ -62,12 +62,12 @@ Relecture outillée de tous les chapitres (780 chapitres, 1 570 exercices, 3 144
 
 1. ✅ **Français Terminale : le surréalisme.** Il faut l'ajouter au cours `terminale/francais/la-poesie` (ou en faire un chapitre) : origines (Dada, *Manifeste* de Breton, 1924), écriture automatique, image surréaliste, poètes au programme, lien avec la Négritude (Césaire, Senghor). Le quiz pose déjà des questions sur ce mouvement alors que le cours ne le traite pas.
 2. ✅ **SVT Terminale L : gamétogenèse.** Ajouter `L` aux séries de `terminale/svt/gametogenese` (correction d'une ligne).
-3. ✅ **Anglais Terminale : thèmes officiels absents.** Il manque « Trade, Professions and Occupations » (S et L), « Economy » (S et L) et « Free Time and Entertainment » (L). Jàng n'a que 6 des 9 thèmes. Ces thèmes servent de base aux textes et aux sujets d'expression écrite.
+3. ✅ **Anglais Terminale : thèmes officiels absents.** Il manque « Trade, Professions and Occupations » (S et L), « Economy » (S et L) et « Free Time and Entertainment » (L). Kayjang n'a que 6 des 9 thèmes. Ces thèmes servent de base aux textes et aux sujets d'expression écrite.
 4. ✅ **Anglais Terminale : points de grammaire absents.** Le programme demande : l'infinitif et la forme en -ING, *had better* / *would rather*, les conjonctions (coordination et subordination), les adjectifs (ordre, intensifs), la place des adverbes, les préfixes et suffixes. Certains sont abordés en Première ou en Seconde, mais n'ont pas de chapitre de révision en Terminale.
 
 ### 2. Problèmes d'affectation par série (risque de crédibilité)
 
-5. ✅ **Philosophie en Première pour toutes les séries.** Jàng montre 9 chapitres de philosophie en Première à **toutes** les séries. Or le programme officiel (note de 2006) indique que le passage de la philosophie en Première a été suspendu : la matière s'enseigne en Terminale. Il faut soit masquer ces chapitres, soit les présenter comme une « initiation facultative ». Sinon, un élève de Première S risque d'y voir une erreur.
+5. ✅ **Philosophie en Première pour toutes les séries.** Kayjang montre 9 chapitres de philosophie en Première à **toutes** les séries. Or le programme officiel (note de 2006) indique que le passage de la philosophie en Première a été suspendu : la matière s'enseigne en Terminale. Il faut soit masquer ces chapitres, soit les présenter comme une « initiation facultative ». Sinon, un élève de Première S risque d'y voir une erreur.
 6. **Économie en Seconde et Première pour toutes les séries** (15 et 25 chapitres), alors qu'en Terminale elle n'est proposée qu'en L. C'est à vérifier auprès d'un professeur : si la matière n'est pas enseignée en S au lycée, il faut la retirer de ces séries.
 7. **« Lois statistiques de la transmission des caractères » (SVT) est attribué à la série L**, alors que le programme de L2 ne le prévoit pas. Ce n'est pas grave (contenu en plus), mais c'est à signaler, ou à retirer de L.
 
@@ -76,7 +76,7 @@ Relecture outillée de tous les chapitres (780 chapitres, 1 570 exercices, 3 144
 8. Mathématiques S1 : un court chapitre ou une section « Systèmes d'équations linéaires » (méthode du pivot de Gauss).
 9. Géographie Terminale : un chapitre court « Amérique latine : milieux naturels et populations », avant le Brésil.
 10. Mathématiques L : fusionner ou différencier « Dérivation » et « Dérivabilité » pour éviter l'impression de doublon.
-11. Anglais Seconde et Première : Jàng ne couvre que la grammaire et les fonctions, sans les thèmes de vocabulaire (City and Village Life, Delinquency, Trade and Professions…).
+11. Anglais Seconde et Première : Kayjang ne couvre que la grammaire et les fonctions, sans les thèmes de vocabulaire (City and Village Life, Delinquency, Trade and Professions…).
 
 ## Limites de cette vérification
 

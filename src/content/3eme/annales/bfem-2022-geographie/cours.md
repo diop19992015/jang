@@ -96,4 +96,4 @@ La Chine (30 %), les États-Unis (13 %) et l'Union européenne (8 %) émettent �
 
 ---
 
-*Source : sujet officiel (Direction des Examens et Concours, Sénégal) ; corrigé rédigé et vérifié pour Jàng.*
+*Source : sujet officiel (Direction des Examens et Concours, Sénégal) ; corrigé rédigé et vérifié pour Kayjang.*

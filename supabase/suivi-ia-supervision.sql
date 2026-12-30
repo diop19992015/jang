@@ -1,4 +1,4 @@
--- Jàng : suivi de l'IA et supervision (extrait de supabase/schema.sql, lignes 669 à la fin).
+-- Kayjang : suivi de l'IA et supervision (extrait de supabase/schema.sql, lignes 669 à la fin).
 -- À coller tel quel dans Supabase → SQL Editor → Run. Sans risque à relancer.
 
 -- Suivi de l'IA et des élèves connectés (page /admin/suivi)

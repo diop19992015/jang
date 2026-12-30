@@ -1,6 +1,6 @@
 ---
 titre: BAC 2026 — Mathématiques (série L)
-accroche: Épreuve du 1er groupe, séries L — QCM justifié, vidéo de prévention à modéliser en suite géométrique, puis problème complet sur f(x) = x² − 1 − 2 ln x ; corrigé rédigé par Jàng.
+accroche: Épreuve du 1er groupe, séries L — QCM justifié, vidéo de prévention à modéliser en suite géométrique, puis problème complet sur f(x) = x² − 1 − 2 ln x ; corrigé rédigé par Kayjang.
 ordre: 28
 duree: 240
 demo: false

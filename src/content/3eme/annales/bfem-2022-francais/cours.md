@@ -84,4 +84,4 @@ D'après Mame Younouss Dieng, *L'ombre en feu*, 1997, pages 91-92.
 
 ---
 
-*Source : sujet officiel de la session 2022 (Direction des Examens et Concours, Sénégal) ; corrigé rédigé et vérifié pour Jàng.*
+*Source : sujet officiel de la session 2022 (Direction des Examens et Concours, Sénégal) ; corrigé rédigé et vérifié pour Kayjang.*

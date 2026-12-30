@@ -204,7 +204,7 @@ export function SettingsView() {
 
   const installer = async () => {
     if (peutInstaller) {
-      if (await lancerInstall()) toast("Jàng est installée sur ton écran d'accueil.", "success");
+      if (await lancerInstall()) toast("Kayjang est installée sur ton écran d'accueil.", "success");
     } else {
       // iPhone, ou navigateur qui n'a pas (encore) proposé l'installation :
       // on montre la marche à suivre plutôt qu'un bouton inerte.
@@ -238,7 +238,7 @@ export function SettingsView() {
           <div className="space-y-3">
             {installee ? (
               <p className="rounded-xl border border-line bg-[var(--surface)] px-3 py-2.5 text-[0.72rem] leading-relaxed text-ink-muted">
-                Jàng est déjà installée sur cet appareil.
+                Kayjang est déjà installée sur cet appareil.
               </p>
             ) : (
               <>

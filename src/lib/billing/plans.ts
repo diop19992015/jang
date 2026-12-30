@@ -1,7 +1,7 @@
 import type { Env } from "@/lib/env";
 
 /**
- * Offres et droits d'accès de Jàng.
+ * Offres et droits d'accès de Kayjang.
  *
  * Trois niveaux :
  * - `essai`   : sans compte (identifiant d'appareil) ;

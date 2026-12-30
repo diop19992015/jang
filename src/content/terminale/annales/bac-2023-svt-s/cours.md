@@ -69,14 +69,14 @@ Par crainte d'avoir des enfants atteints d'une maladie héréditaire, une femme 
 
 ---
 
-> **Corrigé Jàng** — l'Office du Bac n'a pas publié de corrigé officiel pour cette session.
-> Ce corrigé a été rédigé par l'équipe Jàng à partir du sujet ; il est sérieux mais non officiel.
+> **Corrigé Kayjang** — l'Office du Bac n'a pas publié de corrigé officiel pour cette session.
+> Ce corrigé a été rédigé par l'équipe Kayjang à partir du sujet ; il est sérieux mais non officiel.
 
 ---
 
-## Épreuve S1 — corrigé (rédigé par Jàng)
+## Épreuve S1 — corrigé (rédigé par Kayjang)
 
-*Barèmes indicatifs Jàng : l'Office du Bac n'a pas publié de barème détaillé pour cette session. Les réponses, elles, sont complètes et rédigées dans l'attitude attendue du candidat.*
+*Barèmes indicatifs Kayjang : l'Office du Bac n'a pas publié de barème détaillé pour cette session. Les réponses, elles, sont complètes et rédigées dans l'attitude attendue du candidat.*
 
 ### I — Maîtrise des connaissances (04 points)
 
@@ -271,14 +271,14 @@ Les capsules surrénales sont des glandes situées sur chaque rein et sont riche
 
 ---
 
-> **Corrigé Jàng** — l'Office du Bac n'a pas publié de corrigé officiel pour cette session.
-> Ce corrigé a été rédigé par l'équipe Jàng à partir du sujet ; il est sérieux mais non officiel.
+> **Corrigé Kayjang** — l'Office du Bac n'a pas publié de corrigé officiel pour cette session.
+> Ce corrigé a été rédigé par l'équipe Kayjang à partir du sujet ; il est sérieux mais non officiel.
 
 ---
 
-## Épreuve S2 — corrigé (rédigé par Jàng)
+## Épreuve S2 — corrigé (rédigé par Kayjang)
 
-*Barèmes indicatifs Jàng : l'Office du Bac n'a pas publié de barème détaillé pour cette session.*
+*Barèmes indicatifs Kayjang : l'Office du Bac n'a pas publié de barème détaillé pour cette session.*
 
 ### I — Maîtrise des connaissances (05 points)
 
@@ -414,4 +414,4 @@ Schéma en boucle : baisse du Na⁺ plasmatique → (rein / cellules juxtaglomé
 
 ---
 
-*Source : sujets officiels de la session 2023, 1er groupe (Office du Bac, Sénégal) — épreuve S1 (séries S1, S1A) et épreuve S2 (séries S2, S2A, S4, S5) ; transcrits pour Jàng d'après les PDF publiés par officedubac.sn. Aucun corrigé officiel n'a été publié pour cette session : les corrigés de ce chapitre ont été rédigés par l'équipe Jàng.*
+*Source : sujets officiels de la session 2023, 1er groupe (Office du Bac, Sénégal) — épreuve S1 (séries S1, S1A) et épreuve S2 (séries S2, S2A, S4, S5) ; transcrits pour Kayjang d'après les PDF publiés par officedubac.sn. Aucun corrigé officiel n'a été publié pour cette session : les corrigés de ce chapitre ont été rédigés par l'équipe Kayjang.*

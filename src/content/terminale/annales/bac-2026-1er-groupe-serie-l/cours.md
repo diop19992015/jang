@@ -160,4 +160,4 @@ Depuis l'Antiquité, la littérature se répartit en genres, chacun doté de cod
 
 ---
 
-*Source : sujet officiel de la session 2026, 1er groupe (Office du Bac, Sénégal) ; plans repris du corrigé officiel, résumé-modèle et introductions rédigés pour Jàng.*
+*Source : sujet officiel de la session 2026, 1er groupe (Office du Bac, Sénégal) ; plans repris du corrigé officiel, résumé-modèle et introductions rédigés pour Kayjang.*

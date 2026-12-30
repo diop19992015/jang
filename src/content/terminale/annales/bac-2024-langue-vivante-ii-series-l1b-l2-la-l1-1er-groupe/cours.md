@@ -185,4 +185,4 @@ This is a funny story about a woman who was fixing her eyelashes in a beauty par
 
 ---
 
-*Source : sujet officiel du baccalauréat sénégalais 2024, 1er groupe, séries L1b, L2, LA, L'1 (Office du Bac) ; corrigé officiel (answer key) reproduit d'après Sama Cours ; modèles de production écrite rédigés pour Jàng.*
+*Source : sujet officiel du baccalauréat sénégalais 2024, 1er groupe, séries L1b, L2, LA, L'1 (Office du Bac) ; corrigé officiel (answer key) reproduit d'après Sama Cours ; modèles de production écrite rédigés pour Kayjang.*

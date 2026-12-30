@@ -37,7 +37,7 @@ Jacques-Bénigne Bossuet, *De l'éminente dignité des pauvres*, 1659.
 
 ## Corrigé du BAC 2025
 
-*Corrigé proposé, rédigé pour Jàng d'après le sujet officiel. Total : 20 points.*
+*Corrigé proposé, rédigé pour Kayjang d'après le sujet officiel. Total : 20 points.*
 
 **1. Type de texte.** Texte **argumentatif à visée persuasive** (un sermon), aux tournures injonctives.
 **Indices** : une thèse (les riches doivent partager le fardeau des pauvres), des arguments reliés par des connecteurs (« mais », « car », « au lieu que »), des impératifs (« portez », « soulagez », « aidez-le », « communiquez »), des apostrophes (« Riches », « mes frères ») et des questions rhétoriques (« Pourquoi verrons-nous… ? »).
@@ -78,4 +78,4 @@ b) Dans le texte, « fortuné » signifie « riche ». Autre sens, « heureux, f
 
 ---
 
-*Source : sujet officiel de la session 2025, 2e groupe (Office du Bac, Sénégal) ; corrigé rédigé et vérifié pour Jàng.*
+*Source : sujet officiel de la session 2025, 2e groupe (Office du Bac, Sénégal) ; corrigé rédigé et vérifié pour Kayjang.*

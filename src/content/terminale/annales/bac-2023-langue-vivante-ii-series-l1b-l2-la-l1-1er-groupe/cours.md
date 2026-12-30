@@ -163,4 +163,4 @@ Mrs Mary Ngom, a women's rights activist, is giving her opinion about the proble
 
 ---
 
-*Source : sujet officiel du baccalauréat sénégalais 2023, 1er groupe, séries L1b, L2, LA, L'1 (Office du Bac) ; corrigé officiel (answer key) reproduit d'après Sama Cours ; modèles de production écrite rédigés pour Jàng.*
+*Source : sujet officiel du baccalauréat sénégalais 2023, 1er groupe, séries L1b, L2, LA, L'1 (Office du Bac) ; corrigé officiel (answer key) reproduit d'après Sama Cours ; modèles de production écrite rédigés pour Kayjang.*

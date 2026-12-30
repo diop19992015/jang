@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Génération du programme officiel sous forme de chapitres Jàng.
+ * Génération du programme officiel sous forme de chapitres Kayjang.
  *
  * Usage : node scripts/generate-programme.mjs [--dry-run]
  *

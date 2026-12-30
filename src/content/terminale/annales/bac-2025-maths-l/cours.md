@@ -77,12 +77,12 @@ $$
 
 ---
 
-> **Corrigé Jàng** — l'Office du Bac n'a pas publié de corrigé officiel pour cette session.
-> Ce corrigé a été rédigé par l'équipe Jàng à partir du sujet ; il est sérieux mais non officiel.
+> **Corrigé Kayjang** — l'Office du Bac n'a pas publié de corrigé officiel pour cette session.
+> Ce corrigé a été rédigé par l'équipe Kayjang à partir du sujet ; il est sérieux mais non officiel.
 
 ---
 
-## Corrigé du BAC 2025 (rédigé par Jàng)
+## Corrigé du BAC 2025 (rédigé par Kayjang)
 
 ### Exercice 1 — QCM justifié (5 points)
 
@@ -347,4 +347,4 @@ $$
 
 ---
 
-*Source : sujet officiel de la session 2025, 1er groupe (Office du Bac, Sénégal) ; corrigé rédigé par l'équipe Jàng — aucun corrigé officiel n'a été publié pour cette session.*
+*Source : sujet officiel de la session 2025, 1er groupe (Office du Bac, Sénégal) ; corrigé rédigé par l'équipe Kayjang — aucun corrigé officiel n'a été publié pour cette session.*

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Vérification des contenus Markdown de Jàng.
+ * Vérification des contenus Markdown de Kayjang.
  *
  * Usage : node scripts/check-content.mjs
  *
@@ -398,7 +398,7 @@ for (const niveau of fs.readdirSync(ROOT).sort()) {
 
 // --- Rapport ----------------------------------------------------------------
 
-console.log(`\nJàng — vérification des contenus`);
+console.log(`\nKayjang — vérification des contenus`);
 console.log(`  chapitres : ${chapitres}`);
 console.log(`  en préparation : ${preparations}`);
 console.log(`  exercices : ${exercices}`);

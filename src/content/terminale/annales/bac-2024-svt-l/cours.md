@@ -154,4 +154,4 @@ La probabilité pour que l'enfant du couple IV2-IV3 soit sain est de **50 % (1/2
 
 ---
 
-*Source : sujet officiel et corrigé officiel de la session 2024, 1er groupe, série L2 (Office du Bac, Sénégal) ; transcrits pour Jàng d'après les PDF publiés par officedubac.sn.*
+*Source : sujet officiel et corrigé officiel de la session 2024, 1er groupe, série L2 (Office du Bac, Sénégal) ; transcrits pour Kayjang d'après les PDF publiés par officedubac.sn.*

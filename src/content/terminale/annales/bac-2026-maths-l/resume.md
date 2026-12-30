@@ -1,7 +1,7 @@
 # Révision express — BAC 2026 Mathématiques (série L)
 
 > 3 h, coef. 2 · QCM justifié, une modélisation, un problème complet sur $f(x) = x^2 - 1 - 2\ln x$.
-> Corrigé rédigé par Jàng (aucun corrigé officiel publié pour cette session).
+> Corrigé rédigé par Kayjang (aucun corrigé officiel publié pour cette session).
 
 ## L'essentiel en 6 points
 

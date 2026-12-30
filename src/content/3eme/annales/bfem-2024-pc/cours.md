@@ -216,4 +216,4 @@ Le camion devrait rouler à environ **11,8 km/h**.
 
 ---
 
-*Source : sujet officiel de la session 2024 (Direction des Examens et Concours, Sénégal) ; corrigé rédigé et vérifié pour Jàng.*
+*Source : sujet officiel de la session 2024 (Direction des Examens et Concours, Sénégal) ; corrigé rédigé et vérifié pour Kayjang.*

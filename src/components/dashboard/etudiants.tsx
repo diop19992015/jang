@@ -5,7 +5,7 @@ import type { SVGProps } from "react";
  *
  * Trois saynètes à l'encre, dans l'esprit des carnets de notes : traits
  * épais, aplats francs, garçons et filles mélangés. Les vêtements reprennent
- * la palette Jàng (violet, jaune, corail, menthe) pour s'harmonier avec les
+ * la palette Kayjang (violet, jaune, corail, menthe) pour s'harmonier avec les
  * fiches colorées et le reste de l'application. Les couleurs sont fixes
  * (indépendantes du thème) pour rester lisibles sur les fiches colorées.
  * Purement décoratives : `aria-hidden` et non focusables.
@@ -17,7 +17,7 @@ const PEAU = "#b97a56";
 const PEAU_FONCEE = "#8a5534";
 const PEAU_FONCEE_OMBRE = "#a86c48";
 const CHEVEU = "#211a16";
-/* Palette Jàng — même famille que les variables --ia-* de globals.css. */
+/* Palette Kayjang — même famille que les variables --ia-* de globals.css. */
 const VIOLET = "#7c6cf0";
 const VIOLET_OMBRE = "#6657d6";
 const VIOLET_PANTALON = "#5b4bd6";

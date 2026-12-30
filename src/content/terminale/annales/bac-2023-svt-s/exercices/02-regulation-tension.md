@@ -29,7 +29,7 @@ La stimulation du système nerveux sympathique provoque la libération de noradr
 - Les **barorécepteurs** (capteurs de la paroi des artères) sont stimulés quand la pression augmente ; leur afférence inhibe le centre cardiovasculaire et freine l'activité sympathique.
 - Lorsque la pression artérielle **baisse**, les cellules juxtaglomérulaires du rein libèrent de la **rénine**, qui déclenche la production d'**angiotensine II** : vasoconstriction et stimulation de la sécrétion d'**aldostérone** (réabsorption de Na⁺ et d'eau → volume sanguin augmenté).
 
-**Barème indicatif Jàng** : document 1 (2 points) ; document 2 (2 points) ; synthèse mécanismes (2 points) ; schéma de rétroaction (1 point).
+**Barème indicatif Kayjang** : document 1 (2 points) ; document 2 (2 points) ; synthèse mécanismes (2 points) ; schéma de rétroaction (1 point).
 
 1. Analyse le document 1 : quels effets de l'adrénaline et de la noradrénaline sur le cœur et les vaisseaux expliquent la montée de tension ? — **(2 points)**
 2. Analyse le document 2 : quelles sont les deux voies de correction d'une pression trop basse, et quelle est leur temporalité ? — **(2 points)**

@@ -6,7 +6,7 @@ import { isProduction, optionalEnv, supabaseConfig, type Env } from "@/lib/env";
  * Connexion avec Google ou Apple (« Se connecter avec Apple », le compte
  * iCloud de l'élève), via Supabase Auth.
  *
- * Les comptes de Jàng sont des utilisateurs Supabase : passer par Supabase
+ * Les comptes de Kayjang sont des utilisateurs Supabase : passer par Supabase
  * garde le même identifiant, et un élève déjà inscrit par e-mail retrouve son
  * compte s'il se connecte ensuite avec Google sous la même adresse (liaison
  * automatique des identités par Supabase).

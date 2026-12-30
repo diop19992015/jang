@@ -169,4 +169,4 @@ En 1943, au cœur d'une guerre qui révèle jusqu'où peut aller la bêtise huma
 
 ---
 
-*Source : sujet officiel de la session 2023, 1er groupe (Office du Bac, Sénégal) ; plans et idées issus des grilles-corrigés officielles, résumé-modèle et introductions rédigés pour Jàng.*
+*Source : sujet officiel de la session 2023, 1er groupe (Office du Bac, Sénégal) ; plans et idées issus des grilles-corrigés officielles, résumé-modèle et introductions rédigés pour Kayjang.*

@@ -685,4 +685,4 @@ $$
 
 ---
 
-*Source : sujet officiel et corrigé officiel de la session 2025, 1er groupe, séries S2, S2A, S4, S5 (Office du Bac, Sénégal) ; transcrits pour Jàng d'après les PDF publiés par officedubac.sn.*
+*Source : sujet officiel et corrigé officiel de la session 2025, 1er groupe, séries S2, S2A, S4, S5 (Office du Bac, Sénégal) ; transcrits pour Kayjang d'après les PDF publiés par officedubac.sn.*

@@ -1,6 +1,6 @@
 ---
 titre: BAC 2025 — Mathématiques (série L)
-accroche: Épreuve du 1er groupe, séries L — QCM justifié, situation de production de savons à modéliser, puis problème complet sur f(x) = x eˣ − 1 ; corrigé rédigé par Jàng.
+accroche: Épreuve du 1er groupe, séries L — QCM justifié, situation de production de savons à modéliser, puis problème complet sur f(x) = x eˣ − 1 ; corrigé rédigé par Kayjang.
 ordre: 27
 duree: 240
 demo: false
