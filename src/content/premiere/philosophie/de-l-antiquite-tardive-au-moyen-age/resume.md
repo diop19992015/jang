@@ -53,7 +53,7 @@ moteur immobile · cause première · être nécessaire · degrés du bien · in
 ## Méthode express
 
 1. **Définir** les mots-clés : *ataraxie, epochè, vertu, foi, raison, contingence*.
-2. **Situer** : hellénisme (IIIᵉ-IIIᵉ av. J.-C.) → Antiquité tardive (Augustin) → islam classique (Avicenne, Averroès) → XIIIᵉ siècle (Thomas) → Ockham.
+2. **Situer** : hellénisme (IVᵉ-IIIᵉ av. J.-C.) → Antiquité tardive (Augustin) → islam classique (Avicenne, Averroès) → XIIIᵉ siècle (Thomas) → Ockham.
 3. **Exposer la thèse** avec un exemple (Épicure : les désirs ; Augustin : « crois pour comprendre »).
 4. **Opposer** : plaisir vs vertu (bonheur) ; foi vs raison (médiéval).
 5. **Nuancer** : distinguer les domaines, montrer la complémentarité.

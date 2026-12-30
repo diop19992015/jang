@@ -7,7 +7,7 @@
 | John Mbiti | 1931-2019, Kenya | *African Religions and Philosophy* (1969) | l’être est communauté | « Je suis parce que nous sommes. » |
 | Kwame Nkrumah | 1909-1972, Ghana | *Consciencism* (1964) | unifier héritage africain, islam, christianisme | *L’Afrique doit s’unir* (titre de son livre de 1963) |
 | Frantz Fanon | 1925-1961, Martinique/Algérie | *Les Damnés de la terre* (1961) | décoloniser l’esprit et le corps | « Le monde n’est pas divisible. » |
-| Paulin Hountondji | 1940-2024, Bénin | *Tradition oral et philosophie africaine* | la philosophie africaine doit être savante et écrite | critique de l’ethnophilosophie |
+| Paulin Hountondji | 1942-2024, Bénin | *Sur la « philosophie africaine »* (1977) | la philosophie africaine doit être savante et écrite | critique de l’ethnophilosophie |
 | Aimé Césaire | 1913-2008, Martinique | *Discours sur le colonialisme* (1950) | la mission civilisatrice masque la barbarie | « On me parle de civilisation, je parle d’ouvrierisation et d’humanisation. » |
 
 :::formule Les deux pôles à opposer

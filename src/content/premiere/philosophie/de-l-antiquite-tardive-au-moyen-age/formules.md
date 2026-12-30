@@ -3,9 +3,9 @@
 :::formule Chronologie et auteurs clés
 | Époque | Auteur(s) | Lieu | Apport principal |
 | --- | --- | --- | --- |
-| IIIᵉ-IIIᵉ av. J.-C. | **Épicure** | Athènes | l’*ataraxie*, plaisir mesuré |
-| IIIᵉ-IIIᵉ av. J.-C. | **Zénon de Citium** | Citium | le stoïcisme, « ce qui dépend de nous » |
-| IIIᵉ-IIIᵉ av. J.-C. | **Pyrrhon** | Élée | la suspension du jugement (*epochè*) |
+| IVᵉ-IIIᵉ av. J.-C. | **Épicure** | Athènes | l’*ataraxie*, plaisir mesuré |
+| IVᵉ-IIIᵉ av. J.-C. | **Zénon de Citium** | Citium | le stoïcisme, « ce qui dépend de nous » |
+| IVᵉ-IIIᵉ av. J.-C. | **Pyrrhon** | Élis | la suspension du jugement (*epochè*) |
 | Iᵉʳ-IIᵉ s. ap. J.-C. | **Épictète** (ancien esclave), **Sénèque** | Rome | liberté intérieure, maîtrise du jugement |
 | IIᵉ s. ap. J.-C. | **Sextus Empiricus** | Alexandrie | méthode sceptique, diallèle |
 | 354-430 | **Augustin d’Hippone** | Afrique (Hippone) | foi qui cherche à comprendre, le mal |
