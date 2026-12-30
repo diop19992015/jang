@@ -7,7 +7,7 @@ import { getAdminSession } from "@/lib/admin/auth";
 import { fr } from "@/lib/i18n/fr";
 
 export const metadata: Metadata = {
-  title: "Espace auteur",
+  title: "Espace administrateur",
   robots: { index: false, follow: false },
 };
 

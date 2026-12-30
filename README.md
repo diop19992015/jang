@@ -22,7 +22,7 @@ pour l'analyse de la valeur, l'économie de l'IA et les risques, et
 1. [Démarrage rapide](#démarrage-rapide)
 2. [Variables d'environnement](#variables-denvironnement)
 3. [Passage en SaaS : comptes, offres, quota, paiement](#passage-en-saas--comptes-offres-quota-paiement)
-4. [Espace auteur](#espace-auteur)
+4. [Espace administrateur](#espace-administrateur)
 5. [Structure du projet](#structure-du-projet)
 6. [Écrire un chapitre](#écrire-un-chapitre)
 7. [Format des fichiers](#format-des-fichiers)
@@ -73,7 +73,7 @@ démarrer** (`src/instrumentation.ts` → `src/lib/env.ts`) si :
 - `ADMIN_SECRET`, `AI_SESSION_SECRET` ou `ACCOUNT_SESSION_SECRET` manque, fait
   moins de 32 caractères, ou si deux d'entre eux sont identiques ;
 - `ADMIN_EMAIL` / `ADMIN_PASSWORD` (12 caractères minimum) manquent — sauf si
-  l'espace auteur est fermé avec `ADMIN_DISABLED=1` ;
+  l'espace administrateur est fermé avec `ADMIN_DISABLED=1` ;
 - `AI_PROVIDER=gemini` sans `GEMINI_API_KEY` ;
 - Gemini ou un paiement est activé sans Supabase (`SUPABASE_URL`,
   `SUPABASE_ANON_KEY`, `SUPABASE_SERVICE_ROLE_KEY`) ;
@@ -87,7 +87,7 @@ valeurs de repli ne servent qu'en développement.
 | --- | --- |
 | `APP_URL` | URL publique https (retours de paiement et de connexion Google / Apple) |
 | `ADMIN_SECRET`, `AI_SESSION_SECRET`, `ACCOUNT_SESSION_SECRET` | Secrets HMAC des cookies auteur, appareil et compte |
-| `ADMIN_EMAIL`, `ADMIN_PASSWORD`, `ADMIN_DISABLED` | Espace auteur |
+| `ADMIN_EMAIL`, `ADMIN_PASSWORD`, `ADMIN_DISABLED` | Espace administrateur |
 | `CONTENT_EDITING` | `disk` / `off` ; par défaut, écriture autorisée en développement seulement |
 | `AI_PROVIDER`, `GEMINI_API_KEY`, `GEMINI_MODEL`, `GEMINI_MODEL_LITE` | Assistant IA |
 | `AI_ESSAI_*`, `AI_GRATUIT_*`, `AI_COUT_PHOTO` | Quotas IA de l'essai et du compte gratuit (jour, mois) ; Premium est illimité |
@@ -213,7 +213,7 @@ corrigés (7,3 Mo → 1,1 Mo de JSON, −85 %). Les exercices se chargent à la 
 
 ---
 
-## Espace auteur
+## Espace administrateur
 
 | URL | Rôle |
 | --- | --- |
@@ -254,7 +254,7 @@ src/
 │  │  ├─ reglages/
 │  │  ├─ matiere/[niveau]/[matiere]/
 │  │  └─ chapitre/[niveau]/[matiere]/[slug]/
-│  ├─ admin/                 # Espace auteur (hors shell élève)
+│  ├─ admin/                 # Espace administrateur (hors shell élève)
 │  ├─ api/ai/                # chat (flux), session anonyme, feedback
 │  ├─ resumes/…/[slug]/      # Fiche imprimable (pleine page)
 │  ├─ commencer/             # Premier lancement

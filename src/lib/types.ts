@@ -292,7 +292,7 @@ export interface ChapterMeta {
    * l'interface annonce que le contenu arrive.
    */
   enPreparation: boolean;
-  /** Un brouillon reste visible dans l'espace auteur, pas côté élève. */
+  /** Un brouillon reste visible dans l'espace administrateur, pas côté élève. */
   statut: "brouillon" | "publie";
 }
 

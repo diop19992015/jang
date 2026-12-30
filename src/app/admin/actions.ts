@@ -5,6 +5,7 @@ import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 
 import { closeAdminSession, openAdminSession, requireAdmin } from "@/lib/admin/auth";
+import { verifierCreation } from "@/lib/admin/organisation";
 import { verifyCredentials } from "@/lib/admin/token";
 import { loginAttempts } from "@/lib/admin/attempts";
 import { clientIp } from "@/lib/server/ip";
@@ -205,6 +206,8 @@ export async function createChapitreAction(
       .filter(Boolean);
 
     if (!titre) return { ok: false, message: "Le titre est obligatoire." };
+    const incoherence = verifierCreation({ niveau, matiere, series: niveau === "3eme" ? [] : series });
+    if (incoherence) return { ok: false, message: incoherence };
 
     createChapitre(
       { niveau, matiere, slug },

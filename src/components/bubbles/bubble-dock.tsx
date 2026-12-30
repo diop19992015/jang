@@ -169,7 +169,7 @@ function Bubble({ id, label, badge, open, onClick, icon }: BubbleProps) {
 /**
  * Bulles de l'assistant et du bloc-notes. Montées uniquement dans l'espace
  * des cours (`src/app/(app)/layout.tsx`) : ni sur l'accueil, ni pendant la
- * création du compte, ni sur la page Apparence ou l'espace auteur.
+ * création du compte, ni sur la page Apparence ou l'espace administrateur.
  */
 export function BubbleDock() {
   const { aiOpen, notesOpen, setAiOpen, setNotesOpen } = useUi();

@@ -3,10 +3,14 @@ import { createHash, createHmac, timingSafeEqual } from "node:crypto";
 import { adminCredentialsFromEnv, requireSecret } from "@/lib/env";
 
 /**
- * Jeton de session de l'espace auteur.
+ * Jeton de session de l'espace administrateur.
  *
  * Format : `base64url(email|expiration).signature`
- * La signature HMAC-SHA256 empêche toute falsification. Ce module est
+ * La signature HMAC-SHA256 empêche toute falsification. Elle couvre aussi
+ * une empreinte des identifiants en vigueur (ADMIN_EMAIL / ADMIN_PASSWORD) :
+ * changer le mot de passe déconnecte aussitôt toutes les sessions ouvertes,
+ * et une session ouverte avec d'autres identifiants n'est jamais acceptée.
+ * Ce module est
  * volontairement pur (aucun import `next/headers`) pour pouvoir être
  * utilisé dans `src/proxy.ts` (runtime Node.js).
  */
@@ -22,8 +26,18 @@ function secret(): string {
   });
 }
 
-function sign(payload: string): string {
-  return createHmac("sha256", secret()).update(payload).digest("hex");
+/** Empreinte des identifiants en vigueur, ou `null` si l'espace est fermé. */
+function empreinteIdentifiants(): { email: string; empreinte: string } | null {
+  const identifiants = adminCredentialsFromEnv();
+  if (!identifiants) return null;
+  const empreinte = createHash("sha256")
+    .update(`${identifiants.email}\n${identifiants.password}`, "utf8")
+    .digest("hex");
+  return { email: identifiants.email, empreinte };
+}
+
+function sign(payload: string, empreinte: string): string {
+  return createHmac("sha256", secret()).update(`${payload}|${empreinte}`).digest("hex");
 }
 
 function sameSignature(a: string, b: string): boolean {
@@ -38,10 +52,12 @@ function sameSignature(a: string, b: string): boolean {
 }
 
 export function createAdminToken(email: string, now = Date.now()): string {
+  const identifiants = empreinteIdentifiants();
+  if (!identifiants) throw new Error("Espace administrateur non configuré.");
   const expires = now + ADMIN_MAX_AGE * 1000;
   const payload = `${email}|${expires}`;
   const encoded = Buffer.from(payload, "utf8").toString("base64url");
-  return `${encoded}.${sign(payload)}`;
+  return `${encoded}.${sign(payload, identifiants.empreinte)}`;
 }
 
 export interface AdminSession {
@@ -52,6 +68,8 @@ export interface AdminSession {
 /** Vérifie un jeton brut ; renvoie la session ou `null`. */
 export function verifyAdminToken(token: string | undefined | null): AdminSession | null {
   if (!token) return null;
+  const identifiants = empreinteIdentifiants();
+  if (!identifiants) return null;
   const dot = token.lastIndexOf(".");
   if (dot <= 0) return null;
 
@@ -65,7 +83,7 @@ export function verifyAdminToken(token: string | undefined | null): AdminSession
     return null;
   }
 
-  if (!sameSignature(sign(payload), signature)) return null;
+  if (!sameSignature(sign(payload, identifiants.empreinte), signature)) return null;
 
   const separator = payload.lastIndexOf("|");
   if (separator <= 0) return null;
@@ -73,6 +91,7 @@ export function verifyAdminToken(token: string | undefined | null): AdminSession
   const email = payload.slice(0, separator);
   const expires = Number(payload.slice(separator + 1));
   if (!email || !Number.isFinite(expires)) return null;
+  if (email !== identifiants.email) return null;
   if (expires < Date.now()) return null;
 
   return { email, expires };
@@ -93,7 +112,7 @@ export function verifyCredentials(email: string, password: string): boolean {
   return sameEmail && samePassword;
 }
 
-/** L'espace auteur est-il configuré (identifiants présents) ? */
+/** L'espace administrateur est-il configuré (identifiants présents) ? */
 export function adminLoginEnabled(): boolean {
   return adminCredentialsFromEnv() !== null;
 }

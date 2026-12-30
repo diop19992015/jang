@@ -88,7 +88,7 @@ export interface AdminCredentials {
 }
 
 /**
- * Identifiants de l'espace auteur. Aucun identifiant par défaut : si
+ * Identifiants de l'espace administrateur. Aucun identifiant par défaut : si
  * ADMIN_EMAIL ou ADMIN_PASSWORD manque, la connexion est fermée (null).
  */
 export function adminCredentialsFromEnv(
@@ -102,7 +102,7 @@ export function adminCredentialsFromEnv(
   return { email, password };
 }
 
-/** ADMIN_DISABLED=1 ferme l'espace auteur (recommandé sur l'hébergement public). */
+/** ADMIN_DISABLED=1 ferme l'espace administrateur (recommandé sur l'hébergement public). */
 export function adminDisabled(env: Env = process.env): boolean {
   return read("ADMIN_DISABLED", env) === "1";
 }
@@ -144,7 +144,7 @@ export function productionConfigProblems(env: Env = process.env): string[] {
   if (!adminDisabled(env) && !adminCredentialsFromEnv(env)) {
     problems.push(
       "ADMIN_EMAIL et ADMIN_PASSWORD (12 caractères minimum) sont obligatoires. " +
-        "Pour fermer l'espace auteur, définissez ADMIN_DISABLED=1.",
+        "Pour fermer l'espace administrateur, définissez ADMIN_DISABLED=1.",
     );
   }
 

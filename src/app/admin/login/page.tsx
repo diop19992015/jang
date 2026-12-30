@@ -9,7 +9,7 @@ import { fr } from "@/lib/i18n/fr";
 import { redirect } from "next/navigation";
 
 export const metadata: Metadata = {
-  title: "Connexion auteur",
+  title: "Connexion administrateur",
   robots: { index: false, follow: false },
 };
 

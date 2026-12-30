@@ -350,7 +350,7 @@ export const getChapitres = cache((): Chapitre[] =>
   allChapitres().filter((chapitre) => chapitre.statut !== "brouillon"),
 );
 
-/** Tous les chapitres, brouillons compris : réservé à l'espace auteur. */
+/** Tous les chapitres, brouillons compris : réservé à l'espace administrateur. */
 export const getTousChapitres = cache((): Chapitre[] => allChapitres());
 
 export function toMeta(chapitre: Chapitre): ChapterMeta {
