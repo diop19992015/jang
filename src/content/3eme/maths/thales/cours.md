@@ -36,9 +36,9 @@ Autrement dit, on a $(BM) \parallel (CN)$.
 ## Le théorème de Thalès
 
 :::formule Énoncé
-Si $A$, $B$, $C$ sont alignés, $A$, $M$, $N$ sont alignés, et si $(BM) \parallel (CN)$, alors :
+Si $A$, $M$, $B$ sont alignés, $A$, $N$, $C$ sont alignés, et si $(MN) \parallel (BC)$, alors :
 $$
-\frac{AM}{AC} = \frac{AN}{AB} = \frac{MN}{BC}
+\frac{AM}{AB} = \frac{AN}{AC} = \frac{MN}{BC}
 $$
 :::
 

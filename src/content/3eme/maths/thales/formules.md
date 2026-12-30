@@ -1,9 +1,9 @@
 ## Le théorème
 
 :::formule Théorème de Thalès
-Si $A$, $B$, $C$ alignés, $A$, $M$, $N$ alignés et $(BM) \parallel (CN)$ :
+Si $A$, $M$, $B$ alignés, $A$, $N$, $C$ alignés et $(MN) \parallel (BC)$ :
 $$
-\frac{AM}{AC} = \frac{AN}{AB} = \frac{MN}{BC}
+\frac{AM}{AB} = \frac{AN}{AC} = \frac{MN}{BC}
 $$
 :::
 
