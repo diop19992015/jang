@@ -171,7 +171,7 @@ export function ChapterView({
     toast(fr.chapitre.nouvelleNote, "success");
   };
 
-  // Mode invité, hors chapitres d'essai : rien du chapitre n'a été envoyé.
+  // Visiteur non connecté : rien du chapitre n'a été envoyé.
   if (chapitre.chapitreVerrouille) {
     return (
       <div className={cn("space-y-5", matiereAccent(chapitre.matiere))}>
@@ -189,7 +189,7 @@ export function ChapterView({
             {chapitre.titre}
           </h1>
         </header>
-        <PremiumLock titre={fr.premium.invite} texte={fr.premium.inviteTexte} cta={fr.premium.inviteCta} />
+        <PremiumLock titre={fr.premium.compte} texte={fr.premium.compteTexte} cta={fr.premium.compteCta} />
       </div>
     );
   }
@@ -434,27 +434,7 @@ export function ChapterView({
           {/* COURS */}
           {tab === "cours" && (
             <section role="tabpanel" id="panneau-cours" aria-labelledby="onglet-cours">
-              {chapitre.coursVerrouille ? (
-                <div className="space-y-4">
-                  {chapitre.objectifs.length > 0 && (
-                    <GlassCard className="p-4 sm:p-5">
-                      <p className="mb-2 flex items-center gap-1.5 text-[0.6rem] font-semibold uppercase tracking-[0.16em] text-ink-muted">
-                        <Target size={11} aria-hidden="true" />
-                        {fr.chapitre.objectifs}
-                      </p>
-                      <ul className="grid gap-1 sm:grid-cols-2">
-                        {chapitre.objectifs.map((objectif) => (
-                          <li key={objectif} className="flex gap-1.5 text-[0.76rem] leading-snug text-ink-soft">
-                            <Check size={11} className="mt-0.5 shrink-0 text-[var(--accent)]" aria-hidden="true" />
-                            {objectif}
-                          </li>
-                        ))}
-                      </ul>
-                    </GlassCard>
-                  )}
-                  <PremiumLock />
-                </div>
-              ) : sections.length === 0 && !chapitre.cours ? (
+              {sections.length === 0 && !chapitre.cours ? (
                 <p className="text-[0.84rem] text-ink-muted">{fr.commun.aucuneDonnee}</p>
               ) : (
                 <div className="space-y-4">

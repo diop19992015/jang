@@ -19,6 +19,7 @@ import {
   Zap,
 } from "lucide-react";
 
+import { useAccount } from "@/components/providers/account-provider";
 import { useContent } from "@/components/providers/content-provider";
 import { BoutonInstaller } from "@/components/ui/bouton-installer";
 import { useProfile } from "@/components/providers/profile-provider";
@@ -380,15 +381,20 @@ export function MobileNav() {
 
 function ProfileGate({ children }: { children: ReactNode }) {
   const { profile, ready } = useProfile();
+  const { etat } = useAccount();
   const router = useRouter();
   const pathname = usePathname();
+  // Pas de mode invité : sans connexion, seule la page Compte s'ouvre (on peut
+  // s'y connecter, et un paiement y revient). On n'attend pas la réponse du
+  // serveur pour afficher la page : les contenus, eux, sont retirés côté serveur.
+  const compteManquant = etat.compteRequis && !pathname.startsWith("/compte");
 
   useEffect(() => {
     if (!ready) return;
-    if (!profile && !pathname.startsWith("/admin")) {
+    if ((!profile || compteManquant) && !pathname.startsWith("/admin")) {
       router.replace("/commencer");
     }
-  }, [profile, ready, pathname, router]);
+  }, [profile, ready, compteManquant, pathname, router]);
 
   if (!ready) {
     return (
@@ -399,7 +405,7 @@ function ProfileGate({ children }: { children: ReactNode }) {
     );
   }
 
-  if (!profile) {
+  if (!profile || compteManquant) {
     return (
       <div className="flex min-h-[60vh] items-center justify-center">
         <Loader2 size={22} className="animate-spin text-ink-muted" aria-hidden="true" />

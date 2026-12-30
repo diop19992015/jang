@@ -83,14 +83,14 @@ export function Connexion({
 
   return (
     <GlassCard className="p-5 sm:p-6">
-      <h2 className="font-display text-[1.05rem] font-semibold text-ink">{t.creerCompte}</h2>
+      <h2 className="font-display text-[1.05rem] font-semibold text-ink">{t.creerOuConnecter}</h2>
 
       {etape === "identifiant" && (
         <ConnexionExterne actifs={fournisseurs} suite={suite} separateur={parCode} />
       )}
 
       {!parCode && fournisseurs.length === 0 && (
-        <p className="mt-3 text-[0.8rem] text-ink-muted">{t.fermes}</p>
+        <p className="mt-3 text-[0.8rem] text-ink-muted">{t.connexionIndisponible}</p>
       )}
 
       {!parCode ? null : etape === "identifiant" ? (
@@ -324,7 +324,9 @@ export function AccountView({
           </p>
         )}
         <p className="mt-2 text-[0.76rem] text-ink-muted">
-          {etat.limites
+          {etat.compteRequis
+            ? fr.commencer.compteAide
+            : etat.limites
             ? t.limites
                 .replace("{jour}", String(etat.limites.jour))
                 .replace("{mois}", String(etat.limites.mois))
@@ -333,7 +335,8 @@ export function AccountView({
 
         {etat.paywall && etat.paiement && (
           <>
-            <ul className="mt-4 space-y-1.5">
+            <p className="mt-4 text-[0.8rem] font-semibold text-ink">{t.avecPremium}</p>
+            <ul className="mt-1.5 space-y-1.5">
               {t.inclus.map((ligne) => (
                 <li key={ligne} className="flex gap-2 text-[0.8rem] text-ink-soft">
                   <Check size={13} className="mt-0.5 shrink-0 text-[var(--accent)]" aria-hidden="true" />

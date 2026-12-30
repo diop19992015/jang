@@ -18,7 +18,6 @@ import { anonymize, readEleveSession, SESSION_SECRET_ENV } from "@/lib/ai/sessio
 import { selectProfile } from "@/lib/ai/settings";
 import { openStream, type StreamStart } from "@/lib/ai/stream";
 import { SYSTEM_PROMPT } from "@/lib/ai/system-prompt";
-import { chapitreOuvert } from "@/lib/content/access";
 import { getChapitreById } from "@/lib/content/loader";
 import { isProduction, requireSecret } from "@/lib/env";
 import { clientIp, hashIp } from "@/lib/server/ip";
@@ -45,9 +44,9 @@ function ipHashOf(request: Request): string | null {
 function quotaMessage(viewer: Viewer): string {
   switch (viewer.droits.plan) {
     case "essai":
-      return "Limite de l'essai atteinte. Crée un compte gratuit (page Compte) pour continuer demain avec plus de messages.";
+      return "Limite atteinte pour aujourd'hui. Reviens demain.";
     case "gratuit":
-      return "Limite gratuite atteinte. Passe en Premium (page Compte) pour poser tes questions sans limite, ou reviens demain.";
+      return "Limite gratuite atteinte. Passe en Premium (page Compte) pour poser beaucoup plus de questions, ou reviens demain.";
     default:
       return "Limite atteinte pour aujourd'hui. Reviens demain, ou continue avec tes fiches de révision.";
   }
@@ -125,9 +124,16 @@ export async function POST(request: Request) {
   }
 
   // 3. Une requête à la fois, puis quota en base (jour + mois, selon l'offre ;
-  //    aucun pour Premium, illimité).
+  //    aucun pour une offre illimitée).
   const compte = readAccountSession(request);
   const viewer = await viewerFromAccount(compte);
+  if (viewer.droits.compteRequis) {
+    return jsonError(
+      new AiError("compte", "Connecte-toi pour poser tes questions à l'assistant : le compte est gratuit.", {
+        status: 403,
+      }),
+    );
+  }
   const guardId = compte ? `u:${compte.userId}` : `a:${session.id}`;
 
   if (!inFlight.begin(guardId)) {
@@ -175,11 +181,7 @@ export async function POST(request: Request) {
   try {
     // 4. Contexte scolaire reconstruit côté serveur.
     const chapitre = body.chapitreId ? getChapitreById(body.chapitreId) : null;
-    // Invité hors chapitres d'essai : pas d'extrait du chapitre verrouillé.
-    const excerpt =
-      chapitre && chapitreOuvert(viewer.droits, chapitre.id)
-        ? extractCourseExcerpt(chapitre.resume || chapitre.cours)
-        : "";
+    const excerpt = chapitre ? extractCourseExcerpt(chapitre.resume || chapitre.cours) : "";
 
     const niveau = (chapitre?.niveau ?? body.contexte?.niveau ?? "terminale") as NiveauId;
     const serie = (chapitre?.series[0] ?? body.contexte?.serie ?? null) as SerieId | null;

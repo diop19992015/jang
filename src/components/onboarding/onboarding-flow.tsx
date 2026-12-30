@@ -14,8 +14,8 @@ import {
   Target,
 } from "lucide-react";
 
+import { Marque } from "@/components/brand/logo";
 import { Connexion } from "@/components/account/account-view";
-import { FenetreInvite } from "@/components/account/fenetre-invite";
 import { useSortieAccueil } from "@/components/account/sortie-accueil";
 import { viderCacheExercices } from "@/components/exercises/use-exercice-details";
 import { useAccount } from "@/components/providers/account-provider";
@@ -100,9 +100,8 @@ export function OnboardingFlow({
   const { profile, ready, saveProfile, updateProfile } = useProfile();
   const { etat: compte, rafraichir, deconnecter } = useAccount();
   const sortie = useSortieAccueil();
-  const [fenetreInvite, setFenetreInvite] = useState(false);
-  // Première étape, pour un nouvel élève : créer un compte ou continuer en invité.
-  const [choixCompteFait, setChoixCompteFait] = useState(false);
+  // Vient de se connecter ici : l'étape du compte reste listée, cochée.
+  const [compteFait, setCompteFait] = useState(false);
   const annonce = useRef(false);
 
   const [step, setStep] = useState(0);
@@ -132,11 +131,11 @@ export function OnboardingFlow({
   // On attend l'état du compte pour ne pas montrer le niveau
   // puis basculer sur l'étape du compte.
   const attente = compte.chargement;
-  // Proposée à tout élève non connecté, même s'il a déjà un parcours en
-  // invité sur cet appareil ; listée (cochée) s'il vient de se connecter ici.
-  const etapeCompteListee =
-    compte.comptesOuverts && (!compte.connecte || choixCompteFait || connexion === "ok");
-  const surEtapeCompte = etapeCompteListee && !compte.connecte && !choixCompteFait;
+  // Obligatoire pour tout élève non connecté, même s'il a déjà un parcours sur
+  // cet appareil ; listée (cochée) s'il vient de se connecter ici.
+  const vientDeSeConnecter = compte.connecte && (compteFait || connexion === "ok");
+  const etapeCompteListee = compte.comptesOuverts && (!compte.connecte || vientDeSeConnecter);
+  const surEtapeCompte = etapeCompteListee && !compte.connecte;
   const etapesAffichees = etapeCompteListee ? [fr.compte.creerCompte, ...etapes] : etapes;
   const etapeAffichee = surEtapeCompte ? 0 : step + (etapeCompteListee ? 1 : 0);
 
@@ -147,6 +146,12 @@ export function OnboardingFlow({
     toast(fr.compte.connexionOk, "success");
   }, [connexion, compte.chargement, compte.connecte, toast]);
 
+  // Déjà inscrit : son parcours est sur cet appareil ou arrive avec la
+  // synchronisation, inutile de lui reposer les questions.
+  useEffect(() => {
+    if (vientDeSeConnecter && ready && profile) router.replace("/tableau-de-bord");
+  }, [vientDeSeConnecter, ready, profile, router]);
+
   const suivant = () => {
     setError(null);
     if (step === 0 && aUneSerie && !serie) {
@@ -156,19 +161,12 @@ export function OnboardingFlow({
     setStep((current) => Math.min(etapes.length - 1, current + 1));
   };
 
-  // Retour remonte étape par étape : examen → série → niveau → choix compte /
-  // invité (s'il a été proposé) → accueil (avec proposition de déconnexion si
-  // l'élève est connecté).
-  const retourAuCompte = step === 0 && etapeCompteListee && !compte.connecte;
-
+  // Retour remonte étape par étape : examen → série → niveau → accueil (avec
+  // proposition de déconnexion si l'élève est connecté).
   const precedent = () => {
     setError(null);
     if (step > 0) {
       setStep((current) => Math.max(0, current - 1));
-      return;
-    }
-    if (retourAuCompte) {
-      setChoixCompteFait(false);
       return;
     }
     sortie.demander();
@@ -192,16 +190,14 @@ export function OnboardingFlow({
   const compteCree = async () => {
     viderCacheExercices();
     await rafraichir();
-    setChoixCompteFait(true);
+    setCompteFait(true);
   };
 
   return (
     <main className="wrap flex min-h-dvh flex-col justify-center py-10">
       <div className="mx-auto w-full max-w-2xl">
         <div className="mb-8 text-center">
-          <span className="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl bg-[var(--stylo)] font-display text-xl font-black text-[var(--stylo-contrast)]">
-            J
-          </span>
+          <Marque className="mx-auto h-12 w-12" />
           <p className="mt-3 text-[0.68rem] font-semibold uppercase tracking-[0.2em] text-[var(--accent)]">
             {fr.app.name}
           </p>
@@ -213,7 +209,7 @@ export function OnboardingFlow({
           </p>
         </div>
 
-        {/* Connecté : on peut changer de compte ou repartir sans compte. Sans
+        {/* Connecté : on peut changer de compte. Sans
             ce lien, un élève connecté sans parcours ne trouvait aucune
             déconnexion (la page Compte renvoie ici tant que le parcours manque). */}
         {!attente && compte.connecte && (
@@ -225,7 +221,7 @@ export function OnboardingFlow({
               type="button"
               onClick={async () => {
                 await deconnecter();
-                setChoixCompteFait(false);
+                setCompteFait(false);
                 router.replace("/commencer");
               }}
               className="inline-flex items-center gap-1 rounded-full border border-line px-2.5 py-1 font-medium text-ink-soft transition-colors hover:text-ink"
@@ -282,19 +278,15 @@ export function OnboardingFlow({
               erreurInitiale={connexion === "echec" ? fr.compte.connexionEchec : null}
               suite="commencer"
             />
-            <div className="mt-4 flex items-start justify-between gap-2">
+            <p className="mt-3 text-center text-[0.76rem] leading-relaxed text-ink-muted">
+              {fr.commencer.compteAide}
+            </p>
+            <div className="mt-4">
               {/* Retour à l'accueil, d'où l'élève est venu. */}
               <Button variant="quiet" onClick={sortie.demander}>
                 <ArrowLeft size={15} aria-hidden="true" />
                 {fr.actions.retour}
               </Button>
-              <div className="flex flex-col items-end">
-                <Button variant="quiet" onClick={() => setFenetreInvite(true)}>
-                  {fr.commencer.invite}
-                  <ArrowRight size={15} aria-hidden="true" />
-                </Button>
-                <p className="mt-0.5 pr-3 text-[0.72rem] text-ink-muted">{fr.commencer.inviteAide}</p>
-              </div>
             </div>
           </div>
         ) : (
@@ -517,14 +509,6 @@ export function OnboardingFlow({
         </p>
       </div>
       {sortie.dialogue}
-      <FenetreInvite
-        ouverte={fenetreInvite}
-        onFermer={() => setFenetreInvite(false)}
-        onContinuer={() => {
-          setFenetreInvite(false);
-          setChoixCompteFait(true);
-        }}
-      />
     </main>
   );
 }

@@ -6,14 +6,14 @@ L et S1–S5), 1 550 exercices corrigés, 3 080 questions de quiz, annales BFEM/
 2021–2026, fiches imprimables, assistant IA et bloc-notes — pensés d'abord pour
 le téléphone.
 
-Modèle SaaS : essai sans compte, compte gratuit, pass **Premium** prépayé
+Modèle SaaS : compte gratuit (tout le cours), pass **Premium** prépayé
 (30 ou 90 jours) payé avec Wave. Voir [`docs/analyse-saas.md`](docs/analyse-saas.md)
 pour l'analyse de la valeur, l'économie de l'IA et les risques, et
 [`docs/audit-contenu.md`](docs/audit-contenu.md) pour l'état du contenu.
 
 > **Contenu à relire avant de vendre** : un chapitre relu (Terminale maths,
 > suites) est correct ; le reste n'a pas été vérifié par un enseignant.
-> Priorité : chapitres d'essai gratuits et annales (voir l'analyse, § 7).
+> Priorité : premiers exercices corrigés (gratuits) et annales (voir l'analyse, § 7).
 
 ---
 
@@ -90,11 +90,11 @@ valeurs de repli ne servent qu'en développement.
 | `ADMIN_EMAIL`, `ADMIN_PASSWORD`, `ADMIN_DISABLED` | Espace administrateur |
 | `CONTENT_EDITING` | `disk` / `off` ; par défaut, écriture autorisée en développement seulement |
 | `AI_PROVIDER`, `GEMINI_API_KEY`, `GEMINI_MODEL`, `GEMINI_MODEL_LITE` | Assistant IA |
-| `AI_ESSAI_*`, `AI_GRATUIT_*`, `AI_COUT_PHOTO` | Quotas IA de l'essai et du compte gratuit (jour, mois) ; Premium est illimité |
+| `AI_ESSAI_*`, `AI_GRATUIT_*`, `AI_COUT_PHOTO` | Quotas IA (jour, mois) du compte gratuit et du mode sans comptes ; `AI_PREMIUM_*` pour Premium |
 | `SUPABASE_URL`, `SUPABASE_ANON_KEY`, `SUPABASE_SERVICE_ROLE_KEY` | Base (comptes, quota, abonnements) |
 | `AUTH_SMS`, `AUTH_EMAIL` | `1` pour autoriser la connexion par code SMS ou e-mail (e-mail : SMTP requis) |
 | `PAYMENT_PROVIDER`, `WAVE_API_KEY`, `WAVE_WEBHOOK_SECRET` | Paiement |
-| `PRIX_PREMIUM_30`, `PRIX_PREMIUM_90`, `PAYWALL`, `CHAPITRES_ESSAI` | Offres et contenu gratuit |
+| `PRIX_PREMIUM_30`, `PRIX_PREMIUM_90`, `PAYWALL` | Offres |
 
 > **Sécurité** : ne préfixez jamais une clé secrète par `NEXT_PUBLIC_`. Les
 > secrets, `GEMINI_API_KEY`, `WAVE_*` et `SUPABASE_SERVICE_ROLE_KEY` ne sont lus
@@ -108,17 +108,16 @@ valeurs de repli ne servent qu'en développement.
 
 | Offre | Accès | IA (jour / mois) |
 | --- | --- | --- |
-| Essai sans compte | résumés, formules, quiz, énoncés de tout le programme ; cours et corrigés des chapitres d'essai | 3 / 30 |
-| Gratuit avec compte | idem + synchronisation entre appareils | 5 / 60 |
-| Premium 30 j (1 500 FCFA) ou 90 j (4 000 FCFA) | tout | 20 / 300 |
+| Compte gratuit | cours, résumés, formules, quiz, énoncés et indices de tout le programme ; corrigé du premier exercice de chaque chapitre ; synchronisation entre appareils | 5 / 60 |
+| Premium 30 j (1 500 FCFA) ou 90 j (4 000 FCFA) | tous les corrigés, annales comprises | 30 / 600 |
 
-Chapitres d'essai : les 2 premiers (ordre du programme) de chaque niveau ×
-matière × série. Une photo d'exercice compte pour 3 messages. Tout est
-réglable par variable d'environnement.
+Principe : **apprendre gratuitement, s'entraîner avec Premium**. Il n'y a pas de
+mode invité : sans connexion, aucun contenu n'est envoyé. Une photo d'exercice
+compte pour 3 messages. Prix et quotas se règlent par variable d'environnement.
 
 Le **paywall** ne s'active que si un moyen de paiement est configuré (sinon
 tout reste accessible, comme avant). Il est appliqué **côté serveur** :
-`src/lib/content/access.ts` retire le cours et les corrigés avant l'envoi au
+`src/lib/content/access.ts` retire les corrigés avant l'envoi au
 navigateur ; ils ne sont pas simplement masqués.
 
 ### Comptes (`src/lib/account/`)
@@ -142,12 +141,14 @@ inscrit), remplacer le lien par le code `{{ .Token }}`, puis mettre
 
 La page Compte propose **Continuer avec Google** sur Android, **Continuer avec
 Apple** (compte iCloud) sur iPhone et iPad, les deux sur ordinateur, puis
-l'e-mail. Un bouton n'apparaît que si son fournisseur est activé dans Supabase.
+l'e-mail. Un bouton n'apparaît que si son fournisseur est activé dans Supabase ;
+si celui de l'appareil ne l'est pas, l'autre le remplace (Google sur iPhone).
 Le flux passe par Supabase Auth en PKCE, côté serveur : `/api/compte/oauth/google`
 (ou `apple`) → Google ou Apple → `/api/compte/oauth/retour` → cookie
 `jang_compte`. Le profil est créé par le trigger `on_auth_user_created`.
 Aucune simulation : sans Supabase configuré (y compris en développement), la
-création de compte est fermée et l'application reste utilisable en invité.
+création de compte est fermée et l'application s'ouvre alors sans connexion
+(développement local).
 
 Configuration (tableau de bord Supabase, aucune variable à ajouter) :
 
@@ -183,7 +184,7 @@ téléphones ne s'écrasent pas).
 ### Quota IA (`src/lib/ai/quota.ts`)
 
 Compteurs en base, consommés atomiquement par la fonction SQL
-`consume_ai_quota` : jour + mois par compte ; pour l'essai, par appareil + un
+`consume_ai_quota` : jour + mois par compte ; là où les comptes sont fermés, par appareil + un
 plafond journalier par adresse IP hachée (effacer le cookie ne remet plus le
 quota à zéro). Une seule réponse à la fois par élève.
 
@@ -530,19 +531,18 @@ Le profil est **local au navigateur** : aucune inscription n'est demandée. Un
 
 ## Confidentialité
 
-- **Aucun compte requis** pour réviser.
+- **Compte gratuit requis** pour réviser : une adresse e-mail suffit.
 - Aucune publicité, aucun traceur, aucun cookie analytique ou publicitaire.
   Cookies techniques : `jang_eleve` (identifiant d'appareil anonyme, signé,
-  `httpOnly`, pour le quota de l'essai) et `jang_compte` (session de compte,
+  `httpOnly`, pour l'assistant) et `jang_compte` (session de compte,
   signé, `httpOnly`, seulement après connexion).
-- Sans compte, les données d'apprentissage restent dans le `localStorage` de
-  l'appareil. Avec un compte, progression, notes et profil sont copiés dans la
-  base pour la synchronisation.
+- Progression, notes et profil sont gardés dans le `localStorage` de l'appareil
+  et copiés dans la base pour la synchronisation.
 - Données de compte : une adresse e-mail (ou un numéro), rien d'autre. Beaucoup
   d'élèves sont mineurs : ne pas collecter davantage, et publier une politique
   de confidentialité avant l'ouverture.
 - L'adresse IP n'est jamais stockée en clair : seule une empreinte HMAC sert de
-  clé de quota journalier pour l'essai.
+  clé de quota journalier, là où les comptes sont fermés.
 - Les appels à l'IA envoient uniquement la question, les images d'exercice, le
   mode et le contexte pédagogique choisi — jamais le nom, l'e-mail ou
   l'identifiant de l'élève. Les images ne sont pas conservées après la réponse ;

@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 
 import { fournisseursActifs } from "@/lib/account/oauth";
 import { codeEnabled } from "@/lib/account/otp";
-import { chapitresEssaiParMatiere, limitesIa, offres, paywallActif } from "@/lib/billing/plans";
+import { offres, paywallActif } from "@/lib/billing/plans";
 import { readAccountSession, ACCOUNT_COOKIE } from "@/lib/account/session";
 import { viewerFromAccount } from "@/lib/account/viewer";
 import { paymentProviderId } from "@/lib/billing/provider";
@@ -32,16 +32,11 @@ export async function GET(request: Request) {
     plan: viewer.droits.plan,
     actifJusquAu: viewer.actifJusquAu,
     limites: viewer.droits.ia,
+    compteRequis: viewer.droits.compteRequis,
     contenuComplet: viewer.droits.contenuComplet,
     paywall: paywallActif(),
     paiement: paymentProviderId(),
     offres: offres(),
-    // Pour la fenêtre « mode invité » : ce que change un compte.
-    comparatif: {
-      chapitresInvite: chapitresEssaiParMatiere(),
-      iaInvite: limitesIa("essai")?.jour ?? 0,
-      iaGratuit: limitesIa("gratuit")?.jour ?? 0,
-    },
   });
 }
 

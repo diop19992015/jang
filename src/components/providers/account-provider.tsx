@@ -24,7 +24,8 @@ import type { Offre, PlanId } from "@/lib/billing/plans";
 /**
  * État du compte élève + synchronisation des données locales.
  *
- * Sans compte : rien ne change, tout reste dans le téléphone (localStorage).
+ * Sans connexion : les données restent dans le téléphone (localStorage) et
+ * rejoindront le compte dès qu'il sera créé.
  * Avec compte : au chargement, on récupère la version du compte, on la
  * fusionne avec celle du téléphone, puis chaque modification locale est
  * envoyée (regroupée toutes les 4 s). Le serveur fusionne à son tour : deux
@@ -44,12 +45,12 @@ export interface AccountState {
   actifJusquAu: string | null;
   /** Limites de l'assistant ; `null` : aucun plafond. */
   limites: { jour: number; mois: number } | null;
+  /** Rien ne s'ouvre sans connexion (faux si l'on ne peut pas créer de compte). */
+  compteRequis: boolean;
   contenuComplet: boolean;
   paywall: boolean;
   paiement: "wave" | "simulation" | null;
   offres: Offre[];
-  /** Limites comparées : invité, compte gratuit (Premium : plafond plus large). */
-  comparatif: { chapitresInvite: number; iaInvite: number; iaGratuit: number };
 }
 
 type SyncState = "inactif" | "en-cours" | "ok" | "erreur";
@@ -72,11 +73,13 @@ const INITIAL: AccountState = {
   plan: "essai",
   actifJusquAu: null,
   limites: { jour: 0, mois: 0 },
+  // Hors ligne, l'état du compte reste inconnu : on ne ferme pas les pages
+  // déjà gardées sur le téléphone.
+  compteRequis: false,
   contenuComplet: true,
   paywall: false,
   paiement: null,
   offres: [],
-  comparatif: { chapitresInvite: 2, iaInvite: 3, iaGratuit: 5 },
 };
 
 const AccountContext = createContext<AccountContextValue | null>(null);

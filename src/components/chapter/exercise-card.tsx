@@ -81,7 +81,7 @@ export const ExerciseCard = memo(function ExerciseCard({
 
       {exercice.exerciceVerrouille ? (
         <div className="px-4 py-3">
-          <PremiumLock titre={fr.premium.invite} texte={fr.premium.inviteTexte} cta={fr.premium.inviteCta} />
+          <PremiumLock titre={fr.premium.compte} texte={fr.premium.compteTexte} cta={fr.premium.compteCta} />
         </div>
       ) : (
       <>

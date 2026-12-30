@@ -7,6 +7,7 @@
 
 export type AiErrorCode =
   | "session"
+  | "compte"
   | "validation"
   | "quota"
   | "concurrency"

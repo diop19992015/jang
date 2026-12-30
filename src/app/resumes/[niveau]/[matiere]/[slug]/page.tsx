@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import { notFound, redirect } from "next/navigation";
 import { CalendarDays, Clock, Target } from "lucide-react";
 
+import { Marque } from "@/components/brand/logo";
 import { BubbleDock } from "@/components/bubbles/bubble-dock";
 import { DirectiveBlocks } from "@/components/markdown/directives";
 import { ResumeActions } from "@/components/resumes/resume-actions";
 import { Badge } from "@/components/ui/primitives";
 import { getViewer } from "@/lib/account/viewer";
-import { chapitreOuvert } from "@/lib/content/access";
 import { getChapitre, toMeta } from "@/lib/content/loader";
 import { fr } from "@/lib/i18n/fr";
 import { formatDate } from "@/lib/utils";
@@ -37,8 +37,8 @@ export default async function FicheResumePage({
   const { niveau, matiere, slug } = await params;
   const chapitre = getChapitre(niveau, matiere, slug);
   if (!chapitre || !chapitre.hasResume) notFound();
-  // Mode invité, hors chapitres d'essai : la page du chapitre affiche le verrou.
-  if (!chapitreOuvert((await getViewer()).droits, chapitre.id)) {
+  // Visiteur non connecté : la page du chapitre propose de créer un compte.
+  if ((await getViewer()).droits.compteRequis) {
     redirect(`/chapitre/${niveau}/${matiere}/${slug}`);
   }
 
@@ -55,9 +55,7 @@ export default async function FicheResumePage({
         <header className="border-b border-line pb-5">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div className="flex items-center gap-2.5">
-              <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[var(--stylo)] font-display text-base font-black text-[var(--stylo-contrast)] print:border print:border-[#1d3b8f] print:bg-transparent print:text-[#1d3b8f]">
-                J
-              </span>
+              <Marque className="h-9 w-9" />
               <div className="leading-tight">
                 <p className="font-display text-[0.95rem] font-semibold text-ink">Kayjang</p>
                 <p className="text-[0.6rem] uppercase tracking-[0.2em] text-ink-muted">

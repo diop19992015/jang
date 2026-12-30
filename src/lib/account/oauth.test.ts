@@ -50,8 +50,10 @@ test("plateforme : Google sur Android, Apple sur iPhone et iPad, les deux ailleu
   assert.deepEqual(boutonsConnexion("android", tous), ["google"]);
   assert.deepEqual(boutonsConnexion("ios", tous), ["apple"]);
   assert.deepEqual(boutonsConnexion("autre", tous), ["google", "apple"]);
-  // Fournisseur non activé dans Supabase : pas de bouton.
-  assert.deepEqual(boutonsConnexion("ios", ["google"]), []);
+  // Apple non activé dans Supabase : l'iPhone propose Google plutôt que rien.
+  assert.deepEqual(boutonsConnexion("ios", ["google"]), ["google"]);
+  assert.deepEqual(boutonsConnexion("android", ["apple"]), ["apple"]);
+  assert.deepEqual(boutonsConnexion("ios", []), []);
 });
 
 test("PKCE : vérificateur conforme et empreinte SHA-256 (exemple de la RFC 7636)", () => {

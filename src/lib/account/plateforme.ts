@@ -1,6 +1,9 @@
 /**
  * Connexion proposée selon l'appareil : Google sur Android, Apple (compte
- * iCloud) sur iPhone et iPad, les deux ailleurs (ordinateur). Module pur.
+ * iCloud) sur iPhone et iPad, les deux ailleurs (ordinateur). Si la connexion
+ * habituelle de l'appareil n'est pas activée, on propose celles qui le sont :
+ * sans compte rien ne s'ouvre, un élève ne doit jamais rester sans bouton.
+ * Module pur.
  */
 
 export type Plateforme = "android" | "ios" | "autre";
@@ -25,5 +28,6 @@ export function boutonsConnexion(
   plateforme: Plateforme,
   actifs: readonly FournisseurConnexion[],
 ): FournisseurConnexion[] {
-  return PAR_PLATEFORME[plateforme].filter((fournisseur) => actifs.includes(fournisseur));
+  const habituels = PAR_PLATEFORME[plateforme].filter((fournisseur) => actifs.includes(fournisseur));
+  return habituels.length > 0 ? habituels : [...actifs];
 }

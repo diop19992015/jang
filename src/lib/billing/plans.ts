@@ -3,11 +3,16 @@ import type { Env } from "@/lib/env";
 /**
  * Offres et droits d'accès de Kayjang.
  *
- * Trois niveaux :
- * - `essai`   : sans compte (identifiant d'appareil) ;
- * - `gratuit` : compte créé, sans pass en cours ;
- * - `premium` : pass de 30 ou 90 jours payé (prépayé, renouvelé à la main :
+ * Politique : apprendre gratuitement, s'entraîner avec Premium.
+ * - `gratuit` : compte créé, sans pass en cours : tout le programme (cours,
+ *               résumés, formules, quiz, énoncés, indices) et le corrigé du
+ *               premier exercice de chaque chapitre ;
+ * - `premium` : tous les corrigés, assistant beaucoup plus généreux. Pass de 30 ou 90 jours payé (prépayé, renouvelé à la main :
  *               le mobile money ne permet pas le prélèvement automatique).
+ *
+ * - `essai`   : visiteur non connecté. Ce n'est pas une offre : rien ne s'ouvre
+ *               sans compte, sauf là où l'on ne peut pas en créer (sans
+ *               Supabase, en développement).
  *
  * Tous les seuils sont surchargeables par variables d'environnement pour
  * ajuster l'économie sans redéployer de code. Module pur, testable.
@@ -30,14 +35,10 @@ export interface LimitesIa {
 
 export interface Droits {
   plan: PlanId;
-  /** Cours complets et corrigés de tous les chapitres. */
+  /** Corrigés de tous les exercices (sinon : le premier de chaque chapitre). */
   contenuComplet: boolean;
-  /**
-   * Mode invité (sans compte, quand la création de compte est ouverte) :
-   * seuls les chapitres d'essai s'ouvrent, avec tout ce qui s'y rattache
-   * (résumé, cours, formules, exercices, quiz).
-   */
-  limiteInvite: boolean;
+  /** Visiteur non connecté alors qu'il peut créer un compte : rien ne s'ouvre. */
+  compteRequis: boolean;
   /** Messages à l'assistant ; `null` : illimité (Premium). */
   ia: LimitesIa | null;
 }
@@ -94,7 +95,7 @@ export function limitesIa(plan: PlanId, env: Env = process.env): LimitesIa | nul
 }
 
 /**
- * Plafond par adresse IP pour l'essai sans compte : empêche de contourner le
+ * Plafond par adresse IP sans compte (comptes fermés) : empêche de contourner le
  * quota en effaçant le cookie. Volontairement large, car beaucoup d'élèves
  * partagent une IP (opérateurs mobiles en CGNAT, wifi d'établissement).
  */
@@ -118,8 +119,8 @@ export function paywallActif(env: Env = process.env): boolean {
 }
 
 /**
- * `comptesOuverts` : sans création de compte possible, l'invité n'aurait
- * aucun moyen de lever la limite ; elle ne s'applique donc pas.
+ * `comptesOuverts` : là où l'on ne peut pas créer de compte, en exiger un
+ * fermerait toute l'application ; rien n'est donc exigé.
  */
 export function droitsPour(
   plan: PlanId,
@@ -129,51 +130,9 @@ export function droitsPour(
   return {
     plan,
     contenuComplet: plan === "premium" || !paywallActif(env),
-    limiteInvite: plan === "essai" && comptesOuverts,
+    compteRequis: plan === "essai" && comptesOuverts,
     ia: limitesIa(plan, env),
   };
-}
-
-/** Nombre de chapitres offerts en entier par (niveau, matière). */
-export function chapitresEssaiParMatiere(env: Env = process.env): number {
-  return entier(env.CHAPITRES_ESSAI, 2);
-}
-
-/**
- * Chapitres d'essai : les N premiers (ordre du programme) de chaque groupe
- * niveau × matière × série, pour qu'un élève de S2 comme de L ait des
- * chapitres complets à découvrir. Ils servent de vitrine : à relire en priorité.
- */
-export function idsChapitresEssai(
-  chapitres: {
-    id: string;
-    niveau: string;
-    matiere: string;
-    series: readonly string[];
-    ordre: number;
-    slug: string;
-  }[],
-  parMatiere = chapitresEssaiParMatiere(),
-): Set<string> {
-  const groupes = new Map<string, typeof chapitres>();
-  for (const chapitre of chapitres) {
-    const series = chapitre.series.length > 0 ? chapitre.series : ["*"];
-    for (const serie of series) {
-      const cle = `${chapitre.niveau}/${chapitre.matiere}/${serie}`;
-      const groupe = groupes.get(cle) ?? [];
-      groupe.push(chapitre);
-      groupes.set(cle, groupe);
-    }
-  }
-  const ids = new Set<string>();
-  for (const groupe of groupes.values()) {
-    groupe
-      .slice()
-      .sort((a, b) => a.ordre - b.ordre || a.slug.localeCompare(b.slug))
-      .slice(0, parMatiere)
-      .forEach((chapitre) => ids.add(chapitre.id));
-  }
-  return ids;
 }
 
 /** Fin de pass → plan effectif. */

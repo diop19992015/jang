@@ -60,10 +60,11 @@ on peut garantir l'exactitude et l'origine.
 
 | Offre | Prix | Contenu |
 |---|---|---|
-| **Essai sans compte** | 0 | Résumés, formules et quiz de tous les chapitres ; cours complets et corrigés des 2 premiers chapitres de chaque matière ; 3 messages IA/jour. |
-| **Gratuit avec compte** | 0 | Pareil + sauvegarde de la progression et des notes ; 5 messages IA/jour. |
-| **Premium 30 jours** | **1 500 FCFA** | Tous les cours, tous les corrigés, toutes les annales corrigées ; 20 messages IA/jour, plafonnés à 300/mois. |
+| **Compte gratuit** | 0 | Cours, résumés, formules, quiz, énoncés et indices de tous les chapitres ; corrigé du premier exercice de chaque chapitre ; sauvegarde de la progression et des notes ; 5 messages IA/jour. |
+| **Premium 30 jours** | **1 500 FCFA** | Tous les corrigés, annales comprises ; 30 messages IA/jour, plafonnés à 600/mois. |
 | **Premium 90 jours** | **4 000 FCFA** | Idem, pour la période d'examens. |
+
+Décision du 30 décembre 2026 : **apprendre gratuitement, s'entraîner avec Premium**, sans mode invité.
 
 Une photo d'exercice compte pour 3 messages : c'est la fonction la plus coûteuse et la plus utile.
 Tous ces paramètres sont dans `src/lib/billing/plans.ts` et surchargeables par variables d'environnement.
@@ -92,7 +93,7 @@ de jetons entrée/sortie en tarif d'introduction jusqu'au 31/12/2026, avec des h
 Conséquences :
 
 - Le quota historique de **30 messages/jour sans plafond mensuel** pouvait coûter plus que l'abonnement
-  pour un élève assidu. D'où le plafond de 300/mois et le passage par défaut au modèle *lite* pour les
+  pour un élève assidu. D’où un plafond mensuel (300 au départ, 600 aujourd’hui) et le passage par défaut au modèle *lite* pour les
   questions courtes (déjà prévu dans `selectProfile`).
 - L'usage réel moyen est en général bien inférieur au plafond ; le coût moyen attendu est de l'ordre de
   quelques centaines de FCFA par abonné. **Mesurer** : les journaux `ai` contiennent déjà les jetons
@@ -109,7 +110,7 @@ démarrage, à affiner) : **≈ 60 à 100 abonnés payants** à 1 500 FCFA avec 
 1. **Exactitude** — le contenu a été produit en masse. Un chapitre relu (Terminale maths, suites) est
    correct ; le reste ne l'est pas. Faire payer pour un corrigé faux détruit la confiance plus vite que
    n'importe quel bug. Priorité : relecture humaine des maths et de la physique-chimie de Terminale et de
-   3ème (années d'examen), en commençant par les annales et les chapitres d'essai gratuits (vitrine).
+   3ème (années d'examen), en commençant par les annales et le premier exercice de chaque chapitre (vitrine).
 2. **Origine des textes** — 725 chapitres citent `samacours.com` comme `source:`. Pour les chapitres de
    cours, il s'agit du **référentiel** (titres, ordre, objectifs), qui relève du programme officiel : risque
    faible. Pour les **78 chapitres d'annales**, la source citée est la page du corrigé : il faut vérifier
@@ -136,10 +137,10 @@ Voir la section « Passage en SaaS » du README pour le détail technique et la 
 
 - Production *fail-closed* : l'application refuse de démarrer sans secrets réels ; plus aucun identifiant
   admin par défaut.
-- Comptes élèves par code envoyé par e-mail (Supabase Auth), le mode sans compte reste disponible.
+- Comptes élèves par code envoyé par e-mail (Supabase Auth), Google ou Apple ; compte gratuit obligatoire.
 - Synchronisation progression / notes / profil entre appareils.
-- Quota IA en base, atomique, journalier + mensuel, par compte ou par appareil + adresse IP pour l'essai.
-- Offres et droits d'accès vérifiés côté serveur ; corrigés et cours premium jamais envoyés au navigateur
+- Quota IA en base, atomique, journalier + mensuel, par compte.
+- Offres et droits d'accès vérifiés côté serveur ; corrigés Premium jamais envoyés au navigateur
   d'un non-abonné.
 - Paiement Wave (Checkout API + webhook signé + rapprochement), pass prépayé de 30 ou 90 jours.
 - Index de contenu allégé : le premier chargement passe de ~7,3 Mo à ~1,1 Mo de données (−85 %, avant compression).
@@ -152,9 +153,9 @@ Voir la section « Passage en SaaS » du README pour le détail technique et la 
 
 1. Créer le projet Supabase, exécuter `supabase/schema.sql`, configurer l'envoi d'e-mails (SMTP).
 2. Ouvrir un compte Wave Business, créer la clé API et le webhook (secret de signature).
-3. Relecture humaine des chapitres d'essai et des annales (vitrine payante).
+3. Relecture humaine des premiers exercices corrigés et des annales (vitrine payante).
 4. Mentions légales, CGV, politique de confidentialité.
-5. Lancer en bêta auprès de 2–3 classes de Terminale, mesurer : conversion essai → premium, messages IA
+5. Lancer en bêta auprès de 2–3 classes de Terminale, mesurer : conversion gratuit → premium, messages IA
    par abonné, coût réel par abonné, chapitres les plus consultés.
 6. Ensuite seulement : Orange Money / Free Money (via un agrégateur), offre établissements (licence par
    classe), parrainage, rappels de renouvellement par WhatsApp/SMS.

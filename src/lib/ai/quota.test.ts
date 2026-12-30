@@ -38,7 +38,7 @@ test("Premium : compteurs jour et mois avec plafond d'usage raisonnable", () => 
   );
 });
 
-test("essai : appareil + IP, pour ne pas contourner en effaçant le cookie", () => {
+test("sans compte (comptes fermés) : appareil + IP, pour ne pas contourner en effaçant le cookie", () => {
   const entries = quotaEntries({
     droits: droitsPour("essai", {}),
     userId: null,

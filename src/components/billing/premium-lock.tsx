@@ -11,8 +11,8 @@ export function PremiumLock({
   cta,
   className,
 }: {
-  titre?: string;
-  texte?: string;
+  titre: string;
+  texte: string;
   cta?: string;
   className?: string;
 }) {
@@ -25,15 +25,18 @@ export function PremiumLock({
     >
       <p className="flex items-center gap-1.5 text-[0.82rem] font-semibold text-ink">
         <Lock size={13} className="text-[var(--accent)]" aria-hidden="true" />
-        {titre ?? fr.premium.titre}
+        {titre}
       </p>
-      <p className="mt-1 text-[0.76rem] leading-relaxed text-ink-soft">{texte ?? fr.premium.texte}</p>
+      <p className="mt-1 text-[0.76rem] leading-relaxed text-ink-soft">{texte}</p>
       <Link
         href="/compte"
-        className="mt-3 inline-flex items-center gap-1.5 rounded-full bg-[var(--accent-strong)] px-3 py-1.5 text-[0.74rem] font-medium text-[var(--accent-contrast)]"
+        className="mt-3 inline-flex rounded-full bg-[var(--accent-strong)] px-3 py-1.5"
       >
-        <Sparkles size={12} aria-hidden="true" />
-        {cta ?? fr.premium.cta}
+        {/* Couleur sur le span : la règle globale `a { color: inherit }` l'emporterait. */}
+        <span className="inline-flex items-center gap-1.5 text-[0.74rem] font-medium text-[var(--accent-contrast)]">
+          <Sparkles size={12} aria-hidden="true" />
+          {cta ?? fr.premium.cta}
+        </span>
       </Link>
     </div>
   );

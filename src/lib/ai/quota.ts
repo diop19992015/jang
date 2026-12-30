@@ -8,7 +8,7 @@ import type { QuotaEntry } from "@/lib/server/store";
  *
  * - Compte connecté : jour + mois du compte (le quota suit l'élève sur tous
  *   ses appareils et ne se contourne pas en effaçant les cookies).
- * - Essai sans compte : jour + mois de l'appareil, plus un plafond journalier
+ * - Sans compte (là où l'on ne peut pas en créer) : jour + mois de l'appareil, plus un plafond journalier
  *   par adresse IP hachée (contre l'effacement répété du cookie).
  */
 export function quotaEntries(input: {

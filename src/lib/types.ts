@@ -313,7 +313,7 @@ export interface Exercice {
   demo: boolean;
   /** Corrigé réservé aux abonnés : `solution` est vide côté navigateur. */
   solutionVerrouillee?: boolean;
-  /** Mode invité, hors chapitres d'essai : énoncé, indices et corrigé vides. */
+  /** Visiteur non connecté : énoncé, indices et corrigé vides. */
   exerciceVerrouille?: boolean;
 }
 
@@ -330,10 +330,8 @@ export interface QuizQuestion {
 
 export interface Chapitre extends ChapterMeta {
   resume: string;
-  /** Vide si `coursVerrouille` (réservé aux abonnés). */
   cours: string;
-  coursVerrouille?: boolean;
-  /** Mode invité, hors chapitres d'essai : tout le contenu est vide. */
+  /** Visiteur non connecté : tout le contenu est vide. */
   chapitreVerrouille?: boolean;
   formules: string;
   exercices: Exercice[];

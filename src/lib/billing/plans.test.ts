@@ -4,7 +4,6 @@ import test from "node:test";
 import {
   coutMessage,
   droitsPour,
-  idsChapitresEssai,
   limitesIa,
   offres,
   paywallActif,
@@ -24,7 +23,7 @@ test("offres par défaut : 1 500 FCFA / 30 j et 4 000 FCFA / 90 j", () => {
   assert.equal(trouverOffre("gratuit-a-vie", {}), null);
 });
 
-test("limites IA par plan, surchargeables ; Premium illimité", () => {
+test("limites IA par plan, surchargeables ; Premium plafonné", () => {
   assert.deepEqual(limitesIa("essai", {}), { jour: 3, mois: 30 });
   assert.deepEqual(limitesIa("gratuit", {}), { jour: 5, mois: 60 });
   assert.deepEqual(limitesIa("gratuit", { AI_GRATUIT_JOUR: "8", AI_GRATUIT_MOIS: "abc" }), {
@@ -60,15 +59,9 @@ test("plan effectif selon la fin du pass", () => {
   assert.equal(planDepuisAbonnement(true, "2027-01-01T00:00:00Z", now), "premium");
 });
 
-test("chapitres d'essai : les 2 premiers de chaque niveau × matière × série", () => {
-  const chapitres = [
-    { id: "l1", niveau: "terminale", matiere: "maths", series: ["L"], ordre: 1, slug: "a" },
-    { id: "l2", niveau: "terminale", matiere: "maths", series: ["L"], ordre: 2, slug: "b" },
-    { id: "l3", niveau: "terminale", matiere: "maths", series: ["L"], ordre: 3, slug: "c" },
-    { id: "s1", niveau: "terminale", matiere: "maths", series: ["S2"], ordre: 4, slug: "d" },
-    { id: "s2", niveau: "terminale", matiere: "maths", series: ["S2"], ordre: 9, slug: "e" },
-    { id: "s3", niveau: "terminale", matiere: "maths", series: ["S2"], ordre: 10, slug: "f" },
-    { id: "b1", niveau: "3eme", matiere: "maths", series: [], ordre: 1, slug: "g" },
-  ];
-  assert.deepEqual([...idsChapitresEssai(chapitres, 2)].sort(), ["b1", "l1", "l2", "s1", "s2"]);
+test("compte requis : seulement sans connexion, et si l'on peut créer un compte", () => {
+  assert.equal(droitsPour("essai", {}).compteRequis, true);
+  assert.equal(droitsPour("essai", {}, false).compteRequis, false);
+  assert.equal(droitsPour("gratuit", {}).compteRequis, false);
+  assert.equal(droitsPour("premium", {}).compteRequis, false);
 });
