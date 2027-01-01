@@ -262,7 +262,7 @@ export const fr = {
     corriger: "Non, corriger",
     erreurReseau: "Enregistrement impossible. Vérifie ta connexion et réessaie.",
     modifier: "Modifier mes choix",
-    terminerSansDate: "Passer cette étape",
+    terminerSansDate: "Sans date, tu pourras l'ajouter plus tard dans ton profil.",
   },
   tableau: {
     serieAPreciser:
@@ -281,6 +281,7 @@ export const fr = {
     aujourdhui: "Aujourd'hui",
     avantExamen: "avant le {examen}",
     ajouterDate: "Ajoute ta date d'examen pour voir le compte à rebours.",
+    ajouterDateLien: "Mon profil",
     encouragement: "Courage !",
     compteRebours: "Compte à rebours",
     joursRestants: "jours avant le {examen}",
@@ -983,6 +984,8 @@ export const fr = {
     introuvable: "Page introuvable",
     introuvableTexte: "Ce contenu n'existe pas (encore). Vérifie le lien ou reviens au tableau de bord.",
     retourTableau: "Retour au tableau de bord",
+    panne: "Cette page n'a pas pu s'ouvrir",
+    panneTexte: "Ce n'est pas de ta faute. Vérifie ta connexion et réessaie dans un instant. Ton travail est gardé.",
     horsLigne: "Tu es hors ligne. Les pages déjà ouvertes restent disponibles.",
     enLigne: "De nouveau en ligne.",
     minutes: "min",

@@ -104,10 +104,10 @@ export function DashboardView() {
         </div>
 
         <Link
-          href="/reglages"
+          href="/compte"
           className="relative hidden h-12 w-12 shrink-0 place-items-center rounded-full border-[3px] border-[var(--ia-jaune)] bg-[var(--ia-violet)] font-display text-lg font-black text-[var(--ia-violet-ink)] shadow-[var(--shadow-md)] transition-transform hover:-translate-y-0.5 sm:grid"
-          aria-label="Mon profil et mes réglages"
-          title="Profil et réglages"
+          aria-label="Mon profil et mon compte"
+          title="Mon profil"
         >
           {(profile?.prenom || "É").slice(0, 1).toUpperCase()}
           <span className="absolute -bottom-0.5 -right-0.5 h-3.5 w-3.5 rounded-full border-2 border-[var(--bg)] bg-[var(--ia-menthe)]" />
@@ -129,10 +129,10 @@ export function DashboardView() {
             </p>
 
             {restants === null ? (
-              <p className="mt-3 text-[0.82rem] font-semibold leading-snug opacity-80">
+              <p className="mt-3 max-w-[54%] text-[0.82rem] font-semibold leading-snug opacity-80 sm:max-w-none">
                 {fr.tableau.ajouterDate}{" "}
-                <Link href="/reglages" className="underline decoration-2 underline-offset-2">
-                  {fr.nav.reglages}
+                <Link href="/compte" className="underline decoration-2 underline-offset-2">
+                  {fr.tableau.ajouterDateLien}
                 </Link>
               </p>
             ) : restants > 0 ? (

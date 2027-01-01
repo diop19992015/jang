@@ -370,7 +370,7 @@ export function AccountView({
 
             <div className="mt-5 grid gap-3 sm:grid-cols-2">
               {etat.offres.map((offre) => (
-                <div key={offre.id} className="rounded-2xl border border-line p-4">
+                <div key={offre.id} className="min-w-0 rounded-2xl border border-line p-4">
                   <p className="text-[0.86rem] font-semibold text-ink">{offre.libelle}</p>
                   <p className="mt-1 font-display text-[1.4rem] font-semibold text-ink">
                     {offre.montant.toLocaleString("fr-SN")} FCFA
@@ -379,7 +379,7 @@ export function AccountView({
                     {offre.jours} {t.jours}
                   </p>
                   <Button
-                    className="mt-3 w-full"
+                    className="mt-3 w-full whitespace-normal px-4 leading-tight"
                     size="md"
                     disabled={!etat.connecte || achat !== null}
                     onClick={() => void acheter(offre.id)}
