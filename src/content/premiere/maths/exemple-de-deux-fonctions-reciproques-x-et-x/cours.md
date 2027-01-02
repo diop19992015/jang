@@ -11,7 +11,6 @@ objectifs:
 
 :::remarque À quoi ça sert au BAC ?
 La paire $x \mapsto x^2$ (sur $[0\,;+\infty[$) et $x \mapsto \sqrt{x}$ est l'exemple canonique de fonctions réciproques : elle permet de comprendre d'un coup les notions de **bijection**, de **fonction réciproque**, de **symétrie par rapport à la droite $y = x$** et de **composition** ($\sqrt{x^2} = x$ seulement si $x \geq 0$). Ces notions reviennent dans les sujets de BAC pour justifier une résolution d'équation, exploiter une symétrie de courbe ou définir une fonction réciproque. Comprendre cet exemple, c'est maîtriser tout le chapitre « fonction réciproque ».
-
 :::
 
 ## Rappel : bijection et fonction réciproque
@@ -57,7 +56,7 @@ $$
 
 Donc bien $g = f^{-1}$, c'est-à-dire
 $$
-\boxed{\left(x^2\right)^{-1} = \sqrt{x} \ \text{ sur } [0\,;+\infty[}
+\boxed{\text{sur } [0\,;+\infty[,\ \text{la réciproque de } x \mapsto x^2 \text{ est } x \mapsto \sqrt{x}}
 $$
 :::
 
@@ -67,7 +66,6 @@ Pour tout réel $x$, $\sqrt{x^2} = |x|$ (valeur absolue) et **non** $x$. C'est s
 
 :::remarque Pourquoi restreindre le domaine ?
 La fonction $x \mapsto x^2$ sur $\mathbb{R}$ n'est pas injective (deux antécédents $\pm\sqrt{y}$ pour chaque $y > 0$) : elle n'admet pas de réciproque. En la restreignant à $[0\,;+\infty[$, elle devient strictement croissante, donc bijective sur son image $[0\,;+\infty[$, et la réciproque existe. **Toujours préciser le domaine quand on définit une réciproque.**
-
 :::
 
 ## Symétrie par rapport à la droite $y = x$
@@ -87,15 +85,14 @@ Vérification immédiate : $4 = 2^2$ et $2 = \sqrt{4}$.
 :::methode Passer d'une équation à l'autre grâce à la symétrie
 L'équation $x^2 = a$ (avec $a \geq 0$) et l'équation $\sqrt{x} = a$ (avec $a \geq 0$) ont des solutions « échangées » :
 
-- $x^2 = 4$ sur $[0\,;+\infty[$ a pour solution $x = 4$… non : $x^2 = 4$ donne $x = 2$ (positif) ;
-- $\sqrt{x} = 4$ donne $x = 16$.
+- $x^2 = 4$ sur $[0\,;+\infty[$ donne $x = 2$ : le point $(2\,;4)$ est sur la courbe de $x^2$ ;
+- $\sqrt{x} = 2$ donne $x = 4$ : le point $(4\,;2)$ est sur la courbe de $\sqrt{x}$.
 
 Plus utile : si $x_0$ est solution de $f(x) = y_0$, alors $y_0$ est solution de $f^{-1}(y) = x_0$. La symétrie transforme un couple $(a\,;b)$ en $(b\,;a)$.
 :::
 
 :::remarque Lecture graphique
-Sur une figure, pour résoudre $f(x) = k$ graphiquement, on trace l'horizontale $y = k$ ; grâce à la symétrie par rapport à $y = x$, résoudre $f^{-1}(x) = k$ revient à lire la même intersection « à l'envers ». Les courbes de $f$ et $f^{-1}$ sont donc aussi le miroir des solutions l'une de l'autre.
-
+Si la courbe de $f$ coupe l'horizontale $y = k$ au point $(a\,;k)$, alors, par symétrie par rapport à $y = x$, la courbe de $f^{-1}$ coupe la verticale $x = k$ au point $(k\,;a)$ : $f(a) = k$ équivaut à $f^{-1}(k) = a$.
 :::
 
 ## Comparaison des deux courbes

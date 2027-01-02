@@ -35,7 +35,7 @@ f(x) = ax^3 + bx^2 + cx + d, \qquad f'(x) = 3ax^2 + 2bx + c
 $$
 
 - $\Delta' > 0$ pour $f'$ : deux points stationnaires (maximum et minimum) ;
-- $\Delta' \leq 0$ : au plus un point stationnaire, $f$ presque monotone ;
+- $\Delta' \leq 0$ : au plus un point stationnaire, $f$ strictement monotone sur $\mathbb{R}$ ;
 - limites : $\mp\infty$ selon le signe de $a$ ; $f$ prend **toutes** les valeurs réelles.
 :::
 
@@ -69,7 +69,7 @@ Substitution $t = x^2 \geq 0$ : étudier $g(t) = at^2 + bt + c$ sur $[0\,;\,+\in
 - **Sommet** : point de tangente horizontale (extrémum) de la parabole.
 - **Axe de symétrie** : droite verticale passant par le sommet.
 - **Discriminant** $\Delta = b^2 - 4ac$ : nombre de racines réelles.
-- **Trilobe** : forme d’un troisième degré avec deux extrema.
+- **Trilobe** (nom d’usage, non officiel) : allure d’une fonction du troisième degré qui admet deux extremums locaux.
 - **Point stationnaire** : point où $f'(x) = 0$.
 - **Terme dominant** : monôme de plus haut degré, qui commande les limites.
 - **Fonction bicarrée** : polynôme en $x^2$ seulement, donc paire.

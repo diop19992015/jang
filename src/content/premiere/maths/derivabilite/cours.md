@@ -130,6 +130,8 @@ La dérivée d’un produit **n’est pas** le produit des dérivées.
 $$
 \left(\frac{u}{v}\right)' = \frac{u'v - uv'}{v^2}, \qquad \text{pour } v(x) \neq 0
 $$
+
+Cas particulier ($u=1$) : $\left(\dfrac{1}{v}\right)' = -\dfrac{v'}{v^2}$.
 :::
 
 :::methode Les trois formules à savoir par cœur
@@ -139,7 +141,7 @@ $$
 :::
 
 :::exemple Dérivée d’un produit
-$f(x) = x^2 \sin x$ (dans le programme : $f(x) = x^2(3x + 1)$ suffit pour la série L). Prenons $u(x) = x^2$ et $v(x) = 3x + 1$ :
+Soit $f(x) = x^2(3x + 1)$. Prenons $u(x) = x^2$ et $v(x) = 3x + 1$ :
 $$
 f'(x) = u'v + uv' = 2x(3x + 1) + x^2 \times 3 = 6x^2 + 2x + 3x^2 = 9x^2 + 2x.
 $$
@@ -149,7 +151,7 @@ $$
 $$
 f(x) = \frac{x + 1}{x - 2} \ \Rightarrow \ f'(x) = \frac{1 \cdot (x - 2) - (x + 1) \cdot 1}{(x - 2)^2} = \frac{x - 2 - x - 1}{(x - 2)^2} = \frac{-3}{(x - 2)^2}.
 $$
-$f'(x) < 0$ toujours : $f$ est strictement décroissante sur chacun des intervalles de son domaine.
+$f'(x) < 0$ pour tout $x \neq 2$ : $f$ est strictement décroissante sur $]-\infty\,;\,2[$ et sur $]2\,;\,+\infty[$ (le lien entre signe de la dérivée et variations est étudié dans le chapitre suivant).
 :::
 
 :::erreur Erreurs classiques sur les opérations

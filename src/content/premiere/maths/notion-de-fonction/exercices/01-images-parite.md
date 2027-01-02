@@ -22,7 +22,7 @@ $$
 
 Soit ensuite $g$ définie sur $D_g = \,]-\infty\,;\,0\,]$ par $g(x) = 2x^2 - 8$.
 
-5. Expliquer pourquoi $g$ n’est ni pair ni impair.
+5. Expliquer pourquoi $g$ n’est ni paire ni impaire.
 
 ## Solution
 
@@ -42,19 +42,19 @@ Donc $f(-2) = 0$ et $f(0) = -8$.
 
 **2. Antécédents de $0$ et de $10$.**
 
-*f^{-1}({0})* : on résout $f(x) = 0$ :
+$f^{-1}(\{0\})$ : on résout $f(x) = 0$ :
 $$
 2x^2 - 8 = 0 \quad \Longleftrightarrow \quad 2x^2 = 8 \quad \Longleftrightarrow \quad x^2 = 4 \quad \Longleftrightarrow \quad x = -2 \ \text{ou} \ x = 2.
 $$
 Donc $f^{-1}(\{0\}) = \{-2\,;\,2\}$.
 
-*f^{-1}({10})* : on résout $f(x) = 10$ :
+$f^{-1}(\{10\})$ : on résout $f(x) = 10$ :
 $$
 2x^2 - 8 = 10 \quad \Longleftrightarrow \quad 2x^2 = 18 \quad \Longleftrightarrow \quad x^2 = 9 \quad \Longleftrightarrow \quad x = -3 \ \text{ou} \ x = 3.
 $$
 Donc $f^{-1}(\{10\}) = \{-3\,;\,3\}$.
 
-Les deux valeurs trouvées appartiennent bien au domaine $\mathbb{R}$ : elles sont toutes conservées.
+Toutes les valeurs trouvées appartiennent bien au domaine $\mathbb{R}$ : elles sont toutes conservées.
 
 **3. Parité de $f$.**
 
@@ -78,7 +78,7 @@ $$
 
 $g$ a la même expression que $f$, mais son domaine est $D_g = \,]-\infty\,;\,0\,]$. Ce domaine **n’est pas symétrique** par rapport à $0$ : par exemple $-5 \in D_g$ mais $+5 \notin D_g$.
 
-La condition préalable à la parité n’est donc pas remplie : **$g$ n’est ni pair ni impair**. (Remarque : $g$ vérifie $g(-x) = g(x)$ quand les deux côtés existent, mais ce n’est pas suffisant pour parler de parité.)
+La condition préalable à la parité n’est donc pas remplie : **$g$ n’est ni paire ni impaire**. (Remarque : pour $x < 0$, le nombre $-x$ n’est pas dans $D_g$, donc $g(-x)$ n’existe même pas : on ne peut pas parler de parité.)
 
 :::remarque Ce qu’il faut retenir de cet exercice
 Le test de parité se fait **toujours** après contrôle du domaine : c’est le piège classique des fonctions restreintes à un intervalle non symétrique.

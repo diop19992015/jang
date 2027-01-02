@@ -37,7 +37,7 @@ $a = -2 < 0$ : parabole orientée vers le bas, donc sommet = maximum.
 
 $\Delta = 64 - 48 = 16 > 0$ : deux racines $x = \dfrac{-8 \pm 4}{-4}$, soit $1$ et $3$. Sommet : $x_S = -\dfrac{b}{2a} = \dfrac{8}{4} = 2$, $f(2) = -8 + 16 - 6 = 2$.
 
-Signe : $f(x) > 0$ entre les racines, $< 0$ en dehors. Maximum local $f(2) = 2$.
+Signe : $f(x) > 0$ entre les racines, $< 0$ en dehors. Maximum de $f$ sur $\mathbb{R}$ : $f(2) = 2$.
 :::
 
 :::remarque Symétrie de la parabole

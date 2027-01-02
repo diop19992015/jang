@@ -55,7 +55,7 @@ Si $\lim_{x \to a} f(x) = l$ (mais $f$ mal définie en $a$), poser $f(a) := l$ r
 :::
 
 :::formule Théorème des valeurs intermédiaires
-$f$ continue sur $[a\,;\,b]$ et $k$ compris entre $f(a)$ et $f(b)$ $\Rightarrow$ il existe $c \in \,]a\,;\,b[$ tel que $f(c) = k$.
+$f$ continue sur $[a\,;\,b]$ et $k$ compris entre $f(a)$ et $f(b)$ $\Rightarrow$ il existe $c \in [a\,;\,b]$ tel que $f(c) = k$ (et $c \in \,]a\,;\,b[$ si $k$ est strictement entre les deux).
 
 **Cas $f(a) \times f(b) < 0$ :** il existe $c \in \,]a\,;\,b[$ tel que $f(c) = 0$.
 :::
@@ -80,8 +80,8 @@ $f$ continue sur $[a\,;\,b]$ et $k$ compris entre $f(a)$ et $f(b)$ $\Rightarrow$
 
 - **Limite** : valeur approchée par $f(x)$ quand $x$ tend vers $a$.
 - **Limite à droite / à gauche** : comportement depuis les valeurs $> a$ ou $< a$.
-- **Forme indéterminée** : expression sans sens telles que $\dfrac{0}{0}$, $\dfrac{\infty}{\infty}$, $\infty - \infty$.
-- **Discontinuité (saute / trou)** : limite latérale différente / limite finie mais valeur absente ou différente.
+- **Forme indéterminée** : situation où les règles ne permettent pas de conclure directement, comme $\dfrac{0}{0}$, $\dfrac{\infty}{\infty}$, $\infty - \infty$.
+- **Discontinuité (saut / trou)** : limites latérales différentes (saut) ; limite finie mais valeur absente ou différente (trou).
 - **Prolongement par continuité** : définir $f(a)$ comme la limite pour combler un trou.
 - **Continue sur un intervalle** : continue en tout point de l’intervalle (au sens convenable aux bornes).
 - **TVI** : existence d’une valeur intermédiaire pour une fonction continue.

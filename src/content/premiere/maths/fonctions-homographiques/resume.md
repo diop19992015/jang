@@ -17,7 +17,7 @@ $$
 f(x) = \frac{1}{x} \qquad g(x) = \frac{k}{x} \ (k \neq 0), \qquad D_f = \mathbb{R}^*
 $$
 
-Toutes deux sont **impares** ($g(-x) = -g(x)$) et jamais nulles.
+Toutes deux sont **impaires** ($g(-x) = -g(x)$) et jamais nulles.
 :::
 
 :::formule Limites de $\dfrac{k}{x}$ (cas $k > 0$)
@@ -44,6 +44,10 @@ $$
 Jamais « sur $\mathbb{R}^*$ » : les deux branches se comportent indépendamment.
 :::
 
+:::formule Cas général $\dfrac{ax + b}{cx + d}$ ($c \neq 0$)
+Domaine $\mathbb{R} \setminus \left\{-\dfrac{d}{c}\right\}$, asymptotes $x = -\dfrac{d}{c}$ et $y = \dfrac{a}{c}$, dérivée $\dfrac{ad - bc}{(cx + d)^2}$ de signe constant.
+:::
+
 :::formule Résolution de $\dfrac{k}{x} = c$
 - $c \neq 0$ : une solution unique $x = \dfrac{k}{c}$ ;
 - $c = 0$ : aucune solution.
@@ -56,7 +60,7 @@ Jamais « sur $\mathbb{R}^*$ » : les deux branches se comportent indépendammen
 3. **Asymptotes** : $x = 0$ et $y = 0$, toujours justifiées par les limites.
 4. **Dérivée** : $-\dfrac{k}{x^2}$, signe constant sur chaque branche.
 5. **Tableau de variations** : deux colonnes séparées autour de $0$.
-6. **Tracé** : deux hyperboles qui s’approchent des asymptotes sans les toucher.
+6. **Tracé** : les deux branches de l’hyperbole, qui s’approchent des asymptotes sans les toucher.
 7. **Inéquations** : tout ramener à un seul quotient $\dfrac{N}{D}$ devant $0$, puis tableau de signes.
 
 :::erreur Les erreurs qui coûtent des points

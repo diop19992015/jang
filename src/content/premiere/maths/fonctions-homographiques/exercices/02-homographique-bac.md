@@ -60,8 +60,7 @@ $$
 
 *(1 point)*
 
-**3.** - La limite infinie en $3$ donne l'**asymptote verticale $x = 3$** ;
-- la limite finie $2$ à l'infini donne l'**asymptote horizontale $y = 2$**.
+**3.** La limite infinie en $3$ donne l'**asymptote verticale $x = 3$** ; la limite finie $2$ à l'infini donne l'**asymptote horizontale $y = 2$**.
 
 *(1 point)*
 
@@ -89,7 +88,7 @@ $$
 \boxed{f'(x) = \frac{-7}{(x - 3)^2} < 0}
 $$
 
-La dérivée est strictement négative sur $]-\infty\,;\,3[$ **et** sur $]3\,;\,+\infty[$ : $f$ est strictement décroissante sur chaque branche (jamais sur tout le domaine, car $f(0) = -\frac{1}{3} < 4 = f(4)$).
+La dérivée est strictement négative sur $]-\infty\,;\,3[$ **et** sur $]3\,;\,+\infty[$ : $f$ est strictement décroissante sur chaque branche (jamais sur tout le domaine, car $f(0) = -\frac{1}{3} < 9 = f(4)$).
 
 *(1 point)*
 
@@ -144,7 +143,7 @@ $$
 *(2 points — 1 point pour le TVI avec les deux valeurs signées, 1 point pour l'unicité par la monotonie)*
 
 :::methode Ce que le correcteur attend
-- La division euclidienne justifiée (ou la vérification) avant de annoncer les asymptotes.
+- La division euclidienne justifiée (ou la vérification) avant d'annoncer les asymptotes.
 - Chaque asymptote **justifiée par sa limite** : limite infinie → verticale, limite finie à l'infini → horizontale.
 - L'inéquation traitée en **un seul quotient** devant zéro (interdiction de multiplier par $x - 3$ sans connaître son signe).
 - Le nombre de solutions du dernier point donné par le TVI **et** la monotonie (existence + unicité).

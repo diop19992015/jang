@@ -52,7 +52,7 @@ Sommet $S(3\,;\,-4)$ ; axe de symétrie : la droite verticale $x = 3$. Comme $a 
 
 **3.** Comme $a > 0$ et $\Delta > 0$, $f(x) \geq 0$ **en dehors** des racines (le trinôme est positif quand on s’éloigne des racines) :
 $$
-f(x) \geq 0 \iff x \leq 1 \ \text{ou} \ x \geq 5, \quad \text{c'est-à-dire} \ x \in \,]-\infty\,;\,1\,] \cup \,]5\,;\,+\infty[.
+f(x) \geq 0 \iff x \leq 1 \ \text{ou} \ x \geq 5, \quad \text{c'est-à-dire} \ x \in \,]-\infty\,;\,1\,] \cup [\,5\,;\,+\infty[.
 $$
 Les bornes sont incluses car $f(1) = f(5) = 0$.
 
@@ -62,7 +62,7 @@ Les bornes sont incluses car $f(1) = f(5) = 0$.
 $$
 g'(x) = 3x^2 - 6x = 3x(x - 2).
 $$
-Zéros : $x = 0$ et $x = 2$. Signes : $g'(x) > 0$ sur $]-\infty\,;\,0[$ et $]2\,;\,+\infty$ ; $g'(x) < 0$ sur $]0\,;\,2[$.
+Zéros : $x = 0$ et $x = 2$. Signes : $g'(x) > 0$ sur $]-\infty\,;\,0[$ et $]2\,;\,+\infty[$ ; $g'(x) < 0$ sur $]0\,;\,2[$.
 
 Valeurs : $g(0) = 0$ et $g(2) = 8 - 12 = -4$. Limites : $g(x) \to -\infty$ en $-\infty$ et $g(x) \to +\infty$ en $+\infty$.
 
@@ -104,5 +104,5 @@ $$
 En factorisant directement en $x$ : $h(x) = (x^2 - 1)(x^2 - 9) = (x - 1)(x + 1)(x - 3)(x + 3)$ $\checkmark$
 
 :::remarque Contrôle
-La bicarrée est paire : les racines apparaissent bien par paires $\pm 1$ et $\pm 3$. C’est le signature de cette famille.
+La bicarrée est paire : les racines apparaissent bien par paires $\pm 1$ et $\pm 3$. C’est la signature de cette famille.
 :::

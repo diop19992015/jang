@@ -3,8 +3,8 @@ titre: Sujet type BAC — Nombre dérivé et étude d’un quotient
 difficulte: 3
 type: bac
 indices:
-  - Pour $f'(0)$ avec la définition, factorise $h$ dans $h^2 + 3h$.
-  - Développe $f$ sous la forme $2 - \dfrac{3}{x + 2}$ avant de dériver : c’est plus simple.
+  - Pour $f'(0)$ avec la définition, réduis au même dénominateur puis simplifie par $h$.
+  - Pour vérifier, écris $f$ sous la forme $2 - \dfrac{3}{x + 2}$ : c’est plus simple à dériver.
   - Pour la tangente en $a = -1$, calcule d’abord $f(-1)$ et $f'(-1)$.
 ---
 
@@ -78,11 +78,11 @@ $$
 
 **4.** Écrivons $f$ sous forme de somme :
 $$
-f(x) = \frac{2x + 1}{x + 2} = \frac{2(x + 2) - 3}{x + 2} = 2 - \frac{3}{x + 2} = 2 - 3(x + 2)^{-1}.
+f(x) = \frac{2x + 1}{x + 2} = \frac{2(x + 2) - 3}{x + 2} = 2 - \frac{3}{x + 2}.
 $$
-En dérivant (constante → $0$, puis puissance composée) :
+En dérivant : la constante $2$ a pour dérivée $0$ et, avec $\left(\dfrac{1}{v}\right)' = -\dfrac{v'}{v^2}$ pour $v(x) = x + 2$ :
 $$
-f'(x) = -3 \times (-1)(x + 2)^{-2} \times 1 = \frac{3}{(x + 2)^2}.
+f'(x) = -3 \times \left(-\frac{1}{(x + 2)^2}\right) = \frac{3}{(x + 2)^2}.
 $$
 
 Résultat identique à la question 3 $\checkmark$

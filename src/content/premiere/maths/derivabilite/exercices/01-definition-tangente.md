@@ -5,7 +5,7 @@ type: entrainement
 indices:
   - Pour $f'(1)$ avec la définition, calcule d’abord $f(1 + h)$ puis simplifie par $h$.
   - Pour la tangente, il te faut $f'(a)$ et $f(a)$ avec $a = 2$.
-  - Pour le quotient, applique $\dfrac{u'v - uv'}{v^2}$ avec $u(x) = 2x + 1$ et $v(x) = x - 1$.
+  - Pour le quotient, applique $\dfrac{u'v - uv'}{v^2}$ avec $u(x) = 2x + 1$ et $v(x) = x + 1$.
 ---
 
 ## Énoncé

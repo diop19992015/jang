@@ -14,7 +14,6 @@ objectifs:
 
 :::remarque À quoi ça sert au BAC ?
 Le dénombrement est le chapitre qui rapporte le plus de points pour l'effort fourni : les questions sont courtes, la méthode est fixe et les formules se résument à quelques lignes. On en trouve dans presque tous les sujets (souvent 2 à 4 points) : « combien de comités », « combien de mots », « combien de solutions », et le binôme de Newton dans les parties « algèbre ». La difficulté principale est de **choisir la bonne formule** : c'est exactement l'objet de ce chapitre.
-
 :::
 
 ## Notions élémentaires sur les ensembles
@@ -30,8 +29,8 @@ Pour un ensemble $E$ à $n$ éléments :
 Si $A$ a $m$ éléments et $B$ a $p$ éléments, alors $A \times B$ a $m \times p$ éléments (principe multiplicatif).
 :::
 
-:::remarque Ensemble vide et cardinal
-$\text{Card}(A \cup B) = \text{Card}(A) + \text{Card}(B) - \text{Card}(A \cap B)$ : c'est la formule d'exclusion-inclusion à deux ensembles, utile quand les ensembles se recouvrent.
+:::remarque Cardinal d'une réunion
+$\text{Card}(A \cup B) = \text{Card}(A) + \text{Card}(B) - \text{Card}(A \cap B)$ : c'est la formule d'inclusion-exclusion à deux ensembles, utile quand les ensembles se recouvrent.
 :::
 
 ## Arbres et tableaux
@@ -133,8 +132,8 @@ $$
 
 :::erreur Erreurs classiques
 1. Inverser $a$ et $b$ dans le développement (le terme $a^n$ est le **premier**).
-2. Oublier que les coefficients forment la **symétrie** : $\dbinom{n}{k} = \dbinom{n}{n-k}$.
-3. Calculer $\dbinom{5}{3} = \dfrac{5}{3}$ : il faut factoriels complets, pas un simple quotient.
+2. Oublier que les coefficients sont **symétriques** : $\dbinom{n}{k} = \dbinom{n}{n-k}$ (c'est aussi un moyen de vérifier son développement).
+3. Calculer $\dbinom{5}{3} = \dfrac{5}{3}$ : il faut utiliser les factorielles, $\dbinom{5}{3}=\dfrac{5!}{3!\,2!}=10$.
 :::
 
 ## Ce qu'il faut retenir

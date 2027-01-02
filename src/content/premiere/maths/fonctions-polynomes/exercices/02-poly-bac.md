@@ -28,7 +28,7 @@ $$
 
 **Partie C — Optimisation**
 
-5. On considère un rectangle dont les deux côtés supérieurs sont sur la courbe de $f$, dont la base est portée par l’axe des abscisses et qui est symétrique par rapport à l’axe de symétrie de la parabole. On note $u > 0$ la demi-largeur de ce rectangle.
+5. On considère un rectangle dont les deux sommets supérieurs sont sur la courbe de $f$, dont la base est portée par l’axe des abscisses et qui est symétrique par rapport à l’axe de symétrie de la parabole. On note $u > 0$ la demi-largeur de ce rectangle.
    - Montrer que l’aire du rectangle s’écrit $A(u) = 2u(3 - u^2)$.
    - Déterminer l’intervalle de validité de $u$.
    - Calculer $A'(u)$, dresser le tableau de variations de $A$ et donner l’aire maximale, avec les dimensions du rectangle correspondant.
@@ -116,7 +116,7 @@ u^2 < 3 \iff 0 < u < \sqrt{3}.
 $$
 
 $$
-\boxed{u \in \,]0\,;\,\sqrt{3}\,}
+\boxed{u \in \,]0\,;\,\sqrt{3}\,[}
 $$
 
 *Dérivée :* $A(u) = 6u - 2u^3$, donc
@@ -136,7 +136,7 @@ Sur $]0\,;\,\sqrt{3}[$ : $1 + u > 0$ toujours, donc le signe est celui de $1 - u
 | $A'(u)$ | | $+$ | $0$ | $-$ | |
 | $A(u)$ | $0$ | $\nearrow$ | $4$ | $\searrow$ | $0$ |
 
-Calculs : $A(0) = 0$ ; $A(1) = 2(3 - 1) = 4$ ; $A(\sqrt{3}) = 2\sqrt{3}(3 - 3) = 0$.
+Calculs : $A(1) = 2(3 - 1) = 4$ ; aux bornes (exclues), $A(u)$ tend vers $0$, car $A(0) = 0$ et $A(\sqrt{3}) = 2\sqrt{3}(3 - 3) = 0$.
 
 **Conclusion :** l’aire est **maximale pour $u = 1$**, avec
 $$

@@ -11,13 +11,13 @@ objectifs:
 ---
 
 :::remarque À quoi ça sert au BAC ?
-Le « plan d’étude » est le squelette de tous les grands exercices d’analyse du BAC : on y consacre souvent 6 à 8 points sur 10. Un plan d’étude bien exécuté (domaine, limites, parité, dérivée, variations, tracé) fait gagner des points même si le reste du sujet est difficile. C’est aussi la compétence qui permet de résoudre graphiquement des équations et des inéquations.
+Le « plan d’étude » est le squelette de tous les grands exercices d’analyse du BAC : le problème d’analyse est souvent la partie la plus lourde du barème. Un plan d’étude bien exécuté (domaine, limites, parité, dérivée, variations, tracé) fait gagner des points même si le reste du sujet est difficile. C’est aussi la compétence qui permet de résoudre graphiquement des équations et des inéquations.
 :::
 
 ## Le plan d’étude en 7 étapes
 
 :::methode Le plan type (à apprendre par cœur)
-1. **Domaine de définition** $D_f$ : dénominateurs $\neq 0$, racines $\geq 0$, logarithmes $> 0$.
+1. **Domaine de définition** $D_f$ : dénominateurs $\neq 0$, racines $\geq 0$ (et logarithmes $> 0$ en Terminale).
 2. **Parité et symétries** : $f(-x)$ comparé à $f(x)$ (si le domaine est symétrique).
 3. **Limites aux bornes du domaine** et, si nécessaire, limites aux points de discontinuité.
 4. **Dérivée** $f'(x)$, factorisée, et **signe** de $f'(x)$ (tableau de signes).
@@ -39,27 +39,27 @@ $$
 
 - $\dfrac{1}{g(x)}$ : exclure les zéros de $g$ ;
 - $\sqrt{g(x)}$ : imposer $g(x) \geq 0$ ;
-- $\ln g(x)$ : imposer $g(x) > 0$ ;
+- $\ln g(x)$ (en Terminale) : imposer $g(x) > 0$ ;
 - intersection de toutes les conditions.
 :::
 
-:::exemple Domaine de $f(x) = \dfrac{\ln x}{x - 4}$
-Il faut $x > 0$ (logarithme) et $x \neq 4$ (dénominateur). Donc
+:::exemple Domaine de $f(x) = \dfrac{\sqrt{x}}{x - 4}$
+Il faut $x \geq 0$ (racine) et $x \neq 4$ (dénominateur). Donc
 $$
-D_f = \,]0\,;\,4[ \ \cup \ ]4\,;\,+\infty[.
+D_f = [0\,;\,4[ \ \cup \ ]4\,;\,+\infty[.
 $$
 :::
 
 ## Étape 2 : parité et symétries
 
 :::formule Test
-Domaine symétrique ? sinon, ni pair ni impair. Sinon comparer $f(-x)$ à $f(x)$ et $-f(x)$.
+Si le domaine n’est pas symétrique par rapport à $0$, $f$ n’est ni paire ni impaire. Sinon, on compare $f(-x)$ à $f(x)$ et à $-f(x)$.
 
 Si $f$ est paire, on n’étudie que $x \geq 0$ : le graphe se déduit par symétrie. Si $f$ est impaire, même chose avec la symétrie par rapport à l’origine.
 :::
 
 :::remarque Gain de temps au BAC
-Détecter la parité permet de réduire la moitié du tableau : c’est un point souvent valorisé (« on exploite la parité »).
+Détecter la parité permet de réduire l’étude de moitié : c’est un point souvent valorisé (« on exploite la parité »).
 :::
 
 ## Étape 3 : les limites
@@ -82,7 +82,7 @@ La droite $y = 2$ est une **asymptote horizontale** et $x = 3$ une **asymptote v
 Diviser numérateur et dénominateur par la plus grande puissance de $x$, ou comparer les degrés : $\deg P < \deg Q \Rightarrow 0$ ; degrés égaux $\Rightarrow$ rapport des coefficients principaux.
 :::
 
-## Étape 4 et 5 : dérivée et variations
+## Étapes 4 et 5 : dérivée et variations
 
 :::formule Ce qu’il faut produire
 $f'(x)$ factorisé, tableau de signes de $f'(x)$, puis tableau de variations avec :
@@ -126,7 +126,10 @@ Ici la limite en $0^+$ vaut $-\infty$ et la limite en $+\infty$ vaut $1$ (asympt
 :::
 
 :::exemple Lecture de graphe
-Le tableau montre $f(0) = -2$, un maximum $4$ en $2$, et $\lim_{x \to +\infty} f = 1$. Alors $f(x) = 0$ admet exactement deux solutions (une entre $0$ et $2$, une au-delà), et $f(x) > 3$ sur un intervalle ouvert contenant $2$.
+Reprenons le tableau précédent : $\lim_{x \to 0^+} f = -\infty$, un maximum $4$ en $2$, et $\lim_{x \to +\infty} f = 1$.
+- $f(x) = 0$ admet exactement **une** solution, dans $]0\,;\,2[$ : après $2$, $f$ décroît de $4$ vers $1$ et reste donc strictement supérieure à $1$.
+- $f(x) = 2$ admet exactement **deux** solutions, une dans $]0\,;\,2[$ et une dans $]2\,;\,+\infty[$, car $1 < 2 < 4$.
+- $f(x) > 3$ sur un intervalle ouvert contenant $2$.
 :::
 
 ## Ce qu’il faut retenir

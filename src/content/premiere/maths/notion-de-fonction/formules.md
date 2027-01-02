@@ -42,7 +42,7 @@ $D_f$ = réunion des ensembles de définition de chaque morceau ; vérifier qu�
 
 :::formule Conditions
 $$
-\text{Pair} : f(-x) = f(x) \qquad \text{Impair} : f(-x) = -f(x)
+\text{Paire} : f(-x) = f(x) \qquad \text{Impaire} : f(-x) = -f(x)
 $$
 
 Préalable : $E$ doit être **symétrique** par rapport à $0$.
@@ -53,14 +53,14 @@ Préalable : $E$ doit être **symétrique** par rapport à $0$.
 | --- | --- | --- |
 | $x^2$, $x^4$, $\vert x\vert$, $\cos x$ | $\mathbb{R}$ (symétrique) | paire |
 | $x$, $x^3$, $\sin x$, $\dfrac{1}{x}$ | $\mathbb{R}$ ou $\mathbb{R}^*$ | impaire |
-| $x^2 + x$, $e^x$ | $\mathbb{R}$ | ni pair ni impair |
-| $\ln x$ | $]0\,;\,+\infty[$ | ni pair ni impair (domaine non symétrique) |
+| $x^2 + x$, $x + 1$ | $\mathbb{R}$ | ni paire ni impaire |
+| $\sqrt{x}$ | $[0\,;\,+\infty[$ | ni paire ni impaire (domaine non symétrique) |
 :::
 
 :::remarque Opérations sur la parité
 - paire + paire = paire ;
 - impaire + impaire = impaire ;
-- paire + impaire = ni l’un ni l’autre (sauf cas particulier) ;
+- paire + impaire = ni l’une ni l’autre (sauf cas particulier) ;
 - paire $\times$ paire = paire ; impaire $\times$ impaire = paire ; paire $\times$ impaire = impaire.
 :::
 

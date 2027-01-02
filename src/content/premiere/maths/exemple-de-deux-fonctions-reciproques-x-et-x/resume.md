@@ -21,12 +21,12 @@ $\text{Dom}(f^{-1}) = \text{Im}(f)$ et $\text{Im}(f^{-1}) = \text{Dom}(f)$.
 :::
 
 :::formule Condition d’existence
-Sur un intervalle, $f$ admet une réciproque $\iff$ $f$ est **strictement monotone** (donc bijective sur son image). Il faut toujours donner le domaine.
+Pour une fonction **continue** sur un intervalle, $f$ admet une réciproque $\iff$ $f$ est **strictement monotone** (donc bijective sur son image). Il faut toujours donner le domaine.
 :::
 
 :::formule La paire canonique (sur $[0\,;+\infty[$)
 $$
-\left(x^2\right)^{-1} = \sqrt{x} \qquad \text{et} \qquad \left(\sqrt{x}\right)^{-1} = x^2
+x \mapsto x^2 \ \text{et} \ x \mapsto \sqrt{x} \ \text{sont réciproques l'une de l'autre sur } [0\,;+\infty[
 $$
 
 Composition : $\sqrt{x^2} = x$ pour $x \geq 0$, mais $\sqrt{x^2} = |x|$ pour tout réel $x$.
@@ -44,7 +44,7 @@ Les deux courbes sont symétriques par rapport à la droite $y = x$.
 - $f$ et $f^{-1}$ ont le **même sens de variation** ;
 - $f^{-1}(f(x)) = x$ sur $\text{Dom}(f)$ et $f(f^{-1}(y)) = y$ sur $\text{Im}(f)$ ;
 - $(f^{-1})^{-1} = f$ ;
-- le point $(1\,;1)$ appartient souvent aux deux courbes ($x^2 = 1$ et $\sqrt{1} = 1$).
+- pour la paire $x^2$ et $\sqrt{x}$, les points $(0\,;0)$ et $(1\,;1)$, situés sur la droite $y = x$, appartiennent aux deux courbes.
 :::
 
 ## Méthode express

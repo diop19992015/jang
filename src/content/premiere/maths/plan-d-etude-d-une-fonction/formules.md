@@ -18,11 +18,11 @@ Respecter l’ordre : le domaine conditionne les limites, les limites conditionn
 | $\dfrac{1}{g(x)}$ | $g(x) \neq 0$ | $\dfrac{1}{x^2 - 4}$ | $\mathbb{R} \setminus \{-2\,;\,2\}$ |
 | $\sqrt{g(x)}$ | $g(x) \geq 0$ | $\sqrt{3 - x}$ | $]-\infty\,;\,3]$ |
 | $\dfrac{1}{\sqrt{g(x)}}$ | $g(x) > 0$ | $\dfrac{1}{\sqrt{x}}$ | $]0\,;\,+\infty[$ |
-| $\ln g(x)$ | $g(x) > 0$ | $\ln(x - 1)$ | $]1\,;\,+\infty[$ |
+| $\ln g(x)$ (Terminale) | $g(x) > 0$ | $\ln(x - 1)$ | $]1\,;\,+\infty[$ |
 :::
 
 :::remarque Plusieurs conditions
-On prend l’**intersection** : $\dfrac{\ln x}{x - 4}$ donne $x > 0$ et $x \neq 4$, donc $]0\,;\,4[ \cup \,]4\,;\,+\infty[$.
+On prend l’**intersection** : $\dfrac{\sqrt{x}}{x - 4}$ donne $x \geq 0$ et $x \neq 4$, donc $[0\,;\,4[ \cup \,]4\,;\,+\infty[$.
 :::
 
 ## Limites et asymptotes
@@ -58,7 +58,7 @@ Face à $\dfrac{c}{0^\pm}$, faire un tableau de signes du dénominateur : si $c 
 
 :::formule Méthode du signe
 1. Factoriser $f'(x)$ (facteur commun, trinôme du second degré).
-2. Lister les zéros des facteurs, **bornes croissantes**.
+2. Lister les zéros des facteurs, **dans l’ordre croissant**.
 3. Signe de chaque facteur (carrés toujours positifs).
 4. Signe global (nombre de facteurs négatifs).
 :::

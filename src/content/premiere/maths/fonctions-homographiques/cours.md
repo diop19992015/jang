@@ -67,7 +67,7 @@ Limites en $0$ : $\lim_{x \to 0^+} g = -\infty$ et $\lim_{x \to 0^-} g = +\infty
 
 Dérivée : $g'(x) = \dfrac{2}{x^2} > 0$ : $g$ est strictement **croissante** sur chaque branche.
 
-Tracé : deux hyperboles, dans le deuxième et le quatrième quadrant.
+Tracé : les deux branches de l’hyperbole, dans le deuxième et le quatrième quadrant.
 :::
 
 :::erreur Erreurs sur les asymptotes
@@ -100,6 +100,22 @@ Les limites sont $0$ aux deux infinis et $\pm\infty$ en $0$. Pour $k < 0$, on in
 Le signe de $\dfrac{k}{x}$ est celui de $k \times x$ : pour $k > 0$, $f(x) > 0$ si $x > 0$ et $f(x) < 0$ si $x < 0$. La courbe ne traverse jamais les asymptotes.
 :::
 
+## Le cas général $\dfrac{ax + b}{cx + d}$
+
+:::definition Fonction homographique
+Une **fonction homographique** s’écrit $f(x) = \dfrac{ax + b}{cx + d}$ avec $c \neq 0$ et $ad - bc \neq 0$ (sinon la fonction est constante là où elle est définie). Son domaine est $\mathbb{R} \setminus \left\{-\dfrac{d}{c}\right\}$.
+:::
+
+:::formule Forme réduite, asymptotes et dérivée
+- Par division, $f(x) = \dfrac{a}{c} + \dfrac{k}{cx + d}$ pour un réel $k$ à déterminer : la courbe est une hyperbole, image de celle de $x \mapsto \dfrac{1}{x}$ par une translation.
+- Asymptote verticale : $x = -\dfrac{d}{c}$ ; asymptote horizontale : $y = \dfrac{a}{c}$.
+- Dérivée : $f'(x) = \dfrac{ad - bc}{(cx + d)^2}$, de signe constant, celui de $ad - bc$.
+:::
+
+:::exemple $f(x) = \dfrac{2x + 1}{x - 3}$
+$2x + 1 = 2(x - 3) + 7$, donc $f(x) = 2 + \dfrac{7}{x - 3}$. Asymptotes : $x = 3$ et $y = 2$. Dérivée : $f'(x) = \dfrac{2 \times (-3) - 1 \times 1}{(x - 3)^2} = \dfrac{-7}{(x - 3)^2} < 0$ : $f$ est strictement décroissante sur $]-\infty\,;\,3[$ et sur $]3\,;\,+\infty[$.
+:::
+
 ## Lecture et exploitation
 
 :::formule Résolution avec $\dfrac{k}{x}$
@@ -127,3 +143,4 @@ Tableau de signes : le quotient est $\geq 0$ si $2 - x$ et $x$ ont le même sign
 - $f'(x) = -\dfrac{k}{x^2}$ : croissante si $k < 0$, décroissante si $k > 0$, sur **chaque branche séparément**.
 - Les signes des limites dépendent du signe de $k$ : $\lim_{x \to 0^+} \dfrac{k}{x} = +\infty$ si $k > 0$.
 - Les inéquations avec $\dfrac{k}{x}$ se traitent en un seul quotient et un tableau de signes.
+- Cas général $\dfrac{ax + b}{cx + d}$ : asymptotes $x = -\dfrac{d}{c}$ et $y = \dfrac{a}{c}$, dérivée $\dfrac{ad - bc}{(cx + d)^2}$.

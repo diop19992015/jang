@@ -33,13 +33,13 @@ $f(x) = b \iff x \in f^{-1}(\{b\})$.
 | --- | --- |
 | $\dfrac{1}{u}$ | $u \neq 0$ |
 | $\sqrt{u}$ | $u \geq 0$ (et $u > 0$ si au dénominateur) |
-| $\ln u$ | $u > 0$ |
+| $\ln u$ (Terminale) | $u > 0$ |
 :::
 
 :::formule Parité (domaine symétrique nécessaire)
-- **Pair** : $f(-x) = f(x)$, symétrie par rapport à l’axe des ordonnées.
-- **Impair** : $f(-x) = -f(x)$, symétrie par rapport à l’origine.
-- Sinon : **ni pair ni impair**.
+- **Paire** : $f(-x) = f(x)$, symétrie par rapport à l’axe des ordonnées.
+- **Impaire** : $f(-x) = -f(x)$, symétrie par rapport à l’origine.
+- Sinon : **ni paire ni impaire**.
 :::
 
 :::formule Cas particuliers
@@ -73,4 +73,4 @@ $f(x) = b \iff x \in f^{-1}(\{b\})$.
 - **Image réciproque** $f^{-1}(B)$ : ensemble des antécédents des éléments de $B$.
 - **Ensemble d’arrivée** $F$ : ensemble où vivent les images.
 - **Graphe** : ensemble des points $M(x\,;\,f(x))$.
-- **Parité** : pair ($f(-x)=f(x)$), impair ($f(-x)=-f(x)$), ou ni l’un ni l’autre.
+- **Parité** : paire ($f(-x)=f(x)$), impaire ($f(-x)=-f(x)$), ou ni l’une ni l’autre.

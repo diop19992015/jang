@@ -162,22 +162,24 @@ ce qui rend $f$ continue au point $1$.
 :::
 
 :::methode Prolonger une fonction par continuité
-1. Simplifier l’expression pour lever la indétermination.
+1. Simplifier l’expression pour lever l’indétermination.
 2. Calculer $\lim_{x \to a} f(x) = l$.
 3. Définir $f(a) := l$ : la fonction étendue est alors continue en $a$.
 :::
 
 :::erreur Limite existe ≠ fonction continue
-Si $\lim_{x \to 2} \dfrac{1}{(x-2)^2} = +\infty$, la limite n’existe pas comme réel : ce n’est pas une limite finie. En revanche, si $\lim_{x \to 2} g(x) = 5$ mais que $g(2)$ n’est pas définie, la limite **existe** et vaut $5$ : c’est le prolongement par continuité qui complètera $g$.
+Si $\lim_{x \to 2} \dfrac{1}{(x-2)^2} = +\infty$, la limite n’existe pas comme réel : ce n’est pas une limite finie. En revanche, si $\lim_{x \to 2} g(x) = 5$ mais que $g(2)$ n’est pas définie, la limite **existe** et vaut $5$ : c’est le prolongement par continuité qui complétera $g$.
 :::
 
 ## Théorème des valeurs intermédiaires
 
 :::formule Théorème des valeurs intermédiaires (TVI)
-Soit $f$ continue sur un intervalle $I$ et $a, b \in I$ avec $a < b$. Pour tout réel $k$ compris **entre** $f(a)$ et $f(b)$, il existe $c \in \,]a\,;\,b[$ tel que
+Soit $f$ continue sur un intervalle $I$ et $a, b \in I$ avec $a < b$. Pour tout réel $k$ compris **entre** $f(a)$ et $f(b)$, il existe $c \in [a\,;\,b]$ tel que
 $$
 f(c) = k.
 $$
+
+Si $k$ est **strictement** compris entre $f(a)$ et $f(b)$, on peut prendre $c \in \,]a\,;\,b[$.
 :::
 
 :::formule Cas d’existence de solution (très utilisé au BAC)
@@ -216,5 +218,5 @@ Le TVI garantit l’**existence**, jamais le nombre exact de solutions. Une fonc
 - La limite en $a$ existe **si et seulement si** les deux limites latérales existent et sont égales.
 - À l’infini, un rapport de polynômes se traite par les **degrés** : $\deg P < \deg Q \Rightarrow 0$ ; degrés égaux $\Rightarrow$ rapport des coefficients principaux.
 - Formes indéterminées $\dfrac{0}{0}$ et $\dfrac{\infty}{\infty}$ : rationaliser, factoriser ou diviser par $x^n$ — jamais de « règle » directe.
-- Continuer en $a$ : $f(a)$ existe, la limite existe, et elles sont **égales** ; sinon, prolonger par continuité en posant $f(a) = l$.
+- Continuité en $a$ : $f(a)$ existe, la limite existe, et elles sont **égales** ; sinon, prolonger par continuité en posant $f(a) = l$.
 - TVI : fonction continue + intervalle + valeur intermédiaire $\Rightarrow$ existence ; signes contraires aux bornes $\Rightarrow$ existence de racine.

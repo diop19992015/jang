@@ -65,7 +65,7 @@ $$
 f(x) = \frac{\sqrt{x + 5} - 3}{x - 4} = \frac{\dfrac{\sqrt{x + 5}}{x} - \dfrac{3}{x}}{1 - \dfrac{4}{x}} = \frac{\sqrt{\dfrac{1}{x} + \dfrac{5}{x^2}} - \dfrac{3}{x}}{1 - \dfrac{4}{x}}.
 $$
 
-Or $\dfrac{1}{x} \to 0$, $\dfrac{5}{x^2} \to 0$, $\dfrac{3}{x} \to 0$ et $\dfrac{4}{x} \to 0$ quand $x \to +\infty$. De plus, $x + 5 \to +\infty$ et la fonction racine étant croissante, $\sqrt{x + 5} \to +\infty$, donc $\sqrt{\dfrac{1}{x} + \dfrac{5}{x^2}} = \dfrac{\sqrt{x+5}}{x} \to 0$ (le numérateur croît comme $\sqrt{x}$, plus lentement que le dénominateur $x$). Donc
+On a utilisé $\dfrac{\sqrt{x + 5}}{x} = \sqrt{\dfrac{x + 5}{x^2}} = \sqrt{\dfrac{1}{x} + \dfrac{5}{x^2}}$ (valable car $x > 0$). Or $\dfrac{1}{x} \to 0$, $\dfrac{5}{x^2} \to 0$, $\dfrac{3}{x} \to 0$ et $\dfrac{4}{x} \to 0$ quand $x \to +\infty$ ; la fonction racine étant continue en $0$, $\sqrt{\dfrac{1}{x} + \dfrac{5}{x^2}} \to 0$. Donc
 $$
 \lim_{x \to +\infty} f(x) = \frac{0 - 0}{1 - 0} = 0.
 $$
@@ -98,7 +98,7 @@ $$
 \lim_{x \to 0} g(x) = \frac{1}{\sqrt{9} + 3} = \frac{1}{6}.
 $$
 
-La limite existe et est finie : $g$ est **prolongeable par continuité en $0$** si et seulement si $g(0)$ vaut cette limite, c’est-à-dire
+La limite existe et est finie : $g$ est **continue en $0$** si et seulement si $g(0)$ est égal à cette limite, c’est-à-dire
 $$
 \boxed{k = \frac{1}{6}}.
 $$
@@ -134,9 +134,9 @@ La largeur finale est $0{,}5 - 0{,}4375 = 0{,}0625 < 0{,}1$ : la précision dema
 
 De plus, $h'(x) = 3x^2 + 2 > 0$ sur $\mathbb{R}$ : $h$ est strictement croissante, donc la solution est **unique**. Elle vérifie
 $$
-\boxed{0{,}44 < c < 0{,}50}
+\boxed{0{,}4375 < c < 0{,}5}
 $$
-(à $0{,}1$ près, $c \approx 0{,}45$).
+donc $0{,}4 < c < 0{,}5$ : $0{,}4$ est une valeur approchée de $c$ à $0{,}1$ près par défaut (la calculatrice donne $c \approx 0{,}453$).
 
 *(4 points — 1 point continuité, 1 point TVI avec signes, 2 points dichotomie et conclusion)*
 

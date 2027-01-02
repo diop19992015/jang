@@ -20,7 +20,7 @@ $$
 1. Justifier que $f$ admet une fonction réciproque $f^{-1}$, puis donner le domaine et l'image de $f^{-1}$.
 2. Calculer $f^{-1}(9)$ et $f^{-1}\left(\dfrac{1}{4}\right)$.
 3. De même, justifier que $h$ admet une réciproque $h^{-1}$ et donner son expression.
-4. Le point $B(9\,;3)$ appartient-il à la courbe de $f^{-1}$ ? Quel point de la courbe de $h^{-1}$ en est le symétrique par rapport à $y = x$ ?
+4. Le point $B(9\,;3)$ appartient-il à la courbe de $f^{-1}$ ? Donner son symétrique par rapport à la droite $y = x$ et préciser à quelle courbe il appartient. Même question avec le point $C(9\,;-3)$ et la courbe de $h^{-1}$.
 5. Calculer $\sqrt{(-5)^2}$ puis expliquer pourquoi la réciproque de $x \mapsto x^2$ sur $\mathbb{R}$ n'existe pas.
 
 ## Solution
@@ -46,7 +46,7 @@ $$
 \boxed{f^{-1}\left(\frac{1}{4}\right) = \frac{1}{2}}
 $$
 
-**3. Réciroque de $h$.**
+**3. Réciproque de $h$.**
 
 Sur $]-\infty\,;0]$, $h(x) = x^2$ est **strictement décroissante** (le polynôme décroît jusqu'au sommet d'abscisse $0$) : elle est donc injective, et son image est $[0\,;+\infty[$ (elle vaut $0$ en $0$ et tend vers $+\infty$ quand $x \to -\infty$).
 
@@ -67,7 +67,9 @@ Le symétrique de $B(9\,;3)$ par rapport à la droite $y = x$ s'obtient en écha
 $$
 \boxed{A(3\,;9)}
 $$
-Et bien sûr $A(3\,;9) \in \mathcal{C}_h$ puisque $3^2 = 9$ avec $3 \in \,]-\infty\,;0]$… **attention** : $3 \notin \,]-\infty\,;0]$. En réalité, $(3\,;9)$ n'appartient pas à la courbe de $h$ mais à celle de $f$ : le symétrique de $(9\,;3) \in \mathcal{C}_{f^{-1}}$ est $(3\,;9) \in \mathcal{C}_f$, ce qui est cohérent puisque $f^{-1}$ est la réciproque de $f$.
+Il appartient à la courbe de $f$ ($3 \geq 0$ et $3^2 = 9$), ce qui est cohérent puisque $f^{-1}$ est la réciproque de $f$. Attention : il n'est pas sur la courbe de $h$, car $3 \notin \,]-\infty\,;0]$.
+
+De même, $h^{-1}(9) = -\sqrt{9} = -3$ : le point $C(9\,;-3)$ appartient à la courbe de $h^{-1}$. Son symétrique par rapport à $y = x$ est $(-3\,;9)$, qui appartient à la courbe de $h$ puisque $-3 \leq 0$ et $(-3)^2 = 9$.
 
 **5. Pourquoi pas de réciproque sur $\mathbb{R}$.**
 

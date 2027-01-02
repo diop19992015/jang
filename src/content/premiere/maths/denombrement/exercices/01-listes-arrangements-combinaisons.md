@@ -16,7 +16,7 @@ Une école organise un concours avec $8$ élèves finalistes.
 2. Combien de **comités de $4$ personnes** peut-on former parmi ces $8$ élèves, si l’ordre dans le comité n’a pas d’importance ?
 3. Combien de **mots de 3 lettres** peut-on former avec les lettres $A$, $B$, $C$, $D$, $E$ si les répétitions sont autorisées ?
 4. Combien de **mots de 3 lettres** peut-on former avec les lettres $A$, $B$, $C$, $D$, $E$ si les lettres doivent être **distinctes** et l’ordre compte ?
-5. Combien de **équipes de 3 élèves** (sans classement) peut-on former avec les $5$ lettres de l’alphabet ci-dessus ? Comparer au résultat précédent.
+5. Combien de **groupes de 3 lettres distinctes** (sans ordre) peut-on former avec les lettres $A$, $B$, $C$, $D$, $E$ ? Comparer au résultat précédent.
 6. Parmi les $8$ finalistes, on choisit $2$ élèves pour une mission. Combien de paires possibles ?
 
 ## Solution
@@ -53,14 +53,14 @@ $$
 A_5^3 = 5 \times 4 \times 3 = \boxed{60}
 $$
 
-**5. Équipes de 3 (sans classement).**
+**5. Groupes de 3 lettres (sans ordre).**
 
 Un groupe sans classement : **combinaison** :
 $$
 \binom{5}{3} = \frac{5!}{3!\,2!} = \frac{5 \times 4}{2 \times 1} = \boxed{10}
 $$
 
-*Comparaison :* on trouve $60$ mots (ordre compté) contre $10$ équipes (sans ordre) : le rapport est $60 = 10 \times 3!$, ce qui est cohérent puisque chaque groupe de 3 lettres se classe de $3! = 6$ manières différentes.
+*Comparaison :* on trouve $60$ mots (ordre compté) contre $10$ groupes (sans ordre) : le rapport est $60 = 10 \times 3!$, ce qui est cohérent puisque chaque groupe de 3 lettres se classe de $3! = 6$ manières différentes.
 
 **6. Paires parmi 8 élèves.**
 
@@ -69,5 +69,6 @@ $$
 \binom{8}{2} = \frac{8 \times 7}{2 \times 1} = \boxed{28}
 $$
 
-:::remarque La question de méthodeAvant tout calcul, écris sur ta copie : « ordre : oui/non ; répétition : oui/non ». Cela suffit à choisir entre $n^p$, $A_n^p$ et $\dbinom{n}{p}$ — et c'est souvent un point de barème.
+:::remarque La question de méthode
+Avant tout calcul, écris sur ta copie : « ordre : oui/non ; répétition : oui/non ». Cela suffit à choisir entre $n^p$, $A_n^p$ et $\dbinom{n}{p}$ — et c'est souvent un point de barème.
 :::

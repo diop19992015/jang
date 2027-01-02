@@ -5,7 +5,7 @@ type: entrainement
 indices:
   - Commence par le domaine : dénominateur non nul, puis regarde la parité.
   - Utilise la division euclidienne ou la comparaison des degrés pour la limite à l’infini.
-  - Factorise $f'(x)$ : fais d’abord apparaître le facteur commun $x^2$.
+  - Pour $f'(x)$, écris $f(x) = x + \dfrac{1}{x}$, réduis au même dénominateur puis factorise le numérateur $x^2 - 1$.
 ---
 
 ## Énoncé
@@ -53,9 +53,9 @@ $$
 $$
 f(x) = \frac{x^2 + 1}{x} = x + \frac{1}{x}.
 $$
-Or $\dfrac{1}{x} \to 0$, donc $f(x) \sim x$ : plus rigoureusement, $\lim_{x \to +\infty} \left(x + \dfrac{1}{x}\right) = +\infty$ et $\lim_{x \to -\infty} f(x) = -\infty$ (somme d’une limite $\mp\infty$ et d’une limite $0$).
+Or $\dfrac{1}{x} \to 0$, donc $\lim_{x \to +\infty} \left(x + \dfrac{1}{x}\right) = +\infty$ et $\lim_{x \to -\infty} f(x) = -\infty$ (somme d’une limite $\mp\infty$ et d’une limite $0$).
 
-Il n’y a donc **pas d’asymptote horizontale**, mais $f(x) \to \pm\infty$ : la droite $y = x$ se comporte comme une asymptote oblique (le graphe s’en approche car $f(x) - x = \dfrac{1}{x} \to 0$).
+Il n’y a donc **pas d’asymptote horizontale**. En revanche, $f(x) - x = \dfrac{1}{x} \to 0$ en $\pm\infty$ : la courbe se rapproche de la droite $y = x$, qui est une **asymptote oblique**.
 
 *Asymptotes :* $x = 0$ est une **asymptote verticale** (limites $\pm\infty$), et $y = x$ est une **asymptote oblique**.
 
@@ -77,8 +77,8 @@ Le dénominateur $x^2$ est toujours $> 0$ (pour $x \neq 0$) : le signe de $f'$ e
 
 | $x$ | $-\infty$ | | $-1$ | | $0$ | | $1$ | | $+\infty$ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| $f'(x)$ | | $+$ | $0$ | $-$ | ind. | $-$ | $0$ | $+$ | |
-| $f(x)$ | $-\infty$ | $\nearrow$ | $-2$ | $\searrow$ | $-\infty$ | $+\infty$ | $\nearrow$ | $2$ | $+\infty$ |
+| $f'(x)$ | | $+$ | $0$ | $-$ | $\Vert$ | $-$ | $0$ | $+$ | |
+| $f(x)$ | $-\infty$ | $\nearrow$ | $-2$ | $\searrow$ | $-\infty \Vert +\infty$ | $\searrow$ | $2$ | $\nearrow$ | $+\infty$ |
 
 Valeurs : $f(-1) = \dfrac{1 + 1}{-1} = -2$ et $f(1) = \dfrac{1 + 1}{1} = 2$. Limites en $0$ : $-\infty$ à gauche, $+\infty$ à droite.
 

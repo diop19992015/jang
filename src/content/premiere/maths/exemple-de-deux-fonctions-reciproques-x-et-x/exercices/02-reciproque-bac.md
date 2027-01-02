@@ -4,7 +4,7 @@ difficulte: 3
 type: bac
 indices:
   - $f$ est strictement croissante sur $[0\,;+\infty[$ : elle est donc bijective et admet une réciproque.
-  - Pour calculer $f^{-1}(7)$, résous $x^2 = 7$ en ne gardant que les valeurs de l'image de $f$.
+  - Pour calculer $f^{-1}(7)$, résous $x^2 = 7$ en ne gardant que la solution positive.
   - La symétrie par rapport à $y = x$ échange abscisse et ordonnée : $A(a\,;b)$ devient $B(b\,;a)$.
 ---
 
@@ -92,7 +92,7 @@ Symétrique de $A(3\,;9)$ par rapport à $D$ : la perpendiculaire à $D$ (de pen
 $$
 -x + 10 = x + 6 \iff 2x = 4 \iff x = 2, \quad y = 8.
 $$
-Le point de milieu est $M(2\,;8)$. Si $A'(x'\,;y')$ est le symétrique :
+Le point $M(2\,;8)$ est le milieu de $[AA']$. Si $A'(x'\,;y')$ est le symétrique :
 $$
 \frac{3 + x'}{2} = 2 \Rightarrow x' = 1, \qquad \frac{9 + y'}{2} = 8 \Rightarrow y' = 7.
 $$
@@ -102,10 +102,6 @@ $$
 $$
 
 *Vérification :* le milieu de $[AA']$ est $\left(\dfrac{3+1}{2}\,;\dfrac{9+7}{2}\right) = (2\,;8) = M$, qui est bien sur $D$ ($-2 + 10 = 8$) ; et $\overrightarrow{AA'} = (-2\,;-2)$ a pour pente $1$, donc $(AA')$ est perpendiculaire à $D$ (pente $-1$). Le point $A'$ n'a pas à être sur $D$ : il est de l'autre côté de la droite, à la même distance que $A$.
-
-$$
-\boxed{A'(1\,;7)}
-$$
 
 *(2 points)*
 

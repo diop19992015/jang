@@ -6,7 +6,7 @@ f : I \to J \text{ bijective} \quad \Longrightarrow \quad \exists\, f^{-1} : J \
 $$
 :::
 
-:::formule Régles de composition
+:::formule Règles de composition
 $$
 f^{-1}(f(x)) = x \ \ \forall x \in \text{Dom}(f) \qquad f(f^{-1}(y)) = y \ \ \forall y \in \text{Im}(f)
 $$
@@ -19,7 +19,7 @@ $$
 :::
 
 :::remarque Condition d’existence
-- Sur un intervalle : $f$ admet une réciproque si et seulement si $f$ est **strictement monotone**.
+- Pour une fonction continue sur un intervalle : $f$ admet une réciproque si et seulement si $f$ est **strictement monotone**.
 - Sur $\mathbb{R}$ : $x^2$ n’est pas injective ($(-2)^2 = 2^2$) → **pas de réciproque** sans restreindre le domaine.
 :::
 
@@ -93,5 +93,5 @@ Entre $0$ et $1$, « élever au carré rapproche de $0$ », « extraire la racin
 
 :::formule Comparaison avec $y = x$
 - $x^2 = x \iff x = 0$ ou $x = 1$ ;
-- $\sqrt{x} = x \iff x = 0$ ou $x = 1$ (même solutions, par symétrie).
+- $\sqrt{x} = x \iff x = 0$ ou $x = 1$ (mêmes solutions, par symétrie).
 :::

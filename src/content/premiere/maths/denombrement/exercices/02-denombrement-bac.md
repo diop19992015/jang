@@ -3,7 +3,7 @@ titre: Sujet type BAC — Dénombrement : comités, mots et binôme
 difficulte: 3
 type: bac
 indices:
-  - Pour les délégations, la mission 1 et la mission 2 forment deux cas exclusifs : additionne.
+  - Pour les délégations, demande-toi si les rôles sont distincts (arrangement) ou non (combinaison).
   - Pour le nombre de mots, distingue « lettres distinctes » (arrangement) de « répétition autorisée » (p-liste).
   - Pour le coefficient, utilise la formule du binôme de Newton avec $n = 6$.
 ---
@@ -24,7 +24,7 @@ On considère l'alphabet $\mathcal{A} = \{A\,;B\,;C\,;D\,;E\,;F\}$ (6 lettres).
 
 4. Combien de **mots de 5 lettres** peut-on former si les répétitions sont **autorisées** ?
 5. Combien de **mots de 5 lettres** peut-on former si les lettres doivent être **toutes différentes** et l'ordre compte ?
-6. Combien de **comités de 5 lettres** (groupes de 5 lettres, sans ordre) peut-on former si les lettres doivent être toutes différentes ?
+6. Combien de **groupes de 5 lettres** (sans ordre) peut-on former si les lettres doivent être toutes différentes ?
 
 **Partie C — Binôme de Newton**
 
@@ -117,7 +117,7 @@ $$
 :::methode Ce que le correcteur attend
 - L’**identification** du type de dénombrement écrite sur la copie (« groupe sans ordre → combinaison », « rôles distincts → arrangement », « répétition → $n^p$ »).
 - Le **principe multiplicatif** explicité (étapes du calcul : $4 \times 3$).
-- Les factoriels **simplifiées** visiblement (pas besoin de calculer $10!$).
+- Les factorielles **simplifiées** visiblement (pas besoin de calculer $10!$).
 - Le binôme développé avec **tous les coefficients** et vérification par la somme $= 2^6$.
 - Les résultats toujours **entiers et cohérents** : $\binom{10}{4} = 210 \leq A_{10}^4 = 5040 \leq 10^4$.
 :::

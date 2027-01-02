@@ -68,11 +68,12 @@ f \text{ continue en } a \iff a \in D_f \ \text{et} \ \lim_{x \to a} f(x) = f(a)
 $$
 :::
 
-:::formule Continuité en un sens aux bornes
-$f$ continue sur $[a\,;\,b[$ :
+:::formule Continuité aux bornes
+$f$ est continue sur $[a\,;\,b[$ si elle est continue en tout point de $]a\,;\,b[$ et si
 $$
-\lim_{x \to a^+} f(x) = f(a) \qquad \text{et} \qquad \lim_{x \to b^-} f(x) \text{ finie}
+\lim_{x \to a^+} f(x) = f(a).
 $$
+Aucune condition n’est demandée en $b$, qui est exclu de l’intervalle.
 :::
 
 :::formule Ensembles de continuité des usuelles
@@ -98,8 +99,10 @@ $$
 :::formule TVI
 $f$ continue sur $[a\,;\,b]$, $a < b$, et $k$ compris entre $f(a)$ et $f(b)$ :
 $$
-\exists \, c \in \,]a\,;\,b[ \ : \ f(c) = k
+\exists \, c \in [a\,;\,b] \ : \ f(c) = k
 $$
+
+Si $k$ est strictement entre $f(a)$ et $f(b)$, alors $c \in \,]a\,;\,b[$.
 :::
 
 :::formule Version « racine » (la plus utilisée)

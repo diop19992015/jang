@@ -91,7 +91,7 @@ Signe : $+$ sur $]-\infty\,;\,-2[ \cup \,]-1\,;\,1[ \cup \,]2\,;\,+\infty[$, $-$
 :::
 
 :::remarque Économie grâce à la parité
-On n’étudie que $x \geq 0$ : le reste du tableau se déduit par symétrie par rapport à l’axe des ordonnées. Maximum local en $x = 0$ (si $a > 0$ : c’est un maximum par rapport aux deux flèches qui descendent… à vérifier sur le tableau).
+On n’étudie que $x \geq 0$ : le reste du tableau se déduit par symétrie par rapport à l’axe des ordonnées. Avec $a > 0$ et $b < 0$ (cas de $x^4 - 5x^2 + 4$), $f$ admet un maximum local en $x = 0$ et deux minimums en $x = \pm\sqrt{-\dfrac{b}{2a}}$ ; on le vérifie toujours sur le tableau de variations.
 :::
 
 :::formule Dérivée d’une bicarrée

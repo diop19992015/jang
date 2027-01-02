@@ -12,7 +12,7 @@ objectifs:
 ---
 
 :::remarque À quoi ça sert au BAC ?
-Toute l’analyse du BAC repose sur le vocabulaire de la fonction : ensemble de définition, image, antécédent, parité. Une question de type « donner $f(-2)$ », « résoudre $f(x) = 5$ » ou « dire si $f$ est pair, impair ou ni l’un ni l’autre » tombe presque chaque année, souvent en début de sujet. Maîtriser ces notions permet de gagner des points rapides et d’aborder l’étude de fonction avec les bons réflexes.
+Toute l’analyse du BAC repose sur le vocabulaire de la fonction : ensemble de définition, image, antécédent, parité. Une question de type « donner $f(-2)$ », « résoudre $f(x) = 5$ » ou « dire si $f$ est paire, impaire ou ni l’une ni l’autre » tombe presque chaque année, souvent en début de sujet. Maîtriser ces notions permet de gagner des points rapides et d’aborder l’étude de fonction avec les bons réflexes.
 :::
 
 ## Qu’est-ce qu’une fonction ?
@@ -20,7 +20,7 @@ Toute l’analyse du BAC repose sur le vocabulaire de la fonction : ensemble de 
 :::definition Fonction numérique
 Soient deux ensembles $E$ et $F$. Une **fonction** $f$ de $E$ dans $F$ associe à **chaque** élément $x$ de $E$ **un unique** élément $f(x)$ de $F$.
 
-$E$ est l’**ensemble de définition** (ou d’arrivée, on écrit $f : E \to F$) et $F$ est l’**ensemble d’arrivée** (ou de codéfinition).
+$E$ est l’**ensemble de départ** (ici l’ensemble de définition) et $F$ est l’**ensemble d’arrivée** ; on écrit $f : E \to F$.
 :::
 
 :::erreur Deux critères à ne pas oublier
@@ -30,7 +30,7 @@ $E$ est l’**ensemble de définition** (ou d’arrivée, on écrit $f : E \to F
 
 :::exemple Fonction et non-fonction
 - $f(x) = x^2$ avec $f : \mathbb{R} \to \mathbb{R}$ : c’est une fonction (chaque réel a un unique carré).
-- « $x$ tel que $x^2 = 4$ » avec $f : \mathbb{R} \to \mathbb{R}$ : ce n’est **pas** une fonction, car $2$ et $-2$ auraient chacun deux images (on doit préciser une branche).
+- La relation qui, à un réel $y \geq 0$, associe les réels $x$ tels que $x^2 = y$ n’est **pas** une fonction : au nombre $4$, elle associe deux nombres, $2$ et $-2$. En ne gardant que la solution positive, on obtient une fonction : $y \mapsto \sqrt{y}$.
 :::
 
 :::remarque Vocabulaire à connaître
@@ -83,8 +83,8 @@ L’ensemble de définition est l’ensemble des réels pour lesquels l’expres
 | --- | --- | --- |
 | $\dfrac{1}{u}$ | $u \neq 0$ | zéros du dénominateur |
 | $\sqrt{u}$ | $u \geq 0$ | $x$ tels que $u(x) < 0$ |
-| $\ln u$ | $u > 0$ | $x$ tels que $u(x) \leq 0$ |
-| $u^v$ (exposant réel) | $u > 0$ | $x$ tels que $u(x) \leq 0$ |
+| $\dfrac{1}{\sqrt{u}}$ | $u > 0$ | $x$ tels que $u(x) \leq 0$ |
+| $\ln u$ (vue en Terminale) | $u > 0$ | $x$ tels que $u(x) \leq 0$ |
 :::
 
 :::exemple Déterminer un ensemble de définition
@@ -93,16 +93,18 @@ $$
 D_f = \ ]2\,;\,+\infty[.
 $$
 
-$g(x) = \ln(3 - x)$ : il faut $3 - x > 0$, soit $x < 3$, donc $D_g = \ ]-\infty\,;\,3[$.
+$g(x) = \sqrt{3 - x}$ : il faut $3 - x \geq 0$, soit $x \leq 3$, donc $D_g = \ ]-\infty\,;\,3]$.
+
+$h(x) = \dfrac{x + 1}{x^2 - 4}$ : il faut $x^2 - 4 \neq 0$, soit $x \neq -2$ et $x \neq 2$, donc $D_h = \mathbb{R} \setminus \{-2\,;\,2\}$.
 :::
 
 :::erreur Piège du dénominateur nul
-Pour $\dfrac{x}{x-1}$, on exclut $x = 1$ même si le numérateur s’annule aussi (ex : $\dfrac{x-1}{x-1}$ vaut $1$ sauf en $1$, où elle n’est pas définie). L’ensemble de définition se lit **avant** toute simplification.
+Pour $\dfrac{x}{x-1}$, on exclut $x = 1$. On l’exclut même quand le numérateur s’annule aussi : $\dfrac{x-1}{x-1}$ vaut $1$ partout sauf en $1$, où elle n’est pas définie. L’ensemble de définition se lit **avant** toute simplification.
 :::
 
 ## Parité d’une fonction
 
-:::definition Fonction pair et impair
+:::definition Fonction paire, fonction impaire
 Soit $f$ définie sur un ensemble $E$ **symétrique** par rapport à $0$ (c’est-à-dire $x \in E \Rightarrow -x \in E$).
 
 - $f$ est **paire** si $f(-x) = f(x)$ pour tout $x \in E$ : son graphe est **symétrique par rapport à l’axe des ordonnées**.
@@ -110,20 +112,20 @@ Soit $f$ définie sur un ensemble $E$ **symétrique** par rapport à $0$ (c’es
 :::
 
 :::methode Tester la parité en 3 étapes
-1. Vérifier que $E$ est symétrique ($x \in E \Rightarrow -x \in E$). Si ce n’est pas le cas, la fonction **n’est ni pair ni impair**.
+1. Vérifier que $E$ est symétrique ($x \in E \Rightarrow -x \in E$). Si ce n’est pas le cas, la fonction **n’est ni paire ni impaire**.
 2. Calculer $f(-x)$.
-3. Comparer à $f(x)$ et $-f(x)$ : égalité avec l’un → pair/impair ; avec aucun des deux → **ni pair ni impair**.
+3. Comparer à $f(x)$ et $-f(x)$ : égalité avec l’un → paire/impaire ; avec aucun des deux → **ni paire ni impaire**.
 :::
 
 :::exemple Exemples de parité
 - $f(x) = x^2$ sur $\mathbb{R}$ : $f(-x) = (-x)^2 = x^2 = f(x)$ → **paire**.
 - $g(x) = x^3$ sur $\mathbb{R}$ : $g(-x) = -x^3 = -g(x)$ → **impaire**.
-- $h(x) = x^2 + x$ : $h(-x) = x^2 - x$, qui n’est ni $h(x)$ ni $-h(x)$ → **ni pair ni impair**.
-- $k(x) = \dfrac{1}{x-1}$ sur $\mathbb{R} \setminus \{1\}$ : l’ensemble n’est pas symétrique ($1$ manque mais $-1$ est dedans) → **ni pair ni impair** sans même calculer.
+- $h(x) = x^2 + x$ : $h(-x) = x^2 - x$, qui n’est ni $h(x)$ ni $-h(x)$ → **ni paire ni impaire**.
+- $k(x) = \dfrac{1}{x-1}$ sur $\mathbb{R} \setminus \{1\}$ : l’ensemble n’est pas symétrique ($1$ manque mais $-1$ est dedans) → **ni paire ni impaire** sans même calculer.
 :::
 
 :::piege Le test rapide qui sauve
-Avant tout calcul, regarde le **domaine** : si $E$ n’est pas symétrique, la fonction n’est ni pair ni impair. C’est la réponse attendue dans la plupart des questions pièges du BAC (fonctions avec $\sqrt{x}$ ou $\ln x$).
+Avant tout calcul, regarde le **domaine** : si $E$ n’est pas symétrique, la fonction n’est ni paire ni impaire. C’est la réponse attendue dans la plupart des questions pièges du BAC (fonctions avec $\sqrt{x}$, par exemple).
 :::
 
 :::remarque Combinaisons de parités
@@ -145,9 +147,9 @@ Si la courbe croise l’horizontale $y = 2$ en $x = -1$ et $x = 3$, et que la co
 
 ## Ce qu’il faut retenir
 
-- Une fonction associe à **chaque** élément du domaine **un unique** antécédent image.
+- Une fonction associe à **chaque** élément du domaine **une unique** image.
 - $f(A)$ est l’ensemble des images, $f^{-1}(B)$ l’ensemble des antécédents des éléments de $B$.
-- L’ensemble de définition se déduit des conditions : dénominateur $\neq 0$, racine $\geq 0$ (ou $> 0$ au dénominateur), logarithme $> 0$.
+- L’ensemble de définition se déduit des conditions : dénominateur $\neq 0$, racine $\geq 0$ (ou $> 0$ au dénominateur), logarithme $> 0$ (en Terminale).
 - Résoudre $f(x) = b$, c’est trouver $f^{-1}(\{b\})$ : un, plusieurs ou aucun antécédent.
-- Parité : tester $f(-x)$ **après** avoir vérifié la symétrie du domaine ; sinon, « ni pair ni impair ».
+- Parité : tester $f(-x)$ **après** avoir vérifié la symétrie du domaine ; sinon, « ni paire ni impaire ».
 - Le graphe donne visuellement images, antécédents, inéquations et symétries.

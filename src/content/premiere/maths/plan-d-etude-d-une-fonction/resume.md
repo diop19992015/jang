@@ -35,7 +35,7 @@ $$
 \lim_{x \to 3^+} \frac{1}{x - 3} = +\infty \qquad \lim_{x \to 3^-} \frac{1}{x - 3} = -\infty
 $$
 $$
-\frac{\deg P < \deg Q}{x \to \pm\infty} \Rightarrow 0 \qquad \deg P = \deg Q \Rightarrow \frac{a_n}{b_m}
+\text{En } \pm\infty : \ \deg P < \deg Q \Rightarrow 0 \qquad \deg P = \deg Q \Rightarrow \frac{a_n}{b_m}
 $$
 :::
 
@@ -61,8 +61,8 @@ Les **limites** figurent dans la ligne $f(x)$ aux bornes.
 
 ## Méthode express
 
-1. **Domaine** : écrire $D_f$ avec justification (logarithme, racine, dénominateur).
-2. **Parité** : si domaine symétrique, calculer $f(-x)$ ; sinon « ni pair ni impair ».
+1. **Domaine** : écrire $D_f$ avec justification (dénominateur, racine, logarithme en Terminale).
+2. **Parité** : si domaine symétrique, calculer $f(-x)$ ; sinon « ni paire ni impaire ».
 3. **Limites** : bornes du domaine + points exclus + $\pm\infty$ ; en déduire les asymptotes.
 4. **Dérivée** : calculer, factoriser, faire le tableau de signes.
 5. **Variations** : un seul tableau avec signes, valeurs et limites.
@@ -80,7 +80,7 @@ Les **limites** figurent dans la ligne $f(x)$ aux bornes.
 ## Vocabulaire
 
 - **Plan d’étude** : succession ordonnée d’étapes décrivant entièrement une fonction.
-- **Asymptote verticale / horizontale** : droite approchée par la courbe aux bornes ($\pm\infty$) ou à l’infini (limite finie).
+- **Asymptote verticale** : droite $x = a$ quand $f$ tend vers $\pm\infty$ en $a$ ; **asymptote horizontale** : droite $y = \ell$ quand $f$ tend vers $\ell$ (finie) en $\pm\infty$.
 - **Branche** : morceau de courbe entre deux discontinuités.
 - **Tangente horizontale** : tangente de pente $0$ (en un point où $f'(x) = 0$).
 - **Point remarquable** : extrême, intersection avec les axes.
