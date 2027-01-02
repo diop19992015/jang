@@ -11,8 +11,8 @@ objectifs:
   - Dégager les règles, les valeurs et les conséquences de leur non-respect
 ---
 
-:::remarque À quoi ça sert au BAC ?
-Le sujet 1 de 2026 donnait les versets **58 à 60 de la sourate an-Nûr** (النور), sur la demande de permission (الاستئذان) dans la famille, avec la consigne : analyser ces versets et montrer **les conséquences négatives** du non-respect de leurs directives. La méthode ci-dessous vaut pour tout verset ou hadith.
+:::remarque Objectif du chapitre
+Savoir analyser un verset ou un hadith. Au BAC 2026 (série LA), le sujet 1 donnait les versets **58 à 60 de la sourate an-Nûr** (النور), sur la demande de permission (الاستئذان) dans la famille, avec la consigne : analyser ces versets et montrer **les conséquences négatives** du non-respect de leurs directives. La méthode ci-dessous vaut pour tout verset ou hadith.
 :::
 
 ## Les sources de la législation (مصادر التشريع)

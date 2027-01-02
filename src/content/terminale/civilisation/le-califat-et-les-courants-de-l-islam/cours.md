@@ -11,8 +11,8 @@ objectifs:
   - Situer les grandes dynasties califales jusqu'à 1924
 ---
 
-:::remarque À quoi ça sert au BAC ?
-Le sujet 2 de 2026 (الإنشاء) demandait d'exposer **la position des sunnites et des chiites sur le califat**, du point de vue théorique. C'est un classique : il faut connaître les **définitions**, les **conditions**, les **modes de désignation** et l'**histoire** du califat.
+:::remarque Objectif du chapitre
+Au BAC 2026 (série LA), le sujet 2 (الإنشاء) demandait d'exposer **la position des sunnites et des chiites sur le califat**, du point de vue théorique. C'est un classique : il faut connaître les **définitions**, les **conditions**, les **modes de désignation** et l'**histoire** du califat.
 :::
 
 ## Définition
@@ -51,7 +51,7 @@ Il existe plusieurs branches chiites (duodécimains, ismaéliens, zaydites) : le
 | **Abbassides** | 750-1258 | Bagdad (fondée en 762) | âge d'or des sciences (بيت الحكمة) ; fin avec la prise de Bagdad par les Mongols (1258) |
 | **Omeyyades de Cordoue** | 929-1031 | Cordoue | 'Abd al-Rahmân III se proclame calife |
 | **Fatimides** (chiites ismaéliens) | 909-1171 | Le Caire (fondé en 969) | al-Azhar (970) |
-| **Ottomans** | titre califal jusqu'en **1924** | Istanbul | califat **aboli en 1924** par Mustafa Kemal |
+| **Ottomans** | titre califal à partir du XVIᵉ siècle, jusqu'en **1924** | Istanbul | califat **aboli en 1924** par Mustafa Kemal |
 
 ## Ce qu'il faut retenir
 
