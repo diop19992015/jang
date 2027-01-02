@@ -47,7 +47,11 @@ La **ration** est la quantité d’aliments distribuée à un animal en 24 heure
 - de l’**eau** à volonté.
 :::
 
-Pour les ruminants, la valeur énergétique d’un aliment s’exprime souvent en **unités fourragères (UF)** et sa valeur azotée en **matières azotées digestibles (MAD)**. Une ration **équilibrée** couvre à la fois les besoins en UF et en MAD.
+Pour les ruminants, la valeur énergétique d’un aliment s’exprime souvent en **unités fourragères (UF)** et sa valeur azotée en **matières azotées digestibles (MAD)**. Une **UF** correspond à l’énergie apportée par $1$ kg d’orge de référence ; les MAD s’expriment en grammes. Une ration **équilibrée** couvre à la fois les besoins en UF et en MAD : une ration riche en énergie mais pauvre en azote limite la croissance, et inversement.
+
+:::exemple Couvrir des besoins
+Un mouton d’embouche a besoin de $1{,}1$ UF et de $100$ g de MAD par jour. Un aliment apporte $0{,}9$ UF et $80$ g de MAD par kg. Pour l’énergie : $1{,}1 / 0{,}9 \approx 1{,}2$ kg ; cette quantité apporte $1{,}2 \times 80 \approx 98$ g de MAD, presque suffisants. On distribue donc environ $1{,}2$ kg par jour, avec un peu de tourteau en complément.
+:::
 
 :::piege Les ruminants et la cellulose
 Bovins, ovins et caprins digèrent la **cellulose** des fourrages grâce aux micro-organismes de leur **rumen**. Les volailles et les porcs (monogastriques) en sont incapables : leur ration doit être plus concentrée.
@@ -82,9 +86,13 @@ $$
 $$
 :::
 
+## Races et amélioration
+
+Le Sénégal élève des races adaptées à son climat : **zébu Gobra** (zone sahélienne), taurin **Ndama**, résistant à la trypanosomose (sud du pays), moutons **Touabire**, **Peul-peul** et **Ladoum**, chèvre du Sahel. L’**amélioration génétique** (sélection, croisement, insémination artificielle avec des races laitières) vise à augmenter la production, tout en gardant la résistance des races locales.
+
 ## Hygiène et santé
 
-La réussite d’un élevage repose aussi sur la **prophylaxie** : vaccination (maladie de Newcastle chez les volailles, par exemple), déparasitage, propreté des bâtiments et des abreuvoirs, **vide sanitaire** entre deux bandes, isolement des animaux malades.
+La réussite d’un élevage repose aussi sur la **prophylaxie** : vaccination (maladie de Newcastle chez les volailles, peste des petits ruminants chez les moutons et les chèvres, par exemple), déparasitage, propreté des bâtiments et des abreuvoirs, **vide sanitaire** entre deux bandes, isolement des animaux malades.
 
 :::erreur Erreurs classiques
 - Calculer l’IC avec le poids **final** au lieu du **gain** de poids.

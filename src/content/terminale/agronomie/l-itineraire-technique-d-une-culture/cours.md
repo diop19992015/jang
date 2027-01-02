@@ -53,6 +53,13 @@ $$
 On majore souvent ce résultat pour tenir compte du **taux de germination**.
 :::
 
+:::formule Taux de levée
+$$
+\text{Taux de levée (\%)} = \frac{\text{nombre de plants levés}}{\text{nombre de graines semées}} \times 100
+$$
+Si le taux de germination des semences est de $80\,\%$, il faut semer $1 / 0{,}80 = 1{,}25$ fois plus de graines pour obtenir la densité voulue.
+:::
+
 ## Le rendement
 
 :::formule Rendement et production

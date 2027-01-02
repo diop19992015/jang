@@ -18,7 +18,7 @@ prerequis:
 ---
 
 :::remarque Pourquoi ce chapitre ?
-En série S4 (agriculture et environnement), la **phytotechnie** étudie la production végétale. Tout commence par le **sol** : le connaître permet de choisir les cultures, de corriger ses défauts et d’apporter les bons engrais, sans gaspiller ni polluer.
+La **phytotechnie** étudie la production végétale. Tout commence par le **sol** : le connaître permet de choisir les cultures, de corriger ses défauts et d’apporter les bons engrais, sans gaspiller ni polluer.
 :::
 
 ## Les constituants du sol
@@ -88,6 +88,12 @@ L’urée contient 46 % d’azote. Pour apporter 60 kg d’azote par hectare :
 $$
 \text{Dose} = \frac{60 \times 100}{46} \approx 130 \text{ kg d'urée par hectare}
 $$
+:::
+
+:::remarque La dégradation des sols au Sénégal
+- **Érosion** éolienne et hydrique : le vent et les pluies emportent la couche fertile des sols nus ; haies vives, brise-vent et paillage la limitent.
+- **Salinisation** : dans les vallées du Saloum et de la Casamance, la remontée d’eau salée forme des **tannes**, sols salés devenus incultivables ; des digues anti-sel protègent les rizières.
+- **Baisse de fertilité** : des cultures répétées sans restitution épuisent le sol ; la **jachère**, le fumier, le compost et les arbres fertilitaires comme le kad (*Faidherbia albida*) la restaurent.
 :::
 
 :::erreur Erreurs classiques
