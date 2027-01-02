@@ -1,30 +1,29 @@
 ## Les méthodes hormonales
 
 :::formule Schéma légendé — action des contraceptifs hormonaux
-1. **Apport d’œstrogènes + progestérone** (pilule, patch, anneau) ou de progestérone seule (injectable, implant).
+1. **Apport d’un œstrogène + un progestatif** (pilule combinée, patch, anneau) ou d’un progestatif seul (pilule progestative, injectable, implant).
 2. **Rétroaction négative** sur l’**hypothalamus** et l’**hypophyse** : GnRH, FSH et LH diminuent.
-3. **Ovulation bloquée** : aucun ovule n’est libéré.
+3. **Ovulation bloquée** : pas de pic de LH, aucun ovocyte n’est libéré.
 4. En complément : **glaire cervicale** épaisse (barrage spermique) et **endomètre mince** (pas de nidation).
 5. Action locale du **stérilet hormonal** : glaire et endomètre surtout.
 :::
 
 :::formule Tableau de référence — contraceptifs hormonaux
-| Méthode | Molécules | Duree | Ovulation bloquée | Remarque |
+| Méthode | Molécules | Durée | Ovulation bloquée | Remarque |
 | --- | --- | --- | --- | --- |
-| Pilule combinée | œstrogènes + progestérone | quotidienne | **oui** | oubli $> 12$ h = risque |
-| Pilule progestative | progestérone seule | quotidienne | souvent | compatible **allaitement** |
-| Injectable | progestérone | 1 ou 3 mois | oui | pas d’oubli |
-| **Implant** | progestérone | $3$–$5$ ans | oui | efficacité $\approx 99\,\%$ |
-| Stérilet hormonal | progestérone locale | $5$ ans | parfois | usage local |
-| Anneau / patch | œstrogènes + progestérone | mensuel / hebdo | oui | oubli plus rare |
+| Pilule combinée | œstrogène + progestatif | quotidienne | **oui** | oubli $> 12$ h = risque |
+| Pilule progestative | progestatif seul | quotidienne | souvent | compatible **allaitement** |
+| Injectable | progestatif | 1 ou 3 mois | oui | pas d’oubli |
+| **Implant** | progestatif | $3$–$5$ ans | oui | efficacité $> 99\,\%$ |
+| Stérilet hormonal | progestatif local | $3$–$8$ ans | parfois | action surtout locale |
+| Anneau / patch | œstrogène + progestatif | mensuel / hebdomadaire | oui | oubli plus rare |
 :::
 
 :::remarque Contre-indications des œstrogènes
 - Tabagisme + **plus de 35 ans**.
 - Antécédents de **thrombose** ou d’embolie.
 - Migraine avec aura, certaines pathologies hépatiques.
-- En cas d’oubli prolongé : proposer une contraception d’urgence et un avis médical.
-
+- En cas d’oubli prolongé de pilule : préservatif pendant $7$ jours, contraception d’urgence si rapport récent, avis médical.
 :::
 
 ## Les méthodes barrières et les spermicides
@@ -42,13 +41,11 @@
 $$
 \text{barrière physique} \to \text{les spermatozoïdes restent hors du vagin} \to \text{pas de fécondation}
 $$
-+ **barrière contre les IST** : empêche le contact des fluides infectés (VIH, gonocoque, chlamydia, VPH, hépatite B).
-
++ **barrière contre les IST** : empêche le contact des fluides infectés (VIH, gonocoque, chlamydia, hépatite B ; protection partielle contre le VPH et l’herpès, transmis aussi par la peau).
 :::
 
 :::erreur Erreur fréquente
-Utiliser le préservatif **seulement à la fin** du rapport (retard de mise en place) ou le réutiliser : la fiabilité s’effondre. Il doit être mis **avant le premier contact**, taille correcte, et retiré **immédiatement après** l’éjaculation en tenant la base.
-
+Utiliser le préservatif **seulement à la fin** du rapport (retard de mise en place) ou le réutiliser : la fiabilité s’effondre. Il doit être mis **avant le premier contact**, taille correcte, et retiré **immédiatement après** l’éjaculation en tenant la base. Un préservatif ne s’utilise qu’une fois.
 :::
 
 ## Stérilisation et méthodes naturelles
@@ -56,7 +53,7 @@ Utiliser le préservatif **seulement à la fin** du rapport (retard de mise en p
 :::formule Tableau — stérilisation
 | | Femme : ligature des trompes | Homme : vasectomie |
 | --- | --- | --- |
-| Blocage | les ovules ne rencontrent plus les spermatozoïdes | les spermatozoïdes ne sortent plus |
+| Blocage | les ovocytes ne rencontrent plus les spermatozoïdes | les spermatozoïdes ne sortent plus (après environ $3$ mois) |
 | Efficacité | $> 99\,\%$ | $> 99\,\%$ |
 | Réversibilité | difficile | délicate (microchirurgie) |
 | Indication | famille complète, consentement éclairé | idem |
@@ -65,10 +62,10 @@ Utiliser le préservatif **seulement à la fin** du rapport (retard de mise en p
 :::formule Tableau — méthodes naturelles et leur limite
 | Méthode | Principe | Limite |
 | --- | --- | --- |
-| Règle des jours | éviter les rapports jours $10$–$16$ | cycle irrégulier = échec |
+| Règle des jours | éviter les rapports du $8^e$ au $19^e$ jour (cycle régulier) | cycle irrégulier = échec |
 | Retrait | éjaculation hors du vagin | liquide pré-séminal, maîtrise |
 | Température basale / glaire | repérer l’ovulation | a posteriori, difficile |
-| Allaitement exclusif | aménorrhée lactale | **6 mois seulement**, tétées à la demande |
+| Allaitement exclusif (MAMA) | aménorrhée lactationnelle | **6 mois au plus**, allaitement exclusif, pas de retour des règles |
 :::
 
 :::remarque Contraception d’urgence
@@ -77,7 +74,8 @@ Utiliser le préservatif **seulement à la fin** du rapport (retard de mise en p
 | Lévonorgestrel (pilule du lendemain) | $72$ h | freine l’ovulation |
 | Ulipristal | $120$ h | idem, actif plus tard |
 | **Stérilet au cuivre** | $5$ jours | spermicide + blocage de la nidation — **le plus efficace** |
-Aucune ne fonctionne après la **nidation** (environ 6–7 jours) : ce ne sont pas des agents abortifs.
+
+Aucune n’agit après la **nidation** (environ $6$ à $7$ jours après la fécondation) : ce ne sont pas des méthodes abortives.
 :::
 
 ## Choisir et bien utiliser
@@ -85,18 +83,17 @@ Aucune ne fonctionne après la **nidation** (environ 6–7 jours) : ce ne sont p
 :::formule Le tableau de décision
 1. **Besoin de protection IST** → préservatif (seul, ou en complément).
 2. **Besoin d’efficacité et de durée** → implant, stérilet, injectable.
-3. **Projet de grossesse proche** → préservatif, pilule (réversible vite), stérilet à retirer.
-4. **Allaitement** → progestatifs (pilule progestative, injectable) : les œstrogènes sont déconseillés.
+3. **Projet de grossesse proche** → préservatif, pilule (réversible vite), implant ou stérilet qu’on retire.
+4. **Allaitement** → progestatifs (pilule progestative, injectable, implant), stérilet ou préservatif : les œstrogènes sont déconseillés.
 5. **Contre-indications aux œstrogènes** (tabac, thrombose) → progestatif ou méthode non hormonale.
 6. **Après la famille** → stérilisation.
 :::
 
 :::exemple Repères sénégalais
-- Méthodes les plus répandues : **pilule, injectable, préservatif, stérilisation**.
-- Freins : désir de fertilité, rumeurs sur la stérilisation, coût, éloignement des centres.
-- Enjeux : réduire les grossesses précoces (une fille sur cinq avant 18 ans) et la mortalité maternelle.
-- Le **préservatif** reste l’outil central de la riposte au VIH : distribution gratuite, éducation à la vie affective et sexuelle.
-
+- Méthodes modernes les plus utilisées : **implants, injectables, pilule** ; environ une femme mariée sur quatre utilise une méthode moderne.
+- Freins : désir d’une famille nombreuse, rumeurs sur les effets secondaires, coût, éloignement des centres.
+- Enjeux : réduire les grossesses précoces et rapprochées, et la mortalité maternelle et infantile.
+- Le **préservatif** reste un outil central de la prévention du VIH.
 :::
 
 ## Vocabulaire

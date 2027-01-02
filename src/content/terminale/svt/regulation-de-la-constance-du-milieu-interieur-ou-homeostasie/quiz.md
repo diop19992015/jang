@@ -178,3 +178,47 @@ Qu'appelle-t-on la déshydratation ?
 - [ ] Une maladie des os
 
 > La solution de réhydratation orale compense les pertes en eau et en sels.
+
+## Question
+
+Qu'appelle-t-on le milieu intérieur ?
+
+- [ ] Le contenu du tube digestif
+- [x] L'ensemble des liquides qui baignent les cellules : plasma, lymphe et liquide interstitiel
+- [ ] Le cytoplasme des cellules uniquement
+- [ ] L'air contenu dans les poumons
+
+> Claude Bernard a montré que sa composition reste remarquablement constante.
+
+## Question
+
+En dessous de quelle valeur de pH sanguin parle-t-on d'acidose ?
+
+- [ ] $8{,}5$
+- [x] $7{,}35$
+- [ ] $7{,}45$
+- [ ] $6{,}5$
+
+> Au-dessus de $7{,}45$, on parle d'alcalose.
+
+## Question
+
+Une tumeur de la corticosurrénale sécrète trop d'aldostérone. Quelles conséquences attend-on ?
+
+- [ ] Une hypotension et un excès de potassium dans le sang
+- [x] Une hypertension et une baisse du potassium sanguin
+- [ ] Une urine très riche en sodium
+- [ ] Une baisse du volume sanguin
+
+> L'aldostérone retient le sodium (et l'eau qui suit) et fait excréter le potassium.
+
+## Question
+
+Pourquoi l'élimination du $CO_2$ par la respiration fait-elle remonter le pH ?
+
+- [ ] Parce que le $CO_2$ est une base
+- [x] Parce que le $CO_2$ forme avec l'eau de l'acide carbonique, source d'ions $H^+$
+- [ ] Parce que le $CO_2$ neutralise le sodium
+- [ ] Parce que l'oxygène est acide
+
+> $CO_2 + H_2O \rightleftharpoons H_2CO_3 \rightleftharpoons H^+ + HCO_3^-$.

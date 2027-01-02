@@ -14,14 +14,14 @@ indices:
 
 | Méthode | Observation |
 | --- | --- |
-| A : préservatif | les spermatozoïdes ne dépassent pas le col utérin ; les rapports sont également protégés contre le VIH |
+| A : préservatif | aucun spermatozoïde n’est déposé dans le vagin ; les rapports sont également protégés contre le VIH |
 | B : pilule combinée | l’ovulation n’est pas observée au cours du cycle ; la glaire cervicale est épaisse |
 | C : vasectomie | le sperme éjaculé ne contient plus de spermatozoïdes |
-| D : stérilet au cuivre | l’endomètre reste impropre à l’implantation ; le sperme est immobile dans l’utérus |
+| D : stérilet au cuivre | l’endomètre reste impropre à l’implantation ; les spermatozoïdes sont immobilisés dans l’utérus |
 
 **Document 2 — Effet d’un contraceptif hormonal sur les hormones.**
 
-| | Sans pilule | Avec pilule (œstrogènes + progestérone) |
+| | Sans pilule | Avec pilule (œstrogène + progestatif) |
 | --- | --- | --- |
 | GnRH (hypothalamus) | pulsations normales | diminuée |
 | FSH / LH (hypophyse) | pic de LH au 14e jour | pas de pic, taux bas |
@@ -47,15 +47,15 @@ indices:
 - **A – Préservatif** : **barrière mécanique**. Il bloque la **rencontre** des gamètes en empêchant le dépôt de spermatozoïdes dans le vagin ; comme il s’agit d’une barrière complète, il empêche aussi la transmission du **VIH** et des autres IST : c’est la seule méthode qui cumule les deux protections.
 - **B – Pilule combinée** : **méthode hormonale**. Elle bloque l’**ovulation** (production de l’ovule) par rétroaction négative, et rend la glaire cervicale imperméable : elle agit donc en amont, sur la production des gamètes et leur rencontre.
 - **C – Vasectomie** : **stérilisation masculine**. La section des canaux déférents empêche les spermatozoïdes d’atteindre l’éjaculat : les gamètes mâles ne peuvent plus rencontrer l’ovule. Méthode **définitive**, $> 99\,\%$.
-- **D – Stérilet au cuivre** : agit localement dans l’utérus — le cuivre est **spermicide** (les spermatozoïdes sont immobiles) et l’endomètre reste **impropre à la nidation** : la fécondation a lieu éventuellement mais l’embryon ne peut pas s’implanter.
+- **D – Stérilet au cuivre** : agit localement dans l’utérus — le cuivre est **spermicide** (les spermatozoïdes sont immobilisés), ce qui rend la fécondation très improbable, et l’endomètre reste **impropre à la nidation** : si une fécondation avait lieu, l’embryon ne pourrait pas s’implanter.
 
 **2. Document 2.**
 
-La pilule apporte des **œstrogènes et de la progestérone** de manière exogène et constante. Ces hormones exercent une **rétroaction négative** sur l’**hypothalamus**, qui diminue sa sécrétion de **GnRH**. L’hypophyse, privée de stimulation, sécrète donc moins de **FSH** et de **LH** : surtout, il n’y a pas de **pic de LH** au 14e jour. Sans pic de LH, le follicule ne mûrit pas et **l’ovulation est absente** — c’est l’action principale. En complément, la glaire cervicale s’épaissit et l’endomètre reste mince, ce qui ferme les deux étapes suivantes (rencontre et nidation).
+La pilule apporte un **œstrogène et un progestatif** de synthèse, à dose constante. Ces hormones exercent une **rétroaction négative** sur l’**hypothalamus**, qui diminue sa sécrétion de **GnRH**. L’hypophyse, moins stimulée et elle-même freinée, sécrète donc moins de **FSH** et de **LH** : sans FSH suffisante, aucun follicule ne parvient à maturité ; surtout, il n’y a pas de **pic de LH** au 14e jour, donc **l’ovulation est absente** — c’est l’action principale. En complément, la glaire cervicale s’épaissit et l’endomètre reste mince, ce qui ferme les deux étapes suivantes (rencontre et nidation).
 
 **3. Document 3.**
 
-- **Situation 1 (Awa)** : le **préservatif**, car il est le seul moyen à la fois de prévenir la grossesse et de **protéger du VIH** avec un partenaire non dépisté ; il est réversible, sans ordonnance et utilisé à chaque rapport.
+- **Situation 1 (Awa)** : le **préservatif**, car il est le seul moyen à la fois de prévenir la grossesse et de **protéger du VIH** avec un partenaire non dépisté ; il est réversible, sans ordonnance et utilisé à chaque rapport. On peut lui associer une méthode très efficace contre la grossesse (pilule, implant) : c’est la **double protection**.
 - **Situation 2 (couple allaitant)** : un **progestatif** — pilule progestative ou **injectable progestative** (ou implant) — car il est compatible avec l’**allaitement** (les œstrogènes sont déconseillés), très efficace et **réversible** ; le stérilet hormonal ou au cuivre est aussi une bonne option une fois l’allaitement installé.
 - **Situation 3 (famille complète)** : la **stérilisation** — ligature des trompes pour la femme ou **vasectomie** pour l’homme — méthode définitive à $> 99\,\%$, adaptée au refus définitif d’une nouvelle grossesse, avec consentement éclairé.
 
@@ -65,10 +65,10 @@ Le **stérilet au cuivre** peut être mis en place jusqu’à **5 jours** après
 
 **5. Définition.**
 
-La **contraception d’urgence** est une mesure prise **après** un rapport sexuel non protégé ou insuffisamment protégé pour empêcher la survenance d’une grossesse : pilule hormonale dans les 72–120 heures, ou stérilet au cuivre dans les 5 jours. Elle ne remplace pas une méthode contraceptive régulière et n’a aucun effet une fois l’embryon implanté.
+La **contraception d’urgence** est une mesure prise **après** un rapport sexuel non protégé ou insuffisamment protégé pour empêcher la survenue d’une grossesse : pilule hormonale dans les 72–120 heures, ou stérilet au cuivre dans les 5 jours. Elle ne remplace pas une méthode contraceptive régulière et n’a aucun effet une fois l’embryon implanté.
 
-:::methode Ce que le correcteur attend
-- Chaque méthode reliée à **une étape** précise : ovulation, rencontre, fécondation, nidation.
+:::methode Points clés
+- Chaque méthode reliée à **une étape** précise : ovulation, rencontre des gamètes, nidation.
 - Les trois hormones nommées (GnRH, FSH, LH) et le mot **rétroaction négative**.
 - Un choix justifié par les critères : protection IST, allaitement, projet de grossesse, réversibilité.
 :::

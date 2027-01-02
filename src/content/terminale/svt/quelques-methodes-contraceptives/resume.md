@@ -16,13 +16,13 @@ objectifs:
 $$
 \text{contraception} = \text{éviter une grossesse non désirée en bloquant une étape de la reproduction}
 $$
-Quatre points d’attaque : **gamètes**, **rencontre**, **fécondation**, **nidation**.
+Points d’attaque : **ovulation**, **rencontre des gamètes**, **nidation**.
 :::
 
 :::formule Les méthodes par mécanisme
 | Mécanisme | Méthodes |
 | --- | --- |
-| **Bloquer l’ovulation** (hormones) | pilule, injectable, implant, anneau, patch, stérilet hormonal |
+| **Bloquer l’ovulation** (hormones) | pilule, injectable, implant, anneau, patch (le stérilet hormonal agit surtout localement) |
 | **Barrière mécanique** | préservatif ♂/♀, diaphragme, cape cervicale |
 | **Tuer/immobiliser les spermatozoïdes** | spermicides (en complément) |
 | **Empêcher la rencontre** | ligature des trompes, vasectomie, retrait |
@@ -31,7 +31,7 @@ Quatre points d’attaque : **gamètes**, **rencontre**, **fécondation**, **nid
 
 :::formule Hormones : le principe
 $$
-\text{œstrogènes + progestérone} \to \text{rétroaction négative} \to \text{FSH, LH} \downarrow \to \text{pas d'ovulation}
+\text{œstrogène + progestatif} \to \text{rétroaction négative} \to \text{GnRH, FSH, LH} \downarrow \to \text{pas d'ovulation}
 $$
 + glaire cervicale épaisse + endomètre impropre à la nidation.
 :::
@@ -57,10 +57,10 @@ Seule méthode qui protège simultanément contre la **grossesse** et les **IST*
 5. Situer la contraception d’urgence dans le temps (72 h / 120 h / 5 jours).
 
 :::erreur Les erreurs qui coûtent des points
-1. Dire que la pilule du lendemain est un avortement : elle agit **avant** la nidation.
+1. Dire que la pilule du lendemain est un avortement : elle agit **avant** la fécondation, en retardant l’ovulation.
 2. Affirmer que le retrait est fiable : indice de défaillance élevé.
 3. Oublier que seule la **stérilisation** est définitive, et que le préservatif est le seul à protéger des IST.
-4. Croire que l’allaitement protège durablement : seulement 6 mois, allaitement exclusif.
+4. Croire que l’allaitement protège durablement : seulement $6$ mois, allaitement exclusif, sans retour des règles.
 5. Confondre contraception et interruption de grossesse.
 :::
 

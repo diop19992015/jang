@@ -19,7 +19,7 @@
 :::remarque Trois exemples de boucles
 - Glycémie ↑ → insuline ↓ glycémie ; glycémie ↓ → glucagon ↑ glycémie.
 - Température ↑ → sueur ; température ↓ → frissons.
-- PA ↑ → barorécepteurs → vague → PA ↓.
+- Pression artérielle ↑ → barorécepteurs → nerf vague → cœur ralenti → pression ↓.
 :::
 
 ## Régulation du pH
@@ -27,7 +27,7 @@
 :::formule Tableau de référence — les trois leviers du pH
 | Levier | Vitesse | Mécanisme | Limite |
 | --- | --- | --- | --- |
-| Tampons plasmatiques ($HCO_3^-/H_2CO_3$, protéines) | **immédiate** (s) | fixent ou libèrent des $H^+$ | capacité limitée |
+| Tampons ($HCO_3^-/H_2CO_3$, protéines, hémoglobine) | **immédiate** (s) | fixent ou libèrent des $H^+$ | capacité limitée |
 | Respiratoire | minutes | ventilation ↑ ou ↓ pour régler le $CO_2$ | dépend du poumon |
 | Rénal | heures–jours | excrète $H^+$, réabsorbe $HCO_3^-$ | lent mais durable |
 :::
@@ -37,7 +37,7 @@ $$
 \text{pH normal} = 7{,}35\text{–}7{,}45
 $$
 $$
-\text{acidose} : \text{pH} < 7{,}32 \qquad \text{alcalose} : \text{pH} > 7{,}46
+\text{acidose} : \text{pH} < 7{,}35 \qquad \text{alcalose} : \text{pH} > 7{,}45
 $$
 :::
 
@@ -46,7 +46,10 @@ $$
 \text{acidose métabolique} \to \text{ventilation de Kussmaul (profonde, rapide)} \to CO_2 \downarrow \to \text{pH} \uparrow
 $$
 $$
-\text{acidose respiratoire} (CO_2 \uparrow) \to \text{rein réabsorbe } HCO_3^- \to \text{pH normalisé}
+\text{acidose respiratoire} (CO_2 \uparrow) \to \text{rein excrète } H^+ \text{ et réabsorbe } HCO_3^- \to \text{pH normalisé}
+$$
+$$
+CO_2 + H_2O \rightleftharpoons H_2CO_3 \rightleftharpoons H^+ + HCO_3^-
 $$
 :::
 
@@ -59,8 +62,8 @@ Confondre l’**origine** et la **compensation** : dans l’acidose métabolique
 :::formule Les deux hormones
 | Hormone | Origine | Cible | Effet | Conséquence urinaire |
 | --- | --- | --- | --- | --- |
-| **ADH** (antidiurétique) | hypothalamus, stockée par l’**hypophyse** | tubules rénaux | ↑ réabsorption de **$H_2O$** | **peu abondante**, concentrée |
-| **Aldostérone** | cortex **surrénalien** | tubules rénaux | ↑ réabsorption de **$Na^+$** (l’eau suit) + ↑ excrétion de $K^+$ | rétention d’eau, urine riche en $K^+$ |
+| **ADH** (antidiurétique) | hypothalamus, libérée par l’**hypophyse** postérieure | tube collecteur | ↑ réabsorption de **$H_2O$** | **peu abondante**, concentrée |
+| **Aldostérone** | **corticosurrénale** | tube distal et tube collecteur | ↑ réabsorption de **$Na^+$** (l’eau suit) + ↑ excrétion de $K^+$ | pauvre en $Na^+$, riche en $K^+$ |
 :::
 
 :::formule Boucle de la déshydratation
@@ -84,7 +87,7 @@ $$
 :::
 
 :::remarque L’axe rénine-angiotensine-aldostérone
-PA basse → le rein sécrète la **rénine** → angiotensine II → vasoconstriction + déclenchement de l’**aldostérone** → rétention de $Na^+$ et d’eau → volume sanguin ↑ → PA remonte. C’est la voie **lente** de la régulation de la pression ; les inhibiteurs de l’angiotensine en sont la cible thérapeutique.
+PA basse → le rein sécrète la **rénine** → angiotensine II → vasoconstriction + déclenchement de l’**aldostérone** → rétention de $Na^+$ et d’eau → volume sanguin ↑ → PA remonte. C’est la voie **lente** de la régulation de la pression ; des médicaments contre l’hypertension bloquent ce système (inhibiteurs de l’enzyme de conversion, antagonistes de l’angiotensine II).
 :::
 
 :::piege Deux sens à ne pas mélanger
@@ -104,7 +107,7 @@ $$
 - **Homéostasie** : constance du milieu intérieur.
 - **Rétroaction négative** : boucle stabilisatrice.
 - **Capteur / centre / effecteur** : les trois étages d’une régulation.
-- **Acidose / alcalose** : pH < 7,32 / > 7,46.
+- **Acidose / alcalose** : pH < 7,35 / > 7,45.
 - **Tampon** : système limitant les variations de pH.
 - **ADH / aldostérone** : hormones de la régulation hydrique et sodique.
 - **Diurèse** : volume d’urine excrété par unité de temps.

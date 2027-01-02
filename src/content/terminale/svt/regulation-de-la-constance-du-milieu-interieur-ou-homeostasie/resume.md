@@ -22,11 +22,11 @@ $$
 
 :::formule Régulation du pH
 $$
-\text{pH} = 7{,}35\text{–}7{,}45 \ ;\ \text{acidose} < 7{,}32 \ ;\ \text{alcalose} > 7{,}46
+\text{pH} = 7{,}35\text{–}7{,}45 \ ;\ \text{acidose} < 7{,}35 \ ;\ \text{alcalose} > 7{,}45
 $$
 | Levier | Vitesse | Action |
 | --- | --- | --- |
-| Tampons ($HCO_3^-$, protéines) | immédiate | absorbent/libèrent des $H^+$ |
+| Tampons ($HCO_3^-$, protéines, hémoglobine) | immédiate | fixent/libèrent des $H^+$ |
 | Respiration | minutes | $CO_2$ expiré ou conservé |
 | Rein | heures–jours | excrète $H^+$, réabsorbe $HCO_3^-$ |
 :::
@@ -37,8 +37,8 @@ $$
 $$
 | Hormone | Action | Conséquence urinaire |
 | --- | --- | --- |
-| **ADH** (hypophyse) | réabsorption d’**eau** | urine peu abondante, concentrée |
-| **Aldostérone** (surrénale) | réabsorption de **$Na^+$** (+ eau) | rétention d’eau, urine riche en $K^+$ |
+| **ADH** (hypothalamus, libérée par l’hypophyse) | réabsorption d’**eau** | urine peu abondante, concentrée |
+| **Aldostérone** (corticosurrénale) | réabsorption de **$Na^+$** (+ eau) | urine pauvre en $Na^+$, riche en $K^+$ |
 :::
 
 ## Méthode express
@@ -59,6 +59,7 @@ $$
 
 ## Vocabulaire
 
+- **Milieu intérieur** : plasma, lymphe et liquide interstitiel qui baignent les cellules.
 - **Homéostasie** : constance du milieu intérieur.
 - **Rétroaction négative / positive** : stabilisatrice / amplificatrice.
 - **Capteur, centre, effecteur** : les trois étages d’une régulation.
