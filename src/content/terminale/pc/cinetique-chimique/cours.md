@@ -14,23 +14,46 @@ partie: Cinétique chimique
 source: https://samacours.com/programmes/terminale/sciences
 ---
 
-:::remarque À quoi ça sert au BAC ?
-La cinétique répond à une question différente de l’équilibre : non pas « que produit-on ? », mais **« à quelle vitesse ? »**. Le BAC y puise des calculs de **vitesse moyenne** ($v = \Delta c/\Delta t$), les **relations de proportionnalité** entre vitesses de réactifs et de produits (coefficient stœchiométrique), l’interprétation des **facteurs cinétiques** (température, concentration, surface, catalyseur) et la rédaction sur le **rôle d’un catalyseur**. Les graphiques $c(t)$ et les explications d’expérience sont des classiques du sujet.
+:::remarque Objectif du chapitre
+La cinétique ne demande pas « que produit-on ? » mais **« à quelle vitesse ? »**. On y apprend à définir et mesurer la **vitesse** d’une réaction (moyenne et instantanée), à utiliser le **temps de demi-réaction**, à relier les vitesses des différentes espèces par les coefficients stœchiométriques, et à expliquer l’effet des **facteurs cinétiques** (concentration, température, catalyseur).
+:::
 
+## Réactions lentes et réactions rapides
+
+Une réaction est **rapide** si elle semble achevée dès que les réactifs sont mis en contact (réaction acide-base, précipitation). Elle est **lente** si son évolution dure de quelques secondes à plusieurs heures ou plus, et peut être suivie à l’œil ou avec un appareil de mesure : oxydation des ions iodure par l’eau oxygénée, estérification.
+
+:::methode Suivre l’évolution d’une réaction lente
+- **Dosage** de prélèvements successifs, après une **trempe** (refroidissement brutal dans l’eau glacée, ou dilution) qui bloque pratiquement la réaction au moment du prélèvement.
+- **Mesure physique en continu** : conductimétrie (si des ions apparaissent ou disparaissent), pression ou volume d’un gaz dégagé, pH-métrie, spectrophotométrie (espèce colorée).
 :::
 
 ## Vitesse de réaction
 
-:::definition Vitesse de réaction
-La **vitesse de réaction** est la variation de concentration d’un réactif ou d’un produit par unité de temps :
+:::definition Vitesse moyenne
+La **vitesse volumique moyenne** de formation d’un produit ou de disparition d’un réactif est la variation de sa concentration par unité de temps :
 
 $$
-\boxed{v = \frac{\Delta c}{\Delta t}} \qquad (\text{mol·L}^{-1}\text{·s}^{-1})
+\boxed{v_{\text{moy}} = \frac{|\Delta c|}{\Delta t}} \qquad (\text{mol·L}^{-1}\text{·s}^{-1}\ \text{ou mol·L}^{-1}\text{·min}^{-1})
 $$
 
-- $v$ est une vitesse **moyenne** sur l’intervalle $[t_1, t_2]$.
-- Pour un **réactif**, $\Delta c = c(t_1) - c(t_2) > 0$ (on prend la valeur absolue pour que $v > 0$).
-- Pour un **produit**, $\Delta c = c(t_2) - c(t_1) > 0$.
+- Pour un **réactif**, $|\Delta c| = c(t_1) - c(t_2)$ ;
+- pour un **produit**, $|\Delta c| = c(t_2) - c(t_1)$.
+
+On définit de même une vitesse en quantité de matière, $|\Delta n|/\Delta t$ (en mol·s$^{-1}$).
+:::
+
+:::definition Vitesse instantanée
+À la date $t$, la vitesse est la dérivée de la concentration :
+
+$$
+\boxed{v_{\text{formation}}(P) = \frac{d[P]}{dt}} \qquad \boxed{v_{\text{disparition}}(R) = -\frac{d[R]}{dt}}
+$$
+
+Graphiquement, c’est le **coefficient directeur de la tangente** à la courbe $[P] = f(t)$ (ou l’opposé pour un réactif) à la date $t$. La vitesse est en général maximale au début et diminue au cours du temps, car les réactifs s’épuisent.
+:::
+
+:::definition Temps de demi-réaction
+Le **temps de demi-réaction** $t_{1/2}$ est la durée au bout de laquelle l’avancement atteint la **moitié de sa valeur finale**. Pour une réaction totale, c’est la durée au bout de laquelle la moitié du réactif limitant a disparu. Il se lit sur la courbe : on cherche la date où $[P] = [P]_{\text{final}}/2$. Plus $t_{1/2}$ est petit, plus la réaction est rapide.
 :::
 
 :::formule Relations stœchiométriques
@@ -57,16 +80,17 @@ Pour $2H_2O_2 \rightarrow 2H_2O + O_2$ : $v_{H_2O_2} = 2\,v_{O_2} = 1{,}0 \times
 
 :::methode Calculer une vitesse
 1. Repérer l’espèce mesurée et sa **variation** de concentration : $\Delta c = |c_{\text{finale}} - c_{\text{initiale}}|$.
-2. Diviser par $\Delta t$ en gardant des unités cohérentes (souvent min → s).
+2. Diviser par $\Delta t$ en gardant des unités cohérentes (min ou s, à préciser).
 3. Pour passer à une autre espèce, utiliser le rapport des **coefficients stœchiométriques**.
-4. Vérifier les ordres de grandeur : quelques $10^{-3}$ à $10^{1}$ mol·L$^{-1}$·s$^{-1}$ en laboratoire.
+4. Pour une vitesse instantanée, tracer la tangente à la courbe et calculer son coefficient directeur avec deux points éloignés de cette tangente.
 :::
 
 :::erreur Les erreurs qui coûtent des points
 1. Oublier la division par le coefficient stœchiométrique (le coefficient 3 de $H_2$ compte !).
 2. Mélanger min et secondes dans le dénominateur.
 3. Écrire une vitesse négative pour un réactif : on prend $|\Delta c|$.
-4. Confondre vitesse **moyenne** (intervalles) et vitesse **instantanée** (tangente au point $t$).
+4. Confondre vitesse **moyenne** (sur un intervalle) et vitesse **instantanée** (tangente à la date $t$).
+5. Confondre le temps de demi-réaction avec la moitié de la durée totale de la réaction.
 :::
 
 ## Facteurs cinétiques
@@ -88,32 +112,32 @@ Règle empirique : **+10 °C environ double ou triple la vitesse**.
 :::formule Autres facteurs
 | Facteur | Effet sur $v$ | Explication |
 | --- | --- | --- |
-| Surface (poudre vs bloc) | ↑ | plus de réactifs en contact |
+| Surface de contact d’un solide (poudre vs bloc) | ↑ | plus de particules accessibles aux chocs |
 | Agitation | ↑ | renouvellement des contacts |
 | Pression (gaz) | ↑ | concentrations ↑ |
 | Solvant / milieu | variable | polarité, solvatation |
 :::
 
 :::exemple Exemples au quotidien
-- Le **sucre en poudre** brûle bien plus vite qu’un morceau (surface).
-- Le **charbon de bois** (poudre) accélère le départ des feux.
-- On réfrigère les aliments pour **ralentir** les réactions d’altération (température).
+- Un comprimé effervescent **écrasé** réagit plus vite avec l’eau qu’un comprimé entier (surface de contact).
+- Du **petit bois** s’enflamme plus facilement qu’une grosse bûche (surface).
+- On réfrigère les aliments pour **ralentir** les réactions d’altération ; la cocotte-minute, où l’eau bout au-dessus de 100 °C, accélère la cuisson (température).
 :::
 
 :::piege « La température augmente la concentration »
-Non : elle augmente l’**énergie des particules** et la fraction qui dépasse $E_a$. C’est l’argument de l’énergie d’activation qu’il faut écrire au BAC, pas seulement « les molécules bougent plus ».
+Non : elle augmente l’**énergie cinétique des particules**, donc la fréquence des chocs et surtout la fraction de chocs dont l’énergie dépasse $E_a$. La température ne modifie pas $E_a$ : elle change le nombre de particules capables de la franchir.
 :::
 
 ## Énergie d’activation et catalyse
 
 :::definition Énergie d’activation $E_a$
-**Énergie minimale** que doivent posséder les réacteurs pour que la collision donne les produits. Elle explique pourquoi des réactifs stables ne réagissent pas spontanément à température ambiante.
+**Énergie minimale** que doivent posséder les réactifs lors d’un choc pour que celui-ci soit **efficace**, c’est-à-dire donne les produits. Une réaction dont $E_a$ est grande est lente à température ambiante.
 
-Énergie libérée : $\Delta H$ (exothermique si $< 0$) — indépendante du chemin, contrairement à $E_a$.
+À ne pas confondre avec l’énergie échangée par la réaction ($\Delta H$, négative si la réaction est exothermique), qui ne dépend que de l’état initial et de l’état final, alors que $E_a$ dépend du chemin suivi.
 :::
 
 :::definition Catalyse
-Un **catalyseur** est une substance qui **accélère** une réaction **sans être consommé** au bilan.
+Un **catalyseur** est une substance qui **accélère** une réaction **sans être consommée** : elle n’apparaît pas dans l’équation-bilan et se retrouve intacte à la fin. Un catalyseur n’agit que sur une réaction possible (spontanée) ; il est souvent **sélectif** (spécifique d’une réaction).
 
 Mode d’action : il **abaisse l’énergie d’activation** $E_a$ en proposant un **mécanisme alternatif** (voie à plusieurs étapes de plus faible énergie).
 :::
@@ -129,15 +153,19 @@ Mode d’action : il **abaisse l’énergie d’activation** $E_a$ en proposant 
 Le catalyseur **ne déplace pas un équilibre** et **ne change pas $\Delta H$** : il fait seulement atteindre l’équilibre plus vite.
 :::
 
-:::exemple Catalyse industrielle et sénégalaise
-- **Contact** : $V_2O_5$ pour $SO_2 \rightarrow SO_3$ (acide sulfurique).
-- **Haber-Bosch** : fer pour la synthèse d’ammoniac (engrais).
-- En agriculture, les **ferments** (enzymes) des sols transforment la matière organique ; les levures interviennent dans la **bière et le vin** locaux, et les enzymes des papayes ou du gingembre accélèrent des préparations culinaires.
+:::exemple Exemples de catalyses
+- **Procédé de contact** : $V_2O_5$ pour $SO_2 \rightarrow SO_3$ (fabrication de l’acide sulfurique).
+- **Haber-Bosch** : fer pour la synthèse de l’ammoniac (engrais).
+- **Pot catalytique** des voitures : platine, palladium, rhodium transforment $CO$ et oxydes d’azote en gaz moins nocifs.
+- **Décomposition de l’eau oxygénée** $2H_2O_2 \rightarrow 2H_2O + O_2$ : catalysée par les ions $Fe^{3+}$, par le dioxyde de manganèse $MnO_2$, par le platine ou par une enzyme, la catalase.
+- **Enzymes** (catalyseurs biologiques) : les levures font lever la pâte à pain ; la papaïne de la papaye attendrit la viande.
 :::
 
 :::remarque Catalyse homogène et hétérogène
-- **Homogène** : catalyseur et réactifs dans la **même phase** (ion $H^+$ en solution, l’estérification par $H_2SO_4$).
-- **Hétérogène** : phases **différentes** (surface d’un métal : $Pt$, $Ni$, $V_2O_5$). La réaction se passe à la surface : d’où l’intérêt des surfaces fines.
+- **Homogène** : catalyseur et réactifs dans la **même phase** (ions $H_3O^+$ pour l’estérification, ions $Fe^{3+}$ pour la décomposition de $H_2O_2$).
+- **Hétérogène** : phases **différentes**, souvent un solide et des gaz ou une solution ($Pt$, $Ni$, $V_2O_5$, $MnO_2$). La réaction se fait à la surface : on utilise un catalyseur finement divisé.
+- **Enzymatique** : le catalyseur est une enzyme.
+- **Autocatalyse** : l’un des produits de la réaction est catalyseur (ions $Mn^{2+}$ dans l’oxydation de l’acide oxalique par les ions permanganate) : la réaction, lente au départ, s’accélère.
 :::
 
 :::erreur Les erreurs qui coûtent des points
@@ -152,22 +180,24 @@ Le catalyseur **ne déplace pas un équilibre** et **ne change pas $\Delta H$** 
 - La **cinétique** dit **si** la réaction va assez vite pour être utile (temps de réaction).
 - L’**équilibre chimique** dit **jusqu’où** elle va (rendement).
 
-Un catalyseur ne sert que pour la première ; la température, elle, joue sur les deux (accélère la réaction **et** déplace l’équilibre selon la règle de Le Châtelier — un arbitrage souvent demandé au BAC).
+Un catalyseur n’agit que sur la première ; la température joue sur les deux (elle accélère la réaction **et** peut déplacer l’équilibre), d’où des compromis dans l’industrie.
 :::
 
 :::exemple Arbitrage industriel
 Pour $SO_2 + \frac{1}{2}O_2 \rightleftharpoons SO_3$ ($\Delta H < 0$) :
 - **basse température** : équilibre déplacé vers la droite, mais vitesse faible ;
-- **solution** : on travaille à température **modérée** avec le catalyseur $V_2O_5$, qui compense la lenteur sans déplacer l’équilibre.
+- **solution** : on travaille vers 450 °C avec le catalyseur $V_2O_5$, qui compense la lenteur sans déplacer l’équilibre.
 :::
 
 ## Ce qu’il faut retenir
 
-- Vitesse moyenne : $v = \Delta c/\Delta t$ (mol·L$^{-1}$·s$^{-1}$), toujours positive.
+- Vitesse moyenne : $v = |\Delta c|/\Delta t$ (mol·L$^{-1}$·s$^{-1}$), toujours positive ; vitesse instantanée : $d[P]/dt$ ou $-d[R]/dt$, pente de la tangente.
+- Temps de demi-réaction : durée pour que l’avancement atteigne la moitié de sa valeur finale.
+- Suivi : dosages après trempe, ou mesures physiques (conductimétrie, pression, spectrophotométrie).
 - Relations stœchiométriques : $v_A/a = v_B/b = v_P/p$.
 - Concentration ↑ → vitesse ↑ (chocs plus fréquents ; pente forte au début de $c(t)$).
 - Température ↑ → vitesse ↑↑ (fraction de particules avec $E \geq E_a$ ; ×2 à ×3 par +10 °C).
 - Surface, agitation, pression (gaz) → vitesse ↑.
 - $E_a$ : énergie minimale de réaction ; $\Delta H$ : bilan énergétique.
-- Catalyseur : abaisse $E_a$, accélère, **ni consommé, ni déplacant l’équilibre, ni changeant $\Delta H$**.
+- Catalyseur : abaisse $E_a$ par un autre chemin, accélère ; il n’est **pas consommé** et ne change **ni l’état final, ni $\Delta H$**.
 - Cinétique (rapidité) ≠ équilibre (rendement).

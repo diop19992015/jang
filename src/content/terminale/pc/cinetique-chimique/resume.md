@@ -22,6 +22,10 @@ $$
 $$
 
 Valeurs absolues pour les réactifs ; $v$ toujours **positive**.
+
+Vitesse instantanée : $v = \dfrac{d[P]}{dt}$ (produit) ou $v = -\dfrac{d[R]}{dt}$ (réactif), pente de la tangente à la courbe.
+
+**Temps de demi-réaction** $t_{1/2}$ : durée au bout de laquelle l’avancement vaut la moitié de sa valeur finale.
 :::
 
 :::formule Relations stœchiométriques
@@ -38,7 +42,7 @@ $$
 | --- | --- | --- |
 | Concentration ↑ | ↑ | chocs plus fréquents |
 | Température ↑ | ↑↑ | fraction avec $E \geq E_a$ ↑ (×2–3 par +10 °C) |
-| Surface ↑ (poudre) | ↑ | plus de contacts |
+| Surface de contact ↑ (poudre) | ↑ | plus de particules accessibles |
 | Agitation ↑ | ↑ | renouvellement |
 | Catalyseur | ↑ | **$E_a$ abaissée**, voie alternative |
 :::
@@ -71,5 +75,7 @@ Catalyseur : accélère **sans être consommé** ; **ne change ni $\Delta H$, ni
 - **Facteurs cinétiques** : concentration, température, surface, agitation, catalyseur.
 - **Énergie d’activation $E_a$** : énergie minimale de réaction (barrière).
 - **Catalyseur** : substance qui abaisse $E_a$ sans être consommée.
-- **Catalyse homogène / hétérogène** : même phase / phases différentes.
+- **Catalyse homogène / hétérogène / enzymatique** : même phase / phases différentes / par une enzyme.
+- **Autocatalyse** : catalyse par un produit de la réaction.
+- **Trempe** : refroidissement brutal (ou dilution) qui bloque pratiquement la réaction avant un dosage.
 - **Cinétique** : rapidité de la réaction ; **équilibre** : rendement final.

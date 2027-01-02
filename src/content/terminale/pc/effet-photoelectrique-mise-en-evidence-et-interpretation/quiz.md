@@ -56,14 +56,14 @@ Une plaque de zinc chargée négativement est éclairée par une lampe à ultrav
 - [ ] Rien ne se passe
 - [ ] Elle fond
 
-> C'est l'expérience de Hertz et Hallwachs.
+> C'est l'expérience de Hallwachs : les photons ultraviolets arrachent des électrons au zinc.
 
 ## Question
 
 Pourquoi la même plaque de zinc, chargée positivement, ne se décharge-t-elle pas ?
 
 - [ ] Parce que le zinc n'émet jamais d'électrons
-- [x] Parce que les électrons arrachés sont aussitôt rattirés par la plaque positive
+- [x] Parce que les électrons arrachés sont aussitôt attirés de nouveau par la plaque positive
 - [ ] Parce que les ultraviolets ne l'atteignent pas
 - [ ] Parce qu'elle devient isolante
 
@@ -178,3 +178,47 @@ Quelle application utilise des cellules photoélectriques ?
 - [ ] La boussole
 
 > Le faisceau coupé fait varier le courant de la cellule.
+
+## Question
+
+Un métal a un travail d'extraction de $2{,}5\ \mathrm{eV}$. On l'éclaire avec des photons de $3{,}5\ \mathrm{eV}$. Que vaut le potentiel d'arrêt ?
+
+- [ ] $3{,}5\ \mathrm{V}$
+- [ ] $6{,}0\ \mathrm{V}$
+- [x] $1{,}0\ \mathrm{V}$
+- [ ] $2{,}5\ \mathrm{V}$
+
+> $E_c^{\max} = 3{,}5 - 2{,}5 = 1{,}0\ \mathrm{eV}$ et $eU_0 = E_c^{\max}$, donc $U_0 = 1{,}0\ \mathrm{V}$.
+
+## Question
+
+Quelle est la quantité de mouvement d'un photon de longueur d'onde $\lambda$ ?
+
+- [ ] $p = m\,c$
+- [x] $p = \dfrac{h}{\lambda}$
+- [ ] $p = h\,\lambda$
+- [ ] Elle est nulle, car le photon n'a pas de masse
+
+> Bien que sa masse soit nulle, le photon transporte une quantité de mouvement $p = h/\lambda = h\nu/c$.
+
+## Question
+
+Lors de l'effet photoélectrique, combien d'électrons un photon peut-il extraire ?
+
+- [ ] Autant qu'il en rencontre
+- [x] Un au plus : il est absorbé par un seul électron
+- [ ] Deux, toujours
+- [ ] Aucun, il faut plusieurs photons par électron
+
+> L'interaction se fait photon par photon : un photon absorbé cède toute son énergie à un électron.
+
+## Question
+
+Pour un métal de travail d'extraction $W_0$, comment varie $E_c^{\max}$ en fonction de la fréquence $\nu$ de la lumière, au-dessus du seuil ?
+
+- [ ] Elle est constante
+- [x] C'est une fonction affine de $\nu$, de pente $h$
+- [ ] Elle est proportionnelle à $1/\nu$
+- [ ] Elle diminue quand $\nu$ augmente
+
+> $E_c^{\max} = h\nu - W_0$ : la droite a pour pente la constante de Planck et coupe l'axe des fréquences en $\nu_0$.

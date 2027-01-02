@@ -56,7 +56,7 @@ Comment détermine-t-on la vitesse instantanée de formation d'un produit à une
 - [ ] Par l'aire sous la courbe
 - [ ] Par la valeur de la concentration à cette date
 
-> $v = \dfrac{dc}{dt}$.
+> $v = \dfrac{d[P]}{dt}$ : c'est le coefficient directeur de la tangente à la courbe à cette date.
 
 ## Question
 
@@ -178,3 +178,47 @@ Pourquoi les aliments cuisent-ils plus vite dans une cocotte-minute ?
 - [ ] Parce qu'on ajoute un catalyseur
 
 > La température dépasse $100\ {}^{\circ}\mathrm{C}$, ce qui accélère les réactions de cuisson.
+
+## Question
+
+Pour une réaction totale, la concentration finale d'un produit vaut $0{,}20\ \mathrm{mol\cdot L^{-1}}$. Comment lit-on le temps de demi-réaction sur la courbe $[P](t)$ ?
+
+- [ ] C'est la date où $[P] = 0{,}20\ \mathrm{mol\cdot L^{-1}}$
+- [x] C'est la date où $[P] = 0{,}10\ \mathrm{mol\cdot L^{-1}}$
+- [ ] C'est la moitié de la durée de l'expérience
+- [ ] C'est la date où la vitesse est maximale
+
+> À $t_{1/2}$, l'avancement atteint la moitié de sa valeur finale, donc $[P] = [P]_f / 2$.
+
+## Question
+
+Quel est l'effet d'une élévation de température sur l'énergie d'activation d'une réaction ?
+
+- [ ] Elle l'abaisse fortement
+- [x] Elle ne la modifie pas, mais augmente la proportion de chocs efficaces
+- [ ] Elle l'augmente
+- [ ] Elle l'annule
+
+> Seul un catalyseur, en offrant un autre chemin, abaisse $E_a$ ; la température augmente l'énergie des particules.
+
+## Question
+
+On ajoute des ions $Fe^{3+}$ à une solution d'eau oxygénée : sa décomposition s'accélère. Quel type de catalyse est-ce ?
+
+- [ ] Hétérogène
+- [x] Homogène
+- [ ] Enzymatique
+- [ ] Autocatalyse
+
+> Le catalyseur et le réactif sont dans la même phase, la solution aqueuse.
+
+## Question
+
+Un catalyseur modifie-t-il la quantité de produit obtenue à la fin d'une réaction totale ?
+
+- [ ] Oui, il l'augmente
+- [ ] Oui, il la diminue
+- [x] Non, il permet seulement de l'obtenir plus vite
+- [ ] Oui, car il est consommé
+
+> L'état final ne dépend que des quantités initiales et de l'équation ; le catalyseur n'agit que sur la vitesse.

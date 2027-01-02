@@ -21,7 +21,7 @@ On étudie la disparition du peroxyde d’hydrogène en solution.
 2. Calculer la vitesse moyenne de formation de l’oxygène $O_2$ sur le même intervalle de temps.
 3. Calculer la quantité de matière d’oxygène dégagée pendant ces 25 s (volume de solution : 0,50 L).
 4. Citer trois facteurs capables d’accélérer cette réaction et expliquer brièvement l’effet de l’un d’eux.
-5. On ajoute une solution de sulfate de manganèse(II) $MnSO_4$ : la réaction s’accélère nettement, et le $MnSO_4$ est retrouvé intact à la fin. Que représente ce sel ?
+5. On ajoute quelques gouttes d’une solution de chlorure de fer(III) (ions $Fe^{3+}$) : la réaction s’accélère nettement, et les ions $Fe^{3+}$ sont retrouvés intacts à la fin. Quel est leur rôle ? De quel type de catalyse s’agit-il ?
 
 ## Solution
 
@@ -64,11 +64,11 @@ Vérification par le $H_2O_2$ disparu : $n(H_2O_2) = 0{,}10 \times 0{,}50 = 0{,}
 Trois facteurs accélérant la réaction :
 - **la température** : les particules sont plus énergétiques, une plus grande fraction dépasse l’énergie d’activation $E_a$ — c’est l’effet le plus puissant (+10 °C double ou triple la vitesse) ;
 - **la concentration en $H_2O_2$** : plus de réactifs par unité de volume, donc des chocs efficaces plus fréquents ;
-- **la surface / agitation** (si le réactif est solide) ou l’**ajout d’un catalyseur**.
+- l’**ajout d’un catalyseur** (ions $Fe^{3+}$, dioxyde de manganèse, platine, catalase).
 
-**5. Rôle du $MnSO_4$.**
+**5. Rôle des ions $Fe^{3+}$.**
 
-Le sulfate de manganèse(II) joue le rôle de **catalyseur** : il accélère la réaction en abaissant l’énergie d’activation (voie réactionnelle alternative), il est présent en petite quantité et **retrouvé intact à la fin** — il ne consomme ni ne produit de matière au bilan. (C’est d’ailleurs le principe du dosage du peroxyde par le permanganate, où le $Mn^{2+}$ auto-catalyse la réaction.)
+Les ions $Fe^{3+}$ jouent le rôle de **catalyseur** : ils accélèrent la réaction en offrant un autre chemin réactionnel, d’énergie d’activation plus faible ; ils sont introduits en petite quantité, n’apparaissent pas dans l’équation-bilan et sont **retrouvés intacts à la fin**. Les ions $Fe^{3+}$ et le peroxyde d’hydrogène sont dans la même phase (solution aqueuse) : c’est une **catalyse homogène**. Avec un fil de platine ou du dioxyde de manganèse solide, elle serait hétérogène.
 
 :::remarque Contrôle
 Les deux vitesses sont dans le rapport 2:1 des coefficients, et la quantité calculée par les deux voies coïncide (0,025 mol). Résultats cohérents.

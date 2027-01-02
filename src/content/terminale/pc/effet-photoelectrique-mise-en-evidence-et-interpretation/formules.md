@@ -22,7 +22,7 @@ Exemples : $\lambda = 400$ nm → $E = 3{,}1$ eV ; $\lambda = 620$ nm → $E = 2
 
 ## Photon
 
-:::formule Énergie et moment cinétique du photon
+:::formule Énergie et quantité de mouvement du photon
 $$
 \boxed{E = h\,\nu = \frac{h\,c}{\lambda}} \quad (\text{J})
 $$
@@ -68,15 +68,17 @@ $$
 | $W$ | J | eV |
 :::
 
-:::formule Potentiel de freinage
-Si l’on applique une tension qui freine les photoélectrons jusqu’à les arrêter :
+:::formule Potentiel d’arrêt et courant de saturation
+Si l’on applique une tension qui freine les photoélectrons jusqu’à annuler le courant :
 $$
-e\,U_a = E_c^{\max}
+e\,U_0 = E_c^{\max}
 \qquad\Rightarrow\qquad
-U_a = \frac{E_c^{\max}}{e}
+U_0 = \frac{E_c^{\max}}{e}
 $$
 
-$U_a$ (en volts) vaut numériquement $E_c^{\max}$ exprimée en eV.
+$U_0$ (en volts) vaut numériquement $E_c^{\max}$ exprimée en eV.
+
+Courant de saturation : $I_s = n\,e$ ($n$ : nombre d’électrons émis par seconde). Nombre de photons reçus par seconde : $N = \dfrac{P}{h\nu}$ ; rendement quantique $\dfrac{n}{N}$.
 :::
 
 :::remarque Exemple de calcul
@@ -95,7 +97,7 @@ $$
 | --- | --- | --- |
 | Fréquence $\nu$ | lumière bleue > rouge | $E_c^{\max}$ augmente |
 | Intensité | lampe plus puissante | nombre d’électrons (courant) augmente |
-| Fonction de travail $W$ | autre métal | seuil déplacé ($\nu_0$ plus grand) |
+| Travail d’extraction $W_0$ | autre métal | seuil déplacé ($\nu_0$ plus grand, $\lambda_0$ plus petit) |
 :::
 
 :::formule Dualité de la lumière
@@ -110,5 +112,5 @@ Dualité de la matière (Davisson-Germer) : un électron de vitesse $v$ présent
 :::
 
 :::remarque Application : cellule photoélectrique et solaire
-Dans une cellule photovoltaïque, chaque photon d’énergie supérieure au gap libère un porteur de charge ; au-delà, l’excès est perdu en chaleur. C’est pourquoi le spectre solaire et la longueur d’onde seuil des matériaux (silicium : $\lambda_0 \approx 1{,}1\ \mu$m) sont essentiels au dimensionnement des centrales solaires du Sénégal.
+Dans une cellule photovoltaïque, chaque photon d’énergie supérieure au gap libère un porteur de charge ; au-delà, l’excès est perdu en chaleur. C’est pourquoi le spectre solaire et la longueur d’onde seuil du matériau (silicium : $\lambda_0 \approx 1{,}1\ \mu$m) déterminent le rendement des panneaux solaires.
 :::

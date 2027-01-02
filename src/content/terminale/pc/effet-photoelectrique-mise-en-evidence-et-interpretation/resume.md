@@ -44,7 +44,7 @@ $$
 :::formule Intensité vs fréquence
 | Grandeur modifiée | Conséquence |
 | --- | --- |
-| Intensité ↑ (même $\nu$) | plus de photons → **courant** ↑, $E_c$ inchangée |
+| Intensité ↑ (même $\nu$) | plus de photons → **courant de saturation** ↑, $E_c^{\max}$ inchangée |
 | Fréquence ↑ | énergie par photon ↑ → **$E_c$** ↑ |
 :::
 
@@ -53,7 +53,7 @@ $$
 1. Vérifier le seuil : $\nu \geq \nu_0$ ou $\lambda \leq \lambda_0$ (sinon, aucun électron).
 2. Convertir : $\lambda$ en m, $W$ en J (ou garder les eV de part et d’autre).
 3. Calculer l’énergie du photon : $E = h\nu = hc/\lambda$.
-4. Soustraire la fonction de travail : $E_c^{\max} = E - W$.
+4. Soustraire le travail d’extraction : $E_c^{\max} = E - W$.
 5. Convertir en eV si demandé ($/1{,}6 \times 10^{-19}$).
 6. Interpréter : $E_c > 0$ signifie émission possible ; intensité ↔ nombre d’électrons.
 
@@ -68,7 +68,9 @@ $$
 
 - **Effet photoélectrique** : émission d’électrons par une surface éclairée.
 - **Photoélectron** : électron arraché par un photon.
-- **Fonction de travail $W$** : énergie minimale d’arrachement, en J ou eV.
+- **Travail d’extraction $W_0$** (fonction de travail) : énergie minimale d’arrachement, en J ou eV.
+- **Courant de saturation $I_s$** : courant maximal, quand tous les électrons émis sont collectés ($I_s = ne$).
+- **Potentiel d’arrêt $U_0$** : tension de freinage qui annule le courant ($eU_0 = E_c^{\max}$).
 - **Seuil $\nu_0$ / $\lambda_0$** : fréquence minimale (longueur d’onde maximale) d’émission.
 - **Photon** : quantum d’énergie lumineuse, $E = h\nu$.
 - **Constante de Planck $h$** : $6{,}63 \times 10^{-34}$ J·s.

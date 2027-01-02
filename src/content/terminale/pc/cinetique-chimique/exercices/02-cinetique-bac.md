@@ -28,13 +28,13 @@ On introduit 4,0 mol de $CO$ et 3,0 mol de $O_2$ dans un récipient de volume $V
 **Partie B — Facteurs cinétiques (4 points)**
 
 5. Décrire l’influence de la concentration en réactifs sur la vitesse et l’expliquer à l’échelle microscopique. **(1,5 pts)**
-6. On double la température du milieu (sans changer les concentrations). Expliquer précisément pourquoi la vitesse augmente. **(1,5 pts)**
+6. On élève la température du milieu (sans changer les concentrations). Expliquer précisément pourquoi la vitesse augmente. **(1,5 pts)**
 7. Indiquer deux autres moyens d’accélérer la réaction du point de vue pratique. **(1 pt)**
 
 **Partie C — Catalyse et rédaction (3 points)**
 
-8. On ajoute une trace de chlorure de ruthénium $RuCl_3$ : la réaction s’accélère nettement, et ce composé est retrouvé à l’identique à la fin. Identifier son rôle et expliquer son mode d’action. **(1,5 pts)**
-9. Expliquer pourquoi le catalyseur ne modifie pas la quantité de $CO_2$ obtenue à l’équilibre. **(1,5 pts)**
+8. On introduit dans le récipient une mousse de platine : la réaction s’accélère nettement, et le platine est retrouvé intact à la fin. Identifier son rôle, le type de catalyse, et expliquer son mode d’action. **(1,5 pts)**
+9. La réaction est supposée totale. Déterminer le réactif limitant et la quantité finale de $CO_2$. Le platine modifie-t-il cette quantité ? **(1,5 pts)**
 
 ## Solution
 
@@ -88,23 +88,24 @@ Reste : $n(O_2) = 3{,}0 - 0{,}4 = 2{,}6$ mol (l’oxygène est encore en excès)
 
 **5.** Augmenter la concentration en réactifs **augmente la vitesse**. À l’échelle microscopique, les particules sont plus rapprochées dans le même volume : la fréquence des collisions entre particules de $CO$ et d’$O_2$ augmente, donc le nombre de chocs efficaces par unité de temps augmente — la réaction progresse plus vite.
 
-**6.** La vitesse augmente, et surtout parce qu’une **plus grande fraction des particules possède une énergie supérieure ou égale à l’énergie d’activation $E_a$**. Seules les collisions dont l’énergie dépasse $E_a$ sont efficaces : la distribution des énergies étant déplacée vers les hautes valeurs, leur nombre s’accroît fortement (l’agitation et la fréquence de chocs augmentent aussi, mais c’est l’effet sur $E_a$ qui domine). Empiriquement, la vitesse est doublée ou triplée par +10 °C.
+**6.** La vitesse augmente, surtout parce qu’une **plus grande fraction des particules possède une énergie supérieure ou égale à l’énergie d’activation $E_a$**. Seuls les chocs dont l’énergie dépasse $E_a$ sont efficaces : quand la température s’élève, les énergies des particules sont plus grandes et le nombre de chocs efficaces par unité de temps s’accroît fortement. La fréquence des chocs augmente aussi, mais c’est l’augmentation de la proportion de chocs efficaces qui domine ; $E_a$ elle-même n’est pas modifiée. Pour beaucoup de réactions, la vitesse est environ doublée ou triplée pour +10 °C.
 
 **7.** Deux autres moyens pratiques :
-- **augmenter la surface de contact** si l’un des réactifs est solide (utiliser une poudre plutôt qu’un bloc) ;
-- **agiter** le mélange pour renouveler continuellement les espèces en contact.
-(On peut aussi augmenter la pression pour des gaz, ce qui revient à augmenter les concentrations.)
+- **augmenter les quantités de réactifs** introduites dans le même volume, ou **réduire le volume** du récipient : les concentrations (et la pression) augmentent ;
+- **utiliser un catalyseur** (voir partie C).
 
 **Partie C**
 
-**8.** Le $RuCl_3$ est un **catalyseur**. Il est retrouvé à l’identique : il n’est pas consommé au bilan. Son mode d’action : il fournit un **mécanisme réactionnel alternatif** comportant des étapes de plus faible énergie d’activation ; la réaction se fait « en plusieurs petits pas » au lieu de franchir la grande barrière unique — donc beaucoup plus de collisions deviennent efficaces et la vitesse augmente fortement.
+**8.** Le platine est un **catalyseur** : il accélère la réaction et il est retrouvé intact, il n’est donc pas consommé. Il est solide alors que les réactifs sont gazeux : c’est une **catalyse hétérogène** (c’est le principe du pot catalytique). Son mode d’action : les molécules réagissent à sa surface, selon un **autre chemin réactionnel** dont l’énergie d’activation est plus faible ; beaucoup plus de chocs deviennent efficaces et la vitesse augmente fortement. On l’utilise sous forme très divisée (mousse, poudre) pour augmenter la surface de contact.
 
-**9.** Le catalyseur **abaisse $E_a$ dans les deux sens** (formation et consommation des produits) : il accélère l’atteinte de l’équilibre mais **ne déplace pas sa position**. Le rendement final (quantité de $CO_2$ à l’équilibre) ne dépend que de la température, de la pression et des concentrations selon Le Châtelier — pas du chemin suivi. Le catalyseur fait donc gagner du **temps**, pas des **moles** ; $\Delta H$ de la réaction reste par ailleurs inchangé.
+**9.** D’après l’équation, 4,0 mol de $CO$ réagissent avec 2,0 mol de $O_2$. Comme on dispose de 3,0 mol de $O_2$, le **réactif limitant est $CO$** : $x_{\max} = 4{,}0/2 = 2{,}0$ mol, d’où $n_f(CO_2) = 2x_{\max} = 4{,}0$ mol (il reste 1,0 mol de $O_2$).
 
-:::methode Ce que le correcteur attend
+Le catalyseur ne modifie pas cette quantité : il change la **vitesse** (le chemin), pas l’**état final**, qui ne dépend que des quantités initiales et de l’équation. Il fait gagner du **temps**, pas des **moles**.
+
+:::methode Points clés
 - La relation $v_{CO}/2 = v_{O_2} = v_{CO_2}/2$ avec les coefficients.
 - $|\Delta c| = 0{,}40$ mol·L$^{-1}$, $v_{CO} = 1{,}0 \times 10^{-2}$, $v_{O_2} = 5{,}0 \times 10^{-3}$, $v_{CO_2} = 1{,}0 \times 10^{-2}$ mol·L$^{-1}$·s$^{-1}$.
 - $n(O_2)$ restant = 2,6 mol (excès vérifié).
 - Concentration → « chocs plus fréquents » ; température → « fraction avec $E \geq E_a$ ».
-- Catalyseur : mécanisme alternatif, $E_a$ abaissée, non consommé, équilibre non déplacé (« fait gagner du temps, pas des moles »).
+- Catalyseur (platine, catalyse hétérogène) : autre chemin, $E_a$ abaissée, non consommé ; état final inchangé, $n_f(CO_2) = 4{,}0$ mol (« fait gagner du temps, pas des moles »).
 :::

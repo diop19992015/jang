@@ -14,9 +14,8 @@ partie: Physique — Phénomènes corpusculaires
 source: https://samacours.com/programmes/terminale/sciences
 ---
 
-:::remarque À quoi ça sert au BAC ?
-L’effet photoélectrique est la **preuve expérimentale de la quantification de l’énergie** et l’entrée du programme dans le monde de la physique moderne. Le BAC y pose trois questions types : expliquer l’existence d’un **seuil** (fréquence minimale), écrire la **relation d’Einstein** $E_c = h\nu - W$ et interpréter le rôle de l’intensité lumineuse. C’est un chapitre court où les points se prennent par une bonne rédaction et une correcte unité ($h = 6{,}63 \times 10^{-34}$ J·s).
-
+:::remarque Objectif du chapitre
+L’effet photoélectrique a montré que les échanges d’énergie entre la lumière et la matière se font par **quanta** (les photons). Il faut savoir décrire l’expérience, expliquer l’existence d’un **seuil** de fréquence, écrire la **relation d’Einstein** $E_c^{\max} = h\nu - W_0$ et interpréter le rôle de l’intensité lumineuse ($h = 6{,}63 \times 10^{-34}$ J·s).
 :::
 
 ## Mise en évidence de l’effet photoélectrique
@@ -24,7 +23,22 @@ L’effet photoélectrique est la **preuve expérimentale de la quantification d
 :::definition Effet photoélectrique
 L’**effet photoélectrique** est l’émission d’électrons par une surface métallique (cathode) lorsqu’elle est éclairée par une lumière de fréquence suffisamment grande. Les électrons émis sont appelés **photoélectrons**.
 
-Expérience de Lenard (1902) : une lumière éclaire une cathode ; les photoélectrons sont recueillis par une anode et mesurés sous forme de courant.
+L’effet a été découvert par Hertz (1887) et étudié par Hallwachs (1888) puis Lenard (1902).
+:::
+
+:::exemple Expérience de Hallwachs (plaque de zinc)
+Une plaque de zinc fraîchement décapée est fixée sur un électroscope.
+- Plaque **chargée négativement**, éclairée par une lampe à **ultraviolets** : l’électroscope se **décharge** ; la plaque perd des électrons.
+- Plaque chargée négativement, avec une **plaque de verre** entre la lampe et le zinc : le verre absorbe l’ultraviolet et la décharge **cesse**. La lumière visible, même intense, ne suffit pas.
+- Plaque **chargée positivement** : pas de décharge visible ; les électrons éventuellement extraits sont aussitôt attirés par la plaque positive.
+:::
+
+:::formule Cellule photoélectrique
+Une **cellule photoélectrique** est une ampoule vide contenant une **cathode** métallique (qui reçoit la lumière et émet des électrons) et une **anode** (qui les collecte). Avec une tension $U = V_A - V_C$ appliquée, on mesure l’intensité $I$ du courant :
+- pour $U$ assez grande, $I$ atteint le **courant de saturation** $I_s$ : tous les électrons émis sont collectés. Si $n$ électrons sont émis par seconde, $I_s = n\,e$ ; $I_s$ est proportionnel à la puissance lumineuse reçue ;
+- pour $U < 0$, les électrons sont freinés ; le courant s’annule pour $U = -U_0$, où $U_0$ est le **potentiel d’arrêt** : $e\,U_0 = E_c^{\max}$.
+
+Le **rendement quantique** est le rapport du nombre d’électrons émis au nombre de photons reçus (toujours inférieur à 1).
 :::
 
 :::formule Résultats expérimentaux
@@ -45,7 +59,7 @@ Expérience de Lenard (1902) : une lumière éclaire une cathode ; les photoéle
 ## Le seuil photoélectrique
 
 :::formule Énergie de liaison et seuil
-Chaque métal a une **fonction de travail** $W$ : énergie minimale pour arracher un électron.
+Chaque métal a un **travail d’extraction** $W_0$ (ou fonction de travail, noté aussi $W$) : énergie minimale à fournir pour arracher un électron au métal.
 
 $$
 \boxed{h\,\nu_0 = W} \qquad \text{seuil : } \nu_0 = \frac{W}{h}
@@ -53,7 +67,7 @@ $$
 
 | Grandeur | Symbole | Unité SI |
 | --- | --- | --- |
-| Fonction de travail | $W$ | joule (J) |
+| Travail d’extraction | $W_0$ | joule (J) ou électron-volt (eV) |
 | Fréquence seuil | $\nu_0$ | hertz (Hz) |
 | Constante de Planck | $h$ | $6{,}63 \times 10^{-34}$ J·s |
 
@@ -75,13 +89,13 @@ Il faut de la lumière **violette ou ultraviolette** : le rouge ($\lambda > 700$
 :::
 
 :::remarque Le rôle du métal
-$W$ dépend du métal : le **zinc** ($W \approx 4{,}3$ eV) exige de l’UV, tandis que le **césium** ($W \approx 2{,}1$ eV) peut réagir à la lumière visible. C’est pourquoi les cellules photoélectriques utilisent des métaux de faible fonction de travail.
+$W_0$ dépend du métal : le **zinc** ($W_0 \approx 4{,}3$ eV, $\lambda_0 \approx 290$ nm) exige de l’ultraviolet, tandis que le **césium** ($W_0 \approx 1{,}9$ eV, $\lambda_0 \approx 650$ nm) réagit à la lumière visible. C’est pourquoi les cellules photoélectriques utilisent souvent des métaux alcalins, de faible travail d’extraction.
 :::
 
 ## Relation d’Einstein
 
 :::formule Bilan énergétique (1905)
-L’énergie d’un photon est $E = h\nu$ ; elle est intégralement transférée à un électron :
+L’énergie d’un photon est $E = h\nu$ ; lors de l’interaction, un photon est absorbé par **un seul** électron, qui reçoit toute son énergie. Une partie sert à extraire l’électron ($W_0$), le reste devient énergie cinétique (maximale pour les électrons les moins liés) :
 
 $$
 \boxed{E_c^{\max} = h\,\nu - W = h\left(\nu - \nu_0\right)}
@@ -106,7 +120,7 @@ $$
 5. Relier l’intensité au **nombre** de photons et donc au courant mesuré.
 :::
 
-:::exemple Calcul type BAC
+:::exemple Calcul type
 Lumière de $\lambda = 400$ nm sur un métal de $W = 2{,}0$ eV :
 $$
 E = \frac{hc}{\lambda} = \frac{6{,}63 \times 10^{-34} \times 3 \times 10^{8}}{400 \times 10^{-9}} = 5{,}0 \times 10^{-19}\ \text{J} = 3{,}1\ \text{eV}
@@ -119,19 +133,19 @@ Puisque $E > W$, l’émission a bien lieu, avec un excès d’énergie de 1,1 e
 :::
 
 :::piege « Intensité forte = énergie forte »
-Non. Augmenter l’intensité, c’est augmenter le **nombre de photons par seconde** : le courant augmente, mais l’énergie de chaque photoélectron reste fixée par $h\nu - W$. C’est la distinction qui a fait échouer le modèle ondulatoire classique.
+Non. Augmenter l’intensité, c’est augmenter le **nombre de photons par seconde** : le courant augmente, mais l’énergie cinétique maximale reste fixée par $h\nu - W_0$. C’est ce que le modèle ondulatoire classique ne pouvait pas expliquer.
 :::
 
 ## Photon et dualité onde-corpuscule
 
 :::definition Le photon
-Le **photon** est le quantum d’énergie lumineuse : une particule sans masse en repos qui transporte une énergie
+Le **photon** est le quantum d’énergie lumineuse : une particule de masse nulle, de charge nulle, se déplaçant à la vitesse $c$, qui transporte une énergie
 
 $$
 \boxed{E = h\,\nu = \frac{h\,c}{\lambda}}
 $$
 
-et un moment cinétique $p = h/\lambda$. La lumière se propage à la vitesse $c$ et se comporte comme un **corpuscule** lors des échanges avec la matière.
+et une quantité de mouvement $p = h/\lambda$. La lumière se comporte comme un ensemble de **corpuscules** lors des échanges d’énergie avec la matière.
 :::
 
 :::formule Dualité onde-corpuscule
@@ -143,22 +157,24 @@ La lumière présente les deux aspects selon l’expérience :
 | Diffraction, polarisation | Compton (choc photon-électron) |
 | Franges de diffraction | Émission de photoélectrons |
 
-De même, la matière (électrons) présente une dualité : $p = h/\lambda$ (diffraction électronique, Davisson et Germer).
+De même, la matière (électrons) présente une dualité : à une particule de quantité de mouvement $p$ est associée une onde de longueur d’onde $\lambda = h/p$ (de Broglie ; diffraction des électrons, Davisson et Germer, 1927).
 :::
 
 :::remarque Portée de la relation de Planck
-$h = 6{,}63 \times 10^{-34}$ J·s est minuscule : la quantification est négligeable dans la vie courante (une ampoule de 60 W émet $\sim 10^{20}$ photons par seconde, le continuum paraît continu) mais devient dominante à l’échelle microscopique — c’est le fondement de la physique quantique.
+$h = 6{,}63 \times 10^{-34}$ J·s est minuscule : la quantification est négligeable dans la vie courante (une lampe de quelques watts émet de l’ordre de $10^{19}$ à $10^{20}$ photons par seconde : le flux paraît continu) mais devient dominante à l’échelle microscopique — c’est le fondement de la physique quantique.
 :::
 
-:::remarque Au Sénégal
-Les **panneaux solaires** reposent sur l’effet photoélectrique (plus précisément l’effet photovoltaïque, cousin de l’effet photoélectrique) : chaque photon d’énergie supérieure au gap libère des porteurs de charge qui constituent le courant. Avec l’ensoleillement intense du Sahel (5 à 6 kWh/m²/jour), dimensionner un champ solaire suppose de connaître $E = h\nu$ et le spectre solaire.
+:::remarque Applications
+- **Cellules photoélectriques** : détecteurs de passage (portes automatiques, alarmes), mesure de l’éclairement, photomultiplicateurs.
+- **Panneaux solaires** : ils reposent sur l’**effet photovoltaïque**, proche de l’effet photoélectrique : dans un semi-conducteur (silicium), un photon d’énergie suffisante libère un électron qui participe au courant, sans quitter le matériau. Le Sénégal, très ensoleillé (de l’ordre de 5 à 6 kWh par m² et par jour), développe ces centrales solaires.
 :::
 
 ## Ce qu’il faut retenir
 
 - Effet photoélectrique : émission d’électrons par une cathode éclairée, **instantanée**.
-- **Seuil** : $\nu \geq \nu_0 = W/h$ (ou $\lambda \leq \lambda_0 = hc/W$) ; sinon, rien, quelle que soit l’intensité.
-- Relation d’Einstein : $E_c^{\max} = h\nu - W = hc(1/\lambda - 1/\lambda_0)$.
+- **Seuil** : $\nu \geq \nu_0 = W_0/h$ (ou $\lambda \leq \lambda_0 = hc/W_0$) ; sinon, rien, quelle que soit l’intensité.
+- Relation d’Einstein : $E_c^{\max} = h\nu - W_0 = hc(1/\lambda - 1/\lambda_0)$ ; potentiel d’arrêt : $eU_0 = E_c^{\max}$.
+- Courant de saturation : $I_s = n\,e$, proportionnel à la puissance lumineuse.
 - Intensité → nombre de photons → **courant** ; fréquence → énergie par photon → **énergie cinétique**.
-- Photon : $E = h\nu = hc/\lambda$, $p = h/\lambda$.
+- Photon : masse nulle, vitesse $c$, $E = h\nu = hc/\lambda$, $p = h/\lambda$.
 - Dualité : lumière ondes (interférences) + corpuscules (photoélectrique) ; matière aussi ($p = h/\lambda$).
