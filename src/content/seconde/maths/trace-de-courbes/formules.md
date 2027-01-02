@@ -5,7 +5,7 @@
 | --- | --- | --- | --- | --- |
 | $y=x^2$ | $\mathbb{R}$ | parabole | paire (axe $Oy$) | décroissante puis croissante |
 | $y=x^3$ | $\mathbb{R}$ | courbe en S | impaire (origine) | croissante sur $\mathbb{R}$ |
-| $y=1/x$ | $\mathbb{R}^*$ | hyperbole | impaire | décroissante sur $\mathbb{R}^*$ |
+| $y=1/x$ | $\mathbb{R}^*$ | hyperbole | impaire | décroissante sur $]-\infty\,;0[$ et sur $]0\,;+\infty[$ (pas sur $\mathbb{R}^*$ tout entier) |
 | $y=\sqrt{x}$ | $[0\,;+\infty[$ | racine | ni paire ni impaire | croissante |
 | $y=\vert x\vert$ | $\mathbb{R}$ | forme en V | paire | décroissante puis croissante |
 :::

@@ -10,7 +10,7 @@ indices:
 
 ## Énoncé
 
-Une enquête a été menée sur 12 marchés de la région de Dakar pour relevuer le prix du kilogramme de poisson frais (en FCFA) :
+Une enquête a été menée sur 12 marchés de la région de Dakar pour relever le prix du kilogramme de poisson frais (en FCFA) :
 
 900 ; 1000 ; 1000 ; 1100 ; 1100 ; 1100 ; 1200 ; 1200 ; 1300 ; 1300 ; 1400 ; 1500
 
@@ -24,7 +24,7 @@ Une enquête a été menée sur 12 marchés de la région de Dakar pour relevuer
 **Partie B — Statistiques de dispersion**
 
 5. Calculer la variance puis l’écart-type des prix.
-6. Deux marchés ont un écart-type de 20 FCFA, six un écart-type de 60 FCFA. Interpréter cette différence.
+6. Sur les marchés de Thiès, une enquête semblable donne un prix moyen voisin de 1 175 FCFA, avec un écart-type de 60 FCFA. Comparer la dispersion des prix dans les deux régions.
 
 **Partie C — Interprétation**
 
@@ -70,10 +70,10 @@ $$
 
 **4.** Rangs : $(N+1)/4=3{,}25$ et $3(N+1)/4=9{,}75$.
 
-- $Q_1$ : entre les valeurs d’indice 3 (1000) et 4 (1100) :
+- $Q_1$ : entre les valeurs d’indice 3 (1000) et 4 (1100), on prend leur moyenne :
 
 $$
-Q_1=1000+0{,}25\times(1100-1000)=1025 \text{ FCFA}.
+Q_1=\frac{1000+1100}{2}=1050 \text{ FCFA}.
 $$
 
 - $Q_3$ : entre les valeurs d’indice 9 (1300) et 10 (1300) :
@@ -110,7 +110,7 @@ $$
 \sigma=\sqrt{28\,541{,}67}\approx168{,}9 \text{ FCFA}.
 $$
 
-**6.** L’écart-type mesure la dispersion : les marchés à écart-type 20 FCFA ont des prix très resserrés autour de leur moyenne, tandis que ceux à écart-type 60 FCFA présentent des prix trois fois plus variables. Comparer des écarts-types n’a de sens que si les moyennes sont proches.
+**6.** Les moyennes sont voisines, on peut donc comparer les écarts-types : environ 169 FCFA dans la région de Dakar contre 60 FCFA à Thiès. Les prix relevés à Dakar sont près de trois fois plus dispersés : d’un marché à l’autre, le prix du poisson y varie beaucoup plus. Comparer des écarts-types n’a de sens que si les moyennes sont proches.
 
 **Partie C**
 

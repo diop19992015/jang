@@ -65,36 +65,38 @@ $$
 Somme pondérée des carrés :
 
 $$
-16{,}81+2\times4{,}41+1{,}21+3\times0{,}01+3{,}61+8{,}41+24{,}01=63{,}9.
+16{,}81+2\times4{,}41+1{,}21+3\times0{,}01+3{,}61+8{,}41+24{,}01=62{,}9.
 $$
 
 Variance :
 
 $$
-V=\frac{63{,}9}{10}=6{,}39.
+V=\frac{62{,}9}{10}=6{,}29.
 $$
 
 Écart-type :
 
 $$
-\sigma=\sqrt{6{,}39}\approx2{,}53.
+\sigma=\sqrt{6{,}29}\approx2{,}51.
 $$
 
-L’écart-type est d’environ 2,53 points : les notes sont modérément dispersées autour de la moyenne 9,1.
+Vérification par la formule pratique : $\dfrac{\sum x_i^2}{N}-\bar{x}^2=\dfrac{891}{10}-9{,}1^2=89{,}1-82{,}81=6{,}29$.
+
+L’écart-type est d’environ 2,51 points : les notes sont modérément dispersées autour de la moyenne 9,1.
 
 **5.** Rangs des quartiles : $(N+1)/4=2{,}75$ et $3(N+1)/4=8{,}25$.
 
 - $Q_1$ : entre les valeurs d’indice 2 et 3, qui valent toutes deux 7, donc $Q_1=7$.
-- $Q_3$ : entre les valeurs d’indice 8 (11) et 9 (12) :
+- $Q_3$ : entre les valeurs d’indice 8 (11) et 9 (12), on prend leur moyenne :
 
 $$
-Q_3=11+0{,}25\times(12-11)=11{,}25.
+Q_3=\frac{11+12}{2}=11{,}5.
 $$
 
-Interquartile :
+Écart interquartile :
 
 $$
-I=Q_3-Q_1=11{,}25-7=4{,}25.
+I=Q_3-Q_1=11{,}5-7=4{,}5.
 $$
 
-Les 50 % centraux des notes s’étalent sur 4,25 points.
+Les 50 % centraux des notes s’étalent sur 4,5 points.

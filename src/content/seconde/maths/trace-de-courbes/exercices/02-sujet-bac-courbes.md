@@ -30,7 +30,7 @@ $$
 
 **Partie C — Interprétation**
 
-7. Quelle modélisation décrit une cuve qui se remplit ? Justifier par le sens de variation.
+7. À l’aide du sens de variation, décrire l’évolution du volume d’eau dans chacune des deux modélisations.
 8. Donner l’ensemble de définition de $V_2$ et expliquer pourquoi on ne prolonge pas $V_1$ au-delà de $t=10$.
 
 ## Solution
@@ -81,7 +81,7 @@ C’est l’intervalle où le volume modélisé par $V_1$ reste supérieur.
 
 **Partie C**
 
-**7.** La fonction $V_1$ est décroissante : le volume diminue, c’est une cuve qui **se vide**. La fonction $V_2$ diminue jusqu’à $t=4$ puis augmente : elle décrit d’abord une vidange puis un remplissage (minimum nul en $t=4$). Seule $V_1$ décrit un écoulement continu ; si l’on veut une cuve qui se remplit, il faut une fonction croissante, par exemple $V(t)=t$.
+**7.** La fonction $V_1$ est décroissante : le volume diminue, c’est une cuve qui **se vide**. La fonction $V_2$ diminue jusqu’à $t=4$ puis augmente : elle décrit d’abord une vidange puis un remplissage (minimum nul en $t=4$). Seule $V_1$ décrit un écoulement continu ; seule $V_2$, après $t=4$, décrit un remplissage.
 
 **8.** L’ensemble de définition de $V_2$ est $[0\,;+\infty[$ (ou $\mathbb{R}$, la parabole étant définie partout, mais le contexte impose $t\geq0$). On ne prolonge pas $V_1$ au-delà de $t=10$ car le volume ne peut pas devenir négatif : physiquement la cuve est vide et le modèle $10-t$ n’a plus de sens.
 
@@ -90,5 +90,5 @@ C’est l’intervalle où le volume modélisé par $V_1$ reste supérieur.
 - Un graphique avec axes, échelle et titre (1 point).
 - Les intersections lues puis vérifiées par le calcul (1,5 point).
 - L’intervalle de solution de l’inéquation graphiquement (1 point).
-- L’interprétation physique (croissance/décroissance, domaine) (1,5 points).
+- L’interprétation physique (croissance/décroissance, domaine) (1,5 point).
 :::

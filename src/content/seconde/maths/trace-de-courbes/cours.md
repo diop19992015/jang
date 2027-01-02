@@ -21,7 +21,6 @@ Le tracé de courbes est une compétence attendue au BAC de série L : on demand
 
 :::definition Construire un tableau de valeurs
 On choisit des abscisses réparties régulièrement dans l’ensemble de définition, on calcule les images correspondantes, puis on reporte les points sur le repère.
-
 :::
 
 :::methode Choisir les abscisses
@@ -50,7 +49,7 @@ Ne pas confondre la courbe et les points : le tableau ne donne que des points d�
 | --- | --- | --- | --- |
 | $f(x)=x^2$ | parabole, sommet $(0\,;0)$ | $\mathbb{R}$ | paire, décroissante sur $]-\infty\,;0[$, croissante sur $]0\,;+\infty[$ |
 | $f(x)=x^3$ | courbe en S | $\mathbb{R}$ | impaire, strictement croissante |
-| $f(x)=1/x$ | hyperbole | $\mathbb{R}^*$ | impaire, négative si $x<0$ |
+| $f(x)=1/x$ | hyperbole | $\mathbb{R}^*$ | impaire, décroissante sur $]-\infty\,;0[$ et sur $]0\,;+\infty[$, négative si $x<0$ |
 | $f(x)=\sqrt{x}$ | racine | $[0\,;+\infty[$ | croissante, $f(0)=0$ |
 | $f(x)=\vert x\vert$ | V | $\mathbb{R}$ | paire, $f(0)=0$ |
 :::
@@ -64,19 +63,19 @@ $x^2=(-x)^2$ : la courbe est symétrique par rapport à l’axe des ordonnées (
 ### La courbe $y=x^3$
 
 :::remarque Propriétés
-$(-x)^3=-x^3$ : fonction **impaire**, symétrique par rapport à l’origine. Elle croit sans cesse, traverse l’origine en y étant « à plat » puis plus raide.
+$(-x)^3=-x^3$ : fonction **impaire**, symétrique par rapport à l’origine. Elle est croissante sur tout $\mathbb{R}$ : presque « à plat » au voisinage de l’origine, elle devient de plus en plus raide quand on s’en éloigne.
 :::
 
 ### L’hyperbole $y=1/x$
 
 :::erreur Attention
-$x=0$ est interdit : la courbe a deux branches séparées par l’axe des ordonnées (asymptote). Ne jamais relier les deux branches par un trait : on travestirait la fonction.
+$x=0$ est interdit : la courbe a deux branches séparées par l’axe des ordonnées (asymptote). Ne jamais relier les deux branches par un trait : on dessinerait des points qui n’existent pas, puisque $f(0)$ n’est pas défini.
 :::
 
 ### La racine carrée $y=\sqrt{x}$
 
 :::remarque Définition
-Seule la branche $x\geq0$ existe : la courbe commence à l’origine $(0\;0)$ et monte en s’aplatissant. $\sqrt{x}<0$ n’a pas de sens.
+Seule la branche $x\geq0$ existe : la courbe commence à l’origine $(0\,;0)$ et monte en s’aplatissant. $\sqrt{x}$ n’a pas de sens pour $x<0$, et $\sqrt{x}$ est toujours positif ou nul.
 :::
 
 ### La valeur absolue $y=|x|$
@@ -107,8 +106,8 @@ Sur un même graphique, tracer $y=x^2$ et $y=x+2$ : les intersections donnent le
 ## Vocabulaire du chapitre
 
 - **Ensemble de définition** : valeurs de $x$ pour lesquelles $f(x)$ existe.
-- **Tableau de valeurs** : couple $x$ / $f(x)$ choisis avant le tracé.
-- **Asymptote** : droite que la courbe s’approche sans jamais toucher.
+- **Tableau de valeurs** : couples $(x\,;f(x))$ calculés avant le tracé.
+- **Asymptote** : droite dont la courbe se rapproche indéfiniment sans jamais la toucher.
 - **Paire** : symétrie par rapport à l’axe des ordonnées.
 - **Impaire** : symétrie par rapport à l’origine.
 - **Report** : positionner un point à partir de ses coordonnées.

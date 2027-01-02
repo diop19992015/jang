@@ -61,18 +61,18 @@ Notes : 8, 10, 12, 12, 14, 14, 15, 18 (déjà ordonnées, $N=8$).
 :::formule Quartiles et étendue
 - **Premier quartile $Q_1$** : sépare les 25 % plus petites valeurs ;
 - **Troisième quartile $Q_3$** : sépare les 25 % plus grandes valeurs ;
-- **Interquartile** : $I=Q_3-Q_1$ ;
+- **Écart interquartile** : $I=Q_3-Q_1$ ;
 - **Étendue** : $R=x_{\max}-x_{\min}$.
 :::
 
 :::remarque Lecture des quartiles
-La position de $Q_1$ est le quartile de rang $\dfrac{N+1}{4}$ et celle de $Q_3$ le rang $\dfrac{3(N+1)}{4}$, avec la même règle d’arrondi que pour la médiane (moyenne des deux valeurs encadrantes si le rang n’est pas entier).
+Dans ce chapitre, $Q_1$ est la valeur de rang $\dfrac{N+1}{4}$ et $Q_3$ la valeur de rang $\dfrac{3(N+1)}{4}$ dans la série ordonnée, avec la même règle que pour la médiane : si le rang n’est pas entier, on prend la moyenne des deux valeurs qui l’encadrent. (D’autres conventions existent ; on indique toujours celle que l’on utilise.)
 :::
 
 ## Mesures de dispersion
 
 :::definition Variance et écart-type
-La **variance** mesure l’écart moyen des valeurs par rapport à la moyenne :
+La **variance** est la moyenne des carrés des écarts à la moyenne :
 
 $$
 V=\frac{\sum n_i(x_i-\bar{x})^2}{N}
@@ -83,7 +83,6 @@ L’**écart-type** est la racine carrée de la variance :
 $$
 \sigma=\sqrt{V}
 $$
-
 :::
 
 :::methode Calculer variance et écart-type
