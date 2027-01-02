@@ -26,7 +26,7 @@ indices:
 
 **1. Calculs de primitives.**
 
-- $\displaystyle\int (5x^4 - 3x^2 + 2)\, dx$ : on dérive terme à terme, en utilisant $\displaystyle\int x^n = \dfrac{x^{n+1}}{n+1}$ :
+- $\displaystyle\int (5x^4 - 3x^2 + 2)\, dx$ : on cherche une primitive terme à terme, en utilisant $\displaystyle\int x^n = \dfrac{x^{n+1}}{n+1}$ :
 
 $$
 \int (5x^4 - 3x^2 + 2)\, dx = 5 \cdot \frac{x^5}{5} - 3 \cdot \frac{x^3}{3} + 2x + K = x^5 - x^3 + 2x + K.
@@ -40,7 +40,7 @@ $$
 \int \frac{4}{x}\, dx = 4 \ln x + K.
 $$
 
-- $\displaystyle\int \sin\!\left(\dfrac{x}{2}\right) dx$ : on cherche $u = \dfrac{x}{2}$, $u' = \dfrac{1}{2}$. Il manque ce facteur :
+- $\displaystyle\int \sin\!\left(\dfrac{x}{2}\right) dx$ : on pose $u = \dfrac{x}{2}$, $u' = \dfrac{1}{2}$. Il manque ce facteur, d'où le coefficient $2$ :
 
 $$
 \int \sin\!\left(\frac{x}{2}\right) dx = -2 \cos\!\left(\frac{x}{2}\right) + K.

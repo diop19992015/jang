@@ -80,6 +80,7 @@ $$
 - **Espérance $\mathbb{E}(X)$** : moyenne pondérée, valeur moyenne à long terme.
 - **Variance / écart-type** : dispersion de $X$ (unité carrée / unité de $X$).
 - **Fonction de répartition $F(x)$** : $P(X \leq x)$.
-- **Épreuve de Bernoulli** : deux issues, probabilité constante, répétitions indépendantes.
+- **Épreuve de Bernoulli** : expérience à deux issues ; **schéma de Bernoulli** : $n$ épreuves identiques et indépendantes.
+- **Jeu équitable** : espérance du gain nulle.
 - **Loi binomiale $\mathcal{B}(n\,;\,p)$** : nombre de succès parmi $n$ essais.
 - **Complémentaire** : $P(\text{au moins un}) = 1 - P(\text{aucun})$.

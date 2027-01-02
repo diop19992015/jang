@@ -178,3 +178,47 @@ Si $A \subset B$ et $\mathbb{P}(B) > 0$, que vaut $\mathbb{P}(A \mid B)$ ?
 - [ ] $1$
 
 > $A \cap B = A$.
+
+## Question
+
+Sur un arbre pondéré, un nœud a deux branches ; l'une porte $0{,}35$. Que porte l'autre ?
+
+- [ ] $0{,}35$
+- [x] $0{,}65$
+- [ ] $1{,}35$
+- [ ] On ne peut pas savoir
+
+> Les probabilités des branches issues d'un même nœud ont une somme égale à $1$.
+
+## Question
+
+On sait que $\mathbb{P}(A \mid B) = 0{,}8$. Que vaut $\mathbb{P}(\overline{A} \mid B)$ ?
+
+- [ ] $0{,}8$
+- [x] $0{,}2$
+- [ ] $1{,}8$
+- [ ] Il faut connaître $\mathbb{P}(B)$
+
+> Sachant $B$, on a toujours $\mathbb{P}(\overline{A} \mid B) = 1 - \mathbb{P}(A \mid B)$.
+
+## Question
+
+$\mathbb{P}(B) = 0{,}3$, $\mathbb{P}(A \mid B) = 0{,}5$ et $\mathbb{P}(A \mid \overline{B}) = 0{,}2$. Que vaut $\mathbb{P}(A)$ ?
+
+- [ ] $0{,}7$
+- [x] $0{,}29$
+- [ ] $0{,}35$
+- [ ] $0{,}15$
+
+> Probabilités totales : $0{,}3 \times 0{,}5 + 0{,}7 \times 0{,}2 = 0{,}15 + 0{,}14 = 0{,}29$.
+
+## Question
+
+$A$ et $B$ sont deux événements incompatibles de probabilités non nulles. Que peut-on affirmer ?
+
+- [ ] Ils sont indépendants
+- [x] Ils ne sont pas indépendants
+- [ ] $\mathbb{P}(A \cup B) = \mathbb{P}(A)\,\mathbb{P}(B)$
+- [ ] $\mathbb{P}(A \mid B) = \mathbb{P}(A)$
+
+> $\mathbb{P}(A \cap B) = 0$ alors que $\mathbb{P}(A)\,\mathbb{P}(B) > 0$.

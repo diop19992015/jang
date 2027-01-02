@@ -29,7 +29,7 @@ Calculer, sur l'ensemble où les fonctions sont définies, une primitive des fon
 
 6. Encadrer la valeur de $\displaystyle\int_0^1 \big(x^2 + 1\big)\, dx$ en utilisant le fait que, pour tout $x \in [0\,;\,1]$, on a $0 \leq x^2 \leq 1$. Calculer ensuite exactement cette intégrale et vérifier la cohérence des résultats.
 
-7. Un mobile se déplace sur une droite graduée en mètres. Sa vitesse au moment $t$ (en secondes) est $v(t) = 3t^2 + 1$. Au instant $t = 0$, il se trouve en $x = 2$ m.
+7. Un mobile se déplace sur une droite graduée en mètres. Sa vitesse au moment $t$ (en secondes) est $v(t) = 3t^2 + 1$. À l'instant $t = 0$, il se trouve en $x = 2$ m.
    - Déterminer la position $x(t)$ du mobile au moment $t$.
    - Calculer le déplacement du mobile entre $t = 1$ s et $t = 2$ s.
 
@@ -103,7 +103,7 @@ $$
 
 Or, pour tout réel $x$, $e^{x^3} > 0$ : la valeur $-2$ ne peut pas être atteinte. L'équation $F(x) = -1$ **n'admet aucune solution dans $\mathbb{R}$**.
 
-Remarque : de même, $F(x) \geq 1 > 0$ pour tout $x$, ce qui prouve d'un coup d'œil l'absence de solution pour tout réel $c < 1$.
+Remarque : plus généralement, $F(x) = e^{x^3} + 1 > 1$ pour tout $x$, donc l'équation $F(x) = c$ n'a aucune solution dès que $c \leq 1$.
 
 **Partie C**
 
@@ -113,7 +113,7 @@ $$
 1 \leq x^2 + 1 \leq 2 \quad \text{sur } [0\,;\,1].
 $$
 
-La fonction $x \mapsto x^2+1$ est intégrable et l'intervalle $[0\,;\,1]$ a pour longueur $1$, donc
+La fonction $x \mapsto x^2+1$ est continue et l'intervalle $[0\,;\,1]$ a pour longueur $1$, donc
 
 $$
 1 \times 1 \leq \int_0^1 \big(x^2+1\big)\, dx \leq 2 \times 1, \qquad \text{soit} \qquad 1 \leq \int_0^1 \big(x^2+1\big)\, dx \leq 2.
@@ -148,5 +148,5 @@ $$
 Le mobile avance donc de $8$ mètres pendant cette seconde ; comme $v(t) = 3t^2+1 > 0$, il se déplace toujours dans le sens croissant, le déplacement et la distance parcourue coïncident.
 
 :::remarque Barème indicatif (10 points)
-Partie A : 4 points ($1 + 1{,}5 + 1{,}5$). Partie B : 3 points ($2 + 1$). Partie C : 3 points ($1{,}5 + 1{,}5$). L'oubli de la constante $K$ ou de la vérification par dérivée fait perdre le point associé à chaque question ; la condition initiale mal traitée ($K$ confondu avec la valeur $b$ de la condition) annule la question 4.
+Partie A : 4 points ($1 + 1{,}5 + 1{,}5$). Partie B : 3 points ($2 + 1$). Partie C : 3 points ($1{,}5 + 1{,}5$).
 :::

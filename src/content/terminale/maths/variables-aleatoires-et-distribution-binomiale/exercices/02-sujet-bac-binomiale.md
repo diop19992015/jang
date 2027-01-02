@@ -15,10 +15,10 @@ Une enquête réalisée dans une ville du Sénégal montre que $20\,\%$ des él�
 **Partie A — Modélisation et calculs de probabilités**
 
 1. Justifier que $X$ suit une loi binomiale et préciser ses paramètres.
-2. Calculer $P(X = 0)$ avec deux décimales significatives.
+2. Calculer $P(X = 0)$, arrondie au millième.
 3. Calculer la probabilité qu'**au moins un** élève interrogé possède un vélo.
 
-**Partie B — Lois conjointes et moments**
+**Partie B — Probabilités cumulées et moments**
 
 4. Calculer la probabilité qu'au plus deux élèves possèdent un vélo, soit $P(X \leq 2)$.
 5. Calculer l'espérance $\mathbb{E}(X)$, la variance $\operatorname{Var}(X)$ et l'écart-type $\sigma(X)$.
@@ -36,7 +36,7 @@ Une enquête réalisée dans une ville du Sénégal montre que $20\,\%$ des él�
 
 - il y a exactement deux issues : l'élève possède un vélo (succès) ou non (échec) ;
 - la probabilité de succès est $p = 0{,}2$, constante car les élèves sont tirés au hasard dans une population très nombreuse ;
-- les $8$ interrogations sont indépendantes (tirage avec remise « en population »).
+- la population étant très nombreuse, on assimile les $8$ choix à des tirages avec remise : les interrogations sont indépendantes.
 
 Les conditions étant réunies, $X \sim \mathcal{B}(8\,;\,0{,}2)$.
 
@@ -54,7 +54,7 @@ $$
 P(X \geq 1) = 1 - P(X = 0) = 1 - 0{,}16777 \approx 0{,}832.
 $$
 
-Il y a environ $83,2\,\%$ de chances qu'au moins un élève interrogé possède un vélo.
+Il y a environ $83{,}2\,\%$ de chances qu'au moins un élève interrogé possède un vélo.
 
 **Partie B**
 
@@ -90,7 +90,7 @@ $$
 \sigma(X) = \sqrt{1{,}28} \approx 1{,}13.
 $$
 
-**6.** $\mathbb{E}(X) = 1{,}6$ signifie que, si l'enquête était répétée un très grand nombre de fois, le nombre moyen d'élèves possédant un vélo par groupe de 8 interrogés serait d'environ $1,6$. L'écart-type $1{,}13$ mesure la fluctuation typique autour de cette moyenne.
+**6.** $\mathbb{E}(X) = 1{,}6$ signifie que, si l'enquête était répétée un très grand nombre de fois, le nombre moyen d'élèves possédant un vélo par groupe de 8 interrogés serait d'environ $1{,}6$. L'écart-type $1{,}13$ mesure la fluctuation typique autour de cette moyenne.
 
 **Partie C**
 
@@ -102,13 +102,13 @@ $$
 
 Cette probabilité vaut environ $4{,}6\,\%$, soit moins de 1 chance sur 20 : l'événement « exactement 4 élèves sur 8 possèdent un vélo » est **peu probable**, ce qui est cohérent avec l'espérance $1{,}6$ : les valeurs proches de $4$ sont très éloignées de la moyenne (c'est plus de 2 écart-types au-dessus).
 
-:::methode Ce que le correcteur attend
-- La justification complète des conditions de la binomiale (le mot « indépendantes » est souvent noté).
+:::methode Points de rédaction
+- La justification complète des conditions de la binomiale (deux issues, même probabilité, indépendance).
 - Le complémentaire explicité pour « au moins un ».
 - $\mathbb{E}$, $\operatorname{Var}$ et $\sigma$ avec les formules $np$ et $np(1-p)$, et une interprétation rédigée avec les mots du contexte.
 - Une conclusion « probable / peu probable » justifiée par le calcul et non affirmée sans preuve.
 :::
 
 :::remarque Barème indicatif (10 points)
-Partie A : 4 points ($1{,}5 + 1 + 1{,}5$). Partie B : 4 points ($1{,}5 + 1{,}5 + 1$). Partie C : 2 points. L'oubli du complémentaire à la question 3 fait perdre la totalité des points de cette question ; une réponse « probable » sans calcul à la question 7 ne vaut aucun point.
+Partie A : 4 points ($1{,}5 + 1 + 1{,}5$). Partie B : 4 points ($1{,}5 + 1{,}5 + 1$). Partie C : 2 points.
 :::

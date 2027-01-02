@@ -98,5 +98,5 @@ La moyenne estimée est donc environ $16{,}5$ sur $20$.
 Prudences à rappeler : (1) la valeur $5$ h est **hors** de l'intervalle des données observées ($[1\,;\,4]$), on extrapole ; (2) l'estimation n'est qu'une **tendance moyenne**, l'échantillon est petit ($n = 4$) ; (3) la relation reste **corrélation** et non causalité — d'autres facteurs (aptitude, cours suivis…) influencent la note.
 
 :::remarque Barème indicatif (10 points)
-Partie A : 4,5 points ($1{,}5 + 3$). Partie B : 4 points ($2 + 2$). Partie C : 1,5 points ($1$ pour le calcul + $0{,}5$ pour la prudence). Un $r_{xy}$ sans interprétation complète (signe **et** force **et** contexte) perd la moitié de la question 4 ; une prévision sans phrase de prudence perd le demi-point de la question 5.
+Partie A : 4,5 points ($1{,}5 + 3$). Partie B : 4 points ($2 + 2$). Partie C : 1,5 point ($1$ pour le calcul + $0{,}5$ pour la prudence).
 :::

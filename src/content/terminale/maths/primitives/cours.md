@@ -11,7 +11,7 @@ source: https://samacours.com/programmes/terminale/mathematiques
 ---
 
 :::remarque À quoi ça sert au BAC ?
-La primitive d'une fonction est l'outil qui permet de « dériver à l'envers » : calculer des aires avec le calcul intégral, résoudre des équations différentielles simples, passer d'une vitesse à une position, et obtenir des inégalités par encadrement. C'est un chapitre à points **faciles** : les formules se mémorisent et la vérification par dérivée garantit le point.
+La primitive d'une fonction est l'outil qui permet de « dériver à l'envers » : calculer des aires avec le calcul intégral, résoudre des équations différentielles simples, passer d'une vitesse à une position, et obtenir des inégalités par encadrement. Les formules se mémorisent, et une primitive se vérifie toujours en la dérivant.
 :::
 
 ## Définition d'une primitive
@@ -42,23 +42,28 @@ Vérification : $(x^2 + K)' = 2x$ ✓. Avec la condition $F(0) = 3$ : $K = 3$ et
 
 :::erreur Les erreurs qui coûtent des points
 1. Oublier la **constante** $K$ : « $\displaystyle\int 2x\, dx = x^2$ » est incomplet (il manque $+ K$).
-2. Ne pas **vérifier** en dérivant : la vérification vaut un point au correcteur.
+2. Ne pas **vérifier** en dérivant : c'est le moyen le plus sûr de détecter une erreur de signe ou de facteur.
 3. Confondre $f$ et sa primitive $F$ dans une condition initiale ($F(0) = 3$ porte sur la primitive, pas sur $f$).
 :::
 
 ## Tableau des primitives usuelles
 
 :::formule Primitives de base
-Pour $x > 0$ (sauf mention contraire) :
-
-| $f(x)$ | $F(x)$ (une primitive) |
-| --- | --- |
-| $x^n$ ($n \neq -1$) | $\dfrac{x^{n+1}}{n+1}$ |
-| $\dfrac{1}{x}$ | $\ln\vert x\vert$ |
-| $e^x$ | $e^x$ |
-| $e^{kx}$ | $\dfrac{1}{k} e^{kx}$ |
-| $\sin x$ | $-\cos x$ |
-| $\cos x$ | $\sin x$ |
+| $f(x)$ | $F(x)$ (une primitive) | Intervalle |
+| --- | --- | --- |
+| $a$ (constante) | $ax$ | $\mathbb{R}$ |
+| $x^n$ ($n$ entier, $n \geq 0$) | $\dfrac{x^{n+1}}{n+1}$ | $\mathbb{R}$ |
+| $x^n$ ($n$ entier, $n \leq -2$) | $\dfrac{x^{n+1}}{n+1}$ | $]0\,;+\infty[$ ou $]-\infty\,;0[$ |
+| $\dfrac{1}{x^2}$ | $-\dfrac{1}{x}$ | $]0\,;+\infty[$ ou $]-\infty\,;0[$ |
+| $\dfrac{1}{\sqrt{x}}$ | $2\sqrt{x}$ | $]0\,;+\infty[$ |
+| $\dfrac{1}{x}$ | $\ln\vert x\vert$ | $]0\,;+\infty[$ ou $]-\infty\,;0[$ |
+| $e^x$ | $e^x$ | $\mathbb{R}$ |
+| $e^{kx}$ ($k \neq 0$) | $\dfrac{1}{k} e^{kx}$ | $\mathbb{R}$ |
+| $\sin x$ | $-\cos x$ | $\mathbb{R}$ |
+| $\cos x$ | $\sin x$ | $\mathbb{R}$ |
+| $\cos(ax+b)$ ($a \neq 0$) | $\dfrac{1}{a}\sin(ax+b)$ | $\mathbb{R}$ |
+| $\sin(ax+b)$ ($a \neq 0$) | $-\dfrac{1}{a}\cos(ax+b)$ | $\mathbb{R}$ |
+| $1 + \tan^2 x = \dfrac{1}{\cos^2 x}$ | $\tan x$ | $\left]-\dfrac{\pi}{2}\,;\dfrac{\pi}{2}\right[$ |
 | $\dfrac{1}{1+x^2}$ | $\arctan x$ (ou $\tan^{-1} x$) |
 | $\dfrac{1}{\sqrt{1-x^2}}$ | $\arcsin x$ (ou $\sin^{-1} x$) |
 :::
@@ -89,6 +94,15 @@ $$
 \int \frac{u'}{u}\, dx = \ln|u| + K, \qquad
 \int e^u u'\, dx = e^u + K
 $$
+
+$$
+\int \frac{u'}{u^2}\, dx = -\frac{1}{u} + K, \qquad
+\int \frac{u'}{2\sqrt{u}}\, dx = \sqrt{u} + K \ (u > 0), \qquad
+\int u' \cos u\, dx = \sin u + K, \qquad
+\int u' \sin u\, dx = -\cos u + K
+$$
+
+Ces formules valent sur un intervalle où l'expression a un sens ($u$ ne s'annule pas pour $\dfrac{u'}{u}$ et $\dfrac{u'}{u^2}$).
 :::
 
 :::exemple Trois calculs types
@@ -153,8 +167,8 @@ Multiplier une inégalité par $b - a > 0$ **conserve** le sens. En revanche, si
 
 ## Ce qu'il faut retenir
 
-- **Primitive** : $F'(x) = f(x)$ ; l'ensemble des primitives s'écrit $F(x) + K$ ; deux primitives diffèrent d'une constante.
-- Primitives usuelles : $\dfrac{x^{n+1}}{n+1}$, $\ln|x|$, $e^x$, $-\cos x$, $\sin x$, $\arctan x$, $\arcsin x$ — plus $\displaystyle\int e^{kx} = \dfrac{e^{kx}}{k}$ et $\displaystyle\int \dfrac{u'}{u} = \ln|u|$.
+- **Primitive** : $F'(x) = f(x)$ ; toute fonction continue sur un intervalle admet des primitives ; elles s'écrivent $F(x) + K$ et deux primitives diffèrent d'une constante.
+- Primitives usuelles : $\dfrac{x^{n+1}}{n+1}$, $\ln|x|$, $e^x$, $-\cos x$, $\sin x$, $\arctan x$, $\arcsin x$ — plus $\displaystyle\int e^{kx} = \dfrac{e^{kx}}{k}$, $\displaystyle\int \dfrac{u'}{u} = \ln|u|$, $\displaystyle\int \dfrac{u'}{u^2} = -\dfrac{1}{u}$ et $\displaystyle\int \dfrac{u'}{2\sqrt{u}} = \sqrt{u}$.
 - **Linéarité** : $\displaystyle\int (\lambda f + \mu g) = \lambda \int f + \mu \int g$.
 - **Condition initiale** : fixer $K$ ; toujours vérifier par dérivée.
 - **Encadrement** : $m \leq f \leq M$ sur $[a\,;\,b]$ $\Rightarrow$ $m(b-a) \leq \int_a^b f \leq M(b-a)$.

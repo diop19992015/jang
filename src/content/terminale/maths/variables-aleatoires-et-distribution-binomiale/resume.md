@@ -78,5 +78,7 @@ $$
 - **Variance** : $\mathbb{E}(X^2)-\mathbb{E}(X)^2$, mesure de la dispersion.
 - **Écart-type** : racine carrée de la variance.
 - **Fonction de répartition $F(x)$** : $P(X \leq x)$.
-- **Épreuve de Bernoulli** : expérience à deux issues, probabilité constante, répétitions indépendantes.
+- **Épreuve de Bernoulli** : expérience à deux issues (succès de probabilité $p$, échec).
+- **Schéma de Bernoulli** : $n$ épreuves de Bernoulli identiques et indépendantes.
+- **Jeu équitable** : jeu dont l'espérance du gain est nulle.
 - **Loi binomiale $\mathcal{B}(n\,;\,p)$** : nombre de succès en $n$ épreuves de Bernoulli.

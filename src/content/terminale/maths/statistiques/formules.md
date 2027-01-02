@@ -14,6 +14,12 @@ $$
 
 ## Séries à deux variables
 
+:::formule Point moyen et covariance
+$$
+G(\bar{x}\,;\,\bar{y}), \qquad \operatorname{cov}(x, y) = \frac{1}{n}\sum (x_i - \bar{x})(y_i - \bar{y}) = \frac{1}{n}\sum x_i y_i - \bar{x}\,\bar{y}
+$$
+:::
+
 :::formule Sommes de carrés et produits
 $$
 S_{xx} = \sum_{i=1}^n (x_i - \bar{x})^2, \qquad S_{yy} = \sum_{i=1}^n (y_i - \bar{y})^2
@@ -32,7 +38,13 @@ On dresse une colonne par grandeur : $x_i$, $y_i$, $x_i - \bar{x}$, $y_i - \bar{
 
 :::formule Coefficients
 $$
-b = \frac{S_{xy}}{S_{xx}}, \qquad a = \bar{y} - b\,\bar{x}, \qquad \hat{y} = a + b\,x
+b = \frac{S_{xy}}{S_{xx}} = \frac{\operatorname{cov}(x,y)}{V(x)}, \qquad a = \bar{y} - b\,\bar{x}, \qquad \hat{y} = a + b\,x
+$$
+:::
+
+:::formule Droite de $X$ en $Y$
+$$
+\hat{x} = a' + b'\,y, \qquad b' = \frac{\operatorname{cov}(x,y)}{V(y)}, \qquad a' = \bar{x} - b'\,\bar{y}, \qquad b\,b' = r_{xy}^2
 $$
 :::
 
@@ -55,14 +67,14 @@ $$
 
 :::formule Formule
 $$
-r_{xy} = \frac{S_{xy}}{\sqrt{S_{xx}\, S_{yy}}}
+r_{xy} = \frac{S_{xy}}{\sqrt{S_{xx}\, S_{yy}}} = \frac{\operatorname{cov}(x,y)}{\sigma_x\,\sigma_y}
 $$
 :::
 
 :::formule Interprétation
 - $-1 \leq r_{xy} \leq 1$ toujours ;
 - $r_{xy} > 0$ : relation linéaire croissante ; $r_{xy} < 0$ : décroissante ;
-- $|r_{xy}| \geq 0{,}7$ environ : corrélation **nette** ; $|r_{xy}| \leq 0{,}3$ environ : corrélation **négligeable** ;
+- $|r_{xy}|$ proche de $1$ : corrélation **forte** (ajustement affine justifié, par exemple pour $|r_{xy}| \geq 0{,}87$) ; $|r_{xy}|$ proche de $0$ : corrélation **négligeable** ; les seuils varient selon les manuels ;
 - signe de $r_{xy}$ toujours égal au signe de $b$.
 :::
 

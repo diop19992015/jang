@@ -3,7 +3,7 @@ titre: Sujet type BAC — Jeu de pièce truquée et loi binomiale
 difficulte: 3
 type: bac
 indices:
-  - Modélise d'abord : n essais indépendantes, deux issues, p constant → loi binomiale.
+  - Modélise d'abord : n essais indépendants, deux issues, p constant → loi binomiale.
   - P(X ≤ 1) demande la somme de P(X = 0) et P(X = 1), pas le complémentaire.
   - Compare toujours ta probabilité à 0,5 ou à une autre valeur pour dire « probable » ou « peu probable ».
 ---
@@ -107,5 +107,5 @@ $$
 Interprétation : si l'on rejoue ce scénario un très grand nombre de fois, le nombre moyen de piles par suite de $5$ lancers est de $3$ — ce qui est cohérent avec la probabilité $0{,}6$ par lancer. L'écart-type $1{,}10$ mesure l'écart typique autour de cette moyenne : obtenir $4$ ou $5$ piles ($P \approx 0{,}337$) est fréquent, tandis qu'obtenir $0$ ou $1$ pile ($P \approx 0{,}087$) est assez rare.
 
 :::remarque Barème indicatif (10 points)
-Partie A : 2 points. Partie B : 6 points ($2 + 2 + 2$). Partie C : 2 points. L'absence du mot « indépendants » dans la justification coûte la moitié des points de la question 1 ; calculer $P(X \leq 1)$ par le complémentaire (qui donnerait $1 - P(X \geq 2)$) sans sommer les bons termes annule la question 3 ; $\mathbb{E}$, $\operatorname{Var}$ et $\sigma$ sans interprétation gardent leurs points de calcul mais perdent celui de rédaction.
+Partie A : 2 points. Partie B : 6 points ($2 + 2 + 2$). Partie C : 2 points.
 :::

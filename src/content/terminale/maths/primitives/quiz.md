@@ -5,14 +5,14 @@ demo: false
 
 ## Question
 
-Quelle est une primitive de $f(x) = 6x^2$ sur $\mathbb{R}$ ?
+Quelles sont les primitives de $f(x) = 6x^2$ sur $\mathbb{R}$ ?
 
-- [ ] $12x$
+- [ ] $12x + K$
 - [x] $2x^3 + K$
 - [ ] $6x^3 + K$
-- [ ] $2x^3$
+- [ ] $x^3 + K$
 
-> On cherche $F$ tel que $F' = 6x^2$. Or $(x^3)' = 3x^2$, donc $(2x^3)' = 6x^2$. Une primitive s'écrit $2x^3 + K$ : la constante est indispensable (d'où l'absence de $K$ dans la dernière option qui la rend incomplète).
+> On cherche $F$ tel que $F' = 6x^2$. Or $(x^3)' = 3x^2$, donc $(2x^3)' = 6x^2$ : les primitives sont les fonctions $x \mapsto 2x^3 + K$, $K \in \mathbb{R}$. $12x$ est la dérivée, pas une primitive.
 
 ## Question
 
@@ -178,3 +178,47 @@ Sur $[0\,;\,2]$, on a $1 \leq f(x) \leq 3$. Quel encadrement de $\displaystyle\i
 - [ ] $3 \leq I \leq 9$
 
 > $m(b - a) \leq I \leq M(b - a)$ avec $b - a = 2$.
+
+## Question
+
+Quelle est une primitive de $f(x) = \dfrac{2x}{(x^2 + 1)^2}$ sur $\mathbb{R}$ ?
+
+- [ ] $\ln(x^2 + 1)$
+- [x] $-\dfrac{1}{x^2 + 1}$
+- [ ] $\dfrac{1}{x^2 + 1}$
+- [ ] $\dfrac{1}{(x^2 + 1)^3}$
+
+> C'est de la forme $\dfrac{u'}{u^2}$ avec $u = x^2 + 1$, dont une primitive est $-\dfrac{1}{u}$.
+
+## Question
+
+Quelle est une primitive de $f(x) = \sin(3x)$ ?
+
+- [ ] $\cos(3x)$
+- [ ] $-3\cos(3x)$
+- [x] $-\dfrac{1}{3}\cos(3x)$
+- [ ] $\dfrac{1}{3}\cos(3x)$
+
+> $\left(-\dfrac{1}{3}\cos(3x)\right)' = -\dfrac{1}{3} \times (-3\sin(3x)) = \sin(3x)$.
+
+## Question
+
+$F$ et $G$ sont deux primitives d'une même fonction $f$ sur un intervalle $I$. Que peut-on affirmer ?
+
+- [ ] $F = G$
+- [x] $F - G$ est constante sur $I$
+- [ ] $F + G = 0$
+- [ ] $F = 2G$
+
+> $(F - G)' = f - f = 0$ sur un intervalle, donc $F - G$ est constante.
+
+## Question
+
+Quelle est une primitive de $f(x) = \dfrac{x}{\sqrt{x^2 + 4}}$ sur $\mathbb{R}$ ?
+
+- [ ] $2\sqrt{x^2 + 4}$
+- [x] $\sqrt{x^2 + 4}$
+- [ ] $\ln(x^2 + 4)$
+- [ ] $\dfrac{1}{2}\sqrt{x^2 + 4}$
+
+> Avec $u = x^2 + 4$ : $\dfrac{x}{\sqrt{u}} = \dfrac{u'}{2\sqrt{u}}$, dont une primitive est $\sqrt{u}$.

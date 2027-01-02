@@ -44,7 +44,7 @@ $$
 
 :::remarque Remise ou non
 - **Avec remise** : $\mathbb{P}(A_2 \mid A_1) = \mathbb{P}(A_2)$ : les tirages sont indépendants.
-- **Sans remise** : le dénominateur diminue (une boule de moins) : $\mathbb{P}(A_2 \mid A_1) \neq \mathbb{P}(A_2)$.
+- **Sans remise** : le dénominateur diminue (une boule de moins) : en général $\mathbb{P}(A_2 \mid A_1) \neq \mathbb{P}(A_2)$.
 :::
 
 ## Indépendance
@@ -70,7 +70,7 @@ $$
 Calculer $\mathbb{P}(A)$, $\mathbb{P}(B)$, $\mathbb{P}(A \cap B)$, puis comparer $\mathbb{P}(A \cap B)$ à $\mathbb{P}(A)\,\mathbb{P}(B)$.
 :::
 
-## Loi totale et bayés
+## Probabilités totales et formule de Bayes
 
 :::formule Formule des probabilités totales
 $(B_1\,;\,B_2\,;\,\dots\,;\,B_n)$ **partition** de $E$ :

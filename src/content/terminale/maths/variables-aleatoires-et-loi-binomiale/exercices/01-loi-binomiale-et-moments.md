@@ -1,5 +1,5 @@
 ---
-titre: Loi binomiale, probabilités conditionnelles et moments
+titre: Loi binomiale, loi d'une variable aléatoire et moments
 difficulte: 1
 type: entrainement
 indices:
@@ -54,7 +54,7 @@ $$
 P(X \geq 1) = 1 - P(X = 0) = 1 - 0{,}117649 = 0{,}882351 \approx 0{,}882.
 $$
 
-Il y a environ $88,2\,\%$ de chances d'obtenir au moins une personne de groupe O.
+Il y a environ $88{,}2\,\%$ de chances d'obtenir au moins une personne de groupe O.
 
 **4.** Avec $n = 6$ et $p = 0{,}3$ :
 

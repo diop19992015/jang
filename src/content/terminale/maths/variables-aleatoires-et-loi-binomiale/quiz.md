@@ -161,7 +161,7 @@ Si $X \sim \mathcal{B}(n\,;\,p)$, que vaut $P(X = n)$ ?
 - [ ] $(1 - p)^n$
 - [ ] $1$
 
-> Il faut $n$ succès consécutifs.
+> Il faut $n$ succès en $n$ essais : $\binom{n}{n}p^n(1-p)^0 = p^n$.
 
 ## Question
 
@@ -184,3 +184,47 @@ Que vaut la somme $\dbinom{n}{0} + \dbinom{n}{1} + \dots + \dbinom{n}{n}$ ?
 - [ ] $n^2$
 
 > C'est la formule du binôme avec $(1 + 1)^n$.
+
+## Question
+
+À un jeu, on gagne $18$ F avec la probabilité $0{,}1$ et l'on perd $2$ F sinon. Ce jeu est-il équitable ?
+
+- [ ] Non, il est favorable au joueur
+- [x] Oui, l'espérance du gain est nulle
+- [ ] Non, il est défavorable au joueur
+- [ ] On ne peut pas savoir
+
+> $\mathbb{E}(X) = 18 \times 0{,}1 - 2 \times 0{,}9 = 1{,}8 - 1{,}8 = 0$ : le jeu est équitable.
+
+## Question
+
+Si $X \sim \mathcal{B}(2\,;\,0{,}5)$, que vaut $P(X \leq 1)$ ?
+
+- [ ] $0{,}25$
+- [ ] $0{,}5$
+- [x] $0{,}75$
+- [ ] $1$
+
+> $P(X \leq 1) = P(X = 0) + P(X = 1) = 0{,}25 + 0{,}5$, ou $1 - P(X = 2) = 1 - 0{,}25$.
+
+## Question
+
+Pour $X \sim \mathcal{B}(n\,;\,p)$, quelle égalité permet de calculer $P(X \geq 2)$ ?
+
+- [ ] $P(X \geq 2) = 1 - P(X = 2)$
+- [x] $P(X \geq 2) = 1 - P(X = 0) - P(X = 1)$
+- [ ] $P(X \geq 2) = P(X = 2)$
+- [ ] $P(X \geq 2) = 1 - P(X \leq 2)$
+
+> L'événement contraire de « au moins $2$ » est « au plus $1$ », c'est-à-dire $X = 0$ ou $X = 1$.
+
+## Question
+
+Une variable de Bernoulli de paramètre $p = 0{,}2$ a pour variance :
+
+- [ ] $0{,}2$
+- [x] $0{,}16$
+- [ ] $0{,}8$
+- [ ] $0{,}04$
+
+> $\operatorname{Var}(X) = p(1 - p) = 0{,}2 \times 0{,}8$.

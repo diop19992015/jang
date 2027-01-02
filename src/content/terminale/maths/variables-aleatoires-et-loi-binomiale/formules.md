@@ -25,7 +25,7 @@ $$
 :::
 
 :::remarque Lecture de $\sigma(X)$
-Un nombre « à l'écart-type près » s'écrit $\mathbb{E}(X) \pm \sigma(X)$ : $\sigma$ donne l'ordre de grandeur des fluctuations autour de la moyenne.
+L'écart-type $\sigma(X)$ donne l'ordre de grandeur des écarts des valeurs de $X$ à la moyenne $\mathbb{E}(X)$, dans l'unité de $X$.
 :::
 
 ## Fonction de répartition
@@ -61,6 +61,12 @@ $$
 $$
 :::
 
+:::formule Probabilités cumulées
+$$
+P(X \leq k) = \sum_{j=0}^{k} P(X = j), \qquad P(X \geq k) = 1 - P(X \leq k - 1)
+$$
+:::
+
 :::formule Cas « au moins un succès »
 $$
 P(X \geq 1) = 1 - P(X = 0) = 1 - (1-p)^n
@@ -73,7 +79,7 @@ Si $X \sim \mathcal{B}(1\,;\,p)$ alors $\mathbb{E}(X) = p$ et $\operatorname{Var
 
 :::remarque Avec ou sans remise ?
 - **Avec remise** (ou population très nombreuse) : indépendance, $\mathcal{B}(n\,;\,p)$ directement.
-- **Sans remise, effectif limité** : tirages non indépendants — la binomiale n'est qu'une approximation (à n petit devant l'effectif).
+- **Sans remise, effectif limité** : tirages non indépendants — la binomiale n'est qu'une approximation, acceptable si $n$ est petit devant l'effectif.
 :::
 
 ## À mémoriser absolument

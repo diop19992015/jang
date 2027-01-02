@@ -36,7 +36,7 @@ $$
 \mathbb{P}(A \cap B \cap C) = \mathbb{P}(A) \times \mathbb{P}(B \mid A) \times \mathbb{P}(C \mid A \cap B)
 $$
 
-Pour un tirage **avec remise** : $\mathbb{P}(A \cap B) = \mathbb{P}(A) \times \mathbb{P}(B)$ (indépendance).
+Pour un tirage **avec remise**, si $A$ porte sur le premier tirage et $B$ sur le second : $\mathbb{P}(A \cap B) = \mathbb{P}(A) \times \mathbb{P}(B)$ (indépendance).
 :::
 
 :::formule Indépendance
@@ -79,7 +79,7 @@ $$
 3. Utiliser le produit $\mathbb{P}(A)\mathbb{P}(B)$ sur un tirage **sans remise** (c'est faux).
 4. Dire que deux événements incompatibles sont indépendants : faux.
 5. Oublier la condition $\mathbb{P}(B) > 0$ dans la conditionnelle.
-6. Laisser $\dfrac{12}{90}$ non simplifié.
+6. Oublier que, sur un arbre, les branches issues d'un même nœud ont une somme égale à $1$.
 :::
 
 ## Vocabulaire

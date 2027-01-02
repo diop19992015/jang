@@ -12,7 +12,7 @@ indices:
 
 **Partie A — Loi et moments**
 
-Une urne contient 3 billes rouges, 2 billes bleues et 1 balle verte. On tire une balle au hasard. On note $X$ la variable aléatoire définie par : $X = 1$ si la balle est rouge, $X = 2$ si elle est bleue, $X = 3$ si elle est verte.
+Une urne contient 3 billes rouges, 2 billes bleues et 1 bille verte. On tire une bille au hasard. On note $X$ la variable aléatoire définie par : $X = 1$ si la bille est rouge, $X = 2$ si elle est bleue, $X = 3$ si elle est verte.
 
 1. Déterminer la loi de la variable aléatoire $X$ et vérifier que la somme des probabilités vaut $1$.
 2. Calculer l'espérance $\mathbb{E}(X)$.
@@ -86,7 +86,7 @@ On remarque que la translation $-5$ ne change pas la variance, tandis que le fac
 
 **Partie B**
 
-**6.** L'expérience comporte $n = 4$ lancers **indépendants** ; chaque lancer a exactement deux issues (multiple de 5 ou non) et la probabilité $p = 0{,}3$ du succès est **constante**. Donc $Y \sim \mathcal{B}(4\,;\,0{,}3)$ : c'est bien une épreuve de Bernoulli répétée.
+**6.** L'expérience comporte $n = 4$ essais **indépendants** ; chaque essai a exactement deux issues (succès ou échec) et la probabilité $p = 0{,}3$ du succès est **la même** à chaque essai. C'est un schéma de Bernoulli et $Y$ compte les succès : $Y \sim \mathcal{B}(4\,;\,0{,}3)$.
 
 **7.** On applique la formule de la loi binomiale avec $k = 2$ :
 

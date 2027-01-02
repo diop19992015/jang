@@ -35,6 +35,8 @@ $$
 | $\dfrac{1}{1+x^2}$ | $\arctan x + K$ |
 | $\dfrac{1}{\sqrt{1-x^2}}$ | $\arcsin x + K$ |
 | $c$ (constante) | $cx + K$ |
+| $\dfrac{1}{\sqrt{x}}$ ($x > 0$) | $2\sqrt{x} + K$ |
+| $\cos(ax+b)$ | $\dfrac{1}{a}\sin(ax+b) + K$ |
 :::
 
 :::formule Linéarité
@@ -50,6 +52,10 @@ $$
 \int e^u u'\, dx = e^u + K
 $$
 
+$$
+\int \frac{u'}{u^2}\, dx = -\frac{1}{u} + K, \qquad \int \frac{u'}{2\sqrt{u}}\, dx = \sqrt{u} + K
+$$
+
 Exemple : $\displaystyle\int 2x\, e^{x^2}\, dx = e^{x^2} + K$.
 :::
 
@@ -63,7 +69,7 @@ $$
 
 ## Méthode express
 
-1. **Reconnaître une primitive** : se demander « quelle fonction, en dérivant, donne $f$ ? », en commencer par les formules du tableau.
+1. **Reconnaître une primitive** : se demander « quelle fonction, en dérivant, donne $f$ ? », en commençant par les formules du tableau.
 2. **Factoriser / identifier $u$** : si $f(x) = g(u(x)) \cdot u'(x)$, la primitive est $G(u(x))$ (règle de la chaîne à l'envers).
 3. **Ajouter le facteur manquant** : pour $\displaystyle\int e^{2x}\, dx$, la dérivée de $e^{2x}$ est $2e^{2x}$, donc il manque $\dfrac{1}{2}$.
 4. **Condition initiale** : écrire la générale $F_0(x) + K$, injecter la condition, déterminer $K$, réécrire, **vérifier par dérivée**.
@@ -80,7 +86,7 @@ $$
 
 ## Vocabulaire
 
-- **Primitive** : fonction dont la dérivée est $f$ ; notée $\displaystyle\int f(x)\, dx$ (sans $K$ : « une » primitive ; avec $K$ : « les » primitives).
+- **Primitive** : fonction dont la dérivée est $f$ ; l'écriture $\displaystyle\int f(x)\, dx = F(x) + K$ désigne l'ensemble des primitives.
 - **Constante d'intégration** $K$ : liberté laissée par la dérivée d'une constante.
 - **Condition initiale** : valeur $F(a) = b$ qui fixe $K$.
 - **Linéarité** : passage de la primitive d'une combinaison linéaire à la combinaison des primitives.

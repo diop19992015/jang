@@ -184,3 +184,47 @@ Si $X \sim \mathcal{B}(100\,;\,0{,}5)$, que vaut l'écart-type de $X$ ?
 - [ ] $10$
 
 > $\sqrt{100 \times 0{,}5 \times 0{,}5} = \sqrt{25}$.
+
+## Question
+
+Si $X \sim \mathcal{B}(3\,;\,0{,}5)$, que vaut $P(X \geq 2)$ ?
+
+- [ ] $\dfrac{3}{8}$
+- [x] $\dfrac{1}{2}$
+- [ ] $\dfrac{7}{8}$
+- [ ] $\dfrac{1}{8}$
+
+> $P(X \geq 2) = P(X = 2) + P(X = 3) = \dfrac{3}{8} + \dfrac{1}{8}$.
+
+## Question
+
+À un jeu, on gagne $a$ F avec la probabilité $0{,}25$ et l'on perd $3$ F sinon. Pour quelle valeur de $a$ le jeu est-il équitable ?
+
+- [ ] $a = 3$
+- [x] $a = 9$
+- [ ] $a = 12$
+- [ ] $a = 0{,}75$
+
+> $\mathbb{E}(X) = 0{,}25a - 3 \times 0{,}75 = 0$ donne $a = 9$.
+
+## Question
+
+On tire successivement, **sans remise**, $3$ boules d'une urne contenant $2$ rouges et $3$ noires. Le nombre de rouges obtenues suit-il une loi binomiale ?
+
+- [ ] Oui, de paramètres $3$ et $0{,}4$
+- [x] Non, car les tirages ne sont pas indépendants
+- [ ] Oui, de paramètres $5$ et $0{,}4$
+- [ ] Non, car il y a plus de deux couleurs
+
+> Sans remise dans une petite urne, la probabilité de tirer une rouge change d'un tirage à l'autre.
+
+## Question
+
+Une variable de Bernoulli $X$ vaut $1$ avec la probabilité $p$ et $0$ sinon. Que vaut $\mathbb{E}(X)$ ?
+
+- [ ] $1$
+- [x] $p$
+- [ ] $1 - p$
+- [ ] $p(1 - p)$
+
+> $\mathbb{E}(X) = 1 \times p + 0 \times (1 - p) = p$ ; $p(1 - p)$ est la variance.

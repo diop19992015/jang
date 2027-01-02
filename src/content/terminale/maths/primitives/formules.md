@@ -25,7 +25,9 @@ La condition $F(a) = b$ fixe $K$ : $K = b - F(a)$ où $a$ est remplacé dans la 
 | $x^n \ (n \neq -1)$ | $\dfrac{x^{n+1}}{n+1}$ |
 | $\dfrac{1}{x}$ | $\ln\vert x\vert$ |
 | $e^{kx}$ | $\dfrac{1}{k}\, e^{kx}$ |
-| $a^x$ | $\dfrac{a^x}{\ln a}$ |
+| $a^x$ ($a > 0$, $a \neq 1$) | $\dfrac{a^x}{\ln a}$ |
+| $\dfrac{1}{\sqrt{x}}$ ($x > 0$) | $2\sqrt{x}$ |
+| $\dfrac{1}{\cos^2 x}$ | $\tan x$ |
 | $\sin x$ | $-\cos x$ |
 | $\cos x$ | $\sin x$ |
 | $\dfrac{1}{1+x^2}$ | $\arctan x$ |
@@ -63,6 +65,8 @@ $$
 | $e^u u'$ | $e^u$ |
 | $\cos(u) \cdot u'$ | $\sin u$ |
 | $-\sin(u) \cdot u'$ | $\cos u$ |
+| $\dfrac{u'}{u^2}$ | $-\dfrac{1}{u}$ |
+| $\dfrac{u'}{2\sqrt{u}}$ ($u > 0$) | $\sqrt{u}$ |
 :::
 
 :::remarque Exemples
@@ -78,7 +82,7 @@ $$
 
 ## Encadrement et calculs d'aires
 
-:::formule Comparaison de primitives
+:::formule Comparaison d'intégrales ($a \leq b$)
 Si $f(x) \leq g(x)$ sur $[a\,;\,b]$ :
 
 $$

@@ -15,7 +15,7 @@ source: https://samacours.com/programmes/terminale/mathematiques
 ---
 
 :::remarque À quoi ça sert au BAC ?
-Les variables aléatoires sont la **deuxième grande partie** du module probabilités : on passe de « compter les cas favorables » à « mesurer une expérience ». Au BAC, la loi d'une variable aléatoire discrète, son espérance, sa variance et son écart-type tombent presque chaque année — en question courte (2 à 3 points) ou dans un sujet complet sur la loi binomiale (tirages avec ou sans remise, essais répétés). Maîtriser la binomiale, c'est sécuriser des points rapides et sûrs.
+Les variables aléatoires prolongent le calcul des probabilités : on passe de « compter les cas favorables » à « associer un nombre à chaque issue » (un gain, un nombre de succès…). Au BAC, on demande souvent la loi d'une variable aléatoire discrète, son espérance, sa variance et son écart-type, ainsi que l'étude d'une loi binomiale (épreuves répétées).
 :::
 
 ## Variable aléatoire et loi de probabilité
@@ -100,10 +100,17 @@ L'écart-type vaut $\sigma(X) = \sqrt{\dfrac{35}{12}} \approx 1{,}71$.
 :::remarque Propriétés utiles
 - $\mathbb{E}(aX+b) = a\,\mathbb{E}(X)+b$ et $\operatorname{Var}(aX+b) = a^2\operatorname{Var}(X)$ : une translation ne modifie pas la variance, un facteur $a$ la multiplie par $a^2$.
 - L'espérance d'une variable qui ne prend qu'une seule valeur $c$ est $c$ : $\mathbb{E}(c) = c$.
+- On peut aussi calculer la variance par la définition : $\operatorname{Var}(X) = \sum_i p_i\,\big(x_i - \mathbb{E}(X)\big)^2$.
+:::
+
+:::remarque Jeu et espérance du gain
+Si $X$ est le gain (algébrique) d'un joueur, $\mathbb{E}(X)$ est le gain moyen par partie sur un grand nombre de parties. Le jeu est **équitable** si $\mathbb{E}(X) = 0$, **favorable** au joueur si $\mathbb{E}(X) > 0$, **défavorable** si $\mathbb{E}(X) < 0$.
+
+Exemple : on gagne $10$ F avec la probabilité $0{,}2$ et l'on perd $2$ F sinon ; $\mathbb{E}(X) = 10 \times 0{,}2 - 2 \times 0{,}8 = 0{,}4$ F : le jeu est favorable au joueur.
 :::
 
 :::piege Confondre variance et écart-type
-$\operatorname{Var}(X)$ n'a **jamais** le même unité que $X$. Si l'espérance d'un test est $10$ avec un écart-type de $2$, écrire « les notes valent $10 \pm 4$ » est faux : c'est $10 \pm 2$, la variance valant $4$.
+$\operatorname{Var}(X)$ s'exprime dans l'unité de $X$ **au carré**. Si l'espérance d'une note est $10$ avec un écart-type de $2$, la variance vaut $4$ : c'est l'écart-type ($2$), et non la variance, qui mesure l'écart typique à la moyenne.
 :::
 
 ## Fonction de répartition
@@ -120,7 +127,7 @@ Pour une variable discrète de loi $(p_i)$ aux valeurs $x_i$ croissantes, $F(x)$
 
 :::formule Propriétés de $F$
 - $F$ est **croissante** : $x \leq y \Longrightarrow F(x) \leq F(y)$ ;
-- $F$ est **càdlàg** (continue à droite) et prend sa valeur au bord droit : $F(x_i) = P(X \leq x_i)$ ;
+- pour une variable discrète, $F$ est **en escalier** : elle est constante entre deux valeurs consécutives de $X$ et fait un saut de hauteur $P(X = x_i)$ en chaque valeur $x_i$, où elle prend la valeur du palier de droite : $F(x_i) = P(X \leq x_i)$ ;
 - $\lim_{x \to -\infty} F(x) = 0$ et $\lim_{x \to +\infty} F(x) = 1$ ;
 - $P(a < X \leq b) = F(b) - F(a)$.
 :::
@@ -138,15 +145,19 @@ La courbe de $F$ est un « escalier » dont les marches montent aux valeurs pris
 :::
 
 :::erreur Attention aux inégalités strictes
-$F(x) = P(X \leq x)$ contient l'inégalité **non stricte**. Donc $P(X < x) = F(x) - P(X=x)$ et $P(X \geq x) = 1 - F(x^-)$. Lire directement $P(X \leq 2)$ comme $F(2)$, pas comme $F(2^-)$.
+$F(x) = P(X \leq x)$ contient l'inégalité **non stricte**. Donc $P(X < x) = F(x) - P(X=x)$, $P(X > x) = 1 - F(x)$ et $P(X \geq x) = 1 - P(X < x)$. Par exemple, $P(X \leq 2) = F(2)$, tandis que $P(X < 2) = F(2) - P(X = 2)$.
 :::
 
 ## Épreuve de Bernoulli et loi binomiale
 
 :::definition Épreuve de Bernoulli
-Une **épreuve de Bernoulli** est une expérience qui n'a que **deux issues** : « succès » (de probabilité $p$, avec $0 < p < 1$) et « échec » (de probabilité $1-p$), et dont les répétitions sont **indépendantes**.
+Une **épreuve de Bernoulli** est une expérience qui n'a que **deux issues** : « succès » (de probabilité $p$, avec $0 < p < 1$) et « échec » (de probabilité $1-p$).
 
-Exemples : une pièce (pile = succès), un tirage au sort avec ou sans remise d'un objet conforme/non conforme, la naissance d'un garçon ou d'une fille.
+Exemples : le lancer d'une pièce (pile = succès), le tirage d'un objet conforme ou non conforme, la naissance d'un garçon ou d'une fille.
+
+La variable $X$ qui vaut $1$ en cas de succès et $0$ en cas d'échec suit la **loi de Bernoulli** de paramètre $p$ : $\mathbb{E}(X) = p$ et $\operatorname{Var}(X) = p(1-p)$.
+
+Un **schéma de Bernoulli** est la répétition de $n$ épreuves de Bernoulli **identiques et indépendantes**.
 :::
 
 :::definition Loi binomiale
@@ -179,7 +190,7 @@ $$
 3. La probabilité $p$ du succès est **la même** à chaque répétition et les essais sont **indépendants**.
 4. $X$ compte le **nombre** de succès : alors $X \sim \mathcal{B}(n\,;\,p)$.
 
-Si l'une de ces conditions manque (remise qui change $p$, effectif fini non remplacé), la binomiale ne s'applique pas directement.
+Si l'une de ces conditions manque (par exemple des tirages sans remise dans une petite urne, qui modifient $p$ d'un tirage à l'autre), la binomiale ne s'applique pas.
 :::
 
 :::exemple Calcul de probabilités
@@ -192,6 +203,14 @@ $$
 De plus $\mathbb{E}(X) = 5 \times \dfrac{1}{4} = 1{,}25$ bonne réponse attendue en moyenne, et $\operatorname{Var}(X) = 5 \times \dfrac{1}{4} \times \dfrac{3}{4} = \dfrac{15}{16} \approx 0{,}94$.
 :::
 
+:::methode Probabilités cumulées
+« Au plus $k$ succès » : $P(X \leq k) = P(X = 0) + P(X = 1) + \dots + P(X = k)$.
+
+« Au moins $k$ succès » : $P(X \geq k) = 1 - P(X \leq k - 1)$, souvent plus rapide quand $k$ est petit.
+
+Exemple, pour $X \sim \mathcal{B}(3\,;\,0{,}5)$ : $P(X \geq 2) = 1 - P(X \leq 1) = 1 - \left(\dfrac{1}{8} + \dfrac{3}{8}\right) = \dfrac{1}{2}$.
+:::
+
 :::remarque Tirage avec remise ou effectif très grand
 Un tirage **avec remise** (ou un sondage dans une population très nombreuse) produit des épreuves indépendantes de même probabilité : la binomiale s'applique. Sans remise dans un effectif **limité**, les tirages ne sont pas indépendants : on utilise alors l'hypothèse d'indépendance seulement si l'effectif est grand devant $n$.
 :::
@@ -199,9 +218,9 @@ Un tirage **avec remise** (ou un sondage dans une population très nombreuse) pr
 ## Modèles type BAC
 
 :::methode Les trois schémas à connaître
-- **Objets conformes/non conformes** : $X \sim \mathcal{B}(n\,;\,p)$ où $p$ est la proportion d'objets défectueux.
+- **Objets conformes/non conformes** : si $X$ compte les objets défectueux parmi $n$ objets prélevés (avec remise ou dans un très grand stock), $X \sim \mathcal{B}(n\,;\,p)$ où $p$ est la proportion d'objets défectueux.
 - **Questions indépendantes** (réponses au hasard, succès d'une expérience physique avec probabilité constante) : $X \sim \mathcal{B}(n\,;\,p)$.
-- **Répétition jusqu'au succès** : on utilise $P(\text{1er succès en } k) = (1-p)^{k-1} p$ (loi géométrique, souvent en question courte).
+- **Répétition jusqu'au premier succès** : la probabilité que le premier succès ait lieu à l'essai $k$ est $(1-p)^{k-1} p$ ($k - 1$ échecs puis un succès) ; ce n'est pas une loi binomiale.
 :::
 
 :::exemple Probabilité au moins un succès
@@ -220,6 +239,7 @@ Toujours penser au complémentaire pour les formules « au moins ».
 - $\mathbb{E}(X) = \sum x_i p_i$ ; $\operatorname{Var}(X) = \mathbb{E}(X^2) - \mathbb{E}(X)^2$ ; $\sigma(X) = \sqrt{\operatorname{Var}(X)}$.
 - $\mathbb{E}(aX+b) = a\mathbb{E}(X)+b$ et $\operatorname{Var}(aX+b) = a^2\operatorname{Var}(X)$.
 - $F(x) = P(X \leq x)$ : croissante, de limites $0$ et $1$, et $P(a < X \leq b) = F(b)-F(a)$.
-- Une épreuve de Bernoulli : deux issues, probabilité $p$ constante, répétitions indépendantes.
+- Une épreuve de Bernoulli : deux issues ; un schéma de Bernoulli : $n$ répétitions identiques et indépendantes.
+- Jeu équitable : espérance du gain nulle.
 - $X \sim \mathcal{B}(n\,;\,p)$ : $P(X=k) = \binom{n}{k}p^k(1-p)^{n-k}$, $\mathbb{E}(X) = np$, $\operatorname{Var}(X) = np(1-p)$.
 - « Au moins un » : toujours calculer le complémentaire $1 - P(X = 0)$.

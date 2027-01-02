@@ -37,7 +37,9 @@ $$
 \hat{y} = a + b\,x, \qquad b = \frac{S_{xy}}{S_{xx}}, \qquad a = \bar{y} - b\,\bar{x}
 $$
 
-Elle minimise la somme des carrés des écarts verticaux $\sum (y_i - \hat{y}_i)^2$.
+Elle minimise la somme des carrés des écarts verticaux $\sum (y_i - \hat{y}_i)^2$ et passe par le point moyen $G(\bar{x}\,;\,\bar{y})$.
+
+Avec la covariance $\operatorname{cov}(x,y) = \dfrac{1}{n}\sum x_iy_i - \bar{x}\bar{y}$ : $b = \dfrac{\operatorname{cov}(x,y)}{V(x)}$. Droite de $X$ en $Y$ : $b' = \dfrac{\operatorname{cov}(x,y)}{V(y)}$, $a' = \bar{x} - b'\bar{y}$.
 :::
 
 :::formule Coefficient de corrélation linéaire
@@ -47,7 +49,7 @@ $$
 
 - $r_{xy} > 0$ : corrélation positive (droite croissante) ; $r_{xy} < 0$ : négative ;
 - $|r_{xy}|$ proche de $1$ : nuage bien aligné ; $|r_{xy}|$ proche de $0$ : pas de tendance linéaire ;
-- signe de $r_{xy}$ = signe de $b$.
+- signe de $r_{xy}$ = signe de $b$ ; $r_{xy} = \dfrac{\operatorname{cov}(x,y)}{\sigma_x\sigma_y}$ et $r_{xy}^2 = b\,b'$.
 :::
 
 ## Méthode express
@@ -63,8 +65,8 @@ $$
 :::erreur Les erreurs qui coûtent des points
 - Calculer $S_{xx}$ comme $\sum x_i^2$ sans soustraire $\bar{x}$ : la formule exige les **carrés des écarts**.
 - Interpréter $r_{xy} = 0{,}85$ comme « 85 % de causalité » : $r_{xy}$ mesure une association, **jamais une cause**.
-- Écrire la droite sans préciser que $X$ explique $Y$ (inverser les rôles change la droite !).
-- Oublier l'unité ou la phrase d'interprétation dans le contexte : le correcteur le note.
+- Confondre la droite de $Y$ en $X$ et celle de $X$ en $Y$ : ce sont deux droites différentes.
+- Oublier l'unité ou la phrase d'interprétation dans le contexte.
 - Extrapoler loin des données observées : interdit sans prudence.
 :::
 

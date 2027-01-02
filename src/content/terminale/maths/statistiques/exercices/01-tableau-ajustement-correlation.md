@@ -21,7 +21,7 @@ Le tableau ci-dessous croise le lieu de résidence ($X$) et le mode de transport
 | Marge $Y$ | ? | ? | Total : ? |
 
 1. Compléter les marges et le total général.
-2. Quel est le nombre d'habitants du centre **et** utilisant le bus ? Quelle marge compte-t-il deux fois ?
+2. Quel est le nombre d'habitants du centre **et** utilisant le bus ? Dans quelles marges cet effectif est-il compté ?
 
 **Partie B — Ajustement linéaire**
 

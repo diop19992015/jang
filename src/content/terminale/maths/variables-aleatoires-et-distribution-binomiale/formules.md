@@ -25,7 +25,7 @@ $$
 :::
 
 :::remarque Lecture de $\sigma$
-$\mathbb{E}(X) \pm \sigma(X)$ donne l'intervalle « naturel » des valeurs de $X$ : un écart-type mesure la dispersion dans l'unité de $X$, la variance dans l'unité carrée.
+L'écart-type mesure l'écart typique des valeurs de $X$ à la moyenne $\mathbb{E}(X)$, dans l'unité de $X$ ; la variance s'exprime dans l'unité au carré.
 :::
 
 ## Fonction de répartition
@@ -65,6 +65,12 @@ $$
 Si $X \sim \mathcal{B}(1\,;\,p)$ alors $\mathbb{E}(X) = p$ et $\operatorname{Var}(X) = p(1-p)$.
 :::
 
+:::formule Probabilités cumulées
+$$
+P(X \leq k) = \sum_{j=0}^{k} P(X = j), \qquad P(X \geq k) = 1 - P(X \leq k-1)
+$$
+:::
+
 :::formule Cas « au moins un succès »
 $$
 P(X \geq 1) = 1 - P(X = 0) = 1 - (1-p)^n
@@ -72,7 +78,7 @@ $$
 :::
 
 :::remarque Conditions d'application
-La binomiale exige : $n$ répétitions, exactement deux issues, probabilité $p$ **constante**, répétitions **indépendantes** (tirage avec remise ou population très nombreuse). Sinon, modeliser autrement.
+La binomiale exige : $n$ répétitions, exactement deux issues, probabilité $p$ **constante**, répétitions **indépendantes** (tirage avec remise ou population très nombreuse). Sinon, il faut modéliser autrement.
 :::
 
 ## À mémoriser absolument

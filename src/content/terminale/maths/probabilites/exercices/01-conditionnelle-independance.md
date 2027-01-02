@@ -76,7 +76,7 @@ Donc, **sachant** que l'élève aime le sport, il y a une probabilité $\dfrac{2
 D'abord, la probabilité qu'un élève tiré au hasard soit garçon **et** n'aime pas le sport :
 
 $$
-\mathbb{P}(\overline{G} \cap \overline{L}) = \mathbb{P}(G) \times \mathbb{P}(\overline{L} \mid G) = 0{,}4 \times (1 - 0{,}6) = 0{,}4 \times 0{,}4 = 0{,}16.
+\mathbb{P}(G \cap \overline{L}) = \mathbb{P}(G) \times \mathbb{P}(\overline{L} \mid G) = 0{,}4 \times (1 - 0{,}6) = 0{,}4 \times 0{,}4 = 0{,}16.
 $$
 
 On note $C = G \cap \overline{L}$ (« garçon qui n'aime pas le sport ») : $\mathbb{P}(C) = 0{,}16$.

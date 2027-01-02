@@ -15,7 +15,7 @@ source: https://samacours.com/programmes/terminale/mathematiques
 ---
 
 :::remarque À quoi ça sert au BAC ?
-Ce chapitre fait partie des **sources de points les plus fiables** du BAC : la loi d'une variable aléatoire, son espérance, sa variance et les calculs de probabilités avec la loi binomiale reviennent presque chaque année. Le modèle se répète (tirage, essai répété, « au moins un ») : une fois la méthode acquise, les questions se résolvent en quelques lignes.
+La loi d'une variable aléatoire, son espérance, sa variance et les calculs avec la loi binomiale reviennent souvent au BAC. Les situations se ressemblent (tirages, essais répétés, « au moins un ») : une fois la méthode acquise, les questions se résolvent en quelques lignes.
 :::
 
 ## Variable aléatoire et loi
@@ -84,7 +84,7 @@ En particulier $\operatorname{Var}(X) \geq 0$ et $\operatorname{Var}(X) = 0 \iff
 :::
 
 :::exemple Calcul complet
-Soit $X$ la variable définie par $P(X = 1) = 0{,}3$ et $P(X = 2) = 0{,}7$ (tirage d'une balle dans une urne de $3$ rouges et $7$ bleues).
+On tire une boule dans une urne contenant $3$ boules rouges et $7$ bleues ; $X$ vaut $1$ si la boule est rouge et $2$ si elle est bleue. Ainsi $P(X = 1) = 0{,}3$ et $P(X = 2) = 0{,}7$.
 
 - $\mathbb{E}(X) = 1 \times 0{,}3 + 2 \times 0{,}7 = 1{,}7$ ;
 - $\mathbb{E}(X^2) = 1^2 \times 0{,}3 + 2^2 \times 0{,}7 = 0{,}3 + 2{,}8 = 3{,}1$ ;
@@ -93,8 +93,10 @@ Soit $X$ la variable définie par $P(X = 1) = 0{,}3$ et $P(X = 2) = 0{,}7$ (tira
 L'écart-type est petit devant $1{,}7$ : les valeurs de $X$ sont peu dispersées autour de la moyenne.
 :::
 
-:::remarque Utilité de l'espérance en gestion
-Dans un jeu où l'on gagne $100$ F avec probabilité $0{,}2$ et perd $10$ F sinon, $\mathbb{E}(X) = 100 \times 0{,}2 - 10 \times 0{,}8 = +12$ F : en jouant très souvent, le gain moyen par partie est de $12$ F. C'est le principe des décisions par **espérance**.
+:::remarque Espérance d'un gain, jeu équitable
+Dans un jeu où l'on gagne $100$ F avec probabilité $0{,}2$ et perd $10$ F sinon, le gain $X$ a pour espérance $\mathbb{E}(X) = 100 \times 0{,}2 - 10 \times 0{,}8 = +12$ F : en jouant très souvent, le gain moyen par partie est de $12$ F.
+
+Un jeu est **équitable** si l'espérance du gain est nulle, **favorable** au joueur si elle est positive, **défavorable** si elle est négative. Ici, le jeu est favorable au joueur.
 :::
 
 ## Fonction de répartition
@@ -107,7 +109,7 @@ $$
 - $F$ est **croissante** sur $\mathbb{R}$ ;
 - $\lim_{x\to-\infty} F(x) = 0$ et $\lim_{x\to+\infty} F(x) = 1$ ;
 - $P(a < X \leq b) = F(b) - F(a)$ ;
-- $F$ prend la valeur au bord droit : $F(x_i) = P(X \leq x_i)$ (fonction **càdlàg**).
+- pour une variable discrète, $F$ est **en escalier** : constante entre deux valeurs consécutives, elle fait en chaque valeur $x_i$ un saut de hauteur $P(X = x_i)$ et y prend la valeur du palier de droite, $F(x_i) = P(X \leq x_i)$.
 :::
 
 :::exemple Construire $F$ à partir d'une loi
@@ -122,13 +124,15 @@ La courbe de $F$ est un escalier croissant de marches $0{,}25$, $0{,}5$, $0{,}25
 :::
 
 :::erreur Attention aux inégalités
-$F(x)$ contient l'inégalité **non stricte** : $P(X < x) = F(x) - P(X = x)$ et $P(X \geq x) = 1 - P(X \leq x^-)$ (saut en $x$). Avant d'écrire, redessiner l'escalier de $F$ : c'est la garantie de ne pas se tromper de bord.
+$F(x)$ contient l'inégalité **non stricte** : $P(X < x) = F(x) - P(X = x)$, $P(X > x) = 1 - F(x)$ et $P(X \geq x) = 1 - P(X < x)$. Avant d'écrire, redessiner l'escalier de $F$ évite de se tromper de palier.
 :::
 
 ## Loi binomiale
 
 :::definition Épreuve de Bernoulli
-Une **épreuve de Bernoulli** n'a que deux issues — « succès » de probabilité $p$ ($0 < p < 1$) et « échec » de probabilité $1-p$ — et ses répétitions sont **indépendantes**.
+Une **épreuve de Bernoulli** n'a que deux issues : « succès » de probabilité $p$ ($0 < p < 1$) et « échec » de probabilité $1-p$. La variable qui vaut $1$ en cas de succès et $0$ sinon suit la **loi de Bernoulli** : son espérance est $p$ et sa variance $p(1-p)$.
+
+Un **schéma de Bernoulli** est la répétition de $n$ épreuves de Bernoulli **identiques et indépendantes**.
 :::
 
 :::formule Loi binomiale
@@ -166,7 +170,7 @@ $\mathbb{E}(X) = 5 \times 0{,}3 = 1{,}5$ bonnes réponses attendues, $\operatorn
 
 :::methode Les deux grands modèles
 - **Tirage avec remise** (ou population très nombreuse) : indépendance assurée → $\mathcal{B}(n\,;\,p)$.
-- **Tirage sans remise** dans un effectif **limité** : pas d'indépendance → utiliser $\mathcal{B}(n\,;\,p)$ seulement si $n$ est petit devant l'effectif (approximation), sinon compter avec les tables ou l'arbre.
+- **Tirage sans remise** dans un effectif **limité** : pas d'indépendance → $\mathcal{B}(n\,;\,p)$ n'est qu'une approximation, acceptable si $n$ est petit devant l'effectif ; sinon, on calcule avec un arbre ou un dénombrement.
 :::
 
 :::formule « Au moins un » — le complémentaire
@@ -182,7 +186,12 @@ $$
 :::
 
 :::piege « Au moins » ne se décompose jamais terme à terme
-Calculer $P(X \geq 1) = P(X = 1)$ est **faux** : il faudrait sommer $P(X = 1) + P(X = 2) + \dots + P(X = n)$. Le complémentaire $1 - P(X = 0)$ évite cette somme fastidieuse — c'est le raccourci attendu au BAC.
+Calculer $P(X \geq 1) = P(X = 1)$ est **faux** : il faudrait sommer $P(X = 1) + P(X = 2) + \dots + P(X = n)$. Le complémentaire $1 - P(X = 0)$ évite cette somme.
+:::
+
+:::methode Probabilités cumulées
+- « Au plus $k$ » : $P(X \leq k) = P(X = 0) + \dots + P(X = k)$.
+- « Au moins $k$ » : $P(X \geq k) = 1 - P(X \leq k - 1)$, ou la somme directe $P(X = k) + \dots + P(X = n)$ si elle a moins de termes.
 :::
 
 ## Ce qu'il faut retenir
@@ -192,5 +201,6 @@ Calculer $P(X \geq 1) = P(X = 1)$ est **faux** : il faudrait sommer $P(X = 1) + 
 - $\mathbb{E}(aX+b) = a\mathbb{E}(X)+b$ ; $\operatorname{Var}(aX+b) = a^2\operatorname{Var}(X)$.
 - $F(x) = P(X \leq x)$ : escalier croissant de $0$ à $1$, lecture au bord droit.
 - $\mathcal{B}(n\,;\,p)$ : deux issues, $p$ constant, indépendance ; $P(X=k) = \binom{n}{k}p^k(1-p)^{n-k}$.
+- Jeu équitable : espérance du gain nulle.
 - $\mathbb{E}(X) = np$ et $\operatorname{Var}(X) = np(1-p)$ pour la binomiale.
 - « Au moins un » → $1 - (1-p)^n$ ; vérifier toujours que les probabilités calculées somment à $1$.

@@ -10,12 +10,12 @@ indices:
 
 ## Énoncé
 
-Un fabriquant de clés produit deux modèles : le modèle $A$ (60 % de la production) et le modèle $B$ (40 % de la production). Un contrôle qualité montre que :
+Un fabricant de clés produit deux modèles : le modèle $A$ (60 % de la production) et le modèle $B$ (40 % de la production). Un contrôle qualité montre que :
 
 - $3\,\%$ des clés du modèle $A$ sont défectueuses ;
 - $1\,\%$ des clés du modèle $B$ sont défectueuses.
 
-On tire au hasard une clé fabriquée par cet usine. On note les événements :
+On tire au hasard une clé produite par ce fabricant. On note les événements :
 
 $$
 A : \text{« la clé est de modèle } A \text{ »}, \quad
@@ -122,8 +122,8 @@ $$
 
 Sans remise, la probabilité est **légèrement inférieure** (environ $4{,}5\,\%$ de moins) : après avoir retiré une clé défectueuse, il en reste proportionnellement moins ($21/999 < 22/1000$). Les tirages sans remise sont **dépendants** : le second tirage est affecté par le premier.
 
-:::methode Ce que le correcteur attend
-- Les données traduites **avant** tout calcul (souvent une question notée à part).
+:::methode Points de rédaction
+- Les données traduites **avant** tout calcul.
 - La partition explicitée avec les deux propriétés : exclusivité **et** exhaustivité.
 - La loi totale écrite sous sa forme $\sum \mathbb{P}(B_i)\,\mathbb{P}(A \mid B_i)$ avant le calcul.
 - La phrase « avec remise $\Rightarrow$ indépendants » dans la question 5.
@@ -131,5 +131,5 @@ Sans remise, la probabilité est **légèrement inférieure** (environ $4{,}5\,\
 :::
 
 :::remarque Barème indicatif (10 points)
-Partie A : 2,5 points ($1 + 1{,}5$). Partie B : 3,5 points ($1 + 1{,}5 + 1$). Partie C : 4 points ($1{,}5 + 1 + 1{,}5$). Oublier de nommer les événements fait perdre le point de la question 1.
+Partie A : 2,5 points ($1 + 1{,}5$). Partie B : 3,5 points ($1 + 1{,}5 + 1$). Partie C : 4 points ($1{,}5 + 2{,}5$).
 :::

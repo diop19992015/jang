@@ -177,4 +177,48 @@ Quel est le lien entre la covariance $\operatorname{cov}(x, y)$ et $S_{xy}$ pour
 - [ ] $\operatorname{cov}(x, y) = S_{xy}^2$
 - [ ] $\operatorname{cov}(x, y) = \sqrt{S_{xy}}$
 
-> Le signe de la covariance est celui de $r$.
+> $\operatorname{cov}(x, y) = \dfrac{1}{n}\sum (x_i - \bar{x})(y_i - \bar{y}) = \dfrac{S_{xy}}{n}$ ; son signe est celui de $r$.
+
+## Question
+
+Pour les couples $(1\,;\,2)$, $(2\,;\,3)$, $(3\,;\,5)$, $(4\,;\,6)$, on a $\sum x_i y_i = 47$, $\bar{x} = 2{,}5$ et $\bar{y} = 4$. Que vaut $\operatorname{cov}(x, y)$ ?
+
+- [ ] $11{,}75$
+- [x] $1{,}75$
+- [ ] $37$
+- [ ] $10$
+
+> $\operatorname{cov}(x, y) = \dfrac{47}{4} - 2{,}5 \times 4 = 11{,}75 - 10 = 1{,}75$, soit bien $\dfrac{S_{xy}}{n} = \dfrac{7}{4}$.
+
+## Question
+
+On sait que $\operatorname{cov}(x, y) = 3$ et $V(x) = 2$. Que vaut le coefficient directeur de la droite de régression de $Y$ en $X$ ?
+
+- [ ] $\dfrac{2}{3}$
+- [x] $1{,}5$
+- [ ] $6$
+- [ ] $5$
+
+> $b = \dfrac{\operatorname{cov}(x, y)}{V(x)} = \dfrac{3}{2}$.
+
+## Question
+
+Les coefficients directeurs des droites de $Y$ en $X$ et de $X$ en $Y$ valent $b = 2$ et $b' = 0{,}45$. Que vaut $r_{xy}^2$ ?
+
+- [ ] $2{,}45$
+- [x] $0{,}9$
+- [ ] $4{,}44$
+- [ ] $0{,}45$
+
+> $r_{xy}^2 = b \times b' = 2 \times 0{,}45 = 0{,}9$.
+
+## Question
+
+On sait que $\operatorname{cov}(x, y) = -4$, $\sigma_x = 2$ et $\sigma_y = 2{,}5$. Que vaut $r_{xy}$ ?
+
+- [ ] $0{,}8$
+- [x] $-0{,}8$
+- [ ] $-1{,}25$
+- [ ] $-20$
+
+> $r_{xy} = \dfrac{\operatorname{cov}(x, y)}{\sigma_x\,\sigma_y} = \dfrac{-4}{5} = -0{,}8$ : corrélation négative.
