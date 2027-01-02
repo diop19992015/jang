@@ -20,7 +20,7 @@ $$
 :::
 
 :::remarque Condition nécessaire, pas suffisante
-$f'(a) = 0$ donne un **point stationnaire** : tangente horizontale, mais pas forcément un extremum. Le test du changement de signe (ou de $f''$) est indispensable.
+$f'(a) = 0$ donne un **point stationnaire** : tangente horizontale, mais pas forcément un extremum. Le test du changement de signe de $f'$ est indispensable.
 :::
 
 ## Construction du tableau de variations
@@ -40,7 +40,7 @@ $f'(a) = 0$ donne un **point stationnaire** : tangente horizontale, mais pas for
 :::
 
 :::remarque Limites utiles
-$\lim_{x \to +\infty} x^n = +\infty$ ($n \geq 1$), $\lim_{x \to -\infty} x^3 = -\infty$, $\lim_{x \to -\infty} x^2 = +\infty$, $\lim_{x \to 0^+} \ln x = -\infty$.
+$\lim_{x \to +\infty} x^n = +\infty$ ($n \geq 1$), $\lim_{x \to -\infty} x^3 = -\infty$, $\lim_{x \to -\infty} x^2 = +\infty$, $\lim_{x \to 0^+} \dfrac{1}{x} = +\infty$.
 :::
 
 ## Nombre de solutions

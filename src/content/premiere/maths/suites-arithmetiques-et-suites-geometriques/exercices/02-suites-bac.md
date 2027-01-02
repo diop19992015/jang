@@ -25,7 +25,7 @@ $$
 **Partie B — Suite géométrique et économie**
 
 5. On considère ensuite la suite $(v_n)$ définie par $v_0 = 200\,000$ et $v_{n+1} = 1{,}08 \, v_n$ (unité : francs CFA). Montrer que $(v_n)$ est géométrique et donner sa raison.
-6. Donner le terme général de $(v_n)$, puis calculer le capital obtenu après $5$ ans (c'est-à-dire $v_5$), arrondi à la unité.
+6. Donner le terme général de $(v_n)$, puis calculer le capital obtenu après $5$ ans (c'est-à-dire $v_5$), arrondi à l’unité.
 7. Combien de temps faut-il pour que le capital dépasse $400\,000$ F ? Justifier.
 
 **Partie C — Preuve par récurrence**

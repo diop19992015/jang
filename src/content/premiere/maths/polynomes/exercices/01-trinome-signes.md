@@ -15,7 +15,7 @@ $$
 f(x) = -2x^2 + 8x - 6.
 $$
 
-1. Calculer le discrimininant de $f$.
+1. Calculer le discriminant de $f$.
 2. Résoudre l’équation $f(x) = 0$ puis factoriser $f(x)$.
 3. Construire le tableau de signes de $f$ sur $\mathbb{R}$.
 4. Résoudre l’inéquation $f(x) \geq 0$.

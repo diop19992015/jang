@@ -3,7 +3,7 @@ titre: Sujet type BAC — Division euclidienne et signe d’un polynôme
 difficulte: 3
 type: bac
 indices:
-  - Détermine $\alpha$ par le passage au limite ou en testant les diviseurs possibles de $P(0)$, puis fais la division.
+  - Cherche une racine entière parmi les diviseurs de $P(0) = 6$ : $\pm 1$, $\pm 2$, $\pm 3$, $\pm 6$.
   - Utilise le critère du reste : $P(\alpha) = 0$ pour que $(x-\alpha)$ soit un facteur.
   - Pour la partie signe, factorise complètement avant de construire le tableau.
 ---
@@ -106,20 +106,20 @@ Les zéros du numérateur sont $-2$, $1$, $3$ et la singularité est $x = 4$. To
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | $P(x)$ | | $-$ | $0$ | $+$ | $0$ | $-$ | $0$ | $+$ | | $+$ | |
 | $x - 4$ | | $-$ | | $-$ | | $-$ | | $-$ | $0$ | $+$ | |
-| $g(x)$ | | $+$ | $0$ | $-$ | $0$ | $+$ | $0$ | $-$ | ind. | $+$ | |
+| $g(x)$ | | $+$ | $0$ | $-$ | $0$ | $+$ | $0$ | $-$ | $\Vert$ | $+$ | |
 
 Le signe de $g$ est le quotient des signes :
 
 $$
 \boxed{
 \begin{aligned}
-g(x) > 0 &\iff x \in \,]-\infty\,;\,-2\,] \cup \,]1\,;\,3\,] \cup \,]4\,;\,+\infty[ \\
-g(x) < 0 &\iff x \in \,]-2\,;\,1\,] \cup \,]3\,;\,4\,[
+g(x) > 0 &\iff x \in \,]-\infty\,;\,-2\,[ \cup \,]1\,;\,3\,[ \cup \,]4\,;\,+\infty[ \\
+g(x) < 0 &\iff x \in \,]-2\,;\,1\,[ \cup \,]3\,;\,4\,[
 \end{aligned}
 }
 $$
 
-à $x = -2$, $1$, $3$ près où $g(x) = 0$ ; $g$ n’est pas définie en $x = 4$.
+De plus, $g(x) = 0$ pour $x \in \{-2\,;\,1\,;\,3\}$, et $g$ n’est pas définie en $x = 4$.
 
 *(2 points — 1 point pour le tableau avec la singularité, 1 point pour la conclusion correcte)*
 
@@ -128,5 +128,5 @@ $$
 - Écrire le **critère du reste** ($P(\alpha) = 0$) quand on conclut qu’un facteur divise le polynôme.
 - Ne jamais s’arrêter à $x^2 - x - 6$ : la **factorisation complète** est indispensable pour le signe.
 - Tableau de signes avec **tous les facteurs**, bornes croissantes, et la ligne finale « signe de $P$ ».
-- Intervalles conclus avec la **bonne parenthèse** (inclus $\cup$ ou exclu $]$) selon le signe demandé.
+- Intervalles conclus avec les **bons crochets** : borne incluse pour $\leq$ ou $\geq$, exclue pour $<$ ou $>$ et toujours exclue là où l’expression n’est pas définie.
 :::

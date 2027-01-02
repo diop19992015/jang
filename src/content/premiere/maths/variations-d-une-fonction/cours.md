@@ -21,6 +21,8 @@ Soit $f$ dérivable sur un intervalle $I$.
 - Si $f'(x) \geq 0$ pour tout $x \in I$, alors $f$ est **croissante** sur $I$.
 - Si $f'(x) \leq 0$ pour tout $x \in I$, alors $f$ est **décroissante** sur $I$.
 - Si $f'(x) = 0$ pour tout $x \in I$, alors $f$ est **constante** sur $I$.
+
+Si $f'(x) > 0$ sur $I$ (sauf éventuellement en des points isolés où $f'$ s’annule), $f$ est **strictement croissante** sur $I$ ; de même avec $f'(x) < 0$ pour la stricte décroissance. Par exemple, $x \mapsto x^3$ est strictement croissante sur $\mathbb{R}$ bien que sa dérivée s’annule en $0$.
 :::
 
 :::formule Condition nécessaire d’extremum local
@@ -43,7 +45,7 @@ $f'(a) = 0$ ne suffit pas pour conclure à un extremum : $f(x) = x^3$ vérifie $
 ## Méthode d’étude des variations
 
 :::methode Étude complète en 5 étapes
-1. **Domaine et dérivabilité** : donner $D_f$ (racines, logarithmes, dénominateurs) et préciser où $f$ est dérivable.
+1. **Domaine et dérivabilité** : donner $D_f$ (dénominateurs, racines carrées) et préciser où $f$ est dérivable.
 2. **Calcul de $f'(x)$** : dériver puis **factoriser** au maximum.
 3. **Signe de $f'(x)$** : construire le tableau de signes (bornes croissantes).
 4. **Tableau de variations** : réunir le signe de $f'$, les valeurs de $f$ aux points remarquables et les **limites** aux bornes du domaine.
@@ -72,7 +74,7 @@ $g$ admet un maximum local $17$ en $-2$ et un minimum local $-15$ en $2$.
 Pour étudier le signe de $f'(x)$ :
 - un facteur $x - \alpha$ (ou $ax + b$ avec $a > 0$) change de signe en $\alpha$ ;
 - un facteur $x - \alpha$ apparaissant au **carré** ne change pas de signe ;
-- un facteur toujours positif ($x^2 + 1$, $2^x$) peut être négligeable ;
+- un facteur toujours strictement positif (comme $x^2 + 1$) n’influe pas sur le signe ;
 - le signe global dépend aussi du signe du **coefficient multiplicateur**.
 :::
 
@@ -116,7 +118,7 @@ Pour conclure proprement, on croise le tableau de variations avec l’horizontal
 :::
 
 :::exemple Maximum d’une aire (périmètre donné)
-Un rectangle de périmètre $20$ m : si $x$ est une longueur, l’autre vaut $10 - x$, et l’aire est $A(x) = x(10 - x) = 10x - x^2$ sur $[0\,;\,10]$. $A'(x) = 10 - 2x$ s’annule en $x = 5$ avec un changement de signe $+ \to -$ : aire maximale $25$ m² pour le carré de côté $5$ m.
+Un rectangle de périmètre $20$ m : si $x$ est une longueur, l’autre vaut $10 - x$, et l’aire est $A(x) = x(10 - x) = 10x - x^2$ sur $]0\,;\,10[$. $A'(x) = 10 - 2x$ s’annule en $x = 5$ avec un changement de signe $+ \to -$ : aire maximale $25$ m² pour le carré de côté $5$ m.
 
 La méthode générale reste : expression → intervalle de validité → dérivée → signe → conclusion avec unités. Le maximum d’un produit de grandeurs à somme fixe se traite aussi par l’**inégalité des moyennes** : si $u + v$ est fixe, $uv$ est maximal pour $u = v$.
 :::
@@ -132,18 +134,19 @@ Pour montrer que $g(x) \geq 0$ sur un intervalle $I$ :
 1. étudier les variations de $g$ sur $I$ ;
 2. déterminer son **minimum** sur $I$ ;
 3. vérifier que ce minimum est $\geq 0$.
-
-Exemple : montrer que pour $x \geq 0$, $e^x \geq 1 + x$ (carré complet ou dérivée selon le chapitre).
 :::
 
 :::exemple Preuve type
-Soit $\varphi(x) = x - \ln(1 + x)$ sur $]-1\,;\,+\infty[$. $\varphi'(x) = 1 - \dfrac{1}{1 + x} = \dfrac{x}{1 + x}$.
+Montrer que, pour tout $x > 0$, $x + \dfrac{1}{x} \geq 2$.
 
-- $\varphi' < 0$ sur $]-1\,;\,0[$, $\varphi'(0) = 0$, $\varphi' > 0$ sur $]0\,;\,+\infty[$.
+Soit $\varphi(x) = x + \dfrac{1}{x} - 2$ sur $]0\,;\,+\infty[$. $\varphi'(x) = 1 - \dfrac{1}{x^2} = \dfrac{(x - 1)(x + 1)}{x^2}$.
 
-$\varphi$ admet donc un minimum en $0$, égal à $\varphi(0) = 0$. Donc $\varphi(x) \geq 0$, c’est-à-dire
+- Sur $]0\,;\,+\infty[$, $x + 1 > 0$ et $x^2 > 0$ : $\varphi'(x)$ a le signe de $x - 1$.
+- $\varphi' < 0$ sur $]0\,;\,1[$, $\varphi'(1) = 0$, $\varphi' > 0$ sur $]1\,;\,+\infty[$.
+
+$\varphi$ admet donc un minimum en $1$, égal à $\varphi(1) = 1 + 1 - 2 = 0$. Donc $\varphi(x) \geq 0$, c’est-à-dire
 $$
-\forall x > -1, \quad \ln(1 + x) \leq x.
+\forall x > 0, \quad x + \frac{1}{x} \geq 2.
 $$
 :::
 

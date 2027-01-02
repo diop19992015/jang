@@ -12,7 +12,7 @@ objectifs:
 
 ## L’essentiel du chapitre
 
-:::formule Dépendre du signe de la dérivée
+:::formule Signe de la dérivée et variations
 Sur un intervalle $I$ où $f$ est dérivable :
 - $f'(x) \geq 0$ sur $I$ $\Rightarrow$ $f$ croissante ;
 - $f'(x) \leq 0$ sur $I$ $\Rightarrow$ $f$ décroissante ;
@@ -72,5 +72,5 @@ $$
 - **Point stationnaire** : point où $f'(a) = 0$ (tangente horizontale).
 - **Maximum local / global** : plus grande valeur au voisinage / sur tout le domaine.
 - **Tableau de variations** : synthèse du signe de $f'$, des valeurs et des limites.
-- **Optimisation** : recherche du maximum ou d’un minimum sous contraintes.
+- **Optimisation** : recherche d’un maximum ou d’un minimum sous contraintes.
 - **Monotonie** : fonction croissante ou décroissante (strictement ou pas).

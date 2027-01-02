@@ -12,12 +12,12 @@ indices:
 
 Une entreprise élève deux types de poulets, $A$ et $B$. Pour chaque catégorie, elle utilise deux aliments $N_1$ et $N_2$ selon le tableau suivant :
 
-| | Aliment $N_1$ (kg/semaine) | Aliment $N_2$ (kg/semaine) | Profit (milliers de FCFA) |
+| | Aliment $N_1$ (sacs/semaine) | Aliment $N_2$ (sacs/semaine) | Profit (milliers de FCFA) |
 | --- | --- | --- | --- |
-| 100 poulets de type $A$ | 4 | 2 | 6 |
-| 100 poulets de type $B$ | 2 | 6 | 8 |
+| 100 poulets de type $A$ | 4 | 2 | 60 |
+| 100 poulets de type $B$ | 2 | 6 | 80 |
 
-L’entreprise dispose de **40 kg** d’aliment $N_1$ et de **60 kg** d’aliment $N_2$ par semaine. On note $x$ le nombre de centaines de poulets de type $A$ et $y$ celui du type $B$.
+L’entreprise dispose de **40 sacs** d’aliment $N_1$ et de **60 sacs** d’aliment $N_2$ par semaine. On note $x$ le nombre de centaines de poulets de type $A$ et $y$ celui du type $B$.
 
 **Partie A — Mise en équation**
 
@@ -32,7 +32,7 @@ L’entreprise dispose de **40 kg** d’aliment $N_1$ et de **60 kg** d’alimen
 
 4. L’entreprise cherche à maximiser le profit
 $$
-S(x\,;\,y) = 6x + 8y.
+S(x\,;\,y) = 60x + 80y \quad \text{(en milliers de FCFA)}.
 $$
 Calculer $S$ en chaque sommet de $D$ et dresser un tableau récapitulatif.
 5. Conclure : combien de poulets de chaque type l’entreprise doit-elle élever pour maximiser le profit, et quel est ce profit maximal ?
@@ -41,12 +41,12 @@ Calculer $S$ en chaque sommet de $D$ et dresser un tableau récapitulatif.
 
 **Partie A**
 
-**1.** Chaque centaine de type $A$ consomme $4$ kg de $N_1$ : $x$ centaines consomment $4x$ kg. Chaque centaine de $B$ consomme $2$ kg de $N_1$. Le stock de $N_1$ vaut $40$ kg :
+**1.** Chaque centaine de type $A$ consomme $4$ sacs de $N_1$ : $x$ centaines consomment $4x$ sacs. Chaque centaine de $B$ consomme $2$ sacs de $N_1$. Le stock de $N_1$ vaut $40$ sacs :
 $$
 4x + 2y \leq 40.
 $$
 
-Pour l’aliment $N_2$ (stock de $60$ kg) :
+Pour l’aliment $N_2$ (stock de $60$ sacs) :
 $$
 2x + 6y \leq 60.
 $$
@@ -103,20 +103,20 @@ Donc $I(6\,;\,8)$. Vérification dans (2) : $2 \times 6 + 6 \times 8 = 12 + 48 =
 
 **Partie C**
 
-**4.** On calcule $S(x\,;\,y) = 6x + 8y$ aux quatre sommets :
+**4.** On calcule $S(x\,;\,y) = 60x + 80y$ aux quatre sommets :
 
-| Sommet | $S(x\,;\,y) = 6x + 8y$ | Valeur |
+| Sommet | $S(x\,;\,y) = 60x + 80y$ | Valeur |
 | --- | --- | --- |
-| $O(0\,;\,0)$ | $6 \times 0 + 8 \times 0$ | $0$ |
-| $A(10\,;\,0)$ | $6 \times 10 + 8 \times 0$ | $60$ |
-| $I(6\,;\,8)$ | $6 \times 6 + 8 \times 8 = 36 + 64$ | $100$ |
-| $B(0\,;\,10)$ | $6 \times 0 + 8 \times 10$ | $80$ |
+| $O(0\,;\,0)$ | $60 \times 0 + 80 \times 0$ | $0$ |
+| $A(10\,;\,0)$ | $60 \times 10 + 80 \times 0$ | $600$ |
+| $I(6\,;\,8)$ | $60 \times 6 + 80 \times 8 = 360 + 640$ | $1\,000$ |
+| $B(0\,;\,10)$ | $60 \times 0 + 80 \times 10$ | $800$ |
 
 *(Barème : 2 points — 1 point pour le tableau complet, 1 point pour la comparaison.)*
 
-**5.** La plus grande valeur de $S$ est $100$, atteinte au sommet $I(6\,;\,8)$.
+**5.** La plus grande valeur de $S$ est $1\,000$, atteinte au sommet $I(6\,;\,8)$.
 
-**Conclusion :** le profit maximal est de **100 milliers de FCFA**, obtenu pour $x = 6$ et $y = 8$, c’est-à-dire en élevant **600 poulets de type A** et **800 poulets de type B** chaque semaine. Le profit maximal est donc $100\,000$ FCFA.
+**Conclusion :** le profit maximal est de **1 000 milliers de FCFA**, soit $1\,000\,000$ FCFA par semaine, obtenu pour $x = 6$ et $y = 8$, c’est-à-dire en élevant **600 poulets de type A** et **800 poulets de type B**.
 
 *(Barème : 2 points — 1 point pour la valeur maximale, 1 point pour la conclusion avec interprétation des variables.)*
 

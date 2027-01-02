@@ -14,7 +14,7 @@ $$
 $$
 
 $$
-u_q = u_p + (q - p) r \quad \text{(pour tout } p,\, q \text{ entiers)}
+u_m = u_p + (m - p) r \quad \text{(pour tous entiers } p,\, m)
 $$
 :::
 
@@ -54,7 +54,7 @@ $$
 $$
 
 $$
-u_q = u_p \, q^{q-p}
+u_m = u_p \, q^{m-p}
 $$
 :::
 
@@ -76,7 +76,7 @@ Formes équivalentes : $u_0 \dfrac{q^n - 1}{q - 1}$ ou $u_1 \dfrac{q^n - 1}{q - 
 
 :::remarque Propriétés
 - $|q| < 1$ : suite **convergente** vers $0$ ; $q > 1$ : divergente vers $+\infty$ (si $u_0 > 0$) ;
-- $(u_n)$ géométrique $\iff$ $\ln|u_n|$ est arithmétique (si $u_n \neq 0$) ;
+- si $u_0 > 0$ et $q > 0$, tous les termes sont strictement positifs ;
 - produit de deux suites géométriques de raisons $q_1$ et $q_2$ : suite géométrique de raison $q_1 q_2$.
 :::
 

@@ -73,7 +73,7 @@ $f$ est continue sur $\mathbb{R}$. Grâce au tableau :
 - sur $]-1\,;\,3[$, $f$ décroît de $10$ à $-22$ : elle s’annule **une fois** (passage de $10 > 0$ à $-22 < 0$) ;
 - sur $]3\,;\,+\infty[$, $f$ croît de $-22$ à $+\infty$ : elle s’annule **une fois** (passage de $-22 < 0$ à $+\infty$).
 
-Les trois intervalles étant de monotonie strictes, chaque solution est unique sur son intervalle. Donc l’équation $f(x) = 0$ admet **exactement trois solutions réelles**.
+Sur chacun des trois intervalles, $f$ est strictement monotone : chaque solution est unique sur son intervalle. Donc l’équation $f(x) = 0$ admet **exactement trois solutions réelles**.
 
 :::remarque Contrôle rapide
 Un polynôme de degré $3$ avec deux extrema de signes contraires ($10 > 0 > -22$) traverse trois fois l’axe des abscisses : c’est le schéma type du trilobe.

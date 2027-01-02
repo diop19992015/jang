@@ -47,7 +47,7 @@ $$
 P = (x - \alpha) Q + R \quad \text{avec} \quad R = P(\alpha)
 $$
 
-$\alpha$ est racine de $P$ **si et seulement si** $P(\alpha) = 0$.
+$(x - \alpha)$ divise $P$ **si et seulement si** $P(\alpha) = 0$.
 :::
 
 :::formule Identités remarquables
@@ -63,7 +63,7 @@ Un produit est $> 0$ si les facteurs ont le **même signe**, $< 0$ s’ils ont d
 
 1. **Donner le degré** : repérer le coefficient de plus haut degré et le signe du coefficient principal.
 2. **Résoudre $ax^2+bx+c=0$** : calculer $\Delta$, puis les racines dans l’ordre croissant.
-3. **Factoriser** : facteur commun → identités remarquables → discriminant (ou complétion d’Euler pour $x^4+4a^4$).
+3. **Factoriser** : facteur commun → identités remarquables → discriminant (ou complétion du carré pour $x^4+4a^4$).
 4. **Division euclidienne** par $(x-\alpha)$ : divisions successives, reste $= P(\alpha)$, vérification par développements.
 5. **Tableau de signes** : facteurs en lignes, bornes croissantes, signes changés aux annulations, signe du produit en dernière ligne.
 6. **Résoudre l’inéquation** en lisant le tableau (attention aux bornes exclues si le signe est strict).
@@ -86,4 +86,4 @@ Un produit est $> 0$ si les facteurs ont le **même signe**, $< 0$ s’ils ont d
 - **Quotient** $Q$ et **reste** $R$ de la division.
 - **Identités remarquables** : formules de factorisation $(a-b)(a+b)$, $(a \pm b)^2$.
 - **Tableau de signes** : tableau donnant le signe d’un produit sur chaque intervalle.
-- **Facteur irréductible** : polynôme de degré $\geq 1$ sans racine réelle.
+- **Trinôme irréductible** : trinôme du second degré de discriminant strictement négatif ; il ne se factorise pas sur $\mathbb{R}$.

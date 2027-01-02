@@ -30,7 +30,7 @@ où $a_n, \dots, a_0$ sont des réels, appelés **coefficients**. Si $a_n \neq 0
 - $Q(x) = 3$ : polynôme de degré $0$ (constante) ;
 - $R(x) = 2x - 7$ : degré $1$ (polynôme du premier degré) ;
 - $S(x) = -x^2 + 5x$ : degré $2$ ;
-- $T(x) = x^4 - 3x^2 + 1$ : degré $4$ (on saute le terme en $x^3$ et $x$, coefficient nul).
+- $T(x) = x^4 - 3x^2 + 1$ : degré $4$ (les termes en $x^3$ et en $x$ ont un coefficient nul).
 :::
 
 :::remarque Terme dominant et signe à l’infini
@@ -91,7 +91,7 @@ $Q$ est le **quotient**, $R$ le **reste**.
 :::methode Division rapide d’un polynôme par $(x - \alpha)$
 1. Regarder le terme de plus haut degré : $a_n x^n \div x = a_n x^{n-1}$.
 2. Multiplier le diviseur, soustraire, obtenir un nouveau polynôme.
-3. Recommencer jusqu’à obtenir un reste de degré $0$.
+3. Recommencer jusqu’à obtenir un reste de degré strictement inférieur à $1$, c’est-à-dire une constante.
 
 Le reste est forcément une constante : $\deg R < \deg(x-\alpha) = 1$.
 :::
@@ -102,7 +102,7 @@ $$
 P(x) = (x-\alpha)Q(x) + P(\alpha).
 $$
 
-En particulier, $\alpha$ est racine de $P$ **si et seulement si** $P(\alpha) = 0$.
+En particulier, $(x - \alpha)$ **divise** $P$ (le reste est nul) **si et seulement si** $P(\alpha) = 0$, c’est-à-dire si $\alpha$ est une racine de $P$.
 :::
 
 :::exemple Division par $(x - 2)$
@@ -123,20 +123,20 @@ Donc $P(x) = (x-2)(x^2 - x - 2) = (x-2)(x-2)(x+1)$ et $P(2) = 0$ $\checkmark$
    - $a^2 - b^2 = (a-b)(a+b)$
    - $a^2 + 2ab + b^2 = (a+b)^2$
    - $a^2 - 2ab + b^2 = (a-b)^2$
-3. **Par regroupement** (identification) : on cherche à reconnaître une structure connue, souvent en réarrangeant les termes.
+3. **Par regroupement** : on cherche à reconnaître une structure connue, souvent en réarrangeant les termes ou en complétant un carré.
 4. **Par le discriminant** : on calcule $\Delta$ du trinôme et on écrit $ax^2+bx+c = a(x-x_1)(x-x_2)$.
 :::
 
-:::exemple Identification
-Factoriser $P(x) = x^4 + 4$. On utilise l’**astuce d’Euler** en complétant par $4x^2$ :
+:::exemple Compléter un carré
+Factoriser $P(x) = x^4 + 4$. On ajoute et on retranche $4x^2$ pour faire apparaître un carré (c’est l’**identité de Sophie Germain**) :
 $$
 x^4 + 4 = (x^4 + 4x^2 + 4) - 4x^2 = (x^2 + 2)^2 - (2x)^2 = (x^2 - 2x + 2)(x^2 + 2x + 2).
 $$
-Les deux facteurs ont un discrimininant négatif ($\Delta = 4 - 8 = -4$) : $P$ ne s’annule pas sur $\mathbb{R}$, il est **positif** sur tout $\mathbb{R}$.
+Les deux facteurs ont un discriminant négatif ($\Delta = 4 - 8 = -4$) : $P$ ne s’annule pas sur $\mathbb{R}$, il est **positif** sur tout $\mathbb{R}$.
 :::
 
 :::piege Identifier sans deviner
-Avant de conclure « c’est irréductible », vérifie toujours le discriminant du trinôme réduit : deux racines réelles signifient une factorisation possible. Le cas $x^4 + a^4$ demande de compléter le carré : c’est le piège classique des sujets de BAC.
+Avant de conclure « c’est irréductible », vérifie toujours le discriminant du trinôme réduit : deux racines réelles signifient une factorisation possible. Le cas $x^4 + 4a^4$ demande de compléter le carré : c’est le piège classique des sujets de BAC.
 :::
 
 ## Tableau de signes
@@ -193,6 +193,6 @@ Réponse : $x \in ]1\,;\,3[$.
 - Un polynôme de degré au plus $4$ se manipule comme une expression algébrique : développement, factorisation, division euclidienne.
 - Le trinôme du second degré : $\Delta = b^2 - 4ac$ donne le nombre de racines ; $ax^2+bx+c = a(x-x_1)(x-x_2)$.
 - Somme et produit des racines : $x_1 + x_2 = -\dfrac{b}{a}$ et $x_1 x_2 = \dfrac{c}{a}$.
-- Division euclidienne par $(x-\alpha)$ : reste $= P(\alpha)$ ; $\alpha$ est racine $\iff P(\alpha) = 0$.
-- Factoriser avant d’étudier un signe : facteur commun, identités remarquables, discriminant, complétion d’Euler.
+- Division euclidienne par $(x-\alpha)$ : reste $= P(\alpha)$ ; $(x - \alpha)$ divise $P \iff P(\alpha) = 0$.
+- Factoriser avant d’étudier un signe : facteur commun, identités remarquables, discriminant, complétion du carré.
 - Le tableau de signes se lit de gauche à droite, avec des bornes croissantes, et le signe du **produit complet** en dernière ligne.

@@ -33,9 +33,8 @@ a_2 x + b_2 y = c_2
 \end{cases}
 $$
 
-- $\dfrac{a_1}{a_2} \neq \dfrac{b_1}{b_2}$ : une **solution unique** ;
-- $\dfrac{a_1}{a_2} = \dfrac{b_1}{b_2} = \dfrac{c_1}{c_2}$ : une **infinité** de solutions ;
-- $\dfrac{a_1}{a_2} = \dfrac{b_1}{b_2} \neq \dfrac{c_1}{c_2}$ : **aucune** solution (système incompatible).
+- $a_1 b_2 - a_2 b_1 \neq 0$ : une **solution unique** (les droites sont sécantes) ;
+- $a_1 b_2 - a_2 b_1 = 0$ : les droites sont parallèles ; **infinité** de solutions si les équations sont proportionnelles (droites confondues), **aucune** sinon (système incompatible).
 :::
 
 **Zone admissible.** Pour un système d’inéquations à deux inconnues, on trace chaque droite frontière (pleine pour $\leq$ ou $\geq$, pointillée pour $<$ ou $>$), on teste un point (souvent $O$) et on garde l’**intersection** des zones.
@@ -62,11 +61,11 @@ Pour maximiser ou minimiser $S(x\,;\,y) = ax + by$ sur un polygone convexe, on c
 
 ## Vocabulaire
 
-- **Système linéaire** : ensemble d’équations polaires de degré 1 dans les inconnues.
+- **Système linéaire** : ensemble d’équations du premier degré par rapport aux inconnues.
 - **Pivot de Gauss** : méthode d’élimination par opérations élémentaires sur lignes.
 - **Tableau augmenté** : tableau des coefficients avec le second membre.
 - **Compatible** : admet au moins une solution ; **déterminé** : une seule solution.
 - **Incompatible** : aucune solution.
 - **Zone admissible** : intersection des zones définies par les inéquations.
 - **Fonction objectif** : grandeur à maximiser ou minimiser dans un problème d’optimisation.
-- **Sommets du polygone** : points de changement de direction de la zone admissible, candidates à l’extremum.
+- **Sommets du polygone** : points de changement de direction de la zone admissible, candidats à l’extremum.

@@ -8,9 +8,9 @@ a_2 x + b_2 y = c_2
 \end{cases}
 $$
 
-- $\dfrac{a_1}{a_2} \neq \dfrac{b_1}{b_2}$ : solution unique.
-- $\dfrac{a_1}{a_2} = \dfrac{b_1}{b_2} = \dfrac{c_1}{c_2}$ : infinité de solutions.
-- $\dfrac{a_1}{a_2} = \dfrac{b_1}{b_2} \neq \dfrac{c_1}{c_2}$ : aucune solution.
+- $a_1 b_2 - a_2 b_1 \neq 0$ : solution unique.
+- $a_1 b_2 - a_2 b_1 = 0$ et équations proportionnelles : infinité de solutions.
+- $a_1 b_2 - a_2 b_1 = 0$ et équations non proportionnelles : aucune solution.
 :::
 
 :::formule Résolution par élimination
@@ -23,7 +23,7 @@ $$
 \text{permuter} \quad \Big| \quad \lambda L_i \ (\lambda \neq 0) \quad \Big| \quad L_i + \lambda L_j
 $$
 
-On élimine vers le bas, on obtient une matrice triangulaire, puis on **remonter** en partant de la dernière ligne.
+On élimine vers le bas, on obtient une matrice triangulaire, puis on **remonte** en partant de la dernière ligne.
 :::
 
 :::formule Forme échelonnée
@@ -46,7 +46,7 @@ Chaque ligne commence par un $1$ (pivot), tous les coefficients sous les pivots 
 | --- | --- | --- |
 | $0 \quad 0 \quad 0 \mid c$ avec $c \neq 0$ | $0 = c$, absurde | aucune (incompatible) |
 | $0 \quad 0 \quad 0 \mid 0$ | ligne inutile | infinité (1 variable libre) |
-| Triangle plein | système déterminé | solution unique |
+| Forme triangulaire, tous les pivots non nuls | système déterminé | solution unique |
 
 ## Systèmes d’inéquations à deux inconnues
 
@@ -63,9 +63,11 @@ Solution = **intersection** des demi-plans correspondants.
 :::
 
 :::formule Droite frontière
-La droite $ax + by = c$ sépare le plan en deux demi-plans : on teste $O(0\,;\,0)$ (si $O$ n’est pas sur la droite) :
-- $a \cdot 0 + b \cdot 0 \leq c$, c’est-à-dire $0 \leq c$ : le demi-plan contient $O$ ;
-- sinon, c’est l’autre côté.
+La droite $ax + by = c$ sépare le plan en deux demi-plans. Pour l’inéquation $ax + by \leq c$, on teste $O(0\,;\,0)$ (si $O$ n’est pas sur la droite, c’est-à-dire si $c \neq 0$) :
+- si $0 \leq c$, le demi-plan solution contient $O$ ;
+- sinon, c’est l’autre demi-plan.
+
+Si la droite passe par $O$, on teste un autre point, par exemple $(1\,;\,0)$.
 :::
 
 :::remarque Trait plein ou pointillé

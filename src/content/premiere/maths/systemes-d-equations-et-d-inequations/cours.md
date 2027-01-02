@@ -43,7 +43,7 @@ x - y = 1 & (2)
 \end{cases}
 $$
 
-On additione (1) et (2) : $3x = 6$, donc $x = 2$. En remplaçant dans (2) : $2 - y = 1$, donc $y = 1$. Solution : $(2\,;\,1)$.
+On additionne (1) et (2) : $3x = 6$, donc $x = 2$. En remplaçant dans (2) : $2 - y = 1$, donc $y = 1$. Solution : $(2\,;\,1)$.
 :::
 
 ## Le pivot de Gauss
@@ -63,7 +63,7 @@ Ces trois opérations ne changent **jamais** l’ensemble des solutions.
 2. Choisir un **pivot** (un coefficient non nul) et utiliser les opérations élémentaires pour avoir $1$ en position de pivot.
 3. Annuler les coefficients situés **sous** le pivot (élimination vers le bas).
 4. Recommencer avec le pivot suivant (colonne suivante, ligne suivante).
-5. Au besoin, remonter (élimination vers le haut) pour obtenir une forme triangulaire.
+5. Une fois la forme triangulaire obtenue, **remonter** : calculer la dernière inconnue, puis les autres par substitution.
 6. Relire le système : on obtient les valeurs des inconnues une par une, ou bien on constate une contradiction ($0 = c$ avec $c \neq 0$) ou une liberté (variable libre).
 :::
 
@@ -99,7 +99,7 @@ Si une étape produit une ligne « $0 \quad 0 \quad 0 \mid c$ » avec $c \neq 0$
 
 ## Systèmes de 4 équations
 
-La démarche est identique : on avance colonne par colonne, on obtient une matrice triangulaire supérieure, puis on remonte. Le tableau augmenté se lit :
+La démarche est identique : on avance colonne par colonne, on obtient un tableau triangulaire, puis on remonte. Par exemple, avec les inconnues $x_1$, $x_2$, $x_3$, $x_4$ (une colonne chacune), le tableau augmenté triangulaire
 
 $$
 \left(
@@ -112,7 +112,7 @@ $$
 \right)
 $$
 
-Ici la lecture directe donne $z_4 = -2$, puis en remontant $x_3 = 1 - 4(-2) = 9$, et ainsi de suite. Un système de 4 équations « bien » posé dans un sujet de BAC est souvent choisi pour admettre une solution unique : la vérification du résultat dans les équations initiales est un réflexe à acquérir.
+se lit en remontant : $x_4 = -2$ ; puis $x_3 = 1 - 4x_4 = 9$ ; puis $x_2 = 2 - 3x_3 + x_4 = -27$ ; enfin $x_1 = 3 - 2x_2 + x_3 - x_4 = 68$. Un système de 4 équations « bien » posé dans un sujet de BAC est souvent choisi pour admettre une solution unique : la vérification du résultat dans les équations initiales est un réflexe à acquérir.
 
 :::remarque Vérification obligatoire
 Une fois le candidat solution trouvé, remplace $x$, $y$, $z$ (etc.) dans les équations **initiales**. C’est à ce moment que les fautes de calcul apparaissent — et qu’on peut les corriger avant le correcteur.
@@ -128,7 +128,7 @@ L’ensemble des solutions d’un système d’inéquations est l’**intersecti
 1. Tracer la droite frontière $ax + by = c$ (trait **plein** si l’inéquation est $\leq$ ou $\geq$, trait **pointillé** si elle est strictement $<$ ou $>$).
 2. Déterminer de quel côté se trouve la zone : tester un point simple, par exemple $O(0\,;\,0)$, dans l’inéquation.
 3. Répéter pour chaque inéquation.
-4. L’aire recherchée est l’aire commune aux zones (la **zone admissible**), éventuellement complétée par $x \geq 0$, $y \geq 0$.
+4. L’ensemble des solutions est la partie commune à toutes les zones (la **zone admissible**), en tenant compte des contraintes $x \geq 0$, $y \geq 0$ si l’énoncé les donne.
 :::
 
 :::exemple Deux inéquations
@@ -139,7 +139,11 @@ x - y \geq 0
 \end{cases}
 $$
 
-La droite $x + y = 4$ est pleine ; le point $O(0\,;\,0)$ vérifie $0 \leq 4$ : la zone est **sous** cette droite. La droite $x - y = 0$ est pleine ; $O$ vérifie $0 \geq 0$, la zone est **au-dessus** (côté contenant $O$). La zone admissible est le triangle compris entre l’origine et les deux droites.
+La droite $x + y = 4$ est en trait plein ; le point $O(0\,;\,0)$ vérifie $0 \leq 4$ : la zone est le demi-plan **sous** cette droite, du côté de $O$.
+
+La droite $x - y = 0$ (soit $y = x$) est en trait plein, mais elle **passe par $O$** : on teste un autre point, par exemple $(1\,;\,0)$. Comme $1 - 0 = 1 \geq 0$, la zone est le demi-plan **sous** la droite $y = x$.
+
+La zone admissible est la partie du plan située sous les deux droites. Si l’on ajoute la contrainte $y \geq 0$, c’est le triangle de sommets $O(0\,;\,0)$, $(4\,;\,0)$ et $(2\,;\,2)$.
 :::
 
 :::piege Frontières incluses ou exclues

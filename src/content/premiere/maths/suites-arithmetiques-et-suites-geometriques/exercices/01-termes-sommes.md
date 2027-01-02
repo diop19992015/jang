@@ -22,7 +22,7 @@ $$
 (w_n) : w_0 = 3, \quad w_1 = 9, \quad w_2 = 27, \quad w_3 = 81
 $$
 
-1. Dire, pour chacune des trois suites, si elle est arithmétique ou géométrique, et donner son raison.
+1. Dire, pour chacune des trois suites, si elle est arithmétique ou géométrique, et donner sa raison.
 2. Donner le terme général de $(u_n)$, puis calculer $u_{20}$.
 3. Donner le terme général de $(v_n)$, puis calculer $v_6$.
 4. Calculer la somme $S_u = u_0 + u_1 + \dots + u_{19}$.
@@ -43,7 +43,7 @@ $$
 \boxed{q = 2}
 $$
 
-Pour $(w_n)$ : vérifions les rapports :
+Pour $(w_n)$, on ne connaît que les premiers termes ; on admet que la régularité observée se poursuit. Vérifions les rapports :
 $$
 \frac{w_1}{w_0} = \frac{9}{3} = 3, \qquad \frac{w_2}{w_1} = \frac{27}{9} = 3, \qquad \frac{w_3}{w_2} = \frac{81}{27} = 3.
 $$

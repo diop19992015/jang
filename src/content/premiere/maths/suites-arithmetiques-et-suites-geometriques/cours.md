@@ -12,7 +12,7 @@ objectifs:
 ---
 
 :::remarque À quoi ça sert au BAC ?
-Les suites sont un chapitre incontournable du BAC de Première, quelles que soient les séries : on y trouve presque toujours un exercice complet (terme général, raison, somme, preuve par récurrence) noté 4 à 6 points. Les suites arithmétiques et géométriques sont aussi l'outil des problèmes d'intérêts composés (S1, S2), des suites de points en géométrie et des limites. La méthode y est fixe : reconnaître le type de suite, écrire les formules, appliquer. Ce sont des points « structurés » que l'on peut gagner à tous les coups.
+Les suites sont un chapitre incontournable du BAC de Première, quelles que soient les séries : on y trouve presque toujours un exercice complet (terme général, raison, somme, preuve par récurrence) noté 4 à 6 points. Les suites arithmétiques et géométriques sont aussi l'outil des problèmes d'intérêts (simples ou composés), d’évolution de populations et des suites de points en géométrie. La méthode y est fixe : reconnaître le type de suite, écrire les formules, appliquer. Ce sont des points « structurés » que l'on peut gagner à tous les coups.
 
 :::
 
@@ -50,7 +50,7 @@ $$
 \boxed{u_n = u_0 + n \, r}
 $$
 
-Plus généralement, pour tous entiers $p < q$ : $u_q = u_p + (q - p) \, r$.
+Plus généralement, pour tous entiers naturels $p$ et $m$ : $u_m = u_p + (m - p) \, r$.
 :::
 
 :::exemple Suite arithmétique
@@ -62,7 +62,7 @@ Réciproquement, si $u_n = 5 - 3n$, alors $u_{n+1} - u_n = -3$ : c'est une suite
 :::formule Somme des $n$ premiers termes
 Pour une suite arithmétique de raison $r$, de terme initial $u_0$ :
 $$
-\boxed{S_n = \sum_{k=0}^{n-1} u_k = u_0 + u_1 + \dots + u_{n-1} = n \cdot \frac{u_0 + u_{n-1}}{2} = n \cdot \frac{u_0 + u_{n-1}}{2}}
+\boxed{S_n = \sum_{k=0}^{n-1} u_k = u_0 + u_1 + \dots + u_{n-1} = n \cdot \frac{u_0 + u_{n-1}}{2}}
 $$
 
 Autre forme courante (à partir de $u_1$) : $u_1 + u_2 + \dots + u_n = n \cdot \dfrac{u_1 + u_n}{2}$.
@@ -102,6 +102,8 @@ $q$ est la **raison** de la suite. Alors $\dfrac{u_{n+1}}{u_n} = q$ est constant
 $$
 \boxed{u_n = u_0 \, q^n}
 $$
+
+Plus généralement, pour tous entiers naturels $p$ et $m$ : $u_m = u_p \, q^{m - p}$ (par exemple $u_n = u_1 \, q^{n-1}$).
 :::
 
 :::exemple Suite géométrique
@@ -125,6 +127,11 @@ Si $|q| < 1$ : $\displaystyle\sum_{k=0}^{+\infty} u_k = \frac{u_0}{1 - q}$ (somm
 3. Oublier $u_0$ devant la parenthèse.
 :::
 
+:::formule Sens de variation
+- Suite arithmétique : croissante si $r > 0$, décroissante si $r < 0$, constante si $r = 0$ (car $u_{n+1} - u_n = r$).
+- Suite géométrique de premier terme $u_0 > 0$ : croissante si $q > 1$, décroissante si $0 < q < 1$, constante si $q = 1$ ; si $q < 0$, les termes changent de signe à chaque rang : la suite n’est pas monotone.
+:::
+
 :::methode Reconnaître et exploiter une suite géométrique
 1. Calculer le rapport $\dfrac{u_{n+1}}{u_n}$ : s'il est constant, c'est géométrique ;
 2. identifier $u_0$ et $q$ ;
@@ -134,7 +141,7 @@ Si $|q| < 1$ : $\displaystyle\sum_{k=0}^{+\infty} u_k = \frac{u_0}{1 - q}$ (somm
 
 ## Utilisations typiques
 
-:::exemple Intérêts composés (S1, S2)
+:::exemple Intérêts composés
 Un capital $C_0$ placé à taux annuel $i$ (en décimal) : après $n$ années,
 $$
 C_n = C_0 (1 + i)^n.

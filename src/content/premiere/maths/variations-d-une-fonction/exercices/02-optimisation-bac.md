@@ -5,12 +5,12 @@ type: bac
 indices:
   - Traduis d’abord la contrainte « 3 côtés de longueur $y$ et 2 côtés de longueur $x$ » en équation littérale.
   - Exprime $y$ en fonction de $x$, puis détermine l’intervalle de validité en imposant $x > 0$ et $y > 0$.
-  - Pour le TVI, calcule $f(0)$, $f(1)$ et $f(2)$ : le changement de signe te donne l’intervalle.
+  - Pour le TVI, calcule $f(0)$ et $f(1)$ : le changement de signe te donne l’intervalle.
 ---
 
 ## Énoncé
 
-On souhaite délimiter un grand enclos rectangulaire, lui-même divisé en deux enclos voisins par une cloison parallèle à l’un des côtés (cf. schéma : le rectangle total est coupé en deux par un segment vertical ; on dispose donc de **2 côtés de longueur $x$** et de **3 côtés de longueur $y$**). Le matériel (clôture) disponible pour tout le contour et la cloison mesure exactement **180 m**. On note $S$ l’aire totale de l’enclos.
+On souhaite délimiter un grand enclos rectangulaire, lui-même divisé en deux enclos voisins par une cloison parallèle à l’un des côtés (le rectangle total, de côtés $x$ et $y$, est coupé en deux par une cloison parallèle aux côtés de longueur $y$ : il faut donc clôturer **2 côtés de longueur $x$** et **3 segments de longueur $y$**). Le matériel (clôture) disponible pour tout le contour et la cloison mesure exactement **180 m**. On note $S$ l’aire totale de l’enclos.
 
 **Partie A — Mise en équation**
 

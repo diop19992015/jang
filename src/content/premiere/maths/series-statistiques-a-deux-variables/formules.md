@@ -27,19 +27,24 @@ $a$ : coefficient directeur ; $b$ : ordonnée à l’origine.
 
 :::formule Méthode de Mayer
 $$
-\boxed{a = \frac{y_B - y_A}{x_B - x_A} \qquad \text{puis} \qquad b = y_A - a \, x_A}
+\boxed{a = \frac{\overline{y}_2 - \overline{y}_1}{\overline{x}_2 - \overline{x}_1} \qquad \text{puis} \qquad b = \overline{y}_1 - a \, \overline{x}_1}
 $$
 
-$A$ et $B$ : deux points **pris sur la droite tracée** (de préférence des croisements de grille).
+$G_1(\overline{x}_1\,;\,\overline{y}_1)$ et $G_2(\overline{x}_2\,;\,\overline{y}_2)$ : points moyens des deux groupes de même effectif, formés après avoir rangé les $x_i$ dans l’ordre croissant.
+:::
+
+:::formule Point moyen et droite tracée à main levée
+- Point moyen du nuage : $G(\overline{x}\,;\,\overline{y})$ ; il appartient à la droite de Mayer.
+- Pour une droite tracée à main levée, on lit deux de ses points $A$ et $B$ : $a = \dfrac{y_B - y_A}{x_B - x_A}$ et $b = y_A - a\,x_A$.
 :::
 
 :::remarque Vérifications obligatoires
-- Injecter le second point $B$ dans $y = ax + b$ : doit donner $y_B$ ;
+- Injecter $G_2$ (ou le point moyen $G$) dans $y = ax + b$ : l’égalité doit être vérifiée ;
 - regarder le signe de $a$ : la droite doit monter si $a > 0$, descendre si $a < 0$ (cohérent avec le nuage).
 :::
 
 :::formule Exemple type
-$A(1\,;4)$ et $B(5\,;16)$ sur la droite :
+Points moyens $G_1(1\,;4)$ et $G_2(5\,;16)$ :
 $$
 a = \frac{16 - 4}{5 - 1} = \frac{12}{4} = 3, \qquad b = 4 - 3 \times 1 = 1.
 $$

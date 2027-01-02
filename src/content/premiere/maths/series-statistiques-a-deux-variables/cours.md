@@ -38,7 +38,7 @@ On considère $n$ individus portant deux variables chiffrées $X$ et $Y$. Chaque
 :::erreur Erreurs classiques
 1. Oublier les **unités** sur les axes ou indiquer un axe commençant à $0$ alors que les données vont de $40$ à $60$ (le nuage devient illisible).
 2. Tracer une droite qui ne passe par aucun point « moyen » : elle doit suivre la tendance générale, pas un point isolé.
-3. Interpréter la corrérelation comme une **causalité** : « corrélation ne signifie pas causalité ».
+3. Interpréter la corrélation comme une **causalité** : « corrélation ne signifie pas causalité ».
 :::
 
 ## Ajustement à main levée
@@ -55,38 +55,55 @@ La **droite d'ajustement** (ou droite de régression « à main levée ») est u
 :::
 
 :::remarque Ce qu'on ne fait pas
-On ne calcule pas les coefficients par la méthode des moindres carrés au programme : l'ajustement « à main levée » est **subjectif**. Deux élèves peuvent obtenir deux droites légèrement différentes : cela reste accepté, à condition que la droite soit justifiée par le nuage.
+La méthode des moindres carrés n’est pas au programme de Première : l'ajustement « à main levée » est **subjectif**. Deux élèves peuvent obtenir deux droites légèrement différentes : cela reste accepté, à condition que la droite soit justifiée par le nuage.
 :::
 
-## Méthode de Mayer
-
-:::definition Méthode de Mayer
-La méthode de Mayer consiste à choisir, dans la droite d'ajustement $y = ax + b$, deux points remarquables $A(x_A\,;y_A)$ et $B(x_B\,;y_B)$ **pris sur la droite tracée** (de préférence des points de croisement de grille), puis à calculer :
+:::methode Équation d’une droite tracée à main levée
+On lit deux points $A(x_A\,;y_A)$ et $B(x_B\,;y_B)$ **sur la droite tracée** (de préférence aux croisements de la grille), puis :
 $$
 a = \frac{y_B - y_A}{x_B - x_A} \qquad \text{et} \qquad b = y_A - a \, x_A.
 $$
 :::
 
-:::methode Étapes de la méthode
-1. Tracer la droite d'ajustement à main levée.
-2. Choisir **deux points exacts** de cette droite (lignes de grille : c'est là que la méthode est précise).
-3. Calculer le coefficient directeur $a$ par le quotient des variations.
-4. Calculer l'ordonnée à l'origine $b$ en injectant l'un des points.
-5. Écrire l'équation complète $y = ax + b$.
+## Point moyen et méthode de Mayer
+
+:::definition Point moyen
+Le **point moyen** du nuage est le point $G(\overline{x}\,;\,\overline{y})$, avec
+$$
+\overline{x} = \frac{x_1 + x_2 + \dots + x_n}{n} \qquad \text{et} \qquad \overline{y} = \frac{y_1 + y_2 + \dots + y_n}{n}.
+$$
+Une bonne droite d’ajustement passe par $G$ ou tout près.
+:::
+
+:::definition Méthode de Mayer
+1. Ranger les points dans l’ordre croissant des $x_i$, puis les partager en **deux groupes** de même effectif (à une unité près si $n$ est impair).
+2. Calculer le point moyen de chaque groupe : $G_1(\overline{x}_1\,;\,\overline{y}_1)$ et $G_2(\overline{x}_2\,;\,\overline{y}_2)$.
+3. La **droite de Mayer** est la droite $(G_1G_2)$, d’équation $y = ax + b$ avec
+$$
+a = \frac{\overline{y}_2 - \overline{y}_1}{\overline{x}_2 - \overline{x}_1} \qquad \text{et} \qquad b = \overline{y}_1 - a \, \overline{x}_1.
+$$
+:::
+
+:::remarque La droite de Mayer passe par $G$
+Quand les deux groupes ont le même effectif, le point moyen $G$ du nuage est le milieu de $[G_1G_2]$ : il appartient donc à la droite de Mayer. C’est une vérification très utile.
 :::
 
 :::exemple Application
-Sur la droite tracée, on lit les points $A(2\,;5)$ et $B(6\,;13)$ :
+| $x_i$ | 1 | 2 | 3 | 4 | 5 | 6 |
+| --- | --- | --- | --- | --- | --- | --- |
+| $y_i$ | 3 | 5 | 7 | 10 | 11 | 12 |
+
+Premier groupe : $G_1\left(\dfrac{1 + 2 + 3}{3}\,;\,\dfrac{3 + 5 + 7}{3}\right) = G_1(2\,;\,5)$. Second groupe : $G_2\left(\dfrac{4 + 5 + 6}{3}\,;\,\dfrac{10 + 11 + 12}{3}\right) = G_2(5\,;\,11)$.
 $$
-a = \frac{13 - 5}{6 - 2} = \frac{8}{4} = 2, \qquad b = 5 - 2 \times 2 = 1.
+a = \frac{11 - 5}{5 - 2} = \frac{6}{3} = 2, \qquad b = 5 - 2 \times 2 = 1.
 $$
 Équation : $\boxed{y = 2x + 1}$.
 
-*Vérification avec $B$ :* $2 \times 6 + 1 = 13$ $ \checkmark$
+*Vérification avec $G(3{,}5\,;\,8)$ :* $2 \times 3{,}5 + 1 = 8$ $\checkmark$
 :::
 
 :::erreur Erreurs classiques
-1. Prendre des points du **nuage** (les données) au lieu des points de la **droite** tracée : le calcul n'a plus de sens.
+1. Former les groupes de Mayer sans avoir rangé les $x_i$ dans l’ordre croissant, ou avec des effectifs inégaux.
 2. Inverser $a$ : c'est $\dfrac{\Delta y}{\Delta x}$ (variation de $y$ sur variation de $x$), jamais l'inverse.
 3. Se tromper dans le calcul de $b$ : vérifier en réinjectant le second point.
 4. Écrire $y = ax$ en oubliant $b$ (la droite passe rarement par l'origine).
@@ -117,6 +134,7 @@ Pour $y = 15$ : $15 = 2x + 1$ donc $x = 7$ h : il faut $7$ heures d'étude pour 
 - Nuage de points : un couple $(x_i\,;y_i)$ par individu ; **toujours les unités sur les axes**.
 - Corrélation : points alignés autour d'une droite (positive si la droite monte, négative si elle descend) ; sinon « pas de corrélation ».
 - Ajustement à main levée : droite $y = ax + b$ passant **au milieu** du nuage, tracée à la règle.
-- Méthode de Mayer : prendre **deux points exacts de la droite**, $a = \dfrac{y_B - y_A}{x_B - x_A}$ puis $b = y_A - a x_A$.
+- Point moyen : $G(\overline{x}\,;\,\overline{y})$.
+- Méthode de Mayer : deux groupes de même effectif, points moyens $G_1$ et $G_2$, droite $(G_1G_2)$ qui passe par $G$.
 - Utiliser le modèle : interpolation (prédire $y$), extrapolation (à signaler), rétro-prédiction ($x = \dfrac{y-b}{a}$).
 - Interpréter $a$ (variation de $Y$ pour $X + 1$) dans le **contexte**, avec les unités.

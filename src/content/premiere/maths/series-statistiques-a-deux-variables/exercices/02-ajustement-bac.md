@@ -1,155 +1,128 @@
 ---
-titre: Sujet type BAC — Ajustement linéaire et prédiction
+titre: Sujet type BAC — Ajustement affine et prédiction
 difficulte: 3
 type: bac
 indices:
-  - Pour tracer le nuage, choisis des axes allant de $10$ à $20$ pour $X$ et de $10$ à $60$ pour $Y$.
-  - La droite d’ajustement doit passer au milieu du nuage : autant de points au-dessus qu’en dessous.
-  - Pour l’équation, prends deux points exacts de la grille sur la droite tracée, puis applique $a = \dfrac{y_B - y_A}{x_B - x_A}$ et $b = y_A - a x_A$.
+  - Pour le nuage, gradue l’axe des abscisses de $0$ à $20$ heures et l’axe des ordonnées de $4$ à $16$ points.
+  - Les valeurs de $X$ sont rangées dans l’ordre croissant : le premier groupe contient les quatre premiers élèves.
+  - Avec deux groupes de même effectif, le point moyen $G$ est le milieu de $[G_1G_2]$ : il est donc sur la droite de Mayer.
+  - Une prédiction hors de l’intervalle des données observées est une extrapolation.
 ---
 
 ## Énoncé
 
-Une étude porte sur $8$ élèves d’une classe de Première : on note $X$ le nombre d’heures de travail personnel par semaine (en heures) et $Y$ la moyenne générale obtenue au premier trimestre (en points sur 20).
+Une étude porte sur $8$ élèves d’une classe de Première. On note $X$ le nombre d’heures de travail personnel par semaine et $Y$ la moyenne générale obtenue au premier trimestre (sur $20$).
 
 | Élève | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| $X$ (h) | 11 | 13 | 14 | 15 | 16 | 17 | 18 | 19 |
-| $Y$ (pts) | 11 | 15 | 17 | 19 | 21 | 24 | 26 | 28 |
+| $X$ (h) | 3 | 5 | 7 | 9 | 11 | 13 | 15 | 17 |
+| $Y$ (sur 20) | 6 | 7 | 9 | 10 | 10 | 12 | 13 | 13 |
 
 **Partie A — Représentation**
 
-1. Représenter le nuage de points de cette série dans un repère orthogonal gradué adapté (les axes doivent être clairement identifiés, avec leurs unités).
-2. Que vaut la corrélation entre $X$ et $Y$ ? Justifier.
+1. Représenter le nuage de points de cette série dans un repère orthogonal adapté (axes identifiés, avec leurs unités).
+2. Calculer les coordonnées du point moyen $G$ du nuage et le placer.
+3. Que peut-on dire de la corrélation entre $X$ et $Y$ ? Justifier.
 
-**Partie B — Droite d’ajustement**
+**Partie B — Droite de Mayer**
 
-3. Tracer à main levée une droite d’ajustement $D$ du nuage de points, en expliquant le critère utilisé.
-4. $D$ passe par les points $A(11\,;12)$ et $B(19\,;30)$ (lus sur la droite tracée). Déterminer l’équation de $D$ par la méthode de Mayer.
+4. On partage la série en deux groupes : les élèves 1 à 4 et les élèves 5 à 8. Calculer les points moyens $G_1$ et $G_2$ de ces deux groupes.
+5. Déterminer une équation de la droite de Mayer $(G_1G_2)$ et vérifier qu’elle passe par $G$.
 
 **Partie C — Modélisation et prédictions**
 
-5. En déduire la moyenne prévue pour un élève qui travaille $12$ heures par semaine.
-6. Combien d’heures de travail faut-il pour viser une moyenne de $25$ points ? Arrondir à la demi-heure.
-7. Un élève qui travaille $30$ heures par semaine obtiendrait-il $50$ points ? Justifier la réponse en distinguant interpolation et extrapolation.
-
-**Partie D — Traitement statistique**
-
-8. Calculer la moyenne $\overline{X}$ des heures et la moyenne $\overline{Y}$ des moyennes générales, puis vérifier que le point $(\overline{X}\,;\overline{Y})$ appartient approximativement à $D$.
+6. Selon ce modèle, quelle moyenne peut espérer un élève qui travaille $12$ heures par semaine ?
+7. Combien d’heures de travail faudrait-il pour viser une moyenne de $14$ ? Commenter.
+8. Selon le modèle, un élève qui travaille $40$ heures par semaine obtiendrait $25$ de moyenne. Que penser de ce résultat ?
 
 ## Solution
 
 **Partie A**
 
 **1.** Repère orthogonal :
-- axe des abscisses : $X$ en heures, gradué de $10$ à $20$ (pas de $1$) ;
-- axe des ordonnées : $Y$ en points, gradué de $10$ à $30$ (pas de $5$).
+- axe des abscisses : $X$ en heures, gradué de $0$ à $20$ (par exemple $1$ cm pour $2$ h) ;
+- axe des ordonnées : $Y$ en points, gradué de $4$ à $16$ ($1$ cm pour $1$ point), en signalant que l’axe ne commence pas à $0$.
 
-On trace les $8$ points :
+On place les $8$ points :
 $$
-(11\,;11),\ (13\,;15),\ (14\,;17),\ (15\,;19),\ (16\,;21),\ (17\,;24),\ (18\,;26),\ (19\,;28).
+(3\,;6),\ (5\,;7),\ (7\,;9),\ (9\,;10),\ (11\,;10),\ (13\,;12),\ (15\,;13),\ (17\,;13).
 $$
 
 *(1 point)*
 
-**2.** Les points sont regroupés autour d’une droite **montante** : plus le nombre d’heures augmente, plus la moyenne augmente. Il y a donc une **corrélation positive** entre $X$ et $Y$. L’alignement est très marqué (les points s’écartent peu de la droite) : la corrélation est **forte**.
+**2.** Point moyen :
+$$
+\overline{x} = \frac{3 + 5 + 7 + 9 + 11 + 13 + 15 + 17}{8} = \frac{80}{8} = 10, \qquad \overline{y} = \frac{6 + 7 + 9 + 10 + 10 + 12 + 13 + 13}{8} = \frac{80}{8} = 10.
+$$
+$$
+\boxed{G(10\,;\,10)}
+$$
+
+*(1 point)*
+
+**3.** Les points sont regroupés autour d’une droite **montante** : quand le temps de travail augmente, la moyenne a tendance à augmenter. Il y a une **corrélation positive** entre $X$ et $Y$, et les points s’écartent peu d’une droite : un ajustement affine est justifié.
 
 *(1 point)*
 
 **Partie B**
 
-**3.** On trace la droite $D$ avec une règle, en la plaçant **au milieu** du nuage : à peu près autant de points au-dessus qu’en dessous, et aussi près que possible de tous les points. La droite doit montrer la tendance générale (montante).
-
-*(1 point)*
-
-**4.** Points pris sur la droite : $A(11\,;12)$ et $B(19\,;30)$.
-
-Coefficient directeur (méthode de Mayer) :
+**4.** Premier groupe (élèves 1 à 4) :
 $$
-a = \frac{y_B - y_A}{x_B - x_A} = \frac{30 - 12}{19 - 11} = \frac{18}{8} = 2{,}25.
+\overline{x}_1 = \frac{3 + 5 + 7 + 9}{4} = \frac{24}{4} = 6, \qquad \overline{y}_1 = \frac{6 + 7 + 9 + 10}{4} = \frac{32}{4} = 8, \qquad G_1(6\,;\,8).
+$$
+
+Second groupe (élèves 5 à 8) :
+$$
+\overline{x}_2 = \frac{11 + 13 + 15 + 17}{4} = \frac{56}{4} = 14, \qquad \overline{y}_2 = \frac{10 + 12 + 13 + 13}{4} = \frac{48}{4} = 12, \qquad G_2(14\,;\,12).
+$$
+
+*(2 points — 1 point par point moyen)*
+
+**5.** Coefficient directeur :
+$$
+a = \frac{\overline{y}_2 - \overline{y}_1}{\overline{x}_2 - \overline{x}_1} = \frac{12 - 8}{14 - 6} = \frac{4}{8} = 0{,}5.
 $$
 
 Ordonnée à l’origine :
 $$
-b = y_A - a \, x_A = 12 - 2{,}25 \times 11 = 12 - 24{,}75 = -12{,}75.
+b = \overline{y}_1 - a \, \overline{x}_1 = 8 - 0{,}5 \times 6 = 5.
 $$
 
-Équation de la droite d’ajustement :
 $$
-\boxed{y = 2{,}25 \, x - 12{,}75}
+\boxed{(G_1G_2) : \ y = 0{,}5\,x + 5}
 $$
 
-*Vérification avec $B$ :* $2{,}25 \times 19 - 12{,}75 = 42{,}75 - 12{,}75 = 30$ $ \checkmark$
+*Vérifications :* avec $G_2$, $0{,}5 \times 14 + 5 = 12$ $\checkmark$ ; avec $G$, $0{,}5 \times 10 + 5 = 10$ $\checkmark$. La droite passe bien par le point moyen $G$, qui est le milieu de $[G_1G_2]$.
 
-*(2 points — 1 point pour le calcul de $a$, 1 point pour $b$ et l’équation avec vérification)*
+*(2 points — 1 point pour l’équation, 1 point pour la vérification avec $G$)*
 
 **Partie C**
 
-**5.** Moyenne prévue pour $x = 12$ :
+**6.** Pour $x = 12$ :
 $$
-y = 2{,}25 \times 12 - 12{,}75 = 27 - 12{,}75 = 14{,}25.
+y = 0{,}5 \times 12 + 5 = 11.
 $$
-
-$$
-\boxed{14{,}25 \ \text{points, soit environ } 14/20}
-$$
+L’élève peut espérer une moyenne d’environ $\boxed{11 \text{ sur } 20}$. C’est une **interpolation** ($12$ est compris entre $3$ et $17$) : la prévision est raisonnable.
 
 *(1 point)*
 
-**6.** On résout $y = 25$ :
+**7.** On résout $0{,}5\,x + 5 = 14$ :
 $$
-25 = 2{,}25 \, x - 12{,}75 \iff 2{,}25 \, x = 37{,}75 \iff x = \frac{37{,}75}{2{,}25} \approx 16{,}78.
+0{,}5\,x = 9 \iff x = 18.
 $$
-
-Arrondi à la demi-heure :
-$$
-\boxed{x \approx 17 \ \text{heures}}
-$$
-(soit $16{,}8$ h, arrondi à la demi-heure : $17{,}0$ h).
+Il faudrait environ $\boxed{18 \text{ heures}}$ de travail par semaine. Cette valeur est un peu au-delà des données observées ($X$ va de $3$ à $17$) : c’est une **extrapolation**, à interpréter avec prudence.
 
 *(1 point)*
 
-**7.** Pour $x = 30$ :
-$$
-y = 2{,}25 \times 30 - 12{,}75 = 67{,}5 - 12{,}75 = 54{,}75.
-$$
+**8.** Pour $x = 40$ : $y = 0{,}5 \times 40 + 5 = 25$. Ce résultat est **impossible**, puisqu’une moyenne ne peut pas dépasser $20$. La valeur $x = 40$ est très loin des données observées : l’extrapolation n’a plus de sens, et le modèle affine n’est valable que sur un domaine proche des données.
 
-Le modèle donnerait $54{,}75$ points, ce qui est **impossible** sur $20$ ! Cela montre la limite du modèle.
-
-**Réponse : non**, un élève ne peut pas obtenir $50$ points : la moyenne est au maximum $20/20$. De plus, $x = 30$ est **hors des données observées** ($X$ va de $11$ à $19$) : c'est une **extrapolation**, beaucoup moins fiable que l'interpolation. Le modèle linéaire n'est valable que dans le domaine de validité des données (et encore, la note est bornée par $20$, ce qui fait que la droite ne peut pas décrire la réalité au-delà).
-
-*(2 points — 1 point pour le calcul montrant l’impossibilité, 1 point pour la distinction interpolation/extrapolation)*
-
-**Partie D**
-
-**8.** Moyenne de $X$ :
-$$
-\overline{X} = \frac{11 + 13 + 14 + 15 + 16 + 17 + 18 + 19}{8} = \frac{123}{8} = 15{,}375.
-$$
-
-Moyenne de $Y$ :
-$$
-\overline{Y} = \frac{11 + 15 + 17 + 19 + 21 + 24 + 26 + 28}{8} = \frac{161}{8} = 20{,}125.
-$$
-
-Le point $(\overline{X}\,;\overline{Y}) = (15{,}375\,;\,20{,}125)$. Vérifions s'il est sur $D$ :
-$$
-2{,}25 \times 15{,}375 - 12{,}75 = 34{,}59 - 12{,}75 = 21{,}84.
-$$
-
-On obtient $21{,}84$ alors que $\overline{Y} = 20{,}125$ : le point moyen n'est pas exactement sur $D$ mais il s'en écarte d'environ $1{,}7$ point, ce qui est **raisonnable** au vu de la dispersion du nuage. La droite d'ajustement « à main levée » étant subjective, elle ne passe pas forcément exactement par le centre de gravité — c'est la méthode des moindres carrés qui garantirait cela (hors programme).
-
-$$
-\overline{X} = 15{,}375 \ \text{h}, \quad \overline{Y} = 20{,}125 \ \text{pts}, \quad \text{écart à } D \approx 1{,}7 \ \text{point (acceptable)}
-$$
-
-*(2 points — 1 point pour chaque moyenne correctement calculée)*
+*(1 point)*
 
 :::methode Ce que le correcteur attend
-- Un nuage de points avec **axes gradués et unités** (les deux axes identifiés).
-- La corrélation **nommée** (positive/négative) et justifiée par l’observation.
-- La droite d’ajustement tracée et le critère expliqué (« au milieu du nuage »).
-- L’équation obtenue par la méthode de Mayer avec **deux points de la droite** et une vérification.
-- Les prédictions **utilisant le modèle**, avec l’unité.
-- La distinction **interpolation / extrapolation** explicitée, et le sens physique rappelé (une moyenne ne peut pas dépasser 20).
+- Un nuage de points avec **axes gradués et unités**.
+- Le point moyen $G$ calculé et placé.
+- La corrélation **nommée** (positive ou négative) et justifiée par l’observation.
+- Les deux groupes correctement formés (valeurs de $X$ rangées), les points moyens $G_1$ et $G_2$ justes.
+- L’équation de la droite de Mayer avec une vérification (par $G_2$ ou par $G$).
+- Des prédictions avec l’unité, et la distinction **interpolation / extrapolation** expliquée.
 :::

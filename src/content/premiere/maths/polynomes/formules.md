@@ -72,8 +72,8 @@ $(x^2 + px + q)$ divise $P$ si et seulement si le reste est nul, ce qui donne **
 | $a^2 - b^2$ | différence de carrés | $x^2 - 9 = (x-3)(x+3)$ |
 | $(a \pm b)^2$ | carré parfait | $x^2 - 10x + 25 = (x-5)^2$ |
 | Par discriminant | trinôme du 2nd degré | $x^2 - 6x + 5 = (x-1)(x-5)$ |
-| Complétion (Euler) | $x^4 + 4a^4$ | $x^4+4 = (x^2-2x+2)(x^2+2x+2)$ |
-| Facteur commun en degré | $P(\alpha) = 0$ | division par $(x-\alpha)$ |
+| Complétion du carré (Sophie Germain) | $x^4 + 4a^4$ | $x^4+4 = (x^2-2x+2)(x^2+2x+2)$ |
+| Racine connue | $P(\alpha) = 0$ | division par $(x-\alpha)$ |
 
 ## Tableaux de signes
 
