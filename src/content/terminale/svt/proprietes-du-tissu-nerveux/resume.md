@@ -19,12 +19,12 @@ objectifs:
 
 :::formule Conditions de l’excitation
 - Intensité $\geq$ **seuil d’excitation** ;
-- nature adaptée (stimulus nerveux : électrique, mécanique, thermique, chimique) ;
-- durée suffisante.
+- nature adaptée (électrique, mécanique, thermique, chimique) ;
+- durée suffisante : **rhéobase** = seuil pour un courant long ; **chronaxie** = durée utile à deux fois la rhéobase (courte = tissu très excitable).
 :::
 
 :::formule Loi du tout ou rien
-Au niveau d’un neurone : soit l’influx naît **maximal**, soit il ne naît **pas**. Au niveau du muscle : la réponse croît avec l’intensité grâce au **recrutement** d’unités motrices.
+Au niveau d’une fibre : soit l’influx naît **maximal**, soit il ne naît **pas**. Au niveau d’un nerf ou d’un muscle : la réponse croît avec l’intensité grâce au **recrutement** de fibres, jusqu’à un plateau.
 :::
 
 :::formule Conduction
@@ -39,7 +39,7 @@ $$
 :::
 
 :::formule Latence
-Délai entre stimulus et réponse = temps de création de l’influx + temps de conduction.
+Délai entre stimulus et réponse ; sur un nerf, c’est surtout le temps de conduction : $v = d / t$.
 :::
 
 ## Méthode express
@@ -47,14 +47,14 @@ Délai entre stimulus et réponse = temps de création de l’influx + temps de 
 1. Définir excitabilité et conductibilité avec leurs verbes clés (« répondre », « conduire »).
 2. Citer les trois conditions d’excitation (intensité, nature, durée).
 3. Situer le seuil sur une courbe stimulus-réponse.
-4. Expliquer le tout ou rien (neurone) vs recrutement (muscle).
+4. Expliquer le tout ou rien (une fibre) vs recrutement (un nerf ou un muscle).
 5. Relier vitesse et myéline/diamètre ; relier latence et état du trajet.
 
 :::erreur Les erreurs qui coûtent des points
 1. Dire que la réponse augmente indéfiniment avec l’intensité : elle plafonne (recrutement maximal).
-2. Confondre tout ou rien (un neurone) et recrutement (un muscle).
+2. Confondre tout ou rien (une fibre) et recrutement (un nerf ou un muscle).
 3. Oublier le seuil d’excitation dans la définition de l’excitabilité.
-4. Affirmer que l’influx s’affaiblisse en chemin : il est régénéré à chaque point de la membrane.
+4. Affirmer que l’influx s’affaiblit en chemin : il est régénéré à chaque point de la membrane.
 5. Confondre excitabilité et sensibilité (perception consciente).
 :::
 
@@ -63,6 +63,7 @@ Délai entre stimulus et réponse = temps de création de l’influx + temps de 
 - **Stimulus** : agent déclenchant (choc électrique, pression, chaleur…).
 - **Seuil d’excitation** : intensité minimale efficace.
 - **Temps de latence** : délai stimulus → réponse.
-- **Tout ou rien** : réponse maximale ou absente pour un neurone.
-- **Recrutement** : ajout d’unités motrices → réponse plus forte.
+- **Tout ou rien** : réponse maximale ou absente pour une fibre.
+- **Recrutement** : ajout de fibres (ou d’unités motrices) → réponse plus forte.
+- **Rhéobase / chronaxie** : intensité seuil / durée utile à double rhéobase.
 - **Démyélinisation** : perte de la gaine de myéline → conduction ralentie (sclérose en plaques).

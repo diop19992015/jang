@@ -178,3 +178,47 @@ Quel est le temps de latence d'un nerf ?
 - [ ] Le temps de repos du nerf
 
 > Il dépend de la distance et de la vitesse de conduction.
+
+## Question
+
+Une fibre A a une chronaxie de $0{,}1$ ms, une fibre B de $1$ ms. Laquelle est la plus excitable ?
+
+- [x] La fibre A
+- [ ] La fibre B
+- [ ] Elles sont aussi excitables
+- [ ] On ne peut pas comparer des chronaxies
+
+> Plus la chronaxie est courte, plus le tissu est excitable.
+
+## Question
+
+Un anesthésique local est déposé sur une portion de nerf. La stimulation en aval de cette portion provoque la contraction du muscle, celle en amont non. Que conclure ?
+
+- [ ] L'anesthésique paralyse le muscle
+- [x] L'anesthésique bloque la propagation de l'influx à travers la zone traitée
+- [ ] L'anesthésique détruit définitivement le nerf
+- [ ] L'anesthésique augmente l'excitabilité du nerf
+
+> Après lavage, la conduction revient : le blocage est réversible.
+
+## Question
+
+Sur une préparation nerf–muscle, la force de contraction augmente avec l'intensité puis plafonne. Pourquoi plafonne-t-elle ?
+
+- [ ] Parce que les fibres nerveuses se fatiguent instantanément
+- [x] Parce que toutes les fibres du nerf, donc toutes les unités motrices, sont recrutées
+- [ ] Parce que l'amplitude des potentiels d'action diminue
+- [ ] Parce que le muscle se détruit
+
+> Au-delà, augmenter l'intensité ne recrute plus aucune fibre nouvelle.
+
+## Question
+
+On stimule un nerf à $6$ cm du point d'enregistrement ; la réponse apparaît $2$ ms plus tard. Quelle est la vitesse de conduction ?
+
+- [ ] $3$ m/s
+- [x] $30$ m/s
+- [ ] $12$ m/s
+- [ ] $300$ m/s
+
+> $v = d / t = 0{,}06\ \mathrm{m} / 0{,}002\ \mathrm{s} = 30\ \mathrm{m/s}$.

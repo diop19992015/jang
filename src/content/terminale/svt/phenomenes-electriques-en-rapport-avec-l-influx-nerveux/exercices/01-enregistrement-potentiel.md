@@ -5,7 +5,7 @@ type: entrainement
 indices:
   - Commencez par la ligne de base : c’est le potentiel de repos.
   - La montée est due au sodium, la descente au potassium.
-  - Une bosse sans retombée complète = stimulus sous-seuil.
+  - Une petite bosse qui retombe sans inversion = stimulus infraliminaire (sous le seuil).
 ---
 
 ## Énoncé
@@ -37,7 +37,7 @@ $S_2$ franchit le **seuil** : il déclenche un potentiel d’action complet. C�
 
 **4. Comparaison $S_2$ et $S_3$.**
 
-$S_3$, plus intense, donne une inversion de même amplitude : l’amplitude d’un PA ne dépend pas de l’intensité du stimulus, seulement du franchissement du seuil. Une intensité plus élevée ne « gonfle » pas la PA ; elle peut seulement recruter **plus de fibres** si le préparation en contient plusieurs — c’est le recrutement, phénomène distinct.
+$S_3$, plus intense, donne une inversion de même amplitude : l’amplitude d’un PA ne dépend pas de l’intensité du stimulus, seulement du franchissement du seuil. Une intensité plus élevée ne « gonfle » pas le PA. Sur une fibre, une stimulation plus intense et prolongée augmente seulement la **fréquence** des PA ; sur un nerf, elle recrute **plus de fibres** — c’est le recrutement, phénomène distinct.
 
 **5. Les deux phases.**
 

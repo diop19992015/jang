@@ -10,8 +10,14 @@ $$
 | Condition | Détail |
 | --- | --- |
 | Intensité | $\geq$ seuil d’excitation (valeur seuil) |
-| Nature | stimulus nerveux : électrique, mécanique, thermique, chimique |
+| Nature | électrique, mécanique, thermique, chimique |
 | Durée | plus le stimulus est bref, plus il doit être intense |
+:::
+
+:::formule Rhéobase et chronaxie
+- **Rhéobase** : intensité minimale d’un courant de longue durée qui excite la fibre.
+- **Chronaxie** : durée minimale d’un courant d’intensité $2 \times$ rhéobase qui excite la fibre.
+- Chronaxie courte → tissu très excitable.
 :::
 
 :::formule Schéma légendé — courbe stimulus-réponse
@@ -20,12 +26,12 @@ Axe horizontal : intensité du stimulus. Axe vertical : amplitude de la réponse
 1. **Zone sous-seuil** : aucune réponse.
 2. **Point seuil** : première réponse visible.
 3. **Zone de recrutement** : la réponse augmente avec l’intensité.
-4. **Plateau** : réponse maximale (toutes les unités motrices recrutées).
+4. **Plateau** : réponse maximale (toutes les fibres, donc toutes les unités motrices, recrutées).
 :::
 
 :::remarque Tout ou rien et recrutement
-- Chez un **neurone** : réponse maximale ou absente (**tout ou rien**).
-- Chez un **muscle** : réponse graduée par **recrutement** d’unités motrices.
+- Pour **une fibre** : réponse maximale ou absente (**tout ou rien**).
+- Pour **un nerf ou un muscle** : réponse graduée par **recrutement** de fibres aux seuils différents.
 Les deux lois ne se contredisent pas : elles s’appliquent à des niveaux différents.
 :::
 
@@ -60,7 +66,7 @@ $$
 
 :::remarque Latence
 $$
-\text{latence totale} = \text{temps de création} + \text{temps de conduction}
+v = \frac{d}{t} \quad (d : \text{distance entre stimulation et enregistrement} ; t : \text{temps de latence})
 $$
 Une latence anormalement longue traduit un ralentissement (froid, démyélinisation) ou un trajet anormal.
 :::
@@ -94,6 +100,7 @@ L’anesthésique bloque la conduction (conductibilité supprimée) sans détrui
 
 - **Seuil d’excitation** : intensité minimale efficace.
 - **Latence** : délai stimulus → réponse.
-- **Tout ou rien / recrutement** : lois du neurone / du muscle.
+- **Tout ou rien / recrutement** : lois d’une fibre / d’un nerf ou d’un muscle.
+- **Rhéobase / chronaxie** : intensité seuil / durée utile à double rhéobase.
 - **Saltatoire** : conduction par sauts d’un nœud de Ranvier à l’autre.
 - **Anesthésique** : substance supprimant temporairement la conduction nerveuse.

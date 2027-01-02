@@ -29,9 +29,9 @@ Quels ions entrent dans la cellule lors de la dépolarisation ?
 
 Que se passe-t-il si l’intensité d’un stimulus augmente une fois le seuil dépassé ?
 
-- [ ] L’amplitude de la PA augmente proportionnellement
-- [ ] La PA disparaît
-- [x] L’amplitude de la PA reste constante, mais plus de fibres sont recrutées
+- [ ] L’amplitude du PA augmente proportionnellement
+- [ ] Le PA disparaît
+- [x] L’amplitude de chaque PA reste constante ; dans un nerf, plus de fibres sont recrutées
 - [ ] Le potentiel de repos devient positif
 
 > C’est la distinction essentielle : la **loi du tout ou rien** fixe l’amplitude de chaque PA, tandis que la **loi de recrutement** explique l’augmentation de la réponse globale par un plus grand nombre de fibres actives.
@@ -45,7 +45,7 @@ Que se passe-t-il si l’intensité d’un stimulus augmente une fois le seuil d
 - [x] À maintenir les gradients d’ions et le potentiel de repos
 - [ ] À produire la myéline
 
-> La pompe **$Na^+/K^+$-ATPase** rejette $3$ $Na^+$ et fait entrer $2$ $K^+$ en consommant de l’ATP : elle entretient les différences de concentration qui rendent possible le potentiel de repos et les futures actions. Elle ne déclenche pas la PA elle-même.
+> La pompe **$Na^+/K^+$-ATPase** rejette $3$ $Na^+$ et fait entrer $2$ $K^+$ en consommant de l’ATP : elle entretient les différences de concentration qui rendent possibles le potentiel de repos et les potentiels d’action. Elle ne déclenche pas le PA elle-même.
 
 ## Question
 
@@ -173,8 +173,52 @@ Quelle substance bloque les canaux sodium et empêche les potentiels d'action ?
 Que devient le potentiel de repos si l'on bloque la pompe sodium-potassium pendant longtemps ?
 
 - [ ] Il devient plus négatif
-- [x] Il diminue progressivement, car les gradients d'ions ne sont plus entretenus
+- [x] Il se rapproche progressivement de $0$ mV, car les gradients d'ions ne sont plus entretenus
 - [ ] Il reste parfaitement stable
 - [ ] Il devient un potentiel d'action permanent
 
-> La pompe consomme de l'ATP.
+> La pompe consomme de l'ATP ; sans elle, les fuites de $K^+$ et de $Na^+$ effacent peu à peu les gradients.
+
+## Question
+
+Pourquoi l'influx se propage-t-il beaucoup plus vite sur une fibre myélinisée ?
+
+- [ ] Parce que la myéline produit de l'électricité
+- [x] Parce que le potentiel d'action « saute » d'un nœud de Ranvier à l'autre (conduction saltatoire)
+- [ ] Parce que la fibre myélinisée n'a pas de période réfractaire
+- [ ] Parce que les potentiels d'action y sont plus grands
+
+> La myéline est isolante : le potentiel d'action ne se forme qu'au niveau des nœuds de Ranvier.
+
+## Question
+
+Deux fibres sans myéline ont des diamètres de $1\ \mu$m et $15\ \mu$m. Laquelle conduit l'influx le plus vite ?
+
+- [ ] Celle de $1\ \mu$m
+- [x] Celle de $15\ \mu$m
+- [ ] Elles conduisent à la même vitesse
+- [ ] Aucune ne conduit l'influx
+
+> La vitesse de conduction augmente avec le diamètre de la fibre.
+
+## Question
+
+Sur quel matériel biologique a-t-on réalisé les premiers enregistrements intracellulaires du potentiel d'action ?
+
+- [ ] Le nerf sciatique de grenouille uniquement
+- [x] L'axone géant de calmar, assez gros pour y enfoncer une électrode
+- [ ] Le cerveau humain
+- [ ] La moelle épinière du chien
+
+> Son diamètre atteint près de $1$ mm.
+
+## Question
+
+Pourquoi le potentiel d'action ne repart-il pas en arrière le long de l'axone ?
+
+- [ ] Parce que la myéline l'en empêche
+- [x] Parce que la zone qui vient d'être active est en période réfractaire
+- [ ] Parce que la pompe $Na^+/K^+$ l'arrête
+- [ ] Parce que l'axone est trop court
+
+> Les canaux $Na^+$ de cette zone sont encore inactivés.

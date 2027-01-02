@@ -13,13 +13,13 @@ L’intérieur du neurone est **négatif** par rapport à l’extérieur, au rep
 | $K^+$ | forte concentration | faible | **grande** |
 | $Na^+$ | faible | forte | faible |
 | $Cl^-$ | faible | forte | faible |
-| $A^-$ (protéines) | **piégés** | absents | imperméables |
+| $A^-$ (protéines) | **piégés** | très peu | la membrane ne les laisse pas passer |
 :::
 
 :::formule Schéma légendé — origine de la polarisation
-1. Les anions protéiques $A^-$ restent à l’intérieur → intérieur négatif.
-2. La membrane laisse surtout sortir les $K^+$ → départ de positifs, l’intérieur devient négatif.
-3. La **pompe $Na^+/K^+$** rejette $3$ $Na^+$ et fait entrer $2$ $K^+$, maintenant les gradients.
+1. La membrane laisse surtout sortir les $K^+$ (canaux de fuite) → départ de charges positives.
+2. Les anions protéiques $A^-$ ne peuvent pas suivre → l’intérieur devient négatif.
+3. La **pompe $Na^+/K^+$** rejette $3$ $Na^+$ et fait entrer $2$ $K^+$ (ATP), maintenant les gradients malgré les fuites.
 :::
 
 ## Potentiel d’action
@@ -29,7 +29,7 @@ L’intérieur du neurone est **négatif** par rapport à l’extérieur, au rep
 2. **Stimulus** : déviation locale ; si elle atteint le **seuil** ($\approx -55$ mV)…
 3. **Dépolarisation** : montée brutale à $+30$ mV — canaux $Na^+$ ouverts, $Na^+$ entre.
 4. **Repolarisation** : redescend sous $-70$ mV — canaux $K^+$ ouverts, $K^+$ sort.
-5. **Hyperpolarisation transitoire** puis retour au repos par la pompe $Na^+/K^+$.
+5. **Hyperpolarisation transitoire** (les canaux $K^+$ se ferment lentement) puis retour au repos ; la pompe $Na^+/K^+$ maintient en permanence les gradients.
 :::
 
 :::formule Les trois phases
@@ -37,18 +37,18 @@ L’intérieur du neurone est **négatif** par rapport à l’extérieur, au rep
 | --- | --- | --- | --- |
 | Dépolarisation | canaux $Na^+$ voltage-dépendants | $Na^+$ **entre** | $-70 \to +30$ mV |
 | Repolarisation | canaux $K^+$ ouverts | $K^+$ **sort** | $+30 \to -70$ mV |
-| Retour au repos | pompe $Na^+/K^+$ (ATP) | restaure les gradients | $-70$ mV |
+| Hyperpolarisation puis repos | fermeture lente des canaux $K^+$ | $K^+$ sort encore un peu | $-80 \to -70$ mV |
 :::
 
 :::remarque Propagation
-Le PA se propage de proche en proche : chaque segment dépolarisé déclenche le suivant. L’amplitude reste constante sur tout le trajet : l’influx est **régénéré**, il ne s’affaiblit pas.
+Le PA se propage de proche en proche : chaque segment dépolarisé déclenche le suivant. L’amplitude reste constante sur tout le trajet : l’influx est **régénéré**, il ne s’affaiblit pas. Sur une fibre myélinisée, la conduction est **saltatoire** (de nœud de Ranvier en nœud de Ranvier), donc beaucoup plus rapide ; la vitesse augmente aussi avec le diamètre.
 :::
 
 ## Les deux lois
 
 :::formule Loi du tout ou rien
 $$
-\text{sous le seuil} \to \text{aucune PA} \quad ; \quad \text{au-delà du seuil} \to \text{PA d'amplitude constante}
+\text{sous le seuil} \to \text{aucun PA} \quad ; \quad \text{au-delà du seuil} \to \text{PA d'amplitude constante}
 $$
 Concerne **une fibre** (un neurone).
 :::
@@ -72,9 +72,9 @@ Concerne **l’ensemble** des fibres d’un nerf ou d’un muscle ; la réponse 
 
 :::formule Étapes
 1. Repérer la ligne de repos et sa valeur ($-70$ mV).
-2. Situer le seuil : premier stimulus déclenchant une PA complète.
+2. Situer le seuil : premier stimulus déclenchant un PA complet.
 3. Nommer les phases : dépolarisation puis repolarisation.
-4. Vérifier que toutes les PA au-delà du seuil ont la même amplitude.
+4. Vérifier que tous les PA au-delà du seuil ont la même amplitude.
 5. Si la réponse globale croît avec l’intensité : conclure **recrutement**.
 :::
 
@@ -89,4 +89,5 @@ La pompe $Na^+/K^+$ consomme de l’ATP en permanence : c’est pourquoi le tiss
 - **Dépolarisation** : intérieur devient positif ($Na^+$).
 - **Repolarisation** : retour au négatif ($K^+$).
 - **Pompe $Na^+/K^+$** : $3$ $Na^+$ sortent / $2$ $K^+$ entrent, consomme l’ATP.
-- **PA** : potentiel d’action = influx nerveux.
+- **PA** : potentiel d’action = influx nerveux, d’environ $100$ mV d’amplitude et $1$ à $2$ ms de durée.
+- **Période réfractaire** : environ $1$ ms d’inexcitabilité après un PA.

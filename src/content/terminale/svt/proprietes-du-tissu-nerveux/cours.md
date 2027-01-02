@@ -10,8 +10,8 @@ objectifs:
   - Conductibilité
 ---
 
-:::remarque À quoi ça sert au BAC ?
-Excitabilité et conductibilité sont les deux propriétés fondamentales sur lesquelles repose tout le chapitre de l’influx nerveux. Les sujets demandent de les définir, de les distinguer, et d’interpréter une expérience de stimulation (seuil, latence, fatigue). Une bonne réponse de BAC commence toujours par une définition juste : apprenez-les mot pour mot.
+:::remarque Objectif du chapitre
+Excitabilité et conductibilité sont les deux propriétés fondamentales sur lesquelles repose toute l’étude de l’influx nerveux. Il faut savoir les définir, les distinguer et interpréter une expérience de stimulation (seuil, rhéobase et chronaxie, recrutement, latence, effet d’un anesthésique). Une bonne réponse commence toujours par une définition juste.
 :::
 
 ## Rappel : le tissu nerveux
@@ -34,22 +34,40 @@ L’**excitabilité** est la propriété qu’a un tissu nerveux de **répondre 
 
 Pour qu’un stimulus provoque un influx, il doit être :
 
-1. **D’intensité suffisante** : on parle de **seuil d’excitation** (ou valeur seuil). En dessous, aucune réponse ; au-dessus, réponse maximale.
-2. **De nature adaptée** : le stimulus doit être de type nerveux (électrique, mécanique, thermique, chimique). Une stimulation trop faible en intensité ne déclenche rien.
+1. **D’intensité suffisante** : au moins égale au **seuil d’excitation** (ou intensité liminaire). Pour une fibre isolée : en dessous, aucune réponse ; au-dessus, réponse maximale (tout ou rien).
+2. **De nature adaptée** : un nerf peut être excité par un stimulus électrique, mécanique (pincement), thermique ou chimique. En laboratoire, on préfère le **choc électrique**, dont on règle précisément l’intensité et la durée et qui abîme peu le nerf.
 3. **De durée suffisante** : plus le stimulus est bref, plus il doit être intense.
+4. **D’établissement assez brusque** : un courant qui augmente très lentement peut ne provoquer aucune réponse.
 
-:::formule Loi de la latence
+### Intensité et durée : rhéobase et chronaxie
+
+:::formule Deux grandeurs de l’excitabilité
+- La **rhéobase** est l’intensité minimale d’un courant de **longue durée** capable d’exciter la fibre : c’est le seuil d’intensité.
+- La **chronaxie** est la durée minimale d’un courant d’intensité égale au **double de la rhéobase** pour exciter la fibre.
+
+Plus la chronaxie est **courte**, plus le tissu est **excitable**. Les fibres nerveuses myélinisées ont une chronaxie plus courte que les fibres musculaires.
+:::
+
+:::formule Sommation
+Deux stimuli infraliminaires (sous le seuil), s’ils sont assez **rapprochés** dans le temps, peuvent additionner leurs effets locaux et atteindre le seuil : c’est la **sommation**.
+:::
+
+### Le temps de latence
+
+:::formule Latence et vitesse
+Le **temps de latence** est le délai entre la stimulation et l’apparition de la réponse enregistrée. Sur un nerf, il correspond surtout au **temps de conduction** entre le point stimulé et le point d’enregistrement :
 $$
-\text{latence} = \text{temps de latence} + \text{temps de conduction}
+v = \frac{d}{t}
 $$
-Entre le stimulus et la réponse, on mesure un **temps de latence** : c’est le délai nécessaire à la création et à la propagation de l’influx.
+Si la réponse mesurée est une contraction, il faut y ajouter le temps de passage à la jonction neuromusculaire et le délai propre du muscle.
 :::
 
 :::exemple Mise en évidence en pratique
-Sur une préparation nerveuse (nerf sciatique de grenouille) posée sur un électrode, on délivre un choc électrique :
+Sur une préparation nerf sciatique–muscle gastrocnémien de grenouille, on stimule le nerf par des chocs électriques d’intensité croissante :
 - $1$ V : pas de réponse → sous le seuil ;
-- $2$ V : première contraction visible → **seuil d’excitation** ;
-- $5$ V : contraction maximale, identique à $10$ V → **loi du tout ou rien**.
+- $2$ V : première contraction visible → **seuil d’excitation** des fibres les plus excitables ;
+- de $2$ à $5$ V : contraction de plus en plus forte → **recrutement** de nouvelles fibres nerveuses, donc de nouvelles unités motrices ;
+- $5$ V et $10$ V : contraction maximale identique → toutes les fibres sont recrutées (plateau).
 :::
 
 ### Caractéristiques de la réponse
@@ -57,9 +75,9 @@ Sur une préparation nerveuse (nerf sciatique de grenouille) posée sur un élec
 | Observation | Interprétation |
 | --- | --- |
 | Réponse seulement au-dessus du seuil | seuil d’excitation |
-| Plus l’intensité augmente, plus la réponse est forte (jusqu’à un maximum) | recrutement d’unités motrices |
+| Plus l’intensité augmente, plus la réponse d’un nerf ou d’un muscle est forte (jusqu’à un maximum) | recrutement de fibres aux seuils différents |
 | Réponse identique au-delà d’un certain seuil de chaque fibre | tout ou rien à l’échelle du neurone |
-| Augmentation de la latence si la préparation s’épuise | fatigue, ralentissement de la conduction |
+| Diminution de la réponse et allongement de la latence après des stimulations répétées | fatigue de la préparation (surtout de la jonction neuromusculaire et du muscle) |
 
 :::erreur Attention
 Excitabilité et sensibilité ne sont pas la même chose : la **sensibilité** est la perception consciente d’un stimulus (c’est une fonction), l’**excitabilité** est une propriété du tissu nerveux à y répondre. De même, l’excitabilité ne se limite pas au tissu nerveux : le muscle et le tissu de conduction du cœur sont aussi excitables.
@@ -71,11 +89,11 @@ Excitabilité et sensibilité ne sont pas la même chose : la **sensibilité** e
 La **conductibilité** est la propriété du tissu nerveux de **conduire l’influx nerveux** sur toute la longueur du neurone, sans que son intensité ne s’affaiblisse.
 :::
 
-### Les trois conditions de la conduction
+### Conditions et caractéristiques de la conduction
 
-1. **Intégrité du neurone** : si l’axone est coupé ou démyélinisé, la conduction s’arrête.
-2. **Vitesse de conduction** : elle dépend du **diamètre** de l’axone et de la présence de **myéline** (myélinisé = rapide).
-3. **Continuité spatiale** : l’influx se propage de proche en proche le long de la membrane.
+1. **Intégrité du neurone** : si l’axone est coupé, écrasé, fortement refroidi ou anesthésié, la conduction est bloquée ; une démyélinisation la ralentit ou la bloque.
+2. **Propagation de proche en proche** : l’influx se régénère en chaque point de la membrane, sans s’affaiblir (ou de nœud de Ranvier en nœud de Ranvier sur une fibre myélinisée).
+3. **Vitesse de conduction** : elle dépend du **diamètre** de l’axone, de la présence de **myéline** (myélinisé = rapide) et de la **température**.
 
 :::formule Facteurs de la vitesse de conduction
 $$
@@ -89,7 +107,7 @@ $$
 :::
 
 :::exemple Ce que l’on constate
-Un chat stimulé retire sa patte **après** une certaine latence : c’est le temps nécessaire à la conduction. Si l’on refroidit la préparation, la latence augmente (conduction plus lente) ; si l’on anesthésie localement une partie du nerf, l’influx ne passe plus : la conduction est bloquée, mais le neurone reste vivant si l’anesthésie est réversible.
+Un chat stimulé retire sa patte **après** une certaine latence : c’est le temps nécessaire à la conduction dans les nerfs et au passage des synapses. Si l’on refroidit le nerf, la latence augmente (conduction plus lente) ; si l’on anesthésie localement une partie du nerf, l’influx ne passe plus : la conduction est bloquée, mais le neurone reste vivant et la fonction revient quand l’anesthésique s’élimine.
 :::
 
 ## Exploitation expérimentale
@@ -105,7 +123,8 @@ Un chat stimulé retire sa patte **après** une certaine latence : c’est le te
 ## Ce qu’il faut retenir
 
 - Le tissu nerveux est **excitable** (crée un influx en réponse à un stimulus au-dessus du seuil) et **conductible** (propage l’influx sans perte d’intensité).
-- **Seuil d’excitation** : intensité minimale déclenchant une réponse ; sous le seuil, rien.
-- **Tout ou rien** à l’échelle du neurone ; **recrutement** à l’échelle du muscle (réponse d’autant plus forte que le stimulus est intense).
-- **Vitesse de conduction** : d’autant plus rapide que l’axone est gros et myélinisé (jusqu’à $120$ m/s).
-- **Latence** = temps de création + temps de conduction : elle renseigne sur l’état du trajet nerveux.
+- **Seuil d’excitation** : intensité minimale déclenchant une réponse ; sous le seuil, rien (sauf sommation de stimuli rapprochés).
+- **Rhéobase** (seuil pour un courant long) et **chronaxie** (durée utile à deux fois la rhéobase) : plus la chronaxie est courte, plus le tissu est excitable.
+- **Tout ou rien** à l’échelle d’une fibre ; **recrutement** à l’échelle du nerf ou du muscle (réponse d’autant plus forte que le stimulus est intense, jusqu’à un plateau).
+- **Vitesse de conduction** : d’autant plus rapide que l’axone est gros et myélinisé (jusqu’à $120$ m/s) ; $v = d / t$.
+- **Latence** : délai stimulation → réponse ; elle renseigne sur la vitesse et l’état du trajet nerveux.
