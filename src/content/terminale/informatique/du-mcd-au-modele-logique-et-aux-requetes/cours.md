@@ -31,7 +31,7 @@ NOM_RELATION (**clé primaire**, attribut, …, #clé étrangère)
 :::methode Passer du MCD au MLD
 1. **Chaque entité** devient une relation ; son identifiant devient la **clé primaire**.
 2. **Association hiérarchique (1,1 ou 0,1 d’un côté)** : elle disparaît. On ajoute dans la relation issue de l’entité côté **1,1** une **clé étrangère** qui reprend la clé primaire de l’autre entité.
-3. **Association non hiérarchique (n — n)** : elle devient une **relation** dont la clé primaire est **composée** des clés primaires des entités reliées (qui sont aussi des clés étrangères) ; ses propriétés portées deviennent des attributs.
+3. **Association non hiérarchique (n — n)** : elle devient une **relation** dont la clé primaire est **composée** des clés primaires des entités reliées (qui sont aussi des clés étrangères) ; ses propriétés portées deviennent des attributs. Une association **ternaire** suit la même règle : sa clé réunit les trois identifiants.
 :::
 
 :::exemple Compagnie de bus
@@ -79,6 +79,17 @@ SELECT NumDest, COUNT(*) AS NbVoitures
 FROM VOITURE
 GROUP BY NumDest;
 ```
+:::
+
+:::formule Les compléments utiles de SQL
+| Élément | Rôle |
+| --- | --- |
+| `DISTINCT` | supprime les doublons dans le résultat |
+| `ORDER BY … DESC` | trie par ordre décroissant (`ASC`, croissant, par défaut) |
+| `COUNT`, `SUM`, `AVG`, `MAX`, `MIN` | compter, additionner, faire la moyenne, prendre le maximum ou le minimum |
+| `GROUP BY` | regroupe les lignes pour calculer un total par groupe |
+| `HAVING` | pose une condition sur un groupe (après `GROUP BY`) |
+| `LIKE 'S%'` | sélectionne les textes qui commencent par S |
 :::
 
 :::erreur Erreurs classiques

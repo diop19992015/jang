@@ -18,8 +18,8 @@ prerequis:
   - Notions d’organisation de l’entreprise
 ---
 
-:::remarque Ce que demande le BAC
-L’épreuve d’**informatique de gestion** de STEG (2 heures, coefficient 2) comprend des questions de cours (association hiérarchique, cardinalités, propriété portée) et une **analyse informatique** sur 12 points : établir le **dictionnaire des données**, construire le **MCD**, puis en déduire le **MLD**. En 2025, le cas portait sur une compagnie de bus qui veut gérer ses voitures, ses conducteurs et ses destinations.
+:::remarque Objectif du chapitre
+Savoir mener une **analyse informatique** à partir d’un texte : établir le **dictionnaire des données**, puis construire le **modèle conceptuel des données** (MCD), avec ses entités, ses associations et ses cardinalités. Le chapitre suivant en déduit le modèle logique (MLD).
 :::
 
 ## Le système d’information
@@ -49,7 +49,7 @@ Une **entité** représente un ensemble d’objets de même nature (CONDUCTEUR, 
 :::
 
 :::definition Association
-Une **association** est un lien sémantique entre entités, nommé par un verbe (CONDUIRE, ALLER_À). Elle est **binaire** si elle relie deux entités.
+Une **association** est un lien sémantique entre entités, nommé par un verbe (CONDUIRE, ALLER_À). Elle est **binaire** si elle relie deux entités, **ternaire** si elle en relie trois. Une **occurrence** d’association relie une occurrence de chacune des entités.
 :::
 
 ## Les cardinalités
@@ -75,8 +75,8 @@ Quand les deux cardinalités maximales valent **n**, l’association est **non h
 - CONDUCTEUR (**NumPermis**, PrénomCond, NomCond, AdresseCond, TélCond)
 - VOITURE (**Immat**, DateAchat, NbPlaces)
 - DESTINATION (**NumDest**, NomDest, DistanceDakar)
-- DATE (**DateConduite**)
-- CONDUIRE entre CONDUCTEUR (1,n), VOITURE (1,n) et DATE : un conducteur conduit une ou plusieurs voitures, à des dates différentes.
+- CALENDRIER (**DateConduite**)
+- CONDUIRE, association ternaire entre CONDUCTEUR (1,n), VOITURE (1,n) et CALENDRIER (1,n) : un conducteur conduit une ou plusieurs voitures, à des dates différentes.
 - ALLER_À entre VOITURE (**1,1**) et DESTINATION (**0,n**) : association hiérarchique.
 :::
 

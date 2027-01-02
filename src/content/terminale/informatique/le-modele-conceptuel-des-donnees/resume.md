@@ -22,6 +22,6 @@ prerequis:
 
 - **SI** : collecter, mémoriser, traiter, diffuser. **Merise** : MCD → MLD.
 - **Dictionnaire des données** : code, signification, type, longueur ; ni synonymes, ni polysèmes, ni données calculées.
-- **Entité** avec **identifiant** souligné ; **association** nommée par un verbe.
+- **Entité** avec **identifiant** souligné ; **association** nommée par un verbe, binaire ou ternaire.
 - **Cardinalités** : min et max pour une occurrence de l’entité (0,1 — 1,1 — 0,n — 1,n).
 - **Hiérarchique (CIF)** : une cardinalité max à 1. **Non hiérarchique** : n — n ; peut **porter une propriété** qui dépend des deux identifiants.
