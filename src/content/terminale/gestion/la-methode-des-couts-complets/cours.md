@@ -19,8 +19,8 @@ prerequis:
   - Les pourcentages et la règle de trois
 ---
 
-:::remarque À quoi ça sert au BAC ?
-Le premier dossier de l’épreuve de **gestion comptable et financière** (coefficient 6) commence presque toujours par un **tableau de répartition des charges indirectes** à achever. C’est la base de tous les coûts qui suivent : une erreur ici se propage jusqu’au résultat analytique.
+:::remarque Objectif du chapitre
+Savoir achever un **tableau de répartition des charges indirectes** et calculer le coût des unités d’œuvre. C’est la base de tous les coûts qui suivent : une erreur ici se propage jusqu’au résultat analytique.
 :::
 
 ## Pourquoi une comptabilité analytique ?
@@ -97,7 +97,7 @@ On résout le système, puis on répartit $X$ et $Y$ **en entier** selon les cl�
 :::
 
 :::piege Le contrôle des totaux
-Après la répartition secondaire, les centres auxiliaires doivent être à **zéro**, et la somme des centres principaux doit être **égale** au total des charges indirectes. Fais toujours ce contrôle : il rapporte des points et révèle les erreurs.
+Après la répartition secondaire, les centres auxiliaires doivent être à **zéro**, et la somme des centres principaux doit être **égale** au total des charges indirectes. Fais toujours ce contrôle : il révèle les erreurs.
 :::
 
 ## Unité d’œuvre et coût de l’unité d’œuvre

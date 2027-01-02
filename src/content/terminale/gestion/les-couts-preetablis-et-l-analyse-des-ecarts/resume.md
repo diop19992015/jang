@@ -32,6 +32,6 @@ Positif : défavorable. Négatif : favorable.
 - **MOD** : temps $(T_r - T_p)\,\text{Taux}_p$ ; taux $(\text{Taux}_r - \text{Taux}_p)\,T_r$.
 - **Charges indirectes** : budget, activité, rendement, à partir du **budget flexible** $\text{CF} + \text{CV}_u \times A$.
 
-:::remarque Au BAC
+:::remarque Méthode
 Fiche de coût, tableau comparatif, puis analyse : vérifie toujours que la somme des écarts partiels redonne l’écart global.
 :::

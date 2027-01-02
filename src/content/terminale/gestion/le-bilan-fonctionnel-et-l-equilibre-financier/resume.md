@@ -32,6 +32,6 @@ $$
 - **TN** = trésorerie actif − trésorerie passif : sert de **contrôle**.
 - **Équilibre** : FRNG positif et supérieur au besoin de financement.
 
-:::remarque Au BAC
+:::remarque Méthode
 Bilan fonctionnel, FRNG, BF, TN, contrôle, ratios, puis commentaire en trois ou quatre phrases.
 :::

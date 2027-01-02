@@ -19,8 +19,8 @@ prerequis:
   - Les amortissements et les dépréciations
 ---
 
-:::remarque À quoi ça sert au BAC ?
-Le dossier d’analyse financière demande d’établir le **bilan fonctionnel**, de calculer **FRNG, BF et TN**, puis de juger l’**équilibre financier**. Le contrôle $\text{FRNG} - \text{BF} = \text{TN}$ permet de vérifier tout le travail.
+:::remarque Objectif du chapitre
+Savoir établir le **bilan fonctionnel**, de calculer **FRNG, BF et TN**, puis de juger l’**équilibre financier**. Le contrôle $\text{FRNG} - \text{BF} = \text{TN}$ permet de vérifier tout le travail.
 :::
 
 ## Du bilan comptable au bilan fonctionnel

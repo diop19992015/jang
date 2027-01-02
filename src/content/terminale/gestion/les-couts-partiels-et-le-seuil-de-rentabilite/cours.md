@@ -18,8 +18,8 @@ prerequis:
   - La méthode des coûts complets
 ---
 
-:::remarque À quoi ça sert au BAC ?
-Le **seuil de rentabilité** est une question classique de gestion prévisionnelle : à partir de quel chiffre d’affaires l’entreprise cesse-t-elle de perdre de l’argent ? Le calcul est court, mais le **tableau de résultat différentiel** doit être présenté proprement.
+:::remarque Objectif du chapitre
+Le **seuil de rentabilité** est une question centrale de la gestion prévisionnelle : à partir de quel chiffre d’affaires l’entreprise cesse-t-elle de perdre de l’argent ? Le calcul est court, mais le **tableau de résultat différentiel** doit être présenté proprement.
 :::
 
 ## Charges variables et charges fixes

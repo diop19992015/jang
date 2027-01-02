@@ -58,6 +58,6 @@ Contrôle : $121\,200 + 336\,400 + 231\,800 + 90\,600 = 780\,000$ F, soit le tot
 | Atelier 2 | 231 800 | 950 h | 244 F |
 | Distribution | 90 600 | 4 530 | 20 F |
 
-:::remarque Ce que le correcteur attend
+:::remarque Points clés
 Le tableau complet, les totaux secondaires, la **ligne de contrôle** et un coût d’unité d’œuvre par centre, avec son unité.
 :::

@@ -30,6 +30,6 @@ $$
 - **Marge de sécurité** : CA − SR. **Indice de sécurité** : marge de sécurité ÷ CA.
 - **Levier opérationnel** : MCV ÷ résultat. Plus il est grand, plus le résultat est sensible à l’activité.
 
-:::remarque Au BAC
+:::remarque Méthode
 Tableau de résultat différentiel avec colonne « % du CA », puis SR, point mort et indice de sécurité.
 :::

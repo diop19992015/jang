@@ -33,6 +33,6 @@ $$
 - **Coût de revient** = coût de production des produits **vendus** + distribution.
 - **Résultat analytique** = chiffre d’affaires − coût de revient.
 
-:::remarque Au BAC
+:::remarque Méthode
 Toujours la même présentation : Quantité, Prix unitaire, Montant. Et un schéma technique quantifié en tête de dossier.
 :::

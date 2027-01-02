@@ -34,6 +34,6 @@ $$
 - **Résultat net** = RAO + résultat HAO − participation − impôt.
 - **CAFG** = résultat net + dotations − reprises + VCC − prix de cession.
 
-:::remarque Au BAC
+:::remarque Méthode
 Présente un tableau des soldes, puis **commente** : évolution, part du personnel dans la VA, poids des charges financières.
 :::

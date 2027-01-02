@@ -38,6 +38,6 @@ $$
 $$
 :::
 
-:::remarque Au BAC
-Achever le tableau, puis calculer les coûts d’unité d’œuvre : c’est presque toujours la question 2 du dossier de comptabilité analytique.
+:::remarque Méthode
+Achever le tableau, contrôler les totaux, puis calculer les coûts d’unité d’œuvre, chacun avec son unité.
 :::

@@ -75,4 +75,4 @@ $$
 2\,800\,000 + 50\,000 - 250\,000 - 600\,000 = 2\,000\,000 \text{ F}
 $$
 
-Les deux méthodes concordent. **Commentaire** : les charges de personnel absorbent $3\,500\,000 / 6\,300\,000 \approx 55,6\,\%$ de la valeur ajoutée ; l’entreprise dégage une CAFG de 2 000 000 F pour financer ses investissements.
+Les deux méthodes concordent. **Commentaire** : les charges de personnel absorbent $3\,500\,000 / 6\,300\,000 \approx 55{,}6\,\%$ de la valeur ajoutée ; l’entreprise dégage une CAFG de 2 000 000 F pour financer ses investissements.

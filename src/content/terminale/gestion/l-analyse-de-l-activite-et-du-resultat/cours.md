@@ -19,8 +19,8 @@ prerequis:
   - Les travaux de fin d’exercice (amortissements, dépréciations)
 ---
 
-:::remarque À quoi ça sert au BAC ?
-Le dossier d’**analyse financière** demande souvent d’analyser le **résultat** : calculer les soldes du compte de résultat, la capacité d’autofinancement, puis **commenter**. Les points se gagnent autant sur le commentaire que sur les calculs.
+:::remarque Objectif du chapitre
+Analyser le **résultat** d’une entreprise : calculer les soldes du compte de résultat et la capacité d’autofinancement, puis **commenter**. Le commentaire compte autant que les calculs.
 :::
 
 ## Le compte de résultat en cascade

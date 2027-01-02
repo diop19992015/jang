@@ -19,8 +19,8 @@ prerequis:
   - Coûts de revient et résultat analytique
 ---
 
-:::remarque À quoi ça sert au BAC ?
-Le dossier « coûts préétablis » revient très souvent : remplir une **fiche de coût**, un **tableau comparatif** réel / préétabli, puis **analyser les écarts**. Les formules sont toujours les mêmes ; la difficulté est de prendre la bonne quantité de référence.
+:::remarque Objectif du chapitre
+Savoir remplir une **fiche de coût**, un **tableau comparatif** réel / préétabli, puis **analyser les écarts**. Les formules sont toujours les mêmes ; la difficulté est de prendre la bonne quantité de référence.
 :::
 
 ## Coût préétabli, coût réel, écart

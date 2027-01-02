@@ -18,8 +18,8 @@ prerequis:
   - La méthode des coûts complets (tableau de répartition, coût de l’unité d’œuvre)
 ---
 
-:::remarque À quoi ça sert au BAC ?
-Après le tableau de répartition, le sujet enchaîne les tableaux de **coût d’achat**, d’**inventaire permanent**, de **coût de production**, de **coût de revient** et de **résultat analytique**. Chaque tableau a une présentation attendue : colonnes Quantité, Prix unitaire, Montant.
+:::remarque Objectif du chapitre
+Après le tableau de répartition, on enchaîne les tableaux de **coût d’achat**, d’**inventaire permanent**, de **coût de production**, de **coût de revient** et de **résultat analytique**. Chaque tableau a une présentation attendue : colonnes Quantité, Prix unitaire, Montant.
 :::
 
 ## La hiérarchie des coûts
@@ -52,7 +52,7 @@ Achats : 4 000 kg à 500 F. Centre approvisionnement : 30 F par kg acheté.
 
 ## L’inventaire permanent et le CUMP
 
-Les matières entrent en stock au coût d’achat et sortent à un coût d’évaluation. La méthode la plus courante au BAC est le **coût unitaire moyen pondéré (CUMP)** de fin de période.
+Les matières entrent en stock au coût d’achat et sortent à un coût d’évaluation. La méthode la plus utilisée est le **coût unitaire moyen pondéré (CUMP)** de fin de période.
 
 :::formule CUMP de fin de période
 $$
