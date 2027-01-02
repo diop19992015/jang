@@ -15,7 +15,7 @@ source: https://samacours.com/programmes/terminale/mathematiques
 ---
 
 :::remarque À quoi ça sert au BAC ?
-La géométrie complexe transforme les **questions de configuration** (alignement, milieu, cercle, rotation) en **calculs sur des affixes**. Au BAC, on retrouve les complexes dans les sujets de géométrie du plan : donner l'affixe d'un point, prouver un alignement ou un triangle rectangle, identifier une rotation ou une homothétie $z \mapsto az + b$. La rédaction est courte quand la méthode est en place — c'est un chapitre à fort rendement.
+La géométrie complexe transforme les **questions de configuration** (alignement, milieu, cercle, rotation) en **calculs sur des affixes**. Au BAC, on retrouve les complexes dans les sujets de géométrie du plan : donner l'affixe d'un point, prouver un alignement ou un triangle rectangle, identifier une rotation ou une homothétie $z \mapsto az + b$. La rédaction est courte quand la méthode est en place.
 :::
 
 ## Affixes : rappels
@@ -32,7 +32,12 @@ $$
 
 :::formule Distances et points remarquables
 $$
-AB = |z_B - z_A|, \qquad z_M = \frac{z_A + z_B}{2} \ \text{(milieu de } [AB]), \qquad z_G = \frac{z_A + z_B + z_C}{3} \ \text{(barycentre)}.
+AB = |z_B - z_A|, \qquad z_M = \frac{z_A + z_B}{2} \ \text{(milieu de } [AB]), \qquad z_G = \frac{z_A + z_B + z_C}{3} \ \text{(centre de gravité de } ABC).
+$$
+
+Plus généralement, le barycentre $G$ des points pondérés $(A, \alpha)$ et $(B, \beta)$, avec $\alpha + \beta \neq 0$, a pour affixe
+$$
+z_G = \frac{\alpha z_A + \beta z_B}{\alpha + \beta}.
 $$
 :::
 
@@ -41,7 +46,7 @@ Soient $A(1\,;\,1)$, $B(5\,;\,3)$ : $z_A = 1 + i$, $z_B = 5 + 3i$, donc $z_{\vec
 :::
 
 :::erreur Le piège du signe
-L'affixe de $\vec{AB}$ est toujours $z_B - z_A$ : un inverser de signe fait perdre toutes les questions qui suivent dans la même question BAC.
+L'affixe de $\vec{AB}$ est toujours $z_B - z_A$ : une erreur de signe fausse tous les calculs qui en découlent.
 :::
 
 ## Alignement
@@ -51,9 +56,9 @@ Les points $A$, $B$, $C$ (avec $z_B \neq z_A$) sont **alignés** si et seulement
 $$
 \frac{z_C - z_A}{z_B - z_A} \in \mathbb{R},
 $$
-c'est-à-dire si et seulement si le quotient des affixes des vecteurs $\vec{AC}$ et $\vec{AB}$ est un réel (les deux vecteurs ont même ou sens opposé).
+c'est-à-dire si et seulement si le quotient des affixes des vecteurs $\vec{AC}$ et $\vec{AB}$ est un réel (les deux vecteurs ont même direction, de même sens ou de sens contraires).
 
-Autre formulation équivalente : $\vec{AB}$ et $\vec{AC}$ sont colinéaires $\iff z_{\vec{AC}} \times \overline{z_{\vec{AB}}}$ est un **réel** (partie réelle non nulle possible, partie imaginaire nulle).
+Autre formulation équivalente : $\vec{AB}$ et $\vec{AC}$ sont colinéaires $\iff z_{\vec{AC}} \times \overline{z_{\vec{AB}}}$ est un **réel** (sa partie imaginaire est nulle).
 :::
 
 :::methode Prouver un alignement
@@ -74,6 +79,19 @@ Le quotient étant réel, $A$, $B$ et $C$ sont bien alignés (ce sont les points
 :::
 
 ## Configurations du plan
+
+:::formule Module et argument d'un quotient
+Pour trois points distincts $A$, $B$, $C$ :
+$$
+\left|\frac{z_C - z_A}{z_B - z_A}\right| = \frac{AC}{AB}, \qquad \arg\left(\frac{z_C - z_A}{z_B - z_A}\right) = (\vec{AB}\,,\,\vec{AC}) \quad (\text{mod } 2\pi).
+$$
+
+Conséquences, en notant $q = \dfrac{z_C - z_A}{z_B - z_A}$ :
+- $q$ réel : $A$, $B$, $C$ alignés ;
+- $q$ imaginaire pur : $ABC$ rectangle en $A$ ;
+- $q = i$ ou $q = -i$ : $ABC$ rectangle isocèle en $A$ ;
+- $q = e^{i\pi/3}$ ou $q = e^{-i\pi/3}$ : $ABC$ équilatéral.
+:::
 
 :::formule Triangle rectangle et isocèle
 - $ABC$ **rectangle en $A$** $\iff \vec{AB} \cdot \vec{AC} = 0$, soit $\operatorname{Re}\big(z_{\vec{AB}} \times \overline{z_{\vec{AC}}}\big) = 0$ (la partie réelle du produit du premier par le conjugué du second est nulle).
@@ -117,10 +135,19 @@ Pour $f(z) = az + b$ :
 - $b$ donne le vecteur de **translation**.
 
 Cas particuliers :
-- $a = 1$ : pure **translation** du vecteur $b$ ;
-- $a$ réel positif : **homothétie** (de centre $-\dfrac{b}{a-1}$ si $a \neq 1$) ;
-- $a = e^{i\varphi}$ ($|a| = 1$) : **isométrie directe** (rotation + translation) ;
-- $a = -1$ : $f(z) = b - z$, symétrie centrale (de centre $\dfrac{b}{2}$).
+- $a = 1$ : **translation** de vecteur d'affixe $b$ ;
+- $a$ réel, $a \neq 1$ : **homothétie** de rapport $a$ et de centre d'affixe $\dfrac{b}{1-a}$ ;
+- $|a| = 1$, $a \neq 1$ : **rotation** d'angle $\operatorname{Arg}(a)$ et de centre d'affixe $\dfrac{b}{1-a}$ ;
+- $a = -1$ : $f(z) = b - z$, symétrie centrale de centre d'affixe $\dfrac{b}{2}$.
+:::
+
+:::formule Écritures complexes à connaître
+Soit $\Omega$ un point d'affixe $\omega$.
+- Rotation de centre $\Omega$ et d'angle $\theta$ : $z' - \omega = e^{i\theta}(z - \omega)$.
+- Homothétie de centre $\Omega$ et de rapport $k$ ($k$ réel non nul) : $z' - \omega = k(z - \omega)$.
+- Similitude directe de centre $\Omega$, de rapport $k > 0$ et d'angle $\theta$ : $z' - \omega = k\,e^{i\theta}(z - \omega)$.
+
+Exemple : la rotation de centre $\Omega(1\,;\,0)$ et d'angle $\dfrac{\pi}{2}$ s'écrit $z' - 1 = i(z - 1)$, soit $z' = iz + 1 - i$.
 :::
 
 :::methode Identifier une transformation
@@ -141,7 +168,7 @@ Point fixe : $z^* = \dfrac{b}{1 - a} = \dfrac{2}{1 - (1+i)} = \dfrac{2}{-i} = 2i
 :::formule Image d'une figure
 - L'image d'un **cercle** de centre $a$ et rayon $r$ par $f(z) = az + b$ est le cercle de centre $f(a)$ et de rayon $|a|\,r$.
 - L'image d'un **segment** $[AB]$ est le segment $[f(A)f(B)]$, dont la longueur est multipliée par $|a|$.
-- Les angles entre droites sont **conservés** (c'est la définition d'une similitude).
+- Une similitude directe **conserve les angles orientés** et multiplie toutes les distances par $|a|$ (donc conserve les rapports de distances).
 :::
 
 :::exemple Image d'un cercle
@@ -149,13 +176,14 @@ Le cercle $\mathcal{C}$ de centre $C(1\,;\,0)$ et de rayon $3$ a pour image par 
 :::
 
 :::piege Rotation seule ou rotation + homothétie ?
-Le facteur $|a|$ change les **longueurs** : si $|a| \neq 1$, ce n'est **pas** une simple rotation. Dire « $f$ est une rotation d'angle $\operatorname{Arg}(a)$ » sans mentionner l'homothétie (quand $|a| \neq 1$) fait perdre le point d'interprétation.
+Le facteur $|a|$ change les **longueurs** : si $|a| \neq 1$, ce n'est **pas** une simple rotation. Dire « $f$ est une rotation d'angle $\operatorname{Arg}(a)$ » sans mentionner le rapport $|a|$ (quand $|a| \neq 1$) est faux.
 :::
 
 ## Ce qu'il faut retenir
 
-- Affixe de $\vec{AB}$ : $z_B - z_A$ ; distance $AB = |z_B - z_A|$ ; milieu : $\dfrac{z_A + z_B}{2}$ ; barycentre : $\dfrac{z_A + z_B + z_C}{3}$.
-- $A$, $B$, $C$ alignés $\iff \dfrac{z_C - z_A}{z_B - z_A} \in \mathbb{R}$.
+- Affixe de $\vec{AB}$ : $z_B - z_A$ ; distance $AB = |z_B - z_A|$ ; milieu : $\dfrac{z_A + z_B}{2}$ ; centre de gravité : $\dfrac{z_A + z_B + z_C}{3}$.
+- $A$, $B$, $C$ alignés $\iff \dfrac{z_C - z_A}{z_B - z_A} \in \mathbb{R}$ ; module du quotient $= \dfrac{AC}{AB}$, argument $= (\vec{AB}, \vec{AC})$.
+- Rotation de centre $\omega$ et d'angle $\theta$ : $z' - \omega = e^{i\theta}(z - \omega)$ ; homothétie : $z' - \omega = k(z - \omega)$.
 - Rectangle en $A$ $\iff \operatorname{Re}\big(z_{\vec{AB}}\,\overline{z_{\vec{AC}}}\big) = 0$ ; isocèle en $A$ $\iff |z_B - z_A| = |z_C - z_A|$.
 - $|z - a| = r$ : cercle de centre $a$ et rayon $r$ ; $|z - z_A| = |z - z_B|$ : médiatrice.
 - $f(z) = az + b$ avec $a = \rho e^{i\varphi}$ : rotation d'angle $\varphi$, homothétie de rapport $\rho$, translation $b$ — une **similitude directe** ; point fixe $\dfrac{b}{1 - a}$ si $a \neq 1$.

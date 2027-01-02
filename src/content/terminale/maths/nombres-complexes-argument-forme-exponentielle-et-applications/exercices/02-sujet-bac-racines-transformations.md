@@ -24,7 +24,7 @@ On considère le complexe $z_0 = 1 + i\sqrt{3}$.
 
 **Partie C — Transformations du plan**
 
-5. On considère la transformation $f$ définie par $f(z) = iz + (1+i)$. Décomposer $f$ en rotation, homothétie et translation, puis déterminer l'affixe du point image de $A$ d'affixe $z_A = 1$.
+5. On considère la transformation $f$ définie par $f(z) = iz + (1+i)$. Déterminer la nature de $f$ et ses éléments caractéristiques, puis l'affixe du point image de $A$ d'affixe $z_A = 1$.
 
 6. Soit $\mathcal{C}$ le lieu des points $M$ d'affixe $z$ vérifiant $|z - (1+i)| = 2$. Déterminer l'équation du lieu $\mathcal{C}'$ des images des points de $\mathcal{C}$ par la transformation $g$ définie par $g(z) = -z + 4$.
 
@@ -87,17 +87,19 @@ Les solutions sont $z = 2+3i$ et $z = 2-3i$.
 1. une **rotation d'angle $\dfrac{\pi}{2}$ autour de l'origine** (car $|a| = 1$, il n'y a pas d'homothétie : le rapport est $1$) ;
 2. une **translation du vecteur d'affixe $b = 1+i$**.
 
+Comme $a \neq 1$, $f$ a un unique point fixe, d'affixe $\omega = \dfrac{b}{1 - a} = \dfrac{1+i}{1-i} = \dfrac{(1+i)^2}{2} = i$. Donc $f$ est la **rotation de centre $\Omega(0\,;\,1)$ et d'angle $\dfrac{\pi}{2}$** : $f(z) - i = i(z - i)$.
+
 Image de $A$ :
 
 $$
 f(1) = i \times 1 + (1+i) = 1 + 2i.
 $$
 
-L'image de $A$ est donc le point $A'$ de coordonnées $(1\,;\,2)$.
+L'image de $A$ est donc le point $A'$ de coordonnées $(1\,;\,2)$. Contrôle : $\Omega A = |1 - i| = \sqrt{2}$ et $\Omega A' = |1 + 2i - i| = |1 + i| = \sqrt{2}$.
 
-**6.** $\mathcal{C}$ est le cercle de centre $C$ d'affixe $z_C = 1+i$ et de rayon $2$. La transformation $g(z) = -z + 4$ s'écrit $g(z) = a z + b$ avec $a = -1 = e^{i\pi}$ et $b = 4$ : c'est une **rotation d'angle $\pi$ autour de $O$** (symétrie centrale) composée d'une translation.
+**6.** $\mathcal{C}$ est le cercle de centre $C$ d'affixe $z_C = 1+i$ et de rayon $2$. La transformation $g(z) = -z + 4$ s'écrit $g(z) = a z + b$ avec $a = -1 = e^{i\pi}$ et $b = 4$ : c'est la composée de la symétrie centrale de centre $O$ et d'une translation. Son point fixe a pour affixe $\dfrac{4}{1 - (-1)} = 2$ : $g$ est la **symétrie centrale de centre $\Omega'(2\,;\,0)$**.
 
-Un tel $g$ est une isométrie du plan (composition de deux isométries) : elle transforme un cercle en un cercle de **même rayon**, de centre l'image du centre.
+Une symétrie centrale est une isométrie : elle transforme un cercle en un cercle de **même rayon**, de centre l'image du centre.
 
 Centre image : $g(z_C) = -(1+i) + 4 = 3 - i$.
 
@@ -110,5 +112,5 @@ $$
 Vérification directe : si $w = g(z)$, alors $z = 4 - w$ et l'équation $|z - (1+i)| = 2$ devient $|4 - w - 1 - i| = 2$, c'est-à-dire $|w - (3-i)| = 2$. $\checkmark$
 
 :::remarque Barème indicatif (10 points)
-Partie A : 4 points ($1{,}5 + 1 + 1{,}5$). Partie B : 2 points ($1{,}5 + 0{,}5$ pour la vérification). Partie C : 4 points ($2 + 1 + 1$). L'oubli des valeurs de $k$ à la question 3 fait perdre la moitié des points ; un centre mal calculé à la question 6 (signe oublié dans $g(z_C)$) ou un rayon modifié à tort annule cette question.
+Partie A : 4 points ($1{,}5 + 1 + 1{,}5$). Partie B : 2 points. Partie C : 4 points ($2 + 2$).
 :::

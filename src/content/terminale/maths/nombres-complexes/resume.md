@@ -62,7 +62,13 @@ $$
 az^2 + bz + c = 0 \ (a \neq 0) \Rightarrow z = \frac{-b \pm \sqrt{\Delta}}{2a}, \qquad \Delta = b^2 - 4ac
 $$
 
-Coefficients réels et $\Delta < 0$ : $z = \dfrac{-b \pm i\sqrt{-\Delta}}{2a}$ (deux solutions conjuguées).
+Coefficients réels et $\Delta < 0$ : $z = \dfrac{-b \pm i\sqrt{-\Delta}}{2a}$ (deux solutions conjuguées). Cas général : $z = \dfrac{-b \pm \delta}{2a}$ où $\delta^2 = \Delta$ ($\delta$ obtenu avec $x^2 - y^2 = \operatorname{Re}\Delta$, $x^2 + y^2 = |\Delta|$, $2xy = \operatorname{Im}\Delta$).
+:::
+
+:::formule Formules d'Euler
+$$
+\cos\theta = \frac{e^{i\theta} + e^{-i\theta}}{2}, \qquad \sin\theta = \frac{e^{i\theta} - e^{-i\theta}}{2i}
+$$
 :::
 
 ## Méthode express

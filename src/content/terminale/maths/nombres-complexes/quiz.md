@@ -178,3 +178,47 @@ Que vaut $e^{i\pi} + 1$ ?
 - [ ] $i$
 
 > C'est l'identité d'Euler, puisque $e^{i\pi} = -1$.
+
+## Question
+
+Quelles sont les racines carrées complexes de $3 + 4i$ ?
+
+- [ ] $\sqrt{3} + 2i$ et $-\sqrt{3} - 2i$
+- [x] $2 + i$ et $-2 - i$
+- [ ] $1 + 2i$ et $-1 - 2i$
+- [ ] $2 - i$ et $-2 + i$
+
+> $(2 + i)^2 = 4 + 4i - 1 = 3 + 4i$ ; l'autre racine est l'opposée.
+
+## Question
+
+Quelle formule d'Euler est correcte ?
+
+- [ ] $\cos\theta = \dfrac{e^{i\theta} - e^{-i\theta}}{2}$
+- [x] $\cos\theta = \dfrac{e^{i\theta} + e^{-i\theta}}{2}$
+- [ ] $\sin\theta = \dfrac{e^{i\theta} + e^{-i\theta}}{2i}$
+- [ ] $\sin\theta = \dfrac{e^{i\theta} - e^{-i\theta}}{2}$
+
+> $e^{i\theta} + e^{-i\theta} = (\cos\theta + i\sin\theta) + (\cos\theta - i\sin\theta) = 2\cos\theta$.
+
+## Question
+
+Si $\arg z_1 = \dfrac{\pi}{3}$ et $\arg z_2 = \dfrac{\pi}{4}$, quel est un argument de $\dfrac{z_1}{z_2}$ ?
+
+- [ ] $\dfrac{7\pi}{12}$
+- [x] $\dfrac{\pi}{12}$
+- [ ] $\dfrac{4}{3}$
+- [ ] $\dfrac{\pi^2}{12}$
+
+> $\arg\dfrac{z_1}{z_2} = \arg z_1 - \arg z_2 = \dfrac{\pi}{3} - \dfrac{\pi}{4} = \dfrac{\pi}{12}$ (modulo $2\pi$).
+
+## Question
+
+Pour un complexe $z$ de module $1$, que vaut $\overline{z}$ ?
+
+- [ ] $-z$
+- [x] $\dfrac{1}{z}$
+- [ ] $z$
+- [ ] $z^2$
+
+> $z\overline{z} = |z|^2 = 1$, donc $\overline{z} = \dfrac{1}{z}$.

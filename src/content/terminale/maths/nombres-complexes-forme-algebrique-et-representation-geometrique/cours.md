@@ -15,19 +15,17 @@ source: https://samacours.com/programmes/terminale/mathematiques
 ---
 
 :::remarque À quoi ça sert au BAC ?
-Les nombres complexes sont le **pont entre l'algèbre et la géométrie** : calculer un conjugué et un module, donner l'affixe d'un point ou d'un vecteur, écrire l'équation d'un cercle sous forme complexe sont des questions courtes qui reviennent chaque année. C'est aussi l'entrée des chapitres suivants (argument, forme exponentielle, transformation du plan) et un outil précieux pour les modèles physiques en série S.
+Les nombres complexes sont le **pont entre l'algèbre et la géométrie** : calculer un conjugué et un module, donner l'affixe d'un point ou d'un vecteur, écrire l'équation d'un cercle sous forme complexe sont des questions courtes fréquentes. C'est aussi l'entrée des chapitres suivants (argument, forme exponentielle, transformations du plan).
 :::
 
 ## Le corps des nombres complexes
 
 :::definition L'unité imaginaire
-On appelle $i$ le **nombre complexe** de partie réelle $0$ et de partie imaginaire $1$, qui vérifie :
+On admet qu'il existe un ensemble, noté $\mathbb{C}$ et appelé ensemble des **nombres complexes**, qui contient $\mathbb{R}$, qui est muni d'une addition et d'une multiplication prolongeant celles de $\mathbb{R}$ (avec les mêmes règles de calcul), et qui contient un nombre $i$ tel que
 
 $$
 i^2 = -1.
 $$
-
-L'ensemble des nombres complexes est noté $\mathbb{C}$ ; on a $\mathbb{R} \subset \mathbb{C}$.
 :::
 
 :::definition Forme algébrique
@@ -47,7 +45,7 @@ Pour $z = 3 + 5i$, on a $\operatorname{Re}(z) = 3$ et $\operatorname{Im}(z) = 5$
 :::exemple Résoudre une équation dans $\mathbb{C}$
 Résoudre $z^2 + 4 = 0$ dans $\mathbb{C}$.
 
-L'équation s'écrit $z^2 = -4 = 4 \times (-1) = 4i^2$, donc $z = \pm 2i$. Les deux solutions $2i$ et $-2i$ sont conjuguées l'une de l'autre : aucune n'est réelle, ce qui prouve que $\mathbb{R}$ n'est pas stable pour la racine carrée.
+L'équation s'écrit $z^2 = -4 = 4i^2 = (2i)^2$, donc $(z - 2i)(z + 2i) = 0$ et $z = 2i$ ou $z = -2i$. Les deux solutions sont conjuguées l'une de l'autre ; aucune n'est réelle : l'équation, sans solution dans $\mathbb{R}$, en a deux dans $\mathbb{C}$.
 :::
 
 ## Égalité et opérations
@@ -81,7 +79,22 @@ $$
 (2+3i)(1-2i) = 2 - 4i + 3i - 6i^2 = 2 - i + 6 = 8 - i.
 $$
 
-De même, $\dfrac{1}{1+i} = \dfrac{1-i}{(1+i)(1-i)} = \dfrac{1-i}{1+1} = \dfrac{1}{2} - \dfrac{i}{2}$ : on **rationalise** en multipliant par le conjugué du dénominateur.
+De même, $\dfrac{1}{1+i} = \dfrac{1-i}{(1+i)(1-i)} = \dfrac{1-i}{1+1} = \dfrac{1}{2} - \dfrac{i}{2}$ : on multiplie numérateur et dénominateur par le conjugué du dénominateur.
+:::
+
+:::formule Puissances de $i$
+$$
+i^0 = 1, \qquad i^1 = i, \qquad i^2 = -1, \qquad i^3 = -i, \qquad i^4 = 1.
+$$
+
+Les puissances de $i$ se répètent de $4$ en $4$ : $i^{4k} = 1$, $i^{4k+1} = i$, $i^{4k+2} = -1$, $i^{4k+3} = -i$. Exemple : $i^{23} = i^{4 \times 5 + 3} = -i$.
+:::
+
+:::formule Inverse d'un complexe non nul
+Pour $z = x + iy \neq 0$ :
+$$
+\frac{1}{z} = \frac{\overline{z}}{z\,\overline{z}} = \frac{x - iy}{x^2 + y^2}.
+$$
 :::
 
 ## Conjugué
@@ -148,6 +161,10 @@ Pour $z = 1+i$ et $t = 2-i$ : $z+t = 3+i$ donc $|z+t| = \sqrt{10} \approx 3{,}16
 Dans le plan complexe, le complexe $z = x+iy$ est l'**affixe** du point $M$ de coordonnées $(x\,;\,y)$ : on dit que $z$ est l'affixe de $M$ et que $M$ est le point représentatif de $z$.
 
 L'**origine** $O$ a pour affixe $0$, le point $I(1\,;\,0)$ a pour affixe $1$.
+
+- Les points de l'**axe des abscisses** (axe réel) ont pour affixes les réels.
+- Les points de l'**axe des ordonnées** (axe imaginaire) ont pour affixes les imaginaires purs $iy$.
+- Les points d'affixes $z$ et $\overline{z}$ sont symétriques par rapport à l'axe réel ; ceux d'affixes $z$ et $-z$ sont symétriques par rapport à $O$.
 :::
 
 :::definition Affixe d'un vecteur
@@ -163,7 +180,8 @@ différence des affixes de ses extrémités. Cette affixe ne dépend que du vect
 :::formule Formules géométriques en complexe
 - **Distance** : $AB = |z_B - z_A|$.
 - **Milieu** : si $M$ est le milieu de $[AB]$, alors $z_M = \dfrac{z_A + z_B}{2}$.
-- **Barycentre** : $z_G = \dfrac{z_A + z_B + z_C}{3}$ pour le barycentre du triangle $ABC$.
+- **Centre de gravité** : $z_G = \dfrac{z_A + z_B + z_C}{3}$ pour le centre de gravité du triangle $ABC$.
+- **Somme** : l'affixe de $\vec{u} + \vec{v}$ est la somme des affixes de $\vec{u}$ et $\vec{v}$, et celle de $\lambda\vec{u}$ est $\lambda z_{\vec{u}}$ ($\lambda$ réel).
 - **Égalité de vecteurs** : $\vec{AB} = \vec{DC} \iff z_B - z_A = z_C - z_D$.
 - **Alignement** : $A$, $B$ et $C$ sont alignés $\iff \dfrac{z_C - z_A}{z_B - z_A} \in \mathbb{R}$ (avec $z_B \neq z_A$).
 :::
@@ -205,7 +223,7 @@ Exemple : translation du vecteur $\vec{u}$ d'affixe $2+i$ appliquée au point d'
 :::
 
 :::piege Ne pas inverser la différence
-L'affixe de $\vec{AB}$ est $z_B - z_A$ (arrivée **moins** départ) et jamais $z_A - z_B$. Une erreur de signe fait perdre le point de toute la question géométrique suivante.
+L'affixe de $\vec{AB}$ est $z_B - z_A$ (arrivée **moins** départ) et jamais $z_A - z_B$, qui est l'affixe de $\vec{BA}$. Une erreur de signe fausse tous les calculs qui suivent.
 :::
 
 ## Ce qu'il faut retenir
@@ -214,6 +232,7 @@ L'affixe de $\vec{AB}$ est $z_B - z_A$ (arrivée **moins** départ) et jamais $z
 - $z = t \iff$ parties réelles égales et parties imaginaires égales.
 - $\overline{z} = x - iy$ ; $z\overline{z} = |z|^2$ ; $z$ réel $\iff \overline{z} = z$.
 - $|z| = \sqrt{x^2+y^2} \geq 0$ ; $|z_1z_2| = |z_1||z_2|$ ; $|z_1+z_2| \leq |z_1|+|z_2|$.
-- Division : multiplier numérateur et dénominateur par le conjugué du dénominateur.
+- Division : multiplier numérateur et dénominateur par le conjugué du dénominateur ; $\dfrac{1}{z} = \dfrac{\overline{z}}{|z|^2}$.
+- Puissances de $i$ : cycle $i, -1, -i, 1$ de période $4$.
 - Affixe de $\vec{AB}$ : $z_B - z_A$ ; distance $AB = |z_B - z_A|$ ; milieu : $\dfrac{z_A+z_B}{2}$.
 - $|z - a| = r$ : cercle de centre $a$ et rayon $r$.

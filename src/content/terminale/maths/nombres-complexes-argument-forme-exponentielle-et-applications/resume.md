@@ -60,7 +60,9 @@ $$
 :::formule Transformation $z \mapsto az + b$
 Avec $a = \rho\,e^{i\varphi}$ : rotation d'angle $\varphi$ autour de $O$, puis homothétie de rapport $\rho$, puis translation du vecteur d'affixe $b$ — une **similitude directe**.
 
-Cas particuliers : $e^{i\varphi}z$ = rotation ; $-z$ = symétrie centrale ; $\rho z$ = homothétie ; $z+b$ = translation.
+Si $a \neq 1$ : centre $\omega = \dfrac{b}{1-a}$, rapport $|a|$, angle $\operatorname{Arg}(a)$ ; rotation si $|a| = 1$, homothétie si $a$ réel. Si $a = 1$ : translation.
+
+Cas particuliers : $e^{i\varphi}z$ = rotation de centre $O$ ; $-z$ = symétrie centrale de centre $O$ ; $\rho z$ = homothétie de centre $O$ ; $z+b$ = translation.
 :::
 
 ## Méthode express
@@ -70,7 +72,7 @@ Cas particuliers : $e^{i\varphi}z$ = rotation ; $-z$ = symétrie centrale ; $\rh
 3. **Calculer $z^n$** : $(r e^{i\theta})^n = r^n e^{in\theta}$, puis revenir à la forme algébrique si besoin.
 4. **Résoudre $z^n = a$** : écrire $a = |a| e^{i\operatorname{Arg}(a)}$, puis $u_k = |a|^{1/n} e^{i(\operatorname{Arg}(a)+2k\pi)/n}$ pour $k = 0, \dots, n-1$.
 5. **Résoudre $az^2+bz+c=0$ avec $\Delta < 0$** : $z = \dfrac{-b \pm i\sqrt{-\Delta}}{2a}$ (solutions conjuguées).
-6. **Reconnaître $z \mapsto az+b$** : $|a|$ = rapport d'homothétie, $\operatorname{Arg}(a)$ = angle de rotation, $b$ = translation.
+6. **Reconnaître $z \mapsto az+b$** : si $a = 1$, translation ; sinon centre $\omega = \dfrac{b}{1-a}$, rapport $|a|$, angle $\operatorname{Arg}(a)$.
 
 :::erreur Les erreurs qui coûtent des points
 - Donner $\operatorname{Arg}(z)$ hors de $]\!-\pi\,;\,\pi]$ (par exemple $+\dfrac{5\pi}{4}$ au lieu de $-\dfrac{3\pi}{4}$).

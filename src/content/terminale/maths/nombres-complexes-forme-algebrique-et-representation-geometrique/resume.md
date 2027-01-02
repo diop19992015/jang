@@ -45,7 +45,8 @@ $$
 
 - $\overline{\overline{z}} = z$ et $\overline{z_1z_2} = \overline{z_1}\,\overline{z_2}$ ;
 - $z$ réel $\iff \overline{z} = z$ ; $z$ purement imaginaire $\iff \overline{z} = -z$ ;
-- $|z_1z_2| = |z_1||z_2|$ et $|z_1+z_2| \leq |z_1|+|z_2|$.
+- $|z_1z_2| = |z_1||z_2|$ et $|z_1+z_2| \leq |z_1|+|z_2|$ ;
+- $\dfrac{1}{z} = \dfrac{\overline{z}}{|z|^2}$ ; puissances de $i$ : $i^2 = -1$, $i^3 = -i$, $i^4 = 1$, puis le cycle recommence.
 :::
 
 :::formule Affixes et géométrie

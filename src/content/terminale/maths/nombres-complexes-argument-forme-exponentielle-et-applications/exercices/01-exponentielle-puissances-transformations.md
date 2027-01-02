@@ -29,7 +29,7 @@ indices:
 
 **Partie A**
 
-**1.** Pour $z_1 = -1+i$ : module $r_1 = \sqrt{1+1} = \sqrt{2}$, et $\cos\theta = \sin\theta = -\dfrac{1}{\sqrt{2}} = -\dfrac{\sqrt{2}}{2}$ avec le point $(-1\,;\,1)$ dans le deuxième quadrant, donc $\operatorname{Arg}(z_1) = \dfrac{3\pi}{4}$. Ainsi
+**1.** Pour $z_1 = -1+i$ : module $r_1 = \sqrt{1+1} = \sqrt{2}$, et $\cos\theta = -\dfrac{1}{\sqrt{2}} = -\dfrac{\sqrt{2}}{2}$, $\sin\theta = \dfrac{\sqrt{2}}{2}$, avec le point $(-1\,;\,1)$ dans le deuxième quadrant, donc $\operatorname{Arg}(z_1) = \dfrac{3\pi}{4}$. Ainsi
 
 $$
 z_1 = \sqrt{2}\,e^{i3\pi/4}.
@@ -97,8 +97,8 @@ $$
 
 L'image de $z_0 = 1+i$ a pour affixe $1+i$ : ce point est un point **fixe** de $f$, puisque $f(z_0) = z_0$.
 
-Géométriquement, $f$ est la composition d'une **rotation d'angle $\dfrac{\pi}{2}$ autour de $O$** (car $|i| = 1$, il n'y a pas d'homothétie) et d'une **translation du vecteur d'affixe $2$**.
+Géométriquement, $f$ est la composée de la **rotation d'angle $\dfrac{\pi}{2}$ autour de $O$** (car $|i| = 1$, il n'y a pas d'homothétie) et de la **translation de vecteur d'affixe $2$**. Comme $a = i \neq 1$, c'est une **rotation** d'angle $\dfrac{\pi}{2}$ dont le centre est le point fixe $\omega = \dfrac{2}{1 - i} = \dfrac{2(1+i)}{2} = 1 + i$ : on retrouve que $z_0 = 1 + i$ est invariant.
 
 :::remarque Lire une transformation $z \mapsto az + b$
-Le module de $a$ donne le rapport d'homothétie ($|i| = 1$ : aucune dilatation), l'argument de $a$ donne l'angle de rotation ($\operatorname{Arg}(i) = \dfrac{\pi}{2}$), et $b$ donne le vecteur de translation ($b = 2$).
+Le module de $a$ donne le rapport ($|i| = 1$ : aucune dilatation), l'argument de $a$ donne l'angle ($\operatorname{Arg}(i) = \dfrac{\pi}{2}$), et, si $a \neq 1$, le centre est le point fixe d'affixe $\dfrac{b}{1-a}$.
 :::

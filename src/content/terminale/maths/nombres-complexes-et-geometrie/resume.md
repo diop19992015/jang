@@ -26,6 +26,8 @@ $\vec{AB} = \vec{DC} \iff z_B - z_A = z_C - z_D$.
 
 :::formule Alignement
 $A$, $B$, $C$ alignés (avec $z_B \neq z_A$) $\iff \dfrac{z_C - z_A}{z_B - z_A} \in \mathbb{R}$.
+
+Plus généralement, $\left|\dfrac{z_C - z_A}{z_B - z_A}\right| = \dfrac{AC}{AB}$ et $\arg\dfrac{z_C - z_A}{z_B - z_A} = (\vec{AB}, \vec{AC})$ : quotient imaginaire pur $\Rightarrow$ rectangle en $A$ ; $\pm i$ $\Rightarrow$ rectangle isocèle ; $e^{\pm i\pi/3}$ $\Rightarrow$ équilatéral.
 :::
 
 :::formule Configurations
@@ -40,7 +42,8 @@ Avec $a = \rho\,e^{i\varphi}$ : rotation d'angle $\varphi$, homothétie de rappo
 
 - $|a|$ : rapport ; $\operatorname{Arg}(a)$ : angle ; $b$ : translation ;
 - point fixe (si $a \neq 1$) : $z^* = \dfrac{b}{1 - a}$ ;
-- $|a| = 1$ : isométrie directe (pas de dilatation) ;
+- $|a| = 1$, $a \neq 1$ : rotation de centre $z^*$ ; $a$ réel, $a \neq 1$ : homothétie de centre $z^*$ ; $a = 1$ : translation ;
+- rotation de centre $\omega$, angle $\theta$ : $z' - \omega = e^{i\theta}(z - \omega)$ ;
 - image d'un cercle (centre $C$, rayon $r$) : cercle de centre $f(C)$ et rayon $|a|\,r$.
 :::
 

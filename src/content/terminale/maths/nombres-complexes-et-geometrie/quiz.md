@@ -45,7 +45,7 @@ La transformation $f$ définie par $f(z) = iz + 2$ est :
 - [x] une rotation d'angle $\dfrac{\pi}{2}$ autour de l'origine, suivie d'une translation du vecteur d'affixe $2$.
 - [ ] une rotation d'angle $2$ autour de l'origine.
 
-> Ici $a = i = e^{i\pi/2}$ : $|a| = 1$ (aucune homothétie, le rapport vaut $1$) et $\operatorname{Arg}(a) = \dfrac{\pi}{2}$ (rotation d'un quart de tour). Le terme constant $b = 2$ ajoute la translation. Ce n'est pas une « simple translation » puisque $a \neq 1$, ni une homothétie puisque l'argument de $a$ est non nul.
+> Ici $a = i = e^{i\pi/2}$ : $|a| = 1$ (aucune homothétie, le rapport vaut $1$) et $\operatorname{Arg}(a) = \dfrac{\pi}{2}$ (rotation d'un quart de tour). Le terme constant $b = 2$ ajoute la translation. Ce n'est pas une « simple translation » puisque $a \neq 1$, ni une homothétie puisque l'argument de $a$ est non nul. Au total, $f$ est la rotation d'angle $\dfrac{\pi}{2}$ de centre le point fixe d'affixe $\dfrac{2}{1-i} = 1 + i$.
 
 ## Question
 
@@ -178,3 +178,47 @@ Quelle est l'écriture complexe de l'homothétie de centre $O$ et de rapport $3$
 - [ ] $z' = \dfrac{z}{3}$
 
 > Le rapport réel $3$ n'introduit aucune rotation.
+
+## Question
+
+Quelle est l'écriture complexe de la rotation de centre $\Omega$ d'affixe $\omega$ et d'angle $\theta$ ?
+
+- [ ] $z' = e^{i\theta}z + \omega$
+- [x] $z' - \omega = e^{i\theta}(z - \omega)$
+- [ ] $z' = \omega\,e^{i\theta}z$
+- [ ] $z' - \omega = \theta(z - \omega)$
+
+> Le centre est invariant et le vecteur $\vec{\Omega M}$ tourne de l'angle $\theta$.
+
+## Question
+
+Si $\dfrac{z_C - z_A}{z_B - z_A} = 3i$, que peut-on dire du triangle $ABC$ ?
+
+- [ ] Il est équilatéral
+- [x] Il est rectangle en $A$, avec $AC = 3AB$
+- [ ] Il est isocèle en $A$
+- [ ] $A$, $B$, $C$ sont alignés
+
+> Le quotient est imaginaire pur : l'angle $(\vec{AB}, \vec{AC})$ vaut $\dfrac{\pi}{2}$, et son module $3$ donne $\dfrac{AC}{AB} = 3$.
+
+## Question
+
+Quel est le centre de la similitude $f(z) = (1 + i)z + 2$ ?
+
+- [ ] Le point d'affixe $2$
+- [ ] Le point d'affixe $-2$
+- [x] Le point d'affixe $2i$
+- [ ] L'origine
+
+> Le centre est le point fixe : $\dfrac{2}{1 - (1 + i)} = \dfrac{2}{-i} = 2i$.
+
+## Question
+
+Quelle est l'affixe du centre de gravité du triangle de sommets d'affixes $0$, $3$ et $3i$ ?
+
+- [ ] $3 + 3i$
+- [x] $1 + i$
+- [ ] $\dfrac{3 + 3i}{2}$
+- [ ] $2 + 2i$
+
+> $z_G = \dfrac{0 + 3 + 3i}{3} = 1 + i$.

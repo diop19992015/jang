@@ -129,5 +129,5 @@ u^2 + 4 = 6 + 2i\sqrt{3}.
 $$
 
 :::remarque Barème indicatif (10 points)
-Partie A : 3 points ($1{,}5 + 1{,}5$). Partie B : 2 points. Partie C : 3 points ($1{,}5 + 1{,}5$). Partie D : 2 points. Oublier un des trois facteurs $e^{i2k\pi/3}$ à la question 3 fait perdre la moitié des points ; l'argument hors de $]\!-\pi\,;\,\pi]$ à la question 1 annule le début de la question 2 ; donner $a$ sans justifier par la somme des solutions (Viète) perd le point de la question 5.
+Partie A : 3 points ($1{,}5 + 1{,}5$). Partie B : 2 points. Partie C : 3 points ($1{,}5 + 1{,}5$). Partie D : 2 points.
 :::

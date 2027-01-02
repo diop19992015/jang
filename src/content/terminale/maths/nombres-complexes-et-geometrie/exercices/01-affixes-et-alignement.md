@@ -15,7 +15,7 @@ Dans un repère orthonormé $(O\,;\vec{i},\vec{j})$, on considère les points $A
 1. Donner les affixes $z_A$, $z_B$, $z_C$ de ces trois points.
 2. Calculer l'affixe du vecteur $\vec{AB}$, puis la longueur $AB$.
 3. Déterminer l'affixe du milieu $M$ du segment $[AB]$.
-4. Déterminer l'affixe du point $N$ tel que $ABNM$ soit un parallélogramme (les sommets étant dans l'ordre $A \to B \to N \to M$).
+4. Déterminer l'affixe du point $N$ tel que $\vec{MN} = \vec{AB}$ (image de $M$ par la translation de vecteur $\vec{AB}$). Quel point reconnaît-on ?
 5. Montrer que $A$, $B$ et $C$ sont alignés.
 6. Le lieu des points $P$ d'affixe $z$ vérifiant $|z - (1 + 2i)| = 5$ est-il un cercle ? Si oui, en donner le centre, le rayon, et préciser si le point $B$ appartient à ce lieu.
 
@@ -47,13 +47,13 @@ $$
 
 soit $M(3\,;\,3)$ — bien le milieu, car $\dfrac{1+5}{2} = 3$ et $\dfrac{2+4}{2} = 3$.
 
-**4.** Dans le parallélogramme $ABNM$, on a $\vec{AB} = \vec{MN}$, donc $z_B - z_A = z_N - z_M$, d'où
+**4.** La relation $\vec{MN} = \vec{AB}$ s'écrit $z_N - z_M = z_B - z_A$, d'où
 
 $$
 z_N = z_M + z_B - z_A = (3 + 3i) + (4 + 2i) = 7 + 5i.
 $$
 
-Le point $N$ a pour affixe $7 + 5i$, c'est-à-dire **le point $C$** : le parallélogramme demandé est en fait $ABCM$ — les quatre points $A$, $B$, $C$ étant alignés (question 5), il s'agit d'un parallélogramme **aplati** (les sommets sont tous sur la même droite, ce qui reste un parallélogramme au sens des vecteurs).
+Le point $N$ a pour affixe $7 + 5i$ : c'est **le point $C$**. Ainsi $\vec{MC} = \vec{AB}$ ; comme $M$ est sur la droite $(AB)$, le point $C$ l'est aussi, ce que confirme la question 5.
 
 **5.** On calcule le quotient des affixes des vecteurs $\vec{AC}$ et $\vec{AB}$ :
 

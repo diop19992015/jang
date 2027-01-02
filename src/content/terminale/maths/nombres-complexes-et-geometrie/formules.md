@@ -8,7 +8,13 @@ $$
 
 :::formule Distances et points remarquables
 $$
-AB = |z_B - z_A|, \qquad z_M = \frac{z_A + z_B}{2}, \qquad z_G = \frac{z_A + z_B + z_C}{3}
+AB = |z_B - z_A|, \qquad z_M = \frac{z_A + z_B}{2}, \qquad z_G = \frac{z_A + z_B + z_C}{3} \ \text{(centre de gravité)}
+$$
+:::
+
+:::formule Module et argument du quotient
+$$
+\left|\frac{z_C - z_A}{z_B - z_A}\right| = \frac{AC}{AB}, \qquad \arg\frac{z_C - z_A}{z_B - z_A} = (\vec{AB}\,,\,\vec{AC}) \ (\text{mod } 2\pi)
 $$
 :::
 
@@ -87,16 +93,22 @@ C'est le centre de la rotation combinée (quand $|a| = 1$) ou de la similitude.
 
 :::formule Cas particuliers
 - $a = 1$ : translation du vecteur $b$ ;
-- $a \in \mathbb{R}^*_+$ : homothétie (de rapport $a$) ;
-- $|a| = 1$ : isométrie directe (rotation + translation) ;
-- $a = e^{i\varphi}$ : rotation d'angle $\varphi$ autour de l'origine ;
-- $a = -1$ : symétrie centrale ($f(z) = b - z$).
+- $a$ réel, $a \neq 1$ : homothétie de rapport $a$ et de centre $\dfrac{b}{1-a}$ ;
+- $|a| = 1$, $a \neq 1$ : rotation d'angle $\operatorname{Arg}(a)$ et de centre $\dfrac{b}{1-a}$ ;
+- $a = e^{i\varphi}$ et $b = 0$ : rotation d'angle $\varphi$ autour de l'origine ;
+- $a = -1$ : symétrie centrale de centre $\dfrac{b}{2}$ ($f(z) = b - z$).
+:::
+
+:::formule Écritures avec le centre $\omega$
+$$
+\text{rotation : } z' - \omega = e^{i\theta}(z - \omega), \qquad \text{homothétie : } z' - \omega = k(z - \omega)
+$$
 :::
 
 :::formule Image d'une figure par $f(z) = az + b$
 - Cercle de centre $C$ et rayon $r$ : cercle de centre $f(C)$ et rayon $|a|\,r$ ;
 - segment $[AB]$ : segment $[f(A)f(B)]$, longueur multipliée par $|a|$ ;
-- angles conservés.
+- angles orientés conservés.
 :::
 
 :::remarque Lire $f(z) = 2iz + 1$

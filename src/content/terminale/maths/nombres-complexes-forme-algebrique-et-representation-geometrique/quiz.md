@@ -178,3 +178,47 @@ Que vaut $z\,\overline{z}$ pour $z = 1 + 2i$ ?
 - [ ] $\sqrt{5}$
 
 > $z\,\overline{z} = |z|^2 = 1 + 4$.
+
+## Question
+
+Que vaut $i^3$ ?
+
+- [ ] $1$
+- [ ] $i$
+- [x] $-i$
+- [ ] $-1$
+
+> $i^3 = i^2 \times i = -i$.
+
+## Question
+
+Quelle est la forme algébrique de $\dfrac{1}{2i}$ ?
+
+- [ ] $2i$
+- [ ] $\dfrac{i}{2}$
+- [x] $-\dfrac{i}{2}$
+- [ ] $-2i$
+
+> $\dfrac{1}{2i} = \dfrac{-2i}{(2i)(-2i)} = \dfrac{-2i}{4} = -\dfrac{i}{2}$.
+
+## Question
+
+Quel est l'ensemble des points d'affixe $z$ tels que $|z - i| = 1$ ?
+
+- [ ] La droite $y = 1$
+- [x] Le cercle de centre le point d'affixe $i$ et de rayon $1$
+- [ ] Le cercle de centre $O$ et de rayon $1$
+- [ ] Le point d'affixe $i$
+
+> $|z - i|$ est la distance du point $M$ au point d'affixe $i$.
+
+## Question
+
+Les points d'affixes $z$ et $\overline{z}$ sont symétriques par rapport à :
+
+- [ ] l'origine $O$
+- [x] l'axe des abscisses
+- [ ] l'axe des ordonnées
+- [ ] la droite $y = x$
+
+> $x + iy$ et $x - iy$ ont même abscisse et des ordonnées opposées.

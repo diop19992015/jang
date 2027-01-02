@@ -115,5 +115,5 @@ $$
 Vérification pour $B(6\,;\,3)$ : $(6-2)^2 + (3-1)^2 = 16 + 4 = 20$. Le point $B$ appartient bien à $\gamma$ — ce qui se voyait aussi directement puisque $AB = 2\sqrt{5}$ est le rayon.
 
 :::remarque Barème indicatif (10 points)
-Partie A : 6 points ($2 + 2 + 2$). Partie B : 3 points ($1{,}5 + 1{,}5$). Partie C : 1 point. L'absence de justification du produit scalaire nul (« rectangle sans preuve ») coûte la moitié des points de la question 2 ; ne pas mettre l'équation sous la forme $(x-2)^2+(y-1)^2 = 20$ fait perdre la question 6.
+Partie A : 6 points ($2 + 2 + 2$). Partie B : 3 points ($1{,}5 + 1{,}5$). Partie C : 1 point.
 :::

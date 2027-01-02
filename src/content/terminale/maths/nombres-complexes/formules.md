@@ -140,6 +140,18 @@ $$
 $$
 :::
 
+:::formule Racine carrée $\delta$ de $\Delta$ ($\delta = x + iy$, $\delta^2 = \Delta$)
+$$
+x^2 - y^2 = \operatorname{Re}(\Delta), \qquad x^2 + y^2 = |\Delta|, \qquad 2xy = \operatorname{Im}(\Delta), \qquad z = \frac{-b \pm \delta}{2a}
+$$
+:::
+
+:::formule Formules d'Euler
+$$
+\cos\theta = \frac{e^{i\theta} + e^{-i\theta}}{2}, \qquad \sin\theta = \frac{e^{i\theta} - e^{-i\theta}}{2i}
+$$
+:::
+
 :::remarque Toujours deux solutions
 Dans $\mathbb{C}$, toute équation du second degré admet exactement deux solutions (confondues si $\Delta = 0$). Un trinôme à coefficients réels à discriminant négatif n'a aucune solution réelle, mais deux solutions complexes conjuguées.
 :::

@@ -26,7 +26,7 @@ Pour tout complexe non nul $z = r(\cos\theta + i\sin\theta)$, un **argument** de
 
 L'**argument principal** est la valeur $\operatorname{Arg}(z)$ prise dans l'intervalle $]\!-\pi\,;\,\pi]$.
 
-On pose $0$ pour le nombre complexe nul, qui n'a pas d'argument.
+Le nombre complexe nul n'a pas d'argument.
 :::
 
 :::methode Calculer $\operatorname{Arg}(z)$
@@ -85,7 +85,7 @@ Exemple : $(\sqrt{2}e^{i\pi/4})(\sqrt{8}e^{i\pi/4}) = \sqrt{16}\,e^{i\pi/2} = 4i
 ## Formule de Moivre et puissances
 
 :::formule Formule de Moivre
-Pour tout réel $\theta$ et tout entier $n \geq 1$ :
+Pour tout réel $\theta$ et tout entier relatif $n$ :
 
 $$
 \big(\cos\theta + i\sin\theta\big)^n = \cos(n\theta) + i\sin(n\theta),
@@ -143,7 +143,7 @@ Une équation $z^n = a$ admet **toujours** $n$ solutions dans $\mathbb{C}$. En �
 ## Équations du second degré dans $\mathbb{C}$
 
 :::formule Solutions dans $\mathbb{C}$
-Pour $a \neq 0$, l'équation $az^2 + bz + c = 0$ a **toujours** deux solutions dans $\mathbb{C}$ (qui coïncident si $\Delta = 0$), données par la formule habituelle $z = \dfrac{-b \pm \sqrt{\Delta}}{2a}$, où $\sqrt{\Delta}$ désigne, pour $\Delta < 0$, l'une des racines carrées de $\Delta$ dans $\mathbb{C}$.
+Pour $a \neq 0$, l'équation $az^2 + bz + c = 0$ a **toujours** deux solutions dans $\mathbb{C}$ (qui coïncident si $\Delta = 0$), données par $z = \dfrac{-b \pm \delta}{2a}$, où $\delta$ est une racine carrée complexe de $\Delta$ ($\delta^2 = \Delta$). Pour $\Delta > 0$, $\delta = \sqrt{\Delta}$ ; pour $\Delta < 0$, $\delta = i\sqrt{-\Delta}$ ; si $\Delta$ n'est pas réel, on cherche $\delta = x + iy$ avec $x^2 - y^2 = \operatorname{Re}\Delta$, $x^2 + y^2 = |\Delta|$ et $2xy = \operatorname{Im}\Delta$.
 
 Si $a$, $b$, $c$ sont des **réels** et $\Delta < 0$, les deux solutions sont **conjuguées** :
 
@@ -180,6 +180,20 @@ Dans $\mathbb{R}$, $z^2 - 2z + 5 = 0$ n'a pas de solution. Dans $\mathbb{C}$, el
 C'est donc une **similitude directe** : rotation, homothétie et translation composées.
 :::
 
+:::formule Centre, rapport et angle
+Si $a \neq 1$, la transformation $f : z \mapsto az + b$ a un unique point fixe $\Omega$, d'affixe
+
+$$
+\omega = \frac{b}{1 - a} \qquad (\text{solution de } \omega = a\omega + b),
+$$
+
+et elle s'écrit $f(z) - \omega = a(z - \omega)$ : c'est la similitude de **centre** $\Omega$, de **rapport** $|a|$ et d'**angle** $\operatorname{Arg}(a)$.
+
+- $|a| = 1$, $a \neq 1$ : **rotation** de centre $\Omega$ et d'angle $\operatorname{Arg}(a)$ ;
+- $a$ réel, $a \neq 1$ : **homothétie** de centre $\Omega$ et de rapport $a$ (symétrie centrale de centre $\Omega$ si $a = -1$) ;
+- $a = 1$ : **translation** de vecteur d'affixe $b$.
+:::
+
 :::formule Cas particuliers
 - $z \mapsto e^{i\varphi}z$ : rotation d'angle $\varphi$ autour de $O$.
 - $z \mapsto -z$ : symétrie centrale par rapport à $O$ (rotation de $\pi$).
@@ -197,14 +211,14 @@ $$
 z_1 = 2i \times 1 + 1 + i = 1 + 3i.
 $$
 
-Géométriquement : $1$ est tourné de $\dfrac{\pi}{2}$ en $i$, multiplié par $2$ en $2i$, puis translaté en $1+3i$.
+Géométriquement : $1$ est tourné de $\dfrac{\pi}{2}$ en $i$, multiplié par $2$ en $2i$, puis translaté en $1+3i$. Cette transformation est la similitude de rapport $2$, d'angle $\dfrac{\pi}{2}$ et de centre d'affixe $\dfrac{1+i}{1 - 2i} = \dfrac{(1+i)(1+2i)}{5} = \dfrac{-1 + 3i}{5}$.
 :::
 
 :::methode Repérer une transformation
 1. Identifier $a$ et $b$ dans $z \mapsto az+b$.
 2. Donner $|a|$ (rapport d'homothétie) et $\operatorname{Arg}(a)$ (angle de rotation).
-3. $b$ donne le vecteur de translation.
-4. Si $|a| = 1$, c'est une simple rotation d'angle $\operatorname{Arg}(a)$ ; si $a$ est réel positif, c'est une homothétie.
+3. Si $a = 1$ : translation de vecteur d'affixe $b$.
+4. Sinon, calculer le centre $\omega = \dfrac{b}{1 - a}$ ; si $|a| = 1$, c'est une rotation de centre $\Omega$ ; si $a$ est réel, une homothétie de centre $\Omega$ ; dans le cas général, une similitude de centre $\Omega$, de rapport $|a|$ et d'angle $\operatorname{Arg}(a)$.
 :::
 
 ## Ce qu'il faut retenir
@@ -214,4 +228,4 @@ Géométriquement : $1$ est tourné de $\dfrac{\pi}{2}$ en $i$, multiplié par $
 - Produits et puissances : les modules se multiplient, les arguments s'additionnent — $(r e^{i\theta})^n = r^n e^{in\theta}$ (Moivre).
 - $z^n = a$ ($a \neq 0$) : exactement $n$ racines, mêmes modules, arguments en progression de raison $\dfrac{2\pi}{n}$.
 - Trinôme du second degré à coefficients réels avec $\Delta < 0$ : deux solutions conjuguées $z = \dfrac{-b \pm i\sqrt{-\Delta}}{2a}$.
-- $z \mapsto az+b$ avec $a = \rho e^{i\varphi}$ : rotation d'angle $\varphi$, homothétie de rapport $\rho$, translation de vecteur $b$ — une similitude directe.
+- $z \mapsto az+b$ avec $a = \rho e^{i\varphi}$ : une similitude directe ; si $a \neq 1$, de centre $\omega = \dfrac{b}{1-a}$, de rapport $\rho$ et d'angle $\varphi$ ; si $a = 1$, une translation.

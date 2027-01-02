@@ -19,7 +19,7 @@ indices:
 
 2. Soit $z = -5 + 12i$. Calculer $|z|$ puis vérifier la relation $z\,\overline{z} = |z|^2$.
 
-3. Déterminer le réel $k$ tel que le complexe $w = (1+2i)(k+i)$ soit un réel, puis donner la valeur de $w$ pour cet $k$.
+3. Déterminer le réel $k$ tel que le complexe $w = (1+2i)(k+i)$ soit un réel, puis donner la valeur de $w$ pour ce $k$.
 
 **Partie B — Affixes et géométrie**
 

@@ -101,7 +101,7 @@ Avec $a = \rho\,e^{i\varphi}$ ($\rho = |a|$, $\varphi = \operatorname{Arg}(a)$) 
 - $z \mapsto \rho z$ : homothétie de centre $O$, rapport $\rho$ ;
 - $z \mapsto z + b$ : translation du vecteur d'affixe $b$.
 
-Composition des trois : **similitude directe**.
+Composition des trois : **similitude directe**. Si $a \neq 1$, son centre a pour affixe $\omega = \dfrac{b}{1-a}$ et $f(z) - \omega = a(z - \omega)$ : rapport $|a|$, angle $\operatorname{Arg}(a)$.
 :::
 
 :::formule Cas particuliers
@@ -117,4 +117,4 @@ $$
 - $(re^{i\theta})^n = r^ne^{in\theta}$ : calculs de puissances immédiats.
 - $z^n = a$ admet $n$ solutions : ne jamais s'arrêter à la première.
 - $\Delta < 0$ avec coefficients réels $= 2$ racines conjuguées dans $\mathbb{C}$.
-- Dans $z \mapsto az+b$ : $|a|$ = homothétie, $\operatorname{Arg}(a)$ = rotation, $b$ = translation.
+- Dans $z \mapsto az+b$ ($a \neq 1$) : centre $\dfrac{b}{1-a}$, rapport $|a|$, angle $\operatorname{Arg}(a)$ ; pour $a = 1$, translation de vecteur $b$.

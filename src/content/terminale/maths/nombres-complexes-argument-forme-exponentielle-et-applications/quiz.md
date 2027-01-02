@@ -178,3 +178,47 @@ Quelles sont les racines carrées de $2i$ ?
 - [ ] $\pm 2$
 
 > $(1 + i)^2 = 1 + 2i - 1 = 2i$.
+
+## Question
+
+Quel est le centre de la rotation $z \mapsto iz + 2$ ?
+
+- [ ] Le point d'affixe $2$
+- [ ] L'origine $O$
+- [x] Le point d'affixe $1 + i$
+- [ ] Le point d'affixe $2i$
+
+> Le centre est le point fixe : $\omega = i\omega + 2$ donne $\omega = \dfrac{2}{1 - i} = 1 + i$.
+
+## Question
+
+Quelle est la nature de la transformation $z \mapsto -z + 4$ ?
+
+- [ ] La translation de vecteur d'affixe $4$
+- [x] La symétrie centrale de centre le point d'affixe $2$
+- [ ] La symétrie centrale de centre $O$
+- [ ] L'homothétie de rapport $4$
+
+> $a = -1$ : c'est une homothétie de rapport $-1$, donc une symétrie centrale, de centre $\omega = \dfrac{4}{1 - (-1)} = 2$.
+
+## Question
+
+Que vaut $\left(e^{i\pi/4}\right)^{-4}$ ?
+
+- [ ] $1$
+- [x] $-1$
+- [ ] $i$
+- [ ] $-i$
+
+> La formule de Moivre vaut aussi pour les exposants négatifs : $e^{-i\pi} = -1$.
+
+## Question
+
+Quel est le rapport de la similitude $z \mapsto (1 + i)z - 3$ ?
+
+- [ ] $1$
+- [x] $\sqrt{2}$
+- [ ] $2$
+- [ ] $3$
+
+> Le rapport est $|a| = |1 + i| = \sqrt{2}$ ; l'angle est $\operatorname{Arg}(1 + i) = \dfrac{\pi}{4}$.

@@ -15,7 +15,7 @@ source: https://samacours.com/programmes/terminale/mathematiques
 ---
 
 :::remarque À quoi ça sert au BAC ?
-Ce chapitre **cumule** tout le programme de nombres complexes : la forme algébrique et le conjugué, le module, l'argument et la forme trigonométrique, la formule de Moivre, les racines $n$-ièmes et les équations du second degré dans $\mathbb{C}$. Au BAC, les complexes reviennent chaque année — en question courte (module, conjugué, argument) comme en question longue (résolution d'équation, calcul de puissance, géométrie). Un seul chapitre bien maîtrisé = un bloc entier de points sécurisé.
+Ce chapitre **cumule** tout le programme de nombres complexes : la forme algébrique et le conjugué, le module, l'argument et la forme trigonométrique, la formule de Moivre, les racines $n$-ièmes et les équations du second degré dans $\mathbb{C}$. Au BAC, les complexes reviennent régulièrement, en question courte (module, conjugué, argument) comme en exercice complet (résolution d'équation, calcul de puissance, géométrie).
 :::
 
 ## Forme algébrique et conjugué
@@ -110,8 +110,10 @@ Exemples : $\operatorname{Arg}(1+i) = \dfrac{\pi}{4}$ ; $\operatorname{Arg}(-1+i
 
 :::formule Propriétés de l'argument (modulo $2\pi$)
 $$
-\arg(z_1 z_2) = \arg z_1 + \arg z_2, \qquad \arg(z^n) = n\,\arg z, \qquad \arg(\overline{z}) = -\arg z.
+\arg(z_1 z_2) = \arg z_1 + \arg z_2, \qquad \arg\left(\frac{z_1}{z_2}\right) = \arg z_1 - \arg z_2, \qquad \arg(z^n) = n\,\arg z, \qquad \arg(\overline{z}) = -\arg z.
 $$
+
+Pour un réel $\lambda > 0$, $\arg(\lambda z) = \arg z$ ; pour $\lambda < 0$, $\arg(\lambda z) = \arg z + \pi$.
 :::
 
 :::erreur Les pièges classiques
@@ -123,7 +125,7 @@ $$
 ## Formule de Moivre et puissances
 
 :::formule Formule de Moivre
-Pour tout réel $\theta$ et tout entier $n \geq 1$ :
+Pour tout réel $\theta$ et tout entier relatif $n$ :
 $$
 \big(\cos\theta + i\sin\theta\big)^n = \cos(n\theta) + i\sin(n\theta), \qquad \big(r\,e^{i\theta}\big)^n = r^n\,e^{in\theta}.
 $$
@@ -142,6 +144,14 @@ $$
 z^3 = z^2 \cdot z = (-2 - 2i\sqrt{3})(-1 + i\sqrt{3}) = 2 - 2i\sqrt{3} + 2i\sqrt{3} - 2i^2 \cdot 3 = 2 + 6 = 8.
 $$
 La forme exponentielle a rendu le calcul immédiat.
+:::
+
+:::formule Formules d'Euler
+$$
+\cos\theta = \frac{e^{i\theta} + e^{-i\theta}}{2}, \qquad \sin\theta = \frac{e^{i\theta} - e^{-i\theta}}{2i}.
+$$
+
+Avec la formule de Moivre, elles servent à **linéariser** (exemple : $\cos^2\theta = \dfrac{1 + \cos 2\theta}{2}$) et à exprimer $\cos n\theta$ et $\sin n\theta$ en fonction de $\cos\theta$ et $\sin\theta$ (exemple : $\cos 2\theta = \cos^2\theta - \sin^2\theta$, $\sin 2\theta = 2\sin\theta\cos\theta$).
 :::
 
 ## Racines $n$-ièmes
@@ -196,6 +206,24 @@ $$
 Vérification pour $z = -1 + 2i$ : $z^2 = 1 - 4i - 4 = -3 - 4i$, donc $z^2 + 2z + 5 = -3 - 4i - 2 + 4i + 5 = 0$ ✓.
 :::
 
+:::methode Racines carrées d'un complexe (cas où $\Delta$ n'est pas réel)
+Si $\Delta = a + ib$ n'est pas réel, on cherche $\delta = x + iy$ tel que $\delta^2 = \Delta$, puis $z = \dfrac{-b \pm \delta}{2a}$ (avec les coefficients de l'équation). Le système à résoudre est :
+
+$$
+\begin{cases}
+x^2 - y^2 = \operatorname{Re}(\Delta) & (\text{parties réelles}) \\
+x^2 + y^2 = |\Delta| & (\text{modules}) \\
+2xy = \operatorname{Im}(\Delta) & (\text{parties imaginaires, pour le signe})
+\end{cases}
+$$
+
+Exemple : $z^2 + z + 1 - i = 0$. On a $\Delta = 1 - 4(1 - i) = -3 + 4i$, de module $5$. Alors $x^2 - y^2 = -3$ et $x^2 + y^2 = 5$ donnent $x^2 = 1$ et $y^2 = 4$ ; comme $2xy = 4 > 0$, $x$ et $y$ sont de même signe : $\delta = 1 + 2i$ (ou son opposé). Les solutions sont
+
+$$
+z_1 = \frac{-1 + 1 + 2i}{2} = i, \qquad z_2 = \frac{-1 - 1 - 2i}{2} = -1 - i .
+$$
+:::
+
 :::remarque Dans $\mathbb{C}$, pas d'équation sans solution
 Un trinôme du second degré à coefficients réels admet toujours deux solutions dans $\mathbb{C}$ : si $\Delta < 0$, ce sont deux racines non réelles conjuguées. C'est un point souvent noté en question courte : « Résoudre dans $\mathbb{C}$ » change la réponse par rapport à « Résoudre dans $\mathbb{R}$ ».
 :::
@@ -209,4 +237,5 @@ Un trinôme du second degré à coefficients réels admet toujours deux solution
 - Arguments : $\arg(z_1z_2) = \arg z_1 + \arg z_2$ et $\arg(z^n) = n\arg z$ (modulo $2\pi$).
 - Moivre : $(re^{i\theta})^n = r^n e^{in\theta}$ — la clé des puissances.
 - $z^n = a$ : exactement $n$ solutions, mêmes modules, arguments en progression de raison $\dfrac{2\pi}{n}$.
-- $\Delta < 0$ avec coefficients réels : $z = \dfrac{-b \pm i\sqrt{-\Delta}}{2a}$ (deux solutions conjuguées).
+- $\Delta < 0$ avec coefficients réels : $z = \dfrac{-b \pm i\sqrt{-\Delta}}{2a}$ (deux solutions conjuguées) ; $\Delta$ non réel : chercher $\delta$ avec $\delta^2 = \Delta$, puis $z = \dfrac{-b \pm \delta}{2a}$.
+- Formules d'Euler : $\cos\theta = \dfrac{e^{i\theta} + e^{-i\theta}}{2}$, $\sin\theta = \dfrac{e^{i\theta} - e^{-i\theta}}{2i}$.

@@ -64,7 +64,7 @@ $$
 BC = |z_C - z_B| = |(2 + 6i) - (4 + 2i)| = |-2 + 4i| = \sqrt{4 + 16} = \sqrt{20}.
 $$
 
-On a $AB = BC = \sqrt{20}$ : le triangle $ABC$ est **isocèle en $B$**. (Vérification par Pythagore inversé : $AB^2 + BC^2 = 20 + 20 = 40 = AC^2$ — c'est aussi un triangle **rectangle en $B$**, puisque $AC$ est bien l'hypoténuse. On peut donc conclure : $ABC$ est un triangle rectangle isocèle en $B$.)
+On a $AB = BC = \sqrt{20}$ : le triangle $ABC$ est **isocèle en $B$**. (Par la réciproque du théorème de Pythagore : $AB^2 + BC^2 = 20 + 20 = 40 = AC^2$ — c'est aussi un triangle **rectangle en $B$**, puisque $AC$ est bien l'hypoténuse. On peut donc conclure : $ABC$ est un triangle rectangle isocèle en $B$.)
 
 **3.** L'affixe du milieu de $[BC]$ est la moyenne :
 
@@ -132,5 +132,5 @@ $$
 $$
 
 :::remarque Barème indicatif (10 points)
-Partie A : 5 points ($1{,}5 + 1{,}5 + 2$). Partie B : 2,5 points ($1{,}5 + 1$). Partie C : 2,5 points ($1{,}5$ pour la décomposition + $1$ pour le cercle image). Lire $|a|$ comme l'angle et $\operatorname{Arg}(a)$ comme le rapport annule la décomposition ; oublier de multiplier le rayon par $|a| = 2$ fait perdre la moitié de la question 5.
+Partie A : 5 points ($1{,}5 + 1{,}5 + 2$). Partie B : 2,5 points ($1{,}5 + 1$). Partie C : 2,5 points ($1{,}5$ pour la décomposition + $1$ pour le cercle image).
 :::

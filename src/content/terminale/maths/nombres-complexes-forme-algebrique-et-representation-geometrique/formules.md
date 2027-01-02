@@ -30,6 +30,12 @@ $$
 $$
 :::
 
+:::formule Puissances de $i$
+$$
+i^2 = -1, \qquad i^3 = -i, \qquad i^4 = 1, \qquad i^{4k+r} = i^r
+$$
+:::
+
 ## Conjugué
 
 :::formule Définition
@@ -87,7 +93,7 @@ $$
 
 :::formule Distances et points remarquables
 $$
-AB = |z_B - z_A|, \qquad z_M = \frac{z_A + z_B}{2} \text{ (milieu de } [AB]), \qquad z_G = \frac{z_A+z_B+z_C}{3}
+AB = |z_B - z_A|, \qquad z_M = \frac{z_A + z_B}{2} \text{ (milieu de } [AB]), \qquad z_G = \frac{z_A+z_B+z_C}{3} \text{ (centre de gravité)}
 $$
 :::
 
