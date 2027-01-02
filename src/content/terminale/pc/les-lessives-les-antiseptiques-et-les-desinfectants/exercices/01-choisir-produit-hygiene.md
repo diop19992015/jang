@@ -33,11 +33,11 @@ On veut désinfecter trois éléments : une plaie au genou, un plan de travail d
 
 **3. Concentration de l’alcool.**
 
-On utilise de l’alcool éthylique à **70 %** (en masse). À 95 %, l’alcool coagule immédiatement les protéines de la paroi du micro-organisme : la croûte formée empêche sa pénétration et protège la cellule. À 70 %, l’alcool dilué pénètre dans la cellule puis dénature les protéines à l’intérieur : l’action microbicide est complète.
+On utilise de l’alcool éthylique à **70 %** (en volume). L’alcool tue les micro-organismes en dénaturant leurs protéines, ce qui nécessite la présence d’eau. À 95 %, il coagule très vite les protéines de surface, ce qui freine sa pénétration, et il s’évapore trop vite. À 70 %, il pénètre mieux et reste plus longtemps au contact : il est plus efficace.
 
 **4. Règle de sécurité.**
 
-L’eau de Javel ne doit **jamais être mélangée** à un acide (vinaigre, produit anti-calcaire) ni à un autre produit d’entretien : il se dégage du **chlore gazeux $\mathrm{Cl_2}$**, toxique, et des chloramines. Il faut aussi aérer la pièce et respecter la dose indiquée.
+L’eau de Javel ne doit **jamais être mélangée** à un acide (vinaigre, produit anti-calcaire) ni à un autre produit d’entretien : il se dégage du **dichlore $\mathrm{Cl_2}$**, gaz toxique ($\mathrm{ClO^-} + \mathrm{Cl^-} + 2\,\mathrm{H^+} \to \mathrm{Cl_2} + \mathrm{H_2O}$), et, avec l’ammoniaque, des chloramines. Il faut aussi aérer la pièce et respecter la dose indiquée.
 
 :::remarque Réflexe de réponse
 Dans une copie, chaque produit doit être associé à sa **cible** (tissu vivant / objet) : c’est ce binôme qui est noté, pas seulement le nom du produit.

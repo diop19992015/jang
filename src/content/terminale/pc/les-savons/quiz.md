@@ -178,3 +178,47 @@ Comment le savon facilite-t-il le mouillage des tissus ?
 - [ ] Il chauffe l'eau
 
 > L'eau pénètre alors mieux entre les fibres.
+
+## Question
+
+Quelles sont les caractéristiques de la réaction de saponification ?
+
+- [ ] Rapide et limitée
+- [ ] Lente et limitée
+- [x] Lente et totale
+- [ ] Rapide et athermique
+
+> Contrairement à l'hydrolyse d'un ester par l'eau, qui est limitée, la saponification est totale ; on chauffe à reflux pour l'accélérer.
+
+## Question
+
+Quelle est la formule brute de la trioléine $\mathrm{C_3H_5(OOC{-}C_{17}H_{33})_3}$ ?
+
+- [ ] $\mathrm{C_{57}H_{110}O_6}$
+- [x] $\mathrm{C_{57}H_{104}O_6}$
+- [ ] $\mathrm{C_{54}H_{104}O_6}$
+- [ ] $\mathrm{C_{51}H_{98}O_6}$
+
+> C : $3 + 3 \times 18 = 57$ ; H : $5 + 3 \times 33 = 104$ ; O : 6. Sa masse molaire vaut $884\ \mathrm{g\cdot mol^{-1}}$.
+
+## Question
+
+Pourquoi les micelles de savon restent-elles dispersées dans l'eau au lieu de se regrouper ?
+
+- [ ] Parce qu'elles sont plus lourdes que l'eau
+- [x] Parce que leur surface, formée des têtes $\mathrm{COO^-}$, est chargée négativement : elles se repoussent
+- [ ] Parce qu'elles contiennent du glycérol
+- [ ] Parce qu'elles sont apolaires à l'extérieur
+
+> Les têtes hydrophiles tournées vers l'eau portent toutes une charge négative.
+
+## Question
+
+Que signifie le caractère amphiphile de l'ion carboxylate du savon ?
+
+- [ ] Il est à la fois acide et basique
+- [x] Il possède une partie hydrophile et une partie hydrophobe (lipophile)
+- [ ] Il est soluble dans tous les solvants
+- [ ] Il contient deux atomes de sodium
+
+> La tête $\mathrm{{-}COO^-}$ est attirée par l'eau, la chaîne carbonée par les corps gras.

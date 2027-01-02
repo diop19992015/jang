@@ -20,7 +20,7 @@ $$
 \mathrm{C_3H_5(OOCR)_3} + 3 \ \mathrm{NaOH}
 \longrightarrow 3 \ \mathrm{RCOONa} + \mathrm{C_3H_5(OH)_3}
 $$
-Triglycéride + base forte → **savon** (sel de sodium) + **glycérol**.
+Triglycéride + base forte → **savon** (carboxylate de sodium) + **glycérol**. Réaction **lente** et **totale** ; on chauffe à reflux puis on **relargue** le savon dans l’eau salée. Soude → savon dur ; potasse → savon mou.
 :::
 
 :::formule Structure de la molécule de savon
@@ -31,15 +31,15 @@ Triglycéride + base forte → **savon** (sel de sodium) + **glycérol**.
 :::formule Action lavante
 1. La queue s’insère dans la tache grasse.
 2. La tête reste en contact avec l’eau.
-3. Formation de **micelles** (sphères : gras à l’intérieur, eau à l’extérieur).
-4. Rinçage : les micelles emportent la saleté.
+3. Formation de **micelles** (chaînes et graisse à l’intérieur, têtes $\mathrm{COO^-}$ à l’extérieur).
+4. Les micelles, chargées négativement, se repoussent et restent dispersées ; le rinçage les emporte.
 :::
 
 :::formule Savon + eau calcaire
 $$
 2 \ \mathrm{RCOONa} + \mathrm{Ca^{2+}} \longrightarrow (\mathrm{RCOO})_2\mathrm{Ca} \downarrow + 2 \ \mathrm{Na^+}
 $$
-Précipité insoluble : le savon perd son pouvoir lavant.
+Précipité insoluble : le savon perd son pouvoir lavant. De même en milieu acide : $\mathrm{RCOO^-} + \mathrm{H_3O^+} \to \mathrm{RCOOH} + \mathrm{H_2O}$.
 :::
 
 ## Méthode express
@@ -59,7 +59,8 @@ Précipité insoluble : le savon perd son pouvoir lavant.
 
 ## Vocabulaire
 
-- **Saponification** : hydrolyse basique d’un ester (triglycéride) en sel d’acide gras + alcool.
+- **Saponification** : réaction d’un ester (triglycéride) avec une base forte, qui donne un carboxylate (savon) et un alcool (glycérol).
+- **Relargage** : précipitation du savon par ajout d’eau salée.
 - **Triglycéride** : corps gras, ester du glycérol et de 3 acides gras.
 - **Acide gras** : acide carboxylique à longue chaîne ($\mathrm{R{-}COOH}$).
 - **Glycérol** : propane-1,2,3-triol, $\mathrm{C_3H_5(OH)_3}$.

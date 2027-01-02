@@ -178,3 +178,47 @@ Quel produit de couleur violette est utilisé comme antiseptique en solution dil
 - [ ] Le nitrate d'ammonium
 
 > C'est un oxydant puissant.
+
+## Question
+
+Quel est le rôle des adjuvants (séquestrants) comme les zéolithes dans une lessive ?
+
+- [ ] Parfumer le linge
+- [x] Capter les ions calcium et magnésium de l'eau dure, qui gêneraient l'action des tensioactifs
+- [ ] Blanchir le linge par oxydation
+- [ ] Détruire les bactéries
+
+> Ils « adoucissent » l'eau de lavage ; les phosphates jouaient ce rôle autrefois.
+
+## Question
+
+Quelle est l'espèce chimique principalement responsable de l'action désinfectante de l'eau de Javel ?
+
+- [ ] L'ion chlorure $\mathrm{Cl^-}$
+- [x] L'acide hypochloreux $\mathrm{HClO}$
+- [ ] L'ion sodium $\mathrm{Na^+}$
+- [ ] Le dioxygène
+
+> Molécule neutre et très oxydante, elle pénètre dans les micro-organismes ; elle prédomine quand le pH est inférieur à 7,5.
+
+## Question
+
+Que signifie l'indication « 10 volumes » sur un flacon d'eau oxygénée ?
+
+- [ ] Le flacon contient 10 mL
+- [x] Un litre de solution peut libérer 10 litres de dioxygène
+- [ ] La solution contient 10 % de $\mathrm{H_2O_2}$
+- [ ] Il faut la diluer 10 fois
+
+> Une eau oxygénée à 10 volumes contient environ 3 % de $\mathrm{H_2O_2}$.
+
+## Question
+
+Quelle est l'équation de la réaction dangereuse qui se produit quand on acidifie de l'eau de Javel ?
+
+- [ ] $\mathrm{ClO^-} + \mathrm{H_2O} \longrightarrow \mathrm{HClO} + \mathrm{HO^-}$
+- [x] $\mathrm{ClO^-} + \mathrm{Cl^-} + 2\,\mathrm{H^+} \longrightarrow \mathrm{Cl_2} + \mathrm{H_2O}$
+- [ ] $2\,\mathrm{H_2O_2} \longrightarrow 2\,\mathrm{H_2O} + \mathrm{O_2}$
+- [ ] $\mathrm{NaCl} \longrightarrow \mathrm{Na^+} + \mathrm{Cl^-}$
+
+> Le dichlore formé est un gaz très toxique : on ne mélange jamais la Javel avec un détartrant ou du vinaigre.

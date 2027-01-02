@@ -1,9 +1,9 @@
 ## Définitions à connaître
 
 :::formule Le trio fondamental
-$$
-\text{Nettoyage} \subset \text{Désinfection} \ (\text{objets}) \qquad \text{Antisepsie} \ (\text{tissus vivants})
-$$
+- **Nettoyage** : élimine les salissures (et une partie des germes) sans les détruire.
+- **Désinfection** : détruit les germes sur les **objets et surfaces inertes**.
+- **Antisepsie** : détruit les germes sur les **tissus vivants**.
 :::
 
 | Terme | Champ d’action | Exemple |
@@ -18,17 +18,17 @@ $$
 :::formule Antiseptiques
 | Produit | Formule / concentration | Mode d’action |
 | --- | --- | --- |
-| Alcool éthylique | $\mathrm{C_2H_5OH}$ à 70 % | dénaturation des protéines, virucide |
+| Alcool éthylique | $\mathrm{C_2H_5OH}$ à 70 % en volume | dénaturation des protéines |
 | Eau oxygénée | $\mathrm{H_2O_2}$, 10 volumes | oxydation, décompose en $\mathrm{H_2O} + \mathrm{O_2}$ |
-| Iode | $\mathrm{I_2}$ 2-5 % | oxydation |
-| Chlorhexidine | cation biquaternaire | destruction des membranes |
+| Iode (teinture d’iode, povidone iodée) | $\mathrm{I_2}$ | oxydation |
+| Chlorhexidine | bis-biguanide (cation) | destruction des membranes |
 | Permanganate de potassium | $\mathrm{KMnO_4}$ | oxydation (Mn en VII) |
 :::
 
 :::formule Désinfectants
 | Produit | Formule | Mode d’action |
 | --- | --- | --- |
-| Eau de Javel | $\mathrm{NaOCl}$ | oxydation par $\mathrm{HOCl}$ |
+| Eau de Javel | $\mathrm{Na^+ + ClO^-}$ (avec $\mathrm{NaCl}$) | oxydation par $\mathrm{HClO}$ |
 | Dioxyde de chlore | $\mathrm{ClO_2}$ | oxydation, eau potable |
 | Ozone | $\mathrm{O_3}$ | oxydation, sans résidu |
 | Ammoniums quaternaires | $\mathrm{R_4N^+}$ | solubilisation des membranes |
@@ -38,17 +38,21 @@ $$
 
 :::formule Équilibres de la désinfection chlorée
 $$
-\mathrm{NaOCl} + \mathrm{H_2O} \rightleftharpoons \mathrm{NaOH} + \mathrm{HOCl}
+\mathrm{Cl_2} + 2\,\mathrm{HO^-} \longrightarrow \mathrm{ClO^-} + \mathrm{Cl^-} + \mathrm{H_2O} \quad (\text{fabrication})
 $$
 
 $$
-\mathrm{HOCl} \rightleftharpoons \mathrm{H^+} + \mathrm{OCl^-}
+\mathrm{HClO} + \mathrm{H_2O} \rightleftharpoons \mathrm{ClO^-} + \mathrm{H_3O^+} \qquad \mathrm{p}K_A \approx 7{,}5
 $$
 
-$\mathrm{HOCl}$ (neutre) pénètre mieux que $\mathrm{OCl^-}$ : l’efficacité est maximale pour un pH légèrement acide.
+$$
+\mathrm{ClO^-} + \mathrm{Cl^-} + 2\,\mathrm{H^+} \longrightarrow \mathrm{Cl_2} + \mathrm{H_2O} \quad (\text{en milieu acide : danger})
+$$
+
+$\mathrm{HClO}$ (neutre) pénètre mieux que $\mathrm{ClO^-}$ : l’efficacité est meilleure pour un pH inférieur à 7,5, où $\mathrm{HClO}$ prédomine.
 :::
 
-## Calculs de dilution (cas du BAC)
+## Calculs de dilution
 
 :::formule Dilution
 $$
@@ -68,14 +72,14 @@ $$
 il faut donc prélever 50 mL de la solution concentrée et compléter à 500 mL.
 
 :::remarque Doses de Javel usuelles
-Pour désinfecter de l’eau de boisson : quelques gouttes (≈ 1 mL) par litre d’eau claire, 30 minutes d’attente ; double dose si l’eau est trouble. Le temps de contact est aussi important que la dose.
+Pour désinfecter de l’eau de boisson claire : environ **2 gouttes** d’eau de Javel à 2,6 % de chlore actif par litre (soit environ 0,1 mL), puis **30 minutes** d’attente avant de boire ; doubler la dose si l’eau est trouble (ou mieux, la filtrer d’abord). Le temps de contact est aussi important que la dose. Pour une surface, on utilise une solution beaucoup plus concentrée (de l’ordre de 0,1 à 0,5 % de chlore actif).
 :::
 
 ## Bilan environnemental
 
 :::formule Les quatre problèmes
-1. **Sous-produits** : chlore + matière organique → trihalométhane (THM), cancérogènes.
-2. **Pollution des eaux** : tensioactifs et biocides mal éliminés par l’épuration.
+1. **Sous-produits** : chlore + matière organique → trihalométhanes (THM), soupçonnés d’être cancérogènes.
+2. **Pollution des eaux** : tensioactifs et biocides mal éliminés par l’épuration ; phosphates → eutrophisation.
 3. **Résistance** : usage mal dosé → sélection de souches résistantes.
 4. **Écotoxicité** : mousse et composés nocifs pour la faune aquatique.
 :::

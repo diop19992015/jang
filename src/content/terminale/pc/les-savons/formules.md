@@ -11,7 +11,7 @@ $$
 | Triglycéride | $\mathrm{C_3H_5(OOCR)_3}$ | corps gras |
 | Soude | $\mathrm{NaOH}$ | base forte, hydrolyse |
 | Savon | $\mathrm{RCOONa}$ | sel de sodium d’acide gras |
-| Glycerol | $\mathrm{C_3H_5(OH)_3}$ | triol, co-produit |
+| Glycérol | $\mathrm{C_3H_5(OH)_3}$ | triol, co-produit |
 :::
 
 :::remarque Avec la potasse
@@ -58,7 +58,7 @@ La micelle est stable dans l’eau : elle permet le **rinçage** de la saleté.
 
 | Grandeur | Symbole | Unité |
 | --- | --- | --- |
-| Quantité de matière | $\nu$ | mol |
+| Quantité de matière | $n$ (ou $\nu$) | mol |
 | Masse molaire | $M$ | g·mol$^{-1}$ |
 | Concentration molaire | $c$ | mol·L$^{-1}$ |
 | Masse | $m$ | g |
@@ -68,7 +68,7 @@ $$
 \nu(\mathrm{NaOH}) = 3 \times \nu(\text{triglycéride}) = 3 \times \frac{m}{M}
 $$
 
-Exemple : $m = 8{,}8$ g de corps gras de $M = 880$ g·mol$^{-1}$ :
+Exemple : $m = 8{,}8$ g de corps gras de $M = 880$ g·mol$^{-1}$ (masse molaire typique d’une huile) :
 $$
 \nu = \frac{8{,}8}{880} = 0{,}01 \ \text{mol}, \qquad
 \nu(\mathrm{NaOH}) = 0{,}03 \ \text{mol}, \qquad
@@ -76,6 +76,8 @@ m(\mathrm{NaOH}) = 0{,}03 \times 40 = 1{,}2 \ \text{g}.
 $$
 :::
 
-:::remarque Masse molaire de la soude
-$M(\mathrm{NaOH}) = 23{,}0 + 16{,}0 + 1{,}0 = 40{,}0$ g·mol$^{-1}$ : c’est la valeur à connaître par cœur pour tous les dosages de base.
+:::remarque Masses molaires utiles
+- $M(\mathrm{NaOH}) = 23{,}0 + 16{,}0 + 1{,}0 = 40{,}0$ g·mol$^{-1}$ ; $M(\mathrm{KOH}) = 56{,}1$ g·mol$^{-1}$.
+- Tripalmitine $\mathrm{C_{51}H_{98}O_6}$ : 806 g·mol$^{-1}$ ; trioléine $\mathrm{C_{57}H_{104}O_6}$ : 884 g·mol$^{-1}$ ; tristéarine $\mathrm{C_{57}H_{110}O_6}$ : 890 g·mol$^{-1}$.
+- Glycérol $\mathrm{C_3H_8O_3}$ : 92 g·mol$^{-1}$.
 :::

@@ -35,21 +35,21 @@ Un élève doit rédiger un exposé intitulé « Lessives, antiseptiques et dés
 
 **3.** Le tensioactif est une molécule à deux pôles : une tête hydrophile et une queue hydrophobe, comme le savon. Sa queue s’insère dans les taches graisseuses et sa tête reste en contact avec l’eau : il forme des **micelles** qui arrachent la saleté et la maintiennent en suspension dans l’eau de rinçage. C’est le composant indispensable de la puissance détergente.
 
-**4.** En solution aqueuse, l’hypochlorite de sodium s’équilibre avec l’acide hypochloreux :
+**4.** En solution aqueuse, l’ion hypochlorite est une base faible, en équilibre avec l’acide hypochloreux :
 $$
-\mathrm{NaOCl} + \mathrm{H_2O} \rightleftharpoons \mathrm{NaOH} + \mathrm{HOCl}
+\mathrm{ClO^-} + \mathrm{H_2O} \rightleftharpoons \mathrm{HClO} + \mathrm{HO^-}
 $$
-et $\mathrm{HOCl} \rightleftharpoons \mathrm{H^+} + \mathrm{OCl^-}$. C’est l’acide hypochloreux $\mathrm{HOCl}$, espèce neutre et très oxydante, qui pénètre dans les micro-organismes : il constitue l’espèce active de la désinfection chlorée.
+C’est l’acide hypochloreux $\mathrm{HClO}$, espèce neutre et très oxydante, qui pénètre dans les micro-organismes : il constitue l’espèce active de la désinfection chlorée.
 
 **Partie B**
 
-**5.** Trois effets négatifs : (i) les produits rejetés polluent les eaux, l’épuration n’élimine pas tous les tensioactifs et biocides ; (ii) le chlore réagit sur la matière organique et forme des **sous-produits de désinfection** (trihalométhane) potentiellement cancérogènes ; (iii) un usage mal dosé sélectionne des germes **résistants** et l’excès de mousse est écotoxique pour la faune aquatique.
+**5.** Trois effets négatifs : (i) les produits rejetés polluent les eaux, l’épuration n’élimine pas tous les tensioactifs et biocides ; (ii) le chlore réagit sur la matière organique et forme des **sous-produits de désinfection** (trihalométhane) potentiellement cancérogènes ; (iii) les phosphates des lessives provoquent l’**eutrophisation** des cours d’eau ; on peut aussi citer la sélection de germes **résistants** et la toxicité des tensioactifs pour la faune aquatique.
 
 **6.** La désinfection des eaux de boisson repose sur un équilibre : trop peu de désinfectant, il ne détruit pas tous les germes (risque de choléra ou de diarrhée) ; trop, il donne un goût désagréable, accélère la formation de sous-produits toxiques et s’accumule dans l’environnement. La dose doit donc être mesurée puis vérifiée, ce qui suppose des opérateurs formés et un contrôle régulier : c’est la condition d’une eau sûre et agréable à boire.
 
-**7.** Deux bonnes pratiques : respecter la dose prescrite (jamais de surdosage) et ne jamais mélanger les produits d’entretien — en particulier la Javel avec un acide ou un ammoniac, qui libère des gaz toxiques. On peut ajouter l’aération des locaux et le privilège de l’eau chaude ou de la vapeur quand la méthode mécanique suffit.
+**7.** Deux bonnes pratiques : respecter la dose prescrite (jamais de surdosage) et ne jamais mélanger les produits d’entretien — en particulier la Javel avec un acide ou un ammoniac, qui libère des gaz toxiques. On peut ajouter l’aération des locaux, le choix de lessives sans phosphates et le recours à l’eau chaude ou à la vapeur quand un nettoyage mécanique suffit.
 
-:::methode Ce que le correcteur attend
+:::methode Points clés
 - Des définitions **exactes**, qui opposent clairement objet et tissu vivant.
 - Au moins deux exemples par catégorie.
 - L’équilibre chimique de la Javel avec l’espèce active identifiée.
