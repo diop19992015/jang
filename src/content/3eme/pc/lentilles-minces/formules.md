@@ -7,14 +7,14 @@
 | Signe de $f$ | $f > 0$ | $f < 0$ |
 | Signe de $V$ | $V > 0$ | $V < 0$ |
 | Images produites | réelles ou virtuelles | toujours virtuelles, droites, réduites |
-| Exemple | loupe, loup optique, objectif photo | lunettes du myope |
+| Exemple | loupe, objectif photo, lunettes de lecture | lunettes du myope, judas de porte |
 
 ## Repères sur l'axe optique
 
 :::formule Les points remarquables
 - $O$ : centre optique.
 - $F$ : foyer objet (du côté de l'objet), $F'$ : foyer image.
-- $OF = OF' = f$ (distance focale, en m).
+- $OF = OF'$ : distance focale (en m), notée $f$, positive pour une convergente et négative pour une divergente.
 - $2F$ et $2F'$ : points à deux fois la distance focale.
 :::
 
@@ -46,9 +46,9 @@ $OA$ : distance objet-lentille ; $OA'$ : distance image-lentille.
 | $f$ | $-$ | lentille divergente |
 :::
 
-:::formule Grossissement
+:::formule Grandissement
 $$
-g = \frac{|OA'|}{OA}
+g = \frac{|OA'|}{OA} = \frac{A'B'}{AB}
 $$
 
 $g < 1$ : image réduite ; $g = 1$ : image de même taille ; $g > 1$ : image agrandie.
@@ -56,10 +56,10 @@ $g < 1$ : image réduite ; $g = 1$ : image de même taille ; $g > 1$ : image agr
 
 ## Tableau des images — lentille convergente, objet réel
 
-| Position de l'objet | Position de l'image | Nature | Taille | Grossissement |
+| Position de l'objet | Position de l'image | Nature | Taille | Grandissement |
 | --- | --- | --- | --- | --- |
 | Au-delà de $2F$ | entre $F'$ et $2F'$ | réelle, renversée | réduite | $g < 1$ |
-| En $2F$ | en $2F$ (autre côté) | réelle, renversée | identique | $g = 1$ |
+| En $2F$ | en $2F'$ (autre côté) | réelle, renversée | identique | $g = 1$ |
 | Entre $F$ et $2F$ | au-delà de $2F'$ | réelle, renversée | agrandie | $g > 1$ |
 | En $F$ | à l'infini | — | — | — |
 | Entre $O$ et $F$ | même côté que l'objet | virtuelle, droite | agrandie | $g > 1$ |
@@ -71,11 +71,11 @@ Si $OA < 0$ (objet virtuel, du côté de l'image), le signe change dans la relat
 ## Les trois rayons de construction
 
 1. Rayon **parallèle à l'axe** → passe par $F'$ (convergente) ou son prolongement passe par $F'$ (divergente).
-2. Rayon **passant par $F$** → ressort **parallèle à l'axe**.
+2. Rayon **passant par $F$** (ou dirigé vers $F$ pour une divergente) → ressort **parallèle à l'axe**.
 3. Rayon **passant par $O$** → **sans dévier**.
 
 :::remarque Conseil de tracé
-Trace toujours les deux premiers rayons : leur intersection (réelle ou apparente) donne $A'$ ; le point $B'$ se déduit en projetant $B$ sur la ligne des images. Utilise une règle graduée et une échelle cohérente.
+Trace deux rayons issus du point $B$ de l'objet : leur intersection (réelle ou apparente) donne $B'$ ; le point $A'$ se déduit en abaissant la perpendiculaire de $B'$ sur l'axe. Utilise une règle graduée et une échelle cohérente.
 :::
 
 ## L'œil et les corrections

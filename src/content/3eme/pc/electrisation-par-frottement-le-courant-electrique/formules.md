@@ -17,17 +17,17 @@ $$
 
 :::formule Charge totale échangée
 $$
-q = n \cdot e
+|q| = n \cdot e
 $$
 
-avec $e = 1{,}6 \times 10^{-19}\ \text{C}$ (charge élémentaire) et $n$ le nombre d'électrons.
+avec $e = 1{,}6 \times 10^{-19}\ \text{C}$ (charge élémentaire) et $n$ le nombre d'électrons gagnés ou perdus.
 :::
 
 ## Tableau des grandeurs et unités
 
 | Grandeur | Symbole | Unité SI | Outil de mesure |
 | --- | --- | --- | --- |
-| Charge électrique | $q$ | coulomb ($\text{C}$) | compteur de charge |
+| Charge électrique | $q$ | coulomb ($\text{C}$) | se calcule : $q = I \cdot t$ |
 | Temps | $t$ | seconde ($\text{s}$) | chronomètre |
 | Intensité | $I$ | ampère ($\text{A}$) | ampèremètre (en **série**) |
 | Tension | $U$ | volt ($\text{V}$) | voltmètre (en **dérivation**, c'est-à-dire en parallèle) |
@@ -68,7 +68,7 @@ Les charges **restent** sur un isolant et **circulent** dans un conducteur : c'e
 | Chimique (électrolyse) | purification du cuivre, décomposition de l'eau |
 | Magnétique | électroaimant, sonnerie, relais |
 | Thermique (effet Joule) | grille-pain, bouilloire, chauffe-eau |
-| Lumineux | ampoule, lampe de torche |
+| Lumineux | ampoule, lampe de poche, DEL |
 
 ## Exemple numérique de référence
 

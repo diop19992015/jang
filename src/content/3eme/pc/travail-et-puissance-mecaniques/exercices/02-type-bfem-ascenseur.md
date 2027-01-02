@@ -11,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Contexte.** L’ascenseur d’un immeuble de Guédiawaye soulève une charge totale de masse $m = 600\ \mathrm{kg}$ d’un étage à l’autre, sur une hauteur $h = 12\ \mathrm{m}$, en une durée $t = 20\ \mathrm{s}$ (montée régulière). On prend $g = 9{,}8\ \mathrm{N/kg}$. On admet que la force de traction du câble est égale au poids de la charge.
+**Contexte.** L’ascenseur d’un immeuble de Guédiawaye soulève une charge totale de masse $m = 600\ \mathrm{kg}$ du rez-de-chaussée au quatrième étage, sur une hauteur $h = 12\ \mathrm{m}$, en une durée $t = 20\ \mathrm{s}$, à vitesse constante. On prend $g = 9{,}8\ \mathrm{N/kg}$. On admet que la force de traction du câble est égale au poids de la charge.
 
 **Partie A — Travail et puissance** (5 points)
 

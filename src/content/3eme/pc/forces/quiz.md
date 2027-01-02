@@ -34,7 +34,7 @@ Un solide est soumis à deux forces : $F_1 = 40\ \mathrm{N}$ et $F_2 = 40\ \math
 - [ ] Il faut que les deux forces soient de même sens
 - [ ] Il faut qu’elles soient perpendiculaires l’une à l’autre
 
-> Un solide à deux forces est en équilibre si et seulement si : même point d’application, **même direction**, **même intensité** et **sens opposés**. Deux forces de même sens s’ajoutent ($80\ \mathrm{N}$) : le solide accélère.
+> Un solide soumis à deux forces est en équilibre si et seulement si elles ont la **même droite d’action**, la **même intensité** et des **sens opposés**. Ici le point commun et l’intensité sont acquis : il reste la direction et le sens. Deux forces de même sens s’ajoutent ($80\ \mathrm{N}$) : le solide se met en mouvement.
 
 ## Question
 
@@ -42,7 +42,7 @@ Trois forces concourantes sont en équilibre. Que donne la construction « bout 
 
 - [ ] Une droite brisée
 - [x] Un triangle fermé
-- [ ] Un triangle ouvert dont l’écart est la résultante
+- [ ] Un triangle ouvert
 - [ ] Un cercle
 
 > Trois forces concourantes en équilibre forment un **triangle des forces fermé** : le troisième vecteur ramène au départ, la somme des forces est nulle. Avec plus de trois forces, on obtient un polygone fermé. Si le polygone ne se referme pas, l’écart donne la résultante.
@@ -100,7 +100,7 @@ Une lampe est suspendue à un fil. Comment est dirigée la tension du fil sur la
 - [ ] Perpendiculairement au fil.
 - [x] Le long du fil, vers le point d'attache.
 
-> La tension d'un fil s'exerce le long du fil et « tire » le corps vers le fil.
+> La tension d'un fil a la direction du fil et « tire » le corps vers le point de suspension.
 
 ## Question
 
@@ -155,7 +155,7 @@ Une boule de poids $4{,}9\ \mathrm{N}$ est suspendue immobile à un fil. Quelle 
 - [x] $4{,}9\ \mathrm{N}$
 - [ ] $2{,}45\ \mathrm{N}$
 
-> La boule est en équilibre sous deux forces, le poids et la tension : elles ont même intensité, même direction et des sens opposés. $T = P = 4{,}9\ \mathrm{N}$.
+> La boule est en équilibre sous deux forces, le poids et la tension : elles ont la même droite d'action, la même intensité et des sens opposés. $T = P = 4{,}9\ \mathrm{N}$.
 
 ## Question
 
@@ -178,3 +178,47 @@ Deux forces de $20\ \mathrm{N}$, parallèles et de sens opposés, s'exercent sur
 - [ ] Non, car $20 + 20 = 40\ \mathrm{N}$.
 
 > Pour l'équilibre, deux forces doivent avoir la **même direction (même droite d'action)**, la même intensité et des sens opposés. Décalées, elles font tourner le solide.
+
+## Question
+
+Avec quel appareil mesure-t-on l'intensité d'une force ?
+
+- [ ] Une balance
+- [x] Un dynamomètre
+- [ ] Un ampèremètre
+- [ ] Un thermomètre
+
+> Le dynamomètre contient un ressort gradué en newtons. La balance mesure une masse (en kg), pas une force.
+
+## Question
+
+Un astronaute de masse $80\ \mathrm{kg}$ arrive sur la Lune. Que deviennent sa masse et son poids ?
+
+- [ ] Sa masse et son poids diminuent.
+- [x] Sa masse reste $80\ \mathrm{kg}$, son poids diminue.
+- [ ] Sa masse diminue, son poids reste le même.
+- [ ] Rien ne change.
+
+> La masse (quantité de matière) ne dépend pas du lieu. Le poids $P = m \cdot g$ dépend de $g$, environ six fois plus faible sur la Lune ($\approx 1{,}6\ \mathrm{N/kg}$).
+
+## Question
+
+Un solide est soumis à deux forces seulement. Laquelle de ces conditions **ne fait pas** partie des conditions d'équilibre ?
+
+- [ ] Les deux forces ont la même droite d'action.
+- [ ] Les deux forces ont la même intensité.
+- [ ] Les deux forces sont de sens opposés.
+- [x] Les deux forces sont perpendiculaires.
+
+> Deux forces se compensent si elles sont portées par la même droite, ont la même intensité et des sens opposés. Deux forces perpendiculaires ne peuvent jamais se compenser.
+
+## Question
+
+À l'échelle $1\ \mathrm{cm} \leftrightarrow 500\ \mathrm{N}$, une flèche mesure $4\ \mathrm{cm}$. Quelle force représente-t-elle ?
+
+- [ ] $125\ \mathrm{N}$
+- [ ] $504\ \mathrm{N}$
+- [x] $2\,000\ \mathrm{N}$
+- [ ] $500\ \mathrm{N}$
+
+> Intensité $=$ longueur $\times$ échelle $= 4 \times 500 = 2\,000\ \mathrm{N}$.

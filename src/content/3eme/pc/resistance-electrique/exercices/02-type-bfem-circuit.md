@@ -13,7 +13,7 @@ indices:
 **Contexte.** Dans un laboratoire du collège de Ziguinchor, un élève réalise un circuit comportant un générateur de tension $U = 9\ \text{V}$, un interrupteur, deux résistances $R_1 = 6\ \Omega$ et $R_2 = 3\ \Omega$ montées **en parallèle**, et un ampèremètre qui mesure l'intensité totale.
 
 **Partie A.** (3 points)
-1. On donne ci-dessous la caractéristique $U = f(I)$ d'une résistance ohmique, obtenue au banc de mesure : elle est une droite passant par l'origine qui traverse le point $I = 0{,}5\ \text{A}$ pour $U = 4\ \text{V}$. Calculer la résistance de cette résistance. (2 pts)
+1. Au banc de mesure, l'élève a tracé la caractéristique $U = f(I)$ d'une autre résistance : c'est une droite qui passe par l'origine et par le point $I = 0{,}5\ \text{A}$, $U = 4\ \text{V}$. Calculer la valeur de cette résistance. (2 pts)
 2. Justifier, à partir du graphique, pourquoi cette résistance est dite *ohmique*. (1 pt)
 
 **Partie B.** (3 points)
@@ -23,7 +23,7 @@ indices:
 **Partie C.** (4 points)
 5. Calculer la résistance équivalente $R_{\text{éq}}$ du montage en parallèle de $R_1$ et $R_2$. (1,5 pt)
 6. Calculer l'intensité totale $I$ délivrée par le générateur et l'intensité $I_1$ qui traverse $R_1$. (1,5 pt)
-7. Quelle est la tension aux bornes de $R_2$ ? Justifier par la règle des nœuds ou la règle des mailles. (1 pt)
+7. Quelle est la tension aux bornes de $R_2$ ? Justifier. (1 pt)
 
 ## Solution
 
@@ -98,7 +98,7 @@ $$
 
 **7. Tension aux bornes de $R_2$.**
 
-Les deux résistances sont branchées aux **mêmes deux points** du circuit : en parallèle, la tension est commune. La règle des mailles (ou la définition du parallèle) donne :
+Les deux résistances sont branchées aux **mêmes deux points** du circuit, reliés directement aux bornes du générateur : en parallèle, la tension est commune. On a donc :
 
 $$
 U = U_1 = U_2 = 9\ \text{V}

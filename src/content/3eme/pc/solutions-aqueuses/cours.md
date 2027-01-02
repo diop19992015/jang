@@ -17,10 +17,10 @@ Les calculs de concentration sont le grand classique du BFEM de physique-chimie 
 ## Qu'est-ce qu'une solution ?
 
 :::definition Solution
-Une **solution** est un mélange homogène obtenu en dissolvant un corps (le **soluté**) dans un autre corps appelé **solvant**.
+Une **solution** est un mélange homogène obtenu en dissolvant un corps (le **soluté**, solide, liquide ou gazeux) dans un autre corps appelé **solvant**.
 :::
 
-- le **soluté** est le corps qui se dissout (sucrose, sel, glucose…) ;
+- le **soluté** est le corps qui se dissout (saccharose, c'est-à-dire le sucre de table, sel, glucose…) ;
 - le **solvant** est le corps qui dissout (dans une solution aqueuse, l'eau) ;
 - la **solution** est le mélange homogène obtenu : on ne distingue plus les deux corps.
 
@@ -31,11 +31,23 @@ Une **solution** est un mélange homogène obtenu en dissolvant un corps (le **s
 :::
 
 :::remarque Solution aqueuse
-Une solution **aqueuse** est une solution dont le solvant est l'eau. C'est le cas de presque toutes les solutions étudiées en classe : on note le solvant en dernier, par exemple « solution de chlorure de sodium dans l'eau ».
+Une solution **aqueuse** est une solution dont le solvant est l'eau. C'est le cas de presque toutes les solutions étudiées en classe : on la désigne par le nom du soluté, par exemple « solution aqueuse de chlorure de sodium ».
 :::
 
 :::erreur Attention
 Un mélange **hétérogène** (eau + sable, eau + huile) n'est pas une solution : les deux phases se distinguent à l'œil. Il faut un mélange **homogène** pour parler de solution.
+:::
+
+## Solubilité et solution saturée
+
+On ne peut pas dissoudre une quantité illimitée de soluté dans un volume donné de solvant. À partir d'une certaine masse, le soluté ajouté ne se dissout plus et se dépose au fond : la solution est **saturée**.
+
+:::definition Solubilité
+La **solubilité** d'un corps est la masse maximale de ce corps que l'on peut dissoudre dans un litre de solvant, à une température donnée. Elle s'exprime en g/L. Par exemple, on peut dissoudre environ $360$ g de sel dans un litre d'eau à $20\ °\mathrm{C}$.
+:::
+
+:::remarque Les solutions ioniques
+Quand on dissout du sel dans l'eau, il se disperse sous forme d'**ions** : $NaCl \longrightarrow Na^+ + Cl^-$. Ces ions permettent à la solution de **conduire le courant électrique**. Une solution de sucre, qui ne contient pas d'ions, conduit très mal le courant.
 :::
 
 ## Comment préparer une solution ?
@@ -91,6 +103,13 @@ $$
 - $n$ : quantité de matière, en **mol** ;
 - $m$ : masse, en **g** ;
 - $M$ : masse molaire du soluté, en **g/mol**.
+:::
+
+:::exemple Calculer une masse molaire
+La masse molaire d'un corps est la somme des masses molaires atomiques de ses atomes ($M(H) = 1$, $M(C) = 12$, $M(O) = 16$, $M(Na) = 23$, $M(Cl) = 35{,}5$ g/mol) :
+- $M(H_2O) = 2 \times 1 + 16 = 18$ g/mol ;
+- $M(NaCl) = 23 + 35{,}5 = 58{,}5$ g/mol ;
+- $M(NaOH) = 23 + 16 + 1 = 40$ g/mol.
 :::
 
 :::formule Concentration molaire
@@ -151,7 +170,7 @@ $$
 :::
 
 :::exemple Dilution d'une solution concentrée
-On dispose de $100$ mL d'une solution à $5$ g/L. On la complète au trait de jauge avec de l'eau jusqu'à $500$ mL.
+On prélève $100$ mL d'une solution à $5$ g/L, on les verse dans une fiole jaugée de $500$ mL et on complète avec de l'eau jusqu'au trait de jauge.
 
 $$
 C_2 = \frac{C_1 \times V_1}{V_2} = \frac{5 \times 0{,}1}{0{,}5} = 1 \ \text{g/L}
@@ -168,13 +187,14 @@ Si le volume est multiplié par $k$, la concentration est divisée par $k$. Ici 
 
 :::remarque Des solutions utiles au quotidien
 - L'eau distribuée à Dakar est traitée avec un faible taux de chlore : c'est une **solution diluée** qui désinfecte l'eau sans être dangereuse.
-- Les **solutions de réhydratation orale** (glucose + sel + potassium dissous dans de l'eau propre) sont utilisées contre la déshydratation.
-- Dans les cultures, les engrais issus des **phosphates de Taiba** sont dissous dans l'eau pour nourrir les plantes : la concentration de la solution doit être bien réglée, trop concentrée elle brûle les racines.
+- Les **solutions de réhydratation orale** (glucose, chlorure de sodium et chlorure de potassium dissous dans de l'eau propre) sont utilisées contre la déshydratation, notamment en cas de diarrhée.
+- Dans les cultures, certains engrais solubles sont dissous dans l'eau d'arrosage pour nourrir les plantes (le Sénégal fabrique des engrais à partir des phosphates de Taïba) : la concentration doit être bien réglée, car une solution trop concentrée brûle les racines.
 :::
 
 ## Ce qu'il faut retenir
 
 - Une **solution** = **soluté** dissous dans un **solvant** ; solution aqueuse : solvant = eau.
+- Au-delà de sa **solubilité**, le soluté ne se dissout plus : la solution est **saturée**.
 - Concentration massique : $C_m = \dfrac{m}{V}$, en **g/L**.
 - Quantité de matière : $n = \dfrac{m}{M}$, en **mol**.
 - Concentration molaire : $C = \dfrac{n}{V}$, en **mol/L**.

@@ -16,6 +16,7 @@ objectifs:
 - **Solution** : mélange homogène de **soluté** (se dissout) + **solvant** (dissout).
 - **Solution aqueuse** : le solvant est l'eau.
 - Exemple : sel ($NaCl$) + eau → soluté = sel, solvant = eau.
+- **Solubilité** : masse maximale de soluté dissoute par litre de solvant ; au-delà, la solution est **saturée**.
 :::
 
 :::formule Concentration massique
@@ -73,6 +74,7 @@ La quantité de soluté ne change pas : on ajoute seulement du solvant.
 - **Solution homogène** : mélange où l'on ne distingue plus les corps.
 - **Concentration massique** : masse de soluté pour un litre de solution.
 - **Concentration molaire** : nombre de moles de soluté pour un litre de solution.
-- **Masse molaire** : masse d'une mole d'une substance (g/mol).
+- **Masse molaire** : masse d'une mole d'une substance (g/mol) ; $M(NaCl) = 23 + 35{,}5 = 58{,}5$ g/mol.
+- **Solution saturée** : solution qui ne peut plus dissoudre de soluté.
 - **Dilution** : ajout de solvant qui diminue la concentration.
 - **Fiole jaugée** : récipient qui mesure exactement un volume donné.

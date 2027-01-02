@@ -15,7 +15,7 @@ objectifs:
 
 :::formule Force et newton
 - Une **force** : poussée ou traction, caractérisée par **point d’application, direction, sens, intensité**.
-- Unité : le **newton** ($\mathrm{N}$) ; $1\ \mathrm{N} \approx$ poids d’un paquet de $100\ \mathrm{g}$.
+- Unité : le **newton** ($\mathrm{N}$) ; $1\ \mathrm{N} \approx$ poids d’un paquet de $100\ \mathrm{g}$. Appareil de mesure : le **dynamomètre**.
 - Effets : déformer un corps, le mettre en mouvement ou modifier son mouvement, le maintenir en équilibre.
 :::
 
@@ -41,9 +41,9 @@ $$
 :::
 
 :::formule Équilibre d’un solide à deux forces
-Deux forces sont en équilibre si et seulement si : **même point d’application**, **même direction**, **même intensité**, **sens opposés** ($\vec{F_1} + \vec{F_2} = \vec{0}$).
+Deux forces se compensent si et seulement si : **même droite d’action**, **même intensité**, **sens opposés** ($\vec{F_1} + \vec{F_2} = \vec{0}$).
 
-Exemple type : **la pince** (pincette, pince à linge, étau).
+Exemple type : un objet suspendu à un fil, immobile ($T = P$).
 :::
 
 :::formule Triangle et polygone des forces
@@ -57,7 +57,7 @@ Exemple type : **la pince** (pincette, pince à linge, étau).
 1. Lire l’énoncé et **classer les forces** : poids ($P = m \cdot g$, vers le bas), tension (le long du fil), réaction (perpendiculaire au support).
 2. Calculer le poids : $P = m \times 9{,}8$, toujours avec l’unité $\mathrm{N}$.
 3. Tracer un vecteur : échelle → point d’application → direction → sens → longueur = intensité ÷ échelle.
-4. Pour l’équilibre : vérifier les **4 conditions** des deux forces (point, direction, intensité, sens).
+4. Pour l’équilibre : vérifier les **3 conditions** des deux forces (même droite d’action, même intensité, sens opposés).
 5. Pour plusieurs forces concourantes : construire le **triangle (ou polygone) bout à bout** et vérifier la fermeture.
 6. Vérifier le résultat : un poids est vertical vers le bas, une réaction est perpendiculaire au support, une tension suit le fil.
 
@@ -66,7 +66,7 @@ Exemple type : **la pince** (pincette, pince à linge, étau).
 2. Oublier $g = 9{,}8\ \mathrm{N/kg}$ ou écrire $g = 9{,}8\ \mathrm{N}$.
 3. Oublier l’échelle ou l’unité du résultat ($P = 49\ \mathrm{N}$, $F = 40\ \mathrm{N}$).
 4. Dire que la réaction d’une table est horizontale : elle est **verticale, vers le haut**.
-5. Croire que deux forces de même intensité et de sens opposés sont en équilibre alors qu’elles ne sont **pas alignées** : il faut aussi même direction et même point d’application.
+5. Croire que deux forces de même intensité et de sens opposés se compensent alors qu’elles ne sont **pas alignées** : il faut aussi la même droite d’action, sinon le solide tourne.
 6. Fermer le triangle « à peu près » : les longueurs doivent suivre l’échelle, sinon la résultante n’est pas nulle.
 :::
 
@@ -80,7 +80,8 @@ Exemple type : **la pince** (pincette, pince à linge, étau).
 - **Poids $P$** : force d’attraction de la Terre, $P = m \cdot g$, en $\mathrm{N}$.
 - **Centre de gravité** : point d’application du poids.
 - **Tension** : force de traction d’un fil sur un corps.
-- **Réaction d’un support** : force de réponse du support, perpendiculaire à lui.
+- **Réaction d’un support** : force exercée par le support sur le corps posé ; sans frottement, elle est perpendiculaire au support.
 - **Équilibre** : état d’un solide immobile, résultante des forces nulle.
-- **Solide à deux forces** : solide soumis à deux forces égales, opposées et alignées (la pince).
+- **Dynamomètre** : appareil à ressort qui mesure l’intensité d’une force en newtons.
+- **Solide soumis à deux forces en équilibre** : les deux forces sont égales, opposées et portées par la même droite.
 - **Triangle des forces** : construction bout à bout des trois forces en équilibre, qui se referme.

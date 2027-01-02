@@ -4,7 +4,7 @@ difficulte: 1
 type: entrainement
 indices:
   - Écris d’abord les données avec leurs unités : la masse est en kg, le poids en N.
-  - Pour le poids, applique P = m·g avec g = 9,8 N/kg.
+  - Pour le poids, applique P = m·g avec g = 9,8 N/kg (valeur donnée dans l'énoncé).
   - Pour le tracé, divise l’intensité par la valeur de l’échelle pour obtenir la longueur en cm.
 ---
 
@@ -50,7 +50,7 @@ On trace une flèche de $5\ \mathrm{cm}$ partant du point B, dirigée verticalem
 
 **3. Directions différentes.**
 
-Deux forces de directions différentes ne peuvent pas se réduire à une seule droite : elles ne sont **pas alignées**. Leur somme ne peut donc pas être nulle à moins d’intervenir avec une troisième force (voir le triangle des forces).
+Les deux forces ne sont pas portées par des droites parallèles : l’une est horizontale, l’autre verticale. Elles ne peuvent donc pas se compenser à elles seules : un solide soumis uniquement à ces deux forces ne serait pas en équilibre. Il faudrait une troisième force (voir le triangle des forces).
 
 **4. Poids du paquet de 3 kg.**
 
@@ -64,23 +64,23 @@ Le poids du paquet est $29{,}4\ \mathrm{N}$, dirigé verticalement vers le bas.
 
 $$P = m \cdot g = 10 \times 9{,}8 = 98\ \mathrm{N}$$
 
-Le poids du bidon est $98\ \mathrm{N}$ (soit presque $100\ \mathrm{N}$, c’est-à-dire environ la force d’un paquet de $10\ \mathrm{kg}$).
+Le poids du bidon est $98\ \mathrm{N}$, soit presque $100\ \mathrm{N}$ : on retrouve l’ordre de grandeur $P \approx 10 \times m$.
 
 **6. Caisse posée sur une table.**
 
 - Poids : $P = m \cdot g = 20 \times 9{,}8 = 196\ \mathrm{N}$, vertical vers le bas, appliqué au centre de gravité.
 - La table exerce sur la caisse la **réaction du support** $R$, perpendiculaire à la table donc **verticale**, dirigée **vers le haut** (vers la caisse).
-- La caisse étant immobile, elle est en équilibre : les deux forces ont même direction, même point d’application et des sens opposés, donc $R = P = 196\ \mathrm{N}$.
+- La caisse étant immobile, elle est en équilibre sous ces deux forces : elles ont la même droite d’action (la verticale), des sens opposés et donc la même intensité, $R = P = 196\ \mathrm{N}$.
 
 **7. Tension de la corde.**
 
 $$P = m \cdot g = 4 \times 9{,}8 = 39{,}2\ \mathrm{N}$$
 
-Le sac est immobile : le poids ($39{,}2\ \mathrm{N}$ vers le bas) et la tension $T$ ($39{,}2\ \mathrm{N}$ vers le haut, le long de la corde) forment un solide à deux forces en équilibre. Donc $T = P = 39{,}2\ \mathrm{N}$.
+Le sac est immobile : il est en équilibre sous deux forces, le poids ($39{,}2\ \mathrm{N}$ vers le bas) et la tension $T$ de la corde (vers le haut, le long de la corde), qui se compensent. Donc $T = P = 39{,}2\ \mathrm{N}$.
 
 **8. Équilibre avec deux forces de 25 N.**
 
-Oui, le bouchon est en équilibre : les deux forces ont le **même point d’application** (O), la **même direction** (la droite horizontale), la **même intensité** ($25\ \mathrm{N}$) et des **sens opposés** (gauche / droite). Leur résultante est nulle, conformément aux conditions d’équilibre d’un solide soumis à deux forces.
+Oui, le bouchon est en équilibre : les deux forces ont la **même droite d’action** (la droite horizontale passant par O), la **même intensité** ($25\ \mathrm{N}$) et des **sens opposés** (gauche / droite). Leur résultante est nulle, conformément aux conditions d’équilibre d’un solide soumis à deux forces.
 
 **9. Résultante avec 25 N et 30 N.**
 

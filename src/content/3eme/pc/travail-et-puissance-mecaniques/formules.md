@@ -39,7 +39,7 @@ $$
 \eta = \frac{P_u}{P_m} \times 100\,\% = \frac{W_u}{W_m} \times 100\,\%
 $$
 
-- $P_u$ : puissance **utile** (délivrée), $P_m$ : puissance **moteur** (absorbée)
+- $P_u$ : puissance **utile** (délivrée), $P_m$ : puissance **absorbée** par le moteur
 - $\eta < 100\,\%$ toujours : pertes par frottements et chaleur.
 :::
 
@@ -53,7 +53,7 @@ $$
 | Corps immobile ($d = 0$) | quelconque | $0$ | nul |
 
 :::remarque Trois exemples à retenir
-- **Marcher avec un sac, bras horizontal** : le poids et la force du bras sont perpendiculaires au déplacement → $W = 0$.
+- **Marcher sur un sol horizontal en portant un sac** : le poids du sac et la force du bras sont verticaux, perpendiculaires au déplacement → $W = 0$.
 - **Monter les escaliers avec un sac** : le poids est dans le sens inverse du déplacement vertical → travail résistant.
 - **Descendre les escaliers avec un sac** : le poids va dans le sens du déplacement → travail moteur.
 :::
@@ -125,7 +125,7 @@ $$
 - Toujours convertir **avant** de calculer : centimètres en mètres, minutes en secondes.
 - Vérifier le **signe** du travail : positif → moteur ; négatif → résistant ; nul → perpendiculaire.
 - Un travail se calcule en **joules**, une puissance en **watts** : ne jamais confondre les deux.
-- Après un calcul de puissance, vérifier l’ordre de grandeur : un humain, c’est quelques cents de watts ; un moteur d’ascenseur, quelques kilowatts.
+- Après un calcul de puissance, vérifier l’ordre de grandeur : un humain fournit au plus quelques centaines de watts ; un moteur d’ascenseur, quelques kilowatts.
 - Le rendement se donne **en pourcentage** et ne dépasse jamais $100\,\%$.
 
 :::remarque Mémoire du cheval-vapeur

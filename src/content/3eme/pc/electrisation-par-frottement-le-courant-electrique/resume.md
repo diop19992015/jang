@@ -15,7 +15,7 @@ objectifs:
 :::formule Les trois modes d'électrisation
 - **Par frottement** : deux corps isolants frottés l'un contre l'autre (règle en caoutchouc + laine).
 - **Par contact** : un corps électrisé touche un autre corps → il lui cède des charges, de même signe.
-- **Par influence** : un corps électrisé approché d'un conducteur isolé le charge **sans le toucher** (approcher → séparer → éloigner).
+- **Par influence** : un corps électrisé approché de deux conducteurs isolés en contact les charge **sans les toucher** (approcher la règle → séparer les conducteurs → éloigner la règle).
 :::
 
 :::formule Loi des charges
@@ -35,10 +35,10 @@ e = 1{,}6 \times 10^{-19}\ \text{C}
 $$
 
 $$
-q = n \cdot e
+|q| = n \cdot e
 $$
 
-($n$ = nombre d'électrons, $q$ en coulombs.)
+($n$ = nombre d'électrons, $q$ en coulombs ; $q < 0$ si le corps a gagné des électrons.)
 :::
 
 :::formule Intensité du courant

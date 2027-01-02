@@ -12,9 +12,9 @@ indices:
 
 **Partie A. Travail d’une force**
 
-1. Une force motrice de $F = 50\ \mathrm{N}$ tire une caisse de $d = 3\ \mathrm{m}$ dans sa direction. Calculer le travail effectué et dire s’il est moteur ou résistant.
+1. Une force de $F = 50\ \mathrm{N}$ tire une caisse sur $d = 3\ \mathrm{m}$, dans le sens du déplacement. Calculer le travail effectué et dire s’il est moteur ou résistant.
 2. Une force de $F = 40\ \mathrm{N}$ forme un angle $\alpha = 60°$ avec le déplacement ($\cos 60° = 0{,}5$) et le déplace de $d = 10\ \mathrm{m}$. Calculer le travail.
-3. Une force de frottement de $f = 20\ \mathrm{N}$ s’oppose au déplacement d’un sled sur $d = 500\ \mathrm{m}$. Calculer le travail de cette force et donner son caractère.
+3. Une force de frottement de $f = 20\ \mathrm{N}$ s’oppose au déplacement d’un chariot sur $d = 500\ \mathrm{m}$. Calculer le travail de cette force et donner son caractère.
 4. Un porteur de sacs porte un sac de $F = 120\ \mathrm{N}$ au bout du bras (force verticale vers le haut) et marche horizontalement sur $100\ \mathrm{m}$. Quel travail la force du bras effectue-t-elle ? Justifier.
 
 **Partie B. Travail du poids**
@@ -51,7 +51,7 @@ Le travail est $W = 200\ \mathrm{J}$ : il est moteur car $\cos 60° > 0$. Seule 
 
 **3. Travail d’une force de frottement.**
 
-La force de frottement est **direction opposée** au déplacement : $\alpha = 180°$, $\cos 180° = -1$.
+La force de frottement est de **sens opposé** au déplacement : $\alpha = 180°$, $\cos 180° = -1$.
 
 $$W = f \cdot d \cdot \cos 180° = 20 \times 500 \times (-1) = -10\,000\ \mathrm{J} = -10\ \mathrm{kJ}$$
 
@@ -111,7 +111,7 @@ La puissance développée est donc $3528\ \mathrm{W}$, soit environ $3{,}5\ \mat
 
 $$P = \frac{3528}{736} = 4{,}8\ \mathrm{CV}$$
 
-L’ascenseur développe une puissance d’environ $4{,}8\ \mathrm{CV}$, ce qui est de l’ordre de la puissance d’un petit moteur d’ascenseur.
+L’ascenseur développe une puissance d’environ $4{,}8\ \mathrm{CV}$.
 
 :::remarque Contrôle des résultats
 - Un travail de quelques milliers de joules et une puissance de quelques watts ou kilowatts sont des ordres de grandeur normaux.

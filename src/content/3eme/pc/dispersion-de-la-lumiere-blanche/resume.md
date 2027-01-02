@@ -67,7 +67,7 @@ Chaque goutte de pluie joue le rôle d'un prisme : décomposition de la lumière
 - **Prisme triangulaire** : solide transparent à faces planes qui dévie la lumière.
 - **Spectre** : bande des couleurs obtenue après décomposition (rouge → violet).
 - **Décomposition** : séparation ; **recomposition** : réunion en lumière blanche.
-- **Réfractivité** : aptitude d'un milieu à dévier la lumière (elle varie avec la couleur).
+- **Indice de réfraction** : grandeur qui indique combien un milieu dévie la lumière ; dans le verre, il varie avec la couleur.
 - **Longueur d'onde** : distance entre deux crêtes de la lumière, en nanomètres (nm).
 - **Transparent / translucide / opaque** : corps qui laisse passer toute la lumière / une partie / aucune.
 - **Couleurs primaires additives** : rouge, vert, bleu (écrans de télévision).

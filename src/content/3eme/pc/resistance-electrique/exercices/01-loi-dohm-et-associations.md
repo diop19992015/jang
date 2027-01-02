@@ -13,7 +13,7 @@ indices:
 **Partie A. Loi d'Ohm**
 
 1. Une résistance de $R = 10\ \Omega$ est parcourue par un courant de $I = 0{,}6\ \text{A}$. Calculer la tension $U$ à ses bornes.
-2. Une lampe de torche est alimentée par une tension $U = 4{,}5\ \text{V}$ et son intensité est $I = 0{,}3\ \text{A}$. Calculer la résistance de la lampe.
+2. La lampe d'une lampe de poche, en fonctionnement, est soumise à une tension $U = 4{,}5\ \text{V}$ et traversée par un courant $I = 0{,}3\ \text{A}$. Calculer la résistance de la lampe dans ces conditions.
 3. Une résistance de $R = 2\ \text{k}\Omega$ est soumise à une tension $U = 10\ \text{V}$. Calculer l'intensité du courant (résultat en ampères).
 
 **Partie B. Caractéristique**
@@ -53,7 +53,7 @@ $$
 R = \frac{4{,}5}{0{,}3} = 15\ \Omega
 $$
 
-La résistance de la lampe est $15\ \Omega$.
+La résistance de la lampe en fonctionnement est $15\ \Omega$. (Une lampe n'étant pas un conducteur ohmique, cette valeur ne vaut que pour ce point de fonctionnement : filament froid, sa résistance est plus faible.)
 
 **3. Intensité avec une résistance en kΩ.**
 

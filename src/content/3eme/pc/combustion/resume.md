@@ -79,6 +79,11 @@ $$
 - Confondre $CO$ (monoxyde) et $CO_2$ (dioxyde).
 :::
 
+## Identifier les produits
+
+- $CO_2$ : il **trouble l'eau de chaux**.
+- Eau : elle fait **bleuir le sulfate de cuivre anhydre** (blanc).
+
 ## Sécurité
 
 - Le $CO$ est **incolore et inodore** : il ne se détecte pas sans appareil.

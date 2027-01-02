@@ -33,12 +33,12 @@ Les corps électrisés possèdent deux sortes de charges électriques :
 - Deux charges **de même signe** se **repoussent** (deux $+$ ou deux $-$).
 - Deux charges de **signes différents** s'**attirent** (un $+$ et un $-$).
 
-Dans un corps neutre, le nombre de charges positives est égal au nombre de charges négatives : le corps n'éprouve aucune force.
+Dans un corps neutre, le nombre de charges positives est égal au nombre de charges négatives : il ne porte aucune charge globale. Un corps électrisé attire pourtant les corps neutres légers (petits papiers), car il déplace légèrement leurs charges.
 :::
 
 :::methode Observer qu'un corps est électrisé
 1. Rapprocher du corps de petits morceaux de papier ou de laine : ils sont attirés.
-2. Approcher successivement une balle de liège suspendue par un fil : elle est attirée, puis repoussée (le contact lui a transféré une charge de même signe).
+2. Approcher une petite boule légère (liège, sureau) suspendue par un fil isolant : elle est attirée, touche le corps, puis est repoussée (le contact lui a transféré une charge de même signe).
 3. Conclure : le corps est électrisé et porte une charge, soit positive, soit négative.
 :::
 
@@ -56,20 +56,21 @@ L'**électrisation par contact** consiste à mettre un corps électrisé en cont
 
 L'**électrisation par influence** (ou par induction) permet d'électriser un corps **sans le toucher**.
 
-:::methode Les trois étapes de l'électrisation par influence
-1. Approcher un corps électrisé (une règle négative) d'un conducteur isolé.
-2. Séparer les deux corps **toujours dans cet ordre** (retirer d'abord la règle).
-3. Le conducteur est électrisé : une extrémité porte des charges de signe opposé à la règle, l'autre extrémité des charges de même signe.
+:::methode Électriser deux sphères par influence
+1. Placer l'une contre l'autre deux sphères métalliques **isolées** (posées sur des pieds isolants).
+2. **Approcher** une règle chargée négativement de l'une des sphères, sans la toucher : les électrons libres, repoussés, passent dans la sphère la plus éloignée. La sphère proche devient **positive**, la sphère éloignée **négative**.
+3. **Séparer** les deux sphères en gardant la règle à proximité.
+4. **Éloigner** la règle : chaque sphère reste chargée (la proche $+$, l'éloignée $-$).
 :::
 
-:::remarque Pourquoi séparer dans cet ordre ?
-Si l'on retire d'abord la règle, les charges séparées se neutralisent et le conducteur redevient neutre. L'ordre des manipulations est souvent demandé au BFEM : **approcher, séparer, éloigner**.
+:::remarque Pourquoi respecter cet ordre ?
+Si l'on éloigne la règle **avant** de séparer les sphères, les électrons se répartissent de nouveau et l'ensemble redevient neutre. De même, un **seul** conducteur isolé n'est électrisé par influence que tant que la règle est proche. L'ordre est souvent demandé au BFEM : **approcher, séparer, éloigner**.
 :::
 
 ## Conducteurs et isolants
 
 :::formule Corps conducteurs et corps isolants
-| Corps conducteurs | Corps isolants (isolants) |
+| Corps conducteurs | Corps isolants |
 | --- | --- |
 | tous les **métaux** (cuivre, aluminium, fer) | caoutchouc, plastique, gomme |
 | l'eau impure, le corps humain | verre, bois sec, papier |
@@ -85,7 +86,7 @@ L'eau **distillée** est isolante, mais l'eau du robinet (qui contient des sels)
 :::
 
 :::erreur Sécurité électrique
-Une installation domestique est sous $220\ \text{V}$ (réseau SENELEC). Tous les appareils métalliques d'un lave-linge ou d'un réfrigérateur doivent être **mis à la terre**. Ne jamais toucher un fil dénudé, surtout avec les mains mouillées.
+Une installation domestique est sous $220\ \text{V}$ (réseau SENELEC). Les carcasses métalliques des appareils (lave-linge, réfrigérateur) doivent être **reliées à la terre**. Ne jamais toucher un fil dénudé, surtout avec les mains mouillées.
 :::
 
 ## La charge élémentaire
@@ -97,12 +98,12 @@ $$
 e = 1{,}6 \times 10^{-19}\ \text{C}
 $$
 
-Une charge électrique totale $q$ est toujours un multiple entier de $e$ :
+La valeur d'une charge électrique est toujours un multiple entier de $e$ :
 $$
-q = n \cdot e
+|q| = n \cdot e
 $$
 
-où $n$ est le **nombre d'électrons** échangés (en positif si le corps a perdu des électrons).
+où $n$ est le **nombre d'électrons** échangés. La charge est **négative** si le corps a **gagné** des électrons, **positive** s'il en a **perdu**.
 :::
 
 :::exemple Calculer une charge
@@ -112,12 +113,12 @@ $$
 q = n \cdot e = 5 \times 10^{10} \times 1{,}6 \times 10^{-19} = 8 \times 10^{-9}\ \text{C}
 $$
 
-Le corps porte une charge négative de $8 \times 10^{-9}\ \text{C}$, soit $8\ \text{nC}$.
+Le corps a gagné des électrons : sa charge est **négative**, $q = -8 \times 10^{-9}\ \text{C}$ (soit $-8\ \text{nC}$).
 :::
 
 :::erreur Les erreurs d'exposant coûtent des points
-- Ne jamais écrire $e = 1{,}6 \times 10^{-19}$ **sans unité** : la coulomb (C) est obligatoire.
-- En multipliant des puissances de $10$, on **ajoute les exposants** : $10^{10} \times 10^{-19} = 10^{-9}$ (et non $10^{-110}$).
+- Ne jamais écrire $e = 1{,}6 \times 10^{-19}$ **sans unité** : le coulomb (C) est obligatoire.
+- En multipliant des puissances de $10$, on **ajoute les exposants** : $10^{10} \times 10^{-19} = 10^{-9}$ (et non $10^{-190}$).
 :::
 
 ## Le courant électrique
@@ -126,7 +127,7 @@ Le corps porte une charge négative de $8 \times 10^{-9}\ \text{C}$, soit $8\ \t
 Un **courant électrique** est un **déplacement ordonné de charges électriques** dans un conducteur. Dans un métal, ce sont les électrons qui se déplacent.
 :::
 
-L'**intensité** du courant mesure la quantité de charge qui traverse une section du conducteur en unité de temps :
+L'**intensité** du courant mesure la quantité de charge qui traverse une section du conducteur par unité de temps. Elle se mesure avec un **ampèremètre** branché **en série** :
 
 :::formule Intensité du courant
 $$
@@ -153,7 +154,7 @@ Par convention, le courant circule du **pôle positif $+$** vers le **pôle nég
 
 ## Le circuit électrique
 
-Un circuit électrique se compose toujours de trois éléments :
+Un circuit électrique se compose toujours de trois sortes d'éléments (auxquels on ajoute souvent un **interrupteur**) :
 
 - un **générateur** (pile $1{,}5\ \text{V}$ ou $9\ \text{V}$, secteur $220\ \text{V}$, panneau solaire) qui fournit la tension ;
 - des **conducteurs** (fils de cuivre) qui assurent la circulation du courant ;
@@ -178,7 +179,7 @@ Au BFEM, la durée est parfois donnée en **minutes** : il faut la convertir en 
 | **Chimique** | transformation chimique (électrolyse) | purification du cuivre, décomposition de l'eau |
 | **Magnétique** | production d'un champ magnétique (électroaimant) | sonnerie, relais, appareils de levage |
 | **Thermique** | production de chaleur (effet Joule) | grille-pain, bouilloire, chauffe-eau |
-| **Lumineux** | production de lumière | ampoule, lampe de lampe torche |
+| **Lumineux** | production de lumière | ampoule, lampe de poche, DEL |
 :::
 
 :::remarque Le courant est utile… et dangereux
@@ -190,7 +191,7 @@ Le courant produit aussi des **effets involontaires** sur le corps humain : à p
 - Frotter deux corps isolants les **électrise** : charges $+$ et $-$ ; même signe → répulsion, signes différents → attraction.
 - Trois modes d'électrisation : **par frottement**, **par contact**, **par influence**.
 - Les **conducteurs** (métaux, eau impure, corps humain) laissent circuler les charges ; les **isolants** (caoutchouc, verre, plastique) les retiennent.
-- Charge élémentaire : $e = 1{,}6 \times 10^{-19}\ \text{C}$ et $q = n \cdot e$.
+- Charge élémentaire : $e = 1{,}6 \times 10^{-19}\ \text{C}$ et $|q| = n \cdot e$ (négative si le corps a gagné des électrons).
 - Intensité : $I = q/t$, en ampères ($\text{A}$), avec $q$ en coulombs et $t$ en secondes.
 - Un circuit comprend un **générateur**, des **conducteurs** et des **récepteurs** ; le courant conventionnel circule du $+$ au $-$ à l'extérieur du générateur.
 - Le courant produit quatre effets : **chimique, magnétique, thermique, lumineux**.

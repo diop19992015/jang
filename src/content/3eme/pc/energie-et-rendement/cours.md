@@ -12,7 +12,7 @@ objectifs:
 ---
 
 :::remarque À quoi ça sert au BFEM ?
-L’énergie est la notion physique la plus transversale du programme : elle relie la mécanique (cinétique, potentielle), l’électricité (effet Joule) et la chimie (combustions). Au BFEM, on vous demande presque toujours de reconnaître des transformations d’énergie, de calculer une énergie ou un rendement, puis de commenter un document sur la pollution. Trois exercices sur les quatre tombent ici : c’est un point à ne pas perdre.
+L’énergie est la notion physique la plus transversale du programme : elle relie la mécanique (cinétique, potentielle), l’électricité (effet Joule) et la chimie (combustions). Au BFEM, on vous demande souvent de reconnaître des transformations d’énergie, de calculer une énergie ou un rendement, puis de commenter un document sur la pollution : ce sont des points à ne pas perdre.
 :::
 
 ## Qu’est-ce que l’énergie ?
@@ -29,7 +29,7 @@ L’unité d’énergie dans le Système international est le **joule**, de symb
 | Joule | $J$ | unité de base |
 | kilojoule | $kJ$ | $1\ kJ = 1000\ J$ |
 | watt-heure | $Wh$ | $1\ Wh = 3600\ J$ |
-| kilowatt-heure | $kWh$ | $1\ kWh = 3{,}6 \times 10^6\ J$ (facture d’EDM) |
+| kilowatt-heure | $kWh$ | $1\ kWh = 3{,}6 \times 10^6\ J$ (facture de la Senelec) |
 :::
 
 :::erreur Attention à l’unité
@@ -46,14 +46,14 @@ L’énergie existe sous de nombreuses formes, qui peuvent se transformer les un
 | Cinétique | le mouvement d’un corps | voiture en marche |
 | Potentielle | position dans un champ (pesanteur) | eau retenue dans un barrage |
 | Interne | agitation des molécules (chaleur) | eau chaude, braises |
-| Électricité | transporter l’énergie sur de longues distances | secteur, batterie |
+| Électrique | énergie transportée par le courant, facile à acheminer loin | secteur, batterie |
 | Chimique | stockée dans les liaisons des corps | gaz butane, essence |
 | Lumineuse | émission de lumière | Soleil, lampe |
 | Sonore | vibration de l’air | musique |
 :::
 
 :::remarque Une règle d’or : la conservation
-L’énergie ne se crée pas et ne disparaît pas : elle **se transforme**. Dans toute transformation, l’énergie totale reste égale. On parle de **bilan d’énergie** : énergie d’entrée = énergie de sortie + pertes.
+L’énergie ne se crée pas et ne disparaît pas : elle **se transforme**. Dans toute transformation, l’énergie totale reste constante. On parle de **bilan d’énergie** : énergie d’entrée = énergie de sortie + pertes.
 :::
 
 ## Énergie cinétique et énergie potentielle
@@ -77,8 +77,9 @@ $$
 E_p = m \times g \times h
 $$
 
-- $g = 10\ N/kg$ (champ gravitationnel terrestre) ;
-- $h$ : hauteur en mètres ($m$) ;
+- $m$ : masse en kilogrammes ($kg$) ;
+- $g$ : intensité de la pesanteur, $g \approx 9{,}8\ N/kg$, que l’on arrondit souvent à $10\ N/kg$ ;
+- $h$ : hauteur en mètres ($m$), mesurée par rapport à un niveau de référence (souvent le sol) ;
 - $E_p$ : en joules ($J$).
 :::
 
@@ -163,7 +164,7 @@ $$
 :::
 
 :::exemple Chaîne d’une voiture
-Gaz (énergie chimique) → moteur (énergie mécanique) → roues (mouvement). Pertes : chaleur du moteur, frottement des pneus, bruit.
+Carburant, essence ou gasoil (énergie chimique) → moteur (énergie mécanique) → roues (mouvement). Pertes : chaleur du moteur, frottement des pneus, bruit.
 :::
 
 ## Le rendement
@@ -177,7 +178,7 @@ $$
 \eta = \frac{E_{\text{utile}}}{E_{\text{fournie}}}
 $$
 
-- $\eta$ est un nombre sans unité, toujours **inférieur ou égal à 1** ;
+- $\eta$ est un nombre sans unité, toujours **inférieur à 1** pour un appareil réel (il y a toujours des pertes) ;
 - on l’exprime souvent en pourcentage : $\eta\ (\%) = \eta \times 100$.
 :::
 
@@ -214,26 +215,27 @@ Un appareil moderne a un rendement d’autant plus élevé qu’il perd peu par 
 
 ## De l’énergie à la pollution
 
-La plupart de l’énergie utilisée au Sénégal vient de combustibles fossiles (fioul, gaz, charbon) importés ou produits par la **raffinerie de Dakar**. Leur combustion rejette du dioxyde de carbone $CO_2$, des suies et, si elle est incomplète, du monoxyde de carbone $CO$ toxique.
+La plus grande partie de l’énergie utilisée au Sénégal vient de combustibles fossiles (fioul, gaz, charbon), longtemps entièrement importés et raffinés près de Dakar ; le pays produit aussi du pétrole en mer depuis 2024 (champ de Sangomar). Leur combustion rejette du dioxyde de carbone $CO_2$, des suies et, si elle est incomplète, du monoxyde de carbone $CO$ toxique.
 
 :::formule Les énergies au Sénégal
 | Énergie | Type | Exemple sénégalais |
 | --- | --- | --- |
-| Pétrole, gaz | fossile | raffinerie de Dakar, GPL des cuisinières |
+| Pétrole, gaz | fossile | carburants, gaz butane des cuisines |
 | Fioul, charbon | fossile | centrales thermiques |
-| Solaire | renouvelable | panneaux dans les régions hors réseau |
-| Hydraulique | renouvelable | barrages (Manantali, Félou) |
+| Solaire | renouvelable | centrales solaires, panneaux dans les villages hors réseau |
+| Éolien | renouvelable | parc éolien de Taïba Ndiaye |
+| Hydraulique | renouvelable | barrages de l’OMVS sur le fleuve Sénégal (Manantali, Félou) |
 :::
 
 :::remarque Pourquoi favoriser le solaire ?
 Le Sénégal reçoit un ensoleillement exceptionnel toute l’année. Les panneaux solaires transforment l’énergie lumineuse en énergie électrique **sans combustion**, donc sans rejet de $CO_2$ ni de $CO$. Le solaire est au cœur des projets d’électrification des villages et des toits de Dakar.
 :::
 
-:::methode Réduire sa empreinte énergétique
-1. Éteindre les appareils veillés et les lumières inutiles.
-2. Choisir des ampoules basse consommation (meilleur rendement).
+:::methode Réduire son empreinte énergétique
+1. Éteindre les appareils en veille et les lumières inutiles.
+2. Choisir des lampes LED (meilleur rendement).
 3. Privilégier les énergies renouvelables (solaire).
-4. Aérer les appareils à combustion (protection contre le $CO$).
+4. Entretenir les appareils (moteurs, climatiseurs) pour garder un bon rendement.
 :::
 
 ## Ce qu’il faut retenir
@@ -242,5 +244,5 @@ Le Sénégal reçoit un ensoleillement exceptionnel toute l’année. Les pannea
 - Unité de l’énergie : le **joule** ($J$) ; sur la facture : le $kWh$.
 - $E_c = \frac{1}{2}mv^2$ (mouvement), $E_p = mgh$ (position), $E_m = E_c + E_p$.
 - Énergie électrique : $P = U \times I$ et $W = P \times t$ ; l’effet Joule transforme l’électricité en chaleur.
-- Rendement : $\eta = E_{\text{utile}} / E_{\text{fournie}} \leq 1$, souvent exprimé en pourcentage.
+- Rendement : $\eta = E_{\text{utile}} / E_{\text{fournie}} < 1$, souvent exprimé en pourcentage.
 - Pertes = chaleur, frottement, bruit ; énergies fossiles = pollution ($CO_2$, $CO$), énergies renouvelables = solaire pour le Sénégal.

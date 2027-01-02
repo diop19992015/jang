@@ -35,9 +35,9 @@ On demande :
 
 (a) **Ventilateur** : énergie **électrique** → énergie **mécanique** (mouvement des pales), avec des pertes thermiques et sonores.
 
-(b) **Chauffe-eau solaire** : énergie **lumineuse/thermique** (Soleil) → énergie **interne** de l’eau (chauffage).
+(b) **Chauffe-eau solaire** : énergie **rayonnante (lumineuse)** du Soleil → énergie **thermique** (interne) de l’eau, avec des pertes par déperditions.
 
-*(0,5 pt par transformation correctement nommée)*
+*(0,75 pt par appareil correctement analysé)*
 
 **2. Énergie consommée par le téléviseur.**
 
@@ -90,5 +90,5 @@ Intérêts du solaire au Sénégal (deux au choix) :
 - permet d’électrifier les villages hors réseau et les toits de Dakar. *(0,5 pt par idée juste)*
 
 :::methode Ce que le correcteur attend
-Trois réflexes à avoir : (1) écrire toujours la formule avant le calcul numérique — elle est notée même si le résultat est faux ; (2) convertir les unités avant de calculer ($g \to kg$, $h \to s$) ; (3) conclure chaque calcul par une phrase avec l’unité.
+Trois réflexes à avoir : (1) écrire toujours la formule avant le calcul numérique — elle est notée même si le résultat est faux ; (2) convertir les unités avant de calculer (grammes → kilogrammes, heures → secondes) ; (3) conclure chaque calcul par une phrase avec l’unité.
 :::

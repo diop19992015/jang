@@ -16,7 +16,7 @@ On étudie quatre solutions : vinaigre, lessive, eau distillée et solution de s
 
 2. Écrire l'équation-bilan équilibrée de la réaction entre l'acide chlorhydrique $HCl$ et la soude $NaOH$, puis nommer les produits formés.
 
-3. Calculer la quantité de matière de soude contenue dans $50$ mL d'une solution à $0{,}2$ mol/L ($M_{NaOH} = 40$ g/mol).
+3. Calculer la quantité de matière de soude contenue dans $50$ mL d'une solution à $0{,}2$ mol/L, puis la masse de soude correspondante ($M_{NaOH} = 40$ g/mol).
 
 4. Pendant un dosage, il a fallu $25$ mL de soude à $0{,}1$ mol/L pour neutraliser $100$ mL d'une solution d'acide chlorhydrique. Calculer la concentration molaire de l'acide.
 
@@ -50,7 +50,11 @@ $$
 n = C \times V = 0{,}2 \times 0{,}05 = 0{,}01\ \text{mol}
 $$
 
-La solution contient **$0{,}01$ mol** de soude.
+La solution contient **$0{,}01$ mol** de soude, soit une masse :
+
+$$
+m = n \times M = 0{,}01 \times 40 = 0{,}4\ \text{g}
+$$
 
 **4. Concentration de l'acide.**
 
@@ -75,5 +79,5 @@ $$
 La concentration de l'acide chlorhydrique est de **$0{,}025$ mol/L**.
 
 :::remarque Vérification
-Plus l'acide est dilué, plus le volume de base nécessaire est faible. Ici, $25$ mL de base ont neutralisé $100$ mL d'acide : la base étant deux fois plus concentrée que l'acide, le volume utilisé est cohérent.
+Plus l'acide est dilué, plus le volume de base nécessaire est faible. Ici, $25$ mL de base ont neutralisé $100$ mL d'acide : la base ($0{,}1$ mol/L) est **quatre fois** plus concentrée que l'acide ($0{,}025$ mol/L), il en faut donc un volume quatre fois plus petit. Le résultat est cohérent.
 :::

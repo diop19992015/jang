@@ -53,7 +53,7 @@ $$
 \eta = \frac{P_u}{P_m} \times 100\,\%
 $$
 
-- $P_m$ : puissance **moteur** (absorbée par le moteur), $P_u$ : puissance **utile** (délivrée).
+- $P_m$ : puissance **absorbée** par le moteur, $P_u$ : puissance **utile** (délivrée) ; la différence $P_m - P_u$ est la puissance perdue.
 - $\eta < 100\,\%$ : il y a toujours des pertes (frottements, chaleur).
 :::
 
@@ -85,7 +85,7 @@ $$
 - **Travail nul** : $W = 0$, force perpendiculaire au déplacement ou corps immobile.
 - **Puissance $P$** : vitesse d’accomplissement du travail, $P = W/t$, en watts ($\mathrm{W}$).
 - **Watt ($\mathrm{W}$)** : $1\ \mathrm{W} = 1\ \mathrm{J/s}$.
-- **Puissance moteur $P_m$** : puissance absorbée par le moteur.
+- **Puissance absorbée $P_m$** : puissance reçue par le moteur (carburant, réseau électrique).
 - **Puissance utile $P_u$** : puissance réellement délivrée à la machine.
 - **Rendement $\eta$** : rapport $P_u / P_m$ en pourcentage, toujours inférieur à $100\,\%$.
 - **Cheval-vapeur ($\mathrm{CV}$)** : $1\ \mathrm{CV} = 736\ \mathrm{W}$.

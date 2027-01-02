@@ -36,7 +36,7 @@ Pour qu'une combustion se produise, il faut réunir trois éléments : un **comb
 
 Le carbone, de symbole $C$, est le constituant principal du charbon et du bois.
 
-***Combustion complète.*** En présence de dioxygène en quantité suffisante, le carbone brûle avec une flamme et forme du **dioxyde de carbone** $CO_2$ :
+***Combustion complète.*** En présence de dioxygène en quantité suffisante, le carbone brûle en rougeoyant (incandescence), presque sans flamme, et forme du **dioxyde de carbone** $CO_2$ :
 
 :::formule Combustion complète du carbone
 $$
@@ -107,6 +107,19 @@ $$
 $$
 :::
 
+## Identifier les produits d'une combustion
+
+:::formule Les deux tests à connaître
+| Produit | Test | Résultat positif |
+| --- | --- | --- |
+| Dioxyde de carbone $CO_2$ | on le fait barboter dans de l'**eau de chaux** | l'eau de chaux se **trouble** (précipité blanc) |
+| Eau $H_2O$ | on la met au contact du **sulfate de cuivre anhydre** (poudre blanche) | la poudre devient **bleue** |
+:::
+
+:::exemple Expérience de la bougie
+On retourne un bécher froid et sec au-dessus d'une bougie allumée : de la **buée** apparaît sur les parois (de l'eau). On verse ensuite un peu d'eau de chaux dans le bécher et on agite : elle se **trouble** (du dioxyde de carbone). La cire est donc un combustible qui contient du carbone et de l'hydrogène.
+:::
+
 ## Combustion complète et incomplète
 
 :::formule Comparaison
@@ -125,7 +138,7 @@ La flamme jaune d'une combustion incomplète est due aux particules de carbone i
 Le monoxyde de carbone $CO$ est produit par les appareils de combustion mal réglés ou dans une pièce mal ventilée (brasero, groupe électrogène, chauffe-eau). Il est **incolore et inodore**, donc indétectable sans appareil.
 
 :::remarque Pourquoi il est dangereux
-Le $CO$ se fixe sur l'hémoglobine du sang à la place du dioxygène. Le sang transporte alors moins d'oxygène vers les organes, ce qui provoque maux de tête, vertiges, puis perte de connaissance et décès. Chaque année, des familles sénégalaises sont intoxiquées par des groupes électrogènes utilisés à l'intérieur.
+Le $CO$ se fixe sur l'hémoglobine du sang à la place du dioxygène, et beaucoup plus solidement que lui (environ deux cents fois plus). Le sang transporte alors moins d'oxygène vers les organes, ce qui provoque maux de tête, vertiges, puis perte de connaissance et décès. Chaque année, des familles sénégalaises sont intoxiquées par des groupes électrogènes utilisés à l'intérieur.
 :::
 
 :::methode Prévenir les intoxications
@@ -148,5 +161,6 @@ Réduire la consommation d'énergie fossile, utiliser des énergies renouvelable
 - Combustion = réaction avec le dioxygène, qui dégage chaleur et lumière.
 - Combustible : ce qui brûle ; comburant : le dioxygène.
 - Combustion complète du carbone : $C+O_2 \to CO_2$ ; du méthane : $CH_4+2O_2 \to CO_2+2H_2O$.
-- Combustion incomplète : formation de $CO$ (toxique) et de suie.
+- Combustion incomplète : formation de $CO$ (toxique) et de suie ; flamme jaune et fumante.
+- Tests : le $CO_2$ **trouble l'eau de chaux** ; l'eau **bleuit le sulfate de cuivre anhydre**.
 - Toujours équilibrer une équation-bilan en ajustant les coefficients, jamais les formules.

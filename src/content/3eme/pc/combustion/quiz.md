@@ -38,14 +38,14 @@ Une combustion incomplète du carbone produit principalement :
 
 ## Question
 
-En hiver, un chauffage défectueux dans une pièce mal ventilée libère du monoxyde de carbone. Pourquoi ce gaz est-il particulièrement redoutable ?
+La nuit, un brasero allumé dans une chambre fermée libère du monoxyde de carbone. Pourquoi ce gaz est-il particulièrement redoutable ?
 
 - [x] Il est inodore et se fixe sur l'hémoglobine du sang
 - [ ] Il est asphyxiant car il déplace le dioxygène de la pièce
 - [ ] Il provoque une forte irritation des yeux qui alerte
 - [ ] Il est plus lourd que l'air et s'accumule au plafond
 
-> Le monoxyde de carbone est un gaz **incolore et inodore** : rien ne permet de le détecter. Il se fixe sur l'hémoglobine (avec une affinité bien supérieure à celle du dioxyde de carbone), ce qui empêche le sang de transporter l'oxygène. D'où l'importance d'un appareil entretenu et d'une aération.
+> Le monoxyde de carbone est un gaz **incolore et inodore** : rien ne permet de le détecter. Il se fixe sur l'hémoglobine (beaucoup plus solidement que le dioxygène), ce qui empêche le sang de transporter l'oxygène. D'où l'importance d'un appareil entretenu et d'une aération.
 
 ## Question
 
@@ -178,3 +178,47 @@ Quelle est la formule de l'alcane à $3$ atomes de carbone (propane), de formule
 - [ ] $C_3H_3$
 
 > Pour $n = 3$ : $2n + 2 = 8$, donc $C_3H_8$.
+
+## Question
+
+Dans l'équation $2\,C + O_2 \longrightarrow 2\,CO$, combien d'atomes d'oxygène y a-t-il de chaque côté ?
+
+- [ ] $1$
+- [x] $2$
+- [ ] $3$
+- [ ] $4$
+
+> À gauche : $O_2$, soit $2$ atomes ; à droite : $2\,CO$, soit $2 \times 1 = 2$ atomes. L'équation est équilibrée (et $2$ C de chaque côté).
+
+## Question
+
+On retourne un bécher froid et sec au-dessus d'une bougie allumée. De la buée apparaît sur la paroi. Que prouve cette observation ?
+
+- [ ] La combustion produit du dioxyde de carbone.
+- [x] La combustion produit de l'eau.
+- [ ] La bougie contient du dioxygène.
+- [ ] La combustion est incomplète.
+
+> La buée est de l'eau qui se condense sur la paroi froide. On le confirme avec le sulfate de cuivre anhydre, qui bleuit.
+
+## Question
+
+Pourquoi recouvrir d'une couverture mouillée une casserole d'huile qui a pris feu éteint-il le feu ?
+
+- [ ] Parce que la couverture refroidit l'huile jusqu'à $0\,°\mathrm{C}$.
+- [x] Parce qu'on prive le feu de dioxygène, le comburant.
+- [ ] Parce que la couverture est un combustible.
+- [ ] Parce que l'eau réagit avec l'huile.
+
+> En étouffant le feu, on supprime le **comburant** (le dioxygène de l'air) : un côté du triangle du feu disparaît et la combustion s'arrête. On ne jette jamais d'eau sur de l'huile enflammée.
+
+## Question
+
+Quelle est l'équation équilibrée de la combustion incomplète du méthane donnant du monoxyde de carbone et de l'eau ?
+
+- [x] $2\,CH_4 + 3\,O_2 \longrightarrow 2\,CO + 4\,H_2O$
+- [ ] $CH_4 + O_2 \longrightarrow CO + H_2O$
+- [ ] $CH_4 + 2\,O_2 \longrightarrow CO + 2\,H_2O$
+- [ ] $2\,CH_4 + O_2 \longrightarrow 2\,CO + 2\,H_2O$
+
+> Vérification : $2$ C, $8$ H et $6$ O de chaque côté ($3 \times 2 = 6$ à gauche ; $2 + 4 = 6$ à droite).

@@ -27,7 +27,7 @@ Isaac Newton dirige un fin rayon de lumière blanche dans un prisme en verre. Su
 :::
 
 :::remarque Pourquoi le prisme sépare-t-il les couleurs ?
-Chaque couleur possède une **réfractivité** différente dans le verre : elle est déviée d'un angle différent. Le **violet** est le plus dévié (il sort en premier, vers le bas), le **rouge** est le moins dévié. Le prisme ne crée pas les couleurs : il les **sépare** parce qu'elles ne se comportent pas toutes pareillement à travers le verre.
+Le verre ne dévie pas toutes les couleurs de la même façon : son **indice de réfraction** dépend de la couleur (la lumière ne s'y propage pas à la même vitesse). Chaque couleur est donc déviée d'un angle différent, toujours vers la **base** du prisme. Le **violet** est le plus dévié, le **rouge** est le moins dévié. Le prisme ne crée pas les couleurs : il les **sépare** parce qu'elles ne se comportent pas toutes pareillement à travers le verre.
 :::
 
 ## Le spectre de la lumière blanche
@@ -47,7 +47,7 @@ Rappel : $1\ \mathrm{nm} = 10^{-9}\ \mathrm{m}$.
 :::
 
 :::methode Mémoriser l'ordre du spectre
-1. Retiens les initiales : **R**ouge, **O**range, **J**aune, **V**ert, **B**leu, **I**ndigo, **V**iolet — ou la phrase : *« **R**osée **O**range **J**oyeuse, **V**ers **B**leu **I**ndigo **V**iolet »*.
+1. Retiens les initiales **R-O-J-V-B-I-V** : **R**ouge, **O**range, **J**aune, **V**ert, **B**leu, **I**ndigo, **V**iolet.
 2. Le rouge est toujours **à l'extrémité la moins déviée**, le violet **à l'extrémité la plus déviée**.
 3. Plus la longueur d'onde est grande (rouge), moins la lumière est déviée.
 :::
@@ -116,7 +116,7 @@ Pendant la saison des pluies (hivernage), les averses suivies de soleil offrent 
 :::
 
 :::remarque L'arc-en-ciel et le spectre
-L'arc-en-ciel est la **preuve grandeur nature** de la dispersion : la lumière blanche du Soleil est décomposée par les gouttes exactement comme par un prisme de laboratoire. Seul un arc-en-ciel montre toujours le même spectre complet, dans le même ordre.
+L'arc-en-ciel est la **preuve grandeur nature** de la dispersion : la lumière blanche du Soleil est décomposée par les gouttes comme par un prisme de laboratoire, et ses couleurs se présentent toujours dans le même ordre que le spectre.
 :::
 
 ## Ce qu'il faut retenir

@@ -35,12 +35,12 @@ $$
 \text{Rouge} \rightarrow \text{Orange} \rightarrow \text{Jaune} \rightarrow \text{Vert} \rightarrow \text{Bleu} \rightarrow \text{Indigo} \rightarrow \text{Violet}
 $$
 
-- Le **rouge** est la couleur la moins déviée (sort en premier, vers le haut).
-- Le **violet** est la couleur la plus déviée (sort en dernier, vers le bas).
+- Le **rouge** est la couleur la moins déviée (du côté du sommet du prisme sur l'écran).
+- Le **violet** est la couleur la plus déviée (du côté de la base du prisme).
 
 **3. Séparer sans colorer.**
 
-Le prisme ne crée aucune couleur : la lumière blanche contient déjà toutes les couleurs mélangées. Dans le verre, chaque couleur possède une **réfractivité** différente, donc un angle de déviation différent. Le prisme ne fait qu'utiliser cette différence pour **séparer** ce qui était mélangé : c'est la **dispersion**.
+Le prisme ne crée aucune couleur : la lumière blanche contient déjà toutes les couleurs mélangées. Dans le verre, l'indice de réfraction n'est pas le même pour chaque couleur, donc chaque couleur a un angle de déviation différent. Le prisme ne fait qu'utiliser cette différence pour **séparer** ce qui était mélangé : c'est la **dispersion**.
 
 **4. Recomposition.**
 

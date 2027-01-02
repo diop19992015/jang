@@ -38,7 +38,11 @@ car $P = 0{,}1\ \mathrm{kg} \times 9{,}8\ \mathrm{N/kg} = 0{,}98\ \mathrm{N} \ap
 :::
 
 :::remarque Masse et force, deux grandeurs différentes
-La **masse** se mesure en kilogrammes ($\mathrm{kg}$) : c’est la quantité de matière d’un corps. La **force** se mesure en newtons ($\mathrm{N}$). Le poids est la force avec laquelle la Terre attire un corps : il s’exprime donc en newtons.
+La **masse** se mesure en kilogrammes ($\mathrm{kg}$) avec une balance : c’est la quantité de matière d’un corps, elle ne change pas d’un lieu à l’autre. La **force** se mesure en newtons ($\mathrm{N}$). Le poids est la force avec laquelle la Terre attire un corps : il s’exprime donc en newtons et il dépend du lieu (sur la Lune, où $g \approx 1{,}6\ \mathrm{N/kg}$, un corps pèse environ six fois moins que sur Terre, mais sa masse est la même).
+:::
+
+:::definition Mesurer une force : le dynamomètre
+L’intensité d’une force se mesure avec un **dynamomètre**. Il contient un ressort qui s’allonge d’autant plus que la force est grande ; une graduation en newtons permet de lire directement l’intensité. On accroche par exemple un objet au dynamomètre tenu verticalement : l’indication lue est le poids de l’objet.
 :::
 
 ## Représentation d’une force par un vecteur
@@ -79,7 +83,7 @@ P = m \cdot g
 $$
 
 - $m$ : masse du corps, en kilogrammes ($\mathrm{kg}$) ;
-- $g$ : constante de la pesanteur, $g = 9{,}8\ \mathrm{N/kg}$ ;
+- $g$ : intensité de la pesanteur, $g = 9{,}8\ \mathrm{N/kg}$ au Sénégal (certains énoncés l’arrondissent à $10\ \mathrm{N/kg}$) ;
 - $P$ : poids du corps, en newtons ($\mathrm{N}$).
 :::
 
@@ -97,14 +101,14 @@ Le vecteur poids se reconnaît à trois caractéristiques :
 
 :::erreur Les erreurs qui coûtent des points
 1. Écrire « ce corps pèse 5 kg » : la masse est en kg, le poids est en newtons ($P = 49\ \mathrm{N}$).
-2. Utiliser une autre valeur que $g = 9{,}8\ \mathrm{N/kg}$ (surtout pas $g = 9{,}8\ \mathrm{N}$ !).
+2. Ne pas prendre la valeur de $g$ donnée par l’énoncé ($9{,}8$ ou $10\ \mathrm{N/kg}$), ou écrire $g = 9{,}8\ \mathrm{N}$ : l’unité est le $\mathrm{N/kg}$.
 3. Oublier l’unité du résultat : $P = 49$ est incomplet, il faut $P = 49\ \mathrm{N}$.
 :::
 
 ## Tension d’un fil et réaction d’un support
 
 :::definition Tension d’un fil
-La **tension** est la force d’traction exercée par un fil, un câble ou une corde sur le corps auquel il est relié. Sa direction est le **long du fil** ; son sens tire le corps **vers le fil**.
+La **tension** est la force de traction exercée par un fil, un câble ou une corde sur le corps auquel il est relié. Elle s’applique au point d’attache du fil sur le corps ; sa direction est celle **du fil** ; elle tire le corps **vers le fil** (vers le point de suspension).
 :::
 
 :::definition Réaction d’un support
@@ -124,7 +128,7 @@ Quand un corps est posé sur un support (table, sol, mur), le support exerce sur
 ## Équilibre d’un solide
 
 :::definition Équilibre
-Un solide est en **équilibre** quand il est immobile par rapport au référentiel du sol. Cela suppose que la **résultante** des forces qui s’appliquent sur lui est nulle :
+Un solide est en **équilibre** quand il est immobile par rapport au sol. Les forces qui s’appliquent sur lui se compensent : leur somme (la **résultante**) est nulle :
 
 $$
 \vec{F_1} + \vec{F_2} + \ldots + \vec{F_n} = \vec{0}
@@ -136,18 +140,20 @@ $$
 :::formule Condition d’équilibre de deux forces
 Un solide soumis à **deux forces** est en équilibre **si et seulement si** ces deux forces :
 
-1. ont le **même point d’application** ;
-2. ont la **même direction** (elles sont alignées) ;
-3. ont la **même intensité** ;
-4. sont de **sens opposés**.
+1. ont la **même droite d’action** (elles sont portées par la même droite : même direction et alignées) ;
+2. ont la **même intensité** ;
+3. sont de **sens opposés**.
+
+On écrit alors $\vec{F_1} + \vec{F_2} = \vec{0}$. Les deux forces n’ont pas besoin d’avoir le même point d’application : il suffit qu’elles soient alignées.
 :::
 
-:::definition La pince, solide à deux forces
-La **pince** est l’exemple type du solide à deux forces : les deux mors (ou les deux brins) exercent sur l’objet des forces d’**égale intensité**, **alignées** et de **sens opposés**. C’est ce que font une pincette, les brins d’une pince à linge ou l’étau : les deux forces se compensent et l’objet est maintenu en place.
+:::exemple Des solides soumis à deux forces
+- Une boule suspendue à un fil, immobile : son poids (appliqué au centre de gravité) et la tension du fil (appliquée au point d’attache) sont portés par la même verticale, égaux et opposés ; le fil est dans le prolongement du centre de gravité.
+- Un anneau léger tiré par deux dynamomètres qui indiquent la même valeur : les deux fils s’alignent sur la même droite.
 :::
 
 :::exemple Vérifier un équilibre
-Une caisse posée sur le sol ($P = 196\ \mathrm{N}$ vers le bas) subit aussi la réaction du sol ($R = 196\ \mathrm{N}$ vers le haut) : même point d’application, même direction (verticale), même intensité, sens opposés → les deux forces se compensent, la caisse est en équilibre.
+Une caisse posée sur le sol ($P = 196\ \mathrm{N}$ vers le bas) subit aussi la réaction du sol ($R = 196\ \mathrm{N}$ vers le haut) : même droite d’action (la verticale passant par le centre de gravité), même intensité, sens opposés → les deux forces se compensent, la caisse est en équilibre.
 
 Deux forces alignées de sens opposés, l’une de $25\ \mathrm{N}$, l’autre de $30\ \mathrm{N}$ : la résultante vaut $30 - 25 = 5\ \mathrm{N}$ dans le sens de la plus grande → le solide **n’est pas en équilibre**.
 :::
@@ -176,11 +182,11 @@ Trois forces concourantes en un point O :
 - $\vec{F_2} = 40\ \mathrm{N}$ dirigée vers le nord ;
 - $\vec{F_3}$ inconnue, maintenir l’équilibre.
 
-La résultante de $\vec{F_1}$ et $\vec{F_2}$ (perpendiculaires) vaut $\sqrt{30^2 + 40^2} = \sqrt{2500} = 50\ \mathrm{N}$. Pour l’équilibre, $F_3 = 50\ \mathrm{N}$, dirigée vers le sud-ouest (sens inverse de la résultante). Tracées bout à bout, les trois forces forment un triangle rectangle de côtés $30$, $40$ et $50$ : le triangle se referme, l’équilibre est vérifié.
+La résultante de $\vec{F_1}$ et $\vec{F_2}$ (perpendiculaires) vaut $\sqrt{30^2 + 40^2} = \sqrt{2500} = 50\ \mathrm{N}$. Pour l’équilibre, $F_3 = 50\ \mathrm{N}$, de même direction que cette résultante mais de sens opposé (elle est dirigée vers le sud-ouest). Tracées bout à bout, les trois forces forment un triangle rectangle de côtés $30$, $40$ et $50$ : le triangle se referme, l’équilibre est vérifié.
 :::
 
 :::remarque Une grue au port de Dakar
-Le crochet d’une grue du port de Dakar soulève une caisse : la tension du câble tire vers le haut, le poids de la caisse tire vers le bas. Ces deux forces, alignées et de sens opposés, forment un solide à deux forces : quand la grue hisse à vitesse constante, $T = P$ et la caisse est en équilibre.
+Le crochet d’une grue du port de Dakar soulève une caisse : la tension du câble tire vers le haut, le poids de la caisse tire vers le bas. La caisse est un solide soumis à deux forces : quand elle est immobile en l’air (ou hissée à vitesse constante), ces deux forces se compensent et $T = P$.
 :::
 
 ## Ce qu’il faut retenir
@@ -189,5 +195,6 @@ Le crochet d’une grue du port de Dakar soulève une caisse : la tension du câ
 - Un vecteur force est tracé **à une échelle donnée** : sa longueur est proportionnelle à l’intensité.
 - **Poids** : $P = m \cdot g$ avec $g = 9{,}8\ \mathrm{N/kg}$ ; direction verticale, sens vers le bas, point d’application au centre de gravité.
 - **Tension** : le long du fil, tirant le corps vers le fil. **Réaction d’un support** : perpendiculaire au support, dirigée vers le corps.
-- Un solide soumis à **deux forces** est en équilibre ssi mêmes point d’application et direction, intensités égales, sens opposés : c’est le cas de la **pince**.
+- L’intensité d’une force se mesure avec un **dynamomètre**.
+- Un solide soumis à **deux forces** est en équilibre si et seulement si elles ont la même droite d’action, la même intensité et des sens opposés (exemple : un objet suspendu à un fil).
 - Trois forces concourantes en équilibre → **triangle des forces fermé** ; plus de trois → **polygone fermé**.

@@ -81,7 +81,7 @@ Précautions (deux au choix) :
 - verser la base **goutte à goutte** en agitant, surtout près du virage ;
 - lire le volume au niveau du **bas du ménisque**, à l'œil à hauteur ;
 - ne pas ajouter d'indicateur en excès (deux ou trois gouttes suffisent) ;
-- rincer la burette avec la solution à verser avant le dosage. *(1 pt pour l'explication, 0,5 pt par précaution justes)*
+- rincer la burette avec la solution à verser avant le dosage. *(1 pt pour l'explication, 0,5 pt par précaution juste)*
 
 :::methode Ce que le correcteur attend
 Un dosage se traite toujours dans le même ordre : conversion des volumes en litres, quantité de matière de la solution connue, utilisation du rapport stœchiométrique de l'équation, puis concentration de la solution inconnue. Chaque formule écrite vaut des points, même si le calcul final est faux.

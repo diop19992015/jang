@@ -17,7 +17,7 @@ Le calcul du travail $W = F \cdot d \cdot \cos \alpha$ et de la puissance $P = W
 ## Le travail d’une force
 
 :::definition Travail mécanique
-Le **travail** d’une force est le produit de l’intensité de cette force par le déplacement du point d’application, multiplié par le cosinus de l’angle $\alpha$ entre la force et le déplacement.
+Le **travail** d’une force constante est le produit de l’intensité de cette force par la longueur du déplacement de son point d’application, multiplié par le cosinus de l’angle $\alpha$ entre la force et le déplacement. Une force ne travaille que si son point d’application se déplace.
 :::
 
 :::formule Travail d’une force
@@ -27,7 +27,7 @@ $$
 
 - $W$ : travail, en **joules** ($\mathrm{J}$) ;
 - $F$ : intensité de la force, en **newtons** ($\mathrm{N}$) ;
-- $d$ : déplacement, en **mètres** ($\mathrm{m}$) ;
+- $d$ : longueur du déplacement, en **mètres** ($\mathrm{m}$) ;
 - $\alpha$ : angle entre la force et le déplacement.
 
 $$
@@ -44,8 +44,8 @@ Le cosinus mesure la part de la force **utilement dirigée** le long du déplace
 :::formule Les trois caractères du travail
 | Angle $\alpha$ | $\cos \alpha$ | Signe de $W$ | Caractère | Exemple |
 | --- | --- | --- | --- | --- |
-| $\alpha < 90°$ | $> 0$ | $W > 0$ | **moteur** | tracter une caisse dans son sens |
-| $\alpha = 90°$ | $= 0$ | $W = 0$ | **nul** | porter un sac, bras horizontal, en marchant |
+| $\alpha < 90°$ | $> 0$ | $W > 0$ | **moteur** | tirer une caisse dans le sens de son déplacement |
+| $\alpha = 90°$ | $= 0$ | $W = 0$ | **nul** | porter un sac en marchant sur un sol horizontal |
 | $\alpha > 90°$ | $< 0$ | $W < 0$ | **résistant** | freiner, frottement, poids pendant une montée |
 :::
 
@@ -56,11 +56,11 @@ Le cosinus mesure la part de la force **utilement dirigée** le long du déplace
 :::
 
 :::exemple Trois cas du même trajet
-Un élève parcourt $d = 100\ \mathrm{m}$ en portant un sac de $F = 50\ \mathrm{N}$ au bout du bras, bras horizontal :
+Un élève parcourt $d = 100\ \mathrm{m}$ sur un sol horizontal en portant d’une main un sac de poids $50\ \mathrm{N}$ et en tirant de l’autre une valise à roulettes :
 
 - le **poids** du sac est perpendiculaire au déplacement horizontal → $W_P = 50 \times 100 \times \cos 90° = 0\ \mathrm{J}$ : travail nul ;
 - la **force de son bras** (verticale, vers le haut) est aussi perpendiculaire au déplacement → $W = 0\ \mathrm{J}$ ;
-- la **résistance de l’air** ($F = 10\ \mathrm{N}$, sens inverse) donne $W = 10 \times 100 \times \cos 180° = -1000\ \mathrm{J}$ : travail **résistant**.
+- la **force de frottement** du sol sur la valise ($f = 10\ \mathrm{N}$, de sens inverse au déplacement) donne $W = 10 \times 100 \times \cos 180° = -1000\ \mathrm{J}$ : travail **résistant**.
 :::
 
 :::erreur Les erreurs qui coûtent des points
@@ -73,7 +73,7 @@ Un élève parcourt $d = 100\ \mathrm{m}$ en portant un sac de $F = 50\ \mathrm{
 ## Le travail du poids
 
 :::formule Travail du poids pendant une montée
-Quand un corps de masse $m$ monte de la hauteur $h$ (montée régulière) :
+Quand le centre de gravité d’un corps de masse $m$ monte ou descend d’une hauteur $h$ :
 
 $$
 W_P = -m \cdot g \cdot h \quad \text{(pendant la montée)}
@@ -83,7 +83,7 @@ $$
 W_P = +m \cdot g \cdot h \quad \text{(pendant la descente)}
 $$
 
-Le poids étant **vertical vers le bas** : il s’oppose à la montée (travail **résistant**) et **aide** la descente (travail **moteur**). Déplacement horizontal : $\alpha = 90°$, donc $W_P = 0$.
+Le poids étant **vertical vers le bas** : il s’oppose à la montée (travail **résistant**) et **aide** la descente (travail **moteur**). Déplacement horizontal : $\alpha = 90°$, donc $W_P = 0$. Le travail du poids ne dépend que de la **hauteur** $h$ : il est le même que l’on monte par un escalier, par une rampe ou à la verticale.
 :::
 
 :::exemple Ascenseur : le poids pendant la montée
@@ -93,7 +93,7 @@ $$
 W_P = -m \cdot g \cdot h = -600 \times 9{,}8 \times 12 = -70\,560\ \mathrm{J}
 $$
 
-Le travail du poids est **résistant** : $-70\,560\ \mathrm{J}$ (c’est la force du câble, moteur, qui fournit $+70\,560\ \mathrm{J}$). Lorsque l’ascenseur redescend de $12\ \mathrm{m}$, le même calcul donne $+70\,560\ \mathrm{J}$ : le travail du poids devient **moteur**.
+Le travail du poids est **résistant** : $-70\,560\ \mathrm{J}$. Si la montée se fait à vitesse constante, la force du câble compense le poids : son travail, moteur, vaut $+70\,560\ \mathrm{J}$. Lorsque l’ascenseur redescend de $12\ \mathrm{m}$, le même calcul donne $+70\,560\ \mathrm{J}$ : le travail du poids devient **moteur**.
 :::
 
 :::piege Les pièges du travail du poids
@@ -140,10 +140,10 @@ En chevaux-vapeur : $P = 1960 \div 736 \approx 2{,}7\ \mathrm{CV}$.
 5. Donner le caractère du travail (moteur, résistant ou nul) et le résultat avec son unité.
 :::
 
-## Puissance moteur, rendement et cheval-vapeur
+## Puissance absorbée, rendement et cheval-vapeur
 
-:::definition Puissance moteur et puissance utile
-- La **puissance moteur** $P_m$ est la puissance **absorbée** par le moteur (fournie par le carburant ou le réseau électrique).
+:::definition Puissance absorbée et puissance utile
+- La **puissance absorbée** par le moteur, notée ici $P_m$ (on parle aussi de puissance consommée), est celle qu’il reçoit du carburant ou du réseau électrique.
 - La **puissance utile** $P_u$ est la puissance **réellement délivrée** au corps que l’on veut mouvoir (soulever, tirer…).
 :::
 
@@ -167,7 +167,7 @@ $20\,\%$ de l’énergie est perdue (frottements, chaleur). En CV : $P_u = 3528 
 :::
 
 :::remarque Le cheval-vapeur, une unité du quotidien
-Le **cheval-vapeur** ($\mathrm{CV}$) est une ancienne unité encore utilisée pour les moteurs : $1\ \mathrm{CV} = 736\ \mathrm{W}$. Un vélo de course développe environ $0{,}2\ \mathrm{CV}$ ($150\ \mathrm{W}$), un scooter $5\ \mathrm{CV}$, et les moteurs de voitures se déclarent en kilowatts ou en CV.
+Le **cheval-vapeur** ($\mathrm{CV}$) est une ancienne unité encore utilisée pour les moteurs : $1\ \mathrm{CV} = 736\ \mathrm{W}$. Un cycliste développe environ $0{,}2\ \mathrm{CV}$ ($150\ \mathrm{W}$), un scooter quelques CV, et la puissance des moteurs de voitures s’exprime en kilowatts ou en CV.
 :::
 
 :::erreur Les erreurs qui coûtent des points
@@ -184,5 +184,5 @@ Le **cheval-vapeur** ($\mathrm{CV}$) est une ancienne unité encore utilisée po
 - **Moteur** ($W > 0$, $\alpha < 90°$) ; **résistant** ($W < 0$, $\alpha > 90°$) ; **nul** ($W = 0$, $\alpha = 90°$ ou $d = 0$).
 - **Travail du poids** : $W_P = \pm m \cdot g \cdot h$ ; négatif en montée (résistant), positif en descente (moteur), nul à l’horizontale.
 - **Puissance** : $P = W/t$, en watts ($\mathrm{W}$) ; $1\ \mathrm{W} = 1\ \mathrm{J/s}$.
-- **Puissance moteur** (absorbée) et **puissance utile** (délivrée) ; **rendement** $\eta = P_u / P_m \times 100\,\% < 100\,\%$.
+- **Puissance absorbée** $P_m$ et **puissance utile** $P_u$ ; **rendement** $\eta = P_u / P_m \times 100\,\% < 100\,\%$.
 - **Cheval-vapeur** : $1\ \mathrm{CV} = 736\ \mathrm{W}$ ; $1\ \mathrm{kW} = 1000\ \mathrm{W}$.

@@ -16,7 +16,7 @@ Quelle est l’unité de mesure du travail mécanique dans le Système internati
 
 ## Question
 
-Une force motrice $F = 50\ \mathrm{N}$ déplace un objet de $d = 4\ \mathrm{m}$ dans sa direction. Quel travail cette force effectue-t-elle ?
+Une force $F = 50\ \mathrm{N}$ déplace un objet de $d = 4\ \mathrm{m}$ dans son propre sens. Quel travail cette force effectue-t-elle ?
 
 - [ ] $12{,}5\ \mathrm{J}$
 - [x] $200\ \mathrm{J}$
@@ -27,14 +27,14 @@ Une force motrice $F = 50\ \mathrm{N}$ déplace un objet de $d = 4\ \mathrm{m}$ 
 
 ## Question
 
-Un élève porte un sac au bout du bras, bras tendu horizontalement, et marche sur $50\ \mathrm{m}$. Quel est le travail du poids du sac pendant ce déplacement ?
+Un élève porte un sac à la main et marche sur $50\ \mathrm{m}$ sur un sol horizontal. Quel est le travail du poids du sac pendant ce déplacement ?
 
 - [ ] $W = P \times 50$, travail moteur
 - [ ] $W = -P \times 50$, travail résistant
 - [ ] Il dépend de la masse du sac
 - [x] $W = 0\ \mathrm{J}$
 
-> Le poids est **vertical** et le déplacement est **horizontal** : $\alpha = 90°$ et $\cos 90° = 0$, donc $W = F \cdot d \cdot \cos 90° = 0\ \mathrm{J}$. Un travail perpendiculaire au déplacement est toujours **nul**.
+> Le poids est **vertical** et le déplacement est **horizontal** : $\alpha = 90°$ et $\cos 90° = 0$, donc $W = F \cdot d \cdot \cos 90° = 0\ \mathrm{J}$. Le travail d’une force perpendiculaire au déplacement est toujours **nul**.
 
 ## Question
 
@@ -178,3 +178,47 @@ Un moteur a une puissance de $7\,360\ \mathrm{W}$. Combien de chevaux-vapeur ($1
 - [x] $10\ \mathrm{CV}$
 
 > $\dfrac{7\,360}{736} = 10\ \mathrm{CV}$.
+
+## Question
+
+On monte un sac de $10\ \mathrm{kg}$ à $3\ \mathrm{m}$ de hauteur, une fois par un escalier, une fois par une longue rampe ($g = 10\ \mathrm{N/kg}$). Que peut-on dire du travail du poids ?
+
+- [ ] Il est plus grand par la rampe, car le chemin est plus long.
+- [ ] Il est nul par la rampe.
+- [x] Il vaut $-300\ \mathrm{J}$ dans les deux cas.
+- [ ] Il vaut $+300\ \mathrm{J}$ par l'escalier et $-300\ \mathrm{J}$ par la rampe.
+
+> Le travail du poids ne dépend que de la hauteur : $W_P = -m \cdot g \cdot h = -10 \times 10 \times 3 = -300\ \mathrm{J}$, quel que soit le chemin suivi.
+
+## Question
+
+Un élève pousse de toutes ses forces contre un mur qui ne bouge pas. Quel est le travail de la force qu'il exerce ?
+
+- [ ] Très grand, car il se fatigue.
+- [ ] Négatif.
+- [x] Nul, car le point d'application de la force ne se déplace pas.
+- [ ] Égal à son poids.
+
+> Sans déplacement ($d = 0$), $W = F \cdot d \cdot \cos \alpha = 0$. La fatigue ressentie vient du travail des muscles à l'intérieur du corps, pas d'un travail sur le mur.
+
+## Question
+
+Un moteur absorbe $500\ \mathrm{W}$ et fournit une puissance utile de $400\ \mathrm{W}$. Quelle puissance est perdue ?
+
+- [ ] $900\ \mathrm{W}$
+- [x] $100\ \mathrm{W}$
+- [ ] $80\ \mathrm{W}$
+- [ ] $0\ \mathrm{W}$
+
+> Puissance perdue $= P_m - P_u = 500 - 400 = 100\ \mathrm{W}$, surtout sous forme de chaleur et de frottements.
+
+## Question
+
+Deux élèves de même masse montent le même escalier, l'un en $10\ \mathrm{s}$, l'autre en $20\ \mathrm{s}$. Que peut-on dire ?
+
+- [ ] Le plus rapide a fourni un travail double.
+- [x] Ils ont fourni le même travail, mais le plus rapide a développé une puissance double.
+- [ ] Ils ont développé la même puissance.
+- [ ] Le plus lent a fourni une puissance double.
+
+> Même masse, même hauteur : même travail ($mgh$). La puissance $P = W/t$ est double quand la durée est deux fois plus courte.

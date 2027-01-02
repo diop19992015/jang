@@ -5,12 +5,12 @@ type: bfem
 indices:
   - Convertis les centimètres en mètres avant d'appliquer la relation des distances.
   - Construis l'image avec deux rayons parmi les trois rayons utiles.
-  - Rappele-toi : myopie → lentille divergente ; hypermétropie → lentille convergente.
+  - Rappelle-toi : myopie → lentille divergente ; hypermétropie → lentille convergente.
 ---
 
 ## Énoncé
 
-Un élève utilise une lentille convergente de distance focale $f = 15\ \mathrm{cm}$ comme loupe pour lire l'étiquette d'un médicament. Un objet $AB$ est placé à $25\ \mathrm{cm}$ de la lentille.
+Un élève dispose d'une loupe, c'est-à-dire d'une lentille convergente, de distance focale $f = 15\ \mathrm{cm}$. Au laboratoire, il place un objet lumineux $AB$ à $25\ \mathrm{cm}$ de la lentille et cherche son image sur un écran.
 
 **Partie A — Construction** (4 points)
 
@@ -20,7 +20,7 @@ Un élève utilise une lentille convergente de distance focale $f = 15\ \mathrm{
 **Partie B — Calcul** (4 points)
 
 3. Calculer la vergence de la lentille.
-4. Calculer la distance $OA'$ de l'image à la lentille. Donner la nature de l'image et son grossissement.
+4. Calculer la distance $OA'$ de l'image à la lentille. Donner la nature de l'image et son grandissement. Où faudrait-il placer l'objet pour que la lentille joue le rôle de loupe ?
 
 **Partie C — L'œil** (2 points)
 
@@ -51,7 +51,7 @@ $$
 
 La vergence est d'environ $+6{,}7$ dioptries.
 
-**4. Distance de l'image et grossissement.**
+**4. Distance de l'image et grandissement.**
 
 $OA = 25\ \mathrm{cm} = 0{,}25\ \mathrm{m}$ :
 
@@ -65,13 +65,15 @@ $$
 
 $OA' > 0$ → l'image est **réelle** (elle se forme à $37{,}5\ \mathrm{cm}$ derrière la lentille, bien au-delà de $2F' = 30\ \mathrm{cm}$, ce qui confirme le tracé).
 
-Grossissement :
+Grandissement :
 
 $$
 g = \frac{|OA'|}{OA} = \frac{37{,}5}{25} = 1{,}5
 $$
 
-L'image est agrandie **1,5 fois** : elle est réelle, renversée et agrandie.
+L'image est agrandie **1,5 fois** : elle est réelle, renversée et agrandie, et on peut la recevoir sur l'écran.
+
+Pour que la lentille joue le rôle de **loupe**, il faut placer l'objet **entre $O$ et $F$**, c'est-à-dire à moins de $15\ \mathrm{cm}$ de la lentille : on observe alors, à travers elle, une image virtuelle, droite et agrandie.
 
 **5. Image sur l'œil sain.**
 
@@ -88,5 +90,5 @@ L'image se forme **en avant de la rétine** : l'œil est trop convergent, c'est 
 :::
 
 :::erreur Piège classique
-$OA' = 37{,}5\ \mathrm{cm}$ ne doit pas être confondu avec la position de l'objet : on demande la distance **objet-image**, calculée par la relation. Et n'oublie pas de conclure sur la taille avec $g$, pas seulement sur la nature.
+$OA' = 37{,}5\ \mathrm{cm}$ est la distance **lentille-image**, et non la distance objet-image (qui vaut ici $25 + 37{,}5 = 62{,}5\ \mathrm{cm}$). Et n'oublie pas de conclure sur la taille avec $g$, pas seulement sur la nature.
 :::

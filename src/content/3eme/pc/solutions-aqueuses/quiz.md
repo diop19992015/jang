@@ -178,3 +178,47 @@ On dilue $10$ fois une solution de concentration $20$ g/L. Quelle est la nouvell
 - [ ] $30$ g/L
 
 > Diluer $10$ fois divise la concentration par $10$ : $\dfrac{20}{10} = 2$ g/L.
+
+## Question
+
+On ajoute du sel dans un verre d'eau en agitant. À partir d'un moment, le sel ne se dissout plus et se dépose au fond. Comment qualifie-t-on la solution ?
+
+- [ ] Diluée
+- [x] Saturée
+- [ ] Hétérogène dès le premier grain
+- [ ] Aqueuse pure
+
+> La solution a atteint la **solubilité** du sel : elle est saturée. Le sel ajouté en plus ne se dissout plus.
+
+## Question
+
+Quelle est la masse molaire de l'eau $H_2O$ ($M(H) = 1$ g/mol, $M(O) = 16$ g/mol) ?
+
+- [ ] $17$ g/mol
+- [x] $18$ g/mol
+- [ ] $32$ g/mol
+- [ ] $33$ g/mol
+
+> $M(H_2O) = 2 \times M(H) + M(O) = 2 \times 1 + 16 = 18$ g/mol.
+
+## Question
+
+Pourquoi une solution d'eau salée conduit-elle le courant électrique, alors qu'une solution d'eau sucrée le conduit très mal ?
+
+- [ ] Parce que le sel est un métal.
+- [x] Parce que le sel dissous donne des ions ($Na^+$ et $Cl^-$).
+- [ ] Parce que le sucre absorbe l'électricité.
+- [ ] Parce que l'eau salée est plus chaude.
+
+> Dissous dans l'eau, le sel se disperse en ions $Na^+$ et $Cl^-$, qui transportent le courant. Le sucre reste sous forme de molécules neutres.
+
+## Question
+
+Quel volume de solution à $10$ g/L faut-il prélever pour préparer $200$ mL de solution à $2$ g/L ?
+
+- [ ] $1\,000$ mL
+- [ ] $20$ mL
+- [x] $40$ mL
+- [ ] $100$ mL
+
+> $C_1 V_1 = C_2 V_2$, donc $V_1 = \dfrac{C_2 \times V_2}{C_1} = \dfrac{2 \times 200}{10} = 40$ mL.

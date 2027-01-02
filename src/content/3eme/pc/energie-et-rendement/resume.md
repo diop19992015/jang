@@ -75,4 +75,4 @@ En pourcentage : $\eta\ (\%) = \eta \times 100$.
 - **Puissance** : énergie fournie par seconde ($P = W/t$), unité : le **watt** ($W$).
 - **Rendement** $\eta$ : rapport $E_{\text{utile}} / E_{\text{fournie}}$, toujours $\leq 1$.
 - **Pertes d’énergie** : énergie non utilisable (chaleur, frottement, bruit).
-- **Énergie renouvelable** : solaire, hydraulique… sans combustion ni rejet de $CO_2$.
+- **Énergie renouvelable** : énergie tirée d’une ressource qui se renouvelle (soleil, vent, eau des barrages) ; le solaire, l’éolien et l’hydraulique ne rejettent pas de $CO_2$ en fonctionnant.

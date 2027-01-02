@@ -37,7 +37,7 @@ Le plus utilisé au programme est le **bleu de bromothymol (BBT)**.
 :::
 
 :::exemple Quelques solutions du quotidien
-- Vinaigre, jus de citron, jus de gastrique → BBT **jaune** → solution **acide**.
+- Vinaigre, jus de citron, suc gastrique → BBT **jaune** → solution **acide**.
 - Eau distillée, eau du robinet bien traitée → BBT **vert** → solution **neutre**.
 - Lessive (soude), eau de Javel, savon → BBT **bleu** → solution **basique**.
 :::
@@ -48,19 +48,19 @@ Le BBT ne se verse jamais directement dans le flacon de la solution : on prélè
 
 ## Définitions : acides et bases
 
-:::definition Acide (définition d'Arrhenius)
-Un **acide** est une espèce chimique qui, dissous dans l'eau, libère des **ions hydrogène $H^+$** (des protons). La solution obtenue est dite acide.
+:::definition Acide
+Un **acide** est une espèce chimique qui, dissoute dans l'eau, libère des **ions hydrogène $H^+$**. La solution obtenue est dite acide : elle contient plus d'ions $H^+$ que d'ions $OH^-$.
 :::
 
-:::definition Base (définition de Brønsted)
-Une **base** est une espèce chimique qui, dissous dans l'eau, capte les ions $H^+$ ; elle libère des **ions hydroxyde $OH^-$**. La solution obtenue est dite basique.
+:::definition Base
+Une **base** est une espèce chimique qui, dissoute dans l'eau, libère des **ions hydroxyde $OH^-$**. La solution obtenue est dite basique : elle contient plus d'ions $OH^-$ que d'ions $H^+$.
 :::
 
-:::remarque Un couple acide-base (Brønsted)
-Un acide, en cédant un ion $H^+$, devient une base conjuguée ; une base, en captant un ion $H^+$, devient un acide conjugué. Exemple : $HCl$ (acide fort) donne $Cl^-$ (base conjuguée faible) :
+:::remarque Ce qui se passe dans l'eau
 $$
-HCl \rightleftharpoons H^+ + Cl^-
+HCl \longrightarrow H^+ + Cl^- \qquad\qquad NaOH \longrightarrow Na^+ + OH^-
 $$
+Dans une solution **neutre**, il y a autant d'ions $H^+$ que d'ions $OH^-$ (l'eau pure en contient très peu).
 :::
 
 :::formule Le tableau d'Arrhenius
@@ -68,7 +68,7 @@ $$
 | --- | --- | --- | --- |
 | Exemple | $HCl$ | $NaOH$ | $NaCl + H_2O$ |
 | Ions produits dans l'eau | $H^+$ | $OH^-$ | — |
-| Goût (à ne jamais goûter !) | Acre, âcre | Glissant, savonneux | — |
+| Goût ou toucher (à ne jamais vérifier !) | aigre, piquant | amer, toucher savonneux | — |
 :::
 
 :::erreur À ne jamais faire
@@ -77,16 +77,16 @@ On **ne goûte jamais** une solution en laboratoire. Le goût décrit dans les m
 
 ## Le pH : mesurer l'acidité
 
-Le **pH** est un nombre qui mesure l'acidité d'une solution aqueuse. Il va de $0$ à $14$.
+Le **pH** est un nombre sans unité qui mesure l'acidité d'une solution aqueuse. À $25\,°\mathrm{C}$, il va en général de $0$ à $14$. On le mesure avec du **papier pH** ou un **pH-mètre**.
 
 :::formule Échelle du pH
 $$
-pH = -\log\left[\,H^+\,\right]
+pH = -\log\left[\,H^+\,\right] \quad \text{(formule étudiée au lycée)}
 $$
 
 | Solution | pH | Couleur du BBT |
 | --- | --- | --- |
-| Très acide (acide du gastrique) | $0$ à $3$ | Jaune |
+| Très acide (suc gastrique) | $0$ à $3$ | Jaune |
 | Légèrement acide (vinaigre) | $3$ à $6{,}5$ | Jaune |
 | Neutre (eau pure) | $7$ | Vert |
 | Légèrement basique (savon) | $7{,}5$ à $10$ | Bleu |
@@ -94,9 +94,9 @@ $$
 :::
 
 :::methode Situer un pH
-1. Si $pH < 7$ : solution **acide** (plus le chiffre est petit, plus l'acide est fort).
+1. Si $pH < 7$ : solution **acide** (plus le pH est petit, plus la solution est acide).
 2. Si $pH = 7$ : solution **neutre**.
-3. Si $pH > 7$ : solution **basique** (plus le chiffre est grand, plus la base est forte).
+3. Si $pH > 7$ : solution **basique** (plus le pH est grand, plus la solution est basique).
 :::
 
 :::remarque Attention au sens du pH
@@ -114,7 +114,7 @@ $$
 :::
 
 :::definition Neutralisation
-Une **neutralisation** est une réaction au cours de laquelle un acide et une base réagissent pour donner un **sel** et de l'eau. Le milieu devient neutre : le BBT passe au **vert**.
+Une **neutralisation** est une réaction au cours de laquelle un acide et une base réagissent pour donner un **sel** et de l'eau : les ions $H^+$ et $OH^-$ s'unissent ($H^+ + OH^- \longrightarrow H_2O$). Quand l'acide et la base sont mélangés en proportions exactes (acide fort et base forte), le milieu devient neutre : le BBT passe au **vert**. La réaction dégage de la chaleur.
 :::
 
 :::exemple Écrire une neutralisation
@@ -126,7 +126,7 @@ Dans les deux cas : acide + base → sel + eau.
 
 :::methode Équilibrer une neutralisation
 1. Écrire acide + base → sel + eau.
-2. Compter les ions $H^+$ et $OH^-$ : ils doivent s'équiper pour former autant d'eaux.
+2. Compter les ions $H^+$ et $OH^-$ : chaque $H^+$ s'associe à un $OH^-$ pour former une molécule d'eau.
 3. Ajuster les **coefficients**, jamais les indices des formules.
 4. Vérifier chaque élément des deux côtés.
 :::
@@ -152,7 +152,7 @@ L'**équivalence** est le moment exact où l'acide et la base sont entièrement 
 :::
 
 :::methode Dosage : les étapes
-1. Préciser un volume $V_{\text{acide}}$ exact de la solution inconnue (fiole jaugée ou pipette).
+1. Prélever un volume $V_{\text{acide}}$ exact de la solution inconnue avec une **pipette jaugée** et le verser dans un bécher ou un erlenmeyer.
 2. Ajouter deux ou trois gouttes de BBT.
 3. Verser la base de concentration connue goutte à goutte en agitant.
 4. S'arrêter au **virage vert** : c'est l'équivalence, on lit le volume $V_{\text{base}}$ utilisé.
@@ -179,17 +179,17 @@ La concentration de l'acide est **$0{,}02$ mol/L**.
 ## Pourquoi ces notions comptent
 
 - **L'acide gastrique** ($HCl$ très dilué) est nécessaire à la digestion ; certains médicaments (antiacides) sont des bases qui le neutralisent.
-- **L'eau potable** doit être légèrement neutre : on la contrôle avec des indicateurs et on y ajoute parfois un peu de chlore, légèrement basique, pour la désinfecter.
+- **L'eau potable** doit avoir un pH proche de la neutralité (environ entre $6{,}5$ et $8{,}5$) ; on la contrôle régulièrement et on la désinfecte avec un peu de chlore.
 - **Les lessives et l'eau de Javel** sont basiques : elles attaquent les graisses, mais brûlent la peau, d'où les gants.
 
 :::remarque Au Sénégal
-Dans les ménages, on utilise souvent le vinaigre (acide acétique) pour nettoyer et la cendre de bois (bases) pour fabriquer du savon traditionnel : deux solutions de part et d'autre de la neutralité, réunies par la même réaction acide + base → sel + eau.
+Dans les ménages, on utilise souvent le vinaigre (acide acétique) pour détartrer et nettoyer, et l'eau de cendre de bois, qui est basique, pour fabriquer avec de l'huile le savon traditionnel : deux produits situés de part et d'autre de la neutralité.
 :::
 
 ## Ce qu'il faut retenir
 
 - **Acide** : libère $H^+$ (pH < 7, BBT **jaune**). **Base** : libère $OH^-$ (pH > 7, BBT **bleu**). **Neutre** : pH = 7, BBT **vert**.
-- Le **pH** mesure l'acidité : $pH = -\log[H^+]$.
+- Le **pH** mesure l'acidité, de $0$ à $14$ : plus il est petit, plus la solution est acide ; la dilution le rapproche de $7$.
 - **Neutralisation** : acide + base → **sel + eau**. Exemple : $HCl + NaOH \longrightarrow NaCl + H_2O$.
 - Un **dosage** détermine une concentration inconnue ; à l'**équivalence**, l'acide et la base sont exactement consommés et le milieu est neutre.
 - Calcul de dosage : $n_{\text{base}} = C_{\text{base}} \times V_{\text{base}}$, puis $n_{\text{acide}} = n_{\text{base}}$, puis $C_{\text{acide}} = n_{\text{acide}} / V_{\text{acide}}$.

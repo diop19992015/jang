@@ -10,7 +10,7 @@ Que se passe-t-il quand un faisceau de lumière blanche traverse un prisme trian
 - [ ] Le prisme colore la lumière en ajoutant des pigments
 - [x] Le prisme décompose la lumière blanche en un spectre de couleurs
 - [ ] Le prisme absorbe toutes les couleurs sauf le rouge
-- [ ] Le faisceau reste blanc, seul son intensité diminue
+- [ ] Le faisceau reste blanc, seule son intensité diminue
 
 > La lumière blanche est un mélange de toutes les couleurs. Le prisme les sépare car chaque couleur est déviée différemment : c'est la dispersion, observable dans l'expérience de Newton.
 
@@ -23,7 +23,7 @@ Dans le spectre décomposé par un prisme, quel est l'ordre correct des couleurs
 - [ ] Rouge, vert, bleu, jaune, violet, orange, indigo
 - [ ] Jaune, rouge, vert, bleu, orange, violet, indigo
 
-> Le rouge a la plus longue d'onde et il est le moins dévié ; le violet, le plus court, est le plus dévié. L'ordre est : rouge, orange, jaune, vert, bleu, indigo, violet.
+> Le rouge a la plus grande longueur d'onde et il est le moins dévié ; le violet, de plus petite longueur d'onde, est le plus dévié. L'ordre est : rouge, orange, jaune, vert, bleu, indigo, violet.
 
 ## Question
 
@@ -178,3 +178,47 @@ Que fait réellement le prisme à la lumière blanche ?
 - [x] Il sépare des couleurs déjà présentes dans la lumière blanche.
 
 > La lumière blanche contient déjà toutes les couleurs. Le prisme les dévie différemment et les **sépare** ; un second prisme inversé les réunit.
+
+## Question
+
+Quelle couleur obtient-on en superposant sur un écran une lumière rouge et une lumière verte ?
+
+- [ ] Du blanc
+- [x] Du jaune
+- [ ] Du bleu
+- [ ] Du noir
+
+> Synthèse additive (écrans) : rouge + vert = **jaune** ; vert + bleu = cyan ; rouge + bleu = magenta ; les trois ensemble donnent du blanc.
+
+## Question
+
+Un objet blanc est éclairé par une lumière verte. Quelle couleur paraît-il ?
+
+- [ ] Blanc
+- [ ] Noir
+- [x] Vert
+- [ ] Rouge
+
+> Un objet blanc renvoie toutes les couleurs qu'il reçoit : éclairé en vert, il ne renvoie que du vert et paraît **vert**.
+
+## Question
+
+Vers quel côté du prisme les couleurs sont-elles toutes déviées ?
+
+- [ ] Vers le sommet du prisme
+- [x] Vers la base du prisme
+- [ ] Elles ne sont pas déviées
+- [ ] Chacune dans une direction au hasard
+
+> Toutes les couleurs sont déviées vers la **base** du prisme, mais pas du même angle : le violet l'est davantage que le rouge.
+
+## Question
+
+Comment qualifie-t-on un verre dépoli, qui laisse passer la lumière sans qu'on voie nettement à travers ?
+
+- [ ] Transparent
+- [x] Translucide
+- [ ] Opaque
+- [ ] Noir
+
+> Un corps **translucide** laisse passer une partie de la lumière en la diffusant : on ne distingue pas nettement les objets placés derrière.

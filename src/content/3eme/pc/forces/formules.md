@@ -7,7 +7,7 @@ $$
 
 - $P$ : poids en newtons ($\mathrm{N}$)
 - $m$ : masse en kilogrammes ($\mathrm{kg}$)
-- $g$ : constante de la pesanteur, $g = 9{,}8\ \mathrm{N/kg}$
+- $g$ : intensité de la pesanteur, $g = 9{,}8\ \mathrm{N/kg}$ (parfois arrondie à $10\ \mathrm{N/kg}$)
 :::
 
 :::formule Formules déduites
@@ -23,7 +23,7 @@ $$
 \vec{F_1} + \vec{F_2} + \ldots + \vec{F_n} = \vec{0}
 $$
 
-- 2 forces : résultat nul si **même point, même direction, même intensité, sens opposés**.
+- 2 forces : somme nulle si **même droite d’action, même intensité, sens opposés**.
 - 3 forces concourantes : **triangle des forces fermé**.
 - Plus de 3 forces : **polygone des forces fermé**.
 :::
@@ -35,7 +35,7 @@ $$
 | Point d’application | Où la force agit-elle ? | le centre de gravité (poids) |
 | Direction | Sur quelle droite ? | la verticale (poids) |
 | Sens | De quel côté ? | vers le bas (poids) |
-| Intensité | Quelle grandeur ? | $P = 49\ \mathrm{N}$ |
+| Intensité | Quelle valeur ? (mesurée au dynamomètre) | $P = 49\ \mathrm{N}$ |
 
 :::remarque Représentation
 Le vecteur force est une flèche dont la longueur suit une **échelle** ($1\ \mathrm{cm} \leftrightarrow 10\ \mathrm{N}$). Sans échelle indiquée, le tracé n’est pas exploitable par le correcteur.
@@ -46,7 +46,7 @@ Le vecteur force est une flèche dont la longueur suit une **échelle** ($1\ \ma
 | Force | Direction | Sens | Point d’application | Unité |
 | --- | --- | --- | --- | --- |
 | **Poids** $P$ | verticale | vers le bas | centre de gravité | $\mathrm{N}$ |
-| **Tension** $T$ d’un fil | le long du fil | vers le fil | au point de fixation | $\mathrm{N}$ |
+| **Tension** $T$ d’un fil | celle du fil | vers le point de suspension | au point d’attache sur le corps | $\mathrm{N}$ |
 | **Réaction** $R$ d’un support | perpendiculaire au support | vers le corps | zone de contact | $\mathrm{N}$ |
 
 :::remarque Cas particuliers
@@ -78,10 +78,10 @@ car $0{,}1\ \mathrm{kg} \times 9{,}8\ \mathrm{N/kg} = 0{,}98\ \mathrm{N} \approx
 | Caisse posée sur le sol | $P$ vers le bas, $R$ vers le haut, $P = R$ | oui (2 forces) |
 | Caisse tirée par $25\ \mathrm{N}$, freinée par $30\ \mathrm{N}$, alignées | résultante $5\ \mathrm{N}$ | non |
 | Sac suspendu à une corde verticale | $P$ vers le bas, $T$ vers le haut, $T = P$ | oui |
-| Pincette qui tient un objet | deux forces égales, opposées, alignées | oui (la pince) |
+| Deux forces de $20\ \mathrm{N}$ opposées mais décalées | pas la même droite d’action | non (le solide tourne) |
 
-:::remarque Solide à deux forces
-Un solide soumis à **exactement deux forces** est en équilibre **si et seulement si** ces forces ont même point d’application, même direction, même intensité et des sens opposés. C’est le cas de **la pince** : les deux mors tirent avec la même force, en sens opposés, le long de la même droite.
+:::remarque Solide soumis à deux forces
+Un solide soumis à **exactement deux forces** est en équilibre **si et seulement si** ces forces ont la même droite d’action, la même intensité et des sens opposés. C’est le cas d’un objet suspendu à un fil : le fil se place dans le prolongement du centre de gravité.
 :::
 
 ## Construction du triangle (et du polygone) des forces
@@ -92,7 +92,7 @@ Un solide soumis à **exactement deux forces** est en équilibre **si et seuleme
 4. Sinon, le vecteur « départ → arrivée » est la **résultante** ; pour rétablir l’équilibre, il faut une force égale et opposée.
 
 :::remarque Raccourci du triangle rectangle
-Quand deux forces sont **perpendiculaires**, la résultante se calcule avec le théorème de Pythagoras : $F_1 = 30\ \mathrm{N}$ et $F_2 = 40\ \mathrm{N}$ donnent $R = \sqrt{30^2 + 40^2} = 50\ \mathrm{N}$. Pour l’équilibre, la troisième force doit valoir $50\ \mathrm{N}$ en sens inverse.
+Quand deux forces sont **perpendiculaires**, la résultante se calcule avec le théorème de Pythagore : $F_1 = 30\ \mathrm{N}$ et $F_2 = 40\ \mathrm{N}$ donnent $R = \sqrt{30^2 + 40^2} = 50\ \mathrm{N}$. Pour l’équilibre, la troisième force doit valoir $50\ \mathrm{N}$ en sens inverse.
 :::
 
 ## Conversions et valeurs utiles
@@ -104,5 +104,5 @@ Quand deux forces sont **perpendiculaires**, la résultante se calcule avec le t
 | Pesanteur | $g$ | $9{,}8\ \mathrm{N/kg}$ (à retenir par cœur) |
 
 :::remarque Sens de la pesanteur
-Le poids est toujours **vertical vers le bas**, quelle que soit la position du corps : posé, suspendu, sur un plan incliné. Sur un plan incliné, le poids garde sa direction verticale, mais il ne s’oppose plus seul au mouvement le long du plan.
+Le poids est toujours **vertical vers le bas**, quelle que soit la position du corps : posé, suspendu, sur un plan incliné. Sur un plan incliné, le poids reste vertical alors que le support est incliné : le poids et la réaction ne sont plus alignés avec le plan, et le corps a tendance à glisser.
 :::

@@ -17,15 +17,20 @@ Classer les corps suivants en **conducteurs** ou en **isolants** : un fil de cui
 **Partie B. Électrisation**
 
 1. On frotte une balle de tennis contre les cheveux d'un élève, puis on rapproche la balle de petits morceaux de papier. Quel mode d'électrisation est mis en jeu ? Les morceaux de papier sont-ils attirés ou repoussés ?
-2. Une règle en caoutchouc négative est approchée d'un conducteur isolé, puis le conducteur est séparé de la règle, et enfin la règle est éloignée. Le conducteur est-il électrisé ? De quel signe est sa charge la plus proche de la règle au moment de la séparation ?
+2. Une règle en caoutchouc négative est approchée de deux sphères métalliques isolées placées l'une contre l'autre. On sépare les deux sphères en gardant la règle proche, puis on éloigne la règle. Les sphères sont-elles électrisées ? Quel est le signe de la charge de la sphère qui était la plus proche de la règle ?
 
 **Partie C. Calculs**
 
 3. Un corps reçoit $n = 2{,}5 \times 10^{11}$ électrons. Calculer la charge électrique $q$ qu'il porte (donner le résultat en coulombs).
-4. Une lampe de lampe-torche parcourue par un courant de $0{,}3\ \text{A}$ transporte une charge de $18\ \text{C}$. Calculer la durée de passage du courant.
+4. La lampe d'une lampe de poche, parcourue par un courant de $0{,}3\ \text{A}$ transporte une charge de $18\ \text{C}$. Calculer la durée de passage du courant.
 5. Un courant électrique de $0{,}5\ \text{A}$ circule dans un fil. Quelle charge traverse la section du fil pendant $4\ \text{minutes}$ ?
 
 ## Solution
+
+**Partie A.**
+
+- **Conducteurs** : le fil de cuivre, le corps humain, l'eau du robinet (elle contient des sels dissous).
+- **Isolants** : la règle en caoutchouc, le verre, l'air sec.
 
 **1. Mode d'électrisation.**
 
@@ -33,7 +38,7 @@ La balle de tennis (isolant) frottée contre les cheveux (isolant) perd ou gagne
 
 **2. Électrisation par influence.**
 
-Oui, le conducteur est électrisé **sans avoir été touché** par la règle : c'est une électrisation par influence. Au moment de la séparation, les charges négatives de la règle ont repoussé les charges négatives du conducteur vers l'extrémité la plus éloignée ; l'extrémité **proche de la règle porte donc des charges positives**, et l'extrémité opposée des charges négatives. L'ordre des manipulations est essentiel : approcher → séparer → éloigner.
+Oui, les deux sphères sont électrisées **sans avoir été touchées** par la règle : c'est une électrisation par influence. La règle négative repousse les électrons libres vers la sphère éloignée : la sphère **proche de la règle perd des électrons et devient positive**, la sphère éloignée en gagne et devient négative. Comme on les sépare avant d'éloigner la règle, ces charges ne peuvent plus se recombiner. L'ordre des manipulations est essentiel : approcher → séparer → éloigner.
 
 **3. Charge échangée.**
 
@@ -49,7 +54,7 @@ $$
 q = 4 \times 10^{-8}\ \text{C}
 $$
 
-Le corps porte une charge négative de $4 \times 10^{-8}\ \text{C}$, soit $40\ \text{nC}$.
+Le corps a reçu des électrons : sa charge est négative, $q = -4 \times 10^{-8}\ \text{C}$ (soit $-40\ \text{nC}$).
 
 **4. Durée de passage.**
 

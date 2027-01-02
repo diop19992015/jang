@@ -20,13 +20,13 @@ objectifs:
 | Neutre | $= 7$ | **Vert** |
 | Basique | $> 7$ | **Bleu** |
 
-Moyen mnémotechnique : **J**aune = a**c**ide, **B**leu = **b**asique.
+Moyen mnémotechnique : le **citron**, acide, est **jaune** ; **B**leu va avec **B**asique.
 :::
 
 :::formule Définitions
-- **Acide** (Arrhenius) : espèce qui libère des ions $H^+$ dans l'eau (ex. $HCl$).
-- **Base** (Brønsted) : espèce qui capte les ions $H^+$ et libère des ions $OH^-$ (ex. $NaOH$).
-- **pH** : $pH = -\log[H^+]$, échelle de $0$ à $14$.
+- **Acide** : espèce qui libère des ions $H^+$ dans l'eau (ex. $HCl$).
+- **Base** : espèce qui libère des ions $OH^-$ dans l'eau (ex. $NaOH$).
+- **pH** : nombre de $0$ à $14$ qui mesure l'acidité (papier pH, pH-mètre).
 :::
 
 :::formule Neutralisation (réaction type)
@@ -49,7 +49,7 @@ $$
 
 ## Méthode express
 
-1. **Identifier le milieu** : virer les gouttes de BBT dans un prélèvement → jaune = acide, vert = neutre, bleu = basique.
+1. **Identifier le milieu** : verser quelques gouttes de BBT dans un prélèvement → jaune = acide, vert = neutre, bleu = basique.
 2. **Situer le pH** : $< 7$ acide, $= 7$ neutre, $> 7$ basique.
 3. **Écrire la neutralisation** : acide + base → sel + eau, puis équilibrer avec des **coefficients**.
 4. **Calculer un dosage** : convertir les volumes en L → $n_{\text{base}} = C \times V$ → $n_{\text{acide}} = n_{\text{base}}$ → $C_{\text{acide}} = n / V$.
@@ -60,13 +60,13 @@ $$
 2. Oublier la conversion des volumes en litres dans un dosage.
 3. Dire que le pH « augmente l'acidité » : un pH de $2$ est **plus acide** qu'un pH de $6$.
 4. Modifier les indices des formules au lieu des coefficients pour équilibrer.
-5. Confondre le point d'équivalence (milieu neutre) avec le virage de l'indicateur dans un autre sens.
+5. Continuer à verser après le virage : au-delà de l'équivalence, la base est en excès et le BBT devient bleu.
 :::
 
 ## Vocabulaire
 
 - **Acide** : libère des ions $H^+$ dans l'eau.
-- **Base** : capte les ions $H^+$, libère des ions $OH^-$.
+- **Base** : libère des ions $OH^-$ dans l'eau.
 - **Indicateur coloré** : substance qui change de couleur selon l'acidité (le **BBT**, bleu de bromothymol).
 - **pH** : nombre de $0$ à $14$ qui mesure l'acidité d'une solution.
 - **Neutralisation** : réaction acide + base → sel + eau.

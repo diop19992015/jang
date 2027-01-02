@@ -21,18 +21,18 @@ Une **lentille mince** est un élément optique transparent dont les deux faces 
 
 - L'**axe optique** est la droite passant par les centres des deux surfaces sphériques.
 - Le **centre optique O** est le milieu de la lentille, situé sur l'axe optique.
-- Le **plan principal** est le plan perpendiculaire à l'axe passant par O : toutes les constructions se font dans ce plan.
+- Sur les schémas, une lentille mince est représentée par un segment perpendiculaire à l'axe passant par O, terminé par deux flèches : tournées **vers l'extérieur** pour une lentille convergente, **vers l'intérieur** pour une lentille divergente. On considère que les rayons sont déviés en traversant ce segment.
 
 :::definition Lentille convergente
-Une lentille convergente est **plus épaisse au centre qu'aux bords**. Elle **converge** les rayons parallèles à l'axe : ces rayons se croisent réellement de l'autre côté. Elle forme des images **réelles** avec des objets assez éloignés.
+Une lentille convergente est **plus épaisse au centre qu'aux bords**. Elle **converge** les rayons parallèles à l'axe : ces rayons se croisent réellement de l'autre côté. Elle donne une image **réelle** d'un objet placé au-delà de son foyer objet, et une image virtuelle agrandie d'un objet placé très près d'elle (effet loupe).
 
-Exemples : loupe, objectif d'un appareil photo, verre du **loup optique** utilisé par les vendeurs, cristallin de l'œil.
+Exemples : loupe, objectif d'un appareil photo ou d'un projecteur, verres des lunettes de lecture, cristallin de l'œil.
 :::
 
 :::definition Lentille divergente
-Une lentille divergente est **plus mince au centre qu'aux bords**. Elle **diverge** les rayons parallèles à l'axe : après réfraction, ils s'écartent et semblent provenir d'un point unique situé du même côté que l'objet. Elle ne forme que des images **virtuelles**.
+Une lentille divergente est **plus mince au centre qu'aux bords**. Elle **diverge** les rayons parallèles à l'axe : après réfraction, ils s'écartent et semblent provenir d'un point unique situé du même côté que l'objet. D'un objet réel, elle ne donne que des images **virtuelles**.
 
-Exemples : lunettes du myope, objectif de certains instruments optiques.
+Exemples : verres des lunettes du myope, judas de porte.
 :::
 
 :::erreur Attention
@@ -42,9 +42,9 @@ Une image réelle est celle où les rayons **passent vraiment** (on peut la rece
 ## Foyers, distance focale et vergence
 
 :::definition Les foyers principaux
-- **F'** est le foyer image : c'est l'image d'un point situé à l'infini sur l'axe. Pour une lentille convergente, F' est **réel** (c'est là que convergent les rayons parallèles) ; pour une lentille divergente, F est **virtuel**.
-- **F** est le foyer objet : il est placé de l'autre côté de O, à la même distance.
-- On a $OF = OF' = f$, où $f$ est la **distance focale** (en mètres).
+- **F'** est le foyer image : c'est le point où se croisent (ou semblent se croiser) les rayons arrivés parallèlement à l'axe. Pour une lentille convergente, F' est **réel** et situé après la lentille ; pour une lentille divergente, F' est **virtuel** et situé du côté de la lumière incidente.
+- **F** est le foyer objet : c'est le symétrique de F' par rapport à O. Un rayon qui passe par F (ou se dirige vers F) ressort parallèle à l'axe.
+- Les distances $OF$ et $OF'$ sont égales ; leur valeur est la **distance focale**. On lui donne un signe : $f > 0$ pour une lentille convergente, $f < 0$ pour une lentille divergente.
 :::
 
 :::formule Vergence
@@ -66,17 +66,17 @@ $$
 
 :::methode Les trois rayons utiles
 1. Le rayon **parallèle à l'axe optique** ressort en passant par F' (convergente) ou semble venir de F' (divergente).
-2. Le rayon **passant par F** ressort **parallèle à l'axe**.
+2. Le rayon **passant par F** (convergente) ou **dirigé vers F** (divergente) ressort **parallèle à l'axe**.
 3. Le rayon **passant par le centre optique O** continue **sans dévier**.
 
-Le point d'intersection des rayons sortants donne l'image $A'B'$ ; s'il n'y a pas d'intersection réelle, on prolonge les rayons en pointillés : l'image est virtuelle.
+On trace deux de ces rayons issus du point $B$ de l'objet : leur point d'intersection est l'image $B'$. S'il n'y a pas d'intersection réelle, on prolonge les rayons sortants en pointillés : l'image est virtuelle. Le point $A'$ est ensuite obtenu en abaissant la perpendiculaire de $B'$ sur l'axe.
 :::
 
 :::formule Cas d'une lentille convergente, objet réel
 | Position de l'objet | Position de l'image | Nature | Taille |
 | --- | --- | --- | --- |
 | Au-delà de $2F$ | Entre $F'$ et $2F'$ | réelle, renversée | réduite |
-| En $2F$ | En $2F$ (autre côté) | réelle, renversée | même taille |
+| En $2F$ | En $2F'$ (autre côté) | réelle, renversée | même taille |
 | Entre $F$ et $2F$ | Au-delà de $2F'$ | réelle, renversée | agrandie |
 | En $F$ | À l'infini | — | — |
 | Entre $O$ et $F$ | Même côté que l'objet | **virtuelle, droite** | agrandie (loupe) |
@@ -91,6 +91,8 @@ $$
 \frac{1}{f} = \frac{1}{OA} + \frac{1}{OA'}
 $$
 
+Dans ce chapitre, $OA$ et $OA'$ sont des distances auxquelles on donne un signe selon la convention ci-dessous. Au lycée, on utilisera des distances orientées (algébriques) et la relation s'écrira autrement : il faut retenir la convention qui accompagne la formule.
+
 **Convention de signes :**
 - $OA > 0$ si l'objet est réel (devant la lentille) ;
 - $OA' > 0$ si l'image est **réelle** (de l'autre côté de la lentille) ;
@@ -102,7 +104,7 @@ $$
 1. Convertir toutes les longueurs en **mètres**.
 2. Repérer $f$ avec son **signe** et $OA$.
 3. Calculer $\dfrac{1}{OA'} = \dfrac{1}{f} - \dfrac{1}{OA}$, puis $OA'$.
-4. Le signe de $OA'$ donne la **nature** ; le rapport $g = \dfrac{|OA'|}{OA}$ donne la **taille** (g < 1 : réduite, g > 1 : agrandie).
+4. Le signe de $OA'$ donne la **nature** ; le rapport $g = \dfrac{|OA'|}{OA}$, appelé **grandissement** (en valeur absolue), donne la **taille** : $A'B' = g \times AB$ ($g < 1$ : réduite, $g > 1$ : agrandie).
 :::
 
 :::exemple Calcul complet
@@ -141,9 +143,9 @@ L'œil est formé d'un système optique (cornée et cristallin) qui joue le rôl
 :::
 
 :::methode Choisir la bonne lentille
-1. On pose le diagnostic : la myope voit mal **de loin**, l'hypermétrope voit mal **de près**.
+1. On pose le diagnostic : le myope voit mal **de loin**, l'hypermétrope voit mal **de près**.
 2. Le myope a un œil trop convergent → on **diverge** l'entrée pour repousser l'image sur la rétine.
-3. L'hypermétrope a un œil pas assez convergent → on **converge** l'entrée pour attirer l'image sur la rétine.
+3. L'hypermétrope a un œil pas assez convergent → on ajoute une lentille **convergente** pour ramener l'image sur la rétine.
 :::
 
 :::exemple Au quotidien

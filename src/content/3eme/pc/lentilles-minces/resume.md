@@ -19,7 +19,7 @@ objectifs:
 :::
 
 :::formule Foyers et vergence
-- $F$ : foyer objet, $F'$ : foyer image, $OF = OF' = f$.
+- $F$ : foyer objet, $F'$ : foyer image, symétriques par rapport à $O$ ; $OF = OF'$ = distance focale ($f > 0$ convergente, $f < 0$ divergente).
 - $$
   V = \frac{1}{f} \quad (f \text{ en m, } V \text{ en dioptries})
   $$
@@ -65,7 +65,7 @@ L'œil forme sur la rétine une image réelle, renversée et réduite.
 1. Reconnaître la lentille : épaisse au centre → convergente ($f > 0$) ; mince au centre → divergente ($f < 0$).
 2. Convertir en mètres : $20\ \mathrm{cm} = 0{,}20\ \mathrm{m}$.
 3. Calculer $V = 1/f$ si on demande la vergence.
-4. Pour une image : $\dfrac{1}{OA'} = \dfrac{1}{f} - \dfrac{1}{OA}$, puis interpréter le signe et le rapport $g = |OA'|/OA$.
+4. Pour une image : $\dfrac{1}{OA'} = \dfrac{1}{f} - \dfrac{1}{OA}$, puis interpréter le signe et le grandissement $g = |OA'|/OA$ ($A'B' = g \times AB$).
 5. Construire avec deux rayons parmi les trois, et étiqueter $F$, $F'$, $O$, $A$, $B$, $A'$, $B'$.
 
 :::erreur Les erreurs qui coûtent des points
@@ -80,10 +80,10 @@ L'œil forme sur la rétine une image réelle, renversée et réduite.
 
 - **Lentille mince** : élément optique transparent dont on néglige l'épaisseur.
 - **Centre optique O** : milieu de la lentille, sur l'axe optique.
-- **Foyer image F'** : image d'un point à l'infini sur l'axe ; **foyer objet F** : son symétrique par rapport à O.
-- **Distance focale f** : distance $OF$, en mètres.
+- **Foyer image F'** : point où convergent (ou semblent converger) les rayons parallèles à l'axe ; **foyer objet F** : son symétrique par rapport à O.
+- **Distance focale f** : distance $OF$, en mètres, positive pour une convergente, négative pour une divergente.
 - **Vergence V** : $1/f$, en dioptries (D).
-- **Image réelle** : formée par les rayons eux-mêmes, recevable sur un écran, renversée.
+- **Image réelle** : formée par les rayons eux-mêmes, recevable sur un écran ; avec une lentille convergente et un objet réel, elle est renversée.
 - **Image virtuelle** : d'où les rayons semblent provenir, toujours droite, non recevable sur un écran.
-- **Grossissement g** : rapport $|OA'|/OA$.
+- **Grandissement g** : rapport $|OA'|/OA$, égal à $A'B'/AB$.
 - **Myopie / hypermétropie / presbytie** : défauts de l'œil corrigés par lentilles divergentes ou convergentes.

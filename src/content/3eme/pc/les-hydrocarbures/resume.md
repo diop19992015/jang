@@ -28,7 +28,7 @@ Terminaisons : **-ane** (alcane), **-ène** (alcène), **-yne** (alcyne).
 :::
 
 :::formule Combustions des hydrocarbures
-**Complète** (assez d’$O_2$) → $CO_2 + H_2O$
+**Complète** (assez d’$O_2$, flamme bleue) → $CO_2 + H_2O$ ; le $CO_2$ trouble l’eau de chaux.
 $$
 CH_4 + 2\,O_2 \longrightarrow CO_2 + 2\,H_2O
 $$
@@ -41,7 +41,7 @@ $$
 C_2H_4 + 3\,O_2 \longrightarrow 2\,CO_2 + 2\,H_2O
 $$
 
-**Incomplète** (peu d’$O_2$) → $CO$ toxique + suie
+**Incomplète** (peu d’$O_2$, flamme jaune) → $CO$ toxique + suie
 $$
 2\,CH_4 + 3\,O_2 \longrightarrow 2\,CO + 4\,H_2O
 $$
@@ -63,7 +63,7 @@ Même **formule brute**, formule **semi-développée** différente. Exemple $C_4
 
 1. Reconnaître la série : calculer $2n+2$, $2n$ ou $2n-2$ et comparer avec le nombre d’hydrogènes.
 2. Nommer : préfixe (méth-, éth-, prop-, but-, pent-, hex-…) + terminaison (-ane, -ène, -yne).
-3. Écrire la formule semi-développée en chaîne, avec les liaisons simples entre les carbones.
+3. Écrire la formule semi-développée en chaîne : liaisons simples pour un alcane, une double liaison $C=C$ pour un alcène, une triple liaison pour un alcyne.
 4. Équilibrer une combustion : carbone → hydrogène → oxygène, puis multiplier par 2 si besoin ; jamais toucher aux indices.
 5. Combustion complète → $CO_2 + H_2O$ ; incomplète → $CO$ (+ suie) + $H_2O$.
 6. Rédaction « avantages / inconvénients » : utilisation (gaz, essence, plastiques) contre pollution ($CO$, $CO_2$, plastiques).
@@ -85,6 +85,7 @@ Même **formule brute**, formule **semi-développée** différente. Exemple $C_4
 - **Formule semi-développée** : disposition des atomes ($CH_3-CH_2-CH_2-CH_3$).
 - **Isomères** : même formule brute, structures différentes.
 - **Addition** : réaction où la double liaison s’ouvre pour fixer de nouveaux atomes.
-- **Polymérisation** : assemblage de nombreuses molécules en un plastique (polyéthylène).
+- **Polymérisation** : assemblage de nombreuses petites molécules identiques en une très grande molécule (le polyéthylène, un plastique).
+- **Distillation du pétrole** : séparation du pétrole brut en fractions (gaz, essence, gazole, fioul…) dans une raffinerie.
 - **GPL** : gaz de pétrole liquéfié (butane/propane) des bouteilles de cuisine.
 - **Monoxyde de carbone $CO$** : gaz incolore et inodore, produit par une combustion incomplète, très toxique.

@@ -4,7 +4,7 @@
 | --- | --- | --- | --- |
 | Masse | $m$ | g | $1\ \text{kg} = 1000\ \text{g}$ |
 | Volume | $V$ | L | $1\ \text{L} = 1000\ \text{mL}$ |
-| Masse molaire | $M$ | g/mol | donnée dans le tableau périodique |
+| Masse molaire | $M$ | g/mol | somme des masses molaires atomiques |
 | Quantité de matière | $n$ | mol | $1\ \text{kmol} = 1000\ \text{mol}$ |
 | Concentration massique | $C_m$ | g/L | $1\ \text{g/L} = 1\ \text{mg/mL}$ |
 | Concentration molaire | $C$ | mol/L (M) | — |
@@ -51,7 +51,7 @@ $$
 La formule $C_m = m/V$ n'est valable que si $m$ est en **grammes** et $V$ en **litres**. Le volume donné en mL doit **toujours** être converti avant le calcul.
 :::
 
-## Masse molaires utiles
+## Masses molaires utiles
 
 | Corps | Formule | Masse molaire $M$ |
 | --- | --- | --- |

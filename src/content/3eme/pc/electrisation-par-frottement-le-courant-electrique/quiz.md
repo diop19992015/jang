@@ -27,7 +27,7 @@ Parmi ces corps, lequel est un **conducteur** électrique ?
 
 ## Question
 
-Un corps reçoit $n = 10^{12}$ électrons. Quelle charge électrique représente-t-il ?
+Un corps reçoit $n = 10^{12}$ électrons. Quelle est la valeur absolue de sa charge électrique ?
 
 - [ ] $1{,}6 \times 10^{-31}\ \text{C}$
 - [ ] $1{,}6 \times 10^{-19}\ \text{C}$
@@ -82,7 +82,7 @@ Lequel de ces matériaux est un **isolant** électrique ?
 
 ## Question
 
-Une boule métallique neutre touche une règle chargée négativement. Quelle charge prend la boule ?
+Une boule métallique neutre, suspendue à un fil isolant, touche une règle chargée négativement. Quelle charge prend la boule ?
 
 - [ ] Une charge positive.
 - [ ] Aucune charge.
@@ -178,3 +178,47 @@ Un courant de $2$ A circule pendant $10$ s. Quelle quantité d'électricité a t
 - [x] $20$ C
 
 > $q = I \times t = 2 \times 10 = 20$ C.
+
+## Question
+
+Comment branche-t-on un ampèremètre pour mesurer l'intensité du courant qui traverse une lampe ?
+
+- [x] En série avec la lampe
+- [ ] En dérivation aux bornes de la lampe
+- [ ] Directement aux bornes du générateur, sans lampe
+- [ ] On ne peut pas mesurer une intensité
+
+> L'ampèremètre se branche **en série** : le courant doit le traverser. Le voltmètre, lui, se branche en dérivation.
+
+## Question
+
+Un corps a **perdu** $10^{10}$ électrons. Quelle est sa charge ?
+
+- [ ] $-1{,}6 \times 10^{-9}$ C
+- [x] $+1{,}6 \times 10^{-9}$ C
+- [ ] $+1{,}6 \times 10^{-29}$ C
+- [ ] $0$ C
+
+> $|q| = n \cdot e = 10^{10} \times 1{,}6 \times 10^{-19} = 1{,}6 \times 10^{-9}$ C. Le corps a perdu des électrons (négatifs) : sa charge est **positive**.
+
+## Question
+
+Pour électriser par influence deux sphères métalliques en contact, dans quel ordre faut-il agir ?
+
+- [ ] Éloigner la règle, puis séparer les sphères.
+- [x] Approcher la règle, séparer les sphères, puis éloigner la règle.
+- [ ] Toucher les sphères avec la règle, puis les séparer.
+- [ ] Séparer les sphères, puis approcher la règle.
+
+> Il faut séparer les sphères **pendant** que la règle est proche : sinon, les charges se recombinent dès qu'on éloigne la règle.
+
+## Question
+
+Quel effet du courant électrique est utilisé dans un fer à repasser ?
+
+- [ ] L'effet chimique
+- [ ] L'effet magnétique
+- [x] L'effet thermique (effet Joule)
+- [ ] L'effet lumineux
+
+> Le fer à repasser chauffe grâce à la résistance traversée par le courant : c'est l'**effet Joule** (effet thermique).

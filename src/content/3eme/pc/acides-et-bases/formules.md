@@ -12,15 +12,11 @@
 Le BBT se verse toujours dans un **petit prélèvement** de la solution, jamais dans le récipient d'origine, pour ne pas polluer toute la solution.
 :::
 
-## Définitions d'Arrhenius et de Brønsted
+## Acides et bases dans l'eau
 
-:::formule Acides et bases
+:::formule Ce que libère chaque espèce
 $$
-\text{Acide} \longrightarrow H^+ + \text{base conjuguée}
-$$
-
-$$
-\text{Base} + H^+ \longrightarrow \text{acide conjugué}
+\text{acide} \longrightarrow H^+ + \ldots \qquad\qquad \text{base} \longrightarrow OH^- + \ldots
 $$
 :::
 
@@ -31,7 +27,7 @@ $$
 
 :::formule Échelle du pH
 $$
-pH = -\log\left[\,H^+\,\right]
+pH = -\log\left[\,H^+\,\right] \quad \text{(formule du lycée)}
 $$
 
 | $pH$ | $0\text{–}3$ | $3\text{–}6{,}5$ | $7$ | $7{,}5\text{–}10$ | $10\text{–}14$ |
@@ -59,7 +55,7 @@ $$
 | --- | --- | --- | --- |
 | $HCl$ | $NaOH$ | $NaCl$ (sel de table) | $H_2O$ |
 | $H_2SO_4$ | $NaOH$ | $Na_2SO_4$ | $2\,H_2O$ |
-| $HCl$ | $Ca(OH)_2$ | $CaCl_2$ | $2\,H_2O$ |
+| $2\,HCl$ | $Ca(OH)_2$ | $CaCl_2$ | $2\,H_2O$ |
 
 :::remarque Schéma général
 $$

@@ -58,7 +58,7 @@ $$
 | Intensité | $I = I_1 = I_2$ | $I = I_1 + I_2$ |
 | Tension | $U = U_1 + U_2$ | $U = U_1 = U_2$ |
 | Résistance équivalente | $R_{\text{éq}} = R_1 + R_2$ | $\dfrac{1}{R_{\text{éq}}} = \dfrac{1}{R_1} + \dfrac{1}{R_2}$ |
-| Règle applicable | règle des **mailles** | règle des **nœuds** |
+| Loi utile | additivité des **tensions** (mailles) | additivité des **intensités** (nœuds) |
 
 :::remarque Mailles et nœuds
 - **Règle des mailles** : dans une boucle fermée, la tension fournie par le générateur est partagée entre les composants en série : $U = U_1 + U_2$.

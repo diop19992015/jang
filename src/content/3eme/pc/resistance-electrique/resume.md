@@ -58,7 +58,8 @@ $$
 
 :::formule Règle des mailles et des nœuds
 - **Maille** (boucle) : $U = U_1 + U_2$ (les tensions utilisées équivalent à la tension fournie).
-- **Nœud** : $I = I_1 + I_2$ (ce qui arrive repart).
+- **Nœud** : $I = I_1 + I_2$ (la somme des intensités qui arrivent est égale à la somme de celles qui partent).
+- Une résistance placée en **série** **diminue** l'intensité du courant.
 :::
 
 ## Méthode express
@@ -82,12 +83,13 @@ $$
 
 - **Résistance $R$** : grandeur qui s'oppose au passage du courant, en ohms ($\Omega$).
 - **Loi d'Ohm** : relation $U = R \cdot I$ entre tension, résistance et intensité.
-- **Conducteur ohmique** : conducteur dont la tension est proportionnelle à l'intensité ($U = f(I)$ droite).
+- **Conducteur ohmique** : conducteur dont la tension est proportionnelle à l'intensité (caractéristique $U = f(I)$ : droite passant par l'origine) ; une lampe à filament n'en est pas un.
 - **Résistivité $\rho$** : propriété du matériau, en $\Omega \cdot \text{m}$.
 - **Résistance équivalente $R_{\text{éq}}$** : résistance unique égale à l'ensemble du montage.
 - **Série** : montage à un seul chemin pour le courant ($R_{\text{éq}} = R_1 + R_2$).
 - **Parallèle** : montage à plusieurs chemins ($1/R_{\text{éq}} = 1/R_1 + 1/R_2$).
 - **Maille** : boucle fermée d'un circuit (loi des tensions).
 - **Nœud** : point de branchement d'un circuit (loi des intensités).
+- **Ohmmètre** : appareil qui mesure la résistance d'un composant retiré du circuit.
 - **Ampèremètre** : appareil qui mesure l'intensité, monté en **série**.
 - **Voltmètre** : appareil qui mesure la tension, monté en **dérivation** (parallèle).

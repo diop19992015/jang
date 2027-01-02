@@ -4,7 +4,7 @@ difficulte: 3
 type: bfem
 indices:
   - Commence par identifier le mode d'électrisation (frottement, contact ou influence).
-  - Pour les calculs, écris la formule, remplace les valeurs avec leurs unités, puis donne le résultat unité.
+  - Pour les calculs, écris la formule, remplace les valeurs avec leurs unités, puis donne le résultat avec son unité.
   - Pense à convertir les minutes en secondes avant d'utiliser I = q/t.
 ---
 
@@ -18,7 +18,7 @@ Plus tard, elle réalise un circuit électrique constitué d'un générateur de 
 1. Identifier le mode d'électrisation utilisé pour électriser la balle de tennis et justifier la réponse. (1 pt)
 2. Expliquer pourquoi le pendule de liège est **repoussé** après le contact avec la balle de tennis. (1 pt)
 3. Citer un **conducteur** et un **isolant** parmi : le fil de cuivre du circuit, le plastique du support de lampe, l'eau du robinet, le verre. (1 pt)
-4. Donner le nombre de charges élémentaires $e$ et sa valeur en coulombs. (1 pt)
+4. Donner la valeur, en coulombs, de la charge élémentaire $e$ et préciser de quelle particule elle est la charge (en valeur absolue). (1 pt)
 
 **Partie B.** (4 points)
 5. Pendant un passage de courant de $t = 2\ \text{min}$, une charge de $q = 30\ \text{C}$ traverse la lampe. Calculer l'intensité du courant. (2 pts)
@@ -34,7 +34,7 @@ Plus tard, elle réalise un circuit électrique constitué d'un générateur de 
 
 La balle de tennis est **électrisée par frottement** : elle est frottée contre les cheveux, c'est-à-dire deux corps isolants. L'électrisation par contact nécessiterait le toucher d'un corps déjà électrisé, et l'électrisation par influence se fait **sans contact**.
 
-**2. Repulsion du pendule de liège.**
+**2. Répulsion du pendule de liège.**
 
 Au moment du contact, la balle de tennis a **transféré** une partie de ses charges au pendule de liège : les deux corps portent alors des charges de **même signe**. Or deux charges de même signe se **repoussent** : c'est pourquoi le pendule est repoussé. (S'il avait été chargé de signe opposé, il aurait été attiré.)
 

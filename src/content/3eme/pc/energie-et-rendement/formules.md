@@ -13,7 +13,7 @@ $$
 E_p = m \times g \times h
 $$
 
-$g = 10\ N/kg$, $h$ en $m$, $E_p$ en $J$.
+$m$ en $kg$, $g \approx 10\ N/kg$, $h$ en $m$, $E_p$ en $J$.
 :::
 
 :::formule Énergie mécanique
@@ -76,7 +76,7 @@ $$
 | Moteur (voiture) | chimique | mécanique | thermique, bruit |
 | Panneau solaire | lumineuse | électrique | thermique |
 | Radiateur | électrique | thermique | — (tout est « utile » ici) |
-| Chauffe-eau solaire | lumineuse/thermique | thermique | déperditions |
+| Chauffe-eau solaire | rayonnement solaire (lumineuse) | thermique | déperditions |
 
 ### Unités et conversions
 
@@ -97,8 +97,8 @@ $$
 | Moteur thermique | $20\ \%$ à $40\ \%$ | le reste chauffe |
 | Moteur électrique | $70\ \%$ à $90\ \%$ | bien meilleur qu’un moteur thermique |
 | Lampe à incandescence | $\approx 5\ \%$ | remplacée par les LED |
-| Lampe LED | $\approx 30\ \%$ à $50\ \%$ | basse consommation |
-| Panneau solaire | $\approx 10\ \%$ à $20\ \%$ | adapté au climat sénégalais |
+| Lampe LED | $\approx 30\ \%$ | basse consommation |
+| Panneau solaire | $\approx 15\ \%$ à $22\ \%$ | adapté au climat sénégalais |
 
 ## Conversions à connaître par cœur
 

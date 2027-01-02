@@ -10,7 +10,7 @@ indices:
 
 ## Énoncé
 
-**Sujet type BFEM — Physique, option Sciences, 3ème année**
+**Sujet type BFEM — Sciences physiques, 3ème**
 
 *Durée : 30 minutes — Barème sur 10 points*
 
@@ -49,7 +49,7 @@ Du moins dévié au plus dévié : **rouge, orange, jaune, vert, bleu, indigo, v
 
 **3. Le prisme sépare sans colorer (2 pts).**
 
-Le prisme ne crée aucune couleur : la lumière blanche contient déjà toutes les couleurs mélangées. Dans le verre, chaque couleur possède une **réfractivité** (une vitesse) différente, donc un angle de déviation différent : le prisme ne fait qu'utiliser cette différence pour **séparer** ce qui était mélangé. C'est la **dispersion** de la lumière blanche.
+Le prisme ne crée aucune couleur : la lumière blanche contient déjà toutes les couleurs mélangées. Dans le verre, chaque couleur se propage à une vitesse différente (l'indice de réfraction dépend de la couleur), donc est déviée d'un angle différent : le prisme ne fait qu'utiliser cette différence pour **séparer** ce qui était mélangé. C'est la **dispersion** de la lumière blanche.
 
 **4. Recomposition (1,5 pt).**
 

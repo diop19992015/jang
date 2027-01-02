@@ -178,3 +178,47 @@ On remplace un fil par un fil de même matériau et de même longueur, mais de s
 - [ ] Elle est multipliée par $4$.
 
 > $R = \rho \cdot \dfrac{L}{S}$ : la section est au dénominateur. Doubler $S$ divise $R$ par $2$ (un fil épais conduit mieux).
+
+## Question
+
+Dans un circuit en série comprenant une pile et une lampe, on ajoute une résistance. Que devient l'intensité du courant ?
+
+- [ ] Elle augmente.
+- [x] Elle diminue.
+- [ ] Elle ne change pas.
+- [ ] Elle devient nulle.
+
+> La résistance équivalente du circuit augmente : pour la même tension, l'intensité diminue ($I = U/R$). La lampe brille moins.
+
+## Question
+
+Comment mesure-t-on correctement la valeur d'une résistance avec un ohmmètre ?
+
+- [ ] En le branchant en série dans le circuit alimenté.
+- [ ] En le branchant en dérivation aux bornes du générateur.
+- [x] En le branchant aux bornes de la résistance retirée du circuit.
+- [ ] En le plaçant à côté de la résistance, sans la toucher.
+
+> L'ohmmètre fournit lui-même un petit courant : il se branche aux bornes du composant, hors de tout circuit alimenté.
+
+## Question
+
+Trois résistances identiques de $30\ \Omega$ sont montées en parallèle. Quelle est la résistance équivalente ?
+
+- [ ] $90\ \Omega$
+- [x] $10\ \Omega$
+- [ ] $30\ \Omega$
+- [ ] $3\ \Omega$
+
+> Pour $n$ résistances identiques en parallèle : $R_{\text{éq}} = R/n = 30/3 = 10\ \Omega$.
+
+## Question
+
+Pourquoi une lampe à filament n'est-elle pas un conducteur ohmique ?
+
+- [ ] Parce qu'elle ne laisse pas passer le courant.
+- [x] Parce que sa résistance augmente quand son filament chauffe.
+- [ ] Parce qu'elle produit de la lumière au lieu de la chaleur.
+- [ ] Parce qu'elle se branche toujours en parallèle.
+
+> La tension n'est pas proportionnelle à l'intensité : la caractéristique d'une lampe est une courbe, pas une droite, car la résistance du filament croît avec la température.

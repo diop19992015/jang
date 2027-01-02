@@ -178,3 +178,47 @@ Si la vitesse d'un objet double, que devient son énergie cinétique ?
 - [x] Elle est multipliée par $4$.
 
 > $E_c = \dfrac{1}{2} m v^2$ : la vitesse est au **carré**. Avec $2v$, on obtient $(2v)^2 = 4v^2$, donc $E_c$ est multipliée par $4$.
+
+## Question
+
+Une bille lâchée sans vitesse tombe sans frottement. Au moment où elle touche le sol, que vaut son énergie cinétique ?
+
+- [ ] $0$
+- [x] L'énergie potentielle qu'elle avait au départ
+- [ ] La moitié de son énergie potentielle de départ
+- [ ] Le double de son énergie potentielle de départ
+
+> Sans frottement, l'énergie mécanique se conserve : toute l'énergie potentielle $E_p = mgh$ du départ est devenue énergie cinétique au sol.
+
+## Question
+
+Quelle chaîne de transformation correspond à une centrale hydraulique (barrage) ?
+
+- [ ] Chimique → électrique
+- [x] Potentielle (eau en hauteur) → cinétique → électrique
+- [ ] Lumineuse → électrique
+- [ ] Électrique → potentielle
+
+> L'eau retenue en hauteur possède de l'énergie potentielle ; en tombant, elle prend de la vitesse (énergie cinétique) et fait tourner la turbine d'un alternateur qui produit de l'électricité.
+
+## Question
+
+Un ventilateur de $75\ W$ fonctionne $4\ h$. Quelle énergie consomme-t-il ?
+
+- [ ] $300\ J$
+- [x] $0{,}3\ kWh$
+- [ ] $3\ kWh$
+- [ ] $18{,}75\ kWh$
+
+> $W = P \times t = 0{,}075\ kW \times 4\ h = 0{,}3\ kWh$ (soit $1{,}08 \times 10^6\ J$).
+
+## Question
+
+Un moteur électrique a un rendement de $80\ \%$ et reçoit $2\,000\ J$. Quelle énergie utile fournit-il ?
+
+- [ ] $2\,500\ J$
+- [ ] $400\ J$
+- [x] $1\,600\ J$
+- [ ] $80\ J$
+
+> $E_{\text{utile}} = \eta \times E_{\text{fournie}} = 0{,}8 \times 2\,000 = 1\,600\ J$ ; les $400\ J$ restants sont des pertes.

@@ -11,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Document 1.** Dans une ferme près de Thiès, un agriculteur prépare une solution d'engrais à partir de produits issus des phosphates de Taiba. Il pèse $12$ g d'engrais et le dissout dans de l'eau pour obtenir $2$ L de solution.
+**Document 1.** Dans une ferme près de Thiès, un agriculteur prépare une solution d'engrais à partir de produits issus des phosphates de Taiba. Il pèse $12$ g d'un engrais soluble et le dissout dans de l'eau pour obtenir $2$ L de solution.
 
 **Document 2.** Pour contrôler la qualité de l'eau qu'il utilise, il mesure la concentration massique de sel dans deux échantillons :
 
@@ -54,7 +54,7 @@ $$
 C_{m,B} = \frac{0{,}5}{0{,}5} = 1\ \text{g/L}
 $$
 
-**L'échantillon A est le plus concentré** ($4$ g/L > $1$ g/L). *(0,5 pt par conversion, 0,5 pt par valeur, 0,5 pt pour la comparaison)*
+**L'échantillon A est le plus concentré** ($4$ g/L > $1$ g/L). *(0,5 pt pour la conversion — 0,5 pt par valeur — 0,5 pt pour la comparaison)*
 
 **3. Quantité de matière et concentration molaire de l'échantillon B.**
 
@@ -80,7 +80,7 @@ Il faut prélever **$80$ mL** de solution mère, puis compléter au trait de jau
 
 **5. Règles de conduite.**
 
-- Peser exactement la masse de soluté avec une balance et une tare.
+- Peser exactement la masse de soluté avec une balance, après avoir taré le récipient.
 - Dissoudre le soluté dans une partie du solvant, puis compléter **au trait de jauge** avec le solvant et homogénéiser.
 - Ne jamais ajouter le soluté « à vue » : c'est le seul moyen d'obtenir une concentration exacte. *(1 pt pour deux règles justes)*
 

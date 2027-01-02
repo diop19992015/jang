@@ -38,7 +38,7 @@ Lors d'un dosage, la solution contient du BBT vert. Que peut-on en conclure ?
 
 ## Question
 
-On dosage $20$ mL d'une solution de soude à $0{,}5$ mol/L avec une solution d'acide de concentration inconnue. Quelle est la quantité de matière de soude utilisée ?
+On dose $20$ mL d'une solution de soude à $0{,}5$ mol/L avec une solution d'acide de concentration inconnue. Quelle est la quantité de matière de soude utilisée ?
 
 - [x] $0{,}01$ mol
 - [ ] $0{,}02$ mol
@@ -178,3 +178,47 @@ Pour diluer un acide concentré en toute sécurité, que faut-il faire ?
 - [ ] Goûter la solution pour vérifier.
 
 > On verse toujours **l'acide dans l'eau**, jamais l'inverse : la réaction dégage de la chaleur et peut provoquer des projections.
+
+## Question
+
+Quel instrument permet de verser la soude goutte à goutte en mesurant précisément le volume versé pendant un dosage ?
+
+- [ ] Une éprouvette graduée
+- [x] Une burette graduée
+- [ ] Un bécher
+- [ ] Un entonnoir
+
+> La **burette** graduée, munie d'un robinet, permet de verser goutte à goutte et de lire le volume versé à l'équivalence.
+
+## Question
+
+Quelle est la masse de $0{,}05$ mol de soude ($M_{NaOH} = 40$ g/mol) ?
+
+- [ ] $0{,}8$ g
+- [x] $2$ g
+- [ ] $20$ g
+- [ ] $0{,}2$ g
+
+> $m = n \times M = 0{,}05 \times 40 = 2$ g.
+
+## Question
+
+Au cours d'un dosage, on continue à verser de la soude après le virage au vert. Quelle couleur prend le BBT ?
+
+- [ ] Il reste vert.
+- [ ] Il devient jaune.
+- [x] Il devient bleu.
+- [ ] Il devient incolore.
+
+> Au-delà de l'équivalence, la soude est en **excès** : le milieu devient basique et le BBT vire au **bleu**.
+
+## Question
+
+Quelle équation résume ce qui se passe entre les ions lors d'une neutralisation ?
+
+- [x] $H^+ + OH^- \longrightarrow H_2O$
+- [ ] $Na^+ + Cl^- \longrightarrow NaCl_2$
+- [ ] $H_2O \longrightarrow H_2 + O$
+- [ ] $H^+ + Cl^- \longrightarrow HCl_2$
+
+> Les ions $H^+$ de l'acide et $OH^-$ de la base s'unissent pour former de l'eau ; les autres ions ($Na^+$, $Cl^-$) restent en solution et forment le sel.

@@ -38,7 +38,7 @@ Pourquoi l’aluminium, qui réagit avec le dioxygène, ne se détruit-il pas da
 
 ## Question
 
-Pourquoi les pylônes et les rails de la ligne Dakar-Saint-Louis sont-ils peints ou graissés ?
+Pourquoi les pylônes et les grilles métalliques de la corniche de Dakar sont-ils régulièrement peints ?
 
 - [x] Pour isoler le fer de l’eau et du dioxygène de l’air et empêcher la rouille
 - [ ] Pour les rendre plus conducteurs d’électricité
@@ -67,7 +67,7 @@ Quels métaux réagissent avec l'acide chlorhydrique dilué à froid ?
 - [ ] Tous les métaux.
 - [ ] Aucun métal.
 
-> Seuls les métaux placés **avant** l'hydrogène réagissent : $Al$, $Zn$ et $Fe$. Le plomb réagit très peu et le cuivre pas du tout.
+> $Al$, $Zn$ et $Fe$, placés avant l'hydrogène, dégagent du dihydrogène. Le plomb, juste avant l'hydrogène, ne donne pratiquement rien à froid ; le cuivre, après l'hydrogène, ne réagit pas.
 
 ## Question
 
@@ -98,9 +98,9 @@ On plonge un clou de fer dans une solution bleue de sulfate de cuivre. Qu'observ
 - [ ] Rien ne se passe.
 - [ ] La solution devient plus bleue.
 - [ ] Un dégagement de dioxygène.
-- [x] Un dépôt rouge de cuivre sur le clou et la solution qui se décolore.
+- [x] Un dépôt rouge de cuivre sur le clou et la solution qui perd sa couleur bleue.
 
-> Le fer, plus réactif, déplace le cuivre : $Fe + CuSO_4 \longrightarrow FeSO_4 + Cu$.
+> Le fer, plus réactif, déplace le cuivre : $Fe + CuSO_4 \longrightarrow FeSO_4 + Cu$. La solution pâlit et devient vert pâle (ions $Fe^{2+}$).
 
 ## Question
 
@@ -178,3 +178,47 @@ De quoi est fait l'acier inoxydable ?
 - [ ] D'aluminium et de plomb.
 
 > L'ajout de chrome et de nickel au fer donne un alliage qui ne rouille pas : l'acier inoxydable (couverts, éviers).
+
+## Question
+
+On chauffe fortement une lame de cuivre à l'air. De quelle couleur devient sa surface ?
+
+- [ ] Verte
+- [x] Noire
+- [ ] Blanche
+- [ ] Elle reste rouge-orangé.
+
+> Le cuivre chauffé s'oxyde : $2\,Cu + O_2 \longrightarrow 2\,CuO$. L'oxyde de cuivre $CuO$ est noir.
+
+## Question
+
+Quelle est l'équation de la combustion de la paille de fer dans le dioxygène ?
+
+- [ ] $Fe + O_2 \longrightarrow FeO_2$
+- [x] $3\,Fe + 2\,O_2 \longrightarrow Fe_3O_4$
+- [ ] $2\,Fe + O_2 \longrightarrow Fe_2O$
+- [ ] $3\,Fe + 4\,O_2 \longrightarrow Fe_3O_4$
+
+> La paille de fer brûle en étincelles et donne l'oxyde magnétique $Fe_3O_4$. Vérification : $3$ Fe et $4$ O de chaque côté.
+
+## Question
+
+Le plomb est placé juste avant l'hydrogène dans la série. Pourquoi n'observe-t-on pratiquement rien avec l'acide chlorhydrique dilué à froid ?
+
+- [ ] Parce que le plomb est plus réactif que le zinc.
+- [ ] Parce que l'acide chlorhydrique ne contient pas d'hydrogène.
+- [x] Parce que le chlorure de plomb formé, peu soluble, recouvre le métal et bloque l'attaque.
+- [ ] Parce que le plomb est un isolant.
+
+> L'attaque commence, mais le chlorure de plomb peu soluble forme une couche sur le métal : la réaction s'arrête presque aussitôt.
+
+## Question
+
+Lequel de ces métaux est attaqué par une solution concentrée de soude ?
+
+- [ ] Le cuivre
+- [ ] Le fer
+- [x] L'aluminium
+- [ ] Le plomb
+
+> L'aluminium (et le zinc) réagissent avec la soude concentrée en dégageant du dihydrogène. Le fer, le plomb et le cuivre ne réagissent pas avec la soude à froid.

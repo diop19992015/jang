@@ -3,7 +3,7 @@ titre: Série de réactivité et action des acides
 difficulte: 1
 type: entrainement
 indices:
-  - Situe chaque métal dans la série d’Arrhenius avant de répondre.
+  - Situe chaque métal dans la série de réactivité avant de répondre.
   - Un métal avant (H) dégage H₂ avec HCl dilué à froid ; un métal après (H) ne réagit pas.
   - Pour un déplacement, vérifie que le métal déplaçant est placé à GAUCHE du métal déplacé.
   - Équilibre toujours les équations en vérifiant chaque élément.
@@ -27,7 +27,7 @@ Série de réactivité donnée : $K \quad Ca \quad Na \quad Mg \quad Al \quad Zn
 
 **1. Classement des cinq métaux.**
 
-D’après la série d’Arrhenius, on lit de gauche à droite : **$Al$ > $Zn$ > $Fe$ > $Pb$ > $Cu$**. L’aluminium est le plus réactif des cinq, le cuivre le moins réactif. Le plomb étant placé juste avant $(H)$, il réagit très lentement avec les acides : sa couche de produit protège en partie le métal.
+D’après la série de réactivité, on lit de gauche à droite : **$Al$ > $Zn$ > $Fe$ > $Pb$ > $Cu$**. L’aluminium est le plus réactif des cinq, le cuivre le moins réactif. Le plomb étant placé juste avant $(H)$, il réagit très lentement avec les acides : sa couche de produit protège en partie le métal.
 
 **2. Action de HCl dilué à froid.**
 
@@ -40,9 +40,9 @@ D’après la série d’Arrhenius, on lit de gauche à droite : **$Al$ > $Zn$ >
   Fe + 2\,HCl \longrightarrow FeCl_2 + H_2 \uparrow
   $$
 - **Cuivre** : **aucune réaction**, il est après $(H)$ : il ne peut pas déplacer l’hydrogène de l’acide.
-- **Plomb** : quasi aucune réaction observable à froid : il est après $(H)$ et forme une couche protectrice qui freine l’attaque.
+- **Plomb** : pratiquement aucune réaction observable à froid. Il est pourtant placé juste avant $(H)$, mais le chlorure de plomb formé, peu soluble, recouvre le métal et bloque l’attaque.
 
-Dans les deux cas de réaction, on observe des **bulles** de dioxygène $H_2$ et la tige de métal se dissout.
+Dans les deux cas de réaction (zinc et fer), on observe des **bulles** de dihydrogène $H_2$ et la tige de métal se dissout peu à peu.
 
 **3. Fer et sulfate de cuivre.**
 
@@ -50,7 +50,7 @@ $$
 Fe + CuSO_4 \longrightarrow FeSO_4 + Cu
 $$
 
-Le fer est placé **avant** le cuivre dans la série : il déplace le cuivre de sa solution. Observations : la solution **bleue** de sulfate de cuivre se **décolore** (elle devient incolore à cause du sulfate de fer $FeSO_4$) et un dépôt **rouge** de cuivre se forme sur la tige de fer. L’équation est équilibrée : 1 Fe, 1 Cu, 1 S, 4 O de chaque côté.
+Le fer est placé **avant** le cuivre dans la série : il déplace le cuivre de sa solution. Observations : la solution **bleue** de sulfate de cuivre **pâlit** et devient vert pâle (couleur des ions $Fe^{2+}$ du sulfate de fer $FeSO_4$) et un dépôt **rouge** de cuivre se forme sur la tige de fer. L’équation est équilibrée : 1 Fe, 1 Cu, 1 S, 4 O de chaque côté.
 
 **4. Pourquoi $Cu + ZnSO_4$ ne réagit pas.**
 
@@ -64,7 +64,7 @@ $$
 Al + 3\,AgNO_3 \longrightarrow Al(NO_3)_3 + 3\,Ag
 $$
 
-Vérification : $1$ Al, $3$ Ag, $3$ N, $9$ O de chaque côté. On observe un dépôt d’argent métallique sur la tige d’aluminium et la solution se décolore.
+Vérification : $1$ Al, $3$ Ag, $3$ N, $9$ O de chaque côté. On observe un dépôt d’argent métallique (gris) sur la tige d’aluminium ; la solution, incolore au départ, reste incolore.
 
 :::remarque À retenir
 Le mot-clé du déplacement métallique est « **plus réactif** » : toujours comparer les deux positions dans la série avant d’écrire l’équation, puis équilibrer en ajustant les **coefficients** (jamais les indices).

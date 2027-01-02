@@ -12,7 +12,7 @@ objectifs:
 
 ## L’essentiel du chapitre
 
-:::formule Série de réactivité (série d’Arrhenius)
+:::formule Série de réactivité des métaux
 $$
 K \quad Ca \quad Na \quad Mg \quad Al \quad Zn \quad Fe \quad Pb \quad (H) \quad Cu \quad Hg \quad Ag \quad Au
 $$
@@ -21,8 +21,9 @@ Plus un métal est **à gauche**, plus il est **réactif** : il s’oxyde facile
 :::
 
 :::formule Action des acides à froid (HCl dilué)
-- Métal **avant** $(H)$ : $Al$, $Zn$, $Fe$ → dégagement de dihydrogène $H_2$ (bulles).
-- Métal **après** $(H)$ : $Pb$, $Cu$ → **aucune réaction**.
+- $Al$, $Zn$, $Fe$ (avant $(H)$) → dégagement de dihydrogène $H_2$ (bulles, détonation à la flamme).
+- $Pb$ (juste avant $(H)$) → pratiquement rien à froid : une couche de chlorure de plomb bloque l’attaque.
+- $Cu$ (après $(H)$) → **aucune réaction**.
 
 $$
 Zn + 2\,HCl \longrightarrow ZnCl_2 + H_2 \uparrow
@@ -34,7 +35,14 @@ $$
 Fe + CuSO_4 \longrightarrow FeSO_4 + Cu
 $$
 
-Le métal le plus réactif **déplace** le moins réactif de sa solution : la solution bleue de sulfate de cuivre se décolore et du cuivre rouge se dépose sur la tige de fer.
+Le métal le plus réactif **déplace** le moins réactif de sa solution : la solution bleue de sulfate de cuivre pâlit (elle devient vert pâle) et du cuivre rouge se dépose sur la tige de fer.
+
+:::
+
+:::formule Action du dioxygène à chaud
+$$
+3\,Fe + 2\,O_2 \longrightarrow Fe_3O_4 \qquad 2\,Cu + O_2 \longrightarrow 2\,CuO \ (\text{noir}) \qquad 4\,Al + 3\,O_2 \longrightarrow 2\,Al_2O_3
+$$
 :::
 
 :::formule Oxydation-réduction
@@ -76,7 +84,7 @@ La rouille ($Fe_2O_3 \cdot 3\,H_2O$) est **poreuse** : elle laisse passer l’ai
 
 :::erreur Les erreurs qui coûtent des points
 1. Dire que l’aluminium se corrode « facilement » : il forme une couche d’oxyde $Al_2O_3$ **protectrice**, il ne se détruit pas.
-2. Affirmer que le cuivre ou le plomb réagissent avec HCl dilué à froid : ils sont **après** $(H)$, il n’y a aucune réaction.
+2. Affirmer que le cuivre réagit avec HCl dilué à froid : il est **après** $(H)$, il n’y a aucune réaction (et le plomb ne donne pratiquement rien à froid).
 3. Oublier l’eau dans l’explication de la rouille : $O_2$ seul ne suffit pas.
 4. Confondre **oxydation** (perte d’électrons) et **réduction** (gain d’électrons).
 5. Oublier d’équilibrer les équations de déplacement métallique.
@@ -92,4 +100,4 @@ La rouille ($Fe_2O_3 \cdot 3\,H_2O$) est **poreuse** : elle laisse passer l’ai
 - **Corrosion** : altération d’un métal sous l’action de l’eau et du dioxygène de l’air.
 - **Rouille** : hydrate d’oxyde de fer $Fe_2O_3 \cdot 3\,H_2O$, rouge, poreuse et destructrice.
 - **Galvanisation** : dépôt d’une couche de zinc sur le fer pour le protéger.
-- **Alliage** : mélange de métaux, plus résistant que chacun de ses constituants.
+- **Alliage** : mélange d’un métal avec d’autres éléments, qui lui donne de meilleures propriétés (acier inoxydable, laiton).

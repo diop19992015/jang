@@ -178,3 +178,47 @@ Quel hydrocarbure trouve-t-on dans les bouteilles de gaz de cuisine ?
 - [ ] L'éthylène
 
 > Les bouteilles de gaz domestique contiennent surtout du butane, liquéfié sous pression.
+
+## Question
+
+Quel est le nom systématique de l'acétylène $C_2H_2$ ?
+
+- [ ] Éthane
+- [ ] Éthène
+- [x] Éthyne
+- [ ] Méthyne
+
+> $2$ carbones → « éth- » ; triple liaison (alcyne) → terminaison « -yne » : éthyne. L'éthène est le nom systématique de l'éthylène $C_2H_4$.
+
+## Question
+
+On recueille les gaz produits par la combustion complète du butane et on les fait barboter dans de l'eau de chaux. Qu'observe-t-on ?
+
+- [ ] L'eau de chaux devient bleue.
+- [x] L'eau de chaux se trouble.
+- [ ] L'eau de chaux reste limpide.
+- [ ] L'eau de chaux prend feu.
+
+> Le dioxyde de carbone $CO_2$ formé trouble l'eau de chaux : c'est le test d'identification du $CO_2$.
+
+## Question
+
+Au-dessus d'un réchaud à gaz, la flamme est jaune et les marmites noircissent. Que signifient ces signes ?
+
+- [ ] La combustion est complète.
+- [x] La combustion est incomplète : elle manque de dioxygène.
+- [ ] Le gaz contient trop de dioxygène.
+- [ ] La bouteille est presque vide, sans autre conséquence.
+
+> Une flamme jaune et de la suie signalent une combustion incomplète, qui produit aussi du monoxyde de carbone toxique. Il faut régler l'arrivée d'air et aérer.
+
+## Question
+
+Comment sépare-t-on le pétrole brut en essence, gazole, fioul… dans une raffinerie ?
+
+- [ ] Par filtration
+- [ ] Par décantation
+- [x] Par distillation
+- [ ] Par combustion
+
+> La distillation sépare les hydrocarbures selon leur température d'ébullition : les fractions légères (gaz, essence) sortent en haut de la colonne, les lourdes (fioul, bitume) en bas.

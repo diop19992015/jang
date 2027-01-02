@@ -54,7 +54,7 @@ Pour le butane : $n = 4$, donc $H = 2 \times 4 + 2 = 10$ → $C_4H_{10}$ ✓.
 :::
 
 :::remarque Des gaz, des liquides, des solides
-Plus $n$ est grand, plus la molécule est lourde et le corps moins volatil : les alcanes légers ($n$ de 1 à 4) sont des **gaz** ($CH_4$, $C_4H_{10}$), ceux de $n = 5$ à $n = 11$ environ sont des **liquides** (c’est **l’essence** des véhicules), et les alcanes lourds ($n > 15$) sont des **solides** (paraffines).
+Plus $n$ est grand, plus la molécule est lourde et le corps moins volatil : à la température ordinaire, les alcanes légers ($n$ de 1 à 4) sont des **gaz** ($CH_4$, $C_4H_{10}$) ; de $n = 5$ à $n = 16$ environ, ce sont des **liquides** (l’**essence** contient surtout les plus légers, de $C_5$ à $C_{11}$ environ ; le pétrole lampant et le gazole, des molécules plus lourdes) ; à partir de $n \approx 17$, ce sont des **solides** (paraffines des bougies).
 :::
 
 ## Les alcènes et les alcynes
@@ -71,8 +71,8 @@ Les **alcynes** sont des hydrocarbures **insaturés** contenant une **triple lia
 | Série | $n$ | Nom | Formule | Utilisation |
 | --- | --- | --- | --- | --- |
 | Alcène | 2 | **éthylène** (éthène) | $C_2H_4$ | fabrication des plastiques |
-| Alcène | 3 | propène | $C_3H_6$ | propanol, plastiques |
-| Alcyne | 2 | **acétylène** (éthène) | $C_2H_2$ | soudage, découpage du métal |
+| Alcène | 3 | propène | $C_3H_6$ | polypropylène (plastiques) |
+| Alcyne | 2 | **acétylène** (éthyne) | $C_2H_2$ | soudage, découpage du métal |
 :::
 
 :::piege Comment distinguer les séries
@@ -88,7 +88,7 @@ Exemple : $C_4H_8$ → $8 = 2 \times 4$ → alcène. On ne se fie **jamais** au 
 :::methode Les trois étapes du nommage
 1. **Préfixe** indiquant le nombre d’atomes de carbone : méth- (1), éth- (2), prop- (3), but- (4), pent- (5), hex- (6), hept- (7), oct- (8), non- (9), déc- (10).
 2. **Terminaison** indiquant la série : **-ane** (alcane), **-ène** (alcène), **-yne** (alcyne).
-3. **Numéro d’appellation** devant la chaîne quand il faut préciser la position d’une double liaison ou d’une ramification (ex. : $but-2-ène$).
+3. **Indice de position** quand il faut préciser la place d’une double liaison ou d’une ramification (ex. : but-2-ène, 2-méthylpropane).
 :::
 
 :::exemple Appliquer la nomenclature
@@ -106,7 +106,7 @@ Exemple : $C_4H_8$ → $8 = 2 \times 4$ → alcène. On ne se fie **jamais** au 
 ## L’isomérie
 
 :::definition Isomères
-Deux corps sont **isomères** : ils ont la **même formule brute** mais des **formules semi-développées différentes**, donc des propriétés différentes.
+Deux corps sont **isomères** lorsqu’ils ont la **même formule brute** mais des **formules semi-développées différentes** : ce sont des corps différents, aux propriétés différentes.
 :::
 
 Le cas classique du programme est le butane ($C_4H_{10}$) :
@@ -137,7 +137,7 @@ Tous les hydrocarbures brûlent dans le dioxygène : c’est leur réaction la p
 
 ### Combustion complète
 
-En présence de $O_2$ en quantité suffisante, l’hydrocarbure forme du **dioxyde de carbone** et de l’**eau**.
+En présence de $O_2$ en quantité suffisante, l’hydrocarbure forme du **dioxyde de carbone** et de l’**eau**. La flamme est bleue. On identifie le $CO_2$ formé grâce à l’**eau de chaux**, qui se trouble, et l’eau grâce à la buée qui se dépose sur une paroi froide (elle bleuit le sulfate de cuivre anhydre).
 
 :::formule Combustion complète du méthane
 $$
@@ -184,7 +184,7 @@ $$
 
 ### Combustion incomplète
 
-Si le dioxygène est **insuffisant**, la combustion est incomplète : il se forme du **monoxyde de carbone** $CO$ (toxique) et parfois de la suie ($C$).
+Si le dioxygène est **insuffisant**, la combustion est incomplète : il se forme du **monoxyde de carbone** $CO$ (toxique) et souvent de la suie ($C$). La flamme devient **jaune** et éclairante, et noircit le fond des marmites.
 
 :::formule Combustion incomplète du méthane
 $$
@@ -219,7 +219,7 @@ Beaucoup de molécules d’éthylène s’assemblent pour donner le **polyéthyl
 :::
 
 :::remarque Le lien avec la vie quotidienne
-Les matières plastiques (sacs, jouets, bouteilles, tuyaux) sont obtenues à partir de l’éthylène du pétrole. C’est l’exemple type de la transformation d’un hydrocarbure en matière utile : sans réaction d’addition, pas de plastique.
+De nombreuses matières plastiques (sacs, bidons, jouets, tuyaux) sont fabriquées à partir de l’éthylène ou du propène tirés du pétrole. C’est l’exemple type de la transformation d’un hydrocarbure en matière utile : sans réaction d’addition, pas de plastique.
 :::
 
 ## Utilisation des hydrocarbures
@@ -227,14 +227,14 @@ Les matières plastiques (sacs, jouets, bouteilles, tuyaux) sont obtenues à par
 :::formule Les hydrocarbures au Sénégal
 | Hydrocarbure | Formule | Utilisation |
 | --- | --- | --- |
-| Méthane | $CH_4$ | gaz naturel, cuisson |
+| Méthane | $CH_4$ | gaz naturel (production d’électricité), biogaz |
 | Butane / propane | $C_4H_{10}$ / $C_3H_8$ | **GPL** des bouteilles de cuisine |
 | Essence | mélange d’alcanes $C_5$ à $C_{11}$ | carburant des véhicules |
 | Éthylène | $C_2H_4$ | fabrication des **plastiques** |
 | Acétylène | $C_2H_2$ | soudage et découpage du métal |
 :::
 
-La **raffinerie de Dakar** sépare le pétrole en fractions : gaz (cuisson), essence (transport), fioul (centrales), paraffines et plastiques. Chaque fraction est un mélange d’hydrocarbures de même nature mais de masses molaires différentes.
+Dans une raffinerie, comme celle de la SAR à Mbao près de Dakar, le pétrole brut est séparé par **distillation** en fractions : gaz (GPL de cuisine), essence (transport), pétrole lampant et kérosène, gazole, fioul (centrales électriques), bitume (routes). Chaque fraction est un mélange d’hydrocarbures de tailles voisines, qui bouillent dans le même intervalle de température.
 
 ## Dangers domestiques et pollution
 
@@ -270,4 +270,4 @@ Le butane et le méthane sont **incolores et inodores** : on leur ajoute un prod
 - Isomères : même formule brute, formule semi-développée différente (n-butane / isobutane).
 - Combustion complète → $CO_2 + H_2O$ ; incomplète → $CO$ et suies, avec des équations équilibrées.
 - Les alcènes réagissent par **addition** (hydrogénation, polymérisation → plastiques).
-- Dangers : $CO$ asphyxiant, explosion du gaz, pollution de l’air et plastiques ; protections : aérer, éviter les brûlages, réduire le plastique.
+- Dangers : $CO$ très toxique, explosion du gaz, pollution de l’air et plastiques ; protections : aérer, éviter les brûlages, réduire le plastique.

@@ -16,11 +16,11 @@ Une lentille convergente a une distance focale $f = 15\ \mathrm{cm}$.
 2. Un objet est placé à $OA = 60\ \mathrm{cm}$ de la lentille.
    - Calculer la distance $OA'$ de l'image à la lentille.
    - Préciser la nature (réelle ou virtuelle) et le sens (droite ou renversée) de l'image.
-   - Calculer le grossissement et conclure sur la taille de l'image.
+   - Calculer le grandissement et conclure sur la taille de l'image.
 3. L'objet est maintenant placé à $OA = 10\ \mathrm{cm}$ de la lentille.
    - Calculer $OA'$.
    - Préciser la nature, la direction et la taille de l'image.
-4. Dire ce que devient l'objet s'il est placé exactement en $F$.
+4. Dire ce que devient l'image si l'objet est placé exactement en $F$.
 
 ## Solution
 
@@ -47,9 +47,9 @@ OA' = \frac{1}{5} = 0{,}20\ \mathrm{m} = 20\ \mathrm{cm}
 $$
 
 - $OA' > 0$ → l'image est **réelle**, donc **renversée** ; elle se forme à $20\ \mathrm{cm}$ derrière la lentille.
-- Grossissement : $g = \dfrac{|OA'|}{OA} = \dfrac{20}{60} = \dfrac{1}{3} < 1$ → l'image est **réduite** (trois fois plus petite que l'objet).
+- Grandissement : $g = \dfrac{|OA'|}{OA} = \dfrac{20}{60} = \dfrac{1}{3} < 1$ → l'image est **réduite** (trois fois plus petite que l'objet).
 
-Vérification : l'objet est au-delà de $2F$ (car $2F = 30\ \mathrm{cm}$ et $OA = 60\ \mathrm{cm}$), ce qui correspond bien, d'après le tableau, à une image réelle, renversée et réduite entre $F$ et $O$.
+Vérification : l'objet est au-delà de $2F$ (car $2F = 30\ \mathrm{cm}$ et $OA = 60\ \mathrm{cm}$), ce qui correspond bien, d'après le tableau, à une image réelle, renversée et réduite, située entre $F'$ et $2F'$ ($15\ \mathrm{cm} < 20\ \mathrm{cm} < 30\ \mathrm{cm}$).
 
 **3. Objet à 10 cm.**
 
@@ -65,7 +65,7 @@ $$
 
 - $OA' < 0$ → l'image est **virtuelle** et se trouve du côté de l'objet, à $30\ \mathrm{cm}$ devant la lentille.
 - Une image virtuelle est toujours **droite**.
-- Grossissement : $g = \dfrac{30}{10} = 3 > 1$ → l'image est **agrandie** : c'est le principe de la **loupe** (objet entre $O$ et $F$).
+- Grandissement : $g = \dfrac{30}{10} = 3 > 1$ → l'image est **agrandie** : c'est le principe de la **loupe** (objet entre $O$ et $F$).
 
 **4. Objet en F.**
 

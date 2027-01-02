@@ -19,20 +19,20 @@ Les séries de réactivité, la rouille du fer et la protection des métaux sont
 Les cinq métaux étudiés en 3ème sont : **aluminium (Al)**, **zinc (Zn)**, **fer (Fe)**, **plomb (Pb)** et **cuivre (Cu)**.
 
 - Ils conduisent l'électricité et la chaleur ;
-- Ils sont ductiles (filables) et malleables ;
-- Ils ont une couleur métallique (sauf le cuivre, rouge) ;
-- Dans les réactions, ils **cédaient des électrons** : ce sont des **réducteurs**.
+- Ils sont ductiles (on peut les étirer en fils) et malléables (on peut les réduire en feuilles) ;
+- Ils ont un éclat métallique gris (le cuivre est rouge-orangé) ;
+- Dans les réactions, ils **cèdent des électrons** : ce sont des **réducteurs**.
 
 :::definition Oxydation-réduction
-Une réaction d'**oxydation-réduction** est une réaction dans laquelle un corps **céde des électrons** (s'oxyde, c'est un réducteur) et un autre corps **se les approprie** (se réduit, c'est un oxydant).
+Une réaction d'**oxydation-réduction** est une réaction dans laquelle un corps **cède des électrons** (il s'oxyde : c'est le réducteur) et un autre corps **les capte** (il se réduit : c'est l'oxydant).
 :::
 
-:::formule Ce qu'il faut retenir sur le couple
+:::formule Un métal qui s'oxyde
 $$
-\text{réducteur} \xrightarrow{\ \text{cède des électrons}\ } \text{ox réduit} + n\,e^-
+Fe \longrightarrow Fe^{2+} + 2\,e^-
 $$
 
-Un métal qui se corrode s'oxyde : il perd des électrons.
+L'atome de métal perd des électrons et devient un ion positif. Un métal qui se corrode s'oxyde : il perd des électrons.
 :::
 
 ## L'action des acides à froid
@@ -54,7 +54,8 @@ $$
 :::
 
 - Le **zinc**, le **fer** et l'**aluminium** dégagent du **dihydrogène $H_2$** : ils sont placés **avant** l'hydrogène dans la série.
-- Le **cuivre** et le **plomb** ne réagissent **pas** avec HCl à froid : ils sont placés **après** l'hydrogène (le plomb forme une couche protectrice qui arrête la réaction).
+- Le **cuivre** ne réagit **pas** avec HCl à froid : il est placé **après** l'hydrogène.
+- Le **plomb** est placé juste **avant** l'hydrogène, mais à froid on n'observe pratiquement rien : le chlorure de plomb formé, peu soluble, recouvre le métal et arrête l'attaque.
 
 :::methode Prédire l'action d'un acide
 1. Repérer la position du métal dans la série de réactivité.
@@ -64,12 +65,12 @@ $$
 :::
 
 :::erreur Attention
-Un métal placé après l'hydrogène (Cu, Pb, Ag, Au) **ne déplace jamais** l'hydrogène d'un acide : dire « le cuivre réagit avec HCl » coûte la question. C'est pour cela que les ustensiles en cuivre résistent à l'acide, mais que le zinc des chaudrons finit par disparaître.
+Un métal placé après l'hydrogène (Cu, Hg, Ag, Au) **ne libère jamais de dihydrogène** avec un acide dilué : dire « le cuivre réagit avec HCl dilué » coûte la question. Le dihydrogène se reconnaît à la petite détonation qu'il produit à l'approche d'une flamme.
 :::
 
 ## La série de réactivité des métaux
 
-:::formule Série d'Arrhenius (à connaître)
+:::formule Série de réactivité (à connaître)
 $$
 K \quad Ca \quad Na \quad Mg \quad Al \quad Zn \quad Fe \quad Pb \quad (H) \quad Cu \quad Hg \quad Ag \quad Au
 $$
@@ -86,39 +87,47 @@ $$
 Cu + 2\,AgNO_3 \longrightarrow Cu(NO_3)_2 + 2\,Ag
 $$
 
-Le fer, plus réactif que le cuivre, **déplace** le cuivre de sa solution : la solution bleue de sulfate de cuivre se décolore et du cuivre rouge se dépose sur la tige de fer.
+Le fer, plus réactif que le cuivre, **déplace** le cuivre de sa solution : la solution bleue de sulfate de cuivre pâlit et devient vert pâle (couleur des ions $Fe^{2+}$), et du cuivre rouge se dépose sur la tige de fer.
 :::
 
 :::exemple Interpréter une réaction
-- $Zn + CuSO_4 \to ZnSO_4 + Cu$ : le zinc déplace le cuivre (Zn avant Cu).
+- $Zn + CuSO_4 \to ZnSO_4 + Cu$ : le zinc déplace le cuivre (Zn avant Cu) ; la solution bleue devient incolore.
 - $Cu + ZnSO_4 \to$ **pas de réaction** : le cuivre est après le zinc, il ne peut pas le déplacer.
 - $Al + 3\,AgNO_3 \to Al(NO_3)_3 + 3\,Ag$ : l'aluminium déplace l'argent (Al bien avant Ag).
 :::
 
 ## L'action du dioxygène de l'air
 
-Exposés à l'air, tous les métaux réagissent avec le dioxygène, mais à des rythmes très différents.
+La plupart des métaux réagissent avec le dioxygène, mais à des rythmes très différents : lentement à froid, beaucoup plus vite à chaud.
 
-:::formule Oxydation par l'air
+:::formule À chaud : combustions et oxydations
 $$
-4\,Al + 3\,O_2 \longrightarrow 2\,Al_2O_3
-$$
-
-$$
-2\,Cu + O_2 \longrightarrow 2\,CuO
+4\,Al + 3\,O_2 \longrightarrow 2\,Al_2O_3 \quad \text{(la poudre d'aluminium brûle avec une flamme éblouissante)}
 $$
 
 $$
-4\,Fe + 3\,O_2 \longrightarrow 2\,Fe_2O_3
+3\,Fe + 2\,O_2 \longrightarrow Fe_3O_4 \quad \text{(la paille de fer brûle en étincelles : oxyde magnétique)}
 $$
+
+$$
+2\,Zn + O_2 \longrightarrow 2\,ZnO \quad \text{(oxyde de zinc blanc, jaune à chaud)}
+$$
+
+$$
+2\,Cu + O_2 \longrightarrow 2\,CuO \quad \text{(le cuivre chauffé se couvre d'oxyde noir)}
+$$
+
+Le plomb chauffé à l'air fond puis se couvre d'une couche d'oxyde de plomb $PbO$.
 :::
+
+À froid, l'oxydation est lente et se limite souvent à la surface :
 
 | Métal | Effet de l'air | Conséquence |
 | --- | --- | --- |
-| **Aluminium** | forme une couche d'oxyde $Al_2O_3$ **fine et protectrice** | il ne se corroe plus ensuite : on peut faire des pots, des tôles |
-| **Cuivre** | forme un oxyde, puis un vert-de-gris | statues et toitures anciennes vertes |
+| **Aluminium** | se couvre d'une couche d'oxyde $Al_2O_3$ **fine et protectrice** | il n'est plus attaqué en profondeur : marmites, tôles, canettes |
+| **Cuivre** | se ternit (oxyde brun), puis se couvre de vert-de-gris dans l'air humide | statues et toitures anciennes vertes |
 | **Fer** | forme de la **rouille** en présence d'eau et d'air | pylônes, clôtures, carcasses de voitures |
-| **Zinc** | couche protectrice d'oxyde de zinc | toitures en zinc |
+| **Zinc** | se couvre d'une couche grise protectrice | toitures et gouttières en zinc |
 | **Plomb** | couche de carbonate basique protectrice | vieilles canalisations |
 
 :::remarque Pourquoi l'aluminium résiste-t-il ?
@@ -132,7 +141,7 @@ La **corrosion** est l'altération d'un métal sous l'action combinée de **l'ea
 :::
 
 :::formule Formation de la rouille
-La rouille est un hydrate d'oxyde de fer, de formule $Fe_2O_3 \cdot 3\,H_2O$ :
+La rouille est un oxyde de fer hydraté ; on retient la formule simplifiée $Fe_2O_3 \cdot 3\,H_2O$ :
 
 $$
 4\,Fe + 3\,O_2 + 6\,H_2O \longrightarrow 4\,Fe(OH)_3 \longrightarrow 2\,Fe_2O_3 \cdot 3\,H_2O
@@ -140,7 +149,7 @@ $$
 :::
 
 :::remarque Les facteurs accélérant la corrosion
-- l'**humidité** (rouille sous la pluie, non dans le désert sec) ;
+- l'**humidité** (le fer rouille vite sous la pluie, très lentement dans l'air sec) ;
 - le **sel** : les pylônes et véhicules de la côte (Dakar, Saly) rouillent plus vite à cause des embruns ;
 - les **acides** : les pluies acides attaquent les métaux ;
 - les **rayures** : la peinture éraflée laisse l'air pénétrer.
@@ -166,22 +175,27 @@ $$
 :::
 
 :::remarque Au Sénégal
-Les pylônes électriques et les mâtés de la SONEL, les toitures et les carcasses de véhicules sont peints ou galvanisés pour résister à l'air salé et à la mousson. Remplacer une tôle rouillée à temps coûte beaucoup moins cher que de changer toute la structure.
+Les pylônes électriques de la Senelec, les toitures et les carcasses de véhicules sont peints ou galvanisés pour résister à l'air salé de la côte et à l'humidité de l'hivernage. Remplacer une tôle rouillée à temps coûte beaucoup moins cher que de changer toute la structure.
 :::
 
 :::erreur Les erreurs qui coûtent des points
 1. Dire que l'aluminium se corrode « facilement » : il forme une couche **protectrice**, il ne se détruit pas.
-2. Écrire qu'un métal après le cuivre (Ag, Au) réagit avec un acide dilué.
+2. Écrire que le cuivre, ou un métal placé après lui (Hg, Ag, Au), dégage du dihydrogène avec un acide dilué.
 3. Oublier l'eau dans l'explication de la rouille : $O_2$ seul ne suffit pas.
 4. Confondre **oxydation** (perte d'électrons, le métal s'oxyde) et **réduction** (gain d'électrons).
 5. Oublier d'équilibrer les équations de déplacement métallique.
 :::
 
+:::remarque Et avec la soude ?
+L'**aluminium** et le **zinc** sont aussi attaqués par une solution concentrée de soude (hydroxyde de sodium), avec dégagement de dihydrogène. Le fer, le plomb et le cuivre ne réagissent pas avec la soude à froid. C'est pourquoi on ne nettoie pas une marmite en aluminium avec un produit très basique.
+:::
+
 ## Ce qu'il faut retenir
 
 - Série de réactivité : **K Ca Na Mg Al Zn Fe Pb (H) Cu Hg Ag Au** — plus à gauche, plus réactif.
-- Métaux **avant** (H) : réagissent avec HCl dilué à froid en dégageant $H_2$ (Al, Zn, Fe). Métaux **après** (H) : pas de réaction (Pb, Cu).
+- Avec HCl dilué à froid, Al, Zn et Fe dégagent $H_2$ ; le plomb, juste avant (H), ne réagit pratiquement pas ; le cuivre, après (H), ne réagit pas.
 - Un métal réactif **déplace** un métal moins réactif de sa solution : $Fe + CuSO_4 \to FeSO_4 + Cu$.
+- À chaud, les métaux s'oxydent : $3\,Fe + 2\,O_2 \to Fe_3O_4$, $2\,Cu + O_2 \to 2\,CuO$ (noir).
 - **Oxydation-réduction** : le métal qui se corrode s'oxyde (il perd des électrons).
 - **Corrosion** du fer = eau + dioxygène → **rouille** ($Fe_2O_3 \cdot 3\,H_2O$), poreuse et destructrice.
 - **Protections** : peinture, graissage, galvanisation (zinc), alliages (acier inoxydable).

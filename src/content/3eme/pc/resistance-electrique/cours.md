@@ -20,9 +20,9 @@ Rappelons les grandeurs déjà vues :
 
 - l'**intensité** $I$ se mesure en ampères ($\text{A}$) avec un **ampèremètre** placé en série ;
 - la **tension** $U$ se mesure en volts ($\text{V}$) avec un **voltmètre** placé en dérivation (en parallèle) ;
-- la **résistance** $R$ se mesure en ohms ($\Omega$) avec un ohmmètre.
+- la **résistance** $R$ se mesure en ohms ($\Omega$) avec un **ohmmètre**, branché directement aux bornes du composant retiré du circuit.
 
-Un **conducteur ohmique** (fil de cuivre, résistance, ampoule métallique) est un conducteur pour lequel la tension à ses bornes est proportionnelle à l'intensité qui le traverse.
+Un **conducteur ohmique** (une résistance, un fil métallique à température constante) est un conducteur pour lequel la tension à ses bornes est proportionnelle à l'intensité qui le traverse. Une lampe à filament n'est **pas** un conducteur ohmique : sa résistance augmente quand le filament chauffe.
 
 ## La loi d'Ohm
 
@@ -36,7 +36,7 @@ $$
 - $I$ : intensité du courant, en **ampères** ($\text{A}$).
 :::
 
-On en déduit deux formules équivalentes, obtenues par passage à l'opposé :
+On en déduit deux formules équivalentes, en isolant $I$ ou $R$ :
 
 $$
 I = \frac{U}{R} \qquad \qquad R = \frac{U}{I}
@@ -61,7 +61,7 @@ Réciproquement, si $U = 12\ \text{V}$ et $I = 0{,}5\ \text{A}$, alors $R = U/I 
 ## La caractéristique U = f(I)
 
 :::definition Caractéristique d'un conducteur ohmique
-La **caractéristique** $U = f(I)$ est le graphique qui donne la tension $U$ à la borne d'un conducteur en fonction de l'intensité $I$ qui le traverse. Pour un conducteur ohmique, c'est une **droite passant par l'origine** : $U$ est proportionnel à $I$.
+La **caractéristique** $U = f(I)$ est le graphique qui donne la tension $U$ aux bornes d'un conducteur en fonction de l'intensité $I$ qui le traverse. Pour un conducteur ohmique, c'est une **droite passant par l'origine** : $U$ est proportionnel à $I$.
 :::
 
 :::methode Exploiter un graphique U = f(I)
@@ -82,7 +82,7 @@ La pente de la droite est donc $6\ \Omega$ : toute intensité doublée produit u
 :::
 
 :::remarque Ce que dit la pente
-Plus la droite est **raide**, plus la résistance est **grande** : pour la même intensité, il faut une tension plus élevée. Une droite horizontale correspondrait à $R = 0$ (conducteur parfait).
+Plus la droite est **raide**, plus la résistance est **grande** : pour la même intensité, il faut une tension plus élevée. Une droite confondue avec l'axe des intensités ($U = 0$ quelle que soit $I$) correspondrait à $R = 0$ (conducteur parfait).
 :::
 
 ## La résistance d'un fil
@@ -134,7 +134,11 @@ Les longues lignes de transport de la SENELEC relient des centrales aux villes :
 
 ## Les résistances et leurs associations
 
-Une **résistance** (ou résistor) est un composant qui impose une valeur de résistance précise. On la représente par le symbole $R$.
+Une **résistance** (ou résistor) est un composant qui possède une valeur de résistance précise. Sur un schéma, on la représente par un petit **rectangle** et on note sa valeur $R$ à côté.
+
+:::remarque Le rôle d'une résistance
+Placée en série dans un circuit, une résistance **diminue l'intensité** du courant : plus $R$ est grande, plus $I$ est faible. On l'utilise par exemple pour protéger une diode électroluminescente (DEL), qui serait détruite par un courant trop intense. Une résistance parcourue par un courant chauffe : c'est l'**effet Joule**.
+:::
 
 ### Association en série
 
@@ -182,7 +186,7 @@ Remarque : $R_{\text{éq}}$ est **toujours plus petite** que la plus petite des 
 
 ## Règle des mailles et règle des nœuds
 
-:::formule Règle des mailles (loi des tensions)
+:::formule Règle des mailles (loi d'additivité des tensions)
 Dans une **maille** (boucle fermée) d'un circuit, la somme des tensions **utilisées** est égale à la tension **fournie** par le générateur :
 
 $$
@@ -192,8 +196,8 @@ $$
 Aux bornes d'une association en parallèle : $U = U_1 = U_2$.
 :::
 
-:::formule Règle des nœuds (loi des intensités)
-En un **nœud** (point de branchement), l'intensité **arrive** est égale à la somme des intensités **qui partent** :
+:::formule Règle des nœuds (loi d'additivité des intensités)
+En un **nœud** (point de branchement), la somme des intensités des courants **qui arrivent** est égale à la somme des intensités des courants **qui en partent** :
 
 $$
 I = I_1 + I_2 + \ldots

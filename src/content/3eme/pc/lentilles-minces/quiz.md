@@ -148,7 +148,7 @@ Comment est l'image qui se forme sur la rétine de l'œil ?
 
 ## Question
 
-Une lentille de distance focale $f = 0{,}10\ \mathrm{m}$ reçoit un objet placé à $OA = 0{,}30\ \mathrm{m}$. Où se forme l'image ?
+Une lentille convergente de distance focale $f = 0{,}10\ \mathrm{m}$ reçoit un objet placé à $OA = 0{,}30\ \mathrm{m}$. Où se forme l'image ?
 
 - [ ] $OA' = 0{,}40\ \mathrm{m}$
 - [ ] $OA' = 0{,}20\ \mathrm{m}$
@@ -178,3 +178,47 @@ Une lentille a une vergence de $2\ \mathrm{D}$. Quelle est sa distance focale ?
 - [ ] $20\ \mathrm{cm}$
 
 > $f = \dfrac{1}{V} = \dfrac{1}{2} = 0{,}5\ \mathrm{m}$, soit $50\ \mathrm{cm}$.
+
+## Question
+
+Où se trouve le foyer image $F'$ d'une lentille divergente ?
+
+- [ ] Après la lentille, là où les rayons se croisent réellement
+- [x] Du côté de la lumière incidente : c'est un foyer virtuel
+- [ ] Au centre optique $O$
+- [ ] Une lentille divergente n'a pas de foyer
+
+> Après une lentille divergente, les rayons parallèles à l'axe s'écartent ; leurs prolongements se croisent en $F'$, situé du côté d'où vient la lumière : le foyer image est virtuel.
+
+## Question
+
+Un objet de $2\ \mathrm{cm}$ de haut donne une image avec un grandissement $g = 3$. Quelle est la hauteur de l'image ?
+
+- [ ] $1{,}5\ \mathrm{cm}$
+- [ ] $5\ \mathrm{cm}$
+- [x] $6\ \mathrm{cm}$
+- [ ] $0{,}67\ \mathrm{cm}$
+
+> $A'B' = g \times AB = 3 \times 2 = 6\ \mathrm{cm}$.
+
+## Question
+
+Pour utiliser une lentille convergente comme loupe, où faut-il placer l'objet ?
+
+- [ ] Au-delà de $2F$
+- [ ] Exactement en $F$
+- [ ] Entre $F$ et $2F$
+- [x] Entre le centre optique $O$ et le foyer objet $F$
+
+> Entre $O$ et $F$, on observe à travers la lentille une image virtuelle, droite et agrandie : c'est l'effet loupe.
+
+## Question
+
+Sur une ordonnance, le verre d'un élève est noté $-2{,}50\ \mathrm{D}$. Que peut-on en déduire ?
+
+- [ ] C'est une lentille convergente : l'élève est hypermétrope.
+- [x] C'est une lentille divergente : l'élève est myope.
+- [ ] C'est une lentille convergente : l'élève est myope.
+- [ ] Le signe n'a aucune signification.
+
+> Une vergence négative correspond à une lentille divergente ($f < 0$), qui corrige la myopie. Ici $f = 1/(-2{,}5) = -0{,}40\ \mathrm{m}$.
