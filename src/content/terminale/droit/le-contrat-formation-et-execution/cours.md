@@ -27,6 +27,18 @@ Au Sénégal, le droit commun des contrats se trouve dans le **Code des obligati
 Un **contrat** est un **accord de volontés** entre deux ou plusieurs personnes qui crée des **obligations** (vente, bail, contrat de travail, prêt…). Il est en principe **consensuel** : il se forme par le seul échange des consentements, sans forme particulière, sauf exception prévue par la loi.
 :::
 
+## La formation : l’offre et l’acceptation
+
+Le contrat se forme par la rencontre d’une **offre** (proposition ferme et précise de contracter, qui contient les éléments essentiels du contrat, par exemple la chose et le prix) et d’une **acceptation** pure et simple de cette offre. Une réponse qui modifie les conditions n’est pas une acceptation mais une **contre-offre**.
+
+:::formule Les grandes catégories de contrats
+| Classement | Catégories | Exemple |
+| --- | --- | --- |
+| Selon les obligations | **synallagmatique** (obligations réciproques) / **unilatéral** (une seule partie s’oblige) | vente / donation |
+| Selon la contrepartie | **à titre onéreux** (chacun reçoit quelque chose) / **à titre gratuit** | bail / prêt gratuit d’un objet |
+| Selon la forme | **consensuel** / **solennel** (écrit ou acte notarié exigé) / **réel** (remise de la chose) | vente courante / hypothèque / prêt |
+:::
+
 ## Les conditions de validité
 
 | Condition | Contenu |

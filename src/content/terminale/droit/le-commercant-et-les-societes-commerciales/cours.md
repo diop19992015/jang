@@ -26,7 +26,7 @@ Le Sénégal applique les **Actes uniformes de l’OHADA** (Organisation pour l�
 :::definition Acte de commerce
 Un **acte de commerce** est un acte soumis au droit commercial. On distingue :
 - les actes de commerce **par nature** : achat de biens pour les revendre, opérations de banque et de change, transport, exploitation industrielle… ;
-- les actes de commerce **par la forme** : la **lettre de change** et les actes des **sociétés commerciales**, quel que soit leur objet ;
+- les actes de commerce **par la forme** : la **lettre de change**, le **billet à ordre**, le **warrant**, et les actes des **sociétés commerciales**, quel que soit leur objet ;
 - les actes de commerce **par accessoire** : actes accomplis par un commerçant pour son commerce (achat d’un véhicule de livraison).
 :::
 
@@ -67,6 +67,12 @@ Une **société** est créée par une ou plusieurs personnes qui mettent en comm
 | Capital minimum | aucun | fixé par la loi de chaque État | 10 millions de F CFA |
 | Direction | gérant(s) | gérant(s) | conseil d’administration et directeur général, ou administrateur général |
 | Titres | parts sociales | parts sociales | **actions**, librement négociables |
+
+:::remarque Les autres formes
+- La **SAS** (société par actions simplifiée), introduite par la réforme de l’OHADA de 2014 : un ou plusieurs associés, capital fixé librement par les statuts, grande liberté d’organisation ; elle est dirigée par un **président**.
+- La **SCS** (société en commandite simple) réunit des **commandités**, responsables indéfiniment et solidairement comme dans une SNC, et des **commanditaires**, responsables seulement à hauteur de leurs apports.
+- Le **GIE** (groupement d’intérêt économique) permet à des entreprises de mettre en commun certains moyens (achats, publicité) sans perdre leur indépendance ; il n’a pas pour but premier de réaliser des bénéfices.
+:::
 
 :::exemple Une société anonyme
 Dakar Dem Dikk est une **société anonyme** de droit sénégalais à **participation publique majoritaire** : l’État détient la majorité de son capital, aux côtés d’autres actionnaires.

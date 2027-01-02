@@ -18,8 +18,8 @@ prerequis:
   - L’entreprise et le marché (économie)
 ---
 
-:::remarque Ce que demande le BAC
-L’épreuve de **droit** de STEG (2 heures, coefficient 2) comporte souvent un **QCM** et un **cas pratique**. En 2025, le cas portait sur un organisateur de combats de lutte qui ne vendait les droits de retransmission qu’à une seule chaîne de télévision : il fallait dire si la libre concurrence était respectée, qui saisir et quelles sanctions s’appliquaient. Le sujet fournissait en annexe des extraits de la **loi n° 94-63 du 22 août 1994** sur les prix, la concurrence et le contentieux économique.
+:::remarque Objectif du chapitre
+Savoir reconnaître une pratique anticoncurrentielle ou un acte de concurrence déloyale dans un **cas pratique**, dire quelle autorité saisir et quelles sanctions s’appliquent. Au Sénégal, le texte de référence est la **loi n° 94-63 du 22 août 1994** sur les prix, la concurrence et le contentieux économique, complétée par les règles de concurrence de l’**UEMOA**.
 :::
 
 ## La liberté du commerce et ses limites
@@ -38,7 +38,7 @@ C’est un comportement qui a pour **objet** ou pour **effet** d’empêcher, de
 
 ### Les pratiques collectives
 
-- Les **ententes** (conventions, coalitions, accords expresses ou tacites) entre entreprises, par exemple pour fixer ensemble un prix, se partager les clients ou limiter la production.
+- Les **ententes** (conventions, coalitions, accords exprès ou tacites) entre entreprises, par exemple pour fixer ensemble un prix, se partager les clients ou limiter la production.
 - Elles sont interdites quand elles empêchent la baisse des prix, favorisent une hausse ou une baisse **artificielle** des prix, freinent le progrès technique ou limitent la concurrence.
 
 ### Les pratiques individuelles

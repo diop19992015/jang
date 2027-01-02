@@ -23,4 +23,5 @@ prerequis:
 - **Commerçant** : actes de commerce à titre de profession habituelle + capacité. Obligations : RCCM, comptabilité, concurrence loyale, impôts.
 - **Fonds de commerce** : clientèle, enseigne ou nom commercial, bail, matériel, marchandises.
 - **Société** : apports, partage des bénéfices, contribution aux pertes ; personnalité morale à l’immatriculation.
-- **SNC** : responsabilité indéfinie et solidaire. **SARL, SA** : responsabilité limitée aux apports ; SA : capital minimum de 10 millions de F CFA.
+- **SNC** : responsabilité indéfinie et solidaire. **SAS** : capital libre, dirigée par un président. **GIE** : mise en commun de moyens entre entreprises.
+- **SARL, SA** : responsabilité limitée aux apports ; SA : capital minimum de 10 millions de F CFA.
