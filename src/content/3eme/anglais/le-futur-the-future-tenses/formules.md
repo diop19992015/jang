@@ -23,7 +23,8 @@ $$
 | --- | --- | --- |
 | Décision au moment de parler | *I’m thirsty. I **will drink** water.* | J’ai soif, je vais boire de l’eau. |
 | Promesse | *I **will send** you my notes.* | Je t’enverrai mes notes. |
-| Offre | ***Will** you **open** the door?* | Ouvriras-tu la porte ? |
+| Offre | *I**’ll open** the door for you.* | Je vais t’ouvrir la porte. |
+| Demande polie | ***Will** you **open** the door?* | Peux-tu ouvrir la porte ? |
 | Prédiction | *I think it **will be** hot tomorrow.* | Je pense qu’il fera chaud demain. |
 | Avenir général | *She **will turn** 15 next year.* | Elle aura 15 ans l’an prochain. |
 :::
@@ -98,6 +99,15 @@ $$
 | *in + durée/année* | *He will finish **in 2027**.* |
 | *at + heure* (horaire) | *The class **starts at 10**.* |
 | *one day, one of these days* | ***One day** I will visit Paris.* |
+
+:::formule Autres formes du futur
+| Forme | Exemple | Sens |
+| --- | --- | --- |
+| présent continu | *I’m meeting my uncle at 5.* | rendez-vous organisé |
+| *be about to* + base | *The bus is about to leave.* | être sur le point de |
+| *will be* + V-ing | *I will be taking my exam at 9.* | en train de, dans le futur |
+| *will have* + participe passé | *They will have finished by noon.* | terminé avant un moment futur |
+:::
 
 :::remarque Attention à la négation
 La forme négative contractée de *will* est **won’t** (et non ~~willn’t~~) : *He **won’t** come.* — Question : ***Will** he **not** come?* ou *Won’t he come?*

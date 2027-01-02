@@ -178,3 +178,47 @@ Complétez : « He avoided ___ the question. » (answer)
 - [ ] answered
 
 > *Avoid* est toujours suivi du gérondif.
+
+## Question
+
+Complétez : « When I see that film, I can't help ___. » (laugh)
+
+- [ ] to laugh
+- [ ] laugh
+- [x] laughing
+- [ ] laughed
+
+> *Can't help + -ing* signifie « ne pas pouvoir s'empêcher de » : *I can't help laughing* (je ne peux pas m'empêcher de rire).
+
+## Question
+
+Complétez : « I'll never forget ___ the sea for the first time. » (souvenir d'une action passée)
+
+- [ ] to see
+- [x] seeing
+- [ ] see
+- [ ] to seeing
+
+> *Forget + -ing* porte sur le **souvenir** d'une action déjà faite (« je n'oublierai jamais le jour où j'ai vu la mer »). *Forget to + base* concerne une action **à faire** : *Don't forget to call me.*
+
+## Question
+
+Complétez : « Moussa is very good ___ drawing. »
+
+- [ ] in
+- [ ] on
+- [x] at
+- [ ] to
+
+> On dit **be good at** + nom ou gérondif : *good at drawing* (doué pour le dessin), *good at maths*. La préposition *at* est suivie du verbe en *-ing*.
+
+## Question
+
+Complétez : « Awa hopes ___ the BFEM with a distinction. » (pass)
+
+- [x] to pass
+- [ ] passing
+- [ ] pass
+- [ ] to passing
+
+> *Hope* appartient aux verbes suivis de **to + base verbale** (comme *want, decide, plan, promise*) : *She hopes to pass the BFEM.*

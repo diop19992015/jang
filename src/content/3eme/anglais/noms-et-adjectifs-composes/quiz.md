@@ -45,7 +45,7 @@ Comment écrit-on correctement « les sacs d’école » ?
 - [ ] schools bag
 - [x] school bags
 
-> Attention : la réponse correcte est bien ***school bags*** (écrits séparément) : au pluriel, le *-s* se place sur le **nom principal**, *bag*. ~~*schools bags*~~ (deux pluriels) et ~~*school bag*~~ (singulier) sont fautifs.
+> ***School bags*** (écrits séparément) : au pluriel, le *-s* se place sur le **nom principal**, *bag*. ~~*schools bags*~~ (deux pluriels) et ~~*school bag*~~ (singulier) sont fautifs.
 
 ## Question
 
@@ -78,7 +78,7 @@ Quel est le pluriel de *toothbrush* ?
 - [x] toothbrushes
 - [ ] toothsbrush
 
-> Seul le dernier nom prend la marque du pluriel.
+> Seul le dernier nom prend la marque du pluriel : le premier mot (*tooth*) reste au singulier, même si son pluriel est irrégulier.
 
 ## Question
 
@@ -178,3 +178,47 @@ Quel mot est un nom composé ?
 - [ ] happiness
 
 > *Sun* + *glasses* = lunettes de soleil.
+
+## Question
+
+Quel est le pluriel de *a woman doctor* ?
+
+- [ ] woman doctors
+- [ ] women doctor
+- [x] women doctors
+- [ ] womans doctors
+
+> Quand le premier mot est *man* ou *woman*, les **deux** mots passent au pluriel : *women doctors*, *men teachers*.
+
+## Question
+
+Complétez : « She has two ___ brothers. » (deux frères de trois ans)
+
+- [ ] three-years-old
+- [x] three-year-old
+- [ ] three years old
+- [ ] three-year-olds
+
+> L'adjectif composé est **invariable** : *year* reste au singulier et seul le nom qualifié (*brothers*) prend le *-s*.
+
+## Question
+
+Quelle phrase est correcte ?
+
+- [ ] The girl is a six-years-old.
+- [ ] The girl is six-year-old.
+- [x] The girl is six years old.
+- [ ] The girl is six-years-old.
+
+> Après le verbe *be*, l'expression de l'âge s'écrit **sans trait d'union** et avec *years* au pluriel. La forme *six-year-old* ne s'emploie que devant un nom (*a six-year-old girl*).
+
+## Question
+
+Quel est le pluriel de *fireman* ?
+
+- [ ] firemans
+- [ ] firesmen
+- [x] firemen
+- [ ] firesman
+
+> Le dernier mot est *man*, dont le pluriel est irrégulier (*men*) : *fireman → firemen*. Le premier mot (*fire*) ne change pas.

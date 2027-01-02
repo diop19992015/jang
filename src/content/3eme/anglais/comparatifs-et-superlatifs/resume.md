@@ -13,8 +13,9 @@ objectifs:
 ## L’essentiel du chapitre
 
 :::formule Le comparatif de supériorité
-- Adjectif **court** (1 syllabe, ou *-y*) → **-er + than** : *taller than*, *happier than*, *bigger than*.
-- Adjectif **long** (2 syllabes ou plus) → **more + adjectif + than** : *more difficult than*, *more interesting than*.
+- Adjectif **court** (1 syllabe, ou 2 syllabes en *-y*) → **-er + than** : *taller than*, *happier than*, *bigger than*, *nicer than*.
+- Adjectif **long** (2 syllabes ou plus, sauf *-y*) → **more + adjectif + than** : *more difficult than*, *more interesting than*.
+- Orthographe : voyelle + consonne finale doublée (*big → bigger*, mais *cheap → cheaper*) ; *-e* → *-r* (*nice → nicer*) ; consonne + *y* → *-ier*.
 :::
 
 :::formule Les irréguliers
@@ -29,7 +30,7 @@ objectifs:
 
 :::formule Égalité et infériorité
 - Égalité : **as + adjectif + as** → *Aminata is as tall as Astou.*
-- Infériorité : **less + adjectif + than** → *This box is less heavy than that one.*
+- Infériorité : **less + adjectif + than** ou **not as + adjectif + as** → *This box is less heavy than that one.* / *This box is not as heavy as that one.*
 - Noms : *fewer + nom pluriel* (*fewer pupils*), *less + indénombrable* (*less water*).
 :::
 
@@ -37,6 +38,12 @@ objectifs:
 - Adjectif court : **the + -est** → *the tallest, the biggest*.
 - Adjectif long : **the most + adjectif** → *the most beautiful, the most difficult*.
 - Suivi de **in** (lieu : *the best pupil **in** the class*) ou **of** (groupe : *the youngest **of** the three*).
+- *one of the + superlatif + pluriel* : *one of the best pupils*.
+:::
+
+:::formule Autres structures
+- *much bigger* (beaucoup plus grand) ; *hotter and hotter* (de plus en plus chaud).
+- *The more you read, the better you write.* (Plus tu lis, mieux tu écris.)
 :::
 
 :::formule Les adverbes

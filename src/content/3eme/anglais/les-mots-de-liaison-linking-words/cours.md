@@ -43,11 +43,13 @@ Ne confonds pas la **ponctuation** et le lien :
 | Ordre dans le temps | *first, then, next, after that, finally* | ***First** we visited the museum, **then** we went to the beach.* |
 | Simultanéité | *while, when, as* | ***While** I was reading, the bell rang.* |
 | Début / fin | *at first, at last, in the end* | ***At last** the teacher came.* |
+| Exemple | *for example, for instance, such as* | *I like fruits **such as** mangoes.* |
+| Conclusion | *in conclusion, to sum up, finally* | ***To sum up**, reading is useful.* |
 :::
 
 :::exemple Un récit organisé
 *First, we left Dakar early. **Then** we crossed the bridge. **After that**, we visited the old houses of Saint-Louis. **Finally**, we ate fish by the river.*
-(Puis nous avons quitté Dakar tôt. Ensuite nous avons traversé le pont. Après cela, nous avons visité les vieilles maisons de Saint-Louis. Enfin, nous avons mangé du poisson au bord du fleuve.)
+(D’abord, nous avons quitté Dakar tôt. Ensuite, nous avons traversé le pont. Après cela, nous avons visité les vieilles maisons de Saint-Louis. Enfin, nous avons mangé du poisson au bord du fleuve.)
 :::
 
 :::remarque *After* suivi d’un verbe
@@ -82,12 +84,12 @@ Ne confonds pas la **ponctuation** et le lien :
 | --- | --- | --- |
 | Opposition simple | *but, yet, while, whereas* | *He is small **but** strong.* |
 | Concession (début de phrase) | *however, nevertheless, still, yet* | *It was cold. **However,** we played football.* |
-| Concession (après un nom) | *although, even though, though, in spite of + nom* | ***Although** he was tired, he continued.* |
+| Concession (+ phrase) | *although, even though, though* | ***Although** he was tired, he continued.* |
 | Concession (nom) | *in spite of, despite + nom / -ing* | ***In spite of** the heat, we walked.* |
 :::
 
 :::exemple Trois façons de concéder
-- ***Although** the exam was difficult, Awa passed it.* — Bien que l’examen fût difficile, Awa l’a réussi.
+- ***Although** the exam was difficult, Awa passed it.* — Bien que l’examen ait été difficile, Awa l’a réussi.
 - ***In spite of** the difficulty, Awa passed it.* — Malgré la difficulté…
 - *The exam was difficult. **However**, Awa passed it.* — Cependant, Awa l’a réussi.
 :::
@@ -127,7 +129,8 @@ Ne confonds pas la **ponctuation** et le lien :
 
 ## Ce qu’il faut retenir
 
-- Les *linking words* rendent le texte **logique** et fluide : elles sont indispensables à la rédaction du BFEM.
+- Les *linking words* rendent le texte **logique** et fluide : ils sont indispensables à la rédaction du BFEM.
+- **Exemple** : *for example, such as* ; **conclusion** : *in conclusion, to sum up*.
 - **Addition** : *and, also, moreover, in addition* ; **temps** : *first, then, after that, finally, while*.
 - **Cause** : *because, since, as* (+ phrase), *because of* (+ nom).
 - **Conséquence** : *so, therefore, as a result* ; **but** : *so that, in order to*.

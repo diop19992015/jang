@@ -122,7 +122,7 @@ Que signifie *had better* dans « You had better revise » ?
 - [ ] Tu révises mieux que moi.
 - [ ] Tu préfères réviser.
 
-> *Had better* + base verbale exprime un conseil fort.
+> *Had better* + base verbale exprime un conseil fort (« tu ferais mieux de »), pas une préférence. Attention : *You’d better* = *You had better*.
 
 ## Question
 
@@ -178,3 +178,47 @@ Quelle phrase est correcte ?
 - [ ] I like football better to basketball.
 
 > *Like … better than …* est une autre façon d'exprimer une préférence.
+
+## Question
+
+Complétez : « I prefer to walk rather than ___ a taxi. »
+
+- [ ] to take
+- [ ] taking
+- [x] take
+- [ ] took
+
+> Avec *prefer + to + infinitif*, la seconde action introduite par **rather than** se met à la **base verbale** : *I prefer to walk rather than take a taxi.*
+
+## Question
+
+Complétez : « Moussa walked to school instead of ___ the bus. »
+
+- [ ] take
+- [ ] to take
+- [ ] took
+- [x] taking
+
+> *Instead of* est une préposition : elle est suivie d'un verbe en **-ing** : *instead of taking the bus* (au lieu de prendre le bus).
+
+## Question
+
+Que signifie « I'd rather you had come yesterday » ?
+
+- [ ] Je préfère que tu viennes demain.
+- [x] J'aurais préféré que tu viennes hier.
+- [ ] Tu étais venu hier, je préfère cela.
+- [ ] Je viendrai hier plutôt que toi.
+
+> *Would rather + sujet + had + participe passé* exprime un **regret sur le passé** : j'aurais préféré que tu viennes hier (mais tu n'es pas venu).
+
+## Question
+
+Complétez : « She would prefer a window seat ___ a back seat. »
+
+- [ ] than
+- [x] to
+- [ ] that
+- [ ] rather
+
+> Avec *prefer* et *would prefer*, la comparaison entre deux noms se fait avec **to** : *a window seat to a back seat*. *Than* s'emploie après *would rather*.

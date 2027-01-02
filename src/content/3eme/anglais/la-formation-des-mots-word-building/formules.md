@@ -26,7 +26,7 @@ $$
 | **un-** | contraire | *unhappy, unfair, unusual, unlucky, unlock* | malheureux, injuste, inhabituel, malchanceux, déverrouiller |
 | **dis-** | contraire | *dislike, disagree, dishonest, disappear* | ne pas aimer, désaccord, malhonnête, disparaître |
 | **re-** | à nouveau | *rewrite, reread, return, rebuild, reorganise* | réécrire, relire, revenir, reconstruire, réorganiser |
-| **mis-** | mal | *mistake, misplace, misunderstand, mislead* | se tromper, égarer, mal comprendre, égarer |
+| **mis-** | mal | *mistake, misplace, misunderstand, mislead* | faute, égarer, mal comprendre, induire en erreur |
 | **in-** | contraire | *indirect, inactive, informal* | indirect, inactif, informel |
 | **im-** | contraire (devant m, p, b) | *impossible, impatient, imbalance* | impossible, impatient, déséquilibre |
 | **ir-** | contraire (devant r) | *irregular, irresponsible, irrelevant* | irrégulier, irresponsable, hors sujet |
@@ -96,17 +96,17 @@ Pas de règle logique : on apprend le préfixe **avec le mot**. *Un-* sert surto
 
 ## Les règles d’orthographe
 
-:::formule Les cinq règles
-1. **Le *e* final tombe** devant *-ful, -ous, -y, -able* : *care → careful*, *beauty → beautiful*, *noise → noisy*, *value → valuable*.
-2. **La consonne se double** après une consonne + voyelle courte : *begin → beginner*, *run → runner*, *stop → stopping*.
-3. **Le *y* devient *i*** devant un suffixe consonne : *happy → happiness*, *easy → easily*, *angry → angrily*.
-4. **Verbe en *-e* + *-tion*** : *invite → invitation*, *educate → education*, *discuss → discussion*, *decide → decision*.
-5. **Verbe en *-y* + *-tion*** : *apply → application*, *satisfy → satisfaction* ; *fly → flight*.
+:::formule Les règles d’orthographe
+1. **Le *-e* final muet** tombe devant un suffixe qui commence par une **voyelle** (*-ous, -y, -able, -ing, -ation*) : *fame → fam**ous***, *noise → nois**y***, *value → valu**able***, *invite → invit**ation***. Il **reste** devant un suffixe qui commence par une **consonne** (*-ful, -less, -ment, -ness*) : *care → care**ful***, *hope → hope**less***, *move → move**ment***.
+2. **Consonne finale doublée** après une voyelle courte accentuée, devant *-er, -ed, -ing* : *begin → begin**n**er*, *stop → stop**p**ing*, *run → run**n**er*.
+3. **Consonne + y → i** devant un suffixe (sauf *-ing*) : *happy → happ**i**ness*, *happ**i**ly*, *beauty → beaut**i**ful*, *easy → eas**i**ly*.
+4. **Noms en -tion / -sion** : *invite → invitation*, *educate → education*, *decide → decision* (le *d* devient *s*), *discuss → discussion* ; ce suffixe se prononce /ʃn/.
+5. **Verbe en *-y* + *-ation*** : *apply → application* ; *satisfy → satisfaction*.
 :::
 
 :::formule Le test rapide des familles
 - Nom → adjectif : ajoute **-ful** ou **-less** (*care → careful / careless*).
 - Adjectif → adverbe : ajoute **-ly** (*careful → carefully*).
 - Verbe → nom : ajoute **-tion** (*decide → decision*) ou **-ment** (*enjoy → enjoyment*).
-- Nom → personne : ajoute **-er/-ist** (*teach → teacher*, *art → artist*).
+- Verbe ou nom → personne : ajoute **-er/-or/-ist** (*teach → teacher*, *visit → visitor*, *art → artist*).
 :::

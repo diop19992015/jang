@@ -34,7 +34,7 @@ Quelle phrase respecte la bonne conjonction ?
 - [x] No sooner had he arrived than the bell rang.
 - [ ] Not until had he arrived the bell rang.
 
-> *No sooner* se construit toujours avec **than**, et *hardly* avec **when**. *Not until* n’inverse qu’à la fin : *Not until the bell rang **did** he arrive* (le complément *until* reste devant).
+> *No sooner* se construit toujours avec **than**, et *hardly* avec **when**. Avec *Not until*, on place d’abord le complément de temps, puis l’inversion dans la proposition principale : *Not until the bell rang **did** he arrive*.
 
 ## Question
 
@@ -178,3 +178,47 @@ Quelle phrase est correcte ?
 - [ ] Not until midnight she did come back.
 
 > *Not until + moment + auxiliaire + sujet + verbe*.
+
+## Question
+
+Complétez : « At no time ___ the pupils complain about the heat. »
+
+- [ ] the pupils did
+- [x] did
+- [ ] do not
+- [ ] were
+
+> *At no time* (à aucun moment) en tête déclenche l'inversion. Le verbe *complain* n'a pas d'auxiliaire au passé : on ajoute **did** devant le sujet → *At no time did the pupils complain.* Pas de *not* : *at no time* porte déjà la négation.
+
+## Question
+
+« I don't like coffee. » Comment dire « Moi non plus » ?
+
+- [ ] So do I.
+- [ ] Neither I do.
+- [x] Neither do I.
+- [ ] Neither don't I.
+
+> Pour reprendre une phrase **négative**, on emploie **Neither + auxiliaire + sujet** : *Neither do I.* *So do I* reprend une phrase affirmative (« moi aussi »), et *neither* porte déjà la négation (pas de *don't*).
+
+## Question
+
+Quelle phrase est correcte ?
+
+- [x] Only the teacher knows the answer.
+- [ ] Only does the teacher know the answer.
+- [ ] Only knows the teacher the answer.
+- [ ] Only the teacher know the answer.
+
+> Ici *only* porte sur le **sujet** (*the teacher*) : il n'y a **pas d'inversion**. Le verbe s'accorde normalement avec le sujet singulier : *knows*.
+
+## Question
+
+Transformez avec *Nowhere* : « I have met such kind people nowhere else. »
+
+- [ ] Nowhere else I have met such kind people.
+- [x] Nowhere else have I met such kind people.
+- [ ] Nowhere else did I have met such kind people.
+- [ ] Nowhere else have met I such kind people.
+
+> *Nowhere* en tête déclenche l'inversion : l'auxiliaire du present perfect **have** passe devant le sujet *I*, et le participe *met* reste après le sujet.

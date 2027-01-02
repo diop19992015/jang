@@ -10,9 +10,9 @@ Quel est l’adjectif de *care* qui signifie « soigneux, qui fait attention » 
 - [ ] carely
 - [ ] careness
 - [x] careful
-- [ ] carentful
+- [ ] carful
 
-> Le suffixe **-ful** (« plein de ») forme l’adjectif : *care → **careful***. Attention : le *e* de *care* tombe et il n’y a aucun *t* : ~~*carentful*~~ est fautif. *carely* n’existe pas, *careness* serait un nom mal formé.
+> Le suffixe **-ful** (« plein de ») forme l’adjectif : *care → **careful***. Le *e* de *care* **reste**, car *-ful* commence par une consonne : ~~*carful*~~ est fautif. *Carely* n’existe pas, et *careness* serait un nom mal formé.
 
 ## Question
 
@@ -178,3 +178,47 @@ Quel mot est un nom composé ?
 - [ ] teacher
 
 > *Classroom* = *class* + *room* : deux mots réunis en un seul.
+
+## Question
+
+Quel adjectif est formé correctement à partir du nom *fame* (la célébrité) ?
+
+- [ ] fameous
+- [x] famous
+- [ ] fameful
+- [ ] famely
+
+> Le suffixe *-ous* commence par une voyelle : le *e* final de *fame* **tombe** → *famous* (célèbre). Devant un suffixe qui commence par une consonne, au contraire, le *e* reste (*care → careful*).
+
+## Question
+
+Quel est le contraire de *legal* ?
+
+- [ ] unlegal
+- [ ] inlegal
+- [x] illegal
+- [ ] dislegal
+
+> Devant un mot qui commence par **l**, le préfixe *in-* devient **il-** : *legal → illegal* (illégal). De même : *im-* devant m, p, b (*impossible*), *ir-* devant r (*irregular*).
+
+## Question
+
+Quelle est l'orthographe correcte de l'adverbe formé sur *beautiful* ?
+
+- [ ] beautifuly
+- [x] beautifully
+- [ ] beautifullly
+- [ ] beautyfully
+
+> On ajoute **-ly** à l'adjectif *beautiful* : *beautiful + ly = beautifully*, avec deux *l* (celui de *-ful* et celui de *-ly*).
+
+## Question
+
+Quel est le nom formé à partir du verbe *develop* ?
+
+- [ ] developness
+- [ ] develoption
+- [x] development
+- [ ] developful
+
+> Le suffixe **-ment** transforme de nombreux verbes en noms : *develop → development*, *enjoy → enjoyment*, *move → movement*.

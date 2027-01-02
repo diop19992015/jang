@@ -178,3 +178,47 @@ Réécrivez avec *although* : « It was late, but they kept working. »
 - [ ] Although was late, they kept working.
 
 > On n'emploie jamais *although* et *but* ensemble dans la même phrase.
+
+## Question
+
+Complétez : « Take ___ you need for the trip. » (tout ce dont tu as besoin)
+
+- [ ] no matter what
+- [x] whatever
+- [ ] however
+- [ ] wherever
+
+> Ici le mot est **complément du verbe** *take* (« tout ce que ») : seul **whatever** convient. *No matter what* introduit uniquement une subordonnée de concession (*No matter what you need, ask me*).
+
+## Question
+
+Complétez : « ___ the rain, the pupils went to school. »
+
+- [ ] Although
+- [ ] Even though
+- [x] Despite
+- [ ] Despite of
+
+> *The rain* est un **nom** : on emploie **despite** (ou *in spite of*). *Although* et *even though* demandent un sujet + un verbe (*Although it was raining…*), et *despite of* n'existe pas.
+
+## Question
+
+Complétez : « ___ team wins the match, we will celebrate together. »
+
+- [ ] Whoever
+- [ ] However
+- [x] Whichever
+- [ ] Wherever
+
+> Devant un **nom** (*team*) et pour un choix parmi plusieurs, on emploie **whichever** (= *no matter which*) : « Quelle que soit l'équipe qui gagne… ».
+
+## Question
+
+Complétez : « However ___ you run, you will miss the bus. »
+
+- [ ] fastly
+- [x] fast
+- [ ] faster
+- [ ] fastest
+
+> *However* + adjectif ou **adverbe** : l'adverbe de *fast* est *fast* lui-même (*fastly* n'existe pas). On garde la forme simple, sans comparatif : *However fast you run…* (Tu as beau courir vite…).

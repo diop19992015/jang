@@ -27,7 +27,7 @@ Exemple combiné : *I get up **at** six **in** the morning **on** school days.*
 | depuis | since + moment | *since last year* |
 | jusqu’à | until | *until Friday* |
 | il y a | ago | *two hours ago* |
-| avant (limite) | by + heure | *by five o’clock* |
+| au plus tard | by + heure | *by five o’clock* |
 | pendant que | during + nom / while + phrase | *during the holidays* |
 | de… à | from … to | *from Monday to Friday* |
 :::
@@ -55,6 +55,11 @@ Exemple combiné : *I get up **at** six **in** the morning **on** school days.*
 | look forward to | attendre avec impatience | break down | tomber en panne |
 | take off | décoller ; enlever | run out of | manquer de |
 | come back | revenir | set up | installer |
+| find out | découvrir | grow up | grandir |
+:::
+
+:::formule Les prépositions imposées
+*afraid of, good at, interested in, proud of, different from* — *listen to, wait for, depend on, belong to* — *arrive at* (lieu précis) / *arrive in* (ville, pays).
 :::
 
 ## Méthode express

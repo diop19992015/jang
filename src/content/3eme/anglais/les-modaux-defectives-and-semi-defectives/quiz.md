@@ -178,3 +178,47 @@ Quelle phrase est correcte ?
 - [ ] She must going now.
 
 > Modal invariable + base verbale sans *to*.
+
+## Question
+
+Complétez : « Your bag looks heavy. ___ I carry it for you? » (offre)
+
+- [ ] Must
+- [x] Shall
+- [ ] Should
+- [ ] Need
+
+> Pour **proposer** de faire quelque chose, on emploie **Shall I…?** : *Shall I carry it for you?* (Veux-tu que je le porte ?). *Shall we…?* sert à faire une suggestion.
+
+## Question
+
+Complétez : « When she was five, Awa ___ already read. » (capacité passée)
+
+- [ ] can
+- [x] could
+- [ ] must
+- [ ] may
+
+> La capacité au passé s'exprime avec **could** : *she could read* (elle savait lire). *Can* est la forme du présent.
+
+## Question
+
+Complétez : « Tomorrow is a holiday, so we ___ get up early. »
+
+- [ ] mustn't
+- [ ] can't
+- [x] don't have to
+- [ ] shouldn't
+
+> Un jour férié, rien n'oblige à se lever tôt : c'est une **absence d'obligation** → **don't have to** (ou *needn't*). *Mustn't* voudrait dire qu'il est interdit de se lever tôt.
+
+## Question
+
+Complétez : « We ___ live in Thiès, but now we live in Dakar. » (habitude passée)
+
+- [ ] use to
+- [x] used to
+- [ ] are used to
+- [ ] uses to
+
+> Une habitude ou une situation **passée** qui n'existe plus s'exprime avec **used to + base verbale** : *We used to live in Thiès.* *Be used to + -ing* signifie « être habitué à ».

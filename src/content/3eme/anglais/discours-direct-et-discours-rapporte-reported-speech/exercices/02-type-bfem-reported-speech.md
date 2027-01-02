@@ -10,12 +10,12 @@ indices:
 
 ## Énoncé
 
-Le texte suivant est tiré d’un sujet de BFEM.
+Le texte suivant est composé à la manière d’un sujet de BFEM.
 
-« Last Friday, the teacher said, 'The BFEM is **coming soon** (1), so you must work hard.' He told the pupils, 'I am your guide.' Then he asked them, 'Have you revised your lessons?' Later, Aminata reported his words: the teacher said that the BFEM (2) ______ (come) and that they (3) ______ (must → have to). He also said that he (4) ______ (be) their guide, and Aminata added that he (5) ______ (ask) them if they had revised their lessons. »
+« Last Friday, the teacher said, 'The BFEM is coming soon, so you must work hard.' He told the pupils, 'I am your guide.' Then he asked them, 'Have you revised your lessons?' Later, Aminata reported his words: the teacher said that the BFEM (1) ______ (come) soon and that they (2) ______ (must) work hard. He also said that he (3) ______ (be) their guide, and Aminata added that he (4) ______ (ask) them if they had revised their lessons. »
 
 **Partie A.** (4 points)
-1. Complétez les trous (2) à (5) avec la forme correcte du discours rapporté.
+1. Complétez les trous (1) à (4) avec la forme correcte du discours rapporté.
 
 **Partie B.** (4 points)
 2. Transformez les phrases suivantes en discours rapporté.
@@ -33,10 +33,10 @@ Le texte suivant est tiré d’un sujet de BFEM.
 
 **Partie A — Complétion (1 point par réponse, 4 points au total)**
 
-2. *would come soon* — Le verbe de parole est au passé : *is coming* (present continuous, futur proche) devient **would come** (décalage du futur dans le passé) ; *soon* ne change pas. (1 point)
-3. *had to work hard* — *must* devient **had to** quand le verbe introducteur est au passé : *they had to work hard*. (1 point)
-4. *was* — *I am your guide* → *he was their guide* : le présent recule au passé et *I* devient *he*, *your* devient *their*. (1 point)
-5. *had asked* — La question rapportée est antérieure au récit : *asked* passe au **past perfect** (*had asked*), suivi de *if* + phrase à l’ordre direct : *if they had revised their lessons* (le present perfect *have revised* → *had revised* est déjà donné dans l’énoncé). (1 point)
+1. *was coming* — Le verbe de parole est au passé : le present continuous *is coming* recule d’un cran et devient le past continuous **was coming** ; *soon* ne change pas. (1 point)
+2. *had to* — *must* devient **had to** quand le verbe introducteur est au passé : *they had to work hard*. (1 point)
+3. *was* — *I am your guide* → *he was their guide* : le présent recule au passé et *I* devient *he*, *your* devient *their*. (1 point)
+4. *had asked* — La question a été posée avant le moment où Aminata parle : *asked* passe au **past perfect** (*had asked*) ; *asked* seul est aussi accepté. Suit *if* + phrase à l’ordre direct : *if they had revised their lessons* (le present perfect *have revised* → *had revised* est déjà donné dans l’énoncé). (1 point)
 
 **Partie B — Transformation (1 point par phrase)**
 

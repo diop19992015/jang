@@ -10,9 +10,9 @@ indices:
 
 ## Énoncé
 
-**A.** Soulignez les noms composés de ce texte et écrivez-les au pluriel.
+**A.** Relevez le nom composé de chaque phrase et écrivez-le au pluriel.
 
-1. *The swimming pool near my house is open all week.*
+1. *The **swimming pool** near my house is open all week.*
 2. *A **school bus** stops at the corner every morning.*
 3. *My **mother-in-law** lives with us during the holidays.*
 4. *The **post office** is opposite the market.*
@@ -48,7 +48,7 @@ indices:
 
 **C.**
 
-9. Phrase déjà correcte : ***My sons-in-law are engineers.*** — On ne touche pas : avec *-in-law*, le *-s* est bien sur *sons* ; jamais ~~*sons-in-laws*~~.
+9. Phrase déjà correcte : ***My two sons-in-law are engineers.*** — On ne touche pas : avec *-in-law*, le *-s* est bien sur *sons* ; jamais ~~*sons-in-laws*~~.
 10. ***He is a ten-year-old child.*** — Devant le nom, l’adjectif composé utilise le trait d’union et *year* reste singulier : ~~*ten-years-old*~~ est fautif.
 11. ***The children bought school bags at the shop.*** — *child* a un pluriel irrégulier : *children* (et non ~~*childs*~~) ; *school bags* est correct, avec le *-s* sur *bags*.
 

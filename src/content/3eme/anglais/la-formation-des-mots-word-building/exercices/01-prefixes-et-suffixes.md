@@ -20,7 +20,7 @@ indices:
 **B.** Complétez avec le suffixe qui convient (-ful, -less, -ly, -ment, -tion, -ness).
 
 5. She answers every question careful___. (adverbe)
-6. That was a helpful and kind___. (nom : qualité)
+6. Thank you for your kind___. (nom : qualité)
 7. The pupils showed great enjoy___ during the school trip. (nom)
 8. Be careful! The road is danger___. (adjectif)
 
@@ -37,23 +37,23 @@ indices:
 
 1. ***rewrite*** — le préfixe **re-** exprime « à nouveau » : *re + write = rewrite* (Réécris la phrase, s’il te plaît).
 2. ***unfair*** — le contraire de *fair* (juste) se forme avec **un-** : *unfair* (C’est injuste de copier le travail de ton voisin).
-3. ***dislike*** — après *dis-*, le verbe garde son sens négatif : *dis + like = dislike* (Je n’aime pas les jours de pluie).
+3. ***dislike*** — le préfixe **dis-** donne le contraire du verbe : *dis + like = dislike* (Je n’aime pas les jours de pluie).
 4. ***misplaced*** — le préfixe **mis-** signifie « mal » : *misplace* = égarer, placer mal (Il a égaré sa carte d’identité). Participe passé : *misplaced*.
 
 **B.**
 
 5. ***carefully*** — *careful* (adjectif) + **-ly** → adverbe : *She answers every question **carefully*** (Elle répond à chaque question soigneusement).
-6. ***kindness*** — *kind* (adjectif) + **-ness** → nom de qualité : *great **kindness*** (une grande gentillesse).
+6. ***kindness*** — *kind* (adjectif) + **-ness** → nom de qualité : *Thank you for your **kindness*** (Merci pour ta gentillesse).
 7. ***enjoyment*** — *enjoy* (verbe) + **-ment** → nom : *great **enjoyment*** (un grand plaisir).
 8. ***dangerous*** — *danger* (nom) + **-ous** → adjectif : *The road is **dangerous*** (La route est dangereuse).
 
 **C.**
 
 9. ***careful*** (ou *careless* si le sens est « négligent ») — *care* + **-ful** = soigneux. La famille complète : *careful → carefully → carefulness*.
-10. ***decision*** — *decide* → le *e* tombe et le verbe prend **-ion** : *decide → **decision*** (La décision du maître était claire).
+10. ***decision*** — *decide* → ***decision*** : le *-de* final devient *-s* devant **-ion** (La décision du maître était claire).
 11. ***happily*** — règle du *y → i* devant un suffixe consonne : *happy → happiness* (nom) et *happy → **happily*** (adverbe). Elle a répondu *happily*.
 12. ***invitation*** — *invite* + **-ation** : le *e* tombe → ***invitation*** (Nous avons reçu une invitation.)
 
 :::remarque Vérification
-Chaque mot dérivé doit répondre à deux questions : quelle **catégorie** ? quel **sens** ? *Carefully* est bien un adverbe (après le verbe), *dangerous* un adjectif (après *is*), *decision* un nom (après *great*).
+Chaque mot dérivé doit répondre à deux questions : quelle **catégorie** ? quel **sens** ? *Carefully* est bien un adverbe (il modifie le verbe), *dangerous* un adjectif (après *is*), *enjoyment* un nom (après *great*).
 :::

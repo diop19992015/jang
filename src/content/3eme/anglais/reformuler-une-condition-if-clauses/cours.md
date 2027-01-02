@@ -11,7 +11,7 @@ objectifs:
 ---
 
 :::remarque À quoi ça sert au BFEM ?
-Au BFEM, la consigne « Reformulez les phrases suivantes en gardant le même sens » tombe presque chaque année. Les reformulations avec *unless*, *because / that's why / so* et *otherwise* sont les plus demandées : la phrase change de forme, le sens reste identique. Savoir les manier fait gagner des points rapides et sûrs en grammaire.
+Au BFEM, la consigne « Reformulez les phrases suivantes en gardant le même sens » tombe presque chaque année. Les reformulations avec *unless*, *because / that's why / so*, *otherwise*, et le passage d'un fait réel à une condition irréelle (types 2 et 3) sont les plus demandées : la phrase change de forme, le sens reste identique. Savoir les manier fait gagner des points rapides et sûrs en grammaire.
 :::
 
 ## Rappel : la condition avec if
@@ -37,7 +37,7 @@ Toute la difficulté du chapitre tient dans un mot : **la condition peut se dire
 :::formule La correspondance if not / unless
 | Avec if (négatif) | Avec unless | Sens en français |
 | --- | --- | --- |
-| *If you **do not** revise, you will fail.* | ***Unless** you revise, you will fail.* | Si tu ne révise pas, tu échoueras. |
+| *If you **do not** revise, you will fail.* | ***Unless** you revise, you will fail.* | Si tu ne révises pas, tu échoueras. |
 | *If it **does not** rain, we will play football.* | ***Unless** it rains, we will play football.* | S'il ne pleut pas, nous jouerons au foot. |
 | *If Aminata **is not** careful, she will lose her bag.* | ***Unless** Aminata is careful, she will lose her bag.* | Si Aminata n'est pas prudente, elle perdra son sac. |
 :::
@@ -54,8 +54,8 @@ On ne met **jamais de négation** après *unless* : ~~*Unless you don't revise, 
 :::
 
 :::piege Attention à deux nuances
-- *Unless* remplace *if… not* quand il s'agit d'une **condition**. Après *unless*, on garde le sens de « si ce n'est pas le cas ».
-- Certains verbes d'état s'accommodent mal de *unless* : on préfère alors dire *If you are not happy…* plutôt que *Unless you are happy…* En 3ème, retiens la règle simple : *unless* = *if… not*.
+- *Unless* remplace *if… not* quand il s'agit d'une **condition** réelle ou probable (types 0 et 1) : il a le sens de « sauf si ».
+- Pour une situation **imaginaire** (type 2 ou 3), on garde plutôt *if… not* : *If I **weren't** tired, I would come.* En 3ème, retiens la règle simple : *unless* = *if… not*, suivi d'un verbe affirmatif.
 :::
 
 ## Objectif 2 : reformuler avec because, that's why, so
@@ -65,14 +65,14 @@ Ces trois mots relient une **cause** et une **conséquence**. Ils permettent de 
 :::formule Cause et conséquence : les trois outils
 | Outil | Rôle | Structure | Exemple |
 | --- | --- | --- | --- |
-| *because* | introduce la **cause** | *…because + proposition* | *He is late **because** the bus broke down.* |
-| *so* | introduce la **conséquence** | *…so + proposition* | *The bus broke down, **so** he is late.* |
+| *because* | introduit la **cause** | *…because + proposition* | *He is late **because** the bus broke down.* |
+| *so* | introduit la **conséquence** | *…so + proposition* | *The bus broke down, **so** he is late.* |
 | *that's why* | annonce la **conséquence** | *…, that's why + proposition* | *The bus broke down; **that's why** he is late.* |
 :::
 
 :::exemple Reformuler une phrase de condition
 - Condition : *If you revise every evening, you will pass the BFEM.*
-- Cause : ***Because** you revise every evening, you will pass the BFEM.* (Parce que tu révises chaque soir…)
+- Cause : ***Because** you revise every evening, you will pass the BFEM.* (Parce que tu révises chaque soir… : la révision n'est plus une hypothèse, elle devient un fait.)
 - Conséquence : *You revise every evening, **so** you will pass the BFEM.* (Tu révises chaque soir, donc tu réussiras.)
 - Conséquence : *You revise every evening; **that's why** you will pass the BFEM.* (C'est pourquoi tu réussiras.)
 :::
@@ -111,8 +111,40 @@ Ces trois mots relient une **cause** et une **conséquence**. Ils permettent de 
 4. Vérifier : *otherwise* = *if you don't do it*.
 :::
 
-:::piege Otherwise ne remplace pas every time
-*Otherwise* n'a rien à voir avec le temps : il ne s'utilise jamais pour dire « autrement » au sens de « d'une autre façon ». Seul compte le sens **« sinon »**, toujours suivi d'une conséquence.
+:::piege Le sens de otherwise
+Dans les reformulations, *otherwise* signifie toujours **« sinon »** et il est suivi d'une conséquence. (Il peut aussi vouloir dire « autrement, différemment » — *I think otherwise*, je pense autrement —, mais ce sens n'intervient pas ici.) Son synonyme courant est ***or*** / ***or else*** : *Hurry up, **or** you will miss the bus.*
+:::
+
+## Objectif 4 : les autres mots de la condition
+
+:::formule D'autres façons de dire « si »
+| Mot | Sens | Exemple |
+| --- | --- | --- |
+| *provided (that) / providing* | à condition que | *You can go out **provided (that)** you finish your homework.* |
+| *as long as* | du moment que, tant que | *You can play **as long as** you are careful.* |
+| *in case* | au cas où (précaution) | *Take a jacket **in case** it gets cold.* |
+| *impératif + or / or else* | sinon | *Study hard **or** you will fail.* = *If you don't study hard, you will fail.* |
+| *without* + nom | sans (condition négative) | ***Without** your help, I would fail.* = *If you didn't help me, I would fail.* |
+| *but for* + nom | sans (soutenu) | ***But for** the rain, we would have won.* = *If it hadn't been for the rain…* |
+:::
+
+:::erreur Comme après if : jamais de will
+Après *provided that, as long as, in case*, on met le **présent** même pour un sens futur : ~~*in case it will rain*~~ → *in case it **rains***. Et *in case* (au cas où) ≠ *if* : *Take an umbrella **in case** it rains* = prends-le de toute façon, par précaution.
+:::
+
+## Objectif 5 : transformer un fait réel en condition
+
+Le BFEM donne souvent une phrase **réelle** (avec *because* ou *so*) et demande de la réécrire avec *if*. La condition devient alors **imaginaire** : on prend le **contraire** de la réalité.
+
+:::methode Du fait à la condition irréelle
+1. Repérer le temps du fait : **présent** → type 2 ; **passé** → type 3.
+2. Inverser les formes : affirmatif ↔ négatif (*I don't have* → *If I **had***).
+3. Type 2 : *If* + prétérit, *would / could* + base verbale. Type 3 : *If* + *had* + participe passé, *would have* + participe passé.
+:::
+
+:::exemple Deux transformations classiques
+- *I don't have money, so I can't buy a bike.* (présent) → ***If I had money, I could buy a bike.*** (Si j'avais de l'argent, je pourrais acheter un vélo.)
+- *He didn't come because he was ill.* (passé) → ***If he hadn't been ill, he would have come.*** (S'il n'avait pas été malade, il serait venu.)
 :::
 
 ## Choisir la bonne reformulation
@@ -120,13 +152,13 @@ Ces trois mots relient une **cause** et une **conséquence**. Ils permettent de 
 :::methode Méthode en quatre étapes
 1. **Comprendre le sens** de la phrase de départ : condition, cause ou alternative ?
 2. **Repérer le lien logique** : « si tu ne fais pas… sinon… », « parce que… donc… ».
-3. **Choisir l'outil** : *unless* (si… ne), *because / so / that's why* (cause ↔ conséquence), *otherwise* (sinon).
+3. **Choisir l'outil** : *unless* (si… ne), *because / so / that's why* (cause ↔ conséquence), *otherwise / or* (sinon), *provided that / as long as* (à condition que), *in case* (au cas où), type 2 ou 3 pour un fait réel.
 4. **Relire** : temps conservés (*if / unless* + présent, *will* + infinitif) et sens inchangé.
 :::
 
 :::exemple Trois reformulations d'une même idée
 - *If you do not wear a raincoat, you will get wet.* → ***Unless** you wear a raincoat, you will get wet.*
-- *You do not wear a raincoat, so you will get wet.* → ***That's why** you will get wet.*
+- *You are not wearing a raincoat, so you will get wet.* → *You are not wearing a raincoat; **that's why** you will get wet.*
 - ***Wear a raincoat, otherwise** you will get wet.*
 :::
 
@@ -143,4 +175,6 @@ Ces trois mots relient une **cause** et une **conséquence**. Ils permettent de 
 - *Because* introduit la **cause**, *so* et *that's why* introduisent la **conséquence** : on ne les combine jamais.
 - *Otherwise* = **« sinon »** : impératif (ou phrase) + *otherwise* + conséquence avec *will*.
 - Après *if*, *unless* et dans la structure *otherwise*, le temps reste simple : **présent + will + infinitif**.
+- *Provided (that)* et *as long as* = à condition que ; *in case* = au cas où ; *without / but for* + nom = sans.
+- Fait réel présent → **type 2** (*If I had money, I could…*) ; fait réel passé → **type 3** (*If he hadn't been ill, he would have come*).
 - Reformuler, c'est changer les mots **sans changer le sens** : relis toujours les deux phrases à voix haute pour vérifier.

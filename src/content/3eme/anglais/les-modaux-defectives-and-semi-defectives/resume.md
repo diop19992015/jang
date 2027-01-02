@@ -21,8 +21,8 @@ objectifs:
 | Idée | Présent | Passé | Futur / infinitif |
 | --- | --- | --- | --- |
 | Capacité | **can** | **could** | **be able to** |
-| Permission (informel) | **can** | **could** | — |
-| Permission (poli) | **may / could** | **might** | — |
+| Permission (informel) | **can** | **could / was allowed to** | **will be allowed to** |
+| Permission (poli) | **may / could** | — | — |
 :::
 
 :::formule Obligation, interdiction, conseil
@@ -39,11 +39,12 @@ objectifs:
 | may / might | probabilité | *He **may** come.* — Il viendra peut-être. |
 | could | possibilité théorique | *She **could** be at home.* |
 | must | certitude déduite | *He’s not here; he **must** be at school.* |
+| can’t | impossibilité déduite | *It’s Sunday; she **can’t** be at school.* |
 :::
 
 :::formule Les semi-modaux
 **have to** (obligation), **ought to** (conseil), **used to** (habitude passée), **needn’t** (inutilité), **dare** (audace), **be able to** (capacité).
-Ils acceptent *to* et se conjuguent avec *do* : *Did you **use to** live in Saint-Louis?*
+La plupart se construisent avec *to* ; *have to* et *used to* se conjuguent avec *do* : *Did you **use to** live in Saint-Louis?*
 :::
 
 ## Méthode express

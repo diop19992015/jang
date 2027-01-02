@@ -36,7 +36,11 @@ objectifs:
 | --- | --- | --- |
 | Je décide en parlant | will | *I’m cold. I **will close** the window.* |
 | C’était mon plan | be going to | *I **am going to close** the window at 6.* |
-| C’est à l’horaire | présent simple | *The window cleaner **comes** at 9 tomorrow.* |
+| C’est à l’horaire | présent simple | *The school bus **comes** at 7 tomorrow.* |
+:::
+
+:::formule Autres formes
+*I’m meeting him at 5* (rendez-vous) · *The bus is about to leave* (futur immédiat) · *I will be taking my exam* (en cours dans le futur) · *They will have built the bridge by 2030* (terminé avant un moment futur).
 :::
 
 ## Méthode express
@@ -52,12 +56,12 @@ objectifs:
 2. ~~They going to play~~ → *They **are going to play***.
 3. ~~He is going to plays~~ → *He is going to **play***.
 4. *The train will leave at 9* pour un horaire officiel → préfère *The train **leaves** at 9* (valeur de programme).
-5. Oublier *won’t* pour la négation : ~~will not comes~~ → *won’t **come***.
+5. Ajouter un *-s* dans la négation : ~~will not comes~~ → *will not **come*** / *won’t **come***.
 :::
 
 ## Vocabulaire
 
-- **Will (heureux !)** : auxiliaire du futur, invariable après le sujet.
+- **Will** : auxiliaire du futur, invariable quel que soit le sujet.
 - **Be going to** : futur du projet, avec *be* conjugué (*am/is/are*).
 - **Base verbale** : infinitif sans *to* (*go, leave, start*).
 - **Prédiction** : dire ce qu’on pense qui va arriver (*I think it will…*).

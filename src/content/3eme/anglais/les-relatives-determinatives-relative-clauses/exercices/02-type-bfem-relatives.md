@@ -38,7 +38,7 @@ Le texte suivant est composé à la manière d’un sujet de BFEM.
 1. ***where*** — circonstance de lieu : *her grandmother was born **in the village*** → *where* (= *in which*).
 2. ***whose*** — possession : *the man’s son* → ***whose** son*.
 3. ***where*** / ***in which*** — lieu : *he had lived **in the house*** → *where*.
-4. ***which*** / ***that*** — chose et **COD** : *his family drew water **from the well*** ; la préposition *from* peut rester devant le relatif ou être oubliée à l’oral, mais on peut aussi écrire *the well **from which** his family drew water*.
+4. ***where*** (ou *from which*) — lieu : *his family drew water **from the well*** → *the well **where** / **from which** his family drew water*. Ici, ~~*which*~~ ou ~~*that*~~ seuls sont faux : *the well* n’est pas le COD de *drew* (le COD est *water*).
 5. ***why*** — raison : *Aminata decided to write a story **for this reason*** → *the reason **why***.
 
 **Partie B.**
@@ -46,13 +46,13 @@ Le texte suivant est composé à la manière d’un sujet de BFEM.
 6. ***I bought a book which / that was written by a Senegalese author.***
    Antécédent *a book* (chose) ; le relatif est **sujet** de *was written* → *which/that* obligatoire, pas de suppression.
 7. ***The pupils whose teacher had helped them a lot passed the exam.***
-   Possession : *their teacher* → *whose teacher* ; on peut aussi construire : *The pupils **that their teacher had helped**…* (COD), mais *whose* est la forme attendue ici.
+   Possession : *their teacher* → *whose teacher*. On pourrait aussi écrire *The pupils **(that) their teacher had helped a lot** passed the exam* (relatif COD, sans *them*), mais *whose* est la forme attendue ici.
 8. ***This is the school where I studied ten years ago.***
    Lieu : *I studied **in this school*** → *where* (variante correcte : *in which*). On ne peut pas écrire ~~*the school I studied*~~ : la préposition *in* est nécessaire.
 
 **Partie C.**
 
-9. **Oui** : le pronom remplace le COD de la relative — *I read **the book*** → *The book **(that) I read***. La suppression est possible car le relatif n’est pas sujet du verbe de la relative. (1 point : COD + suppression possible)
+9. **Non** : dans *I bought a book **which was written** by a Senegalese author*, le relatif est **sujet** de *was written* (*the book was written…*). Un relatif sujet ne se supprime jamais : ~~*a book was written by…*~~ n’a plus de sens. (1 point : fonction sujet + suppression impossible)
 10. ***whose*** exprime la **possession** (« dont ») : *the pupil’s teacher* → *whose teacher*. ***who’s*** est la contraction de *who is* ou *who has* : ~~*who’s teacher*~~ signifierait « le maître qui est… » et reste une faute d’orthographe. (1.5 points : valeur de *whose* + valeur de *who’s*)
 11. ***The village where I was born is near Thiès.*** (ou *The village **in which** I was born…*)
     Le relatif remplace une circonstance de **lieu** (*I was born **in the village***), donc il faut *where* et non *that*. (1 point)

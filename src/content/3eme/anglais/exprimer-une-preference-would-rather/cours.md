@@ -39,10 +39,10 @@ Les deux grandes familles à maîtriser au BFEM sont **would rather** et **prefe
 
 :::exemple Ma préférence
 - ***I’d rather stay** at home this weekend.* (Je préfère rester à la maison ce week-end.)
-- ***Moussa’d rather play** football than study.* (Moussa préfère jouer au football plutôt qu’étudier.)
+- *Moussa **would rather play** football than study.* (Moussa préfère jouer au football plutôt qu’étudier.)
 - ***We’d rather take** the bus to Saint-Louis.* (Nous préférerions prendre le bus pour Saint-Louis.)
 
-Attention : jamais de *to* après *rather* : ~~*I’d rather to stay*~~ est faux.
+Attention : jamais de *to* après *rather* : ~~*I’d rather to stay*~~ est faux. La contraction *’d* s’emploie surtout après un pronom (*I’d, she’d, we’d*) ; après un nom, on écrit *would* en entier (*Moussa would rather…*).
 :::
 
 :::erreur Pas de « to » après would rather
@@ -56,7 +56,7 @@ Pour comparer deux choix, on utilise **than** (que / plutôt que).
 :::formule Would rather … than
 **A would rather (do) X than (do) Y**
 - ***I’d rather walk** than **take** a taxi.* (Je préfère marcher plutôt que prendre un taxi.)
-- ***Aminata’d rather read** a book than **watch** TV.* (Aminata préfère lire un regarder la télé.)
+- *Aminata **would rather read** a book than **watch** TV.* (Aminata préfère lire un livre plutôt que regarder la télé.)
 - ***I’d rather revise** at the library than **stay** in the classroom.* (Je préfère réviser à la bibliothèque plutôt qu’en classe.)
 :::
 
@@ -71,13 +71,13 @@ Quand la personne qui préfère et la personne qui agit sont **différentes**, o
 :::formule Would rather + sujet + prétérit
 **A would rather (that) B + prétérit (ou had + V3)**
 - ***I’d rather you came** tomorrow.* (Je préférerais que tu viennes demain.)
-- *The **teacher’d rather the pupils sat** quietly.* (Le maître préfère que les élèves se tiennent tranquilles.)
-- ***I’d rather you had come** yesterday.* (Je préférerais que tu eusses été venu hier — regret.)
+- *The teacher **would rather the pupils sat** quietly.* (Le maître préférerait que les élèves se tiennent tranquilles.)
+- ***I’d rather you had come** yesterday.* (J’aurais préféré que tu viennes hier — regret sur le passé.)
 :::
 
 :::piege Deux structures, deux sens
 - *I’d rather **stay*** : **je** préfère rester (même sujet).
-- *I’d rather **you stayed*** : je préfère que **toi** restes (sujet différent + prétérit).
+- *I’d rather **you stayed*** : je préférerais que **tu** restes (sujet différent + prétérit).
 
 Compare : *I’d rather **go** now* (moi) vs *I’d rather **he went** now* (lui).
 :::
@@ -115,7 +115,7 @@ On peut aussi préférer **faire** quelque chose :
 **Sujet + would prefer + to + infinitif**
 **Sujet + would prefer + nom + to + nom**
 - *I **would prefer to stay** at home today.* (Je préférerais rester à la maison aujourd’hui.)
-- ***Would you prefer tea or coffee?*** (Préférez-vous le thé ou le café ?)
+- ***Would you prefer tea or coffee?*** (Préféreriez-vous du thé ou du café ?)
 - *She **would prefer** a window seat **to** a back seat.* (Elle préférerait un siège près de la fenêtre à un siège à l’arrière.)
 :::
 
@@ -132,7 +132,7 @@ On ne met pas ~~*I would prefer tea than coffee*~~ : c’est **to** après *pref
 | Structure | Construction | Exemple | Français |
 | --- | --- | --- | --- |
 | *would rather* | + infinitif **nu** | *I’d rather walk.* | Je préfère marcher. |
-| *would rather … than* | + infinitif nu de part et d’autre | *I’d rather walk than take a taxi.* | Je préfère marcher plutôt qu’un taxi. |
+| *would rather … than* | + infinitif nu de part et d’autre | *I’d rather walk than take a taxi.* | Je préfère marcher plutôt que prendre un taxi. |
 | *would rather* + sujet | + prétérit | *I’d rather you came.* | Je préférerais que tu viennes. |
 | *prefer* | + nom / **V-ing** + **to** | *I prefer tea to coffee.* | Je préfère le thé au café. |
 | *prefer* | + **to** + infinitif | *I prefer to walk.* | Je préfère marcher. |
@@ -145,7 +145,20 @@ On ne met pas ~~*I would prefer tea than coffee*~~ : c’est **to** après *pref
 3. Quel connecteur ? Comparaison avec *rather than* ou *than* (infinitif nu) ; comparaison avec *prefer* → **to**.
 :::
 
-## IV. Au BFEM : répondre à une question de préférence
+## IV. D’autres façons d’exprimer une préférence
+
+:::formule Like … better, instead of, had better
+- ***like X better than Y*** (aimer mieux X que Y) : *I **like** football **better than** basketball.* Jamais ~~*like better … to*~~.
+- ***instead of + V-ing*** (au lieu de) : *I walked to school **instead of taking** the bus.*
+- ***Would you rather … or …?*** pour proposer un choix : *Would you rather stay **or** go?* → *I’d rather stay.*
+- ***had better + base verbale*** (ce n’est pas une préférence, mais un **conseil fort** : « tu ferais mieux de ») : *You**’d better** revise tonight.* Négation : *You’d better **not** be late.*
+:::
+
+:::piege « ’d » : would ou had ?
+Devant *rather*, *’d* = **would** (*I’d rather*). Devant *better*, *’d* = **had** (*You’d better*). Les deux sont suivis de la base verbale sans *to*.
+:::
+
+## V. Au BFEM : répondre à une question de préférence
 
 :::exemple Une question et ses réponses
 ***What do you prefer to do during the holidays?***
@@ -173,3 +186,4 @@ Les trois réponses sont correctes ; *I’d rather* est la plus naturelle à l�
 - ***Prefer*** + nom / V-ing + **to** : *I prefer tea to coffee; I prefer swimming to football.*
 - ***Would prefer*** + **to** + infinitif (plus poli, plus hypothétique) : *I would prefer to stay.*
 - À l’écrit, la comparaison se fait toujours avec **to** après *prefer*, et avec **than** après *would rather*.
+- Autres tournures : *like X better than Y*, *instead of + V-ing* ; *had better* exprime un conseil.

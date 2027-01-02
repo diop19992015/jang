@@ -42,7 +42,8 @@ Reprends l’auxiliaire de la phrase de départ : *have/has/had*, *be* (am/is/ar
 | **At no time** | *At no time did they complain.* | négation temporelle |
 | **In no way** | *In no way is this acceptable.* | négation de manière |
 | **Under no circumstances** | *Under no circumstances may you leave.* | négation de condition |
-| **Neither… nor** | *Neither the teacher nor the pupils were late.* | négation double |
+| **Neither / Nor** (reprise) | *I can’t swim. — Neither can I.* | « moi non plus » |
+| **So** (reprise) | *I like rice. — So do I.* | « moi aussi » |
 :::
 
 :::remarque « Only » sujet : pas d’inversion

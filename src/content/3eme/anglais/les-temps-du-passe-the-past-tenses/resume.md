@@ -35,6 +35,12 @@ objectifs:
 | Action longue qui est interrompue | Prétérit continu | *We **were walking** home when it started to rain.* |
 :::
 
+:::formule Past perfect et used to
+- **Past perfect** = *had* + participe passé : action **antérieure** à une autre action passée → *When I arrived, the film **had started**.*
+- **Used to** + base verbale : habitude passée révolue → *I **used to live** in Ziguinchor.* (négation : *didn’t use to*)
+- Avec *since, for, yet*, on emploie le **present perfect** (*She has lived here since 2015*), jamais avec *yesterday* ou *ago*.
+:::
+
 :::formule Le couple incontournable
 $$
 \underbrace{\text{was/were + -ing}}_{\text{action longue}} \;+\; \underbrace{\text{did / prétérit simple}}_{\text{action brève}}
@@ -45,7 +51,7 @@ $$
 ## Méthode express
 
 1. Repérer les **marqueurs** : *yesterday, last year, …ago* → prétérit simple ; *while, when, at that moment* → prétérit continu.
-2. Prétérit simple : choisir **régulier (-ed)** ou **irregulier** (*went, wrote, bought*…).
+2. Prétérit simple : choisir **régulier (-ed)** ou **irrégulier** (*went, wrote, bought*…).
 3. Question/négation du prétérit simple : toujours ***did + base verbale*** (jamais *did went*).
 4. Prétérit continu : conjuguer ***was/were*** selon le sujet, puis ajouter **-ing**.
 5. Dans un récit : l’action longue au continu, l’action brève au simple.

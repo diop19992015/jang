@@ -16,7 +16,7 @@ indices:
 
 1. *My father bought a new radio.*
 2. *The BFEM starts next Monday.*
-3. *Because I missed the taxi.*
+3. *I arrived late because I missed the taxi.* (question sur la cause)
 4. *There are forty-five pupils in my class.*
 5. *It is my sister’s notebook.*
 6. *Yes, I have finished my homework.*
@@ -41,8 +41,8 @@ indices:
 
 1. ***What did my father buy?*** → *a new radio* (une chose) : *what* + inversion *did + sujet + base verbale (buy)*.
 2. ***When does the BFEM start?*** → *next Monday* (un temps) : *when*. Le verbe *starts* est au présent simple sans auxiliaire → *does + start* (base verbale, pas ~~*starts*~~).
-3. ***Why did you miss the taxi?*** → *Because…* répond toujours à *why*.
-4. ***How many pupils are there in your class?*** → *forty* (un nombre) : *how many + pluriel* + structure *there are* → *are there*.
+3. ***Why did you arrive late?*** → *because I missed the taxi* donne la cause : elle répond à *why*.
+4. ***How many pupils are there in your class?*** → *forty-five* (un nombre) : *how many + pluriel* + structure *there are* → *are there*.
 5. ***Whose notebook is it?*** → *my sister’s* (une possession) : *whose*.
 6. ***Have you finished your homework?*** → *Yes* : question fermée, aucun mot interrogatif ; l’auxiliaire *have* passe devant le sujet *you*.
 

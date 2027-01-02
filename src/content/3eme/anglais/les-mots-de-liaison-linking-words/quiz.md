@@ -178,3 +178,47 @@ Quels mots de liaison indiquent l'ordre chronologique ?
 - [ ] So, therefore, thus
 
 > Ils organisent un récit ou une recette étape par étape.
+
+## Question
+
+Complétez : « ___ the heavy rain, the match was cancelled. »
+
+- [ ] Because
+- [x] Because of
+- [ ] Although
+- [ ] So that
+
+> *The heavy rain* est un **groupe nominal** : la cause s'exprime avec **because of** (+ nom). *Because* demanderait une phrase complète (*Because it rained heavily…*).
+
+## Question
+
+Complétez : « Take an umbrella ___ it rains this afternoon. » (au cas où)
+
+- [ ] unless
+- [ ] otherwise
+- [x] in case
+- [ ] so
+
+> **In case** signifie « au cas où » : on prend un parapluie par précaution, s'il pleut. *Unless* signifie « sauf si ».
+
+## Question
+
+Complétez : « My brother likes football, ___ I prefer basketball. »
+
+- [ ] because
+- [x] whereas
+- [ ] so
+- [ ] in order to
+
+> **Whereas** (alors que, tandis que) oppose deux faits mis en parallèle : les goûts des deux frères sont différents. *Because* et *so* exprimeraient une cause et une conséquence.
+
+## Question
+
+Complétez : « In spite of ___ tired, Awa finished her homework. »
+
+- [ ] she was
+- [ ] be
+- [ ] to be
+- [x] being
+
+> *In spite of* est suivi d'un **nom** ou d'un verbe en **-ing** : *In spite of being tired…* On pourrait aussi écrire *Although she was tired…*

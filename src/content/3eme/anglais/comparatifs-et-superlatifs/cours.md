@@ -33,7 +33,7 @@ En anglais, un adjectif se décline en trois degrés :
 :::formule Deux formations du comparatif
 - **Adjectif court** (1 syllabe, ou 2 syllabes terminées par *-y*) → **adjectif + er + than**
   *tall → taller than*, *big → bigger than*, *happy → happier than*, *easy → easier than*
-- **Adjectif long** (2 syllabes ou plus) → **more + adjectif + than**
+- **Adjectif long** (2 syllabes ou plus, sauf ceux en *-y*) → **more + adjectif + than**
   *interesting → more interesting than*, *beautiful → more beautiful than*, *careful → more careful than*
 :::
 
@@ -46,7 +46,7 @@ En anglais, un adjectif se décline en trois degrés :
 
 :::exemple Comparatif de supériorité
 - *Moussa is taller than Ibrahima.* (Moussa est plus grand qu’Ibrahima.)
-- *The BFEM is more difficult than the test of 2nd grade.* (Le BFEM est plus difficile que l’épreuve de 2nde.)
+- *The BFEM is more difficult than the CFEE.* (Le BFEM est plus difficile que le CFEE.)
 - *This exercise is easier than the previous one.* (Cet exercice est plus facile que le précédent.)
 :::
 
@@ -54,8 +54,12 @@ En anglais, un adjectif se décline en trois degrés :
 On n’écrit jamais ~~*more taller*~~ ni ~~*most bigger*~~ : ~~*Moussa is more taller*~~ → ***Moussa is taller***. Le comparatif est déjà exprimé par *-er* **ou** par *more*, jamais les deux en même temps.
 :::
 
-:::remarque Attention à la consonne doublée
-Devant *-er*, on double la consonne finale des adjectifs courts : *big → bi**gg**er*, *hot → ho**tt**er*, *thin → thi**nn**er*. On ne double pas les adjectifs longs : *more beautiful*, jamais ~~*more beautifuller*~~.
+:::remarque Les changements d’orthographe devant -er et -est
+- **Une voyelle + une consonne** à la fin d’un mot d’une syllabe → on **double** la consonne : *big → bi**gg**er*, *hot → ho**tt**er*, *thin → thi**nn**er*, *sad → sa**dd**er*.
+- **Deux voyelles** ou **deux consonnes** à la fin → pas de doublement : *cheap → cheaper*, *tall → taller*, *small → smaller*, *long → longer*.
+- Adjectif terminé par **-e** → on ajoute seulement **-r** / **-st** : *nice → nicer → the nicest*, *large → larger*.
+- **Consonne + y** → **-ier** / **-iest** : *happy → happier → the happiest*, *easy → easier*.
+- Les adjectifs longs ne changent jamais : *more beautiful*, jamais ~~*more beautifuller*~~.
 :::
 
 ## Les irréguliers : good, bad, far
@@ -68,12 +72,12 @@ Certains adjectifs ne suivent aucune règle : il faut les apprendre par cœur.
 | good | better | best | bon, bien |
 | bad | worse | worst | mauvais |
 | far | farther / further | farthest / furthest | loin |
-| little | less | least | peu de, petit |
+| little | less | least | peu (de) |
 | many / much | more | most | beaucoup de |
 :::
 
 :::exemple Les irréguliers au quotidien
-- *My marks are better than last year.* (Mes notes sont meilleures que l’an dernier.)
+- *My marks are better than last year’s.* (Mes notes sont meilleures que celles de l’an dernier.)
 - *The weather in Saint-Louis was worse than expected.* (Le temps à Saint-Louis était pire que prévu.)
 - *This is the best composition of the class.* (C’est la meilleure composition de la classe.)
 :::
@@ -114,8 +118,13 @@ Le superlatif est toujours précédé de **the** (article défini), puis suivi d
 :::
 
 :::exemple Superlatif en contexte
-- *August is the hottest month in Senegal.* (Août est le mois le plus chaud au Sénégal.)
+- *Dakar is the biggest city in Senegal.* (Dakar est la plus grande ville du Sénégal.)
+- *Saint-Louis is one of the oldest cities in West Africa.* (Saint-Louis est l’une des plus anciennes villes d’Afrique de l’Ouest.)
 - *This is the most difficult exercise of the BFEM.* (C’est l’exercice le plus difficile du BFEM.)
+:::
+
+:::formule « One of the » + superlatif
+**one of the + superlatif + nom au pluriel** : *one of the best pupils*, *one of the most beautiful beaches*. Le nom est **toujours au pluriel** : ~~*one of the best pupil*~~.
 :::
 
 ## Comparer des adverbes
@@ -131,12 +140,22 @@ Le superlatif est toujours précédé de **the** (article défini), puis suivi d
 - *He did well; his friend did better.* (Il a bien fait ; son ami a mieux fait.)
 :::
 
+## D’autres structures de comparaison
+
+:::formule Structures utiles
+- **Renforcer un comparatif** : *much / far / a lot + comparatif* → *Dakar is **much** bigger than Thiès.* (beaucoup plus grande). On ne dit pas ~~*very bigger*~~.
+- **Infériorité avec not as … as** (très courant) : *Thiès is **not as** big **as** Dakar.* (Thiès n’est pas aussi grande que Dakar.)
+- **Progression** : *comparatif + and + comparatif* → *It is getting **hotter and hotter**.* (de plus en plus chaud) ; *more and more difficult* (de plus en plus difficile).
+- **Progression parallèle** : *the + comparatif …, the + comparatif …* → ***The more** you read, **the better** you write.* (Plus tu lis, mieux tu écris.)
+- **Identité / différence** : *the same as* (le même que), *different from* (différent de) → *My bag is the same as yours.*
+:::
+
 ## Méthode : bien choisir sa structure
 
 :::methode Répondre en 4 étapes
 1. Repère l’**adjectif ou l’adverbe** à comparer.
 2. Pose la question : plus ? moins ? aussi ? autant ?
-3. Plus → *-er/er* ou *more … than* ; moins → *less … than* ; aussi → *as … as* ; le plus → *the -est* ou *the most*.
+3. Plus → *-er* ou *more … than* ; moins → *less … than* ou *not as … as* ; aussi → *as … as* ; le plus → *the -est* ou *the most*.
 4. Vérifie les irréguliers : *good/better/best*, *bad/worse/worst*, *far/farther/farthest*.
 :::
 
@@ -152,7 +171,9 @@ Le superlatif est toujours précédé de **the** (article défini), puis suivi d
 
 - Comparatif de supériorité : **-er + than** (adjectif court) ou **more + adjectif + than** (adjectif long).
 - Irréguliers : **good → better → best**, **bad → worse → worst**, **far → farther → farthest**, **little → less → least**, **many/much → more → most**.
-- Égalité : **as + adjectif + as** ; infériorité : **less + adjectif + than**.
+- Égalité : **as + adjectif + as** ; infériorité : **less + adjectif + than** ou **not as + adjectif + as**.
+- Orthographe : *big → bigger* (consonne doublée), *nice → nicer*, *happy → happier*.
+- Autres structures : *much bigger*, *hotter and hotter*, *the more …, the better …*, *one of the best + pluriel*.
 - Superlatif : **the + -est** ou **the most + adjectif**, suivi de **in** (lieu) ou **of** (groupe).
 - Les adverbes se comparent avec **more** (*more quickly*) ou en irrégulier (*better, worse, faster*).
 - Jamais de double marque de comparaison et toujours **than** après le comparatif.

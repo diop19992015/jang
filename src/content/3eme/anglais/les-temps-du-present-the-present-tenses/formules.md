@@ -44,7 +44,8 @@ $$
 | --- | --- |
 | Règle générale : **-ing** | *play → playing*, *revise → revising* |
 | Finale *-e* muet : on la supprime | *write → writing*, *make → making*, *live → living* |
-| Consonne + voyelle + consonne : on double | *sit → sitting*, *run → running*, *stop → stopping*, *swim → swimming* |
+| Consonne + voyelle + consonne (syllabe accentuée) : on double | *sit → sitting*, *run → running*, *stop → stopping*, *swim → swimming* |
+| Finale *-ie* → **-ying** | *lie → lying*, *die → dying* |
 
 ## Marqueurs temporels
 
@@ -77,6 +78,19 @@ La phrase peut ne contenir aucun marqueur. Dans ce cas, on se pose la question c
 
 :::remarque Certains verbes changent de sens
 Avec *have/see/feel/taste*, le continu est possible quand il y a **action** : *I **have** a car* (posséder) mais *I **am having** lunch* (prendre un repas) ; *I **see** a bird* (voir) mais *I **am seeing** the doctor* (rendre visite au médecin).
+:::
+
+## Present perfect — conjugaison
+
+| Personne | Affirmation | Négation | Question |
+| --- | --- | --- | --- |
+| I / you / we / they | I have (I’ve) worked | I have not (haven’t) worked | Have you worked? |
+| he / she / it | he has (he’s) worked | he has not (hasn’t) worked | Has he worked? |
+
+:::formule Marqueurs du present perfect
+- *since* + point de départ (*since 2015*) / *for* + durée (*for two years*)
+- *ever, never, just, already, yet*
+- Jamais : *yesterday, last week, ago, in 2019* → prétérit simple.
 :::
 
 ## Choisir le bon temps — résumé en une phrase

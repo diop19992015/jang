@@ -24,7 +24,7 @@ Le **discours direct** (*direct speech*) reproduit les paroles **telles quelles*
 - *The pupils asked, “Did we pass?”* (Les élèves ont demandé : « Avons-nous réussi ? »)
 :::
 
-Le **discours rapporté** (*reported speech*) raconte la même chose **sans guillemets**, avec un verbe introducteur et un changement de point de vue : ce n’est plus « je » de l’interlocuteur, mais « il » du narrateur.
+Le **discours rapporté** (*reported speech*) raconte la même chose **sans guillemets**, avec un verbe introducteur et un changement de point de vue : le « je » de la personne qui parlait devient « il » ou « elle » dans la bouche du narrateur.
 
 :::exemple Discours rapporté
 - *The teacher **told** Aminata **to close** the window.* (Le maître a dit à Aminata de fermer la fenêtre.)
@@ -63,10 +63,24 @@ Quand le verbe de parole est au **passé** (*said, told, asked*), les temps de l
 | will | would | *“I **will come**.”* | *He said he **would come**.* |
 | can | could | *“I **can** swim.”* | *She said she **could** swim.* |
 | must | had to | *“You **must** revise.”* | *He said I **had to** revise.* |
+| may | might | *“It **may** rain.”* | *She said it **might** rain.* |
+| shall | should | *“Shall I help?”* | *He asked if he **should** help.* |
+| past continuous | past perfect continuous | *“I **was sleeping**.”* | *He said he **had been sleeping**.* |
+| past perfect | past perfect (inchangé) | *“I **had left**.”* | *She said she **had left**.* |
 | am / is | was | *“I **am** ready.”* | *She said she **was** ready.* |
 | are | were | *“We **are** here.”* | *They said they **were** here.* |
 | do / does | did | *“I **do** my homework.”* | *He said he **did** his homework.* |
 | has / have | had | *“She **has** left.”* | *He said she **had** left.* |
+:::
+
+:::remarque Ce qui ne recule pas
+*would, could, should, might* et le *past perfect* restent **inchangés** : ils ne peuvent pas reculer davantage. *“I could help,” he said.* → *He said he **could** help.*
+:::
+
+:::formule Verbe introducteur au présent : pas de décalage
+Si le verbe de parole est au **présent** (*says, tells, asks*), les temps **ne changent pas** : seuls les pronoms s’adaptent.
+- *“I am tired,” she says.* → *She **says** (that) she **is** tired.*
+- *“I will come,” he says.* → *He **says** he **will** come.*
 :::
 
 :::remarque Le repère « would » du futur
@@ -156,7 +170,7 @@ La négation se place **avant l’infinitif** : ~~*told me to not go*~~ → *tol
 | *order* | ordered + personne + to + V | *The teacher ordered us to sit down.* |
 | *advise* | advised + personne + to + V | *The doctor advised him to rest.* |
 | *warn* | warned + personne + to + V | *She warned us not to touch the wires.* |
-| *invite* | invited + personne + to + V | *They invited me to the ceremony.* |
+| *invite* | invited + personne + to + V | *They invited me to attend the ceremony.* |
 | *beg* | begged + personne + to + V | *The child begged his mother to stay.* |
 | *promise* | promised (+ personne) + to + V | *He promised to help me.* |
 :::
@@ -170,7 +184,7 @@ La négation se place **avant l’infinitif** : ~~*told me to not go*~~ → *tol
 :::methode Transformer une phrase en discours rapporté
 1. **Repérer le verbe introducteur** et le mettre au passé si le contexte l’exige (*says* → *said*, *asks* → *asked*).
 2. **Choisir le bon connecteur** : affirmation → *that* (facultatif) ; question fermée → *if / whether* ; question ouverte → le mot interrogatif ; impératif → *to* + infinitif.
-3. **Replacer les pronoms** : *I* → *he / she*, *you* → *I / we / they*, *my* → *his / her*, *our* → *their*.
+3. **Replacer les pronoms** selon qui parle et à qui : *I* → *he / she*, *you* → *I / we / they*, *my* → *his / her*, *our* → *their*.
 4. **Appliquer le décalage des temps** (un cran en arrière) et les mots de temps / lieu (*tomorrow* → *the next day*, *here* → *there*).
 5. **Remettre l’ordre direct** dans les questions et relire la phrase : plus de guillemets, plus d’inversion.
 :::
@@ -201,5 +215,6 @@ Rapporté :
 - Question fermée : *asked* + **if / whether** + phrase affirmative (sans inversion).
 - Question ouverte : *asked* + **mot interrogatif** + phrase affirmative.
 - Impératif : *told / asked / ordered* + personne + **to + infinitif** (ou **not to** pour la négation).
-- Les temps **reculent d’un cran** (*will → would, am → was, missed → had missed*), et les mots aussi (*tomorrow → the next day, here → there*).
+- Les temps **reculent d’un cran** (*will → would, am → was, missed → had missed, may → might*), et les mots aussi (*tomorrow → the next day, here → there*).
+- Pas de décalage si le verbe introducteur est au **présent** (*she says*) ou si la phrase exprime une vérité générale.
 - *say* + chose, *tell* + personne : c’est la règle qui rapporte le plus de points.

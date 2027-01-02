@@ -34,7 +34,7 @@ Complétez : « It never rains in the dry season. I wish it ______ soon. »
 - [x] would
 - [ ] has rained
 
-> On veut que la situation **change à l’avenir** : on utilise alors *wish + would + infinitif* (*I wish it would rain soon* = j’aimerait qu’il pleuve enfin). *Will* ne peut jamais suivre *wish*.
+> On veut que la situation **change à l’avenir** : on utilise alors *wish + would + infinitif* (*I wish it would rain soon* = j’aimerais qu’il pleuve enfin). *Will* ne peut jamais suivre *wish*.
 
 ## Question
 
@@ -178,3 +178,47 @@ Complétez : « If only it ___ raining! »
 - [ ] has stopped
 
 > *If only + would* : souhait d'un changement que l'on ne contrôle pas.
+
+## Question
+
+Complétez : « I ___ you pass the BFEM. Good luck! » (souhait possible)
+
+- [ ] wish
+- [x] hope
+- [ ] regret
+- [ ] would rather
+
+> Le succès est **possible** : on exprime un espoir réaliste avec **hope** (*I hope you pass / you will pass*). *Wish* exprimerait un souhait irréel.
+
+## Question
+
+Reformulez avec *wish* : « I don't have a computer. »
+
+- [ ] I wish I have a computer.
+- [ ] I wish I will have a computer.
+- [x] I wish I had a computer.
+- [ ] I wish I had had a computer.
+
+> Réalité **présente** → *wish* + prétérit : *I wish I had a computer* (je voudrais avoir un ordinateur). *Had had* porterait sur le passé.
+
+## Question
+
+Reformulez avec *should have* : « I regret not calling my grandmother yesterday. »
+
+- [ ] I should call my grandmother yesterday.
+- [x] I should have called my grandmother yesterday.
+- [ ] I should had called my grandmother yesterday.
+- [ ] I should have call my grandmother yesterday.
+
+> Le regret porte sur le **passé** : *should have* + **participe passé** (*called*) = « j'aurais dû appeler ».
+
+## Question
+
+Complétez : « It's late. It's time you ___ to bed. »
+
+- [ ] go
+- [ ] will go
+- [x] went
+- [ ] have gone
+
+> *It's time* + sujet + **prétérit** : *It's time you went to bed* (Il est temps que tu ailles te coucher). Le prétérit a ici un sens présent.

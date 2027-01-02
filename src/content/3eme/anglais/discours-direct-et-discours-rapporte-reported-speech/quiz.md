@@ -34,7 +34,7 @@ Comment rapporter : « Don’t be late, » the teacher said to us ?
 - [ ] The teacher asked us don’t be late.
 - [ ] The teacher told us to not be late.
 
-> Une impératif devient **told / asked + personne + to + infinitif** ; la négation se place **avant l’infinitif** : *not to be late*. Les propositions ~~*to not be*~~ et ~~*don’t be*~~ ne sont pas admises dans cette structure.
+> Un impératif devient **told / asked + personne + to + infinitif** ; la négation se place **avant l’infinitif** : *not to be late*. Les propositions ~~*to not be*~~ et ~~*don’t be*~~ ne sont pas admises dans cette structure.
 
 ## Question
 
@@ -178,3 +178,47 @@ Que devient *must* (obligation) au discours rapporté au passé ?
 - [ ] may
 
 > *« You must study »* → *He said I had to study.*
+
+## Question
+
+Rapportez : « I am hungry, » she says. (verbe introducteur au présent)
+
+- [x] She says she is hungry.
+- [ ] She says she was hungry.
+- [ ] She said she is hungry.
+- [ ] She says she had been hungry.
+
+> Le verbe introducteur *says* est au **présent** : il n'y a **pas de décalage** des temps. Seul le pronom change (*I → she*) : *She says she is hungry.*
+
+## Question
+
+Rapportez : « It may rain this afternoon, » the teacher said.
+
+- [ ] The teacher said it may rain that afternoon.
+- [x] The teacher said it might rain that afternoon.
+- [ ] The teacher said it would rain this afternoon.
+- [ ] The teacher told it might rain that afternoon.
+
+> Avec un verbe introducteur au passé, *may* devient **might**, et *this* devient *that*. *Told* exige une personne après lui (*told us*).
+
+## Question
+
+Rapportez : « I saw Moussa yesterday, » Awa said.
+
+- [ ] Awa said she saw Moussa yesterday.
+- [ ] Awa said she has seen Moussa the day before.
+- [x] Awa said she had seen Moussa the day before.
+- [ ] Awa said she had seen Moussa the next day.
+
+> Le prétérit *saw* recule au past perfect **had seen**, et *yesterday* devient **the day before** (la veille). *The next day* signifie « le lendemain ».
+
+## Question
+
+Complétez : « The headmaster ___ the parents that the school would close early. »
+
+- [ ] said
+- [x] told
+- [ ] asked
+- [ ] spoke
+
+> Le verbe est suivi d'une **personne** (*the parents*) puis de *that* : on emploie **tell** → *told the parents that…* On dirait *said that…* sans la personne, ou *said to the parents that…*

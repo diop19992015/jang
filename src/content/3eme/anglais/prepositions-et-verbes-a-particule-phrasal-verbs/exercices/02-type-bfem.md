@@ -14,14 +14,14 @@ Le texte suivant est composé à la manière d’un sujet de BFEM.
 
 « The new school year began (1) ___ September. Every morning, Khady (2) ___ (get up) at six o’clock and helps her mother. She always (3) ___ (look after) her little brother (4) ___ her parents are at work. At half past seven, she puts (5) ___ her school uniform and leaves home. One day, the school bus (6) ___ (break down) (7) ___ the road, and the pupils had to walk (8) ___ school. »
 
-**Partie A.** Complétez le texte : cases (1), (3), (6) par le verbe à particule ou la forme qui convient (mettez le verbe entre parenthèses au temps exigé), cases (2), (4), (5), (7), (8) par une préposition. (8 × 0,5 point = 4 points)
+**Partie A.** Complétez le texte : cases (2), (3), (6) en mettant le verbe entre parenthèses au temps exigé ; cases (1), (5), (7), (8) par une préposition ou une particule ; case (4) par un mot de liaison de temps. (8 × 0,5 point = 4 points)
 
 **Partie B.** Transformez les phrases comme dans l’exemple.
 
 *Example : She cooks the meal. → She cooks it.*
 
 9. *Turn on the radio, please.* (à la forme négative, avec le pronom *it*) (1,5 point)
-10. *Aminata looks after her little sister every afternoon.* (question portant sur *her little sister*) (1,5 point)
+10. *Aminata looks after her little sister every afternoon.* (question portant sur *her little sister*, avec *Who*) (1,5 point)
 11. *The pupils took off their shoes before entering the mosque.* (avec le pronom *them*) (1 point)
 
 **Partie C.** Questions de grammaire. (4 points)
@@ -46,7 +46,7 @@ Le texte suivant est composé à la manière d’un sujet de BFEM.
 **Partie B.**
 
 9. ***Don’t turn it on.*** — l’impératif négatif se forme avec *Don’t* + verbe à la base, et le pronom *it* se place **entre** le verbe et la particule. (1,5 point : impératif négatif *Don’t* + pronom au milieu : ~~*Don’t turn on it*~~.)
-10. ***What does Aminata look after every afternoon?*** — *look after* est inséparable mais la question porte sur le COD placé après la particule : *does + sujet + verbe simple + COD*. (1,5 point : auxiliaire *does*, retour au verbe simple *look*, COD interrogatif *what*.)
+10. ***Who does Aminata look after every afternoon?*** — la question porte sur une **personne** complément (*her little sister*) → *Who* (ou, plus soutenu, *Whom*) ; *look after* est inséparable, la particule reste donc collée au verbe, en fin de question. (1,5 point : mot interrogatif *Who*, auxiliaire *does*, base verbale *look after*.)
 11. ***The pupils took them off.*** — *take off* est séparable et le pronom COD se place **entre** le verbe et la particule : ~~*took off them*~~. (1 point)
 
 **Partie C.**
@@ -56,5 +56,5 @@ Le texte suivant est composé à la manière d’un sujet de BFEM.
 14. ***at night*** est une locution figée où la nuit est traitée comme un **moment précis** → *at* ; ***in the morning*** désigne une **partie du jour**, un espace de temps plus large → *in* ; ***on Monday*** porte sur un **jour** → *on*. (1,5 point : les trois catégories bien distinguées : moment précis / partie du jour / jour.)
 
 :::piege Attention au temps du récit
-Tout le texte est au passé simple sauf *Every morning* (habitude au présent) : *broke down* au passé, mais *gets up* et *looks after* au présent. Un seul *got up* ou *broke down* au présent ferait perdre le point de la case correspondante.
+Le texte mélange deux temps : les habitudes (*Every morning*, *always*) sont au **présent simple** (*gets up*, *looks after*), l’événement unique (*One day*) est au **prétérit** (*broke down*). Écrire ~~*got up*~~ pour l’habitude ou ~~*breaks down*~~ pour l’événement ferait perdre le point de la case.
 :::

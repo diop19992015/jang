@@ -38,7 +38,9 @@ Le test : remplace le groupe par un nom (*Football is good for your health*) : s
 :::remarque Gérondif, infinitif ou subordonnée ?
 - Gérondif : *I like **reading**.* (comme un nom)
 - Infinitif : *I like **to read**.* (après certains verbes)
-- Subordonnée complète : *I like **reading because it is useful**.* (le gérondif peut avoir son propre sujet : *his reading, the pupils’ reading*)
+- Subordonnée : *I like it **when I read** in the evening.* (avec un sujet et un verbe conjugué)
+
+Le gérondif peut aussi avoir son propre « sujet », sous la forme d’un possessif : *I don’t like **his shouting**.* (Je n’aime pas qu’il crie.)
 :::
 
 ## Les fonctions du gérondif
@@ -50,13 +52,13 @@ Le gérondif remplit dans la phrase les mêmes fonctions qu’un nom.
 | --- | --- | --- |
 | **Sujet** | ***Reading** improves your English.* | Lire améliore ton anglais. |
 | **COD** du verbe | *I **enjoy swimming**.* | J’aime nager. |
-| **Complément de préposition** | *He is **good at maths**.* / *We went **without eating**.* | Il est fort en maths. / Nous sommes allés sans manger. |
+| **Complément de préposition** | *He is **good at drawing**.* / *We left **without eating**.* | Il est doué pour le dessin. / Nous sommes partis sans manger. |
 | **Attribut / après « be »** | *My hobby is **drawing**.* | Mon passe-temps, c’est dessiner. |
 :::
 
 :::exemple Le gérondif sujet
 - ***Travelling** makes me happy.* (Voyager me rend heureux.)
-- ***Getting up** early is not easy.* (Se tôt lever n’est pas facile.)
+- ***Getting up** early is not easy.* (Se lever tôt n’est pas facile.)
 - *In Senegal, **speaking** English is useful for the BFEM.* (Au Sénégal, parler l’anglais est utile pour le BFEM.)
 
 Le gérondif sujet est toujours **singulier** : *Reading is…* (et non ~~*Reading are*~~).
@@ -74,7 +76,7 @@ Le gérondif sujet est toujours **singulier** : *Reading is…* (et non ~~*Readi
 | **It’s no use + -ing** | *It’s no use **crying**.* (Ça ne sert à rien de pleurer.) |
 | **It’s worth + -ing** | *The book is worth **reading**.* (Le livre vaut la peine d’être lu.) |
 | **can’t help + -ing** | *I can’t help **laughing**.* (Je ne peux pas m’empêcher de rire.) |
-| **be busy + -ing** | *She is busy **preparing** dinner.* (Elle s’active à préparer le dîner.) |
+| **be busy + -ing** | *She is busy **preparing** dinner.* (Elle est occupée à préparer le dîner.) |
 | **feel like + -ing** | *I feel like **swimming**.* (J’ai envie de nager.) |
 | **be used to + -ing** | *He is used to **getting** up early.* (Il est habitué à se lever tôt.) |
 | **How/What about + -ing ?** | ***How about going** to the beach?* (Et si on allait à la plage ?) |
@@ -93,7 +95,7 @@ Le gérondif sujet est toujours **singulier** : *Reading is…* (et non ~~*Readi
 
 - *I **enjoy learning** English.* (J’aime apprendre l’anglais.)
 - *They **avoided talking** about the exam.* (Ils ont évité de parler de l’examen.)
-- *Would you **mind opening** the window?* (Est-ce que tu voudrais ouvrir la fenêtre ?)
+- *Would you **mind opening** the window?* (Cela te dérangerait-il d’ouvrir la fenêtre ?)
 :::
 
 :::formule Les verbes suivis de l’infinitif (to + V)
@@ -104,13 +106,14 @@ Le gérondif sujet est toujours **singulier** : *Reading is…* (et non ~~*Readi
 - *We **hope to visit** Saint-Louis next year.* (Nous espérons visiter Saint-Louis l’an prochain.)
 :::
 
-:::formule Des verbes acceptent les deux : stop, remember, forget, try, go on, regret, begin, start, like, love, hate, prefer
+:::formule Des verbes acceptent les deux : stop, remember, forget, try, go on, begin, start, like, love, hate, prefer
 | Verbe | + -ing | + to |
 | --- | --- | --- |
 | **stop** | *He **stopped smoking**.* (Il a arrêté de fumer.) | *He **stopped to smoke**.* (Il s’est arrêté **pour** fumer.) |
 | **remember** | *I **remember locking** the door.* (Je me souviens d’avoir verrouillé.) | *I **remembered to lock** the door.* (Je me suis souvenu de verrouiller — et je l’ai fait.) |
-| **forget** | *Don’t **forget writing** to me.* (N’oublie pas de m’écrire — usage rare, anglais familier) | *Don’t **forget to write** to me.* (N’oublie pas de m’écrire.) |
-| **try** | *Try **using** a dictionary.* (Essaie d’utiliser un dictionnaire.) | *I **tried to open** it.* (J’ai essayé de l’ouvrir.) |
+| **forget** | *I’ll never **forget seeing** the sea for the first time.* (Je n’oublierai jamais le jour où j’ai vu la mer — souvenir d’une action faite.) | *Don’t **forget to write** to me.* (N’oublie pas de m’écrire — action à faire.) |
+| **try** | *Try **using** a dictionary.* (Essaie donc avec un dictionnaire, pour voir si ça marche — tester un moyen.) | *I **tried to open** it.* (J’ai essayé de l’ouvrir — faire un effort.) |
+| **begin / start** | *It **started raining**.* | *It **started to rain**.* (Il a commencé à pleuvoir : même sens.) |
 | **go on** | *He **went on talking**.* (Il a continué de parler.) | *He **went on to explain** the rule.* (Il a ensuite expliqué la règle.) |
 | **like / love / hate / prefer** | *I **like swimming**.* (J’aime nager.) | *I **like to swim** early.* (J’aime nager tôt.) |
 :::
@@ -159,7 +162,7 @@ Une préposition est **toujours** suivie d’un nom ou d’un gérondif, jamais 
 :::
 
 :::piege « Be + adjectif + préposition » oublie souvent son -ing
-Les groupes *be interested **in**, be good **at**, be afraid **of**, be tired **of**, be used **to**, be busy **with**, be fond **of**, be capable **of*** se terminent par une préposition : ils exigent un nom ou un gérondif : *interested **in learning***, pas ~~*interested in learn*~~ ni ~~*interested to learn*~~.
+Les groupes *be interested **in**, be good **at**, be afraid **of**, be tired **of**, be used **to**, be proud **of**, be fond **of**, be capable **of*** se terminent par une préposition : ils exigent un nom ou un gérondif : *interested **in learning***, pas ~~*interested in learn*~~ ni ~~*interested to learn*~~.
 :::
 
 ## Ce qu’il faut retenir

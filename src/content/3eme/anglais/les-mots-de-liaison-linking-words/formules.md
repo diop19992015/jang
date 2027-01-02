@@ -7,12 +7,14 @@
 | Addition simple | *and, also, as well as* | *He plays football **and** basketball.* |
 | Addition (soutenu) | *moreover, furthermore, in addition, what is more* | ***Moreover,** the room was clean.* |
 | Énumération | *first, second, then, next, after that, finally* | ***First** work, **then** play.* |
+| Exemple | *for example, for instance, such as* | *Sports **such as** football are popular.* |
+| Conclusion | *in conclusion, to sum up* | ***In conclusion**, we must protect nature.* |
 
 ### Temps et simultanéité
 
 | Fonction | Mots de liaison | Exemple |
 | --- | --- | --- |
-| Avant | *before, until, up to* | *Finish **before** the bell rings.* |
+| Avant | *before, until* | *Finish **before** the bell rings.* |
 | Après | *after, afterwards, then, later* | ***After** lunch, we revised.* |
 | En même temps | *while, when, as, meanwhile* | ***While** I cooked, she read.* |
 | Dès que | *as soon as, once* | ***As soon as** he arrived, we left.* |
@@ -56,7 +58,7 @@ $$
 $$
 \text{because of / in spite of / despite} + \text{nom ou verbe en -ing}
 $$
-Exemples : *because he was late* / *because of his lateness* ; *although it rained* / *in spite of the rain* / *in spite of raining*.
+Exemples : *because he was late* / *because of his lateness* ; *although he was tired* / *in spite of his tiredness* / *in spite of being tired*.
 :::
 
 :::remarque *However* n’est pas *but*

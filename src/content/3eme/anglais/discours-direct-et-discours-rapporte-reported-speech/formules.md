@@ -73,7 +73,9 @@
 :::
 
 :::remarque Quand on ne change rien
-Les vérités générales et les faits toujours vrais gardent leur temps : *“The earth goes round the sun,” he said.* → *He said that the earth **goes** round the sun.* De même, si la parole vient de se faire, le décalage est facultatif : *He said he **is** here (now)* reste acceptable.
+Les vérités générales et les faits toujours vrais gardent leur temps : *“The earth goes round the sun,” he said.* → *He said that the earth **goes** round the sun.* De même, si la parole vient de se faire et reste vraie, le décalage est facultatif : *He said he **is** here (now)* reste acceptable.
+
+Si le verbe introducteur est au **présent** (*says*), on ne décale pas : *“I am hungry,” he says.* → *He says he **is** hungry.*
 :::
 
 ## Les verbes introducteurs
@@ -86,7 +88,7 @@ Les vérités générales et les faits toujours vrais gardent leur temps : *“T
 | *order* | ordered + personne + to + V | *The teacher ordered us to sit down.* |
 | *advise* | advised + personne + to + V | *The doctor advised him to rest.* |
 | *warn* | warned + personne (not) to + V | *She warned us not to go out.* |
-| *invite* | invited + personne + to + V | *They invited me to the ceremony.* |
+| *invite* | invited + personne + to + V | *They invited me to attend the ceremony.* |
 | *beg* | begged + personne + to + V | *He begged his mother to stay.* |
 | *promise* | promised (+ personne) + to + V | *She promised to help us.* |
 | *refuse* | refused + to + V | *He refused to answer.* |

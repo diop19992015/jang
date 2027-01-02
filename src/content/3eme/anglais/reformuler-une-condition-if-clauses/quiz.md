@@ -178,3 +178,47 @@ Reformulez : « If you are tired, you should rest. »
 - [ ] If you were tired, you should rested.
 
 > On peut placer la proposition en *if* après la principale sans changer le sens.
+
+## Question
+
+Reformulez avec *if* : « She is ill, so she can't come to school. »
+
+- [ ] If she is ill, she can't come to school.
+- [ ] If she wasn't ill, she can come to school.
+- [x] If she weren't ill, she could come to school.
+- [ ] If she hadn't been ill, she could come to school.
+
+> Le fait est **présent** (*she is ill*) : on imagine le contraire avec le **type 2** : *if* + prétérit (*weren't*), *could* + base verbale.
+
+## Question
+
+Reformulez avec *unless* : « If you don't water the plants, they will die. »
+
+- [ ] Unless you don't water the plants, they will die.
+- [x] Unless you water the plants, they will die.
+- [ ] Unless you water the plants, they won't die.
+- [ ] Unless you will water the plants, they will die.
+
+> *Unless* = *if… not* : on supprime la négation et on garde la conséquence telle quelle.
+
+## Question
+
+Reformulez avec *or* : « If you don't leave now, you will miss the train. »
+
+- [x] Leave now, or you will miss the train.
+- [ ] Leave now, or you won't miss the train.
+- [ ] Don't leave now, or you will miss the train.
+- [ ] You leave now or miss the train will.
+
+> Impératif + **or** (sinon) + conséquence : *Leave now, or you will miss the train.* C'est l'équivalent de *otherwise*.
+
+## Question
+
+Complétez : « You can borrow my bike ___ you bring it back tonight. » (à condition que)
+
+- [ ] unless
+- [ ] in case
+- [x] provided that
+- [ ] otherwise
+
+> *Provided that* (ou *as long as*) = **à condition que**. *Unless* voudrait dire « sauf si » et *in case* « au cas où ».

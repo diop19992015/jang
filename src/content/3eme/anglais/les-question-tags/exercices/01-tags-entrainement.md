@@ -27,7 +27,7 @@ indices:
 
 11. « You have a sister, haven’t you ? » — Oui. → ………
 12. « They arrived late, didn’t they ? » — Non. → ………
-13. « She can’t drive, can she ? » — Oui, elle peut. → ………
+13. « She can’t drive, can she ? » — (En réalité, elle sait conduire.) → ………
 
 ## Solution
 
@@ -42,13 +42,13 @@ indices:
 7. Open your exercise book, **will you** ? → impératif positif → *will you*.
 8. Let’s revise for the BFEM, **shall we** ? → *Let’s* (proposition partagée) → *shall we*.
 9. Nobody answered the question, **did they** ? → *nobody* est un mot négatif et devient *they* → tag **positif** *did they*.
-10. I am your friend, **aren’t I** ? → cas particulaire : *amn’t* n’existe pas, on écrit *aren’t I*.
+10. I am your friend, **aren’t I** ? → cas particulier : *amn’t* n’existe pas, on écrit *aren’t I*.
 
 **B. Réponses courtes**
 
 11. **Yes, I have.** → réponse affirmative = sujet + auxiliaire positif (*have*).
 12. **No, they didn’t.** → réponse négative = sujet + auxiliaire négatif (*didn’t*).
-13. **Yes, she can.** → le tag négatif (*can’t*) ne change rien à la règle : *Yes* + forme positive.
+13. **Yes, she can.** → la phrase est négative, mais elle est **fausse** (elle sait conduire) : on répond *Yes* + forme positive. En français, on dirait « **Si**, elle sait conduire ».
 
 :::remarque Contrôle rapide
 Relis chaque tag en le détachant de la phrase : le pronom doit correspondre au sujet et l’auxiliaire au temps du verbe. Si la phrase change de temps, le tag change aussi : *She works…, doesn’t she ?* / *She worked…, didn’t she ?*

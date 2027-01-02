@@ -34,10 +34,11 @@ $$
 
 :::formule Les restrictifs avec only
 - *Only then did I understand.* (C’est seulement alors que j’ai compris.)
-- *Only in Dakar have I seen this.* (Seulement à Dakar j’ai vu cela.)
+- *Only in Dakar have I seen this.* (C’est seulement à Dakar que j’ai vu cela.)
 - *Not only is he clever, but he is also kind.* (Il est non seulement intelligent, mais aussi gentil.)
 - *At no time did they complain.* / *In no way is this acceptable.*
 - *Under no circumstances may you open this door.*
+- Reprise : *So do I.* (moi aussi) / *Neither do I.* (moi non plus)
 :::
 
 :::formule Hardly… when, No sooner… than, Not until

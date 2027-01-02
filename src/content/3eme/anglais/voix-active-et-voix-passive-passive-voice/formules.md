@@ -82,13 +82,14 @@ Pose la question « Quoi ? / Qui ? » après le verbe de la phrase active : la r
 ### Passif impersonnel et questions
 
 :::formule Structures supplémentaires
-- *It is said that the thief was arrested.* → *The thief **is said to be** arrested.*
+- *It is said that the thief is in Dakar.* → *The thief **is said to be** in Dakar.*
+- *It is said that the thief was arrested.* → *The thief **is said to have been arrested**.*
 - *It is believed that…* → *… **is believed to**…*
 - Question : ***Was** the letter **posted**?* — Négation : *The letter **was not posted**.*
 - Question sur un mot : *It was written **yesterday**.* → ***When was** it written?*
 :::
 
-## Les participes passés irréguliers les plus utiles
+## Les participes passés les plus utiles
 
 | Verbe | V2 (passé simple) | V3 (participe passé) |
 | --- | --- | --- |
@@ -102,8 +103,8 @@ Pose la question « Quoi ? / Qui ? » après le verbe de la phrase active : la r
 | teach | taught | taught |
 | build | built | built |
 | keep | kept | kept |
-| clean | cleaned | cleaned |
-| post | posted | posted |
+| clean | cleaned | cleaned (régulier) |
+| post | posted | posted (régulier) |
 
 :::remarque Où trouver la liste complète ?
 Le tableau des participes irréguliers se trouve aussi dans la fiche des temps du passé : apprends *write–wrote–written*, car le passif du futur (*will be written*) en dépend directement.

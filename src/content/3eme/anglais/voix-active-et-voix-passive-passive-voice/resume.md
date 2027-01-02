@@ -60,7 +60,7 @@ $$
 2. Confondre V2, V3 et *being* : au passé continu, c’est *was being written*, pas ~~*was written*~~.
 3. Supprimer la préposition des verbes à particule : ~~*The joke was laughed*~~ → ***was laughed at***.
 4. Écrire un passif impossible : ~~*The accident was happened*~~ → ***The accident happened***.
-5. Mettre l’agent avec *by* alors qu’on peut le supprimer : *The letter was written by my cousin* (utile) / *English is spoken ~~by many countries~~* (inutile).
+5. Garder un agent inutile : *The letter was written by my cousin* (utile) / *English is spoken here ~~by people~~* (inutile : on le supprime).
 :::
 
 ## Vocabulaire

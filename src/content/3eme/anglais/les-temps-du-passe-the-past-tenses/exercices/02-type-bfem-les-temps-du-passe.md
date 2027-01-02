@@ -10,7 +10,7 @@ indices:
 
 ## Énoncé
 
-Le texte suivant provient d’un sujet de BFEM. Mettez les verbes entre parenthèses au temps qui convient. *(4 points — 0,5 point par verbe)*
+Le texte suivant est composé à la manière d’un sujet de BFEM. Mettez les verbes entre parenthèses au temps qui convient. *(4 points — 0,5 point par verbe)*
 
 « Last holiday, my cousin Aissatou (1) **_come_** to Dakar from Kaolack. On Saturday, we (2) **_decide_** to visit Goree Island. While we (3) **_wait_** for the ferry, an old man (4) **_sit_** next to us and (5) **_tell_** us the history of the island. We (6) **_listen_** with great interest. Unfortunately, we (7) **_miss_** the boat because the wind (8) **_blow_** very hard. »
 
@@ -40,7 +40,7 @@ Le texte suivant provient d’un sujet de BFEM. Mettez les verbes entre parenth�
 **5. told** — même phrase, action brève → prétérit simple ; *tell → told*.
 **6. listened** — le récit continue : prétérit simple régulier *listen → listened*.
 **7. missed** — prétérit simple ; *miss* finit par *-s*, on ajoute *-ed* : *missed* (prononcé [t]).
-**8. was blowing** — *because* + action en cours qui dure (le vent soufflait) → prétérit continu ; *the wind* (it) → *was blowing*.
+**8. was blowing** — *because* + action en cours qui dure (le vent soufflait) → prétérit continu ; *the wind* (it) → *was blowing*. *Blew* (prétérit simple de *blow*) est aussi accepté.
 
 **9. Phrases négatives.**
 

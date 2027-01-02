@@ -38,11 +38,10 @@ Un **nom composé** (*compound noun*) est un nom formé de deux mots qui fonctio
 | Type | Construction | Exemple |
 | --- | --- | --- |
 | nom + nom | le 1er complète le 2e | *a **book** shop* (librairie), *a **bus** stop* |
-| adj + nom | le qualifie | *a **black** board*, *a **high** school* |
-| nom + **-ing** | activité | *a **swimming** pool, **reading** glasses* |
-| nom/participle + **-ed** | état, caractéristique | *a **broken** window, **left** hand* |
-| nom + **-er/-or** | personne ou machine | *a **driver**, a **worker**, a **computer*** |
-| prép. + nom | relation de lieu | *an **indoor** game, an **onlooker*** |
+| adj + nom | le qualifie | *a **black**board*, *a **high** school* |
+| verbe en **-ing** + nom | usage, activité | *a **swimming** pool, **reading** glasses* |
+| nom + nom en **-er** | personne ou machine qui fait l’action | *a **bus** driver, a **football** player, a **dish**washer* |
+| nom + particule | personne | *a passer-by* (un passant) |
 :::
 
 :::exemple Noms composés au quotidien au Sénégal
@@ -91,20 +90,20 @@ Dans cette phrase : *morning break* (la récréation du matin), *fruit juice* (j
 | Type de nom composé | Où met-on le **-s** ? | Exemple |
 | --- | --- | --- |
 | Deux mots **séparés** | sur le **nom principal** (le 2e) | *school **bags**, bus **stops*** |
-| Nom composé irrégulier | sur le mot qui porte le sens | *tooth**brush** → tooth**brushes***, *fireman → fire**men*** |
+| Un seul mot dont la fin est irrégulière | pluriel irrégulier du dernier mot | *fire**man** → fire**men***, *police**woman** → police**women*** |
 | Composition avec **-in-law** | sur le **premier** mot | *son**s**-in-law, mother**s**-in-law* |
-| Noms composés à deux noms pluriels | sur les deux mots | *women doctors, men teachers* |
-| Lettres et sigles | on ajoute **’s** | *There are two M.P.’s here.* (députés) |
+| Nom + particule | sur le **nom** | *passer-by → passer**s**-by* |
+| Premier mot *man / woman* | sur les **deux** mots | *a woman doctor → **women** doctor**s*** |
 :::
 
 :::erreur Les pluriels fautifs
 - ~~*sons-in-laws*~~ → ***sons-in-law*** (le trait d’union bloque le -s du second mot).
-- ~~*school bags*~~ reste correct, mais ~~*schools bag*~~ est faux : c’est *bag* qui devient pluriel.
-- ~~*moneys*~~ → ***money*** n’a pas de pluriel courant.
+- *school bags* est correct, mais ~~*schools bag*~~ et ~~*schools bags*~~ sont faux : c’est *bag* seul qui devient pluriel.
+- ~~*passer-bys*~~ → ***passers-by*** : le *-s* va sur le nom *passer*.
 :::
 
 :::piege Attention aux irréguliers composés
-Certains noms composés prennent un pluriel irrégulier parce que le mot principal est irrégulier : *mother-in-law → mothers-in-law*, mais *man → men* : *firemen* (pompiers), *policemen* (policiers) ; *foot → feet* : *footprints* ; *tooth → teeth* : *toothbrushes*.
+Le **premier** mot reste au singulier, même s’il a un pluriel irrégulier : *a toothbrush → toothbrushes* (jamais ~~*teethbrushes*~~), *a footprint → footprints*. C’est le **dernier** mot qui peut être irrégulier : *fireman → firemen* (pompiers), *policeman → policemen* (policiers).
 :::
 
 ## Les adjectifs composés
@@ -116,11 +115,13 @@ Un **adjectif composé** (*compound adjective*) réunit deux mots (souvent reli�
 :::formule Les types d’adjectifs composés
 | Type | Exemple | Traduction |
 | --- | --- | --- |
-| adj + participe passé | *a **well-known** actor, a **newly-built** school* | célèbre, nouvellement construite |
-| adj + adj | *a **grey-haired** man, a **cold-blooded**…* | aux cheveux gris |
+| adverbe + participe passé | *a **well-known** actor, a **well-built** house* | célèbre, solidement construite |
+| adj + nom + **-ed** | *a **grey-haired** man, a **blue-eyed** girl* | aux cheveux gris, aux yeux bleus |
+| nom + participe passé | ***home-made** bread, a **hand-made** basket* | fait maison, fait à la main |
+| adj + participe en **-ing** | *a **good-looking** boy* | beau |
 | nom + participe en **-ing** | *a **French-speaking** country, a **football-loving** boy* | francophone, amateur de football |
 | chiffre + nom (+ **-ed**) | *a **ten-year-old** boy, a **three-legged** table* | un garçon de dix ans, une table à trois pieds |
-| adverbe + participe | *a **hard-working** pupil, a **well-dressed** woman* | travailleur, bien mis |
+| adverbe + participe | *a **hard-working** pupil, a **well-dressed** woman* | travailleur, bien habillée |
 | prép. + nom | *an **off-road** vehicle, an **indoor** game* | tout-terrain, jeu en salle |
 :::
 
@@ -128,13 +129,16 @@ Un **adjectif composé** (*compound adjective*) réunit deux mots (souvent reli�
 - *Thiès is a **French-speaking** city.* (Thiès est une ville francophone.)
 - *He is a **hard-working** pupil.* (C’est un élève travailleur.)
 - *My **six-year-old** sister started school.* (Ma petite sœur de six ans a commencé l’école.)
-- *Our **newly-built** library is open now.* (Notre bibliothèque toute neuve est ouverte.)
+- *Our **well-equipped** library is open now.* (Notre bibliothèque bien équipée est ouverte.)
 :::
+
+:::remarque Les adverbes en -ly
+Avec un adverbe en **-ly**, on ne met pas de trait d’union : *a **newly built** school* (une école récemment construite), *a **beautifully dressed** woman*.
 
 :::formule Accords et pluriel de l’adjectif composé
 - L’adjectif composé **ne se décline pas** : il reste invariable devant le nom.
 - Si un **chiffre** fait partie de l’adjectif, le nom après le trait d’union reste **singulier** : *a **ten-year-old** boy* (et non ~~*ten-years-old boy*~~).
-- Mais le chiffre se met au pluriel quand il compte les unités : *two **ten-year-old** boys* (le *-s* est sur *ten*, pas sur *year*).
+- Au pluriel, seul le **nom qualifié** prend le *-s* : *two **ten-year-old** boys* (le *-s* est sur *boys* ; *year* reste au singulier).
 
 Exemple : *She has **two three-year-old** brothers.* (Elle a deux frères de trois ans.)
 :::
@@ -143,14 +147,14 @@ Exemple : *She has **two three-year-old** brothers.* (Elle a deux frères de tro
 1. Repère le **nom** à qualifier.
 2. Cherche si l’idée demande deux mots : *an English teacher* (un prof d’anglais) vs *an **English-speaking** teacher* (un prof qui parle anglais).
 3. Relie les mots par un trait d’union et place le groupe **avant** le nom.
-4. Vérifie : si l’adjectif est après le nom, il n’a pas de trait d’union (*The boy is ten years old*).
+4. Vérifie : si l’expression est **après le verbe *be*** (attribut), elle n’a pas de trait d’union et le nom se met au pluriel (*The boy is ten years old*).
 :::
 
 :::erreur Les erreurs qui coûtent des points
 1. Oublier le trait d’union : ~~*a ten year old boy*~~ → ***a ten-year-old boy***.
 2. Mettre le nom au pluriel dans l’adjectif : ~~*a ten-years-old boy*~~ → ***a ten-year-old boy***.
-3. Placer l’adjectif composé après le nom avec un trait d’union : ~~*The boy is ten-year-old*~~ → *The boy is **ten years old***.
-4. Confondre deux groupes différents : *a **high school** student* (un lycéen) ≠ *a **high-school** student* (trait d’union seulement si adjectif composé).
+3. Garder la forme composée après *be* : ~~*The boy is ten-year-old*~~ → *The boy is **ten years old***.
+4. Confondre un nom composé et un nom qualifié : *a **blackbird*** (un merle) ≠ *a **black bird*** (un oiseau noir).
 :::
 
 ## Ce qu’il faut retenir
@@ -158,6 +162,7 @@ Exemple : *She has **two three-year-old** brothers.* (Elle a deux frères de tro
 - Un nom composé se forme en deux mots, avec trait d’union, ou en un seul mot : *school bag, son-in-law, blackboard*.
 - Au pluriel, on déplace le **-s** : *school **bags***, mais ***son**s-in-law* (le trait d’union verrouille le second mot).
 - L’adjectif composé se place **avant** le nom et reste **invariable**.
-- Devant un nom, un chiffre dans un adjectif composé reste singulier : *a ten-year-old boy* ; le pluriel se marque sur le chiffre : *two **ten-year-old** boys*.
-- *French-speaking, hard-working, well-known, newly-built* : le trait d’union est obligatoire.
+- Devant un nom, le nom contenu dans un adjectif composé reste singulier : *a ten-year-old boy* ; au pluriel, seul le nom qualifié prend le *-s* : *two **ten-year-old** boys*.
+- *French-speaking, hard-working, well-known, home-made* : le trait d’union est obligatoire devant le nom (mais pas après un adverbe en *-ly* : *a newly built school*).
+- Pluriels particuliers : *sons-in-law, passers-by, firemen, women doctors*.
 - Toujours distinguer *an English teacher* (nom + nom) et *an English-speaking teacher* (adjectif composé).

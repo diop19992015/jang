@@ -19,6 +19,7 @@ Relier deux idées et montrer leur relation : **ajouter, situer dans le temps, e
 :::formule Addition et temps
 - Addition : *and, also, moreover, in addition, what is more*
 - Temps : *first, then, next, after that, finally, while, when*
+- Exemple : *for example, for instance, such as* ; conclusion : *in conclusion, to sum up*
 :::
 
 :::formule Cause, conséquence, but

@@ -57,10 +57,10 @@ indices:
 
 **C.**
 
-6. ***What was given to the pupils?***
-   Phrase au passé : *The pupils were given their books* (passif de personne) ou *Their books were given to the pupils* (passif de chose). La question porte sur le COD de chose : *what*.
-7. ***What was laughed at?***
-   Verbe à préposition : *laugh at* → *was laughed at*, la préposition reste collée au verbe. Rappel : *The pupils laughed at the joke*, donc le COD devenu sujet est *the joke*.
+6. ***Their books were given to the pupils.*** (ou *Their books were given to them.*)
+   La question porte sur la chose donnée : au passif, *their books* devient sujet, *were given* (passé simple, pluriel) et le complément de personne passe après *to*. Autre passif possible de la phrase : *The pupils were given their books.*
+7. ***The joke was laughed at (by the pupils).*** (ou *It was laughed at.*)
+   Verbe à préposition : *laugh at* → *was laughed at*, la préposition reste collée au verbe. Le COD *the joke* est devenu sujet.
 
 :::remarque Vérification
 Relis chaque phrase et pose-toi la question : « Est-ce que le sujet subit l’action ? » Si oui, le passif est bien construit. Et vérifie que le temps de *be* est bien celui du verbe actif.

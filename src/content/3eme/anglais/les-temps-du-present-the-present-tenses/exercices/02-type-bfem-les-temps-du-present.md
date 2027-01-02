@@ -12,7 +12,7 @@ indices:
 
 Le texte suivant est composé de phrases dans lesquelles un verbe est souligné. Mettez chaque verbe souligné au temps correct. *(4 points — 0,5 point par verbe)*
 
-« Every morning, Amadou (1) **_wake_** up at five o’clock. He (2) **_wash_** his face and he (3) **_pray_** with his family. Today, he (4) **_study_** English at home because his friends (5) **_wait_** for him at the stadium. Look! He (6) **_run_** in the yard now. Amadou never (7) **_be_** late for school, but this morning he (8) **_hurry_** a lot. »
+« Every morning, Amadou (1) **_wake_** up at five o’clock. He (2) **_wash_** his face and he (3) **_pray_** with his family. Today, he (4) **_study_** English at home although his friends (5) **_wait_** for him at the stadium. Look! He (6) **_run_** in the yard now. Amadou never (7) **_be_** late for school, but this morning he (8) **_hurry_** a lot. »
 
 **Partie A.** *(3 points)*
 9. Transformez en phrases négatives :
@@ -22,8 +22,8 @@ Le texte suivant est composé de phrases dans lesquelles un verbe est souligné.
 
 **Partie B.** *(3 points)*
 10. Posez les questions correspondantes aux phrases suivantes :
-    a) *The teacher explains the lesson.* (sur le sujet → *What* ou *Who* possible) (1 pt)
-    b) *They are leaving Dakar tomorrow.* (question sur l’action) (1 pt)
+    a) *The teacher explains the lesson.* (question fermée, réponse par oui ou non) (1 pt)
+    b) *They are leaving Dakar tomorrow.* (question fermée) (1 pt)
 11. Répondez en une phrase complète et correcte : *Does Ousmane speak French?* (non) (1 pt)
 
 ## Solution
@@ -31,8 +31,8 @@ Le texte suivant est composé de phrases dans lesquelles un verbe est souligné.
 **1. wakes** — *every morning* = habitude → présent simple ; *Amadou* (he) → *wake → wakes*.
 **2. washes** — verbe en *-sh* à la 3e personne → on ajoute *-es* : *wash → washes*.
 **3. prays** — voyelle + *y*, donc le *y* ne change pas : *pray → prays*.
-**4. is studying** — *today, at home* = situation temporaire et action en cours → présent continu : *is + study + studying* (le *y* reste, on ajoute *-ing*).
-**5. are waiting** — *wait* à la fin de *they* → *are waiting* ; l’action se passe en ce moment (ils l’attendent maintenant).
+**4. is studying** — *today* = situation temporaire, action en cours → présent continu : *is studying* (*study → studying* : le *y* reste, on ajoute *-ing*).
+**5. are waiting** — *his friends* (they) → *are waiting* ; l’action se passe en ce moment (ils l’attendent, **bien qu’**il reste chez lui).
 **6. is running** — *Look! … now* = action en cours ; *run* prend la double consonne : *is running*.
 **7. is** — *never* = habitude → présent simple du verbe *be* : *Amadou is never late* (la 3e personne de *be* est *is*).
 **8. is hurrying** — *this morning* = ce matin, en cours → continu ; *hurry* → *hurrying* (*y* conservé, on ajoute *-ing*).
@@ -46,7 +46,7 @@ c) *She **does not (doesn’t) go** to the market every Sunday.* (1 pt) — *doe
 **10. Questions.**
 
 a) ***Does** the teacher **explain** the lesson?* (1 pt) — présent simple à la 3e personne : *Does + sujet + base verbale* ; *explains* perd son *-s*.
-b) ***Are** they **leaving** Dakar tomorrow?* (1 pt) — présent continu : on place l’auxiliaire *are* devant le sujet, le verbe garde *-ing*.
+b) ***Are** they **leaving** Dakar tomorrow?* (1 pt) — présent continu (ici, un projet organisé pour demain) : on place l’auxiliaire *are* devant le sujet, le verbe garde *-ing*.
 
 **11. Réponse.**
 

@@ -46,7 +46,7 @@ $$
 :::
 
 :::remarque Who ou that pour les personnes ?
-Les deux sont possibles : *The girl **who** lives here* = *The girl **that** who lives here*. **Who** est plus élégant pour une personne, **that** est très courant à l’oral. En revanche, avec une chose, on préfère **which** à l’écrit : *The book **which** I bought*.
+Les deux sont possibles : *The girl **who** lives here* = *The girl **that** lives here*. **Who** est plus élégant pour une personne, **that** est très courant à l’oral. En revanche, avec une chose, on préfère **which** à l’écrit : *The book **which** I bought*.
 :::
 
 ## Whose : le relatif de possession
@@ -55,7 +55,7 @@ Les deux sont possibles : *The girl **who** lives here* = *The girl **that** who
 **whose** = « dont » / « de qui » : il exprime la possession et remplace un nom possédé (*my, his, her, our, their*).
 
 - *The boy **whose father is a fisherman** won the prize.* (Le garçon dont le père est pêcheur a gagné le prix.)
-- *The school **whose roof was repaired** reopened.* (L’école dont le toit a été réparée a rouvert.)
+- *The school **whose roof was repaired** reopened.* (L’école dont le toit a été réparé a rouvert.)
 :::
 
 :::erreur Attention à « whose »
@@ -67,8 +67,8 @@ On ne traduit jamais *whose* par ~~*who’s*~~ : *who’s* = *who is/has* (contr
 :::formule Les relatifs circonstanciels
 | Relatif | Remplace | Exemple | Traduction |
 | --- | --- | --- | --- |
-| **where** | un lieu (*in/on at + lieu*) | *The village **where I was born** is small.* | le village où je suis né |
-| **when** | un moment (*at/in on + temps*) | *The day **when we arrived** was hot.* | le jour où nous sommes arrivés |
+| **where** | un lieu (*in/on/at* + lieu) | *The village **where I was born** is small.* | le village où je suis né |
+| **when** | un moment (*at/in/on* + temps) | *The day **when we arrived** was hot.* | le jour où nous sommes arrivés |
 | **why** | une raison (*for + raison*) | *That is the reason **why he left**.* | c’est la raison pour laquelle il est parti |
 :::
 
@@ -84,7 +84,7 @@ On ne traduit jamais *whose* par ~~*who’s*~~ : *who’s* = *who is/has* (contr
 
 ## La suppression du relatif
 
-En anglais, on peut **supprimer le pronom relatif**, mais seulement dans un cas : quand il est **complément d’objet direct** de la relative.
+En anglais, on peut **supprimer le pronom relatif** quand il est **complément** du verbe de la relative (le plus souvent complément d’objet direct), jamais quand il est **sujet**.
 
 :::formule Quand peut-on supprimer le relatif ?
 Le pronom relatif peut disparaître quand il est **complément d’objet direct** (le relatif remplace le COD de la phrase : *I read **the book*** → *the book **that** I read*) :
@@ -94,10 +94,14 @@ Le pronom relatif peut disparaître quand il est **complément d’objet direct*
 :::
 
 :::formule Quand ne peut-on pas le supprimer ?
-Jamais quand le relatif est **sujet** de la phrase suivie, ni après une préposition :
+Jamais quand le relatif est **sujet** du verbe de la relative, ni quand il suit directement une préposition :
 
 - *The pupil **who sits** here* (jamais ~~*the pupil sits here*~~ dans ce sens) → *who* est sujet : obligatoire.
 - *The house **in which** he lives* / *The house **where** he lives* → jamais ~~*the house he lives*~~.
+:::
+
+:::remarque La préposition rejetée à la fin
+Si l’on place la préposition **à la fin** de la relative, le relatif peut disparaître : *The house **(that) he lives in*** (la maison dans laquelle il habite), *the girl **(who) I spoke to*** (la fille à qui j’ai parlé). Ce qui est interdit, c’est de supprimer le relatif **et** la préposition : ~~*the house he lives*~~.
 :::
 
 :::methode La règle en deux questions

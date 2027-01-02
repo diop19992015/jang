@@ -10,7 +10,7 @@ indices:
 
 ## Énoncé
 
-Le texte suivant est tiré d’un sujet de BFEM.
+Le texte suivant est composé à la manière d’un sujet de BFEM.
 
 « Every morning, Awa gets up at six o’clock. She must prepare breakfast for her little brothers because her mother leaves early. Awa can cook very well; she learned it from her grandmother. After that, she has to walk to school, which is far from her house. She mustn’t be late: the teacher doesn’t allow late pupils. On Saturdays, she doesn’t have to go to school, so she often helps her aunt in the market. »
 
@@ -25,7 +25,7 @@ Le texte suivant est tiré d’un sujet de BFEM.
 
 Exemple : *She can swim.* → *She is able to swim.*
 
-5. *He had to take a bus yesterday.* → (passé de *must*)
+5. *He must take a bus.* → (mettez la phrase au passé avec *yesterday*)
 6. *You are allowed to enter the classroom.* → (avec *can*)
 7. *It is a rule: we must wear the uniform.* → (avec *have to*)
 8. *He should see a doctor.* → (autre forme de conseil)
@@ -39,7 +39,7 @@ Exemple : *She can swim.* → *She is able to swim.*
 
 **Partie A (4 points — 1 point chacun)**
 
-1. *Awa **must** get up at six o’clock.* → obligation intérieure exprimée par *must* (le texte dit « she must prepare breakfast »).
+1. *Awa **must** (ou **has to**) get up at six o’clock.* → obligation : elle doit préparer le petit-déjeuner de ses frères (le texte dit « she must prepare breakfast »).
 2. *Awa **can** cook very well.* → capacité au présent : **can** + verbe nu.
 3. *On Saturdays, she **doesn’t have to** go to school.* → absence d’obligation : **don’t have to** (le texte le dit explicitement : « she doesn’t have to go to school »).
 4. *She **mustn’t** be late.* → interdiction : **mustn’t** = elle n’a pas le droit d’être en retard.
@@ -55,7 +55,7 @@ Exemple : *She can swim.* → *She is able to swim.*
 
 9. ***Mustn’t*** exprime l’**interdiction** : *I **mustn’t** smoke in the classroom.* (je n’ai pas le droit de fumer). ***Don’t have to*** exprime l’**absence d’obligation** : *I **don’t have to** wear a uniform on Sunday.* (je suis libre, personne ne m’y oblige).
 
-10. Phrase corrigée : *She **must** revise her lessons every evening.* → De fautes : le modal ne prend jamais de *-s* (~~musts~~) et n’est jamais suivi de *to* (~~must to~~).
+10. Phrase corrigée : *She **must** revise her lessons every evening.* → Deux fautes : le modal ne prend jamais de *-s* (~~musts~~) et n’est jamais suivi de *to* (~~must to~~).
 
 :::erreur Piège classique
 Au BFEM, la question « *mustn’t* ou *don’t have to* ? » teste la compréhension, pas la traduction mot à mot : regarde toujours si le contexte parle d’**interdiction** ou de **liberté**.

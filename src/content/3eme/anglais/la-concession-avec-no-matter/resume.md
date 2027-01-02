@@ -18,14 +18,14 @@ objectifs:
 | *no matter who* | qui que ce soit | *No matter who calls, I am busy.* |
 | *no matter where* | où que | *No matter where you live, revise.* |
 | *no matter when* | peu importe quand | *No matter when you come, wait here.* |
-| *no matter how* | quel que, comment que | *No matter how hard it is, try.* |
-| *no matter which* | quel que, lequel que | *No matter which road you take, arrive early.* |
+| *no matter how* | si … que, peu importe à quel point | *No matter how hard it is, try.* |
+| *no matter which* | quel que soit le … que | *No matter which road you take, arrive early.* |
 :::
 
 :::formule Les mots en -ever
 - *what → **whatever*** (quoi que) ; *who → **whoever*** (qui que ce soit)
 - *where → **wherever*** (où que) ; *when → **whenever*** (à quelque moment que)
-- *how → **however*** (quel que…, cependant) ; *which → **whichever*** (quel que)
+- *how → **however*** (si … que ; aussi « cependant ») ; *which → **whichever*** (quel que soit le … que)
 
 Exemple : ***Whatever you say**, I will not change my mind.* = *No matter what you say…*
 :::
@@ -33,7 +33,12 @@ Exemple : ***Whatever you say**, I will not change my mind.* = *No matter what y
 :::formule No matter how / However
 **No matter how + adjectif/adverbe + sujet + verbe** = **However + adjectif/adverbe + sujet + verbe**
 
-*No matter how **late** you are, the teacher is strict.* = *However **late** you are, the teacher is strict.*
+*No matter how **late** it is, call me.* = *However **late** it is, call me.*
+:::
+
+:::formule Although, despite et les autres
+- **although / though / even though + sujet + verbe** : *Although it was raining, they played.*
+- **despite / in spite of + nom ou V-ing** : *Despite the rain, they played.* (jamais ~~*despite of*~~)
 :::
 
 ## Méthode express
@@ -48,7 +53,8 @@ Exemple : ***Whatever you say**, I will not change my mind.* = *No matter what y
 1. *No matter how difficult **is it**.* ✘ → **No matter how difficult it is.** ✔ (pas d’inversion).
 2. *No matter what he **say**.* ✘ → *No matter what he **says**.* ✔ (sujet *he* → **-s**).
 3. *No matter how **much hard** he works.* ✘ → *No matter how **hard** he works.* ✔
-4. *However, I am tired* (= cependant) confondu avec *However tired I am* (= quel que soit ma fatigue) : tout dépend de la **ponctuation et de l’ordre**.
+4. *However, I am tired* (= cependant) confondu avec *However tired I am* (= quelle que soit ma fatigue) : tout dépend de la **ponctuation et de l’ordre**.
+6. ~~*Although…, but…*~~ et ~~*despite of*~~ : deux fautes classiques.
 5. Utiliser *no matter* avec *although* : ✘ *although no matter what* → choisir l’un **ou** l’autre.
 :::
 

@@ -29,11 +29,11 @@ Une phrase conditionnelle (conditional sentence) se compose de deux parties :
 Si la condition est placée **en tête**, on la sépare de la conséquence par une **virgule**. Si elle vient après, aucune virgule : *You will pass the BFEM if you revise every evening.*
 :::
 
-:::methode Choisir le bon type en 4 étapes
+:::methode Choisir le bon type en 5 étapes
 1. La condition est-elle **vraie en général** (une loi, une habitude) ? → **type 0**.
-2. Elle est-elle **réelle et probable** dans le futur ou le présent ? → **type 1**.
-3. Elle est-elle **imaginaire maintenant** (je n’ai pas ce qu’il faut) ? → **type 2**.
-4. Elle est-elle **impossible car passée** (ce n’est plus possible) ? → **type 3**.
+2. Est-elle **réelle et probable** dans le futur ou le présent ? → **type 1**.
+3. Est-elle **imaginaire maintenant** (je n’ai pas ce qu’il faut) ? → **type 2**.
+4. Est-elle **impossible car passée** (ce n’est plus possible) ? → **type 3**.
 5. Une fois le type choisi, applique le tableau des temps.
 :::
 
@@ -66,6 +66,8 @@ La conséquence peut aussi prendre *can, may, must, should, ought to* :
 
 - *If you study, you **can** pass.* (Si tu étudies, tu peux réussir.)
 - *If it rains, we **must** stay at home.* (S’il pleut, nous devons rester à la maison.)
+
+La conséquence peut aussi être un **impératif** : *If you see Awa, **tell** her to call me.* (Si tu vois Awa, dis-lui de m’appeler.)
 :::
 
 :::exemple Le type 1 et le BFEM
@@ -89,6 +91,8 @@ Le type 2 exprime une situation **imaginaire au présent** : je veux quelque cho
 :::formule Type 2 — la règle
 **If + prétérit (past simple), would + infinitif**
 (if + past simple, would + base verb)
+
+*Would* peut être remplacé par **could** (capacité) ou **might** (possibilité) : *If I had more time, I **could** help you.* (Si j’avais plus de temps, je pourrais t’aider.)
 :::
 
 :::exemple Une situation imaginaire
@@ -98,7 +102,7 @@ Le type 2 exprime une situation **imaginaire au présent** : je veux quelque cho
 :::
 
 :::remarque « Were » pour tous les sujets
-Au type 2, on écrit préféremment **were** avec tous les sujets : *If I **were** you…, If he **were** here…*. C’est la forme demandée au BFEM. (À l’oral, *was* se entend aussi : *If I was rich…*, mais écris *were* à l’écrit.)
+Au type 2, on écrit de préférence **were** avec tous les sujets : *If I **were** you…, If he **were** here…*. C’est la forme demandée au BFEM. (À l’oral, on entend aussi *was* : *If I was rich…*, mais écris *were* à l’écrit.)
 :::
 
 :::exemple Donner un conseil
@@ -106,7 +110,7 @@ Au type 2, on écrit préféremment **were** avec tous les sujets : *If I **were
 :::
 
 :::piege « Would » n’appartient pas à la condition
-On n’écrit pas ~~*If you would study, you would pass*~~ (sauf pour une offre très polie : *If you would help me…*). Après *if*, seulement le prétérit : *If you studied, you would pass*.
+On n’écrit pas ~~*If you would study, you would pass*~~ (sauf dans une demande très polie : *If you would follow me, please…*). Après *if*, seulement le prétérit : *If you studied, you would pass*.
 :::
 
 ## Le type 3 : l’irréel passé
@@ -125,7 +129,7 @@ Le type 3 exprime une situation **passée et impossible à changer** : c’est l
 :::
 
 :::remarque Le regret en une phrase
-Type 3 = **« si seulement… »** : *If only I had revised!* (Si seulement j’avais révisé !) Le passé ne change plus : on exprime un regret, pas un espoir.
+Le type 3 exprime le même regret que l’exclamation **« si seulement… »** : *If only I had revised!* (Si seulement j’avais révisé !) Le passé ne change plus : on exprime un regret, pas un espoir.
 :::
 
 ## Les quatre types en un tableau
@@ -140,7 +144,7 @@ Type 3 = **« si seulement… »** : *If only I had revised!* (Si seulement j’
 :::
 
 :::remarque L’aide-mémoire des temps
-Pense à une **chaîne** : le temps de la condition est toujours **un cran en arrière** par rapport à la conséquence.
+Pense à une **chaîne** : sauf au type 0, le temps de la condition est **un cran en arrière** par rapport à la conséquence.
 
 - présent → présent (type 0)
 - présent → *will* (type 1)

@@ -17,6 +17,7 @@
 **If + prétérit (past simple), would + infinitif**
 - *If I had a car, I would drive to Saint-Louis.*
 - *If I were you, I would revise every evening.* (conseil)
+- Variante : *could* ou *might* à la place de *would* (*If I had time, I could help you*).
 :::
 
 :::formule Type 3 — irréel passé (regret)
@@ -42,7 +43,7 @@
 | past perfect (*had* + V3) | *would have* + V3 | *If he had studied, he would have passed.* |
 
 :::formule L’aide-mémoire
-La condition est toujours **un cran en arrière** par rapport à la conséquence :
+Sauf au type 0, la condition est **un cran en arrière** par rapport à la conséquence :
 présent → présent / présent → will / passé → would / plus-que-parfait → would have.
 :::
 

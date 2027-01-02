@@ -10,7 +10,7 @@ indices:
 
 ## Énoncé
 
-Le texte suivant est tiré d’un sujet de BFEM.
+Le texte suivant est composé à la manière d’un sujet de BFEM.
 
 « Aminata lives in Dakar. During the holidays, she (1) ______ (prefer) to travel to Saint-Louis rather than stay in the city. Her brother Ousmane (2) ______ (would rather) swim than play football, so the two children never agree. One day, their father says: 'I (3) ______ (would rather) you (stay) at home when I am away.' Aminata answers politely: 'I (4) ______ (prefer) tea to coffee, but today I would prefer (5) ______ (drink) a glass of juice.' »
 

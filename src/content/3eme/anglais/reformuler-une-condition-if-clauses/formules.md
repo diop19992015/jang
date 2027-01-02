@@ -57,10 +57,30 @@ Jamais *because… so* ni *since… therefore* dans une même phrase : ~~*Becaus
 *Otherwise* se rapproche de *or else* : *Hurry up, **or else** you will miss the bus.* Les deux signifient « sinon ». Le verbe de la conséquence reste au futur (*will*).
 :::
 
+## Autres mots de la condition
+
+| Mot | Sens | Exemple |
+| --- | --- | --- |
+| *provided (that)* | à condition que | *You can go **provided** you finish.* |
+| *as long as* | tant que, du moment que | *You can stay **as long as** you are quiet.* |
+| *in case* | au cas où | *Take water **in case** you get thirsty.* |
+| *or / or else* | sinon | *Hurry **or** you will be late.* |
+| *without / but for* + nom | sans | ***Without** water, plants die.* |
+
+## Du fait réel à la condition irréelle
+
+| Phrase réelle | Condition | Type |
+| --- | --- | --- |
+| *I don't have a car, so I walk.* | *If I **had** a car, I **wouldn't walk**.* | 2 (présent) |
+| *She is ill, so she can't come.* | *If she **weren't** ill, she **could** come.* | 2 (présent) |
+| *He didn't revise, so he failed.* | *If he **had revised**, he **wouldn't have failed**.* | 3 (passé) |
+
 ## Tableau de décision
 
 1. Je veux dire **« si… ne »** → **unless** (+ affirmatif).
 2. Je veux dire **« parce que »** → **because**.
 3. Je veux dire **« donc / c'est pourquoi »** → **so** / **that's why**.
 4. Je veux dire **« sinon »** → **otherwise** (impératif + *will*).
-5. Je vérifie les temps : présent après *if / unless*, *will* + infinitif dans la conséquence.
+5. Je veux dire **« à condition que »** → **provided (that) / as long as** ; **« au cas où »** → **in case**.
+6. La phrase de départ est un **fait réel** → condition irréelle : type 2 (fait présent) ou type 3 (fait passé).
+7. Je vérifie les temps : présent après *if / unless*, *will* + infinitif dans la conséquence.

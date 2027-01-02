@@ -11,15 +11,17 @@ objectifs:
 ---
 
 :::remarque À quoi ça sert au BFEM ?
-Raconter un souvenir, décrire les vacances, lire un récit : tout le français d’usage au BFEM (compréhension de texte, rédaction, transformation de phrases) repose sur les temps du passé. Le prétérit simple et le prétérit continu figurent chaque année dans les questions de grammaire, souvent sous forme de « Mettez le verbe au temps convenable » ou « Transformez la phrase ». C’est aussi la clé des discours rapporté et des conditionnels du type 3 vus plus tard.
+Raconter un souvenir, décrire les vacances, lire un récit : une grande partie de l’épreuve d’anglais du BFEM (compréhension de texte, rédaction, transformation de phrases) repose sur les temps du passé. Le prétérit simple et le prétérit continu figurent chaque année dans les questions de grammaire, souvent sous forme de « Mettez le verbe au temps convenable » ou « Transformez la phrase ». C’est aussi la clé du discours rapporté et des conditionnelles de type 3.
 :::
 
-## Le passé en anglais : deux temps
+## Le passé en anglais : les temps à connaître
 
-Pour parler d’une action **terminée** et située dans le passé, l’anglais utilise principalement :
+Pour parler d’une action située dans le passé, l’anglais utilise principalement :
 
 - le **prétérit simple** (*The Past Simple*) : l’action est achevée, on raconte un fait ;
-- le **prétérit continu** (*The Past Continuous*) : l’action était **en cours** à un moment précis du passé.
+- le **prétérit continu** (*The Past Continuous*) : l’action était **en cours** à un moment précis du passé ;
+- le **past perfect** (*had* + participe passé) : l’action s’est produite **avant** une autre action passée ;
+- **used to** + base verbale : une **habitude** ou un état passés, qui n’existent plus.
 
 :::definition Prétérit simple (Past Simple)
 Le prétérit simple exprime une action **terminée**, datée, achevée dans le passé. Il se forme avec le **prétérit du verbe** : *-ed* pour les verbes réguliers, une forme particulière pour les verbes irréguliers.
@@ -35,14 +37,14 @@ Le prétérit simple exprime une action **terminée**, datée, achevée dans le 
 | Règle générale : **-ed** | *play → played*, *visit → visited*, *revise → revised* |
 | Verbe en *-e* : on ajoute **-d** | *live → lived*, *like → liked*, *arrive → arrived* |
 | Consonne + *y* : *y → ied* | *study → studied*, *carry → carried*, *try → tried* |
-| Consonne + voyelle + consonne : on double | *stop → stopped*, *plan → planned*, *prefer → preferred* |
+| Consonne + voyelle + consonne (verbe d’une syllabe ou dernière syllabe accentuée) : on double | *stop → stopped*, *plan → planned*, *prefer → preferred* (mais *visit → visited*, *open → opened*) |
 | Verbe en *-c* : *→ -cked* | *panic → panicked* |
 :::
 
 :::methode Prononcer le -ed (bonus d’écoute)
-1. Après un son de **[t]** ou de **[d]** : *-ed* se lit **[id]** : *wanted, needed, visited, studied*.
+1. Après un son de **[t]** ou de **[d]** : *-ed* se lit **[id]** : *wanted, needed, visited, started*.
 2. Après un son **sourd** (*p, k, f, s, sh, ch*) : *-ed* se lit **[t]** : *worked, helped, laughed*.
-3. Après un son **sonore** (*b, g, v, n, r*, voyelle) : *-ed* se lit **[d]** : *played, lived, opened*.
+3. Après un son **sonore** (*b, g, v, n, r*, voyelle) : *-ed* se lit **[d]** : *played, lived, opened, studied*.
 
 Au BFEM, on te demande surtout d’**écrire** la bonne forme : la prononciation est un bonus d’écoute.
 :::
@@ -52,34 +54,34 @@ Au BFEM, on te demande surtout d’**écrire** la bonne forme : la prononciation
 :::remarque Les verbes irréguliers à connaître
 Ils n’ont **pas de -ed** : il faut apprendre les trois formes (base verbale / prétérit / participe passé). Les plus fréquents au BFEM :
 
-| Infinitif | Prétérit | Français |
+| Base verbale | Prétérit | Français |
 | --- | --- | --- |
-| be (was/were) | was / were | était |
-| have (had) | had | avait |
-| do (did) | did | a fait |
-| go (went) | went | est allé |
-| come (came) | came | est venu |
-| see (saw) | saw | a vu |
-| take (took) | took | a pris |
-| give (gave) | gave | a donné |
-| eat (ate) | ate | a mangé |
-| drink (drank) | drank | a bu |
-| write (wrote) | wrote | a écrit |
-| read (read) | read | a lu (même écriture, prononciation [red]) |
-| say (said) | said | a dit |
-| make (made) | made | a fait |
-| get (got) | got | a obtenu |
-| buy (bought) | bought | a acheté |
-| bring (brought) | brought | a apporté |
-| teach (taught) | taught | a enseigné |
-| know (knew) | knew | a su |
-| win (won) | won | a gagné |
-| lose (lost) | lost | a perdu |
-| meet (met) | met | a rencontré |
-| put (put) | put | a mis |
-| run (ran) | ran | a couru |
-| sleep (slept) | slept | a dormi |
-| leave (left) | left | a quitté |
+| be | was / were | était |
+| have | had | avait |
+| do | did | a fait |
+| go | went | est allé |
+| come | came | est venu |
+| see | saw | a vu |
+| take | took | a pris |
+| give | gave | a donné |
+| eat | ate | a mangé |
+| drink | drank | a bu |
+| write | wrote | a écrit |
+| read | read | a lu (même écriture, prononciation [red]) |
+| say | said | a dit |
+| make | made | a fait |
+| get | got | a obtenu |
+| buy | bought | a acheté |
+| bring | brought | a apporté |
+| teach | taught | a enseigné |
+| know | knew | a su |
+| win | won | a gagné |
+| lose | lost | a perdu |
+| meet | met | a rencontré |
+| put | put | a mis |
+| run | ran | a couru |
+| sleep | slept | a dormi |
+| leave | left | a quitté |
 :::
 
 ### La négation et la question
@@ -94,7 +96,7 @@ Ils n’ont **pas de -ed** : il faut apprendre les trois formes (base verbale / 
 1. Écrire ~~didn’t went~~ ou ~~did he went?~~ → *didn’t **go***, ***did** he **go**?*
 2. Oublier le double *-t* : ~~stoped~~ → *stopped*.
 3. Confondre *say/said* et *tell/told* : *He **said** « bonjour »* mais *He **told** me the story*.
-4. Utiliser le prétérit simple sans idée de temps passée : on ne peut pas dire *I went to school every day* pour « j’allais à l’école » → *I **used to** go…* ou *I **would** go…* (formes avancées) ; au programme, on dit plutôt *When I was young, I **went** to school on foot*.
+4. Traduire l’imparfait d’habitude par un prétérit continu : « Quand j’étais petit, j’allais à l’école à pied » → ~~*I was going to school on foot*~~ ; on dit ***When I was young, I went to school on foot*** ou ***I used to go to school on foot*** (voir plus bas).
 :::
 
 ### Les marqueurs du prétérit simple
@@ -174,6 +176,40 @@ Le prétérit continu exprime une action **en cours** à un moment précis du pa
 4. Relire en cherchant les fautes classiques : *didn’t went*, *we was*, verbes irréguliers mal appris.
 :::
 
+## Le past perfect : l’action antérieure
+
+:::formule Past perfect
+**had + participe passé** (à toutes les personnes)
+- *When I arrived, the film **had** already **started**.* (Quand je suis arrivé, le film avait déjà commencé.)
+- *She **hadn’t eaten** before she left.* (Elle n’avait pas mangé avant de partir.)
+- Question : ***Had** you **finished** your work when he called?*
+:::
+
+:::remarque Ordre des actions
+Le past perfect marque l’action **la plus ancienne** quand on raconte deux actions passées : *After he **had finished** his homework, he **went** out.* (d’abord les devoirs, puis la sortie). Marqueurs fréquents : *already, before, after, when, by the time*.
+:::
+
+## Used to : l’habitude passée révolue
+
+:::formule Used to + base verbale
+- *I **used to live** in Ziguinchor.* (Avant, je vivais à Ziguinchor, mais plus maintenant.)
+- Négation : *I **didn’t use to** like fish.* (Avant, je n’aimais pas le poisson.)
+- Question : ***Did** you **use to** play football?*
+:::
+
+:::piege Used to ≠ be used to
+*I **used to** walk to school* = j’allais à l’école à pied (autrefois). *I **am used to** walking* = je suis **habitué** à marcher (*be used to* + **-ing**).
+:::
+
+## Prétérit simple ou present perfect ?
+
+:::remarque Le lien avec le présent
+- Moment **passé et terminé** (*yesterday, last year, ago, in 2019*) → **prétérit simple** : *I **saw** him two days ago.*
+- Lien avec **maintenant** (*since, for, yet, already, ever, never, just*) → **present perfect** (*have/has* + participe passé) : *She **has lived** in Dakar since 2015.* — *I **haven’t finished** yet.*
+
+On ne met jamais de marqueur daté avec le present perfect : ~~*I have seen him yesterday*~~ → *I **saw** him yesterday*. (Le present perfect est étudié en détail dans le chapitre sur les temps du présent.)
+:::
+
 ## Ce qu’il faut retenir
 
 - Le **prétérit simple** raconte une action **terminée et datée** : *-ed* (réguliers) ou forme irrégulière (*went, saw, wrote*…).
@@ -181,4 +217,7 @@ Le prétérit continu exprime une action **en cours** à un moment précis du pa
 - Le **prétérit continu** décrit une action **en cours** dans le passé : **was / were + -ing**.
 - Dans la phrase *was walking / started*, l’action longue est au continu et l’action brève au prétérit simple.
 - Les marqueurs donnent presque toujours la réponse : *yesterday, last year, …ago* → simple ; *while, when, at 8 o’clock* → continu.
-- Les verbes irréguliers du BFEM s’apprennent par cœur sous la forme **infinitif — prétérit — participe**.
+- Le **past perfect** (*had* + participe passé) marque l’action antérieure à une autre action passée.
+- **Used to** + base verbale : habitude passée révolue (*I used to live in Ziguinchor*).
+- Marqueur daté (*yesterday, ago*) → prétérit ; *since, for, yet* → present perfect.
+- Les verbes irréguliers du BFEM s’apprennent par cœur sous la forme **base verbale — prétérit — participe passé**.

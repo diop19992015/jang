@@ -15,15 +15,15 @@ Exemple type : *The exam starts **at** eight **on** Monday **in** June.*
 | Sens | Forme | Exemple | Traduction |
 | --- | --- | --- | --- |
 | pendant (durée) | for + durée | *He stayed **for** a week.* | il est resté une semaine |
-| depuis | since + moment | *I know her **since** 2017.* (I have known…) | depuis 2017 |
+| depuis | since + moment (avec le present perfect) | *I have known her **since** 2017.* | je la connais depuis 2017 |
 | jusqu’à | until / till | *Wait **until** six.* | jusqu’à six heures |
 | il y a | ago | *She left **two days ago**.* | il y a deux jours |
-| avant (limite) | by + heure | *Be here **by** noon.* | avant midi |
+| au plus tard | by + heure | *Be here **by** noon.* | pour midi au plus tard |
 | après | after + nom / -ing | ***After** lunch, we sleep.* | après le déjeuner |
 | pendant que | during + nom | ***during** the holidays* | pendant les vacances |
 | tandis que | while + phrase | ***while** I was reading* | pendant que je lisais |
 | de… à | from … to | *from Monday **to** Friday* | du lundi au vendredi |
-| avant que (futur) | in + durée | *The bus comes **in** ten minutes.* | dans dix minutes |
+| dans (délai) | in + durée | *The bus will come **in** ten minutes.* | dans dix minutes |
 
 :::remarque For ou since ?
 *for* répond à la question « combien de temps ? » (*for two years*) ; *since* répond à la question « depuis quand ? » (*since 2020*). *For* = durée, *since* = point de départ.
@@ -81,7 +81,7 @@ Exemple type : *The exam starts **at** eight **on** Monday **in** June.*
 | set up | installer | *They **set up** a tent.* |
 | hang on | patienter | ***Hang on**, please!* |
 | grow up | grandir | *He **grew up** in Saint-Louis.* |
-| fall asleep | s’endormir | *I **fell asleep** during the lesson.* |
+| find out | découvrir | *She **found out** the truth.* |
 | get along with | bien s’entendre avec | *She **gets along with** her classmates.* |
 :::
 
@@ -91,8 +91,21 @@ Exemple type : *The exam starts **at** eight **on** Monday **in** June.*
 
 | Séparables | Inséparables |
 | --- | --- |
-| turn on, turn off, put on, take off, pick up, give up, come back, switch off | look after, look for, look at, look forward to, run out of, get along with, hang on |
+| turn on, turn off, put on, take off, pick up, give up, switch off, set up | look after, look for, look at, look forward to, run out of, get along with |
+
+Sans complément d’objet (la question ne se pose pas) : *get up, wake up, come back, break down, grow up, hang on, eat out*.
 :::
+
+## Prépositions imposées par un mot
+
+| Mot | Préposition | Exemple |
+| --- | --- | --- |
+| *afraid / proud / tired* | **of** | *He is afraid **of** dogs.* |
+| *good / bad* | **at** | *She is good **at** maths.* |
+| *interested* | **in** | *I am interested **in** music.* |
+| *listen* | **to** | *Listen **to** the teacher.* |
+| *wait* | **for** | *We are waiting **for** the bus.* |
+| *arrive* | **at** (lieu précis) / **in** (ville, pays) | *arrive **at** the station, arrive **in** Thiès* |
 
 ## Traductions piégées : ne jamais traduire mot à mot
 

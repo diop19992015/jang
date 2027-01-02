@@ -32,17 +32,18 @@ objectifs:
 :::formule Would prefer — plus poli, plus hypothétique
 **Sujet + would prefer + to + infinitif**
 - *I would prefer to stay in Dakar.* (Je préférerais rester à Dakar.)
-- *Would you prefer tea or coffee ?* (Préférez-vous le thé ou le café ?)
+- *Would you prefer tea or coffee?* (Préféreriez-vous du thé ou du café ?)
 :::
 
-:::formule Les trois structures en un coup d’œil
-| Sentiment | Construction | Repère français |
+:::formule Les structures en un coup d’œil
+| Structure | Construction | Repère français |
 | --- | --- | --- |
 | *would rather* | + infinitif **nu** | je préfère |
 | *would rather … than* | + infinitif nu … **than** + infinitif nu | je préfère… plutôt que… |
 | *would rather* + sujet | + **prétérit** | je préférerais que… |
 | *prefer* | + nom / V-ing + **to** | je préfère… à… |
 | *would prefer* | + **to** + infinitif | je préférerais… |
+| *like … better than* | + nom / V-ing | j’aime mieux… que… |
 :::
 
 ## Méthode express
@@ -66,7 +67,8 @@ objectifs:
 - **to prefer** : préférer.
 - **a preference** : une préférence.
 - **rather** : plutôt.
-- **to rather** : (would rather) préférer, préférerais.
+- **would rather** : préférer, aimer mieux (suivi de la base verbale).
+- **had better** : ferais mieux de (conseil, suivi de la base verbale).
 - **than** : que, plutôt que (après *rather*).
 - **instead of** : au lieu de (+ V-ing).
 - **holidays** : vacances.

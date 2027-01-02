@@ -23,40 +23,42 @@ Règle : le **deuxième** mot est le nom principal ; le premier le complète.
 | Situation | Où va le **-s** ? | Exemple |
 | --- | --- | --- |
 | Deux mots séparés | sur le 2e mot | *school **bags**, bus **stops*** |
-| Composition irrégulière | sur le mot qui porte le sens | *tooth**brushes**, fire**men*** |
+| Dernier mot irrégulier | pluriel irrégulier de ce mot | *fire**men**, police**women*** |
 | Avec **-in-law** | sur le **1er** mot | *son**s**-in-law, mother**s**-in-law* |
-| Deux noms déjà pluriels | sur les deux | *women doctors, men teachers* |
+| Nom + particule | sur le nom | *passer**s**-by* |
+| Premier mot *man/woman* | sur les deux | *women doctors, men teachers* |
 :::
 
 :::formule Les adjectifs composés (toujours avant le nom)
 | Type | Exemple | Traduction |
 | --- | --- | --- |
-| adj + participe | *a **well-known** actor* | un acteur célèbre |
+| adverbe + participe passé | *a **well-known** actor* | un acteur célèbre |
+| nom + participe passé | ***home-made** bread* | du pain fait maison |
 | adverbe + participe | *a **hard-working** pupil* | un élève travailleur |
 | nom + **-ing** | *a **French-speaking** country* | un pays francophone |
 | chiffre + nom + **-ed** | *a **ten-year-old** boy* | un garçon de dix ans |
-| adj + adj | *a **grey-haired** man* | un homme aux cheveux gris |
+| adj + nom + **-ed** | *a **grey-haired** man* | un homme aux cheveux gris |
 :::
 
 :::formule Accord et pluriel de l’adjectif composé
 - L’adjectif composé est **invariable** : il ne prend jamais de *-s*.
 - Devant un nom, le nom interne reste **singulier** : *a **ten-year-old** boy*.
-- Le pluriel porte sur le chiffre : *two **ten-year-old** boys*.
-- Après le nom, pas de trait d’union : *The boy is **ten years old***.
+- Au pluriel, seul le nom qualifié prend le *-s* : *two **ten-year-old** boys*.
+- Après *be*, pas de trait d’union et nom au pluriel : *The boy is **ten years old***.
 :::
 
 ## Méthode express
 
 1. Repérer le **nom principal** du groupe (c’est lui qui peut prendre le *-s*).
-2. Nom composé au pluriel → poser la question : deux mots séparés ? → *-s* sur le 2e ; *-in-law* ? → *-s* sur le 1e ; irrégulier ? → pluriel du mot-sens.
+2. Nom composé au pluriel → poser la question : deux mots séparés ? → *-s* sur le 2e ; *-in-law* ? → *-s* sur le 1er ; dernier mot irrégulier ? → son pluriel irrégulier (*firemen*).
 3. Adjectif composé → le placer **avant** le nom, le relier par un trait d’union, le laisser **invariable**.
 4. Chiffre + *year-old* devant un nom → nom interne singulier : *a six-year-old girl*.
-5. Après le nom, l’adjectif redevient tout à fait normal : *She is twenty years old*.
+5. Après le verbe *be*, on écrit normalement : *She is twenty years old*.
 
 :::erreur Les erreurs qui coûtent des points
 1. ~~*sons-in-laws*~~ → ***sons-in-law*** (le trait d’union empêche le *-s* final).
 2. ~~*a ten years old boy*~~ → ***a ten-year-old boy*** (trait d’union + *year* singulier).
-3. ~~*She is ten-year-old*~~ → *She is **ten years old*** (après le nom : ni trait d’union, ni invariabilité).
+3. ~~*She is ten-year-old*~~ → *She is **ten years old*** (après *be* : pas de trait d’union, *years* au pluriel).
 4. Oublier le trait d’union : ~~*a hard working pupil*~~ → ***a hard-working pupil***.
 5. Confondre *an English teacher* (prof d’anglais : nom + nom) et *an English-speaking teacher* (prof anglophone : adjectif composé).
 :::

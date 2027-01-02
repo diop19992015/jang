@@ -178,3 +178,47 @@ Complétez : « We arrived ___ the airport at 10. »
 - [ ] into
 
 > *Arrive at* + lieu précis ; *arrive in* + ville ou pays. Jamais *arrive to*.
+
+## Question
+
+Quelle phrase est correcte ?
+
+- [ ] It's dark. Turn on it, please.
+- [x] It's dark. Turn it on, please.
+- [ ] It's dark. Turn it, please, on.
+- [ ] It's dark. On turn it, please.
+
+> *Turn on* est **séparable** : avec un pronom COD (*it*), celui-ci se place obligatoirement **entre** le verbe et la particule : *turn it on*.
+
+## Question
+
+Complétez : « Awa is very good ___ mathematics. »
+
+- [ ] in
+- [x] at
+- [ ] on
+- [ ] for
+
+> *Good at* = bon en, doué pour. La préposition est imposée par l'adjectif : *good at maths*, *bad at drawing*.
+
+## Question
+
+Complétez : « Please hand in your homework ___ Friday. » (au plus tard vendredi)
+
+- [ ] until
+- [ ] since
+- [x] by
+- [ ] for
+
+> *By* marque une **limite** (au plus tard) : *by Friday*. *Until* signifie « jusqu'à » pour une action qui dure : *The library is open until five.*
+
+## Question
+
+Complétez : « Moussa is ___ the best pupils of the class. »
+
+- [ ] between
+- [x] among
+- [ ] behind
+- [ ] next
+
+> *Among* = parmi, avec un groupe de plus de deux éléments. *Between* s'emploie pour deux éléments (*between Fatou and Awa*).

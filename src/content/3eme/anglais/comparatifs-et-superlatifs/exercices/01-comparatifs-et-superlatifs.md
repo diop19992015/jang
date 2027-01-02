@@ -14,13 +14,13 @@ indices:
 
 1. *Thiès is ___ than Dakar.* (small)
 2. *This exercise is ___ than the other one.* (easy)
-3. *The BFEM is ___ than the test of 2nd grade.* (difficult)
+3. *The BFEM is ___ than the CFEE.* (difficult)
 4. *Aminata is ___ than her brother.* (tall)
 5. *Today’s lesson is ___ than yesterday’s.* (interesting)
 
 **B.** Complétez avec le superlatif.
 
-6. *August is ___ month in Senegal.* (hot)
+6. *Today is ___ day of the year!* (hot)
 7. *He is ___ pupil of the class.* (good)
 8. *This is ___ composition of the year.* (bad)
 9. *The Nile is ___ river in Africa.* (long)
@@ -28,8 +28,8 @@ indices:
 
 **C.** Traduisez en anglais.
 
-11. Dakar est aussi grand que Thiès. (as … as)
-12. Ce livre est moins cher que celui-ci. (less … than)
+11. Mon frère est aussi grand que mon père. (as … as)
+12. Ce livre est moins cher que celui-là. (less … than)
 
 ## Solution
 
@@ -38,12 +38,12 @@ indices:
 1. ***smaller*** — adjectif de 1 syllabe → *small + er* + *than* : *Thiès is smaller than Dakar.* (Thiès est plus petit que Dakar.)
 2. ***easier*** — adjectif en *-y* : *y* devient *ier* : *easier than*.
 3. ***more difficult*** — adjectif long (3 syllabes) → *more + adjectif + than*.
-4. ***taller*** — adjectif court → *taller than* (le *l* se double : *tall + er*).
+4. ***taller*** — adjectif court → *tall + er* → *taller than* (pas de doublement à ajouter : *tall* se termine déjà par deux consonnes).
 5. ***more interesting*** — adjectif long → *more interesting than*.
 
 **B.**
 
-6. ***the hottest*** — superlatif court avec consonne doublée : *hot → the hottest*, suivi de *in Senegal*.
+6. ***the hottest*** — superlatif court avec consonne doublée : *hot → the hottest*, suivi de *of the year*.
 7. ***the best*** — irrégulier : *good → better → the best* (jamais ~~*the goodest*~~).
 8. ***the worst*** — irrégulier : *bad → worse → the worst*.
 9. ***the longest*** — adjectif court → *the + long + est*.
@@ -51,7 +51,7 @@ indices:
 
 **C.**
 
-11. ***Dakar is as big as Thiès.*** — structure de l’égalité : *as + adjectif + as* ; les deux villes sont comparées à égalité.
+11. ***My brother is as tall as my father.*** — structure de l’égalité : *as + adjectif + as* ; pour la taille d’une personne, on emploie *tall* (et non *big*).
 12. ***This book is less expensive than that one.*** — infériorité : *less + adjectif + than* ; on peut aussi écrire *This book is not as expensive as that one*.
 
 :::remarque Vérification

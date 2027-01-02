@@ -44,12 +44,13 @@ Un **préfixe** se place **avant** le radical. Il ne change généralement **pas
 | **re-** | à nouveau, de nouveau | *rewrite, reread, return, rebuild, reunite* | réécrire, relire, revenir, reconstruire |
 | **mis-** | mal, de travers | *mistake, misplace, misunderstand* | se tromper, égarer, mal comprendre |
 | **non-** | absence, contraire | *nonsense, non-smoker, non-violent* | non-sens, non-fumeur, non violent |
-| **in-/im-/ir-** | contraire (selon le mot) | *indirect, impossible, irregular* | indirect, impossible, irrégulier |
+| **in-/im-/ir-/il-** | contraire (*im-* devant m, p, b ; *ir-* devant r ; *il-* devant l) | *indirect, impossible, irregular, illegal* | indirect, impossible, irrégulier, illégal |
 | **over-** | trop, en excès | *overwork, overcrowded, overeat* | surcharger, surpeuplé, manger trop |
 | **under-** | trop peu, en dessous | *underground, underestimate, undergo* | souterrain, sous-estimer, subir |
 | **pre-** | avant | *preview, prehistory, prewar* | avant-première, préhistoire, d’avant-guerre |
 | **inter-** | entre, parmi | *international, inter-school, interchange* | international, interscolaire |
-| **a-/ab-** | absence | *asleep, away, abnormal* | endormi, absent, anormal |
+| **ex-** | ancien | *ex-president, ex-pupil* | ancien président, ancien élève |
+| **semi-** | à moitié | *semicircle, semifinal* | demi-cercle, demi-finale |
 :::
 
 :::exemple Les préfixes dans une phrase
@@ -90,7 +91,7 @@ Un **suffixe** se place **après** le radical. Il change le plus souvent la **ca
 | **-ous** | adjectif (plein de) | *dangerous, famous, nervous, generous* | dangereux, célèbre, nerveux, généreux |
 | **-al** | adjectif | *national, traditional, accidental* | national, traditionnel, accidentel |
 | **-y** | adjectif (qui a) | *rainy, cloudy, dusty, salty* | pluvieux, nuageux, poussiéreux, salé |
-| **-en** | adjectif/verbe (devenir) | *wooden, widen, sharpen, deepen* | en bois, élargir, aiguiser, approfondir |
+| **-en** | adjectif (fait de) / verbe (rendre, devenir) | *wooden, widen, sharpen, deepen* | en bois, élargir, aiguiser, approfondir |
 :::
 
 :::exemple Les suffixes en contexte
@@ -102,18 +103,20 @@ Un **suffixe** se place **après** le radical. Il change le plus souvent la **ca
 
 ### Les règles d’orthographe à connaître
 
-:::formule Trois règles de formation
-1. **Verbe en -e** : le *e* tombe avant *-ful, -ous, -y* : *care → care**ful***, *beauty → beaut**iful***, *noise → nois**y***.
-2. **Consonne + voyelle courte** : on double la consonne avant *-er, -ed, -ing* : *begin → begin**n**er*, *stop → stop**p**ing*, *run → run**n**er*.
-3. **Verbe en -y** : le *y* devient *i* avant un suffixe consonne : *happy → happ**i**ness*, *decide → decid**e → decision*** ; le suffixe **-tion** se prononce /ʃn/ : *invite → invitation, educate → education, discuss → discussion*.
+:::formule Quatre règles d’orthographe
+1. **Le *-e* final muet** tombe devant un suffixe qui commence par une **voyelle** (*-ous, -y, -able, -ing, -ation*) : *fame → fam**ous***, *noise → nois**y***, *value → valu**able***, *invite → invit**ation***. Il **reste** devant un suffixe qui commence par une **consonne** (*-ful, -less, -ment, -ness*) : *care → care**ful***, *hope → hope**less***, *move → move**ment***.
+2. **Consonne finale doublée** après une voyelle courte accentuée, devant *-er, -ed, -ing* : *begin → begin**n**er*, *stop → stop**p**ing*, *run → run**n**er*.
+3. **Consonne + y → i** devant un suffixe (sauf *-ing*) : *happy → happ**i**ness*, *happ**i**ly*, *beauty → beaut**i**ful*, *easy → eas**i**ly*.
+4. **Noms en -tion / -sion** : *invite → invitation*, *educate → education*, *decide → decision* (le *d* devient *s*), *discuss → discussion* ; ce suffixe se prononce /ʃn/.
 :::
 
 :::erreur Les erreurs qui coûtent des points
-1. ~~*care + ful = carentful*~~ → jamais de *t* : ***careful***.
-2. ~~*happly*~~ → *y + consonne + suffixe consonne* → ***happiness***.
-3. ~~*beautifull*~~ → ***beautiful*** (pas de *l* final).
+1. ~~*carful*~~ → ***careful*** : le *e* de *care* reste devant *-ful* (suffixe qui commence par une consonne).
+2. ~~*happyness*~~, ~~*happyly*~~ → ***happiness***, ***happily*** : *y* devient *i*.
+3. ~~*beautifull*~~ → ***beautiful*** (un seul *l* à *-ful*) ; mais l’adverbe prend deux *l* : ***beautifully***.
 4. ~~*he is very happyly*~~ → *He is very **happy*** (adjectif après *very*) / *He smiled **happily*** (adverbe devant le verbe).
 5. Mélanger **-ful** et **-less** : *care**ful*** = soigneux (qui a du soin), *care**less*** = négligent (sans soin).
+6. ~~*fameous*~~, ~~*noisey*~~ → ***famous***, ***noisy*** : le *e* tombe devant une voyelle.
 :::
 
 :::piege Attention aux faux amis de formation
@@ -150,8 +153,8 @@ Une **famille de mots** regroupe tous les mots dérivés d’un même radical. C
 1. Nom → adjectif : ajoute **-ful** ou **-less** (*care → careful / careless*).
 2. Adjectif → adverbe : ajoute **-ly** (*careful → carefully*), sauf *y → ily* (*easy → easily*).
 3. Verbe → nom : **-tion/-sion** (*decide → decision, invite → invitation*) ou **-ment** (*enjoy → enjoyment, develop → development*).
-4. Nom → personne : **-er/-or** ou **-ist** (*teach → teacher, art → artist*).
-5. Toujours vérifier l’orthographe : *-e* qui tombe, consonne doublée, *y → i*.
+4. Verbe ou nom → personne : **-er/-or** ou **-ist** (*teach → teacher, visit → visitor, art → artist*).
+5. Toujours vérifier l’orthographe : *-e* qui tombe devant une voyelle, consonne doublée, *y → i*.
 :::
 
 :::methode Répondre à une question de word building au BFEM
@@ -164,8 +167,8 @@ Une **famille de mots** regroupe tous les mots dérivés d’un même radical. C
 ## Ce qu’il faut retenir
 
 - Structure : **préfixe + radical + suffixe** ; le préfixe change le **sens**, le suffixe change la **catégorie**.
-- Préfixes principaux : **un-/dis-/in-** (contraire), **re-** (à nouveau), **mis-** (mal), **over-/under-** (trop / trop peu), **pre-** (avant), **inter-** (entre).
+- Préfixes principaux : **un-/dis-/in-/im-/ir-/il-** (contraire), **re-** (à nouveau), **mis-** (mal), **over-/under-** (trop / trop peu), **pre-** (avant), **inter-** (entre), **ex-** (ancien).
 - Suffixes principaux : **-ful/-less** (adjectifs opposés), **-ly** (adverbe), **-ment/-tion/-ness** (noms), **-er/-or/-ist** (personnes), **-ous/-ive/-al/-y** (adjectifs).
-- Orthographe : *careful* (le *e* tombe), *happiness* (*y → i*), *beginner* (consonne doublée), *beautiful* (pas de *l* final).
+- Orthographe : *careful* (le *e* reste devant une consonne), *famous* (le *e* tombe devant une voyelle), *happiness* (*y → i*), *beginner* (consonne doublée), *beautiful* / *beautifully*.
 - Les familles de mots : *care → careful / careless → carefully* ; *decide → decision* ; *happy → happiness → happily*.
 - Au BFEM, lis la phrase avant de choisir : le suffixe doit donner **la bonne catégorie** et **le bon sens**.

@@ -63,7 +63,7 @@ Si le *y* est précédé d’une voyelle, il ne change pas : *play → played*, 
 | run | ran | run | a couru |
 | sleep | slept | slept | a dormi |
 | leave | left | left | a quitté |
-| get | got | gotten | a obtenu |
+| get | got | got (américain : gotten) | a obtenu |
 | feel | felt | felt | a senti |
 | stand | stood | stood | s’est tenu debout |
 
@@ -92,7 +92,7 @@ $$
 | Prétérit simple | Prétérit continu |
 | --- | --- |
 | *yesterday, the day before* | *while, whilst* (pendant que) |
-| *last night, last week, last year* | *when* (quand — + action longue) |
+| *last night, last week, last year* | *when* + action brève (*When I arrived, it was raining*) |
 | *…ago* (*two hours ago*, *ten years ago*) | *at 7 o’clock yesterday* |
 | *in 2021* (année passée) | *at that moment, all morning* |
 | *when I was young, one day, then* | *all day long* |
@@ -112,10 +112,12 @@ Variante : *When + prétérit simple, prétérit continu* :
 - ***When** he **arrived**, we **were having** lunch.* (Quand il est arrivé, nous déjeunions.)
 :::
 
-## Tableau récapitulatif des trois formes du passé
+## Tableau récapitulatif des formes du passé
 
 | Temps | Construction | Usage | Exemple |
 | --- | --- | --- | --- |
 | Prétérit simple | base + *-ed* / irrégulier | fait terminé | *She **wrote** a letter.* |
 | Prétérit continu | *was/were + -ing* | action en cours | *She **was writing** a letter.* |
 | Avec *did* | *did + base* | question / négation | ***Did** she **write**? / She **didn’t write**.* |
+| Past perfect | *had* + participe passé | action antérieure | *She **had written** the letter before I came.* |
+| Used to | *used to* + base | habitude révolue | *She **used to write** poems.* |

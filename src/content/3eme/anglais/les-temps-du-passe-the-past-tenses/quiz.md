@@ -178,3 +178,47 @@ Complétez : « While I ___ dinner, the lights went out. »
 - [ ] cook
 
 > Action longue en cours (prétérit continu) interrompue par une action courte (prétérit simple).
+
+## Question
+
+Complétez : « After she ___ her homework, she went to bed. »
+
+- [ ] has finished
+- [x] had finished
+- [ ] was finishing
+- [ ] finishes
+
+> Les devoirs sont finis **avant** le coucher, qui est lui-même passé : l'action antérieure se met au **past perfect** (*had* + participe passé).
+
+## Question
+
+Quelle est la forme négative de « I used to like fish » ?
+
+- [ ] I usedn't to like fish.
+- [ ] I didn't used to like fish.
+- [x] I didn't use to like fish.
+- [ ] I don't use to like fish.
+
+> Comme pour tout prétérit simple, la négation se fait avec *didn't* + base verbale : **didn't use to**. Le *-d* disparaît après *didn't*.
+
+## Question
+
+Quelle phrase est correcte ?
+
+- [ ] I have seen him yesterday.
+- [ ] I have seen him two days ago.
+- [x] I saw him two days ago.
+- [ ] I was seeing him two days ago.
+
+> *Ago* et *yesterday* situent l'action dans un passé terminé : ils exigent le **prétérit simple** (*saw*). Le present perfect ne s'emploie jamais avec un marqueur daté.
+
+## Question
+
+Complétez : « The pupils ___ singing when the headmaster came in. »
+
+- [ ] was
+- [x] were
+- [ ] did
+- [ ] are
+
+> *The pupils* est pluriel (*they*) : le prétérit continu se forme avec **were** + -ing. L'arrivée du directeur (*came*, prétérit simple) interrompt l'action en cours.

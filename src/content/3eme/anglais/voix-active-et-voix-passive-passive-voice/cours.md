@@ -193,13 +193,15 @@ Les verbes d’état ou d’existence ne connaissent pas le passif : *be, have, 
 
 ### 5. Le passif impersonnel
 
-Pour les verbes *say, believe, know, think, expect, tell, hope*, on utilise deux structures :
+Pour les verbes *say, believe, know, think, expect, hope*, on utilise deux structures :
 
 :::formule Passif impersonnel
 - **It is said that** + phrase : *It is said that the thief was arrested.*
 - **Subject + is said to + infinitif** : *The thief **is said to be** in Dakar.* (On dit que le voleur est à Dakar.)
 
 Avec le même schéma : *It is believed that…* → *… is believed to…*, *It is known that…* → *… is known to…*
+
+Si le fait est **antérieur**, on emploie l’infinitif passé : *It is said that the thief **was arrested**.* → *The thief **is said to have been arrested**.*
 :::
 
 ### 6. Le passif avec « get »

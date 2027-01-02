@@ -50,9 +50,10 @@ objectifs:
 1. Choisir le **mot interrogatif** (oui/non → aucun mot).
 2. Repérer l’**auxiliaire** : *be*, *have*, un modal, sinon *do/does/did*.
 3. **Inversion** auxiliaire + sujet, puis verbe principal à la base verbale.
-4. Après *did*, tout le reste est au **passé** et le verbe redevient base (*Did you go?*).
-5. **Question à un mot souligné** : remplacer ce groupe par le bon mot, poser la question à toute la phrase, vérifier que la phrase y répond.
-6. **Question indirecte** : supprimer l’inversion, ordre sujet + verbe (*I don’t know where the school is*).
+4. Avec *did*, c’est l’auxiliaire qui porte le passé : le verbe redevient base (*Did you go?*).
+5. Question sur le **sujet** : pas de *do* (*Who gave you this book?*).
+6. **Question à un mot souligné** : remplacer ce groupe par le bon mot, poser la question à toute la phrase, vérifier que la phrase y répond.
+7. **Question indirecte** : supprimer l’inversion, ordre sujet + verbe (*I don’t know where the school is*).
 
 :::erreur Les erreurs qui coûtent des points
 1. ~~*Where he is from?*~~ → ***Where is he from?*** (inversion oubliée).

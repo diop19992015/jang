@@ -126,7 +126,7 @@ Quel verbe ne s'emploie normalement pas au présent continu ?
 
 ## Question
 
-Quel est le gérondif de *swim* ?
+Quelle est la forme en *-ing* de *swim* ?
 
 - [ ] swiming
 - [x] swimming
@@ -178,3 +178,47 @@ Où se place l'adverbe de fréquence avec un verbe ordinaire ?
 - [ ] Avant le sujet, toujours.
 
 > *She often reads.* / *She is often late.*
+
+## Question
+
+Complétez : « I have lived in Thiès ___ ten years. »
+
+- [ ] since
+- [x] for
+- [ ] ago
+- [ ] during
+
+> *Ten years* est une **durée** : on emploie **for** avec le present perfect. *Since* introduit un point de départ (*since 2015*), et *ago* s'emploie avec le prétérit.
+
+## Question
+
+Complétez : « She ___ already ___ her homework. »
+
+- [ ] is … finishing
+- [ ] does … finish
+- [x] has … finished
+- [ ] have … finished
+
+> *Already* accompagne le **present perfect** : *has* (3e personne) + participe passé : *She has already finished her homework.*
+
+## Question
+
+Quelle phrase est correcte ?
+
+- [ ] He always is late.
+- [ ] Always he is late.
+- [x] He is always late.
+- [ ] He is late always usually.
+
+> L'adverbe de fréquence se place **après le verbe *be*** (*He is always late*), mais **avant** un verbe ordinaire (*He always arrives late*).
+
+## Question
+
+Que signifie « We are leaving Dakar tomorrow » ?
+
+- [ ] Nous quittions Dakar demain.
+- [x] Nous quittons Dakar demain (c'est prévu).
+- [ ] Nous quittons toujours Dakar.
+- [ ] Nous avons quitté Dakar.
+
+> Avec un marqueur de futur (*tomorrow*), le présent continu exprime un **projet déjà organisé**.

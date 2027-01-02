@@ -178,3 +178,47 @@ Complétez : « ___ did you meet at the party? » (complément de personne)
 - [ ] Where
 
 > *Whom* (soutenu) ou *who* (courant) interroge sur le complément de personne.
+
+## Question
+
+Quelle question correspond à « **Aminata** broke the window » ?
+
+- [ ] Who did break the window?
+- [ ] Whom broke the window?
+- [x] Who broke the window?
+- [ ] Who did Aminata break?
+
+> On interroge sur le **sujet** (*Aminata*) : *who* prend sa place et l'ordre reste celui de l'affirmative, **sans** *did* : *Who broke the window?* *Who did Aminata break?* porterait sur le complément.
+
+## Question
+
+« ___ is Thiès from Dakar? — About 70 kilometres. »
+
+- [ ] How long
+- [x] How far
+- [ ] How much
+- [ ] How often
+
+> La réponse est une **distance** : on demande *How far…?* *How long* porte sur une durée (ou une longueur d'objet), *how often* sur une fréquence.
+
+## Question
+
+Transformez en question indirecte : « Is the shop open? » → « Do you know ___ ? »
+
+- [ ] is the shop open
+- [ ] if is the shop open
+- [x] if the shop is open
+- [ ] that the shop is open
+
+> Une question fermée (oui/non) devient indirecte avec **if** (ou *whether*), puis l'ordre **sujet + verbe** : *Do you know if the shop is open?*
+
+## Question
+
+« ___ bus goes to Thiès, the red one or the blue one? »
+
+- [ ] What
+- [ ] Whose
+- [ ] Who
+- [x] Which
+
+> Le choix est **limité** à deux possibilités connues (le rouge ou le bleu) : on emploie **which**. *What* s'emploie pour une réponse ouverte.

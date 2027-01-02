@@ -38,10 +38,10 @@ Le gérondif est utilisé **comme un nom** (*Reading is fun*) ; le participe pr�
 :::formule Liste à apprendre
 | Groupe | Verbes |
 | --- | --- |
-| Plaisir, activité | **enjoy, like, love, hate, prefer, can’t stand, feel like** |
+| Plaisir, activité | **enjoy, can’t stand, feel like** (et *like, love, hate, prefer*, qui acceptent aussi *to*) |
 | Éviter, finir, continuer | **avoid, finish, keep, mind, give up, stop (doing), go on, postpone, delay** |
 | Parler, penser, imaginer | **discuss, suggest, consider, imagine, admit, deny, risk, miss** |
-| Habitude | **be used to, be busy, be tired of, be interested in, look forward to** |
+| Expressions | **be used to, be busy, be tired of, be interested in, look forward to, can’t help, it’s no use, it’s worth** |
 :::
 
 - *I **enjoy reading** novels.* (J’aime lire des romans.)
@@ -53,9 +53,11 @@ Le gérondif est utilisé **comme un nom** (*Reading is fun*) ; le participe pr�
 :::formule Liste à apprendre
 | Groupe | Verbes |
 | --- | --- |
-| Volonté, désir | **want, wish, would like, hope, expect, desire, ask** |
+| Volonté, désir | **want, wish, would like, hope, expect, ask (somebody) to** |
 | Décision, choix | **decide, choose, agree, plan, arrange, promise, refuse, offer** |
-| Capacité, résultat | **can / be able to, manage, fail, afford, learn, teach, seem, tend** |
+| Capacité, résultat | **be able to, manage, fail, afford, learn, seem, tend** |
+
+Attention : les modaux (*can, must, will, should*) sont suivis de la base verbale **sans** *to* : *I can swim*.
 :::
 
 - *I **would like to visit** Gorée Island.* (J’aimerais visiter l’île de Gorée.)
@@ -88,12 +90,12 @@ Les verbes d’activité comme *like, love, hate, prefer, start, begin, continue
 | by | *He passed **by working** hard.* | Il a réussi en travaillant dur. |
 | without | *She left **without saying** bye.* | Elle est partie sans dire au revoir. |
 | instead of | ***Instead of staying**, we went out.* | Au lieu de rester… |
-| because of | *Because of **raining**, we stayed.* | À cause de la pluie… |
+| for | *Thank you **for helping** me.* | Merci de m’avoir aidé. |
 | in spite of | ***In spite of being** tired, he worked.* | Malgré la fatigue… |
 | at / in / of / about / for / from | *good **at drawing**, think **of going**, proud **of being*** | fort en dessin, penser à aller… |
 | look forward to | *I look forward **to seeing** you.* | J’attends avec impatience de te voir. |
 | be used to | *He is used **to getting** up early.* | Il est habitué à se lever tôt. |
-| be interested in | *I’m interested **in learning** English.* | Je suis intéressé par l’apprentissage de l’anglais. |
+| be interested in | *I’m interested **in learning** English.* | Apprendre l’anglais m’intéresse. |
 | How / What about | ***How about going** now?* | Et si on y allait maintenant ? |
 :::
 

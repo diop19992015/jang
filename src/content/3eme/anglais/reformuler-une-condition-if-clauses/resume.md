@@ -35,6 +35,14 @@ objectifs:
 - ***Revise, otherwise** you will fail.* (Révise, sinon tu échoueras.)
 :::
 
+:::formule Autres tournures
+- *provided (that) / as long as* + présent = à condition que : *You can go **as long as** you are careful.*
+- *in case* + présent = au cas où : *Take a jacket **in case** it gets cold.*
+- *without / but for* + nom = sans : ***But for** the rain, we would have won.*
+- Fait présent → type 2 : *I don't have money* → *If I **had** money, I **could** buy a bike.*
+- Fait passé → type 3 : *He didn't come because he was ill* → *If he **hadn't been** ill, he **would have come**.*
+:::
+
 ## Méthode express
 
 1. Lire la phrase et dire son sens : condition (« si… ne »), cause (« parce que »), conséquence (« donc ») ou alternative (« sinon ») ?
@@ -57,7 +65,9 @@ objectifs:
 - **cause** : cause (*because*).
 - **consequence** : conséquence (*so*, *that's why*).
 - **unless** : à moins que, si… ne.
-- **otherwise** : sinon.
+- **otherwise / or else** : sinon.
+- **provided (that) / as long as** : à condition que.
+- **in case** : au cas où.
 - **to hurry (up)** : se dépêcher.
 - **to miss** : rater, manquer.
 - **to fail (an exam)** : échouer à un examen.

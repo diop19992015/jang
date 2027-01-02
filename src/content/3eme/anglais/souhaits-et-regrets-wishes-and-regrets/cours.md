@@ -34,7 +34,7 @@ Le mot *wish* ne change jamais : c'est **le temps du verbe suivant** qui indique
 ## Objectif 1 : wish et if only sur le présent
 
 :::formule Wish + présent (le temps du passé)
-Quand la réalité est au **présent**, on met le verbe qui suit *wish* à **l'imparfait** (past simple) ou à **l'auxiliaire past** (*was / were*).
+Quand la réalité est au **présent**, on met le verbe qui suit *wish* au **prétérit** (past simple : *knew, had, could*, et *were* pour *be*). En français, on le traduit souvent par un imparfait ou un subjonctif : c'est pourquoi ce chapitre l'appelle parfois « imparfait ».
 :::
 
 | Réalité (présent) | Souhait avec *wish* | Français |
@@ -48,15 +48,15 @@ Quand la réalité est au **présent**, on met le verbe qui suit *wish* à **l'i
 1. Écrire la phrase de réalité au présent.
 2. Ajouter *wish*.
 3. Repousser le verbe **d'un temps en arrière** : présent → imparfait, *have* → *had*, *is/am/are* → *was/were*.
-4. Traduire : « je voudrais que… » (subjontif en français).
+4. Traduire : « je voudrais que… » (subjonctif en français).
 :::
 
 :::erreur Attention au was / were
-Après *wish*, l'imparfait de *be* s'écrit **were** pour tous les sujets à l'écrit soigné : *I wish I **were** taller* (et non ~~*I wish I was taller*~~). Au BFEM, *were* est toujours accepté, *was* toléré à l'oral.
+Après *wish*, le prétérit de *be* s'écrit **were** pour tous les sujets à l'écrit soigné : *I wish I **were** taller*. *I wish I was taller* est courant à l'oral, mais au BFEM, écris toujours *were*.
 :::
 
 :::piege Wish ne prend jamais will
-On ne dit pas ~~*I wish I will pass*~~ pour exprimer un souhait présent : le souhait contraire au présent utilise l'imparfait. *Will* se réserve au cas *wish + would* (voir plus bas).
+On ne dit pas ~~*I wish I will pass*~~ : après *wish*, jamais de *will*. Pour un souhait tourné vers l'avenir, on emploie ***would*** (voir plus bas), ou bien *hope* si la chose est possible (*I hope I will pass*).
 :::
 
 ## Objectif 2 : regretter le passé (wish + past perfect)
@@ -81,7 +81,7 @@ Quand la réalité est au **passé**, on met le verbe de *wish* au **plus-que-pa
 :::
 
 :::erreur Deux temps, deux sens
-- *I wish I **went** to Saint-Louis* → souhait **présent** (mais j'y suis pas).
+- *I wish I **lived** in Saint-Louis* → souhait **présent** (je voudrais habiter à Saint-Louis, mais je n'y habite pas).
 - *I wish I **had gone** to Saint-Louis* → regret **passé** (je n'y suis pas allé alors que j'aurais pu).
 Ne confonds pas les deux : le plus-que-parfait regarde **toujours en arrière**.
 :::
@@ -89,11 +89,11 @@ Ne confonds pas les deux : le plus-que-parfait regarde **toujours en arrière**.
 ## Objectif 3 : wish + would
 
 :::formule Wish + would (le changement du futur)
-***Wish + would + infinitif*** exprime le désir qu'une situation **change à l'avenir**, souvent avec une petite impatience. Il s'agit de la conduite d'une **autre personne**.
+***Wish + would + infinitif*** exprime le désir qu'une situation **change à l'avenir**, souvent avec une petite impatience. Il s'agit de la conduite d'une **autre personne**, ou d'une situation qui ne dépend pas de nous (la pluie, le bruit…).
 :::
 
 :::exemple Envie que ça change
-- *I **wish** it **would** rain soon.* (J'aimerait qu'il pleuve enfin — il ne pleut pas encore.)
+- *I **wish** it **would** rain soon.* (J'aimerais qu'il pleuve enfin — il ne pleut pas encore.)
 - *My little brother **wishes** his parents **would** buy him a bike.* (Mon petit frère voudrait que ses parents lui achètent un vélo.)
 - *We **wish** the teacher **would** speak more slowly.* (Nous aimerions que le maître parle plus lentement.)
 :::
@@ -108,6 +108,21 @@ Ne confonds pas les deux : le plus-que-parfait regarde **toujours en arrière**.
 
 :::piege Would n'aime pas I
 On dit difficilement *I wish I would…* : le sujet de *would* doit être **quelqu'un d'autre** (ou autre chose) que celui qui fait le souhait. Pour soi-même, on utilise plutôt *I wish I could…* : *I wish I could swim.* (Je voudrais savoir nager.)
+:::
+
+## D'autres façons d'exprimer le regret et le souhait
+
+:::formule Should have, regret, it's time
+| Tournure | Sens | Exemple |
+| --- | --- | --- |
+| *should have* + participe passé | reproche, regret sur le passé | *You **should have told** me the truth.* (Tu aurais dû me dire la vérité.) |
+| *regret* + **-ing** | regretter une action passée | *She **regrets missing** the bus.* (Elle regrette d'avoir raté le bus.) |
+| *It's time* + sujet + prétérit | il est temps que… (c'est même un peu tard) | ***It's time** we **went** home.* (Il est temps que nous rentrions.) |
+:::
+
+:::exemple Une même idée, trois tournures
+- *I wish I had revised.* = *If only I had revised!* = *I **should have revised**.*
+- Toutes trois regrettent un fait **passé** : je n'ai pas révisé.
 :::
 
 ## Méthode générale du chapitre
@@ -133,3 +148,4 @@ On dit difficilement *I wish I would…* : le sujet de *would* doit être **quel
 - Réalité au **passé** → *wish* + **plus-que-parfait** (*had + participe*) : c'est le **regret**.
 - Situation à **faire changer** → *wish* + **would + infinitif** (généralement le sujet d'un autre).
 - Après *wish*, jamais de *will* et jamais de présent simple.
+- Autres tournures : *should have* + participe passé (reproche), *regret* + *-ing*, *It's time* + prétérit.

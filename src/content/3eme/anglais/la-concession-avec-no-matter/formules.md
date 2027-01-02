@@ -7,11 +7,11 @@
 | Formule | Sens en français | Exemple en anglais |
 | --- | --- | --- |
 | *no matter what* | quoi que, peu importe quoi | *No matter what you do, do it well.* |
-| *no matter who* | qui que ce soit | *No matter who enters, knock first.* |
+| *no matter who* | qui que ce soit | *No matter who calls, take a message.* |
 | *no matter where* | où que, peu importe où | *No matter where you are, call me.* |
 | *no matter when* | peu importe quand, à quelque moment que | *No matter when you start, finish today.* |
-| *no matter how* | comment que, quel que | *No matter how fast you run, be careful.* |
-| *no matter which* | quel que, lequel que | *No matter which class you join, work hard.* |
+| *no matter how* | si … que, peu importe à quel point | *No matter how fast you run, be careful.* |
+| *no matter which* | quel que soit le … que | *No matter which class you join, work hard.* |
 
 :::remarque Test rapide
 Remplace *no matter* par **peu importe** : si la phrase a du sens, la structure est correcte.
@@ -26,8 +26,8 @@ Remplace *no matter* par **peu importe** : si la phrase a du sens, la structure 
 | *who* | **whoever** | qui que ce soit | *Whoever wins, shake his hand.* |
 | *where* | **wherever** | où que, partout où | *Wherever you go, remember home.* |
 | *when* | **whenever** | chaque fois que, à quelque moment que | *Whenever you need help, ask me.* |
-| *how* | **however** | quel que…, cependant | *However difficult it is, try.* |
-| *which* | **whichever** | quel que, n’importe lequel | *Whichever seat you take, be quiet.* |
+| *how* | **however** | si … que ; aussi « cependant » | *However difficult it is, try.* |
+| *which* | **whichever** | quel que soit le … que, n’importe lequel | *Whichever seat you take, be quiet.* |
 
 :::formule Équivalences à mémoriser
 - *No matter what* = ***Whatever***
@@ -51,11 +51,11 @@ Remplace *no matter* par **peu importe** : si la phrase a du sens, la structure 
 :::
 
 :::remarque Attention à *however*
-- *However tired you are* = **quel que soit** ta fatigue (concession).
+- *However tired you are* = **quelle que soit** ta fatigue (concession).
 - *However, I am tired.* = **cependant** je suis fatigué (adverbe de liaison, suivi d’une virgule).
 :::
 
-## Après un nom : whatever / whoever + nom
+## Complément d’un verbe : whatever, whoever, wherever
 
 | Structure | Exemple | Traduction |
 | --- | --- | --- |
@@ -63,8 +63,8 @@ Remplace *no matter* par **peu importe** : si la phrase a du sens, la structure 
 | *whoever + verbe* | ***Whoever did this** is wrong.* | Quiconque a fait cela a tort. |
 | *wherever + sujet + verbe* | *Sit **wherever you want**.* | Assieds-toi où tu veux. |
 
-:::remarque Après un nom ou un verbe, pas de *no matter*
-On dit *whatever you want*, **jamais** *no matter whatever you want* : *no matter* et *-ever* sont deux façons **identiques** d’exprimer la même concession.
+:::remarque Complément d’un verbe : pas de *no matter*
+Avec le sens de « tout ce que », seul le mot en *-ever* convient : *Take whatever you want*, jamais ~~*Take no matter what you want*~~. Et on ne cumule jamais les deux : ~~*no matter whatever*~~.
 :::
 
 ## Ordre des mots et conjugaison
@@ -84,6 +84,8 @@ On dit *whatever you want*, **jamais** *no matter whatever you want* : *no matte
 | qui que ce soit | *no matter who* / *whoever* |
 | où que tu ailles | *no matter where you go* / *wherever you go* |
 | quelle que soit la difficulté | *no matter how difficult it is* / *however difficult it is* |
-| quand bien même il pleut | *no matter how much it rains* |
+| même s’il pleut beaucoup | *no matter how much it rains* |
+| bien qu’il pleuve | *although it is raining* |
+| malgré la pluie | *despite the rain* / *in spite of the rain* |
 | tout ce que tu veux | *whatever you want* |
 | n’importe quelle raison | *whatever the reason* |

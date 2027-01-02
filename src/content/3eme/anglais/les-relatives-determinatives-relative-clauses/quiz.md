@@ -8,11 +8,11 @@ demo: false
 Compléter : « The girl ___ lives next door is my cousin. »
 
 - [ ] which
-- [ ] that lives (sans pronom)
+- [ ] what
 - [x] who
 - [ ] whose
 
-> *The girl* est une **personne** et le relatif est **sujet** du verbe *lives* : on utilise **who** (ou *that*). *Which* sert aux choses, *whose* exprime la possession, et la suppression du relatif est impossible ici car il est sujet.
+> *The girl* est une **personne** et le relatif est **sujet** du verbe *lives* : on utilise **who** (ou *that*). *Which* sert aux choses, *whose* exprime la possession, *what* n'a pas d'antécédent ; et la suppression du relatif est impossible ici car il est sujet.
 
 ## Question
 
@@ -178,3 +178,47 @@ Quelle est la fonction d'une relative déterminative ?
 - [ ] Exprimer le temps.
 
 > *The boy who won the race is my cousin* : sans la relative, on ne sait pas de quel garçon il s'agit.
+
+## Question
+
+Dans quelle phrase le pronom relatif **peut-il** être supprimé ?
+
+- [ ] The man who repairs bicycles lives here.
+- [x] The dress that Awa bought is beautiful.
+- [ ] The dog which barks every night is ours.
+- [ ] The girl whose mother is a nurse is my friend.
+
+> Dans *The dress that Awa bought*, le relatif est **COD** de *bought* (*Awa bought the dress*) : on peut écrire *The dress Awa bought is beautiful.* Dans les autres phrases, le relatif est sujet (*who repairs*, *which barks*) ou exprime la possession (*whose*) : il est obligatoire.
+
+## Question
+
+Complétez : « The man ___ car was stolen went to the police. »
+
+- [ ] who's
+- [ ] who
+- [x] whose
+- [ ] which
+
+> La voiture **appartient** à l'homme (*the man's car*) : on emploie **whose** (« dont la voiture »). ~~*who's*~~ est la contraction de *who is* / *who has*.
+
+## Question
+
+Quelle phrase est correcte ?
+
+- [ ] This is the house he lives.
+- [x] This is the house he lives in.
+- [ ] This is the house which he lives.
+- [ ] This is the house where he lives in.
+
+> Avec la préposition **rejetée à la fin**, le relatif peut disparaître : *the house (that) he lives in*. On peut aussi dire *the house where he lives* ou *the house in which he lives*, mais jamais sans préposition (~~*the house he lives*~~), ni avec *where* et *in* ensemble.
+
+## Question
+
+Reliez les deux phrases : « I have a friend. His sister is a singer. »
+
+- [ ] I have a friend who sister is a singer.
+- [ ] I have a friend which sister is a singer.
+- [x] I have a friend whose sister is a singer.
+- [ ] I have a friend whose his sister is a singer.
+
+> *His sister* exprime la possession : *his* est remplacé par **whose**. On ne garde pas le possessif : ~~*whose his sister*~~.

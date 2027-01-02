@@ -20,7 +20,7 @@ Le texte suivant est composé à la manière d’un sujet de BFEM.
 
 *Example : I have never been so happy. → Never have I been so happy.*
 
-6. *I had hardly closed my eyes when the phone rang.* (1.5 point)
+6. *I had hardly closed my eyes when the phone rang.* (1 point)
 7. *He had no sooner arrived than it started to rain.* (2 points)
 8. *They understood the rule only after the teacher gave an example.* (2 points)
 
@@ -38,8 +38,8 @@ Le texte suivant est composé à la manière d’un sujet de BFEM.
 1. ***has never*** — l’adverbe se place **devant** l’auxiliaire : *she has never been to the Casamance* (elle n’est jamais allée en Casamance).
 2. ***Hardly*** (ou *Scarcely*) — tête de phrase avec inversion : ***Hardly had she arrived in Ziguinchor when…*** ; la conjonction de la phrase suivante est *when*.
 3. ***when*** — conjonction obligatoire avec *hardly* : *Hardly had she arrived **when** she called her parents* (jamais *than*, qui sert avec *no sooner*).
-4. ***hardly*** — structure figée : *had **hardly** + V3 + when* : *She had hardly left the hotel when a heavy rain began.* (À peine avait-elle quitté l’hôtel qu’une forte pluie se mit à faire.)
-5. ***Only*** — *only when* en tête déclenche l’inversion : ***Only when the rain stopped*** (C’est seulement quand la pluie s’était arrêtée que…).
+4. ***hardly*** — structure figée : *had **hardly** + V3 + when* : *She had hardly left the hotel when a heavy rain began.* (À peine avait-elle quitté l’hôtel qu’une forte pluie se mit à tomber.)
+5. ***Only*** — *only when* en tête déclenche l’inversion : ***Only when the rain stopped did she visit the market*** (C’est seulement quand la pluie s’est arrêtée qu’elle a visité le marché).
 
 **Partie B.**
 
@@ -58,7 +58,7 @@ Le texte suivant est composé à la manière d’un sujet de BFEM.
     L’adverbe *never* en tête impose l’ordre **auxiliaire + sujet** : *have* passe devant *I*. (1 point)
 12. - ***Not until the teacher repeated it did she understand the lesson.***
     - ***Only after the teacher repeated the lesson did she understand it.***
-    Les deux structures déclenchent l’inversion avec **did** + sujet + base ; la version sans inversion reste possible : *She did not understand the lesson until the teacher repeated it.* (1.5 points : deux débuts corrects, dont un avec inversion)
+    Les deux structures déclenchent l’inversion avec **did** + sujet + base ; la version sans inversion reste possible : *She did not understand the lesson until the teacher repeated it.* (1.5 points : deux débuts corrects avec inversion)
 
 :::piege Le couple conjonction + inversion
 Deux fautes se suivent presque toujours : mélanger *when* et *than*, puis oublier l’inversion. Retiens : ***hardly… when***, ***no sooner… than***, ***not until*** + inversion, ***only*** + complément + inversion. Un seul mot de travers et le point entier part.

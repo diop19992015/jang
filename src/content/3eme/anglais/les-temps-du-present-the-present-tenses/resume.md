@@ -35,6 +35,12 @@ objectifs:
 | Situation temporaire | Présent continu | *He **is staying** in Saint-Louis this week.* |
 :::
 
+:::formule Present perfect
+- **Formation** : *have / has* + participe passé → *She **has lived** in Dakar since 2015.*
+- **Usage** : situation qui dure encore (*since* + point de départ, *for* + durée), expérience (*ever, never*), action récente (*just, already, yet*).
+- Jamais avec un moment passé précis (*yesterday, ago*) : on prend alors le prétérit.
+:::
+
 :::formule Les indices (marqueurs)
 - **Présent simple** : *always, usually, often, sometimes, never, every day, on Mondays, twice a week*.
 - **Présent continu** : *now, at the moment, right now, today, this week, Look!, Listen!*
@@ -51,7 +57,7 @@ objectifs:
 :::erreur Les erreurs qui coûtent des points
 1. Oublier le *-s* : ~~She go to school~~ → *She **goes** to school*.
 2. Après *doesn’t/does*, garder le *-s* : ~~Does she likes?~~ → *Does she **like**?*
-3. Mettre un verbe d’état au continu : ~~I am knowing~~ → *I **know** ; ~~I am agree~~ → *I **agree***.
+3. Mettre un verbe d’état au continu : ~~I am knowing~~ → *I **know*** ; ~~I am agree~~ → *I **agree***.
 4. Écrire *He doing his homework* : l’auxiliaire manque → *He **is doing** his homework*.
 5. Mauvaise forme de *-ing* : ~~setting~~ → *sitting*, ~~livving~~ → *living*.
 :::
@@ -61,7 +67,8 @@ objectifs:
 - **Base verbale** : l’infinitif sans *to* (*play, go, work*).
 - **Auxiliaire** : petit verbe qui porte la conjugaison (*do, does, am, is, are*).
 - **3e personne du singulier** : *he, she, it* (la seule personne qui prend le *-s*).
-- **Verbe d’état (stative verb)** : verbe d’action non utilisable au continu (*like, know, want, believe, belong*).
+- **Verbe d’état (stative verb)** : verbe qui exprime un état et non une action, normalement pas employé au continu (*like, know, want, believe, belong*).
+- **Present perfect** : *have/has* + participe passé (*I have finished*).
 - **Marqueur temporel** : mot qui indique le temps (*every day, now*…).
 - **Action en cours** : action qui se passe au moment où l’on parle (→ présent continu).
 - **Habitude** : action répétée régulièrement (→ présent simple).

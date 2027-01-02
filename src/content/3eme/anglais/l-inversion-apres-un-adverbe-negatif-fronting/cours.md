@@ -55,7 +55,7 @@ On reprend l’auxiliaire de la phrase de départ :
 
 :::exemple Au contexte sénégalais
 - *Never have I eaten such a good thiéboudienne.* (Je n’ai jamais mangé un si bon thiéboudienne.)
-- *Seldom do the pupils of our class miss the morning revision.* (Nos élèves manquent rarement la révision du matin.)
+- *Seldom do the pupils of our class miss the morning revision.* (Les élèves de notre classe manquent rarement la révision du matin.)
 - *Nowhere in Senegal is the sunset more beautiful than in Saint-Louis.* (Nulle part au Sénégal le coucher de soleil n’est plus beau qu’à Saint-Louis.)
 :::
 
@@ -91,9 +91,17 @@ Les mots *only, not only, at no time, in no way, under no circumstances* placent
 | **Only in / at / after…** | *Only in Dakar have I seen this.* | C’est seulement à Dakar que j’ai vu cela. |
 | **Not only… but also** | *Not only is he clever, but he is also kind.* | Il est non seulement intelligent, mais aussi gentil. |
 | **At no time** | *At no time did they complain.* | À aucun moment ils ne se sont plaints. |
-| **In no way** | *In no way is this acceptable.* | En aucun cas c’est acceptable. |
+| **In no way** | *In no way is this acceptable.* | Ce n’est en aucun cas acceptable. |
 | **Under no circumstances** | *Under no circumstances may you open this door.* | En aucune circonstance vous ne devez ouvrir cette porte. |
-| **Neither… nor** | *Neither the teacher nor the pupils were late.* | Ni le maître ni les élèves n’ont été en retard. |
+| **Neither / Nor** (reprise négative) | *I can’t swim. — Neither can I.* | Je ne sais pas nager. — Moi non plus. |
+:::
+
+:::remarque So do I / Neither do I
+Pour dire « moi aussi » ou « moi non plus », on utilise aussi l’inversion : **So / Neither + auxiliaire + sujet**.
+- *I like football. — **So do I.*** (Moi aussi.)
+- *She didn’t come. — **Neither did he.*** (Lui non plus.)
+
+Attention : *Neither the teacher nor the pupils were late* (ni… ni…) **n’entraîne pas** d’inversion : *neither* y porte sur le sujet.
 :::
 
 :::exemple Restriction en tête
@@ -147,4 +155,5 @@ Si *only* modifie le **sujet**, il n’y a pas d’inversion : *Only the teacher
 - L’auxiliaire est celui de la phrase de départ ; sans auxiliaire, on ajoute **do/does/did**.
 - *Hardly… **when***, *No sooner… **than***, *Not until…* + auxiliaire.
 - *Not only… but also* : inversion dans la première partie seulement.
+- *So do I* (moi aussi) / *Neither do I* (moi non plus) : **so / neither + auxiliaire + sujet**.
 - Pas d’inversion quand *only* modifie le sujet, et jamais de double négation.

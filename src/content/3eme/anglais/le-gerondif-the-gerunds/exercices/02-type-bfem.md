@@ -12,7 +12,7 @@ indices:
 
 Le texte suivant est composé à la manière d’un sujet de BFEM.
 
-« Aminata loves **(1)** (read) stories about old Senegal. Last year, she avoided **(2)** (spend) money on comics and decided **(3)** (join) the school library. At first, she was afraid **(4)** (speak) English in front of the class, but her teacher encouraged her **(5)** (try) again and again. By **(6)** (practise) every day, Aminata became a confident speaker. She now looks forward to **(7)** (take) the BFEM exam, and her parents are proud of her **(8)** (make) such progress. »
+« Aminata loves **(1)** (read) stories about old Senegal. Last year, she avoided **(2)** (spend) money on comics and decided **(3)** (join) the school library. At first, she was afraid **(4)** (speak) English in front of the class, but her teacher encouraged her **(5)** (try) again and again. By **(6)** (practise) every day, Aminata became a confident speaker. She now looks forward to **(7)** (take) the BFEM exam, and her parents are proud of her for **(8)** (make) such progress. »
 
 **Partie A.** Complétez le texte avec la forme correcte du verbe entre parenthèses : gérondif ou infinitif. (8 × 0,5 point = 4 points)
 
@@ -34,14 +34,14 @@ Le texte suivant est composé à la manière d’un sujet de BFEM.
 
 **Partie A.**
 
-1. ***reading*** — *love* + gérondif exprime le plaisir : *Aminata loves **reading** stories…* (Aminata aime lire des histoires…).
+1. ***reading*** (ou *to read*) — *love* accepte les deux formes ; le gérondif insiste sur le plaisir : *Aminata loves **reading** stories…* (Aminata adore lire des histoires…).
 2. ***spending*** — *avoid* est un verbe à gérondif : *avoided **spending** money* (elle a évité de dépenser de l’argent).
 3. ***to join*** — *decide* est un verbe à infinitif : *decided **to join** the school library* (elle a décidé de rejoindre la bibliothèque scolaire).
 4. ***of speaking*** — *be afraid **of*** : *of* est une préposition → *-ing* obligatoire : *afraid **of speaking** English* (elle avait peur de parler anglais).
 5. ***to try*** — *encourage quelqu’un **to do*** : verbe suivi de l’infinitif : *encouraged her **to try*** (il l’a encouragée à réessayer).
 6. ***practising / practicing*** — *by* est une préposition → gérondif : *By **practising** every day* (en pratiquant chaque jour).
 7. ***taking*** — *look forward **to*** : *to* est ici une **préposition**, pas l’infinitif : *looks forward to **taking** the BFEM* (elle attend avec impatience de passer le BFEM).
-8. ***making*** — *be proud **of*** : préposition *of* → gérondif : *proud of her **making** such progress* (fiers qu’elle ait fait de tels progrès).
+8. ***making*** — *for* est une préposition → gérondif : *proud of her **for making** such progress* (fiers d’elle pour avoir fait de tels progrès).
 
 **Partie B.**
 

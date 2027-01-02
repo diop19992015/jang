@@ -29,12 +29,12 @@ Choisis la phrase qui exprime un projet déjà décidé avant de parler.
 
 Comment dit-on correctement : « Le bus part demain à 8 heures. » ?
 
-- [ ] The bus will leave at 8 tomorrow.
-- [ ] The bus is leaving at 8 tomorrow by timetable.
+- [ ] The bus will leaves at 8 tomorrow.
+- [ ] The bus leave at 8 tomorrow.
 - [x] The bus leaves at 8 tomorrow.
-- [ ] The bus does leave at 8 tomorrow.
+- [ ] The bus is leave at 8 tomorrow.
 
-> Un horaire officiel exprime un futur programmé : on utilise le **présent simple** avec l’heure future. C’est la valeur de programme du présent, très fréquente au BFEM.
+> Un horaire officiel exprime un futur programmé : on utilise le **présent simple** avec l’heure future, et *the bus* (3e personne) prend **-s** : *leaves*. ~~Will leaves~~ est fautif (jamais de *-s* après *will*).
 
 ## Question
 
@@ -178,3 +178,47 @@ Complétez : « Are you ___ to visit your grandparents this summer? »
 - [ ] will
 
 > Forme interrogative de *be going to* : *Are you going to…?*
+
+## Question
+
+Complétez : « I will phone you as soon as I ___ home. » (get)
+
+- [ ] will get
+- [x] get
+- [ ] am going to get
+- [ ] got
+
+> Après une conjonction de temps (*as soon as, when, before, until*), on emploie le **présent simple** pour parler du futur : *as soon as I get home*. Le futur (*will*) reste dans la proposition principale.
+
+## Question
+
+« It's very hot in this room. » — « Don't worry, I ___ the window. » (décision immédiate)
+
+- [x] 'll open
+- [ ] am going to open
+- [ ] opened
+- [ ] open
+
+> La personne décide **au moment où elle parle**, en réaction à ce qu'elle entend : on emploie **will** ('ll) + base verbale. *Be going to* exprimerait un projet décidé avant.
+
+## Question
+
+Complétez : « Look! That glass ___ fall off the table! »
+
+- [ ] will
+- [ ] falls
+- [x] is going to
+- [ ] is about
+
+> On **voit** ce qui va arriver (signe visible dans le présent) : **be going to** + base verbale. *Is about* demanderait *to* (*is about to fall*).
+
+## Question
+
+Complétez : « The film ___ at 8 p.m. tonight. » (programme du cinéma)
+
+- [ ] will starts
+- [x] starts
+- [ ] start
+- [ ] is going to starts
+
+> Un programme fixé à l'avance (cinéma, horaire, emploi du temps) s'exprime au **présent simple** ; *the film* est à la 3e personne du singulier → *starts*.

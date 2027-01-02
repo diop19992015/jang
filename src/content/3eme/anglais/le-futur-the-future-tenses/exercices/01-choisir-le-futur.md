@@ -12,7 +12,7 @@ indices:
 
 **A.** Mettez les verbes entre parenthèses au futur qui convient.
 
-1. Awa is hungry. She ______ (eat) a sandwich now.
+1. I’m hungry! I know — I ______ (eat) a sandwich now.
 2. We ______ (visit) the African Renaissance Monument tomorrow — it’s our plan, we bought the tickets yesterday.
 3. The English exam ______ (start) at 9 a.m. on Monday.
 4. I promise: I ______ (help) you with your homework.
@@ -37,12 +37,12 @@ indices:
 
 **A.**
 
-1. **will eat** — la faim arrive **sur le moment** : décision immédiate → *will*.
+1. **will eat** (*’ll eat*) — la décision est prise **au moment de parler** (*I know…*) → *will*.
 2. **are going to visit** — le projet était déjà décidé (billets achetés hier) → *be going to* ; *we → are going to visit*.
 3. **starts** — horaire d’examen fixé → **présent simple à valeur de futur** ; *the exam* (it) prend *-s* : *start → starts*.
 4. **will help** — une promesse formulée sur le moment → *will + base verbale*.
-5. **is leaving** — on **voit** le taxi qui s’éloigne : action en cours/proche → *be going to* est aussi acceptable ici (*is going to leave*), mais le présent continu décrit parfaitement l’action que l’on voit partir ; les deux réponses donnent l’idée de futur immédiat visible.
-6. **will be** — fait général de l’avenir, date lointaine (*next year*) → *will be* (le verbe *be* n’a pas de *going to* possible sans *be* conjugué : ~~will be going to be~~ serait incorrect ici).
+5. **is going to leave** — on **voit** que le taxi va partir (signe visible) → *be going to*. *Is leaving* (présent continu) est aussi accepté.
+6. **will be** — fait futur certain qui ne dépend de la volonté de personne (l’âge) → *will be*.
 7. **leaves** — *according to the timetable* = horaire officiel → présent simple.
 8. **will carry** — réponse à une demande, offre faite sur le moment → *will*.
 

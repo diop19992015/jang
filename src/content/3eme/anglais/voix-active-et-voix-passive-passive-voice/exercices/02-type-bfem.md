@@ -12,7 +12,7 @@ indices:
 
 Le texte suivant est composé à la manière d’un sujet de BFEM.
 
-« Every year, the teachers of the high school **(1)** (choose) the best pupils of the year. Last Friday, a big ceremony **(2)** (organise) in the school hall. The pupils **(3)** (give) their prizes by the headmaster. Many parents **(4)** (invite) to the ceremony, and photographs **(5)** (take) of every winner. »
+« Every year, the best pupils of the high school **(1)** (choose) by the teachers. Last Friday, a big ceremony **(2)** (organise) in the school hall. The pupils **(3)** (give) their prizes by the headmaster. Many parents **(4)** (invite) to the ceremony, and photographs **(5)** (take) of every winner. »
 
 **Partie A.** Complétez le texte avec la forme correcte du verbe à la voix passive. (5 × 1 point = 5 points)
 
@@ -28,16 +28,16 @@ Le texte suivant est composé à la manière d’un sujet de BFEM.
 
 9. Dans la phrase 7 (voix passive), que devient la préposition du verbe *talk about* ? Justifiez. (1 point)
 10. Écrivez la forme interrogative de la phrase 6 (passif). (1 point)
-11. Pourquoi écrit-on ici *was invited* et non *was invited by all the parents* dans le texte ? (1.5 point)
+11. Pourquoi n’y a-t-il pas de complément d’agent (*by…*) après *were invited* dans le texte ? (1.5 point)
 12. Expliquez pourquoi on ne peut pas écrire ~~*The ceremony was happened last Friday*~~. (1.5 point)
 
 ## Solution
 
 **Partie A.**
 
-1. ***are chosen*** — présent simple (Every year) : *are + V3 chosen* (Les meilleurs élèves sont choisis).
+1. ***are chosen*** — présent simple (*Every year*), sujet pluriel (*the best pupils*) : *are + V3 chosen* (Les meilleurs élèves sont choisis par les professeurs).
 2. ***was organised*** — passé simple, sujet singulier (*a big ceremony*) : *was + V3 organised* (Une grande cérémonie a été organisée).
-3. ***were given*** — passé simple, sujet pluriel : *were + V3 given*. Cas à deux compléments : *The pupils were given their prizes* (leur place : *their prizes were given to the pupils*).
+3. ***were given*** — passé simple, sujet pluriel : *were + V3 given*. Cas à deux compléments : *The pupils were given their prizes* (autre passif possible : *Their prizes were given to the pupils*).
 4. ***were invited*** — passé simple, pluriel : *were + V3 invited* (Beaucoup de parents ont été invités).
 5. ***were taken*** — passé simple, pluriel : *were + V3 taken* (Des photos ont été prises).
 
@@ -55,9 +55,9 @@ Le texte suivant est composé à la manière d’un sujet de BFEM.
 9. La préposition **about** reste après le verbe : la forme passive est ***are being talked about***. Avec les verbes à particule (*talk about, laugh at, look after*), la préposition fait partie du verbe et ne peut pas être supprimée (elle ne se traduit pas par *by*).
 10. ***Was a long speech written by the headmaster?***
     Au passif, l’inversion sujet/auxiliaire se fait avec *be* : *Was + sujet + V3 (+ by + agent)*.
-11. On supprime *by + agent* quand l’agent est **inconnu, évident ou sans intérêt** : ici l’important est que les parents *ont été invités*, pas qui les a invités ; de plus *many parents* reprendrait lourdement *by all the parents* (1.5 point : agent facultatif / information inutile).
+11. On supprime *by + agent* quand l’agent est **inconnu, évident ou sans intérêt** : ici, il est évident que c’est l’école qui a invité les parents, et l’important est qu’ils *ont été invités* (1.5 point : agent évident / sans intérêt, donc supprimé).
 12. Le verbe ***happen*** est intransitif : il n’a **pas de COD**, donc il ne peut pas se mettre au passif. On écrit : *The ceremony **happened** last Friday.* (1.5 point : verbe sans passif + correction proposée).
 
 :::piege Attention au temps du « be »
-Dans un texte au passé comme celui-ci, chaque passif doit être au passé : *was organised, were given, were invited, were taken*. Un seul *is chosen* (à cause de *Every year* : présent) suffit à faire perdre un point à chaque faute de temps.
+Le texte mêle deux temps : *Every year* impose le présent (*are chosen*), et *Last Friday* impose le passé pour tout le reste (*was organised, were given, were invited, were taken*). Chaque erreur sur le temps de *be* fait perdre le point de la case.
 :::

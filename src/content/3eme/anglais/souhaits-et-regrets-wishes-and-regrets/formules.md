@@ -5,7 +5,7 @@
 | --- | --- | --- | --- |
 | **Présent** | imparfait (*was/were, knew, could, had*) | *I wish I **were** taller.* | Je voudrais être plus grand. |
 | **Passé** | *had* + participe passé | *I wish I **had caught** the bus.* | J’aurais dû prendre le bus. |
-| **Futur** | *would* + infinitif | *I wish he **would** help me.* | J’aimerait qu’il m’aide. |
+| **Futur** | *would* + infinitif | *I wish he **would** help me.* | J’aimerais qu’il m’aide. |
 :::
 
 :::formule Repère mnémotechnique
@@ -36,7 +36,7 @@ Après *wish*, l’écrit soigné utilise **were** avec tous les sujets : *I wis
 | *Aminata **missed** the test.* | *Aminata wishes she **had taken** the test.* | Aminata regrette d’avoir manqué le test. |
 | *We **did not** visit Saint-Louis.* | *We wish we **had visited** Saint-Louis.* | Nous regrettons de ne pas être allés à Saint-Louis. |
 
-:::formule Régret = regret
+:::formule Regret = had + participe passé
 **wish + had + participe passé** se traduit toujours par « j’aurais dû… », « je regrette de… » ou « si seulement j’avais… ».
 :::
 
@@ -46,7 +46,7 @@ Après *wish*, l’écrit soigné utilise **were** avec tous les sujets : *I wis
 **wish + would + infinitif** exprime l’envie qu’une situation ou qu’une **autre personne** change à l’avenir.
 :::
 
-- *I wish the rain **would** stop.* (J’aimerait que la pluie cesse.)
+- *I wish the rain **would** stop.* (J’aimerais que la pluie cesse.)
 - *I wish you **would** listen to the teacher.* (J’aimerais que tu écoutes le maître.)
 - *The pupils wish the holidays **would** come.* (Les élèves voudraient que les vacances arrivent.)
 
@@ -64,6 +64,14 @@ On évite ~~*I wish I would study more*~~ : le sujet de *would* doit être **un 
 :::piege Deux mots à ne pas confondre
 *Hope* regarde vers un avenir réaliste : *I hope to see you in Saint-Louis*. *Wish* exprime un rêve ou un regret : *I wish I lived in Saint-Louis*. Au BFEM, la question « wish ou hope ? » est un classique.
 :::
+
+## Autres tournures du regret
+
+| Tournure | Exemple | Français |
+| --- | --- | --- |
+| *should have* + participe passé | *I **should have listened**.* | J’aurais dû écouter. |
+| *regret* + *-ing* | *He **regrets shouting**.* | Il regrette d’avoir crié. |
+| *It's time* + prétérit | *It’s time you **went** to bed.* | Il est temps que tu ailles te coucher. |
 
 ## Choisir son temps en 3 questions
 

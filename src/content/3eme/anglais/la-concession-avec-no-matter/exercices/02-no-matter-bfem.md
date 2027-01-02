@@ -10,7 +10,7 @@ indices:
 
 ## Énoncé
 
-Le texte suivant est tiré d’un sujet de BFEM.
+Le texte suivant est composé à la manière d’un sujet de BFEM.
 
 « Exam results came out today. Whatever the result is, Fatou’s parents told her they were proud of her. No matter how difficult the papers were, she had revised every evening. Whoever comes to congratulate her, she will answer with a smile. However tired she is tonight, she will thank her teachers first. »
 
@@ -21,12 +21,12 @@ Le texte suivant est tiré d’un sujet de BFEM.
 **Partie B.** (4 points)
 3. Réécrivez les phrases suivantes avec *no matter*, sans changer le sens.
    a. *Whatever you do, do it properly.*
-   b. *However late you are, the gate will be closed.*
+   b. *However tired you are, finish your homework.*
    c. *Wherever you go in Dakar, keep your ID card.*
 
 **Partie C.** (2 points)
 4. Complétez avec *no matter* + le mot interrogatif ou le mot en *-ever* qui convient.
-   a. ……… she says, do not argue. (la personne)
+   a. ……… she says, do not argue. (la chose dite)
    b. ……… expensive the uniform is, buy it. (à quel point)
    c. ……… seat you take, be silent. (quel)
 
@@ -51,9 +51,9 @@ a. ***No matter what** you do, do it properly.*
    - On remplace *whatever* par *no matter what* : *no matter* + mot interrogatif = « quoi que ».
    - Traduction : Quoi que tu fasses, fais-le correctement.
 
-b. ***No matter how late** you are, the gate will be closed.*
+b. ***No matter how tired** you are, finish your homework.*
    - Formule : *however + adjectif + sujet + verbe* → *no matter how + adjectif + sujet + verbe*.
-   - Traduction : Quelle que soit ton heure d’arrivée, la porte sera fermée.
+   - Traduction : Quelle que soit ta fatigue, finis tes devoirs.
 
 c. ***No matter where** you go in Dakar, keep your ID card.*
    - *wherever* = *no matter where* (lieu).
@@ -62,13 +62,13 @@ c. ***No matter where** you go in Dakar, keep your ID card.*
 **4. Complétion.**
 
 a. **No matter what** (ou *Whatever*) **she says**, do not argue.
-   - On parle d’une personne → *what* avec *she* : « Quoi qu’elle dise » ; *no matter who* serait possible seulement si elle était le sujet agent du verbe.
+   - On parle de **ce qu’elle dit** (une chose) → *what* : « Quoi qu’elle dise, ne discute pas. » *Who* est impossible : le sujet *she* est déjà exprimé.
 b. **No matter how** expensive the uniform is, buy it. (ou *However expensive…*)
    - L’expression porte sur un degré (*expensive*) → *how* / *however* + adjectif.
 c. **Whichever** seat you take, be silent. (ou *No matter which*)
    - Devant un nom *seat*, on peut utiliser *whichever + nom* ou *no matter which + nom*.
 
-Barème : Partie A = 4 points (1 + 3), Partie B = 4 points (1,33 par transformation correcte, 0 si structure inversée), Partie C = 2 points (0,66 par complétion correcte + 0,34 pour l’accord du verbe).
+Barème : Partie A = 4 points (1 + 3), Partie B = 4 points (1,33 par transformation correcte, 0 si structure inversée), Partie C = 2 points (environ 0,67 par complétion correcte).
 
 :::erreur Piège classique
 Dans *No matter how difficult the papers **were***, l’adjectif reste **sans -ly** et le verbe ne s’inverse pas. Les candidats perdent souvent le point en écrivant *no matter how difficult were the papers*.

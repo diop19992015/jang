@@ -53,7 +53,8 @@
 - *do* : sujet *I, you, we, they* → *Do you like rice?*
 - *does* : sujet *he, she, it* → *Does she live here?*
 - *did* : passé simple, tous les sujets → *Did they come yesterday?*
-- Après *do/does/did* : **base verbale** + le reste de la phrase reste au **passé** si *did*.
+- Après *do/does/did* : **base verbale** ; avec *did*, c’est l’auxiliaire qui porte le passé.
+- Question sur le **sujet** (*Who came? What happened?*) : pas de *do/does/did*.
 :::
 
 ## Correspondance direct → indirect
@@ -64,7 +65,7 @@
 | *Where **is** the school?* | *know* | *I know **where the school is**.* |
 | *When **did** you leave?* | *ask* | *She asked **when you left**.* |
 | *Why **are** they late?* | *tell me* | *Tell me **why they are late**.* |
-| *How much **does** it cost?* | *wonder* | *I wonder **how much it cost**.* |
+| *How much **does** it cost?* | *wonder* | *I wonder **how much it costs**.* |
 | *Is he coming?* | *don’t know* | *I don’t know **if he is coming**.* |
 :::
 
@@ -77,7 +78,7 @@
 1. Quel **mot interrogatif** ? (ou aucun, si la réponse est oui/non)
 2. Quel **auxiliaire** dans la phrase ? (*be*, modal, *do/does/did*)
 3. **Inversion** auxiliaire + sujet.
-4. **Base verbale** du verbe principal (et temps conservé si *did*).
+4. **Base verbale** du verbe principal (le temps est porté par l’auxiliaire).
 5. **?** et intonation montante.
 
 :::formule Vérification rapide

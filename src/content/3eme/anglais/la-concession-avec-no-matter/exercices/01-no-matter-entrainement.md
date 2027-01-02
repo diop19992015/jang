@@ -31,7 +31,7 @@ indices:
 **A. No matter + mot interrogatif**
 
 1. **No matter what** you say, I will not be angry. → « Quoi que tu dises, je ne serai pas en colère. » (*what* = la chose dite)
-2. **No matter who** finishes first, the teacher will applaud. → « Qui que ce soit qui finit premier, le professeur applaudira. » (*who* = la personne)
+2. **No matter who** finishes first, the teacher will applaud. → « Peu importe qui finit premier, le professeur applaudira. » (*who* = la personne)
 3. **No matter where** you sit, you can hear the lesson. → « Où que tu t’asses, tu peux entendre la leçon. » (*where* = le lieu)
 4. **No matter how** hard the BFEM is, revise every day. → « Quelle que soit la difficulté du BFEM, révise chaque jour. » (*how* introduit l’adjectif *hard* : à quel point)
 5. **No matter which** bus you take, arrive before 8 o’clock. → « Quel que soit le bus que tu prennes, arrive avant 8 heures. » (*which* = choix parmi un ensemble)
@@ -46,9 +46,9 @@ indices:
 
 Chaque transformation est mécanique : *no matter + mot interrogatif* → *mot interrogatif + ever*, et l’ordre **sujet + verbe** ne change pas.
 
-**C. -ever après un nom ou un verbe**
+**C. Mots en -ever**
 
-6. **whatever** → *Take **whatever** you need for the exam.* (tout ce que tu as besoin de prendre ; on peut aussi écrire *whatever you need* avec le sens de « tout ce dont »)
+6. **whatever** → *Take **whatever** you need for the exam.* (Prends tout ce dont tu as besoin) : *whatever* est ici complément du verbe *take* ; *no matter what* serait impossible.
 7. **Whoever** → ***Whoever** wins the race, we will be proud.* (quiconque gagne)
 8. **However** → ***However** beautiful Saint-Louis is, Dakar is my home.* (si belle que soit Saint-Louis) : *however + adjectif* exprime la concession, il ne s’agit pas de l’adverbe « cependant ».
 

@@ -23,7 +23,7 @@ Quelle phrase est correcte ?
 - [ ] I am ready, am I not ?
 - [ ] I am ready, isn’t I ?
 
-> La forme *amn’t* n’existe pas en anglais standard : devant *I am*, le tag correct est toujours **aren’t I**. C’est un cas particulaire à mémoriser.
+> La forme *amn’t* n’existe pas en anglais standard : devant *I am*, le tag correct est toujours **aren’t I**. C’est un cas particulier à mémoriser.
 
 ## Question
 
@@ -45,7 +45,7 @@ Quel tag complète « Sit down, … ? »
 - [ ] … shall we ?
 - [ ] … are you not ?
 
-> Devant un impératif (ordre ou invitation), le tag est toujours **will you ?**, même quand la phrase est négative : *Don’t be late, **will you** ?*
+> Après un impératif (ordre ou invitation), le tag habituel est **will you ?** (on entend aussi *won’t you ?* ou *can you ?*), et après un impératif négatif c’est toujours *will you ?* : *Don’t be late, **will you** ?*
 
 ## Question
 
@@ -178,3 +178,47 @@ Quel est le question tag de « You will help me » ?
 - [ ] À exprimer la colère.
 
 > Intonation descendante : on attend l'accord de l'interlocuteur ; montante : vraie question.
+
+## Question
+
+Quel est le question tag de « You live in Thiès » ?
+
+- [ ] aren't you?
+- [ ] do you?
+- [x] don't you?
+- [ ] doesn't you?
+
+> *Live* est un verbe ordinaire au présent, sans auxiliaire : on reprend avec **do**. Phrase positive → tag négatif : *You live in Thiès, **don't you**?* Il n'y a pas de *be*, donc ~~*aren't you*~~ est faux.
+
+## Question
+
+Quel est le question tag de « Everybody likes mangoes » ?
+
+- [ ] doesn't he?
+- [ ] didn't they?
+- [ ] do they?
+- [x] don't they?
+
+> *Everybody* est repris par **they**, et le verbe est au présent : *Everybody likes mangoes, **don't they**?* La phrase est positive, donc le tag est négatif.
+
+## Question
+
+Quel est le question tag de « There aren't any chairs in the room » ?
+
+- [x] are there?
+- [ ] aren't there?
+- [ ] are they?
+- [ ] aren't they?
+
+> Avec *there are*, on reprend **there**. La phrase est négative, donc le tag est positif : *There aren't any chairs, **are there**?*
+
+## Question
+
+« You aren't tired, are you? » En réalité, tu es fatigué. Que réponds-tu ?
+
+- [ ] No, I am.
+- [ ] Yes, I'm not.
+- [ ] No, I'm not.
+- [x] Yes, I am.
+
+> La phrase est **fausse** (tu es fatigué) : on répond *Yes* + forme positive, **Yes, I am** (en français : « Si, je suis fatigué »). *Yes* et *No* ne se combinent jamais avec la forme contraire.

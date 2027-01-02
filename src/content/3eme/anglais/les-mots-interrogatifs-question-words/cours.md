@@ -28,8 +28,8 @@ Une phrase devient question lorsqu’il y a **inversion** entre le sujet et le v
 | Type | Structure | Exemple |
 | --- | --- | --- |
 | Oui / non (*Yes/No question*) | Auxiliaire + sujet + verbe ? | ***Have** you finished?* |
-| À un mot (*Wh-question*) | **Mot interrogatif** + auxiliaire + sujet + verbe ? | ***Where** have you finished?* |
-| Question indirecte | Mot interrogatif + **sujet + verbe** (pas d’inversion) | *I know **where you have finished**.* |
+| À un mot (*Wh-question*) | **Mot interrogatif** + auxiliaire + sujet + verbe ? | ***Where** have you been?* |
+| Question indirecte | Mot interrogatif + **sujet + verbe** (pas d’inversion) | *I know **where you have been**.* |
 :::
 
 ## Les mots interrogatifs à connaître
@@ -43,6 +43,7 @@ Une phrase devient question lorsqu’il y a **inversion** entre le sujet et le v
 | **which** | un choix limité | *Which pen do you prefer?* (Quel stylo préfères-tu ?) | *This blue one.* |
 | **where** | un lieu | *Where do you live?* (Où habites-tu ?) | *In Saint-Louis.* |
 | **when** | un temps | *When does the BFEM start?* (Quand commence le BFEM ?) | *Next Monday.* |
+| **what time** | une heure précise | *What time does the class start?* (À quelle heure commence le cours ?) | *At eight.* |
 | **why** | une cause | *Why are you late?* (Pourquoi es-tu en retard ?) | *Because the bus was late.* |
 | **how** | une manière | *How do you go to school?* (Comment vas-tu à l’école ?) | *By bus.* |
 | **how many** | un nombre **dénombrable** | *How many pupils are in your class?* | *Forty.* |
@@ -83,7 +84,7 @@ Une phrase devient question lorsqu’il y a **inversion** entre le sujet et le v
 
 :::exemple Trois cas de figure
 - Avec *be* : *He is in Dakar.* → ***Where is he?***
-- Avec un modal : *She can dance.* → ***What can she dance?***
+- Avec un modal : *She can speak **Wolof**.* → ***What language can she speak?***
 - Sans auxiliaire ni *be* : *They reached the village.* → ***How did they reach the village?***
   (*did* est l’auxiliaire ; le verbe revient à la base : *reach*, pas ~~*reached*~~ ni ~~*did reached*~~).
 :::
@@ -113,7 +114,7 @@ Au BFEM, on souligne un groupe dans une phrase et on demande d’écrire la ques
 - *My father bought **a radio**.* → ***What did your father buy?***
 - *It is **Aminata’s** book.* → ***Whose book is it?***
 - *There are **thirty** pupils in my class.* → ***How many pupils are there in your class?***
-- *Because I missed the bus.* → ***Why did you miss the bus?***
+- *I was late **because I missed the bus**.* → ***Why were you late?***
 - *Yes, I have.* → ***Have you finished your homework?***
 :::
 
@@ -121,6 +122,14 @@ Au BFEM, on souligne un groupe dans une phrase et on demande d’écrire la ques
 - *Because…* est toujours la réponse à ***why*** ; *By bus / on foot* à ***how*** ; *In Dakar* à ***where***.
 - Si la phrase commence par *Yes* ou *No*, la question attendue est une **question fermée** (auxiliaire devant le sujet), sans mot interrogatif.
 - La question doit être à l’**identique** en temps : *He **was** born in 1995* → ***When was he born?*** et non ~~*When is he born?*~~
+:::
+
+:::formule Question sur le sujet : pas de do / does / did
+Quand le mot souligné est le **sujet** de la phrase, *who* ou *what* prend sa place et l’ordre reste celui de l’affirmative, **sans** auxiliaire *do* :
+- ***My uncle** gave me this book.* → ***Who gave** you this book?* (et non ~~*Who did give you…?*~~)
+- ***The wind** broke the window.* → ***What broke** the window?*
+
+Comparer avec une question sur le **complément** : *My uncle gave me **this book**.* → ***What did** your uncle **give** you?*
 :::
 
 ## Objectif 3 — Les questions indirectes
@@ -153,14 +162,15 @@ Quand la question directe est en oui/non, on ajoute **if** ou **whether** (jamai
 - Question indirecte : *The pupils asked **where the stadium was**.* (pas d’inversion)
 - Question à un mot souligné : *The pupils visited **the stadium**.* → ***What did the pupils visit?***
 
-La question indirecte sert à rapporter une question sans changer de phrase : c’est la porte d’entrée du discours rapporté, que tu reverras en 3ème.
+La question indirecte sert à rapporter une question sans changer de phrase : c’est la porte d’entrée du discours rapporté, étudié dans le chapitre *Reported speech*.
 :::
 
 ## Ce qu’il faut retenir
 
 - Une question = **inversion auxiliaire + sujet**, et un **?** final.
 - *Yes/No* → pas de mot interrogatif ; sinon on choisit *what, who, whose, which, where, when, why, how, how many, how much, how often*…
-- Après *do/does/did*, le verbe est à la **base verbale** ; après *did*, le reste de la phrase est au **passé simple**.
+- Après *do/does/did*, le verbe est à la **base verbale** ; avec *did*, c’est l’auxiliaire qui porte le passé (*Did you go?*, jamais ~~*Did you went?*~~).
+- Question sur le **sujet** : pas de *do* → *Who gave you this book?*
 - Question à un mot souligné : remplacer ce groupe par le bon mot interrogatif, puis **poser la question** à toute la phrase ; la phrase de départ doit y répondre.
 - Question indirecte : **aucune inversion** — sujet + verbe, comme dans une phrase normale (*I know where the school is*).
 - *How many* + nom comptable pluriel, *how much* + non comptable / prix, *why* → *because*.

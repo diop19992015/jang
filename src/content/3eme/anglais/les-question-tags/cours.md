@@ -65,7 +65,7 @@ Si la phrase ne contient **ni be, ni have (possessif), ni modal**, on utilise l�
 | --- | --- | --- | --- |
 | *I am* | *I am late, …* | ***aren’t I ?*** | et non ~~amn’t I~~ |
 | *There is / There are* | *There is a book, …* | ***isn’t there ?*** | le pronom reprend *there* |
-| Impératif positif | *Open the door, …* | ***will you ?*** | ou *won’t you ?* |
+| Impératif positif | *Open the door, …* | ***will you ?*** | ou *won’t you ?*, *can you ?* |
 | Impératif négatif | *Don’t be late, …* | ***will you ?*** | toujours *will you* |
 | *Let’s* | *Let’s revise, …* | ***shall we ?*** | proposition partagée |
 | *This / That* | *That is easy, …* | ***isn’t it ?*** | pronominalisé en *it* |
@@ -74,14 +74,14 @@ Si la phrase ne contient **ni be, ni have (possessif), ni modal**, on utilise l�
 :::
 
 :::exemple Tout le monde
-- *Everybody enjoys the holidays, **didn’t they** ?* → *everybody* est remplacé par *they*.
+- *Everybody enjoys the holidays, **don’t they** ?* → *everybody* est remplacé par *they* (et le verbe au présent donne *don’t*).
 - *Nobody called, **did they** ?* → *nobody* est négatif → le tag est **positif**.
 :::
 
 :::remarque Le cas des mots négatifs
 Les mots **négatifs** (*never, nobody, nothing, rarely, seldom, hardly, neither, nor, little, few*) rendent la phrase **négative** : le tag devient donc **positif**.
 - *He **never** sleeps early, **does he** ?*
-- *There is **nothing** here, **is there** ?
+- *There is **nothing** here, **is there** ?*
 :::
 
 ## Réponses courtes aux question tags
@@ -107,13 +107,13 @@ Pose-toi toujours la question : **est-ce que la phrase est vraie ou fausse pour 
 - *You are coming with us, **aren’t you** ?*
   → ***Yes, I am.** / **No, I’m not.***
 - *She didn’t pass the BFEM, **did she** ?*
-  → ***No, she didn’t.** (Non, elle ne l’a pas passée.)*
+  → ***No, she didn’t.** (Non, elle ne l’a pas réussi.)*
 :::
 
 :::erreur Les erreurs qui coûtent des points
 1. Répondre **« Yes, I’m not. »** ou **« No, I am. »** : les réponses courtes **ne se contredisent jamais**. *Yes* + forme positive, *No* + forme négative.
 2. Oublier d’inverser la polarité : *He is a teacher, **is he** ?* ✘ → *…, **isn’t he** ?* ✔
-3. Mauvais auxiliaire : *She has a car, **hasn’t she** ?* → selon le sens, *has* peut être auxiliaire ou verbe principal ; au BFEM on attend souvent *doesn’t she* pour *posséder*. Privilégie : *She has a car, **doesn’t she** ?* si *has* = « posséder ».
+3. Mauvais auxiliaire : quand *have* signifie « posséder », le tag courant est ***doesn’t she*** (*She has a car, **doesn’t she** ?*) ; *hasn’t she* est aussi accepté (anglais britannique). Mais quand *have* est l’auxiliaire du present perfect, seul *have* convient : *She has finished, **hasn’t she** ?*
 4. Écrire *I am late, **amn’t I** ?* → la forme correcte est ***aren’t I***.
 5. Inverser deux fois : *They aren’t late, **aren’t they** ?* ✘
 :::

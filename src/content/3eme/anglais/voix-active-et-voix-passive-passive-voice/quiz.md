@@ -12,7 +12,7 @@ Quelle est la forme correcte du passif de « The pupils clean the classroom ever
 - [ ] The classroom was cleaned every day.
 - [ ] The classroom is being cleaned every day.
 
-> Le verbe actif est au présent simple → le passif utilise *is/are + participe passé* : *The classroom is cleaned every day*. La troisième proposition (passé) changerait le temps, et la quatrième ajoute *being* (présent continu, « est en train d’être nettoyée »).
+> Le verbe actif est au présent simple → le passif utilise *is/are + participe passé* : *The classroom is cleaned every day*. *Was cleaned* changerait le temps (passé), et *is being cleaned* ajoute *being* (présent continu, « est en train d’être nettoyée »).
 
 ## Question
 
@@ -178,3 +178,47 @@ Quelle est la question passive correcte ?
 - [ ] When did the school built?
 
 > À la forme interrogative, l'auxiliaire *be* passe devant le sujet.
+
+## Question
+
+Mettez au passif : « They were painting the classroom when I arrived. »
+
+- [ ] The classroom was painted when I arrived.
+- [x] The classroom was being painted when I arrived.
+- [ ] The classroom is being painted when I arrived.
+- [ ] The classroom had been painting when I arrived.
+
+> Le verbe actif est au **passé continu** (*were painting*) : le passif se forme avec *was/were being* + participe passé. Sans *being*, on perd l'idée d'action en cours.
+
+## Question
+
+Mettez au passif, avec la personne comme sujet : « The headmaster gave Awa a prize. »
+
+- [ ] Awa was gave a prize by the headmaster.
+- [x] Awa was given a prize by the headmaster.
+- [ ] A prize was given Awa by the headmaster.
+- [ ] Awa is given a prize by the headmaster.
+
+> Avec un verbe à deux compléments (*give*), la personne peut devenir sujet : *Awa was given a prize.* Le participe passé de *give* est *given*, et *gave* (passé) donne *was*.
+
+## Question
+
+Quelle est la forme négative de « The letters were posted yesterday » ?
+
+- [ ] The letters didn't posted yesterday.
+- [ ] The letters didn't be posted yesterday.
+- [x] The letters weren't posted yesterday.
+- [ ] The letters were posted not yesterday.
+
+> Au passif, la négation porte sur l'auxiliaire **be** : *were not (weren't) posted*. On n'utilise jamais *did* avec le passif.
+
+## Question
+
+Transformez : « People say that he is very rich. »
+
+- [ ] He is said being very rich.
+- [x] He is said to be very rich.
+- [ ] He says to be very rich.
+- [ ] It says that he is very rich.
+
+> Passif impersonnel : *It is said that he is very rich* ou *He **is said to be** very rich* (On dit qu'il est très riche).

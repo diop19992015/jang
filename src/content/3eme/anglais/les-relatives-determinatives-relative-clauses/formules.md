@@ -14,7 +14,7 @@
 :::
 
 :::remarque Who ou that pour une personne ?
-Les deux sont possibles : *The girl **who** lives here* = *The girl **that** who lives here*. On préfère **who** à l’écrit pour une personne et **that** à l’oral. Pour une chose, l’écrit préfère **which**.
+Les deux sont possibles : *The girl **who** lives here* = *The girl **that** lives here*. On préfère **who** à l’écrit pour une personne et **that** à l’oral. Pour une chose, l’écrit préfère **which**.
 :::
 
 ## La suppression du relatif
@@ -31,8 +31,9 @@ Les deux sont possibles : *The girl **who** lives here* = *The girl **that** who
 | Position du relatif dans la relative | Exemple | Suppression ? |
 | --- | --- | --- |
 | COD (*I read **it*** ) | *The book **(that) I read*** | oui |
-| Sujet (***he** reads* ) | *The book **that** is here* | non |
-| Après préposition (*live **in it*** ) | *The house **in which** he lives* | non |
+| Sujet (***it** is here*) | *The book **that** is here* | non |
+| Juste après une préposition (*live **in it***) | *The house **in which** he lives* | non |
+| Préposition rejetée à la fin | *The house **(that) he lives in*** | oui |
 
 ## Les relatives définissantes et non définissantes
 

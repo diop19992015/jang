@@ -29,7 +29,7 @@ $$
 | **dis-** | contraire | *dislike, disagree, dishonest* |
 | **re-** | à nouveau | *rewrite, reread, rebuild* |
 | **mis-** | mal | *mistake, misplace, misunderstand* |
-| **in-/im-/ir-** | contraire | *indirect, impossible, irregular* |
+| **in-/im-/ir-/il-** | contraire | *indirect, impossible, irregular, illegal* |
 | **over- / under-** | trop / trop peu | *overcrowded, underestimate* |
 | **pre- / inter- / non-** | avant / entre / sans | *preview, international, non-smoker* |
 :::
@@ -59,9 +59,9 @@ $$
 :::
 
 :::formule L’orthographe : les 3 règles
-1. *e* final qui tombe : *care → care**ful***, *beauty → beaut**iful***, *noise → nois**y***.
+1. Le *e* final tombe devant une **voyelle** (*noise → nois**y***, *fame → fam**ous***) mais reste devant une **consonne** (*care → care**ful***, *move → move**ment***).
 2. Consonne doublée avant *-er/-ed/-ing* : *begin → begin**n**er*, *run → run**n**er*.
-3. *y → i* devant un suffixe consonne : *happy → happ**i**ness*, *easy → eas**ily***.
+3. Consonne + *y → i* : *happy → happ**i**ness*, *easy → eas**ily***, *beauty → beaut**iful***.
 :::
 
 ## Méthode express
@@ -69,13 +69,13 @@ $$
 1. Identifier la **catégorie demandée** : nom (-tion, -ment, -ness), adjectif (-ful, -less, -ous, -ive, -al, -y), adverbe (-ly), personne (-er, -or, -ist).
 2. Repérer le **radical** dans le texte (souvent le même mot en français).
 3. Choisir le préfixe pour le sens : contraire (*un-, dis-, in-*), répétition (*re-*), erreur (*mis-*), excès (*over-*).
-4. Appliquer les règles d’orthographe (*e* qui tombe, *y → i*, consonne doublée).
+4. Appliquer les règles d’orthographe (*e* qui tombe devant une voyelle, *y → i*, consonne doublée).
 5. Relire la phrase : le mot doit être grammaticalement juste **et** avoir le bon sens.
 
 :::erreur Les erreurs qui coûtent des points
 1. ~~*happly*~~ → ***happiness*** / ***happily*** (*y → i* avant un suffixe consonne).
 2. ~~*carefull*~~, ~~*beautifull*~~ → ***careful***, ***beautiful*** (pas de *l* final).
-3. ~~*carentful*~~ → ***careful*** (le *e* tombe, pas de *t*).
+3. ~~*carful*~~ → ***careful*** (le *e* reste devant *-ful*) ; ~~*fameous*~~ → ***famous***.
 4. ~~*He is happyly*~~ → *He is **happy*** (adjectif) ; *He works **happily*** (adverbe).
 5. Confondre **-ful** et **-less** : *useful* (utile) ≠ *useless* (inutile).
 :::

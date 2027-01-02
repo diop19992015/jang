@@ -20,7 +20,7 @@ indices:
 
 **B.** Complétez avec la préposition de lieu qui convient (ou avec *at*) :
 
-*in · on · under · behind · next to · between · near*
+*in · on · at · under · behind · next to · between · near*
 
 6. The map of Senegal is ___ the wall.
 7. The cat is sleeping ___ the chair.
@@ -62,7 +62,7 @@ indices:
 12. ***looks after*** — la scène de famille : Aminata **s’occupe de** son petit frère → *She **looks after** her little brother*. *look after* est inséparable : ~~*looks her brother after*~~ est fautif.
 13. ***get up*** — l’heure du réveil → *I always **get up** at half past five* (Je me lève toujours à cinq heures et demie).
 14. ***broke down*** — au passé simple, le bus/voiture **tombe en panne** → *The car **broke down** near the bridge* (La voiture est tombée en panne près du pont).
-15. ***looking for*** — la tournure *I am …* exige le gérondif : *I am **looking for** it* (Je suis en train de la chercher / je la cherche).
+15. ***looking for*** — après *I am*, on emploie la forme en *-ing* (présent continu) : *I am **looking for** it* (Je suis en train de le chercher). *Look for* est inséparable : le pronom vient après la particule.
 
 :::remarque Vérification
 Relis tes phrases : chaque phrasal verb garde sa particule (*off, after, up, down, for*), et chaque préposition correspond bien à une catégorie : mois/année → *in*, jour/date → *on*, heure → *at*.

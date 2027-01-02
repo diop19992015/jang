@@ -25,8 +25,8 @@
 :::formule Would rather + sujet différent
 **A would rather (that) B + prétérit** → « je préférerais que B… »
 - *I’d rather you came tomorrow.* (Je préférerais que tu viennes demain.)
-- *The teacher’d rather the pupils worked quietly.* (Le maître préfère que les élèves travaillent tranquillement.)
-- Passé / regret : *I’d rather you had come yesterday.* (J’aurais préféré que tu eusses été venu hier.)
+- *The teacher would rather the pupils worked quietly.* (Le maître préférerait que les élèves travaillent tranquillement.)
+- Passé / regret : *I’d rather you had come yesterday.* (J’aurais préféré que tu viennes hier.)
 :::
 
 ## Prefer
@@ -50,7 +50,7 @@
 **Sujet + would prefer + to + infinitif**
 **Sujet + would prefer + nom + to + nom**
 - *I would prefer to stay at home today.* (Je préférerais rester à la maison aujourd’hui.)
-- *Would you prefer tea or coffee?* (Préférez-vous le thé ou le café ?)
+- *Would you prefer tea or coffee?* (Préféreriez-vous du thé ou du café ?)
 - *She would prefer a window seat to a back seat.*
 :::
 
@@ -70,7 +70,7 @@
 | Je préfère que tu fasses X | *would rather* + sujet + **prétérit** | *I’d rather you came.* | ~~*would rather you to come*~~ |
 
 :::erreur Le test de correction
-Remplace *prefer* par *would rather* et vérifie : ~~*I would rather tea than coffee*~~ est faux. Relis aussi chaque comparaison : **to** après *prefer*, **than** après *rather*.
+Après *would rather*, il faut toujours un **verbe** : ~~*I would rather tea than coffee*~~ → *I would rather **have** tea than coffee*. Relis aussi chaque comparaison : **to** après *prefer*, **than** après *rather*.
 :::
 
 ## Méthode de rédaction en 3 étapes

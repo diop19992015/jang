@@ -17,9 +17,9 @@ Complète les phrases suivantes avec le modal le plus juste : *can, could, may, 
 3. We ______ wear a uniform at school. It is the rule. (obligation imposée)
 4. « ______ I borrow your dictionary, please? » « Yes, you ______. » (demande polie de permission)
 5. Last year I ______ not read, but now I can read very fast. (capacité passée)
-6. It is only Monday; you ______ come to school on Saturday. (absence d’obligation)
+6. There are no classes on Saturday; you ______ come to school. (absence d’obligation)
 7. You look tired. You ______ go to bed early tonight. (conseil)
-8. The door is locked. He ______ be in the kitchen; I saw the light on. (certitude déduite)
+8. He isn’t in his room. He ______ be in the kitchen; I saw the light on. (certitude déduite)
 
 ## Solution
 
@@ -33,11 +33,11 @@ Complète les phrases suivantes avec le modal le plus juste : *can, could, may, 
 
 **5.** *Last year I **could** not read.* → Capacité passée avec *last year* : **could** (+ verbe nu). *Was able to* serait plutôt utilisé pour une réussite ponctuelle.
 
-**6.** *It is only Monday; you **don’t have to** come to school on Saturday.* → Absence d’obligation : **don’t have to** (tu es libre). *Mustn’t* serait une interdiction : tu n’as pas le droit.
+**6.** *There are no classes on Saturday; you **don’t have to** come to school.* → Absence d’obligation : **don’t have to** (tu es libre). *Mustn’t* serait une interdiction : tu n’as pas le droit.
 
 **7.** *You look tired. You **should** go to bed early tonight.* → Conseil modéré : **should** + verbe nu. *Had better* serait aussi possible avec une nuance d’urgence.
 
-**8.** *The door is locked. He **must** be in the kitchen.* → Certitude déduite d’un indice : **must** = sans doute. (Si l’élève était moins sûr, on écrirait *He **might** be in the kitchen.*)
+**8.** *He isn’t in his room. He **must** be in the kitchen.* → Certitude déduite d’un indice : **must** = sans doute. (Si l’élève était moins sûr, on écrirait *He **might** be in the kitchen.*)
 
 :::remarque Vérification
 Relis chaque phrase : après le modal, il doit y avoir le verbe à sa forme nu (*swim, talk, wear, borrow, read, come, go, be*). Si tu as écrit *to* ou un *-s*, recommence.

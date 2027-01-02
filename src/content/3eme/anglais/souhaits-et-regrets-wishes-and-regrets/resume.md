@@ -21,7 +21,7 @@ objectifs:
 | --- | --- | --- | --- |
 | Présent | **imparfait** (*was/were, knew, had*) | *I wish I **were** in Dakar.* | Je voudrais être à Dakar. |
 | Passé (regret) | **had + participe passé** | *I wish I **had revised**.* | J’aurais dû réviser. |
-| Futur (que ça change) | **would + infinitif** | *I wish it **would** rain.* | J’aimerait qu’il pleuve. |
+| Futur (que ça change) | **would + infinitif** | *I wish it **would** rain.* | J’aimerais qu’il pleuve. |
 :::
 
 :::formule If only = wish
@@ -31,6 +31,12 @@ objectifs:
 :::formule Wish et hope, deux amis différents
 - *I **hope** I will pass the BFEM.* → c’est possible (j’espère).
 - *I **wish** I could pass the BFEM.* → c’est un rêve (si seulement…).
+:::
+
+:::formule Autres tournures
+- *should have* + participe passé : *You **should have told** me.* (Tu aurais dû me le dire.)
+- *regret* + *-ing* : *She **regrets missing** the bus.*
+- *It's time* + prétérit : *It's time we **went** home.*
 :::
 
 ## Méthode express
@@ -52,7 +58,7 @@ objectifs:
 
 - **a wish** : un souhait.
 - **a regret** : un regret.
-- **to wish for** : souhaiter (que).
+- **to wish for (something)** : souhaiter avoir (quelque chose).
 - **if only** : si seulement.
 - **contrary to reality** : contraire à la réalité.
 - **the past perfect** : le plus-que-parfait (*had + participe passé*).

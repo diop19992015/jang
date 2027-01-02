@@ -16,23 +16,23 @@ Quelle est la forme correcte du comparatif de l’adjectif *happy* ?
 
 ## Question
 
-Transformer : « Dakar is a big city. Saint-Louis is a big city too. »
+Transformer en une seule phrase : « Dakar is very big. Saint-Louis is not so big. »
 
 - [ ] Saint-Louis is more big than Dakar.
 - [ ] Saint-Louis is as big as Dakar.
 - [ ] Saint-Louis is the biggest city.
 - [x] Saint-Louis is not as big as Dakar.
 
-> Les deux villes sont grandes mais Dakar est plus grand : on exprime l’infériorité de Saint-Louis avec **not as … as** (ou *less big than*). *More big* est incorrect (il faudrait *bigger*), et *the biggest* supposerait une comparaison de plus de deux termes.
+> Saint-Louis est moins grande que Dakar : on exprime cette infériorité avec **not as … as** (on peut aussi écrire *Dakar is bigger than Saint-Louis*). *More big* est incorrect (il faudrait *bigger*), *as big as* dirait que les deux villes sont aussi grandes, et *the biggest* supposerait une comparaison avec toutes les villes.
 
 ## Question
 
-Quelle phrase utilise correctement l’irégulier *good* ?
+Quelle phrase utilise correctement l’irrégulier *good* ?
 
-- [ ] My marks are gooder than last year.
-- [x] My marks are better than last year.
+- [ ] My marks are gooder than last year’s.
+- [x] My marks are better than last year’s.
 - [ ] My marks are the goodest of the class.
-- [ ] My marks are more good than last year.
+- [ ] My marks are more good than last year’s.
 
 > *good* est irrégulier : **good → better → best**. *Gooder* et *the goodest* n’existent pas, et *more good* est un double comparatif : on écrirait *better*.
 
@@ -78,7 +78,7 @@ Complétez : « This exercise is ___ than the first one. » (difficult)
 - [ ] most difficult
 - [ ] the more difficult
 
-> Les adjectifs longs (trois syllabes et plus) forment leur comparatif avec *more … than*.
+> *Difficult* a trois syllabes : c’est un adjectif long, qui forme son comparatif avec *more … than*.
 
 ## Question
 
@@ -89,7 +89,7 @@ Quel est le comparatif de *big* ?
 - [ ] more big
 - [ ] biggest
 
-> Adjectif court terminé par consonne-voyelle-consonne : on double la consonne finale (*big → bigger*).
+> Adjectif d’une syllabe terminé par une voyelle + une consonne : on double la consonne finale (*big → bigger*). *Biggest* est le superlatif.
 
 ## Question
 
@@ -122,7 +122,7 @@ Quelle phrase exprime l'infériorité ?
 - [ ] This bag is as heavy as that one.
 - [ ] This bag is the heaviest.
 
-> L'infériorité s'exprime avec *less … than* ou *not as … as*.
+> L'infériorité s'exprime avec *less … than* ou *not as … as*. *Heavier than* exprime la supériorité, *as heavy as* l'égalité.
 
 ## Question
 
@@ -178,3 +178,47 @@ Complétez : « My new phone is ___ expensive ___ my old one. »
 - [ ] as … than
 
 > *Expensive* est long : comparatif de supériorité *more expensive than*.
+
+## Question
+
+Complétez : « Saint-Louis is one of the ___ cities in West Africa. » (old)
+
+- [ ] older
+- [x] oldest
+- [ ] most old
+- [ ] old
+
+> Structure **one of the + superlatif + nom au pluriel** : *one of the oldest cities*. *Older* est un comparatif, et *most old* ne s'emploie pas pour un adjectif court.
+
+## Question
+
+Complétez : « Dakar is ___ bigger than Thiès. » (beaucoup plus grande)
+
+- [ ] very
+- [ ] more
+- [x] much
+- [ ] most
+
+> Pour renforcer un comparatif, on emploie **much** (ou *far*, *a lot*) : *much bigger*. ~~*Very bigger*~~ est incorrect, et *more bigger* serait un double comparatif.
+
+## Question
+
+Complétez : « There are ___ pupils in my class than in yours. »
+
+- [ ] less
+- [x] fewer
+- [ ] least
+- [ ] little
+
+> *Pupils* est un nom dénombrable au pluriel : l'infériorité se dit **fewer … than**. *Less* s'emploie devant un nom indénombrable (*less water*).
+
+## Question
+
+Quel est le comparatif de supériorité de *nice* ?
+
+- [ ] more nice
+- [ ] niceer
+- [ ] nicest
+- [x] nicer
+
+> *Nice* se termine par **-e** : on ajoute seulement **-r** (*nice → nicer*). *Nicest* est la forme du superlatif (*the nicest*).

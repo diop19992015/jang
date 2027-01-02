@@ -14,7 +14,7 @@ indices:
 
 1. I am late again. I wish I ______ (be) on time.
 2. Aminata does not know the lesson. She wishes she ______ (know) it.
-3. We did not visit the Gorée island. We wish we ______ (visit) it.
+3. We did not visit Gorée Island. We wish we ______ (visit) it.
 4. My friend wishes his father ______ (buy) him a football.
 
 **B. Écrivez la phrase avec wish qui correspond à la réalité donnée.**

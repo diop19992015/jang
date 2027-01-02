@@ -12,7 +12,7 @@ Quelle phrase est au **type 1** (condition réelle) ?
 - [ ] If he had got up early, he would have caught the bus.
 - [x] If you revise your lessons, you will pass the BFEM.
 
-> Le type 1 combine **présent simple dans la condition** et **will + infinitif dans la conséquence** : *If you revise, you will pass*. La première est un type 2 (prétérit + *would*), la troisième un type 0 (présent + présent), la quatrième un type 3 (past perfect + *would have*).
+> Le type 1 combine **présent simple dans la condition** et **will + infinitif dans la conséquence** : *If you revise, you will pass*. *If I were you, I would…* est un type 2 (prétérit + *would*), *If you heat water, it boils* un type 0 (présent + présent), et *If he had got up early, he would have caught…* un type 3 (past perfect + *would have*).
 
 ## Question
 
@@ -178,3 +178,47 @@ La proposition en *if* peut-elle être placée après la principale ?
 - [ ] Seulement au type 3.
 
 > *I will come if you call me.* / *If you call me, I will come.*
+
+## Question
+
+Complétez : « If I had more time, I ___ help you with your homework. » (capacité)
+
+- [ ] can
+- [ ] will
+- [x] could
+- [ ] could have
+
+> Type 2 (*if* + prétérit) : la conséquence se construit avec *would*, ou avec **could** pour exprimer une capacité (« je pourrais »). *Could have* appartient au type 3.
+
+## Question
+
+Complétez : « If you see Moussa, ___ him to call me. »
+
+- [ ] you tell
+- [x] tell
+- [ ] would tell
+- [ ] told
+
+> Au type 1, la conséquence peut être un **impératif** : *If you see Moussa, tell him to call me.* (Si tu vois Moussa, dis-lui de m'appeler.)
+
+## Question
+
+Complétez : « ___ you hurry, you will be late for school. »
+
+- [ ] If
+- [ ] Unless you don't
+- [x] Unless
+- [ ] When
+
+> *Unless* = *if… not* : *Unless you hurry* = *If you don't hurry*. On n'ajoute jamais de négation après *unless*. *If you hurry, you will be late* n'aurait aucun sens.
+
+## Question
+
+Complétez : « If I ___ about the party, I would have come. »
+
+- [ ] knew
+- [ ] know
+- [ ] would know
+- [x] had known
+
+> La conséquence *would have come* signale le **type 3** : la condition se met au **past perfect** (*had + participe passé*) : *If I had known…* (Si j'avais su…).

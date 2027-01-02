@@ -16,7 +16,7 @@ Dire ce qui va se passer, annoncer un programme, raconter ses projets de vacance
 
 ## Trois façons d’exprimer le futur
 
-L’anglais n’a pas un seul temps du futur comme le français avec *-erai*. Il en utilise **trois** :
+L’anglais n’a pas un seul temps du futur comme le français avec *-erai*. Il utilise surtout **trois** moyens (d’autres formes sont présentées plus bas) :
 
 | Moyen | Exemple | Idée principale |
 | --- | --- | --- |
@@ -48,7 +48,8 @@ Les réponses courtes : *Yes, I will. / No, he won’t.*
 - **Décision sur le moment** : *The phone is ringing. I **will answer** it.* (Le téléphone sonne. Je vais décrocher.)
 - **Prédiction** : *I think Senegal **will win** the match.* (Je pense que le Sénégal gagnera le match.)
 - **Promesse** : *I **will write** to you every week.* (Je t’écrirai chaque semaine.)
-- **Offre** : ***Will** you **carry** this bag for me?* (Porteras-tu ce sac pour moi ?)
+- **Offre** : *This bag is heavy. I**’ll carry** it for you.* (Ce sac est lourd, je vais le porter pour toi.)
+- **Demande polie** : ***Will** you **carry** this bag for me?* (Peux-tu porter ce sac pour moi ?)
 - **Avenir généralement vrai** : *She **will be** fifteen next year.* (Elle aura quinze ans l’an prochain.)
 :::
 
@@ -79,7 +80,7 @@ Les réponses courtes : *Yes, I will. / No, he won’t.*
 :::erreur will ou be going to ?
 1. **Décision prise au moment de parler** → *will* : *I’m hungry. I **will eat** something.*
 2. **Projet déjà décidé** → *be going to* : *I **am going to eat** at 2 p.m. (my plan).*
-3. **Preuve visible dans le présent** → *be going to* : *She is smiling; she **is going to pass**.*
+3. **Preuve visible dans le présent** → *be going to* : *Look! That glass **is going to fall**.*
 :::
 
 :::piege N’écris pas going to sans être
@@ -112,7 +113,18 @@ Attention : après *when, if, before, as soon as* (conjonctions de temps), on ut
 :::exemple Comparer les trois
 - *I think it **will rain** tomorrow.* (Je pense qu’il pleuvra demain — prédiction.)
 - *Look at the sky! It **is going to rain**.* (Regarde le ciel ! Il va pleuvoir — on voit les nuages.)
-- *The rain **starts** at 5 p.m. according to the forecast.* (La pluie commence à 17 h selon les prévisions — horaire.)
+- *The film **starts** at 5 p.m.* (La séance commence à 17 h — programme fixé.)
+:::
+
+## D’autres façons d’exprimer le futur
+
+:::formule Quatre autres formes à reconnaître
+| Forme | Structure | Idée | Exemple |
+| --- | --- | --- | --- |
+| **Présent continu** | am/is/are + V-ing | rendez-vous organisé (jour, heure, personne) | *I**’m meeting** my uncle at 5 tomorrow.* (Je vois mon oncle demain à 17 h.) |
+| **Be about to** | am/is/are about to + base | futur immédiat | *The bus **is about to leave**.* (Le bus est sur le point de partir.) |
+| **Futur continu** | will be + V-ing | action **en cours** à un moment du futur | *This time tomorrow, I **will be taking** my exam.* (Demain à cette heure-ci, je serai en train de passer mon examen.) |
+| **Futur antérieur** | will have + participe passé | action **terminée avant** un moment du futur | *By 2030, they **will have built** the bridge.* (D’ici 2030, ils auront construit le pont.) |
 :::
 
 ## Choisir le bon moyen
@@ -146,5 +158,6 @@ Attention : après *when, if, before, as soon as* (conjonctions de temps), on ut
 - **Will + base verbale** : décision sur le moment, promesse, offre, prédiction ; négation *won’t*, question *Will + sujet + … ?*
 - **Be going to + base verbale** : projet décidé à l’avance, action proche visible ; l’auxiliaire *am/is/are* s’accorde au sujet.
 - **Présent simple à valeur de futur** : horaires, programmes, dates fixées, et après *when, if, before, as soon as*.
+- À reconnaître aussi : *I’m meeting…* (rendez-vous), *be about to* (futur immédiat), *will be + V-ing* (en cours dans le futur), *will have + participe passé* (terminé avant un moment futur).
 - Trois moyens, trois idées : **volonté soudaine → will**, **projet → be going to**, **horaire → présent**.
 - Repérer les marqueurs (*tomorrow, next week, at 8*) puis poser la question clé : « C’est une décision, un projet ou un programme ? »

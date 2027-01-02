@@ -46,7 +46,7 @@ On combine souvent : *at* pour l’heure précise, *in* pour la partie du jour, 
 | pendant que (durée d’une action) | **during** + nom / **while** + phrase | *during the holidays, while I was reading* |
 | jusqu’à | **until (till)** | *The library is open until five.* (La bibliothèque est ouverte jusqu’à cinq heures.) |
 | il y a… | **ago** | *He left two days ago.* (Il est parti il y a deux jours.) |
-| avant (limite) | **by** + heure | *Finish **by** six o’clock.* (Finis avant six heures.) |
+| au plus tard (limite) | **by** + heure | *Finish **by** six o’clock.* (Finis pour six heures au plus tard.) |
 | de… à | **from … to** | *from Monday to Friday* (du lundi au vendredi) |
 :::
 
@@ -78,9 +78,10 @@ Ne traduis pas *dans* par *after* !
 | **next to / beside** | à côté de | *The market is **next to** the mosque.* |
 | **near** | près de | *My house is **near** the stadium.* |
 | **opposite** | en face de | *The bank is **opposite** the post office.* |
-| **at** | à (point précis) | *Wait **at** the bus stop.* (Attends au arrêt de bus.) |
+| **at** | à (point précis) | *Wait **at** the bus stop.* (Attends à l’arrêt de bus.) |
 | **above / below** | au-dessus de / au-dessous de | *The fan is **above** the door.* |
-| **between … and** | entre … et | *Dakar is **between** the sea and the suburbs.* |
+| **between … and** | entre … et (deux éléments) | *Thiès is **between** Dakar **and** Diourbel.* |
+| **among** | parmi (plus de deux) | *Moussa is **among** the best pupils.* |
 | **from … to** | de … à | *We walk **from** home **to** school.* |
 :::
 
@@ -95,7 +96,7 @@ Ne traduis pas *dans* par *after* !
 - ***at** the bus stop, at school, at the market* → le lieu est considéré comme un **point** (on s’y rend, on y passe).
 - ***in** the classroom, in Dakar, in the house* → le lieu est un **espace fermé** où l’on est à l’intérieur.
 
-On dit *at school* (à l’école, y’étant) mais *in the school* (dans le bâtiment).
+On dit *at school* (à l’école, en classe) mais *in the school* (à l’intérieur du bâtiment).
 :::
 
 ## Les verbes à particule (phrasal verbs)
@@ -132,6 +133,8 @@ Un **phrasal verb** (verbe à particule) est un verbe courant associé à une **
 | **eat out** | manger au restaurant | *We **ate out** on Friday.* |
 | **set up** | installer, monter | *They **set up** a new library at school.* |
 | **hang on** | patienter | ***Hang on**, I am coming!* |
+| **find out** | découvrir, apprendre | *She **found out** the truth.* |
+| **grow up** | grandir | *He **grew up** in Saint-Louis.* |
 :::
 
 :::remarque Verbes séparables et inséparables
@@ -150,13 +153,32 @@ Un **phrasal verb** (verbe à particule) est un verbe courant associé à une **
 
 :::erreur Les erreurs qui coûtent des points
 1. Oublier la particule : ~~*I’m look for my pen*~~ → *I’m **looking for** my pen*.
-2. Mal placer le pronom : ~~*turn on it*~~ → ***turn it on***, ~~*look after them*~~ reste correct car *look after* est inséparable.
+2. Mal placer le pronom : ~~*turn on it*~~ → ***turn it on*** ; en revanche, *look after them* est correct, car *look after* est inséparable.
 3. Traduire mot à mot : *look after my sister* ≠ « regarder après ma sœur », mais « s’occuper de ma sœur ».
 4. Confondre *take off* (décoller / enlever) avec *take* (prendre).
 :::
 
 :::piege Un même phrasal verb, plusieurs sens
-*Get* seul veut dire « obtenir » : *I got a good mark* (J’ai eu une bonne note). Mais *get up* = se lever, *get on* = monter, *get back* = revenir, *run out of* = manquer de. Apprends chaque groupe **verbe + particule** comme un mot unique, avec sa phrase-exemple.
+*Get* seul veut dire « obtenir » : *I got a good mark* (J’ai eu une bonne note). Mais *get up* = se lever, *get on* = monter, *get off* = descendre, *get back* = revenir. Et *take off* veut dire « décoller » pour un avion, mais « enlever » pour un vêtement. Apprends chaque groupe **verbe + particule** comme un mot unique, avec sa phrase-exemple.
+:::
+
+## Verbes et adjectifs suivis d’une préposition
+
+Certains verbes et adjectifs sont toujours suivis de la **même préposition** : elle ne se devine pas, elle s’apprend avec le mot.
+
+:::formule Les associations à connaître
+| Adjectif + préposition | Sens | Verbe + préposition | Sens |
+| --- | --- | --- | --- |
+| *afraid **of*** | avoir peur de | *listen **to*** | écouter |
+| *good **at*** | bon en | *wait **for*** | attendre |
+| *interested **in*** | intéressé par | *depend **on*** | dépendre de |
+| *proud **of*** | fier de | *belong **to*** | appartenir à |
+| *different **from*** | différent de | *think **about / of*** | penser à |
+| *tired **of*** | fatigué de, las de | *arrive **at*** (lieu précis) / ***in*** (ville, pays) | arriver à |
+:::
+
+:::erreur Arriver à
+On ne dit jamais ~~*arrive to*~~ : *We arrived **at** the airport* (lieu précis), *We arrived **in** Dakar* (ville). Mais on dit *go **to** school*, *walk **to** the market* (mouvement vers un lieu).
 :::
 
 ## Ce qu’il faut retenir
@@ -167,3 +189,4 @@ Un **phrasal verb** (verbe à particule) est un verbe courant associé à une **
 - Un phrasal verb = verbe + particule avec un **sens global** : *look after* (s’occuper de), *take off* (décoller), *turn on* (allumer).
 - Les verbes séparables acceptent le COD entre le verbe et la particule ; avec un pronom, c’est **obligatoire** : *turn it on*.
 - Les verbes inséparables gardent leur particule collée : *look after, look for, look forward to*.
+- Certains mots imposent leur préposition : *afraid of, good at, interested in, listen to, wait for, arrive at / in*.

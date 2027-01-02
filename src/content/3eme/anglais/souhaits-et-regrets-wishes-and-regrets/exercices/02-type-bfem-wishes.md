@@ -10,7 +10,7 @@ indices:
 
 ## Énoncé
 
-Le texte suivant est tiré d’un sujet de BFEM.
+Le texte suivant est composé à la manière d’un sujet de BFEM.
 
 « Samba did not revise for the entrance test. Now he is waiting for the results and he feels very anxious. He says to his friend Ali: 'I wish I had revised my lessons. I wish the teachers would publish the results tomorrow. Ali, I wish I were as calm as you are.' Ali answers: 'Don't worry, Samba. I hope you will be admitted.' »
 
@@ -38,7 +38,7 @@ Le texte suivant est tiré d’un sujet de BFEM.
 | *I wish I had revised my lessons.* | **Passé** (il n’a pas révisé) → regret | *wish* + *had* + participe (*had revised*) |
 | *I wish the teachers would publish the results tomorrow.* | **Avenir** (que ça change) | *wish* + *would* + infinitif |
 
-(2 points pour le classement complet, 2 points pour l’identification de chaque structure.)
+(1 point pour le classement complet, 1 point pour l’identification de chaque structure.)
 
 **2. Traduction.**
 
@@ -48,12 +48,12 @@ Le texte suivant est tiré d’un sujet de BFEM.
 **3. Transformation avec *wish*.**
 
 *Samba wishes he were as calm as Ali.* — La réalité est au présent (*is not calm*), donc on recule d’un temps : imparfait de *be* → *were*. On peut aussi écrire *Samba wishes he was as calm as Ali*, mais *were* est la forme attendue à l’écrit soigné.
-(2 points : *wishes* au présent simple, 2 points : imparfait *were*.)
+(1 point : *wishes* au présent simple ; 1 point : prétérit *were*.)
 
 **4. Transformation avec *wish*.**
 
 *Samba wishes he had revised his lessons.* — Le fait est passé et terminé (*did not revise*) : c’est un regret, donc *had* + participe passé (*had revised*). Attention à ne pas écrire ~~*Samba wishes he revised*~~, qui serait un souhait sur le présent.
-(4 points : *wishes* + 2 pour le plus-que-parfait correct.)
+(1 point : *wishes* ; 1 point : plus-que-parfait *had revised*.)
 
 **5. Complétion.**
 

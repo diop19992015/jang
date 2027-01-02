@@ -12,7 +12,7 @@ objectifs:
 
 ## L’essentiel du chapitre
 
-:::formule Les trois grandes transformations
+:::formule Les quatre grandes transformations
 | Type | Verbe introducteur | Construction | Exemple |
 | --- | --- | --- | --- |
 | Affirmation | *say / tell* | said / told (+ personne) **(that)** + phrase | *He said (that) he was tired.* |
@@ -30,6 +30,9 @@ objectifs:
 | *present continuous* | *past continuous* | *do / does* | *did* |
 | *past simple* | *past perfect* | *has / have* | *had* |
 | *present perfect* | *past perfect* | *may* | *might* |
+| *past perfect* | *inchangé* | *would, could, should, might* | *inchangés* |
+
+Pas de décalage si le verbe introducteur est au **présent** : *She says she is tired.*
 :::
 
 :::formule Les mots qui changent

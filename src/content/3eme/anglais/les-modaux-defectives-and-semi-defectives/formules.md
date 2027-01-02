@@ -7,12 +7,12 @@
 | **may** | permission polie, probabilité | *You **may** go now.* | Vous pouvez y aller maintenant. |
 | **might** | probabilité faible | *It **might** rain.* | Il risque de pleuvoir. |
 | **must** | obligation intérieure, certitude | *I **must** study.* | Je dois étudier. |
-| **shall** | offre, suggestion (avec *I/we*) | ***Shall** we open the door?* | Ouvrons-nous la porte ? |
+| **shall** | offre, suggestion (avec *I/we*) | ***Shall** I open the door?* | Veux-tu que j’ouvre la porte ? |
 | **should** | conseil | *You **should** sleep early.* | Tu devrais dormir tôt. |
 | **will** | volonté, futur | *I **will** help you.* | Je t’aiderai. |
-| **would** | politesse, habitude passée | ***Would** you sit down?* | Vous voulez vous asseoir ? |
+| **would** | politesse, habitude passée | ***Would** you like to sit down?* | Voulez-vous vous asseoir ? |
 | **ought to** | conseil + moralité | *We **ought to** respect elders.* | Nous devrions respecter les aînés. |
-| **had better** | conseil pressant | ***You’d better** run!* | Vaut mieux courir ! |
+| **had better** | conseil pressant | ***You’d better** run!* | Tu ferais mieux de courir ! |
 
 :::formule La construction d’un modal
 $$
@@ -57,6 +57,7 @@ Les modaux se passent de *do/does/did* :
 | Possibilité générale | **can** | *The sea **can** be rough in August.* |
 | Probabilité | **may / might** | *He **may** be at the market.* |
 | Certitude déduite | **must** | *She’s not at home; she **must** be at school.* |
+| Impossibilité déduite | **can’t** | *It’s Sunday; she **can’t** be at school.* |
 
 ## Les semi-modaux
 
