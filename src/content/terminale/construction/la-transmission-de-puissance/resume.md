@@ -30,6 +30,6 @@ $$
 - Plusieurs étages : rapports **multipliés**.
 - Roue et vis : grand rapport, peut être **irréversible**.
 
-:::remarque Au BAC
+:::remarque Méthode
 Écris la chaîne cinématique (moteur → poulies → vis → roue → pignons → sortie), puis le rapport global, puis $N_s = r \times N_e$.
 :::

@@ -18,8 +18,8 @@ prerequis:
   - Les liaisons mécaniques et le schéma cinématique
 ---
 
-:::remarque À quoi ça sert au BAC ?
-Les sujets demandent de **représenter la chaîne cinématique** du moteur à l’arbre de sortie, puis de **calculer la fréquence de rotation** de sortie. Le rapport de transmission est la clé de ces questions.
+:::remarque Objectif du chapitre
+Savoir **représenter la chaîne cinématique** d’un mécanisme, du moteur à l’arbre de sortie, puis **calculer la fréquence de rotation** de sortie et le sens de rotation. Le rapport de transmission est la clé de ces calculs.
 :::
 
 ## La chaîne cinématique
@@ -64,6 +64,11 @@ $$
 $n$ : nombre de contacts **extérieurs** (chaque contact extérieur inverse le sens de rotation).
 :::
 
+:::remarque Engrenage intérieur et pignon-crémaillère
+- Dans un **engrenage intérieur** (un pignon qui tourne à l’intérieur d’une couronne dentée), les deux roues tournent dans le **même sens** ; le rapport reste $Z_1 / Z_2$ et l’entraxe vaut $a = m\,(Z_2 - Z_1)/2$.
+- Le **pignon-crémaillère** transforme une rotation en **translation** : la crémaillère avance à la vitesse $V = \omega \times \dfrac{d}{2}$, où $d$ est le diamètre primitif du pignon (une dent de crémaillère par dent de pignon).
+:::
+
 ## La roue et vis sans fin
 
 :::formule Rapport roue et vis sans fin
@@ -102,6 +107,10 @@ $$
 | Roue et vis sans fin | grand rapport, irréversibilité possible | rendement faible |
 | Poulies-courroie | grand entraxe, silencieux, amortit les chocs | glissement possible (courroie plate ou trapézoïdale) |
 | Chaîne | grand entraxe, rapport exact, pas de glissement | bruit, lubrification, usure |
+
+:::formule Vitesse et couple
+Si l’on néglige les pertes, la puissance se conserve : $P = C_e\,\omega_e = C_s\,\omega_s$. Un **réducteur** ($r < 1$) multiplie donc le couple par $1/r$ ; avec un rendement $\eta$ : $C_s = \dfrac{\eta\, C_e}{r}$.
+:::
 
 :::erreur Erreurs classiques
 - Inverser menante et menée dans le rapport $Z_1 / Z_2$.

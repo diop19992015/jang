@@ -19,8 +19,8 @@ prerequis:
   - Repère orthonormé dans l’espace
 ---
 
-:::remarque À quoi ça sert au BAC ?
-L’épreuve de **construction mécanique** de S3 (coefficient 8) commence par l’**analyse technologique** d’un mécanisme : tracer le **schéma cinématique**, nommer les **liaisons** entre pièces et la **solution technologique** retenue. Ces questions valent plusieurs points et conditionnent tout le reste.
+:::remarque Objectif du chapitre
+L’étude d’un mécanisme commence par son **analyse technologique** : repérer les classes d’équivalence, nommer les **liaisons** entre pièces et la **solution technologique** retenue, puis tracer le **schéma cinématique**. Toute la suite de l’étude (cinématique, efforts) s’appuie sur cette analyse.
 :::
 
 ## Les degrés de liberté

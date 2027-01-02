@@ -19,8 +19,8 @@ prerequis:
   - Trigonométrie : tangente et cosinus
 ---
 
-:::remarque À quoi ça sert au BAC ?
-Après les vitesses, le sujet fait calculer la **puissance de sortie**, le **couple de sortie** et les **efforts sur une roue dentée** (tangentiel, axial, radial). Ces résultats servent ensuite à vérifier un arbre ou à choisir des roulements.
+:::remarque Objectif du chapitre
+Après les vitesses, on calcule la **puissance de sortie**, le **couple de sortie** et les **efforts sur une roue dentée** (tangentiel, axial, radial). Ces résultats servent ensuite à vérifier un arbre ou à choisir des roulements.
 :::
 
 ## Puissance et couple

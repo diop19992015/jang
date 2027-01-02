@@ -33,6 +33,6 @@ F_t = \frac{2C}{d} \qquad F_r = F_t \tan\alpha \ (\text{droite}) \qquad F_a = F_
 $$
 :::
 
-:::remarque Au BAC
+:::remarque Méthode
 Unités SI partout : W, N·m, rad/s, m. Un réducteur baisse la vitesse et augmente le couple.
 :::

@@ -26,6 +26,6 @@ prerequis:
 - **Classe d’équivalence** : pièces sans mouvement relatif.
 - **Schéma cinématique** : classes, graphe des liaisons, symboles normalisés placés aux bons endroits.
 
-:::remarque Au BAC
+:::remarque Méthode
 Tableau type : « liaison entre 7 et 14 → nom → solution technologique ». Justifie toujours par les mouvements possibles.
 :::
