@@ -41,11 +41,11 @@ Affiche : « Utilise le préservatif à chaque rapport. Fais-toi dépister : le 
 - Étape **(2)** = **rétro-transcription** : la **transcriptase inverse** copie l’**ARN** viral en **ADN** (c’est l’inverse du dogme habituel ADN → ARN).
 - Étape **(3)** = **intégration** : l’**intégrase** insère l’ADN viral dans le génome du lymphocyte → **provirus**, réservoir durable.
 - Étape **(4)** = **synthèse** (réplication) : la cellule fabrique les ARN et protéines virales ; la **protéase** mature les polyprotéines.
-- Étape **(5)** = **bourgeonnement** : les nouveaux virions sortent de la cellule, qui meurt (**lyse**) et libère le virus vers d’autres CD4.
+- Étape **(5)** = **bourgeonnement** : les nouveaux virions sortent de la cellule, qui meurt, et vont infecter d’autres CD4.
 
 **2. Document 2.**
 
-Le patient passe d’une charge virale élevée ($150\,000$) avec $480$ CD4 (primo-infection), puis en phase asymptomatique la charge diminue légèrement ($30\,000$) pendant que les CD4 chutent lentement ($350$) : le virus détruit silencieusement l’immunité malgré l’absence de symptômes. À l’**année 7**, les CD4 passent **sous $200$/mm³** ($190$) avec une infection opportuniste (**tuberculose**) : le diagnostic de **SIDA** est posé (critère biologique + clinique). À l’**année 8**, sous traitement, la charge virale est **indétectable** et les CD4 remontent à $420$ : la trithérapie stoppe la réplication, le système immunitaire se reconstitue et les infections disparaissent — mais le traitement doit être poursuivi (provirus persistant).
+Au diagnostic, pendant la primo-infection, la charge virale est très élevée ($150\,000$ copies/mL) et les CD4 ont déjà baissé ($480$/mm³). En phase asymptomatique, la réponse immunitaire fait baisser la charge virale ($30\,000$) sans éliminer le virus, et les CD4 continuent de chuter lentement ($350$) : le virus détruit silencieusement l’immunité malgré l’absence de symptômes. Puis la charge virale remonte ($80\,000$) quand l’immunité s’épuise. À l’**année 7**, les CD4 passent **sous $200$/mm³** ($190$) avec une infection opportuniste (**tuberculose**) : le diagnostic de **SIDA** est posé (critère biologique + clinique). À l’**année 8**, sous traitement, la charge virale est **indétectable** et les CD4 remontent à $420$ : la trithérapie stoppe la réplication, le système immunitaire se reconstitue et les infections disparaissent — mais le traitement doit être poursuivi (provirus persistant).
 
 **3. Tuberculose et immunodépression.**
 
@@ -62,8 +62,8 @@ La tuberculose (*Mycobacterium tuberculosis*) est une infection opportuniste : e
 
 **I=I** signifie **« indétectable = intransmissible »** : lorsque le traitement antirétroviral rend la charge virale **indétectable** dans le sang, la personne ne transmet plus le VIH lors des rapports sexuels — la maladie reste chronicisée (provirus présent) mais la chaîne de transmission est rompue.
 
-:::methode Ce que le correcteur attend
+:::methode Points clés
 - Les cinq étapes du cycle avec les **noms d’enzymes**.
-- Les deux critères du SIDA croisés (CD4 $< 200$ **et** infection opportuniste).
+- Les critères du SIDA : CD4 $< 200$/mm³ **ou** infection opportuniste (ici, les deux sont réunis).
 - Chaque message d’affiche relié à une voie ou un moyen de prévention.
 :::

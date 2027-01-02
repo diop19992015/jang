@@ -27,7 +27,7 @@ $$
 | Stade | Durée | Signes |
 | --- | --- | --- |
 | Primo-infection | $2$–$6$ semaines | syndrome grippal, virémie |
-| Asymptomatique | $8$–$10$ ans sans traitement | **aucun signe, mais contagieux** |
+| Asymptomatique | $8$–$10$ ans en moyenne sans traitement | **aucun signe, mais contagieux** ; CD4 en baisse lente |
 | **SIDA** | — | CD4 $< 200$/mm³, infections opportunistes, cancers |
 :::
 
@@ -42,6 +42,10 @@ CD4 $\downarrow\downarrow$ → pas d’aide pour les LB (anticorps inefficaces) 
 
 :::formule Prévention
 Préservatif · matériel unique · dépistage · traitement des séropositifs (**indétectable = intransmissible**) · PrEP/TPE · accompagnement mère-enfant.
+:::
+
+:::formule Dépistage et traitement
+Recherche des **anticorps anti-VIH** (fenêtre sérologique de quelques semaines) puis test de confirmation ; PCR chez le nourrisson. **Trithérapie** à vie : ne guérit pas (provirus), mais rend la charge virale indétectable.
 :::
 
 ## Méthode express
@@ -70,4 +74,6 @@ Préservatif · matériel unique · dépistage · traitement des séropositifs (
 - **Infection opportuniste** : infection due à un agent normalement inoffensif.
 - **PrEP / TPE** : prévention avant / après exposition.
 - **I=I** : indétectable = intransmissible.
-- **Riposte nationale** : stratégie sénégalaise de lutte contre le VIH.
+- **Riposte nationale** : stratégie sénégalaise de lutte contre le VIH, coordonnée par le CNLS.
+- **Séropositif** : dont le sang contient des anticorps anti-VIH.
+- **Fenêtre sérologique** : période après la contamination où les anticorps ne sont pas encore détectables.

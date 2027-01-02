@@ -12,9 +12,9 @@
 | Enzyme | Rôle dans le cycle | Cible des antirétroviraux |
 | --- | --- | --- |
 | **Transcriptase inverse** | ARN viral → ADN | inhibiteurs nucléosidiques (AZT, ténofovir) |
-| **Intégrase** | insertion de l’ADN viral dans le génome | inhibiteurs d’intégrase (raltégravir) |
+| **Intégrase** | insertion de l’ADN viral dans le génome | inhibiteurs d’intégrase (raltégravir, dolutégravir) |
 | **Protéase** | maturation des polyprotéines en virus matures | inhibiteurs de protéase |
-| **Souche** | — | inhibiteurs de fusion (enfuvirtide) |
+| Entrée (gp41, corécepteur) | fixation et fusion des membranes | inhibiteurs d’entrée (enfuvirtide, maraviroc) |
 :::
 
 :::formule Schéma légendé — cycle viral
@@ -23,11 +23,11 @@
 3. **Rétro-transcription** : ARN → ADN (transcriptase inverse).
 4. **Intégration** : ADN viral dans le génome → **provirus**.
 5. **Expression** : fabrication des ARN et protéines virales.
-6. **Maturation** (protéase) et **bourgeonnement** : sortie des virions, **lyse** de la cellule.
+6. **Maturation** (protéase) et **bourgeonnement** : sortie des virions ; la cellule infectée finit par mourir.
 :::
 
 :::remarque Une trithérapie, pourquoi trois ?
-Associer **trois** molécules visant deux enzymes différentes empêche le virus de s’adapter par mutation : si une échappe, les deux autres frappent. Le résultat : charge virale **indétectable**, reconstitution des **CD4**, arrêt de la transmission. C’est le principe de la **trithérapie** (ou « traitement antirétroviral »).
+Associer **trois** molécules visant au moins deux étapes différentes du cycle empêche le virus de s’adapter par mutation : un virus devenu résistant à une molécule reste bloqué par les deux autres. Le résultat : charge virale **indétectable**, reconstitution des **CD4**, arrêt de la transmission. C’est le principe de la **trithérapie** (ou « traitement antirétroviral »).
 :::
 
 ## L’infection à VIH : évolution et mesures
@@ -49,11 +49,11 @@ Indicateurs de suivi : charge virale **indétectable** + CD4 **stables** = trait
 :::
 
 :::formule Pourquoi le système s’effondre
-1. **Lyse** des CD4 au bourgeonnement.
-2. **Fusion** → cellules géantes multinucléées inactives.
-3. **Apoptose** des lymphocytes sains.
-4. Épuisement des **précurseurs** (moelle, thymus).
-5. Dysrégulation : plus d’aide pour LB ni LTc → **anergie**.
+1. **Mort** des CD4 infectés (production de virus).
+2. **Destruction** des CD4 infectés par les LTc.
+3. **Fusion** → cellules géantes à plusieurs noyaux, inactives.
+4. **Apoptose** de lymphocytes non infectés (activation chronique).
+5. Conséquence : plus d’aide pour les LB ni les LTc → immunité adaptative paralysée.
 :::
 
 :::formule Les infections opportunistes par portail
@@ -89,11 +89,11 @@ Poignée de main · étreinte · **baisers** · larmes · sueur · salive · tou
 :::
 
 :::remarque Sénégal : la riposte nationale
-Depuis $1986$, le Sénégal conduit une riposte précoce : centre de dépistage anonyme et gratuit (CLD), éducation par les pairs, sécurité transfusionnelle systématique, prise en charge gratuite des antirétroviraux. La prévalence adulte reste autour de $0{,}8\,\%$ — parmi les plus basses d’Afrique de l’Ouest. Points de vigilance : dépistage tardif, adhésion au traitement, prévention chez les jeunes et les populations-clés.
+Dès l’apparition des premiers cas (1986), le Sénégal a conduit une riposte précoce, coordonnée par le CNLS : sécurité transfusionnelle systématique, dépistage anonyme et gratuit, éducation par les pairs, accès aux antirétroviraux dès 1998, devenus gratuits. La prévalence adulte est faible, de l’ordre de $0{,}3\,\%$. Points de vigilance : dépistage tardif, adhésion au traitement, prévention chez les jeunes et les populations-clés.
 :::
 
 :::erreur Erreur fréquente
-« S’il est indétectable, il est guéri. » Le traitement supprime le virus **circulant** mais le **provirus** persiste dans les cellules dormantes : si le traitement s’arrête, la charge virale remonte. En revanche, « **indétectable = intransmissible** » (I=I) est un fait démontré : le risque de transmission est nul, ce qui libère la vie sexuelle et affective des personnes traitées.
+« S’il est indétectable, il est guéri. » Le traitement supprime le virus **circulant** mais le **provirus** persiste dans les cellules dormantes : si le traitement s’arrête, la charge virale remonte. En revanche, « **indétectable = intransmissible** » (I=I) est un fait démontré : une personne dont la charge virale est indétectable depuis au moins six mois ne transmet pas le VIH par voie sexuelle, ce qui libère la vie affective des personnes traitées.
 :::
 
 ## Vocabulaire

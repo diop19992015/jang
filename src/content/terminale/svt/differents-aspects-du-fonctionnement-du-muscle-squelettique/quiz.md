@@ -12,7 +12,7 @@ Qu’est-ce que la tétanisation ?
 - [ ] Une contraction isométrique unique
 - [ ] L’arrêt de l’influx nerveux
 
-> Quand les stimulations arrivent **plus vite** que la durée d’une secousse, celle-ci se superposent : la contraction devient lisse et soutenue, c’est la **tétanisation**. Si elle se prolonge, la force diminue : c’est la fatigue.
+> Quand les stimulations arrivent **plus vite** que la durée d’une secousse, celles-ci se superposent : la contraction devient lisse et soutenue, c’est la **tétanisation**. Si elle se prolonge, la force diminue : c’est la fatigue.
 
 ## Question
 
@@ -23,7 +23,7 @@ Quelle est la première source d’énergie utilisée pour un sprint de 100 m ?
 - [ ] La glycolyse anaérobie uniquement
 - [ ] Le cycle de Krebs
 
-> Le sprint de $100$ m dure moins de $10$ seconds : l’énergie provient des réserves **immédiates** de phosphagènes, utilisables sans oxygène et sans délai. La glycolyse prend le relais ensuite, puis le métabolisme aérobie pour les efforts longs.
+> Le sprint de $100$ m dure moins de $10$ secondes : l’énergie provient des réserves **immédiates** de phosphagènes, utilisables sans oxygène et sans délai. La glycolyse prend le relais ensuite, puis le métabolisme aérobie pour les efforts longs.
 
 ## Question
 
@@ -178,3 +178,47 @@ Quel est le seuil d'excitation d'un muscle ?
 - [ ] La force maximale du muscle
 
 > En dessous de ce seuil, la stimulation est sans effet.
+
+## Question
+
+Une fibre musculaire isolée obéit à la loi du tout ou rien. Qu'est-ce que cela signifie ?
+
+- [ ] Sa réponse augmente progressivement avec l'intensité
+- [x] En dessous du seuil elle ne répond pas ; au-dessus, elle répond d'emblée au maximum
+- [ ] Elle se contracte sans stimulation
+- [ ] Elle ne se fatigue jamais
+
+> Le muscle entier, lui, augmente sa réponse par recrutement de fibres.
+
+## Question
+
+Comment se présente le tracé d'un tétanos imparfait ?
+
+- [ ] Une secousse unique
+- [x] Un tracé dentelé, car le muscle se relâche partiellement entre deux stimulations
+- [ ] Un plateau parfaitement lisse
+- [ ] Un tracé plat
+
+> À fréquence plus élevée, les secousses fusionnent : c'est le tétanos parfait.
+
+## Question
+
+Quelle molécule les protéines contractiles utilisent-elles directement comme source d'énergie ?
+
+- [ ] Le glucose
+- [x] L'ATP
+- [ ] Les lipides
+- [ ] Le lactate
+
+> Sa réserve est très faible : elle est régénérée en permanence par la phosphocréatine, la glycolyse et la respiration.
+
+## Question
+
+Quelle chaleur musculaire n'apparaît qu'en présence de dioxygène ?
+
+- [ ] La chaleur initiale
+- [x] La chaleur retardée
+- [ ] Les deux
+- [ ] Aucune
+
+> Elle accompagne la respiration qui reconstitue les réserves après la contraction.

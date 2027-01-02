@@ -31,7 +31,7 @@ $$
 
 :::remarque EMG (électromyogramme)
 - Mesure : électrodes de surface + amplificateur + enregistreur.
-- Montre : recrutement des unités motrices, fatigue (augmentation de la fréquence des ondes), pathologies.
+- Montre : recrutement des unités motrices (l’amplitude du tracé augmente avec la force), fatigue, atteintes des nerfs ou des muscles.
 - Règle : toute contraction volontaire est précédée d’une activité électrique.
 :::
 
@@ -47,12 +47,12 @@ Environ $75\,\%$ de l’énergie devient de la chaleur ; seulement $20$ à $25\,
 :::formule Les deux pics de chaleur
 | Pic | Moment | Origine |
 | --- | --- | --- |
-| Immédiat | pendant la contraction | hydrolyse des phosphagènes |
-| Différé | après l’effort | resynthèse des réserves, glycogène, refroidissement |
+| Chaleur initiale | pendant la contraction (même sans $O_2$) | hydrolyse de l’ATP et de la phosphocréatine |
+| Chaleur retardée | après la contraction (seulement avec $O_2$) | respiration qui reconstitue les réserves |
 :::
 
 :::remarque Dette d’oxygène
-Après l’effort, la consommation d’$O_2$ reste élevée pour: reconstituer l’ATP et le glycogène, éliminer les lactates, refroidir l’organisme. Elle se mesure par la différence entre la respiration post-effort et la respiration de repos.
+Après l’effort, la consommation d’$O_2$ reste élevée pour reconstituer l’ATP et la phosphocréatine, recycler les lactates et recharger la myoglobine en dioxygène. Elle se mesure par la différence entre la consommation d’$O_2$ après l’effort et celle du repos.
 :::
 
 ## Aspects chimiques et énergétiques
@@ -92,7 +92,7 @@ $$
 :::
 
 :::remarque Lecture d’une courbe $O_2$ / effort
-Au repos : consommation de base. Pendant l’effort : consommation qui augmente jusqu’à un **seuil aérobie** (VO₂max). Après l’effort : retour à la ligne avec un **surplus** (dette d’oxygène) proportionnel à l’intensité de l’effort anaérobie.
+Au repos : consommation de base. Pendant l’effort : la consommation augmente avec l’intensité jusqu’à un maximum, la **VO₂max** (consommation maximale d’oxygène), plus élevée chez les sportifs entraînés. Après l’effort : retour progressif au repos avec un **surplus** (dette d’oxygène), d’autant plus grand que l’effort a été intense.
 :::
 
 ## Vocabulaire

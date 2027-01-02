@@ -178,3 +178,47 @@ Quelle est la durée moyenne de la phase asymptomatique sans traitement ?
 - [ ] Quelques heures
 
 > La personne est contagieuse même sans signes.
+
+## Question
+
+Quel chercheur sénégalais a participé à l'identification du VIH-2 ?
+
+- [ ] Cheikh Anta Diop
+- [x] Souleymane Mboup
+- [ ] Léopold Sédar Senghor
+- [ ] Birago Diop
+
+> Le VIH-2, présent surtout en Afrique de l'Ouest, a été identifié en 1985-1986.
+
+## Question
+
+Pourquoi un nourrisson né d'une mère séropositive est-il dépisté par PCR et non par la recherche d'anticorps ?
+
+- [ ] Parce que les nourrissons ne fabriquent jamais d'anticorps
+- [x] Parce qu'il porte les anticorps de sa mère, transmis pendant la grossesse, même s'il n'est pas infecté
+- [ ] Parce que la PCR est moins chère
+- [ ] Parce que le VIH n'infecte pas les nourrissons
+
+> La PCR recherche directement le matériel génétique du virus.
+
+## Question
+
+Pourquoi le traitement antirétroviral doit-il être pris à vie ?
+
+- [ ] Parce qu'il est un vaccin
+- [x] Parce que le provirus persiste dans des cellules dormantes et que le virus se multiplie de nouveau si le traitement s'arrête
+- [ ] Parce que le virus devient plus dangereux avec le temps
+- [ ] Parce que les CD4 ne remontent jamais
+
+> Ces cellules infectées dormantes forment des réservoirs que les médicaments n'atteignent pas.
+
+## Question
+
+Dans quel délai faut-il débuter un traitement post-exposition (TPE) après une prise de risque ?
+
+- [ ] Après un mois
+- [x] Le plus tôt possible, au plus tard dans les $48$ à $72$ heures
+- [ ] Seulement si un test est positif
+- [ ] Au bout d'un an
+
+> Il faut consulter en urgence un service de santé.

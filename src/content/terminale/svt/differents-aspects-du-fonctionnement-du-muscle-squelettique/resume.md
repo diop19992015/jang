@@ -26,7 +26,7 @@ objectifs:
 $$
 \text{stimulations rapprochées} \to \text{tétanisation} \to \text{fatigue (force ↓)}
 $$
-Force ↑ par **recrutement** d’unités motrices, jusqu’au plateau.
+Secousse = latence + contraction + relâchement ; tétanos imparfait (dentelé) puis parfait (lisse) quand la fréquence augmente. La fibre obéit au **tout ou rien** ; le muscle augmente sa force par **recrutement**, jusqu’au plateau.
 :::
 
 :::formule Électrique
@@ -40,7 +40,7 @@ L’électricité **précède** toujours la contraction.
 $$
 \text{énergie chimique} = \text{travail} + \text{chaleur} \quad (\approx 75\,\% \text{ en chaleur})
 $$
-Chaleur immédiate + chaleur de récupération (dette d’oxygène).
+Chaleur initiale (pendant la contraction, même sans $O_2$) + chaleur retardée (après, avec $O_2$).
 :::
 
 :::formule Chimique — les trois sources d’énergie
@@ -69,7 +69,8 @@ Chaleur immédiate + chaleur de récupération (dette d’oxygène).
 
 ## Vocabulaire
 
-- **Tétanisation** : contraction soutenue par stimulations rapprochées.
+- **Secousse** : réponse à une stimulation unique.
+- **Tétanisation** : contraction soutenue par stimulations rapprochées (tétanos imparfait ou parfait).
 - **Fatigue musculaire** : chute de force à stimulation constante.
 - **EMG** : électromyogramme (activité électrique du muscle).
 - **Phosphagènes** : ATP + phosphocréatine (réserve immédiate).

@@ -32,7 +32,7 @@ Le VIH est un **rétrovirus** sphérique constitué : (1) d’une **enveloppe** 
 2. **Entrée** : fusion des membranes, la capside entre dans la cellule.
 3. **Rétro-transcription** : la **transcriptase inverse** copie l’ARN viral en **ADN**.
 4. **Intégration** : l’**intégrase** insère l’ADN viral dans le génome du lymphocyte : c’est le **provirus**, qui peut rester dormant.
-5. **Réplication et bourgeonnement** : la cellule fabrique les composants viraux, la **protéase** les mature et les nouveaux virus **bourgeonnent** en tuant le lymphocyte : la chaîne recommence avec d’autres CD4.
+5. **Réplication et bourgeonnement** : la cellule fabrique les composants viraux, la **protéase** les mature et les nouveaux virus **bourgeonnent** ; le lymphocyte infecté finit par mourir et la chaîne recommence avec d’autres CD4.
 
 **3. Dysfonctionnement immunitaire.**
 
@@ -41,10 +41,10 @@ Le VIH détruit les **lymphocytes CD4**, c’est-à-dire les LT auxiliaires qui 
 **4. Classification des situations.**
 
 - **a. Transmission possible** : voie **sanguine** — le partage de seringues transmet directement le virus.
-- **b. Transmission impossible** : le VIH ne se transmet pas par les contacts sociaux (poignée de main, baisers, sueur) : le virus ne survit pas dans le milieu extérieur et ne pénètre pas par la peau saine.
+- **b. Transmission impossible** : le VIH ne se transmet pas par les contacts sociaux (poignée de main, baisers, sueur) : le virus survit mal dans le milieu extérieur et ne traverse pas la peau saine.
 - **c. Transmission possible** : voie **sexuelle**, la plus fréquente en l’absence de préservatif (fluides sexuels).
-- **d. Transmission possible** : voie **mère-enfant** (verticale) — sans traitement, le risque de transmission à l’allaitement est réel (le traitement de la mère et le suivi du nourrisse réduisent fortement ce risque).
+- **d. Transmission possible** : voie **mère-enfant** (verticale) — sans traitement, le risque de transmission à l’allaitement est réel (le traitement de la mère et le suivi du nourrisson réduisent fortement ce risque).
 
 **5. Prévention et I=I.**
 
-Deux moyens : le **préservatif** (barrière efficace à chaque rapport) et le **dépistage** associé au **traitement** — d’autres mesures existent (matériel d’injection unique, PrEP, TPE dans les $72$ heures, dépistage des dons de sang). Le sigle **I=I** signifie **« indétectable = intransmissible »** : lorsque le traitement antirétroviral rend la charge virale **indétectable** dans le sang, le VIH n’est plus transmissible lors des rapports sexuels — ce qui permet une vie normale tout en protégeant les partenaires. Le traitement ne guérit pas (le provirus persiste) mais contrôle durablement l’infection.
+Deux moyens : le **préservatif** (barrière efficace à chaque rapport) et le **dépistage** associé au **traitement** — d’autres mesures existent (matériel d’injection unique, PrEP, TPE le plus tôt possible, au plus tard dans les $72$ heures, dépistage des dons de sang). Le sigle **I=I** signifie **« indétectable = intransmissible »** : lorsque le traitement antirétroviral rend la charge virale **indétectable** dans le sang, le VIH n’est plus transmissible lors des rapports sexuels — ce qui permet une vie normale tout en protégeant les partenaires. Le traitement ne guérit pas (le provirus persiste) mais contrôle durablement l’infection.
