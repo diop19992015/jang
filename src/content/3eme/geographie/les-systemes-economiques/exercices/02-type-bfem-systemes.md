@@ -19,7 +19,7 @@ indices:
 
 **Document 2 — Extrait**
 
-« Depuis les années 1990, la Chine associe l’initiative privée et la libre concurrence à la direction du Parti communiste : les entreprises privées produisent et exportent massivement, tandis que l’État conserve les secteurs stratégiques (énergie, télécommunications, grandes banques) et fixe les grands objectifs du pays. » (d’après un manuel de géographie)
+« Depuis les années 1990, la Chine associe l’initiative privée et la libre concurrence à la direction du Parti communiste : les entreprises privées produisent et exportent massivement, tandis que l’État conserve les secteurs stratégiques (énergie, télécommunications, grandes banques) et fixe les grands objectifs du pays. » (texte composé pour l’exercice)
 
 **Document 3 — Chronologie simplifiée**
 
@@ -79,7 +79,7 @@ L’OMC (Organisation Mondiale du Commerce, créée en 1995) a pour rôle d’or
 
 - **Secteurs publics** : éducation (écoles), santé (hôpitaux), eau (SONES), électricité (SENELEC) — deux citations suffisent.
 - **Secteurs privés** : pêche industrielle, télécoms, banques, commerce, transport.
-- **Exportation typique** : le **thon** (produits de la pêche), avec l’arachide, les phosphates et depuis peu le pétrole et le gaz — des produits inscrits dans les échanges mondiaux, ce qui rend le Sénégal dépendant des cours internationaux.
+- **Exportation typique** : l’**or**, le **pétrole** (depuis 2024), l’**acide phosphorique**, les **produits de la pêche** ou l’**arachide** — des produits inscrits dans les échanges mondiaux, ce qui rend le Sénégal dépendant des cours internationaux.
 
 **Barème indicatif (10 points)**
 - Q1 : 2 pts (1 pt par définition complète : propriété + régulation/but)

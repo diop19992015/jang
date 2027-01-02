@@ -10,7 +10,7 @@ indices:
 
 ## Énoncé
 
-Le document A présente la position des planètes ; le document B est un extrait du programme officiel de géographie de 3ème.
+Le document A présente la position des planètes ; le document B est un texte composé pour l'exercice.
 
 **Document A — Les distances dans le système solaire**
 
@@ -22,13 +22,13 @@ Le document A présente la position des planètes ; le document B est un extrait
 | Mars | 228 millions de km |
 | Jupiter | 778 millions de km |
 
-**Document B — Extrait**
+**Document B — La Terre**
 
 « La Terre est une planète de taille modeste (12 740 km de diamètre) qui tourne sur elle-même en 24 heures et autour du Soleil en 365 jours. Son axe est incliné de 23,5° : c'est cette inclinaison, associée à la révolution, qui produit les saisons. »
 
 **Partie A.** (4 points)
-1. À quelle distance la Terre se trouve-t-elle du Soleil ? De quelle planète est-elle séparée par Vénus ? (2 pts)
-2. Quelle différence de mouvement distingue le texte du document B : précise la durée et la conséquence de chacun des deux mouvements. (2 pts)
+1. À quelle distance la Terre se trouve-t-elle du Soleil ? Quelle planète Vénus sépare-t-elle de la Terre ? (2 pts)
+2. Quels sont les deux mouvements de la Terre décrits dans le document B ? Précise la durée et la conséquence de chacun. (2 pts)
 
 **Partie B.** (4 points)
 3. Dans une représentation du globe (Terre, axe incliné), indique :
@@ -42,7 +42,7 @@ Le document A présente la position des planètes ; le document B est un extrait
 
 ## Solution
 
-**1.** La Terre se trouve à **150 millions de km** du Soleil (c'est l'unité astronomique). Elle est séparée de Mars par **Vénus** : l'ordre des planètes est bien Mercure, Vénus, **Terre**, Mars. (2 pts : 1 pt pour la distance, 1 pt pour l'ordre des planètes.)
+**1.** La Terre se trouve à **150 millions de km** du Soleil (c'est l'unité astronomique). Vénus la sépare de **Mercure** : l'ordre des planètes est Mercure, Vénus, **Terre**, Mars (Mars est sa voisine directe de l'autre côté). (2 pts : 1 pt pour la distance, 1 pt pour l'ordre des planètes.)
 
 **2.** Le texte décrit **deux mouvements différents** :
 - la **rotation** : la Terre tourne sur elle-même en **24 heures** → conséquence : l'alternance du jour et de la nuit ;
@@ -58,4 +58,4 @@ Le document A présente la position des planètes ; le document B est un extrait
 Ne confonds pas les unités : 60° ÷ 15° = **4 heures** (et non 60 minutes). L'erreur classique est de transformer les degrés en minutes. Ici : 12 h + 4 h = 16 h.
 :::
 
-**5.** Le Sénégal se trouve dans l'hémisphère nord, près de l'équateur, où l'ensoleillement reste fort toute l'année : les quatre saisons tempérées (printemps, été, automne, hiver) n'existent pas. En revanche, le déplacement de la zone de confluence intertropicale et les vents du désert créent deux périodes bien distinctes : la **saison sèche** (de novembre à juin, avec les alizés chauds et secs venus du Sahara) et l'**hivernage** (de juillet à octobre, avec les pluies qui permettent les cultures d'arachide, de mil et de riz). (2 pts : 1 pt pour l'explication astronomique, 1 pt pour la description des deux saisons.)
+**5.** Le Sénégal se trouve dans l'hémisphère nord, dans la zone intertropicale (entre 12° et 16,5° N), où l'ensoleillement reste fort toute l'année : les quatre saisons tempérées (printemps, été, automne, hiver) n'y sont pas marquées. En revanche, le déplacement de la zone de convergence intertropicale et les vents créent deux périodes bien distinctes : la **saison sèche** (d'octobre-novembre à mai-juin, avec l'alizé sur la côte et l'harmattan chaud et sec venu du Sahara) et l'**hivernage** (de juin-juillet à octobre, avec la mousson qui apporte les pluies nécessaires aux cultures d'arachide, de mil et de riz). (2 pts : 1 pt pour l'explication astronomique, 1 pt pour la description des deux saisons.)

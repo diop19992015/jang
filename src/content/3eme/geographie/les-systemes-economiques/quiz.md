@@ -178,3 +178,47 @@ Qui possède les grandes entreprises dans un système socialiste ?
 - [ ] Les banques privées.
 
 > La propriété collective ou étatique des moyens de production est le trait principal du socialisme.
+
+## Question
+
+Comment s'appelle la politique de grands travaux et d'aide sociale lancée aux États-Unis après la crise de 1929 ?
+
+- [ ] Le plan Marshall
+- [x] Le New Deal
+- [ ] Le plan quinquennal
+- [ ] La perestroïka
+
+> Lancé par le président Roosevelt en 1933, le New Deal montre que l'État peut intervenir dans une économie capitaliste sans supprimer la propriété privée.
+
+## Question
+
+Qu'est-ce qu'une privatisation ?
+
+- [ ] La nationalisation d'une entreprise étrangère
+- [x] Le transfert d'une entreprise publique au secteur privé
+- [ ] La fermeture d'une entreprise
+- [ ] La création d'un plan quinquennal
+
+> Au Sénégal, la Sonatel (télécommunications) a été privatisée en 1997 : c'est un exemple de libéralisation de l'économie.
+
+## Question
+
+Comment appelle-t-on le système économique de la Chine actuelle ?
+
+- [ ] Un capitalisme libéral sans État
+- [ ] Une économie planifiée de type soviétique
+- [x] Une « économie de marché socialiste », qui associe entreprises privées et contrôle du Parti communiste
+- [ ] Une économie de troc
+
+> La Chine combine marché, entreprises privées et exportations massives avec un État qui garde les secteurs stratégiques : c'est une forme d'économie mixte.
+
+## Question
+
+Qu'appelle-t-on une « délocalisation » ?
+
+- [ ] La construction d'une route vers une localité isolée
+- [x] Le transfert d'une activité de production vers un pays où elle coûte moins cher
+- [ ] Le retour des migrants dans leur village
+- [ ] La création d'une entreprise publique
+
+> Les multinationales déplacent des usines vers les pays où la main-d'œuvre est moins chère : c'est l'une des limites de la mondialisation pour les travailleurs des pays riches.

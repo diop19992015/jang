@@ -28,8 +28,8 @@ Axe incliné à **23,5°** : c'est cette inclinaison + la révolution qui créen
 :::
 
 :::formule Les dates clés des saisons (hémisphère nord)
-- **21 mars** : équinoxe de printemps · **21 juin** : solstice d'été (jour le plus long)
-- **23 septembre** : équinoxe d'automne · **22 décembre** : solstice d'hiver (jour le plus court)
+- **20-21 mars** : équinoxe de printemps · **21 juin** : solstice d'été (jour le plus long)
+- **22-23 septembre** : équinoxe d'automne · **21-22 décembre** : solstice d'hiver (jour le plus court)
 - Les saisons sont **inversées** entre l'hémisphère nord et l'hémisphère sud.
 :::
 
@@ -47,7 +47,8 @@ Axe incliné à **23,5°** : c'est cette inclinaison + la révolution qui créen
 3. Raisonner sur l'inclinaison de **23,5°** pour expliquer les saisons et leurs dates.
 4. Lire un parallèle (latitude N/S) puis un méridien (longitude E/O) pour donner des coordonnées.
 5. Calculer une heure : **15° = 1 h** ; est de Greenwich on ajoute, ouest on retranche.
-6. Justifier un climat : distance au Soleil + incidence des rayons (vertical à l'équateur, de biais aux pôles).
+6. Justifier un climat : forme arrondie de la Terre → incidence des rayons (presque verticaux à l'équateur, de biais aux pôles).
+7. Heure du Sénégal : heure légale **GMT**, même si Dakar est vers 17° O.
 
 :::erreur Les erreurs qui coûtent des points
 1. Appeler le Soleil une « planète » : c'est une **étoile**.

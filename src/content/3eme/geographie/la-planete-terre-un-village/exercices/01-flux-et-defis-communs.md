@@ -64,7 +64,7 @@ indices:
 **Exercice 4.** (1 pt par défi juste, 1 pt par réponse juste, maximum 4.)
 
 - **Le changement climatique** (émissions de gaz à effet de serre, sécheresse, montée des eaux) → réponse : l'**accord de Paris (2015)**, les engagements des États et les Objectifs de développement durable ; au Sénégal, l'énergie solaire et la protection des côtes.
-- **Les pandémies** (un virus se propage partout) → réponse : la coopération de l'**OMS**, la production commune de vaccins (l'**Institut Pasteur de Dakar**) et le système COVAX.
+- **Les pandémies** (un virus se propage partout) → réponse : la coopération de l'**OMS**, la production de vaccins (l'**Institut Pasteur de Dakar** produit celui de la fièvre jaune) et le système COVAX.
 - **Les migrations** (guerres, pauvreté, climat) → réponse : le **HCR**, les accords régionaux et les programmes d'accueil.
 - **La pauvreté** → réponse : les **ODD**, l'aide au développement, l'éducation et la création d'emplois.
 

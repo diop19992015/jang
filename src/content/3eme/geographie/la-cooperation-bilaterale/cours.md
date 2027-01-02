@@ -9,7 +9,7 @@ objectifs:
 ---
 
 :::remarque À quoi ça sert au BFEM ?
-La coopération bilatérale apparaît presque chaque année dans la partie « La Terre, une planète solidaire ? ». On te demande de **définir la coopération bilatérale**, de la distinguer de la coopération multilatérale, de **lire un accord** (formes de l’aide, partenaires du Sénégal) et d’en montrer les avantages **et** les limites. Savoir nommer deux partenaires du Sénégal avec un domaine de coopération concret (autoroute Dakar–Blaise Diagne pour la Chine, aide technique française, coopération agricole marocaine) fait toute la différence à la rédaction.
+La coopération bilatérale apparaît presque chaque année dans la partie « La Terre, une planète solidaire ? ». On te demande de **définir la coopération bilatérale**, de la distinguer de la coopération multilatérale, de **lire un accord** (formes de l’aide, partenaires du Sénégal) et d’en montrer les avantages **et** les limites. Savoir nommer deux partenaires du Sénégal avec un domaine de coopération concret (autoroute Ila Touba pour la Chine, TER de Dakar et aide technique pour la France, engrais et bourses pour le Maroc) fait toute la différence à la rédaction.
 :::
 
 ## Deux pays, un accord : la définition
@@ -33,9 +33,9 @@ La coopération multilatérale passe par une **organisation internationale** qui
 :::
 
 :::exemple Trois exemples d’accords bilatéraux
-- **Sénégal – Chine** : financement et réalisation de l’**autoroute à péage Dakar–Blaise Diagne** (inaugurée en 2023) et du **pont du Léman**.
-- **Sénégal – France** : coopération technique, formation, appui aux secteurs de la santé et de l’éducation, coopération sécuritaire.
-- **Sénégal – Maroc** : coopération agricole (semences, lait, maraîchage) et partenaires bancaires marocains installés au Sénégal.
+- **Sénégal – Chine** : financement et réalisation de l’**autoroute à péage Ila Touba** (Thiès–Touba, 113 km, inaugurée en 2018), grâce à un prêt de la banque publique chinoise Exim Bank ; dons chinois pour le **Grand Théâtre national** (2011) et le **Musée des civilisations noires** (2018).
+- **Sénégal – France** : prêts de l’Agence française de développement (AFD) et du Trésor français pour le **TER de Dakar** (mis en service en 2021), coopération technique, formation, appui à la santé et à l’éducation.
+- **Sénégal – Maroc** : engrais (groupe OCP), bourses d’études pour des étudiants sénégalais au Maroc, banques marocaines installées au Sénégal (CBAO, du groupe Attijariwafa).
 :::
 
 :::erreur Attention à la confusion bilatéral / multilatéral
@@ -51,11 +51,11 @@ La coopération multilatérale passe par une **organisation internationale** qui
 | --- | --- | --- |
 | **Don (aide gratuite)** | L’aide ne doit pas être remboursée | Construction d’une école, d’un hôpital |
 | **Prêt concessionnel** | Prêt à taux faible et à longue échéance | Prêt pour une route ou une centrale |
-| **Allègement de dette** | Réduction de la dette d’un pays | Initiatives d’allègement (HIPC) |
+| **Allègement de dette** | Réduction de la dette d’un pays | Initiative PPTE (HIPC) en faveur des pays pauvres très endettés |
 | **Aide technique** | Experts, formation, transfert de compétences | Missions d’experts français, bourses |
 | **Coopération militaire et sécuritaire** | Entraînement, équipement, bases | Coopération anti-terroriste au Sahel |
 | **Coopération culturelle et universitaire** | Bourses, instituts culturels, échanges d’étudiants | Institut français, bourses chinoises, universités marocaines |
-| **Coopération économique et commerciale** | Investissements, accords de commerce, zones industrielles | AGOA (États-Unis), investissements chinois |
+| **Coopération économique et commerciale** | Investissements, accords de commerce, zones industrielles | Investissements chinois ; AGOA (loi américaine de 2000 qui ouvre le marché des États-Unis aux pays africains éligibles) |
 :::
 
 :::definition Aide publique au développement (APD)
@@ -71,16 +71,17 @@ Un **don** ne se rembourse pas ; un **prêt** doit être remboursé avec **inté
 :::formule Les principaux partenaires bilatéraux du Sénégal
 | Partenaire | Domaines de coopération | Exemples concrets |
 | --- | --- | --- |
-| **France** | Aide technique et financière, formation, santé, éducation, défense, culture | Coopération historique et militaire, bourses, institut français, appui aux réformes |
-| **Chine** | Infrastructures, énergie, télécommunications, sport | **Autoroute Dakar–Blaise Diagne** (2023), ponts, énergie solaire, stades, prêts |
-| **États-Unis** | Commerce, santé, agriculture, sécurité | Accord **AGOA** (accès au marché américain), programme **PEPFAR** (lutte contre le sida), aide à l’agriculture |
-| **Maroc** | Agriculture, élevage, banques, formation | Semences et produits laitiers (projet Sahel), coopération agricole, banques marocaines (Attijariwafa, Bank of Africa) |
-| **Turquie, Inde, Corée du Sud, Brésil** | Nouvelles coopérations | Matériel médical, automobile, transferts technologiques |
+| **France** | Aide technique et financière, formation, santé, éducation, culture | **TER de Dakar** (prêts de l’AFD et du Trésor, 2021), bourses, Institut français ; la France a fermé ses bases militaires au Sénégal en 2025 |
+| **Chine** | Infrastructures, énergie, télécommunications, sport | **Autoroute Ila Touba** (2018), ponts, énergie solaire, stades, prêts |
+| **États-Unis** | Commerce, santé, agriculture, sécurité | Accord **AGOA** (accès au marché américain), lutte contre le paludisme (initiative **PMI**), dons du **Millennium Challenge Corporation** (MCC) pour l’électricité, aide à l’agriculture |
+| **Maroc** | Agriculture, banques, formation | Engrais (groupe OCP), bourses d’études au Maroc, banques marocaines (Attijariwafa, Bank of Africa) |
+| **Japon** | Dons, santé, pêche, formation | Dons de l’agence japonaise JICA (écoles, équipements, pêche artisanale) |
+| **Turquie, Inde, Corée du Sud** | Nouvelles coopérations | Entreprises turques (stade Abdoulaye-Wade, Dakar Arena), matériel agricole et médical, transferts technologiques |
 :::
 
 :::exemple Le cas particulier de la France et de la Chine
-- La **France**, ancienne puissance coloniale, reste un partenaire historique : la coopération passe par l’enseignement du français, la formation, l’appui sanitaire et militaire.
-- La **Chine**, partenaire **émergent**, mise sur les grands chantiers : elle finance et construit l’autoroute à péage **Dakar–Blaise Diagne** et d’autres infrastructures, souvent via des **prêts**, en échange de marchés pour ses entreprises. Le Sénégal illustre ainsi le basculement de la coopération vers de **nouveaux partenaires**.
+- La **France**, ancienne puissance coloniale, reste un partenaire historique : la coopération passe par l’enseignement du français, la formation, l’appui sanitaire et le financement de grands projets (TER). Elle a fermé ses bases militaires au Sénégal en 2025, à la demande des autorités sénégalaises.
+- La **Chine**, partenaire **émergent**, mise sur les grands chantiers : elle finance et construit l’autoroute à péage **Ila Touba** (Thiès–Touba) et d’autres infrastructures, souvent via des **prêts**, en échange de marchés pour ses entreprises. Le Sénégal illustre ainsi le basculement de la coopération vers de **nouveaux partenaires**.
 :::
 
 ## Comment se déroule un accord de coopération ?
@@ -94,7 +95,7 @@ Un **don** ne se rembourse pas ; un **prêt** doit être remboursé avec **inté
 :::
 
 :::exemple Lecture d’un accord
-« Accord de coopération entre le Sénégal et la Chine pour la construction de l’autoroute Dakar–Blaise Diagne » : les deux États (bilatéral), un objet précis (une autoroute), un financement (prêt chinois), des délais et un suivi commun : voilà la structure de tout accord.
+« Accord de coopération entre le Sénégal et la Chine pour la construction de l’autoroute Ila Touba » : les deux États (bilatéral), un objet précis (une autoroute), un financement (prêt chinois), des délais et un suivi commun : voilà la structure de tout accord.
 :::
 
 ## Les avantages et les limites de la coopération bilatérale
@@ -114,7 +115,7 @@ Une coopération bilatérale peut devenir déséquilibrée : si un pays dépend 
 :::
 
 :::erreur Les erreurs qui coûtent des points
-1. Confondre **bilateral** et **multilateral** (deux pays ≠ organisation internationale).
+1. Confondre **bilatéral** et **multilatéral** (deux pays ≠ organisation internationale).
 2. Dire que l’aide chinoise est « gratuite » : distinguer **don** et **prêt**.
 3. Citer un partenaire **sans domaine ni exemple concret** (« la Chine aide le Sénégal » n’est pas une réponse suffisante).
 4. N’écrire que les avantages : le bilan doit être **équilibré** (avantages + limites).
@@ -122,10 +123,10 @@ Une coopération bilatérale peut devenir déséquilibrée : si un pays dépend 
 
 ## La dette du Sénégal, révélatrice des limites de l’aide
 
-Beaucoup d’infrastructures sénégalaises récentes (autoroutes, voies ferrées, centrales, ports) sont financées par des **emprunts** contractés auprès de partenaires bilatéraux et de banques. Le Sénégal, comme de nombreux pays, a bénéficié dans les années 2000 d’un **allègement de dette** (point d’achèvement de l’initiative HIPC en 2003) ; depuis, la dette a de nouveau progressé avec les grands chantiers.
+Beaucoup d’infrastructures sénégalaises récentes (autoroutes, voies ferrées, centrales, ports) sont financées par des **emprunts** contractés auprès de partenaires bilatéraux et de banques. Le Sénégal, comme de nombreux pays, a bénéficié dans les années 2000 d’un **allègement de dette** (point d’achèvement de l’initiative PPTE, en anglais HIPC, en 2004) ; depuis, la dette a de nouveau progressé avec les grands chantiers. En 2025, un audit de la Cour des comptes a montré que la dette publique était bien plus élevée qu’annoncé, proche de 100 % du PIB.
 
 :::remarque Comment en parler sans se tromper
-La dette n’est pas « mal » en soi : un prêt peut financer une route qui crée de la richesse. Le problème apparaît quand le remboursement dépasse les recettes, ou quand le projet ne rapporte pas assez : il faut alors rembourser en ressources (pétrole, phosphates, péages) qui sortent du pays. D’où l’exigence de **suivi** et de **bonne gouvernance**.
+La dette n’est pas « mal » en soi : un prêt peut financer une route qui crée de la richesse. Le problème apparaît quand le remboursement dépasse les recettes, ou quand le projet ne rapporte pas assez : il faut alors consacrer une grande part des recettes (impôts, exportations, péages) aux remboursements, au lieu des écoles et des hôpitaux. D’où l’exigence de **suivi** et de **bonne gouvernance**.
 :::
 
 ## Le Sénégal, coopérateur bilatéral ET multilatéral
@@ -133,7 +134,7 @@ La dette n’est pas « mal » en soi : un prêt peut financer une route qui cr�
 Le Sénégal mène les deux coopérations de front :
 
 - **Bilatérale** : accords directs avec la France, la Chine, les États-Unis, le Maroc, la Turquie, l’Inde, la Corée du Sud… (projets, prêts, bourses, accords commerciaux) ;
-- **Multilatérale** : participation aux programmes de l’**ONU** et de ses agences (UNICEF, OMS), à la **Banque mondiale** et au **FMI**, à l’**OMC** depuis 2001 ;
+- **Multilatérale** : participation aux programmes de l’**ONU** et de ses agences (UNICEF, OMS), à la **Banque mondiale** et au **FMI**, à l’**OMC** depuis sa création en 1995 ;
 - **Régionale** : la **CEDEAO** et l’**Union africaine** organisent la coopération entre États voisins (libre-échange, sécurité, infrastructures transnationales).
 
 :::remarque Pourquoi mener les deux à la fois ?
@@ -142,7 +143,7 @@ La coopération bilatérale donne des projets rapides et ciblés ; la coopérati
 
 :::methode Rédiger un paragraphe « chance et risque » au BFEM
 1. **Définis** la coopération bilatérale en une phrase.
-2. **Donne deux exemples précis** avec pays + domaine + projet (Chine : autoroute ; États-Unis : AGOA ; France : formation).
+2. **Donne deux exemples précis** avec pays + domaine + projet (Chine : autoroute Ila Touba ; France : TER de Dakar ; États-Unis : MCC).
 3. **Explique la chance** : financement d’infrastructures, transfert de compétences, accès aux marchés.
 4. **Explique le risque** : prêts → dette, aide liée, dépendance, conditionnalités.
 5. **Conclus** par la diversification des partenaires et le recours au multilatéral.
@@ -152,6 +153,6 @@ La coopération bilatérale donne des projets rapides et ciblés ; la coopérati
 
 - La coopération bilatérale est l’accord **direct entre deux États** ; elle se distingue de la coopération **multilatérale**, passée par une organisation internationale.
 - Ses formes : **dons**, **prêts concessionnels**, **aide technique**, coopération militaire, culturelle, universitaire, économique.
-- Les partenaires du Sénégal : **France** (histoire, formation, défense), **Chine** (autoroute Dakar–Blaise Diagne, énergie), **États-Unis** (AGOA, PEPFAR), **Maroc** (agriculture, banques), ainsi que d’autres émergents.
+- Les partenaires du Sénégal : **France** (histoire, formation, défense), **Chine** (autoroute Ila Touba, énergie), **États-Unis** (AGOA, MCC, santé), **Maroc** (agriculture, banques), ainsi que d’autres émergents.
 - Un accord suit un processus : **négociation → signature → financement → réalisation → suivi**.
 - La coopération apporte des infrastructures et des compétences, mais elle crée aussi **dette, dépendance et conditionnalités** : le Sénégal diversifie ses partenaires pour éviter la dépendance.

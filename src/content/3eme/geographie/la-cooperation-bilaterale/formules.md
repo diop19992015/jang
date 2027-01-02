@@ -3,7 +3,7 @@
 :::formule Les trois notions de la coopération
 | Notion | Définition | Exemple |
 | --- | --- | --- |
-| **Coopération bilatérale** | Coopération directe entre **deux États** | Sénégal–Chine : autoroute Dakar–Blaise Diagne |
+| **Coopération bilatérale** | Coopération directe entre **deux États** | Sénégal–Chine : autoroute Ila Touba |
 | **Coopération multilatérale** | Coopération via une **organisation internationale** | ONU, UNESCO, OMS, OMC, Banque mondiale |
 | **Coopération Nord-Sud** | Aide des pays riches aux pays en développement (ensemble des flux) | APD des pays développés vers l’Afrique |
 :::
@@ -19,11 +19,11 @@
 | --- | --- | --- | --- |
 | Don / aide gratuite | Transfert financier sans contrepartie | Non | Construction d’écoles, d’hôpitaux |
 | Prêt concessionnel | Prêt à taux faible, longue échéance | **Oui**, avec intérêts réduits | Autoroutes, centrales, chemins de fer |
-| Allègement de dette | Réduction d’une dette existante | Dette réduite | Initiative HIPC (point d’achèvement en 2003) |
+| Allègement de dette | Réduction d’une dette existante | Dette réduite | Initiative PPTE/HIPC (point d’achèvement en 2004) |
 | Aide technique | Experts, conseil, formation | Non | Missions d’experts, transferts de compétences |
 | Coopération militaire et sécuritaire | Entraînement, équipement | Non | Lutte antiterroriste au Sahel |
 | Coopération culturelle et universitaire | Bourses, instituts, échanges | Non | Bourses chinoises, institut français |
-| Coopération économique | Investissements, accords commerciaux | Selon les cas | AGOA (accès au marché américain) |
+| Coopération économique | Investissements, accords commerciaux | Selon les cas | Investissements chinois, AGOA (accès au marché américain) |
 :::
 
 :::formule APD : la définition officielle
@@ -35,12 +35,12 @@
 :::formule Partenaires bilatéraux et domaines de coopération
 | Pays | Domaines prioritaires | Un projet ou un accord phare |
 | --- | --- | --- |
-| **France** | Aide technique et financière, formation, santé, éducation, défense, culture, francophonie | Coopération historique, bourses d’études, coopération sécuritaire |
-| **Chine** | Infrastructures, énergie, télécommunications, sport | **Autoroute à péage Dakar–Blaise Diagne** (inaugurée en 2023), ponts, solaire, prêts |
-| **États-Unis** | Commerce, santé, agriculture, sécurité | **AGOA** (accès préférentiel au marché américain), **PEPFAR** (lutte contre le sida) |
-| **Maroc** | Agriculture, élevage, banques, formation | Semences et produits laitiers (projet Sahel), Attijariwafa Bank, Bank of Africa |
-| **Turquie / Inde / Corée du Sud** | Santé, industrie, technologie | Matériel médical, automobile, partenariats émergents |
-| **Coopération régionale** | Voisinage, commerce, sécurité | CEDEAO, Union africaine, Organisation islamique |
+| **France** | Aide technique et financière, formation, santé, éducation, culture, francophonie | TER de Dakar (prêts de l’AFD et du Trésor, 2021), bourses d’études |
+| **Chine** | Infrastructures, énergie, télécommunications, sport | **Autoroute à péage Ila Touba** (Thiès–Touba, inaugurée en 2018), ponts, solaire, prêts |
+| **États-Unis** | Commerce, santé, agriculture, sécurité | **AGOA** (accès préférentiel au marché américain), **PMI** (lutte contre le paludisme), **MCC** (dons pour l’électricité) |
+| **Maroc** | Agriculture, banques, formation | Engrais (groupe OCP), bourses d’études au Maroc, Attijariwafa Bank, Bank of Africa |
+| **Japon** | Dons, santé, pêche | Dons de la JICA |
+| **Turquie / Inde / Corée du Sud** | Bâtiment, industrie, technologie | Entreprises turques (stade Abdoulaye-Wade), matériel agricole, partenariats émergents |
 :::
 
 :::formule Le Sénégal : diversifier pour ne pas dépendre
@@ -58,7 +58,7 @@ Principe : un pays qui s’appuie sur **plusieurs partenaires** (France, Chine, 
 :::
 
 :::methode Analyser un document « accord de coopération »
-1. **Qui ?** → nommer les deux États (bilateralité).
+1. **Qui ?** → nommer les deux États (bilatéralité).
 2. **Quoi ?** → objet de l’accord (route, hôpital, bourses…).
 3. **Comment financé ?** → don ou prêt (conséquence : dette ou non).
 4. **Pourquoi ?** → objectif de développement annoncé.
@@ -78,8 +78,10 @@ Principe : un pays qui s’appuie sur **plusieurs partenaires** (France, Chine, 
 :::
 
 :::remarque Repères chiffrés et dates utiles
-- Le Sénégal a atteint le **point d’achèvement de l’initiative HIPC** (allègement de la dette la plus lourde) en **2003**.
-- L’**autoroute Dakar–Blaise Diagne** (A1), construite avec la Chine, a été inaugurée en **2023** : ~70 km autour de Dakar, symbole de la coopération chinoise au Sénégal.
-- L’**AGOA** (African Growth and Opportunity Act, États-Unis) ouvre depuis 2000 un accès préférentiel au marché américain aux produits de pays éligibles, dont le Sénégal (textile notamment).
+- Le Sénégal a atteint le **point d’achèvement de l’initiative PPTE** (en anglais HIPC : allègement de la dette des pays pauvres très endettés) en **2004**.
+- L’**autoroute à péage Ila Touba** (Thiès–Touba, 113 km), construite par une entreprise chinoise grâce à un prêt de la banque chinoise Exim Bank, a été inaugurée en **2018** : symbole de la coopération chinoise au Sénégal.
+- Le **TER de Dakar** (Dakar–Diamniadio, mis en service en 2021) a été financé surtout par des prêts français, avec d’autres bailleurs.
+- L’**AGOA** (African Growth and Opportunity Act) est une loi américaine de 2000 qui ouvre un accès préférentiel au marché des États-Unis aux produits de pays africains éligibles, dont le Sénégal ; c’est une décision des États-Unis, pas un accord signé entre deux États.
+- Le **Millennium Challenge Corporation** (MCC) des États-Unis finance par des **dons** de grands programmes au Sénégal (routes et irrigation de 2009 à 2015, électricité depuis 2021).
 - L’**accord de Cotonou** puis l’**accord post-Cotonou** (UE–pays d’Afrique, des Caraïbes et du Pacifique) illustrent, eux, la coopération **multilatérale**.
 :::

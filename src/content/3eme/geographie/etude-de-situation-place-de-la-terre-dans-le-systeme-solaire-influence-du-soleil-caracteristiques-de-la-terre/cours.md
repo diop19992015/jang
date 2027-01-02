@@ -62,7 +62,7 @@ Le Soleil influence la Terre de trois façons :
 3. **L'énergie** : rayonnement solaire, vent et vagues sont aujourd'hui exploités ; le Sénégal développe l'énergie solaire (parc solaire de Malicounda).
 
 :::remarque Pourquoi fait-il plus chaud à l'équateur ?
-La chaleur dépend de l'**incidence des rayons solaires** : à l'équateur, les rayons arrivent presque verticalement et concentrent l'énergie sur une petite surface ; vers les pôles, ils arrivent de biais et se dispersent. L'inclinaison de la Terre explique ainsi les grandes zones climatiques : chaude près de l'équatoré, froide vers les pôles.
+La chaleur dépend de l'**incidence des rayons solaires** : à l'équateur, les rayons arrivent presque verticalement et concentrent l'énergie sur une petite surface ; vers les pôles, ils arrivent de biais et se dispersent. C'est la **forme arrondie** de la Terre qui explique ainsi les grandes zones climatiques : chaude près de l'équateur, tempérées aux latitudes moyennes, froides vers les pôles. L'inclinaison de l'axe, elle, explique les saisons.
 :::
 
 ## Les deux mouvements de la Terre
@@ -72,11 +72,11 @@ La Terre réalise simultanément deux mouvements :
 :::formule Rotation et révolution
 | Mouvement | Définition | Durée | Conséquence principale |
 | --- | --- | --- | --- |
-| **Rotation** | la Terre tourne sur elle-même, de l'ouest vers l'est | **24 heures** (1 jour) | l'alternance du jour et de la nuit |
+| **Rotation** | la Terre tourne sur elle-même, de l'ouest vers l'est | **24 heures** (1 jour ; 23 h 56 min exactement par rapport aux étoiles) | l'alternance du jour et de la nuit |
 | **Révolution** | la Terre tourne autour du Soleil | **365 jours 6 heures** (1 an) | les saisons |
 :::
 
-L'axe de rotation de la Terre n'est pas vertical : il est incliné de **23,5°**. Cette inclinaison est indispensable à l'existence des saisons.
+L'axe de rotation de la Terre n'est pas perpendiculaire au plan de son orbite : il est incliné de **23,5°**. Cette inclinaison est indispensable à l'existence des saisons.
 
 ### La rotation : le jour et la nuit
 
@@ -91,7 +91,7 @@ L'axe de rotation de la Terre n'est pas vertical : il est incliné de **23,5°**
 :::
 
 :::exemple L'heure au Sénégal
-Le Sénégal est très proche du méridien de Greenwich : le pays utilise l'**heure GMT**. Dakar, Saint-Louis et Kaolack ont donc la même heure que Londres. Paris (2° E) n'est officiellement qu'une minute en avance, mais l'Europe avance d'une heure en été : Paris est alors 2 heures en avance sur Dakar.
+Dakar se trouve vers **17° O** : d'après le calcul (17 ÷ 15 ≈ 1 h 08 min), l'heure solaire y a environ une heure de retard sur Greenwich. Pourtant, le Sénégal a choisi comme heure légale l'**heure GMT** (UTC), sans heure d'été : Dakar, Saint-Louis et Kaolack ont la même heure que Londres en hiver. Paris suit l'heure d'Europe centrale (GMT + 1, et GMT + 2 en été) : Paris a donc 1 heure d'avance sur Dakar en hiver et 2 heures en été. L'heure légale d'un pays est un choix politique, pas seulement un calcul.
 :::
 
 ### La révolution : les saisons
@@ -101,10 +101,10 @@ Pendant sa révolution, la Terre conserve toujours la même inclinaison de 23,5�
 :::formule Les dates clés des saisons (hémisphère nord)
 | Date | Événement | Hémisphère nord | Hémisphère sud |
 | --- | --- | --- | --- |
-| 21 mars | équinoxe de printemps | début du printemps | début de l'automne |
-| 21 juin | solstice d'été | été — jour le plus long | hiver |
-| 23 septembre | équinoxe d'automne | début de l'automne | début du printemps |
-| 22 décembre | solstice d'hiver | hiver — jour le plus court | été |
+| 20-21 mars | équinoxe de printemps | début du printemps | début de l'automne |
+| 21 juin | solstice d'été | début de l'été — jour le plus long | début de l'hiver |
+| 22-23 septembre | équinoxe d'automne | début de l'automne | début du printemps |
+| 21-22 décembre | solstice d'hiver | début de l'hiver — jour le plus court | début de l'été |
 :::
 
 :::definition Équinoxe et solstice
@@ -113,11 +113,11 @@ Pendant sa révolution, la Terre conserve toujours la même inclinaison de 23,5�
 :::
 
 :::erreur Attention
-Les saisons sont **inversées entre les deux hémisphères** : en janvier, c'est l'hiver en France et en Sénégal, mais l'été en Argentine ou en Australie. La France et le Sénégal, tous deux dans l'hémisphère nord, vivent les mêmes saisons.
+Les saisons sont **inversées entre les deux hémisphères** : en janvier, c'est l'hiver astronomique en France et au Sénégal, mais l'été en Argentine ou en Australie. La France et le Sénégal, tous deux dans l'hémisphère nord, vivent les mêmes saisons.
 :::
 
 :::remarque Les saisons au Sénégal
-La révolution et le déplacement de la zone de confluence intertropicale donnent au Sénégal deux grandes saisons : la **saison sèche** (de novembre à juin, avec les alizés chauds et secs) et l'**hivernage** (de juillet à octobre, avec les pluies). Cette alternance rythme l'agriculture (arachide, mil, riz) et l'approvisionnement en eau du pays.
+La révolution et le déplacement de la zone de confluence intertropicale donnent au Sénégal deux grandes saisons : la **saison sèche** (d'octobre-novembre à mai-juin, avec l'alizé maritime frais sur la côte et l'**harmattan** chaud et sec venu du Sahara à l'intérieur) et l'**hivernage** (de juin-juillet à octobre, avec la **mousson** qui apporte les pluies). Cette alternance rythme l'agriculture (arachide, mil, riz) et l'approvisionnement en eau du pays.
 :::
 
 ## Les repères géographiques de la Terre
@@ -134,8 +134,8 @@ Pour se repérer sur le globe, on utilise un réseau de lignes imaginaires.
 | Équateur | 0° | sépare l'hémisphère nord de l'hémisphère sud |
 | Tropique du Cancer | 23,5° N | limite nord de la zone chaude |
 | Tropique du Capricorne | 23,5° S | limite sud de la zone chaude |
-| Cercle polaire arctique | 66,5° N | limite de la nuit polaire |
-| Cercle polaire antarctique | 66,5° S | limite du jour polaire |
+| Cercle polaire arctique | 66,5° N | limite de la zone où existent le jour et la nuit polaires (24 h) |
+| Cercle polaire antarctique | 66,5° S | même limite dans l'hémisphère sud |
 :::
 
 :::methode Lire les coordonnées d'un point
@@ -153,10 +153,10 @@ Pour se repérer sur le globe, on utilise un réseau de lignes imaginaires.
 Plusieurs conditions réunies font de la Terre la seule planète connue où la vie existe :
 
 - sa **distance au Soleil** (1 UA) permet l'existence d'eau liquide ;
-- son **atmosphère**, riche en azote et en oxygène, protège les êtres vivants et retient la chaleur ;
+- son **atmosphère**, riche en azote et en oxygène, protège les êtres vivants (la couche d'**ozone** filtre les rayons ultraviolets) et retient la chaleur (effet de serre naturel) ;
 - sa **température moyenne** (+15 °C) est favorable à la vie ;
 - sa surface est couverte à **71 % d'eau**, essentielle à tous les organismes ;
-- son **champ magnétique** et son **mouvement de rotation** participent à la stabilité du climat.
+- son **champ magnétique** la protège des particules émises par le Soleil (vent solaire), et sa **rotation** rapide limite les écarts de température entre le jour et la nuit.
 
 :::remarque Une planète fragile
 Toutes ces conditions sont des **équilibres** : une variation de la distance au Soleil, de l'atmosphère ou de la rotation rendrait la Terre inhospitalière. C'est pourquoi les géographes étudient la Terre comme un système à préserver.

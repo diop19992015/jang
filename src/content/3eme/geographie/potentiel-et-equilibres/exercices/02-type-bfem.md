@@ -12,7 +12,7 @@ indices:
 
 **Document A — Extrait d'une étude sur l'eau au Sénégal**
 
-« Le lac de Guiers, deuxième plus grand lac du Sénégal, alimente en eau potable la capitale et dessert les périmètres irrigués de la vallée. Son eau provient du fleuve Sénégal, lui-même nourri par les pluies de l'hivernage. Mais la demande augmente avec la population, tandis que l'évaporation reste très forte. »
+« Le lac de Guiers, principale réserve d'eau douce du Sénégal, fournit une grande partie de l'eau potable de la capitale et dessert les périmètres irrigués de la vallée. Son eau provient du fleuve Sénégal, lui-même nourri par les pluies de l'hivernage. Mais la demande augmente avec la population, tandis que l'évaporation reste très forte. » (texte composé pour l'exercice)
 
 **Document B — Tableau**
 

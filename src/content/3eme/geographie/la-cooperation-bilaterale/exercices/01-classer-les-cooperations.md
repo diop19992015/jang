@@ -14,9 +14,9 @@ indices:
 
 - **A.** Un hôpital construit grâce à une aide gratuite de l’État japonais.
 - **B.** Un programme de l’UNICEF pour l’école primaire.
-- **C.** L’autoroute à péage Dakar–Blaise Diagne, financée par un prêt de la Chine.
+- **C.** L’autoroute à péage Ila Touba (Thiès–Touba), financée par un prêt de la Chine.
 - **D.** Des bourses d’études attribuées à des étudiants sénégalais par le gouvernement français.
-- **E.** L’accord AGOA, qui ouvre aux exportations sénégalaises l’accès préférentiel au marché des États-Unis.
+- **E.** Un programme du Millennium Challenge Corporation (MCC), financé par un don des États-Unis, pour moderniser le réseau électrique du Sénégal.
 
 1. Classe chaque action (A à E) en **coopération bilatérale** ou **coopération multilatérale**, et justifie en une phrase chacun.
 2. Pour les actions A et C, indique s’il s’agit d’un **don** ou d’un **prêt**, et précise la conséquence financière pour le Sénégal.
@@ -38,12 +38,12 @@ indices:
 - **B. Multilatérale** : l’UNICEF est une organisation internationale liée à l’ONU qui regroupe plusieurs pays : la coopération passe par une structure multilatérale.
 - **C. Bilatérale** : deux États, la Chine et le Sénégal, signent un accord de financement d’une autoroute.
 - **D. Bilatérale** : la France et le Sénégal sont les seuls parties prenantes de l’attribution des bourses.
-- **E. Bilatérale** : l’AGOA est une loi des États-Unis appliquée dans le cadre d’accords avec des pays partenaires (ici États-Unis–Sénégal) : deux États en tirent directement profit.
+- **E. Bilatérale** : le programme MCC est signé directement entre les États-Unis et le Sénégal (un « compact »), sans organisation internationale.
 
 **2. Don ou prêt ?**
 
 - **A** est un **don** : l’aide gratuite n’est pas remboursable, elle n’ajoute donc **aucune dette** au Sénégal.
-- **C** est un **prêt** : il doit être remboursé avec intérêts, ce qui **augmente la dette** du Sénégal ; en contrepartie, le pays dispose rapidement d’une autoroute moderne (~70 km autour de Dakar) susceptible de dynamiser l’économie par les péages et le temps gagné.
+- **C** est un **prêt** : il doit être remboursé avec intérêts, ce qui **augmente la dette** du Sénégal ; en contrepartie, le pays dispose rapidement d’une autoroute moderne (113 km entre Thiès et Touba) susceptible de dynamiser l’économie par les péages et le temps gagné.
 
 **3. Tableau rempli.**
 
@@ -51,9 +51,9 @@ indices:
 | --- | --- | --- |
 | France | Formation et enseignement (aide technique, bourses) | **D** |
 | Chine | Infrastructures et transport | **C** |
-| États-Unis | Commerce et santé | **E** (commerce) |
+| États-Unis | Énergie (électricité) | **E** |
 
-(Domaines acceptés : France → santé, défense, culture ; Chine → énergie, sport, télécoms ; États-Unis → santé/PEPFAR, agriculture.)
+(Domaines acceptés : France → santé, transport (TER), culture ; Chine → énergie, sport, télécoms ; États-Unis → santé (paludisme), commerce (AGOA), agriculture.)
 
 **4. L’action B.**
 

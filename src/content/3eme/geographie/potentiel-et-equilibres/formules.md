@@ -13,12 +13,12 @@
 | --- | --- | --- |
 | Temps de reformation | millions d'années | années à décennies |
 | Exemples | charbon, pétrole, gaz, fer, or, phosphates | eau, sol, forêts, pêche, solaire, éolien |
-| Risque | épuisement définitive | épuisement si sur-prélèvement |
+| Risque | épuisement définitif | épuisement si sur-prélèvement |
 | Gestion | économiser, recycler, diversifier | prélever au rythme de la régénération |
 :::
 
 :::remarque La frontière bouge
-Un stock de poissons surexploité, un sol érodé, une forêt rasée : la ressource renouvelable devient alors **non durable**. Le classement dépend donc de l'usage que l'en fait, pas seulement de la nature de la ressource.
+Un stock de poissons surexploité, un sol érodé, une forêt rasée : la ressource renouvelable devient alors **non durable**. Le classement dépend donc de l'usage que l'on en fait, pas seulement de la nature de la ressource.
 :::
 
 ## Les cycles de la nature
@@ -70,7 +70,7 @@ $$
 :::
 
 :::remarque Indicateurs d'un déséquilibre
-Disparition d'espèces (poissons, oiseaux), sol nu et raviné, cours d'asséchés, bois de chauffe de plus en plus loin des villages, migrations : autant de signes visibles d'un cycle rompu.
+Disparition d'espèces (poissons, oiseaux), sol nu et raviné, cours d'eau asséchés, bois de chauffe de plus en plus loin des villages, migrations : autant de signes visibles d'un cycle rompu.
 :::
 
 ## Données clés à mémoriser
@@ -80,6 +80,6 @@ Disparition d'espèces (poissons, oiseaux), sol nu et raviné, cours d'asséché
 | Azote dans l'air | 78 % |
 | Oxygène dans l'air | environ 21 % |
 | Surface terrestre en eau | environ 71 % |
-| Eau douce disponible (part des eaux de la Terre) | moins de 3 % |
+| Eau douce (part de toute l'eau de la Terre) | environ 2,5 % (le reste est salé) |
 | Temps de formation d'une ressource fossile | plusieurs millions d'années |
-| Eau potable : part facilement accessible | moins de 1 % de l'eau totale |
+| Eau douce facilement accessible (lacs, rivières, nappes peu profondes) | moins de 1 % de l'eau totale |

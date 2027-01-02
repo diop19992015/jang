@@ -20,7 +20,7 @@ objectifs:
 | Non renouvelable (se reconstitue en millions d'années) | Renouvelable (se reconstitue en années/décennies) |
 | --- | --- |
 | charbon, pétrole, gaz | eau, sol, forêts |
-| fer, or, **phosphates de Taiba** | pêche, soleil, vent |
+| fer, or, **phosphates de Taïba** | pêche, soleil, vent |
 
 **Condition** : une ressource renouvelable ne se renouvelle que si le prélèvement ≤ régénération.
 :::
@@ -41,7 +41,7 @@ objectifs:
 2. **Classer** : la ressource se reconstitue-t-elle en quelques années ? → renouvelable. Sinon → non renouvelable.
 3. **Décrire un cycle** dans l'ordre : évaporation → condensation → précipitations → retour (ou l'équivalent pour carbone et azote).
 4. **Analyser un déséquilibre** : prélèvement humain vs capacité de régénération → conséquence → solution.
-5. Toujours citer un **exemple local** (lac de Guiers, phosphates de Taiba, sécheresse du Sahel).
+5. Toujours citer un **exemple local** (lac de Guiers, phosphates de Taïba, sécheresse du Sahel).
 
 :::erreur Les erreurs qui coûtent des points
 1. Dire que le pétrole est renouvelable : il demande des **millions d'années**.
@@ -63,3 +63,5 @@ objectifs:
 - **Chaîne alimentaire** : succession « qui mange qui » entre êtres vivants.
 - **Équilibre écologique** : état stable où prélèvements et régénérations se compensent.
 - **Biosphère** : zone de la Terre où la vie existe (air, eau, sol).
+- **Réseau alimentaire** : ensemble des chaînes alimentaires d'un milieu, reliées entre elles.
+- **Biodiversité** : diversité des espèces vivantes d'un milieu.

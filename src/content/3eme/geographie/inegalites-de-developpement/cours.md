@@ -32,8 +32,8 @@ $$
 | Suisse, États-Unis | plus de 80 000 $ |
 | France | plus de 40 000 $ |
 | Chine | environ 12 000 $ |
-| Sénégal | environ 1 600 $ |
-| Niger, Mozambique | moins de 600 $ |
+| Sénégal | environ 1 700 $ |
+| Niger, Mozambique | environ 600 $ |
 
 Entre la Suisse et le Mozambique, le rapport est de plus de 100 pour 1 : c’est le visage chiffré des inégalités de développement.
 :::
@@ -59,7 +59,7 @@ Plus l’IDH se rapproche de **1**, plus le développement est élevé.
 :::
 
 :::methode Lire et classer un IDH
-1. Compare la valeur à une référence : **0,800 et plus** → développement élevé ; **0,550 à 0,799** → développement intermédiaire ; **moins de 0,550** → développement faible.
+1. Compare la valeur aux seuils du PNUD : **0,800 et plus** → développement très élevé ; **0,700 à 0,799** → élevé ; **0,550 à 0,699** → moyen ; **moins de 0,550** → faible.
 2. Classe les pays du plus fort au plus faible.
 3. Explique l’écart par au moins deux causes (revenus, histoire, démographie, éducation).
 :::
@@ -68,8 +68,9 @@ Plus l’IDH se rapproche de **1**, plus le développement est élevé.
 - Norvège, Suisse, Irlande : environ **0,960** (parmi les plus élevés du monde).
 - France : environ **0,910**.
 - Chine : environ **0,780**.
-- Sénégal : environ **0,510** → autour de la **170e place mondiale** sur 191 pays.
-- Niger, Tchad, Centre-Afrique : environ **0,400** (parmi les derniers).
+- Inde : environ **0,640** (développement moyen).
+- Sénégal : environ **0,510** → autour de la **170e place mondiale** sur 193 pays.
+- Niger, Tchad, Centrafrique : environ **0,400** (parmi les derniers).
 :::
 
 :::piege Le piège « IDH élevé = pays riche en tout »
@@ -82,9 +83,9 @@ Un pays peut avoir un IDH élevé mais une forte inégalité interne (États-Uni
 | Catégorie | Critère dominant | Exemples |
 | --- | --- | --- |
 | Pays **développés** | PIB/habitant élevé, IDH > 0,800, industrie et services dominants | France, Canada, Japon, Australie |
-| Pays **en développement** | Niveau de vie intermédiaire, IDH entre 0,550 et 0,800 | Sénégal, Maroc, Inde, Brésil |
-| Pays **pauvres** (ou moins avancés) | PIB/habitant très faible, IDH < 0,550 | Niger, Éthiopie, Haïti |
-| Pays **très pauvres** | Misère généralisée, IDH parmi les plus bas | Centre-Afrique, Tchad, Mozambique |
+| Pays **émergents** | Croissance rapide, industrialisation, IDH souvent entre 0,700 et 0,800 | Chine, Brésil, Inde, Turquie |
+| Pays **en développement** | Niveau de vie modeste, fortes inégalités, IDH moyen ou faible | Maroc, Côte d’Ivoire, Sénégal |
+| Pays **les moins avancés** (PMA, liste de l’ONU) | PIB/habitant très faible, IDH < 0,550, grande vulnérabilité | Niger, Tchad, Centrafrique, Haïti, Éthiopie |
 :::
 
 :::definition Pays développé
@@ -92,14 +93,14 @@ Pays disposant d’un niveau de vie élevé, d’une économie diversifiée (ind
 :::
 
 :::remarque Des frontières poreuses
-Ces catégories n’ont pas de frontière rigide : on parle aujourd’hui de **pays à revenu intermédiaire** (notion de la Banque mondiale). Le Sénégal, par exemple, est classé **pays à revenu intermédiaire**, tout en conservant de forts taux de pauvreté : revenu moyen et développement ne coïncident pas toujours.
+Ces catégories n’ont pas de frontière rigide : on parle aujourd’hui de **pays à revenu intermédiaire** (notion de la Banque mondiale). Le Sénégal, par exemple, est classé **pays à revenu intermédiaire (tranche inférieure)** par la Banque mondiale, mais il figure aussi sur la **liste des PMA** de l’ONU et conserve de forts taux de pauvreté : revenu moyen et développement ne coïncident pas toujours.
 :::
 
 ## Le rapport Nord-Sud : une planète divisée
 
-Cartographiquement, les pays riches se regroupent surtout dans l’**hémisphère Nord** (Europe de l’Ouest, Amérique du Nord, Japon, Australie) et les pays pauvres dans l’**hémisphère Sud** (Afrique subsaharienne, une partie de l’Asie du Sud). C’est l’image de la dicotomie **Nord-Sud**.
+Cartographiquement, les pays riches se regroupent surtout dans l’**hémisphère Nord** (Europe de l’Ouest, Amérique du Nord, Japon, Australie) et les pays pauvres dans l’**hémisphère Sud** (Afrique subsaharienne, une partie de l’Asie du Sud). C’est l’image de la dichotomie **Nord-Sud**.
 
-:::formule La dicotomie Nord-Sud
+:::formule La dichotomie Nord-Sud
 - **Nord** : pays développés, forte puissance économique, maîtrise technologique.
 - **Sud** : pays en développement ou pauvres, forte croissance démographique, dépendance aux exportations de matières premières.
 - Au milieu : les pays **émergents** (Chine, Brésil, Inde, Turquie) qui brouillent la carte.
@@ -131,7 +132,7 @@ La **démographie** (effectif, croissance, structure des âges d’une populatio
 
 :::exemple Deux exemples de pyramides des âges
 - **France** : pyramide presque en « colonne », population vieillissante : peu d’enfants, beaucoup de personnes âgées → forte dépense de retraites et de santé.
-- **Niger** : pyramide en « sapin », plus de la moitié de la population a moins de 15 ans → besoin énorme d’écoles, d’emplois et de logements, ce qui ralentit l’accumulation de richesse.
+- **Niger** : pyramide en « sapin », près de la moitié de la population a moins de 15 ans → besoin énorme d’écoles, d’emplois et de logements, ce qui ralentit l’accumulation de richesse.
 :::
 
 :::piege La démographie n’est pas une malédiction
@@ -147,21 +148,21 @@ Rapport entre le prix des produits **exportés** et le prix des produits **impor
 :::formule Les échanges dans la répartition des richesses
 | Situation | Conséquence |
 | --- | --- |
-| Exportation de matières premières (arachide, pêche, phosphates) | Recettes fragiles, dépendantes aux cours mondiaux |
-| Importation de produits manufacturés, carburants, vivres | Facture importatrice lourde, déficit commercial |
+| Exportation de matières premières (arachide, pêche, phosphates) | Recettes fragiles, dépendantes des cours mondiaux |
+| Importation de produits manufacturés, carburants, vivres | Facture des importations lourde, déficit commercial |
 | Balance commerciale déficitaire | Recours à l’emprunt → dette |
 | Spécialisation dans un seul produit | Vulnérabilité en cas de chute des prix |
 :::
 
 :::exemple Le Sénégal et les échanges
-Le Sénégal exporte surtout des **produits de la mer** (thons, poissons), de l’**arachide**, des **phosphates** et, depuis peu, du **pétrole et du gaz** ; il importe des produits alimentaires, du carburant, des machines et des biens de consommation. Quand les cours du thon ou de l’arachide chutent, les recettes d’exportation baissent alors que les importations, elles, restent indispensables : c’est la fragilité des économies de matières premières.
+Le Sénégal exporte surtout de l’**or**, des **produits de la mer** (thons, poissons), des produits pétroliers raffinés, de l’**acide phosphorique** (tiré des phosphates), de l’**arachide** et, depuis 2024, du **pétrole brut** (gisement de Sangomar) puis du **gaz** ; il importe des produits alimentaires, du carburant, des machines et des biens de consommation. Quand les cours du thon ou de l’arachide chutent, les recettes d’exportation baissent alors que les importations, elles, restent indispensables : c’est la fragilité des économies de matières premières.
 :::
 
 ## Les conséquences des inégalités de développement
 
 Les écarts de niveaux de vie se traduisent par des conséquences concrètes :
 
-- **pauvreté** : dans les pays pauvres, une part importante de la population vit avec moins de 2,15 dollars par jour ; au Sénégal, environ un habitant sur trois est pauvre selon l’enquête nationale sur la pauvreté ;
+- **pauvreté** : dans les pays pauvres, une part importante de la population vit sous le seuil de **pauvreté extrême** de la Banque mondiale (2,15 dollars par jour, relevé à 3 dollars en 2025) ; au Sénégal, plus d’un habitant sur trois (environ 37 %) est pauvre selon l’enquête nationale sur la pauvreté ;
 - **accès inégal aux services** : écoles, hôpitaux, eau potable, électricité rares en zones rurales ;
 - **migrations** : les jeunes partent chercher travail et sécurité ailleurs (exode rural, migrations vers l’Europe) ;
 - **fuite des cerveaux** : les cadres formés partent dans les pays riches ;
@@ -174,11 +175,12 @@ Les pays pauvres exportent des matières premières bon marché et importent des
 ## Le Sénégal : un pays à revenu intermédiaire encore fragile
 
 :::exemple Le Sénégal en quelques indicateurs
-- **Statut** : classé **pays à revenu intermédiaire** par la Banque mondiale.
-- **PIB par habitant** : environ 1 600 dollars (ordre de grandeur).
+- **Statut** : classé **pays à revenu intermédiaire (tranche inférieure)** par la Banque mondiale, mais inscrit sur la liste des **PMA** de l’ONU.
+- **Population** : environ **18 millions** d’habitants (recensement de 2023), très jeune.
+- **PIB par habitant** : environ 1 700 dollars (ordre de grandeur).
 - **IDH** : environ **0,510** → développement encore faible, autour de la 170e place mondiale.
-- **Pauvreté** : près d’un tiers de la population, plus marquée en milieu rural (Casamance, centre-est).
-- **Atouts** : croissance récente portée par le pétrole et le gaz, pêche dynamique, diaspora, jeunesse nombreux.
+- **Pauvreté** : plus d’un tiers de la population, plus marquée en milieu rural (Kolda, Sédhiou, Kédougou, Kaffrine).
+- **Atouts** : croissance récente portée par le pétrole et le gaz, or, pêche, diaspora, jeunesse nombreuse.
 - **Défis** : chômage des jeunes, pression démographique, coût de la vie, accès aux soins et à l’éducation.
 :::
 
@@ -192,7 +194,7 @@ Les pays pauvres exportent des matières premières bon marché et importent des
 ## Ce qu’il faut retenir
 
 - Les inégalités se mesurent avec le **PIB par habitant** (niveau de vie moyen) et l’**IDH** (santé + éducation + niveau de vie).
-- Les pays se classent en **développés**, **en développement** et **pauvres** : cette répartition dessine le rapport **Nord-Sud**.
+- Les pays se classent en **développés**, **émergents**, **en développement** et **moins avancés (PMA)** : cette répartition dessine le rapport **Nord-Sud**.
 - Les causes des inégalités sont **historiques** (colonisation), **démographiques** (croissance rapide), **économiques** (échange inégal, spécialisation) et **financières** (dette).
 - La **démographie** et les **échanges** pèsent directement sur le niveau de vie : croissance rapide et exportation de matières premières fragilisent les revenus.
 - Le **Sénégal** est un pays à revenu intermédiaire, mais son IDH (~0,510) et son taux de pauvreté montrent qu’il reste un pays en développement aux défis nombreux.

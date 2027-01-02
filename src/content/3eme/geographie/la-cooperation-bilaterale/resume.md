@@ -21,7 +21,7 @@ objectifs:
 | --- | --- | --- |
 | Parties | Deux États | Plusieurs États ou organisation |
 | Mécanisme | Accord direct, négociation entre deux | Programme, résolution, vote |
-| Exemple | Sénégal–Chine : autoroute Dakar–Blaise Diagne | ONU, OMC, programmes de l’ONU |
+| Exemple | Sénégal–Chine : autoroute Ila Touba | ONU, OMC, programmes de l’ONU |
 :::
 
 :::formule Les formes de l’aide
@@ -37,10 +37,10 @@ objectifs:
 :::formule Les partenaires du Sénégal
 | Partenaire | Domaines | Exemple |
 | --- | --- | --- |
-| **France** | Aide technique, formation, santé, éducation, défense, culture | Coopération historique, bourses, institut français |
-| **Chine** | Infrastructures, énergie, télécoms | **Autoroute Dakar–Blaise Diagne** (2023), ponts, solaire |
-| **États-Unis** | Commerce, santé, agriculture | **AGOA** (marché américain), **PEPFAR** (sida) |
-| **Maroc** | Agriculture, élevage, banques | Semences, produits laitiers, banques marocaines |
+| **France** | Aide technique, formation, santé, éducation, culture | TER de Dakar (prêts), bourses, Institut français |
+| **Chine** | Infrastructures, énergie, télécoms | **Autoroute Ila Touba** (2018), ponts, solaire |
+| **États-Unis** | Commerce, santé, agriculture | **AGOA** (marché américain), **PMI** (paludisme), **MCC** (électricité) |
+| **Maroc** | Agriculture, banques, formation | Engrais (OCP), bourses d’études, banques marocaines |
 | Autres | Diversification | Turquie, Inde, Corée du Sud, CEDEAO, Union africaine |
 :::
 
@@ -63,7 +63,7 @@ objectifs:
 1. **Définir** : « coopération directe entre **deux États** » + au moins un exemple.
 2. **Distinguer** bilatéral/multilatéral : poser la question « Deux pays seuls, ou une organisation ? ».
 3. **Lire un accord** : identifier les deux parties, l’objet, la forme de financement (don/prêt), le secteur et les résultats attendus.
-4. **Citer un partenaire** toujours avec **domaine + exemple concret** (Chine → autoroute Dakar–Blaise Diagne ; États-Unis → AGOA ; Maroc → agriculture).
+4. **Citer un partenaire** toujours avec **domaine + exemple concret** (Chine → autoroute Ila Touba ; États-Unis → AGOA ; Maroc → agriculture).
 5. **Faire un bilan équilibré** : deux avantages, deux limites, puis conclusion (diversification des partenaires).
 
 :::erreur Les erreurs qui coûtent des points
@@ -85,6 +85,6 @@ objectifs:
 - **Aide liée** : aide assortie de l’obligation d’acheter au pays donateur.
 - **Conditionnalité** : exigences politiques ou économiques imposées par le bailleur.
 - **Dette** : totalité des emprunts à rembourser, avec intérêts.
-- **Allègement de dette** : réduction de la dette (initiative HIPC).
+- **Allègement de dette** : réduction de la dette (initiative PPTE/HIPC, achevée par le Sénégal en 2004).
 - **Partenaire** : pays qui coopère avec un autre.
 - **Transfert de compétences** : passage de savoir-faire et de formation d’un pays à l’autre.

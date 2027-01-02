@@ -21,14 +21,14 @@
 | --- | --- | --- |
 | Commerce mondial de biens et services | ~30 000 milliards $/an | intensité des échanges de marchandises |
 | Investissements directs à l'étranger (IDE) | ~1 500 milliards $/an | circulation des capitaux et puissance des FMN |
-| Touristes internationaux | > 1 milliard/an | flux de personnes |
-| Migrants internationaux | ~280 millions | population vivant hors de son pays de naissance |
+| Touristes internationaux | ~1,4 milliard/an | flux de personnes |
+| Migrants internationaux | ~300 millions | population vivant hors de son pays de naissance |
 | Utilisateurs d'Internet | ~5,5 milliards | flux d'informations et fracture numérique |
-| Température moyenne de la planète | +1,1 °C depuis l'ère préindustrielle | changement climatique |
+| Température moyenne de la planète | environ +1,2 °C depuis l'ère préindustrielle (2024 a dépassé +1,5 °C) | changement climatique |
 :::
 
 :::remarque Lire un indicateur
-Un chiffre brut ne suffit toujours : compare-le à une population (« par habitant »), à une date (hausse ou baisse ?) et à un pays (qui profite des flux ?). C'est cette comparaison qui fait gagner des points au BFEM.
+Un chiffre brut ne suffit jamais : compare-le à une population (« par habitant »), à une date (hausse ou baisse ?) et à un pays (qui profite des flux ?). C'est cette comparaison qui fait gagner des points au BFEM.
 
 :::
 
@@ -39,9 +39,9 @@ Un chiffre brut ne suffit toujours : compare-le à une population (« par habita
 | --- | --- | --- |
 | États | négocient les traités, fixent les règles | Sénégal, Chine, États-Unis |
 | Organisations internationales | coordonnent la coopération | ONU, OMC, OMS, UA, CEDEAO |
-| Firmes multinationales | produisent et investissent dans plusieurs pays | Apple, Total, Toyota, Orange |
+| Firmes multinationales | produisent et investissent dans plusieurs pays | Apple, TotalEnergies, Toyota, Orange |
 | Banques et fonds | financent le développement et les États | FMI, Banque mondiale, BCEAO |
-| ONG et société civile | aident, alertent, contrôlent | Croix-Rouge, HCR, associations |
+| ONG et société civile | aident, alertent, contrôlent | Croix-Rouge, Médecins sans frontières, associations |
 | Individus | consomment, migrent, communiquent | touristes, migrants, internautes |
 :::
 
@@ -53,9 +53,9 @@ Un chiffre brut ne suffit toujours : compare-le à une population (« par habita
 | Changement climatique | gaz à effet de serre (énergie, transport, déforestation) | protocole de Kyoto (1997), **accord de Paris (2015)**, COP annuelles | érosion des côtes, sécheresse au Sahel, énergie solaire |
 | Pénuries alimentaires | croissance démographique, sécheresse, cours mondiaux | FAO, PAM, ODD 2 (faim zéro) | importations de riz et de blé, programme national de sécurité alimentaire |
 | Pandémies | mondialisation des échanges et des déplacements | OMS, COVAX, surveillance sanitaire | **Institut Pasteur de Dakar** (production de vaccins) |
-| Migrations | guerres, pauvreté, changement climaté | HCR, accords régionaux | diaspora sénégalaise, retours de migrants |
+| Migrations | guerres, pauvreté, changement climatique | HCR, accords régionaux | diaspora sénégalaise, retours de migrants |
 | Pauvreté | inégalités de développement | aide au développement, ODD 1 | microfinance, programmes sociaux |
-| Terrorisme et conflits | insécurité au Sahel | coopération UA / CEDEAO, force conjointe | G5 Sahel, forces régionales |
+| Terrorisme et conflits | insécurité au Sahel | coopération UA / CEDEAO, forces régionales | G5 Sahel (dissous en 2023), force en attente de la CEDEAO |
 | Perte de biodiversité | déforestation, surpêche, pollution | conventions de Rio (1992), aires protégées | parcs nationaux, replantation |
 :::
 
@@ -75,5 +75,5 @@ Un chiffre brut ne suffit toujours : compare-le à une population (« par habita
 :::
 
 :::remarque Méthode de mémorisation
-Retiens trois dates par défi : **1992** (Rio), **2015** (Paris + ODD), **2020** (COVID-19) pour l'environnement et la santé ; **2009** (crise) et **1991** (chute de l'URSS) pour l'économie. Avec ces cinq repères, tu peux dater presque toute question du chapitre.
+Retiens trois dates par défi : **1992** (Rio), **2015** (Paris + ODD), **2020** (COVID-19) pour l'environnement et la santé ; **2008** (crise) et **1991** (chute de l'URSS) pour l'économie. Avec ces cinq repères, tu peux dater presque toute question du chapitre.
 :::

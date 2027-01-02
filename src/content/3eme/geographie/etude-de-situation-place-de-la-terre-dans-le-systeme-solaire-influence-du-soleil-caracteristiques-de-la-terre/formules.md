@@ -32,7 +32,7 @@ Trop près du Soleil (comme Vénus), l'eau s'évapore ; trop loin (comme Mars), 
 :::formule Rotation et révolution
 - **Rotation** : sur elle-même, de l'ouest vers l'est, en **24 h** → jour et nuit, fuseaux horaires.
 - **Révolution** : autour du Soleil, en **365 jours 6 heures** → les saisons.
-- **Inclinaison de l'axe** : **23,5°** par rapport à la verticale → les saisons.
+- **Inclinaison de l'axe** : **23,5°** par rapport à la perpendiculaire au plan de l'orbite → les saisons.
 - **Sens de la rotation** : de l'ouest vers l'est ; c'est pourquoi le Soleil se lève à l'est.
 :::
 
@@ -40,10 +40,10 @@ Trop près du Soleil (comme Vénus), l'eau s'évapore ; trop loin (comme Mars), 
 
 | Date | Nom | Hémisphère nord |
 | --- | --- | --- |
-| 21 mars | équinoxe de printemps | jour = nuit = 12 h |
+| 20-21 mars | équinoxe de printemps | jour = nuit = 12 h |
 | 21 juin | solstice d'été | journée la plus longue |
-| 23 septembre | équinoxe d'automne | jour = nuit = 12 h |
-| 22 décembre | solstice d'hiver | journée la plus courte |
+| 22-23 septembre | équinoxe d'automne | jour = nuit = 12 h |
+| 21-22 décembre | solstice d'hiver | journée la plus courte |
 
 :::remarque Hémisphères inversés
 En juin : été au nord, hiver au sud. En décembre : hiver au nord, été au sud. Sénégal et France sont tous deux dans l'hémisphère nord.
@@ -55,7 +55,7 @@ En juin : été au nord, hiver au sud. En décembre : hiver au nord, été au su
 | Repère | Nature | Mesure | Origine | Exemples |
 | --- | --- | --- | --- | --- |
 | Méridiens | demi-cercles des pôles | longitude 0°–180° E/O | **Greenwich (0°)** | 17° O pour Dakar |
-| Parallèles | cercles horizontaux | latitude 0°–90° N/S | **équateur (0°)** | 14° N pour Dakar |
+| Parallèles | cercles parallèles à l'équateur | latitude 0°–90° N/S | **équateur (0°)** | 14° N pour Dakar |
 :::
 
 | Grand parallèle | Latitude |
@@ -80,7 +80,7 @@ $$
 :::
 
 :::exemple Application au Sénégal
-Dakar ≈ 17° O → 17 ÷ 15 ≈ 1 h à retrancher par rapport à l'heure solaire de Greenwich ; en pratique le Sénégal retient l'heure GMT officielle. Paris (2° E) ajoute 1 h en été : Paris est alors 2 h en avance sur Dakar.
+Dakar ≈ 17° O → 17 ÷ 15 ≈ 1 h 08 min à retrancher par rapport à l'heure solaire de Greenwich ; en pratique le Sénégal a choisi l'heure légale GMT, sans heure d'été. Paris est à GMT + 1 en hiver et GMT + 2 en été : il a donc 1 h d'avance sur Dakar en hiver, 2 h en été.
 :::
 
 ## Caractéristiques de la Terre
@@ -89,9 +89,9 @@ Dakar ≈ 17° O → 17 ÷ 15 ≈ 1 h à retrancher par rapport à l'heure solai
 | Caractéristique | Rôle |
 | --- | --- |
 | Distance au Soleil (1 UA) | permet l'eau liquide |
-| Atmosphère (azote, oxygène) | protège et retient la chaleur (effet de serre naturel) |
+| Atmosphère (azote, oxygène) | protège (couche d'ozone contre les ultraviolets) et retient la chaleur (effet de serre naturel) |
 | Température moyenne : +15 °C | favorable à la vie |
 | 71 % de surface en eau | indispensable aux êtres vivants |
-| Champ magnétique | protège des rayons du Soleil |
+| Champ magnétique | protège des particules émises par le Soleil (vent solaire) |
 | Rotation en 24 h | répartit la chaleur et crée les fuseaux horaires |
 :::

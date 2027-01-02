@@ -21,7 +21,7 @@ Processus d'**intensification des échanges** et des relations entre les pays du
 :::formule Les trois temps de la mondialisation
 | Période | Caractéristiques |
 | --- | --- |
-| Jusqu'au XIXe siècle | échanges limités : routes caravanières, voies maritimes, colonies |
+| XVe-XIXe siècle | premières mondialisations : grandes découvertes, commerce triangulaire et traite atlantique, routes caravanières, puis colonisation et révolution industrielle (bateau à vapeur, chemin de fer, télégraphe) |
 | 1945-1989 | construction d'un ordre bipolaire (USA/URSS), institutions internationales, décolonisations |
 | Après 1989-1991 | chute du mur de Berlin et de l'URSS, libéralisation des échanges, révolution des transports et des télécommunications : la mondialisation s'accélère |
 :::
@@ -35,8 +35,8 @@ Elle vient de l'idée que, grâce aux avions et à Internet, deux personnes sép
 :::
 
 :::erreur Les erreurs qui coûtent des points
-1. Confondre **mondialisation** (processus d'échanges) et **globalisation** (terme souvent utilisé pour l'économie et l'environnement) : au BFEM, on te demande de définir la mondialisation.
-2. Croire que la mondialisation a commencé en **1945** : elle s'accélère surtout **après 1989-1991**.
+1. Confondre **mondialisation** et **occidentalisation** : la mondialisation relie tous les pays, et la Chine, l'Inde ou le Brésil en sont aussi des moteurs (« globalisation » est simplement le mot anglais).
+2. Croire que la mondialisation a commencé en **1945** : elle remonte aux grandes découvertes, mais elle s'accélère surtout **après 1989-1991**.
 3. Dire que la mondialisation « supprime les États » : les États restent les acteurs principaux ; ils signent les traités et fixent les règles.
 4. Oublier de nuancer : la mondialisation crée de la **richesse** et des **inégalités** à la fois.
 :::
@@ -50,15 +50,15 @@ La mondialisation se mesure à la circulation de quatre grandes catégories de *
 | --- | --- | --- | --- |
 | Flux de **marchandises** | biens et produits | conteneurs, pétrole, céréales, textiles, produits électroniques | entreprises, armateurs |
 | Flux de **capitaux** | argent | investissements directs à l'étranger, prêts, bourses, aides au développement | firmes multinationales, banques, FMI |
-| Flux de **personnes** | individus | tourisme international, travailleurs, étudiants, **migrations**, réfugiés | États, individus, ONG (HCR) |
+| Flux de **personnes** | individus | tourisme international, travailleurs, étudiants, **migrations**, réfugiés | États, individus, HCR, ONG |
 | Flux d'**informations** | données, images, idées | Internet, téléphonie mobile, télévision, réseaux sociaux | opérateurs, satellites, médias |
 :::
 
 :::exemple Des chiffres pour mesurer les flux
 - **Commerce mondial** : environ 30 000 milliards de dollars d'échanges de biens et de services par an.
-- **Tourisme** : plus d'un milliard de touristes internationaux par an avant la crise de la COVID-19.
+- **Tourisme** : environ 1,4 milliard d'arrivées de touristes internationaux en 2024, soit le niveau d'avant la COVID-19.
 - **Internet** : près de 5,5 milliards d'utilisateurs dans le monde (plus de deux tiers de l'humanité).
-- **Migration** : environ 280 millions de personnes vivent hors de leur pays de naissance.
+- **Migration** : environ 300 millions de personnes (304 millions en 2024, selon l'ONU) vivent hors de leur pays de naissance.
 :::
 
 :::methode Exploiter un document sur les flux
@@ -80,14 +80,14 @@ Situation dans laquelle les pays dépendent les uns des autres : ils ont besoin 
 | Forme | Explication | Exemple |
 | --- | --- | --- |
 | Dépendance **alimentaire** | un pays importe une part importante de sa nourriture | le Sénégal importe du **riz** et du **blé** : sa sécurité alimentaire dépend des cours mondiaux |
-| Dépendance **énergétique** | un pays importe son énergie | le Sénégal importe une grande partie du pétrole et des produits raffinés |
+| Dépendance **énergétique** | un pays importe son énergie | le Sénégal importe encore une grande partie de ses carburants, même s'il produit du pétrole (Sangomar) et du gaz (GTA) depuis 2024 |
 | Dépendance **industrielle** | les pièces d'un produit viennent de plusieurs pays | un téléphone est conçu aux États-Unis, assemblé en Asie, avec des minerais d'Afrique |
 | Interdépendance **financière** | la crise d'une bourse se propage partout | la crise de 2008 (Lehman Brothers) a touché l'économie mondiale |
 | Interdépendance **sanitaire** | une maladie traverse les frontières | la COVID-19 s'est répandue dans tous les continents en quelques semaines |
 :::
 
 :::remarque Les firmes multinationales (FMN)
-Les grandes entreprises (**Apple, Total, Toyota, Orange…**) produisent, vendent et investissent dans plusieurs pays à la fois. Elles déplacent les activités là où la main-d'œuvre est moins chère ou les règles plus souples : elles sont les **moteurs économiques** de la mondialisation, mais elles posent la question du partage de la richesse et des normes sociales.
+Les grandes entreprises (**Apple, TotalEnergies, Toyota, Orange…**) produisent, vendent et investissent dans plusieurs pays à la fois. Elles déplacent les activités là où la main-d'œuvre est moins chère ou les règles plus souples : elles sont les **moteurs économiques** de la mondialisation, mais elles posent la question du partage de la richesse et des normes sociales.
 :::
 
 ## Les défis communs de l'humanité
@@ -108,7 +108,7 @@ Les conséquences : montée des températures, sécheresse, montée du niveau de
 | 1992 | sommet de la Terre à Rio : convention-cadre sur le climat |
 | 1997 | protocole de Kyoto : réduction des émissions des pays industrialisés |
 | 2009 | sommet de Copenhague : échec relatif des négociations |
-| 2015 | **accord de Paris** : limiter le réchauffement à +2 °C, financer l'adaptation des pays vulnérables |
+| 2015 | **accord de Paris** : contenir le réchauffement nettement en dessous de +2 °C et viser +1,5 °C, financer l'adaptation des pays vulnérables |
 | 2015-2030 | **Objectifs de développement durable (ODD)** : 17 objectifs pour éliminer la pauvreté et protéger la planète |
 :::
 
@@ -118,7 +118,7 @@ Des millions de personnes quittent leur pays pour le travail, la guerre, les cat
 
 ### Les pandémies
 
-Les maladies voyagent avec les hommes : la **COVID-19** (2020-2021) a montré qu'aucun pays n'était protégé seul. La réponse passe par l'**OMS**, la production commune de vaccins (l'**Institut Pasteur de Dakar** produit des vaccins pour l'Afrique) et la coopération sanitaire.
+Les maladies voyagent avec les hommes : la **COVID-19** (2020-2021) a montré qu'aucun pays n'était protégé seul. La réponse passe par l'**OMS**, la production commune de vaccins (l'**Institut Pasteur de Dakar** produit le vaccin contre la fièvre jaune et développe une usine de vaccins pour l'Afrique) et la coopération sanitaire.
 
 ### Les autres défis
 

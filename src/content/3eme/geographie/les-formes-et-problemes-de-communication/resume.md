@@ -25,10 +25,10 @@ objectifs:
 :::
 
 :::formule Les nœuds du Sénégal
-- **Port de Dakar** (Port autonome de Dakar) : l'un des plus importants d'Afrique de l'Ouest ; hinterland allant du Mali à la Guinée-Bissau ; nouveau terminal à Ndayane. Autres ports : Saint-Louis, Kaolack, Ziguinchor.
+- **Port de Dakar** (Port autonome de Dakar) : l'un des plus importants d'Afrique de l'Ouest ; hinterland allant du Mali à la Guinée-Bissau ; nouveau port en eau profonde à Ndayane. Autres ports : Saint-Louis, Kaolack, Ziguinchor.
 - **Aéroport international Blaise Diagne (AIBD)** : ouvert en décembre 2017 à Ndiass (47 km de Dakar) ; a remplacé Dakar-Yoff (Léopold Sédar Senghor) ; liaisons Europe, Afrique, Amérique, fret maraîcher.
-- **Voies ferrées** : Dakar–Saint-Louis (1885, l'une des plus anciennes d'Afrique de l'Ouest), prolongée vers l'intérieur des terres ; **Train express régional (TER)** Dakar–Diamniadio–AIBD.
-- **Télécommunications** : câbles sous-marins **SAT-3** et **ACE** atterrissant à Dakar ; téléphonie mobile (**Orange** (Sonatel)) et mobile money très répandus.
+- **Voies ferrées** : Dakar–Saint-Louis (1885, l'une des plus anciennes d'Afrique de l'Ouest), Dakar–Niger vers Bamako (1923) ; **Train express régional (TER)** Dakar–Diamniadio (2021), prolongement vers l'AIBD en chantier.
+- **Télécommunications** : câbles sous-marins **SAT-3** et **ACE** atterrissant à Dakar ; téléphonie mobile (**Sonatel-Orange**, Yas, Expresso) et mobile money très répandus.
 :::
 
 :::formule Les problèmes
@@ -36,7 +36,7 @@ objectifs:
 | --- | --- |
 | Fracture spatiale | villes desservies, zones rurales enclavées ; pistes coupées en saison des pluies |
 | Fracture numérique | coût des données, réseau 4G rural limité, électricité instable, faible alphabétisation numérique |
-| Infrastructures | routes dégradées et accidentelles, fer vieillissant, congestion du port et de l'aéroport |
+| Infrastructures | routes dégradées et dangereuses, fer vieillissant, congestion du port et de l'aéroport |
 | Dépendance | câbles, satellites, avions et navires appartiennent à des opérateurs étrangers |
 | Coûts | billets et fret chers pour les revenus locaux |
 :::
@@ -69,7 +69,7 @@ Les réseaux sont les « circuits » du système-monde : ils transportent les **
 - **Enclavement** : situation d'un territoire mal relié aux réseaux et au littoral.
 - **Densité** : quantité de voies par unité de surface.
 - **Desserte** : mise à disposition d'un réseau (desserte routière, ferroviaire).
-- **Rotative** : temps moyen de séjour d'un navire au port.
+- **Rotation** (des navires) : temps moyen de séjour d'un navire au port.
 - **Conteneur** : caisse métallique standardisée qui facilite le transbordement des marchandises.
 - **Fracture numérique** : inégalité d'accès aux outils numériques (Internet, mobile, formation).
 - **Fibre optique** : câble transmettant des données à très haut débit par lumière.

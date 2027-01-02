@@ -44,7 +44,7 @@ Ressource dont la **formation est si lente** (des millions d'années) qu'elle ne
 :::
 
 :::exemple Le cas des phosphates du Sénégal
-Les gisements de **Taiba et de Thiès** se sont formés au cours du Tertiaire, il y a des dizaines de millions d'années. Le phosphate extrait aujourd'hui ne se reconstituera pas : c'est une réserve que l'on **consomme**. Chaque tonne exportée diminue d'autant le potentiel du pays.
+Les gisements de **Taïba** et de **Lam-Lam** (région de Thiès) se sont formés au cours du Tertiaire, il y a des dizaines de millions d'années. Le phosphate extrait aujourd'hui ne se reconstituera pas : c'est une réserve que l'on **consomme**. Chaque tonne exportée diminue d'autant le potentiel du pays.
 :::
 
 :::piege « Non renouvelable » ne veut pas dire « inutilisable »
@@ -85,7 +85,7 @@ Dans la nature, rien ne se perd : les éléments circulent en **boucles** appel�
 :::
 
 :::exemple Le cycle de l'eau au Sénégal
-Les pluies de l'hivernage alimentent le fleuve **Sénégal** et ses affluents (Falémé, Gambie) ; l'eau du **lac de Guiers**, alimenté par le fleuve, permet l'irrigation et l'eau potable de Dakar. L'évaporation, très forte sous la chaleur sahélienne, alimente de nouveau les nuages : si la pluie manque, tout le cycle et l'agriculture en pâtissent.
+Les pluies de l'hivernage, surtout celles qui tombent sur les hauteurs du Fouta-Djalon (Guinée), alimentent le fleuve **Sénégal** et son affluent la Falémé, ainsi que le fleuve **Gambie** ; l'eau du **lac de Guiers**, alimenté par le fleuve, permet l'irrigation et l'eau potable de Dakar. L'évaporation, très forte sous la chaleur sahélienne, alimente de nouveau les nuages : si la pluie manque, tout le cycle et l'agriculture en pâtissent.
 :::
 
 ### Le cycle du carbone
@@ -109,7 +109,7 @@ L'azote est l'élément le plus abondant de l'air (78 %) :
 2. les plantes l'incorporent ; les animaux l'obtiennent en les mangeant ;
 3. les **déjections et les décomposeurs** restituent l'azote au sol ou à l'air → le cycle recommence.
 
-C'est pourquoi les **engrais** (naturels ou chimiques) et les légumineuses (arachide, niébé) sont indispensables à la fertilité des sols.
+C'est pourquoi les **engrais** (naturels ou chimiques) et les légumineuses (arachide, niébé), dont les racines abritent ces bactéries, entretiennent la fertilité des sols.
 
 ### Les chaînes et les réseaux alimentaires
 
@@ -121,19 +121,23 @@ Suite d'êtres vivants dans laquelle chacun **mange** le précédent et est **ma
 | Rang | Rôle | Exemple (savane du Sénégal) |
 | --- | --- | --- |
 | **Producteurs** | fabriquent leur matière organique (photosynthèse) | herbes, acacias, mil |
-| **Consommateurs primaires** | mangent les producteurs | grasshoppers, gazelles, chèvres |
+| **Consommateurs primaires** | mangent les producteurs | criquets, gazelles, chèvres |
 | **Consommateurs secondaires** | mangent les herbivores | reptiles, oiseaux, lions |
 | **Décomposeurs** | détruisent les matières mortes, restituent les éléments au sol | champignons, bactéries, vers de terre |
 :::
 
-:::piege Le dernier maillon n'est jamais « mangeur »
-Dans une chaîne, l'énergie va toujours du **producteur vers le sommet** : on ne dit jamais que l'herbe mange la gazelle. Si une espèce disparaît, toute la chaîne se dérègle : c'est le sens du mot **équilibre écologique**.
+:::piege Le sens des flèches
+Dans une chaîne, la flèche se lit « **est mangé par** » : dans « herbe → gazelle → lion », l'herbe est mangée par la gazelle. La matière et l'énergie vont toujours du **producteur vers les consommateurs**. Si une espèce disparaît, toute la chaîne se dérègle : c'est le sens du mot **équilibre écologique**.
+:::
+
+:::definition Réseau alimentaire
+Ensemble des chaînes alimentaires d'un milieu, reliées entre elles : une même espèce mange plusieurs proies et sert de nourriture à plusieurs prédateurs. Plus le réseau est riche (grande **biodiversité**), plus le milieu résiste aux perturbations.
 :::
 
 ## L'équilibre : quand tous les cycles s'équilibrent
 
 :::definition Équilibre de la biosphère
-État dans lequel les prélèvements de l'homme et la nature sont **compensés** par les régénérations naturelles : la matière circule, les espèces se reproduisent, le climat reste stable.
+État dans lequel les prélèvements de l'homme sur la nature sont **compensés** par les régénérations naturelles : la matière circule, les espèces se reproduisent, le climat reste stable.
 :::
 
 Cet équilibre repose sur :

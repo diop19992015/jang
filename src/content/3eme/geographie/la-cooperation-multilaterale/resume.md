@@ -50,7 +50,7 @@ objectifs:
 
 1. Lire la question : s'agit-il de **nommer** (sigle + siège + année), de **décrire** (missions) ou de **juger** (portée et limites) ?
 2. Donner toujours le **triptyque** d'une organisation : **sigle + année + siège**.
-3. Indiquer si le **Sénégal en est membre** (ONU depuis 1960, UA depuis 2002, CEDEAO depuis 1975, UEMOA depuis 1994).
+3. Indiquer si le **Sénégal en est membre** (ONU depuis 1960, OUA en 1963 puis UA en 2002, CEDEAO depuis 1975, UEMOA depuis 1994).
 4. Pour « portée et limites » : écrire **deux paragraphes distincts** — un pour ce que l'organisation réussit, un pour ce qu'elle ne peut pas faire.
 5. Citer un **exemple concret** : vaccination OMS/UNICEF, barrage OMVS, aide de la Banque mondiale, résolution de l'ONU.
 
@@ -73,3 +73,5 @@ objectifs:
 - **Résolution** : décision votée par une organisation internationale.
 - **Marché commun** : ensemble d'États supprimant les barrières douanières et assurant la libre circulation (CEDEAO).
 - **Souveraineté** : droit d'un État à décider seul de ses affaires intérieures.
+- **CIJ** : Cour internationale de Justice, à La Haye, qui juge les différends entre États.
+- **ECO** : projet de monnaie unique de la CEDEAO.

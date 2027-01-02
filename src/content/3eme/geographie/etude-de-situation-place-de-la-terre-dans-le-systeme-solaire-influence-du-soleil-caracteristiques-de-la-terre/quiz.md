@@ -111,7 +111,7 @@ Que se passe-t-il le jour d'un équinoxe ?
 - [ ] C'est le jour le plus long de l'année.
 - [ ] La Terre s'arrête de tourner.
 
-> Aux équinoxes (vers le 21 mars et le 23 septembre), le jour et la nuit durent chacun environ $12$ heures.
+> Aux équinoxes (vers le 20-21 mars et le 22-23 septembre), le jour et la nuit durent chacun environ $12$ heures.
 
 ## Question
 
@@ -178,3 +178,47 @@ Le 21 décembre, quelle saison commence dans l'hémisphère sud ?
 - [x] L'été
 
 > Les saisons sont inversées entre les deux hémisphères : solstice d'hiver au nord, solstice d'été au sud.
+
+## Question
+
+Pourquoi le Soleil se lève-t-il à l'est ?
+
+- [ ] Parce que la Terre tourne autour du Soleil en un an.
+- [x] Parce que la Terre tourne sur elle-même de l'ouest vers l'est.
+- [ ] Parce que le Soleil tourne autour de la Terre.
+- [ ] Parce que l'axe de la Terre est incliné.
+
+> En tournant vers l'est, un lieu découvre d'abord le Soleil du côté est de l'horizon.
+
+## Question
+
+Quelle heure légale le Sénégal utilise-t-il ?
+
+- [ ] GMT − 2
+- [x] L'heure GMT (UTC), sans heure d'été
+- [ ] GMT + 1, comme Paris en hiver
+- [ ] Une heure différente à Dakar et à Ziguinchor
+
+> Dakar est vers 17° O, mais le pays a choisi l'heure GMT : c'est un choix politique, valable sur tout le territoire.
+
+## Question
+
+À quelle distance moyenne la Lune se trouve-t-elle de la Terre ?
+
+- [ ] 150 millions de km
+- [x] Environ 384 000 km
+- [ ] 8 minutes-lumière
+- [ ] 12 740 km
+
+> La Lune, satellite naturel de la Terre, est environ 390 fois plus proche de nous que le Soleil.
+
+## Question
+
+Quelle saison apporte les pluies au Sénégal, de juin-juillet à octobre ?
+
+- [ ] La saison sèche
+- [x] L'hivernage
+- [ ] L'hiver astronomique
+- [ ] Le printemps
+
+> La mousson, vent humide venu de l'océan, apporte les pluies de l'hivernage ; le reste de l'année est dominé par l'alizé et l'harmattan.

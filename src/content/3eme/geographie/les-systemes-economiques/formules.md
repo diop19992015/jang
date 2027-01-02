@@ -31,10 +31,10 @@
 :::formule Dates clés de l’évolution récente
 | Date | Événement | Portée économique |
 | --- | --- | --- |
-| 1945-1989 | Deux blocs : capitalisme (Ouest) / socialisme (Est) | Mondial cloisonné |
+| 1945-1989 | Deux blocs : capitalisme (Ouest) / socialisme (Est) | Monde coupé en deux systèmes |
 | 1973 et 1979 | Crises pétrolières | Stagflation, dettes publiques |
 | 9 novembre 1989 | Chute du mur de Berlin | Ouverture de l’Europe de l’Est au marché |
-| 1991 | Effondrement de l’URSS | Fin de la planification, « choc thérapie » |
+| 1991 | Effondrement de l’URSS | Fin de la planification, « thérapie de choc » |
 | 1995 | Création de l’**OMC** | Libéralisation du commerce mondial |
 | 2001 | Entrée de la Chine à l’OMC | « Usine du monde », bascule vers l’Asie |
 | 2008 | Crise financière mondiale | Régulation bancaire, plans de relance |
@@ -44,7 +44,7 @@
 :::formule Formules et notions de gestion
 - **Privatisation** : transfert d’une entreprise du secteur public au secteur privé.
 - **Libéralisation** : suppression des barrières aux échanges et aux investissements.
-- **Plan quinquennal** : plan quinquennal de production décidé par l’État (modèle soviétique).
+- **Plan quinquennal** : plan de production sur cinq ans décidé par l’État (modèle soviétique).
 - **SMIG** : salaire minimum interprofessionnel garanti (protection des travailleurs dans une économie mixte).
 :::
 
@@ -73,12 +73,12 @@
 
 :::formule Le système économique du Sénégal
 - Type : **économie mixte** — secteur privé dynamique (pêche, télécoms, banques, commerce) et secteur public (éducation, santé, eau, énergie, infrastructures).
-- Statut de la Banque mondiale : **pays à revenu intermédiaire** ; IDH ≈ **0,510**.
-- Principales exportations : **thon et produits de la pêche**, **arachide**, **phosphates**, **pétrole et gaz** (Sangomar, Grand Tortue Ahmeyim).
-- Intégration mondiale : adhésion à l’**OMC**, zones économiques spéciales (Dakar Bèsseaux, Diamniadio), appel permanent aux investisseurs étrangers.
+- Statut : **pays à revenu intermédiaire de la tranche inférieure** (Banque mondiale), mais classé parmi les **pays les moins avancés** par l’ONU ; IDH ≈ **0,510**.
+- Principales exportations : **or**, **pétrole** (Sangomar, depuis 2024) et gaz (Grand Tortue Ahmeyim), **acide phosphorique**, **produits de la pêche**, **arachide**, zircon.
+- Intégration mondiale : membre de l’**OMC** depuis 1995, zones économiques spéciales (Diamniadio, Diass, Sandiara), appel aux investisseurs étrangers.
 - Défis : chômage des jeunes, coût de la vie, transformation locale des matières premières, dette.
 :::
 
 :::remarque Comparaison express pour un devoir
-Phrase modèle : « Contrairement au capitalisme, qui laisse le marché fixer les prix grâce à la concurrence entre entreprises privées, le socialisme confie la production à l’État, qui la planifie pour garantir l’égalité ; l’économie mixte, comme celle du Sénégal, combine les deux : des entreprises privées concurrencent sous le contrôle d’un État qui assure les services publics. »
+Phrase modèle : « Contrairement au capitalisme, qui laisse le marché fixer les prix grâce à la concurrence entre entreprises privées, le socialisme confie la production à l’État, qui la planifie pour garantir l’égalité ; l’économie mixte, comme celle du Sénégal, combine les deux : des entreprises privées se font concurrence sous le contrôle d’un État qui assure les services publics. »
 :::

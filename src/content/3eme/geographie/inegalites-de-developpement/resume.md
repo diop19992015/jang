@@ -17,8 +17,8 @@ objectifs:
 :::
 
 :::formule Seuils et classes de l’IDH
-- IDH ≥ 0,800 → développement **élevé** (pays développés).
-- IDH 0,550 – 0,799 → développement **intermédiaire**.
+- IDH ≥ 0,800 → développement **très élevé** (pays développés).
+- IDH 0,700 – 0,799 → développement **élevé** ; 0,550 – 0,699 → **moyen**.
 - IDH < 0,550 → développement **faible** (pays pauvres).
 
 Repères : France ≈ 0,910 · Chine ≈ 0,780 · **Sénégal ≈ 0,510** (≈ 170e place) · Niger ≈ 0,400.
@@ -28,11 +28,11 @@ Repères : France ≈ 0,910 · Chine ≈ 0,780 · **Sénégal ≈ 0,510** (≈ 1
 | Catégorie | Exemples |
 | --- | --- |
 | Pays développés | France, Canada, Japon |
-| Pays à revenu intermédiaire | Sénégal, Maroc, Inde, Brésil |
-| Pays pauvres / moins avancés | Niger, Éthiopie, Haïti |
+| Pays à revenu intermédiaire | Brésil, Chine, Maroc, Inde, Sénégal (tranche inférieure) |
+| Pays à faible revenu / PMA | Niger, Tchad, Haïti (le Sénégal est aussi sur la liste des PMA de l’ONU) |
 :::
 
-:::formule La dicotomie Nord-Sud
+:::formule La dichotomie Nord-Sud
 **Nord** = pays riches (Europe de l’Ouest, Amérique du Nord, Japon, Australie) · **Sud** = pays pauvres ou en développement (Afrique subsaharienne, Asie du Sud) · **Pays émergents** (Chine, Inde, Brésil) = entre les deux.
 
 Quatre causes des inégalités : **histoire** (colonisation, traite) · **démographie** (croissance rapide) · **échanges inégaux** (matières premières bon marché) · **dette**.
@@ -61,7 +61,7 @@ Exportations = matières premières (prix instables) ; importations = biens manu
 :::erreur Les erreurs qui coûtent des points
 1. Utiliser le PIB total au lieu du **PIB par habitant** pour comparer des pays de tailles différentes.
 2. Dire « l’IDH mesure les richesses » : il mesure aussi la **santé** et l’**éducation**.
-3. Classer le Sénégal parmi les « pays riches » parce qu’il est à **revenu intermédiaire** : son IDH reste autour de 0,510.
+3. Classer le Sénégal parmi les « pays riches » parce qu’il est à **revenu intermédiaire** : il est aussi sur la liste des PMA et son IDH reste autour de 0,510.
 4. Citer une inégalité **sans cause** ni exemple.
 5. Confondre Nord et Sud sur la carte : le Nord industrialisé domine, mais des pays pauvres s’y trouvent aussi (certains États d’Europe de l’Est) et des pays riches existent au Sud.
 :::
@@ -73,9 +73,9 @@ Exportations = matières premières (prix instables) ; importations = biens manu
 - **IDH** : indice de développement humain (santé, éducation, niveau de vie), de 0 à 1.
 - **Pays développé** : niveau de vie élevé, économie diversifiée, bons services publics.
 - **Pays en développement** : niveau de vie intermédiaire, forte croissance démographique.
-- **PMA** : pays moins avancés (les plus pauvres).
+- **PMA** : pays les moins avancés, liste de l’ONU des pays les plus pauvres et les plus vulnérables (le Sénégal en fait partie).
 - **Pays émergent** : pays en rattrapage rapide (Chine, Inde, Brésil).
-- **Dicotomie Nord-Sud** : opposition cartographique entre pays riches et pays pauvres.
+- **Dichotomie Nord-Sud** : opposition cartographique entre pays riches et pays pauvres.
 - **Échange inégal** : matières premières vendues bon marché, produits manufacturés achetés chers.
 - **Balance commerciale** : différence entre exportations et importations.
 - **Fuite des cerveaux** : départ des cadres formés vers les pays riches.

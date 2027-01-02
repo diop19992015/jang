@@ -27,16 +27,16 @@ objectifs:
 
 :::formule Les repères chiffrés
 - Commerce mondial : environ **30 000 milliards de dollars** d'échanges par an.
-- Tourisme : plus d'**1 milliard** de touristes internationaux par an (avant la COVID-19).
+- Tourisme : environ **1,4 milliard** d'arrivées de touristes internationaux (2024).
 - Internet : près de **5,5 milliards** d'utilisateurs.
-- Migration : environ **280 millions** de personnes vivent hors de leur pays de naissance.
+- Migration : environ **300 millions** de personnes vivent hors de leur pays de naissance.
 :::
 
 :::formule Interdépendances
 | Forme | Exemple |
 | --- | --- |
 | Alimentaire | le Sénégal importe **riz** et **blé** : sa nourriture dépend des cours mondiaux |
-| Énergétique | le Sénégal importe une grande partie de son **pétrole** |
+| Énergétique | le Sénégal importe encore une grande partie de ses **carburants** |
 | Industrielle | un téléphone : conception aux États-Unis, assemblage en Asie, minerais d'Afrique |
 | Financière | la crise de 2008 s'est propagée à toute la planète |
 | Sanitaire | la **COVID-19** a touché tous les continents en quelques semaines |

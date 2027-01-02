@@ -50,10 +50,10 @@ FMI, CEDEAO, UNICEF, UA, Banque mondiale, UEMOA.
 
 **Exercice 3.**
 
-1. **Faux.** L'ONU a été créée le 24 octobre **1945** à San Francisco ; Washington est le siège du FMI et de la Banque mondiale (créés en 1944).
+1. **Faux.** L'ONU a été créée en **1945** (Charte signée à San Francisco, entrée en vigueur le 24 octobre) ; Washington est le siège du FMI et de la Banque mondiale (créés en 1944).
 2. **Vrai.** Le Sénégal fait partie des membres fondateurs de la CEDEAO, créée le 28 mai 1975 à Lagos.
 3. **Faux.** Le droit de veto appartient **seulement aux 5 membres permanents** du Conseil de sécurité : États-Unis, Russie, Chine, France et Royaume-Uni. Les 10 membres non permanents n'en disposent pas.
-4. **Vrai.** L'Organisation pour la mise en valeur du fleuve Sénégal (OMVS) a son siège à Dakar, comme l'OMVG (fleuve Gambie) : le Sénégal héberge donc deux décisions de coopération régionale.
+4. **Vrai.** L'Organisation pour la mise en valeur du fleuve Sénégal (OMVS) a son siège à Dakar, comme l'OMVG (fleuve Gambie) : le Sénégal héberge donc les sièges de deux organisations de coopération régionale.
 
 **Exercice 4.**
 

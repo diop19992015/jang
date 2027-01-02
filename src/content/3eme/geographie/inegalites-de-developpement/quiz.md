@@ -34,7 +34,7 @@ Le Sénégal, avec un IDH d’environ 0,510, est classé…
 - [ ] Pays émergent, car sa croissance est forte
 - [x] Pays en développement (à revenu intermédiaire), car son IDH reste inférieur à 0,550
 
-> L’IDH inférieur à 0,550 indique un développement encore faible : malgré le statut de pays à revenu intermédiaire, le Sénégal reste un pays en développement.
+> L’IDH inférieur à 0,550 indique un développement encore faible : malgré le statut de pays à revenu intermédiaire, le Sénégal reste un pays en développement, inscrit sur la liste des PMA de l’ONU.
 
 ## Question
 
@@ -178,3 +178,47 @@ Le pays A a un PIB de $30$ milliards de dollars et $15$ millions d'habitants. Qu
 - [ ] $45$ milliards de dollars
 
 > $30\,000\,000\,000 \div 15\,000\,000 = 2\,000$ dollars par habitant.
+
+## Question
+
+Que sont les « PMA » ?
+
+- [ ] Les pays membres de l'Union africaine
+- [x] Les pays les moins avancés, liste de l'ONU des pays les plus pauvres et vulnérables
+- [ ] Les pays les plus peuplés du monde
+- [ ] Les pays producteurs de pétrole
+
+> Le Sénégal figure sur cette liste, même si la Banque mondiale le classe parmi les pays à revenu intermédiaire (tranche inférieure).
+
+## Question
+
+Qu'appelle-t-on le « dividende démographique » ?
+
+- [ ] L'argent versé aux familles nombreuses
+- [x] Le gain de richesse possible quand une population jeune est scolarisée, soignée et employée
+- [ ] La baisse de la population d'un pays
+- [ ] Un impôt sur les naissances
+
+> Une population jeune devient un atout si l'économie crée assez d'emplois ; sinon, elle pèse sur le niveau de vie.
+
+## Question
+
+Que se passe-t-il quand les termes de l'échange se dégradent pour un pays exportateur d'arachide ?
+
+- [ ] Il peut importer davantage avec la même quantité d'arachide.
+- [x] Il doit exporter davantage d'arachide pour importer la même quantité de produits.
+- [ ] Ses exportations deviennent gratuites.
+- [ ] Sa balance commerciale devient forcément excédentaire.
+
+> Les termes de l'échange comparent le prix des exportations à celui des importations : leur dégradation appauvrit le pays.
+
+## Question
+
+Qu'est-ce que la « fuite des cerveaux » ?
+
+- [ ] L'exode rural des paysans vers Dakar
+- [x] Le départ des personnes qualifiées (médecins, ingénieurs) vers les pays riches
+- [ ] La baisse du niveau scolaire
+- [ ] L'arrivée d'experts étrangers
+
+> Les pays pauvres forment des cadres qu'ils perdent ensuite au profit des pays développés, ce qui freine leur développement.

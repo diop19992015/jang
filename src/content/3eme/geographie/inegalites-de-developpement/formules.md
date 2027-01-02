@@ -35,13 +35,13 @@ Le PIB par habitant ne mesure que le **revenu** ; l’IDH combine trois dimensio
 :::formule Classification par l’IDH (PNUD)
 | IDH | Niveau de développement |
 | --- | --- |
-| 0,800 à 1 | Élevé (pays développés) |
-| 0,550 à 0,799 | Intermédiaire |
-| 0,300 à 0,549 | Faible |
-| Moins de 0,300 | Très faible |
+| 0,800 à 1 | Très élevé (pays développés) |
+| 0,700 à 0,799 | Élevé |
+| 0,550 à 0,699 | Moyen |
+| Moins de 0,550 | Faible |
 :::
 
-:::formule Classification par les revenus (Banque mondiale, seuils indicatifs)
+:::formule Classification par les revenus (Banque mondiale, revenu national brut par habitant, seuils indicatifs)
 | Catégorie | Revenu par habitant (environ) |
 | --- | --- |
 | Pays à revenu élevé | plus de 13 900 $ |
@@ -57,9 +57,9 @@ Le PIB par habitant ne mesure que le **revenu** ; l’IDH combine trois dimensio
 - **IDH** : indice de développement humain combinant espérance de vie, scolarisation et PIB/habitant (de 0 à 1).
 - **Pays développé** : niveau de vie élevé, économie diversifiée (industrie, services), bonne santé et éducation.
 - **Pays en développement** : niveau de vie intermédiaire, croissance démographique forte, économie souvent dépendante des matières premières.
-- **Pays moins avancés (PMA)** : les pays les plus pauvres (PIB/habitant très faible, IDH < 0,550).
+- **Pays les moins avancés (PMA)** : liste de l’ONU des pays les plus pauvres et vulnérables (revenu très faible, retard de santé et d’éducation) ; le Sénégal y figure.
 - **Pays émergent** : économie en rattrapage rapide (Chine, Inde, Brésil, Turquie).
-- **Dicotomie Nord-Sud** : opposition entre pays riches (Nord) et pays pauvres (Sud).
+- **Dichotomie Nord-Sud** : opposition entre pays riches (Nord) et pays pauvres (Sud).
 - **Échange inégal** : vente de matières premières bon marché contre achat de produits manufacturés chers.
 - **Termes de l’échange** : rapport entre les prix des exportations et ceux des importations.
 - **Fuite des cerveaux** : départ des cadres qualifiés vers les pays riches.
@@ -75,8 +75,8 @@ Le PIB par habitant ne mesure que le **revenu** ; l’IDH combine trois dimensio
 | France | plus de 40 000 $ |
 | Chine | environ 12 000 $ |
 | Maroc | environ 4 000 $ |
-| Sénégal | environ 1 600 $ |
-| Niger, Mozambique | moins de 600 $ |
+| Sénégal | environ 1 700 $ |
+| Niger, Mozambique | environ 600 $ |
 :::
 
 :::formule IDH : quelques repères (dernier rapport PNUD)
@@ -85,24 +85,24 @@ Le PIB par habitant ne mesure que le **revenu** ; l’IDH combine trois dimensio
 | Norvège, Suisse | 0,960+ | dans les premiers |
 | France | 0,910 | très élevé |
 | Chine | 0,780 | élevé |
-| Inde | 0,640 | intermédiaire |
-| **Sénégal** | **0,510** | ≈ 170e sur 191 |
+| Inde | 0,640 | moyen |
+| **Sénégal** | **0,510** | ≈ 170e sur 193 (faible) |
 | Niger, Tchad | 0,400 | parmi les derniers |
 :::
 
 :::formule Le Sénégal en chiffres clés
-- Statut Banque mondiale : **pays à revenu intermédiaire**.
+- Statut Banque mondiale : **pays à revenu intermédiaire (tranche inférieure)** ; inscrit sur la liste des **PMA** de l’ONU.
 - IDH : environ **0,510** (développement faible).
-- PIB par habitant : environ **1 600 $**.
-- Population : environ **18 millions d’habitants**, croissance rapide, population très jeune.
-- Pauvreté : près d’**un tiers** de la population (plus en milieu rural).
-- Principales exportations : **produits de la pêche** (thon), arachide, phosphates, pétrole et gaz.
+- PIB par habitant : environ **1 700 $**.
+- Population : environ **18 millions d’habitants** (recensement de 2023), croissance rapide, population très jeune.
+- Pauvreté : plus d’**un tiers** de la population (environ 37 %, davantage en milieu rural).
+- Principales exportations : **or**, **produits de la pêche** (thon), produits pétroliers, acide phosphorique, arachide ; pétrole brut et gaz depuis 2024.
 :::
 
 :::remarque Repères du monde
 - Population mondiale : environ **8 milliards** d’habitants.
 - Les pays développés regroupent environ **un sixième** de la population mondiale mais produisent la majeure partie des richesses.
-- Environ **700 millions** de personnes vivent encore sous le seuil de pauvreté extrême (moins de 2,15 $ par jour).
+- Environ **700 millions** de personnes vivent encore sous le seuil de pauvreté extrême (moins de 2,15 $ par jour ; le seuil est relevé à 3 $ en 2025).
 - Les écarts de PIB/habitant entre pays riches et pays pauvres peuvent dépasser **100 pour 1**.
 :::
 

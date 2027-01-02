@@ -53,7 +53,7 @@ Système économique fondé sur la **propriété privée des moyens de productio
 :::exemple Des capitalismes différents
 - **États-Unis** : capitalisme libéral, peu d’intervention de l’État, très forte puissance financière.
 - **Royaume-Uni, France** : capitalisme avec État social (sécurité sociale, services publics).
-- **Corée du Sud, Japon** : capitalisme où l’État a dirigé fortement la croissance (« capitalisme d’État »).
+- **Corée du Sud, Japon** : capitalisme où l’État a fortement orienté la croissance (plans, crédits, choix des industries), tout en laissant les entreprises privées produire.
 :::
 
 :::piege Les avantages et les limites du capitalisme
@@ -84,7 +84,7 @@ L’URSS (1922-1991) organisait toute l’économie selon des **plans quinquenna
 :::
 
 :::erreur Attention à deux idées fausses
-1. Le socialisme n’interdit pas le marché au sens strict : il le remplace par la **planification** dans sa forme historique classique.
+1. Le socialisme soviétique remplaçait le marché par la **planification** ; mais certains pays dirigés par un parti communiste (Chine, Vietnam) acceptent aujourd’hui une large part de marché.
 2. « Égalité » ne signifie pas « richesse pour tous » : l’URSS garantissait un minimum à tous, mais le niveau de vie restait très inférieur à celui de l’Ouest.
 :::
 
@@ -120,7 +120,7 @@ Système où **coexistent le secteur privé** (entreprises à but lucratif) et *
 | Secteur privé | Secteur public |
 | --- | --- |
 | Propriété des entreprises, recherche du profit, concurrence | Services non rentables mais essentiels : éducation, santé, eau, électricité, défense, routes |
-| Prix et emplois fixés par le marché | Régulation : fiscalité, SMIG, normes, subventions |
+| Prix et emplois fixés par le marché | Régulation : impôts, salaire minimum (SMIG), normes, subventions |
 :::
 
 :::exemple Des économies mixtes très différentes
@@ -142,7 +142,7 @@ Aucun pays pur n’existe plus : même les États-Unis ont des services publics,
 | 1945-1989 | Coexistence de deux blocs : capitalisme (Ouest) / socialisme (Est) | Deux modèles rivaux, économies cloisonnées |
 | 1970-1980 | Crises pétrolières (1973, 1979) | Stagflation à l’Ouest, dette croissante |
 | **9 novembre 1989** | **Chute du mur de Berlin** | Ouverture de l’Europe de l’Est aux marchés |
-| **1991** | **Effondrement de l’URSS** | Fin du modèle planifié, passage à l’économie de marché (« choc thérapie ») |
+| **1991** | **Effondrement de l’URSS** | Fin du modèle planifié, passage brutal à l’économie de marché (« thérapie de choc ») |
 | 1995 | Création de l’**OMC** | Accélération de la libéralisation des échanges |
 | 2001 | Entrée de la **Chine** dans l’OMC | Usine du monde, bascule de l’économie mondiale vers l’Asie |
 | 2008 | **Crise financière mondiale** | Remise en cause du libéralisme, régulation bancaire, plans de relance |
@@ -172,7 +172,7 @@ Mise en relation de l’ensemble des économies du monde par les échanges de bi
 :::
 
 :::exemple Une voiture, un ordinateur, un téléphone
-Un smartphone assemble des composants produits sur plusieurs continents (processeur, écran, métaux rares) avant d’être assemblé en Asie puis vendu dans le monde entier : c’est la **fragmentation mondiale de la production**. Le Sénégal s’inscrit dans la mondialisation par ses exportations de **thon**, d’**arachide**, de **phosphates** et ses zones économiques spéciales (Dakar Bèsseaux, Diamniadio).
+Un smartphone réunit des composants produits sur plusieurs continents (processeur, écran, métaux rares) avant d’être assemblé en Asie puis vendu dans le monde entier : c’est la **fragmentation mondiale de la production**. Le Sénégal s’inscrit dans la mondialisation par ses exportations d’**or**, de **pétrole**, d’**acide phosphorique**, de **produits de la pêche** et d’**arachide**, et par ses zones économiques spéciales (Diamniadio, Diass, Sandiara), qui attirent les investisseurs étrangers.
 :::
 
 :::erreur Attention au sens de la mondialisation
@@ -183,7 +183,7 @@ La mondialisation n’est **ni un système économique à part entière, ni uniq
 
 - **Secteur privé** : pêche industrielle, télécoms, banques, commerce, transport, industrie du ciment.
 - **Secteur public** : éducation, santé, eau, énergie, infrastructures (aéroports, routes, ports).
-- **Spécialisations mondiales** : thon et produits de la pêche, arachide, phosphates, depuis peu **pétrole et gaz** (gisements de Sangomar et Grand Tortue Ahmeyim).
+- **Spécialisations mondiales** : or (Sabodala), produits de la pêche, acide phosphorique et engrais, arachide, zircon, et depuis 2024 **pétrole et gaz** (gisements de Sangomar et Grand Tortue Ahmeyim).
 - **Politique de libéralisation** : privatisations, ouverture aux investisseurs étrangers, attraction des coopérateurs et des multinationales.
 - **Défis** : chômage des jeunes, coût de la vie, inégalités urbain/rural, besoin d’industrialiser davantage pour transformer localement les matières premières.
 

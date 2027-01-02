@@ -111,7 +111,7 @@ Qu'est-ce que le TER au Sénégal ?
 - [x] Un train express régional qui relie Dakar à Diamniadio.
 - [ ] Un câble sous-marin.
 
-> Le Train express régional facilite les déplacements quotidiens dans l'agglomération de Dakar.
+> Mis en service en décembre 2021, le Train express régional facilite les déplacements quotidiens dans l'agglomération de Dakar.
 
 ## Question
 
@@ -178,3 +178,47 @@ Qu'est-ce qu'un « nœud » dans un réseau de communication ?
 - [ ] Un câble cassé.
 
 > Les nœuds organisent les flux : Dakar, avec son port et sa proximité avec l'AIBD, est le principal nœud du pays.
+
+## Question
+
+Quel grand port en eau profonde est en construction au sud de Dakar ?
+
+- [ ] Le port de Kaolack
+- [x] Le port de Ndayane
+- [ ] Le port de Ziguinchor
+- [ ] Le port de Banjul
+
+> Le port de Ndayane doit accueillir les plus grands porte-conteneurs et désengorger le port de Dakar.
+
+## Question
+
+Quelle ligne de chemin de fer, achevée en 1923, relie Dakar au Mali ?
+
+- [ ] La ligne Dakar–Saint-Louis
+- [x] La ligne Dakar–Niger, vers Bamako
+- [ ] Le TER
+- [ ] La ligne Thiès–Touba
+
+> Partie de Thiès, la ligne Dakar–Niger permettait d'évacuer les produits du Soudan français (Mali) vers le port de Dakar ; elle est aujourd'hui très dégradée.
+
+## Question
+
+Quelle entreprise, privatisée en 1997, est le premier opérateur de télécommunications du Sénégal, sous la marque Orange ?
+
+- [ ] Expresso
+- [ ] Yas
+- [x] La Sonatel
+- [ ] La Poste
+
+> La Sonatel, dont le groupe français Orange est l'actionnaire principal, domine le téléphone mobile, Internet et le mobile money (Orange Money).
+
+## Question
+
+Pourquoi le Mali utilise-t-il le port de Dakar ?
+
+- [ ] Parce qu'il n'a pas d'aéroport
+- [x] Parce que c'est un pays sans littoral, qui doit passer par les ports de ses voisins
+- [ ] Parce que le port de Dakar est sur le fleuve Niger
+- [ ] Parce que le Mali fait partie du Sénégal
+
+> Pays enclavé, le Mali importe et exporte une grande partie de ses marchandises par le corridor routier et ferroviaire Dakar–Bamako : il fait partie de l'hinterland du port de Dakar.

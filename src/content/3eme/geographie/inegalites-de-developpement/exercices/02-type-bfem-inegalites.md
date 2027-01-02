@@ -21,7 +21,7 @@ indices:
 
 **Document 2 — Texte**
 
-« Les pays d’Afrique subsaharienne exportent des matières premières — arachide, cacao, phosphates, minerais — dont les cours mondiaux sont très instables. Ils importent des machines, des carburants et des vivres, plus chers. Quand les prix des matières premières chutent, leurs recettes baissent alors que leurs besoins d’importation, eux, ne diminuent pas. Ils empruntent alors pour combler la différence, et une part croissante de leurs richesses part en remboursement de la dette. » (d’après un manuel de géographie)
+« Les pays d’Afrique subsaharienne exportent des matières premières — arachide, cacao, phosphates, minerais — dont les cours mondiaux sont très instables. Ils importent des machines, des carburants et des vivres, plus chers. Quand les prix des matières premières chutent, leurs recettes baissent alors que leurs besoins d’importation, eux, ne diminuent pas. Ils empruntent alors pour combler la différence, et une part croissante de leurs richesses part en remboursement de la dette. » (texte composé pour l’exercice)
 
 **Document 3 — Carte simplifiée**
 
@@ -43,7 +43,7 @@ Carte du monde en deux teintes : teinte foncée pour les pays développés (Euro
 
 **Partie C. Cartographie et synthèse** (2 points)
 
-7. D’après le document 3, que représente la dicotomie Nord-Sud ? (1 pt)
+7. D’après le document 3, que représente la dichotomie Nord-Sud ? (1 pt)
 8. Rédigez une phrase de synthèse (4 à 5 lignes) expliquant pourquoi les inégalités de développement persistent entre le Nord et le Sud. (1 pt)
 
 ## Solution
@@ -74,7 +74,7 @@ Ces pays vendent des matières premières à **prix bas et instable** et achète
 
 Chute des cours des matières premières → baisse des recettes d’exportation, alors que les importations restent indispensables → déficit de la balance commerciale → **emprunts** pour financer la différence → les remboursements et leurs intérêts prélèvent une part croissante des richesses nationales, freinant investissements et services publics.
 
-**7. La dicotomie Nord-Sud.**
+**7. La dichotomie Nord-Sud.**
 
 La carte sépare le monde en deux : le **Nord** (Europe de l’Ouest, Amérique du Nord, Japon, Australie) regroupe les pays développés, riches, industrialisés ; le **Sud** (Afrique, Asie du Sud, partie de l’Amérique latine) rassemble les pays en développement et pauvres. Les pays émergents (Brésil, Chine, Inde) se situent entre les deux.
 

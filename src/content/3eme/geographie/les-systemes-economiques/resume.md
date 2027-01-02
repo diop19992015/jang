@@ -60,7 +60,7 @@ Coexistence du **secteur privé** (profit, marché) et du **secteur public** (é
 :::
 
 :::formule Mondialisation
-Mise en relation de toutes les économies (biens, capitaux, informations, personnes). Acteurs : **multinationales**, **OMC**, **FMI**, **Banque mondiale**. Exemple : un smartphone est conçu, produit et assemblé sur plusieurs continents. Le Sénégal y participe par la pêche (thon), l’arachide, les phosphates et le pétrole.
+Mise en relation de toutes les économies (biens, capitaux, informations, personnes). Acteurs : **multinationales**, **OMC**, **FMI**, **Banque mondiale**. Exemple : un smartphone est conçu, produit et assemblé sur plusieurs continents. Le Sénégal y participe par l’or, le pétrole, l’acide phosphorique, les produits de la pêche et l’arachide.
 :::
 
 ## Méthode express
@@ -89,7 +89,8 @@ Mise en relation de toutes les économies (biens, capitaux, informations, person
 - **Socialisme** : système fondé sur la propriété collective et l’égalité.
 - **Économie mixte** : coexistence de secteurs privé et public.
 - **Libéralisation** : suppression progressive des barrières au commerce et aux investissements.
-- **Privatisation** : transfert d’une entreprise publique vers le secteur privé.
+- **Privatisation** : transfert d’une entreprise publique vers le secteur privé (exemple : la Sonatel en 1997).
+- **Délocalisation** : transfert d’une activité de production vers un pays où elle coûte moins cher.
 - **Multinationale** : entreprise implantée dans plusieurs pays.
 - **Mondialisation** : interconnexion des économies du monde.
 - **OMC / FMI / Banque mondiale** : organisations qui organisent le commerce, les monnaies et le financement du développement.

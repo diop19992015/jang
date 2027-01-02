@@ -14,7 +14,7 @@ Sujet de géographie — La planète Terre, un village ? (20 points).
 
 **Étude de situation (6 points).**
 
-Aïssatou est commerçante à Dakar. Elle achète des tissus fabriqués en Chine, vendus par un grossiste qui les fait transiter par le port de Dakar. Ses enfants regardent des dessins animés produits en Amérique et consultent leurs cours en ligne grâce à Internet. Le riz que sa famille consomme vient d'Asie : quand les prix mondiaux montent, son budget mensuel en souffre. En hiver, ses cousines lui envoient de l'argent depuis l'Europe : ces transferts permettent de payer la scolarité.
+Aïssatou est commerçante à Dakar. Elle achète des tissus fabriqués en Chine, vendus par un grossiste qui les fait transiter par le port de Dakar. Ses enfants regardent des dessins animés produits en Amérique et consultent leurs cours en ligne grâce à Internet. Le riz que sa famille consomme vient d'Asie : quand les prix mondiaux montent, son budget mensuel en souffre. Chaque mois, ses cousines lui envoient de l'argent depuis l'Europe : ces transferts permettent de payer la scolarité.
 
 1. Définir la mondialisation. (2 pts)
 2. Citer, dans cette situation, deux flux différents et les identifier. (2 pts)
@@ -53,9 +53,11 @@ La mondialisation est le processus d'**intensification des échanges** et des re
 
 **2. Deux flux (2 pts).**
 
-- Les **tissus en Chine** : ce sont des **flux de marchandises** (0,5 pt), transitant par le port de Dakar (nœud du réseau).
-- L'**argent envoyé d'Europe** : ce sont des **flux de capitaux** (0,5 pt) — transferts d'argent des migrants vers leur famille.
-- On accepte aussi : les dessins animés et les cours en ligne = **flux d'informations** (0,5 pt) ; les cousines qui vivent en Europe = **flux de personnes** (0,5 pt). *Deux flux seulement sont demandés :0,5 pt par flux correctement identifié + 0,5 pt pour la bonne catégorie, dans la limite de 2.*
+- Les **tissus fabriqués en Chine** : ce sont des **flux de marchandises**, transitant par le port de Dakar (nœud du réseau).
+- L'**argent envoyé d'Europe** : ce sont des **flux de capitaux** — transferts d'argent des migrants vers leur famille.
+- On accepte aussi : les dessins animés et les cours en ligne = **flux d'informations** ; les cousines parties vivre en Europe = **flux de personnes**.
+
+*Deux flux seulement sont demandés : 1 pt par flux (0,5 pt pour l'élément relevé, 0,5 pt pour la bonne catégorie), dans la limite de 2 pts.*
 
 **3. L'alimentation et l'interdépendance (2 pts).**
 
@@ -71,8 +73,8 @@ Une chaîne de valeur mondiale est la répartition des **étapes de production d
 
 **6. Conséquences et réponse (2 pts).**
 
-- Conséquences : **montée du niveau de la mer** et **intensification des sécheresses** (ou montée des températures) — 1 pt par conséquence correcte citée dans le document, dans la limite de 1,5 pt.
-- Date : l'**accord de Paris** a été signé en **2015** (0,5 pt), avec pour objectif de limiter le réchauffement à +2 °C (voire +1,5 °C).
+- Conséquences : **montée du niveau de la mer** et **intensification des sécheresses** (ou hausse des températures) — 0,75 pt par conséquence tirée du document (1,5 pt).
+- Date : l'**accord de Paris** a été signé en **2015** (0,5 pt), avec pour objectif de limiter le réchauffement nettement en dessous de +2 °C (si possible +1,5 °C).
 
 **7. Un problème mondial (2 pts).**
 
@@ -94,8 +96,8 @@ L'**Europe** (avec l'Amérique du Nord) apparaît comme le principal pôle d'att
 
 **11. L'interdépendance entre continents (2 pts).**
 
-La carte montre que des **routes, des câbles et des corridors relient tous les continents** : rien n'est isolé (1 pt). Les marchandises, les touristes, les migrants et les informations circulent dans les deux sens (ou depuis les trois continents vers les autres), ce qui signifie que chaque continent a besoin des ressources, des débouchés et des informations des autres : c'est l'interdépendance (1 pt).
+La carte montre que des **routes, des câbles et des corridors relient tous les continents** : rien n'est isolé (1 pt). Les marchandises, les touristes, les migrants et les informations circulent entre tous les continents, ce qui signifie que chaque continent a besoin des ressources, des débouchés et des informations des autres : c'est l'interdépendance (1 pt).
 
 :::piege Le piège de la composition
-Une dissertation sur « La planète Terre, un village ? » sans **exemple précis** ni **chiffre** ne dépasse jamais la moitié des points. Garde toujours sous la main quatre preuves : les **30 000 milliards $** d'échanges, les **5,5 milliards** d'internautes, l'accord de **Paris (2015)** et la **COVID-19 (2020)**.
+Une dissertation sur « La planète Terre, un village ? » sans **exemple précis** ni **chiffre** ne dépasse jamais la moitié des points. Garde toujours sous la main quelques preuves : les **30 000 milliards $** d'échanges, les **5,5 milliards** d'internautes, les **300 millions** de migrants, l'accord de **Paris (2015)** et la **COVID-19 (2020)**.
 :::

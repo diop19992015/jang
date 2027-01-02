@@ -35,7 +35,7 @@ Pourquoi la multilatérale ? Parce que les grandes questions de notre époque (g
 ## Les grandes organisations universelles : l'ONU
 
 :::definition Organisation des Nations unies (ONU)
-Créée le **24 octobre 1945** à San Francisco, après la Seconde Guerre mondiale, pour maintenir la paix et la sécurité internationales. Elle réunit **193 États membres** ; son siège est à **New York**, avec de grands bureaux à Genève, Nairobi et Vienne.
+Fondée par la **Charte des Nations unies**, signée à **San Francisco** le 26 juin 1945 et entrée en vigueur le **24 octobre 1945**, après la Seconde Guerre mondiale, pour maintenir la paix et la sécurité internationales. Elle réunit **193 États membres** ; son siège est à **New York**, avec de grands bureaux à Genève, Nairobi et Vienne.
 :::
 
 :::formule Les organes principaux de l'ONU
@@ -43,12 +43,12 @@ Créée le **24 octobre 1945** à San Francisco, après la Seconde Guerre mondia
 | --- | --- | --- |
 | Assemblée générale | tous les États (1 vote chacun) | débats, résolutions, budget |
 | Conseil de sécurité | 15 membres : 5 permanents (États-Unis, Russie, Chine, France, Royaume-Uni) et 10 non permanents | paix et sécurité : sanctions, forces de maintien de la paix ; les 5 permanents ont le **droit de veto** |
-| Secrétariat général | Secrétaire général et fonctionnaires | exécution des décisions |
+| Secrétariat | Secrétaire général (élu pour 5 ans) et fonctionnaires internationaux | administration, exécution des décisions |
 | Conseil économique et social (ECOSOC) | représentants des États | coordination économique, sociale et environnementale |
 | Cour internationale de Justice (CIJ) | 15 juges, à La Haye | règlement juridique des différends entre États |
 :::
 
-:::formule Les agences spécialisées de l'ONU à connaître
+:::formule Les agences et programmes de l'ONU à connaître
 | Sigle | Organisation | Domaine | Siège |
 | --- | --- | --- | --- |
 | UNESCO | Organisation des Nations unies pour l'éducation, la science et la culture | éducation, sciences, culture | Paris |
@@ -58,6 +58,9 @@ Créée le **24 octobre 1945** à San Francisco, après la Seconde Guerre mondia
 | FAO | Organisation des Nations unies pour l'alimentation et l'agriculture | alimentation | Rome |
 | OIT | Organisation internationale du travail | travail décent | Genève |
 | PNUD | Programme des Nations unies pour le développement | développement humain | New York |
+| PAM | Programme alimentaire mondial | aide alimentaire d'urgence | Rome |
+
+UNESCO, OMS, FAO et OIT sont des **institutions spécialisées** (organisations autonomes liées à l'ONU) ; UNICEF, HCR, PNUD et PAM sont des **fonds et programmes** de l'ONU elle-même.
 :::
 
 ## Les organisations financières et commerciales
@@ -103,7 +106,7 @@ Communauté économique des États de l'Afrique de l'Ouest, créée le **28 mai 
 
 :::remarque Le Sénégal, acteur de la coopération multilatérale
 - Membre des **Nations unies depuis 1960**, ainsi que de l'OMS, de l'UNICEF, de la FAO, du PNUD et de l'UNESCO.
-- Membre **fondateur de l'OUA (1963)** puis de l'**Union africaine (2002)** : le Sénégal a d'ailleurs présidé l'UA en 2016-2017.
+- Membre **fondateur de l'OUA (1963)** puis de l'**Union africaine (2002)** : le président Macky Sall a d'ailleurs présidé l'UA en 2022-2023.
 - Membre de la **CEDEAO depuis 1975** et de l'**UEMOA depuis 1994** : le traité fondateur de l'UEMOA a été signé à **Dakar** le 10 janvier 1994.
 - Le Sénégal **héberge le siège de l'OMVS et de l'OMVG** : sa capitale est donc un siège de décision pour toute l'Afrique de l'Ouest.
 - En **2004**, le Sénégal a atteint le **point d'achèvement de l'initiative d'allègement de la dette des pays pauvres** (PPTE), avec le FMI et la Banque mondiale : une partie de sa dette a été annulée.
@@ -121,9 +124,9 @@ Communauté économique des États de l'Afrique de l'Ouest, créée le **28 mai 
 :::
 
 :::exemple La coopération multilatérale en action
-- Les campagnes de vaccination coordonnées par l'**OMS** et l'**UNICEF** ont permis d'éradiquer la polio dans presque tout le monde et de distribuer des vaccins contre la COVID-19 via l'initiative **COVAX**.
+- Les campagnes de vaccination coordonnées par l'**OMS** et l'**UNICEF** ont fait presque disparaître la polio (le virus sauvage ne circule plus qu'en Afghanistan et au Pakistan) et de distribuer des vaccins contre la COVID-19 via l'initiative **COVAX**.
 - Le programme de la **FAO** et du **PAM** apporte une aide alimentaire aux populations du Sahel touchées par la sécheresse.
-- Grâce à l'**OMVS**, le Sénégal, la Mauritanie, le Mali (et la Guinée) partagent l'eau et l'électricité produits par les barrages : c'est la coopération multilatérale au service du développement.
+- Grâce à l'**OMVS**, le Sénégal, la Mauritanie, le Mali (et la Guinée) partagent l'eau et l'électricité produites par les barrages de Diama et de Manantali : c'est la coopération multilatérale au service du développement.
 :::
 
 ## Les limites de la coopération multilatérale
@@ -145,7 +148,7 @@ Croire que les organisations internationales suppriment les conflits et les iné
 
 :::erreur Les erreurs qui coûtent des points
 1. Confondre **ONU** (Nations unies, 1945, 193 États) et **UA** (Union africaine, 2002, 55 États africains).
-2. Inverser les sièges : l'ONU siège à **New York**, l'UA à **Addis-Abeba**, la CEDEAO a été créée à **Lagos**, l'OMC à **Genève**.
+2. Inverser les sièges : l'ONU siège à **New York**, l'UA à **Addis-Abeba**, la CEDEAO (créée à **Lagos**) à **Abuja**, l'OMC à **Genève**.
 3. Dire que « tous les pays sont égaux au Conseil de sécurité » : les 5 membres permanents ont le **veto**.
 4. Oublier que la CEDEAO regroupe **12 pays d'Afrique de l'Ouest** et non toute l'Afrique.
 :::
@@ -153,7 +156,7 @@ Croire que les organisations internationales suppriment les conflits et les iné
 ## Méthode : présenter une organisation internationale
 
 1. **Création** : année, lieu, fondateurs.
-2. **Membres** : nombre et exemples (y figure-t-il le Sénégal ?).
+2. **Membres** : nombre et exemples (le Sénégal en fait-il partie ?).
 3. **Missions** : ce qu'elle fait concrètement (paix, santé, commerce, financement…).
 4. **Siège** : ville.
 5. **Portée et limites** : ce qu'elle réussit, ce qu'elle ne peut pas faire.
@@ -165,7 +168,7 @@ Croire que les organisations internationales suppriment les conflits et les iné
 ## Ce qu'il faut retenir
 
 - La coopération **multilatérale** réunit **trois États ou plus** à travers une organisation internationale.
-- L'**ONU** (1945, New York, 193 États) est l'organisation universelle ; son **Conseil de sécurité** détient le monopole de la paix et le **droit de veto** appartient aux 5 membres permanents.
+- L'**ONU** (1945, New York, 193 États) est l'organisation universelle ; son **Conseil de sécurité** a la responsabilité principale du maintien de la paix et le **droit de veto** appartient aux 5 membres permanents.
 - Le **FMI** et la **Banque mondiale** (1944, Washington) financent ; l'**OMC** (1995, Genève) organise le commerce.
 - En Afrique : l'**UA** (2002, Addis-Abeba, 55 pays) et la **CEDEAO** (1975, Lagos, 12 pays) ; à Dakar siège l'**OMVS**.
 - Portée : paix, développement, règles communes, aide aux crises. Limites : veto, inégalité des voix, souveraineté, lenteur, conditionnalité.

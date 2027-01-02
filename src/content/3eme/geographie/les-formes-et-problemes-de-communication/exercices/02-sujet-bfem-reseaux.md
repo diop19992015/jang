@@ -22,7 +22,7 @@ Awa et son frère Karim habitent un village de la région de Tambacounda. Chaque
 
 **Analyse de documents (8 points).**
 
-*Document 1.* « Le port de Dakar, situé à l'extrémité occidentale du continent africain, accueille des navires venus d'Europe, d'Amérique et d'Asie. Il traite des conteneurs, des céréales et des produits pétroliers et dessert un arrière-pays qui va de la Gambie au Mali. Un nouveau terminal est en construction à Ndayane pour augmenter sa capacité. »
+*Document 1.* « Le port de Dakar, situé à l'extrémité occidentale du continent africain, accueille des navires venus d'Europe, d'Amérique et d'Asie. Il traite des conteneurs, des céréales et des produits pétroliers et dessert un arrière-pays qui va de la Gambie au Mali. Un nouveau port en eau profonde est en construction à Ndayane pour augmenter sa capacité. »
 (Texte d'entraînement, d'après le Port autonome de Dakar)
 
 *Document 2.* « Ouvert en décembre 2017, l'aéroport international Blaise Diagne, situé à Ndiass à 47 kilomètres de Dakar, a remplacé l'ancien aéroport de Dakar-Yoff. Il reçoit les vols en provenance d'Europe, d'Afrique et du Moyen-Orient et exporte chaque nuit des produits maraîchers et de la pêche vers les marchés européens. »
@@ -48,7 +48,7 @@ Awa et son frère Karim habitent un village de la région de Tambacounda. Chaque
 
 **1. Un réseau de communication (3 pts).**
 
-C'est l'ensemble des **voies** et des **nœuds** qui permettent la circulation des personnes, des marchandises et des informations (1 pt). Voies : routes, voies ferrées, lignes aériennes, voies maritimes, télécommunications (0,5 pt au moins avec un exemple correct). Nœuds : villes, ports, aéroports, gares, antennes (0,5 pt au moins avec un exemple correct). *Exemple attendu : la route nationale (voie) et le port de Dakar (nœud).*
+C'est l'ensemble des **voies** et des **nœuds** qui permettent la circulation des personnes, des marchandises et des informations (1 pt). Voies : routes, voies ferrées, lignes aériennes, voies maritimes, lignes de télécommunications (0,5 pt par voie, 1 pt pour deux). Nœuds : villes, ports, aéroports, gares, antennes (0,5 pt par nœud, 1 pt pour deux). *Exemple attendu : la route nationale (voie) et le port de Dakar (nœud).*
 
 **2. Explication de la baisse des prix (2 pts).**
 
@@ -87,8 +87,8 @@ L'aéroport international Blaise Diagne est situé à **Ndiass**, à environ **4
 
 **10. Dakar, nœud majeur (2 pts).**
 
-Dakar concentre **plusieurs nœuds superposés** : un grand **port** ouvert sur l'Atlantique, un **aéroport international** (AIBD), des **voies ferrées** historiques et de grands **axes routiers** reliant l'ensemble du pays (1 pt). Positionné à l'extrémité occidentale de l'Afrique, il reçoit des navires et avions venus de tous les continents et dessert un vaste arrière-pays (Mali, Gambie, Guinée-Bissau) : il est donc le **porte d'entrée et de sortie** de toute l'Afrique de l'Ouest (1 pt).
+Dakar concentre **plusieurs nœuds superposés** : un grand **port** ouvert sur l'Atlantique, un **aéroport international** (AIBD), des **voies ferrées** historiques et de grands **axes routiers** reliant l'ensemble du pays (1 pt). Positionné à l'extrémité occidentale de l'Afrique, il reçoit des navires et avions venus de tous les continents et dessert un vaste arrière-pays (Mali, Gambie, Guinée-Bissau) : il est donc la **porte d'entrée et de sortie** d'une grande partie de l'Afrique de l'Ouest (1 pt).
 
 :::piege Le piège de l'exercice cartographique
-Ne localise jamais un nœud « au hasard » sur la carte : utilise le **titre**, la **légende** et les **coordonnées**. Ici, l'AIBD est représenté par le symbole d'aéroport à l'est de Dakar, sur l'axe routier vers l'intérieur des terres : c'est à 47 km de la capitale, pas « en plein centre ».
+Ne localise jamais un nœud « au hasard » sur la carte : utilise le **titre**, la **légende** et les **coordonnées**. Ici, l'AIBD est représenté par le symbole d'aéroport au sud-est de Dakar, sur l'axe routier vers l'intérieur des terres : c'est à 47 km de la capitale, pas « en plein centre ».
 :::

@@ -12,7 +12,7 @@ Que désigne le terme « coopération bilatérale » ?
 - [ ] Le commerce mondial libéralisé par l’OMC
 - [x] La coopération directe entre deux États : deux pays signent un accord ensemble
 
-> « Bilatéral » vient de *bis* (deux) : il s’agit bien de l’accord direct entre deux pays, par exemple Sénégal–Chine pour l’autoroute Dakar–Blaise Diagne.
+> « Bilatéral » vient de *bis* (deux) : il s’agit bien de l’accord direct entre deux pays, par exemple Sénégal–Chine pour l’autoroute Ila Touba.
 
 ## Question
 
@@ -34,7 +34,7 @@ Quelle est la différence entre un don et un prêt dans l’aide au développeme
 - [ ] Le don et le prêt sont strictement identiques
 - [x] Le don n’est pas remboursable, tandis que le prêt doit être remboursé avec intérêts
 
-> Le don crée aucune dette ; le prêt s’ajoute à la dette du pays bénéficiaire. C’est pourquoi on distingue soigneusement les deux formes d’aide.
+> Le don ne crée aucune dette ; le prêt s’ajoute à la dette du pays bénéficiaire. C’est pourquoi on distingue soigneusement les deux formes d’aide.
 
 ## Question
 
@@ -112,7 +112,7 @@ Qu'est-ce que l'AGOA, programme des États-Unis ?
 - [ ] Une organisation de l'ONU.
 - [ ] Un programme de bourses en Chine.
 
-> L'AGOA supprime les droits de douane américains sur de nombreux produits venant de pays africains éligibles.
+> Adoptée en 2000, cette loi américaine supprime les droits de douane sur de nombreux produits venant de pays africains éligibles ; c'est une décision des États-Unis, pas un accord négocié entre deux États.
 
 ## Question
 
@@ -156,7 +156,7 @@ Dans quel domaine la France coopère-t-elle traditionnellement avec le Sénégal
 - [ ] La construction de centrales nucléaires.
 - [ ] L'exploitation du pétrole du Golfe.
 
-> La coopération franco-sénégalaise est ancienne : bourses, Institut français, aide technique, santé, défense.
+> La coopération franco-sénégalaise est ancienne : bourses, Institut français, aide technique, santé, financement du TER de Dakar. La France a fermé ses bases militaires au Sénégal en 2025.
 
 ## Question
 
@@ -179,3 +179,47 @@ Un hôpital est construit grâce à un prêt de la Chine. Quelle conséquence po
 - [ ] Le Sénégal quitte la CEDEAO.
 
 > Don et prêt ne sont pas équivalents : seul le don n'a pas à être remboursé.
+
+## Question
+
+Quelle autoroute à péage, inaugurée en 2018, a été financée par un prêt de la Chine ?
+
+- [ ] L'autoroute de l'Avenir Dakar–Diamniadio
+- [x] L'autoroute Ila Touba (Thiès–Touba)
+- [ ] L'autoroute transsaharienne
+- [ ] La route nationale 1
+
+> Construite par une entreprise chinoise grâce à un prêt de l'Exim Bank de Chine, elle illustre une coopération bilatérale qui augmente la dette.
+
+## Question
+
+Le Musée des civilisations noires de Dakar (2018), offert par la Chine, est un exemple :
+
+- [x] De don
+- [ ] De prêt concessionnel
+- [ ] D'aide liée remboursable
+- [ ] De coopération multilatérale
+
+> Un don ne se rembourse pas : il n'ajoute pas de dette, contrairement à l'autoroute Ila Touba, financée par un prêt.
+
+## Question
+
+Quel grand projet de transport la France a-t-elle surtout financé par des prêts ?
+
+- [ ] Le pont de Farafenni
+- [x] Le TER de Dakar (Dakar–Diamniadio)
+- [ ] L'autoroute Ila Touba
+- [ ] Le port de Ndayane
+
+> Mis en service en 2021, le TER a été financé par des prêts de l'Agence française de développement et du Trésor français, avec d'autres bailleurs.
+
+## Question
+
+Quand le Sénégal a-t-il atteint le point d'achèvement de l'initiative PPTE (HIPC) d'allègement de la dette ?
+
+- [ ] En 1960
+- [ ] En 1994
+- [x] En 2004
+- [ ] En 2024
+
+> L'initiative pour les pays pauvres très endettés (PPTE) a fortement réduit la dette du Sénégal, qui a ensuite recommencé à augmenter avec les grands chantiers.

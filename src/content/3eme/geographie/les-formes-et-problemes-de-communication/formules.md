@@ -11,7 +11,7 @@
 :::
 
 :::remarque Le commerce mondial par la mer
-Plus de **80 % du commerce mondial des marchandises** se fait par voie maritime : c'est pourquoi les **ports** sont des nœuds stratégiques du système-monde. Le transport aérien ne transporte qu'une part minuscule en masse, mais une part très importante en **valeur** (produits de luxe, médicaments, fleurs, poisson frais).
+Plus de **80 % du commerce mondial des marchandises** se fait par voie maritime : c'est pourquoi les **ports** sont des nœuds stratégiques du système-monde. Le transport aérien ne transporte qu'une part minuscule en masse, mais une part très importante en **valeur** (produits de luxe, médicaments, électronique, poisson frais).
 :::
 
 ## Les réseaux de télécommunications
@@ -32,7 +32,7 @@ Plus de **80 % du commerce mondial des marchandises** se fait par voie maritime 
 | --- | --- |
 | SAT-3 | l'un des premiers câbles reliant l'Afrique de l'Ouest à l'Europe |
 | ACE (Africa Coast to Europe) | relie le Sénégal à l'Europe et le long de la côte ouest-africaine |
-| Fibre optique terrestre | dessert les grandes villes et les opérateurs (Orange) |
+| Fibre optique terrestre | dessert les grandes villes et les opérateurs (Sonatel-Orange, Yas, Expresso) |
 :::
 
 :::remarque Pourquoi les câbles sous-marins comptent
@@ -44,14 +44,14 @@ Sans câble, pas d'Internet haut débit : tous les flux numériques du Sénégal
 :::formule Nœuds sénégalais
 | Nœud | Type | Caractéristiques |
 | --- | --- | --- |
-| Port de Dakar | port | à l'extrémité occidentale de l'Afrique ; eau profonde, abri ; hub de conteneurs ; hinterland : Sénégal, Mali, Gambie, Guinée-Bissau ; gestion : Port autonome de Dakar ; extension à Ndayane |
+| Port de Dakar | port | à l'extrémité occidentale de l'Afrique ; eau profonde, abri ; hub de conteneurs ; hinterland : Sénégal, Mali, Gambie, Guinée-Bissau ; gestion : Port autonome de Dakar ; nouveau port en eau profonde à Ndayane |
 | Port de Saint-Louis | port | nord du pays, proximité des bancs de pêche |
 | Port de Kaolack | port fluvial | desserte de la zone arachidière |
 | Port de Ziguinchor | port | Casamance, commerce régional avec la Guinée-Bissau |
 | AIBD (Ndiass) | aéroport international | ouvert en décembre 2017 ; remplace Dakar-Yoff (LSS) ; fret maraîcher vers l'Europe |
-| Aéroports régionaux | aéroports | Saint-Louis, Ziguinchor, Kaolack, Cap Skirring, Kédougou, Matam |
+| Aéroports régionaux | aéroports | Saint-Louis, Ziguinchor, Cap Skirring, Kaolack, Tambacounda, Kédougou, Matam |
 | Gare de Dakar | gare ferroviaire | départ de la ligne historique Dakar–Saint-Louis (1885) |
-| TER (Train express régional) | train régional | Dakar–Diamniadio–AIBD, mis en service à partir de 2019 |
+| TER (Train express régional) | train régional | Dakar–Diamniadio, mis en service en décembre 2021 ; prolongement vers l'AIBD en chantier |
 :::
 
 ## Tableau de référence : problèmes des réseaux

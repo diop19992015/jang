@@ -14,18 +14,18 @@ indices:
 
 | Partenaire | Nature de l’aide | Projet / accord phare |
 | --- | --- | --- |
-| Chine | Prêt et réalisation de chantiers | Autoroute à péage Dakar–Blaise Diagne (inaugurée en 2023) |
-| France | Aide technique et financière, formation | Missions d’experts, bourses d’études, coopération sanitaire |
-| États-Unis | Accès au marché et santé | AGOA (exportations vers les États-Unis), PEPFAR (lutte contre le sida) |
-| Maroc | Coopération agricole et bancaire | Semences et produits laitiers (projet Sahel), banques marocaines |
+| Chine | Prêt et réalisation de chantiers | Autoroute à péage Ila Touba (Thiès–Touba, inaugurée en 2018) |
+| France | Aide technique et financière, formation | TER de Dakar (prêts), missions d’experts, bourses d’études |
+| États-Unis | Dons et santé | MCC (dons pour l’électricité), PMI (lutte contre le paludisme) |
+| Maroc | Coopération agricole et bancaire | Engrais (groupe OCP), bourses d’études au Maroc, banques marocaines |
 
 **Document 2 — Texte**
 
-« Les accords bilatéraux permettent de décider rapidement de grands chantiers : deux gouvernements se mettent d’accord, signent, financent et suivent le projet. Mais quand l’aide prend la forme de prêts, la dette du pays bénéficiaire augmente ; et si le pays dépend d’un seul partenaire, celui-ci gagne un poids considérable sur ses choix économiques et politiques. » (d’après un manuel de géographie)
+« Les accords bilatéraux permettent de décider rapidement de grands chantiers : deux gouvernements se mettent d’accord, signent, financent et suivent le projet. Mais quand l’aide prend la forme de prêts, la dette du pays bénéficiaire augmente ; et si le pays dépend d’un seul partenaire, celui-ci gagne un poids considérable sur ses choix économiques et politiques. » (texte composé pour l’exercice)
 
 **Document 3 — Carte**
 
-Carte de l’Afrique de l’Ouest localisant le Sénégal et, par des flèches, les coopérations reçues : flèches depuis la France, la Chine (port de Dakar), les États-Unis et le Maroc, ainsi qu’une flèche vers une organisation régionale (CEDEAO).
+Carte de l’Afrique de l’Ouest localisant le Sénégal et, par des flèches, les coopérations reçues : flèches depuis la France, la Chine, les États-Unis et le Maroc, ainsi qu’une flèche vers une organisation régionale (CEDEAO).
 
 ---
 
@@ -52,17 +52,17 @@ Carte de l’Afrique de l’Ouest localisant le Sénégal et, par des flèches, 
 
 **Définition** : la coopération bilatérale est la coopération **directe entre deux États**, qui signent ensemble un accord d’aide, de projets ou d’échanges, sans passer par une organisation internationale.
 
-Justification : dans chaque cas du tableau, **deux pays seulement** sont en relation : Chine–Sénégal (autoroute), France–Sénégal (formation), États-Unis–Sénégal (AGOA, PEPFAR), Maroc–Sénégal (agriculture). Aucune organisation internationale (ONU, OMC…) n’intervient : c’est bien du bilatéral.
+Justification : dans chaque cas du tableau, **deux pays seulement** sont en relation : Chine–Sénégal (autoroute), France–Sénégal (TER, formation), États-Unis–Sénégal (MCC, santé), Maroc–Sénégal (engrais, banques). Aucune organisation internationale (ONU, OMC…) n’intervient : c’est bien du bilatéral.
 
 **2. Nature de l’aide et conséquences.**
 
-- **Chine → prêt** : le texte du document 2 précise que l’aide peut prendre la forme de **prêts** ; ils doivent être remboursés avec intérêts → la **dette** du Sénégal augmente, en contrepartie d’une autoroute moderne (Dakar–Blaise Diagne) qui désengorge Dakar et soutient l’activité économique.
-- **France → aide technique et financière (bourses, experts)** : l’aide technique (formation, missions d’experts) et les dons ne se remboursent pas directement → **aucune dette** nouvelle, mais transfert de compétences pour le Sénégal.
+- **Chine → prêt** : le texte du document 2 précise que l’aide peut prendre la forme de **prêts** ; ils doivent être remboursés avec intérêts → la **dette** du Sénégal augmente, en contrepartie d’une autoroute moderne (Ila Touba, entre Thiès et Touba) qui raccourcit les trajets et soutient l’activité économique.
+- **France → aide technique et financière** : l’aide technique (formation, missions d’experts, bourses) ne se rembourse pas → **aucune dette** nouvelle et un transfert de compétences ; en revanche, les **prêts** français pour le TER de Dakar, eux, augmentent la dette.
 
 **3. Deux secteurs portés par deux partenaires.**
 
-- **Infrastructures / transport** (Chine : autoroute Dakar–Blaise Diagne).
-- **Formation / éducation** (France : bourses d’études) — réponses acceptées aussi : commerce (États-Unis, AGOA), agriculture (Maroc), santé (États-Unis, PEPFAR).
+- **Infrastructures / transport** (Chine : autoroute Ila Touba).
+- **Formation / éducation** (France : bourses d’études) — réponses acceptées aussi : énergie (États-Unis, MCC), agriculture (Maroc, engrais), santé (États-Unis, lutte contre le paludisme).
 
 **4. Deux avantages.**
 
@@ -82,7 +82,7 @@ La CEDEAO est une **organisation régionale** qui regroupe plusieurs États de l
 
 **8. Rédaction (exemple).**
 
-La coopération bilatérale est une chance pour le Sénégal : les accords directs entre deux États permettent des chantiers rapides, comme l’**autoroute Dakar–Blaise Diagne** financée par la **Chine**, l’accès au marché américain grâce à l’**AGOA** pour les États-Unis, ou les bourses et experts de la **France** ; la coopération agricole avec le **Maroc** apporte semences et produits laitiers. Mais elle présente aussi des risques : une partie de ces aides prend la forme de **prêts** qui alourdissent la **dette**, et si le pays dépendait d’un seul partenaire, celui-ci influencerait ses choix. C’est pourquoi le Sénégal diversifie ses partenaires et complète cette coopération bilatérale par une coopération multilatérale (ONU, CEDEAO).
+La coopération bilatérale est une chance pour le Sénégal : les accords directs entre deux États permettent des chantiers rapides, comme l’**autoroute Ila Touba** financée par la **Chine**, les dons des **États-Unis** (MCC) pour l’électricité, ou le TER, les bourses et les experts de la **France** ; le **Maroc** apporte engrais et formations. Mais elle présente aussi des risques : une partie de ces aides prend la forme de **prêts** qui alourdissent la **dette**, et si le pays dépendait d’un seul partenaire, celui-ci influencerait ses choix. C’est pourquoi le Sénégal diversifie ses partenaires et complète cette coopération bilatérale par une coopération multilatérale (ONU, CEDEAO).
 
 **Barème indicatif (10 points)**
 - Q1 : 2 pts (définition 1,5 pt + justification 0,5 pt)

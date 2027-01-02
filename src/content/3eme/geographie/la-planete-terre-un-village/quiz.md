@@ -12,7 +12,7 @@ demo: false
 - [ ] En 1945, avec la création de l'ONU
 - [ ] En 2015, avec l'accord de Paris
 
-> Si les échanges existent depuis très longtemps, c'est après 1989-1991 (chute du mur de Berlin, effondrement de l'URSS) que les frontières s'ouvrent, que les transports et Internet s'embellissent : la mondialisation entre dans sa phase d'accélération.
+> Si les échanges existent depuis très longtemps, c'est après 1989-1991 (chute du mur de Berlin, effondrement de l'URSS) que les frontières s'ouvrent, que les transports et Internet se développent : la mondialisation entre dans sa phase d'accélération.
 
 ## Question
 
@@ -45,7 +45,7 @@ Quelle réponse internationale a été adoptée en 2015 pour lutter contre le ch
 - [x] L'accord de Paris
 - [ ] Le traité de Maastricht
 
-> L'accord de Paris, adopté en décembre 2015, fixe l'objectif de limiter le réchauffement à +2 °C et finance l'adaptation des pays vulnérables. Kyoto (1997) visait seulement les pays industrialisés ; le plan Marshall (1948) relevait de l'aide européenne d'après-guerre.
+> L'accord de Paris, adopté en décembre 2015, vise à contenir le réchauffement nettement en dessous de +2 °C (si possible +1,5 °C) et finance l'adaptation des pays vulnérables. Kyoto (1997) visait seulement les pays industrialisés ; le plan Marshall (1948) était l'aide américaine à la reconstruction de l'Europe.
 
 ## Question
 
@@ -139,12 +139,12 @@ Pourquoi la COVID-19 illustre-t-elle l'interdépendance du monde ?
 
 Environ combien de personnes vivent hors de leur pays de naissance dans le monde ?
 
-- [ ] $28$ millions
-- [x] $280$ millions
-- [ ] $2{,}8$ milliards
-- [ ] $28$ milliards
+- [ ] $30$ millions
+- [x] $300$ millions
+- [ ] $3$ milliards
+- [ ] $30$ milliards
 
-> Environ $280$ millions de migrants internationaux, soit environ $3{,}5\ \%$ de la population mondiale.
+> L'ONU comptait $304$ millions de migrants internationaux en 2024, soit environ $3{,}7\ \%$ de la population mondiale.
 
 ## Question
 
@@ -178,3 +178,47 @@ Que signifie le sigle ODD, adopté par l'ONU en 2015 ?
 - [ ] Ordre de dépenses diplomatiques
 
 > Les $17$ ODD fixent des objectifs pour 2030 : fin de la pauvreté, éducation, santé, climat…
+
+## Question
+
+Qu'appelle-t-on la « division internationale du travail » ?
+
+- [ ] La répartition des élèves entre les écoles d'un pays
+- [x] La répartition des étapes de production entre les pays (conception, fabrication, assemblage)
+- [ ] L'interdiction de travailler à l'étranger
+- [ ] Le partage des salaires entre tous les pays
+
+> Un téléphone peut être conçu aux États-Unis, assemblé en Asie et fabriqué avec des minerais africains : chaque pays réalise une partie de la production.
+
+## Question
+
+Quelle crise de 2008, partie des États-Unis, illustre l'interdépendance financière du monde ?
+
+- [ ] La pandémie de COVID-19
+- [x] La crise financière née de la faillite de la banque Lehman Brothers
+- [ ] La chute du mur de Berlin
+- [ ] Le choc pétrolier de 1973
+
+> Partie des banques américaines, la crise s'est propagée à toutes les bourses et a provoqué une récession mondiale.
+
+## Question
+
+Quel vaccin l'Institut Pasteur de Dakar produit-il et exporte-t-il dans de nombreux pays ?
+
+- [ ] Le vaccin contre la rougeole uniquement pour le Sénégal
+- [x] Le vaccin contre la fièvre jaune
+- [ ] Aucun vaccin : il ne fait que les importer
+- [ ] Le vaccin contre le paludisme inventé en 1945
+
+> L'Institut Pasteur de Dakar est l'un des rares producteurs du vaccin contre la fièvre jaune reconnus par l'OMS : un exemple de place du Sénégal dans la coopération sanitaire mondiale.
+
+## Question
+
+Parmi ces acteurs, lequel est une organisation non gouvernementale (ONG) ?
+
+- [ ] L'ONU
+- [ ] Le FMI
+- [x] Médecins sans frontières
+- [ ] Le HCR
+
+> Une ONG est une association privée, indépendante des États ; l'ONU, le FMI et le HCR sont des organisations créées par des États.

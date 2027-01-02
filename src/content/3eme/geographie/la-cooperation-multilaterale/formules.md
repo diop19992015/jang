@@ -19,7 +19,7 @@
 | OMVS | Organisation pour la mise en valeur du fleuve Sénégal | 1972 | Dakar | Sénégal, Mauritanie, Mali, Guinée (2006) | eau et électricité du bassin |
 | OMVG | Organisation pour la mise en valeur du fleuve Gambie | 1978 | Dakar | Sénégal, Gambie, Guinée, Guinée-Bissau | gestion du bassin du fleuve Gambie |
 | ABN | Autorité du bassin du Niger | 1964 | Niamey | 9 États | coopération autour du fleuve Niger |
-| COMESA | Communauté des États d'Afrique australe et orientale | 1994 | Lusaka | 21 États | marché commun de l'Est africain |
+| COMESA | Marché commun de l'Afrique orientale et australe | 1994 | Lusaka | 21 États | marché commun de l'Est et du Sud de l'Afrique |
 | SADC | Communauté de développement de l'Afrique australe | 1992 | Gaborone | 16 États | intégration de l'Afrique australe |
 | OPEP | Organisation des pays exportateurs de pétrole | 1960 | Vienne | 12 États | politique pétrolière commune |
 | Ligue arabe | — | 1945 | Le Caire | 22 États | coopération politique et culturelle arabe |
@@ -31,7 +31,7 @@
 | --- | --- | --- |
 | Assemblée générale | tous les États (1 vote = 1 voix) | débats, résolutions, budget |
 | Conseil de sécurité | 15 : 5 permanents (États-Unis, Russie, Chine, France, Royaume-Uni) + 10 non permanents | paix et sécurité ; **droit de veto** des 5 permanents |
-| Secrétariat général | Secrétaire général | exécution des décisions |
+| Secrétariat | Secrétaire général (élu pour 5 ans) | administration, exécution des décisions |
 | ECOSOC | représentants des États | questions économiques, sociales, environnementales |
 | CIJ | 15 juges (La Haye) | différends juridiques entre États |
 :::
@@ -46,7 +46,7 @@ Un seul « non » d'un des 5 membres permanents suffit à bloquer une résolutio
 | Date | Événement |
 | --- | --- |
 | 1944 | Bretton Woods : création du FMI et de la Banque mondiale |
-| 24 octobre 1945 | création de l'ONU (San Francisco) |
+| 24 octobre 1945 | création de l'ONU (Charte signée à San Francisco le 26 juin 1945) |
 | 1947 | GATT, ancêtre de l'OMC |
 | 1963 | création de l'OUA à Addis-Abeba |
 | 1975 | création de la CEDEAO à Lagos |
@@ -64,7 +64,7 @@ Un seul « non » d'un des 5 membres permanents suffit à bloquer une résolutio
 | Organisation | Lien avec le Sénégal |
 | --- | --- |
 | ONU | membre depuis 1960 |
-| UA | membre fondateur (2002, ex-OUA 1963) ; a présidé l'UA en 2016-2017 |
+| UA | membre fondateur (2002, ex-OUA 1963) ; présidence de l'UA en 2022-2023 (Macky Sall) |
 | CEDEAO | membre depuis 1975 |
 | UEMOA | membre ; traité signé à Dakar en 1994 |
 | OMVS / OMVG | **sièges à Dakar** ; le Sénégal héberge les décisions sur les fleuves Sénégal et Gambie |
@@ -73,5 +73,5 @@ Un seul « non » d'un des 5 membres permanents suffit à bloquer une résolutio
 :::
 
 :::remarque Méthode de mémorisation
-Pour chaque organisation, retiens **4 chiffres** : son année, le nombre de membres, son siège, et le nom de l'organe qui décide. Exemple : ONU — 1945, 193 membres, New York, Conseil de sécurité (veto).
+Pour chaque organisation, retiens **4 repères** : son année, le nombre de membres, son siège, et le nom de l'organe qui décide. Exemple : ONU — 1945, 193 membres, New York, Conseil de sécurité (veto).
 :::

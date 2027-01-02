@@ -7,10 +7,10 @@ demo: false
 
 Parmi ces ressources, laquelle est NON renouvelable ?
 
-- [x] Les phosphates de Taiba
+- [x] Les phosphates de Taïba
 - [ ] L'eau du lac de Guiers
 - [ ] Le vent de la côte sahélienne
-- [ ] Les poissons des bancs de la Mauritanie
+- [ ] Les poissons des côtes sénégalaises
 
 > Les phosphates se sont formés il y a des millions d'années et ne se reconstituent pas à l'échelle humaine : c'est une ressource non renouvelable. L'eau, le vent et les poissons sont renouvelables… à condition de ne pas les surexploiter.
 
@@ -178,3 +178,47 @@ Que deviennent les ressources phosphatées de Taïba si on les exploite pendant 
 - [ ] Elles se transforment en pétrole.
 
 > Les phosphates se sont formés en millions d'années : une fois extraits, ils ne se reconstituent pas à l'échelle humaine.
+
+## Question
+
+Qu'appelle-t-on un réseau alimentaire ?
+
+- [ ] Une seule chaîne alimentaire très longue
+- [x] L'ensemble des chaînes alimentaires d'un milieu, reliées entre elles
+- [ ] Le réseau des marchés d'une ville
+- [ ] La liste des plantes cultivées d'un pays
+
+> Une espèce mange souvent plusieurs proies et nourrit plusieurs prédateurs : les chaînes s'entrecroisent et forment un réseau.
+
+## Question
+
+Quelle part de l'eau de la Terre est de l'eau douce ?
+
+- [x] Environ $2{,}5\ \%$
+- [ ] Environ $25\ \%$
+- [ ] Environ $50\ \%$
+- [ ] Environ $97\ \%$
+
+> Près de $97{,}5\ \%$ de l'eau est salée (océans) ; l'eau douce est en grande partie gelée dans les glaciers, et moins de $1\ \%$ est facilement accessible.
+
+## Question
+
+Pourquoi une grande biodiversité renforce-t-elle l'équilibre d'un milieu ?
+
+- [ ] Parce qu'elle empêche la pluie de tomber
+- [x] Parce que si une espèce disparaît, d'autres peuvent la remplacer dans le réseau alimentaire
+- [ ] Parce qu'elle supprime les décomposeurs
+- [ ] Parce qu'elle augmente la quantité de pétrole
+
+> Plus le réseau alimentaire est riche, plus le milieu résiste aux perturbations (sécheresse, maladie, surexploitation d'une espèce).
+
+## Question
+
+Dans le cycle de l'eau, que devient l'eau qui s'infiltre dans le sol ?
+
+- [ ] Elle disparaît définitivement
+- [ ] Elle se transforme en nuages directement
+- [x] Elle alimente les nappes phréatiques, exploitées par les puits et les forages
+- [ ] Elle devient du pétrole
+
+> Les nappes phréatiques (comme celles du Ferlo) sont rechargées par les pluies : si l'on y pompe plus que ce qui s'infiltre, leur niveau baisse.

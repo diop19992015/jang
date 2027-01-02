@@ -20,7 +20,7 @@ indices:
 | Télécommunications | … | … |
 
 **Exercice 2. Classer les affirmations par mode de transport (route, rail, air, mer) :**
-1. « C'est le mode le moins cher pour de très grandes quantités sur longue distance. »
+1. « Il transporte de grandes quantités de matières premières à l'intérieur d'un continent, à faible coût. »
 2. « Il permet d'aller de porte à porte. »
 3. « C'est le mode le plus rapide. »
 4. « Il transporte des conteneurs et du pétrole entre les continents. »
@@ -46,7 +46,7 @@ indices:
 
 **Exercice 2.**
 
-- 1 → **chemin de fer** : grande capacité et coût faible sur longue distance.
+- 1 → **chemin de fer** : grande capacité et coût faible sur longue distance, sur terre (le maritime est encore moins cher, mais entre les continents).
 - 2 → **route** : c'est le seul mode qui assure le porte-à-porte (on charge chez soi et on délivre à la destination exacte).
 - 3 → **transport aérien** : le plus rapide, mais le plus coûteux.
 - 4 → **transport maritime** : les conteneurs et le pétrole circulent par la mer entre les continents (plus de 80 % du commerce mondial des marchandises).
@@ -54,7 +54,7 @@ indices:
 **Exercice 3.**
 
 1. **Faux.** L'AIBD se trouve à **Ndiass**, à environ **47 km au sud-est de Dakar** ; il a ouvert en décembre 2017 et a remplacé l'ancien aéroport de Dakar-Yoff (Léopold Sédar Senghor).
-2. **Vrai.** La ligne Dakar–Saint-Louis, mise en service en 1885, est l'une des plus anciennes d'Afrique de l'Ouest ; le Train express régional (TER) dessert aujourd'hui l'axe Dakar–Diamniadio–AIBD.
+2. **Vrai.** La ligne Dakar–Saint-Louis, mise en service en 1885, est l'une des plus anciennes d'Afrique de l'Ouest ; le Train express régional (TER) dessert depuis 2021 l'axe Dakar–Diamniadio.
 3. **Faux.** Le port de Dakar dessert un vaste **hinterland** : outre le Sénégal, il reçoit et expédie les marchandises du **Mali**, de la **Gambie** et de la **Guinée-Bissau**.
 4. **Vrai.** Ces câbles sous-marins atterrissent sur les côtes sénégalaises et relient le pays à l'Europe et à l'Afrique de l'Ouest : ils portent l'essentiel du haut débit.
 
@@ -62,7 +62,7 @@ indices:
 
 - **Enclavement des espaces ruraux** (pistes coupées en saison des pluies, distance des grands axes) → remède : entretien de la voirie rurale, construction de ponts, ouverture de corridors routiers.
 - **Fracture numérique** (coût des données, réseau mobile faible en zone rurale, électricité instable) → remède : extension des antennes, déploiement de la fibre, électrification, formation au numérique.
-- **État des infrastructures** (routes accidentelles, congestion du port) → remède : réhabilitation des axes, modernisation du port, extension du terminal de Ndayane.
+- **État des infrastructures** (routes dangereuses, congestion du port) → remède : réhabilitation des axes, modernisation du port, nouveau port de Ndayane.
 - **Coût élevé des transports** (billets de train et d'avion chers) → remède : transports en commun de masse, subventions ciblées.
 
 On peut citer aussi la **dépendance technique** (câbles et appareils étrangers) → remède : investissement national et formation des ingénieurs.

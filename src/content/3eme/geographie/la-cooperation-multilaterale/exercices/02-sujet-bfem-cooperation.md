@@ -17,7 +17,7 @@ Sujet de géographie — La coopération multilatérale (20 points).
 Le Sénégal est membre de nombreuses organisations internationales : l'Organisation des Nations unies (ONU), l'Union africaine (UA), la Communauté économique des États de l'Afrique de l'Ouest (CEDEAO), l'Union économique et monétaire ouest-africaine (UEMOA) et le Fonds monétaire international (FMI). Il héberge à Dakar les sièges de l'Organisation pour la mise en valeur du fleuve Sénégal (OMVS) et de l'Organisation pour la mise en valeur du fleuve Gambie (OMVG). En 2004, avec l'appui du FMI et de la Banque mondiale, le Sénégal a bénéficié d'un allègement d'une partie de sa dette dans le cadre de l'initiative en faveur des pays pauvres très endettés (PPTE).
 
 1. Qu'est-ce que la coopération multilatérale ? (2 pts)
-2. Cite, parmi les organisations citées, deux organisations régionales africaines et donner pour chacune son année de création. (2 pts)
+2. Citer, parmi les organisations nommées, deux organisations régionales africaines et donner pour chacune son année de création. (2 pts)
 3. Donner deux avantages pour le Sénégal d'appartenir à ces organisations. (2 pts)
 
 **Analyse de documents (8 points).**
@@ -30,7 +30,7 @@ Le Sénégal est membre de nombreuses organisations internationales : l'Organisa
 
 4. D'après le document 1, quelle est la principale limite du Conseil de sécurité de l'ONU ? (2 pts)
 5. D'après le document 2, quelles sont deux limites des prêts du FMI et de la Banque mondiale ? (2 pts)
-6. Cite deux missions de l'ONU. (2 pts)
+6. Citer deux missions de l'ONU. (2 pts)
 7. À quelle organisation un État doit-il s'adresser pour régler un différend juridique avec un autre État ? (2 pts)
 
 **Exercice cartographique (6 points).**
@@ -62,7 +62,7 @@ Toute réponse pertinente, parmi les suivantes, vaut 1 pt chacune (maximum 2) :
 - accès à des **financements** (prêts et dons de la Banque mondiale, du FMI, de l'UE) pour construire routes, écoles, hôpitaux ;
 - **allègement de la dette** (obtenu en 2004 dans le cadre de la PPTE) qui libère des ressources pour la population ;
 - **aide technique et transferts de connaissances** (experts, formations, échanges scientifiques) ;
-- **voix politique** : le Sénégal participe aux décisions mondiales et régionales (il a présidé l'UA en 2016-2017) ;
+- **voix politique** : le Sénégal participe aux décisions mondiales et régionales (Macky Sall a présidé l'UA en 2022-2023) ;
 - **paix et sécurité régionales** : la CEDEAO et l'UA interviennent pour prévenir les conflits.
 
 **4. Limite du Conseil de sécurité (2 pts).**

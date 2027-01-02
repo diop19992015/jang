@@ -178,3 +178,47 @@ Quel organisme de l'ONU s'occupe des réfugiés ?
 - [ ] La FAO
 
 > Le Haut-Commissariat des Nations unies pour les réfugiés (1950, Genève) protège et aide les personnes forcées de fuir leur pays.
+
+## Question
+
+Quel organe de l'ONU règle les différends juridiques entre États ?
+
+- [ ] L'Assemblée générale
+- [ ] Le Secrétariat
+- [x] La Cour internationale de Justice (CIJ), à La Haye
+- [ ] L'UNESCO
+
+> La CIJ, composée de 15 juges, siège à La Haye (Pays-Bas) et juge les litiges entre États selon le droit international.
+
+## Question
+
+Lors de quelle conférence le FMI et la Banque mondiale ont-ils été créés en 1944 ?
+
+- [ ] La conférence de Berlin
+- [x] La conférence de Bretton Woods
+- [ ] La conférence de Bandung
+- [ ] La conférence de San Francisco
+
+> Réunie aux États-Unis en 1944, la conférence de Bretton Woods a créé le FMI et la Banque mondiale, qui siègent tous deux à Washington.
+
+## Question
+
+Comment s'appelle le projet de monnaie unique de la CEDEAO ?
+
+- [ ] Le franc CFA
+- [ ] Le naira
+- [x] L'ECO
+- [ ] Le dalasi
+
+> L'ECO doit devenir la monnaie commune des pays de la CEDEAO ; le franc CFA est la monnaie actuelle des huit pays de l'UEMOA.
+
+## Question
+
+Quel président sénégalais a présidé l'Union africaine en 2022-2023 ?
+
+- [ ] Léopold Sédar Senghor
+- [ ] Abdou Diouf
+- [x] Macky Sall
+- [ ] Abdoulaye Wade
+
+> La présidence de l'UA change chaque année ; Macky Sall l'a exercée de février 2022 à février 2023.
