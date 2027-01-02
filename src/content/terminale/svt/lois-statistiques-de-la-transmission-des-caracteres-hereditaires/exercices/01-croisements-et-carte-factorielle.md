@@ -11,9 +11,9 @@ indices:
 ## Énoncé
 
 1. Chez le pois, les graines rondes ($R$) sont dominantes sur les graines ridées ($r$). Croiser une lignée pure de graines rondes avec une lignée pure de graines ridées. Donner le génotype et le phénotype de la F1, puis les proportions de la F2.
-2. Un agriculteur possède un mouton de phénotype dominant pour la laine, de génotype inconnu. Comment peut-il savoir s’il est homozygote ou hétérozygote ? Prévoir la descendance dans les deux cas.
+2. Chez le mouton, la laine blanche ($B$) est dominante sur la laine noire ($b$). Un éleveur possède un bélier à laine blanche, de génotype inconnu. Comment peut-il savoir s’il est homozygote ou hétérozygote ? Prévoir la descendance dans les deux cas.
 3. Croisement dihybride : $AaBb \times AaBb$ (gènes indépendants, $A$ > $a$, $B$ > $b$). Donner les proportions phénotypiques de la F2.
-4. Les gènes $A$ et $B$ sont liés sur un chromosome. Sur $500$ descendants de croisement, $40$ sont recombinants. Calculer la distance en centimorgans entre $A$ et $B$.
+4. Les gènes $A$ et $B$ sont liés sur un chromosome. Sur $500$ descendants d’un test-cross, $40$ sont recombinés. Calculer la distance en centimorgans entre $A$ et $B$.
 5. Une carte donne $A \overset{10}{-\!-\!-} B \overset{6}{-\!-\!-} C$. Quelle distance sépare $A$ et $C$ ?
 
 ## Solution
@@ -24,7 +24,7 @@ Les lignées pures donnent $RR \times rr$ : tous les gamètes de l’un portent 
 
 **2. Le test-cross.**
 
-L’agriculteur croise son mâle de phénotype dominant avec une **femelle homozygote récessive** $rr$ (test-cross). Si **tous** les agneaux sont de phénotype dominant, le père était $RR$ ; s’il y a **un agneau ridé sur deux**, le père était $Rr$ : en effet, un hétérozygote $Rr$ produit la moitié de gamètes $r$, qui rencontrent le $r$ maternel et donnent des $rr$ de phénotype ridé. C’est la seule méthode fiable pour révéler un génotype caché.
+L’éleveur croise son bélier blanc avec des **brebis à laine noire**, homozygotes récessives $bb$ (test-cross). Si **tous** les agneaux sont blancs (sur un nombre suffisant de naissances), le bélier est $BB$ ; s’il naît des agneaux noirs (environ **un sur deux**), le bélier est $Bb$ : en effet, un hétérozygote $Bb$ produit la moitié de gamètes $b$, qui rencontrent le $b$ maternel et donnent des agneaux $bb$ noirs. Le test-cross révèle ainsi le génotype caché.
 
 **3. Croisement dihybride.**
 

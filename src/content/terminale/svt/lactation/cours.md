@@ -10,9 +10,8 @@ objectifs:
   - Production et éjection du lait
 ---
 
-:::remarque À quoi ça sert au BAC ?
-Ce chapitre est le prolongement direct de la gestation : il montre comment deux hormones, la prolactine et l’ocytocine, contrôlent la production et l’éjection du lait — un modèle de régulation hormonale par rétroaction. Les sujets demandent d’identifier les hormones, leurs glandes et leurs cibles, d’expliquer le rôle de l’allaitement maternel, et d’interpréter un schéma de la glande mammaire. Au Sénégal, l’allaitement maternel exclusif les six premiers mois est un pilier de la santé infantile : ce chapitre a donc une vraie portée concrète.
-
+:::remarque Objectif du chapitre
+Prolongement de la gestation, ce chapitre montre comment deux hormones, la **prolactine** et l’**ocytocine**, commandent la production et l’éjection du lait grâce à des réflexes neuro-hormonaux déclenchés par la tétée. Il faut savoir nommer ces hormones, leurs glandes et leurs cibles, légender un schéma de la glande mammaire et expliquer les bienfaits de l’allaitement maternel, exclusif pendant les six premiers mois.
 :::
 
 ## La glande mammaire
@@ -30,11 +29,11 @@ La **glande mammaire** est une glande **exocrine** composée de 15 à 20 lobes, 
 :::
 
 :::remarque Une glande sous double contrôle
-L’activité de la glande mammaire dépend de deux hormones hypophysaires :
-- la **prolactine** → **production** du lait ;
-- l’ocytocine → **éjection** du lait.
-Les œstrogènes et la progestérone, eux, préparent la glande pendant la grossesse mais **inhibent** la lactation avant la naissance : c’est pourquoi le lait n’apparaît qu’après l’accouchement.
+L’activité de la glande mammaire dépend de deux hormones libérées par l’hypophyse :
+- la **prolactine** (lobe antérieur) → **production** du lait ;
+- l’**ocytocine** (produite par l’hypothalamus, libérée par le lobe postérieur) → **éjection** du lait.
 
+Les œstrogènes et la progestérone, eux, préparent la glande pendant la grossesse mais **inhibent** la sécrétion du lait avant la naissance : c’est pourquoi le lait n’apparaît qu’après l’accouchement.
 :::
 
 ## Production et éjection du lait
@@ -48,12 +47,13 @@ $$
 La **prolactine** est sécrétée par le **lobe antérieur de l’hypophyse** ; elle agit sur les **alvéoles** qui synthétisent les protéines (caséine), les lipides et le lactose du lait.
 :::
 
-:::remarque Un contrôle par rétroaction négative
-Le **sous-thalamus** (hypothalamus) sécrète un **facteur inhibiteur de la prolactine** (dopamine) qui freine en permanence l’hypophyse. La **tétée** du nourrisson suspend ce frein : la prolactine augmente et le lait se fabrique. C’est pourquoi la demande du bébé règle l’offre : plus il tète, plus il y a de lait.
+:::remarque Un frein levé par la tétée
+L’**hypothalamus** sécrète un **facteur inhibiteur de la prolactine**, la **dopamine**, qui freine en permanence l’hypophyse. La **tétée** du nourrisson lève ce frein : chaque tétée provoque un pic de prolactine et le lait se fabrique. C’est un **réflexe neuro-hormonal** : plus le bébé tète, plus il y a de lait.
+
+S’y ajoute une **régulation locale** : le lait qui s’accumule dans un sein non vidé contient un facteur qui **freine sa propre production** (rétroaction négative). Un sein bien vidé produit davantage, un sein qui reste plein produit moins : la production s’ajuste ainsi à la demande du bébé.
+:::
 
 ### L’éjection : l’ocytocine
-
-:::
 
 :::formule La chaîne de l’éjection
 $$
@@ -62,26 +62,26 @@ $$
 :::
 
 :::formule Production et éjection comparées
-| | **Production** (galactopoïèse) | **Éjection** (réflexe de suck-down) |
+| | **Production** (galactopoïèse) | **Éjection** (réflexe d’éjection) |
 | --- | --- | --- |
 | Hormone | **prolactine** | **ocytocine** |
 | Glande | lobe antérieur de l’hypophyse | hypothalamus → hypophyse postérieure |
 | Cible | alvéoles (synthèse du lait) | cellules **myoépithéliales** (contraction) |
 | Déclencheur | tétée répétée | succion, cris, pensée du bébé |
-| Mode | rétroaction négative (dopamine) | rétroaction positive (afflux d’ocytocine) |
+| Mode | levée du frein dopaminergique à chaque tétée ; frein local par le lait accumulé | réflexe neuro-hormonal, entretenu tant que dure la succion (rétroaction positive) |
 :::
 
 :::exemple Le « lait qui part »
-Une mère entend pleurer son bébé et sent le lait couler sans que celui-ci tète : c’est le **réflexe neuro-humoral**. L’excitation sensorielle (vue, ouïe, contact) déclenche la libération d’**ocytocine**, qui contracte les cellules myoépithéliales. Une montée de lait douloureuse au début de la tétée peut aussi être un excès d’ocytocine : se détendre aide à l’éjection.
+Une mère entend pleurer son bébé et sent le lait couler sans que celui-ci tète : c’est le **réflexe neuro-humoral**. L’excitation sensorielle (vue, ouïe, contact) déclenche la libération d’**ocytocine**, qui contracte les cellules myoépithéliales. À l’inverse, le stress, la douleur ou l’anxiété peuvent freiner la libération d’ocytocine : une mère détendue et soutenue allaite plus facilement.
+:::
 
 ### Les deux phases de la tétée
 
+:::formule Lait de début et lait de fin
+1. **Lait de début** (riche en eau et en lactose) : désaltère le nourrisson.
+2. **Lait de fin** (riche en **lipides**) : plus riche en calories, assure la satiété.
 :::
 
-:::formule Lait de début et lait de fin
-1. **Lait de début** (eau, lactose, sels) : désaltère, rassasie rapidement.
-2. **Lait de fin** (riches en **lipides**) : plus riche en calories, assure la satiété.
-:::
 Pour qu’un nourrisson reçoive tout le lait, il faut lui laisser le **temps de vider un sein** avant de changer : c’est le principe des tétées à la demande.
 
 ## L’allaitement maternel
@@ -93,29 +93,26 @@ Pour qu’un nourrisson reçoive tout le lait, il faut lui laisser le **temps de
 | **Protection infectieuse** | anticorps **IgA** sécrétés dans le lait (et le colostrum) |
 | **Immunité passive** | IgA + macrophages + lysozyme |
 | Résistance aux allergies | flore intestinale favorable, pas de lait de vache précoce |
-| Développement | contact peau à peau, stimulation du mamelon |
+| Développement affectif | contact peau à peau, lien mère-enfant |
 :::
 
 :::remarque Le colostrum
-Les premiers jours, la glande sécrète le **colostrum** : liquide jaunâtre, très riche en **IgA** et en cellules immunitaires, pauvre en volume mais parfaitement adapté au nourrisson. Il « nettoie » le tube digestif et prépare l’intestin — ne pas le jeter est un message de santé publique essentiel.
-
+Les premiers jours, la glande sécrète le **colostrum** : liquide jaunâtre, très riche en **IgA** et en cellules immunitaires, peu abondant mais parfaitement adapté au nourrisson. Il facilite l’évacuation des premières selles (le méconium) et protège l’intestin — ne pas le jeter est un message de santé publique essentiel.
 :::
 
 :::formule Les bienfaits pour la mère
 - Retour plus rapide de l’**utérus** à sa taille (ocytocine : contractions utérines post-partum).
-- **Aménorrhée lactale** : l’allaitement exclusif retarde la réapparition des règles (contraception partielle des premiers mois).
+- **Aménorrhée lactationnelle** : en freinant la sécrétion de GnRH, la prolactine retarde le retour de l’ovulation. Elle n’est une contraception fiable que si trois conditions sont réunies : allaitement exclusif jour et nuit, absence de retour des règles, bébé de moins de 6 mois.
 - Lien mère-enfant, moins de stress.
 - Protection contre certains cancers du sein et de l’ovaire.
 :::
 
 :::erreur Attention
 L’allaitement maternel **exclusif** ne remplace pas tout à long terme : à partir de **6 mois**, l’introduction progressive d’aliments complémentaires devient nécessaire (besoins en fer, en zinc). Et la mère doit **manger et boire suffisamment** : la production de lait consomme de l’énergie ($\approx 500$ kcal/jour). Un traitement médicamenteux passe parfois dans le lait : demander l’avis du médecin.
-
 :::
 
-:::exemple Contexte sénégalais
-Le Sénégal promeut l’**allaitement maternel exclusif les six premiers mois** via les consultations prénatales et les Groupes de soutien aux mères (GSM). Ce message a contribué à faire reculer la diarrhée et la malnutrition infantile. Les obstacles : travail maternel précoce, conseils contradictoires de l’entourage, commercialisation des laits infantiles. Le lait maternel reste le premier vaccin du nourrisson.
-
+:::exemple Promotion de l’allaitement
+Comme l’OMS, le Sénégal recommande l’**allaitement maternel exclusif les six premiers mois** (pas même d’eau), message relayé par les consultations prénatales et postnatales et les agents de santé communautaires. L’allaitement réduit les diarrhées et la malnutrition infantile. Les obstacles : reprise précoce du travail, habitude de donner de l’eau ou des tisanes, conseils contradictoires de l’entourage, publicité pour les laits infantiles.
 :::
 
 ## Composition du lait maternel et sevrage
@@ -126,56 +123,53 @@ Le Sénégal promeut l’**allaitement maternel exclusif les six premiers mois**
 | Composant (pour 100 mL) | Lait maternel | Lait de vache |
 | --- | --- | --- |
 | Énergie | $\approx 65$–$70$ kcal | $\approx 62$ kcal |
-| **Lactose** (glucide) | $\approx 7$ g (plus haut) | $\approx 4,7$ g |
-| **Protéines** totales | $\approx 1$ g | $\approx 3,3$ g (caséine abondante) |
+| **Lactose** (glucide) | $\approx 7$ g (plus haut) | $\approx 4{,}7$ g |
+| **Protéines** totales | $\approx 1$ g | $\approx 3{,}3$ g (caséine abondante) |
 | Caséine / lactosérum | ratio favorable à la digestion | caséine abondante, caillot difficile |
 | Lipides | $\approx 3{,}5$ g, acides gras essentiels | $\approx 3{,}5$ g |
 | Fer, zinc, cuivre | **biodisponibles** (absorption efficace) | peu absorbables |
-| Vitamines | A, D, B12 en quantité suffisante si mère alimentée | souvent ajoutées |
+| Vitamines | A et B12 selon l’alimentation de la mère ; peu de vitamines D et K (le nouveau-né reçoit de la vitamine K à la naissance) | — |
 | **IgA**, lysozyme, macrophages | **présents** | absents |
 :::
 
 :::remarque Pourquoi pas de lait de vache pour un nourrisson ?
-Le lait de vache est conçu pour un **veau** : trop riche en protéines et en caséine, pauvre en fer biodisponible, sans anticorps. Il expose à des hémorragies digestives, à l’anémie et aux allergies. En cas d’impossibilité d’allaiter, seule une **préparation infantile adaptée** (et non le lait de vache directement) peut être proposée, après avis médical.
+Le lait de vache est conçu pour un **veau** : trop riche en protéines et en caséine, pauvre en fer biodisponible, sans anticorps. Il expose à des hémorragies digestives, à l’anémie et aux allergies. En cas d’impossibilité d’allaiter, seule une **préparation infantile adaptée** (et non le lait de vache directement) peut être proposée, après avis médical, préparée avec une eau sûre et un matériel propre.
+:::
 
 ### Le sevrage
 
-:::
-
 :::formule Le rythme du sevrage
-1. **0–6 mois** : allaitement **exclusif** (aucun autre liquide, pas d’eau ajoutée).
+1. **0–6 mois** : allaitement **exclusif** (aucun autre aliment ni liquide, pas même d’eau, sauf médicaments et sels de réhydratation).
 2. **6 mois** : introduction progressive d’aliments **complémentaires** (purées, bouillies locales riches en fer) **tout en continuant** l’allaitement.
-3. **6–24 mois** : allaitement de confort (matin et nuit) + alimentation familiale variée.
+3. **6–24 mois** : poursuite de l’allaitement + alimentation familiale de plus en plus variée.
 4. **Après 2 ans** : sevrage naturel possible, décidé par l’enfant et la mère.
 :::
 
 :::exemple Des compléments locaux adaptés
-Les bouillies sénégalaises peuvent être enrichies : mil, arachide, sésame pour l’énergie et les protéines ; feuilles de moringa, patate douce ou carotte pour la vitamine A ; viande, poisson ou œuf pour le fer. L’**arachide** réduit en poudre est un classique — avec la vigilance habituelle sur l’hygiène et l’allergie.
+Les bouillies sénégalaises peuvent être enrichies : mil, arachide, sésame pour l’énergie et les protéines ; feuilles de moringa, patate douce ou carotte pour la vitamine A ; viande, poisson ou œuf pour le fer. L’**arachide** réduite en poudre est un classique — avec la vigilance habituelle sur l’hygiène et l’allergie.
+:::
 
 ### Les difficultés de l’allaitement
-
-:::
 
 :::formule Les problèmes fréquents et leurs solutions
 | Problème | Cause | Solution |
 | --- | --- | --- |
 | Mamelons douloureux | prise incorrecte du sein (bébé ne prend pas l’aréole) | corriger la **prise** : aréole dans la bouche, menton contre le sein |
-| Montée de lait douloureuse | afflux brutal d’ocytocine | se détendre, tirer un peu de lait avant la tétée |
+| Montée de lait (seins tendus vers le 3e jour) | afflux de lait, tétées trop rares | tétées fréquentes ; tirer un peu de lait avant la tétée si le sein est trop tendu |
 | **Engorgement** | tétées espacées, canaux bouchés | tétées fréquentes, massage, expression douce |
 | **Mastite** | engorgement + infection | poursuivre l’allaitement, avis médical (antibiotique compatible) |
 | Refus du sein | distraction, tétine, douleur | peau à peau, calme, à la demande |
-| Insuffisance de lait | mythe le plus réduite : presque toujours liée à la **tétée insuffisante** | augmenter la fréquence des tétées, repos, alimentation |
+| Insuffisance de lait | souvent ressentie à tort ; presque toujours liée à des **tétées trop rares ou mal faites** | augmenter la fréquence des tétées, corriger la prise, repos, alimentation |
 :::
 
 :::erreur Attention
-L’**insuffisance de lait** est rare : la production suit la demande (rétroaction négative). Le premier réflexe n’est pas d’ajouter de l’eau ou du biberon, mais d’**augmenter les tétées**, de vérifier la prise et de proposer les deux seins. Un arrêt brutal de l’allaitement, lui, provoque réellement une chute de la production — c’est la raison pour laquelle le sevrage doit être **progressif**.
-
+L’**insuffisance de lait** est rare : la production suit la demande (plus le sein est stimulé et vidé, plus il produit). Le premier réflexe n’est pas d’ajouter de l’eau ou du biberon, mais d’**augmenter les tétées**, de vérifier la prise et de proposer les deux seins. Un arrêt brutal de l’allaitement, lui, provoque réellement une chute de la production — c’est la raison pour laquelle le sevrage doit être **progressif**.
 :::
 
 ## Ce qu’il faut retenir
 
 - La **glande mammaire** : lobes → lobules → **alvéoles** (sécrétion) → canaux galactophores → mamelon.
-- **Production** du lait = **prolactine** (lobe antérieur de l’hypophyse), contrôlée en **rétroaction négative** par la dopamine hypothalamique, stimulée par la tétée.
+- **Production** du lait = **prolactine** (lobe antérieur de l’hypophyse), freinée en permanence par la dopamine hypothalamique ; la tétée lève ce frein. Le lait accumulé freine localement sa propre production.
 - **Éjection** du lait = **ocytocine** (hypothalamus → hypophyse postérieure), contraction des cellules **myoépithéliales**, réflexe neuro-humoral à la succion.
 - Œstrogènes et progestérone préparent la glande mais **inhibent** la sécrétion avant la naissance : le lait arrive après l’accouchement.
-- L’allaitement maternel : nutrition, **IgA** (immunité passive), colostrum, retours utérin et aménorrhée lactale ; exclusif jusqu’à **6 mois**, puis aliments complémentaires.
+- L’allaitement maternel : nutrition, **IgA** (immunité passive), colostrum ; pour la mère, retour de l’utérus à sa taille et aménorrhée lactationnelle ; exclusif jusqu’à **6 mois**, puis aliments complémentaires.

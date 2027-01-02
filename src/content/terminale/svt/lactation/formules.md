@@ -11,7 +11,6 @@
 
 :::remarque Le volume du sein n’est pas un indicateur
 Le sein est composé en grande partie de **tissu adipeux** ; ce sont les **alvéoles** qui fabriquent le lait, en nombre indépendant de la taille du sein. Une femme au petit sein produit autant de lait qu’une femme au grand sein, à condition que la stimulation (tétée) soit suffisante.
-
 :::
 
 ## Production et éjection : les deux hormones
@@ -23,7 +22,7 @@ Le sein est composé en grande partie de **tissu adipeux** ; ce sont les **alvé
 | Origine | hypothalamus (facteur inhibiteur : dopamine) → lobe **antérieur** de l’hypophyse | hypothalamus → **hypophyse postérieure** (stockage) |
 | Cible | cellules des **alvéoles** | cellules **myoépithéliales** des alvéoles |
 | Déclencheur | **tétée** prolongée, répétée | **succion**, cris, vue/odeur du bébé |
-| Type de boucle | rétroaction **négative** (dopamine freine) | rétroaction **positive** (afflux d’ocytocine) |
+| Type de contrôle | frein permanent de la **dopamine**, levé par la tétée ; frein local par le lait accumulé | réflexe neuro-hormonal, rétroaction **positive** tant que dure la succion |
 | Effet | synthèse des protéines, lipides, lactose | contraction → lait expulsé dans les canaux |
 | Autres rôles | — | contractions utérines post-partum, lien mère-enfant |
 :::
@@ -33,7 +32,7 @@ Le sein est composé en grande partie de **tissu adipeux** ; ce sont les **alvé
 2. L’hypothalamus **suspend l’inhibition** dopaminergique sur l’hypophyse.
 3. Le **lobe antérieur** libère la **prolactine** dans le sang.
 4. La prolactine se fixe sur les **alvéoles** : synthèse du lait.
-5. Le lait s’accumule : la pression freine à son tour la sécrétion (rétroaction négative).
+5. Si le sein n’est pas vidé, le lait accumulé freine localement sa propre sécrétion (rétroaction négative locale).
 :::
 
 :::formule Schéma légendé — chaîne de l’éjection
@@ -41,14 +40,13 @@ Le sein est composé en grande partie de **tissu adipeux** ; ce sont les **alvé
 2. Message nerveux → **hypothalamus** → **hypophyse postérieure**.
 3. Libération d’**ocytocine** dans le sang.
 4. Ocytocine → **cellules myoépithéliales** → contraction des alvéoles.
-5. Le lait jaillit dans les canaux → **éjection** (réflexe de suture, « let-down »).
+5. Le lait jaillit dans les canaux → **éjection** (réflexe d’éjection).
 :::
 
 :::remarque Les deux phases de la tétée
 - **Lait de début** : aqueux, riche en lactose et sels — désaltère le nourrisson.
 - **Lait de fin** : riche en **lipides** — apporte l’énergie et la satiété.
 Laisser vider complètement un sein avant de proposer l’autre garantit au bébé de recevoir le lait riche en graisses.
-
 :::
 
 ## Les hormones de la grossesse et l’allaitement
@@ -57,8 +55,8 @@ Laisser vider complètement un sein avant de proposer l’autre garantit au béb
 | Hormone | Pendant la grossesse | Après la naissance |
 | --- | --- | --- |
 | **Œstrogènes + progestérone** | développent les canaux et les alvéoles mais **inhibent** la sécrétion | chutent après la délivrance → la lactation **démarre** ($2$–$4$ jours) |
-| **Prolactine** | élevée mais bloquée par les œstrogènes | devient efficace → production du lait |
-| **Ocytocine** | faible effet (col mature) | éjection du lait + contractions utérines |
+| **Prolactine** | élevée mais sans effet, bloquée par les œstrogènes et la progestérone | devient efficace → production du lait |
+| **Ocytocine** | utérus peu sensible (progestérone) jusqu’au terme | éjection du lait + contractions utérines |
 | **HCG** | maintient le corps jaune | disparaît rapidement |
 :::
 
@@ -68,7 +66,7 @@ Laisser vider complètement un sein avant de proposer l’autre garantit au béb
 | Pour l’enfant | Pour la mère |
 | --- | --- |
 | Nutrition complète 6 mois | retour rapide de l’**utérus** (ocytocine) |
-| **IgA** + lysozyme + macrophages : protection infectieuse | **aménorrhée lactale** (contraception partielle) |
+| **IgA** + lysozyme + macrophages : protection infectieuse | **aménorrhée lactationnelle** (contraception fiable seulement sous conditions) |
 | Moins de diarrhées, d’infections respiratoires | moindre risque de cancer du sein et de l’ovaire |
 | Moins d’allergies, meilleure flore intestinale | lien mère-enfant, réduction du stress |
 | Contact peau à peau : développement affectif | consommation énergétique ($\approx 500$ kcal/jour) |
@@ -79,27 +77,24 @@ $$
 \text{jours 1 à 5} : \text{colostrum} = \text{jaunâtre, peu volumineux, riche en IgA et cellules immunitaires}
 $$
 Il prépare l’intestin du nourrisson et le protège des infections : c’est le premier « vaccin » naturel.
-
 :::
 
 :::erreur Erreur fréquente
 « Le lait de la première tétée est mauvais, il faut le jeter. » C’est faux et dangereux : le **colostrum** est le lait le plus adapté au nouveau-né (anticorps, digestibilité). Une autre erreur : donner du lait de vache ou de l’eau sucrée dès la naissance, ce qui expose aux infections et à la diarrhée.
-
 :::
 
-:::exemple Repères au Sénégal
-- Allaitement maternel **exclusif** jusqu’à **6 mois**, puis aliments complémentaires poursuivis jusqu’à **2 ans** et au-delà.
-- Message porté par les consultations prénatales, les Groupes de soutien aux mères et les agents de santé communautaires.
+:::exemple Repères
+- Allaitement maternel **exclusif** jusqu’à **6 mois**, puis allaitement poursuivi avec des aliments complémentaires jusqu’à **2 ans** et au-delà.
+- Mise au sein dans l’heure qui suit la naissance.
 - Allaitement à la demande, jour et nuit, un sein vidé avant l’autre.
-- Éviter les tétines et biberons précoce (confusion du mamelon).
-
+- Éviter les tétines et biberons précoces (ils perturbent la succion).
 :::
 
 ## Repères numériques
 
 :::formule À retenir
 $$
-\text{besoin énergétique} \approx 500\ \mathrm{kcal/jour} \ ;\ \text{allaitement exclusif } 0\text{–}6\ \text{mois} \ ;\ \text{sevrage conseillé } 2\ \text{ans}
+\text{besoin énergétique} \approx 500\ \mathrm{kcal/jour} \ ;\ \text{allaitement exclusif } 0\text{–}6\ \text{mois} \ ;\ \text{allaitement poursuivi jusqu'à } 2\ \text{ans ou plus}
 $$
 $$
 \text{apparition du lait} : 2\text{–}4\ \text{jours après l'accouchement}
@@ -115,6 +110,6 @@ $$
 - **Cellules myoépithéliales** : cellules contractiles entourant les alvéoles.
 - **Colostrum** : premier lait, riche en IgA.
 - **IgA** : anticorps des sécrétions.
-- **Aménorrhée lactale** : absence de règles pendant l’allaitement.
+- **Aménorrhée lactationnelle** : absence de règles pendant l’allaitement.
 - **Réflexe de succion-éjection** : chaîne nerveuse et hormonale de l’éjection.
 - **Sevrage** : arrêt de l’allaitement (progressif, après 6 mois).

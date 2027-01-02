@@ -178,3 +178,47 @@ Quelle observation a conduit Mendel à parler de facteurs héréditaires ?
 - [ ] Les caractères changent selon le climat
 
 > Les facteurs (gènes) ne se mélangent pas : ils se séparent dans les gamètes.
+
+## Question
+
+À quel moment de la méiose se décide l'orientation aléatoire des paires de chromosomes homologues, à l'origine du brassage interchromosomique ?
+
+- [ ] En prophase I
+- [x] En métaphase I
+- [ ] En métaphase II
+- [ ] En télophase II
+
+> Les homologues ainsi orientés se séparent ensuite en anaphase I.
+
+## Question
+
+Un test-cross donne $50\,\%$ de chacun des deux phénotypes parentaux et aucun recombiné. Que peut-on en conclure ?
+
+- [ ] Les gènes sont indépendants
+- [x] Les gènes sont liés et aucun crossing-over ne s'est produit entre eux (liaison totale)
+- [ ] Les deux gènes sont sur des chromosomes différents
+- [ ] L'individu testé est homozygote
+
+> Des gènes indépendants donneraient quatre phénotypes à $25\,\%$ chacun.
+
+## Question
+
+Un taureau de phénotype dominant croisé avec une vache récessive donne 3 veaux, tous de phénotype dominant. Que peut-on conclure ?
+
+- [ ] Le taureau est forcément $AA$
+- [x] Rien de sûr : avec un effectif aussi faible, un taureau $Aa$ peut aussi donner ce résultat
+- [ ] Le taureau est forcément $Aa$
+- [ ] La vache est hétérozygote
+
+> La probabilité d'obtenir 3 descendants dominants avec un taureau $Aa$ est $(1/2)^3 = 1/8$ : il faut un effectif plus grand pour conclure.
+
+## Question
+
+Chez un double hétérozygote à gènes liés $\frac{AB}{ab}$, quels gamètes sont produits en plus grand nombre ?
+
+- [x] $AB$ et $ab$
+- [ ] $Ab$ et $aB$
+- [ ] Les quatre types en parts égales
+- [ ] Uniquement $AB$
+
+> Ce sont les gamètes parentaux ; $Ab$ et $aB$, minoritaires, sont issus de crossing-over.

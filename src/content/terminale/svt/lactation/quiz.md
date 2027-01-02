@@ -111,7 +111,7 @@ Pourquoi la production de lait augmente-t-elle avec la fréquence des tétées ?
 - [ ] Parce que les tétées font grossir les seins
 - [ ] Parce que la mère boit plus
 
-> Plus le bébé tète, plus la glande produit.
+> Chaque tétée lève le frein exercé par la dopamine sur l'hypophyse : plus le bébé tète, plus la glande produit.
 
 ## Question
 
@@ -144,7 +144,7 @@ Pourquoi l'allaitement retarde-t-il souvent le retour des règles ?
 - [ ] Parce que l'utérus est absent
 - [ ] Parce que le bébé consomme les ovules
 
-> C'est l'aménorrhée de lactation, qui n'est pas une contraception fiable à elle seule.
+> C'est l'aménorrhée lactationnelle : elle n'est une contraception fiable que si l'allaitement est exclusif jour et nuit, sans retour des règles, et pendant les 6 premiers mois.
 
 ## Question
 
@@ -178,3 +178,47 @@ Quel type de rétroaction gouverne le réflexe d'éjection du lait ?
 - [ ] Une régulation par l'insuline
 
 > Le réflexe s'arrête quand le bébé cesse de téter.
+
+## Question
+
+Quelle substance, sécrétée par l'hypothalamus, freine en permanence la sécrétion de prolactine ?
+
+- [ ] L'ocytocine
+- [x] La dopamine
+- [ ] L'insuline
+- [ ] La progestérone
+
+> La tétée diminue cette sécrétion de dopamine : l'hypophyse libère alors un pic de prolactine.
+
+## Question
+
+Pourquoi conseille-t-on de bien vider un sein avant de proposer l'autre ?
+
+- [ ] Parce que le lait de début est dangereux
+- [x] Parce que le lait de fin, riche en lipides, apporte l'énergie, et qu'un sein vidé produit davantage
+- [ ] Parce que le second sein ne produit pas de lait
+- [ ] Pour arrêter la lactation
+
+> Le lait resté dans un sein plein freine localement sa propre production.
+
+## Question
+
+Que doit recevoir un bébé de 0 à 6 mois, selon les recommandations de l'OMS ?
+
+- [ ] Du lait maternel et de l'eau
+- [x] Uniquement du lait maternel, sans eau ni autre aliment
+- [ ] Du lait de vache dilué
+- [ ] Des bouillies dès le 2e mois
+
+> Le lait maternel couvre tous ses besoins, y compris en eau ; les aliments complémentaires commencent à 6 mois.
+
+## Question
+
+Pourquoi ne faut-il pas donner de lait de vache à un nourrisson ?
+
+- [ ] Parce qu'il est trop pauvre en protéines
+- [x] Parce qu'il est trop riche en protéines et en caséine, pauvre en fer bien absorbé et dépourvu d'anticorps
+- [ ] Parce qu'il contient trop d'IgA
+- [ ] Parce qu'il ne contient pas de lactose
+
+> Il expose à l'anémie, aux allergies et à des troubles digestifs ; à défaut d'allaitement, on utilise une préparation infantile.
