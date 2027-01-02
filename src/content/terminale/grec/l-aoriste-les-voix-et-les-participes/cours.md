@@ -11,8 +11,8 @@ objectifs:
   - Faire l'analyse complète d'un participe (mode, voix, temps, cas, genre, nombre)
 ---
 
-:::remarque À quoi ça sert au BAC ?
-Au BAC 2026, trois questions sur neuf points de grammaire portaient sur l'aoriste et les participes : « analyse complète d'ἐρωτηθείς », « mode, temps, voix de θαυμάσας ». Le récit grec (Hérodote, Xénophon, Plutarque) est rempli d'aoristes et de participes : sans eux, pas de version.
+:::remarque Objectif du chapitre
+Reconnaître et analyser l'aoriste et les participes. Au BAC 2026, trois questions sur neuf points de grammaire portaient sur l'aoriste et les participes : « analyse complète d'ἐρωτηθείς », « mode, temps, voix de θαυμάσας ». Le récit grec (Hérodote, Xénophon, Plutarque) est rempli d'aoristes et de participes : sans eux, pas de version.
 :::
 
 ## L'aoriste : le temps du récit

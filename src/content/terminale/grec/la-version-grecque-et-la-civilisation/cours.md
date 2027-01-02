@@ -11,8 +11,8 @@ objectifs:
   - Expliquer la conception grecque du bonheur et situer les grands repères de la civilisation grecque
 ---
 
-:::remarque À quoi ça sert au BAC ?
-L'épreuve de grec (3 heures, coefficient 5) note : **traduction du texte entier** 6 points, **thème** 3 points, **grammaire** 9 points, **civilisation** 2 points. Le texte de 2026 racontait la rencontre de Solon et de Crésus (Hérodote) et la question de civilisation demandait : « C'est quoi le bonheur dans ce passage ? »
+:::remarque Objectif du chapitre
+Savoir traduire un texte grec, faire un petit thème et répondre à une question de civilisation. L'épreuve de grec du BAC (3 heures, coefficient 5) note : **traduction du texte entier** 6 points, **thème** 3 points, **grammaire** 9 points, **civilisation** 2 points. Le texte de 2026 racontait la rencontre de Solon et de Crésus (Hérodote) et la question de civilisation demandait : « C'est quoi le bonheur dans ce passage ? »
 :::
 
 ## La version grecque en six étapes
