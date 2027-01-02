@@ -15,7 +15,8 @@ $$
 \lim_{x \to a} x = a, \qquad
 \lim_{x \to a} x^n = a^n, \qquad
 \lim_{x \to 0} \frac{\sin x}{x} = 1, \qquad
-\lim_{x \to 0} \frac{e^x - 1}{x} = 1
+\lim_{x \to 0} \frac{e^x - 1}{x} = 1, \qquad
+\lim_{x \to 0} \frac{\ln(1 + x)}{x} = 1
 $$
 :::
 
@@ -31,7 +32,7 @@ $$
 :::
 
 :::remarque Formes indéterminées
-$\dfrac{0}{0}$ : factoriser ou conjuguer. $\infty - \infty$ : réduire au même dénominateur. $\dfrac{\infty}{\infty}$ : diviser numérateur et dénominateur par la plus forte puissance. On ne « calcule » jamais une forme indéterminée telle quelle.
+$\dfrac{0}{0}$ : factoriser ou conjuguer. $\infty - \infty$ : factoriser par le terme prépondérant, réduire au même dénominateur ou conjuguer. $\dfrac{\infty}{\infty}$ : diviser numérateur et dénominateur par la plus forte puissance. $0 \times \infty$ : transformer en quotient. On ne « calcule » jamais une forme indéterminée telle quelle.
 :::
 
 ## Asymptotes
@@ -50,6 +51,10 @@ $$
 
 :::formule Asymptote oblique
 $$
+y = mx + b \text{ asymptote en } +\infty \iff \lim_{x \to +\infty} \big(f(x) - (mx + b)\big) = 0
+$$
+
+$$
 \lim_{x \to +\infty} \frac{f(x)}{x} = m \neq 0 \quad \text{et} \quad \lim_{x \to +\infty} \big(f(x) - mx\big) = b
 \;\Longrightarrow\; y = mx + b
 $$
@@ -61,16 +66,25 @@ Chercher les valeurs d'exclusion du domaine (verticales) puis les deux limites �
 
 ## Fonctions composées
 
-:::formule Théorème d'acheminement
+:::formule Limite d'une composée
 $$
-\lim_{x \to a} f(x) = L \;\text{ et }\; g \text{ continue en } L
+\lim_{x \to a} f(x) = L \;\text{ et }\; \lim_{X \to L} g(X) = c
 \;\Longrightarrow\;
-\lim_{x \to a} g\big(f(x)\big) = g(L)
+\lim_{x \to a} g\big(f(x)\big) = c
+$$
+
+Si $L$ est réel et $g$ continue en $L$ : $c = g(L)$.
+:::
+
+:::formule Comparaison
+$$
+g \leq f \leq h \text{ et } \lim g = \lim h = \ell \;\Longrightarrow\; \lim f = \ell ; \qquad
+f \geq g \text{ et } \lim g = +\infty \;\Longrightarrow\; \lim f = +\infty
 $$
 :::
 
 :::remarque Attention
-Le théorème ne s'applique pas si $g$ n'est pas continue en $L$, ou si $L$ est infini sans étude du comportement de $g$ à l'infini. Exemple : $\lim\limits_{x \to 0} \sin\!\left(\dfrac{1}{x}\right)$ n'existe pas.
+Si $g$ n'a pas de limite en $L$, on ne peut pas conclure. Exemple : $\lim\limits_{x \to 0^+} \sin\!\left(\dfrac{1}{x}\right)$ n'existe pas, car $\sin$ n'a pas de limite en $+\infty$.
 :::
 
 ## Continuité
@@ -96,7 +110,14 @@ Si $f$ et $g$ sont continues en $a$ : $f \pm g$, $f \cdot g$, $\dfrac{f}{g}$ ($g
 :::
 
 :::remarque Fonction morceau par morceau
-Au point de jonction $a$ : calculer $\lim\limits_{x \to a} f(x)$ ; la fonction est continue en $a$ si et seulement si cette limite vaut $f(a)$. C'est ainsi qu'on détermine une constante inconnue.
+Au point de jonction $a$ : calculer les limites à gauche et à droite en $a$ ; la fonction est continue en $a$ si et seulement si elles sont égales à $f(a)$. C'est ainsi qu'on détermine une constante inconnue.
+:::
+
+:::formule Prolongement par continuité
+$$
+f \text{ non définie en } a, \;\; \lim_{x \to a} f(x) = \ell \in \mathbb{R}
+\;\Longrightarrow\; g(a) = \ell,\; g = f \text{ ailleurs : } g \text{ continue en } a
+$$
 :::
 
 ## Théorème des valeurs intermédiaires
@@ -115,7 +136,14 @@ f \text{ continue sur } [a\,;\,b] \;\text{ et }\; f(a) \times f(b) < 0
 $$
 :::
 
-:::formule Weierstrass
+:::formule Théorème de la bijection
+$$
+f \text{ continue et strictement monotone sur } I
+\;\Longrightarrow\; \forall k \in f(I),\; f(x) = k \text{ a une unique solution dans } I
+$$
+:::
+
+:::formule Fonction continue sur un segment
 Une fonction continue sur un intervalle fermé borné $[a\,;\,b]$ y admet un **minimum** et un **maximum** (atteints).
 :::
 

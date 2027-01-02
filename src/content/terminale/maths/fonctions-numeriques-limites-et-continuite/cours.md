@@ -15,7 +15,7 @@ source: https://samacours.com/programmes/terminale/mathematiques
 ---
 
 :::remarque À quoi ça sert au BAC ?
-Les limites et la continuité sont le socle de toute question d'étude de fonction : elles permettent de justifier les asymptotes, de résoudre les formes indéterminées, de conclure à l'existence d'une solution d'une équation grâce au théorème des valeurs intermédiaires et de construire le prolongement d'une fonction. Une question sur deux d'énoncé long en contient un morceau.
+Les limites et la continuité sont le socle de toute question d'étude de fonction : elles permettent de justifier les asymptotes, de résoudre les formes indéterminées, de conclure à l'existence d'une solution d'une équation grâce au théorème des valeurs intermédiaires et de prolonger une fonction par continuité.
 :::
 
 ## Rappels sur la limite d'une fonction
@@ -33,8 +33,27 @@ Si $\lim\limits_{x \to a} f(x) = \ell$ et $\lim\limits_{x \to a} g(x) = m$ (limi
 - $\lim\limits_{x \to a} \big(f^n\big)(x) = \ell^n$.
 :::
 
+:::definition Limites infinies, limites à gauche et à droite
+- $\lim\limits_{x \to a} f(x) = +\infty$ : $f(x)$ devient aussi grand qu'on veut quand $x$ se rapproche de $a$.
+- Limite **à droite** ($x \to a^+$, avec $x > a$) et **à gauche** ($x \to a^-$, avec $x < a$) : $f$ admet une limite en $a$ si et seulement si ses limites à gauche et à droite existent et sont égales. Exemple : $\lim\limits_{x \to 0^-} \dfrac1x = -\infty$ et $\lim\limits_{x \to 0^+} \dfrac1x = +\infty$, donc $\dfrac1x$ n'a pas de limite en $0$.
+:::
+
+:::formule Opérations avec des limites infinies
+Avec $\ell$ réel :
+
+| Limite de $f$ | Limite de $g$ | Limite de $f + g$ | Limite de $f \times g$ |
+| --- | --- | --- | --- |
+| $\ell$ | $+\infty$ | $+\infty$ | $+\infty$ si $\ell > 0$, $-\infty$ si $\ell < 0$ |
+| $+\infty$ | $+\infty$ | $+\infty$ | $+\infty$ |
+| $-\infty$ | $-\infty$ | $-\infty$ | $+\infty$ |
+| $+\infty$ | $-\infty$ | **forme indéterminée** | $-\infty$ |
+| $0$ | $\pm\infty$ | $\pm\infty$ | **forme indéterminée** |
+
+Quotient : si $g \to \pm\infty$ et $f \to \ell$, alors $\dfrac{f}{g} \to 0$ ; si $g \to 0$ en gardant un signe constant et $f \to \ell \neq 0$, alors $\dfrac{f}{g} \to \pm\infty$ (règle des signes).
+:::
+
 :::remarque Limites à l'infini
-Les mêmes propriétés valent quand $x \to +\infty$ ou $x \to -\infty$. Pour un quotient de polynômes, on compare les **degrés** :
+Les mêmes propriétés valent quand $x \to +\infty$ ou $x \to -\infty$. En $\pm\infty$, un **polynôme** a la même limite que son terme de plus haut degré : $\lim\limits_{x \to -\infty} (-2x^3 + x) = \lim\limits_{x \to -\infty} (-2x^3) = +\infty$. Pour un quotient de polynômes, on compare les **degrés** :
 
 $$
 \lim_{x \to +\infty} \frac{a_n x^n + \dots}{b_p x^p + \dots} =
@@ -44,12 +63,21 @@ $$
 \pm \infty & \text{si } n > p
 \end{cases}
 $$
+
+(dans le dernier cas, le signe est celui de $\dfrac{a_n}{b_p}$ ; en $-\infty$, il dépend aussi de la parité de $n - p$ : c'est la limite de $\dfrac{a_n}{b_p}x^{n-p}$.)
+:::
+
+:::formule Théorèmes de comparaison
+- **Théorème des gendarmes** : si $g(x) \leq f(x) \leq h(x)$ au voisinage de $a$ et si $g$ et $h$ ont la même limite $\ell$ en $a$, alors $\lim\limits_{x \to a} f(x) = \ell$.
+- **Minoration** : si $f(x) \geq g(x)$ et $\lim g = +\infty$, alors $\lim f = +\infty$. **Majoration** : si $f(x) \leq h(x)$ et $\lim h = -\infty$, alors $\lim f = -\infty$.
+
+Exemple : pour $x > 0$, $-\dfrac1x \leq \dfrac{\sin x}{x} \leq \dfrac1x$, donc $\lim\limits_{x \to +\infty} \dfrac{\sin x}{x} = 0$.
 :::
 
 ## Résoudre une forme indéterminée
 
 :::definition Forme indéterminée
-Une expression qui, telle quelle, ne permet pas de conclure : $\dfrac{0}{0}$, $\infty - \infty$, $0 \times \infty$. Le cas central au BAC est $\dfrac{0}{0}$ quand $x \to a$.
+Une expression qui, telle quelle, ne permet pas de conclure : $\dfrac{0}{0}$, $\dfrac{\infty}{\infty}$, $\infty - \infty$, $0 \times \infty$. Le cas central au BAC est $\dfrac{0}{0}$ quand $x \to a$ ; pour $\dfrac{\infty}{\infty}$ ou $\infty - \infty$ en $\pm\infty$, on **factorise par le terme prépondérant**.
 :::
 
 :::methode Méthode face à $\dfrac{0}{0}$
@@ -96,13 +124,13 @@ La droite $y = \ell$ est asymptote horizontale si $\lim\limits_{x \to +\infty} f
 :::
 
 :::definition Asymptote oblique
-Si
+La droite $y = mx + b$ ($m \neq 0$) est asymptote oblique de $\mathcal{C}_f$ en $+\infty$ si
 
 $$
-\lim_{x \to +\infty} \frac{f(x)}{x} = m \neq 0 \qquad \text{et} \qquad \lim_{x \to +\infty} \big(f(x) - m x\big) = b,
+\lim_{x \to +\infty} \big(f(x) - (mx + b)\big) = 0 .
 $$
 
-alors la droite $y = m x + b$ est asymptote oblique de $\mathcal{C}_f$ en $+\infty$.
+**Méthode pour trouver $m$ et $b$** : si $\lim\limits_{x \to +\infty} \dfrac{f(x)}{x} = m \neq 0$ et $\lim\limits_{x \to +\infty} \big(f(x) - m x\big) = b$ (réel), alors $y = mx + b$ est asymptote oblique en $+\infty$. Le signe de $f(x) - (mx + b)$ donne la **position** de la courbe par rapport à l'asymptote. Même chose en $-\infty$.
 :::
 
 :::methode Rechercher toutes les asymptotes de $f(x) = \dfrac{2x^2+1}{x-1}$
@@ -117,20 +145,22 @@ Si $\lim\limits_{x \to +\infty} f(x) = 5$, l'asymptote est la droite **horizonta
 
 ## Limite d'une fonction composée
 
-:::formule Théorème d'acheminement
-Soit $f$ une fonction telle que $\lim\limits_{x \to a} f(x) = L$, et $g$ une fonction **continue en $L$**. Alors :
+:::formule Théorème (limite d'une composée)
+Soient $a$, $L$, $c$ des réels ou $\pm\infty$. Si
 
 $$
-\lim_{x \to a} g\big(f(x)\big) = g\Big(\lim_{x \to a} f(x)\Big) = g(L).
+\lim_{x \to a} f(x) = L \qquad \text{et} \qquad \lim_{X \to L} g(X) = c, \qquad \text{alors} \qquad \lim_{x \to a} g\big(f(x)\big) = c .
 $$
+
+Cas particulier : si $L$ est réel et $g$ est **continue en $L$**, alors $\lim\limits_{x \to a} g\big(f(x)\big) = g(L)$.
 :::
 
-:::remarque Cas des limites à l'infini
-Si $\lim\limits_{x \to a} f(x) = +\infty$ et que $g$ est définie sur un voisinage de $+\infty$, on regarde le comportement de $g$ en $+\infty$ :
+:::remarque Cas des limites infinies
+On pose $X = f(x)$ et on regarde le comportement de $g$ quand $X$ tend vers $L$ :
 
 $$
-\lim_{x \to 0^+} \frac{1}{\sqrt{x}} = +\infty, \qquad
-\lim_{x \to +\infty} e^{-x} = 0.
+\lim_{x \to 0^+} \frac{1}{\sqrt{x}} = +\infty \;\; (X = \sqrt{x} \to 0^+), \qquad
+\lim_{x \to +\infty} e^{-x^2} = 0 \;\; (X = -x^2 \to -\infty \text{ et } e^X \to 0).
 $$
 :::
 
@@ -147,7 +177,7 @@ Calculer $\lim\limits_{x \to +\infty} \dfrac{e^x}{x}$ : $e^x \to +\infty$ et $x 
 :::
 
 :::erreur Composée mal maîtrisée
-$\lim\limits_{x \to 0} \sin\!\left(\dfrac{1}{x}\right)$ **n'existe pas** : $\dfrac{1}{x}$ oscille sans fin entre $-\infty$ et $+\infty$, la composée oscille entre $-1$ et $1$. Le théorème d'acheminement exige une limite $L$ **finie** et une fonction $g$ continue en $L$.
+$\lim\limits_{x \to 0^+} \sin\!\left(\dfrac{1}{x}\right)$ **n'existe pas** : $X = \dfrac{1}{x}$ tend vers $+\infty$, mais $\sin X$ n'a **pas de limite** en $+\infty$ (elle oscille entre $-1$ et $1$). Le théorème de composition exige que la fonction extérieure ait une limite en $L$.
 :::
 
 ## Continuité
@@ -169,11 +199,11 @@ Les fonctions usuelles sont continues sur tout leur domaine : polynômes ($\math
 :::
 
 :::formule Opérations conservent la continuité
-Si $f$ et $g$ sont continues en $a$, alors $f \pm g$, $f \times g$, $\dfrac{f}{g}$ (si $g(a) \neq 0$) et $g \circ f$ (si $f(a)$ est dans le domaine de $g$) sont continues en $a$.
+Si $f$ et $g$ sont continues en $a$, alors $f \pm g$, $f \times g$ et $\dfrac{f}{g}$ (si $g(a) \neq 0$) sont continues en $a$. Si $f$ est continue en $a$ et $g$ continue en $f(a)$, alors $g \circ f$ est continue en $a$. Une fonction **dérivable** en $a$ est continue en $a$ (la réciproque est fausse : $x \mapsto |x|$ en $0$).
 :::
 
 :::methode Prouver la continuité d'une fonction rationnelle
-1. Déterminer le domaine $D$ (exclure les racines et les zéros du dénominateur).
+1. Déterminer le domaine $D$ (exclure les zéros du dénominateur).
 2. Pour tout $a \in D$ : écrire $\lim\limits_{x \to a} f(x)$, remplacer $x$ par $a$ (licite car le dénominateur ne s'annule pas).
 3. Conclure : la limite vaut $f(a)$, donc $f$ est continue en $a$, donc sur $D$.
 :::
@@ -188,6 +218,10 @@ k & \text{si } x = 2
 $$
 
 Pour $x \neq 2$, $f(x) = x+2$, donc $\lim\limits_{x \to 2} f(x) = 4$. La fonction est continue en $2$ si et seulement si $k = 4$.
+:::
+
+:::definition Prolongement par continuité
+Si $f$ n'est pas définie en $a$ mais admet en $a$ une limite **finie** $\ell$, la fonction $g$ définie par $g(x) = f(x)$ pour $x \neq a$ et $g(a) = \ell$ est continue en $a$ : c'est le **prolongement par continuité** de $f$ en $a$. Exemple : $x \mapsto \dfrac{\sin x}{x}$ se prolonge en $0$ par la valeur $1$.
 :::
 
 ## Théorème des valeurs intermédiaires
@@ -220,8 +254,14 @@ Posons $f(x) = x^3 + x - 1$, polynôme donc continue sur $\mathbb{R}$.
 Dire « $f(0) < 0 < f(1)$ donc il y a une solution » **sans** avoir vérifié la continuité est une faute. Exemple : la fonction qui vaut $-1$ en $0$, $1$ en $1$ et $0$ ailleurs n'est pas continue et peut « sauter » la valeur $0$ sans jamais l'atteindre.
 :::
 
-:::remarque Corollaire : existence d'un extremum
-Si $f$ est continue sur $[a\,;\,b]$ (compact), elle y admet un **minimum** et un **maximum** : ils sont atteints. C'est le théorème de Weierstrass, souvent invoqué pour justifier l'existence d'un extremum dans un problème d'optimisation.
+:::formule Théorème de la bijection
+Si $f$ est **continue** et **strictement monotone** sur un intervalle $I$, alors $f$ réalise une **bijection** de $I$ sur l'intervalle $f(I)$ : pour tout $k \in f(I)$, l'équation $f(x) = k$ a **une unique** solution dans $I$.
+
+Pour $I = [a\,;\,b]$ et $f$ croissante, $f(I) = [f(a)\,;\,f(b)]$ ; pour $I = \,]a\,;\,b[$, $f(I) = \,\big]\lim\limits_{a} f\,;\,\lim\limits_{b} f\big[$ (bornes inversées si $f$ est décroissante).
+:::
+
+:::remarque Fonction continue sur un segment
+L'image d'un intervalle par une fonction continue est un intervalle. Si $f$ est continue sur $[a\,;\,b]$, elle y admet un **minimum** et un **maximum**, qui sont atteints : l'image de $[a\,;\,b]$ est un segment $[m\,;\,M]$.
 :::
 
 ## Ce qu'il faut retenir
@@ -229,6 +269,8 @@ Si $f$ est continue sur $[a\,;\,b]$ (compact), elle y admet un **minimum** et un
 - Une limite se calcule **après** une simplification algébrique : face à $\dfrac{0}{0}$, factoriser ou conjuguer.
 - À $+\infty$, pour un quotient de polynômes, comparer les **degrés**.
 - **Asymptotes** : verticale $x = a$ si $f \to \pm\infty$ ; horizontale $y = \ell$ si limite finie à l'infini ; oblique $y = mx+b$ si $\dfrac{f(x)}{x} \to m \neq 0$ et $f(x) - mx \to b$.
-- **Composée** : si $f \to L$ et $g$ est continue en $L$, alors $g \circ f \to g(L)$.
+- **Comparaison** : gendarmes pour une limite finie, minoration ou majoration pour une limite infinie.
+- **Composée** : si $f \to L$ et $g(X) \to c$ quand $X \to L$, alors $g \circ f \to c$ ; si $g$ est continue en $L$, $c = g(L)$.
+- **Prolongement par continuité** : limite finie en un point où $f$ n'est pas définie.
 - **Continuité** en $a$ : $\lim\limits_{x \to a} f(x) = f(a)$ ; les sommes, produits, quotients et composées de fonctions continues restent continues.
-- **TVI** : $f$ continue sur $[a\,;\,b]$ et $k$ entre $f(a)$ et $f(b)$ $\Rightarrow$ $\exists\, c \in [a\,;\,b]$ tel que $f(c) = k$ ; la monotonie donne l'unicité.
+- **TVI** : $f$ continue sur $[a\,;\,b]$ et $k$ entre $f(a)$ et $f(b)$ $\Rightarrow$ $\exists\, c \in [a\,;\,b]$ tel que $f(c) = k$ ; la stricte monotonie donne l'unicité (théorème de la bijection).

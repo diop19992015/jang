@@ -1,13 +1,13 @@
 ## Produit vectoriel
 
 :::formule Définition
-$\vec{u} \wedge \vec{v}$ est le unique vecteur orthogonal à $\vec{u}$ et $\vec{v}$ tel que
+Si $\vec{u}$ et $\vec{v}$ ne sont pas colinéaires, $\vec{u} \wedge \vec{v}$ est l'unique vecteur orthogonal à $\vec{u}$ et $\vec{v}$ tel que
 
 $$
 \|\vec{u} \wedge \vec{v}\| = \|\vec{u}\| \, \|\vec{v}\| \, |\sin \theta|
 $$
 
-et $(\vec{u}, \vec{v}, \vec{u} \wedge \vec{v})$ est un triplet direct.
+et $(\vec{u}, \vec{v}, \vec{u} \wedge \vec{v})$ est un triplet direct ; s'ils sont colinéaires, $\vec{u} \wedge \vec{v} = \vec{0}$.
 :::
 
 :::formule Calcul dans un repère
@@ -87,7 +87,7 @@ $$
 :::
 
 :::remarque Coplanarité de quatre points
-$A$, $B$, $C$, $D$ coplanaires $\iff [\vec{AB}, \vec{AC}, \vec{AD}] = 0$. Vérifier aussi les cas dégénés (trois points alignés).
+$A$, $B$, $C$, $D$ coplanaires $\iff [\vec{AB}, \vec{AC}, \vec{AD}] = 0$. Le cas où trois des points sont alignés est inclus (les quatre points sont alors toujours coplanaires).
 :::
 
 ## Plans de l'espace
@@ -117,12 +117,22 @@ $$
 $$
 :::
 
+:::formule Distance d'un point $M$ à une droite $(A, \vec{u})$
+$$
+d(M, \mathcal{D}) = \frac{\|\overrightarrow{AM} \wedge \vec{u}\|}{\|\vec{u}\|}
+$$
+:::
+
+:::formule Sphère
+Centre $\Omega(\alpha\,;\,\beta\,;\,\gamma)$, rayon $R$ : $(x - \alpha)^2 + (y - \beta)^2 + (z - \gamma)^2 = R^2$. Avec un plan à distance $d$ du centre : vide si $d > R$, tangent si $d = R$, cercle de rayon $\sqrt{R^2 - d^2}$ si $d < R$.
+:::
+
 ## Transformations de l'espace
 
 :::formule Définitions
 - **Translation** de vecteur $\vec{v}$ : $\vec{OM'} = \vec{OM} + \vec{v}$.
 - **Symétrie orthogonale** d'un plan $\Pi$ : $\Pi$ est la médiatrice de $[MM']$.
-- **Symétrie centrale** de centre $O$ : $\vec{OM'} = -\vec{OM}$.
+- **Symétrie centrale** de centre $O$ : $\vec{OM'} = -\vec{OM}$ (isométrie indirecte dans l'espace).
 - **Rotation** d'axe $(\Delta)$ et d'angle $\alpha$ (sens de la main droite le long de l'axe).
 - **Homothétie** de centre $O$ et rapport $k$ : $\vec{OM'} = k\,\vec{OM}$.
 :::
@@ -136,9 +146,9 @@ $$
 \text{2 symétries de plans sécants} = \text{rotation d'axe l'intersection}
 $$
 
-Toute isométrie de l'espace = composition d'au plus **3** symétries orthogonales.
+Toute isométrie de l'espace = composition d'au plus **4** symétries orthogonales par rapport à des plans.
 :::
 
 :::remarque Orientation
-Translations et rotations : isométries **directes** (orientation conservée). Symétries orthogonales : **indirectes** (orientation changée). Une composition de deux symétries est toujours directe.
+Translations et rotations : isométries **directes** (orientation conservée). Symétries orthogonales par rapport à un plan et symétries centrales : **indirectes** (orientation changée). La composée de deux symétries par rapport à des plans est toujours directe.
 :::

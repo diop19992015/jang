@@ -13,7 +13,7 @@ source: https://samacours.com/programmes/terminale/mathematiques
 ---
 
 :::remarque À quoi ça sert au BAC ?
-Ce chapitre traite deux familles de fonctions qui sortent du lot : l'exponentielle $a^x$ et le logarithme $\log_a x$ pour une base $a$ quelconque, puis la **croissance comparée** qui permet de comparer $a^x$, $x^n$ et $\ln x$ à l'infini. Ces comparaisons servent à résoudre des limites, à classer des valeurs sans calculatrice et à résoudre des équations de type $a^x = k$ ou $x^2 = \ln x$.
+Ce chapitre traite l'exponentielle $a^x$ et le logarithme $\log_a x$ pour une base $a$ quelconque, les **fonctions puissances** $x \mapsto x^{\alpha}$ d'exposant réel, puis les **croissances comparées**, qui permettent de comparer $a^x$, $x^{\alpha}$ et $\ln x$ à l'infini. Ces comparaisons servent à résoudre des limites, à classer des valeurs sans calculatrice et à résoudre des équations de type $a^x = k$ ou $x^2 = \ln x$.
 :::
 
 ## Exponentielle de base $a$
@@ -42,7 +42,9 @@ $$
 | $a > 1$ | strictement **croissante** | $0$ | $+\infty$ |
 | $0 < a < 1$ | strictement **décroissante** | $+\infty$ | $0$ |
 
-Dans les deux cas : $a^x > 0$ pour tout $x$, et la courbe passe par $(0\,;\,1)$ avec pour asymptote la droite $y = 0$.
+Dans les deux cas : $a^x > 0$ pour tout $x$, et la courbe passe par $(0\,;\,1)$ avec pour asymptote la droite $y = 0$ (en $-\infty$ si $a > 1$, en $+\infty$ si $0 < a < 1$).
+
+**Dérivée** : comme $a^x = e^{x \ln a}$, on a $\big(a^x\big)' = (\ln a)\, a^x$, du signe de $\ln a$ ; c'est ce qui donne le sens de variation.
 :::
 
 :::exemple Comparer sans calculatrice
@@ -52,8 +54,8 @@ $\left(\dfrac{1}{2}\right)^{-5}$ : base $\dfrac{1}{2} < 1$ et exposant négatif,
 :::
 
 :::erreur Erreurs fréquentes
-1. Écrire $a^x$ pour $a \leq 0$ : la fonction n'est pas définie (interdit de mettre un négatif à puissance réelle).
-2. Calculer $(-2)^{1/2}$ ou dire que $(-8)^{1/3}$ « n'existe pas » : pour un exposant rationnel non entier, on exige $a > 0$.
+1. Écrire $a^x$ pour $a \leq 0$ et $x$ réel quelconque : la fonction n'est pas définie (on ne peut pas écrire $e^{x \ln a}$).
+2. Écrire $(-8)^{1/3} = -2$ : la racine cubique de $-8$ existe bien et vaut $-2$, mais la notation $a^{p/q}$ est réservée à $a > 0$.
 3. Confondre les sens de variation : $a > 1$ ⟹ croissance, $0 < a < 1$ ⟹ décroissance.
 :::
 
@@ -97,10 +99,12 @@ Dans les deux cas : $\log_a x < 0$ pour $0 < x < 1$ et $\log_a x > 0$ pour $x > 
 
 :::formule Passer d'une base à une autre (changement de base)
 $$
-\log_a x = \frac{\ln x}{\ln a}, \qquad \text{en particulier} \qquad \log_a x = \frac{\log x}{\log a}
+\log_a x = \frac{\ln x}{\ln a}, \qquad \text{et aussi} \qquad \log_a x = \frac{\log x}{\log a}
 $$
 
-Exemple : $\log_2 8 = \dfrac{\ln 8}{\ln 2} = \dfrac{3 \ln 2}{\ln 2} = 3$.
+où $\log = \log_{10}$ est le **logarithme décimal** ($\log 10 = 1$, $\log 10^n = n$). Exemple : $\log_2 8 = \dfrac{\ln 8}{\ln 2} = \dfrac{3 \ln 2}{\ln 2} = 3$.
+
+**Dérivée** : $\big(\log_a x\big)' = \dfrac{1}{x \ln a}$ sur $]0\,;\,+\infty[$.
 :::
 
 :::methode Résoudre $a^{u(x)} = k$
@@ -113,6 +117,32 @@ Exemple : $\log_2 8 = \dfrac{\ln 8}{\ln 2} = \dfrac{3 \ln 2}{\ln 2} = 3$.
 - $\left(\dfrac{1}{3}\right)^x = 9 \iff 3^{-x} = 3^2 \iff -x = 2 \iff x = -2$.
 - $\log_2 x = 4 \iff x = 2^4 = 16$.
 - $\ln x = -1 \iff x = e^{-1} = \dfrac{1}{e}$.
+- $2^x = 5 \iff x \ln 2 = \ln 5 \iff x = \dfrac{\ln 5}{\ln 2} \approx 2{,}32$.
+:::
+
+## Fonctions puissances d'exposant réel
+
+:::definition Fonction puissance $x \mapsto x^{\alpha}$
+Pour $\alpha$ réel, on définit sur $]0\,;\,+\infty[$ :
+
+$$
+x^{\alpha} = e^{\alpha \ln x} .
+$$
+
+Pour $\alpha$ entier, on retrouve la puissance habituelle ; pour $\alpha = \dfrac12$, $x^{1/2} = \sqrt{x}$. Les règles de calcul restent vraies : $x^{\alpha} x^{\beta} = x^{\alpha + \beta}$, $(x^{\alpha})^{\beta} = x^{\alpha\beta}$, $(xy)^{\alpha} = x^{\alpha} y^{\alpha}$, et $\ln(x^{\alpha}) = \alpha \ln x$.
+:::
+
+:::formule Dérivée, variations et limites
+$$
+\big(x^{\alpha}\big)' = \alpha\, x^{\alpha - 1} \quad \text{sur } ]0\,;\,+\infty[ .
+$$
+
+| Exposant | Variation sur $]0\,;\,+\infty[$ | Limite en $0^+$ | Limite en $+\infty$ |
+| --- | --- | --- | --- |
+| $\alpha > 0$ | strictement **croissante** | $0$ | $+\infty$ |
+| $\alpha < 0$ | strictement **décroissante** | $+\infty$ | $0$ |
+
+Toutes les courbes passent par le point $(1\,;\,1)$.
 :::
 
 ## Croissances comparées
@@ -162,7 +192,7 @@ Pour classer des valeurs qu'on **ne peut pas** calculer exactement (ex. $\ln 3$,
 :::
 
 :::piege « Plus vite » ne veut pas dire « plus grand »
-Les croissances comparées décrivent un **comportement à l'infini** : $e^x > x^{100}$ finit par être vrai, mais pas pour tous les $x$ (pour $x = 1$, $e \approx 2{,}7 < 1 = 1^{100}$ est faux). Dans un exercice, préciser l'intervalle de validité d'une inégalité.
+Les croissances comparées décrivent un **comportement à l'infini** : $e^x > x^{10}$ finit par être vrai, mais pas pour tous les $x$ : pour $x = 10$, $e^{10} \approx 22\,026$ alors que $10^{10} = 10\,000\,000\,000$. Dans un exercice, préciser l'intervalle de validité d'une inégalité.
 :::
 
 ## Équations mixtes puissance / logarithme
@@ -173,7 +203,7 @@ Si $f$ est strictement croissante et $g$ strictement décroissante sur un interv
 
 :::exemple Équation $x^2 = \ln x$ ? Et $x + \ln x = 2$ ?
 - $x^2 = \ln x$ : sur $]0\,;\,+\infty[$, $x^2 \geq 0$ et $\ln x < 0$ pour $x < 1$. Pour $x \geq 1$ : $h(x) = x^2 - \ln x$ a pour dérivée $2x - \dfrac{1}{x} > 0$ sur $]1\,;\,+\infty[$ (car $2x > 2 > \dfrac{1}{x}$), donc $h$ croît et $h(1) = 1 > 0$ : **aucune solution**.
-- $x + \ln x = 2$ : poser $h(x) = x + \ln x - 2$, dérivable sur $]0\,;\,+\infty[$ avec $h'(x) = 1 + \dfrac{1}{x} > 0$ : $h$ est strictement croissante. $h(1) = -1 < 0$ et $h(2) = \ln 2 > 0$ : il existe une solution **unique** dans $]1\,;\,2[$ (c'est $x = 1{,}556\ldots$, valeur qu'on approche par un tableau de valeurs).
+- $x + \ln x = 2$ : poser $h(x) = x + \ln x - 2$, dérivable sur $]0\,;\,+\infty[$ avec $h'(x) = 1 + \dfrac{1}{x} > 0$ : $h$ est strictement croissante. $h$ est continue, $h(1) = -1 < 0$ et $h(2) = \ln 2 > 0$ : par le TVI et la stricte croissance, il existe une solution **unique**, située dans $]1\,;\,2[$ (c'est $x \approx 1{,}557$, valeur qu'on approche par dichotomie ou par un tableau de valeurs).
 :::
 
 ## Ce qu'il faut retenir
@@ -181,6 +211,7 @@ Si $f$ est strictement croissante et $g$ strictement décroissante sur un interv
 - $a^x$ est définie pour $a > 0$, $a \neq 1$ ; toujours $a^x > 0$, passage par $(0\,;\,1)$, asymptote $y = 0$.
 - Variation : $a > 1$ ⟹ $a^x$ croissante et $\log_a x$ croissante ; $0 < a < 1$ ⟹ toutes deux décroissantes.
 - Propriétés du logarithme : produit → somme, quotient → différence, puissance → produit par l'exposant ; $\log_a a = 1$, $\log_a 1 = 0$.
-- Changement de base : $\log_a x = \dfrac{\ln x}{\ln a}$.
+- Changement de base : $\log_a x = \dfrac{\ln x}{\ln a}$ ; dérivées $(a^x)' = (\ln a)\,a^x$ et $(\log_a x)' = \dfrac{1}{x \ln a}$.
+- Puissance réelle : $x^{\alpha} = e^{\alpha \ln x}$ sur $]0\,;\,+\infty[$, de dérivée $\alpha x^{\alpha - 1}$ ; croissante si $\alpha > 0$, décroissante si $\alpha < 0$.
 - **Croissances comparées** : $\ln x \ll x^{\alpha} \ll a^x$ (et $x^{\alpha} e^{-x} \to 0$, $x \ln x \to 0$).
 - Résoudre $a^{u} = a^{v} \iff u = v$ ; résoudre $u + \ln u = k$ : monotone + TVI + unicité.

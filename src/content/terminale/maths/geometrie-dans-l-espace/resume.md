@@ -55,9 +55,17 @@ $$
 | Translation | $\vec{OM'} = \vec{OM} + \vec{v}$ | isométrie directe |
 | Symétrie orthogonale d'un plan | $\Pi$ = médiatrice de $[MM']$ | isométrie indirecte |
 | Rotation | axe + angle (main droite) | isométrie directe |
-| Homothétie | $\vec{OM'} = k\vec{OM}$ | similitude ($\times \vert k\vert$) |
+| Symétrie centrale | $\vec{OM'} = -\vec{OM}$ | isométrie indirecte |
+| Homothétie | $\vec{OM'} = k\vec{OM}$ | similitude (longueurs $\times \vert k\vert$, volumes $\times \vert k\vert^3$) |
 
 Deux symétries de plans parallèles = translation ; de plans sécants = rotation.
+:::
+
+:::formule Distances
+$$
+d(M, \mathcal{P}) = \frac{|ax_M + by_M + cz_M + d|}{\sqrt{a^2 + b^2 + c^2}}, \qquad
+d(M, \mathcal{D}) = \frac{\|\overrightarrow{AM} \wedge \vec{u}\|}{\|\vec{u}\|}
+$$
 :::
 
 ## Méthode express
@@ -85,4 +93,4 @@ Deux symétries de plans parallèles = translation ; de plans sécants = rotatio
 - **Coplanaires** : appartenant au même plan (produit mixte nul).
 - **Normale** : vecteur perpendiculaire à un plan ; sert à l'équation cartésienne.
 - **Translation** : $\vec{MM'} = \vec{v}$ constant ; **rotation** : axe + angle ; **symétrie orthogonale** : plan médiatrice.
-- **Isométrie directe / indirecte** : conserve / change l'orientation (translations et rotations : directes).
+- **Isométrie directe / indirecte** : conserve / change l'orientation (translations et rotations : directes ; symétries par rapport à un plan et symétries centrales : indirectes).

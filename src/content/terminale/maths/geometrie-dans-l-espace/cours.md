@@ -20,7 +20,7 @@ Le produit vectoriel est l'outil qui calcule des **aires de parallélogrammes**,
 ## Produit vectoriel
 
 :::definition Produit vectoriel
-Soient $\vec{u}$ et $\vec{v}$ deux vecteurs de $\mathbb{R}^3$. Leur **produit vectoriel** $\vec{u} \wedge \vec{v}$ (noté aussi $\vec{u} \times \vec{v}$) est le unique vecteur tel que :
+L'espace est orienté. Soient $\vec{u}$ et $\vec{v}$ deux vecteurs et $\theta$ une mesure de l'angle qu'ils forment. Si $\vec{u}$ et $\vec{v}$ sont colinéaires, leur **produit vectoriel** $\vec{u} \wedge \vec{v}$ (noté aussi $\vec{u} \times \vec{v}$) est le vecteur nul. Sinon, c'est l'unique vecteur tel que :
 
 - $\vec{u} \wedge \vec{v}$ est **orthogonal** à $\vec{u}$ et à $\vec{v}$ ;
 - $\|\vec{u} \wedge \vec{v}\| = \|\vec{u}\| \, \|\vec{v}\| \, |\sin \theta|$ (aire du parallélogramme) ;
@@ -28,7 +28,7 @@ Soient $\vec{u}$ et $\vec{v}$ deux vecteurs de $\mathbb{R}^3$. Leur **produit ve
 :::
 
 :::formule Calcul dans un repère
-Si $\vec{u} = (x\,;\,y\,;\,z)$ et $\vec{v} = (x'\,;\,y'\,;\,z')$ :
+Dans un repère **orthonormé direct** $(O\,;\,\vec{i}, \vec{j}, \vec{k})$, si $\vec{u} = (x\,;\,y\,;\,z)$ et $\vec{v} = (x'\,;\,y'\,;\,z')$ :
 
 $$
 \vec{u} \wedge \vec{v} =
@@ -39,6 +39,8 @@ x' & y' & z'
 \end{vmatrix}
 = (y z' - z y')\,\vec{i} - (x z' - z x')\,\vec{j} + (x y' - y x')\,\vec{k}.
 $$
+
+En particulier : $\vec{i} \wedge \vec{j} = \vec{k}$, $\vec{j} \wedge \vec{k} = \vec{i}$, $\vec{k} \wedge \vec{i} = \vec{j}$.
 :::
 
 :::formule Propriétés essentielles
@@ -73,7 +75,7 @@ $$
 :::erreur Les erreurs qui coûtent des points
 1. Inverser l'ordre des vecteurs et oublier le signe : $\vec{v} \wedge \vec{u} = - \vec{u} \wedge \vec{v}$.
 2. Prendre le produit scalaire au lieu du produit vectoriel (le produit scalaire donne un réel, pas un vecteur normal).
-3. Oublier la règle de la main droite pour le signe du déterminant.
+3. Oublier le signe « moins » devant la composante en $\vec{j}$ dans le développement du déterminant.
 4. Confondre aire du parallélogramme ($\|\vec{u} \wedge \vec{v}\|$) et aire du triangle (la moitié).
 :::
 
@@ -131,7 +133,7 @@ $$
 
 :::formule Propriétés
 - Permutation circulaire : $[\vec{u}, \vec{v}, \vec{w}] = [\vec{v}, \vec{w}, \vec{u}] = [\vec{w}, \vec{u}, \vec{v}]$ ;
-- Deux permutations changeant le signe : $[\vec{v}, \vec{u}, \vec{w}] = -[\vec{u}, \vec{v}, \vec{w}]$ ;
+- Échanger deux vecteurs change le signe : $[\vec{v}, \vec{u}, \vec{w}] = -[\vec{u}, \vec{v}, \vec{w}]$ ;
 - $[\vec{u}, \vec{u}, \vec{w}] = 0$.
 :::
 
@@ -154,7 +156,30 @@ $$
 = 6.
 $$
 
-Volume du tétraèdre $= \dfrac{6}{6} = 1$ (c'est un tiers du volume du pavé $1 \times 2 \times 3$). ✓
+Volume du tétraèdre $= \dfrac{6}{6} = 1$ : c'est bien le sixième du volume du pavé $1 \times 2 \times 3 = 6$ (on retrouve aussi $\dfrac13 \times \text{aire}(ABC) \times AD = \dfrac13 \times \dfrac{1 \times 2}{2} \times 3 = 1$). ✓
+:::
+
+## Droites, plans et sphères
+
+:::formule Représentations
+- **Droite** passant par $A(x_A\,;\,y_A\,;\,z_A)$ et dirigée par $\vec{u}(a\,;\,b\,;\,c)$ : $\begin{cases} x = x_A + ta \\ y = y_A + tb \\ z = z_A + tc \end{cases}$, $t \in \mathbb{R}$.
+- **Plan** de vecteur normal $\vec{n}(a\,;\,b\,;\,c)$ : équation $ax + by + cz + d = 0$.
+- **Sphère** de centre $\Omega(\alpha\,;\,\beta\,;\,\gamma)$ et de rayon $R$ : $(x - \alpha)^2 + (y - \beta)^2 + (z - \gamma)^2 = R^2$.
+:::
+
+:::formule Distances
+- Distance de $M$ au plan $\mathcal{P} : ax + by + cz + d = 0$ :
+$$
+d(M, \mathcal{P}) = \frac{|a x_M + b y_M + c z_M + d|}{\sqrt{a^2 + b^2 + c^2}} .
+$$
+- Distance de $M$ à la droite $\mathcal{D}$ passant par $A$ et dirigée par $\vec{u}$ :
+$$
+d(M, \mathcal{D}) = \frac{\|\overrightarrow{AM} \wedge \vec{u}\|}{\|\vec{u}\|} .
+$$
+:::
+
+:::remarque Sphère et plan
+Soit $d$ la distance du centre $\Omega$ au plan $\mathcal{P}$. Si $d > R$, ils n'ont aucun point commun ; si $d = R$, le plan est **tangent** à la sphère ; si $d < R$, leur intersection est un **cercle** de rayon $\sqrt{R^2 - d^2}$, centré au projeté orthogonal de $\Omega$ sur $\mathcal{P}$.
 :::
 
 :::erreur Le produit mixte n'est pas une aire
@@ -168,15 +193,15 @@ Le produit mixte est un **réel** (un volume signé). C'est le produit vectoriel
 | --- | --- | --- |
 | Translation de vecteur $\vec{v}$ | $\vec{OM'} = \vec{OM} + \vec{v}$ | isométrie directe, conserve orientations et parallélisme |
 | Symétrie orthogonale d'un plan $\Pi$ | $M'$ tel que $\Pi$ est médiatrice de $[MM']$ | isométrie indirecte, conserve distances et angles |
-| Symétrie centrale de centre $O$ | $\vec{OM'} = -\vec{OM}$ | rotation d'angle $\pi$ |
-| Rotation d'axe $(\Delta)$ et d'angle $\alpha$ | rotation du plan perpendiculaire à $(\Delta)$ | isométrie directe |
+| Symétrie centrale de centre $O$ | $\vec{OM'} = -\vec{OM}$ | isométrie **indirecte** dans l'espace (ce n'est pas une rotation) |
+| Rotation d'axe $(\Delta)$ et d'angle $\alpha$ | rotation d'angle $\alpha$ dans chaque plan perpendiculaire à $(\Delta)$ | isométrie directe ; pour $\alpha = \pi$, c'est la symétrie orthogonale d'axe $(\Delta)$ (demi-tour) |
 | Homothétie de centre $O$ et rapport $k$ | $\vec{OM'} = k \vec{OM}$ | similitude, multiplie les longueurs par $\vert k\vert$ |
 :::
 
 :::formule Composition
-- Deux symétries orthogonales de plans **parallèles** = translation ;
-- Deux symétries orthogonales de plans **sécants** = rotation d'axe l'intersection ;
-- Toute isométrie de l'espace est une composition de trois symétries orthogonales au plus.
+- Deux symétries orthogonales de plans **parallèles** = translation, de vecteur orthogonal aux plans et de norme le double de leur distance ;
+- Deux symétries orthogonales de plans **sécants** = rotation d'axe leur droite d'intersection, d'angle le double de l'angle des plans ;
+- Toute isométrie de l'espace est la composée d'au plus **quatre** symétries orthogonales par rapport à des plans.
 :::
 
 :::remarque Repères et transformations
@@ -184,7 +209,7 @@ Dans un repère, la translation s'écrit $\vec{OM'} = \vec{OM} + \vec{v}$ ; l'ho
 :::
 
 :::piege Attention au sens de la rotation
-L'angle d'une rotation se lit autour de l'axe, **doigts de la main droite** dans le sens de l'axe : c'est le sens positif. Changer de sens change le signe de l'angle.
+On oriente l'axe par un vecteur directeur : avec le **pouce de la main droite** dans le sens de ce vecteur, les autres doigts indiquent le sens positif de rotation. Changer l'orientation de l'axe change le signe de l'angle.
 :::
 
 ## Ce qu'il faut retenir
@@ -193,4 +218,5 @@ L'angle d'une rotation se lit autour de l'axe, **doigts de la main droite** dans
 - **Calcul** : déterminant $3 \times 3$ avec $\vec{i}, \vec{j}, \vec{k}$ en première ligne.
 - **Normal à un plan** : $\vec{n} = \vec{u} \wedge \vec{v}$ avec $\vec{u}, \vec{v}$ directeurs ; équation $a(x-x_0) + b(y-y_0) + c(z-z_0) = 0$.
 - **Produit mixte** $[\vec{u}, \vec{v}, \vec{w}] = (\vec{u} \wedge \vec{v}) \cdot \vec{w}$ : valeur absolue = volume du parallélépipède ; nul $\iff$ vecteurs coplanaires ; tétraèdre $= \frac{1}{6}$ du pavé.
-- **Transformations** : translations et rotations conservent l'orientation ; symétries orthogonales la changent ; deux symétries = translation ou rotation.
+- **Droites, plans, sphères** : représentation paramétrique, équation cartésienne, $d(M, \mathcal{P}) = \dfrac{|ax_M + by_M + cz_M + d|}{\sqrt{a^2+b^2+c^2}}$, $d(M, \mathcal{D}) = \dfrac{\|\overrightarrow{AM} \wedge \vec{u}\|}{\|\vec{u}\|}$.
+- **Transformations** : translations et rotations conservent l'orientation ; symétries par rapport à un plan et symétries centrales la changent ; deux symétries de plans = translation ou rotation.

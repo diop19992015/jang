@@ -11,7 +11,7 @@ source: https://samacours.com/programmes/terminale/mathematiques
 ---
 
 :::remarque À quoi ça sert au BAC ?
-Ce chapitre regroupe les **familles de fonctions** sur lesquelles reposent tous les sujets d'analyse : polynômes et rationnelles (étude complète, asymptotes), trigonométriques (variations, équations, modélisation) et puissances (limites, croissances comparées). Un échantillon de ces savoir-faire tombe **chaque année** — souvent en question « maison » de 2 à 4 points avant la grande étude de fonction.
+Ce chapitre regroupe les **familles de fonctions** sur lesquelles reposent tous les sujets d'analyse : polynômes et rationnelles (étude complète, asymptotes), trigonométriques (variations, équations, modélisation) et puissances (limites, croissances comparées). Ces savoir-faire servent dans presque toutes les études de fonction.
 :::
 
 ## Polynômes
@@ -23,13 +23,14 @@ $$
 P(x) = a_n x^n + a_{n-1}x^{n-1} + \dots + a_1 x + a_0, \qquad a_i \in \mathbb{R},\ a_n \neq 0.
 $$
 
-Son **degré** est $n$ (degré du plus haut degré non nul). Un polynôme est **dérivable** et **continue** sur tout $\mathbb{R}$.
+Son **degré** est $n$, l'exposant du terme de plus haut degré dont le coefficient est non nul. Une fonction polynôme est **continue** et **dérivable** sur tout $\mathbb{R}$.
 :::
 
 :::formule Calculs avec les polynômes
 - Dérivée : $(a_n x^n)' = n\,a_n x^{n-1}$ (terme à terme).
-- Racines réelles : $P(\alpha) = 0 \iff (x - \alpha)$ est un **facteur** de $P$.
-- Deux polynômes nuls sur un intervalle **infini** sont égaux coefficient à coefficient.
+- Racines réelles : $P(\alpha) = 0 \iff (x - \alpha)$ est un **facteur** de $P$, c'est-à-dire $P(x) = (x - \alpha)Q(x)$ avec $\deg Q = \deg P - 1$.
+- Un polynôme non nul de degré $n$ a **au plus $n$ racines**.
+- Deux polynômes qui prennent les mêmes valeurs pour une infinité de réels (par exemple sur un intervalle) ont les **mêmes coefficients** : c'est ce qui justifie l'identification des coefficients.
 :::
 
 :::exemple Factorisation et variations
@@ -43,7 +44,9 @@ Pour $ax^2+bx+c$ ($a \neq 0$) : calculer $\Delta = b^2-4ac$, puis
 
 - $\Delta > 0$ : deux racines réelles $\dfrac{-b\pm\sqrt{\Delta}}{2a}$, factorisation $a(x-x_1)(x-x_2)$ ;
 - $\Delta = 0$ : racine double $-\dfrac{b}{2a}$, factorisation $a\left(x+\dfrac{b}{2a}\right)^2$ ;
-- $\Delta < 0$ : pas de racine réelle, trinôme de signe $a$ sur $\mathbb{R}$.
+- $\Delta < 0$ : pas de racine réelle, trinôme du signe de $a$ sur $\mathbb{R}$.
+
+Signe : quand $\Delta > 0$, le trinôme est du signe de $a$ **à l'extérieur** des racines et du signe opposé **entre** les racines.
 :::
 
 ## Fonctions rationnelles
@@ -53,9 +56,11 @@ Une **fonction rationnelle** est un quotient $f(x) = \dfrac{P(x)}{Q(x)}$ de poly
 :::
 
 :::formule Asymptotes d'une rationnelle
-- **Verticale** en $x = \alpha$ si $\alpha$ est une racine simple (ou isolée) de $Q$ qui n'est pas racine de $P$ : alors $|f(x)| \to +\infty$ au voisinage de $\alpha$.
+- **Verticale** en $x = \alpha$ si $\alpha$ est une racine de $Q$ qui n'est pas racine de $P$ : alors $|f(x)| \to +\infty$ au voisinage de $\alpha$. Si $\alpha$ annule aussi $P$, il faut simplifier par $(x - \alpha)$ avant de conclure.
 - **Horizontale** $y = L$ avec $L = \lim_{x\to\pm\infty} f(x)$ : si $\deg P < \deg Q$ alors $L = 0$ ; si $\deg P = \deg Q$ alors $L$ est le **quotient des coefficients du plus haut degré**.
-- Si $\deg P > \deg Q$ (+ d'au moins 1), il n'y a pas d'asymptote horizontale mais une **asymptote oblique** $y = ax+b$ obtenue par division euclidienne.
+- Si $\deg P = \deg Q + 1$, il n'y a pas d'asymptote horizontale mais une **asymptote oblique** $y = ax+b$, obtenue par division euclidienne : $f(x) = ax + b + \dfrac{R(x)}{Q(x)}$ avec $\deg R < \deg Q$. Si $\deg P \geq \deg Q + 2$, il n'y a ni asymptote horizontale ni asymptote oblique.
+
+Exemple : $\dfrac{x^2 + 1}{x - 1} = x + 1 + \dfrac{2}{x - 1}$, donc $y = x + 1$ est asymptote oblique en $\pm\infty$.
 :::
 
 :::exemple Étude rapide de $f(x) = \dfrac{2x+1}{x-1}$
@@ -67,7 +72,7 @@ $$
 f'(x) = \frac{2(x-1) - (2x+1)}{(x-1)^2} = \frac{-3}{(x-1)^2} < 0 \quad \text{partout sur le domaine}.
 $$
 
-- $f$ est donc strictement décroissante sur $]-\infty\,;\,1[$ **et** sur $]1\,;\,+\infty[$ — mais on ne peut pas dire « décroissante sur $\mathbb{R} \setminus \{1\}$ » : on a $f(0) = -1$ et $f(2) = 5$, or $0 < 2$ alors que $f(0) < f(2)$.
+- $f$ est donc strictement décroissante sur $]-\infty\,;\,1[$ **et** sur $]1\,;\,+\infty[$ — mais on ne peut pas dire « décroissante sur $\mathbb{R} \setminus \{1\}$ » : $f(0) = -1$ et $f(2) = 5$, donc $0 < 2$ et pourtant $f(0) < f(2)$.
 :::
 
 :::erreur Attention au mot « décroissante »
@@ -89,6 +94,20 @@ Les fonctions sont $2\pi$-périodiques (la tangente est $\pi$-périodique).
 $$
 \sin^2\theta + \cos^2\theta = 1, \qquad \tan\theta = \frac{\sin\theta}{\cos\theta}, \qquad \cos(-\theta) = \cos\theta, \quad \sin(-\theta) = -\sin\theta
 $$
+
+$$
+\sin(\pi - \theta) = \sin\theta, \qquad \cos(\pi - \theta) = -\cos\theta, \qquad \cos\!\left(\frac{\pi}{2} - \theta\right) = \sin\theta
+$$
+:::
+
+:::formule Formules d'addition et de duplication
+$$
+\cos(a + b) = \cos a \cos b - \sin a \sin b, \qquad \sin(a + b) = \sin a \cos b + \cos a \sin b
+$$
+
+$$
+\cos 2a = \cos^2 a - \sin^2 a = 2\cos^2 a - 1 = 1 - 2\sin^2 a, \qquad \sin 2a = 2 \sin a \cos a
+$$
 :::
 
 :::formule Dérivées et variations
@@ -104,9 +123,11 @@ $$
 :::methode Résoudre une équation trigonométrique
 1. Ramener tout en $\sin$ (ou tout en $\cos$) avec $\sin^2 + \cos^2 = 1$.
 2. Isoler $\sin x = a$ ou $\cos x = a$ (avec $|a| \leq 1$, sinon pas de solution).
-3. Dans $[0\,;\,2\pi[$, utiliser le cercle : deux solutions par règle quand $|a| < 1$, puis ajouter $2k\pi$.
+3. Dans $[0\,;\,2\pi[$, utiliser le cercle : quand $|a| < 1$, il y a deux solutions ; on obtient ensuite toutes les solutions réelles en ajoutant $2k\pi$ ($k \in \mathbb{Z}$).
 
-Exemple : $\cos x = \dfrac{1}{2}$ dans $[0\,;\,2\pi[$ donne $x = \dfrac{\pi}{3}$ et $x = \dfrac{2\pi}{3}$ (symétrie par rapport à l'axe des abscisses), et les solutions générales sont $x = \pm\dfrac{\pi}{3} + 2k\pi$.
+Règles : $\cos x = \cos x_0 \iff x = x_0 + 2k\pi$ ou $x = -x_0 + 2k\pi$ ; $\sin x = \sin x_0 \iff x = x_0 + 2k\pi$ ou $x = \pi - x_0 + 2k\pi$ ; $\tan x = \tan x_0 \iff x = x_0 + k\pi$.
+
+Exemple : $\cos x = \dfrac{1}{2} = \cos\dfrac{\pi}{3}$. Les deux points du cercle d'abscisse $\dfrac12$ sont symétriques par rapport à l'axe des abscisses : dans $[0\,;\,2\pi[$, $x = \dfrac{\pi}{3}$ et $x = 2\pi - \dfrac{\pi}{3} = \dfrac{5\pi}{3}$ ; dans $\mathbb{R}$, $x = \pm\dfrac{\pi}{3} + 2k\pi$.
 :::
 
 :::exemple Équation avec $\sin$
@@ -153,15 +174,15 @@ Pour le premier quotient, on peut aussi diviser numérateur et dénominateur par
 :::
 
 :::piege Ne pas confondre les comportements aux bornes et en $+\infty$
-La **limite en $+\infty$** décrit le comportement au bout à droite du graphe ; la **limite en $a$** décrit le voisinage du point $x = a$ (souvent $\pm\infty$ au voisinage d'une asymptote verticale). Les deux questions d'une étude de fonction sont notées séparément au BAC.
+La **limite en $+\infty$** décrit le comportement au bout à droite du graphe ; la **limite en $a$** décrit le voisinage du point $x = a$ (souvent $\pm\infty$ au voisinage d'une asymptote verticale). Dans une étude de fonction, on calcule la limite à **chaque** borne du domaine, à gauche et à droite des valeurs interdites.
 :::
 
 ## Ce qu'il faut retenir
 
 - Polynôme : dérivé terme à terme, racines = facteurs, trinôme étudié via $\Delta$.
-- Rationnelle : exclure les racines du dénominateur du domaine ; asymptotes verticales (racines de $Q$) et horizontales (rapport des coefficients de tête si degrés égaux, sinon $y = 0$).
+- Rationnelle : exclure les racines du dénominateur du domaine ; asymptotes verticales (racines de $Q$ qui n'annulent pas $P$), horizontales ($y = 0$ si $\deg P < \deg Q$, rapport des coefficients de tête si degrés égaux) et obliques (si $\deg P = \deg Q + 1$, par division euclidienne).
 - $f' < 0$ sur un domaine troué ne signifie pas « décroissante sur le domaine entier ».
-- Trigonométrie : $\sin^2 + \cos^2 = 1$, $\tan = \sin/\cos$, dérivées de $\sin$, $\cos$, $\tan$, périodicité $2\pi$ (et $\pi$ pour $\tan$).
+- Trigonométrie : $\sin^2 + \cos^2 = 1$, $\tan = \sin/\cos$, formules d'addition et de duplication, dérivées de $\sin$, $\cos$, $\tan$, périodicité $2\pi$ (et $\pi$ pour $\tan$).
 - Équations trigonométriques : isoler $\sin$ ou $\cos$, solutions dans $[0\,;\,2\pi[$, puis $+2k\pi$ (attention aux deux solutions !).
-- Puissances : domaine à préciser ($x < 0$ interdit pour $x^{1/2}$ ou $x^{-3}$ non entier…), dérivée $\alpha x^{\alpha-1}$.
+- Puissances : domaine à préciser ($x^{-3}$ est définie sur $\mathbb{R}^*$, mais $x^{\alpha}$ avec $\alpha$ non entier seulement sur $]0\,;\,+\infty[$), dérivée $\alpha x^{\alpha-1}$.
 - En $+\infty$ : $e^x$ domine $x^n$, qui domine $\ln x$ ; quotient de polynômes : comparer les degrés.

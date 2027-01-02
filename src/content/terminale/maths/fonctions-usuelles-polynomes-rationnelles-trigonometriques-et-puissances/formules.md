@@ -44,6 +44,10 @@ Le domaine exclut **toutes** les racines du dénominateur, y compris celles annu
 $$
 \sin^2 x + \cos^2 x = 1, \qquad \tan x = \frac{\sin x}{\cos x}, \qquad 1 + \tan^2 x = \frac{1}{\cos^2 x}
 $$
+
+$$
+\cos 2x = 2\cos^2 x - 1 = 1 - 2\sin^2 x, \qquad \sin 2x = 2\sin x \cos x
+$$
 :::
 
 :::formule Parités et périodes
@@ -74,7 +78,7 @@ $$
 :::
 
 :::remarque Équations trigonométriques
-$\sin x = \sin x_0 \iff x = x_0 + 2k\pi$ ou $x = \pi - x_0 + 2k\pi$ ; $\cos x = \cos x_0 \iff x = \pm x_0 + 2k\pi$.
+$\sin x = \sin x_0 \iff x = x_0 + 2k\pi$ ou $x = \pi - x_0 + 2k\pi$ ; $\cos x = \cos x_0 \iff x = \pm x_0 + 2k\pi$ ; $\tan x = \tan x_0 \iff x = x_0 + k\pi$ ($k \in \mathbb{Z}$).
 :::
 
 ## Puissances, limites
@@ -98,13 +102,13 @@ $$
 :::
 
 :::remarque Comportements aux bornes fréquents
-$e^x \to 0$ en $-\infty$, $\ln x \to -\infty$ en $0^+$, $\tan x \to +\infty$ en $\left(\dfrac{\pi}{2}\right)^-$, racine carrée $\to +\infty$ en $0^+$ pour $1/\sqrt{x}$.
+$e^x \to 0$ en $-\infty$, $\ln x \to -\infty$ en $0^+$, $\tan x \to +\infty$ en $\left(\dfrac{\pi}{2}\right)^-$, $\dfrac{1}{\sqrt{x}} \to +\infty$ en $0^+$.
 :::
 
 ## À mémoriser absolument
 
 - Toujours écrire le **domaine** avant toute étude.
 - Dérivée quotient : $\dfrac{P'Q - PQ'}{Q^2}$ (et non l'inverse des dérivées).
-- Les trois identités trigonométriques et le tableau des valeurs remarquables.
+- Les identités trigonométriques, les formules de duplication et le tableau des valeurs remarquables.
 - Solutions trigonométriques : **deux** familles dans $[0\,;\,2\pi[$, puis périodicité $2k\pi$.
 - En $+\infty$ : $e^x$ gagne toujours, $\ln x$ perd toujours.

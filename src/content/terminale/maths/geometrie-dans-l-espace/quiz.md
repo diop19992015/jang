@@ -45,7 +45,7 @@ Deux symétries orthogonales de plans **parallèles** composées donnent :
 - [ ] Une symétrie centrale
 - [ ] Une homothétie
 
-> La composition de deux symétries de plans parallèles est une translation de vecteur perpendiculaire aux plans, de double de la distance entre eux. Ce n'est une rotation que si les plans sont sécants (axe = intersection).
+> La composition de deux symétries de plans parallèles est une translation de vecteur perpendiculaire aux plans, de norme le double de la distance entre eux. Ce n'est une rotation que si les plans sont sécants (axe = intersection).
 
 ## Question
 
@@ -178,3 +178,47 @@ Par quel facteur une homothétie de rapport $2$ multiplie-t-elle les volumes ?
 - [ ] $6$
 
 > Les longueurs sont multipliées par $2$, les volumes par $2^3$.
+
+## Question
+
+Dans l'espace, quelle est la nature de la symétrie centrale de centre $O$ ?
+
+- [ ] Une rotation d'angle $\pi$
+- [x] Une isométrie indirecte
+- [ ] Une translation
+- [ ] Une homothétie de rapport $2$
+
+> Dans le plan, la symétrie centrale est une rotation d'angle $\pi$ ; dans l'espace, elle change l'orientation (c'est l'homothétie de rapport $-1$) : ce n'est pas une rotation.
+
+## Question
+
+La droite $\mathcal{D}$ passe par $A(0\,;\,0\,;\,0)$ et est dirigée par $\vec{u}(0\,;\,0\,;\,1)$. Quelle est la distance du point $M(3\,;\,4\,;\,7)$ à $\mathcal{D}$ ?
+
+- [ ] $7$
+- [x] $5$
+- [ ] $\sqrt{74}$
+- [ ] $3$
+
+> $\overrightarrow{AM} \wedge \vec{u} = (4\,;\,-3\,;\,0)$, de norme $5$, et $\|\vec{u}\| = 1$. C'est la distance de $M$ à l'axe $(Oz)$ : $\sqrt{3^2 + 4^2}$.
+
+## Question
+
+Une sphère de rayon $5$ et un plan situé à la distance $3$ de son centre se coupent selon…
+
+- [ ] un point
+- [ ] rien
+- [x] un cercle de rayon $4$
+- [ ] un cercle de rayon $5$
+
+> $d = 3 < R = 5$ : l'intersection est un cercle de rayon $\sqrt{25 - 9} = 4$.
+
+## Question
+
+Quelle est l'aire du triangle $ABC$ si $\overrightarrow{AB} \wedge \overrightarrow{AC} = (2\,;\,-1\,;\,2)$ ?
+
+- [ ] $3$
+- [x] $\dfrac{3}{2}$
+- [ ] $\dfrac{9}{2}$
+- [ ] $9$
+
+> $\|(2\,;\,-1\,;\,2)\| = \sqrt{4 + 1 + 4} = 3$, et l'aire du triangle est la moitié : $\dfrac32$.

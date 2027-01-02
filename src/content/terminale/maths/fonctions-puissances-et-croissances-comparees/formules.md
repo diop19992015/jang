@@ -57,7 +57,15 @@ $$
 :::formule Changement de base
 $$
 \log_a x = \frac{\ln x}{\ln a}, \qquad
-\log_a x = \frac{\log x}{\log a}
+\log_a x = \frac{\log x}{\log a} \quad (\log = \log_{10})
+$$
+:::
+
+:::formule Fonction puissance d'exposant réel
+$$
+x^{\alpha} = e^{\alpha \ln x} \;(x > 0), \qquad
+\big(x^{\alpha}\big)' = \alpha x^{\alpha - 1}, \qquad
+\lim_{x \to +\infty} x^{\alpha} = \begin{cases} +\infty & \alpha > 0 \\ 0 & \alpha < 0 \end{cases}
 $$
 :::
 

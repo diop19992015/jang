@@ -122,7 +122,7 @@ Quelle est la période de $x \mapsto \cos(2x)$ ?
 - [ ] $4\pi$
 - [ ] $\dfrac{\pi}{2}$
 
-> La période de $\cos(ax)$ est $\dfrac{2\pi}{a}$.
+> La période de $x \mapsto \cos(ax)$ est $\dfrac{2\pi}{|a|}$ ; ici $\dfrac{2\pi}{2} = \pi$.
 
 ## Question
 
@@ -178,3 +178,47 @@ Que vaut $\tan\dfrac{\pi}{4}$ ?
 - [ ] $\sqrt{3}$
 
 > $\sin\dfrac{\pi}{4} = \cos\dfrac{\pi}{4}$.
+
+## Question
+
+Quelles sont les solutions de $\cos x = \dfrac{1}{2}$ dans $[0\,;\,2\pi[$ ?
+
+- [ ] $\dfrac{\pi}{3}$ et $\dfrac{2\pi}{3}$
+- [x] $\dfrac{\pi}{3}$ et $\dfrac{5\pi}{3}$
+- [ ] $\dfrac{\pi}{6}$ et $\dfrac{5\pi}{6}$
+- [ ] $\dfrac{\pi}{3}$ seulement
+
+> Les deux points d'abscisse $\dfrac12$ sont symétriques par rapport à l'axe des abscisses : $\dfrac{\pi}{3}$ et $-\dfrac{\pi}{3} + 2\pi = \dfrac{5\pi}{3}$.
+
+## Question
+
+Quelle asymptote oblique admet la courbe de $f(x) = \dfrac{x^2 + 1}{x - 1}$ ?
+
+- [ ] $y = x$
+- [x] $y = x + 1$
+- [ ] $y = x - 1$
+- [ ] Elle n'en a pas
+
+> Division euclidienne : $x^2 + 1 = (x - 1)(x + 1) + 2$, donc $f(x) = x + 1 + \dfrac{2}{x - 1}$, et $\dfrac{2}{x-1} \to 0$.
+
+## Question
+
+Combien de racines réelles un polynôme de degré $4$ peut-il avoir au maximum ?
+
+- [ ] $2$
+- [ ] $3$
+- [x] $4$
+- [ ] Une infinité
+
+> Un polynôme non nul de degré $n$ a au plus $n$ racines.
+
+## Question
+
+Quelle formule est correcte pour tout réel $a$ ?
+
+- [ ] $\cos 2a = 2\cos a$
+- [x] $\cos 2a = 1 - 2\sin^2 a$
+- [ ] $\sin 2a = 2\sin a$
+- [ ] $\cos 2a = \cos^2 a + \sin^2 a$
+
+> $\cos 2a = \cos^2 a - \sin^2 a$, et en remplaçant $\cos^2 a$ par $1 - \sin^2 a$ on obtient $1 - 2\sin^2 a$.

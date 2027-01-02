@@ -2,10 +2,10 @@
 
 :::formule Condition d'angles
 $$
-A, B, C, D \text{ cocycliques} \iff \widehat{ACB} = \widehat{ADB} \pmod{\pi}
+A, B, C, D \text{ cocycliques} \iff (\overrightarrow{CA}, \overrightarrow{CB}) \equiv (\overrightarrow{DA}, \overrightarrow{DB}) \pmod{\pi}
 $$
 
-(même côté de $(AB)$ : égalité ; côtés opposés : somme $= \pi$).
+Angles géométriques : même côté de $(AB)$ : $\widehat{ACB} = \widehat{ADB}$ ; côtés opposés : $\widehat{ACB} + \widehat{ADB} = \pi$.
 :::
 
 :::formule Angles dans un cercle
@@ -26,7 +26,7 @@ $$
 \text{deux sécantes } MAB \text{ et } MCD: \quad MA \times MB = MC \times MD
 $$
 
-$p(M) > 0$ : point extérieur ; $p(M) = 0$ : sur le cercle ; $p(M) < 0$ : intérieur.
+$p(M) > 0$ : point extérieur ; $p(M) = 0$ : sur le cercle ; $p(M) < 0$ : intérieur. Tangente issue de $M$ : $MT^2 = p(M)$.
 :::
 
 :::remarque Méthode cocycliques
@@ -40,7 +40,7 @@ $$
 d\big(f(A), f(B)\big) = d(A, B) \quad \forall A, B
 $$
 
-Les quatre isométries : **translation**, **rotation**, **symétrie axiale**, **symétrie centrale**.
+Directes : **translations**, **rotations** (dont la **symétrie centrale**). Indirectes : **symétries axiales**, **symétries glissées**.
 :::
 
 :::formule Tableau
@@ -50,8 +50,9 @@ Les quatre isométries : **translation**, **rotation**, **symétrie axiale**, **
 | Rotation de centre $O$, angle $\alpha$ | $+1$ (directe) | $\alpha = \pi$ : symétrie centrale |
 | Symétrie axiale | $-1$ | axe = médiatrice de $[AA']$ |
 | Symétrie centrale de centre $O$ | $+1$ | rotation d'angle $\pi$ |
+| Symétrie glissée | $-1$ | réflexion + translation parallèle à l'axe |
 
-Conservent : distances, angles, aires, alignements, parallélismes, milieux.
+Conservent : distances, angles géométriques, aires, alignements, parallélismes, milieux.
 :::
 
 :::remarque Construire une rotation
@@ -63,7 +64,7 @@ Toute isométrie du plan est une composition d'**au plus trois réflexions** (sy
 
 - 1 réflexion : symétrie axiale ;
 - 2 réflexions : translation ou rotation (directes) ;
-- 3 réflexions : symétrie glide (composée de réflexion et translation).
+- 3 réflexions : symétrie axiale ou **symétrie glissée** (composée d'une réflexion et d'une translation parallèle à l'axe).
 :::
 
 ## Similitudes directes
@@ -91,12 +92,12 @@ $$
 - **Conserve les barycentres** : $h\big((A, m; B, n)\big) = \big(h(A), m; h(B), n\big)$.
 :::
 
-:::formule Forme générale (repère)
+:::formule Écriture complexe
 $$
-f(M) = O + k \cdot R(\alpha)\big(\overrightarrow{OM}\big)
+z' = az + b \;(a \neq 0), \qquad k = |a|, \qquad \theta = \arg a, \qquad \omega = \frac{b}{1 - a} \;(a \neq 1)
 $$
 
-Toute similitude directe = homothétie de rapport $k$ composée avec une rotation de centre $O$.
+Toute similitude directe qui n'est pas une translation est la composée de l'homothétie de centre $\Omega$ et de rapport $k$ et de la rotation de centre $\Omega$ et d'angle $\theta$.
 :::
 
 :::formule Longueurs, aires

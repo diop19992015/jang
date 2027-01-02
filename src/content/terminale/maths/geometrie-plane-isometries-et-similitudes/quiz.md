@@ -34,7 +34,7 @@ Quelle affirmation sur quatre points $A$, $B$, $C$, $D$ est correcte pour prouve
 - [ ] Il suffit que les triangles $ABC$ et $ABD$ aient la même aire
 - [ ] Il faut que les quatre points soient à égale distance d'un même point, sans le démontrer
 
-> Les angles inscrits soutenant la même corde $[AB]$ et relevés par des points du même côté sont égaus si et seulement si les points sont cocycliques. Les autres propositions ne sont pas des critères.
+> Les angles inscrits soutenant la même corde $[AB]$ et relevés par des points du même côté sont égaux si et seulement si les points sont cocycliques. Les autres propositions ne sont pas des critères.
 
 ## Question
 
@@ -122,7 +122,7 @@ Que donne la composée de deux symétries axiales d'axes parallèles ?
 - [ ] Une homothétie
 - [ ] Une symétrie centrale
 
-> Son vecteur est perpendiculaire aux axes et vaut le double de la distance entre eux.
+> Son vecteur est perpendiculaire aux axes et sa norme vaut le double de la distance entre eux.
 
 ## Question
 
@@ -178,3 +178,47 @@ Combien de points fixes possède une translation de vecteur non nul ?
 - [ ] Une infinité
 
 > Chaque point est déplacé du même vecteur.
+
+## Question
+
+Quel est le sens direct (ou trigonométrique) du plan orienté ?
+
+- [ ] Le sens des aiguilles d'une montre
+- [x] Le sens inverse des aiguilles d'une montre
+- [ ] Le sens de l'axe des abscisses
+- [ ] Il dépend de l'angle
+
+> Sur le cercle trigonométrique, on tourne dans le sens direct pour passer de $\vec{i}$ à $\vec{j}$ : c'est le sens inverse des aiguilles d'une montre.
+
+## Question
+
+La similitude directe d'écriture complexe $z' = 2iz + 1$ a pour rapport et pour angle :
+
+- [ ] rapport $2i$, angle $0$
+- [x] rapport $2$, angle $\dfrac{\pi}{2}$
+- [ ] rapport $1$, angle $\dfrac{\pi}{2}$
+- [ ] rapport $2$, angle $\pi$
+
+> Pour $z' = az + b$, le rapport est $|a| = |2i| = 2$ et l'angle est $\arg a = \arg(2i) = \dfrac{\pi}{2}$.
+
+## Question
+
+Quel critère permet d'affirmer que deux triangles sont semblables ?
+
+- [ ] Ils ont un côté de même longueur
+- [x] Deux angles de l'un sont égaux à deux angles de l'autre
+- [ ] Ils ont la même aire
+- [ ] Ils ont le même périmètre
+
+> Le troisième angle est alors égal lui aussi (somme des angles égale à $\pi$), et les côtés homologues sont proportionnels.
+
+## Question
+
+Quatre points $A$, $B$, $C$, $D$ sont sur un même cercle, $C$ et $D$ étant de part et d'autre de $(AB)$. Si $\widehat{ACB} = 70^{\circ}$, que vaut $\widehat{ADB}$ ?
+
+- [ ] $70^{\circ}$
+- [ ] $140^{\circ}$
+- [x] $110^{\circ}$
+- [ ] $20^{\circ}$
+
+> Le quadrilatère $ACBD$ est inscrit : ses angles opposés sont supplémentaires, $180^{\circ} - 70^{\circ} = 110^{\circ}$.

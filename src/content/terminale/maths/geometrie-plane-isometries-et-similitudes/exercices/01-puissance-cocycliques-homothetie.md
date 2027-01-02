@@ -14,7 +14,7 @@ On considère un cercle $\mathcal{C}$ de centre $O(0\,;\,0)$ et de rayon $R = 5$
 
 1. Le point $M(8\,;\,0)$ est-il extérieur, sur ou intérieur à $\mathcal{C}$ ? Calculer sa puissance $p(M)$.
 2. Une sécante issue de $M$ coupe $\mathcal{C}$ en $A$ puis en $B$ avec $MA = 3$. Calculer $MB$.
-3. Soient les points $A(3\,;\,4)$, $B(-3\,;\,4)$, $C(0\,;\,5)$ et $D(0\,;\,1)$ du plan. Vérifier que les points $A$, $B$, $C$, $D$ appartiennent tous au cercle de centre $O$ et de rayon $5$, puis conclure sur leur cocyclicité.
+3. Soient les points $A(3\,;\,4)$, $B(-3\,;\,4)$, $C(0\,;\,5)$ et $D(0\,;\,1)$ du plan. Lesquels de ces points appartiennent au cercle $\mathcal{C}$ ? Les points $A$, $B$, $C$, $D$ sont-ils cocycliques ?
 4. Soit $h$ l'homothétie de centre $O$ et de rapport $k = 2$. Calculer les coordonnées de $h(C)$ et $h(D)$, puis la longueur $h(C)h(D)$.
 
 ## Solution
@@ -41,7 +41,7 @@ $$
 3 \times MB = 39 \qquad \text{d'où} \qquad MB = 13.
 $$
 
-$MB > MA$ est cohérent : $B$ est plus loin que $A$ puisque $A$ est le premier point de la sécante.
+$MB > MA$ est cohérent : $B$ est plus loin que $A$ puisque $A$ est le premier point de la sécante. (Ici, $MA = 3 = OM - R$ est la plus petite distance possible : la sécante est la droite $(OM)$, avec $A(5\,;\,0)$ et $B(-5\,;\,0)$, et l'on vérifie bien $MB = 8 + 5 = 13$.)
 
 **3. Cocyclicité de $A$, $B$, $C$, $D$.**
 
@@ -63,7 +63,7 @@ $A$, $B$ et $C$ sont à distance $5$ de $O$ : ils appartiennent au cercle $\math
 
 **4. Homothétie de rapport $2$.**
 
-$h$ multiplie les vecteurs $\overrightarrow{OA}$ par $2$ :
+$h$ multiplie les vecteurs $\overrightarrow{OM}$ par $2$ : l'image du point de coordonnées $(x\,;\,y)$ est $(2x\,;\,2y)$.
 
 $$
 h(C) = (2 \times 0\,;\, 2 \times 5) = (0\,;\,10), \qquad

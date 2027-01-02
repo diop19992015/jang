@@ -50,8 +50,12 @@ f \text{ continue sur } [a\,;\,b] \ \text{et} \ f(a) \times f(b) < 0
 $$
 :::
 
-:::formule Weierstrass
+:::formule Fonction continue sur un segment
 Une fonction continue sur $[a\,;\,b]$ y admet un **minimum** et un **maximum** (atteints).
+:::
+
+:::formule Dichotomie
+Après $n$ étapes sur $[a\,;\,b]$, la solution est encadrée à $\dfrac{b-a}{2^n}$ près.
 :::
 
 :::remarque Rédaction attendue
@@ -60,10 +64,12 @@ Trois étapes obligatoires : (1) « $f$ est continue sur $[a\,;\,b]$ », (2) « 
 
 ## Fonction réciproque
 
-:::formule Existence
+:::formule Théorème de la bijection
 $$
-f \text{ strictement monotone sur } I \;\Longrightarrow\; f^{-1} \text{ existe sur } f(I)
+f \text{ continue et strictement monotone sur } I \;\Longrightarrow\; f : I \to f(I) \text{ bijective}, \; f^{-1} \text{ continue, de même sens}
 $$
+
+Courbes de $f$ et $f^{-1}$ symétriques par rapport à $y = x$ (repère orthonormé). Image : $f([a\,;\,b]) = [f(a)\,;\,f(b)]$ si $f$ croît, $[f(b)\,;\,f(a)]$ si $f$ décroît.
 :::
 
 :::formule Propriétés
@@ -74,7 +80,7 @@ $$
 
 - $f$ croissante $\iff f^{-1}$ croissante ; $f$ décroissante $\iff f^{-1}$ décroissante.
 - $f(x) = k \iff x = f^{-1}(k)$, pour $k \in f(I)$.
-- Tableau de variations de $f^{-1}$ : permuter les **lignes** (valeurs et abscisses) de celui de $f$.
+- Tableau de variations de $f^{-1}$ : échanger la ligne des $x$ et la ligne des $f(x)$ de celui de $f$.
 :::
 
 :::remarque Points d'attention
@@ -86,7 +92,7 @@ $$
 ## Prolongement par continuité
 
 :::formule Définition
-$a$ valeur d'exclusion du domaine et $\lim\limits_{x \to a} f(x) = \ell$ (limite finie) : poser
+$a$ valeur d'exclusion du domaine et $\lim\limits_{x \to a} f(x) = \ell$ (limite **finie**) : poser
 
 $$
 f(a) = \ell

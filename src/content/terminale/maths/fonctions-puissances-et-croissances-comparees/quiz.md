@@ -178,3 +178,47 @@ Quel est le sens de variation de $x \mapsto \log_{1/2} x$ sur $]0\,;\,+\infty[$ 
 - [ ] Croissante puis décroissante
 
 > Sa base est comprise entre $0$ et $1$, comme $x \mapsto (1/2)^{x}$.
+
+## Question
+
+Quelle est la dérivée de $x \mapsto x^{\sqrt{2}}$ sur $]0\,;\,+\infty[$ ?
+
+- [ ] $x^{\sqrt{2}} \ln x$
+- [x] $\sqrt{2}\, x^{\sqrt{2} - 1}$
+- [ ] $\sqrt{2}\, x^{\sqrt{2}}$
+- [ ] $(\sqrt{2} - 1)\, x^{\sqrt{2}}$
+
+> $x^{\alpha} = e^{\alpha \ln x}$ a pour dérivée $\dfrac{\alpha}{x} e^{\alpha \ln x} = \alpha x^{\alpha - 1}$.
+
+## Question
+
+Que vaut $\lim\limits_{x \to +\infty} x^{-0{,}5}$ ?
+
+- [x] $0$
+- [ ] $+\infty$
+- [ ] $1$
+- [ ] $-0{,}5$
+
+> L'exposant est négatif : $x^{-0{,}5} = \dfrac{1}{\sqrt{x}}$ tend vers $0$.
+
+## Question
+
+Quelle est la dérivée de $x \mapsto \log_{10} x$ ?
+
+- [ ] $\dfrac{1}{x}$
+- [x] $\dfrac{1}{x \ln 10}$
+- [ ] $\dfrac{\ln 10}{x}$
+- [ ] $10^x$
+
+> $\log_{10} x = \dfrac{\ln x}{\ln 10}$, et $\ln 10$ est une constante.
+
+## Question
+
+Laquelle de ces affirmations est vraie ?
+
+- [ ] $e^x > x^{10}$ pour tout réel $x > 0$
+- [x] $\dfrac{e^x}{x^{10}}$ tend vers $+\infty$ quand $x \to +\infty$
+- [ ] $\dfrac{\ln x}{\sqrt{x}}$ tend vers $+\infty$ quand $x \to +\infty$
+- [ ] $x \ln x$ tend vers $-\infty$ quand $x \to 0^+$
+
+> Croissances comparées. La première est fausse : pour $x = 10$, $e^{10} \approx 22\,026 < 10^{10}$.

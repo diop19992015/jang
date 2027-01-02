@@ -48,7 +48,7 @@ $$
 \lim_{x \to 2} f(x) = \lim_{x \to 2} \frac{x+2}{x} = \frac{4}{2} = 2.
 $$
 
-La fonction n'est pas définie en $2$ mais la limite existe et vaut $2$ : le point $(2\,;\,2)$ est un **point singulier isolé** (un « trou » dans la courbe).
+La fonction n'est pas définie en $2$ mais sa limite en $2$ est finie : $f$ est **prolongeable par continuité** en $2$ en posant $f(2) = 2$. La droite $x = 2$ n'est donc **pas** une asymptote (la courbe présente seulement un « trou » au point $(2\,;\,2)$).
 
 **2. Limite en $0$ et asymptote verticale.**
 
@@ -65,7 +65,7 @@ $$
 \lim_{x \to +\infty} f(x) = \lim_{x \to +\infty} \frac{x+2}{x} = \lim_{x \to +\infty} \left(1 + \frac{2}{x}\right) = 1.
 $$
 
-La limite est finie : la droite $y = 1$ est une **asymptote horizontale** de $\mathcal{C}_f$.
+La limite est finie : la droite $y = 1$ est une **asymptote horizontale** de $\mathcal{C}_f$ en $+\infty$ (et aussi en $-\infty$, par le même calcul).
 
 **4. Continuité en $0$ de $g$.**
 

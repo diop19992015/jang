@@ -34,18 +34,18 @@ $$
 Cas des zéros : $f(a) \times f(b) < 0 \Rightarrow \exists\, c \in \,]a\,;\,b[$ tel que $f(c) = 0$. Monotonie $\Rightarrow$ unicité.
 :::
 
-:::formule Fonction réciproque
-$f$ strictement monotone sur $I$ $\Rightarrow$ $f^{-1}$ existe sur $f(I)$, strictement monotone de **même sens**.
+:::formule Fonction réciproque (théorème de la bijection)
+$f$ continue et strictement monotone sur $I$ $\Rightarrow$ $f$ est une bijection de $I$ sur $f(I)$ ; $f^{-1}$ est continue, strictement monotone de **même sens**, et sa courbe est symétrique de celle de $f$ par rapport à la droite $y = x$.
 
 $$
 f(x) = k \iff x = f^{-1}(k) \quad (k \in f(I))
 $$
 
-Propriétés : $f^{-1}(f(x)) = x$ ; le tableau de variations de $f^{-1}$ s'obtient en permutant les lignes de celui de $f$.
+Propriétés : $f^{-1}(f(x)) = x$ ; le tableau de variations de $f^{-1}$ s'obtient en échangeant la ligne des $x$ et celle des $f(x)$.
 :::
 
 :::formule Prolongement par continuité
-Si $\lim\limits_{x \to a} f(x) = \ell$ existe ($a$ exclu du domaine), poser :
+Si $\lim\limits_{x \to a} f(x) = \ell$ est **finie** ($a$ exclu du domaine), poser :
 
 $$
 f(a) = \ell
@@ -69,7 +69,7 @@ $$
 2. **Fonction morceau par morceau** : calculer la limite au point de jonction, poser la constante égale à cette limite.
 3. **Prouver l'existence d'une solution** : $f$ continue sur $[a\,;\,b]$ + signes contraires aux bornes + TVI cité.
 4. **Prouver l'unicité** : montrer $f' > 0$ ou $f' < 0$ (monotonie stricte).
-5. **Résoudre $f(x) = k$ avec un tableau** : lire $k$ dans la ligne des valeurs, remonter à la ligne des $x$ (c'est $f^{-1}(k)$), vérifier $k \in f(I)$.
+5. **Résoudre $f(x) = k$ avec un tableau** : sur chaque intervalle où $f$ est continue et strictement monotone, vérifier que $k$ appartient à l'image ; il y a alors une solution et une seule sur cet intervalle (encadrée par dichotomie si besoin).
 6. **Prolonger** : calculer la limite en la valeur d'exclusion, définir $f$ en ce point par cette limite, conclure à la continuité.
 
 :::erreur Les erreurs qui coûtent des points
@@ -82,7 +82,9 @@ $$
 
 ## Vocabulaire
 
-- **Continuité** : la fonction n'a ni saut ni trou : limite = valeur.
+- **Continuité** : sur un intervalle, la courbe se trace sans lever le crayon ; en un point : limite = valeur.
+- **Bijection** : chaque valeur de l'image est atteinte une fois et une seule.
+- **Dichotomie** : méthode qui divise par $2$ à chaque étape l'intervalle contenant la solution.
 - **Rupture de continuité** : point où la limite n'existe pas ou ne vaut pas $f(a)$.
 - **Théorème des valeurs intermédiaires (TVI)** : une fonction continue prend toutes les valeurs comprises entre ses valeurs aux bornes.
 - **Monotonie stricte** : croissante ou décroissante ; garantit l'unicité et l'existence de la réciproque.

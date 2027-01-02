@@ -122,7 +122,7 @@ $$
 \boxed{\ln x \leq x - 1} \quad (\forall x > 0).
 $$
 
-*Remarque :* c'est l'inégalité fondamentale du logarithme, liée à la convexité de $\ln$.
+*Remarque :* c'est l'inégalité fondamentale du logarithme : $\ln$ est **concave**, sa courbe est au-dessous de sa tangente $y = x - 1$ au point d'abscisse $1$.
 
 **7.** *Pas de solution dans $]0\,;\,2[$ :*
 
@@ -158,5 +158,5 @@ Signes contraires : par le **théorème des valeurs intermédiaires**, il existe
 :::
 
 :::remarque Barème indicatif (10 points)
-Partie A : 3 points (1 + 1 + 1). Partie B : 2 points (1 + 1). Partie C : 5 points (2,5 + 2,5). Une réponse juste sans justification perçoit la moitié des points de la question.
+Partie A : 3 points (1 + 1 + 1). Partie B : 2 points (1 + 1). Partie C : 5 points (2,5 + 2,5).
 :::

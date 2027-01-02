@@ -159,5 +159,5 @@ Donc $F(3\,;\,0\,;\,0)$.
 :::
 
 :::remarque Barème indicatif (10 points)
-Partie A : 4 points (2 + 2). Partie B : 2 points. Partie C : 4 points (3 + 1). Une réponse juste sans justification perçoit la moitié des points de la question.
+Partie A : 4 points (2 + 2). Partie B : 2 points. Partie C : 4 points (3 + 1).
 :::

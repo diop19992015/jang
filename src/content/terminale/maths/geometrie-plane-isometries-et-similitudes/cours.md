@@ -22,25 +22,24 @@ Les isométries et les similitudes sont le langage des transformations du plan :
 ## Angles orientés
 
 :::definition Angle orienté
-Soient deux demi-droites $\vec{u}$ et $\vec{v}$ de même origine $O$. L'**angle orienté** $(\vec{u}, \vec{v})$ est défini par sa **mesure algébrique** $\theta$ :
+Le plan est orienté : le **sens direct** (ou trigonométrique) est le sens **inverse** des aiguilles d'une montre. Pour deux vecteurs non nuls $\vec{u}$ et $\vec{v}$, l'**angle orienté** $(\vec{u}, \vec{v})$ mesure la rotation qui fait passer de la direction de $\vec{u}$ à celle de $\vec{v}$ :
 
-- $\theta > 0$ : rotation **directe** (sens des aiguilles d'une montre, sens trigonométrique) ;
-- $\theta < 0$ : rotation **indirecte** ;
-- $|\theta|$ mesure l'angle géométrique entre les deux demi-droites.
-
-La mesure est unique dans $]-\pi, \pi]$ et se lit sur le cercle trigonométrique à partir de $\vec{u}$ vers $\vec{v}$.
+- une mesure $\theta > 0$ correspond au sens direct, une mesure $\theta < 0$ au sens indirect ;
+- un angle orienté a une infinité de mesures, égales à $2k\pi$ près ; une seule est dans $]-\pi\,;\,\pi]$ : c'est la **mesure principale** ;
+- la valeur absolue de la mesure principale est l'angle géométrique entre $\vec{u}$ et $\vec{v}$.
 :::
 
 :::formule Propriétés des angles orientés
-- $(\vec{u}, \vec{v}) = -(\vec{v}, \vec{u})$ (changement de sens).
-- $(\vec{u}, \vec{v}) + (\vec{v}, \vec{w}) \equiv (\vec{u}, \vec{w}) \pmod{2\pi}$.
-- Si $O$ est le centre du cercle et $A$, $B$, $C$, $D$ quatre points de ce cercle, alors les angles orientés $\widehat{ACB}$ et $\widehat{ADB}$ soutiennent le **même arc** $[AB]$ : ils ont la **même mesure modulo $\pi$** — c'est le lien direct avec la cocyclicité.
+- $(\vec{v}, \vec{u}) \equiv -(\vec{u}, \vec{v}) \pmod{2\pi}$ (changement de sens).
+- **Relation de Chasles** : $(\vec{u}, \vec{v}) + (\vec{v}, \vec{w}) \equiv (\vec{u}, \vec{w}) \pmod{2\pi}$.
+- $(-\vec{u}, \vec{v}) \equiv (\vec{u}, \vec{v}) + \pi \pmod{2\pi}$ et, pour $k > 0$, $(k\vec{u}, \vec{v}) \equiv (\vec{u}, \vec{v})$.
+- $\vec{u}$ et $\vec{v}$ sont colinéaires $\iff (\vec{u}, \vec{v}) \equiv 0 \pmod{\pi}$.
 :::
 
 :::methode Utiliser les angles orientés pour une cocyclicité
-1. Repérer l'arc commun $[AB]$ vu par $C$ et par $D$.
-2. Calculer ou identifier $\widehat{ACB}$ et $\widehat{ADB}$ en mesures **orientées**.
-3. Si $\widehat{ACB} = \widehat{ADB} \pmod{\pi}$, alors $A$, $B$, $C$, $D$ sont cocycliques.
+1. Vérifier que les quatre points sont distincts et que trois d'entre eux ne sont pas alignés.
+2. Calculer les angles orientés $(\overrightarrow{CA}, \overrightarrow{CB})$ et $(\overrightarrow{DA}, \overrightarrow{DB})$.
+3. S'ils sont égaux **modulo $\pi$**, alors $A$, $B$, $C$, $D$ sont cocycliques (et réciproquement). L'avantage des angles orientés : on n'a pas à distinguer la position de $C$ et $D$ par rapport à $(AB)$.
 :::
 
 ## Points cocycliques
@@ -51,16 +50,13 @@ Quatre points $A$, $B$, $C$, $D$ sont **cocycliques** (ou concycliques) s'ils ap
 Un triangle admet toujours un **cercle circonscrit** : son centre est le point de concours des médiatrices de ses côtés.
 :::
 
-:::formule Condition d'alignement inscrit dans un cercle
-Si $A$, $B$, $C$, $D$ sont quatre points distincts, deux à deux différents, alors :
+:::formule Critère de cocyclicité
+Soient $A$, $B$, $C$, $D$ quatre points distincts, $C$ et $D$ n'étant pas sur la droite $(AB)$.
 
-$$
-A,\, B,\, C,\, D \text{ cocycliques} \iff \widehat{ACB} = \widehat{ADB} \pmod{\pi}
-$$
+- Avec les **angles orientés** : $A$, $B$, $C$, $D$ cocycliques $\iff (\overrightarrow{CA}, \overrightarrow{CB}) \equiv (\overrightarrow{DA}, \overrightarrow{DB}) \pmod{\pi}$.
+- Avec les **angles géométriques** : si $C$ et $D$ sont du **même côté** de $(AB)$, ils sont cocycliques avec $A$ et $B$ $\iff \widehat{ACB} = \widehat{ADB}$ ; s'ils sont de **part et d'autre** de $(AB)$, $\iff \widehat{ACB} + \widehat{ADB} = \pi$ (quadrilatère $ACBD$ inscrit : angles opposés supplémentaires).
 
-(cas où $C$ et $D$ sont du **même côté** de la droite $AB$ ; si $C$ et $D$ sont de côtés opposés, la somme des angles vaut $\pi$).
-
-En d'autres termes : **deux points vus sous le même angle depuis deux points d'une même arête sont cocycliques**.
+En d'autres termes : **deux points $C$ et $D$ situés du même côté de $(AB)$ et qui voient le segment $[AB]$ sous le même angle sont sur un même cercle passant par $A$ et $B$**.
 :::
 
 :::formule Puissance d'un point
@@ -70,19 +66,19 @@ Soit un cercle $\mathcal{C}$ de centre $O$ et de rayon $R$, et $M$ un point du p
 - $M$ sur le cercle : $p(M) = 0$ ;
 - $M$ intérieur : $p(M) = OM^2 - R^2 < 0$ et $MA \times MB = -p(M)$ pour la corde $AB$ passant par $M$.
 
-Conséquence : si deux sécantes $MAB$ et $MCD$ coupent le cercle, alors $MA \times MB = MC \times MD$.
+Conséquence : si deux sécantes $MAB$ et $MCD$ coupent le cercle, alors $MA \times MB = MC \times MD$. Dans tous les cas, avec des vecteurs : $\overrightarrow{MA} \cdot \overrightarrow{MB} = OM^2 - R^2$. Si $M$ est extérieur et $T$ le point de contact d'une tangente issue de $M$ : $MT^2 = p(M)$.
 :::
 
 :::formule Angles dans un cercle
 - Angle inscrit : $\widehat{ACB} = \dfrac{1}{2}\, \widehat{AOB}$ ($O$ centre, $A$, $B$ extrémités de l'arc vu par $C$).
-- Angle inscrit dans un demi-cercle : tout angle inscrit dans un cercle dont un diamètre est une corde vaut $\dfrac{\pi}{2}$.
+- Angle inscrit dans un demi-cercle : un angle inscrit qui intercepte un **diamètre** est **droit** ($\dfrac{\pi}{2}$).
 - Angles inscrits soutenant le même arc sont égaux.
 :::
 
 :::methode Montrer que quatre points sont cocycliques
 1. Calculer (ou identifier) un angle inscrit $\widehat{ACB}$.
 2. Calculer l'angle $\widehat{ADB}$ correspondant, soutenu par la même corde $[AB]$.
-3. S'ils sont égaux (ou complémentaires à $\pi$ selon la position des points), conclure : $A$, $B$, $C$, $D$ sont cocycliques.
+3. S'ils sont égaux (points du même côté de $(AB)$) ou supplémentaires, c'est-à-dire de somme $\pi$ (points de part et d'autre), conclure : $A$, $B$, $C$, $D$ sont cocycliques.
 
 Autre méthode : montrer que le point de concours des médiatrices de $ABC$ est à égale distance de $D$.
 :::
@@ -102,39 +98,44 @@ $$
 \forall A, B: \quad d\big(f(A), f(B)\big) = d(A, B).
 $$
 
-Les quatre isométries du plan sont : la **translation**, la **rotation**, la **symétrie axiale** et la **symétrie centrale**. Toute isométrie du plan est une composition d'au plus trois réflexions.
+Les isométries du plan sont :
+- les isométries **directes** (qui conservent les angles orientés) : l'identité, les **translations** et les **rotations** (la **symétrie centrale** est la rotation d'angle $\pi$) ;
+- les isométries **indirectes** (qui changent les angles orientés en leurs opposés) : les **symétries axiales** (réflexions) et les **symétries glissées** (composée d'une réflexion et d'une translation de vecteur non nul parallèle à l'axe).
+
+Toute isométrie du plan est la composée d'au plus **trois** réflexions.
 :::
 
 :::formule Tableau des isométries
 | Isométrie | Déterminant | Composition |
 | --- | --- | --- |
 | Translation de vecteur $\vec{v}$ | $1$ | 2 réflexions (axes parallèles) |
-| Rotation de centre $O$ et d'angle $\alpha$ | $1$ | 2 réflexions (axes sécents en $O$) |
+| Rotation de centre $O$ et d'angle $\alpha$ | $1$ | 2 réflexions (axes sécants en $O$, d'angle $\dfrac{\alpha}{2}$) |
 | Symétrie axiale | $-1$ | 1 réflexion |
-| Symétrie centrale (rotation d'angle $\pi$) | $1$ | 2 réflexions (axes perpendiculaires) |
+| Symétrie centrale (rotation d'angle $\pi$) | $1$ | 2 réflexions (axes perpendiculaires en $O$) |
+| Symétrie glissée | $-1$ | 3 réflexions |
 
-Les isométries de déterminant $+1$ sont les **isométries directes** : translations et rotations.
+Le « déterminant » est celui de la partie linéaire de l'isométrie dans un repère orthonormé. Les isométries de déterminant $+1$ sont les **isométries directes** : translations et rotations.
 :::
 
 :::formule Propriétés conservées par toute isométrie
 - Les **distances** et les **longueurs** ;
-- Les **angles** (et les angles orientés) ;
-- L'**alignement**, le **parallélisme**, les **milieux** ;
-- L'aire (et son signe) et la **colinéarité**.
+- Les **angles géométriques** ; les angles **orientés** sont conservés par les isométries directes et changés en leurs opposés par les isométries indirectes ;
+- L'**alignement**, le **parallélisme**, l'**orthogonalité**, les **milieux** et plus généralement les **barycentres** ;
+- Les **aires**.
 :::
 
 :::remarque Repérer une rotation
 Si $f$ est la rotation de centre $O$ et d'angle $\alpha$, alors $O$ est fixe et pour tout point $A$ :
 
 $$
-OA = O f(A), \qquad \widehat{A O f(A)} = \alpha.
+OA = O f(A), \qquad \big(\overrightarrow{OA}, \overrightarrow{Of(A)}\big) \equiv \alpha \pmod{2\pi}.
 $$
 
-Pour construire le centre d'une rotation qui transforme $A$ en $A'$ et $B$ en $B'$ : le centre est à l'intersection des médiatrices de $[AA']$ et de $[BB']$ (les deux médiatrices se coupent en un point : centre de la rotation).
+Pour construire le centre d'une rotation qui transforme $A$ en $A'$ et $B$ en $B'$ : le centre appartient à la médiatrice de $[AA']$ et à celle de $[BB']$ ; quand ces deux médiatrices sont sécantes, leur point d'intersection est le centre. L'angle est alors $(\overrightarrow{AB}, \overrightarrow{A'B'})$.
 :::
 
 :::exemple Retrouver une figure par isométrie
-Soit $ABC$ un triangle isocèle en $A$ avec $AB = AC = 5$ et $BC = 6$. La symétrie axiale d'axe $(BC)$ échange $B$ et $C$ et laisse $A$ fixe : elle transforme le triangle en lui-même. En revanche, la symétrie d'axe $(AB)$ transforme $C$ en un point $C'$ tel que $AC' = AC = 5$ et $BC' = BC = 6$ : le triangle $ABC'$ est le symétrique de $ABC$.
+Soit $ABC$ un triangle isocèle en $A$ avec $AB = AC = 5$ et $BC = 6$. La symétrie axiale d'axe la **médiatrice de $[BC]$** (qui passe par $A$, car $AB = AC$) échange $B$ et $C$ et laisse $A$ fixe : elle transforme le triangle en lui-même. Sa hauteur issue de $A$ mesure $\sqrt{5^2 - 3^2} = 4$. En revanche, la symétrie d'axe $(AB)$ transforme $C$ en un point $C'$ tel que $AC' = AC = 5$ et $BC' = BC = 6$ : le triangle $ABC'$ est le symétrique de $ABC$.
 :::
 
 :::piege Attention au sens de composition
@@ -144,13 +145,13 @@ $f \circ g$ signifie **appliquer $g$ puis $f$**. Les compositions d'isométries 
 ## Similitudes directes
 
 :::definition Similitude directe
-Une **similitude directe** du plan est une transformation qui multiplie toutes les distances par un même facteur $k > 0$ (le **rapport** de la similitude) et préserve les angles orientés :
+Une **similitude directe** du plan est une transformation qui multiplie toutes les distances par un même facteur $k > 0$ (le **rapport** de la similitude) et **conserve les angles orientés** :
 
 $$
 \forall A, B: \quad d\big(f(A), f(B)\big) = k \cdot d(A, B).
 $$
 
-Une similitude directe est soit une **homothétie**, soit la composition d'une homothétie et d'une rotation.
+Une similitude directe qui n'est pas une translation possède un unique point fixe $\Omega$, son **centre** : c'est alors la composée (dans n'importe quel ordre) de l'homothétie de centre $\Omega$ et de rapport $k$ et d'une rotation de centre $\Omega$ et d'angle $\theta$, l'**angle** de la similitude. Les isométries directes sont les similitudes directes de rapport $1$.
 :::
 
 :::formule Homothétie
@@ -167,33 +168,32 @@ $$
 :::
 
 :::formule Propriétés de l'homothétie
-- L'homothétie est une **similitude directe** de rapport $k$ (elle multiplie les longueurs par $|k|$ et conserve les angles).
+- L'homothétie est une **similitude directe** de rapport $|k|$ et d'angle $0$ si $k > 0$, $\pi$ si $k < 0$ (elle multiplie les longueurs par $|k|$ et conserve les angles orientés).
 - Elle transforme une droite en une **droite parallèle**.
 - Elle transforme un triangle en un **triangle semblable**.
 - Si $G$ est le barycentre de $(A, m)$ et $(B, n)$, alors $h(G)$ est le barycentre de $(h(A), m)$ et $(h(B), n)$ : **conservation des barycentres**.
-- Elle transforme un cercle en un cercle, le multipliant son rayon par $|k|$.
+- Elle transforme un cercle en un cercle, en multipliant son rayon par $|k|$.
 :::
 
-:::formule Similitude directe au centre $O$ et rapport $k$
-Toute similitude directe peut s'écrire, dans un repère, sous la forme :
+:::formule Écriture complexe d'une similitude directe
+Dans un repère orthonormé direct, une similitude directe s'écrit $z' = az + b$ avec $a \in \mathbb{C}^*$ et $b \in \mathbb{C}$ :
 
-$$
-f(M) = O + k \cdot R(\alpha) \cdot \overrightarrow{OM},
-$$
+- son **rapport** est $k = |a|$ et son **angle** est $\theta = \arg a$ ;
+- si $a = 1$, c'est la translation de vecteur d'affixe $b$ ;
+- si $a \neq 1$, son **centre** $\Omega$ a pour affixe $\omega = \dfrac{b}{1 - a}$, et $z' - \omega = a(z - \omega)$.
 
-où $R(\alpha)$ est la rotation d'angle $\alpha$. En particulier :
+Exemple : $z' = iz + 2$ a pour rapport $|i| = 1$ et angle $\dfrac{\pi}{2}$ : c'est la rotation de centre d'affixe $\dfrac{2}{1 - i} = 1 + i$ et d'angle $\dfrac{\pi}{2}$.
 
-$$
-f(M) = \frac{\sum m_i f(A_i)}{\sum m_i} \qquad \text{si } f \text{ est affine (cas particulier des similitudes)}.
-$$
+Une similitude directe conserve les angles orientés, l'alignement, le parallélisme, les **barycentres** ; elle multiplie les longueurs par $k$ et les aires par $k^2$.
 :::
 
 :::methode Démontrer que deux triangles sont semblables
-1. Montrer que les trois côtés de l'un sont proportionnels à ceux de l'autre (réciproque du théorème de Thalès, ou rapport de deux côtés + angle compris).
-2. Ou montrer que l'un est l'image de l'autre par une similitude (homothétie + rotation).
-3. En déduire l'égalité des angles et la proportionnalité des hauteurs, médianes, bissectrices.
+Trois critères, au choix :
+1. **Deux angles** de l'un sont égaux à deux angles de l'autre (le troisième l'est alors automatiquement) ;
+2. les **trois côtés** de l'un sont proportionnels à ceux de l'autre ;
+3. **un angle égal** compris entre deux côtés **proportionnels**.
 
-Attention : deux triangles de mêmes côtés ne sont pas toujours semblables (il faut le rapport) ; deux triangles de mêmes angles le sont toujours.
+On peut aussi montrer que l'un est l'image de l'autre par une similitude. On en déduit l'égalité des angles et la proportionnalité de toutes les longueurs (hauteurs, médianes…) dans le rapport $k$.
 :::
 
 :::exemple Homothétie et triangle
@@ -205,7 +205,7 @@ Si $G$ est le centre de gravité de $ABC$, alors $h(G)$ est le centre de gravit�
 :::erreur Les erreurs qui coûtent des points
 1. Confondre similitude et isométrie : une similitude de rapport $k \neq 1$ **ne** conserve **pas** les longueurs (elle les multiplie par $k$).
 2. Oublier que l'homothétie de rapport $k$ multiplie les longueurs par $|k|$ (le signe de $k$ donne le côté, pas la longueur).
-3. Écrire que deux triangles sont semblables parce qu'ils ont deux angles égaux sans préciser que le troisième l'est aussi (somme des angles).
+3. Associer les sommets dans le mauvais ordre : les côtés proportionnels doivent être **homologues** (opposés à des angles égaux).
 4. Utiliser une homothétie de rapport $0$ (interdite) ou de centre mal choisi.
 :::
 
@@ -221,8 +221,9 @@ Si deux figures sont semblables de rapport $k$, alors :
 
 - **Points cocycliques** : $A$, $B$, $C$, $D$ cocycliques $\iff$ angles inscrits soutenant la même corde égaux (à $\pi$ près selon les côtés).
 - **Puissance d'un point** : $MA \times MB = MC \times MD$ pour deux sécantes issues de $M$.
-- **Isométries** : translations, rotations, symétries — elles conservent distances, angles, aires et alignements ; celles de déterminant $+1$ (translations, rotations) sont directes.
-- **Similitude directe** : multiplie les distances par $k > 0$ et conserve les angles orientés ; l'**homothétie** en est le cas le plus courant.
+- **Isométries** : translations, rotations (dont la symétrie centrale), symétries axiales et symétries glissées — elles conservent distances, angles géométriques, aires et alignements ; les directes (translations, rotations) conservent aussi les angles orientés.
+- **Similitude directe** : multiplie les distances par $k > 0$ et conserve les angles orientés ; écriture complexe $z' = az + b$, rapport $|a|$, angle $\arg a$, centre $\dfrac{b}{1-a}$ si $a \neq 1$ ; l'**homothétie** en est le cas le plus courant.
+- **Triangles semblables** : deux angles égaux, ou trois côtés proportionnels, ou un angle égal entre deux côtés proportionnels.
 - **Homothétie** : $\overrightarrow{Oh(A)} = k \overrightarrow{OA}$ ; elle envoie une droite sur une droite parallèle et un triangle sur un triangle semblable.
 - Deux figures semblables de rapport $k$ : longueurs $\times k$, aires $\times k^2$.
 - Les applications affines (translations, homothéties, symétries…) conservent les **barycentres**.

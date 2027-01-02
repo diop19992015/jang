@@ -42,9 +42,17 @@ $$
 Domaine : $]0\,;\,+\infty[$ ; asymptote verticale $x = 0$ ; sens de variation **identique** à celui de $a^x$.
 :::
 
+:::formule Fonction puissance ($x > 0$, $\alpha$ réel)
+$$
+x^{\alpha} = e^{\alpha \ln x}, \qquad \big(x^{\alpha}\big)' = \alpha x^{\alpha - 1}
+$$
+
+Croissante si $\alpha > 0$ (de $0$ à $+\infty$), décroissante si $\alpha < 0$ (de $+\infty$ à $0$).
+:::
+
 :::formule Changement de base
 $$
-\log_a x = \frac{\ln x}{\ln a} = \frac{\log x}{\log a}
+\log_a x = \frac{\ln x}{\ln a} = \frac{\log x}{\log a} \quad (\log : \text{logarithme décimal})
 $$
 
 Exemple : $\log_2 8 = \dfrac{\ln 8}{\ln 2} = 3$.
@@ -87,7 +95,7 @@ $$
 2. Inverser les sens de variation pour $0 < a < 1$ (cas $a = \dfrac{1}{3}$ !).
 3. Écrire $\ln(xy) = \ln x \times \ln y$ ou $\ln(x+y) = \ln x + \ln y$.
 4. Appliquer les croissances comparées avec une base $0 < a < 1$ sans la ramener à une base $> 1$ : par exemple $\dfrac{x}{(1/2)^x} \to +\infty$ (et non $0$) car $(1/2)^x \to 0$.
-5. Affirmer une inégalité du type $e^x > x^2$ **pour tout $x$** : elle n'est vraie qu'à partir d'une certaine valeur.
+5. Affirmer une inégalité du type $e^x > x^{10}$ **pour tout $x$** : elle est fausse pour $x = 10$ et n'est vraie qu'à partir d'une certaine valeur.
 :::
 
 ## Vocabulaire
@@ -95,7 +103,8 @@ $$
 - **Base $a$** : réel $a > 0$, $a \neq 1$, servant de base à $a^x$ et $\log_a x$.
 - **Exponentielle de base $a$** : la fonction $x \mapsto a^x$, strictement monotone, bijective de $\mathbb{R}$ sur $]0\,;\,+\infty[$.
 - **Logarithme de base $a$** : $\log_a x$ tel que $a^{\log_a x} = x$.
-- **Logarithme népérien** : $\ln = \log_e$ avec $e \approx 2{,}718$.
+- **Logarithme népérien** : $\ln = \log_e$ avec $e \approx 2{,}718$ ; **logarithme décimal** : $\log = \log_{10}$.
+- **Fonction puissance** : $x \mapsto x^{\alpha} = e^{\alpha \ln x}$ sur $]0\,;\,+\infty[$.
 - **Changement de base** : $\log_a x = \dfrac{\ln x}{\ln a}$.
 - **Croissances comparées** : classement des vitesses de croissance à l'infini : $\ln x \ll x^{\alpha} \ll a^x$.
 - **Encadrement** : placer une valeur entre deux bornes calculables.

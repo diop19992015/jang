@@ -112,7 +112,7 @@ $$
 
 *Première solution dans $]0\,;\,1[$ :* $\varphi(0) < 0 < \varphi(1)$ et $\varphi$ est continue sur $[0\,;\,1]$ : par le **théorème des valeurs intermédiaires**, il existe $c_1 \in \,]0\,;\,1[$ tel que $\varphi(c_1) = 0$. Comme $f$ est **strictement croissante** sur $[0\,;\,1]$, cette solution est **unique** sur cet intervalle.
 
-*Seconde solution dans $]2\,;\,3[$ :* $\varphi(1) > 0$ et $\varphi(2) > 0$ : pas de solution dans $]1\,;\,2]$ (le signe ne change pas). En revanche $\varphi(2) > 0 > \varphi(3)$ : par le TVI, il existe $c_2 \in \,]2\,;\,3[$ tel que $\varphi(c_2) = 0$, **unique** car $f$ est strictement décroissante sur $]1\,;\,+\infty[$.
+*Seconde solution dans $]2\,;\,3[$ :* $\varphi$ est strictement décroissante sur $[1\,;\,+\infty[$ (comme $f$). Sur $[1\,;\,2]$, on a donc $\varphi(x) \geq \varphi(2) > 0$ : pas de solution. En revanche $\varphi(2) > 0 > \varphi(3)$ : par le TVI, il existe $c_2 \in \,]2\,;\,3[$ tel que $\varphi(c_2) = 0$, **unique** sur $[1\,;\,+\infty[$ par stricte décroissance.
 
 *Aucune autre solution :* sur $]-\infty\,;\,0[$, $f(x) = x e^{-x} \leq 0 < \dfrac{1}{2e}$ ; sur $]3\,;\,+\infty[$, $f$ décroît de $f(3) \approx 0{,}149 < \dfrac{1}{2e}$ vers $0$, donc reste strictement inférieure à $\dfrac{1}{2e}$.
 
@@ -131,5 +131,5 @@ $$
 :::
 
 :::remarque Barème indicatif (10 points)
-Partie A : 3 points (2 + 1). Partie B : 3 points (1,5 + 1,5). Partie C : 4 points (1,5 + 2,5). Une réponse juste sans justification perçoit la moitié des points de la question.
+Partie A : 3 points (2 + 1). Partie B : 3 points (1,5 + 1,5). Partie C : 4 points (1,5 + 2,5).
 :::

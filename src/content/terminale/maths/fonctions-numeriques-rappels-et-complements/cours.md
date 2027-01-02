@@ -53,7 +53,7 @@ Si $f$ et $g$ sont continues en $a$, alors :
 :::
 
 :::methode Prouver qu'une fonction rationnelle est continue
-1. Déterminer le domaine $D$ (exclure les racines et les zéros du dénominateur).
+1. Déterminer le domaine $D$ (exclure les zéros du dénominateur).
 2. Pour tout $a \in D$ : écrire $\lim\limits_{x \to a} f(x)$, puis remplacer $x$ par $a$ (licite, le dénominateur ne s'annule pas).
 3. Conclure : $\lim\limits_{x \to a} f(x) = f(a)$, donc $f$ est continue en $a$, donc continue sur $D$.
 :::
@@ -113,32 +113,52 @@ Posons $f(x) = x^3 + x - 1$ : polynôme, donc continue sur $\mathbb{R}$.
 :::
 
 :::piege Le TVI exige la continuité
-Écrire « $f(0) < 0 < f(1)$ donc il y a une solution » **sans** avoir vérifié la continuité est une faute. Un fonction discontinue peut sauter la valeur $0$ sans jamais l'atteindre.
+Écrire « $f(0) < 0 < f(1)$ donc il y a une solution » **sans** avoir vérifié la continuité est une faute. Une fonction discontinue peut sauter la valeur $0$ sans jamais l'atteindre.
+:::
+
+:::methode Encadrer la solution par dichotomie
+Si $f$ est continue sur $[a\,;\,b]$ avec $f(a)$ et $f(b)$ de signes contraires, on calcule $f\left(\dfrac{a+b}{2}\right)$ et l'on garde la moitié d'intervalle aux bornes de laquelle $f$ change encore de signe. On recommence : après $n$ étapes, la solution est encadrée par un intervalle d'amplitude $\dfrac{b-a}{2^n}$.
+
+Exemple : pour $x^3 + x - 1 = 0$ sur $[0\,;\,1]$, $f(0{,}5) = -0{,}375 < 0$ donc $c \in [0{,}5\,;\,1]$ ; $f(0{,}75) \approx 0{,}17 > 0$ donc $c \in [0{,}5\,;\,0{,}75]$, etc. ($c \approx 0{,}682$).
 :::
 
 ## Fonction réciproque
 
-:::formule Existence de la réciproque
-Si $f$ est **strictement monotone** sur un intervalle $I$ (strictement croissante ou strictement décroissante), elle est injective sur $I$ : elle admet une **réciproque** $f^{-1}$ définie sur $f(I)$, strictement monotone de même sens.
+:::formule Théorème de la bijection
+Si $f$ est **continue** et **strictement monotone** sur un intervalle $I$, alors :
+- $f(I)$ est un intervalle, et $f$ réalise une **bijection** de $I$ sur $J = f(I)$ : pour tout $k \in J$, l'équation $f(x) = k$ a **une unique** solution dans $I$ ;
+- la réciproque $f^{-1}$, définie sur $J$, est continue et strictement monotone, **de même sens** que $f$ ;
+- dans un repère orthonormé, les courbes de $f$ et de $f^{-1}$ sont **symétriques par rapport à la droite $y = x$**.
+:::
+
+:::formule Image d'un intervalle
+Pour $f$ continue et strictement **croissante** :
+
+| $I$ | $[a\,;\,b]$ | $[a\,;\,b[$ | $]a\,;\,+\infty[$ |
+| --- | --- | --- | --- |
+| $f(I)$ | $[f(a)\,;\,f(b)]$ | $\big[f(a)\,;\,\lim\limits_{x \to b^-} f(x)\big[$ | $\big]\lim\limits_{x \to a^+} f(x)\,;\,\lim\limits_{x \to +\infty} f(x)\big[$ |
+
+Si $f$ est strictement **décroissante**, on échange les bornes : par exemple $f([a\,;\,b]) = [f(b)\,;\,f(a)]$.
 :::
 
 :::formule Propriétés de $f^{-1}$
 - $f^{-1}(f(x)) = x$ et $f(f^{-1}(y)) = y$ ;
 - $f$ croissante $\iff$ $f^{-1}$ croissante ; $f$ décroissante $\iff$ $f^{-1}$ décroissante ;
-- $f$ et $f^{-1}$ ont des **variations « en miroir »** : tableau de $f^{-1}$ obtenu en permutant les lignes de celui de $f$ ;
-- L'équation $f(x) = k$ a les mêmes solutions que $x = f^{-1}(k)$.
+- le tableau de variations de $f^{-1}$ s'obtient en échangeant, dans celui de $f$, la ligne des $x$ et la ligne des valeurs $f(x)$ ;
+- pour $k \in f(I)$ : $f(x) = k \iff x = f^{-1}(k)$.
 :::
 
 :::methode Utiliser la réciproque pour résoudre $f(x) = k$
-1. Vérifier que $f$ est strictement monotone sur l'intervalle donné (via $f'$).
-2. Résoudre $y = f^{-1}(k)$ : cela revient à changer de ligne dans le tableau de variations — la valeur $k$ se lit en colonne, la solution $x$ en ligne.
-3. Vérifier que la solution appartient au domaine.
+1. Vérifier que $f$ est continue et strictement monotone sur l'intervalle $I$ (signe de $f'$).
+2. Déterminer l'image $f(I)$ à l'aide des valeurs et des limites aux bornes, et vérifier que $k \in f(I)$.
+3. Conclure : l'équation $f(x) = k$ a une unique solution $x = f^{-1}(k)$ dans $I$ ; on la calcule si c'est possible, sinon on l'encadre (TVI, dichotomie).
 :::
 
 :::exemple Résolution par le tableau
-Soit $f(x) = x^3 - 3x$ sur $[0\,;\,2]$. On calcule $f'(x) = 3x^2 - 3 = 3(x-1)(x+1)$ : sur $[0\,;\,2]$, $f'$ est négatif sur $]0\,;\,1[$ et positif sur $]1\,;\,2[$.
+Soit $f(x) = x^3 - 3x$. On calcule $f'(x) = 3x^2 - 3 = 3(x-1)(x+1)$ : sur $[0\,;\,2]$, $f'$ est négatif sur $]0\,;\,1[$ et positif sur $]1\,;\,2[$, avec $f(0) = 0$, $f(1) = -2$ et $f(2) = 2$.
 
-Résoudre $f(x) = -2$ : $f(0) = 0$, $f(1) = -2$ : la solution est $x = 1$ (lue directement dans le tableau). Résoudre $f(x) = 0$ sur $]0\,;\,2[$ : $f(0) = 0$ et $f(2) = 2$, $f$ décroît puis croît : $x = 0$ (borne) et une autre valeur entre $1$ et $2$ — ici $x = \sqrt{3} \approx 1{,}73$.
+- Sur $[1\,;\,2]$, $f$ est continue et strictement croissante : c'est une bijection de $[1\,;\,2]$ sur $[-2\,;\,2]$. L'équation $f(x) = 0$ y a donc une unique solution : $x(x^2 - 3) = 0$ donne $x = \sqrt{3} \approx 1{,}73$.
+- Sur $[0\,;\,2]$ tout entier, $f$ n'est **pas** monotone : l'équation $f(x) = -1$ y a **deux** solutions, une dans $]0\,;\,1[$ et une dans $]1\,;\,2[$. On ne peut parler de réciproque que sur un intervalle où $f$ est strictement monotone.
 :::
 
 :::erreur Attention au domaine de $f^{-1}$
@@ -148,13 +168,13 @@ $f^{-1}$ est définie sur **$f(I)$**, l'image de $I$ par $f$, pas nécessairemen
 ## Prolongement par continuité
 
 :::definition Prolongement par continuité
-Soit $f$ définie sur $D$, et $a$ une valeur d'exclusion de $D$. Si $\lim\limits_{x \to a} f(x)$ existe et vaut $\ell$, on peut **prolonger** $f$ en $a$ en posant
+Soit $f$ définie sur $D$, et $a$ une valeur d'exclusion de $D$. Si $\lim\limits_{x \to a} f(x)$ existe et vaut un **réel** $\ell$, on peut **prolonger** $f$ en $a$ en posant
 
 $$
 f(a) = \ell = \lim_{x \to a} f(x).
 $$
 
-La nouvelle fonction est alors **continue en $a$**.
+La nouvelle fonction est alors **continue en $a$**. Si la limite est infinie (comme pour $\dfrac1x$ en $0$), ou si les limites à gauche et à droite diffèrent, aucun prolongement par continuité n'est possible.
 :::
 
 :::methode Compléter une fonction pour la rendre continue
@@ -186,6 +206,7 @@ On ne dit pas « $f(0) \approx 3$ » : on **définit** $f(0) = 3$ exactement, et
 
 - **Continuité en $a$** : $a \in D_f$ et $\lim\limits_{x \to a} f(x) = f(a)$ ; somme, produit, quotient (dénominateur non nul) et composée de continues restent continues.
 - **TVI** : $f$ continue sur $[a\,;\,b]$ et $k$ entre $f(a)$ et $f(b)$ $\Rightarrow$ $\exists\, c \in [a\,;\,b]$ tel que $f(c) = k$ ; signes contraires aux bornes pour $f(c) = 0$ ; la monotonie donne l'unicité.
-- **Réciproque** : $f$ strictement monotone sur $I$ $\Rightarrow$ $f^{-1}$ existe sur $f(I)$, de même sens de variation ; $f(x) = k \iff x = f^{-1}(k)$.
-- **Prolongement par continuité** en $a$ : poser $f(a) = \lim\limits_{x \to a} f(x)$ ; limites remarquables $\dfrac{\sin x}{x}$, $\dfrac{e^x-1}{x}$, $\dfrac{\ln(1+x)}{x}$ en $0$.
+- **Théorème de la bijection** : $f$ continue et strictement monotone sur $I$ $\Rightarrow$ bijection de $I$ sur $f(I)$ ; $f^{-1}$ est continue, de même sens de variation, et sa courbe est la symétrique de celle de $f$ par rapport à $y = x$ ; $f(x) = k \iff x = f^{-1}(k)$.
+- **Dichotomie** : après $n$ étapes, l'encadrement a pour amplitude $\dfrac{b-a}{2^n}$.
+- **Prolongement par continuité** en $a$ : si la limite est finie, poser $f(a) = \lim\limits_{x \to a} f(x)$ ; limites remarquables $\dfrac{\sin x}{x}$, $\dfrac{e^x-1}{x}$, $\dfrac{\ln(1+x)}{x}$ en $0$.
 - Rédaction BAC : toujours citer la continuité, l'intervalle, les valeurs aux bornes, puis le théorème.

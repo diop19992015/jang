@@ -41,7 +41,7 @@ $$
 x = 1 \text{ est l'équation de l'asymptote verticale.}
 $$
 
-Effectivement, en écrivant $x = 1 + \varepsilon$ avec $\varepsilon \to 0$, le numérateur reste proche de $5$ tandis que le dénominateur $\varepsilon$ devient nul : le module de $f$ devient infini.
+Effectivement, en écrivant $x = 1 + \varepsilon$ avec $\varepsilon \to 0$, le numérateur reste proche de $5$ tandis que le dénominateur $\varepsilon$ tend vers $0$ : $|f(x)|$ tend vers $+\infty$ (les limites à gauche et à droite sont calculées à la question 4).
 
 **2.** Les degrés du numérateur et du dénominateur sont égaux ($1 = 1$). L'asymptote horizontale a pour équation le rapport des coefficients du plus haut degré :
 
@@ -84,8 +84,8 @@ Tableau de variations :
 
 | $x$ | $-\infty$ | | $1$ | | $+\infty$ |
 | --- | --- | --- | --- | --- | --- |
-| $f'(x)$ | | $-$ | — | $-$ | |
-| $f(x)$ | $2$ | $\searrow$ | $/$ | $\searrow$ | $2$ |
+| $f'(x)$ | | $-$ | $\Vert$ | $-$ | |
+| $f(x)$ | $2$ | $\searrow$ $-\infty$ | $\Vert$ | $+\infty$ $\searrow$ | $2$ |
 
 Au voisinage de $1$, la courbe part vers $-\infty$ quand $x \to 1^-$ et arrive de $+\infty$ quand $x \to 1^+$ (asymptote verticale $x = 1$).
 
@@ -101,7 +101,7 @@ $$
 
 La solution est l'intervalle $S = \,]1\,;\,+\infty[$.
 
-Remarque : $f(x) = 2$ n'a **aucune** solution ($5$ ne peut s'annuler), ce qui est normal : $y = 2$ est une asymptote que la courbe atteint jamais ; elle s'en approche seulement en $\pm\infty$.
+Remarque : $f(x) = 2$ n'a **aucune** solution ($5$ ne peut s'annuler), ce qui est normal : ici, la courbe n'atteint jamais son asymptote $y = 2$ ; elle s'en approche seulement en $\pm\infty$ (au-dessus en $+\infty$, au-dessous en $-\infty$).
 
 **Partie C**
 
@@ -119,5 +119,5 @@ x = \frac{\pi}{3} + 2k\pi \quad \text{ou} \quad x = \frac{2\pi}{3} + 2k\pi, \qqu
 $$
 
 :::remarque Barème indicatif (10 points)
-Partie A : 4 points ($1 + 1 + 2$). Partie B : 4 points ($2 + 2$). Partie C : 2 points. La justification de l'asymptote horizontale par le rapport des coefficients de tête est acceptée sans calcul ; dire « $f$ décroissante sur $\mathbb{R}\setminus\{1\}$ » sans préciser « sur chaque intervalle » coûte le point de la fin de la question 3 ; oublier l'une des deux familles de solutions annule la moitié de la question 6.
+Partie A : 4 points ($1 + 1 + 2$). Partie B : 4 points ($2 + 2$). Partie C : 2 points.
 :::

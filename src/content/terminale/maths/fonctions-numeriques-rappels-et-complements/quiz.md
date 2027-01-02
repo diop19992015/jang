@@ -178,3 +178,47 @@ Combien de solutions réelles l'équation $x^3 + x - 1 = 0$ possède-t-elle ?
 - [ ] Trois
 
 > $f(x) = x^3 + x - 1$ est strictement croissante sur $\mathbb{R}$ et va de $-\infty$ à $+\infty$.
+
+## Question
+
+La fonction $f(x) = \dfrac{1}{x}$ peut-elle être prolongée par continuité en $0$ ?
+
+- [ ] Oui, en posant $f(0) = 0$
+- [ ] Oui, en posant $f(0) = 1$
+- [x] Non, car elle n'a pas de limite finie en $0$
+- [ ] Oui, en posant $f(0) = +\infty$
+
+> $\lim\limits_{x \to 0^-} \dfrac1x = -\infty$ et $\lim\limits_{x \to 0^+} \dfrac1x = +\infty$ : un prolongement par continuité exige une limite **finie**.
+
+## Question
+
+$f$ est continue et strictement décroissante sur $]0\,;\,+\infty[$, avec $\lim\limits_{x \to 0^+} f(x) = +\infty$ et $\lim\limits_{x \to +\infty} f(x) = 1$. Quelle est l'image $f(]0\,;\,+\infty[)$ ?
+
+- [ ] $]-\infty\,;\,1[$
+- [x] $]1\,;\,+\infty[$
+- [ ] $[1\,;\,+\infty[$
+- [ ] $\mathbb{R}$
+
+> Pour une fonction décroissante, les bornes s'échangent : l'image va de la limite en $+\infty$ (exclue) à la limite en $0^+$.
+
+## Question
+
+Soit $f(x) = x^3 - 3x$. Combien de solutions l'équation $f(x) = -1$ a-t-elle dans $[0\,;\,2]$ ?
+
+- [ ] Aucune
+- [ ] Une seule
+- [x] Deux
+- [ ] Trois
+
+> $f$ décroît de $0$ à $-2$ sur $[0\,;\,1]$, puis croît de $-2$ à $2$ sur $[1\,;\,2]$ : la valeur $-1$ est atteinte une fois sur chacun de ces intervalles.
+
+## Question
+
+Si $f$ est continue et strictement croissante sur $I$, comment est sa réciproque $f^{-1}$ sur $f(I)$ ?
+
+- [ ] Strictement décroissante
+- [x] Continue et strictement croissante
+- [ ] Constante
+- [ ] Pas forcément continue
+
+> C'est le théorème de la bijection : $f^{-1}$ est continue et a le même sens de variation que $f$.

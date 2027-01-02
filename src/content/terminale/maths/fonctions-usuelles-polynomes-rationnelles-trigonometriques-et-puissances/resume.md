@@ -27,6 +27,7 @@ $$
 
 - **Asymptote verticale** $x = \alpha$ aux racines de $Q$ qui ne sont pas celles de $P$ ;
 - **asymptote horizontale** $y = 0$ si $\deg P < \deg Q$, $y = \dfrac{a}{b}$ (coefficients de tête) si $\deg P = \deg Q$ ;
+- **asymptote oblique** si $\deg P = \deg Q + 1$ (division euclidienne) ;
 - $\left(\dfrac{P}{Q}\right)' = \dfrac{P'Q - PQ'}{Q^2}$.
 :::
 
@@ -40,6 +41,8 @@ $$
 $$
 
 $\sin$ croît sur $\left[-\dfrac{\pi}{2}\,;\,\dfrac{\pi}{2}\right]$ ; $\cos$ décroît sur $[0\,;\,\pi]$ ; période $2\pi$ ($\pi$ pour $\tan$).
+
+$\cos x = \cos x_0 \iff x = \pm x_0 + 2k\pi$ ; $\sin x = \sin x_0 \iff x = x_0 + 2k\pi$ ou $x = \pi - x_0 + 2k\pi$.
 :::
 
 :::formule Puissances et limites

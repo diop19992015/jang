@@ -178,3 +178,47 @@ La fonction partie entière $x \mapsto E(x)$ est-elle continue en $1$ ?
 - [ ] Elle n'est pas définie en $1$
 
 > Elle est discontinue en chaque entier.
+
+## Question
+
+Que vaut $\lim\limits_{x \to -\infty} (-2x^3 + x + 5)$ ?
+
+- [ ] $-\infty$
+- [x] $+\infty$
+- [ ] $5$
+- [ ] $0$
+
+> En $-\infty$, un polynôme a la limite de son terme de plus haut degré : $-2x^3 \to +\infty$ car $x^3 \to -\infty$.
+
+## Question
+
+Que vaut $\lim\limits_{x \to +\infty} e^{-x^2}$ ?
+
+- [ ] $1$
+- [x] $0$
+- [ ] $+\infty$
+- [ ] Elle n'existe pas
+
+> On pose $X = -x^2$, qui tend vers $-\infty$, et $\lim\limits_{X \to -\infty} e^X = 0$ : par composition, la limite vaut $0$.
+
+## Question
+
+Soit $f$ continue et strictement croissante sur $[0\,;\,4]$ avec $f(0) = -3$ et $f(4) = 5$. Combien de solutions l'équation $f(x) = 2$ a-t-elle dans $[0\,;\,4]$ ?
+
+- [ ] Aucune
+- [x] Exactement une
+- [ ] Au moins deux
+- [ ] On ne peut pas savoir
+
+> Théorème de la bijection : $f$ est une bijection de $[0\,;\,4]$ sur $[-3\,;\,5]$, et $2 \in [-3\,;\,5]$.
+
+## Question
+
+La fonction $f(x) = \dfrac{x^2 - 1}{x - 1}$ n'est pas définie en $1$. Par quelle valeur la prolonger par continuité en $1$ ?
+
+- [ ] $0$
+- [ ] $1$
+- [x] $2$
+- [ ] On ne peut pas la prolonger
+
+> Pour $x \neq 1$, $f(x) = x + 1$, qui tend vers $2$ : on pose $f(1) = 2$.

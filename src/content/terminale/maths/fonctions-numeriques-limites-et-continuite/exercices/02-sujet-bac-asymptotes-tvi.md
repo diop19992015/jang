@@ -24,7 +24,7 @@ $$
 
 **Partie B — Asymptotes**
 
-4. Justifier qu'il n'y a **pas** d'asymptote verticale à gauche de $D$, ni d'asymptote horizontale.
+4. Justifier que la droite d'équation $x = 2$ n'est **pas** une asymptote verticale de $\mathcal{C}_f$, et que $\mathcal{C}_f$ n'a pas d'asymptote horizontale.
 5. Calculer $\lim\limits_{x \to +\infty} \dfrac{f(x)}{x}$ puis $\lim\limits_{x \to +\infty} \big(f(x) - x\big)$, et en déduire l'équation de l'asymptote oblique de $\mathcal{C}_f$ en $+\infty$.
 
 **Partie C — Résolution d'une équation**
@@ -62,7 +62,7 @@ $$
 
 **Partie B**
 
-**4.** Le domaine est $D = \,]2\,;\,+\infty[$ : la seule valeur d'exclusion est $x = 2$, et la limite en $2^+$ vaut $\dfrac{9}{2} \in \mathbb{R}$ : la courbe est **bornée** en $2$, donc $x = 2$ n'est pas une asymptote verticale (c'est une borne ouverte de la courbe).
+**4.** Le domaine est $D = \,]2\,;\,+\infty[$ : la seule borne finie est $2$, et la limite en $2^+$ vaut $\dfrac{9}{2}$, un **réel** : $f$ ne tend pas vers $\pm\infty$ en $2$, donc la droite $x = 2$ n'est pas une asymptote verticale (la courbe s'arrête au point ouvert $\left(2\,;\,\dfrac92\right)$).
 
 De plus $\lim\limits_{x \to +\infty} f(x) = +\infty$ n'est pas fini : il n'y a **pas** d'asymptote horizontale.
 
@@ -88,7 +88,7 @@ $$
 
 **6.** On pose $\varphi(x) = f(x) - 5 = x + \dfrac{1}{x} - 3$ sur $D$.
 
-$\varphi$ est somme de fonctions continues sur $]2\,;\,+\infty$ : elle est **continue** sur $D$.
+$\varphi$ est somme de fonctions continues sur $]2\,;\,+\infty[$ : elle est **continue** sur $D$.
 
 Calculs :
 
@@ -118,9 +118,9 @@ L'équation $f(x) = 5$ admet donc **une unique** solution sur $D$.
 - La simplification $x + 2$ **avec** la mention $x \neq 2$.
 - Trois limites calculées et deux « non-asymptotes » justifiées (limites finies ou infinies).
 - L'asymptote oblique obtenue par **deux** limites : $\dfrac{f(x)}{x}$ puis $f(x) - mx$.
-- TVI cité avec ses hypotheses (continuité sur l'intervalle, signes contraires) puis unicité par le signe de $\varphi'$.
+- TVI cité avec ses hypothèses (continuité sur l'intervalle, signes contraires) puis unicité par le signe de $\varphi'$.
 :::
 
 :::remarque Barème indicatif (10 points)
-Partie A : 3 points (1 + 1 + 1). Partie B : 3 points (1 + 2). Partie C : 4 points (2 + 2). Une réponse juste sans justification perçoit la moitié des points de la question.
+Partie A : 3 points (1 + 1 + 1). Partie B : 3 points (1 + 2). Partie C : 4 points (2 + 2).
 :::
