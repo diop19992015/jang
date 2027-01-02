@@ -39,7 +39,9 @@ G\frac{Mm}{r^{2}} = m\frac{v^{2}}{r}
 \qquad
 T = 2\pi\sqrt{\frac{r^{3}}{GM}}
 $$
-$m$ se simplifie : tous les satellites à la même orbite ont la même vitesse.
+$m$ se simplifie : tous les satellites à la même orbite ont la même vitesse. Le mouvement circulaire est **uniforme** (accélération centripète).
+
+Géostationnaire : plan de l’équateur, même sens de rotation que la Terre, période d’un jour sidéral, $h \approx 35\,800$ km.
 :::
 
 :::formule Troisième loi de Kepler et libération
@@ -74,6 +76,7 @@ $$
 - **Champ gravitationnel $\vec{g}$** : force par unité de masse, en N·kg$^{-1}$.
 - **Pesanteur $g$** : intensité du champ en un lieu donné.
 - **Orbite circulaire** : trajectoire de rayon constant autour d’un astre.
-- **Satellite géostationnaire** : période 24 h, fixe au-dessus de l’équateur.
+- **Satellite géostationnaire** : période d’un jour sidéral (≈ 24 h), dans le plan de l’équateur, fixe par rapport au sol.
+- **Référentiel géocentrique** : centre de la Terre, axes dirigés vers des étoiles lointaines.
 - **Vitesse de libération** : vitesse minimale pour s’échapper d’un astre.
 - **Périhélie / aphélie** : point le plus proche / le plus éloigné du Soleil.

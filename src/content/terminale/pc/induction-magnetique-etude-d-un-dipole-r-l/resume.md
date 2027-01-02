@@ -19,7 +19,7 @@ source: https://samacours.com/programmes/terminale/sciences
 :::formule Flux et induction de Faraday
 $$
 \Phi = B\,S\cos\theta \ (\text{Wb}), \qquad
-\mathcal{E} = -N\,\frac{\mathrm{d}\Phi}{\mathrm{d}t} \ (\text{V})
+e = -N\,\frac{\mathrm{d}\Phi}{\mathrm{d}t} \ (\text{V})
 $$
 
 **Loi de Lenz** : le courant induit s’oppose à la variation de flux qui l’a provoqué.
@@ -27,7 +27,8 @@ $$
 
 :::formule Auto-induction
 $$
-\mathcal{E}_L = -L\,\frac{\mathrm{d}i}{\mathrm{d}t}, \qquad
+e = -L\,\frac{\mathrm{d}i}{\mathrm{d}t}, \qquad
+u_L = r\,i + L\,\frac{\mathrm{d}i}{\mathrm{d}t}, \qquad
 [L] = \text{henry (H)}, \qquad
 W = \frac{1}{2}Li^{2} \ (\text{J})
 $$
@@ -44,12 +45,14 @@ i_{\infty} = \frac{\mathcal{E}}{R} \quad (t \geq 3\tau \text{ à } 5\tau)
 $$
 
 $t = \tau \Rightarrow i = 0{,}63\,i_{\infty}$.
+
+Rupture : $i(t) = I_0\,e^{-t/\tau}$ ($i = 0{,}37\,I_0$ à $t = \tau$).
 :::
 
 ## Méthode express
 
 1. Calculer $\Phi = BS\cos\theta$ (attention : $\theta$ avec la **normale**).
-2. Dériver le flux : $\mathcal{E} = -N\,\mathrm{d}\Phi/\mathrm{d}t$, donner l’unité en volts.
+2. Dériver le flux : $e = -N\,\mathrm{d}\Phi/\mathrm{d}t$, donner l’unité en volts.
 3. Sens : flux avant → augmentation ou diminution → courant induit qui s’oppose (main droite).
 4. Pour R-L : convertir $L$ en henry, calculer $\tau = L/R$, puis $i(t)$ et $i_\infty = \mathcal{E}/R$.
 5. Si demandé : $W = \frac{1}{2}Li^2$ en joules.
@@ -59,8 +62,9 @@ $t = \tau \Rightarrow i = 0{,}63\,i_{\infty}$.
 1. Oublier le signe moins de la loi de Faraday.
 2. Utiliser l’angle entre $\vec{B}$ et le plan de la surface au lieu de l’angle avec la **normale**.
 3. Exprimer $L$ en mH sans conversion en henry.
-4. Écrire $i(t)$ exponentiel décroissant pour un établissement : ici la croissance est $1 - e^{-t/\tau}$.
+4. Confondre établissement ($1 - e^{-t/\tau}$) et rupture ($e^{-t/\tau}$) du courant.
 5. Donner $\tau = RC$ pour un circuit R-L (c’est $\tau = L/R$).
+6. Dire que le flux induit est toujours opposé au flux inducteur : il s’oppose à sa **variation** (de même sens si le flux diminue).
 :::
 
 ## Vocabulaire

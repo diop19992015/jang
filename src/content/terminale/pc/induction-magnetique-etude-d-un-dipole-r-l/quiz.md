@@ -178,3 +178,47 @@ Que sont les courants de Foucault ?
 - [ ] Des courants dans le vide
 
 > Ils servent au chauffage par induction et aux freins électromagnétiques.
+
+## Question
+
+Quelle est l'expression du flux magnétique à travers une surface plane $S$ de normale $\vec{n}$ ?
+
+- [ ] $\Phi = B\,S\sin\theta$, avec $\theta$ l'angle entre $\vec{B}$ et $\vec{n}$
+- [x] $\Phi = \vec{B} \cdot S\,\vec{n} = B\,S\cos\theta$, avec $\theta$ l'angle entre $\vec{B}$ et $\vec{n}$
+- [ ] $\Phi = B / S$
+- [ ] $\Phi = B\,S\cos\theta$, avec $\theta$ l'angle entre $\vec{B}$ et le plan de la surface
+
+> Le flux est un produit scalaire ; il est maximal quand $\vec{B}$ est parallèle à la normale.
+
+## Question
+
+On éloigne le pôle nord d'un aimant d'une face d'une bobine fermée. Quelle est la nature de cette face ?
+
+- [ ] Une face nord, qui repousse l'aimant
+- [x] Une face sud, qui attire l'aimant
+- [ ] Aucune, car le flux diminue
+- [ ] Une face nord, qui attire l'aimant
+
+> Le courant induit s'oppose à l'éloignement : la face tournée vers l'aimant l'attire, c'est une face sud.
+
+## Question
+
+Quelle est l'expression de l'intensité lors de la rupture du courant dans un circuit R-L, si $i(0) = I_0$ ?
+
+- [ ] $i(t) = I_0\left(1 - e^{-t/\tau}\right)$
+- [x] $i(t) = I_0\,e^{-t/\tau}$
+- [ ] $i(t) = I_0\,e^{t/\tau}$
+- [ ] $i(t) = I_0$
+
+> Le courant décroît exponentiellement ; à $t = \tau$, il ne vaut plus que 37 % de $I_0$.
+
+## Question
+
+Comment détermine-t-on graphiquement la constante de temps $\tau$ sur la courbe d'établissement $i(t)$ ?
+
+- [ ] C'est l'instant où $i$ atteint sa valeur maximale
+- [x] C'est l'abscisse du point où la tangente à l'origine coupe l'asymptote $i = \mathcal{E}/R$
+- [ ] C'est l'instant où $i = \mathcal{E}/2R$ exactement
+- [ ] C'est l'ordonnée à l'origine
+
+> On peut aussi lire l'instant où $i = 0{,}63\,\mathcal{E}/R$.

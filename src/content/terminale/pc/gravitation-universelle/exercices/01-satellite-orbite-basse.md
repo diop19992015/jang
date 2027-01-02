@@ -17,7 +17,7 @@ Un satellite d’observation de la Terre circule sur une orbite circulaire à un
 1. Calculer le rayon $r$ de l’orbite (en mètres).
 2. Calculer la vitesse linéaire du satellite.
 3. Calculer la période de révolution du satellite, en minutes.
-4. Combien de passages le satellite effectue-t-il par jour au-dessus d’une même région ?
+4. Combien de tours de la Terre le satellite effectue-t-il en une journée ?
 
 ## Solution
 
@@ -53,13 +53,13 @@ $$
 T = \frac{5\,670}{60} = 94{,}5 \ \text{min} \approx 1 \ \text{h} 35 \ \text{min}.
 $$
 
-**4. Nombre de passages par jour.**
+**4. Nombre de tours par jour.**
 
 $$
-N = \frac{24 \ \text{h}}{T} = \frac{1\,440 \ \text{min}}{94{,}5 \ \text{min}} \approx 15 \ \text{passages}.
+N = \frac{24 \ \text{h}}{T} = \frac{1\,440 \ \text{min}}{94{,}5 \ \text{min}} \approx 15 \ \text{tours}.
 $$
 
-Le satellite passe environ **15 fois par jour** au-dessus de chaque région, ce qui convient bien à l’imagerie agricole et à la météorologie.
+Le satellite fait environ **15 tours par jour**. Comme la Terre tourne sous son orbite, il ne survole pas la même région à chaque tour : il observe successivement des bandes différentes du globe, ce qui convient à l’imagerie agricole et à la météorologie.
 
 :::remarque Vérification par la troisième loi
 $T^2 = \dfrac{4\pi^2 r^3}{GM}$ donne $T \approx 5\,700$ s : même résultat, les deux méthodes sont équivalentes.

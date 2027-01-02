@@ -2,7 +2,7 @@
 
 :::formule Flux magnétique
 $$
-\Phi = \vec{B} \wedge \vec{S} = B\,S\cos\theta
+\Phi = \vec{B} \cdot \vec{S} = B\,S\cos\theta
 $$
 
 | Grandeur | Unité SI |
@@ -16,13 +16,13 @@ $\theta$ = angle entre $\vec{B}$ et la **normale** à la surface.
 
 :::formule Loi de Faraday
 $$
-\mathcal{E} = -\frac{\mathrm{d}\Phi}{\mathrm{d}t} \ (\text{une spire}), \qquad
-\mathcal{E} = -N\,\frac{\mathrm{d}\Phi}{\mathrm{d}t} \ (\text{bobine à } N \text{ spires})
+e = -\frac{\mathrm{d}\Phi}{\mathrm{d}t} \ (\text{une spire}), \qquad
+e = -N\,\frac{\mathrm{d}\Phi}{\mathrm{d}t} \ (\text{bobine à } N \text{ spires})
 $$
 
-Cas d’une surface rectangulaire de largeur $l$ déplacée de $\mathrm{d}x$ dans un champ uniforme :
+Cas d’une tige de longueur $\ell$ glissant à la vitesse $v$ sur des rails, perpendiculairement à un champ uniforme : l’aire du circuit varie de $\ell\,v$ par seconde, d’où
 $$
-\mathcal{E} = -B\,l\,v
+|e| = B\,\ell\,v
 $$
 :::
 
@@ -44,7 +44,9 @@ $$
 | $i$ | A | |
 | $\mathrm{d}i/\mathrm{d}t$ | A·s$^{-1}$ | |
 
-Bobine longue : $L = \mu_0 n^{2} S \ell$ (avec $n$ en m$^{-1}$).
+Bobine longue : $L = \mu_0 n^{2} S \ell = \mu_0 \dfrac{N^2 S}{\ell}$ (avec $n = N/\ell$ en m$^{-1}$).
+
+Tension aux bornes (convention récepteur) : $u_L = r\,i + L\,\dfrac{\mathrm{d}i}{\mathrm{d}t}$.
 :::
 
 ## Circuit R-L
@@ -68,8 +70,11 @@ $$
 | $5\tau$ | 5 | 0,993 |
 :::
 
-:::formule Coupe-circuit, extinction
-À l’ouverture, le courant ne peut pas s’annuler brutalement : la bobine maintient le courant pendant un temps $\tau$, ce qui provoque une **étincelle** au niveau des contacts. C’est le rôle des **extincteurs** (diode, arc) dans les circuits électromécaniques.
+:::formule Rupture du courant
+$$
+i(t) = I_0\,e^{-t/\tau}, \qquad \tau = \frac{L}{R}
+$$
+Le courant ne peut pas s’annuler instantanément. Si on ouvre brutalement le circuit, une surtension apparaît aux bornes de la bobine et provoque une **étincelle** aux contacts de l’interrupteur ; une **diode de roue libre** en parallèle sur la bobine permet au courant de décroître progressivement.
 :::
 
 :::remarque Énergie de la bobine
@@ -104,6 +109,6 @@ Relie deux bobines par un noyau fer : l’induction mutuelle transfère l’éne
 | Courants de Foucault | freinage sans contact, induction dans les solides |
 | Bobine de filtrage | limite les variations rapides du courant |
 
-:::remarque Transport d’énergie au Sénégal
-Élever la tension ($U_2 \gg U_1$) réduit le courant pour une même puissance : les pertes $RI^2$ dans les lignes diminuent fortement. Le réseau de transport sénégalais utilise des postes haute tension (70 kV et 225 kV) avant la distribution basse tension (230/400 V) des postes de quartier.
+:::remarque Transport de l’énergie électrique
+Élever la tension ($U_2 \gg U_1$) réduit le courant pour une même puissance : les pertes $RI^2$ dans les lignes diminuent fortement. Au Sénégal, le réseau de la Senelec transporte l’électricité en haute tension (jusqu’à 225 kV) avant de l’abaisser dans des postes de transformation pour la distribution en basse tension (230/400 V).
 :::

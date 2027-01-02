@@ -51,7 +51,7 @@ Après trois constantes de temps, le courant a atteint 95 % de sa valeur finale.
 
 **4. Durée de l’établissement.**
 
-On considère le régime permanent atteint après $3\tau$ à $5\tau$ :
+On considère le régime permanent atteint après environ $5\tau$ (le courant dépasse alors 99 % de sa valeur finale) :
 $$
 t \approx 5\tau = 5 \times 0{,}050 = 0{,}25 \ \text{s}.
 $$
@@ -65,5 +65,5 @@ W = \frac{1}{2}L\,i_{\infty}^{2} = \frac{1}{2} \times 0{,}60 \times (2{,}0)^{2} 
 $$
 
 :::remarque À l’ouverture
-Cette énergie de 1,2 J sera libérée en un très bref instant à l’ouverture du circuit : elle peut provoquer une étincelle aux contacts. C’est pourquoi on utilise des extincteurs sur les circuits inductifs.
+Si l’on ouvre brutalement le circuit, cette énergie de 1,2 J est libérée en un temps très bref : une surtension apparaît et peut provoquer une étincelle aux contacts. C’est pourquoi on protège les circuits inductifs par une diode de roue libre.
 :::

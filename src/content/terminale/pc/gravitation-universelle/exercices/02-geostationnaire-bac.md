@@ -12,11 +12,11 @@ indices:
 
 On donne : $G = 6{,}67 \times 10^{-11}$ N·m²·kg$^{-2}$, $M_T = 5{,}97 \times 10^{24}$ kg, $R_T = 6{,}37 \times 10^{6}$ m, $g_0 = 9{,}81$ m·s$^{-2}$.
 
-Un satellite de télécommunication est placé sur une **orbite géostationnaire** : il reste fixes au-dessus d’un même point de l’équateur.
+Un satellite de télécommunication est placé sur une **orbite géostationnaire** : il reste fixe au-dessus d’un même point de l’équateur.
 
 **Partie A — Orbite (5 points)**
 
-1. Justifier que la période du satellite vaut $T = 24$ h et la convertir en secondes. **(1 pt)**
+1. Justifier que la période du satellite est égale à la période de rotation de la Terre ; on prendra $T = 24$ h, à convertir en secondes. **(1 pt)**
 2. Établir la relation $r^{3} = \dfrac{G M T^{2}}{4\pi^{2}}$ à partir de l’égalité attraction = force centripète. **(2 pts)**
 3. Calculer le rayon $r$ de l’orbite. **(1 pt)**
 4. En déduire l’altitude $h$ du satellite et sa vitesse linéaire. **(1 pt)**
@@ -31,12 +31,12 @@ Un satellite de télécommunication est placé sur une **orbite géostationnaire
 
 **Partie A**
 
-**1.** Un satellite géostationnaire est défini pour rester fixe au-dessus d’un même point de la Terre : il doit accomplir un tour complet de la Terre dans le temps que met celle-ci à tourner sur elle-même, c’est-à-dire une **rotation sidérale** :
+**1.** Un satellite géostationnaire reste fixe au-dessus d’un même point de la Terre : il doit tourner dans le plan de l’équateur, dans le même sens que la Terre, et faire un tour pendant que la Terre fait un tour sur elle-même. Sa période est donc la période de rotation de la Terre, un jour sidéral (23 h 56 min ≈ 86 164 s) ; avec l’approximation de l’énoncé :
 $$
 T = 24 \ \text{h} = 24 \times 3\,600 = 86\,400 \ \text{s}.
 $$
 
-**2.** Dans l’orbite circulaire, l’attraction assure la force centripète :
+**2.** Dans le référentiel géocentrique, supposé galiléen, le satellite n’est soumis qu’à l’attraction terrestre ; le théorème du centre d’inertie donne une accélération centripète de valeur $v^2/r$ (mouvement circulaire uniforme) :
 $$
 G\frac{M m}{r^{2}} = m\frac{v^{2}}{r}
 $$
@@ -76,13 +76,13 @@ $$
 g = \frac{3{,}98 \times 10^{14}}{(4{,}22 \times 10^{7})^{2}} = \frac{3{,}98 \times 10^{14}}{1{,}78 \times 10^{15}} = 0{,}22 \ \text{m·s}^{-2}.
 $$
 
-La pesanteur n’est plus que de **0,22 m·s$^{-2}$**, soit environ 45 fois moins qu’à la surface.
+La pesanteur n’est plus que de **0,22 m·s$^{-2}$**, soit environ 44 fois moins qu’à la surface. (On retrouve ce résultat par $g = g_0 R_T^2/r^2$.)
 
-**6.** Le satellite est en **chute libre continue** : l’attraction terrestre le fait tomber exactement au rythme de sa propre chute circulaire. Comme lui et son contenu tombent de la même façon, il n’y a plus de réaction d’appui : c’est l’**apesanteur apparente**. La pesanteur existe bel et bien ($0{,}22$ m·s$^{-2}$), mais elle ne se manifeste pas par un poids ressenti.
+**6.** Le satellite n’est soumis qu’à l’attraction terrestre : il est en **chute libre**, sa vitesse l’empêchant de se rapprocher de la Terre (il « tombe » en tournant autour d’elle). Son contenu a exactement la même accélération $\vec{g}$ : il n’y a plus de réaction d’appui entre eux, c’est l’**apesanteur apparente**. La pesanteur existe bel et bien ($0{,}22$ m·s$^{-2}$), mais elle ne se manifeste pas par un poids ressenti.
 
 **7.** Pour une orbite basse ($r = 6{,}87 \times 10^{6}$ m), $v = \sqrt{GM/r} = 7{,}6$ km·s$^{-1}$, soit bien plus que $3{,}1$ km·s$^{-1}$. C’est cohérent avec $v = \sqrt{GM/r}$ : **plus le rayon est grand, plus la vitesse est faible**. Le géostationnaire, très éloigné, tourne lentement (il doit coïncider avec la rotation terrestre), tandis qu’un satellite proche doit aller très vite pour ne pas tomber sur la Terre.
 
-:::methode Ce que le correcteur attend
+:::methode Points clés
 - La conversion $T = 86\,400$ s justifiée par la définition du géostationnaire.
 - L’établissement de la relation avec $v = 2\pi r/T$ substitué.
 - $r$ puis $h$ calculés et distingués (piège classique).

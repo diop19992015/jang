@@ -178,3 +178,47 @@ Qui a énoncé la loi de la gravitation universelle ?
 - [ ] Johannes Kepler
 
 > Il l'a publiée en 1687.
+
+## Question
+
+Dans quel référentiel étudie-t-on le mouvement d'un satellite de la Terre ?
+
+- [ ] Le référentiel terrestre
+- [x] Le référentiel géocentrique
+- [ ] Le référentiel lié au satellite
+- [ ] Le référentiel de la Lune
+
+> Le référentiel géocentrique a pour origine le centre de la Terre et des axes dirigés vers des étoiles lointaines ; on le suppose galiléen.
+
+## Question
+
+Pourquoi le mouvement circulaire d'un satellite soumis à la seule attraction terrestre est-il uniforme ?
+
+- [ ] Parce que le satellite a un moteur
+- [x] Parce que l'accélération est centripète : sa composante tangentielle $dv/dt$ est nulle
+- [ ] Parce que la force de gravitation est nulle en orbite
+- [ ] Parce que la masse du satellite est faible
+
+> La seule force est dirigée vers le centre de la Terre, perpendiculairement à la vitesse.
+
+## Question
+
+Que vaut, en fonction de $g_0$ et $R_T$, l'intensité de la pesanteur à l'altitude $h$ ?
+
+- [ ] $g_0\,\dfrac{R_T + h}{R_T}$
+- [x] $g_0\,\dfrac{R_T^2}{(R_T + h)^2}$
+- [ ] $g_0 - h$
+- [ ] $g_0\,\dfrac{R_T}{R_T + h}$
+
+> On utilise $g_0 R_T^2 = GM_T$ et $g(h) = GM_T/(R_T + h)^2$.
+
+## Question
+
+Le rayon de l'orbite d'un satellite est multiplié par 4. Comment varie sa période ?
+
+- [ ] Elle est multipliée par 4
+- [ ] Elle est multipliée par 2
+- [x] Elle est multipliée par 8
+- [ ] Elle est multipliée par 16
+
+> D'après $T^2 \propto r^3$ : $T$ est multipliée par $\sqrt{4^3} = \sqrt{64} = 8$.

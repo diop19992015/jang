@@ -10,7 +10,7 @@ indices:
 
 ## Énoncé
 
-On donne : $B = 0{,}20$ T, $N = 200$ spires, $g = 9{,}81$ m·s$^{-2}$.
+On donne : la bobine comporte $N = 200$ spires.
 
 **Partie A — Flux et loi de Lenz (4 points)**
 
@@ -18,7 +18,7 @@ Une bobine de forme carrée de côté $a = 10$ cm est placée dans un champ magn
 
 1. Calculer le flux à travers une spire au départ. **(1 pt)**
 2. Calculer la fem induite dans la bobine. **(1,5 pt)**
-3. On éloigne ensuite rapidement un aimant de la bobine : indiquer le sens du courant induit et justifier par la loi de Lenz. **(1,5 pt)**
+3. La bobine est maintenant hors du champ précédent. On éloigne rapidement d’une de ses faces le pôle nord d’un aimant. Quelle est la nature de cette face pendant le mouvement ? Justifier par la loi de Lenz. **(1,5 pt)**
 
 **Partie B — Circuit R-L (5 points)**
 
@@ -43,18 +43,18 @@ $$
 
 **2.** La fem induite est :
 $$
-\mathcal{E} = -N\frac{\Delta\Phi}{\Delta t} = -N\,S\,\frac{\Delta B}{\Delta t}
+e = -N\frac{\Delta\Phi}{\Delta t} = -N\,S\,\frac{\Delta B}{\Delta t}
 $$
 $$
 \frac{\Delta B}{\Delta t} = \frac{0{,}50 - 0{,}20}{5{,}0 \times 10^{-3}} = \frac{0{,}30}{5{,}0 \times 10^{-3}} = 60 \ \text{T·s}^{-1}
 $$
 $$
-|\mathcal{E}| = 200 \times 1{,}0 \times 10^{-2} \times 60 = 120 \ \text{V}.
+|e| = 200 \times 1{,}0 \times 10^{-2} \times 60 = 120 \ \text{V}.
 $$
 
 La fem induite vaut **120 V** (le signe négatif traduit la loi de Lenz).
 
-**3.** Quand on éloigne l’aimant, le flux magnétique dans le sens de l’aimant **diminue**. D’après la loi de Lenz, le courant induit crée un flux qui **s’oppose à cette diminution**, c’est-à-dire un flux de même sens que le flux initial (il « retient » l’aimant). En appliquant la règle de la main droite à ce flux induit, on en déduit le sens de circulation du courant dans la bobine. Physiquement, la face de la bobine la plus proche de l’aimant se polarise pour **attirer** l’aimant qu’on éloigne : le système s’oppose au mouvement, conformément à la conservation de l’énergie.
+**3.** Le champ de l’aimant, qui sort de son pôle nord, traverse la bobine en s’éloignant de l’aimant. Quand on éloigne l’aimant, ce champ et donc le flux **diminuent**. D’après la loi de Lenz, le courant induit crée un champ qui **s’oppose à cette diminution** : il est de même sens que le champ de l’aimant dans la bobine. Les lignes de ce champ induit entrent donc dans la bobine par la face tournée vers l’aimant : cette face est une **face sud**, qui **attire** le pôle nord qu’on éloigne. Le courant induit s’oppose ainsi au mouvement qui lui a donné naissance ; le sens du courant s’en déduit (vu de l’aimant, il tourne dans le sens des aiguilles d’une montre).
 
 **Partie B**
 
@@ -83,7 +83,7 @@ $$
 W = \frac{1}{2}L\,i_{\infty}^{2} = \frac{1}{2} \times 0{,}80 \times (2{,}0)^{2} = 0{,}40 \times 4{,}0 = 1{,}6 \ \text{J}.
 $$
 
-:::methode Ce que le correcteur attend
+:::methode Points clés
 - Flux en Wb avec $\theta$ justifié (angle à la normale).
 - Dérivée du flux et fem en volts, avec $N$ multiplié.
 - Explication de Lenz en trois temps (flux, variation, flux induit).

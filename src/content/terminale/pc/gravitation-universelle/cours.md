@@ -14,18 +14,20 @@ partie: Physique — Cinématique et dynamique
 source: https://samacours.com/programmes/terminale/sciences
 ---
 
-:::remarque À quoi ça sert au BAC ?
-La gravitation est un chapitre à **formule unique et questions typées** : loi de Newton, variation de $g$ avec l’altitude, et surtout le satellite en orbite circulaire ($G Mm/r^2 = mv^2/r$). Ce dernier revient régulièrement, y compris dans les sujets sur les télécommunications et l’observation de la Terre — des secteurs clés au Sénégal (satellites de télécommunication, météorologie, suivi des cultures).
+:::remarque Objectif du chapitre
+La loi de la gravitation universelle explique à la fois la chute des corps et le mouvement des planètes et des satellites. On étudie la loi de Newton, le champ de gravitation et sa variation avec l’altitude, puis le mouvement circulaire des satellites ($G Mm/r^2 = mv^2/r$), la troisième loi de Kepler et le satellite géostationnaire, utilisé pour les télécommunications et la météorologie.
 :::
 
 ## La loi de la gravitation universelle
 
 :::formule Loi de Newton (attraction gravitationnelle)
-Deux points matériels de masses $m_1$ et $m_2$ séparés d’une distance $r$ s’exercent l’un sur l’autre une force d’attraction dirigée le long de la droite qui les relie :
+Deux points matériels de masses $m_1$ et $m_2$ séparés d’une distance $r$ s’exercent l’un sur l’autre des forces d’attraction opposées, dirigées le long de la droite qui les relie :
 
 $$
-F = G\,\frac{m_1\,m_2}{r^{2}}
+\vec{F}_{1 \to 2} = -G\,\frac{m_1\,m_2}{r^{2}}\,\vec{u}_{12} = -\vec{F}_{2 \to 1}, \qquad F = G\,\frac{m_1\,m_2}{r^{2}}
 $$
+
+où $\vec{u}_{12}$ est le vecteur unitaire dirigé de 1 vers 2. La loi s’applique aussi aux corps à **répartition sphérique de masse** (planètes, étoiles), en prenant $r$ égale à la distance entre leurs centres.
 
 | Grandeur | Unité SI |
 | --- | --- |
@@ -59,10 +61,10 @@ Force microscopique, négligeable devant le poids ($\approx 98$ N) : c’est pou
 ## Champ de gravitation
 
 :::formule Champ gravitationnel
-Le champ gravitationnel $\vec{g}$ en un point est la force gravitationnelle subie par une unité de masse placée en ce point :
+Le champ gravitationnel $\vec{g}$ en un point est la force gravitationnelle subie par une unité de masse placée en ce point. Créé par un astre de masse $M$ à répartition sphérique, il est **dirigé vers le centre de l’astre** (centripète) :
 
 $$
-\vec{g} = \frac{\vec{F}}{m}, \qquad
+\vec{g} = \frac{\vec{F}}{m} = -G\,\frac{M}{r^{2}}\,\vec{u}, \qquad
 \|\vec{g}\| = G\,\frac{M}{r^{2}}
 $$
 
@@ -84,26 +86,26 @@ $$
 g(h) = \frac{G M_T}{(R_T+h)^{2}} = g_0\,\frac{R_T^{2}}{(R_T+h)^{2}}
 $$
 
-**La pesanteur diminue avec l’altitude.** Elle dépend aussi de la latitude (Terre aplatie) et de la densité du sous-sol.
+**La pesanteur diminue avec l’altitude.** On assimile souvent le champ de pesanteur au champ de gravitation ; il dépend aussi légèrement de la latitude (rotation et aplatissement de la Terre) et de la nature du sous-sol. La relation $g_0 R_T^2 = GM_T$ permet d’écrire $g(h)$ sans connaître $G$ ni $M_T$.
 :::
 
 :::exemple Sur l’ISS
-Pour l’station spatiale internationale, $h = 400$ km $= 4 \times 10^{5}$ m :
+Pour la Station spatiale internationale, $h = 400$ km $= 4 \times 10^{5}$ m :
 $$
 g = 9{,}81 \times \frac{(6{,}37 \times 10^{6})^{2}}{(6{,}77 \times 10^{6})^{2}} = 9{,}81 \times 0{,}886 = 8{,}7 \ \text{m·s}^{-2}.
 $$
 
-La pesanteur n’a chuté que de 11 % : les astronautes sont en **apesanteur apparente** non pas parce que $g$ est nul, mais parce qu’ils tombent en même temps que le vaisseau (chute libre continu).
+La pesanteur n’a chuté que de 11 % : les astronautes sont en **apesanteur apparente** non pas parce que $g$ est nul, mais parce qu’ils tombent en même temps que le vaisseau (chute libre continue).
 :::
 
 :::remarque Masse et poids
-La **masse** $m$ est une propriété intrinsèque (invariable) ; le **poids** $P = mg$ dépend de l’endroit où l’on se trouve. Sur Mars, $g \approx 3{,}7$ m·s$^{-2}$ : on pèse environ trois fois moins, mais on a la même masse.
+La **masse** $m$ est une propriété intrinsèque (invariable) ; le **poids** $P = mg$ dépend de l’endroit où l’on se trouve. Sur Mars, $g \approx 3{,}7$ m·s$^{-2}$ : on pèse environ 2,6 fois moins, mais on a la même masse.
 :::
 
 ## Satellites et planètes
 
 :::formule Condition d’orbite circulaire
-Un satellite de masse $m$ en orbite circulaire de rayon $r$ autour d’un astre de masse $M$ : la seule force est l’attraction, qui assure la force centripète :
+On étudie le satellite dans le **référentiel géocentrique** (centre de la Terre, axes dirigés vers trois étoiles lointaines), supposé galiléen. Un satellite de masse $m$ en orbite circulaire de rayon $r$ autour d’un astre de masse $M$ n’est soumis qu’à l’attraction de l’astre. Le théorème du centre d’inertie donne $\vec{a} = \vec{g}$ : l’accélération est **centripète**, sa composante tangentielle $dv/dt$ est nulle, donc le **mouvement est uniforme**, et sa composante normale vaut $v^2/r$ :
 
 $$
 G\,\frac{M m}{r^{2}} = m\,\frac{v^{2}}{r}
@@ -125,10 +127,11 @@ $$
 T^{2} = \frac{4\pi^{2}}{GM}\,r^{3} \qquad \text{soit} \qquad T^{2} \propto r^{3}
 $$
 
-Plus le satellite est éloigné, plus sa période est longue. Pour la Terre ($GM_T = 3{,}98 \times 10^{14}$ m³·s$^{-2}$) :
+Plus le satellite est éloigné, plus sa période est longue. Pour la Terre ($GM_T = 3{,}98 \times 10^{14}$ m³·s$^{-2}$), avec $r$ exprimé en millions de mètres :
 $$
-T(\text{en heures}) \approx 1{,}41 \times 10^{4} \sqrt{r^{3}} \quad (r \ \text{en } 10^{6} \ \text{m})
+T \approx 315\,\sqrt{r^{3}} \ \text{secondes}
 $$
+Exemple : $r = 6{,}87$ (orbite à 500 km) donne $T \approx 315 \times 18{,}0 \approx 5\,670$ s, soit environ 95 min.
 :::
 
 :::methode Résoudre un problème de satellite
@@ -140,7 +143,7 @@ $$
 :::
 
 :::exemple Satellite géostationnaire
-Pour que le satellite reste fixe au-dessus d’un même point de l’équateur, il faut $T = 24$ h $= 86\,400$ s. D’après la troisième loi :
+Pour que le satellite reste fixe au-dessus d’un même point de la Terre, il doit tourner dans le **plan de l’équateur**, dans le **même sens** que la Terre, avec une période égale à la période de rotation de la Terre (un jour sidéral, 23 h 56 min ≈ 86 164 s ; on prend souvent 24 h $= 86\,400$ s, ce qui change très peu le résultat). D’après la troisième loi :
 $$
 r^{3} = \frac{GM\,T^{2}}{4\pi^{2}} = \frac{3{,}98 \times 10^{14} \times (8{,}64 \times 10^{4})^{2}}{39{,}5} = 7{,}5 \times 10^{22} \ \text{m}^{3}
 $$
@@ -168,19 +171,19 @@ Faux : sur l’ISS, $g$ vaut encore $8{,}7$ m·s$^{-2}$. Les astronautes sont en
 
 :::formule Les trois lois
 1. **Trajectoires** : les planètes décrivent des **ellipses** dont le Soleil occupe un foyer.
-2. **Aires** : le rayon vecteur balaie des **aires égales en temps égaux** (le satellite accélère au périhélie, ralentit à l’aphélie).
+2. **Aires** : le segment Soleil-planète balaie des **aires égales en des durées égales** (la planète va plus vite au périhélie qu’à l’aphélie).
 3. **Périodes** : $T^{2} \propto a^{3}$, où $a$ est le demi-grand axe de l’ellipse (cas particulier de l’orbite circulaire : $a = r$).
 :::
 
 :::remarque Satellite d’observation de la Terre
-Un satellite en orbite basse ($h \approx 500$ km) a une période d’environ 95 minutes et une vitesse d’environ 7,6 km·s$^{-1}$ : il survole le Sénégal plusieurs fois par jour, ce qui est idéal pour l’imagerie agricole, la météorologie et le suivi des inondations.
+Un satellite en orbite basse ($h \approx 500$ km) a une période d’environ 95 minutes et une vitesse d’environ 7,6 km·s$^{-1}$ : il fait environ 15 tours de la Terre par jour. Comme la Terre tourne sous son orbite, il ne survole pas à chaque tour la même région : il balaie peu à peu tout le globe, ce qui est utile pour l’imagerie agricole, la météorologie et le suivi des inondations.
 :::
 
 ## Ce qu’il faut retenir
 
 - Loi universelle : $F = G\dfrac{m_1 m_2}{r^{2}}$, avec $G = 6{,}67 \times 10^{-11}$ N·m²·kg$^{-2}$ ; attractive et en carré inverse de la distance.
 - Champ : $g = \dfrac{GM}{r^{2}}$ ; à la surface de la Terre, $g_0 = 9{,}81$ m·s$^{-2}$ ; $g$ diminue avec l’altitude.
-- Satellite : $G\dfrac{Mm}{r^{2}} = m\dfrac{v^{2}}{r} \Rightarrow v = \sqrt{\dfrac{GM}{r}}$, $T = 2\pi\sqrt{\dfrac{r^{3}}{GM}}$.
+- Satellite (référentiel géocentrique) : mouvement circulaire **uniforme** ; $G\dfrac{Mm}{r^{2}} = m\dfrac{v^{2}}{r} \Rightarrow v = \sqrt{\dfrac{GM}{r}}$, $T = 2\pi\sqrt{\dfrac{r^{3}}{GM}}$.
 - Troisième loi de Kepler : $T^{2} \propto r^{3}$ ; masse du satellite simplifiée.
-- Géostationnaire : $T = 24$ h, $r \approx 42\,200$ km, $h \approx 35\,800$ km.
+- Géostationnaire : plan équatorial, même sens que la Terre, $T$ = un jour sidéral (≈ 24 h), $r \approx 42\,200$ km, $h \approx 35\,800$ km.
 - Vitesse de libération terrestre : $v_{\text{lib}} = \sqrt{2gR_T} \approx 11{,}2$ km·s$^{-1}$.

@@ -44,7 +44,7 @@ $$
 - Surface du Soleil : $274$ m·s$^{-2}$
 - À 400 km d’altitude : $8{,}7$ m·s$^{-2}$
 
-Le champ ne devient jamais nul dans un tel environnement : c’est le principe de la chute libre continue.
+À 400 km d’altitude, le champ est encore proche de celui du sol : les astronautes flottent parce qu’ils sont en chute libre avec leur station, pas parce que le champ est nul.
 :::
 
 ## Satellites
