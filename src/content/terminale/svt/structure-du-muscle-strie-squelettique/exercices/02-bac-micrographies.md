@@ -18,18 +18,18 @@ indices:
 
 **Document 2 — Mesures au repos et en contraction.**
 
-| | Bande I (µm) | Distance entre deux disques Z (µm) | Longueur totale du filament de myosine (µm) |
-| --- | --- | --- | --- |
-| Au repos | 1,2 | 2,5 | 1,6 |
-| En contraction | 0,6 | 1,9 | 1,6 |
+| | Bande I (µm) | Zone H (µm) | Distance entre deux stries Z (µm) | Bande A (µm) |
+| --- | --- | --- | --- | --- |
+| Au repos | 1,2 | 0,8 | 2,8 | 1,6 |
+| En contraction | 0,6 | 0,2 | 2,2 | 1,6 |
 
 **Document 3 — Recrutement.**
 
-On mesure la force d’un muscle en augmentant l’intensité d’un stimulus :
+On stimule le nerf d’un muscle avec des intensités croissantes et on mesure la force de la contraction :
 - 2 mA : 1 N ; 4 mA : 3 N ; 8 mA : 6 N ; 12 mA : 8 N ; 16 mA : 8 N (plateau).
 
 1. (3 pts) Identifier les images du document 1 et justifier l’identification de l’image B.
-2. (3 pts) Analyser le document 2 : que se passe-t-il pour chaque colonne et quel modèle de contraction en déduire ?
+2. (3 pts) Analyser le document 2 : décrire l’évolution de chaque mesure et en déduire un modèle de contraction.
 3. (2 pts) Expliquer la courbe du document 3 par l’unité motrice et le recrutement.
 4. (2 pts) Définir unité motrice et sarcomère.
 5. (1 pt) Citer deux structures intracellulaires nécessaires à la contraction.
@@ -39,18 +39,18 @@ On mesure la force d’un muscle en augmentant l’intensité d’un stimulus :
 **1. Identification des images.**
 
 - **Image A** : muscle **lisse** (cellules en fuseau, un noyau central, pas de striation) — paroi d’un organe creux (intestin, vaisseaux).
-- **Image B** : muscle **strié squelettique** : cellules cylindriques **stries**, **noyaux multiples en périphérie**, disques Z réguliers.
-- **Image C** : muscle **cardiaque** : strié mais avec un noyau central unique et des **disques intercalaires**.
+- **Image B** : muscle **strié squelettique** : cellules cylindriques **striées**, **noyaux multiples en périphérie**, stries Z régulières.
+- **Image C** : muscle **cardiaque** : strié mais avec un noyau central par cellule et des **disques intercalaires** qui relient les cellules.
 
 L’image B correspond donc au muscle strié squelettique : c’est la combinaison striation + plurinucléation + position périphérique des noyaux qui permet de l’identifier sans ambiguïté.
 
 **2. Analyse du document 2.**
 
-La **bande I** passe de $1{,}2$ à $0{,}6$ µm : elle diminue. La **distance entre disques Z** passe de $2{,}5$ à $1{,}9$ µm : le sarcomère se raccourcit. En revanche, la **longueur du filament de myosine reste constante** ($1{,}6$ µm) : les filaments ne se contractent pas, ils **glissent** les uns par rapport aux autres. C’est la preuve du **modèle du glissement** : la contraction résulte du raccourcissement du sarcomère par recouvrement accru des actines et myosines, pas par compression des molécules.
+La **bande I** passe de $1{,}2$ à $0{,}6$ µm et la **zone H** de $0{,}8$ à $0{,}2$ µm : toutes deux diminuent de $0{,}6$ µm. La **distance entre stries Z** passe de $2{,}8$ à $2{,}2$ µm : le sarcomère se raccourcit lui aussi de $0{,}6$ µm. En revanche, la **bande A**, qui correspond à la longueur des filaments de myosine, reste constante ($1{,}6$ µm). On vérifie que sarcomère = A + I dans les deux cas ($1{,}6 + 1{,}2 = 2{,}8$ ; $1{,}6 + 0{,}6 = 2{,}2$). Les filaments ne raccourcissent donc pas : ceux d’actine **glissent** entre ceux de myosine, ce qui réduit la bande I et la zone H autant que le sarcomère. C’est le **modèle du glissement** des filaments.
 
 **3. Courbe du document 3.**
 
-Au début, chaque augmentation d’intensité recrute de **nouvelles unités motrices** (des petites aux grosses) : la force augmente (loi de recrutement). À partir de $12$ mA, la force plafonne à $8$ N : toutes les unités motrices du muscle sont déjà actives, il n’y a plus rien à recrutrer. Chaque unité recrutée, elle, répond toujours de la même manière (tout ou rien) : la progression globale vient donc bien du **nombre** d’unités mises en jeu.
+Le nerf contient les axones de nombreux neurones moteurs, de seuils différents. Chaque augmentation d’intensité atteint le seuil de nouveaux axones et recrute donc de **nouvelles unités motrices** : la force augmente. À partir de $12$ mA, la force plafonne à $8$ N : toutes les unités motrices du muscle sont déjà actives, il n’y a plus rien à recruter. Chaque unité recrutée, elle, répond toujours de la même manière (tout ou rien) : la progression globale vient donc bien du **nombre** d’unités mises en jeu.
 
 **4. Définitions.**
 
@@ -61,8 +61,8 @@ Au début, chaque augmentation d’intensité recrute de **nouvelles unités mot
 
 Le **réticulum sarcoplasmique** (stocke et libère le $Ca^{2+}$ qui déclenche la contraction) et les **mitochondries** (produisent l’ATP consommé par les têtes de myosine). (Accepté aussi : le sarcolemme et le système de tubes transverses qui propagent le message.)
 
-:::methode Ce que le correcteur attend
+:::methode Points clés
 - L’identification justifiée de B par **trois** critères.
-- Le raisonnement colonne par colonne : bande I ↓, disques Z se rapprochent, myosine constante → glissement.
+- Le raisonnement mesure par mesure : bande I et zone H ↓, stries Z rapprochées, bande A constante → glissement.
 - « Plateau = toutes les unités recrutées » et « chaque unité reste tout ou rien ».
 :::

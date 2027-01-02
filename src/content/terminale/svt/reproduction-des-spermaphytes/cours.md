@@ -12,38 +12,53 @@ objectifs:
   - Cycle de développement
 ---
 
-:::remarque À quoi ça sert au BAC ?
-La reproduction des plantes à fleurs est un classique du programme : on vous fait légender une fleur, dérouler la double fécondation, distinguer le fruit du pérenne et interpréter un cycle de développement. Les spermaphytes (ou phanérogames) sont aussi le support des questions d’**agriculture** : germination des semences, sélection des variétés, fécondation assistée des cultures — des sujets très concrets au Sénégal (arachide, mil, riz, horticulture).
-
+:::remarque Objectif du chapitre
+Il faut savoir légender une fleur, décrire la formation du grain de pollen et du sac embryonnaire, dérouler la pollinisation et la double fécondation, relier chaque pièce florale à son devenir (graine, fruit) et interpréter des expériences sur la germination. Ces connaissances servent directement en **agriculture** : semences, sélection des variétés, pollinisation assistée, des sujets très concrets au Sénégal (arachide, mil, riz, maraîchage).
 :::
 
 ## La fleur et ses organes reproducteurs
 
 :::definition Spermaphyte
-Un **spermaphyte** (plante à fleurs, ou phanérogame) est une plante dont les organes reproducteurs sont réunis dans une **fleur** et dont les graines sont enfermées dans un **fruit** : la fécondation a lieu à l’intérieur des tissus floraux.
+Un **spermaphyte** (ou phanérogame) est une plante qui se reproduit par des **graines**. On distingue les **gymnospermes** (pin, cyprès), dont les graines sont **nues**, et les **angiospermes** ou plantes à fleurs (mil, arachide, manguier), dont les organes reproducteurs sont réunis dans une **fleur** et dont les graines sont enfermées dans un **fruit**. Ce chapitre étudie les **angiospermes**.
 :::
 
 ### L’organisation de la fleur
 
 :::formule Schéma légendé — les verticilles de la fleur
 De l’extérieur vers l’intérieur :
-1. **Pétales** (corolle) : attirent les pollinisateurs (couleur, parfum, nectar).
-2. **Sépales** (calice) : protègent le bouton floral.
-3. **Étamines** (androécée) = organes **mâles** : **filament** + **anthère** où se forment les **grains de pollen** (microspores → gamètes mâles).
-4. **Pistil / carpelle** (gynécée) = organe **femelle** : **stigmate** (reçoit le pollen) + **style** + **ovaire** contenant les **ovules** (mégaspore → gamète femelle).
+1. **Sépales** (calice) : protègent le bouton floral.
+2. **Pétales** (corolle) : attirent les pollinisateurs (couleur, parfum, nectar).
+3. **Étamines** (androcée) = organes **mâles** : **filament** + **anthère** où se forment les **grains de pollen**.
+4. **Pistil**, formé d’un ou plusieurs **carpelles** (gynécée) = organe **femelle** : **stigmate** (reçoit le pollen) + **style** + **ovaire** contenant les **ovules**.
+
+Une fleur qui porte à la fois des étamines et un pistil est **hermaphrodite** ; certaines plantes ont des fleurs **unisexuées** (maïs, palmier à huile, papayer).
 :::
 
 :::formule Les deux organes reproducteurs
 | | Organe mâle : l’étamine | Organe femelle : le pistil |
 | --- | --- | --- |
 | Parties | filament + **anthère** | stigmate + style + **ovaire** |
-| Produit | **grains de pollen** (microspores, puis spermatozoïdes) | **ovules** (dans l’ovaire), puis ovule fécondé |
-| Ploïdie | grain de pollen $n$ (après méiose) | ovule : macrogamète $n$ |
+| Produit | **grains de pollen**, qui contiennent les gamètes mâles | **ovules**, qui contiennent le sac embryonnaire et l’oosphère |
+| Ploïdie | cellules du grain de pollen : $n$ | sac embryonnaire : $n$ (l’ovule qui l’entoure est $2n$) |
+:::
+
+## La formation des gamètes
+
+:::formule Le grain de pollen (gamétophyte mâle)
+1. Dans l’anthère, chaque **cellule mère** du pollen ($2n$) subit la **méiose** → **4 microspores** ($n$).
+2. Chaque microspore fait une **mitose** → grain de pollen à deux cellules : une **cellule végétative** (qui formera le tube pollinique) et une **cellule reproductrice**.
+3. La cellule reproductrice se divise par mitose (dans le grain ou dans le tube) → **deux gamètes mâles** ($n$), appelés **anthérozoïdes**.
+4. Le grain est entouré d’une paroi résistante, l’**exine**, dont les ornementations sont propres à chaque espèce.
+:::
+
+:::formule Le sac embryonnaire (gamétophyte femelle)
+1. Dans l’ovule, une **cellule mère** ($2n$) subit la **méiose** → 4 cellules ($n$), dont **3 dégénèrent** ; la survivante est la **mégaspore**.
+2. La mégaspore fait **3 mitoses** successives → **8 noyaux** ($n$) : c’est le **sac embryonnaire**.
+3. Organisation finale : l’**oosphère** (gamète femelle) et **2 synergides** du côté du micropyle, **3 antipodes** au pôle opposé, et au centre une grande **cellule centrale** à **2 noyaux polaires**.
 :::
 
 :::remarque La fleur, un organe de séduction et de protection
-La **corolle** attire les vecteurs de pollinisation : insectes (entomogamie), vent (anémogamie), eau ou animaux. Certaines fleurs ont des dispositifs spéciaux (nectaires, couleurs UV, odeurs). La **pollinisation** est le transport du pollen du stigmate : elle précède la fécondation sans la confondre.
-
+La **corolle** attire les vecteurs de pollinisation : insectes (entomogamie), vent (anémogamie), eau ou animaux. Certaines fleurs ont des dispositifs spéciaux (nectaires, couleurs UV, odeurs). La **pollinisation** est le transport du pollen de l’anthère jusqu’au stigmate : elle précède la fécondation, à ne pas confondre avec elle. Elle est **directe** (autopollinisation, **autogamie**) quand le pollen d’une fleur féconde la même fleur ou une fleur de la même plante, et **croisée** (**allogamie**) quand il vient d’une autre plante de la même espèce, ce qui augmente la diversité génétique.
 :::
 
 ## La fécondation chez les spermaphytes
@@ -51,9 +66,9 @@ La **corolle** attire les vecteurs de pollinisation : insectes (entomogamie), ve
 ### La pollinisation et la germination du grain de pollen
 
 :::formule Les étapes, du stigmate à l’ovule
-1. **Pollinisation** : le grain de pollen dépose sur le **stigmate** (vent, insecte, eau ou main de l’agriculteur).
-2. **Germination du grain de pollen** : il forme un **tube pollinique** qui descend dans le **style**, guidé par des signaux chimiques de l’ovule.
-3. Le tube pénètre dans l’**ovaire** par le **micropyle** et dépose **deux spermatozoïdes** dans le **gamète femelle** (oosphère).
+1. **Pollinisation** : le grain de pollen est déposé sur le **stigmate** (vent, insecte, eau ou main de l’agriculteur).
+2. **Germination du grain de pollen** : hydraté par le stigmate, il forme un **tube pollinique** qui descend dans le **style**, guidé par des signaux chimiques émis par l’ovule.
+3. Le tube atteint l’ovaire, entre dans un **ovule** par le **micropyle** et libère **deux anthérozoïdes** dans le **sac embryonnaire**.
 4. **Double fécondation** (caractéristique des angiospermes).
 :::
 
@@ -61,13 +76,13 @@ La **corolle** attire les vecteurs de pollinisation : insectes (entomogamie), ve
 
 :::formule Schéma légendé — la double fécondation
 $$
-\text{1 spermatozoïde} + \text{gamète femelle (}n\text{)} \to \textbf{zygote} \ (2n) \to \textbf{embryon}
+\text{1 anthérozoïde } (n) + \text{oosphère } (n) \to \textbf{zygote} \ (2n) \to \textbf{embryon}
 $$
 $$
-\text{1 spermatozoïde} + \text{2 noyaux polaires (}n + n\text{)} \to \textbf{albumen} \ (3n) \to \text{réserve de l'embryon}
+\text{1 anthérozoïde } (n) + \text{2 noyaux polaires } (n + n) \to \textbf{noyau de l'albumen} \ (3n) \to \text{réserves}
 $$
 - **Œuf principal (zygote)** : cellule diploïde qui se divise par mitose → **embryon**.
-- **Albumen (endosperme)** : tissu triploïde qui nourrit l’embryon pendant la graine et la germination.
+- **Albumen** : tissu triploïde qui nourrit l’embryon pendant son développement dans la graine, puis pendant la germination. Chez certaines graines (haricot, arachide), l’albumen est consommé avant la maturité et les réserves passent dans les **cotylédons**.
 :::
 
 :::erreur Attention
@@ -76,8 +91,7 @@ Ne confondez pas **pollinisation** (transport du pollen, simple étape mécaniqu
 :::
 
 :::remarque De l’ovule au fruit
-Après fécondation : l’**ovule** devient la **graine** (embryon + albumen + téguments), l’**ovaire** devient le **fruit** (paroi qui protège et disperse les graines), les **pétales et étamines** flétrissent et tombent. Un fruit peut être charnu (tomate, mangue), sec (arachide) ou à dissemination ailée.
-
+Après fécondation : l’**ovule** devient la **graine** (embryon + albumen + téguments), l’**ovaire** devient le **fruit** (paroi qui protège et disperse les graines), les **pétales et étamines** flétrissent et tombent. Un fruit peut être charnu (tomate, mangue) ou sec (gousse d’arachide, capsule du cotonnier), et porter des ailes qui favorisent sa dispersion par le vent.
 :::
 
 ## Le fruit et la graine
@@ -87,8 +101,8 @@ Après fécondation : l’**ovule** devient la **graine** (embryon + albumen + t
 | --- | --- | --- |
 | **Ovule** | **graine** | protège et disperse l’embryon |
 | **Ovule : téguments** | **tégument de la graine** | protection |
-| **Ovule : albumen** | **albumen** ($3n$) | réserve alimentaire |
-| **Ovule : embryon** | **embryon** ($2n$) | future plante |
+| **Cellule centrale fécondée** | **albumen** ($3n$) | réserve alimentaire |
+| **Oosphère fécondée (zygote)** | **embryon** ($2n$) | future plante |
 | **Ovaire** | **fruit** | protection + dispersion des graines |
 | Pétales, sépales, étamines | chutent | — |
 | **Paroi de l’ovaire** | **péricarpe** | enveloppe du fruit |
@@ -101,11 +115,11 @@ Après fécondation : l’**ovule** devient la **graine** (embryon + albumen + t
 :::
 
 :::exemple Dispersion des graines au Sénégal
-- **Anémochorie** (vent) : les aigremoines, les graines d’*Awa* et les fruits ailés des bois du Niokolo-Koba.
-- **Zoochororie** (animaux) : fruits charnus mangés par les singes, les oiseaux ou le bétail ; les graines résistent à la digestion et sont déposées avec le fumier.
+- **Anémochorie** (vent) : fruits à quatre ailes du kinkéliba (*Combretum micranthum*), graines du kapokier entourées de fibres légères.
+- **Zoochorie** (animaux) : fruits charnus du soump (*Balanites*) ou du baobab mangés par les chèvres, les singes ou les oiseaux ; les graines résistent à la digestion et sont rejetées plus loin avec les excréments. Les fruits à crochets du cram-cram s’accrochent aux poils et aux vêtements.
 - **Barochorie** (pesanteur) : fruits lourds qui tombent près de la plante mère.
-- **Hydrochorie** (eau) : riz, mangrove du Saloum, noix de coco.
-- Chez l’**arachide** : la gousse se pousse dans le sol après la fécondation (**géocarpy**) — d’où l’importance d’un sol meuble.
+- **Hydrochorie** (eau) : noix de coco, propagules des palétuviers de la mangrove du Saloum.
+- Chez l’**arachide** : après la fécondation, le pédoncule de l’ovaire (**gynophore**) s’allonge et enfonce l’ovaire dans le sol, où il mûrit en gousse (**géocarpie**), d’où l’importance d’un sol meuble.
 :::
 
 ## Le cycle de développement
@@ -135,8 +149,7 @@ $$
 $$
 \text{plante adulte } (2n) \xrightarrow{\text{méiose}} \text{microspores et mégaspores } (n) \xrightarrow{\text{mitoses}} \text{gamètes } (n) \xrightarrow{\text{double fécondation}} \text{embryon } (2n)
 $$
-La **méiose** se déroule dans l’anthère (formation des grains de pollen) et dans l’ovule : c’est la même logique que chez l’animal, avec un **sporophyte diploïde** dominant et un **gamétophyte haploïde** réduit à quelques cellules.
-
+La **méiose** se déroule dans l’anthère et dans l’ovule. À la différence de l’animal, elle ne donne pas directement des gamètes mais des **spores**, qui se divisent par mitoses pour former les **gamétophytes** (grain de pollen, sac embryonnaire). Le **sporophyte diploïde** (la plante visible) domine ; le **gamétophyte haploïde** est réduit à quelques cellules.
 :::
 
 :::remarque Les graines, un trésor de sélection
@@ -146,8 +159,8 @@ La **graine** concentre l’essentiel de la sélection agronomique : les cherche
 
 :::exemple Applications agricoles au Sénégal
 - **Germination des semences** : test de vigueur, trempage du mil et du sorgho, profondeur de semis adaptée, paillage contre la dessiccation.
-- **Sélection** : choisir des variétés précoces et résistantes à la sécheresse (CIRAD/ISRA, stations de Bambey et Ndiang).
-- **Fécondation assistée** : pollinisation manuelle des cultures maraîchères et des arbres fruitiers pour produire des semences hybrides.
+- **Sélection** : choisir des variétés précoces et résistantes à la sécheresse (travaux de l’ISRA, notamment au CNRA de Bambey).
+- **Pollinisation assistée** : pollinisation manuelle des cultures maraîchères ou du palmier dattier, castration des fleurs pour produire des semences hybrides.
 - **Conservation des graines** : séchage, stockage au frais — la banque de graines protège la diversité génétique.
 :::
 
@@ -155,7 +168,8 @@ La **graine** concentre l’essentiel de la sélection agronomique : les cherche
 
 - La **fleur** porte les organes reproducteurs : **étamines** (anthère → grains de pollen) et **pistil** (stigmate → style → ovaire → ovules).
 - **Pollinisation** = transport du pollen ; **fécondation** = union des gamètes.
-- Chez les spermaphytes : germination du grain de pollen en **tube pollinique** puis **double fécondation** → **embryon** ($2n$) + **albumen** ($3n$).
+- Gamètes : le grain de pollen apporte **deux anthérozoïdes** ; le sac embryonnaire (8 noyaux) contient l’**oosphère** et **2 noyaux polaires**.
+- Chez les angiospermes : germination du grain de pollen en **tube pollinique** puis **double fécondation** → **embryon** ($2n$) + **albumen** ($3n$).
 - Après fécondation : **ovule → graine**, **ovaire → fruit** ; pétales et étamines chutent.
 - La **graine** contient l’embryon, les réserves et les téguments ; la **germination** exige eau, $O_2$ et température.
 - Le **cycle haplo-diploïde** : méiose dans l’anthère et l’ovule → gamètes $n$ → double fécondation → embryon $2n$.

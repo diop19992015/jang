@@ -20,7 +20,7 @@ indices:
 
 **1. Organisation hiérarchique.**
 
-Le muscle est entouré d’une gaine de tissu conjonctif qui l’unit au tendon ; il contient des **faisceaux** de fibres, eux-mêmes entourés de périmysium. Chaque **fibre musculaire** est une cellule unique allongée, **plurinucléée** (noyaux périphériques), entourée d’un sarcolemme. Elle contient de nombreuses **myofibrilles**, cylindres parallèles composés de **sarcomères** alignés, qui donnent l’aspect strié au microscope.
+Le muscle est entouré d’une gaine de tissu conjonctif, l’épimysium, qui se prolonge par le tendon ; il contient des **faisceaux** de fibres, eux-mêmes entourés de périmysium. Chaque **fibre musculaire** est une cellule unique allongée, **plurinucléée** (noyaux périphériques), entourée d’un sarcolemme. Elle contient de nombreuses **myofibrilles**, cylindres parallèles composés de **sarcomères** alignés, qui donnent l’aspect strié au microscope.
 
 **2. Sarcomère et protéines.**
 
@@ -28,7 +28,7 @@ Le **sarcomère** est l’intervalle entre deux **disques Z** consécutifs : c�
 
 **3. Pendant la contraction.**
 
-Le sarcomère se raccourcit : les têtes de myosine tirent les filaments d’actine, les disques Z se rapprochent. La **bande I diminue** (elle est riche en actine et se retrouve chevauchée), tandis que la **bande A reste constante** (sa longueur ne dépend pas du glissement). Le muscle entier se raccourcit sans que les filaments eux-mêmes changent de longueur : c’est le modèle du **glissement**.
+Le sarcomère se raccourcit : les têtes de myosine tirent les filaments d’actine, les disques Z se rapprochent. La **bande I diminue** et la **zone H** aussi, car les filaments d’actine s’enfoncent entre les filaments de myosine ; la **bande A reste constante**, car elle correspond à la longueur des filaments de myosine, qui ne change pas. Le muscle entier se raccourcit sans que les filaments eux-mêmes changent de longueur : c’est le modèle du **glissement**.
 
 **4. Unité motrice.**
 

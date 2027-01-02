@@ -16,14 +16,14 @@ Quelle est la différence entre pollinisation et fécondation ?
 
 ## Question
 
-Combien de spermatozoïdes interviennent dans la double fécondation et que donnent-ils ?
+Combien d'anthérozoïdes interviennent dans la double fécondation et que donnent-ils ?
 
 - [ ] Un seul, qui donne l’embryon
 - [ ] Trois : embryon, albumen et fruit
 - [ ] Deux, qui donnent deux embryons
 - [x] Deux : un forme l’embryon, l’autre l’albumen
 
-> Chez les angiospermes, le tube pollinique libère **deux spermatozoïdes** : le premier féconde le **gamète femelle** (oosphère) → **embryon** ($2n$) ; le second féconde les **deux noyaux polaires** → **albumen** ($3n$), réserve de l’embryon. C’est la **double fécondation**.
+> Chez les angiospermes, le tube pollinique libère **deux anthérozoïdes** : le premier féconde le **gamète femelle** (oosphère) → **embryon** ($2n$) ; le second féconde les **deux noyaux polaires** → **albumen** ($3n$), réserve de l’embryon. C’est la **double fécondation**.
 
 ## Question
 
@@ -178,3 +178,47 @@ Qu'est-ce qu'une fleur hermaphrodite ?
 - [ ] Une fleur qui ne produit pas de graines
 
 > La plupart des fleurs sont hermaphrodites.
+
+## Question
+
+Combien de noyaux contient le sac embryonnaire mûr ?
+
+- [ ] 2
+- [ ] 4
+- [x] 8
+- [ ] 16
+
+> La mégaspore fait trois mitoses : oosphère, 2 synergides, 3 antipodes et 2 noyaux polaires.
+
+## Question
+
+Combien de microspores donne la méiose d'une cellule mère du pollen ?
+
+- [ ] 1
+- [ ] 2
+- [x] 4
+- [ ] 8
+
+> Chacune devient ensuite un grain de pollen par mitose.
+
+## Question
+
+Par où le tube pollinique entre-t-il dans l'ovule ?
+
+- [ ] Par le stigmate
+- [x] Par le micropyle
+- [ ] Par le funicule
+- [ ] Par les pétales
+
+> Le micropyle est l'orifice des téguments de l'ovule.
+
+## Question
+
+Comment s'appelle l'enfouissement dans le sol de l'ovaire fécondé de l'arachide ?
+
+- [ ] L'anémochorie
+- [x] La géocarpie
+- [ ] La zoochorie
+- [ ] L'hydrochorie
+
+> Le gynophore s'allonge et enfonce l'ovaire, qui mûrit en gousse sous terre.

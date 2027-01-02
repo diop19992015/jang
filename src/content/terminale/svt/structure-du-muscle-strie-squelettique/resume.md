@@ -23,14 +23,16 @@ $$
 $$
 | Structure | Contient | Variation à la contraction |
 | --- | --- | --- |
-| Bande I (claire) | actine | diminue |
-| Bande A (sombre) | myosine | constante |
-| Disque Z | jonction | se rapprochent |
+| Bande I (claire) | actine seule | diminue |
+| Bande A (sombre) | myosine (+ actine en chevauchement) | constante |
+| Zone H | myosine seule | diminue |
+| Stries Z | ancrage de l’actine | se rapprochent |
 :::
 
 :::formule Structure moléculaire
 - **Actine** : filament fin.
 - **Myosine** : filament épais à **têtes** (ponts actine-myosine), consomme l’**ATP**.
+- **Troponine, tropomyosine** : masquent les sites de l’actine au repos ; le $Ca^{2+}$ les démasque.
 - **Réticulum sarcoplasmique** : réserve de $Ca^{2+}$.
 - **Mitochondries** : ATP.
 :::
@@ -44,14 +46,14 @@ Toutes les fibres d’une unité motrice se contractent **ensemble** (tout ou ri
 
 ## Méthode express
 
-1. Légender : sarcolemme, noyaux, myofibrilles, disques Z, bandes A/I.
+1. Légender : sarcolemme, noyaux, myofibrilles, stries Z, bandes A et I, zone H, ligne M.
 2. Situer le sarcomère entre deux disques Z.
 3. Citer les deux protéines : actine (fin) / myosine (épais).
 4. Définir l’unité motrice en une phrase (neurone + fibres).
 5. Relier précision (petites unités) et puissance (grosses unités, recrutement).
 
 :::erreur Les erreurs qui coûtent des points
-1. Dire que le muscle strié est plurinucléé « par fusion de cellules » sans préciser que chaque fibre est une cellule à noyaux multiples.
+1. Parler de « cellules musculaires » à un noyau : chaque fibre est **une** cellule à noyaux multiples, issue de la fusion de myoblastes.
 2. Confondre bande A (myosine) et bande I (actine).
 3. Oublier le disque Z comme borne du sarcomère.
 4. Confondre fibre musculaire et unité motrice.
@@ -62,7 +64,8 @@ Toutes les fibres d’une unité motrice se contractent **ensemble** (tout ou ri
 
 - **Sarcolemme** : membrane de la fibre musculaire.
 - **Myofibrille** : cordon intracellulaire strié.
-- **Sarcomère** : unité fonctionnelle entre deux disques Z.
+- **Sarcomère** : unité fonctionnelle entre deux stries Z.
+- **Zone H** : partie centrale de la bande A, sans actine.
 - **Actine / myosine** : filaments fins / épais.
 - **Réticulum sarcoplasmique** : réservoir de calcium.
 - **Plaque neuromusculaire** : synapse neurone-muscle.

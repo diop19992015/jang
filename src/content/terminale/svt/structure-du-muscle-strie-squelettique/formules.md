@@ -3,17 +3,19 @@
 :::formule Schéma légendé — fibre musculaire (microscope optique)
 Du plus gros au plus fin :
 
-1. **Muscle** → 2. **Faisceau** (entouré de périmysium) → 3. **Fibre musculaire** (cellule, sarcolemme, noyaux périphériques) → 4. **Myofibrilles** (cylindres striés) → 5. **Sarcomères** alignés.
+1. **Muscle** (entouré d’épimysium) → 2. **Faisceau** (entouré de périmysium) → 3. **Fibre musculaire** (cellule, sarcolemme, noyaux périphériques) → 4. **Myofibrilles** (cylindres striés) → 5. **Sarcomères** alignés.
 :::
 
 :::formule Schéma légendé — sarcomère (microscope électronique)
 $$
 \text{disque Z} \;|\; \text{bande I (actine)} \;|\; \text{bande A (myosine)} \;|\; \text{bande I} \;|\; \text{disque Z}
 $$
-- **Bande I** : claire, riche en **actine**.
-- **Bande A** : sombre, riche en **myosine** (zone de chevauchement incluse).
-- **Disque Z** : ligne sombre qui borne le sarcomère.
-- **M-line** : ligne médiane maintenant les filaments de myosine.
+- **Bande I** : claire, formée d’**actine** seule.
+- **Bande A** : sombre, formée de **myosine** (zones de chevauchement avec l’actine incluses).
+- **Zone H** : partie plus claire au centre de la bande A, myosine seule.
+- **Ligne M** : ligne médiane qui relie les filaments de myosine.
+- **Strie Z** : ligne sombre qui borne le sarcomère et ancre l’actine.
+- Longueur du sarcomère = bande A + bande I.
 :::
 
 :::formule Évolution à la contraction
@@ -21,11 +23,12 @@ $$
 | --- | --- | --- |
 | Bande I | large | **diminue** |
 | Bande A | constante | constante |
-| Distance entre disques Z | maximale | **diminue** (sarcomère raccourci) |
+| Zone H | large | **diminue** (peut disparaître) |
+| Distance entre stries Z | maximale | **diminue** (sarcomère raccourci) |
 :::
 
 :::remarque Modèle du glissement
-Le sarcomère ne « comprime » pas : les filaments **glissent** les uns par rapport aux autres (têtes de myosine tirant l’actine). La longueur totale du muscle diminue, celle des filaments reste identique.
+Le sarcomère ne « comprime » pas : les filaments **glissent** les uns par rapport aux autres (têtes de myosine tirant l’actine). La longueur du sarcomère, donc du muscle, diminue ; celle des filaments reste identique.
 :::
 
 ## Composition moléculaire
@@ -35,8 +38,8 @@ Le sarcomère ne « comprime » pas : les filaments **glissent** les uns par rap
 | --- | --- | --- |
 | Actine | protéine (filament fin) | sites de fixation de la myosine |
 | Myosine | protéine (filament épais, têtes) | traction sur l’actine, ATPase |
-| Tropomiosine / troponine | régulation | bloquent les sites sans $Ca^{2+}$ |
-| $Ca^{2+}$ (réticulum) | ion | débloque la contraction |
+| Tropomyosine / troponine | protéines régulatrices | masquent les sites de l’actine en l’absence de $Ca^{2+}$ |
+| $Ca^{2+}$ (réticulum) | ion | se fixe sur la troponine et démasque les sites |
 | ATP | énergie | fonctionnement des têtes de myosine |
 | Mitochondries | organite | production d’ATP |
 | Sarcolemme / réticulum | membranes | message et calcium |
@@ -60,7 +63,7 @@ $$
 | Nombre de fibres | faible | élevé |
 | Force produite | faible, précise | importante |
 | Muscles | muscles oculaires, doigts | quadriceps, fessiers |
-| Recrutement | en premier | en dernier (force maximale) |
+| Recrutement volontaire | en premier | en dernier (force maximale) |
 :::
 
 :::remarque Conséquence pour le contrôle moteur
@@ -76,15 +79,16 @@ Le cerveau module la force de deux manières : (1) la **fréquence** de décharg
 :::formule À reconnaître sur une photo
 - **Optique** : stries transversales + noyaux périphériques → muscle strié squelettique.
 - **Électronique** : disques Z, bandes A/I, myosine/actine, mitochondries, réticulum.
-- **Comparaison** : muscle lisse = pas de stries, un noyau central ; muscle cardiaque = stries + disques intercalaires + un noyau (ou deux).
+- **Comparaison** : muscle lisse = cellules en fuseau, pas de stries, un noyau central ; muscle cardiaque = cellules ramifiées, stries, disques intercalaires, un noyau central (parfois deux).
 :::
 
 ## Vocabulaire
 
-- **Péri/endomysium** : gaines de tissu conjonctif entourant faisceaux et fibres.
+- **Épi/péri/endomysium** : gaines de tissu conjonctif entourant le muscle, les faisceaux et les fibres.
 - **Sarcolemme** : membrane plasmique de la fibre.
 - **Sarcomère** : unité fonctionnelle (disque Z → disque Z).
-- **Crossbridge (pont transversal)** : tête de myosine fixée sur l’actine.
+- **Pont actine-myosine** : tête de myosine fixée sur l’actine.
+- **Tubules T** : invaginations du sarcolemme qui conduisent le PA dans la fibre.
 - **Réticulum sarcoplasmique** : stock de $Ca^{2+}$.
 - **Unité motrice** : neurone moteur + fibres innervées.
 - **Recrutement** : mise en jeu d’unités motrices supplémentaires.

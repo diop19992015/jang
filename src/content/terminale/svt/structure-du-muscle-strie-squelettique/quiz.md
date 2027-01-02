@@ -34,7 +34,7 @@ Combien de noyaux compte une fibre musculaire squelettique ?
 - [ ] Deux
 - [x] Plusieurs, rejetés en périphérie
 
-> La fibre musculaire striée est une cellule **plurinucléée** : ses nombreux noyaux sont situés en périphérie, sous le sarcolemme. C’est le résultat de la fusion de cellules musculaires embryonnaires.
+> La fibre musculaire striée est une cellule **plurinucléée** : ses nombreux noyaux sont situés en périphérie, sous le sarcolemme. C’est le résultat de la fusion de cellules embryonnaires, les myoblastes.
 
 ## Question
 
@@ -166,7 +166,7 @@ Quelle partie du sarcomère ne contient que des filaments fins ?
 - [ ] La zone de chevauchement
 - [ ] La ligne M
 
-> Elle raccourcit lors de la contraction.
+> Elle diminue lors de la contraction, car l’actine s’enfonce entre les filaments de myosine.
 
 ## Question
 
@@ -178,3 +178,47 @@ Que stocke le réticulum sarcoplasmique ?
 - [ ] Des noyaux
 
 > Il les libère quand le potentiel d'action arrive.
+
+## Question
+
+Que devient la zone H pendant la contraction ?
+
+- [ ] Elle s'allonge
+- [x] Elle diminue, et peut disparaître
+- [ ] Elle reste constante
+- [ ] Elle se transforme en bande I
+
+> Les filaments d'actine s'avancent vers le centre du sarcomère.
+
+## Question
+
+Au repos, qu'est-ce qui empêche les têtes de myosine de se fixer sur l'actine ?
+
+- [ ] Le calcium
+- [x] La tropomyosine, qui masque les sites de fixation de l'actine
+- [ ] L'ATP
+- [ ] La strie Z
+
+> Le calcium se fixe sur la troponine, ce qui déplace la tropomyosine.
+
+## Question
+
+Un sarcomère a une bande A de 1,6 µm et une bande I de 1 µm. Quelle est sa longueur ?
+
+- [ ] 0,6 µm
+- [x] 2,6 µm
+- [ ] 1,6 µm
+- [ ] 3,2 µm
+
+> Sarcomère = bande A + bande I (deux demi-bandes I).
+
+## Question
+
+Pourquoi les muscles de l'œil sont-ils capables de mouvements très précis ?
+
+- [ ] Parce qu'ils ont de très grosses unités motrices
+- [x] Parce que chacun de leurs neurones moteurs ne commande que quelques fibres
+- [ ] Parce qu'ils n'ont pas de sarcomères
+- [ ] Parce qu'ils ne sont pas innervés
+
+> Une unité motrice de muscle de l'œil compte une dizaine de fibres, contre un millier dans le mollet.
