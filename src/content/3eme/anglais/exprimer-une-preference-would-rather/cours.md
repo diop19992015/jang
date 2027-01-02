@@ -151,7 +151,7 @@ On ne met pas ~~*I would prefer tea than coffee*~~ : c’est **to** après *pref
 - ***like X better than Y*** (aimer mieux X que Y) : *I **like** football **better than** basketball.* Jamais ~~*like better … to*~~.
 - ***instead of + V-ing*** (au lieu de) : *I walked to school **instead of taking** the bus.*
 - ***Would you rather … or …?*** pour proposer un choix : *Would you rather stay **or** go?* → *I’d rather stay.*
-- ***had better + base verbale*** (ce n’est pas une préférence, mais un **conseil fort** : « tu ferais mieux de ») : *You**’d better** revise tonight.* Négation : *You’d better **not** be late.*
+- ***had better + base verbale*** (ce n’est pas une préférence, mais un **conseil fort** : « tu ferais mieux de ») : *You’**d better** revise tonight.* Négation : *You’d better **not** be late.*
 :::
 
 :::piege « ’d » : would ou had ?

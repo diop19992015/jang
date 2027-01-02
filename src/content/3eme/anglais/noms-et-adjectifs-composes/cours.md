@@ -134,6 +134,7 @@ Un **adjectif composé** (*compound adjective*) réunit deux mots (souvent reli�
 
 :::remarque Les adverbes en -ly
 Avec un adverbe en **-ly**, on ne met pas de trait d’union : *a **newly built** school* (une école récemment construite), *a **beautifully dressed** woman*.
+:::
 
 :::formule Accords et pluriel de l’adjectif composé
 - L’adjectif composé **ne se décline pas** : il reste invariable devant le nom.

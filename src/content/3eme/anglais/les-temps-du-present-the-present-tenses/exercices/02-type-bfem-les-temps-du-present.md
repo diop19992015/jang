@@ -32,7 +32,7 @@ Le texte suivant est composé de phrases dans lesquelles un verbe est souligné.
 **2. washes** — verbe en *-sh* à la 3e personne → on ajoute *-es* : *wash → washes*.
 **3. prays** — voyelle + *y*, donc le *y* ne change pas : *pray → prays*.
 **4. is studying** — *today* = situation temporaire, action en cours → présent continu : *is studying* (*study → studying* : le *y* reste, on ajoute *-ing*).
-**5. are waiting** — *his friends* (they) → *are waiting* ; l’action se passe en ce moment (ils l’attendent, **bien qu’**il reste chez lui).
+**5. are waiting** — *his friends* (they) → *are waiting* ; l’action se passe en ce moment (ils l’attendent, **bien qu**’il reste chez lui).
 **6. is running** — *Look! … now* = action en cours ; *run* prend la double consonne : *is running*.
 **7. is** — *never* = habitude → présent simple du verbe *be* : *Amadou is never late* (la 3e personne de *be* est *is*).
 **8. is hurrying** — *this morning* = ce matin, en cours → continu ; *hurry* → *hurrying* (*y* conservé, on ajoute *-ing*).

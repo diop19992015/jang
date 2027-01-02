@@ -48,7 +48,7 @@ Les réponses courtes : *Yes, I will. / No, he won’t.*
 - **Décision sur le moment** : *The phone is ringing. I **will answer** it.* (Le téléphone sonne. Je vais décrocher.)
 - **Prédiction** : *I think Senegal **will win** the match.* (Je pense que le Sénégal gagnera le match.)
 - **Promesse** : *I **will write** to you every week.* (Je t’écrirai chaque semaine.)
-- **Offre** : *This bag is heavy. I**’ll carry** it for you.* (Ce sac est lourd, je vais le porter pour toi.)
+- **Offre** : *This bag is heavy. I’**ll carry** it for you.* (Ce sac est lourd, je vais le porter pour toi.)
 - **Demande polie** : ***Will** you **carry** this bag for me?* (Peux-tu porter ce sac pour moi ?)
 - **Avenir généralement vrai** : *She **will be** fifteen next year.* (Elle aura quinze ans l’an prochain.)
 :::
@@ -121,7 +121,7 @@ Attention : après *when, if, before, as soon as* (conjonctions de temps), on ut
 :::formule Quatre autres formes à reconnaître
 | Forme | Structure | Idée | Exemple |
 | --- | --- | --- | --- |
-| **Présent continu** | am/is/are + V-ing | rendez-vous organisé (jour, heure, personne) | *I**’m meeting** my uncle at 5 tomorrow.* (Je vois mon oncle demain à 17 h.) |
+| **Présent continu** | am/is/are + V-ing | rendez-vous organisé (jour, heure, personne) | *I’**m meeting** my uncle at 5 tomorrow.* (Je vois mon oncle demain à 17 h.) |
 | **Be about to** | am/is/are about to + base | futur immédiat | *The bus **is about to leave**.* (Le bus est sur le point de partir.) |
 | **Futur continu** | will be + V-ing | action **en cours** à un moment du futur | *This time tomorrow, I **will be taking** my exam.* (Demain à cette heure-ci, je serai en train de passer mon examen.) |
 | **Futur antérieur** | will have + participe passé | action **terminée avant** un moment du futur | *By 2030, they **will have built** the bridge.* (D’ici 2030, ils auront construit le pont.) |

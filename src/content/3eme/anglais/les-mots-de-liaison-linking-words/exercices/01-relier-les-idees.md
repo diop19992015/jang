@@ -40,7 +40,7 @@ indices:
 **B.**
 
 7. *She spoke slowly **so that** we understood everything.* — Elle parlait lentement **afin que** nous comprenions tout.
-8. Avec *although* : ***Although** he had no money, he bought a new book.* — **Bien qu’**il n’ait pas eu d’argent, il a acheté un nouveau livre.
+8. Avec *although* : ***Although** he had no money, he bought a new book.* — **Bien qu**’il n’ait pas eu d’argent, il a acheté un nouveau livre.
    Avec *however* : *He had no money. **However,** he bought a new book.* — Il n’avait pas d’argent. **Cependant,** il a acheté un nouveau livre. (Jamais *although… but*, et *however* ouvre une nouvelle phrase suivie d’une virgule.)
 9. *You will fail **unless** you revise.* — Tu échoueras **sauf si** tu révises. (= *You will fail **if you don’t** revise.*)
 10. ***After** eating dinner, we did our homework.* — **Après avoir** mangé, nous avons fait nos devoirs. (Remarque : *after* + nom → *after dinner* ; *after* + *-ing* → *after eating*.)

@@ -31,7 +31,7 @@ Le texte suivant est composé à la manière d’un sujet de BFEM. Complétez le
 (1) ***Although*** — *Although she is only twelve, she carries the heavy bags.*
 (2) ***so*** — *…the market is far, **so** they leave very early.*
 (3) ***In spite of*** — *In spite of the noise and the heat, Khady enjoys these visits.*
-(4) ***Because*** — *Because she cannot bargain yet, her mother teaches her.* (cause : c’est **parce qu’**elle ne sait pas encore marchander que sa mère lui apprend)
+(4) ***Because*** — *Because she cannot bargain yet, her mother teaches her.* (cause : c’est **parce qu**’elle ne sait pas encore marchander que sa mère lui apprend)
 (5) ***in order to*** — *She saves a little money **in order to** buy books for school.*
 (6) ***However*** — *She is still young. However, she has become a good helper.*
 

@@ -23,7 +23,7 @@ $$
 | --- | --- | --- |
 | Décision au moment de parler | *I’m thirsty. I **will drink** water.* | J’ai soif, je vais boire de l’eau. |
 | Promesse | *I **will send** you my notes.* | Je t’enverrai mes notes. |
-| Offre | *I**’ll open** the door for you.* | Je vais t’ouvrir la porte. |
+| Offre | *I’**ll open** the door for you.* | Je vais t’ouvrir la porte. |
 | Demande polie | ***Will** you **open** the door?* | Peux-tu ouvrir la porte ? |
 | Prédiction | *I think it **will be** hot tomorrow.* | Je pense qu’il fera chaud demain. |
 | Avenir général | *She **will turn** 15 next year.* | Elle aura 15 ans l’an prochain. |

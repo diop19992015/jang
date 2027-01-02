@@ -133,7 +133,7 @@ La proposition subordonnée est introduite par un **mot subordonnant** : une **c
 | --- | --- | --- |
 | **Juxtaposition** | une virgule, un point-virgule, deux-points | *Il pleut, je reste chez moi.* |
 | **Coordination** | une conjonction de coordination (*mais, ou, et, donc, or, ni, car*) | *Il pleut, **donc** je reste chez moi.* |
-| **Subordination** | un mot subordonnant (*parce que, quand, qui, que*…) | *Je reste chez moi **parce qu’**il pleut.* |
+| **Subordination** | un mot subordonnant (*parce que, quand, qui, que*…) | *Je reste chez moi **parce qu**’il pleut.* |
 :::
 
 :::piege « Car » n’est pas « parce que »
