@@ -178,3 +178,47 @@ Que vaut $3\ \mathrm{eV}$ en joules ?
 - [ ] $3 \times 10^{-34}\ \mathrm{J}$
 
 > $1\ \mathrm{eV} = 1{,}6 \times 10^{-19}\ \mathrm{J}$.
+
+## Question
+
+Quelle est la longueur d'onde de de Broglie d'un électron ($m = 9{,}1 \times 10^{-31}\ \mathrm{kg}$) de vitesse $7{,}3 \times 10^{6}\ \mathrm{m\cdot s^{-1}}$ ($h = 6{,}63 \times 10^{-34}\ \mathrm{J\cdot s}$) ?
+
+- [ ] Environ $10^{-6}\ \mathrm{m}$
+- [x] Environ $10^{-10}\ \mathrm{m}$
+- [ ] Environ $10^{-19}\ \mathrm{m}$
+- [ ] Environ $10^{-3}\ \mathrm{m}$
+
+> $\lambda = \dfrac{h}{mv} = \dfrac{6{,}63 \times 10^{-34}}{9{,}1 \times 10^{-31} \times 7{,}3 \times 10^{6}} \approx 1{,}0 \times 10^{-10}\ \mathrm{m}$, de l'ordre de la distance entre atomes d'un cristal : d'où la diffraction des électrons.
+
+## Question
+
+On éclaire successivement une cathode par deux lumières de même intensité, l'une violette, l'autre bleue, toutes deux au-dessus du seuil. Laquelle donne les photoélectrons les plus rapides ?
+
+- [x] La lumière violette
+- [ ] La lumière bleue
+- [ ] Les deux donnent la même vitesse
+- [ ] Aucune, l'intensité est la même
+
+> La lumière violette a la plus grande fréquence : ses photons sont plus énergétiques, donc $E_c^{\max} = h\nu - W$ est plus grande.
+
+## Question
+
+Que représente la pente de la droite $E_c^{\max} = f(\nu)$ ?
+
+- [ ] Le travail d'extraction $W$
+- [x] La constante de Planck $h$
+- [ ] La vitesse de la lumière $c$
+- [ ] La charge élémentaire $e$
+
+> $E_c^{\max} = h\nu - W$ : la pente est $h$, l'ordonnée à l'origine vaut $-W$, le point d'intersection avec l'axe des fréquences est $\nu_0$.
+
+## Question
+
+Une expérience d'interférences lumineuses met en évidence :
+
+- [x] L'aspect ondulatoire de la lumière
+- [ ] L'aspect corpusculaire de la lumière
+- [ ] La masse du photon
+- [ ] Le travail d'extraction d'un métal
+
+> Les interférences et la diffraction révèlent l'aspect ondulatoire ; l'effet photoélectrique révèle l'aspect corpusculaire.

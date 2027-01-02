@@ -39,10 +39,10 @@ $$
 
 En eV :
 $$
-E = \frac{4{,}4 \times 10^{-19}}{1{,}60 \times 10^{-19}} = 2{,}8\ \text{eV}
+E = \frac{4{,}42 \times 10^{-19}}{1{,}60 \times 10^{-19}} = 2{,}76\ \text{eV}
 $$
 
-Vérification avec le raccourci : $E = 1240/450 = 2{,}8$ eV. ✓
+Vérification avec le raccourci : $E = 1240/450 = 2{,}76$ eV.
 
 **3. Fréquence seuil.**
 
@@ -50,18 +50,18 @@ $$
 \nu_0 = \frac{W}{h} = \frac{3{,}2 \times 10^{-19}}{6{,}63 \times 10^{-34}} = 4{,}8 \times 10^{14}\ \text{Hz}
 $$
 
-La fréquence seuil vaut $4{,}8 \times 10^{14}$ Hz (domaine visible, côté violet).
+La fréquence seuil vaut $4{,}8 \times 10^{14}$ Hz, ce qui correspond à $\lambda_0 = c/\nu_0 \approx 620$ nm (lumière rouge-orangée).
 
 **4. Énergie cinétique maximale.**
 
-Puisque $E = 2{,}8$ eV $> W = 2{,}0$ eV, l’émission a lieu :
+Puisque $E = 2{,}76$ eV $> W = 2{,}0$ eV, l’émission a lieu :
 $$
-E_c^{\max} = E - W = 2{,}8 - 2{,}0 = 0{,}8\ \text{eV}
+E_c^{\max} = E - W = 2{,}76 - 2{,}0 = 0{,}76\ \text{eV}
 $$
 
 Soit, en joules :
 $$
-E_c^{\max} = 0{,}8 \times 1{,}60 \times 10^{-19} = 1{,}3 \times 10^{-19}\ \text{J}
+E_c^{\max} = 4{,}42 \times 10^{-19} - 3{,}2 \times 10^{-19} = 1{,}2 \times 10^{-19}\ \text{J}
 $$
 
 **5. Lumière rouge à 700 nm.**
@@ -73,5 +73,5 @@ $$
 Comme $1{,}8$ eV $< W = 2{,}0$ eV, le photon n’a pas assez d’énergie : **aucun électron n’est émis**, même avec une lumière très intense. Seule une lumière plus bleue (ou ultraviolette), donc de fréquence supérieure au seuil, permettrait l’émission.
 
 :::remarque Contrôle
-$\nu_0 = 4{,}8 \times 10^{14}$ Hz correspond à $\lambda_0 = c/\nu_0 = 625$ nm : notre lumière à 450 nm est bien au-dessus du seuil, la rouge à 700 nm en dessous. Les résultats sont cohérents.
+$\nu_0 = 4{,}8 \times 10^{14}$ Hz correspond à $\lambda_0 = c/\nu_0 \approx 620$ nm : notre lumière à 450 nm est bien au-dessus du seuil, la rouge à 700 nm en dessous. Les résultats sont cohérents.
 :::

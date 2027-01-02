@@ -15,7 +15,7 @@ source: https://samacours.com/programmes/terminale/sciences
 ---
 
 :::remarque À quoi ça sert au BAC ?
-Pour la série **L**, ce chapitre est la porte d’entrée de la physique moderne : le BAC y vérifie la compréhension de l’**effet photoélectrique** (existence d’un seuil), la maîtrise de la relation d’Einstein $E_c = h\nu - W$ et la capacité à rédiger sur la **dualité onde-corpuscule**. Les points se gagnent avec une bonne argumentation : « l’intensité augmente le nombre de photons, la fréquence augmente l’énergie d’un photon ». Les applications (cellules solaires, capteurs de lumière) se citent facilement au Sénégal.
+Ce chapitre ouvre la physique moderne : il faut comprendre l’**effet photoélectrique** (existence d’un seuil), savoir utiliser la relation d’Einstein $E_c^{\max} = h\nu - W_0$ et expliquer la **dualité onde-corpuscule**. L’idée clé à savoir rédiger : « l’intensité fixe le nombre de photons, la fréquence fixe l’énergie de chaque photon ». Les cellules photovoltaïques et les capteurs de lumière en sont des applications.
 
 :::
 
@@ -45,7 +45,7 @@ Découvert par Hertz (1887), expliqué par Einstein en 1905 : c’est l’une de
 ## Le photon
 
 :::definition Le photon
-Le **photon** est le quantum (paquet) d’énergie lumineuse : une particule sans masse en repos qui transporte une énergie
+Le **photon** est le quantum (« grain ») d’énergie lumineuse : une particule de masse nulle et de charge nulle, qui se déplace à la vitesse $c$ dans le vide et transporte une énergie
 
 $$
 \boxed{E = h\,\nu = \frac{h\,c}{\lambda}}
@@ -69,7 +69,7 @@ Exemple : $\lambda = 620$ nm → $E = 1240/620 = 2{,}0$ eV.
 :::
 
 :::formule Seuil photoélectrique
-Chaque métal possède une **fonction de travail** $W$ (énergie minimale d’arrachement) :
+Chaque métal possède un **travail d’extraction** $W$ (ou $W_0$, aussi appelé fonction de travail) : l’énergie minimale à fournir pour arracher un électron :
 
 $$
 \boxed{h\,\nu_0 = W} \qquad \nu_0 = \frac{W}{h}, \qquad \lambda_0 = \frac{h\,c}{W}
@@ -85,13 +85,13 @@ $$
 \lambda_0 = \frac{1240}{2{,}5} = 496\ \text{nm}
 $$
 
-Il faut de la lumière bleue ou plus courte : le rouge ($\lambda > 620$ nm) ne provoque aucune émission, même très intense.
+Il faut une lumière de longueur d’onde inférieure à 496 nm (bleu, violet, ultraviolet) : le rouge ($\lambda > 620$ nm) ne provoque aucune émission, même très intense.
 :::
 
 ## La relation d’Einstein
 
 :::formule Bilan énergétique
-L’énergie du photon est intégralement transférée à l’électron :
+Un photon absorbé cède toute son énergie à un seul électron : une partie $W$ sert à l’extraire du métal, le reste devient énergie cinétique :
 
 $$
 \boxed{E_c^{\max} = h\,\nu - W}
@@ -105,18 +105,26 @@ $$
 | --- | --- | --- |
 | Énergie cinétique maximale | $E_c^{\max}$ | J ou eV |
 | Fréquence | $\nu$ | Hz |
-| Fonction de travail | $W$ | J ou eV |
+| Travail d’extraction | $W$ | J ou eV |
+:::
+
+:::formule Potentiel d’arrêt
+On peut freiner les photoélectrons par une tension inverse. La tension qui arrête les plus rapides est le **potentiel d’arrêt** $U_0$ :
+$$
+\boxed{e\,U_0 = E_c^{\max}}
+$$
+Numériquement, $U_0$ en volts est égal à $E_c^{\max}$ en eV. Le graphe de $E_c^{\max}$ (ou $eU_0$) en fonction de $\nu$ est une **droite de pente $h$**, qui coupe l’axe des fréquences en $\nu_0$.
 :::
 
 :::methode Résoudre un problème photoélectrique
-1. Vérifier le seuil : $\nu \geq \nu_0$ ou $\lambda \leq \lambda_0$ (sinon, $E_c = 0$).
+1. Vérifier le seuil : $\nu \geq \nu_0$ ou $\lambda \leq \lambda_0$ (sinon, aucun électron n’est émis).
 2. Convertir : $\lambda$ en m, $W$ en joules (ou garder les eV des deux côtés).
 3. Calculer l’énergie du photon : $E = h\nu = hc/\lambda$ (raccourci : $1240/\lambda$ en nm).
 4. Calculer $E_c^{\max} = E - W$ et convertir en eV si demandé.
 5. Interpréter : l’intensité modifie le courant, jamais $E_c^{\max}$.
 :::
 
-:::exemple Calcul type BAC
+:::exemple Calcul type
 $\lambda = 400$ nm sur un métal de $W = 2{,}0$ eV :
 $$
 E = \frac{1240}{400} = 3{,}1\ \text{eV}
@@ -137,26 +145,26 @@ Non. L’augmentation de l’intensité augmente le **nombre** de photons par se
 | --- | --- |
 | Interférences de Young | Effet photoélectrique |
 | Diffraction | Effet Compton |
-| Polarisation | Émission de photoélectrons |
+| Polarisation | Cellules photovoltaïques |
 
 La lumière se comporte comme une **onde** lors de sa propagation et comme un **corpuscule** lors de ses échanges avec la matière : c’est la **dualité onde-corpuscule**.
 :::
 
 :::formule Dualité de la matière
-L’électron lui-même possède une longueur d’onde :
+Louis de Broglie (1924) a associé à toute particule de quantité de mouvement $p = mv$ une onde de longueur d’onde :
 $$
-\boxed{p = \frac{h}{\lambda} = m_e\,v}
+\boxed{\lambda = \frac{h}{p} = \frac{h}{m\,v}}
 $$
 
-La diffraction des électrons (Davisson et Germer, 1927) confirme que la matière aussi est dualitaire.
+La diffraction des électrons (Davisson et Germer, 1927) a confirmé que la matière présente, elle aussi, une dualité onde-corpuscule. Le photon a lui aussi une quantité de mouvement $p = h/\lambda$.
 :::
 
 :::remarque Portée de la quantification
 $h$ est minuscule : dans la vie courante, la quantification est invisible (une lampe de 60 W émet environ $10^{20}$ photons par seconde, le flux paraît continu) mais elle domine à l’échelle atomique. C’est le fondement de la physique quantique et des lasers.
 :::
 
-:::remarque Au Sénégal
-Les **panneaux solaires** reposent sur ce principe : chaque photon d’énergie supérieure au gap du silicium libère un porteur de charge qui alimente le courant électrique. Avec l’ensoleillement du Sahel (5 à 6 kWh par mètre carré et par jour), le dimensionnement d’une installation solaire fait directement appel à $E = h\nu$ et au spectre solaire. Les capteurs de lumière des feux et des alarmes utilisent eux aussi l’effet photoélectrique.
+:::remarque Applications
+Les **cellules photovoltaïques** reposent sur un effet voisin : dans le silicium, un photon d’énergie suffisante libère un porteur de charge qui participe au courant électrique. Le Sénégal reçoit un fort ensoleillement (de l’ordre de 5 à 6 kWh par mètre carré et par jour), favorable à l’énergie solaire. Les cellules photoélectriques (détecteurs de présence, comptage, ouverture de portes) utilisent aussi ce phénomène.
 :::
 
 ## Ce qu’il faut retenir
@@ -164,6 +172,7 @@ Les **panneaux solaires** reposent sur ce principe : chaque photon d’énergie 
 - Effet photoélectrique : émission d’électrons par une cathode éclairée, **instantanée**.
 - **Seuil** : $\nu \geq \nu_0 = W/h$ ; sinon, aucun électron, quelle que soit l’intensité.
 - Photon : $E = h\nu = hc/\lambda$ ; $h = 6{,}63 \times 10^{-34}$ J·s ; $hc \approx 1240$ eV·nm.
-- Relation d’Einstein : $E_c^{\max} = h\nu - W$.
+- Relation d’Einstein : $E_c^{\max} = h\nu - W$ ; potentiel d’arrêt : $eU_0 = E_c^{\max}$.
+- De Broglie : à une particule de quantité de mouvement $p$ est associée l’onde $\lambda = h/p$.
 - Intensité → **nombre** de photons → courant ; fréquence → **énergie** du photon → $E_c^{\max}$.
 - Dualité : ondes (Young, diffraction) et corpuscules (photoélectrique) pour la lumière ; $p = h/\lambda$ pour la matière.

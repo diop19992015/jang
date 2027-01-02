@@ -10,7 +10,7 @@ indices:
 
 ## Énoncé
 
-On donne : $K_b$ de la méthylamine $= 4{,}0 \times 10^{-4}$ mol·L$^{-1}$, $K_b$ de l’aniline $= 4{,}0 \times 10^{-10}$ mol·L$^{-1}$, $\log 2 = 0{,}3$.
+On donne : $K_b$ de la méthylamine $= 4{,}0 \times 10^{-4}$, $K_b$ de l’aniline $= 4{,}0 \times 10^{-10}$, $\log 6{,}3 = 0{,}80$.
 
 On considère les composés suivants :
 - **A** : $CH_3NH_2$ (méthylamine)
@@ -19,10 +19,10 @@ On considère les composés suivants :
 - **D** : $C_6H_5NH_2$ (aniline)
 
 1. Classer chacun de ces composés (primaire, secondaire, tertiaire) en justifiant.
-2. Écrire l’équation d’ionisation dans l’eau de la composée A, puis l’expression de $K_b$.
+2. Écrire l’équation de la réaction du composé A avec l’eau, puis l’expression de $K_b$.
 3. Calculer le $pOH$ puis le $pH$ d’une solution à 0,10 mol·L$^{-1}$ de méthylamine.
 4. Comparer le caractère basique de A et de D, et expliquer la différence.
-5. Écrire l’équation de la réaction entre la composée C et le chlorhydrique $HCl$, et nommer le produit.
+5. Écrire l’équation de la réaction entre le composé C et l’acide chlorhydrique, et nommer le produit.
 
 ## Solution
 
@@ -60,7 +60,7 @@ x = [OH^-] = 6{,}3 \times 10^{-3}\ \text{mol·L}^{-1}
 $$
 
 $$
-pOH = -\log(6{,}3 \times 10^{-3}) = 2{,}2
+pOH = -\log(6{,}3 \times 10^{-3}) = 3 - 0{,}80 = 2{,}2
 \qquad
 pH = 14 - 2{,}2 = 11{,}8
 $$
@@ -69,7 +69,7 @@ La solution est franchement **basique**.
 
 **4. Comparaison A / D.**
 
-La méthylamine (A) est une **base nettement plus forte** que l’aniline (D) : $K_b = 4{,}0 \times 10^{-4}$ contre $4{,}0 \times 10^{-10}$, soit un million de fois plus forte. Dans l’aniline, la paire d’électrons de l’azote se **délocalise dans le cycle benzénique** (conjugaison avec les électrons $\pi$) : elle est moins disponible pour fixer un proton $H^+$. Dans la méthylamine, au contraire, le groupe méthyle pousse des électrons (effet +I) et rend l’azote plus nucléophile.
+La méthylamine (A) est une **base nettement plus forte** que l’aniline (D) : $K_b = 4{,}0 \times 10^{-4}$ contre $4{,}0 \times 10^{-10}$, soit un million de fois plus forte. Dans l’aniline, la paire d’électrons de l’azote se **délocalise dans le cycle benzénique** (conjugaison avec les électrons $\pi$) : elle est moins disponible pour fixer un proton $H^+$. Dans la méthylamine, au contraire, le doublet reste localisé sur l’azote, enrichi en électrons par le groupe méthyle : il capte facilement un proton.
 
 **5. Réaction de C avec $HCl$.**
 

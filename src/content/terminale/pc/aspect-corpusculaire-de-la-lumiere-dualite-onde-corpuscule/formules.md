@@ -69,15 +69,15 @@ $$
 | $W$ | J | eV |
 :::
 
-:::formule Potentiel de freinage
+:::formule Potentiel d’arrêt (ou de freinage)
 Tension qui arrête les photoélectrons les plus rapides :
 $$
-e\,U_a = E_c^{\max}
+e\,U_0 = E_c^{\max}
 \qquad
-U_a = \frac{E_c^{\max}}{e}
+U_0 = \frac{E_c^{\max}}{e}
 $$
 
-$U_a$ (en volts) vaut numériquement $E_c^{\max}$ exprimée en eV.
+$U_0$ (en volts) vaut numériquement $E_c^{\max}$ exprimée en eV. La courbe $E_c^{\max} = f(\nu)$ est une droite de pente $h$.
 :::
 
 :::remarque Exemple de calcul
@@ -97,7 +97,7 @@ $$
 | --- | --- | --- |
 | Fréquence $\nu$ | lumière bleue > rouge | $E_c^{\max}$ augmente |
 | Intensité | lampe plus puissante | nombre d’électrons (courant) augmente |
-| Fonction de travail $W$ | autre métal | seuil déplacé ($\nu_0$ plus grand) |
+| Travail d’extraction $W$ | autre métal | seuil déplacé ($\nu_0$ plus grand) |
 :::
 
 :::formule Deux aspects de la lumière
@@ -112,5 +112,5 @@ Dualité de la matière : un électron de vitesse $v$ possède une longueur d’
 :::
 
 :::remarque Application : énergie solaire
-Dans une cellule photovoltaïque, chaque photon d’énergie supérieure au gap libère un porteur de charge ; l’excès d’énergie est perdu en chaleur. Connaître $E = h\nu$ et le spectre solaire est essentiel au dimensionnement des centrales solaires (Sénégal : 5 à 6 kWh/m²/jour).
+Dans une cellule photovoltaïque, chaque photon d’énergie suffisante libère un porteur de charge ; l’excès d’énergie est perdu en chaleur. L’ensoleillement au Sénégal est de l’ordre de 5 à 6 kWh/m² par jour.
 :::

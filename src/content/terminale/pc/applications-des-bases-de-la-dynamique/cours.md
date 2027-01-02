@@ -15,7 +15,7 @@ source: https://samacours.com/programmes/terminale/sciences
 ---
 
 :::remarque À quoi ça sert au BAC ?
-Ce chapitre regroupe les **trois grandes familles d’applications** de la loi $\sum \vec{F} = m\,\vec{a}$ au BAC : chute et tir vertical, projectile (mouvement parabolique), particule chargée dans un champ $\vec{E}$ uniforme, plan incliné et mouvement circulaire. Un sujet de BAC en comporte presque toujours deux. La méthode est toujours la même : **choisir les axes, projeter les forces, identifier le type de mouvement**, puis appliquer la bonne équation horaire.
+Ce chapitre applique le **théorème du centre d’inertie** $\sum \vec{F}_{\text{ext}} = m\,\vec{a}_G$ à des situations classiques : chute et tir vertical, projectile (mouvement parabolique), particule chargée dans un champ $\vec{E}$ uniforme, plan incliné et mouvement circulaire uniforme. La méthode est toujours la même : **préciser le système et le référentiel (galiléen), faire le bilan des forces, choisir les axes et projeter**, puis intégrer pour obtenir les équations horaires.
 :::
 
 ## Mouvement dans le champ de pesanteur
@@ -37,8 +37,8 @@ Conditions : on néglige les frottements de l’air, le mobile part du repos ($v
 :::exemple Une pierre lâchée d’un toit
 De la hauteur $h = 20$ m :
 $$
-t = \sqrt{\frac{2h}{g}} = \sqrt{\frac{2 \times 20}{9{,}81}} = 2{,}0 \ \text{s}, \qquad
-v = g t = 9{,}81 \times 2{,}0 = 19{,}6 \ \text{m·s}^{-1} \ (\approx 71 \ \text{km·h}^{-1}).
+t = \sqrt{\frac{2h}{g}} = \sqrt{\frac{2 \times 20}{9{,}81}} = 2{,}02 \ \text{s}, \qquad
+v = \sqrt{2gh} = \sqrt{2 \times 9{,}81 \times 20} = 19{,}8 \ \text{m·s}^{-1} \ (\approx 71 \ \text{km·h}^{-1}).
 $$
 :::
 
@@ -58,7 +58,7 @@ Au sommet, $v = 0$ mais l’accélération reste $\vec{g}$ : c’est une erreur 
 
 :::erreur Deux erreurs fréquentes
 1. Dire que le mobile « n’est soumis à aucune force » au sommet du tir : il est toujours soumis à son poids.
-2. Oublier que la durée de montée est égale à la durée de descente (symétrie du mouvement) : $t_{\text{total}} = 2v_0/g$.
+2. Oublier que, pour un retour au point de lancement, la durée de descente est égale à la durée de montée : $t_{\text{total}} = 2v_0/g$, et la vitesse de retour vaut $v_0$ (vers le bas).
 :::
 
 ### Le projectile (mouvement parabolique)
@@ -87,17 +87,25 @@ $$
 5. Reconstituer la vitesse finale : $v = \sqrt{v_x^2 + v_y^2}$, $\tan\alpha = v_y/v_x$.
 :::
 
-:::exemple Portée maximale
+:::formule Flèche et portée (retour au niveau du lancer)
+Au sommet, $v_y = 0$ : la **flèche** (hauteur maximale) et la **portée** valent
+$$
+h_{\max} = \frac{v_0^{2}\sin^{2}\theta}{2g}, \qquad D = \frac{v_0^{2}\sin 2\theta}{g}
+$$
+La portée est maximale pour $\theta = 45°$ : $D_{\max} = v_0^2/g$.
+:::
+
+:::exemple Portée d’un tir
 Lancer à $v_0 = 20$ m·s$^{-1}$ avec $\theta = 30°$ :
 $$
-T = \frac{2v_0\sin\theta}{g} = \frac{2 \times 20 \times 0{,}5}{9{,}81} = 2{,}0 \ \text{s}, \qquad
-D = v_0\cos\theta \cdot T = 17{,}3 \times 2{,}0 = 34{,}7 \ \text{m}.
+T = \frac{2v_0\sin\theta}{g} = \frac{2 \times 20 \times 0{,}5}{9{,}81} = 2{,}04 \ \text{s}, \qquad
+D = v_0\cos\theta \cdot T = 17{,}3 \times 2{,}04 = 35{,}3 \ \text{m}.
 $$
-La portée est maximale pour $\theta = 45°$.
+On vérifie avec $D = v_0^2\sin 60°/g = 400 \times 0{,}866/9{,}81 = 35{,}3$ m.
 :::
 
 :::remarque Le projectile est l’équivalent mécanique du champ uniforme
-Quel que soit le mobile (ballon, goutte, particule), dans un champ uniforme la trajectoire est une parabole : c’est exactement ce que subit une charge dans un champ électrique uniforme, avec $g$ remplacé par $a = qE/m$.
+Quel que soit le mobile (ballon, goutte, particule), soumis à une force constante, sa trajectoire est une **parabole** si la vitesse initiale n’est pas colinéaire à la force (sinon, elle est rectiligne). C’est ce que subit une charge dans un champ électrique uniforme, avec $g$ remplacé par $a = |q|E/m$.
 :::
 
 ## Particule dans un champ électrique uniforme
@@ -134,13 +142,38 @@ $$
 a = \frac{1{,}60 \times 10^{-19} \times 5{,}0 \times 10^{3}}{9{,}11 \times 10^{-31}} = 8{,}8 \times 10^{14} \ \text{m·s}^{-2}.
 $$
 
-En une traversée de durée $t = 1{,}0$ ns, il acquiert une déviation verticale
+S’il entre horizontalement (sans vitesse verticale) et traverse en $t = 1{,}0$ ns, il subit une déviation verticale
 $$
 y = \frac{1}{2} a t^2 = \frac{1}{2} \times 8{,}8 \times 10^{14} \times (10^{-9})^2 = 4{,}4 \times 10^{-4} \ \text{m} = 0{,}44 \ \text{mm}.
 $$
 :::
 
-:::remarque Analogie mécanique — electricité
+:::formule Champ entre les plaques et accélération par une tension
+Entre deux plaques parallèles distantes de $d$ et soumises à la tension $U$, le champ est uniforme, perpendiculaire aux plaques, dirigé de la plaque positive vers la plaque négative :
+$$
+E = \frac{U}{d}
+$$
+
+Une particule de charge $q$ accélérée entre deux points de tension $U$ gagne l’énergie cinétique (théorème de l’énergie cinétique) :
+$$
+\Delta E_c = |q|\,U \qquad \Rightarrow \qquad v = \sqrt{\frac{2|q|U}{m}} \ \text{(départ au repos)}
+$$
+:::
+
+:::formule Déviation d’un faisceau d’électrons
+Un électron entre en $O$ avec $\vec{v}_0$ horizontale, entre des plaques de longueur $\ell$ :
+$$
+x = v_0 t, \qquad y = \frac{eE}{2m_e v_0^{2}}\,x^{2} \quad (\text{parabole})
+$$
+
+À la sortie ($x = \ell$), il poursuit en ligne droite. Sur un écran placé à la distance $D$ du **milieu** des plaques, la déviation vaut :
+$$
+Y = \frac{eE\ell D}{m_e v_0^{2}}
+$$
+Elle est proportionnelle à la tension appliquée : c’est le principe de l’oscilloscope à tube cathodique.
+:::
+
+:::remarque Analogie mécanique — électricité
 | Mécanique (pesanteur) | Électrique (champ uniforme) |
 | --- | --- |
 | $g$ (m·s$^{-2}$) | $a = qE/m$ (m·s$^{-2}$) |
@@ -169,7 +202,7 @@ Un bus de $10^{4}$ kg monte une pente de $\alpha = 5°$ à vitesse constante : $
 $$
 F_{\text{moteur}} = mg\sin\alpha = 10^{4} \times 9{,}81 \times 0{,}087 = 8{,}5 \times 10^{3} \ \text{N}.
 $$
-À vitesse constante, la puissance à vaincre est $P = Fv$ : elle augmente avec la vitesse et la pente.
+(On a négligé les frottements.) La puissance développée par le moteur est $P = Fv$ : elle augmente avec la vitesse et la pente.
 :::
 
 ## Mouvement circulaire uniforme
@@ -196,10 +229,10 @@ $$
 | Situation | Force centripète assurée par… |
 | --- | --- |
 | Voiture dans un virage | frottement des pneus sur la chaussée : $\mu mg \geq mv^2/r$ |
-| Piste cyclable inclinée | composante de la réaction : $\tan\alpha = v^2/(rg)$ |
-| Satellite en orbite | poids : $G\frac{Mm}{r^2} = m\frac{v^2}{r}$ |
-| Pendule conique | composante de la tension |
-| Centrifugeuse | force fictive en référentiel tournant |
+| Virage relevé (sans frottement) | composante horizontale de la réaction : $\tan\alpha = v^2/(rg)$ |
+| Satellite en orbite | force de gravitation : $G\frac{Mm}{r^2} = m\frac{v^2}{r}$ |
+| Pendule conique | composante horizontale de la tension : $\tan\alpha = v^2/(rg)$ |
+| Centrifugeuse | réaction de la paroi, dirigée vers l’axe |
 :::
 
 :::methode Résoudre un virage
@@ -215,7 +248,7 @@ $$
 v_{\max} = \sqrt{\mu g r} = \sqrt{0{,}40 \times 9{,}81 \times 50} = 14 \ \text{m·s}^{-1} \approx 50 \ \text{km·h}^{-1}.
 $$
 
-Au-delà, la force centripète nécessaire dépasse l’adhérence : la voiture **dérape** vers l’extérieur. C’est le fondement des limitations de vitesse dans les virages et le rôle des régulateurs électroniques.
+Au-delà, la force centripète nécessaire dépasse l’adhérence : la voiture **dérape** vers l’extérieur. C’est la raison des limitations de vitesse dans les virages, plus sévères par temps de pluie.
 :::
 
 :::piege « La force centrifuge »
@@ -227,7 +260,7 @@ Il n’existe pas de force centrifuge dans le référentiel galiléen du sol : d
 - **Chute libre** : $a = g$, $v = gt$, $h = \frac{1}{2}gt^2$ ; au sommet, $v = 0$ mais $a = g$.
 - **Tir vertical** : $H = v_0^2/2g$, symétrie montée/descente.
 - **Projectile** : MRU horizontal + MRUV vertical → trajectoire **parabolique** ; portée max pour $\theta = 45°$.
-- **Charge dans un champ** : $\vec{F} = q\vec{E}$, $a = qE/m$ : même traitement que le projectile avec $g \to a$.
+- **Charge dans un champ** : $\vec{F} = q\vec{E}$, $a = |q|E/m$, $E = U/d$ : même traitement que le projectile avec $g \to a$ ; accélération par une tension : $\Delta E_c = |q|U$.
 - **Plan incliné** : $N = mg\cos\alpha$, $f = \mu N$, glissement si $\tan\alpha > \mu$.
 - **Mouvement circulaire uniforme** : $\sum F = mv^2/r$ vers le centre ; $v = \omega r$, $\omega = 2\pi/T$.
 - Dans un virage, la limite d’adhérence est $v_{\max} = \sqrt{\mu g r}$.

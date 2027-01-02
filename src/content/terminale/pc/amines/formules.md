@@ -10,8 +10,8 @@
 :::
 
 :::formule Règles de nommage
-- Préfixe du groupement + **-amine** : éthylamine, phénylamine, diméthylamine.
-- IUPAC : suffixe **-amine** sur la chaîne principale : méthane**amine**, **propane-2-amine**.
+- Noms usuels : groupes alkyle + **amine** : éthylamine, phénylamine, diméthylamine.
+- Noms systématiques : alcane avec le suffixe **-amine** : méthan**amine**, **propan-2-amine** ; groupes portés par l’azote précédés de $N$- : $N$-méthyléthanamine.
 - Position obligatoire si la chaîne a plus de 2 carbones.
 :::
 
@@ -30,7 +30,8 @@ $$
 
 | Grandeur | Unité / signification |
 | --- | --- |
-| $K_b$ | mol·L$^{-1}$ (constante d’équilibre) |
+| $K_b$ | constante d’équilibre, sans unité |
+| $pK_a(RNH_3^+/RNH_2)$ | $= 14 - pK_b$ à 25 °C |
 | $pK_b$ | plus petit = base plus forte |
 | $[OH^-]$ | mol·L$^{-1}$ |
 :::
@@ -58,22 +59,23 @@ $$
 pOH = 2{,}2 \Rightarrow pH = 11{,}8
 $$
 
-La solution est fortement basique (papier litmus bleu).
+La solution est nettement basique.
 :::
 
 :::remarque Comparaison des forces basiques
-| Composée | $K_b$ (approx.) | $pK_b$ | Remarque |
+| Composé | $K_b$ (approx.) | $pK_b$ | Remarque |
 | --- | --- | --- | --- |
-| triméthylamine | $6 \times 10^{-5}$ | 4,2 | aliphatique |
 | méthylamine | $4 \times 10^{-4}$ | 3,4 | aliphatique |
-| aniline | $4 \times 10^{-10}$ | 9,4 | paire d’électrons délocalisée dans le cycle |
+| triméthylamine | $6 \times 10^{-5}$ | 4,2 | aliphatique |
+| ammoniac | $1{,}6 \times 10^{-5}$ | 4,8 | référence |
+| aniline | $4 \times 10^{-10}$ | 9,4 | doublet délocalisé dans le cycle |
 
-Plus les groupes alkyles « poussent » des électrons (effet +I), plus l’azote est nucléophile et basique.
+Les groupes alkyle enrichissent l’azote en électrons : les amines aliphatiques sont plus basiques que l’ammoniac.
 :::
 
 ## Réactions acido-basiques
 
-:::formule Avec les acides (neutrisation)
+:::formule Avec les acides (neutralisation)
 $$
 \boxed{RNH_2 + HCl \rightarrow RNH_3^+Cl^-}
 $$
@@ -108,7 +110,7 @@ Le milieu est **acide** (sel d’acide fort et de base faible) : l’indicateur 
 ## Propriétés physiques
 
 :::formule Points d’ébullition et solubilité
-| Composée | $T_b$ (°C) | Solubilité |
+| Composé | $T_b$ (°C) | Solubilité |
 | --- | --- | --- |
 | méthylamine ($CH_3NH_2$) | −6 | gazeux, très soluble |
 | éthylamine | 17 | gazeux, soluble |
@@ -117,6 +119,15 @@ Le milieu est **acide** (sel d’acide fort et de base faible) : l’indicateur 
 Les amines simples forment des **liaisons hydrogène** entre elles (et avec l’eau) : ébullitions élevées par rapport aux alcanes, mais inférieures à celles des alcools (l’azote est moins électronégatif que l’oxygène).
 :::
 
-:::remarque odeurs et usages
-Petites amines : odeur d’ammoniac ; triméthylamine : poisson ; cadavérine et putrescine (diamines) : décomposition. Usages : aniline (colorants), amines médicamenteuses (sels solubles), amines biologiques (neurotransmetteurs), éthylamine (solvant, pesticides).
+:::formule Caractère nucléophile
+$$
+RNH_2 + R'X \rightarrow RR'NH_2^+ + X^- \quad (\text{alkylation : amine de classe supérieure, puis } R_4N^+)
+$$
+$$
+R'COCl + 2\,RNH_2 \rightarrow R'CONHR + RNH_3^+ + Cl^- \quad (\text{amide})
+$$
+:::
+
+:::remarque Odeurs et usages
+Petites amines : odeur d’ammoniac ; triméthylamine : poisson ; cadavérine et putrescine (diamines) : décomposition. Usages : aniline (colorants), médicaments (sels solubles), amines biologiques (neurotransmetteurs).
 :::

@@ -58,11 +58,11 @@ $$
 y = \frac{1}{2} \times 8{,}8 \times 10^{14} \times 25 \times 10^{-18} = 1{,}1 \times 10^{-2} \ \text{m} = 1{,}1 \ \text{cm}.
 $$
 
-L’électron est dévié de **1,1 cm vers le haut** — il ressort donc par la partie haute du condensateur.
+L’électron est dévié de **1,1 cm vers le haut**, vers la plaque positive. Il ne ressort du condensateur que si la distance entre son point d’entrée et cette plaque dépasse 1,1 cm ; sinon, il la heurte.
 
 **Partie B**
 
-**5.** La force centripète est assurée par le frottement des pneus. La condition de non-déraperage s’écrit :
+**5.** La force centripète est assurée par le frottement des pneus. La condition de non-dérapage s’écrit :
 $$
 \mu\,mg \geq m\frac{v^{2}}{r} \Rightarrow v_{\max} = \sqrt{\mu g r}
 $$
@@ -75,7 +75,7 @@ $$
 a_c = \frac{v_{\max}^{2}}{r} = \frac{470{,}9}{60} = 7{,}85 \ \text{m·s}^{-2},
 \qquad \frac{a_c}{g} = \frac{7{,}85}{9{,}81} = 0{,}80.
 $$
-Soit $a_c = 0{,}80\,g$ : remarquablement égal à $\mu g$, comme le prévoit la relation $a_c = \mu g$ à la limite d’adhérence.
+Soit $a_c = 0{,}80\,g$ : à la limite d’adhérence, $m a_c = \mu m g$, donc $a_c = \mu g$, ce que l’on retrouve.
 
 **7.** Si la chaussée est mouillée, $\mu$ tombe à $0{,}40$ et l’adhérence maximale n’est plus que
 $$
@@ -83,7 +83,7 @@ v'_{\max} = \sqrt{0{,}40 \times 9{,}81 \times 60} = 15{,}3 \ \text{m·s}^{-1} \a
 $$
 La voiture roule à $21{,}7$ m·s$^{-1}$, largement au-dessus : la force nécessaire $mv^2/r$ dépasse l’adhérence disponible, la voiture **dérape** vers l’extérieur du virage. C’est pourquoi on réduit la vitesse quand il pleut.
 
-:::methode Ce que le correcteur attend
+:::methode Points clés
 - Le sens de la force (opposé à $\vec{E}$ pour une charge négative), avec justification.
 - Les trois temps calculés séparément : traversée, accélération, déviation.
 - L’expression $v_{\max} = \sqrt{\mu g r}$ déduite de la comparaison adhérence / centripète.

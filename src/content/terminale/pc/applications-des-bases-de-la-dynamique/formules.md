@@ -49,8 +49,10 @@ $$
 Vitesse finale : $v = \sqrt{v_x^2 + v_y^2}$ avec $v_x = v_0\cos\theta$ constant.
 :::
 
-:::remarque Coordonnées utiles
-$\sin 30° = 0{,}5$, $\cos 30° = 0{,}866$, $\sin 45° = \cos 45° = 0{,}707$, $\sin 60° = 0{,}866$. En BAC, on demande souvent le calcul de $v_x$ et $v_y$ séparément avant toute reconstitution.
+:::remarque Valeurs utiles
+$\sin 30° = 0{,}5$, $\cos 30° = 0{,}866$, $\sin 45° = \cos 45° = 0{,}707$, $\sin 60° = 0{,}866$. On calcule d’abord $v_x$ et $v_y$ séparément, puis $v = \sqrt{v_x^2 + v_y^2}$.
+
+Flèche : $h_{\max} = \dfrac{v_0^2\sin^2\theta}{2g}$.
 :::
 
 ## Particule chargée dans un champ électrique uniforme
@@ -80,8 +82,12 @@ $$
 Électron lancé horizontalement dans un condensateur de longueur $L$ :
 $$
 t = \frac{L}{v_0}, \qquad
-y = \frac{qE L^{2}}{2m v_0^{2}}
+y = \frac{eE L^{2}}{2m_e v_0^{2}}
 $$
+
+Champ entre deux plaques : $E = U/d$. Déviation sur un écran à la distance $D$ du milieu des plaques : $Y = \dfrac{eELD}{m_ev_0^2}$.
+
+Accélération par une tension $U$ (départ au repos) : $\tfrac{1}{2}mv^2 = |q|U$.
 :::
 
 :::remarque Signe de la charge
@@ -90,7 +96,7 @@ Si $q > 0$, la force est dans le sens de $\vec{E}$ ; si $q < 0$ (électron), ell
 
 ## Plan incliné
 
-:::formule Projection (plan d’angle $\alpha$, sans montée)
+:::formule Projection (plan d’angle $\alpha$, frottement $f = \mu N$)
 $$
 N = mg\cos\alpha, \qquad f = \mu\,mg\cos\alpha
 $$
@@ -106,7 +112,7 @@ Glissement : $\tan\alpha > \mu$. Immobilisé : $\tan\alpha \leq \mu$.
 
 ## Mouvement circulaire uniforme
 
-:::formule Relations cinétiques
+:::formule Relations cinématiques
 $$
 v = \omega r, \qquad
 \omega = \frac{2\pi}{T} = 2\pi f, \qquad

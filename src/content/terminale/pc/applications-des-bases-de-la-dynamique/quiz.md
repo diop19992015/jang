@@ -12,7 +12,7 @@ Que vaut l’accélération d’un mobile lancé vers le haut au sommet de sa tr
 - [ ] $g/2$
 - [ ] Elle dépend de la vitesse initiale
 
-> Au sommet, la vitesse est nulle mais le mobile reste soumis à son poids : l’accélération reste $\vec{g}$. C’est le tir vertical classique du BAC.
+> Au sommet, la vitesse est nulle mais le mobile reste soumis à son poids : l’accélération reste $\vec{g}$.
 
 ## Question
 
@@ -178,3 +178,47 @@ Une voiture aborde un virage plat de rayon $50\ \mathrm{m}$ avec un coefficient 
 - [ ] Environ $250\ \mathrm{m\cdot s^{-1}}$
 
 > $v_{\max} = \sqrt{0{,}5 \times 10 \times 50} = \sqrt{250} \approx 15{,}8\ \mathrm{m\cdot s^{-1}}$.
+
+## Question
+
+Deux plaques parallèles distantes de $2\ \mathrm{cm}$ sont soumises à une tension de $400\ \mathrm{V}$. Quelle est l'intensité du champ électrique entre elles ?
+
+- [ ] $8\ \mathrm{V\cdot m^{-1}}$
+- [ ] $200\ \mathrm{V\cdot m^{-1}}$
+- [x] $2 \times 10^{4}\ \mathrm{V\cdot m^{-1}}$
+- [ ] $8 \times 10^{3}\ \mathrm{V\cdot m^{-1}}$
+
+> $E = U/d = 400 / 0{,}02 = 2 \times 10^{4}\ \mathrm{V\cdot m^{-1}}$.
+
+## Question
+
+Un électron est placé dans un champ électrique uniforme dirigé vers le bas. Dans quel sens est la force qu'il subit ?
+
+- [ ] Vers le bas
+- [x] Vers le haut
+- [ ] Perpendiculairement au champ
+- [ ] Il ne subit aucune force
+
+> $\vec{F} = q\vec{E}$ avec $q = -e < 0$ : la force est opposée au champ.
+
+## Question
+
+Un projectile est lancé à $20\ \mathrm{m\cdot s^{-1}}$ sous un angle de $30^{\circ}$ ($g = 10\ \mathrm{m\cdot s^{-2}}$). Quelle hauteur maximale atteint-il au-dessus du point de lancement ?
+
+- [ ] $20\ \mathrm{m}$
+- [ ] $10\ \mathrm{m}$
+- [x] $5\ \mathrm{m}$
+- [ ] $2{,}5\ \mathrm{m}$
+
+> $h_{\max} = \dfrac{v_0^2\sin^2\theta}{2g} = \dfrac{400 \times 0{,}25}{20} = 5\ \mathrm{m}$.
+
+## Question
+
+Une balle lancée verticalement vers le haut à $15\ \mathrm{m\cdot s^{-1}}$ revient à son point de départ (sans frottement). Quelle est sa vitesse à son retour ?
+
+- [ ] $0$
+- [ ] $7{,}5\ \mathrm{m\cdot s^{-1}}$
+- [x] $15\ \mathrm{m\cdot s^{-1}}$, dirigée vers le bas
+- [ ] $30\ \mathrm{m\cdot s^{-1}}$
+
+> Sans frottement, l'énergie mécanique se conserve : au même niveau, la balle retrouve la même vitesse, en sens inverse.

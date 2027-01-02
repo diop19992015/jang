@@ -41,7 +41,9 @@ $$
 \vec{F} = q\vec{E}, \qquad a = \frac{qE}{m}
 $$
 
-$E$ en V·m$^{-1}$, $q$ en C, $e = 1{,}60\times10^{-19}$ C, $m_e = 9{,}11\times10^{-31}$ kg.
+$E = U/d$ en V·m$^{-1}$, $q$ en C, $e = 1{,}60\times10^{-19}$ C, $m_e = 9{,}11\times10^{-31}$ kg.
+
+Accélération par une tension $U$ : $\Delta E_c = |q|U$. Déviation entre les plaques : $y = \dfrac{eE}{2m_ev_0^2}x^2$.
 :::
 
 :::formule Mouvement circulaire uniforme

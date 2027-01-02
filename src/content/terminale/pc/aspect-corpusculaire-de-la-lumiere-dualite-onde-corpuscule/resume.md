@@ -43,6 +43,8 @@ Pas d’émission si $\nu < \nu_0$ (ou $\lambda > \lambda_0$), **quelle que soit
 $$
 \boxed{E_c^{\max} = h\,\nu - W = h\,c\left(\frac{1}{\lambda} - \frac{1}{\lambda_0}\right)}
 $$
+
+Potentiel d’arrêt : $eU_0 = E_c^{\max}$. Onde associée à une particule (de Broglie) : $\lambda = h/(mv)$.
 :::
 
 :::formule Rôles respectifs
@@ -72,9 +74,10 @@ $$
 
 - **Effet photoélectrique** : émission d’électrons par une surface éclairée.
 - **Photoélectron** : électron arraché par un photon.
-- **Fonction de travail $W$** : énergie minimale d’arrachement (J ou eV).
+- **Travail d’extraction $W$** : énergie minimale d’arrachement d’un électron (J ou eV).
+- **Potentiel d’arrêt $U_0$** : tension qui arrête les photoélectrons les plus rapides, $eU_0 = E_c^{\max}$.
 - **Seuil $\nu_0$** : fréquence minimale d’émission ; $\lambda_0$ : longueur d’onde maximale.
 - **Photon** : quantum d’énergie lumineuse, $E = h\nu$.
 - **Constante de Planck $h$** : $6{,}63 \times 10^{-34}$ J·s.
 - **Dualité onde-corpuscule** : la lumière est à la fois onde et corpuscule.
-- **Empreinte spectrale** : raies propres à un élément (lien avec le chapitre suivant).
+- **Longueur d’onde de de Broglie** : $\lambda = h/p$, onde associée à une particule.

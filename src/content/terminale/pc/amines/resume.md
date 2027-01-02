@@ -18,11 +18,11 @@ source: https://samacours.com/programmes/terminale/sciences
 
 :::formule Structure et classes
 $$
-NH_3 \xrightarrow{-H^+,\ +R} RNH_2\ (1^{\circ}) \rightarrow R_2NH\ (2^{\circ}) \rightarrow R_3N\ (3^{\circ})
+NH_3 \rightarrow RNH_2\ (1^{\circ}) \rightarrow R_2NH\ (2^{\circ}) \rightarrow R_3N\ (3^{\circ})
 $$
 
 On compte les **carbones liés à l’azote**.
-Noms : méthylamine, diméthylamine, triméthylamine, aniline ($C_6H_5NH_2$).
+Noms : méthylamine (méthanamine), diméthylamine ($N$-méthylméthanamine), triméthylamine, aniline ($C_6H_5NH_2$). Formule $C_nH_{2n+3}N$.
 :::
 
 :::formule Ionisation dans l’eau (propriété basique)
@@ -44,13 +44,20 @@ $$
 \boxed{RNH_2 + HCl \rightarrow RNH_3^+Cl^-}
 \quad (\text{sel d’ammonium})
 $$
+
+Couple $RNH_3^+ / RNH_2$ : $pK_a \approx 10$ à 11 pour une amine aliphatique, 4,6 pour l’aniline.
+:::
+
+:::formule Caractère nucléophile
+- Halogénoalcane : $RNH_2 + R'X \rightarrow RR'NH_2^+ + X^-$ → amines de classe supérieure, puis ion $R_4N^+$.
+- Chlorure d’acyle : $R'COCl + 2\,RNH_2 \rightarrow R'CONHR + RNH_3^+ + Cl^-$ (amide).
 :::
 
 :::formule Force basique
 | Amine | $pK_b$ | Caractère |
 | --- | --- | --- |
-| aliphatique (ex. triméthylamine) | ≈ 4 | base moyenne |
-| aniline | ≈ 9,4 | base **faible** (paire d’électrons délocalisée) |
+| aliphatique (méthylamine, triméthylamine) | ≈ 3,3 à 4,2 | base faible, plus forte que $NH_3$ |
+| aniline | ≈ 9,4 | base **très faible** (doublet délocalisé) |
 
 $pK_b$ petit ⇔ $K_b$ grand ⇔ base **plus forte**.
 :::
@@ -62,7 +69,7 @@ $pK_b$ petit ⇔ $K_b$ grand ⇔ base **plus forte**.
 3. **Ionisation** : écrire toujours $RNH_2 + H_2O \rightleftharpoons RNH_3^+ + OH^-$ (les $OH^-$ font le pH).
 4. **Calcul de pH** : $[OH^-] \approx \sqrt{K_b C_0}$, $pOH = -\log[OH^-]$, $pH = 14 - pOH$.
 5. **Réaction avec un acide** : capter un $H^+$ → sel $RNH_3^+X^-$.
-6. Interpréter : $pH > 7$ et réaction au litmus bleu = amine basique.
+6. Interpréter : $pH > 7$ et phénolphtaléine rose = solution basique.
 
 :::erreur Les erreurs qui coûtent des points
 1. Écrire une ionisation libérant $H^+$ (l’amine capte le proton, elle ne le donne pas).
@@ -73,11 +80,12 @@ $pK_b$ petit ⇔ $K_b$ grand ⇔ base **plus forte**.
 
 ## Vocabulaire
 
-- **Amine** : dérivé de l’ammoniac ($NH_3$) contenant le groupe $-NH_2$, $=NH$ ou $\equiv N$.
+- **Amine** : dérivé de l’ammoniac ($NH_3$) dont l’azote est lié à un, deux ou trois atomes de carbone.
 - **Classes 1°, 2°, 3°** : un, deux ou trois carbones liés à l’azote.
 - **Aniline (phénylamine)** : amine aromatique, base faible.
 - **Ionisation dans l’eau** : formation de $OH^-$ → caractère basique.
 - **Constante de basicité $K_b$ / $pK_b$** : mesure de la force de la base.
 - **Sel d’ammonium** : produit de la réaction amine + acide ($RNH_3^+X^-$).
-- **Amine biologique** : dérivé impliqué dans le vivant (adrénaline, sérotonine).
+- **Nucléophile** : espèce qui attaque un atome de carbone pauvre en électrons grâce à un doublet non liant.
+- **Ion ammonium quaternaire** : $R_4N^+$, azote lié à quatre groupes carbonés.
 - **Diazotation** : réaction de l’aniline à 0–5 °C, base des colorants azoïques.

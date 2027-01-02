@@ -178,3 +178,47 @@ Quelle est la formule d'un ion ammonium quaternaire ?
 - [ ] $NH_4^+$
 
 > L'azote est lié à quatre groupes carbonés.
+
+## Question
+
+Quel est le nom systématique de $CH_3-CH(NH_2)-CH_3$ ?
+
+- [ ] Propan-1-amine
+- [x] Propan-2-amine
+- [ ] $N$-méthyléthanamine
+- [ ] Triméthylamine
+
+> La chaîne principale compte trois carbones et le groupe $-NH_2$ est porté par le carbone 2. C'est une amine primaire.
+
+## Question
+
+Le couple $CH_3NH_3^+/CH_3NH_2$ a $pK_a = 10{,}6$. Quel est le $pK_b$ de la méthylamine à $25\ {}^{\circ}\mathrm{C}$ ?
+
+- [ ] $10{,}6$
+- [x] $3{,}4$
+- [ ] $24{,}6$
+- [ ] $7{,}0$
+
+> $pK_b = 14 - pK_a = 14 - 10{,}6 = 3{,}4$.
+
+## Question
+
+Quelle est la classe de la $N$-méthyléthanamine $CH_3CH_2-NH-CH_3$ ?
+
+- [ ] Primaire
+- [x] Secondaire
+- [ ] Tertiaire
+- [ ] C'est un ion ammonium quaternaire
+
+> L'azote est lié à deux atomes de carbone (un éthyle et un méthyle).
+
+## Question
+
+Quelle base est la plus faible ?
+
+- [ ] La méthylamine ($pK_b = 3{,}4$)
+- [ ] La triméthylamine ($pK_b = 4{,}2$)
+- [ ] L'ammoniac ($pK_b = 4{,}8$)
+- [x] L'aniline ($pK_b = 9{,}4$)
+
+> La base la plus faible a le $pK_b$ le plus grand : le doublet de l'azote de l'aniline est délocalisé dans le cycle.
