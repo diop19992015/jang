@@ -17,8 +17,8 @@ prerequis:
   - Le commerçant et les sociétés commerciales (droit)
 ---
 
-:::remarque Ce que demande le BAC
-L’épreuve de **management des organisations** de STEG (3 heures, coefficient 2) part d’une **étude de cas** documentée. En 2025, elle portait sur Dakar Dem Dikk. Les premières questions demandaient de **définir des notions** et de **caractériser l’organisation** : ce chapitre y prépare directement.
+:::remarque Objectif du chapitre
+En management, on travaille sur une **étude de cas** documentée. Les premières questions demandent souvent de **définir des notions** et de **caractériser l’organisation** : ce chapitre y prépare directement.
 :::
 
 ## Les notions clés
@@ -31,6 +31,7 @@ L’épreuve de **management des organisations** de STEG (3 heures, coefficient 
 - **Innovation** : mise en œuvre d’une **nouveauté** (produit, procédé, organisation, commercialisation) qui apporte de la valeur.
 - **RSE** (responsabilité sociétale des entreprises) : prise en compte volontaire des préoccupations **sociales** et **environnementales** dans les activités et les relations avec les **parties prenantes**.
 - **Stratégie** : choix à **long terme** qui engagent l’organisation (domaines d’activité, ressources, positionnement) pour atteindre ses objectifs.
+- **Parties prenantes** : acteurs concernés par l’activité de l’organisation : salariés, clients, fournisseurs, actionnaires, État, populations locales.
 :::
 
 ## Caractériser une organisation
@@ -47,7 +48,7 @@ L’épreuve de **management des organisations** de STEG (3 heures, coefficient 
 | Champ d’action géographique | local, régional, national, international | national et international |
 
 :::methode Rédiger une caractérisation
-Présente un **tableau** ou une liste critère par critère, et **justifie chaque réponse par un élément du document** (un chiffre, une phrase). Une réponse non justifiée ne rapporte qu’une partie des points.
+Présente un **tableau** ou une liste critère par critère, et **justifie chaque réponse par un élément du document** (un chiffre, une phrase). Une réponse non justifiée reste une simple affirmation.
 :::
 
 ## Montrer une démarche RSE

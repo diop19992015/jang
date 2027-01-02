@@ -17,8 +17,8 @@ prerequis:
   - Caractériser une organisation
 ---
 
-:::remarque Ce que demande le BAC
-Le **diagnostic stratégique** vaut à lui seul 6 points sur 20 dans le sujet de 2025. Viennent ensuite l’identification des **stratégies** (3 points), des **problèmes de management** et des **solutions**.
+:::remarque Objectif du chapitre
+Dans une étude de cas, savoir réaliser le **diagnostic stratégique** d’une organisation, identifier ses **stratégies**, puis repérer ses **problèmes de management** et proposer des **solutions**.
 :::
 
 ## Le diagnostic stratégique
