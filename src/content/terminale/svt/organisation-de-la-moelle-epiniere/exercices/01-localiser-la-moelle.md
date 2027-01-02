@@ -3,7 +3,7 @@ titre: Localiser et protéger la moelle épinière
 difficulte: 1
 type: entrainement
 indices:
-  - Repérez d’abord les deux extrémités : L1 en haut, L2 en bas.
+  - Repérez d’abord les deux extrémités : le trou occipital en haut, L1–L2 en bas.
   - Les renflements portent les noms de la région d’où sortent les nerfs.
   - Une racine postérieure, c’est toujours la sensibilité.
 ---
@@ -24,18 +24,18 @@ La moelle épinière est le prolongement postérieur de l’**encéphale** : ell
 
 **2. Niveaux et ponction lombaire.**
 
-Elle s’étend du trou occipital jusqu’au niveau de la **deuxième vertèbre lombaire (L2)**. Au-dessous de ce niveau, il n’y a plus que des racines nerveuses qui descendent avant de sortir : la queue de cheval. C’est pourquoi la ponction lombaire, qui consiste à prélever du liquide céphalo-rachidien dans l’espace sous-arachnoïdien, se pratique entre **L3 et L5** : on est loin de la moelle et le risque de la blesser est nul.
+Elle s’étend du trou occipital jusqu’au niveau de la **première ou deuxième vertèbre lombaire (L1–L2)**. Au-dessous de ce niveau, il n’y a plus que des racines nerveuses qui descendent avant de sortir : la queue de cheval. C’est pourquoi la ponction lombaire, qui consiste à prélever du liquide céphalo-rachidien dans l’espace sous-arachnoïdien, se pratique entre **L3 et L5** : on est sous la fin de la moelle et le risque de la blesser est très faible.
 
 **3. Les renflements.**
 
 - Le **renflement cervical** : au niveau du cou, il donne naissance aux nerfs des **membres supérieurs** (bras, mains).
 - Le **renflement lombaire** : au niveau du bas du dos, il donne naissance aux nerfs des **membres inférieurs** (jambes, pieds).
 
-Ces renflements traduisent la densité en neurones moteurs nécessaire à la commande des muscles de ces membres.
+Ces renflements traduisent le grand nombre de neurones nécessaires à la commande des muscles de ces membres et au traitement de leurs messages sensitifs.
 
 **4. Racines.**
 
-La racine **postérieure (dorsale)** est sensitive et porte le ganglion sensitif ; la racine **antérieure (ventrale)** est motrice. Les deux s’unissent pour former le nerf rachidien, qui est donc mixte.
+La racine **postérieure (dorsale)** est sensitive et porte le ganglion spinal ; la racine **antérieure (ventrale)** est motrice. Les deux s’unissent pour former le nerf rachidien, qui est donc mixte.
 
 **5. Deux rôles.**
 

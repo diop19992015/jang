@@ -22,12 +22,12 @@ Chez un lapin anesthésié, on détruit (ablation) une petite partie du bulbe ra
 
 **Document 3 — Exploration humaine.**
 
-Un patient présenté à l’hôpital de Fann (Dakar) pour des crises d’épilepsie passe un électroencéphalogramme : on enregistre une activité électrique anormale dans une zone du cortex temporal gauche.
+Un patient suivi à Dakar pour des crises d’épilepsie passe un électroencéphalogramme : on enregistre une activité électrique anormale dans une zone du cortex temporal gauche.
 
 1. (2 pts) Citer les trois régions de l’encéphale et donner le rôle du tronc cérébral.
 2. (2 pts) Décrire l’organisation interne mise en évidence dans le document 1 (substance grise, substance blanche, corps calleux).
 3. (3 pts) Analyser l’expérience du document 2 : quel est le témoin, quelle variable est modifiée, que permet-elle de conclure sur le rôle du bulbe ?
-4. (2 pts) Expliquer en quoi l’encéphalogramme du document 3 montre qu’on peut localiser une fonction sans ouvrir la boîte crânienne.
+4. (2 pts) Expliquer en quoi l’électroencéphalogramme du document 3 montre qu’on peut localiser une fonction sans ouvrir la boîte crânienne.
 5. (1 pt) Citer une technique d’exploration qui donne des images de la structure du cerveau.
 
 ## Solution
@@ -45,17 +45,17 @@ Sur la coupe, on observe une substance grise **en périphérie** : c’est le **
 - Le **témoin** est l’animal opéré sans ablation : il respire normalement, ce qui montre que l’acte opératoire en lui-même ne trouble pas la respiration.
 - La **variable modifiée** est l’intégrité du bulbe rachidien : il est détruit chez l’animal test, intact chez le témoin.
 - On constate l’arrêt de la respiration **uniquement** chez l’animal test : le bulbe rachidien est donc **nécessaire** à la régulation automatique de la respiration. C’est une expérience d’**ablation** ; associée à une stimulation provoquant une respiration accélérée, elle montrerait aussi qu’il est suffisant.
-- Le cœur battant encore un instant montre que les centres cardiaques sont distincts de la respiration, bien que voisins dans le bulbe.
+- Le cœur continue de battre un instant car il est **automatique** (nœud sinusal) : le bulbe ne fait que moduler sa fréquence. Il s’arrêtera ensuite, faute d’oxygène, puisque la respiration a cessé.
 
-**4. L’encéphalogramme.**
+**4. L’électroencéphalogramme.**
 
 L’EEG enregistre par des électrodes posées sur le cuir chevelu l’activité électrique du **cortex**. Une activité anormale localisée dans le temporal gauche montre que le trouble est d’origine **corticale** et localisé : on localise ainsi une fonction (ou son dysfonctionnement) de façon **non invasive**, sans chirurgie, ce qui est précieux pour préparer une éventuelle intervention.
 
 **5. Technique d’imagerie.**
 
-L’**IRM** (ou le scanner) donne des images de la structure du cerveau vivant et permet de voir les lésions, les tumeurs ou les zones atrophiées. (L’IRM est préférée car elle ne use pas de rayons X et offre un excellent contraste des tissus mous.)
+L’**IRM** (ou le scanner) donne des images de la structure du cerveau vivant et permet de voir les lésions, les tumeurs ou les zones atrophiées. (L’IRM est souvent préférée car elle n’utilise pas de rayons X et offre un excellent contraste des tissus mous.)
 
-:::methode Ce que le correcteur attend
+:::methode Points clés
 - Les mots exacts : cortex, substance blanche, corps calleux, ablation, témoin, nécessaire.
 - L’identification claire du témoin et de la variable testée.
 - Une conclusion reliée à la structure : « le bulbe est nécessaire à la respiration ».

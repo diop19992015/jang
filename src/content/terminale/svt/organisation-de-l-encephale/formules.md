@@ -14,13 +14,13 @@ De l’avant vers l’arrière, on décrit :
 2. **Hémisphères cérébraux** : grands lobes, commandement.
 3. **Chiasma optique** : croisement des nerfs optiques.
 4. **Hypophyse** : glande suspendue sous le cerveau.
-5. **Pons de Varole** : renflement du tronc cérébral.
+5. **Pont de Varole** : renflement du tronc cérébral.
 6. **Cervelet** : deux hémisphères + vermis médian.
 7. **Bulbe rachidien** (arrière) : prolongement en direction de la moelle.
 :::
 
-:::remarque Ordre mnémotechnique, de l’arrière vers l’avant
-*« Mon Pont De Cerveau »* : **M**oelle → bulbe → **P**ont → cervelet → cerveau. On repère d’abord le bulbe rachidien, plus simple à identifier.
+:::remarque Repérage, de l’arrière vers l’avant
+Moelle → bulbe rachidien → pont (le cervelet est au-dessus, en arrière du cerveau) → hémisphères cérébraux. On repère d’abord le bulbe rachidien, qui prolonge la moelle.
 :::
 
 ## Les méninges et le LCR
@@ -30,7 +30,7 @@ De l’avant vers l’arrière, on décrit :
 | --- | --- |
 | Os du crâne | osseux |
 | Dure-mère | membrane épaisse, adhérente à l’os |
-| Espace sous-durale | — |
+| Espace sous-dural (presque inexistant) | — |
 | Arachnoïde | membrane transparente |
 | Espace sous-arachnoïdien → **LCR** | liquide |
 | Pie-mère | membrane appliquée sur le tissu nerveux |
@@ -44,7 +44,7 @@ De l’avant vers l’arrière, on décrit :
 :::
 
 :::remarque Ponction lombaire
-Le LCR circule aussi dans la moelle : on peut le prélever par une ponction lombaire (espace entre les vertèbres lombaires) pour diagnostiquer une **méningite** (recherche de microbes) sans risquer de toucher l’encéphale.
+Le LCR entoure aussi la moelle épinière : on peut le prélever par une **ponction lombaire** pour diagnostiquer une **méningite** (recherche de microbes). Chez l’adulte, la moelle s’arrête au niveau des premières vertèbres lombaires : on ponctionne plus bas, entre deux vertèbres lombaires, sans risque de la toucher.
 :::
 
 ## Substance grise et substance blanche
@@ -65,7 +65,7 @@ Le LCR circule aussi dans la moelle : on peut le prélever par une ponction lomb
 | --- | --- |
 | Cortex cérébral | perceptions, mouvements volontaires, mémoire, langage |
 | Corps calleux | communication entre les deux hémisphères |
-| Thalamus | relais de toutes les informations sensibles (sauf l’odorat) |
+| Thalamus | relais de presque toutes les informations sensorielles (sauf l’odorat) |
 | Hypothalamus | homéostasie, lien nerveux avec l’hypophyse |
 | Hypophyse | sécrétion d’hormones, commandement des autres glandes |
 | Ventricules | cavités où circule le LCR |

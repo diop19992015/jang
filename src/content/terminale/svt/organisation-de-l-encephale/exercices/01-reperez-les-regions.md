@@ -35,4 +35,4 @@ Le chiasma optique, situé sur la face ventrale juste en avant de l’hypophyse,
 
 **4. Prolongement.**
 
-L’encéphale se continue avec la moelle épinière par le **bulbe rachidien**, qui se prolonge à travers le trou occipital de la boîte crânienne. Le bulbe est donc le trait d’union entre le cerveau et la moelle : toutes les voies nerveuses ascendantes et descendants y passent.
+L’encéphale se continue avec la moelle épinière par le **bulbe rachidien**, qui se prolonge à travers le trou occipital de la boîte crânienne. Le bulbe est donc le trait d’union entre le cerveau et la moelle : toutes les voies nerveuses ascendantes et descendantes y passent.

@@ -32,8 +32,8 @@ Os du crâne → méninges → LCR → barrière hémato-encéphalique.
 :::
 
 :::formule Organisation interne
-- Cerveau : cortex grise **en surface**, blanc **au centre**.
-- Moelle : grise **au centre** (papillon), blanc **en périphérie**.
+- Cerveau : substance grise **en surface** (cortex), substance blanche **en profondeur**.
+- Moelle : substance grise **au centre** (papillon), substance blanche **en périphérie**.
 - Repères de coupe médiane : corps calleux, thalamus, hypothalamus, ventricules.
 :::
 
@@ -47,7 +47,7 @@ Os du crâne → méninges → LCR → barrière hémato-encéphalique.
 
 :::erreur Les erreurs qui coûtent des points
 1. Oublier l’une des trois régions : cerveau, cervelet, tronc cérébral.
-2. Inverser cortex et moelle : cortex grise en surface, moelle grise au centre.
+2. Inverser cerveau et moelle : substance grise en surface dans le cerveau, au centre dans la moelle.
 3. Confondre méninges et LCR : les méninges sont des membranes, le LCR est un liquide.
 4. Écrire « la moelle épinière fait partie de l’encéphale » : elle en est le prolongement dans la colonne vertébrale.
 :::

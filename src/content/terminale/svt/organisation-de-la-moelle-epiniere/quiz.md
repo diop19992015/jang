@@ -8,11 +8,11 @@ demo: false
 Jusqu’à quel niveau la moelle épinière s’étend-elle dans la colonne vertébrale ?
 
 - [ ] Elle occupe toute la colonne vertébrale
-- [x] Jusqu’au niveau de la deuxième vertèbre lombaire (L2)
+- [x] Jusqu’au niveau de la première ou de la deuxième vertèbre lombaire (L1–L2)
 - [ ] Jusqu’au sacrum
 - [ ] Jusqu’à la première vertèbre cervicale
 
-> La moelle s’arrête en général au niveau de **L2** : au-dessous se trouvent seulement des racines nerveuses (queue de cheval). C’est pour cela que la ponction lombaire se fait entre L3 et L5, sans risque pour la moelle.
+> Chez l’adulte, la moelle s’arrête en général vers **L1–L2** : au-dessous se trouvent seulement des racines nerveuses (queue de cheval). C’est pour cela que la ponction lombaire se fait entre L3 et L5, sans risque pour la moelle.
 
 ## Question
 
@@ -34,7 +34,7 @@ Pourquoi la moelle épinière présente-t-elle un renflement cervical ?
 - [ ] Parce que le LCR y est plus abondant
 - [ ] Parce que c’est là qu’elle naît de l’encéphale
 
-> Le **renflement cervical** correspond à l’origine des nerfs des **membres supérieurs** : les bras et les mains commandent de nombreux muscles, donc il faut plus de neurones moteurs à ce niveau. Le renflement lombaire joue le même rôle pour les membres inférieurs.
+> Le **renflement cervical** correspond à l’origine des nerfs des **membres supérieurs** : les bras et les mains comportent de nombreux muscles et une peau très sensible, donc il faut plus de neurones à ce niveau. Le renflement lombaire joue le même rôle pour les membres inférieurs.
 
 ## Question
 
@@ -89,7 +89,7 @@ Qu'appelle-t-on la queue de cheval ?
 - [ ] Un muscle du dos
 - [ ] Une partie du cervelet
 
-> La moelle s'arrête vers la deuxième vertèbre lombaire.
+> La moelle s'arrête vers la première ou la deuxième vertèbre lombaire.
 
 ## Question
 
@@ -111,7 +111,7 @@ Que contient le ganglion spinal ?
 - [ ] Des globules rouges
 - [ ] Du liquide céphalo-rachidien seulement
 
-> Il est situé sur la racine postérieure.
+> Il est situé sur la racine postérieure ; les motoneurones, eux, ont leur corps dans la corne antérieure.
 
 ## Question
 
@@ -178,3 +178,47 @@ Quelle partie de la substance grise reçoit les fibres sensitives ?
 - [ ] La substance blanche
 
 > Les fibres sensitives entrent par la racine postérieure.
+
+## Question
+
+Où se trouvent les corps cellulaires des motoneurones dont les axones forment la racine antérieure ?
+
+- [ ] Dans le ganglion spinal
+- [x] Dans la corne antérieure de la substance grise
+- [ ] Dans la substance blanche
+- [ ] Dans le cerveau
+
+> La corne antérieure est large, la corne postérieure plus étroite.
+
+## Question
+
+Après une section transversale complète de la moelle dorsale, que constate-t-on sous la section ?
+
+- [ ] Rien, les messages contournent la lésion
+- [x] Une paralysie et une insensibilité, les réflexes pouvant réapparaître ensuite
+- [ ] Seulement une perte de la vue
+- [ ] Une paralysie des bras uniquement
+
+> Les voies de conduction sont coupées, mais la moelle isolée reste un centre réflexe.
+
+## Question
+
+Une grenouille dont on a détruit l'encéphale retire encore sa patte pincée. Que montre cette expérience ?
+
+- [ ] Que le cerveau commande tous les mouvements
+- [x] Que la moelle épinière est un centre nerveux capable d'élaborer des réflexes
+- [ ] Que la patte a son propre cerveau
+- [ ] Que le réflexe passe par le cervelet
+
+> Si l'on détruit ensuite la moelle, tout réflexe disparaît.
+
+## Question
+
+Que trouve-t-on au centre de la substance grise de la moelle ?
+
+- [ ] Le ganglion spinal
+- [x] Le canal de l'épendyme, qui contient du liquide céphalo-rachidien
+- [ ] Le corps calleux
+- [ ] Les racines postérieures
+
+> Il prolonge les ventricules de l'encéphale.

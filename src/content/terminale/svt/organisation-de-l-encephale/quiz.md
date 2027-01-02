@@ -67,7 +67,7 @@ Qu'est-ce que la méningite ?
 - [ ] Une tumeur du cervelet
 - [ ] Une maladie des muscles
 
-> Au Sénégal, la méningite à méningocoque sévit surtout en saison sèche ; un vaccin existe.
+> Au Sénégal, situé dans la « ceinture africaine de la méningite », la méningite à méningocoque sévit surtout en saison sèche ; la vaccination protège contre les principales formes.
 
 ## Question
 
@@ -178,3 +178,47 @@ Quel organe de l'encéphale est une glande endocrine ?
 - [ ] Le corps calleux
 
 > Elle sécrète de nombreuses hormones (croissance, FSH, LH, prolactine…).
+
+## Question
+
+Dans le cervelet, comment sont disposées la substance grise et la substance blanche ?
+
+- [ ] Substance grise au centre, substance blanche en surface
+- [x] Substance grise en surface (cortex cérébelleux), substance blanche ramifiée en profondeur (« arbre de vie »)
+- [ ] Il n'y a que de la substance blanche
+- [ ] Il n'y a que de la substance grise
+
+> C'est la même disposition que dans le cerveau, l'inverse de celle de la moelle.
+
+## Question
+
+Où réalise-t-on une ponction lombaire chez l'adulte, et pourquoi sans danger pour la moelle ?
+
+- [ ] Entre deux vertèbres cervicales, car la moelle y est absente
+- [x] Entre deux vertèbres lombaires basses, car la moelle s'arrête plus haut, au niveau des premières lombaires
+- [ ] Dans le crâne, car le LCR y est plus abondant
+- [ ] Dans le cœur
+
+> On y prélève le liquide céphalo-rachidien qui entoure les racines nerveuses.
+
+## Question
+
+Par quelle structure l'encéphale se continue-t-il avec la moelle épinière ?
+
+- [ ] Le cervelet
+- [x] Le bulbe rachidien
+- [ ] Le corps calleux
+- [ ] L'hypophyse
+
+> Il traverse le trou occipital du crâne ; toutes les voies ascendantes et descendantes y passent.
+
+## Question
+
+Chez un lapin dont on détruit le bulbe, le cœur bat encore un instant alors que la respiration s'arrête. Pourquoi ?
+
+- [ ] Parce que le cœur est commandé par le cervelet
+- [x] Parce que le cœur est automatique : le bulbe ne fait que moduler sa fréquence
+- [ ] Parce que le bulbe n'a aucun rôle
+- [ ] Parce que les poumons commandent le cœur
+
+> Privé d'oxygène, le cœur finira cependant par s'arrêter.
