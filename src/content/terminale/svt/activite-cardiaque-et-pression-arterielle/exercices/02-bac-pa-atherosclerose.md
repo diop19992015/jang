@@ -12,7 +12,7 @@ indices:
 
 **Document 1 — Mesures de pression.**
 
-M. Diop, $45$ ans, au repos :
+M. Diop, $45$ ans, hypertendu :
 
 | Mesure | Systolique (mmHg) | Diastolique (mmHg) | Fréquence (min⁻¹) |
 | --- | --- | --- | --- |
@@ -28,7 +28,7 @@ Au microscope, une artère coronaire montre : rétrécissement de la lumière de
 
 « Pour garder un cœur sain : réduire le sel de cuisine, manger du poisson et des légumes, marcher $30$ minutes par jour, ne pas fumer, contrôler sa glycémie et son cholestérol chaque année. »
 
-1. (3 pts) Analyser le document 1 : pourquoi la PA baisse-t-elle à la marche puis après le médicament ? Expliquer le mécanisme de régulation mis en jeu.
+1. (3 pts) Analyser le document 1 : pourquoi la fréquence augmente-t-elle à la marche alors que la PA baisse légèrement ? Comment le médicament agit-il ? Quel mécanisme de régulation limite en permanence les variations de la PA ?
 2. (3 pts) Interpréter le document 2 : identifier la pathologie, décrire la lésion et la chaîne causale.
 3. (2 pts) Relier l’obstruction coronarienne aux symptômes possibles.
 4. (2 pts) Relier chaque mesure du document 3 à un facteur de risque.
@@ -38,7 +38,7 @@ Au microscope, une artère coronaire montre : rétrécissement de la lumière de
 
 **1. Analyse du document 1.**
 
-À la **marche**, l’effort musculaire augmente le débit cardiaque : normalement la PA monte, ici elle diminue légèrement et la fréquence monte ($82 \to 96$) : les barorécepteurs ont été stimulés par la montée transitoire de pression et ont déclenché le **réflexe barorécepteur** — activation du **nerf vague** (ralentissement relatif) et dilatation artérielle, compensant l’effort. **Après le médicament**, la PA revient presque à la normale ($128/82$) et la fréquence diminue : le médicament agit probablement en **vasodilatation** (diminution des résistances périphériques) et/ou en ralentissement cardiaque (bêtabloquant), ce qui réduit $\text{PA} = \text{débit} \times \text{résistance}$. Dans les deux cas, c’est une régulation de type **rétroaction négative** : mesure par barorécepteurs → correction nerveuse et hormonale → retour vers la valeur de consigne.
+À la **marche**, la fréquence cardiaque augmente ($82 \to 96$) sous l’effet du sympathique : le débit cardiaque augmente pour apporter plus de dioxygène aux muscles. Pourtant la PA baisse légèrement : les artérioles des muscles en activité se **dilatent** (vasodilatation locale), ce qui diminue fortement la résistance périphérique. Comme $\text{PA} = \text{débit} \times \text{résistance}$, la baisse de la résistance l’emporte ici sur la hausse du débit ; l’activité physique régulière est d’ailleurs recommandée aux hypertendus. **Après le médicament**, la PA revient presque à la normale ($128/82$) et la fréquence diminue ($70$) : le médicament ralentit le cœur (bêtabloquant, par exemple), ce qui diminue le débit cardiaque, donc la PA. En permanence, le **réflexe barorécepteur** limite les variations de la PA : c’est une **rétroaction négative** (barorécepteurs → centres bulbaires → vague et sympathique → cœur et vaisseaux → retour vers la valeur de référence).
 
 **2. Document 2.**
 
@@ -65,7 +65,7 @@ $$
 $$
 La pression pulsée au repos est de **$55$ mmHg** (légèrement supérieure à la valeur habituelle de $40$ mmHg, ce qui traduit une perte d’élasticité artérielle liée à l’HTA et à l’âge).
 
-:::methode Ce que le correcteur attend
+:::methode Points clés
 - La boucle complète : barorécepteurs → vague/sympathique → PA corrigée.
 - Athérosclérose : LDL + endothélium → plaque → thrombus → infarctus.
 - Chaque mesure de prévention reliée à son facteur de risque.

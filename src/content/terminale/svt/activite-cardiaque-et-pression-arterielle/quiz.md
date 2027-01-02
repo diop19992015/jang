@@ -177,4 +177,48 @@ Que transporte l'artère pulmonaire ?
 - [ ] Du sang des poumons vers le cœur
 - [ ] De la lymphe
 
-> C'est la seule artère qui transporte du sang pauvre en dioxygène (avec l'artère ombilicale du fœtus).
+> Chez l'adulte, c'est la seule artère qui transporte du sang pauvre en dioxygène (chez le fœtus, les artères ombilicales en transportent aussi).
+
+## Question
+
+Où se trouvent les centres nerveux qui commandent le cœur et la vasomotricité ?
+
+- [ ] Dans le cortex cérébral
+- [x] Dans le bulbe rachidien
+- [ ] Dans la moelle épinière lombaire
+- [ ] Dans le cœur lui-même
+
+> Ils reçoivent les messages des barorécepteurs et commandent le cœur par le vague et le sympathique.
+
+## Question
+
+Quel est l'effet d'une stimulation des nerfs sympathiques sur les artérioles ?
+
+- [ ] Une vasodilatation
+- [x] Une vasoconstriction, qui augmente la résistance et la pression artérielle
+- [ ] Aucun effet
+- [ ] Un arrêt de la circulation
+
+> La diminution de l'activité sympathique provoque, à l'inverse, une vasodilatation.
+
+## Question
+
+À partir de quelle valeur, mesurée de façon répétée, parle-t-on d'hypertension artérielle ?
+
+- [ ] $120/80\ \mathrm{mmHg}$
+- [ ] $100/60\ \mathrm{mmHg}$
+- [x] $140/90\ \mathrm{mmHg}$
+- [ ] $200/120\ \mathrm{mmHg}$
+
+> L'hypertension est longtemps silencieuse : il faut mesurer régulièrement sa pression artérielle.
+
+## Question
+
+Que sont les cellules spumeuses observées dans une plaque d'athérome ?
+
+- [ ] Des globules rouges déformés
+- [x] Des macrophages gorgés de lipides (LDL oxydées)
+- [ ] Des cellules cardiaques mortes
+- [ ] Des plaquettes
+
+> Leur aspect « en écume » est dû aux gouttelettes de lipides qu'elles contiennent.

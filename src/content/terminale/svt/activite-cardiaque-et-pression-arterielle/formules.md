@@ -2,7 +2,7 @@
 
 :::formule Schéma légendé — circulation du sang
 $$
-\text{veines cavés} \to \text{OD} \xrightarrow{\text{valve tricuspide}} \text{VD} \xrightarrow{\text{artère pulmonaire}} \text{poumons}
+\text{veines caves} \to \text{OD} \xrightarrow{\text{valve tricuspide}} \text{VD} \xrightarrow{\text{artère pulmonaire}} \text{poumons}
 $$
 $$
 \text{veines pulmonaires} \to \text{OG} \xrightarrow{\text{valve mitrale}} \text{VG} \xrightarrow{\text{aorte}} \text{corps}
@@ -10,10 +10,10 @@ $$
 :::
 
 :::formule Repères anatomiques
-| Élément | Côté | Recevoit / éjecte |
+| Élément | Côté | Reçoit / éjecte |
 | --- | --- | --- |
-| Oreillette droite (OD) | droite | reçoit les veines cavés |
-| Oreillette gauche (OG) | gauche | reçoit les veines pulmonaires |
+| Oreillette droite (OD) | droite | reçoit le sang des veines caves |
+| Oreillette gauche (OG) | gauche | reçoit le sang des veines pulmonaires |
 | Ventricule droit (VD) | droite | éjecte vers les poumons |
 | Ventricule gauche (VG) | gauche | éjecte vers le corps (**paroi la plus épaisse**) |
 :::
@@ -32,12 +32,11 @@ Si une valvule ne ferme pas bien, le sang reflue et produit un **bruit anormal**
 
 ## Tissu cardiaque
 
-:::formule Les trois tissus
+:::formule Les deux tissus
 | Tissu | Propriété | Où |
 | --- | --- | --- |
-| Contractile (cardiomyocytes) | contraction, strié, branché, disques intercalaires | parois |
-| Nodal | **automatisme** | sinus, AV |
-| Conduction | propagation rapide | His, Purkinje |
+| Contractile (cardiomyocytes) | contraction, strié, ramifié, disques intercalaires | parois |
+| Nodal | **automatisme** et conduction rapide | nœud sinusal, nœud auriculo-ventriculaire, faisceau de His, réseau de Purkinje |
 :::
 
 ## Contrôle du cœur et vasomotricité
@@ -45,17 +44,17 @@ Si une valvule ne ferme pas bien, le sang reflue et produit un **bruit anormal**
 :::formule Tableau des commandes
 | Commande | Système | Action sur le cœur | Action sur les vaisseaux |
 | --- | --- | --- | --- |
-| Nerf vague | parasympathique | **ralentit** (ACh, récepteurs $M_2$) | faible |
-| Nerfs sympathiques | sympathique | **accélère**, force ↑ | vasoconstriction (adrénaline) |
+| Nerf vague | parasympathique | **ralentit** (acétylcholine) | faible |
+| Nerfs sympathiques | orthosympathique | **accélère**, force ↑ (noradrénaline) | vasoconstriction (noradrénaline) |
 | Réflexe barorécepteur | rétroaction | ajuste la fréquence | ajuste le diamètre |
 :::
 
 :::formule Boucle de régulation de la PA
 $$
-\text{PA} \uparrow \Rightarrow \text{barorécepteurs} \Rightarrow \text{vague} \uparrow \Rightarrow
+\text{PA} \uparrow \Rightarrow \text{barorécepteurs} \Rightarrow \text{bulbe} \Rightarrow
 \begin{cases}
-\text{cœur ralentit}\\
-\text{artères se dilatent}
+\text{vague} \uparrow : \text{cœur ralentit}\\
+\text{sympathique} \downarrow : \text{artères se dilatent}
 \end{cases}
 \Rightarrow \text{PA} \downarrow
 $$
@@ -89,13 +88,13 @@ $$
 :::formule Hormones de la régulation rénale
 | Hormone | Effet | Conséquence sur la PA |
 | --- | --- | --- |
-| **Rénine** (rein) | déclenche l’angiotensine | vasoconstriction → PA ↑ |
-| **Aldostérone** | rétention de $Na^+$ et d’eau | volume sanguin ↑ → PA ↑ |
-| **ADH** (hypophyse) | rétention d’eau | volume ↑ → PA ↑ |
+| **Rénine** (rein) | transforme l’angiotensinogène en angiotensine, vasoconstrictrice | vasoconstriction → PA ↑ |
+| **Aldostérone** (corticosurrénale, stimulée par l’angiotensine) | réabsorption rénale de $Na^+$ et d’eau | volume sanguin ↑ → PA ↑ |
+| **ADH** (posthypophyse) | réabsorption rénale d’eau | volume ↑ → PA ↑ |
 :::
 
 :::remarque Hypertension artérielle
-HTA = PA ≥ $140/90$ mmHg de façon durable. Au Sénégal : prévalence en hausse, liée au sel, au stress, au diabète et au surpoids. Complications : AVC, insuffisance rénale, infarctus. Prévention : moins de sel, activité physique, arrêt du tabac, suivi médical.
+HTA = PA ≥ $140/90$ mmHg de façon durable. Elle est fréquente au Sénégal et souvent ignorée, car elle ne donne longtemps aucun symptôme ; elle est favorisée par le sel, le surpoids, la sédentarité et le diabète. Complications : AVC, insuffisance cardiaque et rénale, infarctus. Prévention : moins de sel, activité physique, arrêt du tabac, mesure régulière de la PA.
 :::
 
 ## L’athérosclérose

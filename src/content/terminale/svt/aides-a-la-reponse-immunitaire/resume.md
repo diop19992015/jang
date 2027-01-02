@@ -23,7 +23,8 @@ Réponse **active**, lente au début, durable. Prévention.
 :::formule Types de vaccins
 | Type | Exemple |
 | --- | --- |
-| Vivant atténué | BCG, ROR, fièvre jaune |
+| Vivant atténué | BCG, rougeole-rubéole, fièvre jaune |
+| Sous-unité | hépatite B |
 | Agent tué | polio inactivé, rage |
 | Anatoxine (toxine inactivée) | tétanos, diphtérie |
 | Conjugué | Hib, méningocoque |
@@ -56,6 +57,10 @@ Réponse **passive**, traitement d’urgence : sérum antivipérin, antitétaniq
 | Antiparasitaires | parasites (paludisme) |
 :::
 
+:::formule Autres aides
+Greffe de moelle osseuse (donneur HLA compatible), immunostimulants (interleukine 2, interférons), anticorps monoclonaux.
+:::
+
 ## Méthode express
 
 1. Pour un cas clinique : urgence déjà déclarée → sérothérapie ; prévention d’un risque → vaccination.
@@ -74,7 +79,8 @@ Réponse **passive**, traitement d’urgence : sérum antivipérin, antitétaniq
 
 ## Vocabulaire
 
-- **Vaccin / vaccin vivant atténué / anatoxine** : antigène préventif.
+- **Vaccin / vaccin vivant atténué / anatoxine** : antigène préventif (l’anatoxine est une toxine inactivée).
+- **Programme élargi de vaccination (PEV)** : calendrier national de vaccination des enfants.
 - **Rappel** : nouvelle dose entretenant la mémoire.
 - **Sérum immunisé** : plasma riche en anticorps.
 - **Réponse active / passive** : fabrication par l’organisme / empruntée.

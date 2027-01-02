@@ -3,7 +3,7 @@
 :::formule Tableau de référence — comparaison des vaccins
 | Type | Nature | Exemple | Réponse |
 | --- | --- | --- | --- |
-| **Vivant atténué** | micro-organisme affaibli | BCG, ROR, fièvre jaune | forte, durable (mimétique de l’infection naturelle) |
+| **Vivant atténué** | micro-organisme affaibli | BCG, rougeole-rubéole, fièvre jaune | forte, durable (proche de l’infection naturelle) |
 | **Agent tué** | micro-organisme mort | polio inactivé, rage | correcte, plusieurs rappels |
 | **Anatoxine** | toxine inactivée | tétanos, diphtérie | **anticorps antitoxine** uniquement |
 | **Conjugué** | polysaccharide + protéine | Hib, méningocoque, pneumocoque | efficace chez le nourrisson |
@@ -19,19 +19,21 @@
 5. Pathogène éliminé **avant** l’apparition des symptômes → pas de maladie.
 :::
 
-:::formule Le calendrier vaccinal (Sénégal)
+:::formule Le calendrier vaccinal (Sénégal, PEV)
 | Âge | Vaccins |
 | --- | --- |
-| Naissance | BCG + **hépatite B** + polio 0 + VPO 1 |
-| $6$ semaines | DTP + Hib + PCV + VPO 2 |
-| $10$ semaines | VPO 3 |
-| $14$ semaines | DTP 2 + VPO 4 |
-| $9$ mois | **ROR** (rougeole-oreillons-rubéole), VPO 5 |
-| Selon risque | typhoïde, hépatite A, antirabique, COVID, fièvre jaune |
+| Naissance | BCG, polio orale, **hépatite B** |
+| $6$, $10$ et $14$ semaines | pentavalent (diphtérie, tétanos, coqueluche, hépatite B, Hib), polio, pneumocoque, rotavirus |
+| $9$ mois | rougeole-rubéole, **fièvre jaune** |
+| $15$ mois | rougeole-rubéole (2e dose), méningite A |
+| $9$ ans (filles) | papillomavirus (HPV) |
+| Femmes enceintes | tétanos |
+
+Ce calendrier peut évoluer ; d’autres vaccins (rage, typhoïde…) sont proposés selon l’exposition.
 :::
 
 :::remarque Immunité de groupe
-Si une part suffisante de la population est immunisée ($80$–$95\,\%$ selon les maladies), le pathogène ne trouve plus assez d’hôtes et **disparaît du milieu** : c’est l’éradication de la **poliomyélite** au Sénégal. Les personnes non vaccinables (nourrissons trop jeunes, immunodéprimés) sont ainsi protégées indirectement — argument fort pour la couverture vaccinale.
+Si une part suffisante de la population est immunisée ($80$–$95\,\%$ selon les maladies), le pathogène ne trouve plus assez d’hôtes et sa circulation s’interrompt : c’est ainsi que la variole a été éradiquée (1980) et que le poliovirus sauvage a disparu d’Afrique. Les personnes non vaccinables (nourrissons trop jeunes, immunodéprimés) sont ainsi protégées indirectement — argument fort pour la couverture vaccinale.
 :::
 
 ## La sérothérapie
@@ -52,7 +54,7 @@ Si une part suffisante de la population est immunisée ($80$–$95\,\%$ selon le
 :::formule Les sérums d’urgence
 | Sérothérapie | Situation | Remarque |
 | --- | --- | --- |
-| **Antivipérin** | morsure de serpent | injection massive, test intradermique préalable |
+| **Antivenimeux** | morsure de serpent | à injecter le plus tôt possible, sous surveillance médicale |
 | **Antitétanique** | plaie souillée chez non-vacciné | souvent associé au vaccin (immunité active en appui) |
 | **Antirabique** | morsure d’animal (chien, chauve-souris) | sérum dans la plaie + série vaccinale |
 | **Antidiphtérique** | diphtérie avec toxine circulante | neutralise la toxine immédiatement |
@@ -62,7 +64,7 @@ Si une part suffisante de la population est immunisée ($80$–$95\,\%$ selon le
 1. Laver abondamment la plaie à l’eau et au savon.
 2. Sérothérapie **antirabique** dans la plaie si risque (immunité passive immédiate).
 3. Vaccination antirabique complète (immunité active) — les deux sont complémentaires : le sérum gagne du temps, le vaccin construit la mémoire.
-4. Observer l’animal $10$ jours ; poursuivre le traitement même si l’animal paraît sain.
+4. Faire surveiller l’animal par un vétérinaire pendant $10$ jours : s’il reste en bonne santé, le médecin peut arrêter la vaccination.
 :::
 
 ## Autres aides non immunitaires
@@ -70,8 +72,8 @@ Si une part suffisante de la population est immunisée ($80$–$95\,\%$ selon le
 :::formule Tableau de référence — médicaments antimicrobiens
 | Classe | Cible | Exemple | Limite |
 | --- | --- | --- | --- |
-| **Antibiotiques** | **bactéries** (paroi, ARN, ADN) | pénicilline, amoxicilline, isoniazide | **inutiles contre les virus** ; résistances |
-| Antiviraux | cycle de réplication viral | oseltamivir, trithérapie VIH | doivent être pris très tôt |
+| **Antibiotiques** | **bactéries** (paroi, ribosomes, réplication de l’ADN) | pénicilline, amoxicilline, isoniazide | **inutiles contre les virus** ; résistances |
+| Antiviraux | une étape du cycle viral | oseltamivir, antirétroviraux (VIH) | spécifiques d’un virus |
 | Antifongiques | paroi du champignon | amphotéricine, fluconazole | toxicité possible |
 | Antiparasitaires | parasite | artéméther-luméfantrine (paludisme) | respecter la posologie |
 | Antipyrétiques / anti-inflammatoires | **symptômes** (fièvre, douleur) | paracétamol, ibuprofène | ne guérissent pas l’infection |
@@ -93,7 +95,7 @@ Prendre un antibiotique sans besoin ou sans finir le traitement sélectionne les
 
 ## Vocabulaire
 
-- **Anatoxine** : toxine tuée utilisée comme vaccin (tétanos, diphtérie).
+- **Anatoxine** : toxine inactivée (chaleur et formol) qui garde son pouvoir immunogène ; utilisée comme vaccin (tétanos, diphtérie).
 - **Atténué** : micro-organisme affaibli ne provoquant pas la maladie.
 - **Rappel (booster)** : dose de rappel entretenant la mémoire.
 - **Sérum** : plasma contenant des anticorps préformés.

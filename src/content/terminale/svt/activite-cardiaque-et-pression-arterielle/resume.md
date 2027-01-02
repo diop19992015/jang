@@ -18,13 +18,13 @@ objectifs:
 $$
 \text{OD} \xrightarrow{\text{tricuspide}} \text{VD} \xrightarrow{\text{pulmonaire}} \text{poumons} \to \text{OG} \xrightarrow{\text{mitrale}} \text{VG} \xrightarrow{\text{aorte}} \text{corps}
 $$
-Valvules : tricuspide, mitrale, pulmonaire, aortique.
+Valvules : tricuspide, mitrale (auriculo-ventriculaires), pulmonaire, aortique (sigmoïdes). Cycle : systole auriculaire, systole ventriculaire, diastole.
 :::
 
 :::formule Contrôle du cœur
 - **Nerf vague (parasympathique)** : acétylcholine → ralentissement.
-- **Sympathique** : adrénaline → accélération + force ↑.
-- **Barorécepteurs** : PA ↑ → vague ↑ → PA ↓ (rétroaction négative).
+- **Sympathique** : noradrénaline → accélération + force ↑, vasoconstriction ; l’adrénaline (médullosurrénale) renforce ces effets.
+- **Barorécepteurs** : PA ↑ → centres bulbaires → vague ↑ et sympathique ↓ → PA ↓ (rétroaction négative).
 :::
 
 :::formule Pression artérielle
@@ -63,7 +63,8 @@ Modifiables : **sel, tabac, diabète, hypertension, cholestérol, sédentarité,
 ## Vocabulaire
 
 - **Vasomotricité** : constriction/dilatation des artères.
-- **Barorécepteur** : récepteur de pression (carotide, aorte).
+- **Barorécepteur** : récepteur sensible à l’étirement de la paroi artérielle (sinus carotidien, crosse aortique).
+- **Cardiomodérateur / cardioaccélérateur** : qui ralentit / accélère le cœur.
 - **Débit cardiaque** : volume éjecté par minute.
 - **Sphygmomanomètre / tensiomètre** : appareil de mesure de la PA.
 - **Endothélium** : paroi interne des vaisseaux.

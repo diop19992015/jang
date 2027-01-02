@@ -178,3 +178,47 @@ Comment agit un vaccin à ARNm ?
 - [ ] Il contient des anticorps
 
 > L'ARNm est ensuite dégradé.
+
+## Question
+
+Quelle condition est indispensable à la réussite d'une greffe de moelle osseuse ?
+
+- [ ] Le donneur doit avoir le même groupe sanguin uniquement
+- [x] Le donneur doit être compatible, c'est-à-dire avoir un système HLA très proche de celui du receveur
+- [ ] Le receveur doit être vacciné contre le donneur
+- [ ] Aucune condition
+
+> Sinon, les lymphocytes reconnaissent les cellules greffées comme étrangères et la greffe est rejetée.
+
+## Question
+
+Quel est le rôle de l'interleukine 2 utilisée comme médicament ?
+
+- [ ] Tuer les bactéries
+- [x] Stimuler la multiplication des lymphocytes T
+- [ ] Neutraliser une toxine
+- [ ] Remplacer les globules rouges
+
+> C'est un immunostimulant, produit par génie génétique.
+
+## Question
+
+Pourquoi peut-on vacciner contre la rage après une morsure, alors qu'un vaccin agit lentement ?
+
+- [ ] Parce que le vaccin antirabique agit en quelques heures
+- [x] Parce que l'incubation de la rage est longue : la mémoire immunitaire a le temps de se former
+- [ ] Parce que le virus de la rage ne se multiplie pas
+- [ ] Parce que le vaccin contient des anticorps
+
+> On associe le sérum antirabique (protection immédiate) au vaccin (protection durable).
+
+## Question
+
+Quel vaccin du calendrier sénégalais est administré à la naissance ?
+
+- [ ] Le vaccin contre la fièvre jaune
+- [x] Le BCG, contre la tuberculose
+- [ ] Le vaccin contre le papillomavirus
+- [ ] Le vaccin contre la méningite A
+
+> À la naissance, l'enfant reçoit aussi la polio orale et le vaccin contre l'hépatite B.
