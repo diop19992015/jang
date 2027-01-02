@@ -35,7 +35,13 @@ $$
 
 :::remarque Un homme, une sécrétion continue
 La testostérone est sécrétée en continu (maximum nocturne) : il n’y a pas de cycle. La spermatogenèse est donc **permanente** depuis la puberté, à la différence de l’ovogenèse, qui est cyclique et limitée par une réserve fixée avant la naissance.
+:::
 
+:::formule Les expériences à connaître
+- Castration → caractères sexuels absents ; injection de testostérone → rétablis.
+- Ablation des ovaires → cycles arrêtés ; greffe ou injection d’hormones ovariennes → rétablis.
+- Ablation de l’hypophyse → gonades atrophiées ; injection de FSH et LH → rétablies.
+- Ablation des gonades → FSH et LH ↑ (le frein disparaît).
 :::
 
 ## Régulation chez la femme
@@ -44,7 +50,7 @@ La testostérone est sécrétée en continu (maximum nocturne) : il n’y a pas 
 | Phase | Jours (repère) | Hormones dominantes | Événement |
 | --- | --- | --- | --- |
 | Folliculaire | 1 → 13 | **FSH**, puis **œstrogènes** | croissance du follicule, prolifération de l’endomètre |
-| **Ovulation** | $\approx 14$ | **pic de LH** (+ pic d’œstrogènes) | libération de l’ovule |
+| **Ovulation** | $\approx 14$ | **pic de LH** (+ pic d’œstrogènes) | libération de l’ovocyte |
 | Lutéale | 15 → 28 | **progestérone** (corps jaune) | endomètre sécrétoire, nidation possible |
 | Règles | 1 → 5 | chute de toutes les hormones | décollement de l’endomètre |
 :::
@@ -58,13 +64,12 @@ Pendant tout le reste du cycle, les œstrogènes et la progestérone exercent un
 
 :::formule Fin du cycle en l’absence de grossesse
 $$
-\text{pas de nidation} \to \text{corps jaune dégénère (6 jours)} \to \text{progestérone} \downarrow \to \text{endomètre décolle} \to \text{règles}
+\text{pas de nidation} \to \text{corps jaune régresse (vers le 24}^e\text{–26}^e\text{ jour)} \to \text{progestérone} \downarrow \to \text{endomètre décolle} \to \text{règles}
 $$
 :::
 
 :::erreur Erreur fréquente
-Écrire que « la progestérone déclenche l’ovulation » : non, c’est le **pic de LH** ; la progestérone agit **après** l’ovulation, produite par le **corps jaune**. Et si une grossesse s’installe, le corps jaune est maintenu par l’**HCG** (hormone chorionique, base du test de grossesse) : les règles sont alors supprimées.
-
+Écrire que « la progestérone déclenche l’ovulation » : non, c’est le **pic de LH** ; la progestérone agit **après** l’ovulation, produite par le **corps jaune**. Et si une grossesse s’installe, le corps jaune est maintenu par l’**HCG** (hormone chorionique gonadotrope, sécrétée par l’embryon, base du test de grossesse) : les règles sont alors supprimées.
 :::
 
 ## Comparaison globale
@@ -84,7 +89,7 @@ $$
 - **Axe HPG** : hypothalamus–hypophyse–gonades.
 - **Gonadotropines** : FSH et LH.
 - **Androgène** : hormone sexuelle masculine (testostérone).
-- **Corps jaune** : follicule ovulé transformé en glande à progestérone.
+- **Corps jaune** : follicule rompu après l’ovulation, transformé en glande à progestérone (et œstrogènes).
 - **Effet positif** : déclenchement du pic de LH par les œstrogènes.
 - **HCG** : hormone de la grossesse (test de grossesse).
 - **Hypogonadisme** : insuffisance gonadique.

@@ -20,7 +20,7 @@ indices:
 | --- | --- | --- | --- |
 | Témoin | saline | 8 | follicules matures |
 | Expérience 1 | injection de GnRH | 45 | ovulation observée |
-| Expérience 2 | injection d’œstrogènes à forte dose | 2 | follicules immatures |
+| Expérience 2 | injections quotidiennes d’œstrogènes et de progestérone | 2 | follicules immatures, pas d’ovulation |
 | Expérience 3 | ablation des ovaires | 55 | — |
 
 **Document 3 — Courbes hormonales d’un cycle.**
@@ -47,8 +47,8 @@ indices:
 
 - **Témoin** : LH à $8$ UI/L, ovaires avec follicules matures : référence de base.
 - **Expérience 1** (GnRH) : la LH passe de $8$ à $45$ et une **ovulation** a lieu → la GnRH stimule puissamment l’hypophyse, qui libère la LH déclenchant l’ovulation : preuve de l’effet (1) → (2) → (3).
-- **Expérience 2** (œstrogènes à forte dose) : LH chute à $2$, ovaires immatures → les œstrogènes exercent une **rétroaction négative** sur l’hypophyse : sans LH, le follicule ne mûrit pas.
-- **Expérience 3** (ovariectomie) : LH à $55$ → la rétroaction négative des ovaires a disparu : sans hormones ovariennes, l’hypophyse fonctionne à plein régime (**hypergonadotropie**). Cela prouve que les ovaires freinent bien l’hypophyse.
+- **Expérience 2** (œstrogènes + progestérone en continu) : LH chute à $2$, follicules immatures, pas d’ovulation → ces hormones exercent une **rétroaction négative** sur l’hypothalamus et l’hypophyse : sans FSH ni pic de LH, le follicule ne mûrit pas et n’ovule pas. C’est le principe de la pilule contraceptive.
+- **Expérience 3** (ovariectomie) : LH à $55$ → la rétroaction négative des ovaires a disparu : sans hormones ovariennes, l’hypophyse fonctionne à plein régime (**hypergonadotropie**). Cela prouve que les ovaires freinent bien l’hypophyse. Conclusion : la GnRH stimule l’hypophyse ; les hormones ovariennes la freinent.
 
 **3. Document 3.**
 
@@ -62,9 +62,9 @@ Chez la **femme**, l’activité ovarienne est **cyclique** : follicule → ovul
 
 **5. Gonadotropine.**
 
-Une **gonadotropine** est une hormone hypophysaire qui agit sur les **gonades** : c’est la **FSH** (follicules, spermatogenèse) et la **LH** (ovulation, corps jaune, cellules de Leydig). Le nom indique la cible : *gonado-* (gonade) et *-tropine* (qui attire, qui stimule).
+Une **gonadotropine** est une hormone hypophysaire qui agit sur les **gonades** : c’est la **FSH** (follicules, spermatogenèse) et la **LH** (ovulation, corps jaune, cellules de Leydig). Le nom indique la cible : *gonado-* (gonade) et *-trope* (qui se dirige vers, qui agit sur).
 
-:::methode Ce que le correcteur attend
+:::methode Points clés
 - Les trois niveaux de l’axe toujours nommés dans l’ordre, avec leurs hormones.
 - Chaque expérience du document 2 reliée à un effet (stimulation, rétroaction négative, effet positif).
 - Le mot **rétroaction négative** et l’exception de l’**effet positif** avant l’ovulation.

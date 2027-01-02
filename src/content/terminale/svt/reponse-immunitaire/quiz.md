@@ -178,3 +178,47 @@ Que fait un macrophage après avoir phagocyté un microbe ?
 - [ ] Il se transforme en lymphocyte B
 
 > C'est la présentation de l'antigène, qui déclenche la réponse spécifique.
+
+## Question
+
+Comment un lymphocyte B reconnaît-il l'antigène ?
+
+- [ ] Présenté par le CMH I d'une cellule infectée
+- [x] Directement, sous sa forme entière, grâce à ses anticorps membranaires
+- [ ] Seulement après sa digestion par un LTc
+- [ ] Il ne le reconnaît jamais
+
+> Le LT, lui, ne reconnaît qu'un fragment présenté par une molécule du CMH.
+
+## Question
+
+Pourquoi le VIH affaiblit-il à la fois l'immunité humorale et l'immunité cellulaire ?
+
+- [ ] Parce qu'il détruit les plasmocytes
+- [x] Parce qu'il détruit les LT4, dont les interleukines sont nécessaires aux LB et aux LT8
+- [ ] Parce qu'il détruit les globules rouges
+- [ ] Parce qu'il détruit le complément
+
+> Sans LT4, les clones de LB et de LT8 ne se multiplient plus.
+
+## Question
+
+Quelle différence y a-t-il entre la vaccination et la sérothérapie ?
+
+- [ ] Aucune
+- [x] La vaccination crée une mémoire durable ; la sérothérapie apporte des anticorps tout faits, à effet immédiat mais bref
+- [ ] La sérothérapie est préventive et la vaccination curative
+- [ ] La vaccination apporte des anticorps tout faits
+
+> Le sérum antitétanique est un exemple de sérothérapie.
+
+## Question
+
+Pourquoi un plasmocyte possède-t-il un réticulum endoplasmique très développé ?
+
+- [ ] Pour se déplacer plus vite
+- [x] Parce qu'il fabrique et sécrète une grande quantité d'anticorps, qui sont des protéines
+- [ ] Pour stocker l'oxygène
+- [ ] Pour phagocyter les bactéries
+
+> Sa structure est adaptée à sa fonction de sécrétion.

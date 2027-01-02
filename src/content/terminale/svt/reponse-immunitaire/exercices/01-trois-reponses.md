@@ -24,15 +24,15 @@ Les quatre signes sont la **rougeur**, la **chaleur**, la **douleur** et la **tu
 
 **2. Immunité humorale.**
 
-L’**antigène libre** est reconnu par le récepteur d’un **lymphocyte B** spécifique ; avec l’aide du **LT auxiliaire** (interleukines), le LB est activé et subit une **division clonale** donnant des **plasmocytes** et des **lymphocytes mémoires**. Les plasmocytes sécrètent des milliers d’**anticorps** qui se fixent sur l’antigène : **neutralisation** (le pathogène perd son pouvoir d’entrée), **opsonisation** (marquage facilitant la phagocytose) et activation du **complément** (lyse). L’antigène étant éliminé, la production cesse, mais les mémoires persistent.
+L’**antigène libre**, entier, est reconnu directement par le récepteur (BCR) d’un **lymphocyte B** spécifique : c’est la **sélection clonale**. Stimulé par les **interleukines** du **LT4**, le LB se multiplie (**expansion clonale**) puis se différencie en **plasmocytes** et en **lymphocytes mémoires**. Les plasmocytes sécrètent des milliers d’**anticorps** qui se fixent sur l’antigène : **neutralisation** (le pathogène perd son pouvoir d’entrée), **opsonisation** (marquage facilitant la phagocytose) et activation du **complément** (lyse). L’antigène étant éliminé, la production cesse, mais les mémoires persistent.
 
 **3. Immunité cellulaire.**
 
-La cellule infectée présente des fragments du virus sur ses molécules **CMH I**. Un **lymphocyte T cytotoxique (CD8)** dont le récepteur est spécifique reconnaît cet ensemble ; il reçoit en parallèle l’aide du **LT auxiliaire (CD4)** qui sécrète des **interleukines**. Le LTc est alors activé et se divise : clone d’effecteurs + **mémoires**. Les LTc effecteurs se fixent sur la cellule cible et libèrent de la **perforine** (perforation de la membrane) et des **granzymes** (apoptose) : la cellule infectée **meurt** avec le virus qu’elle contient, qui ne peut donc plus se multiplier.
+La cellule infectée présente des fragments du virus sur ses molécules **CMH I**. Un **LT8** dont le récepteur est spécifique reconnaît cet ensemble ; il reçoit l’aide du **LT4** qui sécrète des **interleukines**. Le LT8 se multiplie, puis le clone se différencie en **LT cytotoxiques** effecteurs et en **mémoires**. Les LTc se fixent sur la cellule cible et libèrent de la **perforine** (perforation de la membrane) et des **granzymes** (apoptose) : la cellule infectée **meurt** avec le virus qu’elle contient, qui ne peut donc plus se multiplier.
 
 **4. Limite des anticorps.**
 
-Tant que le virus est **à l’intérieur** de la cellule, il n’est pas accessible aux anticorps, qui circulent uniquement dans les **humeurs** (plasma, lymphe) : le virus utilise la machinerie de la cellule hors de portée. Seule la destruction de la cellule hôte par le **LTc** (ou la lyse des cellules déjà mortes) peut l’éliminer. C’est pourquoi les infections virales nécessitent les deux branches : anticorps pour les virions libres, LTc pour les cellules infectées.
+Tant que le virus est **à l’intérieur** de la cellule, il n’est pas accessible aux anticorps, qui circulent uniquement dans les **humeurs** (plasma, lymphe) : le virus utilise la machinerie de la cellule hors de portée. Seule la destruction de la cellule hôte par le **LTc** peut l’éliminer. C’est pourquoi les infections virales nécessitent les deux branches : anticorps pour les virions libres, LTc pour les cellules infectées.
 
 **5. Primaire, secondaire et vaccination.**
 

@@ -4,7 +4,7 @@
 | Acteur | Type | Action | Vitesse |
 | --- | --- | --- | --- |
 | Phagocytes (neutrophiles, macrophages) | cellules | phagocytose + présentation de l’antigène | minutes |
-| **Complément** | protéines plasmatiques ($20$) | lyse des bactéries, opsonisation, chimiotactisme | minutes |
+| **Complément** | protéines plasmatiques (une trentaine) | lyse des bactéries, opsonisation, chimiotactisme | minutes |
 | Interférons | protéines | résistance des cellules voisines aux virus | heures |
 | Cellules NK | lymphocytes innés | lyse des cellules infectées/cancéreuses | minutes–heures |
 | Fièvre | réponse générale | freine certains pathogènes, accélère les réactions | heures |
@@ -27,8 +27,8 @@ Le macrophage qui a digéré le pathogène expose des **fragments antigéniques*
 ## L’immunité humorale
 
 :::formule Schéma légendé — cascade humorale
-1. **Antigène libre** + **LB** (récepteur BCR spécifique).
-2. Aide du **LT auxiliaire** (interleukines) si besoin.
+1. **Antigène libre**, entier + **LB** (récepteur BCR spécifique) : sélection clonale.
+2. Aide du **LT4** (interleukines) : amplification.
 3. **Division clonale** → plasmocytes + LB mémoires.
 4. **Plasmocytes** → sécrétion d’**anticorps**.
 5. **Antigène–anticorps** → neutralisation / opsonisation / complément.
@@ -52,9 +52,9 @@ Le macrophage qui a digéré le pathogène expose des **fragments antigéniques*
 
 :::formule Schéma légendé — cascade cellulaire
 1. **Cellule infectée** présente l’antigène sur **CMH I**.
-2. **LTc (CD8)** reconnaît l’ensemble antigène + CMH I.
-3. **LT auxiliaire (CD4)** sécrète les **interleukines** → activation.
-4. **Division clonale** → LTc effecteurs + LTc mémoires.
+2. **LT8 (CD8)** reconnaît l’ensemble peptide + CMH I.
+3. **LT4 (CD4)** sécrète les **interleukines** → amplification.
+4. **Division clonale** puis différenciation → LTc effecteurs + LT8 mémoires.
 5. **Perforine** (perfore la membrane) + **granzymes** (apoptose).
 6. **Lyse de la cellule cible** → élimination du virus avec elle.
 :::
@@ -62,7 +62,7 @@ Le macrophage qui a digéré le pathogène expose des **fragments antigéniques*
 :::formule Comparaison CMH I / CMH II
 | | CMH I | CMH II |
 | --- | --- | --- |
-| Porté par | **toutes** les cellules nucleées | **CPA** uniquement (macrophage, dendritique) |
+| Porté par | **toutes** les cellules nucléées | **CPA** uniquement (macrophage, dendritique) |
 | Présente | antigènes **intracellulaires** (virus, tumeur) | antigènes **captés** de l’extérieur |
 | Active | **LTc (CD8)** | **LT auxiliaire (CD4)** |
 :::
@@ -78,7 +78,7 @@ Le macrophage qui a digéré le pathogène expose des **fragments antigéniques*
 | --- | --- | --- |
 | Contact | premier | suivant |
 | Délai | $7$–$10$ jours | $2$–$3$ jours |
-| Amplitude | faible ($\approx 10$ UI/mL) | élevée ($\approx 200$ UI/mL) |
+| Amplitude (exemple) | faible ($\approx 10$ UI/mL) | élevée ($\approx 200$ UI/mL) |
 | Cellules impliquées | LB naïfs | **lymphocytes mémoires** |
 | Durée | semaines | **années** |
 | Ig dominantes | IgM | **IgG** |
@@ -107,4 +107,5 @@ $$
 - **Neutralisation / opsonisation** : actions des anticorps.
 - **Apoptose** : mort programmée de la cellule cible.
 - **Interleukines** : messagers entre cellules immunitaires.
-- **Amnésie immunitaire** : perte de mémoire (ex. VIH).
+- **Amnésie immunitaire** : perte des lymphocytes mémoires déjà acquis (ex. après une rougeole).
+- **Sérothérapie** : injection d’anticorps tout faits, effet immédiat mais bref.

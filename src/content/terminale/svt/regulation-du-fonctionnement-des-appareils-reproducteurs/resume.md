@@ -51,7 +51,7 @@ $$
 1. Légender un schéma : hypothalamus → GnRH → hypophyse → FSH/LH → gonades.
 2. Relier chaque hormone à sa glande et sa cible (FSH/Sertoli ; LH/Leydig ; LH/ovulation).
 3. Expliquer une flèche en retour : rétroaction négative des hormones sexuelles.
-4. Raisonner « retrait de glande » : retirer l’hypophyse → plus de FSH/LH → gonades inactives.
+4. Raisonner « retrait de glande » : retirer l’hypophyse → plus de FSH/LH → gonades inactives ; retirer les gonades → FSH et LH augmentent (plus de frein).
 5. Pour la femme, placer ovulation et règles sur une courbe hormonale.
 
 :::erreur Les erreurs qui coûtent des points
@@ -67,7 +67,7 @@ $$
 - **GnRH** : gonadotropine-releasing hormone (hypothalamus).
 - **FSH / LH** : gonadotropines (hypophyse).
 - **Androgène / œstrogènes / progestérone** : hormones sexuelles.
-- **Cellules de Sertoli / de Leydig** : soutien des spermatozoïdes / production de testostérone.
+- **Cellules de Sertoli / de Leydig** : soutien des cellules germinales / production de testostérone.
 - **Follicule / corps jaune** : structures ovariennes sécrétant les œstrogènes / la progestérone.
 - **Rétroaction négative / effet positif** : freinage / déclenchement du pic de LH.
 - **Hypogonadisme** : insuffisance de fonction des gonades.

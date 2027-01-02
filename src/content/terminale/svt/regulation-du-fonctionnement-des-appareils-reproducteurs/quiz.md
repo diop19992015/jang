@@ -23,7 +23,7 @@ Quelle hormone déclenche l’ovulation ?
 - [ ] La GnRH
 - [ ] La progestérone
 
-> La croissance folliculaire aboutit à des taux élevés d’**œstrogènes**, qui exercent un **effet positif** sur l’hypophyse et déclenchent un **pic de LH** : celui-ci fait éclater le follicule et libère l’ovule, environ $36$ heures plus tard. La **FSH** fait plutôt grandir le follicule.
+> La croissance folliculaire aboutit à des taux élevés d’**œstrogènes**, qui exercent un **effet positif** sur l’hypophyse et déclenchent un **pic de LH** : celui-ci fait éclater le follicule et libère l’ovocyte, environ $36$ heures après son début. La **FSH** fait plutôt grandir le follicule.
 
 ## Question
 
@@ -178,3 +178,47 @@ Quel caractère sexuel secondaire dépend de la testostérone ?
 - [ ] La taille des pieds à la naissance
 
 > Ces caractères apparaissent à la puberté.
+
+## Question
+
+Chez un jeune animal castré, on greffe un testicule sous la peau, sans connexion nerveuse ; les caractères sexuels se développent. Que conclure ?
+
+- [ ] Le testicule agit par des nerfs
+- [x] Le testicule agit par voie sanguine, grâce à une hormone
+- [ ] La peau produit de la testostérone
+- [ ] Les caractères sexuels ne dépendent pas du testicule
+
+> Une injection de testostérone donne le même résultat.
+
+## Question
+
+Que devient la sécrétion de FSH et de LH après ablation des ovaires ?
+
+- [ ] Elle s'arrête
+- [x] Elle augmente fortement
+- [ ] Elle ne change pas
+- [ ] Elle devient cyclique
+
+> Les hormones ovariennes ne freinent plus l'hypophyse.
+
+## Question
+
+Combien de temps vit le corps jaune en l'absence de grossesse ?
+
+- [ ] Environ 2 jours
+- [x] Environ 12 à 14 jours
+- [ ] Environ 3 mois
+- [ ] Toute la vie
+
+> Sa régression fait chuter la progestérone et déclenche les règles.
+
+## Question
+
+Sur quel principe repose la pilule contraceptive combinée ?
+
+- [ ] L'effet positif des œstrogènes sur la LH
+- [x] La rétroaction négative des œstrogènes et de la progestérone, qui empêche le pic de LH
+- [ ] La destruction des follicules
+- [ ] L'augmentation de la FSH
+
+> Sans pic de LH, il n'y a pas d'ovulation.
