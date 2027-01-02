@@ -19,7 +19,7 @@ prerequis:
 ---
 
 :::remarque Objectif du chapitre
-Savoir mener une **analyse informatique** à partir d’un texte : établir le **dictionnaire des données**, puis construire le **modèle conceptuel des données** (MCD), avec ses entités, ses associations et ses cardinalités. Le chapitre suivant en déduit le modèle logique (MLD).
+Savoir mener une **analyse informatique** à partir d’un texte : établir le **dictionnaire des données**, puis construire le **modèle conceptuel des données** (MCD), avec ses entités, ses associations et ses cardinalités. Le chapitre suivant en déduit le modèle logique (MLD). En 2025, l’analyse informatique de STEG portait sur une compagnie de bus qui gère ses voitures, ses conducteurs et ses destinations : c’est l’exemple suivi ici.
 :::
 
 ## Le système d’information

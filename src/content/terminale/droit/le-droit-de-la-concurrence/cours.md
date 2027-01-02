@@ -19,7 +19,7 @@ prerequis:
 ---
 
 :::remarque Objectif du chapitre
-Savoir reconnaître une pratique anticoncurrentielle ou un acte de concurrence déloyale dans un **cas pratique**, dire quelle autorité saisir et quelles sanctions s’appliquent. Au Sénégal, le texte de référence est la **loi n° 94-63 du 22 août 1994** sur les prix, la concurrence et le contentieux économique, complétée par les règles de concurrence de l’**UEMOA**.
+Savoir reconnaître une pratique anticoncurrentielle ou un acte de concurrence déloyale dans un **cas pratique**, dire quelle autorité saisir et quelles sanctions s’appliquent. En 2025, l’épreuve de droit STEG portait sur un organisateur de combats de lutte qui ne vendait les droits de retransmission qu’à une seule chaîne de télévision (voir l’exercice 1). Au Sénégal, le texte de référence est la **loi n° 94-63 du 22 août 1994** sur les prix, la concurrence et le contentieux économique, complétée par les règles de concurrence de l’**UEMOA**.
 :::
 
 ## La liberté du commerce et ses limites

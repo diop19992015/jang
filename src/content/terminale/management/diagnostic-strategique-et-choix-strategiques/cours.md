@@ -18,7 +18,7 @@ prerequis:
 ---
 
 :::remarque Objectif du chapitre
-Dans une étude de cas, savoir réaliser le **diagnostic stratégique** d’une organisation, identifier ses **stratégies**, puis repérer ses **problèmes de management** et proposer des **solutions**.
+Dans une étude de cas, savoir réaliser le **diagnostic stratégique** d’une organisation, identifier ses **stratégies**, puis repérer ses **problèmes de management** et proposer des **solutions**. Dans le sujet de management STEG de 2025, consacré à Dakar Dem Dikk, le diagnostic valait à lui seul 6 points sur 20 et les stratégies 3 points.
 :::
 
 ## Le diagnostic stratégique

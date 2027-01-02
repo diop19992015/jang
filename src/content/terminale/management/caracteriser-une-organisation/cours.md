@@ -18,7 +18,7 @@ prerequis:
 ---
 
 :::remarque Objectif du chapitre
-En management, on travaille sur une **étude de cas** documentée. Les premières questions demandent souvent de **définir des notions** et de **caractériser l’organisation** : ce chapitre y prépare directement.
+En management, on travaille sur une **étude de cas** documentée (en 2025, en série STEG, elle portait sur Dakar Dem Dikk). Les premières questions demandent souvent de **définir des notions** et de **caractériser l’organisation** : ce chapitre y prépare directement.
 :::
 
 ## Les notions clés
