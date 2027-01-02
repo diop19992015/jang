@@ -25,9 +25,7 @@ $$
 :::
 
 :::formule Potentiel postsynaptique
-$$
-V_{\text{post}} \propto \text{neurotransmetteur libéré} \times \text{récepteurs occupés}
-$$
+Son amplitude augmente avec la quantité de neurotransmetteur libérée et le nombre de récepteurs occupés : elle est **graduelle**.
 - **PPSE** : excitation (dépolarisation).
 - **PPSI** : inhibition (hyperpolarisation).
 - **Sommation** : addition des effets → atteinte du seuil.
@@ -44,7 +42,8 @@ Chaque synapse coûte $0{,}5$ à $2$ ms.
 | Molécule/état | Site | Effet |
 | --- | --- | --- |
 | Curare | récepteur | pas de réponse |
-| Organophosphates | acétylcholinestérase | réponse prolongée |
+| Organophosphorés | acétylcholinestérase | réponse prolongée |
+| Toxine botulique | exocytose | pas de libération, pas de réponse |
 | Moins de récepteurs (myasthénie) | postsynaptique | réponse faible |
 | Hypoxie | métabolisme (ATP) | transmission altérée |
 :::
@@ -61,7 +60,7 @@ Chaque synapse coûte $0{,}5$ à $2$ ms.
 1. Conclure « conduction bloquée » alors que le PA présynaptique est intact : le blocage est synaptique.
 2. Confondre le site d’action du curare (récepteur) et celui des pesticides (enzyme).
 3. Oublier la condition témoin d’un protocole.
-4. Traitée un potentiel postsynaptique comme un potentiel d’action.
+4. Traiter un potentiel postsynaptique comme un potentiel d’action.
 5. Oublier les unités (ms) dans un calcul de latence.
 :::
 

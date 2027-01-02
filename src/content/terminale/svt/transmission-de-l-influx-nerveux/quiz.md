@@ -104,7 +104,7 @@ Qu'est-ce que la myasthénie ?
 
 ## Question
 
-Quel effet ont les organophosphates sur la synapse ?
+Quel effet ont les insecticides organophosphorés sur la synapse ?
 
 - [ ] Ils bloquent les récepteurs
 - [x] Ils inhibent l'acétylcholinestérase, ce qui prolonge l'action de l'acétylcholine
@@ -137,7 +137,7 @@ Quelle est la différence entre sommation spatiale et sommation temporelle ?
 
 ## Question
 
-Que se passe-t-il si un PPSE et un PPSI de même valeur arrivent en même temps ?
+Que se passe-t-il si un PPSE et un PPSI de même amplitude (en valeur absolue) arrivent en même temps sur un neurone au repos ?
 
 - [ ] Un potentiel d'action est toujours déclenché
 - [x] Leurs effets s'annulent et aucun potentiel d'action n'est émis
@@ -178,3 +178,47 @@ Que permet la synapse chimique que ne permet pas la synapse électrique ?
 - [ ] La conduction sans neurotransmetteur
 
 > C'est la base du traitement de l'information par le système nerveux.
+
+## Question
+
+Quel ion déclenche l'exocytose des vésicules dans le bouton présynaptique ?
+
+- [ ] Le sodium
+- [ ] Le potassium
+- [x] Le calcium
+- [ ] Le chlore
+
+> Il entre par des canaux voltage-dépendants ouverts par l'arrivée du PA.
+
+## Question
+
+Quel mouvement d'ions produit un PPSI ?
+
+- [ ] Une entrée de sodium
+- [x] Une entrée d'ions chlorure, qui hyperpolarise la membrane
+- [ ] Une entrée de calcium
+- [ ] Une sortie de chlorure
+
+> Un PPSE, lui, résulte surtout d'une entrée de sodium.
+
+## Question
+
+Où le neurone postsynaptique fait-il la somme des PPSE et des PPSI ?
+
+- [ ] Dans les dendrites seulement
+- [x] Au cône d'émergence de l'axone, où naît le potentiel d'action
+- [ ] Dans la gaine de myéline
+- [ ] Dans la fente synaptique
+
+> Si le seuil y est atteint, un PA part sur l'axone.
+
+## Question
+
+Comment agit la toxine botulique ?
+
+- [ ] Elle bloque les récepteurs à l'acétylcholine
+- [x] Elle empêche l'exocytose, donc la libération d'acétylcholine
+- [ ] Elle inhibe l'acétylcholinestérase
+- [ ] Elle accélère la conduction
+
+> L'ACh est absente de la fente : la paralysie est flasque.

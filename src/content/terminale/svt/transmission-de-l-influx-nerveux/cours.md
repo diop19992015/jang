@@ -11,8 +11,8 @@ objectifs:
   - Facteurs qui influencent la transmission
 ---
 
-:::remarque À quoi ça sert au BAC S1/S3 ?
-En S1 et S3, ce chapitre est souvent traité sous l’angle **quantitatif et expérimental** : on vous demande d’interpréter des courbes de potentiel postsynaptique, de calculer une latence, ou de déterminer l’origine d’un trouble à partir d’un protocole de pharmacologie synaptique. Les bases (structure, sens unique, neurotransmetteurs) sont les mêmes que pour la série S2/S4/S5, mais l’analyse de documents doit être plus rigoureuse : chaque conclusion doit s’appuyer sur une mesure.
+:::remarque Objectif du chapitre
+Ce chapitre aborde la transmission synaptique sous l’angle **quantitatif et expérimental** : interpréter des enregistrements de potentiels postsynaptiques, calculer une latence, localiser l’action d’une substance à partir d’un protocole. Chaque conclusion doit s’appuyer sur une mesure comparée à un témoin.
 :::
 
 ## Les jonctions entre neurones
@@ -39,20 +39,22 @@ L’espace permet une étape **chimique** : c’est ce qui rend possible l’int
 ### Détail moléculaire
 
 :::methode Les cinq étapes, avec les mesures associées
-1. **Arrivée de l’influx** → enregistrement d’un PA présynaptique (mesure A).
-2. **Ouverture des canaux $Ca^{2+}$** → entrée de calcium (mise en évidence par traceurs radioactifs $^{45}$Ca).
-3. **Exocytose** → libération du neurotransmetteur (dosage dans la fente).
-4. **Fixation** → potentiel postsynaptique (mesure B) : déviation graduelle.
-5. **Arrêt** → dégradation par enzyme ou recapture (mesure de la durée de la réponse).
+1. **Arrivée de l’influx** dans le bouton terminal → enregistrement d’un PA présynaptique (mesure A).
+2. **Ouverture des canaux $Ca^{2+}$** voltage-dépendants → entrée de calcium (mise en évidence par du $^{45}$Ca radioactif ou des marqueurs fluorescents).
+3. **Exocytose** des vésicules → libération du neurotransmetteur dans la fente (dosage dans la fente).
+4. **Fixation** sur des **récepteurs-canaux** de la membrane postsynaptique → ouverture de canaux ioniques : entrée de $Na^+$ (dépolarisation, **PPSE**) ou entrée de $Cl^-$ (hyperpolarisation, **PPSI**) → potentiel postsynaptique (mesure B), graduel.
+5. **Arrêt** → dégradation par une enzyme (l’acétylcholinestérase coupe l’ACh en choline et acétate, la choline étant recaptée) ou recapture du neurotransmetteur (mesure de la durée de la réponse).
 :::
 
 :::formule Potentiel postsynaptique
-$$
-V_{\text{post}} = f(\text{quantité de neurotransmetteur} \times \text{récepteurs occupés})
-$$
-- **PPSE** : dépolarisation, tend vers le seuil.
+L’amplitude du potentiel postsynaptique augmente avec la **quantité de neurotransmetteur** libérée et le nombre de **récepteurs** occupés ; elle est donc **graduelle**, contrairement au PA.
+- **PPSE** : dépolarisation, rapproche du seuil.
 - **PPSI** : hyperpolarisation, éloigne du seuil.
-- Plus la fréquence de stimulation est élevée, plus la sommation est importante.
+- Plus la fréquence des PA présynaptiques est élevée, plus il y a de neurotransmetteur libéré et plus la sommation est importante : le **codage en fréquence** du PA devient un **codage en concentration** de neurotransmetteur.
+:::
+
+:::remarque Le neurone intégrateur
+Un neurone reçoit des milliers de synapses, excitatrices et inhibitrices. Il fait la **somme algébrique** des PPSE et des PPSI, au niveau du **cône d’émergence** de l’axone (sommation spatiale et temporelle). Si le seuil y est atteint, un PA naît et part sur l’axone ; sinon, rien n’est transmis.
 :::
 
 :::exemple Lire une courbe de latence
@@ -90,8 +92,8 @@ Stimulation à $t = 0$ ; PA présynaptique à $0{,}5$ ms ; réponse postsynaptiq
 
 ## Ce qu’il faut retenir
 
-- Deux types de jonctions : **chimique** (champ, intégration) et **électrique** (rapide, synchronisation).
+- Deux types de jonctions : **chimique** (un peu plus lente, permet l’intégration) et **électrique** (très rapide, synchronisation).
 - La transmission chimique suit cinq étapes : influx → $Ca^{2+}$ → exocytose → fixation → réponse, puis arrêt du signal.
-- Le potentiel postsynaptique est **graduel** : son amplitude dépend de la quantité de neurotransmetteur et des récepteurs occupés.
+- Le potentiel postsynaptique est **graduel** : son amplitude dépend de la quantité de neurotransmetteur et des récepteurs occupés ; le neurone postsynaptique fait la somme des PPSE et des PPSI au cône d’émergence.
 - La latence synaptique ($0{,}5$–$2$ ms) s’additionne à chaque passage : base des différences de rapidité entre réflexes et réponses conscientes.
 - Toute conclusion expérimentale se fait **par comparaison au témoin** et en localisant le site d’action.

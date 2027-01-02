@@ -46,4 +46,4 @@ Le **curare** : il se fixe sur les récepteurs nicotiniques à l’acétylcholin
 
 **5. Latence plus longue.**
 
-Si le message doit traverser plusieurs synapses en série (chaîne de neurones intermédiaires dans une voie sensitive), chaque passage ajoute environ $2$ ms : avec trois synapses, la latence totale sera d’environ $6$ ms. C’est pourquoi les réflexes spinaux, qui comportent moins de synapses, sont plus rapides que les réponses conscientes qui empruntent le cerveau.
+Si le message doit traverser plusieurs synapses en série (chaîne de neurones intermédiaires dans une voie sensitive), chaque passage ajoute environ $2$ ms : avec trois synapses, la latence synaptique totale sera d’environ $6$ ms, à laquelle s’ajoute le temps de conduction dans les fibres. C’est pourquoi les réflexes spinaux, qui comportent moins de synapses, sont plus rapides que les réponses conscientes qui empruntent le cerveau.
