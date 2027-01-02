@@ -20,6 +20,8 @@ indices:
 | Kenya | 2 099 | 0,575 |
 | Burkina Faso | 833 | 0,449 |
 
+*(Données arrondies rassemblées pour l'exercice, d'après la Banque mondiale et le PNUD.)*
+
 **Document 2** : Le revenu réel moyen des pays les plus riches est bien plus élevé que celui des pays les plus pauvres ; l'inégalité porte aussi sur l'état de santé et le degré d'instruction. La persistance de ces écarts traduit l'incapacité des systèmes économiques à engendrer un développement pour tous.
 
 **Consignes** :

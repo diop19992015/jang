@@ -45,4 +45,70 @@ Le déplacement de l'Inde vers l'Asie :
 - [ ] a atteint 14 cm/an et continue à cette vitesse.
 - [ ] n'a jamais dépassé 5 cm/an.
 
-> Le graphique montre un maximum d'environ 14 cm/an vers −65 Ma, puis un ralenti jusqu'à 4 cm/an **stabilisés jusqu'à aujourd'hui** : la vitesse reste non nulle, ce qui explique l'activité sismique et la surrection actuelle de l'Himalaya.
+> Le graphique montre un maximum d'environ 14 cm/an vers −65 Ma, puis un ralentissement jusqu'à environ 4 cm/an, **stable jusqu'à aujourd'hui** : la vitesse reste non nulle, ce qui explique l'activité sismique et la surrection actuelle de l'Himalaya.
+
+## Question
+
+Comment appelle-t-on la dégradation incomplète du glucose en l'absence de dioxygène ?
+
+- [ ] La respiration
+- [x] La fermentation
+- [ ] La digestion
+- [ ] La photosynthèse
+
+> La fermentation dégrade le glucose sans dioxygène, de façon incomplète, et libère peu d'énergie. La respiration le dégrade complètement en dioxyde de carbone et en eau, grâce au dioxygène.
+
+## Question
+
+Comment appelle-t-on la variation du diamètre de la pupille selon l'intensité de la lumière ?
+
+- [ ] L'accommodation
+- [ ] La myopie
+- [x] La diaphragmation
+- [ ] La vergence
+
+> La pupille se rétrécit en lumière forte et s'agrandit dans l'obscurité : c'est la diaphragmation, un réflexe. L'accommodation est la déformation du cristallin pour voir net de près.
+
+## Question
+
+Quels organes forment l'encéphale ?
+
+- [x] Le cerveau, le cervelet et le bulbe rachidien
+- [ ] Le cerveau et la moelle épinière
+- [ ] Le cervelet et les nerfs
+- [ ] Le cerveau seulement
+
+> L'encéphale, logé dans la boîte crânienne, comprend le cerveau, le cervelet et le bulbe rachidien. Avec la moelle épinière, il forme le système nerveux central.
+
+## Question
+
+Que forment les anticorps anti-T₁ en se fixant sur les molécules de toxine T₁ ?
+
+- [ ] Des cellules mémoire
+- [x] Des complexes antigène-anticorps, qui neutralisent la toxine
+- [ ] De nouvelles toxines
+- [ ] Des anticorps anti-T₂
+
+> L'anticorps se fixe spécifiquement sur son antigène : le complexe antigène-anticorps ainsi formé neutralise la toxine, qui est ensuite éliminée.
+
+## Question
+
+Quelle chaîne de montagnes est née de la collision entre l'Inde et l'Asie ?
+
+- [ ] Les Alpes
+- [ ] Les Andes
+- [x] L'Himalaya
+- [ ] L'Atlas
+
+> L'Inde s'est rapprochée de l'Asie en fermant l'océan qui les séparait (subduction), puis les deux continents sont entrés en collision : c'est l'origine de l'Himalaya, qui s'élève encore aujourd'hui.
+
+## Question
+
+La vitesse de l'Inde a atteint environ 14 cm/an vers −65 Ma et vaut environ 4 cm/an aujourd'hui. Combien de fois plus vite allait-elle au maximum ?
+
+- [ ] 10 fois
+- [x] 3,5 fois
+- [ ] 56 fois
+- [ ] 2 fois
+
+> $\dfrac{14}{4}=3{,}5$ : l'Inde s'est fortement ralentie depuis le début de la collision, mais sa vitesse n'est pas nulle.

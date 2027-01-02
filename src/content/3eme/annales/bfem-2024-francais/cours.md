@@ -43,7 +43,7 @@
 9. Fais l'analyse logique de la phrase : « Je connais des gens qui n'hésiteraient pas à dire qu'on ne s'occupe pas de toi parce que tu n'as plus de mère. » *(4 pts)*
 10. « Mame multiplia mes amulettes pour assurer ma protection dans cette nouvelle ville et me fit des recommandations jusqu'à la dernière minute. » Réécris la phrase en mettant les verbes au plus-que-parfait de l'indicatif. *(2 pts)*
 
-*Corrigé des exercices 1 à 3 : voir la seconde partie, « Corrigés — Sujet 2024 ».*
+*Corrigé : voir la seconde partie, « Corrigé du BFEM 2024 ».*
 
 ---
 
@@ -67,6 +67,8 @@
 
 ### Texte — corrigé
 
+Les questions portent sur l'extrait 2 (Nafissatou Diallo). Quelques points d'orthographe à retenir de l'extrait 1 :
+
 - *s'étaient déjà écoulées* : accord du participe avec le sujet « trois années » (verbe pronominal).
 - *je la soulevai* : passé simple, 1ʳᵉ personne du singulier, terminaison *-ai*.
 - *se vautraient* : imparfait, verbe pronominal en *-ent* muet.
@@ -74,23 +76,33 @@
 - *bercé* : participe passé employé sans auxiliaire, épithète détachée de « Bassam ».
 - *se brisaient sur la grève* : « grève » (rivage) à ne pas confondre avec « grève » (arrêt de travail).
 
-**1)** La narratrice est la petite-fille de Mame ; la tante Fodé est une cousine de son père ; Samba est un proche établi à Saint-Louis. Lien de parenté : lignée familiale du côté paternel.
+**1)** Tous les liens passent par le père de la narratrice :
+
+- **Mame** est sa grand-mère paternelle (« Mame, mère de mon père ») : la narratrice est sa petite-fille ;
+- **la tante Fodé** est une cousine de son père ;
+- **Samba** est son père (« Ton père a grandi à Saint-Louis… Samba y est très connu ») ;
+- **« sa femme »** est l'épouse de son père, c'est-à-dire la belle-mère de la narratrice, qui « n'a plus de mère ».
 
 **2)** Passages : « Elle fit frire pour moi du poisson à emporter » et « Elle avait rempli mon panier de fruits et de bouteilles de limonade » (ou : une valise neuve, une garde-robe renouvelée).
 
 **3)** Titre possible : « Le départ pour Saint-Louis ».
 
-**4)** « Recommandations » : dérivation par le préfixe **re-** et le suffixe **-ation** sur le verbe *commander / recommander*.
+**4)** « Recommandations » est un mot **dérivé** : radical du verbe *recommander* + suffixe **-ation** (qui forme des noms), au pluriel. *Recommander* est lui-même formé du préfixe **re-** et de *commander*.
 
-**5)** Paronyme de « natale » : **fatale** (ou *natal*).
+**5)** Paronyme de « natale » : **fatale** (ou *nasale*).
 
 **6)** « N'avoir pas la langue dans la poche » : parler franchement, sans retenue. « Faire pauvre figure » : donner une mauvaise image de soi, sembler démuni.
 
-**7)** « accompagnée » : participe passé, attribut du sujet « j' » ; « première » : adjectif, épithète de « fois » ; « ma » : déterminant possessif, complément du nom « protection » ; « me » : pronom personnel, COI de « fit ».
+**7)** Le sujet souligne des mots que la source ne précise pas ; exemples d'analyses : « de ma tante Fodé » : groupe nominal prépositionnel, complément d'agent de « étais accompagnée » (verbe au passif) ; « première » : adjectif numéral ordinal, épithète de « fois » ; « ma » (*ma protection*) : déterminant possessif, détermine le nom « protection » ; « me » (*me fit des recommandations*) : pronom personnel, COI de « fit » (= fit des recommandations **à moi**) ; « des recommandations » : groupe nominal, COD de « fit ».
 
-**8)** « Mame disait que **son père** avait grandi à Saint-Louis. »
+**8)** « Mame disait que **mon père avait grandi** à Saint-Louis. » La narratrice rapporte des paroles qui lui étaient adressées : *ton* devient *mon* ; le passé composé *a grandi* devient le plus-que-parfait *avait grandi*. (Si l'on rapporte la scène de l'extérieur, on écrit : « Mame disait que le père de la fillette avait grandi à Saint-Louis. »)
 
-**9)** Proposition principale « Je connais des gens », subordonnée relative « qui n'hésiteraient pas à dire », subordonnée complétive COD « qu'on ne s'occupe pas de toi », subordonnée circonstancielle de cause « parce que tu n'as plus de mère ».
+**9)** Quatre propositions :
+
+- « Je connais des gens » : proposition **principale** ;
+- « qui n'hésiteraient pas à dire » : subordonnée **relative**, complément de l'antécédent « gens » ;
+- « qu'on ne s'occupe pas de toi » : subordonnée **complétive** (conjonctive), COD de « dire » ;
+- « parce que tu n'as plus de mère » : subordonnée **circonstancielle de cause**, complément de « s'occupe ».
 
 **10)** « Mame **avait multiplié** mes amulettes pour assurer ma protection dans cette nouvelle ville et m'**avait fait** des recommandations jusqu'à la dernière minute. »
 

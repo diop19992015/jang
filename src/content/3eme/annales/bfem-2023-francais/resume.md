@@ -30,7 +30,7 @@ $$
 
 1. **Qui parle ?** → la narratrice, à la première personne.
 2. **Quels sentiments ?** → toujours accompagnés d'un **indice textuel**.
-3. **Quel titre ?** → une phrase-clé du texte (« l'examen de la peur »).
+3. **Quel titre ?** → un groupe nominal court qui résume l'idée principale (« Le jour de l'examen »).
 4. **Quelle langue ?** → nature-fonction, analyse logique, modes et temps.
 
 ## Les 5 outils de grammaire du sujet 2023
@@ -41,10 +41,10 @@ $$
 - **Passé simple** : *j'écrivis* (1ʳᵉ pers. : *-is*).
 - **Conditionnel présent** : *j'écrirais* (base du futur + *-ais*).
 
-| Temps | Base | Forme |
+| Temps | Radical | Forme |
 | --- | --- | --- |
-| Passé simple | écri- | j'écrivis |
-| Conditionnel présent | écri-rais | j'écrirais |
+| Passé simple | écriv- + *-is* | j'écrivis |
+| Conditionnel présent | écrir- + *-ais* | j'écrirais |
 
 ## Erreurs classiques
 
@@ -52,4 +52,4 @@ $$
 - Confondre *dont* (pronom relatif) et *où*.
 - Oublier la proposition participiale à l'analyse logique (« mon destin scellé »).
 - Écrire « J'écrirai » (futur) au lieu de « J'écrirais » (conditionnel).
-- Donner deux mots de famille avec le **même** radical exact au lieu de deux membres différents.
+- Donner une autre forme du même verbe (*invalidait*) au lieu de deux **mots différents** de la famille (*valide*, *validité*).

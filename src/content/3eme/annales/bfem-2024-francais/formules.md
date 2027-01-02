@@ -36,15 +36,15 @@ $$
 
 | Règle | Formule | Exemple repris du corrigé |
 | --- | --- | --- |
-| Discours indirect | **dire que** + temps reculés + pronoms adaptés | *Mame disait que son père avait grandi à Saint-Louis.* |
+| Discours indirect | **dire que** + temps reculés + pronoms adaptés | *Mame disait que mon père avait grandi à Saint-Louis.* |
 | Analyse logique | principale + relative + complétive + cause | *Je connais des gens / qui n'hésiteraient pas à dire / qu'on ne s'occupe pas de toi / parce que tu n'as plus de mère* |
-| Plus-que-parfait | avoir/être au plus-que-parfait + participe | *Mame **avait multiplié** mes amulettes* |
+| Plus-que-parfait | avoir/être à l'imparfait + participe passé | *Mame **avait multiplié** mes amulettes* |
 | Passé simple irrégulier | faire → fit | *elle **fit** frire du poisson* |
 | Préfixe + suffixe | re- + -ation | ***re**commandations* (sur *commander*) |
 
 ## 5. Vocabulaire de référence du sujet
 
-- Paronyme : *natale / fatale*.
+- Paronymes : *natale / fatale*, *natale / nasale*.
 - Expression idiomatique : *n'avoir pas la langue dans la poche* = parler franchement.
 - Expression idiomatique : *faire pauvre figure* = donner une mauvaise image de soi.
 - Homonyme à ne pas confondre : *grève* (rivage) / *grève* (arrêt du travail).

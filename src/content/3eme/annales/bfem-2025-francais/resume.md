@@ -26,7 +26,7 @@ $$
 \text{Sujet 2} = \text{Pourquoi} \rightarrow \text{Conséquences} \rightarrow \text{Que faire}
 $$
 
-Connecteurs : *tout d'abord*, *en effet*, *par conséquence*, *pour remédier à cela*, *en définitive*.
+Connecteurs : *tout d'abord*, *en effet*, *par conséquent*, *pour remédier à cela*, *en définitive*.
 
 ## Analyser un texte : la méthode en 4 lectures
 
@@ -39,7 +39,7 @@ Connecteurs : *tout d'abord*, *en effet*, *par conséquence*, *pour remédier à
 
 - **Forme impersonnelle** : *il y avait* (sans sujet déterminé).
 - **Mise en relief** : antéposition du C.C. (*Avec l'hivernage…*) **ou** *C'est… que*.
-- **Analyse logique** : subordonnée de temps + trois juxtaposées.
+- **Analyse logique** : trois propositions indépendantes, l'une coordonnée par *et*, l'autre juxtaposée (*Dès les premières pluies* n'est qu'un complément, sans verbe).
 - **Passé simple / conditionnel** : *bercèrent* / *berceraient*.
 
 | Verbe | Imparfait | Passé simple | Conditionnel présent |
@@ -52,5 +52,5 @@ Connecteurs : *tout d'abord*, *en effet*, *par conséquence*, *pour remédier à
 - Oublier l'outil de comparaison ou le point de comparaison au tableau.
 - Prendre *il y avait* pour une forme personnelle.
 - Confondre antéposition d'un C.C. (pas de mot introducteur) et *C'est… que*.
-- Compter une seule proposition là où il y a trois verbes conjugués juxtaposés.
-- Écrire *bercerent* (un seul « c ») au passé simple : c'est **bercèrent**.
+- Compter un complément sans verbe (*Dès les premières pluies*) comme une proposition.
+- Écrire *berçèrent* : devant *e*, le *c* ne prend pas de cédille (*ils bercèrent*, mais *il berça*).

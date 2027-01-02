@@ -21,7 +21,7 @@
 | --- | --- |
 | 1870 | Défaite française face à l'Allemagne |
 | 1895 | Création de l'AOF (gouverneur général à Dakar) |
-| 1904 | Lord Lugard et l'*indirect rule* au Nigeria |
+| 1900-1922 | Lord Lugard applique l'*indirect rule* au Nigeria, puis le théorise (*The Dual Mandate*, 1922) |
 | 1946 | RDA ; Union française |
 | 1948 | BDS de Senghor |
 | 1955 | Conférence de Bandung (29 pays) |
@@ -40,4 +40,4 @@
 - Donner deux causes de même nature alors que la consigne demande « de nature différente ».
 - Oublier que l'administration indirecte britannique s'appuie sur les **chefs traditionnels** sous contrôle d'un résident.
 - Dans la consigne 3, se contenter de décrire Bandung sans analyser son **impact en Afrique noire**.
-- Écrire « Bandoeng » et « Bandung » sans les rattacher à la même conférence d'avril 1955.
+- Ne pas reconnaître que « Bandoeng » (graphie ancienne, employée par le sujet) et « Bandung » désignent la même conférence d'avril 1955.

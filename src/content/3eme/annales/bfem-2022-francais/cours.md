@@ -40,7 +40,7 @@ D'après Mame Younouss Dieng, *L'ombre en feu*, 1997, pages 91-92.
    a) Indique le mode et le temps du verbe de la phrase. *(2 pts)*
    b) Réécris la phrase en mettant le verbe au passé simple puis au passé antérieur. *(2 pts)*
 
-*Corrigé des exercices 1 à 2 : voir la seconde partie, « Corrigés — Sujet 2022 ».*
+*Corrigé : voir la seconde partie, « Corrigé du BFEM 2022 ».*
 
 ---
 
@@ -48,9 +48,9 @@ D'après Mame Younouss Dieng, *L'ombre en feu*, 1997, pages 91-92.
 
 ### Sujet 1 — corrigé (plan détaillé)
 
-**I. La résignation :** certains personnages secondaires de *Vol de nuit* doutent et voudraient renoncer face au danger et à la fatigue ; dans *Une si longue lettre*, Aïssatou pourrait sembler se résigner un temps à la seconde épouse imposée avant de finalement partir.
+**I. La résignation :** dans *Vol de nuit*, l'épouse du pilote Fabien attend, impuissante, et finit par accepter la disparition de son mari ; dans *Une si longue lettre*, Ramatoulaye accepte d'abord en silence le second mariage de Modou et choisit de rester, au nom de la foi et de la tradition ; Jacqueline, trompée par son mari, sombre dans la dépression.
 
-**II. La lutte :** Rivière incarne la volonté de ne jamais céder, au nom du devoir et du progrès ; Ramatoulaye choisit de rester et de se battre seule pour ses enfants plutôt que de sombrer dans le désespoir.
+**II. La lutte :** Rivière incarne la volonté de ne jamais céder, au nom du devoir et du progrès de l'aviation, et Fabien se bat jusqu'au bout contre l'orage ; Aïssatou refuse la seconde épouse imposée à Mawdo par sa mère, divorce, reprend ses études et devient interprète ; Ramatoulaye elle-même finit par lutter : elle élève seule ses douze enfants et refuse d'épouser Tamsir puis Daouda Dieng.
 
 **III. Position personnelle :** la lutte, même difficile, est plus digne et plus féconde que la résignation, car elle seule permet de transformer l'épreuve en dépassement de soi ; nuancer toutefois : une résignation lucide et temporaire peut parfois précéder un sursaut de lutte.
 
@@ -71,16 +71,16 @@ D'après Mame Younouss Dieng, *L'ombre en feu*, 1997, pages 91-92.
 
 **4)** Nom : **douceur**. Verbe : **adoucir**. Adverbe : **doucement**.
 
-**5)** Homonyme de « coup » : **coût** (ou *cou*). Paronyme de « rire » : **livre** (ou *tire*). Antonyme de « gai » : **triste**.
+**5)** Homonyme de « coup » : **coût** (ou *cou*). Paronyme de « rire » : **lire** (ou *rive*). Antonyme de « gai » : **triste**.
 
-**6)** « désolation » : nom commun, attribut/COD de « avait pris un air de » ; « tout » : pronom indéfini, sujet de « se taisait » ; « la faim » : groupe nominal, complément circonstanciel de cause (« vaincues par la faim »).
+**6)** Exemples de mots qu'on peut analyser : « désolation » : nom commun, complément du nom « air » (« un air de désolation ») ; « tout » : pronom indéfini, sujet de « se taisait » ; « la faim » : groupe nominal, complément d'agent du participe « vaincues » (« vaincues par la faim »).
 
 **7)** Mise en relief par le **présentatif** : « Ce sont les coups de pilon qui étaient devenus rares. »
 
-**8)** Cause : « Comme les récoltes avaient été maigres, la sécheresse sévissait. » Conséquence : « La sécheresse sévissait si bien que les récoltes avaient été maigres. »
+**8)** La sécheresse est la cause, les maigres récoltes la conséquence. Cause : « Les récoltes avaient été maigres **parce que** la sécheresse sévissait. » Conséquence : « La sécheresse sévissait **si bien que** les récoltes avaient été maigres. »
 
 **9) a)** **Plus-que-parfait de l'indicatif**.
-**b)** Passé simple : « Les vacances au village **perdirent** leur charme d'antan. » Passé antérieur : « Quand les vacances au village **eurent perdu** leur charme d'antan… »
+**b)** Passé simple : « Les vacances au village **perdirent** leur charme d'antan. » Passé antérieur : « Les vacances au village **eurent perdu** leur charme d'antan. » (Ce temps s'emploie surtout dans une subordonnée : « Quand les vacances **eurent perdu** leur charme, Kura cessa de venir. »)
 
 ---
 

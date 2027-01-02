@@ -38,12 +38,12 @@ $$
 
 | Règle | Formule | Exemple repris du corrigé |
 | --- | --- | --- |
-| Proposition participiale | gérondif / participe détaché | *mon destin scellé, je rendis ma feuille* |
+| Proposition participiale | sujet propre + participe, détachés | *mon destin scellé, je rendis ma feuille* |
 | Analyse logique | subordonnée + principales coordonnées | *Quand tout fut terminé* (temps) / *je rendis… et sortis…* (principales) |
 | Infinitif | forme non conjuguée | *J'écrivais* → **écrire** |
 | Passé simple | 1ʳᵉ pers. *-is* | *J'**écrivis**, craintive…* |
 | Conditionnel présent | futur + *-ais* | *J'**écrirais**, craintive…* |
-| Prénom / relatif | **dont** = de + nom | *Deux maîtres **dont** j'ignorais la provenance* |
+| Pronom relatif *dont* | **dont** remplace un complément en *de* | *Deux maîtres **dont** j'ignorais la provenance* (= la provenance **de ces maîtres**) |
 
 ## 5. Vocabulaire de référence du sujet
 

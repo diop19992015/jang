@@ -23,13 +23,13 @@ a) Écris le système d'inéquations correspondant. *(1 pt)*
 
 b) Résous-le graphiquement et donne, pour $x=10$, les valeurs possibles de $y$. *(1,5 pt)*
 
-**3. Pyramide.** Une pyramide régulière $SABC$ de sommet $S$ a une base carrée $ABC$ ($A$, $B$, $C$ sont trois sommets consécutifs du carré) ; sa hauteur mesure $h=9$ dm et son volume $V_1=54$ dm³. Une section parallèle à la base donne un carré de côté 3 dm.
+**3. Pyramide.** Une pyramide régulière $SABCD$ de sommet $S$ a une base carrée $ABCD$ ; sa hauteur mesure $h=9$ dm et son volume $V_1=54$ dm³. Une section parallèle à la base donne un carré de côté 3 dm.
 
 a) Calcule l'aire de la base et son côté $a$. *(1 pt)*
 
 b) Détermine le coefficient de réduction $k$ de la section. *(0,5 pt)*
 
-c) Calcule le volume du petit cône enlevé au-dessus de la section. *(1 pt)*
+c) Calcule le volume de la petite pyramide enlevée au-dessus de la section. *(1 pt)*
 
 d) Calcule le volume du tronc obtenu. *(1 pt)*
 
@@ -79,7 +79,7 @@ $$
 k=\frac{3}{3\sqrt2}=\frac{1}{\sqrt2}=\frac{\sqrt2}{2}\approx0{,}707
 $$
 
-**c)** Le petit cône enlevé est la réduction de la pyramide de rapport $k$ :
+**c)** La petite pyramide enlevée est la réduction de la grande pyramide de rapport $k$ :
 
 $$
 V_{\text{petit}}=k^3V_1=\left(\frac{\sqrt2}{2}\right)^3\times54=\frac{2\sqrt2}{8}\times54=\frac{\sqrt2}{4}\times54=13{,}5\sqrt2\approx19{,}09\ \text{dm}^3

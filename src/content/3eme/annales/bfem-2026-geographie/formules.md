@@ -6,7 +6,7 @@
 
 | Sujet | Répartition |
 | --- | --- |
-| **A — Dissertation** | notée sur **20 points** : avantages (~10) + inconvénients (~10), le plaidoyer étant attendu en troisième partie |
+| **A — Dissertation** | notée sur **20 points** ; répartition indicative (non officielle) : introduction et conclusion (~3), deux avantages (~5), deux inconvénients (~5), plaidoyer (~7) |
 | **B — Commentaire** | définitions **6 pts** · diagramme + interprétation **7 pts** · impacts + analyse **7 pts** |
 
 ## 2. Le diagramme à barres (convention BFEM)
@@ -63,6 +63,6 @@ $$
 
 ## 6. Repères de contenu à citer
 
-- **CDP** : Commission Nationale de Protection des Données Personnelles (Sénégal).
+- **CDP** : Commission de protection des données personnelles, autorité administrative indépendante créée au Sénégal par la loi du 25 janvier 2008 sur les données à caractère personnel.
 - Polluants du charbon : **CO₂** (climat), **SO₂** et **NOₓ** (pluies acides), **particules fines** (santé).
 - Eau : refroidissement des centrales + traitement des matières premières → pression sur les ressources locales.

@@ -28,11 +28,11 @@
 3. **Dilution** : le soluté ne se perd pas → $C_1V_1=C_2V_2$.
 4. **Équivalence** : à la neutralisation, $n(\text{acide})=n(\text{base})$.
 
-**Piges du sujet** : 500 mL = 0,5 L (pas 500 !) ; $M(\text{NaOH})=40$ g/mol ; dilution au cinquième → $1{,}5\times\frac{10}{50}=0{,}3$ mol/L.
+**Résultats à retenir** : 500 mL = 0,5 L (pas 500 !) ; $M(\text{NaOH})=40$ g/mol ; dilution au cinquième → $1{,}5\times\frac{10}{50}=0{,}3$ mol/L.
 
 ## Optique — à ne pas confondre
 
-| Defaut | Position de l'image | Correction |
+| Défaut | Position de l'image | Correction |
 | --- | --- | --- |
 | Myopie | **en avant** de la rétine | lentille **divergente** |
 | Hypermétropie | **en arrière** de la rétine | lentille **convergente** |

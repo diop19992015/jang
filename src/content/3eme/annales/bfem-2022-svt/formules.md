@@ -15,7 +15,7 @@ La partie II compte deux exercices de valeur égale : traite-les dans l'ordre et
 
 ## 2. Repères de cours mobilisés
 
-### Respiration et digestion
+### Respiration et échanges gazeux
 
 - **Fermentation** : dégradation incomplète du glucose **sans** dioxygène (anaérobie) — faible rendement.
 - **Respiration** : dégradation complète du glucose avec dioxygène, mitochondries, $\mathrm{CO_2 + H_2O}$.
@@ -33,7 +33,7 @@ $$
 $$
 
 - Si le glucose « passe du néphron vers le sang » : c'est la **réabsorption** (pas l'excrétion).
-- **Artère** : amène le sang riche en dioxygène du cœur vers les organes (le sang part du cœur par les artères, quel que soit le sens d'enrichissement).
+- **Artère** : vaisseau qui part du cœur. L'aorte et ses branches amènent le sang riche en dioxygène aux organes, comme le muscle ; l'artère pulmonaire, elle, conduit du sang pauvre en dioxygène vers les poumons.
 
 ### Immunité — les 4 mots-clés
 

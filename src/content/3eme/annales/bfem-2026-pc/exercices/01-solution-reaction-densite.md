@@ -63,4 +63,4 @@ $$
 d = \frac{M(\mathrm{CO_2})}{M_{\text{air}}} = \frac{44}{29} \approx 1{,}52
 $$
 
-Le $\mathrm{CO_2}$ est donc **1,52 fois plus dense que l'air** : il se dépose au fond des bocaux (ce qui l'a d'ailleurs d'abord fait passer pour un gaz « lourd » dans les cours de physique).
+Le $\mathrm{CO_2}$ est donc **environ 1,5 fois plus dense que l'air** : il a tendance à s'accumuler dans les parties basses (fond des bocaux, caves, puits).

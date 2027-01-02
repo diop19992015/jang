@@ -27,7 +27,7 @@
 3. **Lire les coefficients** : $n(\text{Al}_2\text{O}_3)=\dfrac{n(\text{Al})}{2}=0{,}1$ mol ; $n(\text{O}_2)=\dfrac34 n(\text{Al})=0{,}15$ mol.
 4. **Masse ou volume** : $m=nM$ et $V=n\times V_m$ avec $V_m=25$ L/mol.
 
-**Piges du sujet** : $M(\text{Al}_2\text{O}_3)=102$ g/mol ; 0,15 × 25 = **3,75 L**.
+**Résultats à retenir** : $M(\text{Al}_2\text{O}_3)=102$ g/mol ; 0,15 × 25 = **3,75 L**.
 
 ## Mécanique — l'équilibre
 

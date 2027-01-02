@@ -34,15 +34,81 @@ Complete: "depending on the environment … which they have been raised."
 - [ ] from
 - [x] in
 
-> The fixed pattern is **the environment in which…** : la préposition associée à *environment* dans cette locution est **in**.
+> We say *to be raised **in** an environment*, so the relative form is **the environment in which…**.
 
 ## Question
 
-Which sentence needs a negative tag?
+Complete with the correct tag: "I think they're like rules we have to follow, **…**?"
 
-- [ ] They are late, aren't they?
-- [ ] They don't work, don't they?
-- [x] I think they're like rules we have to follow, aren't they?
-- [ ] They can come, can't they?
+- [x] aren't they
+- [ ] are they
+- [ ] don't I
+- [ ] isn't it
 
-> The main statement is affirmative (*I think they're like rules…*), so the tag must be negative: **aren't they?** Option 2 is wrong because a negative statement needs a positive tag (*do they?*).
+> The tag repeats the auxiliary of *they're* (*they are*). The statement is affirmative, so the tag is negative: **aren't they?** After *I think*, the tag refers to the idea that follows, not to *I*.
+
+## Question
+
+Which notion is expressed by "Parents **should** spend quality time with children"?
+
+- [ ] Necessity
+- [x] Advice
+- [ ] Cause
+- [ ] Possibility
+
+> **Should** is used to give advice or a recommendation. Necessity would be *need to* or *have to*.
+
+## Question
+
+Which notion is expressed by "Lack of solidarity is **due to** materialism"?
+
+- [ ] Purpose
+- [ ] Advice
+- [x] Cause
+- [ ] Possibility
+
+> **Due to** (like *because of*) introduces a cause: materialism explains the lack of solidarity.
+
+## Question
+
+According to paragraph 1, why do some parents delegate their responsibilities to the school?
+
+- [ ] They can't talk to their kids
+- [ ] They trust the school more than themselves
+- [x] They don't have time: social problems keep them busy
+- [ ] Teachers ask them to do so
+
+> The text says that "social problems keep moms and dads so busy with their everyday activities that some of them delegate their responsibilities to the schooling system".
+
+## Question
+
+In "Teaching **these** in schools can promote individual and social well-being", what does "these" refer to?
+
+- [ ] Children
+- [ ] Teachers
+- [x] Moral values
+- [ ] Social changes
+
+> The previous sentence says that "children need to be taught **moral values**": *these* replaces *moral values*.
+
+## Question
+
+Which expression from the text means "famous people much esteemed"?
+
+- [ ] moms and dads
+- [x] respectable personalities
+- [ ] young minds
+- [ ] good citizens
+
+> Paragraph 2 advises parents to promote "the life-building ideas of **respectable personalities**", that is people who are well known and respected.
+
+## Question
+
+Choose the correct form: "It helps them **…** the right way."
+
+- [x] choose
+- [ ] chose
+- [ ] chosen
+- [ ] to chose
+
+> After *help somebody*, we use the base form of the verb: *it helps them **choose***. *Chose* is the simple past and *chosen* the past participle.

@@ -65,7 +65,7 @@ Les ouvriers obtiennent peu à peu le droit de grève (France, 1864) et la liber
 - **Colonisation** : occupation et domination d'un territoire et de sa population par une puissance étrangère qui l'exploite.
 - **Décolonisation** : processus par lequel les colonies accèdent à l'indépendance.
 - **Nationalisme** : attachement à la nation ; dans les colonies, volonté des peuples colonisés de se libérer et de former une nation indépendante.
-- **Tiers-Monde** : ensemble des pays pauvres, souvent anciennes colonies, qui refusent de s'aligner sur les deux blocs de la guerre froide (expression d'Alfred Sauvy, 1952).
+- **Tiers-Monde** : ensemble des pays pauvres ou en développement d'Asie, d'Afrique et d'Amérique latine, souvent d'anciennes colonies (expression d'Alfred Sauvy, 1952, par analogie avec le « tiers état »). Beaucoup d'entre eux refusent de s'aligner sur les deux blocs de la guerre froide (conférence de Bandung, 1955 ; mouvement des non-alignés).
 
 **2. Commentaire du passage souligné** *(07 points)*
 

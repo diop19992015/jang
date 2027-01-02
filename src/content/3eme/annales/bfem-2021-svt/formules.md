@@ -17,7 +17,7 @@ Conseil : la Partie I est courte mais piégeuse — on gagne 5 à 6 points en 15
 ## 2. Repères d'immunologie
 
 - **Antigène** : molécule reconnue comme étrangère ; **anticorps** : molécule fabriquée qui se fixe spécifiquement sur l'antigène (complexes antigène-anticorps).
-- **Spécificité** : un anticorps ne reconnaît que « son » antigène (clé / serrure) — d'où les anticorps anti-T₂ qui ignorent la toxine T₁.
+- **Spécificité** : un anticorps ne reconnaît que « son » antigène (clé / serrure) — le sérum antitétanique ne protège que contre le tétanos.
 - **Réponse primaire** : premier contact, lente et faible ; **réponse secondaire** : second contact, immédiate et intense (mémoire immunitaire).
 - **Sérothérapie** = apport d'anticorps prêts à l'emploi (passive, immédiate, brève).
 - **Vaccination** = présentation d'un antigène inactivé → fabrication des propres anticorps (active, lente, durable).

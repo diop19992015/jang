@@ -26,7 +26,7 @@
 | Sénégal | 1 606 | 0,511 |
 | Niger | 593 | 0,400 |
 
-- 70 159 ÷ 593 ≈ **118** : un Américain gagne en moyenne 118 fois plus qu'un Nigérien.
+- 70 159 ÷ 593 ≈ **118** : le PIB par habitant des États-Unis est environ 118 fois celui du Niger.
 - Échelle pratique : **1 cm pour 10 000 dollars**.
 
 ## Le plan type du sujet A

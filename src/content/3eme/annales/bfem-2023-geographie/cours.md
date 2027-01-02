@@ -50,7 +50,7 @@ La surexploitation des ressources participe fortement à l'érosion de la biodiv
 
 **A. Un problème économique et social : la fracture numérique.** Tous les pays et tous les habitants n'ont pas accès aux mêmes réseaux : les pays pauvres, les zones rurales et les populations modestes restent en marge, ce qui accroît les inégalités de développement.
 
-**B. Un problème culturel : l'uniformisation et la désinformation.** Les médias et les plateformes des pays riches diffusent partout les mêmes modèles (langues, musiques, modes de consommation) au détriment des cultures locales. La circulation incontrôlée de l'information favorise aussi les fausses nouvelles et la cybercriminalité.
+**B. Un problème culturel : l'uniformisation et la désinformation.** Les médias et les plateformes des pays riches diffusent partout les mêmes modèles (langues, musiques, modes de consommation) au détriment des cultures locales. La circulation incontrôlée de l'information favorise aussi les fausses nouvelles, qui trompent les opinions. *(On peut aussi traiter un problème de sécurité : la cybercriminalité — arnaques, piratage, vol de données.)*
 
 **Conclusion.** Les flux d'informations ont fait du monde un « village planétaire » où tout se sait très vite. Mais ce village reste inégal et menace la diversité culturelle : il faut réduire la fracture numérique et apprendre à utiliser l'information de façon critique.
 
@@ -64,6 +64,8 @@ La surexploitation des ressources participe fortement à l'érosion de la biodiv
 - **Pollution** : dégradation de l'air, de l'eau ou des sols par des substances ou des déchets nuisibles aux êtres vivants.
 
 **2. Deux causes de nature différente** *(08 points)*
+
+Le passage à exploiter est celui qui relie la surexploitation aux **besoins humains** (« pour satisfaire les besoins humains ») : il faut expliquer pourquoi ces besoins augmentent.
 
 - **Une cause démographique** : la population mondiale a fortement augmenté (environ 4,4 milliards en 1980, plus de 8 milliards aujourd'hui) ; il faut plus de nourriture, d'eau, de logements et d'énergie.
 - **Une cause économique** : l'industrialisation, l'essor des pays émergents et la société de consommation augmentent les besoins en matières premières et en énergie ; la recherche du profit pousse à exploiter les ressources au-delà de leur renouvellement (pêche industrielle, déforestation, mines).

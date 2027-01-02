@@ -15,7 +15,7 @@ Grille de relecture : le tableau de comparaison contient-il les **4 éléments**
 ## 2. Structure de la rédaction
 
 $$
-\text{Rédaction} = \text{Introduction} + \text{I. Constats} + \text{II. Causes / conséquences} + \text{III. Attitudes} + \text{Conclusion}
+\text{Rédaction} = \text{Introduction} + \text{I. Justifications} + \text{II. Conséquences} + \text{III. Attitudes} + \text{Conclusion}
 $$
 
 **Exemple repris du corrigé (sujet 2) :**
@@ -36,16 +36,16 @@ $$
 
 | Règle | Formule | Exemple repris du corrigé |
 | --- | --- | --- |
-| Forme impersonnelle | **il y a / il y avait** + sujet | *il y avait aussi les orchestres de grillons* |
+| Forme impersonnelle | **il y a / il y avait** + complément | *il y avait aussi les orchestres de grillons* (*il* ne désigne rien) |
 | Mise en relief 1 | C.C. antéposé (sans mot) | ***Avec l'hivernage**, les nuits devenaient infernales.* |
 | Mise en relief 2 | **C'est… que** | ***C'est avec l'hivernage que** les nuits devenaient infernales.* |
 | Comparaison | comparé **comme** comparant | *Des rues étroites… **comme** des serpents* |
-| Passé simple | 3ᵉ pers. *-èrent* | *des crapauds **bercèrent** le sommeil* |
+| Passé simple (1ᵉʳ groupe) | 3ᵉ pers. du pluriel *-èrent* | *des crapauds **bercèrent** le sommeil* |
 | Conditionnel présent | futur + *-ais* | *des crapauds **berceraient** le sommeil* |
 
 ## 5. Vocabulaire de référence du sujet
 
-- Paronyme : *s'ébattaient / s'ébranlaient*.
+- Paronyme : *s'ébattaient / s'abattaient*.
 - Antonyme : *redoutée / souhaitée*.
 - Champ lexical de l'insalubrité : *bourbeux, pestilentielle, eaux usées, cloaque*.
 - Glose de texte : *cloaque* = lieu qui reçoit les déchets.

@@ -11,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Contexte** : Les eaux du golfe de Guinée et de l'Atlantique oriental comptent parmi les plus richement poissonnières du monde. Elles sont aussi parmi les plus pressées : des flottes industrielles y pêchent à des cadences que les populations marines ne peuvent suivre.
+**Contexte** : Les eaux du golfe de Guinée et de l'Atlantique oriental comptent parmi les plus poissonneuses du monde. Elles sont aussi parmi les plus exploitées : des flottes industrielles y pêchent à des cadences que les populations marines ne peuvent suivre.
 
 **Consigne** : Explique les causes de la surpêche en Afrique de l'Ouest, analyse deux de ses conséquences de nature différente et propose pour chacune une solution.
 

@@ -29,7 +29,7 @@ indices:
 **II. Le blocus de Berlin (1948-1949)**
 
 - **Causes** : l'Allemagne et Berlin sont partagés en quatre zones ; en 1948, les Occidentaux unifient leurs zones et créent une nouvelle monnaie, le Deutsche Mark, que Staline juge menaçant.
-- **Déroulement** : en juin 1948, les Soviétiques bloquent les routes terrestres vers Berlin-Ouest ; les Américains organisent un pont aérien qui ravitaille la ville pendant près d'un an ; Staline lève le blocus en mai 1949.
+- **Déroulement** : en juin 1948, les Soviétiques bloquent les routes terrestres vers Berlin-Ouest ; les Américains et les Britanniques organisent un pont aérien qui ravitaille la ville pendant près d'un an ; Staline lève le blocus en mai 1949.
 - **Conséquences** : l'Allemagne est coupée en deux (RFA et RDA en 1949) ; les blocs se militarisent (OTAN en avril 1949, pacte de Varsovie en 1955).
 
 **Conclusion.** Opposés sur les plans idéologique et stratégique, les deux blocs vivent une première crise à Berlin qui installe durablement la division de l'Europe.

@@ -27,6 +27,8 @@ $$
 \text{Riches} \ (\geq 30\,000\ \$) \rightarrow \text{Émergents} \ (5\,000\text{-}15\,000\ \$) \rightarrow \text{Pauvres} \ (< 3\,000\ \$)
 $$
 
+Ces bornes sont des ordres de grandeur tirés du tableau, pas des seuils officiels.
+
 Exemple repris du corrigé : *« des pays riches (États-Unis, Allemagne), des pays émergents (Chine, Brésil) et des pays pauvres d'Afrique (Sénégal, Niger). »*
 
 ## 3. Comparer pour analyser

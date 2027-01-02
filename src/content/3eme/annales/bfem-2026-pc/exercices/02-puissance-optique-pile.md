@@ -17,7 +17,7 @@ indices:
 2. Calcule le travail de cette force pendant les 10 minutes. *(1,5 pts)*
 3. Donne la longueur de l'avenue parcourue. *(1 pt)*
 
-**Optique.** L'ophtalmologue de Ibrahima lui prescrit des lunettes : œil droit $+2\ \delta$, œil gauche $-1\ \delta$.
+**Optique.** L'ophtalmologue d'Ibrahima lui prescrit des lunettes : œil droit $+2\ \delta$, œil gauche $-1\ \delta$.
 
 4. Quel est le défaut de chaque œil et quel type de verre corrige chacun ? *(1,5 pts)*
 5. Calcule les distances focales des deux verres. *(1 pt)*

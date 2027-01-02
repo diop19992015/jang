@@ -10,7 +10,7 @@ $$
 \text{hauteur de la barre} = \text{valeur} \times \text{échelle}
 $$
 
-Exemple repris du corrigé (IDH) : avec une échelle de **1 cm pour 0,2 point d'IDH**, la barre de la France mesure $0{,}891 \times 5 = 4{,}46$ cm.
+Exemple repris du corrigé (IDH) : avec une échelle de **1 cm pour 0,2 point d'IDH**, la barre de la France mesure $0{,}891 \times 5 \approx 4{,}46$ cm (1 point d'IDH = 5 cm).
 
 | Pays | IDH | Barre (1 cm = 0,2) |
 | --- | --- | --- |
@@ -46,11 +46,13 @@ Exemple repris du corrigé : facteur → « la combustion du charbon, du pétrol
 ## 5. Chronologie utile (climat et développement)
 
 $$
-1960\ \text{(indépendances)} \rightarrow 1980\text{-}1990\ \text{(ajustement structurel)} \rightarrow 2015\ \text{(Coopération et climat)} \rightarrow 2021\ \text{(données du sujet)}
+1960\ \text{(indépendances)} \rightarrow 1980\text{-}1990\ \text{(ajustement structurel)} \rightarrow 2015\ \text{(accord de Paris, ODD)} \rightarrow 2021\ \text{(données du sujet)}
 $$
 
 ## 6. Lire un document de presse
 
 - Repérer **l'auteur, le support et la date** (Sanou Mbaye, Le Monde diplomatique, mai 2015) : le document défend une thèse, il n'est pas neutre.
 - Repérer les **coupures** (…) : le texte est abrégé, réponds avec ce qui est donné.
-- Les acronymes (FMI, BAD) doivent être **déroutés** à la première occurrence.
+- Les sigles (FMI, BAD) doivent être **développés** la première fois qu'on les emploie : Fonds monétaire international, Banque africaine de développement.
+
+En 2015, l'**accord de Paris** sur le climat fixe l'objectif de limiter le réchauffement « nettement en dessous de 2 °C », et l'ONU adopte les 17 **objectifs de développement durable** (ODD) à atteindre en 2030.

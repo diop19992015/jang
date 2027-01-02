@@ -57,7 +57,7 @@ $$
 ## Erreurs classiques
 
 - Oublier de convertir **mA en A** avant tout calcul.
-- Écrire l'équation-bilan non équilibrée (2 H de part et d'autre, 2 O, 1 Ca).
-- Utiliser $M_{\text{air}} = 29$ au lieu de la masse molaire du gaz pour la densité.
+- Écrire l'équation-bilan sans l'équilibrer : avec $2\,\mathrm{H_2O}$, on a 1 Ca, 2 C, 4 H et 2 O de chaque côté.
+- Inverser le rapport de la densité : $d = \dfrac{M_{\text{gaz}}}{29}$, et non $\dfrac{29}{M_{\text{gaz}}}$.
 - Donner $P = F/t$ au lieu de $P = F \times v$.
 - Confondre l'œil myope (verre divergent) et l'œil hypermétrope (verre convergent).

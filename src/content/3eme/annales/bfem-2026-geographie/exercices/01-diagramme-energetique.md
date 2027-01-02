@@ -19,6 +19,8 @@ Le tableau ci-dessous donne la part de chaque source d'énergie dans la producti
 | --- | --- | --- | --- | --- |
 | Part (%) | 32 | 45 | 15 | 8 |
 
+*(Données fictives, composées pour l'exercice : en réalité, la part du thermique au gaz est plus forte et celle du solaire bien plus faible.)*
+
 1. Représente ces données par un **diagramme à barres** en choisissant l'échelle 1 cm = 5 %. *(8 pts)*
 2. Interprète ton graphique : classe les sources, calcule la part des énergies fossiles et commente. *(7 pts)*
 3. Définis « énergie renouvelable » et « énergie fossile ». *(5 pts)*
@@ -34,7 +36,7 @@ Le tableau ci-dessous donne la part de chaque source d'énergie dans la producti
 | Solaire | 15 | 3,0 cm |
 | Biomasse | 8 | 1,6 cm |
 
-Titre : « Part des sources d'énergie dans la production électrique de la Côte d'Ivoire en 2023 (en %) » ; axe des ordonnées gradué de 0 à 50 par pas de 5 ; une barre par source de même largeur, valeur inscrite ; source : tableau fourni. *(Les 4 éléments sont autant de points.)*
+Titre : « Part des sources d'énergie dans la production électrique de la Côte d'Ivoire en 2023 (en %) » ; axe des ordonnées gradué de 0 à 50 par pas de 5 ; une barre par source de même largeur, valeur inscrite ; source : « données composées pour l'exercice ». *(Les 4 éléments sont autant de points.)*
 
 **2.** Classement : le **gaz (45 %)** domine, devant l'**hydraulique (32 %)**, le **solaire (15 %)** et la **biomasse (8 %)**.
 

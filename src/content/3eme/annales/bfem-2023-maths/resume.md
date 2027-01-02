@@ -24,12 +24,12 @@
 3. **Inverse = produit vaut 1** : multiplier $p$ et $q$ et faire apparaître $(\sqrt3+2)(6\sqrt3-10)=2\sqrt3-2$.
 4. **Encadrer** : $1{,}732<\sqrt3<1{,}733 \Rightarrow 10{,}392<6\sqrt3<10{,}398 \Rightarrow 0{,}39<x<0{,}40$.
 
-**Piges du sujet** : $E=-20\sqrt2$ et $y=x=6\sqrt3-10$.
+**Résultats à retenir** : $E=-20\sqrt2$ et $y=x=6\sqrt3-10$.
 
 ## Pyramide — la chaîne complète
 
 1. Volume : $V=\dfrac13\times(MN\times NO)\times SM=55$ cm³.
-2. Hauteur inclinée : $SN=\sqrt{SM^2+MN^2}=8{,}5$ cm (Pythagore).
+2. Arête $[SN]$ : $SN=\sqrt{SM^2+MN^2}=8{,}5$ cm (Pythagore dans le triangle $SMN$ rectangle en $M$).
 3. Parallélisme : comparer $\dfrac{SI}{SM}$ et $\dfrac{SJ}{SN}$ → $0{,}8$ des deux côtés → **réciproque de Thalès**.
 4. Section : $IJ=k\times MN$ avec $k=\dfrac{SI}{SM}=0{,}8$.
 5. Volume de la pyramide sectionnée : $V_2=k^3V_1=0{,}512\times55=28{,}16$ cm³.

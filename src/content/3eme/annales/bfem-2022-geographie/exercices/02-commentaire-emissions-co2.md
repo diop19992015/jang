@@ -23,6 +23,8 @@ indices:
 | Bâtiment (résidentiel et tertiaire) | 11 % |
 | Agriculture et autres | 7 % |
 
+*(Données arrondies, rassemblées pour l'exercice d'après les estimations de l'Agence internationale de l'énergie.)*
+
 **Document 2** : Les conclusions de la communauté scientifique font consensus sur le rôle des activités humaines dans le changement climatique. En 2019, les trois principales puissances émettrices étaient la Chine (30 %), les États-Unis (13 %) et l'Union européenne (8 %), tandis que l'Afrique représentait moins de 4 %.
 
 **Consignes** :

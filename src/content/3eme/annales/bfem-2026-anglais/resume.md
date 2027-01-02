@@ -19,7 +19,7 @@
 ## La méthode en 4 gestes
 
 1. **A / B** : recopie une expression **exacte** du texte ; aucune traduction.
-2. **D** : le pronom reprend le nom le plus proche et de même genre/nombre.
+2. **D** : le pronom reprend un nom de même nombre, le plus souvent dans la phrase qui précède ou au début de la même phrase.
 3. **F** : cherche d'abord le **sujet** (nom + verbe), puis complète (*The Education Ministry + has decided to ban…*).
 4. **G** : repère la fonction de la phrase, pas son contenu.
 
@@ -56,6 +56,6 @@ Connecteurs : *First / Second / Third*, *since*, *To use… safely, young people
 
 - Recopier une citation sans la phrase complète : elle ne prouve plus l'affirmation.
 - Écrire *one of the most fast growing* : le superlatif de *fast* est **fastest**.
-- Confondre *them* (personnes) et *these* (choses) dans les références.
+- Donner un antécédent approximatif : dans « allowing them to focus », *them* = **educators** (et non *students* ni *AI tools*).
 - Mélanger *Disagreement* et *Surprise* : « I can't believe » est une surprise, pas un désaccord.
 - Rédiger des inconvénients sans **conseil final** d'utilisation prudente.

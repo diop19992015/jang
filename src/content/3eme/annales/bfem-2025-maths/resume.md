@@ -27,7 +27,7 @@ $$
 \frac{m_e-9500}{500}=\frac{25-20}{40-20} \;\Longrightarrow\; m_e=9625
 $$
 
-**Piges du sujet** : moyenne **9 610**, médiane **9 625**, **86 %** des points de vente entre 9000 et 10500.
+**Résultats à retenir** : moyenne **9 610**, médiane **9 625**, **86 %** des points de vente entre 9000 et 10500.
 
 ## Cône — calculs numériques du sujet
 
@@ -43,7 +43,7 @@ $$
 ## Erreurs classiques
 
 - Oublier que $(3-2x)(1-x)$ s'écrit $+2x^2$ : les racines sont $1$ et $\dfrac32$, et le produit est négatif **entre** elles.
-- Ajouter le vecteur de translation au lieu de… bien l'ajouter : $A(3\,;-2)+(-1\,;2)=(2\,;0)$.
+- Soustraire le vecteur de translation au lieu de l'ajouter : $A'(3+(-1)\,;-2+2)=(2\,;0)$, et non $(4\,;-4)$.
 - Donner $1-k^2$ pour un volume (c'est $1-k^3$) et l'inverse pour une aire.
 - Oublier de convertir dm³ → m³ avant la masse volumique (÷ 1000).
 - Arrondir 87,92 pots à 87 : il faut **88 pots** (arrondi par excès pour la dépense).

@@ -6,12 +6,12 @@ annee: 2025
 indices:
   - Pour le tableau, cherche les quatre éléments : comparé, outil, point, comparant.
   - « Il y a / il y avait » est toujours une forme impersonnelle.
-  - Passe du conditionnel au passé simple : garde le radical, change seulement la terminaison.
+  - Pour les verbes en -er, pars du radical (*form-*) : -aient, -èrent, -eraient.
 ---
 
 ## Énoncé
 
-**1.** Complète le tableau de comparaison à partir de la phrase « Le marché bondissait comme une ruche bourdonnante ». *(2 pts)*
+**1.** Complète le tableau de comparaison à partir de la phrase « Le marché bourdonnait comme une ruche ». *(2 pts)*
 
 | Élément | Réponse |
 | --- | --- |
@@ -25,10 +25,10 @@ indices:
 - a) « Il restait encore trois jours avant l'examen. »
 - b) « Aucun élève ne voulait partir. »
 
-**3.** Réécris chaque phrase en mettant le groupe souligné en relief par *C'est… que*. *(2 pts)*
+**3.** Réécris chaque phrase en mettant le groupe en gras en relief par *C'est… que*. *(2 pts)*
 
-- a) « On réussit par le travail. »
-- b) « Les nuits de l'hivernage étaient insomnies. »
+- a) « On réussit **par le travail**. »
+- b) « Les nuits devenaient infernales **avec l'hivernage**. »
 
 **4.** Conjugue *former* à l'imparfait, au passé simple et au conditionnel présent (3ᵉ pers. du pluriel). *(2 pts)*
 
@@ -40,16 +40,16 @@ indices:
 | --- | --- |
 | Comparé | **Le marché** |
 | Outil de comparaison | **comme** |
-| Point de comparaison | **bondissait** (ce qui ressemble) |
-| Comparant | **une ruche bourdonnante** |
+| Point de comparaison | **bourdonnait** (le bruit continu, ce qu'ils ont en commun) |
+| Comparant | **une ruche** |
 
 **2.**
-a) Forme **impersonnelle** : *il* est un sujet vide de sens (on ne peut pas dire *ils restaient* avec le même sens de délai).
+a) Forme **impersonnelle** : *il* ne désigne personne ni rien (sujet apparent) ; ce qui reste, *trois jours*, vient après le verbe.
 b) Forme **négative** : la négation *ne… pas* (ici *ne… aucun*) encadre le verbe ; le sujet *aucun élève* est déterminé, la phrase est personnelle **et** négative.
 
 **3.**
 a) « **C'est par le travail qu'on** réussit. »
-b) « **C'est l'hivernage qui** faisait des nuits insomnies. » (ou *C'est avec l'hivernage que…*)
+b) « **C'est avec l'hivernage que** les nuits devenaient infernales. »
 
 **4.** Pour *former* (3ᵉ pers. du pluriel) :
 

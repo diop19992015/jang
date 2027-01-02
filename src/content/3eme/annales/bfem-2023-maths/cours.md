@@ -170,7 +170,7 @@ $$
 26{,}84\times125=3355\ \text{cm}^3
 $$
 
-Masse de produit : $\dfrac{3355}{1400}\approx2{,}3964$ kg, soit au maximum **2 396 g** (par défaut : on ne peut pas remplir la 2397e gramme).
+Masse de produit : $\dfrac{3355}{1400}\approx2{,}3964$ kg, soit au maximum **2 396 g** (valeur par défaut : le récipient ne peut pas contenir un 2 397e gramme).
 
 **b)** La face $MNJI$ est un trapèze rectangle de bases $MN = 4$ cm et $IJ = 3{,}2$ cm, et de hauteur $MI = 7{,}5-6 = 1{,}5$ cm :
 

@@ -37,7 +37,7 @@
 
 - **Noyau nominal** : *childbirth* ≠ **childhood** (l'enfance) ≠ *children*.
 - **Formes verbales** : *choose* (présent) / *chose* (passé) / *chosen* (participe).
-- **Préposition** : *the environment **in** which* (toujours *in* avec environment).
+- **Préposition** : on dit *in an environment*, donc *the environment **in** which*.
 - **Tag question** : phrase affirmative → tag négatif : *…, aren't they?*
 
 ## Rédaction (Topic 1) : cause → conséquence → solution

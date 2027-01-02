@@ -15,7 +15,7 @@
 | 1.1 | Électrisation par frottement | transfert **d'électrons** |
 | 1.1 | Courant dans un électrolyte | déplacement **d'ions** |
 | 1.2 | H₂SO₄ = électrolytique | **Vrai** |
-| 1.2 | Charges contraires → repousse | **Faux** (elles s'attirent) |
+| 1.2 | Charges contraires → se repoussent | **Faux** (elles s'attirent) |
 | 1.2 | Wh = puissance | **Faux** (c'est une énergie) |
 | 1.3 | Acétylène | **b)** $\text{C}_2\text{H}_2$ |
 | 1.3 | Puissance et travail | **c)** $P = W/t$ |
@@ -67,5 +67,5 @@ $$
 - Oublier de convertir mL → L avant $n=v/V_m$ (120 mL = 0,120 L).
 - Confondre puissance et énergie : $P=W/t$ (W), $E=P\times t$ (J).
 - Utiliser kWh sans convertir les joules ($1\ \text{kWh}=3{,}6\times10^6$ J).
-- Réserver la réaction au cuivre : l'acide chlorhydrique dilué n'attaque **pas** le cuivre à froid.
+- Croire que le cuivre réagit : l'acide chlorhydrique dilué n'attaque **pas** le cuivre à froid, seul le zinc réagit.
 - Oublier la conversion mA → A avant $P=RI^2$.

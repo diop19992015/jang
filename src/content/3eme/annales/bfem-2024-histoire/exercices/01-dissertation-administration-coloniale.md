@@ -29,7 +29,7 @@ indices:
 **II. Deux systèmes d'administration**
 
 - **A. L'administration directe française** : centralisée et assimilationniste. Fédérations (AOF en 1895, gouverneur général à Dakar), gouverneurs coloniaux, cercles dirigés par des commandants de cercle. Les chefs africains, souvent nommés, ne sont que des auxiliaires (impôt, recrutement). L'objectif est l'assimilation : seuls les habitants des Quatre Communes (Saint-Louis, Gorée, Rufisque, Dakar) sont citoyens, les autres sont « sujets » de l'indigénat.
-- **B. L'administration indirecte britannique** : théorisée par Lord Lugard au Nigeria. Les chefs traditionnels (émirs, rois) conservent autorité, coutumes et partie de leurs pouvoirs sous le contrôle d'un résident britannique ; la culture locale n'est pas imposée à changer et l'administration coûte peu, avec peu de fonctionnaires.
+- **B. L'administration indirecte britannique** : théorisée par Lord Lugard au Nigeria. Les chefs traditionnels (émirs, rois) conservent autorité, coutumes et partie de leurs pouvoirs sous le contrôle d'un résident britannique ; la culture britannique n'est pas imposée aux colonisés et l'administration coûte peu, avec peu de fonctionnaires.
 
 **Conclusion.** Deux modèles au service d'une même domination : centralisation et assimilation côté français, autonomie relative côté britannique ; dans les deux cas, les Africains restent privés de leur souveraineté.
 

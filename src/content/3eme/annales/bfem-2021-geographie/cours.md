@@ -69,7 +69,7 @@
 - **Développement** : amélioration durable des conditions de vie de toute une population.
 - **Coopération** : ensemble des relations d'échange et d'aide (financière, technique, culturelle) entre États ou avec des organisations internationales.
 - **PIB/habitant** : valeur de toutes les richesses produites dans un pays en un an, divisée par le nombre d'habitants ; il mesure la richesse moyenne.
-- **Indice synthétique de fécondité** : nombre moyen d'enfants par femme en âge de procréer.
+- **Indice synthétique de fécondité** : nombre moyen d'enfants qu'aurait une femme au cours de sa vie féconde (de 15 à 49 ans), dans les conditions de fécondité de l'année considérée. Au-dessous de 2,1 enfants par femme, les générations ne se renouvellent plus.
 
 **2. Diagramme et interprétation** *(07 points)*
 
@@ -85,7 +85,7 @@
 
 **3. Le rôle de la coopération** *(07 points)*
 
-Faute d'accès aux marchés de capitaux, les pays africains ont recours à la coopération pour financer leur développement (document 1). La coopération **bilatérale** (d'État à État, Club de Paris) et **multilatérale** (FMI, Banque mondiale, BAD) apporte des prêts, des dons et une assistance technique pour construire des infrastructures (routes, barrages, écoles, hôpitaux) et améliorer la santé et l'éducation, donc l'IDH.
+Faute d'accès aux marchés de capitaux, les pays africains ont recours à la coopération pour financer leur développement (document 1). La coopération **bilatérale** (d'État à État ; le Club de Paris regroupe les États créanciers) et **multilatérale** (FMI, Banque mondiale, BAD) apporte des prêts, des dons et une assistance technique pour construire des infrastructures (routes, barrages, écoles, hôpitaux) et améliorer la santé et l'éducation, donc l'IDH.
 
 Mais elle a des **limites** : elle entraîne un endettement lourd, des conditions imposées (programmes d'ajustement structurel des années 1980-1990) et une dépendance vis-à-vis des bailleurs ; les pays aidés restent souvent exportateurs de matières premières. Pour réduire vraiment les inégalités, la coopération doit s'accompagner d'une industrialisation et d'une bonne gestion des ressources.
 

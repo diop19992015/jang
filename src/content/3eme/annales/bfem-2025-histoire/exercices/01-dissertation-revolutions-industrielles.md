@@ -28,7 +28,7 @@ indices:
 
 **II. Les conséquences de la deuxième révolution**
 
-- **A. Sur le plan économique** : production en hausse, concentration des entreprises (trusts, cartels comme Krupp), capitalisme financier (les banques financent l'industrie), réorganisation du travail (travail à la chaîne, taylorisme), recherche de matières premières et de débouchés qui pousse à la colonisation, crises de surproduction.
+- **A. Sur le plan économique** : production en hausse, concentration des entreprises (trusts, cartels, grands groupes comme Krupp), capitalisme financier (les banques financent l'industrie), réorganisation du travail (travail à la chaîne, taylorisme), recherche de matières premières et de débouchés qui pousse à la colonisation, crises de surproduction.
 - **B. Sur le plan social** : exode rural et urbanisation accélérés ; domination d'une bourgeoisie d'affaires face à un prolétariat vivant dans de mauvaises conditions (longues journées, bas salaires, travail des enfants, logements insalubres) ; organisation ouvrière (syndicats, grèves, partis socialistes inspirés par Karl Marx) et début des lois sociales.
 
 **Conclusion.** Deux révolutions, deux logiques : vapeur puis électricité ; la seconde a enrichi l'Europe, creusé les inégalités et alimenté l'expansion coloniale.

@@ -27,7 +27,7 @@ a) Calcule la quantité de matière de magnésium brûlé. *(1 pt)*
 
 b) Détermine la masse d'oxyde de magnésium formée. *(1 pt)*
 
-c) Calcule le volume de dioxygène consommé dans les CNTP. *(1 pt)*
+c) Calcule le volume de dioxygène consommé dans les conditions de l'expérience, où $V_m = 24$ L·mol⁻¹. *(1 pt)*
 
 **3.** On prépare 250 mL d'une solution de soude de concentration massique 8 g·L⁻¹.
 

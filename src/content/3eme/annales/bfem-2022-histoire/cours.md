@@ -44,7 +44,7 @@
 
 **II. L'impact sur l'évolution politique des colonies**
 
-**A. Une prise de conscience et des revendications.** Les soldats ont vu la France vaincue et ont combattu pour la liberté : ils réclament l'égalité. Le massacre de Thiaroye (1er décembre 1944), où des tirailleurs rapatriés qui réclamaient leurs soldes sont tués par l'armée française, provoque une profonde indignation et nourrit le nationalisme.
+**A. Une prise de conscience et des revendications.** Les soldats ont vu la France vaincue et ont combattu pour la liberté : ils réclament l'égalité. Le massacre de Thiaroye (1er décembre 1944), où des tirailleurs rapatriés qui réclamaient leurs soldes sont tués par l'armée française (35 morts selon le bilan officiel de l'époque, sans doute bien davantage ; la France a reconnu le massacre en 2024), provoque une profonde indignation et nourrit le nationalisme.
 
 **B. Des réformes politiques.** Pour remercier et garder ses colonies, la France organise la conférence de Brazzaville (1944), abolit le travail forcé (loi Houphouët-Boigny, 1946) et accorde la citoyenneté aux habitants des territoires d'outre-mer (loi Lamine Guèye, 1946). Les Africains élisent des députés au Parlement français et créent des partis politiques (RDA en 1946), qui conduisent le combat vers l'indépendance.
 

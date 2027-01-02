@@ -48,8 +48,8 @@ $$
 
 | Verbe | Imparfait | Conditionnel présent |
 | --- | --- | --- |
-| perlait | perlait | perlerait |
-| laissait | laissait | laisserait |
+| perler | perlait | perlerait |
+| laisser | laissait | laisserait |
 
 ## Erreurs classiques
 

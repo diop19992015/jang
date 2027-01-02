@@ -37,9 +37,9 @@ Connecteurs : *d'une part*, *d'autre part*, *en revanche*, *toutefois*, *afin d'
 
 ## Les 4 outils de grammaire du sujet 2024
 
-- **Discours indirect** : « Mame disait que **son père** avait grandi… » (pronoms et temps changés).
+- **Discours indirect** : « Mame disait que **mon père avait grandi**… » (pronoms et temps changés).
 - **Analyse logique** : principale + relative + complétive + cause.
-- **Plus-que-parfait** : *avait multiplié*, *avait fait* (auxiliaire au plus-que-parfait + participe).
+- **Plus-que-parfait** : *avait multiplié*, *avait fait* (auxiliaire à l'imparfait + participe passé).
 - **Passé simple** : *multiplia*, *fit* (3ᵉ pers. : *-a*, irrégulier *fit*).
 
 | Présent | Passé simple | Plus-que-parfait |
@@ -51,6 +51,6 @@ Connecteurs : *d'une part*, *d'autre part*, *en revanche*, *toutefois*, *afin d'
 
 - Rester dans le seul discours direct (« dit Mame ») alors qu'on demande l'indirect.
 - Oublier une proposition à l'analyse logique (la relative *qui…* ou la cause *parce que…*).
-- Écrire « Mame disait que ton père… » : le **pronom change** en discours indirect.
+- Écrire « Mame disait que ton père a grandi… » : le **possessif** et le **temps** changent en discours indirect.
 - Confondre *faire* au passé simple (*fit*) avec son imparfait (*faisait*).
 - Donner un paronyme trop éloigné : *natale → fatale* est le classique.

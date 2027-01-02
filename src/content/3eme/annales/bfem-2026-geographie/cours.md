@@ -70,7 +70,7 @@ La production nécessite également d'importantes quantités d'eau pour le refro
 
 **III. Plaidoyer pour faire face aux dérives**
 
-Il faut d'abord **éduquer au numérique** : apprendre aux élèves, à l'école, à vérifier une information, à protéger leurs données et à respecter les autres. Les parents doivent s'informer, dialoguer avec leurs enfants et utiliser le contrôle parental. L'État doit faire appliquer la loi, renforcer les moyens de la CDP et lutter contre la cybercriminalité ; les plateformes doivent supprimer rapidement les contenus illicites. Enfin, chaque utilisateur doit adopter un comportement responsable : ne pas partager une information sans la vérifier, signaler les abus.
+Il faut d'abord **éduquer au numérique** : apprendre aux élèves, à l'école, à vérifier une information, à protéger leurs données et à respecter les autres. Les parents doivent s'informer, dialoguer avec leurs enfants et utiliser le contrôle parental. L'État doit faire appliquer la loi (notamment la loi de 2008 sur la protection des données personnelles, qui a créé la CDP), renforcer les moyens de la CDP et lutter contre la cybercriminalité ; les plateformes doivent supprimer rapidement les contenus illicites. Enfin, chaque utilisateur doit adopter un comportement responsable : ne pas partager une information sans la vérifier, signaler les abus.
 
 **Conclusion.** Les réseaux sociaux sont un formidable outil de communication et de développement économique, mais ils exposent à des dangers réels. Un usage responsable, encadré par l'éducation, les familles et la loi, permet d'en tirer profit tout en limitant les dérives.
 

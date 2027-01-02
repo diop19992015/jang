@@ -48,7 +48,7 @@
 10. Fais l'analyse logique de la phrase : « Dès les premières pluies, le quartier pouvait se transformer en un grand marécage et les eaux pénétraient jusque dans les chambres, des mares se formaient partout. » *(3 pts)*
 11. « Des crapauds berçaient le sommeil des personnes. » Réécris la phrase en conjuguant le verbe au passé simple puis au conditionnel présent. *(2 pts)*
 
-*Corrigé des exercices 1 à 3 : voir la seconde partie, « Corrigés — Sujet 2025 ».*
+*Corrigé : voir la seconde partie, « Corrigé du BFEM 2025 ».*
 
 ---
 
@@ -56,7 +56,7 @@
 
 ### Sujet 1 — corrigé (plan détaillé)
 
-**I. Comportements critiqués :** la polygamie imposée sans égard pour la première épouse (Modou/Ramatoulaye), l'ingérence familiale abusive (Tante Nabou/Mawdo), l'hypocrisie sociale et la course aux apparences lors des cérémonies.
+**I. Comportements critiqués :** la polygamie imposée sans égard pour la première épouse (Modou/Ramatoulaye), l'ingérence familiale abusive et le poids de la caste (Tante Nabou/Mawdo), la cupidité de la mère de Binetou qui pousse sa fille à épouser Modou, l'hypocrisie sociale et le gaspillage lors des cérémonies.
 
 **II. Leçons de vie données par la narratrice :** la dignité dans l'épreuve, l'importance de l'éducation des enfants (surtout des filles), la valeur de l'amitié fidèle (avec Aïssatou), la nécessité de se reconstruire par soi-même plutôt que de céder au désespoir.
 
@@ -72,11 +72,12 @@
 
 ### Texte — corrigé
 
+Les questions portent sur l'extrait 2 (Mamadou Samb). Quelques points d'orthographe à retenir de l'extrait 1 :
+
 - *fascinée / intriguaient* : participe passé féminin ; verbe en *-guer* garde le « u » devant « a » (*intriguaient*).
 - *sautillaient* : deux « l », imparfait 3ᵉ pers. pluriel.
 - *s'étira* : passé simple, verbe pronominal du 1ᵉʳ groupe.
-- *épousseta* : passé simple de *épousseter* (double « t » devant terminaison muette).
-- *les guidons* : accord avec *son vélo* (pluriel car deux poignées).
+- *épousseta* : passé simple de *épousseter*, avec un seul « t » (on double le « t » seulement devant un *e* muet : *elle époussette*).
 
 **1)** Le quartier est comparé à « un grand village dans la ville ».
 
@@ -84,20 +85,24 @@
 
 **3)** Les nuées de moustiques (et le bruit des grillons/crapauds) rendaient les nuits infernales.
 
-**4)** Paronyme de « s'ébattaient » : **s'ébranlaient** (ou *s'abattaient*).
+**4)** Paronyme de « s'ébattaient » présent dans le texte : **s'abattaient** (« des nuées de moustiques qui s'abattaient sur les dormeurs »).
 
 **5)** Antonyme de « redoutée » : **souhaitée**.
 
 **6)** Comparé : « des rues étroites » ; outil de comparaison : « comme » ; point de comparaison : « qui se croisaient » ; comparant : « des serpents ».
 
-**7)** « les restes de repas » : groupe nominal, sujet (avec « les eaux usées ») de « dégageait » ; « y » : pronom adverbial, complément circonstanciel de lieu de « déversaient » (= dans le canal) ; « le sommeil des personnes » : groupe nominal, COD de « berçaient ».
+**7)** Le sujet souligne des mots que la source ne précise pas ; exemples d'analyses : « les restes de repas » : groupe nominal, sujet (inversé, avec « les eaux usées ») de « s'ajoutaient » ; « le cloaque bourbeux » : groupe nominal, sujet de « dégageait » ; « y » : pronom adverbial, complément circonstanciel de lieu de « déversaient » (= dans le canal) ; « le sommeil des personnes » : groupe nominal, COD de « berçaient ».
 
 **8)** Forme **impersonnelle** (« il y avait »).
 
-**9) a)** Mise en relief par **antéposition du complément circonstanciel** « Avec l'hivernage ».
+**9) a)** Mise en relief par **déplacement en tête de phrase (antéposition) du complément circonstanciel** « Avec l'hivernage », détaché par une virgule.
 **b)** « **C'est avec l'hivernage que** les nuits devenaient infernales. »
 
-**10)** Proposition subordonnée circonstancielle de temps (« Dès les premières pluies »), trois propositions principales coordonnées/juxtaposées : « le quartier pouvait se transformer… », « les eaux pénétraient… », « des mares se formaient… ».
+**10)** Trois verbes conjugués, donc trois propositions, toutes **indépendantes** (aucune n'est subordonnée) :
+
+- « Dès les premières pluies, le quartier pouvait se transformer en un grand marécage » : proposition indépendante (*Dès les premières pluies* n'a pas de verbe : c'est un simple complément circonstanciel de temps) ;
+- « et les eaux pénétraient jusque dans les chambres » : proposition indépendante **coordonnée** par *et* ;
+- « des mares se formaient partout » : proposition indépendante **juxtaposée** (séparée par une virgule).
 
 **11)** Passé simple : « Des crapauds **bercèrent** le sommeil des personnes. » Conditionnel présent : « Des crapauds **berceraient** le sommeil des personnes. »
 

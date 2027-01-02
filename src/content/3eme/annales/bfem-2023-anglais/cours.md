@@ -99,7 +99,7 @@
 
 ### D. Référence
 
-- 10) **"them"** = their (moms' and dads') responsibilities.
+- 10) **"them"** = **moms and dads** (the parents), dans « some of them delegate their responsibilities ». (Dans « telling them », plus haut, *them* renvoie à *their kids*.)
 - 11) **"these"** = moral values.
 
 ### E. Choisir a, b, c

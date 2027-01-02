@@ -37,7 +37,7 @@ Connecteurs utiles : *tout d'abord*, *en outre*, *par conséquent*, *afin de*, *
 | Règle | Exemple repris du corrigé |
 | --- | --- |
 | Participe passé avec **être** : accord avec le sujet | *le souvenir du temps humide s'était **évanoui*** |
-| Participe passé avec **avoir** : accord avec le COD si placé avant | *la brousse **noircie** par les feux* (épithète, accord avec *la brousse*) |
+| Participe passé employé **sans auxiliaire** (épithète) : accord avec le nom | *la brousse **noircie** par les feux* (féminin singulier, comme *la brousse*) |
 | **Gérondif** : en + verbe en -ant, **invariable** | *les vieux attendaient, **en toussant** et **en se chauffant*** |
 | **Conditionnel présent** : terminaisons -ais, -ais, -ait… | *L'eau… **ne reviendrait** pas avant mai* (≠ *reviendra*) |
 | Préfixe **re-** devant un verbe : sens de répétition | ***re**fleurissaient* et ***re**commençaient* à porter fruit |

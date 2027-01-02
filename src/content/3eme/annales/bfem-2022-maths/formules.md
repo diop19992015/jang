@@ -39,7 +39,7 @@ $$
 
 Exemple : $2(x-3)(2x+3)\leqslant0$ → racines $3$ et $-\dfrac32$, $a=+4>0$ → $S=\left[-\dfrac32\,;3\right]$.
 
-Rationalisation pour l'encadrement :
+Encadrement :
 
 $$
 -1{,}733<-\sqrt3<-1{,}732 \;\Longrightarrow\; 1{,}267<3-\sqrt3<1{,}268 \;\Longrightarrow\; 1{,}26<3-\sqrt3<1{,}27

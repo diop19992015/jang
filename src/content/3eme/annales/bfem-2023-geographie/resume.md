@@ -19,9 +19,9 @@
 
 | Repère | Donnée |
 | --- | --- |
-| 1980 | Début de la période : extraction de ressources ≈ niveau de 1980 |
-| 2005-2010 | Extraction presque **doublée** depuis 1980 |
-| Aujourd'hui | Plus de 8 milliards d'habitants (4,4 milliards en 1980) |
+| 1980 | Année de référence du document |
+| 2022 (date du document) | Extraction annuelle de ressources presque **doublée** depuis 1980 |
+| Fin 2022 | La population mondiale dépasse 8 milliards d'habitants (4,4 milliards en 1980) |
 | Télécoms | Radio → télévision → satellites → câbles sous-marins → Internet → smartphones |
 
 ## Le plan type du sujet A
@@ -32,7 +32,7 @@
 ## Erreurs classiques
 
 - Confondre **cause** et **conséquence** dans la surexploitation (l'extraction croissante est le constat, la demande en est la cause).
-- Donner deux problèmes de même nature (par exemple fausses nouvelles et cybercriminalité : les deux sont culturels/informationnels).
+- Donner deux problèmes de même nature (par exemple la fracture numérique et le chômage : les deux sont économiques et sociaux).
 - Oublier la **solution** à la consigne 3.
 - Confondre ressources **renouvelables** (exploitées trop vite) et **non renouvelables** (quantité limitée).
 - Définir « pollution » par « polluer » : il faut un genre et une différence.

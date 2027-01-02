@@ -34,7 +34,7 @@ Quelles sont les trois stratégies citées dans le passage sur la politique « p
 - [ ] La doctrine Truman, le « bon voisinage » et la diplomatie du dollar
 - [ ] Le « big stick », la doctrine Monroe et le « bon voisinage »
 
-> Le document nomme explicitement le « big stick » de Roosevelt, la « diplomatie du dollar » de Taft et le « bon voisinage » de Wilson. Le rideau de fer et le plan Marshall relèvent de la guerre froide.
+> Le document nomme le « big stick » de Théodore Roosevelt, la « diplomatie du dollar » de Taft et le « bon voisinage », qu'il attribue à Wilson (les historiens l'associent plutôt à Franklin D. Roosevelt, en 1933). Le rideau de fer et le plan Marshall relèvent de la guerre froide.
 
 ## Question
 
@@ -46,3 +46,69 @@ Quelle est la principale différence entre la doctrine de Monroe (1823) et la po
 - [ ] Il n'y a aucune différence : les deux expressions désignent la même politique.
 
 > Le document explique que la doctrine de Monroe « se mue en une forme d'impérialisme au profit des États-Unis » : sous ce couvert, Washington intervient pour défendre ses propres intérêts.
+
+## Question
+
+Quels territoires forment la Fédération du Mali le 17 janvier 1959 ?
+
+- [ ] Le Sénégal et la Guinée
+- [x] Le Sénégal et le Soudan français
+- [ ] Le Sénégal et la Mauritanie
+- [ ] Le Soudan français et la Côte d'Ivoire
+
+> Le Sénégal et le Soudan français (actuel Mali) s'unissent dans la Fédération du Mali, qui devient indépendante le 20 juin 1960 avant d'éclater le 20 août 1960.
+
+## Question
+
+Que prévoit la loi-cadre Defferre de 1956 dans les territoires d'Afrique noire française ?
+
+- [ ] L'indépendance immédiate
+- [x] Le suffrage universel et l'autonomie interne, avec des conseils de gouvernement
+- [ ] La création de l'AOF
+- [ ] La suppression des députés africains
+
+> La loi-cadre de 1956 instaure le suffrage universel et des conseils de gouvernement élus : au Sénégal, Mamadou Dia en devient le vice-président en 1957.
+
+## Question
+
+Que proclame la doctrine de Monroe en 1823 ?
+
+- [ ] La conquête de l'Afrique par les États-Unis
+- [x] « L'Amérique aux Américains » : les Européens ne doivent plus intervenir sur le continent américain
+- [ ] L'alliance des États-Unis avec l'Espagne
+- [ ] La fin de l'esclavage aux États-Unis
+
+> Le président James Monroe refuse toute nouvelle colonisation européenne en Amérique. Au début du XXᵉ siècle, cette doctrine sert à justifier les interventions américaines.
+
+## Question
+
+Qu'est-ce que la politique du « big stick » de Théodore Roosevelt ?
+
+- [ ] Une aide alimentaire aux pays d'Amérique latine
+- [x] L'usage de la menace et de l'intervention militaire pour défendre les intérêts américains
+- [ ] La construction de ponts entre les États américains
+- [ ] Le refus de toute intervention à l'étranger
+
+> Roosevelt résume sa politique par la formule « Parle doucement et porte un gros bâton » : il intervient notamment en République dominicaine et soutient la sécession du Panama en 1903.
+
+## Question
+
+Quelle guerre permet aux États-Unis de prendre Porto Rico, les Philippines et Guam en 1898 ?
+
+- [ ] La guerre de Sécession
+- [x] La guerre hispano-américaine
+- [ ] La Première Guerre mondiale
+- [ ] La guerre du Mexique
+
+> Vaincue en 1898, l'Espagne cède Porto Rico, Guam et les Philippines ; Cuba devient indépendante mais passe sous tutelle américaine (amendement Platt, 1901).
+
+## Question
+
+Lors du référendum du 28 septembre 1958, quel choix fait le Sénégal ?
+
+- [ ] Il vote « non » et devient indépendant immédiatement
+- [x] Il vote « oui » et devient une république autonome au sein de la Communauté française
+- [ ] Il refuse de voter
+- [ ] Il est rattaché à la Gambie
+
+> Le Sénégal vote « oui » et devient république autonome le 25 novembre 1958. Seule la Guinée de Sékou Touré vote « non » et devient indépendante le 2 octobre 1958.

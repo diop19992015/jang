@@ -46,3 +46,69 @@ Quelle est la limite principale de la coopération évoquée dans le corrigé ?
 - [ ] Elle supprime la spécialisation des pays aidés.
 
 > Le corrigé souligne l'endettement, les conditions (programmes d'ajustement structurel des années 1980-1990) et la dépendance ; les pays aidés restent souvent exportateurs de matières premières.
+
+## Question
+
+Avec une échelle de 1 cm pour 0,2 point d'IDH, quelle hauteur doit avoir la barre de la Chine (IDH 0,758) ?
+
+- [ ] 0,76 cm
+- [ ] 1,52 cm
+- [x] Environ 3,79 cm
+- [ ] 7,58 cm
+
+> 1 cm représente 0,2, donc 1 point d'IDH vaut 5 cm : $0{,}758 \times 5 = 3{,}79$ cm.
+
+## Question
+
+Que mesure l'indice synthétique de fécondité ?
+
+- [ ] Le nombre de naissances pour 1 000 habitants
+- [x] Le nombre moyen d'enfants par femme au cours de sa vie féconde
+- [ ] Le nombre de décès d'enfants de moins d'un an
+- [ ] La part des jeunes dans la population
+
+> L'ISF donne le nombre moyen d'enfants par femme : 4,63 au Sénégal, moins de 2 en France et en Chine. Le nombre de naissances pour 1 000 habitants est le taux de natalité.
+
+## Question
+
+D'après le document 2, environ combien de fois le PIB par habitant de la France est-il plus élevé que celui du Sénégal ?
+
+- [ ] 3 fois
+- [ ] 10 fois
+- [x] 30 fois
+- [ ] 100 fois
+
+> $42\,953 \div 1\,441 \approx 29{,}8$, soit environ **30 fois** plus.
+
+## Question
+
+À partir de quelle valeur l'IDH d'un pays est-il considéré comme « très élevé » ?
+
+- [ ] 0,500
+- [ ] 0,700
+- [x] 0,800
+- [ ] 0,950
+
+> Seuils du PNUD : IDH très élevé à partir de 0,800, élevé de 0,700 à 0,799, moyen de 0,550 à 0,699, faible en dessous de 0,550. La France (0,891) est donc très développée, le Sénégal (0,514) faiblement.
+
+## Question
+
+Quel gaz à effet de serre est principalement rejeté par la combustion du charbon, du pétrole et du gaz ?
+
+- [ ] L'oxygène
+- [x] Le dioxyde de carbone (CO₂)
+- [ ] L'azote
+- [ ] La vapeur d'eau des barrages
+
+> La combustion des énergies fossiles libère du **dioxyde de carbone**, principal gaz à effet de serre d'origine humaine. L'élevage et les rizières rejettent surtout du méthane.
+
+## Question
+
+Parmi ces organismes cités dans le document 1, lequel est une institution **africaine** de financement du développement ?
+
+- [ ] Le Fonds monétaire international (FMI)
+- [ ] La Banque mondiale
+- [x] La Banque africaine de développement (BAD)
+- [ ] Le Club de Paris
+
+> La BAD, dont le siège est à Abidjan, finance des projets sur le continent africain. Le FMI et la Banque mondiale sont des institutions mondiales ; le Club de Paris regroupe des États créanciers.

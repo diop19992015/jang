@@ -4,14 +4,14 @@
 
 ## Sujet A — Dissertation : les réseaux sociaux
 
-**Structure attendue** (20 pts partagés) :
+**Structure attendue** (20 pts ; répartition indicative, le barème officiel n'est pas publié) :
 
-| Partie | Contenu | Points typiques |
+| Partie | Contenu | Points indicatifs |
 | --- | --- | --- |
-| Avantage 1 | communiquer et s'informer à faible coût | ~5 |
-| Avantage 2 | e-commerce, emploi, paiement mobile | ~5 |
-| Inconvénient 1 | dangers pour les jeunes (cyberharcèlement, dépendance) | ~5 |
-| Inconvénient 2 | fake news, atteintes à la vie privée | ~5 |
+| Introduction et conclusion | contexte, problématique, plan ; bilan | ~3 |
+| Deux avantages | communiquer et s'informer ; e-commerce, emploi, paiement mobile | ~5 |
+| Deux inconvénients | dangers pour les jeunes (cyberharcèlement, dépendance) ; fake news, vie privée | ~5 |
+| Plaidoyer | acteurs et actions | ~7 |
 
 **Le plaidoyer** (le cœur du sujet) : éduquer au numérique (école : vérifier, protéger, respecter) + rôle des parents (dialogue, contrôle parental) + rôle de l'État (loi, **CDP**, lutte contre la cybercriminalité) + rôle des plateformes + comportement responsable de chaque utilisateur.
 
@@ -55,7 +55,7 @@ CO₂ → réchauffement · pollution de l'air (SO₂, NOₓ, particules fines) 
 
 ## Erreurs classiques
 
-- Faire les **deux** sujets au lieu d'un seul (on ne note que le meilleur, mais le temps est perdu).
-- Oublier le **titre, la graduation et la source** du diagramme (3 points perdus d'un coup).
+- Traiter les **deux** sujets : la consigne demande d'en choisir un seul, et le temps de l'épreuve ne le permet pas.
+- Oublier le **titre, la graduation et la source** du diagramme : ce sont des points du barème.
 - Citer les impacts **sans les extraire du document** à la question 3.
 - Rédiger un « plaidoyer » qui reste général : il faut des **acteurs** (école, parents, État, CDP, plateformes, utilisateur).

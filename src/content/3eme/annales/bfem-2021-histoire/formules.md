@@ -26,7 +26,7 @@ Accroche + **problématique** (une question) → plan annoncé en une phrase →
 
 - **C**iter le fragment visé (sans recopier tout le texte).
 - **E**xpliquer chaque idée avec des mots de cours et des précisions datées.
-- **E**valuer : rappeler l'importance du fait dans le cadre de la consigne.
+- **É**valuer : rappeler l'importance du fait dans le cadre de la consigne.
 
 Exemple repris du corrigé : pour commenter « La seconde Guerre mondiale affaiblit les puissances coloniales », le corrigé cite 1940 (France vaincue et occupée), le Royaume-Uni ruiné, puis ajoute la Charte de l'ONU (1945) : c'est la phrase expliquée, puis replacée dans son contexte.
 
@@ -51,4 +51,4 @@ Exemple repris du corrigé : pacifique → Ghana 1957, Sénégal 1960 ; violente
 | --- | --- |
 | Alfred Sauvy, 1952 | origine de l'expression « Tiers-Monde » |
 | Charte de l'ONU, 1945 | droit des peuples à disposer d'eux-mêmes |
-| Karl Marx, *Le Capital* | doctrinaire des partis socialistes |
+| Karl Marx, *Le Capital* (1867) | théoricien du socialisme, inspirateur des partis ouvriers |

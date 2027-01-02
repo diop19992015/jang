@@ -41,7 +41,7 @@ indices:
 | Le nouvel ordre mondial et les superpuissances anticolonialistes | |
 | Le droit international souscrit par les autorités coloniales | |
 
-*La Première Guerre mondiale comme cause* : de 1914 à 1918, des centaines de milliers de soldats africains combattent en Europe et découvrent les idées d'égalité ; les colonies fournissent denrées et matières premières, ce qui leur donne le sentiment de leur contribution et le droit d'être entendues. En retour, les métropoles concèdent des réformes (loi Blaise Diagne de 1916 sur les anciens combattants) : la remise en cause du système colonial est amorcée.
+*La Première Guerre mondiale comme cause* : de 1914 à 1918, près de 200 000 soldats sont recrutés en AOF ; beaucoup combattent en Europe et y découvrent les idées d'égalité et de liberté. Les colonies fournissent aussi denrées et matières premières : les Africains ont le sentiment d'avoir payé leur part et le droit d'être entendus. La France doit faire des concessions : la loi Blaise Diagne de 1916 confirme la citoyenneté française des originaires des Quatre Communes, en échange de leur engagement militaire. La remise en cause du système colonial est amorcée.
 
 **3. La stratégie des métropoles** *(06 points)*
 

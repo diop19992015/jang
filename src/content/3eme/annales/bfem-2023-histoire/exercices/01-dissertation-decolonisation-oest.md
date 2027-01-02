@@ -19,7 +19,7 @@ indices:
 
 ## Solution
 
-**Introduction.** Colonies françaises fédérées dans l'AOF depuis 1895, les territoires d'Afrique de l'Ouest accèdent à l'indépendance entre 1957 et 1960. **Problématique : quelles forces ont provoqué la décolonisation et par quelles étapes s'est-elle déroulée ?**
+**Introduction.** Colonies françaises fédérées dans l'AOF depuis 1895, les territoires d'Afrique de l'Ouest accèdent à l'indépendance entre 1958 (Guinée) et 1960. **Problématique : quelles forces ont provoqué la décolonisation et par quelles étapes s'est-elle déroulée ?**
 
 **I. Une cause interne et une cause externe**
 

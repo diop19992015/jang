@@ -38,7 +38,7 @@ Chaque idée = **une phrase + un exemple**. Jamais d'idée seule.
 ## Orthographe — les 5 pièges du texte 2021
 
 - *s'était évanoui* : accord avec **le souvenir** (masculin singulier).
-- *refleurissaient* : **re-** + fleurir, double consonne, terminaison -issaient.
+- *refleurissaient* : **re-** + fleurir (2ᵉ groupe), terminaison **-issaient** à l'imparfait.
 - *reviendrait* : conditionnel présent, pas le futur simple.
 - *en toussant, en se chauffant* : gérondif **invariable**.
 - *noircie* : accord avec **la brousse** (féminin singulier).

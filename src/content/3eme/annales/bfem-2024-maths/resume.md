@@ -1,6 +1,6 @@
 # Révision express — BFEM 2024 Mathématiques
 
-> Ce qui faut maîtriser pour refaire le sujet dans les temps.
+> Ce qu'il faut maîtriser pour refaire le sujet dans les temps.
 
 ## Le QCM en bref (0,75 pt par question)
 
@@ -11,7 +11,7 @@
 | 3 | Remplacer le couple dans l'équation de la droite | **A** $m=\pm2$ |
 | 4 | Reconnaître la réciproque de Thalès → parallélisme | **C** $(OI)\parallel(AB)$ |
 | 5 | Angle connu + somme des angles d'un triangle | **C** $60°$ |
-| 6 | Produit scalaire nul → orthogonale | **B** $a=1$ |
+| 6 | Produit scalaire nul → vecteurs orthogonaux | **B** $a=1$ |
 | 7 | Éliminer les réponses non affines puis tester $h(-3)=6$ | **C** $-\frac13x+5$ |
 | 8 | Vérifier la solution dans les deux équations | **A** $(2\,;3)$ |
 
@@ -22,7 +22,7 @@
 3. **Moyenne** : $\dfrac{\sum n_i \times \text{milieu}_i}{\sum n_i}$.
 4. **Médiane** : chercher l'effectif cumulé $\dfrac{n}{2}$, puis **interpolation (Thalès)** dans la classe qui le contient.
 
-**Piges du sujet** : $S_m = 15{,}2$ ha et $S_{me} = 13{,}125$ ha.
+**Résultats à retenir** : $S_m = 15{,}2$ ha et $S_{me} = 13{,}125$ ha.
 
 ## Cercle — à ne jamais mélanger
 

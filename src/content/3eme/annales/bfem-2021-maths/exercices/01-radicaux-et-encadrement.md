@@ -59,11 +59,7 @@ $$
 
 **b)** $2{,}64<\sqrt7<2{,}65$ donne $13{,}2<5\sqrt7<13{,}25$, donc $33{,}2<20+5\sqrt7<33{,}25$, d'où
 
-$$
-3{,}68<u<3{,}70
-$$
-
-Encadrement à $10^{-1}$ près : $3{,}6<u<3{,}8$ (plus finement, $3{,}6<u<3{,}7$).
+En divisant par 9 : $3{,}688<u<3{,}695$. Encadrement à $10^{-1}$ près : $3{,}6<u<3{,}7$.
 
 **3. a)**
 
@@ -77,4 +73,4 @@ $$
 (p+q)^2=9-4\sqrt5+9+4\sqrt5+2=20 \;\Longrightarrow\; p+q=\sqrt{20}=2\sqrt5
 $$
 
-(p est et q sont positifs, donc $p+q>0$).
+($p$ et $q$ sont positifs, donc $p+q>0$ et l'on peut prendre la racine carrée.)

@@ -94,7 +94,7 @@
 
 ### D. Référence
 
-10) **"These self-driving cars"** = AI-powered, autonomous cars.
+10) **"These self-driving cars"** (le texte écrit *vehicles*) = **AI-powered, autonomous cars**.
 11) **"them"** = educators.
 
 ### E. Formes correctes

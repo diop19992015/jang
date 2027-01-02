@@ -14,7 +14,7 @@
 
 *(Source : www.granddebat.fr, Positive Planète, 14 mars 2019.)*
 
-**Consigne** : À la lumière des propos ci-dessus, explique les causes de la surpêche. Analyse deux de ses conséquences puis propose une solution pour chacune d'elle.
+**Consigne** : À la lumière des propos ci-dessus, explique les causes de la surpêche. Analyse deux de ses conséquences puis propose une solution pour chacune d'elles.
 
 > Le barème détaillé de ce sujet n'est pas précisé sur la source : l'épreuve de géographie est notée sur **20 points**, répartis entre les causes, les conséquences et les solutions.
 
@@ -72,7 +72,7 @@
 
 - **Effet de serre** : phénomène naturel par lequel certains gaz de l'atmosphère (vapeur d'eau, CO2, méthane) retiennent une partie de la chaleur émise par la Terre ; renforcé par les activités humaines, il provoque le réchauffement.
 - **Émissions anthropiques** : rejets (de gaz, de polluants) dus aux activités humaines.
-- **Réchauffement climatique** : augmentation de la température moyenne de la Terre et des océans.
+- **Réchauffement climatique** : augmentation de la température moyenne de l'air et des océans observée depuis la fin du XIXᵉ siècle (environ +1,1 °C), due surtout aux gaz à effet de serre d'origine humaine.
 
 **2. Diagramme et interprétation** *(07 points)*
 
@@ -90,7 +90,7 @@
 
 **3. Le poids des grandes puissances et les solutions** *(07 points)*
 
-La Chine (30 %), les États-Unis (13 %) et l'Union européenne (8 %) émettent à eux trois plus de la moitié (51 %) des gaz à effet de serre du monde : ce sont les grandes puissances industrielles qui sont les principales responsables du réchauffement, alors que l'Afrique, qui émet très peu, en subit fortement les effets.
+La phrase à exploiter est celle qui donne les parts des grands émetteurs. La Chine (30 %), les États-Unis (13 %) et l'Union européenne (8 %) émettent à eux trois plus de la moitié (51 %) des gaz à effet de serre du monde : ce sont les grandes puissances industrielles qui sont les principales responsables du réchauffement, alors que l'Afrique, qui émet très peu, en subit fortement les effets.
 
 *Solutions internationales* : l'**Accord de Paris (2015)**, par lequel les États s'engagent à réduire leurs émissions pour limiter le réchauffement bien en dessous de 2 °C ; le développement des **énergies renouvelables** et le financement de la transition des pays pauvres (Fonds vert pour le climat) ; on peut aussi citer le **reboisement**, comme le projet africain de la Grande Muraille verte.
 

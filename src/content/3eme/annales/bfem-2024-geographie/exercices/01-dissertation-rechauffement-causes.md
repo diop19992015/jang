@@ -11,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Contexte** : Les années les plus chaudes jamais enregistrations se succèdent. Les événements extrêmes — sécheresses, inondations, vagues de chaleur — deviennent plus fréquents et plus coûteux, particulièrement en Afrique de l'Ouest.
+**Contexte** : Les années les plus chaudes jamais enregistrées se succèdent. Les événements extrêmes — sécheresses, inondations, vagues de chaleur — deviennent plus fréquents et plus coûteux, particulièrement en Afrique de l'Ouest.
 
 **Consigne** : Explique deux causes du réchauffement climatique, puis analyse deux conséquences de nature différente de ce phénomène.
 

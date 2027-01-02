@@ -37,7 +37,7 @@
 
 ## Le plan type du sujet A
 
-- **I. Deux causes** : A. interne (élites, syndicats, partis) · B. externe (ONU, guerres froides, Bandung, Ghana).
+- **I. Deux causes** : A. interne (élites, syndicats, partis) · B. externe (ONU, guerre froide, Bandung, Ghana).
 - **II. Les étapes** : A. réformes 1944-1956 · B. Communauté puis Fédération du Mali 1958-1959 · C. indépendance 1960.
 
 ## Erreurs classiques

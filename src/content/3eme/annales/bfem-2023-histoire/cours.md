@@ -67,7 +67,7 @@ Théodore Roosevelt tira les conséquences de cette situation nouvelle dans son 
 
 Le passage cite trois stratégies : la politique du **« big stick »** (gros bâton) de Théodore Roosevelt, la **« diplomatie du dollar »** de William Taft et la politique du **« bon voisinage »**.
 
-*Explication de la diplomatie du dollar* : au lieu d'intervenir militairement, les États-Unis étendent leur influence par l'argent : prêts aux gouvernements d'Amérique centrale et des Caraïbes, investissements des banques et des grandes compagnies (comme la United Fruit dans la banane), contrôle des douanes des pays endettés. Ces pays deviennent économiquement dépendants et doivent suivre la politique de Washington. (La politique de « bon voisinage » est le plus souvent associée à Franklin D. Roosevelt, à partir de 1933.)
+*Explication de la diplomatie du dollar* : au lieu d'intervenir militairement, les États-Unis étendent leur influence par l'argent : prêts aux gouvernements d'Amérique centrale et des Caraïbes, investissements des banques et des grandes compagnies (comme la United Fruit dans la banane), contrôle des douanes des pays endettés. Ces pays deviennent économiquement dépendants et doivent suivre la politique de Washington. (Le texte attribue le « bon voisinage » à Wilson ; les historiens l'associent plutôt à Franklin D. Roosevelt, à partir de 1933. Wilson, lui, fit occuper Haïti en 1915 et la République dominicaine en 1916.)
 
 **3. Les conséquences de l'impérialisme américain** *(06 points, 10 lignes maximum)*
 

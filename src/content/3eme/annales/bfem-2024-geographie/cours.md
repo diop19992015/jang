@@ -44,7 +44,7 @@
 
 ### Sujet A — corrigé détaillé
 
-**Introduction.** Le réchauffement climatique est la hausse de la température moyenne de la planète observée depuis la révolution industrielle. Chaque année bat de nouveaux records. **Problématique : qu'est-ce qui provoque ce réchauffement et quelles en sont les conséquences pour les hommes et leur environnement ?**
+**Introduction.** Le réchauffement climatique est la hausse de la température moyenne de la planète observée depuis la révolution industrielle. Les records se succèdent : 2023, puis 2024, ont été les années les plus chaudes jamais mesurées. **Problématique : qu'est-ce qui provoque ce réchauffement et quelles en sont les conséquences pour les hommes et leur environnement ?**
 
 **I. Deux causes**
 
@@ -74,9 +74,11 @@
 | Instagram | 2000 | 4,0 cm |
 | TikTok | 1562 | 3,1 cm |
 
-*Interprétation* : Facebook (3 049 millions) et YouTube (2 991 millions) dominent, chacun avec environ 3 milliards d'utilisateurs, soit plus d'un tiers de l'humanité. Suivent WhatsApp et Instagram (2 000 millions chacun) et TikTok (1 562 millions), plus récent mais en forte croissance. Les réseaux sociaux touchent désormais des milliards de personnes : c'est un phénomène mondial.
+*Interprétation* : Facebook (3 049 millions) et YouTube (2 991 millions) dominent, chacun avec environ 3 milliards d'utilisateurs, soit plus d'un tiers de l'humanité. Suivent WhatsApp et Instagram (2 000 millions chacun) et TikTok (1 562 millions), plus récent mais en forte croissance. Les réseaux sociaux touchent désormais des milliards de personnes : c'est un phénomène mondial. *(On n'additionne pas ces chiffres : une même personne utilise souvent plusieurs réseaux.)*
 
 **2. Deux avantages et deux inconvénients** *(07 points)*
+
+Le passage à exploiter est celui qui décrit les fonctions des réseaux (entrer en contact, converser, échanger photos et informations) et leurs « vastes possibilités ».
 
 *Avantages* : ils permettent de communiquer instantanément et à faible coût avec des personnes éloignées (famille, émigrés) ; ils facilitent l'accès à l'information, à la formation et aux affaires (commerce en ligne, publicité, emplois).
 

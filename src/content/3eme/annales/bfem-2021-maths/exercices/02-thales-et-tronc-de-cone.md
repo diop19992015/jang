@@ -29,7 +29,7 @@ b) Calcule le volume $V$ de ce cône ($\pi\approx3{,}14$). *(1 pt)*
 
 c) Ce cône est sectionné par un plan parallèle à sa base, à mi-hauteur : détermine le volume du tronc obtenu. *(1,5 pt)*
 
-d) Ce tronc sert de moule à des empreintes de même forme, de volume $v=200$ cm³. Combien d'empreintes au maximum peut-on couler avec la matière du tronc ? *(1 pt)*
+d) On fait fondre un tronc plein de cire pour couler de petites bougies de volume $v=20$ cm³ chacune. Combien de bougies au maximum peut-on couler ? *(1 pt)*
 
 ## Solution
 
@@ -64,7 +64,7 @@ $$
 V=\frac13\pi r^2h=\frac13\times3{,}14\times36\times8=301{,}44\ \text{cm}^3
 $$
 
-**c)** Le plan coupe à mi-hauteur : le petit cône enlevé a $h'=4$ cm et, par similarity, $r'=3$ cm. Son volume est
+**c)** Le plan coupe à mi-hauteur : le petit cône enlevé a $h'=4$ cm et, par réduction de rapport $\dfrac12$, $r'=3$ cm. Son volume est
 
 $$
 V'=\frac13\times3{,}14\times9\times4=37{,}68\ \text{cm}^3
@@ -81,7 +81,7 @@ $$
 **d)**
 
 $$
-n=\left\lfloor\frac{263{,}76}{200}\right\rfloor=1
+\frac{263{,}76}{20}=13{,}188
 $$
 
-On peut couler **au maximum 1 empreinte** : les 63,76 cm³ restants ne suffisent pas pour une seconde.
+On peut couler **au maximum 13 bougies** (partie entière) : les 3,76 cm³ restants ne suffisent pas pour une quatorzième.

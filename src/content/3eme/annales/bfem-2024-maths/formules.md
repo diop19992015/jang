@@ -15,7 +15,7 @@ Avec $a=2$, $b=\sqrt{3}$ : $a^2-b^2=1$, donc $M=\sqrt{(2-\sqrt{3})^2}=2-\sqrt{3}
 ## 2. Inéquation du second degré (question 2)
 
 $$
-ax^2+bx+c \geqslant 0 \;\Longrightarrow\; \text{signe constant hors des racines si } a>0, \text{ entre les racines si } a<0
+ax^2+bx+c \geqslant 0 \;\Longrightarrow\; \text{solutions hors des racines si } a>0, \text{ entre les racines si } a<0
 $$
 
 Exemple : $(-4x+8)(3x-5)\geqslant 0$ → racines $2$ et $\frac{5}{3}$, coefficient de $x^2$ négatif → **entre** les racines : $\left[\frac{5}{3}\,;2\right]$.
@@ -64,10 +64,10 @@ $$
 
 Exemple : $R=1{,}2$ cm, $\alpha=252°$ → $r=0{,}84$ cm, $A_L=1{,}008\pi\approx3{,}17$ cm².
 
-Échelle $\dfrac{1}{10}$ : $r'=8{,}4$ cm, $g'=12$ cm, $h'=\sqrt{g'^2-r'^2}\approx8{,}57$ cm, $v\approx633{,}6$ cm³.
+Échelle $\dfrac{1}{10}$ : $r'=8{,}4$ cm, $g'=12$ cm, $h'=\sqrt{g'^2-r'^2}\approx8{,}57$ cm, $v\approx633{,}2$ cm³.
 
 ## 7. Interprétation des résultats
 
 $$
-n_{\max}=\left\lfloor\frac{V}{v}\right\rfloor = \left\lfloor\frac{1\,178\,097}{633{,}6}\right\rfloor = 1860\ \text{boîtes}
+n_{\max}=\left\lfloor\frac{V}{v}\right\rfloor = \left\lfloor\frac{1\,178\,097}{633{,}2}\right\rfloor = 1860\ \text{boîtes}
 $$

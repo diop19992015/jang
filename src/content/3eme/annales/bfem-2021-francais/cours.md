@@ -20,7 +20,7 @@ D'après Robert Delavignette, *Les paysans noirs*, Stock.
 
 > La dernière pluie était tombée et les gens disaient : c'est cette pluie-là qui nettoie le mil. Bientôt le mil sera bon à couper si les sauterelles ne viennent pas. L'on appelait cette dernière pluie la pluie des mangues. En effet, les manguiers refleurissaient et recommençaient à porter fruit… Déjà le souvenir du temps humide s'était évanoui dans le ciel gris et le vent âpre. L'eau qui emplit et décore la terre ne reviendrait pas avant mai. Et les vieux attendaient, en toussant et en se chauffant, la première pluie qui annonce le soleil fort et qui fait jaillir l'herbe dans la brousse noircie par les feux.
 
-*Corrigé des exercices 1 à 2 : voir la seconde partie, « Corrigés — Sujet 2021 ».*
+*Corrigé : voir la seconde partie, « Corrigé du BFEM 2021 ».*
 
 ---
 

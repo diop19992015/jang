@@ -25,7 +25,7 @@
 | Instagram | 2000 |
 | TikTok | 1562 |
 
-- Facebook + YouTube ≈ **6 milliards** d'utilisateurs actifs, soit plus d'un tiers de l'humanité.
+- Facebook et YouTube comptent **chacun environ 3 milliards** d'utilisateurs actifs, soit plus d'un tiers de l'humanité (8,1 milliards d'habitants en 2024). On n'additionne pas les réseaux : une même personne en utilise souvent plusieurs.
 - Échelle pratique : **1 cm pour 500 millions** d'utilisateurs.
 
 ## Le plan type du sujet A

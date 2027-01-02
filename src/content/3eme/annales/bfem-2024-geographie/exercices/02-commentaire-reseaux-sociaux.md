@@ -17,6 +17,8 @@ indices:
 | --- | --- | --- | --- | --- | --- |
 | Utilisateurs | 2960 | 2350 | 1220 | 750 | 556 |
 
+*(Données arrondies composées pour l'exercice.)*
+
 **Document 2** : Les réseaux sociaux permettent d'entrer en contact avec d'autres de manière virtuelle ; converser ou échanger des photos et des informations sont leurs fonctions les plus évidentes. Ils offrent de vastes possibilités, mais il n'existe plus au monde aucun endroit qui ne soit atteint par l'influence de ces nouvelles réalités.
 
 **Consignes** :
@@ -47,7 +49,7 @@ indices:
 | Snapchat | 750 | 1,5 cm |
 | X (Twitter) | 556 | 1,1 cm |
 
-*Interprétation* : Facebook domine nettement (2 960 millions), devant Instagram (2 350 millions). TikTok, plus récent, a dépassé Snapchat et X avec 1 220 millions. Les cinq plateformes réunies dépassent 7 milliards d'utilisateurs : l'usage des réseaux sociaux est devenu massif et mondial, mais très concentré sur quelques plateformes privées.
+*Interprétation* : Facebook domine nettement (2 960 millions), devant Instagram (2 350 millions). TikTok, plus récent, a dépassé Snapchat et X avec 1 220 millions. Facebook seul touche plus d'un tiers de l'humanité (environ 8 milliards d'habitants). On ne peut pas additionner les cinq réseaux, car une même personne en utilise souvent plusieurs ; mais l'usage des réseaux sociaux est devenu massif et mondial, et très concentré sur quelques plateformes privées.
 
 **3. Avantages, inconvénients et village planétaire** *(07 points)*
 

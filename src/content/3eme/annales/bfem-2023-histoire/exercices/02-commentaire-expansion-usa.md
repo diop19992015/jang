@@ -11,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**Contexte** : Au début du XXe siècle, les États-Unis, devenus la première puissance industrielle du monde, étendent leur influence au-delà de leurs frontières. Leur interventionnisme en Amérique latine et dans le Pacifique s'appuie sur des justifications juridiques et des méthodes variées.
+**Contexte** : Au début du XXe siècle, les États-Unis, devenus la première puissance industrielle du monde, étendent leur influence au-delà de leurs frontières. Leur interventionnisme en Amérique latine et dans le Pacifique s'appuie sur des justifications juridiques et des méthodes variées : Théodore Roosevelt pratique la politique du « big stick », son successeur William H. Taft la « diplomatie du dollar », avant que ne s'impose, dans les années 1930, la politique de « bon voisinage ».
 
 **Consignes** :
 
@@ -26,14 +26,14 @@ indices:
 **1. Définitions** *(06 points)*
 
 - **Puissance mondiale** : État dont l'influence politique, économique et militaire s'exerce sur le monde entier.
-- **Canal maritime** : voie d'eau artificielle qui relie deux mers ou deux océans en traversant une isthme (panama).
-- **Dépendance économique** : situation d'un pays dont l'économie dépend d'un autre, qui fournit capitaux, débouchés ou débouche sur ses marchés.
+- **Canal maritime** : voie d'eau artificielle qui relie deux mers ou deux océans en traversant un isthme (canal de Panama, canal de Suez).
+- **Dépendance économique** : situation d'un pays dont l'économie repose sur un autre pays, qui lui fournit capitaux et produits et achète l'essentiel de ses exportations.
 
 **2. Les méthodes d'influence et la diplomatie du dollar** *(08 points)*
 
 Le texte en nomme trois : le **« big stick »** (politique du gros bâton, c'est-à-dire la menace et l'intervention militaire), la **« diplomatie du dollar »** et le **« bon voisinage »**.
 
-*La diplomatie du dollar* : mise en œuvre par William H. Taft, elle consiste à étendre l'influence américaine par l'argent plutôt que par les armes. Les banques et les grandes compagnies accordent des prêts et investissent en Amérique centrale et dans les Caraïbes ; en contrepartie, les États-Unis contrôlent les douanes des pays endettés (comme Haïti ou le Nicaragua). Ces pays, économiquement dépendants, orientent leur politique selon les intérêts de Washington. Exemple : l'influence de la United Fruit dans la banane.
+*La diplomatie du dollar* : mise en œuvre par William H. Taft, elle consiste à étendre l'influence américaine par l'argent plutôt que par les armes. Les banques et les grandes compagnies accordent des prêts et investissent en Amérique centrale et dans les Caraïbes ; en contrepartie, les États-Unis contrôlent les douanes des pays endettés (comme le Nicaragua à partir de 1911). Ces pays, économiquement dépendants, orientent leur politique selon les intérêts de Washington. Exemple : l'influence de la United Fruit dans la banane.
 
 **3. Les effets sur l'Amérique latine** *(06 points, 10 lignes maximum)*
 

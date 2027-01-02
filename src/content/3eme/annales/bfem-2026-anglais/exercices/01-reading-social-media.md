@@ -15,7 +15,7 @@ indices:
 
 > Social media are now part of teenagers' lives. Apps such as TikTok and Instagram allow users to share videos and photos in a few seconds. However, experts warn that young people may spend several hours online every day. As a consequence, some pupils sleep late, wake up tired and lose concentration at school. In addition, fake news spreads quickly and teenagers often believe it without checking other sources. That is why parents and teachers should discuss screen time with young people and set clear rules.
 
-**A. Choose a, b or c (2 pts)**
+**A. Choose a, b or c (1,5 pt)**
 
 1) *As a consequence* introduces… a) a cause b) a result c) a solution.
 2) *checking other sources* means… a) reading only one website b) verifying information elsewhere c) publishing news.
@@ -26,7 +26,7 @@ indices:
 4) Fake news spreads very fast.
 5) Parents and teachers should discuss screen time with young people.
 
-**C. Complete (2 pts)**
+**C. Complete (1,5 pt)**
 
 6) Apps allow users … videos and photos.
 7) Some pupils wake up … and lose concentration.
@@ -34,19 +34,19 @@ indices:
 
 **D. Reference (1 pt)**
 
-9) *it* (line 4) — what does it refer to?
+9) *it* (5th sentence) — what does it refer to?
 
-**E. Correct one mistake (2 pts)**
+**E. Correct one mistake (1 pt)**
 
 10) Teenagers doesn't check other sources.
 11) They was spending several hours online.
 
 **F. Reorder the segments (2 pts)**
 
-12) should set / Teachers / with parents / clear rules / to talk
+12) should talk / Teachers / with parents / clear rules / to set
 13) sleep late / Some pupils / and lose / because they use phones / concentration
 
-**G. Match each sentence with its notion (2 pts)**
+**G. Match each sentence with its notion (1 pt)**
 
 14) "Could you lower the volume, please?" — Polite Request / Surprise / Disagreement
 15) "I don't agree: phones help us learn." — Polite Request / Disagreement / Giving Directions

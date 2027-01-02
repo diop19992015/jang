@@ -47,7 +47,7 @@ $$
 | Voix passive | **could be** + participe | *the technology could **be used** by bad actors* |
 | Nom après *than* | adjectif → nom | *more persuasive than **reality** itself* |
 | Past perfect | had + participe | *after several students **had used** technology* |
-| Discours rapporté | ban + **students' use of** | *ban **students' use of** mobile phones* |
+| Génitif (cas possessif) | **students'** + nom | *ban **students' use of** mobile phones* |
 
 ## 5. Vocabulaire de référence du sujet
 

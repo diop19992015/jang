@@ -44,4 +44,4 @@ Voix active : « Le vent **balayait** la cour. » (Le sujet de la passive devien
 
 **5.** *restèrent* : **passé simple de l'indicatif** (3ᵉ pers. du pluriel, terminaison *-èrent*). Conditionnel présent : **resteraient**.
 
-**Barème :** transformations correctes (2), analyse logique complète (2), champs lexical classés (2), relative (1), temps et conditionnel (1).
+**Barème :** transformations correctes (2), analyse logique complète (2), champs lexicaux classés (2), relative (1), temps et conditionnel (1).

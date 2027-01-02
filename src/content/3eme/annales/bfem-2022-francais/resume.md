@@ -34,7 +34,7 @@ $$
 - **Conséquence** : *si bien que*, *tellement… que*.
 - **Passé simple / passé antérieur** : *perdirent* / *eurent perdu*.
 
-| Basé sur | Passé simple | Passé antérieur |
+| Verbe | Passé simple | Passé antérieur |
 | --- | --- | --- |
 | perdre | perdirent | eurent perdu |
 | avoir | eut / eurent | eut eu / eurent eu |
@@ -43,7 +43,7 @@ $$
 
 - Familles de mots : *doux → douceur → adoucir → doucement*.
 - Homonymes : *coup / coût / cou*.
-- Paronymes : *rire / livre / tire*.
+- Paronymes : *rire / lire*, *éruption / irruption*.
 - Antonymes : *gai → triste*.
 - Sens figuré : « tout se taisait » = plus aucun bruit.
 
@@ -53,4 +53,4 @@ $$
 - Oublier la **troisième partie** (votre position) dans la composition comparée.
 - Confondre plus-que-parfait (*avaient perdu*) et passé antérieur (*eurent perdu*).
 - Écrire « Ce sont les coups de pilon **qui étaient** devenus rares » sans **qui**.
-- Donner un antonyme qui n'est pas de la même famille de sens (*gai → joyeux* est un synonyme).
+- Donner un synonyme au lieu d'un antonyme (*gai → joyeux* est un synonyme ; l'antonyme est *triste*).

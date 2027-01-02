@@ -20,8 +20,8 @@ $$
 
 **Exemple repris du corrigé (sujet 1) :**
 
-- **I.** *Vol de nuit* : des personnages secondaires doutent et voudraient renoncer.
-- **II.** Rivière ne jamais céder ; Ramatoulaye se battre seule pour ses enfants.
+- **I.** *Vol de nuit* : l'épouse de Fabien finit par accepter sa disparition ; *Une si longue lettre* : Ramatoulaye accepte d'abord en silence le second mariage de Modou.
+- **II.** Rivière refuse de céder ; Aïssatou quitte Mawdo et reconstruit sa vie ; Ramatoulaye élève seule ses enfants.
 - **III.** La lutte est plus féconde ; nuance : une résignation lucide peut précéder un sursaut.
 
 Connecteurs : *d'une part*, *d'autre part*, *en revanche*, *toutefois*, *en définitive*.
@@ -39,7 +39,7 @@ $$
 | Règle | Formule | Exemple repris du corrigé |
 | --- | --- | --- |
 | Mise en relief | **Ce sont… qui…** | *Ce sont les coups de pilon qui étaient devenus rares.* |
-| Rapport de cause | **comme / parce que + proposition** | *Comme les récoltes avaient été maigres, la sécheresse sévissait.* |
+| Rapport de cause | **comme / parce que + proposition** | *Les récoltes avaient été maigres parce que la sécheresse sévissait.* |
 | Rapport de conséquence | **si bien que** | *La sécheresse sévissait si bien que les récoltes avaient été maigres.* |
 | Plus-que-parfait | avoir/être + participe passé | *les récoltes avaient été maigres* |
 | Passé simple | 3ᵉ pers. -irent / -urent | *les vacances **perdirent** leur charme* |
@@ -47,7 +47,7 @@ $$
 
 ## 5. Vocabulaire de référence du sujet
 
-- Homonyme : même son, même écriture, sens différent → *coup / coût*.
-- Paronyme : mots voisins qui se ressemblent → *rire / livre*.
+- Homonyme : même prononciation, sens différent (l'écriture peut changer) → *coup / coût / cou*.
+- Paronyme : mots presque semblables, sans être identiques, et de sens différent → *rire / lire*.
 - Antonyme : sens opposé → *gai / triste*.
 - Famille de mots : même radical → *doux, douceur, adoucir, doucement*.

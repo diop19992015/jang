@@ -38,9 +38,9 @@ Exemple repris du corrigé : *diplomatie du dollar* = influence par l'argent (pr
 | Décolonisation du Sénégal | 1944 Brazzaville · 1946 Union française · 1956 loi-cadre · 1958 Communauté · 1960 indépendance |
 | Impérialisme américain | 1823 Monroe · 1898 guerre hispano-américaine · 1904 Roosevelt · 1914 Panama |
 
-## 5. Lire un document ancien
+## 5. Lire un document d'historien
 
-- Repérer **la date** du document (ici : message Roosevelt du 6 décembre 1904) et l'auteur.
+- Repérer **l'auteur** (ici l'historien Claude Fohlen, dans l'*Encyclopædia Universalis*) et **la date des faits** évoqués (le message de Roosevelt du 6 décembre 1904).
 - Comprendre que le document peut employer des **euphémismes** : « panaméricaine » masque la défense des intérêts nord-américains.
 - Relier chaque affirmation à un **fait daté** : « big stick » → République dominicaine ; « diplomatie du dollar » → prêts et contrôle des douanes.
 

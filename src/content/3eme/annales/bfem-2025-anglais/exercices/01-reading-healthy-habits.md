@@ -20,13 +20,13 @@ indices:
 1) Two bad eating habits mentioned in the text
 2) One effect of these habits at school
 
-**B. Choose a, b or c (2 pts)**
+**B. Choose a, b or c (1,5 pt)**
 
 3) *As a result* introduces… a) a cause b) a consequence c) a solution.
 4) *afford* means… a) buy b) enjoy c) carry.
 5) Teenagers who cook local dishes… a) gain weight b) stay healthier c) drink more sodas.
 
-**C. Complete (2 pts)**
+**C. Complete (1,5 pt)**
 
 6) Doctors say this habit can … serious illnesses.
 7) Schools should … pupils how to choose a balanced meal.
@@ -34,14 +34,14 @@ indices:
 
 **D. Reference (1 pt)**
 
-9) *these habits* (line 4) — what does it refer to?
+9) *this habit* (4th sentence) — what does it refer to?
 
-**E. Correct one mistake (2 pts)**
+**E. Correct one mistake (1 pt)**
 
 10) Teenagers doesn't cook simple dishes.
 11) They was feeling tired in class.
 
-**F. Write about the topic (2 pts)**
+**F. Write about the topic (1,5 pt)**
 
 Give one cause, one consequence and one solution about unhealthy eating among teenagers.
 
@@ -58,7 +58,7 @@ Give one cause, one consequence and one solution about unhealthy eating among te
 6) **cause** (after *can*) 7) **teach** (after *should*) 8) **Healthy** (majuscule en début de phrase).
 
 **D.**
-9) *these habits* refers to **eating fast food every day and drinking sugary sodas instead of water**.
+9) *this habit* refers to **eating fast food every day and drinking sugary sodas instead of water**.
 
 **E.**
 10) *doesn't* → **don't** (sujet *teenagers*, pluriel).

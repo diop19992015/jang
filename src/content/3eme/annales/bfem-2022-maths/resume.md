@@ -21,7 +21,7 @@
    - $a>0$ : négatif **entre** les racines → ici $\left[-\dfrac32\,;3\right]$.
 4. Encadrement : propager $1{,}732<\sqrt3<1{,}733$ puis changer de signe **avant** d'ajouter 3.
 
-**Piges du sujet** : $S=\left\{-\dfrac{2\sqrt7}{7}\,;\dfrac{2\sqrt7}{7}\right\}$ et $1{,}26<3-\sqrt3<1{,}27$.
+**Résultats à retenir** : $S=\left\{-\dfrac{2\sqrt7}{7}\,;\dfrac{2\sqrt7}{7}\right\}$ et $1{,}26<3-\sqrt3<1{,}27$.
 
 ## Modélisation — le réflexe « deux inconnues »
 
@@ -41,7 +41,7 @@ $$
 
 ## Erreurs classiques
 
-- Oublier de **diviser l'équation** pour faire disparaître $-4x$ des deux côtés.
+- Ne pas voir que les termes en $-4x$ **s'éliminent** des deux côtés : l'équation se ramène à $7x^2=4$.
 - Résoudre l'inéquation « hors des racines » alors que $a>0$ (inversion du sens).
 - Confondre aire latérale ($\pi rg$) et aire totale ($\pi rg+\pi r^2$).
 - Élever $k$ au **cube** pour les volumes… mais au **carré** pour les aires.

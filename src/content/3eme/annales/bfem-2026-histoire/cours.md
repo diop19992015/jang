@@ -54,7 +54,7 @@
 
 **A. Les causes.** L'Allemagne et Berlin (situé en zone soviétique) sont partagés en quatre zones d'occupation. En 1948, les Occidentaux unifient leurs zones et créent une nouvelle monnaie, le Deutsche Mark. Staline y voit une menace.
 
-**B. Le déroulement.** En juin 1948, les Soviétiques bloquent toutes les routes terrestres menant à Berlin-Ouest. Les Américains organisent un gigantesque pont aérien qui ravitaille la ville pendant près d'un an. Staline lève le blocus en mai 1949.
+**B. Le déroulement.** En juin 1948, les Soviétiques bloquent toutes les routes terrestres menant à Berlin-Ouest. Les Américains et les Britanniques organisent un gigantesque pont aérien qui ravitaille la ville pendant près d'un an. Staline lève le blocus en mai 1949.
 
 **C. Les conséquences.** L'Allemagne est coupée en deux : RFA (à l'Ouest) et RDA (à l'Est) en 1949. Les blocs se renforcent militairement : création de l'OTAN (avril 1949), puis du pacte de Varsovie (1955). (On pouvait aussi analyser la guerre de Corée, 1950-1953.)
 

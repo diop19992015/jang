@@ -24,7 +24,7 @@ Le tableau ci-dessous donne les durées d'attente, en minutes, mesurées auprès
 
 **2.** Calcule la durée d'attente moyenne. *(1 pt)*
 
-**3.** Quel pourcentage des clients a attendu au plus 30 minutes ? *(1 pt)*
+**3.** Quel pourcentage des clients a attendu moins de 30 minutes ? *(1 pt)*
 
 **4.** En utilisant le théorème de Thalès, calcule la médiane des durées d'attente. *(1,5 pt)*
 
@@ -46,7 +46,7 @@ $$
 \bar x=\frac{4\times5+11\times15+13\times25+7\times35+5\times45}{40}=\frac{20+165+325+245+225}{40}=\frac{980}{40}=24{,}5\ \text{min}
 $$
 
-**3.** Les durées inférieures ou égales à 30 minutes sont celles des trois premières classes : $4+11+13=28$ clients :
+**3.** Les durées inférieures à 30 minutes sont celles des trois premières classes : $4+11+13=28$ clients :
 
 $$
 \frac{28}{40}=0{,}70=70\,\%

@@ -46,3 +46,69 @@ Une pyramide de volume 32 dm³ est réduite d'un coefficient $k=\dfrac34$. Quel 
 - [ ] 21,33 dm³
 
 > Les volumes se réduisent avec le cube du coefficient : $V_2=\left(\dfrac34\right)^3\times32=\dfrac{27}{64}\times32=13{,}5$ dm³.
+
+## Question
+
+Quel est le coefficient directeur de la droite $(D)$ d'équation $3y=6x+2$ ?
+
+- [ ] $\dfrac32$
+- [ ] $\dfrac23$
+- [x] $2$
+- [ ] $6$
+
+> On divise par 3 : $y=2x+\dfrac23$. Le coefficient directeur est le nombre qui multiplie $x$, soit $2$.
+
+## Question
+
+Pour quelles valeurs de $n$ les vecteurs $\vec u\binom{n}{1}$ et $\vec v\binom{n}{-4}$ sont-ils orthogonaux ?
+
+- [ ] $n=1$ ou $n=4$
+- [ ] $n=4$ ou $n=-4$
+- [x] $n=2$ ou $n=-2$
+- [ ] Pour aucune valeur
+
+> Orthogonalité : $n\times n+1\times(-4)=0$, soit $n^2=4$, donc $n=2$ ou $n=-2$.
+
+## Question
+
+Un père achète 10 volailles pour 32 000 F : un pigeon coûte 2 000 F et une pintade 5 000 F. Combien achète-t-il de pigeons et de pintades ?
+
+- [x] 6 pigeons et 4 pintades
+- [ ] 4 pigeons et 6 pintades
+- [ ] 5 pigeons et 5 pintades
+- [ ] 8 pigeons et 2 pintades
+
+> $x+y=10$ et $2x+5y=32$ ; avec $y=10-x$ : $2x+50-5x=32$, d'où $x=6$ et $y=4$. Vérification : $12\,000+20\,000=32\,000$ F.
+
+## Question
+
+Sachant que $1{,}732<\sqrt3<1{,}733$, quel est l'encadrement de $3-\sqrt3$ à $10^{-2}$ près ?
+
+- [ ] $1{,}27<3-\sqrt3<1{,}28$
+- [x] $1{,}26<3-\sqrt3<1{,}27$
+- [ ] $4{,}73<3-\sqrt3<4{,}74$
+- [ ] $-1{,}27<3-\sqrt3<-1{,}26$
+
+> $-1{,}733<-\sqrt3<-1{,}732$, donc $1{,}267<3-\sqrt3<1{,}268$ ; à $10^{-2}$ près : $1{,}26<3-\sqrt3<1{,}27$.
+
+## Question
+
+Une pyramide a un volume de 32 dm³ et une hauteur de 6 dm. Quelle est l'aire de sa base ?
+
+- [ ] $\dfrac{32}{6}$ dm²
+- [x] 16 dm²
+- [ ] 192 dm²
+- [ ] 64 dm²
+
+> $V=\dfrac13\times\mathcal B\times h$, donc $\mathcal B=\dfrac{3V}{h}=\dfrac{3\times32}{6}=16$ dm².
+
+## Question
+
+Une borne a un volume de 18,5 dm³. Combien de bornes peut-on fabriquer avec 1,85 m³ de béton ?
+
+- [ ] 10
+- [x] 100
+- [ ] 1 000
+- [ ] 18
+
+> $18{,}5$ dm³ $=0{,}0185$ m³, car $1$ m³ $=1\,000$ dm³ ; et $\dfrac{1{,}85}{0{,}0185}=100$ bornes.

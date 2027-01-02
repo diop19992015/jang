@@ -51,5 +51,5 @@ $$
 
 ## 6. Citer les deux documents
 
-- **Document chiffré** : donne les valeurs, additionne, compare (Facebook + YouTube ≈ 6 milliards).
+- **Document chiffré** : donne les valeurs, compare, rapporte à la population mondiale (Facebook ≈ 3 milliards d'utilisateurs sur 8,1 milliards d'habitants, soit plus d'un tiers). Attention : on n'additionne pas les utilisateurs de réseaux différents, car une même personne est comptée plusieurs fois.
 - **Document texte** : reprend une expression exacte (« bousculent notre rapport à l'espace ») et traduis-la en mots de cours (la distance ne compte plus).

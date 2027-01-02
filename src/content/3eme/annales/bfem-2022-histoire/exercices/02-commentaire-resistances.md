@@ -5,7 +5,7 @@ type: bfem
 annee: 2022
 indices:
   - Chaque type de résistance doit être défini puis illustré par un nom propre daté.
-  - Les causes de l'échec se lisent dans la phrase « à cause d'une bonne organisation… » : reprends chaque terme du texte.
+  - Les causes de l'échec : supériorité technique, organisation, logistique, divisions exploitées, isolement. Développe chacune avec un exemple.
   - Montre le lien logique : c'est l'échec qui pousse à changer de forme de lutte.
 ---
 
@@ -16,7 +16,7 @@ indices:
 **Consignes** :
 
 1. Définir les termes suivants : Conquête coloniale, Résistance, Insurrection. *(06 points)*
-2. À partir des causes évoquées dans le contexte, explique pourquoi les résistances armées ont échoué en Afrique. *(07 points)*
+2. Explique pourquoi la plupart des résistances armées ont échoué en Afrique. *(07 points)*
 3. Analyse en quoi cet échec a préparé les luttes pour l'indépendance. *(07 points)*
 
 *(20 points ; commentaire de documents, 2 heures d'épreuve partagée avec la géographie.)*
@@ -27,7 +27,7 @@ indices:
 
 - **Conquête coloniale** : occupation progressive d'un territoire africain par une puissance européenne, qui s'y installe de force pour l'exploiter.
 - **Résistance** : refus, sous toutes ses formes, de la domination coloniale.
-- **Insurrection** : soulèvement armé et spontané ou organisé d'une population contre l'autorité qui la gouverne.
+- **Insurrection** : soulèvement armé, spontané ou organisé, d'une population contre l'autorité qui la gouverne.
 
 **2. Pourquoi les résistances armées ont-elles échoué ?** *(07 points)*
 

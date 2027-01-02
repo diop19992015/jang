@@ -15,11 +15,11 @@ indices:
 
 **2)** On considère l'inéquation $3(x-4)(x+2)\leqslant0$.
 
-a) Détermine le signe de $5-3\sqrt5$ puis déduis-en que le réel $\sqrt5-1$ est solution de l'inéquation. *(1,5 pt)*
+a) Détermine le signe de $\sqrt5-5$ et celui de $\sqrt5+1$, puis déduis-en que le réel $\sqrt5-1$ est solution de l'inéquation. *(1,5 pt)*
 
 b) Résous l'inéquation dans $\mathbb{R}$. *(1 pt)*
 
-**3)** Montre que $5\sqrt8-3\sqrt{18}+\sqrt{32}-\sqrt{50}=\sqrt2$. *(1 pt)*
+**3)** Montre que $5\sqrt8-3\sqrt{18}+\sqrt{32}-2\sqrt8=\sqrt2$. *(1 pt)*
 
 **4)** Donne un encadrement de $2\sqrt3-1$ à $10^{-2}$ près, sachant que $1{,}732<\sqrt3<1{,}733$. *(1 pt)*
 
@@ -35,9 +35,9 @@ $$
 S=\{-\sqrt2\,;\sqrt2\}
 $$
 
-**2) a)** $(3\sqrt5)^2=9\times5=45$ et $5^2=25$ : comme $45>25$, on a $3\sqrt5>5$, donc $5-3\sqrt5<0$.
+**2) a)** Comme $5<25$, on a $\sqrt5<\sqrt{25}=5$ : $\sqrt5-5<0$. Et $\sqrt5+1>0$ comme somme de deux nombres positifs.
 
-Pour $x=\sqrt5-1$ : $x-4=\sqrt5-5<0$ et $x+2=\sqrt5+1>0$, donc
+Pour $x=\sqrt5-1$ : $x-4=\sqrt5-5<0$ et $x+2=\sqrt5+1>0$, donc le produit $3(x-4)(x+2)$ est négatif. Par le calcul :
 
 $$
 3(x-4)(x+2)=3(\sqrt5-5)(\sqrt5+1)=3(5+\sqrt5-5\sqrt5-5)=3\times(-4\sqrt5)=-12\sqrt5
@@ -51,10 +51,10 @@ $$
 S=[-2\,;4]
 $$
 
-**3)** $\sqrt8=2\sqrt2$, $\sqrt{18}=3\sqrt2$, $\sqrt{32}=4\sqrt2$, $\sqrt{50}=5\sqrt2$ :
+**3)** $\sqrt8=2\sqrt2$, $\sqrt{18}=3\sqrt2$, $\sqrt{32}=4\sqrt2$ :
 
 $$
-5\times2\sqrt2-3\times3\sqrt2+4\sqrt2-5\sqrt2=10\sqrt2-9\sqrt2+4\sqrt2-5\sqrt2=\sqrt2
+5\times2\sqrt2-3\times3\sqrt2+4\sqrt2-2\times2\sqrt2=10\sqrt2-9\sqrt2+4\sqrt2-4\sqrt2=\sqrt2
 $$
 
 **4)** $1{,}732<\sqrt3<1{,}733$ donne $3{,}464<2\sqrt3<3{,}466$, donc

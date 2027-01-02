@@ -31,10 +31,10 @@
 | *one of the easier* | *one of the* + superlatif | *one of the **easiest*** |
 | *Last year, we continue* | marqueur de passé | *Last year, we **continued*** |
 
-## Les adverbes de quantité
+## Les quantifieurs
 
 $$
-\text{many} + \text{comptable} \qquad \text{much} + \text{incomptable} \qquad \text{little} = \text{peu de}
+\text{many} + \text{comptable} \qquad \text{much} + \text{incomptable} \qquad \text{little} = \text{peu de (+ incomptable)}
 $$
 
 *Many popular apps* (comptable, pluriel) — jamais *much apps*.
@@ -46,7 +46,7 @@ $$
 - **Question rhétorique** : *Why don't you stop… ?*
 - Éviter les formules polies (*Please…*, *You can use…*) qui expriment la gentillesse.
 
-## Rédaction (Topic 1) : la structure en 3 mouvements
+## Rédaction (Topic 1) : la structure en 4 mouvements
 
 $$
 \text{Introduction} + \text{Advantages} + \text{Disadvantages} + \text{Opinion}
@@ -58,5 +58,5 @@ Connecteurs : *On the one hand*, *On the other hand*, *In my opinion*, *In concl
 
 - Oublier *On the one hand / On the other hand* : le plan disparaît.
 - Écrire *In my opinion* sans phrase d'avis complète.
-- Mélanger *too much* (trop) et *too many* (trop de, comptable).
+- Mélanger *too much* (trop de + incomptable : *too much time*) et *too many* (trop de + comptable : *too many apps*).
 - Rédiger un dialogue sans *turn-taking* (« What do you think? » / « I believe… »).

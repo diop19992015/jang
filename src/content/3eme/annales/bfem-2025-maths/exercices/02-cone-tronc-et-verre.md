@@ -23,13 +23,13 @@ L'unité de longueur est le centimètre. On considère un cône de révolution d
 
 **4.** Ce cône est sectionné par un plan parallèle à sa base avec un coefficient de réduction $k=\dfrac25$. Détermine la hauteur du tronc obtenu. *(1,5 pt)*
 
-**Partie II.** Un atelier fabrique 60 lampes de bureau dont la suspension en verre a la forme du tronc précédent.
+**Partie II.** Un atelier fabrique 60 lampes de bureau dont le pied, en verre massif, a la forme du tronc précédent.
 
-**1.** Calcule le volume d'une lampe (c'est-à-dire du tronc). *(2 pts)*
+**1.** Calcule le volume du pied d'une lampe (c'est-à-dire du tronc). *(2 pts)*
 
 **2.** Le verre a une masse volumique de $2{,}5$ g/cm³. Calcule la masse totale de verre nécessaire à la fabrication des 60 lampes, à l'unité près par excès. *(2 pts)*
 
-**3.** On veut vernir la surface latérale de chaque lampe. Un pot de vernis couvre 0,25 m² et coûte 2000 F. Calcule la dépense minimale en vernis pour les 60 lampes. *(2 pts)*
+**3.** On veut vernir la surface latérale de chaque pied. Un pot de vernis couvre 0,25 m² et coûte 2000 F. Calcule la dépense minimale en vernis pour les 60 lampes. *(2 pts)*
 
 ## Solution
 
@@ -65,7 +65,7 @@ $$
 
 À $10^{-2}$ près par excès : **293,91 cm³**.
 
-**2.** Masse d'une lampe : $293{,}904\times2{,}5=734{,}76$ g, donc pour 60 lampes :
+**2.** Masse d'un pied : $293{,}904\times2{,}5=734{,}76$ g, donc pour 60 lampes :
 
 $$
 M=60\times293{,}904\times2{,}5=44\,085{,}6\ \text{g}
@@ -73,7 +73,7 @@ $$
 
 À l'unité près par excès : **44 086 g**, soit environ **44,09 kg** de verre.
 
-**3.** Surface latérale d'une lampe :
+**3.** Surface latérale d'un pied :
 
 $$
 a_L^{\text{lampe}}=a_L\left(1-k^2\right)=204{,}10\times\left(1-\frac{4}{25}\right)=204{,}10\times0{,}84=171{,}444\ \text{cm}^2

@@ -44,7 +44,7 @@ $$
 | --- | --- | --- |
 | Préposition de pression | pressure **from** sb | *the pressure **from** her mother* |
 | Comparatif | adj. court **-er + than** | *darker **than before*** |
-| Comparatif irrégulier | good → better ; nice → **nicer** | *the grandmother became **nicer*** |
+| Comparatif | nice → **nicer** (régulier) ; good → better (irrégulier) | *the grandmother became **nicer*** |
 | Présent simple (généralité) | 3ᵉ pers. *-s* | *the young mother **blames** herself* |
 | Malgré (nom) | **despite** + nom | ***Despite** all these health risks* |
 | Conséquence | **consequently / as a consequence** | *Consequently, a number of women…* |

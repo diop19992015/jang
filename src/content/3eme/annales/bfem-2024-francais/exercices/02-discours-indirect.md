@@ -35,7 +35,7 @@ indices:
 
 **1.** « Le directeur annonçait que **nous** réussirions l'examen si **nous** travaillions régulièrement. »
 
-Justification : *vous* devient *nous* (selon la situation de parole, *ils* ou *vous* est aussi possible) ; le présent *réussirez* se recule au **conditionnel présent** *réussirions* après *annonçait que* ; le présent *travaillez* devient l'imparfait *travaillions* dans la subordonnée de condition.
+Justification : *vous* devient *nous* si celui qui rapporte faisait partie des élèves (sinon : « que **les élèves réussiraient** l'examen s'**ils travaillaient** régulièrement ») ; après *annonçait que*, le futur *réussirez* devient le **conditionnel présent** *réussirions* (futur dans le passé) et le présent *travaillez* devient l'imparfait *travaillions*.
 
 **2.**
 
@@ -44,6 +44,6 @@ Justification : *vous* devient *nous* (selon la situation de parole, *ils* ou *v
 
 **3.** « Le professeur **avait corrigé** les copies et **avait distribué** les notes. »
 
-**4.** *chaque soir* : groupe adverbial, **complément circonstanciel de temps**. *parce qu'ils maîtrisent leurs leçons* : proposition subordonnée **circonstancielle de cause**.
+**4.** *chaque soir* : groupe nominal (déterminant *chaque* + nom *soir*), **complément circonstanciel de temps** de *travaillent*. *parce qu'ils maîtrisent leurs leçons* : proposition subordonnée **circonstancielle de cause**.
 
 **Barème :** transformation complète (2), analyse logique avec la relative (3), plus-que-parfait (1,5), nature-fonction (1,5).

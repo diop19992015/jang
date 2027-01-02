@@ -29,7 +29,7 @@ indices:
 **II. Deux problèmes de nature différente**
 
 - **A. Un problème économique et social : la fracture numérique.** Tous les pays et tous les habitants n'ont pas accès aux mêmes réseaux ; les pays pauvres, les zones rurales et les populations modestes restent en marge, ce qui accroît les inégalités de développement.
-- **B. Un problème culturel : l'uniformisation et la désinformation.** Les plateformes des pays riches diffusent les mêmes langues, musiques et modes au détriment des cultures locales ; la circulation incontrôlée de l'information favorise les fausses nouvelles et la cybercriminalité.
+- **B. Un problème culturel : l'uniformisation et la désinformation.** Les plateformes des pays riches diffusent les mêmes langues, musiques et modes au détriment des cultures locales ; la circulation incontrôlée de l'information favorise les fausses nouvelles.
 
 **Conclusion.** Tout se sait très vite, mais ce village reste inégal et menace la diversité culturelle : il faut réduire la fracture numérique et utiliser l'information de façon critique.
 

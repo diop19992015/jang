@@ -11,7 +11,7 @@ indices:
 
 ## Énoncé
 
-**1)** Écris l'expression $F=\sqrt{(3-\sqrt2)^2}+\sqrt{50}-\sqrt{32}+\sqrt9$ sous la forme $a\sqrt b+c$ avec $a$, $b$, $c$ entiers relatifs et $b>0$. *(1,5 pt)*
+**1)** Écris l'expression $F=\sqrt{(3-\sqrt2)^2}+\sqrt{50}-\sqrt8+\sqrt9$ sous la forme $a\sqrt b+c$ avec $a$, $b$, $c$ entiers relatifs et $b>0$. *(1,5 pt)*
 
 **2)** On pose $p=\dfrac{2}{\sqrt2+1}$ et $q=\dfrac{1}{2\sqrt2-2}$. Montre que $p$ et $q$ sont des inverses. *(2 pts)*
 
@@ -27,10 +27,10 @@ c) Encadre $u$ à $10^{-2}$ près sachant que $2{,}236<\sqrt5<2{,}237$. *(1 pt)*
 
 **1)** Comme $3>\sqrt2$ (car $9>2$), on a $\sqrt{(3-\sqrt2)^2}=3-\sqrt2$.
 
-De plus $\sqrt{50}=5\sqrt2$, $\sqrt{32}=4\sqrt2$ et $\sqrt9=3$ :
+De plus $\sqrt{50}=5\sqrt2$, $\sqrt8=2\sqrt2$ et $\sqrt9=3$ :
 
 $$
-F=3-\sqrt2+5\sqrt2-4\sqrt2+3=6+2\sqrt2
+F=3-\sqrt2+5\sqrt2-2\sqrt2+3=6+2\sqrt2
 $$
 
 Donc $a=2$, $b=2$ et $c=6$.
@@ -67,7 +67,7 @@ $$
 v=9-4\sqrt5
 $$
 
-**c)** $2{,}236<\sqrt5<2{,}237$ donne $8{,}944<4\sqrt5<8{,}948$. En changeant de signe puis en ajoutant 9 :
+**c)** $2{,}236<\sqrt5<2{,}237$ donne $8{,}944<4\sqrt5<8{,}948$. En retranchant 9 à chaque membre :
 
 $$
 -0{,}056<u<-0{,}052

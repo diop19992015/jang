@@ -45,7 +45,7 @@
     a) Donne l'infinitif du verbe de cette phrase. *(1 pt)*
     b) Réécris la phrase au passé simple et au conditionnel présent. *(2 pts)*
 
-*Corrigé des exercices 1 à 3 : voir la seconde partie, « Corrigés — Sujet 2023 ».*
+*Corrigé : voir la seconde partie, « Corrigé du BFEM 2023 ».*
 
 ---
 
@@ -71,14 +71,20 @@
 
 ### Texte — corrigé
 
+Les questions portent sur l'extrait 2 (Calixthe Beyala). Quelques points d'orthographe à retenir de l'extrait 1 :
+
 - *se fraya* : passé simple de « frayer » (*y* se maintient devant *a*).
-- *l'absence* : élision, un seul « s ».
+- *l'absence* : élision de l'article devant une voyelle ; nom en *-ence*.
 - *lampe-tempête* : nom composé avec trait d'union.
 - *« buvait »* : entre guillemets car employé au sens figuré (absorbait avidement).
 - *quotidiennement* : adverbe en *-ment* formé sur *quotidienne* (deux n).
 - *n'avaient plus de secret* : « secret » reste au singulier dans cette locution.
 
-**1)** Sentiments : l'angoisse (« ma plume tressautait », « j'eus le sentiment d'avoir la tête vide ») et la peur (« mes lèvres tremblaient aussi »).
+**1)** Deux sentiments au choix, chacun justifié :
+
+- **l'angoisse, la peur** : « Mon cœur battait la rumba dans ma poitrine », « ma plume tressautait », « mes lèvres tremblaient », « j'eus le sentiment d'avoir la tête vide comme une noix » ;
+- **la solitude, l'isolement** : « J'étais isolée au milieu de candidats que je ne connaissais ni de tête ni de langue » ;
+- **la crainte d'être surveillée** : « Deux maîtres… nous épiaient et faisaient rôder l'angoisse ».
 
 **2)** « Le souvenir des malheurs vécus » (« portée par la force et l'énergie de certains cris de souffrance… que je gardais au fond de ma mémoire »).
 
@@ -86,15 +92,20 @@
 
 **4)** « Pupitre » : petite table d'écolier, souvent inclinée, munie d'un casier.
 
-**5)** Mots de la famille d'« invalideraient » : *validité*, *valide* (radical *valid-*).
+**5)** Deux mots de la famille d'« invalideraient » (verbe *invalider*) : *valide*, *invalide*, *valider*, *validité*, *invalidité*, *validation*…
 
-**6)** Exemple : « Il connaît ce quartier **par cœur**. » (sens figuré : de mémoire).
+**6)** Exemples : « Il connaît sa leçon **par cœur**. » (de mémoire) ; « Cet homme a **bon cœur**. » (générosité) ; « Le **cœur** de la ville est animé. » (centre).
 
-**7)** « mon » : déterminant possessif, complément du nom « pupitre » ; « dont » : pronom relatif, complément du nom « la provenance » ; « la » : pronom personnel COD de « ramasser » ; « ma mémoire » : groupe nominal, complément circonstanciel de lieu (« au fond de »).
+**7)** Le sujet souligne des mots que la source ne précise pas ; exemples d'analyses : « mon » (*mon pupitre*) : déterminant possessif, détermine le nom « pupitre » ; « dont » : pronom relatif, complément du nom « provenance » (*la provenance de ces maîtres*) ; « la » (*j'ai dû la ramasser*) : pronom personnel, COD de « ramasser » ; « craintive » : adjectif qualificatif, apposé au pronom « je » ; « au fond de ma mémoire » : groupe nominal prépositionnel, complément circonstanciel de lieu de « gardais ».
 
 **8)** « **Elle** tressautait entre mes mains. »
 
-**9)** Proposition subordonnée circonstancielle de temps (« Quand tout fut terminé »), proposition participiale (« mon destin scellé »), deux propositions principales coordonnées par « et » (« je rendis ma feuille » / « sortis en courant »).
+**9)** Quatre propositions :
+
+- « Quand tout fut terminé » : proposition subordonnée conjonctive **circonstancielle de temps**, introduite par *quand*, complément de « rendis » ;
+- « mon destin scellé » : proposition **participiale** (elle a son propre sujet, *mon destin*), à valeur de temps ;
+- « je rendis ma feuille » : proposition **principale** ;
+- « et sortis en courant » : proposition principale **coordonnée** à la précédente par *et* (sujet *je* sous-entendu).
 
 **10) a)** Infinitif : **écrire**.
 **b)** Passé simple : « J'**écrivis**, craintive, néanmoins portée par la force et l'énergie… » Conditionnel présent : « J'**écrirais**, craintive, néanmoins portée par la force et l'énergie… »

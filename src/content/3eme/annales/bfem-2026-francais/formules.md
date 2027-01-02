@@ -46,4 +46,4 @@ Connecteurs : *tout d'abord*, *par ailleurs*, *en dépit de*, *toutefois*, *en d
 - Champ lexical du **Travail** : *manier le lourd balai, gestes mécaniques, balayait la cour*.
 - Famille de mots : *soif → assoiffée*.
 - Synonyme : *stridente → perçante* (ou *aiguë*).
-- Préfixe d'exception : *mé-connaissable*, *ir-réprochable* (deux « r »).
+- Préfixes de sens contraire : *mé-connaissable* ; *ir-réprochable* (*in-* devient *ir-* devant « r », d'où deux « r »).

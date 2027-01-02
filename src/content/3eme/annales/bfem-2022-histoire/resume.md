@@ -13,7 +13,7 @@
 
 1. **Définition + exemple** : la consigne B1 exige **les deux**. Définis d'abord (genre + différence), puis donne un nom propre daté.
 2. **Cause / conséquence** : repère dans la consigne le verbe demandé (« explique les causes » = remonter avant le fait ; « analyse l'impact » = dérouler après le fait).
-3. **Dissertation en 2 grandes parties** : le rôle (A.1939-1940, B. 1942-1945) puis l'impact (A. prise de conscience, B. réformes). Chaque partie s'ouvre par une idée directrice, puis des faits datés.
+3. **Dissertation en 2 grandes parties** : le rôle (A. 1939-1940, B. 1942-1945) puis l'impact (A. prise de conscience, B. réformes). Chaque partie s'ouvre par une idée directrice, puis des faits datés.
 
 ## Repères chronologiques du sujet
 
@@ -40,4 +40,4 @@
 - Confondre **Lat Dior** (armée) et **Ahmadou Bamba** (non armée).
 - Dans les causes de l'échec, citer la supériorité technique **sans** organisation, logistique et divisions exploitées.
 - Rédiger l'impact sans montrer le lien de cause à effet avec l'échec des résistances armées.
-- Écrire « tirailleurs sénégalais » alors que le corps recrute dans toute l'Afrique noire française.
+- Croire que les « tirailleurs sénégalais » étaient tous sénégalais : le corps recrute dans toute l'Afrique noire française.

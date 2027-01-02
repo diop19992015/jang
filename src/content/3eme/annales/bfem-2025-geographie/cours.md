@@ -78,7 +78,7 @@
 
 **2. Diagramme et interprétation** *(07 points)*
 
-*Consignes de tracé respectées* : une barre par pays, de hauteur proportionnelle au PIB par habitant (par exemple **1 cm pour 10 000 dollars**), avec titre, axe gradué et source.
+*Consignes de tracé respectées* : une barre par pays, de hauteur proportionnelle au PIB par habitant (par exemple **1 cm pour 10 000 dollars**), avec titre, axe gradué et source. Avec cette échelle, les barres du Sénégal et du Niger sont très courtes : c'est justement ce qui montre l'ampleur des écarts.
 
 | Pays | PIB/habitant ($) | Barre (1 cm = 10 000 $) |
 | --- | --- | --- |
@@ -89,11 +89,11 @@
 | Sénégal | 1 606 | 0,16 cm |
 | Niger | 593 | 0,06 cm |
 
-*Interprétation* : le graphique fait apparaître trois groupes : des pays riches (États-Unis, 70 159 \$ ; Allemagne, 51 237 \$), des pays émergents (Chine, 12 572 \$ ; Brésil, 7 754 \$) et des pays pauvres d'Afrique (Sénégal, 1 606 \$ ; Niger, 593 \$). Un Américain dispose en moyenne d'un revenu environ **118 fois** supérieur à celui d'un Nigérien : les écarts de richesse sont considérables.
+*Interprétation* : le graphique fait apparaître trois groupes : des pays riches (États-Unis, 70 159 \$ ; Allemagne, 51 237 \$), des pays émergents (Chine, 12 572 \$ ; Brésil, 7 754 \$) et des pays pauvres d'Afrique (Sénégal, 1 606 \$ ; Niger, 593 \$). Le PIB par habitant des États-Unis est environ **118 fois** celui du Niger ($70\,159 \div 593 \approx 118$) : les écarts de richesse sont considérables.
 
 **3. Analyse des inégalités** *(07 points)*
 
-Les inégalités sont d'abord **économiques** : les revenus varient de 593 à plus de 70 000 dollars par habitant, et le document 2 rappelle que les pays les plus riches ont un revenu moyen **50 fois** plus élevé que les plus pauvres. Elles sont aussi **sociales** : l'IDH de l'Allemagne (0,942) et des États-Unis (0,921) traduit une longue espérance de vie et une population instruite, alors que celui du Niger (0,400) et du Sénégal (0,511) révèle un accès limité à la santé et à l'école. Les pays émergents occupent une position intermédiaire. La population n'explique pas la richesse : la Chine, très peuplée, a un PIB par habitant modeste, et le Niger, peu peuplé, reste très pauvre. Selon le document 2, ces écarts persistent et s'aggravent, ce qui montre l'incapacité des systèmes économiques à assurer un développement pour tous.
+Les inégalités sont d'abord **économiques** : les revenus varient de 593 à plus de 70 000 dollars par habitant, et le document 2 rappelle que les pays les plus riches ont un revenu moyen **50 fois** plus élevé que les plus pauvres. Elles sont aussi **sociales** : l'IDH de l'Allemagne (0,942) et des États-Unis (0,921) traduit une longue espérance de vie et une population instruite, alors que celui du Niger (0,400) et du Sénégal (0,511) révèle un accès limité à la santé et à l'école. Les pays émergents occupent une position intermédiaire. La population n'explique pas la richesse : les États-Unis, très peuplés, sont très riches ; la Chine, le pays le plus peuplé du tableau, a un PIB par habitant intermédiaire ; le Niger, bien moins peuplé, reste très pauvre. Selon le document 2, ces écarts persistent et s'aggravent, ce qui montre l'incapacité des systèmes économiques à assurer un développement pour tous.
 
 ---
 

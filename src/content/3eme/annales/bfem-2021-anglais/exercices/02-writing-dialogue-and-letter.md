@@ -33,4 +33,4 @@ indices:
 > **Awa:** Deal. Thanks for pushing me.
 > **You:** That's what friends are for.
 
-**Barème de l'exercice :** réponse au sujet (2 avantages + 2 désavantages + avis) ; connecteurs *on the one hand / on the other hand / in my opinion* ; dialogue alterné avec au moins 8 tours ; anglais correct (accords, temps, ponctuation).
+**Barème de l'exercice :** réponse au sujet (2 avantages + 2 inconvénients + avis) ; connecteurs *on the one hand / on the other hand / in my opinion* ; dialogue alterné avec au moins 8 tours ; anglais correct (accords, temps, ponctuation).

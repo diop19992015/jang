@@ -25,7 +25,7 @@ indices:
 
 **1. Définitions** *(06 points)*
 
-- **Métropole** : puissance européenne qui domine et exploite une colonie (la « mère patrie » de l'empire colonial).
+- **Métropole** : État qui possède et domine des colonies ; par opposition à ces colonies, son territoire d'origine (la France pour l'AOF).
 - **Indépendance** : fait pour une colonie de ne plus dépendre de la métropole et de s'administrer elle-même.
 - **Nationalisme** : attachement à la nation ; dans les colonies, volonté des peuples colonisés de se libérer et de former une nation indépendante.
 

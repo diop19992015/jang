@@ -18,7 +18,7 @@ Exemple repris du corrigé : *« Les chefs africains, souvent nommés par l'admi
 ## 2. Les causes « de nature différente »
 
 $$
-\text{Cause} \in \{\text{économique},\ \text{politique},\ \text{idéologique},\ \text{strategique}\}
+\text{Cause} \in \{\text{économique},\ \text{politique},\ \text{idéologique},\ \text{stratégique}\}
 $$
 
 Exemple repris du corrigé : économique → « besoin de matières premières, de débouchés et de lieux où placer leurs capitaux » ; politique → « prestige et puissance » après la défaite de 1870.

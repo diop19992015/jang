@@ -5,13 +5,13 @@ type: bfem
 annee: 2021
 indices:
   - Applique le principe de superposition : du bas vers le haut, de l'ancien au récent.
-  - Une couche absente n'a jamais été déposée **ou** a été déposée puis érodée : tranche par les couches voisines.
+  - Une couche absente n'a jamais été déposée **ou** a été déposée puis érodée : tranche grâce aux couches voisines.
   - Reconstitue toujours la chronologie en 4 étapes : dépôt, mise en place, érosion, état actuel.
 ---
 
 ## Énoncé
 
-Une coupe géologique établie dans le bassin de **Diourbel** (Sénégal) met en évidence, de bas en haut, une série de couches sédimentaires. On note, de gauche à droite, deux reliefs encadrant une plaine :
+Une coupe géologique schématique (situation composée pour l'exercice) met en évidence, de bas en haut, une série de couches sédimentaires. On note, de gauche à droite, deux reliefs encadrant une plaine :
 
 - sous les reliefs : **sables rouges** (base), puis **argiles noires**, puis **calcaires à coquilles**, puis **marnes** ;
 - dans la plaine centrale : seuls affleurent les **sables rouges** et les **argiles noires** ; les deux couches supérieures y sont absentes.
@@ -34,7 +34,7 @@ $$
 
 **3.** Dans la plaine centrale manquent les **calcaires à coquilles** et les **marnes**, c'est-à-dire les deux couches les plus hautes de la série.
 
-**4.** Hypothèse : ces deux couches **se sont déposées** sur toute la région (elles sont présentes de part et d'autre de la plaine à la même altitude stratigraphique), puis elles ont été **entièrement érodées** dans la plaine.
+**4.** Hypothèse : ces deux couches **se sont déposées** sur toute la région (elles sont présentes de part et d'autre de la plaine, à la même position dans la série), puis elles ont été **entièrement érodées** dans la plaine.
 Argument : si elles n'avaient jamais été déposées en creux, les mêmes roches ne pourraient pas se retrouver exactement au-dessus des argiles noires sous les deux reliefs voisins ; la continuité latérale de la série prouve le dépôt initial, et l'absence locale traduit une érosion postérieure plus intense au niveau de la dépression.
 
 **5.** Succession probable :

@@ -4,7 +4,7 @@ difficulte: 3
 type: bfem
 annee: 2026
 indices:
-  - Reprise les trois valeurs du sujet : ambition, courage, persévérance.
+  - Reprends les trois valeurs du sujet : ambition, courage, persévérance.
   - Associe à chaque valeur un fait précis de Rivière ou de Ramatoulaye.
   - Dans la seconde partie, classe les obstacles : personnels, sociaux, circonstanciels.
 ---
@@ -30,9 +30,9 @@ Chaque valeur produit un résultat : l'aviation de nuit existe, ses enfants sont
 **II. Les obstacles à la réussite.**
 
 - **Personnels** : le découragement face à l'échec, le manque de confiance en soi.
-- **Sociaux** : le poids des traditions et du regard social (la caste pour Mawdo, le silence imposé aux femmes).
+- **Sociaux** : le poids des traditions et du regard social (la caste, qui brise le couple d'Aïssatou et de Mawdo ; le silence imposé aux femmes).
 - **Circonstanciels** : les difficultés matérielles, le manque de soutien de l'entourage.
 
-**Conclusion.** Les valeurs ne suppriment pas les obstacles : elles permettent de les affronter. Ambitionner avec courage et persévération reste la recette commune aux deux romans.
+**Conclusion.** Les valeurs ne suppriment pas les obstacles : elles permettent de les affronter. L'ambition, soutenue par le courage et la persévérance, est la leçon commune aux deux romans.
 
 **Barème de l'exercice :** les trois valeurs explicitement nommées ; un exemple par valeur ; obstacles classés en trois catégories ; plan respecté ; langue soignée.

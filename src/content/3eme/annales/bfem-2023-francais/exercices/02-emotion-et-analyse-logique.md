@@ -22,7 +22,7 @@ Texte :
 
 **II. Vocabulaire (2 pts)**
 
-3. Explique *soulagement* dans sa contexte. *(1 pt)*
+3. Explique *soulagement* dans son contexte. *(1 pt)*
 4. Donne un mot de la même famille que *tremblaient* et un antonyme de *joie*. *(1 pt)*
 
 **III. Grammaire (4 pts)**
@@ -41,7 +41,7 @@ Texte :
 
 **4)** Famille de *tremblaient* : **tremblement** (radical *trembl-*). Antonyme de *joie* : **tristesse** (ou *chagrin*).
 
-**5)** *mon nom* : groupe nominal, **sujet** du verbe. *apparut* : **verbe**, passé simple de l'indicatif, prédicat (fonction de verbe de la proposition).
+**5)** *mon nom* : groupe nominal, **sujet** du verbe. *apparut* : **verbe** *apparaître*, passé simple de l'indicatif, noyau (verbe) de la subordonnée.
 
 **6)** « Quand mon nom apparut enfin » : proposition subordonnée **circonstancielle de temps** ; « un soulagement immense envahit mon cœur » : proposition **principale**.
 

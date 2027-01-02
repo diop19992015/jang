@@ -106,7 +106,7 @@ On donne $g = 10$ N/kg ; $e = 1{,}6\times10^{-19}$ C.
 - 1.2.1 **Faux** : un hydrocarbure est formé uniquement de carbone et d'**hydrogène**.
 - 1.2.2 **Faux** : en milieu acide, le BBT prend une coloration **jaune** (c'est en milieu basique qu'il vire au bleu).
 - 1.2.3 **Vrai** : masse de soluté divisée par le volume de solution (en litre).
-- 1.2.4 **Vrai** : le massicot (PbO) s'oxyde au contact de l'oxygène pour donner le minium Pb₃O₄ ($3\text{PbO}+\dfrac12\text{O}_2\rightarrow\text{Pb}_3\text{O}_4$).
+- 1.2.4 **Vrai** : chauffé dans l'air (vers 450 °C), le massicot (PbO) fixe du dioxygène et donne le minium Pb₃O₄ ($3\text{PbO}+\dfrac12\text{O}_2\rightarrow\text{Pb}_3\text{O}_4$).
 
 ### Partie 2 — corrigé
 

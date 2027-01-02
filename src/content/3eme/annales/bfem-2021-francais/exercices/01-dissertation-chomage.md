@@ -13,11 +13,11 @@ indices:
 
 **Sujet type.** Dans de nombreux villages sénégalais, les jeunes partent vers les grandes villes à la recherche d'un emploi qui reste souvent introuvable. Après avoir dégagé les causes et les conséquences de ce phénomène, proposez des solutions pour y remédier.
 
-Rédigez une composition d'une vingtaine de lignes, en respectant le plan introduction / développement en deux temps / conclusion.
+Rédigez une composition d'une vingtaine de lignes, en respectant le plan introduction / développement en trois parties (causes, conséquences, solutions) / conclusion.
 
 ## Solution
 
-**Introduction.** Chaque année, des milliers de jeunes quittent leur village pour Dakar ou Thiès, attirés par l'espoir d'un emploi. Ce phénomène, l'exode rural, préoccupe désormais les autorités comme les familles. Quelles en sont les causes, quelles en sont les conséquences, et comment y remédier ? Nous d'abord les causes, puis les conséquences, avant de proposer des solutions.
+**Introduction.** Chaque année, des milliers de jeunes quittent leur village pour Dakar ou Thiès, attirés par l'espoir d'un emploi. Ce phénomène, l'exode rural, préoccupe désormais les autorités comme les familles. Quelles en sont les causes, quelles en sont les conséquences, et comment y remédier ? Nous étudierons d'abord les causes, puis les conséquences, avant de proposer des solutions.
 
 **I. Les causes.**
 
@@ -25,7 +25,7 @@ Rédigez une composition d'une vingtaine de lignes, en respectant le plan introd
 - La promesse de la ville : salaires, écoles, hôpitaux, confort.
 - Le manque d'encadrement des activités agricoles (matériel, crédit, formation).
 
-*Exemple : un jeune diplômé du primaire préfère tenter sa chance à Dakar plutôt que d'attendre une saison pluvieuse incertaine.*
+*Exemple : un jeune titulaire du CFEE préfère tenter sa chance à Dakar plutôt que d'attendre une saison pluvieuse incertaine.*
 
 **II. Les conséquences.**
 
@@ -39,4 +39,4 @@ Rédigez une composition d'une vingtaine de lignes, en respectant le plan introd
 - Soutenir les jeunes entrepreneurs (coopératives, microcrédit, formation professionnelle).
 - Désenclaver les villages (électricité, eau, routes, internet) et y implanter des écoles et des centres de santé.
 
-**Conclusion.** L'exode rural traduit d'abord un déficit d'opportunités dans les campagnes. En créant des emplois et des conditions de vie dignes au village, on réduit la pression sur les villes et on redonne aux jeunes une raison de rester. Le plan annoncé (causes, conséquences, solutions) a été suivi : la réponse est complète.
+**Conclusion.** L'exode rural traduit d'abord un déficit d'opportunités dans les campagnes. En créant des emplois et des conditions de vie dignes au village, on réduit la pression sur les villes et on redonne aux jeunes une raison de rester. Reste à savoir si les pouvoirs publics et les jeunes eux-mêmes sauront s'unir pour relever ce défi.

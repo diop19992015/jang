@@ -28,7 +28,7 @@ indices:
 
 **II. Un impact politique majeur**
 
-- **A. Une prise de conscience** : les soldats ont vu la France vaincue et ont combattu pour la liberté : ils réclament l'égalité. Le massacre de **Thiaroye (1er décembre 1944)**, où des tirailleurs réclamant leurs soldes sont tués, provoque l'indignation et nourrit le nationalisme.
+- **A. Une prise de conscience** : les soldats ont vu la France vaincue et ont combattu pour la liberté : ils réclament l'égalité. Le massacre de **Thiaroye (1er décembre 1944)**, où des tirailleurs réclamant leurs soldes sont tués par l'armée française (35 morts selon le bilan officiel, sans doute davantage), provoque l'indignation et nourrit le nationalisme.
 - **B. Des réformes et des partis** : conférence de **Brazzaville (1944)**, abolition du travail forcé (loi **Houphouët-Boigny, 1946**), citoyenneté (loi **Lamine Guèye, 1946**), création de partis comme le **RDA (1946)**, qui conduisent le combat vers l'indépendance.
 
 **Conclusion.** Engagement militaire et sacrifice mal reconnu : les tirailleurs ont contribué à la victoire sur l'Allemagne nazie et, par la prise de conscience qu'ils ont provoquée, précipité les réformes puis les indépendances.

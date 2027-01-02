@@ -55,10 +55,10 @@ $$
 Q = P \times t = 1{,}35 \times 120 = 162\ \text{J}
 $$
 
-**2.** $q = I \times t = 162$ C, donc
+**2.** La quantité d'électricité se calcule avec l'intensité (et non avec l'énergie de 162 J) : $q = I \times t = 0{,}15 \times 120 = 18$ C, donc
 
 $$
-n = \frac{q}{e} = \frac{162}{1{,}6\times10^{-19}} = 1{,}0125\times10^{21} \approx 1{,}01\times10^{21}\ \text{électrons}
+n = \frac{q}{e} = \frac{18}{1{,}6\times10^{-19}} = 1{,}125\times10^{20}\ \text{électrons}
 $$
 
 **3. a)** $W = m \times g \times h = 2 \times 10 \times 1{,}5 = 30$ J.

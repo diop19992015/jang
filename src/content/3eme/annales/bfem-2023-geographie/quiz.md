@@ -38,7 +38,7 @@ Quel est le rôle principal des flux d'informations selon la dissertation du suj
 
 ## Question
 
-Parmi ces deux problèmes, lequel est de nature **culturelle** ?
+Parmi ces problèmes liés au « village planétaire », lequel est de nature **culturelle** ?
 
 - [x] L'uniformisation des cultures et la désinformation
 - [ ] La fracture numérique
@@ -46,3 +46,69 @@ Parmi ces deux problèmes, lequel est de nature **culturelle** ?
 - [ ] La hausse du prix du poisson
 
 > Le corrigé sépare un problème **économique et social** (la fracture numérique, qui accroît les inégalités de développement) d'un problème **culturel** : diffusion des mêmes modèles partout, perte des cultures locales, fausses nouvelles.
+
+## Question
+
+Qu'est-ce que la « fracture numérique » ?
+
+- [ ] La panne d'un câble sous-marin
+- [x] L'inégalité d'accès aux outils et aux réseaux numériques entre pays et entre habitants
+- [ ] La baisse du prix des smartphones
+- [ ] L'interdiction d'Internet dans certains pays
+
+> Les pays pauvres, les zones rurales et les populations modestes ont moins accès à Internet et aux outils numériques : ce fossé accroît les inégalités de développement.
+
+## Question
+
+Parmi ces ressources, laquelle est **non renouvelable** ?
+
+- [ ] Le bois des forêts
+- [ ] Les poissons
+- [x] Le pétrole
+- [ ] L'énergie solaire
+
+> Le pétrole met des millions d'années à se former : à l'échelle humaine, son stock est limité. Forêts et poissons se renouvellent s'ils ne sont pas surexploités ; le soleil est inépuisable.
+
+## Question
+
+D'après le document du sujet B, comment a évolué la quantité de ressources naturelles extraites chaque année depuis 1980 ?
+
+- [ ] Elle a diminué de moitié
+- [ ] Elle est restée stable
+- [x] Elle a presque doublé
+- [ ] Elle a été multipliée par dix
+
+> Le texte indique : « La quantité de ressources naturelles qui est extraite chaque année a presque doublé depuis 1980. »
+
+## Question
+
+Qu'est-ce que la biodiversité ?
+
+- [ ] Le nombre d'habitants d'une région
+- [x] La diversité des espèces vivantes et des milieux naturels
+- [ ] L'ensemble des ressources minières d'un pays
+- [ ] Une technique d'agriculture biologique
+
+> La biodiversité regroupe la variété des espèces (animaux, plantes, micro-organismes), des gènes et des écosystèmes. La surexploitation participe à son « érosion ».
+
+## Question
+
+Quelle solution répond à la surexploitation des forêts ?
+
+- [ ] Augmenter les coupes de bois
+- [x] Le reboisement et la création d'aires protégées
+- [ ] L'ouverture de nouvelles mines
+- [ ] Le brûlis des champs
+
+> Replanter des arbres et protéger certains espaces laissent aux forêts le temps de se reconstituer : c'est une gestion durable de la ressource.
+
+## Question
+
+Quelle invention a le plus accéléré les flux d'informations à l'échelle mondiale à la fin du XXᵉ siècle ?
+
+- [ ] Le télégraphe
+- [ ] L'imprimerie
+- [x] Internet
+- [ ] La machine à vapeur
+
+> Internet, relayé par les satellites et les câbles sous-marins, transmet instantanément textes, images et vidéos d'un bout à l'autre de la planète : il incarne le « village planétaire ».

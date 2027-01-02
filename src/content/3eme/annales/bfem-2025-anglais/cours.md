@@ -99,7 +99,7 @@
 
 ### D. Paragraphes
 
-12) **§3** — 13) **§1** — 14) **§2**.
+12) **§3** (les dangers de l'hydroquinone) — 13) **§2** (emploi, mariage, acceptation sociale, préférence supposée des hommes) — 14) **§1** (les femmes noires et le recours à la dépigmentation).
 
 ### E. Référence
 
@@ -111,7 +111,7 @@
 
 ### F2. Ordre chronologique de Penda's story
 
-22) Contract skin cancer (n°1) → 21) Stop using creams (n°2) → 23) Read articles (n°3) → 24) Participate to a campaign (n°4).
+22) Contract skin cancer (n°1) → 21) Stop using creams (n°2) → 23) Read articles (n°3) → 24) Participate to a campaign (n°4). *(L'énoncé écrit « participate to » ; en anglais correct, on dit **participate in** a campaign.)*
 
 ### G. Dialogue Penda / docteur
 

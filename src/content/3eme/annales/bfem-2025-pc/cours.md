@@ -81,7 +81,7 @@ L'électricité est essentielle dans notre vie quotidienne. Cependant elle prés
 
 3.1.2 Détermine graphiquement la valeur de la résistance. *(1 pt)*
 
-*Description de la figure (Fig. 1)* : les cinq points relevés sont à placer dans un repère orthogonal $(I\,;U)$ ; ils sont alignés sur une droite passant par l'origine $O(0\,;0)$.
+*Description de la figure (Fig. 1)* : les cinq points relevés sont à placer dans un repère orthogonal $(I\,;U)$ ; ils sont pratiquement alignés sur une droite passant par l'origine $O(0\,;0)$.
 
 **3.2** Un conducteur ohmique de résistance $R = 32\ \Omega$ est parcouru par un courant d'intensité $I = 500$ mA pendant une durée $t = 5$ minutes. Le conducteur s'échauffe.
 
@@ -157,7 +157,7 @@ L'alliage est composé de **32,5 % de zinc** et de **67,5 % de cuivre** en masse
 
 ### Partie 3 — corrigé
 
-**3.1.1** On place les points $(0{,}5\ \text{A}\,;16\ \text{V})$, $(1{,}1\ \text{A}\,;35\ \text{V})$, $(1{,}5\ \text{A}\,;48\ \text{V})$ et $(2\ \text{A}\,;64\ \text{V})$ : ils sont alignés sur une droite passant par l'origine.
+**3.1.1** On place les points $(0{,}5\ \text{A}\,;16\ \text{V})$, $(1{,}1\ \text{A}\,;35\ \text{V})$, $(1{,}5\ \text{A}\,;48\ \text{V})$ et $(2\ \text{A}\,;64\ \text{V})$ : ils sont alignés, aux erreurs de mesure près, sur une droite passant par l'origine (le point $(1{,}1\ \text{A}\,;35\ \text{V})$ est très légèrement décalé, car $32\times1{,}1=35{,}2$ V). On trace la droite qui passe au plus près de tous les points.
 
 **3.1.2** La caractéristique est une droite passant par l'origine : $U = R \times I$. Coefficient directeur, à partir du point $(2\ \text{A}\,;64\ \text{V})$ :
 

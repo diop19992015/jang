@@ -19,7 +19,7 @@ Plan imposé : I. ce qui les rapproche ; II. ce qui les différencie ; III. votr
 
 **Introduction.** Liées par une amitié de toujours, Ramatoulaye et Aïssatou réagissent pourtant de façon opposée au même malheur. Nous montrerons d'abord ce qui les unit, puis ce qui les sépare, avant de dire laquelle des deux nous émeut le plus.
 
-**I. Ce qui les rapproche.** Une amitié fidèle depuis l'enfance ; toutes deux ont reçu une éducation moderne ; toutes deux subissent la polygamie (Modou pour Ramatoulaye, l'imposition d'une seconde épouse pour Aïssatou) ; leur correspondance maintient le lien malgré la distance.
+**I. Ce qui les rapproche.** Une amitié fidèle depuis l'enfance ; toutes deux ont reçu une éducation moderne ; toutes deux subissent la polygamie (Modou épouse la jeune Binetou ; Mawdo, poussé par sa mère, épouse la petite Nabou) ; leur correspondance maintient le lien malgré la distance.
 
 **II. Ce qui les différencie.** Aïssatou choisit la rupture : elle divorce, part à l'étranger et gagne son indépendance. Ramatoulaye choisit de rester : elle assume, élève seule ses douze enfants et éduque ses filles sur place.
 

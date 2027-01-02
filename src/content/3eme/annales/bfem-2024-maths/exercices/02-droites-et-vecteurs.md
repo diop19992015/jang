@@ -29,7 +29,7 @@ b) $(d_3)$ est la droite passant par $O(0\,;0)$ et $R(4\,;2)$. Compare $(d_3)$ �
 
 **1. a)** $\overrightarrow{AB}(4-2\,;7-3)=(2\,;4)$ et $\overrightarrow{CD}(1-(-1)\,;6-2)=(2\,;4)$.
 
-**b)** Les deux vecteurs ont les **mêmes coordonnées** : ils sont égaux, $\overrightarrow{AB}=\overrightarrow{CD}$. Les droites $(AB)$ et $(CD)$ sont donc parallèles (ou confondues).
+**b)** Les deux vecteurs ont les **mêmes coordonnées** : ils sont égaux, $\overrightarrow{AB}=\overrightarrow{CD}$. Les droites $(AB)$ et $(CD)$ sont donc parallèles, et $ABDC$ est un parallélogramme ($C$ n'est pas sur $(AB)$, d'équation $y=2x-1$).
 
 **2. a)** $2\times1-3+1=0$ : la relation est vérifiée, donc $P\in(C)$.
 

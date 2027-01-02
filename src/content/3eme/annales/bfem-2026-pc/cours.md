@@ -75,13 +75,13 @@ Mamadou, chauffeur de taxi depuis plusieurs années, effectue quotidiennement de
 2. Quelle lentille permet de corriger les défauts ? *(1 pt)*
 3. Détermine les distances focales des lentilles constituant le verre droit et le verre gauche des lunettes du chauffeur. *(1 pt)*
 
-**3.3. La montre électronique.** Enfin, Mamadou utilise une montre électronique alimentée par une pile capable de fournir une quantité totale d'électricité de 180 C. Cette montre consomme un courant continu d'intensité $4 \times 10^{-3}\ \mathrm{mA}$. Détermine :
+**3.3. La montre électronique.** Enfin, Mamadou utilise une montre électronique alimentée par une pile capable de fournir une quantité totale d'électricité de 180 C. Cette montre consomme un courant continu d'intensité $4 \times 10^{-3}\ \mathrm{mA}$.
 
 1. Rappelle la relation entre la charge électrique $Q$, l'intensité du courant $I$ et le temps $t$. *(0,5 pt)*
 2. Détermine le nombre d'électrons débité par la pile pendant tout le fonctionnement. On donne $e = 1{,}6 \times 10^{-19}\ \mathrm{C}$. *(1 pt)*
 3. La charge de la pile est-elle suffisante pour faire fonctionner la montre pendant un an ? Justifie la réponse. On donne $1\ \text{an} = 365\ \text{jours}$ ; $1\ \text{jour} = 86\ 400\ \mathrm{s}$. *(1,5 pt)*
 
-> **Note de numérotation** : la mention « 3.1.2 » apparaît deux fois dans le sujet original (puissance, puis travail) ; la numérotation d'origine est conservée ici.
+> **Note de numérotation** : la mention « 3.1.2 » apparaît deux fois dans le sujet original (puissance, puis travail) ; les questions sont numérotées ici de 1 à 4.
 
 *Source : sujet officiel (Direction des Examens et Concours), reproduit d'après samacours.com. Corrigé : seconde partie de ce chapitre.*
 
@@ -98,7 +98,7 @@ Mamadou, chauffeur de taxi depuis plusieurs années, effectue quotidiennement de
 
 ### 1.2 — Propositions
 
-1. Électrisation par frottement : transfert **d'électrons** (les noyaux restent dans les noyaux des atomes).
+1. Électrisation par frottement : transfert **d'électrons** (les noyaux des atomes, eux, ne se déplacent pas).
 2. $I = \dfrac{U}{R}$ : si $R$ augmente et que $U$ reste constant, l'intensité **diminue**.
 3. La lumière blanche est une radiation **polychromatique** (elle mélange de nombreuses longueurs d'onde ; monochromatique = une seule).
 4. Le courant circule dans un circuit fermé **du pôle positif vers le pôle négatif** du générateur (sens conventionnel, à l'extérieur du générateur).
@@ -137,7 +137,7 @@ $$
 d = \frac{M}{M_{\text{air}}} = \frac{26}{29} \approx 0{,}90
 $$
 
-**Réponse : $d \approx 0{,}90$** — l'éthyne est un gaz un peu moins dense que l'air (il s'accumule donc en haut d'un local mal ventilé).
+**Réponse : $d \approx 0{,}90$** — l'éthyne est un gaz un peu moins dense que l'air (dans un local mal ventilé, il a tendance à monter).
 
 ### 2.2 — Production de l'éthyne
 

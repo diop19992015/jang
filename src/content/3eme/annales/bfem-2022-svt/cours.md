@@ -107,4 +107,4 @@ Le déplacement de l'Inde s'est donc fortement **ralenti** depuis la collision a
 
 ---
 
-*Source : sujet officiel du BFEM 2022 (Direction des Examens et Concours, Sénégal), reproduit d'après samacours.com ; corrigé de prof/annales accompagnant le sujet.*
+*Source : sujet officiel du BFEM 2022 (Direction des Examens et Concours, Sénégal), reproduit d'après samacours.com ; corrigé rédigé pour Kayjang d'après le corrigé qui accompagne le sujet.*

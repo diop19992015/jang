@@ -41,6 +41,6 @@
 
 - Donner deux causes de même nature (par exemple « l'URSS » et « les États-Unis » : ce sont les acteurs, pas les causes).
 - Confondre **doctrine Truman (1947)** et **plan Marshall (1947)** avec la **doctrine Jdanov (1947)**.
-- Raconter le blocus de Berlin sans ses **conséquences** (division de l'Allemagne, OTAN).
+- Raconter le blocus de Berlin sans ses **conséquences** (division de l'Allemagne, OTAN, pacte de Varsovie).
 - Classer une cause du texte hors de son tableau ou oublier une ligne du texte.
 - Dans la consigne 3, se contenter de citer Brazzaville sans montrer la **volonté de maîtriser** le processus.

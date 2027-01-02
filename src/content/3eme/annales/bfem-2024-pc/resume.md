@@ -29,7 +29,7 @@
 3. **Dilution** : $C_1V_1=C_2V_2$ → $\dfrac{0{,}1\times50}{500}=0{,}01$ mol/L.
 4. **Équivalence** : $C_aV_a=C_bV_b$ → $V_a=25$ mL.
 
-**Pige du sujet** : $M(\text{NaOH})=40$ g/mol (23 + 16 + 1).
+**Résultat à retenir** : $M(\text{NaOH})=40$ g/mol (23 + 16 + 1).
 
 ## Mécanique — les formules et leurs unités
 
@@ -66,7 +66,7 @@ $$
 ## Erreurs classiques
 
 - Oublier de convertir 500 mL en litres avant $m=C_m\times V$.
-- Utiliser $C_1V_1=C_2V_2$ avec des volumes en mL **et** des concentrations en mol/L : cela fonctionne **à condition d'utiliser les mêmes unités des deux côtés**.
+- Mélanger les unités dans $C_1V_1=C_2V_2$ : les volumes peuvent rester en mL, **à condition** d'utiliser la même unité des deux côtés.
 - Confondre poids et puissance : deux grandeurs toutes deux notées $P$ → préciser $P_{\text{poids}}$ et $P_{\text{méca}}$.
 - Oublier de convertir 5 min en 300 s.
 - Rester en m/s alors que la question demande km/h (× 3,6).

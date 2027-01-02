@@ -75,7 +75,7 @@ Le texte évoque deux formes : la **lutte clandestine et armée** contre l'autor
 
 **3. L'impact de la conférence de Bandung** *(07 points)*
 
-La conférence de Bandung (Indonésie, avril 1955) réunit 29 pays d'Afrique et d'Asie qui condamnent le colonialisme, réclament l'indépendance de tous les peuples colonisés et affirment le non-alignement. Elle a un grand retentissement en Afrique noire : les nationalistes africains s'en inspirent, se sentent soutenus par la solidarité afro-asiatique et durcissent leurs revendications. Elle pousse les métropoles à accélérer les réformes (loi-cadre Defferre dès 1956) et prépare la vague d'indépendances de 1960. Elle marque aussi la naissance du tiers-monde sur la scène internationale.
+La conférence de Bandung (ou Bandoeng, selon l'ancienne graphie employée par le sujet), tenue en Indonésie en avril 1955, réunit 29 pays d'Afrique et d'Asie qui condamnent le colonialisme, réclament l'indépendance de tous les peuples colonisés et affirment le non-alignement. Elle a un grand retentissement en Afrique noire : les nationalistes africains s'en inspirent, se sentent soutenus par la solidarité afro-asiatique et durcissent leurs revendications. Elle pousse les métropoles à accélérer les réformes (loi-cadre Defferre dès 1956) et prépare la vague d'indépendances de 1960. Elle marque aussi la naissance du tiers-monde sur la scène internationale.
 
 ---
 

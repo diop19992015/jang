@@ -46,7 +46,7 @@
     a) Identifie le mode et le temps des verbes soulignés. *(2 pts)*
     b) Réécris la phrase en conjuguant *perlait* et *laissait* au conditionnel présent. *(2 pts)*
 
-*Corrigé des exercices 1 à 3 : voir la seconde partie, « Corrigés — Sujet 2026 ».*
+*Corrigé : voir la seconde partie, « Corrigé du BFEM 2026 ».*
 
 ---
 
@@ -74,10 +74,12 @@
 
 ### Texte — corrigé
 
+Les questions portent sur l'extrait 2 (Djaïli Amadou Amal). Quelques points d'orthographe à retenir de l'extrait 1 :
+
 - *je revins / vinrent / reçus / commença* : passé simple, attention aux terminaisons irrégulières (venir, recevoir).
 - *méconnaissable* : préfixe **mé-** + *connaissable*.
-- *avaient été construites / nommé* : accords des participes passés (passif et *avaient été*).
-- *irréprochable* : deux « r » (*ir-* + *réprochable*).
+- *avaient été construites / avait été nommé* : verbes au passif, le participe passé s'accorde avec le sujet (*de nouvelles salles* → *construites* ; *un nouveau directeur* → *nommé*).
+- *irréprochable* : deux « r », car le préfixe *in-* devient *ir-* devant un « r » (*ir* + *reprochable*).
 - *ne s'était pas trompé / ne m'avait pas leurré* : négation en deux mots autour de l'auxiliaire ; *leurré* avec deux « r ».
 
 **1)** « à force de manier le lourd balai de paille » ; « courbée sous le poids des corvées ménagères » (ou « fuir la misère et la faim »).
@@ -92,15 +94,15 @@
 
 **6)** Synonyme de « stridente » : **perçante** (ou *aiguë*).
 
-**7)** « Ses bras » : groupe nominal, sujet de « accomplissaient » ; « qui » : pronom relatif, sujet de « lui rappelait » ; « une école » : groupe nominal, complément du verbe « rêvait (de) ».
+**7)** Le sujet souligne des mots que la source ne précise pas ; exemples d'analyses : « Ses bras » : groupe nominal, sujet de « accomplissaient » ; « qui » (*une abondance qui lui rappelait*) : pronom relatif, sujet de « rappelait » ; « lui » : pronom personnel, COI de « rappelait » ; « d'une école » : groupe nominal prépositionnel, COI de « rêvait » ; « stridente » : adjectif qualificatif, épithète de « voix ».
 
 **8)** « Le Sahel **était frappé** par la misère et la faim. »
 
-**9)** Proposition principale « La journée de Faydé commençait », subordonnée conjonctive circonstancielle de temps « avant même que le soleil n'ait eu le temps de rougir l'horizon au-dessus de Maroua ».
+**9)** Proposition principale « La journée de Faydé commençait », subordonnée conjonctive circonstancielle de temps « avant même que le soleil n'ait eu le temps de rougir l'horizon au-dessus de Maroua », complément de « commençait » (verbe au subjonctif passé ; le *ne* est explétif, il n'exprime pas la négation).
 
 **10)** « Ses bras, **qui étaient devenus douloureux**, accomplissaient des gestes mécaniques. » (subordonnée relative).
 
-**11) a)** « perlait » : **imparfait de l'indicatif** ; « essuyant » : **gérondif** (participe présent précédé de *en*).
+**11) a)** « perlait » et « laissait » : **indicatif imparfait** ; « en essuyant » : **gérondif** (présent), c'est-à-dire *en* + participe présent.
 **b)** « Parfois, en essuyant la sueur qui **perlerait** sur son front, elle **laisserait** son esprit s'évader. »
 
 ---

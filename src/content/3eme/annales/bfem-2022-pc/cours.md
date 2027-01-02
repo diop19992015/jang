@@ -180,7 +180,7 @@ $$
 T = P = m \times g = 0{,}2 \times 10 = 2\ \text{N}
 $$
 
-**3.3.4** Représentation : au point matériel, deux vecteurs verticaux de sens contraires ; longueur $2\times1{,}5 = 3$ cm chacun. $\vec{P}$ est appliqué au centre de gravité et dirigé **vers le bas** ; $\vec{T}$ est appliqué au point d'attache du fil et dirigé **vers le haut**.
+**3.3.4** Représentation : deux vecteurs verticaux de sens contraires ; longueur $2\times1{,}5 = 3$ cm chacun. $\vec{P}$ est appliqué au centre de gravité et dirigé **vers le bas** ; $\vec{T}$ est appliqué au point d'attache du fil et dirigé **vers le haut**.
 
 ### Partie 4 — corrigé
 

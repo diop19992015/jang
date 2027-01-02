@@ -15,7 +15,7 @@ indices:
 
 > Violence in schools worries many families. According to a recent survey, one main cause is that some children never learn to control their anger at home. Another cause is the aggressive videos they watch online every day. As a consequence, some pupils insult their teachers and fight during break time. Moral education can reduce violence: when pupils are taught honesty and respect, they solve their conflicts with words instead of fists. Schools should also train teachers to listen to pupils' problems. If both families and schools work together, students will feel safer and learn better.
 
-**A. Choose a, b or c (2 pts)**
+**A. Choose a, b or c (1,5 pt)**
 
 1) Pupils fight during break time because… a) they learn to control anger b) they watch aggressive videos c) teachers listen to them.
 2) *solve their conflicts with words* means… a) argue with fists b) talk instead of fighting c) write letters only.
@@ -31,18 +31,18 @@ indices:
 6) The opposite of "peaceful"
 7) People who teach at school
 
-**D. Complete (2 pts)**
+**D. Complete (1,5 pt)**
 
 8) one main cause … that some children never learn to control their anger
 9) Moral education can … violence
 10) Schools should … teachers to listen
 
-**E. Correct one mistake (2 pts)**
+**E. Correct one mistake (1 pt)**
 
 11) Pupils doesn't solve conflicts.
 12) They was fighting during break time.
 
-**F. Write 3 sentences about the topic (2 pts)**
+**F. Write 3 sentences about the topic (1,5 pt)**
 
 Give one cause, one consequence and one solution about violence at school.
 
@@ -56,7 +56,7 @@ Give one cause, one consequence and one solution about violence at school.
 5) « one main cause is that some children never learn to control their anger at home. »
 
 **C.**
-6) *aggressive* (ou *insult / fight*, lexique de la violence).
+6) *aggressive*.
 7) *teachers*.
 
 **D.**

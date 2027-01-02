@@ -23,6 +23,8 @@ indices:
 | Brésil | 8 717 | 0,754 | 1,73 |
 | Mali | 827 | 0,434 | 5,87 |
 
+*(Données indicatives arrondies, d'après les rapports du PNUD et de la Banque mondiale de la fin des années 2010, rassemblées pour l'exercice.)*
+
 **Consignes** :
 
 1. Définir les termes suivants : PIB/habitant, IDH, Endettement. *(06 points)*
@@ -41,7 +43,7 @@ indices:
 
 **2. Diagramme et interprétation** *(07 points)*
 
-*Tracé* : titre « IDH de la Norvège, du Brésil et du Mali » ; axe des ordonnées gradué de 0 à 1 (1 cm pour 0,2) ; une barre par pays ; valeurs inscrites ; source « indicateurs socio-économiques du sujet ».
+*Tracé* : titre « IDH de la Norvège, du Brésil et du Mali » ; axe des ordonnées gradué de 0 à 1 (1 cm pour 0,2) ; une barre par pays ; valeurs inscrites ; source « PNUD et Banque mondiale ».
 
 | Pays | IDH | Barre (1 cm = 0,2) |
 | --- | --- | --- |

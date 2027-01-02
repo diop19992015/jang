@@ -44,8 +44,8 @@ $$
 | Accord à la 3ᵉ pers. sing. | **doesn't** + infinitif | *This old man **doesn't** know…* |
 | Superlatif | one of the **+ -est** | *one of the **easiest** applications* |
 | Passé simple | marqueur *last year* | *Last year, we **continued** the programme* |
-| Adverbes de quantité | **many** + nom comptable | ***many** popular apps* |
-| Futur conditionnel | *if* + présent → **will** | *children **will** be exposed to predators* |
+| Quantifieurs | **many** + nom comptable | ***many** popular apps* |
+| Condition réelle (type 1) | *if* + présent → **will** + base verbale | *children **will** be exposed to predators* |
 
 ## 5. Vocabulaire de référence du sujet
 

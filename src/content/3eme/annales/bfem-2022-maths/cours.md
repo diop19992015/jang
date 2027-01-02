@@ -61,7 +61,7 @@ ii) toutes les possibilités d'achat de ces volailles. *(1 pt)*
 
 On considère une pyramide régulière $SABCD$, de sommet $S$ et de base $ABCD$. On sectionne cette pyramide par un plan parallèle à sa base passant par $O'$ comme indiqué sur la figure ci-dessous.
 
-*Description de la figure (Fig. 1)* : la pyramide $SABCD$ repose sur sa base carrée $ABCD$ ; $O$ est le centre de la base, le segment $[SO]$ est la hauteur ($SO = 6$ dm) ; un plan parallèle à la base coupe la pyramide et délimine dans la section le carré $KLMN$ de côté 3 dm.
+*Description de la figure (Fig. 1)* : la pyramide $SABCD$ repose sur sa base carrée $ABCD$ ; $O$ est le centre de la base, le segment $[SO]$ est la hauteur ($SO = 6$ dm) ; un plan parallèle à la base, passant par le point $O'$ de $[SO]$, coupe la pyramide et délimite le carré $KLMN$ de côté 3 dm.
 
 La pyramide $SABCD$ a une hauteur $SO = 6$ dm et un volume $V_1=32$ dm³. Le carré $KLMN$ a pour côté 3 dm.
 

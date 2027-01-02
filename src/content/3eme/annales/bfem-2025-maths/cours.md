@@ -100,7 +100,7 @@ $$
 \bar x=\frac{1\times8250+4\times8750+15\times9250+20\times9750+8\times10250+2\times10750}{50}=\frac{480\,500}{50}=9610
 $$
 
-Le chiffre d'affaires moyen est d'environ **9 610 milliers de francs**.
+Le chiffre d'affaires moyen est d'environ **9 610 milliers de francs**. (La moyenne exacte des 50 données brutes vaut 9 602,88 : le calcul avec les centres des classes donne une valeur approchée, c'est celle qu'on attend ici.)
 
 **3.** Les classes $[9000\,;9500[$, $[9500\,;10000[$ et $[10000\,;10500[$ regroupent $15+20+8=43$ points de vente :
 

@@ -59,7 +59,7 @@ La réponse dépend du contenu exact de chaque paire de propositions du sujet ; 
 - l'une fausse → réponse **3** ;
 - les deux fausses → réponse **4**.
 
-*Exemples de raisonnement dans les thématiques évoquées* : immunologie (la vaccination mémorise l'antigène → production rapide d'anticorps = cause à effet), anomalies de la vision (myopie / hypermétropie et correction par l'optique de l'œil), tectonique des plaques (subduction et formation d'une chaîne de montagnes = cause à effet), roches métamorphiques (augmentation de P et T = transformation minéralogique = cause à effet).
+*Exemples de raisonnement dans les thématiques évoquées* : immunologie (la vaccination crée des cellules mémoire → production rapide d'anticorps lors d'un contact ultérieur = cause à effet), anomalies de la vision (l'œil myope est trop convergent → l'image d'un objet éloigné se forme en avant de la rétine = cause à effet), tectonique des plaques (subduction et formation d'une chaîne de montagnes = cause à effet), roches métamorphiques (augmentation de P et T = transformation minéralogique = cause à effet).
 
 ### Partie I — B) : filtration glomérulaire
 
@@ -86,6 +86,8 @@ La réponse dépend du contenu exact de chaque paire de propositions du sujet ; 
 
 *Point de vocabulaire* : la sérothérapie apporte des anticorps **prêts à l'emploi** (immunité passive, immédiate mais brève) ; la vaccination fait fabriquer les anticorps **par le patient lui-même** (immunité active, plus lente mais durable).
 
+*Rappel* : au premier contact avec un antigène, la **réponse primaire** est lente et faible ; au contact suivant, la **réponse secondaire** est rapide et intense, grâce aux **cellules mémoire** formées lors du premier contact. Les rappels de vaccin exploitent cette mémoire. Les anticorps sont **spécifiques** : le sérum ou le vaccin antitétanique ne protège que contre le tétanos. Sérum et vaccin sont injectés **en deux endroits différents** du corps, pour que les anticorps du sérum ne neutralisent pas le vaccin.
+
 ### Exercice 2 — corrigé (géologie)
 
 **1)** Du plus ancien au plus récent : **sables et grès** (couche la plus basse), puis **sables et argiles**, puis **sables micacés**, puis **calcaires** (couche la plus haute, présente seulement sous les reliefs).
@@ -94,15 +96,15 @@ La réponse dépend du contenu exact de chaque paire de propositions du sujet ; 
 
 **3)** Dans la zone **X**, les **sables micacés** et les **calcaires**, présents sous les deux reliefs voisins, sont absents : seuls affleurent les sables et grès et les sables et argiles.
 
-**4)** Hypothèse la plus probable : les sables micacés et les calcaires se sont bien déposés autrefois sur toute la région, y compris en X, mais ont ensuite été **entièrement érodés** dans cette zone (creusée en dépression), avant ou sans nouveau dépôt postérieur.
+**4)** Hypothèse la plus probable : les sables micacés et les calcaires se sont bien déposés autrefois sur toute la région, y compris en X, mais ont ensuite été **entièrement érodés** dans cette zone, creusée en dépression, sans qu'aucun dépôt ne les remplace ensuite.
 
 **5)** Succession probable des événements :
 
 1. dépôt successif des sables et grès, puis des sables et argiles, puis des sables micacés, puis des calcaires sur l'ensemble de la région (milieux marins, en eau calme pour les calcaires) ;
 2. mise en place des roches (diagenèse) ;
 3. **érosion localisée**, plus intense en X, qui fait disparaître les deux couches supérieures (sables micacés et calcaires) dans cette zone tout en les préservant sous les reliefs environnants ;
-4. creusement de la dépression centrale, qui correspond donc à une **cuvette d'érosion**.
+4. état actuel : la dépression centrale est une **cuvette d'érosion** où affleurent les couches les plus anciennes.
 
 ---
 
-*Source : sujet officiel du BFEM 2021 (Direction des Examens et Concours, Sénégal), reproduit d'après samacours.com ; corrigé de prof/annales accompagnant le sujet.*
+*Source : sujet officiel du BFEM 2021 (Direction des Examens et Concours, Sénégal), reproduit d'après samacours.com ; corrigé rédigé pour Kayjang d'après le corrigé qui accompagne le sujet.*

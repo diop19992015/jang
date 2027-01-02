@@ -5,8 +5,8 @@ type: bfem
 annee: 2022
 indices:
   - Repère le mot-clé de chaque définition avant de choisir la notion.
-  - Pour l'immunité, sépare toujours la spécificité (qui reconnaît) de la mémoire (combien de fois).
-  - Une réponse « citer trois » doit contenir exactement trois éléments distincts.
+  - Pour l'immunité, distingue l'immunité apportée (sérum) de l'immunité fabriquée (vaccin), puis compare les deux doses.
+  - Pour comparer deux valeurs, calcule leur rapport et interprète-le.
 ---
 
 ## Énoncé
@@ -22,20 +22,24 @@ indices:
 
 **Partie II — Exercice : réponse immunitaire après une morsure de serpent.**
 
-Fatou, 18 ans, est mordue par une vipère à **Kédougou**. L'hôpital lui administre d'abord un sérum antivenimeux, puis, à l'hôpital de Dakar, elle suit un schéma vaccinal. On mesure son taux d'anticorps :
+Fatou, 18 ans, est mordue par une vipère à **Kédougou**. Au centre de santé, on lui injecte aussitôt un **sérum antivenimeux**. On mesure ensuite le taux d'anticorps antivenin dans son sang (document 1). Quelques mois plus tard, à Dakar, Fatou reçoit le **vaccin contre l'hépatite B**, en deux doses espacées d'un mois ; on mesure le taux d'anticorps anti-hépatite B (document 2). *(Données composées pour l'exercice, en unités arbitraires.)*
 
-| Moment | Taux d'anticorps (unités arbitraires) |
+| Document 1 — anticorps antivenin | Taux |
 | --- | --- |
-| Avant toute injection | 0 |
-| 3 jours après le sérum | 180 |
+| Avant le sérum | 0 |
+| 1 jour après le sérum | 180 |
 | 21 jours après le sérum | 15 |
-| 7 jours après la 1re dose vaccinale | 90 |
-| 7 jours après la 2e dose vaccinale | 720 |
+
+| Document 2 — anticorps anti-hépatite B | Taux |
+| --- | --- |
+| Avant la vaccination | 0 |
+| 7 jours après la 1re dose | 90 |
+| 7 jours après la 2e dose | 720 |
 
 1. Quelle est la différence entre le sérum et le vaccin ? *(2 pts)*
-2. Que observe-t-on entre le 21e jour après le sérum et la 2e dose vaccinale ? Explique. *(2,5 pts)*
-3. Nomme la caractéristique du système immunitaire en jeu et justifie ta réponse par les chiffres. *(2 pts)*
-4. Pourquoi le sérum est-il indispensable dans l'immédiat, même s'il ne protège pas longtemps ? *(1,5 pt)*
+2. Décris l'évolution du taux d'anticorps antivenin (document 1) et explique-la. *(2 pts)*
+3. Compare les taux d'anticorps après la 1re et la 2e dose de vaccin (document 2). Nomme la caractéristique du système immunitaire mise en évidence et justifie ta réponse par les chiffres. *(2,5 pts)*
+4. Pourquoi le sérum est-il indispensable dans l'immédiat après une morsure, même s'il ne protège pas longtemps ? *(1,5 pt)*
 
 ## Solution
 
@@ -54,14 +58,14 @@ Fatou, 18 ans, est mordue par une vipère à **Kédougou**. L'hôpital lui admin
 
 **1.** Le **sérum** apporte des anticorps **déjà fabriqués** : immunité **passive**, action immédiate mais brève (ils sont dégradés en quelques jours/semaines). Le **vaccin** apporte un antigène inactivé : l'organisme fabrique **ses propres anticorps**, immunité **active**, action plus lente mais durable grâce à la mémoire.
 
-**2.** Après le sérum, le taux culmine à 180 puis retombe à 15 (les anticorps reçus sont éliminés : la protection s'éteint). Après la 2e dose vaccinale, le taux atteint 720, soit **48 fois plus** que le résidu de 15 :
+**2.** Le taux d'anticorps antivenin est élevé dès le lendemain de l'injection (180) : les anticorps sont apportés **tout faits** par le sérum. Il chute ensuite à 15 au 21e jour : les anticorps reçus sont éliminés peu à peu, et l'organisme de Fatou n'en fabrique pas lui-même. La protection est donc **immédiate mais brève**, et elle ne laisse aucune mémoire.
+
+**3.** Après la 1re dose, le taux n'atteint que 90 ; après la 2e dose, il atteint 720, soit **8 fois plus** :
 
 $$
-\frac{720}{15} = 48
+\frac{720}{90} = 8
 $$
 
-Et même face à la 1re dose (90), la 2e dose double le taux : c'est la **réponse secondaire**, rapide et intense, due aux cellules mémoire.
-
-**3.** C'est la **mémoire immunitaire** : lors du premier contact avec l'antigène du sérum/vaccin, des cellules mémoire sont créées ; au contact suivant, elles déclenchent une production massive d'anticorps (720 unités contre 15 un mois plus tôt). Les chiffres le prouvent : le taux après la 2e dose est **48 fois** celui restant après l'élimination du sérum.
+C'est la **mémoire immunitaire** : la 1re dose (premier contact avec l'antigène) a déclenché une réponse primaire, lente et faible, et a formé des **cellules mémoire** ; à la 2e dose, ces cellules reconnaissent l'antigène et déclenchent une **réponse secondaire**, rapide et intense. C'est le principe des rappels de vaccin.
 
 **4.** La morsure est **urgente** : il faut neutraliser le venin tout de suite, et l'organisme mettrait trop de temps à fabriquer ses anticorps. Le sérum, avec ses anticorps prêts à l'emploi, gagne ce temps — d'où son utilité **immédiate**, complétée ensuite par le vaccin pour la protection durable.

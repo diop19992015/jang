@@ -15,13 +15,13 @@ indices:
 
 > Mobile phones and social apps have become part of teenagers' daily life. Many students check their messages during class and share photos every hour. On the one hand, phones help families stay in touch and let young people find information quickly. On the other hand, some pupils sleep late because they chat all night, and they feel tired in the morning. Teachers also complain that pupils copy answers from the internet instead of thinking. Parents should therefore set clear rules about screen time.
 
-**A. Match each title to the right sentence or part of the text (2 pts)**
+**A. Match each title to the right sentence or part of the text (3 pts)**
 
 1. A benefit of phones
 2. A problem at night
 3. Parents' duty
 
-**B. Choose a, b or c (2 pts)**
+**B. Choose a, b or c (1,5 pt)**
 
 4) Students copy answers from… a) their friends b) the internet c) their parents.
 5) *stay in touch* means… a) remain angry b) keep in contact c) live together.
@@ -36,9 +36,9 @@ indices:
 
 **D. Reference (1 pt)**
 
-7) *they feel tired* (line 5) — who does *they* refer to?
+7) *they feel tired* (4th sentence) — who does *they* refer to?
 
-**E. Correct one mistake in each sentence (2 pts)**
+**E. Correct one mistake in each sentence (1,5 pt)**
 
 8) She don't like online games.
 9) Did you sent the message?

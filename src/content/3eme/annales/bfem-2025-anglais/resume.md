@@ -51,6 +51,6 @@ $$
 
 - Résumer au lieu de **recopier** les passages (exercice A).
 - Confondre *despite* (+ nom) et *although* (+ proposition).
-- Écrire *darker than before* → correct, mais *darker than after* est impossible.
+- Choisir *after* ou *ago* après *darker than* : seul **before** convient (*ago* suit une durée : *two years ago*).
 - Rédiger un conseil sans formule : *You should… / My advice would be…*.
 - Oublier *Dear Minister,* dans la lettre officielle.

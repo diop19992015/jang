@@ -13,15 +13,15 @@ indices:
 
 On donne $g = 10$ N·kg⁻¹ et $e = 1{,}6\times10^{-19}$ C.
 
-**1.** Une balançoire d'enfant de masse 35 kg est maintenue immobile par deux cordes verticales.
+**1.** Un enfant de masse 35 kg est assis, immobile, sur une balançoire de masse négligeable suspendue à deux cordes verticales. On étudie le système {enfant + balançoire}.
 
-a) Quelles sont les forces qui s'appliquent sur l'enfant ? *(1 pt)*
+a) Quelles sont les forces qui s'appliquent sur ce système ? *(1 pt)*
 
-b) Écris la relation d'équilibre et calcule l'intensité de la tension totale des cordes. *(1,5 pt)*
+b) Écris la relation d'équilibre et calcule l'intensité de la tension totale $\vec T$ exercée par les deux cordes. *(1,5 pt)*
 
 c) Représente les forces à l'échelle 0,5 cm → 10 N. *(1,5 pt)*
 
-**2.** Un résistor $R_1 = 90\ \Omega$ parcouru par un courant de 100 mA.
+**2.** Un résistor de résistance $R_1 = 90\ \Omega$ est parcouru par un courant de 100 mA.
 
 a) Calcule la tension à ses bornes. *(1 pt)*
 
@@ -37,7 +37,7 @@ b) Détermine $R_2$. *(1 pt)*
 
 ## Solution
 
-**1. a)** Deux forces s'appliquent : le poids $\vec{P}$ de l'enfant (force à distance) et la tension $\vec{T}$ des cordes (force de contact, dirigée vers le haut).
+**1. a)** Le poids $\vec{P}$ de l'enfant (force à distance, verticale vers le bas) et les tensions des deux cordes (forces de contact, verticales vers le haut). Comme les cordes sont verticales, on peut les remplacer par leur somme $\vec{T}$, la tension totale.
 
 **b)** À l'équilibre :
 

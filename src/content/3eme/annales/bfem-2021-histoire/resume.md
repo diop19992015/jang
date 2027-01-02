@@ -43,6 +43,6 @@ Deux sujets au choix — tu n'en traites qu'un :
 
 - Rédiger une liste de dates au lieu d'un **plan argumenté** avec connecteurs.
 - Donner une définition qui contient le terme lui-même (« la colonisation, c'est coloniser »).
-- Oublier **l'une des deux formes** de décolonisation (pacifique **et** violente) ou citer un exemple pour chacune.
+- Oublier **l'une des deux formes** de décolonisation (pacifique **et** violente), ou ne pas donner d'exemple pour chacune.
 - Dans le commentaire, **recopier le texte** au lieu de l'expliquer.
 - Confondre la CGT (1895) et le droit de grève (1864).

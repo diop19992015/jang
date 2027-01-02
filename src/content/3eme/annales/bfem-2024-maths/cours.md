@@ -83,7 +83,7 @@ L'effectif le plus grand (40) correspond à la classe $\ ]0\,;10\ ]$ : c'est la 
 
 **2.** Les classes-milieux sont $5$, $15$, $25$, $35$ et $45$ ha.
 
-**Moyenne** (les effectifs totant 100) :
+**Moyenne** (l'effectif total vaut 100) :
 
 $$
 S_m=\frac{40\times5+32\times15+18\times25+6\times35+4\times45}{100}=\frac{200+480+450+210+180}{100}=\frac{1520}{100}=15{,}2\ \text{ha}.
@@ -139,7 +139,7 @@ $$
 Volume d'une boîte :
 
 $$
-v=\frac13\pi r'^2h'=\frac13\pi\times70{,}56\times8{,}57\approx633{,}6\ \text{cm}^3.
+v=\frac13\pi r'^2h'=\frac13\pi\times70{,}56\times8{,}57\approx633{,}2\ \text{cm}^3.
 $$
 
 Volume du tonneau (unités en cm, $1\ \text{m}^3=1\ 000\ 000\ \text{cm}^3$) :
@@ -151,7 +151,7 @@ $$
 Nombre maximal de boîtes :
 
 $$
-n=\frac{V}{v}\approx\frac{1\ 178\ 097}{633{,}6}\approx1860{,}5.
+n=\frac{V}{v}\approx\frac{1\ 178\ 097}{633{,}2}\approx1860{,}5.
 $$
 
 Le GIE peut remplir au maximum **1 860 boîtes** par jour (on prend la partie entière : la 1861e boîte ne serait pas remplie).

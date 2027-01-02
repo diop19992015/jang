@@ -24,7 +24,7 @@
 3. **Encadrer** : propager l'encadrement de $\sqrt2$ en multipliant, puis changer de signe.
 4. **Simplifier une racine de racine** : calculer $y^2$ et $z^2$, puis utiliser $|y|=-y$ si $y<0$.
 
-**Pige du sujet** : $\sqrt{2-\sqrt3}+\sqrt{2+\sqrt3}=2\sqrt{\dfrac32}=\sqrt6$.
+**Résultat à retenir** : $\sqrt{2-\sqrt3}+\sqrt{2+\sqrt3}=2\sqrt{\dfrac32}=\sqrt6$.
 
 ## Équations — ne pas se tromper
 
@@ -46,7 +46,7 @@ $$
 $$
 
 - $\alpha=30°$ est l'**angle au sommet** entre l'axe et la génératrice : $SA=\dfrac{OA}{\sin30°}=2\,OA$.
-- Sectionner à mi-hauteur-ish : petit cône de hauteur $h'$, coefficient $k=\dfrac{h'}{h}$, volume du tronc $=V(1-k^3)$.
+- Sectionner par un plan parallèle à la base : petit cône de hauteur $h'$, coefficient $k=\dfrac{h'}{h}$, volume du tronc $=V(1-k^3)$.
 - Convertir : $1\ \text{l}=1\ \text{dm}^3$, sachet de 30 cl = $0{,}3$ l.
 - Nombre maximal = **partie entière** : on ne remplit pas un sachet à moitié.
 

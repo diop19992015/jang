@@ -31,7 +31,7 @@ $$
 2. **Lire les rapports** : $\dfrac{2}{13}$ pour le butane, $\dfrac{10}{13}$ pour l'eau.
 3. **Passer à la masse** : $m=n\times M$ avec $M(\text{C}_4\text{H}_{10})=58$ et $M(\text{H}_2\text{O})=18$ g/mol.
 
-**Piges du sujet** : 2,23 g de butane et 3,46 g d'eau.
+**Résultats à retenir** : 2,23 g de butane et 3,46 g d'eau.
 
 ## Électricité — la chaîne complète (les unités !)
 
@@ -60,7 +60,7 @@ $$
 | Notion | Contre-notion |
 | --- | --- |
 | mole → **quantité de matière** | concentration molaire → mol/L |
-| force **de contact** (tension du fil) | force **à distance** (poids, electrostatique) |
+| force **de contact** (tension du fil) | force **à distance** (poids, force électrostatique) |
 | charges **de même nature** → se **repoussent** | charges **contraires** → s'**attirent** |
 | lentille **divergente** pour la myopie | convergente pour l'hypermétropie |
 | $E_c=\dfrac12mv^2$ : ∝ $v^2$ | ∝ $v$ est faux |
@@ -70,5 +70,5 @@ $$
 - Oublier de convertir mA → A, min → s et mm² → m² **avant** tout calcul.
 - Inverser les rapports stœchiométriques ($\dfrac{13}{2}$ au lieu de $\dfrac{2}{13}$).
 - Écrire $Q=RI^2t$ avec $I$ encore en mA.
-- Donner la longueur en km alors que le SI demande des mètres (ou l'inverse : annoncer « 28 600 m » au lieu de « 28,6 km » sans conversion).
+- Mal convertir le résultat final : $2{,}86\times10^{4}$ m $=28\,600$ m $\approx28{,}6$ km (et non 2,86 km).
 - Confondre la mole (quantité de matière) et le mol/L (concentration).

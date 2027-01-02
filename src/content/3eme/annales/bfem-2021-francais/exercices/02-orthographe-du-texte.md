@@ -13,11 +13,11 @@ indices:
 
 **1.** Copie et corrige la phrase en respectant l'accord du participe passé :
 
-> Les récoltes **récoltés** en décembre **s'étaient déjà évaporées** dans la chaleur.
+> Les flaques **laissé** par la pluie **s'étaient déjà évaporées** dans la chaleur.
 
 *(1 pt)*
 
-**2.** Explique la correction apportée au mot souligné. *(1 pt)*
+**2.** Explique la correction apportée et l'accord de *évaporées*. *(1 pt)*
 
 **3.** Dans la phrase « Les cultivateurs travaillaient **en chantant** toute la journée », quelle est la nature de *en chantant* ? S'accorde-t-il ? Justifie. *(1,5 pt)*
 
@@ -29,13 +29,13 @@ indices:
 
 **1.** Correction :
 
-> Les récoltes **récoltées** en décembre **s'étaient déjà évaporées** dans la chaleur.
+> Les flaques **laissées** par la pluie **s'étaient déjà évaporées** dans la chaleur.
 
-**2.** *Récoltées* s'accorde au **féminin pluriel** avec *les récoltes* (le participe pris comme épithète s'accorde avec le nom qu'il qualifie). *S'étaient évaporées* s'accorde aussi au féminin pluriel : avec l'auxiliaire **être** employé au plus-que-parfait, le participe passé s'accorde **avec le sujet** *les récoltes*.
+**2.** *Laissées* est un participe passé employé sans auxiliaire, épithète de *les flaques* : il s'accorde avec ce nom, au **féminin pluriel**. *S'étaient évaporées* est déjà correct : *s'évaporer* est un verbe pronominal conjugué avec l'auxiliaire **être** (ici au plus-que-parfait), et son participe passé s'accorde **avec le sujet** *les flaques*.
 
 **3.** *En chantant* est un **gérondif** (la préposition *en* + verbe à la terminaison *-ant*). Il est **invariable** : il ne s'accorde ni avec *les cultivateurs* ni avec *la journée*.
 
-**4.** « … **rassureront** leur famille. » C'est le **futur simple** de l'indicatif (conditionnel de la phrase : *si* + présent → futur). La forme *rassureraient* (conditionnel) serait correcte si la proposition principale exprimait un souhait ou une conséquence irréelle, mais ici la condition est réelle : on emploie le futur.
+**4.** « … **rassureront** leur famille. » C'est le **futur simple** de l'indicatif (système hypothétique : *si* + présent → futur). Le conditionnel *rassureraient* exigerait *si* + imparfait : « Si la pluie **tombait** demain, les cultivateurs **rassureraient** leur famille. »
 
 **5.** Pour *attendre* :
 
