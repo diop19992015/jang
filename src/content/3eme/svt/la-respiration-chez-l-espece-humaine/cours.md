@@ -29,12 +29,12 @@ $$
 | **Cavité nasale** | Filtre, réchauffe et humidifie l'air (poils, muqueuse) |
 | **Pharynx** | Carrefour entre voies digestives et respiratoires |
 | **Larynx** | Contient les cordes vocales (la voix) ; **glotte** : passage de l'air |
-| **Trachée** | Conduit souple, muni de cils vibratiles et de mucus |
+| **Trachée** | Conduit maintenu ouvert par des anneaux de cartilage, tapissé de cils vibratiles et de mucus |
 | **Bronches** | Se ramifient dans chaque poumon |
 | **Bronchioles** | Dernières ramifications avant les alvéoles |
 | **Poumons** | Deux organes souples dans la cage thoracique |
 | **Alvéoles** | Minuscules sacs où se font les échanges gazeux |
-| **Plèvre** | Double membrane qui protège les poumons et les maintient |
+| **Plèvre** | Double membrane qui entoure chaque poumon et le fait adhérer à la cage thoracique |
 
 :::remarque Deux poumons, mais pas identiques
 Le poumon droit a **trois lobes**, le gauche en a **deux** : il fait de la place pour le cœur. Les poumons ne contiennent pas de muscle : ils suivent les mouvements de la **cage thoracique** et du **diaphragme**.
@@ -61,11 +61,11 @@ La respiration repose sur des mouvements rythmiques et automatiques : l'**inspir
 :::
 
 :::erreur Ne pas confondre
-**Respiration** (les mouvements de l'air dans les poumons) et **circulation sanguine** (le sang qui transporte les gaz) sont deux étapes différentes mais complémentaires. De même, l'air **entre et sort** à chaque cycle : seulement une partie du volume inhalé participe aux échanges (volume courant ≈ $500$ mL).
+La **ventilation** (les mouvements de l'air dans les poumons), la **circulation sanguine** (le sang qui transporte les gaz) et la **respiration cellulaire** (l'utilisation de l'oxygène par les cellules) sont trois étapes différentes mais complémentaires. À chaque cycle calme, environ $500$ mL d'air entrent puis sortent : c'est le **volume courant** ; une partie de cet air reste dans la trachée et les bronches et n'atteint pas les alvéoles.
 :::
 
 :::exemple Le souffle d'un coureur dakarois
-Pendant une course à pied au stade de Léopold Sédar Senghor, la fréquence respiratoire peut tripler : le corps réclame plus d'oxygène pour les muscles. C'est pourquoi l'on essouffle : les mouvements respiratoires s'accélèrent automatiquement, commandés par le bulbe rachidien.
+Pendant une course à pied au stade Léopold-Sédar-Senghor, la fréquence respiratoire peut doubler ou tripler : les muscles réclament plus d'oxygène et rejettent plus de dioxyde de carbone. C'est pourquoi on s'essouffle : les mouvements respiratoires s'accélèrent et deviennent plus amples, automatiquement, sous la commande du **bulbe rachidien**.
 :::
 
 ## Les échanges gazeux dans les alvéoles
@@ -86,16 +86,16 @@ La **diffusion** est le passage spontané d'une substance d'un milieu où elle e
 :::
 
 :::remarque La structure au service de l'échange
-Chaque alvéole est extrêmement fine et très entourée de capillaires : la distance de parcours des gaz est minuscule, et la surface totale d'échange est estimée à environ $70$ m², soit la surface d'un terrain de tennis. C'est ce qui rend les échanges très rapides.
+La paroi de chaque alvéole est extrêmement fine et entourée d'un réseau serré de capillaires : la distance à parcourir pour les gaz est minuscule. Les poumons comptent environ $300$ millions d'alvéoles, et la surface totale d'échange est estimée à environ $70$ m², soit environ $35$ fois la surface de la peau. C'est ce qui rend les échanges très rapides.
 :::
 
 :::exemple Devenir du dioxyde de carbone
-Le $\text{CO}_2$ produit par les cellules est recueilli par le sang veineux, arrivé dans les alvéoles il diffuse dans l'air puis sort du corps à l'**expiration**. C'est pourquoi l'air expiré contient plus de $\text{CO}_2$ que l'air inspiré.
+Le $\text{CO}_2$ produit par les cellules est emporté par le sang veineux ; arrivé aux alvéoles, il diffuse dans l'air alvéolaire puis sort du corps à l'**expiration**. C'est pourquoi l'air expiré contient plus de $\text{CO}_2$ que l'air inspiré.
 :::
 
 ## Le transport des gaz par le sang
 
-Le sang ne laisse pas les gaz en suspension : l'**oxygène** est principalement transporté par l'**hémoglobine**, une protéine des globules rouges.
+L'oxygène se dissout mal dans le plasma : il est donc transporté surtout par l'**hémoglobine**, une protéine des globules rouges qui contient du fer.
 
 :::formule Transport de l'oxygène
 $$
@@ -107,7 +107,7 @@ L'**hémoglobine (Hb)** se charge en oxygène dans les poumons : c'est l'**oxyh�
 
 - Dans les **poumons** : l'hémoglobine se charge en $\text{O}_2$ → sang **artériel** (rouge vif).
 - Dans les **tissus** : elle libère $\text{O}_2$ aux cellules → sang **veineux** (rouge sombre).
-- Une partie du $\text{CO}_2$ est transportée dissoute dans le plasma, une autre sous forme de bicarbonates.
+- Le $\text{CO}_2$ est transporté surtout dans le plasma (dissous ou sous forme de bicarbonates), et une petite partie est fixée sur l'hémoglobine.
 
 :::piege Le piège classique
 Ne dites pas « le sang respire » : ce sont les **cellules des tissus** qui respirent (elles utilisent le glucose et l'oxygène pour fabriquer de l'énergie). Les poumons **ventilent**, le sang **transporte**, les cellules **utilisent** : trois mots, trois fonctions.
@@ -115,7 +115,7 @@ Ne dites pas « le sang respire » : ce sont les **cellules des tissus** qui res
 
 ## Hygiène et santé respiratoire
 
-- **Tabac** : détruit les cils vibratiles et les alvéoles (emphysème, cancer) ; fumer tue plus de $8$ millions de personnes par an dans le monde.
+- **Tabac** : les goudrons paralysent puis détruisent les cils vibratiles et abîment les alvéoles (bronchite chronique, emphysème, cancer du poumon) ; le **monoxyde de carbone** de la fumée se fixe sur l'hémoglobine à la place de l'oxygène. Selon l'OMS, le tabac tue plus de $8$ millions de personnes par an dans le monde.
 - **Pollution** : à Dakar, les poussières et les gaz d'échappement aggravent l'asthme et les bronchites.
 - **Asthme** : rétrécissement des bronchioles avec crises de gêne respiratoire ; traitement par aérosols, évitement des déclencheurs.
 - **Tuberculose** : maladie infectieuse fréquente au Sénégal, qui attaque les poumons ; dépistage et traitement gratuits dans les centres de santé.

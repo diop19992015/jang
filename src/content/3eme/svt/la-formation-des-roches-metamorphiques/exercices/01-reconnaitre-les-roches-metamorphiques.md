@@ -12,8 +12,8 @@ indices:
 
 Trois échantillons de roches sont prélevés sur le terrain :
 
-- **Échantillon 1** : roche dure, à grains visibles, blanche et veinée, qui ne se décale pas en feuilles.
-- **Échantillon 2** : roche sombre, qui se décale facilement en fines feuilles brillantes.
+- **Échantillon 1** : roche dure, à grains visibles, blanche et veinée, qui ne se débite pas en feuilles.
+- **Échantillon 2** : roche sombre, qui se débite facilement en fines feuilles brillantes.
 - **Échantillon 3** : roche à bandes alternées, claires et sombres, très résistante.
 
 1. Donner le nom probable de chaque échantillon.
@@ -40,7 +40,7 @@ Trois échantillons de roches sont prélevés sur le terrain :
 
 **3. Foliation de l'échantillon 2.**
 
-Oui, le schiste est une roche **foliée** : elle se décale en fines feuilles. Cette foliation est due à la **pression** qui a aligné les minéraux plans (les micas) perpendiculairement à la direction de poussée. L'échantillon conserve l'état solide : il n'a jamais fondu.
+Oui, le schiste est une roche **foliée** : il se débite en fines feuilles. Cette foliation est due à la **pression** qui a aligné les minéraux plans (les micas) perpendiculairement à la direction de poussée. L'échantillon conserve l'état solide : il n'a jamais fondu.
 
 **4. Origine régionale.**
 

@@ -10,7 +10,7 @@ indices:
 
 ## Énoncé
 
-**Document 1.** Réalisation d’un sérotest (test de dépistage).
+**Document 1.** Réalisation d’un test sérologique (test de dépistage).
 
 On met en contact le sérum d’un patient avec un antigène marqué. Si le patient a déjà rencontré ce microbe, son sérum contient des anticorps qui se fixent sur l’antigène : la réaction est positive.
 
@@ -36,7 +36,7 @@ On met en contact le sérum d’un patient avec un antigène marqué. Si le pati
 4. Expliquer le résultat du second contact. (1 pt)
 
 **Partie B.** (3 points) — Schéma à compléter
-5. Compléter le schéma de la réponse immunitaire spécifique (0,75 pt par flèche) :
+5. Compléter le schéma de la réponse immunitaire spécifique (0,75 pt par case, 0,75 pt pour l’ordre juste) :
 
 $$
 \text{antigène} \to \text{[ A ]} \to \text{[ B ]} \to \text{anticorps} \to \text{élimination} \to \text{[ C ]}
@@ -62,14 +62,14 @@ Les anticorps sont quasi absents les premiers jours : c’est le temps nécessai
 
 **4. Le second contact (1 pt).**
 
-Lors du second contact, la réponse est bien plus **rapide** (maximum atteint en 2 jours au lieu de 15) et plus **abondante**, grâce aux **lymphocytes mémoire** créés lors du premier contact : ils se divisent immédiatement en plasmocytes. C’est le principe de la **mémoire immunitaire** et, appliqué en médecine, celui de la **vaccination**.
+Lors du second contact, la réponse est bien plus **rapide** (maximum atteint en 2 jours au lieu de 15) et plus **abondante**, grâce aux **lymphocytes mémoire** créés lors du premier contact : plus nombreux que les lymphocytes de départ, ils reconnaissent aussitôt l’antigène, se multiplient et donnent rapidement des plasmocytes. C’est le principe de la **mémoire immunitaire** et, appliqué en médecine, celui de la **vaccination**.
 
 **5. Schéma à compléter (3 pts).**
 
 - **[ A ] = lymphocytes B** : ils reconnaissent l’antigène grâce à leur récepteur (0,75 pt).
 - **[ B ] = plasmocytes** : les lymphocytes B activés se multiplient et se différencient (0,75 pt).
 - **[ C ] = lymphocytes mémoire** : ils gardent la trace de l’infection pour une future réponse rapide (0,75 pt).
-- Flèches correctes, sans inversion (0,75 pt).
+- Ordre du schéma correct, sans inversion (0,75 pt).
 
 **6. Rédaction notée (3 pts).**
 

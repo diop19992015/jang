@@ -21,7 +21,7 @@ $$
 :::formule Rôles des grandes voies
 - **Cavité nasale** : filtre, réchauffe, humidifie l'air.
 - **Larynx** : cordes vocales (la voix).
-- **Trachée et bronches** : conduits souples, cils vibratiles.
+- **Trachée et bronches** : conduits maintenus ouverts par des anneaux de cartilage, tapissés de cils vibratiles et de mucus.
 - **Alvéoles** : lieux des **échanges gazeux**.
 :::
 
@@ -32,6 +32,7 @@ $$
 | Cage thoracique | S'élargit | Retombe |
 | Pression dans les poumons | Diminue | Augmente |
 | Air | Entre | Sort |
+
 Fréquence au repos : **16 à 20 cycles/min**, volume courant ≈ **500 mL**.
 :::
 

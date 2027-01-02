@@ -12,7 +12,7 @@ Un patient du groupe B reçoit du sang de groupe A. Que se passe-t-il ?
 - [ ] Rien ne se passe, car le plasma du receveur ne contient pas d'anticorps
 - [ ] Les hématies du donneur se transforment en hématies de groupe B
 
-> Le groupe B possède des anticorps **anti-A** dans son plasma et le sang de groupe A porte l'antigène **A** : la réaction antigen-anticorps provoque une agglutination. Il faut donc choisir du sang B ou O.
+> Le groupe B possède des anticorps **anti-A** dans son plasma et le sang de groupe A porte l'antigène **A** : la réaction antigène-anticorps provoque une agglutination. Il faut donc choisir du sang B ou O.
 
 ## Question
 
@@ -178,3 +178,47 @@ Lors d'une transfusion incompatible, que provoque l'agglutination ?
 - [ ] Les hématies du receveur disparaissent.
 
 > Les amas d'hématies bouchent les petits vaisseaux et sont détruits : c'est pourquoi on vérifie toujours la compatibilité.
+
+## Question
+
+Avec quel sérum détermine-t-on le facteur rhésus d'un sang ?
+
+- [ ] Un sérum anti-A
+- [ ] Un sérum anti-B
+- [x] Un sérum anti-D
+- [ ] Un sérum témoin seul
+
+> Le sang est mélangé à un sérum anti-D : s'il s'agglutine, les hématies portent l'antigène D (Rh+) ; sinon, il est Rh−.
+
+## Question
+
+Une femme Rh− vient d'accoucher d'un bébé Rh+. Pourquoi lui injecte-t-on des anticorps anti-D ?
+
+- [ ] Pour changer son groupe en Rh+
+- [x] Pour détruire les hématies Rh+ du bébé passées dans son sang avant qu'elle ne fabrique ses propres anti-D
+- [ ] Pour soigner le bébé
+- [ ] Pour augmenter son nombre de globules rouges
+
+> Sans cette injection, la mère serait sensibilisée : lors d'une grossesse suivante, ses anti-D pourraient détruire les hématies d'un nouveau fœtus Rh+.
+
+## Question
+
+Lors d'une transfusion sans urgence, quel sang choisit-on de préférence pour un receveur A Rh+ ?
+
+- [ ] Du sang O Rh− dans tous les cas
+- [x] Du sang du même groupe, A Rh+
+- [ ] Du sang AB Rh+
+- [ ] Du sang B Rh+
+
+> En pratique, on transfuse du sang du même groupe ABO et rhésus. Le sang O Rh− est réservé aux urgences, surtout sous forme de concentré d'hématies.
+
+## Question
+
+Quelles infections recherche-t-on dans le sang d'un don avant de l'utiliser ?
+
+- [ ] Aucune, le sang est toujours sain
+- [x] Le VIH, les hépatites B et C et la syphilis
+- [ ] Seulement la grippe
+- [ ] Seulement le groupe sanguin
+
+> Chaque poche est testée pour ces maladies transmissibles par le sang ; le groupe ABO et le rhésus sont aussi déterminés avant la transfusion.

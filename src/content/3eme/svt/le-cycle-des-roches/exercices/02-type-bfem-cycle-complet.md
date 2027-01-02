@@ -14,7 +14,7 @@ indices:
 
 **Document 2.** Description d'un échantillon : « Roche en couches, contenant des fossiles de coquillages marins. Elle affleure dans les falaises de Popenguine. »
 
-**Document 3.** « Les phosphates de Taïba, roche sédimentaire, sont exploités pour fabriquer des engrais. » (extrait).
+**Document 3.** « Les phosphates de Taïba, roche sédimentaire, sont exploités pour fabriquer des engrais. » (texte composé pour l'exercice)
 
 **Partie A.** (4 points)
 1. Placer correctement les mentions du document 1 et décrire le trajet complet qui va du magma à la roche sédimentaire.
@@ -34,16 +34,16 @@ indices:
 - magma $\xrightarrow{\text{refroidissement}}$ roches **magmatiques** ;
 - roches magmatiques $\xrightarrow{\text{érosion et transport}}$ puis $\xrightarrow{\text{cimentation}}$ roches **sédimentaires** ;
 - roches sédimentaires $\xrightarrow{\text{enfouissement, pression et température}}$ roches **métamorphiques** ;
-- roches métamorphiques $\xrightarrow{\text{fusion}}$ **magma** (bouclée) ;
+- roches métamorphiques $\xrightarrow{\text{fusion}}$ **magma** (la boucle est bouclée) ;
 - roches sédimentaires ou métamorphiques $\xrightarrow{\text{soulèvement et érosion}}$ nouvelles roches sédimentaires.
 
-Trajet complet du magma à la roche sédimentaire : le magma **refroidit** en profondeur et forme une roche magmatique ; ensuite cette roche est **soulevée**, **érodée** ; les débris sont **transportés** puis **déposés** ; enfin la **cimentation** cimente les grains en une roche sédimentaire.
+Trajet complet du magma à la roche sédimentaire : le magma **refroidit** en profondeur et forme une roche magmatique ; ensuite cette roche est **soulevée**, **érodée** ; les débris sont **transportés** puis **déposés** ; enfin la **cimentation** soude les grains en une roche sédimentaire.
 
 **2. Échantillon du document 2.**
 
 C'est une roche **sédimentaire**. Deux critères :
 - elle est organisée en **couches** (strates), caractéristique des dépôts successifs ;
-- elle contient des **fossiles** (coquillages marins), qui ne se conservent que dans les roches sédimentaires, seules à s'être formées à basse température.
+- elle contient des **fossiles** (coquillages marins), que l'on trouve dans les roches sédimentaires, formées à la surface, à basse température.
 L'affleurement dans les **falaises de Popenguine** confirme : c'est l'érosion qui découpe les couches du bassin sédimentaire sénégalais.
 
 **3. Sédimentaire → métamorphique → magmatique.**
@@ -53,11 +53,11 @@ L'affleurement dans les **falaises de Popenguine** confirme : c'est l'érosion q
 
 **4. Roche sédimentaire sénégalaise.**
 
-Les **phosphates de Taïba** sont une roche sédimentaire : ils se sont formés par **précipitation chimique** et accumulation de débris dans une mer ancienne qui recouvrait le Sénégal au Tertiaire, puis leur exploitation fournit les **engrais**. Autre exemple : la **craie** (formée de micro-organismes calcaires) ou le **grès** et les **marnes** du bassin sédimentaire ; les falaises de Popenguine en exposent les couches.
+Les **phosphates de Taïba** sont une roche sédimentaire : ils se sont formés par **précipitation chimique** et accumulation de débris dans une mer ancienne qui recouvrait le Sénégal au Tertiaire, puis leur exploitation fournit les **engrais**. Autre exemple : les **calcaires**, le **grès** ou les **marnes** du bassin sédimentaire ; les falaises de Popenguine en exposent les couches.
 
 **5. Les deux énergies du cycle.**
 
-- L'**énergie interne** de la Terre (chaleur d'origine radioactivité) : elle provoque le **magmatisme**, le **métamorphisme**, les **soulèvements** et les mouvements tectoniques.
+- L'**énergie interne** de la Terre (chaleur due surtout à la radioactivité des roches profondes) : elle provoque le **magmatisme**, le **métamorphisme**, les **soulèvements** et les mouvements tectoniques.
 - L'**énergie solaire** : elle alimente le **climat** (pluie, vent) qui déclenche l'**érosion** et le **transport** des sédiments jusqu'à leur lieu de dépôt.
 
 Le cycle des roches est donc alimenté par les deux grandes sources d'énergie de la planète.

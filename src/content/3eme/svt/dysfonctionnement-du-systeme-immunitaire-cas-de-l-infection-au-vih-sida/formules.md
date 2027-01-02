@@ -11,7 +11,7 @@
 | Sérologie | Recherche d'anticorps anti-VIH | Base du dépistage |
 | Maladies opportunistes | Infections par microbes faibles | Tuberculose, pneumocystose, candidose |
 | ARV | Antirétroviraux | Traitements freinant le virus |
-| PNLS | Programme National de Lutte contre le Sida | Cadre sénégalais |
+| CNLS | Conseil national de lutte contre le sida | Cadre sénégalais |
 
 ## Le cycle du VIH
 
@@ -22,7 +22,7 @@
 4. **Intégration** : l'ADN viral devient **provirus** dans l'ADN de la cellule.
 5. **Réplication** : la cellule fabrique de nouveaux virions.
 6. **Bourgeonnement** : les virions sortent de la cellule.
-7. **Destruction** : la LT4 meurt à chaque libération de virus.
+7. **Destruction** : le LT4 meurt à chaque libération de virus.
 :::
 
 :::remarque Sens à ne jamais inverser
@@ -56,12 +56,12 @@ $$
 | Stade | Durée | Signes cliniques | Transmission possible |
 | --- | --- | --- | --- |
 | 1. Infection primaire | 2 à 8 semaines | Fièvre, maux de gorge, ganglions, éruption | Oui, élevée |
-| 2. Phase asymptomatique | 2 à 10 ans | Aucun signe | **Oui** (le sujet se croit en bonne santé) |
+| 2. Phase asymptomatique | plusieurs années (souvent 8 à 10) | Aucun signe | **Oui** (le sujet se croit en bonne santé) |
 | 3. Sida déclaré | 1 à 3 ans sans ARV | Tuberculose, candidose, amaigrissement, diarrhée | Oui |
 :::
 
 :::remarque Sérologie et dépistage
-L'organisme produit des **anticorps anti-VIH** dès les premières semaines : le test les recherche. Le **délai de fenêtre** (3 à 12 semaines) impose un test de contrôle si le premier est négatif mais que le risque est récent.
+L'organisme produit des **anticorps anti-VIH** dès les premières semaines : le test les recherche. Le **délai de fenêtre** (quelques semaines à trois mois selon le test) impose un test de contrôle si le premier est négatif mais que le risque est récent.
 :::
 
 ## Transmission et non-transmission
@@ -74,6 +74,8 @@ L'organisme produit des **anticorps anti-VIH** dès les premières semaines : le
 
 :::formule Ce qui NE transmet PAS le VIH
 Salive · larmes · sueur · toux · éternuements · poignée de main · baisers · toilettes · cuisine · moustiques et autres insectes · eau, nourriture.
+
+À l'inverse, le sang, le sperme, les sécrétions vaginales et le lait maternel d'une personne infectée peuvent contenir le virus.
 :::
 
 :::remarque Conséquence pratique
@@ -90,15 +92,15 @@ Une personne séropositive peut :
 | --- | --- |
 | Préservatif masculin et féminin | Barrière contre les sécrétions |
 | Seringues à usage unique | Supprime le partage de matériel contaminé |
-| Dépistage du sang (CTS Dakar) | Aucun sang transfusé sans test |
+| Dépistage du sang (CNTS) | Aucun sang transfusé sans test |
 | Traitement ARV de la mère | Réduit fortement la transmission mère-enfant |
 | Abstinence et fidélité | Réduit le nombre de contacts à risque |
 | Stérilisation du matériel médical | Asepsie dans les centres de santé |
 :::
 
 :::remarque Repères sénégalais
-- **PNLS** : Programme National de Lutte contre le Sida, pilote la réponse nationale.
-- **Campagnes de dépistage** gratuites et anonymes : écoles, universités, entreprises, **Journée mondiale du sida (1er décembre)**.
+- **CNLS** : Conseil national de lutte contre le sida, coordonne la riposte nationale.
+- **Campagnes de dépistage** gratuites et confidentielles : écoles, universités, entreprises, **Journée mondiale du sida (1er décembre)**.
 - Dépistage proposé à **toutes les femmes enceintes** au centre de santé.
 - **Traitements ARV** gratuits pour les personnes séropositives.
 :::

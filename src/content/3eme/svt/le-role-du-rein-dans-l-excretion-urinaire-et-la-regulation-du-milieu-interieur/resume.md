@@ -30,13 +30,13 @@ Seuls les **reins** fabriquent l’urine ; la vessie n’est qu’un réservoir.
 
 :::formule Les trois étapes de la formation de l’urine
 $$
-\text{sang} \xrightarrow{\text{filtration}} \text{urine primitive} \xrightarrow{\text{réabsorption}} \text{urine définitive} \xrightarrow{\text{sécrétion}} \text{urine}
+\text{sang} \xrightarrow{\text{filtration}} \text{urine primitive} \xrightarrow{\text{réabsorption et sécrétion}} \text{urine définitive}
 $$
 :::
 
 | Étape | Sens du passage | Ce qui se passe |
 | --- | --- | --- |
-| Filtration | sang $\to$ capsule de Bowman | tout ce qui est petit passe (glucose, eau, déchets) |
+| Filtration | sang $\to$ capsule de Bowman | tout ce qui est petit passe (glucose, eau, déchets) ; pas les protéines ni les cellules |
 | Réabsorption | tubule $\to$ sang | l’utile revient : glucose, eau, acides aminés |
 | Sécrétion | sang $\to$ tubule | on ajoute ions, médicaments, excès d’$\text{H}^+$ |
 
@@ -61,7 +61,7 @@ Eau + urée + acide urique + sels minéraux en excès. **Pas de glucose** chez u
 3. Dérouler les trois étapes dans l’ordre : **filtration → réabsorption → sécrétion**.
 4. Dire que l’urine **primitive** contient du glucose et que l’urine **définitive** n’en contient plus.
 5. Expliquer la régulation : l’ADH augmente la réabsorption d’eau quand on manque d’eau.
-6. Pour un schéma : légendes flèches de la circulation sanguine **et** flèches du trajet de l’urine.
+6. Pour un schéma : légender les flèches de la circulation sanguine **et** celles du trajet de l’urine.
 
 :::erreur Les erreurs qui coûtent des points
 1. Écrire que la vessie fabrique l’urine : ce sont les **reins**.

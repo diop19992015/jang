@@ -14,7 +14,7 @@ objectifs:
 :::formule Les trois familles de roches
 | Famille | Formation | Exemples | Critère de reconnaissance |
 | --- | --- | --- | --- |
-| Magmatique | refroidissement du magma | granite, basalte | cristaux encastrés, pas de fossile |
+| Magmatique | refroidissement du magma | granite, basalte | cristaux jointifs, pas de couches ni de fossile |
 | Sédimentaire | dépôt puis cimentation | calcaire, grès, craie | couches, fossiles, grains |
 | Métamorphique | transformation à l'état solide | schiste, gneiss, marbre | foliation ou recristallisation |
 :::
@@ -53,7 +53,8 @@ $$
 1. Dire qu'une roche sédimentaire **fond** : à la surface elle s'érode ; la fusion ne se produit qu'en **profondeur**.
 2. Oublier la **cimentation** (ou lithification) après le dépôt.
 3. Classer le **marbre** parmi les sédimentaires : c'est une roche **métamorphique** (fille du calcaire).
-4. Croire que les fossiles sont dans toutes les roches : ils ne se conservent que dans les roches **sédimentaires**.
+4. Croire que les fossiles sont dans toutes les roches : on les trouve dans les roches **sédimentaires**.
+6. Dire que le granite et le basalte ont la même composition : le granite est riche en quartz, le basalte n'en contient pas.
 5. Proposer un cycle avec un début et une fin : c'est une **boucle**.
 :::
 

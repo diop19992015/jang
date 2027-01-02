@@ -10,7 +10,7 @@ indices:
 
 ## Énoncé
 
-**Document 1.** Coupe géologique d'une zone de montagne. De haut en bas, on observe : des schistes feuilletés, puis des gneiss à bandes, puis un granite qui a percé l'ensemble. Autour du granite, une bande étroite de marbre remplace l'ancien calcaire. Les schistes et les gneiss occupent toute la région : ce sont des roches anciennes de la chaîne.
+**Document 1.** Coupe géologique d'une zone de montagne. De haut en bas, on observe : des schistes feuilletés, une couche de calcaire, puis des gneiss à bandes ; un granite a traversé l'ensemble. Au contact du granite, le calcaire est remplacé par du marbre sur une bande étroite. Les schistes et les gneiss occupent toute la région : ce sont des roches anciennes de la chaîne.
 
 **Document 2.** Tableau des transformations :
 
@@ -21,7 +21,7 @@ indices:
 | Grès | Quartzite |
 | Granite | Gneiss |
 
-**Document 3.** « Dans l'est du Sénégal, des gneiss et des migmatites affleurent : ils témoignent d'une très ancienne chaîne de montagnes. » (extrait).
+**Document 3.** « Dans le sud-est du Sénégal, des schistes et des gneiss très anciens affleurent : ils témoignent d'une très ancienne chaîne de montagnes. » (texte composé pour l'exercice)
 
 **Partie A.** (4 points)
 1. Compléter le tableau du document 2.
@@ -32,7 +32,7 @@ indices:
 4. Justifier la présence du marbre à partir de la roche mère.
 
 **Partie C.** (2 points)
-5. Expliquer ce que les roches de l'est du Sénégal (gneiss, migmatites) révèlent du passé géologique du pays.
+5. Expliquer ce que les roches du sud-est du Sénégal (schistes, gneiss) révèlent du passé géologique du pays.
 
 ## Solution
 
@@ -47,7 +47,7 @@ indices:
 
 **2. Foliation.**
 
-La **foliation** est un empilement de plans parallèles à l'intérieur de la roche qui lui donne un aspect feuilleté (on peut la décaler en feuilles). Elle est due à la **pression** : celle-ci aligne les minéraux plans (les micas) perpendiculairement à la direction de poussée, comme des cartes empilées. Le schiste et le gneiss sont des roches foliées.
+La **foliation** est un empilement de plans parallèles à l'intérieur de la roche qui lui donne un aspect feuilleté (elle se débite en feuilles). Elle est due à la **pression** : celle-ci aligne les minéraux plans (les micas) perpendiculairement à la direction de poussée, comme des cartes empilées. Le schiste et le gneiss sont des roches foliées.
 
 **3. Deux métamorphismes dans le document 1.**
 
@@ -60,7 +60,7 @@ Le marbre est la roche **fille** du **calcaire** (roche mère) : le document 1 i
 
 **5. Ce que révèle l'est du Sénégal.**
 
-Les **gneiss** (métamorphisme intense, foliation) et surtout les **migmatites** (stade de fusion partielle) prouvent que ces roches ont été enfouies à grande profondeur et soumises à des températures très élevées. Or ces conditions n'existent que dans les **chaînes de montagnes** liées aux collisions de plaques : l'est du Sénégal a donc été le siège d'une très ancienne chaîne de montagnes (orogenèse précambrienne, environ $600$ millions d'années), aujourd'hui érodée à plat, qui appartenait au socle du supercontinent **Gondwana**.
+Les **schistes** et surtout les **gneiss** (métamorphisme intense, foliation) prouvent que ces roches ont été enfouies à grande profondeur et soumises à de fortes pressions et à des températures élevées. Or ces conditions se rencontrent dans les **chaînes de montagnes** liées aux collisions de plaques : le sud-est du Sénégal a donc été le siège d'une très ancienne chaîne de montagnes (au Précambrien, il y a environ $2$ milliards d'années), aujourd'hui érodée presque à plat, ce qui fait affleurer des roches formées en profondeur.
 
 :::methode Ce que le correcteur attend
 - Un tableau complété **sans erreur** (chaque mère a sa fille : calcaire → marbre, pas schiste).

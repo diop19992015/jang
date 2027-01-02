@@ -31,7 +31,7 @@ Que signifie « acuité visuelle $8/10$ » ?
 
 - [ ] La personne voit 8 points sur 10 à l'examen
 - [x] Elle voit à 8 m ce qu'un œil normal voit à 10 m
-- [ ] Elle voit 8 fois moins bien qu'un aveugle
+- [ ] Elle voit $8$ fois moins bien que la normale
 - [ ] Son champ visuel mesure 80 degrés
 
 > L'acuité est une fraction : le dénominateur ($10$) est la distance de référence, le numérateur ($8$) la distance réelle. $8/10$ est une acuité inférieure à la normale ; le périmètre, lui, se mesure en degrés.
@@ -45,7 +45,7 @@ Comment appelle-t-on le réglage automatique du cristallin pour voir net de prè
 - [ ] Le réflexe optique
 - [ ] La convergence de la rétine
 
-> L'**accommodation** est la contraction des muscles ciliaires qui bombent le cristallin pour les objets proches. La pupille, elle, règle la quantité de lumière qui entre.
+> L'**accommodation** est le réglage de la courbure du cristallin : grâce aux muscles ciliaires, il se bombe pour les objets proches. La pupille, elle, règle la quantité de lumière qui entre.
 
 ## Question
 
@@ -89,7 +89,7 @@ Comment est l'image formée sur la rétine ?
 - [x] Inversée, renversée et réduite.
 - [ ] Inversée mais de même taille que l'objet.
 
-> L'image sur la rétine est inversée (tête en bas), renversée (gauche-droite) et réduite. Le cerveau la « redresse ».
+> L'image sur la rétine est réelle, inversée (tête en bas), renversée (gauche-droite) et réduite. Le cerveau la « redresse ».
 
 ## Question
 
@@ -133,7 +133,7 @@ Quelle est la valeur normale du périmètre (champ visuel) d'une personne ?
 - [x] Plus de $180°$
 - [ ] Exactement $360°$
 
-> Le champ visuel normal, avec les deux yeux, dépasse $180°$ sans bouger la tête.
+> Le champ visuel normal, avec les deux yeux, dépasse $180°$ à l'horizontale, sans bouger les yeux ni la tête.
 
 ## Question
 
@@ -178,3 +178,47 @@ Laquelle de ces habitudes protège la vue des élèves ?
 - [ ] Regarder le Soleil en face.
 
 > L'accommodation prolongée fatigue l'œil : pauses régulières, bon éclairage et protection contre le Soleil préservent la vision.
+
+## Question
+
+Quelles cellules de la rétine permettent de voir les couleurs ?
+
+- [ ] Les bâtonnets
+- [x] Les cônes
+- [ ] Les globules rouges
+- [ ] Les cellules de la choroïde
+
+> Les cônes fonctionnent en pleine lumière et donnent la vision des couleurs et des détails. Les bâtonnets, très sensibles, servent à voir en faible lumière, mais sans couleurs.
+
+## Question
+
+Qu'appelle-t-on la sclérotique ?
+
+- [x] L'enveloppe blanche et résistante de l'œil, dont la partie avant transparente forme la cornée
+- [ ] La lentille souple située derrière la pupille
+- [ ] Le gel transparent qui remplit l'œil
+- [ ] La partie colorée de l'œil
+
+> La sclérotique est le « blanc de l'œil » : elle protège l'œil. À l'avant, elle devient transparente et forme la cornée.
+
+## Question
+
+Chez une personne âgée, le cristallin devient opaque et la vue baisse. Comment appelle-t-on cette maladie ?
+
+- [ ] La myopie
+- [ ] Le glaucome
+- [x] La cataracte
+- [ ] La conjonctivite
+
+> La cataracte est l'opacification du cristallin. Elle se soigne par une opération chirurgicale, très courante.
+
+## Question
+
+Dans la comparaison entre l'œil et un appareil photo, à quoi correspond la rétine ?
+
+- [ ] À l'objectif
+- [ ] Au diaphragme
+- [x] Au capteur (ou à la pellicule)
+- [ ] Au flash
+
+> La cornée et le cristallin jouent le rôle de l'objectif, la pupille celui du diaphragme, et la rétine celui du capteur, sur lequel se forme l'image.

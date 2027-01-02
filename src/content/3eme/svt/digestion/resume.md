@@ -31,7 +31,7 @@ Modification de la taille et de l'aspect des aliments, sans changement de nature
 :::formule Transformation chimique
 Découpage des grosses molécules en molécules simples par les **enzymes** :
 $$
-\text{amidon} \xrightarrow{\text{amylase}} \text{maltose} \to \text{glucose}
+\text{amidon} \xrightarrow{\text{amylase}} \text{maltose} \xrightarrow{\text{maltase}} \text{glucose}
 $$
 $$
 \text{protéines} \xrightarrow{\text{protéases}} \text{acides aminés}
@@ -42,7 +42,7 @@ $$
 :::
 
 :::formule Absorption intestinale
-Passage des nutriments à travers la paroi de l'intestin grêle vers le sang, grâce aux **villosités** qui augmentent la surface d'échange (environ $200$ m²).
+Passage des nutriments à travers la paroi de l'intestin grêle vers le sang, grâce aux **villosités** qui augmentent considérablement la surface d'échange (les manuels donnent souvent environ $200$ m²).
 :::
 
 ## Les glandes annexes
@@ -50,14 +50,19 @@ Passage des nutriments à travers la paroi de l'intestin grêle vers le sang, gr
 | Glande | Sécrétion | Rôle |
 | --- | --- | --- |
 | Glandes salivaires | Salive (amylase) | Début de digestion de l'amidon |
-| Foie | Bile | Émulsion des lipides |
+| Estomac (paroi) | Suc gastrique acide (pepsine) | Début de digestion des protéines |
+| Foie | Bile (sans enzyme) | Émulsion des lipides |
 | Pancréas | Suc pancréatique | Enzymes pour les trois groupes |
 
 ## Test de reconnaissance
 
 :::formule Eau iodée
 - Coloration **bleu-noir** : présence d'amidon.
-- Coloration **jaune-orangé** : amidon digéré.
+- Coloration **jaune-orangé** : amidon absent (ou digéré).
+:::
+
+:::formule Liqueur de Fehling (à chaud)
+- **Précipité rouge brique** : présence d'un sucre réducteur (glucose, maltose).
 :::
 
 ## Les nutriments

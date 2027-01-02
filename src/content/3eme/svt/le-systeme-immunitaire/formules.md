@@ -66,7 +66,7 @@ $$
 | --- | --- |
 | VIH | virus de l’immunodéficience humaine, se transmet par voies sexuelles, sanguine et mère-enfant |
 | Sida | stade tardif : CD4 très bas, infections opportunistes |
-| Prévention | préservatif, matériel unique, dépistage, allaitement maternel suivi |
+| Prévention | préservatif, matériel à usage unique, dépistage, suivi médical de la grossesse et de l’allaitement (transmission mère-enfant) |
 | Prise en charge | traitements antirétroviraux (gratuits dans les structures publiques au Sénégal) |
 
 :::remarque Gestes du quotidien
@@ -77,9 +77,9 @@ Le VIH ne se transmet **pas** par une poignée de main, une goutte de sueur, la 
 
 :::remarque À retenir
 - Le sang contient $4$ à $11$ milliards de leucocytes par litre, dont la majorité sont des **phagocytes**.
-- Le thymus pèse environ $30$–$40$ g chez l’adulte et décline après la puberté.
+- Le thymus atteint environ $30$ à $40$ g vers la puberté, puis régresse chez l’adulte.
 - Le nombre de lymphocytes CD4 d’un sujet sain est supérieur à $500$ par mm³ ; en dessous de $200$, le risque d’infections opportunistes est élevé.
-- Le corps humain est capable de produire des **millions** de spécificités d’anticorps différentes.
+- Le corps humain est capable de produire des **millions** (et même des milliards) d’anticorps de spécificités différentes.
 :::
 
 ## Vocabulaire

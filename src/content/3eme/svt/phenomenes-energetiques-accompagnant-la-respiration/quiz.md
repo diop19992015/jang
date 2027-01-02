@@ -108,10 +108,10 @@ Combien de moles d'ATP produit environ la respiration d'une mole de glucose ?
 
 - [ ] $2$
 - [ ] $6$
-- [x] $38$
+- [x] $36$ à $38$
 - [ ] $180$
 
-> La respiration produit environ $38$ ATP par glucose, beaucoup plus que la fermentation ($2$ ATP).
+> La respiration produit environ $36$ ATP par glucose ($38$ dans certains manuels), soit environ $18$ fois plus que la fermentation ($2$ ATP).
 
 ## Question
 
@@ -178,3 +178,47 @@ Pourquoi appelle-t-on les mitochondries les « centrales énergétiques » de la
 - [ ] Parce qu'elles produisent de l'électricité.
 
 > La dégradation complète du glucose en présence d'oxygène se fait surtout dans les mitochondries.
+
+## Question
+
+Comment le dioxyde de carbone produit par les cellules est-il éliminé ?
+
+- [ ] Il est transformé en glucose dans le foie.
+- [x] Il passe dans le sang, qui le transporte jusqu'aux poumons, d'où il est rejeté avec l'air expiré.
+- [ ] Il est stocké dans les mitochondries.
+- [ ] Il est éliminé uniquement dans les selles.
+
+> Le $\text{CO}_2$ est un déchet de la respiration cellulaire : le sang l'emporte vers les poumons, où il passe dans les alvéoles puis dans l'air expiré.
+
+## Question
+
+D'où vient le glucose utilisé par les cellules pour la respiration cellulaire ?
+
+- [ ] Il est fabriqué par les poumons.
+- [x] Des aliments digérés, absorbés dans l'intestin puis transportés par le sang.
+- [ ] De l'air inspiré.
+- [ ] De l'ATP.
+
+> Les aliments riches en glucides (riz, mil, pain) sont digérés en glucose, qui passe dans le sang au niveau de l'intestin grêle puis arrive aux cellules.
+
+## Question
+
+Comment le dioxygène arrive-t-il jusqu'aux cellules des muscles ?
+
+- [ ] Il traverse directement la peau jusqu'au muscle.
+- [x] Il passe des alvéoles pulmonaires dans le sang, où il est transporté par l'hémoglobine des globules rouges.
+- [ ] Il est apporté par la lymphe depuis l'intestin.
+- [ ] Il est fabriqué dans les mitochondries.
+
+> La respiration pulmonaire fait passer le dioxygène dans le sang ; l'hémoglobine des globules rouges le transporte jusqu'aux cellules, qui l'utilisent dans leurs mitochondries.
+
+## Question
+
+Un moteur de voiture et une cellule « brûlent » tous deux un combustible. Quelle est la grande différence dans la cellule ?
+
+- [ ] La cellule n'utilise pas de dioxygène.
+- [ ] La cellule ne produit aucun déchet.
+- [x] La cellule libère l'énergie progressivement, par étapes, et en stocke une partie dans l'ATP.
+- [ ] La cellule produit plus de chaleur qu'une flamme.
+
+> Une combustion libère l'énergie d'un coup ; la respiration cellulaire la libère par une suite de réactions, ce qui permet de la récupérer en partie sous forme d'ATP sans brûler la cellule.

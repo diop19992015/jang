@@ -21,7 +21,7 @@ En profondeur, la température augmente d'environ $30$ °C par kilomètre et la 
 | Calcaire | sédimentaire | Marbre |
 | Grès | sédimentaire | Quartzite |
 | Granite | magmatique | Gneiss $\to$ Migmatite |
-| Basalte | magmatique | Schiste vert (amphibolite) |
+| Basalte | magmatique | Schiste vert $\to$ Amphibolite |
 :::
 
 :::formule Règle d'or
@@ -37,9 +37,9 @@ $$
 | --- | --- | --- | --- |
 | Ardoise | feuilles très fines, clivage net | argiles | toitures |
 | Schiste | feuilleté, brillant (micas) | argiles, cendres | — |
-| Gneiss | bandes claires/sombres | granite, gneiss anciens | construction |
-| Marbre | cristallin, veiné | calcaire | sculpture, dallage (Mekambo) |
-| Quartzite | très dur, sacs quartz | grès | ballast |
+| Gneiss | bandes claires/sombres | granite, argiles très transformées | construction |
+| Marbre | cristallin, veiné | calcaire | sculpture, dallage |
+| Quartzite | très dur, grains de quartz soudés | grès | ballast, pierre de construction |
 :::
 
 :::remarque Foliation : le mot-clé du BFEM
@@ -56,17 +56,16 @@ Schiste, gneiss et ardoise sont dits **foliés**. Marbre et quartzite ne le sont
 :::
 
 :::remarque Lien avec la tectonique des plaques
-Les métamorphistes régionaux marquent les **anciennes zones de subduction et de collision** : en les cartographiant, les géologues reconstituent les frontières de plaques disparues.
+Les roches du métamorphisme régional marquent les **anciennes zones de subduction et de collision** : en les cartographiant, les géologues reconstituent les frontières de plaques disparues.
 :::
 
 ## Géologie du Sénégal
 
 | Zone | Roches | Signification |
 | --- | --- | --- |
-| Ouest et centre (bassin sédimentaire) | craie, marnes, sables, phosphates (Taïba) | sédiments du Crétacé–Tertiaire |
-| Est (Kédougou-Kéniéba) | gneiss, schistes, migmatites, ceintures vertes | socle précambrien métamorphisé |
-| Casamance (Mekambo) | marbre exploité | métamorphisme ancien du calcaire |
+| Ouest, centre et Casamance (bassin sédimentaire) | calcaires, marnes, sables, phosphates (Taïba) | sédiments du Crétacé au Quaternaire |
+| Sud-est (Kédougou) | schistes, gneiss, granites, ceintures de roches vertes, marbres | socle précambrien métamorphisé (environ $2$ Ga), or de Sabodala |
 
 :::remarque Le socle précambrien
-À l'est du Sénégal, les roches métamorphiques anciennes (gneiss, migmatites) affleurent : ce sont les restes d'une chaîne de montagnes dite **pan-africaine**, formée il y a environ $600$ millions d'années.
+Au sud-est du Sénégal, les roches métamorphiques anciennes (schistes, gneiss) affleurent : ce sont les restes de chaînes de montagnes formées il y a environ $2$ milliards d'années, aujourd'hui érodées.
 :::

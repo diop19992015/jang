@@ -15,18 +15,19 @@ objectifs:
 :::formule Les deux méthodes de datation
 | Méthode | Répond à | Outil |
 | --- | --- | --- |
-| Chronologie **relative** | Quoi d'abord ? Quoi ensuite ? | principes de Steno, fossiles |
+| Chronologie **relative** | Quoi d'abord ? Quoi ensuite ? | principes de stratigraphie, fossiles |
 | Chronologie **absolue** | Combien d'années ? | radioactivité des roches |
 :::
 
-:::formule Les principes de Steno
-- **Superposition** : dans une série non déformée, la couche du bas est la plus ancienne.
-- **Horizontalité** : les sédiments se déposent à l'horizontale.
+:::formule Les principes de la chronologie relative
+- **Superposition** (Sténon) : dans une série non déformée, la couche du bas est la plus ancienne.
+- **Horizontalité** (Sténon) : les sédiments se déposent à l'horizontale.
 - **Recoupement** : ce qui traverse est plus **jeune** que ce qu'il traverse.
+- **Identité paléontologique** : les mêmes fossiles stratigraphiques indiquent le même âge.
 :::
 
 :::formule Fossile stratigraphique
-Fossile d'une espèce à **durée de vie brève**, **répartition mondiale** et **reconnaissance facile** : il date et corréle les couches (trilobites, ammonites, rudistes, nummulites).
+Fossile d'une espèce à **durée de vie brève**, **répartition mondiale** et **reconnaissance facile** : il date et corrèle les couches (trilobites, ammonites, rudistes, nummulites).
 :::
 
 :::formule Dates clés de la Terre
@@ -53,7 +54,8 @@ Plus il y a d'élément fille, plus la roche est ancienne. Couple : uranium $\to
 | --- | --- | --- |
 | Primaire (Paléozoïque) | Cambrien, Dévonien, Carbonifère, Permien | explosion de la vie, charbon |
 | Secondaire (Mésozoïque) | Trias, Jurassique, Crétacé | dinosaures, disparition à $66$ Ma |
-| Tertiaire (Cénozoïque) | Paléogène, Néogène, Quaternaire | mammifères, *Homo sapiens* |
+| Tertiaire (Cénozoïque) | Paléogène, Néogène | essor des mammifères, premiers hominidés |
+| Quaternaire (Cénozoïque) | Quaternaire | genre *Homo*, *Homo sapiens* |
 
 ## Méthode express
 

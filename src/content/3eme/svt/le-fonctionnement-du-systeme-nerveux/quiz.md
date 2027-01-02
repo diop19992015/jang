@@ -9,7 +9,7 @@ Quel est le trajet correct de l'arc réflexe ?
 
 - [ ] Récepteur → nerf moteur → moelle → nerf sensitif → effecteur
 - [ ] Effecteur → nerf sensitif → cerveau → nerf moteur → récepteur
-- [ ] Récepteur → cortex sensitif → cortex motrice → effecteur
+- [ ] Récepteur → aire sensitive → aire motrice → effecteur
 - [x] Récepteur → nerf sensitif → moelle épinière → nerf moteur → effecteur
 
 > L'arc réflexe suit toujours le même sens : le récepteur capte le stimulus, le nerf **sensitif** apporte le message à la moelle, le nerf **moteur** repart avec l'ordre vers l'effecteur. Le cerveau n'en fait pas partie.
@@ -38,7 +38,7 @@ Un réflexe est-il un comportement acquis ou inné ?
 
 ## Question
 
-Quelle est le rôle principal du cortex moteur ?
+Quel est le rôle principal de l'aire motrice du cortex ?
 
 - [x] Commander volontairement les muscles
 - [ ] Interpréter les sensations de chaud et de froid
@@ -178,3 +178,47 @@ Pourquoi l'alcool est-il dangereux au volant ?
 - [ ] Il n'a aucun effet sur le système nerveux.
 
 > L'alcool agit sur le système nerveux : temps de réaction plus long, coordination et jugement altérés.
+
+## Question
+
+Un droitier écrit avec sa main droite. Quel hémisphère du cerveau commande ce geste ?
+
+- [ ] L'hémisphère droit
+- [x] L'hémisphère gauche
+- [ ] Le cervelet seul
+- [ ] La moelle épinière seule
+
+> Chaque hémisphère commande la moitié opposée du corps : l'hémisphère gauche commande la main droite. Le message descend ensuite par la moelle épinière jusqu'aux muscles.
+
+## Question
+
+Qu'est-ce qui protège l'encéphale ?
+
+- [ ] Uniquement la peau du crâne
+- [x] La boîte crânienne, les méninges et le liquide céphalo-rachidien
+- [ ] La colonne vertébrale seule
+- [ ] Les muscles du cou
+
+> La boîte crânienne (os), les trois méninges (membranes) et le liquide céphalo-rachidien, qui amortit les chocs, protègent l'encéphale. La moelle épinière est protégée par la colonne vertébrale.
+
+## Question
+
+Qu'est-ce qu'un nerf ?
+
+- [ ] Un seul neurone très long
+- [x] Un faisceau de nombreuses fibres nerveuses (axones) entouré d'une enveloppe
+- [ ] Un muscle qui commande le mouvement
+- [ ] Un vaisseau sanguin
+
+> Un nerf regroupe des milliers d'axones. Il peut contenir des fibres sensitives, des fibres motrices ou les deux.
+
+## Question
+
+Lors d'un geste volontaire, comme attraper un stylo, quel est le bon trajet du message ?
+
+- [ ] Récepteur → moelle épinière → effecteur, sans passer par le cerveau
+- [x] Récepteur → aire sensitive → aires d'association → aire motrice → moelle épinière → muscle
+- [ ] Muscle → aire motrice → aire sensitive → récepteur
+- [ ] Aire motrice → récepteur → muscle
+
+> Pour un geste volontaire, le cerveau intervient : l'information est reçue par l'aire sensitive, analysée par les aires d'association, puis l'aire motrice envoie l'ordre qui descend par la moelle épinière.

@@ -19,7 +19,7 @@ $$
 
 | Partie | Rôle |
 | --- | --- |
-| Dendrites | Réçoivent les messages |
+| Dendrites | Reçoivent les messages |
 | Corps cellulaire | Centre du neurone (noyau) |
 | Axone | Conduit le message (unique, avec myéline) |
 | Terminaisons nerveuses | Transmettent vers l'organe ou un autre neurone |
@@ -29,7 +29,7 @@ $$
 | --- | --- |
 | Sensitif (afférent) | Récepteur → système nerveux |
 | Moteur (efférent) | Système nerveux → effecteur |
-| Interneurone | Synapses au niveau des centres |
+| Interneurone | Relie les neurones entre eux dans les centres nerveux |
 
 ## Message nerveux et synapse
 
@@ -85,12 +85,12 @@ Boîte crânienne + méninges + **liquide céphalo-rachidien** pour l'encéphale
 
 :::formule Trajet d'un geste volontaire
 $$
-\text{récepteur} \to \text{aire sensitive} \to \text{aires de association} \to \text{aire motrice} \to \text{muscle}
+\text{récepteur} \to \text{aire sensitive} \to \text{aires d'association} \to \text{aire motrice} \to \text{moelle épinière} \to \text{muscle}
 $$
 :::
 
 :::remarque Latéralisation
-Chez le droitier, l'hémisphère **gauche** commande la main droite et abrite le langage ; les deux hémisphères sont reliés par un faisceau nerveux.
+Chaque hémisphère commande le côté **opposé** du corps : l'hémisphère gauche commande la main droite. Chez la plupart des personnes, le langage dépend surtout de l'hémisphère gauche. Les deux hémisphères sont reliés par un faisceau nerveux.
 :::
 
 ## Hygiène du système nerveux
@@ -98,5 +98,5 @@ Chez le droitier, l'hémisphère **gauche** commande la main droite et abrite le
 - Dormir **8 à 9 heures** par nuit.
 - Activité physique et temps calme (aide à gérer le stress).
 - Alimentation équilibrée : poissons, niébé, fruits, légumes.
-- **Éviter** alcool, tabac, drogues : ils détruisent les neurones et perturbent les synapses.
+- **Éviter** alcool, tabac, drogues : ils perturbent les synapses, peuvent abîmer les neurones et créent une dépendance.
 - En période d'examens : révisions régulières plutôt que nuits blanches.

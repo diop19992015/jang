@@ -4,8 +4,8 @@
 | --- | --- | --- |
 | Antigène | Molécule de surface reconnue comme étrangère | À la surface de l'hématie |
 | Anticorps | Protéine du plasma dirigée contre un antigène | Dans le plasma |
-| Agglutination | Collage des hématies par réaction antigen-anticorps | Grumeaux visibles |
-| Sérologie | Groupage du sang par des sérums témoins | anti-A, anti-B, témoin |
+| Agglutination | Collage des hématies par réaction antigène-anticorps | Grumeaux visibles |
+| Sérologie | Groupage du sang par des sérums tests | anti-A, anti-B, anti-D, témoin |
 | Système ABO | Classification en groupes A, B, AB, O | Antigènes A et B |
 | Facteur rhésus | Antigène D présent (Rh+) ou absent (Rh−) | Système indépendant de l'ABO |
 | Sensibilisation | Fabrication d'anti-D après un premier contact Rh+ | Uniquement chez Rh− |
@@ -13,9 +13,9 @@
 ## Système ABO
 
 :::formule Tableau des groupes sanguins
-| Groupe | Antigènes sur les hématies | Anticorps dans le plasma | Sérotype lu |
+| Groupe | Antigènes sur les hématies | Anticorps dans le plasma | Résultat du groupage |
 | --- | --- | --- | --- |
-| A | A | anti-B | anti-A +, anti B −, témoin − |
+| A | A | anti-B | anti-A +, anti-B −, témoin − |
 | B | B | anti-A | anti-A −, anti-B +, témoin − |
 | AB | A et B | aucun | anti-A +, anti-B +, témoin − |
 | O | aucun | anti-A et anti-B | anti-A −, anti-B −, témoin − |
@@ -74,7 +74,7 @@ Aucun antigène du donneur ne doit rencontrer d'anticorps chez le receveur.
 :::remarque Légende du schéma
 - **Grumeaux / points** = agglutination = antigène **présent**.
 - **Mélange homogène, rouge uniforme** = pas d'agglutination = antigène **absent**.
-- **Cercle barré** = goutte témoin (sérum sans anticorps) : doit rester homogène.
+- **Goutte témoin** (sérum sans anticorps) : doit toujours rester homogène.
 :::
 
 ```
@@ -84,7 +84,7 @@ goutte 1 : sérum anti-A + P  →  ●●●  agglutination      → antigène A
 goutte 2 : sérum anti-B + P  →  ═══  homogène           → antigène B absent
 goutte 3 : sérum témoin + P  →  ═══  homogène           → test valide
 
-Conclusion : P est du groupe A (Rh se teste sur une autre lame).
+Conclusion : P est du groupe A (le rhésus se teste avec un sérum anti-D).
 ```
 
 :::remarque Cas des quatre groupes

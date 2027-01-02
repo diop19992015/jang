@@ -39,7 +39,7 @@ L'**ATP** stocke l'énergie libérée et la restitue au moment où la cellule en
 
 :::formule Bilan énergétique
 - $1$ mole de glucose ($180$ g) ≈ $2\,870$ kJ.
-- ≈ **$38$ moles d'ATP** produites par mole de glucose.
+- ≈ **$36$ moles d'ATP** produites par mole de glucose ($38$ dans certains manuels) ; le reste est dissipé en chaleur.
 - L'énergie est libérée **progressivement**, pas d'un coup.
 :::
 
@@ -67,5 +67,5 @@ L'**ATP** stocke l'énergie libérée et la restitue au moment où la cellule en
 - **ADP** (adénosine diphosphate) : forme appauvrie de l'ATP.
 - **Énergie libre** : énergie directement utilisable par la cellule.
 - **Fermentation** : dégradation du glucose **sans oxygène** (moins d'ATP, acide lactique).
-- **Acide lactate** : déchet de l'effort musculaire sans oxygène suffisant.
+- **Acide lactique** : déchet de la fermentation du muscle quand l'oxygène manque pendant un effort intense.
 - **Équation bilan** : équation chimique équilibrée du bilan d'une transformation.

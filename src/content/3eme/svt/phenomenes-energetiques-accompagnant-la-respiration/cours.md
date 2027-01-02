@@ -28,8 +28,8 @@ La **respiration cellulaire** est l'ensemble des réactions chimiques qui décom
 - **Produits** : du **dioxyde de carbone** ($\text{CO}_2$), de l'**eau** ($\text{H}_2\text{O}$) et de l'**énergie**.
 :::
 
-:::remarque Respirer… sans le savoir
-Tu le respires, ce n'est pas le sens ! La respiration des poumons (ventilation) **apporte** l'oxygène et **évacue** le $\text{CO}_2$ ; la respiration cellulaire **utilise** l'oxygène pour libérer l'énergie. Ce sont deux phénomènes liés mais distincts : les poumons alimentent les cellules, les cellules brûlent le glucose.
+:::remarque Un mot, deux sens
+Le mot « respiration » désigne deux phénomènes. La respiration des poumons (ventilation) **apporte** l'oxygène et **évacue** le $\text{CO}_2$ ; la respiration cellulaire **utilise** l'oxygène pour libérer l'énergie. Ce sont deux phénomènes liés mais distincts : les poumons alimentent les cellules, les cellules brûlent le glucose.
 :::
 
 ## L'équation bilan de la respiration cellulaire
@@ -42,7 +42,7 @@ $$
 
 - **Réactifs** (à gauche) : **glucose** et **oxygène** — attention, le dioxyde de carbone n'en fait pas partie.
 - **Produits** (à droite) : **dioxyde de carbone**, **eau** et **énergie**.
-- L'équation est **équilibrée** : $6$ carbone à gauche = $6$ $\text{CO}_2$ ; $12$ hydrogènes = $6$ $\text{H}_2\text{O}$ ; $18$ oxygènes de part et d'autre.
+- L'équation est **équilibrée** : $6$ carbones à gauche = $6$ $\text{CO}_2$ ; $12$ hydrogènes = $6$ $\text{H}_2\text{O}$ ; $18$ oxygènes de part et d'autre.
 
 :::methode Équilibrer l'équation bilan en 4 étapes
 1. Écrire la formule du glucose ($\text{C}_6\text{H}_{12}\text{O}_6$) et de l'oxygène ($\text{O}_2$) à gauche.
@@ -76,7 +76,8 @@ $$
 
 :::formule Bilan énergétique (à connaître)
 - $1$ mole de glucose ($180$ g) libère environ **$2\,870$ kJ** d'énergie.
-- La respiration cellulaire en récupère sous forme d'ATP : environ **$38$ moles d'ATP** par mole de glucose.
+- La respiration cellulaire en récupère une partie sous forme d'ATP : environ **$36$ moles d'ATP** par mole de glucose ($38$ dans certains manuels).
+- Le reste (plus de la moitié) est dissipé sous forme de **chaleur**, qui entretient la température du corps.
 - L'énergie n'est pas libérée **en une seule fois** : elle est libérée **progressivement**, par étapes, ce qui évite la surchauffe des cellules.
 :::
 
@@ -89,13 +90,13 @@ Un bol de riz ou de mil apporte du glucose : c'est le « combustible » de la re
 L'énergie libérée par la respiration cellulaire sert à :
 
 - le **travail musculaire** (marcher, courir, porter) ;
-- la **maintenance de la température** corporelle (environ $37$ °C) ;
+- le **maintien de la température** corporelle (environ $37$ °C) ;
 - la **croissance** et le renouvellement des cellules ;
 - les **synthèses** chimiques (enzymes, hormones) ;
 - le fonctionnement du **cerveau** et des **organes**.
 
-:::exemple L'effort et les « crampes »
-Pendant un sprint, le muscle a besoin d'ATP très vite. Si l'apport d'oxygène ne suit pas, la cellule bascule partiellement sur une voie **sans oxygène** (fermentation) qui produit de l'**acide lactique** : c'est la sensation de brûlure et de fatigue musculaire. Le retour au calme permet d'évacuer l'acide lactique et de refaire des stocks d'ATP.
+:::exemple L'effort intense et la fatigue musculaire
+Pendant un sprint, le muscle a besoin d'ATP très vite. Si l'apport d'oxygène ne suit pas, la cellule utilise en plus une voie **sans oxygène** (la fermentation lactique), qui produit de l'**acide lactique** et seulement $2$ ATP par glucose : l'acide lactique contribue à la sensation de brûlure et de fatigue musculaire. Le retour au calme permet d'évacuer l'acide lactique et de refaire des stocks d'ATP.
 :::
 
 :::piege Deux respirations, deux rôles
@@ -131,6 +132,6 @@ $$
 - La respiration cellulaire dégrade le **glucose en présence d'oxygène** dans le cytoplasme et les **mitochondries**.
 - Équation bilan : $\text{C}_6\text{H}_{12}\text{O}_6 + 6\,\text{O}_2 \to 6\,\text{CO}_2 + 6\,\text{H}_2\text{O} + \text{énergie}$.
 - L'énergie est libérée **progressivement** puis stockée dans l'**ATP**.
-- $1$ mole de glucose libère environ $2\,870$ kJ et produit environ **$38$ moles d'ATP**.
+- $1$ mole de glucose libère environ $2\,870$ kJ et produit environ **$36$ moles d'ATP** (38 selon certains manuels) ; le reste de l'énergie devient chaleur.
 - L'ATP fournit l'énergie du travail musculaire, de la température, de la croissance et des synthèses.
 - Sans oxygène, la cellule bascule sur la **fermentation** (acide lactique) : voie d'urgence, moins efficace.

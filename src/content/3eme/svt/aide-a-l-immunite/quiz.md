@@ -178,3 +178,47 @@ Pourquoi vaccine-t-on avant toute exposition plutôt qu'au moment de l'infection
 - [ ] Parce que le vaccin remplace l'hygiène.
 
 > Après un vaccin, il faut plusieurs jours à quelques semaines pour produire anticorps et lymphocytes mémoire : c'est une mesure de **prévention**.
+
+## Question
+
+Combien de temps les anticorps transmis par la mère protègent-ils environ le nouveau-né ?
+
+- [ ] Quelques heures
+- [x] Quelques mois
+- [ ] Toute la vie
+- [ ] Ils ne le protègent pas.
+
+> Les anticorps maternels (passés par le placenta puis apportés par le lait) protègent le bébé pendant ses premiers mois, puis disparaissent : d'où l'importance des vaccins du PEV dès la naissance.
+
+## Question
+
+Que signifie le sigle PEV au Sénégal ?
+
+- [ ] Plan d'éducation à la vaccination
+- [x] Programme élargi de vaccination
+- [ ] Prévention des épidémies virales
+- [ ] Protection des enfants vulnérables
+
+> Le Programme élargi de vaccination organise la vaccination gratuite des enfants (BCG, polio, pentavalent, rougeole-rubéole, fièvre jaune…).
+
+## Question
+
+On injecte à un cheval de petites doses de venin rendu inoffensif, puis on récupère son sérum. À quoi sert ce sérum ?
+
+- [ ] À vacciner le cheval contre les serpents pour toujours
+- [x] À fournir des anticorps antivenin, injectés en urgence aux personnes mordues
+- [ ] À fabriquer des antibiotiques
+- [ ] À nourrir les personnes mordues
+
+> Le cheval, immunisé activement, fabrique des anticorps contre le venin. Son sérum, injecté à une personne mordue, lui apporte ces anticorps tout faits : c'est une sérothérapie (immunisation passive).
+
+## Question
+
+Quel événement montre qu'un vaccin a bien créé une mémoire immunitaire ?
+
+- [ ] Le taux d'anticorps reste à zéro après le rappel.
+- [x] Après le rappel, les anticorps sont produits plus vite et en plus grande quantité qu'après la première injection.
+- [ ] L'enfant tombe malade après l'injection.
+- [ ] Le vaccin disparaît immédiatement du sang.
+
+> C'est la réponse secondaire : grâce aux lymphocytes mémoire, la réaction au second contact avec l'antigène est plus rapide et plus intense.

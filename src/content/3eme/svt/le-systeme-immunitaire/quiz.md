@@ -178,3 +178,47 @@ Pourquoi dit-on que la phagocytose est une défense non spécifique ?
 - [ ] Parce qu'elle produit des anticorps.
 
 > Les phagocytes avalent tout élément étranger, quel qu'il soit, et ne gardent pas de mémoire.
+
+## Question
+
+Quelle est la première barrière qui empêche les microbes d'entrer dans l'organisme ?
+
+- [ ] Les anticorps
+- [x] La peau et les muqueuses
+- [ ] Les lymphocytes T
+- [ ] Le thymus
+
+> Intacte, la peau est imperméable aux microbes ; les muqueuses les piègent dans le mucus. Les cellules immunitaires n'interviennent que si ces barrières sont franchies.
+
+## Question
+
+Une épine entre dans le pied de Moussa. Quels signes de la réaction inflammatoire peut-il observer ?
+
+- [ ] Pâleur, froid et engourdissement
+- [x] Rougeur, chaleur, gonflement et douleur
+- [ ] Fièvre seulement, sans rien au niveau de la plaie
+- [ ] Apparition immédiate d'anticorps dans la plaie
+
+> Au point d'entrée des microbes, les vaisseaux se dilatent et laissent sortir des phagocytes : la zone devient rouge, chaude, gonflée et douloureuse.
+
+## Question
+
+Pourquoi un lymphocyte ne réagit-il que contre un seul antigène ?
+
+- [ ] Parce qu'il est plus petit que les phagocytes
+- [x] Parce que ses récepteurs de surface ne s'emboîtent qu'avec cet antigène, comme une clé dans sa serrure
+- [ ] Parce qu'il vit seulement quelques minutes
+- [ ] Parce qu'il reste toujours dans le thymus
+
+> Chaque lymphocyte porte des récepteurs d'une seule forme, complémentaire d'un antigène précis : c'est l'origine de la spécificité de la réponse immunitaire.
+
+## Question
+
+De quoi le pus qui se forme dans une plaie infectée est-il surtout constitué ?
+
+- [ ] D'anticorps seulement
+- [ ] De globules rouges en excès
+- [x] De phagocytes morts, de microbes et de débris de cellules
+- [ ] De lymphe pure
+
+> Le pus est la trace du combat mené par les phagocytes : ceux qui sont morts s'accumulent avec les microbes qu'ils ont détruits.

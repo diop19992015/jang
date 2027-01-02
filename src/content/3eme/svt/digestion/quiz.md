@@ -23,7 +23,7 @@ Quelle enzyme digère l'amidon ?
 - [ ] La protéase
 - [ ] La bile
 
-> L'amylase, présente dans la salive et le suc pancréatique, transforme l'amidon en maltose puis en glucose. La bile n'est pas une enzyme : elle facilite l'action des lipases.
+> L'amylase, présente dans la salive et le suc pancréatique, transforme l'amidon en maltose ; la maltase de l'intestin transforme ensuite le maltose en glucose. La bile n'est pas une enzyme : elle facilite l'action des lipases.
 
 ## Question
 
@@ -45,7 +45,7 @@ Quel est le trajet correct des aliments dans l'appareil digestif ?
 - [ ] Bouche → œsophage → intestin grêle → estomac → gros intestin
 - [ ] Bouche → estomac → intestin grêle → œsophage → gros intestin
 
-> Les aliments passent par la bouche (mastication et action de la salive), descendent par l'œsophage, sont transformés dans l'estomac, puis les nutriments sont absorbés dans l'intestin grêle. Le gros intestin récupère les résidus non digérés avant l'excrétion.
+> Les aliments passent par la bouche (mastication et action de la salive), descendent par l'œsophage, sont transformés dans l'estomac, puis les nutriments sont absorbés dans l'intestin grêle. Le gros intestin reçoit les résidus non digérés, en absorbe l'eau et forme les selles, évacuées par l'anus.
 
 ## Question
 
@@ -117,7 +117,7 @@ Quelle glande produit un suc contenant des enzymes pour les glucides, les protid
 
 À quoi servent les villosités de l'intestin grêle ?
 
-- [x] À augmenter la surface d'absorption (environ $200$ m²).
+- [x] À augmenter considérablement la surface d'absorption.
 - [ ] À broyer les aliments.
 - [ ] À fabriquer la bile.
 - [ ] À stocker les selles.
@@ -178,3 +178,47 @@ Les acides aminés issus des protides servent surtout à :
 - [x] construire et renouveler les cellules.
 
 > Les acides aminés sont les briques des protéines du corps : muscles, enzymes, anticorps…
+
+## Question
+
+Quelle enzyme de l'estomac commence la digestion des protéines ?
+
+- [ ] L'amylase
+- [x] La pepsine
+- [ ] La bile
+- [ ] La maltase
+
+> Le suc gastrique, très acide, contient la pepsine, une protéase qui découpe les protéines en fragments plus petits. La digestion des protéines s'achève dans l'intestin grêle.
+
+## Question
+
+On chauffe le contenu d'un tube avec de la liqueur de Fehling et il se forme un précipité rouge brique. Que peut-on conclure ?
+
+- [ ] Le tube contient de l'amidon.
+- [x] Le tube contient un sucre réducteur (glucose ou maltose).
+- [ ] Le tube contient des lipides.
+- [ ] Le tube ne contient que de l'eau.
+
+> La liqueur de Fehling, chauffée, donne un précipité rouge brique avec les sucres réducteurs. C'est ainsi qu'on montre que l'amidon a été transformé en maltose par la salive.
+
+## Question
+
+Parmi ces propositions, laquelle est un aliment **simple** ?
+
+- [ ] Le lait
+- [ ] Le thiéboudienne
+- [x] L'amidon
+- [ ] Le pain
+
+> Les aliments simples sont l'eau, les sels minéraux, les glucides (dont l'amidon), les lipides, les protides et les vitamines. Le lait, le pain ou un plat sont des aliments composés, mélanges de plusieurs aliments simples.
+
+## Question
+
+Par quel vaisseau le sang chargé de glucose quitte-t-il l'intestin pour rejoindre le foie ?
+
+- [ ] L'artère pulmonaire
+- [ ] La veine cave
+- [x] La veine porte
+- [ ] L'aorte
+
+> La veine porte conduit au foie le sang venant de l'intestin. Le foie stocke une partie du glucose sous forme de glycogène et règle la glycémie.

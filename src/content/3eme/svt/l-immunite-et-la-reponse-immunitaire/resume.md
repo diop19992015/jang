@@ -17,14 +17,16 @@ source: https://samacours.com/programmes/3eme/svt
 - **Antigène** : substance étrangère à l’organisme capable de déclencher une réponse immunitaire **spécifique** (surface d’un microbe, greffon, globule rouge d’un autre groupe…).
 - **Anticorps** : protéine en forme de **Y**, sécrétée par les **lymphocytes B** (plasmocytes), qui reconnaît **un seul** antigène.
 - **Immunité innée** : défense immédiate, non spécifique (peau, mucus, lysozyme, inflammation, phagocytes).
-- **Immunité adaptative** : défense spécifique avec **mémoire** (lymphocytes, anticorps).
+- **Immunité adaptative** : défense spécifique avec **mémoire** (lymphocytes B et anticorps, lymphocytes T4 et T8).
 :::
 
 :::formule Les quatre modes d’action des anticorps
 1. **Neutralisation** : l’antigène est bloqué, il ne peut plus infecter.
 2. **Agglutination** : les microbes sont regroupés en amas → phagocytose facile.
 3. **Précipitation** : les antigènes solubles forment des complexes éliminés.
-4. **Complément** : l’anticorps déclenche la destruction de la bactérie.
+4. **Complément** : l’anticorps déclenche l’action du complément, des protéines du sang qui détruisent la bactérie.
+
+Les **lymphocytes T8**, eux, détruisent directement les cellules infectées ; les **lymphocytes T4** stimulent les lymphocytes B et T8.
 :::
 
 :::formule La réponse spécifique en 4 temps
@@ -66,7 +68,9 @@ $$
 - **Plasmocyte** : lymphocyte B différencié, usine à anticorps.
 - **Spécificité** : réponse adaptée à un seul antigène.
 - **Agglutination** : regroupement des microbes par les anticorps.
-- **Neutralisation** : blocage de la capacité d’infester du microbe.
+- **Neutralisation** : blocage de la capacité du microbe à infecter les cellules.
+- **Lymphocyte T8 (cytotoxique)** : lymphocyte qui détruit les cellules infectées.
+- **Lymphocyte T4 (auxiliaire)** : lymphocyte qui coordonne la réponse immunitaire.
 - **Mémoire immunitaire** : réponse plus rapide au second contact.
 - **Vaccination** : injection d’un antigène inoffensif pour créer la mémoire.
 - **Allergie** : réaction excessive à un antigène inoffensif.

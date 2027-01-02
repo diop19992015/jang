@@ -22,18 +22,18 @@ Un aliment avalé trop vite arrive dans l'estomac en gros morceaux. Les enzymes 
 
 ## Les aliments et leurs constituants
 
-Notre alimentation contient des **aliments simples** (constitués d'un seul type de molécule) et des **aliments composés** (mélanges).
+Les aliments que nous mangeons (riz, pain, poisson, lait…) sont des **aliments composés** : chacun est un mélange de plusieurs **aliments simples**. Les aliments simples sont l'eau, les sels minéraux, les glucides, les lipides, les protides et les vitamines.
 
-| Groupe d'aliments | Nutriment principal | Rôle |
+| Aliment simple | Aliments qui en sont riches | Rôle principal |
 | --- | --- | --- |
-| Glucides (pain, riz, mil) | Sucres | Énergie |
-| Lipides (huile, arachide) | Matières grasses | Réserve d'énergie |
-| Protides (poisson, viande, niébé) | Protéines | Construction de l'organisme |
-| Aliments riches en vitamines | Vitamines | Protection, bon fonctionnement |
-| Aliments minéraux | Sels minéraux, eau | Équilibre de l'organisme |
+| Glucides (amidon, sucres) | pain, riz, mil, manioc, sucre | Énergie |
+| Lipides (graisses) | huile, arachide, beurre | Énergie et réserves |
+| Protides (protéines) | poisson, viande, œufs, niébé | Construction et renouvellement des cellules |
+| Vitamines | fruits, légumes, lait | Protection, bon fonctionnement |
+| Sels minéraux et eau | légumes, lait, eau de boisson | Construction (os : calcium) et bon fonctionnement |
 
 :::remarque Le thiéboudienne, un repas complet
-Un plat de thiéboudienne associe du riz (glucides), du poisson (protides), de l'huile (lipides) et des légumes (vitamines et minéraux). C'est un exemple d'aliment composé qui couvre plusieurs groupes nutritionnels.
+Un plat de thiéboudienne associe du riz (glucides), du poisson (protides), de l'huile (lipides) et des légumes (vitamines et sels minéraux) : il apporte presque tous les aliments simples dont l'organisme a besoin.
 :::
 
 ## Le tube digestif et le trajet des aliments
@@ -73,7 +73,7 @@ $$
 \text{molécule complexe} + \text{eau} \xrightarrow{\text{enzyme}} \text{molécules simples}
 $$
 
-- Amidon $\to$ maltose puis glucose (amylase).
+- Amidon $\to$ maltose (amylases), puis maltose $\to$ glucose (maltase de l'intestin grêle).
 - Protéines $\to$ acides aminés (protéases).
 - Lipides $\to$ acides gras et glycérol (lipases).
 :::
@@ -81,6 +81,20 @@ $$
 :::remarque Les enzymes sont spécifiques
 Une enzyme n'agit que sur un type de molécule : l'amylase ne digère pas les protéines. C'est ce qu'on appelle la **spécificité enzymatique**. De plus, chaque enzyme agit dans des conditions de température et de pH particulières.
 :::
+
+## Les sucs digestifs et leurs enzymes
+
+:::formule Où agissent les enzymes ?
+| Organe | Suc digestif (origine) | Enzymes ou rôle | Action |
+| --- | --- | --- | --- |
+| Bouche | salive (glandes salivaires) | amylase salivaire | amidon → maltose |
+| Estomac | suc gastrique (paroi de l'estomac), très acide | pepsine (une protéase) | protéines → fragments plus petits |
+| Intestin grêle | bile (foie), stockée dans la vésicule biliaire | **pas d'enzyme** : elle émulsionne les lipides en fines gouttelettes | facilite l'action des lipases |
+| Intestin grêle | suc pancréatique (pancréas) | amylase, protéases, lipase | agit sur les trois groupes d'aliments |
+| Intestin grêle | suc intestinal (paroi de l'intestin) | maltase, protéases, lipase | achève la digestion : glucose, acides aminés, acides gras et glycérol |
+:::
+
+À la sortie de l'intestin grêle, il ne reste que les déchets non digestibles (fibres végétales, cellulose) et de l'eau : ils passent dans le gros intestin.
 
 ## L'expérience de la digestion de l'amidon
 
@@ -95,7 +109,7 @@ Après quelques minutes à $37$ °C, on teste les deux tubes avec de l'eau iodé
 - Tube 1 : coloration **jaune-orangé** : l'amidon a été digéré.
 - Tube 2 : coloration **bleu-noir** : l'amidon est toujours présent.
 
-Cela montre que la salive contient une enzyme, l'**amylase salivaire**, qui transforme l'amidon en maltose. La température de $37$ °C correspond à la température du corps, conditions optimales d'action de l'enzyme.
+Si l'on chauffe le contenu du tube 1 avec de la **liqueur de Fehling**, il se forme un **précipité rouge brique** : un sucre réducteur (le maltose) est apparu. Cela montre que la salive contient une enzyme, l'**amylase salivaire**, qui transforme l'amidon en maltose. La température de $37$ °C correspond à la température du corps, conditions optimales d'action de l'enzyme.
 :::
 
 :::erreur Ne pas confondre digestion et absorption
@@ -107,7 +121,7 @@ La **digestion** transforme les aliments en nutriments dans le tube digestif. L'
 Les nutriments issus de la digestion traversent la paroi de l'intestin grêle et passent dans le sang : c'est l'**absorption intestinale**.
 
 :::formule Surface d'absorption
-L'intestin grêle mesure environ $6$ m de long mais sa surface d'absorption est considérable grâce aux **villosités** et aux **microvillosités**. Cette surface est estimée à environ $200$ m² chez l'adulte, soit la taille d'un court de tennis.
+L'intestin grêle mesure environ $6$ m de long mais sa surface d'absorption est considérable grâce à ses **replis**, à ses **villosités** et aux **microvillosités** de ses cellules. Cette surface atteint plusieurs dizaines de mètres carrés ; les manuels donnent souvent environ $200$ m², soit des centaines de fois la surface d'un simple tube de même taille.
 :::
 
 Les villosités intestinales sont de petits replis de la paroi, riches en **capillaires sanguins** et en **vaisseaux lymphatiques**. Elles augmentent la surface d'échange et réduisent la distance de diffusion : les nutriments passent rapidement dans le sang.
@@ -132,7 +146,7 @@ Le foie reçoit environ $1{,}5$ litre de sang par minute. Il assure plus de $500
 
 - **Diarrhée** : accélération du transit, diminution de l'absorption d'eau. Risque de **déshydratation**, surtout chez l'enfant. La solution de réhydratation orale (SRO) est le traitement de première urgence.
 - **Constipation** : transit ralenti, souvent lié à un manque de fibres et d'eau.
-- **Ulcère gastrique** : lésion de la paroi de l'estomac liée à une infection ou à l'usage prolongé d'anti-inflammatoires.
+- **Ulcère gastrique** : lésion de la paroi de l'estomac, le plus souvent liée à une bactérie (*Helicobacter pylori*) ou à l'usage prolongé de certains médicaments anti-inflammatoires.
 
 :::remarque Hygiène alimentaire
 Manger lentement, boire suffisamment d'eau, consommer des fibres (légumes, fruits, céréales complètes) et se laver les mains avant les repas sont des gestes simples pour protéger son appareil digestif.
@@ -143,6 +157,7 @@ Manger lentement, boire suffisamment d'eau, consommer des fibres (légumes, frui
 - Trajet : bouche → œsophage → estomac → intestin grêle → gros intestin → anus.
 - Transformation mécanique : modification de la taille, sans changement chimique.
 - Transformation chimique : action des enzymes, qui découpent les grosses molécules.
-- L'amylase salivaire digère l'amidon ; les protéases digèrent les protéines ; les lipases digèrent les lipides.
+- L'amylase salivaire digère l'amidon en maltose ; la pepsine de l'estomac commence la digestion des protéines ; dans l'intestin grêle, le suc pancréatique et le suc intestinal achèvent la digestion ; la bile (sans enzyme) émulsionne les lipides.
+- Tests : l'eau iodée colore l'amidon en bleu-noir ; la liqueur de Fehling chauffée donne un précipité rouge brique avec les sucres réducteurs (glucose, maltose).
 - L'absorption a lieu dans l'intestin grêle, grâce aux villosités qui augmentent la surface d'échange.
 - Le foie stocke le glucose et régule la glycémie.

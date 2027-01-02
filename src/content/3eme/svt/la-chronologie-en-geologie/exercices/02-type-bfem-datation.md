@@ -10,18 +10,18 @@ indices:
 
 ## Énoncé
 
-**Document 1.** Extrait d'une description de terrain : « Dans la falaise, la couche A, à sable gris, contient des nummulites. Elle repose sur la couche B, calcaire à rudistes, elle-même superposée à la couche C, marnes à ammonites. Une faille recoupe les couches B et C mais disparaît sous la couche A. »
+**Document 1.** Description de terrain (texte composé pour l'exercice) : « Dans la falaise, la couche A, à sable gris, contient des nummulites. Elle repose sur la couche B, calcaire à rudistes, elle-même superposée à la couche C, marnes à ammonites. Une faille recoupe les couches B et C mais disparaît sous la couche A. »
 
-**Document 2.** Échelle des temps géologiques simplifiée : Primaire ($541$–$252$ Ma), Secondaire ($252$–$66$ Ma), Tertiaire ($66$ Ma à aujourd'hui) ; le Quaternaire débute à $2{,}6$ Ma.
+**Document 2.** Échelle des temps géologiques simplifiée : Primaire ($541$–$252$ Ma), Secondaire ($252$–$66$ Ma), Tertiaire ($66$–$2{,}6$ Ma), Quaternaire ($2{,}6$ Ma à aujourd'hui).
 
-**Document 3.** « La datation absolue repose sur la désintégration d'éléments radioactifs : plus la proportion d'élément fille est grande, plus la roche est ancienne. » (extrait).
+**Document 3.** « La datation absolue repose sur la désintégration d'éléments radioactifs : plus la proportion d'élément fille est grande, plus la roche est ancienne. » (texte composé pour l'exercice)
 
 **Partie A.** (4 points)
 1. Établir l'ordre des couches A, B et C de la plus ancienne à la plus récente, en nommant le principe utilisé.
 2. Déterminer l'âge de la faille par rapport aux couches et justifier.
 
 **Partie B.** (4 points)
-3. Le fossile des couches A et B est-il un bon fossile stratigraphique ? Justifier par deux critères.
+3. Les fossiles des couches A et B (nummulites et rudistes) sont-ils de bons fossiles stratigraphiques ? Justifier par deux critères.
 4. Placer les trois couches dans l'échelle du document 2 (nommer l'ère de chacune).
 
 **Partie C.** (2 points)
@@ -35,11 +35,11 @@ De la plus ancienne à la plus récente : **C < B < A**. Justification : **princ
 
 **2. Âge de la faille.**
 
-La faille recoupe les couches B et C : elle est donc **plus jeune que C et que B** (principe de **recoupement**). Elle disparaît sous la couche A : elle est donc **plus ancienne que A**, qui dépose son sable par-dessus déjà rompu. Âge de la faille : **entre le dépôt de B et le dépôt de A**.
+La faille recoupe les couches B et C : elle est donc **plus jeune que C et que B** (principe de **recoupement**). Elle disparaît sous la couche A : elle est donc **plus ancienne que A**, dont le sable s'est déposé sur des couches déjà fracturées. Âge de la faille : **entre le dépôt de B et le dépôt de A**.
 
-**3. Le fossile est-il un bon fossile stratigraphique ?**
+**3. Ces fossiles sont-ils de bons fossiles stratigraphiques ?**
 
-Oui, si les nummulites et les rudistes remplissent les critères attendus :
+Oui : les nummulites et les rudistes remplissent les critères attendus.
 
 - **Durée de vie brève** : ces organismes ont existé sur un intervalle géologiquement court (nummulites : Éocène ; rudistes : Crétacé), ce qui date la couche précisément.
 - **Répartition mondiale** : on les retrouve sur tous les continents, ce qui permet de comparer des sites éloignés.
@@ -60,7 +60,7 @@ L'ordre des ères (Secondaire puis Tertiaire) confirme l'ordre donné par la sup
 
 Le principe : certains éléments des minéraux sont **radioactifs** (parents) et se désintègrent lentement en éléments **fils** stables. Ce processus se fait à vitesse constante (demi-vie) : en mesurant le rapport fils/parent, on calcule l'âge de la roche — plus la proportion de fille est grande, plus la roche est ancienne.
 
-Pour une roche de $400$ millions d'années (fin du Dévonien), on utilise le couple **uranium → plomb** ($4{,}5$ Ga) ou **potassium → argon** ($1{,}3$ Ga). Le **carbone-14** (demi-vie $5730$ ans) est inadapté : il ne date que les organismes récents de moins de $50\,000$ ans.
+Pour une roche de $400$ millions d'années (Dévonien, ère primaire), on utilise le couple **uranium → plomb** ($4{,}5$ Ga) ou **potassium → argon** ($1{,}3$ Ga). Le **carbone-14** (demi-vie $5730$ ans) est inadapté : il ne date que les organismes récents de moins de $50\,000$ ans.
 
 :::methode Ce que le correcteur attend
 - La chaîne d'ordre **C < B < A** avec les mots **superposition** et **recoupement**.

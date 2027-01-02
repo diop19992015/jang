@@ -10,12 +10,12 @@ indices:
 
 ## Énoncé
 
-On place trois échantillons en milieu sans oxygène et on identifie les produits formés :
+On place trois échantillons de glucose dans des conditions différentes et on identifie les produits formés :
 
-| Échantillon | Substrat | Produits observés | Micro-organisme |
+| Échantillon | Substrat | Produits observés | Micro-organismes ou cellules |
 | --- | --- | --- | --- |
-| A | Glucose | Alcool éthylique + gaz carbonique | Levures |
-| B | Glucose | Acide lactique | Bactéries lactiques |
+| A | Glucose, sans oxygène | Alcool éthylique + gaz carbonique | Levures |
+| B | Glucose, sans oxygène | Acide lactique | Bactéries lactiques |
 | C | Glucose + oxygène | Gaz carbonique + eau | Cellules musculaires (repos) |
 
 1. Nommer le processus réalisé dans chaque échantillon.
@@ -55,12 +55,12 @@ C’est uniquement dans l’échantillon **C** (respiration) que le glucose est 
 
 **5. Comparaison des énergies.**
 
-La respiration (C) exploite entièrement le glucose grâce à l’oxygène : elle libère beaucoup d’énergie. La fermentation lactique (B) ne l’exploite que partiellement : elle libère environ $18$ fois moins d’énergie (environ $2$ ATP contre $38$ ATP par glucose). Le glucose n’est pas brûlé totalement.
+La respiration (C) exploite entièrement le glucose grâce à l’oxygène : elle libère beaucoup d’énergie. La fermentation lactique (B) ne l’exploite que partiellement : elle libère environ $18$ fois moins d’énergie ($2$ ATP contre environ $36$ ATP par glucose). Le glucose n’est pas brûlé totalement.
 
 **6. Applications.**
 
 - Fermentation **alcoolique** : la fabrication du **pain** (les levures dégagent du $\text{CO}_2$ qui fait lever la pâte) ; aussi le **dolo** (boisson de mil fermenté).
-- Fermentation **lactique** : le **yaourt** et les yaourts locaux, le **lait ribot** (le lait caillé sous l’action des bactéries lactiques).
+- Fermentation **lactique** : le **lait caillé** (*soow*), le **yaourt**, le **lait ribot** (le lait caille sous l’action des bactéries lactiques).
 
 :::remarque À retenir
 Les produits sont la signature du processus : alcool + $\text{CO}_2$ = fermentation alcoolique ; acide lactique = fermentation lactique ; $\text{CO}_2$ + $\text{H}_2\text{O}$ avec oxygène = respiration.

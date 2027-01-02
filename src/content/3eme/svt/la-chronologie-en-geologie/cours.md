@@ -37,12 +37,15 @@ La **chronologie absolue** donne un **âge en années** mesuré grâce à la rad
 
 ## Les principes de la chronologie relative
 
-:::formule Les trois principes de Steno
+:::formule Les principes de la chronologie relative
 | Principe | Énoncé | Application |
 | --- | --- | --- |
-| Superposition | dans une série non déformée, la couche du bas est la plus ancienne | le bas est ancien, le haut est récent |
-| Horizontalité des dépôts | les sédiments se déposent à l'horizontale | une couche inclinée a été déformée après |
-| Recoupement | toute couche ou faille qui coupe en traverse est **plus jeune** que ce qu'elle coupe | une veine qui traverse une roche est postérieure |
+| Superposition | dans une série non déformée, une couche est plus récente que celle qu'elle recouvre | le bas est ancien, le haut est récent |
+| Horizontalité des dépôts | les sédiments se déposent à l'horizontale | une couche inclinée ou plissée a été déformée après son dépôt |
+| Recoupement | tout élément (faille, filon, intrusion) qui recoupe des couches est **plus jeune** qu'elles | une veine qui traverse une roche est postérieure à cette roche |
+| Identité paléontologique | des couches qui contiennent les mêmes fossiles stratigraphiques ont le même âge | on peut comparer des couches éloignées |
+
+Les principes de superposition et d'horizontalité ont été énoncés par le savant danois **Sténon** en 1669.
 :::
 
 :::methode Dater une coupe géologique en trois temps
@@ -99,16 +102,18 @@ Les géologues découpent les $4{,}6$ milliards d'années d'histoire de la Terre
 :::formule L'échelle des temps à connaître
 | Ère | Période | Début (approximatif) | Repères |
 | --- | --- | --- | --- |
+| **Précambrien** | — | $4{,}6$ Ga | formation de la Terre, premières traces de vie (vers $3{,}5$ Ga), vie surtout microscopique |
 | **Primaire** (Paléozoïque) | Cambrien | $541$ Ma | explosion de la vie marine |
-| | Dévonien | $419$ Ma | conquête des continents par les plantes |
+| | Ordovicien, Silurien | $485$ Ma | premiers vertébrés (poissons) |
+| | Dévonien | $419$ Ma | conquête des continents par les plantes, premiers amphibiens |
 | | Carbonifère | $359$ Ma | immenses forêts → charbon |
 | | Permien | $299$ Ma | fin : plus grande extinction |
 | **Secondaire** (Mésozoïque) | Trias | $252$ Ma | premiers dinosaures |
 | | Jurassique | $201$ Ma | dinosaures dominants |
 | | Crétacé | $145$ Ma | fin : extinction des dinosaures ($66$ Ma) |
-| **Tertiaire** (Cénozoïque) | Paléogène | $66$ Ma | apparition des mammifères dominants |
-| | Néogène | $23$ Ma | hominidés |
-| | Quaternaire | $2{,}6$ Ma | *Homo sapiens* |
+| **Tertiaire** | Paléogène | $66$ Ma | essor des mammifères |
+| | Néogène | $23$ Ma | premiers hominidés (vers $7$ Ma) |
+| **Quaternaire** | Quaternaire | $2{,}6$ Ma | genre *Homo*, puis *Homo sapiens* (vers $0{,}3$ Ma), glaciations |
 :::
 
 :::formule Les grandes dates à retenir
@@ -126,7 +131,7 @@ $$
 :::
 
 :::remarque Du nom ancien au nom moderne
-Le programme utilise encore les noms traditionnels : **Primaire**, **Secondaire**, **Tertiaire**. On les retrouve aujourd'hui sous les noms de **Paléozoïque**, **Mésozoïque** et **Cénozoïque** : ce sont les mêmes ères.
+Le programme utilise encore les noms traditionnels : **Primaire**, **Secondaire**, **Tertiaire** et **Quaternaire**. Aujourd'hui, les géologues disent **Paléozoïque** (= Primaire), **Mésozoïque** (= Secondaire) et **Cénozoïque** (= Tertiaire + Quaternaire).
 :::
 
 ## La datation absolue : la radioactivité
@@ -152,20 +157,20 @@ On mesure le rapport entre l'élément **parent** restant et l'élément **fille
 
 ## Repères du Sénégal dans le temps
 
-- Le **socle précambrien** de l'est (Kédougou) a plus de **$600$ millions d'années** : c'est le plus ancien.
-- Les **ceintures vertes** et granites témoignent d'une chaîne de montagnes **pan-africaine** ($\approx 600$ Ma).
-- Le **bassin sédimentaire** sénégalais conserve des couches du **Crétacé** et du **Tertiaire** (craie, marnes, sables, **phosphates de Taïba**).
+- Le **socle précambrien** de l'est (région de Kédougou) a environ **$2$ milliards d'années** : ce sont les roches les plus anciennes du pays.
+- Ses **ceintures de roches vertes** et ses granites sont les restes d'une très ancienne chaîne de montagnes ; ils renferment l'**or** exploité à Sabodala.
+- Le **bassin sédimentaire** sénégalais, qui couvre la plus grande partie du pays, conserve des couches du **Crétacé**, du **Tertiaire** et du **Quaternaire** (calcaires, marnes, sables, **phosphates de Taïba**).
 - Les **falaises** (Popenguine, presqu'île de Dakar) exposent ces couches où l'on trouve des **fossiles** (foraminifères, nummulites, dents de requins) permettant de les dater.
 
 :::exemple Les phosphates de Taïba dans le temps
-Les phosphates se sont déposés au **Tertiaire** (Éocène, il y a environ $50$ millions d'années) dans une mer peu profonde qui recouvrait l'ouest du Sénégal. Leur datation repose à la fois sur la **superposition** (couches) et sur les **fossiles** (nummulites) contenus dans les couches voisines.
+Les phosphates se sont déposés au **Tertiaire** (Éocène, il y a environ $45$ à $50$ millions d'années) dans une mer peu profonde qui recouvrait l'ouest du Sénégal. Leur datation repose à la fois sur la **superposition** des couches et sur les **fossiles** (foraminifères) contenus dans ces couches et dans les couches voisines.
 :::
 
 ## Ce qu'il faut retenir
 
-- Deux datations : **relative** (ordre, principes de Steno : superposition, horizontalité, recoupement) et **absolue** (âge en années, radioactivité).
-- Les **fossiles stratigraphiques** datent et corrigent les couches : brève durée, répartition mondiale, abondance (trilobites, ammonites, rudistes, nummulites).
-- L'échelle des temps : **Primaire, Secondaire, Tertiaire** (ou Paléozoïque, Mésozoïque, Cénozoïque), divisés en **périodes** (Cambrien, Jurassique, Crétacé, Quaternaire…).
+- Deux datations : **relative** (ordre ; principes de superposition, d'horizontalité, de recoupement et d'identité paléontologique) et **absolue** (âge en années, radioactivité).
+- Les **fossiles stratigraphiques** datent les couches et permettent de les corréler : brève durée, répartition mondiale, abondance (trilobites, ammonites, rudistes, nummulites).
+- L'échelle des temps : Précambrien, puis ères **Primaire, Secondaire, Tertiaire, Quaternaire** (ou Paléozoïque, Mésozoïque, Cénozoïque), divisées en **périodes** (Cambrien, Jurassique, Crétacé…).
 - Dates clés : Terre $4{,}6$ Ga, Cambrien $541$ Ma, fin des dinosaures $66$ Ma, Quaternaire $2{,}6$ Ma.
 - La datation absolue mesure la **désintégration radioactive** (uranium-plomb, potassium-argon, carbone-14 selon l'âge).
-- Au Sénégal : socle précambrien ancien à l'est, couches du Crétacé-Tertiaire et phosphates de Taïba dans le bassin sédimentaire.
+- Au Sénégal : socle précambrien (environ $2$ Ga) à l'est, couches du Crétacé au Quaternaire et phosphates de Taïba dans le bassin sédimentaire.

@@ -67,11 +67,11 @@ Donneur universel : **O** · Receveur universel : **AB** · Un receveur Rh− ne
 
 - **Antigène** : molécule de surface reconnue comme étrangère (antigènes A, B, D).
 - **Anticorps** : protéine du plasma dirigée contre un antigène précis (anti-A, anti-B, anti-D).
-- **Agglutination** : regroupement des hématies par réaction antigen-anticorps, visible en grumeaux.
-- **Sérologie** : technique de mise en évidence des antigènes par des sérums témoins (anti-A, anti-B).
+- **Agglutination** : regroupement des hématies par réaction antigène-anticorps, visible en grumeaux.
+- **Sérologie** (groupage) : mise en évidence des antigènes avec des sérums tests (anti-A, anti-B, anti-D) et un sérum témoin sans anticorps.
 - **Système ABO** : classification des hématies en groupes A, B, AB ou O.
 - **Facteur rhésus (D)** : antigène D présent (Rh+) ou absent (Rh−) sur les hématies.
 - **Sensibilisation** : production d'anticorps anti-D après un premier contact avec des hématies Rh+.
 - **Donneur universel** : groupe O (hématies sans antigène).
 - **Receveur universel** : groupe AB (plasma sans anticorps).
-- **CTS** : Centre de transfusion sanguine de Dakar, qui collecte, dépiste et distribue le sang.
+- **CNTS** : Centre national de transfusion sanguine, à Dakar, qui collecte, dépiste et distribue le sang.

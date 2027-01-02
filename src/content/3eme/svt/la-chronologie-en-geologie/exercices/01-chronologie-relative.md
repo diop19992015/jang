@@ -42,7 +42,7 @@ Principe employé : le **principe de superposition** — dans une série non dé
 1. Dépôt de la couche 1 (argile à trilobites).
 2. Dépôt de la couche 2 (calcaire à rudistes).
 3. Formation de la faille (tectonique).
-4. Injection de la veine de quartz dans la faille.
+4. Mise en place de la veine de quartz, qui recoupe la faille.
 5. Dépôt de la couche 3 (sables modernes), qui recouvre l'ensemble.
 
 **4. Ère de la couche 1.**
@@ -51,7 +51,7 @@ Les **trilobites** sont des fossiles stratigraphiques du **Paléozoïque** (ère
 
 **5. Datation absolue.**
 
-On peut utiliser la **radioactivité** : le couple **uranium → plomb** (demi-vie $4{,}5$ Ga) ou **potassium → argon** (demi-vie $1{,}3$ Ga) sur les minéraux de la veine, en mesurant le rapport élément fille / élément parent. Ces méthodes donnent un âge en années, contrairement à la chronologie relative.
+On peut utiliser la **radioactivité** : le couple **uranium → plomb** (demi-vie $4{,}5$ Ga) ou **potassium → argon** (demi-vie $1{,}3$ Ga), si la veine contient des minéraux renfermant ces éléments, en mesurant le rapport élément fille / élément parent. Le carbone-14 est exclu : la veine est bien trop ancienne. Ces méthodes donnent un âge en années, contrairement à la chronologie relative.
 
 :::methode Réponse type « établir une chronologie »
 Toujours écrire la liste numérotée dans l'ordre, et **justifier chaque étape** avec le mot du principe : *superposition* pour les dépôts, *recoupement* pour la faille et la veine. Un énoncé sans justification perd la moitié des points.

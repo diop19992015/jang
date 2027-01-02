@@ -44,7 +44,7 @@ $$
 
 1. Repère les **flèches** de la figure : elles indiquent le sens de mouvement des plaques.
 2. Flèches opposées → dorsale ; plaque fléchée vers le bas → subduction ; flèches latérales → faille transformante.
-3. Localise les séismes et volcans : toujours aux **frontières**, jamais au milieu d'une plaque stable.
+3. Localise les séismes et volcans : presque toujours aux **frontières** de plaques (sauf quelques volcans de points chauds).
 4. Pour Wegener : cite **deux preuves** au minimum (côtes + fossiles, par exemple).
 5. Pour le moteur : chaleur interne → courants de convection dans l'asthénosphère → plaques.
 
@@ -61,8 +61,9 @@ $$
 - **Plaque tectonique** : fragment rigide de lithosphère qui bouge lentement.
 - **Dorsale** : chaîne sous-marine où deux plaques s'écartent (création de croûte).
 - **Subduction** : plongée d'une plaque océanique sous une autre plaque.
-- **Fossée océanique** : creux très profond formé à l'entrée d'une zone de subduction.
+- **Fosse océanique** : creux très profond formé là où une plaque plonge (zone de subduction).
 - **Faille transformante** : frontière où deux plaques glissent latéralement.
 - **Pangée** : supercontinent unique qui a existé il y a environ $250$ millions d'années.
-- **Courant de convection** : mouvement de circulation du matériel de l'asthénosphère, chauffé par le bas.
-- **Marge passive** : bord de continent sans subduction ni volcanisme (côte ouest du Sénégal).
+- **Courant de convection** : lente circulation des roches chaudes du manteau, chauffées par la chaleur interne de la Terre.
+- **Marge passive** : bord de continent qui n'est pas une frontière de plaques, sans subduction ni volcanisme actif (côte ouest du Sénégal).
+- **Point chaud** : remontée de roches très chaudes du manteau qui crée des volcans au milieu d'une plaque (Hawaï, îles du Cap-Vert).

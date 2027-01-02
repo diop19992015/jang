@@ -28,11 +28,11 @@ Le système nerveux permet à l'organisme de répondre à son milieu : c'est la 
 | Volontaire / acquis | Apprentissage, décision cérébrale | Écrire son nom, monter à vélo |
 
 :::exemple Deux réactions face au même danger
-Devant un ballon qui vient vers lui, un enfant qui n'a jamais joué **se baisse instinctivement** (comportement inné) ; un joueur de football entraîné **reçoit le ballon des deux pieds** (comportement acquis).
+Devant un ballon qui arrive brusquement vers son visage, un enfant qui n'a jamais joué **ferme les yeux et se protège** sans réfléchir (comportement inné) ; un joueur de football entraîné **contrôle le ballon** avec le pied (comportement acquis).
 :::
 
 :::erreur Attention
-Un comportement inné n'a **pas besoin d'apprentissage** ni de répétition : c'est le critère demandé au BFEM. Un comportement acquis, lui, se déforme ou se perfectionne avec l'expérience.
+Un comportement inné n'a **pas besoin d'apprentissage** ni de répétition : c'est le critère demandé au BFEM. Un comportement acquis, lui, s'apprend et se perfectionne avec l'expérience.
 :::
 
 ## Le neurone, unité de base du système nerveux
@@ -44,17 +44,19 @@ Le **neurone** est la cellule spécialisée qui reçoit, traite et transmet l'in
 :::formule Structure d'un neurone
 | Partie | Rôle |
 | --- | --- |
-| **Dendrites** | Réçoivent les messages, les conduisent vers le corps cellulaire |
+| **Dendrites** | Reçoivent les messages, les conduisent vers le corps cellulaire |
 | **Corps cellulaire** (noyau) | Centre du neurone, intègre les informations |
 | **Axone** (prolongement unique) | Conduit le message jusqu'aux terminaisons nerveuses |
 | **Terminaisons nerveuses** | Transmettent le message à l'organe cible ou à un autre neurone |
 | **Gaine de myéline** | Isole l'axone et accélère la transmission |
 
-Les neurones sont trois types :
+On distingue trois types de neurones :
 
-- **sensitifs (afférents)** : transportent l'information des récepteurs vers le système nerveux ;
-- **moteurs (efférents)** : transportent l'ordre du système nerveux vers les effecteurs ;
-- **intersynaptiques (intermédiaires)** : assurent les connexions au niveau des centres nerveux.
+- les neurones **sensitifs** : ils transportent l'information des récepteurs vers les centres nerveux ;
+- les neurones **moteurs** : ils transportent l'ordre des centres nerveux vers les effecteurs ;
+- les **interneurones** (ou neurones d'association) : ils relient les neurones entre eux dans les centres nerveux.
+
+Un **nerf** est un faisceau de nombreux axones (fibres nerveuses) entouré d'une enveloppe : il peut contenir des fibres sensitives, motrices, ou les deux.
 
 :::
 
@@ -81,21 +83,21 @@ $$
 :::
 
 :::methode Décrire le trajet d'un message nerveux
-1. Identifier le **récepteur** (organe qui capte le stimulus : peil, œil, oreille…).
+1. Identifier le **récepteur** (organe qui capte le stimulus : peau, œil, oreille…).
 2. Suivre le **neurone sensitif** jusqu'au centre nerveux (moelle ou cerveau).
 3. Mentionner la **synapse** au niveau du centre nerveux.
 4. Repartir par le **neurone moteur** jusqu'à l'**effecteur** (muscle ou glande).
 :::
 
 :::erreur Ne pas confondre
-- Le message nerveux est **électrochimique** et très rapide (quelques mètres par seconde) ;
+- Le message nerveux est **électrochimique** et rapide (de $1$ à plus de $100$ mètres par seconde selon les fibres) ;
 - le message chimique, lui, circule dans le sang (hormones) : c'est le domaine de l'**endocrinologie**, pas du système nerveux.
 :::
 
 ## L'arc réflexe
 
 :::definition Arc réflexe
-L'**arc réflexe** est le trajet minimal suivi par un message nerveux lors d'une réponse **involontaire, automatique et rapide** (le réflexe). Il ne passe jamais par le cerveau au moment de la réaction.
+L'**arc réflexe** est le trajet suivi par un message nerveux lors d'une réponse **involontaire, automatique et rapide** (le réflexe). Pour les réflexes de la moelle épinière (retrait de la main, réflexe du genou), le cerveau n'intervient pas dans la réaction.
 :::
 
 :::formule Les cinq éléments de l'arc réflexe
@@ -129,7 +131,7 @@ Le réflexe est **inconscient et involontaire**, mais la douleur est ressentie *
 
 ## L'encéphale et la moelle épinière
 
-Le système nerveux central est formé de l'**encéphale** (protegé par la boîte crânienne) et de la **moelle épinière** (protégée par la colonne vertébrale).
+Le système nerveux central est formé de l'**encéphale** (protégé par la boîte crânienne) et de la **moelle épinière** (protégée par la colonne vertébrale).
 
 :::formule Le système nerveux central
 | Organe | Localisation | Rôle principal |
@@ -146,25 +148,25 @@ Le cerveau est entouré d'un liquide, le **liquide céphalo-rachidien**, et de t
 
 ## Les aires sensitives et motrices du cortex
 
-La surface du cerveau, le **cerveau** ou **cortex cérébral**, est parcourue de plis (circunvolutions) qui augmentent sa surface. On y distingue des **aires** spécialisées.
+La surface du cerveau, le **cortex cérébral**, est parcourue de plis (circonvolutions) qui augmentent sa surface. On y distingue des **aires** spécialisées.
 
 :::formule Les grandes aires du cortex cérébral
 | Aire | Fonction |
 | --- | --- |
-| **Aire sensitive** | Réception et interprétation des sensations (toucher, douleur, vue, ouïe…) |
+| **Aires sensitives et sensorielles** | Réception et interprétation des sensations : aire sensitive (toucher, douleur), aire visuelle (à l'arrière), aire auditive (sur le côté)… |
 | **Aire motrice** | Commande volontaire des muscles |
 | **Aires d’association** | Mémoire, langage, raisonnement ; elles relient les aires entre elles |
 :::
 
 :::methode Localiser une information sur le schéma du cerveau
 1. Le stimulus entre par l'**aire sensitive** (en arrière de l'aire motrice).
-2. L'information est intégrée par les **aires de association** (compréhension, souvenir).
+2. L'information est intégrée par les **aires d'association** (compréhension, souvenir, décision).
 3. L'ordre part de l'**aire motrice** et descend par la moelle jusqu'au muscle.
-4. On écrit toujours le trajet sous forme de **flèches** : récepteur → cortex sensitive → association → cortex motrice → effecteur.
+4. On écrit toujours le trajet sous forme de **flèches** : récepteur → aire sensitive → aires d'association → aire motrice → moelle épinière → effecteur.
 :::
 
 :::remarque Deux hémisphères, deux spécialités
-Le cerveau compte deux hémisphères, reliés par un faisceau de fibres nerveuses. Chez la plupart des personnes, la **main droite** est commandée par l'hémisphère gauche (côté qui contrôle aussi le langage) : c'est la **latéralisation**. Le droitier écrit donc avec l'hémisphère gauche.
+Le cerveau compte deux hémisphères, reliés par un faisceau de fibres nerveuses. Chaque hémisphère commande la moitié **opposée** du corps : chez tout le monde, la **main droite** est commandée par l'hémisphère **gauche**. Chez la plupart des personnes, le **langage** dépend surtout de l'hémisphère gauche : c'est la **latéralisation**. Le droitier écrit donc avec son hémisphère gauche.
 :::
 
 ## Hygiène du système nerveux
@@ -172,7 +174,7 @@ Le cerveau compte deux hémisphères, reliés par un faisceau de fibres nerveuse
 Un système nerveux sain dépend de gestes simples :
 
 - **Le sommeil** : le cerveau a besoin de 8 à 9 heures de repos nocturne pour fixer les apprentissages ;
-- **L'alcool, le tabac et les drogues** : ils détruisent les neurones et perturbent la synapse ; ils sont interdits aux mineurs et très nocifs ;
+- **L'alcool, le tabac et les drogues** : ils perturbent le fonctionnement des synapses, peuvent abîmer les neurones et créent une dépendance ; les drogues sont interdites par la loi, et tous ces produits sont particulièrement nocifs pour un cerveau encore en développement ;
 - **L'activité physique et le calme** : marcher, jouer, respirer à l'air libre réduit le stress ;
 - **Une alimentation équilibrée** : poissons, niébé, fruits et légumes apportent les éléments nécessaires aux neurones.
 
@@ -185,7 +187,7 @@ Avant une épreuve du BFEM, le stress provoque accélération du cœur et sueurs
 2. Confondre **sensitif** (qui apporte l'information) et **moteur** (qui porte l'ordre).
 3. Placer le **cerveau** dans l'arc réflexe : il n'en fait pas partie au moment de la réaction.
 4. Dire que le réflexe est acquis : il est **inné** et **inconscient**.
-5. Oublier l'un des cinq éléments de l'arc réflexe dans le schéma (le correcteur enlève un point par élément manquant).
+5. Oublier l'un des cinq éléments de l'arc réflexe dans le schéma : chaque élément manquant coûte des points.
 :::
 
 ## Ce qu'il faut retenir
@@ -195,5 +197,5 @@ Avant une épreuve du BFEM, le stress provoque accélération du cœur et sueurs
 - Le **message nerveux** circule en un seul sens et se transmet d'un neurone à l'autre par la **synapse**.
 - L'**arc réflexe** : récepteur → nerf sensitif → moelle épinière → nerf moteur → effecteur ; réponse involontaire et rapide.
 - L'**encéphale** (cerveau, cervelet, bulbe) et la **moelle épinière** forment le système nerveux central.
-- Le cortex comporte des **aires sensitives**, des **aires motrices** et des **aires de association**.
+- Le cortex comporte des **aires sensitives**, des **aires motrices** et des **aires d'association** ; chaque hémisphère commande le côté opposé du corps.
 - Sommeil, alimentation équilibrée et évitement des toxiques protègent le système nerveux.

@@ -38,14 +38,14 @@ Pourquoi la pâte à pain lève-t-elle quand on y ajoute de la levure ?
 
 ## Question
 
-Après un effort intense, pourquoi les muscles font-ils mal ?
+Pendant un effort très intense, pourquoi les muscles se fatiguent-ils et « brûlent »-ils ?
 
 - [ ] Parce qu’ils ont produit trop de gaz carbonique
 - [x] Parce qu’ils ont fermenté le glucose et accumulé de l’acide lactique
 - [ ] Parce qu’ils ont respiré trop d’oxygène
 - [ ] Parce qu’ils n’ont plus de glucose à brûler
 
-> En manque d’oxygène, les muscles fermentent le glucose : l’acide lactique s’accumule et provoque crampes et douleurs. Au repos, l’oxygène repris permet d’éliminer cet acide lactique (dette d’oxygène).
+> En manque d’oxygène, les muscles fermentent une partie du glucose : l’acide lactique s’accumule et contribue à la fatigue et aux douleurs. Au repos, l’oxygène supplémentaire permet d’éliminer cet acide lactique (dette d’oxygène).
 
 ## Question
 
@@ -178,3 +178,47 @@ De quoi la respiration cellulaire a-t-elle besoin, contrairement à la fermentat
 - [x] De dioxygène.
 
 > La respiration utilise le dioxygène pour oxyder complètement le glucose ; la fermentation s'en passe.
+
+## Question
+
+Quelle est la formule de l'alcool éthylique produit par la fermentation alcoolique ?
+
+- [ ] $\text{C}_3\text{H}_6\text{O}_3$
+- [x] $\text{C}_2\text{H}_5\text{OH}$
+- [ ] $\text{C}_6\text{H}_{12}\text{O}_6$
+- [ ] $\text{CO}_2$
+
+> $\text{C}_2\text{H}_5\text{OH}$ est l'alcool éthylique (éthanol). $\text{C}_3\text{H}_6\text{O}_3$ est l'acide lactique et $\text{C}_6\text{H}_{12}\text{O}_6$ le glucose.
+
+## Question
+
+Pourquoi le lait caillé se conserve-t-il mieux que le lait frais ?
+
+- [ ] Parce qu'il contient de l'alcool.
+- [x] Parce que l'acide lactique produit par les bactéries lactiques rend le milieu acide et gêne les microbes qui font pourrir les aliments.
+- [ ] Parce qu'il ne contient plus aucune bactérie.
+- [ ] Parce qu'il a été chauffé à $100\,°\text{C}$.
+
+> La fermentation lactique acidifie le lait : c'est une méthode traditionnelle de conservation, utile dans un pays chaud.
+
+## Question
+
+Qu'appelle-t-on la « dette d'oxygène » ?
+
+- [ ] Le manque d'oxygène dans une pièce fermée.
+- [x] L'oxygène supplémentaire consommé après un effort intense pour éliminer l'acide lactique et récupérer.
+- [ ] L'oxygène produit par les levures.
+- [ ] L'oxygène rejeté par les muscles.
+
+> Après un sprint, on continue à respirer vite : l'organisme « rembourse » l'oxygène qui a manqué pendant l'effort.
+
+## Question
+
+Par molécule de glucose, la fermentation fournit environ $2$ ATP et la respiration environ $36$. Combien de fois moins d'énergie la fermentation fournit-elle ?
+
+- [ ] $2$ fois moins
+- [ ] $6$ fois moins
+- [x] Environ $18$ fois moins
+- [ ] $36$ fois moins
+
+> $36 \div 2 = 18$ : la fermentation libère environ $18$ fois moins d'énergie que la respiration, car le glucose n'est que partiellement dégradé.

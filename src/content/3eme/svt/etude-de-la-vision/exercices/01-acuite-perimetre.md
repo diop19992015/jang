@@ -12,7 +12,7 @@ indices:
 
 **Document.** Examen de la vue de trois élèves du collège de Thiès.
 
-| Élève | Acuité oeil droit | Acuité oeil gauche | Observation |
+| Élève | Acuité œil droit | Acuité œil gauche | Observation |
 | --- | --- | --- | --- |
 | Awa | $10/10$ | $10/10$ | Vision normale |
 | Moussa | $6/10$ | $6/10$ | Voit flou le tableau depuis le fond de la classe |
@@ -32,11 +32,11 @@ L'acuité visuelle mesure la **netteté** de la vision, c'est-à-dire la capacit
 
 **2. La mesure manquante pour Khady.**
 
-C'est le **périmètre** (ou champ visuel) qui manque : on mesure l'étendue des points que l'œil perçoit sans tourner la tête, exprimée en degrés (plus de $180°$ de côté pour un œil normal). Khady signale une difficulté sur les côtés : c'est exactement ce que révèle la mesure du périmètre, utile notamment pour dépister le glaucome.
+C'est le **périmètre** (ou champ visuel) qui manque : on mesure l'étendue des points perçus sans bouger les yeux ni la tête, exprimée en degrés (plus de $180°$ à l'horizontale avec les deux yeux chez une personne normale). Khady signale une difficulté sur les côtés : c'est exactement ce que révèle la mesure du périmètre, utile notamment pour dépister le glaucome.
 
 **3. Le défaut de Moussa.**
 
-Moussa a probablement une **myopie** : il voit mal de loin (le tableau, vu du fond de la classe) alors que sa vision de près reste correcte. Dans un œil myope, l'image se forme **devant la rétine** car l'œil est trop long ou la réfraction trop forte : les rayons convergent avant d'atteindre l'écran sensible.
+Moussa a probablement une **myopie** : il voit mal de loin (le tableau, vu du fond de la classe) ; un myope voit en revanche bien de près. Dans un œil myope, l'image se forme **devant la rétine** car l'œil est trop long ou la réfraction trop forte : les rayons convergent avant d'atteindre l'écran sensible.
 
 **4. La correction.**
 

@@ -20,13 +20,13 @@ objectifs:
 
 :::formule Cycle du VIH
 $$
-\text{fixation (gp120/CD4)} \to \text{pénétration} \to \text{rétro-transcription (ARN} \to \text{ADN)} \to \text{intégration (provirus)} \to \text{réplication} \to \text{bourgeonnement} \to \text{mort de la LT4}
+\text{fixation (gp120/CD4)} \to \text{pénétration} \to \text{rétro-transcription (ARN} \to \text{ADN)} \to \text{intégration (provirus)} \to \text{réplication} \to \text{bourgeonnement} \to \text{mort du LT4}
 $$
 :::
 
 :::formule Conséquence immunitaire
 $$
-\text{destruction des LT4} \to \text{chute des lymphocytes B et T8} \to \text{peu d'anticorps efficaces} \to \text{maladies opportunistes} \to \text{sida}
+\text{destruction des LT4} \to \text{lymphocytes B et T8 mal activés} \to \text{peu d'anticorps efficaces} \to \text{maladies opportunistes} \to \text{sida}
 $$
 
 Seuil de sida : **LT4 < 200/mm³** (sujet sain : 800 à 1000/mm³).
@@ -36,7 +36,7 @@ Seuil de sida : **LT4 < 200/mm³** (sujet sain : 800 à 1000/mm³).
 | Stade | Durée | Signes |
 | --- | --- | --- |
 | Infection primaire | 2 à 8 semaines | Signes grippaux, ganglions (séroconversion) |
-| Phase asymptomatique | 2 à 10 ans | Aucun signe, sujet contagieux |
+| Phase asymptomatique | plusieurs années (souvent 8 à 10) | Aucun signe, sujet contagieux |
 | Sida déclaré | 1 à 3 ans sans traitement | Maladies opportunistes, amaigrissement |
 :::
 
@@ -48,17 +48,17 @@ Seuil de sida : **LT4 < 200/mm³** (sujet sain : 800 à 1000/mm³).
 
 :::formule Prévention
 - **Préservatif** (masculin et féminin) · matériel à usage unique.
-- **Dépistage** anonyme et gratuit (PNLS, campagnes, centre de santé).
+- **Dépistage** gratuit et confidentiel (campagnes, centre de santé).
 - Traitement **ARV** : freine le virus, prévient le sida, réduit la transmission mère-enfant.
 :::
 
 ## Méthode express
 
-1. **Cycle** : fixation sur CD4 → pénétration → transcriptase inverse → provirus → bourgeonnement → mort de la LT4.
-2. **Conséquence** : LT4 détruites → immunité acquise sans commandement → maladies opportunistes.
+1. **Cycle** : fixation sur CD4 → pénétration → transcriptase inverse → provirus → bourgeonnement → mort du LT4.
+2. **Conséquence** : LT4 détruits → immunité acquise sans commandement → maladies opportunistes.
 3. **Stades** : primo-infection (signes grippaux) → asymptomatique (années) → sida (LT4 < 200/mm³).
 4. **Transmission** : sexuelle, sanguine, mère-enfant — jamais par la salive, les larmes ou les moustiques.
-5. **Prévention** : préservatif, matériel stérile, dépistage, traitements ARV (contexte sénégalais : PNLS).
+5. **Prévention** : préservatif, matériel stérile, dépistage, traitements ARV (contexte sénégalais : CNLS).
 
 :::erreur Les erreurs qui coûtent des points
 1. Confondre **VIH** (le virus) et **sida** (la maladie déclarée).
@@ -82,5 +82,5 @@ Seuil de sida : **LT4 < 200/mm³** (sujet sain : 800 à 1000/mm³).
 - **Délai de fenêtre** : période pendant laquelle le test peut encore être négatif malgré l'infection.
 - **Maladies opportunistes** : infections exploitant l'affaiblissement immunitaire (tuberculose, pneumocystose, candidose…).
 - **Antirétroviraux (ARV)** : médicaments qui freinent la multiplication du VIH.
-- **PNLS** : Programme National de Lutte contre le Sida au Sénégal.
-- **CTS** : Centre de transfusion sanguine de Dakar, où le sang est dépisté avant transfusion.
+- **CNLS** : Conseil national de lutte contre le sida, qui coordonne la riposte au Sénégal.
+- **CNTS** : Centre national de transfusion sanguine, à Dakar, où le sang est dépisté avant transfusion.

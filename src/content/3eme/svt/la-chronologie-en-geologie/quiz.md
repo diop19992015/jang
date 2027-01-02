@@ -12,7 +12,7 @@ Dans une série de couches horizontales non déformée, quelle est la couche la 
 - [ ] Toutes ont le même âge
 - [ ] Celle qui contient le moins de fossiles
 
-> Le **principe de superposition** de Steno indique que, dans une série non déformée, chaque couche repose sur une couche plus ancienne : le bas est le plus ancien, le haut le plus récent.
+> Le **principe de superposition** de Sténon indique que, dans une série non déformée, chaque couche repose sur une couche plus ancienne : le bas est le plus ancien, le haut le plus récent.
 
 ## Question
 
@@ -23,7 +23,7 @@ Quelle différence entre chronologie relative et chronologie absolue ?
 - [x] La relative donne l'ordre des événements, l'absolue donne un âge en années
 - [ ] Il n'y a aucune différence, ce sont deux synonymes
 
-> La chronologie **relative** établit seulement quel événement est antérieur (principes de Steno, fossiles). La chronologie **absolue** chiffre l'âge grâce à la **radioactivité** (ex. : $541$ Ma).
+> La chronologie **relative** établit seulement quel événement est antérieur (principes de superposition et de recoupement, fossiles). La chronologie **absolue** chiffre l'âge grâce à la **radioactivité** (ex. : $541$ Ma).
 
 ## Question
 
@@ -178,3 +178,47 @@ Quand commence le Quaternaire, la période actuelle ?
 - [ ] Il y a $2\,000$ ans.
 
 > Le Quaternaire débute vers $2{,}6$ Ma ; il voit l'apparition et l'expansion du genre *Homo*.
+
+## Question
+
+Comment appelle-t-on la très longue période qui va de la formation de la Terre ($4{,}6$ Ga) au début du Cambrien ($541$ Ma) ?
+
+- [ ] Le Quaternaire
+- [x] Le Précambrien
+- [ ] Le Crétacé
+- [ ] Le Tertiaire
+
+> Le Précambrien couvre près de $90$ % de l'histoire de la Terre. La vie y apparaît (vers $3{,}5$ Ga) mais reste surtout microscopique. Au Sénégal, le socle de Kédougou date du Précambrien.
+
+## Question
+
+Deux couches éloignées de $500$ km contiennent les mêmes espèces d'ammonites. Que peut-on en conclure ?
+
+- [ ] Elles sont de roches différentes.
+- [x] Elles ont le même âge (principe d'identité paléontologique).
+- [ ] L'une est forcément plus ancienne que l'autre.
+- [ ] Les ammonites vivaient sur terre.
+
+> Des couches contenant les mêmes fossiles stratigraphiques se sont déposées à la même époque : on peut ainsi les corréler, même très éloignées.
+
+## Question
+
+Qu'appelle-t-on la demi-vie d'un élément radioactif ?
+
+- [ ] La moitié de l'âge de la Terre
+- [x] Le temps au bout duquel la moitié de l'élément radioactif s'est désintégrée
+- [ ] Le temps de vie d'un fossile
+- [ ] La durée d'une ère géologique
+
+> La demi-vie est constante pour un élément donné : $5730$ ans pour le carbone-14, environ $4{,}5$ milliards d'années pour l'uranium-238.
+
+## Question
+
+Quel âge a environ le socle de roches de la région de Kédougou, à l'est du Sénégal ?
+
+- [ ] Environ $50$ millions d'années
+- [ ] Environ $10\,000$ ans
+- [x] Environ $2$ milliards d'années
+- [ ] Environ $66$ millions d'années
+
+> Le socle de Kédougou date du Précambrien (environ $2$ Ga) : ce sont les roches les plus anciennes du Sénégal. Le bassin sédimentaire de l'ouest est beaucoup plus jeune (Crétacé au Quaternaire).

@@ -15,7 +15,7 @@ $$
 | Bronches | Ramification en Y | Distribuent l'air aux poumons |
 | Bronchioles | Fines ramifications | Dernier conduit avant les alvéoles |
 | Alvéoles | ~ $300$ millions | Échanges gazeux |
-| Plèvre | Double membrane | Protection et étanchéité |
+| Plèvre | Double membrane | Fait adhérer le poumon à la cage thoracique |
 
 :::formule Repères chiffrés
 - Fréquence respiratoire au repos : **16 à 20** cycles par minute.
@@ -30,7 +30,7 @@ $$
 | --- | --- | --- |
 | Diaphragme | Contracté, **s'abaisse** | Relâché, **se redresse** |
 | Muscles intercostaux | Contractés | Relâchés |
-| Cage thoracique | S'élargit | Diminue |
+| Cage thoracique | S'élargit | Se rétrécit |
 | Volume des poumons | Augmente | Diminue |
 | Pression interne | **Baisse** | **Monte** |
 | Sens de l'air | Entre | Sort |
@@ -72,7 +72,7 @@ $$
 
 - $\text{HbO}_2$ = **oxyhémoglobine** (sang artériel, rouge vif).
 - Dans les tissus, la réaction se fait en sens inverse : l'$\text{O}_2$ est libéré aux cellules.
-- $\text{CO}_2$ : une partie dissoute dans le plasma, une partie sous forme de **bicarbonates**.
+- $\text{CO}_2$ : surtout dans le plasma (dissous ou sous forme de **bicarbonates**), une petite partie fixée sur l'hémoglobine.
 
 :::remarque Trois fonctions à ne pas confondre
 **Ventiler** (poumons : faire entrer/sortir l'air) → **Transporter** (sang : porter les gaz) → **Respirer** (cellules : utiliser l'$\text{O}_2$ pour libérer de l'énergie).
@@ -82,7 +82,7 @@ $$
 
 | Menace | Effet | Prévention |
 | --- | --- | --- |
-| Tabac | Détruit cils et alvéoles | Ne pas commencer, se sevrer |
+| Tabac | Détruit cils et alvéoles ; le monoxyde de carbone gêne le transport de l'$\text{O}_2$ | Ne pas commencer, arrêter de fumer |
 | Pollution | Bronchites, crises d'asthme | Masque, aération, lutte aux échappements |
 | Asthme | Bronchioles rétrécies | Aérosols, éviter les déclencheurs |
 | Tuberculose | Attaque les poumons | Dépistage et traitement (centres de santé) |

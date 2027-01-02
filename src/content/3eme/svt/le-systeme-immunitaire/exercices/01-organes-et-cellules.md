@@ -48,7 +48,7 @@ Le macrophage est un phagocyte : il dévore le microbe et le digère (défense *
 
 **6. Du lymphocyte B au plasmocyte.**
 
-Le **lymphocyte B**, une fois reconnu et activé par l’antigène (avec l’aide du lymphocyte T auxiliaire), se multiplie et se différencie en **plasmocyte**. Le plasmocyte est une véritable usine : il sécrète les **anticorps** spécifiques de l’antigène rencontré.
+Le **lymphocyte B**, une fois qu’il a reconnu l’antigène et qu’il a été activé (avec l’aide du lymphocyte T auxiliaire), se multiplie et se différencie en **plasmocyte**. Le plasmocyte est une véritable usine : il sécrète les **anticorps** spécifiques de l’antigène rencontré.
 
 :::remarque Paire à retenir
 - Organes primaires : moelle osseuse + thymus. Organes secondaires : ganglions, rate, amygdales.

@@ -19,11 +19,11 @@ Pourquoi le VIH finit-il par provoquer des maladies opportunistes ?
 Quelle est la première étape du cycle du VIH dans la cellule-hôte ?
 
 - [ ] La rétro-transcription de l'ARN viral en ADN
-- [x] La fixation de la glycoprotéine gp120 du virus sur le récepteur CD4 de la LT4
+- [x] La fixation de la glycoprotéine gp120 du virus sur le récepteur CD4 du LT4
 - [ ] L'intégration de l'ADN viral dans le génome de la cellule
 - [ ] Le bourgeonnement des nouveaux virions
 
-> Le virus doit d'abord **s'accrocher** : la **gp120** reconnaît le récepteur **CD4** de la lymphocyte T4 (avec un corécepteur). Seulement ensuite vient la pénétration, puis la **rétro-transcription** (ARN → ADN), l'intégration en **provirus** et enfin le bourgeonnement qui détruit la cellule.
+> Le virus doit d'abord **s'accrocher** : la **gp120** reconnaît le récepteur **CD4** du lymphocyte T4 (avec un corécepteur). Seulement ensuite vient la pénétration, puis la **rétro-transcription** (ARN → ADN), l'intégration en **provirus** et enfin le bourgeonnement qui détruit la cellule.
 
 ## Question
 
@@ -178,3 +178,47 @@ Quel moyen protège efficacement contre la transmission sexuelle du VIH ?
 - [ ] La vaccination contre la rougeole.
 
 > Le préservatif, masculin ou féminin, est le moyen de prévention de la transmission sexuelle, avec le dépistage.
+
+## Question
+
+Une personne a pris un risque il y a une semaine et son test de dépistage est négatif. Que faut-il lui conseiller ?
+
+- [ ] Rien : elle n'est sûrement pas infectée.
+- [x] Refaire un test plus tard, car les anticorps peuvent ne pas encore être détectables (délai de fenêtre).
+- [ ] Prendre des antibiotiques pour éliminer le virus.
+- [ ] Se faire vacciner contre le VIH.
+
+> Pendant le délai de fenêtre (quelques semaines à trois mois selon le test), l'organisme n'a pas encore fabriqué assez d'anticorps pour qu'on les détecte : un test de contrôle est nécessaire.
+
+## Question
+
+Pourquoi le VIH est-il appelé un **rétrovirus** ?
+
+- [ ] Parce qu'il est apparu il y a très longtemps.
+- [ ] Parce qu'il revient après chaque traitement.
+- [x] Parce que son ARN est copié en ADN, dans le sens inverse du sens habituel (ADN → ARN).
+- [ ] Parce qu'il détruit les globules rouges.
+
+> La transcriptase inverse fabrique de l'ADN à partir de l'ARN viral : c'est ce « retour en arrière » qui donne son nom au rétrovirus.
+
+## Question
+
+Parmi ces liquides d'une personne infectée, lequel **ne transmet pas** le VIH ?
+
+- [ ] Le sang
+- [ ] Le lait maternel
+- [x] La salive
+- [ ] Le sperme
+
+> Le virus se transmet par le sang, le sperme, les sécrétions vaginales et le lait maternel. La salive, les larmes et la sueur n'en contiennent pas assez pour le transmettre.
+
+## Question
+
+Quelle maladie opportuniste est la première cause de décès des personnes vivant avec le VIH en Afrique ?
+
+- [ ] La rougeole
+- [x] La tuberculose
+- [ ] Le paludisme
+- [ ] Le diabète
+
+> Quand les LT4 s'effondrent, le bacille de la tuberculose, normalement maîtrisé, se développe : c'est la première cause de décès des personnes vivant avec le VIH en Afrique.

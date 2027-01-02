@@ -32,8 +32,10 @@ $$
 | Enzyme | Substrat | Produit | Lieu |
 | --- | --- | --- | --- |
 | Amylase salivaire | Amidon | Maltose | Bouche |
+| Pepsine | Protéines | Fragments de protéines | Estomac |
 | Amylase pancréatique | Amidon | Maltose | Intestin grêle |
-| Protéases | Protéines | Acides aminés | Estomac, intestin |
+| Maltase | Maltose | Glucose | Intestin grêle |
+| Protéases | Protéines | Acides aminés | Intestin grêle |
 | Lipases | Lipides | Acides gras, glycérol | Intestin grêle |
 
 ## Absorption
@@ -41,7 +43,7 @@ $$
 :::formule Villosités intestinales
 - Replis de la paroi de l'intestin grêle.
 - Riches en capillaires sanguins et lymphatiques.
-- Surface d'absorption totale : environ $200$ m².
+- Surface d'absorption totale : plusieurs dizaines de m² (souvent donnée à environ $200$ m²).
 :::
 
 :::formule Devenir des nutriments
@@ -63,7 +65,7 @@ $$
 | --- | --- | --- |
 | Eau iodée | Bleu-noir | Amidon présent |
 | Eau iodée | Jaune-orangé | Amidon absent ou digéré |
-| Liqueur de Fehling | Précipité rouge brique | Glucose présent |
+| Liqueur de Fehling (à chaud) | Précipité rouge brique | Sucre réducteur présent (glucose, maltose) |
 
 ## Hygiène et santé
 

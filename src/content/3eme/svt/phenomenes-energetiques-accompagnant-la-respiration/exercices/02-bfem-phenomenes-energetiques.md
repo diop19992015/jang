@@ -28,16 +28,16 @@ La respiration cellulaire se déroule dans le cytoplasme puis dans les mitochond
 |---|---|
 | Durée de l'effort | 60 s |
 | Puissance moyenne développée | 800 W |
-| Masse de glucose dégradée pendant l'effort | 40 g |
+| Masse de glucose dégradée pendant l'effort | 12 g |
 | Température du coureur avant l'effort | 37 °C |
 
 Questions :
 
 1. (2 pts) Recopier l'équation bilan de la respiration cellulaire en identifiant les réactifs et les produits.
 2. (1,5 pt) Indiquer le lieu cellulaire de la réaction et le rôle de l'ATP.
-3. (1,5 pt) Calculer l'énergie totale dépensée pendant l'effort, en donnant l'unité en jouoles.
-4. (2 pt) Expliquer pourquoi la température du coureur augmente légèrement pendant l'effort, en faisant le lien avec l'énergie libérée.
-5. (3 pts) Un camarade affirme : « Pendant la course, le coureur fabrique du dioxyde de carbone qui lui donne de l'énergie. » Corriger cette phrase en reprenant les trois erreurs qu'elle contient.
+3. (1,5 pt) Calculer l'énergie mécanique développée par le coureur pendant l'effort, en joules puis en kilojoules.
+4. (2 pts) Expliquer pourquoi la température du coureur augmente légèrement pendant l'effort, en faisant le lien avec l'énergie libérée (on rappelle qu'une mole de glucose, soit 180 g, libère environ 2 870 kJ).
+5. (3 pts) Un camarade affirme : « Pendant la course, le coureur fabrique du dioxyde de carbone qui lui donne de l'énergie. » Corriger cette phrase en relevant trois erreurs ou oublis.
 
 ## Solution
 
@@ -47,11 +47,11 @@ $$
 \underbrace{\text{C}_6\text{H}_{12}\text{O}_6 + 6\,\text{O}_2}_{\text{réactifs}} \longrightarrow \underbrace{6\,\text{CO}_2 + 6\,\text{H}_2\text{O}}_{\text{produits}} + \text{énergie}
 $$
 
-*(1 pt pour l'équation équilibrée, 0,5 pt pour l'identification correcte des réactifs et des produits.)*
+*(1 pt pour l'équation équilibrée, 1 pt pour l'identification correcte des réactifs et des produits.)*
 
 **2. Lieu et rôle de l'ATP (1,5 pt).**
 
-La respiration cellulaire se déroule dans le **cytoplasme** puis surtout dans les **mitochondries** *(1 pt)*. L'énergie libérée est stockée dans l'**ATP** (adénosine triphosphate), qui la transport et la libère au moment où la cellule en a besoin (contraction musculaire, entretien de la température, synthèses) *(0,5 pt)*.
+La respiration cellulaire se déroule dans le **cytoplasme** puis surtout dans les **mitochondries** *(1 pt)*. L'énergie libérée est stockée dans l'**ATP** (adénosine triphosphate), qui la transporte et la libère au moment où la cellule en a besoin (contraction musculaire, entretien de la température, synthèses) *(0,5 pt)*.
 
 **3. Énergie dépensée (1,5 pt).**
 
@@ -65,14 +65,14 @@ $$
 
 **4. Augmentation de température (2 pts).**
 
-Pendant l'effort, la dégradation du glucose libère de l'énergie *(1 pt)*. Cette énergie n'est pas intégralement stockée en ATP : une partie importante se dissipe sous forme de **chaleur**, qui élève légèrement la température du corps — d'où la sudation qui permet à l'organisme de se refroidir et de maintenir sa température autour de 37 °C *(1 pt)*.
+Pendant l'effort, la dégradation du glucose libère de l'énergie : les $12$ g de glucose libèrent environ $\dfrac{12}{180} \times 2\,870 \approx 190$ kJ, alors que le travail mécanique n'est que de $48$ kJ *(1 pt)*. Cette énergie n'est donc pas entièrement transformée en travail : la plus grande partie (environ les trois quarts) se dissipe sous forme de **chaleur**, qui élève légèrement la température du corps — d'où la sudation qui permet à l'organisme de se refroidir et de maintenir sa température autour de 37 °C *(1 pt)*.
 
 **5. Correction de la phrase (3 pts).**
 
 Les trois erreurs sont :
-1. Le coureur ne **fabrique** pas le CO₂ : le CO₂ est un **produit** (un déchet) de la dégradation du glucose, pas un réactif *(1 pt)*.
-2. Le CO₂ ne **donne pas** d'énergie : c'est le **glucose** (avec le dioxyde de carbone produit et l'eau) qui libère l'énergie ; le CO₂ est ensuite rejeté par les poumons *(1 pt)*.
-3. L'énergie vient de la **dégradation du glucose** lors de la respiration cellulaire, et elle est stockée dans l'**ATP** avant d'être utilisée *(1 pt)*.
+1. Le CO₂ ne **donne pas** d'énergie : c'est un **déchet** de la respiration cellulaire, rejeté par les poumons *(1 pt)*.
+2. L'énergie vient de la **dégradation du glucose** (un réactif), et non du CO₂ (un produit) *(1 pt)*.
+3. La phrase oublie le **dioxygène**, indispensable à la respiration cellulaire, et l'**ATP**, qui stocke l'énergie libérée avant son utilisation par les muscles *(1 pt)*.
 
 Correction complète attendue : « Pendant la course, le coureur **utilise le dioxygène** pour dégrader le glucose ; il **produit** du dioxyde de carbone, qui est un déchet rejeté par les poumons, et l'énergie libérée par la dégradation du glucose est stockée dans l'ATP puis utilisée par ses muscles. »
 

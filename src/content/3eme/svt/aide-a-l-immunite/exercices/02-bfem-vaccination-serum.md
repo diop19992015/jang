@@ -12,7 +12,7 @@ indices:
 
 **Document 1 — Deux situations**
 
-- Situation A : au centre de santé, un nourrisson reçoit la deuxième injection du vaccin DTP.
+- Situation A : au centre de santé, un nourrisson reçoit la deuxième injection du vaccin pentavalent (diphtérie, tétanos, coqueluche, hépatite B, méningite).
 - Situation B : après une morsure de serpent, une victime reçoit une injection de sérum antivénimeux au centre de santé.
 
 **Document 2 — Évolution du taux d'anticorps après une vaccination**
@@ -61,7 +61,7 @@ indices:
 | Innée | **Non spécifique** (commune à tous les germes) | **Absente** | **Peau, muqueuses, phagocytes** |
 | Acquise | **Spécifique** d'un microbe | **Présente** (lymphocytes mémoire) | **Anticorps produits lors du 1er contact** |
 
-(0,5 pt par ligne correctement remplie : ligne innée, ligne acquise, et les quatre cases renseignées de façon cohérente.)
+(1 pt par ligne entièrement juste.)
 
 **4. Rédaction (4 pts).**
 

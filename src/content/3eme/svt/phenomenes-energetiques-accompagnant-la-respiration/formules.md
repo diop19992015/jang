@@ -54,11 +54,11 @@ $$
 | --- | --- |
 | Énergie contenue dans $1$ mole de glucose | $\approx 2\,870$ kJ |
 | Masse molaire du glucose | $180$ g/mol |
-| ATP produits par mole de glucose | $\approx 38$ moles |
+| ATP produits par mole de glucose | $\approx 36$ moles ($38$ dans certains manuels) |
 | Température corporelle entretenue | $\approx 37$ °C |
 
 :::remarque Progressivité
-L'énergie n'est pas libérée d'un coup (cela brûlerait la cellule) : elle l'est **par étapes**, chimie moléculaire après chimie moléculaire, et chaque étape est partiellement récupérée en ATP.
+L'énergie n'est pas libérée d'un coup (cela brûlerait la cellule) : elle l'est **par étapes**, réaction après réaction, et une partie de l'énergie de chaque étape est récupérée en ATP ; le reste devient chaleur.
 :::
 
 ## Devenir de l'énergie
@@ -76,8 +76,8 @@ L'énergie n'est pas libérée d'un coup (cela brûlerait la cellule) : elle l'e
 | | Respiration cellulaire | Fermentation |
 | --- | --- | --- |
 | Oxygène | Présent | Absent |
-| ATP produits | Beaucoup ($\approx 38$) | Peu |
-| Produits | $\text{CO}_2$ + $\text{H}_2\text{O}$ | Acide lactate (ou éthanol) |
+| ATP produits | Beaucoup ($\approx 36$) | Peu ($2$) |
+| Produits | $\text{CO}_2$ + $\text{H}_2\text{O}$ | Acide lactique (muscle) ou alcool + $\text{CO}_2$ (levures) |
 | Quand | Situation normale | Effort intense, manque d'$\text{O}_2$ |
 
 :::erreur Trois erreurs fréquentes

@@ -10,16 +10,9 @@ indices:
 
 ## Énoncé
 
-On donne le tableau suivant, extrait de la fiche d'un laboratoire.
+On rappelle que les hématies portent ou non les antigènes A et B, et que le plasma contient les anticorps dirigés contre les antigènes que l'individu ne possède pas.
 
-| Groupe | Antigènes sur les hématies | Anticorps dans le plasma |
-| --- | --- | --- |
-| A | A | anti-B |
-| B | B | anti-A |
-| AB | A et B | aucun |
-| O | aucun | anti-A et anti-B |
-
-1. Compléter les deux cases manquantes du tableau ci-dessous pour le groupe A et le groupe AB.
+1. Compléter les deux cases manquantes de cet extrait de fiche de laboratoire.
 
 | Groupe | Antigènes sur les hématies | Anticorps dans le plasma |
 | --- | --- | --- |
@@ -49,7 +42,7 @@ Un organisme ne fabrique jamais d'anticorps contre les antigènes qu'il porte d�
 
 **3. Receveur A, donneur O : compatible.**
 
-Le receveur A possède des anticorps **anti-B** dans son plasma. Le donneur O n'a **aucun antigène** sur ses hématies : ni anti-A ni anti-B ne peuvent reconnaître le sang transfusé. Il n'y a donc pas de réaction antigen-anticorps, la transfusion est **compatible**. Le groupe O est d'ailleurs le donneur universel.
+Le receveur A possède des anticorps **anti-B** dans son plasma. Le donneur O n'a **aucun antigène** A ou B sur ses hématies : l'anti-B du receveur ne peut reconnaître aucune hématie transfusée. Il n'y a donc pas de réaction antigène-anticorps, la transfusion est **compatible**. Le groupe O est d'ailleurs le donneur universel.
 
 **4. Receveur O, donneur B : incompatible.**
 

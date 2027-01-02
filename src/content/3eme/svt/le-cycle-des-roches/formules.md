@@ -4,10 +4,10 @@
 | Famille | Processus d'origine | Exemples | On la reconnaît à |
 | --- | --- | --- | --- |
 | Magmatique (plutonique) | refroidissement lent en profondeur | granite, gabbro | gros cristaux entrelacés |
-| Magmatique (volcanique) | refroidissement rapide à la surface | basalte, obsidienne | grains fins ou verre |
+| Magmatique (volcanique) | refroidissement rapide à la surface | basalte, rhyolite, obsidienne | grains fins ou verre |
 | Sédimentaire détritique | dépôt de débris puis cimentation | grès, argilite, argile | grains, strates, fossiles |
 | Sédimentaire biologique | débris d'organismes | calcaire, craie, phosphates | fossiles, calcaire effervescent |
-| Sédimentaire chimique | précipitation | travertin, certaines craies | cristallisation en milieu aquatique |
+| Sédimentaire chimique | précipitation de substances dissoutes | sel gemme, gypse, travertin | cristaux formés dans l'eau |
 | Métamorphique | pression + température à l'état solide | schiste, gneiss, marbre, quartzite | foliation ou gros cristaux |
 :::
 
@@ -23,7 +23,7 @@ Pour classer une roche, pose une seule question : **comment s'est-elle formée ?
 | Magmatique | Sédimentaire | érosion → transport → dépôt → cimentation | surface, énergie solaire |
 | Sédimentaire | Métamorphique | enfouissement + pression + température | dizaines de km de profondeur |
 | Métamorphique | Magmatique (magma) | fusion | très grande profondeur, forte chaleur |
-| Métamorphique / sédimentaire | magmatique (surface) | soulèvement puis érosion | tectonique |
+| Toute roche enfouie | Sédimentaire (nouvelle) | soulèvement puis érosion, transport, dépôt | tectonique puis surface |
 | Magma | roche magmatique | refroidissement | profondeur ou surface |
 :::
 
@@ -44,10 +44,10 @@ Chaque flèche est un **processus** : refroidissement / érosion + cimentation /
 
 | Région | Famille dominante | Roches et sites |
 | --- | --- | --- |
-| Ouest / centre (bassin sédimentaire) | Sédimentaire | craie, marnes, sables, **phosphates de Taïba** |
+| Ouest, centre, nord, Casamance (bassin sédimentaire) | Sédimentaire | calcaires, marnes, sables, **phosphates de Taïba** |
 | Falaises de Popenguine | Sédimentaire (affleurantes) | couches visibles par l'érosion |
-| Est (Kédougou-Kéniéba) | Métamorphique + magmatique | gneiss, schistes, granites, ceintures vertes |
-| Casamance (Mekambo) | Métamorphique | marbre exploité |
+| Sud-est (Kédougou) | Métamorphique + magmatique | schistes, gneiss, marbres, granites, roches vertes |
+| Dakar (Mamelles, presqu'île du Cap-Vert) | Magmatique volcanique | basaltes |
 
 :::formule Reconnaissance rapide d'une roche au terrain
 | Observation | Famille probable |

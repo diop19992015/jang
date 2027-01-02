@@ -18,21 +18,21 @@ $$
 :::formule Structure du néphron
 1. **Glomérule de Malpighi** : peloton de capillaires sanguins (artériole afférente → glomérule → artériole efférente).
 2. **Capsule de Bowman** : entoure le glomérule et reçoit l’urine primitive.
-3. **Tubule urinaire** : tubule contourné proximal → anse de Henlé → tubule contourné distal.
+3. **Tubule urinaire** : tubule contourné proximal → anse de Henle → tubule contourné distal.
 4. **Canal collecteur** → bassinet → uretère.
 :::
 
 :::remarque Deux voies distinctes
-Le sang suit : artériole afférente → glomérule → artériole efférente → capillaires péritybulaires. L’urine suit : glomérule → capsule de Bowman → tubule → canal collecteur. Les deux se croisent mais ne se mélangent pas.
+Le sang suit : artériole afférente → glomérule → artériole efférente → capillaires péritubulaires. L’urine suit : capsule de Bowman → tubule → canal collecteur → bassinet → uretère. Les deux se croisent mais ne se mélangent pas.
 :::
 
 ## Les trois étapes de la formation de l’urine
 
 | Étape | Direction | Produit | Détail |
 | --- | --- | --- | --- |
-| 1. Filtration | sang → capsule de Bowman | urine **primitive** | pression du sang ; tout le petit passe (glucose, eau, urée, sels) |
-| 2. Réabsorption | tubule → sang | — | glucose et acides aminés : 100 % ; eau : ≈ 99 % ; sels : une partie |
-| 3. Sécrétion | sang → tubule | urine **définitive** | ions, médicaments, excès d’H⁺ ajoutés |
+| 1. Filtration | sang → capsule de Bowman | urine **primitive** | pression du sang ; les petites molécules passent (glucose, eau, urée, sels), pas les protéines ni les cellules |
+| 2. Réabsorption | tubule → sang | — | glucose et acides aminés : 100 % ; eau : ≈ 99 % ; sels : selon les besoins ; urée : en partie |
+| 3. Sécrétion | sang → tubule | urine **définitive** (après réabsorption et sécrétion) | ions, médicaments, excès d’H⁺ ajoutés |
 
 :::formule Bilan
 $$
@@ -44,8 +44,9 @@ L’urine définitive contient : eau, urée, acide urique, sels minéraux en exc
 
 ## Composition comparative
 
-| Substance | Sang | Urine primitive | Urine définitive |
+| Substance | Plasma | Urine primitive | Urine définitive |
 | --- | --- | --- | --- |
+| Protéines | présentes | **absentes** (non filtrées) | absentes |
 | Eau | présente | présente | présente (en moindre quantité) |
 | Glucose | présent | présent | **absent** (réabsorbé) |
 | Acides aminés | présents | présents | absents (réabsorbés) |
@@ -81,7 +82,7 @@ $$
 
 | Observation | Interprétation |
 | --- | --- |
-| Glucose dans les urines (glycosurie) | diabète : seuil de réabsorption dépassé |
+| Glucose dans les urines (glycosurie) | glycémie au-dessus du seuil rénal (environ $1{,}8$ g/L) : signe de diabète |
 | Protéines dans les urines (albuminurie) | atteinte du filtre rénal : consulter |
 | Urine foncée et peu abondante | déshydratation : boire davantage |
 | Albuminurie + hypertension | maladie rénale chronique |

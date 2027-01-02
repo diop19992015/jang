@@ -5,9 +5,10 @@
 | --- | --- | --- |
 | Croûte | roche solide | $5$ à $70$ km |
 | Lithosphère | croûte + manteau supérieur solides | $\approx 100$ km |
-| Asthénosphère | manteau ductile, en mouvement lent | plusieurs centaines de km |
-| Noyau externe | métal liquide (nickel-fer) | $\approx 2200$ km |
-| Noyau interne | métal solide | $\approx 1300$ km |
+| Asthénosphère | partie ductile du manteau, en mouvement lent | plusieurs centaines de km |
+| Manteau (en tout) | roche solide, chaude | jusqu'à $\approx 2900$ km de profondeur |
+| Noyau externe | métal liquide (fer et nickel) | $\approx 2200$ km |
+| Noyau interne (graine) | métal solide | rayon $\approx 1200$ km |
 :::
 
 :::remarque Rôle de l'asthénosphère
@@ -32,7 +33,7 @@ Couche ductile (« pâteuse ») sur laquelle les plaques lithosphériques glisse
 | Frontière | Mouvement | Relief et phénomènes |
 | --- | --- | --- |
 | Dorsale (divergente) | les plaques s'écartent | chaîne sous-marine, fissures, volcanisme de fissure, création de croûte |
-| Subduction (convergente) | une plaque plonge sous l'autre | fossée profonde, arc volcanique, séismes profonds, destruction de croûte |
+| Subduction (convergente) | une plaque plonge sous l'autre | fosse profonde, chaîne volcanique, séismes profonds, destruction de lithosphère |
 | Faille transformante | glissement horizontal | séismes superficiels, ni création ni destruction |
 :::
 
@@ -40,11 +41,11 @@ Couche ductile (« pâteuse ») sur laquelle les plaques lithosphériques glisse
 $$
 \text{divergence} \to \text{dorsale} \qquad
 \text{convergence} \to \text{subduction} \qquad
-\text{couplage} \to \text{faille transformante}
+\text{coulissage} \to \text{faille transformante}
 $$
 :::
 
-## Sismes et volcans
+## Séismes et volcans
 
 :::formule Zones actives
 | Zone | Type de frontière | Exemples |
@@ -56,7 +57,7 @@ $$
 :::
 
 :::remarque Cas du Sénégal
-Intérieur de la plaque africaine : séismes rares et faibles, aucun volcan actif. Le pays est une **marge passive** avec un grand **bassin sédimentaire** (phosphates de Taïba).
+Intérieur de la plaque africaine : séismes rares et faibles, aucun volcan actif (les Mamelles de Dakar sont des volcans éteints). Le pays est une **marge passive** avec un grand **bassin sédimentaire** (phosphates de Taïba).
 :::
 
 ## Dérive des continents (Wegener, 1912)
@@ -73,12 +74,12 @@ Intérieur de la plaque africaine : séismes rares et faibles, aucun volcan acti
 
 :::formule Le supercontinent
 $$
-\text{Pangée} \xrightarrow{\text{écartement}} \text{Laurasia} + \text{Gondwana} \xrightarrow{\text{ encore}} \text{continents actuels}
+\text{Pangée} \xrightarrow{\text{fragmentation}} \text{Laurasie (nord)} + \text{Gondwana (sud)} \xrightarrow{\text{fragmentation}} \text{continents actuels}
 $$
 :::
 
 :::remarque Reproche à Wegener
-Il ne connaissait pas le **mécanisme** : on a dû attendre la découverte de l'asthénosphère et des courants de convection pour accepter son hypothèse.
+Il ne connaissait pas le **mécanisme** : on a dû attendre l'exploration des fonds océaniques (années $1960$), puis la compréhension de l'asthénosphère et des courants de convection, pour accepter son idée.
 :::
 
 ## Le moteur : les courants de convection
@@ -94,7 +95,7 @@ $$
 \text{création aux dorsales} \to \text{transport} \to \text{destruction aux zones de subduction}
 $$
 
-Le volume de lithosphère reste constant : c'est un cycle permanent.
+Il se détruit autant de lithosphère qu'il s'en crée : c'est un cycle permanent.
 :::
 
 ## Repères sénégalais

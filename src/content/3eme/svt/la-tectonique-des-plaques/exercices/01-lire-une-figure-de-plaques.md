@@ -5,12 +5,12 @@ type: entrainement
 indices:
   - Regarde le sens des flèches tracées de part et d'autre de la frontière.
   - Une plaque qui plonge vers le bas = subduction ; deux plaques qui s'écartent = dorsale.
-  - Rappele-toi où se concentrent les séismes et les volcans actifs.
+  - Rappelle-toi où se concentrent les séismes et les volcans actifs.
 ---
 
 ## Énoncé
 
-La figure ci-dessous représente trois frontières de plaques observées sur Terre.
+On décrit trois frontières de plaques observées sur Terre.
 
 - **Situation A** : deux plaques s'écartent ; du magma remonte et forme une chaîne de montagnes sous la mer.
 - **Situation B** : une plaque océanique plonge sous une plaque continentale ; on observe une fosse très profonde et une chaîne volcanique.
@@ -28,17 +28,17 @@ La figure ci-dessous représente trois frontières de plaques observées sur Ter
 
 - Situation **A** : frontière **divergente**, c'est une **dorsale océanique**.
 - Situation **B** : frontière **convergente**, c'est une **zone de subduction**.
-- Situation **C** : frontière avec glissement horizontal, ce sont des **failles transformantes**.
+- Situation **C** : frontière avec glissement horizontal, c'est une **faille transformante**.
 
 **2. Bilan de la lithosphère.**
 
 - **A (dorsale)** : la lithosphère est **créée** — le magma remonte, refroidit et forme une nouvelle croûte océanique.
 - **B (subduction)** : la lithosphère est **détruite** — la plaque océanique plonge dans le manteau et se fait recouvrir.
-- **C (faille transformante)** : la lithosphère est ni créée ni détruite, elle est simplement **déplacée** latéralement.
+- **C (faille transformante)** : la lithosphère n'est ni créée ni détruite, elle est simplement **déplacée** latéralement.
 
 **3. Volcanisme.**
 
-C'est en **situation B** (subduction) que l'on observe un volcanisme de type arqué. Explication : la plaque océanique plonge dans le manteau, où la chaleur et la pression font fondre une partie du matériel rocheux. Ce magma, plus léger que la roche environnante, remonte à la surface et forme une chaîne volcanique (exemple : les Andes). En situation A, il y a aussi du volcanisme, mais il est de fissure et sous-marin.
+C'est en **situation B** (subduction) que l'on observe une chaîne de volcans sur le continent. Explication : la plaque océanique qui plonge dans le manteau libère de l'eau, qui fait fondre une partie des roches chaudes du manteau situé au-dessus. Ce magma, plus léger que la roche environnante, remonte à la surface et forme une chaîne volcanique (exemple : les Andes). En situation A, il y a aussi du volcanisme, mais il est de fissure et sous-marin.
 
 **4. Position du Sénégal.**
 

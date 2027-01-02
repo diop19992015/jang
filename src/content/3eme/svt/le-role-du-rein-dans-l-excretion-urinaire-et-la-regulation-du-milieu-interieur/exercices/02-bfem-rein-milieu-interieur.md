@@ -51,7 +51,7 @@ Artériole afférente → [ A ] → Artériole efférente → capillaires péri-
 
 **2. L’étape en C (1,5 pt).**
 
-Au niveau du tubule se déroule la **réabsorption** : les substances utiles (glucose, eau, acides aminés, sels) passent du **tubule vers le sang** des capillaires péritybulaires. Sens de passage : tubule → sang (et non sang → tubule).
+Au niveau du tubule se déroule la **réabsorption** : les substances utiles (glucose, eau, acides aminés, sels) passent du **tubule vers le sang** des capillaires péritubulaires. Sens de passage : tubule → sang (et non sang → tubule).
 
 **3. Absence de glucose (1,5 pt).**
 
@@ -60,7 +60,7 @@ Le glucose est bien filtré : il se trouve dans l’urine primitive (0,5 pt). Ma
 **4. Urine de l’élève M (1,5 pt + 1,5 pt).**
 
 - Interprétation : la présence de **glucose** (glycosurie) est **anormale** : le seuil de réabsorption du tubule est dépassé, ce qui traduit une glycémie élevée, signe possible de **diabète** (1 pt). Le volume d’urine supérieur (2,2 L) est lié à l’effet d’entraînement de l’eau par le glucose non réabsorbé (0,5 pt).
-- Conseil : ne pas s’alarmer en silence, mais **consulter rapidement** un professionnel de santé pour une prise de sang (glycémie à jeun), adopter une alimentation équilibrée, réduire les sucres rapides et faire de l’activité physique régulière (1,5 pt).
+- Conseil : **consulter rapidement** un professionnel de santé pour une prise de sang (glycémie à jeun), adopter une alimentation équilibrée, réduire les sucres rapides et faire de l’activité physique régulière (1,5 pt).
 
 **Complément : document 3 et ADH (non noté).**
 

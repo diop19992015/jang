@@ -25,8 +25,8 @@ objectifs:
 | Type | Apport | Exemple | Durée |
 | --- | --- | --- | --- |
 | Naturelle active | Infection guérie | Avoir eu la rougeole | Longue |
-| Naturelle passive | Anticorps maternels | IgG, lait maternel | Quelques semaines |
-| Artificielle active | **Antigène** (vaccin) | Vaccination EPI | Longue, avec rappel |
+| Naturelle passive | Anticorps maternels | Placenta, lait maternel | Quelques mois |
+| Artificielle active | **Antigène** (vaccin) | Vaccination PEV | Longue, avec rappel |
 | Artificielle passive | **Anticorps** (sérum) | Sérum antitétanique | Immédiate mais brève |
 :::
 
@@ -76,5 +76,5 @@ Le **sérum** apporte des **anticorps** → immunisation **passive**, immédiate
 - **Rappel** : nouvelle injection qui renforce et prolonge la réponse après la vaccination.
 - **Sérothérapie** : injection d'anticorps prêts à l'emploi (immunisation passive).
 - **Sérum** : liquide contenant les anticorps d'un organisme immunisé.
-- **EPI** : Programme élargi de vaccination, au Sénégal.
+- **PEV** : Programme élargi de vaccination, au Sénégal.
 - **Antibiotique** : molécule qui tue ou bloque les bactéries, sans effet sur les virus.

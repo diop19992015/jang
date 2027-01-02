@@ -8,7 +8,7 @@ demo: false
 Que se passe-t-il au niveau d'une dorsale océanique ?
 
 - [ ] Une plaque plonge sous une autre et disparaît dans le manteau
-- [x] Deux plaques s'écartent et le magma remplace la roche détruite
+- [x] Deux plaques s'écartent et du magma remonte pour former une nouvelle lithosphère
 - [ ] Deux plaques glissent l'une le long de l'autre
 - [ ] Les continents cessent de bouger
 
@@ -178,3 +178,47 @@ Pourquoi parle-t-on de « ceinture de feu » autour du Pacifique ?
 - [ ] Parce que le Soleil s'y lève.
 
 > Le Pacifique est entouré de zones de subduction : volcans et séismes y sont très nombreux.
+
+## Question
+
+Comment s'est formée la chaîne de l'Himalaya ?
+
+- [ ] Par l'écartement de deux plaques au milieu d'un océan
+- [x] Par la collision de la plaque indienne avec la plaque eurasienne
+- [ ] Par l'éruption d'un seul énorme volcan
+- [ ] Par le dépôt de sable apporté par le vent
+
+> Quand deux continents se rencontrent, aucun ne plonge facilement : les roches se plissent et s'empilent, formant une chaîne de montagnes. L'Inde continue de pousser vers le nord.
+
+## Question
+
+Les Mamelles, à Dakar, sont d'anciens volcans. Comment peut-on les qualifier aujourd'hui ?
+
+- [ ] De volcans très actifs, comme ceux du Japon
+- [x] De volcans éteints : le Sénégal n'a plus de volcan actif
+- [ ] De dorsale océanique
+- [ ] De zone de subduction
+
+> L'activité volcanique de la presqu'île du Cap-Vert est terminée. Le Sénégal, à l'intérieur de la plaque africaine, n'a aujourd'hui aucun volcan actif.
+
+## Question
+
+Comment s'appelle le creux très profond qui se forme là où une plaque océanique plonge sous une autre ?
+
+- [ ] Une dorsale
+- [ ] Un rift
+- [x] Une fosse océanique
+- [ ] Une faille transformante
+
+> La fosse océanique marque l'entrée de la subduction. La fosse des Mariannes, dans le Pacifique, dépasse $10\,000$ m de profondeur.
+
+## Question
+
+Quelle découverte des années $1960$ a permis d'accepter l'idée de Wegener ?
+
+- [ ] La découverte des dinosaures
+- [x] L'étude des fonds océaniques : le plancher est d'autant plus jeune qu'il est proche de la dorsale
+- [ ] L'invention du téléphone
+- [ ] La découverte de l'oxygène
+
+> Des roches de plus en plus âgées de part et d'autre de la dorsale montrent que le plancher océanique se forme à la dorsale puis s'en éloigne : l'océan s'ouvre et les plaques bougent.

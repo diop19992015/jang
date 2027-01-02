@@ -178,3 +178,47 @@ Quel aspect caractérise un gneiss ?
 - [ ] Une texture de sable meuble.
 
 > Le gneiss est folié : ses minéraux sont rassemblés en lits clairs (quartz, feldspath) et sombres (micas).
+
+## Question
+
+Parmi ces roches métamorphiques, laquelle n'est **pas** foliée (elle est massive) ?
+
+- [ ] Le schiste
+- [ ] Le gneiss
+- [ ] L'ardoise
+- [x] Le marbre
+
+> Schiste, gneiss et ardoise ont des plans parallèles (foliation). Le marbre et la quartzite sont massifs : leurs minéraux ne sont pas alignés.
+
+## Question
+
+Comment appelle-t-on une roche qui a commencé à fondre, stade le plus intense du métamorphisme ?
+
+- [ ] Un basalte
+- [x] Une migmatite
+- [ ] Un calcaire
+- [ ] Une argile
+
+> La migmatite mêle des parties restées solides (aspect de gneiss) et des parties qui ont fondu. Si la fusion est complète, on obtient un magma.
+
+## Question
+
+En profondeur, de combien la température augmente-t-elle environ par kilomètre dans la croûte ?
+
+- [ ] $1$ °C
+- [x] $30$ °C
+- [ ] $300$ °C
+- [ ] Elle diminue.
+
+> C'est le gradient géothermique, environ $30$ °C par kilomètre : à $20$ km de profondeur, il fait déjà plus de $600$ °C, assez pour transformer les roches.
+
+## Question
+
+Dans quelle région du Sénégal affleurent des roches métamorphiques très anciennes ?
+
+- [ ] Sur la presqu'île du Cap-Vert
+- [ ] Dans la vallée du fleuve, près de Saint-Louis
+- [x] Dans le sud-est, région de Kédougou
+- [ ] Dans la région de Kaolack
+
+> Le socle précambrien (environ $2$ milliards d'années) affleure dans la région de Kédougou : schistes, gneiss, granites, roches vertes. Le reste du pays est couvert par le bassin sédimentaire.

@@ -22,15 +22,26 @@ L'œil est un organe sphérique protégé dans l'orbite du crâne. La lumière l
 :::formule Les parties de l'œil
 | Partie | Rôle |
 | --- | --- |
-| **Cornea** | Première surface transparente, commence la réfraction |
+| **Sclérotique** | Enveloppe blanche et résistante (le « blanc de l'œil ») qui protège l'œil |
+| **Cornée** | Partie avant transparente de la sclérotique, commence la réfraction |
 | **Humeur aqueuse** | Milieu transparent entre cornée et cristallin |
 | **Iris** | Diaphragme coloré qui règle la taille de la pupille |
 | **Pupille** | Trou central par lequel entre la lumière |
 | **Cristallin** | Lentille souple qui fait la mise au point (accommodation) |
 | **Corps vitré** | Gel transparent qui maintient l'œil gonflé |
-| **Rétine** | Écran qui reçoit l'image (cellules visuelles) |
+| **Choroïde** | Couche noire riche en vaisseaux sanguins, qui nourrit l'œil et absorbe la lumière en trop |
+| **Rétine** | Écran qui reçoit l'image et contient les cellules visuelles |
 | **Nerf optique** | Transporte le message visuel vers le cerveau |
 | **Muscles droits** | Tournent l'œil dans l'orbite |
+:::
+
+:::remarque Les cellules visuelles de la rétine
+La rétine contient deux sortes de cellules sensibles à la lumière :
+
+- les **cônes**, qui fonctionnent en pleine lumière et permettent de voir les **couleurs** et les détails ; ils sont très nombreux dans la **tache jaune**, au centre de la rétine, où la vision est la plus nette ;
+- les **bâtonnets**, très sensibles, qui permettent de voir **en faible lumière**, mais sans couleurs.
+
+À l'endroit où le nerf optique quitte l'œil, il n'y a aucune cellule visuelle : c'est la **tache aveugle** (ou point aveugle).
 :::
 
 :::definition Acuité visuelle
@@ -38,7 +49,7 @@ L'**acuité visuelle** mesure la capacité de l'œil à distinguer deux points t
 :::
 
 :::definition Périmètre (champ visuel)
-Le **périmètre** est l'ensemble des points que l'œil voit **sans bouger**. Chez une personne normale, il dépasse $180°$ de côté : on voit donc latéralement sans tourner la tête.
+Le **champ visuel** est l'ensemble des points que l'on voit en regardant droit devant soi, **sans bouger les yeux ni la tête**. On le mesure avec un appareil appelé **périmètre** ; dans les exercices, le mot désigne souvent le champ visuel lui-même. Avec les deux yeux, il dépasse $180°$ dans le sens horizontal : on voit donc sur les côtés sans tourner la tête.
 :::
 
 :::erreur Attention
@@ -51,9 +62,11 @@ Ne confondez pas **acuité** (netteté de la vision : on voit bien ou mal) et **
 $$
 \text{lumière} \to \text{cornée} \to \text{pupille} \to \text{cristallin} \to \text{corps vitré} \to \text{rétine}
 $$
+
+Entre la cornée et le cristallin, la lumière traverse aussi l'**humeur aqueuse**, au milieu de laquelle se trouve la pupille.
 :::
 
-L'image se forme sur la **rétine**. Elle est :
+L'image se forme sur la **rétine**. C'est une image **réelle**. Elle est :
 
 - **inversée** (tête en bas) ;
 - **renversée** (gauche à droite) ;
@@ -62,13 +75,13 @@ L'image se forme sur la **rétine**. Elle est :
 Le cerveau, lui, ré-interprète l'image : nous voyons donc le monde « à l'endroit ».
 
 :::methode Comment l'œil se met au point
-1. L'objet est **loin** : le cristallin est **plat** (faible courbure), l'image se forme sur la rétine.
+1. L'objet est **loin** : le cristallin est **peu bombé** (faible courbure), l'image se forme sur la rétine sans effort.
 2. L'objet est **proche** : le cristallin se **bombe** (il s'épaissit grâce aux muscles ciliaires), la réfraction augmente et l'image reste nette sur la rétine.
-3. Ce réglage automatique s'appelle l'**accommodation**. Il est fatiguant de lire de très près longtemps : d'où les pauses recommandées.
+3. Ce réglage automatique s'appelle l'**accommodation**. Lire de très près pendant longtemps est fatigant : d'où les pauses recommandées.
 :::
 
 :::remarque Un appareil photo dans l'œil
-La comparaison est classique : la cornée et le cristallin jouent le rôle de l'objectif, la pupille de l'ouverture (diaphragme), la rétine du capteur (pellicule). La différence : l'œil **bouge son cristallin** pour faire la mise au point, l'appareil photo avance ses lentilles.
+La comparaison est classique : la cornée et le cristallin jouent le rôle de l'objectif, la pupille de l'ouverture (diaphragme), la rétine du capteur (pellicule). La différence : pour faire la mise au point, l'œil **change la courbure de son cristallin**, alors que l'appareil photo déplace ses lentilles.
 :::
 
 ## Défauts de la vision et leur correction
@@ -108,7 +121,7 @@ La **presbytie** apparaît avec l'âge (vers $45$-$50$ ans) : le cristallin perd
 :::
 
 :::piege Le piège du BFEM
-« Myope = il voit flou **loin** » et « hypermétrope = il voit flou **près** ». Un truc simple : le **M** de myopie, c'est **M**oins loin ; l'**H** d'hypermétropie se corrige avec un verre **H**aut (plus épais sur les bords). Dessine toujours l'image devant ou derrière la rétine avant de choisir le verre.
+« Myope = il voit flou **de loin** » et « hypermétrope = il voit flou **de près** ». L'œil myope est **trop convergent** : on lui donne un verre **divergent** (plus mince au centre). L'œil hypermétrope n'est **pas assez convergent** : on lui donne un verre **convergent** (plus épais au centre). Dessine toujours l'image devant ou derrière la rétine avant de choisir le verre.
 :::
 
 ### D'autres défauts courants
@@ -128,7 +141,7 @@ Le dépistage de la vue est proposé gratuitement lors de nombreuses campagnes d
 - Faire des **pauses** toutes les $20$ à $30$ minutes quand on regarde de près ou un écran.
 - Ne pas fixer le **soleil** ni les sources lumineuses vives.
 - Se faire **contrôler la vue** dès que le texte devient flou.
-- Une alimentation riche en **vitamine A** (carottes, mangues, lait, œufs) protège la rétine.
+- Une alimentation riche en **vitamine A** (carottes, mangues, patates douces, lait, œufs) est nécessaire au fonctionnement de la rétine : son manque entraîne une mauvaise vision la nuit (**héméralopie**).
 - Ne pas partager les **serviettes** pour éviter les infections (conjonctivite), fréquentes en saison chaude.
 
 :::remarque Écrans et lumière bleue
@@ -145,8 +158,9 @@ Les longues heures devant un téléphone réduisent le clignement des paupières
 
 ## Ce qu'il faut retenir
 
+- Enveloppes de l'œil : sclérotique (avec la cornée), choroïde, rétine ; la rétine contient les cônes (couleurs, pleine lumière) et les bâtonnets (faible lumière).
 - Lumière : cornée → pupille → cristallin → corps vitré → rétine.
-- L'image sur la rétine est **inversée, renversée et réduite** ; le cerveau la redresse.
+- L'image sur la rétine est **réelle, inversée, renversée et réduite** ; le cerveau la redresse.
 - L'**accommodation** : le cristallin se bombe pour les objets proches.
 - **Acuité visuelle** : netteté ($10/10$ = normal) ; **périmètre** : étendue du champ visuel.
 - **Myopie** : image devant la rétine, verres **divergents**.

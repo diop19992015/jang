@@ -26,15 +26,15 @@ Toutes les roches de la Terre se classent en trois familles, selon leur **mode d
 :::
 
 :::definition Magmatique
-Une roche **magmatique** est née du **refroidissement** d'un magma ou de laves. Elle peut se former en profondeur (**plutonique** : granite) ou à la surface (**volcanique** : basalte).
+Une roche **magmatique** est née du **refroidissement** d'un magma ou d'une lave. Elle peut se former en profondeur (**plutonique** : granite, gabbro) ou à la surface (**volcanique** : basalte, rhyolite).
 :::
 
 :::definition Sédimentaire
-Une roche **sédimentaire** se forme par l'accumulation de **débris** (sables, argiles, débris d'organismes, précipités chimiques) en couches, puis par leur **cimentation** (diagenèse). Elle se trouve en **couches horizontales** et peut contenir des **fossiles**.
+Une roche **sédimentaire** se forme par l'accumulation de **débris** (sables, argiles, débris d'organismes, précipités chimiques) en couches, puis par leur **cimentation** (diagenèse). Elle se dépose en **couches** (d'abord horizontales) et peut contenir des **fossiles**.
 :::
 
 :::exemple Roches sédimentaires au Sénégal
-Le **bassin sédimentaire sénégalais** en est un bel exemple : craie et marnes du Crétacé, sables du Tertiaire, et surtout les **phosphates de Taïba**, roche sédimentaire chimique extraite pour l'engrais. Les falaises, comme celles de **Popenguine**, mettent ces couches en évidence.
+Le **bassin sédimentaire sénégalais** en est un bel exemple : calcaires et marnes, sables, et surtout les **phosphates de Taïba**, roche sédimentaire d'origine chimique et biologique extraite pour fabriquer des engrais. Les falaises, comme celles de **Popenguine**, mettent ces couches en évidence.
 :::
 
 :::erreur Ne pas confondre origine et famille
@@ -54,8 +54,10 @@ $$
 $$
 :::
 
-:::remarque Le granite et le basalte sont « frères »
-Ils peuvent avoir la **même composition** : c'est la **vitesse de refroidissement** qui change. Lent en profondeur → cristaux gros (granite) ; rapide en surface → cristaux microscopiques (basalte).
+:::remarque La vitesse de refroidissement fait la taille des cristaux
+Lent en profondeur → cristaux gros, visibles à l'œil nu (roche **plutonique** : granite, gabbro) ; rapide en surface → cristaux microscopiques, parfois du verre (roche **volcanique** : basalte, rhyolite).
+
+Attention : le granite et le basalte n'ont **pas** la même composition. Le granite, clair, est riche en quartz ; le basalte, sombre, n'en contient pas. La roche volcanique de même composition que le granite est la **rhyolite** ; la roche plutonique de même composition que le basalte est le **gabbro**.
 :::
 
 ### Les roches sédimentaires
@@ -68,7 +70,7 @@ $$
 
 :::methode Reconnaître une roche sédimentaire
 1. Elle est en **couches** (strates).
-2. Elle peut contenir des **fossiles** (la roche sédimentaire est la seule famille à en garder).
+2. Elle peut contenir des **fossiles** (en pratique, on ne les trouve que dans les roches sédimentaires : le métamorphisme les détruit ou les déforme fortement).
 3. On y voit parfois des **grains** encore visibles (grès) ou des structures de dépôt (ripples).
 :::
 
@@ -120,7 +122,7 @@ Deux grandes forces alimentent le cycle : l'**énergie interne** de la Terre (ch
 :::
 
 :::piege Le cycle n'a pas d'ordre imposé
-Il n'y a **pas de début ni de fin** : on peut passer d'une famille à l'autre dans un sens ou dans l'autre. Une roche sédimentaire peut redevenir sédimentaire après un nouveau cycle d'érosion. Le schéma est une **boucle**, pas une ligne droite.
+Il n'y a **pas de début ni de fin**, et il existe des raccourcis : une roche magmatique peut être enfouie et devenir métamorphique sans passer par les sédiments ; une roche sédimentaire soulevée peut être érodée et redonner une nouvelle roche sédimentaire. Le schéma est une **boucle** avec plusieurs chemins, pas une ligne droite.
 :::
 
 :::erreur Les erreurs qui coûtent des points
@@ -132,9 +134,10 @@ Il n'y a **pas de début ni de fin** : on peut passer d'une famille à l'autre d
 
 ## Le cycle des roches au Sénégal
 
-- À l'**ouest et au centre** : l'ancienne mer a déposé des couches de sédiments → roches **sédimentaires** (craie, marnes, sables, phosphates de Taïba).
-- À l'**est** (Kédougou) et en **Casamance** : le socle ancien montre des roches **métamorphiques** (gneiss, schistes, marbre de Mekambo) et des roches **magmatiques** anciennes (granites, ceintures vertes).
-- Ces roches témoignent d'un **cycle complet** vieille de plusieurs centaines de millions d'années : dépôt → enfouissement → métamorphisme → soulèvement → érosion.
+- Sur la **plus grande partie du pays** (ouest, centre, nord et Casamance) : la mer a déposé des couches de sédiments → roches **sédimentaires** (calcaires, marnes, sables, phosphates de Taïba).
+- Au **sud-est** (région de Kédougou) : le socle ancien montre des roches **métamorphiques** (schistes, gneiss, marbres) et des roches **magmatiques** (granites, roches vertes).
+- Ces roches du socle, vieilles d'environ $2$ milliards d'années, témoignent d'un **cycle complet** : dépôt → enfouissement → métamorphisme et magmatisme → soulèvement → érosion.
+- À **Dakar**, les **Mamelles** et les roches de la presqu'île du Cap-Vert sont des roches **volcaniques** (basaltes) plus récentes.
 
 :::exemple Les falaises de Popenguine
 Les falaises de Popenguine (Petite-Côte) sont un lieu privilégié : l'érosion marine découpe les couches sédimentaires du bassin sénégalais et met à nu des roches de différentes époques, comme des pages d'un livre géologique empilées. C'est le cycle sédimentaire en action, visible à ciel ouvert.
@@ -143,7 +146,7 @@ Les falaises de Popenguine (Petite-Côte) sont un lieu privilégié : l'érosion
 ## Ce qu'il faut retenir
 
 - Trois familles : **magmatiques** (refroidissement du magma), **sédimentaires** (dépôt + cimentation), **métamorphiques** (transformation à l'état solide).
-- Seules les roches **sédimentaires** contiennent des **fossiles** et sont en **couches**.
+- Les **fossiles** et les **couches** sont des caractères des roches **sédimentaires**.
 - Le cycle des roches est une **boucle sans début ni fin**, entretenue par l'**énergie interne** (tectonique, magmatisme) et l'**énergie solaire** (érosion).
 - Enchaînements à maîtriser : magma → granite ; érosion → sédiment ; enfouissement → métamorphisme ; fusion → magma.
-- Au Sénégal : bassin sédimentaire (phosphates de Taïba, falaises de Popenguine) à l'ouest, socle métamorphique et magmatique ancien à l'est.
+- Au Sénégal : bassin sédimentaire (phosphates de Taïba, falaises de Popenguine) sur la plus grande partie du pays, socle métamorphique et magmatique ancien au sud-est (Kédougou), roches volcaniques à Dakar.

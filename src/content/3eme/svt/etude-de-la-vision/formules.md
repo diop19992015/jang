@@ -8,13 +8,15 @@ $$
 
 | Partie | Nature | Rôle |
 | --- | --- | --- |
-| Cornée | Membrane transparente | Première réfraction |
+| Sclérotique | Enveloppe blanche, résistante | Protection de l'œil |
+| Cornée | Partie avant transparente de la sclérotique | Première réfraction |
 | Humeur aqueuse | Liquide transparent | Milieu de transmission |
 | Iris | Membrane colorée | Règle la pupille (diaphragme) |
 | Pupille | Ouverture | Fait entrer la lumière |
 | Cristallin | Lentille souple | Mise au point (accommodation) |
 | Corps vitré | Gel transparent | Maintien de la forme de l'œil |
-| Rétine | Tissu sensible | Reçoit l'image, cellules visuelles |
+| Choroïde | Couche noire, vascularisée | Nourrit l'œil, absorbe la lumière en trop |
+| Rétine | Tissu sensible | Reçoit l'image ; cônes (couleurs) et bâtonnets (faible lumière) |
 | Nerf optique | Nerf | Message visuel → cerveau |
 | Muscles droits | Muscles | Déplacement de l'œil |
 
@@ -29,7 +31,7 @@ $$
 :::
 
 :::formule Périmètre (champ visuel)
-Ensemble des points perçus **sans tourner la tête** : plus de $180°$ de côté chez une personne normale. Mesuré au périmètre, utile pour le dépistage du glaucome.
+Ensemble des points perçus **sans bouger les yeux ni la tête** : plus de $180°$ à l'horizontale avec les deux yeux. Mesuré avec un appareil appelé périmètre, utile pour le dépistage du glaucome.
 :::
 
 :::remarque Acuité ≠ périmètre
@@ -45,7 +47,7 @@ L'acuité mesure la **netteté** ; le périmètre mesure l'**étendue** du champ
 | Réduite | Plus petite que l'objet |
 
 :::formule Accommodation du cristallin
-- Objet **loin** → muscles relâchés, cristallin **plat**, image nette.
+- Objet **loin** → muscles ciliaires relâchés, cristallin **peu bombé**, image nette.
 - Objet **proche** → muscles ciliaires contractés, cristallin **bombé**, image nette.
 :::
 
@@ -80,5 +82,5 @@ Image **devant** la rétine (œil trop convergent) → il faut **repousser** l'i
 - Pause toutes les $20$-$30$ minutes pour les yeux (règle $20$-$20$-$20$ : toutes les $20$ min, voir à $6$ m pendant $20$ s).
 - Ne pas fixer le soleil.
 - Contrôle médical dès la baisse de l'acuité.
-- Vitamine A : carottes, mangues, lait, œufs.
+- Vitamine A : carottes, mangues, patates douces, lait, œufs (son manque provoque une mauvaise vision la nuit).
 - Serviettes individuelles pour éviter la conjonctivite.

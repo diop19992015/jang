@@ -43,7 +43,7 @@ Le tube B est un **témoin**. Il contient de l'eau au lieu de salive, mais il es
 
 **2. Interprétation du tube A.**
 
-L'eau iodée donne une coloration **jaune-orangé** : l'amidon n'est plus présent. La salive contient donc une enzyme, l'**amylase salivaire**, qui a digéré l'amidon en maltose puis en glucose.
+L'eau iodée donne une coloration **jaune-orangé** : l'amidon n'est plus présent. La salive contient donc une enzyme, l'**amylase salivaire**, qui a transformé l'amidon en maltose. (On pourrait le vérifier avec la liqueur de Fehling : précipité rouge brique à chaud.)
 
 **3. Interprétation du tube C.**
 

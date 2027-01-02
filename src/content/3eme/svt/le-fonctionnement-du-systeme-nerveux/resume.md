@@ -24,7 +24,7 @@ $$
 $$
 - **Dendrites** : reçoivent le message.
 - **Axone** : le conduit (gaine de myéline = isolation, vitesse).
-- Trois types : **sensitif** (récepteur → centre), **moteur** (centre → effecteur), **interneurone** (synapses).
+- Trois types : **sensitif** (récepteur → centre), **moteur** (centre → effecteur), **interneurone** (relie les neurones dans les centres).
 :::
 
 :::formule Le message nerveux
@@ -79,4 +79,4 @@ Réponse **innée, involontaire, automatique et rapide** : le cerveau n'intervie
 - **Effecteur** : muscle ou glande qui exécute la réponse.
 - **Encéphale** : cerveau + cervelet + bulbe rachidien (dans la boîte crânienne).
 - **Cortex** : surface plissée du cerveau, siège des aires fonctionnelles.
-- **Latéralisation** : spécialisation d'un hémisphère (langage à gauche chez le droitier).
+- **Latéralisation** : spécialisation d'un hémisphère (le langage surtout à gauche chez la plupart des personnes) ; chaque hémisphère commande le côté opposé du corps.

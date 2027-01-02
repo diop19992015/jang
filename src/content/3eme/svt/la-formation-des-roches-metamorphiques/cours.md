@@ -33,13 +33,13 @@ Le magma est du matériel **fondu** : quand il refroidit, il donne des roches **
 
 ### L'effet de la température
 
-Plus la température augmente, plus les minéraux deviennent mobiles : ils **recristallisent**, c'est-à-dire qu'ils se redéforment et forment des cristaux plus gros et plus stables.
+Plus la température augmente, plus les minéraux deviennent mobiles : ils **recristallisent**, c'est-à-dire qu'ils se réorganisent, toujours à l'état solide, en cristaux plus gros ou en minéraux nouveaux, plus stables dans ces conditions.
 
-:::formule Suite thermique simplifiée
+:::formule Quelques transformations
 $$
-\text{calcaire} \xrightarrow{\text{chauffage}} \text{marbre} \qquad
-\text{argile} \xrightarrow{\text{chauffage}} \text{ardoise puis schiste} \qquad
-\text{granite} \xrightarrow{\text{chauffage}} \text{gneiss}
+\text{calcaire} \xrightarrow{\text{métamorphisme}} \text{marbre} \qquad
+\text{argile} \xrightarrow{\text{métamorphisme}} \text{ardoise puis schiste} \qquad
+\text{granite} \xrightarrow{\text{métamorphisme}} \text{gneiss}
 $$
 :::
 
@@ -52,9 +52,9 @@ La **foliation** est un empilement de plans parallèles à l'intérieur de la ro
 :::
 
 :::exemple Reconnaître une foliation
-- **Schiste** : on peut le décaler en fines feuilles, il brille (minéraux de mica).
+- **Schiste** : il se débite en fines feuilles et il brille (minéraux de mica).
 - **Gneiss** : bandes claires et bandes sombres alternées, très visibles.
-- **Ardoise** : plans de clivage très nets, si fins qu'on en fait des toitures.
+- **Ardoise** : elle se débite en plaques fines et régulières, utilisées pour couvrir les toits.
 :::
 
 :::formule Les agents du métamorphisme
@@ -96,9 +96,9 @@ Plus on s'enfonce dans la croûte ou plus on se rapproche d'une zone de collisio
 :::
 
 :::exemple Trois exemples à connaître
-- **Marbre** : issu du calcaire, cristallin, souvent veiné de calcite. Utilisé en construction et en sculpture (carrière de marbre de Mekambo au Sénégal).
-- **Schiste** : issu d'argiles, feuilleté, riche en micas, peut contenir de l'ardoise.
-- **Gneiss** : bandes alternées, roche dure du socle ancien (on en trouve dans le **complexe précambrien de Casamance** et à **Kédougou**, à l'est du Sénégal).
+- **Marbre** : issu du calcaire, cristallin, souvent veiné. Utilisé en construction et en sculpture.
+- **Schiste** : issu d'argiles, feuilleté, riche en micas.
+- **Gneiss** : bandes alternées, roche dure des socles anciens (on en trouve dans la région de **Kédougou**, à l'est du Sénégal).
 :::
 
 ## Le métamorphisme au contact : une transformation locale
@@ -113,15 +113,15 @@ Lorsqu'un **magma** perce les roches environnantes, il les chauffe sur une bande
 :::
 
 :::remarque Lien avec la tectonique
-Le métamorphisme **régional** est directement lié à la tectonique des plaques : les zones de collision (comme l'Himalaya) sont de vastes ateliers de roches métamorphiques. C'est d'ailleurs en étudiant les métamorphistes que les géologues reconstituent les anciennes frontières de plaques.
+Le métamorphisme **régional** est directement lié à la tectonique des plaques : les zones de collision (comme l'Himalaya) sont de vastes ateliers de roches métamorphiques. C'est d'ailleurs en étudiant les roches métamorphiques que les géologues reconstituent les anciennes frontières de plaques.
 :::
 
 ## Le cas du Sénégal
 
-Le Sénégal est essentiellement constitué de roches sédimentaires du **bassin sédimentaire sénégalais** (craie, marnes, sables, phosphates de Taïba). Mais à l'est, le **socle précambrien** (région de Kédougou, Casamance) expose des roches métamorphiques anciennes : **gneiss, schistes et migmatites**, témoins de chaînes de montagnes disparues il y a plus de $600$ millions d'années.
+Le Sénégal est essentiellement constitué de roches sédimentaires du **bassin sédimentaire sénégalais** (calcaires, marnes, sables, phosphates de Taïba), y compris en Casamance. Mais au sud-est, le **socle précambrien** de la région de Kédougou expose des roches très anciennes (environ $2$ milliards d'années) : **schistes, gneiss**, granites et **ceintures de roches vertes**, restes de chaînes de montagnes aujourd'hui entièrement érodées.
 
-:::exemple Le marbre de Mekambo
-Au Sénégal, le gisement de **marbre de Mekambo** (Casamance) illustre la transformation du calcaire par le métamorphisme : ce marbre est exploité pour la construction. C'est un bel exemple concret de roche métamorphique utile à l'économie.
+:::exemple Des roches métamorphiques utiles
+Dans le socle de la région de Kédougou, on trouve aussi du **marbre**, issu d'anciens calcaires transformés par le métamorphisme. Les roches du socle renferment par ailleurs l'**or** exploité à Sabodala : le métamorphisme et les circulations de fluides chauds qui l'accompagnent ont concentré ce métal dans certaines roches.
 :::
 
 :::piege Ne pas croire que « métamorphique » veut dire « météorique »
@@ -154,4 +154,4 @@ Au BFEM, on vous demande souvent d'interpréter une coupe montrant un granite qu
 - Roches mères → filles : argile → ardoise/schiste, calcaire → marbre, grès → quartzite, granite → gneiss.
 - Deux types de métamorphisme : de **contact** (chaleur d'un magma, bande étroite) et **régional** (chaînes de montagnes, très étendu).
 - Le métamorphisme régional est lié à la **tectonique des plaques**.
-- Au Sénégal : bassin sédimentaire au centre et à l'ouest, socle métamorphique ancien (gneiss, migmatites) à l'est et en Casamance, marbre de Mekambo.
+- Au Sénégal : bassin sédimentaire sur la plus grande partie du pays, socle précambrien ancien (schistes, gneiss, granites, roches vertes) au sud-est, dans la région de Kédougou.

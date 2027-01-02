@@ -1,5 +1,5 @@
 ---
-titre: Sujet type BFEM — Sismes, volcans et dérive des continents
+titre: Sujet type BFEM — Séismes, volcans et dérive des continents
 difficulte: 3
 type: bfem
 indices:
@@ -10,11 +10,11 @@ indices:
 
 ## Énoncé
 
-**Document 1.** Carte de répartition des séismes et des volcans actifs dans le monde. On observe trois grandes zones : la ceinture de feu du Pacifique, la zone alpine-méditerranéenne et le rift est-africain. Les points forts de séismes coïncident avec les frontières des plaques tectoniques.
+**Document 1.** Carte de répartition des séismes et des volcans actifs dans le monde. On observe trois grandes zones : la ceinture de feu du Pacifique, la zone alpine-méditerranéenne et le rift est-africain. Les zones où les séismes sont les plus nombreux coïncident avec les frontières des plaques tectoniques.
 
 **Document 2.** Coupe géologique d'une zone de subduction : une plaque océanique plonge sous une plaque continentale. On observe une fosse océanique profonde, des foyers de séismes de plus en plus profonds à mesure qu'on s'éloigne de la fosse, et une chaîne volcanique sur le continent.
 
-**Document 3.** Extrait : « Les côtes de l'Afrique et de l'Amérique du Sud se rejoignent comme deux pièces d'un puzzle, et l'on retrouve le même fossile, *Mesosaurus*, sur les deux continents. » (d'après A. Wegener, 1912).
+**Document 3.** Extrait : « Les côtes de l'Afrique et de l'Amérique du Sud se rejoignent comme deux pièces d'un puzzle, et l'on retrouve le même fossile, *Mesosaurus*, sur les deux continents. » (texte composé pour l'exercice, d'après les idées d'A. Wegener, 1912)
 
 **Partie A.** (4 points)
 1. D'après les documents 1 et 2, indiquer à quel type de frontière de plaques correspondent les zones sismiques et volcaniques.
@@ -44,7 +44,7 @@ Lors d'une subduction, la plaque océanique **plonge** dans le manteau en s'enfo
 
 **4. Faiblesse de Wegener et réponse ultérieure.**
 
-Wegener ne connaissait pas le **mécanisme** capable de déplacer les continents : il parlait de « dérive des continents » alors que les continents sont intégrés à des plaques, et il pensait que les continents pouvaient se déplacer à travers la roche solide, ce que la physique de son temps jugeait impossible. C'est la découverte de l'**asthénosphère** ductile et des **courants de convection** du manteau qui a donné raison à son idée : ce sont les plaques qui bougent, entraînées par ces courants.
+Wegener ne connaissait pas le **mécanisme** capable de déplacer les continents : il parlait de « dérive des continents » alors que les continents sont intégrés à des plaques, et il pensait que les continents pouvaient se déplacer à travers la roche solide, ce que la physique de son temps jugeait impossible. C'est l'exploration des fonds océaniques dans les années $1960$ (dorsales, plancher océanique d'autant plus jeune qu'il est proche de la dorsale), puis la compréhension de l'**asthénosphère** ductile et des **courants de convection** du manteau, qui ont donné raison à son idée : ce sont les plaques qui bougent, entraînées par ces mouvements.
 
 **5. Cas du Sénégal.**
 

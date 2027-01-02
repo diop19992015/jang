@@ -178,3 +178,47 @@ Le lysozyme contenu dans les larmes détruit certaines bactéries. À quel type 
 - [ ] À la sérothérapie
 
 > Le lysozyme agit contre de nombreuses bactéries, immédiatement et sans mémoire : c'est une défense innée.
+
+## Question
+
+Quel est le rôle des lymphocytes T4 ?
+
+- [ ] Fabriquer directement les anticorps.
+- [x] Coordonner la réponse en stimulant les lymphocytes B et T8.
+- [ ] Transporter le dioxygène dans le sang.
+- [ ] Former les barrières de la peau.
+
+> Les lymphocytes T4 (T auxiliaires) sont les chefs d'orchestre de la réponse spécifique. C'est pourquoi leur destruction par le VIH est si grave.
+
+## Question
+
+Un greffon de rein est rejeté par le receveur. Pourquoi ?
+
+- [ ] Parce que le rein greffé est trop gros.
+- [x] Parce que les molécules HLA de ses cellules sont reconnues comme étrangères.
+- [ ] Parce que le receveur n'a plus de globules rouges.
+- [ ] Parce que les anticorps du receveur ont disparu.
+
+> Les molécules HLA (CMH) sont propres à chaque individu : celles du donneur sont des antigènes pour le receveur, dont le système immunitaire attaque le greffon.
+
+## Question
+
+Qu'est-ce qu'une allergie ?
+
+- [ ] Une absence totale de défense immunitaire.
+- [ ] Une maladie causée par un virus.
+- [x] Une réaction immunitaire excessive contre une substance normalement inoffensive (pollen, arachide…).
+- [ ] La mémoire immunitaire créée par un vaccin.
+
+> Dans une allergie, l'organisme réagit violemment contre un antigène sans danger, appelé allergène.
+
+## Question
+
+Les anticorps agissent sur les microbes libres dans le sang. Quelle réponse permet d'éliminer un virus caché à l'intérieur des cellules ?
+
+- [ ] La réponse à médiation humorale, par les anticorps seuls
+- [x] La réponse à médiation cellulaire, par les lymphocytes T8 qui détruisent les cellules infectées
+- [ ] La digestion du virus par les globules rouges
+- [ ] L'acidité de l'estomac
+
+> Les anticorps n'atteignent pas un virus caché dans une cellule. Les lymphocytes T8 reconnaissent la cellule infectée et la détruisent : c'est la réponse à médiation cellulaire.

@@ -4,17 +4,18 @@
 | Critère | Relative | Absolue |
 | --- | --- | --- |
 | Question | Quoi d'abord ? Quoi ensuite ? | Quel âge exact ? |
-| Outil | principes de Steno + fossiles | désintégration radioactive |
+| Outil | principes de stratigraphie + fossiles | désintégration radioactive |
 | Résultat | « A est antérieur à B » | « A $= 541$ Ma » |
 | Unité | ordre sans unité | années (Ma, Ga) |
 :::
 
-:::formule Les principes de Steno
+:::formule Les principes de la chronologie relative
 | Principe | Énoncé | Conséquence |
 | --- | --- | --- |
 | Superposition | la couche du bas est la plus ancienne | lecture de bas en haut |
 | Horizontalité | dépôt initial horizontal | une couche inclinée a été déformée |
 | Recoupement | ce qui traverse est plus jeune | faille, veine ou intrusion postérieures |
+| Identité paléontologique | mêmes fossiles stratigraphiques = même âge | corrélation de couches éloignées |
 :::
 
 :::remarque Limite de la superposition
@@ -48,11 +49,13 @@ Ils servent à **dater** la couche qui les contient et à **corréler** des couc
 ## L'échelle des temps géologiques
 
 :::formule Ères et périodes
-| Ère | Ancien nom | Périodes principales | Début approximatif |
+| Ère | Nom actuel | Périodes principales | Début approximatif |
 | --- | --- | --- | --- |
+| Précambrien | Précambrien | — | $4{,}6$ Ga |
 | Primaire | Paléozoïque | Cambrien $\to$ Permien | $541$ Ma |
 | Secondaire | Mésozoïque | Trias, Jurassique, Crétacé | $252$ Ma |
-| Tertiaire | Cénozoïque | Paléogène, Néogène, Quaternaire | $66$ Ma |
+| Tertiaire | Cénozoïque | Paléogène, Néogène | $66$ Ma |
+| Quaternaire | Cénozoïque | Quaternaire | $2{,}6$ Ma |
 :::
 
 :::formule Les dates incontournables
@@ -78,7 +81,7 @@ $$
 \text{parent radioactif} \xrightarrow{\text{demi-vie}} \text{fille stable}
 $$
 
-$\text{âge} \propto \dfrac{\text{fille}}{\text{parent}}$ : plus le rapport fille/parent est élevé, plus la roche est ancienne.
+L'âge augmente avec le rapport $\dfrac{\text{fille}}{\text{parent}}$ : plus ce rapport est élevé, plus la roche est ancienne. La **demi-vie** est le temps au bout duquel la moitié de l'élément parent s'est désintégrée.
 :::
 
 | Couple | Demi-vie | Sert à dater |
@@ -91,7 +94,7 @@ $\text{âge} \propto \dfrac{\text{fille}}{\text{parent}}$ : plus le rapport fill
 
 | Repère | Âge / Ère | Ce que l'on y trouve |
 | --- | --- | --- |
-| Socle de Kédougou | précambrien ($> 600$ Ma) | gneiss, granites, ceintures vertes |
-| Bassin sédimentaire | Crétacé – Tertiaire | craie, marnes, sables |
-| Phosphates de Taïba | Tertiaire ($\approx 50$ Ma) | roche sédimentaire chimique |
+| Socle de Kédougou | précambrien ($\approx 2$ Ga) | granites, ceintures de roches vertes, or |
+| Bassin sédimentaire | Crétacé – Tertiaire – Quaternaire | calcaires, marnes, sables |
+| Phosphates de Taïba | Tertiaire, Éocène ($\approx 45$ à $50$ Ma) | roche sédimentaire |
 | Falaises de Popenguine | affleurements du bassin (Crétacé terminal, Paléocène) | couches et fossiles marins |

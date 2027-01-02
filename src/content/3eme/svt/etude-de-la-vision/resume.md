@@ -25,7 +25,7 @@ Elle est **inversée** (tête en bas), **renversée** (gauche à droite) et **r�
 
 :::formule Les deux mesures de la vue
 - **Acuité visuelle** : netteté de la vision. $10/10$ = normal. $8/10$ = on voit à $8$ m ce qu'on devrait voir à $10$ m.
-- **Périmètre** (champ visuel) : tous les points vus sans bouger la tête, $> 180°$ chez une personne normale.
+- **Périmètre** (champ visuel) : tous les points vus sans bouger les yeux ni la tête, plus de $180°$ à l'horizontale avec les deux yeux.
 :::
 
 :::formule Défauts et corrections
@@ -37,7 +37,7 @@ Elle est **inversée** (tête en bas), **renversée** (gauche à droite) et **r�
 :::
 
 :::formule L'accommodation
-Objet loin → cristallin **plat** ; objet proche → cristallin **bombé** (muscles ciliaires). Ce réglage automatique s'appelle l'accommodation ; il fatigue : pauses régulières nécessaires.
+Objet loin → cristallin **peu bombé** ; objet proche → cristallin **plus bombé** (muscles ciliaires). Ce réglage automatique s'appelle l'accommodation ; il fatigue : pauses régulières nécessaires.
 :::
 
 ## Méthode express
@@ -58,7 +58,9 @@ Objet loin → cristallin **plat** ; objet proche → cristallin **bombé** (mus
 
 ## Vocabulaire
 
-- **Rétine** : écran sensible au fond de l'œil, reçoit l'image.
+- **Sclérotique** : enveloppe blanche et résistante de l'œil ; sa partie avant transparente est la **cornée**.
+- **Choroïde** : couche noire et riche en vaisseaux, qui nourrit l'œil.
+- **Rétine** : écran sensible au fond de l'œil, reçoit l'image ; elle contient les **cônes** (couleurs) et les **bâtonnets** (faible lumière).
 - **Cristallin** : lentille souple qui assure l'accommodation.
 - **Pupille** : trou central de l'iris qui règle la lumière.
 - **Iris** : membrane colorée qui contrôle la pupille.

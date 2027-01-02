@@ -34,7 +34,7 @@ Ganglions lymphatiques, rate, amygdales → [ C ] organes
 | État de santé | sain | infections récurrentes | sida déclaré |
 
 **Partie A.** (4 points)
-1. Compléter le schéma du document 1 (3 cases, 1 pt chacun). (3 pts)
+1. Compléter le schéma du document 1 (3 cases, 1 pt chacune). (3 pts)
 2. Dire à quel type d’organe appartiennent ganglions, rate et amygdales. (1 pt)
 
 **Partie B.** (3 points)
@@ -76,7 +76,7 @@ Chaque lymphocyte porte à sa surface un **récepteur** d’une forme unique, co
 
 **6. Rédaction notée (2 pts).**
 
-*Exemple de réponse attendue :* « Pour se défendre, l’organisme s’appuie d’abord sur des barrières : la peau et les muqueuses empêchent les microbes d’entrer. S’ils passent, les **phagocytes** comme les macrophages, situés notamment dans les **ganglions lymphatiques** et la rate, les avalent et les digèrent : c’est l’immunité innée. Les macrophocytes présentent ensuite l’antigène aux **lymphocytes**, qui sont les spécialistes d’un antigène unique : les lymphocytes B donnent les plasmocytes qui sécrètent les anticorps, et les lymphocytes T détruisent les cellules infectées. Des lymphocytes mémoire restent en veille : lors d’un nouveau contact, la réaction est immédiate. C’est grâce à ce système que la vaccination protège durablement. »
+*Exemple de réponse attendue :* « Pour se défendre, l’organisme s’appuie d’abord sur des barrières : la peau et les muqueuses empêchent les microbes d’entrer. S’ils passent, les **phagocytes** comme les macrophages, situés notamment dans les **ganglions lymphatiques** et la rate, les avalent et les digèrent : c’est l’immunité innée. Les macrophages présentent ensuite l’antigène aux **lymphocytes**, qui sont les spécialistes d’un antigène unique : les lymphocytes B donnent les plasmocytes qui sécrètent les anticorps, et les lymphocytes T détruisent les cellules infectées. Des lymphocytes mémoire restent en veille : lors d’un nouveau contact, la réaction est immédiate. C’est grâce à ce système que la vaccination protège durablement. »
 
 Barème de la rédaction :
 - Au moins un organe cité (ganglion, rate, thymus, moelle osseuse…) et son rôle (0,5 pt).

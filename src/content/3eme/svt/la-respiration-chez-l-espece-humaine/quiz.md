@@ -178,3 +178,47 @@ Quel est l'un des effets de la fumée de tabac sur l'appareil respiratoire ?
 - [x] Elle paralyse les cils et dépose des goudrons, favorisant bronchites et cancers.
 
 > Les goudrons encrassent les voies respiratoires et le monoxyde de carbone de la fumée gêne le transport de l'oxygène.
+
+## Question
+
+L'air inspiré contient $21$ % de dioxygène. Combien l'air expiré en contient-il environ ?
+
+- [ ] $0$ %
+- [x] Environ $16$ %
+- [ ] $21$ %, comme l'air inspiré
+- [ ] Environ $40$ %
+
+> Une partie seulement du dioxygène passe dans le sang : l'air expiré en contient encore environ $16$ %. Sa teneur en dioxyde de carbone passe, elle, d'environ $0{,}04$ % à $4$ %.
+
+## Question
+
+Pourquoi le monoxyde de carbone (CO) de la fumée de tabac ou d'un réchaud mal aéré est-il dangereux ?
+
+- [ ] Il bouche les narines.
+- [x] Il se fixe sur l'hémoglobine à la place du dioxygène, qui est alors moins bien transporté.
+- [ ] Il transforme le sang en eau.
+- [ ] Il augmente le nombre d'alvéoles.
+
+> Le monoxyde de carbone se fixe très solidement sur l'hémoglobine : les cellules manquent d'oxygène. C'est pourquoi il ne faut jamais utiliser un fourneau à charbon dans une pièce fermée.
+
+## Question
+
+Quelle particularité des alvéoles rend les échanges gazeux très efficaces ?
+
+- [ ] Leur paroi épaisse et rigide
+- [x] Leur très grand nombre (environ $300$ millions), leur paroi très fine et le réseau serré de capillaires qui les entoure
+- [ ] Leur couleur rouge
+- [ ] Leur position dans la trachée
+
+> Ensemble, les alvéoles offrent environ $70$ m² de surface d'échange, et la distance que les gaz doivent parcourir est minuscule.
+
+## Question
+
+Quelle partie du système nerveux commande automatiquement les mouvements respiratoires ?
+
+- [ ] La moelle osseuse
+- [x] Le bulbe rachidien
+- [ ] Le cristallin
+- [ ] Les poumons eux-mêmes
+
+> Le bulbe rachidien, à la base de l'encéphale, règle le rythme respiratoire ; il l'accélère pendant l'effort. Les poumons, sans muscles, ne bougent pas seuls.

@@ -9,7 +9,7 @@
 | Mémoire immunitaire | Réponse plus rapide au 2e contact | Lymphocytes mémoire |
 | Vaccin | Antigène rendu inoffensif | Immunisation active |
 | Sérum | Anticorps prêts à l'emploi | Immunisation passive |
-| Rappel | Nouvelle injection de rappel | Renforce le taux d'anticorps |
+| Rappel | Nouvelle injection du même vaccin | Renforce le taux d'anticorps |
 | Antibiotique | Molécule antibactérienne | Sans effet sur les virus |
 
 ## Immunité innée et immunité acquise
@@ -34,8 +34,8 @@ Peau, mucus, acide gastrique, larmes et cils vibratiles forment la première lig
 | Type | Ce qui est apporté | Exemple | Protection |
 | --- | --- | --- | --- |
 | Naturelle active | Infection guérie | Rougeole passée | Longue, mémoire |
-| Naturelle passive | Anticorps de la mère | IgG transplacentaires, lait maternel | Quelques semaines |
-| Artificielle active | **Antigène** (vaccin) | Vaccination EPI | Longue, avec rappel |
+| Naturelle passive | Anticorps de la mère | Anticorps passés par le placenta, lait maternel | Quelques mois |
+| Artificielle active | **Antigène** (vaccin) | Vaccination PEV | Longue, avec rappel |
 | Artificielle passive | **Anticorps** (sérum) | Sérum antitétanique, antivénimeux | Immédiate, brève |
 :::
 
@@ -75,10 +75,10 @@ Les anticorps injectés sont ensuite éliminés : la protection cesse en quelque
 :::
 
 :::remarque Cas d'usage au Sénégal
-- **Vaccination EPI** : BCG, polio, DTP, rougeole, ROR, hépatite B, HPV… au centre de santé et lors des campagnes.
+- **Vaccination PEV** : BCG, polio, hépatite B, pentavalent, rougeole-rubéole, fièvre jaune, HPV… au centre de santé et lors des campagnes.
 - **Sérum antivénimeux** : morsure de serpent, piqûre de scorpion.
 - **Sérum antitétanique** : plaie souillée de terre.
-- **Observation 15 minutes** après la vaccination pour dépister une réaction.
+- **Observation de quelques minutes** après la vaccination pour dépister une réaction.
 :::
 
 ## Les autres aides

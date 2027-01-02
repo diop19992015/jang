@@ -56,7 +56,7 @@ La fermentation est une **dégradation incomplète du glucose** en **absence d�
 3. Vérifier l’équation : autant de carbones à gauche et à droite ($6$ carbones).
 4. Nommer le processus selon les produits : alcool + $\text{CO}_2$ = alcoolique ; acide lactique = lactique.
 5. Pour comparer, utiliser les trois critères : oxygène, énergie, produits.
-6. Citer une application concrète : pain (alcoolique), yaourt et crampes (lactique).
+6. Citer une application concrète : pain (alcoolique), lait caillé, yaourt et muscles en effort intense (lactique).
 
 :::erreur Les erreurs qui coûtent des points
 1. Confondre les produits : l’alcool est donné par la fermentation **alcoolique**, l’acide lactique par la fermentation **lactique**.
@@ -70,8 +70,8 @@ La fermentation est une **dégradation incomplète du glucose** en **absence d�
 
 - **Fermentation** : dégradation incomplète du glucose sans oxygène.
 - **Respiration** : dégradation complète du glucose avec oxygène.
-- **Levures** : micro-organismes qui réalisent la fermentation alcoolique (pain, vin, dolo).
-- **Bactéries lactiques** : micro-organismes qui réalisent la fermentation lactique (yaourt, lait ribot).
+- **Levures** : champignons microscopiques qui réalisent la fermentation alcoolique (pain, vin de palme, dolo).
+- **Bactéries lactiques** : micro-organismes qui réalisent la fermentation lactique (lait caillé, yaourt, lait ribot).
 - **Alcool éthylique** : $\text{C}_2\text{H}_5\text{OH}$, produit de la fermentation alcoolique.
 - **Acide lactique** : $\text{C}_3\text{H}_6\text{O}_3$, produit de la fermentation lactique.
 - **Gaz carbonique** : $\text{CO}_2$, gaz qui fait lever la pâte.

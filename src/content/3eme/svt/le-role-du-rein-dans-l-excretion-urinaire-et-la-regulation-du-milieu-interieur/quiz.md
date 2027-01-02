@@ -178,3 +178,47 @@ Quel est le principal déchet azoté éliminé dans l'urine ?
 - [ ] L'hémoglobine
 
 > L'urée, produite par le foie à partir de la dégradation des protéines, est éliminée par les reins.
+
+## Question
+
+L'urine primitive contient-elle les protéines du plasma ?
+
+- [ ] Oui, toutes les protéines sont filtrées.
+- [x] Non : les protéines, trop grosses, ne traversent pas la paroi du glomérule.
+- [ ] Oui, mais seulement la nuit.
+- [ ] Non, car elles sont transformées en glucose.
+
+> La filtration est un crible selon la taille : eau, glucose, sels et urée passent, mais pas les protéines ni les cellules du sang. Des protéines dans l'urine (albuminurie) signalent un rein abîmé.
+
+## Question
+
+Qu'appelle-t-on la miction ?
+
+- [ ] Le volume d'urine produit en un jour
+- [x] L'acte d'évacuer l'urine contenue dans la vessie
+- [ ] La filtration du sang dans le glomérule
+- [ ] La réabsorption du glucose
+
+> La miction est l'évacuation de l'urine par l'urètre. La diurèse, elle, est le volume d'urine éliminé par unité de temps.
+
+## Question
+
+Les reins filtrent environ $180$ litres par jour, mais on n'émet qu'environ $1{,}5$ litre d'urine. Pourquoi ?
+
+- [ ] Parce que la vessie garde le reste.
+- [x] Parce que plus de $99$ % du liquide filtré est réabsorbé dans le sang.
+- [ ] Parce que l'eau s'évapore dans le rein.
+- [ ] Parce que le foie boit l'urine.
+
+> La réabsorption dans les tubules récupère presque toute l'eau filtrée : seule une petite partie, chargée de déchets, devient l'urine définitive.
+
+## Question
+
+Quel organe libère l'hormone antidiurétique (ADH) quand le corps manque d'eau ?
+
+- [ ] Le rein
+- [ ] La vessie
+- [x] L'hypophyse, à la base du cerveau
+- [ ] Le pancréas
+
+> L'hypophyse libère davantage d'ADH quand le corps manque d'eau ; l'ADH agit sur les tubules et les canaux collecteurs du rein, qui réabsorbent plus d'eau.

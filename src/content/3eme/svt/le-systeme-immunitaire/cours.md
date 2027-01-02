@@ -25,6 +25,16 @@ Le système immunitaire comprend les **organes lymphoïdes** (lieux de productio
 
 Il travaille en deux temps : une défense **immédiate et non spécifique** (innée), puis une défense **spécifique et mémorisée** (adaptative).
 
+## La première ligne de défense : barrières et inflammation
+
+Avant même les cellules immunitaires, l’organisme est protégé par des **barrières naturelles** :
+
+- la **peau**, épaisse et imperméable tant qu’elle n’est pas blessée ;
+- les **muqueuses** (nez, bouche, bronches, intestin), couvertes de **mucus** qui piège les microbes ; dans les bronches, des cils rejettent ce mucus vers la gorge ;
+- des **sécrétions** qui détruisent les microbes : larmes et salive (qui contiennent du lysozyme), acidité de l’estomac.
+
+Si un microbe franchit ces barrières (une épine, une plaie), une **réaction inflammatoire** se déclenche au point d’entrée : **rougeur, chaleur, gonflement et douleur**. Les vaisseaux se dilatent et laissent sortir les phagocytes, qui viennent détruire les microbes. Parfois, il se forme du **pus** : des phagocytes morts, des microbes et des débris.
+
 ## Les organes de l’immunité
 
 ### Les organes lymphoïdes primaires (ou centraux)
@@ -55,7 +65,7 @@ $$
 $$
 :::
 
-:::remarque Les ganglions, sentinels palpables
+:::remarque Les ganglions, sentinelles palpables
 Quand on a mal à la gorge ou une plaie infectée, les ganglions du cou ou de l’aisselle gonflent : ils filtrent la lymphe chargée de microbes et de cellules en multiplication. Un gonflement prolongé doit conduire à consulter.
 :::
 
@@ -85,6 +95,8 @@ Trois grandes familles :
 :::definition Lymphocytes
 Les **lymphocytes** sont les cellules de l’immunité **spécifique**. Ils naissent tous dans la **moelle osseuse** puis se répartissent en deux grandes familles selon leur lieu de maturation : les **lymphocytes T** (thymus) et les **lymphocytes B** (moelle osseuse).
 :::
+
+Chaque lymphocyte porte à sa surface des **récepteurs** d’une seule forme, qui ne s’emboîtent qu’avec **un antigène précis**, comme une clé dans sa serrure. C’est ce qui rend la réponse **spécifique** : un lymphocyte ne reconnaît qu’un seul antigène, et l’organisme possède des millions de lymphocytes différents.
 
 | | Lymphocytes T | Lymphocytes B |
 | --- | --- | --- |
@@ -138,7 +150,7 @@ Le **VIH** est un virus qui se fixe sur les récepteurs **CD4** des **lymphocyte
 :::
 
 :::piege « Avoir le VIH, c’est déjà avoir le sida »
-Non : l’infection par le VIH précède le sida, qui n’apparaît que des années plus tard quand le nombre de lymphocytes CD4 chute fortement. D’où l’importance du dépistage et du traitement précoce.
+Non : l’infection par le VIH précède le sida, qui n’apparaît que des années plus tard, quand le nombre de lymphocytes CD4 chute fortement (en dessous de $200$ par mm³). D’où l’importance du dépistage et du traitement précoce.
 :::
 
 ## Hygiène et santé du système immunitaire
@@ -149,12 +161,13 @@ Non : l’infection par le VIH précède le sida, qui n’apparaît que des ann�
 - soigner vite les plaies et les infections, ne pas automédiquer.
 
 :::remarque L’immunité se construit
-Chez le nouveau-né, les anticorps maternels protègent les premiers mois. Ensuite, chaque infection rencontre vaincue forge des lymphocytes mémoire : l’immunité s’enrichit tout au long de la vie, ce qui fait de la **vaccination** un investissement de santé publique prioritaire au Sénégal.
+Chez le nouveau-né, les anticorps maternels protègent les premiers mois. Ensuite, chaque infection rencontrée et vaincue laisse des lymphocytes mémoire : l’immunité s’enrichit tout au long de la vie, ce qui fait de la **vaccination** un investissement de santé publique prioritaire au Sénégal.
 :::
 
 ## Ce qu’il faut retenir
 
 - Le système immunitaire associe **organes** (moelle osseuse, thymus, ganglions, rate, amygdales), **cellules** et **molécules** (anticorps).
+- La première défense est formée des **barrières** (peau, muqueuses, sécrétions) puis de la **réaction inflammatoire** (rougeur, chaleur, gonflement, douleur).
 - Organes **primaires** : moelle osseuse (lymphocytes B) et thymus (lymphocytes T) ; organes **secondaires** : ganglions, rate, amygdales, plaques de Peyer.
 - Les **phagocytes** (neutrophiles, macrophages) assurent une défense **innée**, non spécifique, sans mémoire.
 - Les **lymphocytes T** (immunité cellulaire, maturation thymique) et **lymphocytes B** (immunité humorale, anticorps, maturation moelle osseuse) assurent la défense **spécifique**, avec **mémoire**.

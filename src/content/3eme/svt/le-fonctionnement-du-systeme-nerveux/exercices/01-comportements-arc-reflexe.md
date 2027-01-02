@@ -49,5 +49,5 @@ $$
 L'unité de base du système nerveux est le **neurone**. Le message nerveux (influx) circule dans un seul sens : il entre par les **dendrites**, est intégré par le **corps cellulaire**, descend le long de l'**axone** (isolé par la gaine de myéline) et arrive aux **terminaisons nerveuses**, qui le transmettent au neurone suivant par la **synapse** grâce à un neurotransmetteur.
 
 :::remarque Vérification
-Pour un schéma d'arc réflexe, le correcteur compte un point par élément bien placé et un point par flèche dans le bon sens. Relis toujours ton schéma : s'il part du muscle ou revient vers la peau, c'est que le sens est inversé.
+Pour un schéma d'arc réflexe, chaque élément bien placé et chaque flèche dans le bon sens comptent. Relis toujours ton schéma : s'il part du muscle ou revient vers la peau, c'est que le sens est inversé.
 :::
