@@ -20,13 +20,13 @@ source: https://samacours.com/programmes/terminale/sciences
 $$
 \sum \vec{F} = m\,\vec{a}
 $$
-Valable dans un **référentiel galiléen** seulement. Unités : N = kg·m·s$^{-2}$.
+Valable dans un **référentiel galiléen** seulement (terrestre, géocentrique, héliocentrique selon le cas). Unités : N = kg·m·s$^{-2}$.
 :::
 
 :::formule Les trois principes de Newton
 1. **Inertie** : sans force, le mobile reste au repos ou en MRU.
 2. $\sum \vec{F} = m\,\vec{a}$ (deuxième principe).
-3. **Action-réaction** : $\vec{F}_{A \to B} = -\vec{F}_{B \to A}$, sur deux corps différents.
+3. **Actions réciproques** : $\vec{F}_{A \to B} = -\vec{F}_{B \to A}$ (même droite d’action, même intensité, sens opposés), sur deux corps différents.
 :::
 
 :::formule Poids et frottements
@@ -51,14 +51,15 @@ Les forces internes du système ne figurent pas dans la somme.
 3. Choisir les axes : un axe **le long de la corde** ou **le long du plan incliné**.
 4. Projeter : $\sum F_x = m a_x$, $\sum F_y = m a_y$.
 5. Résoudre le système, vérifier les unités et interpréter le signe.
-6. Si système de deux blocs : traiter le global pour $a$ (tensions = forces internes), puis isoler un bloc pour $T$.
+6. Si deux blocs sont reliés par une corde : écrire le théorème pour chacun, additionner pour obtenir $a$ (la tension s’élimine), puis revenir à un bloc pour $T$.
 
 :::erreur Les erreurs qui coûtent des points
 1. Utiliser $\sum \vec{F} = m\vec{a}$ dans un référentiel en rotation.
-2. Annuler l’action-réaction dans un même bilan (elles s’appliquent à deux corps).
+2. Faire se compenser deux forces réciproques dans un même bilan (elles s’appliquent à deux corps).
 3. Oublier le poids $\vec{P}$ ou la composante $-mg\sin\alpha$ sur un plan incliné.
 4. Écrire $f = mg$ : c’est $f = \mu N$, et $N$ n’est égal à $mg$ que sur un plan horizontal sans autre force verticale.
 5. Oublier les unités ou utiliser $g = 9{,}81$ alors que le sujet impose $g = 10$.
+6. Se tromper de sens pour le frottement : il est toujours opposé au mouvement.
 :::
 
 ## Vocabulaire

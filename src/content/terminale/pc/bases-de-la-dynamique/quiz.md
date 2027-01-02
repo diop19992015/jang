@@ -12,7 +12,7 @@ Dans quel référentiel la loi $\sum \vec{F} = m\,\vec{a}$ est-elle valable ?
 - [x] Dans un référentiel galiléen seulement
 - [ ] Dans le référentiel du Soleil uniquement
 
-> La loi fondamentale de la dynamique suppose que la loi d’inertie est vérifiée : elle n’est donc valable que dans un référentiel galiléen (immobile ou en translation uniforme).
+> La loi fondamentale de la dynamique suppose que le principe de l’inertie est vérifié : elle n’est valable que dans un référentiel galiléen (par exemple le référentiel terrestre pour une expérience de courte durée).
 
 ## Question
 
@@ -178,3 +178,47 @@ Quelle grandeur ne change pas quand on transporte un objet de la Terre à la Lun
 - [ ] La force qu'il exerce sur un support
 
 > Le poids dépend de l'intensité de la pesanteur.
+
+## Question
+
+Un livre est posé sur une table. Quelle force forme un couple « action-réaction » avec le poids du livre ?
+
+- [ ] La réaction de la table sur le livre
+- [x] La force d'attraction exercée par le livre sur la Terre
+- [ ] La force exercée par le livre sur la table
+- [ ] Aucune, le poids n'a pas de réaction
+
+> Le poids est l'action de la Terre sur le livre ; sa réaction est l'action du livre sur la Terre. La réaction de la table s'applique au livre : elle compense le poids mais n'en est pas la réaction.
+
+## Question
+
+Un bloc glisse sans frottement sur un plan incliné de $30°$ ($g = 10\ \mathrm{m\cdot s^{-2}}$). Quelle est la valeur de son accélération ?
+
+- [ ] $10\ \mathrm{m\cdot s^{-2}}$
+- [x] $5\ \mathrm{m\cdot s^{-2}}$
+- [ ] $8{,}7\ \mathrm{m\cdot s^{-2}}$
+- [ ] $0$
+
+> $a = g\sin\alpha = 10 \times 0{,}5 = 5\ \mathrm{m\cdot s^{-2}}$.
+
+## Question
+
+Un bloc A de $3\ \mathrm{kg}$, sur une table sans frottement, est relié par une corde passant sur une poulie à un bloc B de $1\ \mathrm{kg}$ suspendu ($g = 10\ \mathrm{m\cdot s^{-2}}$). Que vaut l'accélération ?
+
+- [ ] $10\ \mathrm{m\cdot s^{-2}}$
+- [ ] $3{,}3\ \mathrm{m\cdot s^{-2}}$
+- [x] $2{,}5\ \mathrm{m\cdot s^{-2}}$
+- [ ] $7{,}5\ \mathrm{m\cdot s^{-2}}$
+
+> $a = \dfrac{m_B\,g}{m_A + m_B} = \dfrac{1 \times 10}{4} = 2{,}5\ \mathrm{m\cdot s^{-2}}$ ; la tension vaut alors $T = m_A\,a = 7{,}5\ \mathrm{N}$.
+
+## Question
+
+Le centre d'inertie d'un solide se déplace en ligne droite à vitesse constante. Que peut-on dire des forces extérieures ?
+
+- [ ] Il n'y en a aucune
+- [x] Leur somme vectorielle est nulle
+- [ ] Elles sont toutes dans le sens du mouvement
+- [ ] Leur somme est égale au poids
+
+> D'après le théorème du centre d'inertie, $\vec{a}_G = \vec{0}$ implique $\sum \vec{F}_{\text{ext}} = \vec{0}$ : les forces se compensent, mais elles existent.

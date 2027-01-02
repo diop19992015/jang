@@ -45,7 +45,7 @@ Un mobile part du repos ($v_0=0$) avec une accélération constante $a=4$ m·s�
 - [ ] $7$ m·s⁻¹
 - [ ] $36$ m·s⁻¹
 
-> Dans un MRUZ, $v(t)=at+v_0$. Ici $v(3)=4\times 3+0=12$ m·s⁻¹. L'accélération exprime le changement de vitesse par seconde : $4$ m·s⁻¹ gagnés chaque seconde.
+> Dans un MRUV, $v(t)=at+v_0$. Ici $v(3)=4\times 3+0=12$ m·s⁻¹. L'accélération exprime le changement de vitesse par seconde : $4$ m·s⁻¹ gagnés chaque seconde.
 
 ## Question
 
@@ -162,11 +162,11 @@ Que représente la pente de la courbe $x(t)$ en un point ?
 Que représente l'aire sous la courbe $v(t)$ entre deux instants ?
 
 - [ ] L'accélération
-- [x] La distance parcourue (le déplacement) entre ces deux instants
+- [x] Le déplacement (variation de l'abscisse) entre ces deux instants
 - [ ] La vitesse moyenne
 - [ ] La force
 
-> Pour un mouvement uniforme, c'est un simple rectangle $v \times \Delta t$.
+> L'aire algébrique vaut $x(t_2) - x(t_1)$ ; elle est égale à la distance parcourue si le mobile ne change pas de sens. Pour un mouvement uniforme, c'est un rectangle $v \times \Delta t$.
 
 ## Question
 
@@ -178,3 +178,47 @@ Que vaut l'accélération d'un mouvement rectiligne uniforme ?
 - [ ] Elle est infinie
 
 > La vitesse ne change ni en valeur ni en direction.
+
+## Question
+
+Un point a pour équation horaire $x(t) = 0{,}05\cos(10t)$ (unités SI). Quelle est la relation entre son accélération et sa position ?
+
+- [ ] $a_x = 10\,x$
+- [x] $a_x = -100\,x$
+- [ ] $a_x = -10\,x$
+- [ ] $a_x = 0{,}05\,x$
+
+> Pour un mouvement rectiligne sinusoïdal, $a_x = -\omega^2 x$ avec $\omega = 10\ \mathrm{rad\cdot s^{-1}}$.
+
+## Question
+
+Dans le repère de Frenet, à quoi est liée l'accélération tangentielle $a_t$ ?
+
+- [ ] Au changement de direction de la vitesse
+- [x] À la variation de la valeur de la vitesse
+- [ ] Au rayon de la trajectoire seulement
+- [ ] À la masse du mobile
+
+> $a_t = \dfrac{dv}{dt}$ ; c'est l'accélération normale $a_n = \dfrac{v^2}{\rho}$ qui traduit le changement de direction.
+
+## Question
+
+Un mobile a une vitesse $v_x = -3\ \mathrm{m\cdot s^{-1}}$ et une accélération $a_x = +2\ \mathrm{m\cdot s^{-2}}$. Comment est son mouvement à cet instant ?
+
+- [ ] Accéléré
+- [x] Retardé
+- [ ] Uniforme
+- [ ] Circulaire
+
+> $a_x$ et $v_x$ sont de signes opposés : la valeur de la vitesse diminue.
+
+## Question
+
+Une voiture parcourt $50\ \mathrm{m}$ en accélérant uniformément depuis le repos jusqu'à $20\ \mathrm{m\cdot s^{-1}}$. Quelle est son accélération ?
+
+- [ ] $2\ \mathrm{m\cdot s^{-2}}$
+- [x] $4\ \mathrm{m\cdot s^{-2}}$
+- [ ] $0{,}4\ \mathrm{m\cdot s^{-2}}$
+- [ ] $8\ \mathrm{m\cdot s^{-2}}$
+
+> $v^2 - v_0^2 = 2a\,d$ donne $a = \dfrac{400}{2 \times 50} = 4\ \mathrm{m\cdot s^{-2}}$.

@@ -24,7 +24,7 @@ $$
 $$
 \vec{F}_{A \to B} = -\vec{F}_{B \to A}
 $$
-Intensités égales, directions opposées, **deux corps différents**.
+Même droite d’action, intensités égales, sens opposés, **deux corps différents**.
 :::
 
 ## Frottements et forces de contact
@@ -58,7 +58,8 @@ Le bloc glisse si $\tan\alpha > \mu$.
 
 :::remarque Cas particuliers
 - Plan horizontal sans autre force verticale : $N = mg$ et $f = \mu mg$.
-- Sur vertical avec appui horizontal : $N = F_{\text{poussoir}}$, le poids ne se répercute pas sur $N$.
+- Objet plaqué contre un mur vertical par une force horizontale $F$ : $N = F$ (le poids n’intervient pas dans $N$).
+- Plan incliné, axe vers le haut : $a_x = -g(\sin\alpha - \mu\cos\alpha)$ si le bloc descend, $a_x = -g(\sin\alpha + \mu\cos\alpha)$ s’il monte.
 :::
 
 ## Systèmes et centre d’inertie
@@ -87,7 +88,7 @@ Quelle que soit sa forme ou sa rotation, le centre d’inertie $G$ tombe comme u
 $$
 \sum \vec{F}_{\text{ext}} = M\vec{g} \Rightarrow \vec{a}_G = \vec{g}
 $$
-C’est le principe de l’expérience de Galilée (poids tombant à la même vitesse).
+En l’absence de frottements, tous les corps tombent donc avec la même accélération, quelle que soit leur masse (expérience attribuée à Galilée).
 :::
 
 ## Projection de la loi fondamentale
@@ -110,7 +111,7 @@ $$
 
 Sans frottement : $a = g$ et $v(t) = g t$.
 
-Avec traînée $f = kv$ terminal : $v_t = \dfrac{mg}{k}$ quand $a = 0$.
+Avec un frottement fluide $f = kv$ : la vitesse limite, atteinte quand $a = 0$, vaut $v_\ell = \dfrac{mg}{k}$ (poussée d’Archimède négligée).
 :::
 
 :::remarque Vérification dimensionnelle

@@ -1,5 +1,5 @@
 ---
-titre: Sujet type BAC — Chute libre et projectile
+titre: Sujet type BAC — Chute libre verticale
 difficulte: 3
 type: bac
 demo: false
@@ -96,7 +96,7 @@ $$
 
 La balle lancée vers le bas arrive donc plus vite au sol (environ $2{,}05$ s contre $2{,}5$ s). Cela est cohérent : elle possède une vitesse initiale dans le sens du mouvement, alors que la bille part du repos.
 
-:::methode Ce que le correcteur attend
+:::methode Points clés
 - La justification de la chute libre par la deuxième loi de Newton.
 - Un axe clairement orienté et des conditions initiales explicites.
 - Les équations horaires correctes avec les unités.

@@ -59,6 +59,15 @@ $$
 L'accélération est centripète.
 :::
 
+:::formule Repère de Frenet et mouvement sinusoïdal
+$$
+a_t = \frac{dv}{dt} \qquad a_n = \frac{v^2}{\rho}
+$$
+$$
+x(t) = X_m\cos(\omega t + \varphi) \qquad a_x = -\omega^2 x \qquad T = \frac{2\pi}{\omega}
+$$
+:::
+
 ## Conversions utiles
 
 | Grandeur | Unité SI | Conversion |
@@ -71,12 +80,13 @@ L'accélération est centripète.
 ## Signes et sens
 
 - Une vitesse **positive** signifie que le mobile va dans le sens positif de l'axe.
-- Une accélération **positive** accélère le mouvement si $v>0$, le retarde si $v<0$.
+- Une accélération **positive** accélère le mouvement si $v_x>0$, le retarde si $v_x<0$.
 - Si $a$ et $v$ ont le **même signe**, le mouvement est accéléré.
 - Si $a$ et $v$ ont des **signes opposés**, le mouvement est retardé.
 
-:::erreur Les trois erreurs les plus fréquentes
+:::erreur Les erreurs les plus fréquentes
 1. Oublier de convertir les km·h⁻¹ en m·s⁻¹.
 2. Confondre $x_0$ (position initiale) et l'origine du repère.
 3. Utiliser $x(t)=\frac12at^2$ en oubliant le terme $v_0t$ quand la vitesse initiale n'est pas nulle.
+4. Confondre distance parcourue et déplacement quand le mobile change de sens.
 :::

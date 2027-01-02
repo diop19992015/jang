@@ -93,6 +93,26 @@ a=\frac{v^2}{R}=R\,\omega^2
 $$
 :::
 
+## Mouvement rectiligne sinusoïdal
+
+:::formule Équations
+$$
+x = X_m\cos(\omega t + \varphi) \qquad v_x = -X_m\,\omega\sin(\omega t + \varphi) \qquad a_x = -\omega^2 x
+$$
+$$
+T = \frac{2\pi}{\omega} \qquad v_{\max} = X_m\,\omega
+$$
+:::
+
+## Repère de Frenet
+
+:::formule Composantes de l'accélération
+$$
+\vec{a} = \frac{dv}{dt}\,\vec{u}_t + \frac{v^2}{\rho}\,\vec{u}_n
+$$
+Mouvement uniforme : $a_t = 0$ ; mouvement rectiligne : $a_n = 0$.
+:::
+
 ## Conversions
 
 | De | Vers | Opération |

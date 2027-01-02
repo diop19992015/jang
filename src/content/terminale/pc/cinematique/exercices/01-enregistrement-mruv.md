@@ -11,7 +11,7 @@ indices:
 
 ## Énoncé
 
-Un mobile se déplace sur un axe $(O\,;\vec{i})$ orienté dans le sens du mouvement. Son équation horaire, pour $t \geq 0$, est
+Un mobile se déplace sur un axe $(O\,;\vec{i})$. Son équation horaire, pour $t \geq 0$, est
 $$
 x(t)=2t^2-4t+5
 $$
@@ -36,7 +36,9 @@ $$
 
 **2. Nature du mouvement.**
 
-L'accélération est constante et égale à $4$ m·s⁻². Le mouvement est donc **rectiligne uniformément varié**, et plus précisément uniformément accéléré lorsque $v_x>0$.
+L'accélération est constante et égale à $4$ m·s⁻². Le mouvement est donc **rectiligne uniformément varié** :
+- pour $0 \leq t < 1$ s, $v_x < 0$ et $a_x > 0$ : le mouvement est **uniformément retardé** ;
+- pour $t > 1$ s, $v_x > 0$ et $a_x > 0$ : il est **uniformément accéléré**.
 
 **3. Changement de sens.**
 
@@ -68,5 +70,5 @@ d = 2+8 = 10 \text{ m}.
 $$
 
 :::remarque Déplacement et distance
-Le **déplacement** entre $t=0$ et $t=3$ est $x(3)-x(0)=11-5=6$ m. Il est différent de la distance parcourue ($10$ m) car le mobile a changé de sens. C'est une distinction classique au BAC.
+Le **déplacement** entre $t=0$ et $t=3$ est $x(3)-x(0)=11-5=6$ m. Il est différent de la distance parcourue ($10$ m) car le mobile a changé de sens.
 :::
