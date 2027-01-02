@@ -14,7 +14,7 @@ source: https://samacours.com/programmes/terminale/mathematiques
 ---
 
 :::remarque À quoi ça sert au BAC ?
-Le dénombrement est la partie la plus accessible des probabilités au BAC L : les questions portent sur le calcul de cardinaux à partir d'un énonce en langage naturel (« 40 élèves ont un téléphone, 25 une calculatrice… »). Un tableau ou un diagramme bien dessiné donne des points certains en quelques minutes.
+Le dénombrement est la partie la plus accessible des probabilités au BAC L : les questions portent sur le calcul de cardinaux à partir d'un énoncé en langage naturel (« 40 élèves ont un téléphone, 25 une calculatrice… »). Un tableau ou un diagramme bien dessiné donne des points certains en quelques minutes.
 :::
 
 ## Rappels : ensembles et cardinaux
@@ -79,7 +79,7 @@ Vérification : $17 + 8 + 12 + 3 = 40$. ✓
 - « au moins l'un des deux » $= \mathrm{card}(A \cup B)$ ;
 - « les deux à la fois » $= \mathrm{card}(A \cap B)$ ;
 - « ni l'un ni l'autre » $= \mathrm{card}(E) - \mathrm{card}(A \cup B)$ ;
-- « au moins $A$ mais pas $B$ » $= \mathrm{card}(A) - \mathrm{card}(A \cap B)$.
+- « $A$ mais pas $B$ » $= \mathrm{card}(A \cap \overline{B}) = \mathrm{card}(A) - \mathrm{card}(A \cap B)$.
 :::
 
 ## La méthode du tableau
@@ -87,8 +87,8 @@ Vérification : $17 + 8 + 12 + 3 = 40$. ✓
 :::methode Tableau à deux entrées (2 × 2)
 1. Créer un tableau dont les lignes décrivent $A$ / $\overline{A}$ et les colonnes $B$ / $\overline{B}$.
 2. Remplir les cases **croisées** à partir des intersections données dans l'énoncé.
-3. Calculer les totaux de lignes et de colonnes avec la règle : ligne + colonne - intersection.
-4. Compléter la case « ni l'un ni l'autre » en soustrayant des totaux.
+3. Compléter les autres cases par différence avec les totaux : par exemple $\mathrm{card}(A \cap \overline{B}) = \mathrm{card}(A) - \mathrm{card}(A \cap B)$.
+4. Compléter la case « ni l'un ni l'autre » en soustrayant les trois autres cases du total.
 5. Vérifier que la somme des quatre cases vaut $\mathrm{card}(E)$.
 :::
 
@@ -106,10 +106,10 @@ Lectures : $40$ lisent les deux journaux, $80$ ne lisent ni l'un ni l'autre, $12
 
 :::methode Résoudre un problème de dénombrement
 1. **Nommer** les événements : écrire « $A$ = … », « $B$ = … » avec leurs cardinaux.
-2. **Traduire** chaque phrase de l'énonce en égalité ou inégalité de cardinaux.
+2. **Traduire** chaque phrase de l'énoncé en égalité ou inégalité de cardinaux.
 3. **Choisir l'outil** : inclusion-exclusion, complémentaire, ou tableau.
 4. **Calculer** en montrant la formule utilisée (les points vont à la rédaction).
-5. **Vérifier** : somme des cases $=$ total, et réponse compatible avec l'énonce.
+5. **Vérifier** : somme des cases $=$ total, et réponse compatible avec l'énoncé.
 :::
 
 ## Problème du « au moins un »
@@ -133,7 +133,7 @@ Donc $50 - 47 = 3$ personnes ne connaissent aucun des trois.
 :::
 
 :::piege « Au moins un » ne se décompose pas en « un seul »
-$\mathrm{card}(A \cup B \cup C)$ compte ceux qui en connaissent **un**, **deux** ou **trois**. Si l'énonce demande « exactement un », il faut soustraire deux fois les zones à deux et trois éléments : dessine le diagramme plutôt que d'utiliser une formule toute faite.
+$\mathrm{card}(A \cup B \cup C)$ compte ceux qui en connaissent **un**, **deux** ou **trois**. Si l'énoncé demande « exactement un », il faut retirer de la réunion tous ceux qui en connaissent au moins deux : le plus sûr est de remplir le diagramme zone par zone, puis d'additionner les trois zones « seul ».
 :::
 
 ## Dénombrement dans un tableau de données
@@ -151,13 +151,33 @@ $\mathrm{card}(A \cup B \cup C)$ compte ceux qui en connaissent **un**, **deux**
 | Histoire | $6$ | $14$ | $20$ |
 | **Total** | $18$ | $22$ | $40$ |
 
-La probabilité qu'un élève choisi au hasard soit une fille qui choisit les maths vaut $\dfrac{8}{40} = 0,2$.
+La proportion de filles qui choisissent les maths parmi les $40$ élèves vaut $\dfrac{8}{40} = 0{,}2$, soit $20\,\%$. Parmi les filles seulement, elle vaut $\dfrac{8}{22} \approx 0{,}36$ : le dénominateur dépend de la population considérée.
+:::
+
+## Arbres et principe multiplicatif
+
+:::formule Principe multiplicatif
+Si un choix se fait en deux étapes, avec $p$ possibilités pour la première et $q$ pour la seconde (quel que soit le premier choix), il y a $p \times q$ choix au total. En particulier :
+$$
+\mathrm{card}(A \times B) = \mathrm{card}(A) \times \mathrm{card}(B).
+$$
+:::
+
+:::exemple Menu et arbre
+Un restaurant propose $3$ entrées et $4$ plats. Un arbre à $3$ branches, chacune suivie de $4$ branches, montre qu'il y a $3 \times 4 = 12$ menus « entrée + plat ».
+:::
+
+:::methode Construire un arbre de choix
+1. Une étape du choix = un niveau de l'arbre.
+2. Chaque branche porte une possibilité ; un chemin complet = un résultat.
+3. Le nombre de résultats est le nombre de chemins (ou le produit des nombres de branches quand ils sont constants).
 :::
 
 ## Ce qu'il faut retenir
 
 - $\mathrm{card}(A \cup B) = \mathrm{card}(A) + \mathrm{card}(B) - \mathrm{card}(A \cap B)$ : l'intersection est **retirée une fois**.
-- Trois ensembles : somme des cards simples - somme des intersections deux à deux + intersection des trois.
+- Trois ensembles : somme des cardinaux simples $-$ somme des intersections deux à deux $+$ intersection des trois.
+- Principe multiplicatif : $\mathrm{card}(A \times B) = \mathrm{card}(A) \times \mathrm{card}(B)$ ; un arbre en donne la preuve visuelle.
 - $\mathrm{card}(\overline{A}) = \mathrm{card}(E) - \mathrm{card}(A)$ : outil des problèmes « au moins un » et « aucun ».
 - Le diagramme de Venn et le tableau 2 × 2 se remplissent **du centre vers l'extérieur**.
 - La somme de toutes les cases doit toujours valoir le total de l'univers : c'est ta vérification.

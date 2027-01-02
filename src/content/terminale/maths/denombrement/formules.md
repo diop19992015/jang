@@ -58,7 +58,7 @@ $$
 
 :::formule Formules à reconnaître dans l'énoncé
 $$
-\text{exactement } A = \mathrm{card}(A) - \mathrm{card}(A \cap B)
+A \text{ mais pas } B : \mathrm{card}(A \cap \overline{B}) = \mathrm{card}(A) - \mathrm{card}(A \cap B)
 $$
 
 $$
@@ -78,10 +78,18 @@ $$
 Remplir **du centre vers l'extérieur** : intersection des trois, puis intersections deux à deux, puis parties « un seul », puis le complémentaire. Le total doit retomber sur $\mathrm{card}(E)$.
 :::
 
+## Principe multiplicatif
+
+:::formule Produit cartésien
+$$
+\mathrm{card}(A \times B) = \mathrm{card}(A) \times \mathrm{card}(B)
+$$
+:::
+
 ## À mémoriser absolument
 
 - Réunion : somme **moins** l'intersection (compter deux fois = erreur).
 - Trois ensembles : $+$ simple, $-$ double, $+$ triple.
-- Complémentaire : univers moins la card.
+- Complémentaire : cardinal de l'univers moins celui de $A$.
 - Ensembles disjoints : on additionne simplement.
 - Toujours nommer les ensembles et donner l'univers.

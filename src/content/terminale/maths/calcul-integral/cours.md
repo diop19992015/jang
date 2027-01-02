@@ -15,7 +15,7 @@ source: https://samacours.com/programmes/terminale/mathematiques
 ---
 
 :::remarque À quoi ça sert au BAC ?
-Le calcul intégral est le **cœur de l'analyse** : calculer des aires avec la fonction primitive, utiliser les propriétés de l'intégrale (linéarité, décomposition d'intervalle), résoudre une équation du type $\int_0^x f = F$ ou démontrer une inégalité intégrale. Il apparaît chaque année, en question longue comme dans les questions courtes de la partie « probabilités » (loi uniforme).
+Le calcul intégral est le **cœur de l'analyse** : calculer des aires avec la fonction primitive, utiliser les propriétés de l'intégrale (linéarité, décomposition d'intervalle), résoudre une équation du type $\int_0^x f = F$ ou démontrer une inégalité intégrale. Il apparaît très souvent au BAC, en général à la fin du problème d’analyse (calcul d’une aire ou d’une valeur moyenne).
 :::
 
 ## Primitives
@@ -53,7 +53,7 @@ Deux primitives de $f$ sur $I$ diffèrent d'une **constante** : si $F$ et $G$ so
 
 :::erreur Les erreurs classiques
 1. Oublier que la primitive de $\dfrac{1}{x}$ est $\ln\vert x\vert$ (et non $\ln\,x$ si $x$ peut être négatif).
-2. Écrire la primitive de $x^5$ comme $\dfrac{x^6}{6}$ — c'est juste — mais celle de $\dfrac{1}{x^2} = x^{-2}$ comme $\dfrac{x^{-1}}{-1} = -\dfrac{1}{x}$ : vérifier $n \neq -1$.
+2. Appliquer $\dfrac{x^{n+1}}{n+1}$ à $\dfrac{1}{x} = x^{-1}$ : c’est interdit ($n = -1$), une primitive de $\dfrac{1}{x}$ est $\ln\vert x\vert$. En revanche, pour $\dfrac{1}{x^2} = x^{-2}$ ($n = -2$), la formule donne bien $\dfrac{x^{-1}}{-1} = -\dfrac{1}{x}$.
 3. Oublier le facteur $\dfrac{1}{a}$ dans la primitive de $e^{ax}$ ou de $\cos(ax)$.
 4. Confondre « une primitive » et « l'ensemble des primitives » : sans $+k$, la réponse est incomplète si l'énoncé le demande.
 :::
@@ -71,17 +71,17 @@ $$
 ## Intégrale : définition et propriétés
 
 :::definition Intégrale
-Si $F$ est une primitive de $f$ sur $[a\,;\,b]$, on définit
+Soit $f$ une fonction **continue** sur un intervalle $I$, $a$ et $b$ deux réels de $I$. Toute fonction continue sur $I$ admet des primitives sur $I$ ; si $F$ est l’une d’elles, on définit
 
 $$
 \boxed{\;\int_a^b f(x)\,dx = F(b) - F(a) = \Big[F(x)\Big]_a^b\;}
 $$
 
-C'est le **théorème fondamental du calcul intégral**.
+Le résultat ne dépend pas de la primitive choisie (la constante $k$ disparaît dans la différence).
 :::
 
 :::formule Propriétés
-Pour $f$ et $g$ intégrables sur $[a\,;\,b]$ et $\lambda$, $\mu$ réels :
+Pour $f$ et $g$ continues sur un intervalle contenant $a$, $b$ et $c$, et $\lambda$, $\mu$ réels :
 
 $$
 \int_a^b \big(\lambda f + \mu g\big) = \lambda \int_a^b f + \mu \int_a^b g \quad (\text{linéarité})
@@ -94,12 +94,14 @@ $$
 $$
 
 $$
-\left(\int_a^x f(t)\,dt\right)' = f(x) \quad (\text{formule de Leibniz})
+\left(\int_a^x f(t)\,dt\right)' = f(x)
 $$
+
+La fonction $x \mapsto \displaystyle\int_a^x f(t)\,dt$ est **la primitive de $f$ qui s’annule en $a$**.
 :::
 
 :::formule Inégalités intégrales
-Si $f(x) \leq g(x)$ pour tout $x \in [a\,;\,b]$ :
+On suppose ici $a \leq b$. Si $f(x) \leq g(x)$ pour tout $x \in [a\,;\,b]$ :
 
 $$
 \int_a^b f(x)\,dx \leq \int_a^b g(x)\,dx
@@ -148,7 +150,7 @@ $$
 Si l'ordre des courbes n'est pas connu, on intègre $|f - g|$ en séparant les intervalles où le signe change.
 :::
 
-:::formule Fonction signe et aire totale
+:::formule Fonction qui change de signe
 Si $f$ change de signe sur $[a\,;\,b]$ en $c$ :
 
 $$
@@ -163,7 +165,7 @@ On **prend la valeur absolue de chaque morceau** : une aire est toujours positiv
 2. **Trouver les points d'intersection** (résolution d'équation $f = g$) : ce sont les bornes d'intégration.
 3. **Déterminer le signe** de $f$ (ou $f - g$) sur chaque intervalle.
 4. **Écrire l'intégrale** (ou la somme d'intégrales si le signe change).
-5. **Calculer** par une primitive et conclure avec l'unité (« unités carrées »).
+5. **Calculer** par une primitive et conclure avec l'unité (en unités d’aire, notées u.a.).
 :::
 
 :::exemple Aire d'un triangle (contrôle)
@@ -172,6 +174,34 @@ L'aire sous $f(x) = x$ sur $[0\,;\,2]$ vaut $\displaystyle\int_0^2 x\,dx = \Big[
 
 :::piege L'intégrale n'est pas toujours une aire
 $\int_{-1}^{1} x\,dx = 0$ alors que la courbe décrit deux triangles d'aire $1/2$ de part et d'autre : les deux morceaux se **compensent**. L'aire géométrique totale vaut $1$. Toujours vérifier le signe de l'intégrande avant d'annoncer « l'aire est... ».
+:::
+
+## Valeur moyenne et intégration par parties
+
+:::formule Valeur moyenne
+Si $f$ est continue sur $[a\,;\,b]$ avec $a < b$, la **valeur moyenne** de $f$ sur $[a\,;\,b]$ est
+$$
+\mu = \frac{1}{b - a} \int_a^b f(x)\,dx.
+$$
+Si $f \geq 0$, le rectangle de base $b - a$ et de hauteur $\mu$ a la même aire que le domaine sous la courbe.
+:::
+
+:::exemple Valeur moyenne
+Valeur moyenne de $f(x) = x^2$ sur $[0\,;\,3]$ : $\mu = \dfrac{1}{3} \displaystyle\int_0^3 x^2\,dx = \dfrac{1}{3} \Big[\dfrac{x^3}{3}\Big]_0^3 = \dfrac{1}{3} \times 9 = 3$.
+:::
+
+:::formule Intégration par parties (séries S)
+Si $u$ et $v$ sont dérivables sur $[a\,;\,b]$, de dérivées continues :
+$$
+\int_a^b u(x)\,v'(x)\,dx = \Big[u(x)\,v(x)\Big]_a^b - \int_a^b u'(x)\,v(x)\,dx.
+$$
+:::
+
+:::exemple Intégration par parties
+$\displaystyle\int_0^1 x\,e^x\,dx$ : on pose $u(x) = x$ et $v'(x) = e^x$, d’où $u'(x) = 1$ et $v(x) = e^x$.
+$$
+\int_0^1 x\,e^x\,dx = \Big[x\,e^x\Big]_0^1 - \int_0^1 e^x\,dx = e - \Big[e^x\Big]_0^1 = e - (e - 1) = 1.
+$$
 :::
 
 ## Calculs utiles et méthodes
@@ -188,7 +218,7 @@ $$
 On donne souvent $I(a) = \int_0^1 (ax + 1)\,dx = 3$ : on calcule $I(a)$ en fonction de $a$ (ici $\dfrac{a}{2} + 1$), puis on résout l'équation $\dfrac{a}{2} + 1 = 3$ pour trouver $a = 4$.
 :::
 
-:::methode Formule de Leibniz au BAC
+:::methode Intégrale à borne variable au BAC
 Si $F(x) = \int_a^x f(t)\,dt$ :
 
 - $F(a) = 0$ ;
@@ -196,7 +226,7 @@ Si $F(x) = \int_a^x f(t)\,dt$ :
 - $F$ est une primitive de $f$ sur l'intervalle.
 :::
 
-:::exemple Leibniz
+:::exemple Intégrale à borne variable
 Soit $F(x) = \int_0^x (t^2 + 1)\,dt$. Alors $F'(x) = x^2 + 1$ et $F(x) = \dfrac{x^3}{3} + x$.
 :::
 
@@ -207,4 +237,5 @@ Soit $F(x) = \int_0^x (t^2 + 1)\,dt$. Alors $F'(x) = x^2 + 1$ et $F(x) = \dfrac{
 - $\displaystyle\int_a^b f = F(b) - F(a)$ : toujours **soustraire** la valeur en $a$.
 - Propriétés : linéarité, $\int_a^b = -\int_b^a$, $\int_a^c + \int_c^b$, $(\int_a^x f)' = f(x)$.
 - Aire $= \int f$ si $f \geq 0$ ; entre deux courbes $= \int (f - g)$ si $f \geq g$ ; sinon découper aux changements de signe.
+- Valeur moyenne : $\mu = \dfrac{1}{b-a}\displaystyle\int_a^b f$ ; intégration par parties : $\int u v' = [uv] - \int u' v$.
 - Points d'intersection = bornes d'intégration ; tracer avant de calculer.

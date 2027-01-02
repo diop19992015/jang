@@ -30,7 +30,7 @@ $$
 | $g(t) = \dfrac{1}{\sqrt{t}}$ | $f(x) > 0$ |
 
 :::remarque Réflexe du BAC
-Un énonce qui demande « l'ensemble de définition de $g \circ f$ » attend **deux justifications** : « $x \in D_f$ » et « $f(x) \in D_g$ ». Une réponse sans justification ne rapporte qu'une partie des points.
+Un énoncé qui demande « l'ensemble de définition de $g \circ f$ » attend **deux justifications** : « $x \in D_f$ » et « $f(x) \in D_g$ ». Une réponse sans justification ne rapporte qu'une partie des points.
 :::
 
 ## Propriétés
@@ -77,7 +77,15 @@ $$
 :::
 
 :::remarque Lecture graphique
-La pente de $g \circ f$ est le **produit** des pentes de $f$ et de $g$ : si $f$ relève d'un facteur $2$ et que $g$ change le sens ($-1$), la composition relève de $-2$.
+Le coefficient directeur de $g \circ f$ est le **produit** de ceux de $f$ et de $g$ : avec $f$ de coefficient $2$ et $g$ de coefficient $-1$, la composée a pour coefficient $-2$.
+:::
+
+## Dérivée
+
+:::formule Dérivée d'une composée
+$$
+(g \circ f)'(x) = f'(x) \times g'\big(f(x)\big)
+$$
 :::
 
 ## Résolution d'une équation composée
@@ -97,7 +105,7 @@ $$
 ## À mémoriser absolument
 
 - $(g \circ f)(x) = g(f(x))$ : $f$ d'abord, $g$ ensuite.
-- Le domaine est **plus petit ou égal** à $D_f$.
+- Le domaine de $g \circ f$ est **inclus** dans $D_f$.
 - Composition associative, **non commutative**.
 - Affines : pente de la composition = produit des pentes.
 - Toujours vérifier les solutions trouvées par rapport au domaine.

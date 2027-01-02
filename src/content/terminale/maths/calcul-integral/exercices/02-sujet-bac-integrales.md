@@ -52,7 +52,7 @@ $$
 
 **3. Fonction $F(x) = \displaystyle\int_0^x (t^2 - 4)\,dt$.**
 
-Justification par la **formule de Leibniz** : si $F(x) = \int_0^x f(t)\,dt$ avec $f$ continue, alors
+Justification : $f$ est continue sur $\mathbb{R}$, donc $F(x) = \int_0^x f(t)\,dt$ est la primitive de $f$ qui s’annule en $0$. Ainsi
 
 $$
 F'(x) = f(x) = x^2 - 4 \quad \text{pour tout } x \in \mathbb{R}.
@@ -94,7 +94,7 @@ $$
 (On retrouve le résultat de la question 2 multiplié par $2$.)
 
 $$
-S_1 = \frac{32}{3} \;\text{unités carrées}
+S_1 = \frac{32}{3} \;\text{unités d’aire}
 $$
 
 **6. Aire $S_2$ sur $[0\,;\,3]$.**
@@ -111,7 +111,7 @@ $$
 $$
 
 $$
-S_2 = \frac{16}{3} + \frac{7}{3} = \frac{23}{3} \approx 7{,}67 \;\text{unités carrées}
+S_2 = \frac{16}{3} + \frac{7}{3} = \frac{23}{3} \approx 7{,}67 \;\text{unités d’aire}
 $$
 
 *Contrôle :* $S_2 > 0$ ✓ et l'intégrale signée $\int_0^3 (x^2-4)\,dx = -3$ correspond bien à $\dfrac{16}{3} \times (-1) + \dfrac{7}{3} = -\dfrac{16}{3} + \dfrac{7}{3} = -3$ ✓.
@@ -138,13 +138,15 @@ $$
 \boxed{a = 2}
 $$
 
-*Interprétation :* sur $[1\,;\,2]$, la fonction $2x - 3$ est négative (l'intégrale vaut $-2$), et sur $[2\,;\,a]$ elle est positive. Avec $a = 2$ : $\int_1^2 (2x-3)\,dx = (4 - 6) - (1 - 3) = -2 + 2 = 0$ ✓ — l'équation $a^2 - 3a + 2 = 0$ admet bien $a = 2$ comme unique solution $> 1$.
+*Vérification :* $\int_1^2 (2x-3)\,dx = (4 - 6) - (1 - 3) = -2 + 2 = 0$ ✓.
+
+*Interprétation :* $2x - 3 \leq 0$ sur $[1\,;\,1{,}5]$ et $2x - 3 \geq 0$ sur $[1{,}5\,;\,2]$. Les deux parties ont la même aire ($\dfrac{1}{4}$ u.a. chacune) : elles se compensent dans l’intégrale signée.
 
 :::methode Ce que le correcteur attend
 - Chaque primitive **écrite** avant le remplacement des bornes.
 - La distinction explicite entre **intégrale signée** et **aire** (« $f \leq 0$ donc on intègre $4 - x^2$ »).
 - Le découpage aux changements de signe avec les deux intégrales calculées séparément.
-- La formule de Leibniz citée pour justifier $F'(x) = f(x)$.
+- La continuité de $f$ citée pour justifier que $F$ est la primitive de $f$ qui s’annule en $0$.
 - La condition $a > 1$ utilisée pour éliminer une racine.
 :::
 

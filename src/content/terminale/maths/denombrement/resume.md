@@ -23,13 +23,10 @@ $$
 
 :::formule Trois ensembles
 $$
-\mathrm{card}(A \cup B \cup C) = \sum \mathrm{cards} - \sum \mathrm{intersections\;2\;à\;2} + \mathrm{card}(A \cap B \cap C)
+\mathrm{card}(A \cup B \cup C) = \mathrm{card}(A) + \mathrm{card}(B) + \mathrm{card}(C) - \mathrm{card}(A \cap B) - \mathrm{card}(A \cap C) - \mathrm{card}(B \cap C) + \mathrm{card}(A \cap B \cap C)
 $$
 
-Concrètement :
-$$
-s + b + c - (ab + ac + bc) + abc
-$$
+Règle : $+$ les cardinaux simples, $-$ les intersections deux à deux, $+$ l'intersection des trois.
 :::
 
 :::formule Complémentaire
@@ -48,6 +45,13 @@ $$
 | ni l'un ni l'autre | $\mathrm{card}(E) - \mathrm{card}(A \cup B)$ |
 | $A$ mais pas $B$ | $\mathrm{card}(A) - \mathrm{card}(A \cap B)$ |
 | exactement un des trois | $\mathrm{card}(A \cup B \cup C) - \mathrm{card}(\text{au moins deux})$ |
+:::
+
+:::formule Principe multiplicatif
+$$
+\mathrm{card}(A \times B) = \mathrm{card}(A) \times \mathrm{card}(B)
+$$
+Un choix en deux étapes ($p$ puis $q$ possibilités) donne $p \times q$ résultats.
 :::
 
 ## Méthode express
@@ -74,5 +78,6 @@ $$
 - **Complémentaire** $\overline{A}$ : « pas $A$ » dans $E$.
 - **Disjoints** : $A \cap B = \varnothing$ (aucun élément commun).
 - **Cardinal** : nombre d'éléments de l'ensemble.
-- **Principe d'inclusion-exclusion** : somme des cards moins les intersections, pour ne jamais compter deux fois.
+- **Principe d'inclusion-exclusion** : somme des cardinaux moins les intersections (puis plus l'intersection des trois), pour ne jamais compter deux fois.
+- **Produit cartésien** $A \times B$ : ensemble des couples $(a\,;\,b)$ avec $a \in A$ et $b \in B$.
 - **Diagramme de Venn** : représentation graphique des ensembles par des disques superposés.

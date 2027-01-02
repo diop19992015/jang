@@ -105,7 +105,7 @@ $$
 $$
 
 $$
-S = 2 + 2 = 4 \;\text{unités carrées}.
+S = 2 + 2 = 4 \;\text{unités d’aire}.
 $$
 
 *Vérification géométrique :* la courbe forme avec l'axe et les droites $x = 0$, $x = 4$ **deux triangles** :

@@ -33,7 +33,7 @@ Lors d'un sondage mené auprès de $250$ lycéens de Dakar, on recueille les inf
 **Partie C — Interprétation**
 
 5. Combien de lycéens possèdent **exactement un** des trois appareils ?
-6. Un lycéen est tiré au hasard. Calculer la proportion des lycéens qui possèdent un smartphone mais pas d'ordinateur.
+6. Calculer la proportion, parmi les $250$ lycéens, de ceux qui possèdent un smartphone mais pas d'ordinateur.
 
 ## Solution
 
@@ -124,5 +124,5 @@ $$
 :::
 
 :::remarque Barème indicatif (10 points)
-Partie A : 4 points (2 + 1 + 1). Partie B : 3 points. Partie C : 3 points (1,5 + 1,5). Un diagramme non rempli mais une inclusion-exclusion correcte conserve les points de la question 2.
+Partie A : 4 points (2 + 1 + 1). Partie B : 3 points. Partie C : 3 points (1,5 + 1,5).
 :::

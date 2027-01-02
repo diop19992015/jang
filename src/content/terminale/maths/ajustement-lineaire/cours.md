@@ -15,7 +15,7 @@ source: https://samacours.com/programmes/terminale/mathematiques
 ---
 
 :::remarque À quoi ça sert au BAC ?
-L'ajustement linéaire est le cœur du sujet de **statistiques** : on donne un tableau de $n$ couples $(x_i\,;\,y_i)$, on demande le coefficient de corrélation, l'équation de la droite de régression, puis une **prévision**. Ce sont $4$ à $6$ points du BAC L, toujours avec la même procédure : calculs guidés par la calculatrice, puis rédaction justifiée.
+L'ajustement linéaire est le cœur du sujet de **statistiques** : on donne un tableau de $n$ couples $(x_i\,;\,y_i)$, on demande le coefficient de corrélation, l'équation de la droite de régression, puis une **prévision**. C’est un exercice fréquent au BAC, toujours traité avec la même procédure : calculs guidés par la calculatrice, puis rédaction justifiée.
 :::
 
 ## Statistiques descriptives : rappels
@@ -121,7 +121,7 @@ La droite de régression est $y = 1{,}2\,x + 6$. Vérification : $1{,}2 \times 5
 ## Prévisions
 
 :::methode Faire une prévision
-1. S'assurer que la **droite de réression** est bien $y = ax + b$ (et pas l'autre).
+1. S'assurer que la **droite de régression** est bien $y = ax + b$ (et pas l'autre).
 2. Remplacer $x$ par la valeur donnée : $\hat{y} = a x_0 + b$.
 3. Interpréter **dans le contexte** (unités, phrases) : « pour $x = 7$ kg, on prévoit $y = 14{,}4$ cm ».
 4. Si la valeur de $x_0$ est **proche** des $x_i$ du tableau, la prévision est fiable ; si elle est très éloignée, c'est une **extrapolation** : préciser que la fiabilité diminue.

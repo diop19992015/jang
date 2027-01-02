@@ -50,6 +50,13 @@ Double condition : $x$ doit être dans le domaine de $f$, **et** $f(x)$ doit êt
 Nombre **pair** de fonctions décroissantes $\Rightarrow$ composition croissante.
 :::
 
+:::formule Dérivée d'une composée
+$$
+(g \circ f)'(x) = f'(x) \times g'\big(f(x)\big)
+$$
+Exemples : $(u^n)' = n\,u'\,u^{n-1}$, $(\sqrt{u})' = \dfrac{u'}{2\sqrt{u}}$, $(e^u)' = u'e^u$.
+:::
+
 :::formule Fonctions affines composées
 Si $f(x) = ax+b$ et $g(x) = a'x+b'$, alors :
 

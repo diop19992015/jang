@@ -10,7 +10,6 @@
 | $e^x$ | $e^x + k$ |
 | $\cos x$ | $\sin x + k$ |
 | $\sin x$ | $-\cos x + k$ |
-| $\dfrac{1}{1+x^2}$ | $\arctan(x) + k$ (si vu) |
 :::
 
 :::formule Avec un paramètre $a \neq 0$
@@ -71,13 +70,14 @@ $$
 $$
 :::
 
-:::formule Formule de Leibniz
+:::formule Intégrale à borne variable
 $$
 F(x) = \int_a^x f(t)\,dt \;\Longrightarrow\; F'(x) = f(x) \quad \text{et} \quad F(a) = 0
 $$
 :::
 
 :::formule Inégalités
+Pour $a \leq b$ :
 $$
 0 \leq f \leq g \text{ sur } [a\,;\,b] \;\Longrightarrow\; 0 \leq \int_a^b f \leq \int_a^b g
 $$
@@ -124,9 +124,23 @@ L'aire géométrique est **toujours positive** : on additionne les morceaux posi
 
 :::remarque Aire d'une forme connue (contrôle rapide)
 - Triangle d'aire $\dfrac{\text{base} \times \text{hauteur}}{2}$ ;
-- Trapèze ; demi-cercle de rayon $r$ : $\dfrac{\pi r^2}{2}$.
+- Trapèze : $\dfrac{(B + b) \times h}{2}$ ; demi-disque de rayon $r$ : $\dfrac{\pi r^2}{2}$.
 
 Comparer le résultat de l'intégrale à la forme géométrique : si ça colle, le calcul est juste.
+:::
+
+## Valeur moyenne et intégration par parties
+
+:::formule Valeur moyenne
+$$
+\mu = \frac{1}{b - a}\int_a^b f(x)\,dx \qquad (a < b)
+$$
+:::
+
+:::formule Intégration par parties (séries S)
+$$
+\int_a^b u(x)\,v'(x)\,dx = \Big[u(x)\,v(x)\Big]_a^b - \int_a^b u'(x)\,v(x)\,dx
+$$
 :::
 
 ## À mémoriser absolument

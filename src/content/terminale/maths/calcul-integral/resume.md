@@ -82,7 +82,7 @@ Si le signe change : découper et prendre la **valeur absolue** de chaque morcea
 
 :::formule Inégalités intégrales
 $$
-f \leq g \text{ sur } [a\,;\,b] \Rightarrow \int_a^b f \leq \int_a^b g
+a \leq b \text{ et } f \leq g \text{ sur } [a\,;\,b] \Rightarrow \int_a^b f \leq \int_a^b g
 $$
 
 $$
@@ -95,15 +95,16 @@ $$
 1. **Primitive** : reconnaître la forme (puissance, $1/x$, exponentielle, trigonométrique, $u'/u$, $u'e^u$), ajouter $k$ si demandé.
 2. **Intégrale définie** : $F(b) - F(a)$, en montrant les deux remplacements.
 3. **Aire** : tracer $\to$ trouver les intersections (bornes) $\to$ vérifier le signe $\to$ écrire l'intégrale $\to$ conclure avec l'unité.
-4. **Leibniz** : $\left(\int_a^x f\right)' = f(x)$ ; $F(a) = 0$.
+4. **Borne variable** : $\left(\int_a^x f\right)' = f(x)$ ; $F(a) = 0$.
 5. **Paramètre** : calculer l'intégrale en fonction du paramètre, puis résoudre l'équation donnée.
+6. **Valeur moyenne** : $\mu = \dfrac{1}{b-a}\displaystyle\int_a^b f$ ; **par parties** (séries S) : $\int_a^b u v' = [uv]_a^b - \int_a^b u' v$.
 
 :::erreur Les erreurs qui coûtent des points
 1. $F(b) + F(a)$ au lieu de $F(b) - F(a)$.
 2. Oublier $\dfrac{1}{a}$ pour $e^{ax}$ ou $\sin(ax)$.
 3. Annoncer « l'aire $= 0$ » quand l'intégrande change de signe : il faut sommer les aires **positives**.
 4. Utiliser $\ln\,x$ au lieu de $\ln\vert x\vert$ quand l'intervalle contient des valeurs négatives.
-5. Oublier de soustraire l'intersection $g$ dans « aire entre deux courbes ».
+5. Oublier de soustraire $g$ dans l’aire entre deux courbes, ou intégrer $g - f$ quand $f \geq g$.
 6. Laisser une réponse sans unité dans un problème géométrique.
 :::
 
@@ -114,6 +115,7 @@ $$
 - **Intégrale indéterminée** : $\int f(x)\,dx = F(x) + k$ (ensemble des primitives).
 - **Théorème fondamental du calcul intégral** : $\int_a^b f = F(b) - F(a)$.
 - **Linéarité** : l'intégrale passe aux combinaisons linéaires.
-- **Formule de Leibniz** : dérivation d'une intégrale à borne variable.
+- **Intégrale à borne variable** : $x \mapsto \int_a^x f(t)\,dt$, primitive de $f$ qui s’annule en $a$.
+- **Valeur moyenne** : $\dfrac{1}{b-a}\int_a^b f$.
 - **Aire sous la courbe** : intégrale d'une fonction positive.
 - **Aire entre deux courbes** : intégrale de la différence des fonctions.

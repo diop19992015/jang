@@ -3,24 +3,24 @@ titre: Sujet type BAC — Ajustement linéaire et prévisions
 difficulte: 3
 type: bac
 indices:
-  - Lis d'abord le tableau augmenté : n, moyennes, écarts-types et somme des produits te sont donnés.
+  - Lis d'abord les valeurs données : moyennes, écarts-types et covariance te sont fournis.
   - Écris chaque formule avant de remplacer les nombres par les valeurs.
   - Interprète systématiquement r_xy et conclus chaque prévision dans le contexte.
 ---
 
 ## Énoncé
 
-Le tableau ci-dessous donne, pour $6$ villes sénégalaises, la moyenne annuelle des températures maximales $x$ (en °C) et le nombre moyen de jours de pluie $y$ par an.
+Le tableau ci-dessous donne, pour $6$ villes, la moyenne annuelle des températures maximales $x$ (en °C) et le nombre moyen de jours de pluie $y$ par an (données fictives).
 
 | Ville | $1$ | $2$ | $3$ | $4$ | $5$ | $6$ |
 | --- | --- | --- | --- | --- | --- | --- |
 | $x$ (température max) | $30$ | $32$ | $33$ | $34$ | $36$ | $38$ |
-| $y$ (jours de pluie) | $60$ | $52$ | $48$ | $42$ | $35$ | $28$ |
+| $y$ (jours de pluie) | $58$ | $55$ | $45$ | $46$ | $36$ | $30$ |
 
-On donne :
+On donne (valeurs arrondies au centième) :
 
 $$
-\overline{x} = 33{,}83, \qquad \overline{y} = 44{,}17, \qquad \sigma_x \approx 2{,}62, \qquad \sigma_y \approx 11{,}26, \qquad s_{xy} \approx -28{,}90.
+\overline{x} \approx 33{,}83, \qquad \overline{y} = 45, \qquad \sigma_x \approx 2{,}61, \qquad \sigma_y \approx 9{,}80, \qquad s_{xy} = -25.
 $$
 
 **Partie A — Corrélation**
@@ -37,7 +37,7 @@ $$
 **Partie C — Prévisions**
 
 6. Prévoir le nombre de jours de pluie pour une ville dont la température maximale moyenne est $35$ °C. Interpréter.
-7. Un climatologue affirme : « Pour $x = 45$ °C, la ville n'aurait aucun jour de pluie ». Discuter cette affirmation au regard de la méthode.
+7. Une personne affirme : « D’après ce modèle, dans une ville où $x = 48$ °C, il ne pleuvrait jamais ». Discuter cette affirmation.
 
 ## Solution
 
@@ -46,68 +46,62 @@ $$
 **1. Calcul de $r_{xy}$.**
 
 $$
-r_{xy} = \frac{s_{xy}}{\sigma_x \times \sigma_y} = \frac{-28{,}90}{2{,}62 \times 11{,}26} = \frac{-28{,}90}{29{,}50} \approx -0{,}98.
+r_{xy} = \frac{s_{xy}}{\sigma_x \times \sigma_y} = \frac{-25}{2{,}61 \times 9{,}80} = \frac{-25}{25{,}578} \approx -0{,}98.
 $$
 
-Donc $r_{xy} \approx -0{,}98$, bien compris entre $-1$ et $+1$, comme prévu.
+Donc $r_{xy} \approx -0{,}98$, bien compris entre $-1$ et $+1$.
 
 **2. Interprétation.**
 
-$r_{xy}$ est **négatif** et **très proche de $-1$** : le lien linéaire entre la température maximale moyenne et le nombre de jours de pluie est **négatif et très fort**. Concrètement, plus la température est élevée, moins il pleut, et les points du nuage sont très proches d'une droite décroissante.
+$r_{xy}$ est **négatif** et **très proche de $-1$** : le lien linéaire entre la température maximale moyenne et le nombre de jours de pluie est **négatif et très fort**. Plus la température est élevée, moins il pleut, et les points du nuage sont très proches d'une droite décroissante.
 
 **Partie B**
 
 **3. Pente.**
 
 $$
-a = \frac{s_{xy}}{\sigma_x^2} = \frac{-28{,}90}{(2{,}62)^2} = \frac{-28{,}90}{6{,}8644} \approx -4{,}21.
+a = \frac{s_{xy}}{\sigma_x^2} = \frac{-25}{(2{,}61)^2} = \frac{-25}{6{,}8121} \approx -3{,}67.
 $$
 
-Contrôle par l'autre formule :
-
-$$
-a = r_{xy} \times \frac{\sigma_y}{\sigma_x} \approx -0{,}98 \times \frac{11{,}26}{2{,}62} \approx -0{,}98 \times 4{,}30 \approx -4{,}21. \;\checkmark
-$$
-
-La pente est négative, ce qui est cohérent avec $r_{xy} < 0$.
+La pente est négative, ce qui est cohérent avec $r_{xy} < 0$. (Avec l’autre formule, $a = r_{xy} \times \dfrac{\sigma_y}{\sigma_x}$, on retrouve $-3{,}67$ à condition d’utiliser la valeur non arrondie $r_{xy} \approx -0{,}977$.)
 
 **4. Ordonnée à l'origine et équation.**
 
 $$
-b = \overline{y} - a\,\overline{x} = 44{,}17 - (-4{,}21 \times 33{,}83) = 44{,}17 + 142{,}42 \approx 186{,}59.
+b = \overline{y} - a\,\overline{x} = 45 - (-3{,}67) \times 33{,}83 = 45 + 124{,}16 \approx 169{,}16.
 $$
 
-En effet $4{,}21 \times 33{,}83 = 142{,}4243 \approx 142{,}42$.
+(En effet, $3{,}67 \times 33{,}83 = 124{,}1561$.)
 
 $$
-\mathcal{D}: y = -4{,}21\,x + 186{,}59.
+\mathcal{D}: y = -3{,}67\,x + 169{,}16.
 $$
 
 **5. Vérification.**
 
 $$
--4{,}21 \times 33{,}83 + 186{,}59 = -142{,}42 + 186{,}59 = 44{,}17 = \overline{y}.
+-3{,}67 \times 33{,}83 + 169{,}16 = -124{,}16 + 169{,}16 = 45 = \overline{y}.
 $$
 
-Le centre du nuage $(33{,}83\,;\,44{,}17)$ appartient bien à la droite de régression. ✓
+Le point moyen $(33{,}83\,;\,45)$ appartient bien à la droite de régression. ✓
 
 **Partie C**
 
 **6. Prévision pour $x = 35$.**
 
 $$
-\hat{y} = -4{,}21 \times 35 + 186{,}59 = -147{,}35 + 186{,}59 = 39{,}24.
+\hat{y} = -3{,}67 \times 35 + 169{,}16 = -128{,}45 + 169{,}16 = 40{,}71.
 $$
 
-**Interprétation :** pour une ville dont la température maximale moyenne est $35$ °C, la droite prévoit environ **$39$ jours de pluie par an**. La valeur $35$ est comprise dans l'intervalle des données ($[30\,;\,38]$) : la prévision est donc fiable.
+**Interprétation :** pour une ville dont la température maximale moyenne est $35$ °C, la droite prévoit environ **$41$ jours de pluie par an**. La valeur $35$ est comprise dans l'intervalle des données ($[30\,;\,38]$) : c’est une interpolation, la prévision est raisonnable.
 
 **7. Discussion de l'affirmation.**
 
-L'affirmation est **sans valeur** pour deux raisons :
+L'affirmation n’est **pas justifiée**, pour deux raisons :
 
-1. $x = 45$ °C est **très loin** des valeurs observées ($30$ à $38$) : c'est une **extrapolation**, or la droite n'a été validée que sur l'intervalle des données. En appliquant la droite : $\hat{y} = -4{,}21 \times 45 + 186{,}59 = -189{,}45 + 186{,}59 = -2{,}86$, ce qui donne un nombre de jours **négatif** : une absurdité physique qui montre les limites de l'extrapolation.
+1. $x = 48$ °C est **très loin** des valeurs observées ($30$ à $38$ °C) : c'est une **extrapolation**, alors que la droite n'a été validée que sur l'intervalle des données. D’ailleurs, la droite donne $\hat{y} = -3{,}67 \times 48 + 169{,}16 = -176{,}16 + 169{,}16 = -7$, un nombre de jours **négatif** : c’est absurde, ce qui montre que le modèle n’a plus de sens aussi loin des données.
 
-2. La droite de régression traduit une **tendance moyenne**, pas une loi exacte : elle ne permet pas d'affirmer qu'un événement précis se produira (« aucun jour de pluie »).
+2. La droite de régression traduit une **tendance moyenne**, pas une loi exacte : elle ne permet pas d'affirmer qu'un événement précis se produira (« il ne pleuvrait jamais »).
 
 :::methode Ce que le correcteur attend
 - Chaque formule **écrite** avant le remplacement numérique.
@@ -117,5 +111,5 @@ L'affirmation est **sans valeur** pour deux raisons :
 :::
 
 :::remarque Barème indicatif (10 points)
-Partie A : 3 points ($2 + 1$). Partie B : 4 points ($1 + 2 + 1$). Partie C : 3 points ($1{,}5 + 1{,}5$). Une interprétation donnée sans valeur de $r_{xy}$ perdra le point de la question 2.
+Partie A : 3 points ($2 + 1$). Partie B : 4 points ($1 + 2 + 1$). Partie C : 3 points ($1{,}5 + 1{,}5$).
 :::

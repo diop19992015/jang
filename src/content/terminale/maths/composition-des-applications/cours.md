@@ -13,7 +13,7 @@ source: https://samacours.com/programmes/terminale/mathematiques
 ---
 
 :::remarque À quoi ça sert au BAC ?
-La composition d'applications intervient dès qu'un énonce demande « donner l'ensemble de définition de $g \circ f$ », « calculer $(g \circ f)(x)$ » ou « écrire $h$ sous la forme $g \circ f$ ». C'est aussi la porte d'entrée de la règle de dérivation des fonctions composées, qui rapporte souvent des points dans les questions d'étude de fonction.
+La composition d'applications intervient dès qu'un énoncé demande « donner l'ensemble de définition de $g \circ f$ », « calculer $(g \circ f)(x)$ » ou « écrire $h$ sous la forme $g \circ f$ ». C'est aussi la porte d'entrée de la règle de dérivation des fonctions composées, qui rapporte souvent des points dans les questions d'étude de fonction.
 :::
 
 ## Composition de deux applications
@@ -96,7 +96,7 @@ $$
 f^{-1} \circ f = \mathrm{id}, \qquad f \circ f^{-1} = \mathrm{id}.
 $$
 
-C'est la propriété qui permet de « décomposer » une équation en posant $u = f(x)$.
+C'est ce qui permet de résoudre $f(x) = b$ en écrivant $x = f^{-1}(b)$ : par exemple $e^x = 5 \iff x = \ln 5$, car $\ln$ est la réciproque de $\exp$.
 :::
 
 ## Composition et variations
@@ -118,6 +118,21 @@ Deux sens de variation **identiques** (deux croissances ou deux décroissances) 
 
 :::exemple Appliquer la règle
 $f(x) = x^2 - 4x$ est décroissante sur $]-\infty\,;\,2[$ et $g(t) = e^t$ est croissante sur $\mathbb{R}$. Donc $g \circ f$ est **décroissante** sur $]-\infty\,;\,2[$, car les deux sens de variation sont contraires.
+:::
+
+## Dérivée d'une fonction composée
+
+:::formule Dérivée de $g \circ f$
+Si $f$ est dérivable sur $I$ et $g$ dérivable sur un intervalle contenant $f(I)$, alors $g \circ f$ est dérivable sur $I$ et
+$$
+(g \circ f)'(x) = f'(x) \times g'\big(f(x)\big).
+$$
+:::
+
+:::exemple Cas usuels
+- $\big(u(x)^n\big)' = n\,u'(x)\,u(x)^{n-1}$ : $\big((2x+1)^3\big)' = 3 \times 2 \times (2x+1)^2 = 6(2x+1)^2$.
+- $\big(\sqrt{u(x)}\big)' = \dfrac{u'(x)}{2\sqrt{u(x)}}$ (si $u(x) > 0$) : $\big(\sqrt{x^2+1}\big)' = \dfrac{2x}{2\sqrt{x^2+1}} = \dfrac{x}{\sqrt{x^2+1}}$.
+- $\big(e^{u(x)}\big)' = u'(x)\,e^{u(x)}$ et $\big(\ln u(x)\big)' = \dfrac{u'(x)}{u(x)}$ (si $u(x) > 0$).
 :::
 
 ## Résolution de l'équation $(g \circ f)(x) = k$
@@ -179,7 +194,8 @@ Si $f(x) = ax + b$ et $g(x) = a'x + b'$, alors $g \circ f(x) = a'(ax+b) + b' = (
 $h(x) = (2x+3)^5$ :
 
 - $f(x) = 2x+3$ et $g(t) = t^5$ : $h = g \circ f$.
-- On peut aussi écrire $f(x) = x^5$ et $g(t) = (2t+3)^5$ : $h = g \circ f$ encore, mais l'ordre des opérations guide la première décomposition, la plus utile au BAC.
+- La décomposition n'est pas unique : avec $f(x) = 2x$ et $g(t) = (t+3)^5$, on a aussi $g(f(x)) = (2x+3)^5 = h(x)$. Au BAC, on choisit la décomposition qui suit l'ordre des calculs (la première).
+- Attention : avec $f(x) = x^5$ et $g(t) = 2t+3$, on obtient $g(f(x)) = 2x^5 + 3 \neq h(x)$ ; c'est $f \circ g$ qui vaut $h$.
 :::
 
 :::erreur Décomposer dans le mauvais sens
@@ -192,5 +208,6 @@ Dans $h(x) = \sqrt{4x+1}$, la fonction intérieure est $f(x) = 4x+1$ et la fonct
 - Le domaine de $g \circ f$ est $\{x \in D_f \,/\, f(x) \in D_g\}$ : toujours vérifier la **double condition**.
 - La composition est **associative** mais **non commutative**.
 - Variations : deux sens **identiques** $\Rightarrow$ composition croissante ; sens **contraires** $\Rightarrow$ composition décroissante.
+- Dérivée : $(g \circ f)' = f' \times (g' \circ f)$.
 - Pour résoudre $(g \circ f)(x) = k$ : poser $u = f(x)$, résoudre $g(u)=k$ puis $f(x)=u$.
 - Pour décomposer $h$ : repérer ce qui se calcule en premier = fonction intérieure.

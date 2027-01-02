@@ -88,7 +88,7 @@ Comme $f$ est croissante et $g$ est décroissante (sens **contraires**), la comp
 *Justification alternative par la dérivée :*
 
 $$
-h(x) = 2(x+4)^{-1/2} \implies h'(x) = -\frac{1}{(x+4)^{3/2}}.
+h(x) = 2(x+4)^{-1/2} \implies h'(x) = 2 \times \left(-\frac{1}{2}\right)(x+4)^{-3/2} = -\frac{1}{(x+4)^{3/2}}.
 $$
 
 Pour $x > -4$, $(x+4)^{3/2} > 0$ donc $h'(x) < 0$ : $h$ est strictement décroissante sur $D$.
@@ -105,7 +105,7 @@ $$
 S = \{12\}.
 $$
 
-Comme $h$ est strictement décroissante sur $D$, cette solution est **unique** : on peut l'affirmer sans même résoudre (théorème d'unicité d'une solution pour une fonction strictement monotone).
+Les équivalences prouvent déjà que $12$ est la seule solution. La stricte décroissance de $h$ le confirme : une fonction strictement monotone prend au plus une fois chaque valeur.
 
 **Partie C**
 
@@ -131,5 +131,5 @@ $$
 :::
 
 :::remarque Barème indicatif (10 points)
-Partie A : 4 points (1 + 2 + 1). Partie B : 4 points (2 + 2). Partie C : 2 points. Une réponse justifiée sans calcul d'erreur partielle mérite la moitié des points de la question.
+Partie A : 4 points (1 + 2 + 1). Partie B : 4 points (2 + 2). Partie C : 2 points.
 :::

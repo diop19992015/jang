@@ -84,7 +84,7 @@ Les deux droites sont **différentes** : lis bien quel sens l'énoncé demande.
 
 :::formule Valeur prévue
 $$
-\hat{y} = a\,x_0 + b \qquad \text{pour un abscisse donné } x_0
+\hat{y} = a\,x_0 + b \qquad \text{pour une abscisse donnée } x_0
 $$
 :::
 
@@ -103,7 +103,7 @@ $$
 :::
 
 :::remarque Ce que le correcteur exige
-Les étapes : formule $\to$ remplacement numérique $\to$ résultat $\to$ interprétation. Une valeur juste sans formule vaut la moitié des points.
+Les étapes : formule $\to$ remplacement numérique $\to$ résultat $\to$ interprétation. Une valeur juste donnée sans formule ni calcul est rarement récompensée à plein.
 :::
 
 ## À mémoriser absolument
