@@ -178,3 +178,47 @@ Deux parents de phénotype dominant ont un enfant de phénotype récessif. Que p
 - [ ] C'est impossible
 
 > Chacun a transmis un allèle récessif.
+
+## Question
+
+Chez la belle-de-nuit, fleurs rouges × fleurs blanches donne une $F_1$ à fleurs roses. Quelles proportions attend-on en $F_2$ ?
+
+- [ ] $3/4$ rouges, $1/4$ blanches
+- [x] $1/4$ rouges, $1/2$ roses, $1/4$ blanches
+- [ ] $100\,\%$ roses
+- [ ] $9:3:3:1$
+
+> C'est une dominance intermédiaire : chaque phénotype correspond à un seul génotype.
+
+## Question
+
+Un croisement entre deux souris jaunes donne $2/3$ de souris jaunes et $1/3$ de souris non jaunes. Comment l'expliquer ?
+
+- [ ] Les deux gènes sont liés
+- [x] L'allèle jaune est létal à l'état homozygote : les souris $J//J$ meurent avant la naissance
+- [ ] L'allèle jaune est récessif
+- [ ] Il s'agit d'une erreur de comptage
+
+> On obtient $2:1$ au lieu du rapport $3:1$ attendu.
+
+## Question
+
+Deux parents porteurs du trait drépanocytaire ($A//S$) attendent un enfant. Quelle est la probabilité que cet enfant soit drépanocytaire ($S//S$) ?
+
+- [ ] $0$
+- [x] $1/4$
+- [ ] $1/2$
+- [ ] $3/4$
+
+> La drépanocytose est une maladie autosomique récessive.
+
+## Question
+
+Un père atteint d'hémophilie (récessive, liée à l'X) a des enfants avec une femme non porteuse. Que peut-on dire de ses filles ?
+
+- [ ] Elles sont toutes hémophiles
+- [x] Elles sont toutes porteuses saines
+- [ ] La moitié est porteuse
+- [ ] Aucune n'est porteuse
+
+> Le père transmet son unique X, porteur de l'allèle, à toutes ses filles, et son Y à ses fils.

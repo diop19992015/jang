@@ -12,7 +12,7 @@ Combien de gamètes haploïdes sont produits à partir d’une seule cellule ger
 - [ ] 8
 - [x] 4
 
-> La méiose comporte **deux divisions successives** sans réplication intermédiaire : la division I donne 2 cellules haploïdes, la division II donne **4 cellules haploïdes** à partir de la cellule initiale. Chez l’homme, chacune contient $n = 23$ chromosomes.
+> La méiose comporte **deux divisions successives** sans réplication intermédiaire : la division I donne 2 cellules haploïdes, la division II donne **4 cellules haploïdes** à partir de la cellule initiale. Dans l’espèce humaine, chacune contient $n = 23$ chromosomes.
 
 ## Question
 
@@ -34,7 +34,7 @@ Quel est le bilan de l’ovogenèse à partir d’un ovocyte primaire ?
 - [ ] 2 ovules et 2 globules polaires
 - [ ] 1 ovule et 1 globule polaire
 
-> Lors de l’ovogenèse, la division du cytoplasme est **inégale** : l’ovocyte secondaire garde presque tout le cytoplasme et le 1er globule polaire est petit. Après la méiose II (déclenchée par la fécondation), on obtient **1 ovule** viable et 2 autres globules polaires qui dégénèrent : 1 gamète fonctionnel sur 4.
+> Lors de l’ovogenèse, la division du cytoplasme est **inégale** : l’ovocyte secondaire garde presque tout le cytoplasme et le 1er globule polaire est petit. Après la méiose II (achevée seulement en cas de fécondation), on obtient **1 ovule** viable et 2 autres globules polaires qui dégénèrent : 1 gamète fonctionnel sur 4.
 
 ## Question
 
@@ -45,7 +45,7 @@ Quelle différence distingue fondamentalement la spermatogenèse de l’ovogenè
 - [ ] L’ovogenèse se déroule dans les tubes séminifères
 - [ ] La spermatogenèse s’arrête à la ménopause
 
-> La spermatogenèse, continue à partir de la puberté, donne **4 spermatozoïdes** par spermatocyte (partage **égal** du cytoplasme). L’ovogenèse, cyclique, donne **1 ovule** + 3 **globules polaires** (partage **inégal**), avec la méiose II déclenchée par la fécondation. Les tubes séminifères sont le lieu de la spermatogenèse, et c’est la ménopause qui arrête l’ovogenèse.
+> La spermatogenèse, continue à partir de la puberté, donne **4 spermatozoïdes** par spermatocyte (partage **égal** du cytoplasme). L’ovogenèse, cyclique, donne **1 ovule** + 3 **globules polaires** (partage **inégal**), la méiose II ne s’achevant qu’en cas de fécondation. Les tubes séminifères sont le lieu de la spermatogenèse, et c’est la ménopause qui arrête l’ovogenèse.
 
 ## Question
 
@@ -178,3 +178,47 @@ Que permet la réduction du nombre de chromosomes lors de la méiose ?
 - [ ] De produire des cellules identiques à la cellule mère
 
 > $n + n = 2n$.
+
+## Question
+
+Combien de chromatides possède chaque chromosome en métaphase II de la méiose ?
+
+- [ ] Une
+- [x] Deux
+- [ ] Quatre
+- [ ] Aucune
+
+> Les chromatides sœurs ne se séparent qu'en anaphase II.
+
+## Question
+
+À quel stade l'ovocyte est-il bloqué depuis la vie fœtale jusqu'à la puberté ?
+
+- [x] En prophase I de la méiose
+- [ ] En métaphase II
+- [ ] En anaphase I
+- [ ] En télophase II
+
+> Juste avant l'ovulation, il achève la méiose I puis se bloque à nouveau en métaphase II.
+
+## Question
+
+Qu'appelle-t-on des chromosomes homologues ?
+
+- [ ] Les deux chromatides d'un chromosome
+- [x] Les deux chromosomes d'une même paire, l'un d'origine paternelle, l'autre maternelle, portant les mêmes gènes
+- [ ] Deux chromosomes de tailles différentes
+- [ ] Les chromosomes sexuels uniquement
+
+> Ils peuvent porter des allèles différents des mêmes gènes.
+
+## Question
+
+Pourquoi la fertilité féminine diminue-t-elle après $35$ à $40$ ans ?
+
+- [ ] Parce que la femme produit de nouveaux ovocytes moins nombreux
+- [x] Parce que le stock d'ovocytes, fixé avant la naissance, s'épuise et vieillit
+- [ ] Parce que la méiose devient une mitose
+- [ ] Parce que les spermatozoïdes ne reconnaissent plus les ovocytes
+
+> De $1$ à $2$ millions à la naissance, il ne reste que quelques milliers d'ovocytes à l'approche de la ménopause.

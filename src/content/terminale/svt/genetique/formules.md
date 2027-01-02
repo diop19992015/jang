@@ -26,10 +26,19 @@ $$
 :::
 
 :::formule 3. Brassage indépendant
-Deux gènes non liés, croisement $AaBb \times AaBb$ :
+Deux gènes non liés, croisement $A//a\,B//b \times A//a\,B//b$ :
 $$
 9:3:3:1
 $$
+Test-cross $A//a\,B//b \times a//a\,b//b$ : quatre phénotypes à $25\,\%$ ($1:1:1:1$).
+:::
+
+:::formule Écarts aux proportions
+| Situation | $F_2$ (hétérozygote × hétérozygote) |
+| --- | --- |
+| Dominance complète | $3:1$ |
+| Dominance intermédiaire | $1:2:1$ |
+| Allèle létal à l'état homozygote | $2:1$ |
 :::
 
 ## Croisement test
@@ -67,11 +76,11 @@ $$
 ## Hérédité humaine
 
 :::formule Autosomale dominante
-Le caractère apparaît à chaque génération ; un parent atteint a au moins un allèle dominant.
+Le caractère apparaît en général à chaque génération ; tout individu atteint a au moins un parent atteint ; deux parents sains n'ont que des enfants sains.
 :::
 
 :::formule Autosomale récessive
-Le caractère peut sauter des générations ; les parents peuvent être hétérozygotes sains.
+Le caractère peut sauter des générations ; deux parents sains peuvent avoir un enfant atteint : ils sont alors tous deux hétérozygotes. Exemple : drépanocytose ($A//S \times A//S$ → $1/4$ de risque d'enfant $S//S$).
 :::
 
 :::formule Liée à l'$X$ récessive

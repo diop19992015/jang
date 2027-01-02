@@ -39,11 +39,15 @@ Croisement $A//a \times A//a$ : $3/4$ dominant, $1/4$ récessif.
 :::
 
 :::formule Loi du brassage indépendant
-Pour deux gènes non liés, le croisement $AaBb \times AaBb$ donne les phénotypes dans les proportions $9:3:3:1$.
+Pour deux gènes non liés, le croisement $A//a\,B//b \times A//a\,B//b$ donne les phénotypes dans les proportions $9:3:3:1$ ; le test-cross donne $1:1:1:1$.
+:::
+
+:::formule Écarts aux proportions de Mendel
+Dominance intermédiaire : $F_1$ intermédiaire, $F_2$ en $1:2:1$. Allèle létal à l'état homozygote : $2:1$ au lieu de $3:1$.
 :::
 
 :::formule Gènes liés
-Si les gènes sont sur le même chromosome, les combinaisons parentales sont majoritaires. La fréquence de recombinaison $r$ donne la distance génétique en centimorgans : $d = r \times 100$ cM.
+Si les gènes sont sur le même chromosome (notation $AB//ab$), les combinaisons parentales sont majoritaires et les recombinants représentent moins de $50\,\%$. La fréquence de recombinaison $r$ donne la distance génétique en centimorgans : $d = r \times 100$ cM.
 :::
 
 :::formule Hérédité liée à l'$X$
@@ -71,4 +75,5 @@ Un homme $X^d//Y$ est atteint dès qu'il porte l'allèle récessif ; une femme d
 2. Oublier que les proportions mendéliennes supposent de grands effectifs.
 3. Croire qu'un gène lié au sexe est forcément porté par le chromosome $Y$.
 4. Conclure « gènes indépendants » alors que les quatre classes ne sont pas équiprobables.
+5. Confondre dominance intermédiaire ($1:2:1$) et codominance (les deux allèles s'expriment, comme dans le groupe AB).
 :::

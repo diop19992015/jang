@@ -25,7 +25,7 @@ La **gamétogenèse** est le processus de formation des **gamètes** (spermatozo
 
 **2. Les deux divisions de la méiose.**
 
-La **méiose I** (division réductionnelle) : après réplication de l’ADN, les chromosomes homologues s’apparent en **prophase I** (synapsis, crossing-over possible), s’alignent en métaphase I puis se séparent en **anaphase I** : ce sont les **homologues** qui partent vers les pôles. Il en résulte **2 cellules haploïdes** dont chaque chromosome compte encore **2 chromatides**.
+La **méiose I** (division réductionnelle) : après réplication de l’ADN, les chromosomes homologues s’apparient en **prophase I** (synapsis, crossing-over possible), s’alignent en métaphase I puis se séparent en **anaphase I** : ce sont les **homologues** qui partent vers les pôles. Il en résulte **2 cellules haploïdes** dont chaque chromosome compte encore **2 chromatides**.
 
 La **méiose II** (division équationnelle) : sans nouvelle réplication, les chromosomes s’alignent puis les **chromatides sœurs** se séparent en **anaphase II**. Le bilan final est de **4 cellules haploïdes** possédant chacune un seul exemplaire de chaque chromosome sous forme d’une seule chromatide.
 
@@ -48,11 +48,11 @@ Bilan : **1 spermatocyte primaire → 4 spermatozoïdes fonctionnels**, producti
 
 **5. Pourquoi un seul ovule ?**
 
-Lors de l’ovogenèse, la division du cytoplasme est **inégale** : l’ovocyte primaire donne un **ovocyte secondaire** qui garde presque tout le cytoplasme et les réserves, et un **1er globule polaire** minuscule qui dégénère. De même, la méiose II produit l’**ovule** et un ou deux autres **globules polaires** : sur les 4 cellules de la méiose, **une seule survit** car elle doit nourrir un éventuel embryon. La **méiose II** de l’ovogenèse n’est **déclenchée que par la fécondation** : sans fécondation, l’ovocyte secondaire reste bloqué et dégénère (d’où les cycles menstruels).
+Lors de l’ovogenèse, la division du cytoplasme est **inégale** : l’ovocyte primaire donne un **ovocyte secondaire** qui garde presque tout le cytoplasme et les réserves, et un **1er globule polaire** minuscule qui dégénère. De même, la méiose II produit l’**ovule** et un ou deux autres **globules polaires** : sur les 4 cellules de la méiose, **une seule survit** car elle doit nourrir un éventuel embryon. La **méiose II** de l’ovogenèse commence avant l’ovulation mais se **bloque en métaphase II** ; elle ne s’achève que si l’ovocyte est **fécondé** : sans fécondation, l’ovocyte secondaire dégénère dans la trompe en $24$ heures environ.
 
 **6. Trois différences.**
 
 - **Lieu** : tubes séminifères du testicule (spermatogenèse) vs **ovaire** (ovogenèse).
 - **Résultat** : **4** spermatozoïdes vs **1 ovule + 3 globules polaires**.
-- **Régularité** : production **continue** à partir de la puberté vs **1 ovocyte** par cycle d’environ 28 jours, avec arrêt à la ménopause (et arrêt en prophase I avant la naissance).
-(On peut ajouter : partage **égal** vs **inégale** du cytoplasme, spermiogenèse vs aucune transformation finale.)
+- **Régularité** : production **continue** à partir de la puberté vs **1 ovocyte** par cycle d’environ 28 jours, avec arrêt à la ménopause (et blocage en prophase I dès avant la naissance).
+(On peut ajouter : partage **égal** vs **inégal** du cytoplasme, spermiogenèse vs aucune transformation finale.)

@@ -48,9 +48,9 @@ $$
 \text{ovocyte primaire } 2n \ (\text{arrêt avant la naissance}) \xrightarrow{\text{méiose I}} \text{ovocyte secondaire} + 1 \text{ globule polaire}
 $$
 $$
-\xrightarrow{\text{méiose II (déclenchée par la fécondation)}} 1 \text{ ovule} + 2 \text{ globules polaires}
+\xrightarrow{\text{méiose II (bloquée en métaphase II, achevée à la fécondation)}} 1 \text{ ovule} + 2 \text{ globules polaires}
 $$
-**1 ovule** par cycle ($\approx 28$ jours), division **inégale** du cytoplasme.
+En général **1 ovocyte** libéré par cycle ($\approx 28$ jours), division **inégale** du cytoplasme ; stock d’ovocytes fixé avant la naissance.
 :::
 
 :::formule Comparaison
@@ -67,13 +67,13 @@ $$
 1. Donner la cellule de départ ($2n$) et le nombre de chromosomes des gamètes ($n$).
 2. Dérouler méiose I (homologues) puis méiose II (chromatides) : 1 → 2 → **4**.
 3. Pour la spermatogenèse : mitose → méiose → **spermiogenèse** (différenciation).
-4. Pour l’ovogenèse : arrêt en prophase I, 3 **globules polaires**, méiose II déclenchée par la fécondation.
+4. Pour l’ovogenèse : arrêt en prophase I, 3 **globules polaires**, blocage en métaphase II, méiose II achevée à la fécondation.
 5. Comparer mitose et méiose avec le tableau : divisions, cellules, chromosomes, crossing-over.
 
 :::erreur Les erreurs qui coûtent des points
 1. Dire qu’en anaphase I les **chromatides** se séparent : ce sont les **homologues**.
 2. Écrire 4 ovules après l’ovogenèse : il n’y en a qu’**un** + 3 globules polaires.
-3. Oublier que la méiose II n’a **pas de réplication** entre les deux divisions.
+3. Oublier qu’il n’y a **pas de réplication** entre la méiose I et la méiose II.
 4. Confondre la **spermiogenèse** (différenciation, pas une division) et la méiose.
 5. Croire que l’ovogenèse continue toute la vie : elle s’arrête à la **ménopause**.
 :::
@@ -83,7 +83,7 @@ $$
 - **Gamétogenèse** : formation des gamètes.
 - **Méiose / mitose** : division réductionnelle / équationnelle.
 - **Synapsis, crossing-over** : appariement des homologues / échange de segments (prophase I).
-- **Homologues / chromatides sœurs** : chromosomes de même origine / copies d’un chromosome.
+- **Homologues / chromatides sœurs** : les deux chromosomes d’une paire (l’un paternel, l’autre maternel, portant les mêmes gènes) / les deux copies identiques d’un chromosome répliqué.
 - **Spermatogonie, spermatocyte, spermatide, spermiogenèse** : étapes de la spermatogenèse.
 - **Cellules de Sertoli / de Leydig** : nourricières / productrices de testostérone.
 - **Ovogonie, ovocyte primaire/secondaire, globule polaire** : étapes de l’ovogenèse.

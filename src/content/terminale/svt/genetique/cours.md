@@ -18,8 +18,8 @@ prerequis:
   - Notion de chromosomes homologues.
 ---
 
-:::remarque Pourquoi la génétique est centrale en S1
-La génétique représente une part importante de l'épreuve de SVT au BAC S1. Les exercices demandent presque toujours la même démarche : analyser des résultats de croisements, formuler des hypothèses, puis les valider par un échiquier ou un test statistique. Ce chapitre t'apprend cette démarche pas à pas.
+:::remarque Objectif du chapitre
+Comprendre comment les caractères héréditaires se transmettent, et maîtriser la démarche de l'exercice de génétique : analyser des résultats de croisements ou un arbre généalogique, formuler des hypothèses (dominance, nombre de gènes, gènes liés ou indépendants, gène autosomique ou lié au sexe), puis les vérifier à l'aide d'un échiquier de croisement.
 :::
 
 ## Vocabulaire de base
@@ -48,9 +48,9 @@ Si on croise deux lignées pures différant par un seul caractère (croisement *
 
 Exemple : $A//A$ (fleur rouge) × $a//a$ (fleur blanche) donne $100\,\%$ de $A//a$, tous à fleurs rouges si $A$ est dominant.
 
-### Deuxième loi : ségrégation indépendante des allèles
+### Deuxième loi : disjonction (ségrégation) des allèles
 
-Lors de la formation des gamètes (méiose), les deux allèles d'un gène se séparent : chaque gamète ne reçoit qu'un seul allèle.
+Lors de la formation des gamètes (méiose), les deux allèles d'un gène se séparent : chaque gamète ne reçoit qu'un seul allèle (on dit que les gamètes sont « purs »).
 
 Autrement dit, un hétérozygote $A//a$ produit $50\,\%$ de gamètes $A$ et $50\,\%$ de gamètes $a$.
 
@@ -73,14 +73,24 @@ Les génotypes apparaissent dans les proportions $1/4$ $A//A$, $1/2$ $A//a$, $1/
 
 ### Troisième loi : brassage indépendant des caractères
 
-Si on croise des individus différant par deux caractères (croisement **dihybride**), les allèles de gènes situés sur des chromosomes **différents** se répartissent indépendamment lors de la méiose.
+Si on croise des individus différant par deux caractères (croisement **dihybride**), les allèles de gènes situés sur des chromosomes **différents** se répartissent indépendamment lors de la méiose. Un double hétérozygote $A//a \; B//b$ produit alors **quatre types de gamètes équiprobables** : $AB$, $Ab$, $aB$, $ab$ ($25\,\%$ chacun).
 
-:::formule Croisement dihybride $AaBb \times AaBb$
+:::formule Croisement dihybride $A//a\,B//b \times A//a\,B//b$
 Si les deux gènes sont indépendants, les proportions phénotypiques en $F_2$ sont :
 $$
 9/16 : 3/16 : 3/16 : 1/16
 $$
-(soit $9:3:3:1$), correspondant aux quatre combinaisons de caractères.
+(soit $9:3:3:1$), correspondant aux quatre combinaisons de caractères : $9/16$ des deux caractères dominants, $3/16$ et $3/16$ d'un seul caractère dominant, $1/16$ des deux caractères récessifs.
+:::
+
+## Écarts aux proportions de Mendel
+
+:::formule Dominance intermédiaire (absence de dominance)
+Chez l'hétérozygote, aucun allèle ne domine : le phénotype est **intermédiaire**. Exemple : belle-de-nuit à fleurs rouges $R//R$ × fleurs blanches $B//B$ → $F_1$ toute à fleurs **roses** $R//B$. En $F_2$, les trois phénotypes apparaissent dans les proportions $1/4$ rouges, $1/2$ roses, $1/4$ blanches, soit $1:2:1$ : chaque phénotype correspond alors à un seul génotype.
+:::
+
+:::formule Allèle létal
+Un allèle **létal** à l'état homozygote entraîne la mort des individus qui le portent en double. Exemple : chez la souris, l'allèle « pelage jaune » $J$ est dominant pour la couleur mais létal à l'état homozygote. Le croisement jaune × jaune ($J//n \times J//n$) donne $2/3$ de jaunes et $1/3$ de non-jaunes (rapport $2:1$ au lieu de $3:1$), car les $J//J$ meurent avant la naissance.
 :::
 
 :::methode Construire un échiquier à deux gènes
@@ -119,9 +129,9 @@ Pour $n$ paires de chromosomes, le nombre de combinaisons possibles de gamètes 
 Lors de la prophase I de méiose, les chromosomes homologues s'apparient et échangent des segments : c'est le **crossing-over**. Il crée de nouvelles combinaisons d'allèles sur un même chromosome.
 
 :::formule Gènes liés
-Lorsque deux gènes sont situés sur le **même chromosome**, ils sont dits **liés**. Les combinaisons parentales sont alors majoritaires, et les combinaisons recombinées (issues du crossing-over) sont minoritaires.
+Lorsque deux gènes sont situés sur le **même chromosome**, ils sont dits **liés**. On note le génotype en plaçant de part et d'autre de la double barre les allèles portés par chaque chromosome, par exemple $\dfrac{A\;B}{a\;b}$ ou $AB//ab$. Les combinaisons parentales sont alors majoritaires, et les combinaisons recombinées (issues du crossing-over) sont minoritaires : leur pourcentage est toujours **inférieur à $50\,\%$**.
 
-La distance entre les gènes, exprimée en **centimorgans** (cM), est proportionnelle à la fréquence des recombinants.
+La distance entre les gènes, exprimée en **centimorgans** (cM), se déduit de la fréquence des recombinants : $1$ cM correspond à $1\,\%$ de recombinants. Plus deux gènes sont éloignés sur le chromosome, plus les crossing-over entre eux sont fréquents. Si les gènes sont liés **sans** crossing-over entre eux (liaison totale), un test-cross ne donne que les deux phénotypes parentaux, à $50\,\%$ chacun.
 :::
 
 :::exemple Gènes liés ou indépendants ?
@@ -141,8 +151,12 @@ Chez l'être humain, on ne peut pas réaliser de croisements expérimentaux. On 
 
 Le gène est porté par une paire de chromosomes non sexuels (autosomes).
 
-- **Autosomale dominante** : le caractère apparaît à chaque génération, un seul allèle suffit. Un individu atteint a au moins un parent atteint.
-- **Autosomale récessive** : le caractère peut sauter des générations. Les parents peuvent être sains mais porteurs (hétérozygotes).
+- **Autosomale dominante** : le caractère apparaît en général à chaque génération, un seul allèle suffit. Un individu atteint a au moins un parent atteint ; deux parents sains ne peuvent pas avoir d'enfant atteint.
+- **Autosomale récessive** : le caractère peut sauter des générations. Deux parents sains peuvent avoir un enfant atteint : ils sont alors tous deux **hétérozygotes** (porteurs sains). Les mariages entre apparentés (consanguinité) augmentent le risque.
+
+:::exemple La drépanocytose, maladie autosomique récessive
+La drépanocytose, fréquente en Afrique, est due à un allèle $S$ du gène de la chaîne β de l'hémoglobine, récessif pour la maladie. Les porteurs $A//S$ (trait drépanocytaire) sont en général sains. Un couple $A//S \times A//S$ a, à chaque naissance, une probabilité de $1/4$ d'avoir un enfant malade $S//S$, $1/2$ d'avoir un enfant porteur et $1/4$ d'avoir un enfant $A//A$. Au niveau des protéines, l'hétérozygote fabrique les deux hémoglobines A et S : on parle de codominance à l'échelle moléculaire.
+:::
 
 ### Hérédité liée au sexe
 
@@ -155,7 +169,7 @@ Ces deux anomalies sont liées à des allèles **récessifs portés par le chrom
 - Un homme est atteint dès qu'il possède l'allèle sur son unique $X$ ($X^d//Y$).
 :::
 
-Conséquence : ces maladies touchent beaucoup plus souvent les hommes. Une mère porteuse $X^D//X^d$ transmet l'allèle à la moitié de ses fils, qui sont alors atteints.
+Conséquence : ces maladies touchent beaucoup plus souvent les hommes. Une mère porteuse $X^D//X^d$ transmet l'allèle, en moyenne, à la moitié de ses fils, qui sont alors atteints. Un père atteint transmet son $X^d$ à **toutes** ses filles (porteuses) et jamais à ses fils, qui reçoivent son $Y$.
 
 :::exemple Arbre généalogique
 Dans une famille, une femme non daltonienne a un père daltonien. Elle épouse un homme non daltonien.
@@ -176,14 +190,16 @@ Le groupe sanguin ABO est déterminé par un gène à trois allèles : $A$, $B$ 
 | $A//B$ | AB |
 | $O//O$ | O |
 
-Le groupe AB illustre la codominance : les deux allèles s'expriment simultanément, sans dominance de l'un sur l'autre.
+Le groupe AB illustre la codominance : les deux allèles s'expriment simultanément, sans dominance de l'un sur l'autre (les globules rouges portent à la fois l'antigène A et l'antigène B). Ce gène montre aussi qu'un gène peut avoir **plus de deux allèles** dans une population (polyallélie), même si chaque individu n'en porte que deux.
 
 ## Ce qu'il faut retenir
 
 - Génotype = composition allélique ; phénotype = aspect observable.
 - Loi 1 : uniformité des hybrides $F_1$.
-- Loi 2 : ségrégation des allèles en $50/50$ chez l'hétérozygote.
-- Loi 3 : brassage indépendant pour des gènes non liés ($9:3:3:1$).
+- Loi 2 : disjonction des allèles en $50/50$ chez l'hétérozygote.
+- Loi 3 : brassage indépendant pour des gènes non liés ($9:3:3:1$ ; test-cross $1:1:1:1$).
+- Écarts : dominance intermédiaire ($1:2:1$), allèle létal ($2:1$), codominance (groupe AB).
 - Test-cross : révèle le génotype d'un individu dominant.
 - Gènes liés : combinaisons parentales majoritaires, recombinants minoritaires.
+- Arbre généalogique : autosomique dominante, autosomique récessive (drépanocytose), liée à l'$X$.
 - Hérédité liée à l'$X$ : les hommes sont plus souvent atteints par les maladies récessives.

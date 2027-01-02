@@ -83,7 +83,7 @@ Un homme ne possède qu'un seul chromosome $X$. Il suffit donc qu'il porte l'all
 
 C'est pourquoi les maladies récessives liées à l'$X$ (daltonisme, hémophilie) touchent majoritairement les hommes.
 
-:::methode Ce que le correcteur attend
+:::methode Points clés
 - Les génotypes écrits avec la notation $X^D//X^d$ et $X^D//Y$.
 - La justification de la localisation sur l'$X$ par l'analyse de l'arbre.
 - Le calcul de probabilité décomposé en étapes claires.
