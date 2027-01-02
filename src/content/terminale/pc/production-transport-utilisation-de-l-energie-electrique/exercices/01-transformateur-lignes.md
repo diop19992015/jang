@@ -113,5 +113,5 @@ $$
 La lampe coûte **1 800 F CFA** d’énergie sur 30 jours (hors abonnement).
 
 :::remarque Contrôle
-Le rapport de pertes de 100 confirme la loi en $1/U^2$ ; la consommation de 18 kWh est du même ordre que celle d’un foyer modeste. Résultats cohérents.
+Le rapport de pertes de 100 confirme la loi en $1/U^2$. La lampe de 100 W est une lampe à incandescence : une lampe LED de 10 W donnant le même éclairage consommerait dix fois moins (1,8 kWh, soit 180 F CFA).
 :::

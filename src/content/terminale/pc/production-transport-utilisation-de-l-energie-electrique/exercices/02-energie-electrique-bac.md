@@ -32,7 +32,7 @@ L’alternateur fournit une puissance $P = 100$ kW. Cette puissance doit être t
 
 7. Un foyer souscrit un abonnement de 10 A. Calculer la puissance maximale autorisée. **(1 pt)**
 8. Citer deux dangers du courant électrique et les deux dispositifs de protection qui s’y opposent. **(1 pt)**
-9. Une centrale thermique consomme 1 200 tonnes de combustible par jour pour produire 600 MWh. Calculer son rendement en pourcentage (on donnera : 1 t de combustible libère $4{,}2 \times 10^{10}$ J). **(1 pt)**
+9. Une centrale thermique consomme 120 tonnes de fioul par jour pour produire 600 MWh d’énergie électrique. Calculer son rendement en pourcentage (on donne : la combustion de 1 t de fioul libère $4{,}2 \times 10^{10}$ J). **(1 pt)**
 
 ## Solution
 
@@ -102,7 +102,7 @@ Au-delà de 2,3 kW consommés simultanément, le disjoncteur général déclench
 
 **9.** Énergie fournie par le combustible :
 $$
-E_{\text{primaire}} = 1\,200 \times 4{,}2 \times 10^{10} = 5{,}04 \times 10^{13}\ \text{J}
+E_{\text{primaire}} = 120 \times 4{,}2 \times 10^{10} = 5{,}04 \times 10^{12}\ \text{J}
 $$
 
 Énergie électrique produite :
@@ -112,12 +112,12 @@ $$
 
 Rendement :
 $$
-\eta = \frac{E_{\text{élec}}}{E_{\text{primaire}}}\times 100 = \frac{2{,}16 \times 10^{12}}{5{,}04 \times 10^{13}} \times 100 = 4{,}3\ \%
+\eta = \frac{E_{\text{élec}}}{E_{\text{primaire}}}\times 100 = \frac{2{,}16 \times 10^{12}}{5{,}04 \times 10^{12}} \times 100 = 43\ \%
 $$
 
-Ce rendement de 4,3 % est très faible : il traduit de lourdes pertes thermiques (la chaleur non convertie est rejetée). Les centrales modernes atteignent 35 à 45 % — cette question montre l’importance du rendement pour économiser le combustible.
+Ce rendement de 43 % est typique d’une centrale thermique (35 à 45 %) : plus de la moitié de l’énergie du combustible est rejetée sous forme de chaleur (fumées, eau de refroidissement).
 
-:::methode Ce que le correcteur attend
+:::methode Points clés
 - $\omega = 314$ rad·s$^{-1}$, $E_m = NB\mathcal{S}\omega$ avec le détail, efficace $/\sqrt{2}$.
 - Les deux cas de transport avec $I = P/U$ et $RI^2$, et le facteur 100 commenté.
 - Le rapport $N_1/N_2 = U_1/U_2$ avec la conclusion sur le type de transformateur.

@@ -24,20 +24,20 @@ $$
 f = 50\ \text{Hz} \Rightarrow \omega = 2\pi f = 314\ \text{rad·s}^{-1}
 $$
 
-La fréquence de la tension est imposée par la vitesse de rotation de la turbine ($f = n \times p/60$ où $p$ est le nombre de paires de pôles).
+La fréquence de la tension est imposée par la vitesse de rotation de la turbine : $f = p\,n$, avec $p$ le nombre de paires de pôles et $n$ en tours par seconde (ou $f = p\,n/60$ avec $n$ en tours par minute).
 :::
 
 ## Transformateur
 
 :::formule Rapport de transformation
 $$
-\boxed{\frac{U_1}{U_2} = \frac{N_1}{N_2}}
+\boxed{\frac{U_2}{U_1} = \frac{N_2}{N_1}}
 $$
 
 | Type | Condition | Usage |
 | --- | --- | --- |
-| Abaisseur | $N_2 < N_1$ | sortie de centrale → répartition |
-| Élévateur | $N_2 > N_1$ | transport en HT |
+| Élévateur | $N_2 > N_1$ | sortie de centrale → lignes haute tension |
+| Abaisseur | $N_2 < N_1$ | haute tension → distribution → 230 V, chargeurs |
 :::
 
 :::formule Intensités et rendement
@@ -70,7 +70,7 @@ $$
 
 :::formule Puissance transportée et pertes
 $$
-I = \frac{P}{U} \ (\text{monophasé : } I = \frac{P}{U\cos\varphi})
+I = \frac{P}{U\cos\varphi} \quad (I = P/U \text{ si } \cos\varphi = 1)
 $$
 
 $$
@@ -88,10 +88,10 @@ $$
 :::formule Étapes du réseau
 | Étape | Tension | Remarque |
 | --- | --- | --- |
-| Sortie d’alternateur | 15 – 25 kV | transformateur élévateur |
-| Transport | 225 – 400 kV | pertes minimales |
-| Répartition | 20 – 90 kV | postes de transformation |
-| Livraison | 400 V (triphasé) | ville et industrie |
+| Sortie d’alternateur | 6 – 25 kV | transformateur élévateur |
+| Transport | 90 – 400 kV | pertes minimales |
+| Distribution (moyenne tension) | 30 kV au Sénégal | postes de transformation |
+| Basse tension | 400 V entre phases | ville et industrie |
 | Prises | 230 V, 50 Hz | domestique |
 
 Multiplier la tension par 10 divise les pertes par 100.
@@ -138,9 +138,9 @@ Exemple : abonnement 15 A à 230 V → $P = 3{,}45$ kW. Le disjoncteur général
 | Prise de terre | personnes et matériel | $R_{\text{terre}}$ faible |
 | Disjoncteur | **câbles** (surcharge, court-circuit) | calibre selon section |
 | Interrupteur différentiel | **personnes** | sensibilité 30 mA |
-| Fusible | appareil | $I_{\text{nominal}}$ |
+| Fusible | circuit ou appareil (surintensité) | calibre $I_{\text{nominal}}$ |
 
-Courant dangereux : $\\gtrsim 30$ mA (fibrillation cardiaque possible).
+Courant dangereux : au-delà de 30 mA environ (fibrillation cardiaque possible).
 :::
 
 :::remarque Gestes de secours
@@ -162,7 +162,8 @@ $$
 | Thermique (vapeur) | 35 – 45 % |
 | Cycle combiné gaz | 50 – 60 % |
 | Hydraulique | 80 – 90 % |
-| Éolien / solaire | pas de combustion (facteur de charge) |
+| Panneau photovoltaïque | 15 – 22 % |
+| Éolien / solaire | source gratuite, production variable (facteur de charge) |
 :::
 
 :::formule Énergie électrique utile sur l’année
@@ -170,12 +171,12 @@ $$
 E = P_{\text{installée}} \times t \times \text{facteur de charge}
 $$
 
-Exemple : une centrale de 100 MW fonctionnant 4 000 h/année à pleine charge produit
+Exemple : une centrale de 100 MW produisant l’équivalent de 4 000 h par an à pleine puissance (facteur de charge $4\,000/8\,760 \approx 46\,\%$) fournit
 $$
 E = 100 \times 4\,000 = 400\,000\ \text{MWh} = 4 \times 10^{8}\ \text{kWh}
 $$
 :::
 
 :::remarque Mix électrique du Sénégal
-Production dominante **thermique** (gaz, fioul lourd), complétée par le **parc éolien de Taïba Ndiaye** (région de Thiès) et des centrales solaires (dont Kounoune et le scale solaire de Bokhol). L’ensoleillement (5 à 6 kWh/m²/jour) et les alizés en font des atouts majeurs pour atteindre l’électrification totale du pays et sécuriser l’approvisionnement sans dépendre uniquement des importations de combustible.
+Production dominante **thermique** (fioul lourd, charbon, gaz naturel), complétée par le **parc éolien de Taïba Ndiaye** (région de Thiès), des centrales solaires (Santhiou Mékhé, Bokhol, Malicounda, Kahone, Kaël…) et l’hydroélectricité des barrages de l’OMVS (Manantali, Félou). L’ensoleillement (5 à 6 kWh/m² par jour) et les alizés côtiers sont des atouts pour étendre l’électrification et réduire la dépendance aux combustibles importés.
 :::

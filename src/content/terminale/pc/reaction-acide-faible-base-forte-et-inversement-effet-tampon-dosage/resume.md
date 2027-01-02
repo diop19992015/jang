@@ -24,10 +24,17 @@ $$
 | Zone | Contenu | pH |
 | --- | --- | --- |
 | $V < V^{eq}$ | $HA + A^-$ (**tampon**) | croissance lente |
-| $V = V^{eq}$ | sel $NaA$ seul | **> 7** ($[OH^-] = \sqrt{K_bC_A}$) |
+| $V = V^{eq}$ | $A^-$ seul | **> 7** ($[OH^-] = \sqrt{K_bC_A}$) |
 | $V > V^{eq}$ | $OH^-$ en excès | croissance lente |
 
 $K_b(A^-) = K_w/K_a(HA)$.
+:::
+
+:::formule Base faible / acide fort
+$$
+B + H_3O^+ \rightarrow BH^+ + H_2O \quad (\text{totale})
+$$
+pH décroissant ; demi-équivalence : $pH = pK_a(BH^+/B)$ ; équivalence : **pH < 7** (ex. 5,3 pour $NH_4^+$ à 0,05 mol·L$^{-1}$) ; indicateur : rouge de méthyle.
 :::
 
 :::formule Relation d’Henderson-Hasselbalch
@@ -45,10 +52,10 @@ $$
 :::formule Solution tampon
 Mélange **acide faible + base conjuguée** en quantités comparables :
 
-- ajout d’acide fort : $A^- + H^+ \rightarrow HA$ ;
+- ajout d’acide fort : $A^- + H_3O^+ \rightarrow HA + H_2O$ ;
 - ajout de base forte : $HA + OH^- \rightarrow A^- + H_2O$.
 
-Le pH reste proche de $pK_a$ ; zone d’efficacité $pK_a \pm 1$.
+Le pH reste proche de $pK_a$ ; zone d’efficacité $pK_a \pm 1$ ; le pH ne varie pas non plus par dilution modérée.
 :::
 
 :::formule pH d’équivalence (exemple éthanoïque 0,1 M / $NaOH$ 0,1 M)
@@ -83,11 +90,12 @@ $$
 
 ## Vocabulaire
 
-- **Dosage acide faible / base forte** : neutralisation totale, sel basique.
-- **Sel de neutralisation / sel hydrolysable** : $NaA$, dont l’ion $A^-$ hydrolyse l’eau.
+- **Dosage acide faible / base forte** : réaction totale, pH d’équivalence supérieur à 7.
+- **Dosage base faible / acide fort** : réaction totale, pH d’équivalence inférieur à 7.
+- **Point d’inflexion** : point de la courbe où la concavité change (à la demi-équivalence et à l’équivalence).
 - **Demi-équivalence** : $V = V^{eq}/2$, où $pH = pK_a$.
 - **Relation d’Henderson-Hasselbalch** : $pH = pK_a + \log([A^-]/[HA])$.
 - **Solution tampon** : mélange acide faible / base conjuguée résistant aux variations de pH.
-- **Capacité tampon** : quantité d’acide/base absorbable avant rupture (nombre de moles).
+- **Pouvoir tampon** : aptitude à limiter les variations de pH ; il augmente avec les concentrations de $HA$ et $A^-$.
 - **Zone d’efficacité** : $pK_a \pm 1$ unité de pH.
 - **Saturation d’un tampon** : épuisement de l’une des deux espèces du couple.

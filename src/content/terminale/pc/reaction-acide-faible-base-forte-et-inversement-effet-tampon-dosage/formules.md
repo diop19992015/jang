@@ -5,7 +5,7 @@ $$
 \boxed{HA + OH^- \rightarrow A^- + H_2O}
 $$
 
-Réaction **totale** (base forte). Produit : sel $NaA$, base conjuguée de l’acide faible.
+Réaction **totale** ($K = K_a/K_e = 10^{14 - pK_a}$). Produit : $A^-$, base conjuguée de l’acide faible.
 :::
 
 :::formule Les trois temps du dosage
@@ -65,13 +65,29 @@ Méthode expérimentale : lire $pH$ à la moitié du volume équivalent sur la c
 :::formule Lecture de la courbe
 | Zone de la courbe | pH |
 | --- | --- |
-| $V = 0$ | pH de l’acide faible seul ($\sqrt{K_aC_a}$) |
-| $0 < V < V^{eq}$ | plateau autour de $pK_a$ (tampon) |
-| $V = V^{eq}/2$ | $pH = pK_a$ |
-| $V = V^{eq}$ | saut (verticale), pH > 7 |
-| $V > V^{eq}$ | plateau vers pH de la base |
+| $V = 0$ | pH de l’acide faible seul : $\frac{1}{2}(pK_a - \log C_a)$ |
+| $0 < V < V^{eq}$ | variation lente autour de $pK_a$ (zone tampon) |
+| $V = V^{eq}/2$ | $pH = pK_a$ (point d’inflexion) |
+| $V = V^{eq}$ | saut de pH, $pH_{\text{éq}} > 7$ |
+| $V > V^{eq}$ | le pH tend vers celui de la soude |
 
-La verticale (donc $V^{eq}$) est **décalée vers des pH plus bas** par rapport au cas fort/fort, et le plateau tampon remplace la progression initiale.
+Par rapport au dosage d’un acide fort de même concentration, le volume équivalent est le même, mais le début de courbe est plus haut, le saut de pH est moins ample et le point d’équivalence est déplacé vers les pH basiques (8,7 au lieu de 7).
+:::
+
+## Base faible / acide fort
+
+:::formule Dosage de l’ammoniac par l’acide chlorhydrique
+$$
+NH_3 + H_3O^+ \rightarrow NH_4^+ + H_2O \qquad K = 10^{pK_a} = 10^{9{,}2}
+$$
+
+| Moment | pH |
+| --- | --- |
+| $V = 0$ | $\frac{1}{2}(14 + pK_a + \log C_b)$ |
+| $V = V^{eq}/2$ | $pH = pK_a = 9{,}2$ |
+| $V = V^{eq}$ | $\frac{1}{2}(pK_a - \log C)$, **< 7** |
+
+Indicateur : rouge de méthyle (4,2 – 6,2).
 :::
 
 ## Solutions tampons
@@ -85,7 +101,7 @@ $$
 HA + OH^- \rightarrow A^- + H_2O \quad (\text{absorbe la base ajoutée})
 $$
 $$
-A^- + H^+ \rightarrow HA \quad (\text{absorbe l’acide ajouté})
+A^- + H_3O^+ \rightarrow HA + H_2O \quad (\text{absorbe l’acide ajouté})
 $$
 
 $$
@@ -99,8 +115,9 @@ $$
 | Propriété | Valeur |
 | --- | --- |
 | Zone d’efficacité | $pH \in [pK_a - 1\ ;\ pK_a + 1]$ |
-| Capacité tampon | proportionnelle aux quantités $HA$ et $A^-$ (mmol) |
-| Saturation | épuisement de l’une des espèces → dérive du pH |
+| Pouvoir tampon | d’autant plus grand que $[HA]$ et $[A^-]$ sont élevées |
+| Dilution modérée | pH inchangé (le rapport $[A^-]/[HA]$ est conservé) |
+| Limite | épuisement de l’une des espèces → forte variation du pH |
 | Condition | acide **faible** + conjuguée (pas d’acide fort !) |
 :::
 
@@ -109,10 +126,9 @@ $$
 | --- | --- | --- |
 | Sang | $H_2CO_3 / HCO_3^-$ ; $H_2PO_4^- / HPO_4^{2-}$ | 7,4 ± 0,05 |
 | Eau de mer | $HCO_3^- / CO_3^{2-}$ | ≈ 8,1 |
-| Estomac (après antiacide) | $HCO_3^- / H_2CO_3$ | ≈ 7 |
-| Sols | sels de carbone / matière organique | 6 – 7 |
+| Sols | carbonates, argiles, humus | variable (souvent 5 – 8) |
 :::
 
 :::remarque Exemple de capacité tampon
-Un mélange de 0,1 mol de $CH_3COOH$ et 0,1 mol de $CH_3COONa$ dans 1 L : $pH = 4{,}75$. Il absorbera **0,1 mol** de base forte (→ tout le $HA$ neutralisé) ou 0,1 mol d’acide fort (→ tout l’$A^-$ protoné) avant de voir son pH dériver fortement : c’est sa capacité tampon.
+Un mélange de 0,10 mol de $CH_3COOH$ et 0,10 mol de $CH_3COONa$ dans 1 L a un pH de 4,75. Après ajout de 0,010 mol de soude : $pH = 4{,}75 + \log(0{,}11/0{,}09) = 4{,}84$. La même quantité de soude dans 1 L d’eau pure ferait passer le pH de 7 à 12. Le pH ne variera fortement que lorsque l’une des deux espèces (0,10 mol chacune) sera presque épuisée.
 :::

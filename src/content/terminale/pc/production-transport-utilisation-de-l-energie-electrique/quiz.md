@@ -5,14 +5,14 @@ demo: false
 
 ## Question
 
-Dans un transformateur idéal, que devient l’intensité si l’on double la tension du secondaire ?
+Dans un transformateur idéal transmettant une puissance donnée, que devient l’intensité au secondaire si l’on double la tension du secondaire ?
 
 - [ ] Elle double
 - [ ] Elle ne change pas
 - [x] Elle est divisée par deux
 - [ ] Elle devient nulle
 
-> La puissance est conservée : $U_1I_1 = U_2I_2$, donc $I_1/I_2 = N_2/N_1$. Élever la tension revient à diminuer l’intensité — c’est tout l’intérêt du transport en haute tension.
+> La puissance est conservée : $U_1I_1 = U_2I_2$, donc $I_2 = P/U_2$. Élever la tension revient à diminuer l’intensité : c’est tout l’intérêt du transport en haute tension.
 
 ## Question
 
@@ -144,7 +144,7 @@ Où se trouve le principal parc éolien du Sénégal ?
 - [ ] À Ziguinchor
 - [ ] À Kédougou
 
-> D'une puissance d'environ 159 MW, mis en service à partir de 2020, c'est l'un des plus grands d'Afrique de l'Ouest.
+> D'une puissance d'environ 159 MW, mis en service progressivement entre 2019 et 2021, c'est le plus grand parc éolien d'Afrique de l'Ouest.
 
 ## Question
 
@@ -166,7 +166,7 @@ Quel est le rôle d'un fusible ou d'un disjoncteur divisionnaire ?
 - [ ] Augmenter la tension
 - [ ] Mesurer l'énergie consommée
 
-> Le disjoncteur différentiel, lui, protège les personnes.
+> L'interrupteur (ou disjoncteur) différentiel, lui, protège les personnes.
 
 ## Question
 
@@ -178,3 +178,47 @@ Quel est le rôle d'un fusible ou d'un disjoncteur divisionnaire ?
 - [ ] À économiser l'énergie
 
 > Elle fonctionne avec le disjoncteur différentiel.
+
+## Question
+
+Un alternateur à une paire de pôles doit produire une tension de $50\ \mathrm{Hz}$. À quelle vitesse son rotor doit-il tourner ?
+
+- [ ] $50\ \mathrm{tr/min}$
+- [ ] $300\ \mathrm{tr/min}$
+- [x] $3\,000\ \mathrm{tr/min}$
+- [ ] $50\,000\ \mathrm{tr/min}$
+
+> $f = p\,n$ : avec $p = 1$, $n = 50\ \mathrm{tr/s} = 3\,000\ \mathrm{tr/min}$.
+
+## Question
+
+Quelle centrale ne comporte pas d'alternateur ?
+
+- [ ] Une centrale thermique au fioul
+- [ ] Une centrale hydraulique
+- [x] Une centrale solaire photovoltaïque
+- [ ] Un parc éolien
+
+> Les cellules photovoltaïques produisent directement un courant continu, converti en alternatif par des onduleurs.
+
+## Question
+
+Un transformateur réel reçoit $1\,000\ \mathrm{W}$ au primaire et fournit $960\ \mathrm{W}$ au secondaire. Quel est son rendement ?
+
+- [ ] $4\ \%$
+- [x] $96\ \%$
+- [ ] $104\ \%$
+- [ ] $100\ \%$
+
+> $\eta = P_2 / P_1 = 960 / 1\,000 = 0{,}96$ : les $40\ \mathrm{W}$ perdus chauffent les enroulements et le noyau.
+
+## Question
+
+Parmi ces sources d'énergie, laquelle n'est pas renouvelable ?
+
+- [ ] Le soleil
+- [ ] Le vent
+- [x] Le fioul lourd
+- [ ] L'eau d'un barrage
+
+> Le fioul est un combustible fossile : ses réserves s'épuisent et sa combustion rejette du dioxyde de carbone.

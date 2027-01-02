@@ -28,7 +28,7 @@ $$
 CH_3COOH + OH^- \rightarrow CH_3COO^- + H_2O
 $$
 
-La réaction est **totale** : la base forte $OH^-$ consomme intégralement l’acide faible, l’équilibre est déplacé complètement vers les produits (formation d’eau et de la base conjuguée relativement stable). On compare ensuite les quantités de matière pour trouver le réactif limitant.
+La réaction est **totale** : sa constante vaut $K = K_a/K_e = 1{,}8 \times 10^{-5}/10^{-14} = 1{,}8 \times 10^{9}$, très supérieure à $10^4$. Le réactif limitant est entièrement consommé.
 
 **2. Volume équivalent et concentration en sel.**
 
@@ -70,7 +70,7 @@ $$
 \boxed{pH = 14 - 5{,}3 = 8{,}7}
 $$
 
-Le pH d’équivalence est bien **supérieur à 7** : le sel d’éthanoate hydrolyse l’eau en produisant des $OH^-$. L’indicateur adapté est la **phénolphtaléine** (virage 8 – 10).
+Le pH d’équivalence est bien **supérieur à 7** : l’ion éthanoate, base faible, réagit avec l’eau en produisant des ions $OH^-$. L’indicateur adapté est la **phénolphtaléine** (virage 8,2 – 10).
 
 **4. pH à la demi-équivalence.**
 
@@ -98,7 +98,7 @@ $$
 CH_3COOH + OH^- \rightarrow CH_3COO^- + H_2O
 $$
 
-Le $OH^-$ ajouté est ainsi transformé en éthanoate : le rapport $[A^-]/[HA]$ ne varie que faiblement ($2{,}2/1{,}8$ au lieu de 1), et la relation de Henderson ne fait varier le pH que de $\log(2{,}2/1{,}8) \approx 0{,}09$ unité. Le pH reste donc proche de 4,75 : c’est **l’effet tampon**. La solution résisterait d’ailleurs à l’ajout d’une base jusqu’à épuisement complet de l’acide (0,4 mmol), sa capacité tampon étant de l’ordre de la millimole.
+Le $OH^-$ ajouté est ainsi transformé en éthanoate : le rapport $[A^-]/[HA]$ ne varie que faiblement ($2{,}2/1{,}8$ au lieu de 1), et la relation de Henderson ne fait varier le pH que de $\log(2{,}2/1{,}8) \approx 0{,}09$ unité. Le pH reste donc proche de 4,75 : c’est **l’effet tampon**. Le pH ne varierait fortement qu’à l’approche de l’épuisement de l’acide restant (2,0 mmol au départ) ; à titre de comparaison, 0,2 mmol de soude dans 42 mL d’eau pure ferait passer le pH de 7 à environ 11,7.
 
 :::remarque Contrôle
 $V_{eq} = 40$ mL, pH d’équivalence 8,7 > 7 (sel basique), $pH_{1/2} = 4{,}75 = pK_a$ : les trois résultats sont cohérents avec la théorie des couples. Résultats vérifiés.

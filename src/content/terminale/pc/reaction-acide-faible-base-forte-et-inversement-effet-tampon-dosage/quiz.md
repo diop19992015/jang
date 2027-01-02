@@ -34,7 +34,7 @@ Quelle est la composition d’une solution tampon efficace ?
 - [ ] Une base forte et un acide fort
 - [ ] De l’eau pure
 
-> Le tampon combine les deux espèces du couple : l’acide faible neutralise les $OH^-$ ajoutés, la base conjuguée neutralise les $H^+$ ajoutés. Leur pH est alors proche de $pK_a$ et reste stable dans la fenêtre $pK_a \pm 1$.
+> Le tampon combine les deux espèces du couple : l’acide faible neutralise les $OH^-$ ajoutés, la base conjuguée neutralise les $H_3O^+$ ajoutés. Leur pH est alors proche de $pK_a$ et reste stable dans la fenêtre $pK_a \pm 1$.
 
 ## Question
 
@@ -43,9 +43,9 @@ Pourquoi le sang peut-il absorber un faible apport d’acide sans changer de pH 
 - [ ] Parce que l’eau du sang est en grande quantité
 - [ ] Parce que sa température est constante
 - [ ] Parce qu’il est toujours neutre
-- [x] Parce qu’il contient des couples tampons ($H_2CO_3/HCO_3^-$, phosphates) qui réagissent avec les $H^+$ ajoutés
+- [x] Parce qu’il contient des couples tampons ($H_2CO_3/HCO_3^-$, phosphates) qui réagissent avec les $H_3O^+$ ajoutés
 
-> Les ions bicarbonate et phosphate forment des couples tampons : les $H^+$ ajoutés réagissent avec $HCO_3^-$ ou $HPO_4^{2-}$ pour donner des espèces faibles, ce qui maintient le pH à 7,4 ± 0,05. La régulation respiratoire et rénale complète ce rôle chimique.
+> Les ions bicarbonate et phosphate forment des couples tampons : les $H_3O^+$ ajoutés réagissent avec $HCO_3^-$ ou $HPO_4^{2-}$ pour donner des espèces faibles, ce qui maintient le pH à 7,4 ± 0,05. La régulation respiratoire et rénale complète ce rôle chimique.
 
 ## Question
 
@@ -178,3 +178,47 @@ Quelle est l'allure de la courbe de dosage autour de la demi-équivalence ?
 - [ ] Une chute du pH
 
 > On y trouve un point d'inflexion.
+
+## Question
+
+Quel est le pH au départ du dosage de l'ammoniac à $0{,}10\ \mathrm{mol\cdot L^{-1}}$ ($pK_a = 9{,}2$) par l'acide chlorhydrique ?
+
+- [ ] Environ $5{,}3$
+- [ ] $9{,}2$
+- [x] Environ $11{,}1$
+- [ ] $13$
+
+> Pour une base faible, $pH = \frac{1}{2}(14 + pK_a + \log C_b) = \frac{1}{2}(14 + 9{,}2 - 1) = 11{,}1$.
+
+## Question
+
+Quel pH lit-on à la demi-équivalence du dosage de l'ammoniac par l'acide chlorhydrique ?
+
+- [ ] $7$
+- [ ] $4{,}75$
+- [x] $9{,}2$
+- [ ] $5{,}3$
+
+> À la demi-équivalence, $[NH_3] = [NH_4^+]$ : $pH = pK_a(NH_4^+/NH_3) = 9{,}2$.
+
+## Question
+
+Pourquoi la phénolphtaléine convient-elle au dosage de l'acide éthanoïque par la soude, mais pas le rouge de méthyle ?
+
+- [ ] Parce que la phénolphtaléine est incolore
+- [x] Parce que sa zone de virage (8,2 – 10) contient le pH d'équivalence (8,7), alors que le rouge de méthyle vire bien avant l'équivalence
+- [ ] Parce que le rouge de méthyle réagit avec la soude
+- [ ] Les deux conviennent de la même façon
+
+> Le rouge de méthyle (4,2 – 6,2) changerait de couleur dans la zone tampon, loin du volume équivalent.
+
+## Question
+
+À quoi servent les solutions tampons de pH 4, 7 et 10 au laboratoire ?
+
+- [ ] À doser les acides forts
+- [x] À étalonner le pH-mètre
+- [ ] À neutraliser les déchets
+- [ ] À colorer les solutions
+
+> Leur pH est connu et stable : on y règle le pH-mètre avant les mesures.

@@ -10,15 +10,15 @@ indices:
 
 ## Énoncé
 
-On donne : $K_w = 1{,}0 \times 10^{-14}$ (mol·L$^{-1}$)$^2$, $K_a(CH_3COOH) = 1{,}8 \times 10^{-5}$ ($pK_a = 4{,}75$), $\log 1{,}8 = 0{,}26$, $\log 2 = 0{,}3$.
+On donne : $K_w = 1{,}0 \times 10^{-14}$, $K_a(CH_3COOH) = 1{,}8 \times 10^{-5}$ ($pK_a = 4{,}75$), $\log 1{,}34 = 0{,}13$, $\log 5{,}3 = 0{,}72$.
 
 On dispose de 50 mL d’une solution d’acide éthanoïque $CH_3COOH$ de concentration $C_a = 0{,}10$ mol·L$^{-1}$, que l’on titre par une solution d’hydroxyde de sodium $NaOH$ à 0,10 mol·L$^{-1}$. On mesure le pH au fur et à mesure de l’ajout de base.
 
 **Partie A — Avant le point d’équivalence (4 points)**
 
 1. Écrire l’équation de la réaction entre l’acide éthanoïque et l’ion hydroxyde, et indiquer si elle est totale. **(1 pt)**
-2. Calculer le pH de la solution d’acide éthanoïque avant tout ajout de soude. **(1,5 pts)**
-3. Justifier : à mi-chemin du point d’équivalence, que vaut le pH ? **(1,5 pts)**
+2. Calculer le pH de la solution d’acide éthanoïque avant tout ajout de soude. **(1,5 pt)**
+3. Justifier : à mi-chemin du point d’équivalence, que vaut le pH ? **(1,5 pt)**
 
 **Partie B — Le point d’équivalence (5 points)**
 
@@ -42,12 +42,12 @@ $$
 CH_3COOH + OH^- \rightarrow CH_3COO^- + H_2O
 $$
 
-La réaction est **totale** : l’ion hydroxyde (base forte) arrache le proton à l’acide éthanoïque pour former l’eau ; le transfert de proton est complet, le réactif limitant disparaît entièrement. On le vérifie en comparant $n(CH_3COOH)$ et $n(OH^-)$.
+La réaction est **totale** : sa constante $K = K_a/K_e = 10^{14 - 4{,}75} = 10^{9{,}25}$ est très grande. Le réactif limitant disparaît entièrement.
 
 **2.** Avant ajout de soude, on a une solution d’acide faible : $K_a = 1{,}8 \times 10^{-5} \ll C_0 = 0{,}10$ (rapport $\approx$ 5 500) :
 
 $$
-[H^+] = \sqrt{K_aC_0} = \sqrt{1{,}8 \times 10^{-5} \times 0{,}10} = \sqrt{1{,}8 \times 10^{-6}} = 1{,}34 \times 10^{-3}\ \text{mol·L}^{-1}
+[H_3O^+] = \sqrt{K_aC_0} = \sqrt{1{,}8 \times 10^{-5} \times 0{,}10} = \sqrt{1{,}8 \times 10^{-6}} = 1{,}34 \times 10^{-3}\ \text{mol·L}^{-1}
 $$
 
 $$
@@ -109,30 +109,30 @@ $$
 \boxed{pH = 14 - 5{,}3 = 8{,}7 > 7}
 $$
 
-Le pH d’équivalence est supérieur à 7 car l’ion éthanoate **hydrolyse l’eau** : $CH_3COO^- + H_2O \rightleftharpoons CH_3COOH + OH^-$ ; les ions $OH^-$ produits rendent le milieu basique. C’est le sel d’une base faible et d’un acide fort : contrairement au cas fort/fort (pH 7), le sel n’est pas neutre.
+Le pH d’équivalence est supérieur à 7 car l’ion éthanoate est une **base faible** qui réagit partiellement avec l’eau : $CH_3COO^- + H_2O \rightleftharpoons CH_3COOH + OH^-$ ; les ions $OH^-$ produits rendent le milieu basique. L’éthanoate de sodium provient d’un acide faible et d’une base forte : contrairement au cas fort/fort (pH 7), la solution obtenue n’est pas neutre.
 
-**7.** La **phénolphtaléine** convient (incolore → rose entre pH 8 et 10) : sa zone de virage contient le pH d’équivalence (8,7) et se situe dans la portion verticale de la courbe de dosage. Le bleu de bromothymol (virage 6,0 – 7,6) aurait viré avant le point d’équivalence et faussé le relevé du volume équivalent.
+**7.** La **phénolphtaléine** convient (incolore → rose entre pH 8,2 et 10) : sa zone de virage contient le pH d’équivalence (8,7) et se situe dans la portion verticale de la courbe de dosage. Le bleu de bromothymol (virage 6,0 – 7,6) aurait viré avant le point d’équivalence et faussé le relevé du volume équivalent.
 
 **Partie C**
 
 **8.** Une **solution tampon** est un mélange qui résiste aux variations de pH lors de l’ajout de faibles quantités d’acide fort ou de base forte. Elle associe un **acide faible** et sa **base conjuguée** en quantités comparables (ex. $CH_3COOH$ et $CH_3COONa$). Son pH, donné par Henderson, est proche de $pK_a$ et reste stable dans la fenêtre $pK_a \pm 1$.
 
-**9.** Lors de l’ajout de $HCl$, les ions $H^+$ ajoutés sont **absorbés** par la base conjuguée du couple :
+**9.** Lors de l’ajout de $HCl$, les ions $H_3O^+$ ajoutés sont **consommés** par la base conjuguée du couple :
 
 $$
-CH_3COO^- + H^+ \rightarrow CH_3COOH
+CH_3COO^- + H_3O^+ \rightarrow CH_3COOH + H_2O
 $$
 
-Les protons fortissants deviennent des molécules d’acide faible : la concentration en espèces « chargées » diminue à peine et le rapport $[A^-]/[HA]$ ne change que faiblement, donc le pH reste quasi constant. Symétriquement, un ajout de base forte serait consommé par $CH_3COOH + OH^- \rightarrow CH_3COO^- + H_2O$.
+Les ions $H_3O^+$ de l’acide fort sont remplacés par des molécules d’acide faible : le rapport $[A^-]/[HA]$ ne change que faiblement, donc le pH (relation d’Henderson) reste quasi constant. Symétriquement, un ajout de base forte serait consommé par $CH_3COOH + OH^- \rightarrow CH_3COO^- + H_2O$.
 
-**10.** Exemple : le couple **$H_2CO_3 / HCO_3^-$** du **sang**, qui maintient le pH à 7,4 ± 0,05. Son importance est vitale : les enzymes et l’hémoglobine ne fonctionnent correctement que dans cette plage étroite ; un écart de 0,4 unité (pH 7,0 ou 7,8) mettrait la vie en danger. En cas d’acidose (excès de $CO_2$ ou de lactate), l’ion bicarbonate neutralise les protons excédentaires et le $CO_2$ résiduel est expiré par les poumons.
+**10.** Exemple : le couple **$H_2CO_3 / HCO_3^-$** du **sang**, qui maintient le pH à 7,4 ± 0,05. Son importance est vitale : les enzymes et l’hémoglobine ne fonctionnent correctement que dans cette plage étroite ; un écart de 0,4 unité (pH 7,0 ou 7,8) mettrait la vie en danger. Lors d’un effort (production d’acide lactique), l’ion hydrogénocarbonate consomme les ions $H_3O^+$ excédentaires ; le dioxyde de carbone formé est éliminé par les poumons.
 
-:::methode Ce que le correcteur attend
+:::methode Points clés
 - Équation $CH_3COOH + OH^- \rightarrow CH_3COO^- + H_2O$, réaction totale argumentée.
 - $pH_{\text{initial}} = 2{,}9$ avec le détail de $\sqrt{K_aC}$.
 - $pH = pK_a = 4{,}75$ à la demi-équivalence ($\log 1 = 0$).
 - $V^{eq} = 50$ mL, $C_{A^-} = 0{,}05$ mol·L$^{-1}$ (dilution explicitée).
 - $pH_{\text{éq}} = 8{,}7$ avec $K_b = K_w/K_a$ et l’explication de l’hydrolyse.
-- Phénolphtaléine justifiée par la zone de virage 8 – 10.
-- Définition du tampon, équation d’absorption des $H^+$, exemple du sang avec rôle physiologique.
+- Phénolphtaléine justifiée par la zone de virage 8,2 – 10.
+- Définition du tampon, équation de consommation des $H_3O^+$, exemple du sang avec rôle physiologique.
 :::

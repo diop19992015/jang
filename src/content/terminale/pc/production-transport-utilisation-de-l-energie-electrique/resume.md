@@ -31,11 +31,11 @@ Réseau : $f = 50$ Hz, $\omega = 2\pi f = 314$ rad·s$^{-1}$.
 
 :::formule Transformateur
 $$
-\boxed{\frac{U_1}{U_2} = \frac{N_1}{N_2}},
+\boxed{\frac{U_2}{U_1} = \frac{N_2}{N_1}},
 \qquad
-\frac{I_1}{I_2} = \frac{N_2}{N_1},
+\frac{I_2}{I_1} = \frac{N_1}{N_2} \ (\text{idéal}),
 \qquad
-\eta = \frac{U_2 I_2}{U_1 I_1} \times 100
+\eta = \frac{P_2}{P_1} \times 100
 $$
 
 Élever la tension ⇒ diminuer l’intensité. Fonctionne en **alternatif** seulement.
@@ -45,9 +45,9 @@ $$
 $$
 P_{\text{pertes}} = R_{\text{ligne}}\,I^{2},
 \qquad
-I = \frac{P}{U}
+I = \frac{P}{U\cos\varphi}
 \Rightarrow
-P_{\text{pertes}} \propto \frac{1}{U^{2}}
+P_{\text{pertes}} = \frac{R\,P^{2}}{U^{2}\cos^{2}\varphi} \propto \frac{1}{U^{2}}
 $$
 
 Transport en **haute tension** pour minimiser les pertes.
@@ -73,7 +73,7 @@ $$
 3. Pertes : $I = P/U$, puis $P_{\text{pertes}} = RI^2$ ; comparer deux modes de transport.
 4. Facture : convertir en kWh, $E = Pt$, multiplier par le tarif ; ajouter l’abonnement.
 5. Sécurité : relier chaque dispositif à sa fonction (terre, disjoncteur, différentiel).
-6. Centrales : calculer $\eta$ et situer la source dans la chaîne énergie primaire → utile.
+6. Centrales : calculer $\eta$ et situer la source dans la chaîne énergie primaire → utile ; distinguer renouvelable et fossile.
 
 :::erreur Les erreurs qui coûtent des points
 1. Confondre tension maximale et efficace ($/\sqrt{2}$).
@@ -91,7 +91,9 @@ $$
 - **Pertes Joule** : énergie perdue en chaleur dans les lignes, $RI^2$.
 - **Puissance souscrite** : puissance maximale contractée, $U I_{\max}$.
 - **kWh** : unité d’énergie facturée ($3{,}6$ MJ).
-- **Sécurité** : terre, disjoncteur, interrupteur différentiel 30 mA.
+- **Sécurité** : terre, fusible, disjoncteur, interrupteur différentiel 30 mA.
+- **Électrisation** : passage du courant dans le corps ; **électrocution** : électrisation mortelle.
+- **Énergie renouvelable** : source qui ne s’épuise pas à l’échelle humaine (soleil, vent, eau).
 - **Rendement $\eta$** : rapport entre énergie sortie et énergie entrée.
 - **Mix électrique** : partage des sources de production (thermique, solaire, éolien…).
 - **Délestage** : coupure programmée quand l’offre ne suit pas la demande.
