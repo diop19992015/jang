@@ -31,7 +31,8 @@ Conserver, c’est **empêcher ou ralentir** l’action des micro-organismes et 
 
 :::definition Pasteurisation et stérilisation
 - **Pasteurisation** : chauffage modéré (en général 60 à 90 °C) qui détruit les micro-organismes **pathogènes** et une partie des autres. Le produit doit ensuite être gardé **au froid** et se conserve quelques jours à quelques semaines.
-- **Stérilisation** : chauffage au-delà de 100 °C (vers 115 à 121 °C, sous pression) qui détruit **tous** les micro-organismes, y compris les spores. En emballage étanche (conserve), le produit se garde des mois à température ambiante.
+- **Stérilisation** : chauffage au-delà de 100 °C (vers 115 à 121 °C, sous pression, dans un **autoclave**) qui détruit **tous** les micro-organismes, y compris les spores. En emballage étanche (conserve), le produit se garde des mois à température ambiante.
+- **UHT** (ultra-haute température) : chauffage très bref (environ 140 à 150 °C pendant 2 à 5 secondes) suivi d’un conditionnement stérile : c’est une stérilisation qui abîme moins le goût (lait UHT).
 :::
 
 :::piege Couple temps-température
@@ -43,7 +44,11 @@ Un chauffage plus doux mais plus long peut avoir le même effet qu’un chauffag
 - **Réfrigération** (0 à 4 °C) : ralentit les micro-organismes, conservation de quelques jours.
 - **Congélation** (−18 °C) : bloque leur développement, conservation de plusieurs mois.
 
-Le froid ne tue pas les micro-organismes : la **chaîne du froid** ne doit jamais être rompue.
+Le froid ne tue pas les micro-organismes : la **chaîne du froid** ne doit jamais être rompue. Un produit décongelé doit être consommé rapidement et **jamais recongelé**.
+
+:::remarque Les enzymes aussi abîment les aliments
+Les fruits et légumes contiennent des **enzymes** qui continuent d’agir après la récolte : brunissement d’une mangue ou d’une pomme coupée (**brunissement enzymatique**), ramollissement, perte de goût. Avant de congeler des légumes, on les **blanchit** (passage rapide dans l’eau bouillante) pour détruire ces enzymes. Le jus de citron (acide) freine aussi le brunissement.
+:::
 
 ## Le retrait de l’eau
 

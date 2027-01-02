@@ -4,6 +4,9 @@
 $$
 N = N_0 \times 2^{t/G}
 $$
+$$
+n = \frac{t}{G} = \frac{\log (N / N_0)}{\log 2}
+$$
 :::
 
 :::formule Fermentation alcoolique
@@ -16,6 +19,7 @@ $$
 | Zone | Effet |
 | --- | --- |
 | moins de 4 °C | croissance très ralentie |
+| 4 à 10 °C | croissance lente |
 | 10 à 60 °C | zone dangereuse |
 | plus de 70 °C | destruction progressive |
 :::

@@ -23,6 +23,8 @@ prerequis:
 - Croissance : latence, exponentielle, stationnaire, déclin.
 - Facteurs : température (zone dangereuse 10–60 °C), eau, pH, oxygène.
 - Fermentation **lactique** (acide lactique) et **alcoolique** (éthanol + CO₂).
+- TIAC : au moins deux cas liés à un même aliment ; salmonelles, staphylocoques (toxine résistante à la chaleur), spores de *Clostridium* et *Bacillus*.
+- Aflatoxines : toxines de moisissures de l’arachide mal séchée, cancérigènes pour le foie.
 
 :::formule Croissance bactérienne
 $$

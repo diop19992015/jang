@@ -23,7 +23,7 @@ prerequis:
 | --- | --- | --- |
 | Bactéries | cellules sans noyau, très petites, se divisent en deux | lactobacilles du lait caillé, salmonelles, *Staphylococcus aureus* |
 | Levures | champignons unicellulaires | levure du pain, fermentation du vin de palme |
-| Moisissures | champignons filamenteux | taches vertes du pain, moisissures de l’arachide mal séchée (aflatoxines) |
+| Moisissures | champignons filamenteux | taches vertes du pain ; *Aspergillus flavus* sur l’arachide ou le maïs mal séchés, qui produit des **aflatoxines** |
 
 On distingue trois rôles :
 - micro-organismes **utiles** : fermentations (lait caillé, pain, vinaigre) ;
@@ -46,7 +46,15 @@ N = 100 \times 2^{12} = 409\,600 \text{ bactéries par gramme}
 $$
 :::
 
-La croissance passe par quatre phases : **latence** (adaptation), **croissance exponentielle**, **phase stationnaire** (ressources épuisées), **déclin**.
+La croissance passe par quatre phases : **latence** (adaptation au milieu, pas encore de divisions), **croissance exponentielle** (la population double à chaque génération), **phase stationnaire** (ressources épuisées, déchets accumulés : autant de divisions que de morts), **déclin** (les morts l’emportent).
+
+:::methode Calculer un nombre de générations
+Si l’on connaît $N_0$ et $N$, on retrouve $n$ avec les logarithmes :
+$$
+2^n = \frac{N}{N_0} \quad \Longrightarrow \quad n = \frac{\log (N / N_0)}{\log 2}
+$$
+Exemple : de $100$ à $102\,400$ bactéries, $N/N_0 = 1\,024 = 2^{10}$, donc $n = 10$ générations ; avec $G = 20$ min, il a fallu $200$ min.
+:::
 
 ## Les facteurs de développement
 
@@ -56,6 +64,10 @@ La croissance passe par quatre phases : **latence** (adaptation), **croissance e
 | Eau disponible | sans eau, pas de croissance | séchage, salage, sucrage (confitures) |
 | pH | la plupart des bactéries préfèrent un pH neutre | acidification (vinaigre, fermentation lactique) |
 | Oxygène | aérobies, anaérobies ou les deux | conditionnement sous vide (attention aux anaérobies comme *Clostridium botulinum*) |
+
+:::remarque Les spores résistent à la cuisson
+Certaines bactéries (*Clostridium*, *Bacillus cereus*) forment des **spores**, formes de résistance qui survivent à la cuisson ordinaire. Un riz ou une sauce cuits puis laissés tièdes plusieurs heures permettent aux spores de germer et aux bactéries de se multiplier. Seule la **stérilisation** (plus de $100\ ^\circ\mathrm{C}$, sous pression) les détruit.
+:::
 
 ## Les fermentations utiles
 
@@ -72,7 +84,11 @@ $$
 ## Les toxi-infections alimentaires
 
 :::definition Toxi-infection alimentaire collective (TIAC)
-Une **TIAC** est l’apparition d’au moins deux cas de troubles (souvent digestifs) dus à un même aliment. Causes fréquentes : salmonelles (œufs, volailles), staphylocoques (mains, plats manipulés), toxines de moisissures.
+Une **TIAC** est l’apparition d’au moins deux cas de troubles (souvent digestifs) dus à un même aliment. Causes fréquentes : salmonelles (œufs, volailles), staphylocoques (mains, plats manipulés), *Clostridium perfringens* et *Bacillus cereus* (plats préparés à l’avance).
+:::
+
+:::remarque Infection ou intoxination ?
+Certaines bactéries rendent malade en se multipliant dans l’intestin (**infection** : salmonelles). D’autres produisent dans l’aliment une **toxine** qui suffit à provoquer la maladie (**intoxination**) : la toxine du staphylocoque résiste à la chaleur, si bien qu’un plat contaminé reste dangereux même après avoir été réchauffé. Les **aflatoxines** des moisissures, elles, agissent à long terme : consommées régulièrement, elles favorisent le **cancer du foie**.
 :::
 
 :::methode Prévenir

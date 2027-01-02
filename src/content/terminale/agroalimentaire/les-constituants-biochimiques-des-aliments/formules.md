@@ -19,4 +19,5 @@ $$
 | Sucre réducteur | liqueur de Fehling à chaud | rouge brique |
 | Protéine | biuret | violet |
 | Lipide | papier | tache translucide |
+| Lipide | Soudan III | gouttelettes colorées en rouge |
 :::

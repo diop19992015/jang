@@ -18,7 +18,7 @@ prerequis:
 ---
 
 :::remarque Pourquoi ce chapitre ?
-La série S5 forme aux métiers du **produit agroalimentaire**. Transformer, conserver ou contrôler un aliment suppose d’abord de connaître **ce qu’il contient** : c’est l’objet de la **biochimie alimentaire**.
+Transformer, conserver ou contrôler un aliment suppose d’abord de connaître **ce qu’il contient** : c’est l’objet de la **biochimie alimentaire**. Chaque famille de constituants a un rôle, un test d’identification et une valeur énergétique.
 :::
 
 ## L’eau et la matière sèche
@@ -60,7 +60,7 @@ Les **lipides** (graisses et huiles) sont surtout des **triglycérides** : ester
 - Acides gras **saturés** (graisses animales, huile de palme) : solides à température ambiante.
 - Acides gras **insaturés** (huile d’arachide) : liquides, sensibles à l’**oxydation** (rancissement).
 
-Test : une tache **translucide** persistante sur le papier.
+Tests : une tache **translucide** persistante sur le papier ; coloration **rouge** des gouttelettes de graisse par le **Soudan III**.
 
 ## Les protéines
 

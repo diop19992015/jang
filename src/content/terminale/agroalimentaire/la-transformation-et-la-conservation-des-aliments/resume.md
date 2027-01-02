@@ -18,7 +18,7 @@ prerequis:
 
 ## L’essentiel du chapitre
 
-- **Détruire** : pasteurisation (pathogènes, garder au froid), stérilisation (tout, y compris les spores).
+- **Détruire** : pasteurisation (pathogènes, garder au froid), stérilisation et UHT (tout, y compris les spores) ; blanchiment (enzymes).
 - **Ralentir** : froid, séchage, salage, sucrage, acidification.
 - **Protéger** : emballage étanche.
 - **Diagramme de fabrication** : opérations unitaires dans l’ordre, avec leurs paramètres.
