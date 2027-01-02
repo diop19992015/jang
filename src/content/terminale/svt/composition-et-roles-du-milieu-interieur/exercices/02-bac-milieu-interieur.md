@@ -57,13 +57,13 @@ L’hémoglobine de $15{,}5$ g/dL se situe dans l’intervalle $13$–$17$ : la 
 
 **4. Document 3.**
 
-Après traitement, la glycémie ($1{,}1$ g/L) revient dans la normale et le cholestérol ($2{,}1$ g/L) se rapproche de la cible : le patient est **revenu dans la normale** (ou presque) pour ces deux paramètres, et la perte de $4$ kg montre la maîtrise des facteurs de risque. Enseignement : la **régulation peut être rétablie** par l’hygiène de vie et le traitement ; les autres paramètres, déjà normaux, n’ont pas été modifiés — le traitement est donc **ciblé** et le milieu intérieur a retrouvé sa stabilité.
+Après trois mois, la glycémie ($1{,}1$ g/L) est revenue à la limite supérieure de la normale et le cholestérol ($2{,}1$ g/L) s’est rapproché de la norme sans l’atteindre : l’amélioration est nette mais **incomplète**, et elle est obtenue **grâce au traitement et au régime**, qui devront être poursuivis (le diabète est une maladie chronique). La perte de $4$ kg montre la maîtrise d’un facteur de risque. Les globules blancs, inchangés, restent **élevés** : cette anomalie n’est pas expliquée par le diabète et doit être explorée (infection ?). Enseignement : l’hygiène de vie (alimentation, activité physique) et le traitement aident l’organisme à ramener ses paramètres près des valeurs normales.
 
 **5. Homéostasie.**
 
 L’**homéostasie** est la propriété du milieu intérieur de maintenir ses paramètres (pH, glycémie, température, pression, osmolalité) à l’intérieur de valeurs étroites, autour de valeurs de consigne, grâce à des mécanismes de rétroaction nerveux et hormonaux — malgré les variations du milieu extérieur et de l’activité de l’organisme.
 
-:::methode Ce que le correcteur attend
+:::methode Points clés
 - Les échanges entrant/sortant décrits à partir du schéma.
 - Chaque valeur classée (normal/anormal) **avant** toute conclusion.
 - Le lien « paramètre anormal → pathologie » (glycémie → diabète, cholestérol → athérosclérose).

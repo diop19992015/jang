@@ -11,8 +11,8 @@ objectifs:
   - Facteurs qui font varier la conduction
 ---
 
-:::remarque À quoi ça sert au BAC ?
-Ce chapitre répond à la question « combien de temps met un message pour aller du doigt au cerveau ? ». Les sujets de BAC demandent de comparer conduction myélinisée et non myélinisée, d’expliquer la conduction saltatoire, et d’interpréter des mesures de vitesse (effet de la température, de la myéline, du diamètre). Les tableaux de comparaison et le schéma des nœuds de Ranvier sont des classiques.
+:::remarque Objectif du chapitre
+Comprendre comment le potentiel d’action se propage le long d’une fibre nerveuse : mesurer une vitesse de conduction, expliquer la propagation par **courants locaux** dans une fibre sans myéline et la **conduction saltatoire** dans une fibre myélinisée, et analyser les facteurs qui font varier la vitesse (myéline, diamètre, température, état du nerf).
 :::
 
 ## Mesurer la vitesse de conduction
@@ -40,16 +40,25 @@ $v = 10 \ \mathrm{cm} / 1 \ \mathrm{ms} = 100$ m/s. On retrouve l’ordre de gra
 
 L’influx se propage de **proche en proche** : chaque segment de membrane est dépolarisé à son tour. La vitesse est faible ($0{,}5$ à $2$ m/s) car chaque point doit être excité.
 
+:::formule Le mécanisme : les courants locaux
+1. Au niveau de la zone active, la membrane est **inversée** (intérieur positif) alors que la zone voisine, au repos, a l’intérieur négatif.
+2. Cette différence de charges fait circuler des **courants locaux** entre la zone active et la zone voisine, à l’intérieur comme à l’extérieur de l’axone.
+3. Ces courants **dépolarisent** la zone voisine jusqu’au **seuil** : un nouveau potentiel d’action y naît.
+4. La zone qui vient d’être active est en **période réfractaire** (inexcitable pendant environ $1$ à $2$ ms) : l’influx ne peut pas revenir en arrière, il avance dans un seul sens.
+
+Le potentiel d’action est **régénéré** en chaque point : il se propage **sans décrément** (son amplitude ne diminue pas).
+:::
+
 ### La conduction myélinisée (saltatoire)
 
-La **myéline** isole l’axone : les canaux voltage-dépendants sont surtout concentrés aux **nœuds de Ranvier**, espaces entre les segments de myéline. L’influx « saute » d’un nœud à l’autre.
+La **myéline**, formée par l’enroulement de la membrane des **cellules de Schwann** (nerfs) ou des oligodendrocytes (système nerveux central), isole l’axone : les canaux $Na^+$ voltage-dépendants sont concentrés aux **nœuds de Ranvier**, interruptions de la gaine espacées d’environ $1$ mm. L’influx « saute » d’un nœud à l’autre.
 
 :::formule Schéma légendé — conduction saltatoire
 $$
 \text{nœud de Ranvier} \to \text{passage sous la myéline} \to \text{nœud suivant} \to \dots
 $$
 1. Dépolarisation au nœud $n$.
-2. Courant local sous la gaine isolante (pas de perte).
+2. Le courant local circule dans l’axone sous la gaine isolante, avec peu de pertes, jusqu’au nœud suivant.
 3. Dépolarisation du nœud $n+1$ : l’influx **saute** (saltatoire).
 :::
 
@@ -76,7 +85,7 @@ Un nerf refroidi à $5\ ^\circ$C conduit beaucoup plus lentement qu’à $37\ ^\
 :::
 
 :::erreur Attention
-Une démyélinisation (sclérose en plaques) ne « coupe » pas le nerf : elle **ralentit** et finit par bloquer la conduction. Cliniquement, cela donne des troubles qui **s’améliorent puis récidivent** (poussées), car la vitesse est trop faible pour assurer un déclenchement coordonné des muscles.
+Une démyélinisation ne « coupe » pas le nerf : elle **ralentit** et peut bloquer la conduction. Dans la **sclérose en plaques**, le système immunitaire détruit la myéline de zones du système nerveux central : les troubles (faiblesse, troubles de la vue, de la sensibilité) apparaissent par **poussées**, lors de chaque épisode inflammatoire, puis s’atténuent en partie quand l’inflammation cesse et que la myéline se répare partiellement.
 :::
 
 ## Organisation des vitesses dans le corps
@@ -91,13 +100,14 @@ Une démyélinisation (sclérose en plaques) ne « coupe » pas le nerf : elle *
 :::
 
 :::remarque Le réflexe de retrait si rapide
-C’est pourquoi on retire la main d’une plaque brûlante **avant même** de ressentir la douleur : les fibres motrices rapides conduisent l’ordre réflexe pendant que l’information douloureuse, plus lente, est encore en route vers le cerveau.
+On retire la main d’une plaque brûlante **avant même** de ressentir la douleur : le réflexe ne passe que par la **moelle épinière** (trajet court, fibres myélinisées rapides), alors que la sensation de douleur suppose que le message monte jusqu’au cerveau, plus loin, et la douleur « lente » emprunte des fibres non myélinisées.
 :::
 
 ## Ce qu’il faut retenir
 
 - $v = d / \Delta t$ : on mesure la vitesse avec deux électrodes espacées.
-- Deux types de conduction : **continue** (non myélinisée, lente) et **saltatoire** (myélinisée, rapide, de nœud en nœud).
+- Deux types de conduction : **continue** par courants locaux (non myélinisée, lente) et **saltatoire** (myélinisée, rapide, de nœud en nœud).
+- Le potentiel d’action est régénéré à chaque point ou à chaque nœud : propagation **sans décrément** ; la **période réfractaire** impose un sens unique.
 - Facteurs : **diamètre**, **myéline**, **température**, **intégrité du nerf**.
 - Les grosses fibres myélinisées conduisent jusqu’à $120$ m/s ; les fines non myélinisées, moins de $2$ m/s.
-- La démyélinisation ralentit puis bloque la conduction : sclérose en plaques.
+- La démyélinisation ralentit puis bloque la conduction : sclérose en plaques (maladie auto-immune, par poussées).

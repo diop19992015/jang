@@ -42,7 +42,7 @@ Le **milieu intérieur** est le milieu liquide — principalement le plasma sang
 
 **3. Globules rouges.**
 
-Le nombre de globules rouges est bas : c’est une **anémie**. L’hémoglobine étant insuffisante, le transport d’oxygène vers les tissus est diminué : le patient présente vraisemblablement de la **fatigue**, un essoufflement à l’effort, de la **pâleur** et parfois des battements de cœur rapides (le corps tente de compenser en accélérant la circulation).
+Le nombre de globules rouges est bas : cela évoque une **anémie** (à confirmer par le taux d’hémoglobine). L’hémoglobine étant insuffisante, le transport d’oxygène vers les tissus est diminué : le patient présente vraisemblablement de la **fatigue**, un essoufflement à l’effort, de la **pâleur** et parfois des battements de cœur rapides (le corps tente de compenser en accélérant la circulation).
 
 **4. La glycémie.**
 

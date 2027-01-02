@@ -178,3 +178,47 @@ Quel est le rôle des plaquettes ?
 - [ ] Transporter les hormones
 
 > Elles forment le clou plaquettaire au niveau d'une plaie.
+
+## Question
+
+Quel physiologiste a introduit la notion de milieu intérieur ?
+
+- [ ] Louis Pasteur
+- [x] Claude Bernard
+- [ ] Gregor Mendel
+- [ ] Charles Darwin
+
+> Le mot « homéostasie » a été proposé plus tard par Walter Cannon.
+
+## Question
+
+Où la lymphe rejoint-elle le sang ?
+
+- [ ] Dans l'aorte
+- [x] Dans les veines sous-clavières
+- [ ] Dans le rein
+- [ ] Dans le cœur gauche
+
+> Le canal thoracique se jette dans la veine sous-clavière gauche.
+
+## Question
+
+Qu'est-ce qui distingue le sérum du plasma ?
+
+- [ ] Le sérum contient des globules rouges
+- [x] Le sérum ne contient plus de fibrinogène, consommé lors de la coagulation
+- [ ] Le sérum ne contient pas d'eau
+- [ ] Il n'y a aucune différence
+
+> On recherche les anticorps dans le sérum (sérologie).
+
+## Question
+
+Quelle cellule sanguine est la plus nombreuse dans la lymphe ?
+
+- [ ] Le globule rouge
+- [x] Le lymphocyte
+- [ ] La plaquette
+- [ ] Le polynucléaire
+
+> La lymphe ne contient pas de globules rouges ; elle traverse les ganglions lymphatiques.

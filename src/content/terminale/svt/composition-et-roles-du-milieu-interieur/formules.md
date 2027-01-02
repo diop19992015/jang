@@ -18,15 +18,15 @@ Le milieu intérieur **oscille** autour de valeurs de consigne : la glycémie mo
 
 ## Les liquides du milieu intérieur
 
-:::formule Les trois compartiments (environ 20 L chez l’adulte)
+:::formule Les trois compartiments (environ 14 L chez un adulte de 70 kg)
 $$
-\text{plasma sanguin} \ (\approx 3 \ \mathrm{L}) \quad ; \quad \text{liquide tissulaire} \ (\approx 12 \ \mathrm{L}) \quad ; \quad \text{lymphe}
+\text{plasma sanguin} \ (\approx 3 \ \mathrm{L}) \quad ; \quad \text{liquide tissulaire} \ (\approx 11 \ \mathrm{L}) \quad ; \quad \text{lymphe}
 $$
 | Liquide | Origine | Destinée |
 | --- | --- | --- |
 | Plasma | partie liquide du sang | circule dans les vaisseaux |
 | Liquide tissulaire | filtration du plasma aux capillaires | baigne les cellules, retourne au sang ou aux lymphatiques |
-| Lymphe | liquide tissulaire collecté par les lymphatiques | rejoint le sang (veines caves) |
+| Lymphe | liquide tissulaire collecté par les lymphatiques | rejoint le sang (veines sous-clavières) |
 :::
 
 ## Composition du sang
@@ -37,10 +37,10 @@ $$
 $$
 | Composant | Valeur usuelle | Rôle | Si la valeur chute… |
 | --- | --- | --- | --- |
-| Globules rouges | $\approx 5$ M/mm³ | transport de l’$O_2$ (hémoglobine) | **anémie** (fatigue, pâleur) |
+| Globules rouges | $\approx 5$ M/mm³ | transport de l’$O_2$ (hémoglobine) | **anémie** si l’hémoglobine baisse (fatigue, pâleur) |
 | Globules blancs | $4\,000$–$10\,000$ /mm³ | défense (phagocytose, anticorps) | infections à répétition |
 | Plaquettes | $150\,000$–$400\,000$ /mm³ | hémostase et **coagulation** | saignements, purpura |
-| Glycémie à jeun | $0{,}70$–$1{,}10$ g/L | énergie des cellules | $> 1{,}26$ g/L : **diabète** |
+| Glycémie à jeun | $0{,}70$–$1{,}10$ g/L | énergie des cellules | $< 0{,}60$ g/L : hypoglycémie ; si elle monte au-delà de $1{,}26$ g/L : **diabète** |
 | pH du sang | $7{,}35$–$7{,}45$ | milieu des réactions enzymatiques | acidose/alcalose |
 :::
 
@@ -53,7 +53,7 @@ $$
 :::
 
 :::remarque Sérum vs plasma
-Plasma = sang + anticoagulant. **Sérum** = plasma après coagulation, donc **sans fibrinogène**. On recherche les anticorps (sérologie) dans le sérum : c’est le test utilisé pour le paludisme ou la typhoïde.
+**Plasma** = partie liquide du sang, obtenue en centrifugeant un sang additionné d’anticoagulant. **Sérum** = liquide qui se sépare du caillot quand le sang coagule, donc **sans fibrinogène**. On recherche les anticorps (sérologie) dans le sérum : c’est ainsi qu’on dépiste le VIH ou les hépatites virales.
 :::
 
 ## Les rôles
@@ -63,9 +63,9 @@ Plasma = sang + anticoagulant. **Sérum** = plasma après coagulation, donc **sa
 | --- | --- |
 | **Nutrition** | glucose et $O_2$ apportés aux cellules musculaires |
 | **Excrétion** | évacuation du $CO_2$ (poumon) et de l’urée (rein) |
-| **Transport** | adrénaline du cœur, hormones vers les organes cibles |
+| **Transport** | adrénaline des glandes surrénales vers le cœur, hormones vers les organes cibles |
 | **Protection** | anticorps contre les microbes, plaquettes contre les saignements |
-| **Régulation** | tampons du pH, osmoticité par les albumines, réponse à la perte de sang |
+| **Régulation** | tampons du pH, osmoticité par les albumines, répartition de la chaleur |
 :::
 
 :::formule Le plasma, un réseau de transport
@@ -85,7 +85,7 @@ $$
 \text{plasma } 55\,\% \ ; \ 5 \ \mathrm{M/mm^3} \ ; \ \text{pH } 7{,}35\text{–}7{,}45 \ ; \ 37\ ^\circ\mathrm{C}
 $$
 $$
-\text{glycémie } 0{,}70\text{–}1{,}10 \ \mathrm{g/L} \ ; \ \text{1 plaque de coagulation en } \approx 3 \ \mathrm{min}
+\text{glycémie } 0{,}70\text{–}1{,}10 \ \mathrm{g/L} \ ; \ \text{leucocytes } 4\,000\text{–}10\,000 \ \mathrm{/mm^3} \ ; \ \text{plaquettes } 150\,000\text{–}400\,000 \ \mathrm{/mm^3}
 $$
 :::
 
@@ -95,5 +95,5 @@ $$
 - **Norme** : intervalle de valeurs habituelles.
 - **Sérum** : plasma sans fibrinogène.
 - **Osmoticité** : pression liée aux solutés (rétention d’eau).
-- **Hémoglobine** : protéine des hématies chargant l’$O_2$.
+- **Hémoglobine** : protéine des hématies, riche en fer, qui fixe l’$O_2$.
 - **Tampon** : système chimique limitant les variations de pH.

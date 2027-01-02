@@ -31,19 +31,18 @@ Valeur typique d’une grosse fibre motrice myélinisée.
 | Mécanisme | de proche en proche, tout le long | de **nœud de Ranvier** en nœud |
 | Vitesse | $0{,}5$ à $2$ m/s | $5$ à $120$ m/s |
 | Énergie (ATP) | élevée (toute la membrane se dépolarise) | faible (seuls les nœuds) |
-| Myéline | absente | présente |
-| Sensibilité à la chaleur/au froid | forte | plus faible |
+| Myéline | absente | présente (cellules de Schwann) |
 :::
 
 :::formule Schéma légendé — conduction saltatoire
 1. **Nœud de Ranvier** : membrane riche en canaux voltage-dépendants au $Na^+$.
-2. **Segment myélinisé** : gaine isolante (pas de canaux, pas de courant).
+2. **Segment myélinisé** : gaine isolante (très peu de canaux, aucun potentiel d’action ne s’y forme).
 3. L’influx naît au nœud $n$ ; le **courant local** circule sous la gaine jusqu’au nœud $n+1$.
 4. Le nœud suivant se dépolarise à son tour : l’influx **saute** (saltatoire).
 :::
 
 :::remarque Avantage évolutif
-La conduction saltatoire permet de guainer un long axone avec peu de matière et peu d’énergie : c’est le compromis qui rend possible la grande taille des animaux (un géant aurait besoin de nerfs d’un diamètre invivable sans myéline).
+Sans myéline, il faut un axone énorme pour conduire vite : l’**axone géant du calmar**, non myélinisé, mesure près de $1$ mm de diamètre pour seulement $\approx 25$ m/s, alors qu’une fibre myélinisée de $20\ \mu$m atteint $100$ m/s. La myéline permet donc d’avoir des milliers de fibres rapides dans un nerf fin, en dépensant peu d’énergie.
 :::
 
 ## Les facteurs de variation
@@ -93,6 +92,6 @@ La conduction cardiaque doit être **lente et coordonnée** pour que le cœur se
 - **Vitesse de conduction** : distance parcourue par unité de temps.
 - **Temps de latence** : délai entre stimulation et réponse (création + conduction).
 - **Conduction saltatoire** : propagation par sauts d’un nœud de Ranvier au suivant.
-- **Nœud de Ranvier** : intervalle non guainé où se concentrent les canaux $Na^+$.
+- **Nœud de Ranvier** : interruption de la gaine de myéline où se concentrent les canaux $Na^+$.
 - **Démyélinisation** : perte de la gaine de myéline (sclérose en plaques).
 - **Courant local** : courant ionique interne qui déclenche le nœud suivant.

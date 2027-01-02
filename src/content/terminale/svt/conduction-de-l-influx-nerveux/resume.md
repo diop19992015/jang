@@ -21,7 +21,7 @@ $d$ = distance entre deux électrodes, $\Delta t$ = délai mesuré entre les deu
 :::
 
 :::formule Les deux types de conduction
-- **Non myélinisée** : de proche en proche, $0{,}5$–$2$ m/s.
+- **Non myélinisée** : de proche en proche par **courants locaux**, $0{,}5$–$2$ m/s ; la période réfractaire empêche le retour en arrière.
 - **Myélinisée (saltatoire)** : de nœud de Ranvier en nœud, $5$–$120$ m/s.
 :::
 
@@ -53,7 +53,7 @@ $d$ = distance entre deux électrodes, $\Delta t$ = délai mesuré entre les deu
 
 :::erreur Les erreurs qui coûtent des points
 1. Écrire « l’influx saute » sans citer les **nœuds de Ranvier** et l’isolation par la myéline.
-2. Oublier de convertir les unités dans $v = d/\Delta temp$ (cm, ms).
+2. Oublier de convertir les unités dans $v = d/\Delta t$ (cm, ms).
 3. Dire que la température n’a aucun effet : elle ralentit ou accélère la conduction.
 4. Confondre conduction nerveuse (rapide, $120$ m/s max) et conduction cardiaque (lente, $\sim 1$ m/s).
 5. Affirmer que la démyélinisation supprime les influx immédiatement : d’abord ralentissement, puis blocage.
@@ -67,3 +67,5 @@ $d$ = distance entre deux électrodes, $\Delta t$ = délai mesuré entre les deu
 - **Latence** : délai entre stimulation et réponse.
 - **Sclérose en plaques** : démyélinisation du SNC.
 - **Fibre nerveuse** : axone + ses gaines.
+- **Courants locaux** : courants entre zone active et zone au repos, qui propagent le potentiel d’action.
+- **Période réfractaire** : court moment où la membrane qui vient d’être active est inexcitable.

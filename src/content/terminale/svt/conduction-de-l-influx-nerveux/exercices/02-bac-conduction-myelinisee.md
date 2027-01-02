@@ -50,24 +50,24 @@ La vitesse est de **$100$ m/s**, typique d’une grosse fibre myélinisée.
 
 **2. Analyse du document 2.**
 
-La vitesse **augmente** avec la température de $5\ ^\circ$C à $37\ ^\circ$C ($12 \to 95$ m/s) : l’activité des canaux ioniques et les mouvements d’ions sont accélérés par la chaleur. À $42\ ^\circ\mathrm{C}$, la vitesse **diminue** ($80$ m/s) : la température devient dénaturante, les protéines de la membrane et les canaux commencent à être perturbés — au-delà, la conduction s’arrête. Les expériences se font à température **constante** parce que la température est une **variable qui influence le résultat** : pour comparer deux préparations, il faut la neutraliser (protocole contrôle).
+La vitesse **augmente** avec la température de $5\ ^\circ$C à $37\ ^\circ$C ($12 \to 95$ m/s) : l’activité des canaux ioniques et les mouvements d’ions sont accélérés par la chaleur. À $42\ ^\circ\mathrm{C}$, la vitesse **diminue** ($80$ m/s) : une chaleur excessive perturbe le fonctionnement des protéines de la membrane (canaux ioniques) ; à plus haute température, elles seraient dénaturées et la conduction s’arrêterait. Les expériences se font à température **constante** parce que la température est une **variable qui influence le résultat** : pour comparer deux préparations, il faut la neutraliser (protocole contrôle).
 
 **3. Facteurs de la vitesse (document 3).**
 
 - **A vs B** : même diamètre ($18\ \mu$m), seule la myéline diffère : $110$ contre $4$ m/s → la **myéline** multiplie la vitesse par environ $27$ (conduction saltatoire).
-- **A vs C** : même diamètre, même myéline ? non : même type myélinisé mais diamètres différents ($18$ vs $2\ \mu$m) : $110$ contre $25$ m/s → le **diamètre** est un second facteur.
+- **A vs C** : les deux fibres sont myélinisées, seul le diamètre diffère ($18$ contre $2\ \mu$m) : $110$ contre $25$ m/s → le **diamètre** est un second facteur (plus la fibre est grosse, plus elle conduit vite).
 
 Les deux facteurs sont donc la **présence de myéline** et le **diamètre de l’axone**.
 
 **4. Symptômes du patient.**
 
-Dans la sclérose en plaques, la destruction de la myéline fait basculer la conduction du mode **saltatoire** au mode **continu**, beaucoup plus lent (comme la fibre B malgré son gros diamètre). La conduction devient trop lente ou s’interrompt : les ordres moteurs n’arrivent plus en temps utile aux muscles → faiblesse, retard des réflexes, troubles de sensibilité. L’existence de « plaques » explique le caractère par **poussées** des symptômes (lorsque la démyélinisation gagne un nouveau site).
+Dans la sclérose en plaques, la destruction de la myéline fait basculer la conduction du mode **saltatoire** au mode **continu**, beaucoup plus lent (comme la fibre B malgré son gros diamètre). La conduction devient trop lente ou s’interrompt : les ordres moteurs n’arrivent plus en temps utile aux muscles → faiblesse, retard des réflexes, troubles de sensibilité. Les symptômes dépendent de l’endroit des plaques ; ils évoluent par **poussées**, à chaque nouvel épisode inflammatoire, puis régressent en partie quand la myéline se répare partiellement.
 
 **5. Définition.**
 
-La **conduction saltatoire** est la propagation du potentiel d’action de **nœud de Ranvier en nœud** : les segments guainés de myéline isolent l’axone et les canaux $Na^+$ sont concentrés aux nœuds, ce qui permet à l’influx de sauter d’un nœud au suivant, avec une vitesse élevée et une faible consommation d’énergie.
+La **conduction saltatoire** est la propagation du potentiel d’action de **nœud de Ranvier en nœud** : les segments gainés de myéline isolent l’axone et les canaux $Na^+$ sont concentrés aux nœuds, ce qui permet à l’influx de sauter d’un nœud au suivant, avec une vitesse élevée et une faible consommation d’énergie.
 
-:::methode Ce que le correcteur attend
+:::methode Points clés
 - Le calcul avec les conversions d’unités.
 - « Variable à neutraliser » pour justifier la température constante.
 - Les deux comparaisons A/B et A/C pour isoler les facteurs.

@@ -37,7 +37,7 @@ $$
 :::
 
 :::formule Valeurs usuelles à connaître
-Glycémie $0{,}70$–$1{,}10$ g/L · pH $7{,}35$–$7{,}45$ · température $37\ ^\circ$C · $\approx 5$ M de globules rouges/mm³.
+Glycémie $0{,}70$–$1{,}10$ g/L · pH $7{,}35$–$7{,}45$ · température $37\ ^\circ$C · $\approx 5$ M de globules rouges/mm³ · globules blancs $4\,000$–$10\,000$/mm³ · plaquettes $150\,000$–$400\,000$/mm³ · hémoglobine $13$–$17$ g/dL (homme).
 :::
 
 :::formule Cinq rôles
@@ -57,7 +57,8 @@ Nutrition · Excrétion · Transport · Protection · Régulation.
 2. Confondre plasma (liquide) et sérum (plasma sans fibrinogène).
 3. Écrire que le milieu intérieur est **parfaitement** constant : il oscille autour de valeurs.
 4. Oublier les plaquettes dans les éléments figurés.
-5. Confondre lymphe et plasma : la lymphe contient les lipides absorbés et circule unidirectionnellement.
+5. Confondre lymphe et plasma : la lymphe n’a pas de globules rouges, contient surtout des lymphocytes et circule à sens unique vers les veines sous-clavières.
+6. Placer le contenu du tube digestif ou l’urine dans le milieu intérieur : ils font partie du milieu **extérieur**.
 :::
 
 ## Vocabulaire
@@ -68,4 +69,6 @@ Nutrition · Excrétion · Transport · Protection · Régulation.
 - **Fibrinogène, albumine** : protéines plasmatiques.
 - **Liquide tissulaire** : baigne les cellules.
 - **Lymphe** : liquide tissulaire recueilli par les lymphatiques.
+- **Hématocrite** : part du volume sanguin occupée par les cellules ($\approx 45\,\%$).
+- **Sérum** : plasma privé de fibrinogène, obtenu après coagulation.
 - **Norme** : valeur de référence d’un paramètre.

@@ -11,23 +11,23 @@ objectifs:
   - Rôles
 ---
 
-:::remarque À quoi ça sert au BAC ?
-Ce chapitre pose les bases de toute la partie « Intégrité de l’organisme » : milieu intérieur, composition du sang et de la lymphe, homéostasie. Les sujets demandent de définir le milieu intérieur, de le distinguer du milieu extérieur, d’interpréter des analyses (glycémie, pH, numération) et de relier chaque composant du sang à son rôle. Les définitions et le tableau des constituants sanguins sont des points de rappel sûrs.
+:::remarque Objectif du chapitre
+Ce chapitre pose les bases de toute la partie « Intégrité de l’organisme » : savoir définir le milieu intérieur et le distinguer du milieu extérieur, connaître la composition du sang, du liquide interstitiel et de la lymphe, relier chaque constituant à son rôle et interpréter une analyse de sang en la comparant aux valeurs normales (homéostasie).
 :::
 
 ## Caractérisation du milieu intérieur
 
 :::definition Milieu intérieur
-Le **milieu intérieur** (ou liquide extracellulaire, principalement le **plasma** et la **lymphe**) est le milieu liquide qui baigne les cellules de l’organisme et dans lequel celles-ci échangent leurs substances avec le milieu extérieur.
+Le **milieu intérieur** est l’ensemble des liquides extracellulaires de l’organisme : le **plasma sanguin**, le **liquide interstitiel** (qui baigne directement les cellules) et la **lymphe**. C’est par lui que les cellules reçoivent ce dont elles ont besoin et rejettent leurs déchets. Le contenu du tube digestif, l’air des poumons ou l’urine de la vessie appartiennent au **milieu extérieur**.
 :::
 
 :::formule Claude Bernard : la notion clé
 $$
 \text{milieu extérieur} \longleftrightarrow \text{milieu intérieur} \longleftrightarrow \text{cellules}
 $$
-> « Le milieu intérieur est le milieu de la vie. »
+Le physiologiste français Claude **Bernard** a introduit la notion de milieu intérieur au XIXe siècle ; il écrivait que « la fixité du milieu intérieur est la condition de la vie libre ». Le mot **homéostasie** a été proposé plus tard (1926) par l’Américain Walter **Cannon**.
 
-Les cellules ne vivent pas directement dans le milieu extérieur : elles baignent dans le milieu intérieur, qui leur apporte les nutriments et l’oxygène et évacue leurs déchets.
+Les cellules ne vivent pas directement dans le milieu extérieur : elles baignent dans le milieu intérieur, qui leur apporte les nutriments et le dioxygène et évacue leurs déchets.
 :::
 
 ### Caractéristiques du milieu intérieur
@@ -41,10 +41,12 @@ Les cellules ne vivent pas directement dans le milieu extérieur : elles baignen
 :::exemple Quelques valeurs à connaître
 | Paramètre | Valeur usuelle | Seuil d’alerte |
 | --- | --- | --- |
-| Glycémie à jeun | $0{,}70$–$1{,}10$ g/L | $> 1{,}26$ g/L : diabète |
-| pH sanguin | $7{,}35$–$7{,}45$ | $< 7{,}32$ : acidose |
-| Température | $37\ ^\circ$C | $> 38\ ^\circ$C : fièvre |
-| Nombre de globules rouges | $\approx 5$ millions/mm³ | $< 4$ M : anémie |
+| Glycémie à jeun | $0{,}70$–$1{,}10$ g/L | $> 1{,}26$ g/L (deux fois) : diabète ; $< 0{,}60$ g/L : hypoglycémie |
+| pH sanguin | $7{,}35$–$7{,}45$ | $< 7{,}35$ : acidose ; $> 7{,}45$ : alcalose |
+| Température centrale | $\approx 37\ ^\circ$C | $> 38\ ^\circ$C : fièvre |
+| Globules rouges | $4{,}5$–$5{,}5$ millions/mm³ (homme) | — |
+| Hémoglobine | $13$–$17$ g/dL (homme), $12$–$16$ g/dL (femme) | en dessous : anémie |
+| Natrémie ($Na^+$) | $\approx 3{,}3$ g/L ($140$ mmol/L) | — |
 :::
 
 :::erreur Attention
@@ -55,27 +57,30 @@ Le milieu intérieur n’est pas **parfaitement constant** : il oscille autour d
 
 ### Le sang, composant majeur
 
-:::formule Les trois parties du sang
+:::formule Les deux parties du sang
 $$
 \text{sang} = \underbrace{\text{plasma (55\,\%)}}_{\text{liquide}} + \underbrace{\text{éléments figurés (45\,\%)}}_{\text{cellules}}
 $$
+On les sépare par **centrifugation** d’un sang additionné d’anticoagulant : le culot contient les cellules (l’**hématocrite** est la part du volume qu’elles occupent, environ $45\,\%$), le liquide surnageant est le plasma.
 :::
 
 :::formule Les éléments figurés
 | Élément | Nombre / µL | Rôle |
 | --- | --- | --- |
-| **Globules rouges** (hématies) | $\approx 5 \times 10^6$ | transport de l’$O_2$ (hémoglobine) et d’une partie du $CO_2$ |
-| **Globules blancs** (leucocytes) | $4\,000$–$10\,000$ | défense immunitaire |
-| **Plaquettes** | $150\,000$–$400\,000$ | coagulation, hémostase |
+| **Globules rouges** (hématies) : cellules sans noyau | $\approx 5 \times 10^6$ | transport de l’$O_2$ (hémoglobine) et d’une partie du $CO_2$ |
+| **Globules blancs** (leucocytes) : polynucléaires, monocytes, lymphocytes | $4\,000$–$10\,000$ | défense immunitaire |
+| **Plaquettes** : fragments de cellules | $150\,000$–$400\,000$ | arrêt des saignements (clou plaquettaire) et coagulation |
+
+Toutes ces cellules sont produites dans la **moelle osseuse rouge**.
 :::
 
 :::formule Le plasma
-- **Eau** ($90\,\%$) + **protéines** (albumines, globulines, fibrinogène).
-- **Substances dissoutes** : glucose, acides aminés, lipides, urée, $Na^+$, $K^+$, hormones, déchets.
+- **Eau** ($\approx 90\,\%$) + **protéines** ($\approx 70$ g/L : albumines, globulines, fibrinogène).
+- **Substances dissoutes** : nutriments (glucose, acides aminés, lipides), ions ($Na^+$, $K^+$, $Ca^{2+}$, $Cl^-$, $HCO_3^-$), gaz dissous ($O_2$, $CO_2$), hormones, déchets (urée, acide urique, créatinine).
 :::
 
-:::exemple Des analyses que l’on voit au Sénégal
-Un bilan sanguin à l’hôpital de Fann donne : glycémie $1{,}4$ g/L (↑ : à rechercher un diabète), hémoglobine $9$ g/dL (↓ : anémie fréquente chez la femme enceinte), hémoglobine S : traitée (drépanocytose hétérozygote). Chaque valeur se compare aux **normes** du milieu intérieur pour dépister une défaillance.
+:::exemple Lire un bilan sanguin
+Le bilan d’une femme enceinte donne : glycémie à jeun $1{,}4$ g/L (↑ : diabète à rechercher), hémoglobine $9$ g/dL (↓ : anémie, fréquente pendant la grossesse par manque de fer), électrophorèse de l’hémoglobine : HbA et HbS (porteuse du trait drépanocytaire, AS, sans maladie). Chaque valeur se compare aux **normes** du milieu intérieur pour dépister une défaillance.
 :::
 
 ### La lymphe
@@ -83,14 +88,15 @@ Un bilan sanguin à l’hôpital de Fann donne : glycémie $1{,}4$ g/L (↑ : à
 :::formule Comparaison sang / lymphe
 | | Sang | Lymphe |
 | --- | --- | --- |
-| Origine | cœur qui pompe | liquide tissulaire filtré |
-| Circulation | continue, rapide | lente, unidirectionnelle (valves) |
-| Composante clé | plasma | plasma + lipides absorbés par l’intestin |
-| Débouché | cœur | veines caves (à droite) |
+| Circulation | circuit fermé, mis en mouvement par le cœur | vaisseaux lymphatiques à sens unique (valvules), mouvement lent dû aux muscles voisins |
+| Cellules | globules rouges, globules blancs, plaquettes | surtout des **lymphocytes**, pas de globules rouges |
+| Protéines | abondantes | moins abondantes |
+| Particularité | — | la lymphe de l’intestin est riche en **lipides** absorbés ; elle traverse les **ganglions lymphatiques** |
+| Débouché | — | rejoint le sang dans les **veines sous-clavières** (par le canal thoracique à gauche) |
 :::
 
 :::remarque Les trois liquides du milieu intérieur
-**Plasma sanguin**, **liquide tissulaire** (interstitiel, baigne les cellules) et **lymphe** (liquide tissulaire recueilli par les capillaires lymphatiques). Ensemble, ils représentent environ $20$ L chez l’adulte.
+**Plasma sanguin**, **liquide tissulaire** (interstitiel, baigne les cellules) et **lymphe** (liquide tissulaire recueilli par les capillaires lymphatiques). Le liquide interstitiel se forme par **filtration** d’une partie du plasma à travers la paroi des capillaires ; la plus grande partie y retourne, le reste est drainé par la lymphe. Ensemble, ces liquides représentent environ $14$ L chez un adulte de $70$ kg (le cinquième de la masse du corps).
 :::
 
 ## Rôles du milieu intérieur
@@ -100,21 +106,21 @@ Un bilan sanguin à l’hôpital de Fann donne : glycémie $1{,}4$ g/L (↑ : à
 2. **Excrétion** : évacuation du $CO_2$, de l’urée, des déchets.
 3. **Transport** : hormones (signaux à distance), nutriments, déchets.
 4. **Protection** : protéines de la coagulation, anticorps, cellules de défense.
-5. **Régulation** : tampon du pH, osmoticité, pression — participation directe à l’homéostasie.
+5. **Régulation** : tampons du pH, pression osmotique, **répartition de la chaleur** dans le corps — participation directe à l’homéostasie.
 :::
 
 :::exemple Chaque rôle illustré
-Transport : l’adrénaline libérée par la surrénale passe par le sang pour accélérer le cœur. Protection : les anticorps du plasma neutralisent les microbes du paludisme ou de la typhoïde. Régulation : les tampons bicarbonatés maintiennent le pH à $7{,}4$ malgré les acides produits par l’effort.
+Transport : l’adrénaline libérée par les glandes surrénales passe par le sang pour accélérer le cœur. Protection : les anticorps du plasma neutralisent les bactéries (typhoïde) et les toxines (tétanos). Régulation : les ions bicarbonate maintiennent le pH à $7{,}4$ malgré l’acide lactique et le $CO_2$ produits pendant l’effort.
 :::
 
 :::remarque Pourquoi la stabilité est vitale
-Une variation même faible de certains paramètres est grave : pH $< 7{,}2$ ou $> 7{,}6$ dénature les protéines et arrête le métabolisme ; glycémie $> 3$ g/L peut entraîner un coma. Le milieu intérieur doit donc être **constamment corrigé** : c’est le rôle des régulations nerveuses et hormonales étudiées dans les chapitres suivants.
+Une variation même faible de certains paramètres est grave : un pH inférieur à $7{,}0$ ou supérieur à $7{,}7$ perturbe le fonctionnement des enzymes et met la vie en danger ; une glycémie inférieure à $0{,}5$ g/L prive le cerveau de glucose (malaise, coma hypoglycémique), une glycémie très élevée peut aussi conduire au coma. Le milieu intérieur doit donc être **constamment corrigé** : c’est le rôle des régulations nerveuses et hormonales étudiées dans les chapitres suivants.
 :::
 
 ## Ce qu’il faut retenir
 
-- Le **milieu intérieur** (plasma + lymphe) baigne les cellules et fait le lien entre elles et le milieu extérieur (Claude Bernard).
+- Le **milieu intérieur** (plasma, liquide interstitiel, lymphe) baigne les cellules et fait le lien entre elles et le milieu extérieur (Claude Bernard).
 - Il est **liquide**, **stable** (homéostasie) et **en relation** avec le milieu extérieur.
 - Composition du sang : **plasma 55 %** (eau, protéines, substances dissoutes) et **éléments figurés 45 %** (globules rouges, globules blancs, plaquettes) — avec leurs rôles.
-- Trois liquides : plasma, liquide tissulaire, lymphe.
+- Trois liquides : plasma, liquide tissulaire (formé par filtration du plasma), lymphe (qui rejoint le sang dans les veines sous-clavières).
 - Rôles : nutrition, excrétion, transport, protection, régulation.

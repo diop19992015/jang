@@ -178,3 +178,47 @@ Pourquoi les réflexes de protection utilisent-ils surtout des fibres myélinis�
 - [ ] Parce qu'elles sont plus courtes
 
 > Une réponse rapide limite les blessures.
+
+## Question
+
+Pourquoi, dans une fibre sans myéline, l'influx ne revient-il pas en arrière ?
+
+- [ ] Parce que la fibre est trop fine
+- [x] Parce que la zone qui vient d'être active est en période réfractaire, donc inexcitable
+- [ ] Parce que la myéline le bloque
+- [ ] Parce que les ions $K^+$ sont absents
+
+> La période réfractaire dure environ $1$ à $2\ \mathrm{ms}$.
+
+## Question
+
+Qu'est-ce qui propage le potentiel d'action d'une zone de la membrane à la zone voisine ?
+
+- [ ] Le déplacement du neurotransmetteur
+- [x] Des courants locaux entre la zone active et la zone au repos voisine
+- [ ] La contraction de l'axone
+- [ ] Le sang
+
+> Ces courants dépolarisent la zone voisine jusqu'au seuil.
+
+## Question
+
+L'axone géant du calmar, sans myéline, mesure près de $1\ \mathrm{mm}$ de diamètre. Que montre-t-il ?
+
+- [ ] Que la myéline ralentit la conduction
+- [x] Que, sans myéline, seul un très gros diamètre permet une conduction assez rapide
+- [ ] Que le diamètre n'a aucun effet
+- [ ] Que les invertébrés n'ont pas d'influx nerveux
+
+> Il conduit à environ $25\ \mathrm{m/s}$, moins qu'une fibre myélinisée de $20\ \mu\mathrm{m}$.
+
+## Question
+
+Quelle est la cause de la sclérose en plaques ?
+
+- [ ] Une infection bactérienne des muscles
+- [x] Une destruction de la myéline du système nerveux central par le système immunitaire
+- [ ] Une coupure des nerfs
+- [ ] Un excès de neurotransmetteur
+
+> C'est une maladie auto-immune qui évolue par poussées.
