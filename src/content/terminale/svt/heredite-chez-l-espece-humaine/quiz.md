@@ -29,7 +29,7 @@ Dans le système ABO, quel est le génotype d’un individu de groupe O ?
 
 Un père hémophile ($X^hY$) et une mère non porteuse ($X^HX^H$) attendent un enfant. Que peut-on prédire ?
 
-- [x] Toutes leurs filles seront porteuses saines, aucun enfant sera atteint
+- [x] Toutes leurs filles seront porteuses saines, aucun enfant ne sera atteint
 - [ ] Tous leurs fils seront hémophiles
 - [ ] Toutes leurs filles seront hémophiles
 - [ ] Ils auront un enfant sur deux atteint, quel que soit le sexe
@@ -56,7 +56,7 @@ Que représente un carré noirci sur un arbre généalogique ?
 - [ ] Une femme atteinte
 - [ ] Un homme sain
 
-> Les cercles représentent les femmes.
+> Carré = homme, rond = femme ; un symbole noirci désigne un individu atteint.
 
 ## Question
 
@@ -178,3 +178,47 @@ Que permet le diagnostic prénatal ?
 - [ ] D'éviter la fécondation
 
 > Il repose sur l'échographie et l'analyse de cellules fœtales.
+
+## Question
+
+Sur un arbre, une fille atteinte d'une maladie récessive a un père sain. Que peut-on conclure ?
+
+- [ ] Le gène est lié à l'X
+- [x] Le gène n'est pas lié à l'X : il est autosomique
+- [ ] Le gène est porté par le Y
+- [ ] La maladie est dominante
+
+> Si le gène était sur l'X, la fille $X^aX^a$ aurait reçu un $X^a$ de son père, qui serait donc atteint.
+
+## Question
+
+Un parent atteint d'une maladie autosomique dominante ($Aa$) a des enfants avec un conjoint sain ($aa$). Quel est le risque pour chaque enfant d'être atteint ?
+
+- [ ] $0$
+- [ ] $1/4$
+- [x] $1/2$
+- [ ] $1$
+
+> Le parent $Aa$ transmet l'allèle $A$ une fois sur deux, quel que soit le sexe de l'enfant.
+
+## Question
+
+Quel examen permet de savoir si une personne est porteuse du trait drépanocytaire ($AS$) ?
+
+- [ ] Le caryotype
+- [x] L'électrophorèse de l'hémoglobine
+- [ ] Le groupe sanguin
+- [ ] L'échographie
+
+> Elle sépare l'hémoglobine A et l'hémoglobine S : l'hétérozygote possède les deux.
+
+## Question
+
+Un homme de groupe AB peut-il être le père d'un enfant de groupe O ?
+
+- [ ] Oui, toujours
+- [x] Non, car il ne possède pas l'allèle $i$
+- [ ] Oui, si la mère est de groupe O
+- [ ] Oui, si la mère est de groupe AB
+
+> Un enfant O ($ii$) a reçu un allèle $i$ de chacun de ses parents.

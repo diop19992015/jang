@@ -16,7 +16,7 @@ objectifs:
 
 :::formule De la fécondation à la nidation
 $$
-\text{zygote} \xrightarrow{\text{mitoses}} \text{morula (3 j)} \to \text{blastocyste (5–6 j)} \xrightarrow{\text{endomètre}} \text{nidation (6–7 j)}
+\text{zygote} \xrightarrow{\text{mitoses}} \text{morula (3–4 j)} \to \text{blastocyste (5 j)} \xrightarrow{\text{endomètre}} \text{nidation (à partir de 6–7 j)}
 $$
 Blastocyste = **embryoblaste** (embryon) + **trophoblaste** (placenta).
 :::
@@ -33,18 +33,18 @@ Passent : glucose, acides aminés, $O_2$, **IgG**. Ne passent pas : globules rou
 | --- | --- | --- |
 | **HCG** | trophoblaste | maintient le corps jaune ; **test de grossesse** |
 | Progestérone | corps jaune → placenta | entretient l’endomètre, freine les contractions |
-| Œstrogènes | placenta | croissance de l’utérus et des seins |
+| Œstrogènes | corps jaune → placenta | croissance de l’utérus et des seins |
 :::
 
 :::formule L’accouchement
 $$
 \text{dilatation (col 0} \to 10\ \text{cm)} \to \text{expulsion} \to \text{délivrance (placenta)}
 $$
-Déclenchement : **rétroaction positive** (appui de la tête → contractions → ocytocine → contractions plus fortes).
+Déclenchement : **rétroaction positive** (étirement du col par la tête → ocytocine → contractions plus fortes → étirement accru).
 :::
 
 :::formule Repères de grossesse
-Nidation $\approx 7$ j · organogenèse = 2 premiers mois · mouvements $\approx 16$–$18$ sem. · **terme $\approx 40$ semaines** ($37$–$42$).
+Nidation $\approx 7$ j · organogenèse = 3e à 8e semaine après la fécondation · pic d’HCG vers 8–10 sem. · mouvements ressentis $\approx 18$–$20$ sem. · **terme $\approx 40$ semaines d’aménorrhée** ($37$–$42$).
 :::
 
 ## Méthode express
@@ -53,7 +53,7 @@ Nidation $\approx 7$ j · organogenèse = 2 premiers mois · mouvements $\approx
 2. Associer chaque hormone à son origine et son rôle (HCG → corps jaune).
 3. Expliquer les échanges placentaires : ce qui passe et ce qui ne passe pas.
 4. Décrire les trois phases de l’accouchement dans l’ordre.
-5. Classer un mécanisme : rétroaction négative (progestérone) ou positive (ocytocine).
+5. Classer un mécanisme : rétroaction négative (la progestérone freine l’axe hypothalamo-hypophysaire, ce qui bloque les cycles) ou positive (ocytocine de l’accouchement).
 
 :::erreur Les erreurs qui coûtent des points
 1. Écrire que l’embryon respire par ses poumons dans l’utérus : c’est le **placenta**.

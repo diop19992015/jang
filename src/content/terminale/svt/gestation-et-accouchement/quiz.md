@@ -23,7 +23,7 @@ Quelle hormone permet de dépister une grossesse ?
 - [ ] L’ocytocine
 - [ ] La FSH
 
-> L’**HCG** est sécrétée par le **trophoblaste** dès la **nidation** (environ 10 jours après la fécondation) et se retrouve dans les urines : c’est le principe des **tests de grossesse**. Son rôle biologique est de maintenir le **corps jaune** et donc la sécrétion de progestérone.
+> L’**HCG** est sécrétée par le **trophoblaste** dès la **nidation** (détectable 8 à 10 jours après la fécondation) et se retrouve dans les urines : c’est le principe des **tests de grossesse**. Son rôle biologique est de maintenir le **corps jaune** et donc la sécrétion de progestérone.
 
 ## Question
 
@@ -89,7 +89,7 @@ Quelle hormone provoque les contractions de l'utérus lors de l'accouchement ?
 - [ ] L'hCG
 - [ ] La FSH
 
-> Elle est libérée par l'hypophyse postérieure.
+> Produite par l'hypothalamus, elle est libérée par l'hypophyse postérieure ; les prostaglandines renforcent son action.
 
 ## Question
 
@@ -178,3 +178,47 @@ Qu'est-ce que la délivrance ?
 - [ ] À remplacer l'échographie
 
 > Elles permettent aussi de vacciner la mère et de prévenir le paludisme et l'anémie.
+
+## Question
+
+Vers quel jour après la fécondation la nidation commence-t-elle ?
+
+- [ ] Le 1er jour
+- [ ] Le 3e jour
+- [x] Vers le 6e–7e jour
+- [ ] Vers le 21e jour
+
+> Le blastocyste, arrivé dans l'utérus vers le 4e–5e jour, s'implante ensuite dans l'endomètre.
+
+## Question
+
+Comment évolue l'HCG au cours de la grossesse ?
+
+- [ ] Elle augmente jusqu'au terme
+- [x] Elle atteint un pic vers la 8e–10e semaine puis diminue, quand le placenta prend le relais du corps jaune
+- [ ] Elle n'apparaît qu'au 6e mois
+- [ ] Elle reste constante
+
+> Sa baisse n'interrompt pas la grossesse, car le placenta sécrète alors lui-même la progestérone.
+
+## Question
+
+Où se produit le plus souvent une grossesse extra-utérine ?
+
+- [ ] Dans l'ovaire
+- [x] Dans la trompe
+- [ ] Dans le col de l'utérus
+- [ ] Dans la cavité abdominale
+
+> Plus de 95 % des grossesses extra-utérines sont tubaires ; les IST, en abîmant les trompes, en sont une cause fréquente.
+
+## Question
+
+Pendant quelle période l'embryon risque-t-il le plus de malformations majeures ?
+
+- [ ] Pendant les deux premières semaines après la fécondation
+- [x] De la 3e à la 8e semaine après la fécondation, pendant l'organogenèse
+- [ ] Pendant le dernier mois
+- [ ] Pendant l'accouchement
+
+> Au cours des deux premières semaines s'applique la loi du « tout ou rien » : l'embryon meurt ou se développe normalement.

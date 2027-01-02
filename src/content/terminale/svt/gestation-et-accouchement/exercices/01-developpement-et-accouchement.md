@@ -21,7 +21,7 @@ indices:
 
 **1. Les premiers stades.**
 
-Après la **caryogamie**, le **zygote** ($2n = 46$) se divise par **mitose** sans augmentation de volume : c’est la **segmentation**, qui donne le stade 2, puis 4, puis 8 cellules, et enfin la **morula** (stade solide, environ **3 jours**). La morula poursuit son migration dans la trompe et, vers le **5e–6e jour**, se creuse pour former le **blastocyste**, vésicule contenant un amas interne (**embryoblaste**) et une couche périphérique (**trophoblaste**). L’embryon atteint alors l’utérus.
+Après la **caryogamie**, le **zygote** ($2n = 46$) se divise par **mitose** sans augmentation de volume : c’est la **segmentation**, qui donne le stade 2, puis 4, puis 8 cellules, et enfin la **morula** (masse pleine de 16 à 32 cellules, vers le **3e–4e jour**). La morula poursuit sa migration dans la trompe et arrive dans l’utérus vers le 4e–5e jour ; elle se creuse alors pour former le **blastocyste** (vers le **5e jour**), vésicule contenant un amas interne (**embryoblaste**) et une couche périphérique (**trophoblaste**).
 
 **2. La nidation.**
 
@@ -29,18 +29,18 @@ La **nidation** est l’implantation du blastocyste dans la muqueuse utérine, l
 
 **3. Embryoblaste et trophoblaste.**
 
-L’**embryoblaste** est la masse cellulaire interne : il donnera le **fœtus** lui-même, à partir des trois feuillets primitifs (ectoderme, mésoderme, endoderme) qui constituent tous les organes. Le **trophoblaste** est la couche périphérique : il donne le **placenta** (villosités et échanges avec la mère) et constitue le premier tissu qui élimine les déchets vers le sang maternel. L’un construit l’être vivant, l’autre son système d’approvisionnement.
+L’**embryoblaste** est la masse cellulaire interne : il donnera le **fœtus** lui-même, à partir des trois feuillets primitifs (ectoderme, mésoderme, endoderme) qui constituent tous les organes. Le **trophoblaste** est la couche périphérique : il assure la nidation et forme la partie fœtale du **placenta** (villosités choriales, lieu des échanges avec la mère) ; il sécrète aussi l’HCG. L’un construit l’être vivant, l’autre son système d’approvisionnement.
 
 **4. Échanges placentaires.**
 
-*Traversent* : le **glucose**, les **acides aminés**, l’**oxygène**, les acides gras, les vitamines, et les **anticorps IgG** (qui donnent au nouveau-né une immunité passive pendant ses premiers mois). *Ne traversent pas* (ou difficilement) : les **globules rouges** (base du conflit Rhésus), les **spermatozoïdes**, la plupart des **IgM** et de nombreux virus ou médicaments.
+*Traversent* : le **glucose**, les **acides aminés**, l’**oxygène**, les acides gras, les vitamines, et les **anticorps IgG** (qui donnent au nouveau-né une immunité passive pendant ses premiers mois). *Ne traversent pas* normalement : les **globules rouges** (seuls de petits passages, surtout à l’accouchement, peuvent immuniser une mère Rhésus négatif), la plupart des **bactéries** et les **IgM**. Attention : l’alcool, la nicotine, de nombreux médicaments et certains virus (VIH, rubéole) traversent le placenta.
 
 **5. Les trois phases de l’accouchement.**
 
-1. **Dilation** (la plus longue, $8$–$12$ h lors d’un premier accouchement) : les contractions rythment l’ouverture du **col de l’utérus** jusqu’à $10$ cm et les eaux se rompent.
+1. **Dilatation** (la plus longue, $8$–$12$ h lors d’un premier accouchement) : les contractions rythment l’ouverture du **col de l’utérus** jusqu’à $10$ cm et les eaux se rompent.
 2. **Expulsion** ($30$–$60$ min) : associant contractions utérines et **poussées abdominales**, elle fait descendre puis sortir le bébé.
-3. **Délivrance** ($5$–$30$ min) : le **placenta** et les membranes sont expulsés, puis le médecin vérifie l’hémostase (arrêt des saignements).
+3. **Délivrance** ($5$–$30$ min) : le **placenta** et les membranes sont expulsés, puis la sage-femme ou le médecin vérifie que le placenta est complet et que les saignements s’arrêtent (hémostase).
 
 **6. La rétroaction positive.**
 
-L’appui de la tête du fœtus sur le col stimule des récepteurs qui déclenchent la libération d’**ocytocine** par l’hypophyse ; l’ocytocine augmente la force des **contractions**, ce qui pousse davantage la tête contre le col, ce qui déclenche encore plus d’ocytocine… Le mécanisme **s’amplifie lui-même** jusqu’à un événement final : la **naissance**. Une fois le bébé et le placenta expulsés, le signal cesse. Contrairement à l’homéostasie, qui vise à stabiliser, la rétroaction positive aboutit à un **événement**.
+L’appui de la tête du fœtus étire le col, ce qui stimule des récepteurs : un message nerveux atteint l’hypothalamus et déclenche la libération d’**ocytocine** par la posthypophyse ; l’ocytocine augmente la force des **contractions**, ce qui pousse davantage la tête contre le col, ce qui déclenche encore plus d’ocytocine… Le mécanisme **s’amplifie lui-même** jusqu’à un événement final : la **naissance**. Une fois le bébé et le placenta expulsés, le signal cesse. Contrairement à l’homéostasie, qui vise à stabiliser, la rétroaction positive aboutit à un **événement**.

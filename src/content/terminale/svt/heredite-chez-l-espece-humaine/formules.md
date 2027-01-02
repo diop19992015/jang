@@ -13,9 +13,10 @@
 | --- | --- |
 | Enfant atteint de **parents sains** | caractère **récessif**, parents $Aa$ |
 | **Les deux sexes** atteints, possibles dans chaque génération | **autosomique** |
-| **Seuls les hommes** atteints ; mères saines mais porteuses | **lié au X récessif** |
-| Homme atteint dont **tous les fils** sont sains | le père ne transmet pas son gène aux fils → gène du **X** |
-| Un seul individu atteint dans la fratrie ($1/4$) | parents hétérozygotes, gène récessif |
+| **Seuls des garçons** atteints, nés de mères saines | **lié au X récessif** possible (à confirmer) |
+| **Fille atteinte** dont le père est sain | **pas** lié au X récessif → **autosomique** |
+| Homme atteint dont **tous les fils** sont sains | compatible avec un gène du **X** (le père transmet son Y à ses fils) |
+| Chaque individu atteint a au moins un parent atteint | caractère probablement **dominant** |
 :::
 
 ## Hérédité autosomale
@@ -34,7 +35,7 @@
 | --- | --- | --- | --- | --- |
 | $I^AI^A$ ou $I^Ai$ | A | **A** | A, O | A, O |
 | $I^BI^B$ ou $I^Bi$ | B | **B** | B, O | B, O |
-| $I^AI^B$ | A et B | **AB** | tous (receveur universel) | AB, A, B, O |
+| $I^AI^B$ | A et B | **AB** | AB | tous (receveur universel) |
 | $ii$ | aucun | **O** | tous (donneur universel) | O |
 :::
 
@@ -46,8 +47,7 @@ Un enfant de groupe **O** ($ii$) a reçu un allèle $i$ de **chaque** parent ; u
 :::
 
 :::remarque Paternité et groupes sanguins
-Les groupes sanguins permettent d’**éliminer** une paternité (un enfant de groupe O est impossible de parents $I^AI^A$ et $I^BI^B$), mais jamais de l’**affirmer** : il faut des **marqueurs génétiques** (microsatellites) pour une preuve formelle.
-
+Les groupes sanguins permettent d’**éliminer** une paternité (un enfant de groupe O est impossible de parents $I^AI^A$ et $I^BI^B$), mais jamais de l’**affirmer** : il faut des **marqueurs génétiques** (tests ADN) pour une preuve formelle.
 :::
 
 ## Hérédité liée au sexe
@@ -73,8 +73,8 @@ Les groupes sanguins permettent d’**éliminer** une paternité (un enfant de g
 | Maladie | Allèle | Effet | Fréquence |
 | --- | --- | --- | --- |
 | **Hémophilie A** | $X^h$ | déficit du facteur VIII de coagulation | rare, hommes quasi exclusifs |
-| **Daltonisme** | $X^d$ | confusion rouge/vert | $\approx 8\,\%$ des hommes, $0{,}5\,\%$ des femmes |
-| **Dystrophie de Duchenne** | $X^D$ | dégénérescence musculaire progressive | $\approx 1/3\,500$ garçons |
+| **Daltonisme** | $X^d$ | confusion rouge/vert | jusqu’à $8\,\%$ des hommes et $0{,}5\,\%$ des femmes selon les populations |
+| **Dystrophie de Duchenne** | $X^m$ | dégénérescence musculaire progressive | $\approx 1/3\,500$ à $1/5\,000$ garçons |
 :::
 
 ## Anomalies chromosomiques
@@ -82,10 +82,10 @@ Les groupes sanguins permettent d’**éliminer** une paternité (un enfant de g
 :::formule Tableau de référence — caryotypes
 | Anomalie | Caryotype | Origine | Manifestations |
 | --- | --- | --- | --- |
-| **Trisomie 21** | $47, XX$ ou $XY, +21$ | non-disjonction des chromosomes 21 | retard mental, faciès caractéristique, cardiopathie |
-| **Turner** | $45, X$ | perte d’un X (non-disjonction) | petite taille, stérilité, syndrome de Turner |
-| **Klinefelter** | $47, XXY$ | spermatozoïde ou ovule $XY/X$ | homme, stérilité, gynécomastie |
-| **XYY** | $47, XYY$ | spermatozoïde $YY$ | grande taille, souvent sans signe majeur |
+| **Trisomie 21** | $47, XX, +21$ ou $47, XY, +21$ | non-disjonction des chromosomes 21 | déficience intellectuelle, faciès caractéristique, cardiopathie |
+| **Turner** | $45, X$ | gamète sans chromosome sexuel (non-disjonction) | femme, petite taille, absence de puberté spontanée, stérilité |
+| **Klinefelter** | $47, XXY$ | spermatozoïde $XY$ + ovule $X$, ou ovule $XX$ + spermatozoïde $Y$ | homme, stérilité, parfois gynécomastie |
+| **XYY** | $47, XYY$ | spermatozoïde $YY$ (non-disjonction en méiose II) | grande taille, souvent sans signe majeur |
 :::
 
 :::formule Tableau — origine des anomalies
@@ -112,7 +112,7 @@ Les groupes sanguins permettent d’**éliminer** une paternité (un enfant de g
 :::remarque Les grandes pratiques encadrées
 - **Diagnostic génétique prénatal** (échographie, marqueurs sériques, amniocentèse, caryotype).
 - **Diagnostic génétique préimplantatoire** lors d’une FIV.
-- **Tests génétiques prédictifs** (gènes de la drépanocytose, de la thalassémie).
-- **Don de gamènes et assistance médicale à la procréation**, encadrés par la loi.
+- **Tests génétiques** (recherche du statut de porteur de la drépanocytose ou de la thalassémie, tests prédictifs).
+- **Don de gamètes et assistance médicale à la procréation**.
 - **Recherche sur l’être humain** : consentement obligatoire, comité d’éthique.
 :::

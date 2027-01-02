@@ -39,7 +39,7 @@ b. Croisement $X^DX^d \times X^DY$ : les filles reçoivent $X^D$ du père → to
 
 a. La mère AB a le génotype **$I^AI^B$** (codominance) ; l’homme de groupe O est **$ii$**.
 
-b. L’enfant reçoit obligatoirement $i$ du père. De la mère, il reçoit $I^A$ ou $I^B$ au hasard : les enfants sont donc **50 % de groupe A** ($I^Ai$) et **50 % de groupe B** ($I^Bi$). **Aucun enfant ne peut être AB ni O** — un résultat attendu au BAC.
+b. L’enfant reçoit obligatoirement $i$ du père. De la mère, il reçoit $I^A$ ou $I^B$ au hasard : les enfants sont donc **50 % de groupe A** ($I^Ai$) et **50 % de groupe B** ($I^Bi$). **Aucun enfant ne peut être AB ni O** : les enfants ne ressemblent, pour le groupe, à aucun de leurs parents.
 
 **4. Trouver le groupe du père.**
 
