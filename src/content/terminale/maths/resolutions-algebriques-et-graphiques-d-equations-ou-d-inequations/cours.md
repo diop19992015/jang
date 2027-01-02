@@ -17,7 +17,7 @@ Résoudre une équation ou une inéquation se présente dans presque tous les su
 ## Équations polynomiales
 
 :::methode Résoudre une équation polynomiale
-1. Mener tous les termes d'un **même côté** pour obtenir $P(x) = 0$.
+1. Ramener tous les termes d'un **même côté** pour obtenir $P(x) = 0$.
 2. **Factoriser** $P$ (terme en facteur commun, identités remarquables, trinôme du second degré via le discriminant).
 3. Un produit de facteurs est nul **si et seulement si** l'un des facteurs est nul : égaler chaque facteur à $0$.
 4. Lister l'ensemble des solutions.
@@ -121,7 +121,7 @@ $$
 \frac{(x-1)(x-2)}{x-2} = 0 \iff x - 1 = 0 \;\text{ et }\; x \neq 2,
 $$
 
-soit $x = 1$ (qui n'annule pas le dénominateur). La solution est $x = 1$ : le facteur $(x-2)$ s'annule et disparaît, mais $x = 2$ reste **interdit**.
+soit $x = 1$ (qui n'annule pas le dénominateur). La solution est $x = 1$ : le facteur $(x-2)$ se simplifie, mais $x = 2$ reste **interdit**.
 :::
 
 ## Résolution graphique
@@ -139,11 +139,13 @@ soit $x = 1$ (qui n'annule pas le dénominateur). La solution est $x = 1$ : le f
 :::
 
 :::exemple Lecture graphique
-Si la courbe de $f$ a un minimum local en $(2\,;\,4)$ et croît ensuite indéfiniment, alors :
+La fonction $f$ est définie sur $\mathbb{R}$, décroissante sur $]-\infty\,;\,2]$ puis croissante sur $[2\,;\,+\infty[$, avec un minimum $f(2) = 4$ et des limites $+\infty$ en $-\infty$ et en $+\infty$. Alors :
 
+- $f(x) = 3$ n'a **aucune** solution ($3$ est sous le minimum) ;
 - $f(x) = 4$ admet **une** solution : $x = 2$ ;
-- $f(x) = 5$ admet **deux** solutions (une de chaque côté du minimum) ;
-- $f(x) \geq 4$ a pour solutions $x \in \,]a\,;\,+\infty[$ où $a$ est l'unique solution de gauche, **ou** l'ensemble des $x$ si la courbe ne descend jamais sous $4$ ailleurs.
+- $f(x) = 5$ admet **deux** solutions $x_1 < 2 < x_2$ (une de chaque côté du minimum) ;
+- $f(x) \geq 4$ est vraie pour **tout** réel $x$ : $S = \mathbb{R}$ ;
+- $f(x) \leq 5$ a pour solutions $S = [x_1\,;\,x_2]$ (partie de la courbe sous la droite $y = 5$).
 :::
 
 :::erreur Erreurs de rédaction sur les graphiques

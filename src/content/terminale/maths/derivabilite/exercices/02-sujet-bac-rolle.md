@@ -176,5 +176,5 @@ Le théorème de Rolle garantit un point $c$ où $g'(c) = 0$ entre deux points d
 :::
 
 :::remarque Barème indicatif (10 points)
-Partie A : 4 points ($2 + 2$). Partie B : 3 points ($1 + 2$). Partie C : 3 points ($1 + 1{,}5 + 0{,}5$). L'absence de tableau de signes de $g'$ coûte la moitié des points de la question 5.
+Partie A : 4 points ($2 + 2$). Partie B : 3 points ($1 + 2$). Partie C : 3 points ($1 + 1{,}5 + 0{,}5$).
 :::

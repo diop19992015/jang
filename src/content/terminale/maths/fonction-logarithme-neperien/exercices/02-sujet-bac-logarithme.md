@@ -18,7 +18,7 @@ $$
 
 **Partie A — Domaine et valeurs**
 
-1. Justifier que le domaine de $f$ est $D = \,]1\,;\,+\infty[$.
+1. Vérifier que $f(x)$ est bien défini pour tout $x$ de $D = \,]1\,;\,+\infty[$.
 2. Calculer $f(2)$ et $f(e)$.
 
 **Partie B — Dérivée et variations**
@@ -29,7 +29,7 @@ $$
 
 **Partie C — Limites et inéquation**
 
-6. Calculer $\lim\limits_{x \to +\infty} \dfrac{\ln\,x}{x}$ et en déduire $\lim\limits_{x \to +\infty} f(x)$.
+6. Calculer $\lim\limits_{x \to +\infty} \dfrac{\ln\,x}{x}$ et en déduire $\lim\limits_{x \to +\infty} \dfrac{f(x)}{x}$. Interpréter graphiquement.
 7. Résoudre dans $]1\,;\,+\infty[$ l'inéquation $\ln(x) > \dfrac{x-1}{x}$.
 
 **Partie D — Représentation graphique**
@@ -47,13 +47,9 @@ $f$ est définie là où les deux termes ont un sens :
 - $\ln(x)$ impose $x > 0$ ;
 - $\dfrac{x-1}{x}$ impose $x \neq 0$.
 
-L'intersection de ces conditions est $x > 0$. L'énoncé restreint par ailleurs la fonction à l'intervalle $]1\,;\,+\infty[$, sur lequel les deux conditions sont satisfaites. Donc
+L'expression a donc un sens pour tout $x > 0$, et en particulier pour tout $x$ de $]1\,;\,+\infty[$ : $f$ est bien définie sur $D = \,]1\,;\,+\infty[$.
 
-$$
-D = \,]1\,;\,+\infty[.
-$$
-
-*(Si l'on partait de la seule expression : le domaine naturel est $]0\,;\,+\infty[$.)*
+*(L'expression serait aussi définie sur $]0\,;\,1]$ ; l'énoncé choisit d'étudier $f$ seulement sur $]1\,;\,+\infty[$.)*
 
 **2. Calcul de $f(2)$ et $f(e)$.**
 
@@ -89,7 +85,7 @@ $$
 f'(x) > 0 \quad \text{pour tout } x \in \,]1\,;\,+\infty[.
 $$
 
-(À l'origine $x = 1$, $f'(1) = 0$ : c'est le point de départ du domaine, hors du domaine ouvert $]1\,;\,+\infty[$.)
+(L'expression $\dfrac{x-1}{x^2}$ s'annule en $x = 1$, mais $1$ n'appartient pas à l'intervalle ouvert $]1\,;\,+\infty[$.)
 
 **5. Tableau de variations.**
 
@@ -114,7 +110,7 @@ $f$ est strictement croissante sur $]1\,;\,+\infty[$, de $0$ (non atteint, limit
 
 **Partie C**
 
-**6. Limite de $\dfrac{\ln\,x}{x}$ et de $f$.**
+**6. Limite de $\dfrac{\ln\,x}{x}$ et de $\dfrac{f(x)}{x}$.**
 
 Par croissance comparée (la puissance $x$ domine le logarithme) :
 
@@ -122,15 +118,13 @@ $$
 \lim_{x \to +\infty} \frac{\ln\,x}{x} = 0.
 $$
 
-Pour la limite de $f$, on utilise l'algèbre des limites (en séparant les deux termes, les deux limites étant bien définies au sens $\pm\infty$) :
+Avec $f(x) = \ln(x) - 1 + \dfrac{1}{x}$ :
 
 $$
-\lim_{x \to +\infty} f(x) = \lim_{x \to +\infty} \ln(x) - \lim_{x \to +\infty} 1 + \lim_{x \to +\infty} \frac{1}{x} = +\infty - 1 + 0 = +\infty.
+\frac{f(x)}{x} = \frac{\ln\,x}{x} - \frac{1}{x} + \frac{1}{x^2} \xrightarrow[x \to +\infty]{} 0 - 0 + 0 = 0.
 $$
 
-$$
-\lim_{x \to +\infty} f(x) = +\infty.
-$$
+*Interprétation :* $f(x) \to +\infty$ mais $\dfrac{f(x)}{x} \to 0$ : la courbe de $f$ admet en $+\infty$ une **branche parabolique de direction $(Ox)$**. Elle monte indéfiniment, mais de plus en plus lentement (comme $\ln$).
 
 **7. Résolution de $\ln(x) > \dfrac{x-1}{x}$ dans $]1\,;\,+\infty[$.**
 
@@ -153,8 +147,8 @@ Autrement dit, $\ln(x) > \dfrac{x-1}{x}$ est vérifié pour tout réel $x$ stric
 
 Éléments du tracé :
 
-1. **Domaine** : la courbe existe seulement pour $x > 1$ : on trace un tiret vertical en $x = 1$ (limite du domaine).
-2. **Comportement aux bornes** : en $1^+$, la courbe part du point $(1\,;\,0)$ (non atteint : point creux) ; en $+\infty$, elle monte indéfiniment vers $+\infty$.
+1. **Domaine** : la courbe est tracée seulement pour $x > 1$.
+2. **Comportement aux bornes** : en $1^+$, la courbe part du point $(1\,;\,0)$, exclu (on le marque d'un petit rond vide) ; en $+\infty$, elle monte indéfiniment, de plus en plus lentement (branche parabolique de direction $(Ox)$).
 3. **Variations** : strictement croissante sur tout l'intervalle, sans extremum.
 4. **Points particuliers** : $P\left(e\,;\,\dfrac{1}{e}\right) \approx (2{,}72\,;\,0{,}37)$ et $Q(2\,;\,\ln\,2 - 0{,}5) \approx (2\,;\,0{,}19)$.
 5. La courbe reste **au-dessus de l'axe des abscisses** sur $]1\,;\,+\infty[$ (car $f(x) > 0$ d'après la question 7), en s'approchant de l'origine du domaine sans l'atteindre.

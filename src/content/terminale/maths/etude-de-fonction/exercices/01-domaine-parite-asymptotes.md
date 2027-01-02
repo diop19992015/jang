@@ -48,7 +48,7 @@ $$
 
 Donc $g$ est **impaire** : sa courbe est symétrique par rapport à l'origine.
 
-*Fonction $h$ :* $D_h = \mathbb{R} \setminus \{1\}$. Le point $-1$ appartient au domaine, mais son opposé $1$ en est exclu : le domaine **n'est pas stable par l'opposé**. La condition préalable à la parité n'étant pas remplie, $h$ est **ni paire ni impaire**.
+*Fonction $h$ :* $D_h = \mathbb{R} \setminus \{1\}$. Le point $-1$ appartient au domaine, mais son opposé $1$ en est exclu : le domaine **n'est pas stable par l'opposé**. La condition préalable à la parité n'étant pas remplie, $h$ n'est **ni paire ni impaire**.
 
 **3. Asymptotes verticales de $f$.**
 

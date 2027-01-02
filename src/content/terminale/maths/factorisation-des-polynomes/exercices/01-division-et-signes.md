@@ -66,14 +66,14 @@ Les racines de $P$ sont $-1$, $2$ et $3$.
 
 **4. Tableau de signes et ensemble $S$.**
 
-| $x$ | $-\infty$ | $-1$ | | $2$ | | $3$ | | $+\infty$ |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| $x + 1$ | $-$ | $0$ | $+$ | $+$ | | $+$ | | $+$ |
-| $x - 2$ | $-$ | $-$ | | $0$ | $+$ | $+$ | | $+$ |
-| $x - 3$ | $-$ | $-$ | | $-$ | | $0$ | $+$ | |
-| $P(x)$ | $-$ | $0$ | $+$ | $0$ | $-$ | $0$ | $+$ | |
+| $x$ | $-\infty$ | | $-1$ | | $2$ | | $3$ | | $+\infty$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| $x + 1$ | | $-$ | $0$ | $+$ | | $+$ | | $+$ | |
+| $x - 2$ | | $-$ | | $-$ | $0$ | $+$ | | $+$ | |
+| $x - 3$ | | $-$ | | $-$ | | $-$ | $0$ | $+$ | |
+| $P(x)$ | | $-$ | $0$ | $+$ | $0$ | $-$ | $0$ | $+$ | |
 
-Lecture : trois facteurs négatifs donnent un produit négatif à gauche de $-1$ ; à gauche de $-1$ le signe est $-$ (3 facteurs négatifs : $-$). Entre $-1$ et $2$, un seul facteur est positif : signe $+$. Entre $2$ et $3$ : deux facteurs positifs, un négatif : signe $-$. À droite de $3$ : tous positifs : signe $+$.
+Lecture : à gauche de $-1$, les trois facteurs sont négatifs, donc le produit est négatif. Entre $-1$ et $2$, un facteur est positif et deux sont négatifs : signe $+$. Entre $2$ et $3$, deux facteurs sont positifs et un est négatif : signe $-$. À droite de $3$, tous sont positifs : signe $+$.
 
 $$
 S = \,[-1\,;\,2] \cup \,[3\,;\,+ \infty[

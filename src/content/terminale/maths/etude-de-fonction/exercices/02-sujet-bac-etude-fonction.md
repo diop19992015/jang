@@ -62,7 +62,7 @@ La limite est infinie au moins d'un côté : **$x = 1$ est asymptote verticale**
 
 **3. Limites en $\pm\infty$.**
 
-Pour $x \neq 1$, on écrit $f(x) = \dfrac{x^2}{x-1}$. Le degré du numérateur ($2$) est strictement supérieur d'unité au degré du dénominateur ($1$), donc $|f(x)| \to +\infty$. Plus précisément, le quotient des coefficients dominants donne la pente :
+En $\pm\infty$, un quotient de polynômes se comporte comme le quotient de ses termes de plus haut degré : $f(x)$ se comporte comme $\dfrac{x^2}{x} = x$. Donc :
 
 $$
 \lim_{x \to +\infty} f(x) = +\infty, \qquad \lim_{x \to -\infty} f(x) = -\infty.
@@ -74,9 +74,9 @@ $$
 
 **4. Parité.**
 
-$D_f = \mathbb{R} \setminus \{1\}$ : or $1 \in D_f$ est exclu alors que son opposé $-1 \in D_f$. Le domaine **n'est pas stable par l'opposé** (il est asymétrique). Donc $f$ n'est ni paire ni impaire.
+$D_f = \mathbb{R} \setminus \{1\}$ : le réel $-1$ appartient à $D_f$, mais son opposé $1$ n'y appartient pas. Le domaine **n'est pas stable par l'opposé** (il est asymétrique). Donc $f$ n'est ni paire ni impaire.
 
-*(Même sans ce constat, on verrait que $f(-x) = \dfrac{x^2}{-x-1} = -\dfrac{x^2}{x+1}$ ne coïncide ni avec $f(x)$ ni avec $-f(x)$ : $f$ est bien ni paire ni impaire.)*
+*(Même sans ce constat, on verrait que $f(-x) = \dfrac{x^2}{-x-1} = -\dfrac{x^2}{x+1}$ ne coïncide ni avec $f(x)$ ni avec $-f(x)$ : $f$ n'est bien ni paire ni impaire.)*
 
 **5. Division euclidienne et asymptote oblique.**
 
@@ -99,6 +99,8 @@ $$
 $$
 
 **$y = x + 1$ est asymptote oblique** de la courbe de $f$ (de chaque côté).
+
+*Position :* $f(x) - (x+1) = \dfrac{1}{x-1}$ est positif pour $x > 1$ (courbe **au-dessus** de l'asymptote) et négatif pour $x < 1$ (courbe **au-dessous**).
 
 **Partie C**
 
@@ -147,8 +149,8 @@ Consignes de tracé :
 
 1. Tracer en **tirets** l'asymptote verticale $x = 1$ et l'asymptote oblique $y = x + 1$.
 2. Placer les points particuliers : $O(0\,;\,0)$ (intersection à l'origine) et $M(2\,;\,4)$ (minimum).
-3. Reporter les limites : la courbe monte vers $-\infty$ à gauche de $0$, redescend vers $-\infty$ en approchant $1$ par la gauche, part de $+\infty$ juste à droite de $1$, descend jusqu'à $M(2\,;\,4)$, puis remonte indéfiniment en suivant l'asymptote oblique.
-4. La courbe ne touche **jamais** l'asymptote verticale $x = 1$ et s'approche de $y = x + 1$ sans la traverser au voisinage de $\pm\infty$.
+3. Reporter les limites : venant de $-\infty$ (en suivant l'asymptote oblique par-dessous), la courbe monte jusqu'à $O(0\,;\,0)$, puis redescend vers $-\infty$ en approchant $1$ par la gauche ; elle repart de $+\infty$ juste à droite de $1$, descend jusqu'à $M(2\,;\,4)$, puis remonte indéfiniment au-dessus de l'asymptote oblique.
+4. La courbe ne touche **jamais** l'asymptote verticale $x = 1$ ni l'asymptote oblique (puisque $\dfrac{1}{x-1} \neq 0$). Elle est symétrique par rapport au point $\Omega(1\,;\,2)$, intersection des asymptotes.
 
 :::methode Ce que le correcteur attend
 - Le domaine écrit en **intervalles** avec la condition $x - 1 \neq 0$.

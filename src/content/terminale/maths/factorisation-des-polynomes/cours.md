@@ -94,7 +94,7 @@ La méthode de Horner calcule à la fois la valeur $P(a)$ et le quotient de la d
 
 :::methode Schéma de Horner pour $P(a)$
 1. Écrire les coefficients de $P$ sur une ligne.
-2. Sous le **premier coefficient**, écrire un tiret : on recopie ce coefficient.
+2. Sous le **premier coefficient**, on le recopie tel quel.
 3. Multiplier ce nombre par $a$ et écrire le résultat sous le coefficient suivant.
 4. Additionner : c'est le nouveau nombre. Recommencer jusqu'au terme indépendant.
 5. Le dernier nombre obtenu est $P(a)$ ; les nombres précédents forment les coefficients de $Q$.
@@ -176,7 +176,7 @@ Avant toute technique, cherche **toujours** un facteur commun. Dans $3x^3 - 12x$
 1. Factoriser $P$ complètement en facteurs du **premier degré** (et carrés de trinômes).
 2. Déterminer le signe de chaque facteur (un facteur $x - \alpha$ change de signe en $\alpha$).
 3. Lire le signe de $P$ = produit des signes, colonne par colonne.
-4. Lire les variations ou le signe : $P \geq 0$ ou $P \leq 0$.
+4. Conclure : intervalles où $P \geq 0$ et où $P \leq 0$.
 :::
 
 :::exemple Tableau de signes de $P(x) = (x-1)(x+2)$
@@ -202,8 +202,8 @@ Elle est définie là où $D(x) \neq 0$. Ses **zéros** sont les racines de $N$ 
 :::
 
 :::methode Tableau de signes d'un quotient
-1. Résoudre $N(x) = 0$ : ce sont les **zéros** (le graphe traverse l'axe).
-2. Résoudre $D(x) = 0$ : ce sont les **pôles** (le graphe est interrompu, on écrit un tiret $|$).
+1. Résoudre $N(x) = 0$ : ce sont les **zéros** (la courbe coupe ou touche l'axe des abscisses).
+2. Résoudre $D(x) = 0$ : ce sont les **pôles** ($f$ n'y est pas définie : on écrit une double barre $\Vert$ dans le tableau).
 3. Déterminer le signe de $N$ et de $D$ séparément.
 4. Composer les signes (un quotient est positif si numérateur et dénominateur ont le **même** signe).
 5. Signaler que $f$ n'est **pas définie** aux pôles.
@@ -212,17 +212,17 @@ Elle est définie là où $D(x) \neq 0$. Ses **zéros** sont les racines de $N$ 
 :::exemple Étude de $f(x) = \dfrac{x-2}{x+1}$
 $N(x) = x-2$ s'annule en $2$ et change de signe ; $D(x) = x+1$ s'annule en $-1$.
 
-| $x$ | $-\infty$ | $-1$ | | $2$ | $+\infty$ |
-| --- | --- | --- | --- | --- | --- |
-| $x - 2$ | $-$ | $-$ | | $0$ | $+$ |
-| $x + 1$ | $-$ | $\vert$ | $+$ | $+$ | $+$ |
-| $f(x)$ | $+$ | — | $-$ | $0$ | $+$ |
+| $x$ | $-\infty$ | | $-1$ | | $2$ | | $+\infty$ |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| $x - 2$ | | $-$ | | $-$ | $0$ | $+$ | |
+| $x + 1$ | | $-$ | $0$ | $+$ | | $+$ | |
+| $f(x)$ | | $+$ | $\Vert$ | $-$ | $0$ | $+$ | |
 
 Donc $f(x) \geq 0$ sur $]-\infty\,;\,-1[\, \cup\, [2\,;\,+\infty[$ et $f(x) \leq 0$ sur $]-1\,;\,2]$.
 :::
 
 :::erreur Trois pièges sur les fonctions rationnelles
-1. Oublier d'exclure les racines du dénominateur : le signe y est **indéfini**, on écrit un tiret, pas $0$.
+1. Oublier d'exclure les racines du dénominateur : $f$ n'y est **pas définie**, on écrit une double barre, pas $0$.
 2. Oublier de factoriser le numérateur avant de résoudre $N(x)=0$.
 3. Confondre un **zéro** ($N=0$) et un **pôle** ($D=0$) dans le tableau : le premier donne un point sur l'axe, le second une coupure verticale.
 :::
@@ -237,9 +237,16 @@ Donc $f(x) \geq 0$ sur $]-\infty\,;\,-1[\, \cup\, [2\,;\,+\infty[$ et $f(x) \leq
 :::
 
 :::exemple Résoudre $\dfrac{x^2 - 4}{x} \leq 0$
-Factorisons : $\dfrac{(x-2)(x+2)}{x} \leq 0$. Points remarquables : $-2$, $0$ (pôle), $2$.
+Factorisons : $\dfrac{(x-2)(x+2)}{x} \leq 0$. Points remarquables : $-2$ et $2$ (zéros), $0$ (pôle).
 
-Le quotient est nul en $-2$ et $2$, négatif sur $]-\infty\,;\,-2[$ (signe $+$/$+$?), vérifions : pour $x = -3$, $((-)(-))/(-) = (+)/(-) = -$ ; sur $]-2\,;\,0[$ avec $x=-1$ : $((-)(+))/(-) = (-)/(-) = +$ ; sur $]0\,;\,2[$ avec $x=1$ : $((-)(+))/(+) = -$ ; sur $]2\,;\,+\infty[$ : $+$.
+| $x$ | $-\infty$ | | $-2$ | | $0$ | | $2$ | | $+\infty$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| $x + 2$ | | $-$ | $0$ | $+$ | | $+$ | | $+$ | |
+| $x - 2$ | | $-$ | | $-$ | | $-$ | $0$ | $+$ | |
+| $x$ | | $-$ | | $-$ | $0$ | $+$ | | $+$ | |
+| quotient | | $-$ | $0$ | $+$ | $\Vert$ | $-$ | $0$ | $+$ | |
+
+Le quotient est négatif ou nul sur $]-\infty\,;\,-2]$ et sur $]0\,;\,2]$ ($0$ est exclu : c'est un pôle).
 
 Solution : $S = \,]-\infty\,;\,-2] \cup \,]0\,;\,2]$.
 :::

@@ -75,11 +75,11 @@ Tableau de variations :
 | $x$ | $-\infty$ |  | $1$ |  | $+\infty$ |
 | --- | --- | --- | --- | --- | --- |
 | $f'(x)$ |  | $-$ | $0$ | $+$ |  |
-| $f(x)$ | $+\infty$ | $\searrow$ | $-4$ | $\nearrow$ | $-\infty$ |
+| $f(x)$ | $+\infty$ | $\searrow$ | $-4$ | $\nearrow$ | $+\infty$ |
 
-Valeurs : $f(1) = 1 - 2 - 3 = -4$ ; limites : $f(x) \to +\infty$ en $-\infty$ et $f(x) \to -\infty$ en $+\infty$ (degré impair, coefficient positif).
+Valeurs : $f(1) = 1 - 2 - 3 = -4$ ; limites : $f(x) \to +\infty$ en $-\infty$ **et** en $+\infty$ ($f$ est un polynôme du second degré de coefficient dominant $1 > 0$ : il se comporte comme $x^2$).
 
-$f$ admet donc un **minimum local** en $x = 1$, égal à $-4$.
+$f$ admet donc un **minimum** en $x = 1$, égal à $-4$ (c'est même le minimum sur tout $\mathbb{R}$).
 
 **5. Théorème de Rolle sur $[0\,;\,2]$.**
 
@@ -97,7 +97,7 @@ $$
 c = 1.
 $$
 
-Geometricement : les points $(0\,;\,-3)$ et $(2\,;\,-3)$ ont la même ordonnée, et la tangente en $x = 1$ (point $(1\,;\,-4)$) est bien horizontale. ✓
+Géométriquement : les points $(0\,;\,-3)$ et $(2\,;\,-3)$ ont la même ordonnée, et la tangente en $x = 1$ (point $(1\,;\,-4)$) est bien horizontale. ✓
 
 :::remarque Contrôle
 Le résultat de Rolle est cohérent avec le tableau de variations : $f$ décroît puis croît sur $[0\,;\,2]$, donc $f'$ s'annule nécessairement au passage, en $x = 1$.

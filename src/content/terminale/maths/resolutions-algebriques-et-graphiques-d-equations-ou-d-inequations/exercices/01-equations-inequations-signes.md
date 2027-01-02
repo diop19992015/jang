@@ -85,7 +85,7 @@ Points de passage : $x = 3$ (numérateur) et $x = -2$ (dénominateur).
 Le quotient est positif ou nul sur $]-\infty\,;\,-2[$ et sur $[3\,;\,+\infty[$. Attention : $-2$ reste **exclus** (interdit), même si l'inéquation est non stricte, alors que $3$ est inclus.
 
 $$
-S = \,]-\infty\,;\,-2[ \;\cup\; \,]3\,;\,+\infty[
+S = \,]-\infty\,;\,-2[ \;\cup\; [3\,;\,+\infty[
 $$
 
 **5. Équation $\dfrac{x^2 - 9}{x - 3} = 6$.**

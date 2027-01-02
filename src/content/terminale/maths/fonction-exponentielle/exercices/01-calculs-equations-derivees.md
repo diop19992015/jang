@@ -106,7 +106,7 @@ Le trinôme est du second degré à coefficient positif :
 
 **5. Limites.**
 
-$\lim\limits_{x \to +\infty} \dfrac{x}{e^x}$ : forme $\dfrac{\infty}{\infty}$ ; par croissance comparée (ou deux règles de l'Hôpital), $e^x$ domine $x$ :
+$\lim\limits_{x \to +\infty} \dfrac{x}{e^x}$ : forme $\dfrac{\infty}{\infty}$ ; par croissance comparée, $e^x$ domine $x$ :
 
 $$
 \lim_{x \to +\infty} \frac{x}{e^x} = 0.

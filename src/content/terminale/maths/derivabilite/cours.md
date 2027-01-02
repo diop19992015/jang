@@ -84,9 +84,11 @@ La tangente est **horizontale** : $y = 0 \times (x-1) + (-2)$, soit $y = -2$.
 :::
 
 :::remarque Lien entre pente et variations
-- $f'(a) > 0$ : la tangente monte, $f$ croît localement en $a$ ;
-- $f'(a) < 0$ : la tangente descend, $f$ décroît localement ;
+- $f'(a) > 0$ : la tangente monte ;
+- $f'(a) < 0$ : la tangente descend ;
 - $f'(a) = 0$ : tangente horizontale (point remarquable possible).
+
+Pour conclure sur les variations, il faut connaître le **signe de $f'$ sur tout un intervalle**, pas seulement en un point.
 :::
 
 ## Théorèmes sur les dérivées
@@ -149,13 +151,17 @@ $f'(a) = 0$ en **un point** ne suffit pas à conclure sur les variations : c'est
 :::
 
 :::formule Sens de variation et extremums
+Soit $f$ dérivable sur un **intervalle** $I$.
+
 $$
 f' \geq 0 \text{ sur } I \Rightarrow f \text{ croissante sur } I
 \qquad
 f' \leq 0 \text{ sur } I \Rightarrow f \text{ décroissante sur } I
 $$
 
-Si $f$ est dérivable en $a$ et admet un extremum **local** en $a$, alors $f'(a) = 0$ (condition **nécessaire**).
+Si $f' > 0$ sur $I$ sauf en des points isolés où $f'$ s'annule, $f$ est **strictement** croissante sur $I$ (de même pour la décroissance).
+
+Si $f$ est dérivable en $a$ (intérieur à $I$) et admet un extremum **local** en $a$, alors $f'(a) = 0$ (condition **nécessaire**). Réciproquement, si $f'$ **s'annule en changeant de signe** en $a$, alors $f$ admet un extremum local en $a$.
 :::
 
 :::exemple Étude complète

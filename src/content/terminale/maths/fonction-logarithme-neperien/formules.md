@@ -21,7 +21,7 @@ $$
 ## Propriétés
 
 :::formule Algèbre des logarithmes
-Pour $a > 0$, $b > 0$ et $n \in \mathbb{R}$ :
+Pour $a > 0$, $b > 0$ et $n \in \mathbb{Z}$ :
 
 $$
 \ln(ab) = \ln(a) + \ln(b)
@@ -128,7 +128,7 @@ $$
 $$
 
 $$
-\lim_{x \to +\infty} \frac{x^n}{e^x} = 0 \;\;(n \in \mathbb{R})
+\lim_{x \to +\infty} \frac{x^n}{e^x} = 0 \;\;(n \in \mathbb{N})
 $$
 
 Ordre de grandeur en $+\infty$ : $\;\ln\,x \;\ll\; x^n \;\ll\; e^x$.

@@ -175,5 +175,5 @@ $$
 :::
 
 :::remarque Barème indicatif (10 points)
-Partie A : 3,5 points ($1 + 1 + 0{,}5 + 1$). Partie B : 4 points ($1 + 1{,}5 + 1{,}5$). Partie C : 2,5 points ($1 + 1{,}5$). Un tableau de signes incomplet (sans la ligne du quotient) coûte la moitié du point de la question 5.
+Partie A : 3,5 points ($1 + 1 + 0{,}5 + 1$). Partie B : 4 points ($1 + 1{,}5 + 1{,}5$). Partie C : 2,5 points ($1 + 1{,}5$).
 :::

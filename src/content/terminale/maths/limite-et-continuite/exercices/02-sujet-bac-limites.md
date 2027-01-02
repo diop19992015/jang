@@ -100,11 +100,9 @@ $h$ est donc **discontinue en $1$** : c'est une discontinuité évitable, car la
 
 **6. Continuité de $\varphi$ sur $[0\,;\,1]$.**
 
-- Sur $]0\,;\,1[$ : $\varphi(x) = g(x) - 4x = x^2 + x + 1 - 4x = x^2 - 3x + 1$, qui est un polynôme : continue.
-- En $x = 0$ : $g(0) = f(0) = \dfrac{0 - 1}{0 - 1} = 1$, donc $\varphi(0) = 1 - 0 = 1$. La fonction $g$ étant un polynôme en $0$ (elle vaut $x^2+x+1$ au voisinage de $0$), elle y est continue.
-- En $x = 1$ : $\varphi(1) = g(1) - 4 = 3 - 4 = -1$ ; d'après la question 4, $g$ est continue en $1$ et $x \mapsto 4x$ est continue : la différence est continue en $1$.
+Pour $x \neq 1$, $g(x) = f(x) = x^2 + x + 1$, et $g(1) = 3 = 1^2 + 1 + 1$. Donc $g(x) = x^2 + x + 1$ pour **tout** réel $x$ : $g$ est un polynôme.
 
-Une somme, une différence ou un produit de fonctions continues est continue : $\varphi$ est continue en chaque point de $[0\,;\,1]$, donc **continue sur $[0\,;\,1]$**.
+Ainsi $\varphi(x) = x^2 + x + 1 - 4x = x^2 - 3x + 1$ est un polynôme, donc **continue sur $\mathbb{R}$**, en particulier sur $[0\,;\,1]$.
 
 **7. Existence d'une solution de $f(x) = 4x$ dans $[0\,;\,1]$.**
 
@@ -135,5 +133,5 @@ Comme $c \neq 1$, on a $g(c) = f(c)$, donc l'équation $f(x) = 4x$ admet au moin
 :::
 
 :::remarque Barème indicatif (10 points)
-Partie A : 4 points ($2 + 1 + 1$). Partie B : 3 points ($1{,}5 + 1{,}5$). Partie C : 3 points ($1 + 2$). Une limite juste sans factorisation montrée perd la moitié des points de la question 1.
+Partie A : 4 points ($2 + 1 + 1$). Partie B : 3 points ($1{,}5 + 1{,}5$). Partie C : 3 points ($1 + 2$).
 :::

@@ -20,13 +20,13 @@ Le logarithme népérien est la fonction la plus utilisée après l'exponentiell
 ## Définition
 
 :::definition Fonction logarithme népérien
-La fonction $\ln$ (ou $\log$) est définie sur $]0\,;\,+\infty[$. Pour tout réel $x > 0$, $\ln(x)$ est le **unique** réel $y$ tel que
+La fonction $\ln$ est définie sur $]0\,;\,+\infty[$. Pour tout réel $x > 0$, $\ln(x)$ est l'**unique** réel $y$ tel que
 
 $$
 e^y = x.
 $$
 
-Autrement dit, $\ln$ est la **fonction réciproque** de l'exponentielle restreite à $\mathbb{R}$ :
+Autrement dit, $\ln$ est la **fonction réciproque** de la fonction exponentielle (qui est une bijection de $\mathbb{R}$ sur $]0\,;\,+\infty[$) :
 
 $$
 x > 0 \;\Longrightarrow\; e^{\ln(x)} = x, \qquad
@@ -53,7 +53,7 @@ $$
 ## Propriétés algébriques
 
 :::formule Propriétés fondamentales
-Pour tous réels $a > 0$, $b > 0$ et tout réel $n$ :
+Pour tous réels $a > 0$, $b > 0$ et tout entier relatif $n$ :
 
 $$
 \boxed{\;\ln(ab) = \ln(a) + \ln(b)\;}
@@ -123,13 +123,13 @@ $$
 :::
 
 :::remarque Comparaison en $+\infty$
-La fonction $\ln(x)$ croît, mais **très lentement** : pour tout réel $a > 0$,
+La fonction $\ln$ tend vers $+\infty$, mais **très lentement** :
 
 $$
-\lim_{x \to +\infty} \frac{\ln(x)}{x} = 0, \qquad \lim_{x \to +\infty} \ln(x) = +\infty.
+\lim_{x \to +\infty} \ln(x) = +\infty, \qquad \lim_{x \to +\infty} \frac{\ln(x)}{x} = 0.
 $$
 
-Ainsi $\ln(x) < x$ pour $x$ grand (et même pour tout $x > 0$). Un logarithme fini reste toujours dominé par une puissance positive de $x$.
+D'ailleurs $\ln(x) \leq x - 1 < x$ pour tout $x > 0$ (démontré plus bas) : le logarithme est dominé par toute puissance positive de $x$.
 :::
 
 :::erreur Une conséquence fréquente
@@ -190,7 +190,7 @@ Ainsi $f(x) \geq 0$ pour tout $x > 0$, c'est-à-dire $\ln(x) \leq x - 1$. ✓
 
 ## Ce qu'il faut retenir
 
-- $\ln$ est définie sur $]0\,;\,+\infty)$ : **condition $x > 0$ toujours à écrire**.
+- $\ln$ est définie sur $]0\,;\,+\infty[$ : **condition $x > 0$ toujours à écrire**.
 - $\ln(ab) = \ln\,a + \ln\,b$, $\ln(a/b) = \ln\,a - \ln\,b$, $\ln(a^n) = n\,\ln\,a$ — jamais de formule sur une somme.
 - $e^{\ln\,x} = x$ ($x > 0$) et $\ln(e^t) = t$ : sert à résoudre $\ln(u) = k \iff u = e^k$.
 - $\ln$ est **strictement croissante** : inégalités conservées ; dérivée $(\ln\,x)' = 1/x$.

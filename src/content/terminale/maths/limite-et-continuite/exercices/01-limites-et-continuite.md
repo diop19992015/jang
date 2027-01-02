@@ -5,7 +5,7 @@ type: entrainement
 indices:
   - Essaie d'abord la substitution : si tu obtiens 0/0, ne conclus rien et factorise.
   - Pour une limite en +∞, divise tous les termes par la plus haute puissance de x.
-  - Pour la continuité, compares la limite calculée et la valeur f(a) : les deux sont nécessaires.
+  - Pour la continuité, compare la limite calculée et la valeur f(a) : les deux sont nécessaires.
 ---
 
 ## Énoncé
@@ -84,5 +84,5 @@ $$
 La condition de continuité est donc remplie : la fonction prolongée est **continue en $2$**. On dit que le prolongement « bouche le trou » de la fonction initiale.
 
 :::remarque Leçon de cet exercice
-Le prolongement d'une fonction rationnelle en un point annulé du numérateur et du dénominateur est **toujours** possible et rend la fonction continue : on remplace la valeur arbitraire par la limite, qui vaut alors $\dfrac{P'(a)}{Q'(a)}$ quand les deux dérivées ne s'annulent pas.
+Quand le numérateur et le dénominateur s'annulent tous deux en $a$, on factorise par $(x - a)$ et on simplifie. Si le dénominateur simplifié ne s'annule plus en $a$, la limite est finie : en choisissant cette limite comme valeur en $a$, on **prolonge $f$ par continuité**. Toute autre valeur donne une fonction discontinue en $a$.
 :::

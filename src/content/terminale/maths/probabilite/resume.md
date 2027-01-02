@@ -18,11 +18,11 @@ source: https://samacours.com/programmes/terminale/mathematiques
 
 :::formule Définitions
 - **Expérience aléatoire** : expérience au résultat incertain mais dont on connaît tous les résultats possibles.
-- **Univers** $E$ : ensemble fini des issues possibles (mutuellement exclusives et exhaustives).
+- **Univers** $E$ : ensemble fini des issues possibles (incompatibles deux à deux et exhaustives).
 - **Événement** : partie de $E$.
 :::
 
-:::formule Axiomes de probabilité
+:::formule Propriétés de base
 $$
 0 \leq \mathbb{P}(A) \leq 1, \qquad \mathbb{P}(E) = 1, \qquad \mathbb{P}(\varnothing) = 0
 $$
@@ -65,7 +65,13 @@ $$
 \mathbb{P}(A) = \frac{\text{effectif de } A}{\text{effectif total}}
 $$
 
-Pour des proportions : $\mathbb{P}(\text{lunettes}) = \mathbb{P}(\text{fille}) \times \mathbb{P}(\text{lunettes} \mid \text{fille}) + \mathbb{P}(\text{garçon}) \times \mathbb{P}(\text{lunettes} \mid \text{garçon})$.
+Pour des proportions : $\mathbb{P}(\text{lunettes}) = (\text{part des filles}) \times (\text{part des lunettes chez les filles}) + (\text{part des garçons}) \times (\text{part des lunettes chez les garçons})$.
+:::
+
+:::formule Tirages avec remise
+$$
+\mathbb{P}(A \text{ puis } B) = \mathbb{P}(A) \times \mathbb{P}(B)
+$$
 :::
 
 ## Méthode express

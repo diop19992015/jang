@@ -70,7 +70,7 @@ L'interdit $Q(x) \neq 0$ doit toujours être écrit.
 2. Oublier l'interdit du dénominateur dans une équation rationnelle.
 3. Confondre $]-3\,;\,1[$ et $[-3\,;\,1]$ selon que l'inéquation est stricte ou non.
 4. Donner une solution graphique sans phrase « abscisses des points d'intersection ».
-5. Annoncer « aucune solution » pour $x^2 = -1$ sans calculer $\Delta < 0$.
+5. Annoncer « aucune solution » sans justification : pour $x^2 = -1$, on écrit qu'un carré est toujours positif ou nul (ou que $\Delta < 0$).
 :::
 
 ## Vocabulaire
@@ -82,4 +82,4 @@ L'interdit $Q(x) \neq 0$ doit toujours être écrit.
 - **Tableau de signes** : tableau indiquant le signe de chaque facteur et du produit sur chaque intervalle.
 - **Interdit** : valeur interdite à l'inconnue (dénominateur nul).
 - **Résolution graphique** : lecture des solutions sur un graphique (intersections avec une horizontale).
-- **Solution double** : racine issue d'un facteur élever au carré (ex. $(x-2)^2 = 0$).
+- **Solution double** : racine issue d'un facteur élevé au carré (ex. $(x-2)^2 = 0$).

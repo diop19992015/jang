@@ -36,8 +36,17 @@ Courbe paire : symétrie par rapport à l'**axe des ordonnées** ; impaire : par
 | Oblique $y = mx + p$ | $\lim \dfrac{f(x)}{x} = m \neq 0$ et $\lim (f(x) - mx) = p$ | $y = mx + p$ |
 :::
 
-:::formule Branches paraboliques
-Si $\deg P = \deg Q + 2$ dans $f = \dfrac{P}{Q}$, la division euclidienne $P = Q \times S + R$ donne $f(x) = S(x) + \dfrac{R(x)}{Q(x)}$ avec $\dfrac{R}{Q} \to 0$ : la parabole $y = S(x)$ est la **branche parabolique** de $\mathcal{C}_f$.
+:::formule Branches infinies
+Si $f(x) \to \pm\infty$ en $\pm\infty$, on étudie $\dfrac{f(x)}{x}$ :
+- $\to \pm\infty$ : branche parabolique de direction $(Oy)$ ;
+- $\to 0$ : branche parabolique de direction $(Ox)$ ;
+- $\to a \neq 0$ : puis $f(x) - ax \to b$ (asymptote $y = ax + b$) ou $\to \pm\infty$ (branche parabolique de direction $y = ax$).
+
+Si $\deg P = \deg Q + 2$ dans $f = \dfrac{P}{Q}$, la division euclidienne $P = Q \times S + R$ donne $f(x) = S(x) + \dfrac{R(x)}{Q(x)}$ avec $\dfrac{R}{Q} \to 0$ : la parabole $y = S(x)$ est **asymptote** à $\mathcal{C}_f$.
+:::
+
+:::formule Centre de symétrie
+$\Omega(a\,;\,b)$ est centre de symétrie de $\mathcal{C}_f$ si, pour tout $x$ de $D_f$, $2a - x \in D_f$ et $f(2a - x) + f(x) = 2b$.
 :::
 
 :::formule Tableau de variations complet
@@ -55,7 +64,7 @@ Le tableau comporte trois lignes : $x$ (avec $\pm\infty$ et les points critiques
 1. **Domaine** : interdits (dénominateur, $\ln$, $\sqrt{\;}$), écrit en intervalles.
 2. **Symétrie** : domaine symétrique ? puis $f(-x)$ vs $f(x)$ et $-f(x)$ ; sinon « ni paire ni impaire ».
 3. **Limites** : à chaque borne (zéros du dénominateur, $0$, $\pm\infty$) avec le signe du côté.
-4. **Asymptotes** : verticales (limites infinies), horizontales (limites en $\pm\infty$), obliques (quotient $f/x$), branches paraboliques (division euclidienne si $\Delta$ degrés $= 2$).
+4. **Asymptotes et branches** : verticales (limites infinies), horizontales (limites finies en $\pm\infty$), obliques ou branches paraboliques (étude de $f(x)/x$ puis de $f(x) - ax$), parabole asymptote (division euclidienne si l'écart des degrés vaut $2$).
 5. **Dérivée** : calcul, factorisation, tableau de signes, tableau de variations (valeurs + limites).
 6. **Représentation** : asymptotes en tirets $\to$ points particuliers $\to$ limites $\to$ variations $\to$ symétrie.
 7. **Lecture** : nombre de solutions de $f(x) = k$ selon la position de l'horizontale.
@@ -64,7 +73,7 @@ Le tableau comporte trois lignes : $x$ (avec $\pm\infty$ et les points critiques
 1. Oublier la limite en $0^-$ / $0^+$ quand le domaine est de la forme $]0\,;\,a[$.
 2. Annoncer une asymptote sans calcul de limite, ou donner $x = a$ sans dire « verticale ».
 3. Tracer la courbe sans asymptotes en tirets ni points particuliers.
-4. Confondre asymptote (droite) et branche parabolique (courbe).
+4. Confondre asymptote oblique (droite), parabole asymptote (courbe) et branche parabolique (direction).
 5. Dire « $f$ n'est pas paire » sans tester la symétrie du domaine en premier.
 :::
 
@@ -73,8 +82,9 @@ Le tableau comporte trois lignes : $x$ (avec $\pm\infty$ et les points critiques
 - **Domaine de définition** : ensemble des abscisses où l'expression a un sens.
 - **Parité** : comportement de $f(-x)$ par rapport à $f(x)$.
 - **Période** : répétition d'une courbe ($f(x+p) = f(x)$).
-- **Asymptote** : droite que la courbe s'approche indéfiniment.
-- **Branche parabolique** : courbe de degré $2$ suivie par la courbe en $\pm\infty$.
+- **Asymptote** : droite (ou courbe) dont la courbe s'approche indéfiniment.
+- **Branche parabolique** : direction ($(Oy)$, $(Ox)$ ou $y = ax$) dans laquelle la courbe part à l'infini sans avoir d'asymptote.
+- **Parabole asymptote** : parabole $y = ax^2+bx+c$ telle que $f(x) - (ax^2+bx+c) \to 0$.
 - **Point critique** : abscisse où $f'(a) = 0$ (ou n'existe pas).
 - **Extremum local** : maximum ou minimum au voisinage d'un point.
 - **Représentation graphique** : courbe avec asymptotes, points particuliers et variations.

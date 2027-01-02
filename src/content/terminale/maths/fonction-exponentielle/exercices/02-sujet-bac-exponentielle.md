@@ -3,7 +3,7 @@ titre: Sujet type BAC — Étude d’une fonction avec l’exponentielle
 difficulte: 3
 type: bac
 indices:
-  - Écris le domaine avant tout, puis dérille en gardant e^x en facteur.
+  - Écris le domaine avant tout, puis dérive en gardant e^x en facteur.
   - Rappelle toujours « e^x > 0 » pour conclure sur le signe de la dérivée.
   - Pour les limites en +∞, utilise la croissance comparée : e^x domine toute puissance.
 ---
@@ -144,8 +144,8 @@ $$
 
 1. **Asymptote horizontale** : $y = 0$ à gauche, puisque $\lim\limits_{x \to -\infty} f(x) = 0$ (tracée en tirets sur la partie gauche seulement : à droite, la courbe diverge).
 2. **Point particulier** : $A(1\,;\,0)$ (intersection avec l'axe des abscisses) et minimum $M(0\,;\,-1)$.
-3. **Variations** : la courbe descend de l'asymptote $y = 0$ jusqu'à $M(0\,;\,-1)$, puis remonte en traversant $A(1\,;\,0)$ et en divergent vers $+\infty$.
-4. **Comportement** : pour $x < 0$, la courbe est négative (entre $-1$ et $0$) ; pour $x > 1$, elle devient positive et croît très vite (croissance exponentielle).
+3. **Variations** : la courbe descend de l'asymptote $y = 0$ jusqu'à $M(0\,;\,-1)$, puis remonte en traversant $A(1\,;\,0)$ et tend vers $+\infty$.
+4. **Comportement** : pour $x < 1$, la courbe est sous l'axe des abscisses (valeurs dans $[-1\,;\,0[$) ; pour $x > 1$, elle est au-dessus et croît très vite (croissance exponentielle).
 
 :::methode Ce que le correcteur attend
 - La remarque « $e^x > 0$ donc le signe de $f'$ est celui de $x$ » : elle est **nécessaire** pour le tableau de signes.

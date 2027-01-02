@@ -26,7 +26,7 @@ $$
 \lim_{x \to a} f(x) = L,
 $$
 
-si $f(x)$ peut être rendu aussi proche que l'on veut de $L$ en prenant $x$ assez proche de $a$ (**sans jamais valoir $a$**).
+si $f(x)$ peut être rendu aussi proche que l'on veut de $L$ en prenant $x$ assez proche de $a$ (avec $x \neq a$).
 
 On dit aussi que $L$ est la **limite** de $f$ en $a$.
 :::
@@ -83,8 +83,9 @@ $$
 
 :::erreur Les formes indéterminées interdisent la substitution
 - $\dfrac{0}{0}$ : la substitution ne donne aucune information, il faut **simplifier**.
-- $\infty - \infty$ : mettre sur **le même dénominateur**.
+- $\infty - \infty$ : factoriser par le terme dominant (polynômes) ou mettre sur **le même dénominateur** (fractions).
 - $\dfrac{\infty}{\infty}$ : diviser par la plus haute puissance de $x$.
+- $0 \times \infty$ : transformer le produit (développer, simplifier).
 
 Écrire « $\dfrac{0}{0} = 1$ » est une faute : $\dfrac{0}{0}$ n'est pas un nombre.
 :::
@@ -140,6 +141,37 @@ $$
 Les deux limites unilatérales diffèrent : $\lim\limits_{x \to 0} f(x)$ **n'existe pas**.
 :::
 
+## Limites infinies
+
+:::formule Limites de référence
+$$
+\lim_{x \to 0^+} \frac{1}{x} = +\infty, \qquad \lim_{x \to 0^-} \frac{1}{x} = -\infty, \qquad \lim_{x \to 0} \frac{1}{x^2} = +\infty
+$$
+
+$$
+\lim_{x \to +\infty} x^n = +\infty \;(n \geq 1), \qquad \lim_{x \to +\infty} \sqrt{x} = +\infty
+$$
+:::
+
+:::formule Opérations avec une limite infinie
+Si $\lim f = L$ (réel) et $\lim g = +\infty$ :
+
+- $\lim (f + g) = +\infty$ ;
+- $\lim (f \times g) = +\infty$ si $L > 0$, $-\infty$ si $L < 0$ (si $L = 0$ : forme indéterminée) ;
+- $\lim \dfrac{f}{g} = 0$.
+
+Si $\lim f = L \neq 0$ et $\lim g = 0$ avec $g$ de signe constant, alors $\lim \dfrac{f}{g} = \pm\infty$ (règle des signes).
+:::
+
+:::exemple Limite infinie en un point
+$\lim\limits_{x \to 1^+} \dfrac{2x}{x-1}$ : le numérateur tend vers $2 > 0$ et le dénominateur tend vers $0$ en restant positif ($x > 1$). Donc la limite vaut $+\infty$. De même, $\lim\limits_{x \to 1^-} \dfrac{2x}{x-1} = -\infty$ : la droite $x = 1$ est **asymptote verticale**.
+:::
+
+:::remarque Lien avec les asymptotes
+- $\lim\limits_{x \to a} f(x) = \pm\infty$ (d'un côté au moins) : asymptote **verticale** $x = a$.
+- $\lim\limits_{x \to \pm\infty} f(x) = L$ : asymptote **horizontale** $y = L$.
+:::
+
 ## Continuité
 
 :::formule Définition de la continuité en un point
@@ -190,10 +222,16 @@ Si $g(x) \leq f(x) \leq h(x)$ au voisinage de $a$ et que $\lim g = \lim h = L$, 
 S'applique notamment pour les fonctions bornées : $-1 \leq \sin x \leq 1$.
 :::
 
-:::remarque Théorème des valeurs intermédiaires
-Si $f$ est continue sur $[a\,;\,b]$ et si $k$ est compris entre $f(a)$ et $f(b)$, alors il existe $c \in \,]a\,;\,b[$ tel que $f(c) = k$.
+:::formule Théorème des valeurs intermédiaires
+Si $f$ est continue sur $[a\,;\,b]$ et si $k$ est compris entre $f(a)$ et $f(b)$, alors il existe **au moins** un réel $c \in [a\,;\,b]$ tel que $f(c) = k$. Si $k$ est **strictement** compris entre $f(a)$ et $f(b)$, on peut prendre $c \in \,]a\,;\,b[$.
+
+**Cas d'unicité** : si de plus $f$ est **strictement monotone** sur $[a\,;\,b]$, ce réel $c$ est **unique**.
 
 C'est la **justification théorique** de la résolution graphique : « l'équation $f(x) = k$ admet au moins une solution dans l'intervalle ». Au BAC, on l'écrit toujours quand on raisonne sur l'existence d'une solution.
+:::
+
+:::exemple Appliquer le théorème
+$f(x) = x^3 + x - 1$ est continue (polynôme) et strictement croissante sur $[0\,;\,1]$ (car $f'(x) = 3x^2 + 1 > 0$). Comme $f(0) = -1 < 0$ et $f(1) = 1 > 0$, l'équation $f(x) = 0$ admet une **unique** solution $\alpha$ dans $]0\,;\,1[$.
 :::
 
 ## Ce qu'il faut retenir
@@ -203,4 +241,5 @@ C'est la **justification théorique** de la résolution graphique : « l'équati
 - Formes indéterminées $\dfrac{0}{0}$, $\infty - \infty$, $\dfrac{\infty}{\infty}$ : ne jamais substituer, toujours **simplifier**.
 - $\lim_{x \to a} f(x)$ existe $\iff$ limites à gauche et à droite existent et sont **égales**.
 - Continuité en $a$ : $a \in D_f$ **et** $\lim_{x \to a} f(x) = f(a)$ (trois vérifications).
-- Limites à gauche/droite différentes $\Rightarrow$ discontinue (et parfois limite n'existe pas).
+- Limites à gauche/droite différentes $\Rightarrow$ la limite n'existe pas et $f$ est discontinue en $a$.
+- Théorème des valeurs intermédiaires : $f$ continue sur $[a\,;\,b]$, $k$ entre $f(a)$ et $f(b)$ $\Rightarrow$ au moins une solution de $f(x) = k$ ; unique si $f$ est strictement monotone.

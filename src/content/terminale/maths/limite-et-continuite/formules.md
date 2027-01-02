@@ -22,7 +22,7 @@ $$
 \begin{cases}
 \dfrac{a_n}{b_m} & \text{si } n = m\\[6pt]
 0 & \text{si } n < m\\[4pt]
-\text{n'existe pas (} \pm \infty\text{)} & \text{si } n > m
+\pm\infty \;(\text{signe de } a_n/b_m) & \text{si } n > m
 \end{cases}
 $$
 :::
@@ -71,6 +71,14 @@ $$
 La substitution $x = a$ n'est licite que si l'expression reste **valable** et **non indéterminée**. Dans $\frac{0}{0}$ ou $\infty - \infty$, il faut d'abord simplifier.
 :::
 
+:::formule Limites infinies de référence
+$$
+\lim_{x \to 0^+} \frac{1}{x} = +\infty \qquad \lim_{x \to 0^-} \frac{1}{x} = -\infty \qquad \lim_{x \to 0} \frac{1}{x^2} = +\infty
+$$
+
+$\dfrac{L}{0^+} = \pm\infty$ selon le signe de $L \neq 0$ ; $\dfrac{L}{\pm\infty} = 0$ ; $L + \infty = +\infty$.
+:::
+
 ## Limites unilatérales
 
 :::formule Existence
@@ -111,12 +119,12 @@ $$
 | --- | --- |
 | $\lim_{x \to a^-} \neq \lim_{x \to a^+}$ | discontinue (saut) |
 | limites égales mais $\neq f(a)$ | discontinue (trou évitable) |
-| $a \notin D_f$ mais limite existe | discontinue (trou) |
+| $a \notin D_f$ mais limite finie $L$ | $f$ n'est pas définie en $a$ : on peut la **prolonger par continuité** en posant $f(a) = L$ |
 | $\lim = f(a)$ | **continue** |
 :::
 
 :::formule Théorème des valeurs intermédiaires
-$f$ continue sur $[a\,;\,b]$ et $k$ entre $f(a)$ et $f(b)$ $\Rightarrow$ il existe $c \in \,]a\,;\,b[$ tel que $f(c) = k$.
+$f$ continue sur $[a\,;\,b]$ et $k$ entre $f(a)$ et $f(b)$ $\Rightarrow$ il existe $c \in [a\,;\,b]$ tel que $f(c) = k$ ($c \in \,]a\,;\,b[$ si $k$ est strictement entre les deux). Si $f$ est strictement monotone, $c$ est unique.
 
 Sert à **justifier l'existence** d'une solution de $f(x) = k$.
 :::

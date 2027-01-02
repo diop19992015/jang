@@ -46,10 +46,10 @@ $$
 
 **1. Suite arithmétique.**
 
-La relation $a_{n+1} = a_n + 5$ signifie que la différence $a_{n+1} - a_n = 5$ est **constante** : $(a_n)$ est une suite arithmétique de raison $q = 5$. Son terme général est
+La relation $a_{n+1} = a_n + 5$ signifie que la différence $a_{n+1} - a_n = 5$ est **constante** : $(a_n)$ est une suite arithmétique de raison $r = 5$. Son terme général est
 
 $$
-a_n = a_0 + n\,q = 2 + 5n.
+a_n = a_0 + n\,r = 2 + 5n.
 $$
 
 **2. $a_{20}$ et somme $S$.**
@@ -161,5 +161,5 @@ $$
 :::
 
 :::remarque Barème indicatif (10 points)
-Partie A : 3 points ($1 + 1 + 1$). Partie B : 3 points ($1 + 1 + 1$). Partie C : 4 points ($0{,}5 + 1 + 1 + 1{,}5$). Un passage à la limite sans preuve de convergence perd la moitié des points de la question d).
+Partie A : 3 points ($1 + 1 + 1$). Partie B : 3 points ($1 + 1 + 1$). Partie C : 4 points ($0{,}5 + 1 + 1 + 1{,}5$).
 :::

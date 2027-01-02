@@ -44,19 +44,21 @@ $$
 ## Suites arithmétiques
 
 :::formule Définition et terme général
-$(u_n)$ est **arithmétique** de **raison** $q$ si
+$(u_n)$ est **arithmétique** de **raison** $r$ si
 
 $$
-u_{n+1} = u_n + q \quad \text{pour tout } n.
+u_{n+1} = u_n + r \quad \text{pour tout } n.
 $$
 
 Terme général :
 
 $$
-\boxed{\;u_n = u_0 + n\,q \;}
+\boxed{\;u_n = u_0 + n\,r \;}
 $$
 
-ou $u_n = u_p + (n-p)\,q$ entre deux indices $p$ et $n$.
+ou $u_n = u_p + (n-p)\,r$ entre deux indices $p$ et $n$.
+
+Une suite arithmétique est croissante si $r > 0$, décroissante si $r < 0$, constante si $r = 0$.
 :::
 
 :::formule Somme des $N$ premiers termes
@@ -68,7 +70,7 @@ Le facteur $N$ est le **nombre de termes** (attention au nombre d'indices : de $
 :::
 
 :::methode Reconnaître une suite arithmétique
-Calculer la **différence** $u_{n+1} - u_n$ : si elle ne dépend pas de $n$ (constante $q$), la suite est arithmétique de raison $q$.
+Calculer la **différence** $u_{n+1} - u_n$ : si elle ne dépend pas de $n$ (constante $r$), la suite est arithmétique de raison $r$.
 :::
 
 :::exemple Arithmétique
@@ -105,6 +107,8 @@ $$
 $$
 
 Pour $q = 1$ : tous les termes valent $u_0$, donc $S = N \times u_0$.
+
+Plus généralement, pour une somme de termes consécutifs : $S = (\text{premier terme}) \times \dfrac{1 - q^{\text{nombre de termes}}}{1 - q}$.
 :::
 
 :::methode Reconnaître une suite géométrique
@@ -124,7 +128,7 @@ $$
 ## Convergence des suites géométriques
 
 :::formule Théorème de convergence
-Soit $(u_n)$ géométrique de raison $q$ :
+Soit $(u_n)$ géométrique de raison $q$ et de premier terme $u_0 \neq 0$ :
 
 $$
 \boxed{\;
@@ -136,7 +140,7 @@ q = -1 : & (u_n) \text{ oscillante, divergente}
 \end{cases}\;}
 $$
 
-Plus précisément, si $|q| < 1$ et $u_0 \neq 0$, alors $u_n \to 0$ ; si $-1 < q < 0$, la suite **oscille** en tendant vers $0$ (signes alternés).
+Plus précisément : si $q > 1$, $u_n \to +\infty$ lorsque $u_0 > 0$ et $u_n \to -\infty$ lorsque $u_0 < 0$ ; si $q < -1$, la suite oscille sans avoir de limite ; si $-1 < q < 0$, la suite **oscille** (signes alternés) en tendant vers $0$.
 :::
 
 :::methode Étudier la convergence d'une suite géométrique
@@ -184,7 +188,7 @@ $$
 :::
 
 :::exemple Étude complète
-$u_n = \dfrac{n}{n+1}$ (pour $n \geq 0$, $u_n \neq 1$) :
+$u_n = \dfrac{n}{n+1}$ pour tout $n \in \mathbb{N}$ :
 
 $$
 u_{n+1} - u_n = \frac{n+1}{n+2} - \frac{n}{n+1} = \frac{(n+1)^2 - n(n+2)}{(n+1)(n+2)} = \frac{1}{(n+1)(n+2)} > 0
@@ -192,17 +196,14 @@ $$
 
 pour tout $n$ : la suite est **strictement croissante**.
 
-Autre méthode (quotient) : $\dfrac{u_{n+1}}{u_n} = \dfrac{n+1}{n+2} \times \dfrac{n+1}{n} = \dfrac{(n+1)^2}{n(n+2)} = \dfrac{n^2+2n+1}{n^2+2n} > 1$ : croissante. ✓
+Autre méthode (quotient), valable pour $n \geq 1$ car $u_0 = 0$ : $\dfrac{u_{n+1}}{u_n} = \dfrac{n+1}{n+2} \times \dfrac{n+1}{n} = \dfrac{(n+1)^2}{n(n+2)} = \dfrac{n^2+2n+1}{n^2+2n} > 1$ : croissante à partir de $u_1$, et $u_1 = \dfrac12 > u_0 = 0$. ✓
 :::
 
-:::formule Comparaison de suites (utile)
-Pour tout $n$ :
+:::formule Théorème de la convergence monotone
+- Toute suite **croissante et majorée** converge.
+- Toute suite **décroissante et minorée** converge.
 
-$$
-\frac{1}{n+1} < \ln\left(\frac{n+1}{n}\right) < \frac{1}{n} \quad (\text{si vu en Terminale})
-$$
-
-Et surtout : toute suite **croissante et majorée** converge ; toute suite **décroissante et minorée** converge (théorème de la convergence monotone).
+Une suite croissante non majorée tend vers $+\infty$ ; une suite décroissante non minorée tend vers $-\infty$.
 :::
 
 ## Application : suites définies par récurrence
@@ -214,16 +215,19 @@ Et surtout : toute suite **croissante et majorée** converge ; toute suite **dé
 :::
 
 :::exemple Passage à la limite
-$u_0 = 1$ et $u_{n+1} = \dfrac{u_n + 2}{2}$. Supposons $(u_n)$ croissante et majorée par $L$ : si $u_n \to \ell$, alors $\ell = \dfrac{\ell + 2}{2}$, soit $2\ell = \ell + 2$ donc $\ell = 2$.
+$u_0 = 1$ et $u_{n+1} = \dfrac{u_n + 2}{2}$.
 
-Vérifications : $u_n < 2 \Rightarrow u_{n+1} = \dfrac{u_n + 2}{2} < \dfrac{2+2}{2} = 2$ (majoration conservée) ; $u_{n+1} - u_n = \dfrac{2 - u_n}{2} > 0$ si $u_n < 2$ (croissance). La suite converge donc vers $2$.
+- **Recherche de la limite possible :** si $u_n \to \ell$, alors $\ell = \dfrac{\ell + 2}{2}$, soit $2\ell = \ell + 2$, donc $\ell = 2$.
+- **Majoration par récurrence :** $u_0 = 1 < 2$ ; si $u_n < 2$, alors $u_{n+1} = \dfrac{u_n + 2}{2} < \dfrac{2+2}{2} = 2$. Donc $u_n < 2$ pour tout $n$.
+- **Croissance :** $u_{n+1} - u_n = \dfrac{2 - u_n}{2} > 0$ puisque $u_n < 2$.
+- **Conclusion :** la suite est croissante et majorée par $2$, donc elle converge ; sa limite vérifie $\ell = \dfrac{\ell+2}{2}$, d'où $\ell = 2$.
 :::
 
 ## Ce qu'il faut retenir
 
-- **Arithmétique** : $u_{n+1} = u_n + q$ ; $u_n = u_0 + nq$ ; somme $= \dfrac{N(u_0 + u_{N-1})}{2}$.
+- **Arithmétique** : $u_{n+1} = u_n + r$ ; $u_n = u_0 + nr$ ; somme $= \dfrac{N(u_0 + u_{N-1})}{2}$.
 - **Géométrique** : $u_{n+1} = q\,u_n$ ; $u_n = u_0\,q^n$ ; somme $= u_0\dfrac{1 - q^N}{1 - q}$ ($q \neq 1$).
-- **Convergence géométrique** : $|q| < 1 \Rightarrow u_n \to 0$ ; $|q| > 1$ (ou $q = -1$) $\Rightarrow$ divergence.
+- **Convergence géométrique** ($u_0 \neq 0$) : $|q| < 1 \Rightarrow u_n \to 0$ ; $|q| > 1$ (ou $q = -1$) $\Rightarrow$ divergence.
 - **Variation** : étudier le signe de $u_{n+1} - u_n$ (ou $u_{n+1}/u_n$ pour des termes positifs), en factorisant.
 - **Monotonie + borne** : croissante et majorée $\Rightarrow$ converge (utile pour les récurrences).
 - Attention au **nombre de termes** dans les sommes et à la condition $q \neq 1$.

@@ -110,18 +110,14 @@ Pour $f(x) > k$ : la courbe est **strictement au-dessus** (les points de contact
 :::
 
 :::remarque Nombre de solutions selon $k$
-Pour une fonction avec un minimum $m$ et un maximum $M$ (local) :
-
-- $k < m$ ou $k > M$ : parfois **zéro** solution ;
-- $k = m$ ou $k = M$ : solutions aux points de contact ;
-- $m < k < M$ : **plusieurs** solutions (à lire sur le graphique).
+On lit le nombre de solutions de $f(x) = k$ sur le **tableau de variations** : sur chaque intervalle où $f$ est continue et strictement monotone, l'équation a **au plus une** solution, et elle en a une exactement lorsque $k$ est compris entre les valeurs (ou limites) aux bornes de cet intervalle. On additionne ensuite les solutions obtenues sur chaque intervalle.
 :::
 
 ## Protocole complet
 
 :::formule Les 6 étapes
 1. Interdits ($Q(x) \neq 0$).
-2. Mener tous les termes d'un même côté $= 0$ (ou comparer à $k$).
+2. Ramener tous les termes d'un même côté $= 0$ (ou comparer à $k$).
 3. Factoriser.
 4. Points de passage sur une droite.
 5. Tableau de signes.

@@ -29,8 +29,8 @@ Développée : $y = f'(a)\,x + \big(f(a) - a\,f'(a)\big)$.
 :::
 
 :::remarque Lecture de la pente
-- $f'(a) > 0$ : tangente montante, $f$ croît en $a$.
-- $f'(a) < 0$ : tangente descendante, $f$ décroît en $a$.
+- $f'(a) > 0$ : tangente montante.
+- $f'(a) < 0$ : tangente descendante.
 - $f'(a) = 0$ : tangente horizontale (point remarquable possible).
 :::
 
@@ -41,8 +41,8 @@ Développée : $y = f'(a)\,x + \big(f(a) - a\,f'(a)\big)$.
 | --- | --- | --- |
 | $k$ | $0$ | $\mathbb{R}$ |
 | $x$ | $1$ | $\mathbb{R}$ |
-| $x^n$ | $n x^{n-1}$ | $\mathbb{R}$ (ou $x>0$ si $n$ non entier) |
-| $\dfrac{1}{x^n}$ | $-\dfrac{n}{x^{n+1}}$ | $\mathbb{R}^*$ |
+| $x^n$ ($n$ entier $\geq 1$) | $n x^{n-1}$ | $\mathbb{R}$ |
+| $\dfrac{1}{x^n}$ ($n$ entier $\geq 1$) | $-\dfrac{n}{x^{n+1}}$ | $\mathbb{R}^*$ |
 | $\sqrt{x}$ | $\dfrac{1}{2\sqrt{x}}$ | $]0\,;\,+\infty[$ |
 | $\sin x$ | $\cos x$ | $\mathbb{R}$ |
 | $\cos x$ | $-\sin x$ | $\mathbb{R}$ |

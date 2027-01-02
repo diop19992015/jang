@@ -1,7 +1,7 @@
 ## Propriétés algébriques
 
 :::formule Opérations
-Pour tous réels $x$, $y$ et tout réel $n$ :
+Pour tous réels $x$, $y$ et tout entier relatif $n$ :
 
 $$
 e^{x+y} = e^x \times e^y
@@ -58,11 +58,11 @@ $x \mapsto e^x$ est bijective de $\mathbb{R}$ sur $]0\,;\,+\infty[$.
 
 :::formule Croissance comparée
 $$
-\lim_{x \to +\infty} \frac{e^x}{x^n} = +\infty \;\;(n \in \mathbb{R})
+\lim_{x \to +\infty} \frac{e^x}{x^n} = +\infty \;\;(n \in \mathbb{N})
 $$
 
 $$
-\lim_{x \to +\infty} \frac{x^n}{e^x} = 0 \;\;(n \in \mathbb{R})
+\lim_{x \to +\infty} \frac{x^n}{e^x} = 0 \;\;(n \in \mathbb{N})
 $$
 
 $$
@@ -71,7 +71,7 @@ $$
 $$
 :::
 
-:::formule Limites types de fonctions composées
+:::formule Limites types
 $$
 \lim_{x \to +\infty} \frac{x}{e^x} = 0, \qquad
 \lim_{x \to +\infty} \frac{e^x}{e^x + 1} = 1, \qquad
@@ -83,7 +83,7 @@ Formes $\dfrac{\infty}{\infty}$ ou $\infty \times 0$ : **factoriser par $e^x$** 
 
 :::remarque Ordre de grandeur en $+\infty$
 $$
-\ln\,x \;\ll\; x^n \;\ll\; e^x
+\ln\,x \;\ll\; x^n \;\ll\; e^x \qquad (n \geq 1)
 $$
 :::
 
@@ -135,7 +135,7 @@ e^x < k \;(k > 0) \iff x < \ln(k), \qquad
 e^x > k \;(k > 0) \iff x > \ln(k)
 $$
 
-Pour $k \leq 0$ : $e^x \leq k$ est **jamais** vérifié ; $e^x \geq k$ est **toujours** vérifié.
+Pour $k \leq 0$ : $e^x \leq k$ n'est **jamais** vérifiée ; $e^x > k$ est **toujours** vérifiée.
 :::
 
 ## Dérivées

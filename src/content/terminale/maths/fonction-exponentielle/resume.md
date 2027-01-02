@@ -45,7 +45,7 @@ $$
 \lim_{x \to -\infty} x^n\,e^x = 0
 $$
 
-En $+\infty$ : $e^x$ domine. En $-\infty$ : $e^x$ tend à $0$ plus vite que $x^n$ ne diverge.
+Pour tout entier naturel $n$. En $+\infty$ : $e^x$ domine. En $-\infty$ : $e^x$ tend vers $0$ « plus vite » que $x^n$ ne diverge.
 :::
 
 :::formule Équations

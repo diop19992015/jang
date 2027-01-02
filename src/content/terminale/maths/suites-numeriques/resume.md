@@ -17,16 +17,16 @@ source: https://samacours.com/programmes/terminale/mathematiques
 ## L'essentiel du chapitre
 
 :::formule Suite arithmétique
-Raison $q$ tel que $u_{n+1} = u_n + q$ :
+Raison $r$ telle que $u_{n+1} = u_n + r$ :
 
 $$
-u_n = u_0 + n\,q, \qquad
+u_n = u_0 + n\,r, \qquad
 S = \frac{N\,(u_0 + u_{N-1})}{2}
 $$
 :::
 
 :::formule Suite géométrique
-Raison $q$ tel que $u_{n+1} = q\,u_n$ :
+Raison $q$ telle que $u_{n+1} = q\,u_n$ :
 
 $$
 u_n = u_0 \times q^n, \qquad
@@ -35,7 +35,7 @@ S = N \times u_0 \;\;(q = 1)
 $$
 :::
 
-:::formule Convergence d'une géométrique
+:::formule Convergence d'une géométrique (avec $u_0 \neq 0$)
 $$
 |q| < 1 \Rightarrow \lim_{n \to +\infty} u_n = 0
 $$
@@ -61,20 +61,20 @@ Pour une suite à termes positifs : $u_{n+1}/u_n \geq 1 \Rightarrow$ croissante.
 - $(u_n)$ **croissante et majorée** $\Rightarrow$ converge.
 - $(u_n)$ **décroissante et minorée** $\Rightarrow$ converge.
 
-Pour une récurrence $u_{n+1} = f(u_n)$ : trouver la limite $\ell$ en résolvant $\ell = f(\ell)$ **après** avoir prouvé convergence.
+Pour une récurrence $u_{n+1} = f(u_n)$ avec $f$ continue : trouver la limite $\ell$ en résolvant $\ell = f(\ell)$ **après** avoir prouvé la convergence.
 :::
 
 ## Méthode express
 
 1. **Identifier** la suite : calculer $u_{n+1} - u_n$ (arithmétique si constante) ou $u_{n+1}/u_n$ (géométrique si constant).
-2. **Terme général** : $u_0 + nq$ ou $u_0 q^n$ ; sinon itérer la récurrence quelques termes.
+2. **Terme général** : $u_0 + nr$ ou $u_0 q^n$ ; sinon itérer la récurrence quelques termes.
 3. **Somme** : vérifier le nombre de termes $N$ et la condition $q \neq 1$.
 4. **Variation** : calculer $u_{n+1} - u_n$, factoriser, résoudre le signe en fonction de $n$.
 5. **Convergence (géométrique)** : comparer $|q|$ à $1$ ; ne pas oublier le cas $q < 0$ (oscillations mais convergence si $|q| < 1$).
 6. **Récurrence** : montrer monotonie + borne, conclure la convergence, puis passer à la limite dans la relation.
 
 :::erreur Les erreurs qui coûtent des points
-1. Confondre raison $q$ et terme général : $u_n = u_0 q^n$ (pas $u_0 + nq$).
+1. Confondre les deux types : $u_n = u_0 + nr$ (arithmétique) mais $u_n = u_0 q^n$ (géométrique).
 2. Écrire la somme géométrique avec $q = 1$ (dénominateur nul).
 3. Compter mal le nombre de termes ($u_0$ à $u_{99}$ = 100 termes).
 4. Dire que $q = -0{,}5$ diverge : $|q| < 1$, elle converge vers $0$.
@@ -87,7 +87,7 @@ Pour une récurrence $u_{n+1} = f(u_n)$ : trouver la limite $\ell$ en résolvant
 - **Suite numérique** : application de $\mathbb{N}$ dans $\mathbb{R}$, notée $(u_n)$.
 - **Terme général** : formule donnant $u_n$ pour tout $n$.
 - **Relation de récurrence** : $u_0$ donné, $u_{n+1}$ en fonction de $u_n$.
-- **Raison** d'une arithmétique ($q$) / d'une géométrique ($q$) : différence ou quotient constant.
+- **Raison** d'une arithmétique ($r$) / d'une géométrique ($q$) : différence ou quotient constant.
 - **Convergence** : la suite tend vers une limite finie quand $n \to +\infty$.
 - **Divergence** : pas de limite finie (tend vers $\pm\infty$ ou oscille).
 - **Croissante / décroissante** : $u_{n+1} \geq u_n$ / $u_{n+1} \leq u_n$ pour tout $n$.

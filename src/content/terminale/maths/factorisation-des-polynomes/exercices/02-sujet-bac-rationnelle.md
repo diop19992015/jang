@@ -76,12 +76,14 @@ $$
 
 Le facteur $(x-2)^2$ est positif partout où $f$ est définie.
 
-| $x$ | $-\infty$ | $-2$ | | $2$ | | $3$ | | $+\infty$ |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| $x + 2$ | $-$ | $0$ | $+$ | $+$ | | $+$ | | $+$ |
-| $x - 3$ | $-$ | $-$ | | $-$ | | $0$ | $+$ | |
-| $(x-2)^2$ | $+$ | $+$ | | $\vert$ | $+$ | $+$ | | $+$ |
-| $f(x)$ | $-$ | $0$ | $+$ | — | $+$ | $0$ | $+$ | |
+| $x$ | $-\infty$ | | $-2$ | | $2$ | | $3$ | | $+\infty$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| $x + 2$ | | $-$ | $0$ | $+$ | | $+$ | | $+$ | |
+| $x - 3$ | | $-$ | | $-$ | | $-$ | $0$ | $+$ | |
+| $(x-2)^2$ | | $+$ | | $+$ | $0$ | $+$ | | $+$ | |
+| $f(x)$ | | $+$ | $0$ | $-$ | $\Vert$ | $-$ | $0$ | $+$ | |
+
+Lecture : $f$ est positive sur $]-\infty\,;\,-2[$ et sur $]3\,;\,+\infty[$, négative sur $]-2\,;\,2[$ et sur $]2\,;\,3[$. Le pôle double $2$ ne change pas le signe.
 
 **5. Équation $f(x) = 0$ dans $D$.**
 
@@ -152,12 +154,12 @@ $$
 
 :::methode Ce que le correcteur attend
 - Le domaine justifié par la factorisation $(x-2)^2 \neq 0$.
-- Un tableau de signes complet avec le tiret au pôle $x=2$ et le rappel que $(x-2)^2 \geq 0$.
+- Un tableau de signes complet avec la double barre au pôle $x=2$ et le rappel que $(x-2)^2 > 0$ sur $D$.
 - La solution de l'inéquation en **intervalles**.
 - Une limite en $+\infty$ obtenue en divisant par le plus haut degré.
 - La tangente avec $f(3)$, $f'(3)$ et l'équation développée.
 :::
 
 :::remarque Barème indicatif (10 points)
-Partie A : 3 points (1 + 1 + 1). Partie B : 4 points (1 + 1 + 2). Partie C : 3 points (1,5 + 1,5). L'absence de tableau de signes coûte au moins 1 point, même si la réponse finale est juste.
+Partie A : 3 points (1 + 1 + 1). Partie B : 4 points (1 + 1 + 2). Partie C : 3 points (1,5 + 1,5).
 :::

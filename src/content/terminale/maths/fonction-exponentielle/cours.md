@@ -31,7 +31,7 @@ Pour tout réel $x$ : $e^x > 0$ (**toujours strictement positif**), et la foncti
 :::
 
 :::formule Propriétés algébriques
-Pour tous réels $x$, $y$ et tout réel $n$ :
+Pour tous réels $x$, $y$ et tout entier relatif $n$ :
 
 $$
 \boxed{\;e^{x+y} = e^x \times e^y\;}
@@ -52,7 +52,7 @@ $$
 
 :::erreur Les erreurs classiques
 1. $e^{x+y} = e^x + e^y$ : **FAUX** (l'exponentielle transforme une somme en un **produit**).
-2. $e^{2x} = (e^x)^2 = (e^x)^2$... c'est juste, mais $e^{x+x} \neq 2e^x$ : $e^{2x} = (e^x)^2 \neq e^x + e^x$.
+2. $e^{2x} = 2e^x$ : **FAUX**. On a $e^{2x} = e^{x+x} = (e^x)^2$, alors que $2e^x = e^x + e^x$.
 3. $e^x = 0$ : **impossible**, $e^x > 0$ toujours (une équation $e^x = -3$ n'a aucune solution).
 :::
 
@@ -87,7 +87,7 @@ $$
 En $+\infty$, $e^x$ domine toutes les puissances de $x$ :
 
 $$
-\lim_{x \to +\infty} \frac{e^x}{x^n} = +\infty \;\;(n \in \mathbb{R}), \qquad
+\lim_{x \to +\infty} \frac{e^x}{x^n} = +\infty \;\;(n \in \mathbb{N}), \qquad
 \lim_{x \to +\infty} \frac{x^n}{e^x} = 0, \qquad
 \lim_{x \to -\infty} x^n\,e^x = 0.
 $$
@@ -143,8 +143,8 @@ $$
 Pour $k > 0$ : $e^x < k \iff x < \ln(k)$ ; $e^x > k \iff x > \ln(k)$.
 :::
 
-:::piege L'inégalité du moment
-Dans $e^x \geq 0$ : **toujours vrai** pour tout réel $x$ (inégalité sans objet, aucun $x$ à trouver). Dans $e^x > 0$ : pareil. Ne pas chercher de solution quand l'inégalité est une propriété.
+:::piege Inégalités toujours vraies ou toujours fausses
+$e^x > 0$ est vraie pour **tout** réel $x$ : l'ensemble des solutions est $\mathbb{R}$. À l'inverse, $e^x \leq 0$ (ou $e^x < -3$) n'a **aucune** solution. Ne pas passer au logarithme d'un nombre négatif ou nul.
 :::
 
 ## Étude de fonctions avec l'exponentielle

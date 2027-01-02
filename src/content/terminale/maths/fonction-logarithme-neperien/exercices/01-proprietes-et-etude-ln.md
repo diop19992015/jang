@@ -109,7 +109,7 @@ Le dénominateur $x^2$ est strictement positif : le signe de $h'$ est celui de $
 | $h'(x)$ |  | $+$ | $0$ | $-$ |  |
 | $h(x)$ | $-\infty$ | $\nearrow$ | $\dfrac{1}{e}$ | $\searrow$ | $0$ |
 
-$h$ est **strictement croissante** sur $]0\,;\,e[$, **strictement décroissante** sur $]e\,;\,+\infty[$ : elle admet un **maximum local** en $x = e$, valant
+$h$ est **strictement croissante** sur $]0\,;\,e]$, **strictement décroissante** sur $[e\,;\,+\infty[$ : elle admet un **maximum** en $x = e$, valant
 
 $$
 h(e) = \frac{\ln\,e}{e} = \frac{1}{e} \approx 0{,}37.
@@ -121,8 +121,8 @@ $$
 \lim_{x \to +\infty} \frac{\ln\,x}{x} = 0.
 $$
 
-La droite $y = 0$ est donc asymptote horizontale de la courbe de $h$ à droite (la courbe descend depuis $+\infty$ vers $0$ après son maximum).
+La droite $y = 0$ est donc asymptote horizontale de la courbe de $h$ en $+\infty$ (après son maximum, la courbe redescend vers $0$ en restant positive). En $0^+$, $\ln x \to -\infty$ et $x \to 0^+$, donc $h(x) \to -\infty$ : l'axe des ordonnées est asymptote verticale.
 
 :::remarque Contrôle de l'ensemble
-Dans la question 3, la solution rejetée ($-1 - \sqrt{5}$) annulerait l'argument $x+1$ : elle rendrait $g$ inexistante. Toujours **revérifier les interdits** après résolution.
+Dans la question 3, la valeur rejetée ($-1 - \sqrt{5}$) rendrait l'argument $x+1$ **négatif** ($x + 1 = -\sqrt{5}$) : $g$ n'y est pas définie. Toujours **revérifier les interdits** après résolution.
 :::

@@ -30,10 +30,10 @@ indices:
 
 *a.* $u_1 = 5 - 4 = 1$ ; $u_2 = 1 - 4 = -3$ ; $u_3 = -3 - 4 = -7$.
 
-*b.* La différence $u_{n+1} - u_n = -4$ est **constante** : $(u_n)$ est une suite **arithmétique** de raison $q = -4$. Son terme général est
+*b.* La différence $u_{n+1} - u_n = -4$ est **constante** : $(u_n)$ est une suite **arithmétique** de raison $r = -4$. Son terme général est
 
 $$
-u_n = u_0 + n\,q = 5 - 4n.
+u_n = u_0 + n\,r = 5 - 4n.
 $$
 
 *c.* $u_{100} = 5 - 4 \times 100 = 5 - 400 = -395$.
@@ -94,7 +94,7 @@ $$
 (w_n) \text{ est strictement croissante.}
 $$
 
-*Remarque :* $\lim\limits_{n \to +\infty} w_n = 2$ (quotient des coefficients dominants $\dfrac{2}{1}$) : la suite est croissante et majorée par $2$, ce qui confirme sa convergence.
+*Remarque :* $w_n = \dfrac{2(n+3) - 5}{n+3} = 2 - \dfrac{5}{n+3} < 2$ : la suite est croissante et majorée par $2$, donc elle converge, et $\lim\limits_{n \to +\infty} w_n = 2$.
 
 :::remarque Vérification
 Pour $n = 1$ : $w_1 = \dfrac{3}{4} = 0{,}75$ et $w_2 = \dfrac{5}{5} = 1$ : bien $w_2 > w_1$ ✓ ; la différence $w_2 - w_1 = 0{,}25$ et la formule donne $\dfrac{5}{4 \times 5} = 0{,}25$ ✓.

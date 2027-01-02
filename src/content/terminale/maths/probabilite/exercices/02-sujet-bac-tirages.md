@@ -126,5 +126,5 @@ $$
 :::
 
 :::remarque Barème indicatif (10 points)
-Partie A : 3 points ($1 + 1 + 1$). Partie B : 3 points ($1,5 + 1,5$). Partie C : 4 points ($2 + 2$). La définition de l'univers est notée même si le calcul suivant comporte une erreur.
+Partie A : 3 points ($1 + 1 + 1$). Partie B : 3 points ($1{,}5 + 1{,}5$). Partie C : 4 points ($2 + 2$).
 :::

@@ -6,12 +6,16 @@ P(x) = (x-a)\,Q(x) + r \qquad \text{avec } r = P(a)
 $$
 :::
 
-:::formule Théorème des restes successifs
-En notant $Q_0 = P$ et $r_0 = P(a)$, puis en divisant $Q_0$ par $x-a$ :
+:::formule Divisions successives par $x - a$
+On divise $P$ par $x - a$, puis le quotient $Q_1$ par $x - a$ :
 
 $$
-P(x) = (x-a)^2 Q_2(x) + (x-a)\,r_1 + r_0, \qquad r_1 = Q_0(a)
+P(x) = (x-a)\,Q_1(x) + r_0, \qquad Q_1(x) = (x-a)\,Q_2(x) + r_1,
 $$
+
+donc $P(x) = (x-a)^2 Q_2(x) + r_1\,(x-a) + r_0$, avec $r_0 = P(a)$ et $r_1 = Q_1(a)$.
+
+$a$ est racine **double** (au moins) de $P$ lorsque $r_0 = r_1 = 0$, c'est-à-dire lorsque $(x-a)^2$ divise $P$.
 :::
 
 :::formule Réciproque
@@ -96,8 +100,8 @@ Chaque facteur $x - \alpha$ vaut $0$ en $\alpha$ et change de signe en $\alpha$ 
 $$
 f(x) = \frac{N(x)}{D(x)} \qquad
 \begin{cases}
-N(x) = 0 & \Rightarrow \text{zéro, } f \text{ change de signe ou s'annule}\\
-D(x) = 0 & \Rightarrow \text{pôle, } f \text{ non définie (tiret)}\\
+N(x) = 0 & \Rightarrow \text{zéro : } f \text{ s'annule}\\
+D(x) = 0 & \Rightarrow \text{pôle : } f \text{ non définie (double barre)}\\
 \end{cases}
 $$
 
@@ -105,7 +109,7 @@ Même signe de $N$ et $D$ $\Rightarrow f(x) > 0$ ; signes contraires $\Rightarro
 :::
 
 :::remarque Convention d'écriture
-Dans les tableaux de signes, on note $+$, $-$ et $0$ ; aux pôles on écrit une barre verticale $|$ et on rappelle que $f$ n'y est pas définie. Les inéquations se résolvent en **intervalles**.
+Dans les tableaux de signes, on note $+$, $-$ et $0$ ; aux pôles on écrit une double barre $\Vert$ et on rappelle que $f$ n'y est pas définie. Un facteur au carré, comme $(x-2)^2$, ne change pas de signe. Les inéquations se résolvent en **intervalles**.
 :::
 
 ## À mémoriser absolument

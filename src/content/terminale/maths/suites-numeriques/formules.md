@@ -2,11 +2,11 @@
 
 :::formule Définition et terme général
 $$
-u_{n+1} = u_n + q \quad (\text{raison } q \text{ constante})
+u_{n+1} = u_n + r \quad (\text{raison } r \text{ constante})
 $$
 
 $$
-\boxed{\;u_n = u_0 + n\,q = u_p + (n-p)\,q\;}
+\boxed{\;u_n = u_0 + n\,r = u_p + (n-p)\,r\;}
 $$
 :::
 
@@ -14,14 +14,14 @@ $$
 De $u_0$ à $u_{N-1}$ ($N$ termes) :
 
 $$
-\boxed{\;S = \frac{N\,(u_0 + u_{N-1})}{2} = N \times u_{\text{milieu}}\;}
+\boxed{\;S = \frac{N\,(u_0 + u_{N-1})}{2}\;}
 $$
 
-Nombre de termes de $u_p$ à $u_r$ : $r - p + 1$.
+Plus généralement : $S = \text{nombre de termes} \times \dfrac{\text{premier terme} + \text{dernier terme}}{2}$. Nombre de termes de $u_p$ à $u_m$ : $m - p + 1$.
 :::
 
 :::remarque Comment la reconnaître
-$u_{n+1} - u_n = q$ **ne dépend pas de $n$**. Exemple : $u_{n+1} = u_n + 3$ avec $u_0 = 2$ donne $u_n = 2 + 3n$.
+$u_{n+1} - u_n = r$ **ne dépend pas de $n$**. Exemple : $u_{n+1} = u_n + 3$ avec $u_0 = 2$ donne $u_n = 2 + 3n$.
 :::
 
 ## Suites géométriques
@@ -46,9 +46,10 @@ $$
 Pour $q = 1$ : $S = N \times u_0$.
 :::
 
-:::formule Somme infinie (quand $|q| < 1$)
+:::formule Limite de la somme (quand $|q| < 1$)
+Comme $q^N \to 0$, la somme $u_0 + u_1 + \dots + u_{N-1}$ tend vers
 $$
-S_{\infty} = u_0 + u_1 + u_2 + \dots = \frac{u_0}{1 - q} \qquad (|q| < 1)
+\lim_{N \to +\infty} u_0 \times \frac{1 - q^N}{1 - q} = \frac{u_0}{1 - q} \qquad (|q| < 1)
 $$
 :::
 
@@ -146,9 +147,9 @@ La vérification « $u_n < 2$ » sert à la fois à la **majoration** et à la *
 
 ## À mémoriser absolument
 
-- Arithmétique : $u_n = u_0 + nq$ ; $S = \dfrac{N(u_0 + u_{N-1})}{2}$.
+- Arithmétique : $u_n = u_0 + nr$ ; $S = \dfrac{N(u_0 + u_{N-1})}{2}$.
 - Géométrique : $u_n = u_0 q^n$ ; $S = u_0\dfrac{1-q^N}{1-q}$ ($q \neq 1$).
 - $|q| < 1 \Rightarrow u_n \to 0$ ; $|q| > 1 \Rightarrow$ divergence ; $q = -1 \Rightarrow$ oscillation.
 - Variation : signe de $u_{n+1} - u_n$ (factorisé) ou quotient si termes positifs.
 - Monotonie + borne $\Rightarrow$ convergence ; puis $\ell = f(\ell)$.
-- Nombre de termes $= r - p + 1$.
+- Nombre de termes de $u_p$ à $u_m$ : $m - p + 1$.

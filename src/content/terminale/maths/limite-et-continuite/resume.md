@@ -93,6 +93,7 @@ Trois vérifications : **existence** de $f(a)$, **existence** de la limite, **é
 - **Limite à gauche** ($x \to a^-$) / **à droite** ($x \to a^+$) : approche par un seul côté.
 - **Continuité en $a$** : $\lim_{x \to a} f(x) = f(a)$.
 - **Discontinuité évitable** : la limite existe et $f(a)$ existe mais diffèrent (on « bouche le trou »).
-- **Discontinuité saut** : les limites à gauche et à droite diffèrent.
+- **Discontinuité par saut** : les limites à gauche et à droite diffèrent.
 - **Encadrement** : si $g \leq f \leq h$ et $\lim g = \lim h$, alors $\lim f$ aussi.
-- **Théorème des valeurs intermédiaires** : une fonction continue prend toutes les valeurs intermédiaires ; il garantit l'existence d'une solution de $f(x) = k$.
+- **Théorème des valeurs intermédiaires** : une fonction continue sur $[a\,;\,b]$ prend toutes les valeurs comprises entre $f(a)$ et $f(b)$ ; il garantit l'existence d'une solution de $f(x) = k$ (unique si $f$ est strictement monotone).
+- **Limite infinie** : par exemple $\lim\limits_{x \to 0^+} \dfrac{1}{x} = +\infty$ ; elle signale une asymptote verticale.

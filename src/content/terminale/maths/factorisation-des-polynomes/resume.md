@@ -29,7 +29,7 @@ $$
 P(a) = 0 \iff P(x) = (x-a)\,Q(x)
 $$
 
-$a$ est une **racine** de $P$ alors que $(x-a)$ est un **facteur** de $P$.
+$a$ est une **racine** de $P$, et $(x-a)$ est alors un **facteur** de $P$.
 :::
 
 :::formule Identités remarquables
@@ -59,7 +59,7 @@ $$
 f(x) = \frac{N(x)}{D(x)} \;\Rightarrow\;
 \begin{cases}
 N(x)=0 & \text{zéros (signe de } f \text{ nul)}\\
-D(x)=0 & \text{pôles (} f \text{ non définie, tiret dans le tableau)}
+D(x)=0 & \text{pôles (} f \text{ non définie, double barre dans le tableau)}
 \end{cases}
 $$
 
@@ -77,7 +77,7 @@ $f(x) \geq 0$ quand $N$ et $D$ ont le **même signe** ; $f(x) \leq 0$ quand leur
 
 :::erreur Les erreurs qui coûtent des points
 1. Écrire « $x = -2$ ou $x = 1$ » comme solution d'une inéquation : il faut des **intervalles**.
-2. Oublier d'exclure les zéros du dénominateur : ce sont des pôles, le signe y est indéfini (tiret), pas zéro.
+2. Oublier d'exclure les zéros du dénominateur : ce sont des pôles, $f$ n'y est pas définie (double barre), ce n'est pas un zéro.
 3. Repérer une racine mais oublier d'en déduire le facteur $(x-a)$ dans la factorisation.
 4. Signe d'un produit oublié : ne jamais « deviner » entre deux points remarquables, toujours remplacer par une valeur test.
 5. Erreur de signe dans l'identité $(a-b)^2 = a^2 - 2ab + b^2$ (le terme central est négatif).

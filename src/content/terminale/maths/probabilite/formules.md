@@ -75,12 +75,16 @@ $$
 $$
 :::
 
-:::formule Découpage en groupes (loi totale)
-$$
-\mathbb{P}(B) = \mathbb{P}(A) \times \mathbb{P}(B \mid A) + \mathbb{P}(\overline{A}) \times \mathbb{P}(B \mid \overline{A})
-$$
+:::formule Découpage en deux groupes
+On additionne les contributions de chaque groupe (part du groupe $\times$ proportion dans ce groupe).
 
-Exemple : $\mathbb{P}(\text{lunettes}) = 0{,}4 \times 0{,}3 + 0{,}6 \times 0{,}2 = 0{,}24$.
+Exemple : $40\,\%$ de filles dont $30\,\%$ ont des lunettes, $60\,\%$ de garçons dont $20\,\%$ en ont : $\mathbb{P}(\text{lunettes}) = 0{,}4 \times 0{,}3 + 0{,}6 \times 0{,}2 = 0{,}24$.
+:::
+
+:::formule Tirages successifs avec remise
+$$
+\mathbb{P}(A \text{ puis } B) = \mathbb{P}(A) \times \mathbb{P}(B)
+$$
 :::
 
 ## Rédaction attendue au BAC

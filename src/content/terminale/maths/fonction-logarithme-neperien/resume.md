@@ -24,7 +24,7 @@ $$
 :::
 
 :::formule Propriétés
-Pour $a > 0$, $b > 0$ et $n \in \mathbb{R}$ :
+Pour $a > 0$, $b > 0$ et $n \in \mathbb{Z}$ :
 
 $$
 \ln(ab) = \ln(a) + \ln(b)
@@ -88,7 +88,7 @@ $$
 3. **Résoudre** : $\ln(u) = k \Rightarrow u = e^k$ ; pour une inéquation, conserver le sens car $\ln$ est croissante.
 4. **Dériver** : $(\ln\,x)' = 1/x$ ; pour $\ln(u(x))$, utiliser la dérivée composée $\dfrac{u'(x)}{u(x)}$.
 5. **Étudier** : domaine $\to$ dérivée (signe) $\to$ variations $\to$ limites ($0^+$ et $+\infty$) $\to$ courbe (point $(1\,;\,0)$, asymptote $x = 0$).
-6. **Limites** : croissance comparée ($\ln$ domine par $e^x$ et $x^n$) ; en $0^+$, $x^n$ domine $\ln$.
+6. **Limites** : croissance comparée ($\ln x$ est dominé par $x^n$, $n > 0$, et par $e^x$) ; en $0^+$, $x^n \ln x \to 0$.
 
 :::erreur Les erreurs qui coûtent des points
 1. Écrire $\ln(0)$ ou $\ln(-2)$ : inexistant, le domaine est strictement positif.
@@ -101,7 +101,7 @@ $$
 ## Vocabulaire
 
 - **Logarithme népérien** $\ln(x)$ : réciproque de l'exponentielle, définie sur $]0\,;\,+\infty[$.
-- **Népérien** : du nom du mathématicien néerlandais Napier.
+- **Népérien** : du nom du mathématicien écossais John Napier (Neper), inventeur des logarithmes au début du XVIIᵉ siècle.
 - **Croissance comparée** : en $+\infty$, $e^x$ domine $x^n$, qui domine $\ln(x)$.
 - **Asymptote verticale** : ici $x = 0$ (l'axe des ordonnées), car $\ln(x) \to -\infty$ en $0^+$.
 - **Fonctions réciproques** : courbes symétriques par rapport à $y = x$ ($e^x$ et $\ln$).

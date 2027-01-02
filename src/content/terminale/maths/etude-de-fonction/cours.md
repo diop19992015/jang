@@ -99,35 +99,43 @@ Le même calcul en $-\infty$ donne aussi $y = 2$.
 3. **Obliques** : degré du numérateur = degré du dénominateur $+ 1$ : division euclidienne.
 :::
 
-## Étape 3 : dérivée, variations, branches paraboliques
+## Étape 3 : dérivée, variations, branches infinies
 
 :::formule Dérivée et variations
 Calculer $f'(x)$, le factoriser, dresser le tableau de signes de $f'$, puis le **tableau de variations** avec les valeurs aux points critiques et les limites aux bornes.
 :::
 
-:::formule Branches paraboliques (degré 2 en $x$)
-Pour $x \to \pm\infty$, on compare $f(x)$ à une **parabole de référence** $y = ax^2 + bx + c$ :
+:::formule Branches infinies : les quatre cas
+Lorsque $\lim\limits_{x \to +\infty} f(x) = \pm\infty$ (de même en $-\infty$), on étudie $\lim\limits_{x \to +\infty} \dfrac{f(x)}{x}$ :
 
-- si $\lim_{x \to \pm\infty} \big(f(x) - (ax^2 + bx + c)\big) = 0$, alors la courbe de $f$ admet la parabole $y = ax^2 + bx + c$ comme **branche parabolique** : la courbe s'en approche indéfiniment.
+- $\dfrac{f(x)}{x} \to \pm\infty$ : **branche parabolique de direction $(Oy)$** (exemple : $x^2$) ;
+- $\dfrac{f(x)}{x} \to 0$ : **branche parabolique de direction $(Ox)$** (exemple : $\sqrt{x}$) ;
+- $\dfrac{f(x)}{x} \to a \neq 0$ et $f(x) - ax \to \pm\infty$ : **branche parabolique de direction la droite $y = ax$** ;
+- $\dfrac{f(x)}{x} \to a \neq 0$ et $f(x) - ax \to b$ (réel) : **asymptote oblique** $y = ax + b$.
 :::
 
-:::methode Branches paraboliques d'un quotient
-Pour $f(x) = \dfrac{a_n x^n + \dots}{b_m x^m + \dots}$ avec $n = m + 2$ :
-
-1. Effectuer la **division euclidienne** du numérateur par le dénominateur : $P = D \times Q + R$.
-2. $f(x) = Q(x) + \dfrac{R(x)}{D(x)}$ avec $\dfrac{R}{D} \to 0$ : la parabole de référence est $y = Q(x)$ (de degré $2$).
+:::formule Parabole asymptote
+Si $\lim\limits_{x \to \pm\infty} \big(f(x) - (ax^2 + bx + c)\big) = 0$ avec $a \neq 0$, on dit que la parabole $\mathcal{P} : y = ax^2 + bx + c$ est **asymptote** à la courbe de $f$ en $\pm\infty$ : la courbe s'en approche indéfiniment.
 :::
 
-:::exemple Branche parabolique
+:::methode Parabole asymptote d'un quotient
+Pour $f(x) = \dfrac{P(x)}{D(x)}$ avec $\deg P = \deg D + 2$ :
+
+1. Effectuer la **division euclidienne** : $P = D \times Q + R$ avec $\deg R < \deg D$.
+2. $f(x) = Q(x) + \dfrac{R(x)}{D(x)}$ avec $\dfrac{R(x)}{D(x)} \to 0$ : la parabole asymptote est $y = Q(x)$ (de degré $2$).
+:::
+
+:::exemple Parabole asymptote
 $$
-f(x) = \frac{x^4 + 1}{x^2} = x^2 + \frac{1}{x^2} \xrightarrow[x \to \pm\infty]{} x^2 \;\text{(au sens } f(x) - x^2 = \frac{1}{x^2} \to 0).
+f(x) = \frac{x^4 + 1}{x^2} = x^2 + \frac{1}{x^2}, \qquad f(x) - x^2 = \frac{1}{x^2} \xrightarrow[x \to \pm\infty]{} 0.
 $$
 
-La parabole $y = x^2$ est la branche parabolique de $\mathcal{C}_f$ : au voisinage de $\pm\infty$, la courbe suit $y = x^2$.
+La parabole $y = x^2$ est asymptote à $\mathcal{C}_f$ en $\pm\infty$. Comme $\dfrac{f(x)}{x} \to \pm\infty$, la courbe présente aussi une branche parabolique de direction $(Oy)$.
 :::
 
-:::erreur Piège sur les branches
-Une asymptote est une **droite** ; une branche parabolique est une **courbe**. Ne dis jamais « la parabole est une asymptote » : écris « $y = x^2$ est la branche parabolique de la courbe de $f$ ».
+:::erreur Ne pas mélanger les mots
+- Une **asymptote oblique** est une droite dont la courbe se rapproche ; une **parabole asymptote** est une courbe dont elle se rapproche.
+- Une **branche parabolique** indique seulement une **direction** ($(Oy)$, $(Ox)$ ou $y = ax$) dans laquelle la courbe part à l'infini, **sans** s'approcher d'une droite.
 :::
 
 ## Étape 4 : représentation graphique
@@ -137,18 +145,18 @@ Une asymptote est une **droite** ; une branche parabolique est une **courbe**. N
 2. Placer les **points particuliers** : intersections aux axes, extremums, points dont la tangente est horizontale.
 3. Reporter les **limites** : ce que fait la courbe aux bornes et en $\pm\infty$.
 4. Relier en respectant le sens de variation de chaque morceau et la symétrie (parité).
-5. Vérifier la cohérence : la courbe ne doit pas couper ses asymptotes au voisinage (sauf asymptote verticale, jamais atteinte).
+5. Vérifier la cohérence : la courbe ne coupe **jamais** une asymptote verticale ; elle peut couper une asymptote horizontale ou oblique, mais s'en rapproche en $\pm\infty$. La **position** de la courbe par rapport à l'asymptote s'obtient par le signe de $f(x) - (ax+b)$.
 :::
 
 :::exemple Étude complète — $f(x) = \dfrac{x^2}{x-1}$
 - **Domaine** : $\mathbb{R} \setminus \{1\}$.
-- **Parité** : $D_f$ n'est pas symétrique ($1 \in D_f$ mais $-1 \notin$) → ni paire ni impaire.
+- **Parité** : $D_f$ n'est pas symétrique ($-1 \in D_f$ mais $1 \notin D_f$) → ni paire ni impaire.
 - **Asymptotes** : $x = 1$ (verticale) ; division : $\dfrac{x^2}{x-1} = x + 1 + \dfrac{1}{x-1}$, donc asymptote oblique $y = x + 1$ ; pas d'asymptote horizontale.
 - **Dérivée** : $f'(x) = \dfrac{2x(x-1) - x^2}{(x-1)^2} = \dfrac{x(x-2)}{(x-1)^2}$ : nulle en $0$ et $2$.
 - **Variations** : maximum local en $0$ : $f(0) = 0$ ; minimum local en $2$ : $f(2) = 4$.
-- **Branches** : $f(x) - (x+1) = \dfrac{1}{x-1} \to 0$ : la droite $y = x+1$ est asymptote oblique (pas une branche parabolique, le quotient des degrés vaut $1$).
+- **Position** : $f(x) - (x+1) = \dfrac{1}{x-1}$, qui tend vers $0$ en $\pm\infty$ (d'où l'asymptote oblique, car le degré du numérateur dépasse de $1$ celui du dénominateur). Cette différence est positive pour $x > 1$ (courbe au-dessus de l'asymptote) et négative pour $x < 1$ (courbe au-dessous).
 
-La courbe passe par $(0\,;\,0)$ et $(2\,;\,4)$, est symétrique de la droite $y = x + 1$ à la fois par rapport à $x = 1$… (en réalité par rapport au point $(1\,;\,2)$, centre de symétrie du quotient partiel).
+La courbe passe par $(0\,;\,0)$ et $(2\,;\,4)$. Elle admet pour **centre de symétrie** le point $\Omega(1\,;\,2)$, intersection des deux asymptotes : on vérifie que $f(2 - x) + f(x) = 4$ pour tout $x \neq 1$.
 :::
 
 ## Méthode générale de l'étude complète
@@ -161,7 +169,7 @@ La courbe passe par $(0\,;\,0)$ et $(2\,;\,4)$, est symétrique de la droite $y 
 5. Parité (et période).
 6. Équations et inéquations : $f(x) = k$, $f(x) \leq k$ (lecture du tableau).
 7. Représentation graphique (asymptotes en tirets, points particuliers).
-8. Branches paraboliques ou centre de symétrie (si demandé).
+8. Branches infinies, position par rapport à une asymptote ou centre de symétrie (si demandé).
 :::
 
 :::erreur Les erreurs qui coûtent des points
@@ -169,7 +177,7 @@ La courbe passe par $(0\,;\,0)$ et $(2\,;\,4)$, est symétrique de la droite $y 
 2. Écrire une asymptote verticale sans calculer la limite.
 3. Représenter la courbe **à la main libre** sans avoir tracé les asymptotes en tirets ni placé les points particuliers.
 4. Conclure sur la parité sans vérifier d'abord la **symétrie du domaine**.
-5. Confondre asymptote (droite) et branche parabolique (courbe).
+5. Confondre asymptote oblique (droite), parabole asymptote (courbe) et branche parabolique (simple direction).
 :::
 
 ## Ce qu'il faut retenir
@@ -177,6 +185,7 @@ La courbe passe par $(0\,;\,0)$ et $(2\,;\,4)$, est symétrique de la droite $y 
 - Procédure en 4 temps : **domaine $\to$ limites/asymptotes $\to$ dérivée/variations $\to$ graphique**.
 - Parité : domaine symétrique **puis** $f(-x) = \pm f(x)$ ; sinon « ni paire ni impaire ».
 - Asymptote verticale $x = a$ si limite infinie ; horizontale $y = L$ si limite finie en $\pm\infty$ ; oblique $y = mx + p$ si $f(x)/x \to m \neq 0$.
-- Branche parabolique : quotient où $\deg P = \deg Q + 2$, obtenue par division euclidienne.
+- Branches infinies : étudier $\dfrac{f(x)}{x}$ puis $f(x) - ax$ ; pour un quotient avec $\deg P = \deg Q + 2$, la division euclidienne donne une parabole asymptote.
+- Centre de symétrie $\Omega(a\,;\,b)$ : $f(2a - x) + f(x) = 2b$ pour tout $x$ du domaine.
 - Le tableau de variations doit mentionner **valeurs aux points critiques + limites aux bornes**.
 - Sur le graphique : asymptotes en tirets, points particuliers, respect des limites.

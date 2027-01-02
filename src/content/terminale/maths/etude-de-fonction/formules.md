@@ -58,31 +58,48 @@ $$
 n < m : 0\\
 n = m : \dfrac{a_n}{b_m}\\
 n = m + 1 : \text{asymptote oblique (division euclidienne)}\\
-n = m + 2 : \text{branche parabolique (division euclidienne)}
+n = m + 2 : \text{parabole asymptote (division euclidienne)}
 \end{cases}
 $$
 :::
 
-## Branches paraboliques
+Pour $n > m$, la limite en $\pm\infty$ est infinie ; son signe est celui de $\dfrac{a_n}{b_m} x^{n-m}$.
 
-:::formule Division euclidienne
+## Branches infinies
+
+:::formule Étude de $\dfrac{f(x)}{x}$ (quand $f(x) \to \pm\infty$)
+| $\lim \dfrac{f(x)}{x}$ | puis | Conclusion |
+| --- | --- | --- |
+| $\pm\infty$ | | branche parabolique de direction $(Oy)$ |
+| $0$ | | branche parabolique de direction $(Ox)$ |
+| $a \neq 0$ | $f(x) - ax \to b$ | asymptote oblique $y = ax + b$ |
+| $a \neq 0$ | $f(x) - ax \to \pm\infty$ | branche parabolique de direction $y = ax$ |
+:::
+
+:::formule Parabole asymptote par division euclidienne
 $$
 P(x) = Q(x)\,S(x) + R(x) \;\Rightarrow\; f(x) = S(x) + \frac{R(x)}{Q(x)}
 $$
 
-Comme $\dfrac{R(x)}{Q(x)} \to 0$ en $\pm\infty$, la courbe de $f$ admet la parabole $y = S(x)$ comme branche parabolique.
+Comme $\dfrac{R(x)}{Q(x)} \to 0$ en $\pm\infty$, la parabole $y = S(x)$ (si $\deg S = 2$) est asymptote à la courbe de $f$.
 :::
 
 :::exemple
 $$
-f(x) = \frac{x^4 + 1}{x^2} = x^2 + \frac{1}{x^2} \;\Rightarrow\; y = x^2 \text{ est la branche parabolique}
+f(x) = \frac{x^4 + 1}{x^2} = x^2 + \frac{1}{x^2} \;\Rightarrow\; y = x^2 \text{ est une parabole asymptote}
 $$
 
 La distance verticale $f(x) - x^2 = \dfrac{1}{x^2}$ tend vers $0$.
 :::
 
-:::remarque Asymptote ≠ branche parabolique
-L'asymptote est une **droite** ; la branche parabolique est une **courbe**. On ne dit jamais « la parabole est une asymptote ».
+:::remarque Vocabulaire
+Asymptote oblique = **droite** ; parabole asymptote = **courbe** ; branche parabolique = **direction** sans asymptote.
+:::
+
+:::formule Centre de symétrie
+$$
+\Omega(a\,;\,b) \text{ centre de symétrie} \iff f(2a - x) + f(x) = 2b \text{ pour tout } x \in D_f \;(\text{avec } 2a - x \in D_f)
+$$
 :::
 
 ## Dérivée et tableau de variations
@@ -114,7 +131,7 @@ L'asymptote est une **droite** ; la branche parabolique est une **courbe**. On n
 :::
 
 :::remarque Vérification finale
-La courbe ne doit **jamais** traverser ses asymptotes verticales ; elle doit s'en approcher. Les valeurs du tableau de variations doivent se retrouver sur la courbe.
+La courbe ne coupe **jamais** une asymptote verticale ; elle peut couper une asymptote horizontale ou oblique. Les valeurs du tableau de variations doivent se retrouver sur la courbe.
 :::
 
 ## À mémoriser absolument
@@ -122,6 +139,6 @@ La courbe ne doit **jamais** traverser ses asymptotes verticales ; elle doit s'e
 - Parité : domaine symétrique **puis** $f(-x) = \pm f(x)$.
 - Asymptote verticale : limite infinie en un point du domaine.
 - $\lim_{x \to \pm\infty} \dfrac{P}{Q}$ : comparer les degrés ($0$, rapport des coeffs, oblique, branche parabolique).
-- Division euclidienne pour les asymptotes obliques et branches paraboliques.
+- Division euclidienne pour les asymptotes obliques et les paraboles asymptotes ; $\dfrac{f(x)}{x}$ pour les branches paraboliques.
 - Tableau de variations complet : valeurs aux points critiques **et** limites aux bornes.
 - Courbe : asymptotes en tirets + points particuliers + respect des limites.
