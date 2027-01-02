@@ -40,7 +40,7 @@ Quel produit obtient-on par déshydratation de l’éthanol ?
 
 Que devient la solution de permanganate de potassium si on l’ajoute à un alcool secondaire ?
 
-- [x] Elle se décolorise
+- [x] Elle se décolore
 - [ ] Elle prend une couleur plus intense
 - [ ] Elle ne change pas
 - [ ] Elle produit un dégagement de gaz inodore
@@ -178,3 +178,47 @@ Que produit l'action du sodium sur l'éthanol ?
 - [ ] Du dioxyde de carbone
 
 > La réaction est moins vive qu'avec l'eau.
+
+## Question
+
+Que donne l'oxydation ménagée de l'éthanol par le dichromate de potassium acidifié en défaut ?
+
+- [ ] De l'acide éthanoïque
+- [x] De l'éthanal
+- [ ] De la propanone
+- [ ] De l'éthène
+
+> Avec l'oxydant en défaut, l'alcool primaire s'arrête au stade de l'aldéhyde ; en excès, il va jusqu'à l'acide carboxylique.
+
+## Question
+
+Quel est le nom de $(CH_3)_2CH-CH_2-OH$ ?
+
+- [ ] Butan-2-ol
+- [ ] 2-méthylpropan-2-ol
+- [x] 2-méthylpropan-1-ol
+- [ ] 1-méthylpropan-1-ol
+
+> La chaîne principale compte trois carbones ; le $-OH$ est sur le carbone 1, le méthyle sur le carbone 2. C'est un alcool primaire.
+
+## Question
+
+Lors d'une estérification, quels atomes forment la molécule d'eau ?
+
+- [ ] Le $H$ de l'acide et le $OH$ de l'alcool
+- [x] Le $OH$ de l'acide et le $H$ du groupe $-OH$ de l'alcool
+- [ ] Deux atomes $H$ de l'alcool et un $O$ de l'acide
+- [ ] L'oxygène du $C=O$ et deux $H$ de l'alcool
+
+> L'acide perd son groupe hydroxyle, l'alcool l'hydrogène de son groupe $-OH$ ; l'oxygène de l'alcool se lie au carbone du groupe $C=O$.
+
+## Question
+
+Quelle est la formule de l'ester obtenu à partir de l'acide éthanoïque et du méthanol ?
+
+- [ ] $HCOOCH_2CH_3$
+- [x] $CH_3COOCH_3$
+- [ ] $CH_3OCH_3$
+- [ ] $CH_3CH_2COOH$
+
+> C'est l'éthanoate de méthyle ; $HCOOCH_2CH_3$, son isomère, est le méthanoate d'éthyle.

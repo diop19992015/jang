@@ -5,7 +5,7 @@ type: entrainement
 indices:
   - Dessine le carbone porteur du –OH et compte ses voisins carbone.
   - Pour l’oxydation, rappelle le schéma 1° → aldéhyde → acide, 2° → cétone.
-  - Pour l’estérification, découpe la liaison O–H de l’acide et le H du –OH de l’alcool.
+  - Pour l’estérification, retire le –OH de l’acide et le H du –OH de l’alcool.
 ---
 
 ## Énoncé
@@ -37,7 +37,13 @@ $$
 CH_3CH_2CH_2OH \xrightarrow{[O]} CH_3CH_2CHO \xrightarrow{[O]} CH_3CH_2COOH
 $$
 
-Produit final : l’**acide propanoïque**. L’eau est libérée lors de chaque étape ; le permanganate dilué se décolorise en même temps.
+Produit final : l’**acide propanoïque**. Avec le permanganate acidifié en excès, l’équation complète s’écrit :
+
+$$
+5\,CH_3CH_2CH_2OH + 4\,MnO_4^- + 12\,H^+ \rightarrow 5\,CH_3CH_2COOH + 4\,Mn^{2+} + 11\,H_2O
+$$
+
+La solution de permanganate se décolore.
 
 **3. Oxydation de B.**
 
@@ -62,8 +68,8 @@ CH_3COOH + CH_3CH_2CH_2OH \underset{\Delta}{\overset{H_2SO_4}{\rightleftharpoons
 CH_3COOCH_2CH_2CH_3 + H_2O
 $$
 
-Le produit carboné obtenu est l’**éthanoate de propyle** (ester), accompagné d’une molécule d’eau. La réaction est **réversible** : le $H_2SO_4$ concentré, en séchant l’eau, déplace l’équilibre vers la formation d’ester.
+Le produit carboné obtenu est l’**éthanoate de propyle** (ester), accompagné d’une molécule d’eau. La réaction est **lente et limitée** ; l’acide sulfurique la catalyse (l’équilibre est atteint plus vite). Pour un mélange équimolaire, le rendement est d’environ 67 % (alcool primaire).
 
 :::remarque Contrôle
-A → acide propanoïque, B → propanone, C → NR : les trois comportements attendus des classes d’alcools sont bien illustrés. Résultats cohérents.
+A → acide propanoïque, B → propanone, C → pas d’oxydation : les trois comportements attendus des classes d’alcools sont bien illustrés. Résultats cohérents.
 :::

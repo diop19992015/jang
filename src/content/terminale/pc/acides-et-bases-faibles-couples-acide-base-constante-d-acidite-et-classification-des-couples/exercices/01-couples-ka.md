@@ -10,7 +10,7 @@ indices:
 
 ## Énoncé
 
-On donne : $K_w = 1{,}0 \times 10^{-14}$, $K_a(CH_3COOH) = 1{,}8 \times 10^{-5}$, $K_a(HF) = 6{,}3 \times 10^{-4}$, $K_b(NH_3) = 1{,}8 \times 10^{-5}$, $\log 1{,}34 = 0{,}13$, $\log 2{,}5 = 0{,}40$.
+On donne : $K_w = 1{,}0 \times 10^{-14}$, $K_a(CH_3COOH) = 1{,}8 \times 10^{-5}$, $K_a(HF) = 6{,}3 \times 10^{-4}$, $K_b(NH_3) = 1{,}8 \times 10^{-5}$, $\log 1{,}34 = 0{,}13$, $\log 6{,}3 = 0{,}80$, $\log 7{,}9 = 0{,}90$.
 
 1. Écrire les couples acide-base conjugués suivants : $HF$, $NH_4^+$, $HCO_3^-$ (donner les deux espèces du couple).
 2. Ranger les acides $HF$ et $CH_3COOH$ par force décroissante, en justifiant par les $pK_a$.
@@ -24,7 +24,7 @@ On donne : $K_w = 1{,}0 \times 10^{-14}$, $K_a(CH_3COOH) = 1{,}8 \times 10^{-5}$
 
 - $HF$ (acide) perd un $H^+$ → base conjuguée $F^-$ : couple $\boxed{HF / F^-}$.
 - $NH_4^+$ (acide) perd un $H^+$ → base conjuguée $NH_3$ : couple $\boxed{NH_4^+ / NH_3}$.
-- $HCO_3^-$ est **amphotérique** : couple acide $\boxed{HCO_3^- / CO_3^{2-}}$ (en cédant un $H^+$) et couple base $\boxed{H_2CO_3 / HCO_3^-}$ (en en captant un).
+- $HCO_3^-$ est un **ampholyte** : couple $\boxed{HCO_3^- / CO_3^{2-}}$ où il est l’acide (il cède un $H^+$) et couple $\boxed{H_2CO_3 / HCO_3^-}$ où il est la base (il en capte un).
 
 **2. Comparaison de force acide.**
 
@@ -35,7 +35,7 @@ $$
 pK_a(CH_3COOH) = -\log(1{,}8 \times 10^{-5}) = 5 - 0{,}26 = 4{,}75
 $$
 
-Comme $pK_a(HF) = 3{,}2 < pK_a(CH_3COOH) = 4{,}75$, la $K_a$ du $HF$ est plus grande : **le $HF$ est l’acide le plus fort** des deux, donc l’acide fluorhydrique ionise davantage que l’acide éthanoïque à concentration égale.
+Comme $pK_a(HF) = 3{,}2 < pK_a(CH_3COOH) = 4{,}75$, la $K_a$ du $HF$ est plus grande : **le $HF$ est l’acide le plus fort** des deux, donc l’acide fluorhydrique se dissocie davantage que l’acide éthanoïque à concentration égale.
 
 **3. pH du $HF$ 0,10 mol·L$^{-1}$.**
 
@@ -53,7 +53,7 @@ $$
 pH = -\log(7{,}9 \times 10^{-3}) = 3 - 0{,}9 = 2{,}1
 $$
 
-Le $HF$ est donc nettement plus ionisé que l’éthanoïque (pH 2,1 contre 2,9).
+Le $HF$ est donc nettement plus dissocié que l’acide éthanoïque (pH 2,1 contre 2,9 ; $\alpha \approx 8\,\%$ contre 1,3 %).
 
 **4. pH de l’ammoniac 0,10 mol·L$^{-1}$.**
 
@@ -87,7 +87,7 @@ $$
 CH_3COO^- + H_2O \rightleftharpoons CH_3COOH + OH^-
 $$
 
-et produit des ions $OH^-$ : la solution est donc **légèrement basique** ($K_b$ petite → hydrolyse faible, pH ≈ 8,7 à 0,1 mol·L$^{-1}$). C’est l’explication du caractère basique des sels d’acides faibles — très utile pour comprendre les solutions tampons (chapitre C8).
+et produit des ions $OH^-$ : la solution est donc **légèrement basique** ($K_b$ petite → réaction très limitée ; à 0,1 mol·L$^{-1}$, $[OH^-] = \sqrt{K_bC} = 7{,}5 \times 10^{-6}$ mol·L$^{-1}$, pH ≈ 8,9). C’est l’explication du caractère basique des solutions de bases conjuguées d’acides faibles.
 
 :::remarque Contrôle
 Le rangement $HF > CH_3COOH$ correspond au rang des $pK_a$ ; les pH calculés (2,1 et 11,1) sont cohérents avec un acide faible assez ionisé et une base faible. Résultats vérifiés.

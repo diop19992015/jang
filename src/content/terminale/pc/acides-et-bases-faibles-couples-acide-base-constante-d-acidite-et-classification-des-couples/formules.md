@@ -23,7 +23,22 @@ $$
 \boxed{\text{Acide}_1 + \text{Base}_2 \rightleftharpoons \text{Base}_1 + \text{Acide}_2}
 $$
 
-Réaction d’autant plus avancée que l’**acide 1 est plus fort que l’acide 2** (le proton va vers la base la plus forte).
+Réaction d’autant plus avancée que l’**acide 1 est plus fort que l’acide 2** :
+
+$$
+K = \frac{K_{a1}}{K_{a2}} = 10^{\,pK_{a2} - pK_{a1}}
+$$
+
+Pratiquement totale si $K > 10^4$ environ.
+
+:::
+
+:::formule Domaines de prédominance
+$$
+\boxed{pH = pK_a + \log \frac{[A^-]}{[HA]}}
+$$
+
+$pH < pK_a$ : $HA$ prédomine ; $pH > pK_a$ : $A^-$ prédomine.
 :::
 
 ## Constantes
@@ -79,7 +94,7 @@ Exemple : $pK_a(CH_3COOH) = 4{,}75$ ⇒ $pK_b(CH_3COO^-) = 9{,}25$.
 | $HF / F^-$ | $6{,}3 \times 10^{-4}$ | 3,2 |
 | $CH_3COOH / CH_3COO^-$ | $1{,}8 \times 10^{-5}$ | 4,75 |
 | $H_2CO_3 / HCO_3^-$ | $4{,}3 \times 10^{-7}$ | 6,4 |
-| $NH_4^+ / NH_3$ | $5{,}6 \times 10^{-10}$ | 9,3 |
+| $NH_4^+ / NH_3$ | $5{,}6 \times 10^{-10}$ | 9,2 |
 | $HCO_3^- / CO_3^{2-}$ | $5{,}6 \times 10^{-11}$ | 10,3 |
 | $H_2O / OH^-$ | $10^{-14}$ | 14 |
 :::
@@ -113,7 +128,7 @@ $$
 :::remarque Exemples numériques
 - $CH_3COOH$ 0,1 M : $[H^+] = \sqrt{1{,}8 \times 10^{-6}} = 1{,}3 \times 10^{-3}$ → $pH = 2{,}9$ (un acide fort donnerait 1).
 - $NH_3$ 0,1 M ($K_b = 1{,}8 \times 10^{-5}$) : $[OH^-] = 1{,}3 \times 10^{-3}$ → $pOH = 2{,}9$ → $pH = 11{,}1$.
-- $NaHCO_3$ 0,1 M : base conjuguée de $H_2CO_3$, $K_b = 10^{-14}/4{,}3 \times 10^{-7} = 2{,}3 \times 10^{-8}$ → $[OH^-] = 4{,}8 \times 10^{-5}$ → $pOH = 4{,}3$ → $pH = 9{,}7$.
+- $CH_3COONa$ 0,1 M : $CH_3COO^-$ est une base faible, $K_b = 10^{-14}/(1{,}8 \times 10^{-5}) = 5{,}6 \times 10^{-10}$ → $[OH^-] = 7{,}5 \times 10^{-6}$ → $pOH = 5{,}1$ → $pH = 8{,}9$.
 :::
 
 ## Classification et indicateurs
@@ -121,10 +136,9 @@ $$
 :::formule Grille des couples de dosage
 | Dosage | $pH_{\text{éq}}$ | Indicateur adapté |
 | --- | --- | --- |
-| acide fort / base forte | 7 | bleu de bromothymol, tournesol |
-| acide fort / base faible | $< 7$ (sel acide) | orange de méthyle, rouge de méthyle |
-| acide faible / base forte | $> 7$ (sel basique) | phénolphtaléine |
-| acide faible / base faible | selon $pK_a$ / $pK_b$ | étude préalable |
+| acide fort / base forte | 7 | bleu de bromothymol |
+| acide fort / base faible | $< 7$ | rouge de méthyle |
+| acide faible / base forte | $> 7$ | phénolphtaléine |
 :::
 
 :::remarque Force des bases
@@ -133,7 +147,7 @@ $$
 | $OH^-$ (NaOH) | $\gg 1$ | < 0 | base forte |
 | $NH_3$ | $1{,}8 \times 10^{-5}$ | 4,75 | base faible |
 | $CH_3COO^-$ | $5{,}6 \times 10^{-10}$ | 9,25 | base très faible |
-| $Cl^-$ | $\approx 0$ | $\infty$ | inerte (conjuguée d’acide fort) |
+| $Cl^-$ | négligeable | — | indifférente (conjuguée d’un acide fort) |
 
-Un sel de carbonate ($Na_2CO_3$) est basique : $CO_3^{2-}$, base conjuguée de $HCO_3^-$ ($pK_a = 10{,}3$), hydrolyse l’eau ($K_b = 10^{-14}/10^{-10{,}3} \approx 2 \times 10^{-4}$).
+Un sel de carbonate ($Na_2CO_3$) est basique : $CO_3^{2-}$, base conjuguée de $HCO_3^-$ ($pK_a = 10{,}3$), réagit avec l’eau ($K_b = 10^{-14}/10^{-10{,}3} \approx 2 \times 10^{-4}$).
 :::

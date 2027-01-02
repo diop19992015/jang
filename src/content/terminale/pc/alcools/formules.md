@@ -5,7 +5,7 @@
 | --- | --- | --- |
 | Mono-alcool | $C_nH_{2n+1}OH$ | $CH_3CH_2OH$ (éthanol) |
 | Diol | $C_nH_{2n}(OH)_2$ | $HOCH_2CH_2OH$ (glycol) |
-| Triol | — | glycérine (propane-1,2,3-triol) |
+| Triol | $C_3H_5(OH)_3$ | glycérol (propane-1,2,3-triol) |
 
 Classe : 1° (1 C voisin), 2° (2 C voisins), 3° (3 C voisins) du carbone C–OH.
 :::
@@ -13,7 +13,7 @@ Classe : 1° (1 C voisin), 2° (2 C voisins), 3° (3 C voisins) du carbone C–O
 :::formule Règles de nommage
 1. Plus longue chaîne contenant le –OH.
 2. Numérotation donnant le numéro le plus **petit** au carbone du –OH.
-3. Terminus **-e → -ol** + position : butan-1-ol, butan-2-ol.
+3. Terminaison **-e → -ol** + position : butan-1-ol, butan-2-ol.
 :::
 
 ## Propriétés physiques
@@ -47,7 +47,7 @@ $$
 $$
 
 $$
-3^{\circ} : \text{NR} \quad (\text{aucun H sur le carbone C–OH})
+3^{\circ} : \text{pas d’oxydation ménagée} \quad (\text{aucun H sur le carbone C–OH})
 $$
 :::
 
@@ -69,7 +69,7 @@ Chauffer l’échantillon avec $KMnO_4$ dilué :
 - **décoloration** → alcool primaire ou secondaire présent ;
 - **pas de décoloration** → alcool tertiaire, ou autre fonction.
 
-Le test à l’acide chromique (décoloration orange → vert) est l’épreuve de la **crampe** de Marion en détection.
+Avec le dichromate, la couleur passe de l’orange au vert ; ce changement de couleur était utilisé dans les anciens alcootests.
 :::
 
 ## Déshydratation
@@ -81,13 +81,13 @@ R-CH=CH_2 + H_2O
 $$
 
 - $H_2SO_4$ concentré : catalyseur et déshydratant.
-- 90–100 °C : en général, formation d’**éther** ($2ROH \rightarrow ROR + H_2O$) en bénigne ; 170 °C : alcène.
+- Vers 140 °C : déshydratation intermoléculaire, formation d’un **éther-oxyde** ($2\,ROH \rightarrow R-O-R + H_2O$) ; vers 170 °C : alcène.
 :::
 
 :::formule Règle de Saytzeff
 $$
 CH_3CH(OH)CH_2CH_3 \xrightarrow{-H_2O}
-CH_3CH=CHCH_3\ (80\ \%) + CH_3CH_2CH=CH_2\ (20\ \%)
+CH_3CH=CHCH_3\ (\text{majoritaire}) + CH_3CH_2CH=CH_2\ (\text{minoritaire})
 $$
 
 Le produit majoritaire est l’alcène **le plus substitué** (le plus stable).
@@ -103,14 +103,16 @@ $$
 | Esters usuels | Composition | Odeur |
 | --- | --- | --- |
 | Acétate d’éthyle | acide éthanoïque + éthanol | vernis, solvant |
-| Méthanoate de méthyle | acide méthanoïque + méthanol | fraise |
-| Butanoate d’isobutyle | acide butanoïque + alcool iso | banane |
+| Éthanoate de 3-méthylbutyle | acide éthanoïque + 3-méthylbutan-1-ol | banane |
+| Butanoate d’éthyle | acide butanoïque + éthanol | ananas |
 
-Graisses et cires = esters d’alcools polyvalents (glycérine) et d’acides gras à longue chaîne.
+Huiles et graisses = triesters du glycérol et d’acides gras ; cires = esters d’alcools à longue chaîne et d’acides gras.
+
+Rendement (mélange équimolaire) : 67 % (alcool primaire), 60 % (secondaire), quelques % (tertiaire).
 :::
 
 :::remarque Appliquer Le Châtelier
-L’équilibre se déplace vers la droite si l’on retire l’eau ($H_2SO_4$ concentré) ou si l’on utilise l’un des réactifs en excès : le rendement de l’estérification augmente alors.
+L’équilibre se déplace vers la droite si l’on élimine l’eau ou l’ester au fur et à mesure, ou si l’on utilise l’un des réactifs en excès : le rendement de l’estérification augmente alors. Le catalyseur ne modifie pas le rendement.
 :::
 
 ## Autres transformations
@@ -128,7 +130,7 @@ $$
 2\,ROH + 2\,Na \rightarrow 2\,RONa + H_2\uparrow
 $$
 
-Le dégagement de $H_2$ (détecté à la flamme) est plus faible que celui de l’eau avec Na : test de distinction eau / alcool.
+Le dihydrogène se reconnaît à la petite détonation qu’il produit au contact d’une flamme. La réaction est moins vive qu’avec l’eau.
 :::
 
 :::formule Tableau récapitulatif
@@ -136,5 +138,5 @@ Le dégagement de $H_2$ (détecté à la flamme) est plus faible que celui de l�
 | --- | --- | --- | --- | --- |
 | 1° | aldéhyde → acide | alcène (Saytzeff) | ester | $H_2$ |
 | 2° | cétone | alcène (Saytzeff) | ester | $H_2$ |
-| 3° | NR | alcène (Saytzeff) | ester | $H_2$ |
+| 3° | pas d’oxydation ménagée | alcène (Saytzeff) | ester (rendement faible) | $H_2$ |
 :::

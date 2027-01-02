@@ -23,7 +23,7 @@ Quelle est la relation correcte entre $K_a$ d’un acide et $K_b$ de sa base con
 - [ ] $K_a = K_b$
 - [ ] $K_a / K_b = 10^{-14}$
 
-> Les deux constantes décrivent les sens opposés du même couple : leur produit vaut le produit ionique de l’eau. En logarithmes : $pK_a + pK_b = 14$. D’où « acide fort ⇒ conjuguée inerte ».
+> Les deux constantes décrivent les sens opposés du même couple : leur produit vaut le produit ionique de l’eau. En logarithmes : $pK_a + pK_b = 14$. Plus l’acide est fort, plus sa base conjuguée est faible.
 
 ## Question
 
@@ -178,3 +178,47 @@ Parmi les bases conjuguées de deux couples, laquelle est la plus forte ?
 - [ ] Celle qui a la plus grande masse molaire
 
 > Plus l'acide est faible, plus sa base conjuguée est forte.
+
+## Question
+
+Quel est le couple acide/base correctement écrit pour l'ammoniac ?
+
+- [ ] $NH_3 / NH_4^+$
+- [x] $NH_4^+ / NH_3$
+- [ ] $NH_3 / NH_2$
+- [ ] $NH_4^+ / NH_3 + H^+$
+
+> On écrit toujours l'acide en premier ; le proton ne figure pas dans l'écriture du couple.
+
+## Question
+
+Dans une solution de pH $6{,}0$, quelle forme du couple $CH_3COOH / CH_3COO^-$ ($pK_a = 4{,}8$) prédomine ?
+
+- [ ] $CH_3COOH$
+- [x] $CH_3COO^-$
+- [ ] Les deux à égalité
+- [ ] Aucune des deux
+
+> $pH > pK_a$ : la base prédomine ; ici $\dfrac{[CH_3COO^-]}{[CH_3COOH]} = 10^{6{,}0 - 4{,}8} \approx 16$.
+
+## Question
+
+Quel est le pH d'une solution d'éthanoate de sodium à $0{,}1\ \mathrm{mol\cdot L^{-1}}$ ($pK_a(CH_3COOH/CH_3COO^-) = 4{,}75$) ?
+
+- [ ] $7{,}0$
+- [ ] $2{,}9$
+- [x] $8{,}9$
+- [ ] $13{,}0$
+
+> $K_b = 10^{-9{,}25}$, $[OH^-] = \sqrt{K_bC} \approx 7{,}5 \times 10^{-6}\ \mathrm{mol\cdot L^{-1}}$, $pOH \approx 5{,}1$, donc $pH \approx 8{,}9$.
+
+## Question
+
+Quelle espèce est un ampholyte ?
+
+- [ ] $Cl^-$
+- [ ] $NH_4^+$
+- [x] $HCO_3^-$
+- [ ] $Na^+$
+
+> $HCO_3^-$ est la base du couple $H_2CO_3/HCO_3^-$ et l'acide du couple $HCO_3^-/CO_3^{2-}$.

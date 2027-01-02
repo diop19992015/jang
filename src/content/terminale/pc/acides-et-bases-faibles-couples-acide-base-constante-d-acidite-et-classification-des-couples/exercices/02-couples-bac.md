@@ -10,7 +10,7 @@ indices:
 
 ## Énoncé
 
-On donne : $K_w = 1{,}0 \times 10^{-14}$ (mol·L$^{-1}$)$^2$, $K_a(CH_3COOH) = 1{,}8 \times 10^{-5}$, $K_a(H_2CO_3) = 4{,}3 \times 10^{-7}$, $K_a(NH_4^+) = 5{,}6 \times 10^{-10}$, $\log 1{,}34 = 0{,}13$, $\log 6{,}6 = 0{,}82$.
+On donne : $K_w = 1{,}0 \times 10^{-14}$ (mol·L$^{-1}$)$^2$, $K_a(CH_3COOH) = 1{,}8 \times 10^{-5}$, $K_a(H_2CO_3) = 4{,}3 \times 10^{-7}$, $K_a(NH_4^+) = 5{,}6 \times 10^{-10}$, $\log 1{,}34 = 0{,}13$, $\log 1{,}8 = 0{,}26$, $\log 7{,}5 = 0{,}87$.
 
 **Partie A — Couples et constante d’acidité (4 points)**
 
@@ -56,7 +56,7 @@ $$
 K_a = \frac{[CH_3COO^-][H_3O^+]}{[CH_3COOH]}
 $$
 
-(L’eau ne figure pas : solide purifiant.)
+(L’eau, solvant, ne figure pas dans l’expression.)
 
 $$
 pK_a = -\log(1{,}8 \times 10^{-5}) = 5 - \log 1{,}8 = 5 - 0{,}26 = 4{,}75
@@ -74,7 +74,7 @@ $$
 \boxed{pH = -\log(1{,}34 \times 10^{-3}) = 3 - 0{,}13 = 2{,}87 \approx 2{,}9}
 $$
 
-**5.** Le $NH_4Cl$ se dissocie totalement ($NH_4Cl \rightarrow NH_4^+ + Cl^-$) ; l’ion $Cl^-$ est inerte, seuls les $NH_4^+$ (acide faible) agissent :
+**5.** Le $NH_4Cl$ se dissocie totalement ($NH_4Cl \rightarrow NH_4^+ + Cl^-$) ; l’ion $Cl^-$ est indifférent, seuls les ions $NH_4^+$ (acide faible) réagissent avec l’eau :
 
 $$
 NH_4^+ + H_2O \rightleftharpoons NH_3 + H_3O^+
@@ -87,18 +87,18 @@ $$
 $$
 
 $$
-pH = -\log(7{,}5 \times 10^{-6}) = 6 - \log 7{,}5 = 6 - 0{,}87 = 5{,}1
+pH = -\log(7{,}5 \times 10^{-6}) = 6 - \log 7{,}5 = 6 - 0{,}87 = 5{,}13 \approx 5{,}1
 $$
 
-(On peut aussi $= 6 - 0{,}87 \approx 5{,}1$ ; avec $\log 6{,}6 = 0{,}82$ on obtient 5,13 selon l’arrondi — la réponse attendue est $pH \approx 5{,}1$.)
+(L’approximation est justifiée : $[H^+] = 7{,}5 \times 10^{-6} \ll C_0 = 0{,}10$.)
 
-**6.** Le $NH_4Cl$ donne une solution **acide** ($pH \approx 5{,}1 < 7$) : c’est le sel d’une base faible ($NH_3$) et d’un acide fort ($HCl$). L’ion ammonium, acide conjugué de l’ammoniac, cède des protons à l’eau et produit $H_3O^+$, alors que le $Cl^-$, base conjuguée d’un acide fort, est totalement inerte : le bilan est acide.
+**6.** Le $NH_4Cl$ donne une solution **acide** ($pH \approx 5{,}1 < 7$) : c’est le sel d’une base faible ($NH_3$) et d’un acide fort ($HCl$). L’ion ammonium, acide conjugué de l’ammoniac, cède des protons à l’eau et produit $H_3O^+$, alors que le $Cl^-$, base conjuguée d’un acide fort, est indifférent : la solution est acide.
 
 **Partie C**
 
 **7.**
 - **Acides forts** : $HCl$ (ionisation totale).
-- **Acides faibles** : $CH_3COOH$ ($pK_a$ 4,75), $H_2CO_3$ ($pK_a$ 6,4), $H_3PO_4$ ($pK_a$ 2,1 — faible malgré un $pK_a$ proche de 2, car son ionisation reste partielle).
+- **Acides faibles** : $CH_3COOH$ ($pK_a$ 4,75), $H_2CO_3$ ($pK_a$ 6,4), $H_3PO_4$ ($pK_a$ 2,1 : sa réaction avec l’eau reste partielle, c’est un acide faible, quoique plus fort que les deux autres).
 
 **8.** À l’équivalence, toutes les molécules d’acide éthanoïque ont réagi avec la soude : il ne reste que le sel $CH_3COONa$, dont l’ion éthanoate est la base conjuguée d’un acide faible :
 
@@ -106,11 +106,11 @@ $$
 CH_3COO^- + H_2O \rightleftharpoons CH_3COOH + OH^-
 $$
 
-Les $OH^-$ produits rendent la solution **basique** : $pH_{\text{éq}} \approx 8{,}7$ (supérieur à 7). L’indicateur adapté est la **phénolphtaléine** (zone de virage 8 – 10, comprise dans la portion verticale de la courbe). Le bleu de bromothymol (virage ≤ 7,6) aurait déjà trop viré.
+Les $OH^-$ produits rendent la solution **basique** : $pH_{\text{éq}} \approx 8{,}7$ (supérieur à 7). L’indicateur adapté est la **phénolphtaléine** (zone de virage 8 – 10, comprise dans la portion verticale de la courbe). Le bleu de bromothymol (virage 6,0 – 7,6) changerait de couleur avant l’équivalence.
 
-**9.** Le $Cl^-$ est la base conjuguée d’un **acide fort** ($HCl$, $K_a$ très grande) : sa $K_b = K_w/K_a$ est négligeable devant 1, il ne capte aucun proton de l’eau et laisse $[H^+] = [OH^-] = 10^{-7}$ : **il est neutre**. L’ion $CH_3COO^-$ est la base conjuguée d’un **acide faible** ($K_a = 1{,}8 \times 10^{-5}$) : $K_b = 10^{-14}/(1{,}8 \times 10^{-5}) = 5{,}6 \times 10^{-10}$, suffisamment grande pour que l’ion capte des protons de l’eau et libère des $OH^-$ : il **hydrolyse l’eau** et rend la solution basique. C’est bien la **force de l’acide conjugué** qui décide de l’inertie ou de l’hydrolyse de la base.
+**9.** Le $Cl^-$ est la base conjuguée d’un **acide fort** ($HCl$, $K_a$ très grande) : sa $K_b = K_w/K_a$ est négligeable devant 1, il ne capte pas de proton de l’eau et laisse $[H_3O^+] = [OH^-] = 10^{-7}$ mol·L$^{-1}$ : **il est indifférent**. L’ion $CH_3COO^-$ est la base conjuguée d’un **acide faible** ($K_a = 1{,}8 \times 10^{-5}$) : $K_b = 10^{-14}/(1{,}8 \times 10^{-5}) = 5{,}6 \times 10^{-10}$, suffisamment grande pour que l’ion capte des protons de l’eau et libère des $OH^-$ : il **réagit avec l’eau** et rend la solution basique. C’est la **force de l’acide conjugué** qui décide si la base est indifférente ou non.
 
-:::methode Ce que le correcteur attend
+:::methode Points clés
 - Définition exacte du couple et les trois couples ($H_2CO_3/HCO_3^-$, $HCO_3^-/CO_3^{2-}$, $NH_4^+/NH_3$) avec charges correctes.
 - Expression de $K_a$ sans eau au dénominateur et $pK_a = 4{,}75$.
 - $pH = 2{,}9$ pour l’éthanoïque, $pH \approx 5{,}1$ pour le $NH_4Cl$ (calcul $\sqrt{K_aC}$ détaillé).
