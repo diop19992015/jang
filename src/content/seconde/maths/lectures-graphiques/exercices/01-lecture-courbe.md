@@ -48,22 +48,22 @@ $$
 \frac{600}{4}=150 \text{ tonnes par an}.
 $$
 
-**3.** Pour $x=2021,5$, on utilise l’intervalle $[2021\,;2022]$ avec $y_1=1100$ (2021) et $y_2=1250$ (2022) :
+**3.** Pour $x=2021{,}5$, on utilise l’intervalle $[2021\,;2022]$ avec $y_1=1100$ (2021) et $y_2=1250$ (2022) :
 
 $$
-y=1100+\frac{1250-1100}{2022-2021}\times(2021,5-2021)=1100+150\times0,5=1175 \text{ t}.
+y=1100+\frac{1250-1100}{2022-2021}\times(2021{,}5-2021)=1100+150\times0{,}5=1175 \text{ t}.
 $$
 
 L’estimation est de **1 175 tonnes**.
 
-**4.** Pour $x=2022,5$, on utilise l’intervalle $[2022\,;2023]$ avec $y_1=1250$ (2022) et $y_2=1400$ (2023) :
+**4.** Pour $x=2022{,}5$, on utilise l’intervalle $[2022\,;2023]$ avec $y_1=1250$ (2022) et $y_2=1400$ (2023) :
 
 $$
-y=y_1+\frac{y_2-y_1}{x_2-x_1}(x-x_1)=1250+\frac{1400-1250}{2023-2022}\times(2022,5-2022)
+y=y_1+\frac{y_2-y_1}{x_2-x_1}(x-x_1)=1250+\frac{1400-1250}{2023-2022}\times(2022{,}5-2022)
 $$
 
 $$
-y=1250+150\times0,5=1250+75=1325 \text{ t}.
+y=1250+150\times0{,}5=1250+75=1325 \text{ t}.
 $$
 
 L’estimation est de **1 325 tonnes**.

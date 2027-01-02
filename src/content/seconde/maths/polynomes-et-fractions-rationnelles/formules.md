@@ -29,7 +29,7 @@ Si $P(x)=(x-a)Q(x)$, alors $a$ est une **racine** de $P$.
 Pour $ax^2+bx+c$ avec $\Delta=b^2-4ac\geq0$ :
 
 $$
-ax^2+bx+c=a(x-x_1)(x-x_2), \qquad x_{1,2}=\frac{-b\pm\sqrt{\Delta}}{2a}
+ax^2+bx+c=a(x-x_1)(x-x_2), \qquad x_{1{,}2}=\frac{-b\pm\sqrt{\Delta}}{2a}
 $$
 :::
 

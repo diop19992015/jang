@@ -87,4 +87,4 @@ Vérification dans la première équation : $2\times\dfrac{41}{17}+5\times\dfrac
 - la droite $x+y=4$ en **ligne pleine** (car $\leq$) ;
 - l’axe des $x$ ($y=0$) et l’axe des $y$ ($x=0$), également inclus ($\geq$).
 
-Test de l’origine : $0+0=0\leq4$ est vrai, donc la zone inclut l’origine. Avec $x\geq0$ et $y\geq0$, on reste dans le premier quadrant : la solution est le **triangle d’angles $(0\,;0)$, $(4\,;0)$ et $(0\,;4)$**, y compris ses côtés.
+Test de l’origine : $0+0=0\leq4$ est vrai, donc la zone inclut l’origine. Avec $x\geq0$ et $y\geq0$, on reste dans le premier quadrant : la solution est le **triangle de sommets $(0\,;0)$, $(4\,;0)$ et $(0\,;4)$**, y compris ses côtés.

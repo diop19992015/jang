@@ -20,7 +20,7 @@ b) $g(x)=-\dfrac{1}{2}x+4$
 
 a) $A(1\,;4)$ et $B(3\,;10)$
 
-b) $C(-2\,;7)$ et $D(2\,-1)$ *(attention : $D$ a pour coordonnées $(2\,;-1)$)*
+b) $C(-2\,;7)$ et $D(2\,;-1)$
 
 **3.** Un forfait téléphonique coûte 1 000 FCFA par mois puis 25 FCFA par minute appelée.
 
@@ -58,7 +58,7 @@ $$
 
 L’équation est $y=3x+1$. Vérification avec $B$ : $3\times3+1=10$. ✔
 
-b) Attention : $D$ a pour coordonnées $(2\,;-1)$.
+b) Coefficient directeur :
 
 $$
 a=\frac{-1-7}{2-(-2)}=\frac{-8}{4}=-2.

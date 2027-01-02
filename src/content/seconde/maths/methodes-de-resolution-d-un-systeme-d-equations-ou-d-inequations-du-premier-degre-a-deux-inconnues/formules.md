@@ -17,7 +17,7 @@ Pour $\dfrac{a_1}{a_2}=\dfrac{b_1}{b_2}=\dfrac{c_1}{c_2}$ : infinité de solutio
 
 Pour $\dfrac{a_1}{a_2}=\dfrac{b_1}{b_2}\neq\dfrac{c_1}{c_2}$ : aucune solution (droites parallèles).
 
-Sinon : une solution unique.
+Sinon : une solution unique. Autrement dit, le système a une solution unique si et seulement si $a_1b_2-a_2b_1\neq0$ (cette écriture évite de diviser par un coefficient nul).
 :::
 
 :::remarque Vérification
@@ -28,8 +28,10 @@ Quelle que soit la méthode, reporter toujours le couple $(x\,;y)$ obtenu dans l
 
 :::formule Équation de la frontière
 La droite $ax+by=c$ sépare le plan en deux demi-plans :
-- $ax+by\leq c$ : côté contenant le point test qui vérifie l’inégalité ;
-- $ax+by\geq c$ : côté opposé.
+- l’un est l’ensemble des points vérifiant $ax+by\leq c$ ;
+- l’autre est l’ensemble des points vérifiant $ax+by\geq c$.
+
+Un point test (hors de la droite) indique lequel des deux côtés correspond à l’inéquation étudiée.
 :::
 
 | Inéquation | Droite | Inclusion de la droite |

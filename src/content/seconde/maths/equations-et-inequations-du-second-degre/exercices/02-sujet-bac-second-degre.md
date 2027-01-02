@@ -98,7 +98,7 @@ Soit un bénéfice maximal de 2,25, c’est-à-dire **2 250 FCFA** (les valeurs 
 :::remarque Ce que le correcteur attend
 - L’équation issue de la traduction du texte (1 point).
 - La résolution avec $\Delta$ et les deux dimensions (1,5 point).
-- Les relations de Viète correctes (1,5 points).
-- L’inéquation traitée en changeant le signe de $a$ (1,5 points).
+- Les relations de Viète correctes (1,5 point).
+- L’inéquation traitée en changeant le signe de $a$ (1,5 point).
 - L’interprétation économique de l’intervalle (1 point).
 :::

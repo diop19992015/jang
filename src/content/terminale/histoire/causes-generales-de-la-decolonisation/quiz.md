@@ -30,11 +30,11 @@ Pourquoi les États-Unis étaient-ils plutôt favorables à la décolonisation ?
 Quelle date illustre le discrédit moral de la colonisation pendant la Seconde Guerre mondiale ?
 
 - [x] Le massacre de Thiaroye, en décembre 1944, où des tirailleurs réclamant leurs soldes sont tués
-- [ ] Le massacre de Thiaroye, en décembre 1944
+- [ ] La conférence de Brazzaville, en 1944, qui promet des réformes
 - [ ] La conférence de Bandung, en 1955
 - [ ] La signature du pacte de Varsovie, en 1955
 
-> Le **massacre de Thiaroye (décembre 1944)**, où des tirailleurs anciens prisonniers de guerre sont abattus alors qu’ils réclament leurs soldes, symbolise l’inégalité du statut colonial et nourrit les revendications d’après-guerre. Bandung et Varsovie n’ont rien à voir avec ce fait.
+> Le **massacre de Thiaroye (décembre 1944)**, où des tirailleurs anciens prisonniers de guerre sont abattus alors qu’ils réclament leurs soldes, symbolise l’inégalité du statut colonial et nourrit les revendications d’après-guerre. Bandung et Varsovie sont postérieurs à la guerre, et Brazzaville est une conférence de réformes, non un crime colonial.
 
 ## Question
 

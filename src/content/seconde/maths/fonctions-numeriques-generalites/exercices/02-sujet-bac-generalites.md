@@ -90,7 +90,7 @@ f(x)=2 \iff \frac{6}{x^2-4}+1=2 \iff \frac{6}{x^2-4}=1 \iff x^2-4=6 \iff x^2=10
 $$
 
 $$
-x=\sqrt{10} \approx3,16 \quad \text{ou} \quad x=-\sqrt{10}\approx-3,16
+x=\sqrt{10} \approx3{,}16 \quad \text{ou} \quad x=-\sqrt{10}\approx-3{,}16
 $$
 
 La lecture graphique est donc confirmée : les solutions sont $\{-\sqrt{10}\,;\sqrt{10}\}$.

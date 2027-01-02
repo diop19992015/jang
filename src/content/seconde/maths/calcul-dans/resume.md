@@ -29,6 +29,12 @@ source: https://samacours.com/programmes/seconde/mathematiques
 - $\sqrt{72}=6\sqrt{2}$, $\dfrac{1}{\sqrt{3}}=\dfrac{\sqrt{3}}{3}$
 :::
 
+:::formule Puissances
+- $a^m\times a^n=a^{m+n}$, $\dfrac{a^m}{a^n}=a^{m-n}$, $\left(a^m\right)^n=a^{mn}$
+- $a^0=1$, $a^{-n}=\dfrac{1}{a^n}$ ($a\neq0$)
+- Écriture scientifique : $a\times10^n$ avec $1\leq|a|<10$
+:::
+
 :::formule Égalités remarquables
 - $(a+b)^2=a^2+2ab+b^2$
 - $(a-b)^2=a^2-2ab+b^2$

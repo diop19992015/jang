@@ -18,7 +18,7 @@ source: https://samacours.com/programmes/seconde/mathematiques
 L’équation du second degré est au cœur de nombreux exercices : aire maximale, intersection de courbes, optimisation. Le discriminant $\Delta$, la somme et le produit des racines sont des outils attendus par le correcteur dans toutes les séries ; maîtriser le signe d’un trinôme permet aussi de résoudre des inéquations du second degré.
 :::
 
-## Forme canonique et discriminant
+## Discriminant et résolution
 
 :::definition Trinôme du second degré
 Soit $a$, $b$, $c$ des réels avec $a\neq0$ :
@@ -63,7 +63,7 @@ $$
 ax^2+bx+c=a\left(x+\frac{b}{2a}\right)^2-\frac{\Delta}{4a}
 $$
 
-Le parabole a pour sommet $S\left(-\dfrac{b}{2a}\,;-\dfrac{\Delta}{4a}\right)$.
+La parabole a pour sommet $S\left(-\dfrac{b}{2a}\,;-\dfrac{\Delta}{4a}\right)$.
 :::
 
 :::methode Compléter le carré
@@ -107,7 +107,7 @@ Par exemple, $x_1^2+x_2^2=(x_1+x_2)^2-2x_1x_2=16-3=13$.
 :::
 
 :::piege Le signe de la somme
-La somme vaut $-b/a$ (attention au signe moins) et le produit $c/a$. Un oublie de signe sur $-b/a$ est la faute la plus fréquente à ce exercice.
+La somme vaut $-b/a$ (attention au signe moins) et le produit $c/a$. Un oubli de signe sur $-b/a$ est la faute la plus fréquente dans ce type d’exercice.
 :::
 
 ## Signe du trinôme
@@ -155,7 +155,7 @@ Le signe de $P$ s’obtient en multipliant les signes des lignes.
 - **Racine** : valeur de $x$ annulant le trinôme.
 - **Forme canonique** : $a(x-\alpha)^2+\beta$, sommet $(\alpha\,;\beta)$.
 - **Parabole** : courbe représentative d’une fonction du second degré.
-- **Sommets et axes** : le sommet est le point le plus haut ou le plus bas de la courbe.
+- **Sommet et axe de symétrie** : le sommet est le point le plus haut ou le plus bas de la parabole ; l’axe de symétrie est la droite d’équation $x=-\dfrac{b}{2a}$.
 
 ## Ce qu’il faut retenir
 
@@ -163,5 +163,5 @@ Le signe de $P$ s’obtient en multipliant les signes des lignes.
 - Racines : $x=\dfrac{-b\pm\sqrt{\Delta}}{2a}$, avec $a\neq0$.
 - Somme $=-b/a$, produit $=c/a$ (Viète).
 - La forme canonique donne le sommet de la parabole.
-- Signe du trinôme : racines pour $P=0$, signe constant de $a$ entre les racines si $\Delta<0$.
+- Signe du trinôme : signe de $a$ à l’extérieur des racines, signe contraire entre elles ; si $\Delta<0$, signe de $a$ pour tout réel $x$.
 - Toujours vérifier le sens de l’inéquation et les bornes ouvertes ou fermées.

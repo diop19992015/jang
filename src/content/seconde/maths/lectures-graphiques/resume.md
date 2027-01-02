@@ -60,7 +60,7 @@ avec $\dfrac{y_2-y_1}{x_2-x_1}$ le taux d’accroissement constant.
 
 ## Vocabulaire
 
-- **Axe des abscisses** : horizontal (variable expliquée).
+- **Axe des abscisses** : horizontal (variable indépendante).
 - **Axe des ordonnées** : vertical (variable étudiée).
 - **Histogramme** : rectangles proportionnels aux fréquences.
 - **Courbe lissée** : évolution continue entre points mesurés.

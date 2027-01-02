@@ -55,7 +55,7 @@ $x=x_0$ : pas de coefficient directeur, la droite n’est pas la courbe d’une 
 
 :::erreur Les erreurs qui coûtent des points
 1. Oublier de soustraire $ax_A$ pour trouver $b$.
-2. Changer le sens de l’inéquation quand $a$ est négatif.
+2. Oublier de changer le sens de l’inéquation quand on divise par $a$ négatif.
 3. Utiliser la mauvaise formule d’une fonction par morceaux.
 4. Appliquer $y=ax+b$ à une droite verticale ($x=x_0$).
 5. Confondre $f(x)=ax+b$ et $a(x+b)$.

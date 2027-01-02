@@ -125,6 +125,7 @@ P_J = RI^{2} = UI = \frac{U^{2}}{R}
 $$
 :::
 
+:::remarque Une dépendance au carré
 La puissance dissipée dans une résistance est proportionnelle au **carré** de l’intensité : doubler $I$ quadruple la chaleur.
 :::
 

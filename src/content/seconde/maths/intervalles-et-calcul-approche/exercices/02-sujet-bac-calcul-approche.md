@@ -20,7 +20,7 @@ indices:
 
 3. Encadrer $\sqrt{40}$ par deux entiers consécutifs.
 
-4. On donne $6,3<\sqrt{40}<6,4$.
+4. On donne $6{,}3<\sqrt{40}<6{,}4$.
    a) Encadrer $\sqrt{40}+3$ puis en déduire une valeur approchée à une décimale près.
    b) Encadrer $2\sqrt{40}$.
 
@@ -67,30 +67,30 @@ $$
 6<\sqrt{40}<7.
 $$
 
-**4.** a) En ajoutant $3$ aux trois termes de $6,3<\sqrt{40}<6,4$ :
+**4.** a) En ajoutant $3$ aux trois termes de $6{,}3<\sqrt{40}<6{,}4$ :
 
 $$
-9,3<\sqrt{40}+3<9,4.
+9{,}3<\sqrt{40}+3<9{,}4.
 $$
 
-Une valeur approchée à une décimale près est donc $\sqrt{40}+3\approx9,3$ ou $9,4$ (au plus proche : $9,4$, car $\sqrt{40}\approx6,32$).
+Une valeur approchée à une décimale près est donc $\sqrt{40}+3\approx9{,}3$ ou $9{,}4$ (au plus proche : $9{,}4$, car $\sqrt{40}\approx6{,}32$).
 
 b) En multipliant par $2$ (nombre positif, le sens est conservé) :
 
 $$
-12,6<2\sqrt{40}<12,8.
+12{,}6<2\sqrt{40}<12{,}8.
 $$
 
 **5.** Le côté du carré vaut $\sqrt{40}$ m, donc d’après l’encadrement donné :
 
 $$
-6,3<\sqrt{40}<6,4.
+6{,}3<\sqrt{40}<6{,}4.
 $$
 
 Le côté est compris entre **6,3 m et 6,4 m**. Le périmètre $P=4\times\sqrt{40}$ vérifie :
 
 $$
-4\times6,3<P<4\times6,4 \iff 25,2\text{ m}<P<25,6\text{ m}.
+4\times6{,}3<P<4\times6{,}4 \iff 25{,}2\text{ m}<P<25{,}6\text{ m}.
 $$
 
 Il faut donc prévoir environ **25,4 m de câble** (au plus proche), en prévoyant une petite marge.
@@ -108,7 +108,7 @@ $f$ est continue et $f(1)\times f(2)=-2<0$ : les signes sont opposés, donc il e
 b) Milieu de $[1\,;2]$ :
 
 $$
-m=\frac{1+2}{2}=1{,}5, \qquad f(1{,}5)=2,25-3=-0,75<0.
+m=\frac{1+2}{2}=1{,}5, \qquad f(1{,}5)=2{,}25-3=-0{,}75<0.
 $$
 
 Or $f(1)=-2<0$ et $f(1{,}5)<0$ : mêmes signes. En revanche $f(1{,}5)<0<f(2)$ : signes opposés entre $1{,}5$ et $2$. La solution est donc dans :
@@ -120,16 +120,16 @@ $$
 c) Milieu du nouvel intervalle :
 
 $$
-m'=\frac{1{,}5+2}{2}=1{,}75, \qquad f(1{,}75)=3,0625-3=0,0625>0.
+m'=\frac{1{,}5+2}{2}=1{,}75, \qquad f(1{,}75)=3{,}0625-3=0{,}0625>0.
 $$
 
-Comme $f(1{,}5)=-0,75<0$ et $f(1{,}75)>0$, les signes sont opposés sur $[1{,}5\,;1{,}75]$ : la solution est dans :
+Comme $f(1{,}5)=-0{,}75<0$ et $f(1{,}75)>0$, les signes sont opposés sur $[1{,}5\,;1{,}75]$ : la solution est dans :
 
 $$
 [1{,}5\,;1{,}75].
 $$
 
-L’intervalle a été divisé par 2 à chaque itération : la précision est maintenant $0,25$ sur $[1\,;2]$, et on peut continuer jusqu’à la précision demandée (par exemple 7 itérations pour $0,01$ près).
+L’intervalle a été divisé par 2 à chaque itération : la précision est maintenant $0{,}25$ sur $[1\,;2]$, et on peut continuer jusqu’à la précision demandée (par exemple 7 itérations pour $0{,}01$ près).
 
 :::remarque Ce que le correcteur attend
 - Centre et rayon avec formules et vérification (1 point).

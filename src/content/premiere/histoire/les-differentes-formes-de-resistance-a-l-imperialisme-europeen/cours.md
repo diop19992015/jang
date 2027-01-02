@@ -75,7 +75,7 @@ Ne dis jamais que la résistance armée a « échoué donc n’a servi à rien �
 :::
 
 :::exemple Les confréries au Sénégal
-Les **confréries** (Tijaniyya, Mourides fondés par **Cheikh Ahmadou Bamba**) sont à la fois spiritualité et organisation : elles maintiennent la cohésion sociale, l’éducation et le droit propres, malgré l’administration coloniale — la **dévotion** et les **tirages du chapelet** deviennent des marqueurs d’identité. Cheikh Ahmadou Bamba (1853-1927) incarne la résistance **spirituelle** : exil à Gabon (1895-1902), puis œuvre d’éducation.
+Les **confréries** (Tijaniyya, Mourides fondés par **Cheikh Ahmadou Bamba**) sont à la fois spiritualité et organisation : elles maintiennent la cohésion sociale, l’éducation et le droit propres, malgré l’administration coloniale — la **prière**, l’**enseignement coranique** et le **travail** deviennent des marqueurs d’identité. Cheikh Ahmadou Bamba (1853-1927) incarne la résistance **spirituelle** : exil au Gabon (1895-1902), puis en Mauritanie (1903-1907), résidence surveillée au Sénégal jusqu’à sa mort à Diourbel, où il poursuit son œuvre d’éducation.
 :::
 
 :::remarque Une résistance sans armes

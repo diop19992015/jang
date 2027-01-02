@@ -45,7 +45,7 @@ Des tomates se vendent au même prix partout au marché :
 | --- | --- | --- | --- |
 | Prix (FCFA) | 1000 | 2500 | 3750 |
 
-Le quotient vaut $1000/2=500$ FCFA/kg : c’est une proportionnalité, de coefficient $k=500$ FCFA/kg. Le prix de 7,5 kg est donc $7,5\times500=3750$ FCFA.
+Le quotient vaut $1000/2=500$ FCFA/kg : c’est une proportionnalité, de coefficient $k=500$ FCFA/kg. Le prix de 7,5 kg est donc $7{,}5\times500=3750$ FCFA.
 :::
 
 :::erreur Attention
@@ -55,12 +55,11 @@ Un tableau n’est pas toujours proportionnel ! Si le quotient varie (par exempl
 ## Pourcentages
 
 :::definition Pourcentage
-Le pourcentage d’une quantité est le quotient par 100. « $t\,\%$ de $A$ » vaut :
+Un pourcentage est une proportion exprimée sur 100. « $t\,\%$ de $A$ » vaut :
 
 $$
 \frac{t}{100}\times A
 $$
-
 :::
 
 :::formule Augmentation et diminution
@@ -79,14 +78,14 @@ $$
 Un sac de riz à 12 000 FCFA est soldé de 15 % :
 
 $$
-P=12000\times\left(1-\frac{15}{100}\right)=12000\times0,85=10200 \text{ FCFA}.
+P=12000\times\left(1-\frac{15}{100}\right)=12000\times0{,}85=10200 \text{ FCFA}.
 $$
 
-L’augmentation de prix de l’essence de 10 % sur 950 FCFA donne $950\times1,10=1045$ FCFA.
+L’augmentation de prix de l’essence de 10 % sur 950 FCFA donne $950\times1{,}10=1045$ FCFA.
 :::
 
 :::piege Le piège du retour à la base
-Un produit augmente de 20 % puis diminue de 20 % : il ne revient pas au prix initial ! $100\times1,2=120$ puis $120\times0,8=96$ : on perd 2 % par rapport au départ. La variation n’est jamais symétrique.
+Un produit augmente de 20 % puis diminue de 20 % : il ne revient pas au prix initial ! $100\times1{,}2=120$ puis $120\times0{,}8=96$ : on perd 4 % par rapport au départ. La variation n’est jamais symétrique.
 :::
 
 ## Échelles
@@ -138,7 +137,7 @@ $$
 Un bus roule à 80 km/h pendant 2 h 30 :
 
 $$
-d=80\times2,5=200 \text{ km}.
+d=80\times2{,}5=200 \text{ km}.
 $$
 
 La distance Dakar–Mbour étant d’environ 85 km, ce bus dépasse largement la ville : attention aux unités et au temps exprimé en heures décimales ($2\text{ h }30=2{,}5$ h).
@@ -161,5 +160,5 @@ Ne pas convertir les unités est l’erreur la plus fréquente : 2 h 30 n’est 
 - Proportionnalité = quotient constant ; sinon, règle du troisième terme interdite.
 - Augmentation de $t\,\%$ : multiplier par $1+t/100$ ; diminution : par $1-t/100$.
 - Une hausse suivie de la même baisse ne ramène pas à la valeur initiale.
-- Échelle $1:n$ : multiplier la longueur réelle par $n$ pour obtenir la longueur sur la carte.
+- Échelle $1:n$ : diviser la longueur réelle par $n$ pour obtenir la longueur sur la carte (et multiplier par $n$ pour revenir au réel).
 - Mouvement uniforme : $d=v\times t$, avec des unités cohérentes.

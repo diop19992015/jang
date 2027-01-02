@@ -49,8 +49,9 @@ Une résistance armée s’appuie sur une identité culturelle ; la résistance 
 | Étape | Date | Signification |
 | --- | --- | --- |
 | Fondation du **Muridiyya** | années 1880 | confrérie de l’érudition et du travail |
-| **Exil** à Gabon | 1895-1902 | sanction coloniale, devenu légende |
-| Retour et œuvre d’**éducation** | 1902-1927 | écoles, travaux, **thiaroye** |
+| **Exil** au Gabon | 1895-1902 | sanction coloniale, devenu légende |
+| Nouvel exil en **Mauritanie** | 1903-1907 | l’administration craint toujours son influence |
+| Résidence surveillée, puis **Diourbel** | 1907-1927 | Thiéyène (Djolof), puis Diourbel à partir de 1912 : écoles, travail des champs, expansion du mouridisme |
 :::
 
 :::remarque Une résistance sans fusil

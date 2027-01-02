@@ -3,7 +3,8 @@
 :::formule Choix de la représentation
 | Données | Représentation adaptée |
 | --- | --- |
-| Effectifs par catégorie | Histogramme, diagramme en bâtons |
+| Effectifs par valeur (caractère discret) | Diagramme en bâtons |
+| Effectifs par classes (caractère continu) | Histogramme |
 | Parts d’un ensemble | Diagramme circulaire (en %) |
 | Évolution dans le temps | Courbe |
 | Comparaison de grandeurs | Diagramme en bâtons |

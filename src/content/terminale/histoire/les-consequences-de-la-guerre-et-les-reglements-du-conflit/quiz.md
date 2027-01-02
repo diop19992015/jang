@@ -166,7 +166,7 @@ Que se passe-t-il au camp de Thiaroye, en décembre 1944 ?
 - [ ] La signature de l'indépendance du Sénégal
 - [ ] Le débarquement des Alliés en Afrique
 
-> Ce massacre symbolise l'injustice du système colonial.
+> Le 1er décembre 1944, des tirailleurs rapatriés, anciens prisonniers de guerre, sont abattus alors qu'ils réclament leurs soldes (35 morts selon le bilan officiel, sans doute bien davantage). Ce massacre, reconnu par la France en 2024, symbolise l'injustice du système colonial.
 
 ## Question
 

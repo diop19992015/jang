@@ -43,7 +43,7 @@ $$
 b) Pour 12,5 kg :
 
 $$
-12,5\times600=7500 \text{ FCFA}.
+12{,}5\times600=7500 \text{ FCFA}.
 $$
 
 c) Pour 7 200 FCFA :
@@ -55,13 +55,13 @@ $$
 **2.** a) Baisse de 12 % : on multiplie par $1-0{,}12=0{,}88$ :
 
 $$
-V_1=350000\times0,88=308000 \text{ FCFA}.
+V_1=350000\times0{,}88=308000 \text{ FCFA}.
 $$
 
 b) Seconde baisse de 10 % sur 308 000 FCFA :
 
 $$
-V_2=308000\times0,90=277200 \text{ FCFA}.
+V_2=308000\times0{,}90=277200 \text{ FCFA}.
 $$
 
 La perte totale est $350000-277200=72800$ FCFA, soit 20,8 % du prix initial (et non 22 %).
@@ -75,7 +75,7 @@ $$
 b) L’échelle est le rapport longueur carte / longueur réelle :
 
 $$
-\frac{5,6}{28\,000\,000}=\frac{1}{5\,000\,000}.
+\frac{5{,}6}{28\,000\,000}=\frac{1}{5\,000\,000}.
 $$
 
 L’échelle est donc 1:5 000 000 (1 cm sur la carte = 50 km).

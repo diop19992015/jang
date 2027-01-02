@@ -66,6 +66,6 @@ Toujours vérifier d’abord à quel intervalle appartient $x$, puis appliquer l
 | Résoudre $f(x)>k$ | valeurs de $x$ où la droite est au-dessus de l’horizontale |
 | Résoudre $f(x)<k$ | valeurs de $x$ où la droite est en dessous |
 
-:::remarque Sens de l’inequality
-Si $a>0$, $f$ est croissante : $f(x)>k \iff x>x_0$. Si $a<0$, $f$ est décroissante : $f(x)>k \iff x<x_0$.
+:::remarque Sens de l’inégalité
+Soit $x_0$ la solution de $f(x)=k$. Si $a>0$, $f$ est croissante : $f(x)>k \iff x>x_0$. Si $a<0$, $f$ est décroissante : $f(x)>k \iff x<x_0$.
 :::

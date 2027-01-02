@@ -34,7 +34,7 @@ Quelle forme de résistance représente Cheikh Ahmadou Bamba ?
 - [ ] La résistance passive uniquement, par le refus de payer
 - [ ] Aucune : il a collaboré avec l’administration
 
-> **Ahmadou Bamba** (1853-1927) résiste par l’éducation, la dévotion et la fondation de la confrérie **Muridiyya** : exilé à Gabon de 1895 à 1902, il incarne la résistance **culturelle**.
+> **Ahmadou Bamba** (1853-1927) résiste par l’éducation, la dévotion et la fondation de la confrérie **Muridiyya** : exilé au Gabon de 1895 à 1902, il incarne la résistance **culturelle**.
 
 ## Question
 

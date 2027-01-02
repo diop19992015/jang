@@ -27,7 +27,7 @@ Un client commande $x$ kilomètres de livraison pour $c$ colis.
 **Partie B — Étude graphique**
 
 4. Pour $c=4$, écrire $C$ en fonction de $x$ et donner son coefficient directeur avec son unité.
-5. Déterminer l’équation de la droite passant par les points $P(0\,;6200)$ et $Q(20\,;12200)$, où $P$ et $Q$ représentent le coût pour $c=4$ selon $x$.
+5. Vérifier que les points $P(0\,;5800)$ et $Q(20\,;11800)$ représentent le coût pour $c=4$, puis retrouver l’équation de la droite $(PQ)$ à partir de ces deux points.
 6. Un client dispose d’un budget maximum de 20 000 FCFA pour $c=4$. Quelle distance maximale peut-il se faire livrer ?
 
 ## Solution
@@ -72,19 +72,21 @@ $$
 
 Le coefficient directeur est $a=300$ **FCFA par kilomètre** : c’est le coût kilométrique, indépendant du nombre de colis (qui est pris en compte dans l’ordonnée à l’origine).
 
-**5.** Coefficient directeur :
+**5.** Vérification : $C(0)=5800$ et $C(20)=5800+300\times20=11800$, donc $P$ et $Q$ sont bien sur la courbe de $C$.
+
+Coefficient directeur :
 
 $$
-a=\frac{12200-6200}{20-0}=\frac{6000}{20}=300.
+a=\frac{11800-5800}{20-0}=\frac{6000}{20}=300.
 $$
 
-Or $b$ est l’ordonnée à l’origine, lue directement au point $P$ : $b=6200$.
+Or $b$ est l’ordonnée à l’origine, lue directement au point $P$ : $b=5800$.
 
 $$
-y=300x+6200.
+y=300x+5800.
 $$
 
-Vérification avec $Q$ : $300\times20+6200=6000+6200=12200$. ✔
+On retrouve bien l’expression de la question 4.
 
 **6.** On résout $C(x)\leq20000$ avec $c=4$ :
 
@@ -92,12 +94,12 @@ $$
 5800+300x\leq20000 \iff 300x\leq14200 \iff x\leq\frac{14200}{300}\approx47{,}33.
 $$
 
-Comme la distance doit être positive et que l’on ne livre pas une fraction de kilomètre au-delà du budget, la distance maximale est **47 km** (avec un budget résiduel de $20000-5800-300\times47=100$ FCFA).
+Si la distance est facturée au kilomètre entier, la distance maximale est **47 km** (avec un budget résiduel de $20000-5800-300\times47=100$ FCFA).
 
 :::remarque Ce que le correcteur attend
 - L’expression du coût avec les trois composantes (1 point).
 - Les calculs numériques justifiés avec l’unité FCFA (1,5 point).
 - L’expression de $C$ comme fonction d’une seule variable (1 point).
 - L’équation de droite obtenue par $a$ puis $b$ (1 point).
-- La résolution de l’inéquation avec la conclusion dans le contexte (1,5 points).
+- La résolution de l’inéquation avec la conclusion dans le contexte (1,5 point).
 :::

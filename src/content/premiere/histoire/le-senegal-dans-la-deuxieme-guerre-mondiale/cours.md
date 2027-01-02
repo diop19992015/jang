@@ -96,7 +96,7 @@ Le Sénégal n’est ni « libre dès 1940 » ni « vichyste jusqu’en 1944 » 
 | --- | --- | --- |
 | **1943-1945** | les tirailleurs de l’AOF combattent dans l’armée de la Libération | Italie (1943-1944), débarquement de Provence (août 1944) |
 | **janv.-févr. 1944** | conférence de **Brazzaville** | promesses de réformes, mais refus de toute idée d’autonomie |
-| **1er décembre 1944** | massacre de **Thiaroye** | des tirailleurs rapatriés qui réclament leur solde sont tués par l’armée française |
+| **1er décembre 1944** | massacre de **Thiaroye** | des tirailleurs rapatriés qui réclament leur solde sont tués par l’armée française : 35 morts selon le bilan officiel, sans doute bien davantage ; la France a reconnu le massacre en 2024 |
 | **1945** | victoire des Alliés ; Lamine Guèye et Senghor élus députés | les Africains entrent à l’Assemblée constituante |
 | **11 avril 1946** | loi **Houphouët-Boigny** | abolition du travail forcé |
 | **7 mai 1946** | **loi Lamine Guèye** | **citoyenneté** française pour tous les ressortissants de l’outre-mer |

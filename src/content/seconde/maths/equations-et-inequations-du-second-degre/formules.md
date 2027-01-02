@@ -51,7 +51,7 @@ $$
 | --- | --- |
 | Sommet $S$ | $\left(-\dfrac{b}{2a}\,;-\dfrac{\Delta}{4a}\right)$ |
 | Axe de symétrie | $x=-\dfrac{b}{2a}$ |
-| Point de croisement $y$ | $c$ (si $b$ et $c$ dans $ax^2+bx+c$) |
+| Intersection avec l’axe des ordonnées | $(0\,;c)$ |
 
 :::remarque Orientation
 Si $a>0$, la parabole est tournée vers le haut (sommet = minimum). Si $a<0$, elle est tournée vers le bas (sommet = maximum).

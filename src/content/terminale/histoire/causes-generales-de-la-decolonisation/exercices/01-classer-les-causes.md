@@ -32,7 +32,7 @@ h) L’effet d’entraînement de l’indépendance de l’Inde (1947)
 | Causes internes (colonisés) | Causes externes (métropoles et monde) |
 | --- | --- |
 | a) BDS créé par Senghor en **1948** (parti nationaliste) | b) Ruine matérielle de l’Europe en **1945** |
-| c) Massacre de **Thiaroye**, déc. 1944 (révolte des tirailleurs) | d) Pression des **États-Unis** (ouverture des marchés, droit des peuples) |
+| c) Massacre de **Thiaroye**, déc. 1944 (tirailleurs réclamant leurs soldes) | d) Pression des **États-Unis** (ouverture des marchés, droit des peuples) |
 | e) Idées de **1789** enseignées dans les écoles coloniales | f) **Charte de l’ONU** (1945), droit des peuples à disposer d’eux-mêmes |
 | g) Grève des cheminots du **Dakar-Niger** (1947-1948) | h) Effet d’entraînement de l’**Inde** (1947) |
 

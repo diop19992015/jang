@@ -46,7 +46,7 @@ $ax+by\leq c$ (ou $\geq$, $<$, $>$) définit un **demi-plan** délimité par la 
 
 :::erreur Les erreurs qui coûtent des points
 1. Oublier de reporter la valeur trouvée dans l’autre équation.
-2. Signe de la ligne : oublier la ligne pointillée pour $<$ ou $>$.
+2. Nature de la ligne : oublier la ligne pointillée pour $<$ ou $>$.
 3. Choisir un point test situé sur la droite.
 4. Conclure « pas de solution » sans dire que les droites sont parallèles.
 5. Interpréter graphiquement sans confirmer par le calcul quand la lecture n’est pas exacte.

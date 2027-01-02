@@ -65,10 +65,10 @@ $\dfrac{1}{\sqrt{2}}=\dfrac{\sqrt{2}}{2}$ et $\dfrac{3}{\sqrt{5}}=\dfrac{3\sqrt{
 | $[a\,;b]$ | $a\leq x\leq b$ | bornes incluses |
 | $]a\,;b[$ | $a<x<b$ | bornes exclues |
 | $[a\,;+\infty[$ | $x\geq a$ | crochet côté $a$ |
-| $]-\infty\,;b[$ | $x<b$ | parenthèse côté $-\infty$ |
+| $]-\infty\,;b[$ | $x<b$ | crochet ouvert côté $-\infty$ |
 
 :::remarque Lecture
-$]-\infty\,;a]$ signifie « tous les réels inférieurs ou égaux à $a$ ». L’infini est toujours accompagné d’une parenthèse, jamais d’un crochet.
+$]-\infty\,;a]$ signifie « tous les réels inférieurs ou égaux à $a$ ». Du côté de l’infini, le crochet est toujours ouvert (tourné vers l’extérieur), car l’infini n’est pas un nombre et n’est jamais atteint.
 :::
 
 ## Équations et inéquations du premier degré

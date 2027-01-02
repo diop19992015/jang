@@ -35,7 +35,7 @@ $$
 avec $a$ et $b$ réels. Le nombre $a$ est le **coefficient directeur** (ou taux d’accroissement) et $b$ l’**ordonnée à l’origine**. Si $b=0$, la fonction est linéaire.
 :::
 
-:::exemple Une location de taxi à Dakar
+:::exemple Une course de taxi à Dakar
 Le tarif d’un taxi est de 500 FCFA de prise en charge puis 200 FCFA par kilomètre :
 
 $$
@@ -46,7 +46,7 @@ Ici $a=200$ FCFA/km et $b=500$ FCFA. Pour 8 km : $C(8)=200\times8+500=2100$ FCFA
 :::
 
 :::erreur Attention
-Une fonction affine n’est pas forcément une droite passant par l’origine : c’est le cas seulement si $b=0$. De plus, $f(x)=ax+b$ n’est pas $a(x+b)$ : la distributivité se fait entre $a$ et chaque terme.
+Une fonction affine n’est pas forcément une droite passant par l’origine : c’est le cas seulement si $b=0$. De plus, $ax+b$ n’est pas $a(x+b)$ : en développant, $a(x+b)=ax+ab$.
 :::
 
 ## Taux d’accroissement
@@ -79,10 +79,9 @@ $$
 
 :::definition Fonction affine par intervalles
 Une fonction définie par plusieurs formules selon les intervalles est une fonction **affine par morceaux**. Chaque morceau est étudié séparément.
-
 :::
 
-:::exemple Un tarif électricité (contexte sénégalais)
+:::exemple Un tarif d’eau par tranches (exemple fictif)
 Pour une facture d’eau à Dakar, on pourrait modéliser :
 
 $$
@@ -136,8 +135,8 @@ L’équation est $y=2x+1$.
 | Forme | Écriture | Usage |
 | --- | --- | --- |
 | Explicitée | $y=ax+b$ | lire directement $a$ et $b$ |
-| Factorisée | $y=a(x-x_0)+y_0$ | point et coefficient directeur |
-| Implicite | $Ax+By+C=0$ | étude de positions relatives |
+| Par un point | $y=a(x-x_0)+y_0$ | un point $(x_0\,;y_0)$ et le coefficient directeur |
+| Cartésienne | $Ax+By+C=0$ | convient à toutes les droites, verticales comprises |
 :::
 
 :::piege Droite verticale

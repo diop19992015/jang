@@ -66,6 +66,24 @@ Exemple : $\sqrt{72}=\sqrt{36\times 2}=6\sqrt{2}$ et $\dfrac{1}{\sqrt{3}}=\dfrac
 On a $\sqrt{a+b}\neq\sqrt{a}+\sqrt{b}$ en général. Ainsi $\sqrt{9+16}=\sqrt{25}=5$, alors que $\sqrt{9}+\sqrt{16}=3+4=7$. Les racines ne se distribuent pas sur les sommes.
 :::
 
+## Puissances
+
+:::formule Règles de calcul sur les puissances
+Pour tous réels $a$ et $b$ non nuls et tous entiers relatifs $m$ et $n$ :
+- $a^m\times a^n=a^{m+n}$ et $\dfrac{a^m}{a^n}=a^{m-n}$
+- $\left(a^m\right)^n=a^{mn}$
+- $(ab)^n=a^nb^n$ et $\left(\dfrac{a}{b}\right)^n=\dfrac{a^n}{b^n}$
+- $a^0=1$ et $a^{-n}=\dfrac{1}{a^n}$
+:::
+
+:::exemple Écriture scientifique
+Tout nombre décimal non nul s’écrit $a\times10^n$ avec $1\leq |a|<10$ et $n$ entier relatif. Ainsi $0{,}00052=5{,}2\times10^{-4}$ et $\dfrac{6\times10^{5}}{3\times10^{-2}}=2\times10^{7}$.
+:::
+
+:::piege Puissance d’une somme
+$(a+b)^2\neq a^2+b^2$ et $2^3\times 2^4=2^7$ (et non $2^{12}$ ni $4^7$) : on additionne les exposants d’une même base, on ne les multiplie pas.
+:::
+
 ## Égalités remarquables, développer, factoriser
 
 :::formule Les trois égalités remarquables
@@ -119,7 +137,7 @@ $x-3=5$ ou $x-3=-5$, donc $x=8$ ou $x=-2$.
 :::
 
 :::erreur Attention
-$]-\infty\,;a]$ s’écrit avec un crochet fermé vers $a$ et une parenthèse vers $-\infty$ : l’infini n’est jamais atteint, donc toujours parenthèse. Ne confonds pas $[a\,;b[$ et $]a\,;b]$.
+$]-\infty\,;a]$ s’écrit avec un crochet fermé vers $a$ (borne incluse) et un crochet **ouvert** du côté de $-\infty$ : l’infini n’est jamais atteint, donc le crochet est toujours tourné vers l’extérieur. Ne confonds pas $[a\,;b[$ et $]a\,;b]$.
 :::
 
 ## Équations du premier degré à une inconnue
@@ -185,6 +203,7 @@ La solution est l’intervalle $[-3\,;4]$.
 
 - Les fractions : même dénominateur pour additionner, inverse pour diviser.
 - Les radicaux : $\sqrt{a^2}=|a|$, et $\sqrt{a+b}\neq\sqrt{a}+\sqrt{b}$.
+- Les puissances : $a^m\times a^n=a^{m+n}$, $a^{-n}=\dfrac{1}{a^n}$, écriture scientifique $a\times10^n$ avec $1\leq|a|<10$.
 - Les trois égalités remarquables sont la base du développement et de la factorisation.
 - La valeur absolue donne deux cas à traiter, ou un encadrement.
 - Une équation du premier degré a une unique solution ; une inéquation a une solution en intervalle.

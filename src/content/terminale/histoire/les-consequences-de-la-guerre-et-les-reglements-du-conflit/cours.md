@@ -146,7 +146,7 @@ Churchill (Fulton, mars 1946) : « de Stettin à Trieste, un rideau de fer est d
 ## Le Sénégal et l’Afrique au bilan de 1945
 
 - Des **dizaines de milliers de Sénégalais et d’Africains de l’AOF** ont combattu comme **tirailleurs sénégalais** en France, en Italie, en Allemagne, en Birmanie : le Sénégal a payé un lourd tribut humain.
-- En **décembre 1944**, au camp de **Thiaroye** (près de Dakar), des tirailleurs anciens prisonniers de guerre, réclamant leurs soldes, sont **massacrés** par les tirailleurs commandés par la France : l’événement révèle l’inégalité du statut colonial.
+- En **décembre 1944**, au camp de **Thiaroye** (près de Dakar), des tirailleurs anciens prisonniers de guerre, réclamant leurs soldes, sont **massacrés** le 1er décembre par des troupes sous commandement français (35 morts selon le bilan officiel, sans doute bien davantage ; la France a reconnu le massacre en 2024) : l’événement révèle l’inégalité du statut colonial.
 - Le bilan moral de la guerre nourrit les **revendications politiques** : conférence de **Brazzaville** (janvier 1944), abolition du code de l’indigénat (1946), **loi Lamine Guèye** (7 mai 1946), abolition du travail forcé (11 avril 1946).
 
 :::remarque Lien avec le programme

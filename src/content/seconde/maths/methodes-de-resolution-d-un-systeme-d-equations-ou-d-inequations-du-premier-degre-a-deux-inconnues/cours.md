@@ -67,7 +67,7 @@ Solution : $(2\,;3)$.
 :::
 
 :::erreur Attention
-Une seule solution possible : si après élimination on obtient une égalité fausse ($0=5$), le système est **incompatible** (aucune solution). Si on obtient $0=0$, le système a une infinité de solutions (les deux équations sont proportionnelles).
+Un système n’a pas toujours une solution unique : si après élimination on obtient une égalité fausse ($0=5$), le système est **incompatible** (aucune solution). Si on obtient $0=0$, le système a une infinité de solutions (les deux équations sont proportionnelles).
 :::
 
 ## Méthode graphique
@@ -121,7 +121,7 @@ $$
 \begin{cases} x\geq 0 \\ y\geq 0 \\ x+y\leq 5 \end{cases}
 $$
 
-La région est le triangle d’angles $(0\,;0)$, $(5\,;0)$ et $(0\,;5)$, compris dans le premier quadrant.
+La région est le triangle de sommets $(0\,;0)$, $(5\,;0)$ et $(0\,;5)$, côtés compris, situé dans le premier quadrant.
 :::
 
 ## Vocabulaire du chapitre

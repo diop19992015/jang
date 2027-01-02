@@ -50,8 +50,8 @@ Au Sénégal : **Lamine Guèye** (député en 1945, loi du 7 mai 1946), **Léopo
 Les peuples colonisés ont combattu **pour** les métropoles pendant les deux guerres mondiales :
 
 - les **tirailleurs sénégalais** en 1914-1918 et 1939-1945 (Ypres, Verdun, campagne d’Italie, débarquement de Provence) ;
-- **Thiaroye, décembre 1944** : massacre de tirailleurs réclamant leurs soldes ;
-- en Asie, les soldats japonais ont armé des mouvements de libération (birmanie, Indonésie).
+- **Thiaroye, 1er décembre 1944** : massacre de tirailleurs réclamant leurs soldes (35 morts selon le bilan officiel, sans doute bien davantage ; reconnu par la France en 2024) ;
+- en Asie, les Japonais ont armé des mouvements de libération (Birmanie, Indonésie).
 
 En revenant, les combattants refusent d’être traités comme des « sujets » : **« nous avons versé notre sang pour la liberté, nous voulons la liberté chez nous. »**
 

@@ -29,7 +29,7 @@ Les statistiques figurent presque chaque année au BAC, sous forme de tableau à
 :::
 
 :::exemple Effectifs et fréquences
-Sur 40 élèves, 12 ont une note de 12 : $f=12/40=0,3$, soit 30 %.
+Sur 40 élèves, 12 ont une note de 12 : $f=12/40=0{,}3$, soit 30 %.
 :::
 
 :::erreur Attention
@@ -55,7 +55,7 @@ Notes : 8, 10, 12, 12, 14, 14, 15, 18 (déjà ordonnées, $N=8$).
 
 - Mode : 12 et 14 (effectif 2 chacune) ;
 - Médiane : position $(8+1)/2=4{,}5$ → $\dfrac{12+14}{2}=13$ ;
-- Moyenne : $\dfrac{8+10+12+12+14+14+15+18}{8}=\dfrac{103}{8}=12,875$.
+- Moyenne : $\dfrac{8+10+12+12+14+14+15+18}{8}=\dfrac{103}{8}=12{,}875$.
 :::
 
 :::formule Quartiles et étendue

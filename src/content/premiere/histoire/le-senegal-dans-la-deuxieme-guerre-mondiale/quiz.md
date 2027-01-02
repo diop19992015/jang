@@ -56,7 +56,7 @@ Que se passe-t-il à Thiaroye le 1er décembre 1944 ?
 - [x] Des tirailleurs rapatriés qui réclament leur solde sont massacrés par l’armée française
 - [ ] La proclamation de l’indépendance
 
-> Au camp de **Thiaroye**, près de Dakar, des tirailleurs anciens prisonniers de guerre, rapatriés de France, réclament le paiement de leur solde et de leurs primes. Le **1er décembre 1944**, l’armée française ouvre le feu : des dizaines de soldats sont tués. Le massacre devient un symbole de l’injustice coloniale.
+> Au camp de **Thiaroye**, près de Dakar, des tirailleurs anciens prisonniers de guerre, rapatriés de France, réclament le paiement de leur solde et de leurs primes. Le **1er décembre 1944**, l’armée française ouvre le feu : 35 morts selon le bilan officiel, sans doute bien davantage. Le massacre, reconnu par la France en 2024, devient un symbole de l’injustice coloniale.
 
 ## Question
 
@@ -100,7 +100,7 @@ Que réclament les tirailleurs rapatriés au camp de Thiaroye en 1944 ?
 - [ ] De nouvelles armes
 - [ ] Un retour en Europe
 
-> Leur révolte est réprimée dans le sang le 1er décembre 1944.
+> Anciens prisonniers de guerre, ils réclament ce qui leur est dû. Leur protestation est réprimée dans le sang le 1er décembre 1944.
 
 ## Question
 

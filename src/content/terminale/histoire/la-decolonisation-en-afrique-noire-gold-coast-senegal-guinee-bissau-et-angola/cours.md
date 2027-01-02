@@ -73,7 +73,7 @@ C’est le cas le plus important du programme : le Sénégal obtient son indépe
 ### Étape 1 — Les réformes d’après-guerre (1944-1946)
 
 - **janvier 1944** : conférence de **Brazzaville** ;
-- **décembre 1944** : massacre de **Thiaroye** : tirailleurs massacrés en réclamant leurs soldes ;
+- **1er décembre 1944** : massacre de **Thiaroye** : tirailleurs massacrés en réclamant leurs soldes (35 morts selon le bilan officiel, sans doute bien davantage) ;
 - **21 octobre 1945** : **Lamine Guèye** et **Léopold Sédar Senghor** élus députés (le Sénégal vote avec le **Bloc africain**) ;
 - **1er janvier 1946** : abolition du **code de l’indigénat** ;
 - **11 avril 1946** : loi **Houphouët-Boigny** : abolition du **travail forcé** ;

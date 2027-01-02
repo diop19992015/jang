@@ -84,7 +84,8 @@ Vérification : $4\times9+3\times16=36+48=84$ h et $9+16=25$ chemises. ✔
 
 Le couple $(9\,;16)$ respecte les trois contraintes : il n’y a **rien à modifier**, la production peut être maintenue.
 
-:::remarque Si les contraintes avaient été $x\geq12$, le couple $(9\,;16)$ serait rejeté et il faudrait résoudre le système avec $x=12$, ce qui donnerait $y=13$ (mais alors le nombre total ne serait plus 25 avec les mêmes heures) : l’ensemble des solutions serait vide.
+:::remarque Et si la contrainte était $x\geq12$ ?
+Le système a une **seule** solution, $(9\,;16)$. Avec la contrainte $x\geq12$, ce couple ne conviendrait plus : le problème n’aurait alors **aucune solution** (avec $x=12$ et $y=13$, on aurait bien 25 chemises, mais $4\times12+3\times13=87$ heures, plus que les 84 disponibles).
 :::
 
 **Partie C**
@@ -94,7 +95,7 @@ Le couple $(9\,;16)$ respecte les trois contraintes : il n’y a **rien à modif
 - la droite $x+y=6$ en **ligne pleine** (l’inégalité est $\leq$) ;
 - les axes $x=0$ et $y=0$, également en ligne pleine ($\geq$).
 
-Test de l’origine : $0+0=0\leq6$, vrai : la région contient l’origine. Avec $x\geq0$ et $y\geq0$, la région solution est le **triangle fermé** d’angles :
+Test de l’origine : $0+0=0\leq6$, vrai : la région contient l’origine. Avec $x\geq0$ et $y\geq0$, la région solution est le **triangle** (côtés compris) de sommets :
 
 - $O(0\,;0)$,
 - $A(6\,;0)$,
@@ -104,8 +105,8 @@ Les sommets sont donc $(0\,;0)$, $(6\,;0)$ et $(0\,;6)$, et la frontière appart
 
 :::remarque Ce que le correcteur attend
 - La traduction du texte en système (1,5 point).
-- La résolution par addition avec vérification (1,5 points).
+- La résolution par addition avec vérification (1,5 point).
 - Les résultats exprimés avec leur contexte (1 point).
 - Le traitement des contraintes supplémentaires (1 point).
-- La région tracée avec frontière correcte et sommets donnés (1,5 points).
+- La région tracée avec frontière correcte et sommets donnés (1,5 point).
 :::

@@ -24,7 +24,7 @@ c) $K=[0{,}4\,;1{,}6]$
 
 a) $\sqrt{30}$ ; b) $\sqrt{60}$ ; c) $\sqrt{200}$
 
-**4.** Affiner l’encadrement de $\sqrt{10}$ à une décimale près (on pourra utiliser $3,1^2=9,61$ et $3,2^2=10,24$).
+**4.** Affiner l’encadrement de $\sqrt{10}$ à une décimale près (on pourra utiliser $3{,}1^2=9{,}61$ et $3{,}2^2=10{,}24$).
 
 **5.** Donner les encadrements de $\sqrt{7}$ et $\sqrt{8}$, puis en déduire un encadrement de $\sqrt{7}+\sqrt{8}$.
 
@@ -86,13 +86,13 @@ $$
 14<\sqrt{200}<15.
 $$
 
-**4.** On a $9,61<10<10,24$, donc en prenant les racines (fonction croissante) :
+**4.** On a $9{,}61<10<10{,}24$, donc en prenant les racines (fonction croissante) :
 
 $$
-3,1<\sqrt{10}<3,2.
+3{,}1<\sqrt{10}<3{,}2.
 $$
 
-L’encadrement à une décimale près est donc $3,1<\sqrt{10}<3,2$, et une valeur approchée est $\sqrt{10}\approx3,1$ ou $3,2$ selon l’arrondi (au plus proche : $3,2$ car $10$ est plus proche de $10,24$ que de $9,61$… en fait $\sqrt{10}\approx3,16$, donc au plus proche : $3,2$).
+L’encadrement à une décimale près est donc $3{,}1<\sqrt{10}<3{,}2$, et une valeur approchée est $\sqrt{10}\approx3{,}1$ ou $3{,}2$ selon l’arrondi (au plus proche : $3{,}2$ car $10$ est plus proche de $10{,}24$ que de $9{,}61$… en fait $\sqrt{10}\approx3{,}16$, donc au plus proche : $3{,}2$).
 
 **5.** $4<7<9$ donne $2<\sqrt{7}<3$ ; $4<8<9$ donne également $2<\sqrt{8}<3$. En additionnant les inégalités :
 
@@ -100,10 +100,10 @@ $$
 4<\sqrt{7}+\sqrt{8}<6.
 $$
 
-En affinant : $2,6^2=6,76<7<7,29=2,7^2$ donc $2,6<\sqrt{7}<2,7$ ; $2,8^2=7,84<8<8,41=2,9^2$ donc $2,8<\sqrt{8}<2,9$. D’où :
+En affinant : $2{,}6^2=6{,}76<7<7{,}29=2{,}7^2$ donc $2{,}6<\sqrt{7}<2{,}7$ ; $2{,}8^2=7{,}84<8<8{,}41=2{,}9^2$ donc $2{,}8<\sqrt{8}<2{,}9$. D’où :
 
 $$
-5,4<\sqrt{7}+\sqrt{8}<5,6.
+5{,}4<\sqrt{7}+\sqrt{8}<5{,}6.
 $$
 
 **6.** $|x-5|\leq3$ s’écrit $-3\leq x-5\leq3$, donc en ajoutant $5$ partout :

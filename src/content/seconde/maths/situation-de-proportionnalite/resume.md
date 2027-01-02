@@ -24,7 +24,7 @@ $y$ est proportionnelle à $x$ si $y=kx$ avec $k$ constant. Le coefficient se tr
 - $t\,\%$ de $A$ = $\dfrac{t}{100}\times A$
 - Augmentation de $t\,\%$ : $A\times\left(1+\dfrac{t}{100}\right)$
 - Diminution de $t\,\%$ : $A\times\left(1-\dfrac{t}{100}\right)$
-- Taux de variation : $t=\dfrac{\text{née}-\text{ancienne}}{\text{ancienne}}\times100$
+- Taux de variation : $t=\dfrac{\text{nouvelle}-\text{ancienne}}{\text{ancienne}}\times100$
 :::
 
 :::formule Échelle
@@ -49,7 +49,7 @@ $d=v\times t$, $v=\dfrac{d}{t}$, $t=\dfrac{d}{v}$ — et $1 \text{ km/h}=\dfrac{
 :::erreur Les erreurs qui coûtent des points
 1. Appliquer la règle du troisième terme à un tableau non proportionnel.
 2. Croire qu’augmenter puis diminuer de $t\,\%$ revient au point de départ.
-3. Écrire $2\text{ h }30=2,30$ h au lieu de $2{,}5$ h.
+3. Écrire $2\text{ h }30=2{,}30$ h au lieu de $2{,}5$ h.
 4. Oublier de convertir km/h en m/s (ou inversement).
 5. Confondre la base d’un pourcentage et la valeur finale.
 :::

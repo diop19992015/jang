@@ -120,7 +120,7 @@ $$
 3{,}64<\sqrt2+\sqrt5<3{,}66,
 $$
 
-donc $\sqrt2+\sqrt5\approx3,65$.
+donc $\sqrt2+\sqrt5\approx3{,}65$.
 :::
 
 :::piege Division par un intervalle

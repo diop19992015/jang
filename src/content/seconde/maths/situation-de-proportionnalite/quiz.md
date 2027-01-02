@@ -12,7 +12,7 @@ Un article à 15 000 FCFA est augmenté de 20 %. Quel est le nouveau prix ?
 - [ ] 16 500 FCFA
 - [ ] 30 000 FCFA
 
-> Augmentation de 20 % : on multiplie par $1+20/100=1{,}2$. Donc $15000\times1,2=18000$ FCFA.
+> Augmentation de 20 % : on multiplie par $1+20/100=1{,}2$. Donc $15000\times1{,}2=18000$ FCFA.
 
 ## Question
 
@@ -23,7 +23,7 @@ Le prix d’un kilogramme de mil est de 600 FCFA. Le quotient prix/masse est con
 - [ ] 6 000 FCFA
 - [x] 7 500 FCFA
 
-> Le coefficient est $k=600$ FCFA/kg, donc $12,5\times600=7500$ FCFA. On multiplie la masse par le coefficient de proportionnalité.
+> Le coefficient est $k=600$ FCFA/kg, donc $12{,}5\times600=7500$ FCFA. On multiplie la masse par le coefficient de proportionnalité.
 
 ## Question
 
@@ -45,4 +45,4 @@ Un bus roule à 90 km/h pendant 1 h 30. Quelle distance parcourt-il ?
 - [ ] 13,5 km
 - [ ] 45 km
 
-> 1 h 30 vaut 1,5 h, donc $d=90\times1,5=135$ km. Attention : on convertit le temps en heures décimales avant de multiplier.
+> 1 h 30 vaut 1,5 h, donc $d=90\times1{,}5=135$ km. Attention : on convertit le temps en heures décimales avant de multiplier.

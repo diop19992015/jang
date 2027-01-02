@@ -12,7 +12,7 @@ indices:
 
 **Partie A — Étude d’une proportionnalité**
 
-Une coopérative de producteurs de groundnut dans la région de Kaolack vend la récolte selon le tableau suivant :
+Une coopérative de producteurs d’arachide de la région de Kaolack vend la récolte selon le tableau suivant :
 
 | Masse (t) | 10 | 25 | 40 |
 | --- | --- | --- | --- |
@@ -23,7 +23,7 @@ Une coopérative de producteurs de groundnut dans la région de Kaolack vend la 
 
 **Partie B — Variations successives**
 
-3. Le prix d’achat du groundnut est de 400 FCFA le kilogramme. Il augmente de 15 %, puis baisse de 10 %.
+3. Le prix d’achat de l’arachide est de 400 FCFA le kilogramme (valeur fictive). Il augmente de 15 %, puis baisse de 10 %.
    a) Calculer le prix final.
    b) Calculer le taux de variation global par rapport au prix initial.
 
@@ -68,25 +68,25 @@ La coopérative doit vendre 16 tonnes.
 **3.** a) Après l’augmentation de 15 % :
 
 $$
-P_1=400\times1,15=460 \text{ FCFA}.
+P_1=400\times1{,}15=460 \text{ FCFA}.
 $$
 
 Après la baisse de 10 % :
 
 $$
-P_2=460\times0,90=414 \text{ FCFA}.
+P_2=460\times0{,}90=414 \text{ FCFA}.
 $$
 
 b) Le taux de variation global est :
 
 $$
-t=\frac{414-400}{400}\times100=\frac{14}{400}\times100=3,5\,\%.
+t=\frac{414-400}{400}\times100=\frac{14}{400}\times100=3{,}5\,\%.
 $$
 
 Le prix a donc augmenté de 3,5 % au total, et non de $15-10=5\,\%$.
 
 :::erreur Point de vigilance
-On ne soustrait pas les taux successifs : les variations se multiplient ($1,15\times0,90=1,035$), elles ne s’additionnent pas.
+On ne soustrait pas les taux successifs : les variations se multiplient ($1{,}15\times0{,}90=1{,}035$), elles ne s’additionnent pas.
 :::
 
 **Partie C**

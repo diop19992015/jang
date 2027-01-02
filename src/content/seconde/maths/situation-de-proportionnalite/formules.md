@@ -38,7 +38,7 @@ $$
 | $-50\,\%$ | $0{,}50$ |
 
 :::remarque Symétrie impossible
-$A\times1,2\times0,8=0,96A$ : après $+20\,\%$ puis $-20\,\%$, on perd $4\,\%$ du prix initial. Pour revenir exactement à $A$ après une hausse de $t\,\%$, il faut une baisse de $\dfrac{t}{100+t}\times100\,\%$.
+$A\times1{,}2\times0{,}8=0{,}96A$ : après $+20\,\%$ puis $-20\,\%$, on perd $4\,\%$ du prix initial. Pour revenir exactement à $A$ après une hausse de $t\,\%$, il faut une baisse de $\dfrac{t}{100+t}\times100\,\%$.
 :::
 
 ## Échelles

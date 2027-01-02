@@ -102,11 +102,11 @@ Graphiquement : la courbe passe par $(2\,;0)$, et la branche de gauche est au-de
 **8.** a) 
 
 $$
-P(1)=\frac{2+8}{1+1}=\frac{10}{2}=5, \qquad P(4)=\frac{8+8}{4+1}=\frac{16}{5}=3,2
+P(1)=\frac{2+8}{1+1}=\frac{10}{2}=5, \qquad P(4)=\frac{8+8}{4+1}=\frac{16}{5}=3{,}2
 $$
 
 $$
-P(9)=\frac{18+8}{9+1}=\frac{26}{10}=2,6
+P(9)=\frac{18+8}{9+1}=\frac{26}{10}=2{,}6
 $$
 
 b) $P(n)=\dfrac{2n+4}{n+1}=\dfrac{2(n+1)+2}{n+1}=2+\dfrac{2}{n+1}$ : pour $n\geq1$, $\dfrac{2}{n+1}>0$, donc $P(n)>2$ et $P(n)$ **décroît** vers 2 (asymptote horizontale $y=2$). Le prix maximal est atteint au plus petit $n$, soit $n=1$ : $P(1)=5$ milliers de FCFA, c’est-à-dire **5 000 FCFA** au maximum.

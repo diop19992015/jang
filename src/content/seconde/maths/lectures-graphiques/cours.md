@@ -29,22 +29,24 @@ Le BAC de la série L propose régulièrement des exercices de lecture de courbe
 
 :::methode Construire un graphique correct
 1. Donner un **titre** à la représentation.
-2. Léger les axes avec les **unités**.
+2. Légender les axes avec les **unités**.
 3. Choisir une échelle régulière et lisible (une graduation = 0, 5, 10…).
 4. Tracer les points avec précision, puis relier s’il s’agit d’une courbe.
 5. Vérifier que la lecture est possible sans ambiguïté.
 :::
 
 :::erreur Attention
-Ne jamais tromper l’échelle : commencer l’axe des ordonnées à 0 change la lecture. Sur un axe non proportionnel (truncation), préciser que l’origine n’est pas nulle, sinon le graphique induit en erreur.
+Ne jamais tromper sur l’échelle : un axe des ordonnées qui ne commence pas à $0$ grossit les écarts. Si l’axe est tronqué (origine différente de $0$), il faut le signaler clairement, sinon le graphique induit en erreur.
 :::
 
-:::exemple Population du Sénégal (exemple)
+:::exemple Population du Sénégal
 | Année | 2013 | 2018 | 2023 |
 | --- | --- | --- | --- |
-| Population (millions) | 14,7 | 16,3 | 18,1 |
+| Population (millions) | 13,5 | 15,7 | 18,0 |
 
-Le diagramme en bâtons place les années en abscisse et la population en ordonnée (en millions). On lit une hausse d’environ 1,5 million tous les cinq ans.
+*Valeurs arrondies : recensements de 2013 et de 2023 ; 2018 est une estimation de l’ANSD.*
+
+Le diagramme en bâtons place les années en abscisse et la population en ordonnée (en millions). On lit une hausse d’environ 2,2 millions tous les cinq ans.
 :::
 
 ## Interpréter une courbe
@@ -60,12 +62,12 @@ Le diagramme en bâtons place les années en abscisse et la population en ordonn
 :::exemple Interpréter la courbe des prix
 La courbe du prix du carburant passe de 950 FCFA/l en 2022 à 1 250 FCFA/l en 2023.
 
-- Hausse : $\dfrac{1250-950}{950}\times100\approx31,6\,\%$ ;
+- Hausse : $\dfrac{1250-950}{950}\times100\approx31{,}6\,\%$ ;
 - l’évolution est continue si la courbe est croissante sur tout l’intervalle.
 :::
 
 :::piege Lire entre les graduations
-Si un point se trouve au milieu de deux graduations, il faut intercaler : entre 14 et 16, la lecture donne 15. Ne pas se contenter de la graduation la plus proche quand l’incertitude compte.
+Si un point se trouve au milieu de deux graduations, il faut estimer la valeur intermédiaire : entre 14 et 16, la lecture donne 15. Ne pas se contenter de la graduation la plus proche quand l’incertitude compte.
 :::
 
 :::remarque Courbes multiples
@@ -109,7 +111,7 @@ L’interpolation suppose une variation régulière : si la courbe est nettement
 
 ## Résolution graphique
 
-:::methode Résoudre $f(x)=k$ et $f(x)>k$ au graphique
+:::methode Résoudre graphiquement $f(x)=k$ et $f(x)>k$
 1. Tracer l’horizontale $y=k$.
 2. Lire l’abscisse du ou des points d’intersection : ce sont les solutions de $f(x)=k$.
 3. Pour $f(x)>k$ : prendre les abscisses pour lesquelles la courbe est **au-dessus** de l’horizontale.

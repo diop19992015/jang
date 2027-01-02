@@ -54,7 +54,7 @@ $$
 
 1. Vérifier $a\neq0$, puis calculer $\Delta=b^2-4ac$.
 2. Selon le signe de $\Delta$, écrire les solutions avec la formule.
-3. Rangé les racines $x_1<x_2$ et dresser le tableau de signes.
+3. Ranger les racines $x_1<x_2$ et dresser le tableau de signes.
 4. Pour une inéquation, lire le sens demandé dans le tableau.
 5. Pour Viète, appliquer $-b/a$ et $c/a$ sans oublier le signe.
 6. Pour une résolution sans formule, essayer la factorisation : $x^2+bx+c=(x-x_1)(x-x_2)$.
