@@ -26,18 +26,18 @@ Après la percussion du tendon patellaire, la jambe **se tend brusquement** (ext
 
 **2. Les quatre éléments de l’arc réflexe.**
 
-1. **Récepteur** : les fuseaux musculaires du quadriceps, étiris par la percussion.
+1. **Récepteur** : les fuseaux neuromusculaires du quadriceps, étirés par la percussion.
 2. **Voie sensitive** : le neurone sensitif conduit l’information vers la moelle par la racine postérieure.
-3. **Centre nerveux** : la moelle épinière (cornes lombaires), où le neurone sensitif fait synapse avec le neurone moteur.
+3. **Centre nerveux** : la substance grise de la moelle épinière (région lombaire), où le neurone sensitif fait directement synapse avec le neurone moteur.
 4. **Voie motrice et effecteur** : le neurone moteur sort par la racine antérieure et commande la contraction du quadriceps, muscle effecteur.
 
 **3. Le centre nerveux.**
 
-Le centre de ce réflexe est la **moelle épinière**, à la hauteur des vertèbres lombaires : c’est un réflexe **spinal**. Le message ne doit pas monter jusqu’au cerveau pour que la réponse ait lieu.
+Le centre de ce réflexe est la **moelle épinière**, dans sa région lombaire : c’est un réflexe **spinal** (ou médullaire). Le message ne doit pas monter jusqu’au cerveau pour que la réponse ait lieu.
 
 **4. Caractère inconscient.**
 
-La réponse est inconsciente parce que le trajet ne comporte pas de passage obligé par le cortex : l’intégration se fait au niveau de la moelle. L’information atteint le cerveau **après** la contraction, ce qui explique qu’on sente le choc un peu après le mouvement. La rapidité est précisément l’intérêt de ce réflexe : il protège avant même la prise de conscience.
+La réponse est inconsciente parce que le trajet ne comporte pas de passage obligé par le cortex : l’intégration se fait au niveau de la moelle. L’information atteint le cerveau **après** le départ de l’ordre moteur : on sent le choc, mais on ne décide pas du mouvement. Ce type de réflexe permet d’ajuster en permanence le tonus et la posture sans intervention de la volonté.
 
 **5. Structure atteinte.**
 

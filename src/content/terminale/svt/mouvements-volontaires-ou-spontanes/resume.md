@@ -15,12 +15,12 @@ objectifs:
 ## L’essentiel du chapitre
 
 :::formule Rôle du cerveau
-Décider (cortex moteur) + coordonner (cervelet) + programmer (noyaux gris centraux) + diriger l’attention (thalamus, réticule).
+Décider et programmer (cortex préfrontal, aire prémotrice, noyaux gris centraux) + commander (aire motrice) + coordonner (cervelet) + éveil et attention (formation réticulée, thalamus).
 :::
 
 :::formule Les deux trajets
 $$
-\text{Moteur : cortex} \to \text{moelle (corne antérieure)} \to \text{nerf} \to \text{muscle}
+\text{Moteur : cortex} \to \text{croisement bulbaire} \to \text{moelle (corne antérieure)} \to \text{nerf} \to \text{muscle}
 $$
 $$
 \text{Sensitif : récepteur} \to \text{nerf} \to \text{moelle (corne postérieure)} \to \text{thalamus} \to \text{cortex}
@@ -43,9 +43,9 @@ Les voies **croisent** (bulbe/moelle) : l’hémisphère gauche commande le côt
 :::
 
 :::formule Techniques d’exploration
-| Invasives | Non invasives |
+| Invasives | Non ou peu invasives |
 | --- | --- |
-| stimulation, ablation | EEG (activité), IRM (structure), scanner, IRMf/TEP (activation) |
+| stimulation, ablation | EEG (activité), IRM (structure), scanner (structure), IRMf et TEP (activation) |
 :::
 
 ## Méthode express
@@ -67,7 +67,8 @@ Les voies **croisent** (bulbe/moelle) : l’hémisphère gauche commande le côt
 ## Vocabulaire
 
 - **Cortex** : substance grise superficielle, siège des fonctions supérieures.
-- **Circonvolution / sillon** : repli du cortex.
+- **Circonvolution / sillon** : repli saillant du cortex / creux qui sépare deux circonvolutions.
+- **Somatotopie / homoncule** : représentation ordonnée du corps dans le cortex / figure qui la représente.
 - **Aire cérébrale** : zone spécialisée dans une fonction.
 - **Contralatéralité** : contrôle du côté opposé.
 - **AVC** : accident vasculaire cérébral (détruit une zone).

@@ -12,7 +12,7 @@ indices:
 
 **Document 1 — Observation d’un patient.**
 
-M. Ndiaye, 58 ans, droitier, est hospitalisé à Dakar pour un trouble du langage : il comprend les questions mais ne peut formuler que des mots isolés. L’IRM montre une lésion dans la partie inférieure du lobe frontal gauche. Un test de motricité révèle une faiblesse légère de la main droite. Un second patient, blessé à la tempe droite, présente une paralysie du bras gauche mais aucun trouble du langage.
+M. Ndiaye, 58 ans, droitier, est hospitalisé à Dakar pour un trouble du langage : il comprend les questions mais ne peut formuler que des mots isolés. L’IRM montre une lésion dans la partie inférieure du lobe frontal gauche. Un test de motricité révèle une faiblesse légère de la main droite. Un second patient, droitier lui aussi, présente une lésion de la partie postérieure du lobe frontal droit : il a une paralysie du bras gauche mais aucun trouble du langage.
 
 **Document 2 — Comparaison de techniques.**
 
@@ -20,11 +20,11 @@ M. Ndiaye, 58 ans, droitier, est hospitalisé à Dakar pour un trouble du langag
 | --- | --- | --- |
 | IRM | zone blanche dans le frontal gauche | cortex normal |
 | EEG | ondes anormales dans le frontal gauche | rythme alpha régulier |
-| IRMf pendant une tâche de parole | activation réduite du frontal gauche | activation bilatérale frontale |
+| IRMf pendant une tâche de parole | activation réduite du frontal inférieur gauche | activation nette du frontal inférieur gauche |
 
 **Document 3 — Expérience historique.**
 
-Sur un chien, on stimule une zone du cortex frontal : le côté gauche du corps se contracte. Après ablation de cette zone, le chien ne peut plus déclencher volontairement les mouvements du côté gauche, mais les réflexes restent intacts.
+Sur un chien, on stimule électriquement une zone du cortex frontal **droit** : des muscles du côté gauche du corps se contractent. Après ablation de cette zone, le chien ne peut plus déclencher volontairement les mouvements du côté gauche, mais les réflexes restent intacts.
 
 1. (3 pts) Interpréter le document 1 : identifier l’aire touchée chez M. Ndiaye et relier chaque symptôme à la localisation de la lésion.
 2. (2 pts) Expliquer la paralysie gauche du second patient par la contralatéralité.
@@ -40,25 +40,25 @@ La lésion siège dans la partie inférieure du lobe frontal gauche : c’est pr
 
 **2. Paralysie du second patient.**
 
-La blessure est à la tempe **droite** (lobe frontal droit) et la paralysie touche le bras **gauche** : les voies motrices **croisent** (décussation bulbaire), donc l’hémisphère droit contrôle le côté gauche. L’absence de trouble du langage confirme que les aires du langage sont situées dans l’hémisphère **gauche** chez les droitiers.
+La lésion touche l’aire motrice **droite** (partie postérieure du lobe frontal) et la paralysie touche le bras **gauche** : les voies motrices **croisent** (décussation bulbaire), donc l’hémisphère droit contrôle le côté gauche. L’absence de trouble du langage confirme que les aires du langage sont situées dans l’hémisphère **gauche** chez les droitiers.
 
 **3. Apport de chaque technique.**
 
 - **IRM** : apporte l’**anatomie** — elle montre une lésion structurale (zone blanche = tissu détruit ou démyélinisé) dans le frontal gauche.
 - **EEG** : apporte l’**activité électrique de repos** — les ondes anormales montrent une dérégulation fonctionnelle de cette région.
-- **IRMf** : apporte l’**activité fonctionnelle pendant une tâche** — l’activation réduite pendant la parole prouve que la zone lésée ne travaille plus normalement, alors que le sujet sain l’active (bilatéralement).
+- **IRMf** : apporte l’**activité fonctionnelle pendant une tâche** — l’activation réduite pendant la parole prouve que la zone lésée ne travaille plus normalement, alors que le sujet sain l’active nettement.
 
 Les trois sont complémentaires : structure, activité de base, activation en tâche.
 
 **4. Document 3.**
 
-La **stimulation** déclenche un mouvement du côté gauche : la zone est donc **suffisante** pour déclencher ce mouvement (aire motrice). Son **ablation** supprime la possibilité de mouvements volontaires à ce côté tout en laissant les réflexes : la zone est **nécessaire** au mouvement volontaire, mais pas aux réflexes (intégrés par la moelle). L’expérience établit donc le lien structure-fonction de manière causale.
+La **stimulation** déclenche un mouvement du côté gauche : la zone est donc **suffisante** pour déclencher ce mouvement (aire motrice). Son **ablation** supprime la possibilité de mouvements volontaires de ce côté tout en laissant les réflexes : la zone est **nécessaire** au mouvement volontaire, mais pas aux réflexes (intégrés par la moelle). L’expérience établit donc le lien structure-fonction de manière causale.
 
 **5. Nom du trouble.**
 
 Il s’agit d’une **aphasie de Broca** (aphasie de production ou expressive).
 
-:::methode Ce que le correcteur attend
+:::methode Points clés
 - Le couple aires de Broca / Wernicke avec leurs rôles.
 - « Suffisante » pour la stimulation, « nécessaire » pour l’ablation.
 - Le tri structure / activité / activation pour les trois techniques.

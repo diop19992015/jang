@@ -166,7 +166,7 @@ Lequel est un réflexe inné ?
 - [ ] Saliver en entendant le nom d'un plat
 - [ ] Taper un code sur un clavier
 
-> Il existe dès la naissance chez tous les individus.
+> C'est un réflexe de flexion, polysynaptique, présent chez tous les individus sans apprentissage ; les trois autres réponses sont acquises.
 
 ## Question
 
@@ -178,3 +178,47 @@ Lequel est un réflexe inné ?
 - [ ] À voir
 
 > Il corrige en permanence l'étirement des muscles qui nous tiennent debout.
+
+## Question
+
+Pourquoi le réflexe de retrait est-il un peu plus lent que le réflexe rotulien ?
+
+- [ ] Parce qu'il passe par le cortex
+- [x] Parce qu'il est polysynaptique : le message traverse plusieurs synapses et interneurones dans la moelle
+- [ ] Parce que ses neurones n'ont pas de myéline
+- [ ] Parce que son récepteur est dans l'os
+
+> Chaque synapse ajoute un délai d'environ $0{,}5$ à $1$ ms.
+
+## Question
+
+Chez un chien conditionné, que devient le son de la cloche après les associations répétées avec la nourriture ?
+
+- [ ] Un stimulus absolu inné
+- [x] Un stimulus conditionnel, qui déclenche seul la salivation
+- [ ] Un stimulus sans effet
+- [ ] Un effecteur
+
+> Au départ neutre, il acquiert la capacité de déclencher la réponse.
+
+## Question
+
+Chez un patient, les réflexes ostéo-tendineux sont très vifs (exagérés). Que peut-on suspecter ?
+
+- [ ] Une section de la racine postérieure
+- [x] Une lésion des voies nerveuses qui descendent du cerveau et freinent normalement les réflexes
+- [ ] Une paralysie du muscle
+- [ ] Une anesthésie locale
+
+> Une section de la racine postérieure ou antérieure abolirait au contraire le réflexe.
+
+## Question
+
+Quel est l'effecteur du réflexe rotulien ?
+
+- [ ] Le tendon rotulien
+- [ ] Le fuseau neuromusculaire
+- [x] Le muscle quadriceps
+- [ ] La moelle épinière
+
+> Le tendon est le lieu du stimulus, le fuseau le récepteur et la moelle le centre nerveux.

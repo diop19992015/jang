@@ -15,8 +15,8 @@ objectifs:
 
 :::formule Définitions
 - **Mouvement involontaire** : réponse non consciente (respiration, réflexes).
-- **Réflexe inné** : réponse rapide, stéréotypée, inconsciente, génétique.
-- **Réflexe conditionnel** : réponse **acquis**e par association répétée, siège cérébral.
+- **Réflexe inné** : réponse rapide, stéréotypée, involontaire, commune à tous les individus de l’espèce.
+- **Réflexe conditionnel** : réponse déclenchée par un stimulus d’abord neutre, **acquise** par association répétée ; siège cérébral.
 :::
 
 :::formule L’arc réflexe (4 éléments)
@@ -27,7 +27,7 @@ Le réflexe rotulien est le réflexe spinal de référence (moelle lombaire).
 :::
 
 :::formule Réflexe rotulien
-Percussion du **tendon patellaire** → étirement du **quadriceps** → récepteur étiré → information sensitive → moelle → neurone moteur → contraction du quadriceps → **extension de la jambe**.
+Percussion du **tendon rotulien** → étirement du **quadriceps** → fuseaux neuromusculaires stimulés → neurone sensitif → moelle (une synapse) → motoneurone → contraction du quadriceps → **extension de la jambe** ; les ischio-jambiers antagonistes sont inhibés (interneurone inhibiteur).
 :::
 
 :::formule Inné vs conditionnel
@@ -51,7 +51,8 @@ Percussion du **tendon patellaire** → étirement du **quadriceps** → récept
 2. Inverser racine postérieure (sensitive) et antérieure (motrice).
 3. Appeler « conditionnel » un réflexe inné (le rotulien est inné).
 4. Affirmer que le réflexe rotulien passe par le cerveau : il est **spinal**.
-5. Dire que la réponse réflexe dépend de l’intensité : elle est stéréotypée.
+5. Confondre réflexe monosynaptique (rotulien) et polysynaptique (retrait, avec interneurones).
+6. Dire que la désensibilisation aux allergies est un déconditionnement : c’est un traitement immunologique.
 :::
 
 ## Vocabulaire

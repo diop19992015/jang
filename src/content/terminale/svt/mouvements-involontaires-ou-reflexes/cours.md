@@ -11,16 +11,16 @@ objectifs:
   - Importance des réflexes conditionnels
 ---
 
-:::remarque À quoi ça sert au BAC ?
-Le réflexe rotulien est le grand classique de la démonstration pratique en SVT Terminale : on vous demande de décrire l’expérience (martinet, réflexe), de tracer l’arc réflexe avec ses quatre éléments, d’interpréter la latence et les effets d’une coupe. Les réflexes conditionnels, eux, illustrent le rôle du cerveau dans l’apprentissage : sujets courts, souvent sur schéma.
+:::remarque Objectif du chapitre
+Comprendre comment le système nerveux produit une réponse automatique : décrire l’expérience du réflexe rotulien (marteau à réflexes), tracer l’arc réflexe et ses éléments, interpréter la latence et les effets de sections de racines. Les réflexes conditionnels montrent ensuite le rôle du cerveau dans les apprentissages.
 :::
 
 ## Les mouvements involontaires
 
-Les mouvements **involontaires** (ou automatiques) ne dépendent pas de la volonté : respiration, battements du cœur, réflexes. Ils sont commandés par des circuits nerveux intégrant l’information à un niveau inférieur au cortex.
+Les mouvements **involontaires** (ou automatiques) ne dépendent pas de la volonté : respiration, battements du cœur, réflexes. Ils sont commandés par des centres nerveux autres que le cortex cérébral : moelle épinière, bulbe rachidien.
 
 :::definition Réflexe
-Un **réflexe** est une réponse **rapide**, **stéréotypée** (toujours la même) et **inconsciente** à un stimulus, assurée par un circuit nerveux appelé **arc réflexe**.
+Un **réflexe** est une réponse **rapide**, **stéréotypée** (toujours du même type pour un stimulus donné) et **involontaire** à un stimulus, assurée par un circuit nerveux appelé **arc réflexe**. On peut en prendre conscience, mais elle ne dépend pas de la volonté.
 :::
 
 :::formule Les quatre éléments de l’arc réflexe
@@ -30,19 +30,25 @@ Un **réflexe** est une réponse **rapide**, **stéréotypée** (toujours la mê
 4. **Voie motrice (efférente)** + **effecteur** : neurone moteur et muscle qui exécute la réponse.
 :::
 
-## Le réflexe rotulien (réflexe de réponse)
+## Le réflexe rotulien, un réflexe myotatique
 
 ### Mise en évidence
 
 :::methode Expérience de mise en évidence
-1. L’assise est détendue, la jambe pend librement.
-2. On percute le **ligament patellaire** (tendon du quadriceps) sous la rotule avec un marteau à réflexe.
+1. Le sujet est assis, détendu, la jambe pend librement.
+2. On percute le **tendon rotulien** (ligament patellaire, qui prolonge le tendon du quadriceps) sous la rotule avec un marteau à réflexes.
 3. Observation : la jambe **se tend brusquement** (extension du genou), quelques dizaines de millisecondes après le choc.
 4. On peut mesurer la **latence** entre le choc et la réponse.
 :::
 
 :::exemple Pourquoi ça marche ?
-La percussion étire le **quadriceps** : les fuseaux musculaires (récepteurs) sont étirés, l’information part par la racine postérieure (sensitive), un interneurone de la moelle lombaire active le neurone moteur du quadriceps, qui se contracte et tend la jambe. C’est un réflexe **monosynaptique** pour le trajet principal : le neurone sensitif fait directement synapse sur le neurone moteur.
+La percussion étire brièvement le **quadriceps** : les **fuseaux neuromusculaires** (récepteurs de l’étirement) sont stimulés, le message nerveux part par la racine postérieure (sensitive) vers la moelle lombaire, où le neurone sensitif fait **directement synapse** avec le motoneurone du quadriceps : le muscle étiré se contracte et tend la jambe. C’est un réflexe **myotatique** (le muscle répond à son propre étirement) et **monosynaptique** : une seule synapse entre neurone sensitif et motoneurone.
+
+En même temps, par l’intermédiaire d’un **interneurone inhibiteur**, le motoneurone des **ischio-jambiers** (muscles antagonistes, fléchisseurs) est inhibé : ils se relâchent. C’est l’**innervation réciproque**.
+:::
+
+:::remarque Le rôle des réflexes myotatiques
+Dans la vie courante, ces réflexes ajustent en permanence la contraction des muscles étirés par la pesanteur : ils entretiennent le **tonus musculaire** et le maintien de la **posture**.
 :::
 
 ### Analyse des résultats
@@ -55,19 +61,25 @@ La percussion étire le **quadriceps** : les fuseaux musculaires (récepteurs) s
 | Latence anormalement longue | conduction ralentie (myéline, température) |
 
 :::erreur Attention
-La réponse réflexe est **toujours** identique : elle ne dépend pas de l’intensité du stimulus une fois le seuil dépassé (tout ou rien) et ne peut pas être « freinée » volontairement au niveau de la moelle — seul le cerveau peut y ajouter ou moduler une réponse volontaire.
+La réponse réflexe est **stéréotypée** (toujours le même mouvement), mais son **amplitude** dépend de l’intensité du stimulus, au-delà d’un seuil. Elle ne nécessite pas le cerveau, mais celui-ci peut la **moduler** : le réflexe rotulien est renforcé si le sujet serre fortement les mains l’une contre l’autre, diminué s’il contracte volontairement ses muscles. Une lésion des voies venant du cerveau rend d’ailleurs les réflexes **exagérés**.
+:::
+
+## Le réflexe de flexion (retrait)
+
+:::formule Un réflexe polysynaptique
+Une piqûre ou une brûlure de la peau provoque le **retrait** du membre : les récepteurs cutanés envoient un message par la racine postérieure ; dans la moelle, **plusieurs interneurones** relient le neurone sensitif aux motoneurones des muscles **fléchisseurs** (qui se contractent) et inhibent ceux des extenseurs. C’est un réflexe **polysynaptique**, un peu plus lent que le réflexe rotulien, et **protecteur** : le membre est retiré avant même que la douleur soit ressentie.
 :::
 
 ## Les réflexes conditionnels
 
 :::definition Réflexe conditionnel
-Réflexe **acquis** : une réponse qui n’était pas innée apparaît à la suite d’une **association répétée** entre un stimulus neutre et un stimulus efficace.
+Réflexe **acquis** : une réponse innée finit par être déclenchée par un stimulus qui, au départ, était **neutre**, à la suite d’une **association répétée** entre ce stimulus neutre et le stimulus efficace (dit absolu). Le stimulus neutre devient alors un **stimulus conditionnel**.
 :::
 
 :::exemple Le schéma classique de Pavlov
-Au début : la **nourriture** (stimulus efficace) provoque la **salivation** (réponse innée) ; le **son de la cloche** (stimulus neutre) ne provoque rien.
-Après plusieurs associations cloche + nourriture : la seule **cloche** provoque la **salivation** : un réflexe conditionnel est né.
-Si l’association n’est plus jamais répétée, la réponse **s’éteint** (extinction).
+- Au début : chez le chien, la **nourriture** (stimulus absolu) provoque la **salivation** (réflexe inné) ; le **son** d’une cloche ou d’un métronome (stimulus neutre) ne provoque rien.
+- Après plusieurs associations son + nourriture, le son précédant de peu la nourriture : le **son seul** provoque la **salivation** : un réflexe conditionnel est acquis.
+- Si le son est ensuite présenté seul, sans nourriture, de façon répétée, la réponse **s’éteint** (extinction).
 :::
 
 :::formule Comparaison des deux types de réflexes
@@ -82,20 +94,21 @@ Si l’association n’est plus jamais répétée, la réponse **s’éteint** (
 ## Importance des réflexes conditionnels
 
 :::remarque À quoi servent-ils ?
-- **Apprentissage** : lire, conduire, jouer du football reposent sur des chaînes de réflexes conditionnels automatisés.
+- **Apprentissage** : l’éducation et le dressage des animaux reposent en partie sur des conditionnements ; de nombreux gestes appris (écrire, conduire, jouer au football) deviennent des **automatismes**.
 - **Adaptation au milieu** : un enfant apprend à éviter un objet chaud (association chaleur + douleur).
-- **Médecine** : le réflexe conditionnel explique certains troubles (nausées d’un enfant qui a été soigné plusieurs fois à l’hôpital avant une injection) et certains traitements (désensibilisation).
+- **Médecine** : le conditionnement explique certaines réactions (un enfant qui pleure dès qu’il voit une blouse blanche après plusieurs piqûres) et est utilisé dans certaines thérapies comportementales (déconditionnement des phobies).
 - **Économie** : une réponse automatisée libère l’attention pour d’autres tâches.
 :::
 
-:::exemple Au quotidien au Sénégal
-Un cycliste de Dakar qui freine à l’approche d’un trottoir en sachant qu’un taxi passe toujours à cet endroit fait appel à un réflexe conditionnel : l’association « ce lieu + ce signal visuel → freinage » s’est construite par répétition. Le joueur de football qui anticipe la trajectoire d’un ballon utilise des chaînes de réflexes conditionnels automatisées par l’entraînement.
+:::exemple Au quotidien
+Saliver en entendant le bruit des assiettes ou en sentant l’odeur d’un plat que l’on aime (un thiéboudienne, par exemple) est un réflexe conditionnel : ce bruit ou cette odeur, associés des centaines de fois au repas, déclenchent la salivation avant même que la nourriture soit en bouche. Le joueur de football qui anticipe la trajectoire d’un ballon utilise, lui, des automatismes construits par l’entraînement.
 :::
 
 ## Ce qu’il faut retenir
 
 - Mouvement involontaire = réponse automatique, non consciente ; le réflexe en est le modèle.
 - **Arc réflexe** : récepteur → voie sensitive → centre nerveux → voie motrice + effecteur.
-- **Réflexe rotulien** : percussion du tendon → étirement du quadriceps → réponse d’extension, rapide et stéréotypée ; il teste l’intégrité de la chaîne sensitive et motrice.
-- **Réflexe conditionnel** : réflexe acquis par association, siège **cérébral**, extensible.
+- **Réflexe rotulien** : percussion du tendon → étirement du quadriceps → réponse d’extension, rapide et stéréotypée ; réflexe **myotatique monosynaptique**, avec relâchement des antagonistes (innervation réciproque) ; il teste l’intégrité de la chaîne sensitive et motrice.
+- **Réflexe de retrait** : polysynaptique, protecteur.
+- **Réflexe conditionnel** : réflexe acquis par association, siège **cérébral**, qui s’éteint s’il n’est pas entretenu.
 - Importance : apprentissage, adaptation, automatismes libérant l’attention.

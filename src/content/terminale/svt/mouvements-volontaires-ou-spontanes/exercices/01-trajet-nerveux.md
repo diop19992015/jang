@@ -19,7 +19,7 @@ indices:
 
 **1. Message sensitif.**
 
-Le trajet est ascendant : (1) le **récepteur** de la peau du bras capte le stimulus ; (2) le **neurone sensitif** conduit l’influx le long du nerf, son corps cellulaire se trouvant dans le **ganglion postérieur** ; (3) l’information entre dans la moelle épinière par la **racine postérieure** et gagne la **corne postérieure** ; (4) elle remonte dans les faisceaux de la **substance blanche** de la moelle ; (5) elle fait un **relais dans le thalamus** ; (6) elle se termine dans l’**aire sensitive** du cortex (gyrus postcentral), où la sensation est perçue.
+Le trajet est ascendant : (1) le **récepteur** de la peau du bras capte le stimulus ; (2) le **neurone sensitif** conduit l’influx le long du nerf, son corps cellulaire se trouvant dans le **ganglion postérieur** ; (3) l’information entre dans la moelle épinière par la **racine postérieure** et gagne la **corne postérieure** ; (4) elle remonte dans les faisceaux de la **substance blanche** de la moelle ; (5) elle **croise** la ligne médiane (dans la moelle ou le bulbe selon le type de sensibilité) puis fait un **relais dans le thalamus** ; (6) elle se termine dans l’**aire sensitive** du cortex (gyrus postcentral), où la sensation est perçue.
 
 **2. Ordre moteur.**
 
@@ -31,4 +31,4 @@ Les voies croisent (décussation) principalement au niveau du **bulbe rachidien*
 
 **4. Exploration non invasive.**
 
-L’**IRM** donne des images détaillés de la structure cérébrale sans rayons ionisants ; l’**EEG** enregistre l’activité électrique du cortex et permet de détecter une épilepsie ; l’**IRMf** et la **TEP** visualisent les zones actives pendant une tâche ; le **scanner** fournit une coupe radiologique rapide en cas d’urgence.
+L’**IRM** donne des images détaillées de la structure cérébrale sans rayons ionisants ; l’**EEG** enregistre l’activité électrique du cortex et permet de détecter une épilepsie ; l’**IRMf** visualise les zones actives pendant une tâche (la **TEP** aussi, mais avec l’injection d’un traceur radioactif) ; le **scanner** fournit une coupe radiologique rapide en cas d’urgence.

@@ -93,7 +93,7 @@ Où se croisent la plupart des fibres de la voie motrice ?
 
 ## Question
 
-Que montre l'homonculus moteur ?
+Que montre l'homoncule moteur ?
 
 - [ ] La taille réelle des organes
 - [x] Que les régions du corps aux mouvements fins (main, lèvres) occupent une grande surface du cortex moteur
@@ -178,3 +178,47 @@ Un patient a une lésion de l'aire de Wernicke. Quel trouble présente-t-il ?
 - [ ] Il est sourd des deux oreilles
 
 > Wernicke est l'aire de la compréhension du langage.
+
+## Question
+
+Combien de neurones comporte la voie motrice principale, du cortex au muscle ?
+
+- [ ] Un seul neurone, du cortex au muscle
+- [x] Deux : le neurone pyramidal (cortex → moelle) et le motoneurone (moelle → muscle)
+- [ ] Quatre
+- [ ] Aucun, c'est une voie hormonale
+
+> Ils communiquent par une synapse située dans la corne antérieure de la moelle.
+
+## Question
+
+Par quelle structure passent presque toutes les informations sensorielles avant d'atteindre le cortex ?
+
+- [ ] Le cervelet
+- [x] Le thalamus
+- [ ] L'hypophyse
+- [ ] Le bulbe olfactif
+
+> L'odorat fait exception : il n'y fait pas relais avant d'atteindre le cortex.
+
+## Question
+
+Une lésion du lobe occipital gauche entraîne :
+
+- [ ] Une paralysie du bras gauche
+- [x] La perte de la vision dans le champ visuel droit
+- [ ] Une aphasie de Broca
+- [ ] Une surdité totale
+
+> Chaque hémisphère traite le champ visuel du côté opposé.
+
+## Question
+
+Quelle technique d'exploration du cerveau nécessite l'injection d'un traceur radioactif ?
+
+- [ ] L'EEG
+- [ ] L'IRM
+- [x] La TEP (tomographie par émission de positons)
+- [ ] L'IRMf
+
+> L'IRMf mesure, elle, l'afflux de sang oxygéné sans injection.
