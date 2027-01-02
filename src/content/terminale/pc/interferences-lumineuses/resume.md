@@ -18,14 +18,14 @@ source: https://samacours.com/programmes/terminale/sciences
 
 :::formule Différence de marche (Young)
 $$
-\boxed{\delta = a\,\sin i}
+\boxed{\delta = d_2 - d_1 = \frac{a\,x}{D}}
 $$
 
-| Condition | Situation |
-| --- | --- |
-| $\delta = 0$ | frange centrale, claire |
-| $\delta = p\lambda$ | frange claire d’ordre $p$ |
-| $\delta = (2p+1)\lambda/2$ | frange sombre |
+| Condition | Situation | Position |
+| --- | --- | --- |
+| $\delta = 0$ | frange centrale, brillante | $x = 0$ |
+| $\delta = p\lambda$ | frange brillante d’ordre $p$ | $x = p\lambda D/a$ |
+| $\delta = (2p+1)\lambda/2$ | frange obscure | $x = (2p+1)\lambda D/2a$ |
 :::
 
 :::formule Interfrange
@@ -47,7 +47,7 @@ Conversions : $1\ \text{nm} = 10^{-9}$ m, $1\ \text{mm} = 10^{-3}$ m.
 ## Méthode express
 
 1. Convertir toutes les longueurs en **mètres** (mm → $10^{-3}$, nm → $10^{-9}$).
-2. Identifier la question : interfrange ($e = \lambda D/a$), différence de marche ($\delta = a\sin i$) ou mesure de $\lambda$.
+2. Identifier la question : interfrange ($e = \lambda D/a$), différence de marche ($\delta = ax/D$) ou mesure de $\lambda$.
 3. Appliquer les conditions : clair si $\delta = p\lambda$, sombre si $\delta = (2p+1)\lambda/2$.
 4. Vérifier l’ordre de grandeur : $e$ est typiquement de l’ordre du millimètre ; $\lambda$ de 400 à 700 nm.
 5. Interpréter : plus $a$ est petit, plus les franges sont écartées ; la rouge donne $e$ plus grand que le vert.
@@ -63,7 +63,8 @@ Conversions : $1\ \text{nm} = 10^{-9}$ m, $1\ \text{mm} = 10^{-3}$ m.
 ## Vocabulaire
 
 - **Interférences** : superposition de deux ondes cohérentes → franges claires/sombres.
-- **Cohérence** : même fréquence, rapport de phase constant.
+- **Cohérence** : même fréquence, déphasage constant.
+- **Champ d’interférences** : zone où les deux faisceaux se superposent.
 - **Différence de marche $\delta$** : différence des chemins parcourus par les deux ondes.
 - **Interfrange $e$** : distance entre deux franges claires consécutives.
 - **Ordre $p$** : rang de la frange ($p = 0$ au centre).

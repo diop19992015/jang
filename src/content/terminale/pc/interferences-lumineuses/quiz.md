@@ -178,3 +178,47 @@ Quelle couleur donne l'interfrange le plus grand en lumière visible ?
 - [x] Le rouge
 
 > C'est la radiation visible de plus grande longueur d'onde.
+
+## Question
+
+Où se trouve la première frange obscure de part et d'autre du centre de l'écran ?
+
+- [ ] À la distance $e$ du centre
+- [x] À la distance $e/2$ du centre
+- [ ] À la distance $2e$ du centre
+- [ ] Au centre de l'écran
+
+> Pour $p = 0$, $x = \lambda D / 2a = e/2$ : une frange obscure est à mi-chemin entre deux franges brillantes.
+
+## Question
+
+Quelles sont les conditions pour que deux sources lumineuses soient cohérentes ?
+
+- [ ] Elles ont la même intensité
+- [x] Elles ont la même fréquence et un déphasage constant
+- [ ] Elles sont à la même distance de l'écran
+- [ ] Elles émettent de la lumière blanche
+
+> On les obtient en tirant les deux ondes d'une même source, comme avec les fentes de Young.
+
+## Question
+
+Qu'observe-t-on au centre de l'écran avec une source de lumière blanche ?
+
+- [ ] Une frange noire
+- [x] Une frange blanche, entourée de franges irisées
+- [ ] Une frange rouge
+- [ ] Aucune frange
+
+> En $\delta = 0$, toutes les radiations se renforcent ; ailleurs, les franges des différentes couleurs ne coïncident plus.
+
+## Question
+
+Sur l'écran, on mesure $12{,}0\ \mathrm{mm}$ pour 6 interfranges. Quelle est la valeur de l'interfrange ?
+
+- [ ] $72\ \mathrm{mm}$
+- [ ] $6{,}0\ \mathrm{mm}$
+- [x] $2{,}0\ \mathrm{mm}$
+- [ ] $0{,}5\ \mathrm{mm}$
+
+> $e = 12{,}0 / 6 = 2{,}0\ \mathrm{mm}$ ; mesurer plusieurs interfranges réduit l'incertitude relative.

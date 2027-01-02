@@ -25,7 +25,7 @@ On étudie trois situations :
 
 **1. Polluants responsables.**
 
-- **Situation A** : le **monoxyde de carbone** $\mathrm{CO}$, issu de la combustion incomplète des carburants dans les moteurs en panne de rendement, coincés dans les embouteillages. Il s’ajoute aux oxydes d’azote et aux particules.
+- **Situation A** : le **monoxyde de carbone** $\mathrm{CO}$, issu de la combustion incomplète des carburants dans les moteurs mal réglés ou tournant au ralenti dans les embouteillages. Il s’ajoute aux oxydes d’azote et aux particules.
 - **Situation B** : le **dioxyde de soufre** $\mathrm{SO_2}$, libéré par la combustion du soufre contenu dans le charbon. Il donne les **pluies acides**.
 - **Situation C** : les **fréons** (chlorofluorocarbures, $\mathrm{CF_2Cl_2}$), qui libèrent des atomes de chlore libres en stratosphère.
 
@@ -57,13 +57,13 @@ $$
 \mathrm{ClO}\cdot + \mathrm{O} \longrightarrow \mathrm{Cl}\cdot + \mathrm{O_2}
 $$
 
-Le chlore n’est pas consommé : c’est un **catalyseur**, et un seul atome peut détruire jusqu’à un million de molécules d’ozone. C’est pourquoi de très petites quantités de fréons suffisent à appauvrir la couche d’ozone.
+Le chlore n’est pas consommé : c’est un **catalyseur**, et un seul atome peut détruire de l’ordre de 100 000 molécules d’ozone. C’est pourquoi de très petites quantités de fréons suffisent à appauvrir la couche d’ozone.
 
 **4. Mesures de prévention.**
 
 - **Situation A** : développer les transports en commun, limiter les véhicules anciens et organiser la circulation (mesure locale, applicable à Dakar).
 - **Situation B** : désulfuration des fumées industrielles, remplacement du charbon par du gaz naturel ou des énergies renouvelables.
-- **Situation C** : interdiction des CFC, conformément à l’accord de Montréal (1987), et remplacement par des fluides sans chlore.
+- **Situation C** : interdiction des CFC, conformément au protocole de Montréal (1987), et remplacement par des fluides sans chlore ; récupération des fluides des vieux réfrigérateurs et climatiseurs.
 
 :::remarque Réflexe de réponse
 À chaque situation, lie toujours **polluant → réaction → conséquence → solution** : ce fil conducteur permet de répondre à toutes les questions d’exposé.

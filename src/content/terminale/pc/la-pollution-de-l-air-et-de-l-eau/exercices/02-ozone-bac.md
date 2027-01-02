@@ -10,7 +10,7 @@ indices:
 
 ## Énoncé
 
-Les scientifiques ont observé un appauvrissement de la couche d’ozone au-dessus de l’hémisphère Sud en hiver austral.
+Les scientifiques observent chaque année un appauvrissement important de la couche d’ozone au-dessus de l’Antarctique, au printemps austral (septembre-octobre).
 
 **Partie A — Couche d’ozone et fréons (5 points)**
 
@@ -49,7 +49,7 @@ $$
 \mathrm{O_3} + \mathrm{O} \longrightarrow 2 \ \mathrm{O_2}
 $$
 
-**4.** Dans ces réactions, l’atome de chlore **n’est pas consommé** : il est reformé à la seconde étape. C’est un **catalyseur** : un même atome de chlore enchaîne les cycles de destruction et peut éliminer de l’ordre de $10^5$ à $10^6$ molécules d’ozone avant de réagir définitivement. Une concentration infime de fréons dans l’atmosphère suffit donc à produire un appauvrissement majeur : c’est l’argument souvent demandé au BAC.
+**4.** Dans ces réactions, l’atome de chlore **n’est pas consommé** : il est reformé à la seconde étape. C’est un **catalyseur** : un même atome de chlore enchaîne les cycles de destruction et peut éliminer de l’ordre de $10^5$ molécules d’ozone avant d’être piégé. Une concentration infime de fréons dans l’atmosphère suffit donc à produire un appauvrissement majeur.
 
 **Partie B**
 
@@ -57,9 +57,9 @@ $$
 
 **6.** Ce sont deux phénomènes distincts. L’**effet de serre** se produit en basse atmosphère : les gaz ($\mathrm{CO_2}$, $\mathrm{CH_4}$) absorbent l’infrarouge émis par le sol et provoquent un réchauffement climatique. L’**appauvrissement de l’ozone** se produit en stratosphère : les fréons détruisent $\mathrm{O_3}$ et laissent passer davantage d’UV. Le premier est un problème de climat et d’énergie, le second un problème de rayonnement et de santé ; ils n’ont ni les mêmes gaz, ni les mêmes conséquences.
 
-**7.** Deux mesures applicables au Sénégal : (i) **développer les énergies renouvelables** — le pays dispose d’un fort ensoleillement, le solaire photovoltaïque (parc de Bokhol) permet de réduire la combustion du charbon et donc les émissions de $\mathrm{SO_2}$ et de $\mathrm{CO_2}$ ; (ii) **organiser la collecte et le traitement des déchets** : remplacer le brûlage à l’air libre des ordures, qui libère $\mathrm{CO}$, particules et dioxines, par l’enfouissement contrôlé, le compostage et le recyclage, avec une sensibilisation des populations.
+**7.** Deux mesures applicables au Sénégal : (i) **développer les énergies renouvelables** — le pays dispose d’un fort ensoleillement, le solaire photovoltaïque (centrale de Bokhol) permet de réduire la combustion du fioul et du charbon dans les centrales, donc les émissions de $\mathrm{SO_2}$ et de $\mathrm{CO_2}$ ; (ii) **organiser la collecte et le traitement des déchets** : remplacer le brûlage à l’air libre des ordures, qui libère $\mathrm{CO}$, particules et dioxines, par l’enfouissement contrôlé, le compostage et le recyclage, avec une sensibilisation des populations.
 
-:::methode Ce que le correcteur attend
+:::methode Points clés
 - Les deux étapes du cycle **avec les formules** et le bilan simplifié.
 - Le mot **catalyseur** et l’idée de régénération, expliqués en phrase complète.
 - Une distinction nette entre les deux phénomènes (couche, gaz, effet).

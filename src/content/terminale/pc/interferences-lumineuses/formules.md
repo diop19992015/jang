@@ -2,17 +2,18 @@
 
 :::formule Différence de marche
 $$
-\boxed{\delta = a\,\sin i}
+\boxed{\delta = d_2 - d_1 = \frac{a\,x}{D}}
 $$
 
 | Grandeur | Symbole | Unité SI |
 | --- | --- | --- |
 | Écartement des fentes | $a$ | m |
-| Angle d’observation | $i$ | rad |
+| Abscisse du point sur l’écran | $x$ | m |
+| Distance fentes-écran | $D$ | m |
 | Différence de marche | $\delta$ | m |
 | Longueur d’onde | $\lambda$ | m |
 
-Pour $i$ petit : $\sin i \approx i$ (radians) et $\delta \approx a\,i$.
+Forme angulaire : $\delta \approx a\sin\theta \approx a\,\theta$ ($\theta$ en radians, petit).
 :::
 
 :::formule Conditions d’interférence
@@ -21,17 +22,21 @@ $$
 \text{Extinction (sombre) : } \delta = (2p+1)\,\frac{\lambda}{2}
 $$
 
-avec $p = 0, 1, 2, \dots$
+avec $p$ entier relatif. Ordre d’interférence : $p = \delta/\lambda$.
 
-| $p$ | $\delta$ | Frange |
+| $\delta$ | Ordre $\delta/\lambda$ | Frange |
 | --- | --- | --- |
-| 0 | $0$ | centrale, claire |
-| 1 | $\lambda$ (ou $3\lambda/2$) | claire (ou sombre) |
-| 2 | $2\lambda$ (ou $5\lambda/2$) | claire (ou sombre) |
+| $0$ | 0 | centrale, brillante |
+| $\lambda/2$ | 0,5 | 1ʳᵉ frange obscure |
+| $\lambda$ | 1 | brillante d’ordre 1 |
+| $3\lambda/2$ | 1,5 | 2ᵉ frange obscure |
+| $2\lambda$ | 2 | brillante d’ordre 2 |
+
+Positions : $x_{\text{brillante}} = p\,\dfrac{\lambda D}{a}$, $\quad x_{\text{obscure}} = (2p+1)\,\dfrac{\lambda D}{2a}$.
 :::
 
 :::remarque Énergie conservée
-Les interférences ne créent ni n’anéantissent l’énergie : elles la **répartissent**. La somme des intensités des franges claires et sombres reste compatible avec l’intensité totale des deux sources.
+Les interférences ne créent ni ne détruisent d’énergie : elles la **répartissent** autrement sur l’écran. L’énergie qui manque dans les franges obscures se retrouve dans les franges brillantes.
 :::
 
 ## Interfrange
@@ -95,15 +100,15 @@ $$
 :::
 
 :::remarque Figure avec lumière blanche
-La frange centrale est blanche (toutes les longueurs d’onde se renforcent à $\delta = 0$) ; les suivantes sont colorées : le violet ($\lambda$ petit) est plus proche du centre que le rouge. C’est le spectre de Young.
+La frange centrale est blanche (toutes les longueurs d’onde se renforcent à $\delta = 0$) ; les suivantes sont irisées : le violet ($\lambda$ petit) est plus proche du centre que le rouge. Loin du centre, les franges se brouillent (blanc d’ordre supérieur).
 :::
 
 ## Diffraction (rappel)
 
 :::formule Diffraction par une fente unique
-L’angle d’ouverture du faisceau diffracté est :
+Le demi-angle de la tache centrale de diffraction, pour une fente de largeur $b$, est :
 $$
-\sin i = \frac{\lambda}{a_{\text{fente}}}
+\theta \approx \frac{\lambda}{b} \quad (\text{rad})
 $$
 
 Plus la fente est étroite, plus le faisceau s’écarte : la lumière « contourne » l’obstacle, ce qu’un modèle corpusculaire strict ne permet pas.

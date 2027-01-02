@@ -9,7 +9,7 @@
 | Monoxyde d’azote | $\mathrm{NO}$ | moteurs | précurseur du smog |
 | Dioxyde d’azote | $\mathrm{NO_2}$ | industrie, trafic | pluies acides |
 | Ozone troposphérique | $\mathrm{O_3}$ | photochimie | irritant respiratoire |
-| Méthane | $\mathrm{CH_4}$ | élevage, rizières | effet de serre (×25 le $\mathrm{CO_2}$) |
+| Méthane | $\mathrm{CH_4}$ | élevage, rizières, décharges | effet de serre (environ 28 fois celui du $\mathrm{CO_2}$ à masse égale, sur 100 ans) |
 | Particules | $\mathrm{PM_{10}}$, $\mathrm{PM_{2,5}}$ | combustion, poussière | respiratoires |
 :::
 
@@ -50,6 +50,8 @@ $$
 \mathrm{O} + \mathrm{O_2} \longrightarrow \mathrm{O_3}
 \qquad
 \mathrm{O_3} + h\nu \longrightarrow \mathrm{O_2} + \mathrm{O}
+\qquad
+\mathrm{O} + \mathrm{O_3} \longrightarrow 2\,\mathrm{O_2}
 $$
 :::
 
@@ -74,7 +76,7 @@ $$
 :::
 
 :::remarque Nombres à citer
-Un atome de chlore détruit de **100 000 à 1 million** de molécules d’ozone. Les CFC ont été interdits par l’**accord de Montréal (1987)** : la couche d’ozone se reconstitue lentement.
+Un atome de chlore peut détruire de l’ordre de **100 000** molécules d’ozone avant d’être piégé (par exemple sous forme de $\mathrm{HCl}$). Les CFC ont été interdits par le **protocole de Montréal (1987)** : la couche d’ozone se reconstitue lentement.
 :::
 
 ## Qualité de l’eau
@@ -107,7 +109,7 @@ $$
 2 \ \mathrm{CO} + 2 \ \mathrm{NO} \longrightarrow 2 \ \mathrm{CO_2} + \mathrm{N_2}
 $$
 
-Le platine et le rhodium convertissent $\mathrm{CO}$ et $\mathrm{NO}$ en espèces moins nocives.
+Le platine, le palladium et le rhodium catalysent aussi l’oxydation des hydrocarbures imbrûlés en $\mathrm{CO_2}$ et $\mathrm{H_2O}$.
 :::
 
 | Problème | Solution technique | Solution humaine |
@@ -116,5 +118,5 @@ Le platine et le rhodium convertissent $\mathrm{CO}$ et $\mathrm{NO}$ en espèce
 | $\mathrm{NO_x}$, $\mathrm{CO}$ | pot catalytique | transports en commun |
 | Eaux usées | station d’épuration | non-rejet des huiles et solvants |
 | Déchets | tri, compostage, recyclage | réduction à la source |
-| CFC | fluides de substitution | accord de Montréal (1987) |
+| CFC | fluides de substitution | protocole de Montréal (1987) |
 | Climat | efficacité énergétique | accord de Paris (2015) |

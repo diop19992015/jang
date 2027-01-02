@@ -31,9 +31,9 @@ source: https://samacours.com/programmes/terminale/sciences
 $$
 2 \ \mathrm{SO_2} + \mathrm{O_2} + 2 \ \mathrm{H_2O} \longrightarrow 2 \ \mathrm{H_2SO_4}
 \qquad
-\mathrm{NO_2} + \mathrm{H_2O} \longrightarrow \mathrm{HNO_3} + \mathrm{NO}
+3\,\mathrm{NO_2} + \mathrm{H_2O} \longrightarrow 2\,\mathrm{HNO_3} + \mathrm{NO}
 $$
-Pluie naturelle : pH ≈ 5,6. Pluie acide : pH < 5,6.
+Pluie naturelle : pH ≈ 5,6 ($\mathrm{CO_2}$ dissous). Pluie acide : pH < 5,6.
 :::
 
 :::formule Cycle du chlore et couche d’ozone
@@ -50,7 +50,8 @@ Bilan : $\mathrm{O_3} + \mathrm{O} \longrightarrow 2 \ \mathrm{O_2}$. Le chlore 
 
 :::formule Pollution de l’eau
 - **Eutrophisation** : nitrates + phosphates → algues → oxygène épuisé → mort des poissons.
-- **Indicateurs** : DBO$_5$ (oxygène consommé en 5 jours), oxygène dissous, métaux lourds.
+- **Indicateurs** : DBO$_5$ (oxygène consommé en 5 jours), DCO, oxygène dissous, pH, nitrates, métaux lourds.
+- **Métaux lourds** (Hg, Pb, Cd) : bioaccumulation le long des chaînes alimentaires.
 :::
 
 ## Méthode express — l’exposé en 6 parties
@@ -59,7 +60,7 @@ Bilan : $\mathrm{O_3} + \mathrm{O} \longrightarrow 2 \ \mathrm{O_2}$. Le chlore 
 2. Citer 4 polluants avec origine et effet.
 3. Développer un phénomène : **couche d’ozone et fréons** (cycles de Chapman et du chlore).
 4. Donner les conséquences : pluies acides, effet de serre, eutrophisation.
-5. Proposer des solutions : techniques (catalyseur, épuration) et humaines (accords de Montréal et de Paris).
+5. Proposer des solutions : techniques (pot catalytique, désulfuration, épuration) et humaines (protocole de Montréal, accord de Paris).
 6. Conclure sur des exemples locaux (transports, déchets, énergie solaire au Sénégal).
 
 :::erreur Les erreurs qui coûtent des points
@@ -71,7 +72,7 @@ Bilan : $\mathrm{O_3} + \mathrm{O} \longrightarrow 2 \ \mathrm{O_2}$. Le chlore 
 
 ## Vocabulaire
 
-- **Polluant** : substance présente en excès et nuisible.
+- **Polluant** : substance introduite dans un milieu en quantité suffisante pour nuire aux êtres vivants ou aux biens.
 - **Pluie acide** : pluie de pH < 5,6 riche en acides sulfurique et nitrique.
 - **Effet de serre** : réchauffement par les gaz absorbant l’infrarouge.
 - **Couche d’ozone** : zone d’$\mathrm{O_3}$ stratosphérique filtrant les UV.

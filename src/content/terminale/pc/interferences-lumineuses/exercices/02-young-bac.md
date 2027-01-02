@@ -24,7 +24,7 @@ L’expérience de Young est réalisée avec un laser vert. L’écartement des 
 **Partie B — Conditions d’interférence (4 points)**
 
 5. Écrire les conditions de renforcement et d’extinction en fonction de la différence de marche. **(2 pts)**
-6. Calculer l’angle $i$ correspondant à la frange claire d’ordre 1 (petit angle autorisé). **(1 pt)**
+6. Calculer l’angle $\theta$ sous lequel on voit, depuis le milieu des fentes, la frange brillante d’ordre 1 (petit angle autorisé). **(1 pt)**
 7. Que devient l’interfrange si l’on double la distance $D$ ? Justifier. **(1 pt)**
 
 **Partie C — Analyse critique (3 points)**
@@ -63,15 +63,15 @@ $$
 **Partie B**
 
 **5.** 
-- Renforcement (frange claire) : $\delta = a\sin i = p\,\lambda$, avec $p = 0, 1, 2, \dots$
-- Extinction (frange sombre) : $\delta = a\sin i = (2p+1)\dfrac{\lambda}{2}$
+- Renforcement (frange brillante) : $\delta = \dfrac{ax}{D} = p\,\lambda$, avec $p$ entier relatif ;
+- Extinction (frange obscure) : $\delta = \dfrac{ax}{D} = (2p+1)\dfrac{\lambda}{2}$.
 
-**6.** Pour $p = 1$ avec le petit angle ($\sin i \approx i$) :
+**6.** Pour $p = 1$, $\delta = a\sin\theta = \lambda$ ; avec le petit angle ($\sin\theta \approx \theta$) :
 $$
-i \approx \frac{\lambda}{a} = \frac{5{,}0 \times 10^{-7}}{2{,}5 \times 10^{-4}} = 2{,}0 \times 10^{-3}\ \text{rad}
+\theta \approx \frac{\lambda}{a} = \frac{5{,}0 \times 10^{-7}}{2{,}5 \times 10^{-4}} = 2{,}0 \times 10^{-3}\ \text{rad}
 $$
 
-Soit $i \approx 0{,}002$ rad (environ $0{,}11°$) : l’angle est bien petit, l’approximation est valide.
+Soit $\theta \approx 0{,}002$ rad (environ $0{,}11°$) : l’angle est bien petit, l’approximation est valide. On vérifie : $\tan\theta \approx x_1/D = 6{,}0 \times 10^{-3}/3{,}0 = 2{,}0 \times 10^{-3}$.
 
 **7.** $e = \lambda D/a$ est proportionnelle à $D$ : si l’on double la distance, l’interfrange est **doublée** ($e' = 12$ mm), les franges s’écartent et la figure s’étale sur l’écran.
 
@@ -79,9 +79,9 @@ Soit $i \approx 0{,}002$ rad (environ $0{,}11°$) : l’angle est bien petit, l�
 
 **8.** Avec une lampe blanche, chaque longueur d’onde produit sa propre figure d’interfrange ($e \propto \lambda$). Au centre ($\delta = 0$), toutes les longueurs d’onde se renforcent : la frange centrale reste **blanche**. À l’extérieur, les figures de couleur différente ne coïncident plus : on observe des franges **colorées**, le violet ($\lambda \approx 400$ nm, $e$ petit) étant plus proche du centre que le rouge ($\lambda \approx 700$ nm, $e$ grand).
 
-**9.** Il faut une source **monochromatique** pour que toutes les franges d’une même couleur aient la même interfrange (sinon les figures se superposent et le contraste disparaît), et **cohérente** (même fréquence, rapport de phase constant) pour que le déphasage entre les deux ondes reste fixe dans le temps : avec deux sources indépendantes, les franges bougeraient en permanence et deviendraient invisibles.
+**9.** Il faut une source **monochromatique** pour que toutes les franges aient la même interfrange (sinon les systèmes de franges des différentes couleurs se superposent et le contraste disparaît), et des sources **cohérentes** (même fréquence, déphasage constant) pour que le déphasage entre les deux ondes reste fixe dans le temps : avec deux sources indépendantes, les franges bougeraient en permanence et deviendraient invisibles.
 
-:::methode Ce que le correcteur attend
+:::methode Points clés
 - Les conversions et $e = 6{,}0$ mm avec unité.
 - Les positions $x_p = p\,e$ et l’ordre déduit par division.
 - Les deux conditions d’interférence correctement distinguées.

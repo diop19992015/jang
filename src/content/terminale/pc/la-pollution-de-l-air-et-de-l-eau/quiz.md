@@ -178,3 +178,47 @@ Pourquoi les nitrates sont-ils surveillés dans l'eau de boisson ?
 - [ ] Parce qu'ils colorent l'eau en bleu
 
 > Ils gênent le transport du dioxygène par le sang des bébés.
+
+## Question
+
+Quelle est l'équation équilibrée de la réaction du dioxyde d'azote avec l'eau ?
+
+- [ ] $\mathrm{NO_2} + \mathrm{H_2O} \longrightarrow \mathrm{HNO_3} + \mathrm{NO}$
+- [x] $3\,\mathrm{NO_2} + \mathrm{H_2O} \longrightarrow 2\,\mathrm{HNO_3} + \mathrm{NO}$
+- [ ] $\mathrm{NO_2} + \mathrm{H_2O} \longrightarrow \mathrm{H_2SO_4}$
+- [ ] $2\,\mathrm{NO_2} + \mathrm{H_2O} \longrightarrow \mathrm{HNO_3}$
+
+> On vérifie : 3 N, 7 O et 2 H de chaque côté. L'acide nitrique formé contribue aux pluies acides.
+
+## Question
+
+L'effet de serre naturel est-il néfaste ?
+
+- [ ] Oui, il faut le supprimer
+- [x] Non : sans lui, la température moyenne de la Terre serait d'environ $-18\ °\mathrm{C}$ ; c'est son renforcement par les activités humaines qui pose problème
+- [ ] Oui, il détruit la couche d'ozone
+- [ ] Non, car il ne concerne que la stratosphère
+
+> Le renforcement de l'effet de serre provoque le réchauffement climatique.
+
+## Question
+
+Dans quelle couche de l'atmosphère l'ozone est-il un polluant ?
+
+- [x] Dans la troposphère (basse atmosphère), où il irrite les voies respiratoires
+- [ ] Dans la stratosphère, où il absorbe les UV
+- [ ] Dans les deux couches
+- [ ] Dans aucune couche
+
+> Dans la stratosphère, au contraire, il est protecteur.
+
+## Question
+
+Que mesure la DCO d'une eau ?
+
+- [ ] Le dioxygène consommé en 5 jours par les bactéries
+- [x] Le dioxygène nécessaire pour oxyder chimiquement toute la matière oxydable qu'elle contient
+- [ ] Sa concentration en chlore
+- [ ] Sa conductivité
+
+> La DCO est toujours supérieure ou égale à la DBO$_5$, qui ne compte que la matière biodégradable.

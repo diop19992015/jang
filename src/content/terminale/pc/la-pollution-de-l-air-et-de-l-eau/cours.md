@@ -14,8 +14,8 @@ partie: Chimie — Pollution
 source: https://samacours.com/programmes/terminale/sciences
 ---
 
-:::remarque À quoi ça sert au BAC ?
-La pollution est le dernier chapitre de la série L et il est **toujours traité en exposé rédigé**. Trois blocs de points : (1) identifier un polluant et son origine, (2) expliquer un phénomène — **couche d’ozone et fréons** est le plus classique, avec le cycle du chlore catalytique —, (3) proposer des solutions de protection. Apprendre les deux équations du cycle de l’ozone et les noms des principaux polluants suffit à prendre la majorité des points.
+:::remarque Objectif du chapitre
+Un **polluant** est une substance introduite dans un milieu (air, eau, sol) en quantité suffisante pour nuire aux êtres vivants ou aux biens. On identifie les principaux polluants de l’air et de l’eau, leur origine et leurs effets ; on explique trois phénomènes — **pluies acides**, **renforcement de l’effet de serre** et **destruction de la couche d’ozone** par les fréons (cycle catalytique du chlore) — puis l’**eutrophisation** des eaux, et l’on présente les moyens de protection.
 :::
 
 ## Les polluants de l’air
@@ -24,10 +24,10 @@ La pollution est le dernier chapitre de la série L et il est **toujours traité
 | Polluant | Formule | Origine principale | Effet |
 | --- | --- | --- | --- |
 | Monoxyde de carbone | $\mathrm{CO}$ | combustion incomplète (moteurs, charbon) | asphyxiant, toxique |
-| Dioxyde de carbone | $\mathrm{CO_2}$ | combustion de combustibles fossiles | effet de serre |
+| Dioxyde de carbone | $\mathrm{CO_2}$ | combustion de combustibles fossiles, déforestation | effet de serre |
 | Dioxyde de soufre | $\mathrm{SO_2}$ | combustion du soufre (charbon, fioul) | pluies acides |
 | Oxydes d’azote | $\mathrm{NO}$, $\mathrm{NO_2}$ | moteurs, foudre, industrie | pluies acides, smog |
-| Ozone troposphérique | $\mathrm{O_3}$ | réaction photochimique $\mathrm{NO_x}$ + HC | irritant, smog |
+| Ozone troposphérique | $\mathrm{O_3}$ | réaction, sous l’effet du soleil, entre $\mathrm{NO_x}$ et hydrocarbures | irritant, smog |
 | Hydrocarbures | $\mathrm{C_xH_y}$ | carburants, solvants | cancérigènes, smog |
 | Particules | $\mathrm{PM_{2,5}}$, $\mathrm{PM_{10}}$ | combustion, poussière, chantiers | respiratoires |
 | Plomb | $\mathrm{Pb}$ | anciens carburants, batteries | neurotoxique |
@@ -46,19 +46,19 @@ $$
 $$
 
 $$
-\mathrm{NO_2} + \mathrm{H_2O} \longrightarrow \mathrm{HNO_3} + \mathrm{NO}
+3\,\mathrm{NO_2} + \mathrm{H_2O} \longrightarrow 2\,\mathrm{HNO_3} + \mathrm{NO}
 $$
 
-Le pH des pluies naturelles est d’environ 5,6 ; les pluies acides descendent en dessous de 5. Elles détruisent la végétation, les sols, les bâtiments et acidifient les lacs.
+Le pH d’une pluie naturelle est d’environ 5,6, à cause du $\mathrm{CO_2}$ dissous ; on parle de pluie acide quand le pH est inférieur à 5,6 (souvent entre 4 et 5). Les pluies acides font dépérir les forêts, appauvrissent les sols, acidifient les lacs (mort des poissons) et attaquent les monuments en calcaire et les métaux.
 :::
 
 :::definition Effet de serre
-L’effet de serre est le réchauffement naturel de la Terre dû à certains gaz ($\mathrm{CO_2}$, $\mathrm{CH_4}$, $\mathrm{O_3}$, $\mathrm{H_2O}$) qui absorbent le rayonnement infrarouge émis par le sol. L’excès dû aux activités humaines le renforce : c’est le **réchauffement climatique**.
+L’effet de serre est un phénomène naturel : certains gaz de l’atmosphère ($\mathrm{H_2O}$, $\mathrm{CO_2}$, $\mathrm{CH_4}$, $\mathrm{O_3}$, $\mathrm{N_2O}$, CFC) laissent passer la lumière du Soleil mais absorbent une partie du rayonnement **infrarouge** émis par le sol, puis le réémettent en partie vers la Terre. Sans lui, la température moyenne serait d’environ $-18\ °\mathrm{C}$ au lieu de $+15\ °\mathrm{C}$. L’augmentation des gaz à effet de serre due aux activités humaines le **renforce** : c’est le **réchauffement climatique** (élévation du niveau des mers, sécheresses, érosion côtière).
 :::
 
 :::erreur Les erreurs qui coûtent des points
 1. Confondre **effet de serre** (gaz à effet de serre, $\mathrm{CO_2}$) et **trou d’ozone** (fréons, stratosphère) : deux phénomènes différents, dans deux couches différentes.
-2. Dire que le $\mathrm{CO_2}$ est toxique à l’origine de la pollution de l’air : à doses atmosphériques, son problème est le climat, pas la toxicité directe.
+2. Présenter le $\mathrm{CO_2}$ comme un gaz toxique : aux teneurs atmosphériques, il n’est pas toxique ; le problème est son effet sur le climat. C’est le **CO** qui est toxique.
 3. Écrire que l’ozone est uniquement bénéfique : il est **protecteur en stratosphère** et **polluant en troposphère**.
 :::
 
@@ -68,9 +68,9 @@ L’effet de serre est le réchauffement naturel de la Terre dû à certains gaz
 La couche d’ozone est une zone de la **stratosphère** (entre 15 et 35 km d’altitude) riche en $\mathrm{O_3}$, qui absorbe l’essentiel des rayonnements ultraviolets du Soleil et protège la vie sur Terre.
 :::
 
-:::formule Formation naturelle de l’ozone (cycle de Chapman)
+:::formule Formation et destruction naturelles de l’ozone (cycle de Chapman)
 $$
-\mathrm{O_2} + h\nu \ (UV) \longrightarrow 2 \ \mathrm{O}
+\mathrm{O_2} + h\nu \ (\text{UV}) \longrightarrow 2 \ \mathrm{O}
 $$
 
 $$
@@ -78,12 +78,16 @@ $$
 $$
 
 $$
-\mathrm{O_3} + h\nu \longrightarrow \mathrm{O_2} + \mathrm{O}
+\mathrm{O_3} + h\nu \ (\text{UV}) \longrightarrow \mathrm{O_2} + \mathrm{O}
+\qquad\qquad
+\mathrm{O} + \mathrm{O_3} \longrightarrow 2\,\mathrm{O_2}
 $$
+
+En absorbant les UV, l’ozone se décompose puis se reforme : sa concentration reste à peu près constante, tant qu’aucune espèce étrangère n’accélère sa destruction.
 :::
 
 :::definition Fréons (CFC)
-Les **fréons** sont des chlorofluorocarbures $\mathrm{CF_xCl_y}$, stables et inoffensifs dans les basses couches (anciens aérosols, fluides frigorigènes). En stratosphère, les rayons UV libèrent un **atome de chlore libre** :
+Les **fréons** sont des chlorofluorocarbures (CFC) comme $\mathrm{CFCl_3}$ ou $\mathrm{CF_2Cl_2}$, très stables et non toxiques dans les basses couches : on les utilisait comme gaz propulseurs d’aérosols, fluides frigorigènes (réfrigérateurs, climatiseurs) et agents moussants. Grâce à leur stabilité, ils montent lentement jusqu’à la stratosphère, où les UV cassent la liaison C–Cl et libèrent un **atome de chlore** (radical) :
 $$
 \mathrm{CF_2Cl_2} + h\nu \longrightarrow \mathrm{CF_2Cl} \cdot + \mathrm{Cl} \cdot
 $$
@@ -104,11 +108,11 @@ L’atome de chlore $\mathrm{Cl}\cdot$ est **régénéré** : il peut détruire 
 :::
 
 :::remarque Pourquoi un seul atome suffit-il ?
-Un catalyseur n’est pas consommé. Chaque atome de chlore libre détruit de 100 000 à 1 million de molécules d’ozone avant de s’associer à une autre espèce : c’est pour cela qu’une concentration minuscule de fréons a un effet considérable.
+Un catalyseur n’est pas consommé. Chaque atome de chlore libre peut détruire de l’ordre de 100 000 molécules d’ozone avant d’être piégé sous une forme inactive (par exemple HCl) : c’est pour cela qu’une concentration minuscule de fréons a un effet considérable.
 :::
 
 :::piege « Le trou d’ozone cause le réchauffement climatique »
-Faux : ce sont deux problèmes distincts. Le trou d’ozone (stratosphère, UV, fréons) est **réparé** par l’interdiction des CFC (accord de Montréal, 1987). L’effet de serre (troposphère, $\mathrm{CO_2}$, climat) n’a pas encore de solution aussi rapide.
+Faux : ce sont deux problèmes distincts. Le trou d’ozone (stratosphère, UV, fréons) se **résorbe lentement** depuis l’interdiction des CFC (protocole de Montréal, 1987) ; un retour à l’état des années 1980 est attendu vers le milieu ou la fin du XXIᵉ siècle. L’effet de serre (basse atmosphère, $\mathrm{CO_2}$, climat) n’a pas encore de solution aussi efficace.
 :::
 
 ## La pollution de l’eau
@@ -119,8 +123,9 @@ Faux : ce sont deux problèmes distincts. Le trou d’ozone (stratosphère, UV, 
 | Rejets ménagers | matières organiques, azote, phosphate | **eutrophisation**, manque d’oxygène |
 | Agriculture | nitrates $\mathrm{NO_3^-}$, phosphates, pesticides | algues, eau impropre à la boisson |
 | Industrie | métaux lourds ($\mathrm{Pb}$, $\mathrm{Hg}$, $\mathrm{Cd}$), solvants | toxicité, accumulation dans la chaîne alimentaire |
-| Hydrocarbures | pétrole et dérivés | étanchéité, mortalité aquatique |
-| Déchets plastiques | microplastic | ingestion par les organismes |
+| Hydrocarbures | pétrole et dérivés (marées noires, vidanges) | film en surface qui empêche le passage du dioxygène, oiseaux et poissons englués |
+| Déchets plastiques | sachets, bouteilles, microplastiques | ingestion par les animaux, obstruction des caniveaux |
+| Eaux chaudes | refroidissement des centrales | baisse du dioxygène dissous (pollution thermique) |
 :::
 
 :::definition Eutrophisation
@@ -131,7 +136,7 @@ L’**eutrophisation** est l’enrichissement excessif de l’eau en nutriments 
 | Indicateur | Signification |
 | --- | --- |
 | **DBO$_5$** | demande biochimique en oxygène : oxygène consommé en 5 jours par les micro-organismes pour dégrader la matière organique |
-| **DMO** | demande chimique en oxygène (dosage chimique, plus rapide) |
+| **DCO** | demande chimique en oxygène : oxygène nécessaire pour oxyder chimiquement toute la matière oxydable (mesure plus rapide) |
 | Oxygène dissous | $\geq 4$ mg·L$^{-1}$ pour une eau vivante |
 | pH | eau douce naturelle ≈ 6,5 – 8,5 |
 :::
@@ -147,7 +152,7 @@ Une DBO$_5$ **élevée** signifie beaucoup de matière organique à dégrader : 
 2. **Citer** 4 polluants avec origine et effet (tableau ci-dessus).
 3. **Développer** un phénomène : couche d’ozone et fréons (cycle du chlore) ou pluies acides.
 4. **Proposer** des solutions techniques : désulfuration, catalyseur dans les pots d’échappement, épuration des eaux, traitement des déchets.
-5. **Proposer** des solutions humaines : accords internationaux (Montréal 1987, Paris 2015), transports en commun, tri, énergies renouvelables.
+5. **Proposer** des solutions humaines : accords internationaux (protocole de Montréal 1987, accord de Paris 2015), transports en commun, tri, énergies renouvelables.
 6. **Conclure** sur le rôle du Sénégal : énergie solaire, lutte contre le brûlage des déchets, collecte et tri.
 :::
 
@@ -157,18 +162,20 @@ Une DBO$_5$ **élevée** signifie beaucoup de matière organique à dégrader : 
 | $\mathrm{SO_2}$ industriel | désulfuration des fumées, gaz naturel |
 | $\mathrm{NO_x}$ des véhicules | pot catalytique, normes Euro |
 | $\mathrm{CO}$ | pot catalytique : $2\mathrm{CO} + 2\mathrm{NO} \longrightarrow 2\mathrm{CO_2} + \mathrm{N_2}$ |
-| Eaux usées | station d'épuration : dégrillage, décantation, traitement biologique |
+| Eaux usées | station d’épuration : dégrillage, dessablage-déshuilage, décantation, traitement biologique (bactéries) |
+| Eau potable | dégrillage, coagulation-floculation, décantation, filtration, désinfection (chlore ou ozone) |
 | Déchets | tri, recyclage, enfouissement contrôlé, compostage |
 :::
 
 :::exemple Contexte sénégalais
-À Dakar, la pollution vient surtout des **embouteillages** (gaz d’échappement) et du **brûlage des déchets** dans les quartiers. Les solutions locales : développer les transports en commun et le stationnement organisé, collecter et trier les déchets, et miser sur les **énergies renouvelables** — le Sénégal dispose d’un fort ensoleillement (photovoltaïque de Bokhol et Malicounda) et de gaz naturel (Grand Tortue Ahmeyim) pour réduire la combustion du charbon.
+À Dakar, la pollution vient surtout des **embouteillages** (gaz d’échappement) et du **brûlage des déchets** dans les quartiers. Sur le littoral, les rejets d’eaux usées non traitées (baie de Hann) polluent la mer. Les solutions locales : développer les transports en commun (TER, BRT), collecter et trier les déchets, assainir les eaux usées, et miser sur les **énergies renouvelables** — fort ensoleillement (centrales solaires de Bokhol, Santhiou Mékhé, Ten Merina) et vent (parc éolien de Taïba Ndiaye) — ainsi que sur le gaz naturel, moins polluant que le fioul et le charbon.
 :::
 
 ## Ce qu’il faut retenir
 
 - Polluants majeurs : $\mathrm{CO}$, $\mathrm{CO_2}$, $\mathrm{SO_2}$, $\mathrm{NO_x}$, $\mathrm{O_3}$ troposphérique, particules, $\mathrm{CH_4}$.
 - **Pluies acides** : $\mathrm{SO_2}$ et $\mathrm{NO_x}$ → $\mathrm{H_2SO_4}$, $\mathrm{HNO_3}$ ; pH < 5,6.
+- **Effet de serre** : naturel et indispensable ; son renforcement par les activités humaines provoque le réchauffement climatique.
 - **Effet de serre** (troposphère, $\mathrm{CO_2}$) ≠ **trou d’ozone** (stratosphère, fréons).
 - Cycle du chlore : $\mathrm{Cl}\cdot + \mathrm{O_3} \to \mathrm{ClO}\cdot + \mathrm{O_2}$ puis $\mathrm{ClO}\cdot + \mathrm{O} \to \mathrm{Cl}\cdot + \mathrm{O_2}$ : le chlore est **catalytique**.
 - **Eutrophisation** : nitrates et phosphates → algues → asphyxie des eaux (DBO$_5$ élevée).
