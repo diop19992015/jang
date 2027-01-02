@@ -67,6 +67,7 @@ $$
 | --- | --- | --- | --- |
 | $\alpha$ | noyau ${}^{4}_{2}\text{He}$ | $+2e$ | feuille de papier |
 | $\beta^-$ | électron | $-e$ | quelques mm d’aluminium |
+| $\beta^+$ | positon | $+e$ | quelques mm d’aluminium |
 | $\gamma$ | photon | 0 | cm de plomb ou béton |
 :::
 
@@ -103,7 +104,7 @@ $$
 :::
 
 :::remarque Maximum de stabilité
-Les noyaux légers ($A < 60$) gagnent de l’énergie en **fusionnant**, les très lourds ($A > 200$) en **fissionnant** : les deux voies convergent vers le maximum de la courbe de stabilité.
+Les noyaux légers libèrent de l’énergie en **fusionnant**, les très lourds ($A > 200$ environ) en **fissionnant** : dans les deux cas, on obtient des noyaux dont l’énergie de liaison par nucléon est plus grande, plus proches du maximum ($A \approx 60$).
 :::
 
 ## Fission et fusion
@@ -117,7 +118,7 @@ $$
 | Grandeur | Ordre de grandeur |
 | --- | --- |
 | Énergie par fission | $200\ \text{MeV} = 3{,}2 \times 10^{-11}$ J |
-| Énergie par réaction chimique | $\sim 1$ eV |
+| Énergie par réaction chimique | quelques eV |
 | Énergie par kg d’${}^{235}\text{U}$ | $\sim 8 \times 10^{13}$ J |
 :::
 

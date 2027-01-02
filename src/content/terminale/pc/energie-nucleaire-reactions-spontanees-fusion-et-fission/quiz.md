@@ -7,7 +7,7 @@ demo: false
 
 Que signifie la demi-vie d’un radioisotope ?
 
-- [x] Le temps après lequel la moitié des noyaux restants s’est désintégrée
+- [x] La durée au bout de laquelle la moitié des noyaux présents s’est désintégrée
 - [ ] Le temps après lequel il ne reste plus de noyaux
 - [ ] Le temps au bout duquel l’activité double
 - [ ] La durée de vie totale du noyau
@@ -34,7 +34,7 @@ Quelle est la principale différence entre fission et fusion ?
 - [ ] Les deux processus sont identiques
 - [ ] La fusion a lieu à température ambiante
 
-> Fission : ${}^{235}\text{U}$ se scinde en fragments (~200 MeV). Fusion : deutérium + tritium → hélium (17,6 MeV), à plusieurs millions de degrés, comme dans le Soleil.
+> Fission : ${}^{235}\text{U}$ se scinde en deux noyaux plus légers (~200 MeV). Fusion : deutérium + tritium → hélium (17,6 MeV), à très haute température ; dans le Soleil, c'est l'hydrogène qui fusionne.
 
 ## Question
 
@@ -178,3 +178,47 @@ Pourquoi la fusion nucléaire exige-t-elle des températures de plusieurs millio
 - [ ] Pour éviter les rayonnements
 
 > C'est le cas au cœur des étoiles comme le Soleil.
+
+## Question
+
+Quel noyau est obtenu par désintégration $\beta^-$ du carbone 14, ${}^{14}_{6}\mathrm{C}$ ?
+
+- [ ] ${}^{14}_{5}\mathrm{B}$
+- [x] ${}^{14}_{7}\mathrm{N}$
+- [ ] ${}^{10}_{4}\mathrm{Be}$
+- [ ] ${}^{13}_{6}\mathrm{C}$
+
+> ${}^{14}_{6}\mathrm{C} \rightarrow {}^{14}_{7}\mathrm{N} + {}^{\ 0}_{-1}\mathrm{e}$ : $A$ se conserve et $Z$ augmente de 1.
+
+## Question
+
+Quelle particule est émise lors d'une désintégration $\beta^+$ ?
+
+- [ ] Un électron
+- [x] Un positon ${}^{0}_{1}\mathrm{e}$
+- [ ] Un neutron
+- [ ] Un noyau d'hélium
+
+> Un proton du noyau se transforme en neutron : $Z$ diminue de 1 et $A$ ne change pas.
+
+## Question
+
+L'activité d'un échantillon ancien de bois vaut le quart de celle d'un bois récent. Quel est son âge ($T_{1/2}$ du carbone 14 : 5 730 ans) ?
+
+- [ ] 2 865 ans
+- [ ] 5 730 ans
+- [x] 11 460 ans
+- [ ] 22 920 ans
+
+> Un quart correspond à deux demi-vies : $t = 2 \times 5\,730 = 11\,460$ ans.
+
+## Question
+
+Dans un réacteur nucléaire, quel est le rôle du modérateur (eau, graphite) ?
+
+- [ ] Absorber tous les neutrons
+- [x] Ralentir les neutrons pour qu'ils provoquent plus facilement la fission de l'uranium 235
+- [ ] Accélérer la réaction en chaîne sans limite
+- [ ] Stocker les déchets radioactifs
+
+> Les neutrons lents (thermiques) sont plus efficaces pour fissionner l'uranium 235 ; les barres de commande, elles, absorbent les neutrons en excès.

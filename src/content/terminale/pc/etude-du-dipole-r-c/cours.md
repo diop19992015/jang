@@ -13,9 +13,8 @@ partie: Physique — Électromagnétisme
 source: https://samacours.com/programmes/terminale/sciences
 ---
 
-:::remarque À quoi ça sert au BAC ?
-Le dipôle R-C est le pendant du dipôle R-L : le BAC y cherche la **constante de temps** $\tau = RC$, l'expression de $u_C(t)$ pendant la charge et la décharge, et l'interprétation du graphique. C'est un chapitre court à méthode fixe : écrire les deux équations ($u_C(0)$ et $u_C(\infty)$), calculer $\tau$, puis appliquer la formule exponentielle. On le retrouve aussi dans les filtres RC (traitement du signal) et les circuits de temporisation.
-
+:::remarque Objectif du chapitre
+Un dipôle R-C est l'association en série d'un conducteur ohmique de résistance $R$ et d'un condensateur de capacité $C$. On établit l'**équation différentielle** de la charge et de la décharge, on la résout, on définit la **constante de temps** $\tau = RC$ et on exploite les courbes $u_C(t)$ et $i(t)$. On étudie enfin l'énergie stockée par le condensateur.
 :::
 
 ## Rappels sur le condensateur
@@ -32,6 +31,11 @@ $$
 | Tension | $u_C$ | volt (V) |
 
 Pratiquement : $1\ \mu\text{F} = 10^{-6}$ F, $1\ \text{nF} = 10^{-9}$ F.
+
+En orientant le circuit et en appelant $q$ la charge de l'armature vers laquelle pointe le sens positif du courant (convention récepteur) :
+$$
+i = \frac{dq}{dt} = C\,\frac{du_C}{dt}
+$$
 :::
 
 :::formule Énergie emmagasinée
@@ -42,22 +46,24 @@ $$
 Le condensateur stocke de l'énergie dans son champ électrique, exactement comme la bobine la stocke dans son champ magnétique ($W = \frac{1}{2}Li^2$).
 :::
 
-:::definition Condensateur non chargé et charge parfaite
+:::definition Propriétés du condensateur
 - Un condensateur **non chargé** : $q = 0$ et $u_C = 0$.
-- Un condensateur sous tension : il ne laisse passer **aucun courant en régime permanent** ($i = 0$), mais il laisse passer le courant **transitoire** de charge.
-- Sa tension **ne peut pas changer brutalement** : $u_C(0^+) = u_C(0^-)$. C'est la propriété clé des calculs de BAC.
+- En **régime permanent** (tension constante), $i = C\,du_C/dt = 0$ : le condensateur chargé se comporte comme un **interrupteur ouvert**. Le courant ne circule que pendant le **régime transitoire** (charge ou décharge).
+- Sa tension est une **fonction continue du temps** : $u_C(0^+) = u_C(0^-)$ (une discontinuité demanderait un courant infini). L'intensité, elle, peut varier brusquement.
 :::
 
 ## Charge du condensateur
 
 :::formule Circuit de charge
-Un générateur de fem $\mathcal{E}$, une résistance $R$ et un condensateur $C$ en série, chargé à $t = 0$ :
+Un générateur de tension constante $\mathcal{E}$, une résistance $R$ et un condensateur $C$ initialement déchargé sont en série ; on ferme l'interrupteur à $t = 0$. La loi d'additivité des tensions donne :
 
 $$
 \mathcal{E} = R\,i + u_C, \qquad i = C\frac{\mathrm{d}u_C}{\mathrm{d}t}
+\quad\Rightarrow\quad
+\boxed{RC\,\frac{du_C}{dt} + u_C = \mathcal{E}}
 $$
 
-La solution est :
+Avec la condition initiale $u_C(0) = 0$, la solution est :
 
 $$
 \boxed{u_C(t) = \mathcal{E}\left(1 - e^{-t/\tau}\right)}, \qquad \boxed{\tau = R\,C}
@@ -66,6 +72,8 @@ $$
 $$
 i(t) = \frac{\mathcal{E}}{R}\,e^{-t/\tau}
 $$
+
+On vérifie en remplaçant : $RC \times \dfrac{\mathcal{E}}{\tau}e^{-t/\tau} + \mathcal{E} - \mathcal{E}e^{-t/\tau} = \mathcal{E}$ puisque $\tau = RC$.
 :::
 
 :::formule Constante de temps
@@ -104,7 +112,11 @@ Après $0{,}45$ s ($3\tau$), la tension atteint 95 % de 9 V, soit 8,6 V, et le c
 ## Décharge du condensateur
 
 :::formule Circuit de décharge
-Le condensateur chargé à $u_C(0) = U_0$ est déconnecté du générateur et mis en circuit avec la seule résistance $R$ :
+Le condensateur chargé sous la tension $U_0$ est déconnecté du générateur et relié à la seule résistance $R$ (en basculant un commutateur, par exemple). Avec la même orientation que pendant la charge :
+
+$$
+R\,i + u_C = 0 \quad\Rightarrow\quad RC\,\frac{du_C}{dt} + u_C = 0
+$$
 
 $$
 \boxed{u_C(t) = U_0\,e^{-t/\tau}}, \qquad \tau = RC
@@ -148,34 +160,33 @@ $$
 - **Charge** : $u_C(t)$ est une exponentielle **croissante** concave, asymptote $\mathcal{E}$ ; $i(t)$ est une exponentielle **décroissante** partant de $\mathcal{E}/R$.
 - **Décharge** : $u_C(t)$ est une exponentielle **décroissante** asymptote 0 ; le courant part de $-U_0/R$ et s'annule.
 
-Le temps caractéristique se lit sur le graphique : à $t = \tau$, $u_C$ a franchi 63 % (charge) ou perdu 63 % (décharge) de sa valeur initiale.
+La constante de temps se lit sur le graphique de deux façons :
+- à $t = \tau$, $u_C$ atteint 63 % de sa valeur finale (charge) ou ne vaut plus que 37 % de sa valeur initiale (décharge) ;
+- la **tangente à l'origine** de la courbe coupe l'asymptote ($u_C = \mathcal{E}$ en charge, $u_C = 0$ en décharge) au point d'abscisse $t = \tau$.
 :::
 
-:::piege « Le condensateur est en court-circuit en régime permanent »
-Oui pour le **courant** ($i = 0$ ne circule plus, le condensateur bloque le courant continu), mais non pour la **tension** : $u_C = \mathcal{E}$ en régime permanent de charge. Il faut distinguer la tension (qui reste) et le courant (qui s'annule).
+:::piege « Le condensateur chargé est un court-circuit »
+Non : en régime permanent, $i = 0$ et $u_C = \mathcal{E}$ ; le condensateur se comporte comme un **interrupteur ouvert**. C'est au contraire au tout début de la charge ($u_C = 0$) qu'il se comporte comme un simple fil : le courant vaut alors $\mathcal{E}/R$.
 :::
 
 ## Applications
 
-:::formule Ce qu'il faut savoir des applications
+:::formule Quelques applications
 | Dispositif | Principe |
 | --- | --- |
-| **Filtre RC** | atténue les hautes fréquences : $f_c = 1/(2\pi RC)$ |
-| **Circuit de temporisation** | le délai est fixé par $\tau = RC$ (flashs, clignotants) |
-| **Circuit d'avalanche (déclenchement)** | décharge brutale du condensateur : impulsion courte et énergétique |
-| **Alimentation à découpage** | le condensateur lisse les variations de tension |
-| **Filtre de lissage** | après redressement, $u_C$ ne retombe pas à zéro |
-:::
-
-:::remarque Au Sénégal
-Les panneaux solaires des installations isolées sont associés à des **batteries** et des condensateurs de lissage : le contrôleur de charge stabilise la tension fournie aux lampes LED et aux téléviseurs des foyers hors réseau. Le calcul de $\tau = RC$ permet de dimensionner ces filtres pour que la tension ne varie pas de plus de quelques pourcents.
+| **Temporisation** | la durée est fixée par $\tau = RC$ (minuterie d'escalier, clignotants, essuie-glace intermittent) |
+| **Flash d'appareil photo** | le condensateur se charge lentement puis se décharge très rapidement dans la lampe |
+| **Défibrillateur** | décharge d'un condensateur chargé sous haute tension à travers le corps |
+| **Lissage** | après redressement, le condensateur se décharge lentement et limite les variations de la tension |
+| **Filtre RC** | atténue les signaux de fréquence élevée : fréquence de coupure $f_c = 1/(2\pi RC)$ |
 :::
 
 ## Ce qu'il faut retenir
 
 - Charge : $u_C(t) = \mathcal{E}(1 - e^{-t/\tau})$, $i(t) = (\mathcal{E}/R)e^{-t/\tau}$.
 - Décharge : $u_C(t) = U_0 e^{-t/\tau}$, courant inversé.
-- **Constante de temps** : $\tau = RC$ (s) ; à $t = \tau$, 63 % ; régime permanent après $3\tau$ à $5\tau$.
-- À $t = 0$ : $u_C(0) = U_0$ (tension continue), condensateur en court-circuit pour le courant initial.
+- Équations différentielles : $RC\,du_C/dt + u_C = \mathcal{E}$ (charge), $RC\,du_C/dt + u_C = 0$ (décharge).
+- **Constante de temps** : $\tau = RC$ (s) ; à $t = \tau$, 63 % ; tangente à l'origine ; régime permanent pratiquement atteint après $5\tau$.
+- $u_C$ est continue ; $i$ peut varier brusquement. Chargé, en régime permanent, le condensateur se comporte comme un interrupteur ouvert.
 - Énergie : $W = \frac{1}{2}Cu_C^2$ (J).
 - Applications : filtre RC ($f_c = 1/2\pi RC$), temporisation, lissage.

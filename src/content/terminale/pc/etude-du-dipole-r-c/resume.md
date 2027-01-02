@@ -23,6 +23,7 @@ $[C] = \text{farad (F)}$ ; $1\ \mu\text{F} = 10^{-6}$ F.
 :::
 
 :::formule Charge ($u_C(0) = 0$)
+Équation différentielle : $RC\,\dfrac{du_C}{dt} + u_C = \mathcal{E}$ (décharge : second membre nul).
 $$
 u_C(t) = \mathcal{E}\left(1 - e^{-t/\tau}\right),
 \qquad
@@ -47,7 +48,7 @@ $$
 | --- | --- | --- |
 | $\tau$ | $0{,}63\,\mathcal{E}$ | $0{,}37\,U_0$ |
 | $3\tau$ | $0{,}95\,\mathcal{E}$ | $0{,}05\,U_0$ |
-| $5\tau$ | $\mathcal{E}$ | $0$ |
+| $5\tau$ | $0{,}99\,\mathcal{E}$ | $0{,}007\,U_0$ |
 :::
 
 ## Méthode express
@@ -73,7 +74,7 @@ $$
 - **Capacité $C$** : en farads, mesure la charge stockée par volt.
 - **Charge** : montée exponentielle de $u_C$ vers $\mathcal{E}$.
 - **Décharge** : descente exponentielle de $u_C$ vers 0, courant inversé.
-- **Constante de temps $\tau = RC$** : temps pour atteindre 63 % (ou perdre 63 %).
+- **Constante de temps $\tau = RC$** : temps pour atteindre 63 % (ou perdre 63 %) ; abscisse du point où la tangente à l'origine coupe l'asymptote.
 - **Régime transitoire** : phase d'établissement ($t < 5\tau$).
 - **Régime permanent** : état final, $i = 0$, $u_C = \mathcal{E}$.
 - **Filtre RC** : circuit atténuant certaines fréquences, $f_c = 1/(2\pi RC)$.

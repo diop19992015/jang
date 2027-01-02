@@ -12,7 +12,7 @@ indices:
 
 On donne : $\mathcal{E} = 20$ V.
 
-Le circuit est composé d’un générateur de fem $\mathcal{E}$, d’une commande K, d’une résistance $R = 10\ \text{k}\Omega$ et d’un condensateur $C = 50\ \mu\text{F}$ en série. Le condensateur est initialement non chargé. À $t = 0$, on ferme la commande K.
+Le circuit comprend un générateur de tension constante $\mathcal{E}$, un commutateur K à deux positions, une résistance $R = 10\ \text{k}\Omega$ et un condensateur $C = 50\ \mu\text{F}$. En position 1, le générateur, $R$ et $C$ sont en série ; en position 2, le générateur est hors circuit et le condensateur est relié à la seule résistance $R$. Le condensateur est initialement non chargé. À $t = 0$, on place K en position 1.
 
 **Partie A — Charge (5 points)**
 
@@ -23,7 +23,7 @@ Le circuit est composé d’un générateur de fem $\mathcal{E}$, d’une comman
 
 **Partie B — Décharge (4 points)**
 
-Après la charge complète, on ouvre la commande K : le condensateur se décharge à travers la seule résistance $R$.
+Après la charge complète, on bascule K en position 2 ; on prend une nouvelle origine des dates à cet instant. Le condensateur se décharge à travers la résistance $R$.
 
 5. Écrire l’expression de $u_C(t)$ pendant la décharge. **(1,5 pt)**
 6. Calculer $u_C$ après $t = 1{,}0$ s de décharge. **(1 pt)**
@@ -42,7 +42,7 @@ $$
 \tau = R\,C = 10^{4} \times 5 \times 10^{-5} = 0{,}50\ \text{s}
 $$
 
-**2.** Le condensateur étant initialement non chargé, la charge suit :
+**2.** La loi d'additivité des tensions donne $RC\,\dfrac{du_C}{dt} + u_C = \mathcal{E}$. Le condensateur étant initialement non chargé, la solution est :
 $$
 u_C(t) = \mathcal{E}\left(1 - e^{-t/\tau}\right) = 20\left(1 - e^{-2t}\right) \ \text{(V)}
 $$
@@ -72,7 +72,7 @@ Il faut **2,3 s** (soit $4{,}6\,\tau$).
 
 **Partie B**
 
-**5.** Le condensateur étant chargé à $\mathcal{E} = 20$ V à l’instant de l’ouverture :
+**5.** L'équation devient $RC\,\dfrac{du_C}{dt} + u_C = 0$. Le condensateur étant chargé à $\mathcal{E} = 20$ V à l'instant du basculement :
 $$
 u_C(t) = \mathcal{E}\,e^{-t/\tau} = 20\,e^{-2t} \ \text{(V)}
 $$
@@ -87,7 +87,7 @@ $$
 W = \frac{1}{2}\,C\,\mathcal{E}^{2} = \frac{1}{2} \times 5 \times 10^{-5} \times 400 = 1{,}0 \times 10^{-2}\ \text{J} = 10\ \text{mJ}
 $$
 
-Cette énergie n’est pas perdue : pendant la décharge, elle est intégralement **dissipée en chaleur** par effet Joule dans la résistance $R$ (le condensateur restitue son énergie, le courant s’annulant une fois $u_C = 0$).
+Cette énergie n’est pas perdue : pendant la décharge, elle est intégralement **dissipée en chaleur** par effet Joule dans la résistance $R$ (le condensateur restitue son énergie ; le courant s'annule quand $u_C$ devient nulle).
 
 **Partie C**
 
@@ -98,7 +98,7 @@ $$
 
 Cette fréquence est très faible : le circuit laisse passer les signaux de fréquence inférieure à 0,32 Hz et atténue fortement ceux de fréquence supérieure. C’est un filtre qui élimine les variations rapides (bruit) et ne conserve que la composante continue ou très lente — utile pour lisser l’alimentation d’un circuit électronique.
 
-:::methode Ce que le correcteur attend
+:::methode Points clés
 - $\tau = 0{,}50$ s avec les conversions montrées.
 - Les deux expressions correctes (charge : $1 - e^{-t/\tau}$ ; décharge : $e^{-t/\tau}$).
 - Les valeurs numériques à $t = 1$ s avec unités et comparaison à la valeur finale.

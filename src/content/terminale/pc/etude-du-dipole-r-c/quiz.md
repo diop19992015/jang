@@ -178,3 +178,47 @@ Quelle application utilise la décharge rapide d'un condensateur ?
 - [ ] Un thermomètre
 
 > Le condensateur libère son énergie en un temps très court.
+
+## Question
+
+Quelle est l'équation différentielle vérifiée par $u_C$ pendant la charge sous une tension constante $\mathcal{E}$ ?
+
+- [ ] $RC\,\dfrac{du_C}{dt} - u_C = \mathcal{E}$
+- [x] $RC\,\dfrac{du_C}{dt} + u_C = \mathcal{E}$
+- [ ] $\dfrac{du_C}{dt} + RC\,u_C = \mathcal{E}$
+- [ ] $R\,\dfrac{du_C}{dt} + C\,u_C = 0$
+
+> La loi d'additivité des tensions donne $Ri + u_C = \mathcal{E}$ avec $i = C\,du_C/dt$.
+
+## Question
+
+Comment se comporte un condensateur chargé en régime permanent, sous une tension constante ?
+
+- [ ] Comme un fil (court-circuit)
+- [x] Comme un interrupteur ouvert : aucun courant ne le traverse
+- [ ] Comme une résistance de $1\ \Omega$
+- [ ] Comme un générateur de courant constant
+
+> $u_C$ est constante, donc $i = C\,du_C/dt = 0$.
+
+## Question
+
+Pendant la charge, quelle est l'expression de la tension $u_R$ aux bornes de la résistance ?
+
+- [ ] $u_R = \mathcal{E}\left(1 - e^{-t/\tau}\right)$
+- [x] $u_R = \mathcal{E}\,e^{-t/\tau}$
+- [ ] $u_R = \mathcal{E}$
+- [ ] $u_R = 0$
+
+> $u_R = Ri = \mathcal{E} - u_C = \mathcal{E}\,e^{-t/\tau}$ : elle décroît de $\mathcal{E}$ à 0.
+
+## Question
+
+Un condensateur de $2\ \mu\mathrm{F}$ est chargé sous $100\ \mathrm{V}$. On le décharge : à quel instant sa tension vaut-elle $37\ \mathrm{V}$, si $R = 50\ \mathrm{k\Omega}$ ?
+
+- [ ] $1\ \mathrm{s}$
+- [x] $0{,}1\ \mathrm{s}$
+- [ ] $0{,}01\ \mathrm{s}$
+- [ ] $10\ \mathrm{s}$
+
+> $37\ \mathrm{V} = 0{,}37\,U_0$ : c'est l'instant $t = \tau = RC = 5 \times 10^4 \times 2 \times 10^{-6} = 0{,}1\ \mathrm{s}$.

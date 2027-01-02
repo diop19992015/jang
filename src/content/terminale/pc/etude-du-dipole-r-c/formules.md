@@ -15,7 +15,9 @@ $1\ \Omega \cdot 1\ \text{F} = 1\ \text{s}$. Conversions : $1\ \mu\text{F} = 10^
 :::
 
 :::remarque Lire $\tau$ sur un graphique
-En charge, à $t = \tau$, $u_C$ atteint 63 % de sa valeur finale. En décharge, à $t = \tau$, $u_C$ est tombée à 37 % de sa valeur initiale. Après $5\tau$, on considère le régime permanent atteint.
+En charge, à $t = \tau$, $u_C$ atteint 63 % de sa valeur finale. En décharge, à $t = \tau$, $u_C$ est tombée à 37 % de sa valeur initiale. La tangente à l'origine coupe l'asymptote à $t = \tau$. Après $5\tau$, on considère le régime permanent atteint.
+
+Équations différentielles : $RC\,\dfrac{du_C}{dt} + u_C = \mathcal{E}$ (charge) et $RC\,\dfrac{du_C}{dt} + u_C = 0$ (décharge).
 :::
 
 ## Charge
@@ -49,7 +51,7 @@ $$
 
 ## Décharge
 
-:::formule Circuit ouvert ($u_C(0) = U_0$)
+:::formule Décharge dans $R$ ($u_C(0) = U_0$)
 $$
 u_C(t) = U_0\,e^{-t/\tau} \quad (\text{V})
 $$

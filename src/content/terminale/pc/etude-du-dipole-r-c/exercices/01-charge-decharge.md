@@ -51,7 +51,7 @@ $$
 u_C(3\tau) = 12 \times \left(1 - e^{-3}\right) = 12 \times 0{,}950 = 11{,}4\ \text{V}
 $$
 
-Après trois constantes de temps, la tension a atteint 95 % de sa valeur finale : on considère le régime permanent pratiquement atteint.
+Après trois constantes de temps, la tension a atteint 95 % de sa valeur finale.
 
 **4. Temps pour 99 %.**
 
@@ -60,10 +60,10 @@ $$
 e^{-t/\tau} = 0{,}01 \Rightarrow \frac{t}{\tau} = \ln 100 = 4{,}6
 $$
 $$
-t = 4{,}6 \times 1{,}03 = 4{,}7\ \text{s}
+t = 4{,}6 \times 1{,}034 = 4{,}8\ \text{s}
 $$
 
-Il faut environ **4,7 s**, soit $4{,}6\,\tau$ (le régime permanent est d’ordinaire considéré comme atteint après $5\tau$).
+Il faut environ **4,8 s**, soit $4{,}6\,\tau$ : c'est pourquoi on considère que le régime permanent est atteint après environ $5\tau$.
 
 **5. Énergie emmagasinée.**
 
@@ -71,7 +71,7 @@ $$
 W = \frac{1}{2}\,C\,\mathcal{E}^{2} = \frac{1}{2} \times 220 \times 10^{-6} \times 12^{2} = 110 \times 10^{-6} \times 144 = 1{,}6 \times 10^{-2}\ \text{J}
 $$
 
-Soit $W = 16$ mJ : cette énergie sera intégralement dissipée en chaleur dans $R$ lors de la prochaine décharge.
+Soit $W = 16$ mJ : si l'on décharge ensuite le condensateur dans une résistance, cette énergie y sera dissipée en chaleur par effet Joule.
 
 :::remarque Contrôle
 $i_{\max} = 2{,}6$ mA et $\tau \approx 1$ s sont des valeurs typiques d’un circuit de temporisation : les résultats sont cohérents.

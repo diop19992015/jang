@@ -5,7 +5,7 @@ type: entrainement
 indices:
   - Pour des demi-vies entières, utilise $N = N_0/2^n$.
   - Pour $E = \Delta m\,c^2$, convertis la masse en kilogrammes.
-  - Rapelle-toi que $1\ \text{u} = 931{,}5$ MeV.
+  - Rappelle-toi que $1\ \text{u} = 931{,}5$ MeV$/c^2$.
 ---
 
 ## Énoncé
@@ -50,14 +50,14 @@ $$
 A_{0} = \lambda\,N_{0} = 1{,}0 \times 10^{-6} \times 4{,}8 \times 10^{18} = 4{,}8 \times 10^{12}\ \text{Bq}
 $$
 
-L’échantillon émet $4{,}8 \times 10^{12}$ désintégrations par seconde : c’est une activité de l’ordre du tétabecquerel.
+L’échantillon subit $4{,}8 \times 10^{12}$ désintégrations par seconde : c’est une activité de l’ordre du térabecquerel ($10^{12}$ Bq).
 
 **4. Temps pour 3 % des noyaux.**
 
 $$
 \frac{N}{N_{0}} = 0{,}03 = e^{-\lambda t}
 \Rightarrow
-t = \frac{-\ln 0{,}03}{\lambda} = \frac{3{,}5}{0{,}087} = 40\ \text{jours}
+t = \frac{-\ln 0{,}03}{\lambda} = \frac{3{,}51}{0{,}0866} \approx 40\ \text{jours}
 $$
 
 Vérification : 40 jours = 5 demi-vies, et $1/2^{5} = 0{,}031 \approx 3$ %. ✓
@@ -76,5 +76,5 @@ E = 9{,}3 \times 1{,}60 \times 10^{-13} = 1{,}5 \times 10^{-12}\ \text{J}
 $$
 
 :::remarque Contrôle
-Le temps de 40 jours ≈ 5 demi-vies et l’activité de $10^{12}$ Bq sont des ordres de grandeur typiques des sources de laboratoire : les résultats sont cohérents.
+40 jours correspondent à 5 demi-vies, et $1/2^5 \approx 3$ % : le résultat est cohérent. L’activité de quelques $10^{12}$ Bq est celle d’une source médicale ou industrielle ; les sources scolaires sont bien plus faibles (de l’ordre de $10^{4}$ à $10^{5}$ Bq).
 :::

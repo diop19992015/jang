@@ -69,13 +69,13 @@ $$
 **Partie C**
 
 **7.**
-- **Combustible** : la fission utilise des noyaux lourds (uranium 235, plutonium), relativement rares et gisés dans quelques pays ; la fusion utilise des noyaux légers (deutérium, extrait de l’eau de mer, et tritium), quasi illimités.
-- **Conditions** : la fission a lieu à température modérée et est maîtrisée industriellement (réacteurs) ; la fusion exige plusieurs millions de degrés (plasma) et reste au stade de la recherche (confinement magnétique).
-- **Déchets** : la fission produit des déchets radioactifs à longue durée de vie qu’il faut stocker ; la fusion produit très peu de déchets à longue période et pas de produit fissile.
+- **Combustible** : la fission utilise des noyaux lourds (uranium 235, plutonium 239), dont les gisements sont limités et concentrés dans quelques pays ; la fusion utilise des noyaux légers (deutérium, extrait de l’eau de mer, et tritium, produit à partir du lithium), très abondants.
+- **Conditions** : la fission se produit à température ordinaire avec des neutrons lents et elle est maîtrisée industriellement (centrales) ; la fusion exige plus de $10^{8}$ K (plasma) et reste au stade de la recherche (confinement magnétique, ITER).
+- **Déchets** : la fission produit des déchets radioactifs à longue durée de vie qu’il faut stocker ; la fusion produit très peu de déchets à longue durée de vie.
 
-**8.** Deux raisons principales : **(i)** le Sénégal dispose d’un gisement naturel exceptionnel d’ensoleillement (5 à 6 kWh/m²/jour) et de vents réguliers (côte de Fatick, région de Taïba), rendant le solaire et l’éolien compétitifs sans importation de combustible ; **(ii)** les énergies renouvelables évitent les contraintes du nucléaire : coût d’investissement initial très élevé, déchets à gérer pendant des siècles, compétences et sûreté nucléaire à mettre en place — des obstacles lourds pour un réseau de taille modeste, alors que le solaire se décline en installations décentralisées adaptées aux villages hors réseau.
+**8.** Deux raisons principales : **(i)** le Sénégal dispose d’un fort ensoleillement (de l’ordre de 5 à 6 kWh par m² et par jour) et de vents réguliers sur la côte nord (parc éolien de Taïba Ndiaye), ce qui rend le solaire et l’éolien intéressants sans importation de combustible ; **(ii)** les énergies renouvelables évitent les contraintes du nucléaire : coût d’investissement initial très élevé, déchets à gérer pendant des siècles, compétences et sûreté nucléaire à mettre en place — des obstacles lourds pour un réseau de taille modeste, alors que le solaire se décline en installations décentralisées adaptées aux villages hors réseau.
 
-:::methode Ce que le correcteur attend
+:::methode Points clés
 - $\lambda$ en h$^{-1}$, le décompte en 3 demi-vies, $A_0$ convertie en s$^{-1}$ et en Bq.
 - Une définition exacte de la demi-vie et de l’exponentielle (proportionnalité à $N$).
 - $E$ en MeV et J avec 931,5, définition de $E_b$ et maximum 8,8 MeV.

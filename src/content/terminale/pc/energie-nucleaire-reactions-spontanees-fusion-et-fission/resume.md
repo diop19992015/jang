@@ -35,7 +35,10 @@ $$
 | --- | --- | --- |
 | $\alpha$ | noyau ${}^{4}_{2}\text{He}$ | feuille de papier |
 | $\beta^-$ | électron | mm d’aluminium |
+| $\beta^+$ | positon | mm d’aluminium |
 | $\gamma$ | photon | cm de plomb |
+
+Lois de Soddy : conservation du nombre de nucléons $A$ et du nombre de charge $Z$.
 :::
 
 :::formule Masse et énergie
@@ -78,10 +81,11 @@ $$
 ## Vocabulaire
 
 - **Nucléon** : proton ou neutron, $A = Z + N$.
-- **Défaut de masse $\Delta m$** : masse manquante transformée en énergie.
-- **Énergie de liaison $E_b$** : énergie de cohésion du noyau.
+- **Défaut de masse $\Delta m$** : $Zm_p + Nm_n - m_{\text{noyau}}$ (masse des nucléons séparés moins masse du noyau).
+- **Énergie de liaison $E_b$** : énergie à fournir pour dissocier le noyau en nucléons isolés, $E_b = \Delta m\,c^2$.
+- **Isotopes** : noyaux de même $Z$ mais de $A$ différents.
 - **Radioactivité** : désintégration spontanée d’un noyau instable.
-- **Demi-vie $T_{1/2}$** : temps pour que la moitié des noyaux disparaisse.
+- **Demi-vie $T_{1/2}$** : durée au bout de laquelle la moitié des noyaux présents s’est désintégrée.
 - **Activité $A$** : désintégrations par seconde, en becquerel.
 - **Fission** : division d’un noyau lourd (réaction en chaîne).
 - **Fusion** : assemblage de noyaux légers (processus solaire).
