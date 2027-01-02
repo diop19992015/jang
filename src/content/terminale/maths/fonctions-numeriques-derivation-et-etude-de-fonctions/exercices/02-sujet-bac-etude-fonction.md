@@ -137,5 +137,5 @@ L'inégalité **non stricte** demandée est démontrée. Vérification numériqu
 :::
 
 :::remarque Barème indicatif (10 points)
-Partie A : 4 points (1 + 2 + 1). Partie B : 3 points (1 + 1 + 1). Partie C : 3 points (théorème 1,5 + encadrement 1,5). Une réponse juste sans justification perçoit la moitié des points de la question.
+Partie A : 4 points (1 + 2 + 1). Partie B : 3 points (1 + 1 + 1). Partie C : 3 points (théorème 1,5 + encadrement 1,5).
 :::

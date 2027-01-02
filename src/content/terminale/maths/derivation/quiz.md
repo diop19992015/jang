@@ -178,3 +178,47 @@ Quelle est la dérivée de $f(x) = \cos(x^2)$ ?
 - [ ] $\sin(2x)$
 
 > $(\cos u)' = -u'\sin u$.
+
+## Question
+
+Quelle est la dérivée de $f(x) = \dfrac{1}{x^2 + 1}$ ?
+
+- [ ] $\dfrac{1}{2x}$
+- [x] $-\dfrac{2x}{(x^2+1)^2}$
+- [ ] $\dfrac{2x}{(x^2+1)^2}$
+- [ ] $-\dfrac{1}{(x^2+1)^2}$
+
+> $\left(\dfrac1u\right)' = -\dfrac{u'}{u^2}$ avec $u = x^2 + 1$ et $u' = 2x$.
+
+## Question
+
+La fonction $f(x) = x^3$ vérifie $f'(0) = 0$. Admet-elle un extremum en $0$ ?
+
+- [ ] Oui, un minimum
+- [ ] Oui, un maximum
+- [x] Non, car $f'(x) = 3x^2$ ne change pas de signe en $0$
+- [ ] On ne peut pas savoir
+
+> $f$ est strictement croissante sur $\mathbb{R}$ : l'annulation de $f'$ sans changement de signe ne donne pas d'extremum.
+
+## Question
+
+En quel point la tangente à la courbe de $f(x) = x^2 - 4x + 1$ est-elle horizontale ?
+
+- [ ] Au point d'abscisse $0$
+- [x] Au point d'abscisse $2$
+- [ ] Au point d'abscisse $4$
+- [ ] Au point d'abscisse $-2$
+
+> $f'(x) = 2x - 4 = 0$ pour $x = 2$ : la tangente y a une pente nulle.
+
+## Question
+
+Quelle est la dérivée de $f(x) = \dfrac{e^x}{x}$ sur $]0\,;\,+\infty[$ ?
+
+- [ ] $e^x$
+- [x] $\dfrac{(x-1)\,e^x}{x^2}$
+- [ ] $\dfrac{(x+1)\,e^x}{x^2}$
+- [ ] $\dfrac{e^x}{x^2}$
+
+> $\dfrac{u'v - uv'}{v^2} = \dfrac{e^x \times x - e^x \times 1}{x^2}$.

@@ -22,7 +22,17 @@ L'arithmétique apparaît chaque année dans une question « courte » : décomp
 ## Diviseurs et décomposition en facteurs premiers
 
 :::definition Diviseur
-Soient $a$ et $b$ deux entiers. On dit que $b$ **divise** $a$, et on note $b \mid a$, s'il existe un entier $k$ tel que $a = b \times k$. Le nombre $k$ est le **quotient** de $a$ par $b$.
+Soient $a$ et $b$ deux entiers. On dit que $b$ **divise** $a$, et on note $b \mid a$, s'il existe un entier $k$ tel que $a = b \times k$. On dit aussi que $b$ est un **diviseur** de $a$, ou que $a$ est un **multiple** de $b$.
+:::
+
+:::formule Division euclidienne
+Soient $a \in \mathbb{Z}$ et $b \in \mathbb{N}^*$. Il existe un **unique** couple d'entiers $(q\,;\,r)$ tel que
+$$
+a = b\,q + r \qquad \text{avec} \qquad 0 \leq r < b.
+$$
+$q$ est le **quotient** et $r$ le **reste**. $b$ divise $a$ si et seulement si $r = 0$.
+
+Exemple : $-17 = 5 \times (-4) + 3$, donc le reste de $-17$ par $5$ est $3$ (et non $-2$).
 :::
 
 :::exemple Diviseurs de 36
@@ -50,7 +60,7 @@ Exemple : $360 = 36 \times 10 = (2^2 \times 3^2) \times (2 \times 5) = 2^3 \time
 :::
 
 :::erreur Attention
-$1$ n'est **pas** un nombre premier : il n'a qu'un seul diviseur. Un nombre premier exactement deux diviseurs : $1$ et lui-même.
+$1$ n'est **pas** un nombre premier : il n'a qu'un seul diviseur. Un nombre premier a exactement deux diviseurs positifs : $1$ et lui-même.
 :::
 
 ## Nombres premiers
@@ -65,12 +75,18 @@ Les premiers nombres premiers sont : $2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37
 $2$ est le **seul** nombre premier pair : tout nombre pair supérieur à $2$ est divisible par $2$, donc composé.
 :::
 
-:::methode Crible d'Ératosthène (tester si $n$ est premier)
+:::methode Tester si $n$ est premier
 1. Si $n$ est pair et $n \neq 2$ : composé.
 2. Sinon, on teste la divisibilité par tous les nombres premiers $p$ tels que $p^2 \leq n$.
 3. Si aucun ne divise $n$, alors $n$ est premier.
 
-Justification : si $n = a \times b$ avec $a \leq b$, alors $a^2 \leq a \times b = n$, donc $a \leq \sqrt{n}$. Il suffit donc de tester jusqu'à $\sqrt{n}$.
+Justification : si $n = a \times b$ avec $1 < a \leq b$, alors $a^2 \leq a \times b = n$, donc $a \leq \sqrt{n}$. Il suffit donc de tester jusqu'à $\sqrt{n}$.
+
+Pour obtenir **tous** les nombres premiers jusqu'à un entier $N$, on utilise le **crible d'Ératosthène** : on écrit les entiers de $2$ à $N$, puis on barre les multiples de $2$ (sauf $2$), de $3$ (sauf $3$), de $5$…, jusqu'aux nombres premiers $p \leq \sqrt{N}$ ; les nombres non barrés sont premiers.
+:::
+
+:::formule Infinité des nombres premiers
+Il existe une **infinité** de nombres premiers. Tout entier $n \geq 2$ admet au moins un diviseur premier.
 :::
 
 :::exemple $97$ est-il premier ?
@@ -80,7 +96,7 @@ $\sqrt{97} \approx 9{,}8$ : il suffit de tester les nombres premiers inférieurs
 ## PGCD et PPCM
 
 :::definition PGCD et PPCM
-Le **PGCD** (plus grand commun diviseur) de $a$ et $b$ est le plus grand entier qui divise $a$ et $b$.
+Le **PGCD** (plus grand commun diviseur) de deux entiers $a$ et $b$ non tous deux nuls est le plus grand entier qui divise $a$ et $b$.
 Le **PPCM** (plus petit commun multiple) de $a$ et $b$ est le plus petit entier non nul divisible à la fois par $a$ et $b$.
 :::
 
@@ -112,8 +128,15 @@ Par la relation : $\mathrm{PPCM} = \dfrac{360 \times 294}{6} = 60 \times 294 = 1
 
 :::remarque Propriétés
 - $\mathrm{PGCD}(a\,;\,b) = \mathrm{PGCD}(a-b\,;\,b)$ : on peut remplacer un nombre par sa différence.
-- $\mathrm{PGCD}(k \times a\,;\,k \times b) = k \times \mathrm{PGCD}(a\,;\,b)$.
+- $\mathrm{PGCD}(k \times a\,;\,k \times b) = k \times \mathrm{PGCD}(a\,;\,b)$ pour tout entier $k \geq 1$.
 - $a$ et $b$ sont **premiers entre eux** si $\mathrm{PGCD}(a\,;\,b) = 1$.
+- Les diviseurs communs à $a$ et $b$ sont exactement les diviseurs de $\mathrm{PGCD}(a\,;\,b)$.
+:::
+
+:::methode Algorithme d'Euclide
+Si $a = b\,q + r$ (division euclidienne), alors $\mathrm{PGCD}(a\,;\,b) = \mathrm{PGCD}(b\,;\,r)$. On recommence avec $(b\,;\,r)$ : le **dernier reste non nul** est le PGCD.
+
+Exemple : $\mathrm{PGCD}(360\,;\,294)$ : $360 = 294 \times 1 + 66$ ; $294 = 66 \times 4 + 30$ ; $66 = 30 \times 2 + 6$ ; $30 = 6 \times 5 + 0$. Le dernier reste non nul est $6$.
 :::
 
 ## Divisibilité : le théorème de Gauss
@@ -129,9 +152,15 @@ Symétriquement, si $a \mid b \times c$ et $\mathrm{PGCD}(a\,;\,c)=1$, alors $a 
 :::
 
 :::exemple Application
-Montrer que $15$ divise $8 \times 45$ ? Ici $a = 15$, $b = 8$, $c = 45$ : $\mathrm{PGCD}(15\,;\,8) = 1$ et $15 \mid 8 \times 45$. Donc $15 \mid 45$, ce qui est vrai ($45 = 15 \times 3$).
+Un entier $n$ vérifie $7 \mid 4n$. Comme $\mathrm{PGCD}(7\,;\,4) = 1$, le théorème de Gauss donne $7 \mid n$.
 
-Cas typique du BAC : $n^2$ est divisible par $3$ $\Rightarrow$ $n$ est divisible par $3$ (car $3$ premier divise $n^2 = n \times n$, donc $3 \mid n$).
+Conséquence importante (lemme d'Euclide) : si un nombre **premier** $p$ divise un produit $b \times c$, alors $p$ divise $b$ ou $p$ divise $c$. Cas typique du BAC : $3 \mid n^2 = n \times n$, donc $3 \mid n$.
+:::
+
+:::formule Corollaire de Gauss
+Si $a \mid c$, $b \mid c$ et $\mathrm{PGCD}(a\,;\,b) = 1$, alors $a \times b \mid c$.
+
+Exemple : un nombre divisible par $4$ et par $9$ est divisible par $36$. Attention : divisible par $4$ et par $6$ n'entraîne **pas** divisible par $24$ ($12$ en est un contre-exemple).
 :::
 
 :::erreur Erreur fréquente
@@ -147,7 +176,9 @@ $$
 a \times u + b \times v = \mathrm{PGCD}(a\,;\,b)
 $$
 
-En particulier, si $a$ et $b$ sont premiers entre eux, il existe $u$ et $v$ tels que $a u + b v = 1$.
+**Théorème de Bézout :** $a$ et $b$ sont premiers entre eux **si et seulement si** il existe deux entiers $u$ et $v$ tels que $a u + b v = 1$.
+
+Exemple : $(n+1) \times 1 + n \times (-1) = 1$, donc deux entiers consécutifs sont toujours premiers entre eux.
 :::
 
 :::methode Trouver $u$ et $v$ (algorithme d'Euclide étendu)
@@ -159,7 +190,26 @@ Exemple : $17u + 5v = 1$. On a $17 = 3 \times 5 + 2$, puis $5 = 2 \times 2 + 1$.
 :::
 
 :::remarque Utilité au BAC
-Bézout sert à justifier qu'une équation $au + bv = 1$ admet une solution, à démontrer des équations diophantiennes, et à construire l'inverse d'un modulo dans les congruences.
+Bézout sert à justifier qu'une équation $au + bv = 1$ admet une solution, à résoudre des équations diophantiennes, et à trouver l'inverse d'un entier modulo $n$ dans les congruences.
+:::
+
+## Équations diophantiennes $ax + by = c$
+
+:::formule Existence de solutions
+Soit $d = \mathrm{PGCD}(a\,;\,b)$. L'équation $ax + by = c$ admet des solutions entières **si et seulement si** $d$ divise $c$.
+:::
+
+:::methode Résoudre $ax + by = c$ (avec $a$ et $b$ premiers entre eux)
+1. Trouver une **solution particulière** $(x_0\,;\,y_0)$ (à vue, ou par Bézout multiplié par $c$).
+2. Soustraire : $a(x - x_0) = b(y_0 - y)$.
+3. $a$ divise $b(y_0 - y)$ et $\mathrm{PGCD}(a\,;\,b) = 1$ : par Gauss, $a \mid y_0 - y$, donc $y = y_0 - ak$ ; en reportant, $x = x_0 + bk$.
+4. Vérifier que ces couples conviennent et conclure : $S = \{(x_0 + bk\,;\,y_0 - ak),\ k \in \mathbb{Z}\}$.
+
+Si $d = \mathrm{PGCD}(a\,;\,b) > 1$ divise $c$, on commence par tout diviser par $d$.
+:::
+
+:::exemple Résoudre $5x + 3y = 1$
+Solution particulière : $(2\,;\,-3)$, car $10 - 9 = 1$. Alors $5(x-2) = 3(-3-y)$ ; $5$ divise $3(-3-y)$ et $\mathrm{PGCD}(5\,;\,3)=1$, donc $-3 - y = 5k$. On obtient $y = -3 - 5k$ et $x = 2 + 3k$, $k \in \mathbb{Z}$.
 :::
 
 ## Congruences
@@ -191,7 +241,7 @@ La congruence se « transporte » dans les opérations : on peut remplacer un no
 :::
 
 :::methode Résoudre $a x \equiv b \pmod{n}$
-1. Simplifier la congruence en divisant tous les termes **et** le modulo par un même facteur commun (en faisant attention : on ne peut diviser le modulo que si ce facteur divise aussi $b$).
+1. Si un entier $d$ divise à la fois $a$, $b$ **et** $n$, on peut tout diviser par $d$ : $ax \equiv b \pmod{n} \iff \dfrac{a}{d}x \equiv \dfrac{b}{d} \pmod{\dfrac{n}{d}}$. Si $\mathrm{PGCD}(a\,;\,n)$ ne divise pas $b$, il n'y a **aucune** solution.
 2. Chercher un nombre $u$ tel que $a \times u \equiv 1 \pmod{n}$ (inverse de $a$ modulo $n$) : c'est Bézout qui le fournit, $a u + n v = 1$.
 3. Multiplier la congruence par $u$ : $x \equiv b \times u \pmod{n}$.
 :::
@@ -246,15 +296,17 @@ En base $16$ : les chiffres vont de $0$ à $9$ puis $A = 10$, $B = 11$, $C = 12$
 1. Oublier que la conversion s'écrit **dans l'autre sens** : les restes se lisent de l'unité vers la gauche.
 2. Utiliser un chiffre $\geq b$ dans une écriture en base $b$ (par exemple le chiffre $2$ en base $2$).
 3. Appliquer le théorème de Gauss sans vérifier $\mathrm{PGCD}(a\,;\,b) = 1$.
-4. Diviser une congruence sans diviser aussi le modulo, ou diviser le modulo sans que le facteur divise le second membre.
+4. Simplifier une congruence sans précaution : on ne divise par $d$ que si $d$ divise $a$, $b$ **et** le modulo $n$ (ou, sans toucher au modulo, si $d$ est premier avec $n$).
 :::
 
 ## Ce qu'il faut retenir
 
 - Décomposition **unique** en facteurs premiers : $n = p_1^{\alpha_1} \cdots p_k^{\alpha_k}$.
 - $\mathrm{PGCD}$ = exposants **minimaux**, $\mathrm{PPCM}$ = exposants **maximaux**, et $\mathrm{PGCD} \times \mathrm{PPCM} = a \times b$.
-- $a$ premier jusqu'à $\sqrt{n}$ suffit pour tester la primalité.
+- Pour tester si $n$ est premier, il suffit d'essayer les nombres premiers $p \leq \sqrt{n}$.
+- **Euclide** : le dernier reste non nul des divisions successives est le PGCD.
 - **Gauss** : $a \mid bc$ avec $\mathrm{PGCD}(a\,;\,b) = 1$ $\Rightarrow$ $a \mid c$.
-- **Bézout** : $au + bv = \mathrm{PGCD}(a\,;\,b)$ ; cas particulier $au + bv = 1$ si premiers entre eux.
+- **Bézout** : $a$ et $b$ premiers entre eux $\iff$ il existe $u, v$ tels que $au + bv = 1$.
+- $ax + by = c$ a des solutions $\iff \mathrm{PGCD}(a\,;\,b) \mid c$.
 - $a \equiv b \pmod{n}$ signifie $n \mid (a-b)$ ; les congruences se conservent par addition et multiplication.
 - Conversion en base $b$ : divisions successives, restes lus de l'unité vers les plus hauts rangs.

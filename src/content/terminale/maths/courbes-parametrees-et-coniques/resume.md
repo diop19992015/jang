@@ -48,9 +48,11 @@ $$
 \frac{MF}{d(M\,;\,\Delta)} = e \quad (\text{excentricité})
 $$
 
-| $e$ | $e = 0$ | $0 < e < 1$ | $e = 1$ | $e > 1$ |
-| --- | --- | --- | --- | --- |
-| Conique | cercle | ellipse | parabole | hyperbole |
+| $e$ | $0 < e < 1$ | $e = 1$ | $e > 1$ |
+| --- | --- | --- | --- |
+| Conique | ellipse | parabole | hyperbole |
+
+Le cercle est une ellipse particulière ($a = b$), d'excentricité $e = 0$ par convention.
 :::
 
 :::formule Ellipse $\dfrac{x^2}{a^2} + \dfrac{y^2}{b^2} = 1$ ($a > b > 0$)
@@ -102,5 +104,5 @@ $$
 - **Foyer** : point fixe $F$ de la définition ; **directrice** : droite fixe $\Delta$.
 - **Excentricité** $e$ : rapport $MF / d(M\,;\,\Delta)$, qui classe la conique.
 - **Sommets** : points d'intersection de la conique avec son axe principal.
-- **Asymptotes** : droites approchées par l'hyperbole à l'infini.
-- **Tangente** : droite « touchant » la conique, donnée par la formule du miroir.
+- **Asymptotes** : droites dont l'hyperbole se rapproche indéfiniment à l'infini.
+- **Tangente** : droite « touchant » la conique, donnée par la règle du dédoublement ($x^2 \to x_0 x$, $y^2 \to y_0 y$).

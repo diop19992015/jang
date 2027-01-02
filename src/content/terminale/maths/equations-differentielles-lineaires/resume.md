@@ -55,7 +55,7 @@ $$
 :::formule Repères physiques
 - Radioactivité : $N' = -\lambda N$ donc $N = N_0 e^{-\lambda t}$, demi-vie $T = \dfrac{\ln 2}{\lambda}$.
 - Circuit $RC$ : $q' + \dfrac{q}{RC} = \dfrac{E}{R}$ donc $q = CE\left(1 - e^{-t/RC}\right)$.
-- Pendule / circuit $LC$ : $y'' + \omega^2 y = 0$ donc $y = A\cos(\omega t + \varphi)$.
+- Ressort, pendule simple (petites oscillations), circuit $LC$ : $y'' + \omega^2 y = 0$ donc $y = A\cos(\omega t + \varphi)$, période $T = \dfrac{2\pi}{\omega}$.
 :::
 
 ## Méthode express

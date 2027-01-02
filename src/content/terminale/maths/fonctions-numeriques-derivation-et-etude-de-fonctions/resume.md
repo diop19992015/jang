@@ -76,7 +76,7 @@ $$
 1. Oublier $u'(x)$ dans la règle de la chaîne.
 2. Dans $(f^{-1})'(b) = 1/f'(a)$, évaluer $f'$ en $b$ au lieu de $a$.
 3. Remplacer $\xi$ par une valeur choisie dans un encadrement d'accroissements finis.
-4. Dérer un quotient en dérivant numérateur et dénominateur séparément (faux !).
+4. Dériver un quotient en dérivant numérateur et dénominateur séparément (faux !).
 5. Conclure hors de l'intervalle donné par l'énoncé.
 :::
 
@@ -89,4 +89,5 @@ $$
 - **Fonction rationnelle** : quotient de deux polynômes.
 - **Fonction irrationnelle** : contient une racine ($\sqrt{u}$).
 - **Variations** : intervalles où la fonction croît ($\nearrow$) ou décroît ($\searrow$).
-- **Asymptote** : droite approchée indéfiniment par la courbe.
+- **Asymptote** : droite dont la courbe se rapproche indéfiniment.
+- **Point d'inflexion** : point où la courbe traverse sa tangente ($f''$ y change de signe).

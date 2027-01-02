@@ -47,7 +47,11 @@ $$
 a \times u + b \times v = \mathrm{PGCD}(a\,;\,b)
 $$
 
-Si $\mathrm{PGCD}(a\,;\,b) = 1$ : $a u + b v = 1$.
+$a$ et $b$ sont premiers entre eux $\iff$ il existe $u, v$ tels que $a u + b v = 1$.
+:::
+
+:::formule Équation $ax + by = c$
+Elle a des solutions entières si et seulement si $\mathrm{PGCD}(a\,;\,b) \mid c$. Si $\mathrm{PGCD}(a\,;\,b) = 1$ et $(x_0\,;\,y_0)$ est une solution : $x = x_0 + bk$, $y = y_0 - ak$, $k \in \mathbb{Z}$.
 :::
 
 :::formule Congruence modulo $n$
@@ -78,7 +82,7 @@ $$
 1. Dire que $1$ est un nombre premier.
 2. Invoquer Gauss sans vérifier que $a$ et $b$ sont **premiers entre eux**.
 3. Oublier la relation $\mathrm{PGCD} \times \mathrm{PPCM} = n \times m$ quand un PGCD est connu.
-4. Diviser une congruence par $d$ sans diviser **le modulo** par $d$ (et sans que $d$ divise le second membre).
+4. Diviser une congruence par $d$ sans précaution : $d$ doit diviser $a$, $b$ **et** le modulo (ou être premier avec le modulo).
 5. Lire les restes de la conversion dans le mauvais sens.
 :::
 
@@ -90,6 +94,6 @@ $$
 - **PGCD** : plus grand commun diviseur.
 - **PPCM** : plus petit commun multiple.
 - **Bézout** : identité $au + bv = \mathrm{PGCD}(a\,;\,b)$.
-- **Gauss** : $a \mid bc$ avec $\mathrm{PGCD}(a,b)=1 \Rightarrow a \mid c$.
+- **Gauss** : $a \mid bc$ avec $\mathrm{PGCD}(a\,;\,b)=1 \Rightarrow a \mid c$.
 - **Congruence** : $a \equiv b \pmod{n}$ signifie que $a$ et $b$ ont le même reste modulo $n$.
 - **Base $b$** : système de numération où chaque rang vaut une puissance de $b$.

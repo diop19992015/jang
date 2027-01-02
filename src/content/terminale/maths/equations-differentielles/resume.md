@@ -78,8 +78,8 @@ Pour une équation d'ordre $n$ : $n$ constantes, $n$ conditions initiales ($y(x_
 - **Équation différentielle** : relation entre une fonction inconnue et ses dérivées.
 - **Ordre** : rang de la dérivée de plus haut ordre.
 - **Homogène** : second membre égal à zéro.
-- **Solution générale** : ensemble des solutions avec autant de constantes que l'ordre.
-- **Solution particulière** : une solution sans constante arbitraire (souvent utilisée pour le second membre).
+- **Solution générale** : expression de toutes les solutions, avec autant de constantes que l'ordre (équations linéaires).
+- **Solution particulière** : une solution précise (sans constante arbitraire) ; c'est aussi celle qu'on obtient en fixant les constantes par les conditions initiales.
 - **Équation caractéristique** : $r^2 + ar + b = 0$ associée à $y'' + ay' + by = 0$.
 - **Discriminant** : $\Delta = a^2 - 4b$ ; il détermine le type des racines et la forme de la solution.
 - **Condition initiale** : valeur imposée à $y$ (et à ses dérivées) en un point, qui fixe les constantes.

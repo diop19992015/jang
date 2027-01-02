@@ -92,5 +92,5 @@ $$
 Note : $\lim\limits_{x \to -\infty} f(x) = 0$, donc la courbe a pour asymptote $y = 0$ à $-\infty$, et le minimum global est bien $-e^{-2}$.
 
 :::remarque Vérification
-Pour $x = -1$ : $f(-1) = 0$ ; pour $x = 0$ : $f(0) = 1$. La fonction s'annule en $-1$, devient positive ensuite, décroît vers $-e^{-2}$ puis remonte : cohérent avec le tableau.
+Pour $x = -1$ : $f(-1) = 0$ ; pour $x = 0$ : $f(0) = 1$. La fonction décroît sur $]-\infty\,;\,-2]$ jusqu'à $-e^{-2}$, puis croît : elle s'annule en $-1$ et devient positive ensuite. C'est cohérent avec le tableau.
 :::

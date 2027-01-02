@@ -24,9 +24,9 @@ $$
 | --- | --- | --- |
 | $k$ | $0$ | $\mathbb{R}$ |
 | $x$ | $1$ | $\mathbb{R}$ |
-| $x^n$ | $n x^{n-1}$ | $\mathbb{R}$ |
+| $x^n$ ($n \in \mathbb{N}^*$) | $n x^{n-1}$ | $\mathbb{R}$ |
 | $\dfrac{1}{x}$ | $-\dfrac{1}{x^2}$ | $\mathbb{R}^*$ |
-| $\dfrac{1}{x^n}$ | $-\dfrac{n}{x^{n+1}}$ | $\mathbb{R}^*$ |
+| $\dfrac{1}{x^n}$ ($n \in \mathbb{N}^*$) | $-\dfrac{n}{x^{n+1}}$ | $\mathbb{R}^*$ |
 | $\sqrt{x}$ | $\dfrac{1}{2\sqrt{x}}$ | $]0\,;\,+\infty[$ |
 | $\ln x$ | $\dfrac{1}{x}$ | $]0\,;\,+\infty[$ |
 | $e^x$ | $e^x$ | $\mathbb{R}$ |
@@ -83,14 +83,23 @@ $$
 - $f' \geq 0$ sur $I$ $\Longrightarrow$ $f$ croissante sur $I$.
 - $f' \leq 0$ sur $I$ $\Longrightarrow$ $f$ décroissante sur $I$.
 - $f' = 0$ sur $I$ $\Longrightarrow$ $f$ constante sur $I$.
+- $f' > 0$ sur $I$ (sauf en des points isolés) $\Longrightarrow$ $f$ strictement croissante sur $I$.
+
+($I$ doit être un **intervalle**.)
 :::
 
 :::formule Extremum local
-Si $f$ est dérivable en $a$ et présente un extremum local en $a$, alors $f'(a)=0$.
+Si $f$ est dérivable sur un intervalle ouvert contenant $a$ et présente un extremum local en $a$, alors $f'(a)=0$. Réciproquement, si $f'$ s'annule en $a$ **en changeant de signe**, $f$ admet un extremum local en $a$.
+:::
+
+:::formule Approximation affine
+$$
+f(a+h) \approx f(a) + f'(a)\,h \qquad (h \text{ proche de } 0)
+$$
 :::
 
 :::formule Dérivée seconde
-Si $f'$ est dérivable, sa dérivée $f''$ donne la **concavité** : $f'' \geq 0$ sur un intervalle signifie que $f$ y est convexe.
+Si $f'$ est dérivable, sa dérivée $f''$ renseigne sur la **convexité** : $f'' \geq 0$ sur un intervalle signifie que $f$ y est convexe (courbe au-dessus de ses tangentes), $f'' \leq 0$ qu'elle y est concave. Si $f''$ s'annule en changeant de signe en $a$, le point d'abscisse $a$ est un **point d'inflexion**.
 :::
 
 ## À mémoriser absolument

@@ -16,7 +16,7 @@ On considère les entiers $a = 2^3 \times 3^2 \times 5$ et $b = 2 \times 3 \time
 
 1. Calculer $\mathrm{PGCD}(a\,;\,b)$ et $\mathrm{PPCM}(a\,;\,b)$.
 2. Montrer que $12$ divise $a$.
-3. Justifier que $49$ divise $b^2$ et que $\mathrm{PGCD}(49\,;\,a) = 1$. En déduire, par le théorème de Gauss, que $49$ divise $a \times b^2$.
+3. Justifier que $49$ divise $b^2$ et que $\mathrm{PGCD}(49\,;\,a) = 1$. Un entier $n$ vérifie $49 \mid a \times n$ : montrer, à l'aide du théorème de Gauss, que $49$ divise $n$.
 
 **Partie B — Bézout et congruences**
 
@@ -66,11 +66,13 @@ $49 = 7^2$ et $b^2 = 2^2 \times 3^2 \times 7^4$. Comme $7^4 = 49 \times 7^2$, on
 
 L'entier $a = 2^3 \times 3^2 \times 5$ ne contient aucun facteur $7$, donc $\mathrm{PGCD}(49\,;\,a) = 1$ : $49$ et $a$ sont premiers entre eux.
 
-Le théorème de Gauss s'applique : comme $49 \mid b^2$ et $\mathrm{PGCD}(49\,;\,a) = 1$, on en déduit
+Soit $n$ un entier tel que $49 \mid a \times n$. Comme $\mathrm{PGCD}(49\,;\,a) = 1$, le théorème de Gauss s'applique :
 
 $$
-49 \mid a \times b^2.
+49 \mid a \times n \quad \text{et} \quad \mathrm{PGCD}(49\,;\,a) = 1 \;\Longrightarrow\; 49 \mid n.
 $$
+
+*Remarque :* pour $n = b^2$, la conclusion $49 \mid b^2$ est cohérente avec le calcul direct ci-dessus.
 
 **Partie B**
 
@@ -90,7 +92,11 @@ $$
 
 Solution : $u = 2$ et $v = -5$, car $13 \times 2 + 5 \times (-5) = 26 - 25 = 1$. ✓
 
-Les autres solutions s'écrivent $u = 2 + 5k$ et $v = -5 - 13k$ avec $k \in \mathbb{Z}$ (car $\mathrm{PGCD}(13\,;\,5) = 1$).
+*Toutes les solutions.* Si $13u + 5v = 1$, alors $13(u - 2) = 5(-5 - v)$. Donc $5 \mid 13(u-2)$ et, comme $\mathrm{PGCD}(5\,;\,13) = 1$, le théorème de Gauss donne $u - 2 = 5k$. En reportant, $13 \times 5k = 5(-5-v)$, d'où $v = -5 - 13k$. Réciproquement, $13(2+5k) + 5(-5-13k) = 1$.
+
+$$
+S = \{(2 + 5k\,;\,-5 - 13k),\ k \in \mathbb{Z}\}
+$$
 
 **5. Congruences.**
 
@@ -197,11 +203,11 @@ Cette écriture est **valide** car tous les chiffres ($0$, $1$, $2$, $3$) sont i
 
 :::methode Ce que le correcteur attend
 - Les décompositions en facteurs premiers écrites **avant** le PGCD et le PPCM.
-- Le théorème de Gauss cité avec **ses deux hypothèses** : $49 \mid b^2$ **et** $\mathrm{PGCD}(49\,;\,a) = 1$.
+- Le théorème de Gauss cité avec **ses deux hypothèses** : $49 \mid a \times n$ **et** $\mathrm{PGCD}(49\,;\,a) = 1$.
 - La remontée de Bézout montrée ligne à ligne, avec vérification numérique.
 - Les conversions avec les divisions successives **et** le développement de contrôle.
 :::
 
 :::remarque Barème indicatif (10 points)
-Partie A : 3 points ($1 + 1 + 1$). Partie B : 4 points ($1 + 1{,}5 + 1{,}5$). Partie C : 3 points ($1 + 1 + 1$). Une réponse juste sans justification perd la moitié des points de la question concernée.
+Partie A : 3 points ($1 + 1 + 1$). Partie B : 4 points ($1 + 1{,}5 + 1{,}5$). Partie C : 3 points ($1 + 1 + 1$).
 :::

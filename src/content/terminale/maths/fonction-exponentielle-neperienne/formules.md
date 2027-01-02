@@ -1,8 +1,8 @@
 ## Définition
 
-:::formule Nombre de Néper
+:::formule Nombre $e$
 $$
-e = \lim_{n \to +\infty} \left(1 + \frac{1}{n}\right)^n \approx 2{,}71828
+e = \exp(1) \approx 2{,}71828, \qquad \ln e = 1, \qquad e = \lim_{n \to +\infty} \left(1 + \frac{1}{n}\right)^n
 $$
 :::
 
@@ -18,7 +18,7 @@ $$
 $$
 e^x \times e^y = e^{x+y}, \qquad
 \frac{e^x}{e^y} = e^{x-y}, \qquad
-\big(e^x\big)^y = e^{xy}
+\big(e^x\big)^n = e^{nx} \;(n \in \mathbb{Z})
 $$
 
 $$
@@ -48,7 +48,14 @@ $$
 $$
 
 $$
-\lim_{x \to +\infty} \frac{e^x}{x^n} = +\infty \;(\forall n \in \mathbb{N}^*)
+\lim_{x \to +\infty} \frac{e^x}{x^n} = +\infty \;(\forall n \in \mathbb{N}^*), \qquad
+\lim_{x \to 0} \frac{e^x - 1}{x} = 1
+$$
+:::
+
+:::formule Réciproque
+$$
+y = e^x \iff x = \ln y \;(y > 0), \qquad e^{\ln y} = y, \qquad \ln(e^x) = x
 $$
 :::
 
@@ -97,7 +104,7 @@ $$
 $$
 e^{u} < e^{v} \iff u < v, \qquad
 e^{u} \leq e^{v} \iff u \leq v, \qquad
-e^{u} > k
+e^{u} > k \iff u > \ln k \;(k > 0)
 $$
 
 Si $k \leq 0$ : $e^u > k$ est **vrai pour tout** $x$ (car $e^u > 0$).
@@ -122,6 +129,6 @@ Comme $e^x > 0$, le signe de la dérivée est celui de $P'(x) + P(x)$.
 :::remarque Méthode
 1. Dérivée puis factorisation par $e^x$.
 2. Signe de l'autre facteur (polynôme) → tableau de variations.
-3. Limites : en $-\infty$, $P(x)e^x \to 0$ ; en $+\infty$, signe du plus haut degré de $P$.
+3. Limites : en $-\infty$, $P(x)e^x \to 0$ ; en $+\infty$, si $P$ n'est pas constant, $P(x)e^x$ tend vers $+\infty$ ou $-\infty$ selon le signe du coefficient dominant de $P$.
 4. Asymptote $y = 0$ à $-\infty$ si $P$ est un polynôme.
 :::

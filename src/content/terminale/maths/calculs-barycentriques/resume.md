@@ -35,6 +35,16 @@ $$
 $$
 
 et pour tout point $I$ : $\sum m_i \overrightarrow{IA_i} = \Big(\sum m_i\Big) \overrightarrow{IG}$.
+
+Si $\sum m_i = 0$ : $\sum m_i \overrightarrow{MA_i}$ est un vecteur constant, et il n'y a pas de barycentre.
+:::
+
+:::formule Deux points et ensembles de points
+$$
+G = \mathrm{bar}\{(A\,;\,a), (B\,;\,b)\} \iff \overrightarrow{AG} = \frac{b}{a+b}\,\overrightarrow{AB}
+$$
+
+$\left\|\sum m_i \overrightarrow{MA_i}\right\| = k \iff MG = \dfrac{k}{\left|\sum m_i\right|}$ : cercle de centre $G$.
 :::
 
 :::formule Cas particuliers
@@ -84,6 +94,7 @@ c'est-à-dire $f\left(\dfrac{\sum m_i A_i}{\sum m_i}\right) = \dfrac{\sum m_i f(
 - **Masse** : coefficient $m_i$ associé à chaque point (peut être négatif, mais $\sum m_i \neq 0$).
 - **Combinaison affine** : $\sum m_i A_i$ avec $\sum m_i = 1$ (aucune division nécessaire).
 - **Associativité** : regrouper les points en sous-ensembles et barycentrer les barycentres.
-- **Application affine** : application $f$ vérifiant $f(\lambda A + \mu B) = \lambda f(A) + \mu f(B)$ dès que $\lambda + \mu = 1$ (dans un repère : $f(x) = ax + b$) : translations, homothéties, symétries, rotations, projections.
+- **Application affine** : application $f$ vérifiant $f(\lambda A + \mu B) = \lambda f(A) + \mu f(B)$ dès que $\lambda + \mu = 1$ (dans un repère : $(x\,;\,y) \mapsto (ax + by + c\,;\,a'x + b'y + c')$) : translations, homothéties, symétries, rotations, projections.
 - **Conservation du barycentre** : $f$ affine $\Rightarrow$ $f(G)$ = barycentre des images avec les mêmes masses.
-- **Centroïde** : barycentre des trois sommets d'un triangle à masses égales.
+- **Centre de gravité** (ou isobarycentre) : barycentre des trois sommets d'un triangle à masses égales.
+- **Homogénéité** : multiplier toutes les masses par $k \neq 0$ ne change pas le barycentre.

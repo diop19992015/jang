@@ -177,4 +177,48 @@ Lorsque $a$ et $b$ varient (avec $a + b \neq 0$), quel ensemble décrivent les b
 - [ ] Un cercle
 - [ ] Le plan tout entier
 
-> Il faut des masses positives pour rester sur le segment $[AB]$.
+> Tout point de la droite $(AB)$ est un barycentre de $A$ et $B$ ; on reste sur le segment $[AB]$ quand les masses sont de même signe.
+
+## Question
+
+$G$ est le barycentre de $(A\,;\,2)$ et $(B\,;\,6)$. Quel autre système de points pondérés a le même barycentre ?
+
+- [ ] $(A\,;\,6)$ et $(B\,;\,2)$
+- [x] $(A\,;\,1)$ et $(B\,;\,3)$
+- [ ] $(A\,;\,2)$ et $(B\,;\,3)$
+- [ ] $(A\,;\,4)$ et $(B\,;\,8)$
+
+> On peut multiplier toutes les masses par un même réel non nul (ici $\dfrac12$) sans changer le barycentre.
+
+## Question
+
+$\overrightarrow{AM} = \dfrac12\overrightarrow{AB} + \dfrac14\overrightarrow{AC}$. De quels points pondérés $M$ est-il le barycentre ?
+
+- [ ] $(A\,;\,1)$, $(B\,;\,1)$, $(C\,;\,1)$
+- [x] $(A\,;\,1)$, $(B\,;\,2)$, $(C\,;\,1)$
+- [ ] $(A\,;\,0)$, $(B\,;\,2)$, $(C\,;\,1)$
+- [ ] $(A\,;\,2)$, $(B\,;\,1)$, $(C\,;\,1)$
+
+> $\overrightarrow{OM} = \dfrac14\overrightarrow{OA} + \dfrac12\overrightarrow{OB} + \dfrac14\overrightarrow{OC}$ ; on multiplie les coefficients par $4$.
+
+## Question
+
+Quel est l'ensemble des points $M$ tels que $\|\overrightarrow{MA} + 2\overrightarrow{MB}\| = 6$, où $G$ est le barycentre de $(A\,;\,1)$ et $(B\,;\,2)$ ?
+
+- [ ] Le cercle de centre $G$ et de rayon $6$
+- [x] Le cercle de centre $G$ et de rayon $2$
+- [ ] La médiatrice de $[AB]$
+- [ ] Le point $G$
+
+> $\overrightarrow{MA} + 2\overrightarrow{MB} = 3\,\overrightarrow{MG}$, donc $3\,MG = 6$ et $MG = 2$.
+
+## Question
+
+L'application $(x\,;\,y) \mapsto (x^2\,;\,y)$ conserve-t-elle les barycentres ?
+
+- [ ] Oui, comme toute application du plan
+- [x] Non, car elle n'est pas affine
+- [ ] Oui, seulement pour les milieux
+- [ ] Oui, si les masses sont positives
+
+> Avec $A(0\,;\,0)$ et $B(2\,;\,0)$ : l'image du milieu $(1\,;\,0)$ est $(1\,;\,0)$, mais le milieu des images $(0\,;\,0)$ et $(4\,;\,0)$ est $(2\,;\,0)$.

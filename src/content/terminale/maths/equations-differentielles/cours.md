@@ -15,7 +15,7 @@ source: https://samacours.com/programmes/terminale/mathematiques
 ---
 
 :::remarque À quoi ça sert au BAC ?
-L'équation différentielle est le seul chapitre où l'on **construit** une fonction à partir d'une relation entre elle et sa dérivée. Elle apparaît dans les sujets de physique (chute libre, radioactivité, circuit RC), dans les questions de suites ($u_{n+1} = \alpha u_n + \beta$ vient d'une équation du premier ordre) et dans les études de fonctions où l'on doit résoudre $y' = ky$.
+L'équation différentielle est le seul chapitre où l'on **construit** une fonction à partir d'une relation entre elle et sa dérivée. Elle apparaît dans les sujets de physique (radioactivité, circuit RC, oscillateur harmonique $y'' + \omega^2 y = 0$) et dans les problèmes où l'on doit d'abord résoudre une équation comme $y' = ky$ ou $y'' + ay' + by = 0$, puis étudier la solution obtenue.
 :::
 
 ## Vocabulaire et définitions
@@ -25,7 +25,7 @@ Une **équation différentielle** est une équation faisant apparaître une fonc
 
 - son **ordre** est celui de la dérivée de plus haut rang ;
 - une **solution** est une fonction vérifiant l'équation sur un intervalle ;
-- l'ensemble des solutions est la **solution générale**, qui contient autant de constantes que l'ordre ;
+- l'expression de toutes les solutions est la **solution générale** ; pour les équations linéaires étudiées ici, elle contient autant de constantes arbitraires que l'ordre ;
 - une **condition initiale** ($y(x_0) = y_0$) fixe ces constantes : on obtient la **solution particulière**.
 :::
 
@@ -44,11 +44,13 @@ Le mot « homogène » signifie ici **second membre nul**. Une équation du seco
 ### Équations à variables séparables
 
 :::formule Cas $y' = f(x)\, g(y)$
-Si l'équation s'écrit $y' = f(x) g(y)$, on **sépare les variables** :
+Si l'équation s'écrit $y' = f(x) g(y)$, on **sépare les variables** (là où $g(y) \neq 0$) :
 
 $$
-\frac{y'}{g(y)} = f(x), \qquad \text{puis intégrer :} \qquad \int \frac{dy}{g(y)} = \int f(x)\, dx.
+\frac{y'}{g(y)} = f(x), \qquad \text{puis on cherche des primitives :} \qquad \int \frac{dy}{g(y)} = \int f(x)\, dx.
 $$
+
+Cette méthode est un complément : pour les équations linéaires à coefficients constants du programme, on applique directement les formules ci-dessous.
 :::
 
 :::formule Cas $y' + a(x)\, y = 0$ (homogène du premier ordre)
@@ -64,9 +66,9 @@ Cas à coefficients constants : $y' + a y = 0$ donne $y(x) = K\, e^{-ax}$.
 :::exemple Résolution complète
 Résoudre $y' - 2y = 0$.
 
-Méthode 1 (séparation) : $y' = 2y$ donc $\dfrac{dy}{y} = 2\,dx$, d'où $\ln|y| = 2x + c$, soit $y = K e^{2x}$ avec $K = \pm e^{c}$.
+Méthode 1 (séparation) : $y' = 2y$ donc, là où $y \neq 0$, $\dfrac{dy}{y} = 2\,dx$, d'où $\ln|y| = 2x + c$, soit $y = K e^{2x}$ avec $K = \pm e^{c}$. La fonction nulle est aussi solution : finalement $y = K e^{2x}$ avec $K \in \mathbb{R}$.
 
-Méthode 2 (forme canonique) : $a = -2$, donc $y = K\, e^{2x}$.
+Méthode 2 (formule) : $y' + ay = 0$ avec $a = -2$, donc $y = K\, e^{-ax} = K\, e^{2x}$.
 
 **Condition initiale** $y(0) = 3$ : $K e^0 = 3$ donc $K = 3$ et $y(x) = 3 e^{2x}$.
 :::
@@ -165,12 +167,20 @@ $$
 Pour $y'' + a y' + b y = f(x)$, la solution générale est
 
 $$
-y(x) = \underbrace{\alpha e^{r_1 x} + \beta e^{r_2 x}}_{\text{solution de l'homogène}} + \underbrace{y_p(x)}_{\text{une solution particulière}} .
+y(x) = \underbrace{y_h(x)}_{\text{solution générale de l'homogène}} + \underbrace{y_p(x)}_{\text{une solution particulière}} ,
 $$
+
+où $y_h$ prend l'une des trois formes du tableau ci-dessus (selon le signe de $\Delta$).
 
 Deux cas fréquents au BAC :
 - $f(x) = k$ (constante) : on cherche $y_p = c$ constant, d'où $b c = k$, soit $c = \dfrac{k}{b}$ (si $b \neq 0$).
 - $f(x) = k e^{\lambda x}$ avec $\lambda$ **pas racine** de l'équation caractéristique : on cherche $y_p = c e^{\lambda x}$, d'où $c = \dfrac{k}{\lambda^2 + a\lambda + b}$.
+
+Dans les sujets, la forme de $y_p$ est le plus souvent **donnée** : il suffit alors de la remplacer dans l'équation pour trouver les coefficients.
+:::
+
+:::remarque Pourquoi $y = y_h + y_p$ ?
+Si $y_p$ est une solution particulière, alors $y$ est solution de l'équation complète si et seulement si $y - y_p$ est solution de l'équation homogène (par linéarité de la dérivation). D'où $y = y_h + y_p$.
 :::
 
 :::exemple Avec second membre constant

@@ -62,7 +62,7 @@ $$
 
 :::formule Propriétés utiles
 - $\mathrm{PGCD}(a\,;\,b) = \mathrm{PGCD}(a - b\,;\,b)$.
-- $\mathrm{PGCD}(ka\,;\,kb) = k \times \mathrm{PGCD}(a\,;\,b)$ et $\mathrm{PPCM}(ka\,;\,kb) = k \times \mathrm{PPCM}(a\,;\,b)$.
+- $\mathrm{PGCD}(ka\,;\,kb) = k \times \mathrm{PGCD}(a\,;\,b)$ et $\mathrm{PPCM}(ka\,;\,kb) = k \times \mathrm{PPCM}(a\,;\,b)$ ($k$ entier, $k \geq 1$).
 - $\mathrm{PGCD}(a\,;\,b) = 1$ se lit « $a$ et $b$ sont **premiers entre eux** ».
 :::
 
@@ -80,7 +80,11 @@ $$
 :::
 
 :::remarque Cas fréquent au BAC
-Si un **nombre premier** $p$ divise un produit, il divise au moins un des facteurs (théorème d'Euclide). Exemple : $p \mid n^2 \Rightarrow p \mid n$.
+Si un **nombre premier** $p$ divise un produit, il divise au moins un des facteurs (lemme d'Euclide). Exemple : $p \mid n^2 \Rightarrow p \mid n$.
+:::
+
+:::formule Corollaire
+$a \mid c$, $b \mid c$ et $\mathrm{PGCD}(a\,;\,b) = 1$ $\Longrightarrow$ $ab \mid c$.
 :::
 
 ## Bézout
@@ -90,9 +94,18 @@ $$
 \exists\, u, v \in \mathbb{Z} : \quad a u + b v = \mathrm{PGCD}(a\,;\,b)
 $$
 
-Cas premiers entre eux :
+Théorème de Bézout :
 $$
-a u + b v = 1
+\mathrm{PGCD}(a\,;\,b) = 1 \iff \exists\, u, v \in \mathbb{Z} : \; a u + b v = 1
+$$
+:::
+
+:::formule Équation diophantienne $ax + by = c$
+Des solutions existent $\iff \mathrm{PGCD}(a\,;\,b) \mid c$.
+
+Si $\mathrm{PGCD}(a\,;\,b) = 1$ et $(x_0\,;\,y_0)$ est une solution particulière :
+$$
+x = x_0 + bk, \qquad y = y_0 - ak, \qquad k \in \mathbb{Z}
 $$
 :::
 

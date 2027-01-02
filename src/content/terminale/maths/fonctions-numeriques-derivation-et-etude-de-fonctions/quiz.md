@@ -34,7 +34,7 @@ $f$ est continue sur $[1\,;\,3]$ et dérivable sur $]1\,;\,3[$ avec $f(1) = 2$ e
 - [ ] $f'(\xi) = 3$ pour tout $\xi$
 - [ ] Le théorème des accroissements finis ne s'applique pas
 
-> $f(3) - f(1) = 6$ et $b - a = 2$ : le théorème donne $6 = 2 f'(\xi)$, soit l'existence d'un $\xi$ tel que $f'(\xi) = 3$ (c'est aussi le corollaire des valeurs intermédiaires appliqué à $f'$). Les hypothèses (continuité sur $[1\,;\,3]$, dérivabilité sur $]1\,;\,3[$) sont satisfaites.
+> $f(3) - f(1) = 6$ et $b - a = 2$ : le théorème donne $6 = 2 f'(\xi)$, soit l'existence d'un $\xi$ tel que $f'(\xi) = 3$. Les hypothèses (continuité sur $[1\,;\,3]$, dérivabilité sur $]1\,;\,3[$) sont satisfaites.
 
 ## Question
 
@@ -178,3 +178,47 @@ Si $f''(x) > 0$ sur un intervalle, comment est la courbe sur cet intervalle ?
 - [ ] Décroissante obligatoirement
 
 > Exemple : la fonction exponentielle.
+
+## Question
+
+Quelle est la dérivée de $f(x) = \cos(3x^2)$ ?
+
+- [ ] $-\sin(3x^2)$
+- [x] $-6x\sin(3x^2)$
+- [ ] $6x\sin(3x^2)$
+- [ ] $-3\sin(6x)$
+
+> $(\cos u)' = -u'\sin u$ avec $u = 3x^2$ et $u' = 6x$.
+
+## Question
+
+Par le théorème des accroissements finis appliqué à $\ln$ sur $[1\,;\,1{,}5]$, quel encadrement obtient-on ?
+
+- [ ] $0 \leq \ln 1{,}5 \leq \dfrac13$
+- [x] $\dfrac13 \leq \ln 1{,}5 \leq \dfrac12$
+- [ ] $\dfrac12 \leq \ln 1{,}5 \leq 1$
+- [ ] $1 \leq \ln 1{,}5 \leq \dfrac32$
+
+> $\ln 1{,}5 = \dfrac{0{,}5}{\xi}$ avec $1 < \xi < 1{,}5$, donc $\dfrac{0{,}5}{1{,}5} < \ln 1{,}5 < 0{,}5$.
+
+## Question
+
+À quelle condition la droite $x = a$ est-elle axe de symétrie de la courbe de $f$ ?
+
+- [ ] $f(a) = 0$
+- [x] Pour tout $x$ de $D_f$, $2a - x \in D_f$ et $f(2a - x) = f(x)$
+- [ ] $f(2a - x) + f(x) = 0$
+- [ ] $f'(a) = 1$
+
+> Les points d'abscisses $x$ et $2a - x$ sont symétriques par rapport à la droite $x = a$ et doivent avoir la même ordonnée.
+
+## Question
+
+Soit $f(x) = \dfrac{2x^2 + 1}{x^2 + 3}$. Quelle est l'asymptote de sa courbe en $+\infty$ ?
+
+- [ ] $y = 0$
+- [x] $y = 2$
+- [ ] $y = 2x$
+- [ ] $y = \dfrac13$
+
+> Numérateur et dénominateur ont le même degré : la limite est le quotient des coefficients dominants, $\dfrac21 = 2$.

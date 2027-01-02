@@ -24,7 +24,7 @@ $$
 y' = f(x)\, g(y) \;\Longrightarrow\; \int \frac{dy}{g(y)} = \int f(x)\, dx
 $$
 
-Exemple : $y' = ky \Rightarrow \ln|y| = kx + c \Rightarrow y = K e^{kx}$.
+Exemple : $y' = ky \Rightarrow \ln|y| = kx + c$ (là où $y \neq 0$) $\Rightarrow y = K e^{kx}$, $K \in \mathbb{R}$ ($K = 0$ donne la solution nulle).
 :::
 
 :::formule Avec second membre constant

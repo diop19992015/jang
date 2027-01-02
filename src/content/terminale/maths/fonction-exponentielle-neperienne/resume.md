@@ -16,7 +16,7 @@ source: https://samacours.com/programmes/terminale/mathematiques
 $$
 e^x \cdot e^y = e^{x+y}, \qquad
 \frac{e^x}{e^y} = e^{x-y}, \qquad
-\big(e^x\big)^y = e^{xy}, \qquad
+\big(e^x\big)^n = e^{nx} \;(n \in \mathbb{Z}), \qquad
 e^{-x} = \frac{1}{e^x}, \qquad e^0 = 1
 $$
 :::
@@ -29,7 +29,7 @@ $$
 \lim_{x \to +\infty} e^x = +\infty
 $$
 
-Asymptote horizontale : $y = 0$ à $-\infty$.
+Asymptote horizontale : $y = 0$ à $-\infty$. Croissances comparées : $\dfrac{e^x}{x^n} \to +\infty$ en $+\infty$ et $x^n e^x \to 0$ en $-\infty$.
 :::
 
 :::formule Dérivée
@@ -59,11 +59,11 @@ $$
 2. **Résoudre $e^{u(x)} = e^{v(x)}$** : égaler les exposants, puis résoudre l'équation algébrique.
 3. **Résoudre $e^{u(x)} = k$** : si $k \leq 0$, pas de solution ; sinon poser $u(x) = \ln k$.
 4. **Résoudre une inéquation** : lever l'exponentielle en comparant les exposants (fonction croissante).
-5. **Étudier $f(x) = P(x)e^x$** : dérivée produit, factoriser par $e^x$, signe = signe de $P$ modifié… puis limites à $\pm\infty$ et tableau.
+5. **Étudier $f(x) = P(x)e^x$** : dérivée produit $f'(x) = \big(P'(x) + P(x)\big)e^x$, signe de $f'$ = signe de $P'(x) + P(x)$, puis limites à $\pm\infty$ et tableau.
 6. **Limites** : en $-\infty$, $e^x$ « gagne » toujours face à une puissance ($x^n e^x \to 0$) ; en $+\infty$, $e^x$ diverge plus vite que tout polynôme.
 
 :::erreur Les erreurs qui coûtent des points
-1. $(e^x)^y = e^{x+y}$ au lieu de $e^{xy}$.
+1. $(e^x)^3 = e^{x+3}$ au lieu de $e^{3x}$.
 2. Annuler $e^x$ dans un tableau de signes (il n'est **jamais** nul, seulement toujours positif).
 3. Résoudre $e^{3x-1} = 5$ en écrivant « $3x - 1 = 5$ » : il faut $3x - 1 = \ln 5$.
 4. Oublier la limite en $-\infty$ (asymptote $y = 0$) dans une étude de fonction.

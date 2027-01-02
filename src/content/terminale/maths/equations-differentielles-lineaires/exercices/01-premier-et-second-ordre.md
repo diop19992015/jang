@@ -18,7 +18,7 @@ indices:
 
 4. Résoudre l'équation différentielle $y'' + 9y = 0$.
 
-5. Le nombre $N$ (en grammes) d'une substance radioactive au temps $t$ (en heures) satisfait $N'(t) = -\lambda N(t)$. On sait que $N(0) = 50$ et que la durée de demi-valeur est de $2$ heures, c'est-à-dire $N(2) = 25$.
+5. Le nombre $N$ (en grammes) d'une substance radioactive au temps $t$ (en heures) satisfait $N'(t) = -\lambda N(t)$. On sait que $N(0) = 50$ et que la demi-vie est de $2$ heures, c'est-à-dire $N(2) = 25$.
    - Déterminer $N(t)$ sous la forme $N_0 e^{-\lambda t}$ et donner la valeur de $\lambda$.
    - Calculer $N(6)$.
 
@@ -109,4 +109,4 @@ Donc $N(t) = 50\,e^{-(\ln 2/2)\,t} = 50 \times 2^{-t/2}$ (en grammes).
 
 - À $t = 6$ h : $N(6) = 50 \times 2^{-6/2} = 50 \times 2^{-3} = \dfrac{50}{8} = 6{,}25$ g.
 
-Interprétation : après 6 heures, soit trois demi-périodes de $2$ h, il ne reste que $\left(\dfrac{1}{2}\right)^3 = \dfrac{1}{8}$ de la masse initiale : $6{,}25$ g sur $50$ g.
+Interprétation : après 6 heures, soit trois demi-vies de $2$ h, il ne reste que $\left(\dfrac{1}{2}\right)^3 = \dfrac{1}{8}$ de la masse initiale : $6{,}25$ g sur $50$ g.

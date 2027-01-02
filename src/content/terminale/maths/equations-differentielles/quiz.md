@@ -178,3 +178,47 @@ Que donne la solution générale d'une équation avec second membre ?
 - [ ] La dérivée de la solution homogène
 
 > $y = y_h + y_p$.
+
+## Question
+
+Quelle est la solution de $y' + 2y = 6$ qui vérifie $y(0) = 1$ ?
+
+- [ ] $y = e^{-2x} + 3$
+- [x] $y = 3 - 2e^{-2x}$
+- [ ] $y = 3 + 2e^{-2x}$
+- [ ] $y = e^{-2x}$
+
+> Solution générale $y = Ke^{-2x} + 3$ ; $y(0) = K + 3 = 1$ donne $K = -2$.
+
+## Question
+
+Quel est l'ordre de l'équation $y'' - 4y' + 4y = e^x$ et est-elle homogène ?
+
+- [ ] Ordre $1$, homogène
+- [ ] Ordre $2$, homogène
+- [x] Ordre $2$, non homogène
+- [ ] Ordre $3$, non homogène
+
+> La dérivée de plus haut rang est $y''$, et le second membre $e^x$ n'est pas nul.
+
+## Question
+
+Quelle est une solution particulière de $y' + y = 5e^{2x}$ ?
+
+- [ ] $y_p = 5e^{2x}$
+- [x] $y_p = \dfrac53 e^{2x}$
+- [ ] $y_p = \dfrac52 e^{2x}$
+- [ ] $y_p = 5e^{-x}$
+
+> Avec $y_p = ce^{2x}$ : $2ce^{2x} + ce^{2x} = 5e^{2x}$, donc $3c = 5$.
+
+## Question
+
+Quelle est la solution générale de $y'' - 2y' + 5y = 0$ ?
+
+- [ ] $y = \alpha e^{x} + \beta e^{5x}$
+- [x] $y = e^{x}(\alpha\cos 2x + \beta\sin 2x)$
+- [ ] $y = e^{2x}(\alpha\cos x + \beta\sin x)$
+- [ ] $y = (\alpha + \beta x)e^{x}$
+
+> $\Delta = 4 - 20 = -16$ : racines $1 \pm 2i$, donc $\mu = 1$ et $\omega = 2$.

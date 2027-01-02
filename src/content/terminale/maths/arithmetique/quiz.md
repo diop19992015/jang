@@ -27,14 +27,14 @@ Quel est le PGCD de $360$ et $294$ ?
 
 ## Question
 
-On sait que $15$ divise $8 \times 45$. Quelle propriété justifie que $15$ divise $45$ ?
+Un entier $n$ vérifie $7 \mid 4n$. Quelle propriété permet d'affirmer que $7$ divise $n$ ?
 
-- [x] Le théorème de Gauss, car $\mathrm{PGCD}(15\,;\,8) = 1$
-- [ ] La propriété $\mathrm{PGCD} \times \mathrm{PPCM} = a \times b$
-- [ ] Le théorème de Bézout, car $15$ et $45$ sont premiers entre eux
-- [ ] Rien : c'est une coïncidence
+- [x] Le théorème de Gauss, car $\mathrm{PGCD}(7\,;\,4) = 1$
+- [ ] La relation $\mathrm{PGCD} \times \mathrm{PPCM} = a \times b$
+- [ ] Le fait que $4$ est pair
+- [ ] Aucune : c'est faux en général
 
-> Gauss s'applique : $a = 15$ divise $b \times c = 8 \times 45$ et $\mathrm{PGCD}(15\,;\,8) = 1$, donc $15 \mid 45$. Bézout concerne les combinaisons linéaires, pas cette situation.
+> $7$ divise le produit $4 \times n$ et $7$ est premier avec $4$ : par le théorème de Gauss, $7 \mid n$.
 
 ## Question
 
@@ -148,7 +148,7 @@ Comment s'écrit $13$ en base 2 ?
 
 ## Question
 
-Quelle valeur décimale a le nombre binaire $\overline{101101}^{\,2}$ ?
+Quelle valeur décimale a le nombre binaire $(101101)_2$ ?
 
 - [ ] $41$
 - [x] $45$
@@ -177,4 +177,48 @@ Quelles sont les solutions entières de $5x + 3y = 1$ ?
 - [ ] $x = 1$, $y = 0$ seulement
 - [ ] Il n'y en a pas
 
-> $(2\,;\,-3)$ est une solution particulière, et $5$ et $3$ sont premiers entre eux.
+> $(2\,;\,-3)$ est une solution particulière. Alors $5(x-2) = 3(-3-y)$ et, par Gauss, $5 \mid -3-y$ : $y = -3 - 5k$, puis $x = 2 + 3k$.
+
+## Question
+
+Quel est le reste de la division euclidienne de $-17$ par $5$ ?
+
+- [ ] $-2$
+- [x] $3$
+- [ ] $2$
+- [ ] $-3$
+
+> $-17 = 5 \times (-4) + 3$ avec $0 \leq 3 < 5$. Un reste est toujours positif ou nul et strictement inférieur au diviseur.
+
+## Question
+
+Par l'algorithme d'Euclide, que vaut $\mathrm{PGCD}(360\,;\,294)$ ?
+
+- [ ] $66$
+- [ ] $30$
+- [x] $6$
+- [ ] $12$
+
+> $360 = 294 + 66$, $294 = 4 \times 66 + 30$, $66 = 2 \times 30 + 6$, $30 = 5 \times 6$ : le dernier reste non nul est $6$.
+
+## Question
+
+L'équation $6x + 9y = 5$ admet-elle des solutions entières ?
+
+- [ ] Oui, une infinité
+- [ ] Oui, une seule
+- [x] Non, car $\mathrm{PGCD}(6\,;\,9) = 3$ ne divise pas $5$
+- [ ] Non, car $5$ est premier
+
+> $6x + 9y$ est toujours un multiple de $3$, donc ne peut pas valoir $5$.
+
+## Question
+
+Pourquoi deux entiers consécutifs $n$ et $n+1$ sont-ils toujours premiers entre eux ?
+
+- [ ] Parce que l'un des deux est pair
+- [x] Parce que $(n+1) \times 1 + n \times (-1) = 1$ (théorème de Bézout)
+- [ ] Parce que l'un des deux est premier
+- [ ] Ce n'est pas toujours vrai
+
+> Un diviseur commun à $n$ et $n+1$ divise leur différence $1$ ; Bézout donne la même conclusion.

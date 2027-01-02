@@ -5,14 +5,14 @@ demo: false
 
 ## Question
 
-Pour la courbe paramétrée $x = t^2$, $y = t + 1$, quelle est l'équation cartésienne ?
+Pour la courbe paramétrée $x = t^2$, $y = t + 1$ ($t \in \mathbb{R}$), quelle est l'équation cartésienne ?
 
-- [x] $y = \sqrt{x} + 1$ avec $x \geq 0$
-- [ ] $y = x^2 + 1$
+- [x] $x = (y-1)^2$
+- [ ] $y = \sqrt{x} + 1$
 - [ ] $x = (y-1)^2$ avec $y \geq 1$
-- [ ] $y = x + 1$
+- [ ] $y = x^2 + 1$
 
-> De $y = t + 1$ on tire $t = y - 1$, donc $x = (y-1)^2$. Comme $x = t^2 \geq 0$, la courbe n'existe que pour $x \geq 0$ (ou $y \geq 1$ si on écrit $y = \sqrt{x} + 1$, en ne retenant que la branche $t \geq 0$). Les restrictions de domaine sont essentielles.
+> De $y = t + 1$ on tire $t = y - 1$, donc $x = (y-1)^2$. Comme $t$ parcourt tout $\mathbb{R}$, $y$ prend toutes les valeurs réelles : c'est une parabole entière, d'axe horizontal. $y = \sqrt{x} + 1$ n'en décrit que la moitié ($t \geq 0$).
 
 ## Question
 
@@ -178,3 +178,47 @@ Quelle conique a une excentricité égale à $1$ ?
 - [ ] L'hyperbole
 
 > Chaque point est alors équidistant du foyer et de la directrice.
+
+## Question
+
+Quelle est l'équation de la tangente à l'ellipse $\dfrac{x^2}{4} + y^2 = 1$ au point $A\left(\sqrt{3}\,;\,\dfrac12\right)$ ?
+
+- [ ] $\sqrt{3}\,x + y = 1$
+- [x] $\dfrac{\sqrt{3}\,x}{4} + \dfrac{y}{2} = 1$
+- [ ] $\dfrac{x}{4} + \dfrac{y}{2} = 1$
+- [ ] $\sqrt{3}\,x - \dfrac{y}{2} = 1$
+
+> Règle du dédoublement : $\dfrac{x_0 x}{a^2} + \dfrac{y_0 y}{b^2} = 1$ avec $a^2 = 4$, $b^2 = 1$, $x_0 = \sqrt{3}$, $y_0 = \dfrac12$. Le point est bien sur l'ellipse : $\dfrac34 + \dfrac14 = 1$.
+
+## Question
+
+Quelle conique a pour équation $x^2 + y^2 - 4x + 2y - 4 = 0$ ?
+
+- [ ] Une ellipse de centre $(2\,;\,-1)$ non circulaire
+- [x] Le cercle de centre $(2\,;\,-1)$ et de rayon $3$
+- [ ] Le cercle de centre $(-2\,;\,1)$ et de rayon $3$
+- [ ] Une hyperbole
+
+> $(x-2)^2 - 4 + (y+1)^2 - 1 - 4 = 0$, soit $(x-2)^2 + (y+1)^2 = 9$.
+
+## Question
+
+Que représente l'équation $x^2 - y^2 = 0$ ?
+
+- [ ] Une hyperbole équilatère
+- [x] La réunion des deux droites $y = x$ et $y = -x$
+- [ ] Le point $O$ seulement
+- [ ] L'ensemble vide
+
+> $x^2 - y^2 = (x-y)(x+y)$ : c'est une conique dégénérée.
+
+## Question
+
+Quelle est une représentation paramétrique de l'ellipse $\dfrac{x^2}{16} + \dfrac{y^2}{9} = 1$ ?
+
+- [ ] $x = 16\cos t$, $y = 9\sin t$
+- [x] $x = 4\cos t$, $y = 3\sin t$, $t \in [0\,;\,2\pi[$
+- [ ] $x = 4\cos t$, $y = 4\sin t$
+- [ ] $x = 4t$, $y = 3t$
+
+> $\left(\dfrac{x}{4}\right)^2 + \left(\dfrac{y}{3}\right)^2 = \cos^2 t + \sin^2 t = 1$.

@@ -178,3 +178,47 @@ La fonction $y = e^{3x}$ est-elle solution de $y' = 3y$ ?
 - [ ] Seulement pour $x > 0$
 
 > Vérifier une solution consiste à la remplacer dans l'équation.
+
+## Question
+
+Une substance radioactive vérifie $N' = -\lambda N$ avec $\lambda > 0$. Quelle est sa demi-vie $T$ ?
+
+- [ ] $T = \lambda \ln 2$
+- [x] $T = \dfrac{\ln 2}{\lambda}$
+- [ ] $T = \dfrac{\lambda}{2}$
+- [ ] $T = \dfrac{1}{\lambda}$
+
+> $N_0 e^{-\lambda T} = \dfrac{N_0}{2}$ donne $e^{-\lambda T} = \dfrac12$, soit $\lambda T = \ln 2$.
+
+## Question
+
+Pour la charge d'un condensateur, $q' + \dfrac{1}{RC}\,q = \dfrac{E}{R}$ et $q(0) = 0$. Quelle est l'expression de $q(t)$ ?
+
+- [ ] $q(t) = CE\,e^{-t/RC}$
+- [x] $q(t) = CE\left(1 - e^{-t/RC}\right)$
+- [ ] $q(t) = \dfrac{E}{R}\,t$
+- [ ] $q(t) = CE\left(1 + e^{-t/RC}\right)$
+
+> Solution particulière constante $\dfrac{b}{a} = CE$, homogène $k e^{-t/RC}$, et $q(0) = 0$ donne $k = -CE$.
+
+## Question
+
+Quelle est la période des solutions de $y'' + 4y = 0$ ?
+
+- [ ] $4\pi$
+- [ ] $2\pi$
+- [x] $\pi$
+- [ ] $\dfrac{\pi}{4}$
+
+> $\omega = 2$ et $T = \dfrac{2\pi}{\omega} = \pi$.
+
+## Question
+
+Quelle solution de $y'' - y' - 2y = 0$ vérifie $y(0) = 0$ et $y'(0) = 3$ ?
+
+- [ ] $y = e^{2x} + e^{-x}$
+- [x] $y = e^{2x} - e^{-x}$
+- [ ] $y = 3e^{2x}$
+- [ ] $y = e^{-2x} - e^{x}$
+
+> Racines $2$ et $-1$ : $y = k_1e^{2x} + k_2e^{-x}$ avec $k_1 + k_2 = 0$ et $2k_1 - k_2 = 3$, d'où $k_1 = 1$, $k_2 = -1$.

@@ -24,6 +24,10 @@ $$
 
 Si $f$ est dérivable en $a$, alors $f$ est continue en $a$. La réciproque est fausse : la fonction $x \mapsto |x|$ est continue en $0$ mais n'est pas dérivable en $0$ (les taux d'accroissement à gauche et à droite valent $-1$ et $1$).
 
+:::definition Dérivabilité à gauche et à droite
+Si $\lim\limits_{h \to 0^+} \dfrac{f(a+h)-f(a)}{h}$ existe et est finie, c'est le **nombre dérivé à droite** $f'_d(a)$ ; de même à gauche avec $h \to 0^-$. $f$ est dérivable en $a$ si et seulement si $f'_g(a)$ et $f'_d(a)$ existent et sont **égaux**. Pour $x \mapsto |x|$ en $0$ : $f'_g(0) = -1 \neq f'_d(0) = 1$ ; la courbe présente un **point anguleux** (deux demi-tangentes).
+:::
+
 :::exemple Calcul avec la définition
 Montrer que $f(x)=x^2$ est dérivable en $3$ et calculer $f'(3)$.
 
@@ -49,6 +53,14 @@ $$
 
 :::erreur Erreur fréquente
 Écrire $y = f'(a)x + f(a)$. Il manque le terme $-f'(a)a$ : la tangente ne passe pas forcément par l'origine !
+:::
+
+:::formule Approximation affine
+Pour $h$ proche de $0$ :
+$$
+f(a+h) \approx f(a) + f'(a)\,h.
+$$
+Exemple : $\sqrt{4{,}1} \approx \sqrt{4} + \dfrac{1}{2\sqrt{4}} \times 0{,}1 = 2{,}025$ (la valeur exacte est $2{,}0248\ldots$).
 :::
 
 ## Fonction dérivée et dérivées usuelles
@@ -82,7 +94,19 @@ Soient $u$ et $v$ deux fonctions dérivables sur un intervalle $I$, et $k$ un r�
 - **Produit** : $(uv)' = u'v + uv'$.
 - **Quotient** : $\left(\dfrac{u}{v}\right)' = \dfrac{u'v-uv'}{v^2}$, avec $v(x) \neq 0$ sur $I$.
 - **Composée** : $\big(v \circ u\big)' = u' \times (v' \circ u)$, c'est-à-dire $\big(v(u(x))\big)' = u'(x)\,v'(u(x))$.
-- **Puissance** : $\left(u^n\right)' = n\,u^{n-1}\,u'$.
+- **Puissance** : $\left(u^n\right)' = n\,u^{n-1}\,u'$ ($n$ entier).
+:::
+
+:::formule Cas particuliers de la composée
+| Fonction | Dérivée | Condition |
+| --- | --- | --- |
+| $\dfrac{1}{u}$ | $-\dfrac{u'}{u^2}$ | $u \neq 0$ |
+| $\sqrt{u}$ | $\dfrac{u'}{2\sqrt{u}}$ | $u > 0$ |
+| $e^{u}$ | $u'\,e^{u}$ | |
+| $\ln u$ | $\dfrac{u'}{u}$ | $u > 0$ |
+| $\sin u$ | $u'\cos u$ | |
+| $\cos u$ | $-u'\sin u$ | |
+| $f(ax+b)$ | $a\,f'(ax+b)$ | |
 :::
 
 :::methode Dériver une fonction composée
@@ -104,7 +128,7 @@ $$
 f'(x) = \frac{2(x-3)-(2x+1)\times 1}{(x-3)^2} = \frac{2x-6-2x-1}{(x-3)^2} = \frac{-7}{(x-3)^2}.
 $$
 
-La dérivée est toujours strictement négative : $f$ est strictement décroissante sur chaque intervalle de son domaine.
+La dérivée est strictement négative : $f$ est strictement décroissante sur $]3\,;\,+\infty[$ (et, de même, sur $]-\infty\,;\,3[$).
 :::
 
 ## Signe de la dérivée et variations
@@ -114,12 +138,15 @@ Soit $f$ dérivable sur un intervalle $I$.
 - Si $f'(x) \geq 0$ pour tout $x \in I$, alors $f$ est croissante sur $I$.
 - Si $f'(x) \leq 0$ pour tout $x \in I$, alors $f$ est décroissante sur $I$.
 - Si $f'(x) = 0$ pour tout $x \in I$, alors $f$ est constante sur $I$.
+- Si $f'(x) > 0$ sur $I$, sauf éventuellement en des points isolés où elle s'annule, alors $f$ est **strictement** croissante sur $I$ (de même, strictement décroissante si $f' < 0$).
+
+L'hypothèse « $I$ est un intervalle » est indispensable : $x \mapsto \dfrac1x$ a une dérivée négative sur $\mathbb{R}^*$, mais elle n'est pas décroissante sur $\mathbb{R}^*$ ($-1 < 1$ et $f(-1) = -1 < f(1) = 1$).
 :::
 
 :::formule Condition d'extremum local
 Si $f$ est dérivable sur un intervalle ouvert contenant $a$ et si $f$ admet un extremum local en $a$, alors $f'(a)=0$.
 
-Attention : $f'(a)=0$ ne suffit pas. La fonction $x \mapsto x^3$ vérifie $f'(0)=0$ mais n'a pas d'extremum en $0$.
+Attention : $f'(a)=0$ ne suffit pas. La fonction $x \mapsto x^3$ vérifie $f'(0)=0$ mais n'a pas d'extremum en $0$. En revanche, si $f'$ **s'annule en changeant de signe** en $a$, alors $f$ admet un extremum local en $a$.
 :::
 
 Le signe de $f'$ se déduit souvent d'une factorisation. On étudie alors le signe de chaque facteur dans un tableau de signes, puis on en déduit les variations de $f$.

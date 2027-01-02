@@ -15,7 +15,7 @@ source: https://samacours.com/programmes/terminale/mathematiques
 ---
 
 :::remarque À quoi ça sert au BAC ?
-L'équation différentielle est le **langage des lois d'évolution** : croissance radioactive, charge d'un condensateur, oscillations d'un pendule ou d'un circuit $LC$ se traduisent toutes par une équation à résoudre. Au BAC, la résolution d'une équation du premier ordre (par la formule ou par la méthode des solutions particulières) et du second ordre (équation caractéristique) tombe régulièrement, souvent en **lien avec la partie physique** du programme de PC.
+L'équation différentielle est le **langage des lois d'évolution** : décroissance radioactive, charge d'un condensateur, oscillations d'un pendule ou d'un circuit $LC$ se traduisent toutes par une équation à résoudre. Au BAC, la résolution d'une équation du premier ordre (par la formule ou par la méthode des solutions particulières) et du second ordre (équation caractéristique) tombe régulièrement, souvent en **lien avec la partie physique** du programme de PC.
 :::
 
 ## Rappels : équation différentielle et solution
@@ -34,7 +34,7 @@ L'ensemble des solutions comporte une **constante libre** par ordre (une constan
 
 :::methode Les deux modes de résolution
 - **Sens algébrique** : reconnaître le type de l'équation (premier ou second ordre, second membre ou non) puis appliquer la formule correspondante.
-- **Sens graphique** : dans un repère, on place en chaque point $M(x\,;\,y)$ un petit segment de pente $f(x\,;\,y)$ si $y' = f(x\,;\,y)$ ; la courbe de la solution est la courbe **tangente** à ces segments partout. C'est le **champ de pentes** : il suffit souvent d'identifier la courbe passant par un point donné.
+- **Lecture graphique** (complément) : pour $y' = f(x\,;\,y)$, on place en chaque point $M(x\,;\,y)$ un petit segment de pente $f(x\,;\,y)$ ; c'est le **champ de pentes**. Les courbes des solutions sont tangentes en chacun de leurs points au segment placé en ce point ; une condition initiale désigne celle qui passe par un point donné.
 :::
 
 ## Équations différentielles linéaires du premier ordre
@@ -72,8 +72,8 @@ $$
 Si l'on impose $y(0) = 1$ : $1 = k - 2$, donc $k = 3$ et $y(x) = 3e^{2x} - 2$.
 :::
 
-:::formule Équation $y' + a\,y = b(x)$ (second membre variable)
-Solution générale :
+:::formule Équation $y' + a\,y = b(x)$ (second membre variable, complément)
+Dans les sujets, une solution particulière est en général suggérée (on en donne la forme). Pour information, la solution générale est :
 
 $$
 y(x) = e^{-ax}\left(k + \int e^{ax}\,b(x)\,dx\right).
@@ -104,7 +104,7 @@ $$
 X^2 + pX + q = 0.
 $$
 
-Soit $\Delta = p^2 - 4q$ ses discriminant et $r_1$, $r_2$ ses racines :
+Soit $\Delta = p^2 - 4q$ son discriminant et $r_1$, $r_2$ ses racines :
 
 - $\Delta > 0$ (deux racines réelles distinctes) : $y(x) = k_1 e^{r_1 x} + k_2 e^{r_2 x}$ ;
 - $\Delta = 0$ (racine double $r$) : $y(x) = (k_1 + k_2 x)\,e^{rx}$ ;
@@ -172,17 +172,17 @@ $$
 q' + \frac{1}{RC}\,q = \frac{E}{R}.
 $$
 
-C'est une équation linéaire du premier ordre avec $a = \dfrac{1}{RC}$ et $b = \dfrac{E}{R}$ : la solution stationnelle est $q_p = RC \times \dfrac{E}{R} = CE$ (charge maximale), et avec $q(0) = 0$,
+C'est une équation linéaire du premier ordre avec $a = \dfrac{1}{RC}$ et $b = \dfrac{E}{R}$ : la solution particulière constante (régime permanent) est $q_p = \dfrac{b}{a} = RC \times \dfrac{E}{R} = CE$ (charge finale), et avec $q(0) = 0$,
 
 $$
 q(t) = CE\left(1 - e^{-t/RC}\right).
 $$
 
-Le condensateur se charge « à $63\,\%$ » après un temps $RC$ (constante de temps).
+Au bout d'une durée $\tau = RC$ (constante de temps), $q(\tau) = CE(1 - e^{-1}) \approx 0{,}63\,CE$ : le condensateur est chargé à environ $63\,\%$.
 :::
 
 :::exemple Oscillations ($y'' + \omega^2 y = 0$)
-Pour un pendule à petites oscillations ou un circuit $LC$, l'équation est $y'' + \omega^2 y = 0$ avec $\omega^2 = \dfrac{k}{m}$ ou $\dfrac{1}{LC}$. Les racines caractéristiques sont $\pm i\omega$, donc
+Pour un pendule élastique (ressort de raideur $k$, masse $m$), un pendule simple aux petites oscillations ou un circuit $LC$, l'équation est $y'' + \omega^2 y = 0$ avec respectivement $\omega^2 = \dfrac{k}{m}$, $\omega^2 = \dfrac{g}{\ell}$ ou $\omega^2 = \dfrac{1}{LC}$. Les racines caractéristiques sont $\pm i\omega$, donc
 
 $$
 y(t) = k_1\cos(\omega t) + k_2\sin(\omega t) = A\cos(\omega t + \varphi),

@@ -34,13 +34,15 @@ $$
 - Quotient : $\left(\dfrac{u}{v}\right)' = \dfrac{u'v - uv'}{v^2}$ avec $v \neq 0$.
 - Composée : $(v \circ u)' = u' \times (v' \circ u)$.
 - Puissance : $(u^n)' = n\,u^{n-1}\,u'$.
+- Cas utiles : $\left(\dfrac1u\right)' = -\dfrac{u'}{u^2}$, $(\sqrt u)' = \dfrac{u'}{2\sqrt u}$, $(e^u)' = u'e^u$, $(\ln u)' = \dfrac{u'}{u}$.
 :::
 
 **Dérivée et sens de variation.** Sur un intervalle :
 
 - si $f' \geq 0$, alors $f$ est croissante ;
 - si $f' \leq 0$, alors $f$ est décroissante ;
-- si $f'$ s'annule en changeant de signe en $a$, alors $f$ admet un extremum local en $a$.
+- si $f' > 0$ (sauf en des points isolés), $f$ est strictement croissante ;
+- si $f'$ s'annule en changeant de signe en $a$, alors $f$ admet un extremum local en $a$ ($f'(a) = 0$ seul ne suffit pas : voir $x^3$ en $0$).
 
 :::methode Étudier une fonction en 4 étapes
 1. Déterminer l'ensemble de définition et calculer la dérivée.

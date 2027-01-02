@@ -15,7 +15,7 @@ source: https://samacours.com/programmes/terminale/mathematiques
 ---
 
 :::remarque À quoi ça sert au BAC ?
-Ce chapitre regroupe les trois outils qui font gagner des points dans les questions d'étude de fonction : la règle de dérivation des **fonctions composées** (partout où il y a une parenthèse, une racine ou un logarithme), le **théorème des accroissements finis** (pour borner une différence $f(b)-f(a)$ sans calculer $f$) et la dérivation de la **réciproque**. Ils servent aussi de méthode aux exercices de probabilités et de suites.
+Ce chapitre regroupe les trois outils qui font gagner des points dans les questions d'étude de fonction : la règle de dérivation des **fonctions composées** (partout où il y a une parenthèse, une racine ou un logarithme), le **théorème des accroissements finis** (pour borner une différence $f(b)-f(a)$ sans calculer $f$) et la dérivation de la **réciproque**. Les accroissements finis servent aussi dans les exercices de suites (majorer $|u_{n+1} - \ell|$).
 :::
 
 ## Rappels : nombre dérivé et tangente
@@ -35,8 +35,8 @@ $$
 :::formule Dérivées usuelles
 | $f(x)$ | $f'(x)$ |
 | --- | --- |
-| $x^n$ | $n x^{n-1}$ |
-| $\sqrt{x}$ | $\dfrac{1}{2\sqrt{x}}$ |
+| $x^n$ ($n \in \mathbb{Z}$) | $n x^{n-1}$ |
+| $\sqrt{x}$ ($x > 0$) | $\dfrac{1}{2\sqrt{x}}$ |
 | $\dfrac{1}{x}$ | $-\dfrac{1}{x^2}$ |
 | $\ln x$ | $\dfrac{1}{x}$ |
 | $e^x$ | $e^x$ |
@@ -83,7 +83,7 @@ $$
 ## Dérivée de la fonction réciproque
 
 :::formule Théorème de la réciproque
-Soit $f$ strictement monotone et dérivable sur un intervalle $I$, $f'(a) \neq 0$ pour $a \in I$. Alors $f^{-1}$ est dérivable en $b = f(a)$ et :
+Soit $f$ continue et strictement monotone sur un intervalle $I$ : $f$ réalise une bijection de $I$ sur l'intervalle $J = f(I)$. Si $f$ est dérivable en $a \in I$ avec $f'(a) \neq 0$, alors $f^{-1}$ est dérivable en $b = f(a)$ et :
 
 $$
 \big(f^{-1}\big)'(b) = \frac{1}{f'(a)} = \frac{1}{f'\big(f^{-1}(b)\big)}.
@@ -139,6 +139,11 @@ $$
 Le résultat est cohérent : $\ln 1{,}1 \approx 0{,}095$.
 :::
 
+:::formule Inégalité des accroissements finis et théorème de Rolle
+- Si $|f'(x)| \leq M$ pour tout $x$ d'un intervalle $I$, alors pour tous $a$, $b$ de $I$ : $|f(b) - f(a)| \leq M\,|b - a|$.
+- **Théorème de Rolle** (cas particulier) : si $f$ est continue sur $[a\,;\,b]$, dérivable sur $]a\,;\,b[$ et $f(a) = f(b)$, il existe $c \in \,]a\,;\,b[$ tel que $f'(c) = 0$ (tangente horizontale).
+:::
+
 :::erreur Théorème mal appliqué
 L'égalité contient un $\xi$ **inconnu** : on ne peut pas le remplacer par une valeur choisie. On **encadre** $f'(\xi)$ sur tout l'intervalle, on ne le calcule pas.
 :::
@@ -165,14 +170,14 @@ $$
 
 Le dénominateur est toujours positif : le signe de $f'$ est celui de $(1-x)(1+x)$.
 
-| $x$ | $-\infty$ | $-1$ | | $1$ | | $+\infty$ |
-| --- | --- | --- | --- | --- | --- | --- |
-| $f'(x)$ | $-$ | $0$ | $+$ | $0$ | $-$ | |
-| $f(x)$ | $0^-$ | $-\dfrac{1}{2}$ $\nearrow$ | | $\dfrac{1}{2}$ $\searrow$ | | $0^+$ |
+| $x$ | $-\infty$ | | $-1$ | | $1$ | | $+\infty$ |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| $f'(x)$ | | $-$ | $0$ | $+$ | $0$ | $-$ | |
+| $f(x)$ | $0$ | $\searrow$ | $-\dfrac{1}{2}$ | $\nearrow$ | $\dfrac{1}{2}$ | $\searrow$ | $0$ |
 
 **Limites** : $\lim\limits_{x \to \pm\infty} f(x) = 0$ (le dénominateur est de degré supérieur) : asymptote horizontale $y = 0$.
 
-**Conclusion** : maximum local $f(1) = \dfrac{1}{2}$, minimum local $f(-1) = -\dfrac{1}{2}$, courbe en forme de « vallée montagne » symétrique (fonction impaire).
+**Conclusion** : $f$ admet un maximum $f(1) = \dfrac{1}{2}$ et un minimum $f(-1) = -\dfrac{1}{2}$ (ce sont même les extremums sur $\mathbb{R}$, puisque $f$ tend vers $0$ aux infinis). $f$ est impaire : sa courbe est symétrique par rapport à l'origine.
 :::
 
 :::exemple Étude rapide d'une fonction trigonométrique : $g(x) = \sin x - x$ sur $[0\,;\,\pi]$
@@ -182,14 +187,32 @@ $g(0) = 0$ et $g(\pi) = -\pi < 0$. Donc $g(x) < 0$ pour tout $x \in \,]0\,;\,\pi
 :::
 
 :::piege Rester sur l'intervalle donné
-Un énoncé qui restreint $D$ à $[0\,;\,\pi]$ n'autorise pas à conclure sur $\mathbb{R}$ : $\sin x - x$ change de comportement ailleurs. Toujours **rester dans l'intervalle du sujet** et le mentionner dans la conclusion.
+L'étude ci-dessus a été faite sur $[0\,;\,\pi]$ : la conclusion ne vaut que sur cet intervalle. Pour affirmer $\sin x < x$ pour **tout** $x > 0$, il faut un argument de plus (par exemple : pour $x > \pi$, $\sin x \leq 1 < \pi < x$). Toujours **rester dans l'intervalle du sujet** et le mentionner dans la conclusion.
+:::
+
+## Compléments pour l'étude d'une fonction
+
+:::formule Symétries de la courbe
+- $\Omega(a\,;\,b)$ est **centre de symétrie** de $\mathcal{C}_f$ si, pour tout $x$ de $D_f$, $2a - x \in D_f$ et $f(2a - x) + f(x) = 2b$.
+- La droite $x = a$ est **axe de symétrie** de $\mathcal{C}_f$ si, pour tout $x$ de $D_f$, $2a - x \in D_f$ et $f(2a - x) = f(x)$.
+:::
+
+:::formule Asymptote oblique
+La droite $y = ax + b$ est asymptote à $\mathcal{C}_f$ en $+\infty$ si $\lim\limits_{x \to +\infty} \big(f(x) - (ax + b)\big) = 0$. Le signe de $f(x) - (ax + b)$ donne la **position** de la courbe par rapport à l'asymptote.
+
+Exemple : $f(x) = x + \dfrac1x$ ; $f(x) - x = \dfrac1x \to 0$ : la droite $y = x$ est asymptote en $\pm\infty$, la courbe est au-dessus pour $x > 0$ et au-dessous pour $x < 0$.
+:::
+
+:::formule Convexité et point d'inflexion
+Si $f'' \geq 0$ sur un intervalle, $f$ y est **convexe** (courbe au-dessus de ses tangentes) ; si $f'' \leq 0$, $f$ est **concave**. Si $f''$ s'annule **en changeant de signe** en $a$, le point $A(a\,;\,f(a))$ est un **point d'inflexion** : la courbe y traverse sa tangente. Exemple : $x \mapsto x^3$ en $O$.
 :::
 
 ## Ce qu'il faut retenir
 
 - Règle de la chaîne : $(v \circ u)' = u' \times (v' \circ u)$ — dériver l'extérieur **en gardant** l'intérieur, puis multiplier par la dérivée de l'intérieur.
 - Réciproque : $(f^{-1})'(b) = \dfrac{1}{f'(a)}$ avec $a = f^{-1}(b)$.
-- **Accroissements finis** : $f(b) - f(a) = f'(\xi)(b-a)$, puis **encadrement** de $f'$ sur l'intervalle.
+- **Accroissements finis** : $f(b) - f(a) = f'(\xi)(b-a)$, puis **encadrement** de $f'$ sur l'intervalle ; si $|f'| \leq M$, alors $|f(b) - f(a)| \leq M|b-a|$.
+- Centre de symétrie : $f(2a-x) + f(x) = 2b$ ; point d'inflexion : $f''$ s'annule en changeant de signe.
 - Étude de fonction : domaine → dérivée factorisée → signe → variations → limites/asymptotes → points remarquables.
 - Les fonctions $\dfrac{x}{1+x^2}$, $\sqrt{x^2+1}$, $\sin x - x$, $\ln(1+x^2)$ reviennent chaque année : maîtriser leurs dérivées.
 - Restreindre ses conclusions à l'intervalle donné dans l'énoncé.

@@ -5,7 +5,7 @@ type: bac
 indices:
   - Écris l'équation sous la forme y′ + ay = b pour identifier a et b.
   - Pour l'ordre 2 : équation caractéristique, puis conditions initiales dans l'ordre.
-  - N′ = −λN est une croissance exponentielle à exposant négatif : N(t) = N(0) e^{−λt}.
+  - m′ = −λm traduit une décroissance exponentielle : m(t) = m(0) e^{−λt}.
 ---
 
 ## Énoncé
@@ -40,7 +40,7 @@ $$
 m'(t) = -\lambda\, m(t), \qquad \lambda > 0,
 $$
 
-et sa durée de demi-valeur est $T = 4$ heures, c'est-à-dire $m(4) = 40$ g.
+et sa demi-vie est $T = 4$ heures, c'est-à-dire $m(4) = 40$ g.
 
 5. Résoudre l'équation différentielle, puis déterminer la constante $\lambda$.
 6. Calculer la masse restante au bout de $12$ heures.
@@ -137,8 +137,8 @@ $$
 m(12) = 80 \times 2^{-12/4} = 80 \times 2^{-3} = \frac{80}{8} = 10 \text{ g}.
 $$
 
-Interprétation : $12$ heures représentent exactement **trois durées de demi-valeur** ($12 = 3 \times 4$), donc la masse est divisée par $2^3 = 8$ : $80 \to 40 \to 20 \to 10$ g.
+Interprétation : $12$ heures représentent exactement **trois demi-vies** ($12 = 3 \times 4$), donc la masse est divisée par $2^3 = 8$ : $80 \to 40 \to 20 \to 10$ g.
 
 :::remarque Barème indicatif (10 points)
-Partie A : 4 points ($1 + 3$). Partie B : 3 points ($1{,}5 + 1{,}5$). Partie C : 3 points ($2 + 1$). Oublier la constante $k$ avant d'utiliser $y(0)$ annule la fin de la question 2 ; écrire $(k_1 + k_2x)e^{+2x}$ (signe de l'exposant inversé) fait perdre la question 3 entière ; la question 6 sans interprétation en demi-périodes garde ses points de calcul mais pas celui de rédaction.
+Partie A : 4 points ($1 + 3$). Partie B : 3 points ($1{,}5 + 1{,}5$). Partie C : 3 points ($2 + 1$).
 :::

@@ -4,7 +4,7 @@ difficulte: 3
 type: bac
 indices:
   - Dérive avec la règle du produit en posant u = x² et v = e^{-x}, puis factorise par e^{-x} et par x.
-  - Le maximum vaut 4/e² : compare-le à 1 pour traiter f(x) = 1, puis à 1/2 pour f(x) = 1/2.
+  - Sur [0 ; +∞[, le maximum vaut 4/e² : compare-le à 1 pour traiter f(x) = 1, puis à 1/2 pour f(x) = 1/2.
   - Pour f(x) = 1/2, utilise le TVI sur [0 ; 2] et [2 ; 4] avec les valeurs f(0), f(2), f(4).
   - Pour la dernière question, égale les exposants : l'exponentielle est strictement croissante.
 ---
@@ -25,7 +25,7 @@ $$
 
 **Partie B — Résolution d'équations**
 
-4. Montrer que l'équation $f(x) = 1$ n'admet **aucune** solution dans $\mathbb{R}$.
+4. Montrer que l'équation $f(x) = 1$ n'admet **aucune** solution dans $[0\,;\,+\infty[$, puis qu'elle en admet exactement une dans $]-\infty\,;\,0[$.
 5. Montrer que l'équation $f(x) = \dfrac{1}{2}$ admet exactement **deux** solutions dans $]0\,;\,+\infty[$ : une dans $]0\,;\,2[$ et une dans $]2\,;\,4[$.
 
 **Partie C — Équations exponentielles**
@@ -78,19 +78,21 @@ $$
 
 **Partie B**
 
-**4.** D'après le tableau, le **maximum** de $f$ est $f(2) = \dfrac{4}{e^2}$.
+**4.** *Sur $[0\,;\,+\infty[$.* D'après le tableau, le **maximum** de $f$ sur $[0\,;\,+\infty[$ est $f(2) = \dfrac{4}{e^2}$ (c'est seulement un maximum local sur $\mathbb{R}$, puisque $f \to +\infty$ en $-\infty$).
 
 Or $e \approx 2{,}718 > 2$, donc $e^2 > 4$ et
 
 $$
-f(x) \leq \frac{4}{e^2} < 1 \quad \text{pour tout } x \in \mathbb{R}.
+f(x) \leq \frac{4}{e^2} < 1 \quad \text{pour tout } x \in [0\,;\,+\infty[.
 $$
 
-La valeur $1$ n'est **jamais** atteinte : l'équation $f(x) = 1$ n'admet **aucune solution**.
+La valeur $1$ n'est pas atteinte sur $[0\,;\,+\infty[$ : l'équation $f(x) = 1$ n'y admet **aucune solution**.
+
+*Sur $]-\infty\,;\,0[$.* $f$ est continue et strictement décroissante, avec $\lim\limits_{x \to -\infty} f(x) = +\infty$ et $\lim\limits_{x \to 0} f(x) = 0$. Comme $1 \in \,]0\,;\,+\infty[$, l'équation $f(x) = 1$ admet **exactement une** solution dans $]-\infty\,;\,0[$ (par exemple, $f(-1) = e > 1$ : elle est dans $]-1\,;\,0[$).
 
 **5.** $f$ est continue sur $\mathbb{R}$ (produit de fonctions continues).
 
-Sur $[0\,;\,2]$ : $f(0) = 0 < \dfrac{1}{2}$ et $f(2) = \dfrac{4}{e^2} \approx 0{,}541 > \dfrac{1}{2}$ (car $4 > 2$... plus précisément $e^2 \approx 7{,}39$ donc $\dfrac{4}{e^2} \approx 0{,}541$). Par le **théorème des valeurs intermédiaires**, il existe $c_1 \in \,]0\,;\,2[$ tel que $f(c_1) = \dfrac{1}{2}$. Comme $f$ est **strictement croissante** sur $]0\,;\,2[$, cette solution est **unique** sur cet intervalle.
+Sur $[0\,;\,2]$ : $f(0) = 0 < \dfrac{1}{2}$ et $f(2) = \dfrac{4}{e^2} \approx 0{,}541 > \dfrac{1}{2}$ (car $e^2 \approx 7{,}39 < 8$). Par le **théorème des valeurs intermédiaires**, il existe $c_1 \in \,]0\,;\,2[$ tel que $f(c_1) = \dfrac{1}{2}$. Comme $f$ est **strictement croissante** sur $]0\,;\,2[$, cette solution est **unique** sur cet intervalle.
 
 Sur $[2\,;\,4]$ : $f(2) \approx 0{,}541 > \dfrac{1}{2}$ et $f(4) = 16\, e^{-4} = \dfrac{16}{e^4} \approx \dfrac{16}{54{,}6} \approx 0{,}293 < \dfrac{1}{2}$. Par le TVI, il existe $c_2 \in \,]2\,;\,4[$ tel que $f(c_2) = \dfrac{1}{2}$, **unique** car $f$ est strictement décroissante sur $]2\,;\,+\infty[$.
 
@@ -124,12 +126,12 @@ $$
 
 :::methode Ce que le correcteur attend
 - Dérivée produit correcte et **factorisée** $x e^{-x}(2-x)$, avec la mention $e^{-x} > 0$.
-- Tableau complet avec les valeurs $0$, $\dfrac{4}{e^2}$ et les deux limites.
+- Tableau complet avec les valeurs $0$, $\dfrac{4}{e^2}$ et les deux limites ; ne pas confondre le maximum local $\dfrac{4}{e^2}$ avec un maximum sur $\mathbb{R}$.
 - Asymptote $y = 0$ justifiée par un calcul de limite.
 - Pour l'existence : TVI cité (continuité + signes contraires) ; pour l'unicité : sens de variation.
 - Équations exponentielles : comparaison des exposants justifiée par la monotonie de $e^x$.
 :::
 
 :::remarque Barème indicatif (10 points)
-Partie A : 4 points (1 + 2 + 1). Partie B : 3 points (1,5 + 1,5). Partie C : 3 points (1,5 + 1,5). Une réponse juste sans justification perçoit la moitié des points de la question.
+Partie A : 4 points (1 + 2 + 1). Partie B : 3 points (1,5 + 1,5). Partie C : 3 points (1,5 + 1,5).
 :::

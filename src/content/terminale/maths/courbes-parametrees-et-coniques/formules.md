@@ -11,7 +11,7 @@ y = g(t)
 \vec{a}(t) = \big(f''(t)\,;\,g''(t)\big)
 $$
 
-- $\vec{v}(t)$ : tangent à la courbe, sens de parcours, module = vitesse instantanée.
+- $\vec{v}(t)$ (s'il est non nul) : dirige la tangente, donne le sens de parcours ; son module est la vitesse instantanée.
 - $\vec{a}(t)$ : variation de la vitesse.
 - Point singulier : $f'(t) = 0$ **et** $g'(t) = 0$.
 :::
@@ -43,7 +43,6 @@ Le signe de $f'(t)$ donne le sens de $x$ (croissant/décroissant), celui de $g'(
 $$
 \frac{MF}{d(M\,;\,\Delta)} = e \qquad
 \begin{cases}
-e = 0 & \text{cercle} \\
 0 < e < 1 & \text{ellipse} \\
 e = 1 & \text{parabole} \\
 e > 1 & \text{hyperbole}
@@ -79,7 +78,7 @@ $$
 :::
 
 :::remarque Cas du cercle
-Cercle de centre $(a\,;\,b)$ et de rayon $r$ : $e = 0$, directrice « à l'infini », foyers confondus au centre. Équation : $(x-a)^2 + (y-b)^2 = r^2$ (compléter les carrés pour en reconnaître un).
+Cercle de centre $(a\,;\,b)$ et de rayon $r$ : ellipse particulière ($a = b$, $c = 0$), foyers confondus au centre, excentricité $e = 0$ par convention (pas de directrice). Équation : $(x-a)^2 + (y-b)^2 = r^2$ (compléter les carrés pour en reconnaître un).
 :::
 
 ## Hyperbole
@@ -101,8 +100,14 @@ $$
 - **Propriété** : $|MF - MF'| = 2a$.
 :::
 
-:::remarque Branche transverse
-Les sommets $(\pm a\,;\,0)$ sont sur la branche transverse (celle qui contient les foyers). L'hyperbole équilatère ($a = b$) a pour asymptotes les bissectrices des axes.
+:::remarque Axe focal
+L'axe focal est ici l'axe des abscisses : il contient les sommets $(\pm a\,;\,0)$ et les foyers $(\pm c\,;\,0)$. L'hyperbole a deux branches, chacune passant par un sommet. L'hyperbole équilatère ($a = b$) a pour asymptotes les bissectrices des axes, $y = \pm x$, et pour excentricité $\sqrt{2}$.
+:::
+
+:::formule Tangentes (règle du dédoublement)
+$$
+\frac{x_0 x}{a^2} - \frac{y_0 y}{b^2} = 1 \;\;(\text{hyperbole}), \qquad y_0 y = p(x + x_0) \;\;(\text{parabole } y^2 = 2px)
+$$
 :::
 
 ## Parabole
@@ -126,7 +131,7 @@ $x^2 = 2py$ : axe des $y$, foyer $(0\,;\,p/2)$. Changer de sens (parabole tourn�
 :::remarque Reconnaître une équation du second degré
 $Ax^2 + Bxy + Cy^2 + Dx + Ey + F = 0$ :
 
-- $B = 0$ et $A$, $C$ de même signe → ellipse (ou cercle si $|A| = |C|$) ;
+- $B = 0$ et $A$, $C$ de même signe → ellipse (cercle si $A = C$), éventuellement dégénérée en un point ou vide ;
 - $B = 0$ et $A$, $C$ de signes contraires → hyperbole ;
 - un seul terme du second degré ($A = 0$ ou $C = 0$) → parabole ;
 - compléter les carrés pour ramener à la forme standard et lire $a$, $b$ (ou $p$).
@@ -134,8 +139,8 @@ $Ax^2 + Bxy + Cy^2 + Dx + Ey + F = 0$ :
 
 :::remarque Astuce des trois formules à ne pas confondre
 $$
-\text{Ellipse: } c^2 = a^2 - b^2, \qquad
-\text{Hyperbole: } c^2 = a^2 + b^2, \qquad
-\text{Ellipse: } e = \frac{c}{a} < 1
+\text{Ellipse : } c^2 = a^2 - b^2, \qquad
+\text{Hyperbole : } c^2 = a^2 + b^2, \qquad
+\text{dans les deux cas : } e = \frac{c}{a}
 $$
 :::

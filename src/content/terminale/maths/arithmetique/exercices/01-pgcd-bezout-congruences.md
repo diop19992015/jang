@@ -75,7 +75,13 @@ $$
 1 = 5 - 2 \times 2 = 5 - 2 \times (17 - 3 \times 5) = -2 \times 17 + 7 \times 5.
 $$
 
-Donc $u = -2$ et $v = 7$ est une solution : $17 \times (-2) + 5 \times 7 = -34 + 35 = 1$. ✓ Comme $17$ et $5$ sont premiers entre eux, toutes les solutions sont $u = -2 + 5k$, $v = 7 - 17k$ avec $k \in \mathbb{Z}$.
+Donc $u = -2$ et $v = 7$ est une solution : $17 \times (-2) + 5 \times 7 = -34 + 35 = 1$. ✓
+
+*Toutes les solutions.* Si $17u + 5v = 1$, en soustrayant $17 \times (-2) + 5 \times 7 = 1$, on obtient $17(u + 2) = 5(7 - v)$. Donc $5$ divise $17(u+2)$ ; comme $\mathrm{PGCD}(5\,;\,17) = 1$, le théorème de Gauss donne $5 \mid u + 2$, soit $u = -2 + 5k$ ($k \in \mathbb{Z}$). En reportant : $17 \times 5k = 5(7 - v)$, d'où $v = 7 - 17k$. Réciproquement, ces couples conviennent : $17(-2+5k) + 5(7-17k) = 1$.
+
+$$
+S = \{(-2 + 5k\,;\,7 - 17k),\ k \in \mathbb{Z}\}
+$$
 
 Pour l'équation $17u + 5v = 3$, on multiplie la relation précédente par $3$ :
 

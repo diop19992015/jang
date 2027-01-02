@@ -68,7 +68,15 @@ $$
 \sum m_i \neq 0 \;\Longrightarrow\; \text{barycentre existe et est unique}
 $$
 
-Si $\sum m_i = 0$ avec des points non « équilibrés », pas de barycentre.
+Si $\sum m_i = 0$ : pas de barycentre, et $\sum m_i \overrightarrow{MA_i}$ est un vecteur indépendant de $M$.
+:::
+
+:::formule Homogénéité et deux points
+Multiplier toutes les masses par $k \neq 0$ ne change pas le barycentre.
+
+$$
+G = \mathrm{bar}\{(A\,;\,a), (B\,;\,b)\} \iff \overrightarrow{AG} = \frac{b}{a+b}\,\overrightarrow{AB}
+$$
 :::
 
 ## Applications affines
@@ -80,7 +88,7 @@ $$
 f(\lambda A + \mu B) = \lambda f(A) + \mu f(B) \qquad \text{pour tout } \lambda + \mu = 1
 $$
 
-(dans un repère : $f(x) = ax + b$).
+(dans un repère : $(x\,;\,y) \mapsto (ax + by + c\,;\,a'x + b'y + c')$).
 :::
 
 :::formule Conservation des barycentres

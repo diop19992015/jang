@@ -178,3 +178,47 @@ Quelle est une primitive de $x \mapsto e^{3x}$ ?
 - [ ] $\dfrac{1}{3}e^{x}$
 
 > En dérivant $\dfrac{1}{3}e^{3x}$, on retrouve $e^{3x}$.
+
+## Question
+
+Que vaut $\lim\limits_{x \to 0} \dfrac{e^x - 1}{x}$ ?
+
+- [ ] $0$
+- [x] $1$
+- [ ] $e$
+- [ ] $+\infty$
+
+> C'est le nombre dérivé de $\exp$ en $0$ : $e^0 = 1$.
+
+## Question
+
+Quelles sont les solutions de $e^{3x - 1} = 5$ ?
+
+- [ ] $x = 2$
+- [x] $x = \dfrac{1 + \ln 5}{3}$
+- [ ] $x = \dfrac{\ln 5}{3}$
+- [ ] Il n'y en a pas
+
+> $3x - 1 = \ln 5$, donc $3x = 1 + \ln 5$.
+
+## Question
+
+Par quelle transformation passe-t-on de la courbe de $x \mapsto e^x$ à celle de $x \mapsto e^{-x}$ ?
+
+- [ ] La symétrie par rapport à l'axe des abscisses
+- [x] La symétrie par rapport à l'axe des ordonnées
+- [ ] La symétrie par rapport à l'origine
+- [ ] La symétrie par rapport à la droite $y = x$
+
+> Le point $(x\,;\,e^x)$ a pour symétrique $(-x\,;\,e^x)$, qui est sur la courbe de $x \mapsto e^{-x}$. La symétrie par rapport à $y = x$ échange les courbes de $\exp$ et de $\ln$.
+
+## Question
+
+Quelles sont les fonctions $f$ dérivables sur $\mathbb{R}$ telles que $f' = f$ ?
+
+- [ ] Seulement $x \mapsto e^x$
+- [x] Les fonctions $x \mapsto k\,e^x$, $k \in \mathbb{R}$
+- [ ] Les fonctions $x \mapsto e^x + k$
+- [ ] Les fonctions $x \mapsto e^{kx}$
+
+> $(ke^x)' = ke^x$ ; la condition $f(0) = 1$ impose $k = 1$.

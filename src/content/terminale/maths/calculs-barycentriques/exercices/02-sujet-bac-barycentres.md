@@ -158,5 +158,5 @@ On retrouve $h(G) = (8\,;\,4)$ ✓ : l'homothétie, application affine, conserve
 :::
 
 :::remarque Barème indicatif (10 points)
-Partie A : 3 points (1,5 + 1,5). Partie B : 4 points (2 + 2). Partie C : 3 points (1,5 + 1,5). Une réponse juste sans justification perçoit la moitié des points de la question.
+Partie A : 3 points (1,5 + 1,5). Partie B : 4 points (2 + 2). Partie C : 3 points (1,5 + 1,5).
 :::

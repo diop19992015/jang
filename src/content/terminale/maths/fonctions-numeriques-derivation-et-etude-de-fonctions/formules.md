@@ -77,6 +77,8 @@ $$
 $$
 \min_{[a;b]} f' \times (b-a) \;\leq\; f(b) - f(a) \;\leq\; \max_{[a;b]} f' \times (b-a)
 $$
+
+Inégalité des accroissements finis : $|f'| \leq M$ sur $I$ $\Rightarrow$ $|f(b) - f(a)| \leq M|b - a|$.
 :::
 
 :::remarque Usage au BAC
@@ -100,9 +102,10 @@ $$
 :::formule Asymptotes d'une fonction rationnelle $f = \dfrac{P}{Q}$
 - Zéros de $Q$ : candidats à l'asymptote **verticale** (si $f \to \pm\infty$).
 - $\deg P < \deg Q$ : asymptote horizontale $y = 0$.
-- $\deg P = \deg Q + 1$ : asymptote oblique $y = mx + b$ avec $m = \dfrac{\text{chef de } P}{\text{chef de } Q}$ et $b = \lim\limits_{x \to +\infty} \big(f(x) - mx\big)$.
+- $\deg P = \deg Q$ : asymptote horizontale $y = \dfrac{\text{coefficient dominant de } P}{\text{coefficient dominant de } Q}$.
+- $\deg P = \deg Q + 1$ : asymptote oblique $y = mx + b$ avec $m = \dfrac{\text{coefficient dominant de } P}{\text{coefficient dominant de } Q}$ et $b = \lim\limits_{x \to +\infty} \big(f(x) - mx\big)$.
 :::
 
 :::remarque Points remarquables
-Toujours chercher : points où $f(x) = 0$ (racines), point où $x = 0$ ($y$-intercept), tangentes horizontales ($f' = 0$), limites aux bornes du domaine.
+Toujours chercher : points où $f(x) = 0$ (intersections avec l'axe des abscisses), le point d'abscisse $0$ (ordonnée à l'origine $f(0)$), tangentes horizontales ($f' = 0$), limites aux bornes du domaine.
 :::

@@ -147,5 +147,5 @@ $$
 :::
 
 :::remarque Barème indicatif (10 points)
-Partie A : 4 points (1,5 + 1 + 1,5). Partie B : 3 points (1 + 2). Partie C : 3 points (2 + 1). Une réponse juste sans justification perçoit la moitié des points de la question.
+Partie A : 4 points (1,5 + 1 + 1,5). Partie B : 3 points (1 + 2). Partie C : 3 points (2 + 1).
 :::
