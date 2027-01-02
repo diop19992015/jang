@@ -24,21 +24,21 @@ Lis le texte suivant, puis réponds.
 
 ## Solution
 
-**1. Résumé (59 mots) — Partie A.**
+**1. Résumé (56 mots) — Partie A.**
 
-> L’école doit enseigner le respect de l’environnement. Une ville propre attire les visiteurs et rend ses habitants fiers. Les déchets abandonnés provoquent des maladies. À Thiès, des écoles ont créé des clubs de collecte de déchets : leurs abords sont plus sains. Enfin, si chacun dépose ses ordures au bon endroit, le pays restera propre pour les générations futures.
+> L’école doit apprendre aux enfants à protéger l’environnement. Une ville propre séduit les visiteurs et rend ses habitants fiers, alors que les ordures abandonnées propagent des maladies. Les clubs de ramassage rendent aussi les élèves plus responsables. Enfin, si chacun jette ses déchets au bon endroit, le pays restera sain pour les générations futures.
 
-Fidélité : la thèse est reprise telle quelle, les trois arguments (fierté/prospérité, santé, héritage) apparaissent avec leurs connecteurs conservés (*en effet* est supprimé au profit d’une construction directe, *de plus* devient « À Thiès… »), l’exemple des clubs de collecte est conservé car il tient en une proposition, et aucun ajout personnel n’est fait. Compte : 59 mots, donc dans la limite de 60.
+Fidélité : la thèse est reformulée ; les trois arguments (l’image de la ville, la santé, l’avenir du pays) apparaissent dans l’ordre du texte ; l’exemple des écoles de Thiès est réduit à l’idée qu’il prouve (les clubs rendent les élèves plus responsables) ; le connecteur *enfin* est gardé et aucun avis personnel n’est ajouté. Compte : 56 mots (les mots élidés comptés à part), donc dans la limite de 60.
 
-**2. Discussion (60 mots) — Partie B.**
+**2. Discussion (58 mots) — Partie B.**
 
-> Je suis d’accord avec l’auteur : l’école est le bon endroit pour apprendre le respect de l’environnement, car l’enfant applique ensuite ces gestes à la maison. Toutefois, il faut aussi des poubelles dans les rues. Par exemple, dans mon quartier à Dakar, la collecte hebdomadaire a réduit les déchets de notre école. En somme, l’éducation et les moyens doivent avancer ensemble.
+> Je partage l’avis de l’auteur, car l’enfant reproduit à la maison les bons gestes appris en classe. Toutefois, l’école ne suffit pas : il faut aussi des poubelles dans les rues. Par exemple, dans mon quartier à Dakar, un camion de collecte a réduit les dépôts sauvages. En somme, éducation et équipements vont ensemble.
 
-Justification : avis explicite (*je suis d’accord*), deux raisons (l’école forme l’enfant qui éduque la famille ; il faut des équipements), un exemple concret (Dakar, collecte hebdomadaire), nuance (*toutefois*) et conclusion en une phrase.
+Justification : avis explicite (*je partage l’avis de l’auteur*), deux raisons (l’enfant transmet à sa famille ce qu’il apprend ; il faut aussi des équipements), un exemple concret (le camion de collecte du quartier), une nuance (*toutefois*) et une conclusion en une phrase. Compte : 58 mots.
 
 :::erreur Pièges de ce sujet
 1. Dépasser 60 mots dans une des deux parties : chaque limite est notée séparément.
 2. Glisser « je pense que… » dans le résumé : c’est la discussion, pas le résumé.
-3. Copier des phrases entières du texte : le correcteur barre la copie et la fidélité n’est plus évaluée.
+3. Copier des phrases entières du texte : le correcteur ne peut plus vérifier ta compréhension, et la note de reformulation chute.
 4. Oublier l’exemple dans la discussion : une discussion sans exemple concret perd la moitié des points de la partie B.
 :::

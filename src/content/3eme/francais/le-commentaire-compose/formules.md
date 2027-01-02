@@ -9,7 +9,7 @@
 
 :::methode Lecture méthodique en trois passes
 1. **Première passe** : lire pour le sens, sans écrire, et relever le thème.
-2. **Deuxième passe** : souligner les procédés et les nomner dans la marge.
+2. **Deuxième passe** : souligner les procédés et les nommer dans la marge.
 3. **Troisième passe** : découper le texte en mouvements et noter l’évolution de la tonalité.
 :::
 
@@ -19,15 +19,15 @@
 | Narratif | Il raconte | Verbes d’action, personnages, chronologie |
 | Descriptif | Il peint | Adjectifs, comparaisons, énumérations |
 | Lyrique | Il exprime des sentiments | Je, images, exclamations, rythme soutenu |
-| Pathétique | Il émeut, fait pitié | Mots de la souffrance, phrases longues |
+| Pathétique | Il émeut, fait pitié | Mots de la souffrance, exclamations, plaintes |
 | Humoristique / ironique | Il fait rire, tourne en ridicule | Jeu de mots, exagération, ton détaché |
-| Argumentatif / polémique | Il convaincrit, combat une idée | Connecteurs logiques, exemples, jugements |
+| Argumentatif / polémique | Il cherche à convaincre, combat une idée | Connecteurs logiques, exemples, jugements |
 :::
 
 ## Plan type du commentaire
 
 :::formule Structure complète de la copie
-1. **Introduction** : contextualisation → citation → problématique → annonce du plan.
+1. **Introduction** : contextualisation → présentation du texte → problématique → annonce du plan.
 2. **Axe I — Ce que le texte dit** : thème, idées, mouvements.
 3. **Axe II — Comment le texte le dit** : procédés, lexique, registres, tonalité.
 4. **Axe III (facultatif)** : évolution ou visée du texte.
@@ -48,9 +48,9 @@ Transition → Argument → Analyse du procédé → Citation → Explication
 
 | Temps | Ce qu’on écrit | Exemple |
 | --- | --- | --- |
-| 1. Contextualisation | Auteur, œuvre, époque, sujet | *Mariama Bâ (1929-1981) publie en 1979…* |
-| 2. Citation | Le début de l’extrait, entre guillemets | *« … »* |
-| 3. Problématique | La question du commentaire | *Comment l’auteur parvient-elle à… ?* |
+| 1. Contextualisation | Auteur, œuvre, époque | *Mariama Bâ (1929-1981) publie en 1979* Une si longue lettre… |
+| 2. Présentation du texte | L’idée générale de l’extrait, en une phrase | *Dans cet extrait, la narratrice…* |
+| 3. Problématique | La question du commentaire | *Comment la romancière parvient-elle à… ?* |
 | 4. Annonce du plan | Les axes, avec les mots « d’abord » et « puis » | *Nous étudierons d’abord… puis…* |
 
 ## Connecteurs de la copie
@@ -75,7 +75,7 @@ Transition → Argument → Analyse du procédé → Citation → Explication
 
 ## Tableau des procédés stylistiques
 
-:::formule Procédés de la figure de style (figure de pensée)
+:::formule Les figures de style les plus fréquentes
 | Procédé | Définition | Exemple |
 | --- | --- | --- |
 | Comparaison | A + B reliés par *comme, ainsi que, tel* | *Les mots montaient comme des étincelles* |

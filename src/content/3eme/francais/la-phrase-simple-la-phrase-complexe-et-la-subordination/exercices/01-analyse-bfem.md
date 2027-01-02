@@ -10,7 +10,7 @@ indices:
 
 ## Énoncé
 
-Analyse logique complètement les phrases suivantes.
+Fais l’analyse logique complète des phrases suivantes.
 
 1. « Les filles de ma classe révisent leurs leçons. »
    - Donner le groupe sujet et le groupe verbal.
@@ -42,10 +42,10 @@ Analyse logique complètement les phrases suivantes.
 
 **3. « Quand la cloche a sonné, nous sommes sortis. »**
 
-- Verbes conjugués : *a sonné*, *sommes sortis* → **phrase complexe** (deux propositions, donc deux verbes).
+- Verbes conjugués : *a sonné*, *sommes sortis* → **phrase complexe** (deux verbes conjugués, donc deux propositions).
 - Subordonnée : *Quand la cloche a sonné*, introduite par *quand* → **circonstancielle de temps**.
 - Principale : *nous sommes sortis*.
 
 :::remarque Vérification
-Si tu trouves un seul verbe conjugué dans une phrase, relis-la : les infinitifs et les participes ne comptent pas, mais un verbe peut être groupé avec un autre (*sommes sortis* reste un seul verbe à un temps composé).
+Compte bien les verbes conjugués : les infinitifs et les participes employés seuls ne comptent pas, et un temps composé ne compte qu’une fois (*sommes sortis* est un seul verbe, au passé composé).
 :::

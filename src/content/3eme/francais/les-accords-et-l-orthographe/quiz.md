@@ -178,3 +178,47 @@ Complétez : « Plusieurs élèves ___ réussi. »
 - [ ] on
 
 > *Plusieurs* entraîne le pluriel : *ont* (verbe *avoir*). *On* est un pronom, *à* une préposition.
+
+## Question
+
+Complétez : « Ces mangues, je les ai ___ au marché de Sandaga. » (acheter)
+
+- [ ] acheté
+- [ ] achetés
+- [x] achetées
+- [ ] acheter
+
+> Le pronom COD *les* (= ces mangues, féminin pluriel) est placé **avant** le verbe conjugué avec *avoir* : le participe s'accorde, *achetées*.
+
+## Question
+
+Complétez : « Des oranges ? J'en ai ___ trois. » (manger)
+
+- [x] mangé
+- [ ] mangés
+- [ ] mangées
+- [ ] manger
+
+> Quand le COD placé avant est le pronom *en*, le participe passé reste **invariable** : *j'en ai mangé*.
+
+## Question
+
+Quelle phrase est correctement écrite ?
+
+- [ ] Je leurs ai donné leurs cahiers.
+- [x] Je leur ai donné leurs cahiers.
+- [ ] Je leur ai donné leur cahiers.
+- [ ] Je leurs ai donné leur cahiers.
+
+> *Leur* placé devant un verbe est un **pronom** (= à eux) : il est toujours invariable. *Leurs* devant *cahiers* est un déterminant possessif pluriel.
+
+## Question
+
+Quel est le pluriel de *œil* ?
+
+- [ ] œils
+- [ ] œux
+- [x] yeux
+- [ ] œillaux
+
+> *Œil* a un pluriel particulier : *des yeux*. De même, *le ciel* donne *les cieux*.

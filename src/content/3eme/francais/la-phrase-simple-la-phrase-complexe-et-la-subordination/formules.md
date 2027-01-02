@@ -22,14 +22,17 @@
 | COI | À qui ? De quoi ? | *Je pense **à toi*** |
 | CC | Où ? Quand ? Comment ? Pourquoi ? | *Il arrive **demain*** |
 | Attribut du sujet | Le sujet est-il… ? | *Elle est **courageuse*** |
+| COS | À qui ? (avec un COD) | *Je donne un livre **à Awa*** |
+| Complément d’agent | Par qui ? | *fondé **par les ancêtres*** |
 | Complément du nom | Quel ? De qui ? | *la maison **du fermier*** |
-| Complément de l’adverbe | Jusqu’où ? Combien ? | *assez **près*** |
+| Complément de l’adjectif | (fier) de qui ? | *fier **de son fils*** |
+| Complément de l’adverbe | (loin) de quoi ? | *loin **de Dakar*** |
 
 :::formule Verbes d’état
 Les verbes *être, paraître, devenir, sembler, rester, demeurer* mettent le sujet en état : ils sont suivis d’un **attribut du sujet**.
 :::
 
-## Les subordonnantes
+## Les subordonnants
 
 :::formule Trois familles
 - **Relative** : *qui, que, dont, où, lequel* → complète un **nom**.
@@ -41,12 +44,16 @@ Les verbes *être, paraître, devenir, sembler, rester, demeurer* mettent le suj
 | --- | --- |
 | Temps | *quand, lorsque, pendant que, dès que, aussitôt que* |
 | Cause | *parce que, puisque, comme, du fait que* |
-| Conséquence | *si bien que, de sorte que, tant que* |
-| But | *pour que, afin que, de façon à* |
+| Conséquence | *si bien que, de sorte que, si… que, tellement… que* |
+| But | *pour que, afin que, de peur que* |
 | Manière | *comme, de façon que, de manière que* |
 | Concession | *bien que, même si, quoique, encore que* |
 | Condition | *si, à condition que, pourvu que* |
 | Lieu | *où, là où, partout où* |
+
+:::remarque Coordination ≠ subordination
+Les conjonctions de **coordination** (*mais, ou, et, donc, or, ni, car*) relient des propositions de même niveau : elles n’introduisent jamais de subordonnée. *Car* exprime la cause, mais il coordonne.
+:::
 
 ## Le nombre de propositions
 

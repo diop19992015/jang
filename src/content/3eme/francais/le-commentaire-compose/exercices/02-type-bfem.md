@@ -11,9 +11,9 @@ indices:
 
 ## Énoncé
 
-Le texte suivant est proposé aux candidats du BFEM.
+Le texte suivant est composé à la manière d’un sujet de BFEM.
 
-« Le vieux tirait son filet comme il avait toujours tiré celui de son père : sans hâte, sans un mot. Le jour baissait sur Saint-Louis ; le fleuve prenait la couleur du fer, et les pirogues, une à une, rentraient au port. Il regardait l’eau couler et pensait aux départs qui ne s’étaient jamais revenus. Alors il serrait les poings, relevait la tête et reprenait son geste, toujours le même, jusqu’à ce que la nuit le couvre. Car, disait-il, la mer ne rend que ceux qui ne cessent de la prier. »
+« Le vieux tirait son filet comme il avait toujours tiré celui de son père : sans hâte, sans un mot. Le jour baissait sur Saint-Louis ; le fleuve prenait la couleur du fer, et les pirogues, une à une, rentraient au port. Il regardait l’eau couler et pensait aux absents qui n’étaient jamais revenus. Alors il serrait les poings, relevait la tête et reprenait son geste, toujours le même, jusqu’à ce que la nuit le couvre. Car, disait-il, la mer ne rend que ceux qui ne cessent de la prier. »
 
 **Partie A. — Grille d’analyse** (2 points)
 1. Donnez le thème du texte en une phrase.
@@ -24,17 +24,17 @@ Le texte suivant est proposé aux candidats du BFEM.
 Construisez un plan en **deux axes** (Axe I : ce que le texte dit ; Axe II : comment il le dit), avec un titre et **trois sous-arguments** pour chaque axe.
 
 **Partie C. — Rédaction** (5 points)
-Rédigez le commentaire composé du texte : introduction complète, développement argumenté à la citation, conclusion. Vous vous appuyez sur votre plan détaillé.
+Rédigez le commentaire composé du texte : introduction complète, développement argumenté appuyé sur des citations, conclusion. Appuyez-vous sur votre plan détaillé.
 
 ## Solution
 
 **Partie A. — Grille d’analyse**
 
-1. **Thème** : la fidélité d’un pêcheur de Saint-Louis à son métier et à ses traditions, malgré l’absence et la douleur des départs.
+1. **Thème** : la fidélité d’un pêcheur de Saint-Louis à son métier et à ses traditions, malgré la douleur de l’absence de ceux qui ne sont pas revenus.
 2. **Procédés relevés** :
    - **Comparaison** : *« comme il avait toujours tiré celui de son père »* (le geste du fils répète celui du père).
    - **Personnification** : *« la mer ne rend que ceux qui ne cessent de la prier »* : la mer est traitée comme un être qui donne et retient.
-   - On pouvait aussi relever le **champ lexical de la mer et du travail** (*filet, fleuve, pirogues, port, eau, mer*), ou la **graduation du coucher de jour** (*le jour baissait… la nuit le couvre*).
+   - On pouvait aussi relever le **champ lexical de la mer et du travail** (*filet, fleuve, pirogues, port, eau, mer*), ou la **progression du coucher du jour** (*le jour baissait… la nuit le couvre*).
 3. **Tonalité** : dominante **lyrique et mélancolique** (le souvenir des départs), qui devient **solennelle et proverbiale** à la dernière phrase.
 
 **Partie B. — Plan détaillé**
@@ -42,10 +42,10 @@ Rédigez le commentaire composé du texte : introduction complète, développeme
 **Axe I — Un homme fidèle à son métier et à ses morts**
 1. Un geste hérité du père, répété sans hâte ni parole : le devoir continu.
 2. Le paysage de Saint-Louis au crépuscule, qui installe la gravité de la scène.
-3. Le souvenir douloureux des départs et le refus de s’arrêter : le geste reprend.
+3. Le souvenir douloureux des absents et le refus de s’arrêter : le geste reprend.
 
 **Axe II — Une écriture de la gravité et de la sagesse**
-1. Les comparaisons et la répétition du mot *filet*, qui donnent au geste un caractère sacré.
+1. La comparaison, la répétition de *toujours* et la personnification de la mer, qui donnent au geste un caractère sacré.
 2. Les temps de l’imparfait et les phrases lentes, qui ralentissent l’action et figent le personnage.
 3. La parole rapportée (*« disait-il »*) et le proverbe final, qui donnent au texte une portée générale.
 
@@ -53,7 +53,7 @@ Rédigez le commentaire composé du texte : introduction complète, développeme
 
 **Introduction**
 
-Le Sénégal compte parmi ses figures celles des pêcheurs de Saint-Louis, héritiers d’un geste transmis de génération en génération. Dans cet extrait de récit, un vieux pêcheur travaille au crépuscule alors que les départs ont vidé le village. **Comment l’auteur fait-il du geste du pêcheur le symbole d’une fidélité au-delà de la douleur ?** Pour y répondre, nous étudierons d’abord ce que le texte dit de cet homme, puis l’écriture qui donne à son geste sa force solennelle.
+Le Sénégal compte parmi ses figures celles des pêcheurs de Saint-Louis, héritiers d’un geste transmis de génération en génération. Dans cet extrait de récit, un vieux pêcheur travaille au crépuscule en pensant à ceux que la mer ne lui a pas rendus. **Comment l’auteur fait-il du geste du pêcheur le symbole d’une fidélité au-delà de la douleur ?** Pour y répondre, nous étudierons d’abord ce que le texte dit de cet homme, puis l’écriture qui donne à son geste sa force solennelle.
 
 **Axe I — Un homme fidèle à son métier et à ses morts**
 
@@ -61,13 +61,13 @@ Le Sénégal compte parmi ses figures celles des pêcheurs de Saint-Louis, héri
 
 2. *Le crépuscule de Saint-Louis* : L’auteur installe ensuite un paysage grave : *« le fleuve prenait la couleur du fer »*. Cette image, qui colore l’eau d’un métal lourd et froid, donne au décor une densité de deuil ; les pirogues qui rentrent *« une à une »* marquent un rythme lent, comme si la journée se refermait en silence.
 
-3. *Le souvenir des départs* : Le vieux pense *« aux départs qui ne s’étaient jamais revenus »* : le texte dit alors la douleur des absences et des enfants partis chercher du travail. Pourtant il *« serrait les poings, relevait la tête et reprenait son geste »* : cette succession de verbes d’action exprime la résistance et le refus de s’arrêter. La fidélité du pêcheur est donc aussi une manière de tenir face au malheur.
+3. *Le souvenir des absents* : Le vieux pense *« aux absents qui n’étaient jamais revenus »* : le texte dit alors la douleur de la perte, celle des hommes partis en mer ou au loin et que l’on n’a jamais revus. Pourtant il *« serrait les poings, relevait la tête et reprenait son geste »* : cette succession de verbes d’action exprime la résistance et le refus de s’arrêter. La fidélité du pêcheur est donc aussi une manière de tenir face au malheur.
 
 **Axe II — Une écriture de la gravité et de la sagesse**
 
 1. *Des images qui sacralisent le geste* : L’auteur multiplie les procédés autour du travail : comparaison avec le père, personnification de la mer qui *« ne rend »* que les priants. La mer est traitée comme un être qui juge et récompense : le métier de pêcheur devient alors une forme de prière quotidienne, et le lecteur comprend que le respect du geste est aussi un respect du vivant.
 
-2. *Une phrase lente et solennelle* : L’imparfait domine (*tirait, baissait, prenait, rentraient, regardait, pensait*) et allonge les phrases : le temps semble s’étirer, comme pour retenir le coucher du jour. Les incises sans complément, *« sans hâte, sans un mot »*, coupent le rythme et figent le personnage dans la dignité.
+2. *Une phrase lente et solennelle* : L’imparfait domine (*tirait, baissait, prenait, rentraient, regardait, pensait*) et allonge les phrases : le temps semble s’étirer, comme pour retenir le coucher du jour. Les groupes brefs et juxtaposés *« sans hâte, sans un mot »*, avec la répétition de *sans*, coupent le rythme et figent le personnage dans la dignité.
 
 3. *Une parole de sagesse pour conclusion* : Le texte se referme sur une parole rapportée, *« disait-il »*, et sur une phrase générale : *« la mer ne rend que ceux qui ne cessent de la prier »*. Cette forme de proverbe dépasse le personnage : elle s’adresse à tout lecteur et transforme le récit en leçon sur la persévérance et la foi. Le ton, enfin, devient celui d’un proverbe : grave et solennel, il achève de donner au texte sa portée morale.
 

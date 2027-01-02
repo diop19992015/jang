@@ -19,7 +19,7 @@ Au BFEM, le lexique revient chaque année : on te demande de repérer un champ l
 
 Le **lexique** est l’ensemble des mots d’une langue, mais aussi d’un texte, d’un auteur ou d’un domaine donné. La **grammaire** organise les phrases (accords, conjugaison, syntaxe) ; le **lexique** fournit les mots que l’on met dans ces phrases.
 
-:::exemple Deux mots, deux champs lexicaux
+:::exemple Deux phrases, deux champs lexicaux
 « Le harmattan assèche les lèvres, le sol craquelle, les puits se vident. » → lexique de la **sécheresse**.
 « L’hivernage inonde les rues, les canaux débordent, les nattes s’envolent. » → lexique des **pluies**.
 :::
@@ -51,19 +51,20 @@ C’est le procédé le plus fréquent : on forme un mot nouveau en ajoutant un 
 | *anti-* | contre | *antidote*, *anti-moustique* |
 | *mal-, mé-* | mal | *malentendu*, *mépriser* |
 | *pré-, pro-, sur-, sous-* | avant, devant, au-dessus, au-dessous | *prévoir*, *surmener*, *sous-marin* |
-| *trans-* | au-delà | *transport*, *traverser* |
+| *trans-* | au-delà, à travers | *transporter*, *transatlantique* |
 | *a-, an-* | privation, absence | *atypique*, *anonyme* |
 :::
 
 :::formule Les suffixes les plus utiles
 | Suffixe | Fonction | Exemple |
 | --- | --- | --- |
-| *-eur, -euse, -eur* | nom de personne ou de chose | *marcheur*, *tricheuse* |
-| *-tion, -sion, -ment* | nom d’action | *lecture*, *décision*, *mouvement* |
+| *-eur, -euse* | nom de personne ou de chose | *marcheur*, *tricheuse*, *aspirateur* |
+| *-tion, -sion, -ment* | nom d’action | *addition*, *décision*, *mouvement* |
 | *-able, -ible* | adjectif de possibilité | *lisible*, *flexible* |
 | *-iste* | nom de métier ou d’adepte | *artiste*, *journaliste* |
-| *-ien, -enne* | adjectif d’appartenance | *africain*, *européenne* |
-| *-esse, -ette* | nom ou adjectif féminin | *princesse*, *maisonnette* |
+| *-ien, -ienne* | adjectif d’appartenance | *italien*, *tunisienne* |
+| *-esse* | nom féminin ou nom de qualité | *princesse*, *politesse* |
+| *-ette, -et* | diminutif (plus petit) | *maisonnette*, *garçonnet* |
 | *-age, -ure* | nom d’action ou de résultat | *voyage*, *peinture* |
 | *-ance, -ence* | nom d’état ou de qualité | *naissance*, *espérance* |
 :::
@@ -75,9 +76,9 @@ C’est le procédé le plus fréquent : on forme un mot nouveau en ajoutant un 
 | --- | --- | --- |
 | Dérivation | radical + préfixe ou suffixe | *rebâtir*, *lecture* |
 | Composition | deux mots indépendants réunis | *chasse-mouches*, *gratte-ciel*, *porte-monnaie* |
-| Mot-valise | fonction de deux mots en un seul | *courriel* (courrier + électronique), *clavardage* (clavier + bavardage) |
+| Mot-valise | fusion de deux mots en un seul | *courriel* (courrier + électronique), *clavardage* (clavier + bavardage) |
 | Troncature | on garde le début du mot | *info* (information), *labo* (laboratoire), *vélo* (vélocipède) |
-| Conversion | le mot change de catégorie | *sourire* (verbe → nom), *un après-midi* |
+| Conversion | le mot change de classe grammaticale sans changer de forme | *le sourire* (verbe → nom), *le rouge* (adjectif → nom) |
 | Emprunt | on prend un mot à une autre langue | *basket*, *week-end* (anglais), *teranga*, *sabar* (wolof) |
 :::
 
@@ -98,9 +99,9 @@ C’est le procédé le plus fréquent : on forme un mot nouveau en ajoutant un 
 :::
 
 :::piege Les pièges classiques
-- *inattendu* : le radical est *attendu*, pas *attendre* ; le préfixe *in-* marque la négation.
-- *rebâtir* : *re-* signifie « de nouveau », mais *retirer* ne signifie pas « tirer de nouveau » : le sens des affixes doit être vérifié dans le dictionnaire.
-- Un mot en *-age* n’est pas forcément un nom d’action : *plage* vient de *plaie*.
+- *inattendu* : on ajoute le préfixe *in-* (négation) au participe *attendu* (du verbe *attendre*) : « qui n’était pas attendu ».
+- *rebâtir* : *re-* signifie « de nouveau », mais *retirer* ne signifie pas toujours « tirer de nouveau » : le sens des affixes doit être vérifié dans le dictionnaire.
+- Un mot terminé par *-age* n’est pas forcément dérivé : *plage*, *cage*, *page* sont des mots simples, sans suffixe.
 :::
 
 ## Le sens des mots et le champ lexical
@@ -128,8 +129,8 @@ Le champ lexical est l’ensemble des mots appartenant au **même domaine** ou �
 :::
 
 :::exemple Un champ lexical local
-Texte : « La **saison** arrive, les **nuages** noircissent, la **pluie** fouette la tôle, les **ruisseaux** grossissent, les **écoliers** courent sous la **teranga** des voisins. »
-→ Champ lexical des **pluies** (ou de l’hivernage) : *saison, nuages, pluie, ruisseaux*.
+Texte : « L’**hivernage** arrive, les **nuages** noircissent, l’**averse** fouette la tôle, les **ruisseaux** grossissent, les écoliers **trempés** s’abritent chez les voisins. »
+→ Champ lexical de la **pluie** (ou de l’hivernage) : *hivernage, nuages, averse, ruisseaux, trempés*.
 :::
 
 :::methode Trouver un champ lexical
@@ -143,17 +144,18 @@ Texte : « La **saison** arrive, les **nuages** noircissent, la **pluie** fouett
 :::formule Les relations à connaître
 | Relation | Définition | Exemple |
 | --- | --- | --- |
-| Synonymes | mêmes sens, nuances différentes | *grand / élevé*, *joyeux / gai* |
+| Synonymes | sens proche, avec des nuances | *grand / élevé*, *joyeux / gai* |
 | Antonymes | sens opposés | *monter / descendre*, *riche / pauvre* |
 | Paronymes | proches par le son, différents par le sens | *complément / compliment*, *allusion / illusion* |
-| Homonymes | même mot, même son, sens totalement différents | *un livre* (roman) / *un livre* (unité) ; *un voile* / *une voile* |
+| Homonymes | mots différents qui se prononcent de la même façon (et parfois s’écrivent pareil) | *un livre* / *une livre* ; *un voile* / *une voile* ; *vert, verre, ver, vers* |
+| Polysémie | un seul mot qui a plusieurs sens | *une feuille* (d’arbre, de papier) |
 | Famille de mots | même radical | *écrire, écrivain, écrit, écriture* |
 :::
 
 :::piege Paronymes et homonymes : la distinction qui rapporte des points
-**Paronymes** : deux mots *différents* qui se ressemblent (*compliment* ≠ *complément*).
-**Homonymes** : un *seul* et même mot qui a plusieurs sens (*je lis un **livre*** / *un **livre** de riz*).
-Le test : si les mots peuvent avoir une famille commune, ce sont des paronymes ; si ce sont exactement les mêmes lettres, ce sont des homonymes.
+**Paronymes** : deux mots qui se ressemblent **presque** à l’oreille (un son change) : *compliment* ≠ *complément*, *éruption* ≠ *irruption*.
+**Homonymes** : deux mots qui se prononcent **exactement** de la même façon : *je lis un **livre*** / *j’achète une **livre** de riz* ; *la mer / la mère / le maire*.
+Le test : prononce les deux mots à voix haute. S’ils sonnent pareil, ce sont des homonymes ; s’ils diffèrent d’un son, ce sont des paronymes.
 :::
 
 ## Les figures de style
@@ -183,9 +185,9 @@ On distingue deux grandes familles : les **figures de sens** (elles changent l�
 | --- | --- | --- |
 | Anaphore | répétition au **début** de phrases ou de vers | *Nous voulons **des livres**, nous voulons **des bancs**, nous voulons **des maîtres**.* |
 | Gradation | idées classées en **croissant** ou en **décroissant** | *Il a menti, trahi, volé.* |
-| Énumération | liste de mots ou d’idées | *Fonds, murs, toit : tout est à réparer.* |
+| Énumération | liste de mots ou d’idées | *Sol, murs, toit : tout est à réparer.* |
 | Allitération | répétition d’un **même son consonne** | *Le **s**ilence **s**’étend sur le sahel.* |
-| Assonance | répétition d’un **même son voyelle** | *Le jour tombe, l’eau coule, l’ombre monte.* |
+| Assonance | répétition d’un **même son voyelle** | *Tout m’afflige et me nuit et conspire à me nuire* (Racine, son [i]). |
 | Répétition | un mot revient dans la même phrase | *Le travail, toujours le travail.* |
 :::
 
@@ -225,7 +227,7 @@ Le niveau de langue est le degré de formalité du vocabulaire employé selon la
 :::
 
 :::remarque Niveau de langue et registre, ce n’est pas pareil
-Le **niveau** porte sur les mots (familier, courant, soutenu). Le **registre** porte sur la **tonalité** du texte : registre **pathétique** (émouvant), **lyrique** (introspectif, chantant), **satirique** (moqueur, critique), **humoristique** (comique), **épique** (héroïque), **tragique** (douloureux).
+Le **niveau** porte sur les mots (familier, courant, soutenu). Le **registre** porte sur la **tonalité** du texte : registre **pathétique** (émouvant), **lyrique** (expression des sentiments personnels), **satirique** (moqueur, critique), **humoristique** (comique), **épique** (héroïque), **tragique** (douloureux).
 Un même texte peut changer de registre : l’épilogue d’un récit pathétique peut devenir lyrique.
 :::
 

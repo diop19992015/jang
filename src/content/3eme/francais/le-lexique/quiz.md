@@ -5,14 +5,14 @@ demo: false
 
 ## Question
 
-Dans « Ce film est un chef-d’œuvre », quelle est la figure de style employée ?
+Dans « Ce film est un bijou », quelle est la figure de style employée ?
 
 - [ ] Une comparaison, car on compare deux choses
 - [ ] Une personnification, car le film devient une personne
-- [x] Une métaphore, car le film *est* présenté comme un chef-d’œuvre sans mot comparatif
+- [x] Une métaphore : le film est assimilé à un bijou sans mot comparatif
 - [ ] Une litote, car l’idée est atténuée
 
-> Il n’y a pas de comparatif (*comme, tel*), seulement un rapprochement : c’est une métaphore. Si la phrase avait été « Ce film est **comme** un chef-d’œuvre », on aurait eu une comparaison.
+> Il n’y a pas de comparatif (*comme, tel*), seulement un rapprochement entre le film et un objet précieux : c’est une métaphore. Si la phrase avait été « Ce film est **comme** un bijou », on aurait eu une comparaison.
 
 ## Question
 
@@ -31,21 +31,21 @@ Dans « Il a marché une éternité de Dakar à Ouakam », le mot *éternité* e
 
 - [x] Au sens figuré, car l’hyperbole exagère la durée du trajet
 - [ ] Au sens propre, car le temps existe vraiment
-- [ ] Au sens figuré, car il s’agit d’une exagération
+- [ ] Au sens propre, car le trajet est vraiment très long
 - [ ] Dans un niveau soutenu, car le mot est littéraire
 
 > On ne peut pas marcher une éternité : le mot est détourné de son sens propre pour exagérer. L’effet frappe le lecteur et suggère un trajet très long. C’est une hyperbole.
 
 ## Question
 
-Dans « Voilà, tu as encore tout gâché, bravo ! », quel registre domine ?
+Dans « Voilà, tu as encore tout gâché, bravo ! », quelle figure de style est employée ?
 
-- [x] Le registre satirique (ironique)
-- [ ] Le registre pathétique
-- [ ] Le registre épique
-- [ ] Le registre soutenu
+- [x] L’ironie
+- [ ] La litote
+- [ ] L’euphémisme
+- [ ] L’anaphore
 
-> Le locuteur dit le contraire de ce qu’il pense pour faire une critique moqueuse : c’est de l’ironie, au service d’un registre satirique ou humoristique selon le contexte.
+> Le locuteur félicite (*bravo*) alors qu’il reproche : il dit le contraire de ce qu’il pense pour se moquer. C’est de l’ironie, souvent au service d’un registre satirique ou humoristique.
 
 ## Question
 
@@ -178,3 +178,47 @@ Quel mot est un emprunt au wolof utilisé en français au Sénégal ?
 - [ ] Chocolat
 
 > *Teranga* (hospitalité) est passé du wolof au français parlé au Sénégal : c'est un emprunt.
+
+## Question
+
+Que sont *compliment* et *complément* ?
+
+- [ ] Des homonymes
+- [x] Des paronymes
+- [ ] Des synonymes
+- [ ] Des antonymes
+
+> Les deux mots se ressemblent mais ne se prononcent pas exactement pareil (un son change) et n'ont pas le même sens : ce sont des **paronymes**. Des homonymes se prononcent exactement de la même façon (*mer / mère*).
+
+## Question
+
+Dans « La lune nous regardait en souriant », quelle figure de style est employée ?
+
+- [ ] Une comparaison
+- [ ] Une hyperbole
+- [x] Une personnification
+- [ ] Une litote
+
+> La lune reçoit des gestes humains (*regarder*, *sourire*) : c'est une **personnification**, qui rend la nature vivante et proche.
+
+## Question
+
+Dans « Il a crié, hurlé, rugi », quelle figure de style reconnaît-on ?
+
+- [ ] Une antithèse
+- [x] Une gradation
+- [ ] Un euphémisme
+- [ ] Une allitération
+
+> Les verbes sont rangés du plus faible au plus fort : c'est une **gradation** (croissante), qui fait monter l'intensité.
+
+## Question
+
+À quel niveau de langue appartient la phrase « Je vous saurai gré de bien vouloir me répondre » ?
+
+- [ ] Familier
+- [ ] Courant
+- [x] Soutenu
+- [ ] Argotique
+
+> *Savoir gré* et *bien vouloir* sont des tournures recherchées, propres à l'écrit soigné et aux lettres officielles : niveau **soutenu**.

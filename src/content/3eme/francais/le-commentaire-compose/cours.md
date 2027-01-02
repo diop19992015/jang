@@ -11,7 +11,7 @@ objectifs:
 ---
 
 :::remarque À quoi ça sert au BFEM ?
-Le commentaire composé est le grand exercice d’expression écrite du BFEM : tu reçois un extrait (conte, nouvelle, roman, poème, texte argumentatif) et tu dois l’analyser en deux ou trois paragraphes bien construits. Ta copie n’est pas notée d’après tes goûts, mais d’après ta méthode : introduction complète, axes de lecture clairs, paragraphes argumentés à la citation, conclusion. Une méthode bien appliquée fait gagner la majorité des points.
+Le commentaire composé est l’un des sujets proposés au choix à l’épreuve de rédaction du BFEM : tu reçois un extrait (conte, nouvelle, roman, poème, texte argumentatif) et tu dois l’analyser en deux ou trois parties bien construites. Ta copie n’est pas notée d’après tes goûts, mais d’après ta méthode : introduction complète, axes de lecture clairs, paragraphes argumentés à la citation, conclusion. Une méthode bien appliquée fait gagner la majorité des points.
 :::
 
 ## Qu’est-ce qu’un commentaire composé ?
@@ -25,7 +25,7 @@ Pour un extrait des *Contes d’Amadou Koumba*, le commentaire répond à deux q
 :::
 
 :::erreur Attention
-Ne fais pas un résumé ! Si ta copie se contente de raconter « d’abord Koumba part, ensuite il revient… », tu perds presque tous les points. Un commentaire **analyse et explique** : il ne raconte pas.
+Ne fais pas un résumé ! Si ta copie se contente de raconter « d’abord le héros part, ensuite il revient… », tu perds presque tous les points. Un commentaire **analyse et explique** : il ne raconte pas.
 :::
 
 ## Étape 1 : lire le texte avec une grille d’analyse
@@ -48,10 +48,10 @@ La **grille d’analyse** est une fiche de lecture en quatre cases que tu rempli
 | Tonalité | Quel est le ton ? | Le registre dominant et ses variations |
 :::
 
-:::exemple Grille remplie sur un passage de Camara Laye
-- **Thème** : le passage de l’enfance à l’âge adulte lors de l’épreuve de la circoncision.
-- **Procédés** : champ lexical du sacré, phrases courtes qui ralentissent l’action, chant des femmes en fin de parcours.
-- **Mouvements** : 1) l’enfant est conduit au bosquet ; 2) l’épreuve est vécue ; 3) il revient accompagné de sa famille.
+:::exemple Grille remplie sur un récit d’initiation (exemple)
+- **Thème** : le passage de l’enfance à l’âge adulte lors d’une épreuve d’initiation.
+- **Procédés** : champ lexical du sacré et de la peur, phrases courtes qui traduisent la tension, chants qui accueillent les initiés à la fin.
+- **Mouvements** : 1) l’enfant est conduit hors du village ; 2) l’épreuve est vécue ; 3) il revient, accueilli par sa famille.
 - **Tonalité** : d’abord pathétique (peur), puis solennel, enfin joyeux : le ton évolue avec les mouvements.
 :::
 
@@ -77,7 +77,7 @@ Les **axes de lecture** sont les grandes parties de ta copie. On ne les invente 
 - **Axe III (si nécessaire)** : l’évolution ou la visée du texte (convaincre, émouvoir, faire rire).
 :::
 
-:::exemple Plan en deux axes (d’après un poème de Léopold Sédar Senghor)
+:::exemple Plan en deux axes (pour un poème de la négritude)
 **Axe I. Une fierté assumée : l’identité noire comme apport au monde**
 1. L’affirmation d’une identité longtemps niée.
 2. L’ouverture au monde, sans haine ni repli.
@@ -98,20 +98,20 @@ Les **axes de lecture** sont les grandes parties de ta copie. On ne les invente 
 L’introduction se lit en trente secondes : elle doit contenir quatre temps, dans l’ordre.
 
 :::methode Les quatre temps de l’introduction
-1. **Contextualisation** : situer l’auteur, l’œuvre, l’époque et le sujet du texte (« Ce texte est tiré de… »).
-2. **Citation** : recopier le début de l’extrait, entre guillemets.
+1. **Contextualisation** : situer l’auteur, l’œuvre et l’époque (« Ce texte est tiré de… »).
+2. **Présentation du texte** : dire en une phrase de quoi parle l’extrait (son idée générale) ; on peut en citer les premiers mots entre guillemets.
 3. **Problématique** : poser la question à laquelle le commentaire répondra (« Comment l’auteur parvient-il à… ? »).
 4. **Annonce du plan** : annoncer les deux axes (« Pour y répondre, nous étudierons d’abord… puis… »).
 :::
 
 :::exemple Introduction modèle
-Léopold Sédar Senghor (1906-2001), poète et premier président du Sénégal, est l’un des fondateurs du mouvement de la négritude. Dans ce texte, il affirme la fierté de l’identité noire et sa place dans le monde. *« Ce que l’homme noir apporte au monde… »* **Comment la conviction du poète se transforme-t-elle en puissance lyrique ?** Pour y répondre, nous étudierons d’abord le message du poète, puis l’écriture qui lui donne sa force.
+Léopold Sédar Senghor (1906-2001), poète et premier président du Sénégal, est l’un des fondateurs du mouvement de la négritude. Dans le poème étudié, il affirme la fierté de l’identité noire et sa place dans le monde. **Comment la conviction du poète se transforme-t-elle en puissance lyrique ?** Pour y répondre, nous étudierons d’abord le message du poète, puis l’écriture qui lui donne sa force.
 :::
 
 :::erreur Les erreurs qui coûtent des points en introduction
 1. Oublier la problématique : le correcteur ignore alors ce que tu démontres.
 2. Annoncer un plan en une seule partie (« je vais analyser le texte »).
-3. Recopier tout l’extrait : on cite le début, pas la totalité.
+3. Recopier ou résumer tout l’extrait : une phrase de présentation suffit.
 4. Ne jamais nommer l’auteur ni l’œuvre.
 :::
 
@@ -168,7 +168,7 @@ Ce texte de Senghor est donc bien une affirmation de la négritude : portée par
 :::
 
 :::erreur Trois fautes de conclusion
-1. Terminer sur une question restée sans réponse : le correcteur pense que tu n’as pas fini.
+1. Recopier tout le développement : le bilan tient en deux ou trois phrases.
 2. Ajouter une idée neuve jamais analysée dans le développement.
 3. Oublier la réponse à la problématique : c’est la première chose attendue.
 :::
@@ -184,7 +184,7 @@ Certains sujets de BFEM demandent de commenter le texte **dans son intégralité
 - Un commentaire dit **ce que le texte dit** et **comment il le dit** : il ne se contente jamais de le résumer.
 - On commence toujours par la **grille d’analyse** : thème, procédés, mouvements, tonalité.
 - Les **axes de lecture** sortent de la grille : Axe I « ce que le texte dit », Axe II « comment il le dit ».
-- L’introduction a **quatre temps** : contextualisation, citation, problématique, annonce du plan.
+- L’introduction a **quatre temps** : contextualisation, présentation du texte, problématique, annonce du plan.
 - Chaque paragraphe a **cinq temps** : transition, argument, analyse du procédé, citation, explication.
 - La conclusion répond à la problématique, synthétise, puis ouvre.
 - Les citations sont **exactes**, entre guillemets, et toujours suivies d’une explication.

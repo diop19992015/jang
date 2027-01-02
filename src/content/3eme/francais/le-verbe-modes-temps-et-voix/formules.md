@@ -66,13 +66,15 @@ Terminaisons : *-ais, -ais, -ait, -ions, -iez, -aient*.
 
 | Lien | Principale au présent / futur | Principale au passé |
 | --- | --- | --- |
-| Subordonnée de temps | présent ou futur : *Quand il **arrive**, je pars* | imparfait ou plus-que-parfait : *Quand il **est arrivé**, je suis parti* |
+| *que* + indicatif, action simultanée | présent : *Il dit qu’il **est** prêt* | imparfait : *Il a dit qu’il **était** prêt* |
+| *que* + indicatif, action antérieure | passé composé : *Il dit qu’il **a fini*** | plus-que-parfait : *Il a dit qu’il **avait fini*** |
+| *que* + indicatif, action postérieure | futur : *Il dit qu’il **viendra*** | conditionnel présent : *Il a dit qu’il **viendrait*** |
 | Après *que* + subjonctif | subjonctif présent : *Je veux qu’il **vienne*** | subjonctif : *Je voulais qu’il **vienne*** |
 | Après *avant que, bien que, pour que* | subjonctif : *avant qu’il **parte*** | subjonctif : *bien qu’il **soit*** |
 | Après *parce que, puisque, comme* | indicatif : *parce qu’il **réussit*** | indicatif : *parce qu’il **a réussi*** |
 
 :::remarque La règle d’or
-Pose-toi toujours cette question : *est-ce que ma principale est au passé ?* Si oui, la subordonnée de temps descend d’un cran (présent → imparfait, futur → plus-que-parfait). Et après *si*, on n’écrit **jamais** le conditionnel dans la première partie.
+Pose-toi toujours cette question : *est-ce que ma principale est au passé ?* Si oui, la subordonnée à l’indicatif change de temps : présent → imparfait, passé composé → plus-que-parfait, futur → conditionnel présent. Et après *si*, on n’écrit **jamais** le conditionnel.
 :::
 
 ## Les trois voix
@@ -93,9 +95,9 @@ $$
 
 :::formule Accords à retenir
 - **Passive** : le participe passé s’accorde avec le nouveau sujet (*Les copies sont corrigées*, *Le tableau est corrigé*).
-- **Pronominale** : accord avec le sujet, sauf si la phrase possède un COD personnel placé après (*Elles se sont lavées* mais *Elles se sont lavé les mains*).
+- **Pronominale** : auxiliaire *être* ; accord avec le sujet, sauf si un COD est placé après le verbe (*Elles se sont lavées* mais *Elles se sont lavé les mains*).
 :::
 
 :::remarque Agent *par* ou *de* ?
-*Par* introduit un agent concret, une personne ou un animal : *écrit par le maître*. *De* introduit une cause, une matière ou une abstraction : *composé de dix chapitres*, *fécondé par le vent* (on dit aussi *par*).
+*Par* est le cas général : *écrit par le maître*, *détruit par le vent*. *De* s’emploie surtout après des verbes de sentiment ou de description : *aimé de tous*, *entouré d’arbres*, *couvert de poussière*.
 :::

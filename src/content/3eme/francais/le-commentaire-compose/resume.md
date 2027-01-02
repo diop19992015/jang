@@ -26,8 +26,8 @@ objectifs:
 :::
 
 :::formule L’introduction en quatre temps
-1. **Contextualisation** : auteur, œuvre, époque, sujet du texte.
-2. **Citation** : le début de l’extrait, entre guillemets.
+1. **Contextualisation** : auteur, œuvre, époque.
+2. **Présentation du texte** : son idée générale en une phrase (on peut citer ses premiers mots).
 3. **Problématique** : une question précise (« Comment l’auteur parvient-il à… ? »).
 4. **Annonce du plan** : « Nous étudierons d’abord… puis… ».
 :::
@@ -47,7 +47,7 @@ objectifs:
 1. Lire le texte **deux fois** : une fois pour le sens, une fois au crayon pour repérer les procédés.
 2. Remplir la **grille** : thème / procédés / mouvements / tonalité.
 3. **Regrouper** les observations en 2 (ou 3) axes ; leur donner un titre.
-4. Rédiger l’introduction en **4 temps** (contextualisation, citation, problématique, annonce du plan).
+4. Rédiger l’introduction en **4 temps** (contextualisation, présentation du texte, problématique, annonce du plan).
 5. Pour chaque axe, faire un **plan détaillé** : titre + 2 à 4 sous-arguments.
 6. Rédiger chaque paragraphe en **5 temps** : transition → argument → analyse du procédé → citation → explication.
 7. Conclure en **3 temps** : bilan, synthèse, ouverture.
@@ -59,7 +59,7 @@ objectifs:
 3. Introduction sans **problématique** ni annonce de plan.
 4. Des paragraphes qui commencent tous par « Le texte dit… » (aucune transition, aucun argument).
 5. Citation **inexacte** ou coupée sans points de suspension.
-6. Conclusion qui ajoute une idée jamais analysée ou qui se termine sur une question.
+6. Conclusion qui ajoute une idée jamais analysée ou qui oublie de répondre à la problématique.
 :::
 
 ## Vocabulaire

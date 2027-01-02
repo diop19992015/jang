@@ -23,7 +23,7 @@ $$
 \text{mots du résumé} \leqslant \text{limite demandée}
 $$
 
-On compte les articles. Vise 90 % de la limite pour être sûr de ne pas dépasser.
+On compte les articles, et un mot élidé compte à part (*l’école* = 2 mots). Avec « maximum », ne dépasse jamais (vise 90 %) ; avec « environ », reste à 10 % près.
 :::
 
 :::formule Ce qu’un résumé doit contenir

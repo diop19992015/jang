@@ -10,7 +10,7 @@ indices:
 
 ## Énoncé
 
-Le texte suivant est tiré d’un sujet de BFEM.
+Le texte suivant est composé à la manière d’un sujet de BFEM.
 
 « Pendant les vacances, Aminata, qui habite à Saint-Louis, rend visite à sa grand-mère. Celle-ci lui raconte comment son village a été fondé. Aminata écoute avec attention, car elle veut écrire une histoire vraie. »
 
@@ -19,8 +19,8 @@ Le texte suivant est tiré d’un sujet de BFEM.
 2. Donnez la nature et la fonction du groupe *avec attention*.
 
 **Partie B.** (4 points)
-3. Classifiez les propositions souslinées suivantes : *qui habite à Saint-Louis*, *comment son village a été fondé*, *car elle veut écrire une histoire vraie*.
-   Pour chacune, donnez : le subordonnant, le type (relative, complétive, circonstancielle) et, si c’est une circonstancielle, la précision (temps, cause, but…).
+3. Classez les propositions suivantes : *qui habite à Saint-Louis*, *comment son village a été fondé*, *car elle veut écrire une histoire vraie*.
+   Pour chacune, donnez : le mot qui l’introduit, sa nature (subordonnée relative, subordonnée complétive, indépendante coordonnée…) et ce qu’elle complète ou exprime.
 
 **Partie C.** (2 points)
 4. Rédigez une phrase complexe contenant une subordonnée circonstancielle de but, puis soulignez le subordonnant.
@@ -42,17 +42,18 @@ Le texte suivant est tiré d’un sujet de BFEM.
 | --- | --- | --- | --- |
 | *qui habite à Saint-Louis* | *qui* | Relative | complète le nom *Aminata* |
 | *comment son village a été fondé* | *comment* | Complétive | complète le verbe *raconte* (raconte quoi ?) |
-| *car elle veut écrire une histoire vraie* | *car* | Circonstancielle | de **cause** (Pourquoi écoute-t-elle ? parce qu’elle veut…) |
+| *car elle veut écrire une histoire vraie* | *car* | **Indépendante coordonnée** (ce n’est pas une subordonnée) | exprime la **cause** de l’écoute attentive |
 
-Justification : la relative est introduite par un pronom relatif et complète un nom ; la complétive complète un verbe ; *car* est une conjonction de subordination de cause, synonyme de *parce que*.
+Justification : la relative est introduite par le pronom relatif *qui* et complète le nom *Aminata* ; *comment son village a été fondé* est une **interrogative indirecte**, de la famille des complétives, COD de *raconte* ; *car* est une **conjonction de coordination** : il relie deux propositions de même niveau (*Aminata écoute avec attention* / *elle veut écrire une histoire vraie*), même s’il exprime la cause comme *parce que*.
 
 **4. Phrase libre (exemple).**
 
-« Aminata lit beaucoup **afin de** rédiger un beau récit. »
+« Elle révise chaque soir **pour que** ses parents soient fiers d’elle. »
 
-- Subordonnant : *afin de* (variante de *afin que*).
-- Type : circonstancielle de **but** (Pourquoi lit-elle ? afin de rédiger…).
-- On peut aussi écrire : *« Elle révise chaque soir **pour que** ses parents soient fiers d’elle. »* avec le subordonnant *pour que*.
+- Subordonnant : ***pour que*** (conjonction de subordination, suivie du subjonctif *soient*).
+- Type : circonstancielle de **but** (Dans quel but révise-t-elle ?).
+- Autre possibilité : *« Le maître parle lentement **afin que** tous les élèves comprennent. »*
+- Attention : *« Aminata lit beaucoup afin de rédiger un beau récit »* ne convient pas : *afin de rédiger* est un groupe à l’**infinitif**, sans verbe conjugué, donc ce n’est pas une proposition subordonnée.
 
 :::erreur Piège classique
 *comment son village a été fondé* n’est **pas** une relative malgré le sens : elle complète le verbe *raconte*, pas un nom. Le test est simple : remplace par « quoi ? » → *elle raconte quoi ?* → complétive.

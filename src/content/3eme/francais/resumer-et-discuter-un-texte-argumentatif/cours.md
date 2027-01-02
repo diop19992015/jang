@@ -11,7 +11,7 @@ objectifs:
 ---
 
 :::remarque À quoi ça sert au BFEM ?
-Au BFEM, le sujet « Résumer et discuter un texte argumentatif » revient presque chaque année dans la partie expression écrite. Le correcteur note trois choses : le respect du nombre de mots, la fidélité au texte (sans copie) et la présence d’une discussion personnelle avec des exemples. Maîtriser cette épreuve, c’est gagner la moitié des points de la rédaction.
+Au BFEM, le résumé suivi d’une discussion est l’un des sujets proposés au choix à l’épreuve de rédaction. Le correcteur note trois choses : le respect du nombre de mots, la fidélité au texte (sans copie) et la présence d’une discussion personnelle avec des exemples. Maîtriser cette épreuve, c’est gagner la moitié des points de la rédaction.
 :::
 
 ## Qu’est-ce qu’un texte argumentatif ?
@@ -53,18 +53,22 @@ $$
 \text{nombre de mots du résumé} \leqslant \text{nombre de mots demandé}
 $$
 
-On compte tous les mots du texte, les articles compris. Mieux vaut s’arrêter à 90 % de la limite demandée : un mot de trop peut faire perdre un point entier.
+On compte tous les mots de ton résumé, articles compris ; un mot élidé compte à part (*l’école* = 2 mots). Lis bien la consigne :
+- « **100 mots maximum** » : ne dépasse jamais ; vise environ 90 mots pour garder une marge ;
+- « **en 100 mots environ** » : une marge d’environ 10 % est admise, donc reste entre 90 et 110 mots.
+
+Indique à la fin de ton résumé le nombre de mots utilisés.
 :::
 
 :::methode Rédiger un résumé en cinq étapes
-1. Compte les mots de l’énoncé et note la limite (par exemple « 120 mots maximum »).
+1. Lis l’énoncé et note la limite de mots (par exemple « 120 mots maximum »).
 2. Repère la thèse et chaque argument (une phrase = une idée).
 3. Note les idées sous forme de plan : thèse, argument 1, argument 2, argument 3.
-4. Réforme chaque idée avec tes propres mots : change le vocabulaire, la structure des phrases, mais jamais le sens.
+4. Reformule chaque idée avec tes propres mots : change le vocabulaire, la structure des phrases, mais jamais le sens.
 5. Compte les mots de ta réponse et supprime le superflu avant de rendre.
 :::
 
-:::exemple Réformer au lieu de copier
+:::exemple Reformuler au lieu de copier
 - Texte : *« Les élèves qui lisent tous les jours réussissent mieux leurs examens. »*
 - Copie interdite : *« Les élèves qui lisent tous les jours réussissent mieux leurs examens. »*
 - Résumé correct : *« Une lecture quotidienne permet d’obtenir de meilleurs résultats aux examens. »*
@@ -73,11 +77,12 @@ Même idée, mots différents : c’est ça, reformuler.
 :::
 
 :::erreur Les erreurs qui coûtent des points
-1. **Copier le texte** mot pour mot : le correcteur barre la copie, zéro point sur la fidélité.
+1. **Copier le texte** mot pour mot : le correcteur ne voit pas si tu as compris, et la note de reformulation s’effondre.
 2. **Dépasser le nombre de mots** : au-delà de la limite, la note est réduite.
 3. **Ajouter ton opinion** dans le résumé : le résumé ne dit que ce que dit le texte.
 4. **Oublier une idée** : chaque argument du texte doit apparaître dans le résumé.
 5. **Changer le sens** : « peut » n’est pas « doit », « certains » n’est pas « tous ».
+6. **Changer d’énonciation** : le résumé garde le point de vue de l’auteur ; on n’écrit pas « l’auteur dit que… » à chaque phrase.
 :::
 
 :::piege Les pièges de la fidélité
@@ -128,7 +133,7 @@ Souvent, le sujet combine les deux : « Résumez ce texte en 100 mots, puis disc
 
 :::methode Structure attendue au BFEM
 1. **Titre** (si demandé) : court, en rapport avec le texte.
-2. **Résumé** : 1 à 3 phrases, dans la limite de mots indiquée.
+2. **Résumé** : quelques phrases qui suivent l’ordre du texte, dans la limite de mots indiquée.
 3. **Discussion** : ta thèse personnelle + 2 arguments + 1 exemple.
 4. **Conclusion** : une phrase qui résume ton avis.
 :::
@@ -141,20 +146,20 @@ Souvent, le sujet combine les deux : « Résumez ce texte en 100 mots, puis disc
 
 ## Conseils de présentation
 
-- Respecte les paragraphes : une idée = un alinéa, on ne commence pas tous les bords de la ligne au même endroit.
+- Respecte les paragraphes : une idée = un paragraphe, qui commence par un retrait (alinéa).
 - Écris lisiblement, sans barrer : ce que le correcteur ne lit pas ne peut pas être noté.
 - Si un mot te fait défaut, cherche une tournure simple plutôt que d’inventer un mot.
 - Commence toujours par le résumé avant la discussion : le correcteur note les deux parties séparément.
 - Garde cinq minutes pour relire : compter les mots, corriger les accords (*il a écrit*, *elles sont prêtes*) et les majuscules (noms propres : *Dakar, Aminata, Saint-Louis*).
 
 :::remarque Une astuce pour gagner du temps
-Avant de rédiger, écris sur ton brouillon les mots-clés de chaque idée : *thèse → argument 1 → argument 2 → exemple*. Ces cinq mots te servent de squelette : il ne restera qu’à les relier en phrases.
+Avant de rédiger, écris sur ton brouillon les mots-clés de chaque idée : *thèse → argument 1 → argument 2 → exemple*. Ces quelques mots-clés te servent de squelette : il ne restera qu’à les relier en phrases.
 :::
 
 ## Ce qu’il faut retenir
 
 - Un texte argumentatif = une **thèse** + des **arguments** + des **exemples**.
 - Repérer la thèse : on cherche dans le titre, l’ouverture et après les connecteurs *en effet, car, donc*.
-- Le résumé respecte le **nombre de mots** : on ne dépasse jamais, on **reformule**, on ne copie pas.
+- Le résumé respecte le **nombre de mots** fixé par la consigne, garde le point de vue de l’auteur et l’ordre de ses idées ; on **reformule**, on ne copie pas.
 - Le résumé n’a **aucune opinion** ; la discussion, elle, est **personnelle** et doit être **justifiée** par des raisons et un exemple concret.
 - Une bonne discussion suit toujours le mouvement : **thèse de l’auteur → ton avis → argument → exemple**.

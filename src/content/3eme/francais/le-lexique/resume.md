@@ -67,9 +67,9 @@ objectifs:
 :::erreur Les erreurs qui coûtent des points
 1. Dire « métaphore » alors que *comme* est présent : c’est une **comparaison**.
 2. Donner la figure **sans son effet** (« effet : rendre l’idée plus forte, plus sensible ou plus émouvante »).
-3. Confondre **paronymes** (*compliment / complément*, mots différents) et **homonymes** (*un livre / une livre* : même forme, sens différents).
+3. Confondre **paronymes** (*compliment / complément* : un son diffère) et **homonymes** (*un livre / une livre* : même prononciation, sens différents).
 4. Affirmer « c’est du langage familier, donc c’est une faute » : le familier est un **niveau** adapté à la conversation, pas une faute.
-5. Oublier le **radical** quand on analyse un mot : *inattendu* → radical *attendu*, pas *attendre*.
+5. Oublier le **radical** quand on analyse un mot : *inattendu* → préfixe *in-* + *attendu*.
 :::
 
 ## Vocabulaire
@@ -81,7 +81,8 @@ objectifs:
 - **Sens propre / sens figuré** : sens littéral / sens imagé par analogie.
 - **Synonymes / antonymes** : mots de même sens / de sens opposés.
 - **Paronymes** : mots proches par le son, différents par le sens.
-- **Homonymes** : même mot, plusieurs sens différents.
+- **Homonymes** : mots différents qui se prononcent de la même façon (*livre / livre*, *mer / mère / maire*).
+- **Polysémie** : un même mot a plusieurs sens (*feuille* d’arbre, de papier).
 - **Figure de style** : emploi singulier des mots pour frapper l’esprit.
 - **Niveau de langue** : degré de formalité du vocabulaire (familier, courant, soutenu).
 - **Registre** : tonalité d’un texte (pathétique, lyrique, satirique, humoristique, épique, tragique).

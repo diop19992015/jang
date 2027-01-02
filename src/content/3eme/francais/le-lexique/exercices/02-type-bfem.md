@@ -11,7 +11,7 @@ indices:
 
 ## Énoncé
 
-Le texte suivant est tiré d’un sujet de BFEM.
+Le texte suivant est composé à la manière d’un sujet de BFEM.
 
 « À huit heures, la cour du collège de Thiès se remplit. Les élèves **déferlent comme une rivière** : ils veulent des cahiers, des stylos, des maîtres patients. Les conversations s’éternisent devant la cantine. La directrice, femme de poigne, promet une bibliothèque pour la fin du mois. Puis la cloche sonne : chacun regagne sa classe, lourd d’espoir. »
 
@@ -20,7 +20,7 @@ Le texte suivant est tiré d’un sujet de BFEM.
 2. Identifie la figure de style de l’expression *déferlent comme une rivière* et donne son effet.
 
 **Partie B.** (4 points)
-3. Analyse la formation du mot *éternisent* : radical, affixe, procédé de formation et sens.
+3. Analyse la formation du verbe *(s’)éternisent* : radical, affixe, procédé de formation et sens.
 4. Quel est le niveau de langue de cet extrait ? Justifie ta réponse en citant un exemple précis du texte.
 
 **Partie C.** (2 points)
@@ -40,10 +40,10 @@ Effet : l’image rend sensible le **flux nombreux et impétueux** des élèves 
 
 **3. Analyse de *éternisent*.**
 
-- Radical : **éternel** (le sens de base : « qui n’a pas de fin »).
-- Affixe : le suffixe **-iser** (qui forme un verbe) + la terminaison conjuguée **-ent**.
+- Radical : **étern-**, celui de *éternel* et *éternité* (le sens de base : « qui n’a pas de fin »).
+- Affixe : le suffixe **-iser**, qui forme un verbe (*s’éterniser*) ; *-ent* n’est que la terminaison de conjugaison (3e personne du pluriel du présent).
 - Procédé : **dérivation**.
-- Sens : « durent très longtemps, ne semblent jamais finir » (les conversations paraissent interminables).
+- Sens : « durent trop longtemps, ne semblent jamais finir » (les conversations paraissent interminables).
 
 **4. Niveau de langue.**
 

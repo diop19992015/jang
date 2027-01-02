@@ -23,7 +23,7 @@ Le sujet demande un résumé de 100 mots maximum. Combien de mots doit-on viser 
 - [ ] Le nombre de mots n’est pas compté
 - [x] Environ 90 mots, pour ne jamais dépasser
 
-> On compte tous les mots, articles compris, et on ne doit jamais dépasser la limite. Viser 90 % de la limite laisse une marge de sécurité contre le dérapage.
+> Avec une limite « maximum », on ne doit jamais dépasser. Viser environ 90 % de la limite laisse une marge de sécurité, tout en gardant assez de mots pour toutes les idées.
 
 ## Question
 
@@ -133,7 +133,7 @@ Comment compte-t-on les mots d'un résumé ?
 - [ ] On compte les lignes.
 - [ ] On ne compte que les verbes.
 
-> *L'école* compte pour deux mots ; *c'est-à-dire* compte pour un seul.
+> *L'école* compte pour deux mots (*l'* + *école*) : chaque mot, même court, est compté.
 
 ## Question
 
@@ -178,3 +178,47 @@ Quel exemple est le plus pertinent dans une discussion sur l'usage du téléphon
 - [ ] « Tout le monde pense comme moi. »
 
 > Un bon exemple est concret, précis et lié à l'argument qu'il illustre.
+
+## Question
+
+La consigne dit « Résumez ce texte en 100 mots environ ». Quelle longueur est acceptable ?
+
+- [ ] Exactement 100 mots, sinon zéro
+- [x] Entre 90 et 110 mots environ
+- [ ] Entre 50 et 150 mots
+- [ ] Autant de mots qu'on le souhaite
+
+> Avec « environ », une marge d'à peu près 10 % est admise. Avec « maximum », en revanche, on ne dépasse jamais la limite.
+
+## Question
+
+Dans le résumé, comment rend-on une opposition marquée par *mais* dans le texte ?
+
+- [ ] On la supprime pour gagner des mots.
+- [x] On la garde, avec *mais* ou un connecteur équivalent (*cependant*, *pourtant*).
+- [ ] On la transforme en exemple.
+- [ ] On la remplace par son avis personnel.
+
+> Le résumé garde la structure logique du texte : une opposition reste une opposition, une conséquence reste une conséquence.
+
+## Question
+
+Dans « Il faut lire chaque jour, car la lecture enrichit le vocabulaire », quelle partie est l'argument ?
+
+- [ ] « Il faut lire chaque jour »
+- [x] « la lecture enrichit le vocabulaire »
+- [ ] « car »
+- [ ] La phrase entière
+
+> *Il faut lire chaque jour* est la thèse ; le connecteur *car* introduit la raison, c'est-à-dire l'argument : *la lecture enrichit le vocabulaire*.
+
+## Question
+
+Que signifie « nuancer » la thèse de l'auteur dans la discussion ?
+
+- [ ] La rejeter entièrement.
+- [ ] La recopier.
+- [x] L'approuver en partie tout en montrant ses limites.
+- [ ] Changer de sujet.
+
+> Nuancer, c'est dire « oui, mais… » : on reconnaît ce qui est juste et on signale une limite ou une condition, toujours avec une raison.

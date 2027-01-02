@@ -10,18 +10,19 @@ indices:
 
 ## Énoncé
 
-Sujet de BFEM (10 points).
+Sujet composé à la manière d’un sujet de BFEM (10 points).
 
-On vous propose un extrait d’*Une si longue lettre* de Mariama Bâ.
+Le passage suivant est écrit **à la manière** d’*Une si longue lettre* de Mariama Bâ
+(ce n’est pas une citation du roman) ; il évoque un épisode réel du livre.
 
-« … Quelle déception, ce jour où je te vis arriver, Mawdo, entouré de ta
-famille. La petite Nabou était à tes côtés. Tu ne me regardais pas. Les
-paroles d’usage furent prononcées, puis les gens se retirèrent. Je restai
-seule, debout, au milieu de la cour vide… »
+« Aïssatou, je revois encore ce soir-là. Tamsir, l’imam et Mawdo entrèrent
+chez moi, l’air grave. Les mots tombèrent : Modou venait d’épouser Binetou.
+On louait Dieu, on parlait de destin. Moi, je souriais pour ne pas pleurer,
+seule au milieu de mes enfants… »
 
 **Partie A.** (4 points)
 1. Nommez l’auteure et l’année de publication de cette œuvre. Précisez son genre littéraire.
-2. Expliquez qui écrit cette lettre et à qui elle est adressée.
+2. Expliquez qui écrit cette lettre, à qui elle est adressée et à quel moment elle est écrite.
 
 **Partie B.** (3 points)
 3. Identifiez le thème dominant de cet extrait et justifiez-le par une phrase du texte.
@@ -47,9 +48,9 @@ le deuil de quatre mois et dix jours.
 **3. Thème dominant**
 
 Le thème dominant est **la polygamie et la trahison du mariage**. Preuve dans le
-texte : « Mawdo… la petite Nabou était à tes côtés » montre le remariage imposté ;
-« Tu ne me regardais pas » exprime l’humiliation de la narratrice qui reste
-seule au milieu de la cour vide.
+texte : « Modou venait d’épouser Binetou » annonce le second mariage, décidé sans
+Ramatoulaye ; « je souriais pour ne pas pleurer » exprime la douleur qu’elle doit
+cacher, tandis que les hommes parlent de « destin ».
 
 **4. Deux autres thèmes**
 

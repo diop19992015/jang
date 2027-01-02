@@ -22,7 +22,7 @@ objectifs:
 :::formule Le subjonctif
 Mode de la **volonté**, du **doute** et de la **nécessité**, presque toujours après *que* :
 *Il faut que tu **révises** · Je doute qu’il **vienne** · Bien qu’il **soit** fatigué.*
-Terminaisons : *-e, -es, -e, -ions, -iez, -ent* (verbes irréguliers : *sois, ait, aille, fasse, puisse, sache, vienne*).
+Terminaisons : *-e, -es, -e, -ions, -iez, -ent* (verbes irréguliers : *soit, ait, aille, fasse, puisse, sache, vienne*).
 :::
 
 :::formule Le conditionnel
@@ -31,10 +31,11 @@ Trois valeurs : **hypothèse** (*Si j’avais le temps, je réviserais*), **poli
 :::
 
 :::formule La concordance des temps
-| Principale | Subordonnée de temps | Après *que* (subjonctif) |
+| Rapport | Principale au présent | Principale au passé |
 | --- | --- | --- |
-| Présent / futur | présent ou futur : *Quand il **arrive**, je pars* | subjonctif présent : *Je veux qu’il **vienne*** |
-| Passé | imparfait ou plus-que-parfait : *Quand il **est arrivé**, je suis parti* | subjonctif : *Je voulais qu’il **vienne*** |
+| Simultanéité | *Je sais qu’il **est** là.* | *Je savais qu’il **était** là.* |
+| Antériorité | *Je sais qu’il **a fini**.* | *Je savais qu’il **avait fini**.* |
+| Postériorité | *Je sais qu’il **viendra**.* | *Je savais qu’il **viendrait**.* |
 :::
 
 :::formule Les trois voix
@@ -42,14 +43,14 @@ Trois valeurs : **hypothèse** (*Si j’avais le temps, je réviserais*), **poli
 | --- | --- | --- |
 | Active | sujet + verbe + COD | *Le maître corrige les copies.* |
 | Passive | COD + *être* + participe passé + *par/de* + agent | *Les copies sont corrigées par le maître.* |
-| Pronominale | sujet + *se* + verbe | *Les élèves se réjouissent.* |
+| Pronominale | sujet + *se* + verbe (auxiliaire *être*) | *Les élèves se sont réjouis.* |
 :::
 
 ## Méthode express
 
 1. Repère le **mode** : indicatif (réel) / subjonctif (volonté, doute) / conditionnel (hypothèse, politesse).
 2. Choisis le **temps** : où se situe l’action ? précède-t-elle une autre action ? s’agit-il d’une description ou d’un récit ?
-3. Vérifie la **concordance** : principale au passé → subordonnée à l’imparfait/au plus-que-parfait ; après *que* → subjonctif.
+3. Vérifie la **concordance** : principale au passé → présent devient imparfait, passé composé devient plus-que-parfait, futur devient conditionnel ; après *il faut que, je veux que* → subjonctif.
 4. Pour la **voix passive** : COD de l’active → sujet + *être* au même temps + participe passé accordé + *par/de* + agent.
 5. Pour la **voix pronominale** : le sujet agit sur lui-même ; l’accord se fait avec le sujet.
 

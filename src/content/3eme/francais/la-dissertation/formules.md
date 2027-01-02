@@ -9,8 +9,8 @@
 :::formule Règle de construction
 Chaque partie contient :
 - une **idée maîtresse** annoncée en tête de paragraphe ;
-- **au moins un argument** justifié (*car, en effet*) ;
-- **au moins un exemple** concret ;
+- **au moins deux arguments** justifiés (*car, en effet*) ;
+- **au moins un exemple** concret par argument ;
 - un **connecteur de transition** pour enchaîner sur la suite.
 :::
 
@@ -18,9 +18,9 @@ Chaque partie contient :
 
 | Fonction | Connecteurs |
 | --- | --- |
-| Annoncer / ordonner | *d’abord, ensuite, enfin, dans un premier temps, ensuite pour conclure* |
+| Annoncer / ordonner | *d’abord, ensuite, enfin, dans un premier temps, dans un second temps* |
 | Justifier une cause | *car, parce que, en effet, puisque, du fait que* |
-| Exemplifier | *par exemple, ainsi, comme, notamment, un exemple* |
+| Exemplifier | *par exemple, ainsi, comme, notamment, à titre d’exemple* |
 | Opposer / nuancer | *mais, cependant, toutefois, néanmoins, en revanche, au contraire, pourtant* |
 | Conclure | *donc, ainsi, c’est pourquoi, en somme, au total, finalement* |
 | Ajouter | *de plus, en outre, par ailleurs, d’une part… d’autre part* |
@@ -31,7 +31,7 @@ Au moins un connecteur par paragraphe et un par transition de partie. Un correct
 
 ## Les étapes de la méthode
 
-| Étape | Ce que tu fais | Temps conseillé |
+| Étape | Ce que tu fais | Temps conseillé (à adapter à la durée de l’épreuve) |
 | --- | --- | --- |
 | 1. Analyser | Souligner les mots-clés, trouver le piège, définir les termes | 5 min |
 | 2. Chercher les idées | Brainstorming *pour / contre / nuance*, puis tri | 5 min |
@@ -40,13 +40,13 @@ Au moins un connecteur par paragraphe et un par transition de partie. Un correct
 | 5. Relire | Plan respecté, connecteurs, orthographe, début de phrase | 5 min |
 
 :::formule Le plan de travail sur la copie
-Écris en brouillon, à droite ou sur une feuille :
+Écris au brouillon :
 1. Les mots-clés et le piège.
-2. I / II / III avec 2 idées courtes chacun.
+2. I / II / III avec 2 idées courtes pour chaque partie.
 3. Un exemple pour chaque idée.
 4. L’annonce de plan (à recopier ensuite dans l’introduction).
 
-Ce plan de cinq minutes fait gagner toute la rédaction.
+Ces cinq minutes de plan font gagner du temps pendant toute la rédaction.
 :::
 
 ## Introduction et conclusion modèles

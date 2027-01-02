@@ -45,16 +45,16 @@ Base du futur *partir-* + terminaisons *-ai, -as, -a, -ons, -ez, -ont* → *nous
 *Il faut que* exprime la nécessité : subjonctif présent de *finir* → *que je finisse, que tu finisses, qu’il finisse…*
 
 **A. 5. Conditionnel présent** — *Si j’avais le temps, je vous **rappellerais**.*
-La première partie est au conditionnel présent : base du futur *rappeller-* + terminaisons de l’imparfait → *je rappellerais*.
+La subordonnée en *si* est à l’imparfait, donc la principale se met au conditionnel présent : base du futur *rappeller-* + terminaisons de l’imparfait → *je rappellerais*.
 
 **B. 1.** *Les copies **sont corrigées** par le maître.*
-COD *les copies* → sujet ; *corriger* à la voix passive : *être* au présent + participe passé *corrigée*, accordé avec *les copies* (féminin pluriel) ; agent introduit par *par*.
+COD *les copies* → sujet ; *corriger* à la voix passive : *être* au présent + participe passé *corrigées*, accordé avec *les copies* (féminin pluriel) ; agent introduit par *par*.
 
 **B. 2.** *Le BFEM **est préparé** par les élèves du collège.*
 Le COD *le BFEM* devient sujet (masculin singulier → *préparé* sans *-s*).
 
 **B. 3.** *Ce tableau **a été peint** par un artiste de Saint-Louis.*
-Ici l’auxiliaire reste *avoir* au passé composé + *été* + participe passé : c’est une passive au passé composé, formée avec l’auxiliaire *être* conjugué.
+Le verbe actif est au passé composé (*a peint*) : à la passive, c’est *être* qui se met au passé composé (*a été*), suivi du participe passé *peint*, accordé avec *ce tableau* (masculin singulier).
 
 **C. 1.** *nous révisons* → mode **indicatif**, temps présent (le mode du réel).
 **C. 2.** *réussissiez* → mode **subjonctif**, présent (*je souhaite que* appelle le subjonctif).

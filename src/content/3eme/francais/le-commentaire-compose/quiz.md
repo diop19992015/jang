@@ -18,12 +18,12 @@ Quelle est la première chose à faire avant de rédiger un commentaire composé
 
 Combien de temps doit contenir l’introduction d’un commentaire composé ?
 
-- [ ] Deux : la citation et le résumé du texte
-- [x] Quatre : contextualisation, citation, problématique et annonce du plan
+- [ ] Deux : une citation et le résumé du texte
+- [x] Quatre : contextualisation, présentation du texte, problématique et annonce du plan
 - [ ] Trois : auteur, époque et thème
 - [ ] Une seule : la problématique
 
-> L’introduction suit l’ordre fixe : on situe l’auteur et l’œuvre, on cite le début de l’extrait, on pose la problématique, puis on annonce les axes (« Nous étudierons d’abord… puis… »).
+> L’introduction suit l’ordre fixe : on situe l’auteur et l’œuvre, on présente l’idée générale de l’extrait, on pose la problématique, puis on annonce les axes (« Nous étudierons d’abord… puis… »).
 
 ## Question
 
@@ -129,7 +129,7 @@ Quelle tonalité se moque des défauts d'une personne ou de la société pour le
 Que doit contenir la contextualisation au début de l'introduction ?
 
 - [ ] Le plan détaillé.
-- [x] L'auteur, l'œuvre, l'époque et le sujet de l'extrait.
+- [x] L'auteur, l'œuvre et l'époque de l'extrait.
 - [ ] Une opinion personnelle sur l'auteur.
 - [ ] Toutes les citations du texte.
 
@@ -178,3 +178,47 @@ Que signifie « analyser un procédé » ?
 - [ ] Le souligner en rouge.
 
 > Exemple : « L'anaphore de "Femme nue" insiste sur l'admiration du poète pour la femme africaine. »
+
+## Question
+
+Dans « sans hâte, sans un mot », quel procédé reconnaît-on ?
+
+- [ ] Une métaphore
+- [x] La répétition de *sans* en tête de deux groupes juxtaposés (anaphore)
+- [ ] Une hyperbole
+- [ ] Une litote
+
+> Le mot *sans* revient au début de chaque groupe : cette anaphore crée un rythme bref et insiste sur le silence et le calme du personnage.
+
+## Question
+
+Que contient d'habitude l'Axe I d'un commentaire composé ?
+
+- [ ] Uniquement la biographie de l'auteur.
+- [x] Ce que le texte dit : son thème, ses idées, ses mouvements.
+- [ ] La liste des fautes de l'auteur.
+- [ ] La conclusion du commentaire.
+
+> L'Axe I analyse le **contenu** (thème, idées, progression) ; l'Axe II analyse l'**écriture** (procédés, lexique, ton).
+
+## Question
+
+Qu'est-ce que l'ouverture, à la fin de la conclusion ?
+
+- [ ] Une nouvelle analyse détaillée d'un passage du texte.
+- [x] Un élargissement vers une autre œuvre, un autre auteur ou l'actualité du thème.
+- [ ] La répétition de la problématique.
+- [ ] La citation complète du texte.
+
+> L'ouverture rapproche le texte d'une œuvre voisine ou d'une question plus large, **sans** la développer.
+
+## Question
+
+Dans « Les mots de la vieille femme montaient comme des étincelles », quel est l'effet de la comparaison ?
+
+- [ ] Elle montre que la vieille femme a peur du feu.
+- [x] Elle rend les paroles lumineuses et précieuses dans la nuit.
+- [ ] Elle exprime une critique de la vieille femme.
+- [ ] Elle n'a aucun effet particulier.
+
+> Les étincelles brillent dans l'obscurité : la comparaison suggère que les mots de l'aïeule éclairent et réchauffent ceux qui l'écoutent.

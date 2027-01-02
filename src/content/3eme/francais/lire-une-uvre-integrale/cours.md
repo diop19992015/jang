@@ -57,13 +57,13 @@ Trois raisons de lire en entier :
 | Date de publication | **1979**, à **Dakar** (Nouvelles Éditions Africaines) |
 | Genre | **Roman épistolaire** (le roman entier est une lettre) |
 | Distinction | **Prix Noma 1980** (Foire du livre de Francfort) |
-| Traductions | plus de 20 langues : anglais en 1981 (*So Long a Letter*), wolof en 2016 (*Bataaxal bu gudde nii*) |
-| Autre œuvre de l’auteure | *Un chant écarlate* (1981) |
-| Aujourd’hui | inscrit au programme du collège et de l’université au Sénégal ; adapté au cinéma par Angèle Diabang (2025) |
+| Traductions | plus de vingt langues, dont l’anglais dès 1981 (*So Long a Letter*) |
+| Autre œuvre de l’auteure | *Un chant écarlate* (1981, publié après sa mort) |
+| Aujourd’hui | étudié au collège, au lycée et à l’université au Sénégal et dans toute l’Afrique francophone |
 :::
 
 :::remarque Pourquoi cette œuvre est-elle importante ?
-C’est le premier roman d’une Sénégalaise publié en 1979 : il donne la parole à une femme, Ramatoulaye, sur le mariage, la polygamie et l’éducation. Il a été traduit dans le monde entier et reste l’une des œuvres africaines les plus étudiées.
+C’est l’un des premiers romans écrits par une femme africaine à connaître un succès mondial : il donne la parole à une femme, Ramatoulaye, sur le mariage, la polygamie et l’éducation. Il a été traduit dans le monde entier et reste l’une des œuvres africaines les plus étudiées.
 :::
 
 ### La structure : un roman qui est une lettre
@@ -83,22 +83,22 @@ Le roman s’ouvre à **Dakar**, après la mort de Modou Fall : Ramatoulaye vit 
 4. Note que le récit est à la **première personne** (« je, me, moi ») : tout passe par la sensibilité de la narratrice.
 :::
 
-La lettre s’organise en **chapitres numérotés en chiffres romains**, où les souvenirs s’enchaînent librement : la mort de Modou, le mariage, la naissance des enfants, la trahison, l’avenir.
+La lettre s’organise en **courts chapitres numérotés**, où les souvenirs s’enchaînent librement : la mort de Modou, le mariage, la naissance des enfants, la trahison, l’avenir.
 
 ### Les personnages
 
 :::formule Les personnages principaux
 | Personnage | Rôle dans l’histoire |
 | --- | --- |
-| **Ramatoulaye Fall** | narratrice, enseignante, veuve de Modou ; mère qui élève seule ses enfants |
-| **Modou Fall** | mari de Ramatoulaye ; le roman commence à sa mort ; il a pris une seconde épouse |
+| **Ramatoulaye Fall** | narratrice, institutrice, veuve de Modou ; mère de douze enfants qu’elle élève seule après l’abandon de son mari |
+| **Modou Fall** | mari de Ramatoulaye ; le roman commence à sa mort ; des années plus tôt, il a épousé Binetou et abandonné sa première famille |
 | **Binetou** | seconde épouse de Modou, jeune fille qui était l’amie de sa fille Daba |
 | **Aïssatou Bâ** | meilleure amie d’enfance de Ramatoulaye, destinataire de la lettre, partie aux États-Unis |
-| **Mawdo Bâ** | mari d’Aïssatou : il a pris une seconde épouse (« la petite Nabou ») choisi par sa famille |
-| **Nabou** | mère de Mawdo Bâ, qui impose la seconde épouse à son fils |
+| **Mawdo Bâ** | médecin, mari d’Aïssatou : il prend une seconde épouse, la petite Nabou, choisie par sa mère |
+| **Tante Nabou** | mère de Mawdo Bâ, qui refuse Aïssatou (fille de bijoutier) et impose à son fils sa nièce, la petite Nabou |
 | **Tamsir** | frère de Modou : il propose le mariage à Ramatoulaye après la mort de son frère |
-| **Daouda Dieng** | ancien ami de Ramatoulaye qui la demande en mariage, avec tact |
-| **Daba** | fille aînée de Ramatoulaye ; elle encourage sa mère à faire valoir ses droits |
+| **Daouda Dieng** | ancien prétendant de Ramatoulaye, devenu député, qui la demande en mariage ; elle refuse, faute d’amour |
+| **Daba** | fille aînée de Ramatoulaye ; elle pousse sa mère à rompre avec Modou et vit un mariage d’égal à égal |
 :::
 
 :::erreur Ne pas confondre les deux couples
@@ -145,7 +145,7 @@ Donner son avis, ce n’est pas dire « j’ai aimé » ou « je n’ai pas aim�
 :::piege Les pièges de la question d’avis
 - **Résumer au lieu de donner un avis** : raconter l’histoire ne prouve rien ; il faut dire ce que tu **penses**.
 - **Avis sans preuve** : chaque opinion doit être suivie d’un exemple du livre.
-- **Nier l’auteur** : ne dis pas « Mariama Bâ est mal écrivain » ; parle de son **œuvre** ou de son **style**.
+- **Attaquer l’auteure** : ne juge pas la personne de Mariama Bâ ; parle de son **œuvre** ou de son **style**.
 - **Oublier la nuance** : un avis nuancé (« j’aime… malgré… ») montre que tu as compris que toute œuvre a des qualités et des défauts.
 :::
 

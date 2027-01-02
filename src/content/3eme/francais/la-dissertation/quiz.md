@@ -178,3 +178,47 @@ Que signifie « définir les mots-clés » dans l'introduction ?
 - [ ] Citer un auteur au hasard.
 
 > Bien définir les termes évite le hors-sujet et prépare la problématique.
+
+## Question
+
+Quel est le rôle d'une transition entre deux parties du développement ?
+
+- [ ] Donner un nouvel exemple.
+- [x] Résumer la partie qui s'achève et annoncer la suivante.
+- [ ] Répéter le sujet mot pour mot.
+- [ ] Conclure définitivement le devoir.
+
+> La transition fait le lien : *Si la vérité fonde la confiance, elle n'est pourtant pas toujours utile.* Le correcteur suit ainsi la progression du raisonnement.
+
+## Question
+
+Dans le sujet « Le travail est-il la clé du succès ? », quel mot invite surtout à nuancer ?
+
+- [ ] *travail*
+- [x] *la* (dans *la clé*), qui fait du travail la clé unique
+- [ ] *succès*
+- [ ] *est-il*
+
+> L'article défini *la* suggère que le travail serait la **seule** clé du succès. La discussion montrera qu'il compte beaucoup, mais que d'autres facteurs interviennent (talent, chance, opportunités).
+
+## Question
+
+Quelle phrase est une bonne annonce de plan ?
+
+- [ ] « Je vais parler de la vérité. »
+- [x] « Nous verrons d'abord que la vérité fonde la confiance, puis qu'elle peut blesser, avant de montrer qu'elle doit être dite avec tact. »
+- [ ] « La vérité, c'est important. »
+- [ ] « Voici mon avis sur la question. »
+
+> Une annonce de plan présente clairement chaque partie, dans l'ordre, avec des connecteurs (*d'abord, puis, enfin*).
+
+## Question
+
+Quelle différence y a-t-il entre la dissertation et le commentaire de texte ?
+
+- [ ] Il n'y en a aucune.
+- [ ] La dissertation explique un texte ligne à ligne.
+- [x] La dissertation répond à une question par un raisonnement personnel ; le commentaire analyse un texte donné.
+- [ ] Le commentaire ne demande pas de plan.
+
+> Dans la dissertation, tu **raisonnes** sur un sujet avec tes propres arguments et exemples ; dans le commentaire, tu **analyses** un texte (idées, procédés d'écriture) selon un plan.

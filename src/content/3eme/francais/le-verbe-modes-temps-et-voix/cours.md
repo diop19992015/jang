@@ -19,17 +19,21 @@ La conjugaison tombe presque chaque année au BFEM : « Conjugue le verbe à tel
 
 Un **verbe conjugué** exprime une action ou un état, avec une **personne**, un **temps** et un **mode**.
 
-Les cinq modes sont :
+On distingue les **modes personnels**, qui se conjuguent avec des personnes :
 
 - l’**indicatif** : le mode du réel, ce qui se passe ou s’est passé ;
 - le **subjonctif** : le mode du désir, du doute, de la nécessité ;
-- le **conditionnel** : le mode de l’hypothèse et de la politesse ;
+- le **conditionnel** : le mode de l’hypothèse et de la politesse (certaines grammaires le rangent dans l’indicatif) ;
 - l’**impératif** : le mode de l’ordre (*Révise ta leçon !*) ;
-- l’**infinitif** : le mode non conjugué (*lire*, *chanter*).
+
+et les **modes impersonnels**, qui ne varient pas en personne :
+
+- l’**infinitif** (*lire*, *chanter*) ;
+- le **participe** (*chantant*, *chanté*) et le **gérondif** (*en chantant*).
 
 :::formule Temps simples et temps composés
 - **Temps simples** : un seul mot (*il chante*, *il chantait*).
-- **Temps composés** : auxiliaire *avoir* ou *être* au présent + participe passé (*il a chanté*, *il est arrivé*).
+- **Temps composés** : auxiliaire *avoir* ou *être* conjugué à un temps simple + participe passé. Auxiliaire au présent → passé composé (*il a chanté*, *il est arrivé*) ; à l’imparfait → plus-que-parfait (*il avait chanté*) ; au futur → futur antérieur (*il aura chanté*) ; au passé simple → passé antérieur (*il eut chanté*).
 :::
 
 ## Les temps de l’indicatif
@@ -59,7 +63,7 @@ Les cinq modes sont :
 :::
 
 :::piege Le passé simple n’est pas réservé aux « vieux textes »
-Au BFEM, on te demande souvent de le reconnaître dans un conte ou une légende. Retiens ses terminaisons : *-ai, -as, -a, -âmes, -âtes, -èrent* (*je chantai, ils chantèrent*).
+Au BFEM, on te demande souvent de le reconnaître dans un conte ou une légende. Retiens ses terminaisons : *-ai, -as, -a, -âmes, -âtes, -èrent* pour les verbes en *-er* (*je chantai, ils chantèrent*) ; *-is, -is, -it, -îmes, -îtes, -irent* pour la plupart des autres (*il finit, il prit, ils partirent*) ; *-us, -ut, -urent* pour quelques-uns (*il courut, ils purent*).
 :::
 
 ## Le subjonctif
@@ -116,8 +120,11 @@ Le conditionnel exprime une **hypothèse**, une **politesse** ou une information
 :::
 
 :::erreur « Si » n’est jamais suivi du conditionnel
-- *Si + imparfait → conditionnel présent* : *Si tu révises, tu réussiras* (présent, cas général) ; *Si j’avais le temps, je réviserais.*
-- *Si + plus-que-parfait → conditionnel passé* : *S’il avait révisé, il aurait réussi.*
+- *Si + présent → futur* (condition réalisable) : *Si tu révises, tu réussiras.*
+- *Si + imparfait → conditionnel présent* (hypothèse) : *Si j’avais le temps, je réviserais.*
+- *Si + plus-que-parfait → conditionnel passé* (hypothèse sur le passé) : *S’il avait révisé, il aurait réussi.*
+
+On n’écrit jamais ~~*Si j’aurais*~~ ni ~~*Si tu réviserais*~~.
 :::
 
 ## La concordance des temps
@@ -130,16 +137,22 @@ La **concordance des temps** consiste à accorder le temps de la proposition sub
 3. Applique la table de concordance ci-dessous.
 :::
 
-:::formule Table de concordance
-| Temps de la principale | Subordonnée de temps (*quand, lorsque, dès que*) | Après *que* avec le subjonctif |
+:::formule Table de concordance (subordonnée complétive à l’indicatif)
+| Rapport avec la principale | Principale au présent | Principale au passé |
 | --- | --- | --- |
-| Présent ou futur | présent ou futur : *Quand il **arrive**, je pars. / Quand il **arrivera**, je partirai.* | subjonctif présent : *Je veux qu’il **vienne**.* |
-| Passé (imparfait, passé composé, passé simple) | imparfait ou plus-que-parfait : *Quand il **est arrivé**, je suis parti. / Quand il **arrivait**, je partais.* | subjonctif : *Je voulais qu’il **vienne**.* |
+| Action **simultanée** | *Je sais qu’il **est** malade.* (présent) | *Je savais qu’il **était** malade.* (imparfait) |
+| Action **antérieure** | *Je sais qu’il **a fini**.* (passé composé) | *Je savais qu’il **avait fini**.* (plus-que-parfait) |
+| Action **postérieure** | *Je sais qu’il **viendra**.* (futur) | *Je savais qu’il **viendrait**.* (conditionnel présent, « futur du passé ») |
+| Subjonctif après *que* | *Je veux qu’il **vienne**.* | *Je voulais qu’il **vienne**.* (subjonctif présent, à l’oral comme à l’écrit courant) |
 :::
 
 :::exemple Application
-« Quand le professeur **est entré**, les élèves **se sont levés**. »
-- Principale au passé composé → subordonnée au plus-que-parfait ou au passé composé selon l’antériorité : ici *est entré* précède *se sont levés*.
+« Le maître **annonce** que les résultats **seront** publiés demain. » → « Le maître **a annoncé** que les résultats **seraient** publiés le lendemain. »
+- Principale passée au passé composé → le futur *seront* devient le conditionnel *seraient* (action postérieure).
+:::
+
+:::remarque Subordonnée de temps
+Avec *quand, lorsque, dès que*, on garde le temps qui correspond au moment de chaque action : *Quand le professeur **est entré**, les élèves **se sont levés*** (deux actions passées qui se suivent). Pour insister sur l’antériorité dans un récit au passé simple : *Dès qu’il **eut fini**, il **partit**.*
 :::
 
 :::piege Après *parce que* et *puisque*, jamais de subjonctif
@@ -151,7 +164,7 @@ La **concordance des temps** consiste à accorder le temps de la proposition sub
 :::definition Les trois voix
 - **Voix active** : le sujet **fait** l’action. *Le maître corrige les copies.*
 - **Voix passive** : le sujet **subit** l’action. *Les copies sont corrigées par le maître.*
-- **Voix pronominale** : le sujet fait l’action **sur lui-même**. *Les élèves se réjouissent.*
+- **Voix pronominale** : le verbe est accompagné d’un pronom de la même personne que le sujet (*me, te, se, nous, vous*). Le sujet agit sur lui-même (*se laver*, sens **réfléchi**), les sujets agissent l’un sur l’autre (*se parler*, sens **réciproque**), ou le verbe n’existe qu’à cette forme (*se réjouir, s’évanouir*). *Les élèves se réjouissent.*
 :::
 
 :::formule Comparatif des trois voix
@@ -159,20 +172,20 @@ La **concordance des temps** consiste à accorder le temps de la proposition sub
 | --- | --- | --- |
 | Active | sujet + verbe + COD | *Fatou nourrit le chat.* |
 | Passive | COD de l’active + *être* + participe passé (+ *par / de* + agent) | *Le chat est nourri par Fatou.* |
-| Pronominale | sujet + *se* + verbe (+ auxiliaire *avoir* au composé) | *Elles se sont lavées.* |
+| Pronominale | sujet + *se* + verbe (auxiliaire **être** aux temps composés) | *Elles se sont lavées.* |
 :::
 
 :::methode Passer de l’active à la passive en trois étapes
 1. Le **COD** de l’active devient le **sujet** de la passive.
 2. Le verbe devient *être* au même temps + **participe passé**.
-3. L’agent se place après ***par*** (personne, animal) ou ***de*** (chose, abstraction).
+3. L’agent se place après ***par*** en général ; après ***de*** avec certains verbes de sentiment ou de description (*aimé **de** tous*, *couvert **de** neige*).
 :::
 
 :::exemple Transformation complète
 - Active : *Le maître corrige les copies.*
   → Passive : *Les copies **sont corrigées** par le maître.*
-- Active : *On construit une nouvelle école à Sindjia.*
-  → Passive : *Une nouvelle école **est construite** à Sindjia.* (agent omis, inutile)
+- Active : *On construit une nouvelle école à Sindia.*
+  → Passive : *Une nouvelle école **est construite** à Sindia.* (agent omis : *on* ne devient pas complément d’agent)
 
 Le participe passé de la passive s’accorde avec le nouveau sujet : *les copies → corrigées*, *une nouvelle école → construite*.
 :::
@@ -181,6 +194,7 @@ Le participe passé de la passive s’accorde avec le nouveau sujet : *les copie
 1. Oublier l’accord du participe passé à la voix passive : *Les copies sont corrigé**es***.
 2. Confondre les voix : à la pronominale, le sujet fait l’action sur lui-même (*se laver*), à la passive, il la subit.
 3. Placer *par* devant un agent qui n’en est pas un : *La lettre est écrite **par** du papier* → *est écrite **sur** du papier*.
+4. Employer *avoir* à la pronominale : ~~*elles s’ont lavées*~~ → *elles **se sont** lavées* (auxiliaire *être*).
 :::
 
 ## Ce qu’il faut retenir
@@ -188,5 +202,5 @@ Le participe passé de la passive s’accorde avec le nouveau sujet : *les copie
 - L’**indicatif** a 4 temps simples et 4 temps composés : le choix dépend du rapport entre les actions et de la nature du récit.
 - Le **subjonctif** s’emploie après la volonté, le doute, la négation et les conjonctions *pour que, avant que, bien que*.
 - Le **conditionnel** exprime l’hypothèse, la politesse et l’information non confirmée ; après *si*, on ne met **jamais** de conditionnel dans la protase.
-- La **concordance des temps** relie principale et subordonnée : présent/futur d’un côté, passé de l’autre.
+- La **concordance des temps** : si la principale passe au passé, le présent de la subordonnée devient imparfait, le passé composé devient plus-que-parfait, le futur devient conditionnel présent (*Il dit qu’il viendra* → *Il a dit qu’il viendrait*).
 - À la **voix passive**, le COD devient sujet + *être* + participe passé accordé, avec *par* ou *de* pour l’agent.

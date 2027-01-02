@@ -93,7 +93,7 @@ Dans « Je reste à la maison parce qu'il pleut », quelle circonstance exprime 
 
 ## Question
 
-Dans « Il travaille pour qu'il réussisse », quelle circonstance exprime la subordonnée ?
+Dans « Il travaille pour que ses parents soient fiers de lui », quelle circonstance exprime la subordonnée ?
 
 - [ ] La cause
 - [ ] La concession
@@ -178,3 +178,47 @@ Dans « Quand la cloche sonne, les élèves sortent », quelle est la propositio
 - [ ] Quand
 
 > La principale peut exister seule ; *quand la cloche sonne* est une subordonnée de temps qui en dépend.
+
+## Question
+
+Dans « Je reste à la maison, car il pleut », comment la deuxième proposition est-elle reliée à la première ?
+
+- [ ] Elle est subordonnée circonstancielle de cause.
+- [x] Elle est coordonnée par la conjonction *car*.
+- [ ] Elle est juxtaposée.
+- [ ] Elle est relative.
+
+> *Car* est une **conjonction de coordination** (*mais, ou, et, donc, or, ni, car*) : les deux propositions sont indépendantes et coordonnées, même si *car* exprime la cause. Seul *parce que* introduirait une subordonnée.
+
+## Question
+
+Quelle est la fonction de *à sa grand-mère* dans « Aminata offre un cadeau à sa grand-mère » ?
+
+- [ ] Complément d'objet direct
+- [ ] Complément circonstanciel de lieu
+- [x] Complément d'objet second (COS)
+- [ ] Complément du nom
+
+> Le verbe a déjà un COD (*un cadeau*) ; *à sa grand-mère* répond à « à qui ? » et complète le verbe par une préposition : c'est le **complément d'objet second**.
+
+## Question
+
+Combien de propositions contient la phrase « Elle travaille dur pour réussir son examen » ?
+
+- [x] Une seule
+- [ ] Deux
+- [ ] Trois
+- [ ] Aucune
+
+> Il n'y a qu'un verbe conjugué (*travaille*) : *pour réussir* est un groupe à l'infinitif, complément circonstanciel de but, et non une proposition.
+
+## Question
+
+Dans « Je me demande pourquoi il est parti », quelle est la nature de *pourquoi il est parti* ?
+
+- [ ] Une subordonnée relative
+- [ ] Une subordonnée circonstancielle de cause
+- [x] Une subordonnée interrogative indirecte (complétive)
+- [ ] Une proposition coordonnée
+
+> La proposition est COD du verbe *demande* (je me demande quoi ?) et introduite par le mot interrogatif *pourquoi* : c'est une **interrogative indirecte**, de la famille des complétives.

@@ -7,24 +7,24 @@
 | Publication | 1979, Dakar, Nouvelles Éditions Africaines |
 | Genre | Roman épistolaire |
 | Distinction | Prix Noma 1980 |
-| Traductions | anglais (1981, *So Long a Letter*), wolof (2016, *Bataaxal bu gudde nii*), plus de 20 langues |
-| Autre œuvre | *Un chant écarlate* (1981) |
+| Traductions | plus de vingt langues, dont l’anglais (1981, *So Long a Letter*) |
+| Autre œuvre | *Un chant écarlate* (1981, posthume) |
 | Cadre | Dakar, pendant le deuil de veuve de Ramatoulaye |
 
 ## Les personnages et leurs liens
 
 | Personnage | Lien |
 | --- | --- |
-| Ramatoulaye Fall | narratrice, enseignante, veuve de Modou |
+| Ramatoulaye Fall | narratrice, institutrice, veuve de Modou |
 | Modou Fall | mari de Ramatoulaye, mort au début du roman |
 | Binetou | seconde épouse de Modou, amie de Daba |
 | Daba | fille aînée de Ramatoulaye |
 | Aïssatou Bâ | meilleure amie de Ramatoulaye, destinataire de la lettre |
 | Mawdo Bâ | mari d’Aïssatou |
-| Nabou | mère de Mawdo, impose la seconde épouse |
-| la petite Nabou | seconde épouse de Mawdo |
+| Tante Nabou | mère de Mawdo, impose la seconde épouse |
+| la petite Nabou | nièce de Tante Nabou, seconde épouse de Mawdo |
 | Tamsir | frère de Modou, demande Ramatoulaye en mariage |
-| Daouda Dieng | ami qui demande Ramatoulaye en mariage, avec tact |
+| Daouda Dieng | ancien prétendant, député, qui demande Ramatoulaye en mariage |
 
 :::formule À retenir par cœur
 $$

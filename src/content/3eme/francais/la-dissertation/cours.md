@@ -11,7 +11,7 @@ objectifs:
 ---
 
 :::remarque À quoi ça sert au BFEM ?
-La dissertation est le sujet reine du BFEM de français : elle apparaît presque toujours, souvent sous forme d’une question du type « Faut-il toujours dire la vérité ? ». Elle est notée sur 10 ou 12 et fait la différence entre une mention et une mention bien. Une dissertation bien construite (analyse, plan en 2 ou 3 parties, intro et conclusion) vaut des points même si le style n’est pas parfait.
+À l’épreuve de rédaction du BFEM, la dissertation figure parmi les sujets proposés au choix, à côté du résumé suivi d’une discussion et du commentaire de texte. Elle se présente souvent sous forme d’une question du type « Faut-il toujours dire la vérité ? ». Une dissertation bien construite (analyse, plan en 2 ou 3 parties, introduction et conclusion) rapporte des points même si le style n’est pas parfait : c’est la méthode qui est d’abord évaluée.
 :::
 
 ## Qu’est-ce qu’une dissertation ?
@@ -31,7 +31,7 @@ Les trois qualités attendues :
 ## Étape 1 : analyser le sujet
 
 :::methode L’analyse du sujet en cinq questions
-1. Quels sont les **mots-clés** du sujet ? (celles que tu définis dans l’introduction)
+1. Quels sont les **mots-clés** du sujet ? (ceux que tu définiras dans l’introduction)
 2. Le sujet est-il une **question** (oui/non), une **affirmation** (à discuter) ou un **thème** (à explorer) ?
 3. Le sujet comporte-t-il un **piège** ? (un mot absolu : *toujours, jamais, tous, aucun, seulement*)
 4. À quelle **notion** renvoie-t-il ? (la vérité, la liberté, le travail, l’amitié, la famille…)
@@ -46,7 +46,7 @@ Les trois qualités attendues :
 :::
 
 :::piege Les pièges de l’analyse
-- Répondre à un autre sujet : si on te demande « Faut-il toujours dire la vérité ? », ne traite pas « Le mensonge est-il toujours mal » sans y être autorisé : c’est le même, mais restez sur les mots du sujet.
+- Glisser vers un sujet voisin : « Faut-il toujours dire la vérité ? » ne demande pas « Le mensonge est-il un péché ? ». Reste sur les mots exacts du sujet et reviens-y à chaque partie.
 - Oublier le mot-clé *toujours* : c’est lui qui fait la nuance, donc les points.
 - Traiter un thème vague sans question : commence par transformer le thème en question (« L’amitié est-elle importante dans la vie ? »).
 :::
@@ -82,7 +82,7 @@ Les trois qualités attendues :
 
 :::formule Quand choisir 2 ou 3 parties ?
 - Sujet simple, deux positions claires → **2 parties**.
-- Sujet avec un mot absolu (*toujours, jamais, tous*) ou une question délicate → **3 parties** : la nuance du troisième groupe fait la différence à la mention.
+- Sujet avec un mot absolu (*toujours, jamais, tous*) ou une question délicate → **3 parties** : la nuance apportée par la troisième partie valorise la copie.
 :::
 
 :::methode Construire le plan en six lignes
@@ -130,13 +130,14 @@ Les trois qualités attendues :
 2. Chaque idée est **justifiée** : *car, en effet, parce que*.
 3. Chaque groupe d’arguments contient **au moins un exemple** concret.
 4. Utilise les **connecteurs** pour guider le lecteur.
-5. Enchaîne les parties : *Toutefois, cependant, néanmoins, en revanche*.
+5. Enchaîne les parties par une **transition** : une phrase qui résume la partie finie et annonce la suivante (*Si la vérité fonde la confiance, elle n’est pourtant pas toujours utile.*).
 :::
 
 :::formule Les connecteurs indispensables
 | Fonction | Connecteurs |
 | --- | --- |
 | Annoncer | *d’abord, ensuite, enfin, dans un premier temps* |
+| Ajouter | *de plus, en outre, par ailleurs* |
 | Expliquer | *car, parce que, en effet, puisque* |
 | Exemplifier | *par exemple, ainsi, comme, notamment* |
 | Opposer | *mais, cependant, toutefois, néanmoins, en revanche, au contraire* |
@@ -145,7 +146,7 @@ Les trois qualités attendues :
 
 ### La conclusion-type
 
-:::formule Les quatre mouvements de la conclusion
+:::formule Les trois mouvements de la conclusion
 1. **Bilan** : *En somme, au total…* — rappeler ta réponse en deux phrases.
 2. **Réponse claire** à la question du sujet (oui, non, ou « cela dépend »).
 3. **Ouverture** : une question ou un fait qui élargit le débat.
@@ -177,7 +178,7 @@ Les trois qualités attendues :
 
 - La dissertation suit **quatre temps** : analyser le sujet → chercher les idées → construire le plan → rédiger.
 - L’analyse repère les **mots-clés** et le **piège** (souvent un absolu : *toujours, jamais*).
-- Le plan fait **2 parties** (thèse / antithèse) ou **3 parties** (thèse / antithèse / synthèse).
+- Le plan fait **2 parties** (thèse / antithèse) ou **3 parties** (thèse / antithèse / synthèse) ; on passe d’une partie à l’autre par une **transition** (*Toutefois, si…, il faut reconnaître que…*).
 - Chaque partie contient **au moins deux idées**, justifiées et illustrées par un **exemple**.
 - L’intro suit le schéma **accroche → définition → problématique → annonce** ; la conclusion, **bilan → réponse → ouverture**.
 - Les connecteurs (*car, cependant, par exemple, donc*) sont les fils conducteurs du correcteur.

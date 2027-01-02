@@ -43,18 +43,18 @@ Rédige trois phrases : ton opinion, une preuve tirée du livre, une nuance.
 **B. Le résumé en cinq lignes (modèle)**
 
 Le roman s’ouvre à Dakar, où Ramatoulaye vit son deuil de veuve après la mort de son
-mari Modou. Elle découvre que Modou avait pris une seconde épouse, Binetou, sans
-l’en informer. Pendant son deuil, elle écrit à son amie Aïssatou, elle-même
-divorcée après le remariage de Mawdo. Elle raconte son mariage, ses enfants et
-sa colère. Elle refuse de se remarier et décide de se battre pour son avenir et
-celui de ses enfants.
+mari Modou. Pendant ce deuil, elle écrit à son amie Aïssatou, elle-même
+divorcée après le second mariage de Mawdo. Elle lui rappelle comment Modou, des
+années plus tôt, a épousé Binetou, une amie de leur fille Daba, puis l’a abandonnée
+avec leurs enfants. Elle refuse ensuite de se remarier avec Tamsir puis avec Daouda
+Dieng, et décide de se battre pour son avenir et celui de ses enfants.
 
 **C. Les personnages (modèle)**
 
 - **Ramatoulaye** : enseignante, narratrice, veuve de Modou, mère de famille.
 - **Modou Fall** : son mari, mort au début du roman, qui avait pris Binetou.
 - **Aïssatou** : meilleure amie de Ramatoulaye, destinataire de la lettre, partie aux États-Unis après son divorce d’avec Mawdo.
-- **Daba** : fille aînée de Ramatoulaye, qui encourage sa mère à faire valoir ses droits.
+- **Daba** : fille aînée de Ramatoulaye, qui pousse sa mère à rompre avec Modou.
 
 **D. Ton avis (modèle)**
 

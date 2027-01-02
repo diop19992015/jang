@@ -64,8 +64,11 @@ Pour chaque mot d’une phrase, on pose deux questions :
 | Complément d’objet indirect (COI) | À qui ? De quoi ? | *Je pense **à toi*** |
 | Complément circonstanciel (CC) | Où ? Quand ? Comment ? Pourquoi ? | *Il arrive **demain*** |
 | Attribut du sujet | Le sujet est-il… ? | *Elle est **courageuse*** |
-| Complément du nom | Quel ? De qui ? | *la maison **du fermier*** |
-| Complément de l’adverbe | Jusqu’où ? Combien ? | *assez **près*** |
+| Complément d’objet second (COS) | À qui ? (avec un COD) | *Je donne un livre **à Awa*** |
+| Complément d’agent | Par qui ? (phrase passive) | *Le village a été fondé **par les ancêtres*** |
+| Complément du nom | Quel ? De qui ? De quoi ? | *la maison **du fermier*** |
+| Complément de l’adjectif | (fier) de qui ? de quoi ? | *fier **de son fils*** |
+| Complément de l’adverbe | (loin) de quoi ? | *loin **de Dakar*** |
 :::
 
 :::methode Trouver la fonction d’un mot
@@ -81,9 +84,9 @@ Pour chaque mot d’une phrase, on pose deux questions :
 - Verbe : *écrit*
 - GS : *Aminata* → sujet (nom propre)
 - COD : *une lettre* (Écrit-elle quoi ?) → groupe nominal
-- COI : *à sa cousine* (À qui ?) → complément circonstanciel introduit par la préposition *à*
+- COS : *à sa cousine* (À qui ?) → complément d’objet second (un COI employé avec un COD), introduit par la préposition *à*
 
-On dit : *une lettre* est le COD, c’est-à-dire le complément qui complète le verbe directement, sans préposition.
+On dit : *une lettre* est le COD, c’est-à-dire le complément qui complète le verbe directement, sans préposition ; *à sa cousine* le complète indirectement, par une préposition. Ce n’est pas un complément circonstanciel : on ne peut ni le déplacer ni le supprimer sans changer le sens du verbe.
 :::
 
 ## Phrase simple et phrase complexe
@@ -113,13 +116,28 @@ Le nombre de verbes conjugués donne immédiatement le nombre de propositions.
 3. Si la phrase n’en a qu’une, elle est simple ; sinon, elle est complexe.
 :::
 
-## Les propositions indépendantes et dépendantes
+## Indépendante, principale, subordonnée
 
-- une proposition **indépendante** (ou principale) se suffit à elle-même ;
-- une proposition **dépendante** (ou subordonnée) dépend d’une autre proposition pour avoir un sens complet.
+- une proposition **indépendante** ne dépend d’aucune autre et n’a aucune proposition qui dépende d’elle : *Le vent souffle.* ;
+- une proposition **principale** a au moins une subordonnée qui dépend d’elle : ***Je sais** que tu réussiras.* ;
+- une proposition **subordonnée** dépend d’une autre proposition pour avoir un sens complet : *Je sais **que tu réussiras**.*
 
 :::remarque Reconnaître la subordonnée
-La proposition subordonnée est souvent introduite par un mot de liaison : *que*, *qui*, *où*, *parce que*, *quand*, *si*, *bien que*… Ce mot s’appelle la **conjonction de subordination** ou le **mot subordonnant**.
+La proposition subordonnée est introduite par un **mot subordonnant** : une **conjonction de subordination** (*que*, *parce que*, *quand*, *si*, *bien que*…), un **pronom relatif** (*qui*, *que*, *dont*, *où*) ou un **mot interrogatif** (*comment*, *pourquoi*, *si*…) dans une interrogative indirecte.
+:::
+
+## Juxtaposition, coordination, subordination
+
+:::formule Trois façons de relier des propositions
+| Lien | Outil | Exemple |
+| --- | --- | --- |
+| **Juxtaposition** | une virgule, un point-virgule, deux-points | *Il pleut, je reste chez moi.* |
+| **Coordination** | une conjonction de coordination (*mais, ou, et, donc, or, ni, car*) | *Il pleut, **donc** je reste chez moi.* |
+| **Subordination** | un mot subordonnant (*parce que, quand, qui, que*…) | *Je reste chez moi **parce qu’**il pleut.* |
+:::
+
+:::piege « Car » n’est pas « parce que »
+*Car* et *parce que* expriment tous deux la cause, mais *car* est une **conjonction de coordination** : *Je reste, **car** il pleut* contient deux propositions **indépendantes coordonnées**. Seul *parce que* introduit une **subordonnée** circonstancielle de cause.
 :::
 
 ## Les propositions subordonnées
@@ -149,18 +167,20 @@ Elle est introduite par une conjonction de subordination et exprime une circonst
 | --- | --- | --- |
 | De temps | *quand*, *lorsque*, *pendant que* | *Quand la cloche a sonné, nous sommes sortis.* |
 | De cause | *parce que*, *puisque*, *comme* | *Je reste parce qu’il pleut.* |
-| De conséquence | *si bien que*, *de sorte que* | *Il court si bien qu’il gagne.* |
+| De conséquence | *si bien que*, *de sorte que*, *si… que* | *Il a beaucoup couru, si bien qu’il est épuisé.* |
 | De but | *pour que*, *afin que* | *Je répète pour que tu comprennes.* |
-| De manière | *comme*, *de façon que* | *Fais comme moi.* |
+| De manière | *comme*, *de façon que* | *Fais comme je te l’ai montré.* |
 | De concession | *bien que*, *même si*, *quoique* | *Bien qu’il soit fatigué, il travaille.* |
 | De condition | *si*, *à condition que* | *Si tu révises, tu réussiras.* |
-| De lieu | *où*, *là où* | *C’est là où j’habite.* |
+| De lieu | *où*, *là où*, *partout où* | *Nous irons où tu voudras.* |
 :::
 
 :::erreur Les erreurs qui coûtent des points
 1. Compter les propositions en regardant les sujets : ce sont les **verbes conjugués** qui comptent.
 2. Confondre la subordonnée relative et la complétive : la relative complète un **nom**, la complétive complète un **verbe**.
 3. Oublier le subordonnant dans l’analyse : toujours citer le mot qui introduit la proposition.
+4. Prendre un groupe à l’infinitif pour une proposition : *pour réussir*, *afin de lire* ne contiennent pas de verbe conjugué ; ce sont des compléments, pas des subordonnées.
+5. Classer *car* parmi les subordonnants : c’est une conjonction de **coordination**.
 :::
 
 ## L’analyse logique d’une phrase
@@ -185,6 +205,7 @@ Elle est introduite par une conjonction de subordination et exprime une circonst
 
 - Une phrase simple a **un seul verbe conjugué** ; une phrase complexe en a plusieurs.
 - Chaque verbe conjugué ouvre une **proposition**.
-- La proposition subordonnée dépend d’une autre proposition et est introduite par un **subordonnant**.
+- La proposition subordonnée dépend d’une autre proposition et est introduite par un **subordonnant** ; la principale est celle dont elle dépend.
+- Les propositions peuvent être **juxtaposées** (virgule), **coordonnées** (*mais, ou, et, donc, or, ni, car*) ou **subordonnées**.
 - Les trois grandes familles de subordonnées : **relative**, **complétive**, **circonstancielle** (temps, cause, conséquence, but, concession, condition…).
 - Pour analyser : verbe → groupes → propositions → nature et fonction des mots.

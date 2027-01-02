@@ -100,7 +100,7 @@ Qui est Binetou ?
 - [ ] La mère de Mawdo Bâ.
 - [ ] La fille d'Aïssatou.
 
-> Le mariage de Modou avec une camarade de sa propre fille montre la brutalité de la polygamie pour Ramatoulaye.
+> Le mariage de Modou avec une amie de sa propre fille montre la brutalité de la polygamie pour Ramatoulaye.
 
 ## Question
 
@@ -178,3 +178,47 @@ Pour justifier un avis sur l'œuvre, que faut-il apporter ?
 - [ ] L'avis d'un ami.
 
 > Un avis convaincant s'appuie toujours sur des preuves tirées du texte.
+
+## Question
+
+Combien de temps dure la réclusion de veuve de Ramatoulaye ?
+
+- [ ] Une semaine
+- [ ] Quarante jours
+- [x] Quatre mois et dix jours
+- [ ] Un an
+
+> La veuve observe un deuil de **quatre mois et dix jours**, recluse chez elle : c'est pendant cette retraite qu'elle écrit sa lettre.
+
+## Question
+
+Qui impose la petite Nabou comme seconde épouse à Mawdo Bâ ?
+
+- [ ] Modou Fall
+- [x] Sa mère, Tante Nabou
+- [ ] Aïssatou
+- [ ] Daba
+
+> Tante Nabou n'a jamais accepté Aïssatou, fille de bijoutier ; elle élève sa nièce, la petite Nabou, puis la donne en mariage à son fils.
+
+## Question
+
+Qu'est-ce que le *mirasse* dans le roman ?
+
+- [ ] Une fête de mariage
+- [x] Le partage de l'héritage du défunt, qui révèle aussi ses secrets
+- [ ] Une prière du soir
+- [ ] Le nom de la maison de Ramatoulaye
+
+> Au moment du *mirasse*, on découvre les dettes et les dépenses de Modou pour sa seconde famille.
+
+## Question
+
+Pourquoi Ramatoulaye refuse-t-elle d'épouser Daouda Dieng ?
+
+- [ ] Parce qu'il est trop pauvre
+- [x] Parce qu'elle ne l'aime pas et refuse un mariage sans amour
+- [ ] Parce que sa famille le lui interdit
+- [ ] Parce qu'elle veut partir aux États-Unis
+
+> Ramatoulaye estime Daouda, mais elle ne l'aime pas : elle refuse de se marier sans amour, ce qui montre sa liberté nouvelle.

@@ -34,7 +34,7 @@ objectifs:
 
 :::formule Deux couples, deux réactions
 - **Ramatoulaye** épouse **Modou Fall** → Modou prend **Binetou** → Ramatoulaye **reste** et élève ses enfants.
-- **Aïssatou** épouse **Mawdo Bâ** → Mawdo épouse **la petite Nabou** (imposé par sa mère **Nabou**) → Aïssatou **demande le divorce**.
+- **Aïssatou** épouse **Mawdo Bâ** → Mawdo épouse **la petite Nabou** (imposée par sa mère, **Tante Nabou**) → Aïssatou **demande le divorce**.
 :::
 
 :::formule Les grands thèmes

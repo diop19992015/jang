@@ -20,7 +20,7 @@ Rédige une dissertation d’environ **200 à 250 mots**, en respectant la struc
 
 **Étape 1 — Analyse du sujet.**
 
-- Mots-clés : *faut-il* (question de devoir moral), *toujours* (absolu → piège), *dire la vérité* (nominalisation : dire vrai plutôt que mentir).
+- Mots-clés : *faut-il* (question de devoir moral), *toujours* (absolu → piège), *dire la vérité* (exprimer ce que l’on croit vrai, ne pas mentir).
 - Type : question fermée, réponse nuancée attendue.
 - Problématique : la vérité est-elle un devoir sans exception, ou la délicatesse autorise-t-elle certains silences ?
 - Plan retenu : **3 parties** (le mot *toujours* exige la synthèse).
@@ -43,7 +43,7 @@ Rédige une dissertation d’environ **200 à 250 mots**, en respectant la struc
 
 *Introduction.* Depuis toujours, on enseigne aux enfants qu’il ne faut pas mentir. Pourtant, la franchise brutale peut blesser ceux que l’on aime. Par vérité, on entend l’accord entre ce que l’on pense et ce que l’on dit. Dès lors, faut-il la dire en toutes circonstances, ou certaines situations autorisent-elles le silence ? Nous verrons d’abord que la vérité fonde la confiance, puis qu’elle n’est pas toujours nécessaire, avant de montrer qu’elle doit être dite avec tact.
 
-*Développement.* D’abord, la vérité est le fondement de la confiance. Un élève qui avoue avoir cassé la vitre de la classe est puni, mais il reste respecté de ses camarades. Au contraire, celui qui ment finit par ne plus être cru. Ensuite, toute vérité n’est pas utile. Dire à un ami qu’il a échoué sans le consoler fait double mal. Parfois, ta mère te cache une mauvaise nouvelle pour te protéger : ce silence est un acte d’amour. Enfin, la vérité se dit avec tact : au bon moment, avec les bons mots, et pour aider. L’objectif n’est pas de faire mal, mais de construire.
+*Développement.* D’abord, la vérité est le fondement de la confiance. Un élève qui avoue avoir cassé la vitre de la classe est puni, mais il reste respecté de ses camarades. Au contraire, celui qui ment finit par ne plus être cru. Ensuite, toute vérité n’est pas utile. Dire à un ami qu’il a échoué sans le consoler fait double mal. Parfois, ta mère te cache une mauvaise nouvelle pour te protéger : ce silence est un acte d’amour. Enfin, la vérité se dit avec tact : au bon moment, avec les bons mots, et pour aider. Ainsi, un médecin qui annonce une maladie grave choisit ses paroles et propose aussitôt un traitement. L’objectif n’est pas de faire mal, mais de construire.
 
 *Conclusion.* En somme, dire la vérité reste une règle d’or des relations humaines, car elle construit la confiance. Cependant, elle n’a de valeur que si elle est prononcée avec délicatesse. Dès lors, ne devrions-nous pas apprendre dès l’école à dire les vraies choses avec franchise et délicatesse ?
 

@@ -19,7 +19,7 @@
 | *Elle a mangé des mangues* | non | COD *des mangues* après le verbe |
 | *Les mangues qu’elle a mangées* | oui (*mangées*) | COD avant le verbe |
 | *Je les ai mangées* | oui | pronom COD *les* avant le verbe |
-| *J’en ai mangé trois* | non | *en* n’est jamais le COD complet |
+| *J’en ai mangé trois* | non | avec le COD *en*, le participe reste invariable |
 | *Il y a eu des incidents* | non | *il y a* est invariable |
 | *Les élèves sont sortis* | oui (*sortis*) | accord avec le sujet après *être* |
 | *Elles se sont réjouies* | oui | pronominal, COD = sujet |
@@ -34,11 +34,11 @@ Les participes employés seuls se comportent comme des adjectifs et s’accorden
 | Cas | Règle | Exemple |
 | --- | --- | --- |
 | Sujet + *et* | verbe au pluriel | *Aminata et Moussa **travaillent*** |
-| *ou*, *ni…ni* | accord avec le plus proche (pluriel si même nature) | *Ni le professeur ni les élèves n’**étaient** là* |
+| *ou*, *ni…ni* | pluriel le plus souvent ; singulier si un seul peut faire l’action | *Ni le professeur ni les élèves n’**étaient** là* |
 | *chacun, chaque, quelqu’un, personne, rien, un, on* | singulier | *Chacun **a** son cahier* |
 | *plusieurs, beaucoup de, la plupart, un certain nombre de* | pluriel | *Plusieurs élèves **ont** réussi* |
-| Attribut avec *être / devenir* | accord avec le sujet | *Elles sont devenu**es** professeures* |
-| Nom attribut après *être* | invariable | *Elle est devenue médecin* |
+| Adjectif attribut (*être / devenir*) | accord avec le sujet | *Elles sont devenu**es** célèbre**s*** |
+| Nom attribut | accord en nombre (et en genre s’il a un féminin) | *Elles sont devenues médecin**s*** |
 | Adjectif | genre + nombre | *de joli**es** filles*, *un petit garçon* |
 | Quantité avant un nom | déterminant invariable | *beaucoup de leçons*, *peu de temps* |
 | *ce qui / ce que* | *ce qui* = sujet, *ce que* = COD | *Ce qui **m’étonne**, c’est **ce que** tu dis* |
@@ -64,7 +64,8 @@ Sauf si les sujets désignent **une seule et même personne** : *Le directeur et
 | *détail, rail, éventail* | *détails, rails, éventails* | *-ail → -ails* |
 | *bijou, genou, chou, caillou, hibou, joujou* | *bijoux, genoux, choux, cailloux, hiboux, joujoux* | mots en *-ou → -oux* |
 | *clou, trou* | *clous, trous* | tous les autres mots en *-ou* prennent *-s* |
-| *après-midi* | *après-midi* | invariable |
+| *repas, voix, nez* | *repas, voix, nez* | noms en *-s, -x, -z* : invariables |
+| *œil, ciel* | *yeux, cieux* | pluriels particuliers |
 | *ciseaux, lunettes, vacances, funérailles* | — | toujours au pluriel |
 
 :::remarque Les quatre groupes à réciter
@@ -80,13 +81,13 @@ Sauf si les sujets désignent **une seule et même personne** : *Le directeur et
 | *et* | conjonction de coordination | *Fatou **et** Khady* |
 | *est* | verbe *être* | *Elle **est** arrivée* |
 | *ou* | conjonction de choix | *Mardi **ou** mercredi* |
-| *où* | pronom interrogatif (lieu, temps) | ***Où** es-tu ?* |
+| *où* | adverbe interrogatif ou pronom relatif (lieu, temps) | ***Où** es-tu ?* / *la ville **où** je vis* |
 | *son* | déterminant possessif | ***son** cahier* |
 | *sont* | verbe *être* | *ils **sont** là* |
 | *s’en* | pronom + en | *il **s’en** va* |
 | *ce* | déterminant démonstratif | ***ce** texte* |
 | *se* | pronom réfléchi | *il **se** repose* |
-| *leur* | déterminant singulier | ***leur** avis* |
+| *leur* | déterminant singulier, ou pronom invariable (= à eux) | ***leur** avis* / *je **leur** parle* |
 | *leurs* | déterminant pluriel | ***leurs** cahiers* |
 
 :::remarque Méthode de dictée

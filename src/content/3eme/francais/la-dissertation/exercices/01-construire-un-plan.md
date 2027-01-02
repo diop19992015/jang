@@ -21,7 +21,7 @@ On te donne ce sujet : **« Le travail est-il la clé du succès ? »**
 **1. Mots-clés et piège.**
 
 - Mots-clés : *le travail* (l’effort régulier, l’activité professionnelle ou scolaire), *clé du succès* (ce qui permet de réussir), *le succès* (atteindre ses objectifs, vivre bien).
-- Piège : la question *est-ce que* appelle une réponse nuancée : le travail aide beaucoup, mais il ne suffit pas toujours (il existe aussi le talent, les opportunités, la chance).
+- Piège : l’article défini dans ***la** clé* laisse entendre que le travail serait la clé **unique** du succès. Il faut donc nuancer : le travail aide beaucoup, mais il ne suffit pas toujours (il existe aussi le talent, les opportunités, la chance).
 
 **2. Idées relevées.**
 

@@ -10,7 +10,7 @@ indices:
 
 ## Énoncé
 
-Exercice tiré d’un sujet de BFEM (2 points par partie).
+Exercice composé à la manière d’un sujet de BFEM (2 points par partie).
 
 **Partie A.** Corrige les phrases suivantes. Souligne ce que tu corriges.
 
@@ -26,7 +26,7 @@ Exercice tiré d’un sujet de BFEM (2 points par partie).
 **Partie C.** Rédige (5 lignes maximum) un paragraphe dans lequel tu racontes
 la journée d’un élève de 3ème à Saint-Louis. Tu devras utiliser au moins :
 un accord du participe passé avec *avoir*, un accord avec *être*, et un pluriel
-en *-au* ou *-ou*.
+irrégulier en *-x* (*-aux*, *-eaux* ou *-oux*).
 
 ## Solution
 
@@ -40,8 +40,7 @@ en *-au* ou *-ou*.
    Sans ce COD devant, on écrirait invariablement *a acheté*.
 
 3. « Elles se sont **souvenues** de la date du BFEM. »
-   Verbe pronominal à sens passif (avec *être* + participe passé) → accord avec le sujet *elles* : *souvenues*.
-   Attention : avec un verbe pronominal sans COD personnel, l’accord se fait avec le sujet.
+   *Se souvenir* est un verbe **essentiellement pronominal** (il n’existe qu’à la forme pronominale) : le participe s’accorde avec le sujet *elles* → *souvenues*.
 
 4. Phrase déjà correcte : « Cette décision **a été prise** par le directeur. »
    Voix passive → le participe *prise* s’accorde avec le sujet *cette décision* (féminin singulier) et l’agent est introduit par *par*.
@@ -49,9 +48,9 @@ en *-au* ou *-ou*.
 
 **Partie B.**
 
-1. les bocaux (*-al → -aux*) — 2. les journaux (*-au → -eaux*) —
-3. les travaux (exception *-ail → -aux*) — 4. les menus (mot en *-ou* suivi d’une voyelle → *-s*) —
-5. les ciels (mot en *-el* : *-els*, sauf *ciel → ciels* et *vieil → vieux*).
+1. les bocaux (*-al → -aux*) — 2. les journaux (*-al → -aux*) —
+3. les travaux (exception *-ail → -aux*) — 4. les menus (pluriel régulier en *-s*) —
+5. les cieux (pluriel particulier ; *ciels* ne s’emploie que dans des sens techniques, par exemple les ciels d’un tableau).
 
 **Partie C.** Copie modèle :
 
@@ -60,8 +59,8 @@ nuit. Ses parents l’ont accompagnée jusqu’au collège. Les élèves sont en
 la salle en silence, et les cahiers ont été distribués par le surveillant. À midi,
 les bocaux des enfants étaient vides : tout le monde avait faim. »
 
-- accord avec *avoir* : *avait révisé*, *ont accompagné*, *avaient faim* (pas d’accord, le COD est après) ;
-- accord avec *être* : *s’est levée*, *sont entrés*, *étaient vides* ;
+- accord avec *avoir* : *l’ont accompagnée* → le COD *l’* (Aminata) est placé **avant** le verbe, d’où l’accord au féminin ; *avait révisé* reste invariable (pas de COD) ;
+- accord avec *être* : *s’est levée* (pronominal), *sont entrés*, *ont été distribués* (voix passive) ;
 - pluriel en *-aux* : *les bocaux*.
 
 :::remarque Barème indicatif

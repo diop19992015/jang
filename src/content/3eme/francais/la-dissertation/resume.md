@@ -22,7 +22,7 @@ objectifs:
 :::formule Plan en 2 ou 3 parties
 - **2 parties** : I. Thèse (oui) — II. Antithèse (non).
 - **3 parties** : I. Thèse — II. Antithèse — III. Synthèse (réponse nuancée).
-- Sujet avec un absolu (*toujours, jamais, tous*) → **3 parties obligatoires**.
+- Sujet avec un absolu (*toujours, jamais, tous*) → **3 parties fortement conseillées**, pour nuancer.
 :::
 
 :::formule Introduction-type en quatre mouvements
@@ -72,5 +72,6 @@ $$
 - **Problématique** : la question précise à laquelle la dissertation répond.
 - **Annonce de plan** : phrase qui annonce les parties dans l’introduction.
 - **Développement** : corps de la dissertation, organisé en paragraphes argumentés.
+- **Transition** : phrase qui fait le lien entre deux parties du développement.
 - **Connecteur** : mot qui guide le lecteur (*car, cependant, donc*).
-- **Ouverture** : dernière phrase qui élargit le débat sans poser de nouvelle question.
+- **Ouverture** : dernière phrase qui élargit le débat vers une question voisine, sans la traiter.

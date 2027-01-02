@@ -31,7 +31,7 @@ Quelle phrase est correctement conjuguée ?
 
 - [ ] Si tu réviserais davantage, tu réussirais.
 - [x] Si tu révisais davantage, tu réussirais.
-- [ ] Si tu révises davantage, tu réussis.
+- [ ] Si tu révisais davantage, tu réussiras.
 - [ ] Si tu auras révisé, tu réussiras.
 
 > Après *si*, on n’emploie jamais le conditionnel dans la première partie : *si + imparfait → conditionnel présent* (ou *si + plus-que-parfait → conditionnel passé*). *Si tu réviserais* est donc une faute classique.
@@ -178,3 +178,47 @@ Quelle est la terminaison du conditionnel présent à la 1re personne du pluriel
 - [ ] nous chantâmes
 
 > Conditionnel = base du futur (*chanter-*) + terminaisons de l'imparfait (*-ions*).
+
+## Question
+
+Transposez au passé : « Le maître dit que les résultats seront publiés demain. » → « Le maître a dit que les résultats ___ publiés le lendemain. »
+
+- [ ] seront
+- [ ] étaient
+- [x] seraient
+- [ ] soient
+
+> Concordance des temps : quand la principale passe au passé, le **futur** de la subordonnée devient un **conditionnel présent** (futur du passé) : *seraient*.
+
+## Question
+
+Quel auxiliaire emploie-t-on aux temps composés d'un verbe pronominal ?
+
+- [ ] avoir
+- [x] être
+- [ ] avoir ou être, au choix
+- [ ] aucun
+
+> Les verbes pronominaux se conjuguent toujours avec **être** : *elles se sont lavées*, *nous nous sommes levés*.
+
+## Question
+
+Dans « Le griot prit la parole et raconta la légende », à quel temps sont les verbes ?
+
+- [ ] Imparfait
+- [ ] Passé composé
+- [x] Passé simple
+- [ ] Plus-que-parfait
+
+> *Prit* (prendre) et *raconta* (raconter) sont au **passé simple**, le temps des actions de premier plan dans un récit écrit.
+
+## Question
+
+Complétez : « Bien qu'il ___ malade, il est venu à l'école. » (être)
+
+- [ ] est
+- [ ] était
+- [x] soit
+- [ ] serait
+
+> *Bien que* (concession) est toujours suivi du **subjonctif** : *bien qu'il soit malade*.

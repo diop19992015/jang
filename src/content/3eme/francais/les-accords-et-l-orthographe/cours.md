@@ -33,14 +33,14 @@ La dictée et les questions d’accord reviennent presque chaque année au BFEM 
 :::methode Vérifier un accord en trois questions
 1. Quel est l’auxiliaire : *être*, *avoir* ou un verbe pronominal ?
 2. S’il y a un COD, est-il **avant** ou **après** le verbe ?
-3. Accorde avec le sujet (*être*, pronominal) ou avec le COD (*avoir* + COD avant)… ou ne t’accorde **pas du tout** (avoir + COD après, COD *en* ou *y*, *il y a*).
+3. Accorde avec le sujet (*être*, pronominal) ou avec le COD (*avoir* + COD avant)… ou ne t’accorde **pas du tout** (avoir + COD après, pas de COD, COD *en*).
 :::
 
 :::exemple Les cas difficiles
 - COD **après** : *J’ai lu les trois livres* → pas d’accord (*lus* serait une faute).
 - COD **avant** : *Les trois livres que j’ai lu**s*** → accord avec *livres*.
-- Avec **en** : *Les galettes sénégalaises, j’en ai mangé trois* → invariable, *en* n’est jamais COD complet.
-- Avec **il y a** : *Il y a deux élèves absents* → toujours invariable, même au pluriel.
+- Avec **en** : *Les galettes sénégalaises, j’en ai mangé trois* → quand le COD est le pronom *en*, le participe reste invariable.
+- Avec **il y a** : *Il y a deux élèves absents*, *il y a eu des pluies* → l’expression reste au singulier, même devant un pluriel.
 - Participe employé **seul** (adjectif) : *un soldat **mort** au combat* → s’accorde comme un adjectif : *des soldats morts*.
 - Expressions administratives **invariables** : *ci-joint, vu, attendu, supposé, étant donné* : *Vous trouverez ci-joint le bulletin.*
 :::
@@ -58,13 +58,13 @@ La dictée et les questions d’accord reviennent presque chaque année au BFEM 
 | Cas | Règle | Exemple |
 | --- | --- | --- |
 | Sujet composé avec *et* | verbe au **pluriel** | *Aminata et Moussa arriv**ent**.* |
-| *ou*, *ni…ni* | verbe au singulier si les sujets sont de nature différente ; au pluriel si ce sont des personnes | *Ni le professeur ni les élèves n’**étaient** absents.* |
+| *ou*, *ni…ni* | pluriel le plus souvent ; singulier si un seul des sujets peut faire l’action | *Ni le professeur ni les élèves n’**étaient** absents.* / *Moussa ou Ali **sera** le délégué.* |
 | *chacun, chaque, quelqu’un, personne, rien, un, on* | verbe au **singulier** | *Chacun des élèves a **son** cahier.* |
 | *plusieurs, beaucoup de, la plupart, un certain nombre de* | verbe au **pluriel** | *Plusieurs élèves **ont** réussi.* |
-| Attribut avec un verbe d’état | s’accorde avec le **sujet** | *Elles sont devenu**es** professeures.* |
-| Nom attribut après *être* | **invariable** | *Elle est devenue médecin.* |
+| Adjectif attribut (verbe d’état) | s’accorde avec le **sujet** en genre et en nombre | *Elles sont devenu**es** célèbre**s**.* |
+| Nom attribut | s’accorde en **nombre** avec le sujet (et en genre s’il a un féminin) | *Elles sont devenues médecin**s**.* / *Elles sont professeur**es**.* |
 | Adjectif | s’accorde en genre et en nombre | *de joli**es** filles*, *un petit garçon* |
-| Après *beaucoup de, peu de, trop de* + nom | le déterminant reste **invariable** | *beaucoup de leçons* (et non *beaucoup des*) |
+| Après *beaucoup de, peu de, trop de* + nom | on emploie ***de***, et non *des* | *beaucoup de leçons* (et non *beaucoup des leçons*) |
 :::
 
 :::exemple Application
@@ -87,13 +87,14 @@ La dictée et les questions d’accord reviennent presque chaque année au BFEM 
 | *-eau, -au* → *-eaux, -aux* | tableau, tuyau | tableaux, tuyaux | *landau → landaus*, *sarrau → sarraus* |
 | *-eu* → *-eux* | cheveu, jeu, lieu | cheveux, jeux, lieux | *bleu → bleus*, *pneu → pneus* |
 | *-al* → *-aux* | cheval, journal | chevaux, journaux | *bal → bals*, *carnaval → carnavals*, *festival → festivals*, *chacal → chacals*, *récital → récitals*, *régal → régals* |
-| *-ail* → *-ails* | détail, éventail | détails, éventails | *travail → travaux*, *corail → coraux*, *émail → émaux* |
+| *-ail* → *-ails* | détail, éventail | détails, éventails | *travail → travaux*, *corail → coraux*, *émail → émaux*, *vitrail → vitraux*, *bail → baux* |
 | mots en *-ou* | bijou, genou, chou, caillou, hibou, joujou | bijoux, genoux, choux, cailloux, hiboux, joujoux | tous les autres : *clou → clous*, *trou → trous* |
-| mots invariables | après-midi | après-midi | aussi : *des ciseaux, des lunettes, des vacances, des funérailles* (toujours au pluriel) |
+| noms en *-s, -x, -z* | un repas, une voix, un nez | des repas, des voix, des nez | ils ne changent pas au pluriel |
+| cas particuliers | un œil, le ciel | des yeux, les cieux | *des ciseaux, des lunettes, des vacances, des funérailles* s’emploient toujours au pluriel |
 :::
 
 :::formule Les pluriels réguliers
-La plupart des noms prennent **-s** au pluriel (*un élève → des élèves*) ; ceux en *-eau, -au, -eu, -al, -ail* suivent le tableau ci-dessus. Les mots en *-eau* prennent aussi *-x* devant une voyelle : *le **beau** jour*, *les **beaux** jours*.
+La plupart des noms prennent **-s** au pluriel (*un élève → des élèves*) ; ceux en *-eau, -au, -eu, -al, -ail, -ou* suivent le tableau ci-dessus. Les adjectifs suivent les mêmes règles : *un **beau** jour → de **beaux** jours*, *un homme **loyal** → des hommes **loyaux***.
 :::
 
 ### Les homophones et les mots difficiles
@@ -103,10 +104,10 @@ La plupart des noms prennent **-s** au pluriel (*un élève → des élèves*) ;
 | --- | --- | --- |
 | **à / a** | *à* = préposition ; *a* = verbe *avoir* | *Il est **à** Thiès.* / *Il **a** son cahier.* |
 | **et / est** | *et* = liaison ; *est* = verbe *être* | *Toi **et** moi.* / *Elle **est** fatiguée.* |
-| **ou / où** | *ou* = alternation ; *où* = lieu ou temps | *Mardi **ou** mercredi ?* / ***Où** habites-tu ?* |
+| **ou / où** | *ou* = choix (on peut dire *ou bien*) ; *où* = lieu ou temps | *Mardi **ou** mercredi ?* / ***Où** habites-tu ?* |
 | **son / sont / s’en** | déterminant / verbe *être* / pronom | *son cahier* / *ils **sont** là* / *il **s’en** va* |
 | **ce / se** | déterminant démonstratif / pronom réfléchi | *ce livre* / *il **se** repose* |
-| **leur / leurs** | singulier / pluriel | *à **leur** avis* / ***leurs** cahiers* |
+| **leur / leurs** | déterminant singulier / pluriel ; *leur* pronom (= à eux) est **invariable** | *à **leur** avis* / ***leurs** cahiers* / *je **leur** parle* |
 :::
 
 :::erreur Les mots souvent mal écrits
@@ -120,7 +121,8 @@ La plupart des mots en *-al* prennent *-aux* (*journal → journaux*), mais cert
 ## Ce qu’il faut retenir
 
 - Le participe passé s’accorde avec le **sujet** après *être*, avec le **COD placé avant** après *avoir*, et avec le **sujet** aux verbes pronominaux (sauf COD personnel après).
-- *Il y a*, *en*, *y* et les expressions *ci-joint, vu, attendu* restent **invariables**.
+- *Il y a* reste au singulier ; le participe est invariable avec le COD *en* ; les expressions *ci-joint, vu, attendu* placées avant le nom restent **invariables**.
+- L’attribut (adjectif ou nom) s’accorde avec le sujet : *Elles sont devenues médecins*.
 - Sujet composé avec *et* → pluriel ; *chacun, personne, rien, on* → singulier ; *plusieurs, beaucoup de* → pluriel.
 - Les pluriels irréguliers : *-eau/-au → -eaux*, *-eu → -eux*, *-al → -aux*, *-ail → -ails*, les six mots en *-ou*.
 - Dans la dictée, traque d’abord les homophones : *à/a, et/est, ou/où, son/sont, ce/se, leur/leurs*.

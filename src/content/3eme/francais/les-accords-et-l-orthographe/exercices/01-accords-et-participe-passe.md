@@ -1,5 +1,5 @@
 ---
-titre: Accorder les participes passes et corriger les fautes
+titre: Accorder les participes passés et corriger les fautes
 difficulte: 1
 type: entrainement
 indices:
@@ -10,7 +10,7 @@ indices:
 
 ## Énoncé
 
-**A. Accorde les participes passé entre parenthèses.**
+**A. Conjugue au passé composé (ou au temps demandé par la phrase) et accorde les participes passés.**
 
 1. « Les filles du collège de Kaolack ___ (réussir) au BFEM. »
 2. « La lettre que tu m’as ___ (envoyer) est arrivée hier. »
@@ -49,7 +49,7 @@ Voix passive : participe passé accordé avec le sujet *cette belle peinture* (f
 
 **B. 1.** *Les élèves **sont arrivés** à l’heure.* → avec *être*, accord avec le sujet *les élèves* : *arrivés*.
 
-**B. 2.** *Fatou et Aminata **ont fini** leur dictée.* → sujet composé avec *et* : verbe au pluriel *ont*, et *fini* sans accord (COD *sa dictée* est après).
+**B. 2.** *Fatou et Aminata **ont fini** leur dictée.* → sujet composé avec *et* : verbe au pluriel *ont* ; *fini* reste sans accord (le COD *leur dictée* est après) ; et le possessif *sa* devient *leur* pour renvoyer aux deux filles.
 
 **B. 3.** Phrase correcte, aucune faute : *il y a eu* est invariable, même au pluriel.
 
@@ -57,7 +57,7 @@ Voix passive : participe passé accordé avec le sujet *cette belle peinture* (f
 
 **B. 5.** *Les fleurs sont **écloses** sous le soleil.* → avec *être*, accord avec *les fleurs* : *écloses* (féminin pluriel).
 
-**C. 1.** les journaux (*-au → -eaux*) — **2.** les chevaux (*-al → -aux*) — **3.** les bijoux (mot en *-ou*) — **4.** les festivals (exception en *-s*) — **5.** les travaux (exception *-ail → -aux*) — **6.** les détails (*-ail → -ails*) — **7.** les clous (tous les autres mots en *-ou* prennent *-s*) — **8.** l’après-midi (invariable).
+**C. 1.** les journaux (*-al → -aux*) — **2.** les chevaux (*-al → -aux*) — **3.** les bijoux (mot en *-ou*) — **4.** les festivals (exception en *-s*) — **5.** les travaux (exception *-ail → -aux*) — **6.** les détails (*-ail → -ails*) — **7.** les clous (tous les autres mots en *-ou* prennent *-s*) — **8.** les après-midi (invariable ; l’orthographe rectifiée accepte aussi *les après-midis*).
 
 :::remarque Vérification
 Relis tes phrases en marquant d’un trait les participes : un participe s’accorde toujours avec un mot précis (sujet ou COD avant). S’il n’y a aucun mot pour s’accorder, il reste invariable.

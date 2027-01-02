@@ -27,6 +27,12 @@ objectifs:
 Proposition dépendante d’une autre, introduite par un subordonnant : *que, qui, dont, où, quand, parce que, si, bien que, pour que*…
 :::
 
+:::formule Juxtaposition, coordination, subordination
+- **Juxtaposées** : reliées par une ponctuation (*Il pleut, je reste.*)
+- **Coordonnées** : reliées par *mais, ou, et, donc, or, ni, car* (*Il pleut, donc je reste.*)
+- **Subordonnée** : dépend d’une principale (*Je reste parce qu’il pleut.*)
+:::
+
 :::formule Les trois familles de subordonnées
 | Famille | Complète | Exemple |
 | --- | --- | --- |
@@ -53,7 +59,8 @@ Proposition dépendante d’une autre, introduite par un subordonnant : *que, qu
 ## Vocabulaire
 
 - **Proposition** : groupe de mots autour d’un verbe conjugué.
-- **Principale** : proposition indépendante, qui se suffit à elle-même.
+- **Indépendante** : proposition qui ne dépend d’aucune autre et n’a pas de subordonnée.
+- **Principale** : proposition dont dépend au moins une subordonnée.
 - **Subordonnée** : proposition dépendante de la principale.
 - **Subordonnant** : mot qui introduit la subordonnée (*que, qui, quand, parce que*…).
 - **COD** : complément d’objet direct (Quoi ? Qui ?).

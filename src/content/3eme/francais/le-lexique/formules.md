@@ -6,7 +6,7 @@
 | Composition | deux mots réunis | *chasse-mouches*, *gratte-ciel* |
 | Mot-valise | deux mots fondus en un | *courriel* (courrier + électronique) |
 | Troncature | on garde le début du mot | *info*, *labo*, *vélo* |
-| Conversion | le mot change de catégorie | *sourire* (verbe → nom) |
+| Conversion | le mot change de classe grammaticale | *le sourire* (verbe → nom) |
 | Emprunt | mot pris à une autre langue | *basket*, *week-end*, *teranga* |
 
 :::formule Préfixes fréquents
@@ -18,7 +18,7 @@
 | *anti-* | contre | *antidote* |
 | *mal-, mé-* | mal | *malentendu*, *mépriser* |
 | *pré-, pro-, sur-, sous-* | avant, au-dessus, au-dessous | *prévoir*, *sous-marin* |
-| *trans-* | au-delà | *transport* |
+| *trans-* | au-delà, à travers | *transporter* |
 | *a-, an-* | absence | *anonyme* |
 :::
 
@@ -26,11 +26,12 @@
 | Suffixe | Fonction | Exemple |
 | --- | --- | --- |
 | *-eur, -euse* | nom de personne ou de chose | *marcheur*, *tricheuse* |
-| *-tion, -sion, -ment* | nom d’action | *lecture*, *décision*, *mouvement* |
+| *-tion, -sion, -ment* | nom d’action | *addition*, *décision*, *mouvement* |
 | *-able, -ible* | adjectif de possibilité | *lisible*, *flexible* |
 | *-iste* | nom de métier ou d’adepte | *artiste*, *journaliste* |
-| *-ien, -enne* | adjectif d’appartenance | *africain*, *européenne* |
-| *-esse, -ette* | féminin ou diminutif | *princesse*, *maisonnette* |
+| *-ien, -ienne* | adjectif d’appartenance | *italien*, *tunisienne* |
+| *-esse* | féminin ou nom de qualité | *princesse*, *politesse* |
+| *-ette, -et* | diminutif | *maisonnette*, *garçonnet* |
 | *-age, -ure* | nom d’action ou de résultat | *voyage*, *peinture* |
 | *-ance, -ence* | nom d’état ou de qualité | *naissance*, *espérance* |
 :::
@@ -39,10 +40,11 @@
 
 | Relation | Définition | Exemple |
 | --- | --- | --- |
-| Synonymes | même sens | *joyeux / gai* |
+| Synonymes | sens proche | *joyeux / gai* |
 | Antonymes | sens opposés | *monter / descendre* |
 | Paronymes | proches par le son, différents par le sens | *complément / compliment*, *allusion / illusion* |
-| Homonymes | même mot, plusieurs sens | *un livre* (roman) / *un livre* (unité) |
+| Homonymes | même prononciation, sens différents | *un livre* / *une livre* ; *mer / mère / maire* |
+| Polysémie | un mot, plusieurs sens | *une feuille* (d’arbre, de papier) |
 | Famille de mots | même radical | *écrire, écrivain, écrit, écriture* |
 
 ## Les figures de style
@@ -66,14 +68,14 @@
 | --- | --- | --- |
 | Anaphore | répétition en début de phrase | *nous voulons **des livres**, nous voulons **des bancs*** |
 | Gradation | idées en croissant ou décroissant | *mentir, trahir, voler* |
-| Énumération | liste d’éléments | *fonds, murs, toit : tout casse* |
+| Énumération | liste d’éléments | *sol, murs, toit : tout casse* |
 | Allitération | même son consonne | *le **s**ilence **s**’étend* |
-| Assonance | même son voyelle | *le jour tombe, l’eau coule* |
+| Assonance | même son voyelle | *tout m’afflige et me nuit et conspire à me nuire* |
 | Répétition | un mot revient | *le travail, toujours le travail* |
 :::
 
 :::remarque Comparaison ou métaphore ?
-Le test est simple : si la comparaison est exprimée par un **comparatif** (*comme, tel, ainsi que, en guise de*), c’est une **comparaison** ; si le rapprochement se fait **sans aucun mot comparatif**, c’est une **métaphore**. Dans les deux cas, précise toujours **l’effet** : frapper l’esprit, rendre l’idée plus sensible, créer une ambiance.
+Le test est simple : si la comparaison est exprimée par un **comparatif** (*comme, tel, ainsi que, semblable à, pareil à*), c’est une **comparaison** ; si le rapprochement se fait **sans aucun mot comparatif**, c’est une **métaphore**. Dans les deux cas, précise toujours **l’effet** : frapper l’esprit, rendre l’idée plus sensible, créer une ambiance.
 :::
 
 ## Les niveaux de langue et les registres
