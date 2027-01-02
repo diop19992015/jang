@@ -40,7 +40,7 @@ objectifs:
 $$
 \text{longueurs} \quad \text{angles} \quad \text{aires} \quad \text{alignements} \quad \text{milieux} \quad \text{parallélisme} \quad \text{rapports de longueurs}
 $$
-Valeurs pour toutes les transformations du plan étudiées en 3ème.
+Valable pour toutes les transformations du plan étudiées en 3ème. Seule la symétrie axiale change le **sens de parcours** d’une figure.
 :::
 
 ## Méthode express
@@ -66,8 +66,8 @@ Valeurs pour toutes les transformations du plan étudiées en 3ème.
 - **Image / antécédent** : $M'$ est l’image de $M$ ; $M$ est l’antécédent de $M'$.
 - **Translation** : glissement selon un vecteur, sans changer d’orientation.
 - **Rotation** : mouvement autour d’un centre, d’un angle donné.
-- **Symétrie axiale (réflexion)** : retour de part et d’autre d’une droite, l’axe.
-- **Symétrie centrale** : retour autour d’un point, le centre.
+- **Symétrie axiale (réflexion)** : retournement de part et d’autre d’une droite, l’axe (comme un miroir).
+- **Symétrie centrale** : demi-tour autour d’un point, le centre.
 - **Médiatrice** : droite perpendiculaire à un segment passant par son milieu.
-- **Sens direct** : sens des aiguilles d’une montre inversé (anti-horaire).
+- **Sens direct** : sens contraire des aiguilles d’une montre.
 - **Conservation** : les longueurs, angles et aires ne changent pas après transformation.

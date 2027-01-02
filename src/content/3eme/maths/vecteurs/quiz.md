@@ -19,7 +19,7 @@ Parmi les propositions suivantes, laquelle décrit correctement les vecteurs $\o
 Que vaut $\overrightarrow{AB} + \overrightarrow{BC} + \overrightarrow{CD}$ ?
 
 - [ ] $\overrightarrow{DB}$
-- [ ] $\overrightarrow{AD}$, d'après la règle du parallélogramme
+- [ ] $\overrightarrow{DA}$
 - [ ] $\overrightarrow{AC}$
 - [x] $\overrightarrow{AD}$, d'après la règle du triangle (les vecteurs se déroulent de $A$ en $D$)
 
@@ -60,7 +60,7 @@ On donne $A(1\,;\,2)$ et $B(4\,;\,6)$. Quelles sont les coordonnées de $\overri
 
 ## Question
 
-Quelle est la norme du vecteur $\vec{u}(3\,;\,4)$ ?
+Dans un repère orthonormé, quelle est la norme du vecteur $\vec{u}(3\,;\,4)$ ?
 
 - [ ] $7$
 - [ ] $25$
@@ -96,11 +96,11 @@ $ABCD$ est un parallélogramme. Quelle égalité de vecteurs est vraie ?
 Que vaut $\overrightarrow{AB} + \overrightarrow{BA}$ ?
 
 - [ ] $2\overrightarrow{AB}$
-- [ ] $\overrightarrow{AA}$ n'existe pas
-- [ ] $\overrightarrow{BB} + \overrightarrow{AA}$ n'a pas de sens
+- [ ] $2\overrightarrow{BA}$
+- [ ] $\overrightarrow{AB}$
 - [x] Le vecteur nul $\vec{0}$
 
-> Chasles : $\overrightarrow{AB} + \overrightarrow{BA} = \overrightarrow{AA} = \vec{0}$. Les deux vecteurs sont opposés.
+> Relation de Chasles : $\overrightarrow{AB} + \overrightarrow{BA} = \overrightarrow{AA} = \vec{0}$. Les deux vecteurs sont opposés.
 
 ## Question
 
@@ -178,3 +178,47 @@ $M$ est le milieu du segment $[AB]$. Que vaut $\overrightarrow{MA} + \overrighta
 - [ ] $\overrightarrow{BA}$
 
 > $M$ est le milieu : $\overrightarrow{MA}$ et $\overrightarrow{MB}$ ont la même norme et des sens opposés, donc leur somme est $\vec{0}$.
+
+## Question
+
+D'après la relation de Chasles, que vaut $\overrightarrow{CA} + \overrightarrow{AB}$ ?
+
+- [x] $\overrightarrow{CB}$
+- [ ] $\overrightarrow{BC}$
+- [ ] $\overrightarrow{AC}$
+- [ ] $\vec{0}$
+
+> On enchaîne les vecteurs : on part de $C$, on passe par $A$ et on arrive en $B$. Donc $\overrightarrow{CA} + \overrightarrow{AB} = \overrightarrow{CB}$.
+
+## Question
+
+On donne $A(1\,;\,1)$, $B(4\,;\,2)$ et $C(5\,;\,5)$. Quelles sont les coordonnées du point $D$ tel que $ABCD$ soit un parallélogramme ?
+
+- [ ] $(8\,;\,6)$
+- [x] $(2\,;\,4)$
+- [ ] $(0\,;\,-2)$
+- [ ] $(1\,;\,3)$
+
+> $ABCD$ est un parallélogramme si $\overrightarrow{AD} = \overrightarrow{BC}$. Or $\overrightarrow{BC} = (1\,;\,3)$, donc $x_D - 1 = 1$ et $y_D - 1 = 3$ : $D(2\,;\,4)$. Vérification : $\overrightarrow{DC} = (3\,;\,1) = \overrightarrow{AB}$. La réponse $(1\,;\,3)$ est le vecteur $\overrightarrow{BC}$, pas le point $D$.
+
+## Question
+
+On donne $A(0\,;\,1)$, $B(2\,;\,5)$ et $C(3\,;\,7)$. Les points $A$, $B$ et $C$ sont-ils alignés ?
+
+- [x] Oui, car $\overrightarrow{AB}(2\,;\,4)$ et $\overrightarrow{AC}(3\,;\,6)$ vérifient $2 \times 6 - 3 \times 4 = 0$
+- [ ] Non, car $\overrightarrow{AB}$ et $\overrightarrow{AC}$ n'ont pas la même norme
+- [ ] Non, car $2 \times 6 - 3 \times 4 \neq 0$
+- [ ] On ne peut pas savoir sans tracer la figure
+
+> $\overrightarrow{AB} = (2\,;\,4)$ et $\overrightarrow{AC} = (3\,;\,6)$. Comme $2 \times 6 - 3 \times 4 = 12 - 12 = 0$, ces vecteurs sont colinéaires : les points $A$, $B$, $C$ sont alignés. Des normes différentes n'empêchent pas la colinéarité.
+
+## Question
+
+On donne le point $A(2\,;\,-1)$ et le vecteur $\vec{u}(3\,;\,4)$. Quelles sont les coordonnées du point $B$ tel que $\overrightarrow{AB} = \vec{u}$ ?
+
+- [ ] $(-1\,;\,-5)$
+- [ ] $(3\,;\,4)$
+- [x] $(5\,;\,3)$
+- [ ] $(6\,;\,-4)$
+
+> $\overrightarrow{AB} = (x_B - 2\,;\; y_B + 1)$ doit être égal à $(3\,;\,4)$ : $x_B - 2 = 3$ et $y_B + 1 = 4$, donc $B(5\,;\,3)$. C'est l'image de $A$ par la translation de vecteur $\vec{u}$.

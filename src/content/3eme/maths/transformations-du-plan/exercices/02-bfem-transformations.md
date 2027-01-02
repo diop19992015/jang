@@ -51,13 +51,13 @@ Justification : toute transformation du plan conserve les distances entre les po
 
 **4. Construction de $M'$.**
 
-$M$ est le milieu de $[AB]$ : $AM = MB = 4$ cm. Pour la symétrie centrale de centre $O$, on trace la demi-droite $[OM)$ et on reporte $OM' = OM$ du côté opposé à $M$. Autrement dit, $O$ est le milieu de $[MM']$.
+$M$ est le milieu de $[AB]$ : $AM = MB = 4$ cm. Pour la symétrie centrale de centre $O$, on trace la droite $(MO)$ et on reporte $OM' = OM$ de l’autre côté de $O$. Autrement dit, $O$ est le milieu de $[MM']$.
 
 **5. Vérification et localisation de $M'$.**
 
 Par définition de la symétrie centrale de centre $O$, l’image $M'$ de $M$ vérifie que $O$ est le milieu de $[MM']$ : c’est la propriété même de la transformation, donc $M$, $O$, $M'$ sont alignés et $OM' = OM$.
 
-Dans le rectangle, les diagonales se coupent en leur milieu, donc $O$ est le milieu de $[AC]$ et de $[BD]$. La translation qui envoie $A$ en $D$ (vecteur $\overrightarrow{AD}$) envoie $B$ en $C$ (cf. question 6) : elle envoie donc le milieu de $[AB]$ en le milieu de $[DC]$. Ainsi $M'$ est le **milieu du segment $[DC]$**.
+Dans le rectangle, les diagonales se coupent en leur milieu, donc $O$ est le milieu de $[AC]$ et de $[BD]$. La symétrie de centre $O$ envoie donc $A$ en $C$ et $B$ en $D$ : elle transforme le segment $[AB]$ en le segment $[CD]$. Comme une symétrie centrale conserve les milieux, l’image $M'$ du milieu de $[AB]$ est le milieu de $[CD]$. Ainsi $M'$ est le **milieu du segment $[DC]$**.
 
 **6. La translation qui envoie $A$ en $D$ envoie $B$ en $C$.**
 

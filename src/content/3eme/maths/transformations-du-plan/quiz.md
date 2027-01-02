@@ -178,3 +178,47 @@ Par la symétrie de centre $O$, le point $M$ a pour image $M'$ et $OM = 4$ cm. Q
 - [x] $8$ cm
 
 > $O$ est le milieu de $[MM']$ et $OM' = OM = 4$ cm, donc $MM' = 4 + 4 = 8$ cm.
+
+## Question
+
+Laquelle de ces transformations change le sens de parcours d'une figure (effet « miroir ») ?
+
+- [ ] La translation
+- [ ] La rotation
+- [x] La symétrie axiale
+- [ ] La symétrie centrale
+
+> La symétrie axiale retourne la figure comme un miroir : si $A$, $B$, $C$ tournent dans le sens des aiguilles d'une montre, leurs images tournent dans le sens contraire. Les trois autres transformations conservent le sens de parcours.
+
+## Question
+
+Dans un repère, quelle est l'image du point $A(4\,;\,0)$ par la rotation de centre $O$ et d'angle $90°$ dans le sens direct ?
+
+- [ ] $(0\,;\,-4)$
+- [x] $(0\,;\,4)$
+- [ ] $(-4\,;\,0)$
+- [ ] $(4\,;\,4)$
+
+> $OA' = OA = 4$ et l'angle $\widehat{AOA'}$ vaut $90°$ dans le sens contraire des aiguilles d'une montre : depuis l'axe des abscisses positif, on arrive sur l'axe des ordonnées positif, en $(0\,;\,4)$. Dans le sens indirect, on aurait obtenu $(0\,;\,-4)$.
+
+## Question
+
+$ABCD$ est un parallélogramme. Quelle translation envoie $A$ en $D$ et $B$ en $C$ ?
+
+- [ ] La translation de vecteur $\overrightarrow{AC}$
+- [x] La translation de vecteur $\overrightarrow{AD}$
+- [ ] La translation de vecteur $\overrightarrow{AB}$
+- [ ] La translation de vecteur $\overrightarrow{DB}$
+
+> Dans le parallélogramme $ABCD$, $\overrightarrow{AD} = \overrightarrow{BC}$. La translation de vecteur $\overrightarrow{AD}$ envoie $A$ en $D$, et aussi $B$ en $C$. La translation de vecteur $\overrightarrow{AC}$ envoie $A$ en $C$, mais pas $B$ en $D$.
+
+## Question
+
+Quelle est l'image d'une droite par une rotation de centre $O$ et d'angle $90°$ ?
+
+- [ ] Une droite parallèle à la droite de départ
+- [x] Une droite perpendiculaire à la droite de départ
+- [ ] La même droite
+- [ ] Un cercle de centre $O$
+
+> Une rotation d'angle $\alpha$ fait tourner toutes les directions de l'angle $\alpha$. Avec $\alpha = 90°$, l'image d'une droite est une droite qui lui est **perpendiculaire**.

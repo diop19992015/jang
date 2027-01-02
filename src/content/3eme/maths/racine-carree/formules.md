@@ -14,13 +14,14 @@ $$
 (\sqrt{a})^2 = a
 $$
 $$
-\sqrt{a^2} = |a|
-$$
-$$
 \sqrt{a} \times \sqrt{b} = \sqrt{a \times b}
 $$
 $$
 \frac{\sqrt{a}}{\sqrt{b}} = \sqrt{\frac{a}{b}} \quad (b > 0)
+$$
+Pour **tout** nombre $a$ (positif ou négatif) :
+$$
+\sqrt{a^2} = |a|
 $$
 :::
 
@@ -88,11 +89,17 @@ $$
 $$
 :::
 
+:::formule Dénominateur rationnel
+$$
+\frac{a}{\sqrt{b}} = \frac{a\sqrt{b}}{b} \qquad \frac{c}{a + \sqrt{b}} = \frac{c\,(a - \sqrt{b})}{a^2 - b}
+$$
+:::
+
 ## Racines carrées remarquables
 
 :::formule Trois valeurs à retenir
 $$
-\sqrt{2} \approx 1,414 \qquad \sqrt{3} \approx 1,732 \qquad \sqrt{5} \approx 2,236
+\sqrt{2} \approx 1{,}414 \qquad \sqrt{3} \approx 1{,}732 \qquad \sqrt{5} \approx 2{,}236
 $$
 :::
 

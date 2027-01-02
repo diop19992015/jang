@@ -26,11 +26,15 @@ $$
 :::
 
 :::formule Réciproque
-Si les points sont alignés dans le même ordre et si
+Si $A$, $M$, $B$ et $A$, $N$, $C$ sont alignés **dans le même ordre** et si
 $$
 \frac{AM}{AB} = \frac{AN}{AC}
 $$
 alors $(MN) \parallel (BC)$.
+:::
+
+:::formule Droites non parallèles
+Si $\dfrac{AM}{AB} \neq \dfrac{AN}{AC}$, alors $(MN)$ et $(BC)$ ne sont **pas** parallèles (sinon Thalès donnerait des rapports égaux).
 :::
 
 :::formule Agrandissement et réduction

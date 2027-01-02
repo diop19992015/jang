@@ -4,7 +4,7 @@ difficulte: 1
 type: entrainement
 indices:
   - Pour le premier système, exprime $y$ dans la première équation puis remplace dans la seconde.
-  - Pour le second, résous chaque équation pour $y$ : tu pourras comparer les deux expressions.
+  - Pour le second, exprime $y$ dans chaque équation : tu pourras égaler les deux expressions.
   - N’oublie jamais de vérifier ton couple dans les deux équations.
 ---
 
@@ -68,23 +68,24 @@ $$
 
 **2. Résolution de $(S_2)$ par comparaison.**
 
-Dans la première équation $x + 2y = 12$ :
+On exprime $y$ dans chacune des deux équations.
+
+Dans la première, $x + 2y = 12$ :
 $$
-x = 12 - 2y
+2y = 12 - x \implies y = \frac{12 - x}{2}
 $$
 
-On remplace dans la seconde $3x - 2y = 4$ :
+Dans la seconde, $3x - 2y = 4$ :
 $$
-3(12 - 2y) - 2y = 4
-$$
-$$
-36 - 6y - 2y = 4
-$$
-$$
-36 - 8y = 4 \implies 8y = 32 \implies y = 4
+2y = 3x - 4 \implies y = \frac{3x - 4}{2}
 $$
 
-Puis $x = 12 - 2 \times 4 = 12 - 8 = 4$.
+On compare (on égale) les deux expressions de $y$ :
+$$
+\frac{12 - x}{2} = \frac{3x - 4}{2} \implies 12 - x = 3x - 4 \implies 16 = 4x \implies x = 4
+$$
+
+Puis $y = \dfrac{12 - 4}{2} = 4$.
 
 **Solution :** $(x, y) = (4, 4)$.
 

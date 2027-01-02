@@ -5,7 +5,7 @@ type: entrainement
 indices:
   - Identifie d’abord la base du solide, puis calcule son aire.
   - Pour le cylindre, la base est un cercle : son aire vaut π r².
-  - Rappele-toi que 1 cm³ = 1 mL et que 1000 cm³ = 1 L.
+  - Rappelle-toi que 1 cm³ = 1 mL et que 1000 cm³ = 1 L.
 ---
 
 ## Énoncé
@@ -88,5 +88,5 @@ $$
 Le prisme contient donc $6$ centilitres d’eau.
 
 :::remarque Vérification de cohérence
-L’aire latérale du cylindre ($376{,}8$ cm²) doit être comprise entre la somme des deux aires de base ($2 \times 78{,}5 = 157$ cm²) et l’aire totale ($533{,}8$ cm²). C’est bien le cas : $157 < 376{,}8 < 533{,}8$.
+L’aire totale est l’aire latérale plus les deux disques de base : $2 \times 3{,}14 \times 5^2 = 157$ cm², et $376{,}8 + 157 = 533{,}8$ cm². On retrouve bien le résultat de la question 2.c.
 :::

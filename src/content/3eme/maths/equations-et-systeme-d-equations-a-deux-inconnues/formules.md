@@ -21,12 +21,13 @@ $$
 Le couple $(x, y)$ qui vérifie **les deux** équations en même temps.
 :::
 
-## Les deux méthodes de résolution
+## Les trois méthodes de résolution
 
 | Méthode | Étapes | Quand l’utiliser |
 | --- | --- | --- |
 | Substitution | 1. Exprimer une inconnue : $y = \dots$  2. Remplacer dans l’autre équation  3. Résoudre  4. Remplacer  5. Vérifier | Une inconnue déjà isolée ou facile à isoler |
-| Comparaison | 1. Exprimer la même inconnue dans les deux équations  2. Égaler les deux expressions  3. Résoudre  4. Remplacer  5. Vérifier | Mêmes coefficients devant l’autre inconnue (égaux ou opposés) |
+| Comparaison | 1. Exprimer la même inconnue dans les deux équations  2. Égaler les deux expressions  3. Résoudre  4. Remplacer  5. Vérifier | Les deux équations s’écrivent facilement $y = \dots$ |
+| Addition | 1. Rendre opposés les coefficients d’une inconnue  2. Additionner les équations  3. Résoudre  4. Remplacer  5. Vérifier | Coefficients opposés, ou grands nombres (prix) |
 
 :::formule Exemple de comparaison
 $$
@@ -59,7 +60,7 @@ Après avoir lu la solution sur le graphique ou calculé par substitution, rempl
 | « au total, $40$ billets » | $x + y = 40$ |
 | « deux de plus que » | $x = y + 2$ |
 | « le double de » | $x = 2y$ |
-| « prix unitaire × nombre = somme » | $px \cdot x + py \cdot y = \text{total}$ |
+| « prix unitaire × nombre = somme » | $p_1 x + p_2 y = \text{total}$ |
 | « la moitié de » | $\dfrac{x}{2}$ |
 | « est réparti en… » | égalité des nombres |
 

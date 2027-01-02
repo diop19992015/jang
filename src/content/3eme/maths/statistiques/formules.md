@@ -56,6 +56,18 @@ $$
 La moyenne utilise **toutes** les valeurs (elle est sensible aux valeurs extrêmes) ; la médiane ne dépend que de leur **ordre**. Si la série contient une valeur très grande ou très petite, la médiane est plus représentative de « la classe moyenne ».
 :::
 
+:::formule Mode et étendue
+- Mode : modalité (ou classe) de plus grand effectif.
+- Étendue : $e = x_{\max} - x_{\min}$.
+:::
+
+:::formule Séries regroupées en classes
+$$
+\text{centre de } [a\,;\,b[ = \frac{a + b}{2} \qquad \bar{x} \approx \frac{\sum n_i c_i}{n}
+$$
+où $c_i$ est le centre de la classe $i$.
+:::
+
 ## Les diagrammes
 
 :::formule Diagramme en bâtons
@@ -68,6 +80,7 @@ $$
 $$
 \alpha_i = 360° \times \frac{n_i}{n} = 360° \times f_i
 $$
+Diagramme semi-circulaire : $\alpha_i = 180° \times f_i$. Histogramme : rectangles accolés, hauteur proportionnelle à l’effectif (classes de même amplitude).
 :::
 
 | Fréquence | 0,10 | 0,25 | 0,30 | 0,40 | 0,50 |

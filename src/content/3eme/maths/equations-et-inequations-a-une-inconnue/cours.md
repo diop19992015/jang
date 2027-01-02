@@ -41,7 +41,7 @@ $$
 :::
 
 :::methode Les cinq étapes de la résolution
-1. **Développer** et supprimer les parenthèses (aider avec la distributivité).
+1. **Développer** et supprimer les parenthèses (à l'aide de la distributivité).
 2. **Rassembler** : les termes contenant $x$ d'un côté, les nombres de l'autre (en changeant de côté, on **change de signe**).
 3. **Réduire** de chaque côté : obtenir $ax = b$.
 4. **Diviser** les deux membres par $a$ (si $a \neq 0$) : $x = \dfrac{b}{a}$.
@@ -106,7 +106,7 @@ Vérification : $5\left(\dfrac{14}{3} - 2\right) = 5 \times \dfrac{8}{3} = \dfra
 :::erreur Les erreurs les plus fréquentes
 1. **Oublier de changer de signe** quand un terme change de côté : dans $4x - 7 = 2x + 3$, passer $-7$ à droite donne $+7$.
 2. **Multiplier un nombre par un seul terme** : dans $5(x-2)$, on écrit $5x - 10$, pas $5x - 2$.
-3. **Diviser sans simplifier** : dans $2x = 10$, on divise par $2$ (le coefficient de $x$), pas par $10$.
+3. **Se tromper de diviseur** : dans $2x = 10$, on divise par $2$ (le coefficient de $x$), pas par $10$.
 4. **Oublier la vérification** : elle prend dix secondes et sauve le point.
 :::
 
@@ -138,6 +138,19 @@ $$
 (x - 4)(x + 4) = 0
 $$
 donc $x = 4$ ou $x = -4$, soit $S = \{-4\,;\ 4\}$.
+:::
+
+:::remarque Équations sans solution ou avec une infinité de solutions
+- $2x + 3 = 2x + 5$ se réduit à $0x = 2$ : c'est impossible, **aucune solution**, $S = \varnothing$.
+- $2(x + 1) = 2x + 2$ se réduit à $0x = 0$ : c'est toujours vrai, **tout nombre est solution**.
+:::
+
+:::exemple Équation avec des fractions
+Résoudre $\dfrac{x}{2} + \dfrac{x}{3} = 5$. On réduit au même dénominateur $6$ :
+$$
+\frac{3x}{6} + \frac{2x}{6} = 5 \implies \frac{5x}{6} = 5 \implies 5x = 30 \implies x = 6
+$$
+Vérification : $3 + 2 = 5$. ✔
 :::
 
 :::piege Attention à l'autre sens
@@ -254,6 +267,27 @@ Attention : le sens de la flèche est donné par le **signe** et non par la posi
 - $x \leqslant 5$ : flèche **à gauche**, point plein en $5$.
 - $x \geqslant -3$ : flèche **à droite**, point plein en $-3$.
 - $x < 5$ : flèche **à gauche**, cercle **creux** en $5$.
+:::
+
+## Système d'inéquations à une inconnue
+
+:::methode Résoudre un système d'inéquations à une inconnue
+1. Résoudre **séparément** chaque inéquation.
+2. Représenter chaque solution sur la **même** droite graduée.
+3. La solution du système est la partie **commune** (l'intersection des intervalles).
+:::
+
+:::exemple Résoudre $2x - 1 > 3$ et $x + 4 \leqslant 9$
+- $2x - 1 > 3 \implies 2x > 4 \implies x > 2$ ;
+- $x + 4 \leqslant 9 \implies x \leqslant 5$.
+
+Les deux conditions sont vraies en même temps pour $2 < x \leqslant 5$ : $S = ]2\,;\ 5]$.
+
+Une double inéquation comme $-1 < 2x + 3 \leqslant 7$ se résout de la même façon : $-4 < 2x \leqslant 4$, donc $-2 < x \leqslant 2$.
+:::
+
+:::remarque Pas de partie commune
+Si les solutions sont $x < 1$ et $x > 4$, aucun nombre ne vérifie les deux à la fois : le système n'a **pas de solution**, $S = \varnothing$.
 :::
 
 ## Problèmes avec une inéquation

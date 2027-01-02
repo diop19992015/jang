@@ -10,7 +10,7 @@ indices:
 
 ## Énoncé
 
-Sur un plan de la ville, on a posé un repère orthogonal $(O\,;\,x\,;\,y)$ dont l’unité vaut **10 km**. La gare routière de Dakar est repérée par $D(0\,;\,0)$, celle de Thiès par $T(6\,;\,2)$ et une station-service $S$ par $S(2\,;\,4)$.
+Sur une carte de la région, on a posé un repère orthonormé $(O\,;\,x\,;\,y)$ dont l’unité vaut **10 km**. La gare routière de Dakar est repérée par $D(0\,;\,0)$, celle de Thiès par $T(6\,;\,2)$ et une station-service $S$ par $S(2\,;\,4)$.
 
 **Partie A.** (3 points)
 1. Calculer la distance $DT$ entre les deux gares, puis donner le résultat en kilomètres, arrondi à l’unité.
@@ -52,7 +52,7 @@ $$
 x_M = \frac{0 + 6}{2} = 3 \qquad y_M = \frac{0 + 2}{2} = 1
 $$
 
-Donc $M(3\,;\,1)$. Ce point se trouve à $3$ unités à droite et $1$ unité au-dessus de $D$ : c’est le **milieu du trajet Dakar–Thiès**, à environ $31{,}5$ km de chaque gare.
+Donc $M(3\,;\,1)$. Ce point se trouve à $3$ unités à droite et $1$ unité au-dessus de $D$ : c’est le **milieu du segment qui joint les deux gares** (à vol d’oiseau), à environ $31{,}6$ km de chacune.
 
 **3. Calcul de $DS^2$ et $ST^2$.**
 

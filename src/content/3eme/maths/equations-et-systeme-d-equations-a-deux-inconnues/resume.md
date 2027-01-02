@@ -45,6 +45,12 @@ La solution est le couple qui vérifie **les deux** équations : $(3, 4)$.
 3. Remplacer : $y = 4$.
 :::
 
+:::formule Résolution par addition
+1. Rendre **opposés** les coefficients d’une inconnue (multiplier une équation si besoin).
+2. Additionner les deux équations : cette inconnue disparaît.
+3. Exemple : $3x + 2y = 12$ et $x - 2y = -4$ donnent $4x = 8$, $x = 2$, puis $y = 3$.
+:::
+
 :::formule Interprétation graphique
 $$
 \text{solution du système} = \text{point d'intersection des deux droites}
@@ -56,7 +62,7 @@ Droites parallèles → aucune solution ; droites confondues → infinité de so
 
 1. Lire l’énoncé et nommer les inconnues : $x = \dots$, $y = \dots$.
 2. Traduire chaque phrase en une équation.
-3. Choisir la méthode : substitution (une inconnue déjà isolée) ou comparaison (même inconnue des deux côtés).
+3. Choisir la méthode : substitution (une inconnue déjà isolée), comparaison (même inconnue isolée des deux côtés) ou addition (coefficients opposés).
 4. Résoudre, remplacer, **vérifier dans les deux équations**.
 5. Graphiquement : tableau de deux valeurs par équation → tracer → lire l’intersection.
 6. Répondre par une phrase complète avec l’unité.
@@ -78,4 +84,5 @@ Droites parallèles → aucune solution ; droites confondues → infinité de so
 - **Système** : deux équations à résoudre en même temps.
 - **Substitution** : remplacer une inconnue par son expression dans l’autre équation.
 - **Comparaison** : égaler deux expressions de la même inconnue.
+- **Addition (combinaison)** : additionner les équations après avoir rendu opposés les coefficients d’une inconnue.
 - **Mise en équations** : traduire un problème en équations mathématiques.

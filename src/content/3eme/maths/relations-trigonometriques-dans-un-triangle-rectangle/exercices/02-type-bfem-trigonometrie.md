@@ -28,11 +28,11 @@ On donne $BC = 13$ m dans un triangle $A'BC$ rectangle en $A'$ avec $A'B = 5$ m.
 
 **Partie C.** (4 points)
 
-Au marché de Sandaga à Dakar, Fatou observe le sommet d'un mât éclairé depuis un point $M$ situé à $60$ m du pied du mât. Elle mesure un angle d'élévation de $60°$ (figure : le mât est perpendiculaire au sol).
+À Dakar, Fatou observe le sommet d'une antenne de télécommunication depuis un point $M$ situé à $60$ m du pied de l'antenne. Elle mesure un angle d'élévation de $60°$ (figure : l'antenne est perpendiculaire au sol).
 
 6. Tracer la figure et indiquer le triangle rectangle.
-7. Calculer la hauteur $h$ du mât (donnée : $\tan 60° = \sqrt{3} \approx 1{,}73$).
-8. Le mât mesure en réalité $105$ m ; proposer une explication à l'écart entre la hauteur calculée et la hauteur réelle.
+7. Calculer la hauteur $h$ de l'antenne (donnée : $\tan 60° = \sqrt{3} \approx 1{,}73$).
+8. L'antenne mesure en réalité $105$ m ; proposer une explication à l'écart entre la hauteur calculée et la hauteur réelle.
 
 ## Solution
 
@@ -79,13 +79,13 @@ $$
 C = \sin^{-1}\left(\frac{5}{13}\right) \approx \sin^{-1}(0{,}385) \approx 22{,}6°.
 $$
 
-Remarque : dans un triangle rectangle, les deux angles aigus sont complémentaires. On trouve $C \approx 67{,}4°$ et $22{,}6° + 67{,}4° = 90°$, ce qui confirme le calcul.
+Remarque : dans un triangle rectangle, les deux angles aigus sont complémentaires. L'autre angle aigu du triangle $A'BC$, l'angle $B$, mesure donc $90° - 22{,}6° = 67{,}4°$. Vérification : $\cos B = \dfrac{A'B}{BC} = \dfrac{5}{13}$ et $\cos^{-1}\left(\dfrac{5}{13}\right) \approx 67{,}4°$. ✓
 
 *(Barème : 1 point pour le rapport + 1 point pour l'angle.)*
 
 **6. Figure.**
 
-On trace le sol horizontal, le mât vertical $[PS]$ (le mât est perpendiculaire au sol, donc l'angle en $P$ est droit), le point $M$ situé à $60$ m du pied $P$, et la ligne de visée $[MS]$ vers le sommet. Le triangle $MPS$ est rectangle en $P$, avec l'angle d'élévation $\widehat{SMP} = 60°$.
+On trace le sol horizontal, l'antenne verticale $[PS]$ (elle est perpendiculaire au sol, donc l'angle en $P$ est droit), le point $M$ situé à $60$ m du pied $P$, et la ligne de visée $[MS]$ vers le sommet. Le triangle $MPS$ est rectangle en $P$, avec l'angle d'élévation $\widehat{SMP} = 60°$.
 
 **7. Calcul de la hauteur $h$.**
 
@@ -101,7 +101,12 @@ La hauteur calculée est donc environ $104$ m.
 
 **8. Explication de l'écart.**
 
-Le calcul donne $103{,}8$ m alors que le mât mesure $105$ m : l'écart d'environ $1$ m s'explique par les approximations utilisées ($\sqrt{3} \approx 1{,}73$ au lieu de $1{,}7320\ldots$ donne $103{,}92$ m), par l'angle relevé « à l'œil » avec un rapporteur (une erreur de $1°$ suffit à décaler le résultat de plus d'un mètre) et par le fait que la distance est mesurée depuis les yeux de Fatou et non depuis le pied exact du mât. La précision d'une mesure terrain est toujours limitée : ce genre de remarque est attendu par le correcteur.
+Le calcul donne $103{,}8$ m alors que l'antenne mesure $105$ m. Plusieurs causes expliquent l'écart :
+- l'angle est mesuré depuis les **yeux** de Fatou, environ $1{,}5$ m au-dessus du sol : le triangle rectangle commence à cette hauteur, qu'il faut ajouter ($103{,}8 + 1{,}5 \approx 105{,}3$ m) ;
+- l'arrondi $\sqrt{3} \approx 1{,}73$ (avec $1{,}732\ldots$ on trouve $103{,}9$ m) ;
+- la précision de l'angle relevé : une erreur de $1°$ suffit à décaler le résultat de plus de $4$ m ($60 \times \tan 61° \approx 108{,}2$ m).
+
+La précision d'une mesure sur le terrain est toujours limitée : ce genre de remarque est attendu par le correcteur.
 
 *(Barème Partie C : 1 point figure + 2 points calcul + 1 point interprétation.)*
 
@@ -113,5 +118,5 @@ Le calcul donne $103{,}8$ m alors que le mât mesure $105$ m : l'écart d'enviro
 :::
 
 :::erreur Piège classique de ce sujet
-L'angle d'élévation se mesure entre l'horizontale et la ligne de visée : la hauteur s'obtient avec la **tangente** ($h = d \times \tan \alpha$), pas avec la tangente inversée. Si l'on écrit $h = \dfrac{60}{\tan 60°}$, on trouve environ $34{,}6$ m : ce résultat est faux, mais il passe « inaperçu » si l'on ne vérifie pas l'ordre de grandeur (la hauteur se rapproche toujours du côté de l'angle aigu le plus grand, et l'objet vertical est en face de l'angle) !
+L'angle d'élévation se mesure entre l'horizontale et la ligne de visée : la hauteur s'obtient avec la **tangente** ($h = d \times \tan \alpha$), pas avec la tangente inversée. Si l'on écrit $h = \dfrac{60}{\tan 60°}$, on trouve environ $34{,}6$ m : ce résultat est faux. Un contrôle d'ordre de grandeur le révèle : avec un angle d'élévation **supérieur à $45°$**, la hauteur est forcément **plus grande** que la distance au sol ($60$ m).
 :::

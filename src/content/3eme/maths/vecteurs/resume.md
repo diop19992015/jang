@@ -22,11 +22,17 @@ $$
 $$
 :::
 
-:::formule Somme de deux vecteurs (règle du triangle)
+:::formule Somme de deux vecteurs (relation de Chasles)
 $$
 \overrightarrow{AB} + \overrightarrow{BC} = \overrightarrow{AC}
 $$
-La chaîne se déroule : $\overrightarrow{AB} + \overrightarrow{BC} + \overrightarrow{CD} = \overrightarrow{AD}$.
+La chaîne se déroule : $\overrightarrow{AB} + \overrightarrow{BC} + \overrightarrow{CD} = \overrightarrow{AD}$. Différence : $\vec{u} - \vec{v} = \vec{u} + (-\vec{v})$, par exemple $\overrightarrow{AC} - \overrightarrow{AB} = \overrightarrow{BC}$.
+:::
+
+:::formule Parallélogramme
+$$
+ABCD \text{ parallélogramme} \iff \overrightarrow{AB} = \overrightarrow{DC} \iff \overrightarrow{AD} = \overrightarrow{BC}
+$$
 :::
 
 :::formule Multiplication par un nombre
@@ -46,14 +52,14 @@ $$
 $$
 \overrightarrow{MN} = \lambda\overrightarrow{AB} \ (\lambda \neq 0) \implies (MN) \parallel (AB)
 $$
-Les vecteurs non nuls colinéaires portent des droites parallèles (ou confondues).
+Les vecteurs non nuls colinéaires portent des droites parallèles (ou confondues). $A$, $B$, $C$ sont alignés si $\overrightarrow{AB}$ et $\overrightarrow{AC}$ sont colinéaires.
 :::
 
 :::formule Coordonnées
 $$
 \overrightarrow{AB} = (x_B - x_A\,;\; y_B - y_A) \qquad \|\overrightarrow{AB}\| = \sqrt{(x_B-x_A)^2 + (y_B-y_A)^2}
 $$
-Milieu de $[AB]$ : $M\left(\dfrac{x_A+x_B}{2}\,;\,\dfrac{y_A+y_B}{2}\right)$. Colinéarité : $x_1y_2 - x_2y_1 = 0$.
+La formule de la norme suppose un repère **orthonormé**. Milieu de $[AB]$ : $M\left(\dfrac{x_A+x_B}{2}\,;\,\dfrac{y_A+y_B}{2}\right)$. Colinéarité : $x_1y_2 - x_2y_1 = 0$. Somme et produit : coordonnée par coordonnée.
 :::
 
 ## Méthode express
@@ -75,7 +81,8 @@ Milieu de $[AB]$ : $M\left(\dfrac{x_A+x_B}{2}\,;\,\dfrac{y_A+y_B}{2}\right)$. Co
 
 ## Vocabulaire
 
-- **Vecteur** : triplet direction, sens, norme.
+- **Vecteur** : donnée d'une direction, d'un sens et d'une norme.
+- **Relation de Chasles** : $\overrightarrow{AB} + \overrightarrow{BC} = \overrightarrow{AC}$.
 - **Norme** : longueur du vecteur, notée $\|\vec{u}\|$.
 - **Vecteur nul** : $\vec{0}$, de norme nulle, égal à tout $\overrightarrow{AA}$.
 - **Vecteurs égaux** : mêmes direction, sens et norme.

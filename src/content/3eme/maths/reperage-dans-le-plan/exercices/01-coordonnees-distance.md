@@ -10,7 +10,7 @@ indices:
 
 ## Énoncé
 
-L’unité de longueur est le centimètre. On considère le repère orthogonal $(O\,;\,x\,;\,y)$ et les points suivants :
+L’unité de longueur est le centimètre. On considère le repère orthonormé $(O\,;\,x\,;\,y)$ et les points suivants :
 $$
 A(-1\,;\,2) \qquad B(5\,;\,2) \qquad C(5\,;\,-1)
 $$

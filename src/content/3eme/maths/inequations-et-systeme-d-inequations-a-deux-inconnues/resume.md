@@ -40,13 +40,13 @@ La solution du système est l’**intersection** des demi-plans : la zone qui v�
 2. Traduire chaque condition en une inéquation (« au plus » → $\le$, « au moins » → $\ge$).
 3. Ajouter $x \ge 0$ et $y \ge 0$ si les quantités sont positives.
 4. Tracer chaque droite frontière avec ses deux intercepts (plein ou pointillé).
-5. Tester l’origine et hachurer le bon demi-plan (hachures croisées pour le second).
+5. Tester l’origine (ou un autre point si elle est sur la frontière) et hachurer selon la convention annoncée (zone solution, ou partie qui ne convient pas).
 6. Repérer la zone commune, lire les sommets, vérifier dans toutes les inéquations.
 
 :::erreur Les erreurs qui coûtent des points
 1. Oublier de changer le sens en divisant par un nombre négatif.
 2. Faire un trait plein pour une inéquation stricte ($<$ ou $>$).
-3. Hacher du mauvais côté faute de tester l’origine.
+3. Hachurer du mauvais côté faute de tester un point (l’origine, ou un autre point si elle est sur la frontière).
 4. Ne retenir qu’un seul demi-plan : un système exige la zone commune.
 5. Mélanger « au plus » et « au moins » : relis la phrase avant de traduire.
 :::

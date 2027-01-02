@@ -44,6 +44,13 @@ M\left(\frac{x_A + x_B}{2}\,;\,\frac{y_A + y_B}{2}\right)
 $$
 :::
 
+:::formule Équation d’une droite
+$$
+y = ax + b \qquad a = \frac{y_B - y_A}{x_B - x_A} \qquad b = y_A - a\,x_A
+$$
+Parallèles : $a = a'$. Perpendiculaires (repère orthonormé) : $a \times a' = -1$.
+:::
+
 ## Méthode express
 
 1. **Lire les coordonnées** : de $M$, tracer les perpendiculaires aux deux axes ; lire les graduations avec leur signe.
@@ -73,3 +80,5 @@ $$
 - **Quadrant** : l’une des quatre régions du plan séparées par les axes.
 - **Unité** : longueur de référence des graduations.
 - **Échelle d’un plan** : rapport entre la longueur sur le plan et la longueur réelle.
+- **Repère orthonormé** : repère orthogonal avec la même unité sur les deux axes ; c’est celui où la formule de distance s’applique.
+- **Coefficient directeur** : nombre $a$ de l’équation $y = ax + b$ d’une droite.

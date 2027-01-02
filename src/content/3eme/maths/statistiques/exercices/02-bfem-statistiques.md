@@ -10,8 +10,6 @@ indices:
 
 ## Énoncé
 
-L’unité de monnaie est le franc CFA (F).
-
 **A.** La direction du collège de Thiès a relevé les notes de français de $40$ élèves de 3ème :
 
 | Note | 8 | 10 | 12 | 14 | 16 |
@@ -91,7 +89,7 @@ Contrôle des angles : $360 \times (0{,}40 + 0{,}25 + 0{,}20 + 0{,}15) = 360°$ 
 
 *Barème :* formule et résultat (3 pts).
 
-**B. 2. Élèves choisisant la lecture.**
+**B. 2. Élèves choisissant la lecture.**
 
 $$
 40 \times 0{,}25 = 10 \text{ élèves}
@@ -111,7 +109,7 @@ $$
 \bar{x} = \frac{196 + 248}{40} = \frac{444}{40} = 11{,}1
 $$
 
-**Réponse :** la moyenne générale des $40$ élèves est $11,1$.
+**Réponse :** la moyenne générale des $40$ élèves est $11{,}1$.
 
 *Barème :* produit par les effectifs (2 pts), division et résultat (2 pts) → **4 pts**.
 

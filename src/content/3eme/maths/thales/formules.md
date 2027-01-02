@@ -17,7 +17,7 @@ $$
 ## La réciproque
 
 :::formule Réciproque de Thalès
-Points alignés dans le même ordre et
+$A$, $M$, $B$ et $A$, $N$, $C$ alignés dans le même ordre et
 $$
 \frac{AM}{AB} = \frac{AN}{AC} \implies (MN) \parallel (BC)
 $$
@@ -62,9 +62,9 @@ Si $\dfrac{a}{b} = \dfrac{c}{d}$, alors $a \times d = b \times c$.
 
 | Configuration | Points | Rapport |
 | --- | --- | --- |
-| Triangle | $M \in [AB]$, $N \in [AC]$ | $\dfrac{AM}{AB} = \dfrac{AN}{AC}$ |
-| Papillon | $A$ entre $M$ et $B$, $A$ entre $N$ et $C$ | $\dfrac{AM}{AB} = \dfrac{AN}{AC}$ |
-| Droites parallèles extérieures | $M$ et $B$ de part et d'autre de $A$ | Attention à l'ordre des points |
+| Triangle | $M \in [AB]$, $N \in [AC]$ | $\dfrac{AM}{AB} = \dfrac{AN}{AC} = \dfrac{MN}{BC}$ |
+| Parallèle hors du triangle | $B \in [AM]$, $C \in [AN]$ | $\dfrac{AM}{AB} = \dfrac{AN}{AC} = \dfrac{MN}{BC}$ (rapports supérieurs à $1$) |
+| Papillon | $A$ entre $M$ et $B$, $A$ entre $N$ et $C$ | $\dfrac{AM}{AB} = \dfrac{AN}{AC} = \dfrac{MN}{BC}$ |
 
 :::remarque Toujours faire un schéma
 Un schéma, même rapide, permet de vérifier l'ordre des points et d'éviter les erreurs de rapports. Au BFEM, les figures sont souvent fournies : annote-les avec les longueurs connues.

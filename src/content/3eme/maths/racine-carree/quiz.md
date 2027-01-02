@@ -178,3 +178,47 @@ Un triangle rectangle a des côtés de l'angle droit de $1$ cm et $2$ cm. Quelle
 - [ ] $5$ cm
 
 > $c^2 = 1^2 + 2^2 = 1 + 4 = 5$, donc $c = \sqrt{5}$ cm (environ $2{,}24$ cm).
+
+## Question
+
+Quelle est l'écriture de $\dfrac{1}{\sqrt{2}}$ sans radical au dénominateur ?
+
+- [ ] $\sqrt{2}$
+- [x] $\dfrac{\sqrt{2}}{2}$
+- [ ] $\dfrac{1}{2}$
+- [ ] $2\sqrt{2}$
+
+> On multiplie le numérateur et le dénominateur par $\sqrt{2}$ : $\dfrac{1 \times \sqrt{2}}{\sqrt{2} \times \sqrt{2}} = \dfrac{\sqrt{2}}{2}$.
+
+## Question
+
+Que vaut $(1 + \sqrt{3})^2$ ?
+
+- [ ] $4$
+- [ ] $1 + 3 = 4$, car on élève chaque terme au carré
+- [x] $4 + 2\sqrt{3}$
+- [ ] $2 + 2\sqrt{3}$
+
+> On applique $(a + b)^2 = a^2 + 2ab + b^2$ : $1 + 2\sqrt{3} + (\sqrt{3})^2 = 1 + 2\sqrt{3} + 3 = 4 + 2\sqrt{3}$. Oublier le double produit $2\sqrt{3}$ est l'erreur classique.
+
+## Question
+
+Lequel de ces deux nombres est le plus grand : $2\sqrt{3}$ ou $3\sqrt{2}$ ?
+
+- [x] $3\sqrt{2}$
+- [ ] $2\sqrt{3}$
+- [ ] Ils sont égaux.
+- [ ] On ne peut pas les comparer sans calculatrice.
+
+> On fait rentrer les coefficients sous le radical : $2\sqrt{3} = \sqrt{4 \times 3} = \sqrt{12}$ et $3\sqrt{2} = \sqrt{9 \times 2} = \sqrt{18}$. Comme $12 < 18$, on a $2\sqrt{3} < 3\sqrt{2}$.
+
+## Question
+
+Que vaut $\sqrt{(-5)^2}$ ?
+
+- [ ] $-5$
+- [x] $5$
+- [ ] $25$
+- [ ] Ce nombre n'existe pas.
+
+> $(-5)^2 = 25$ et $\sqrt{25} = 5$. C'est la propriété $\sqrt{a^2} = |a|$ : ici $|-5| = 5$. Une racine carrée n'est jamais négative.

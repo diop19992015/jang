@@ -178,3 +178,47 @@ On agrandit une figure avec le coefficient $k = 1{,}5$. Un segment de $4$ cm dev
 - [x] $6$ cm
 
 > Les longueurs sont multipliées par $k$ : $4 \times 1{,}5 = 6$ cm.
+
+## Question
+
+En configuration papillon, $A$ est entre $M$ et $B$ et entre $N$ et $C$, avec $(MN) \parallel (BC)$. On donne $AM = 4$ cm, $AB = 6$ cm et $BC = 9$ cm. Que vaut $MN$ ?
+
+- [ ] $13{,}5$ cm
+- [x] $6$ cm
+- [ ] $2{,}7$ cm
+- [ ] $4$ cm
+
+> Les rapports sont les mêmes qu'en configuration triangle : $\dfrac{AM}{AB} = \dfrac{MN}{BC}$, soit $\dfrac{4}{6} = \dfrac{MN}{9}$. Donc $MN = \dfrac{4 \times 9}{6} = 6$ cm.
+
+## Question
+
+On a $\dfrac{AM}{AB} = \dfrac{AN}{AC}$, mais $M$ est sur $[AB]$ alors que $N$ est sur le prolongement de $[CA]$ au-delà de $A$. Que peut-on conclure ?
+
+- [ ] $(MN) \parallel (BC)$ d'après la réciproque de Thalès.
+- [x] Rien : les points ne sont pas alignés dans le même ordre, la réciproque ne s'applique pas.
+- [ ] $(MN) \perp (BC)$.
+- [ ] $(MN)$ et $(BC)$ sont confondues.
+
+> La réciproque exige que $A$, $M$, $B$ et $A$, $N$, $C$ soient dans le **même ordre**. Ici $M$ et $B$ sont du même côté de $A$, mais $N$ et $C$ sont de part et d'autre : l'égalité des rapports ne suffit pas.
+
+## Question
+
+$M \in [AB]$ avec $AM = 3$ cm et $MB = 6$ cm ; $N \in [AC]$ avec $AC = 12$ cm et $(MN) \parallel (BC)$. Que vaut $AN$ ?
+
+- [ ] $6$ cm
+- [ ] $2$ cm
+- [x] $4$ cm
+- [ ] $8$ cm
+
+> Attention : le rapport utilise $AB = AM + MB = 3 + 6 = 9$ cm, pas $MB$. $\dfrac{AN}{12} = \dfrac{3}{9}$, donc $AN = \dfrac{3 \times 12}{9} = 4$ cm.
+
+## Question
+
+Pour partager un segment $[AB]$ en $5$ parts égales à la règle et au compas, quel théorème justifie la construction ?
+
+- [ ] Le théorème de Pythagore
+- [x] Le théorème de Thalès
+- [ ] La propriété de l'angle inscrit
+- [ ] La réciproque de Pythagore
+
+> On reporte $5$ longueurs égales sur une demi-droite issue de $A$, on joint le dernier point à $B$, puis on trace des parallèles : Thalès garantit que ces parallèles partagent $[AB]$ dans les mêmes proportions, donc en $5$ parts égales.

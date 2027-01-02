@@ -28,7 +28,7 @@ où $a$ et $b$ sont deux nombres fixés. On appelle $a$ le **coefficient directe
 :::exemple Reconnaître la forme $y = ax+b$
 - $y = 3x + 2$ : affine avec $a = 3$ et $b = 2$.
 - $y = -2x + 5$ : affine avec $a = -2$ et $b = 5$ (le coefficient directeur peut être négatif).
-- $y = 100x$ : affine avec $a = 100$ et $b = 0$ (c’est un cas particulier : proportionnalité).
+- $y = 100x$ : affine avec $a = 100$ et $b = 0$. C’est un cas particulier appelé **application linéaire** (situation de proportionnalité) : sa droite passe par l’origine.
 - $y = x^2 + 1$ : **pas affine**, car $x$ est élevé au carré.
 :::
 
@@ -55,7 +55,7 @@ Détail : pour $x = -2$, $y = 2 \times (-2) - 1 = -4 - 1 = -5$ ; pour $x = 3$, $
 ## Le graphe d’une application affine
 
 :::definition Géométrie du graphe
-Le graphe d’une application affine est une **droite**. Deux suffisent à la tracer : on utilise presque toujours les points d’abscisse $0$ (l’ordonnée à l’origine $y = b$) et $1$ (l’image $y = a+b$).
+Le graphe d’une application affine est une **droite**. Deux points suffisent à la tracer : on utilise presque toujours les points d’abscisse $0$ (l’ordonnée à l’origine $y = b$) et $1$ (l’image $y = a+b$).
 :::
 
 :::methode Construire le graphe
@@ -71,7 +71,7 @@ Points à reporter : $A(0\,; -1)$, $B(1\,; 1)$, $C(2\,; 3)$, $D(-1\,; -3)$.
 La droite passe par $A(0\,; -1)$, donc $b = -1$. Elle monte vers la droite puisqu’à chaque fois que $x$ augmente de $1$, $y$ augmente de $2$ : c’est le coefficient directeur $a = 2$.
 :::
 
-:::remarque Ce que donne $a$ et $b$ sur le graphe
+:::remarque Ce que donnent $a$ et $b$ sur le graphe
 - $b$ : le point où la droite coupe l’axe des ordonnées, le point d’abscisse $0$.
 - $a$ : la **pente**. Si $x$ avance de $1$, $y$ avance de $a$. Si $a = 2$, on monte de $2$ unités à chaque pas.
 :::
@@ -128,6 +128,26 @@ $$
 Tout nombre compris entre $-1$ et $5$ a donc au moins un antécédent dans $[0\,; 3]$.
 :::
 
+## Déterminer une application affine
+
+:::formule Connaissant deux nombres et leurs images
+Si $f(x) = ax + b$ et que l’on connaît $f(x_1)$ et $f(x_2)$ avec $x_1 \neq x_2$ :
+$$
+a = \frac{f(x_2) - f(x_1)}{x_2 - x_1} \qquad \text{puis} \qquad b = f(x_1) - a x_1
+$$
+:::
+
+:::exemple $f(1) = 5$ et $f(3) = 9$
+$$
+a = \frac{9 - 5}{3 - 1} = \frac{4}{2} = 2 \qquad b = f(1) - 2 \times 1 = 5 - 2 = 3
+$$
+Donc $f(x) = 2x + 3$. Vérification : $f(3) = 2 \times 3 + 3 = 9$. ✓
+:::
+
+:::remarque Avec un graphique
+On lit deux points de la droite, de préférence à coordonnées entières, puis on applique la même formule. Un point $M(x_0\,; y_0)$ appartient à la droite si et seulement si $y_0 = ax_0 + b$.
+:::
+
 ## Applications affines par intervalles
 
 :::definition Application affine par intervalles
@@ -145,6 +165,25 @@ $$
 
 - Pour $x = 12$ L : $P = 750 \times 12 = 9000$ FCFA.
 - Pour $x = 25$ L : $P = 15000 + 700 \times 5 = 18500$ FCFA.
+:::
+
+:::definition Valeur absolue
+La **valeur absolue** de $x$, notée $|x|$, est sa distance à zéro :
+$$
+|x| = x \ \text{si} \ x \geqslant 0 \qquad |x| = -x \ \text{si} \ x < 0
+$$
+Exemples : $|5| = 5$, $|-3| = 3$, $|0| = 0$. L’application $x \mapsto |x|$ est affine par intervalles : elle vaut $-x$ sur $]-\infty\,; 0[$ et $x$ sur $[0\,; +\infty[$.
+:::
+
+:::exemple Écrire $f(x) = |x - 2| + 1$ sans valeur absolue
+- Si $x \geqslant 2$, alors $x - 2 \geqslant 0$ et $|x - 2| = x - 2$ : $f(x) = x - 2 + 1 = x - 1$.
+- Si $x < 2$, alors $x - 2 < 0$ et $|x - 2| = -(x - 2) = -x + 2$ : $f(x) = -x + 2 + 1 = -x + 3$.
+
+Le graphe est formé de deux demi-droites qui se rejoignent au point $(2\,; 1)$ : il a la forme d’un « V ». Par exemple $f(5) = 4$ et $f(-1) = 4$.
+:::
+
+:::remarque Graphe d’une application affine par intervalles
+On trace chaque morceau **seulement sur son intervalle** (segment ou demi-droite). Aux bornes, on calcule l’image avec les deux expressions : si elles donnent la même valeur, les morceaux se raccordent.
 :::
 
 :::methode Résoudre avec une application par intervalles
@@ -194,20 +233,21 @@ Réponse : il fait $21\,°$C.
 :::
 
 :::exemple Échelle d’une carte
-Sur une carte du Sénégal au $1 : 2\,500\,000$, $1$ cm de carte représente $25$ km. La distance réelle $D$ (en km) et la longueur sur la carte $x$ (en cm) vérissent :
+Sur une carte du Sénégal au $1 : 2\,500\,000$, $1$ cm de carte représente $25$ km. La distance réelle $D$ (en km) et la longueur sur la carte $x$ (en cm) vérifient :
 $$
 D = 25x
 $$
-Si la distance Dakar–Thiès mesure $7$ cm sur la carte :
+Si la distance Dakar–Thiès mesure $2{,}8$ cm sur la carte :
 $$
-D = 25 \times 7 = 175 \text{ km}
+D = 25 \times 2{,}8 = 70 \text{ km}
 $$
+C’est une application **linéaire** ($b = 0$) : $0$ cm sur la carte correspond à $0$ km.
 :::
 
 :::erreur Les trois erreurs classiques du problème
 1. Oublier le terme constant $b$ (la prise en charge, le fixe, l’ordonnée à l’origine).
 2. Donner un résultat sans unité (FCFA, mm, km, cm).
-3. Oublier de répondre à la question posée : si on demande « quand paie-t-on moins de 2000 FCFA ? », il faut résoudre $100x + 500 \leqslant 2000$ et conclure avec une phrase.
+3. Oublier de répondre à la question posée : si on demande « jusqu’à quelle distance paie-t-on au plus 2000 FCFA ? », il faut résoudre $100x + 500 \leqslant 2000$, soit $x \leqslant 15$, et conclure avec une phrase.
 :::
 
 ## Ce qu’il faut retenir
@@ -217,5 +257,6 @@ $$
 - $a > 0$ : croissante ; $a < 0$ : décroissante ; $b$ : point d’intersection avec l’axe des ordonnées.
 - **Image** de $c$ : on remplace $x$ par $c$. **Antécédent** de $y_0$ : on résout $ax+b = y_0$.
 - Sur un intervalle, l’image s’obtient en calculant $y$ aux deux bornes (dans le bon ordre selon le signe de $a$).
-- Une application par intervalles : choisir **la bonne expression** selon la tranche où se trouve $x$.
+- Connaissant deux images : $a = \dfrac{f(x_2) - f(x_1)}{x_2 - x_1}$, puis $b = f(x_1) - ax_1$.
+- Une application par intervalles : choisir **la bonne expression** selon la tranche où se trouve $x$ ; $|x| = x$ si $x \geqslant 0$ et $|x| = -x$ si $x < 0$.
 - Problème : écrire $y = ax+b$, trouver $a$ et $b$, calculer, conclure **avec l’unité**.

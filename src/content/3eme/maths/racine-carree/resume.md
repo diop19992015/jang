@@ -25,13 +25,14 @@ $$
 (\sqrt{a})^2 = a
 $$
 $$
-\sqrt{a^2} = |a|
-$$
-$$
 \sqrt{a} \times \sqrt{b} = \sqrt{a \times b}
 $$
 $$
 \frac{\sqrt{a}}{\sqrt{b}} = \sqrt{\frac{a}{b}} \quad (b > 0)
+$$
+Pour **tout** nombre $a$ (positif ou négatif) :
+$$
+\sqrt{a^2} = |a|
 $$
 :::
 
@@ -47,6 +48,7 @@ Si $a < 0$ : **aucune solution**.
 - Additionner : $5\sqrt{3} + 4\sqrt{3} = 9\sqrt{3}$.
 - Produit : $2\sqrt{3} \times 5\sqrt{3} = 30$.
 - Quotient : $\sqrt{50} \div \sqrt{2} = \sqrt{25} = 5$.
+- Dénominateur rationnel : $\dfrac{6}{\sqrt{3}} = 2\sqrt{3}$ ; $\dfrac{1}{a + \sqrt{b}}$ se multiplie par l’expression conjuguée $a - \sqrt{b}$.
 :::
 
 :::formule Carré et Pythagore
@@ -78,4 +80,5 @@ Si $a < 0$ : **aucune solution**.
 - **Carré parfait** : carré d’un entier ($1, 4, 9, 16, 25, 36, 49, 64, 81, 100$…).
 - **Radicaux semblables** : radicaux qui portent sur le même nombre ($5\sqrt{3}$ et $4\sqrt{3}$).
 - **Nombre irrationnel** : nombre qui ne s’écrit pas sous forme de fraction, comme $\sqrt{2}$.
-- **$|a|$ (valeur absolue)** : partie positive de $a$ ; $|-7| = 7$.
+- **$|a|$ (valeur absolue)** : distance de $a$ à zéro ; $|-7| = 7$ et $|7| = 7$.
+- **Expression conjuguée** de $a + \sqrt{b}$ : $a - \sqrt{b}$.

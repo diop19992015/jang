@@ -178,3 +178,47 @@ Un forfait téléphonique coûte $2\,000$ FCFA par mois plus $50$ FCFA par minut
 - [x] $y = 50x + 2\,000$
 
 > La partie qui dépend des minutes est $50x$ ; la partie fixe est $b = 2\,000$. Donc $y = 50x + 2\,000$.
+
+## Question
+
+Une application affine $f$ vérifie $f(1) = 4$ et $f(4) = 13$. Quelle est son expression ?
+
+- [ ] $f(x) = 9x - 5$
+- [x] $f(x) = 3x + 1$
+- [ ] $f(x) = 3x + 4$
+- [ ] $f(x) = 4x + 1$
+
+> $a = \dfrac{f(4) - f(1)}{4 - 1} = \dfrac{13 - 4}{3} = 3$, puis $b = f(1) - 3 \times 1 = 4 - 3 = 1$. Donc $f(x) = 3x + 1$ ; vérification : $f(4) = 12 + 1 = 13$.
+
+## Question
+
+On pose $f(x) = |x - 2| + 1$. Quelle est l’expression de $f(x)$ lorsque $x < 2$ ?
+
+- [ ] $f(x) = x - 1$
+- [ ] $f(x) = x + 3$
+- [x] $f(x) = -x + 3$
+- [ ] $f(x) = -x - 1$
+
+> Si $x < 2$, alors $x - 2 < 0$ et $|x - 2| = -(x - 2) = -x + 2$. Donc $f(x) = -x + 2 + 1 = -x + 3$. Pour $x \geqslant 2$, on aurait $f(x) = x - 1$.
+
+## Question
+
+Le point $M(3\,; 7)$ appartient-il à la droite d’équation $y = 2x + 1$ ?
+
+- [x] Oui, car $2 \times 3 + 1 = 7$.
+- [ ] Non, car $2 \times 7 + 1 \neq 3$.
+- [ ] Oui, car $3 + 7 = 10$ est pair.
+- [ ] On ne peut pas savoir sans tracer la droite.
+
+> Un point appartient à la droite si ses coordonnées vérifient l’équation. On remplace $x$ par $3$ : $2 \times 3 + 1 = 7$, ce qui est bien l’ordonnée de $M$.
+
+## Question
+
+Quelle est la valeur de $|-8| + |3|$ ?
+
+- [ ] $-5$
+- [ ] $5$
+- [ ] $-11$
+- [x] $11$
+
+> La valeur absolue d’un nombre est sa distance à zéro, toujours positive ou nulle : $|-8| = 8$ et $|3| = 3$. Donc $|-8| + |3| = 8 + 3 = 11$.

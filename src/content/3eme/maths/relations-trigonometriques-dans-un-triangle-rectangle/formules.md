@@ -18,10 +18,11 @@ $$
 | $\sin$ | opposé | hypoténuse | hypoténuse connue ou cherchée |
 | $\tan$ | opposé | adjacent | l'hypoténuse n'intervient pas |
 
-:::formule Relation entre les trois rapports
+:::formule Relations entre les trois rapports
 $$
-\tan A = \frac{\sin A}{\cos A}
+\tan A = \frac{\sin A}{\cos A} \qquad \cos^2 A + \sin^2 A = 1
 $$
+Pour un angle aigu : $0 < \cos A < 1$ et $0 < \sin A < 1$.
 :::
 
 :::remarque Astuce de choix

@@ -22,7 +22,7 @@ Une **transformation du plan** associe à chaque point $M$ du plan un unique poi
 - la **translation** : on déplace la figure dans une direction, d'une même longueur ;
 - la **rotation** : on fait tourner la figure autour d'un centre, d'un certain angle ;
 - la **symétrie axiale** : on retourne la figure de part et d'autre d'une droite, appelée **axe** ;
-- la **symétrie centrale** : on retourne la figure autour d'un point, appelé **centre**.
+- la **symétrie centrale** : on fait faire un **demi-tour** à la figure autour d'un point, appelé **centre**.
 :::
 
 :::remarque Repérer les données dans un énoncé
@@ -73,7 +73,7 @@ Le triangle $A'B'C'$ a les mêmes longueurs et les mêmes angles que $ABC$ : $A'
 :::definition Rotation
 La rotation de centre $O$ et d'angle $\alpha$ associe à chaque point $M$ son image $M'$ telle que :
 - $OM' = OM$ ;
-- l'angle $\widehat{MOM'}$ mesure $\alpha$, dans le sens indiqué (souvent le sens direct, c'est-à-dire celui des aiguilles d'une montre opposé).
+- l'angle $\widehat{MOM'}$ mesure $\alpha$, dans le sens indiqué : le **sens direct** (contraire des aiguilles d'une montre) ou le sens indirect (celui des aiguilles d'une montre).
 :::
 
 :::methode Construire l'image d'un point par rotation
@@ -90,7 +90,7 @@ Tous les segments tournent de $90°$ : la droite $(AB)$ devient la droite $(A'B'
 :::
 
 :::piege Attention au sens de l'angle
-Un angle peut être tourné dans le sens horaire ou dans le sens direct. Lis le sens demandé dans l'énoncé : un angle de $90°$ dans le sens direct et un angle de $90°$ dans le sens horaire donnent deux images différentes.
+Une rotation peut se faire dans le sens des aiguilles d'une montre (sens indirect) ou dans le sens contraire (sens direct). Lis le sens demandé dans l'énoncé : un angle de $90°$ dans le sens direct et un angle de $90°$ dans le sens horaire donnent deux images différentes.
 :::
 
 ## La symétrie axiale
@@ -119,10 +119,10 @@ Les points de $(d)$ sont **fixes** : leur image est eux-mêmes.
 :::
 
 :::exemple Symétrie d'un rectangle
-Le rectangle $ABCD$ a son côté $[AB]$ posé sur l'axe $(d)$. Comme $A$ et $B$ appartiennent à $(d)$, ils sont fixes : $A' = A$ et $B' = B$. Les points $C$ et $D$ passent de l'autre côté de $(d)$. Le rectangle image $A'B'C'D'$ a les mêmes longueurs que $ABC$ et repose lui aussi sur $(d)$.
+Le rectangle $ABCD$ a son côté $[AB]$ posé sur l'axe $(d)$. Comme $A$ et $B$ appartiennent à $(d)$, ils sont fixes : $A' = A$ et $B' = B$. Les points $C$ et $D$ passent de l'autre côté de $(d)$. Le rectangle image $A'B'C'D'$ a les mêmes longueurs que $ABCD$ et repose lui aussi sur $(d)$.
 :::
 
-:::piege L'axe n'est pas un centre de rotation
+:::piege De part et d'autre de l'axe
 Dans une symétrie axiale, $M$ et $M'$ sont de **part et d'autre** de $(d)$, jamais du même côté. Si ton image reste du même côté de l'axe, tu as fait une translation au lieu d'une symétrie.
 :::
 
@@ -159,7 +159,7 @@ Soit le segment $[AB]$ et le point $O$ son milieu. L'image de $A$ est le point $
 :::
 
 :::remarque Ce qui n'est pas conservé
-La **position** des points change, ainsi que le **sens de parcours** d'une figure : après une symétrie axiale, la figure « retourne ». Les longueurs et les angles, eux, ne changent jamais.
+La **position** des points change. La **symétrie axiale** change en plus le **sens de parcours** d'une figure : si $A$, $B$, $C$ se suivent dans le sens des aiguilles d'une montre, $A'$, $B'$, $C'$ se suivent dans le sens contraire (la figure est « retournée », comme dans un miroir). La translation, la rotation et la symétrie centrale, elles, conservent le sens de parcours. Les longueurs et les angles ne changent jamais.
 :::
 
 :::exemple Vérifier la conservation
@@ -185,7 +185,7 @@ $$
 :::
 
 :::exemple Démontrer un parallélisme
-Soit $ABCD$ un parallélogramme. La translation qui envoie $A$ en $C$ envoie aussi $B$ en $D$, car $\overrightarrow{AB} = \overrightarrow{DC}$. L'image de la droite $(AB)$ est donc la droite $(CD)$. Or une translation transforme une droite en une droite parallèle : on conclut que
+Soit $ABCD$ un parallélogramme, donc $\overrightarrow{AD} = \overrightarrow{BC}$. La translation de vecteur $\overrightarrow{AD}$ envoie $A$ en $D$, et elle envoie $B$ en $C$ puisque $\overrightarrow{BC} = \overrightarrow{AD}$. L'image de la droite $(AB)$ est donc la droite $(DC)$. Or une translation transforme une droite en une droite parallèle : on conclut que
 $$
 (AB) \parallel (CD)
 $$
@@ -193,16 +193,16 @@ $$
 
 :::erreur Ce que le correcteur attend
 - La **transformation choisie** doit être nommée et ses données (vecteur, centre, axe) précisées.
-- La **propriété utilisée** doit être citée : « une translation conserve les longueurs », « la symétrie axiale transforme une droite en une droite perpendiculaire »…
+- La **propriété utilisée** doit être citée : « une translation conserve les longueurs », « la symétrie centrale transforme une droite en une droite parallèle »…
 - La **conclusion** doit être écrite en mots, pas seulement par un schéma.
 :::
 
 ## Ce qu'il faut retenir
 
-- Une transformation associe à chaque point un **image unique** ; les quatre étudiées en 3ème sont : translation, rotation, symétrie axiale, symétrie centrale.
+- Une transformation associe à chaque point une **image unique** ; les quatre étudiées en 3ème sont : translation, rotation, symétrie axiale, symétrie centrale.
 - La **translation** se définit par un **vecteur** : $\overrightarrow{MM'} = \vec{v}$, elle envoie chaque droite sur une droite parallèle.
 - La **rotation** se définit par un **centre** et un **angle** : $OM' = OM$.
 - La **symétrie axiale** se définit par un **axe**, qui est la **médiatrice** de $[MM']$ ; les points de l'axe sont fixes.
 - La **symétrie centrale** se définit par un **centre**, **milieu** de $[MM']$ ; c'est une rotation de $180°$.
-- Toutes les transformations **conservent** longueurs, angles, aires, alignements, milieux, parallélisme et rapports de longueurs.
+- Toutes les transformations **conservent** longueurs, angles, aires, alignements, milieux, parallélisme et rapports de longueurs ; seule la symétrie axiale change le sens de parcours.
 - Pour démontrer : choisir la transformation → écrire ce qu'elle transforme → citer la conservation → conclure.

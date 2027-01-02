@@ -72,10 +72,19 @@ Trois réflexes :
 - tu ne connais ni l'hypoténuse, ni un rapport avec elle, mais bien l'**adjacent** et l'**opposé** → tu utilises $\tan$ ;
 - rappelle-toi aussi que la tangente relie toujours les deux côtés qui ne sont pas l'hypoténuse.
 
-On retient également la relation :
+On retient également les relations, valables pour tout angle aigu $A$ :
 $$
-\tan A = \frac{\sin A}{\cos A}
+\tan A = \frac{\sin A}{\cos A} \qquad \cos^2 A + \sin^2 A = 1
 $$
+La seconde vient de Pythagore : $\dfrac{\text{adj}^2 + \text{opp}^2}{\text{hyp}^2} = \dfrac{\text{hyp}^2}{\text{hyp}^2} = 1$. Comme l'hypoténuse est le plus long côté, on a aussi $0 < \cos A < 1$ et $0 < \sin A < 1$.
+:::
+
+:::exemple Calculer $\sin A$ connaissant $\cos A$
+$A$ est un angle aigu et $\cos A = 0{,}8$. Alors $\sin^2 A = 1 - 0{,}8^2 = 1 - 0{,}64 = 0{,}36$. Comme $\sin A > 0$, $\sin A = 0{,}6$, puis $\tan A = \dfrac{0{,}6}{0{,}8} = 0{,}75$.
+:::
+
+:::remarque Angles complémentaires
+Dans $ABC$ rectangle en $A$, les angles $B$ et $C$ sont complémentaires ($B + C = 90°$) et le côté opposé à l'un est adjacent à l'autre. Donc $\sin B = \cos C$ et $\cos B = \sin C$ : par exemple $\sin 30° = \cos 60° = \dfrac{1}{2}$.
 :::
 
 ## Calculer un côté avec un angle donné
@@ -180,18 +189,18 @@ $$
 4. Applique la tangente (tu cherches l'opposé, la hauteur), puis arrondis au dixième.
 :::
 
-:::exemple La tour de la Renaissance
-Moussa se place à $180$ m du pied de la tour de la Renaissance à Dakar et mesure un angle d'élévation de $30°$ vers le sommet. Quelle est la hauteur $h$ de la tour ?
+:::exemple Le monument de la Renaissance africaine
+Moussa se place à $90$ m de l'axe du monument de la Renaissance africaine, à Dakar, et mesure un angle d'élévation de $30°$ vers le sommet (on néglige la hauteur de ses yeux). Quelle est la hauteur $h$ du monument ?
 
-Le triangle formé est rectangle : la tour est perpendiculaire au sol. L'angle connu est $30°$, l'adjacent est $180$ m et l'opposé est la hauteur $h$ :
+Le triangle formé est rectangle : le monument est vertical. L'angle connu est $30°$, l'adjacent est $90$ m et l'opposé est la hauteur $h$ :
 $$
-\tan 30° = \frac{h}{180}
+\tan 30° = \frac{h}{90}
 $$
 $$
-h = 180 \times \frac{\sqrt{3}}{3} = 60\sqrt{3} \approx 103{,}9 \text{ m}.
+h = 90 \times \frac{\sqrt{3}}{3} = 30\sqrt{3} \approx 52 \text{ m}.
 $$
 
-La tour mesure environ $104$ mètres.
+On retrouve la hauteur réelle du monument, environ $52$ mètres.
 :::
 
 :::exemple L'ombre d'un mât au marché de Sandaga
@@ -205,7 +214,7 @@ Avec un angle de $45°$, hauteur et ombre sont toujours égales.
 :::
 
 :::piege Depuis où la mesure est-elle faite ?
-Au BFEM, la distance est presque toujours donnée depuis le **pied** de l'objet. Si la mesure est faite depuis les yeux de l'observateur, il faut ajouter la hauteur de celui-ci à la hauteur calculée. Lis bien l'énoncé avant de poser ta relation.
+Au BFEM, la distance est presque toujours donnée depuis le **pied** de l'objet. Si l'angle est mesuré depuis les yeux de l'observateur, le triangle rectangle part de la hauteur des yeux : il faut **ajouter** cette hauteur (par exemple $1{,}5$ m) à la hauteur calculée. Lis bien l'énoncé avant de poser ta relation.
 :::
 
 ## Trigonométrie, Pythagore et Thalès : quel outil choisir ?
@@ -229,6 +238,7 @@ Dans les sujets de BFEM, ces outils se combinent souvent : on calcule d'abord un
 
 - Dans un triangle rectangle : $\cos = \dfrac{\text{adjacent}}{\text{hypoténuse}}$, $\sin = \dfrac{\text{opposé}}{\text{hypoténuse}}$, $\tan = \dfrac{\text{opposé}}{\text{adjacent}}$.
 - L'hypoténuse est toujours le côté opposé à l'angle droit ; les côtés opposé et adjacent dépendent de l'angle étudié.
+- $\tan A = \dfrac{\sin A}{\cos A}$ et $\cos^2 A + \sin^2 A = 1$ ; si $B$ et $C$ sont complémentaires, $\sin B = \cos C$.
 - Pour trouver un angle : on calcule la valeur du rapport, puis on utilise $\cos^{-1}$, $\sin^{-1}$ ou $\tan^{-1}$.
 - Valeurs remarquables : $\cos 30° = \dfrac{\sqrt{3}}{2}$, $\sin 30° = \dfrac{1}{2}$, $\tan 45° = 1$, $\cos 60° = \dfrac{1}{2}$, $\sin 60° = \dfrac{\sqrt{3}}{2}$, $\tan 60° = \sqrt{3}$.
 - Pour les hauteurs et les ombres : l'objet et le sol forment un triangle rectangle, on utilise le plus souvent la tangente.

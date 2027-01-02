@@ -36,9 +36,10 @@ et $\overrightarrow{w} = -2\overrightarrow{u}$.
 - $\overrightarrow{CD} = (2 - 5\,;\; -4 - 0) = (-3\,;\; -4)$
 - $\overrightarrow{BA} = (1 - 4\,;\; 2 - 6) = (-3\,;\; -4)$
 
-**A. 2.** $\overrightarrow{CD} = \overrightarrow{BA} = -\overrightarrow{AB}$ : ces vecteurs ont la même
-direction, la même norme et le même sens, ils sont donc **égaux**, et tous les deux
-opposés à $\overrightarrow{AB}$.
+**A. 2.** $\overrightarrow{CD}$ et $\overrightarrow{AB}$ ont des coordonnées opposées :
+$\overrightarrow{CD} = (-3\,;\; -4) = -\overrightarrow{AB}$. Ils ont donc la même direction et la même
+norme, mais des **sens opposés** : ils ne sont **pas égaux**, ils sont **opposés**. On remarque
+aussi que $\overrightarrow{CD} = \overrightarrow{BA}$ (mêmes coordonnées).
 
 **A. 3.** $\overrightarrow{AB} + \overrightarrow{CD} = (3 + (-3)\,;\; 4 + (-4)) = (0\,;\; 0) = \vec{0}$.
 C’est normal : additionner un vecteur à son opposé donne le vecteur nul.
@@ -59,8 +60,7 @@ de $\overrightarrow{v}$. La somme est donc $\overrightarrow{AC}$ (règle du tria
 négatif : $\overrightarrow{w}$ a la **même direction** que $\overrightarrow{u}$ mais le **sens opposé**.
 
 :::remarque Vérification
-Si tu trouves $\overrightarrow{AB} = (-3\,;\; -4)$ alors que $\overrightarrow{CD} = (-3\,;\; -4)$ aussi,
-regarde le sens : deux vecteurs égaux se suivent dans le même sens, ils ne se
-« croisent » pas. Le sens se lit sur les flèches de la figure ou dans l’ordre des
-lettres ($\overrightarrow{AB}$ va de $A$ en $B$).
+Si tu trouves $\overrightarrow{AB} = (-3\,;\; -4)$, tu as calculé départ − arrivée : tu as obtenu
+$\overrightarrow{BA}$ au lieu de $\overrightarrow{AB}$. Avec cette erreur, tu conclurais à tort que
+$\overrightarrow{AB} = \overrightarrow{CD}$. Toujours **arrivée − départ** : $\overrightarrow{AB}$ va de $A$ en $B$.
 :::

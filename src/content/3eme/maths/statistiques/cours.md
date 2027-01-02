@@ -21,7 +21,8 @@ Les statistiques sont au programme chaque année au BFEM : tableau à compléter
 - **Individu** : un membre de la population (un élève).
 - **Variable** : la caractéristique étudiée (la note, l’âge, le moyen de transport).
 - **Modalité** : une valeur possible de la variable (la note $12$, le bus).
-- **Effectif $n_i$** : le nombre d’individus ayant la modalité $n_i$.
+- **Effectif $n_i$** : le nombre d’individus ayant la modalité $x_i$.
+- **Caractère quantitatif** (note, taille : un nombre) ou **qualitatif** (moyen de transport, couleur : un mot). Un caractère quantitatif est **discret** s’il prend des valeurs isolées (nombre d’enfants), **continu** s’il peut prendre toutes les valeurs d’un intervalle (taille, masse).
 - **Effectif total $n$** : la somme des effectifs.
 :::
 
@@ -108,7 +109,31 @@ $$
 \bar{x} = \frac{16 + 27 + 40 + 55 + 36 + 26 + 14}{20} = \frac{214}{20} = 10{,}7
 $$
 
-La moyenne de la classe est $10,7$. Elle est bien comprise entre $8$ et $14$. ✓
+La moyenne de la classe est $10{,}7$. Elle est bien comprise entre $8$ et $14$. ✓
+:::
+
+## Mode et étendue
+
+:::definition Mode et étendue
+- Le **mode** est la modalité qui a le **plus grand effectif**. Dans la série des notes, c’est $11$ (effectif $5$).
+- L’**étendue** est la différence entre la plus grande et la plus petite valeur : ici $14 - 8 = 6$. Elle mesure la dispersion de la série.
+:::
+
+## Effectifs cumulés croissants et décroissants
+
+:::definition Effectifs cumulés
+- L’**effectif cumulé croissant** (ECC) d’une modalité est le nombre d’individus dont la valeur est **inférieure ou égale** à cette modalité.
+- L’**effectif cumulé décroissant** (ECD) d’une modalité est le nombre d’individus dont la valeur est **supérieure ou égale** à cette modalité.
+:::
+
+:::exemple Série des notes
+| Note | 8 | 9 | 10 | 11 | 12 | 13 | 14 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Effectif | 2 | 3 | 4 | 5 | 3 | 2 | 1 |
+| ECC | 2 | 5 | 9 | 14 | 17 | 19 | 20 |
+| ECD | 20 | 18 | 15 | 11 | 6 | 3 | 1 |
+
+Lecture : $9$ élèves ont au plus $10$ (ECC) ; $11$ élèves ont au moins $11$ (ECD). Contrôle : le dernier ECC et le premier ECD valent tous deux $n = 20$.
 :::
 
 ## La médiane
@@ -152,7 +177,7 @@ Chaque modalité est représentée par un bâton dont la hauteur est proportionn
 4. Titre du graphique et unités sont obligatoires.
 :::
 
-### Le diagramme circulaire
+### Le diagramme circulaire et le diagramme semi-circulaire
 
 Chaque modalité est un secteur angulaire dont l’angle est proportionnel à sa fréquence.
 
@@ -171,15 +196,56 @@ $$
 Contrôle : $144 + 108 + 72 + 36 = 360°$ ✓.
 :::
 
+:::formule Diagramme semi-circulaire
+Dans un demi-disque, la série totale correspond à $180°$ :
+$$
+\alpha_i = 180° \times \frac{n_i}{n}
+$$
+Avec les mêmes fréquences, le bus occuperait $180 \times 0{,}40 = 72°$.
+:::
+
 :::methode Construire un diagramme circulaire
 1. Calculer la fréquence de chaque modalité.
 2. Multiplier chaque fréquence par $360°$ (à la calculatrice).
 3. Reporter les angles avec un rapporteur au centre du disque.
-4. Couler chaque secteur et légender avec le nom et le pourcentage.
+4. Colorier chaque secteur et légender avec le nom et le pourcentage.
 :::
 
 :::piege Trois nombres à ne pas confondre
 Pour une modalité, on te demande tour à tour l’**effectif** (un nombre d’individus), la **fréquence** (entre $0$ et $1$ ou en %) et l’**angle** (en degrés, entre $0°$ et $360°$). Un angle s’écrit toujours avec le symbole $°$ : écrire « $40$ » pour « $40\,\%$ » coûte un point.
+:::
+
+## Séries regroupées en classes
+
+Quand le caractère est continu (taille, masse, âge précis) ou prend beaucoup de valeurs, on regroupe les valeurs en **classes** de la forme $[a\,;\,b[$.
+
+:::definition Classe, amplitude et centre
+- La classe $[a\,;\,b[$ contient les valeurs $x$ telles que $a \leqslant x < b$.
+- Son **amplitude** est $b - a$ et son **centre** est $\dfrac{a + b}{2}$.
+- La **classe modale** est la classe de plus grand effectif.
+:::
+
+:::exemple Tailles de 30 élèves (en cm)
+| Taille | $[150\,;\,155[$ | $[155\,;\,160[$ | $[160\,;\,165[$ | $[165\,;\,170[$ | $[170\,;\,175[$ |
+| --- | --- | --- | --- | --- | --- |
+| Effectif | 4 | 8 | 10 | 6 | 2 |
+| Centre | 152,5 | 157,5 | 162,5 | 167,5 | 172,5 |
+| ECC | 4 | 12 | 22 | 28 | 30 |
+
+- Classe modale : $[160\,;\,165[$ (effectif $10$).
+- Moyenne : on remplace chaque classe par son **centre** :
+$$
+\bar{x} = \frac{4 \times 152{,}5 + 8 \times 157{,}5 + 10 \times 162{,}5 + 6 \times 167{,}5 + 2 \times 172{,}5}{30} = \frac{4\,845}{30} = 161{,}5 \text{ cm}
+$$
+- Classe médiane : la $15^{\text{e}}$ valeur est dans la classe dont l’ECC dépasse $15$ pour la première fois, soit $[160\,;\,165[$.
+:::
+
+:::formule Histogramme
+On représente une série regroupée en classes de même amplitude par un **histogramme** : des rectangles **accolés**, un par classe, de largeur l’amplitude et de hauteur proportionnelle à l’effectif.
+:::
+
+:::remarque Moyenne approchée
+Avec des classes, la moyenne calculée à partir des centres est une **valeur approchée** de la vraie moyenne : on suppose que les valeurs de chaque classe sont réparties autour de son centre.
 :::
 
 ## Interpréter et comparer deux populations
@@ -225,5 +291,8 @@ Ne jamais calculer « de tête » : recopie le tableau avec ses colonnes (modali
 - La somme des effectifs vaut $n$ ; la somme des fréquences vaut $1$ (ou $100\,\%$).
 - **Moyenne** : somme des (effectif × modalité) divisée par $n$.
 - **Médiane** : valeur qui coupe la série en deux ; pour $n$ pair, moyenne des deux valeurs centrales.
-- **Diagramme en bâtons** : hauteur ∝ effectif. **Diagramme circulaire** : $\alpha = 360° \times$ fréquence, et les angles totalisent $360°$.
+- **Mode** : modalité de plus grand effectif ; **étendue** : plus grande valeur moins plus petite.
+- **ECC** : nombre d’individus ayant au plus la valeur ; **ECD** : nombre d’individus ayant au moins la valeur.
+- Série en classes : centre $\dfrac{a+b}{2}$, classe modale, moyenne calculée avec les centres, histogramme.
+- **Diagramme en bâtons** : hauteur ∝ effectif. **Diagramme circulaire** : $\alpha = 360° \times$ fréquence, et les angles totalisent $360°$ ($180°$ pour un diagramme semi-circulaire).
 - Comparer deux populations, c’est comparer leurs moyennes (ou fréquences) et conclure avec des chiffres.

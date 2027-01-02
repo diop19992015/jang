@@ -32,7 +32,7 @@ Résoudre les équations suivantes :
 Un terrain carré du marché de Sandaga a une surface de $1764$ m².
 
 6. Calculer la longueur du côté de ce terrain. (1,5 point)
-7. Un allumeur relie deux bornes de ce terrain par la diagonale. Calculer la longueur de cette diagonale, arrondie à $0,1$ m près, en prenant $\sqrt{2} \approx 1,41$. (1,5 point)
+7. On tend une corde entre deux coins opposés du terrain, le long de la diagonale. Calculer la longueur de cette diagonale, arrondie à $0{,}1$ m près, en prenant $\sqrt{2} \approx 1{,}41$. (1,5 point)
 
 ## Solution
 
@@ -102,12 +102,12 @@ La diagonale d’un carré de côté $a$ est $d = a\sqrt{2}$. Ici $a = 42$ m, do
 $$
 d = 42\sqrt{2} \approx 42 \times 1{,}41 = 59{,}22
 $$
-Arrondie à $0,1$ m près :
+Arrondie à $0{,}1$ m près :
 $$
 d \approx 59{,}2 \text{ m}
 $$
 
-On pouvait aussi calculer $d = \sqrt{42^2+42^2} = \sqrt{3528} \approx 59{,}2$ m.
+On pouvait aussi écrire $d = \sqrt{42^2+42^2} = \sqrt{3528}$. Avec la calculatrice, $\sqrt{3528} \approx 59{,}4$ m : l’écart avec $59{,}2$ m vient de l’arrondi $\sqrt{2} \approx 1{,}41$ imposé par l’énoncé (en réalité $\sqrt{2} \approx 1{,}414$). On donne la réponse avec la valeur demandée : $59{,}2$ m.
 
 :::erreur Pièges de l’épreuve
 1. Oublier une solution dans la Partie B : chaque équation $x^2 = a$ attend **deux** solutions.

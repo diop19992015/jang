@@ -42,7 +42,9 @@ $ABCD$ est un parallélogramme : les côtés opposés sont portés par des vecte
 égaux, donc $\overrightarrow{AD} = \overrightarrow{BC}$.
 
 - $\overrightarrow{BC} = (3 - 5\,;\; -2 - 4) = (-2\,;\; -6)$
-- $D = A + \overrightarrow{AD} = (-1 + (-2)\,;\; 2 + (-6)) = (-3\,;\; -4)$
+- Avec $D(x_D\,;\, y_D)$ : $\overrightarrow{AD} = (x_D + 1\,;\; y_D - 2)$.
+- Deux vecteurs égaux ont les mêmes coordonnées : $x_D + 1 = -2$ et $y_D - 2 = -6$,
+  donc $x_D = -3$ et $y_D = -4$ : $D(-3\,;\; -4)$.
 
 Vérification : $\overrightarrow{DC} = (3 - (-3)\,;\; -2 - (-4)) = (6\,;\; 2) = \overrightarrow{AB}$ :
 le parallélogramme est bien construit.
@@ -70,6 +72,9 @@ Ces deux vecteurs sont **non nuls** (leur norme n’est pas nulle) et colinéair
 les droites $(MN)$ et $(AC)$ sont donc **parallèles** (le facteur négatif signifie
 seulement que les deux vecteurs ont des sens opposés).
 
+On retrouve le théorème de la droite des milieux : dans le triangle $ABC$, $N$ est le
+milieu de $[AB]$ et $M$ celui de $[BC]$, donc $(MN) \parallel (AC)$ et $MN = \dfrac{1}{2}AC$.
+
 **5. Alignement de $A$, $B$ et $P$**
 
 Les points $A$, $B$, $P$ sont alignés si et seulement si $\overrightarrow{AP}$ et
@@ -91,6 +96,7 @@ $P$ sont alignés**, et $B$ est le milieu de $[AP]$ puisque $\overrightarrow{AB}
    **composantes**, pas la longueur.
 3. Interpréter $\lambda < 0$ comme « pas parallèle » : le signe de $\lambda$ ne concerne
    que le **sens**, pas la direction.
-4. Calculer $D$ avec $D = B + C - A$ sans vérifier : ici $\overrightarrow{AD} = \overrightarrow{BC}$ est
-   plus direct et se vérifie par $\overrightarrow{DC} = \overrightarrow{AB}$.
+4. Se tromper dans l’ordre des sommets : pour le parallélogramme $ABCD$, c’est
+   $\overrightarrow{AD} = \overrightarrow{BC}$ (et non $\overrightarrow{AD} = \overrightarrow{CB}$). On vérifie toujours avec
+   $\overrightarrow{DC} = \overrightarrow{AB}$.
 :::

@@ -10,9 +10,7 @@ indices:
 
 ## Énoncé
 
-On donne $a = 5$, $b = 12$ et $c = 49$.
-
-1. Calculer $\sqrt{c}$, $\sqrt{100}$ et $\sqrt{\dfrac{1}{4}}$.
+1. Calculer $\sqrt{49}$, $\sqrt{100}$ et $\sqrt{\dfrac{1}{4}}$.
 2. Écrire sous la forme $k\sqrt{\phantom{x}}$ (avec $k$ entier) les nombres $\sqrt{12}$, $\sqrt{18}$, $\sqrt{50}$ et $\sqrt{48}$.
 3. Calculer :
    - $\sqrt{75} + \sqrt{48}$ ;

@@ -42,14 +42,14 @@ m(\widehat{ACB}) = m(\widehat{ADB}) \quad \text{si les deux interceptent l'arc }
 $$
 :::
 
-:::formule Angle inscrit dans un demi-cercle (Thalès)
+:::formule Angle inscrit dans un demi-cercle
 $$
 [AB] \text{ diamètre},\ C \text{ sur le cercle} \implies m(\widehat{ACB}) = 90°
 $$
 Réciproque : $m(\widehat{ACB}) = 90°$ et $A$, $C$, $B$ sur le cercle $\implies$ $[AB]$ est un diamètre.
 :::
 
-:::formule Arcs des angles supplémentaires
+:::formule Sommets de part et d'autre d'une corde
 Si $C$ et $D$ sont de part et d'autre de la corde $[AB]$, alors :
 $$
 m(\widehat{ACB}) + m(\widehat{ADB}) = 180°
@@ -86,10 +86,17 @@ m(\widehat{A}) + m(\widehat{C}) = 180° \qquad m(\widehat{B}) + m(\widehat{D}) =
 $$
 :::
 
+:::formule Polygone régulier à $n$ côtés
+$$
+m(\text{angle au centre}) = \frac{360°}{n}
+$$
+Hexagone régulier : angle au centre $60°$ et côté égal au rayon.
+:::
+
 :::remarque Ordre de méthode pour un exercice de BFEM
 1. Noter tous les arcs donnés et compléter avec $360°$ (ou $180°$ sur un demi-cercle).
 2. Classer chaque angle : au centre ou inscrit.
 3. Appliquer « arc ÷ 2 » ou « arc en entier » selon le cas.
 4. Vérifier avec la somme des angles du triangle.
-5. Si un diamètre apparaît : angle droit → Pythagore / Thalès pour les longueurs.
+5. Si un diamètre apparaît : angle droit → Pythagore ou trigonométrie pour les longueurs.
 :::

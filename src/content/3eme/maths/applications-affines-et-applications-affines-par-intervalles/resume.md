@@ -34,6 +34,12 @@ x = \frac{y_0 - b}{a}
 $$
 :::
 
+:::formule Déterminer $a$ et $b$
+$$
+a = \frac{f(x_2) - f(x_1)}{x_2 - x_1} \qquad b = f(x_1) - ax_1
+$$
+:::
+
 :::formule Sur un intervalle
 Si $a > 0$ et $x \in [c\,; d]$, alors $y \in [f(c)\,; f(d)]$.
 Si $a < 0$, alors $y \in [f(d)\,; f(c)]$ (bornes inversées).
@@ -44,6 +50,13 @@ On applique **l’expression de la tranche** dans laquelle se trouve $x$ :
 $$
 P(x) = 750x \ (0 \leqslant x \leqslant 20) \qquad P(x) = 15000 + 700(x-20) \ (x > 20)
 $$
+:::
+
+:::formule Valeur absolue
+$$
+|x| = x \ (x \geqslant 0) \qquad |x| = -x \ (x < 0)
+$$
+Exemple : $|x - 2| + 1 = x - 1$ si $x \geqslant 2$ et $-x + 3$ si $x < 2$.
 :::
 
 ## Méthode express
@@ -74,4 +87,6 @@ $$
 - **Croissante / décroissante** : $y$ augmente / diminue quand $x$ augmente.
 - **Image** : valeur de $y$ obtenue pour une valeur donnée de $x$.
 - **Antécédent** : valeur de $x$ qui donne une valeur donnée de $y$.
+- **Application linéaire** : application affine avec $b = 0$ ($y = ax$).
 - **Application par intervalles** : expression différente selon la tranche de $x$.
+- **Valeur absolue** $|x|$ : distance de $x$ à zéro.

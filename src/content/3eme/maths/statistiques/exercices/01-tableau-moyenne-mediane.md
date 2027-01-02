@@ -66,7 +66,7 @@ $$
 \bar{x} = \frac{32 + 60 + 60 + 42 + 32}{20} = \frac{226}{20} = 11{,}3
 $$
 
-La moyenne de la série est $11,3$. Elle est comprise entre $8$ et $16$ ✓.
+La moyenne de la série est $11{,}3$. Elle est comprise entre $8$ et $16$ ✓.
 
 **4. Médiane.**
 

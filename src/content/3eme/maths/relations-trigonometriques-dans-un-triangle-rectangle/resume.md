@@ -32,6 +32,12 @@ $$
 | $60°$ | $\dfrac{1}{2}$ | $\dfrac{\sqrt{3}}{2}$ | $\sqrt{3}$ |
 :::
 
+:::formule Relations entre les rapports
+$$
+\tan A = \frac{\sin A}{\cos A} \qquad \cos^2 A + \sin^2 A = 1 \qquad \sin B = \cos C \ (B + C = 90°)
+$$
+:::
+
 :::formule Trouver un angle
 Si $\cos B = 0{,}6$, alors $B = \cos^{-1}(0{,}6) \approx 53{,}1°$. De même avec $\sin^{-1}$ et $\tan^{-1}$. Calculatrice en **degrés**.
 :::
@@ -54,7 +60,7 @@ $$
 :::erreur Les erreurs qui coûtent des points
 1. Confondre côté opposé et côté adjacent quand on change d'angle.
 2. Écrire $BC = 7 \times \cos B$ alors que $\cos B = \dfrac{7}{BC}$ : il faut $BC = \dfrac{7}{\cos B}$.
-3. Appuyer sur $\cos$ au lieu de $\cos^{-1}$ (calculatrice pas en degrés).
+3. Appuyer sur $\cos$ au lieu de $\cos^{-1}$, ou laisser la calculatrice en radians au lieu des degrés.
 4. Oublier l'unité ou arrondir trop tôt dans le calcul.
 5. Utiliser la trigonométrie là où la figure contient des parallèles (Thalès) : choisir le bon outil.
 :::

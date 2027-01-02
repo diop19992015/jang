@@ -178,3 +178,47 @@ Les droites d'équations $y = x + 1$ et $y = -x + 5$ se coupent en un point. Leq
 - [ ] $(0\,; 1)$
 
 > On résout $x + 1 = -x + 5$ : $2x = 4$, $x = 2$, puis $y = 2 + 1 = 3$. Le point d'intersection est $(2\,; 3)$.
+
+## Question
+
+On veut résoudre $2x + 3y = 13$ et $3x + 2y = 12$ par addition, en éliminant $x$. Par quels nombres peut-on multiplier les deux équations ?
+
+- [ ] Par $2$ et par $3$
+- [x] Par $3$ et par $-2$
+- [ ] Par $3$ et par $2$
+- [ ] Par $-1$ et par $-1$
+
+> En multipliant la première par $3$ et la seconde par $-2$, on obtient $6x + 9y = 39$ et $-6x - 4y = -24$ : les coefficients de $x$ sont opposés. La somme donne $5y = 15$, donc $y = 3$, puis $x = 2$.
+
+## Question
+
+Le couple $(1\,; 4)$ est-il solution du système $2x + y = 6$ et $x + 3y = 12$ ?
+
+- [ ] Oui, il vérifie les deux équations.
+- [x] Non : il vérifie la première équation mais pas la seconde.
+- [ ] Non : il vérifie la seconde équation mais pas la première.
+- [ ] On ne peut pas savoir sans tracer les droites.
+
+> Première équation : $2 \times 1 + 4 = 6$ ✓. Seconde : $1 + 3 \times 4 = 13 \neq 12$ ✗. Un couple n'est solution du système que s'il vérifie **les deux** équations.
+
+## Question
+
+Dans une classe de $45$ élèves, il y a $7$ filles de plus que de garçons. Combien y a-t-il de garçons ?
+
+- [ ] $26$
+- [ ] $22$
+- [x] $19$
+- [ ] $38$
+
+> Soient $f$ le nombre de filles et $g$ le nombre de garçons : $f + g = 45$ et $f = g + 7$. Par substitution : $g + 7 + g = 45$, $2g = 38$, $g = 19$ ; donc $f = 26$. Vérification : $19 + 26 = 45$. ✓
+
+## Question
+
+Quelle équation peut-on associer à la droite qui passe par les points $(0\,; 6)$ et $(3\,; 0)$ ?
+
+- [ ] $x + 2y = 6$
+- [ ] $x + y = 6$
+- [x] $2x + y = 6$
+- [ ] $3x + 6y = 0$
+
+> On teste les deux points : $2 \times 0 + 6 = 6$ ✓ et $2 \times 3 + 0 = 6$ ✓. Avec $x + 2y = 6$, le point $(0\,; 6)$ donnerait $12 \neq 6$.

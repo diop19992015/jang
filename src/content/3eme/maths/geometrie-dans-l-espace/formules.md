@@ -56,6 +56,18 @@ $$
 - Hexagone régulier : aire donnée par l’énoncé ou décomposée en triangles
 :::
 
+## Réduction et agrandissement
+
+:::formule Coefficient $k$
+Section d’une pyramide ou d’un cône par un plan parallèle à la base, à la distance $h'$ du sommet :
+$$
+k = \frac{h'}{h}
+$$
+$$
+\ell' = k\,\ell \qquad \mathcal{A}' = k^2 \mathcal{A} \qquad V' = k^3 V
+$$
+:::
+
 ## Aires des solides
 
 :::formule Cylindre

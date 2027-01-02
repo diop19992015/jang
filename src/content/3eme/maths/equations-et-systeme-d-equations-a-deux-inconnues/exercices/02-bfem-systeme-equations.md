@@ -72,7 +72,7 @@ $$
 
 Vérification : $3 + 2 \times 4 = 11$ ✓ et $3 \times 3 - 4 = 5$ ✓.
 
-*Barème :* mise en forme de la substitution (2 pts), résolution de l’équation à une inconnue (2 pt), valeur de $y$ et couple solution (1 pt), vérification (1 pt) → **6 pts**.
+*Barème :* mise en forme de la substitution (2 pts), résolution de l’équation à une inconnue (2 pts), valeur de $y$ et couple solution (1 pt), vérification (1 pt) → **6 pts**.
 
 **B. Prix de la tomate et de l’aubergine.**
 
@@ -98,7 +98,7 @@ $$
 \right.
 $$
 
-On multiplie la première par $3$ et la seconde par $2$ :
+On utilise la méthode par addition (combinaison) : on multiplie la première par $3$ et la seconde par $2$ pour obtenir le même coefficient devant $a$ :
 $$
 \left\{
 \begin{aligned}

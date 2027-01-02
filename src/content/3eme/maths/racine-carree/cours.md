@@ -29,7 +29,7 @@ $$
 - $\sqrt{49} = 7$ car $7 \geqslant 0$ et $7^2 = 49$.
 - $\sqrt{\dfrac{9}{25}} = \dfrac{3}{5}$ car $\left(\dfrac{3}{5}\right)^2 = \dfrac{9}{25}$.
 - $\sqrt{0} = 0$ car $0^2 = 0$.
-- $\sqrt{2,25} = 1,5$ car $1,5^2 = 2,25$.
+- $\sqrt{2{,}25} = 1{,}5$ car $1{,}5^2 = 2{,}25$.
 :::
 
 :::erreur Attention : la racine carrée est toujours positive
@@ -61,13 +61,14 @@ $$
 (\sqrt{a})^2 = a
 $$
 $$
-\sqrt{a^2} = |a|
-$$
-$$
 \sqrt{a} \times \sqrt{b} = \sqrt{a \times b}
 $$
 $$
 \frac{\sqrt{a}}{\sqrt{b}} = \sqrt{\frac{a}{b}} \quad (b > 0)
+$$
+Pour **tout** nombre $a$ (positif ou négatif) :
+$$
+\sqrt{a^2} = |a|
 $$
 :::
 
@@ -200,6 +201,24 @@ $$
 (a+\sqrt{b})(a-\sqrt{b}) = a^2 - b
 $$
 Exemple : $(5+\sqrt{3})(5-\sqrt{3}) = 25 - 3 = 22$.
+
+De même $(a + \sqrt{b})^2 = a^2 + 2a\sqrt{b} + b$ : par exemple $(1 + \sqrt{3})^2 = 1 + 2\sqrt{3} + 3 = 4 + 2\sqrt{3}$.
+:::
+
+### Rendre rationnel un dénominateur
+
+:::methode Supprimer le radical du dénominateur
+- Dénominateur $\sqrt{b}$ : on multiplie le numérateur et le dénominateur par $\sqrt{b}$, car $\sqrt{b} \times \sqrt{b} = b$.
+- Dénominateur $a + \sqrt{b}$ : on multiplie en haut et en bas par l’**expression conjuguée** $a - \sqrt{b}$, car $(a + \sqrt{b})(a - \sqrt{b}) = a^2 - b$.
+:::
+
+:::exemple Deux quotients à rendre rationnels
+$$
+\frac{6}{\sqrt{3}} = \frac{6 \times \sqrt{3}}{\sqrt{3} \times \sqrt{3}} = \frac{6\sqrt{3}}{3} = 2\sqrt{3}
+$$
+$$
+\frac{2}{3 - \sqrt{5}} = \frac{2(3 + \sqrt{5})}{(3 - \sqrt{5})(3 + \sqrt{5})} = \frac{2(3 + \sqrt{5})}{9 - 5} = \frac{3 + \sqrt{5}}{2}
+$$
 :::
 
 ## Racines carrées et comparaison
@@ -210,11 +229,13 @@ $$
 \sqrt{a} \leqslant \sqrt{b}
 $$
 Ainsi $\sqrt{8} < \sqrt{11}$ car $8 < 11$, et $\sqrt{17} > \sqrt{13}$ car $17 > 13$.
+
+Pour comparer $2\sqrt{3}$ et $3\sqrt{2}$, on fait rentrer les coefficients sous le radical : $2\sqrt{3} = \sqrt{12}$ et $3\sqrt{2} = \sqrt{18}$, donc $2\sqrt{3} < 3\sqrt{2}$.
 :::
 
 :::remarque Les trois racines à connaître
 $$
-\sqrt{2} \approx 1,414 \qquad \sqrt{3} \approx 1,732 \qquad \sqrt{5} \approx 2,236
+\sqrt{2} \approx 1{,}414 \qquad \sqrt{3} \approx 1{,}732 \qquad \sqrt{5} \approx 2{,}236
 $$
 Elles servent à estimer une longueur ou à vérifier une réponse de Pythagore.
 :::
@@ -259,10 +280,11 @@ Un résultat de racine carrée doit être **positif** : si tu trouves $-10$ cm c
 
 ## Ce qu’il faut retenir
 
-- $\sqrt{a}$ est le **nombre positatif ou nul** dont le carré vaut $a$, pour $a \geqslant 0$.
+- $\sqrt{a}$ est le **nombre positif ou nul** dont le carré vaut $a$, pour $a \geqslant 0$.
 - $(\sqrt{a})^2 = a$ et $\sqrt{a^2} = |a|$.
 - $\sqrt{a} \times \sqrt{b} = \sqrt{ab}$ et $\dfrac{\sqrt{a}}{\sqrt{b}} = \sqrt{\dfrac{a}{b}}$.
 - L’équation $x^2 = a$ ($a \geqslant 0$) a **deux solutions opposées** ; si $a < 0$, pas de solution.
 - Pour simplifier : $\sqrt{12} = 2\sqrt{3}$, $\sqrt{75} = 5\sqrt{3}$, $\sqrt{48} = 4\sqrt{3}$.
 - On additionne uniquement des **radicaux semblables** : $\sqrt{75}+\sqrt{48} = 9\sqrt{3}$.
-- En calcul, on ne met **jamais** deux opérateurs d’un coup sous le radical : $\sqrt{9}+\sqrt{16} = 7 \neq 5$.
+- En général $\sqrt{a + b} \neq \sqrt{a} + \sqrt{b}$ : $\sqrt{9}+\sqrt{16} = 7$ alors que $\sqrt{9+16} = 5$.
+- Pour rendre rationnel un dénominateur : multiplier par $\sqrt{b}$, ou par l’expression conjuguée $a - \sqrt{b}$.

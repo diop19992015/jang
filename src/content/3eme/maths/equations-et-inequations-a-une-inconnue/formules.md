@@ -35,7 +35,7 @@ $$
 | $x$ augmenté de $5$ | $x + 5$ |
 | $x$ diminué de $5$ | $x - 5$ |
 | le carré de $x$ | $x^2$ |
-| le nombre complémentant $x$ à $100$ | $100 - x$ |
+| le complément de $x$ à $100$ | $100 - x$ |
 | la somme de $x$ et de $y$ | $x + y$ |
 | « est égal à » | $=$ |
 | « est plus grand que » | $>$ |

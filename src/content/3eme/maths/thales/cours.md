@@ -22,15 +22,11 @@ Le théorème de Thalès tombe presque chaque année au BFEM, souvent combiné a
 
 ## La configuration de Thalès
 
-On a deux droites $(d)$ et $(d')$ **sécantes en $A$**. Deux droites parallèles coupent ces deux sécantes :
-- la parallèle passant par $B$ coupe $(d')$ en $M$ ;
-- la parallèle passant par $C$ coupe $(d')$ en $N$.
-
-Autrement dit, on a $(BM) \parallel (CN)$.
+On a deux droites $(d)$ et $(d')$ **sécantes en $A$**. Sur $(d)$, on place les points $M$ et $B$ ; sur $(d')$, les points $N$ et $C$. Les droites $(MN)$ et $(BC)$ sont **parallèles**.
 
 :::remarque Deux configurations possibles
-- **Configuration « triangle »** : les points $B$ et $C$ sont du même côté de $A$, et $M$, $N$ aussi. Les droites parallèles sont à l'intérieur du triangle $ABC$ ou à l'extérieur.
-- **Configuration « papillon »** : les points sont de part et d'autre de $A$. Les rapports restent valables mais attention aux signes et à l'ordre des points.
+- **Configuration « triangle »** : $M$ et $B$ sont du même côté de $A$, ainsi que $N$ et $C$. La parallèle $(MN)$ coupe les côtés du triangle $ABC$ (ou leurs prolongements au-delà de $B$ et $C$).
+- **Configuration « papillon »** : $A$ est **entre** $M$ et $B$, et **entre** $N$ et $C$. Les triangles $AMN$ et $ABC$ sont « tête-bêche ». Les égalités de rapports restent les mêmes : on écrit toujours les longueurs en partant de $A$.
 :::
 
 ## Le théorème de Thalès
@@ -43,12 +39,11 @@ $$
 :::
 
 :::erreur Attention à l'ordre des lettres !
-Le rapport s'écrit toujours en partant du point d'intersection $A$ :
+On compare deux triangles, $AMN$ et $ABC$. Dans chaque rapport, on met au numérateur un côté du triangle $AMN$ et au dénominateur le côté **correspondant** du triangle $ABC$ :
 $$
-\frac{\text{petit côté}}{\text{grand côté}} = \frac{\text{petit côté}}{\text{grand côté}} = \frac{\text{parallèle}}{\text{parallèle}}
+\frac{AM}{AB} = \frac{AN}{AC} = \frac{MN}{BC}
 $$
-
-Une erreur d'ordre des lettres fausse tout le calcul. Écris les rapports **avant** de remplacer par les nombres.
+Les deux premiers rapports partent du point d'intersection $A$ ; le troisième relie les deux parallèles. Une erreur d'ordre des lettres fausse tout le calcul : écris les rapports **avant** de remplacer par les nombres.
 :::
 
 :::methode Utiliser Thalès pour calculer une longueur
@@ -79,12 +74,29 @@ MN = \frac{3 \times 10}{7{,}5} = \frac{30}{7{,}5} = 4 \text{ cm}.
 $$
 :::
 
+:::exemple Configuration papillon
+Les droites $(MB)$ et $(NC)$ se coupent en $A$, avec $A$ entre $M$ et $B$ et entre $N$ et $C$, et $(MN) \parallel (BC)$. On donne $AM = 2$ cm, $AB = 5$ cm, $AN = 3$ cm et $BC = 7{,}5$ cm.
+$$
+\frac{AM}{AB} = \frac{AN}{AC} = \frac{MN}{BC} \implies \frac{2}{5} = \frac{3}{AC} = \frac{MN}{7{,}5}
+$$
+Donc $AC = \dfrac{5 \times 3}{2} = 7{,}5$ cm et $MN = \dfrac{2 \times 7{,}5}{5} = 3$ cm.
+:::
+
+:::methode Partager un segment en parts égales
+Pour partager $[AB]$ en $3$ parts égales avec la règle non graduée et le compas :
+1. Tracer une demi-droite $[Ax)$ et y reporter au compas trois longueurs égales : $AC_1 = C_1C_2 = C_2C_3$.
+2. Tracer $(C_3B)$.
+3. Tracer les parallèles à $(C_3B)$ passant par $C_1$ et $C_2$ : elles coupent $[AB]$ en $M_1$ et $M_2$.
+
+D'après le théorème de Thalès, $\dfrac{AM_1}{AB} = \dfrac{AC_1}{AC_3} = \dfrac{1}{3}$ : $[AB]$ est bien partagé en trois parts égales.
+:::
+
 ## La réciproque du théorème de Thalès
 
 La réciproque sert à **démontrer** que deux droites sont parallèles.
 
 :::formule Réciproque
-Si $A$, $B$, $M$ sont alignés dans cet ordre, $A$, $C$, $N$ sont alignés dans cet ordre, et si
+Si les points $A$, $M$, $B$ d'une part et $A$, $N$, $C$ d'autre part sont alignés **dans le même ordre**, et si
 $$
 \frac{AM}{AB} = \frac{AN}{AC}
 $$
@@ -111,6 +123,10 @@ Les deux rapports sont égaux et les points sont alignés dans le même ordre, d
 - La **réciproque** part de l'égalité des rapports et conclut au parallélisme.
 
 Dans une démonstration, précise toujours laquelle tu utilises.
+:::
+
+:::remarque Démontrer que deux droites ne sont pas parallèles
+Si $\dfrac{AM}{AB} \neq \dfrac{AN}{AC}$, les droites $(MN)$ et $(BC)$ ne sont **pas** parallèles : si elles l'étaient, le théorème de Thalès donnerait des rapports égaux. Exemple : $\dfrac{2}{6} \approx 0{,}33$ et $\dfrac{3}{8} = 0{,}375$.
 :::
 
 ## Agrandissement et réduction

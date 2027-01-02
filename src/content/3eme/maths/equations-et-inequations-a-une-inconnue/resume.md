@@ -55,8 +55,9 @@ Exemple : $(x-3)(x+5)=0 \Rightarrow x=3 \ \text{ou} \ x=-5$.
 2. **Équation-produit** : factoriser, poser chaque facteur $= 0$, réunir les solutions.
 3. **Mettre en équation** : « soit $x$… » → traduire chaque phrase ($2x$, $\dfrac{x}{2}$, $x-5$…) → écrire l'égalité → résoudre → **répondre avec une phrase et l'unité**.
 4. **Inéquation** : mêmes étapes ; si le coefficient de $x$ est négatif, **inverser le sens**.
-5. **Représenter** : point plein ou cercle creux, puis flèche vers la gauche ($<$, $\leqslant$) ou vers la droite ($>$, $\geqslant$).
-6. **Problème « au plus »** : poser $\leqslant$, puis arrondir au nombre entier le plus grand qui convient.
+5. **Système d'inéquations** : résoudre chaque inéquation, puis garder la partie commune des solutions (ex. : $x > 2$ et $x \leqslant 5$ donnent $]2\,; 5]$).
+6. **Représenter** : point plein ou cercle creux, puis flèche vers la gauche ($<$, $\leqslant$) ou vers la droite ($>$, $\geqslant$).
+7. **Problème « au plus »** : poser $\leqslant$, puis arrondir au nombre entier le plus grand qui convient.
 
 :::erreur Les erreurs qui coûtent des points
 1. Oublier de **changer de signe** quand un terme change de côté.

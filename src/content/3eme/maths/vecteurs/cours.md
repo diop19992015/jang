@@ -35,7 +35,7 @@ On le dessine par une **flèche** partant de $A$ (point d'origine) et allant ver
 :::
 
 :::remarque Le vecteur nul
-Le vecteur $\overrightarrow{AA}$ (de $A$ vers $A$) est le **vecteur nul** : sa norme est nulle, il n'a pas de sens particulier. Tous les vecteurs nuls sont égaux entre eux, quel que soit le point de départ : $\overrightarrow{AA} = \overrightarrow{BB} = \vec{0}$.
+Le vecteur $\overrightarrow{AA}$ (de $A$ vers $A$) est le **vecteur nul** : sa norme est nulle, il n'a ni direction ni sens. Tous les vecteurs nuls sont égaux entre eux, quel que soit le point de départ : $\overrightarrow{AA} = \overrightarrow{BB} = \vec{0}$.
 :::
 
 :::exemple Lire et dessiner
@@ -65,12 +65,23 @@ $$
 :::
 
 :::exemple Reconnaître deux vecteurs égaux
-Dans la figure, $ABDC$ est un parallélogramme :
+Dans la figure, $ABDC$ est un parallélogramme (les sommets se suivent dans l'ordre $A$, $B$, $D$, $C$) :
 $$
 \overrightarrow{AB} = \overrightarrow{CD} \qquad \overrightarrow{AC} = \overrightarrow{BD}
 $$
 
 En revanche, $\overrightarrow{AB} = \overrightarrow{DC}$ est **faux** (sens inverse).
+:::
+
+:::formule Vecteurs égaux et parallélogramme
+$$
+\overrightarrow{AB} = \overrightarrow{DC} \iff ABCD \text{ est un parallélogramme (éventuellement aplati)}
+$$
+Attention à l'ordre des lettres : pour le parallélogramme $ABCD$, c'est $\overrightarrow{AB} = \overrightarrow{DC}$ et $\overrightarrow{AD} = \overrightarrow{BC}$.
+:::
+
+:::remarque Vecteur et translation
+Dire que $\overrightarrow{AB} = \vec{u}$, c'est dire que $B$ est l'**image de $A$ par la translation de vecteur $\vec{u}$**. Deux vecteurs égaux représentent le même déplacement, quel que soit le point de départ.
 :::
 
 :::methode Vérifier l'égalité de deux vecteurs
@@ -82,11 +93,12 @@ En revanche, $\overrightarrow{AB} = \overrightarrow{DC}$ est **faux** (sens inve
 
 ## La somme de deux vecteurs
 
-:::formule Règle du triangle
+:::formule Règle du triangle (relation de Chasles)
 Pour additionner deux vecteurs, on place le départ du second à l'arrivée du premier :
 $$
 \overrightarrow{AB} + \overrightarrow{BC} = \overrightarrow{AC}
 $$
+Cette égalité, vraie pour **tous** points $A$, $B$, $C$, s'appelle la **relation de Chasles**. Elle sert aussi dans l'autre sens, pour « casser » un vecteur en passant par un point intermédiaire : $\overrightarrow{AC} = \overrightarrow{AB} + \overrightarrow{BC}$.
 :::
 
 :::formule Règle du parallélogramme
@@ -113,7 +125,22 @@ Le point de départ $A$ et le point d'arrivée $D$ suffisent : on relie $A$ à $
 :::formule Propriétés de l'addition
 - **Associativité** : $(\vec{u} + \vec{v}) + \vec{w} = \vec{u} + (\vec{v} + \vec{w})$.
 - **Vecteur nul** : $\vec{u} + \vec{0} = \vec{u}$.
+- **Commutativité** : $\vec{u} + \vec{v} = \vec{v} + \vec{u}$.
 - **Opposé** : $\overrightarrow{AB} + \overrightarrow{BA} = \vec{0}$.
+:::
+
+:::definition Différence de deux vecteurs
+Soustraire un vecteur, c'est ajouter son opposé :
+$$
+\vec{u} - \vec{v} = \vec{u} + (-\vec{v})
+$$
+:::
+
+:::exemple Simplifier une différence
+$$
+\overrightarrow{AC} - \overrightarrow{AB} = \overrightarrow{AC} + \overrightarrow{BA} = \overrightarrow{BA} + \overrightarrow{AC} = \overrightarrow{BC}
+$$
+On a remplacé $-\overrightarrow{AB}$ par $\overrightarrow{BA}$, changé l'ordre des termes, puis appliqué la relation de Chasles.
 :::
 
 ## Multiplier un vecteur par un nombre
@@ -227,7 +254,7 @@ D'après la relation du milieu (avec le point $A$ comme origine) :
 $$
 \overrightarrow{AM} = \frac{1}{2}\overrightarrow{AB} \qquad \overrightarrow{AN} = \frac{1}{2}\overrightarrow{AC}
 $$
-On utilise la relation $\overrightarrow{MN} = \overrightarrow{AN} - \overrightarrow{AM}$… ou plus directement, avec la règle du triangle :
+On passe par le point $A$ grâce à la relation de Chasles :
 $$
 \overrightarrow{MN} = \overrightarrow{MA} + \overrightarrow{AN} = -\frac{1}{2}\overrightarrow{AB} + \frac{1}{2}\overrightarrow{AC} = \frac{1}{2}(\overrightarrow{AC} - \overrightarrow{AB})
 $$
@@ -236,16 +263,24 @@ $$
 \overrightarrow{MN} = \frac{1}{2}\overrightarrow{BC}
 $$
 
-Les vecteurs $\overrightarrow{MN}$ et $\overrightarrow{BC}$ étant colinéaires (coefficient $\lambda = \dfrac{1}{2}$) et non nuls, les droites $(MN)$ et $(BC)$ sont **parallèles**. De plus, $\|\overrightarrow{MN}\| = \dfrac{1}{2}\|\overrightarrow{BC}\|$ : c'est la médiane du triangle, ce que donnait aussi le théorème de Thalès.
+Les vecteurs $\overrightarrow{MN}$ et $\overrightarrow{BC}$ étant colinéaires (coefficient $\lambda = \dfrac{1}{2}$) et non nuls, les droites $(MN)$ et $(BC)$ sont **parallèles**. De plus, $MN = \dfrac{1}{2}BC$ : on retrouve le **théorème de la droite des milieux** (conséquence du théorème de Thalès).
 :::
 
 :::piege Colinéarité des vecteurs ≠ droites parallèles
-Si $\overrightarrow{MN} = \vec{0}$, la colinéarité est automatique mais les droites $(MN)$ et $(AB)$ ne le sont pas forcément (le point $M$ peut être n'importe où). **Précise toujours** que les vecteurs sont non nuls avant de conclure au parallélisme.
+Le vecteur nul est colinéaire à **tous** les vecteurs. Si $\overrightarrow{MN} = \vec{0}$, alors $M = N$ : la « droite » $(MN)$ n'existe même pas, et on ne peut rien conclure. **Précise toujours** que les vecteurs sont non nuls avant de conclure au parallélisme.
+:::
+
+:::formule Points alignés
+Trois points $A$, $B$, $C$ (avec $A \neq B$) sont **alignés** si et seulement si les vecteurs $\overrightarrow{AB}$ et $\overrightarrow{AC}$ sont colinéaires.
+:::
+
+:::remarque Parallèles ou confondues ?
+Si $\overrightarrow{MN}$ et $\overrightarrow{AB}$ sont colinéaires, les droites $(MN)$ et $(AB)$ sont parallèles… ou confondues. Pour les distinguer, on regarde si un point de l'une appartient à l'autre (par exemple : $A$, $B$, $M$ sont-ils alignés ?).
 :::
 
 ## Les coordonnées d'un vecteur
 
-Dans un repère, si $A$ a pour coordonnées $(x_A\,;\,y_A)$ et $B$ celles $(x_B\,;\,y_B)$ :
+Dans un repère $(O, I, J)$, si $A$ a pour coordonnées $(x_A\,;\,y_A)$ et $B$ celles $(x_B\,;\,y_B)$ :
 
 :::formule Coordonnées d'un vecteur
 $$
@@ -253,10 +288,19 @@ $$
 $$
 :::
 
+:::formule Égalité, somme et produit en coordonnées
+Avec $\vec{u}(x\,;\,y)$, $\vec{v}(x'\,;\,y')$ et $\lambda$ un nombre réel :
+- $\vec{u} = \vec{v} \iff x = x'$ **et** $y = y'$ ;
+- $\vec{u} + \vec{v} = (x + x'\,;\; y + y')$ ;
+- $\lambda\vec{u} = (\lambda x\,;\; \lambda y)$.
+:::
+
 :::formule Norme d'un vecteur (Pythagore)
+Dans un repère **orthonormé** (axes perpendiculaires et même unité sur les deux axes) :
 $$
 \|\overrightarrow{AB}\| = \sqrt{(x_B-x_A)^2 + (y_B-y_A)^2}
 $$
+Si le repère n'est pas orthonormé, cette formule ne donne pas la longueur.
 :::
 
 :::exemple Calcul de coordonnées
@@ -268,10 +312,20 @@ $$
 \|\overrightarrow{AB}\| = \sqrt{3^2+4^2} = \sqrt{25} = 5
 $$
 
-Milieu de $[AB]$ :
+Milieu de $[AB]$ : ses coordonnées sont les moyennes de celles de $A$ et $B$.
 $$
 M\left(\frac{1+4}{2}\,;\;\frac{2+6}{2}\right) = M(2{,}5\,;\,4)
 $$
+:::
+
+:::exemple Quatrième sommet d'un parallélogramme
+Avec les mêmes points $A(1\,;\,2)$, $B(4\,;\,6)$, $C(5\,;\,0)$, on cherche $D(x\,;\,y)$ tel que $ABCD$ soit un parallélogramme, c'est-à-dire $\overrightarrow{AD} = \overrightarrow{BC}$.
+$$
+\overrightarrow{BC} = (5-4\,;\;0-6) = (1\,;\,-6) \qquad \overrightarrow{AD} = (x-1\,;\;y-2)
+$$
+Deux vecteurs égaux ont les mêmes coordonnées : $x - 1 = 1$ et $y - 2 = -6$, donc $D(2\,;\,-4)$.
+
+Vérification : $\overrightarrow{DC} = (5-2\,;\;0-(-4)) = (3\,;\,4) = \overrightarrow{AB}$.
 :::
 
 :::formule Colinéarité avec les coordonnées
@@ -304,8 +358,10 @@ Les vecteurs sont colinéaires : $(AB) \parallel (CD)$. On voit aussi directemen
 
 - Un vecteur est défini par sa **direction**, son **sens** et sa **norme** ; $\overrightarrow{AB} \neq \overrightarrow{BA}$.
 - $\overrightarrow{AB} = \overrightarrow{CD}$ : même direction, même sens, même norme.
-- $\overrightarrow{AB} + \overrightarrow{BC} = \overrightarrow{AC}$ (règle du triangle) ; l'addition est associative.
+- $\overrightarrow{AB} + \overrightarrow{BC} = \overrightarrow{AC}$ (relation de Chasles, ou règle du triangle) ; $\vec{u} - \vec{v} = \vec{u} + (-\vec{v})$.
+- $ABCD$ parallélogramme $\iff \overrightarrow{AB} = \overrightarrow{DC}$.
 - $\lambda\vec{u}$ : même direction, sens de $\lambda$ ($\lambda > 0$ ou $\lambda < 0$), norme multipliée par $|\lambda|$.
 - $M$ milieu de $[AB]$ : $\overrightarrow{AM} = \dfrac{1}{2}\overrightarrow{AB}$ et $\overrightarrow{OM} = \dfrac{\overrightarrow{OA}+\overrightarrow{OB}}{2}$.
 - $(d_1) \parallel (d_2)$ : les vecteurs directeurs sont colinéaires et non nuls.
-- Coordonnées : $\overrightarrow{AB} = (x_B-x_A\,;\,y_B-y_A)$ ; colinéarité : $x_1y_2 - x_2y_1 = 0$.
+- $A$, $B$, $C$ alignés $\iff \overrightarrow{AB}$ et $\overrightarrow{AC}$ colinéaires.
+- Coordonnées : $\overrightarrow{AB} = (x_B-x_A\,;\,y_B-y_A)$ ; colinéarité : $x_1y_2 - x_2y_1 = 0$ ; norme (repère orthonormé) par Pythagore.

@@ -178,3 +178,47 @@ Une fréquence vaut $0{,}15$. Quelle est cette fréquence en pourcentage ?
 - [ ] $150\,\%$
 
 > On multiplie par $100$ : $0{,}15 \times 100 = 15\,\%$.
+
+## Question
+
+Les notes $9$, $10$, $11$, $12$ ont pour effectifs $3$, $7$, $5$, $2$. Quel est le mode de la série ?
+
+- [ ] $7$
+- [x] $10$
+- [ ] $10{,}5$
+- [ ] $12$
+
+> Le mode est la **modalité** qui a le plus grand effectif : la note $10$ (effectif $7$). Le nombre $7$ est l'effectif, pas la modalité.
+
+## Question
+
+Quel est le centre de la classe $[20\,;\,30[$ ?
+
+- [ ] $10$
+- [ ] $20$
+- [x] $25$
+- [ ] $30$
+
+> Le centre d'une classe $[a\,;\,b[$ est $\dfrac{a + b}{2} = \dfrac{20 + 30}{2} = 25$. L'amplitude de cette classe est $30 - 20 = 10$.
+
+## Question
+
+Les notes $8$, $10$, $12$, $14$ ont pour effectifs $4$, $6$, $5$, $5$. Quel est l'effectif cumulé **décroissant** de la note $12$ ?
+
+- [ ] $15$
+- [ ] $5$
+- [x] $10$
+- [ ] $20$
+
+> L'effectif cumulé décroissant compte les élèves ayant **au moins** $12$ : $5 + 5 = 10$. La valeur $15$ est l'effectif cumulé **croissant** de la note $12$ (élèves ayant au plus $12$).
+
+## Question
+
+Dans un diagramme **semi-circulaire**, quel angle représente une fréquence de $0{,}30$ ?
+
+- [ ] $108°$
+- [x] $54°$
+- [ ] $30°$
+- [ ] $90°$
+
+> Dans un demi-disque, la totalité correspond à $180°$ : $\alpha = 180° \times 0{,}30 = 54°$. Dans un diagramme circulaire, on trouverait $360° \times 0{,}30 = 108°$.

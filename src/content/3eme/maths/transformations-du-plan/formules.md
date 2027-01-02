@@ -23,7 +23,7 @@
 $$
 \overrightarrow{AA'} = \overrightarrow{BB'} = \vec{v}
 $$
-Une droite est transformée en une droite **parallèle ou confondue**. Le parallélisme est **dans les deux sens** : $(A'B') \parallel (AB)$.
+Une droite est transformée en une droite **parallèle ou confondue** : $(A'B') \parallel (AB)$.
 :::
 
 :::formule Rotation de centre $O$ et d’angle $\alpha$
@@ -71,8 +71,8 @@ Deux droites sécantes sont transformées en droites sécantes formant le **mêm
 :::
 
 :::formule Construire une symétrie centrale de centre $O$
-1. Tracer la demi-droite $[OM)$.
-2. Reporter sur cette demi-droite la longueur $OM' = OM$ du côté opposé à $M$.
+1. Tracer la droite $(OM)$.
+2. Reporter sur cette droite la longueur $OM' = OM$, de l’autre côté de $O$ par rapport à $M$.
 3. Vérifier que $O$ est bien le milieu de $[MM']$.
 :::
 

@@ -83,6 +83,14 @@ Pour une inéquation à deux inconnues, la solution n’est pas une droite : c�
 4. Si l’inéquation est stricte ($<$ ou $>$), on trace la droite en **trait pointillé** ; sinon ($\le$ ou $\ge$), en **trait plein**.
 :::
 
+:::remarque Quelle zone hachurer ?
+Il existe deux conventions : hachurer le demi-plan **solution**, ou au contraire hachurer la partie **qui ne convient pas** pour laisser la solution en blanc (pratique pour un système : la solution est la zone restée blanche). Les deux sont acceptées si tu **l’indiques clairement** (« la partie non hachurée est la solution », par exemple). Suis la convention de ton professeur ou celle de l’énoncé.
+:::
+
+:::piege Si l’origine est sur la droite frontière
+Pour $x - 2y \le 0$, l’origine vérifie $0 = 0$ : elle est sur la frontière et le test ne permet pas de conclure. On teste alors un autre point, par exemple $(1\,; 0)$ : $1 - 0 = 1 \le 0$ est faux, donc la solution est le demi-plan qui ne contient pas $(1\,; 0)$.
+:::
+
 :::exemple Représenter $2x + y \le 10$
 1. Droite frontière : $2x + y = 10$. Points : $A(0, 10)$ et $B(5, 0)$.
 2. Test de l’origine : $2 \times 0 + 0 = 0 \le 10$ : c’est **vrai**, donc l’origine est dans la solution.
@@ -94,7 +102,7 @@ Tous les points de cette zone, par exemple $P(2, 4)$ car $2 \times 2 + 4 = 8 \le
 :::erreur Les erreurs qui coûtent des points
 1. Oublier de changer le sens quand on multiplie ou on divise par un nombre négatif.
 2. Tracer la droite en trait plein pour une inéquation stricte ($<$ ou $>$).
-3. Hacher du mauvais côté : on teste toujours l’origine (sauf si elle est sur la droite).
+3. Hachurer du mauvais côté : on teste toujours un point, l’origine de préférence (sauf si elle est sur la droite).
 4. Tracer la droite en reliant deux points « à l’œil » : prends toujours les deux intercepts.
 :::
 
@@ -139,7 +147,7 @@ Les problèmes de condition (budget, quantités minimales, contraintes) se tradu
 
 :::methode Les cinq étapes d’un problème de condition
 1. Identifier les inconnues : $x = \dots$, $y = \dots$ (toujours avec l’unité).
-2. Traduire **chaque condition** en une inéquation (budget → « moins que », minimum → « plus que »).
+2. Traduire **chaque condition** en une inéquation (« au plus », budget → $\le$ ; « au moins », minimum → $\ge$ ; « moins de » → $<$ ; « plus de » → $>$).
 3. Ajouter $x \ge 0$ et $y \ge 0$ si les quantités ne peuvent pas être négatives.
 4. Tracer les demi-plans et repérer l’intersection.
 5. Lire la ou les solutions demandées (parfois une combinaison précise, parfois une zone).
@@ -187,7 +195,7 @@ Inverser ces deux mots fait pencher toute la zone du mauvais côté : lis l’é
 :::erreur Les erreurs qui coûtent des points
 1. Oublier de renverser le sens quand on divise par un nombre négatif.
 2. Oublier le trait pointillé pour les inéquations strictes (et ne pas le signaler dans la légende).
-3. Hacher du mauvais côté faute de tester l’origine.
+3. Hachurer du mauvais côté faute de tester un point.
 4. Ne prendre qu’un seul demi-plan pour solution d’un système : il faut la zone commune aux deux.
 5. Donner une réponse qui ne vérifie pas toutes les conditions (par exemple un budget dépassé).
 :::

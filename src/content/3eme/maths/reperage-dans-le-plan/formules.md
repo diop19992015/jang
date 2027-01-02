@@ -18,7 +18,7 @@ $a$ est l’abscisse (première valeur), $b$ l’ordonnée (seconde valeur), sé
 
 ## Coordonnées et quadrants
 
-| Quadrant | Position | Abcisse | Ordonnée | Exemple |
+| Quadrant | Position | Abscisse | Ordonnée | Exemple |
 | --- | --- | --- | --- | --- |
 | I | haut-droite | $+$ | $+$ | $(3\,;\,4)$ |
 | II | haut-gauche | $-$ | $+$ | $(-3\,;\,4)$ |
@@ -33,7 +33,7 @@ $a$ est l’abscisse (première valeur), $b$ l’ordonnée (seconde valeur), sé
 
 ## Formules de distance et de milieu
 
-:::formule Distance entre deux points
+:::formule Distance entre deux points (repère orthonormé)
 $$
 AB = \sqrt{(x_B - x_A)^2 + (y_B - y_A)^2}
 $$
@@ -61,6 +61,21 @@ $$
 Si $A$ et $B$ ont la même abscisse :
 $$
 AB = |y_B - y_A|
+$$
+:::
+
+## Équations de droites
+
+:::formule Droite $(AB)$
+$$
+y = ax + b \qquad a = \frac{y_B - y_A}{x_B - x_A} \ (x_A \neq x_B) \qquad b = y_A - a\,x_A
+$$
+Si $x_A = x_B$, la droite $(AB)$ a pour équation $x = x_A$.
+:::
+
+:::formule Parallélisme et orthogonalité
+$$
+(D) \parallel (D') \iff a = a' \qquad (D) \perp (D') \iff a \times a' = -1 \ \text{(repère orthonormé)}
 $$
 :::
 
@@ -112,7 +127,7 @@ $$
 | $1:50\,000$ | $500$ m |
 | $1:1\,000\,000$ | $10$ km |
 
-:::remarque Unite du repère ou échelle
+:::remarque Unité du repère ou échelle
 Sur un plan de ville, lis toujours l’unité indiquée (« 1 unité = 100 m ») avant de calculer : la formule de distance donne une valeur dans cette unité, à convertir ensuite en mètres ou en kilomètres.
 :::
 

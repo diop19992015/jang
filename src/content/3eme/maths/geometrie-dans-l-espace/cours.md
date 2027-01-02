@@ -48,7 +48,7 @@ Pour dessiner un solide, on trace les arêtes **visibles** en trait plein et les
 ## Le prisme
 
 :::definition Prisme et hauteur
-Un **prisme** est un solide dont les deux bases sont des polygones **égales et parallèles**, reliés par des faces latérales qui sont des parallelogrammes. On dit le prisme **droit** si ses faces latérales sont des rectangles ; la hauteur $h$ est la distance entre les deux bases.
+Un **prisme** est un solide dont les deux bases sont des polygones **superposables et parallèles**, reliés par des faces latérales qui sont des parallélogrammes. On dit le prisme **droit** si ses faces latérales sont des rectangles ; la hauteur $h$ est la distance entre les deux bases.
 :::
 
 :::formule Volume d’un prisme
@@ -74,7 +74,7 @@ $$
 :::
 
 :::methode Calculer le volume d’un prisme
-1. Identifier la base (la forme du solide vue de profil : triangle, rectangle, hexagone…).
+1. Identifier la base (les deux faces parallèles et superposables : triangle, rectangle, hexagone…).
 2. Calculer l’aire de cette base.
 3. Repérer la hauteur, perpendiculaire à la base.
 4. Multiplier : $V = S_b \times h$.
@@ -99,7 +99,7 @@ $$
 $$
 :::
 
-:::exemple Un couvercle de boîte de conserve
+:::exemple Une boîte de conserve
 Une conserve a un rayon de base $r = 3$ cm et une hauteur $h = 10$ cm. Avec $\pi \approx 3{,}14$ :
 $$
 V = \pi \times 3^2 \times 10 = 90\pi \approx 282{,}6 \text{ cm}^3
@@ -115,7 +115,7 @@ $V = \pi r^2 h$ : on met le rayon **au carré** puis on multiplie par la hauteur
 ## Le cône
 
 :::definition Cône de révolution
-Un **cône** est engendré par la rotation d’un triangle rectangle autour d’un de ses côtés. Sa base est un cercle de rayon $r$, son sommet $S$ se projette au centre de la base ; la hauteur $h$ est la distance $[SO]$.
+Un **cône de révolution** est engendré par la rotation d’un triangle rectangle autour d’un des côtés de l’angle droit. Sa base est un cercle de rayon $r$, son sommet $S$ se projette au centre de la base ; la hauteur $h$ est la distance $[SO]$.
 :::
 
 :::formule Volume et aire latérale du cône
@@ -175,6 +175,38 @@ $$
 
 :::erreur Oublier le tiers
 La pyramide et le cône ont un volume égal au **tiers** du prisme ou du cylindre de même base et de même hauteur. Oublier le facteur $\dfrac{1}{3}$ est l’erreur la plus fréquente au BFEM : vérifie toujours que ton résultat est plus petit que celui du cylindre correspondant.
+:::
+
+## Section par un plan parallèle à la base
+
+:::definition Section d’une pyramide ou d’un cône
+On coupe une pyramide (ou un cône) de sommet $S$ et de hauteur $h$ par un plan **parallèle à la base**. La **section** obtenue est une figure de **même forme** que la base, mais plus petite : un polygone de même nature pour la pyramide, un **disque** pour le cône. Le petit solide situé au-dessus du plan est une **réduction** du grand.
+:::
+
+:::formule Coefficient de réduction
+Si le plan coupe la hauteur à la distance $h'$ du sommet, le coefficient de réduction est
+$$
+k = \frac{h'}{h} \qquad (0 < k < 1)
+$$
+- les **longueurs** sont multipliées par $k$ ;
+- les **aires** sont multipliées par $k^2$ ;
+- les **volumes** sont multipliés par $k^3$.
+:::
+
+:::exemple Section d’une pyramide
+Une pyramide de hauteur $12$ cm a pour base un carré de côté $6$ cm. On la coupe par un plan parallèle à la base, à $4$ cm du sommet.
+
+- Coefficient : $k = \dfrac{4}{12} = \dfrac{1}{3}$.
+- Côté de la section : $6 \times \dfrac{1}{3} = 2$ cm ; aire de la section : $2^2 = 4$ cm², soit $36 \times \left(\dfrac{1}{3}\right)^2 = 4$ cm². ✓
+- Volume de la grande pyramide : $\dfrac{36 \times 12}{3} = 144$ cm³ ; volume de la petite : $144 \times \left(\dfrac{1}{3}\right)^3 = \dfrac{144}{27} = \dfrac{16}{3} \approx 5{,}33$ cm³.
+:::
+
+:::erreur Multiplier le volume par $k$
+Quand les longueurs sont divisées par $2$, le volume n’est pas divisé par $2$ mais par $2^3 = 8$. De même, l’aire est divisée par $2^2 = 4$.
+:::
+
+:::remarque Agrandissement
+La même règle vaut pour un agrandissement, avec $k > 1$ : si on double toutes les dimensions d’un solide ($k = 2$), son volume est multiplié par $8$.
 :::
 
 ## Les volumes : résumé
@@ -249,5 +281,6 @@ $$
 - Le **cône** : $V = \dfrac{\pi r^2 h}{3}$, avec $\ell = \sqrt{h^2 + r^2}$.
 - La **pyramide** : $V = \dfrac{S_b \times h}{3}$.
 - Cône et cylindre (ou pyramide et prisme) de même base et même hauteur : volumes dans le rapport $1:3$.
+- Section parallèle à la base : réduction de coefficient $k$ ; longueurs $\times k$, aires $\times k^2$, volumes $\times k^3$.
 - Conversions : $1$ m³ = $1000$ L, $1$ dm³ = $1$ L, $1$ cm³ = $1$ mL.
 - Toutes les unités de volume se notent en **cube** : cm³, m³… jamais cm.

@@ -73,17 +73,12 @@ $$
 \mathcal{A}_{AMN} = \frac{AM \times AN}{2} = \frac{3 \times 4}{2} = 6 \text{ cm}^2.
 $$
 
-Le triangle $ABC$ est rectangle en $A$, d'aire :
+Le triangle $AMN$ est une réduction du triangle $ABC$ de coefficient $k = \dfrac{AM}{AB} = \dfrac{1}{3}$. Les aires sont donc multipliées par $k^2 = \dfrac{1}{9}$ :
 $$
-\mathcal{A}_{ABC} = \frac{AB \times AC}{2} = \frac{9 \times 12}{2} = 54 \text{ cm}^2.
-$$
-
-Le coefficient de réduction est $k=\dfrac{1}{3}$. On vérifie :
-$$
-\mathcal{A}_{ABC} \times k^2 = 54 \times \left(\frac{1}{3}\right)^2 = 54 \times \frac{1}{9} = 6 = \mathcal{A}_{AMN}.
+\mathcal{A}_{AMN} = k^2 \times \mathcal{A}_{ABC} \implies \mathcal{A}_{ABC} = \frac{\mathcal{A}_{AMN}}{k^2} = 6 \times 9 = 54 \text{ cm}^2.
 $$
 
-Le résultat est cohérent : l'aire est bien multipliée par $k^2$.
+Vérification directe : $\mathcal{A}_{ABC} = \dfrac{AB \times AC}{2} = \dfrac{9 \times 12}{2} = 54$ cm². ✓
 
 **4. Calcul de $BQ$ et $PQ$.**
 
@@ -112,7 +107,7 @@ $$
 Ainsi $BQ=3$ cm et $PQ=4$ cm.
 
 :::remarque Vérification finale
-On remarque que $BQ=3$ et $PQ=4$ : le triangle $BPQ$ est rectangle en $Q$ et $BP=5$. On retrouve le triplet pythagoricien $3$–$4$–$5$, ce qui confirme les calculs.
+On remarque que $BQ=3$ et $PQ=4$ : le triangle $BPQ$ est rectangle en $Q$, car $(PQ) \parallel (AC)$ et $(AC) \perp (AB)$, et $BP=5$. On retrouve le triplet pythagoricien $3$–$4$–$5$, ce qui confirme les calculs.
 :::
 
 :::methode Ce que le correcteur attend

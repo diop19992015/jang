@@ -178,3 +178,47 @@ On donne $A(0\,;\,0)$, $B(4\,;\,0)$ et $C(0\,;\,3)$. Quel est le périmètre du 
 - [ ] $6$
 
 > $AB = 4$, $AC = 3$ et $BC = \sqrt{4^2 + 3^2} = 5$. Périmètre : $4 + 3 + 5 = 12$.
+
+## Question
+
+Quel est le coefficient directeur de la droite $(AB)$ avec $A(1\,;\,2)$ et $B(4\,;\,11)$ ?
+
+- [ ] $\dfrac{1}{3}$
+- [x] $3$
+- [ ] $9$
+- [ ] $-3$
+
+> $a = \dfrac{y_B - y_A}{x_B - x_A} = \dfrac{11 - 2}{4 - 1} = \dfrac{9}{3} = 3$.
+
+## Question
+
+Dans un repère orthonormé, la droite $(D)$ a pour équation $y = 2x + 1$. Laquelle de ces droites est **perpendiculaire** à $(D)$ ?
+
+- [ ] $y = 2x - 3$
+- [ ] $y = -2x + 1$
+- [x] $y = -\dfrac{1}{2}x + 4$
+- [ ] $y = \dfrac{1}{2}x$
+
+> Deux droites sont perpendiculaires si le produit de leurs coefficients directeurs vaut $-1$ : $2 \times \left(-\dfrac{1}{2}\right) = -1$. La droite $y = 2x - 3$ a le même coefficient : elle est **parallèle** à $(D)$.
+
+## Question
+
+Quelle est l'équation de la droite parallèle à $y = 3x - 2$ et passant par $C(0\,;\,5)$ ?
+
+- [x] $y = 3x + 5$
+- [ ] $y = 5x + 3$
+- [ ] $y = -3x + 5$
+- [ ] $y = 3x - 2$
+
+> Parallèle à $y = 3x - 2$ : même coefficient directeur $3$. Elle passe par $C(0\,;\,5)$, donc son ordonnée à l'origine est $5$ : $y = 3x + 5$.
+
+## Question
+
+Le point $E(2\,;\,7)$ appartient-il à la droite d'équation $y = 4x - 1$ ?
+
+- [x] Oui, car $4 \times 2 - 1 = 7$.
+- [ ] Non, car $4 \times 7 - 1 \neq 2$.
+- [ ] Oui, car $2 + 7 = 9$.
+- [ ] Non, car l'ordonnée à l'origine vaut $-1$.
+
+> Un point appartient à une droite si ses coordonnées vérifient l'équation. Avec $x = 2$ : $4 \times 2 - 1 = 7$, qui est bien l'ordonnée de $E$.

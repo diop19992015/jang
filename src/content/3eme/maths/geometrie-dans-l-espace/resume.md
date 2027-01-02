@@ -56,6 +56,13 @@ $$
 $$
 :::
 
+:::formule Réduction et agrandissement
+Section d’une pyramide ou d’un cône par un plan parallèle à la base, à la distance $h'$ du sommet : $k = \dfrac{h'}{h}$.
+$$
+\text{longueurs} \times k \qquad \text{aires} \times k^2 \qquad \text{volumes} \times k^3
+$$
+:::
+
 ## Méthode express
 
 1. **Lire un solide** : compter faces, sommets, arêtes ; dessiner avec les arêtes cachées en pointillé.
@@ -71,6 +78,7 @@ $$
 3. Écrire l’unité en cm au lieu de **cm³** pour un volume.
 4. Confondre hauteur et génératrice : la génératrice $\ell$ est l’hypoténuse, $h$ et $r$ les côtés.
 5. Diviser par $1000$ deux fois (ou pas du tout) pour convertir en litres.
+6. Multiplier un volume par $k$ au lieu de $k^3$ après une réduction.
 :::
 
 ## Vocabulaire
@@ -78,7 +86,9 @@ $$
 - **Solide** : volume de l’espace limité par des faces.
 - **Sommets, arêtes, faces** : points, segments et surfaces limitant un solide.
 - **Patron** : figure plane qui, repliée, donne le solide.
-- **Prisme** : bases égales et parallèles, faces latérales en parallélogrammes.
+- **Prisme** : bases superposables et parallèles, faces latérales en parallélogrammes.
+- **Section** : figure obtenue en coupant un solide par un plan ; parallèle à la base, elle a la même forme que la base.
+- **Coefficient de réduction $k$** : rapport des longueurs du petit solide à celles du grand.
 - **Cylindre** : deux cercles parallèles de même rayon, reliés par une surface courbe.
 - **Cône** : base circulaire et sommet unique, reliés par une surface courbe.
 - **Pyramide** : base polygonale et sommet unique, faces latérales triangulaires.

@@ -178,3 +178,47 @@ $ABC$ est rectangle en $A$. Quel est le côté **opposé** à l'angle $\widehat{
 - [ ] Il n'y en a pas.
 
 > Le côté opposé à $\widehat{C}$ est celui qui ne touche pas $C$ : $[AB]$. Le côté adjacent à $\widehat{C}$ est $[AC]$ et l'hypoténuse $[BC]$.
+
+## Question
+
+$ABC$ est rectangle en $A$ et $\sin B = 0{,}6$. Que vaut $\cos C$ ?
+
+- [ ] $0{,}4$
+- [ ] $0{,}8$
+- [x] $0{,}6$
+- [ ] On ne peut pas le savoir.
+
+> Les angles $B$ et $C$ sont complémentaires : le côté opposé à $B$, $[AC]$, est le côté adjacent à $C$. Donc $\cos C = \dfrac{AC}{BC} = \sin B = 0{,}6$.
+
+## Question
+
+$ABC$ est rectangle en $A$, avec $AB = 8$ cm et $AC = 6$ cm. Que vaut $\tan C$ ?
+
+- [x] $\dfrac{4}{3}$
+- [ ] $\dfrac{3}{4}$
+- [ ] $\dfrac{4}{5}$
+- [ ] $\dfrac{3}{5}$
+
+> Pour l'angle $C$, le côté opposé est $[AB]$ et le côté adjacent est $[AC]$ : $\tan C = \dfrac{AB}{AC} = \dfrac{8}{6} = \dfrac{4}{3}$. Le rapport $\dfrac{3}{4}$ est $\tan B$.
+
+## Question
+
+Lequel de ces nombres ne peut pas être le cosinus d'un angle aigu ?
+
+- [ ] $0{,}5$
+- [ ] $0{,}99$
+- [x] $1{,}2$
+- [ ] $0{,}01$
+
+> Le cosinus d'un angle aigu est un rapport « côté adjacent sur hypoténuse », et l'hypoténuse est le plus long côté : ce rapport est toujours compris entre $0$ et $1$. $1{,}2$ est impossible.
+
+## Question
+
+Awa, dont les yeux sont à $1{,}5$ m du sol, se tient à $20$ m d'un arbre. Elle voit son sommet sous un angle d'élévation de $45°$. Quelle est la hauteur de l'arbre ?
+
+- [ ] $20$ m
+- [x] $21{,}5$ m
+- [ ] $18{,}5$ m
+- [ ] $28{,}3$ m
+
+> Depuis les yeux d'Awa, $\tan 45° = \dfrac{h'}{20}$, donc $h' = 20 \times 1 = 20$ m. Ce triangle rectangle commence à la hauteur des yeux : l'arbre mesure $20 + 1{,}5 = 21{,}5$ m.

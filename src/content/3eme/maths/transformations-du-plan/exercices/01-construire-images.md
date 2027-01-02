@@ -12,7 +12,7 @@ indices:
 
 L’unité de longueur est le centimètre. $ABCD$ est un rectangle tel que $AB = 6$ cm et $BC = 4$ cm (les côtés $[AB]$ et $[DC]$ sont horizontaux, les côtés $[AD]$ et $[BC]$ sont verticaux).
 
-1. Construire le rectangle $ABCD$ à l’aide de la règle et du rapporteur.
+1. Construire le rectangle $ABCD$ à l’aide de la règle et de l’équerre.
 2. Construire l’image $A_1B_1C_1D_1$ du rectangle par la **translation de vecteur** $\vec{v}$ de $5$ cm, horizontal et dirigé vers la droite.
 3. Construire l’image $A_2B_2C_2D_2$ du rectangle par la **symétrie axiale** d’axe $(AB)$.
 4. Construire l’image $A_3B_3C_3D_3$ du rectangle par la **rotation** de centre $A$ et d’angle $90°$ dans le sens direct.
@@ -63,7 +63,7 @@ et $(A_2B_2)$ est confondue avec $(AB)$, donc en particulier parallèle à $(AB)
 - $D_3$ : $AD = 4$ cm, tourné de $90°$ : $D_3$ est sur l’horizontale passant par $A$, à $4$ cm à gauche de $A$.
 - $C_3$ : image de $C$ par la même rotation, telle que $AC_3 = AC$ et $\widehat{CAC_3} = 90°$. On peut aussi le construire en complétant le rectangle $AB_3C_3D_3$.
 
-Le rectangle image $A_3B_3C_3D_3$ est « couché » : ses côtés ont tourné de $90°$.
+Le rectangle image $A_3B_3C_3D_3$ est « debout » : ses grands côtés ($6$ cm) sont maintenant verticaux, car tous ses côtés ont tourné de $90°$.
 
 **5. Vérifications.**
 

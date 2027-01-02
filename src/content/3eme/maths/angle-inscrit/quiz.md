@@ -34,18 +34,18 @@ $[AB]$ est un diamètre du cercle de centre $O$ et $C$ est un point du cercle. Q
 - [ ] $30°$
 - [x] $90°$
 
-> L'arc intercepté est un demi-cercle, qui mesure $180°$. L'angle inscrit vaut donc $180° : 2 = 90°$ : c'est le théorème de Thalès — tout triangle inscrit dans un demi-cercle est rectangle en $C$.
+> L'arc intercepté est un demi-cercle, qui mesure $180°$. L'angle inscrit vaut donc $180° : 2 = 90°$ : c'est la propriété de l'angle inscrit dans un demi-cercle : le triangle $ABC$ est rectangle en $C$.
 
 ## Question
 
-Dans un cercle de centre $O$, $m(\widehat{AOB}) = 130°$ et $C$ est sur le cercle du côté de l'arc $AB$ ne contenant pas $O$. Que vaut l'angle $\widehat{ACB}$ ?
+Dans un cercle de centre $O$, $m(\widehat{AOB}) = 130°$ et $C$ est un point du grand arc $AB$. Que vaut l'angle $\widehat{ACB}$ ?
 
 - [ ] $130°$
 - [ ] $260°$
 - [ ] $25°$
 - [x] $65°$
 
-> L'angle $\widehat{AOB}$ est un angle au centre : l'arc $AB$ mesure donc $130°$. L'angle inscrit $\widehat{ACB}$, qui intercepte le même arc, vaut la moitié : $130° : 2 = 65°$.
+> L'angle $\widehat{AOB}$ est un angle au centre : l'arc $AB$ mesure donc $130°$. Comme $C$ est sur le grand arc, l'angle inscrit $\widehat{ACB}$ intercepte ce petit arc de $130°$ et vaut la moitié : $130° : 2 = 65°$. (Si $C$ était sur le petit arc, il intercepterait le grand arc de $230°$ et vaudrait $115°$.)
 
 ## Question
 
@@ -108,7 +108,7 @@ Quelle est la définition d'un angle inscrit dans un cercle ?
 
 - [ ] Un angle dont le sommet est le centre du cercle.
 - [ ] Un angle dont le sommet est à l'intérieur du cercle, n'importe où.
-- [x] Un angle dont le sommet est sur le cercle et dont les côtés coupent le cercle.
+- [x] Un angle dont le sommet est sur le cercle et dont les côtés portent deux cordes du cercle.
 - [ ] Un angle dont les deux côtés sont des rayons.
 
 > Le sommet d'un angle inscrit est **sur le cercle** et ses côtés sont des cordes. Un angle dont le sommet est le centre (côtés = rayons) est un angle au centre.
@@ -178,3 +178,47 @@ Un élève écrit : « l'angle au centre mesure $80°$, donc l'angle inscrit de 
 - [ ] $100°$
 
 > L'élève a multiplié au lieu de diviser. L'arc mesure $80°$ (comme l'angle au centre), donc l'angle inscrit mesure $\dfrac{80°}{2} = 40°$.
+
+## Question
+
+$ABCD$ est un quadrilatère inscrit dans un cercle et $m(\widehat{ABC}) = 70°$. Que vaut $m(\widehat{ADC})$ ?
+
+- [ ] $70°$
+- [x] $110°$
+- [ ] $140°$
+- [ ] $35°$
+
+> Dans un quadrilatère inscrit, les angles opposés sont **supplémentaires** : $m(\widehat{ADC}) = 180° - 70° = 110°$. Ils interceptent les deux arcs $AC$ complémentaires, dont la somme vaut $360°$.
+
+## Question
+
+Un hexagone régulier est inscrit dans un cercle de centre $O$ et de rayon $4$ cm. Que mesure chacun de ses côtés ?
+
+- [ ] $2$ cm
+- [ ] $8$ cm
+- [x] $4$ cm
+- [ ] $6$ cm
+
+> L'angle au centre vaut $\dfrac{360°}{6} = 60°$ : chaque triangle $OAB$ est isocèle avec un angle de $60°$, donc équilatéral. Le côté de l'hexagone est égal au rayon, soit $4$ cm.
+
+## Question
+
+$A$, $B$, $C$, $D$ sont sur un cercle, avec $C$ et $D$ de part et d'autre de la corde $[AB]$. On sait que $m(\widehat{ACB}) = 50°$. Que vaut $m(\widehat{ADB})$ ?
+
+- [ ] $50°$
+- [ ] $100°$
+- [x] $130°$
+- [ ] $25°$
+
+> $C$ et $D$ n'interceptent pas le même arc $AB$ : les deux angles sont **supplémentaires**, donc $m(\widehat{ADB}) = 180° - 50° = 130°$. Vérification : le petit arc $AB$ mesure $100°$, le grand $260°$, et $260° : 2 = 130°$.
+
+## Question
+
+Quel est l'angle au centre d'un polygone régulier à $8$ côtés (octogone) ?
+
+- [x] $45°$
+- [ ] $135°$
+- [ ] $60°$
+- [ ] $22{,}5°$
+
+> Les $8$ sommets partagent le cercle en $8$ arcs égaux : $\dfrac{360°}{8} = 45°$. La valeur $135°$ est l'angle intérieur de l'octogone, pas l'angle au centre.

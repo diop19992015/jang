@@ -178,3 +178,47 @@ Quelles sont les solutions de $4x + 1 \leqslant 2x + 9$ ?
 - [ ] $x \leqslant \dfrac{5}{3}$
 
 > $4x - 2x \leqslant 9 - 1$, soit $2x \leqslant 8$. On divise par $2$ (positif) : $x \leqslant 4$.
+
+## Question
+
+Quelle est la solution de $\dfrac{x}{2} + \dfrac{x}{3} = 10$ ?
+
+- [ ] $x = 2$
+- [ ] $x = 50$
+- [x] $x = 12$
+- [ ] $x = 6$
+
+> On réduit au même dénominateur $6$ : $\dfrac{3x}{6} + \dfrac{2x}{6} = \dfrac{5x}{6} = 10$, donc $5x = 60$ et $x = 12$. Vérification : $6 + 4 = 10$. ✓
+
+## Question
+
+Combien de solutions a l'équation $3x + 4 = 3x - 1$ ?
+
+- [x] Aucune
+- [ ] Une seule : $x = 0$
+- [ ] Une seule : $x = -5$
+- [ ] Une infinité
+
+> En regroupant les $x$, on obtient $0x = -5$, c'est-à-dire $0 = -5$ : c'est impossible, quelle que soit la valeur de $x$. L'ensemble des solutions est vide : $S = \varnothing$.
+
+## Question
+
+Quelles sont les solutions de $x(x - 4) = 0$ ?
+
+- [ ] $x = 4$ seulement
+- [x] $x = 0$ ou $x = 4$
+- [ ] $x = -4$ ou $x = 0$
+- [ ] $x = 2$
+
+> Le produit $x \times (x - 4)$ est nul si $x = 0$ **ou** si $x - 4 = 0$, c'est-à-dire $x = 4$. Oublier la solution $x = 0$ est une erreur fréquente : $x$ est un facteur à part entière.
+
+## Question
+
+Pour réussir, une élève doit avoir au moins $50$ points. Elle a déjà $32$ points et gagne $3$ points par exercice juste. Combien d'exercices justes lui faut-il au minimum ?
+
+- [ ] $5$
+- [x] $6$
+- [ ] $7$
+- [ ] $18$
+
+> « Au moins » se traduit par $\geqslant$ : $32 + 3x \geqslant 50$, soit $3x \geqslant 18$ et $x \geqslant 6$. Il lui faut au minimum $6$ exercices justes ($32 + 18 = 50$).

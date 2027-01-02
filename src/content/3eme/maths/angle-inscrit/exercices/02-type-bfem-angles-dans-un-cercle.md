@@ -5,7 +5,7 @@ type: bfem
 indices:
   - Vérifie d’abord que la somme des arcs donnés et de l’arc inconnu fait 360° (ou 180° sur un demi-cercle).
   - Pour chaque angle, applique « arc ÷ 2 » si le sommet est sur le cercle, et l’arc tel quel si le sommet est au centre.
-  - Repère les demi-cercles : un angle inscrit dans un demi-cercle est droit, ce qui déclenche Pythagore pour les longueurs.
+  - Repère les demi-cercles : un angle inscrit dans un demi-cercle est droit, ce qui permet d'utiliser le cosinus, le sinus ou Pythagore pour les longueurs.
 ---
 
 ## Énoncé
@@ -24,11 +24,11 @@ $$
 
 **Partie B.** (4 points)
 
-On donne de plus $AB = 6$ cm et $BC = 8$ cm.
+On donne de plus $AC = 10$ cm.
 
-4. Démontrer que le triangle $ABC$ est rectangle en $B$.
-5. Calculer la longueur $AC$.
-6. Calculer le rayon du cercle $(C)$.
+4. Démontrer que le triangle $ABC$ est rectangle en $B$ et que $[AC]$ est un diamètre.
+5. Calculer le rayon du cercle $(C)$.
+6. Calculer les longueurs $AB$ et $BC$, arrondies au dixième. On donne $\cos 35° \approx 0{,}819$ et $\sin 35° \approx 0{,}574$.
 
 **Partie C.** (3 points)
 
@@ -46,7 +46,7 @@ $$
 m(\text{arc } AC) = 360° - 110° - 70° = 180°.
 $$
 
-*(0,5 pt)*
+*(1 pt)*
 
 **2. Mesure de l'angle inscrit $\widehat{ACB}$.**
 
@@ -84,26 +84,28 @@ $$
 
 *(1 pt pour l'arc de 180° / le diamètre + 1 pt pour la conclusion rectangle)*
 
-**5. Calcul de $AC$.**
-
-Le triangle $ABC$ est rectangle en $B$ : d'après le théorème de Pythagore, l'hypoténuse est $[AC]$ et :
-$$
-AC^2 = AB^2 + BC^2 = 6^2 + 8^2 = 36 + 64 = 100.
-$$
-$$
-AC = \sqrt{100} = 10 \text{ cm}.
-$$
-
-*(1,5 pt)*
-
-**6. Rayon du cercle.**
+**5. Rayon du cercle.**
 
 $[AC]$ est un diamètre de longueur $10$ cm ; le rayon vaut la moitié :
 $$
 r = \frac{AC}{2} = \frac{10}{2} = 5 \text{ cm}.
 $$
 
-Le centre $O$ est le milieu de $[AC]$ et $OA = OB = OC = 5$ cm : ces trois segments sont des rayons du cercle, ce qui confirme le résultat.
+Le centre $O$ est le milieu de $[AC]$ et $OA = OB = OC = 5$ cm.
+
+*(1 pt)*
+
+**6. Calcul de $AB$ et $BC$.**
+
+Dans le triangle $ABC$ rectangle en $B$, l'hypoténuse est $[AC]$ et $m(\widehat{BAC}) = 35°$. Pour l'angle $\widehat{BAC}$, $[AB]$ est le côté adjacent et $[BC]$ le côté opposé :
+$$
+\cos 35° = \frac{AB}{AC} \implies AB = 10 \times \cos 35° \approx 10 \times 0{,}819 \approx 8{,}2 \text{ cm}.
+$$
+$$
+\sin 35° = \frac{BC}{AC} \implies BC = 10 \times \sin 35° \approx 10 \times 0{,}574 \approx 5{,}7 \text{ cm}.
+$$
+
+Contrôle avec Pythagore : $8{,}19^2 + 5{,}74^2 \approx 67{,}1 + 32{,}9 = 100 = AC^2$. ✓
 
 *(1 pt)*
 
@@ -130,19 +132,19 @@ $$
 m(\widehat{ADB}) + m(\widehat{CDB}) = 55° + 35° = 90°.
 $$
 
-Or, l'angle $\widehat{ADC}$ intercepte l'arc $ABC = 110° + 70° = 180°$, donc $m(\widehat{ADC}) = 90°$. La somme est bien égale à $m(\widehat{ADC})$ : le rayon $[DB]$ partage l'angle droit en $D$. ✓
+Or, l'angle $\widehat{ADC}$ intercepte l'arc $ABC = 110° + 70° = 180°$, donc $m(\widehat{ADC}) = 90°$. La somme est bien égale à $m(\widehat{ADC})$ : la demi-droite $[DB)$ partage l'angle droit $\widehat{ADC}$ en deux angles de $55°$ et $35°$. ✓
 
-*(1 pt)*
+*(2 pts : 1 pt pour l'angle, 1 pt pour la vérification)*
 
-:::remarque Lien avec Thalès
-Le résultat des questions 4 à 6 est au cœur du **théorème de Thalès** : dans un triangle rectangle, le milieu de l'hypoténuse est le centre du cercle qui passe par les trois sommets. C'est pourquoi les sujets de BFEM associent si souvent angle inscrit, Pythagore et Thalès.
+:::remarque Cercle circonscrit à un triangle rectangle
+Les questions 4 à 6 utilisent une propriété clé : dans un triangle rectangle, le milieu de l'hypoténuse est le centre du cercle qui passe par les trois sommets. C'est pourquoi les sujets de BFEM associent si souvent angle inscrit, trigonométrie et Pythagore.
 :::
 
 :::methode Ce que le correcteur attend
 - La chaîne d'arcs $360°$ (ou $180°$ pour le demi-cercle) écrite avant tout calcul d'angle.
 - Chaque angle justifié par l'arc intercepté : « $\widehat{ACB}$ intercepte l'arc $AB$, donc… ».
 - La démonstration du triangle rectangle fondée sur le demi-cercle de $180°$.
-- Les étapes de Pythagore avec les carrés, et l'unité cm.
+- La formule trigonométrique écrite avant le calcul, l'arrondi demandé et l'unité cm.
 :::
 
 :::erreur Piège classique de ce sujet

@@ -7,7 +7,7 @@ $$
 avec $a$ le coefficient directeur et $b$ le terme constant.
 :::
 
-:::formule Proportionnalité (cas particulier)
+:::formule Application linéaire (cas particulier)
 $$
 y = ax \qquad (b = 0)
 $$
@@ -109,6 +109,18 @@ $$
 1. Déterminer la tranche où se trouve $x$.
 2. Appliquer l’expression de cette tranche **seulement**.
 3. Vérifier que la réponse est cohérente (elle doit rester dans l’intervalle traité, sinon recommencer avec l’autre expression).
+:::
+
+:::formule Valeur absolue
+$$
+|x| = x \ \text{si} \ x \geqslant 0 \qquad |x| = -x \ \text{si} \ x < 0
+$$
+:::
+
+:::formule Déterminer $a$ et $b$ avec deux images
+$$
+a = \frac{f(x_2) - f(x_1)}{x_2 - x_1} \qquad b = f(x_1) - ax_1
+$$
 :::
 
 :::remarque Le graphe de ces applications

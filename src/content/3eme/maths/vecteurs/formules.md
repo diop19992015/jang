@@ -36,7 +36,10 @@ $$
 | Associativité | $(\vec{u}+\vec{v})+\vec{w} = \vec{u}+(\vec{v}+\vec{w})$ |
 | Vecteur nul | $\vec{u}+\vec{0} = \vec{u}$ |
 | Opposé | $\vec{u}+(-\vec{u}) = \vec{0}$ |
-| Translation | $\overrightarrow{OA} + \overrightarrow{AB} = \overrightarrow{OB}$ |
+| Commutativité | $\vec{u}+\vec{v} = \vec{v}+\vec{u}$ |
+| Chasles (point intermédiaire) | $\overrightarrow{OA} + \overrightarrow{AB} = \overrightarrow{OB}$ |
+| Différence | $\vec{u}-\vec{v} = \vec{u}+(-\vec{v})$ ; $\overrightarrow{AC}-\overrightarrow{AB} = \overrightarrow{BC}$ |
+| Parallélogramme | $ABCD$ parallélogramme $\iff \overrightarrow{AB} = \overrightarrow{DC}$ |
 :::
 
 ## Produit par un nombre
@@ -61,7 +64,7 @@ En particulier : $\vec{u}+\vec{u} = 2\vec{u}$, $\dfrac{\vec{u}}{2} = \dfrac{1}{2
 :::
 
 :::remarque Repères pour dessiner
-Pour additionner, on **translate** : on déplace un vecteur sans changer son direction, son sens ni sa norme. La somme $\vec{u}+\vec{v}$ est la diagonale du parallélogramme construit sur $\vec{u}$ et $\vec{v}$ (règle du parallélogramme) ou la flèche reliant le départ de $\vec{u}$ à l'arrivée de $\vec{v}$ déplacé (règle du triangle).
+Pour additionner, on **translate** : on déplace un vecteur sans changer sa direction, son sens ni sa norme. La somme $\vec{u}+\vec{v}$ est la diagonale du parallélogramme construit sur $\vec{u}$ et $\vec{v}$ (règle du parallélogramme) ou la flèche reliant le départ de $\vec{u}$ à l'arrivée de $\vec{v}$ déplacé (règle du triangle).
 :::
 
 ## Milieux et points alignés
@@ -70,6 +73,7 @@ Pour additionner, on **translate** : on déplace un vecteur sans changer son dir
 $$
 M \in (AB) \iff \exists \lambda \in \mathbb{R},\ \overrightarrow{AM} = \lambda\overrightarrow{AB}
 $$
+Autrement dit : $A$, $B$, $M$ sont alignés si et seulement si $\overrightarrow{AB}$ et $\overrightarrow{AM}$ sont colinéaires.
 :::
 
 :::formule Milieu d'un segment
@@ -118,7 +122,7 @@ $$
 $$
 :::
 
-:::formule Norme (Pythagore)
+:::formule Norme (Pythagore, repère orthonormé)
 $$
 \|\overrightarrow{AB}\| = \sqrt{(x_B-x_A)^2 + (y_B-y_A)^2}
 $$
@@ -135,6 +139,7 @@ $$
 | $\overrightarrow{AB} + \overrightarrow{BC}$ | $(x_C - x_A\,;\; y_C - y_A)$ |
 | $\overrightarrow{AB} + \overrightarrow{CD}$ | $(x_B - x_A + x_D - x_C\,;\; y_B - y_A + y_D - y_C)$ |
 | $\lambda\overrightarrow{AB}$ | $(\lambda(x_B - x_A)\,;\; \lambda(y_B - y_A))$ |
+| $\vec{u} = \vec{v}$ | mêmes abscisses **et** mêmes ordonnées |
 
 :::remarque Arrivée − départ
 La règle se retient en trois mots : **arrivée moins départ**. Et pour vérifier un résultat : les coordonnées d'un vecteur nul sont $(0\,;\,0)$.

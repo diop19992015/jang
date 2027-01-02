@@ -161,9 +161,58 @@ Puis $y = 7 - 3 = 4$.
 **Solution :** $(x, y) = (3, 4)$, ce qui confirme le résultat obtenu par substitution.
 :::
 
+## Résolution par addition (combinaison)
+
+:::methode La méthode par addition
+1. Multiplier, si besoin, une équation (ou les deux) par des nombres choisis pour que les coefficients d’une même inconnue deviennent **opposés**.
+2. **Additionner** membre à membre les deux équations : cette inconnue disparaît.
+3. Résoudre l’équation à une inconnue obtenue.
+4. Remplacer dans l’une des équations de départ pour trouver l’autre inconnue.
+5. Vérifier le couple dans les deux équations.
+:::
+
+:::exemple Résolution par addition
+$$
+\left\{
+\begin{aligned}
+3x + 2y &= 12 \quad &(1)\\
+x - 2y &= -4 \quad &(2)
+\end{aligned}
+\right.
+$$
+
+Les coefficients de $y$ sont déjà opposés ($+2$ et $-2$). On additionne $(1)$ et $(2)$ :
+$$
+4x = 8 \implies x = 2
+$$
+Dans $(2)$ : $2 - 2y = -4 \implies -2y = -6 \implies y = 3$.
+
+**Solution :** $(x, y) = (2, 3)$. Vérification : $6 + 6 = 12$ ✓ et $2 - 6 = -4$ ✓.
+:::
+
+:::exemple Quand il faut d’abord multiplier
+$$
+\left\{
+\begin{aligned}
+2x + 3y &= 13 \quad &(1)\\
+3x + 2y &= 12 \quad &(2)
+\end{aligned}
+\right.
+$$
+
+On multiplie $(1)$ par $3$ et $(2)$ par $-2$ pour rendre opposés les coefficients de $x$ :
+$$
+6x + 9y = 39 \qquad -6x - 4y = -24
+$$
+En additionnant : $5y = 15$, donc $y = 3$. Dans $(1)$ : $2x + 9 = 13$, donc $x = 2$.
+
+**Solution :** $(2, 3)$. Vérification : $6 + 6 = 12$ ✓.
+:::
+
 :::remarque Quelle méthode choisir ?
-- **Substitution** : quand une inconnue est déjà isolée ($y = \dots$) ou facile à isoler.
-- **Comparaison** : quand les deux équations se résolvent facilement pour la même inconnue (c’est le cas quand les coefficients de l’autre inconnue sont égaux ou opposés).
+- **Substitution** : quand une inconnue est déjà isolée ($y = \dots$) ou facile à isoler (coefficient $1$ ou $-1$).
+- **Comparaison** : quand les deux équations s’écrivent facilement sous la forme $y = \dots$ (ou $x = \dots$).
+- **Addition** : quand les coefficients d’une inconnue sont opposés, ou le deviennent après une multiplication simple. C’est souvent la plus rapide avec de grands nombres (problèmes de prix).
 :::
 
 ## Interprétation graphique d’un système
@@ -202,7 +251,7 @@ Les deux droites se coupent en $I(3, 4)$ : c’est bien la solution trouvée par
 1. Lire attentivement l’énoncé et repérer ce qu’on cherche.
 2. Nommer les inconnues : $x = \dots$, $y = \dots$ (toujours avec l’unité).
 3. Traduire **chaque phrase** de l’énoncé en une équation.
-4. Résoudre le système par substitution ou comparaison.
+4. Résoudre le système par substitution, comparaison ou addition.
 5. Répondre à la question par une phrase complète et vérifier.
 :::
 
@@ -256,5 +305,6 @@ Attention au sens des phrases : « **au total**, $40$ billets » donne $x + y = 
 - Un **système** impose de vérifier les deux équations **en même temps**.
 - **Substitution** : exprimer une inconnue, injecter, résoudre, remplacer.
 - **Comparaison** : exprimer la même inconnue dans les deux équations, égaler, résoudre.
+- **Addition** : rendre opposés les coefficients d’une inconnue, additionner les équations, résoudre.
 - Graphiquement, la solution du système est le **point d’intersection** des deux droites.
 - Pour un problème : inconnues → équations → résolution → réponse phrase + vérification.

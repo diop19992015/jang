@@ -40,11 +40,20 @@ Multiplie chaque modalité par son effectif, additionne, puis divise par $n$.
 On la lit grâce à l’**effectif cumulé**.
 :::
 
+:::formule Mode, étendue, effectifs cumulés
+- **Mode** : modalité de plus grand effectif. **Étendue** : $x_{\max} - x_{\min}$.
+- **ECC** : individus ayant **au plus** la valeur ; **ECD** : individus ayant **au moins** la valeur.
+:::
+
+:::formule Séries en classes
+Classe $[a\,;\,b[$ : centre $\dfrac{a+b}{2}$, amplitude $b - a$. Moyenne calculée avec les centres ; **classe modale** = classe de plus grand effectif ; représentation par un **histogramme**.
+:::
+
 :::formule Angle d’un secteur (diagramme circulaire)
 $$
 \alpha_i = 360° \times \frac{n_i}{n}
 $$
-Les angles totalisent toujours $360°$.
+Les angles totalisent toujours $360°$. Pour un diagramme **semi-circulaire** : $\alpha_i = 180° \times \dfrac{n_i}{n}$.
 :::
 
 ## Méthode express
@@ -74,5 +83,9 @@ Les angles totalisent toujours $360°$.
 - **Fréquence cumulée** : somme des fréquences jusqu’à la modalité considérée.
 - **Moyenne** : moyenne pondérée des modalités par les effectifs.
 - **Médiane** : valeur qui sépare la série en deux moitiés de même effectif.
+- **Mode** : modalité qui a le plus grand effectif.
+- **Étendue** : écart entre la plus grande et la plus petite valeur.
+- **Classe** : intervalle $[a\,;\,b[$ qui regroupe des valeurs ; **centre** $\dfrac{a+b}{2}$.
+- **Histogramme** : rectangles accolés représentant une série en classes.
 - **Diagramme en bâtons** : représentation par des barres proportionnelles aux effectifs.
 - **Diagramme circulaire** : cercle partagé en secteurs angulaires proportionnels aux fréquences.

@@ -64,7 +64,7 @@ Un point est sur l’axe des abscisses **si et seulement si** son ordonnée vaut
 :::
 
 :::formule Signes des coordonnées selon le quadrant
-| Quadrant | Position de $M$ | Abcisse | Ordonnée | Exemple |
+| Quadrant | Position de $M$ | Abscisse | Ordonnée | Exemple |
 | --- | --- | --- | --- | --- |
 | I | en haut à droite | $+$ | $+$ | $M(3\,;\,4)$ |
 | II | en haut à gauche | $-$ | $+$ | $M(-3\,;\,4)$ |
@@ -81,7 +81,8 @@ Pour un point $M(a\,;\,b)$ :
 - image par l’**origine $O$** (symétrie centrale) : $M_3(-a\,;\,-b)$ (on change les deux signes).
 :::
 
-:::exemple Applications- $P(3\,;\,-4)$ devient $(-3\,;\,-4)$ par l’axe des abscisses : $P$ est en quadrant IV, son image en quadrant III ;
+:::exemple Applications
+- $P(3\,;\,-4)$ devient $(3\,;\,4)$ par l’axe des abscisses : $P$ est dans le quadrant IV, son image dans le quadrant I ;
 - $Q(-5\,;\,2)$ devient $(5\,;\,2)$ par l’axe des ordonnées ;
 - $R(6\,;\,7)$ devient $(-6\,;\,-7)$ par l’origine.
 :::
@@ -93,13 +94,13 @@ Ces trois formules ne sont que l’expression, dans un repère, des symétries a
 ## La distance entre deux points
 
 :::formule Distance entre deux points
-Soit $A(x_A\,;\,y_A)$ et $B(x_B\,;\,y_B)$ dans un repère orthogonal :
+Soit $A(x_A\,;\,y_A)$ et $B(x_B\,;\,y_B)$ dans un repère **orthonormé** (même unité sur les deux axes) :
 $$
 AB = \sqrt{(x_B - x_A)^2 + (y_B - y_A)^2}
 $$
 :::
 
-La formule vient du **théorème de Pythagore** : si on projette le segment $[AB]$ sur les deux axes, on obtient un triangle rectangle dont l’hypoténuse est $AB$.
+La formule vient du **théorème de Pythagore** : si on projette le segment $[AB]$ sur les deux axes, on obtient un triangle rectangle dont l’hypoténuse est $AB$. Elle n’est valable que si l’unité est la même sur les deux axes : dans un repère seulement orthogonal, les longueurs horizontales et verticales ne se mesurent pas avec la même unité.
 
 :::methode Calculer $AB$
 1. Écrire les coordonnées des deux points.
@@ -156,7 +157,43 @@ Donc $M(2\,;\,2)$.
 :::methode Vérifier qu’un point est un milieu
 1. Calculer le milieu de $[AB]$ avec la formule.
 2. Comparer au point donné.
-3. Ou vérifier que $AM = MB$ et que $A$, $M$, $B$ sont alignés (distance nulle entre $A$, $B$ et $AM + MB = AB$).
+3. Ou vérifier que $AM = MB$ et que $A$, $M$, $B$ sont alignés (c’est le cas si $AM + MB = AB$).
+:::
+
+## Équation d’une droite
+
+:::definition Équation d’une droite
+Dans un repère, toute droite **non parallèle** à l’axe des ordonnées a une équation de la forme
+$$
+y = ax + b
+$$
+$a$ est le **coefficient directeur** et $b$ l’**ordonnée à l’origine**. Un point appartient à la droite **si et seulement si** ses coordonnées vérifient l’équation. Une droite parallèle à l’axe des ordonnées a une équation de la forme $x = c$.
+:::
+
+:::formule Coefficient directeur de la droite $(AB)$
+Si $x_A \neq x_B$ :
+$$
+a = \frac{y_B - y_A}{x_B - x_A}
+$$
+puis on trouve $b$ en écrivant que $A$ appartient à la droite : $b = y_A - a\,x_A$.
+:::
+
+:::exemple Équation de $(AB)$ avec $A(1\,;\,2)$ et $B(3\,;\,6)$
+$$
+a = \frac{6 - 2}{3 - 1} = \frac{4}{2} = 2 \qquad b = 2 - 2 \times 1 = 0
+$$
+Donc $(AB) : y = 2x$. Vérification avec $B$ : $2 \times 3 = 6$. ✓
+:::
+
+:::formule Droites parallèles et droites perpendiculaires
+Soient $(D) : y = ax + b$ et $(D') : y = a'x + b'$.
+- $(D)$ et $(D')$ sont **parallèles** si et seulement si $a = a'$ (même coefficient directeur).
+- Dans un repère **orthonormé**, $(D)$ et $(D')$ sont **perpendiculaires** si et seulement si $a \times a' = -1$.
+:::
+
+:::exemple Parallèle et perpendiculaire à $(AB) : y = 2x$
+- La parallèle à $(AB)$ passant par $C(0\,;\,5)$ a le même coefficient $2$ : $y = 2x + 5$.
+- La perpendiculaire à $(AB)$ passant par $O$ a pour coefficient $a'$ tel que $2 \times a' = -1$, soit $a' = -\dfrac{1}{2}$ : $y = -\dfrac{1}{2}x$.
 :::
 
 ## Les figures dans le repère
@@ -202,4 +239,5 @@ $$
 $$
 M\left(\frac{x_A + x_B}{2}\,;\,\frac{y_A + y_B}{2}\right)
 $$
+- Droite : $y = ax + b$ avec $a = \dfrac{y_B - y_A}{x_B - x_A}$ ; parallèles si $a = a'$, perpendiculaires (repère orthonormé) si $a \times a' = -1$.
 - Toute figure du repère se traite en trois temps : **coordonnées → longueurs → périmètre et aires**.

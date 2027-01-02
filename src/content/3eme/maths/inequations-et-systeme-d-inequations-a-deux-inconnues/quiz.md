@@ -178,3 +178,47 @@ Dans un problème d'achats, pourquoi ajoute-t-on souvent les conditions $x \ge 0
 - [ ] Pour obtenir un trait plein.
 
 > $x$ et $y$ représentent des quantités réelles : elles sont positives ou nulles. La zone solution se limite alors au quart de plan en haut à droite.
+
+## Question
+
+Pour représenter $x - 2y \le 0$, on ne peut pas tester l'origine. Pourquoi ?
+
+- [ ] Parce que l'inéquation n'est pas stricte.
+- [x] Parce que l'origine est sur la droite frontière : $0 - 2 \times 0 = 0$.
+- [ ] Parce que le coefficient de $y$ est négatif.
+- [ ] On peut toujours tester l'origine.
+
+> L'origine vérifie l'**égalité** $x - 2y = 0$ : elle est sur la frontière et ne dit pas de quel côté est la solution. On teste un autre point, par exemple $(1\,; 0)$ : $1 \le 0$ est faux, donc la solution est le demi-plan qui ne contient pas $(1\,; 0)$.
+
+## Question
+
+Les frontières $x + y = 8$ et $x - y = 2$ d'un système se coupent en un sommet de la zone solution. Quelles sont ses coordonnées ?
+
+- [ ] $(4\,; 4)$
+- [x] $(5\,; 3)$
+- [ ] $(3\,; 5)$
+- [ ] $(6\,; 2)$
+
+> On résout le système d'équations formé par les deux frontières : en additionnant, $2x = 10$, donc $x = 5$, puis $y = 8 - 5 = 3$. Le sommet est $(5\,; 3)$.
+
+## Question
+
+« Le trajet doit coûter **moins de** $2\,000$ F. » Le prix est $500 + 100x$ pour $x$ km. Quelle inéquation traduit la condition ?
+
+- [ ] $500 + 100x \le 2\,000$
+- [x] $500 + 100x < 2\,000$
+- [ ] $500 + 100x > 2\,000$
+- [ ] $500 + 100x \ge 2\,000$
+
+> « Moins de » exclut la valeur $2\,000$ elle-même : l'inégalité est **stricte**, $500 + 100x < 2\,000$, soit $x < 15$. « Au plus » aurait donné $\le$.
+
+## Question
+
+Sur le graphique, la zone solution d'un système est un quadrilatère de sommets $O(0\,; 0)$, $A(6\,; 0)$, $I(4\,; 2)$ et $D(0\,; 4)$, frontières comprises. Lequel de ces points est solution ?
+
+- [ ] $(6\,; 2)$
+- [ ] $(0\,; 5)$
+- [x] $(3\,; 1)$
+- [ ] $(7\,; 0)$
+
+> Ce système est $x + y \le 6$, $x + 2y \le 8$, $x \ge 0$, $y \ge 0$. Pour $(3\,; 1)$ : $4 \le 6$ ✓ et $5 \le 8$ ✓. Les autres points sortent de la zone : $(6\,; 2)$ donne $8 > 6$, $(0\,; 5)$ donne $10 > 8$ et $(7\,; 0)$ donne $7 > 6$.

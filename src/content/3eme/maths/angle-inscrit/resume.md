@@ -35,11 +35,16 @@ $$
 Deux angles inscrits qui interceptent le même arc sont **égaux**.
 :::
 
-:::formule Demi-cercle et angle droit (Thalès)
+:::formule Demi-cercle et angle droit
 $$
 [AB] \text{ diamètre},\ C \text{ sur le cercle} \implies m(\widehat{ACB}) = 90°
 $$
-Réciproque : un angle inscrit droit a pour côté un diamètre.
+Réciproque : si $A$, $B$, $C$ sont sur le cercle et $\widehat{ACB}$ est droit, alors $[AB]$ est un diamètre (l'hypoténuse).
+:::
+
+:::formule Quadrilatère inscrit et polygone régulier
+- Quadrilatère inscrit : angles opposés **supplémentaires** ($\widehat{A} + \widehat{C} = 180°$).
+- Polygone régulier à $n$ côtés : angle au centre $= \dfrac{360°}{n}$ (hexagone : $60°$, côté = rayon).
 :::
 
 :::formule Mesures de base
@@ -75,4 +80,5 @@ Réciproque : un angle inscrit droit a pour côté un diamètre.
 - **Angle inscrit** : sommet sur le cercle, côtés = cordes.
 - **Angle au centre** : sommet au centre ; il mesure exactement l'arc.
 - **Angles de même arc** : angles inscrits interceptant le même arc (ils sont égaux).
-- **Théorème de Thalès** : un angle inscrit dans un demi-cercle est droit.
+- **Angle inscrit dans un demi-cercle** : il est droit (ne pas l'appeler « Thalès » au BFEM).
+- **Polygone régulier** : côtés égaux et angles égaux, sommets sur un cercle.

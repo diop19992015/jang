@@ -178,3 +178,47 @@ Dans quelle unité peut-on exprimer le volume d'un solide dont les longueurs son
 - [ ] cm⁴
 
 > Un volume est le produit de **trois** longueurs : il s'exprime en cm³. Les cm² servent aux aires.
+
+## Question
+
+On coupe une pyramide de hauteur $15$ cm par un plan parallèle à sa base, à $5$ cm du sommet. Quel est le coefficient de réduction de la petite pyramide ?
+
+- [x] $\dfrac{1}{3}$
+- [ ] $\dfrac{1}{5}$
+- [ ] $\dfrac{2}{3}$
+- [ ] $3$
+
+> $k = \dfrac{h'}{h} = \dfrac{5}{15} = \dfrac{1}{3}$ : toutes les longueurs de la petite pyramide sont le tiers de celles de la grande.
+
+## Question
+
+Un cône a un volume de $216$ cm³. On le réduit avec un coefficient $k = \dfrac{1}{2}$. Quel est le volume du petit cône ?
+
+- [ ] $108$ cm³
+- [ ] $54$ cm³
+- [x] $27$ cm³
+- [ ] $72$ cm³
+
+> Les volumes sont multipliés par $k^3 = \left(\dfrac{1}{2}\right)^3 = \dfrac{1}{8}$ : $216 \times \dfrac{1}{8} = 27$ cm³. Multiplier par $\dfrac{1}{2}$ (réponse $108$) est l'erreur classique.
+
+## Question
+
+Quelle est la forme de la section d'un cône de révolution par un plan parallèle à sa base ?
+
+- [ ] Un triangle
+- [ ] Un carré
+- [x] Un disque
+- [ ] Une ellipse quelconque
+
+> La section par un plan parallèle à la base est une réduction de la base : pour un cône, c'est donc un **disque**, plus petit que la base. Un plan passant par le sommet et l'axe donnerait, lui, un triangle.
+
+## Question
+
+On double toutes les dimensions d'un pavé. Par combien son volume est-il multiplié ?
+
+- [ ] $2$
+- [ ] $4$
+- [ ] $6$
+- [x] $8$
+
+> C'est un agrandissement de coefficient $k = 2$ : le volume est multiplié par $k^3 = 2^3 = 8$ (et les aires par $k^2 = 4$).
