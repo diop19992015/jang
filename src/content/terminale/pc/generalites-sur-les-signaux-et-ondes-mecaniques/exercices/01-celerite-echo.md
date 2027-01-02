@@ -24,7 +24,7 @@ Une note de musique a une fréquence $f = 440$ Hz (la 440).
 **Partie B — Écho**
 
 5. Un automobiliste klaxonne et entend l’écho de son signal contre un bâtiment après $\Delta t = 0{,}50$ s. Calculer la distance du bâtiment.
-6. Un sonar sous-marin envoie un échopulse qui revient après 0,40 s. Calculer la distance du fond de la mer.
+6. Un sonar envoie vers le fond une brève impulsion ultrasonore dont l’écho revient après 0,40 s. Calculer la profondeur.
 
 ## Solution
 
@@ -46,7 +46,7 @@ La note « la » a une longueur d’onde d’environ 77 cm dans l’air.
 
 **3. Dans l’eau.**
 
-La fréquence reste la seule caractéristique de la source : elle ne change pas de milieu. En revanche, la célérité augmente :
+La fréquence est imposée par la source : elle ne change pas d’un milieu à l’autre. En revanche, la célérité est plus grande dans l’eau :
 $$
 \lambda' = \frac{v'}{f} = \frac{1\,500}{440} = 3{,}4\ \text{m}
 $$
@@ -83,5 +83,5 @@ $$
 Le fond est à **300 m** sous le bateau.
 
 :::remarque Contrôle
-$\lambda = 0{,}77$ m pour un la est cohérent avec la table des ondes sonores ; les distances de 85 m et 300 m sont du bon ordre pour des mesures d’écho. Résultats vérifiés.
+$\lambda \times f = 0{,}77 \times 440 \approx 340$ m·s$^{-1}$ : on retrouve bien la célérité du son dans l’air.
 :::

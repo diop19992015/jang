@@ -178,3 +178,47 @@ Un éclair est vu, puis le tonnerre est entendu 3 s plus tard. À quelle distanc
 - [ ] Environ $340\ \mathrm{m}$
 
 > $d = 340 \times 3 = 1\,020\ \mathrm{m}$ ; la lumière arrive presque instantanément.
+
+## Question
+
+Une onde se propage à $2\ \mathrm{m\cdot s^{-1}}$ le long d'une corde. Avec quel retard un point situé à $50\ \mathrm{cm}$ de la source reproduit-il son mouvement ?
+
+- [ ] $1\ \mathrm{s}$
+- [x] $0{,}25\ \mathrm{s}$
+- [ ] $4\ \mathrm{s}$
+- [ ] $0{,}1\ \mathrm{s}$
+
+> $\theta = \dfrac{x}{v} = \dfrac{0{,}50}{2} = 0{,}25\ \mathrm{s}$.
+
+## Question
+
+Une corde vibre à $N = 100\ \mathrm{Hz}$. Pour quelle fréquence des éclairs d'un stroboscope observe-t-on une immobilité apparente ?
+
+- [ ] $150\ \mathrm{Hz}$
+- [x] $50\ \mathrm{Hz}$
+- [ ] $120\ \mathrm{Hz}$
+- [ ] $300\ \mathrm{Hz}$
+
+> L'immobilité apparente est obtenue si $N = k\,N_e$ avec $k$ entier : $100 = 2 \times 50$.
+
+## Question
+
+Dans une onde stationnaire, quelle distance sépare un nœud du ventre voisin ?
+
+- [ ] $\lambda$
+- [ ] $\lambda/2$
+- [x] $\lambda/4$
+- [ ] $2\lambda$
+
+> Nœuds et ventres alternent ; deux nœuds consécutifs sont séparés de $\lambda/2$.
+
+## Question
+
+Deux sources cohérentes en phase produisent des ondes de longueur d'onde $\lambda = 2\ \mathrm{cm}$. En un point, la différence de marche vaut $\delta = 5\ \mathrm{cm}$. Qu'observe-t-on ?
+
+- [ ] Une amplitude maximale
+- [x] Une amplitude minimale (les ondes arrivent en opposition de phase)
+- [ ] Une amplitude double de la normale
+- [ ] Rien, car les ondes s'arrêtent
+
+> $\delta = 5\ \mathrm{cm} = 2{,}5\,\lambda = (2 \times 2 + 1)\dfrac{\lambda}{2}$ : les deux vibrations sont en opposition de phase.

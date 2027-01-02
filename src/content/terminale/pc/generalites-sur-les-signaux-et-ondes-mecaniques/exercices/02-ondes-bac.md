@@ -14,7 +14,7 @@ On donne : $v_{\text{air}} = 340$ m·s$^{-1}$, $v_{\text{eau}} = 1\,500$ m·s$^{
 
 **Partie A — Propagation (5 points)**
 
-Un bateau de pêche sénégalais utilise un sonar pour mesurer la profondeur de la mer. Le son émis dans l’eau revient après $\Delta t = 0{,}26$ s.
+Une pirogue de pêche équipée d’un sondeur (sonar) mesure la profondeur de la mer. Le son émis dans l’eau revient après $\Delta t = 0{,}26$ s.
 
 1. Calculer la profondeur de la mer à cet endroit. **(2 pts)**
 2. Le sonar utilise des ultrasons de fréquence $f = 50$ kHz. Calculer leur longueur d’onde dans l’eau. **(1,5 pt)**
@@ -22,7 +22,7 @@ Un bateau de pêche sénégalais utilise un sonar pour mesurer la profondeur de 
 
 **Partie B — Onde sonore dans l’air (4 points)**
 
-Un haut-parleur émet une onde sonore dont l’équation est $y(x,t) = 0{,}4\sin(2\pi(200\,t - x/1{,}7))$ (avec $y$ et $x$ en mètres, $t$ en secondes).
+Un haut-parleur émet une onde sonore. L’élongation d’une tranche d’air d’abscisse $x$ s’écrit $y(x,t) = 2{,}0 \times 10^{-6}\sin\left(2\pi(200\,t - x/1{,}7)\right)$ (avec $y$ et $x$ en mètres, $t$ en secondes).
 
 4. Déterminer la fréquence, la période et la longueur d’onde de cette onde. **(2 pts)**
 5. Calculer la célérité de l’onde et vérifier la cohérence avec l’air. **(1 pt)**
@@ -50,7 +50,7 @@ $$
 \lambda = \frac{v_{\text{eau}}}{f} = \frac{1\,500}{5{,}0 \times 10^{4}} = 0{,}030\ \text{m} = 3{,}0\ \text{cm}
 $$
 
-**3.** Les ultrasons ont une **longueur d’onde très courte** (3 cm ici) : les ondes sont mieux focalisées et moins diffusées, ce qui donne une meilleure **résolution** (distinction des obstacles proches, précision de la mesure). Les sons audibles, à longue longueur d’onde, se disperseraient et ne permettraient pas une mesure précise.
+**3.** Les ultrasons ont une **longueur d’onde courte** (3 cm ici) : le faisceau peut être étroit et peu diffracté, ce qui permet de repérer de petits objets (poissons) et de mesurer précisément. De plus, ils sont inaudibles : ils ne gênent pas l’équipage. Les sons audibles, de longueur d’onde plus grande, se diffracteraient davantage.
 
 **Partie B**
 
@@ -73,7 +73,7 @@ La célérité obtenue est **exactement** celle du son dans l’air : l’onde e
 
 **Partie C**
 
-**7.** Le principe de superposition : quand deux ondes se superposent dans un même milieu, le déplacement total en chaque point est la **somme** des déplacements individuels. Aucune onde n’est modifiée par l’autre ; elles traversent en se superposant.
+**7.** Le principe de superposition : quand deux ondes se superposent dans un même milieu, l’élongation en chaque point est la **somme** des élongations individuelles. Après s’être croisées, les ondes continuent leur chemin sans être modifiées.
 
 **8.** L’onde stationnaire résulte de deux ondes identiques se propageant en sens opposés. Son profil (enveloppe) est **fixe** : on observe des **nœuds**, points d’amplitude nulle, et des **ventres**, points d’amplitude maximale. L’écart entre deux nœuds consécutifs vaut
 $$
@@ -90,9 +90,9 @@ $$
 f_{1} = \frac{v}{\lambda} = \frac{320}{1{,}6} = 200\ \text{Hz}
 $$
 
-La fréquence fondamentale vaut **200 Hz** (toute la corde forme un seul ventre, avec un nœud à chaque extrémité).
+La fréquence fondamentale vaut **200 Hz** (la corde forme un seul fuseau : un nœud à chaque extrémité et un ventre au milieu).
 
-:::methode Ce que le correcteur attend
+:::methode Points clés
 - La formule $d = v\Delta t/2$ avec la bonne célérité et l’unité.
 - $\lambda = v/f$ avec la conversion kHz → Hz.
 - La justification « courte $\lambda$ → meilleure résolution ».

@@ -46,7 +46,7 @@ $$
 :::
 
 :::remarque Travail et énergie
-$\vec{F} \perp \vec{v}$ : le travail de la force magnétique est nul, l’énergie cinétique de la particule est conservée. En revanche, dans un champ électrique ($\vec{F} = q\vec{E}$), le travail est non nul : l’énergie cinétique varie. C’est la distinction classique du BAC.
+$\vec{F} \perp \vec{v}$ : le travail de la force magnétique est nul, l’énergie cinétique de la particule est conservée. En revanche, dans un champ électrique ($\vec{F} = q\vec{E}$), le travail est en général non nul : l’énergie cinétique varie.
 :::
 
 ## Champs créés par les courants
@@ -57,6 +57,12 @@ B = \frac{\mu_0\,I}{2\pi\,r}
 $$
 
 Lignes de champ : cercles concentriques autour du fil. Sens : **règle de la main droite** (pouce = courant).
+:::
+
+:::formule Spire circulaire (au centre)
+$$
+B = \frac{\mu_0\,I}{2R} \qquad \text{bobine plate de } N \text{ spires : } B = \frac{\mu_0\,N\,I}{2R}
+$$
 :::
 
 :::formule Solénoïde long
@@ -93,15 +99,19 @@ avec $R$ le rayon moyen du toroïde : le champ est confiné à l’intérieur de
 Main droite : le **pouce** dans le sens du courant, les **doigts** s’enroulent dans le sens des lignes de champ.
 :::
 
-:::formule Force sur une charge positive
-Main gauche : $\vec{B}$ dans la **paume**, pouce = $\vec{v}$, index = $\vec{F}$.
-Pour une charge négative : inverser $\vec{F}$.
+:::formule Force sur une charge
+Trois doigts de la main droite : **pouce** = $q\vec{v}$, **index** = $\vec{B}$, **majeur** = $\vec{F}$ (trièdre direct).
+Pour une charge négative, $q\vec{v}$ est opposé à $\vec{v}$ : la force est inversée.
 :::
 
 :::formule Force sur un conducteur
-Même règle que la charge positive, avec le pouce dans le sens du courant $I$ : c’est la règle directement utilisée pour les moteurs et les haut-parleurs.
+Même règle avec le pouce dans le sens du courant : pouce = $I\vec{\ell}$, index = $\vec{B}$, majeur = $\vec{F}$. C’est la règle utilisée pour les moteurs et les haut-parleurs.
+:::
+
+:::formule Face nord d’une bobine
+Vu de face, si le courant tourne dans le sens inverse des aiguilles d’une montre, la face est une **face nord** (les lignes de champ en sortent) ; dans le sens des aiguilles d’une montre, c’est une **face sud**.
 :::
 
 :::remarque Boussole
-L’aiguille d’une boussole s’aligne le long de $\vec{B}$ : son pôle Nord magnétique (attractif) est attiré par le pôle Sud magnétique terrestre. Au Sénégal, l’angle d’inclinaison est faible (proche de l’équateur) : l’aiguille reste presque horizontale.
+L’aiguille d’une boussole s’aligne sur la composante horizontale de $\vec{B}$ : son pôle nord est attiré vers le Nord géographique, où se trouve un pôle **sud** magnétique. Au Sénégal, proche de l’équateur magnétique, l’inclinaison est faible : le champ terrestre est presque horizontal.
 :::

@@ -14,14 +14,23 @@ partie: Physique — Électromagnétisme
 source: https://samacours.com/programmes/terminale/sciences
 ---
 
-:::remarque À quoi ça sert au BAC ?
-Ce chapitre pose le vocabulaire de tout l’électromagnétisme : le **vecteur $\vec{B}$**, la force subie par une charge en mouvement, puis le champ produit par un courant (fil droit, solénoïde). Le BAC revient sur ces trois points chaque année : dessiner $\vec{B}$, calculer $B = \mu_0 n I$ ou $B = \mu_0 I / 2\pi r$, et relier le champ magnétique terrestre à la boussole. C’est aussi la porte d’entrée de la loi de Laplace et de l’induction.
+:::remarque Objectif du chapitre
+Ce chapitre pose le vocabulaire de l’électromagnétisme : le **vecteur champ magnétique $\vec{B}$**, les lignes de champ, le champ magnétique terrestre, puis les champs créés par des courants (fil droit, spire, solénoïde) et la force subie par une charge en mouvement. Il prépare la loi de Laplace, le mouvement des particules chargées et l’induction.
 :::
+
+## Sources et mise en évidence
+
+Un champ magnétique est créé par un **aimant** ou par un **courant électrique** (expérience d’Œrsted, 1820 : un fil parcouru par un courant fait dévier une aiguille aimantée placée à proximité). On le met en évidence avec une **aiguille aimantée** (petite boussole), qui s’oriente selon $\vec{B}$, ou avec de la limaille de fer, qui dessine les lignes de champ.
 
 ## Le vecteur champ magnétique
 
 :::definition Champ magnétique
-Le **champ magnétique** $\vec{B}$ est la grandeur vectorielle qui caractérise l’action magnétique en un point. Il se définit par la force qu’il exerce sur une charge en mouvement : c’est une grandeur mesurable par ses effets.
+Le **champ magnétique** $\vec{B}$ est la grandeur vectorielle qui caractérise l’action magnétique en un point. Ses caractéristiques :
+- **direction** : celle de l’axe d’une petite aiguille aimantée placée en ce point ;
+- **sens** : du pôle sud vers le pôle nord de l’aiguille ;
+- **valeur** : mesurée en tesla avec un teslamètre (sonde à effet Hall).
+
+Si plusieurs sources agissent, le champ résultant est la **somme vectorielle** des champs (superposition).
 
 | Grandeur | Symbole | Unité SI |
 | --- | --- | --- |
@@ -41,25 +50,26 @@ $$
 | Champ magnétique terrestre | $\approx 5 \times 10^{-5}$ T |
 | Aimant de réfrigérateur | $\approx 5 \times 10^{-3}$ T |
 | Aimant de laboratoire | 0,1 à 1 T |
-| Résonance magnétique médicale | 1,5 à 3 T |
-| Aimant de MRI de recherche | jusqu’à 11 T |
+| Imagerie par résonance magnétique (IRM) médicale | 1,5 à 3 T |
+| IRM de recherche | jusqu’à une dizaine de teslas |
 :::
 
 :::formule Lignes de champ magnétique
-- Elles partent du **pôle Nord** de l’aimant et rejoignent le **pôle Sud** à l’extérieur du corps.
+- À l’extérieur de l’aimant, elles sont orientées du **pôle nord** vers le **pôle sud**.
 - Elles sont **fermées** : à l’intérieur de l’aimant, elles reviennent du Sud au Nord (contrairement aux lignes de champ électrique qui s’échappent des charges positives).
 - Leur densité représente l’**intensité** du champ : plus elles sont serrées, plus $B$ est grand.
-- En un point, $\vec{B}$ est **tangente** à la ligne de champ.
+- En un point, $\vec{B}$ est **tangent** à la ligne de champ.
+- Dans une région où les lignes de champ sont des droites parallèles et équidistantes, le champ est **uniforme** (entre les branches d’un aimant en U, à l’intérieur d’un solénoïde).
 :::
 
 :::methode Déterminer le sens de $\vec{B}$ autour d’un fil
-1. **Règle de la main droite** : le pouce prend le sens du courant, les doigts s’enroulent dans le sens des lignes de champ.
-2. Autour d’une bobine : les doigts suivent le courant qui parcourt les spires, le pouce donne le sens de $\vec{B}$ **à l’intérieur** de la bobine (sens Nord magnétique).
-3. Toujours noter le sens sur le schéma : un $\vec{B}$ sans flèche ne rapporte rien au BAC.
+1. **Règle de la main droite** : le pouce prend le sens du courant, les doigts s’enroulent dans le sens des lignes de champ. (On peut aussi utiliser le **bonhomme d’Ampère** : couché sur le fil, le courant lui entrant par les pieds et sortant par la tête, il regarde le point considéré ; son bras gauche tendu indique le sens de $\vec{B}$.)
+2. Pour une spire ou une bobine : les doigts suivent le courant dans les spires, le pouce donne le sens de $\vec{B}$ **à l’intérieur**. Les lignes de champ sortent par la **face nord** : c’est la face devant laquelle le courant tourne dans le sens inverse des aiguilles d’une montre.
+3. Toujours flécher $\vec{B}$ sur le schéma.
 :::
 
 :::erreur Les erreurs qui coûtent des points
-1. Confondre le **pôle géographique Nord** et le **pôle Nord magnétique** : la boussole pointe vers le Nord géographique parce que son pôle Nord magnétique est en fait un pôle Sud magnétique !
+1. Confondre pôle géographique et pôle magnétique : le pôle nord de l’aiguille d’une boussole est attiré vers le **Nord géographique** ; le pôle magnétique terrestre situé près du Nord géographique est donc, au sens physique, un **pôle sud** magnétique.
 2. Oublier le sens : $\vec{B}$ est un vecteur, il faut le flécher.
 3. Écrire $\vec{B}$ tangent aux lignes **à l’intérieur** d’un aimant sans préciser qu’elles y vont du Sud au Nord.
 :::
@@ -86,16 +96,17 @@ où $\theta$ est l’angle entre $\vec{v}$ et $\vec{B}$.
 | Charge au repos ($v = 0$) | $F = 0$ : le champ magnétique n’agit pas sur une charge immobile |
 :::
 
-:::formule Sens de la force : règle de la main gauche (charge positive)
-1. Le champ $\vec{B}$ entre par la **paume**.
-2. Le pouce indique la vitesse $\vec{v}$ (ou le courant $I$).
-3. L’index donne la force $\vec{F}$.
+:::formule Sens de la force : règle des trois doigts de la main droite
+Le trièdre $(q\vec{v}, \vec{B}, \vec{F})$ est direct :
+1. le **pouce** indique $q\vec{v}$ (le sens de $\vec{v}$ si $q > 0$, le sens opposé si $q < 0$) ;
+2. l’**index** indique $\vec{B}$ ;
+3. le **majeur** donne le sens de $\vec{F}$.
 
-Pour une charge **négative** (électron), la force est **inversée** : il suffit d’appliquer la règle puis d’orienter la force à l’opposé.
+Pour une charge **négative** (électron), la force est donc **opposée** à celle que subirait une charge positive de même vitesse.
 :::
 
 :::remarque La force magnétique ne travaille jamais
-$\vec{F} \perp \vec{v}$ à chaque instant : la force est toujours perpendiculaire au déplacement, elle ne fournit donc **aucun travail** et ne modifie pas l’énergie cinétique de la particule (elle change seulement le sens de la vitesse). C’est le principe des trajectoires circulaires utilisées dans les accélérateurs de particules.
+$\vec{F} \perp \vec{v}$ à chaque instant : la force est toujours perpendiculaire au déplacement, elle ne fournit donc **aucun travail** et ne modifie pas l’énergie cinétique de la particule : la valeur de la vitesse reste constante, seule sa **direction** change. Dans un champ uniforme, une particule lancée perpendiculairement à $\vec{B}$ décrit un cercle (cyclotron, spectrographe de masse : voir le chapitre sur le mouvement d’une particule chargée).
 :::
 
 ## Force sur un conducteur parcouru par un courant
@@ -122,8 +133,8 @@ Force modeste, mais multipliable par le nombre de spires : c’est ainsi qu’on
 
 ### Le fil droit
 
-:::formule Champ d’un fil conducteur infini
-autour d’un fil droit parcouru par un courant $I$, à une distance $r$ :
+:::formule Champ d’un fil rectiligne très long
+Autour d’un fil droit parcouru par un courant $I$, à une distance $r$ du fil :
 
 $$
 B = \frac{\mu_0\,I}{2\pi\,r}
@@ -131,7 +142,7 @@ $$
 
 avec $\mu_0 = 4\pi \times 10^{-7}$ T·m·A$^{-1}$ (perméabilité du vide).
 
-Les lignes de champ sont des **cercles concentriques** centrés sur le fil, dans un plan perpendiculaire au fil.
+Les lignes de champ sont des **cercles concentriques** centrés sur le fil, dans des plans perpendiculaires au fil. $B$ est proportionnel à $I$ et inversement proportionnel à $r$.
 :::
 
 :::exemple Fil de haute tension
@@ -142,10 +153,20 @@ $$
 Cette valeur est du même ordre que le champ magnétique terrestre : les lignes électriques modifient peu l’environnement magnétique à cette distance.
 :::
 
+### La spire circulaire et la bobine plate
+
+:::formule Champ au centre
+Au centre d’une spire circulaire de rayon $R$ parcourue par un courant $I$, le champ est perpendiculaire au plan de la spire et vaut :
+$$
+B = \frac{\mu_0\,I}{2R}
+$$
+Pour une bobine plate de $N$ spires : $B = \dfrac{\mu_0\,N\,I}{2R}$.
+:::
+
 ### Le solénoïde (bobine)
 
 :::formule Champ d’un solénoïde long
-Un solénoïde de longueur $L$ comportant $N$ spires parcouru par un courant $I$ :
+Un solénoïde de longueur $L$ grande devant son rayon ($L \geq 10R$ environ) comportant $N$ spires, parcouru par un courant $I$ :
 
 $$
 n = \frac{N}{L} \quad (\text{nombre de spires par unité de longueur, en m}^{-1})
@@ -157,7 +178,7 @@ $$
 
 - À l’**intérieur** : $\vec{B}$ est **uniforme**, parallèle à l’axe et orienté selon la règle de la main droite.
 - Aux **extrémités** : $B$ vaut environ la moitié de la valeur interne.
-- À l’**extérieur** : le champ est faible et se comporte comme celui d’un aimant en barre.
+- À l’**extérieur** : le champ est faible et a la même allure que celui d’un aimant droit ; le solénoïde présente une face nord et une face sud.
 :::
 
 :::methode Calculer le champ d’une bobine
@@ -183,16 +204,16 @@ $n$ s’exprime en **spires par mètre**, pas par centimètre. Convertir 25 cm e
 ## Le champ magnétique terrestre
 
 :::definition Magnétisme terrestre
-La Terre se comporte comme un immense aimant dont l’axe est légèrement incliné par rapport à l’axe de rotation :
+La Terre se comporte comme un immense aimant droit dont l’axe est incliné d’une dizaine de degrés par rapport à l’axe de rotation :
 
-- $B \approx 5 \times 10^{-5}$ T à l’équateur, $\approx 6{,}5 \times 10^{-5}$ T aux pôles ;
-- le **pôle Nord magnétique** se trouve en réalité dans l’Arctique canadien, non loin du pôle géographique ;
-- la boussole s’aligne sur $\vec{B}$ : son pôle Nord magnétique est attiré par le pôle Sud magnétique terrestre, donc elle pointe vers le Nord géographique ;
-- l’angle entre $\vec{B}$ et l’horizontale est l’**inclinaison magnétique** (0° à l’équateur, 90° aux pôles).
+- $B$ varie d’environ $3 \times 10^{-5}$ T près de l’équateur à $6 \times 10^{-5}$ T près des pôles ;
+- le pôle magnétique situé dans l’Arctique, près du pôle Nord géographique, est au sens physique un **pôle sud** : il attire le pôle nord des aiguilles aimantées ;
+- on décompose $\vec{B}$ en une **composante horizontale** $\vec{B}_h$ (qui oriente la boussole) et une composante verticale ;
+- l’angle entre $\vec{B}$ et l’horizontale est l’**inclinaison** (nulle à l’équateur magnétique, 90° aux pôles magnétiques) ; l’angle entre le nord magnétique indiqué par la boussole et le nord géographique est la **déclinaison**.
 :::
 
 :::remarque Pourquoi la boussole sert-elle de navigation ?
-Le champ terrestre est suffisamment intense et stable pour orienter une aiguille aimantée. Au Sénégal comme ailleurs, la boussole reste un outil de repérage de base pour les relevés, la navigation côtière et l’orientation en zone rurale — même si les téléphones intègrent aujourd’hui des capteurs magnétiques numériques (magnétomètres).
+Le champ terrestre, bien que faible, suffit à orienter une aiguille aimantée mobile autour d’un axe vertical : elle s’aligne sur $\vec{B}_h$. La boussole reste un outil de repérage pour la navigation et l’orientation, et les téléphones intègrent aujourd’hui des capteurs magnétiques (magnétomètres). Au Sénégal, proche de l’équateur magnétique, l’inclinaison est faible : $\vec{B}$ est presque horizontal.
 :::
 
 ## Ce qu’il faut retenir
@@ -201,5 +222,7 @@ Le champ terrestre est suffisamment intense et stable pour orienter une aiguille
 - Force sur une charge : $\vec{F} = q\vec{v} \wedge \vec{B}$, $F = qvB\sin\theta$ ; nulle si $\vec{v} \parallel \vec{B}$ ou $v = 0$, et **ne fournit jamais de travail**.
 - Force sur un fil : $F = BIL\sin\theta$ (base des moteurs et haut-parleurs).
 - Fil droit : $B = \mu_0 I / 2\pi r$ ; lignes circulaires, règle de la main droite.
+- Spire (centre) : $B = \mu_0 I / 2R$ ; bobine plate : $B = \mu_0 N I / 2R$.
 - Solénoïde : $B = \mu_0 n I$ avec $n = N/L$ en m$^{-1}$ ; champ intérieur uniforme.
-- Magnétisme terrestre : $B \approx 5 \times 10^{-5}$ T, boussole alignée sur $\vec{B}$.
+- Magnétisme terrestre : $B \approx 5 \times 10^{-5}$ T ; la boussole s’aligne sur la composante horizontale ; inclinaison et déclinaison.
+- Sens de la force sur une charge : règle des trois doigts de la main droite ($q\vec{v}$, $\vec{B}$, $\vec{F}$).

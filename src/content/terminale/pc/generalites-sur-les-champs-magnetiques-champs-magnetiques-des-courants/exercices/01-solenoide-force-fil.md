@@ -52,7 +52,7 @@ Le champ intérieur est uniforme, d’intensité **13 mT** (environ 250 fois le 
 
 **3. Sens de $\vec{B}$**
 
-On applique la règle de la main droite : les doigts s’enroulent dans le sens du courant dans les spires (sens des aiguilles d’une montre vu de face), le pouce donne le sens de $\vec{B}$ à l’intérieur. Le champ est donc dirigé **vers l’observateur**, c’est-à-dire **sortant du plan** de la bobine.
+On applique la règle de la main droite : les doigts s’enroulent dans le sens du courant dans les spires (sens des aiguilles d’une montre vu de face), le pouce donne le sens de $\vec{B}$ à l’intérieur. Le pouce pointe alors **vers l’arrière** : à l’intérieur du solénoïde, $\vec{B}$ est dirigé selon l’axe, **en s’éloignant de l’observateur**. La face vue par l’observateur est une **face sud** (les lignes de champ y entrent).
 
 **Partie B**
 
@@ -75,5 +75,5 @@ $$
 La force est **nulle** : un conducteur dirigé le long des lignes de champ ne subit aucune force magnétique.
 
 :::remarque Ordre de grandeur
-Une force de 0,090 N sur 15 cm de fil paraît faible, mais dans un moteur, on empile des centaines de fils et des milliers de spires : la force totale devient très supérieure au poids des pièces mobiles.
+Une force de 0,090 N sur 15 cm de fil paraît faible, mais dans un moteur, le bobinage comporte de nombreuses spires : les forces s’additionnent et deviennent suffisantes pour entraîner la machine.
 :::

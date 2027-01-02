@@ -41,7 +41,9 @@ $$
 :::formule Champs créés par les courants
 $$
 \text{Fil droit : } B = \frac{\mu_0 I}{2\pi r}
-\qquad\qquad
+\qquad
+\text{Spire (centre) : } B = \frac{\mu_0 I}{2R}
+\qquad
 \text{Solénoïde : } B = \mu_0\,n\,I, \quad n = \frac{N}{L} \ (\text{m}^{-1})
 $$
 :::
@@ -58,13 +60,13 @@ Base des moteurs électriques et des haut-parleurs.
 1. Flécher $\vec{B}$ : lignes du Nord au Sud à l’extérieur, règle de la main droite autour d’un fil.
 2. Identifier si l’on doit **calculer une force** ($F = qvB\sin\theta$ ou $F = BIL$) ou **un champ créé** ($\mu_0 I/2\pi r$ ou $\mu_0 nI$).
 3. Convertir $n = N/L$ en **spires par mètre** et $L$ en mètres.
-4. Donner le sens avec la règle de la main droite (fil) ou la main gauche (force).
+4. Donner le sens avec la règle de la main droite (champ d’un courant) ou la règle des trois doigts de la main droite (force : pouce $q\vec{v}$, index $\vec{B}$, majeur $\vec{F}$).
 5. Vérifier les unités et l’ordre de grandeur (T).
 
 :::erreur Les erreurs qui coûtent des points
 1. Oublier $\sin\theta$ : $F = BIL$ n’est vrai que si le fil est **perpendiculaire** au champ.
 2. Exprimer $n$ en spires/cm au lieu de spires/m.
-3. Appliquer la règle de la main droite à la force : la force utilise la main gauche (ou le produit vectoriel).
+3. Oublier d’inverser le sens de la force pour une charge négative (électron).
 4. Croire que le champ magnétique agit sur une charge au repos.
 5. Oublier le sens de $\vec{B}$ dans un schéma.
 :::
@@ -78,4 +80,6 @@ Base des moteurs électriques et des haut-parleurs.
 - **Perméabilité du vide $\mu_0$** : $4\pi \times 10^{-7}$ T·m·A$^{-1}$.
 - **Magnétisme terrestre** : champ de la Terre, $\approx 5 \times 10^{-5}$ T.
 - **Inclinaison magnétique** : angle entre $\vec{B}$ terrestre et l’horizontale.
+- **Déclinaison magnétique** : angle entre le nord magnétique (boussole) et le nord géographique.
+- **Face nord d’une bobine** : face par laquelle sortent les lignes de champ ; vu de face, le courant y tourne dans le sens inverse des aiguilles d’une montre.
 - **Magnétomètre** : instrument de mesure de $\vec{B}$.

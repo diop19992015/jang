@@ -14,18 +14,17 @@ partie: Physique — Phénomènes vibratoires
 source: https://samacours.com/programmes/terminale/sciences
 ---
 
-:::remarque À quoi ça sert au BAC ?
-Pour la série **L**, ce chapitre est le socle de toutes les questions d’ondes : le BAC y vérifie la maîtrise de $v = \lambda f$ (ou $v = \lambda/T$), la distinction **signal / onde**, et les lois de la **réflexion** (écho) et de la **superposition**. Les sujets typés : calculer une célérité ou une longueur d’onde, exploiter un écho pour mesurer une distance, et décrire la formation d’une onde stationnaire. Les applications (son, ultrasons, séismes) sont directement mobilisables dans les exemples.
-
+:::remarque Objectif du chapitre
+Ce chapitre pose les bases de l’étude des ondes : la propagation d’un **signal** et son **retard**, l’**onde progressive sinusoïdale** et sa double périodicité, la relation $\lambda = vT = v/N$, puis la réflexion (écho), la superposition, les interférences et les ondes stationnaires.
 :::
 
 ## Signal et onde
 
 :::definition Signal et onde
-- Un **signal** est une perturbation qui transporte une information d’un point à un autre : il peut être mécanique (son), électrique (téléphone), lumineux (fibre optique).
-- Une **onde** est le transport d’une énergie et d’une perturbation **sans transport de matière** : le milieu oscille autour de sa position d’équilibre, mais ne se déplace pas en bloc.
+- Un **signal** est une perturbation de courte durée (un ébranlement) imposée à un point d’un milieu : secousse d’une corde, claquement de mains. Il peut transporter une information.
+- Une **onde** est le phénomène de propagation d’une perturbation de proche en proche, avec **transport d’énergie mais sans transport de matière** : chaque point du milieu oscille autour de sa position d’équilibre, sans se déplacer avec l’onde.
 
-Exemple : dans l’océan, les vagues déplacent l’eau en circulation, mais l’eau reste sur place — seule l’information (la houle) progresse.
+Exemple : un bouchon posé sur l’eau monte et descend au passage d’une vague, mais n’avance pas avec elle.
 :::
 
 :::definition Onde mécanique
@@ -44,7 +43,17 @@ La vitesse de l’onde dépend du milieu :
 - dans l’acier : $\approx 5\,000$ m·s$^{-1}$ ;
 - séismes P dans le manteau : $\approx 8\,000$ m·s$^{-1}$.
 
-Le son va **plus vite dans les solides** que dans les gaz : les molécules y sont plus serrées et la transmission plus efficace.
+Le son va en général **plus vite dans les liquides et les solides** que dans les gaz, car ces milieux sont beaucoup moins compressibles. La célérité dépend du milieu (nature, température, tension d’une corde…) mais **pas de la forme ni de l’amplitude** du signal.
+
+Pour une corde tendue de tension $F$ et de masse linéique $\mu$ : $v = \sqrt{F/\mu}$.
+:::
+
+:::formule Retard
+Un signal émis par la source $S$ arrive en un point $M$ situé à la distance $SM = x$ avec un **retard** :
+$$
+\theta = \frac{x}{v}
+$$
+Le point $M$ reproduit le mouvement de la source avec ce retard : $y_M(t) = y_S(t - \theta)$.
 :::
 
 :::erreur Les erreurs qui coûtent des points
@@ -67,7 +76,30 @@ $$
 | Fréquence | $f$ | Hz = s$^{-1}$ |
 | Période | $T$ | s |
 
-Relations : $f = 1/T$, $T = 1/f$.
+Relations : $f = 1/T$, $T = 1/f$. La fréquence est imposée par la source : elle ne change pas quand l’onde passe d’un milieu à un autre, alors que $v$ et $\lambda$ changent.
+:::
+
+## Onde progressive sinusoïdale
+
+:::formule Équation de l’onde
+Si la source a un mouvement sinusoïdal $y_S(t) = a\sin(\omega t + \varphi)$, un point $M$ d’abscisse $x$ (dans le sens de propagation) a pour élongation :
+$$
+y_M(t) = a\sin\left(\omega t + \varphi - \frac{2\pi x}{\lambda}\right), \qquad \omega = \frac{2\pi}{T} = 2\pi N
+$$
+L’onde présente une **double périodicité** :
+- **temporelle** : chaque point reproduit son mouvement avec la période $T$ ;
+- **spatiale** : à un instant donné, l’aspect du milieu se répète tous les $\lambda$.
+:::
+
+:::formule Comparaison de deux points
+Deux points $M_1$ et $M_2$ de la direction de propagation, séparés de $d = |x_2 - x_1|$, présentent un déphasage $\Delta\varphi = \dfrac{2\pi d}{\lambda}$ :
+- **en phase** si $d = k\lambda$ ($k$ entier) ;
+- **en opposition de phase** si $d = (2k+1)\dfrac{\lambda}{2}$ ;
+- **en quadrature** si $d = (2k+1)\dfrac{\lambda}{4}$.
+:::
+
+:::methode Stroboscopie
+Un stroboscope éclaire le milieu par des éclairs brefs de fréquence $N_e$. Si $N = k\,N_e$ ($k$ entier), le milieu est éclairé toujours dans le même état : on observe une **immobilité apparente**, ce qui permet de mesurer $\lambda$. Si $N_e$ est légèrement supérieure à $N$, on observe un mouvement apparent ralenti en sens inverse ; légèrement inférieure, un mouvement ralenti dans le sens réel.
 :::
 
 :::formule Définitions
@@ -123,21 +155,23 @@ Le facteur 1/2 tient au fait que le son **fait l’aller-retour** ($2d$) pendant
 :::
 
 :::exemple Mesure d’écho
-Un klaxon entend son écho après $\Delta t = 0{,}60$ s dans l’air ($v = 340$ m·s$^{-1}$) :
+Un automobiliste entend l’écho de son klaxon après $\Delta t = 0{,}60$ s dans l’air ($v = 340$ m·s$^{-1}$) :
 $$
 d = \frac{340 \times 0{,}60}{2} = 102\ \text{m}
 $$
 
-L’obstacle est à **102 m**. C’est le principe du sonar sous-marin (Sénégal : recherche halieutique, bathymétrie côtière) et du radar acoustique.
+L’obstacle est à **102 m**. C’est le principe du sonar (mesure de profondeur, détection des bancs de poissons) et de l’échographie.
 :::
 
 :::formule Superposition
-Quand deux ondes se rencontrent, le déplacement résultant est la **somme vectorielle** des déplacements individuels (**principe de superposition**) :
+Quand deux ondes se rencontrent, l’élongation résultante est la **somme** des élongations individuelles (**principe de superposition**) ; après leur croisement, chaque onde continue sans être modifiée :
 
 - si les ondes sont **en phase** : renforcement (amplitudes qui s’ajoutent) ;
-- si elles sont **en opposition de phase** : affaiblissement, voire extinction.
+- si elles sont **en opposition de phase** : affaiblissement, voire extinction si les amplitudes sont égales.
 
-Si les deux ondes ont la même fréquence et des amplitudes égales, on obtient des **interférences** : points fixes de renforcement et d’extinction.
+Avec deux sources **cohérentes** (même fréquence et déphasage constant, par exemple deux pointes reliées au même vibreur), on observe des **interférences** : des zones fixes d’amplitude maximale et d’autres d’amplitude nulle ou minimale. Pour deux sources en phase et un point $M$ à la différence de marche $\delta = d_2 - d_1$ :
+- amplitude **maximale** si $\delta = k\lambda$ ;
+- amplitude **minimale** (nulle si les amplitudes sont égales) si $\delta = (2k+1)\dfrac{\lambda}{2}$.
 :::
 
 :::formule Ondes stationnaires
@@ -148,18 +182,18 @@ $$
 \text{Ventre} \ (\text{amplitude maximale})
 $$
 
-Écart entre deux nœuds consécutifs :
+Écart entre deux nœuds (ou deux ventres) consécutifs, et entre un nœud et un ventre voisins :
 $$
-d_{\text{nœuds}} = \frac{\lambda}{2}
+d_{\text{nœuds}} = d_{\text{ventres}} = \frac{\lambda}{2}, \qquad d_{\text{nœud-ventre}} = \frac{\lambda}{4}
 $$
 
-Exemples : vibration d’une corde de guitare (nœuds aux extrémités), tuyau d’orgue, poussière sur une corde en vibration qui se regroupe aux nœuds (expérience de Chladni).
+Exemples : corde de guitare (nœuds aux extrémités), tuyau d’orgue, expérience de Melde (corde reliée à un vibreur), figures de Chladni (le sable se regroupe sur les lignes nodales d’une plaque vibrante).
 :::
 
 :::methode Décrire une onde stationnaire
 1. Rappeler qu’elle résulte de deux ondes identiques en sens opposés.
 2. Citer les **nœuds** (amplitude nulle) et les **ventres** (amplitude maximale).
-3. Donner l’écart : $\lambda/2$ entre nœuds, $\lambda$ entre deux ventres.
+3. Donner l’écart : $\lambda/2$ entre deux nœuds consécutifs comme entre deux ventres consécutifs, $\lambda/4$ entre un nœud et un ventre voisins.
 4. Mentionner les conditions aux limites : nœud sur une paroi rigide, ventre sur une surface libre.
 :::
 
@@ -167,15 +201,17 @@ Exemples : vibration d’une corde de guitare (nœuds aux extrémités), tuyau d
 Elle résulte bien de deux ondes qui se propagent en sens opposés, mais l’**enveloppe** (le profil de l’oscillation) reste fixe : aucune énergie nette n’est transportée. C’est la différence avec une onde progressive.
 :::
 
-:::remarque Au Sénégal
-Les ondes mécaniques sont au cœur des applications quotidiennes : la **sonothérapie** et l’échographie utilisent les ultrasons, la **prospection sismique** (ondes P et S) explore le sous-sol pétrolier et les nappes phréatiques, et le **sonar** équipe la flotte de pêche. Le son y reste aussi un outil de communication traditionnel (tambours, messages à distance).
+:::remarque Applications
+Les ondes mécaniques ont de nombreuses applications : l’**échographie** utilise les ultrasons, la **prospection sismique** étudie le sous-sol (pétrole, gaz, nappes d’eau), le **sonar** équipe les bateaux de pêche et les navires. Le son reste aussi un moyen de communication traditionnel (tambours, comme le tama ou le sabar).
 :::
 
 ## Ce qu’il faut retenir
 
 - Onde : transport d’énergie et d’information **sans matière** ; les ondes mécaniques exigent un milieu.
 - Longitudinale (son, séismes P) : oscillations parallèles ; transversale (corde, séismes S) : perpendiculaires.
-- Relation fondamentale : $v = \lambda f = \lambda/T$ ; $f = 1/T$.
+- Relation fondamentale : $v = \lambda f = \lambda/T$ ; $f = 1/T$ ; retard $\theta = x/v$.
+- Onde sinusoïdale : $y_M(t) = a\sin(\omega t + \varphi - 2\pi x/\lambda)$ ; en phase si $d = k\lambda$, en opposition si $d = (2k+1)\lambda/2$.
+- Stroboscopie : immobilité apparente si $N = kN_e$.
 - Dans l’air : $v \approx 340$ m·s$^{-1}$ ; l’eau et les solides sont plus rapides.
 - Écho : $d = v\Delta t/2$ (aller-retour).
-- Superposition : phases identiques → renforcement, phases opposées → extinction ; interférences et ondes stationnaires (nœuds/ventres, écart $\lambda/2$).
+- Superposition : phases identiques → renforcement, phases opposées → affaiblissement ; interférences (sources cohérentes, $\delta = k\lambda$ : maximum) et ondes stationnaires (nœuds/ventres, écart $\lambda/2$).

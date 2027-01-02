@@ -52,7 +52,30 @@ Le son va plus vite dans les solides que dans les gaz.
 :::
 
 :::formule Énergie transportée
-Le flux d’énergie d’une onde est proportionnel au carré de l’amplitude et à la fréquence : plus l’amplitude est grande, plus le signal est intense (son fort, image échographique bien contrastée).
+L’énergie transportée par une onde croît avec son amplitude (elle est proportionnelle à son carré) : plus l’amplitude est grande, plus le signal est intense (son fort).
+:::
+
+## Onde progressive sinusoïdale
+
+:::formule Équation et déphasage
+$$
+y_M(t) = y_S(t - \theta), \qquad \theta = \frac{x}{v}
+$$
+$$
+y_M(t) = a\sin\left(\omega t + \varphi - \frac{2\pi x}{\lambda}\right), \qquad \Delta\varphi = \frac{2\pi d}{\lambda}
+$$
+
+| Distance $d$ entre deux points | Relation de phase |
+| --- | --- |
+| $k\lambda$ | en phase |
+| $(2k+1)\lambda/2$ | opposition de phase |
+| $(2k+1)\lambda/4$ | quadrature |
+:::
+
+:::formule Interférences (sources en phase)
+$$
+\delta = d_2 - d_1 = k\lambda \ \Rightarrow \ \text{amplitude maximale}, \qquad \delta = (2k+1)\frac{\lambda}{2} \ \Rightarrow \ \text{amplitude minimale}
+$$
 :::
 
 ## Réflexion et écho
@@ -112,7 +135,7 @@ $$
 :::remarque Applications
 - **Corde de guitare** : nœuds aux deux extrémités ; le premier mode ($f$ le plus grave) a un ventre au centre : $\lambda = 2L$.
 - **Tuyau d’orgue** : un bout ouvert (ventre), l’autre fermé (nœud).
-- **Expérience de Chladni** : le sable se regroupe aux nœuds, révélant le motif vibratoire.
+- **Figures de Chladni** : sur une plaque vibrante, le sable se regroupe sur les lignes nodales.
 - **Ondes stationnaires dans les salles** : des zones de résonance peuvent amplifier ou atténuer le son selon la position — utile en acoustique de salle.
 :::
 

@@ -178,3 +178,47 @@ Avec quel instrument mesure-t-on un champ magnétique ?
 - [ ] Un thermomètre
 
 > La sonde doit être orientée selon le champ à mesurer.
+
+## Question
+
+Quel est le champ au centre d'une spire de rayon $R = 10\ \mathrm{cm}$ parcourue par un courant de $5\ \mathrm{A}$ ($\mu_0 = 4\pi \times 10^{-7}\ \mathrm{T\cdot m\cdot A^{-1}}$) ?
+
+- [ ] $1{,}0 \times 10^{-5}\ \mathrm{T}$
+- [x] $3{,}1 \times 10^{-5}\ \mathrm{T}$
+- [ ] $6{,}3 \times 10^{-5}\ \mathrm{T}$
+- [ ] $3{,}1 \times 10^{-3}\ \mathrm{T}$
+
+> $B = \dfrac{\mu_0 I}{2R} = \dfrac{4\pi \times 10^{-7} \times 5}{0{,}20} \approx 3{,}1 \times 10^{-5}\ \mathrm{T}$.
+
+## Question
+
+Qui a montré en 1820 qu'un courant électrique crée un champ magnétique ?
+
+- [ ] Newton
+- [x] Œrsted, en observant la déviation d'une aiguille aimantée près d'un fil parcouru par un courant
+- [ ] Einstein
+- [ ] Faraday, avec l'effet photoélectrique
+
+> L'aiguille aimantée tourne quand le courant passe : le courant crée un champ magnétique.
+
+## Question
+
+Le pôle magnétique terrestre situé près du pôle Nord géographique est, au sens physique :
+
+- [ ] Un pôle nord
+- [x] Un pôle sud, puisqu'il attire le pôle nord de l'aiguille aimantée
+- [ ] Un pôle neutre
+- [ ] Un pôle électrique
+
+> Deux pôles de noms contraires s'attirent : le pôle nord de la boussole est attiré vers un pôle sud magnétique.
+
+## Question
+
+Avec la règle des trois doigts de la main droite, que représente le majeur quand le pouce indique $q\vec{v}$ et l'index $\vec{B}$ ?
+
+- [ ] La vitesse
+- [x] La force magnétique $\vec{F}$
+- [ ] Le courant
+- [ ] Le champ électrique
+
+> Le trièdre $(q\vec{v}, \vec{B}, \vec{F})$ est direct, conformément à $\vec{F} = q\vec{v} \wedge \vec{B}$.

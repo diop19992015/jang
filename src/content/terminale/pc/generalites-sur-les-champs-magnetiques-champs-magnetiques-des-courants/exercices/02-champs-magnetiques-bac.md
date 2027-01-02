@@ -5,7 +5,7 @@ type: bac
 indices:
   - Distingue bien « champ subi » et « champ créé » : ce ne sont pas les mêmes formules.
   - Pour le champ du fil, $r$ est la distance au fil, pas une longueur de fil.
-  - Termine par le sens avec la règle de la main droite ou la main gauche.
+  - Termine par le sens avec la règle de la main droite.
 ---
 
 ## Énoncé
@@ -35,7 +35,7 @@ Un électron s’élance perpendiculairement à un champ magnétique uniforme $B
 
 **Partie A**
 
-**1.** Les lignes de champ d’un fil droit sont des **cercles concentriques** centrés sur le fil, situés dans des plans perpendiculaires au fil. Sens : règle de la main droite, pouce dans le sens du courant (vers le haut) → les doigts s’enroulent **dans le sens horaire** vu du dessus.
+**1.** Les lignes de champ d’un fil droit sont des **cercles concentriques** centrés sur le fil, situés dans des plans perpendiculaires au fil. Sens : règle de la main droite, pouce dans le sens du courant (vers le haut) → les doigts s’enroulent dans le **sens inverse des aiguilles d’une montre** (sens trigonométrique) pour un observateur qui regarde le fil d’en haut.
 
 **2.** À la distance $r = 5{,}0$ cm $= 0{,}050$ m :
 $$
@@ -67,7 +67,7 @@ $$
 F = 1{,}6 \times 5{,}0 \times 2{,}0 \times 10^{-19+6-3} = 1{,}6 \times 10^{-15} \ \text{N}.
 $$
 
-**5.** La force magnétique est **perpendiculaire** à la vitesse à chaque instant : elle ne fournit aucun travail, l’énergie cinétique et donc l’intensité de la vitesse **restent constantes**. Seul le sens de la vitesse change : la trajectoire est un cercle, et l’électron tourne indéfiniment avec la même vitesse.
+**5.** La force magnétique est **perpendiculaire** à la vitesse à chaque instant : elle ne fournit aucun travail, l’énergie cinétique et donc l’intensité de la vitesse **restent constantes**. Seule la direction de la vitesse change : la trajectoire est un cercle, parcouru à vitesse constante tant que l’électron reste dans le champ.
 
 **6.** La force centripète est assurée par la force magnétique :
 $$
@@ -78,11 +78,11 @@ r = \frac{9{,}11 \times 10^{-31} \times 5{,}0 \times 10^{6}}{1{,}60 \times 10^{-
 = \frac{4{,}56 \times 10^{-24}}{3{,}2 \times 10^{-22}} = 1{,}4 \times 10^{-2} \ \text{m}.
 $$
 
-Le rayon de la trajectoire est de **1,4 cm** : c’est le principe des tubes cathodiques et des sources de faisceaux d’électrons.
+Le rayon de la trajectoire est de **1,4 cm** : on peut ainsi courber et guider un faisceau d’électrons avec un champ magnétique.
 
-:::methode Ce que le correcteur attend
+:::methode Points clés
 - Les lignes **cercles concentriques** et le sens (main droite) pour le fil.
-- Les deux formules de champ créées : $\mu_0 I/2\pi r$ et $\mu_0 nI$, avec les unités converties.
+- Les deux formules de champ créé : $\mu_0 I/2\pi r$ et $\mu_0 nI$, avec les unités converties.
 - La justification « force perpendiculaire → aucun travail → vitesse constante ».
 - Le rayon $r = mv/qB$ établi à partir de l’égalité force magnétique = force centripète.
 :::

@@ -38,6 +38,14 @@ $$
 | Séisme P (manteau) | ≈ 8 000 m·s$^{-1}$ |
 :::
 
+:::formule Onde progressive sinusoïdale
+$$
+y_M(t) = a\sin\left(\omega t + \varphi - \frac{2\pi x}{\lambda}\right), \qquad \theta = \frac{x}{v}
+$$
+- En phase : $d = k\lambda$ ; en opposition de phase : $d = (2k+1)\lambda/2$.
+- Stroboscopie : immobilité apparente si $N = kN_e$.
+:::
+
 :::formule Écho
 $$
 \boxed{d = \frac{v\,\Delta t}{2}}
@@ -82,4 +90,6 @@ $$
 - **Réflexion** : renvoi d’une onde par une surface.
 - **Écho** : réflexion perçue après un délai.
 - **Superposition** : addition des déplacements de deux ondes.
-- **Onde stationnaire** : envelope fixe, nœuds et ventres, écart $\lambda/2$.
+- **Onde stationnaire** : enveloppe fixe, nœuds et ventres, écart $\lambda/2$.
+- **Retard** : $\theta = x/v$, durée mise par l’onde pour parcourir la distance $x$.
+- **Double périodicité** : période $T$ dans le temps, période $\lambda$ dans l’espace.
