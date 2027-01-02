@@ -14,11 +14,11 @@ Sujet de type BFEM, d’une durée de 45 minutes, noté sur 10 points.
 
 **Documents.**
 
-*Document 1.* Ordre du général commandant les troupes d’Afrique, 1916 : « Les tirailleurs se battent avec la plus grande vaillance au sein des divisions engagées à Verdun. Ils paient largement leur dette de sang. »
+*Document 1.* Rapport d’un général français, 1916 (texte composé pour l’exercice) : « Les tirailleurs se battent avec la plus grande vaillance au sein des divisions engagées à Verdun. Ils paient largement leur dette de sang. »
 
 *Document 2.* Extrait de la loi Lamine Guèye du 7 mai 1946 : « Tous les ressortissants des territoires d’outre-mer […] ont la qualité de citoyen, au même titre que les nationaux français de la métropole. »
 
-*Document 3.* Témoin du camp de Thiaroye, décembre 1944 : « Nous devions partir libres, après avoir touché nos soldes. On nous a répondu par les armes ; les nôtres sont tombés au sol, les mains levées. »
+*Document 3.* Témoignage d’un ancien du camp de Thiaroye, décembre 1944 (texte composé pour l’exercice) : « Nous devions partir libres, après avoir touché nos soldes. On nous a répondu par les armes ; les nôtres sont tombés au sol, les mains levées. »
 
 **Partie A — Analyse de documents** (4 points)
 
@@ -41,13 +41,13 @@ Ce texte évoque la bataille de **Verdun (février-décembre 1916)**, l’une de
 
 **2. Analyse du document 3.**
 
-Le témoignage décrit la **mutinerie du camp de Thiaroye (Dakar), du 30 novembre au 2 décembre 1944** : les tirailleurs, regroupés en attente de leur démobilisation, refusent de rentrer dans leurs baraques tant que leurs **soldes et primes arriérés** ne sont pas payés. La promesse attendue était donc celle du **juste salaire d’un soldat**, la rémunération de leur engagement, avant de retourner librement dans leurs familles. Le texte décrit aussi la répression : l’armée tire sur la troupe, une trentaine de tirailleurs sont tués.
+Le témoignage décrit le **massacre du camp de Thiaroye (près de Dakar), le 1er décembre 1944** : les tirailleurs, anciens prisonniers de guerre regroupés en attente de leur démobilisation, réclament le paiement de leurs **soldes et primes arriérés**. La promesse attendue était donc celle du **juste salaire d’un soldat**, la rémunération de leur engagement, avant de retourner librement dans leurs familles. Le texte décrit aussi la répression : l’armée tire sur les tirailleurs (35 morts selon le bilan officiel, sans doute bien plus).
 
 **3. Constitution du dossier — trois documents proposés.**
 
 | Date | Nature du document | Intérêt |
 | --- | --- | --- |
-| 1912 | **Texte officiel** : loi sur le tirage au sort dans les colonies | Explique le **recrutement** : montre le passage du volontariat au service obligatoire, base des effectifs des tirailleurs |
+| 1912 | **Texte officiel** : décret sur le tirage au sort en AOF | Explique le **recrutement** : montre le passage du volontariat au service obligatoire, base des effectifs des tirailleurs |
 | 1918 | **Affiche ou rapport de mission** de Blaise Diagne (recrutement) | Source historique sur l’organisation du recrutement et sur les premières promesses d’égalité faites aux soldats coloniaux |
 | 1916 / 1944 | **Photographies ou cartes postales** de tirailleurs au front (Verdun en 1916, Italie en 1944) | Image du quotidien et du combat : donne à voir la **vie des tirailleurs** dans les deux guerres et complète les textes officiels |
 
@@ -55,7 +55,7 @@ Méthode rappelée : (1) formuler la problématique (« Comment les tirailleurs 
 
 **4. Question de cours — exemple de réponse argumentée.**
 
-*Contexte et idée.* Les tirailleurs sénégalais, soldats recrutés dans toute l’Afrique française, sont au cœur des deux conflits mondiaux aux côtés de la France. *Première Guerre mondiale.* Dès 1914, les premiers contingents arrivent sur le front français ; ils combattent à **Verdun et à la Somme en 1916**, puis au **Chemin des Dames en 1917**, où leur courage leur vaut plus de 30 000 Médailles militaires, pour environ 60 000 engagés et près de 30 000 morts. Le député **Blaise Diagne** organise en 1918 une grande mission de recrutement qui montre l’importance du rôle africain. *Deuxième Guerre mondiale.* Mobilisés en 1939, ils combattent en 1940, passent par la campagne de **Syrie (1941)**, rejoignent en novembre 1942 la **France libre**, et participent à la libération de l’Europe : **Italie et Monte Cassino au printemps 1944**, débarquement de **Provence en août 1944**, libération de la France. *Bilan.* Leur retour se solde par une injustice : au camp de **Thiaroye (30 novembre - 2 décembre 1944)**, les tirailleurs réclament leurs soldes et sont réprimés, une trentaine de morts ; mais la pression aidant, la France accorde la **citoyenneté** par la loi **Lamine Guèye (7 mai 1946)**. *Conclusion.* Ainsi, les tirailleurs sénégalais ont servi la France dans les deux guerres avec un courage reconnu, et leur sacrifice a pesé dans la conquête des droits politiques des Africains.
+*Contexte et idée.* Les tirailleurs sénégalais, soldats recrutés dans toute l’Afrique française, sont au cœur des deux conflits mondiaux aux côtés de la France. *Première Guerre mondiale.* Dès 1914, les premiers contingents arrivent sur le front français ; ils combattent à **Verdun et à la Somme en 1916**, puis au **Chemin des Dames en 1917** ; près de 200 000 tirailleurs sont mobilisés et environ 30 000 meurent. Le député **Blaise Diagne** organise en 1918 une grande mission de recrutement qui montre l’importance du rôle africain. *Deuxième Guerre mondiale.* Mobilisés en 1939, ils combattent en 1940, passent par la campagne de **Syrie (1941)**, rejoignent en novembre 1942 le **camp allié**, et participent à la libération de l’Europe : **Italie et Monte Cassino au printemps 1944**, débarquement de **Provence en août 1944**, libération de la France. *Bilan.* Leur retour se solde par une injustice : au camp de **Thiaroye (1er décembre 1944)**, les tirailleurs qui réclament leurs soldes sont tués par l’armée coloniale ; mais la pression aidant, la France accorde la **citoyenneté** par la loi **Lamine Guèye (7 mai 1946)**. *Conclusion.* Ainsi, les tirailleurs sénégalais ont servi la France dans les deux guerres avec un courage reconnu, et leur sacrifice a pesé dans la conquête des droits politiques des Africains.
 
 **Barème de la question de cours (3 points)**
 - 1 point : au moins **deux faits de la Première Guerre** (Verdun 1916, Chemin des Dames 1917…) et **deux faits de la Deuxième** (Monte Cassino 1944, Thiaroye 1944…), correctement datés.

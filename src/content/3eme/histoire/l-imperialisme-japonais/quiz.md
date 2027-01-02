@@ -34,7 +34,7 @@ Quel est le résultat du traité de Shimonoseki (1895) ?
 - [ ] La Russie cède le sud de Sakhaline au Japon
 - [ ] Le Japon ouvre ses ports aux Européens
 
-> Signé après la guerre sino-japonaise (1894-1895), le traité de Shimonoseki donne Taïwan au Japon et lui vaste indemnités. Le sud de Sakhaline, lui, vient du traité de Portsmouth (1905).
+> Signé après la guerre sino-japonaise (1894-1895), le traité de Shimonoseki donne Taïwan au Japon et oblige la Chine à lui verser une forte indemnité. Le sud de Sakhaline, lui, vient du traité de Portsmouth (1905).
 
 ## Question
 
@@ -106,12 +106,12 @@ Comment appelle-t-on les grands groupes industriels et financiers japonais nés 
 
 Quelle devise résume la modernisation de l'ère Meiji ?
 
-- [x] « Esprit oriental, science occidentale »
+- [x] « Esprit japonais, technique occidentale »
 - [ ] « L'Amérique aux Américains »
 - [ ] « Liberté, égalité, fraternité »
 - [ ] « Prolétaires de tous les pays, unissez-vous »
 
-> Le Japon emprunte les techniques de l'Occident tout en gardant ses traditions.
+> C'est la devise *wakon yōsai* : le Japon emprunte les techniques de l'Occident tout en gardant ses traditions.
 
 ## Question
 
@@ -178,3 +178,47 @@ Qu'est-ce que la « Triple intervention » de 1895 ?
 - [ ] La conquête de trois îles par le Japon.
 
 > Humilié, le Japon se prépare alors à affronter la Russie, ce qui mène à la guerre de 1904-1905.
+
+## Question
+
+Pendant le sakoku (1639-1853), avec quels étrangers le Japon continue-t-il à commercer, au port de Nagasaki ?
+
+- [ ] Les Américains et les Anglais
+- [x] Les Hollandais et les Chinois
+- [ ] Les Français et les Russes
+- [ ] Aucun étranger
+
+> Le Japon expulse les Portugais et les missionnaires, mais garde un petit commerce avec les Hollandais (îlot de Dejima) et les Chinois, à Nagasaki.
+
+## Question
+
+Qui gouverne réellement le Japon de 1603 à 1868 ?
+
+- [ ] L'empereur, seul maître du pays
+- [x] Le shogun, chef militaire de la famille Tokugawa
+- [ ] Un gouverneur américain
+- [ ] Le tsar de Russie
+
+> Pendant cette période, l'empereur, retiré à Kyōto, n'a qu'un rôle symbolique : le pouvoir appartient au shogun, installé à Edo (Tokyo).
+
+## Question
+
+Quel État fantoche le Japon crée-t-il en Mandchourie en 1932 ?
+
+- [ ] La Corée
+- [ ] Taïwan
+- [x] Le Mandchoukouo
+- [ ] Le Kwantung
+
+> Après avoir envahi la Mandchourie en 1931, le Japon y installe en 1932 un État qui lui est soumis, le Mandchoukouo.
+
+## Question
+
+En 1876, quel pays le Japon oblige-t-il à s'ouvrir par le traité de Ganghwa, comme l'Occident l'avait fait avec lui ?
+
+- [ ] La Chine
+- [x] La Corée
+- [ ] La Russie
+- [ ] Les Philippines
+
+> Le Japon applique à la Corée la méthode qu'il a subie : ouverture forcée et traité inégal. La Corée devient ensuite un protectorat (1905), puis une colonie (1910).

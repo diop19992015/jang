@@ -24,8 +24,8 @@ indices:
 | --- | --- |
 | 1. Environ 10 millions de morts | a. L'Europe est ruinée, les États-Unis deviennent créanciers |
 | 2. Création de la SDN en 1920 | b. Les tirailleurs sénégalais combattent sur le front |
-| 3. Les ports de Dakar sont militarisés | c. Chute de quatre empires |
-| 4. Départ des capitaux américains | d. Blessés, veuves, déficit démographique |
+| 3. Le port de Dakar devient une base militaire | c. Chute de quatre empires |
+| 4. L'Europe s'endette auprès des États-Unis | d. Blessés, veuves, déficit démographique |
 
 **Exercice 3.** Réponds en une phrase.
 
@@ -39,10 +39,10 @@ indices:
 | Niveau | Phrases retenues |
 | --- | --- |
 | Cause lointaine | 3 (rivalités coloniales, impérialisme) |
-| Cause moyenne | 2 (course aux armements) et 4 (système d'alliances) |
+| Cause moyenne | 2 (course aux armements), 4 (système d'alliances) et 5 (guerres balkaniques) |
 | Cause immédiate | 1 (attentat de Sarajevo du 28 juin 1914) |
 
-La phrase 5 (guerres balkaniques) se range du côté des **causes proches** : elles montrent que les Balkans sont « la poudrière de l'Europe » et rendent la guerre probable peu avant 1914.
+La phrase 5 (guerres balkaniques) est une cause **proche**, qu'on range ici avec les causes moyennes : elle montre que les Balkans sont « la poudrière de l'Europe » et rend la guerre probable peu avant 1914.
 
 **Exercice 2. Catégories des conséquences.**
 
@@ -50,13 +50,13 @@ La phrase 5 (guerres balkaniques) se range du côté des **causes proches** : el
 | --- | --- |
 | 1. Environ 10 millions de morts | **d. Humaine** (blessés, veuves, déficit démographique) |
 | 2. Création de la SDN en 1920 | **c. Politique** (comme la chute des quatre empires) |
-| 3. Ports de Dakar militarisés | **b. Afrique-Sénégal** (économie de guerre et participation du Sénégal) |
-| 4. Départ des capitaux américains | **a. Économique** (l'Europe ruinée, les États-Unis créanciers) |
+| 3. Le port de Dakar devient une base militaire | **b. Afrique-Sénégal** (économie de guerre et participation du Sénégal) |
+| 4. L'Europe s'endette auprès des États-Unis | **a. Économique** (l'Europe ruinée, les États-Unis créanciers) |
 
 **Exercice 3. Réponses.**
 
 1. La Grande-Bretagne entre en guerre le 4 août 1914 parce que l'Allemagne envahit la Belgique neutre, que la Grande-Bretagne s'était engagée à défendre.
-2. L'article 231 du traité de Versailles (28 juin 1919) déclare l'Allemagne seule coupable de la guerre, ce qui justifie les réparations imposées aux vainqueurs.
+2. L'article 231 du traité de Versailles (28 juin 1919) déclare l'Allemagne seule coupable de la guerre, ce qui justifie les réparations que lui imposent les vainqueurs.
 
 :::remarque Vérification
 Pour la question 1, la réponse attendue est double : le fait (invasion de la Belgique) **et** le lien avec l'alliance (engagement britannique). Une cause s'explique toujours par « parce que… ».

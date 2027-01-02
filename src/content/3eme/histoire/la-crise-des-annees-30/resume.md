@@ -64,7 +64,7 @@ objectifs:
 - **Surproduction** : production supérieure aux possibilités de vente.
 - **Chômage de masse** : privation d'emploi touchant des millions de travailleurs.
 - **Protectionnisme** : hausse des droits de douane pour protéger le marché national.
-- **Dépression** : crise économique longue et profonde (1929-1933).
+- **Dépression** : crise économique longue et profonde (la « Grande Dépression » des années 1930).
 - **New Deal** : « nouvelle donne » de Roosevelt : l'État relance et régule l'économie.
 - **Travaux publics** : grands chantiers financés par l'État pour créer des emplois.
-- **Hoovervilles** : bidonvilles de chômeurs devant la Maison-Blanche, du nom du président Hoover.
+- **Hoovervilles** : bidonvilles de chômeurs à la périphérie des villes américaines, du nom du président Hoover.

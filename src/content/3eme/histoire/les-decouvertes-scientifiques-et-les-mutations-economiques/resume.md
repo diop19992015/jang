@@ -34,7 +34,7 @@ objectifs:
 :::
 
 :::formule Nouvelles industries
-- **Sidérurgie** : acier (Bessemer 1856, Martin-Siemens 1864).
+- **Sidérurgie** : acier (Bessemer 1856, Martin-Siemens 1864, Thomas-Gilchrist 1878).
 - **Chimie** : colorants, dynamite (Nobel 1867), engrais, pharmacie.
 - **Automobile** : Benz 1885, chaîne de montage de Ford 1913.
 - **Électricité** : dynamos, moteurs, éclairage.

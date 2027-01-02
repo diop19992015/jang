@@ -43,7 +43,7 @@ Expression créée en **1952** par **Alfred Sauvy** : ensemble des pays d’Asie
 - Indépendances : Inde (1947), Ghana (1957), Guinée (1958), **1960 : année de l’Afrique** (dix-sept pays).
 - **1963** : création de l’OUA (Organisation de l’unité africaine).
 - Le Tiers-monde pèse à l’**ONU** et réclame développement et coopération.
-- **Sénégal** : Senghor salue Bandoeng (1955), ONU (28 sept. 1960), OUA (1963), soutien aux mouvements de libération.
+- **Sénégal** : ONU (28 sept. 1960), OUA (1963), soutien aux mouvements de libération, membre du mouvement des non-alignés.
 :::
 
 ## Méthode express
@@ -71,6 +71,6 @@ Expression créée en **1952** par **Alfred Sauvy** : ensemble des pays d’Asie
 - **Coexistence pacifique** : relations pacifiques entre pays de régimes différents (Zhou Enlai, 1953).
 - **Apartheid** : système de ségrégation raciale en Afrique du Sud, condamné à Bandoeng.
 - **OUA** : Organisation de l’unité africaine, créée en 1963.
-- **Mouvement des non-alignés** : confédération de pays créée à Belgrade en 1961.
+- **Mouvement des non-alignés** : regroupement de pays créé à Belgrade en 1961.
 - **Colonialisme** : domination d’un peuple par une puissance étrangère.
-- **Africanisation** : prise en main des responsabilités par les Africains.
+- **Panafricanisme** : volonté d’unir les peuples et les États africains (Nkrumah, OUA).

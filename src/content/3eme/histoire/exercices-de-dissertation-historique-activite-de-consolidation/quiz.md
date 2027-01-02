@@ -178,3 +178,47 @@ Que demande un sujet qui commence par « Quelles sont les conséquences… » ?
 - [ ] Une comparaison avec un autre pays.
 
 > Le verbe d'ordre oriente le plan : les conséquences sont ce que l'événement a provoqué (politiques, économiques, sociales…).
+
+## Question
+
+Que demande un sujet qui commence par « Dans quelle mesure… ? »
+
+- [ ] De raconter les faits dans l'ordre chronologique.
+- [x] De nuancer : montrer ce qui est vrai, puis les limites de l'affirmation.
+- [ ] De donner uniquement les causes.
+- [ ] De recopier la leçon.
+
+> « Dans quelle mesure » invite à peser le pour et le contre : oui, en partie… mais pas entièrement.
+
+## Question
+
+Laquelle de ces amorces d'introduction est à éviter ?
+
+- [ ] « Le 26 février 1885, l'acte final de la conférence de Berlin est signé. »
+- [x] « Depuis la nuit des temps, les hommes se font la guerre. »
+- [ ] « Entre 1870 et 1914, l'Europe connaît une deuxième révolution industrielle. »
+- [ ] « En 1960, dix-sept pays africains deviennent indépendants. »
+
+> Une amorce doit être précise et liée au sujet ; les formules vagues comme « Depuis la nuit des temps » ou « De nos jours » sont à proscrire.
+
+## Question
+
+Que faire de ses connaissances au brouillon, avant de construire le plan ?
+
+- [ ] Les recopier toutes dans la copie, dans le désordre.
+- [x] Les noter sans ordre, puis les regrouper par idées : ces groupes deviennent souvent les parties du plan.
+- [ ] Les oublier pour ne garder que son opinion.
+- [ ] N'en garder qu'une seule.
+
+> On découvre le plan en rangeant ses connaissances : causes d'un côté, conséquences de l'autre, exemples ensuite.
+
+## Question
+
+Quel plan convient au sujet « Comparez les systèmes coloniaux français et britannique » ?
+
+- [ ] 1. La France. 2. Le Royaume-Uni. 3. L'Allemagne.
+- [x] 1. Les ressemblances. 2. Les différences. 3. Ce que la comparaison révèle.
+- [ ] 1. Les causes. 2. Les conséquences. 3. L'avenir.
+- [ ] Une seule partie qui raconte la colonisation.
+
+> Un sujet « Comparez… » demande de mettre les deux réalités en parallèle, et non de les décrire l'une après l'autre sans les relier.

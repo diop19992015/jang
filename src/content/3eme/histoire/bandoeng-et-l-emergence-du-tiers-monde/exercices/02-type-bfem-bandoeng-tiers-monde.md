@@ -12,29 +12,25 @@ indices:
 
 Sujet d’inspiration BFEM : analyse de documents et question de cours notée.
 
-**Document 1** : communiqué final de la conférence afro-asiatique de Bandoeng, 24 avril 1955.
+**Document** : communiqué final de la conférence afro-asiatique de Bandoeng, 24 avril 1955 (extraits adaptés).
 
 > « La conférence reconnaît la nécessité urgente d’encourager le développement économique de la zone afro-asiatique. […] Elle affirme le droit des peuples à disposer d’eux-mêmes, condamne les pratiques colonialistes et déplore toute politique de ségrégation raciale. »
 
-**Document 2** : Léopold Sédar Senghor, sur la conférence de Bandoeng (1955).
-
-> « Une gigantesque levée d’écrou. »
-
 **Partie A.** (6 points)
-1. De quelle nature est le document 1 ? Quelles dates faut-il associer à ce texte ? (2 pts)
-2. Quelles revendications le document 1 exprime-t-il ? Reliez-en une aux **causes** de la décolonisation. (4 pts)
+1. De quelle nature est le document ? Quelles dates faut-il associer à ce texte ? (2 pts)
+2. Quelles revendications le document exprime-t-il ? Reliez-en une aux **causes** de la décolonisation. (4 pts)
 
 **Partie B.** (4 points)
 3. Exposez les caractéristiques de la conférence de Bandoeng (1955) et montrez son rôle dans l’émergence du **Tiers-monde** et du **non-alignement**. (4 pts)
 
 ## Solution
 
-**1. Nature et dates du document 1 (2 pts).**
+**1. Nature et dates du document (2 pts).**
 
-Le document 1 est un **communiqué final** (un texte officiel adopté par une conférence internationale), celui de la conférence afro-asiatique de Bandoeng. Les dates à connaître : conférence du **18 au 24 avril 1955**, communiqué signé le **24 avril 1955**, à Bandoeng (Indonésie), avec **29 pays** d’Asie et d’Afrique.
+Le document est un **communiqué final** (un texte officiel adopté par une conférence internationale), celui de la conférence afro-asiatique de Bandoeng. Les dates à connaître : conférence du **18 au 24 avril 1955**, communiqué signé le **24 avril 1955**, à Bandoeng (Indonésie), avec **29 pays** d’Asie et d’Afrique.
 (1 pt pour « communiqué final / texte officiel », 1 pt pour les dates 18-24 avril 1955 et le lieu.)
 
-**2. Revendications du document 1 et lien avec les causes (4 pts).**
+**2. Revendications du document et lien avec les causes (4 pts).**
 
 Le texte exprime trois revendications :
 - le **droit des peuples à disposer d’eux-mêmes** ;

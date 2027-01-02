@@ -5,7 +5,7 @@
 | --- | --- | --- |
 | 1839-1842 | Première guerre de l'opium | Traité de Nankin, cession de Hong Kong |
 | 1856-1860 | Seconde guerre de l'opium | Le palais d'Été de Pékin est pillé |
-| 1894-1895 | Guerre sino-japonaise | Traité de Shimonoseki, perte de Taïwan |
+| 1894-1895 | Première guerre sino-japonaise | Traité de Shimonoseki, perte de Taïwan |
 | 1899-1901 | Révolte des Boxers | Intervention des puissances en Chine |
 | 1905 | Création de la Tongmenghui | L'opposition à l'empereur s'organise |
 | 10 octobre 1911 | Révolution de Wuchang | L'empire Qing s'effondre |
@@ -14,11 +14,12 @@
 | 1916 | Mort de Yuan Shikai | Début de l'ère des seigneurs de la guerre |
 | juillet 1921 | Fondation du PCC | Naissance du parti communiste chinois |
 | 1924 | Premier front uni | Kuomintang et communistes alliés |
+| 1926-1928 | Expédition du Nord | Tchang Kaï-chek unifie le pays contre les seigneurs de la guerre |
 | 12 avril 1927 | Massacre de Shanghai | Rupture de l'alliance, guerre civile larvée |
 | 1931 | République soviétique du Jiangxi | Base de Mao, encerclée par Tchang Kaï-chek |
 | octobre 1934 - octobre 1935 | Longue Marche | Sauvetage du PCC, ascension de Mao |
-| 1937-1945 | Guerre sino-japonaise | Occupation partielle de la Chine |
-| 1945-1949 | Guerre civile finale | Victoire des communistes |
+| 1937-1945 | Seconde guerre sino-japonaise | Occupation partielle de la Chine, second front uni |
+| 1946-1949 | Guerre civile finale | Victoire des communistes |
 | 1er octobre 1949 | Proclamation de la RPC | Mao Zedong au pouvoir à Pékin |
 :::
 
@@ -29,7 +30,7 @@
 | --- | --- | --- |
 | Puyi | Dernier empereur Qing | Abdique en février 1912 |
 | Sun Wen (Sun Yat-sen) | Père de la République chinoise | Trois Principes du peuple, 1911-1912 |
-| Yuan Shikai | Général qui évince Sun Wen | Prend le pouvoir en 1912, meurt en 1916 |
+| Yuan Shikai | Général qui évince Sun Wen | Prend le pouvoir en 1912, tente de se faire empereur, meurt en 1916 |
 | Tchang Kaï-chek | Chef du Kuomintang | Massacre de 1927, repli sur Taïwan en 1949 |
 | Mao Zedong | Chef du Parti communiste | Longue Marche, RPC proclamée en 1949 |
 :::
@@ -60,9 +61,10 @@
 
 :::formule Pourquoi Mao Zedong l'emporte-t-il en 1949 ?
 - L'appui de la **paysannerie**, majorité de la population, lassée des seigneurs de la guerre.
-- La **Longue Marche** qui sanctifie le parti et renforce l'armée rouge.
+- La **Longue Marche**, devenue une légende, qui renforce le prestige du parti et de l'Armée rouge.
+- Le rôle des communistes dans la **guerre contre le Japon** (guérilla), qui leur gagne le soutien populaire.
 - La **corruption et l'inflation** du régime du Kuomintang.
-- Le repli du Kuomintang sur Taïwan et le contrôle rapide des grandes villes par les communistes.
+- L'aide de l'**URSS** (armes japonaises de Mandchourie) et les grandes victoires militaires de 1948-1949.
 :::
 
 :::remarque Le Sénégal et la Chine

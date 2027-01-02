@@ -42,10 +42,10 @@ indices:
 
 **2.** Ordre chronologique : **1827-1828 (Caillié) → 1852-1856 (Livingstone) → 1874-1877 (Stanley) → 1884-1885 (congrès de Berlin) → 1898-1900 (mission Voulet-Chanoine)**.
 
-**3.** (b-2) car remplacer la traite est une motivation économique ; (c-3) car mesurer et cartographier relève de la curiosité scientifique ; (a-1) car partir du Sénégal pour conquérir le Soudan relève de la préparation politique de la conquête ; (d-4) car évangéliser et ouvrir une école est le rôle des missionnaires.
+**3.** (a-2) car remplacer la traite par le commerce du caoutchouc et de l’huile de palme est une motivation économique ; (b-3) car mesurer et cartographier relève de la curiosité scientifique ; (c-1) car faire du Sénégal la porte d’entrée des expéditions relève de la préparation politique de la conquête ; (d-4) car évangéliser et ouvrir une école est le rôle des missionnaires.
 
 **4.** Le **bateau à vapeur** (remonter les fleuves plus vite) et la **quinine** (se protéger du paludisme, maladie qui tuait le plus d’Européens). On peut aussi citer les **armes à chargement rapide** et les **instruments de mesure** (sextant, chronomètre, boussole).
 
 :::remarque Vérification
-Si tu confonds Stanley et Livingstone, retiens cette phrase : « Stanley est venu chercher Livingstone en 1871. » Le chercheur (Stanley) est britannique-né-gallois et sert ensuite Léopold II ; le cherché (Livingstone) est missionnaire écossais.
+Si tu confonds Stanley et Livingstone, retiens cette phrase : « Stanley est venu chercher Livingstone en 1871. » Le chercheur (Stanley) est un journaliste né au pays de Galles qui sert ensuite Léopold II ; le cherché (Livingstone) est un missionnaire écossais.
 :::

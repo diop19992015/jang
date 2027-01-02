@@ -73,12 +73,12 @@ Quel président américain a proclamé la doctrine « L'Amérique aux Américain
 
 Quels territoires les États-Unis gagnent-ils après la guerre contre le Mexique (1846-1848) ?
 
-- [x] Le Texas et la Californie
+- [x] La Californie et le Nouveau-Mexique
 - [ ] Cuba et Porto Rico
 - [ ] L'Alaska et Hawaï
 - [ ] Les Philippines
 
-> Le Mexique perd près de la moitié de son territoire, dont la Californie, au profit des États-Unis.
+> Le Mexique perd près de la moitié de son territoire, dont la Californie, au profit des États-Unis ; le Texas, lui, avait été annexé en 1845, ce qui a déclenché la guerre.
 
 ## Question
 
@@ -178,3 +178,47 @@ Lequel de ces exemples relève du pilier **culturel** de l'hégémonie américai
 - [x] Le cinéma d'Hollywood
 
 > Hollywood, la musique et l'« American way of life » diffusent le modèle américain dans le monde : c'est le « soft power ».
+
+## Question
+
+À quel pays les États-Unis achètent-ils l'Alaska en 1867 ?
+
+- [ ] Au Canada
+- [x] À la Russie
+- [ ] Au Royaume-Uni
+- [ ] Au Japon
+
+> En 1867, la Russie vend l'Alaska aux États-Unis pour 7,2 millions de dollars.
+
+## Question
+
+Que signifie l'idée de « destin manifeste » ?
+
+- [ ] Le droit des peuples d'Amérique latine à l'indépendance
+- [x] La croyance que les États-Unis ont pour mission de s'étendre de l'Atlantique au Pacifique
+- [ ] La décision de ne jamais faire la guerre
+- [ ] Le refus de toute immigration
+
+> Au XIXᵉ siècle, le « destin manifeste » justifie la conquête de l'Ouest, au détriment des Amérindiens et du Mexique.
+
+## Question
+
+Qu'appelle-t-on la « diplomatie du dollar » du président Taft ?
+
+- [ ] L'interdiction du dollar en Amérique latine
+- [x] L'usage des prêts et des investissements pour contrôler les pays d'Amérique latine
+- [ ] La création de l'euro
+- [ ] Le plan Marshall
+
+> Au début du XXᵉ siècle, les États-Unis remplacent en partie les canons par les capitaux : les dettes des États voisins justifient ensuite des interventions.
+
+## Question
+
+Pourquoi les États-Unis deviennent-ils la première superpuissance après 1945 ?
+
+- [ ] Parce qu'ils ont été ruinés par la guerre.
+- [x] Parce que leur territoire a été épargné, que leur économie est la plus puissante et qu'ils ont l'arme atomique.
+- [ ] Parce qu'ils possèdent le plus grand empire colonial d'Afrique.
+- [ ] Parce qu'ils ont quitté l'ONU.
+
+> Épargnés par les combats sur leur sol, les États-Unis produisent en 1945 près de la moitié de la richesse industrielle du monde et ont le monopole nucléaire jusqu'en 1949.

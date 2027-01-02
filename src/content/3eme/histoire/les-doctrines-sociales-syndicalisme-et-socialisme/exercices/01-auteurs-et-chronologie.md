@@ -59,7 +59,7 @@ indices:
 **Activité 4.**
 
 1. « Socialisme utopique » désigne les projets de société idéale de Saint-Simon, Fourier et Owen, qui comptent sur la générosité des puissants et l’expérience locale plutôt que sur l’action organisée des travailleurs.
-2. C’est le principe d’**indépendance politique** (complété par l’**autonomie**) : la charte d’Amiens de 1906 affirme que le syndicat reste en dehors des partis politiques.
+2. C’est le principe d’**indépendance** (ou autonomie) : la charte d’Amiens de 1906 affirme que le syndicat groupe les travailleurs « en dehors de toute école politique ».
 
 :::remarque Vérification
 1884 précède toujours 1895 (CGT) et 1906 (Amiens) : les syndicats doivent d’abord être **autorisés** pour pouvoir se fédérer et se doter d’une charte. Si ton ordre place 1906 avant 1884, relis la chronologie.

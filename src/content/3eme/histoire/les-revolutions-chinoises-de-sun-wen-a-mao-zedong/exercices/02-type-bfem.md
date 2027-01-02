@@ -12,8 +12,8 @@ indices:
 
 **Document.**
 
-« Après la chute de l'empire Qing, la Chine reste divisée. Les seigneurs de la guerre se partagent le pays, et les puissances étrangères conservent leurs concessions. En 1927, Tchang Kaï-chek, chef du Kuomintang, rompt l'alliance conclue en 1924 avec les communistes et massacre leurs militants dans les rues de Shanghai. Repliés dans les campagnes, les partisans de Mao Zedong organisent une armée paysanne. Après avoir parcouru plus de dix mille kilomètres entre 1934 et 1935, ils atteignent le Yan'an, d'où ils lanceront la conquête du pouvoir. »
-*(D'après une synthèse historique.)*
+« Après la chute de l'empire Qing, la Chine reste divisée. Les seigneurs de la guerre se partagent le pays, et les puissances étrangères conservent leurs concessions. En 1927, Tchang Kaï-chek, chef du Kuomintang, rompt l'alliance conclue en 1924 avec les communistes et massacre leurs militants dans les rues de Shanghai. Repliés dans les campagnes, les partisans de Mao Zedong organisent une armée paysanne. Après avoir parcouru plus de dix mille kilomètres entre 1934 et 1935, ils atteignent le nord du Shaanxi ; de leur capitale, Yan'an, ils lanceront la conquête du pouvoir. »
+*(Texte composé pour l'exercice.)*
 
 **Partie A — Analyse du document** (6 points)
 
@@ -39,7 +39,7 @@ Trois dates y figurent :
 | --- | --- |
 | 1924 | Conclusion de l'alliance entre le Kuomintang et les communistes (premier front uni) |
 | 1927 | Rupture et massacre des communistes à Shanghai par Tchang Kaï-chek |
-| 1934-1935 | Longue Marche des communistes, du Jiangxi jusqu'au Yan'an |
+| 1934-1935 | Longue Marche des communistes, du Jiangxi jusqu'au nord du Shaanxi |
 
 **2. Tchang Kaï-chek.**
 

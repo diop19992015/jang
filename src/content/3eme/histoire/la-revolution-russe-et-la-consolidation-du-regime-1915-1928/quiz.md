@@ -16,14 +16,14 @@ Quel événement marque la révolution de février 1917 en Russie ?
 
 ## Question
 
-Quels sont les trois slogans de la révolution d'octobre 1917 portés par Lénine ?
+Quels slogans les bolcheviques de Lénine lancent-ils en 1917 ?
 
-- [x] « Paix, terre, usines au peuple » et « Tout le pouvoir aux soviets »
+- [x] « La paix, le pain, la terre » et « Tout le pouvoir aux soviets »
 - [ ] « Travail, ordre, autorité »
 - [ ] « Gloire à la patrie soviétique »
 - [ ] « Pain, travail, liberté coloniale »
 
-> Dans ses thèses d'avril 1917, Lénine promet une paix immédiate, la terre aux paysans et le transfert des usines aux ouvriers, tout en exigeant le pouvoir exclusif aux soviets. Ces promesses expliquent le succès des bolcheviques à l'automne 1917.
+> Dès ses thèses d'avril 1917, Lénine promet une paix immédiate, la terre aux paysans et le contrôle des usines par les ouvriers, et réclame tout le pouvoir pour les soviets. Ces promesses expliquent le succès des bolcheviques à l'automne 1917.
 
 ## Question
 
@@ -100,7 +100,7 @@ Quel bâtiment les bolcheviks prennent-ils lors de la révolution d'octobre ?
 - [ ] Le palais de Versailles
 - [ ] Le Reichstag
 
-> Dans la nuit du 6 au 7 novembre 1917, les bolcheviks prennent le palais d'Hiver, siège du gouvernement provisoire.
+> Après avoir occupé Petrograd le 7 novembre 1917, les bolcheviks prennent le palais d'Hiver, siège du gouvernement provisoire, dans la nuit du 7 au 8.
 
 ## Question
 
@@ -178,3 +178,47 @@ Qu'est-ce qui remplace la NEP en 1928 ?
 - [ ] L'économie de guerre allemande.
 
 > Staline lance le premier plan quinquennal en 1928 : l'État fixe toute la production et regroupe les terres en kolkhozes.
+
+## Question
+
+Pourquoi la révolution « d'octobre » est-elle commémorée le 7 novembre ?
+
+- [ ] Parce qu'elle a duré un mois entier
+- [x] Parce que la Russie utilisait alors le calendrier julien, en retard de 13 jours sur le nôtre
+- [ ] Parce que Lénine a changé la date par erreur
+- [ ] Parce que la prise du pouvoir a eu lieu en Finlande
+
+> Le 25 octobre du calendrier julien correspond au 7 novembre du calendrier grégorien, adopté par la Russie soviétique en 1918.
+
+## Question
+
+Quelle police politique les bolcheviques créent-ils en décembre 1917 ?
+
+- [ ] L'Okhrana
+- [x] La Tcheka
+- [ ] La Gestapo
+- [ ] La Douma
+
+> Dirigée par Dzerjinski, la Tcheka arrête et exécute les opposants : elle est l'instrument de la « terreur rouge ».
+
+## Question
+
+Que font les bolcheviques de l'Assemblée constituante élue au suffrage universel, où ils sont minoritaires ?
+
+- [ ] Ils lui confient le pouvoir.
+- [ ] Ils en font le Parlement de l'URSS.
+- [x] Ils la dissolvent dès sa première réunion, en janvier 1918.
+- [ ] Ils la transforment en soviet de Petrograd.
+
+> Cette dissolution montre que le nouveau régime refuse la démocratie pluraliste : c'est la dictature d'un seul parti.
+
+## Question
+
+Quelle révolte de marins, en mars 1921, pousse Lénine à changer de politique économique ?
+
+- [ ] La révolte du cuirassé Potemkine
+- [x] La révolte de Kronstadt
+- [ ] La révolte des cipayes
+- [ ] La révolte de Tambov
+
+> Les marins de Kronstadt, pourtant héros de 1917, réclament des soviets libres ; la révolte est écrasée, mais Lénine lance aussitôt la NEP.

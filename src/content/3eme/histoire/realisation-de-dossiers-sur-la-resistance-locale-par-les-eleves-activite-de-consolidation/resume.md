@@ -23,7 +23,7 @@ Un dossier = **sujet choisi** + **documents cherchés** + **documents classés**
 :::formule Les trois classements
 | Classement | Critère | Exemple |
 | --- | --- | --- |
-| Chronologique | la date | 1859 → 1867 → 1886 → 1898 |
+| Chronologique | la date | 1862 → 1867 → 1886 → 1898 |
 | Thématique | le thème | causes → acteurs → conséquences |
 | Par nature | le type | textes / images / cartes |
 :::
@@ -32,9 +32,9 @@ Un dossier = **sujet choisi** + **documents cherchés** + **documents classés**
 | Acteur | Rôle | Repère |
 | --- | --- | --- |
 | Lat Dior | damel du Cayor | mort le 27 octobre 1886 à Dékhelé |
-| Maba Diakhou Bâ | imam du Rip | tué en juillet 1867 |
-| Samory Touré | empire wassoulou | capturé en 1898, mort le 2 juin 1900 |
-| El Hadj Omar Tall | royaume toucouleur | mort à Bandiagara en 1864 |
+| Maba Diakhou Bâ | imam du Rip | tué le 18 juillet 1867 à Somb |
+| Samory Touré | empire wassoulou | capturé en 1898, mort au Gabon le 2 juin 1900 |
+| El Hadj Omar Tall | empire toucouleur | mort près de Bandiagara en 1864 |
 :::
 
 ## Méthode express
@@ -65,3 +65,4 @@ Un dossier = **sujet choisi** + **documents cherchés** + **documents classés**
 - **Problématique** : question qui organise le dossier.
 - **Résistance** : action d'opposition à une domination militaire ou politique.
 - **Damel** : titre du souverain du Cayor.
+- **Tradition orale** : récits transmis de bouche à oreille (griots), précieux mais à confronter aux écrits.

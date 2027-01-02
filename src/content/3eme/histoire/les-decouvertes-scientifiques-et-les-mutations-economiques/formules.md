@@ -1,7 +1,7 @@
 ## Chronologie de la deuxième révolution industrielle
 
 :::formule Dates à mémoriser
-| Date | Événement | Domène |
+| Date | Événement | Domaine |
 | --- | --- | --- |
 | 1760-1840 | Première révolution industrielle (Angleterre) | Mise en contexte |
 | 1856 | Procédé Bessemer : l’acier en masse | Industrie |
@@ -11,6 +11,7 @@
 | 1869 | Canal de Suez | Transports |
 | 1870 | Dynamo Gramme | Énergie |
 | 1876 | Téléphone (Bell) ; moteur quatre temps (Otto) | Communication / Énergie |
+| 1878 | Procédé Thomas-Gilchrist (minerais phosphoreux) | Sidérurgie |
 | 1879 | Ampoule d’Edison | Énergie |
 | 1885 | Première automobile (Karl Benz) | Automobile |
 | 1889 | Exposition universelle de Paris, tour Eiffel | Électricité |
@@ -40,7 +41,7 @@ Retiens la chaîne logique : **énergie nouvelle → moteur → industrie nouvel
 :::formule Tableau de référence
 | Industrie | Produit phare | Pionnier | Date |
 | --- | --- | --- | --- |
-| Sidérurgie | Acier bon marché | Bessemer / Martin-Siemens | 1856 / 1864 |
+| Sidérurgie | Acier bon marché | Bessemer / Martin-Siemens / Thomas-Gilchrist | 1856 / 1864 / 1878 |
 | Chimie | Dynamite, colorants, engrais | Nobel, industrie allemande | 1867 |
 | Automobile | Voiture à moteur | Benz | 1885 |
 | Automobile de masse | Ford T | Ford (chaîne de montage) | 1908-1913 |
@@ -75,7 +76,7 @@ Retiens la chaîne logique : **énergie nouvelle → moteur → industrie nouvel
 :::
 
 :::remarque Repère sénégalais
-- Chemin de fer **Dakar-Saint-Louis** : 1885-1906, prolongé jusqu’à Koulikoro en 1924.
-- **Port de Dakar** : agrandi à la fin du XIXe siècle, escale des paquebots.
+- Chemin de fer **Dakar-Saint-Louis** : ouvert en 1885 ; ligne Thiès-Kayes vers le Niger (Koulikoro) achevée en 1923-1924.
+- **Port de Dakar** : agrandi à partir de 1898, escale des paquebots.
 - Économie d’**exportation de l’arachide** : le Sénégal colonial fournit les matières premières à l’Europe industrielle.
 :::

@@ -42,5 +42,5 @@ indices:
 3. **Belgrade** : 1961 (création officielle du mouvement des non-alignés).
 
 :::remarque Vérification
-Si tu as placé Belgrade avant Bandoeng, retiens l’image : Bandoeng **ouvre** le mouvement (1955), Belgrade le **institutionnalise** (1961). Brioni fait le pont entre les deux.
+Si tu as placé Belgrade avant Bandoeng, retiens l’image : Bandoeng **ouvre** le mouvement (1955), Belgrade l’**institutionnalise** (1961). Brioni fait le pont entre les deux.
 :::

@@ -19,7 +19,7 @@ Ce chapitre répond à la question « comment les ouvriers ont-ils réagi à leu
 
 Trois réponses se dessinent :
 
-- des **réformes obtenu par la loi** (limitation du travail, droit de grève) ;
+- des **réformes obtenues par la loi** (limitation du travail, droit de grève) ;
 - un **syndicalisme** : s’organiser collectivement pour négocier ;
 - des **socialismes** : changer la société pour supprimer l’exploitation.
 
@@ -39,7 +39,7 @@ Avant Marx, des penseurs imaginent des sociétés idéales sans les lier à une 
 | **Robert Owen** (1771-1858) | Manufacture modèle de New Lanark (Écosse), puis New Harmony (1825) | Un patron humaniste peut prouver que le bien-être augmente la productivité |
 :::
 
-:::remarque Camille Babeuf
+:::remarque Gracchus Babeuf
 Dans la France révolutionnaire, Gracchus Babeuf (1796, « Conjuration des Égaux ») prône déjà la propriété collective des biens : c’est un précurseur du communisme, bien avant Marx.
 :::
 
@@ -108,12 +108,12 @@ Organisation des travailleurs en **syndicats** (ou unions) pour défendre et am�
 **La France**, plus tardive : la **loi Le Chapelier (1791)** interdit les associations d’ouvriers ; seule la **loi Waldeck-Rousseau du 21 mars 1884** autorise les syndicats. La **CGT** est fondée en **1895**.
 
 :::formule La charte d’Amiens (1906) : trois principes
-1. **Autonomie** : le syndicat n’appartient à aucun parti.
-2. **Action directe** : les ouvriers défendent eux-mêmes leurs intérêts, sans attendre que l’État intervienne.
-3. **Indépendance politique** : le syndicat reste en dehors des partis et des élections.
+1. **Indépendance (autonomie)** : le syndicat n’appartient à aucun parti et reste en dehors des élections ; il groupe les travailleurs « en dehors de toute école politique ».
+2. **Action directe** : les ouvriers défendent eux-mêmes leurs intérêts (grève, boycott), sans attendre que l’État ou les députés interviennent.
+3. **Double tâche** : obtenir tout de suite des améliorations (salaires, horaires), et préparer l’émancipation complète des travailleurs par la **grève générale**.
 :::
 
-**L’Allemagne** : le parti social-démocrate (SPD) devient le plus puissant d’Europe ; les **lois antisocialistes de Bismarck (1878-1890)** interdisent les réunions socialistes, mais Bismarck instaure aussi les premières **assurances sociales** (maladie 1883, accidents 1884, vieillesse 1889) pour couper l’ouvrier du socialisme.
+**L’Allemagne** : le parti social-démocrate (fondé en 1875, appelé SPD à partir de 1890) devient le plus puissant parti socialiste d’Europe ; les **lois antisocialistes de Bismarck (1878-1890)** interdisent les réunions socialistes, mais Bismarck instaure aussi les premières **assurances sociales** (maladie 1883, accidents 1884, vieillesse 1889) pour couper l’ouvrier du socialisme.
 
 :::methode Distinguer syndicalisme et socialisme
 1. Pose la question du **moyen d’action** : la négociation et la grève (syndicalisme) ou la transformation révolutionnaire de la société (socialisme) ?
@@ -123,9 +123,9 @@ Organisation des travailleurs en **syndicats** (ou unions) pour défendre et am�
 
 ## Les courants et les débats
 
-- **Anarchisme** : Proudhon (« la propriété, c’est le vol »), Bakounine, Kropotkine ; il refuse l’État, le patronat et la religion, et prône l’action immédiate. Bakounine est exclu de l’Internationale en 1872.
+- **Anarchisme** : Proudhon (« la propriété, c’est le vol », 1840), Bakounine, Kropotkine ; il refuse l’État, le patronat et la religion, et prône l’action immédiate. Bakounine est exclu de l’Internationale en 1872.
 - **Révolutionnaires** (Guesde en France, Engels) : la révolution est nécessaire.
-- **Réformistes** ou **révisionnistes** : Bernstein en Allemagne, Jaurès en France (section française de l’Internationale) : on améliore la société par les lois et le suffrage universel.
+- **Réformistes** ou **révisionnistes** : Bernstein en Allemagne, Jean **Jaurès** en France (fondateur du journal *L’Humanité* en 1904, figure de la SFIO créée en 1905, assassiné le 31 juillet 1914 pour son pacifisme) : on améliore la société par les lois et le suffrage universel.
 - **Syndicalisme révolutionnaire** : grève générale comme moyen de renverser la société (courant puissant dans la CGT d’avant 1914).
 
 :::remarque Pourquoi ces débats comptent-ils au BFEM ?
@@ -136,8 +136,8 @@ Parce qu’ils préparent le XXe siècle : ces courants donneront naissance aux 
 
 Dans l’empire colonial français, les idées syndicales et socialistes arrivent avec les cheminots, les instituteurs et les marins.
 
-- Les premiers **syndicats** se constituent dans les années 1930, à Dakar et sur le chemin de fer.
-- La **grève des cheminots du Dakar-Niger (1947-1948)**, violemment réprimée, est le grand acte de naissance du mouvement ouvrier organisé au Sénégal.
+- Des associations professionnelles apparaissent dès les années 1920 ; un décret de 1937, sous le Front populaire, autorise les syndicats en AOF (pour les travailleurs instruits). La **grève des cheminots de Thiès** (septembre 1938) est réprimée dans le sang.
+- La **grève des cheminots du Dakar-Niger (octobre 1947 - mars 1948)**, longue de plus de cinq mois, est le grand acte de naissance du mouvement ouvrier organisé au Sénégal : les grévistes obtiennent en grande partie l’égalité de statut avec les Européens.
 - Les revendications mêlent revendications **professionnelles** (salaires, statut) et revendications **politiques** (accès aux droits, fin de l’indigénat) : au Sénégal, la lutte sociale et la lutte pour l’émancipation nationale avancent ensemble.
 
 :::remarque Lier doctrines et décolonisation

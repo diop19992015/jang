@@ -3,7 +3,7 @@
 :::formule Dates clés
 | Date | Événement | Portée |
 | --- | --- | --- |
-| Févr. 1945 | Conférence de **Yalta** | Partage de l’Europe d’après-guerre |
+| Févr. 1945 | Conférence de **Yalta** | Sort de l’Allemagne ; élections libres promises dans l’Europe libérée |
 | Juil.-août 1945 | Conférence de **Potsdam** | Division de l’Allemagne en zones d’occupation |
 | 5 mars 1946 | Discours de **Fulton** (Churchill) | Image du « rideau de fer » |
 | 12 mars 1947 | **Doctrine Truman** | Les États-Unis veulent « contenir » le communisme |
@@ -12,11 +12,15 @@
 | Juin 1948-mai 1949 | **Blocus de Berlin** et pont aérien | Échec soviétique ; RFA et RDA créées (1949) |
 | 4 avr. 1949 | **OTAN** | Alliance militaire occidentale |
 | 1949 | Bombe atomique **soviétique** | Début de la parité nucléaire |
+| Oct. 1949 | Victoire de **Mao Zedong** en Chine | Le communisme gagne l’Asie |
 | 1950-1953 | **Guerre de Corée** | Affrontement par procuration |
+| 1952-1953 | Bombes **H** américaine puis soviétique | Course aux armements |
 | 1955 | **Pacte de Varsovie** | Alliance militaire du bloc soviétique |
+| 1956 | Insurrection de **Budapest** écrasée | L’URSS tient son bloc par la force |
 | 1957 | *Spoutnik* (4 oct.) | Début de la course spatiale |
-| 1961 | Gagarine (12 avr.) ; **mur de Berlin** (13 août) | Suprématie soviétique dans l’espace ; division de Berlin |
+| 1961 | Gagarine (12 avr.) ; **mur de Berlin** (13 août) | Avance soviétique dans l’espace ; division de Berlin |
 | Oct. 1962 | **Crise de Cuba** | Le monde au bord de la guerre nucléaire |
+| 1968 | **Printemps de Prague** écrasé (août) | Limite de la détente |
 | 1969 | Lune : Américains (20 juillet) | Victoire spatiale américaine |
 | 1972 | **SALT I** (Nixon-Brejnev) | Limite des armes stratégiques |
 | 1er août 1975 | **Acte final d’Helsinki** | Apogée de la détente |
@@ -26,6 +30,7 @@
 | 1987 | Traité sur les **FNI** (missiles en Europe) | Désarmement |
 | **9 nov. 1989** | **Chute du mur de Berlin** | Fin de la division de l’Europe |
 | 3 oct. 1990 | **Réunification de l’Allemagne** | Fin de la division allemande |
+| Juil. 1991 | Dissolution du **pacte de Varsovie** | Fin du bloc de l’Est |
 | 25-26 déc. 1991 | **Dissolution de l’URSS** | Fin de la guerre froide |
 :::
 
@@ -40,7 +45,7 @@
 | Idéologie | Liberté individuelle, droit de propriété | Marxisme-léninisme, lutte des classes |
 | Aide / outil | Plan Marshall (1947) | Kominform (1947), Conseil d’assistance économique mutuelle (CAEM, 1949) |
 | Alliance militaire | **OTAN** (1949) | **Pacte de Varsovie** (1955) |
-| Zone | Europe de l’Ouest, Amérique, Japon | Europe de l’Est, Chine, Cuba |
+| Zone | Europe de l’Ouest, Amérique, Japon | Europe de l’Est, Chine (jusqu’à la rupture avec l’URSS vers 1960), Cuba |
 :::
 
 ## Les acteurs
@@ -53,9 +58,10 @@
 | Joseph Staline | Dirigeant soviétique (mort en mars 1953) |
 | Nikita Khrouchtchev | Dirigeant soviétique ; crise de Cuba (1962), mur de Berlin (1961) |
 | John F. Kennedy | Président américain ; crise de Cuba (1962) |
-| Mikhail Gorbatchev | Dirigeant soviétique (1985-1991) : glasnost, perestroïka, fin de l’URSS |
+| Mikhaïl Gorbatchev | Dirigeant soviétique (1985-1991) : glasnost, perestroïka, fin de l’URSS |
 | Ronald Reagan | Président américain ; durcissement puis dialogue avec Gorbatchev |
-| Willy Brandt | Chancelier de la RDA ; politique de l’*Ostpolitik* (rapprochement, 1970) |
+| Leonid Brejnev | Dirigeant soviétique (1964-1982) ; SALT I (1972), invasion de l’Afghanistan (1979) |
+| Willy Brandt | Chancelier de la RFA (1969-1974) ; *Ostpolitik* (rapprochement avec l’Est, à partir de 1970) |
 :::
 
 ## Causes et conséquences
@@ -71,12 +77,12 @@
 - L’Europe et le monde coupés en **deux blocs** ; l’Allemagne divisée (1949-1990).
 - Une **course aux armements** nucléaires ruineuse, mais jamais de guerre directe entre les deux camps.
 - Des **guerres par procuration** : Corée (1950-1953), Viêt-nam (1964-1975).
-- Le **Tiers-Monde** devient un terrain de jeu : les deux camps cherchent des alliés en Afrique et en Asie.
+- Le **Tiers-Monde** devient un terrain d’affrontement : les deux camps cherchent des alliés en Afrique et en Asie (Congo, Angola) ; beaucoup de pays choisissent le **non-alignement**.
 - **Fin** : chute du mur de Berlin (1989), réunification allemande (1990), dissolution de l’URSS (1991) → domination américaine et espoir d’un « nouvel ordre mondial ».
 :::
 
 :::remarque Trois phases à retenir
 1. **1947-1953** : constitution et durcissement des blocs (guerre froide).
-2. **1953-1975** : **détente** (dialogue, sommets, Helsinki).
+2. **1953-1975** : **coexistence pacifique** (avec les crises de Berlin en 1961 et de Cuba en 1962), puis **détente** (dialogue, sommets, SALT I, Helsinki).
 3. **1979-1991** : nouvelle tension, puis effondrement soviétique et **fin de la guerre froide**.
 :::

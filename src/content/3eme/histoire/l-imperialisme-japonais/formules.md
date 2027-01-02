@@ -8,7 +8,7 @@
 | 1853 | Perry impose l'ouverture (navires noirs) |
 | 1854 | Traité de Kanagawa |
 | 1858 | Traités inégaux avec 5 puissances |
-| 1866 | Mort de l'empereur Komei |
+| 1867 | Le dernier shogun Tokugawa rend le pouvoir à l'empereur |
 | 1868 | Restauration Meiji : chute des Tokugawa |
 | 1873 | Conscription universelle |
 | 1889 | Constitution de l'empire du Japon |
@@ -30,7 +30,7 @@
 :::formule La modernisation Meiji
 - **Causes** : volonté d'éviter la colonisation, humiliation des traités, exemple européen.
 - **Moyens** : État centralisé, constitution, industrie, conscription, école.
-- **Conséquences** : puissance économique et militaire, passage en 15 ans de l'ère féodale à l'ère industrielle.
+- **Conséquences** : puissance économique et militaire, passage en une trentaine d'années de la société féodale à l'industrie moderne ; suppression des traités inégaux (1894-1911).
 :::
 
 :::formule Les deux guerres d'expansion

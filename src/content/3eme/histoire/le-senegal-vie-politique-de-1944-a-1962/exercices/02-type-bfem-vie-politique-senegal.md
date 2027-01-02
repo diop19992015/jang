@@ -12,11 +12,11 @@ indices:
 
 Sujet d’inspiration BFEM : analyse de documents et question de cours notée.
 
-**Document 1** : loi n° 56-619 du 23 juin 1956 (loi-cadre), article 10.
+**Document 1** : loi n° 56-619 du 23 juin 1956 (loi-cadre), article 10 (extrait).
 
 > « Dans les territoires relevant du ministère de la France d’outre-mer, les élections … ont lieu au suffrage universel des citoyens des deux sexes, quel que soit leur statut, âgés de vingt et un ans accomplis … »
 
-**Document 2** : accord de transfert des compétences de la Communauté, signé à Paris le 4 avril 1960.
+**Document 2** : accord de transfert des compétences de la Communauté, signé à Paris le 4 avril 1960 (extrait adapté).
 
 > « Fait à Paris, le 4 avril 1960. — M. Michel Debré, Premier ministre de la République française, et M. Modibo Keïta, président du Gouvernement de la Fédération du Mali, et M. Mamadou Dia, vice-président du Gouvernement de la Fédération du Mali et président du conseil de la République du Sénégal. »
 
@@ -47,7 +47,7 @@ Le document 2 est un **accord international** signé le **4 avril 1960** entre l
 - **Définition (1 pt)** : la voie pacifique, c’est obtenir l’indépendance par les **négociations, les lois et les référendums**, sans guerre ni combat armé.
 - **Étape 1 : les réformes (1 pt)** — Après 1944, le code de l’indigénat est aboli (1946), la loi Lamine Guèye du **7 mai 1946** donne la citoyenneté, et la **loi-cadre du 23 juin 1956** instaure le **suffrage universel** et les conseils de gouvernement : les Sénégalais gouvernent peu à peu leur pays (africanisation).
 - **Étape 2 : les choix politiques (1 pt)** — Les partis se rassemblent dans l’**UPS (1958)** ; au référendum du **28 septembre 1958**, le Sénégal vote « oui » et devient la **République du Sénégal** (25 novembre 1958). Senghor choisit la voie fédérale : la **Fédération du Mali** est créée (gouvernement du 4 avril 1959 : Keïta, Dia, Senghor).
-- **Étape 3 : l’indépendance négociée (1 pt)** — Les accords du **4 avril 1960** transfèrent les pouvoirs ; la Fédération devient indépendante le **20 juin 1960** ; le Sénégal rompt le 20 août 1960 et entre à l’ONU le 28 septembre 1960. **Aucune goutte de sang n’a été versée** : c’est bien la voie pacifique, à la différence de l’Algérie (1954-1962).
+- **Étape 3 : l’indépendance négociée (1 pt)** — Les accords du **4 avril 1960** transfèrent les pouvoirs ; la Fédération devient indépendante le **20 juin 1960** ; le Sénégal rompt le 20 août 1960 et entre à l’ONU le 28 septembre 1960. L’indépendance est obtenue **sans guerre** : c’est bien la voie pacifique, à la différence de l’Algérie (1954-1962).
 
 :::erreur Piège classique
 Ne placez pas la **Fédération du Mali** dans la voie armée parce que « Mali » évoque une guerre : la fédération est un projet **pacifique et négocié**, qui éclate pour des raisons politiques (rupture Senghor - Keïta, août 1960), pas militaires.

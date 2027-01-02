@@ -5,8 +5,8 @@
 | --- | --- |
 | 22 janvier 1905 | Dimanche sanglant : répression à Saint-Pétersbourg |
 | 1905 | Défaite russe contre le Japon, création des premiers soviets |
-| 1906 | Octroi d'une constitution, première Douma aussitôt dissoute |
-| Juillet 1914 | La Russie entre dans la Première Guerre mondiale |
+| Octobre 1905 - 1906 | Le tsar promet une Douma ; la première Douma, réunie en 1906, est dissoute au bout de quelques semaines |
+| Août 1914 | La Russie entre dans la Première Guerre mondiale |
 | 1915 | Grande retraite russe ; le tsar part à l'armée |
 | Février (mars) 1917 | Grèves à Petrograd, abdication de Nicolas II |
 | Avril 1917 | Retour de Lénine, thèses d'avril |
@@ -14,7 +14,7 @@
 | Janvier 1918 | Dissolution de l'Assemblée constituante |
 | Mars 1918 | Traité de Brest-Litovsk |
 | 1918-1921 | Guerre civile |
-| Mars 1921 | NEP, révoltes de Kronstadt et de Tambov |
+| Mars 1921 | Révolte de Kronstadt ; adoption de la NEP |
 | 30 décembre 1922 | Création de l'URSS |
 | 21 janvier 1924 | Mort de Lénine |
 | 1925-1927 | Staline s'impose (« socialisme dans un seul pays »), exclusion de Trotsky (1927) |
@@ -42,11 +42,11 @@
 :::formule Comparer les deux révolutions
 | Critère | Révolution de février (mars) | Révolution d'octobre (novembre) |
 | --- | --- | --- |
-| Date | 23-27 février (8-12 mars) 1917 | 24-26 octobre (7-8 novembre) 1917 |
+| Date | 23-27 février (8-12 mars) 1917 | 24-26 octobre (6-8 novembre) 1917 |
 | Acteurs | Ouvriers, soldats, femmes de Petrograd | Bolcheviques, gardes rouges, soviets |
 | Cause directe | Faim, guerre, grèves | Impopularité du gouvernement provisoire, guerre |
 | Résultat | Abdication de Nicolas II, fin des Romanov | Chute de Kerensky, pouvoir aux bolcheviques |
-| Slogans | « Pain, terre, liberté » | « Paix, terre, usines au peuple », « Tout le pouvoir aux soviets » |
+| Slogans | « Du pain ! », « À bas le tsar ! », « À bas la guerre ! » | « La paix, le pain, la terre », « Tout le pouvoir aux soviets » |
 | Régime issu | Gouvernement provisoire + double pouvoir | Dictature bolchevique, RSFSR puis URSS |
 :::
 
@@ -55,8 +55,8 @@
 :::formule Rouges et blancs
 | | Rouges | Blancs |
 | --- | --- | --- |
-| Adversaires | Bolcheviques | Officiers tsaristes, socialistes révolutionnaires, nationalistes |
-| Chef / armée | Lénine, Trotsky et l'Armée rouge | Généraux Kolchak, Denikin, Iudenich |
+| Composition | Bolcheviques | Officiers tsaristes, libéraux, une partie des socialistes-révolutionnaires |
+| Chef / armée | Lénine, Trotsky et l'Armée rouge | Amiral Koltchak, généraux Dénikine, Ioudenitch, Wrangel |
 | Soutien | Ouvriers, partie de la soldatesque | France, Grande-Bretagne, États-Unis, Japon (interventions alliées de 1918) |
 | Moyens | Communisme de guerre : nationalisations, réquisitions, Tcheka | Blocus, matériel des alliés |
 | Issue | Victoire en 1920-1921 | Défaite : écrasés en Sibérie, Crimée, mer Noire |
@@ -75,13 +75,13 @@
 | Personnage | Rôle |
 | --- | --- |
 | Nicolas II | Dernier tsar, abdique le 15 mars 1917, exécuté en 1918 |
-| Kerensky | Dirige le gouvernement provisoire (avril-octobre 1917) |
+| Kerensky | Ministre dès mars 1917, chef du gouvernement provisoire de juillet à novembre 1917 |
 | Lénine | Chef des bolcheviques, organise octobre 1917, lance la NEP, meurt en 1924 |
-| Trotsky | Organise l'insurrection et l'Armée rouge, exilé en 1927 |
+| Trotsky | Organise l'insurrection et l'Armée rouge, exclu du Parti en 1927, expulsé d'URSS en 1929 |
 | Staline | Secrétaire général du Parti, élimine ses rivaux, lance la planification en 1928 |
 | Raspoutine | Favori de la cour, symbole de la décadence du régime tsariste |
 :::
 
 :::remarque Repères mnémotechniques
-Retiens les trois « F » de 1917 : **F**évrier = chute du tsar, **F**in de la guerre pour les bolcheviques en octobre, **F**édération (URSS) en 1922. Et les trois étapes de la consolidation : **guerre**, **NEP**, **Staline**.
+Retiens les trois « F » : **F**évrier 1917 = chute du tsar ; **F**in de la guerre promise en octobre 1917 et obtenue à Brest-Litovsk (mars 1918) ; **F**édération (URSS) en 1922. Et les trois étapes de la consolidation : **guerre**, **NEP**, **Staline**.
 :::

@@ -19,7 +19,7 @@ indices:
 **2.** Classe ces situations dans le bon modèle :
 - (a) L’émir de Sokoto lève les impôts sous le contrôle d’un résident britannique.
 - (b) L’administrateur français de cercle nomme lui-même le chef de village.
-- (c) Le roi du Nigeria est maintenu en place mais révocable par les Britanniques.
+- (c) L’émir de Kano, au nord du Nigeria, est maintenu en place mais révocable par les Britanniques.
 - (d) Le gouverneur général français dirige l’AOF depuis Dakar.
 
 **3.** Complète le tableau de comparaison :
@@ -43,7 +43,7 @@ indices:
 **2.**
 - (a) **Indirecte** : le chef exécute mais le résident britannique contrôle.
 - (b) **Directe** : l’agent français nomme lui-même les autorités locales.
-- (c) **Indirecte** : maintien apparent du roi, révocation possible.
+- (c) **Indirecte** : maintien apparent de l’émir, révocation possible.
 - (d) **Directe** : centralisation depuis Dakar à la française.
 
 **3.**

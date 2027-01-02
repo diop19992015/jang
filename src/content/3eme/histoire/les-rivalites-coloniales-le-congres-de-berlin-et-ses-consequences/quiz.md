@@ -34,7 +34,7 @@ Quelles étaient les conséquences des frontières tracées après le congrès d
 - [x] Elles étaient artificielles et coupaient des peuples en deux
 - [ ] Elles ont rendu le Liberia indépendant
 
-> Les limites ont été dessinées sur des cartes européennes, souvent en lignes droites : elles ont morcelé royaumes, peuples et empires. Le Liberia, lui, était déjà indépendant (1847) et l’Éthiopie a résisté.
+> Les limites ont été dessinées après Berlin sur des cartes européennes, souvent en lignes droites : elles ont morcelé royaumes, peuples et empires. Le Liberia, lui, était déjà indépendant (1847) et l’Éthiopie a résisté.
 
 ## Question
 
@@ -45,7 +45,7 @@ Combien de pays africains étaient invités au congrès de Berlin ?
 - [x] Aucun
 - [ ] Trois
 
-> Aucun État africain n’a été invité : le sort du continent a été décidé par 14 puissances européennes et les États-Unis, sans les Africains. C’est pourquoi on parle d’un partage « sans les concernés ».
+> Aucun État africain n’a été invité : le sort du continent a été décidé par 14 États (puissances européennes, Empire ottoman et États-Unis), sans les Africains. C’est pourquoi on parle d’un partage « sans les concernés ».
 
 ## Question
 
@@ -89,7 +89,7 @@ Sur quels fleuves le congrès de Berlin proclame-t-il la liberté de navigation 
 - [ ] Le Sénégal et la Gambie
 - [ ] L'Orange et le Limpopo
 
-> L'Acte général de Berlin garantit la liberté de commerce et de navigation sur le Congo et le Niger.
+> L'Acte général de Berlin garantit la liberté de commerce dans le bassin du Congo et la liberté de navigation sur le Congo et le Niger.
 
 ## Question
 
@@ -111,7 +111,7 @@ Quelle crise oppose la France et le Royaume-Uni au Soudan en 1898 ?
 - [ ] La crise d'Agadir
 - [ ] La crise de Suez
 
-> À Fachoda, la mission Marchand se heurte aux troupes de Kitchener ; la France recule.
+> À Fachoda, la mission Marchand se heurte aux troupes de Kitchener ; la France recule, puis se rapproche de la Grande-Bretagne (Entente cordiale, 1904).
 
 ## Question
 
@@ -178,3 +178,47 @@ Que deviennent les colonies et les royaumes africains dans les dix ans qui suive
 - [ ] Ils sont achetés par les États-Unis.
 
 > La « course au clocher » provoque une conquête rapide, marquée par les résistances de Samory, Béhanzin, Lat Dior…
+
+## Question
+
+Le congrès de Berlin a-t-il tracé les frontières de l'Afrique ?
+
+- [ ] Oui, il a dessiné toutes les frontières actuelles.
+- [x] Non, il a fixé des règles ; les frontières ont été tracées ensuite par des accords entre puissances.
+- [ ] Oui, mais seulement celles de l'AOF.
+- [ ] Non, les frontières ont été tracées par l'ONU en 1945.
+
+> De 1885 à 1914, des dizaines d'accords bilatéraux découpent le continent, souvent en lignes droites.
+
+## Question
+
+Quel homme politique français défend la colonisation devant les députés en juillet 1885 ?
+
+- [ ] Louis Faidherbe
+- [x] Jules Ferry
+- [ ] Jean Jaurès
+- [ ] Georges Clemenceau
+
+> Ferry avance des raisons économiques, politiques et prétendument civilisatrices ; Clemenceau lui répond en dénonçant la colonisation.
+
+## Question
+
+Quel rapprochement suit la crise de Fachoda ?
+
+- [ ] La Triple-Alliance de 1882
+- [x] L'Entente cordiale franco-britannique de 1904
+- [ ] Le pacte de Varsovie
+- [ ] L'alliance franco-allemande
+
+> Après avoir cédé à Fachoda, la France règle ses différends coloniaux avec la Grande-Bretagne : l'Égypte aux Britanniques, le Maroc à l'influence française.
+
+## Question
+
+Quelle victoire permet à l'Éthiopie de rester indépendante face à l'Italie ?
+
+- [ ] Fachoda (1898)
+- [x] Adoua (1896)
+- [ ] Dékhelé (1886)
+- [ ] Omdurman (1898)
+
+> L'armée de Ménélik II écrase les Italiens à Adoua : avec le Liberia, l'Éthiopie échappe au partage.

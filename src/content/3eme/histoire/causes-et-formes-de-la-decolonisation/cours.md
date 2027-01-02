@@ -27,7 +27,8 @@ Elle se déroule surtout entre **1945 et 1975**. Elle concerne d’abord l’Asi
 
 La guerre a ébranlé les puissances coloniales et réveillé les consciences :
 
-- la **France** et le **Royaume-Uni** sortent ruinés et affaiblis de la guerre ;
+- la **France** (vaincue et occupée en 1940) et le **Royaume-Uni** sortent affaiblis et endettés de la guerre : leur prestige de puissances invincibles est détruit ;
+- les deux nouveaux Grands, les **États-Unis** et l’**URSS**, sont hostiles au colonialisme ; dès 1941, la **Charte de l’Atlantique** (Roosevelt et Churchill) affirme le droit des peuples à choisir leur gouvernement ;
 - les idéaux défendus par les Alliés (liberté, démocratie, égalité) sont retournés contre la colonisation : on ne peut pas combattre le nazisme pour la liberté et maintenir des peuples en servitude ;
 - **conférence de Brazzaville (janvier-février 1944)** : les gouverneurs français reconnaissent que les colonies doivent évoluer, mais ils **refusent encore l’indépendance**.
 
@@ -53,7 +54,7 @@ Après la guerre, des **partis politiques** se créent partout en Afrique et en 
 
 - le **congrès de Manchester (octobre 1945)** : 5e congrès panafricain, réuni par George Padmore et Kwame Nkrumah, qui réclame la fin de la colonisation en Afrique ;
 - le **RDA** (Rassemblement démocratique africain, 1946) autour de Félix Houphouët-Boigny ;
-- le **MNA** (Mouvement national algérien, 1943) de Messali Hadj, puis le **FLN** (1954) ;
+- en Algérie : le **PPA** (Parti du peuple algérien, 1937) puis le **MTLD** (1946) de Messali Hadj, d’où sortent les fondateurs du **FLN** (1954) ;
 - au Sénégal : la **SFIO** de Lamine Guèye, puis le **BDS** de Senghor (1948) ;
 - en Inde : le **Congrès national indien** de Gandhi et Nehru.
 
@@ -63,7 +64,8 @@ Les soldats et les ouvriers coloniaux sont au cœur de la prise de conscience :
 
 - les **tirailleurs sénégalais** ont combattu dans les deux guerres mondiales et réclament, dès 1944, le paiement de leurs soldes (voir plus bas) ;
 - les **grèves** se multiplient au Sénégal : grève générale de janvier 1946, grande **grève des cheminots du Dakar-Niger (1947-1948)**, grève générale du 3 novembre 1952 qui arrache le **Code du travail d’Outre-mer (1952)** ;
-- la **loi Lamine Guèye (7 mai 1946)** donne la citoyenneté française à tous les habitants des colonies et met fin au **code de l’indigénat**.
+- la **loi Houphouët-Boigny (11 avril 1946)** abolit le **travail forcé** ; la même année, le **code de l’indigénat** est supprimé ;
+- la **loi Lamine Guèye (7 mai 1946)** donne la citoyenneté française à tous les habitants des colonies.
 
 :::erreur Causes : l’erreur qui fait perdre des points
 Ne pas confondre **cause** et **conséquence** : la Seconde Guerre mondiale est une *cause* de la décolonisation, l’indépendance de l’Inde en 1947 en est une *conséquence*. Dans un sujet « Cite deux causes », ne donnez jamais des exemples d’indépendances !
@@ -100,10 +102,10 @@ La voie pacifique passe par la **pression politique** : partis, syndicats, grèv
 | Pays | Période | Mouvement de libération | Issue |
 | --- | --- | --- | --- |
 | Indochine (Vietnam) | 1946-1954 | Viet-minh (Hô Chi Minh) | Victoire vietnamienne : Dien Bien Phu (7 mai 1954), accords de Genève (21 juillet 1954) |
-| Madagascar | 1947 | Insurrection malgache | Répression ; indépendance en 1960 |
+| Madagascar | 1947-1948 | Insurrection malgache | Insurrection écrasée (des dizaines de milliers de morts) ; l’indépendance vient ensuite par la négociation, en 1960 |
 | Algérie | 1954-1962 | FLN (Ben Bella) | Accords d’Évian (18 mars 1962), indépendance le 5 juillet 1962 |
 | Kenya | 1952-1960 | Mau Mau | Répression puis indépendance en 1963 |
-| Angola | 1961 | MPLA, FNLA, UNITA | Indépendance en 1975 |
+| Angola, Guinée-Bissau, Mozambique | 1961-1974 | MPLA (Angola), PAIGC d’Amilcar Cabral (Guinée-Bissau et Cap-Vert), FRELIMO (Mozambique) | Indépendances en 1974-1975, après la chute de la dictature portugaise (révolution des Œillets, 1974) |
 :::
 
 :::methode Classer un pays : pacifique ou armée ?
@@ -123,7 +125,7 @@ Certains pays combinent les deux : la **Guinée** obtient son indépendance par 
 | Date | Événement |
 | --- | --- |
 | 1er novembre 1954 | Début de l’insurrection du FLN (Front de libération nationale) |
-| 1956 | Congrès de Soummam : l’FLN s’organise |
+| 1956 | Congrès de la Soummam : le FLN s’organise |
 | 1957 | Bataille d’Alger : répression violente, opinion mondiale émue |
 | 17 octobre 1961 | Manifestation des Algériens à Paris, réprimée |
 | 18 mars 1962 | Accords d’Évian : cessez-le-feu |
@@ -133,7 +135,7 @@ Certains pays combinent les deux : la **Guinée** obtient son indépendance par 
 La guerre d’Algérie coûte la vie à des centaines de milliers d’Algériens et à des dizaines de milliers de soldats français ; environ un million d’Européens quittent l’Algérie (les « pieds-noirs »). C’est la décolonisation la plus sanglante pour la France.
 
 :::piege Ne pas confondre FLN et MNA
-Le **MNA** (Messali Hadj) est le premier mouvement nationaliste algérien (1943) ; le **FLN** (1954) est le mouvement qui **dirige la guerre** d’Algérie. Au BFEM, la question porte presque toujours sur le FLN.
+**Messali Hadj** est le père du nationalisme algérien (Étoile nord-africaine en 1926, PPA en 1937, MTLD en 1946). En 1954, des militants de son parti créent le **FLN**, qui **dirige la guerre** d’Algérie ; Messali fonde alors le **MNA**, rival du FLN. Au BFEM, la question porte presque toujours sur le FLN.
 :::
 
 ## Les tirailleurs sénégalais : du soldat colonisé au citoyen
@@ -142,9 +144,9 @@ Le **MNA** (Messali Hadj) est le premier mouvement nationaliste algérien (1943)
 Les « tirailleurs sénégalais » sont les soldats recrutés dans toute l’Afrique occidentale française (**tous ne sont pas sénégalais**). Le corps est créé en **1857** par le gouverneur Faidherbe.
 :::
 
-- **1914-1918** : des dizaines de milliers de tirailleurs combattent en France ; beaucoup y meurent (Chemin des Dames).
-- **1939-1945** : ils libèrent la France en 1944 (bataillon du Tchad, libération de Paris).
-- **Novembre-décembre 1944** : au camp de **Thiaroye** (près de Dakar), des tirailleurs réclament leurs soldes ; la répression fait des dizaines de morts. Lamine Guèye les défend devant la justice en 1945.
+- **1914-1918** : près de $200\,000$ tirailleurs d’AOF sont mobilisés ; environ $30\,000$ meurent au combat (Chemin des Dames, 1917).
+- **1939-1945** : ils combattent en 1940, puis participent au **débarquement de Provence** (août 1944) et à la libération du sud de la France ; ils sont pourtant écartés des troupes qui entrent dans Paris.
+- **1er décembre 1944** : au camp de **Thiaroye** (près de Dakar), l’armée tire sur des tirailleurs, anciens prisonniers de guerre, qui réclamaient leurs soldes : 35 morts selon le bilan officiel, sans doute bien plus. Lamine Guèye les défend devant la justice en 1945.
 - **Conséquence** : le soldat qui a versé son sang pour la liberté des autres ne peut plus accepter la colonisation. Les tirailleurs deviennent une **force politique** : grèves, revendications, soutien aux partis nationalistes.
 
 :::exemple Ce que tu dois écrire au BFEM
@@ -157,8 +159,8 @@ Le Sénégal est le **modèle de la voie pacifique** :
 
 1. **1956** : la loi-cadre Defferre (23 juin 1956) donne le **suffrage universel** et un conseil de gouvernement à chaque territoire ;
 2. **28 septembre 1958** : au référendum, le Sénégal vote « oui » à la Communauté française (seule la Guinée vote « non ») ;
-3. **4 avril 1960** : signature des accords d’indépendance à Paris (date retenue pour la fête de l’indépendance du Sénégal) ;
-4. **1960** : le Sénégal devient indépendant **sans une goutte de sang versée**.
+3. **4 avril 1960** : signature à Paris des accords de transfert des compétences entre la France et la **Fédération du Mali** (Sénégal et Soudan français) : c’est la date retenue pour la fête de l’indépendance du Sénégal ;
+4. **20 juin 1960** : indépendance de la Fédération du Mali ; **20 août 1960** : le Sénégal s’en retire et proclame son indépendance, **sans guerre**.
 
 :::methode Analyser un document sur la décolonisation (méthode BFEM)
 1. **Identifier** : de quoi parle-t-on (date, auteur, nature du document : discours, article, texte de loi…) ?

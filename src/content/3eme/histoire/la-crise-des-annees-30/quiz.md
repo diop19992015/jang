@@ -178,3 +178,47 @@ Combien de chômeurs compte environ l'Allemagne en 1932 ?
 - [ ] $60$ millions
 
 > Avec environ $6$ millions de chômeurs, l'Allemagne est l'un des pays les plus touchés par la crise.
+
+## Question
+
+Qu'appelle-t-on les « Hoovervilles » ?
+
+- [ ] Les nouvelles villes construites par le New Deal
+- [x] Les bidonvilles de chômeurs, nommés ainsi par dérision d'après le président Hoover
+- [ ] Les quartiers d'affaires de Wall Street
+- [ ] Les barrages construits pendant la crise
+
+> Chassés de leur logement, des chômeurs s'installent dans des cabanes de fortune : ces campements portent le nom du président jugé responsable de l'inaction.
+
+## Question
+
+Qui déclare en 1933 : « La seule chose dont nous devons avoir peur, c'est la peur elle-même » ?
+
+- [ ] Herbert Hoover
+- [x] Franklin D. Roosevelt
+- [ ] Adolf Hitler
+- [ ] Léon Blum
+
+> Roosevelt prononce cette phrase lors de son investiture, le 4 mars 1933, pour rétablir la confiance des Américains.
+
+## Question
+
+Comment Hitler fait-il baisser le chômage en Allemagne après 1933 ?
+
+- [ ] En appliquant le New Deal américain
+- [ ] En baissant les dépenses de l'État
+- [x] Par les grands travaux (autoroutes) et surtout le réarmement
+- [ ] En ouvrant largement les frontières aux produits étrangers
+
+> Le chômage chute, mais l'économie allemande est mise au service de la préparation de la guerre.
+
+## Question
+
+Quel grand pays échappe en grande partie à la crise de 1929, grâce à une économie planifiée et coupée du marché mondial ?
+
+- [ ] La Grande-Bretagne
+- [ ] L'Allemagne
+- [x] L'URSS
+- [ ] Le Japon
+
+> Avec ses plans quinquennaux, l'URSS de Staline poursuit son industrialisation ; les communistes la présentent comme un modèle face à la crise du capitalisme.

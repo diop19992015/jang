@@ -27,7 +27,7 @@ Quelles sont les deux alliances qui opposent l'Europe en 1914 ?
 
 ## Question
 
-Quelle conséquence a permis à la France de recruter des soldats africains pendant la Première Guerre mondiale ?
+Quelle décision de 1918 renforce le recrutement de soldats africains pour la France ?
 
 - [ ] La création de la Société des Nations en 1920
 - [x] La mission de recrutement confiée en 1918 à Blaise Diagne
@@ -178,3 +178,47 @@ Comment le Sénégal participe-t-il à l'économie de guerre de la France ?
 - [ ] Il n'y participe pas.
 
 > Outre les tirailleurs, la colonie fournit des produits agricoles et son port sert de base stratégique.
+
+## Question
+
+Que prévoit la loi Diagne de 1916 ?
+
+- [ ] L'indépendance du Sénégal
+- [x] La reconnaissance de la citoyenneté française des originaires des Quatre Communes du Sénégal
+- [ ] La suppression des tirailleurs sénégalais
+- [ ] Le partage des colonies allemandes
+
+> Obtenue par Blaise Diagne, elle confirme que les habitants de Dakar, Gorée, Rufisque et Saint-Louis sont citoyens français, en contrepartie de leur service militaire.
+
+## Question
+
+Quelle bataille de septembre 1914 arrête l'avancée allemande vers Paris ?
+
+- [ ] Verdun
+- [x] La Marne
+- [ ] La Somme
+- [ ] Le Chemin des Dames
+
+> Après la Marne, les armées s'enterrent : la guerre de mouvement laisse place à la guerre des tranchées.
+
+## Question
+
+Par quel traité de mars 1918 la Russie bolchevique sort-elle de la guerre ?
+
+- [ ] Le traité de Versailles
+- [ ] Le traité de Sèvres
+- [x] Le traité de Brest-Litovsk
+- [ ] Le traité de Trianon
+
+> Lénine signe la paix avec l'Allemagne et cède de vastes territoires pour sauver la révolution.
+
+## Question
+
+Qui sont les « gueules cassées » ?
+
+- [ ] Les déserteurs de 1917
+- [x] Les soldats défigurés par des blessures au visage
+- [ ] Les ouvrières des usines d'armement
+- [ ] Les prisonniers allemands
+
+> Ces mutilés du visage deviennent, après 1918, un symbole de la violence de la guerre.

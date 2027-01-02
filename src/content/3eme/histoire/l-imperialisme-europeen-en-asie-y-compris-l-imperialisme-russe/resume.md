@@ -16,7 +16,7 @@ objectifs:
 - **1600** : Compagnie anglaise des Indes orientales.
 - **1757** : victoire de **Clive à Plassey** → le Bengale.
 - **1857-1858** : révolte des **cipayes** écrasée.
-- **1858** : la couronne britannique gouverne directement ; **Victoria impératrice d'Inde (1876)** → « joyau de la couronne ».
+- **1858** : la couronne britannique gouverne directement ; **Victoria impératrice des Indes (1876)** → « joyau de la couronne ».
 :::
 
 :::formule La Chine ouverte de force
@@ -39,7 +39,7 @@ objectifs:
 | --- | --- |
 | 1581-1585 | Yermak franchit l'Oural : la **Sibérie** |
 | 1689-1860 | jusqu'au Pacifique : **Vladivostok (1860)** ; Alaska vendu en 1867 |
-| 1860-1880 | **Asie centrale** : Boukhara, Khiva, Kokand |
+| 1860-1885 | **Asie centrale** : Tachkent, Boukhara, Khiva, Kokand |
 | 1891 | début du **transsibérien** |
 | 1898 | **Port Arthur** ; perdue en 1905 |
 :::
@@ -50,7 +50,7 @@ objectifs:
 2. **Inde** : compagnie (1600) → Plassey (1757) → cipayes (1857) → couronne (1858).
 3. **Chine** : guerres de l'opium → traités inégaux → défaite de 1895 → porte ouverte.
 4. **Indochine** : 1858 (Sài Gòn) → 1862 (Cochinchine) → 1887 (Indochine française).
-5. **Russie** : Oural (1581) → Pacifique (1860) → Asie centrale (1860-1880) → transsibérien (1891).
+5. **Russie** : Oural (1581) → Pacifique (1860) → Asie centrale (1860-1885) → transsibérien (1891).
 6. **Comparer** : deux méthodes minimum + un exemple + un mot de conclusion.
 
 :::erreur Les erreurs qui coûtent des points

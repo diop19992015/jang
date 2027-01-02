@@ -10,7 +10,7 @@ indices:
 
 ## Énoncé
 
-Sujet tiré d’un sujet de BFEM d’histoire.
+Sujet de type BFEM d’histoire.
 
 **Partie A. Dissertation historique** (5 points)
 
@@ -23,8 +23,8 @@ Traitez le sujet suivant en vous aidant de vos connaissances :
 Document 1 — « L’histoire de toute société jusqu’à nos jours n’a été que l’histoire de luttes de classes. Patriciens contre plébéiens, barons contre serfs, maîtres contre compagnons, oppresseurs contre opprimés, ont livré sans relâche une lutte tantôt ouverte, tantôt dissimulée. »
 (Karl Marx et Friedrich Engels, *Manifeste du Parti communiste*, février 1848.)
 
-Document 2 — « Le syndicat groupe les travailleurs… Il ne s’immisce pas dans la politique… Le syndicat demeure l’association professionnelle, régie par le seul intérêt matériel, moral et intellectuel des travailleurs. »
-(Charte d’Amiens, votée par la CGT en octobre 1906.)
+Document 2 — « La CGT groupe, en dehors de toute école politique, tous les travailleurs conscients de la lutte à mener pour la disparition du salariat et du patronat. […] Les organisations confédérées n’ont pas, en tant que groupements syndicaux, à se préoccuper des partis et des sectes qui, en dehors et à côté, peuvent poursuivre en toute liberté la transformation sociale. »
+(Charte d’Amiens, votée par le congrès de la CGT en octobre 1906, extraits.)
 
 1. Quelle vision de l’histoire le document 1 propose-t-il ? Qui sont, selon lui, les deux camps opposés ? (1,5 pt)
 2. Quel principe politique le document 2 affirme-t-il pour le syndicat ? À quel organisme cette charte se rattache-t-elle ? (1,5 pt)
@@ -43,18 +43,18 @@ Introduction (rédigée) : la révolution industrielle a créé une masse de sal
 
 Plan démonstratif (exemple attendu) :
 
-1. **D’abord des révoltes spontanées et des revendications politiques** (TH)
+1. **D’abord des révoltes spontanées et des revendications politiques**
    - Luddisme (1811-1816) : destruction des machines.
    - Chartisme (1838-1848) : droit de vote pour les ouvriers britanniques.
-   - Journées de 1848 en France : droit au travail, ateliers nationaux.
-2. **Puis l’organisation syndicale pour négocier** (TH)
+   - Révolution de 1848 en France : droit au travail, ateliers nationaux, puis insurrection ouvrière de juin.
+2. **Puis l’organisation syndicale pour négocier**
    - Interdiction longue : loi Le Chapelier (1791) ; légalisation : loi de **1884**.
-   - Création de la **CGT (1895)** ; victoires : limitations de la journée de travail (10 heures en France en 1900), lois sur les accidents (1898).
+   - Création de la **CGT (1895)** ; premières lois sociales obtenues sous la pression ouvrière : accidents du travail (1898), journée de 11 heures (1900) puis de 10 heures (1904) dans les ateliers qui emploient des femmes et des enfants.
    - Charte d’Amiens (**1906**) : autonomie, action directe, indépendance politique ; internationales ouvrières (AIT 1864, Deuxième Internationale 1889, origine du 1er mai).
-3. **Enfin des doctrines qui remettent la société en cause** (TD)
+3. **Enfin des doctrines qui remettent la société en cause**
    - Socialisme utopique (Saint-Simon, Fourier, Owen) : convaincre, expérimenter.
    - Marxisme (1848, 1867) : la misère vient de l’exploitation, seule la révolution du prolétariat l’abolira.
-   - Différent entre réformistes (améliorer par la loi) et révolutionnaires (changer tout) — mais les deux se rejoignent sur la nécessité de l’organisation.
+   - Débat entre réformistes (améliorer par la loi) et révolutionnaires (tout changer) — mais les deux se rejoignent sur la nécessité de l’organisation.
    - Bilan : du désordre à la doctrine, la réponse devient collective et durable.
 Conclusion : les travailleurs ont agi sur trois fronts — révolte, syndicat, doctrine — dont chacun a laissé une trace concrète : lois sociales en France, partis ouvriers en Allemagne, et au Sénégal colonial, la grève des cheminots du Dakar-Niger (1947-1948).
 
@@ -64,7 +64,7 @@ Barème indicatif : problématique (1 pt), connaissances exactes et datées (2 p
 
 1. Le document 1 propose une vision de l’histoire fondée sur la **lutte de classes** : l’histoire serait celle de l’affrontement permanent entre deux camps, les **oppresseurs** (bourgeois, maîtres, barons) et les **opprimés** (prolétaires, serfs, compagnons). (1,5 pt : 1 pt pour « lutte de classes », 0,5 pt pour les deux camps.)
 
-2. Le document 2 affirme l’**indépendance politique** du syndicat (« il ne s’immisce pas dans la politique »), c’est-à-dire son autonomie par rapport aux partis. Cette charte se rattache à la **CGT** (Confédération générale du travail), votée au congrès d’**Amiens en 1906**. (1,5 pt : 1 pt pour le principe, 0,5 pt pour la CGT.)
+2. Le document 2 affirme l’**indépendance politique** du syndicat (« en dehors de toute école politique », sans « se préoccuper des partis »), c’est-à-dire son autonomie par rapport aux partis. Cette charte se rattache à la **CGT** (Confédération générale du travail), votée au congrès d’**Amiens en 1906**. (1,5 pt : 1 pt pour le principe, 0,5 pt pour la CGT.)
 
 **Partie C — Question de cours (2 points)**
 

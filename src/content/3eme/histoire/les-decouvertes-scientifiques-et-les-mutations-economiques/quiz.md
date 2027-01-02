@@ -23,7 +23,7 @@ Quelles sont les deux grandes sources d’énergie nouvelles de 1870-1914 ?
 - [ ] Le gaz de houille et l’hydraulique
 - [ ] Le bois et l’éolien
 
-> L’électricité (dynam Gramme 1870, ampoule Edison 1879) et le pétrole (puits de Spindletop 1901) sont les deux énergies novatrices ; le charbon, lui, vient de la première révolution industrielle mais reste dominant.
+> L’électricité (dynamo de Gramme 1870, ampoule Edison 1879) et le pétrole (puits de Spindletop 1901) sont les deux énergies novatrices ; le charbon, lui, vient de la première révolution industrielle mais reste dominant.
 
 ## Question
 
@@ -178,3 +178,47 @@ Quelle conséquence les transports rapides ont-ils sur l'économie vers 1900 ?
 - [ ] Ils mettent fin à l'industrie.
 
 > Chemins de fer, paquebots, canaux de Suez (1869) et de Panama (1914) accélèrent le commerce entre continents.
+
+## Question
+
+Quel procédé de 1878 permet d'utiliser le minerai de fer phosphoreux de Lorraine (la « minette ») pour faire de l'acier ?
+
+- [ ] Le procédé Bessemer
+- [ ] Le procédé Solvay
+- [x] Le procédé Thomas-Gilchrist
+- [ ] Le procédé Martin-Siemens
+
+> Grâce à lui, la Lorraine et la Ruhr deviennent de grands foyers sidérurgiques.
+
+## Question
+
+Quel savant établit en 1869 le tableau périodique des éléments chimiques ?
+
+- [ ] Louis Pasteur
+- [x] Dimitri Mendeleïev
+- [ ] Alfred Nobel
+- [ ] Thomas Edison
+
+> Son tableau classe les éléments et permet même de prévoir l'existence d'éléments encore inconnus.
+
+## Question
+
+Contre quelle maladie Louis Pasteur met-il au point un vaccin en 1885 ?
+
+- [ ] Le paludisme
+- [ ] Le choléra
+- [x] La rage
+- [ ] La tuberculose
+
+> Après le vaccin contre le charbon des moutons (1881), Pasteur sauve en 1885 un enfant mordu par un chien enragé.
+
+## Question
+
+En quelle année est ouvert le chemin de fer Dakar-Saint-Louis ?
+
+- [ ] En 1848
+- [x] En 1885
+- [ ] En 1914
+- [ ] En 1960
+
+> Premier chemin de fer d'Afrique de l'Ouest française, il permet d'acheminer l'arachide du Cayor vers les ports.

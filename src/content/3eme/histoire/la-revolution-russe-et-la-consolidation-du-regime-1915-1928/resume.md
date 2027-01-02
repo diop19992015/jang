@@ -14,7 +14,7 @@ objectifs:
 
 :::formule Les deux révolutions de 1917
 - **Révolution de février (mars)** : grèves à Petrograd, mutinerie de la garnison → **Nicolas II abdique le 15 mars 1917**. Le gouvernement provisoire partage le pouvoir avec les soviets (double pouvoir) et veut continuer la guerre.
-- **Révolution d'octobre (novembre)** : le **7 novembre 1917**, Lénine et les bolcheviques s'emparent du pouvoir (palais d'hiver) avec les slogans « Paix, terre, usines au peuple » et « Tout le pouvoir aux soviets ».
+- **Révolution d'octobre (novembre)** : le **7 novembre 1917**, Lénine et les bolcheviques s'emparent du pouvoir (palais d'Hiver) avec les slogans « La paix, le pain, la terre » et « Tout le pouvoir aux soviets ».
 :::
 
 :::formule Frise de la consolidation (1917-1928)
@@ -22,6 +22,7 @@ objectifs:
 | --- | --- |
 | 15 mars 1917 | Abdication de Nicolas II |
 | 7 novembre 1917 | Prise du pouvoir par les bolcheviques |
+| Décembre 1917 | Création de la Tcheka (police politique) |
 | Janvier 1918 | Dissolution de l'Assemblée constituante |
 | Mars 1918 | Traité de Brest-Litovsk : la Russie sort de la guerre |
 | 1918-1921 | Guerre civile (rouges contre blancs) et communisme de guerre |
@@ -56,11 +57,12 @@ objectifs:
 ## Vocabulaire
 
 - **Soviet** : conseil d'ouvriers, de paysans ou de soldats élu.
-- **Bolcheviques** : faction léniniste du parti ouvrier, devenue le Parti communiste.
-- **Gouvernement provisoire** : gouvernement libéral issu de février 1917, dirigé ensuite par Kerensky.
+- **Bolcheviques** : tendance de Lénine au sein du Parti ouvrier social-démocrate de Russie (depuis 1903), devenue le Parti communiste en 1918.
+- **Gouvernement provisoire** : gouvernement libéral issu de février 1917, dirigé par le prince Lvov puis, à partir de juillet, par Kerensky.
+- **Tcheka** : police politique créée en décembre 1917 pour traquer les opposants.
 - **Double pouvoir** : partage du pouvoir entre gouvernement provisoire et soviets (1917).
 - **Communisme de guerre** : économie de guerre du régime bolchevique (1918-1921) : nationalisations, réquisitions.
 - **NEP** : Nouvelle Économie Politique (1921), retour limité au commerce et à l'impôt en nature.
 - **Armée rouge** : armée bolchevique créée par Trotsky en 1918.
 - **URSS** : Union des républiques socialistes soviétiques, fondée le 30 décembre 1922.
-- **Collectivisation** : regroupement forcé des paysanneries dans des fermes collectives (à partir de 1928-1929).
+- **Collectivisation** : regroupement forcé des paysans et de leurs terres dans des fermes collectives, les kolkhozes (à partir de 1929).

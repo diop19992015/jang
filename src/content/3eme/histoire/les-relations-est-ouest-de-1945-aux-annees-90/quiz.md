@@ -29,12 +29,12 @@ Quelle est la conséquence du blocus de Berlin (1948-1949) ?
 
 Quel événement, en octobre 1962, a mis le monde au bord de la guerre nucléaire ?
 
-- [x] La crise de Cuba, lorsque l’URSS installe des missiles nucléaires à 200 km des États-Unis
+- [x] La crise de Cuba, lorsque l’URSS installe des missiles nucléaires à environ 150 km des côtes américaines
 - [ ] La construction du mur de Berlin
 - [ ] Le blocus de Berlin
 - [ ] L’invasion de l’Afghanistan par l’URSS
 
-> En octobre 1962, Kennedy découvre les missiles soviétiques à Cuba et impose un blocus naval. Après treize jours de négociation, l’URSS retire ses missiles : c’est la crise la plus dangereuse de la guerre froide.
+> En octobre 1962, Kennedy découvre les missiles soviétiques à Cuba et impose un blocus naval. Après treize jours de crise, l’URSS retire ses missiles contre la promesse américaine de ne pas envahir Cuba : c’est la crise la plus dangereuse de la guerre froide.
 
 ## Question
 
@@ -100,7 +100,7 @@ Que se passe-t-il pendant le blocus de Berlin (1948-1949) ?
 - [x] Les Soviétiques coupent les accès terrestres à Berlin-Ouest, ravitaillé par un pont aérien.
 - [ ] Berlin est réunifiée.
 
-> Le pont aérien américain ravitaille Berlin-Ouest pendant près d'un an : l'URSS lève le blocus en mai 1949.
+> Le pont aérien américain et britannique ravitaille Berlin-Ouest pendant près d'un an : l'URSS lève le blocus en mai 1949.
 
 ## Question
 
@@ -178,3 +178,47 @@ Quand le mur de Berlin tombe-t-il ?
 - [ ] Le 25 décembre 1991
 
 > La chute du mur annonce la fin des démocraties populaires, la réunification allemande (1990) et la fin de l'URSS (1991).
+
+## Question
+
+Pourquoi le fossé entre l'Est et l'Ouest se creuse-t-il avec le plan Marshall (1947) ?
+
+- [ ] Parce que l'aide américaine est réservée à l'URSS.
+- [x] Parce que l'URSS refuse l'aide américaine et l'interdit aux pays qu'elle contrôle.
+- [ ] Parce que le plan Marshall est une alliance militaire.
+- [ ] Parce que le plan Marshall crée le mur de Berlin.
+
+> Environ 13 milliards de dollars reconstruisent l'Europe de l'Ouest ; l'URSS y voit une arme de l'impérialisme américain et crée le CAEM en 1949.
+
+## Question
+
+Que se passe-t-il à Prague en 1968 ?
+
+- [ ] La Tchécoslovaquie entre dans l'OTAN.
+- [ ] Le mur de Berlin est ouvert.
+- [x] Les chars du pacte de Varsovie écrasent le « Printemps de Prague », une tentative de libéralisation du régime.
+- [ ] Gorbatchev lance la perestroïka.
+
+> Même pendant la détente, l'URSS refuse toute remise en cause du communisme dans son bloc, comme à Budapest en 1956.
+
+## Question
+
+Quel accord signé en 1972 par Nixon et Brejnev limite les armes stratégiques ?
+
+- [ ] Le traité de Versailles
+- [x] Les accords SALT I
+- [ ] L'Acte final d'Helsinki
+- [ ] Le pacte de Varsovie
+
+> SALT I limite pour la première fois le nombre de missiles des deux superpuissances : c'est un symbole de la détente.
+
+## Question
+
+Quel événement met fin à la détente en décembre 1979 ?
+
+- [ ] La chute du mur de Berlin
+- [ ] La crise de Cuba
+- [x] L'invasion de l'Afghanistan par l'URSS
+- [ ] La guerre de Corée
+
+> L'Armée rouge reste dix ans en Afghanistan ; les États-Unis aident la résistance afghane et la tension repart (Reagan, euromissiles).

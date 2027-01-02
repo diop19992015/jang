@@ -10,14 +10,18 @@
 | 1838-1848 | Chartisme | Droit de vote pour les ouvriers britanniques |
 | 1848 | *Manifeste du Parti communiste* (Marx et Engels) | Naissance du communisme moderne |
 | 1848 | Ateliers nationaux en France | Premier droit au travail |
-| 1864 | AIT (Internationale) à Londres ; Trade Unions (TUC) britannique 1868 | Organisation internationale |
+| 1864 | AIT (Internationale) à Londres | Organisation internationale |
+| 1864 | Droit de grève reconnu en France | Fin du délit de coalition |
+| 1868 | Congrès des syndicats britanniques (TUC) | Syndicalisme réformiste |
 | 1867 | *Le Capital* (Marx) | Théorie de l’exploitation |
 | 1871 | Commune de Paris | Première expérience de pouvoir ouvrier |
-| 1878-1890 | Lois antisocialistes de Bismarck + assurances sociales | Répression et recul social d’État |
+| 1875 | Parti social-démocrate allemand (SPD en 1890) | Premier grand parti socialiste |
+| 1878-1890 | Lois antisocialistes de Bismarck + assurances sociales (1883-1889) | Répression et premières assurances sociales |
 | 1884 | Loi Waldeck-Rousseau (France) | Syndicats légalisés |
-| 1889 | Deuxième Internationale (Paris) ; SPD allemand | 1er mai, journée internationale |
+| 1889 | Deuxième Internationale (Paris) | 1er mai, journée internationale |
 | 1895 | CGT (France) | Centrale syndicale française |
-| 1906 | Charte d’Amiens | Autonomie et action directe |
+| 1905 | SFIO (Jaurès, Guesde) | Unité des socialistes français |
+| 1906 | Charte d’Amiens | Indépendance et action directe |
 | 1914 | Chute de l’Internationale | Les partis socialistes votent les crédits de guerre |
 | 1947-1948 | Grève des cheminots du Dakar-Niger | Syndicalisme au Sénégal colonial |
 :::
@@ -61,9 +65,9 @@
 :::
 
 :::formule Les trois principes de la charte d’Amiens (1906)
-- **Autonomie** du syndicat vis-à-vis des partis.
-- **Action directe** : défense immédiate des intérêts.
-- **Indépendance politique** : le syndicat ne fait pas de politique partisane.
+- **Indépendance (autonomie)** du syndicat vis-à-vis des partis : pas de politique partisane.
+- **Action directe** : défense immédiate des intérêts par les travailleurs eux-mêmes.
+- **Double tâche** : revendications quotidiennes et émancipation par la grève générale.
 :::
 
 ## Les partis et les organisations internationales
@@ -80,7 +84,8 @@
 :::
 
 :::remarque Repère sénégalais
-- Années 1930 : premiers **syndicats** à Dakar et sur le chemin de fer.
-- **1947-1948** : grève des cheminots du **Dakar-Niger**, réprimée : grande mobilisation du mouvement ouvrier sénégalais.
+- 1937 : un décret autorise les **syndicats** en AOF (Dakar, chemin de fer).
+- **1938** : grève des cheminots de Thiès, réprimée dans le sang.
+- **1947-1948** : grève des cheminots du **Dakar-Niger** (plus de cinq mois) : grande mobilisation victorieuse du mouvement ouvrier sénégalais.
 - La lutte sociale s’y mêle à la lutte politique contre le statut colonial : syndicats et futurs partis avancent ensemble vers l’indépendance.
 :::

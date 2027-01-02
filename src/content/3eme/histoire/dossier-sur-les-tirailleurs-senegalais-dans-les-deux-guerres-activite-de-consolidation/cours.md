@@ -11,17 +11,17 @@ objectifs:
 ---
 
 :::remarque À quoi ça sert au BFEM ?
-Cette activité de consolidation est le cœur de la méthode d’histoire au BFEM : on te donne des documents (textes, photos, chiffres) et on te demande d’en constituer un dossier, puis de **rédiger une réponse argumentée**. Le cas des tirailleurs sénégalais est un classique, car il relie l’histoire mondiale (les deux guerres) à l’histoire du Sénégal : savoir situer le Chemin des Dames (1917), Verdun (1916), l’Italie (1944), la mutinerie de Thiaroye (1944) et répondre par un paragraphage structuré, c’est gagner les points de la question de cours.
+Cette activité de consolidation est le cœur de la méthode d’histoire au BFEM : on te donne des documents (textes, photos, chiffres) et on te demande d’en constituer un dossier, puis de **rédiger une réponse argumentée**. Le cas des tirailleurs sénégalais est un classique, car il relie l’histoire mondiale (les deux guerres) à l’histoire du Sénégal : savoir situer le Chemin des Dames (1917), Verdun (1916), l’Italie (1944), le massacre de Thiaroye (1944) et répondre par un paragraphe structuré, c’est gagner les points de la question de cours.
 :::
 
 ## Rappel : qui sont les tirailleurs sénégalais ?
 
 :::definition Tirailleurs sénégalais
-Les tirailleurs sénégalais sont des **soldats recrutés dans les colonies d’Afrique noire** (Sénégal et toute l’Afrique-Occidentale, puis l’Afrique équatoriale) pour servir dans l’armée française. Leur corps est structuré à partir de **1857**. Le nom « sénégalais » désigne donc des soldats de toute l’Afrique française. Ils sont commandés par des officiers français, et certains tirailleurs, par leur valeur, accèdent aux grades les plus élevés pour un sous-officiel des troupes coloniales.
+Les tirailleurs sénégalais sont des **soldats recrutés dans les colonies d’Afrique noire** (Sénégal et toute l’Afrique-Occidentale, puis l’Afrique équatoriale) pour servir dans l’armée française. Leur corps est créé en **1857** par le gouverneur **Faidherbe**. Le nom « sénégalais » vient des premiers recrutements au Sénégal, mais il désigne des soldats de toute l’Afrique française. Ils sont commandés par des officiers français : très peu d’Africains deviennent officiers.
 :::
 
 :::remarque Un recrutement qui évolue
-Au début, les tirailleurs sont **engagés volontaires** (souvent pour des raisons économiques). En **1912**, une loi impose le **tirage au sort** dans les colonies : le service militaire devient obligatoire. En temps de guerre, les effectifs sont relevés par des **missions de recrutement**, comme celle menée par le député du Sénégal **Blaise Diagne** en 1918, qui obtient en échange l’égalité de traitement pour les soldats coloniaux.
+Au début, les tirailleurs sont **engagés volontaires** (souvent pour des raisons économiques). En **1912**, un décret impose le **tirage au sort** en AOF : une partie des jeunes hommes est obligée de servir. En temps de guerre, les effectifs sont relevés par des **missions de recrutement**, parfois par la force, ce qui provoque des révoltes (Bélédougou, Haute-Volta en 1915-1916). En **1918**, le député du Sénégal **Blaise Diagne** mène une grande mission de recrutement et obtient en échange des **promesses** : primes, allocations aux familles, facilités pour devenir citoyen français.
 :::
 
 ## Les tirailleurs dans la Première Guerre mondiale (1914-1918)
@@ -31,7 +31,7 @@ Dès 1914, les tirailleurs sont envoyés en France. Ils combattent sur le front 
 - **Verdun (février-décembre 1916)** : les tirailleurs participent à la bataille la plus meurtrière de la guerre pour la France ;
 - **la Somme (1916)** ;
 - **le Chemin des Dames (avril 1917)** : l’offensive lancée par le général Nivelle échoue et provoque des mutineries dans l’armée française ;
-- ils servent aussi en **Afrique orientale** contre les Allemands.
+- ils servent aussi aux **Dardanelles** (Turquie, 1915) et en Afrique, contre les colonies allemandes du **Cameroun** et du **Togo**.
 
 :::formule La Première Guerre mondiale en bref pour les tirailleurs
 | Repère | Détail |
@@ -40,40 +40,40 @@ Dès 1914, les tirailleurs sont envoyés en France. Ils combattent sur le front 
 | 1916 | **Verdun** et la **Somme** |
 | 1917 | **Chemin des Dames** : échec sanglant de l’offensive Nivelle |
 | 1918 | Mission de recrutement de **Blaise Diagne** |
-| Bilan | Environ 60 000 tirailleurs engagés, près de **30 000 morts** ; plus de 30 000 décorés de la **Médaille militaire** |
+| Bilan | Près de **200 000** tirailleurs mobilisés (dont plus de 130 000 en Europe), environ **30 000 morts** |
 :::
 
-Les tirailleurs gagnent la réputation d’**intrépidité** (courage sous le feu). À la fin de la guerre, ils défilent à Paris : pour la première fois, des soldats africains sont célébrés en France. Mais les promesses d’égalité faites à Blaise Diagne ne seront respectées que très lentement.
+Les tirailleurs gagnent une réputation de **courage** sous le feu, mais ils sont souvent placés en première ligne et sont victimes de préjugés racistes. À la fin de la guerre, ils défilent à Paris. Les promesses faites à Blaise Diagne ne seront tenues que très partiellement.
 
 ## Les tirailleurs dans la Deuxième Guerre mondiale (1939-1945)
 
 ### 1939-1940 : au service de la France
 
-En **1939**, les tirailleurs sont mobilisés. Ils combattent en 1940 lors de l’**invasion de la France** : de nombreux tirailleurs sont faits **prisonniers** en juin 1940, d’autres se battent jusqu’à la défaite. Après l’armistice du 22 juin 1940, l’armée coloniale est officiellement maintenue par le régime de **Vichy**.
+En **1939**, les tirailleurs sont mobilisés. Ils combattent en 1940 lors de l’**invasion de la France** : des milliers de tirailleurs faits prisonniers sont **massacrés** par les soldats allemands à cause de leur couleur de peau (Chasselay, près de Lyon, juin 1940) ; les autres sont enfermés dans des camps de prisonniers en France. Après l’armistice du 22 juin 1940, l’AOF reste fidèle au régime de **Vichy**, tandis que l’**AEF** (Tchad de Félix Éboué) rejoint la **France libre** dès août 1940.
 
 ### 1941-1942 : la Syrie, l’Afrique et le tournant
 
 - En **1941**, les tirailleurs de Vichy combattent en **Syrie** contre les Alliés (campagne de Syrie).
-- En **novembre 1942**, les Alliés débarquent en **Afrique du Nord** (opération *Torch*) : de nombreux tirailleurs rejoignent la **France libre** du général de Gaulle.
+- En **novembre 1942**, les Alliés débarquent en **Afrique du Nord** (opération *Torch*) : l’AOF passe dans le camp allié et ses tirailleurs rejoignent l’armée française qui reprend le combat aux côtés des Alliés.
 
 ### 1944 : l’Italie, la libération de la France
 
 :::exemple Les grandes batailles de 1944
 - **Monte Cassino (Italie, printemps 1944)** : la libération de l’Italie se fait au prix de combats acharnés ; les tirailleurs y prennent part.
-- **Débarquement de Provence (août 1944)** et **libération de la France** : les divisions coloniales, dont les tirailleurs, progressent jusqu’au Rhin.
-- D’autres tirailleurs, formés en Afrique, combattent dans les **Forces françaises libres** jusqu’en Allemagne en 1945.
+- **Débarquement de Provence (15 août 1944)** et **libération du sud de la France** : les tirailleurs libèrent notamment Toulon et remontent la vallée du Rhône.
+- À l’automne 1944, les tirailleurs sont pourtant **retirés du front** et remplacés par des soldats français : c’est le « **blanchiment** » de l’armée. Ils sont renvoyés vers l’Afrique.
 :::
 
-Le bilan est lourd : la France doit aussi sa libération à ses soldats coloniaux.
+Le bilan est lourd : la France doit aussi sa libération à ses soldats coloniaux, mais elle ne leur accorde pas la même reconnaissance.
 
-### La mutinerie de Thiaroye (30 novembre - 2 décembre 1944)
+### Le massacre de Thiaroye (1er décembre 1944)
 
-:::definition La mutinerie de Thiaroye
-Après la guerre, des centaines de tirailleurs sénégalais sont regroupés au **camp de Thiaroye, près de Dakar**, en attente de leur démobilisation et du **paiement de leurs soldes et primes arriérés**. Le 30 novembre 1944, la troupe refuse de rentrer dans ses baraques tant que le paiement n’est pas fait. La répression est violente : l’armée tire sur les tirailleurs, une **trentaine de tirailleurs sont tués** et des blessés sont arrêtés. Un procès a lieu en 1945.
+:::definition Le massacre de Thiaroye
+Fin novembre 1944, environ $1\,300$ tirailleurs, **anciens prisonniers de guerre** rentrés de France, sont regroupés au **camp de Thiaroye, près de Dakar**, en attente de leur démobilisation. Ils réclament le **paiement de leurs soldes et primes arriérés**, que l’administration refuse de verser. Les autorités coloniales parlent de « mutinerie ». Le **1er décembre 1944** au matin, l’armée encercle le camp et tire sur les tirailleurs : le bilan officiel est de **35 morts**, mais de nombreux historiens estiment qu’il y en eut bien davantage. En 1945, des tirailleurs sont condamnés à la prison ; l’avocat **Lamine Guèye** les défend. En 2024, la France a reconnu officiellement qu’il s’agissait d’un **massacre**.
 :::
 
-:::remarque Pourquoi cette mutinerie est-elle importante ?
-Elle montre le **double déchaînement** des tirailleurs : fidèles à la France (ils ont combattu pour la libération), ils refusent l’humiliation d’un service mal payé. Leur demande est simple : **le juste salaire d’un soldat**. Thiaroye devient un symbole de la revendication africaine pour la dignité et la citoyenneté, et un des jalons vers l’indépendance du Sénégal.
+:::remarque Pourquoi cet événement est-il important ?
+Il montre la situation injuste des tirailleurs : fidèles à la France (ils ont combattu pour la libération), ils refusent d’être traités en soldats de seconde zone. Leur demande est simple : **le juste salaire d’un soldat**. Thiaroye devient un symbole de la revendication africaine pour la dignité et la citoyenneté, et un des jalons vers l’indépendance du Sénégal.
 :::
 
 ## « Au service de la France » : un bilan à double face
@@ -83,7 +83,7 @@ Elle montre le **double déchaînement** des tirailleurs : fidèles à la France
 | --- | --- |
 | Des soldats nombreux, courageux, sur tous les fronts (1916, 1940, 1944) | Une fierté, une mémoire (Verdun, Monte Cassino) et une expérience de la citoyenneté |
 | Le maintien de son empire en temps de guerre | La **loi Lamine Guèye (7 mai 1946)** : citoyenneté française pour les anciens sujets coloniaux |
-| Des victoires :1918, 1945 | Mais les promesses lentes : Thiaroye (1944) montre que l’égalité n’existe pas encore |
+| Des victoires : 1918, 1945 | Mais des promesses tenues lentement : Thiaroye (1944) montre que l’égalité n’existe pas encore |
 :::
 
 Des tirailleurs deviennent ensuite des acteurs de la vie politique sénégalaise ; d’autres restent en France. Le souvenir des tirailleurs se transmet par les **monuments aux morts**, les **cimetières** (comme celui de **Thiaroye**) et les récits de familles.
@@ -95,16 +95,15 @@ Des tirailleurs deviennent ensuite des acteurs de la vie politique sénégalaise
 | --- | --- |
 | Création du corps | 1857 |
 | Tirage au sort | 1912 |
-| Engagés pendant la Première Guerre | environ **60 000** |
+| Mobilisés pendant la Première Guerre | près de **200 000** |
 | Morts de 1914-1918 | environ **30 000** |
-| Médailles militaires (1914-1918) | plus de **30 000** |
-| Morts de la mutinerie de Thiaroye (1944) | une **trentaine** |
+| Morts du massacre de Thiaroye (1944) | **35** selon le bilan officiel, sans doute bien plus |
 :::
 
 :::remarque La mémoire des tirailleurs
 - Le **camp de Thiaroye** (Dakar) est devenu un lieu de mémoire : une cérémonie y commémore chaque année les tirailleurs tombés en 1944.
-- Le **monument aux morts de Dakar** rappelle les soldats sénégalais tombés pour la France de 1914 à 1945.
-- En France, les **cimetières militaires** (comme celui de la **Tranchée des Baïonnettes** à Verdun) conservent leurs tombes.
+- À Dakar, le monument **Demba et Dupont** représente un tirailleur africain et un soldat français côte à côte ; le **23 août** est au Sénégal la Journée du tirailleur.
+- En France, le **monument aux héros de l’Armée noire**, à Reims, et les cimetières militaires rappellent leur sacrifice.
 - Les anciens tirailleurs, comme ceux de Thiaroye, ont transmis à leurs familles une fierté mais aussi une exigence : la reconnaissance et l’égalité.
 :::
 
@@ -144,14 +143,14 @@ Au BFEM, ce sujet permet de croiser l’histoire mondiale (les deux guerres) et 
 :::
 
 :::exemple Application au sujet des tirailleurs
-« Dès 1914, les tirailleurs sénégalais sont engagés sur le front occidental. Ils combattent à **Verdun en 1916** et au **Chemin des Dames en 1917**, où leur courage sous le feu leur vaut plus de 30 000 Médailles militaires. Cette preuve montre que l’effort de guerre de la France reposait aussi sur les soldats d’Afrique. Or, cette participation ne s’est pas traduite par l’égalité : en **1944**, au camp de **Thiaroye**, les tirailleurs doivent se révolter pour obtenir leurs soldes, et la répression fait une trentaine de morts. Ainsi, si les tirailleurs ont servi la France avec fidélité dans les deux guerres, c’est au prix d’un combat pour leur dignité et leurs droits. »
+« Dès 1914, les tirailleurs sénégalais sont engagés sur le front occidental. Ils combattent à **Verdun en 1916** et au **Chemin des Dames en 1917** ; près de 200 000 tirailleurs sont mobilisés pendant la guerre et environ 30 000 y meurent. Cette preuve montre que l’effort de guerre de la France reposait aussi sur les soldats d’Afrique. Or, cette participation ne s’est pas traduite par l’égalité : le **1er décembre 1944**, au camp de **Thiaroye**, des tirailleurs qui réclament leurs soldes sont tués par l’armée coloniale. Ainsi, si les tirailleurs ont servi la France avec fidélité dans les deux guerres, c’est au prix d’un combat pour leur dignité et leurs droits. »
 :::
 
 ## Ce qu’il faut retenir
 
 - Les **tirailleurs sénégalais** sont des soldats recrutés dans toute l’Afrique française (corps structuré dès 1857, tirage au sort en 1912).
-- **1914-1918** : Verdun (1916), la Somme (1916), le Chemin des Dames (1917) ; environ 30 000 morts ; mission de recrutement de **Blaise Diagne** (1918).
-- **1939-1945** : combat en 1940, prisonniers, campagne de Syrie (1941), bascule vers la France libre (1942), **Italie et Monte Cassino (1944)**, libération de la France (1944).
-- **Thiaroye (30 novembre - 2 décembre 1944)** : les tirailleurs réclament leurs soldes, la répression fait une trentaine de morts : symbole de la revendication africaine.
+- **1914-1918** : Verdun (1916), la Somme (1916), le Chemin des Dames (1917) ; près de 200 000 mobilisés, environ 30 000 morts ; mission de recrutement de **Blaise Diagne** (1918).
+- **1939-1945** : combat en 1940, prisonniers et massacres de prisonniers, campagne de Syrie (1941), retour dans le camp allié (1942), **Italie et Monte Cassino (1944)**, débarquement de Provence (1944), puis « blanchiment ».
+- **Thiaroye (1er décembre 1944)** : les tirailleurs qui réclament leurs soldes sont tués par l’armée coloniale (35 morts selon le bilan officiel, sans doute bien plus) : symbole de la revendication africaine.
 - **Méthode du dossier** : problématique → sources variées et datées → analyse → classement (chronologique ou thématique) → rédaction.
 - **Réponse argumentée** : introduction, paragraphes (idée + preuve datée + explication), conclusion.

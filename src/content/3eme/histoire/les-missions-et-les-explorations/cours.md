@@ -63,7 +63,7 @@ Les explorateurs ne marchent pas seuls. Ils sont accompagnés de **guides, inter
 
 :::methode Réussir une question de chronologie
 1. Repère le **nom** de l’explorateur et l’**endroit** visité.
-2. Associe chaque noms à sa date-charnière (1828 Caillié, 1855 chutes Victoria, 1871 Stanley/Livingstone, 1880 Brazza).
+2. Associe chaque nom à sa date-charnière (1828 Caillié, 1855 chutes Victoria, 1871 Stanley/Livingstone, 1880 Brazza).
 3. Classe toujours les dates du plus ancien au plus récent : c’est la forme demandée au BFEM.
 :::
 
@@ -79,15 +79,15 @@ Missionnaire écossais, il explore l’Afrique australe, nomme les chutes Victor
 
 ### Henry Morton Stanley (1841-1904)
 
-Journaliste britannique né en Galles, il retrouve Livingstone en 1871, puis traverse l’Afrique (1874-1877). En 1879, il entre au service du roi des Belges **Léopold II** et construit des stations sur le Congo : son travail sert de base à la création de l’État indépendant du Congo.
+Journaliste né au pays de Galles et naturalisé américain, envoyé par le journal *New York Herald*, il retrouve Livingstone en 1871, puis traverse l’Afrique (1874-1877). En 1879, il entre au service du roi des Belges **Léopold II** et construit des stations sur le Congo : son travail sert de base à la création de l’État indépendant du Congo.
 
 :::remarque Brazza et la France
-Pierre Savorgnan de Brazza, officier français d’origine italienne, remonte l’Ogooué et obtient en 1880 le traité de Makoko : le Congo devient le **Congo français** (actuel République du Congo), sans coup de feu. L’explorateur peut ainsi devenir un agent de la diplomatie coloniale française.
+Pierre Savorgnan de Brazza, officier français d’origine italienne, remonte l’Ogooué et obtient en 1880 le traité de Makoko : la rive droite du Congo devient le **Congo français** (actuelle République du Congo), sans coup de feu. L’explorateur peut ainsi devenir un agent de la diplomatie coloniale française.
 :::
 
 ## Les missionnaires chrétiens
 
-À partir du XIXe siècle, catholiques et protestants envoient des missionnaires en Afrique : Pères blancs de cardinal Lavigerie (fondés en 1868), Spiritans, mission de la Bâle en Casamance, anglicans et missionnaires écossais de l’intérieur du continent.
+À partir du XIXe siècle, catholiques et protestants envoient des missionnaires en Afrique : Pères blancs du cardinal Lavigerie (fondés en 1868), Spiritains (congrégation du Saint-Esprit) et sœurs de Saint-Joseph de Cluny au Sénégal, protestants de la Société des missions évangéliques de Paris (Saint-Louis, 1863), anglicans et missionnaires écossais en Afrique orientale et australe.
 
 :::formule Les quatre rôles des missionnaires
 | Rôle | Exemple |
@@ -99,7 +99,7 @@ Pierre Savorgnan de Brazza, officier français d’origine italienne, remonte l�
 :::
 
 :::exemple Une mission civilisatrice ?
-Un missionnaire écrit au début du XXe siècle : « Nous civilisons par l’école, l’hôpital et la religion. » Les missionnaires fondent les premières écoles de l’intérieur du continent : leurs élèves deviendront les premiers **évolués** des colonies, c’est-à-dire les Africains formés à l’européenne.
+Beaucoup de missionnaires résument leur action en trois lieux : l’école, le dispensaire et l’église. Ils fondent les premières écoles de l’intérieur du continent : leurs élèves deviendront les premiers **évolués** des colonies, c’est-à-dire les Africains formés à l’européenne.
 :::
 
 :::piege Deux visages des missionnaires
@@ -118,7 +118,7 @@ Les explorations préparent directement la conquête de l’Afrique (1880-1900) 
 :::exemple Trois explorations devenues colonies
 - **Stanley + Léopold II** → l’État indépendant du Congo (1885).
 - **Brazza** → le Congo français.
-- **Mission Voulet-Chanoine (1898-1900)**, partie du Sénégal → la conquête du Soudan français et de Tombouctou.
+- **Missions militaires françaises** : conquête du Soudan français (Archinard, années 1880-1890 ; Tombouctou prise en 1894), puis mission Voulet-Chanoine (1898-1900) vers le lac Tchad, tristement célèbre pour ses massacres → l’AOF et le Tchad.
 :::
 
 Ces conquêtes se déroulent après le **congrès de Berlin (1884-1885)**, qui fixe les règles du partage de l’Afrique : c’est le sujet du chapitre suivant.
@@ -128,9 +128,9 @@ Ces conquêtes se déroulent après le **congrès de Berlin (1884-1885)**, qui f
 Le Sénégal tient une place à part dans l’histoire des explorations :
 
 - **René Caillié** se prépare au Sénégal (Saint-Louis) avant de partir du Rio Nunez en 1827 ; le Sénégal est la base de l’exploration du Soudan occidental ;
-- le gouverneur **Faidherbe (1854-1861)** fait du Sénégal la base des expéditions françaises vers l’intérieur (Cayor, Djolof, Saint-Louis) ;
-- les missionnaires spiritans et protestants s’installent au Sénégal et en Casamance dès la seconde moitié du XIXe siècle et y créent les premières écoles ;
-- les missions militaires vers le Soudan (Voulet-Chanoine, 1898-1900) partent du Sénégal : c’est pourquoi la colonie du Sénégal est appelée la **« porte de l’Afrique-Occidentale française »**.
+- le gouverneur **Faidherbe (1854-1861, puis 1863-1865)** fait du Sénégal la base des expéditions françaises vers l’intérieur : il bâtit des forts le long du fleuve (Médine, Podor, Matam), combat El Hadj Omar (siège de Médine, 1857) et attaque le Cayor ;
+- les missionnaires spiritains et protestants s’installent au Sénégal et en Casamance dès la seconde moitié du XIXe siècle et y créent les premières écoles ;
+- les missions militaires vers le Soudan et le lac Tchad débarquent à Dakar ou partent de Saint-Louis et du fleuve Sénégal : la colonie sert de **porte d’entrée** de la conquête de l’Afrique de l’Ouest.
 
 :::methode Analyser un document d’exploration
 1. Identifie le genre (carte, récit d’expédition, gravure, lettre de missionnaire).
@@ -143,6 +143,6 @@ Le Sénégal tient une place à part dans l’histoire des explorations :
 - Les explorations du XIXe siècle ont des causes **économiques, scientifiques, politiques et religieuses**.
 - Quatre progrès les rendent possibles : **vapeur, quinine, armes, instruments de mesure**.
 - Quatre noms à connaître : **Caillié (1828, Tombouctou)**, **Livingstone (Zambezi, chutes Victoria)**, **Stanley (Congo)**, **Brazza (Congo français)**.
-- Les **missionnaires** évangérisent, soignent, éduquent et préparent l’acceptation de la domination coloniale.
+- Les **missionnaires** évangélisent, soignent, éduquent et préparent l’acceptation de la domination coloniale.
 - Les explorations débouchent sur les **« vingt ans de conquêtes » (1880-1900)** : explorer, c’est déjà commencer à coloniser.
 - Le **Sénégal** est le point de départ des expéditions françaises vers l’intérieur du continent.

@@ -9,7 +9,7 @@ objectifs:
 ---
 
 :::remarque À quoi ça sert au BFEM ?
-La dissertation est l’exercice reine de l’épreuve d’histoire du BFEM : il revient presque chaque année, noté sur 4 à 5 points. On n’attend pas un récit : on attend une **démonstration** (analyser le sujet, poser un problème, le résoudre en trois parties). Savoir construire un plan et rédiger une introduction vous fait gagner des points en histoire, en géographie et même en éducation civique.
+La dissertation est l’exercice roi de l’épreuve d’histoire du BFEM : elle revient très souvent, notée sur 4 à 5 points. On n’attend pas un récit : on attend une **démonstration** (analyser le sujet, poser un problème, le résoudre en trois parties). Savoir construire un plan et rédiger une introduction vous fait gagner des points en histoire, en géographie et même en éducation civique.
 :::
 
 ## Qu’est-ce qu’une dissertation historique ?
@@ -48,7 +48,7 @@ Avant d’écrire une seule ligne, **décortique** le sujet. Repère les mots qu
 | « Quelles sont les conséquences… ? » | Décrire des **effets** | Quelles conséquences la 2ᵉ révolution industrielle a-t-elle eues ? |
 | « Comparez… », « D’une part… d’autre part » | **Comparer** deux réalités | Comparez les systèmes coloniaux français et britannique. |
 | « Montrez que… », « Démontrez… » | Prouver une **thèse** | Montrez que le protectionnisme aggrave la crise de 1929. |
-| « Dans quelle mesure… ? » | Nuancer (thèse + limite) | Dans quelle mesure la doctrine du « rêve américain » résiste-t-elle ? |
+| « Dans quelle mesure… ? » | Nuancer (thèse + limite) | Dans quelle mesure la conférence de Berlin (1884-1885) a-t-elle organisé le partage de l’Afrique ? |
 :::
 
 :::piege Le piège de la paraphrase
@@ -90,7 +90,7 @@ La problématique contient déjà la dialectique du plan : rupture (thèse) / co
 :::methode Fabriquer un plan en trois temps
 1. **Thèse** : ta réponse principale, avec deux arguments au moins, chacun illustré par un fait daté.
 2. **Antithèse** : le contre-argument, l’aspect inverse (limites, cas particuliers, continuité).
-3. **Synthèse / bilan** : tu dépasses l’opposition et tu réponds **nuancement** à la question.
+3. **Synthèse / bilan** : tu dépasses l’opposition et tu réponds **de façon nuancée** à la question.
 4. Chaque partie porte un **titre-phrase** qui annonce l’idée, pas un simple mot.
 :::
 
@@ -99,11 +99,11 @@ La problématique contient déjà la dialectique du plan : rupture (thèse) / co
 | --- | --- | --- |
 | Thèse – antithèse – synthèse | Sujet qui appelle le pour et le contre | 1. Oui… 2. Mais… 3. Toutefois, en définitive… |
 | Cause – conséquence – bilan | Sujet sur un événement ou une évolution | 1. Pourquoi ? 2. Qu’a-t-il produit ? 3. Qu’en est-il resté ? |
-| Comparaison en deux temps | Sujet « Comparez… » | 1. Ressemblances et 1ʳᵉ réalité. 2. Différences et 2ᵉ réalité. 3. Ce que la comparaison révèle. |
+| Comparaison | Sujet « Comparez… » | 1. Les ressemblances. 2. Les différences. 3. Ce que la comparaison révèle. |
 :::
 
 :::erreur Les fautes de plan qui coûtent cher
-1. Un plan en **2 parties** (il manque le dépassement) ou en **5 parties** (trop de morceaux, pas de hiérarchie).
+1. Un plan en **5 parties** (trop de morceaux, pas de hiérarchie). Un plan en **2 parties** est parfois accepté (causes puis conséquences), mais il lui manque souvent le bilan qui fait la différence.
 2. Des titres qui **répètent** la question au lieu d’y répondre (« Les causes » au lieu de « Une crise née du libre-échange »).
 3. Des parties qui **se recouvrent** : la même idée dans la thèse et dans l’antithèse.
 4. Un argument **sans preuve** : une affirmation n’est pas démontrée tant qu’elle n’est pas illustrée par un fait daté.
@@ -177,7 +177,7 @@ Ne jamais **introduire un nouvel argument** dans la conclusion : elle ne doit ri
 
 :::methode Réussir sa copie en 5 réflexes
 1. Souligner les mots-clés du sujet, puis écrire le plan **avant** de rédiger.
-2. Négliger l’écriture au profit de la **clarté** de la pensée.
+2. Écrire **lisiblement** et clairement : une copie difficile à lire fait perdre des points.
 3. Structurer : titre de partie, connecteur, fait daté, explication.
 4. Réserver les **dix dernières minutes** à la relecture (orthographe, dates, annexe oubliée).
 5. Terminer quoi qu’il arrive : une conclusion inachevée coûte moins cher qu’une copie coupée.

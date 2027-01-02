@@ -16,14 +16,14 @@ Parmi ces batailles, laquelle les tirailleurs sénégalais ont-ils combattue pen
 
 ## Question
 
-Quelle est la principale revendication des tirailleurs lors de la mutinerie de Thiaroye, du 30 novembre au 2 décembre 1944 ?
+Quelle est la principale revendication des tirailleurs rassemblés au camp de Thiaroye, fin novembre 1944 ?
 
 - [ ] L’indépendance immédiate du Sénégal
 - [ ] Le rapatriement des officiers français
 - [ ] La création de l’Organisation des Nations unies
 - [x] Le paiement de leurs soldes et primes arriérés avant la démobilisation
 
-> Regroupés au camp de Thiaroye près de Dakar en attente de leur démobilisation, les tirailleurs réclament le paiement de leurs soldes. La répression fait une trentaine de morts : l’événement devient un symbole de la revendication africaine pour la dignité et l’égalité.
+> Regroupés au camp de Thiaroye près de Dakar en attente de leur démobilisation, les tirailleurs réclament le paiement de leurs soldes. Le 1er décembre 1944, l’armée tire sur eux (35 morts selon le bilan officiel, sans doute bien plus) : l’événement devient un symbole de la revendication africaine pour la dignité et l’égalité.
 
 ## Question
 
@@ -40,12 +40,12 @@ Dans la méthode de constitution d’un dossier, quelle est la première étape 
 
 Quel événement de 1944 a marqué les tirailleurs sénégalais, peu après la libération ?
 
-- [x] La mutinerie de Thiaroye au camp de Dakar, réprimée dans le sang
+- [x] Le massacre des tirailleurs au camp de Thiaroye, près de Dakar
 - [ ] Le traité de Versailles
 - [ ] Le plan Marshall
 - [ ] La création de l’ONU
 
-> Du 30 novembre au 2 décembre 1944, les tirailleurs de Thiaroye réclament leurs soldes : la répression fait une trentaine de morts. Le traité de Versailles date de 1919, le plan Marshall de 1947 et l’ONU de 1945.
+> Le 1er décembre 1944, l’armée coloniale tire sur les tirailleurs de Thiaroye qui réclamaient leurs soldes. Le traité de Versailles date de 1919, le plan Marshall de 1947 et l’ONU de 1945.
 
 ## Question
 
@@ -128,7 +128,7 @@ Environ combien de tirailleurs sénégalais meurent pendant la Première Guerre 
 
 En août 1944, quel débarquement auquel participent de nombreux tirailleurs contribue à la libération de la France ?
 
-- [ ] Le débarquement de Normandie seul
+- [ ] Le débarquement de Normandie
 - [x] Le débarquement de Provence
 - [ ] Le débarquement d'Indochine
 - [ ] Le débarquement de Dakar
@@ -178,3 +178,47 @@ Dans un dossier, comment analyser un document ?
 - [ ] En donnant son avis personnel.
 
 > Nature, date, auteur, message, intérêt : ces quatre ou cinq points permettent de bien exploiter chaque document.
+
+## Question
+
+Qui a créé le corps des tirailleurs sénégalais en 1857 ?
+
+- [ ] Blaise Diagne
+- [x] Le gouverneur Faidherbe
+- [ ] Le général de Gaulle
+- [ ] Lamine Guèye
+
+> Le corps est créé en 1857 sous le gouverneur Louis Faidherbe, qui mène alors la conquête du Sénégal.
+
+## Question
+
+Qu'appelle-t-on le « blanchiment » de l'armée française à l'automne 1944 ?
+
+- [ ] La fabrication de nouveaux uniformes blancs
+- [x] Le retrait des tirailleurs africains du front, remplacés par des soldats français
+- [ ] La libération des prisonniers africains par les Allemands
+- [ ] L'entrée des tirailleurs dans Paris
+
+> Après le débarquement de Provence, les tirailleurs sont retirés du front et renvoyés vers l'Afrique : ils ne participent pas à la victoire finale qu'ils ont contribué à préparer.
+
+## Question
+
+Que se passe-t-il pour de nombreux tirailleurs faits prisonniers en juin 1940 ?
+
+- [ ] Ils sont immédiatement renvoyés en Afrique.
+- [x] Certains sont massacrés par les soldats allemands à cause de leur couleur de peau ; les autres sont enfermés dans des camps de prisonniers.
+- [ ] Ils rejoignent l'armée allemande.
+- [ ] Ils deviennent tous officiers.
+
+> À Chasselay, près de Lyon, et ailleurs, des tirailleurs capturés sont exécutés : le racisme nazi les vise particulièrement.
+
+## Question
+
+Quelle fédération coloniale rejoint la France libre dès août 1940, grâce notamment au gouverneur du Tchad, Félix Éboué ?
+
+- [ ] L'AOF (Afrique-Occidentale française)
+- [x] L'AEF (Afrique-Équatoriale française)
+- [ ] L'Algérie
+- [ ] L'Indochine
+
+> Le Tchad, puis toute l'AEF, se rallient à de Gaulle dès 1940 ; l'AOF, dirigée depuis Dakar, reste fidèle à Vichy jusqu'en novembre 1942.

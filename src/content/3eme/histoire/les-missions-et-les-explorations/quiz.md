@@ -178,3 +178,47 @@ Quelle est la bonne chaîne qui relie exploration et conquête ?
 - [ ] Mission militaire → carte → exploration → traité
 
 > Les explorateurs cartographient et signent des traités ; les militaires les font ensuite appliquer : le territoire devient une colonie.
+
+## Question
+
+Quel traité Brazza signe-t-il en 1880 avec le roi des Batéké ?
+
+- [ ] Le traité de Berlin
+- [x] Le traité de Makoko
+- [ ] Le traité de Nankin
+- [ ] Le traité de Bissandougou
+
+> Par ce traité, le roi Makoko place son territoire sous protection française : c'est l'origine du Congo français.
+
+## Question
+
+Quel explorateur allemand traverse le Sahel et séjourne à Tombouctou en 1853 ?
+
+- [ ] René Caillié
+- [x] Heinrich Barth
+- [ ] Georg Schweinfurth
+- [ ] Henry Morton Stanley
+
+> Au service de la Grande-Bretagne, Barth voyage de 1850 à 1855 et décrit avec précision les cités et les peuples du Soudan occidental.
+
+## Question
+
+Quel rôle jouent les Africains dans les expéditions des explorateurs ?
+
+- [ ] Aucun : les explorateurs voyagent seuls.
+- [x] Ils servent de guides, d'interprètes, de porteurs et assurent souvent la survie des expéditions.
+- [ ] Ils financent les sociétés de géographie.
+- [ ] Ils dessinent les cartes publiées en Europe.
+
+> Sans leurs connaissances du terrain, des langues et des routes, aucune expédition n'aurait réussi.
+
+## Question
+
+Quel ordre missionnaire le cardinal Lavigerie fonde-t-il en 1868 ?
+
+- [ ] Les Spiritains
+- [x] Les Pères blancs
+- [ ] L'Armée du Salut
+- [ ] La Société de géographie
+
+> Les Pères blancs, ainsi nommés à cause de leur tenue, évangélisent l'Afrique du Nord puis l'Afrique de l'Ouest et des Grands Lacs.

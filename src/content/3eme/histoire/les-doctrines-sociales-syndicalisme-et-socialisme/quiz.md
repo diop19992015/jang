@@ -30,7 +30,7 @@ En quelle année les syndicats sont-ils légalisés en France ?
 Quelle est l’idée centrale du marxisme ?
 
 - [ ] Il faut convaincre un patron généreux d’ouvrir une cité-jardin
-- [x] L’histoire est une lutte de classes entre bourgeoisies et prolétariat
+- [x] L’histoire est une lutte de classes, aujourd’hui entre la bourgeoisie et le prolétariat
 - [ ] L’État doit être dirigé par les savants
 - [ ] Il suffit de supprimer les machines pour rendre le travail à chacun
 
@@ -42,10 +42,10 @@ Quels sont les trois principes de la charte d’Amiens (1906) ?
 
 - [ ] Révolution, diktat, parti unique
 - [ ] Élections, programmes, gouvernement
-- [x] Autonomie, action directe, indépendance politique
+- [x] Indépendance envers les partis, action directe, double tâche (revendications et grève générale)
 - [ ] Protection sociale, retraite, congés payés
 
-> La charte d’Amiens affirme que le syndicat est autonome, agit par l’action directe et reste indépendant des partis. La protection sociale et les retraites sont des conquêtes législatives, pas des principes syndicaux.
+> La charte d’Amiens affirme que le syndicat reste indépendant des partis, agit par l’action directe et mène une double tâche : améliorations immédiates et émancipation par la grève générale. La protection sociale et les retraites sont des conquêtes législatives, pas des principes syndicaux.
 
 ## Question
 
@@ -56,7 +56,7 @@ Que décide la loi Le Chapelier en 1791 ?
 - [ ] Elle crée la CGT.
 - [ ] Elle instaure la journée de huit heures.
 
-> La loi Le Chapelier interdit les groupements ouvriers en France ; elle ne sera abrogée qu'avec la loi de 1884.
+> La loi Le Chapelier interdit les groupements ouvriers en France ; le droit de grève est reconnu en 1864 et la loi est abrogée en 1884.
 
 ## Question
 
@@ -178,3 +178,47 @@ Quelle grève sénégalaise illustre la force du syndicalisme dans les colonies 
 - [ ] La grève des mineurs de Lens
 
 > Pendant plus de cinq mois, les cheminots africains luttent pour l'égalité avec les cheminots européens et obtiennent des avancées.
+
+## Question
+
+Quel penseur anarchiste écrit en 1840 : « La propriété, c'est le vol » ?
+
+- [ ] Karl Marx
+- [x] Pierre-Joseph Proudhon
+- [ ] Robert Owen
+- [ ] Jean Jaurès
+
+> Proudhon critique la propriété qui permet de vivre du travail des autres ; les anarchistes refusent aussi l'État.
+
+## Question
+
+Qu'est-ce que la « plus-value » selon Marx ?
+
+- [ ] Une taxe payée par les ouvriers à l'État
+- [x] La valeur produite par l'ouvrier au-delà de son salaire, que garde le patron
+- [ ] Une prime accordée aux meilleurs ouvriers
+- [ ] L'augmentation du prix des actions en bourse
+
+> Pour Marx, cette part non payée du travail est la source du profit capitaliste : c'est le cœur de l'exploitation.
+
+## Question
+
+Quel dirigeant socialiste français, réformiste et pacifiste, est assassiné le 31 juillet 1914 ?
+
+- [ ] Jules Guesde
+- [x] Jean Jaurès
+- [ ] Léon Blum
+- [ ] Pierre-Joseph Proudhon
+
+> Fondateur du journal L'Humanité et figure de la SFIO, Jaurès voulait empêcher la guerre : il est tué trois jours avant l'entrée de la France dans le conflit.
+
+## Question
+
+Comment Bismarck répond-il à la montée du socialisme en Allemagne ?
+
+- [ ] Il nomme des socialistes au gouvernement.
+- [x] Il interdit les organisations socialistes (1878-1890) tout en créant les premières assurances sociales.
+- [ ] Il autorise la grève générale.
+- [ ] Il rejoint l'Internationale.
+
+> Bismarck combine la répression et les réformes (maladie 1883, accidents 1884, vieillesse 1889) pour détacher les ouvriers du socialisme.

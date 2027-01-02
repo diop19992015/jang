@@ -14,8 +14,8 @@
 | 1862 | Traité de Saïgon : Cochinchine | France |
 | 1863 | Cambodge protectorat | France |
 | 1867 | Vente de l'Alaska aux États-Unis | Russie |
-| 1860-1880 | Conquête de l'Asie centrale | Russie |
-| 1876 | Victoria impératrice d'Inde | Grande-Bretagne |
+| 1860-1885 | Conquête de l'Asie centrale | Russie |
+| 1876 | Victoria impératrice des Indes | Grande-Bretagne |
 | 1883-1884 | Annam et Tonkin protectorats | France |
 | 1884-1885 | Guerre sino-française | France en Indochine |
 | 1887 | Indochine française | France |
@@ -31,7 +31,7 @@
 - **Causes économiques** : marchés, matières premières (coton, riz, caoutchouc, thé), capitaux.
 - **Causes stratégiques** : routes vers l'Inde et la Chine, ports, prestige des nations.
 - **Causes politiques** : rivalités européennes, « partage » d'un monde jugé disponible.
-- **Conséquences** : perte de souveraineté (Inde, Indochine), traités inégaux (Chine), déclin des empires (Ming/Qing, moghol), résistances armées.
+- **Conséquences** : perte de souveraineté (Inde, Indochine), traités inégaux (Chine), déclin des vieux empires (Qing en Chine, Moghol en Inde), résistances armées.
 :::
 
 :::formule L'avancée russe en Sibérie
@@ -62,7 +62,7 @@ Quelle que soit la forme, le but est le même : obtenir des **marchés**, des **
 | --- | --- |
 | Compagnie anglaise des Indes | conquête commerciale puis politique de l'Inde (1600-1858) |
 | Clive | vainqueur de Plassey (1757) |
-| Victoria | impératrice d'Inde (1876) |
+| Victoria | impératrice des Indes (1876) |
 | Napoléon III | expéditions de 1858-1860 en Chine et en Indochine |
 | Yermak | chef cosaque, conquête de la Sibérie (1581) |
 | Nicolas II | tsar, guerre perdue contre le Japon (1904-1905) |

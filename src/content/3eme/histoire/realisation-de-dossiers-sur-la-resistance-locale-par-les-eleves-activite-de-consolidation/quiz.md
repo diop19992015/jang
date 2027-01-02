@@ -27,14 +27,14 @@ Un discours prononcé par Lat Dior en 1880 est une source :
 
 ## Question
 
-Dans quel ordre classer ces documents : « capture de Samory Touré (1898) », « mort de Maba Diakhou Bâ (1867) », « résistance de Lat Dior (1859) » ?
+Dans quel ordre classer ces documents : « capture de Samory Touré (1898) », « mort de Maba Diakhou Bâ (1867) », « résistance de Lat Dior (1862) » ?
 
-- [ ] 1898 → 1867 → 1859
-- [x] 1859 → 1867 → 1898
-- [ ] 1867 → 1859 → 1898
-- [ ] 1859 → 1898 → 1867
+- [ ] 1898 → 1867 → 1862
+- [x] 1862 → 1867 → 1898
+- [ ] 1867 → 1862 → 1898
+- [ ] 1862 → 1898 → 1867
 
-> Le classement chronologique va de la date la plus ancienne à la plus récente : 1859 (Lat Dior), puis 1867 (Maba Diakhou Bâ), puis 1898 (Samory Touré).
+> Le classement chronologique va de la date la plus ancienne à la plus récente : 1862 (Lat Dior devient damel), puis 1867 (Maba Diakhou Bâ), puis 1898 (Samory Touré).
 
 ## Question
 
@@ -45,7 +45,7 @@ Qui est mort en captivité le 2 juin 1900 ?
 - [ ] El Hadj Omar Tall
 - [x] Samory Touré
 
-> Samory Touré, capturé par les Français en 1898 après quarante ans de lutte, meurt en captivité au Sénégal le 2 juin 1900. Lat Dior meurt en 1886 au combat, Maba Diakhou Bâ en 1867.
+> Samory Touré, capturé par les Français en 1898 après près de seize ans de lutte, meurt en captivité au Gabon le 2 juin 1900. Lat Dior meurt en 1886 au combat, Maba Diakhou Bâ en 1867.
 
 ## Question
 
@@ -97,7 +97,7 @@ Quel sujet de dossier est le mieux formulé ?
 
 - [ ] « La colonisation en Afrique »
 - [ ] « L'histoire du monde »
-- [x] « La résistance de Lat Dior au Cayor (1861-1886) »
+- [x] « La résistance de Lat Dior au Cayor (1862-1886) »
 - [ ] « Les rois »
 
 > Un bon sujet précise un acteur, un lieu et une période : il permet de trouver des documents adaptés.
@@ -178,3 +178,47 @@ Pourquoi est-il utile de varier la nature des documents (textes, images, cartes)
 - [ ] Pour éviter de rédiger.
 
 > Croiser des documents de natures différentes rend l'analyse plus solide.
+
+## Question
+
+Quelle source permet de connaître le point de vue des populations africaines sur la résistance ?
+
+- [ ] Uniquement les rapports des officiers français
+- [x] La tradition orale transmise par les griots, à confronter aux écrits
+- [ ] Les cartes de l'état-major français
+- [ ] Les journaux parisiens seulement
+
+> Les récits des griots gardent la mémoire des résistants ; comme toute source, ils doivent être critiqués et croisés avec d'autres documents.
+
+## Question
+
+Où un élève sénégalais peut-il consulter des documents originaux de l'époque coloniale ?
+
+- [ ] Dans un roman récent
+- [x] Aux Archives nationales du Sénégal
+- [ ] Dans un dictionnaire de langue
+- [ ] Sur un réseau social sans auteur identifié
+
+> Les archives conservent des sources primaires : rapports, correspondances, journaux de l'époque.
+
+## Question
+
+Combien de temps dure environ la guerre de Samory Touré contre les Français ?
+
+- [ ] Quatre ans
+- [x] Près de seize ans (1882-1898)
+- [ ] Quarante ans
+- [ ] Cent ans
+
+> Samory combat les Français de 1882 à sa capture en septembre 1898, puis il est déporté au Gabon.
+
+## Question
+
+Une gravure de 1925 représentant la mort de Lat Dior (1886) : quelle date utilise-t-on pour la classer dans le dossier ?
+
+- [ ] 1886, la date des faits
+- [x] 1925, sa date de production
+- [ ] La date du jour
+- [ ] Aucune, une image ne se classe pas
+
+> On classe les documents selon leur date de production ; la date des faits sert à situer ce qu'ils racontent.

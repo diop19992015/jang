@@ -45,7 +45,7 @@ Quel exemple caractérise le système français en Afrique de l’Ouest ?
 - [ ] L’émirat de Sokoto sous un résident britannique
 - [ ] Le Kenya, colonie de peuplement
 
-> L’AOF (1895), fédération de huit colonies dirigée depuis Dakar (1902), est le parfait exemple du modèle français : administration directe, gouverneur général, code de l’indigénat. Le Nigeria et l’émirat de Sokoto illustrent le modèle britannique, le Kenya la colonie de peuplement.
+> L’AOF (1895), fédération (de huit colonies à partir des années 1920) dirigée depuis Dakar (1902), est le parfait exemple du modèle français : administration directe, gouverneur général, code de l’indigénat. Le Nigeria et l’émirat de Sokoto illustrent le modèle britannique, le Kenya la colonie de peuplement.
 
 ## Question
 
@@ -82,7 +82,7 @@ Qu'est-ce que le Code de l'indigénat ?
 
 ## Question
 
-Qui est le premier Africain élu député au Parlement français, en 1914 ?
+Qui est le premier Africain noir élu député au Parlement français, en 1914 ?
 
 - [ ] Lamine Guèye
 - [ ] Léopold Sédar Senghor
@@ -111,7 +111,7 @@ Combien de colonies regroupe l'AOF ?
 - [x] Huit
 - [ ] Douze
 
-> Sénégal, Mauritanie, Soudan, Guinée, Côte d'Ivoire, Haute-Volta, Niger et Dahomey forment l'AOF.
+> À partir des années 1920, le Sénégal, la Mauritanie, le Soudan, la Guinée, la Côte d'Ivoire, la Haute-Volta, le Niger et le Dahomey forment l'AOF.
 
 ## Question
 
@@ -133,7 +133,7 @@ Quelle école de l'AOF forme les instituteurs et les cadres africains à partir 
 - [ ] L'école de Saint-Cyr
 - [ ] La Sorbonne
 
-> L'école normale William Ponty forme une élite africaine, dont de nombreux futurs dirigeants des indépendances.
+> Fondée en 1903 à Saint-Louis et installée à Gorée en 1913, l'école normale William Ponty forme une élite africaine, dont de nombreux futurs dirigeants des indépendances.
 
 ## Question
 
@@ -178,3 +178,47 @@ Dans quelles colonies britanniques l'administration est-elle plutôt directe, av
 - [ ] Dans aucune colonie
 
 > Là où des colons européens s'installent (Kenya, Rhodésie, Afrique du Sud), les terres sont confisquées et le pouvoir est exercé directement.
+
+## Question
+
+Qu'est-ce qu'un « cercle » dans l'administration coloniale française ?
+
+- [ ] Une école coranique
+- [x] Une circonscription administrative dirigée par un administrateur français
+- [ ] Une réunion des chefs traditionnels
+- [ ] Un tribunal britannique
+
+> Le commandant de cercle lève l'impôt, rend la justice de l'indigénat et contrôle les chefs de canton et de village.
+
+## Question
+
+Quelle doctrine française, au début du XXe siècle, remplace en partie l'assimilation ?
+
+- [ ] L'indirect rule
+- [x] L'association
+- [ ] L'apartheid
+- [ ] Le double mandat
+
+> L'association prétend respecter davantage les coutumes locales, sans vouloir faire des colonisés des Français ; la domination reste la même.
+
+## Question
+
+Que signifie le « double mandat » défendu par Lord Lugard ?
+
+- [ ] Donner deux députés à chaque colonie
+- [x] La colonisation profiterait à la fois aux colonisés et à l'Europe
+- [ ] Partager chaque colonie entre deux puissances
+- [ ] Élire deux chefs par village
+
+> Lugard présente la colonisation comme un devoir envers les Africains et une source de richesses pour l'Europe : c'est une justification de la domination.
+
+## Question
+
+Quelle loi de 1946 supprime le travail forcé dans les colonies françaises ?
+
+- [ ] La loi Diagne
+- [ ] La loi-cadre Defferre
+- [x] La loi Houphouët-Boigny
+- [ ] La loi Lamine Guèye
+
+> Votée le 11 avril 1946 à l'initiative du député ivoirien Félix Houphouët-Boigny ; la loi Lamine Guèye (mai 1946) donne, elle, la citoyenneté.

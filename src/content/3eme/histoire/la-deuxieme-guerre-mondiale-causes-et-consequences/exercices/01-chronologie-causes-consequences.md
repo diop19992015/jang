@@ -16,7 +16,7 @@ Remets les événements suivants dans l’ordre, du plus ancien au plus récent 
 
 - a) Débarquement de Normandie ;
 - b) Traité de Versailles ;
-- c) Invention de la Pologne par l’Allemagne ;
+- c) Invasion de la Pologne par l’Allemagne ;
 - d) Accord de Munich ;
 - e) Bombes atomiques sur Hiroshima et Nagasaki ;
 - f) Arrivée d’Hitler au pouvoir.
@@ -30,7 +30,7 @@ Complète le tableau des conséquences :
 | Humain | Environ ______ de morts dans le monde ; ______ de Juifs assassinés (Shoah) |
 | Politique | Organisation créée en 1945 pour la paix : ______ |
 | Afrique / Sénégal | Conférence des gouverneurs coloniaux en 1944 : ______ |
-| Afrique / Sénégal | Camp de Dakar où les tirailleurs se révoltent en 1944 : ______ |
+| Afrique / Sénégal | Camp près de Dakar où des tirailleurs qui réclamaient leurs soldes sont massacrés en 1944 : ______ |
 
 **Exercice 3. Répondre en une phrase complète** (2 points).
 
@@ -43,7 +43,7 @@ Pourquoi dit-on que l’accord de Munich (1938) a favorisé le déclenchement de
 1. b) **Traité de Versailles** — 28 juin 1919.
 2. f) **Arrivée d’Hitler au pouvoir** — 30 janvier 1933.
 3. d) **Accord de Munich** — 29-30 septembre 1938.
-4. c) **Invasion de la Pologne** — 1er septembre 1939 (attention : on écrit bien « invasion » et non « invention »).
+4. c) **Invasion de la Pologne** — 1er septembre 1939.
 5. a) **Débarquement de Normandie** — 6 juin 1944.
 6. e) **Bombes atomiques sur Hiroshima et Nagasaki** — 6 et 9 août 1945.
 
@@ -52,7 +52,7 @@ Pourquoi dit-on que l’accord de Munich (1938) a favorisé le déclenchement de
 - Humain : environ **60 millions** de morts dans le monde ; **6 millions** de Juifs assassinés (Shoah).
 - Politique : l’**ONU** (Organisation des Nations unies), créée le 26 juin 1945, en vigueur le 24 octobre 1945.
 - Afrique / Sénégal : la **Conférence de Brazzaville** (janvier-février 1944).
-- Afrique / Sénégal : le camp de **Thiaroye** (Dakar), où éclate la mutinerie des tirailleurs du 30 novembre au 2 décembre 1944.
+- Afrique / Sénégal : le camp de **Thiaroye**, près de Dakar, où des tirailleurs sont mitraillés le 1er décembre 1944.
 
 **Exercice 3 — Réponse attendue :**
 

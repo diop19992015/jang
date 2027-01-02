@@ -10,7 +10,7 @@ indices:
 
 ## Énoncé
 
-Sujet tiré d’un sujet de BFEM d’histoire.
+Sujet de type BFEM d’histoire.
 
 **Partie A. Dissertation historique** (5 points)
 
@@ -20,11 +20,11 @@ Traitez le sujet suivant en vous aidant de vos connaissances :
 
 **Partie B. Analyse de documents** (3 points)
 
-Document 1 — « En 1900, l’Allemagne produit 7,4 millions de tonnes d’acier contre 4,5 millions pour le Royaume-Uni. Les États-Unis en produisent 10 millions. Vers 1913, l’acier allemand égale l’acier britannique doublé. »
-(D’après J. M. Keynes, *Les conséquences économiques de la paix*, 1919.)
+Document 1 — « En 1900, l’Allemagne produit environ 6,5 millions de tonnes d’acier contre 5 millions pour le Royaume-Uni ; les États-Unis en produisent 10 millions. En 1913, l’Allemagne en produit plus du double du Royaume-Uni (environ 17 millions de tonnes contre 8) et les États-Unis environ 31 millions. »
+(Texte composé pour l’exercice, d’après les statistiques de l’époque.)
 
-Document 2 — « Le pétrole de Spindletop (Texas, 1901) couvre en quelques mois la moitié de la production mondiale. L’essence, produit jadis délaissé, devient la denrée la plus recherchée : elle alimente automobiles, camions et, bientôt, avions. »
-(D’après un manuel d’histoire américaine.)
+Document 2 — « Le jaillissement du puits de Spindletop (Texas, 1901) lance l’essor pétrolier du Texas. L’essence, produit jadis délaissé, devient la denrée la plus recherchée : elle alimente automobiles, camions et, bientôt, avions. »
+(Texte composé pour l’exercice.)
 
 1. D’après le document 1, quels deux pays dépassent le Royaume-Uni dans la production d’acier ? Quelle conséquence politique peut-on en tirer ? (1,5 pt)
 2. D’après le document 2, quelle source d’énergie nouvelle est mise en valeur et quel usage prioritaire lui est donné ? (1,5 pt)
@@ -43,14 +43,14 @@ Introduction (rédigée) : l’industrialisation débute en Angleterre vers 1760
 
 Plan démonstratif (exemple attendu) :
 
-1. **Une rupture énergétique et technique** (TH)
-   - La vapeur et le charbon cèdent la place à l’électricité (Gramme 1870, Edison 1879) et au pétrole (Spindletop 1901).
+1. **Une rupture énergétique et technique** (thèse)
+   - À côté de la vapeur et du charbon, qui restent dominants, apparaissent l’électricité (Gramme 1870, Edison 1879) et au pétrole (Spindletop 1901).
    - Nouveaux matériaux : l’acier remplace le fer (Bessemer 1856, Martin-Siemens 1864), la chimie de synthèse apparaît (dynamite 1867).
    - Nouvelles machines : automobile (Benz 1885), avion (Wright 1903).
-2. **Un monde rétréci : nouveaux transports et communications** (TH)
+2. **Un monde rétréci : nouveaux transports et communications** (thèse, suite)
    - Télégraphe (1837), téléphone (1876), sans fil (1895), cinéma (1895) : l’information circule à la vitesse de l’électricité.
    - Chemins de fer, paquebots (Titanic 1912), canaux de Suez (1869) et Panama (1914) : première mondialisation.
-3. **Une rupture aux conséquences sociales et politiques inégales** (TD)
+3. **Une rupture à nuancer : des continuités réelles** (antithèse, puis bilan)
    - Tout vient de la première révolution : capitalisme, concentration, misère ouvrière existaient déjà — la continuité est réelle.
    - Mais l’écart se creuse : Allemagne et États-Unis dépassent l’Angleterre, naissance d’une société de consommation (automobile), nouveaux monopoles (Standard Oil).
    - Bilan : rupture par l’ampleur et la vitesse, continuité par les logiques économiques.

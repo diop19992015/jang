@@ -49,7 +49,7 @@ Sur les 29 pays, seulement **6 sont africains** (Côte-de-l’Or, Éthiopie, Lib
 | --- | --- |
 | Guerre froide et pression des deux blocs | Volonté de ne choisir aucun camp : le **non-alignement** |
 | Début des indépendances (Inde 1947, Asie 1950s) | Les nouveaux États veulent accélérer la libération des autres colonies |
-| Bandoeng (1955) | Condensation du colonialisme, prise de parole du Tiers-monde |
+| Bandoeng (1955) | Condamnation du colonialisme, prise de parole du Tiers-monde |
 | Bandoeng (1955) | Conférence de Brioni (1956) puis mouvement des non-alignés (1961) |
 | Revendications du Tiers-monde à l’ONU | Condamnation de plus en plus forte de la colonisation |
 | Besoin de développement | Revendication d’une coopération économique et d’un commerce plus juste |
@@ -68,7 +68,7 @@ Sur les 29 pays, seulement **6 sont africains** (Côte-de-l’Or, Éthiopie, Lib
 | **Alfred Sauvy** | France | Invente l’expression « Tiers-monde » (1952) |
 | **Kwame Nkrumah** | Ghana | Indépendance du Ghana (1957), panafricanisme |
 | **Sékou Touré** | Guinée | « Non » au référendum de 1958, indépendance |
-| **Léopold Sédar Senghor** | Sénégal | Salue Bandoeng (1955) comme une « levée d’écrou », artisan de l’unité africaine |
+| **Léopold Sédar Senghor** | Sénégal | Premier président du Sénégal (1960), artisan de la Fédération du Mali et de l’unité africaine |
 :::
 
 ## Les textes à citer
@@ -78,7 +78,7 @@ Sur les 29 pays, seulement **6 sont africains** (Côte-de-l’Or, Éthiopie, Lib
 | --- | --- | --- |
 | Charte de l’ONU | 26 juin 1945 | Droit des peuples à disposer d’eux-mêmes |
 | Cinq principes de coexistence pacifique | 1953 | Respect mutuel, non-ingérence, non-agression |
-| Communiqué de Bandoeng | 24 avril 1955 | Condensation du colonialisme, égalité des nations |
+| Communiqué de Bandoeng | 24 avril 1955 | Condamnation du colonialisme, égalité des nations |
 | Dix principes de Bandoeng | 1955 | Non-ingérence, règlement pacifique des conflits |
 | Charte de l’OUA | 25 mai 1963 | Soutien à la libération des territoires coloniaux |
 :::
@@ -97,5 +97,5 @@ Sur les 29 pays, seulement **6 sont africains** (Côte-de-l’Or, Éthiopie, Lib
 :::
 
 :::remarque Comment utiliser ce tableau
-Dans une question de cours, appelle-toi sur trois lignes de la chronologie maximum (par exemple : Bandoeng 1955 → Brioni 1956 → Belgrade 1961) : une chronologie courte mais exacte vaut mieux qu’une liste de dates confondues.
+Dans une question de cours, appuie-toi sur trois lignes de la chronologie au maximum (par exemple : Bandoeng 1955 → Brioni 1956 → Belgrade 1961) : une chronologie courte mais exacte vaut mieux qu’une liste de dates confondues.
 :::

@@ -36,7 +36,7 @@ Justification : l’Inde, le Ghana, la Guinée et le Sénégal ont obtenu leur i
 
 1. Deux causes au choix parmi : les effets de la Seconde Guerre mondiale (métropoles affaiblies, idéaux de liberté) ; la Charte de l’ONU du 26 juin 1945 (droit des peuples à disposer d’eux-mêmes) ; l’essor des nationalismes et des partis (congrès de Manchester, 1945) ; l’action des tirailleurs et des travailleurs (Thiaroye 1944, grèves de 1947-1948).
 2. Deux dates au choix parmi : 1er novembre 1954 (début de l’insurrection du FLN), 1957 (bataille d’Alger), 18 mars 1962 (accords d’Évian), 5 juillet 1962 (indépendance de l’Algérie).
-3. Le Ghana devient indépendant le **6 mars 1957** sous la direction de **Kwame Nkrumah** : c’est le premier pays d’Afrique noire indépendant.
+3. Le Ghana devient indépendant le **6 mars 1957** sous la direction de **Kwame Nkrumah** : c’est la première colonie d’Afrique noire britannique à devenir indépendante.
 
 :::remarque Vérification
 Si tu as placé l’Algérie dans la voie pacifique parce que « c’est la France », relis la chronologie : huit ans de combat (1954-1962) = lutte armée. Le critère n’est pas le pays colonisateur, c’est le **mode d’obtention** de l’indépendance.

@@ -12,7 +12,7 @@ Quelle loi de 1946 donne la citoyenneté française à tous les habitants des co
 - [ ] La loi-cadre Defferre
 - [ ] La Constitution du 26 août 1960
 
-> La loi du 7 mai 1946, présentée par le député sénégalais Lamine Guèye, accorde la citoyenneté à tous les habitants des colonies et met fin au double collège. La loi Houphouët-Boigny (11 avril 1946) abolit le travail forcé, la loi-cadre est de 1956.
+> La loi du 7 mai 1946, présentée par le député sénégalais Lamine Guèye, accorde la citoyenneté à tous les habitants des colonies ; le double collège électoral ne disparaît qu’avec la loi-cadre de 1956. La loi Houphouët-Boigny (11 avril 1946) abolit le travail forcé, la loi-cadre est de 1956.
 
 ## Question
 
@@ -122,7 +122,7 @@ Que se passe-t-il le 20 août 1960 ?
 - [x] L'éclatement de la Fédération du Mali : le Sénégal devient indépendant seul.
 - [ ] L'arrestation de Mamadou Dia.
 
-> Des désaccords entre dirigeants sénégalais et soudanais provoquent la rupture de la Fédération.
+> Les dirigeants sénégalais et soudanais s'opposent sur l'organisation de la Fédération et l'élection de son président : le Sénégal proclame son indépendance dans la nuit du 19 au 20 août 1960.
 
 ## Question
 
@@ -178,3 +178,47 @@ Que réclame le PAI de Majhemout Diop ?
 - [ ] Le retour de la Fédération du Mali.
 
 > Fondé en 1957, le PAI, d'inspiration marxiste, appelle à voter « non » en 1958 et réclame l'indépendance tout de suite.
+
+## Question
+
+Quelle grève de 1947-1948, racontée par Sembène Ousmane dans « Les Bouts de bois de Dieu », réclame « à travail égal, salaire égal » ?
+
+- [ ] La grève des dockers de Marseille
+- [x] La grève des cheminots du Dakar-Niger
+- [ ] La grève des mineurs de Taïba
+- [ ] La grève des étudiants de Dakar
+
+> D'octobre 1947 à mars 1948, les cheminots africains obtiennent en grande partie l'égalité avec leurs collègues européens.
+
+## Question
+
+Qu'était le code de l'indigénat, aboli en 1946 ?
+
+- [ ] Une loi accordant la citoyenneté à tous les Africains
+- [x] Un ensemble de règles répressives imposées aux « sujets » des colonies (sanctions sans jugement, travail forcé)
+- [ ] La constitution de la Fédération du Mali
+- [ ] Un code du travail favorable aux ouvriers
+
+> L'administrateur pouvait punir sans procès les « indigènes » ; seuls les originaires des Quatre Communes, citoyens, y échappaient.
+
+## Question
+
+Qui préside le gouvernement de la Fédération du Mali en 1959-1960 ?
+
+- [ ] Léopold Sédar Senghor
+- [ ] Mamadou Dia
+- [x] Modibo Keïta
+- [ ] Sékou Touré
+
+> Le Soudanais Modibo Keïta préside le gouvernement fédéral ; Mamadou Dia en est le vice-président et Senghor préside l'Assemblée fédérale.
+
+## Question
+
+Quelle ville remplace Saint-Louis comme capitale du Sénégal à la fin des années 1950 ?
+
+- [ ] Thiès
+- [ ] Kaolack
+- [x] Dakar
+- [ ] Ziguinchor
+
+> Capitale de l'AOF depuis 1902, Dakar devient aussi la capitale du Sénégal en 1958.

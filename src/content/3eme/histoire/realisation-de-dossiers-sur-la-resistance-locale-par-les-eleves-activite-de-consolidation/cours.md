@@ -39,7 +39,7 @@ Un **dossier historique** est un ensemble de **documents** (textes, images, cart
 :::
 
 :::piege Sujet trop large
-« La colonisation en Afrique » est trop vauge : trop de documents, impossible de bien traiter le sujet. Préfère : « La résistance de Lat Dior dans le Cayor (1859-1886) ». Un sujet trop large est la première cause de mauvaise note.
+« La colonisation en Afrique » est trop vague : trop de documents, impossible de bien traiter le sujet. Préfère : « La résistance de Lat Dior dans le Cayor (1862-1886) ». Un sujet trop large est la première cause de mauvaise note.
 :::
 
 ## Étape 2 : chercher les documents (la recherche documentaire)
@@ -54,7 +54,7 @@ Un **dossier historique** est un ensemble de **documents** (textes, images, cart
 2. Des **ouvrages et encyclopédies** : dictionnaires historiques, vies de personnages.
 3. Les **archives** : Archives nationales du Sénégal, bibliothèques, musées (par exemple le musée historique de Gorée).
 4. La **presse** : journaux anciens et actuels (archives numérisées).
-5. Les **témoignages** : récits oraux des anciens, récits de voyageurs.
+5. Les **témoignages** : récits oraux des anciens, **tradition orale** des griots (à confronter aux écrits), récits de voyageurs.
 6. **Internet** : sites institutionnels, fonds numérisés, Wikipédia **pour s'orienter seulement** (à vérifier ailleurs).
 :::
 
@@ -79,10 +79,10 @@ Toujours se demander : **qui** a écrit ? **Quand** ? **Où** ? Dans quel **but*
 :::exemple Tableau de classement chronologique
 | Date | Document | Acteur |
 | --- | --- | --- |
-| 1854 | Arrivée du général Faidherbe à Saint-Louis | France |
+| 1854 | Faidherbe devient gouverneur du Sénégal à Saint-Louis | France |
 | 1861 | Maba Diakhou Bâ combat dans le Rip | Rip |
 | 1886 | Mort de Lat Dior au Cayor | Cayor |
-| 1898 | Capturation de Samory Touré | Empire wassoulou |
+| 1898 | Capture de Samory Touré | Empire wassoulou |
 :::
 
 ## Étape 4 : rédiger le dossier
@@ -112,31 +112,38 @@ Au XIXᵉ siècle, la France pousse ses comptoirs du Sénégal vers l'intérieur
 
 ### Les grands acteurs de la résistance
 
-- **Lat Dior (Latyr Dior)**, damel (roi) du Cayor : il s'oppose à l'avancée française et aux voies de fer qui coupent son royaume, s'allie à Maba Diakhou Bâ, est exilé puis revient ; il est **tué le 27 octobre 1886 à Dékhelé** en combattant les troupes françaises.
-- **Maba Diakhou Bâ**, imam peul de Nioro du Rip : il mène une résistance religieuse et militaire dans le Rip, s'allie avec Lat Dior ; il est **tué en juillet 1867** au cours d'un affrontement.
-- **Samory Touré** : il fonde l'Empire **wassoulou** (Guinée, Mali, Côte d'Ivoire actuels) et lutte pendant **quarante ans** contre les Français ; **capturé en 1898**, il meurt **en captivité le 2 juin 1900** au Sénégal.
-- À titre de rappel : **El Hadj Omar Tall** (1797-1864), fondateur du royaume toucouleur, mort à Bandiagara en 1864, est une autre grande figure de la résistance de la région.
+- **Lat Dior** (Lat Dior Ngoné Latyr Diop), damel (roi) du Cayor : il s'oppose à l'avancée française et au chemin de fer Dakar–Saint-Louis qui traverse son royaume, s'allie à Maba Diakhou Bâ, est chassé du trône puis revient ; il est **tué le 27 octobre 1886 à Dékhelé** en combattant les troupes françaises.
+- **Maba Diakhou Bâ**, imam de Nioro du Rip : il mène une résistance religieuse et militaire dans le Rip et le Saloum, s'allie avec Lat Dior ; il est **tué le 18 juillet 1867 à Somb**, face à l'armée du roi du Sine.
+- **Samory Touré** : il fonde l'Empire **wassoulou** (Guinée, Mali, Côte d'Ivoire actuels) et lutte pendant **près de seize ans** (1882-1898) contre les Français ; **capturé en 1898**, il meurt **en captivité au Gabon le 2 juin 1900**.
+- À titre de rappel : **El Hadj Omar Tall** (vers 1796-1864), fondateur de l'empire toucouleur, mort près de Bandiagara en 1864, est une autre grande figure de la résistance de la région.
+
+:::remarque D'autres sujets de dossier possibles
+- **Alboury Ndiaye**, dernier bourba du Djolof (exil en 1890).
+- **Cheikh Ahmadou Bamba** et sa résistance pacifique (exil au Gabon, 1895-1902).
+- **Aline Sitoé Diatta** et le refus des réquisitions en Casamance (1942-1943).
+Pour chacun, cherche au moins une source primaire (rapport, photographie, lettre) et une source secondaire (manuel, livre d'historien).
+:::
 
 :::formule Chronologie de la résistance locale (repères)
 | Date | Événement |
 | --- | --- |
-| 1854 | Début de l'expansion française au Sénégal (général Faidherbe) |
-| 1859 | Début de la résistance de Lat Dior dans le Cayor |
+| 1854 | Début de l'expansion française au Sénégal (gouverneur Faidherbe) |
+| 1862 | Lat Dior devient damel du Cayor |
 | 1861 | Maba Diakhou Bâ impose sa loi dans le Rip |
 | 1864 | Mort d'El Hadj Omar Tall à Bandiagara |
-| 1867 | Tué en juillet : Maba Diakhou Bâ |
+| 1867 | Tué le 18 juillet à Somb : Maba Diakhou Bâ |
 | 1886 | Tué le 27 octobre à Dékhelé : Lat Dior |
-| 1898 | Capturation de Samory Touré |
-| 1900 | Mort de Samory Touré en captivité (2 juin) |
+| 1898 | Capture de Samory Touré |
+| 1900 | Mort de Samory Touré en captivité au Gabon (2 juin) |
 :::
 
 :::exemple Fiche documentaire type : Lat Dior
-- **Nom** : Latyr Dior, dit Lat Dior.
+- **Nom** : Lat Dior Ngoné Latyr Diop, dit Lat Dior.
 - **Fonction** : damel (souverain) du Cayor.
-- **Période** : résistance de 1859 à 1886.
-- **Faits** : il s'oppose à la France, s'allie à Maba Diakhou Bâ, subit l'exil, reprend le pouvoir, meurt au combat à Dékhelé le 27 octobre 1886.
+- **Période** : résistance de 1862 à 1886.
+- **Faits** : il s'oppose à la France, s'allie à Maba Diakhou Bâ, perd puis reprend le pouvoir (1871), refuse le chemin de fer, est destitué en 1882 et meurt au combat à Dékhelé le 27 octobre 1886.
 - **Document associé** : portrait de Lat Dior, extrait d'un rapport colonial, carte du Cayor.
-- **Portée** : il est aujourd'hui un héros sénégalais de la résistance (une place et une rue de Dakar portent son nom).
+- **Portée** : il est aujourd'hui un héros national sénégalais de la résistance (rues, places et établissements portent son nom).
 :::
 
 ## L'analyse des documents au BFEM
@@ -149,7 +156,7 @@ Au XIXᵉ siècle, la France pousse ses comptoirs du Sénégal vers l'intérieur
 :::
 
 :::piege Piège du document officiel
-Un rapport d'officier colonial est un document **partiel** : il justifie la conquête. Ne le présente pas comme une vérité absolue. Au BFEM, le mot « **partisan** » ou « **partiel** » dans une réponse bien argumentée fait gagner un point bonus.
+Un rapport d'officier colonial est un document **partiel** : il justifie la conquête. Ne le présente pas comme une vérité absolue. Au BFEM, montrer avec un mot du texte que le document est « **partial** » (il prend parti) est valorisé dans une réponse bien argumentée.
 :::
 
 ## Ce qu'il faut retenir
@@ -158,5 +165,5 @@ Un rapport d'officier colonial est un document **partiel** : il justifie la conq
 - Une **source primaire** est contemporaine des faits ; une **source secondaire** les raconte après coup.
 - Toujours vérifier l'**auteur**, la **date**, le **lieu** et le **but** d'un document.
 - Les trois classements : **chronologique**, **thématique**, **par nature**.
-- La résistance locale au Sénégal : **Lat Dior** (1859-1886), **Maba Diakhou Bâ** (mort en 1867), **Samory Touré** (capturé en 1898, mort en 1900).
+- La résistance locale au Sénégal : **Lat Dior** (1862-1886), **Maba Diakhou Bâ** (mort en 1867), **Samory Touré** (capturé en 1898, mort en 1900).
 - Au BFEM : cite tes sources, classe, analyse, et **réponds toujours à la question**.

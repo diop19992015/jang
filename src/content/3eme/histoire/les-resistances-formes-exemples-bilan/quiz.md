@@ -12,7 +12,7 @@ Quelle est la forme de résistance illustrée par le djihad d’Al Hadj Omar et 
 - [x] Une résistance religieuse
 - [ ] Une résistance culturelle
 
-> Le djihad (guerre sainte) et la construction d’un État de marabouts sont des résistances **religieuses** : la foi mobilise les guerriers et légitime le pouvoir. Les résistances diplomatiques, elles, passent par les alliances, comme celle de Samory avec les Britanniques.
+> Le djihad (guerre sainte) et la construction d’un État de marabouts sont des résistances **religieuses** : la foi mobilise les guerriers et légitime le pouvoir. Les résistances diplomatiques, elles, passent par les traités et les négociations, comme ceux de Samory avec la France ou les Britanniques.
 
 ## Question
 
@@ -34,7 +34,7 @@ Pourquoi la résistance de Samory Touré (1882-1898) finit-elle par échouer ?
 - [x] Parce que la désunion et l’écart d’armes l’ont affaibli, malgré ses alliances
 - [ ] Parce qu’il a signé un traité d’assimilation
 
-> Samory organise un vaste empire wassoulou et négocie avec les Britanniques, mais les Africains restent désunis face aux armes à répétition européennes. Capturé en septembre 1898, il est déporté et meurt en 1900.
+> Samory organise un vaste empire wassoulou et négocie avec les Français et les Britanniques, mais les Africains restent désunis face aux armes à répétition européennes. Capturé en septembre 1898, il est déporté et meurt en 1900.
 
 ## Question
 
@@ -100,7 +100,7 @@ De quel royaume Béhanzin était-il le roi ?
 - [ ] L'Éthiopie
 - [ ] Le Bornou
 
-> Béhanzin résiste aux Français de 1890 à 1894, puis il est déporté en Martinique.
+> Béhanzin résiste aux Français de 1890 à 1894, puis il est déporté en Martinique (il meurt en Algérie en 1906).
 
 ## Question
 
@@ -178,3 +178,47 @@ Quel acquis les résistances laissent-elles malgré leur échec militaire ?
 - [ ] Elles ont enrichi les métropoles.
 
 > Les héros de la résistance deviennent des symboles nationaux, honorés après les indépendances.
+
+## Question
+
+Quelle forme de résistance pratique Cheikh Ahmadou Bamba, fondateur du mouridisme ?
+
+- [ ] Une guerre sainte armée
+- [x] Une résistance pacifique et religieuse, sans prendre les armes
+- [ ] Une alliance militaire avec les Britanniques
+- [ ] Une révolte des cheminots
+
+> Les Français, inquiets de son influence, le déportent au Gabon de 1895 à 1902 ; le Magal de Touba commémore ce départ en exil.
+
+## Question
+
+Quelle résistante casamançaise appelle à refuser les réquisitions de riz pendant la Seconde Guerre mondiale ?
+
+- [ ] Ndatté Yalla
+- [x] Aline Sitoé Diatta
+- [ ] Yacine Boubou
+- [ ] Mariama Bâ
+
+> Prêtresse de Kabrousse, elle est arrêtée en 1943 et meurt en déportation à Tombouctou en 1944 : c'est une résistance économique et culturelle.
+
+## Question
+
+Quel traité Samory Touré signe-t-il avec la France en 1887 pour gagner du temps ?
+
+- [ ] Le traité de Berlin
+- [x] Le traité de Bissandougou
+- [ ] Le traité de Makoko
+- [ ] Le traité de Versailles
+
+> Samory alterne guerre et diplomatie : ces traités lui laissent le temps de réorganiser son armée et d'acheter des armes.
+
+## Question
+
+Où Samory Touré est-il capturé le 29 septembre 1898 ?
+
+- [ ] À Dékhelé
+- [ ] À Médine
+- [x] À Guélémou
+- [ ] À Somb
+
+> Guélémou se trouve dans l'actuelle Côte d'Ivoire ; Samory est ensuite déporté au Gabon, où il meurt en 1900.

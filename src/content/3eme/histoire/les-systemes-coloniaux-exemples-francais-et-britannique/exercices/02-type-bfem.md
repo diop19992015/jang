@@ -14,17 +14,17 @@ indices:
 
 « Dans l’Afrique-Occidentale française, le gouverneur général réside à Dakar. Sous lui, les gouverneurs de colonies et les administrateurs de cercle commandent directement. Les chefs de canton et de village, nommés ou validés par l’administration, perçoivent l’impôt et répondent de l’ordre. Ils sont salariés et peuvent être révoqués. Les sujets soumis au code de l’indigénat sont passibles d’amendes et de travaux forcés prononcés sans procès. »
 
-*D’après un manuel d’administration coloniale.*
+*Texte composé pour l’exercice.*
 
 **Document 2**
 
 « Au Nigeria, les Britanniques ont maintenu les émirs de l’ancien califat du Sokoto. Un résident britannique siège auprès de chaque émir : il contrôle la politique, les finances et la justice. Les émirs lèvent les impôts et administrent leurs États, mais toute décision importante doit recevoir l’accord du résident. L’émir qui résiste peut être révoqué et remplacé. »
 
-*D’après Lord Lugard, Le Double Mandat (extraits).*
+*Texte composé pour l’exercice d’après les principes de Lord Lugard.*
 
 **Partie A.** (5 points)
 1. Quel système est décrit dans le document 1 ? Cite deux caractéristiques de ce système. (2,5 pts)
-2. Quel système est décrit dans le document 2 ? Qui est le chef de l’administration indirecte ? (2,5 pts)
+2. Quel système est décrit dans le document 2 ? Qui en est le théoricien ? (2,5 pts)
 
 **Partie B.** (3 points)
 3. Complétez le tableau de comparaison : (3 pts)
@@ -42,7 +42,7 @@ indices:
 
 **1.** Le document 1 décrit l’**administration directe** (modèle français). Deux caractéristiques parmi : centralisation depuis Dakar (gouverneur général, gouverneurs, administrateurs de cercle) ; chefs locaux **nommés, salariés et révocables**, simples agents ; application du **code de l’indigénat** aux sujets.
 
-**2.** Le document 2 décrit l’**administration indirecte** (modèle britannique). Son théoricien et principal appliquateur est **Lord Lugard** (gouverneur du Nigeria, auteur du *Double Mandat* en 1922).
+**2.** Le document 2 décrit l’**administration indirecte** (modèle britannique). Son théoricien et principal praticien est **Lord Lugard** (gouverneur du Nigeria, auteur du *Double Mandat* en 1922).
 
 **3.**
 

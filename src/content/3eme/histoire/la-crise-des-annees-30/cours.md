@@ -34,10 +34,10 @@ Derrière l'euphorie, les faiblesses s'accumulent : les salaires ouvriers stagne
 :::formule Les origines de la crise de 1929
 | Facteur | Mécanisme |
 | --- | --- |
-| Spéculation | Les actions achetées « à découvert » (sans argent réel) surévaluent leur prix |
+| Spéculation | Les actions sont achetées à crédit (l'acheteur ne paie qu'une petite partie du prix) : leurs cours montent bien au-delà de la valeur réelle des entreprises |
 | Surproduction | Les usines produisent plus que les ménages ne peuvent acheter |
 | Inégalités | La richesse est très concentrée : la demande générale est faible |
-| Crédit | Ménages et entreprises sont endettés ; les banques ont prêté trop |
+| Crédit | Ménages et entreprises sont endettés ; les banques ont trop prêté |
 :::
 
 Le **24 octobre 1929** (« jeudi noir »), puis surtout le **29 octobre 1929** (« mardi noir »), les actions de la bourse de **New York (Wall Street)** s'effondrent. Des millions d'actionnaires perdent leurs économies du jour au lendemain ; les cours chutent de plus de 80 % entre 1929 et 1932.
@@ -47,7 +47,7 @@ Effondrement brutal et soudain des cours d'une bourse, suivi d'une panique gén�
 :::
 
 :::erreur Attention
-Le krach n'est pas la crise lui-même : il en est le **déclencheur**. La crise existe déjà en germe (surproduction, inégalités, crédit excessif) ; le krach de Wall Street révèle la fragilité de toute l'économie mondiale et la déclenche brutalement.
+Le krach n'est pas la crise elle-même : il en est le **déclencheur**. La crise existe déjà en germe (surproduction, inégalités, crédit excessif) ; le krach de Wall Street révèle la fragilité de toute l'économie mondiale et la déclenche brutalement.
 :::
 
 ## La propagation mondiale de la crise
@@ -61,8 +61,8 @@ La crise part des États-Unis et gagne le monde entier en quelques mois, par tro
 :::
 
 :::exemple Des chiffres pour mesurer la crise
-- La production industrielle américaine chute de **près de moitié** entre 1929 et 1932.
-- Le **commerce mondial** se réduit d'environ **un tiers** entre 1929 et 1932.
+- La production industrielle américaine chute de **près de moitié** (environ 45 %) entre 1929 et 1932.
+- Le **commerce mondial** se réduit d'environ **un tiers** en volume entre 1929 et 1932 (de près des deux tiers en valeur, car les prix s'effondrent).
 - En Allemagne, en Grande-Bretagne et aux États-Unis, le chômage atteint des records.
 :::
 
@@ -76,7 +76,7 @@ La crise part des États-Unis et gagne le monde entier en quelques mois, par tro
 | Grande-Bretagne | Près de 3 millions de chômeurs |
 :::
 
-Les conséquences sociales sont dramatiques : familles chassées de chez elles, migrations (les « Okies » quittent les plaines asséchées), campements de fortune surnommés « **Hoovervilles** » du nom du président alors en charge, queues devant les soupes populaires (les « **breadlines** »), découragement.
+Les conséquences sociales sont dramatiques : familles chassées de chez elles, migrations (les « Okies » quittent les plaines asséchées), campements de fortune surnommés « **Hoovervilles** », du nom du président alors en fonction, à la périphérie des villes, queues devant les soupes populaires (les « **breadlines** »), découragement.
 
 :::remarque Les mots de la crise
 « Mardi noir » (29 octobre 1929), « Hoovervilles » (bidonvilles de chômeurs), « breadlines » (files d'attente du pain) : ces expressions traduisent la misère des années 1930 et peuvent servir de preuves dans une rédaction.
@@ -88,9 +88,9 @@ Chaque pays tente de se sauver seul : c'est la **guerre économique**.
 
 - En **1930**, la loi **Smoot-Hawley** relève fortement les droits de douane aux États-Unis ;
 - la France, l'Allemagne, la Grande-Bretagne relèvent aussi leurs barrières douanières ;
-- dévaluations successives des monnaies (abandon de l'étalon-or) ;
+- dévaluations successives des monnaies (abandon de l'étalon-or par la livre sterling en 1931, par le dollar en 1933) ;
 - en **juillet 1933**, la **conférence de Londres** échoue : plus aucun pays ne veut coopérer ;
-- apparaissent des **blocs économiques** : l'Empire britannique se ferme (système impérial préférentiel), l'Allemagne et le Japon cherchent des matières premières par la force.
+- apparaissent des **blocs économiques** : l'Empire britannique se ferme (préférence impériale, conférence d'**Ottawa**, 1932), la France se replie sur son empire colonial, l'Allemagne et le Japon cherchent des matières premières par la force.
 
 :::piege Le piège du protectionnisme
 Le protectionnisme est une **réponse** à la crise, mais elle **aggrave** la crise : en interdisant les importations, chaque pays supprime les débouchés des autres, donc son propre commerce. Le résultat : la dépression s'approfondit au lieu de s'arrêter.
@@ -111,9 +111,9 @@ La crise et les protectionnismes ferment les marchés : l'Allemagne, le Japon et
 
 ## Les réponses à la crise : du laisse-faire au New Deal
 
-Le président **Herbert Hoover** au départ refuse l'aide fédérale (« le libéralisme individuel ») : il est discrédité et battu en **novembre 1932** par le démocrate **Franklin D. Roosevelt**.
+Le président républicain **Herbert Hoover** croit d'abord que la prospérité reviendra d'elle-même et refuse une aide fédérale directe aux chômeurs, au nom de l'**individualisme** et du libéralisme ; ses aides aux banques et aux entreprises (1932) restent trop timides. Discrédité, il est battu en **novembre 1932** par le démocrate **Franklin D. Roosevelt**.
 
-Le **4 mars 1933**, Roosevelt prête serment en déclarant : « La seule chose dont nous ayons à avoir peur, c'est la peur elle-même. » C'est le début du **New Deal** (« nouvelle donne »).
+Le **4 mars 1933**, Roosevelt prête serment en déclarant : « La seule chose dont nous devons avoir peur, c'est la peur elle-même. » C'est le début du **New Deal** (« nouvelle donne »).
 
 :::formule Les mesures du New Deal (1933-1938)
 | Domaine | Mesures |
@@ -132,12 +132,12 @@ Politique d'ensemble lancée par Roosevelt à partir de 1933 pour lutter contre 
 :::methode Présenter le New Deal en trois points
 1. **Le principe** : l'État devient le moteur de l'économie (relance de la demande par les dépenses publiques).
 2. **Les mesures** : secours bancaires, travaux publics, protection sociale (1935).
-3. **Le bilan** : le chômage diminue nettement à partir de 1934-1935 mais n'est pas supprimé ; la reprise complète ne vient qu'avec les commandes de guerre des années 1940.
+3. **Le bilan** : le chômage diminue nettement à partir de 1934-1935 mais n'est pas supprimé (rechute en 1937-1938) ; la reprise complète ne vient qu'avec les commandes de guerre des années 1940.
 :::
 
 ## Les autres réponses à la crise dans le monde
 
-- **France** : après les troubles de février 1934, le **Front populaire** (mai-juin 1936) accède au pouvoir sous Léon Blum et fait voter les **congés payés** et la semaine de **40 heures**.
+- **France** : touchée plus tard (à partir de 1931) mais longtemps, la France connaît l'émeute du 6 février 1934 ; le **Front populaire** gagne les élections de mai 1936 et **Léon Blum** forme le gouvernement en juin. Les **accords de Matignon** (juin 1936) augmentent les salaires, puis des lois instaurent les **congés payés** (deux semaines) et la semaine de **40 heures**.
 - **Allemagne** : Hitler répond au chômage par le **réarmement** et les grands travaux (autobahns) : le chômage chute, mais l'économie devient au service de la guerre.
 - **URSS** : la planification quinquennale, à l'abri de la crise capitaliste, sert de modèle de « succès » aux communistes.
 - **Afrique et Sénégal** : la chute des cours de l'**arachide** et la réduction des exportations frappent les paysans et les colonies, fournisseurs de matières premières ; les métropoles protègent leurs marchés coloniaux, renforçant la dépendance des économies africaines.
@@ -148,7 +148,7 @@ Les paysans arachidiers du Sénégal voient les cours de l'arachide s'effondrer 
 
 ## Ce qu'il faut retenir
 
-- La prospérité des années 1929 repose sur le crédit et la spéculation : elle est **fragile**.
+- La prospérité des années 1920 repose sur le crédit et la spéculation : elle est **fragile**.
 - Le **29 octobre 1929**, le krach de Wall Street déclenche la crise : surproduction, inégalités et endettement en étaient les origines profondes.
 - La crise se **propage** dans le monde par les banques, le commerce et la panique : chômage de masse, faillites bancaires, effondrement du commerce mondial.
 - Les États se replient sur le **protectionnisme** (Smoot-Hawley, 1930 ; échec de Londres, 1933), ce qui aggrave la dépression et nourrit la montée des extrêmes (Hitler, chancelier le 30 janvier 1933).

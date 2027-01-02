@@ -122,7 +122,7 @@ Quel événement fait entrer les États-Unis dans la guerre ?
 - [x] L'attaque japonaise sur Pearl Harbor, le 7 décembre 1941
 - [ ] Le bombardement d'Hiroshima
 
-> Le Japon attaque la flotte américaine à Hawaï : les États-Unis déclarent la guerre au Japon, puis à l'Allemagne et à l'Italie.
+> Le Japon attaque la flotte américaine à Hawaï : les États-Unis déclarent la guerre au Japon, puis l'Allemagne et l'Italie leur déclarent la guerre le 11 décembre 1941.
 
 ## Question
 
@@ -178,3 +178,47 @@ Quelle loi abolit le travail forcé dans les colonies françaises en 1946 ?
 - [ ] Les accords d'Évian
 
 > Défendue par le député ivoirien Félix Houphouët-Boigny, elle met fin au travail forcé ; la loi Lamine Guèye (7 mai 1946) donne la citoyenneté.
+
+## Question
+
+Quel pays l'Allemagne annexe-t-elle en mars 1938 (l'Anschluss) ?
+
+- [ ] La Pologne
+- [x] L'Autriche
+- [ ] La Belgique
+- [ ] La Hongrie
+
+> Par l'Anschluss, Hitler rattache l'Autriche au Reich sans que la France et le Royaume-Uni réagissent.
+
+## Question
+
+Que se passe-t-il au camp de Thiaroye, près de Dakar, le 1er décembre 1944 ?
+
+- [ ] Les tirailleurs y fêtent la libération de Paris.
+- [x] Des tirailleurs rapatriés, qui réclamaient leurs soldes, sont mitraillés par l'armée française.
+- [ ] De Gaulle y proclame l'indépendance du Sénégal.
+- [ ] Les Britanniques y débarquent pour chasser Vichy.
+
+> Le bilan officiel est de 35 morts, sans doute bien plus : ce massacre reste une blessure de la mémoire sénégalaise, et la France l'a reconnu officiellement en 2024.
+
+## Question
+
+Que décide la conférence de Brazzaville (janvier-février 1944) ?
+
+- [ ] L'indépendance immédiate de toutes les colonies
+- [x] Que le statut des colonies doit évoluer, sans aller jusqu'à l'indépendance
+- [ ] L'entrée de l'Afrique dans la SDN
+- [ ] La création du BDS
+
+> Réunie par de Gaulle, la conférence promet des réformes (représentation, fin du travail forcé) mais écarte toute idée d'indépendance.
+
+## Question
+
+Qu'est-ce que le procès de Nuremberg (1945-1946) ?
+
+- [ ] Le procès des tirailleurs de Thiaroye
+- [ ] Le jugement du maréchal Pétain
+- [x] Le jugement des grands dirigeants nazis par un tribunal international
+- [ ] La signature de la paix avec le Japon
+
+> Pour la première fois, des dirigeants sont jugés pour crimes contre l'humanité ; « obéir aux ordres » ne suffit pas à excuser un crime.

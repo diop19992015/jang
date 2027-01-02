@@ -26,7 +26,7 @@ indices:
 
 **1. Associations date / événement**
 
-- **1803** → achat de la **Louisiane** (à la France de Napoléon Iᵉʳ).
+- **1803** → achat de la **Louisiane** (à la France de Napoléon Bonaparte, alors Premier consul).
 - **1823** → **doctrine de Monroe** (« l'Amérique aux Américains »).
 - **1898** → **guerre hispano-américaine** (traité de décembre 1898).
 - **1945** → bombes atomiques (août 1945) et passage au statut de **superpuissance**.

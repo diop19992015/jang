@@ -16,7 +16,7 @@ Sujet d’inspiration BFEM : analyse de documents et question de cours.
 
 > « Développer des relations amicales entre les nations, fondées sur le respect du principe de l’égalité de droits des peuples et de leur droit à disposer d’eux-mêmes. »
 
-**Document 2** : loi n° 56-619 du 23 juin 1956 (loi-cadre), article 10.
+**Document 2** : loi n° 56-619 du 23 juin 1956 (loi-cadre Defferre), extrait adapté.
 
 > « Dans les territoires relevant du ministère de la France d’outre-mer, les élections … ont lieu au suffrage universel des citoyens des deux sexes, quel que soit leur statut, âgés de vingt et un ans accomplis … »
 
@@ -42,7 +42,7 @@ Le document 1 proclame le **droit des peuples à disposer d’eux-mêmes**. C’
 
 **3. Mesure du document 2 et voie du Sénégal (2 pts).**
 
-Le document 2 instaure le **suffrage universel** et le **collège unique** dans les territoires : tous les habitants majeurs des deux sexes votent, sans distinction de statut (fin du double collège et du code de l’indigénat). Le Sénégal, qui applique cette loi-cadre, obtient son indépendance en **1960 par la voie pacifique** (négociations et référendum du 28 septembre 1958), sans guerre.
+Le document 2 instaure le **suffrage universel** et le **collège unique** dans les territoires : tous les habitants majeurs des deux sexes votent, sans distinction de statut (fin du double collège, qui séparait les électeurs européens et africains). Le Sénégal, qui applique cette loi-cadre, obtient son indépendance en **1960 par la voie pacifique** (référendum du 28 septembre 1958, puis négociations conclues le 4 avril 1960), sans guerre.
 (1 pt pour « suffrage universel / collège unique », 1 pt pour « voie pacifique, indépendance en 1960 ».)
 
 **4. Les deux formes de la décolonisation (4 pts).**

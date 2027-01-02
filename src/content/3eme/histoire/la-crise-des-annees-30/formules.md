@@ -27,7 +27,7 @@
 :::formule Les causes profondes à citer
 | Cause | Explication en une phrase |
 | --- | --- |
-| Spéculation | Les actions ont été achetées à crédit, donc leur prix ne reposait sur rien de réel |
+| Spéculation | Les actions ont été achetées à crédit : leur prix dépassait de loin la valeur réelle des entreprises |
 | Surproduction | L'industrie produit au-delà de ce que les ménages peuvent acheter |
 | Inégalités | Les profits s'accumulent chez les plus riches, qui ne consomment pas tout |
 | Endettement | Ménages, entreprises et banques sont surexposés : la moindre panique se propage |
@@ -62,8 +62,8 @@ Utilise « à cause de », « en raison de », « par suite de » pour les cause
 | 29 octobre 1929 | Krach de Wall Street |
 | ~ 1 actif sur 4 aux États-Unis (vers 1933) | Chômage américain |
 | ~ 6 millions de chômeurs en Allemagne (1932) | Plus de 30 % des actifs |
-| ~ 40 % | Chute de la production industrielle américaine (1929-1932) |
-| ~ un tiers | Chute du commerce mondial (1929-1932) |
+| ~ 45 % | Chute de la production industrielle américaine (1929-1932) |
+| ~ un tiers | Chute du commerce mondial en volume (1929-1932) |
 | 1935 | Adoption de la sécurité sociale américaine |
 :::
 

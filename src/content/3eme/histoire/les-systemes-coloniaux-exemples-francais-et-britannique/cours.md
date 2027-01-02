@@ -15,15 +15,15 @@ La comparaison entre la colonisation française et la colonisation britannique e
 
 ## Deux manières de dominer
 
-Après le congrès de Berlin (1884-1885), les puissances doivent **administer** les territoires conquis. Deux modèles dominent :
+Après le congrès de Berlin (1884-1885), les puissances doivent **administrer** les territoires conquis. Deux modèles dominent :
 
 :::formule Deux systèmes coloniaux
 | | Colonisation **française** | Colonisation **britannique** |
 | --- | --- | --- |
 | Doctrine | **Assimilation**, puis association | **Administration indirecte** |
 | Principe | L’Africain doit devenir un « Français » : même administration, même droit | L’Africain est gouverné par ses **chefs traditionnels**, sous contrôle britannique |
-| Rôle des chefs | Nommés, révocables, simples agents de l’administration | Maintenus : rois, émirs et chefs locaux, « bâtons » du roi |
-| Exemples | AOF (Sénégal, Côte d’Ivoire…), Madagascar | Nigeria, Inde, Gold Coast, Uganda |
+| Rôle des chefs | Nommés, révocables, simples agents de l’administration | Maintenus : rois, émirs et chefs locaux, sous contrôle britannique |
+| Exemples | AOF (Sénégal, Côte d’Ivoire…), Madagascar | Nigeria, Gold Coast, Ouganda, États princiers de l’Inde |
 :::
 
 :::definition Administration directe
@@ -41,15 +41,15 @@ Le principe officiel de la France est l’**assimilation** : en théorie, les co
 :::formule Les principes de l’assimilation
 | Principe | Application |
 | --- | --- |
-| Centralisation | Un gouverneur général à la tête de chaque colony (puis de l’AOF) |
+| Centralisation | Un gouverneur à la tête de chaque colonie, un gouverneur général à la tête de l’AOF |
 | Administration directe | Administrateurs français dans les cercles et les postes |
 | Droit français | Les « citoyens » des communes sont soumis aux lois françaises |
-| École | former les évolués : école **William Ponty** (1903) |
+| École | Former les évolués : école normale fondée en 1903 à Saint-Louis, devenue l’école **William Ponty** |
 | Idéologie | La « mission civilisatrice » : éduquer pour assimiler |
 :::
 
 :::erreur L’assimilation, un principe inégalitaire
-En réalité, **tous les Africains ne sont pas citoyens** : la majorité est composée de **« sujets »**, soumis au code de l’indigénat, sans droits politiques. Seuls les habitants des quatre communes du Sénégal (Saint-Louis, Gorée, Rufisque, Dakar) sont pleinement citoyens : **Blaise Diagne**, élu député du Sénégal en **1914**, est le premier Africain siégeant au Parlement français.
+En réalité, **tous les Africains ne sont pas citoyens** : la majorité est composée de **« sujets »**, soumis au code de l’indigénat, sans droits politiques. Seuls les « originaires » des quatre communes du Sénégal (Saint-Louis et Gorée en 1872, Rufisque en 1880, Dakar en 1887) votent et élisent un député ; leur citoyenneté n’est pleinement confirmée que par la **loi Diagne de 1916**. **Blaise Diagne**, élu député du Sénégal en **1914**, est le premier Africain noir siégeant au Parlement français.
 :::
 
 ### Le code de l’indigénat
@@ -58,7 +58,7 @@ En réalité, **tous les Africains ne sont pas citoyens** : la majorité est com
 Ensemble de règles qui soumet les « sujets » des colonies à des **pénalités administratives** jugées sans procès : amendes, corvées, assignations à résidence, travaux forcés.
 :::
 
-Avec l’indigénat, le système français réserve aux Africains un régime d’exception : pas de justice normale, obéissance immédiate à l’administrateur.
+Avec l’indigénat, appliqué au Sénégal à partir de 1887 puis dans toute l’AOF, le système français réserve aux Africains un régime d’exception : pas de justice normale, obéissance immédiate à l’administrateur. L’indigénat est aboli en **1946**, la même année que le **travail forcé** (loi Houphouët-Boigny du 11 avril 1946).
 
 ### L’administration directe à la française
 
@@ -68,12 +68,12 @@ Avec l’indigénat, le système français réserve aux Africains un régime d�
 - les **prestations** (corvées) et l’**impôt de capitation** financent les routes et les chantiers.
 
 :::exemple Le Sénégal dans l’AOF
-Le Sénégal est le chef de file : l’**Afrique-Occidentale française** est créée en **1895** (capitale Saint-Louis, puis **Dakar** en 1902). Elle réunit **huit colonies** : Sénégal, Mauritanie, Guinée, Côte d’Ivoire, Haute-Volta, Niger, Dahomey et Soudan français. Dakar devient le grand port et l’entrée de l’empire français.
+Le Sénégal est le chef de file : l’**Afrique-Occidentale française** est créée en **1895** (capitale Saint-Louis, puis **Dakar** en 1902). Elle finit par réunir, dans les années 1920, **huit colonies** : Sénégal, Mauritanie, Guinée, Côte d’Ivoire, Haute-Volta, Niger, Dahomey et Soudan français. Dakar devient le grand port et l’entrée de l’empire français.
 :::
 
 ## La colonisation britannique : l’administration indirecte
 
-Les Britanniques préfèrent gouverner **à travers** les structures africaines existantes : c’est l’**administration indirecte**, théorisée par Lord **Lugard** (gouverneur du Nigeria, puis livre *Le Double Mandat*, 1922).
+Les Britanniques préfèrent gouverner **à travers** les structures africaines existantes : c’est l’**administration indirecte**, théorisée par Lord **Lugard** (haut-commissaire du Nigeria du Nord de 1900 à 1906, gouverneur général du Nigeria de 1914 à 1919, puis auteur du livre *Le Double Mandat*, 1922).
 
 :::formule Le fonctionnement de l’administration indirecte
 | Élément | Fonctionnement |
@@ -86,11 +86,11 @@ Les Britanniques préfèrent gouverner **à travers** les structures africaines 
 :::
 
 :::remarque Les limites de l’indirect rule
-Le chef traditionnel n’est plus vraiment indépendant : il est **choisi, contrôlé et révoqué** par les Britanniques s’il résiste. L’administration indirecte fait souvent une **coupe nette** : elle garde les structures qui servent et démantèle celles qui résistent (l’empire d’Asanté au Ghana est brisé après les guerres ashanti).
+Le chef traditionnel n’est plus vraiment indépendant : il est **choisi, contrôlé et révoqué** par les Britanniques s’il résiste. L’administration indirecte fait un **tri** : elle garde les structures qui servent et démantèle celles qui résistent (le roi des Ashanti, au Ghana actuel, est exilé en 1896 et son royaume brisé après la dernière guerre, en 1900).
 :::
 
 :::piege Pas d’administration indirecte partout
-L’administration indirecte s’applique là où existent des royaumes organisés (Nigeria du Nord, Inde, Ouganda). Dans les colonies de **peuplement** blanc (Kenya, Rhodésie du Sud, Afrique du Sud), les Britanniques appliquent une administration **directe** : terres confisquées, travail forcé, minorités blanches au pouvoir.
+L’administration indirecte s’applique là où existent des royaumes organisés (Nigeria du Nord, royaume du Buganda en Ouganda, États princiers de l’Inde ; le reste de l’Inde est administré directement). Dans les colonies de **peuplement** blanc (Kenya, Rhodésie du Sud, Afrique du Sud), les Britanniques appliquent une administration **directe** : terres confisquées, travail forcé, minorités blanches au pouvoir.
 :::
 
 ## Comparaison des deux systèmes
@@ -104,7 +104,7 @@ L’administration indirecte s’applique là où existent des royaumes organis�
 | Citoyenneté | Possible en théorie (communes, évolués) | Statuts séparés : sujets, princes, blancs |
 | Éducation | Écoles publiques (William Ponty) | Missions, écoles de chefs |
 | Centralisation | Forte (gouverneur général) | Faible (autonomies locales) |
-| Exemples | AOF, Madagascar | Nigeria, Inde, Gold Coast |
+| Exemples | AOF, Madagascar | Nigeria, Gold Coast, États princiers de l’Inde |
 :::
 
 :::methode Réussir un tableau de comparaison
@@ -116,7 +116,7 @@ L’administration indirecte s’applique là où existent des royaumes organis�
 ## Ce qu’il faut retenir
 
 - Deux modèles : **administration directe** (française) et **administration indirecte** (britannique).
-- La France prône l’**assimilation** : centralisation, agents français, code de l’indigénat, évolués (William Ponty, Blaise Diagne en 1914).
+- La France prône l’**assimilation** : centralisation, agents français, code de l’indigénat (aboli en 1946), évolués (William Ponty, Blaise Diagne en 1914).
 - La Grande-Bretagne pratique l’**indirect rule** de Lord Lugard : rois et émirs maintenus mais contrôlés, « double mandat » (1922).
 - Les deux systèmes visent le même but : **dominer économiquement** (impôts, corvées, cultures d’exportation, chemins de fer) tout en gardant le pouvoir politique.
 - Le Sénégal, pilier de l’**AOF (1895, Dakar en 1902)**, est le meilleur exemple français.

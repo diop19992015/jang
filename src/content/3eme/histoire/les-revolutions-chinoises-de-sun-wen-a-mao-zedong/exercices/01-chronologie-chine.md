@@ -42,7 +42,7 @@ indices:
 | **10 octobre 1911** | Révolution de Wuchang contre l'empire Qing |
 | 1er janvier 1912 | **Proclamation de la République chinoise à Nankin par Sun Wen** |
 | 1921 | Fondation du **Parti communiste chinois (PCC)** |
-| 1934-1935 | **Longue Marche** (plus de 10 000 km, du Jiangxi au Yan'an) |
+| 1934-1935 | **Longue Marche** (plus de 10 000 km, du Jiangxi au nord du Shaanxi) |
 | **1er octobre 1949** | Proclamation de la République populaire de Chine par Mao Zedong |
 
 **Exercice 2. Corrections.**

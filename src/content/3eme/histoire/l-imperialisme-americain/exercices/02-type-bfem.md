@@ -12,11 +12,11 @@ indices:
 
 Sujet de type BFEM — **L'impérialisme américain.**
 
-**Document 1** (extrait du message de Monroe au Congrès, 2 décembre 1823) : « Nous n'avons jamais pris part aux guerres de l'Europe et n'y prendrons jamais part… Les puissances alliées ne peuvent étendre leur système sur aucune portion de ce continent sans mettre en péril notre paix et notre sécurité. »
+**Document 1** (message de Monroe au Congrès, 2 décembre 1823, extraits en traduction adaptée) : « Nous n'avons jamais pris part aux guerres de l'Europe et n'y prendrons jamais part… Les puissances alliées ne peuvent étendre leur système sur aucune portion de ce continent sans mettre en péril notre paix et notre sécurité. »
 
-**Document 2** (titre d'un journal de Manille, 1898) : « La flotte espagnole anéantie à Santiago : l'Amérique possède Porto Rico et les Philippines. »
+**Document 2** (titre d'un journal de New York, 1898 ; titre composé pour l'exercice) : « La flotte espagnole anéantie à Santiago : l'Amérique possède Porto Rico et les Philippines. »
 
-**Document 3** (extrait d'un manuel, 2018) : « Après 1945, les États-Unis, épargnés par la guerre, deviennent la première superpuissance : leur dollar, leurs entreprises, leurs films et leurs bases militaires assurent une domination sans précédent. »
+**Document 3** (manuel d'histoire, 2018 ; texte composé pour l'exercice) : « Après 1945, les États-Unis, épargnés par la guerre, deviennent la première superpuissance : leur dollar, leurs entreprises, leurs films et leurs bases militaires assurent une domination sans précédent. »
 
 **Partie A.** (4 points)
 1. Donnez pour chaque document : la **date**, l'**auteur ou le producteur** et la **nature** (texte ou image). (3 × 1 pt = 3 pts)
@@ -36,7 +36,7 @@ Sujet de type BFEM — **L'impérialisme américain.**
 | Document | Date | Auteur / producteur | Nature |
 | --- | --- | --- | --- |
 | 1 | 1823 | James Monroe, président des États-Unis | Texte (message au Congrès) |
-| 2 | 1898 | un journal de Manille (journaliste) | Texte (article de presse) |
+| 2 | 1898 | un journal de New York (journaliste) | Texte (titre de presse) |
 | 3 | 2018 | auteur d'un manuel d'histoire | Texte (manuel) |
 
 **2. Le document sur la culture**

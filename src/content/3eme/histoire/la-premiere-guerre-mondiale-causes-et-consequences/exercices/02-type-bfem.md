@@ -13,7 +13,7 @@ indices:
 **Document.**
 
 « Dès 1914, les colonies sont mises au service de la métropole. Des milliers de tirailleurs sénégalais partent pour les fronts de France : ils combattent à Verdun, sur la Somme et au Chemin des Dames, où beaucoup tombent. Pendant ce temps, le Sénégal fournit l'arachide et les matières premières nécessaires à l'effort de guerre, et le port de Dakar devient une base navale de premier plan. En 1918, le député Blaise Diagne est chargé d'organiser le recrutement en Afrique. »
-*(D'après une synthèse historique sur la participation du Sénégal à la Première Guerre mondiale.)*
+*(Texte composé pour l'exercice.)*
 
 **Partie A — Analyse du document** (6 points)
 
@@ -49,9 +49,9 @@ C'est **Blaise Diagne**, député du Sénégal depuis 1914, que le gouvernement 
 
 Les causes se présentent à trois niveaux.
 
-**D'une part, les causes profondes (lointaines)** : la rivalité des puissances européennes pour le partage du monde, l'**impérialisme**, dresse les États les uns contre les autres (crises marocaines d'Agadir, 1907-1911) ; s'y ajoutent les **nationalismes**, surtout dans les Balkans, « poudrière de l'Europe », où la Serbie et l'Autriche-Hongrie s'affrontent.
+**D'une part, les causes profondes (lointaines)** : la rivalité des puissances européennes pour le partage du monde, l'**impérialisme**, dresse les États les uns contre les autres (crises marocaines de Tanger en 1905 et d'Agadir en 1911) ; s'y ajoutent les **nationalismes**, surtout dans les Balkans, « poudrière de l'Europe », où la Serbie et l'Autriche-Hongrie s'affrontent.
 
-**D'autre part, les causes moyennes** : le **système d'alliances** transforme un conflit local en guerre générale — Triple Alliance (Allemagne, Autriche-Hongrie, Italie, 1882) contre Triple Entente (France, Russie, Grande-Bretagne, 1904-1907) — tandis que la **course aux armements** (marine, armées de masse) rend la guerre paraissante et rapide.
+**D'autre part, les causes moyennes** : le **système d'alliances** transforme un conflit local en guerre générale — Triple Alliance (Allemagne, Autriche-Hongrie, Italie, 1882) contre Triple Entente (France, Russie, Grande-Bretagne, 1904-1907) — tandis que la **course aux armements** (marine, armées de masse) fait croire à une guerre courte et facile.
 
 **Enfin, la cause immédiate** : le **28 juin 1914**, l'assassinat de l'archiduc François Ferdinand à **Sarajevo** par Gavrilo Princip déclenche l'enchaînement : l'Autriche-Hongrie déclare la guerre à la Serbie le 28 juillet 1914, l'Allemagne intervient, la Russie mobilise, et en quelques jours presque toute l'Europe est en guerre.
 

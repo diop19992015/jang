@@ -10,7 +10,7 @@ indices:
 
 ## Énoncé
 
-Sujet tiré d’un sujet de BFEM d’histoire.
+Sujet de type BFEM d’histoire.
 
 **Partie A. Dissertation historique** (5 points)
 
@@ -20,11 +20,11 @@ Traitez le sujet suivant en vous aidant de vos connaissances :
 
 **Partie B. Analyse de documents** (3 points)
 
-Document 1 — « Vers 1880, la Standard Oil Company de John D. Rockefeller contrôle près de 90 % de la production et du raffinage du pétrole aux États-Unis. Ses concurrents sont écrasés ou rachetés ; les prix sont fixés par un seul groupe. »
-(D’après un manuel d’histoire, d’après J. D. Rockefeller.)
+Document 1 — « Vers 1880, la Standard Oil Company de John D. Rockefeller contrôle près de 90 % du raffinage du pétrole aux États-Unis. Ses concurrents sont écrasés ou rachetés ; les prix sont fixés par un seul groupe. »
+(Texte composé pour l’exercice.)
 
 Document 2 — « La journée dure de cinq heures du matin à huit heures du soir. Les enfants ramassent les fils sous les machines ; une chute, une main prise dans l’engrenage, et c’est l’hôpital. Le salaire ne suffit pas : la mère travaille aussi, et le loyer se paie au jour le jour. »
-(D’après un rapport parlementaire sur le travail des enfants en usine, fin XIXe siècle.)
+(Texte composé pour l’exercice, inspiré des enquêtes sur le travail des enfants au XIXe siècle.)
 
 1. Quelle forme de concentration économique le document 1 décrit-il ? Quel en est le principal effet sur la concurrence ? (1,5 pt)
 2. Quels trois malheurs du monde ouvrier le document 2 met-il en évidence ? (1,5 pt)
@@ -43,18 +43,18 @@ Introduction (rédigée) : entre 1870 et 1914, l’industrie connaît une croiss
 
 Plan démonstratif (exemple attendu) :
 
-1. **Le capitalisme industriel crée deux classes nouvelles** (TH)
-   - La concentration (trust Standard Oil 1870, U.S. Steel 1901) enrichit une **bourgeoisie** propriétaire des usines et des capitaux.
+1. **Le capitalisme industriel crée deux classes nouvelles** (thèse)
+   - La concentration (Standard Oil, fondée en 1870 ; U.S. Steel, 1901) enrichit une **bourgeoisie** propriétaire des usines et des capitaux.
    - Elle massifie un **monde ouvrier** qui ne possède que sa force de travail : prolétariat des villes, recruté parmi les paysans et les artisans ruinés.
    - L’écart se creuse : profits colossaux d’un côté, salaires de misère de l’autre.
-2. **Les conditions de travail et de vie en sont la conséquence directe** (TH)
+2. **Les conditions de travail et de vie en sont la conséquence directe** (thèse, suite)
    - Au travail : journées de 12 à 15 heures, travail des femmes et des enfants, cadences, accidents (loi française de 1898).
    - Dans les villes : faubourgs et courées insalubres, épidémies, promiscuité.
    - Aucune protection sociale : pas de retraite, pas d’assurance chômage.
-3. **Mais les mutations sociales ont aussi des causes politiques et culturelles** (TD)
+3. **Mais les mutations sociales ont aussi des causes politiques et culturelles** (antithèse, puis bilan)
    - L’interdiction des coalitions (loi Le Chapelier, 1791) prive longtemps les ouvriers de toute défense : la loi joue contre eux autant que l’économie.
    - Les représentations (mépris de classe, éducation inégale) et le système colonial (main-d’œuvre coloniale, paysannerie arachidière) prolongent l’exploitation hors de l’usine.
-   - Bilan : le capitalisme est la cause majeure, mais l’État, la loi et l’idéologie décident de sa gravité — d’où les réformes tardives (1898, 1900).
+   - Bilan : le capitalisme est la cause majeure, mais l’État, la loi et l’idéologie décident de sa gravité — d’où les réformes tardives (1898, 1900-1904).
 
 Conclusion : oui, le capitalisme industriel engendre bourgeois et prolétariat et impose ses conditions de travail ; toutefois, c’est le rôle de l’État qui rend ces mutations supportables ou insupportables, comme le montrent les premières lois sociales de la fin du XIXe siècle.
 

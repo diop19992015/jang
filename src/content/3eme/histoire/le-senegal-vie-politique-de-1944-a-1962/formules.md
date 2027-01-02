@@ -9,7 +9,7 @@
 | 7 août 1944 | Décret rétablissant le droit syndical dans les colonies | France |
 | 21 octobre 1945 | Lamine Guèye et Senghor élus députés du Sénégal | SFIO / Bloc africain |
 | 1er janvier 1946 | Abolition du code de l’indigénat | France |
-| 11 avril 1946 | Loi Houphouët-Boigny : abolition du travail forcé | RDA |
+| 11 avril 1946 | Loi Houphouët-Boigny : abolition du travail forcé | Houphouët-Boigny (futur fondateur du RDA) |
 | 7 mai 1946 | **Loi Lamine Guèye** : citoyenneté pour tous les habitants des colonies | Lamine Guèye |
 | 1946 | Création de l’UDS, section sénégalaise du RDA | UDS |
 | 1946-1948 | Grèves : grève générale de janvier 1946, cheminots du Dakar-Niger | Syndicats |
@@ -20,9 +20,9 @@
 | 23 juin 1956 | **Loi-cadre Defferre** : suffrage universel, collège unique | Defferre |
 | 1956 | Le BDS devient le BPS | Senghor |
 | janv. 1957 | Création de l’UGTAN (centrale syndicale) | UGTAN |
-| 1957 | Mamadou Dia vice-président du conseil de gouvernement | Dia |
-| avril 1958 | Création de l’**UPS** (BPS + PSAS) | Senghor + Lamine Guèye |
+| mai 1957 | Mamadou Dia vice-président du conseil de gouvernement | Dia |
 | sept. 1957 | Création du PAI (indépendance immédiate) | Majhemout Diop |
+| avril 1958 | Création de l’**UPS** (BPS + PSAS) | Senghor + Lamine Guèye |
 | 28 sept. 1958 | Référendum : le Sénégal vote « oui » | UPS |
 | 25 nov. 1958 | Proclamation de la **République du Sénégal** autonome | Dia |
 | 29-30 déc. 1958 | Congrès de Bamako : projet de Fédération du Mali | Senghor, Keïta |
@@ -35,7 +35,7 @@
 | 5 sept. 1960 | Senghor, premier président de la République | Senghor |
 | 22 sept. 1960 | Le Soudan devient le Mali (Keïta) | Keïta |
 | 28 sept. 1960 | Entrée du Sénégal à l’ONU | Sénégal |
-| 17-18 déc. 1962 | Crise Senghor - Mamadou Dia : arrestation de Dia | Senghor |
+| 17-18 déc. 1962 | Crise Senghor - Mamadou Dia : motion de censure (17), arrestation de Dia (18) | Senghor |
 | 7 mars 1963 | Constitution : régime présidentiel | Sénégal |
 | 1er déc. 1963 | Senghor élu au suffrage universel direct | Senghor |
 :::
@@ -45,7 +45,7 @@
 :::formule Tableau des partis
 | Parti | Année | Dirigeant(s) | Base | Position sur l’indépendance |
 | --- | --- | --- | --- | --- |
-| SFIO / PSS / PSAS | 1923 → 1958 | Lamine Guèye | Fonctionnaires, citadins | Évolution dans le cadre français |
+| PSS / SFIO / PSAS | 1934 → 1958 | Lamine Guèye | Fonctionnaires, citadins | Évolution dans le cadre français |
 | UDS | 1946 | section sénégalaise du RDA | Instituteurs, syndicalistes | Autonomie, puis indépendance |
 | BDS → BPS | 1948 → 1956 | Senghor, Mamadou Dia | Paysans, campagnes | Évolution progressive, fédération |
 | PAI | 1957 | Majhemout Diop | Intellectuels radicaux | Indépendance immédiate |
@@ -77,7 +77,7 @@ SFIO (Lamine Guèye) + BDS (Senghor) → **UPS en 1958**. Avant cette union, les
 | --- | --- |
 | **Lamine Guèye** | Député (1945), loi du 7 mai 1946, maire de Dakar, président de l’Assemblée nationale (1960-1968) |
 | **Léopold Sédar Senghor** | Député (1945), fondateur du BDS, président de l’Assemblée fédérale (1959), premier président du Sénégal (1960) |
-| **Mamadou Dia** | Vice-président du conseil de gouvernement (1957), président du Conseil (1960-1962), arrêté en décembre 1962 |
+| **Mamadou Dia** | Vice-président (1957) puis président (1958) du conseil de gouvernement, président du Conseil (1960-1962), arrêté en décembre 1962 |
 | **Modibo Keïta** | Chef du gouvernement de la Fédération du Mali (1959-1960), premier président du Mali (1960) |
 | **Majhemout Diop** | Chef du PAI (1957), indépendance immédiate |
 | **Sembène Ousmane** | Écrivain : *Les Bouts de bois de Dieu* (1960) sur la grève des cheminots |
@@ -92,7 +92,7 @@ SFIO (Lamine Guèye) + BDS (Senghor) → **UPS en 1958**. Avant cette union, les
 | Grèves majeures | Janvier 1946 · cheminots du Dakar-Niger 1947-1948 · 3 novembre 1952 |
 | Droits sociaux | Code du travail d’Outre-mer (15 décembre 1952) |
 | Africanisation | Remplacement progressif des fonctionnaires européens par des Sénégalais (1956-1960) |
-| Tirailleurs | Rapatriés par la France entre 1960 et 1961, nombreux sans pension |
+| Tirailleurs | Pensions des anciens combattants gelées par la France (« cristallisation », 1959-1960) |
 | Capitale | Transfert de Saint-Louis à Dakar (1958) |
 :::
 

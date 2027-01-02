@@ -16,7 +16,7 @@ indices:
 | --- | --- |
 | 1853 | Restauration Meiji |
 | 1868 | Arrivée de l'amiral Perry |
-| 1895 | Annexion de la Corée |
+| 1895 | Traité de Portsmouth |
 | 1905 | Traité de Shimonoseki |
 
 2. Classe ces événements par ordre chronologique : « traité de Portsmouth », « ère Meiji », « navires noirs », « traité de Shimonoseki ».
@@ -29,7 +29,7 @@ indices:
 - **1853** → arrivée de l'amiral **Perry** (« navires noirs »).
 - **1868** → **restauration Meiji** (chute du shogunat Tokugawa).
 - **1895** → **traité de Shimonoseki** (fin de la guerre sino-japonaise).
-- **1905** → **annexion de la Corée** : en réalité, c'est le traité de **Portsmouth** (1905) qui donne le contrôle de la Corée au Japon ; l'annexion complète a lieu en **1910**. À retenir : 1905 = Portsmouth et protectorat, 1910 = annexion.
+- **1905** → **traité de Portsmouth** (fin de la guerre russo-japonaise) : il donne au Japon le contrôle de la Corée, qui devient un protectorat ; l'annexion complète a lieu en **1910**.
 
 **2. Ordre chronologique**
 

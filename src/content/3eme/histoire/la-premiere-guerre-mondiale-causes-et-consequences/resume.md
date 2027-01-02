@@ -25,8 +25,10 @@ objectifs:
 | 28 juin 1914 | Attentat de Sarajevo |
 | 28 juillet 1914 | Autriche-Hongrie déclare la guerre à la Serbie |
 | 4 août 1914 | Entrée en guerre de la Grande-Bretagne |
-| 1914-1918 | Guerre des tranchées (Verdun, Somme, Marne) |
-| 1917 | Révolution russe ; entrée des États-Unis (6 avril) |
+| Septembre 1914 | Bataille de la Marne : fin de la guerre de mouvement |
+| 1915-1917 | Guerre des tranchées (Verdun et Somme en 1916) |
+| 1917 | Entrée des États-Unis (6 avril) ; révolutions russes |
+| Mars 1918 | Paix de Brest-Litovsk : la Russie sort de la guerre |
 | 11 novembre 1918 | Armistice |
 | 28 juin 1919 | Traité de Versailles |
 | 1920 | Création de la Société des Nations (SDN) |
@@ -37,7 +39,7 @@ objectifs:
 - **Politiques** : chute de 4 empires (russe, austro-hongrois, allemand, ottoman) ; nouveaux États (Pologne, Tchécoslovaquie, Yougoslavie) ; traités de 1919-1920 ; **SDN** créée en 1920.
 - **Économiques** : Europe ruinée et endettée ; les États-Unis deviennent créancier du monde.
 - **Afrique** : colonies allemandes partagées en mandats (Cameroun, Togo, Tanzanie…).
-- **Sénégal** : tirailleurs sénégalais (~130 000 mobilisés, ~30 000 morts), Blaise Diagne (député en 1914, recrutement en 1918), économie de guerre (arachide, port de Dakar).
+- **Sénégal** : tirailleurs sénégalais (près de 200 000 recrutés en AOF, dont plus de 130 000 en Europe ; ~30 000 morts), Blaise Diagne (député en 1914, loi Diagne en 1916, recrutement en 1918), économie de guerre (arachide, port de Dakar).
 :::
 
 ## Méthode express
@@ -51,7 +53,7 @@ objectifs:
 1. Présenter l'attentat de Sarajevo comme la seule cause de la guerre.
 2. Confondre Triple Alliance (Allemagne, Autriche-Hongrie, Italie) et Triple Entente (France, Russie, Grande-Bretagne).
 3. Dater l'armistice du 11 novembre 1919 au lieu du 11 novembre **1918**.
-4. Oublier que les quatre empires effondrés sont russes, austro-hongrois, allemand et **ottoman** (pas italien).
+4. Oublier que les quatre empires effondrés sont les empires russe, austro-hongrois, allemand et **ottoman** (pas l'Italie).
 5. Dire que les colonies allemandes ont été rendues à l'Allemagne : elles ont été partagées en **mandats**.
 :::
 

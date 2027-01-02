@@ -23,7 +23,7 @@ Après 1945, la planète est divisée par la **guerre froide** :
 Les deux blocs veulent attirer à eux les nouveaux pays indépendants.
 
 :::definition Le Tiers-monde
-Expression inventée en **1952** par l’économiste français **Alfred Sauvy**, par analogie avec le « Tiers État » de l’Ancien Régime : c’est l’ensemble des pays d’**Asie, d’Afrique et d’Amérique latine**, récemment décolonisés ou encore colonisés, qui ne veulent **ni** s’allier à l’Ouest **ni** à l’Est. « Car enfin ce Tiers-monde ignoré, exploité, méprisé comme le Tiers État, veut lui aussi être quelque chose. »
+Expression inventée en **1952** par le démographe et économiste français **Alfred Sauvy**, par analogie avec le « Tiers État » de l’Ancien Régime : c’est l’ensemble des pays d’**Asie, d’Afrique et d’Amérique latine**, récemment décolonisés ou encore colonisés, qui ne veulent **ni** s’allier à l’Ouest **ni** à l’Est. « Car enfin ce Tiers-monde ignoré, exploité, méprisé comme le Tiers État, veut lui aussi être quelque chose. »
 :::
 
 :::remarque Trois « mondes »
@@ -47,13 +47,13 @@ La conférence afro-asiatique de **Bandoeng** (Indonésie, île de Java) est org
 | Hôte | Le président indonésien **Sukarno** |
 | Figures | **Nehru** (Inde), **Nasser** (Égypte), **Zhou Enlai** (Chine) |
 | Résultat | Communiqué final du **24 avril 1955** et « **dix principes** » de coexistence |
-| Présence sénégalaise | **Senghor**, alors député, assiste à la conférence dans la délégation française et la décrit comme une « levée d’écrou » |
+| Grandes absentes | Les **puissances coloniales** (France, Royaume-Uni…) et les deux Grands (États-Unis, URSS) ne sont pas invitées |
 :::
 
 ### Ce que la conférence décide
 
 :::formule Les grandes idées du communiqué du 24 avril 1955
-1. Condamation du **colonialisme** « sous toutes ses formes » et de l’**apartheid**.
+1. Condamnation du **colonialisme** « sous toutes ses formes » et de l’**apartheid**.
 2. Reconnaissance du **droit des peuples à disposer d’eux-mêmes**.
 3. Égalité de toutes les **nations** et de toutes les **races**.
 4. **Non-ingérence** dans les affaires intérieures de chaque pays.
@@ -68,10 +68,10 @@ Les « **dix principes de Bandoeng** » (Dasasila Bandung) s’inspirent des cin
 Les 29 pays ne sont pas d’accord sur tout : certains sont pro-occidentaux (Turquie, Pakistan, Philippines), d’autres pro-soviétiques (Chine, Vietnam du Nord), d’autres enfin neutres (Inde, Égypte). La conférence aboutit à un **compromis** : elle condamne le colonialisme mais ne crée aucune armée ni aucun bloc. C’est sa force (une idée commune) et sa limite (aucune sanction).
 :::
 
-:::exemple Trois phrases à retenir
-- **Sukarno**, discours d’ouverture : « Nous sommes unis par la haine commune du colonialisme. »
-- **Senghor**, sur la conférence : « une gigantesque levée d’écrou » : l’ancien monde craque.
-- **Nehru**, à l’origine du communiqué : chaque pays doit rester maître de ses décisions.
+:::exemple Trois idées à retenir
+- **Sukarno**, dans son discours d’ouverture, affirme que les participants sont unis par le rejet commun du colonialisme et du racisme.
+- **Nehru** défend l’idée que chaque pays doit rester maître de ses décisions, sans se soumettre à l’un des deux blocs.
+- **Nasser** devient, après Bandoeng, une grande figure du Tiers-monde : en 1956, il nationalise le canal de Suez.
 :::
 
 :::erreur Trois erreurs fréquentes sur Bandoeng
@@ -103,7 +103,7 @@ Le **non-alignement** est la politique des États qui refusent de se ranger dans
 | Date | Événement |
 | --- | --- |
 | 15 août 1947 | Inde (Gandhi, Nehru) |
-| 6 mars 1957 | Ghana (Nkrumah) : 1er pays d’Afrique noire indépendant |
+| 6 mars 1957 | Ghana (Nkrumah) : première colonie d’Afrique noire britannique indépendante |
 | 2 octobre 1958 | Guinée (Sékou Touré) |
 | 1960 | **Année de l’Afrique** : dix-sept pays deviennent indépendants |
 | 1963 | Création de l’**OUA** (Organisation de l’unité africaine) à Addis-Abeba |
@@ -126,10 +126,10 @@ Le Tiers-monde n’est pas un bloc uni : ses pays ont des régimes, des langues 
 
 Le Sénégal, bien que jeune État, joue un rôle actif :
 
-1. **Avant l’indépendance** : des Sénégalais sont au cœur des idées nouvelles — Senghor salue **Bandoeng (1955)** comme une « levée d’écrou » et en tire une conviction : les peuples d’Afrique et d’Asie doivent parler d’une seule voix.
+1. **Avant l’indépendance** : les élites africaines suivent avec attention **Bandoeng (1955)**. Senghor, alors député du Sénégal à l’Assemblée nationale française, en retient une conviction : les peuples d’Afrique et d’Asie doivent faire entendre leur voix.
 2. **Le choix de l’unité** : pour ne pas rester un petit État isolé, Senghor mise sur les regroupements — la **Fédération du Mali** (1959-1960), puis le panafricanisme.
 3. **Après l’indépendance (1960)** : le Sénégal entre à l’**ONU** le 28 septembre 1960 et y soutient la fin de la colonisation ; il participe à la création de l’**OUA (1963)**, qui affirme le soutien aux peuples encore colonisés.
-4. **Dans l’esprit de Bandoeng** : le Sénégal défend le **non-alignement** et la solution pacifique des conflits, à l’image de l’Inde de Nehru et de l’Égypte de Nasser.
+4. **Dans l’esprit de Bandoeng** : le Sénégal rejoint le **mouvement des non-alignés** et défend la solution pacifique des conflits, tout en gardant des liens étroits avec la France.
 
 :::exemple Une phrase à réutiliser au BFEM
 « Le Sénégal, indépendant en 1960, s’inscrit dans le courant du Tiers-monde : membre de l’ONU puis de l’OUA, il soutient les mouvements de libération et défend le non-alignement lancé à Bandoeng en 1955. »
@@ -149,4 +149,4 @@ Le Sénégal, bien que jeune État, joue un rôle actif :
 - **Bandoeng, 18-24 avril 1955** : 29 pays d’Asie et d’Afrique, Sukarno hôte, Nehru, Nasser, Zhou Enlai ; communiqué du 24 avril condamnant le colonialisme et l’apartheid.
 - La conférence lance le **non-alignement** : Brioni (1956), puis mouvement des non-alignés (**Belgrade, 1961**).
 - Les indépendances s’enchaînent : **1960, année de l’Afrique** (dix-sept pays), OUA en 1963.
-- Le **Sénégal** participe à ce mouvement : Senghor salue Bandoeng (1955), adhésion à l’ONU (1960) et à l’OUA (1963), soutien à la décolonisation et au non-alignement.
+- Le **Sénégal** participe à ce mouvement : adhésion à l’ONU (1960) et à l’OUA (1963), soutien à la décolonisation, membre du mouvement des non-alignés.

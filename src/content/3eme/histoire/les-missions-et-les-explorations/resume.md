@@ -39,7 +39,7 @@ objectifs:
 | 1874-1877 | **Stanley** traverse l’Afrique jusqu’au Congo |
 | 1875-1878 | **Brazza** remonte l’Ogooué (Congo français) |
 | 1884-1885 | Congrès de Berlin : début du partage |
-| 1898-1900 | Mission Voulet-Chanoine part du Sénégal |
+| 1898-1900 | Mission Voulet-Chanoine vers le lac Tchad (massacres) |
 :::
 
 :::formule Les missionnaires
@@ -50,7 +50,7 @@ objectifs:
 
 :::formule Des explorations aux conquêtes (1880-1900)
 Explorateur qui cartographie → traité signé avec un chef → mission militaire → rattachement à la colonie.
-- Stanley + Léopold II → État indépendant du Congo (1885) ; Brazza → Congo français ; Voulet-Chanoine → Soudan français.
+- Stanley + Léopold II → État indépendant du Congo (1885) ; Brazza → Congo français ; missions militaires (Archinard, Voulet-Chanoine) → Soudan français et Tchad.
 :::
 
 ## Méthode express
@@ -64,8 +64,8 @@ Explorateur qui cartographie → traité signé avec un chef → mission militai
 
 :::erreur Les erreurs qui coûtent des points
 1. Confondre **Stanley** (traverse l’Afrique, sert Léopold II) et **Livingstone** (missionnaire écossais, Zambezi) : Stanley est venu *le chercher* en 1871.
-2. Écrire que Caillié a « découvert » Tombouctou : les Tombouctou étaient déjà connus ; il en est le **premier Européen revenu vivant**.
-3. Oublier le **quartier d’origine** des explorateurs : sans guides et porteurs africains, aucune expédition ne réussit.
+2. Écrire que Caillié a « découvert » Tombouctou : la cité était célèbre depuis des siècles ; il est le **premier Européen à en revenir vivant**.
+3. Oublier le rôle des **Africains** (guides, interprètes, porteurs) : sans eux, aucune expédition ne réussit.
 4. Dire que les missionnaires ne font que coloniser : ils soignent et éduquent, et certains résistent aux abus.
 5. Mal dater : **1828** (Caillié) bien avant **1884-1885** (Berlin).
 :::

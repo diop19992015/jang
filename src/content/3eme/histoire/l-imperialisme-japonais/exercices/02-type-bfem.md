@@ -12,11 +12,11 @@ indices:
 
 Sujet de type BFEM — **L'impérialisme japonais.**
 
-**Document 1** (proclamation de l'amiral Matthew Perry aux habitants du Japon, 1853) : « Je suis chargé par le président des États-Unis de demander la paix et l'amitié entre nos nations. Si vous refusez, je ne réponds pas des conséquences. »
+**Document 1** (message de l'amiral Matthew Perry aux autorités japonaises, 1853 ; texte composé pour l'exercice) : « Je suis chargé par le président des États-Unis de demander la paix et l'amitié entre nos nations. Si vous refusez, je ne réponds pas des conséquences. »
 
-**Document 2** (dessin de presse japonais, 1895) : « Le samouraï vainqueur, sabre à la main, contemple le géant chinois à terre ; derrière lui, les pavillons européens observent en silence. »
+**Document 2** (dessin de presse japonais, 1895 ; description composée pour l'exercice) : « Le samouraï vainqueur, sabre à la main, contemple le géant chinois à terre ; derrière lui, les pavillons européens observent en silence. »
 
-**Document 3** (extrait d'un manuel d'histoire, 2019) : « En 1905, la victoire de Tsushima sur la Russie fit du Japon la première puissance d'Asie. Le pays avait en cinquante ans, de l'ouverture forcée à l'ère Meiji, transformé son économie et son armée. »
+**Document 3** (manuel d'histoire, 2019 ; texte composé pour l'exercice) : « En 1905, la victoire de Tsushima sur la Russie fit du Japon la première puissance d'Asie. Le pays avait en cinquante ans, de l'ouverture forcée à l'ère Meiji, transformé son économie et son armée. »
 
 **Partie A.** (4 points)
 1. Donnez pour chaque document : la **date**, l'**auteur ou le producteur** et la **nature** (texte ou image). (3 × 1 pt = 3 pts)
@@ -35,7 +35,7 @@ Sujet de type BFEM — **L'impérialisme japonais.**
 
 | Document | Date | Auteur / producteur | Nature |
 | --- | --- | --- | --- |
-| 1 | 1853 | amiral Matthew Perry (États-Unis) | Texte (proclamation) |
+| 1 | 1853 | amiral Matthew Perry (États-Unis) | Texte (message officiel) |
 | 2 | 1895 | dessinateur de presse (Japon) | Image (caricature/dessin) |
 | 3 | 2019 | auteur d'un manuel d'histoire | Texte (manuel) |
 
@@ -47,7 +47,7 @@ Le **document 2** (1895) est une source primaire de la guerre sino-japonaise : i
 
 - **Contexte** : les États-Unis et l'Europe cherchent des débouchés en Asie ; le Japon est fermé depuis 1639 (sakoku).
 - **Fait** : en juillet 1853, l'amiral **Perry** arrive avec ses « navires noirs » et menace le Japon ; en 1854, le **traité de Kanagawa** ouvre les ports.
-- **Conséquence** : des traités inégaux (1858) suppriment le droit de douane ; le mécontentement provoque la chute du shogunat en 1868.
+- **Conséquence** : des traités inégaux (1858) privent le Japon de la liberté de fixer ses douanes ; le mécontentement provoque la chute du shogunat en 1868.
 
 **4. Deux réformes de l'ère Meiji**
 

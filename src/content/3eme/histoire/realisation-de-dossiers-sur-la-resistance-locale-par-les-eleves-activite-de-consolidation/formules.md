@@ -28,7 +28,7 @@
 | Chiffres | recensement, effectifs | organisme + année |
 
 :::remarque Source primaire ou secondaire ?
-- **Primaire** = écrite ou produite **pendant** les événements (rapport de 1886 sur Lat Dior).
+- **Primaire** = écrite ou produite **pendant** les événements ou juste après (rapport de 1886 sur Lat Dior).
 - **Secondaire** = produite **après** (manuel d'histoire de 2020 sur la résistance).
 :::
 
@@ -45,24 +45,24 @@
 :::formule Repères à mémoriser
 | Date | Événement |
 | --- | --- |
-| 1854 | Général Faidherbe au Sénégal : début de l'expansion française |
-| 1859 | Lat Dior entre en résistance dans le Cayor |
+| 1854 | Faidherbe gouverneur du Sénégal : début de l'expansion française |
+| 1862 | Lat Dior devient damel du Cayor |
 | 1861 | Maba Diakhou Bâ agit dans le Rip |
 | 1864 | Mort d'El Hadj Omar Tall à Bandiagara |
-| 1867 | Mort de Maba Diakhou Bâ (juillet) |
+| 1867 | Mort de Maba Diakhou Bâ (18 juillet, Somb) |
 | 1886 | Mort de Lat Dior (27 octobre, Dékhelé) |
-| 1898 | Capturation de Samory Touré |
-| 1900 | Mort de Samory Touré en captivité (2 juin) |
+| 1898 | Capture de Samory Touré |
+| 1900 | Mort de Samory Touré en captivité au Gabon (2 juin) |
 :::
 
 ## Acteurs et lieux
 
 | Acteur | Fonction | Lieu | Dates |
 | --- | --- | --- | --- |
-| Lat Dior (Latyr Dior) | damel du Cayor | Cayor (actuel Sénégal) | résistance 1859-1886 |
+| Lat Dior (Lat Dior Ngoné Latyr Diop) | damel du Cayor | Cayor (actuel Sénégal) | résistance 1862-1886 |
 | Maba Diakhou Bâ | imam de Nioro du Rip | Rip | mort en 1867 |
-| Samory Touré | fondateur de l'empire wassoulou | Guinée-Mali-Côte d'Ivoire | 1830-1900 |
-| El Hadj Omar Tall | fondateur du royaume toucouleur | Futa Djallon, Bamako | 1797-1864 |
+| Samory Touré | fondateur de l'empire wassoulou | Guinée-Mali-Côte d'Ivoire | vers 1830-1900 (guerre contre la France 1882-1898) |
+| El Hadj Omar Tall | fondateur de l'empire toucouleur | Fouta-Toro, Ségou, Bandiagara | vers 1796-1864 |
 
 :::remarque Questions type BFEM sur ce chapitre
 1. Donne la nature et l'origine du document proposé.

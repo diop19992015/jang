@@ -22,8 +22,9 @@ objectifs:
 | Date | Événement |
 | --- | --- |
 | 1803 | Achat de la **Louisiane** à la France |
-| 1846-1848 | Guerre contre le Mexique : Texas, Californie |
+| 1846-1848 | Guerre contre le Mexique : Californie, Nouveau-Mexique (le Texas est annexé en 1845) |
 | 1861-1865 | **Guerre de Sécession** : fin de l'esclavage, industrie triomphante |
+| 1867 | Achat de l'**Alaska** à la Russie |
 | 1890 | **Première puissance industrielle** mondiale |
 | 1898 | **Guerre hispano-américaine** |
 :::
@@ -62,7 +63,7 @@ objectifs:
 - **Doctrine de Monroe** : principe de 1823 interdisant à l'Europe d'intervenir dans les Amériques.
 - **Destin manifeste** : idéologie de l'expansion vers l'Ouest.
 - **Hégémonie** : domination d'un État sur les autres, surtout par l'influence.
-- **Big stick** (« grosse massue ») : politique de Theodore Roosevelt, parler doucement mais frapper fort.
+- **Big stick** (« gros bâton ») : politique de Theodore Roosevelt, « parler doucement et porter un gros bâton », c'est-à-dire négocier en menaçant d'utiliser la force.
 - **Amendement Platt** : loi de 1901 plaçant Cuba sous tutelle américaine.
 - **Soft power / puissance douce** : influence culturelle et morale (Hollywood, anglais).
 - **Multinationale** : entreprise présente dans plusieurs pays.

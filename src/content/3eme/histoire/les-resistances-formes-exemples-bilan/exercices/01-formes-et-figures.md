@@ -11,7 +11,7 @@ indices:
 ## Énoncé
 
 **1.** Range chaque exemple dans la bonne forme de résistance (militaire, diplomatique, religieuse, économique) :
-- (a) Samory Touré négocie avec les Britanniques pour acheter des armes.
+- (a) Samory Touré signe un traité avec la France pour gagner du temps et négocie avec les Britanniques pour acheter des armes.
 - (b) Maba Diakhou Bâ mène une guerre sainte dans le Rip et le Saloum.
 - (c) Des paysans refusent de payer l’impôt et quittent leur village.
 - (d) Lat Dior prend les armes contre les Français au Cayor.
@@ -31,7 +31,7 @@ indices:
 ## Solution
 
 **1.**
-- (a) **Diplomatique** : Samory joue des puissances européennes entre elles (alliance avec les Britanniques contre les Français).
+- (a) **Diplomatique** : Samory joue des puissances européennes entre elles (traité de Bissandougou avec la France en 1887, négociations avec les Britanniques).
 - (b) **Religieuse** : la guerre sainte (djihad) mobilise autour du marabout Maba Diakhou Bâ.
 - (c) **Économique** : refuser l’impôt et la corvée, c’est couper aux Européens les ressources et le travail.
 - (d) **Militaire** : prendre les armes est un acte de guerre (Lat Dior meurt au combat en 1886).
@@ -47,5 +47,5 @@ indices:
 **4.** Deux acquis parmi : la conquête a été **ralentie** pendant des années (des combats coûtent cher aux Européens) ; les résistants sont devenus des **héros nationaux** qui nourrissent la prise de conscience politique et la décolonisation ; certains chefs ont obtenu des **négociations** (traités, reconnaissance de statuts).
 
 :::remarque Vérification
-Si tu hésites entre deux figures, pose la question « où ? » : Cayor → **Lat Dior** ; Rip/Saloum → **Maba** ; Guinée-Mali → **Samory** ; Ségou/Sahel → **Al Hadj Omar**.
+Si tu hésites entre deux figures, pose la question « où ? » : Cayor → **Lat Dior** ; Rip/Saloum → **Maba** ; Guinée-Mali → **Samory** ; Ségou, Kaarta et Médine → **Al Hadj Omar**.
 :::

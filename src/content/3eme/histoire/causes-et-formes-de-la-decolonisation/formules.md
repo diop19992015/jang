@@ -6,17 +6,21 @@
 | Date | Événement |
 | --- | --- |
 | janv.-févr. 1944 | Conférence de **Brazzaville** : évolution promise, indépendance refusée |
+| 1er décembre 1944 | Massacre des tirailleurs au camp de **Thiaroye** |
 | 26 juin 1945 | Signature de la **Charte de l’ONU** |
-| 24 octobre 1945 | Entrée en vigueur de l’**ONU** |
 | oct. 1945 | **Congrès de Manchester** (5e congrès panafricain) |
+| 24 octobre 1945 | Entrée en vigueur de la Charte : l’**ONU** existe officiellement |
+| 11 avril 1946 / 7 mai 1946 | Loi Houphouët-Boigny (fin du travail forcé) / loi Lamine Guèye (citoyenneté) |
 | 15 août 1947 | Indépendance de l’**Inde** (Gandhi, Nehru) |
-| 7 mai 1946 / 11 avril 1946 | Loi Lamine Guèye (citoyenneté) / loi Houphouët-Boigny (fin du travail forcé) |
-| 6 mars 1957 | Indépendance du **Ghana** (Nkrumah) : 1er pays d’Afrique noire |
-| 23 juin 1956 | **Loi-cadre Defferre** : suffrage universel dans les territoires |
+| 7 mai 1954 | Défaite française de **Diên Biên Phu** (Indochine) |
+| 1er novembre 1954 | Début de la guerre d’**Algérie** (FLN) |
 | 18-24 avril 1955 | Conférence de **Bandoeng** |
+| 23 juin 1956 | **Loi-cadre Defferre** : suffrage universel dans les territoires |
+| 6 mars 1957 | Indépendance du **Ghana** (Nkrumah) |
 | 28 sept.-2 oct. 1958 | Référendum puis indépendance de la **Guinée** (Sékou Touré) |
-| 1960 | **Année de l’Afrique** : dix-sept pays deviennent indépendants |
-| 1975 | Fin des décolonisations portugaises (Angola, Mozambique) |
+| 1960 | **Année de l’Afrique** : dix-sept pays deviennent indépendants, dont le Sénégal |
+| 18 mars 1962 | **Accords d’Évian** ; indépendance de l’Algérie le 5 juillet 1962 |
+| 1974-1975 | Indépendance des colonies portugaises (Guinée-Bissau, Angola, Mozambique…) |
 :::
 
 ## Les causes de la décolonisation
@@ -24,12 +28,13 @@
 :::formule Cause → conséquence
 | Cause | Conséquence |
 | --- | --- |
-| Échec et coût de la Seconde Guerre mondiale | Les métropoles sont affaiblies et ne peuvent plus maintenir l’ordre colonial |
+| Coût et défaites de la Seconde Guerre mondiale | Les métropoles sont affaiblies et ne peuvent plus maintenir l’ordre colonial |
+| Hostilité des États-Unis et de l’URSS au colonialisme | Les métropoles subissent une pression internationale |
 | Idéaux de liberté proclamés par les Alliés | Les peuples colonisés réclament les mêmes droits |
 | Charte de l’ONU (1945) | Le droit des peuples à disposer d’eux-mêmes devient une norme internationale |
 | Nationalismes et création de partis | L’indépendance devient un programme politique organisé |
 | Tirailleurs et travailleurs (grèves, Thiaroye) | Prise de conscience et pression sur les métropoles |
-| Mouvement de Bandung (1955) | Solidarité afro-asiatique et accélération des indépendances |
+| Conférence de Bandoeng (1955) | Solidarité afro-asiatique et accélération des indépendances |
 :::
 
 :::remarque Méthode « causes »
@@ -47,7 +52,7 @@ On te demande « Pourquoi la décolonisation ? ». Réponds toujours par **deux 
 | Sénégal | 1960 | Pacifique | Accords négociés avec la France |
 | Indochine | 1946-1954 | Armée | Viet-minh, Dien Bien Phu (7 mai 1954) |
 | Algérie | 1954-1962 | Armée | FLN, guerre de 8 ans, accords d’Évian |
-| Madagascar | 1947 | Armée | Insurrection et répression |
+| Madagascar | 1947-1948 | Insurrection écrasée | Répression sanglante ; indépendance négociée en 1960 |
 | Kenya | 1952-1960 | Armée | Guérilla des Mau Mau |
 :::
 

@@ -34,7 +34,7 @@ Quelle était la durée habituelle de la journée ouvrière vers 1880-1900 ?
 - [ ] 6 heures, avec retraite à 55 ans
 - [ ] 10 heures, avec assurance chômage
 
-> Avant les lois protectrices (10 heures en France en 1900), l’ouvrier travaille 12 à 15 heures par jour, six jours sur sept, sans retraite ni assurance : aucune protection sociale n’existe encore.
+> Avant les lois protectrices (en France, 11 heures en 1900 puis 10 heures en 1904), l’ouvrier travaille 12 à 15 heures par jour, six jours sur sept, le plus souvent sans retraite ni assurance.
 
 ## Question
 
@@ -178,3 +178,47 @@ Quelle conséquence la misère ouvrière entraîne-t-elle à la fin du XIXe siè
 - [ ] La fin de l'urbanisation.
 
 > Pour défendre leurs droits, les ouvriers s'organisent en syndicats et adhèrent aux idées socialistes.
+
+## Question
+
+Qui sont les « robber barons » (« barons voleurs ») ?
+
+- [ ] Des pirates qui attaquent les navires marchands
+- [x] De grands capitalistes américains (Rockefeller, Carnegie, Morgan) enrichis par la concentration
+- [ ] Des nobles anglais ruinés par l'industrie
+- [ ] Des chefs syndicaux américains
+
+> Leurs adversaires les surnomment ainsi, car leur fortune colossale vient souvent d'une concurrence sans règle qui écrase les petites entreprises.
+
+## Question
+
+Quel pays met en place le premier des assurances sociales obligatoires (maladie, accidents, vieillesse) entre 1883 et 1889 ?
+
+- [ ] La France
+- [ ] Les États-Unis
+- [x] L'Allemagne de Bismarck
+- [ ] L'Angleterre
+
+> Bismarck veut améliorer le sort des ouvriers pour les détourner du socialisme : l'Allemagne devient un modèle de protection sociale.
+
+## Question
+
+Que réclame le chartisme en Angleterre (1838-1848) ?
+
+- [ ] La destruction des machines
+- [x] Le droit de vote pour les ouvriers
+- [ ] La fin du libre-échange
+- [ ] L'interdiction des syndicats
+
+> La « Charte du peuple » demande notamment le suffrage universel masculin ; ses pétitions sont rejetées par le Parlement.
+
+## Question
+
+Qu'appelle-t-on la « première mondialisation » (vers 1870-1914) ?
+
+- [ ] La conquête de l'Amérique par Christophe Colomb
+- [x] L'essor sans précédent des échanges de marchandises, de capitaux et d'hommes entre les continents
+- [ ] La création de l'ONU
+- [ ] La fin du commerce international
+
+> Chemins de fer, navires à vapeur et câbles télégraphiques relient les continents ; des millions d'Européens émigrent vers l'Amérique.

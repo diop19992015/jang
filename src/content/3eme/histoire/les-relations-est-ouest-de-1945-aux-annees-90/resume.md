@@ -32,7 +32,10 @@ Affrontement **idéologique, politique et militaire** entre le bloc **capitalist
 | 1949 | Bombe atomique soviétique ; création de la RFA et de la RDA |
 | 1961 | Mur de Berlin (13 août) ; Gagarine dans l’espace |
 | 1962 | Crise de Cuba (octobre) : le monde au bord de la guerre nucléaire |
+| 1968 | Printemps de Prague écrasé par les chars du pacte de Varsovie |
+| 1972 | SALT I (Nixon-Brejnev) |
 | 1975 | Acte final d’Helsinki (détente) |
+| 1979 | Invasion de l’Afghanistan par l’URSS : fin de la détente |
 | 1985 | Gorbatchev au pouvoir : glasnost et perestroïka |
 | 9 nov. 1989 | Chute du mur de Berlin |
 | 3 oct. 1990 | Réunification de l’Allemagne |
@@ -40,14 +43,14 @@ Affrontement **idéologique, politique et militaire** entre le bloc **capitalist
 :::
 
 :::formule La détente
-Période de **détente des relations Est-Ouest** (1953-1975 environ) : dialogue, sommets, limitation des armes (SALT I, 1972), Acte final d’Helsinki (1975). Elle réduit les tensions **sans** supprimer la rivalité.
+Période d’**apaisement des relations Est-Ouest** (1953-1975 environ : coexistence pacifique, puis détente après 1962) : dialogue, sommets, limitation des armes (SALT I, 1972), Acte final d’Helsinki (1975). Elle réduit les tensions **sans** supprimer la rivalité.
 :::
 
 ## Méthode express
 
 1. **Définir** la guerre froide en une phrase : affrontement États-Unis / URSS, 1947-1991, sans combat direct.
 2. **Expliquer le principe** : chacun a peur de la riposte nucléaire (destruction mutuelle assurée) → pas de guerre ouverte.
-3. **Situer les étapes** : rideau de fer (1946) → blocs (1947-1949) → crises (1961, 1962) → détente (1953-1975) → fin (1985-1991).
+3. **Situer les étapes** : rideau de fer (1946) → blocs (1947-1955) → coexistence pacifique et crises (1953-1962) → détente (1962-1975) → nouvelle tension (1979-1985) → fin (1985-1991).
 4. **Comparaison au BFEM** : savoir opposer le **blocus de Berlin (1948-1949)** (ravitaillement, échec de l’URSS) et le **mur de Berlin (1961)** (séparation des populations).
 5. **Rédiger une réponse argumentée** : thèse (« la guerre froide est une paix armée ») → preuves datées (OTAN, Varsovie, course aux armements) → exemple (Cuba 1962) → conclusion (fin en 1991).
 

@@ -34,7 +34,7 @@ Quel événement sauve le Parti communiste chinois et fait l'ascension de Mao Ze
 - [ ] La création de la Tongmenghui en 1905
 - [ ] L'abdication de l'empereur Puyi en 1912
 
-> Encerclés dans le Jiangxi, plus de 100 000 communistes parcourent plus de 10 000 km en un an. Environ 8 000 à 10 000 arrivent au Yan'an : le parti survit et Mao devient le leader incontesté.
+> Encerclés dans le Jiangxi, près de 90 000 communistes parcourent plus de 10 000 km en un an. Environ 8 000 à 10 000 arrivent dans le Shaanxi : le parti survit et Mao s'impose comme son chef.
 
 ## Question
 
@@ -100,7 +100,7 @@ Où et quand le Parti communiste chinois est-il fondé ?
 - [ ] À Wuchang, en 1911
 - [ ] À Yan'an, en 1935
 
-> Le PCC naît à Shanghai en 1921 ; Mao Zedong fait partie des fondateurs.
+> Le PCC naît à Shanghai en juillet 1921 ; Mao Zedong fait partie des délégués du premier congrès.
 
 ## Question
 
@@ -130,10 +130,10 @@ Quelle est la destination finale de la Longue Marche (1934-1935) ?
 
 - [ ] Shanghai
 - [ ] Pékin
-- [x] Yan'an, dans le nord-ouest de la Chine
+- [x] Le Shaanxi, dans le nord-ouest de la Chine (région de Yan'an)
 - [ ] Taïwan
 
-> Partis du Jiangxi, les communistes parcourent environ $12\,000$ km pour échapper au Kuomintang.
+> Partis du Jiangxi, les communistes parcourent plus de 10 000 km pour échapper au Kuomintang ; Yan'an devient ensuite leur capitale.
 
 ## Question
 
@@ -178,3 +178,47 @@ Pourquoi Sun Wen est-il appelé le « père de la République chinoise » ?
 - [ ] Parce qu'il était le dernier empereur.
 
 > Sun Wen est honoré à la fois par Taïwan et par la Chine populaire comme fondateur de la République.
+
+## Question
+
+Quel territoire la Chine cède-t-elle à la Grande-Bretagne par le traité de Nankin (1842) ?
+
+- [ ] Taïwan
+- [x] Hong Kong
+- [ ] Macao
+- [ ] La Mandchourie
+
+> Après la première guerre de l'opium, la Chine doit céder Hong Kong et ouvrir des ports : c'est le premier des « traités inégaux ».
+
+## Question
+
+Qui est le dernier empereur de Chine, qui abdique en février 1912 ?
+
+- [ ] Yuan Shikai
+- [x] Puyi
+- [ ] Sun Wen
+- [ ] Cixi
+
+> Puyi n'est qu'un enfant : son abdication, obtenue par Yuan Shikai, met fin à la dynastie Qing.
+
+## Question
+
+Que tente de faire le général Yuan Shikai en 1915-1916 ?
+
+- [ ] Fonder le Parti communiste
+- [x] Se faire proclamer empereur
+- [ ] Rendre le pouvoir à Sun Wen
+- [ ] Envahir le Japon
+
+> Sa tentative échoue ; à sa mort en 1916, la Chine se divise entre les seigneurs de la guerre.
+
+## Question
+
+Que décide la conférence de Zunyi en janvier 1935, pendant la Longue Marche ?
+
+- [ ] La fin de la Longue Marche
+- [ ] L'alliance avec le Japon
+- [x] Mao Zedong prend une place décisive à la direction du Parti communiste
+- [ ] La proclamation de la République populaire
+
+> Critiquant les chefs qui ont perdu le Jiangxi, Mao s'impose à Zunyi et devient peu à peu le chef incontesté du Parti.

@@ -59,9 +59,9 @@ Remarque : Bessemer (1856) et Suez (1869) précèdent le début officiel de la d
 
 **Activité 3 — réponses.**
 
-1. Les deux nouvelles sources d’énergie sont **l’électricité** (produite par les dynamos dès 1870) et **le pétrole** (dont on tire l’essence et le kérosène, notamment après le forage de Spindletop en 1901) ; à elles trois avec le charbon, elles portent l’industrie de 1870 à 1914.
+1. Les deux nouvelles sources d’énergie sont **l’électricité** (produite par les dynamos dès 1870) et **le pétrole** (dont on tire l’essence et le kérosène, notamment après le forage de Spindletop en 1901) ; avec le charbon, qui reste dominant, elles font tourner l’industrie de 1870 à 1914.
 2. Deux nouvelles industries : la **sidérurgie** (acier de Bessemer puis Martin-Siemens) et l’**industrie automobile** (Benz 1885, puis chaîne de montage de Ford en 1913) ; on peut aussi citer la chimie, l’industrie électrique et l’aéronautique.
 
 :::remarque Vérification
-Si ta chronologie place l’automobile de Benz avant l’ampoule d’Edison (1879), relis les dates : Benz = 1885. et Souviens-toi que Spindletop est un puits de pétrole, pas un bateau : il donne le carburant des moteurs à explosion.
+Si ta chronologie place l’automobile de Benz avant l’ampoule d’Edison (1879), relis les dates : Benz = 1885. Et souviens-toi que Spindletop est un puits de pétrole, pas un bateau : il donne le carburant des moteurs à explosion.
 :::

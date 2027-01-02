@@ -178,3 +178,47 @@ Quand le Sénégal devient-il membre de l'ONU ?
 - [ ] Le 24 octobre 1945
 
 > Le Sénégal est admis à l'ONU le 28 septembre 1960, quelques mois après son indépendance.
+
+## Question
+
+Quels pays organisent la conférence de Bandoeng ?
+
+- [ ] Les États-Unis et l'URSS
+- [x] La Birmanie, Ceylan, l'Inde, l'Indonésie et le Pakistan
+- [ ] La France et le Royaume-Uni
+- [ ] L'Égypte, le Ghana et la Guinée
+
+> Cinq pays d'Asie récemment indépendants convoquent la conférence ; l'Indonésie de Sukarno l'accueille.
+
+## Question
+
+Pourquoi la France et le Royaume-Uni ne participent-ils pas à la conférence de Bandoeng ?
+
+- [ ] Parce qu'ils sont en guerre l'un contre l'autre.
+- [x] Parce que la conférence réunit des pays d'Asie et d'Afrique qui dénoncent le colonialisme : les puissances coloniales ne sont pas invitées.
+- [ ] Parce qu'ils ont refusé de rejoindre l'ONU.
+- [ ] Parce que la conférence se tient en Europe.
+
+> Bandoeng est une conférence afro-asiatique : ni les puissances coloniales ni les deux Grands (États-Unis, URSS) n'y sont invités.
+
+## Question
+
+Quels dirigeants se réunissent à Brioni en juillet 1956 pour préparer le non-alignement ?
+
+- [ ] Staline, Truman et Churchill
+- [x] Tito, Nasser et Nehru
+- [ ] Sukarno, Mao et Hô Chi Minh
+- [ ] Nkrumah, Sékou Touré et Senghor
+
+> Tito (Yougoslavie), Nasser (Égypte) et Nehru (Inde) se réunissent à Brioni : ils préparent ce qui deviendra, en 1961 à Belgrade, le mouvement des non-alignés.
+
+## Question
+
+Lequel de ces pays africains participe à la conférence de Bandoeng en 1955 ?
+
+- [x] L'Égypte
+- [ ] Le Sénégal
+- [ ] La Côte d'Ivoire
+- [ ] Le Mali
+
+> Les six pays africains présents sont l'Égypte, l'Éthiopie, le Liberia, la Libye, le Soudan et la Côte-de-l'Or (futur Ghana). Le Sénégal, la Côte d'Ivoire et le Mali sont encore des colonies françaises en 1955.

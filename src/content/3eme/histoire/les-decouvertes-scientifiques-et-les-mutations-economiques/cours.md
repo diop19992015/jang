@@ -20,7 +20,7 @@ L’**industrialisation** débute en Angleterre vers **1760** : c’est la premi
 À partir des années **1870**, un ensemble de découvertes techniques transforme profondément l’économie mondiale : c’est la **deuxième révolution industrielle**.
 
 :::definition Deuxième révolution industrielle
-Période s’étendant de **1870 à 1914**, marquée par trois révolutions simultanées : une révolution **énergétique** (électricité et pétrole), une révolution **matérielle** (acier et chimie) et une révolution des **transports et des communications** (chemin de fer, automobile, télégraphe).
+Période s’étendant de **1870 à 1914**, marquée par trois révolutions simultanées : une révolution **énergétique** (électricité et pétrole), une révolution des **matériaux** (acier et chimie) et une révolution des **transports et des communications** (automobile, avion, téléphone, radio, s’ajoutant au chemin de fer et au télégraphe).
 :::
 
 :::remarque Bien dater les deux révolutions
@@ -54,20 +54,20 @@ Ce n’est pas seulement l’apparition de nouvelles énergies : c’est qu’on
 
 :::erreur Deux confusions à éviter
 1. L’électricité n’est pas une industrie : c’est une **source d’énergie** ; l’industrie électrique, elle, **fabrique** dynamos et moteurs.
-2. Le charbon n’est pas une énergie « nouvelle » : il vient de la première révolution industrielle, mais il reste dominant en 1914 — c’est l’énergie du **charbon qui ne quitte pas** la scène.
+2. Le charbon n’est pas une énergie « nouvelle » : il vient de la première révolution industrielle, mais il reste l’énergie **dominante** en 1914.
 :::
 
 ## Les nouvelles industries
 
-**La sidérurgie (industrie de l’acier).** Le procédé **Bessemer** (1856) puis le procédé **Martin-Siemens** (1864) permettent de produire de l’acier en grandes quantités et à faible coût. L’acier remplace le fer : il sert à construire ponts, rails, navires et structures métalliques (pont de Brooklyn, 1883), et à armer les marines de guerre. Dans le bassin de la **Ruhr**, l’allemand **Krupp** (Essen) devient le roi du fer et de l’acier.
+**La sidérurgie (industrie de l’acier).** Le procédé **Bessemer** (1856) puis le procédé **Martin-Siemens** (1864) permettent de produire de l’acier en grandes quantités et à faible coût ; le procédé **Thomas-Gilchrist** (1878) permet d’utiliser les minerais de fer phosphoreux, comme la « minette » de Lorraine. L’acier remplace le fer : il sert à construire ponts, rails, navires et structures métalliques (pont de Brooklyn, 1883), et à armer les marines de guerre. Dans le bassin de la **Ruhr**, l’allemand **Krupp** (Essen) devient le roi du fer et de l’acier.
 
-**La chimie.** Nouveaux produits : colorants de synthèse (domination allemande), **dynamite** d’Alfred Nobel (1867), engrais artificiels, produits pharmaceutiques, soda (procédé Solvay, 1861). L’Allemagne devient la première puissance chimique du monde.
+**La chimie.** Nouveaux produits : colorants de synthèse (domination allemande), **dynamite** d’Alfred Nobel (1867), engrais artificiels, produits pharmaceutiques, soude (procédé Solvay, 1861). L’Allemagne devient la première puissance chimique du monde.
 
 **L’industrie automobile.** Karl Benz construit la première automobile à moteur en **1885** (brevetée en 1886). Aux États-Unis, Henry Ford généralise la **chaîne de montage** (1913) et produit la Ford T (à partir de **1908**) à prix réduit : l’automobile devient un produit de masse.
 
 **L’aviation.** Les frères **Wright** réalisent le premier vol motorisé le **17 décembre 1903** (Kitty Hawk) ; Santos-Dumont fait voler le 14-bis près de Paris en **1906**.
 
-**L’industrie électrique.** Les sociétés d’Edison, de Thomson et de Westinghouse fabriquent dynamos, moteurs et matériel d’éclairage : l’électricité devient elle-même une grande industrie.
+**L’industrie électrique.** Les sociétés d’Edison (General Electric), de Westinghouse aux États-Unis, de Siemens et d’AEG en Allemagne fabriquent dynamos, moteurs, câbles et matériel d’éclairage : la production de matériel électrique devient elle-même une grande industrie.
 
 :::formule Les nouvelles industries à connaître
 | Industrie | Innovation clé | Pionnier et date |
@@ -83,7 +83,7 @@ Ce n’est pas seulement l’apparition de nouvelles énergies : c’est qu’on
 
 La deuxième révolution industrielle est aussi une révolution **scientifique** : les découvertes des laboratoires passent directement dans les usines.
 
-**Les progrès des sciences.** Dimitri Mendeleïev dresse son **tableau périodique des éléments** en 1869 : la chimie devient une science de prédiction, qui aide à créer de nouveaux matériaux. Louis **Pasteur** (1822-1895) démontre le rôle des micro-organismes : pasteurisation (1865), vaccins (charbon 1881, rage 1885) — la médecine industrielle et l’hygiène publique en découlent.
+**Les progrès des sciences.** Dimitri Mendeleïev dresse son **tableau périodique des éléments** en 1869 : la chimie devient une science de prédiction, qui aide à créer de nouveaux matériaux. Louis **Pasteur** (1822-1895) démontre le rôle des micro-organismes : pasteurisation (1865), vaccins (charbon 1881, rage 1885) — la médecine moderne et l’hygiène publique en découlent.
 
 **Les laboratoires d’entreprise.** En Allemagne, les grandes firmes chimiques créent des **laboratoires de recherche** payés par les industriels : la science devient une force productive. Les **universités techniques** allemandes forment les ingénieurs qui alimentent la Ruhr et les usines électriques.
 
@@ -104,7 +104,7 @@ Quand un sujet demande d’expliquer une mutation économique, présente toujour
 
 **Le cinéma.** Les frères Lumière projettent le premier film devant un public payant le **28 décembre 1895** à Paris.
 
-**Les chemins de fer et les bateaux à vapeur.** Le réseau ferroviaire se développe avec les rails d’acier et des locomotives plus puissantes. Les paquebots à vapeur (Mauretania et Titanic, **1912**) relient les continents en quelques jours, et les pétroliers comme les navires de charge font baisser le coût des échanges.
+**Les chemins de fer et les bateaux à vapeur.** Le réseau ferroviaire se développe avec les rails d’acier et des locomotives plus puissantes. Les paquebots à vapeur (Mauretania en 1907, Titanic en **1912**) relient les continents en quelques jours, et les pétroliers comme les navires de charge font baisser le coût des échanges.
 
 **Les canaux.** Le **canal de Suez** est ouvert en **1869**, le **canal de Panama** en **1914** : les deux océans sont reliés et le commerce mondial est bouleversé.
 
@@ -125,19 +125,19 @@ La deuxième révolution industrielle déplace le centre de gravité de l’éco
 
 - l’**Allemagne** (Ruhr, Krupp) et les **États-Unis** (Pittsburgh, Chicago, Ford) dépassent l’Angleterre ;
 - le **Japon**, après la restauration de Meiji (1868), s’industrialise rapidement ;
-- la **France** se spécialise dans les produits de luxe (automobiles de prestige, mode) et reste très agricole ;
+- la **France** est pionnière de l’automobile, de l’aviation et de l’hydroélectricité, et forte dans les produits de luxe, mais elle reste très agricole ;
 - la **Belgique** et la **Lorraine** (minette) demeurent des foyers sidérurgiques importants.
 
 :::remarque Un déplacement des puissances
-Vers 1913, l’Allemagne et les États-Unis produisent chacun autant d’acier que le Royaume-Uni : la hiérarchie industrielle du XIXe siècle est renversée. Ce basculement prépare les rivalités qui mèneront à la Première Guerre mondiale.
+En 1913, les États-Unis produisent environ quatre fois plus d’acier que le Royaume-Uni, et l’Allemagne plus du double : la hiérarchie industrielle du XIXe siècle est renversée. Ce basculement prépare les rivalités qui mèneront à la Première Guerre mondiale.
 :::
 
 ## Le Sénégal au temps de la révolution industrielle
 
-Au XIXe siècle, l’économie du Sénégal repose sur la **traite** puis sur l’exportation de l’**arachide**, vendue à l’Europe pour y fabriquer de l’huile. Les équipements de la révolution industrielle y pénètrent par la colonisation :
+Au XIXe siècle, l’économie du Sénégal repose sur la **traite** (des esclaves jusqu’à son interdiction, puis de la gomme) puis sur l’exportation de l’**arachide**, vendue à l’Europe pour y fabriquer de l’huile. Les équipements de la révolution industrielle y pénètrent par la colonisation :
 
-- le **chemin de fer Dakar-Saint-Louis**, commencé en 1885 et achevé en **1906**, est prolongé vers le Soudan français (Koulikoro) en **1924** : il achemine l’arachide vers le port ;
-- le **port de Dakar**, agrandi à la fin du XIXe siècle, devient une escale stratégique des paquebots et des navires de commerce ;
+- le **chemin de fer Dakar-Saint-Louis** est ouvert en **1885** ; la ligne Thiès-Kayes, commencée en 1907, relie ensuite Dakar au fleuve Niger (Bamako, Koulikoro) en **1923-1924** : le rail achemine l’arachide vers le port ;
+- le **port de Dakar**, agrandi à partir de 1898, devient une escale stratégique des paquebots et des navires de commerce ;
 - lampes à pétrole, machines à vapeur et premiers réseaux électriques apparaissent dans les villes coloniales.
 
 :::remarque Le Sénégal relié au marché mondial

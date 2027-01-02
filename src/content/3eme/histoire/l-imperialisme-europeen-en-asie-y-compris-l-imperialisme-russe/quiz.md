@@ -12,7 +12,7 @@ Quel événement fait de l'Inde le « joyau de la couronne » britannique ?
 - [ ] Le traité de Nankin en 1842
 - [ ] La création de l'Indochine française en 1887
 
-> Plassey (1757) donne le Bengale à la Compagnie, mais c'est après l'écrasement de la révolte des **cipayes** (1857) que la couronne britannique gouverne l'Inde directement ; Victoria devient impératrice d'Inde en 1876.
+> Plassey (1757) donne le Bengale à la Compagnie, mais c'est après l'écrasement de la révolte des **cipayes** (1857) que la couronne britannique gouverne l'Inde directement ; Victoria devient impératrice des Indes en 1876.
 
 ## Question
 
@@ -34,7 +34,7 @@ Quelle est la particularité de l'impérialisme russe en Asie ?
 - [ ] Il n'a jamais touché à l'Asie centrale
 - [ ] Il concerne uniquement l'Inde
 
-> La Russie conquiert la **Sibérie** à partir de 1581, atteint le Pacifique (Vladivostok, 1860), annexe l'Asie centrale (1860-1880) et bâtit le **transsibérien** (1891) : une expansion continue, par voie de terre.
+> La Russie conquiert la **Sibérie** à partir de 1581, atteint le Pacifique (Vladivostok, 1860), annexe l'Asie centrale (1860-1885) et bâtit le **transsibérien** (1891) : une expansion continue, par voie de terre.
 
 ## Question
 
@@ -45,7 +45,7 @@ La France a créé son empire d'Indochine autour de :
 - [ ] Hong Kong et Shanghai
 - [ ] Moscou et Vladivostok
 
-> L'Indochine française naît de la prise de **Sài Gòn** (1859), du protectorat sur le **Cambodge** (1863) puis sur l'**Annam** et le **Tonkin** (1883-1884) : l'ensemble est érigé en Union indochine en **1887**.
+> L'Indochine française naît de la prise de **Sài Gòn** (1859), du protectorat sur le **Cambodge** (1863) puis sur l'**Annam** et le **Tonkin** (1883-1884) : l'ensemble est érigé en Union indochinoise en **1887**.
 
 ## Question
 
@@ -178,3 +178,47 @@ Quelles ressources la France exploite-t-elle principalement en Indochine ?
 - [ ] L'or et les diamants
 
 > L'Indochine est une colonie d'exploitation : rizières du delta du Mékong, plantations d'hévéas et mines de charbon.
+
+## Question
+
+Qu'appelle-t-on le « Grand Jeu » au XIXᵉ siècle ?
+
+- [ ] Une compétition sportive entre la Chine et le Japon
+- [x] La rivalité entre la Russie et la Grande-Bretagne pour le contrôle de l'Asie centrale
+- [ ] Le partage de l'Afrique à Berlin
+- [ ] La guerre de l'opium
+
+> En avançant vers l'Afghanistan, la Russie inquiète les Britanniques, qui craignent pour l'Inde : les deux empires s'affrontent par la diplomatie et l'espionnage.
+
+## Question
+
+Quelle puissance asiatique bat la Russie en 1904-1905 et lui prend Port Arthur ?
+
+- [ ] La Chine
+- [ ] L'Inde
+- [x] Le Japon
+- [ ] L'Indochine
+
+> La victoire du Japon sur la Russie (1905) surprend le monde : pour la première fois, une puissance asiatique bat une grande puissance européenne.
+
+## Question
+
+Quelle puissance européenne colonise l'Indonésie (les « Indes néerlandaises ») ?
+
+- [ ] Le Portugal
+- [x] Les Pays-Bas
+- [ ] La France
+- [ ] L'Espagne
+
+> Présents dès le début du XVIIᵉ siècle avec leur Compagnie des Indes orientales, les Néerlandais contrôlent tout l'archipel au XIXᵉ siècle.
+
+## Question
+
+Quel dirigeant vietnamien, alors appelé Nguyễn Ái Quốc, fonde le parti communiste indochinois en 1930 ?
+
+- [ ] Sukarno
+- [ ] Mao Zedong
+- [x] Hô Chi Minh
+- [ ] Nehru
+
+> Nguyễn Ái Quốc, futur Hô Chi Minh, organise la lutte contre la domination française ; il proclame l'indépendance du Vietnam en 1945.

@@ -11,7 +11,7 @@ objectifs:
 ---
 
 :::remarque À quoi ça sert au BFEM ?
-Les résistances africaines sont le cœur « africain » du programme : on te demande de définir les formes de résistance, de citer des exemples précis (au Sénégal : Lat Dior, Samory Touré, Maba Diakhou Bâ), puis de faire un bilan argumenté. Une question de cours type est : « Montrez que les Africains ont résisté à la colonisation. » Appuie-toi toujours sur des noms, des dates et des lieux.
+Les résistances africaines sont le cœur « africain » du programme : on te demande de définir les formes de résistance, de citer des exemples précis (au Sénégal : Lat Dior, Maba Diakhou Bâ, Cheikh Ahmadou Bamba, Aline Sitoé Diatta ; en Afrique de l’Ouest : Samory Touré), puis de faire un bilan argumenté. Une question de cours type est : « Montrez que les Africains ont résisté à la colonisation. » Appuie-toi toujours sur des noms, des dates et des lieux.
 :::
 
 ## Qu’est-ce que résister ?
@@ -28,9 +28,9 @@ Résister, ce n’est pas seulement combattre : on résiste aussi en négociant,
 | Forme | Ce que l’on fait | Exemple |
 | --- | --- | --- |
 | **Militaire** | Batailles, guérilla, contre-attaques | Lat Dior au Cayor, Samory en Wassoulou, Béhanzin au Dahomey |
-| **Diplomatique** | Alliances, traités, jeu entre puissances | Samory s’allie aux Britanniques contre les Français |
-| **Religieuse** | Guerre sainte (djihad), État des marabouts | Maba Diakhou Bâ, Al Hadj Omar, révoltes maraboutiques |
-| **Économique et culturelle** | Refus de l’impôt, du travail forcé, maintien des langues et coutumes | Paysans qui fuient les villages pour échapper à la corvée |
+| **Diplomatique** | Alliances, traités, jeu entre puissances | Samory signe des traités avec la France (Bissandougou, 1887) pour gagner du temps et cherche l’appui des Britanniques |
+| **Religieuse** | Guerre sainte (djihad), État des marabouts, ou refus pacifique fondé sur la foi | Maba Diakhou Bâ, Al Hadj Omar ; Cheikh Ahmadou Bamba (résistance pacifique) |
+| **Économique et culturelle** | Refus de l’impôt, du travail forcé, maintien des langues et coutumes | Paysans qui fuient les villages pour échapper à la corvée ; Aline Sitoé Diatta en Casamance |
 :::
 
 :::remarque Résistances « classiques » et résistances « modernes »
@@ -49,32 +49,40 @@ Les résistances **classiques** (XIXe siècle) sont militaires et politiques : c
 :::formule Exemples africains à connaître
 | Dates | Résistant / révolte | Région | Issue |
 | --- | --- | --- | --- |
-| 1848-1864 | **Al Hadj Omar Tall** | Empire toucouleur (Ségou, Kaarta) | Il assiège Médine (1857) ; meurt en 1864 |
-| 1861-1886 | **Lat Dior** | Cayor (Sénégal) | Tué le 27 octobre 1886 à Dékhelé |
+| 1852-1864 | **Al Hadj Omar Tall** | Empire toucouleur (Ségou, Kaarta) | Il assiège Médine (1857) ; meurt en 1864 |
+| 1862-1886 | **Lat Dior** | Cayor (Sénégal) | Tué le 27 octobre 1886 à Dékhelé |
 | 1861-1867 | **Maba Diakhou Bâ** | Rip et Saloum (Sénégal) | Tué le 18 juillet 1867 à Somb |
 | 1882-1898 | **Samory Touré** | Empire wassoulou (Guinée, Mali) | Capturé en 1898, mort en déportation en 1900 |
 | 1890-1894 | **Béhanzin** | Dahomey (actuel Bénin) | Déporté à la Martinique en 1894 |
-| 1898-1900 | Révolte de **Rabah** | Bornou (Tchad) | Battu en 1900 |
+| 1896 | **Ménélik II** | Éthiopie | Victoire d’**Adoua** sur l’Italie : indépendance préservée |
+| 1899-1900 | Résistance de **Rabah** | Bornou (Tchad) | Tué à Kousséri en 1900 |
 | 1905-1907 | Révolte **Maji Maji** | Afrique orientale allemande (Tanzanie) | Écrasée, famine |
 | 1904-1908 | Résistance des **Héréros** | Sud-Ouest africain (Namibie) | Écrasée : génocide colonial |
 :::
 
 :::exemple Le djihad d’Al Hadj Omar
-Al Hadj Omar Tall, marabout toucouleur, mène une guerre sainte à partir de 1848 : il conquiert le Kaarta et Ségou (1861) et crée un empire. En 1857, il assiège le fort français de **Médine**, tenu par le commandant Paul Holle, qui résiste : le siège échoue et marque les limites de la conquête française.
+Al Hadj Omar Tall, marabout toucouleur né dans le Fouta-Toro (Sénégal), s’installe à Dinguiraye (Guinée actuelle) vers 1849 et lance sa guerre sainte en 1852 : il conquiert le Kaarta (1854-1855), puis Ségou (1861) et le Macina (1862), et crée un vaste empire. En 1857, il assiège le fort français de **Médine**, tenu par le commandant Paul Holle, qui résiste : le siège échoue et marque les limites de la conquête française.
 :::
 
 ## Les résistances au Sénégal
 
-Le Sénégal est un des meilleurs exemples du programme : quatre grandes figures se succèdent.
+Le Sénégal est un des meilleurs exemples du programme. Samory Touré n’est pas sénégalais, mais il est étudié avec eux car il combat la même conquête française partie du Sénégal.
 
-:::formule Les quatre figures de la résistance sénégalaise
+:::formule Les quatre grandes figures de la résistance en Sénégambie et au Soudan
 | Figure | Période | Ce qu’elle a fait | Issue |
 | --- | --- | --- | --- |
-| **Al Hadj Omar Tall** | 1848-1864 | Guerre sainte toucouleur ; siège de Médine (1857) | Mort en 1864 à Bandiagara |
+| **Al Hadj Omar Tall** | 1852-1864 | Guerre sainte toucouleur ; siège de Médine (1857) | Mort en 1864 près de Bandiagara |
 | **Maba Diakhou Bâ** | 1861-1867 | État religieux (imamat) dans le Rip et le Saloum ; guerre sainte | Tué le **18 juillet 1867 à Somb** (bataille de Fandane-Thiouthioune) face au roi du Sine |
-| **Lat Dior** | 1861-1886 | Damel du Cayor : refuse le protectorat, alliance avec Maba, **refus du chemin de fer** | Tué le **27 octobre 1886 à Dékhelé** en défendant le Cayor |
-| **Samory Touré** | 1882-1898 | Empire wassoulou : guerre contre les Français, alliances diplomatiques | Capturé en **septembre 1898**, déporté, mort en 1900 |
+| **Lat Dior** | 1862-1886 | Damel du Cayor : refuse le protectorat, alliance avec Maba, **refus du chemin de fer** | Tué le **27 octobre 1886 à Dékhelé** en défendant le Cayor |
+| **Samory Touré** | 1882-1898 | Empire wassoulou : guerre contre les Français, traités et négociations | Capturé le **29 septembre 1898** à Guélémou (Côte d’Ivoire actuelle), déporté au Gabon, mort en 1900 |
 :::
+
+### D’autres résistants sénégalais
+
+- **Alboury Ndiaye**, dernier bourba du **Djolof**, combat les Français puis s’exile vers l’est en 1890 ; il meurt au Niger vers 1901.
+- **Mamadou Lamine Dramé**, marabout soninké, mène une guerre sainte dans le haut Sénégal (1885-1887).
+- **Cheikh Ahmadou Bamba** (vers 1853-1927), fondateur du mouridisme, refuse de se soumettre sans prendre les armes : les Français le déportent au **Gabon (1895-1902)**, puis en Mauritanie. C’est une résistance **pacifique et religieuse** (le Magal de Touba en garde la mémoire).
+- **Aline Sitoé Diatta**, prêtresse de Kabrousse (Casamance), appelle à refuser les réquisitions de riz et les cultures imposées pendant la Seconde Guerre mondiale ; arrêtée en 1943, elle meurt en déportation à Tombouctou en 1944. C’est une résistance **économique et culturelle**.
 
 ### Le chemin de fer et la fin de Lat Dior
 
@@ -92,7 +100,8 @@ Une inversion de dates fait perdre toute la question.
 
 Samory Touré, fondateur de l’**empire wassoulou**, combine plusieurs formes de résistance :
 - **militaire** : armées bien organisées, retraite en profondeur, guérilla ;
-- **diplomatique** : il négocie avec les Britanniques et les Portugais pour se procurer des armes ;
+- **diplomatique** : il signe des traités avec la France (Kéniéba-Koura en 1886, Bissandougou en 1887) pour gagner du temps, et négocie avec les Britanniques de Sierra Leone pour se procurer des armes ;
+- **technique** : ses forgerons fabriquent et réparent des fusils ;
 - **économique** : il contrôle l’or et le commerce pour financer la guerre ;
 - **administratif** : impôts et recrutement dans son empire.
 
@@ -127,6 +136,6 @@ Même vaincues, les résistances montrent que la colonisation n’a jamais été
 ## Ce qu’il faut retenir
 
 - Résister, c’est **combattre, négocier, refuser, préserver** : quatre formes (militaire, diplomatique, religieuse, économique et culturelle).
-- En Afrique : Al Hadj Omar, Béhanzin, Rabah, révolte Maji Maji, résistance des Héréros.
-- Au Sénégal : **Al Hadj Omar (Médine, 1857)**, **Maba Diakhou Bâ (tué à Somb en 1867)**, **Lat Dior (refus du chemin de fer ; mort à Dékhelé en 1886)**, **Samory Touré (capturé en 1898)**.
+- En Afrique : Al Hadj Omar, Béhanzin, Ménélik II (Adoua, 1896), Rabah, révolte Maji Maji, résistance des Héréros.
+- Au Sénégal : **Al Hadj Omar (Médine, 1857)**, **Maba Diakhou Bâ (tué à Somb en 1867)**, **Lat Dior (refus du chemin de fer ; mort à Dékhelé en 1886)**, **Cheikh Ahmadou Bamba (exil au Gabon, 1895-1902)**, **Aline Sitoé Diatta (Casamance, 1942-1943)** ; en Afrique de l’Ouest, **Samory Touré (capturé en 1898)**.
 - Bilan : échec militaire face à la désunion et à l’écart d’armes, mais **ralentissement de la conquête** et **mémoire fondatrice** pour la décolonisation.

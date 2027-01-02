@@ -13,7 +13,7 @@ indices:
 **Document.**
 
 « En mars 1921, la Russie est au bord du gouffre : la guerre civile a dévasté le pays, les villes souffrent de la famine et les paysans se révoltent contre les réquisitions de blé. Face à cette menace, Lénine décide un changement de cap. Il remplace les réquisitions par un impôt en nature, autorise le petit commerce privé et promet que l'État gardera la direction des grandes entreprises et des banques. Il présente cette mesure comme un « pas en arrière » nécessaire, pour reprendre ensuite. »
-*(D'après une synthèse historique.)*
+*(Texte composé pour l'exercice.)*
 
 **Partie A — Analyse du document** (5 points)
 
@@ -48,7 +48,7 @@ Il s'agit de la **NEP** (Nouvelle Économie Politique), adoptée par Lénine en 
 
 **3. Fin de la guerre civile.**
 
-La guerre civile commence en 1918 et s'achève par la victoire des rouges en **1921** (écrasement des dernières armées blanches et des interventions étrangères).
+La guerre civile commence en 1918 et s'achève pour l'essentiel par la victoire des rouges en **1921** (défaite des dernières armées blanches, départ des troupes étrangères ; quelques combats durent jusqu'en 1922 en Extrême-Orient).
 
 **4. Les causes de la révolution russe de 1917.**
 
@@ -64,7 +64,7 @@ Les causes sont de trois ordres.
 
 **5. La création de l'URSS.**
 
-L'URSS (Union des républiques socialistes soviétiques) est proclamée le **30 décembre 1922** par la réunion de quatre républiques : la **Russie** (RSFSR), l'**Ukraine**, la **Biélorussie** et la **Transcaucasie**. C'est une **fédération** de républiques socialistes, chacune dotée d'une certaine autonomie, mais placée sous l'autorité du **Parti communiste unique** dirigé depuis Moscou. L'URSS organise une économie planifiée au service de la construction du socialisme : elle devient, après la Première Guerre mondiale et la guerre civile, un nouveau grand pays sur la scène internationale.
+L'URSS (Union des républiques socialistes soviétiques) est proclamée le **30 décembre 1922** par la réunion de quatre républiques : la **Russie** (RSFSR), l'**Ukraine**, la **Biélorussie** et la **Transcaucasie**. C'est une **fédération** de républiques socialistes, chacune dotée d'une certaine autonomie, mais placée sous l'autorité du **Parti communiste unique** dirigé depuis Moscou. À partir de 1928, l'URSS organise une économie planifiée au service de la construction du socialisme : elle devient, après la Première Guerre mondiale et la guerre civile, un nouveau grand pays sur la scène internationale.
 
 *Barème : 1 pt pour la date exacte (30 décembre 1922) ; 1 pt pour les républiques fondatrices ; 1 pt pour la nature du régime (fédération socialiste à parti unique).*
 

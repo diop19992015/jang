@@ -27,11 +27,11 @@ objectifs:
 :::
 
 :::formule La colonisation française en détails
-- **Assimilation** : mêmes lois en théorie, « mission civilisatrice », école (William Ponty, 1903).
-- **Code de l’indigénat** : sanctions sans procès (amendes, corvées, travaux forcés) pour les sujets.
+- **Assimilation** : mêmes lois en théorie, « mission civilisatrice », école (école normale de 1903, future William Ponty).
+- **Code de l’indigénat** : sanctions sans procès (amendes, corvées, travaux forcés) pour les sujets ; aboli en 1946, comme le travail forcé.
 - **Administration directe** : gouverneur général → gouverneurs → administrateurs de cercle → chefs.
-- **AOF (1895)** : huit colonies, capitale Saint-Louis puis **Dakar (1902)** ; Sénégal = pilier.
-- **Blaise Diagne**, député en **1914** : premier Africain au Parlement français.
+- **AOF (1895)** : huit colonies dans les années 1920, capitale Saint-Louis puis **Dakar (1902)** ; Sénégal = pilier.
+- **Blaise Diagne**, député en **1914** : premier Africain noir au Parlement français.
 :::
 
 :::formule La colonisation britannique en détails
@@ -52,8 +52,8 @@ objectifs:
 
 ## Méthode express
 
-1. « Défie l’administration directe » → gouvernement **par les agents de l’État colonial** (France).
-2. « Défie l’administration indirecte » → gouvernement **par les chefs traditionnels contrôlés** (Grande-Bretagne).
+1. « Définis l’administration directe » → gouvernement **par les agents de l’État colonial** (France).
+2. « Définis l’administration indirecte » → gouvernement **par les chefs traditionnels contrôlés** (Grande-Bretagne).
 3. « Compare les deux » → tableau **4 critères** + **1 exemple** de chaque côté.
 4. « Montre que l’assimilation est inégalitaire » → citoyens des 4 communes **vs** sujets du code de l’indigénat + Blaise Diagne (1914).
 5. « Le Sénégal dans la colonisation française » → **AOF 1895, Dakar 1902, huit colonies, William Ponty**.
@@ -71,9 +71,10 @@ objectifs:
 - **Administration directe** : gouvernement par les agents de la puissance coloniale (modèle français).
 - **Administration indirecte** : gouvernement par les chefs traditionnels contrôlés (modèle britannique).
 - **Assimilation** : doctrine française visant à transformer les sujets en Français.
-- **Association** : doctrine de la fin du XIXe siècle : associer les Africains sans les assimiler.
+- **Association** : doctrine du début du XXe siècle : associer les colonisés sans les assimiler, en respectant davantage leurs coutumes.
+- **Originaire** : habitant des quatre communes du Sénégal, doté de droits politiques.
 - **Indigénat** : code de sanctions administratives sans procès.
-- **Sujet colonie** : Africain soumis à l’administration, sans droits politiques.
+- **Sujet** : colonisé soumis à l’administration et à l’indigénat, sans droits politiques.
 - **Évolué** : Africain scolarisé à l’européenne.
 - **Cercle** : subdivision administrative dirigée par un administrateur français.
 - **Résident** : agent britannique qui contrôle les chefs.

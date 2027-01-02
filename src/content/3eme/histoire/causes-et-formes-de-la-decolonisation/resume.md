@@ -16,17 +16,17 @@ Processus par lequel les peuples colonisés obtiennent leur **indépendance** (1
 :::
 
 :::formule Les 4 causes à citer
-1. **La Seconde Guerre mondiale (1939-1945)** : métropoles ruinées, idéaux de liberté retournés contre la colonisation, conférence de Brazzaville (1944).
+1. **La Seconde Guerre mondiale (1939-1945)** : métropoles affaiblies, États-Unis et URSS hostiles au colonialisme, idéaux de liberté retournés contre la colonisation, conférence de Brazzaville (1944).
 2. **La Charte de l’ONU** (26 juin 1945, en vigueur le 24 octobre 1945) : droit des peuples à **disposer d’eux-mêmes**.
 3. **Les nationalismes** : congrès de Manchester (octobre 1945), RDA (1946), FLN (1954), partis sénégalais (SFIO, BDS).
-4. **Les tirailleurs et les travailleurs** : Thiaroye (1944), grèves (cheminots 1947-1948), loi Lamine Guèye (7 mai 1946).
+4. **Les tirailleurs et les travailleurs** : Thiaroye (1944), grèves (cheminots 1947-1948), fin du travail forcé (loi Houphouët-Boigny, 11 avril 1946), loi Lamine Guèye (7 mai 1946).
 :::
 
 :::formule Les deux formes de la décolonisation
 | Voie | Principe | Exemples |
 | --- | --- | --- |
 | **Pacifique** (négociée) | Négociations, référendums, conférences | Inde (15 août 1947), Ghana (6 mars 1957), Guinée (2 oct. 1958), Sénégal (1960) |
-| **Armée** (lutte armée) | Guerre, armée de libération | Indochine (1946-1954), Algérie (1954-1962), Kenya (1952-1960), Angola (1961) |
+| **Armée** (lutte armée) | Guerre, armée de libération | Indochine (1946-1954), Algérie (1954-1962), Kenya (1952-1960), colonies portugaises (1961-1974) |
 :::
 
 :::formule Les dates de la guerre d’Algérie
@@ -34,7 +34,7 @@ Processus par lequel les peuples colonisés obtiennent leur **indépendance** (1
 :::
 
 :::formule Le Sénégal : la voie pacifique
-Loi-cadre (23 juin 1956, suffrage universel) → référendum du 28 sept. 1958 (« oui ») → accords du **4 avril 1960** → indépendance en 1960, sans guerre.
+Loi-cadre (23 juin 1956, suffrage universel) → référendum du 28 sept. 1958 (« oui ») → accords du **4 avril 1960** (Fédération du Mali) → indépendance du Sénégal le 20 août 1960, sans guerre.
 :::
 
 ## Méthode express

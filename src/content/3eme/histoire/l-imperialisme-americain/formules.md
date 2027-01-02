@@ -7,14 +7,16 @@
 | 1789 | Constitution, Washington président |
 | 1803 | Achat de la **Louisiane** |
 | 1823 | **Doctrine de Monroe** |
-| 1846-1848 | Guerre contre le Mexique (Texas, Californie) |
+| 1846-1848 | Guerre contre le Mexique (Californie, Nouveau-Mexique ; Texas annexé en 1845) |
 | 1861-1865 | **Guerre de Sécession**, abolition de l'esclavage |
+| 1867 | Achat de l'**Alaska** |
 | 1890 | Première puissance **industrielle** mondiale |
-| 1898 | **Guerre hispano-américaine**, traité de Paris |
+| 1898 | **Guerre hispano-américaine**, traité de Paris ; annexion d'**Hawaï** |
 | 1901 | Amendement **Platt** (Cuba) |
 | 1904 | Corollaire **Roosevelt** (« big stick ») |
+| 1914 | Ouverture du **canal de Panama** |
 | 1914-1918 | Première Guerre mondiale : entrée en 1917 |
-| 1929 | Crise de Wall Street (partie du monde) |
+| 1929 | Krach de Wall Street : la crise s'étend au monde entier |
 | 1941 | Entrée dans la Seconde Guerre mondiale |
 | 1945 | Bombes atomiques, superpuissance, ONU |
 | 1947 | **Plan Marshall** ; début de la guerre froide |
@@ -63,7 +65,7 @@
 | Acteur | Rôle |
 | --- | --- |
 | James Monroe | président, doctrine de 1823 |
-| Theodore Roosevelt | président, corollaire de 1904, guerre de 1898 |
+| Theodore Roosevelt | héros de la guerre de 1898, président (1901-1909), corollaire de 1904 |
 | George Washington | premier président (1789) |
 | William McKinley | président pendant la guerre de 1898 |
 | Franklin Roosevelt | New Deal, Seconde Guerre mondiale |

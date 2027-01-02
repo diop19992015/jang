@@ -16,8 +16,8 @@ objectifs:
 | --- | --- |
 | 21 oct. 1945 | Lamine Guèye et Senghor élus députés |
 | 7 mai 1946 | **Loi Lamine Guèye** : citoyenneté pour tous les habitants des colonies |
-| 1948 | Senghor crée le **BDS** avec Mamadou Dia |
 | 1947-1948 | Grève des cheminots du Dakar-Niger (Sembène Ousmane) |
+| 1948 | Senghor crée le **BDS** avec Mamadou Dia |
 | 23 juin 1956 | **Loi-cadre Defferre** : suffrage universel, collège unique, conseils de gouvernement |
 | 1958 | Création de l’**UPS** ; « oui » au référendum du 28 septembre ; République du Sénégal (25 nov.) |
 | 4 avril 1959 | Gouvernement de la **Fédération du Mali** : Keïta président, Dia vice-président, Senghor président de l’Assemblée |
@@ -28,7 +28,7 @@ objectifs:
 :::
 
 :::formule Les partis et leurs chefs
-- **Lamine Guèye** : SFIO, puis Parti socialiste sénégalais (PSS/PSAS) — électorat urbain (Dakar, Saint-Louis).
+- **Lamine Guèye** : SFIO, puis Parti sénégalais d’action socialiste (PSAS, 1957) — électorat urbain (Dakar, Saint-Louis).
 - **Léopold Sédar Senghor** + **Mamadou Dia** : **BDS** (1948) → BPS (1956) → **UPS** (1958) — électorat rural.
 - **UDS** : section sénégalaise du **RDA** (1946).
 - **PAI** (1957, Majhemout Diop) : indépendance immédiate.
@@ -51,12 +51,12 @@ objectifs:
 
 1. **Une chronologie** : 5-7 dates maximum, colonnes année/événement, ordre chronologique, événement complet.
 2. **Une question « partis »** : associe toujours **parti + dirigeant + base sociale** (BDS = Senghor = campagnes).
-3. **Une question « suffrage universel »** : loi Lamine Guèye (7 mai 1946) pour la citoyenneté, loi-cadre (23 juin 1956) pour le suffrage universel et le collège unique.
+3. **Une question « suffrage universel »** : loi Lamine Guèye (7 mai 1946) pour la citoyenneté (le double collège demeure), loi-cadre (23 juin 1956) pour le suffrage universel et le collège unique.
 4. **Une question « indépendance »** : négociation (fédération, accords) → répondre « voie pacifique ».
 5. **Un document** : date + auteur + idée principale + lien avec un fait du cours (loi-cadre, référendum, UPS).
 
 :::erreur Les erreurs qui coûtent des points
-1. Confondre **Lamine Guèye** (SFIO/PSS) et **Senghor** (BDS/UPS) : deux camps rivaux avant 1958.
+1. Confondre **Lamine Guèye** (SFIO/PSAS) et **Senghor** (BDS/UPS) : deux camps rivaux avant 1958.
 2. Appeler l’UDS le parti de Lamine Guèye : l’UDS est la section sénégalaise du **RDA**.
 3. Donner **1962** comme date de l’indépendance : le Sénégal est indépendant en **1960** (accords du 4 avril, rupture du 20 août).
 4. Confondre **Fédération du Mali** (1959-1960) et **Mali** de Modibo Keïta (indépendant le 22 septembre 1960).

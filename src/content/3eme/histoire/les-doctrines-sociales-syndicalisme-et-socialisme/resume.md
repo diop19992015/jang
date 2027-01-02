@@ -21,7 +21,7 @@ objectifs:
 | | Socialisme utopique | Marxisme (socialisme scientifique) |
 | --- | --- | --- |
 | Auteurs | Saint-Simon, Fourier, Owen | Marx et Engels |
-| Oeuvres | *Le Phalanstère*, New Lanark | *Manifeste du Parti communiste* (1848), *Le Capital* (1867) |
+| Œuvres ou projets | Le phalanstère (Fourier), New Lanark (Owen) | *Manifeste du Parti communiste* (1848), *Le Capital* (1867) |
 | Moyen | Convaincre un patron, expérimenter | Lutte de classe et action du prolétariat |
 | Issue espérée | Société idéale par la persuasion | Société sans classes par la révolution |
 :::
@@ -50,14 +50,14 @@ objectifs:
 1. **Définir** avant tout : syndicalisme, socialisme, utopique, prolétariat.
 2. **Comparer** avec un tableau : utopique / scientifique ; syndicalisme / socialisme.
 3. **Dater** : 1848 (Manifeste), 1884 (syndicats en France), 1889 (Deuxième Internationale), 1906 (Amiens).
-4. **Donner un exemple** pour chaque idée : Standard Oil pour la bourgeoisie, grève de 1947-1948 pour le Sénégal.
+4. **Donner un exemple** pour chaque idée : Fourier pour l’utopie, la CGT pour le syndicalisme, la grève de 1947-1948 pour le Sénégal.
 5. **Expliquer le lien** : misère ouvrière → doctrines → syndicats → lois sociales.
 
 :::erreur Les erreurs qui coûtent des points
 1. Confondre le **syndicat** (défense professionnelle : salaires, conditions) et le **parti politique** (conquête du pouvoir).
 2. Dater la légalisation des syndicats en France en 1791 : c’est **1791 qui les interdit** (loi Le Chapelier), c’est **1884** qui les légalise.
 3. Écrire que Marx est le chef du syndicalisme : Marx est un **théoricien socialiste**, la CGT est l’organisation syndicale française.
-4. Dire que la charte d’Amiens (1906) lie syndicat et parti : c’est exactement l’inverse, elle affirme l’**autonomie** du syndicat.
+4. Dire que la charte d’Amiens (1906) lie syndicat et parti : c’est exactement l’inverse, elle affirme l’**indépendance** du syndicat.
 5. Oublier de préciser « en France » ou « en Allemagne » : les dates changent selon les pays.
 :::
 
@@ -71,5 +71,6 @@ objectifs:
 - **Syndicat** : association de travailleurs défendant ses intérêts.
 - **Grève générale** : arrêt du travail par tous les ouvriers d’un pays (arme du syndicalisme révolutionnaire).
 - **Action directe** : action immédiate des travailleurs sans intermédiaire (charte d’Amiens).
+- **Charte d’Amiens (1906)** : indépendance du syndicat, action directe, double tâche (revendications immédiates et grève générale).
 - **Réformisme** : amélioration de la société par les lois et l’élection, non par la révolution.
 - **Anarchisme** : doctrine refusant l’État et l’autorité de tous les pouvoirs.

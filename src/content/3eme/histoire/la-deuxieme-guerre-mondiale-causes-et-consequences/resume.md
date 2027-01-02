@@ -14,7 +14,7 @@ objectifs:
 :::formule Les quatre grandes causes de la guerre
 1. Le **traité de Versailles (1919)** : humiliation et rancœur allemandes.
 2. La **crise de 1929** : misère et montée des extrêmes (fascisme, nazisme).
-3. Le **réarmement** et les agressions (Éthiopie 1935, Chine 1937, Rhénanie 1936).
+3. Le **réarmement** et les agressions (Éthiopie 1935, Rhénanie 1936, Chine 1937, Autriche mars 1938).
 4. L’échec des démocraties : **Munich (29-30 sept. 1938)** puis **pacte germano-soviétique (23 août 1939)**.
 :::
 
@@ -36,10 +36,10 @@ objectifs:
 :::
 
 :::formule Les conséquences en Afrique et au Sénégal
-- Le sacrifice des **tirailleurs sénégalais** (Thiaroye, nov.-déc. 1944).
+- Le sacrifice des **tirailleurs sénégalais** ; massacre de **Thiaroye** (1er décembre 1944).
 - **Conférence de Brazzaville** (janv.-févr. 1944) : premier pas vers la décolonisation.
 - **1946** : abolition du travail forcé (11 avril) ; citoyenneté française par la **loi Lamine Guèye** (7 mai).
-- **1948** : création du BDS par Léopold Sédar Senghor → Sénégal indépendant en **1960** (accords du 4 avril).
+- **1948** : création du BDS par Léopold Sédar Senghor → accords du **4 avril 1960**, puis Sénégal indépendant le **20 août 1960**.
 :::
 
 ## Méthode express

@@ -45,7 +45,7 @@ Quel événement de 1944 illustre la prise de conscience des tirailleurs sénég
 - [ ] Le congrès de Manchester
 - [ ] La conférence de Brazzaville
 
-> Au camp de Thiaroye (novembre-décembre 1944), des tirailleurs réclament le paiement de leurs soldes : la répression fait des dizaines de morts. Ce drame, suivi des grèves, montre que le soldat colonisé réclame désormais la liberté.
+> Au camp de Thiaroye, des tirailleurs réclament le paiement de leurs soldes : le 1er décembre 1944, l’armée tire sur eux (35 morts selon le bilan officiel, sans doute bien plus). Ce drame, suivi des grèves, montre que le soldat colonisé réclame désormais la liberté.
 
 ## Question
 
@@ -126,14 +126,14 @@ Quel pays d'Afrique vote « non » au référendum du 28 septembre 1958 et devie
 
 ## Question
 
-Quel est le premier pays d'Afrique noire à obtenir son indépendance, le 6 mars 1957 ?
+Quel pays, dirigé par Kwame Nkrumah, devient indépendant le 6 mars 1957 ?
 
 - [ ] Le Sénégal
 - [x] Le Ghana (ancienne Gold Coast)
 - [ ] Le Kenya
 - [ ] L'Algérie
 
-> Sous la direction de Kwame Nkrumah, le Ghana devient indépendant par la voie pacifique.
+> Sous la direction de Kwame Nkrumah, l'ancienne Gold Coast britannique devient indépendante par la voie pacifique sous le nom de Ghana : c'est la première colonie d'Afrique noire britannique à se libérer.
 
 ## Question
 
@@ -144,7 +144,7 @@ Quelle bataille met fin à la guerre d'Indochine en 1954 ?
 - [x] Diên Biên Phu
 - [ ] Alger
 
-> La défaite française de Diên Biên Phu (mai 1954) conduit aux accords de Genève et à l'indépendance de l'Indochine.
+> La défaite française de Diên Biên Phu (7 mai 1954) conduit aux accords de Genève (juillet 1954) : la France quitte l'Indochine, et le Vietnam est provisoirement coupé en deux.
 
 ## Question
 
@@ -178,3 +178,47 @@ Pourquoi les colonies portugaises (Angola, Guinée-Bissau, Mozambique) deviennen
 - [ ] Parce que l'ONU l'interdisait.
 
 > Après des guerres de libération (PAIGC d'Amilcar Cabral, MPLA…), la révolution des Œillets de 1974 ouvre la voie aux indépendances.
+
+## Question
+
+Quelle loi du 11 avril 1946 abolit le travail forcé dans les colonies françaises ?
+
+- [ ] La loi Lamine Guèye
+- [x] La loi Houphouët-Boigny
+- [ ] La loi-cadre Defferre
+- [ ] Les accords d'Évian
+
+> Proposée par le député ivoirien Félix Houphouët-Boigny, cette loi supprime le travail forcé ; un mois plus tard, la loi Lamine Guèye donne la citoyenneté aux habitants des colonies.
+
+## Question
+
+Pourquoi les États-Unis et l'URSS favorisent-ils la décolonisation après 1945 ?
+
+- [ ] Parce qu'ils possèdent eux-mêmes de grands empires coloniaux en Afrique.
+- [x] Parce qu'ils sont hostiles au colonialisme et veulent étendre leur influence dans les pays libérés.
+- [ ] Parce que l'ONU leur interdit d'avoir des alliés.
+- [ ] Parce qu'ils veulent coloniser l'Europe.
+
+> Les deux Grands condamnent les empires coloniaux européens, par principe et par intérêt : chacun espère gagner les nouveaux États à son camp.
+
+## Question
+
+Où et quand les tirailleurs sénégalais sont-ils massacrés alors qu'ils réclamaient leurs soldes ?
+
+- [ ] À Dakar, en 1960
+- [x] Au camp de Thiaroye, près de Dakar, le 1er décembre 1944
+- [ ] À Saint-Louis, en 1857
+- [ ] À Brazzaville, en 1944
+
+> Rentrés de France, des tirailleurs réclament le paiement de leurs soldes : le 1er décembre 1944, l'armée coloniale tire sur eux au camp de Thiaroye.
+
+## Question
+
+Quand le Sénégal proclame-t-il son indépendance en quittant la Fédération du Mali ?
+
+- [ ] Le 28 septembre 1958
+- [ ] Le 4 avril 1960
+- [x] Le 20 août 1960
+- [ ] Le 5 juillet 1962
+
+> Le 4 avril 1960, la Fédération du Mali (Sénégal et Soudan français) signe avec la France les accords d'indépendance ; le 20 août 1960, le Sénégal se retire de la Fédération et proclame son indépendance. Le 4 avril reste la date de la fête nationale.

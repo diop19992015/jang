@@ -17,7 +17,8 @@
 | 1875-1878 | Brazza remonte l’Ogooué | Congo français |
 | 1880 | Traités de Makoko | Brazza obtient le Congo sans combat |
 | 1884-1885 | Congrès de Berlin | Le partage officiel de l’Afrique |
-| 1898-1900 | Mission Voulet-Chanoine | Partie du Sénégal vers le Soudan français |
+| 1894 | Prise de Tombouctou par les Français | Conquête du Soudan français |
+| 1898-1900 | Mission Voulet-Chanoine | Vers le lac Tchad, massacres de civils |
 :::
 
 ## Causes et conséquences
@@ -35,7 +36,7 @@
 | Conséquence | Exemple |
 | --- | --- |
 | Cartographie de l’Afrique | Les cartes européennes se précisent après 1880 |
-| Traités inégaux | Makoko (1880), stations de Stanley sur le Congo |
+| Traités avec les chefs | Makoko (1880), stations de Stanley sur le Congo |
 | Début des conquêtes | « Vingt ans de conquêtes » (1880-1900) |
 | Création de colonies | Congo français, Congo belge, Soudan français |
 | Émergence des évolués | Élèves des missionnaires, premiers lettrés africains |
@@ -48,7 +49,7 @@
 | --- | --- |
 | **René Caillié** (France) | Rio Nunez → Tombouctou (1828), premier revenu vivant |
 | **David Livingstone** (Écosse) | Missionnaire, Zambezi, chutes Victoria, lutte contre la traite |
-| **Henry Morton Stanley** (GB) | Retrouve Livingstone (1871), traverse l’Afrique, sert Léopold II |
+| **Henry Morton Stanley** (né au pays de Galles, naturalisé américain) | Retrouve Livingstone (1871), traverse l’Afrique, sert Léopold II |
 | **P. Savorgnan de Brazza** (France) | Ogooué, Brazzaville, Congo français |
 | **Heinrich Barth** (Allemagne) | Sahel, Sahara, cités du Soudan occidental |
 | **Frères Lander** (GB) | Embouchure du Niger (1830-1831) |
@@ -66,9 +67,9 @@
 | Où agit-il ? | Fleuves, cités, passages | Villages, stations fixes |
 | Résultat | Cartes, traités, bases de la conquête | Églises, écoles, dispensaires |
 | Lien avec la colonisation | Direct (il prépare le terrain) | Indirect (il fait accepter les valeurs européennes) |
-| Repères | Caillié, Livingstone, Stanley, Brazza | Pères blancs, Spiritans, mission de la Bâle |
+| Repères | Caillié, Livingstone, Stanley, Brazza | Pères blancs, Spiritains, missions protestantes de Paris |
 :::
 
 :::remarque Les missions au Sénégal
-Le Sénégal est le **point de départ** des explorations françaises vers le Soudan : Caillié s’y prépare (Saint-Louis), les missions militaires de 1898-1900 en partent aussi. Les missionnaires (Spiritans, protestants de la Bâle en Casamance) y créent les premières écoles de l’intérieur du pays.
+Le Sénégal est le **point de départ** des explorations françaises vers le Soudan : Caillié s’y prépare (Saint-Louis), les missions militaires vers le Soudan y débarquent ou en partent. Les missionnaires (Spiritains à Dakar, Joal et Ngazobil ; protestants de la Société des missions évangéliques de Paris à Saint-Louis ; missions catholiques de Casamance) y créent les premières écoles.
 :::

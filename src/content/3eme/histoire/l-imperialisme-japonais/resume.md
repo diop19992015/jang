@@ -15,7 +15,7 @@ objectifs:
 :::formule L'ouverture forcée (1853-1854)
 - **1853** : l'amiral **Matthew Perry** impose l'ouverture avec ses « navires noirs ».
 - **1854** : **traité de Kanagawa** → ouverture des ports de Shimoda et Hakodate.
-- **1858** : traités inégaux → le Japon perd le droit de douane.
+- **1858** : traités inégaux → le Japon perd la liberté de fixer ses douanes et accepte l'extraterritorialité.
 - Le Japon n'est **pas colonisé** : il est ouvert de force.
 :::
 
@@ -23,7 +23,7 @@ objectifs:
 - **Politique** : chute du shogunat Tokugawa, retour de l'empereur, constitution de 1889.
 - **Économie** : chemins de fer, industrie, entreprises d'État → **zaibatsu**.
 - **Armée** : conscription, modèle européen.
-- **Société** : école obligatoire, emprunt à l'Occident, « esprit oriental, science occidentale ».
+- **Société** : école obligatoire, emprunt à l'Occident, « esprit japonais, technique occidentale » (*wakon yōsai*).
 :::
 
 :::formule Les deux guerres d'expansion
@@ -55,7 +55,7 @@ objectifs:
 1. Écrire que le Japon a été **colonisé** en 1853 : il a été **ouvert de force**.
 2. Confondre les deux guerres : **1894-1895 contre la Chine**, **1904-1905 contre la Russie**.
 3. Dire que l'ère Meiji est une invasion étrangère : c'est une **restauration intérieure** de 1868.
-4. Oublier la **Mandchourie**, objectif japonais depuis 1895.
+4. Oublier la **Mandchourie**, convoitée depuis 1895 et zone d'influence japonaise à partir de 1905.
 :::
 
 ## Vocabulaire

@@ -19,7 +19,7 @@ Le **capitalisme** est un système économique où les moyens de production (usi
 
 Après 1870, le capitalisme change d’échelle : les usines sont plus grandes, les capitaux plus importants, les marchés plus lointains. Ce capitalisme industriel repose sur trois piliers :
 
-- la **liberté d’entreprendre** et le libre-échange, qui a triomphé au XIXe siècle (suppression des droits de douane en Angleterre, 1846) ;
+- la **liberté d’entreprendre** et le libre-échange, qui triomphe au milieu du XIXe siècle (abolition des droits de douane sur les blés, les *Corn Laws*, en Angleterre en 1846) ;
 - le rôle des **banques**, qui rassemblent l’épargne et financent les usines ;
 - la recherche permanente du **profit** et de la concurrence.
 
@@ -42,8 +42,8 @@ Regroupement de plusieurs entreprises sous une même direction, pour augmenter l
 :::formule Les formes de la concentration
 | Forme | Ce que c’est | Exemple |
 | --- | --- | --- |
-| **Fusion** | Deux entreprises n’en font plus qu’une | U.S. Steel (1901), premier trust à un milliard de dollars |
-| **Trust** | Une seule société contrôle tout un secteur (production, prix, vente) | Standard Oil de Rockefeller (1870) |
+| **Fusion** | Deux entreprises ou plus n’en font plus qu’une | U.S. Steel (1901), née du regroupement de Carnegie Steel et d’autres aciéries : première société à un milliard de dollars |
+| **Trust** | Une seule société contrôle tout un secteur (production, prix, vente) | Standard Oil de Rockefeller (fondée en 1870, organisée en trust en 1882) |
 | **Cartel** | Entreprises indépendantes qui s’accordent sur les prix et les parts de marché | Cartels allemands du charbon et de la chimie (vers 1900) |
 | **Holding** | Société qui détient les actions d’autres sociétés | Grande banque qui dirige des usines |
 | **Syndicat de capitaux** | Regroupement de banques pour financer de gros projets | Consortiums ferroviaires |
@@ -52,7 +52,7 @@ Regroupement de plusieurs entreprises sous une même direction, pour augmenter l
 :::exemple Trois exemples à citer
 - **Standard Oil** (États-Unis) : Rockefeller contrôle 90 % du raffinage vers 1880 → trust dissous en 1911.
 - **Krupp** (Allemagne) : « dynastie du fer et de l’acier », usines d’Essen employant des dizaines de milliers d’ouvriers.
-- **Belle Époque en France** : le Comptoir national de l’industrie cotonnière, la grande banque (Crédit lyonnard, 1863).
+- **En France** : Schneider au Creusot (sidérurgie, armement) et les grandes banques de dépôt (Crédit lyonnais en 1863, Société générale en 1864).
 :::
 
 :::remarque Concentration et États-Unis
@@ -115,9 +115,11 @@ Le monde ouvrier se recrute parmi :
 
 ## Les conditions de travail et de vie du monde ouvrier
 
-**Au travail.** La journée dure couramment **12 à 15 heures**, six jours sur sept (interdiction du travail de nuit pour les femmes en Allemagne en 1891, journée de 10 heures en France en 1900). Le travail des **femmes** et des **enfants** est massif : dans les filatures, les enfants sont employés très jeunes. Les **cadences** sont épuisantes (chronométrage à la chaîne) et les **accidents du travail** fréquents (loi française de 1898 sur les accidents).
+**Au travail.** La journée dure couramment **12 à 15 heures**, six jours sur sept. Le travail des **femmes** et des **enfants** est massif : dans les filatures, les enfants sont employés très jeunes. Les **cadences** sont épuisantes (chronométrage, puis travail à la chaîne au début du XXe siècle) et les **accidents du travail** fréquents.
 
-**Les salaires** restent faibles et variables ; aucune retraite, aucune assurance chômage : un arrêt de travail plonge la famille dans la misère.
+**Les premières lois sociales** arrivent lentement : en France, la loi de **1841** interdit le travail des enfants de moins de 8 ans (12 ans en 1874) ; la loi de **1898** oblige le patron à indemniser les accidents du travail ; la **loi Millerand** limite la journée à **11 heures en 1900**, puis **10 heures en 1904**, dans les ateliers qui emploient des femmes et des enfants ; le repos hebdomadaire devient obligatoire en 1906. En Allemagne, **Bismarck** crée les premières assurances sociales obligatoires (maladie 1883, accidents 1884, vieillesse 1889).
+
+**Les salaires** restent faibles et variables ; dans la plupart des pays, aucune retraite, aucune assurance chômage : un arrêt de travail plonge la famille dans la misère.
 
 **Le logement.** Les ouvriers s’entassent dans les **faubourgs**, les **courées** et les **baraquements**, à proximité des usines : promiscuité, insalubrité, eau et égouts rares. Les épidémies (choléra, tuberculose) frappent ces quartiers.
 
@@ -134,8 +136,8 @@ Dès le début de l’industrialisation, les ouvriers réagissent :
 
 - le **luddisme** (1811-1816) : destruction des machines, accusées de voler le travail ;
 - le **chartisme** (1838-1848) en Angleterre : pétition pour le droit de vote des ouvriers ;
-- les **journées de février 1848** en France : insurrection ouvrière, proclamation du droit au travail et ateliers nationaux ;
-- les **grèves** et la création de **sociétés de secours mutuel**, interdites longtemps (loi Le Chapelier, 1791) puis tolérées.
+- la **révolution de février 1848** en France : ouvriers et républicains renversent la monarchie ; la République proclame le droit au travail et ouvre des ateliers nationaux, dont la fermeture provoque l’**insurrection ouvrière de juin 1848**, écrasée ;
+- les **grèves** et les **sociétés de secours mutuel** : en France, la loi Le Chapelier (1791) interdit les coalitions ouvrières ; le droit de grève est reconnu en **1864**, les syndicats en **1884**.
 
 Ces réponses désorganisées préparent les **doctrines sociales** et les **syndicats** : c’est le sujet du chapitre suivant.
 
@@ -148,19 +150,19 @@ Révolution industrielle (chapitre 1) → naissance d’une bourgeoisie et d’u
 Au Sénégal colonisé, les mutations sociales prennent une forme particulière :
 
 - l’économie est tournée vers l’exportation de l’**arachide** : le paysan est soumis aux aléas du marché et aux sécheresses ;
-- la main-d’œuvre est mobilisée pour les **travaux publics** (ports, chemins de fer) et le port de Dakar emploie des manœuvres ;
+- la main-d’œuvre, souvent forcée, est mobilisée pour les **travaux publics** (ports, chemin de fer Dakar-Saint-Louis ouvert en 1885, puis Thiès-Kayes vers le Niger) et le port de Dakar emploie des manœuvres ;
 - un petit **prolétariat urbain** naît à Dakar et Saint-Louis : manœuvres du port, cheminots, employés ;
 - les **tirailleurs sénégalais** constituent une force militaire et sociale à part, engagée dans les guerres de la France.
 
-:::remarque Deux colonialismes
+:::remarque Une dépendance comparable
 L’industrialisation européenne se double, en Afrique, d’une **mise en dépendance** des économies locales : comme l’ouvrier européen, le paysan arachidier vend sa force de travail ou sa production à des acteurs qu’il ne contrôle pas.
 :::
 
 ## Ce qu’il faut retenir
 
-- Le **capitalisme industriel** repose sur la propriété privée, la libre-entreprise et la recherche du profit.
+- Le **capitalisme industriel** repose sur la propriété privée, la liberté d’entreprendre et la recherche du profit.
 - La **concentration** regroupe les entreprises : fusion, **trust** (Standard Oil), **cartel**, **holding**.
 - La **première mondialisation** (1870-1914) relie les continents par les transports, les câbles et les migrations.
 - Deux grands groupes sociaux s’affrontent : la **bourgeoisie**, qui possède, et le **monde ouvrier** (prolétariat), qui travaille pour un salaire.
-- Les conditions ouvrières : journées de 12 à 15 heures, travail des femmes et des enfants, accidents, logements insalubres, aucune protection sociale.
+- Les conditions ouvrières : journées de 12 à 15 heures, travail des femmes et des enfants, accidents, logements insalubres, protection sociale quasi inexistante avant les premières lois (Bismarck 1883-1889 ; en France 1898, 1900-1904).
 - Ces misères provoquent les premières réactions (luddisme, chartisme, 1848) qui préparent syndicalisme et socialismes.

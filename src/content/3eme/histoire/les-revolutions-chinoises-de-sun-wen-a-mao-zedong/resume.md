@@ -29,7 +29,8 @@ objectifs:
 | 1924 | Alliance Kuomintang-Communistes (premier front uni) |
 | 1927 | Massacre des communistes à Shanghai |
 | 1934-1935 | Longue Marche |
-| 1937-1945 | Guerre sino-japonaise |
+| 1937-1945 | Guerre sino-japonaise (second front uni) |
+| 1946-1949 | Guerre civile : victoire des communistes |
 | 1er octobre 1949 | Proclamation de la République populaire de Chine |
 :::
 
@@ -43,13 +44,13 @@ objectifs:
 
 1. Repère la chronologie en trois temps : **1911 (Sun Wen) → 1934-1935 (Longue Marche) → 1949 (Mao)**.
 2. Pour une question sur un personnage : dire qui il est, quel parti il dirige, ce qu'il a fait, à quelle date.
-3. Pour une question de repérage sur carte : localiser Pékin (pouvoir central), Shanghai (naissance du PCC), le Jiangxi (base soviétique), le Yan'an (but de la Longue Marche), Taïwan (repli du Kuomintang).
+3. Pour une question de repérage sur carte : localiser Pékin (pouvoir central), Shanghai (naissance du PCC), le Jiangxi (base soviétique), le Shaanxi et sa ville de Yan'an (arrivée de la Longue Marche), Taïwan (repli du Kuomintang).
 4. Pour une question « causes-conséquences » : causes = humiliations étrangères + échecs de la république ; conséquences = victoire communiste et création de la RPC.
 
 :::erreur Les erreurs qui coûtent des points
 1. Confondre Sun Wen (République de 1912) et Mao Zedong (République populaire de 1949).
-2. Dater la Longue Marche de 1934-1935 et non « pendant la Seconde Guerre mondiale ».
-3. Écrire que Mao a proclamé la république chinoise en 1911 : il avait dix-huit ans et n'était pas encore révolutionnaire.
+2. Placer la Longue Marche « pendant la Seconde Guerre mondiale » : elle a lieu en 1934-1935, avant l'invasion japonaise de 1937.
+3. Écrire que Mao a proclamé la république chinoise en 1911 : il avait dix-sept ans et n'était qu'un simple soldat.
 4. Oublier que le Kuomintang et le Parti communiste ont été alliés (1924) avant d'être ennemis (1927).
 :::
 
@@ -58,7 +59,7 @@ objectifs:
 - **Dynastie Qing** : famille mandchoue qui règne sur la Chine de 1644 à 1912.
 - **Tongmenghui** : ligue révolutionnaire fondée par Sun Wen en 1905.
 - **Kuomintang (KMT)** : parti nationaliste chinois, dirigé après 1925 par Tchang Kaï-chek.
-- **Parti communiste chinois (PCC)** : parti fondé en 1921, dirigé par Mao Zedong.
+- **Parti communiste chinois (PCC)** : parti fondé en 1921, dirigé par Mao Zedong à partir des années 1930.
 - **Seigneurs de la guerre** : généraux qui se partagent la Chine après 1916.
 - **Soviet** : territoire contrôlé par les communistes.
 - **Longue Marche** : retraite stratégique des communistes de 1934-1935 sur plus de 10 000 km.

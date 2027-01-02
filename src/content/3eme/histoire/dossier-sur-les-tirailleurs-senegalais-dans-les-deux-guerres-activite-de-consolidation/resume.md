@@ -23,15 +23,15 @@ Soldats recrutés dans **toutes les colonies d’Afrique noire** au service de l
 | 1916 | **Verdun** et la **Somme** |
 | 1917 | **Chemin des Dames** (offensive Nivelle) |
 | 1918 | Recrutement par **Blaise Diagne** |
-| Bilan | ~60 000 engagés, ~**30 000 morts**, 30 000+ Médailles militaires |
+| Bilan | ~200 000 mobilisés, ~**30 000 morts** |
 :::
 
 :::formule Les tirailleurs dans la Deuxième Guerre mondiale (1939-1945)
 - **1939-1940** : combats pour la France, nombreux prisonniers.
 - **1941** : campagne de **Syrie** (armée de Vichy).
-- **Novembre 1942** : débarquement en Afrique du Nord → passage à la **France libre**.
-- **1944** : batailles d’**Italie (Monte Cassino)**, débarquement de **Provence**, **libération de la France**.
-- **30 nov.-2 déc. 1944** : **mutinerie de Thiaroye** (Dakar) pour le paiement des soldes : une trentaine de tirailleurs tués.
+- **Novembre 1942** : débarquement en Afrique du Nord → l’AOF rejoint le **camp allié** (l’AEF avait rejoint la France libre dès 1940).
+- **1944** : batailles d’**Italie (Monte Cassino)**, débarquement de **Provence**, libération du sud de la France, puis « **blanchiment** » (les tirailleurs sont retirés du front).
+- **1er déc. 1944** : **massacre de Thiaroye** (près de Dakar) : l’armée tire sur les tirailleurs qui réclament leurs soldes (35 morts selon le bilan officiel, sans doute bien plus).
 :::
 
 :::formule Les objectifs du dossier (méthode)
@@ -54,7 +54,7 @@ Soldats recrutés dans **toutes les colonies d’Afrique noire** au service de l
 1. Donner des **dates sans analyse** : le BFEM attend une réponse argumentée, pas une liste.
 2. Classer des documents **non datés** ou d’une **seule nature** : dossier incomplet.
 3. Confondre les batailles : **Chemin des Dames = 1917** (Première Guerre) ; **Monte Cassino = 1944** (Deuxième Guerre).
-4. Oublier **Thiaroye (30 novembre - 2 décembre 1944)** : c’est l’événement clé sénégalais du chapitre.
+4. Oublier **Thiaroye (1er décembre 1944)** : c’est l’événement clé sénégalais du chapitre.
 5. Négliger la structure : sans introduction ni conclusion, la réponse perd au moins un point sur trois.
 :::
 
@@ -64,7 +64,8 @@ Soldats recrutés dans **toutes les colonies d’Afrique noire** au service de l
 - **Engagé / tirage au sort** : modes de recrutement (volontaire puis obligatoire, 1912).
 - **Front** : ligne de combat entre deux armées.
 - **Prisonnier de guerre** : soldat capturé par l’ennemi.
-- **Mutinerie** : révolte de soldats contre leurs chefs (Thiaroye, 1944).
+- **Mutinerie** : révolte de soldats contre leurs chefs ; c’est le mot employé à l’époque par les autorités pour Thiaroye (1944), qu’on désigne aujourd’hui comme un massacre.
+- **Blanchiment** : retrait des tirailleurs africains du front à l’automne 1944, remplacés par des soldats français.
 - **France libre** : mouvement du général de Gaulle opposé à Vichy (1940-1944).
 - **Problématique** : question de départ qui organise le dossier.
 - **Source** : document d’époque (texte, image, témoignage) utilisé par l’historien.

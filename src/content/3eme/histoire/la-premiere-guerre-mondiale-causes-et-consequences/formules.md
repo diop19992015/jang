@@ -1,4 +1,4 @@
-## Chronologie complète (1882-1924)
+## Chronologie complète (1882-1920)
 
 :::formule De l'alliance à la SDN
 | Date | Événement |
@@ -7,14 +7,16 @@
 | 1894 | Alliance franco-russe |
 | 1904 | Entente cordiale (France-Grande-Bretagne) |
 | 1907 | Triple Entente (France, Russie, Grande-Bretagne) |
-| 1911 | Crise d'Agadir (Maroc) : tension Allemagne-France |
+| 1905 et 1911 | Crises de Tanger et d'Agadir (Maroc) : tension Allemagne-France |
 | 1912-1913 | Guerres balkaniques |
 | 28 juin 1914 | Attentat de Sarajevo |
-| 28 juillet 1914 | Guerre Austriche-Serbie |
+| 28 juillet 1914 | L'Autriche-Hongrie déclare la guerre à la Serbie |
+| Septembre 1914 | Bataille de la Marne |
 | 4 août 1914 | Grande-Bretagne entre en guerre |
-| 1916 | Verdun, Somme |
+| 1916 | Verdun, Somme ; loi Diagne (citoyenneté des Quatre Communes) |
 | 6 avril 1917 | États-Unis entrent en guerre |
-| 1917 | Révolution russe |
+| 1917 | Révolutions russes |
+| Mars 1918 | Paix de Brest-Litovsk |
 | 11 novembre 1918 | Armistice |
 | 28 juin 1919 | Traité de Versailles |
 | 1920 | Création de la SDN (siège : Genève) |
@@ -45,7 +47,7 @@ Une cause se dit avec « à cause de… », « en raison de… », « par suite 
 | Russe | 1917 (révolutions) | URSS en 1922 |
 | Austro-hongrois | 1918 | Autriche, Hongrie, Tchécoslovaquie, Yougoslavie |
 | Allemand | 9 novembre 1918 (abdication du kaiser) | République de Weimar, réparations |
-| Ottoman | 1918 | Traités de Sèvres puis Lausanne (1923), Turquie moderne |
+| Ottoman | 1918-1922 | Traités de Sèvres (1920) puis de Lausanne (1923), Turquie moderne |
 :::
 
 :::formule Traité de Versailles (28 juin 1919)
@@ -60,10 +62,10 @@ Une cause se dit avec « à cause de… », « en raison de… », « par suite 
 | Domaine | Faits |
 | --- | --- |
 | Territoires | Colonies allemandes partagées en mandats de la SDN : Cameroun, Togo (FR/GB), Tanzanie (GB), Namibie (ZA) |
-| Soldats | Tirailleurs sénégalais : ~130 000 mobilisés, ~30 000 morts (Verdun, Somme, Chemin des Dames) |
-| Hommes politiques | **Blaise Diagne** : député du Sénégal en 1914, mission de recrutement en 1918 |
+| Soldats | Tirailleurs sénégalais : près de 200 000 recrutés en AOF, dont plus de 130 000 en Europe ; ~30 000 morts (Verdun, Somme, Chemin des Dames) |
+| Hommes politiques | **Blaise Diagne** : député du Sénégal en 1914, loi Diagne (1916), mission de recrutement en 1918 |
 | Économie | Économie de guerre : arachide, matières premières, port de Dakar base navale |
-| Après-guerre | Grippe espagnole (1918-1919), mutineries 1919-1920, éveil des revendications africaines |
+| Après-guerre | Grippe espagnole (1918-1919), anciens combattants qui réclament l'égalité, éveil des revendications africaines |
 :::
 
 ## Les acteurs de 1914-1919
