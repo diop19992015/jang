@@ -30,7 +30,7 @@ $$
 :::formule Les trois types de neurones
 | Type | Sens | Extrémités |
 | --- | --- | --- |
-| Sensitif | périphérie → SNC | récepteurs dans la peau/organes |
+| Sensitif | périphérie → SNC | récepteurs dans la peau/organes ; corps dans le ganglion spinal |
 | Moteur | SNC → muscle/glande | corps dans les cornes antérieures |
 | Interneurone | dans le SNC | relie sensitif et moteur |
 :::
@@ -56,6 +56,7 @@ $$
 2. Dire que les dendrites **émettent** l’information : elles la **reçoivent**.
 3. Oublier que le corps cellulaire du neurone moteur est dans la corne **antérieure**.
 4. Confondre cellule de Schwann (nerf) et oligodendrocyte (encéphale/moelle).
+5. Placer des corps cellulaires dans un nerf : un nerf ne contient que des fibres.
 :::
 
 ## Vocabulaire
@@ -66,3 +67,5 @@ $$
 - **Nissl** : coloration des corps granuleux du neurone.
 - **Gliome, sclérose en plaques** : pathologies liées aux cellules gliales / à la myéline.
 - **Interneurone** : neurone de liaison à l’intérieur du SNC.
+- **Nœud de Ranvier** : interruption de la myéline entre deux cellules de Schwann.
+- **Nerf mixte** : nerf contenant des fibres sensitives et motrices.

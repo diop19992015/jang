@@ -45,7 +45,7 @@ Quel est le rôle principal des lymphocytes T cytotoxiques (CD8) ?
 - [ ] À détruire les virus dans les muqueuses
 - [x] À filtrer le sang et à répondre aux antigènes sanguins
 
-> La **rate** est un organe lymphoïde **secondaire** qui filtre le **sang** (et non la lymphe, comme les ganglions) : elle détruit les globules rouges usés et héberge des lymphocytes qui réagissent aux antigènes circulants dans le sang. Les lymphocytes B y mûrissent aussi avant leur migration définitive.
+> La **rate** est un organe lymphoïde **secondaire** qui filtre le **sang** (et non la lymphe, comme les ganglions) : elle détruit les globules rouges usés et héberge des lymphocytes qui réagissent aux antigènes circulant dans le sang.
 
 ## Question
 
@@ -178,3 +178,47 @@ Qu'est-ce qu'une allergie ?
 - [ ] Une infection bactérienne
 
 > Le pollen, la poussière ou certains aliments peuvent en être la cause.
+
+## Question
+
+Qu'est-ce que le CMH (HLA chez l'homme) ?
+
+- [ ] Une hormone du thymus
+- [x] Un ensemble de molécules membranaires propres à chaque individu, marqueurs du soi
+- [ ] Un type d'anticorps
+- [ ] Un globule blanc
+
+> Sa différence entre donneur et receveur explique le rejet des greffes.
+
+## Question
+
+Pourquoi cherche-t-on d'abord un donneur de greffe dans la fratrie du malade ?
+
+- [ ] Parce que les frères et sœurs ont le même groupe sanguin à coup sûr
+- [x] Parce qu'ils ont plus de chances d'avoir le même CMH, hérité des mêmes parents
+- [ ] Parce qu'ils n'ont pas de système immunitaire
+- [ ] Parce que la loi l'impose
+
+> Deux personnes prises au hasard n'ont presque jamais le même CMH.
+
+## Question
+
+Que signifie « soi modifié » ?
+
+- [ ] Un microbe qui change d'apparence
+- [x] Des cellules de l'organisme devenues anormales, comme les cellules infectées ou cancéreuses
+- [ ] Un vaccin
+- [ ] Un organe greffé
+
+> Le système immunitaire les élimine, comme le non-soi.
+
+## Question
+
+Où naissent les lymphocytes T ?
+
+- [ ] Dans le thymus
+- [x] Dans la moelle osseuse, avant de migrer vers le thymus pour y mûrir
+- [ ] Dans la rate
+- [ ] Dans les ganglions
+
+> Toutes les cellules sanguines naissent dans la moelle osseuse.

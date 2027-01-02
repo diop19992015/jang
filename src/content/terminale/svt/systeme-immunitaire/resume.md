@@ -13,7 +13,8 @@ objectifs:
 ## L’essentiel du chapitre
 
 :::formule Définitions
-- **Intégrité** : inviolabilité des constituants du milieu intérieur.
+- **Intégrité** : maintien des constituants propres de l’organisme.
+- **Soi** : molécules propres à l’individu (CMH ou HLA, groupes sanguins), tolérées ; **non-soi** : ce qui est étranger.
 - **Pathogène** : agent provoquant une maladie (virus, bactérie, parasite).
 - **Antigène** : molécule étrangère déclenchant une réponse immunitaire.
 - **Immunité** : reconnaître et éliminer les éléments étrangers.
@@ -51,7 +52,7 @@ $$
 
 ## Méthode express
 
-1. Définir intégrité, pathogène, antigène, immunité en une phrase chacun.
+1. Définir intégrité, soi, non-soi, pathogène, antigène, immunité en une phrase chacun.
 2. Classer une situation : barrière (peau), innée (phagocytose) ou adaptative (anticorps, mémoire).
 3. Légender un schéma du système immunitaire : moelle, thymus, ganglions, rate.
 4. Associer chaque cellule à son rôle (LB → anticorps ; LTc → cellules infectées ; phagocyte → phagocytose).
@@ -63,12 +64,14 @@ $$
 3. Situer la maturation des LB dans le thymus : c’est la **moelle osseuse** (les LT mûrissent dans le thymus).
 4. Oublier que les ganglions sont des **filtres** de la lymphe et non des glandes de sécrétion.
 5. Confondre immunité humorale (anticorps) et cellulaire (LTc).
+6. Dire que les LT naissent dans le thymus : ils naissent dans la moelle et y **migrent** pour mûrir.
 :::
 
 ## Vocabulaire
 
 - **Antigène / anticorps** : molécule étrangère / protéine qui la reconnaît.
 - **Pathogène** : agent infectieux.
+- **CMH (HLA)** : marqueurs du soi portés par les cellules nucléées ; responsables du rejet des greffes.
 - **Phagocytose** : ingestion d’un élément par un phagocyte.
 - **Lymphocyte B / T** : acteurs de l’immunité adaptative.
 - **Thymus / moelle osseuse** : organes lymphoïdes primaires.

@@ -22,7 +22,7 @@ Chez deux lapins :
 
 On observe :
 - animal I : paralysie flasque du muscle de la patte gauche arrière, sensibilité de la patte conservée ;
-- animal II : paralysie des deux membres droits (antérieur et postérieur), la sensibilité du côté gauche étant bien perçue.
+- animal II : paralysie des deux membres droits (antérieur et postérieur) ; la sensibilité des quatre membres est conservée.
 
 **Document 3 — Photo de neurone.**
 
@@ -42,12 +42,12 @@ La coupe présente une **substance grise centrale** en forme de papillon et une 
 
 **2. Élément de la zone claire.**
 
-Il s’agit d’une coupe d’**axon myélinisé** : la gaine claire est la **myéline**, produite par les cellules gliales. La myéline **isole** électriquement l’axone et permet une conduction **rapide** (saltatoire) des influx : l’information saute d’un nœud de Ranvier à l’autre. Ces axones groupés en faisceaux constituent les voies ascendantes et descendantes de la substance blanche.
+Il s’agit d’une coupe d’**axone myélinisé** : la gaine claire est la **myéline**, produite par les cellules gliales. La myéline **isole** électriquement l’axone et permet une conduction **rapide** (saltatoire) des influx : l’information saute d’un nœud de Ranvier à l’autre. Ces axones groupés en faisceaux constituent les voies ascendantes et descendantes de la substance blanche.
 
 **3. Analyse des lésions.**
 
-- **Animal I** : la corne antérieure contient les corps des **neurones moteurs** ; leur destruction supprime l’ordre moteur → paralysie du muscle de la patte. La racine postérieure et les voies sensitives sont intactes → sensibilité conservée. Le trouble est donc **moteur pur**, compatible avec la localisation annoncée.
-- **Animal II** : la substance blanche est formée de **faisceaux d’axones** qui relient l’encéphale aux différents étages de la moelle. Le faisceau détruit est un **faisceau moteur descendant** : ses fibres partent du cortex moteur et se sont déjà **croisées** plus haut, dans le **bulbe rachidien** ; dans la moelle, elles descendent donc **du même côté** que les muscles qu’elles commandent. Une lésion droite au niveau **cervical** interrompt les ordres destinés à tous les segments situés en dessous : membre antérieur **et** membre postérieur **droits** sont paralysés (paralysie **homolatérale** à la lésion). Les voies du côté gauche sont intactes : la sensibilité du côté gauche est normalement perçue. On conclut que la substance blanche est un lieu de **conduction** des messages entre l’encéphale et la moelle.
+- **Animal I** : la corne antérieure contient les corps des **neurones moteurs** ; leur destruction supprime l’ordre moteur → paralysie flasque des muscles de la patte arrière gauche, commandés par ces neurones de la moelle lombaire. La racine postérieure et les voies sensitives sont intactes → sensibilité conservée. Le trouble est donc **moteur pur**, compatible avec la localisation annoncée.
+- **Animal II** : la substance blanche est formée de **faisceaux d’axones** qui relient l’encéphale aux différents étages de la moelle. Le faisceau détruit est un **faisceau moteur descendant** : ses fibres partent du cortex moteur et se sont déjà **croisées** plus haut, dans le **bulbe rachidien** ; dans la moelle, elles descendent donc **du même côté** que les muscles qu’elles commandent. Une lésion droite au niveau **cervical** interrompt les ordres destinés à tous les segments situés en dessous : membre antérieur **et** membre postérieur **droits** sont paralysés (paralysie **homolatérale** à la lésion). Les faisceaux sensitifs ascendants n’ont pas été touchés : la sensibilité est conservée. On conclut que la substance blanche est un lieu de **conduction** des messages entre l’encéphale et la moelle.
 
 **4. Document 3.**
 
@@ -57,7 +57,7 @@ On identifie un **neurone** : corps cellulaire avec ses **dendrites** (courts pr
 
 La substance grise est formée des **corps cellulaires** des neurones (lieu d’intégration) ; la substance blanche est formée de leurs **axones** myélinisés (lieu de conduction).
 
-:::methode Ce que le correcteur attend
+:::methode Points clés
 - La description structurée : périphérie / centre / cornes.
 - Le couple structure détruite → trouble attendu pour chaque animal.
 - Le vocabulaire exact : myéline, axone, faisceau, décussation (croisement des voies motrices dans le bulbe), homolatéral.

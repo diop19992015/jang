@@ -12,7 +12,7 @@ Sur une coupe transversale de moelle épinière, où se trouve la substance gris
 - [x] Au centre, en forme de papillon
 - [ ] Elle est absente de la moelle
 
-> Dans la moelle épinière, la **substance grise occupe le centre** (forme de papillon ou de H) et la substance blanche la entoure. C’est l’inverse du cortex cérébral, où la substance grise est en surface.
+> Dans la moelle épinière, la **substance grise occupe le centre** (forme de papillon ou de H) et la substance blanche l’entoure. C’est l’inverse du cortex cérébral, où la substance grise est en surface.
 
 ## Question
 
@@ -34,7 +34,7 @@ Dans quel ordre l’information circule-t-elle dans un neurone ?
 - [ ] Axone → corps cellulaire → dendrites
 - [x] Dendrites → corps cellulaire → axone
 
-> Les **dendrites** reçoivent l’information, le **corps cellulaire** l’intègre, l’**axone** la transmet vers le neurone suivant ou vers l’effeteur. Le sens est unique : c’est la **loi du monodirectionnel** de l’influx dans le neurone.
+> Les **dendrites** reçoivent l’information, le **corps cellulaire** l’intègre, l’**axone** la transmet vers le neurone suivant ou vers l’effecteur. Dans un circuit nerveux, l’information circule toujours dans ce sens, imposé par les synapses.
 
 ## Question
 
@@ -178,3 +178,47 @@ Que contient le canal de l'épendyme, au centre de la moelle ?
 - [ ] De la myéline
 
 > Il est entouré de substance grise.
+
+## Question
+
+Où se trouve le corps cellulaire d'un neurone sensitif de la moelle ?
+
+- [ ] Dans la corne antérieure
+- [x] Dans le ganglion spinal de la racine postérieure
+- [ ] Dans la substance blanche
+- [ ] Dans la peau
+
+> Ce neurone en T a un seul prolongement qui se divise en deux branches.
+
+## Question
+
+Qu'est-ce qu'un nœud de Ranvier ?
+
+- [ ] Le corps cellulaire d'un neurone
+- [x] Une interruption de la gaine de myéline, où l'axone est à nu
+- [ ] Un amas de neurones hors du SNC
+- [ ] Une synapse
+
+> Il se situe entre deux cellules de Schwann successives.
+
+## Question
+
+Pourquoi dit-on que la plupart des nerfs sont mixtes ?
+
+- [ ] Parce qu'ils contiennent des neurones et des muscles
+- [x] Parce qu'ils contiennent à la fois des fibres sensitives et des fibres motrices
+- [ ] Parce qu'ils sont à la fois gris et blancs
+- [ ] Parce qu'ils relient deux organes
+
+> Un nerf ne contient que des fibres, aucun corps cellulaire.
+
+## Question
+
+Comment s'appelle la gaine conjonctive qui entoure chaque faisceau de fibres d'un nerf ?
+
+- [ ] L'épinèvre
+- [x] Le périnèvre
+- [ ] L'endonèvre
+- [ ] La myéline
+
+> L'épinèvre entoure le nerf entier, l'endonèvre chaque fibre.

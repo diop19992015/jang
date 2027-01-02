@@ -23,7 +23,7 @@ indices:
 
 **1. Définitions.**
 
-- **Intégrité** : état d’inviolabilité des constituants du milieu intérieur, assuré notamment par les barrières cutanéo-muqueuses.
+- **Intégrité** : maintien des constituants propres de l’organisme, sans envahissement par des éléments étrangers, assuré par les barrières cutanéo-muqueuses et par le système immunitaire.
 - **Pathogène** : agent capable de provoquer une maladie (virus, bactérie, parasite, champignon).
 - **Antigène** : molécule étrangère (protéine, polysaccharide) reconnue par le système immunitaire et capable de déclencher une réponse.
 - **Immunité** : capacité de l’organisme à reconnaître les éléments étrangers, à les éliminer et à maintenir ainsi l’intégrité du milieu intérieur.
@@ -36,11 +36,11 @@ indices:
 
 **3. Organes primaires.**
 
-La **moelle osseuse** : elle produit toutes les cellules sanguines (hématopoïèse) et est le lieu de maturation des **lymphocytes B**. Le **thymus** : il est le lieu de maturation et de sélection des **lymphocytes T** (les lymphocytes y apprennent à ne pas attaquer le soi) ; il régresse après la puberté mais reste le berceau des LT.
+La **moelle osseuse** : elle produit toutes les cellules sanguines (hématopoïèse) et est le lieu de maturation des **lymphocytes B**. Le **thymus** : il est le lieu de maturation et de sélection des **lymphocytes T** (les lymphocytes y apprennent à ne pas attaquer le soi) ; il régresse après la puberté. Les précurseurs des LT naissent dans la moelle, puis migrent vers le thymus.
 
 **4. Ganglion gonflé.**
 
-La coupure laisse pénétrer des antigènes bactériens qui sont capteurs par les **capillaires lymphatiques** et drainés jusqu’aux **ganglions inguinaux** (ganglions de l’aine). Là, les **phagocytes** capturent l’antigène et le présentent aux **lymphocytes** qui se multiplient massivement pour déclencher la réponse : cette prolifération fait gonfler le ganglion (**adénopathie**). Le gonflement signale donc une réaction immunitaire **en cours**, localisée, et il disparaît quand l’infection est éliminée.
+La coupure laisse pénétrer des bactéries et leurs antigènes, qui sont captés par les **capillaires lymphatiques** et drainés jusqu’aux **ganglions inguinaux** (ganglions de l’aine). Là, les **phagocytes** capturent l’antigène et le présentent aux **lymphocytes** qui se multiplient massivement pour déclencher la réponse : cette prolifération fait gonfler le ganglion (**adénopathie**). Le gonflement signale donc une réaction immunitaire **en cours**, localisée, et il disparaît quand l’infection est éliminée.
 
 **5. Humorale et cellulaire.**
 

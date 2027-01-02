@@ -10,14 +10,14 @@ objectifs:
   - Organisation du système immunitaire
 ---
 
-:::remarque À quoi ça sert au BAC ?
-Ce chapitre ouvre l’immunologie : il donne le vocabulaire (intangibilité, immunité, pathogène) et l’anatomie du système immunitaire que tous les chapitres suivants utilisent. Les sujets demandent d’identifier des organes lymphoïdes sur un schéma, de distinguer immunité naturelle et adaptative, et de relier chaque type cellulaire (macrophage, lymphocyte B, T) à son rôle. Les définitions sont des points de rappel sûrs et rapides à gagner.
+:::remarque Objectif du chapitre
+Ce chapitre ouvre l’immunologie : il donne le vocabulaire (intégrité, soi et non-soi, antigène, immunité) et l’organisation du système immunitaire que les chapitres suivants utilisent. Il faut savoir identifier les organes lymphoïdes sur un schéma, distinguer immunité innée et adaptative, et relier chaque type cellulaire (macrophage, lymphocyte B, lymphocyte T) à son rôle.
 :::
 
 ## Notions d’intégrité et d’immunité
 
 :::definition Intégrité
-L’**intégrité** de l’organisme, c’est l’état d’**inviolabilité** des constituants du milieu intérieur : la peau et les muqueuses en sont la barrière, et toute brèche est immédiatement comblée.
+L’**intégrité** de l’organisme est le maintien de ses constituants propres, sans envahissement ni modification par des éléments étrangers. La peau et les muqueuses en sont la première protection ; le système immunitaire élimine ce qui les franchit, ainsi que les cellules de l’organisme devenues anormales.
 :::
 
 :::definition Pathogène et antigène
@@ -25,10 +25,31 @@ L’**intégrité** de l’organisme, c’est l’état d’**inviolabilité** d
 - **Antigène** : molécule (protéine, polysaccharide) reconnue comme **étrangère** par le système immunitaire, capable de déclencher une réponse.
 :::
 
+## Le soi et le non-soi
+
+:::definition Soi et non-soi
+- Le **soi** est l’ensemble des molécules propres à un individu, déterminées par ses gènes, que son système immunitaire **tolère**.
+- Le **non-soi** est tout ce qui est reconnu comme étranger (microbes, cellules d’un autre individu, venins) et déclenche une réponse.
+- Le **soi modifié** désigne les cellules de l’organisme devenues anormales (cellules infectées par un virus, cellules cancéreuses) : elles sont elles aussi éliminées.
+:::
+
+:::formule Les marqueurs du soi
+| Marqueur | Nature | Intérêt |
+| --- | --- | --- |
+| **CMH** (complexe majeur d’histocompatibilité), appelé **HLA** chez l’homme | glycoprotéines de la membrane de toutes les cellules nucléées | très variables d’un individu à l’autre : leur différence explique le **rejet des greffes** |
+| **Groupes sanguins** (ABO, Rhésus) | antigènes de la membrane des hématies | compatibilité des **transfusions** |
+:::
+
+:::remarque Pourquoi chercher un donneur dans la famille ?
+Les gènes du CMH sont nombreux et très polymorphes : deux personnes prises au hasard n’ont presque jamais le même CMH. Entre frères et sœurs, qui héritent des mêmes chromosomes parentaux, la probabilité d’être identiques est d’une sur quatre : on cherche donc d’abord un donneur compatible dans la fratrie.
+:::
+
+## Les défenses de l’organisme
+
 :::formule Les lignes de défense, par ordre
 1. **Barrières anatomiques** : peau (kératine), muqueuses, mucus, cils vibratiles, pH acide de l’estomac, flore commensale.
 2. **Réponse innée (naturelle)** : inflammation, phagocytose, fièvre, interférons — immédiate, sans mémoire.
-3. **Réponse adaptative (acquisE)** : lymphocytes B (anticorps) et T (cellules tueuses) — spécifique, avec **mémoire**.
+3. **Réponse adaptative (acquise)** : lymphocytes B (anticorps) et T (cellules tueuses) — spécifique, avec **mémoire**.
 :::
 
 :::definition Immunité
@@ -36,21 +57,21 @@ L’**immunité** est la capacité de l’organisme à **reconnaître** les él�
 :::
 
 :::formule Innée vs adaptative
-| Critère | Innée (naturelle) | Adaptative (acquisE) |
+| Critère | Innée (naturelle) | Adaptative (acquise) |
 | --- | --- | --- |
 | Vitesse | **immédiate** (minutes/heures) | différée (jours) |
 | Spécificité | non spécifique (toute agression) | **spécifique** d’un antigène |
 | Mémoire | **aucune** | **oui** (réponse secondaire plus rapide) |
 | Acteurs | phagocytes, complément, inflammation | lymphocytes B et T, anticorps |
-| Transmission | transmise par voie héréditaire | acquise au cours de la vie |
+| Mise en place | présente dès la naissance | construite au cours de la vie, à chaque contact avec un antigène |
 :::
 
 :::remarque Exemple illustratif
-La **phagocytose** d’une bactérie dans une coupure est innée : elle se produit à chaque brûlure, sans distinction. La **vaccination** est adaptative : elle crée une mémoire qui rend la réponse au virus spécifique bien plus rapide lors d’une réelle infection.
+La **phagocytose** d’une bactérie dans une coupure est innée : elle se produit à chaque blessure, quel que soit le microbe. La **vaccination** est adaptative : elle crée une mémoire qui rend la réponse au virus spécifique bien plus rapide lors d’une réelle infection.
 :::
 
 :::erreur Attention
-Ne pas confondre **antigène** (la molécule étrangère) et **pathogène** (l’agent maladigène complet) : tout pathogène porte des antigènes, mais une poussière ou un greffon porte aussi des antigènes sans être un pathogène. L’**intangibilité** n’est pas l’immunité : c’est l’intégrité physique des barrières, tandis que l’immunité est la réponse active de l’organisme.
+Ne pas confondre **antigène** (la molécule étrangère) et **pathogène** (l’agent qui cause la maladie) : tout pathogène porte des antigènes, mais un grain de pollen ou un greffon porte aussi des antigènes sans être un pathogène. Et les **barrières** (peau, muqueuses) ne sont pas l’immunité spécifique : elles empêchent l’entrée des microbes, tandis que le système immunitaire répond activement à ceux qui ont pénétré.
 :::
 
 ## Organisation du système immunitaire
@@ -61,15 +82,15 @@ Ne pas confondre **antigène** (la molécule étrangère) et **pathogène** (l�
 | Type | Organe | Rôle |
 | --- | --- | --- |
 | **Primaires** (centraux) | **Moelle osseuse** | production de toutes les cellules sanguines ; maturation des lymphocytes B |
-| Primaires | **Thymus** | maturation des lymphocytes **T** (disparaît partiellement après la puberté) |
+| Primaires | **Thymus** | maturation des lymphocytes **T** (régresse après la puberté) |
 | **Secondaires** (périphériques) | **Ganglions lymphatiques** | filtration de la lymphe, rencontre antigène/lymphocytes |
-| Secondaires | **Rate** (splénome) | filtration du sang, débat des globules rouges usés, réponse aux antigènes sanguins |
+| Secondaires | **Rate** | filtration du sang, destruction des globules rouges usés, réponse aux antigènes sanguins |
 | Secondaires | **Muqueuses** (amygdales, plaques de Peyer, appendice) | première ligne des réponses des muqueuses |
 :::
 
 :::formule Le trajet de la lymphe
 $$
-\text{tissus} \to \text{capillaires lymphatiques} \to \text{ganglions} \to \text{canal thoracique} \to \text{veines caves} \to \text{replongée dans le sang}
+\text{tissus} \to \text{capillaires lymphatiques} \to \text{ganglions} \to \text{canal thoracique} \to \text{veine sous-clavière gauche} \to \text{sang}
 $$
 Les ganglions sont des **filtres** où l’information antigénique est présentée aux lymphocytes : leur gonflement signale une infection.
 :::
@@ -77,15 +98,17 @@ Les ganglions sont des **filtres** où l’information antigénique est présent
 ### Les cellules
 
 :::formule Les acteurs cellulaires
-| Cellule | Origine | Rôle |
+Toutes ces cellules naissent dans la **moelle osseuse** ; seuls les lymphocytes T vont ensuite mûrir dans le thymus.
+
+| Cellule | Maturation | Rôle |
 | --- | --- | --- |
-| **Phagocytes** (macrophages, neutrophiles) | moelle osseuse | **phagocytose** des pathogènes, présentation de l’antigène |
+| **Phagocytes** (granulocytes neutrophiles, monocytes devenant macrophages dans les tissus) | moelle osseuse | **phagocytose** des pathogènes ; les macrophages présentent l’antigène |
 | **Lymphocytes B (LB)** | moelle osseuse | production d’**anticorps** (immunité humorale) |
 | **Lymphocytes T auxiliaires (LT$_{h}$, CD4)** | thymus | coordonnent la réponse (interleukines) |
 | **Lymphocytes T cytotoxiques (LTc, CD8)** | thymus | détruisent les cellules **infectées** ou cancéreuses |
 | **Lymphocytes T régulateurs** | thymus | freinent la réponse (tolérance, prévention de l’auto-immunité) |
-| **Cellules NK** (tueuses naturelles) | moelle/lymphe | destruction spontanée de cellules anormales |
-| **Mastocytes, basophiles** | tissus | inflammation, allergies |
+| **Cellules NK** (tueuses naturelles) | moelle osseuse | destruction spontanée de cellules anormales |
+| **Mastocytes** (tissus), **granulocytes basophiles** (sang) | moelle osseuse | libèrent l’histamine : inflammation, allergies |
 :::
 
 :::formule Immunité humorale vs cellulaire
@@ -103,7 +126,7 @@ Pas dans un organe unique : il est **distribué**. Les organes lymphoïdes forme
 
 ## Ce qu’il faut retenir
 
-- **Intégrité** = inviolabilité des constituants ; **pathogène** = agent maladigène ; **antigène** = molécule étrangère reconnue.
+- **Intégrité** = maintien des constituants propres ; **soi** = molécules propres à l’individu (CMH/HLA, groupes sanguins), tolérées ; **non-soi** = éléments étrangers ; **pathogène** = agent qui cause une maladie ; **antigène** = molécule reconnue comme étrangère.
 - Trois lignes de défense : **barrières**, **immunité innée** (rapide, non spécifique, sans mémoire), **immunité adaptative** (lente au début, spécifique, avec mémoire).
 - **Organes primaires** : moelle osseuse (LB, toutes les cellules) et thymus (LT). **Organes secondaires** : ganglions, rate, muqueuses.
 - Cellules : **phagocytes** (innée), **LB** → anticorps, **LTc** → cellules infectées, **LT$_h$** → coordination.

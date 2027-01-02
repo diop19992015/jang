@@ -3,9 +3,9 @@ titre: Sujet type BAC — Système immunitaire : analyse de documents
 difficulte: 3
 type: bac
 indices:
-  - Document 1 : classez chaque organe (primaire ou secondaire) par sa fonction.
-  - Document 2 : associez chaque pourcentage de cellules au rôle.
-  - Document 3 : raisonnez vitesse/spécificité/mémoire pour chaque réponse.
+  - Document 1 : reliez chaque symptôme à la fonction des cellules qui manquent.
+  - Document 2 : rappelez ce que filtrent la rate et les ganglions.
+  - Document 3 : comparez délai, intensité et durée des deux réponses.
 ---
 
 ## Énoncé
@@ -17,7 +17,7 @@ indices:
 
 **Document 2 — Imagerie d’un patient.**
 
-L’IRM montre une rate volumineuse ($18$ cm, normale $\approx 12$ cm) et des ganglions cervicaux et inguinaux gonflés. Le patient a une plaie infectée à la jambe.
+L’échographie montre une rate volumineuse ($18$ cm, normale $\approx 12$ cm) et des ganglions cervicaux et inguinaux gonflés. Le patient a une plaie infectée à la jambe.
 
 **Document 3 — Réponse à la vaccination.**
 
@@ -38,11 +38,11 @@ L’IRM montre une rate volumineuse ($18$ cm, normale $\approx 12$ cm) et des ga
 **1. Document 1.**
 
 - **Patient X** : les **lymphocytes B** sont à l’origine des **plasmocytes** qui sécrètent les **anticorps** (immunité humorale). Leur effondrement supprime la production d’anticorps : les bactéries circulantes ne sont plus neutralisées ni opsonisées, d’où des **infections bactériennes à répétition** et un taux d’anticorps nul. L’innée (phagocytes) fonctionne encore, mais la défense spécifique est défaillante.
-- **Patient Y** : les **CD4 (LT auxiliaires)** coordonnent toute la réponse adaptative (aide aux LB, activation des LTc). Leur destruction par le VIH supprime le commandement : des **infections opportunistes** apparaissent (micro-organismes normalement sans danger) et la surveillance antitumorale est défaillante → **cancers**. C’est pourquoi le SIDA est classé comme une immunodépression.
+- **Patient Y** : les **CD4 (LT auxiliaires)** coordonnent toute la réponse adaptative (aide aux LB, activation des LTc). Leur destruction par le VIH supprime le commandement : des **infections opportunistes** apparaissent (micro-organismes sans danger pour une personne en bonne santé) et la surveillance antitumorale est défaillante → **cancers**. Sous $200$ CD4/mm³, avec de telles infections, on parle de **SIDA**, stade le plus grave de l’infection par le VIH, qui est une immunodépression acquise.
 
 **2. Document 2.**
 
-La **rate** est le filtre du **sang** et les **ganglions** celui de la **lymphe** : leur volumétrie accrue traduit une **réaction immunitaire en cours** — prolifération de lymphocytes et phagocytose en réponse aux antigènes de l’infection de la jambe. La rate hypertrophiée peut aussi signer une atteinte hématologique ou une infection générale ; les ganglions inguinaux drainent précisément le membre inférieur. L’ensemble montre un système immunitaire **activé** et distribué dans tout le corps.
+La **rate** est le filtre du **sang** et les **ganglions** celui de la **lymphe** : leur augmentation de volume traduit une **réaction immunitaire en cours** — prolifération de lymphocytes et phagocytose en réponse aux antigènes de l’infection de la jambe. La rate hypertrophiée peut aussi signer une atteinte hématologique ou une infection générale ; les ganglions inguinaux drainent précisément le membre inférieur. L’ensemble montre un système immunitaire **activé** et distribué dans tout le corps.
 
 **3. Document 3.**
 
@@ -56,7 +56,7 @@ La mesure porte sur les **anticorps** dans le sérum : il s’agit donc de l’i
 
 L’**immunodépression** est un affaiblissement du système immunitaire, se traduisant par une baisse du nombre ou de la fonction des cellules immunitaires, qui expose l’organisme à des infections opportunistes, à des récidives infectieuses et à certains cancers.
 
-:::methode Ce que le correcteur attend
+:::methode Points clés
 - Chaque symptôme relié à la **fonction** de la cellule manquante (B → anticorps ; CD4 → coordination).
 - Les trois comparaisons du document 3 : rapidité, intensité, durée.
 - Le mot **mémoire** et l’explication lymphocytes mémoires → plasmocytes.
