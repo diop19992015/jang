@@ -27,7 +27,7 @@ Que font les barorécepteurs quand la pression artérielle augmente ?
 
 ## Question
 
-Quelle est la durée typique de la régulation nerveuse de la PA ?
+En combien de temps la régulation nerveuse de la PA agit-elle ?
 
 - [ ] Quelques jours
 - [ ] Plusieurs mois
@@ -178,3 +178,47 @@ Quels centres nerveux intègrent les informations des barorécepteurs ?
 - [ ] La moelle lombaire
 
 > Ils commandent le nerf vague et le système sympathique.
+
+## Question
+
+Que provoque la section des deux nerfs vagues chez un animal ?
+
+- [ ] Un arrêt du cœur
+- [x] Une accélération du cœur
+- [ ] Aucun changement
+- [ ] Une baisse de la pression artérielle
+
+> Le nerf vague freine le cœur en permanence : sans lui, le cœur bat à son rythme propre, plus rapide.
+
+## Question
+
+Par quels nerfs les barorécepteurs informent-ils le bulbe rachidien ?
+
+- [ ] Les nerfs optiques
+- [x] Le nerf de Hering (sinus carotidien) et le nerf de Cyon (crosse aortique)
+- [ ] Les nerfs sciatiques
+- [ ] Les nerfs phréniques
+
+> Leur section entraîne une hypertension durable.
+
+## Question
+
+Pourquoi la pression dans l'aorte ne tombe-t-elle pas à zéro pendant la diastole ?
+
+- [ ] Parce que le ventricule continue d'éjecter
+- [x] Parce que l'aorte, élastique, restitue l'énergie accumulée pendant la systole
+- [ ] Parce que les veines poussent le sang dans l'aorte
+- [ ] Parce que les valvules sigmoïdes restent ouvertes
+
+> C'est ce qui maintient la pression diastolique vers $80$ mmHg.
+
+## Question
+
+Un patient a une pression de $12/8$ cmHg. Que vaut-elle en mmHg ?
+
+- [ ] $12/8$ mmHg
+- [x] $120/80$ mmHg
+- [ ] $1\,200/800$ mmHg
+- [ ] $1{,}2/0{,}8$ mmHg
+
+> $1$ cmHg $= 10$ mmHg.

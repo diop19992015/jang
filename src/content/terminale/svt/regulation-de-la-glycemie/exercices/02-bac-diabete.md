@@ -46,11 +46,11 @@ Le **sujet A** part de $0{,}95$ g/L (normale), monte à $1{,}40$ g/L à $30$ min
 
 **2. Document 2.**
 
-Le sujet A sécrète beaucoup d’**insuline** ($45$ µU/mL) au moment du pic : celle-ci favorise l’entrée du glucose dans les cellules et la **glycogénogenèse** → le glucose est stocké, la glycémie redescend. Le sujet B, lui, a une insuline très faible ($8$) avec un glucagon élevé ($150$ pg/mL) : il n’entre pas de glucose dans les cellules et son **glycogénolyse** ne peut pas se freiner — d’où une glycémie qui reste haute. Le glucagon élevé, combiné à l’absence d’insuline, explique que le foie ne stocke pas de glycogène : très peu de glycogène hépatique est trouvé à la biopsie, alors que la réserve est normalement abondante.
+Le sujet A sécrète beaucoup d’**insuline** ($45$ µU/mL) au moment du pic : celle-ci favorise l’entrée du glucose dans les cellules et la **glycogénogenèse** → le glucose est stocké, la glycémie redescend. Le sujet B, lui, a une insuline très faible ($8$) avec un glucagon élevé ($150$ pg/mL) : peu de glucose entre dans les cellules et la **glycogénolyse** hépatique n’est pas freinée — d’où une glycémie qui reste haute. Le glucagon élevé, combiné à l’absence d’insuline, explique que le foie ne stocke pas de glycogène : très peu de glycogène hépatique est trouvé à la biopsie, alors que la réserve est normalement abondante.
 
 **3. Type de diabète (document 3).**
 
-Le sujet B présente un **diabète de type 2** : l’âge d’apparition ($52$ ans), l’**obésité** (IMC $31$), les **antécédents familiaux** et surtout l’absence de traitement par insuline malgré une insuline encore détectée (mais insuffisante) orientent vers la forme la plus fréquente. Dans le type 1, la destruction des cellules β supprime l’insuline dès le jeune âge et impose l’injection à vie. Ici, les cellules β fonctionnent encore mais sont **résistantes** et insuffisantes : c’est le mécanisme du type 2, lié au mode de vie et à l’hérédité.
+Le sujet B présente un **diabète de type 2** : l’âge d’apparition ($52$ ans), l’**obésité** (IMC $31$), les **antécédents familiaux** et surtout l’absence de traitement par insuline malgré une insuline encore détectée (mais insuffisante) orientent vers la forme la plus fréquente. Dans le type 1, la destruction des cellules β supprime l’insuline dès le jeune âge et impose l’injection à vie. Ici, les cellules β sécrètent encore un peu d’insuline, mais trop peu, et les cellules cibles y sont **résistantes** (le surpoids favorise cette résistance) : c’est le mécanisme du type 2, lié au mode de vie et à l’hérédité.
 
 **4. La boucle du sujet A.**
 
@@ -61,7 +61,7 @@ Augmentation de la glycémie après le repas → détection par les **cellules �
 - **Complication chronique** : rétinopathie (cécité), néphropathie (insuffisance rénale), neuropathie des pieds (ulcères), athérosclérose → AVC ou infarctus (deux parmi ces propositions).
 - **Prévention** (type 2) : alimentation équilibrée (moins de sucres rapides, plus de légumes), $30$ minutes d’activité quotidienne, maintien d’un poids normal, dépistage régulier chez les personnes à risque.
 
-:::methode Ce que le correcteur attend
+:::methode Points clés
 - Le retour à la normale décrit comme une boucle complète (capteur, hormone, effecteurs).
 - La glycosurie reliée au **seuil rénal** et la polyurie à l’**osmose**.
 - Type 2 justifié par **au moins trois** données : âge, IMC, antécédents, insuline présente.

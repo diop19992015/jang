@@ -178,3 +178,47 @@ Quelle hormone hyperglycémiante est libérée lors d'un stress ou d'un effort i
 - [ ] La prolactine
 
 > Elle est sécrétée par la médullosurrénale.
+
+## Question
+
+Après ligature des canaux pancréatiques chez un chien, la glycémie reste normale. Que montre cette expérience ?
+
+- [ ] Que le pancréas ne joue aucun rôle dans la glycémie
+- [x] Que ce n'est pas le suc pancréatique, mais les îlots de Langerhans, qui règlent la glycémie
+- [ ] Que le suc pancréatique fait baisser la glycémie
+- [ ] Que le foie remplace le pancréas
+
+> Les acini dégénèrent, mais les îlots de Langerhans restent intacts.
+
+## Question
+
+Un pancréas greffé sous la peau d'un chien dépancréaté, sans aucune connexion nerveuse, rétablit une glycémie normale. Que conclure ?
+
+- [ ] Le pancréas agit par des nerfs
+- [x] Le pancréas agit par voie sanguine, grâce à une hormone
+- [ ] La peau produit de l'insuline
+- [ ] La greffe n'a aucun effet
+
+> C'est la preuve du fonctionnement endocrine du pancréas.
+
+## Question
+
+Quelle est la seule hormone hypoglycémiante de l'organisme ?
+
+- [ ] Le glucagon
+- [ ] Le cortisol
+- [x] L'insuline
+- [ ] L'hormone de croissance
+
+> Face à elle, plusieurs hormones sont hyperglycémiantes : glucagon, adrénaline, cortisol, GH.
+
+## Question
+
+Dans le diabète de type 2, quel est le défaut principal ?
+
+- [ ] La destruction auto-immune de toutes les cellules β
+- [x] La résistance des cellules cibles à l'insuline, puis une sécrétion insuffisante
+- [ ] Un excès d'insuline qui fait chuter la glycémie
+- [ ] L'absence de glycogène dans le muscle
+
+> Le surpoids et la sédentarité favorisent cette résistance.

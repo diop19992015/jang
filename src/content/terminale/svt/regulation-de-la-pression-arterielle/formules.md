@@ -18,7 +18,7 @@ $$
 :::
 
 :::remarque Tissu cardiaque au microscope
-Striations transversales (comme le muscle squelettique) + **disques intercalaires** (jonctions permettant la propagation rapide et synchrone de l’influx) + noyaux un ou deux. Le cœur se contracte donc comme un muscle strié mais de façon **involontaire** et **auto-déclenchée**.
+Striations transversales (comme le muscle squelettique) + **disques intercalaires** (jonctions permettant la propagation rapide et synchrone de l’influx) + un ou deux noyaux centraux par cellule. Le cœur se contracte donc comme un muscle strié mais de façon **involontaire** et **automatique**.
 :::
 
 ## Pression artérielle : mesures et variations
@@ -46,8 +46,8 @@ Striations transversales (comme le muscle squelettique) + **disques intercalaire
 
 :::formule Schéma légendé — rétroaction négative de la PA
 1. **Variation** : PA s’écarte de $120/80$.
-2. **Capteurs** : barorécepteurs (carotide, aorte), chimiorécepteurs, récepteurs rénaux.
-3. **Centre** : bulbe rachidien (intégration nerveuse).
+2. **Capteurs** : barorécepteurs (sinus carotidiens, crosse de l’aorte), reliés au bulbe par les nerfs de Hering et de Cyon ; cellules du rein sensibles à la pression.
+3. **Centre** : centres cardiovasculaires du bulbe rachidien (intégration nerveuse).
 4. **Effecteurs** : cœur (fréquence), artères (diamètre), rein (eau et $Na^+$).
 5. **Effet correcteur** : PA revient à la normale.
 :::
@@ -61,7 +61,7 @@ Striations transversales (comme le muscle squelettique) + **disques intercalaire
 :::
 
 :::remarque Axe rénine-angiotensine
-PA basse → le rein sécrète la **rénine** → angiotensine → **vasoconstriction** + aldostérone → rétention de $Na^+$ et d’eau → volume sanguin ↑ → PA remonte. C’est la voie lente mais durable ; elle est la cible des inhibiteurs de l’angiotensine.
+PA basse → le rein sécrète la **rénine** → angiotensine → **vasoconstriction** + aldostérone → rétention de $Na^+$ et d’eau → volume sanguin ↑ → PA remonte. C’est la voie lente mais durable ; elle est la cible des inhibiteurs de l’enzyme de conversion et des antagonistes de l’angiotensine II.
 :::
 
 ## Hypertension artérielle
@@ -106,4 +106,5 @@ Avant/après, mêmes conditions de mesure (repos, bras, heure) ; comparer les mo
 - **Pression pulsée** : systolique − diastolique.
 - **HTA** : hypertension artérielle.
 - **Bêtabloquant, diurétique, inhibiteur calcique** : classes antihypertenseuses.
-- **Ablation / témoin** : outils de l’expérience de régulation.
+- **Nerfs de Hering / de Cyon** : nerfs sensitifs du sinus carotidien / de la crosse aortique.
+- **Cardiomodérateur** : qui ralentit le cœur (nerf vague).

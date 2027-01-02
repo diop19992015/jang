@@ -11,7 +11,7 @@
 :::
 
 :::remarque Le suivi du diabète
-L’**HbA1c** (hémoglobine glyquée) reflète la glycémie moyenne des 3 mois : c’est l’examen de suivi. L’**autosurveillance** par bandelette mesure la glycémie capillaire à tout moment. Objectif usuel : $0{,}70$–$1{,}30$ g/L avant les repas.
+L’**HbA1c** (hémoglobine glyquée) reflète la glycémie moyenne des $2$ à $3$ derniers mois : c’est l’examen de suivi. L’**autosurveillance** par bandelette mesure la glycémie capillaire à tout moment. Objectif usuel : $0{,}70$–$1{,}30$ g/L avant les repas.
 :::
 
 ## Les deux systèmes antagonistes
@@ -28,7 +28,7 @@ L’**HbA1c** (hémoglobine glyquée) reflète la glycémie moyenne des 3 mois :
 | Déclencheur | glycémie ↑ (repas) | glycémie ↓ (jeûne, effort) |
 :::
 
-:::formule Les hormones hyperglycémiants, par rapidité
+:::formule Les hormones hyperglycémiantes, par rapidité
 $$
 \text{adrénaline (secondes)} > \text{glucagon (minutes)} > \text{cortisol, GH (heures)}
 $$
@@ -38,7 +38,7 @@ $$
 $$
 \text{glucose sanguin} \xrightarrow{\text{insuline}} \text{glycogène hépatique} \xrightarrow{\text{glucagon}} \text{glucose sanguin}
 $$
-- **En réserve** : le foie stocke jusqu’à $150$–$200$ g de glycogène.
+- **En réserve** : le foie stocke environ $100$ g de glycogène (un peu plus après un repas riche en glucides).
 - **En cas de jeûne** : il libère du glucose (glycogénolyse), puis fabrique du glucose (néoglucogenèse à partir d’acides aminés et de glycérol).
 - Le muscle stocke du glycogène **pour lui-même** : il ne peut pas alimenter la glycémie.
 :::
@@ -75,8 +75,8 @@ $$
 | Part des cas | $\approx 10\,\%$ | $\approx 90\,\%$ |
 | Début | avant 30 ans | après 40 ans (parfois avant) |
 | Symptômes initiaux | trois P, amaigrissement rapide | parfois silencieux, dépistage fortuit |
-| Traitement | **insuline** injectée | régime + activité physique + biguanides ; insuline si échec |
-| Facteurs | prédisposition génétique, infections | obésité, sédentarité, sucres rapides, hérédité |
+| Traitement | **insuline** injectée | régime + activité physique + metformine (un biguanide) ; insuline si échec |
+| Facteurs | prédisposition génétique, facteurs déclenchants mal connus | surpoids, sédentarité, sucres rapides, hérédité |
 :::
 
 :::formule Complications chroniques
@@ -96,15 +96,16 @@ $$
 :::
 
 :::remarque Contexte sénégalais
-L’urbanisation et la sédentarité font grimper le diabète de type 2 au Sénégal, souvent associé à l’hypertension et à l’obésité. Les campagnes de dépistage dans les centres de santé repèrent des cas déjà compliqués : d’où l’intérêt du dépistage chez les $> 45$ ans, les personnes en surpoids et les parents de diabétiques. La **drépanocytose**, elle, lèse le rein et peut mener à une insuffisance rénale nécessitant un suivi particulier.
+L’urbanisation et la sédentarité font grimper le diabète de type 2 au Sénégal, souvent associé à l’hypertension et à l’obésité. Les campagnes de dépistage dans les centres de santé repèrent souvent des cas déjà compliqués : d’où l’intérêt du dépistage chez les plus de $45$ ans, les personnes en surpoids et les parents de diabétiques.
 :::
 
 ## Vocabulaire
 
-- **Îlots de Langerhans** : îlots endocrines du pancréas (α, β, δ).
+- **Îlots de Langerhans** : îlots endocrines du pancréas (cellules α, β et δ).
+- **Ablation, ligature, greffe** : les trois expériences qui montrent le rôle endocrine des îlots.
 - **Glycogénolyse / glycogénogenèse** : dégradation / synthèse du glycogène.
 - **Néoglucogenèse** : synthèse de glucose à partir d’acides aminés, glycérol, lactates.
 - **HbA1c** : hémoglobine glyquée (glycémie moyenne des 3 mois).
 - **Glycosurie** : excès de glucose dans les urines.
 - **Insulinorésistance** : inefficacité de l’insuline (type 2).
-- **Malaisehypoglycémique** : conséquence d’une glycémie < 0,60 g/L.
+- **Malaise hypoglycémique** : conséquence d’une glycémie < 0,60 g/L.

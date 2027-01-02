@@ -26,15 +26,15 @@ On mesure la glycémie d’un sujet sain avant et après un repas :
 
 **1. Valeurs initiale et finale.**
 
-La glycémie initiale est de $0{,}90$ g/L et la finale de $0{,}92$ g/L : les deux se situent dans la plage normale de jeun ($0{,}70$–$1{,}10$ g/L). Le sujet est **normal** : malgré la perturbation du repas, le paramètre est revenu à sa valeur de consigne.
+La glycémie initiale est de $0{,}90$ g/L et la finale de $0{,}92$ g/L : les deux se situent dans la plage normale à jeun ($0{,}70$–$1{,}10$ g/L). Le sujet est **normal** : malgré la perturbation du repas, le paramètre est revenu à sa valeur de consigne.
 
 **2. L’élévation à 30 min.**
 
-Le repas a été digéré : les glucides sont dégradés en glucose qui est absorbé par l’intestin et passe dans le sang. La glycémie augmente donc naturellement jusqu’à $1{,}38$ g/L, valeur transitoire compatible avec une réponse post-prandiale normale (pic inférieur à $1{,}4$ g/L environ).
+Le repas est digéré : l’amidon et les sucres sont dégradés en glucose, qui est absorbé par l’intestin et passe dans le sang. La glycémie augmente donc naturellement jusqu’à $1{,}38$ g/L, valeur transitoire compatible avec une réponse post-prandiale normale (pic inférieur à $1{,}4$ g/L environ).
 
 **3. Le retour à la normale.**
 
-La montée de la glycémie stimule les **cellules β** des îlots de Langerhans du pancréas, qui sécrètent l’**insuline**. Celle-ci agit sur trois niveaux : (1) elle augmente l’**entrée du glucose** dans les cellules (muscle, tissu adipeux) grâce aux transporteurs GLUT4 ; (2) elle stimule la **glycogénogenèse** au foie, où le glucose est stocké sous forme de glycogène ; (3) elle augmente la **glycolyse**, l’utilisation du glucose par les cellules. La glycémie redescend donc jusqu’à $0{,}92$ g/L : la boucle de **rétroaction négative** a ramené le paramètre à la consigne.
+La montée de la glycémie stimule les **cellules β** des îlots de Langerhans du pancréas, qui sécrètent l’**insuline**. Celle-ci agit sur trois niveaux : (1) elle augmente l’**entrée du glucose** dans les cellules (muscle, tissu adipeux) grâce aux transporteurs GLUT4 ; (2) elle stimule la **glycogénogenèse** au foie, où le glucose est stocké sous forme de glycogène ; (3) elle augmente la **glycolyse**, l’utilisation du glucose par les cellules. Elle freine en outre la libération de glucose par le foie. La glycémie redescend donc jusqu’à $0{,}92$ g/L : la boucle de **rétroaction négative** a ramené le paramètre à la consigne.
 
 **4. Chez un diabétique de type 1.**
 

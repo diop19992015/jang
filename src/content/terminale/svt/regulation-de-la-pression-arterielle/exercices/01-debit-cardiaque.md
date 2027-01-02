@@ -42,7 +42,7 @@ Pression pulsée = pression systolique − pression diastolique :
 - **Effort** : $150 - 85 = 65$ mmHg.
 - **Après** : $122 - 80 = 42$ mmHg.
 
-La pression pulsée augmente pendant l’effert (systolique fortement augmentée par le débit), puis revient à la normale.
+La pression pulsée augmente pendant l’effort (systolique fortement augmentée par le débit), puis revient à la normale.
 
 **3. Augmentation pendant l’effort.**
 
@@ -50,7 +50,7 @@ L’effort augmente les besoins en oxygène des muscles : le système nerveux **
 
 **4. Retour à la normale.**
 
-**Capteurs** : les **barorécepteurs** de la carotide et de l’aorte détectent la pression élevée. **Centre d’intégration** : le bulbe rachidien. **Effecteurs** : le **nerf vague** (qui ralentit le cœur, réduisant le débit) et les muscles lisses artériels (qui se relâchent, réduisant les résistances). **Effet** : la PA redescend vers $120/80$ mmHg : c’est une rétroaction négative.
+À l’arrêt de l’effort, la commande sympathique liée à l’exercice cesse. **Capteurs** : les **barorécepteurs** des sinus carotidiens et de la crosse aortique détectent la pression encore élevée. **Centre d’intégration** : le bulbe rachidien. **Effecteurs** : le cœur, ralenti par le **nerf vague** (débit réduit), et les muscles lisses des artérioles (résistances ajustées). **Effet** : la PA redescend vers $120/80$ mmHg : c’est une rétroaction négative.
 
 **5. Situation après 10 minutes.**
 

@@ -11,25 +11,25 @@ objectifs:
   - L’hypertension artérielle
 ---
 
-:::remarque À quoi ça sert au BAC ?
-Ce chapitre, en série S1/S3/L, va plus loin dans l’**analyse quantitative** : mesures de pression, courbes de régulation, calculs de débit cardiaque et interprétation de traitements antihypertenseurs. Les sujets demandent de relier chaque paramètre mesuré à sa régulation et d’évaluer l’efficacité d’un traitement par comparaison à un témoin. Les calculs simples (pulsée, débit) reviennent presque chaque année.
+:::remarque Objectif du chapitre
+Il faut savoir définir la pression artérielle et ses facteurs (débit cardiaque, résistance des artères), décrire sa régulation nerveuse (barorécepteurs, bulbe, nerf vague et sympathique) et hormonale (adrénaline, rénine-angiotensine-aldostérone, ADH), interpréter les expériences classiques et évaluer un traitement antihypertenseur par comparaison à un témoin. Les calculs simples (pression pulsée, débit cardiaque) sont indispensables.
 :::
 
 ## Tissu cardiaque et activité du cœur
 
 :::formule Rappels sur le tissu cardiaque
 - **Cardiomyocytes** : cellules striées, branchées, reliées par des **disques intercalaires** (passage rapide de l’influx).
-- **Tissu nodal** : automatisme (sinus > AV > Purkinje).
+- **Tissu nodal** : responsable de l’**automatisme** ; le **nœud sinusal** (oreillette droite), le plus rapide, impose le rythme, puis l’influx passe par le nœud auriculo-ventriculaire, le faisceau de His et le réseau de Purkinje.
 - **Contraction** : cycle **systole** (éjection) / **diastole** (remplissage).
 :::
 
 :::formule Cycle cardiaque et pressions
-| Phase | Événement | Pression ventriculaire |
-| --- | --- | --- |
-| Diastole | remplissage, valves AV ouvertes | basse |
-| Systole auriculaire | dernier apport au ventricule | légèrement ↑ |
-| Systole ventriculaire | éjection, valves sigmoïdes ouvertes | **maximale** ($\approx 120$ mmHg) |
-| Relâchement | retour à la diastole | chute à $\approx 80$ mmHg |
+| Phase | Événement | Pression dans le ventricule gauche | Pression dans l’aorte |
+| --- | --- | --- | --- |
+| Diastole | remplissage, valvules auriculo-ventriculaires ouvertes, sigmoïdes fermées | très basse (quelques mmHg) | baisse lentement jusqu’à $\approx 80$ mmHg |
+| Systole auriculaire | dernier apport au ventricule | légèrement ↑ | $\approx 80$ mmHg |
+| Systole ventriculaire | éjection, valvules sigmoïdes ouvertes | **maximale** ($\approx 120$ mmHg) | $\approx 120$ mmHg |
+| Relâchement | sigmoïdes fermées | chute presque à $0$ | reste élevée grâce à l’élasticité de l’aorte |
 :::
 
 :::formule Le débit cardiaque
@@ -48,6 +48,10 @@ Exemple au repos : $70 \ \mathrm{min^{-1}} \times 70 \ \mathrm{mL} \approx 4{,}9
 
 ## Pression artérielle : variations et régulation
 
+:::definition Pression artérielle
+La **pression artérielle** est la pression exercée par le sang sur la paroi des artères. Elle oscille à chaque battement entre une valeur maximale, la **pression systolique** (pendant l’éjection), et une valeur minimale, la **pression diastolique** (entre deux éjections). On la note « systolique/diastolique », en mmHg ou en cmHg : $120/80$ mmHg $= 12/8$ cmHg.
+:::
+
 ### Mesure et variations physiologiques
 
 :::formule Mesure et valeurs
@@ -61,7 +65,8 @@ $$
 \text{PA} = \text{débit cardiaque (DC)} \times \text{résistance vasculaire périphérique (RVP)}
 $$
 - **DC** dépend de la fréquence et du volume d’éjection.
-- **RVP** dépend du **diamètre artériel** (vasomotricité), de la viscosité et de l’élasticité.
+- **RVP** dépend surtout du **diamètre des petites artères** (vasoconstriction ou vasodilatation), et aussi de la viscosité du sang.
+- Le **volume sanguin** agit sur le retour veineux, donc sur le volume d’éjection et le débit.
 :::
 
 ### Les mécanismes de régulation
@@ -69,22 +74,38 @@ $$
 :::formule Les trois boucles de régulation
 | Boucle | Capteur | Réponse rapide | Réponse lente |
 | --- | --- | --- | --- |
-| **Nerveuse** | barorécepteurs (carotide, aorte) | vague / sympathique (secondes) | — |
-| **Hormonale** | chimiorécepteurs, rein | adrénaline | rénine-angiotensine, ADH, aldostérone |
-| **Rénale** | débit rénal | — | rétention d’eau et de $Na^+$ → volume ↑ |
+| **Nerveuse** | barorécepteurs (sinus carotidiens, crosse de l’aorte) | vague / sympathique (secondes) | — |
+| **Hormonale** | médullosurrénale, rein, hypothalamus | adrénaline (secondes à minutes) | rénine-angiotensine-aldostérone, ADH |
+| **Rénale** | pression dans les artères du rein | — | rétention ou élimination d’eau et de $Na^+$ → volume ↑ ou ↓ (heures, jours) |
 :::
 
 :::formule Rétroaction négative type
 $$
-\text{PA} \uparrow \to \text{barorécepteurs} \to \text{vague} \uparrow \to \text{cœur et artères} \to \text{PA} \downarrow
+\text{PA} \uparrow \to \text{barorécepteurs} \to \text{bulbe} \to \text{vague} \uparrow,\ \text{sympathique} \downarrow \to \text{cœur ralenti, vasodilatation} \to \text{PA} \downarrow
 $$
 $$
-\text{PA} \downarrow \to \text{barorécepteurs} \to \text{sympathique} \uparrow \to \text{PA} \uparrow
+\text{PA} \downarrow \to \text{barorécepteurs moins stimulés} \to \text{bulbe} \to \text{sympathique} \uparrow,\ \text{vague} \downarrow \to \text{cœur accéléré, vasoconstriction} \to \text{PA} \uparrow
 $$
 :::
 
+### Le réflexe barorécepteur en détail
+
+- **Capteurs** : les **barorécepteurs** des sinus carotidiens et de la crosse de l’aorte, sensibles à l’étirement de la paroi ; plus la pression monte, plus leur fréquence de potentiels d’action augmente.
+- **Voies sensitives** : le **nerf de Hering** (sinus carotidien) et le **nerf de Cyon** (crosse aortique).
+- **Centres** : les centres cardiovasculaires du **bulbe rachidien** (cardiomodérateur, cardioaccélérateur et vasomoteur).
+- **Voies motrices** : le **nerf vague** (parasympathique), qui libère de l’acétylcholine sur le nœud sinusal et ralentit le cœur ; les **nerfs sympathiques**, qui accélèrent le cœur, renforcent sa contraction et resserrent les artérioles (noradrénaline).
+
+:::formule Les expériences classiques
+| Expérience | Résultat | Conclusion |
+| --- | --- | --- |
+| Stimulation du bout périphérique d’un nerf vague | ralentissement du cœur, voire arrêt momentané | le vague est **cardiomodérateur** |
+| Section des deux nerfs vagues | accélération du cœur | le vague freine le cœur **en permanence** |
+| Pincement des carotides en aval du sinus (pression ↑ dans le sinus) | ralentissement du cœur, PA ↓ | le sinus carotidien détecte la pression |
+| Section des nerfs de Hering et de Cyon | hypertension durable | ces nerfs portent le message qui freine la PA |
+:::
+
 :::exemple Lecture d’une courbe après hémodilution
-Si l’on injecte de l’eau salée (augmentation du volume sanguin), la PA monte, puis revient à la normale en $20$–$30$ minutes : c’est la **rénale** qui compense en augmentant la diurèse (élimination de l’excès). Le retour à la ligne de base démontre le système de régulation ; son absence révèle un dysfonctionnement.
+Après une perfusion rapide de sérum physiologique (volume sanguin ↑), la PA monte un peu. Le réflexe barorécepteur limite aussitôt la hausse (cœur ralenti) ; puis, en quelques heures, le **rein** élimine l’excès d’eau et de sodium (diurèse ↑, rénine, aldostérone et ADH ↓). À l’inverse, après une **hémorragie**, la PA chute : le sympathique accélère le cœur et resserre les artérioles en quelques secondes, puis la rénine, l’aldostérone et l’ADH retiennent l’eau et le sodium. Le retour à la valeur de départ démontre la régulation ; son absence révèle un dysfonctionnement.
 :::
 
 ## L’hypertension artérielle
@@ -104,7 +125,7 @@ L’**HTA** est une élévation **durable** de la pression artérielle $\geq 140
 | Diurétiques | rein (réabsorption de $Na^+$) | volume ↓ → PA ↓ |
 | Bêtabloquants | cœur (récepteurs β) | fréquence ↓ → DC ↓ → PA ↓ |
 | Inhibiteurs calciques | muscles lisses artériels | vasodilatation → RVP ↓ → PA ↓ |
-| Inhibiteurs de l’angiotensine | axe rénine-angiotensine | vasoconstriction ↓ + rétention ↓ |
+| Inhibiteurs de l’enzyme de conversion, antagonistes de l’angiotensine II | système rénine-angiotensine-aldostérone | vasoconstriction ↓ + rétention de $Na^+$ ↓ |
 :::
 
 :::methode Évaluer un traitement antihypertenseur
@@ -127,5 +148,5 @@ Une mesure isolée ne suffit pas : bras détendu, au niveau du cœur, après $5$
 
 - Le cœur est un muscle strié **automatique** : cycle systole/diastole, débit $=$ fréquence × volume d’éjection ($\approx 5$ L/min au repos).
 - $\text{PA} = \text{DC} \times \text{RVP}$ ; variations physiologiques normales (effort, âge, émotion).
-- Régulation : **barorécepteurs** (rapide, nerveuse), **hormones** (rénine, ADH, aldostérone, adrénaline) et **régulation rénale** (lente) — toutes en **rétroaction négative**.
+- Régulation : **barorécepteurs** → nerfs de Hering et de Cyon → **bulbe** → vague (frein permanent) et sympathique (rapide, nerveuse) ; **hormones** (adrénaline, rénine-angiotensine-aldostérone, ADH) et **régulation rénale** (lente) — toutes en **rétroaction négative**.
 - **HTA** $\geq 140/90$ mmHg : causes, complications (AVC, athérosclérose, rein), traitements et évaluation par comparaison au témoin.

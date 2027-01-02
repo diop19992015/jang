@@ -26,7 +26,13 @@ $$
 | **Hypoglycémiant** | **insuline** | β des îlots de Langerhans | ↑ entrée du glucose, glycogénogenèse, glycolyse | glycémie $\downarrow$ |
 | **Hyperglycémiant** | **glucagon** | α des îlots | glycogénolyse hépatique | glycémie $\uparrow$ |
 | Hyperglycémiant | adrénaline | médullosurrénale | glycogénolyse (stress, effort) | glycémie $\uparrow$ |
-| Hyperglycémiant | cortisol, GH | surrénale, hypophyse | néoglucogenèse | glycémie $\uparrow$ |
+| Hyperglycémiant | cortisol, GH | corticosurrénale, hypophyse | néoglucogenèse, moindre utilisation du glucose | glycémie $\uparrow$ |
+:::
+
+:::formule Les expériences sur le pancréas
+- **Ablation** → hyperglycémie, glycosurie : le pancréas est indispensable.
+- **Ligature des canaux** → glycémie normale : ce sont les **îlots**, pas le suc pancréatique.
+- **Greffe sans nerfs** → glycémie normale : action par le **sang** (hormone).
 :::
 
 :::formule La boucle
@@ -47,7 +53,7 @@ Organe central : le **foie** (seul son glycogène libère du glucose dans le san
 :::formule Le diabète
 | Type 1 (auto-immun) | Type 2 ($90\,\%$) |
 | --- | --- |
-| destruction des cellules β → **pas d’insuline** | **résistance** à l’insuline + sécrétion insuffisante |
+| destruction auto-immune des cellules β → **pas d’insuline** | **résistance** des cellules cibles à l’insuline + sécrétion insuffisante |
 | traitement : insuline à vie | régime, activité, comprimés, parfois insuline |
 | complications : vaisseaux, rein, yeux, pieds, infections | idem + facteurs : obésité, sédentarité, hérédité |
 :::
@@ -72,7 +78,8 @@ Organe central : le **foie** (seul son glycogène libère du glucose dans le san
 
 - **Glycémie** : concentration en glucose du sang (g/L).
 - **Insuline / glucagon** : hormones hypoglycémiante / hyperglycémiante.
-- **Îlots de Langerhans** : régions endocrines du pancréas.
+- **Îlots de Langerhans** : amas de cellules endocrines du pancréas (α et β).
+- **Acini** : partie exocrine du pancréas, qui produit le suc pancréatique.
 - **Glycogénogenèse / glycogénolyse** : synthèse / dégradation du glycogène.
 - **Néoglucogenèse** : fabrication de glucose à partir d’autres molécules.
 - **Hypoglycémie / hyperglycémie** : glycémie trop basse / trop haute.

@@ -23,7 +23,13 @@ $$
 $$
 \text{PA} = \text{DC} \times \text{RVP}
 $$
-Repos : $120/80$ mmHg ; pression pulsée $= 40$ mmHg.
+Repos : $120/80$ mmHg ($12/8$ cmHg) ; pression pulsée $= 40$ mmHg.
+:::
+
+:::formule Le réflexe barorécepteur
+$$
+\text{PA} \uparrow \to \text{barorécepteurs (sinus carotidien, crosse aortique)} \to \text{nerfs de Hering et Cyon} \to \text{bulbe} \to \text{vague} \uparrow,\ \text{sympathique} \downarrow \to \text{PA} \downarrow
+$$
 :::
 
 :::formule Les trois régulations
@@ -44,10 +50,10 @@ Conséquences : athérosclérose, hypertrophie ventriculaire, insuffisance réna
 :::formule Traitements et composante visée
 | Classe | Composante modifiée |
 | --- | --- |
-| Diurétiques | volume sanguin ↓ (DC et RVP ↓) |
+| Diurétiques | volume sanguin ↓ → DC ↓ |
 | Bêtabloquants | fréquence ↓ → DC ↓ |
 | Inhibiteurs calciques | vasodilatation → RVP ↓ |
-| Inhibiteurs de l’angiotensine | vasoconstriction ↓, rétention ↓ |
+| Inhibiteurs de l’enzyme de conversion | vasoconstriction ↓, rétention ↓ |
 :::
 
 ## Méthode express
@@ -71,7 +77,8 @@ Conséquences : athérosclérose, hypertrophie ventriculaire, insuffisance réna
 - **Systole / diastole** : phases de contraction / de remplissage.
 - **DC** : débit cardiaque.
 - **RVP** : résistance vasculaire périphérique.
-- **Barorécepteur** : récepteur de pression.
+- **Barorécepteur** : récepteur sensible à l’étirement de la paroi artérielle (sinus carotidien, crosse aortique).
+- **Nerfs de Hering et de Cyon** : nerfs sensitifs des barorécepteurs.
 - **Rétroaction négative** : boucle ramenant vers la consigne.
 - **HTA** : hypertension artérielle ($\geq 140/90$ mmHg).
 - **Hypertrophie ventriculaire** : épaississement du muscle cardiaque (compensation délétère).
