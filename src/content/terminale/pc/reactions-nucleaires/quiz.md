@@ -178,3 +178,47 @@ Pourquoi les déchets nucléaires posent-ils un problème durable ?
 - [ ] Parce qu'ils sont inodores
 
 > Ils doivent être isolés et stockés sous surveillance.
+
+## Question
+
+Quelles grandeurs se conservent au cours d'une réaction nucléaire ?
+
+- [ ] La masse et le nombre de neutrons
+- [x] Le nombre de masse $A$ et le nombre de charge $Z$
+- [ ] Le nombre de protons seulement
+- [ ] La masse seulement
+
+> Ce sont les lois de Soddy. La masse, elle, diminue : la perte de masse est libérée sous forme d'énergie.
+
+## Question
+
+Le radium 226 ($Z = 88$) est radioactif $\alpha$. Quel est le noyau fils ?
+
+- [ ] ${}^{226}_{89}\text{Ac}$
+- [x] ${}^{222}_{86}\text{Rn}$
+- [ ] ${}^{224}_{87}\text{Fr}$
+- [ ] ${}^{222}_{88}\text{Ra}$
+
+> ${}^{226}_{88}\text{Ra} \rightarrow {}^{222}_{86}\text{Rn} + {}^{4}_{2}\text{He}$ : $A$ diminue de 4 et $Z$ de 2.
+
+## Question
+
+Un bois ancien a une activité en carbone 14 égale à 25 % de celle du bois vivant. Quel est son âge ($T_{1/2} = 5\,730$ ans) ?
+
+- [ ] $1\,430$ ans
+- [ ] $5\,730$ ans
+- [x] $11\,460$ ans
+- [ ] $22\,920$ ans
+
+> $25\ \% = 1/4 = (1/2)^2$ : deux demi-vies se sont écoulées.
+
+## Question
+
+Quel est le rôle du modérateur dans un réacteur nucléaire ?
+
+- [ ] Absorber tous les neutrons pour arrêter le réacteur
+- [x] Ralentir les neutrons, qui provoquent alors plus facilement la fission de l'uranium 235
+- [ ] Refroidir les barres de commande
+- [ ] Produire de l'uranium
+
+> L'eau ou le graphite jouent ce rôle ; les barres de commande, elles, absorbent des neutrons pour régler la réaction.

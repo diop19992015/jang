@@ -5,7 +5,7 @@ type: entrainement
 indices:
   - Pour les demi-vies entières, utilise $N = N_0/2^n$.
   - Pour $E = \Delta m c^2$, convertis la masse en kilogrammes.
-  - Rapelle-toi que $1\ \text{u} = 931{,}5$ MeV.
+  - Rappelle-toi que $1\ \text{u} = 931{,}5$ MeV/$c^2$.
 ---
 
 ## Énoncé
@@ -50,7 +50,7 @@ $$
 A_{0} = \lambda\,N_{0} = 1{,}0 \times 10^{-6} \times 4{,}8 \times 10^{18} = 4{,}8 \times 10^{12}\ \text{Bq}
 $$
 
-L’échantillon est actif de l’ordre du tétabecquerel : il émet $4{,}8 \times 10^{12}$ désintégrations par seconde.
+L’échantillon a une activité de l’ordre du térabecquerel ($10^{12}$ Bq) : il subit $4{,}8 \times 10^{12}$ désintégrations par seconde.
 
 **4. Temps pour 3 % des noyaux.**
 
@@ -74,5 +74,5 @@ E = 9{,}3 \times 1{,}60 \times 10^{-13} = 1{,}5 \times 10^{-12}\ \text{J}
 $$
 
 :::remarque Contrôle
-Le temps de 40 jours ≈ 5 demi-vies et l’activité de $10^{12}$ Bq sont des ordres de grandeur typiques des sources de laboratoire : les résultats sont cohérents.
+Le temps de 40 jours ≈ 5 demi-vies est cohérent avec $2^{-5} \approx 3\,\%$. Une activité de quelques térabecquerels correspond à une source médicale ou industrielle très active (les sources scolaires ne dépassent pas quelques kilobecquerels).
 :::

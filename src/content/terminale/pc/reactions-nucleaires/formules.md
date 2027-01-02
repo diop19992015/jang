@@ -42,7 +42,7 @@ $$
 :::
 
 :::remarque Maximum de stabilité
-$\varepsilon \approx 8{,}8$ MeV pour $A \approx 60$ (fer, nickel). Les noyaux très légers ($A < 60$) gagnent de l’énergie en **fusionnant**, les très lourds ($A > 200$) en **fissionnant** : les deux voies convergent vers le maximum.
+$\varepsilon \approx 8{,}8$ MeV pour $A \approx 60$ (fer, nickel). Les noyaux légers gagnent de l’énergie en **fusionnant**, les très lourds ($A > 200$) en **fissionnant** : les deux voies conduisent vers le maximum de la courbe d’Aston ($-E_b/A$ en fonction de $A$).
 :::
 
 ## Radioactivité
@@ -51,8 +51,11 @@ $\varepsilon \approx 8{,}8$ MeV pour $A \approx 60$ (fer, nickel). Les noyaux tr
 | Rayonnement | Composition | Charge | Arrêt |
 | --- | --- | --- | --- |
 | $\alpha$ | noyau ${}^{4}_{2}\text{He}$ | $+2e$ | feuille de papier, peau |
-| $\beta^-$ | électron | $-e$ | quelques mm d’aluminium |
+| $\beta^-$ | électron ${}^{\;0}_{-1}\text{e}$ | $-e$ | quelques mm d’aluminium |
+| $\beta^+$ | positon ${}^{0}_{1}\text{e}$ | $+e$ | quelques mm d’aluminium |
 | $\gamma$ | photon | 0 | cm de plomb ou béton |
+
+Lois de Soddy : conservation du nombre de masse $A$ et du nombre de charge $Z$.
 :::
 
 :::formule Loi de décroissance
@@ -87,6 +90,8 @@ $$
 | $2T_{1/2}$ | 1/4 = 25 % |
 | $3T_{1/2}$ | 1/8 = 12,5 % |
 | $10T_{1/2}$ | $\approx 0{,}1\ \%$ |
+
+Datation : $t = \dfrac{T_{1/2}}{\ln 2}\ln\dfrac{A_0}{A}$.
 :::
 
 :::formule Exemples de demi-vies
@@ -109,7 +114,7 @@ $$
 | Grandeur | Ordre de grandeur |
 | --- | --- |
 | Énergie par fission | $200\ \text{MeV} = 3{,}2 \times 10^{-11}$ J |
-| Énergie par réaction chimique | $\sim 1$ eV |
+| Énergie par réaction chimique (par molécule) | quelques eV |
 | Énergie par kg d’${}^{235}\text{U}$ | $\sim 8 \times 10^{13}$ J |
 :::
 
@@ -139,7 +144,7 @@ Température requise : $T > 10^{8}$ K (plasma confiné magnétiquement ou par im
 
 :::formule Loi inverse du carré des distances
 $$
-\Phi = \frac{\Phi_{0}}{d^{2}}
+\frac{\Phi_2}{\Phi_1} = \left(\frac{d_1}{d_2}\right)^{2}
 $$
 
 Doubler la distance divise le débit de dose par **4** ; le tripler le divise par 9.

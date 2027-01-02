@@ -15,9 +15,8 @@ partie: Physique — Phénomènes corpusculaires
 source: https://samacours.com/programmes/terminale/sciences
 ---
 
-:::remarque À quoi ça sert au BAC ?
-Les réactions nucléaires regroupent les questions les plus « modernes » du programme : **$E = \Delta m\,c^2$**, **loi de décroissance radioactive** $N = N_0 e^{-\lambda t}$, **fission/fusion** et **protection**. Le BAC alterne calculs (énergie de liaison, activité, demi-vie) et questions de rédaction (sources d’énergie, gestion des déchets, radioprotection). C’est un chapitre généreux : les formules sont peu nombreuses, les points de méthode bien balisés.
-
+:::remarque Objectif du chapitre
+Décrire le noyau et sa stabilité (défaut de masse, **énergie de liaison**, équivalence $E = \Delta m\,c^2$), écrire les équations des désintégrations **radioactives** ($\alpha$, $\beta^-$, $\beta^+$, $\gamma$) avec les lois de conservation, exploiter la **loi de décroissance** $N = N_0 e^{-\lambda t}$ (demi-vie, activité, datation), puis étudier les réactions provoquées de **fission** et de **fusion** et les règles de **radioprotection**.
 :::
 
 ## Noyaux, masse et énergie de liaison
@@ -26,12 +25,13 @@ Les réactions nucléaires regroupent les questions les plus « modernes » du p
 Un noyau est noté ${}^{A}_{Z}\text{X}$ :
 - $Z$ = nombre de protons (numéro atomique) ;
 - $N$ = nombre de neutrons ;
-- $A = Z + N$ = nombre de nucléons (masse atomique).
+- $A = Z + N$ = nombre de nucléons (**nombre de masse**).
 
-Exemple : ${}^{14}_{7}\text{N}$ a $Z = 7$, $A = 14$, donc $N = 7$.
+Exemple : ${}^{14}_{7}\text{N}$ a $Z = 7$, $A = 14$, donc $N = 7$. Des noyaux de même $Z$ mais de $A$ différents sont des **isotopes** (${}^{12}_{6}\text{C}$, ${}^{14}_{6}\text{C}$).
 :::
 
-:::formule Équivalence masse-énergétique (Einstein)
+:::formule Équivalence masse-énergie (Einstein)
+Toute masse $m$ au repos correspond à une énergie $E = mc^2$. Lors d’une réaction nucléaire, la masse des produits est inférieure à celle des réactifs : la perte de masse $\Delta m$ est libérée sous forme d’énergie :
 $$
 \boxed{E = \Delta m\,c^{2}}
 $$
@@ -53,7 +53,7 @@ Donc : **1 u de masse « disparue » libère 931,5 MeV**.
 :::
 
 :::formule Énergie de liaison
-L’énergie de liaison $E_b$ est l’énergie qu’il faut fournir pour séparer totalement un noyau en ses nucléons :
+La masse d’un noyau est inférieure à la somme des masses de ses nucléons isolés ; la différence est le **défaut de masse** $\Delta m = Zm_p + Nm_n - m_{\text{noyau}} > 0$. L’énergie de liaison $E_b$ est l’énergie qu’il faut fournir au noyau au repos pour le séparer en ses nucléons isolés et immobiles :
 
 $$
 \boxed{E_b = \left[Z\,m_p + N\,m_n - m_{\text{noyau}}\right]c^{2}}
@@ -75,7 +75,7 @@ Plus $\varepsilon$ est grand, plus le noyau est **stable**.
 :::erreur Les erreurs qui coûtent des points
 1. Oublier de convertir $\Delta m$ en kg avant $E = \Delta m c^2$ (ou utiliser directement 931,5 MeV par u).
 2. Confondre $\Delta m$ (défaut de masse) et $A$ (nombre de nucléons).
-3. Croire que les masses s’ajoutent dans une réaction nucléaire : les défauts de masse se transforment en énergie.
+3. Croire que la masse se conserve dans une réaction nucléaire : ce sont le nombre de masse $A$ et la charge $Z$ qui se conservent, pas la masse.
 4. Donner $E_b/A$ en MeV alors que la question demande joules (ou l’inverse).
 :::
 
@@ -84,19 +84,31 @@ La fission de ${}^{235}\text{U}$ libère environ **200 MeV** par noyau, soit
 $$
 200 \times 1{,}60 \times 10^{-13} = 3{,}2 \times 10^{-11}\ \text{J}
 $$
-C’est environ **un million de fois** l’énergie d’une réaction chimique (quelques eV) : d’où l’intérêt du nucléaire.
+C’est plusieurs **dizaines de millions de fois** l’énergie mise en jeu par molécule dans une réaction chimique (quelques eV) : d’où l’intérêt du nucléaire.
 :::
 
 ## Radioactivité et loi de décroissance
 
 :::definition Radioactivité
-La **radioactivité** est la transformation spontanée d’un noyau instable (radioactif) qui émet un rayonnement pour devenir plus stable. Trois familles :
+La **radioactivité** est la transformation spontanée d’un noyau instable (le noyau **père**) en un noyau plus stable (le noyau **fils**), avec émission d’une particule et souvent d’un rayonnement $\gamma$. Elle est **aléatoire** (on ne peut pas prévoir quand un noyau donné se désintègre), **spontanée** et indépendante des conditions extérieures (température, pression, état chimique).
 
 | Rayonnement | Nature | Pouvoir de pénétration | Arrêt |
 | --- | --- | --- | --- |
 | $\alpha$ (${}^{4}_{2}\text{He}$) | noyau d’hélium, chargé $+2e$ | faible | une feuille de papier |
-| $\beta^-$ (électron) | électron, chargé $-e$ | moyen | quelques mm d’aluminium |
-| $\gamma$ | photon | très élevé | plusieurs cm de plomb, béton |
+| $\beta^-$ (${}^{\;0}_{-1}\text{e}$) | électron, chargé $-e$ | moyen | quelques mm d’aluminium |
+| $\beta^+$ (${}^{0}_{1}\text{e}$) | positon, chargé $+e$ | moyen | quelques mm d’aluminium |
+| $\gamma$ | photon de grande énergie | très élevé | plusieurs cm de plomb, béton |
+:::
+
+:::formule Lois de conservation (Soddy) et équations
+Au cours d’une réaction nucléaire, il y a conservation du **nombre de masse** $A$ et du **nombre de charge** $Z$.
+
+- $\alpha$ (noyaux lourds) : ${}^{A}_{Z}\text{X} \rightarrow {}^{A-4}_{Z-2}\text{Y} + {}^{4}_{2}\text{He}$ ; ex. ${}^{226}_{88}\text{Ra} \rightarrow {}^{222}_{86}\text{Rn} + {}^{4}_{2}\text{He}$.
+- $\beta^-$ (excès de neutrons) : un neutron devient un proton, ${}^{1}_{0}\text{n} \rightarrow {}^{1}_{1}\text{p} + {}^{\;0}_{-1}\text{e} + \bar{\nu}$ ; ${}^{A}_{Z}\text{X} \rightarrow {}^{A}_{Z+1}\text{Y} + {}^{\;0}_{-1}\text{e} + \bar{\nu}$ ; ex. ${}^{14}_{6}\text{C} \rightarrow {}^{14}_{7}\text{N} + {}^{\;0}_{-1}\text{e} + \bar{\nu}$.
+- $\beta^+$ (excès de protons) : un proton devient un neutron ; ${}^{A}_{Z}\text{X} \rightarrow {}^{A}_{Z-1}\text{Y} + {}^{0}_{1}\text{e} + \nu$.
+- $\gamma$ : le noyau fils, formé dans un état excité, se désexcite : ${}^{A}_{Z}\text{Y}^{*} \rightarrow {}^{A}_{Z}\text{Y} + \gamma$ ($A$ et $Z$ inchangés).
+
+$\nu$ et $\bar{\nu}$ sont le neutrino et l’antineutrino, de charge nulle et de masse quasi nulle.
 :::
 
 :::formule Loi de décroissance
@@ -125,7 +137,19 @@ $$
 Après une demi-vie : la moitié des noyaux a disparu.
 Après $n$ demi-vies : $N = N_{0}/2^{n}$.
 
-Exemple : l’${}^{14}\text{C}$ a $T_{1/2} = 5\,730$ ans — base du **datation au carbone 14**.
+Exemple : le ${}^{14}\text{C}$ a $T_{1/2} = 5\,730$ ans — base de la **datation au carbone 14**.
+
+$\tau = 1/\lambda$ est la **constante de temps** : au bout de $\tau$, il reste $N_0/e \approx 37\,\%$ des noyaux.
+:::
+
+:::formule Datation
+Un organisme vivant renouvelle son carbone : la proportion de ${}^{14}\text{C}$ y reste constante. Après sa mort, le ${}^{14}\text{C}$ n’est plus renouvelé et se désintègre. En comparant l’activité $A$ d’un échantillon à celle, $A_0$, d’un échantillon vivant de même masse :
+$$
+A = A_0\,e^{-\lambda t}
+\quad\Longrightarrow\quad
+\boxed{t = \frac{1}{\lambda}\ln\frac{A_0}{A} = \frac{T_{1/2}}{\ln 2}\ln\frac{A_0}{A}}
+$$
+Exemple : un bois ancien a une activité égale à 25 % de celle du bois vivant : $t = 2T_{1/2} = 11\,460$ ans.
 :::
 
 :::methode Résoudre un problème de décroissance
@@ -159,15 +183,18 @@ $$
 {}^{235}_{92}\text{U} + {}^{1}_{0}\text{n} \rightarrow \text{produits de fission} + 2\text{ à }3\ {}^{1}_{0}\text{n} + \text{énergie}
 $$
 
-- Libère $\approx 200$ MeV par noyau.
-- Les **neutrons émis** enchaînent la réaction : c’est la **réaction en chaîne**.
-- Un seul neutron par fission suffit à entretenir la chaîne : c’est le principe des **réacteurs** et des armes nucléaires.
+- Libère $\approx 200$ MeV par noyau, emportés surtout par l’énergie cinétique des fragments (transformée en chaleur).
+- L’uranium 235 fissionne surtout avec des neutrons **lents** : un **modérateur** (eau, graphite) ralentit les neutrons émis.
+- Les **neutrons émis** peuvent provoquer de nouvelles fissions : c’est la **réaction en chaîne**.
+- Si, en moyenne, un seul des neutrons émis provoque une nouvelle fission, la réaction s’entretient sans s’emballer : c’est le principe des **réacteurs**. Si plusieurs le font, elle s’emballe (bombe).
 :::
 
 :::formule Réaction en chaîne et facteur de multiplication
 - $k < 1$ : réaction **s’éteint**.
 - $k = 1$ : régime **critique** (réacteur stable).
-- $k > 1$ : réaction **surcritique** (explosion).
+- $k > 1$ : réaction **surcritique** : le nombre de fissions croît très vite (emballement, explosion s’il n’est pas maîtrisé).
+
+$k$ est le nombre moyen de neutrons d’une génération qui provoquent une fission à la génération suivante.
 
 Le contrôle se fait avec des **barres de commande** (cadmium, bore) qui absorbent les neutrons.
 :::
@@ -179,8 +206,9 @@ $$
 {}^{2}_{1}\text{H} + {}^{3}_{1}\text{H} \rightarrow {}^{4}_{2}\text{He} + {}^{1}_{0}\text{n} + 17{,}6\ \text{MeV}
 $$
 
-- Nécessite des **températures de plusieurs millions de degrés** (plasma) : c’est le processus du Soleil.
-- Libère beaucoup plus d’énergie **par kilogramme** de combustible que la fission.
+- Les noyaux, chargés positivement, se repoussent : il faut une **température très élevée** pour qu’ils se rapprochent (environ 15 millions de kelvins au cœur du Soleil, plus de 100 millions de kelvins dans les réacteurs expérimentaux).
+- Au cœur des étoiles, la fusion de l’hydrogène en hélium est la source de leur énergie.
+- La fusion D-T libère environ **quatre fois plus d’énergie par kilogramme** de combustible que la fission de l’uranium 235.
 - Défi technologique : confiner le plasma (tokamak, fusion par inertie).
 :::
 
@@ -191,11 +219,11 @@ $$
 | Température | modérée | plusieurs $10^{8}$ K |
 | Déchets | produits de fission radioactifs | peu de déchets à longue période |
 | Maîtrise | réacteurs actuels | en recherche (ITER) |
-| Énergie / kg | $\sim 10^{13}$ J/kg | $\sim 10^{14}$ J/kg |
+| Énergie / kg | $\approx 8 \times 10^{13}$ J/kg (${}^{235}\text{U}$) | $\approx 3 \times 10^{14}$ J/kg (D-T) |
 :::
 
-:::remarque Le Soleil et l’énergie au Sénégal
-Le Soleil produit son énergie par **fusion** de l’hydrogène en hélium : c’est cette même lumière qui alimente les centrales solaires du Sénégal. Le pays, riche en ensoleillement, développe le photovoltaïque plutôt que le nucléaire, mais la physique des réactions nucléaires reste au cœur de l’astrophysique et de la radioactivité naturelle des sols.
+:::remarque Le Soleil, un réacteur à fusion
+Le Soleil produit son énergie par **fusion** de l’hydrogène en hélium ; il perd ainsi environ 4 millions de tonnes de masse par seconde. C’est cette énergie, transportée par la lumière, qu’exploitent les panneaux photovoltaïques.
 :::
 
 ## Protection contre les rayonnements
@@ -208,19 +236,20 @@ Le débit de dose diminue avec :
 :::
 
 :::formule Loi inverse du carré des distances
+Pour une source ponctuelle, le flux de rayonnement (et le débit de dose) est inversement proportionnel au carré de la distance :
 $$
-\boxed{\Phi = \frac{\Phi_{0}}{d^{2}}}
+\boxed{\frac{\Phi_2}{\Phi_1} = \left(\frac{d_1}{d_2}\right)^{2}}
 $$
 
-Le flux de rayonnement décroît en $1/d^{2}$ : s’éloigner est la première mesure de protection.
+S’éloigner est une mesure de protection simple et très efficace.
 :::
 
 :::remarque Matériaux adaptés
 | Rayonnement | Écran adapté |
 | --- | --- |
-| $\alpha$ | peau, une feuille de papier (dangereux seulement inhalé) |
-| $\beta$ | quelques mm d’aluminium |
-| $\gamma$ | plomb, béton, eau (cuvine des piscines de stockage) |
+| $\alpha$ | peau, une feuille de papier (surtout dangereux s’il est inhalé ou ingéré) |
+| $\beta$ | quelques mm d’aluminium ou de plexiglas |
+| $\gamma$ | plomb, béton, eau (piscines d’entreposage du combustible usé) |
 :::
 
 :::erreur Les erreurs qui coûtent des points
@@ -229,15 +258,15 @@ Le flux de rayonnement décroît en $1/d^{2}$ : s’éloigner est la première m
 3. Confondre dose absorbée (Gy) et dose équivalente (Sv) : la seconde tient compte du **type** de rayonnement (facteur de pondération).
 :::
 
-:::remarque Au Sénégal
-Les services de santé utilisent des sources scellées pour la **stérilisation** des instruments et la **radiothérapie** ; les mesures de radioactivité naturelle (radon dans les logements, radium des sols) relèvent de l’Agence de sûreté nucléaire. La radioprotection repose sur les trois principes : **justification, optimisation, limitation de dose**.
+:::remarque Applications et radioprotection
+Les radioéléments servent en médecine (radiothérapie, scintigraphie, stérilisation du matériel médical), dans l’industrie (contrôle des soudures par rayons $\gamma$) et en archéologie (datation). Au Sénégal, l’**Autorité de radioprotection et de sûreté nucléaire** (ARSN) contrôle leur utilisation. La radioprotection repose sur trois principes : **justification, optimisation, limitation des doses**.
 :::
 
 ## Ce qu’il faut retenir
 
 - Équivalence : $E = \Delta m\,c^{2}$ ; $1\ \text{u} = 931{,}5$ MeV/$c^{2}$ ; $1\ \text{MeV} = 1{,}6 \times 10^{-13}$ J.
 - Énergie de liaison : $E_b = (Zm_p + Nm_n - m_{\text{noyau}})c^2$ ; $E_b/A$ max autour de $A \approx 60$.
-- Radioactivité : $\alpha$, $\beta$, $\gamma$ ; loi $N = N_0 e^{-\lambda t}$, $A = \lambda N$, $T_{1/2} = \ln 2/\lambda$.
-- Fission : noyau lourd → noyaux légers + neutrons, $\approx 200$ MeV, réaction en chaîne.
+- Radioactivité : $\alpha$, $\beta^-$, $\beta^+$, $\gamma$ ; conservation de $A$ et de $Z$ ; loi $N = N_0 e^{-\lambda t}$, $A = \lambda N$, $T_{1/2} = \ln 2/\lambda$ ; datation $t = \frac{1}{\lambda}\ln\frac{A_0}{A}$.
+- Fission : noyau lourd + neutron lent → noyaux moyens + neutrons, $\approx 200$ MeV, réaction en chaîne contrôlée ($k = 1$).
 - Fusion : noyaux légers → noyau plus lourd, nécessite une température extrême, source du Soleil.
 - Protection : temps, distance ($1/d^{2}$), écran adapté ; doses en Gy et Sv.

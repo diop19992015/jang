@@ -51,6 +51,15 @@ $$
 \qquad
 N = \frac{N_{0}}{2^{n}} \ (n \text{ demi-vies})
 $$
+
+Datation : $t = \dfrac{1}{\lambda}\ln\dfrac{A_0}{A}$.
+:::
+
+:::formule Désintégrations (conservation de $A$ et $Z$)
+- $\alpha$ : ${}^{A}_{Z}\text{X} \rightarrow {}^{A-4}_{Z-2}\text{Y} + {}^{4}_{2}\text{He}$
+- $\beta^-$ : ${}^{A}_{Z}\text{X} \rightarrow {}^{A}_{Z+1}\text{Y} + {}^{\;0}_{-1}\text{e} + \bar{\nu}$
+- $\beta^+$ : ${}^{A}_{Z}\text{X} \rightarrow {}^{A}_{Z-1}\text{Y} + {}^{0}_{1}\text{e} + \nu$
+- $\gamma$ : ${}^{A}_{Z}\text{Y}^{*} \rightarrow {}^{A}_{Z}\text{Y} + \gamma$
 :::
 
 :::formule Réactions nucléaires
@@ -83,8 +92,9 @@ $$
 ## Vocabulaire
 
 - **Nucléon** : proton ou neutron ($A = Z + N$).
-- **Défaut de masse $\Delta m$** : masse manquante transformée en énergie.
-- **Énergie de liaison $E_b$** : énergie de cohésion du noyau.
+- **Isotopes** : noyaux de même $Z$ et de $A$ différents.
+- **Défaut de masse $\Delta m$** : différence entre la masse des nucléons séparés et celle du noyau.
+- **Énergie de liaison $E_b$** : énergie à fournir pour séparer le noyau en ses nucléons.
 - **Radioactivité** : désintégration spontanée d’un noyau instable.
 - **Demi-vie $T_{1/2}$** : temps pour que la moitié des noyaux se désintègre.
 - **Activité $A$** : nombre de désintégrations par seconde, en Bq.
