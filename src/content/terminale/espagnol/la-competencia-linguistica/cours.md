@@ -11,9 +11,22 @@ objectifs:
   - Passer au style indirect en respectant la concordance des temps
 ---
 
-:::remarque À quoi ça sert au BAC ?
-La partie II (6 points) du BAC 2026 comptait cinq exercices : **écrire un nombre en lettres** (1), **reformuler des structures** soulignées (2), **passer à la voix active** (1), **mettre au passé** (1) et **passer au style indirect** (1). Ce sont des points « sûrs » : les transformations suivent des règles fixes.
+:::remarque Objectif du chapitre
+Maîtriser les transformations grammaticales de la compétence linguistique. La partie II (6 points) du BAC 2026 comptait cinq exercices : **écrire un nombre en lettres** (1), **reformuler des structures** soulignées (2), **passer à la voix active** (1), **mettre au passé** (1) et **passer au style indirect** (1). Ce sont des points « sûrs » : les transformations suivent des règles fixes.
 :::
+
+## Écrire un nombre en lettres
+
+| Nombre | En lettres | Remarque |
+| --- | --- | --- |
+| 16 à 29 | *dieciséis, veintiuno, veintidós…* | en un seul mot |
+| 31 | *treinta y uno* | à partir de 31 : dizaine + *y* + unité |
+| 100 / 101 | *cien / ciento uno* | *cien* seul ou devant un nom |
+| 500, 700, 900 | *quinientos, setecientos, novecientos* | formes irrégulières |
+| 1 000 / 2 000 | *mil / dos mil* | *mil* est invariable |
+| 1 000 000 | *un millón* | *dos millones de habitantes* |
+
+*El 31 %* s'écrit *el treinta y uno por ciento* ; *veintiún* et *doscientas* s'accordent devant un nom (*veintiún países*, *doscientas personas*).
 
 ## Les périphrases verbales
 

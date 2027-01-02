@@ -28,6 +28,6 @@ indices:
 
 *En conclusión, pienso que el diálogo y la autonomía, como en el sistema español actual o en un modelo federal, son mejores soluciones que la ruptura. Es necesario que los gobiernos escuchen a las regiones para que todos puedan convivir en paz.*
 
-:::remarque Ce que le correcteur vérifie
+:::remarque Points clés
 La langue (accords, *ser / estar*, subjonctifs après *no creo que, es necesario que, para que*), un plan visible (introduction, *por un lado / por otro lado*, conclusion) et des exemples précis tirés du texte et de l'expérience africaine.
 :::

@@ -11,8 +11,8 @@ objectifs:
   - Mobiliser des repères de civilisation hispanique (Espagne, Amérique latine, liens avec l'Afrique)
 ---
 
-:::remarque À quoi ça sert au BAC ?
-L'**ensayo** vaut 6 points : on choisit un sujet parmi deux et on donne son avis, en général lié au thème du texte (2026 : l'indépendantisme catalan). Le correcteur note la **langue** (conjugaison, accords, *ser / estar*), l'**organisation** et la **richesse des idées**. Une vingtaine de lignes bien construites suffisent.
+:::remarque Objectif du chapitre
+Savoir rédiger un **ensayo** argumenté. Au BAC, il vaut 6 points : on choisit un sujet parmi deux et on donne son avis, en général lié au thème du texte (2026 : l'indépendantisme catalan). Le correcteur note la **langue** (conjugaison, accords, *ser / estar*), l'**organisation** et la **richesse des idées**. Une vingtaine de lignes bien construites suffisent.
 :::
 
 ## La structure de l'ensayo
@@ -61,9 +61,9 @@ L'**ensayo** vaut 6 points : on choisit un sujet parmi deux et on donne son avis
 | Thème | À retenir |
 | --- | --- |
 | **La transición** | après la dictature de Franco (1939-1975), l'Espagne devient une démocratie ; Constitution de **1978** |
-| **Las comunidades autónomas** | 17 communautés autonomes ; la Catalogne, le Pays basque et la Galice ont leur langue propre (catalan, basque, galicien) |
+| **Las comunidades autónomas** | 17 communautés autonomes et 2 villes autonomes (Ceuta, Melilla) ; plusieurs ont une langue co-officielle, notamment la Catalogne (catalan), le Pays basque (basque) et la Galice (galicien) |
 | **Cataluña** | référendum non autorisé de 2017 ; le soutien à l'indépendance a reculé depuis (sujet BAC 2026) |
-| **América Latina** | 19 pays hispanophones ; héritage précolombien (Mayas, Aztèques, Incas), colonisation, indépendances au XIXe siècle (Bolívar, San Martín) |
+| **América Latina** | 18 pays où l'espagnol est langue officielle (19 en comptant Porto Rico) ; héritage précolombien (Mayas, Aztèques, Incas), colonisation, indépendances au XIXe siècle (Bolívar, San Martín) |
 | **La Guinea Ecuatorial** | seul pays d'Afrique subsaharienne où l'espagnol est langue officielle |
 | **La inmigración** | traversées vers les Canaries depuis les côtes sénégalaises (*los cayucos*) ; débat sur l'émigration des jeunes |
 
