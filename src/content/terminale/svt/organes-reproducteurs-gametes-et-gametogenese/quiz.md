@@ -31,10 +31,10 @@ Où se déroule la spermatogenèse et à quel moment de la vie ?
 
 - [ ] Dans les ovaires, dès la naissance
 - [ ] Dans la prostate, pendant la grossesse
-- [x] Dans les testicules (canaux séminifères), de la puberté à la mort, en continu
+- [x] Dans les testicules (tubes séminifères), de la puberté jusqu’à un âge avancé, en continu
 - [ ] Dans les trompes, à chaque cycle
 
-> La **spermatogenèse** a lieu dans les **canaux séminifères des testicules**, débute à la **puberté** et se poursuit **continûment** tout au long de la vie (environ $200$ millions de spermatozoïdes par jour), sous l’effet de la testostérone.
+> La **spermatogenèse** a lieu dans les **canaux séminifères des testicules**, débute à la **puberté** et se poursuit **continûment** tout au long de la vie (environ $100$ millions de spermatozoïdes par jour), sous l’effet de la testostérone.
 
 ## Question
 
@@ -45,7 +45,7 @@ Quelle est la principale conséquence biologique de la méiose ?
 - [ ] La production de cellules somatiques identiques
 - [x] La réduction du nombre de chromosomes et le brassage qui crée la variété des gamètes
 
-> La méiose divise par deux la chromatique ($2n \to n$) et, par le **crossing-over** et l’**assortiment indépendant**, génère des gamètes tous **différents** : cette variété, combinée au hasard de la fécondation, est la source de la diversité des individus.
+> La méiose divise par deux le nombre de chromosomes ($2n \to n$) et, par le **crossing-over** et l’**assortiment indépendant**, génère des gamètes tous **différents** : cette variété, combinée au hasard de la fécondation, est la source de la diversité des individus.
 
 ## Question
 
@@ -166,7 +166,7 @@ Quelle structure relie l'ovaire à l'utérus ?
 - [ ] L'urètre
 - [ ] Le canal déférent
 
-> C'est dans son tiers supérieur qu'a lieu la fécondation.
+> C'est dans son tiers externe, l'ampoule, qu'a lieu la fécondation.
 
 ## Question
 
@@ -178,3 +178,47 @@ Quel conduit transporte les spermatozoïdes de l'épididyme vers l'urètre ?
 - [ ] Le col
 
 > Sa section (vasectomie) est une méthode de contraception masculine.
+
+## Question
+
+À quel stade l'ovocyte est-il expulsé lors de l'ovulation ?
+
+- [ ] Ovocyte primaire bloqué en prophase I
+- [x] Ovocyte secondaire bloqué en métaphase II
+- [ ] Ovule ayant achevé sa méiose
+- [ ] Ovogonie
+
+> La méiose II ne s'achève qu'après l'entrée du spermatozoïde.
+
+## Question
+
+Que se passe-t-il pour la vessie pendant l'éjaculation ?
+
+- [ ] Elle se vide dans l'urètre
+- [x] Son sphincter se ferme, ce qui empêche le mélange de l'urine et du sperme
+- [ ] Elle produit le liquide séminal
+- [ ] Elle stocke les spermatozoïdes
+
+> L'urètre masculin est commun aux deux voies, mais jamais utilisé en même temps.
+
+## Question
+
+Combien de combinaisons chromosomiques différentes un couple humain peut-il obtenir par le seul assortiment indépendant, sans compter les crossing-over ?
+
+- [ ] $23 \times 2$
+- [ ] $2^{23}$, soit environ $8{,}4$ millions
+- [x] $2^{23} \times 2^{23}$, soit environ $7 \times 10^{13}$
+- [ ] $46$
+
+> Chaque parent produit $2^{23}$ types de gamètes, qui se rencontrent au hasard.
+
+## Question
+
+Quel est le rôle des cellules de Sertoli ?
+
+- [ ] Sécréter la testostérone
+- [x] Nourrir et soutenir les cellules germinales en cours de formation dans le tube séminifère
+- [ ] Produire le liquide prostatique
+- [ ] Former l'acrosome
+
+> La testostérone est sécrétée par les cellules de Leydig, situées entre les tubes.

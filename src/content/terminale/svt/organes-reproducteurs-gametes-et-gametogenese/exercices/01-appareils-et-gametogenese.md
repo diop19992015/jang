@@ -20,22 +20,22 @@ indices:
 
 **1. Appareil masculin et trajet.**
 
-Les organes sont : les **testicules** (production des spermatozoïdes dans les canaux séminifères et sécrétion de testostérone), l’**épididyme** (maturation et stockage), les **canaux déférents** (transport), les **vésicules séminales**, la **prostate** et les **glandes de Cowper** (sécrétion du liquide séminal), l’**urètre** (éjaculation). Trajet : **testicule → épididyme → canal déférent → mixtion éjaculatoire avec les glandes → urètre → extérieur**.
+Les organes sont : les **testicules** (production des spermatozoïdes dans les canaux séminifères et sécrétion de testostérone), l’**épididyme** (maturation et stockage), les **canaux déférents** (transport), les **vésicules séminales**, la **prostate** et les **glandes de Cowper** (sécrétion du liquide séminal), l’**urètre** (éjaculation). Trajet : **testicule → épididyme → canal déférent → canal éjaculateur (où arrivent les sécrétions des glandes) → urètre → extérieur**.
 
 **2. Appareil féminin et fécondation.**
 
-Les organes sont : les **ovaires** (production des ovules et sécrétion des hormones sexuelles), les **trompes de Fallope** (capture de l’ovule par le pavillon et transport), l’**utérus** (endomètre et myomètre, accueil de l’embryon), le **col utérin**, le **vagin**. La **fécondation** se déroule dans le **tiers supérieur de la trompe** : c’est là que le spermatozoïde rencontre l’ovule ; l’embryon se déplace ensuite vers l’utérus où il s’implante.
+Les organes sont : les **ovaires** (production des ovocytes et sécrétion des hormones sexuelles), les **trompes de Fallope** (capture de l’ovocyte par le pavillon et transport), l’**utérus** (endomètre et myomètre, accueil de l’embryon), le **col utérin**, le **vagin**. La **fécondation** se déroule dans le **tiers externe de la trompe** (l’ampoule) : c’est là que le spermatozoïde rencontre l’ovocyte ; l’embryon se déplace ensuite vers l’utérus où il s’implante.
 
 **3. Spermatogenèse.**
 
-1. **Spermatogone** : cellule souche diploïde ($2n = 46$) qui se multiplie par mitose.
+1. **Spermatogonie** : cellule souche diploïde ($2n = 46$) qui se multiplie par mitose.
 2. **Spermatocyte primaire** ($2n = 46$) : il entre en **méiose I** ; après séparation des homologues,
 3. **Spermatocyte secondaire** ($n = 23$) qui subit la **méiose II** →
 4. Quatre **spermatides** haploïdes ($n = 23$), qui se différencient en **spermatozoïdes** (spermiogenèse : flagelle, acrosome, noyau condensé). Résultat : **4 spermatozoïdes** par spermatocyte primaire.
 
 **4. Un seul ovule.**
 
-Lors de l’ovogenèse, les divisions sont **asymétriques** : l’ovocyte primaire qui termine la méiose I conserve presque tout le cytoplasme et donne un **ovocyte secondaire** (+ un petit globule polaire) ; la méiose II aboutit à l’**ovule** (+ un second globule polaire). Les globules polaires, dépourvus de réserves, dégénèrent. Biologiquement, c’est nécessaire : l’ovule doit être **riche en nutriments** pour nourrir l’embryon jusqu’à son implantation, alors que le spermatozoïde, lui, doit être léger et mobile.
+Lors de l’ovogenèse, les divisions sont **asymétriques** : l’ovocyte primaire qui termine la méiose I conserve presque tout le cytoplasme et donne un **ovocyte secondaire** (+ un petit globule polaire) ; la méiose II, achevée seulement après la fécondation, aboutit à l’**ovule** fécondé (+ un second globule polaire). Les globules polaires, dépourvus de réserves, dégénèrent. Biologiquement, c’est nécessaire : l’ovule doit être **riche en nutriments** pour nourrir l’embryon jusqu’à son implantation, alors que le spermatozoïde, lui, doit être léger et mobile.
 
 **5. Définition et résultat de la méiose.**
 

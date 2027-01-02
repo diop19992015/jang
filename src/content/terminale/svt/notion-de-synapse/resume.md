@@ -14,7 +14,7 @@ objectifs:
 ## L’essentiel du chapitre
 
 :::formule Définition
-**Synapse** : zone de contact entre l’élément **présynaptique** (bouton de l’axone) et l’élément **postsynaptique** (neurone, muscle ou glande), séparés par une **fente synaptique** de $20$–$40$ nm.
+**Synapse** : zone de contact entre l’élément **présynaptique** (bouton de l’axone) et l’élément **postsynaptique** (neurone, muscle ou glande), séparés par une **fente synaptique** de $20$–$50$ nm.
 :::
 
 :::formule Les trois parties
@@ -40,9 +40,9 @@ Les vésicules ne sont qu’en amont, les récepteurs qu’en aval.
 | Facteur | Exemple | Effet |
 | --- | --- | --- |
 | Antagoniste des récepteurs | curare | blocage, paralysie |
-| Inhibition de l’enzyme | pesticides (organophosphates) | ACh accumulée, surstimulation |
-| Manque de récepteurs | myasthénie | faiblesse musculaire |
-| Manque de neurotransmetteur | carence, toxine | message non transmis |
+| Inhibition de l’enzyme | pesticides (organophosphorés) | ACh accumulée, surstimulation |
+| Récepteurs détruits par des anticorps | myasthénie | faiblesse musculaire |
+| Blocage de la libération | toxine botulique | message non transmis, paralysie |
 :::
 
 ## Méthode express

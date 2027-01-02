@@ -1,13 +1,13 @@
 ## Structure de la synapse
 
 :::formule Schéma légendé — synapse chimique
-De l’aval vers l’amont :
+De l’amont vers l’aval :
 
 1. **Axone** du neurone présynaptique.
 2. **Bouton terminal** : contient les **vésicules synaptiques** (neurotransmetteur) et des mitochondries.
-3. **Fente synaptique** ($20$–$40$ nm) : espace où le neurotransmetteur diffuse.
+3. **Fente synaptique** ($20$–$50$ nm) : espace où le neurotransmetteur diffuse.
 4. **Membrane postsynaptique** : porte les **récepteurs** spécifiques.
-5. **Corps cellulaire** du neurone postsynaptique (ou plaque neuromusculaire pour un muscle).
+5. **Cellule postsynaptique** : dendrite ou corps cellulaire d’un neurone, ou fibre musculaire (plaque motrice).
 :::
 
 :::formule Comparaison des deux éléments
@@ -46,9 +46,9 @@ Neurotransmetteur de la plaque neuromusculaire : libérée → contraction ; dé
 | Molécule | Site d’action | Conséquence | Conséquence clinique |
 | --- | --- | --- | --- |
 | Curare | récepteur (antagoniste) | pas de réponse | paralysie, arrêt respiratoire |
-| Acétylcholinestérase inhibée (pesticides) | enzyme | ACh accumulée | secousses, troubles digestifs, bronchospasme |
+| Organophosphorés (insecticides) | acétylcholinestérase (inhibée) | ACh accumulée | secousses, troubles digestifs, bronchospasme |
 | Toxine botulique | libération d’ACh | pas de libération | paralysie |
-| Myasthénie (auto-immune) | moins de récepteurs | réponse affaiblie | faiblesse musculaire, fatigue |
+| Auto-anticorps de la myasthénie | récepteurs (détruits ou bloqués) | réponse affaiblie | faiblesse musculaire, fatigue |
 :::
 
 :::remarque Facteurs physiologiques

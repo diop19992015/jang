@@ -178,3 +178,47 @@ Comment certaines drogues agissent-elles sur les synapses ?
 - [ ] Elles n'ont aucun effet sur le cerveau
 
 > Elles perturbent notamment le système de récompense (dopamine).
+
+## Question
+
+Dans la myasthénie, quelle est la cause de la faiblesse musculaire ?
+
+- [ ] Une destruction de la myéline des nerfs moteurs
+- [x] Des anticorps qui détruisent ou bloquent les récepteurs à acétylcholine du muscle
+- [ ] Un excès d'acétylcholinestérase produit par le muscle
+- [ ] Une absence de calcium dans le sang
+
+> C'est une maladie auto-immune qui touche la plaque motrice ; la sclérose en plaques, elle, atteint la myéline.
+
+## Question
+
+Quelle toxine bactérienne empêche la libération d'acétylcholine par le bouton présynaptique ?
+
+- [ ] Le curare
+- [x] La toxine botulique
+- [ ] Un organophosphoré
+- [ ] La nicotine
+
+> Elle provoque une paralysie, car l'exocytose des vésicules est bloquée.
+
+## Question
+
+Comment Claude Bernard a-t-il montré que le curare agit au niveau de la synapse ?
+
+- [ ] En montrant que le curare détruit le nerf
+- [x] En montrant que, chez la grenouille curarisée, le nerf conduit l'influx et le muscle reste excitable directement
+- [ ] En montrant que le muscle curarisé est détruit
+- [ ] En dosant le calcium du sang
+
+> Ni le nerf ni le muscle n'étant atteints, seule la jonction entre les deux peut être bloquée.
+
+## Question
+
+Qu'appelle-t-on la sommation spatiale ?
+
+- [ ] L'addition de PPSE successifs à une même synapse
+- [x] L'addition de potentiels postsynaptiques venant en même temps de plusieurs synapses
+- [ ] La propagation du potentiel d'action le long de l'axone
+- [ ] La dégradation du neurotransmetteur
+
+> Le neurone émet un potentiel d'action si la somme atteint le seuil.

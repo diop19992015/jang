@@ -29,7 +29,7 @@ $$
 :::formule Gamétogenèse en un tableau
 | | Spermatogenèse | Ovogenèse |
 | --- | --- | --- |
-| Début | puberté, continu | prénatal (arrêt en prophase I) |
+| Début | puberté, continu | avant la naissance (arrêt en prophase I) |
 | Résultat | **4** spermatozoïdes | **1** ovule + globules polaires |
 | Caractères | petits, mobiles | gros, réserves |
 :::
@@ -44,8 +44,8 @@ $$
 
 :::formule Trois sources de variété
 1. **Crossing-over** (brassage intrachromosomique).
-2. **Assortiment indépendant** des paires (interchromosomique) : $2^{23}$ combinaisons.
-3. **Hasard de la fécondation** : spermatozoïde × ovule au hasard.
+2. **Assortiment indépendant** des paires (interchromosomique) : $2^{23}$ combinaisons par gamète.
+3. **Hasard de la fécondation** : spermatozoïde × ovocyte au hasard ($2^{23} \times 2^{23} \approx 7 \times 10^{13}$ combinaisons).
 :::
 
 ## Méthode express
@@ -70,7 +70,7 @@ $$
 - **Gamétogenèse** : formation des gamètes.
 - **Spermatogenèse / ovogenèse** : formation du spermatozoïde / de l’ovule.
 - **Testostérone / œstrogènes / progestérone** : hormones sexuelles.
-- **Globule polaire** : déchet de la division de l’ovocyte.
+- **Globule polaire** : petite cellule issue de la division inégale de l’ovocyte, qui dégénère.
 - **Méiose** : division réductionnelle des cellules germinales.
 - **Crossing-over** : échange de segments entre chromosomes homologues.
 - **Haploïde / diploïde** : $n$ / $2n$ chromosomes.

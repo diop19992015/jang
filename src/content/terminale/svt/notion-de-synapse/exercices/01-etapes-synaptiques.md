@@ -30,7 +30,7 @@ La synapse comprend : l’**élément présynaptique** (le bouton terminal de l�
 2. Les canaux voltage-dépendants au **calcium** s’ouvrent : le $Ca^{2+}$ entre dans le bouton.
 3. Le calcium déclenche la fusion des **vésicules** avec la membrane et l’**exocytose** du neurotransmetteur (acétylcholine) dans la fente.
 4. L’acétylcholine se fixe sur les **récepteurs spécifiques** de la membrane postsynaptique.
-5. Les canaux ioniques s’ouvrent : le potentiel postsynaptique devient excitateur et le muscle se contracte. L’acétylcholine est ensuite détruite par l’**acétylcholinestérase** et ses fragments sont recapturés.
+5. Les récepteurs, qui sont aussi des canaux ioniques, s’ouvrent : la membrane musculaire se dépolarise (potentiel de plaque) ; si le seuil est atteint, un potentiel d’action musculaire naît et le muscle se contracte. L’acétylcholine est ensuite détruite par l’**acétylcholinestérase** et la choline est recapturée par le bouton présynaptique.
 
 **3. Sens unique.**
 
@@ -38,8 +38,8 @@ Les **vésicules** de neurotransmetteur ne se trouvent que dans le bouton **pré
 
 **4. Effet du curare.**
 
-La contraction **disparaît** : le curare occupe les récepteurs sans les activer (antagoniste), l’acétylcholine libérée ne peut plus se fixer, le potentiel postsynaptique n’est pas atteint et le muscle ne reçoit aucun ordre. L’influx nerveux, lui, continue de se propager normalement : le blocage est purement **synaptique**. C’est ce qui explique la paralysie puis l’arrêt respiratoire en cas d’empoisonnement.
+La contraction **disparaît** : le curare occupe les récepteurs sans les activer (antagoniste), l’acétylcholine libérée ne peut plus se fixer, aucun potentiel de plaque n’apparaît et le muscle ne reçoit aucun ordre. L’influx nerveux, lui, continue de se propager normalement : le blocage est purement **synaptique**. C’est ce qui explique la paralysie puis l’arrêt respiratoire en cas d’empoisonnement.
 
 **5. Une autre molécule.**
 
-Les **organophosphates** (pesticides) agissent sur la même synapse mais à un autre niveau : ils **inhibent l’acétylcholinestérase**. L’acétylcholine n’est plus détruite et reste fixée en permanence : la stimulation est continue, avec secousses musculaires, salivation, troubles digestifs et bronchoconstriction — l’inverse du curare.
+Les **organophosphorés** (pesticides) agissent sur la même synapse mais à un autre niveau : ils **inhibent l’acétylcholinestérase**. L’acétylcholine n’est plus détruite, s’accumule et stimule en permanence les récepteurs : la stimulation est continue, avec secousses musculaires, salivation, troubles digestifs et bronchoconstriction — l’inverse du curare.
