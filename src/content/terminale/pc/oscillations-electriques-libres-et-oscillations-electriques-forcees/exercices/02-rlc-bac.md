@@ -26,11 +26,11 @@ On alimente un circuit série R-L-C par un générateur sinusoïdal de tension e
 
 4. Calculer les réactances $X_L$ et $X_C$ à $f = 2{,}0$ kHz. **(2 pts)**
 5. Calculer l’impédance $Z$ et l’intensité du courant. **(1,5 pt)**
-6. Le circuit est ensuite accordé sur la résonance à cette même fréquence : que devient l’impédance et le courant ? **(1,5 pt)**
+6. On remplace le condensateur pour obtenir la résonance à cette même fréquence. Quelle capacité faut-il ? Que deviennent l’impédance et l’intensité ? **(1,5 pt)**
 
 **Partie C — Puissance (2 points)**
 
-7. En régime établi, le circuit présente un déphasage $\varphi = -53°$. Calculer la puissance moyenne consommée et le facteur de puissance. **(2 pts)**
+7. Calculer le déphasage, le facteur de puissance et la puissance moyenne consommée dans les conditions de la question 5, puis à la résonance. **(2 pts)**
 
 ## Solution
 
@@ -46,7 +46,7 @@ $$
 
 **2.**
 $$
-T_0 = \frac{2\pi}{\omega_0} = \frac{2 \times 3{,}14}{3{,}16 \times 10^{-3}} = 2{,}0 \times 10^{-3}\ \text{s} = 2{,}0\ \text{ms}
+T_0 = \frac{2\pi}{\omega_0} = \frac{2 \times 3{,}14}{3{,}16 \times 10^{3}} = 2{,}0 \times 10^{-3}\ \text{s} = 2{,}0\ \text{ms}
 $$
 
 Soit $f_0 = 1/T_0 = 500$ Hz.
@@ -65,26 +65,30 @@ La tension aux bornes du condensateur est de **5,1 V** ; à cet instant, toute l
 
 **Partie B**
 
-**4.** $\omega = 2\pi f = 2 \times 3{,}14 \times 2\,000 = 1{,}26 \times 10^{4}$ rad·s$^{-1}$.
+**4.** $\omega = 2\pi f = 2 \times 3{,}14 \times 2\,000 = 1{,}256 \times 10^{4}$ rad·s$^{-1}$.
 $$
-X_L = \omega L = 1{,}26 \times 10^{4} \times 40 \times 10^{-3} = 500\ \Omega
+X_L = \omega L = 1{,}256 \times 10^{4} \times 40 \times 10^{-3} = 502\ \Omega
 $$
 $$
-X_C = \frac{1}{\omega C} = \frac{1}{1{,}26 \times 10^{4} \times 10^{-7}} = \frac{1}{1{,}26 \times 10^{-3}} = 790\ \Omega
+X_C = \frac{1}{\omega C} = \frac{1}{1{,}256 \times 10^{4} \times 10^{-7}} = \frac{1}{1{,}256 \times 10^{-3}} = 796\ \Omega
 $$
 
 **5.**
 $$
-Z = \sqrt{R^{2} + (X_L - X_C)^{2}} = \sqrt{30^{2} + (500 - 790)^{2}} = \sqrt{900 + 84\,100} = \sqrt{85\,000}
+Z = \sqrt{R^{2} + (X_L - X_C)^{2}} = \sqrt{30^{2} + (502 - 796)^{2}} = \sqrt{900 + 86\,436} = \sqrt{87\,336}
 $$
 $$
-Z = 292\ \Omega
+Z = 296\ \Omega
 $$
 $$
-I = \frac{U}{Z} = \frac{6{,}0}{292} = 0{,}021\ \text{A} = 21\ \text{mA}
+I = \frac{U}{Z} = \frac{6{,}0}{296} = 0{,}020\ \text{A} = 20\ \text{mA}
 $$
 
-**6.** À la résonance, $X_L = X_C$ : l’impédance se réduit à la seule résistance,
+**6.** La résonance à la pulsation $\omega$ exige $LC'\omega^2 = 1$ :
+$$
+C' = \frac{1}{L\omega^{2}} = \frac{1}{40 \times 10^{-3} \times (1{,}256 \times 10^{4})^{2}} = 1{,}6 \times 10^{-7}\ \text{F} = 0{,}16\ \mu\text{F}
+$$
+Alors $X_L = X_C$ : l’impédance se réduit à la seule résistance,
 $$
 Z_{\text{résonance}} = R = 30\ \Omega
 $$
@@ -92,25 +96,33 @@ $$
 I_{\text{résonance}} = \frac{U}{R} = \frac{6{,}0}{30} = 0{,}20\ \text{A} = 200\ \text{mA}
 $$
 
-Le courant est presque **dix fois plus intense** : c’est le principe du circuit accordé utilisé dans les récepteurs radio.
+Le courant est environ **dix fois plus intense** : c’est le principe du circuit accordé utilisé dans les récepteurs radio.
 
 **Partie C**
 
-**7.** Facteur de puissance :
+**7.** Dans les conditions de la question 5 :
 $$
-\cos\varphi = \cos(-53°) = 0{,}60
+\tan\varphi = \frac{X_L - X_C}{R} = \frac{502 - 796}{30} = -9{,}8 \quad\Rightarrow\quad \varphi = -84°
 $$
-Puissance moyenne :
 $$
-P = U\,I\,\cos\varphi = 6{,}0 \times 0{,}021 \times 0{,}60 = 7{,}6 \times 10^{-2}\ \text{W} = 76\ \text{mW}
+\cos\varphi = \frac{R}{Z} = \frac{30}{296} = 0{,}10
+$$
+$$
+P = U\,I\,\cos\varphi = 6{,}0 \times 0{,}020 \times 0{,}10 = 1{,}2 \times 10^{-2}\ \text{W} = 12\ \text{mW}
+$$
+(on vérifie : $P = RI^2 = 30 \times 0{,}020^2 = 12$ mW). Le circuit est très capacitif, le courant est en avance sur la tension.
+
+À la résonance : $\varphi = 0$, $\cos\varphi = 1$ et
+$$
+P = U\,I = \frac{U^{2}}{R} = \frac{6{,}0^{2}}{30} = 1{,}2\ \text{W}
 $$
 
 Seule la résistance dissipe cette puissance ; la bobine et le condensateur restituent l’énergie qu’ils stockent.
 
-:::methode Ce que le correcteur attend
+:::methode Points clés
 - $\omega_0$ avec la racine et les conversions de mH/$\mu$F.
 - L’argument « énergie totale conservée car $R = 0$ » pour le calcul de $u_C$.
 - $X_L$, $X_C$, $Z$ et $I$ avec les unités et le détail de la racine.
-- Le passage à la résonance ($Z = R$) avec le commentaire sur la sélectivité.
-- $P = UI\cos\varphi$ en watts avec $\cos\varphi$ donné.
+- La condition de résonance $LC\omega^2 = 1$ et $Z = R$.
+- $\cos\varphi = R/Z$ puis $P = UI\cos\varphi = RI^2$ en watts.
 :::

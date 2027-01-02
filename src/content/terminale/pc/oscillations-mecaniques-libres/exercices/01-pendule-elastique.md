@@ -24,7 +24,7 @@ On accroche une masse $m = 250$ g à un ressort vertical de raideur $k = 80$ N·
 
 Conversion : $m = 250\ \text{g} = 0{,}250$ kg.
 $$
-\omega_0 = \sqrt{\frac{k}{m}} = \sqrt{\frac{80}{0{,}250}} = \sqrt{320} = 1{,}8 \times 10^{1}\ \text{rad·s}^{-1} = 17{,}9\ \text{rad·s}^{-1}
+\omega_0 = \sqrt{\frac{k}{m}} = \sqrt{\frac{80}{0{,}250}} = \sqrt{320} = 17{,}9\ \text{rad·s}^{-1}
 $$
 
 **2. Période et fréquence propres.**
@@ -40,12 +40,12 @@ La masse effectue presque trois oscillations par seconde.
 
 **3. Énergie totale.**
 
-L’énergie totale est celle de l’énergie élastique au moment du lâcher ($v = 0$) :
+Le ressort est vertical, mais en repérant l’élongation $x$ depuis la position d’équilibre, l’énergie (élastique et de pesanteur réunies) s’écrit encore $\frac{1}{2}kx^2 + \frac{1}{2}mv^2$. Au moment du lâcher, $v = 0$ :
 $$
 W = \frac{1}{2}k\,x_{\max}^{2} = \frac{1}{2} \times 80 \times (0{,}030)^{2} = 40 \times 9{,}0 \times 10^{-4} = 3{,}6 \times 10^{-2}\ \text{J}
 $$
 
-Soit $W = 36$ mJ. Cette énergie est conservée et alternne entre énergie élastique et énergie cinétique.
+Soit $W = 36$ mJ. Cette énergie est conservée : elle passe alternativement de la forme potentielle à la forme cinétique.
 
 **4. Vitesse maximale.**
 
@@ -54,7 +54,7 @@ $$
 W = \frac{1}{2}m v_{\max}^{2} \Rightarrow v_{\max} = \sqrt{\frac{2W}{m}} = \sqrt{\frac{2 \times 3{,}6 \times 10^{-2}}{0{,}250}} = \sqrt{0{,}29} = 0{,}54\ \text{m·s}^{-1}
 $$
 
-La vitesse maximale vaut **0,54 m·s⁻¹**.
+La vitesse maximale vaut **0,54 m·s⁻¹**. On retrouve ce résultat avec $V_m = x_{\max}\,\omega_0 = 0{,}030 \times 17{,}9 = 0{,}54$ m·s⁻¹.
 
 **5. Ressort deux fois plus raide.**
 

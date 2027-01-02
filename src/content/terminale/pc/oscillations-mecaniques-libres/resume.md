@@ -25,13 +25,16 @@ $$
 \boxed{T_0 = 2\pi\sqrt{\frac{m}{k}}}
 $$
 
-$T_0$ croît avec $m$, décroît avec $k$, et ne dépend **pas de l’amplitude**.
+Équation : $\ddot{x} + \dfrac{k}{m}x = 0$, solution $x = X_m\cos(\omega_0 t + \varphi)$ ; $X_m$ et $\varphi$ fixés par les conditions initiales.
+
+$T_0$ croît avec $m$, décroît avec $k$, et ne dépend **pas de l’amplitude**. Énergie : $E_m = \frac{1}{2}kX_m^2 = \frac{1}{2}mV_m^2$, avec $V_m = X_m\omega_0$.
 :::
 
 :::formule Pendule simple
 $$
-T_0 = 2\pi\sqrt{\frac{L}{g}} \quad (\text{s})
+T_0 = 2\pi\sqrt{\frac{L}{g}} \quad (\text{s}, \text{ petits angles})
 $$
+Pendule de torsion : $T_0 = 2\pi\sqrt{J_\Delta/C}$.
 :::
 
 :::formule Oscillations amorties
@@ -44,8 +47,9 @@ $$
 $$
 \omega_1 = \sqrt{\omega_0^{2} - \alpha^{2}} \leq \omega_0,
 \qquad
-Q = \frac{\omega_0}{2\alpha}
+Q = \frac{\omega_0}{2\alpha} \approx \frac{\pi}{\delta}, \qquad \delta = \ln\frac{A_n}{A_{n+1}}
 $$
+Régimes : pseudo-périodique ($\alpha < \omega_0$), critique ($\alpha = \omega_0$), apériodique ($\alpha > \omega_0$).
 :::
 
 :::formule Analogie mécanique — électrique
@@ -83,6 +87,7 @@ $$
 - **Amplitude** : élongation maximale, en mètres.
 - **Amortissement** : décroissance de l’amplitude due aux frottements.
 - **Coefficient d’amortissement $\alpha$** : en s$^{-1}$, vitesse de l’enveloppe.
-- **Facteur de qualité $Q$** : nombre d’oscillations utiles avant extinction.
+- **Facteur de qualité $Q$** : environ $\pi$ fois le nombre d’oscillations au bout duquel l’amplitude est divisée par $e$.
+- **Décrément logarithmique $\delta$** : $\ln(A_n/A_{n+1})$, logarithme du rapport de deux amplitudes successives.
 - **Résonance** : excitation à la fréquence propre → amplitude maximale.
 - **Analogie mécanique-électrique** : correspondance $m \leftrightarrow L$, $k \leftrightarrow 1/C$.

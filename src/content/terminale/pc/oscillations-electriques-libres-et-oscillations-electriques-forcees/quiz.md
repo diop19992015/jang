@@ -12,7 +12,7 @@ Quelle est la pulsation propre d’un circuit composé d’une bobine $L$ et d�
 - [x] $\omega_0 = 1/\sqrt{LC}$
 - [ ] $\omega_0 = 1/(LC)$
 
-> L’égalité des énergies $W_L$ et $W_C$ conduit à $\omega_0 = 1/\sqrt{LC}$, en rad·s⁻¹. On vérifie par les unités : $1/\sqrt{\text{H·F}} = \text{s}^{-1}$.
+> L’équation différentielle $\ddot{q} + q/(LC) = 0$ donne $\omega_0 = 1/\sqrt{LC}$, en rad·s⁻¹. On vérifie par les unités : $1/\sqrt{\text{H·F}} = \text{s}^{-1}$.
 
 ## Question
 
@@ -178,3 +178,47 @@ Comment varie la bande passante si l'on augmente la résistance du circuit ?
 - [ ] Elle devient nulle
 
 > $\Delta f = R / (2\pi L)$.
+
+## Question
+
+Quelle est l'équation différentielle vérifiée par la charge $q$ du condensateur dans un circuit (L, C) idéal ?
+
+- [ ] $\dfrac{dq}{dt} + \dfrac{q}{LC} = 0$
+- [x] $\dfrac{d^2q}{dt^2} + \dfrac{q}{LC} = 0$
+- [ ] $\dfrac{d^2q}{dt^2} - \dfrac{q}{LC} = 0$
+- [ ] $\dfrac{d^2q}{dt^2} + LC\,q = 0$
+
+> La loi des mailles $L\,\dfrac{di}{dt} + \dfrac{q}{C} = 0$ avec $i = \dfrac{dq}{dt}$ donne cette équation, de solution $q = Q_m\cos(\omega_0 t + \varphi)$.
+
+## Question
+
+Dans un circuit (L, C), à quelle période l'énergie stockée dans le condensateur oscille-t-elle ?
+
+- [ ] $2T_0$
+- [ ] $T_0$
+- [x] $T_0 / 2$
+- [ ] Elle reste constante
+
+> $W_C = \dfrac{q^2}{2C}$ contient $\cos^2(\omega_0 t)$, qui a pour période $T_0/2$.
+
+## Question
+
+À la résonance, un circuit a un facteur de qualité $Q = 10$ et est alimenté sous $U = 5\ \mathrm{V}$. Quelle est la tension efficace aux bornes du condensateur ?
+
+- [ ] $0{,}5\ \mathrm{V}$
+- [ ] $5\ \mathrm{V}$
+- [x] $50\ \mathrm{V}$
+- [ ] $0$
+
+> C'est la surtension : $U_C = Q\,U = 10 \times 5 = 50\ \mathrm{V}$.
+
+## Question
+
+Dans un circuit RLC série en régime forcé, la fréquence du générateur est inférieure à la fréquence propre. Comment se comporte le circuit ?
+
+- [ ] Il est inductif : la tension est en avance sur le courant
+- [x] Il est capacitif : le courant est en avance sur la tension
+- [ ] Il est résistif : tension et courant sont en phase
+- [ ] Le courant est nul
+
+> En dessous de $f_0$, $X_C = 1/(C\omega)$ est supérieure à $X_L = L\omega$ : $\varphi < 0$.

@@ -17,6 +17,12 @@ $$
 | $f_0$ | Hz |
 :::
 
+:::formule Équation différentielle et solution
+$$
+\frac{d^{2}q}{dt^{2}} + \omega_0^{2}\,q = 0, \qquad q(t) = Q_m\cos(\omega_0 t + \varphi), \qquad I_m = \omega_0 Q_m
+$$
+:::
+
 :::formule Énergie du circuit LC
 $$
 W_{\text{tot}} = \frac{1}{2}C u_C^{2} + \frac{1}{2}L i^{2} = \text{cte} \quad (\text{J})
@@ -71,7 +77,7 @@ $$
 :::
 
 :::remarque Tension du générateur
-Dans un circuit série, les tensions ne s’ajoutent pas algébiquement :
+Dans un circuit série, les tensions efficaces ne s’ajoutent pas algébriquement :
 $$
 U = \sqrt{U_R^{2} + (U_L - U_C)^{2}}
 $$
@@ -146,5 +152,5 @@ $$
 :::
 
 :::remarque Intérêt du facteur de puissance
-Un $\cos\varphi$ faible impose un courant plus élevé pour la même puissance utile : pertes $R I^2$ dans les lignes, câbles surdimensionnés. On compense avec des **condensateurs** (qui fournissent la puissance réactive inductive) afin de ramener $\cos\varphi$ proche de 1.
+Un $\cos\varphi$ faible impose un courant plus élevé pour la même puissance utile : pertes $R I^2$ dans les lignes, câbles surdimensionnés. On compense avec des **condensateurs**, qui fournissent la puissance réactive consommée par les récepteurs inductifs (moteurs), afin de ramener $\cos\varphi$ proche de 1.
 :::

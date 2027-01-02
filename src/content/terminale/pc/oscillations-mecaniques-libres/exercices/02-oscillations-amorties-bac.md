@@ -58,6 +58,8 @@ $$
 W = \frac{1}{2}m v_{\max}^{2} \Rightarrow v_{\max} = \sqrt{\frac{2W}{m}} = \sqrt{\frac{2 \times 0{,}16}{0{,}50}} = \sqrt{0{,}64} = 0{,}80\ \text{m·s}^{-1}
 $$
 
+Vérification : $v_{\max} = x_0\,\omega_0 = 0{,}040 \times 20 = 0{,}80$ m·s$^{-1}$.
+
 **Partie B**
 
 **4.** On vérifie la loi $A(t) = A_0 e^{-\alpha t}$ en calculant le rapport entre deux instants successifs séparés de $\Delta t = 0{,}5$ s :
@@ -80,9 +82,9 @@ $$
 t_c = \frac{1}{\alpha} = \frac{1}{1{,}0} = 1{,}0\ \text{s}
 $$
 
-Après 1 s, l’amplitude est tombée à $37\,\%$ de sa valeur initiale (soit environ 1,5 cm d’après le tableau) : c’est la vitesse d’extinction du système.
+Au bout de $t_c = 1$ s, l’amplitude est divisée par $e$ : elle tombe à $37\,\%$ de sa valeur initiale, soit $0{,}37 \times 4{,}0 \approx 1{,}5$ cm, ce que confirme le tableau (1,45 cm). $t_c$ caractérise la rapidité de l’extinction des oscillations.
 
-**6.** La pulsation amortie vérifie $\omega_1 = \sqrt{\omega_0^2 - \alpha^2} = \sqrt{400 - 1} = 19{,}98$ rad·s$^{-1}$ : elle est **très légèrement inférieure** à $\omega_0 = 20$ rad·s$^{-1}$. Pour un amortissement faible, la différence est négligeable, mais elle existe toujours — l’oscillation amortie est un peu plus lente.
+**6.** La pseudo-pulsation vérifie $\omega_1 = \sqrt{\omega_0^2 - \alpha^2} = \sqrt{400 - 1} = 19{,}97$ rad·s$^{-1}$ : elle est **très légèrement inférieure** à $\omega_0 = 20$ rad·s$^{-1}$. Pour un amortissement aussi faible ($\alpha \ll \omega_0$), la différence est négligeable : la pseudo-période est pratiquement égale à $T_0$. Le facteur de qualité vaut $Q = \omega_0/(2\alpha) = 10$.
 
 **Partie C**
 
@@ -91,14 +93,15 @@ Après 1 s, l’amplitude est tombée à $37\,\%$ de sa valeur initiale (soit en
 - la raideur $k$ correspond à l’**inverse de la capacité $1/C$** ;
 - l’amortissement mécanique correspond à la **résistance $R$**.
 
-Le circuit équivalent est donc un **circuit RLC en série** de pulsation propre
+Le circuit équivalent est donc un **circuit RLC en série** en régime libre (condensateur chargé puis fermé sur la bobine et la résistance), de pulsation propre
 $$
 \omega_0 = \frac{1}{\sqrt{LC}} = 20\ \text{rad·s}^{-1}
 $$
+par exemple $L = 0{,}50$ H et $C = 1/(L\omega_0^2) = 5{,}0$ mF. L’élongation $x$ correspond à la charge $q$ et la vitesse $v$ à l’intensité $i$.
 
 Toutes les propriétés du circuit RLC (résonance, bande passante, amortissement) s’appliquent donc directement au système mécanique.
 
-:::methode Ce que le correcteur attend
+:::methode Points clés
 - Les conversions en unités SI et $\omega_0$, $T_0$ corrects.
 - Le calcul de $W$ et $v_{\max}$ avec les étapes et les unités.
 - La démonstration de l’exponentielle (rapports constants) avant de calculer $\alpha$.

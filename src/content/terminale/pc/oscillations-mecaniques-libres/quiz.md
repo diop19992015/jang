@@ -178,3 +178,47 @@ Pourquoi des soldats rompent-ils le pas pour traverser un pont ?
 - [ ] Pour se reposer
 
 > La résonance peut produire des oscillations de très grande amplitude.
+
+## Question
+
+Un pendule élastique est lâché sans vitesse initiale avec l'élongation $x_0 > 0$. Quelle est sa loi horaire ?
+
+- [x] $x(t) = x_0\cos(\omega_0 t)$
+- [ ] $x(t) = x_0\sin(\omega_0 t)$
+- [ ] $x(t) = x_0\,e^{-\omega_0 t}$
+- [ ] $x(t) = x_0\,\omega_0\,t$
+
+> $x(0) = x_0$ donne $X_m\cos\varphi = x_0$ et $v(0) = 0$ donne $\sin\varphi = 0$ : $\varphi = 0$ et $X_m = x_0$.
+
+## Question
+
+Un ressort de raideur $50\ \mathrm{N\cdot m^{-1}}$ porte une masse de $0{,}5\ \mathrm{kg}$ à la verticale. Quel est son allongement à l'équilibre ($g = 10\ \mathrm{m\cdot s^{-2}}$) ?
+
+- [ ] $1\ \mathrm{cm}$
+- [x] $10\ \mathrm{cm}$
+- [ ] $25\ \mathrm{cm}$
+- [ ] $1\ \mathrm{m}$
+
+> À l'équilibre, $mg = k\,\Delta\ell_0$ : $\Delta\ell_0 = 0{,}5 \times 10 / 50 = 0{,}10\ \mathrm{m}$.
+
+## Question
+
+Deux amplitudes successives d'un oscillateur amorti valent $5{,}0\ \mathrm{cm}$ puis $4{,}0\ \mathrm{cm}$. Que vaut le décrément logarithmique ?
+
+- [x] Environ $0{,}22$
+- [ ] $1{,}25$
+- [ ] $0{,}8$
+- [ ] $1$
+
+> $\delta = \ln(A_n / A_{n+1}) = \ln(5{,}0 / 4{,}0) = \ln 1{,}25 \approx 0{,}22$.
+
+## Question
+
+Quel est l'analogue électrique du régime apériodique d'un oscillateur mécanique très amorti ?
+
+- [ ] Un circuit LC sans résistance
+- [x] Un circuit RLC de forte résistance, où le condensateur se décharge sans osciller
+- [ ] Un circuit à la résonance
+- [ ] Un circuit alimenté par une tension sinusoïdale
+
+> Le frottement fluide correspond à la résistance : s'il est trop fort, l'énergie est dissipée avant d'avoir pu osciller.

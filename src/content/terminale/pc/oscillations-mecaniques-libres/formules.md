@@ -11,7 +11,7 @@ $$
 | Raideur | $k$ | N·m$^{-1}$ |
 | Élongation | $x$ | m |
 
-Signe moins : force toujours dirigée vers la position d’équilibre.
+Signe moins : force de rappel, toujours dirigée vers la position d’équilibre.
 :::
 
 :::formule Pulsation et période propres
@@ -25,7 +25,9 @@ $$
 f_0 = \frac{1}{2\pi}\sqrt{\frac{k}{m}} \ (\text{Hz})
 $$
 
-Équation du mouvement : $m\dfrac{d^{2}x}{dt^{2}} + kx = 0$.
+Équation du mouvement : $m\dfrac{d^{2}x}{dt^{2}} + kx = 0$, solution $x(t) = X_m\cos(\omega_0 t + \varphi)$, vitesse maximale $V_m = X_m\omega_0$.
+
+Pendule vertical : à l’équilibre, $mg = k\,\Delta\ell_0$ ; même équation avec $x$ repéré depuis l’équilibre.
 :::
 
 :::formule Énergie du pendule élastique
@@ -47,6 +49,8 @@ $$
 | $g$ | m·s$^{-2}$ |
 
 Exemple : $L = 0{,}25$ m → $T_0 = 2\pi\sqrt{0{,}25/9{,}81} = 1{,}0$ s.
+
+Pendule de torsion : $T_0 = 2\pi\sqrt{J_\Delta/C}$ ($J_\Delta$ en kg·m², $C$ en N·m·rad$^{-1}$).
 :::
 
 :::remarque Dépendances de $T_0$
@@ -80,11 +84,12 @@ t_c = \frac{1}{\alpha} \Rightarrow A(t_c) = \frac{A_0}{e} \approx 0{,}37\,A_0
 $$
 
 $$
-\boxed{Q = \frac{\omega_0}{2\alpha} = \pi\,\frac{N}{\delta}}
+\boxed{Q = \frac{\omega_0}{2\alpha} \approx \frac{\pi}{\delta} = \pi N}
 $$
 
-$N$ : nombre d’oscillations pendant lequel l’amplitude est divisée par $e$ ;
-$\delta$ : logarithme décroissant, $\delta = \ln(A_n/A_{n+1})$.
+$\delta$ : décrément logarithmique, $\delta = \ln(A_n/A_{n+1}) = \alpha T$ ;
+$N = 1/\delta$ : nombre d’oscillations pendant lequel l’amplitude est divisée par $e$.
+Pour un frottement fluide $\vec{f} = -b\vec{v}$ : $\alpha = \dfrac{b}{2m}$.
 :::
 
 :::remarque Mesure expérimentale de $\alpha$
@@ -94,9 +99,9 @@ En traçant $\ln A$ en fonction de $t$, on obtient une droite de pente $-\alpha$
 :::formule Cas limites
 | Condition | Régime | Comportement |
 | --- | --- | --- |
-| $\alpha < \omega_0$ | sous-amorti | oscillations décroissantes |
-| $\alpha = \omega_0$ | critique | retour sans oscillation |
-| $\alpha > \omega_0$ | sur-amorti | retour lent, monotone |
+| $\alpha < \omega_0$ | pseudo-périodique | oscillations décroissantes |
+| $\alpha = \omega_0$ | critique | retour le plus rapide, sans oscillation |
+| $\alpha > \omega_0$ | apériodique | retour lent, monotone |
 :::
 
 ## Analogie mécanique — électrique
@@ -123,5 +128,5 @@ $$
 :::
 
 :::remarque Ce que l’analogie apporte
-Toutes les propriétés du circuit RLC (résonance, bande passante, amortissement, effet de tension) se transposent telles quelles au système mécanique. Pour un bâtiment ou un pont, on calcule ainsi sa fréquence propre sans résoudre l’équation complète du mouvement.
+Toutes les propriétés du circuit RLC (amortissement, résonance, bande passante) se transposent telles quelles au système mécanique. Pour un bâtiment ou un pont, on calcule ainsi sa fréquence propre sans résoudre l’équation complète du mouvement.
 :::

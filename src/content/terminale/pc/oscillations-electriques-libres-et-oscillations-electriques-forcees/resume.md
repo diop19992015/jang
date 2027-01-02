@@ -25,7 +25,9 @@ T_0 = 2\pi\sqrt{LC}, \qquad
 f_0 = \frac{1}{2\pi\sqrt{LC}}
 $$
 
-Échanges : $W_C = \frac{1}{2}Cu_C^2 \leftrightarrow W_L = \frac{1}{2}Li^2$ ; totale conservée si $R = 0$. Déphasage $\pi/2$ entre $i$ et $u_C$.
+Équation : $\dfrac{d^2q}{dt^2} + \dfrac{q}{LC} = 0$, $q = Q_m\cos(\omega_0 t + \varphi)$.
+
+Échanges : $W_C = \frac{1}{2}Cu_C^2 \leftrightarrow W_L = \frac{1}{2}Li^2$ ; totale conservée si $R = 0$. Déphasage $\pi/2$ entre $i$ et $u_C$. Avec $R$ : oscillations amorties (pseudo-périodiques) ou régime apériodique.
 :::
 
 :::formule Régime forcé série R-L-C
@@ -47,7 +49,7 @@ $$
 X_L = X_C \Rightarrow \omega_0 = \frac{1}{\sqrt{LC}}
 $$
 
-À la résonance : $Z = R$ (min), $I = U/R$ (max), $\varphi = 0$, $U_L = U_C$.
+À la résonance : $Z = R$ (min), $I = U/R$ (max), $\varphi = 0$, $U_L = U_C = QU$ (surtension).
 :::
 
 :::formule Bande passante, qualité, puissance
@@ -77,7 +79,8 @@ $$
 2. Additionner $R + X_L - X_C$ au lieu de $\sqrt{R^2 + (X_L - X_C)^2}$.
 3. Oublier $\omega = 2\pi f$ quand $f$ est donnée en Hz.
 4. Écrire $P = UI$ sans le facteur $\cos\varphi$ dans un circuit déphasé.
-5. Croire qu’à la résonance $U_L$ et $U_C$ sont nulles : elles sont maxima mais compensées.
+5. Croire qu’à la résonance $U_L$ et $U_C$ sont nulles : elles valent $QU$ mais sont en opposition de phase.
+6. Croire qu’en régime forcé le circuit oscille à sa fréquence propre : il oscille à la fréquence du générateur.
 :::
 
 ## Vocabulaire

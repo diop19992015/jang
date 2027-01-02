@@ -15,15 +15,22 @@ partie: Physique — Oscillations et optique
 source: https://samacours.com/programmes/terminale/sciences
 ---
 
-:::remarque À quoi ça sert au BAC ?
-C’est un des chapitres les plus riches du programme : le BAC y puise des questions sur la **pulsation propre d’un circuit LC**, l’**impédance** d’un dipôle, la **résonance** ($X_L = X_C$), la **bande passante** et le **facteur de puissance**. La méthode est toujours la même : calculer $\omega_0$ ou $\omega$, déterminer $X_L$ et $X_C$, en déduire l’impédance $Z$, puis l’intensité et les déphasages. Ce chapitre sert aussi d’introduction aux circuits électriques de signal et aux antennes.
-
+:::remarque Objectif du chapitre
+Étudier d’abord les **oscillations libres** d’un circuit (L, C) — équation différentielle, pulsation propre, échanges d’énergie — et leur amortissement dans un circuit (R, L, C), puis les **oscillations forcées** d’un circuit (R, L, C) série alimenté par un générateur sinusoïdal : impédance, déphasage, **résonance d’intensité**, bande passante, facteur de qualité et puissance moyenne.
 :::
 
 ## Oscillations libres d’un circuit (L, C)
 
 :::definition Oscillations libres
-Un circuit composé d’une bobine $L$ et d’un condensateur $C$, sans source ni résistance, restitue l’énergie stockée en faisant osciller le courant : c’est un **circuit LC**, analogue mécanique du pendule élastique.
+On charge un condensateur de capacité $C$ sous une tension $U_0$, puis on le relie à une bobine d’inductance $L$ de résistance négligeable. Le condensateur se décharge dans la bobine, qui le recharge en sens inverse, et ainsi de suite : la charge $q$ et l’intensité $i$ oscillent sans source extérieure. Ce **circuit (L, C)** est l’analogue électrique du pendule élastique ($q \leftrightarrow x$, $L \leftrightarrow m$, $1/C \leftrightarrow k$).
+:::
+
+:::formule Équation différentielle
+Avec $i = \dfrac{dq}{dt}$, $u_C = \dfrac{q}{C}$ et $u_L = L\dfrac{di}{dt}$, la loi des mailles $u_L + u_C = 0$ donne
+$$
+\frac{d^{2}q}{dt^{2}} + \frac{1}{LC}\,q = 0
+$$
+Sa solution est sinusoïdale : $q(t) = Q_m\cos(\omega_0 t + \varphi)$, avec $Q_m = CU_0$ ; l’intensité $i(t) = -Q_m\omega_0\sin(\omega_0 t + \varphi)$ a pour amplitude $I_m = Q_m\omega_0$.
 :::
 
 :::formule Pulsation propre et période
@@ -45,11 +52,11 @@ $$
 :::
 
 :::formule Échanges d’énergie
-- Le condensateur stocke l’énergie **électrique** : $W_C = \frac{1}{2}Cu_C^2$.
+- Le condensateur stocke l’énergie **électrique** : $W_C = \frac{1}{2}Cu_C^2 = \dfrac{q^2}{2C}$.
 - La bobine stocke l’énergie **magnétique** : $W_L = \frac{1}{2}Li^2$.
-- En l’absence de résistance, l’énergie totale est conservée : $W_C + W_L = \text{cte}$.
+- En l’absence de résistance, l’énergie totale est conservée : $W = W_C + W_L = \dfrac{Q_m^2}{2C} = \dfrac{1}{2}LI_m^2 = \text{cte}$. En dérivant $W$ par rapport au temps, on retrouve l’équation différentielle.
 
-Le courant et la tension oscillent en **déphasage de $\pi/2$** : $u_C$ est maximum quand $i = 0$, et inversement.
+Le courant et la tension oscillent en **quadrature** (déphasage de $\pi/2$) : $u_C$ est maximale quand $i = 0$, et inversement. Les énergies $W_C$ et $W_L$ oscillent à la période $T_0/2$.
 :::
 
 :::exemple Un circuit LC
@@ -65,7 +72,11 @@ C’est la fréquence d’oscillation du circuit, dans le domaine audible.
 :::
 
 :::remarque Rôle de la résistance
-Si le circuit comporte une résistance $R$, l’énergie se dissipe en chaleur : les oscillations sont **amorties**, leur amplitude décroît exponentiellement. On parle de circuit RLC en régime libre oscillant amorti (cas du galvanomètre de mesure).
+Si le circuit comporte une résistance $R$, l’équation devient $L\dfrac{d^2q}{dt^2} + R\dfrac{dq}{dt} + \dfrac{q}{C} = 0$ : l’énergie se dissipe par effet Joule et les oscillations sont **amorties**.
+- $R$ faible : régime **pseudo-périodique**, l’amplitude décroît ; la pseudo-période $T$ est voisine de $T_0$.
+- $R$ grande : régime **apériodique**, le condensateur se décharge sans osciller (le cas limite est le régime **critique**).
+
+Pour entretenir les oscillations, on ajoute un dispositif qui compense à chaque instant l’énergie perdue (montage à « résistance négative »).
 :::
 
 :::erreur Les erreurs qui coûtent des points
@@ -77,7 +88,9 @@ Si le circuit comporte une résistance $R$, l’énergie se dissipe en chaleur :
 ## Régime forcé d’un circuit (R, L, C)
 
 :::definition Régime forcé
-En régime forcé, le circuit est alimenté par un **générateur sinusoïdal** $u(t) = U_m \cos(\omega t)$ : après la phase transitoire, toutes les grandeurs oscillent à la **même pulsation $\omega$** de la source, avec des déphasages constants.
+En régime forcé, le circuit (le **résonateur**) est alimenté par un **générateur sinusoïdal** (l’**excitateur**) : après une courte phase transitoire, toutes les grandeurs oscillent à la **pulsation $\omega$ imposée par le générateur**, et non à la pulsation propre.
+
+On écrit $i(t) = I_m\cos(\omega t)$ et $u(t) = U_m\cos(\omega t + \varphi)$, où $\varphi$ est la phase de la tension par rapport à l’intensité. Les valeurs efficaces valent $I = I_m/\sqrt{2}$ et $U = U_m/\sqrt{2}$.
 :::
 
 :::formule Réactances
@@ -97,8 +110,10 @@ $$
 $$
 
 $$
-I = \frac{U}{Z} \qquad (\text{valeurs efficaces})
+U = Z\,I \quad (\text{valeurs efficaces}), \qquad U_m = Z\,I_m
 $$
+
+Ce résultat s’obtient par la **construction de Fresnel** : on représente $u_R$ par un vecteur de longueur $RI_m$ en phase avec $i$, $u_L$ par un vecteur $L\omega I_m$ en avance de $\pi/2$, $u_C$ par un vecteur $I_m/(C\omega)$ en retard de $\pi/2$ ; la somme donne le vecteur représentant $u$.
 
 Déphasage entre la tension et le courant :
 $$
@@ -120,7 +135,7 @@ $$
 :::erreur Les erreurs qui coûtent des points
 1. Additionner $R$, $X_L$ et $X_C$ directement : il faut la somme vectorielle, d’où la racine carrée.
 2. Oublier $\omega = 2\pi f$ quand la fréquence est donnée en Hz.
-3. Utiliser les valeurs maximales avec les efficaces sans préciser : dans un circuit sinusoïdal, on travaille avec les **valeurs efficaces**.
+3. Mélanger valeurs maximales et valeurs efficaces : $U = ZI$ et $U_m = ZI_m$ sont vraies, mais $U_m = ZI$ est faux ($U_m = U\sqrt{2}$).
 :::
 
 ## Résonance et bande passante
@@ -137,7 +152,9 @@ $$
 À la résonance :
 - $Z = R$ (minimum) → $I = U/R$ (**maximum**) ;
 - $\varphi = 0$ : le circuit est **résistif**, tension et courant sont en phase ;
-- $U_L = U_C$ : les deux tensions se compensent et peuvent être très supérieures à la tension de la source (**effet de tension**).
+- $U_L = U_C = Q\,U$ : les deux tensions, en opposition de phase, se compensent ; elles peuvent être très supérieures à la tension de la source (**surtension**).
+
+La résonance d’intensité a lieu à la pulsation propre $\omega_0$ quelle que soit la valeur de $R$ ; plus $R$ est faible, plus la résonance est **aiguë**.
 :::
 
 :::formule Bande passante
@@ -156,11 +173,11 @@ $$
 :::
 
 :::exemple Sélectivité d’un poste de radio
-Pour capter la station à 96 MHz avec $R = 10\ \Omega$ :
+Le circuit d’accord d’un récepteur en ondes moyennes est réglé (en faisant varier $C$) sur une station à $f_0 = 1{,}0$ MHz. Avec $Q = 100$, la bande passante vaut
 $$
-L = \frac{R\,Q}{2\pi f_0}
+\Delta f = \frac{f_0}{Q} = \frac{1{,}0 \times 10^{6}}{100} = 10\ \text{kHz}
 $$
-Si l’on veut $Q = 100$, la bande passante vaut $\Delta f = f_0/Q = 960$ kHz, ce qui suffit à séparer les stations voisines. Plus $R$ est faible, plus la bande est étroite et le poste sélectif.
+ce qui est de l’ordre de l’écart entre deux stations voisines (9 kHz) : le poste capte la station choisie en atténuant les autres. Plus $R$ est faible, plus $Q$ est grand, plus la bande est étroite et le poste sélectif.
 :::
 
 :::methode Lire une courbe de résonance
@@ -171,7 +188,7 @@ Si l’on veut $Q = 100$, la bande passante vaut $\Delta f = f_0/Q = 960$ kHz, c
 :::
 
 :::piege « À la résonance, les tensions sont nulles »
-Non : $U_L$ et $U_C$ sont individuellement **maximaux** et de même intensité mais de sens opposés ($\varphi_L = +\pi/2$, $\varphi_C = -\pi/2$) : elles se compensent dans la somme, pas individuellement. Le condensateur ou la bobine peut même subir une tension très supérieure à celle de la source.
+Non : $U_L$ et $U_C$ sont égales ($U_L = U_C = QU$) et en opposition de phase ($u_L$ en avance de $\pi/2$ sur $i$, $u_C$ en retard de $\pi/2$) : elles se compensent dans la somme, pas individuellement. Le condensateur ou la bobine peut même subir une tension très supérieure à celle de la source.
 :::
 
 ## Puissance moyenne et facteur de puissance
@@ -191,7 +208,7 @@ $$
 $$
 
 - $\cos\varphi = 1$ : circuit purement résistif, $P = UI$ (puissance maximale).
-- $\cos\varphi = 0{,}5$ : seules moitié de $UI$ est effectivement consommée.
+- $\cos\varphi = 0{,}5$ : seule la moitié de $UI$ est effectivement consommée.
 - Plus $\cos\varphi$ est proche de 1, plus l’installation est **efficace**.
 :::
 
@@ -204,8 +221,8 @@ $$
 Sans compensation ($\cos\varphi = 1$), la même puissance demanderait seulement $I = P/U = 4{,}0$ A : le déphasage fait circuler un courant « réactif » inutile, qui surchauffe les câbles. C’est pourquoi les usines compensent le facteur de puissance avec des condensateurs.
 :::
 
-:::remarque Au Sénégal
-Les réseaux de distribution et les gros consommateurs (pompes d’irrigation de la vallée, usines d’arachide, froid industriel) surveillent le facteur de puissance : un $\cos\varphi$ faible fait augmenter les pertes dans les lignes et le coût de l’énergie. La compensation aux bornes des postes transformateurs améliore le rendement du réseau national.
+:::remarque Applications
+Les gros consommateurs (moteurs de pompes, usines, installations frigorifiques) sont surtout **inductifs** : un $\cos\varphi$ faible augmente l’intensité, donc les pertes dans les lignes. Les distributeurs d’électricité imposent un facteur de puissance minimal et facturent l’énergie réactive ; on installe des batteries de condensateurs pour relever $\cos\varphi$.
 :::
 
 :::formule Tableau récapitulatif
@@ -224,9 +241,10 @@ Les réseaux de distribution et les gros consommateurs (pompes d’irrigation de
 
 ## Ce qu’il faut retenir
 
-- Oscillations libres LC : $\omega_0 = 1/\sqrt{LC}$, $T_0 = 2\pi\sqrt{LC}$ ; échanges $W_C \leftrightarrow W_L$, amorties si $R \neq 0$.
-- Régime forcé : $X_L = \omega L$, $X_C = 1/(\omega C)$, $Z = \sqrt{R^2 + (X_L - X_C)^2}$, $I = U/Z$.
+- Oscillations libres LC : $\ddot{q} + \dfrac{q}{LC} = 0$, $\omega_0 = 1/\sqrt{LC}$, $T_0 = 2\pi\sqrt{LC}$ ; échanges $W_C \leftrightarrow W_L$, énergie totale constante.
+- Circuit RLC libre : amortissement (pseudo-périodique si $R$ faible, apériodique si $R$ grande).
+- Régime forcé : pulsation imposée par le générateur ; $X_L = \omega L$, $X_C = 1/(\omega C)$, $Z = \sqrt{R^2 + (X_L - X_C)^2}$, $U = ZI$.
 - Déphasage : $\tan\varphi = (X_L - X_C)/R$ ; inductif si $X_L > X_C$, capacitif sinon.
-- **Résonance** : $X_L = X_C$, $\omega_0 = 1/\sqrt{LC}$, $Z = R$ minimal, $I$ maximal, $\varphi = 0$.
+- **Résonance** : $X_L = X_C$, $\omega_0 = 1/\sqrt{LC}$, $Z = R$ minimal, $I$ maximal, $\varphi = 0$, surtension $U_C = U_L = QU$.
 - Bande passante : $\Delta f = R/(2\pi L) = f_0/Q$ ; $Q = \omega_0 L/R$.
 - Puissance : $P = UI\cos\varphi$ ; seul $R$ dissipe de l’énergie ; $\cos\varphi = R/Z$.
