@@ -10,7 +10,7 @@ indices:
 
 ## Énoncé
 
-Texte (Cicéron, *De suppliciis*, V, 62) :
+Texte (Cicéron, *Seconde action contre Verrès*, livre V, « De suppliciis », 162) :
 
 *Caedebatur virgis in medio foro Messanae civis Romanus, judices, cum interea nullus gemitus, nulla vox alia illius miseri inter dolorem crepitumque plagarum audiebatur nisi haec : « Civis Romanus sum ! » Hac se commemoratione civitatis omnia verbera depulsurum cruciatumque a corpore dejecturum arbitrabatur.*
 
@@ -31,6 +31,6 @@ Vocabulaire : *gemitus, us*, m. : gémissement ; *crepitus, us*, m. : claquement
 
 **4.** « Juges, un citoyen romain était battu de verges au milieu du forum de Messine, tandis que, pendant ce temps, aucun gémissement, aucune autre parole de ce malheureux ne se faisait entendre, au milieu de la douleur et du claquement des coups, sinon celle-ci : "Je suis citoyen romain !" Par ce rappel de sa citoyenneté, il pensait qu'il écarterait de son corps tous les coups et la torture. »
 
-:::remarque Ce que le correcteur vérifie
+:::remarque Points clés
 La proposition infinitive bien identifiée (sujet *se* à l'accusatif), la valeur temporelle de *cum* justifiée par l'indicatif, et une traduction qui garde la gradation pathétique (« aucun gémissement, aucune autre parole »).
 :::

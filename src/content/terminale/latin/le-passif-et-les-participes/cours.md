@@ -11,8 +11,8 @@ objectifs:
   - Analyser un participe et traduire un ablatif absolu
 ---
 
-:::remarque À quoi ça sert au BAC ?
-Le texte du BAC 2026 commence par un passif : *Caedebatur virgis… civis Romanus* (« un citoyen romain était battu de verges »). La question de conjugaison portait sur *caedebatur* et *comparabatur*. Les participes et l'ablatif absolu, eux, sont dans presque toutes les versions narratives.
+:::remarque Objectif du chapitre
+Reconnaître et traduire le passif, les déponents et les participes. Le texte du BAC 2026 commence par un passif : *Caedebatur virgis… civis Romanus* (« un citoyen romain était battu de verges »). La question de conjugaison portait sur *caedebatur* et *comparabatur*. Les participes et l'ablatif absolu, eux, sont dans presque toutes les versions narratives.
 :::
 
 ## Les désinences passives

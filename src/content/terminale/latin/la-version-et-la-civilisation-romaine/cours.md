@@ -11,8 +11,8 @@ objectifs:
   - Situer Cicéron et les institutions de la République romaine
 ---
 
-:::remarque À quoi ça sert au BAC ?
-L'épreuve de latin (3 heures, coefficient 5) note : **version** 3 points, **thème** 3 points, **déclinaison** 6 points, **conjugaison** 6 points, **civilisation** 2 points. Ce chapitre rassemble la méthode de la version et du thème, et les connaissances de civilisation qu'on attend autour des grands auteurs (Cicéron, César, Tite-Live).
+:::remarque Objectif du chapitre
+Maîtriser la méthode de la version et du thème, et les repères de civilisation. L'épreuve de latin du BAC (3 heures, coefficient 5) note : **version** 3 points, **thème** 3 points, **déclinaison** 6 points, **conjugaison** 6 points, **civilisation** 2 points. Ce chapitre rassemble la méthode de la version et du thème, et les connaissances de civilisation qu'on attend autour des grands auteurs (Cicéron, César, Tite-Live).
 :::
 
 ## La version en six étapes
@@ -51,10 +51,10 @@ L'ordre usuel du latin classique est **sujet – compléments – verbe**.
 | **Comices** (assemblées du peuple) | élection des magistrats, vote des lois |
 | **Tribuns de la plèbe** | protection des plébéiens, droit de veto |
 
-Le **cursus honorum** est l'ordre des magistratures : questeur, édile, préteur, consul.
+Le **cursus honorum** est l'ordre des magistratures : questeur, édile (charge facultative), préteur, consul. Les **censeurs**, anciens consuls, recensent les citoyens et surveillent les mœurs.
 
 :::definition Le citoyen romain et ses droits
-Être *civis Romanus*, c'est jouir de droits protégés par la loi : voter, être jugé régulièrement, faire appel au peuple (*provocatio*). La loi interdisait de **battre de verges** ou de **crucifier** un citoyen romain ; la croix était réservée aux esclaves. D'où la force du cri « *Civis Romanus sum !* ».
+Être *civis Romanus*, c'est jouir de droits protégés par la loi : voter, être jugé régulièrement, faire appel au peuple (*provocatio*). La loi interdisait de **battre de verges** ou de **crucifier** un citoyen romain ; la croix était le supplice des esclaves et des non-citoyens de basse condition. D'où la force du cri « *Civis Romanus sum !* ».
 :::
 
 ## Cicéron et le procès de Verrès (70 av. J.-C.)

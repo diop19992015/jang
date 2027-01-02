@@ -11,8 +11,8 @@ objectifs:
   - Appliquer la règle de concordance des temps
 ---
 
-:::remarque À quoi ça sert au BAC ?
-Le sujet 2026 demandait le mode et le temps de *imploraret* (subjonctif imparfait, dans une subordonnée). Les versions de Cicéron et de César reposent sur des phrases longues : une principale et plusieurs subordonnées au subjonctif ou à l'infinitif. Les reconnaître, c'est savoir **dans quel ordre traduire**.
+:::remarque Objectif du chapitre
+Reconnaître le subjonctif et les subordonnées pour traduire les phrases longues. Le sujet 2026 demandait le mode et le temps de *imploraret* (subjonctif imparfait, dans une subordonnée). Les versions de Cicéron et de César reposent sur des phrases longues : une principale et plusieurs subordonnées au subjonctif ou à l'infinitif. Les reconnaître, c'est savoir **dans quel ordre traduire**.
 :::
 
 ## Former le subjonctif

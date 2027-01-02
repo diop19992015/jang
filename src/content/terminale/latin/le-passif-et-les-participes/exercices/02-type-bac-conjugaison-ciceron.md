@@ -10,7 +10,7 @@ indices:
 
 ## Énoncé
 
-Texte (Cicéron, *De suppliciis*, V, 62) :
+Texte (Cicéron, *Seconde action contre Verrès*, livre V, « De suppliciis », 162) :
 
 *Caedebatur virgis in medio foro Messanae civis Romanus, judices. Hac se commemoratione civitatis omnia verbera depulsurum arbitrabatur. Crux, crux, inquam, infelici et aerumnoso comparabatur.*
 
@@ -34,6 +34,6 @@ Vocabulaire : *caedo, is, ere, cecidi, caesum* : frapper ; *arbitror, aris, ari,
 
 **4.** « Juges, un citoyen romain était battu de verges au milieu du forum de Messine. Par ce rappel de sa citoyenneté, il pensait écarter tous les coups. Une croix, oui, je le dis, une croix était préparée pour ce malheureux accablé de misères. »
 
-:::remarque Ce que le correcteur vérifie
+:::remarque Points clés
 La distinction passif / déponent (*arbitrabatur* traduit à l'actif), le passif rendu en français (« était battu », « était préparée »), et l'ablatif de moyen *virgis*.
 :::
