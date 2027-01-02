@@ -11,8 +11,8 @@ objectifs:
   - Reconnaître le genre (الغرض) et le mètre (البحر) d'un poème
 ---
 
-:::remarque À quoi ça sert au BAC ?
-L'épreuve de LLA (4 heures, coefficient 6 en LA) propose **trois sujets au choix** : التحليل (analyse d'un texte), الإنشاء (dissertation) et التلخيص (résumé et discussion). En 2026, le sujet d'analyse était une **élégie** (رثاء) d'un poète sénégalais pour l'imam El Hadji Moustapha Diop. La consigne : « حلّل القصيدة تحليلا أدبيا وافيا ».
+:::remarque Objectif du chapitre
+L'épreuve de langue et littérature arabes propose en général **trois sujets au choix** : التحليل (analyse d'un texte), الإنشاء (dissertation) et التلخيص (résumé et discussion). Ce chapitre prépare à l'analyse, dont la consigne type est « حلّل القصيدة تحليلا أدبيا وافيا ». Les exemples sont tirés d'une **élégie** (رثاء) d'un poète sénégalais pour un imam de Dakar.
 :::
 
 ## Le plan de l'analyse
@@ -27,6 +27,8 @@ L'épreuve de LLA (4 heures, coefficient 6 en LA) propose **trois sujets au choi
 | **6. التقويم والخاتمة** | jugement personnel, portée du poème |
 
 ## Les genres poétiques (الأغراض)
+
+Le **غرض** est le thème principal du poème ; un même poème peut en mêler plusieurs (un رثاء contient souvent de la حكمة).
 
 | Genre | Objet |
 | --- | --- |
@@ -46,7 +48,7 @@ L'épreuve de LLA (4 heures, coefficient 6 en LA) propose **trois sujets au choi
 
 ## Les figures (علم البيان)
 
-| Figure | Définition | Exemple tiré du sujet 2026 |
+| Figure | Définition | Exemple tiré de l'élégie |
 | --- | --- | --- |
 | **التشبيه** | comparer avec un outil (ك، كأنّ، مثل) : مشبّه + مشبّه به + أداة + وجه الشبه | « كأنّ الناس حين نعوه أسرى حيارى » : les gens, à l'annonce de la mort, sont comme des captifs égarés |
 | **الاستعارة** | comparaison dont un terme a disparu | « بنت يداه من العلياء قصرا » : la gloire est un palais qu'il a bâti (استعارة) |
@@ -58,14 +60,14 @@ L'épreuve de LLA (4 heures, coefficient 6 en LA) propose **trois sujets au choi
 | --- | --- | --- |
 | **الطباق** | deux mots opposés | الحياة / الممات ; طليق الوجه / عابسه |
 | **الجناس** | deux mots proches par le son, différents par le sens | الصلاة / الصِّلات (جناس ناقص) |
-| **المقابلة** | opposition de deux groupes de mots | — |
-| **السجع** | rime dans la prose | — |
+| **المقابلة** | opposition de deux groupes de mots | « يضحك في الرخاء ويصبر في البلاء » |
+| **السجع** | rime dans la prose | « الصبر مفتاح الفرج، والعجلة باب الحرج » |
 
 ## La métrique (العروض)
 
 Le vers classique (البيت) a deux hémistiches : **الصدر** et **العجز** ; il garde la même rime (القافية) et la même lettre de rime (الرويّ) d'un bout à l'autre.
 
-Le poème de 2026 est sur le **الوافر** : مُفاعَلَتُن مُفاعَلَتُن فَعُولُن (deux fois par vers), avec la rime en **ت** (قصيدة تائية) : الصِّلاتِ، المماتِ، النازلاتِ…
+L'élégie étudiée est sur le **الوافر** : مُفاعَلَتُن مُفاعَلَتُن فَعُولُن (deux fois par vers), avec la rime en **ت** (قصيدة تائية) : الصِّلاتِ، المماتِ، النازلاتِ…
 
 :::methode Commenter une figure, pas seulement la nommer
 Nomme la figure → cite le passage → explique ce qu'elle apporte au sens. Exemple : « في قوله "كأنّ الناس أسرى حيارى" تشبيه، شبّه الشاعر الناس عند سماع نعي الإمام بالأسرى الحائرين، ليصوّر شدّة الصدمة والحيرة التي أصابت أهل دكار ».

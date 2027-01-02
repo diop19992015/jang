@@ -14,7 +14,7 @@ Identifiez et commentez la figure dans chaque vers ou expression :
 1. « طليق الوجه عابسه إذا ما ... أحسّ الضيمَ من بعض البغاة »
 2. « بنت يداه من العلياء قصرا »
 3. « إمامٌ في الصلاة وفي الصِّلاتِ »
-4. « كان الفجر يفتح عينيه ببطء » (texte du sujet de التلخيص)
+4. « كان الفجر يفتح عينيه ببطء »
 
 ## Solution
 

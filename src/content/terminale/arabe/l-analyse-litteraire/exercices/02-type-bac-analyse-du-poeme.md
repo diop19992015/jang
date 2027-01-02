@@ -1,5 +1,5 @@
 ---
-titre: Type BAC — Analyse du poème de رثاء
+titre: Analyse d'un poème de رثاء
 difficulte: 3
 type: bac
 indices:
@@ -10,11 +10,16 @@ indices:
 
 ## Énoncé
 
-Sujet 1 de LLA 2026 : poème de رثاء sur l'imam El Hadji Moustapha Diop (onze vers). « حلّل القصيدة تحليلا أدبيا وافيا ». Rédigez le plan détaillé de l'analyse, en arabe.
+Un poète sénégalais a composé une élégie (رثاء) de onze vers, sur le mètre الوافر, à la mort d'un imam de Dakar. Voici ce que l'on sait de son contenu :
+- vers 1 à 6 : les qualités du défunt, avec notamment « إمامٌ في الصلاة وفي الصِّلاتِ »، « طليق الوجه عابسه إذا ما أحسّ الضيمَ »، « بنت يداه من العلياء قصرا » et l'image de la main tendue (بسط الكفّ) ;
+- vers 7 à 9 : l'annonce de la mort (« أتى الناعي ») et le désarroi des gens (« كأنّ الناس حين نعوه أسرى حيارى ») ;
+- vers 10 et 11 : les cercles de savoir et les hautes valeurs délaissés après sa mort.
+
+Consigne : « حلّل القصيدة تحليلا أدبيا وافيا ». Rédigez le plan détaillé de l'analyse, en arabe.
 
 ## Solution
 
-**التقديم** : هذه القصيدة من غرض الرثاء، قالها الشاعر في رثاء الحاج مصطفى جوب، الإمام الراتب لأهل دكار سابقا. وهي من الشعر العربي السنغالي الذي يحافظ على عمود الشعر التقليدي.
+**التقديم** : هذه القصيدة من غرض الرثاء، قالها شاعر سنغالي في رثاء إمام من أئمة دكار. وهي من الشعر العربي السنغالي الذي يحافظ على عمود الشعر التقليدي.
 
 **الفكرة العامة** : يرثي الشاعر الإمام ويعدّد مناقبه ويصوّر حزن الناس لفقده.
 
