@@ -47,10 +47,10 @@ $$
 :::formule Repères d’échelle
 | pH | Nature | Exemple |
 | --- | --- | --- |
-| 0 – 3 | acide fort → faible | citron, vinaigre |
+| 0 – 3 | très acide | citron, vinaigre |
 | 7 | neutre (25 °C) | eau pure |
 | 8 – 11 | basique | savon, ammoniaque |
-| 12 – 14 | basique fort | soude |
+| 12 – 14 | très basique | soude |
 
 1 unité de pH = facteur 10 en $[H^+]$.
 :::
@@ -59,20 +59,20 @@ $$
 | Indicateur | Acide | Basique | Virage |
 | --- | --- | --- | --- |
 | Rouge de méthyle | rouge | jaune | 4,2 – 6,2 |
-| Phénolphtaléine | incolore | rose | 8 – 10 |
+| Phénolphtaléine | incolore | rose | 8,2 – 10 |
 | Bleu de bromothymol | jaune | bleu | 6,0 – 7,6 |
 
-Zone de virage ≈ $pH_v \pm 1$ unité.
+Zone de virage ≈ $pK_i \pm 1$ ($pK_i$ : $pK_a$ du couple de l’indicateur).
 :::
 
 ## Méthode express
 
 1. **Tout part de $K_w$** : si on connaît $[H^+]$, alors $[OH^-] = 10^{-14}/[H^+]$.
-2. $pH = -\log[H^+]$ ; la partie entière = exposant (signé), la décimale se lit à la calculatrice.
+2. $pH = -\log[H^+]$ ; pour $[H^+] = a \times 10^{-n}$, $pH = n - \log a$.
 3. Inverse : $[H^+] = 10^{-pH}$ (touche « $10^x$ »).
 4. À partir de $pOH$ : $pH = 14 - pOH$ (25 °C).
 5. Nature : comparer $[H^+]$ à $10^{-7}$, ou pH à 7 (25 °C).
-6. Indicateur : choisir son pH de virage **autour du pH d’équivalence** du dosage, puis écrire le couple et le sens du virage.
+6. Indicateur : choisir celui dont la **zone de virage** est dans le saut de pH, autour du pH d’équivalence, puis préciser le sens du virage.
 
 :::erreur Les erreurs qui coûtent des points
 1. Oublier $[OH^-] = K_w/[H^+]$ : croire qu’une base ne contient pas de $H^+$.
@@ -89,6 +89,6 @@ Zone de virage ≈ $pH_v \pm 1$ unité.
 - **Produit ionique $K_w$** : $[H_3O^+][OH^-] = 10^{-14}$ à 25 °C.
 - **pH** : $-\log[H^+]$ ; **pOH** : $-\log[OH^-]$ ; $pH + pOH = 14$.
 - **Solution neutre** : $[H^+] = [OH^-]$ (pH 7 à 25 °C).
-- **papier indicateur / pH-mètre** : mesure du pH (±0,5 / ±0,01).
+- **Papier indicateur / pH-mètre** : mesure du pH (±0,5 / ±0,1 à ±0,01).
 - **Indicateur coloré** : couple HIn (couleur A) / In$^-$ (couleur B).
 - **Zone de virage** : intervalle de pH où l’indicateur change de couleur.

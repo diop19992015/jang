@@ -45,7 +45,7 @@ Quel indicateur choisit-on pour visualiser le point d’équivalence d’un dosa
 - [x] Phénolphtaléine (virage incolore → rose, 8 – 10)
 - [ ] Un indicateur qui vire à pH 2
 
-> Le pH de virage doit être proche du pH d’équivalence : la phénolphtaléine vire entre 8 et 10, donc dans la zone verticale de la courbe à pH 9. Le rouge de méthyle aurait déjà viré bien avant.
+> La zone de virage doit contenir le pH d’équivalence et se trouver dans le saut de pH : la phénolphtaléine vire entre 8,2 et 10. Le rouge de méthyle aurait viré bien avant l’équivalence.
 
 ## Question
 
@@ -178,3 +178,47 @@ Quel est le pOH d'une solution de pH 9 à $25\ {}^{\circ}\mathrm{C}$ ?
 - [ ] $23$
 
 > $pOH = 14 - pH$.
+
+## Question
+
+Quel est le pH d'une solution où $[H_3O^+] = 5{,}0 \times 10^{-9}\ \mathrm{mol\cdot L^{-1}}$ ($\log 5 = 0{,}7$) ?
+
+- [ ] $9{,}7$
+- [x] $8{,}3$
+- [ ] $5{,}0$
+- [ ] $-8{,}3$
+
+> $pH = 9 - \log 5 = 9 - 0{,}7 = 8{,}3$ : la solution est faiblement basique.
+
+## Question
+
+Un indicateur coloré a un $pK_i = 7{,}1$. Quelle est approximativement sa zone de virage ?
+
+- [ ] $5{,}1 - 9{,}1$
+- [x] $6{,}1 - 8{,}1$
+- [ ] $7{,}0 - 7{,}2$
+- [ ] $0 - 7{,}1$
+
+> La zone de virage s'étend environ d'une unité de part et d'autre du $pK_i$.
+
+## Question
+
+Quelle est l'équation de l'autoprotolyse de l'eau ?
+
+- [ ] $H_2O \rightarrow H_2 + \tfrac{1}{2}O_2$
+- [x] $2\,H_2O \rightleftharpoons H_3O^+ + OH^-$
+- [ ] $H_2O + H^+ \rightarrow H_3O^+$
+- [ ] $H_3O^+ + OH^- \rightarrow 2\,H_2O$
+
+> Une molécule d'eau cède un proton à une autre : la réaction est très limitée.
+
+## Question
+
+À $25\ {}^{\circ}\mathrm{C}$, une solution a $[OH^-] = 4 \times 10^{-6}\ \mathrm{mol\cdot L^{-1}}$. Que vaut $[H_3O^+]$ ?
+
+- [x] $2{,}5 \times 10^{-9}\ \mathrm{mol\cdot L^{-1}}$
+- [ ] $4 \times 10^{-8}\ \mathrm{mol\cdot L^{-1}}$
+- [ ] $2{,}5 \times 10^{-8}\ \mathrm{mol\cdot L^{-1}}$
+- [ ] $4 \times 10^{-20}\ \mathrm{mol\cdot L^{-1}}$
+
+> $[H_3O^+] = \dfrac{K_e}{[OH^-]} = \dfrac{10^{-14}}{4 \times 10^{-6}} = 2{,}5 \times 10^{-9}\ \mathrm{mol\cdot L^{-1}}$.

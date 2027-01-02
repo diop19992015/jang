@@ -82,7 +82,7 @@ Dans l'expérience de Young, $\lambda = 600\ \mathrm{nm}$, $D = 1\ \mathrm{m}$ e
 
 ## Question
 
-À quelle distance de la frange centrale se trouve la troisième frange brillante ?
+À quelle distance du centre de la frange centrale se trouve le centre de la frange brillante d'ordre $p = 3$ ?
 
 - [ ] $e$
 - [ ] $2e$
@@ -178,3 +178,47 @@ Comment varie l'interfrange si l'on éloigne l'écran des fentes ?
 - [ ] Il devient nul
 
 > $e = \lambda D / a$.
+
+## Question
+
+Dans l'expérience de Young, quelle est la différence de marche en un point $M$ d'abscisse $x$ de l'écran ?
+
+- [ ] $\delta = \dfrac{D}{a\,x}$
+- [x] $\delta = \dfrac{a\,x}{D}$
+- [ ] $\delta = a\,x\,D$
+- [ ] $\delta = \dfrac{x\,D}{a}$
+
+> Pour $D \gg a$ et $x$ petit, $\delta = d_2 - d_1 \approx ax/D$.
+
+## Question
+
+On mesure un interfrange de $1{,}5\ \mathrm{mm}$ avec $a = 0{,}8\ \mathrm{mm}$ et $D = 2\ \mathrm{m}$. Quelle est la longueur d'onde ?
+
+- [x] $600\ \mathrm{nm}$
+- [ ] $375\ \mathrm{nm}$
+- [ ] $1{,}07\ \mathrm{\mu m}$
+- [ ] $2{,}4\ \mathrm{\mu m}$
+
+> $\lambda = \dfrac{e\,a}{D} = \dfrac{1{,}5 \times 10^{-3} \times 0{,}8 \times 10^{-3}}{2} = 6 \times 10^{-7}\ \mathrm{m}$.
+
+## Question
+
+Une radiation a une longueur d'onde de $600\ \mathrm{nm}$ dans le vide. Quelle est sa longueur d'onde dans un verre d'indice $n = 1{,}5$ ?
+
+- [ ] $900\ \mathrm{nm}$
+- [x] $400\ \mathrm{nm}$
+- [ ] $600\ \mathrm{nm}$
+- [ ] $1{,}5\ \mathrm{nm}$
+
+> $\lambda = \lambda_0 / n = 600 / 1{,}5 = 400\ \mathrm{nm}$ ; la fréquence, elle, est inchangée.
+
+## Question
+
+Que devient la tache centrale de diffraction si l'on remplace la lumière rouge par une lumière bleue, avec la même fente ?
+
+- [ ] Elle s'élargit
+- [x] Elle se rétrécit
+- [ ] Elle ne change pas
+- [ ] Elle disparaît
+
+> La largeur de la tache est proportionnelle à $\lambda$, plus petite pour le bleu que pour le rouge.

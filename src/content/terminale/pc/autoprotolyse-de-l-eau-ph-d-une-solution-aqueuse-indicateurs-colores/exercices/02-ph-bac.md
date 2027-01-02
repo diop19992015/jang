@@ -40,7 +40,7 @@ Trois solutions aqueuses sont préparées :
 
 **Partie A**
 
-**1.** Le **pH** est le négatif du logarithme décimal de la concentration en ions oxonium : $pH = -\log[H_3O^+]$. C’est une grandeur logarithmique qui situe l’acidité d’une solution sur une échelle de 0 à 14.
+**1.** Le **pH** est l’opposé du logarithme décimal de la concentration molaire en ions oxonium (exprimée en mol·L$^{-1}$) : $pH = -\log[H_3O^+]$. Pour les solutions aqueuses diluées usuelles, il est compris entre 0 et 14.
 
 **2.** Le $HCl$ est un acide fort, il s’ionise totalement : $[H_3O^+] = c_A = 5{,}0 \times 10^{-3}$ mol·L$^{-1}$.
 
@@ -74,7 +74,7 @@ $$
 K_w = [H_3O^+][OH^-] = 1{,}0 \times 10^{-14}\ (\text{mol·L}^{-1})^2 \quad (25\ ^\circ C)
 $$
 
-L’eau étant un solide purifiant, elle n’apparaît pas dans l’expression du produit ionique.
+L’eau étant le solvant, elle n’apparaît pas dans l’expression du produit ionique.
 
 **6.** Solution A :
 $$
@@ -114,7 +114,7 @@ $$
 
 Le pH de l’eau pure à 100 °C est donc d’environ **6,1**, inférieur à 7 : l’eau est pourtant **neutre** puisque $[H_3O^+] = [OH^-]$ — c’est bien la preuve que « neutre » signifie concentrations égales et non pH = 7 absolument.
 
-:::methode Ce que le correcteur attend
+:::methode Points clés
 - La définition exacte du pH et l’usage du log ($\log 5 = 0{,}7$, $\log 2 = 0{,}3$).
 - $pH(\text{A}) = 2{,}3$, $pH(\text{B}) = 11{,}3$ avec les conversions complètes.
 - $[OH^-]_A = 2{,}0 \times 10^{-12}$, $[H_3O^+]_B = 5{,}0 \times 10^{-12}$ mol·L$^{-1}$.

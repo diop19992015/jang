@@ -65,7 +65,7 @@ Le bleu de bromothymol est **jaune en milieu acide** (pH < 6,0), **bleu en milie
 
 **5. Présence simultanée des ions.**
 
-L’eau s’ionise spontanément selon la réaction d’**autoprotolyse** : $2H_2O \rightleftharpoons H_3O^+ + OH^-$. L’équilibre, très déplacé vers la gauche, ne produit que $10^{-7}$ mol·L$^{-1}$ de chaque ion — mais il en produit **toujours une quantité égale** : chaque molécule d’eau qui donne un proton en laisse un à une autre. C’est pourquoi $[H^+] = [OH^-] = 10^{-7}$ mol·L$^{-1}$ dans l’eau pure, et pourquoi toute solution aqueuse contient les deux types d’ions, dans le rapport fixé par $K_w$.
+L’eau s’ionise spontanément selon la réaction d’**autoprotolyse** : $2H_2O \rightleftharpoons H_3O^+ + OH^-$. L’équilibre, très déplacé vers la gauche, ne produit que $10^{-7}$ mol·L$^{-1}$ de chaque ion — mais il en produit **toujours autant de chaque sorte** : chaque molécule d’eau qui cède un proton (et devient $OH^-$) le donne à une autre molécule d’eau (qui devient $H_3O^+$). C’est pourquoi $[H^+] = [OH^-] = 10^{-7}$ mol·L$^{-1}$ dans l’eau pure, et pourquoi toute solution aqueuse contient les deux types d’ions, dans le rapport fixé par $K_w$.
 
 :::remarque Contrôle
 Les pH calculés (2,0 / 10,0 / 11,0 / 7,0) sont tous dans l’intervalle $[0; 14]$ et les concentrations complémentaires sont cohérentes avec $K_w$. Résultats vérifiés.

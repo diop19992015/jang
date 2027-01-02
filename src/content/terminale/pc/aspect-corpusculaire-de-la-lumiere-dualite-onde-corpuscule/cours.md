@@ -15,7 +15,7 @@ source: https://samacours.com/programmes/terminale/sciences
 ---
 
 :::remarque À quoi ça sert au BAC ?
-Ce chapitre ouvre la physique moderne : il faut comprendre l’**effet photoélectrique** (existence d’un seuil), savoir utiliser la relation d’Einstein $E_c^{\max} = h\nu - W_0$ et expliquer la **dualité onde-corpuscule**. L’idée clé à savoir rédiger : « l’intensité fixe le nombre de photons, la fréquence fixe l’énergie de chaque photon ». Les cellules photovoltaïques et les capteurs de lumière en sont des applications.
+Ce chapitre ouvre la physique moderne : il faut comprendre l’**effet photoélectrique** (existence d’un seuil), savoir utiliser la relation d’Einstein $E_c^{\max} = h\nu - W$ et expliquer la **dualité onde-corpuscule**. L’idée clé à savoir rédiger : « l’intensité fixe le nombre de photons, la fréquence fixe l’énergie de chaque photon ». Les cellules photovoltaïques et les capteurs de lumière en sont des applications.
 
 :::
 

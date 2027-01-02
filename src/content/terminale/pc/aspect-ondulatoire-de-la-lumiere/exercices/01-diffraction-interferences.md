@@ -22,7 +22,7 @@ Un laser vert éclaire une fente unique de largeur $a = 0{,}20$ mm.
 
 **Partie B — Interférences de Young**
 
-Les mêmes fentes de Young ont un écartement $a = 0{,}50$ mm et l’écran est à $D = 2{,}5$ m.
+On éclaire avec le même laser deux fentes de Young d’écartement $a = 0{,}50$ mm ; l’écran est à $D = 2{,}5$ m.
 
 4. Calculer l’interfrange $e$ de la figure.
 5. Calculer la distance à laquelle se trouve la frange claire d’ordre $p = 3$.
@@ -50,7 +50,7 @@ $$
 i \approx 2{,}5 \times 10^{-3}\ \text{rad} = 2{,}5 \times 10^{-3} \times \frac{180}{3{,}14} = 0{,}14°
 $$
 
-L’angle d’ouverture de la tache centrale est d’environ **0,14°**.
+Le demi-angle de la tache centrale est d’environ **0,14°** (la tache entière est vue sous 0,29°).
 
 **3. Fente cinq fois plus étroite.**
 

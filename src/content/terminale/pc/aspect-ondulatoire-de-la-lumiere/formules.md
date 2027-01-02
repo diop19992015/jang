@@ -9,9 +9,9 @@ $$
 | --- | --- | --- |
 | Largeur de la fente | $a$ | m |
 | Longueur d’onde | $\lambda$ | m |
-| Angle d’ouverture | $i$ | rad |
+| Demi-angle de la tache centrale | $i$ | rad |
 
-Petit angle : $i \approx \lambda/a$ (radians). Deux points ne sont résolus que si leur écart dépasse environ $i$.
+Petit angle : $i \approx \lambda/a$ (radians). Largeur de la tache centrale sur un écran à la distance $D$ : $L \approx 2\lambda D/a$.
 :::
 
 :::formule Dépendances
@@ -21,7 +21,7 @@ $$
 
 | Situation | Diffraction |
 | --- | --- |
-| $a = \lambda$ | très importante ($i \approx 60°$) |
+| $a = \lambda$ | très importante ($\sin i = 1$ : la lumière s’étale dans tout le demi-espace) |
 | $a = 100\lambda$ | faible ($i \approx 0{,}6°$) |
 | $a \gg \lambda$ | négligeable (optique géométrique) |
 :::
@@ -53,7 +53,7 @@ $$
 \boxed{\delta = (2p+1)\,\frac{\lambda}{2} \ (\text{frange sombre})}
 $$
 
-$p = 0, 1, 2, \dots$ ; pour les fentes de Young, $\delta = a\sin i$.
+$p$ entier ; pour les fentes de Young, $\delta \approx ax/D$.
 :::
 
 :::formule Interfrange de Young
@@ -72,6 +72,8 @@ $$
 $$
 x_{p} = p \times e \qquad (p = 0 \text{ au centre})
 $$
+
+Franges sombres : $x = \left(p + \tfrac{1}{2}\right)e$.
 
 Écart entre deux franges d’ordres $p_1$ et $p_2$ :
 $$
@@ -102,8 +104,8 @@ Résultat : frange centrale **blanche**, franges suivantes **colorées** (spectr
 :::formule Tableau comparatif
 | | Diffraction | Interférences |
 | --- | --- | --- |
-| Nombre d’ondes en jeu | 1 (découpée) | 2 (sources distinctes) |
-| Condition | $a \sim \lambda$ | cohérence |
+| Nombre d’ondes en jeu | 1 | 2, cohérentes, issues d’une même source |
+| Condition | ouverture petite | cohérence |
 | Formule | $\sin i = \lambda/a$ | $e = \lambda D/a$ |
 | Figure | tache centrale | franges régulières |
 :::

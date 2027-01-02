@@ -10,7 +10,7 @@ indices:
 
 ## Énoncé
 
-On donne : $\lambda = 6{,}0 \times 10^{-7}$ m (rouge), $v_{\text{lumière}} = 3{,}0 \times 10^{8}$ m·s$^{-1}$.
+On donne : $\lambda = 6{,}0 \times 10^{-7}$ m (rouge), $c = 3{,}0 \times 10^{8}$ m·s$^{-1}$, $h = 6{,}63 \times 10^{-34}$ J·s.
 
 **Partie A — Diffraction (4 points)**
 
@@ -83,9 +83,9 @@ E = h\,\nu
 E_c^{\max} = h\,\nu - W
 $$
 
-La lumière est donc **dualitaire** : onde dans les phénomènes de propagation (diffraction, interférences), corpuscule lors des échanges avec la matière.
+C’est la **dualité onde-corpuscule** : la lumière se comporte comme une onde dans les phénomènes de propagation (diffraction, interférences), comme un ensemble de photons lors des échanges d’énergie avec la matière.
 
-:::methode Ce que le correcteur attend
+:::methode Points clés
 - $i = \lambda/a$ en radians, la largeur $2iD$ avec unité.
 - La justification de la perte de diffraction pour une fente large.
 - $e$ et la position de la frange sombre ($\frac{5}{2}e$) avec les unités.

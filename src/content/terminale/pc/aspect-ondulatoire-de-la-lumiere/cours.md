@@ -14,20 +14,20 @@ source: https://samacours.com/programmes/terminale/sciences
 ---
 
 :::remarque À quoi ça sert au BAC ?
-Pour la série **L**, ce chapitre regroupe les deux preuves majeures de la nature ondulatoire de la lumière : la **diffraction** (la lumière contourne les obstacles) et les **interférences** (elle produit des franges claires et sombres). Le BAC y pose des calculs d’angle de diffraction ($\sin i = \lambda/a$), l’exploitation d’une figure de Young ($e = \lambda D/a$) et des questions de rédaction sur la nature de la lumière. C’est aussi le chapitre de l’optique instrumentale : lunettes, microscopes et télescopes sont limités par la diffraction.
+Ce chapitre présente les deux preuves majeures de la nature ondulatoire de la lumière : la **diffraction** (la lumière s’étale après une ouverture ou un obstacle) et les **interférences** (elle produit des franges claires et sombres). On y calcule un angle de diffraction ($\sin i = \lambda/a$), un interfrange de Young ($e = \lambda D/a$), et l’on explique la nature de la lumière. La diffraction limite aussi la finesse des images des instruments d’optique.
 
 :::
 
 ## La diffraction
 
 :::definition Diffraction
-La **diffraction** est la capacité d’une onde à **contourner les bords** d’un obstacle ou à s’étaler après le passage par une ouverture étroite. Elle se manifeste quand la taille de l’ouverture est du même ordre que la longueur d’onde.
+La **diffraction** est la capacité d’une onde à **contourner les bords** d’un obstacle ou à s’étaler après le passage par une ouverture étroite. Elle est d’autant plus marquée que l’ouverture est petite ; elle devient négligeable quand l’ouverture est très grande devant la longueur d’onde. Toutes les ondes se diffractent (ondes à la surface de l’eau, son, lumière).
 
 Contrairement à ce que prédirait la lumière corpusculaire en ligne droite, l’ombre d’un objet fin n’est pas nette : la lumière « déborde » dans la zone d’ombre.
 :::
 
 :::formule Diffraction par une fente unique
-La tache centrale du faisceau diffracté s’ouvre selon l’angle :
+Sur l’écran, on observe une tache centrale large et brillante, entourée de taches plus petites et moins lumineuses, dans la direction perpendiculaire à la fente. Le demi-angle $i$ de la tache centrale (angle entre son centre et la première extinction) vérifie :
 
 $$
 \boxed{\sin i = \frac{\lambda}{a}}
@@ -37,9 +37,9 @@ $$
 | --- | --- | --- |
 | Longueur d’onde | $\lambda$ | m |
 | Largeur de la fente | $a$ | m |
-| Angle d’ouverture | $i$ | rad |
+| Demi-angle de la tache centrale | $i$ | rad |
 
-Pour un petit angle : $i \approx \lambda/a$ (en radians).
+Pour un petit angle : $i \approx \lambda/a$ (en radians). Sur un écran à la distance $D$, la tache centrale a pour largeur $L = 2\,D\tan i \approx \dfrac{2\lambda D}{a}$.
 :::
 
 :::formule Règles de variation de la diffraction
@@ -53,7 +53,7 @@ $$
 | Longueur d’onde plus grande ($\lambda \uparrow$) | tache plus **large** |
 | Lumière visible ($\lambda \sim 500$ nm) sur une fente de 1 mm | diffraction très faible (quasi géométrique) |
 
-La diffraction est sensible seulement si $a$ est proche de $\lambda$.
+La diffraction est nette pour des fentes de quelques centièmes à quelques dixièmes de millimètre ; elle devient négligeable quand $a \gg \lambda$ (optique géométrique).
 :::
 
 :::exemple Angle de diffraction
@@ -68,16 +68,16 @@ Tache centrale de $0{,}58°$ d’ouverture, donc d’environ 2 cm sur un écran 
 :::erreur Les erreurs qui coûtent des points
 1. Écrire $i = \lambda a$ au lieu de $\sin i = \lambda/a$.
 2. Oublier les conversions nm ($10^{-9}$) et mm ($10^{-3}$).
-3. Croire que la diffraction est toujours visible : elle demande $a \sim \lambda$.
-4. Inverser les effets : c’est la fente **plus étroite** qui diffuse **plus**.
+3. Croire que la diffraction est toujours visible : elle devient négligeable quand $a \gg \lambda$.
+4. Inverser les effets : c’est la fente **plus étroite** qui diffracte **plus**.
 :::
 
 :::remarque Rôle de la diffraction en optique
-Tout instrument limité par la diffraction a une **pouvoir de résolution** limité : deux points ne sont distinguables que si leur écart angulaire dépasse $\approx \lambda/a$. C’est la raison pour laquelle les microscopes électroniques (électrons de très faible $\lambda$) surpassent les microscopes optiques, et pourquoi les grands télescopes ont des miroirs de plusieurs mètres.
+Tout instrument d’optique a un **pouvoir de résolution** limité par la diffraction : deux points ne sont distinguables que si leur écart angulaire dépasse $\approx \lambda/a$. C’est la raison pour laquelle les microscopes électroniques (électrons de très faible $\lambda$) surpassent les microscopes optiques, et pourquoi les grands télescopes ont des miroirs de plusieurs mètres.
 :::
 
-:::remarque Au Sénégal
-L’observatoire astronomique et les antennes de télécommunication doivent tenir compte de la diffraction : elle limite la résolution des images et le faisceau des antennes. Les interféromètres radiogalactiques utilisent d’ailleurs le principe des interférences pour atteindre des résolutions qu’aucune seule antenne ne permet.
+:::remarque Lumière dans un milieu transparent
+Dans un milieu d’indice $n$, la lumière se propage à la vitesse $v = c/n$ ; sa **fréquence** $\nu$ ne change pas, donc sa longueur d’onde devient $\lambda = \lambda_0/n$ ($\lambda_0$ : longueur d’onde dans le vide). La lumière visible s’étend environ de 400 nm (violet) à 800 nm (rouge) dans le vide.
 :::
 
 ## Interférences lumineuses
@@ -100,12 +100,17 @@ $\delta = 0$ au centre : la frange centrale est toujours claire.
 :::
 
 :::formule Expérience de Young
-Deux fentes rapprochées d’écartement $a$, écran à distance $D$ :
+Deux fentes fines $F_1$ et $F_2$, d’écartement $a$, éclairées par une même source ; écran à la distance $D \gg a$. En un point $M$ d’abscisse $x$ (origine au centre de l’écran) :
+$$
+\delta = d_2 - d_1 \approx \frac{a\,x}{D}
+$$
+
+Franges claires en $x = p\,\dfrac{\lambda D}{a}$, franges sombres en $x = \left(p + \dfrac{1}{2}\right)\dfrac{\lambda D}{a}$, avec $p$ entier. D’où l’**interfrange** (distance entre deux franges claires, ou deux franges sombres, consécutives) :
 $$
 \boxed{e = \frac{\lambda\,D}{a}}
 $$
 
-$e$ : distance entre deux franges claires consécutives (interfrange).
+Les franges sont rectilignes, parallèles aux fentes et équidistantes.
 
 Exemple : $\lambda = 500$ nm, $D = 2$ m, $a = 0{,}5$ mm :
 $$
@@ -122,11 +127,11 @@ $$
 :::
 
 :::remarque Cohérence : la condition indispensable
-Les interférences ne se voient qu’avec deux sources **cohérentes** (même fréquence, rapport de phase constant), obtenues en **découpant une même onde** (fentes de Young). Deux lampes ordinaires ont des phases qui bougent trop vite : les franges disparaissent dans la confusion.
+Les interférences ne se voient qu’avec deux sources **cohérentes** (même fréquence, déphasage constant), obtenues à partir d’une **même source** (fentes de Young éclairées par une seule source). Deux lampes ordinaires distinctes ne sont pas cohérentes : aucune frange n’est observable.
 :::
 
 :::piege « La lumière blanche ne produit pas de franges »
-Faux : elle en produit, mais **colorées**. Chaque longueur d’onde a son interfrange ($e \propto \lambda$) : la frange centrale est blanche (toutes les $\lambda$ s’y renforcent), les suivantes montrent un dégradé rouge-violet.
+Faux : elle en produit quelques-unes, mais **irisées**. Chaque longueur d’onde a son interfrange ($e \propto \lambda$) : la frange centrale est blanche (toutes les $\lambda$ s’y renforcent), les suivantes sont colorées (violet côté centre, rouge côté extérieur), puis les couleurs se mélangent et l’on retrouve un éclairement blanc (« blanc d’ordre supérieur »).
 :::
 
 ## Diffraction et interférences : les distinguer
@@ -134,22 +139,23 @@ Faux : elle en produit, mais **colorées**. Chaque longueur d’onde a son inter
 :::formule Comparatif
 | | Diffraction | Interférences |
 | --- | --- | --- |
-| Origine | une même onde, plusieurs parties | deux ondes distinctes (ou deux fentes) |
+| Origine | une onde et une ouverture (ou un obstacle) | deux ondes cohérentes issues d’une même source |
 | Dispositif | une fente / un obstacle | deux fentes, miroirs, film mince |
 | Figure | tache centrale large, réduite ensuite | franges régulières clair-sombre |
-| Condition | $a \sim \lambda$ | cohérence des sources |
+| Condition | ouverture petite (pas $a \gg \lambda$) | cohérence des sources |
 | Formule clé | $\sin i = \lambda/a$ | $e = \lambda D/a$ |
 :::
 
 :::formule Ce que tout cela prouve
-Ces deux phénomènes, impossible à expliquer par des corpuscules en ligne droite, établissent l’**aspect ondulatoire de la lumière**. Combinés à l’effet photoélectrique (aspect corpusculaire), ils conduisent à la **dualité onde-corpuscule**, concept central de la physique moderne.
+Ces deux phénomènes, impossibles à expliquer par des corpuscules se déplaçant en ligne droite, établissent l’**aspect ondulatoire de la lumière**. Combinés à l’effet photoélectrique (aspect corpusculaire), ils conduisent à la **dualité onde-corpuscule**, concept central de la physique moderne.
 :::
 
 ## Ce qu’il faut retenir
 
-- Diffraction : la lumière contourne les obstacles, visible si $a \sim \lambda$ ; $\sin i = \lambda/a$.
+- Diffraction : la lumière s’étale après une ouverture ; $\sin i = \lambda/a$, largeur de la tache centrale $\approx 2\lambda D/a$ ; négligeable si $a \gg \lambda$.
 - Plus la fente est étroite et plus $\lambda$ est grande, plus la diffraction est importante.
 - Interférences : deux ondes cohérentes ; clair si $\delta = p\lambda$, sombre si $\delta = (2p+1)\lambda/2$.
-- Young : $e = \lambda D/a$ ; frange centrale toujours claire ; $e \propto \lambda$, $e \propto D$, $e \propto 1/a$.
+- Young : $\delta = ax/D$ ; $e = \lambda D/a$ ; frange centrale toujours claire ; $e \propto \lambda$, $e \propto D$, $e \propto 1/a$.
+- Dans un milieu d’indice $n$ : $v = c/n$, $\lambda = \lambda_0/n$, la fréquence est inchangée.
 - Cohérence indispensable ; lumière blanche → franges colorées.
 - Diffraction et interférences = preuves de l’aspect ondulatoire, en complément de l’effet photoélectrique.

@@ -58,11 +58,11 @@ $$
 :::formule Échelle et logarithmes
 | pH | $[H^+]$ (mol·L$^{-1}$) | Nature |
 | --- | --- | --- |
-| 1 | $10^{-1}$ | acide fort |
+| 1 | $10^{-1}$ | très acide |
 | 3 | $10^{-3}$ | acide |
 | 7 | $10^{-7}$ | neutre (25 °C) |
 | 11 | $10^{-11}$ | basique |
-| 14 | $10^{-14}$ | basique fort |
+| 14 | $10^{-14}$ | très basique |
 
 - 1 unité de pH = facteur **10** en concentration.
 - $-\log(2 \times 10^{-3}) = 3 - \log 2 = 2{,}7$ (car $\log 2 = 0{,}3$).
@@ -87,9 +87,9 @@ $$
 | --- | --- | --- |
 | Papier universel | coloration comparée à l’échelle | ± 0,5 unité |
 | Papier au tournesol | rouge → bleu (virage ~7) | qualitative |
-| pH-mètre | électrode de verre, $E \propto pH$ | ± 0,01 unité |
+| pH-mètre (étalonné) | sonde dont la tension est une fonction affine du pH | ± 0,1 à ± 0,01 unité |
 
-Protocole : goutte d’échantillon sur le papier, comparaison dans les 30 s.
+Protocole : goutte d’échantillon sur le papier, comparaison avec l’échelle de teintes.
 :::
 
 ## Indicateurs colorés
@@ -101,29 +101,29 @@ $$
 
 - **HIn** : forme acide → couleur A.
 - **In$^-$** : forme basique → couleur B.
-- **Zone de virage** : $[pH_v - 1\ ;\ pH_v + 1]$ environ.
+- **Zone de virage** : $[pK_i - 1\ ;\ pK_i + 1]$ environ ($pK_i$ : $pK_a$ du couple de l’indicateur).
 :::
 
 :::formule Tableau des indicateurs
-| Indicateur | Couleur acide | Couleur basique | $pH_v$ |
+| Indicateur | Couleur acide | Couleur basique | Zone de virage |
 | --- | --- | --- | --- |
 | Orange de méthyle (hélianthine) | rouge | jaune | 3,1 – 4,4 |
 | Rouge de méthyle | rouge | jaune | 4,2 – 6,2 |
 | Tournesol | rouge | bleu | 5 – 8 |
 | Bleu de bromothymol | jaune | bleu | 6,0 – 7,6 |
-| Phénolphtaléine | incolore | rose | 8 – 10 |
-| Vert de brome | jaune | bleu | 4,0 – 5,6 |
+| Phénolphtaléine | incolore | rose | 8,2 – 10 |
+| Vert de bromocrésol | jaune | bleu | 3,8 – 5,4 |
 
-Exemple : virage d’un dosage à pH 8,3 → **phénolphtaléine** (virage incolore → rose à 8 – 10).
+Exemple : équivalence d’un dosage à pH 8,7 → **phénolphtaléine** (virage incolore → rose entre 8,2 et 10).
 :::
 
 :::remarque Indicateurs naturels
-Jus de chou rouge (rouge en acide / bleu en base), curcumine (jaune → rouge, virage ≈ 7,4 – 8,6), betterave, bougainvillier : utilisables pour une mesure qualitative du pH (expériences scolaires au Sénégal).
+Jus de chou rouge (rouge en acide, vert puis jaune en milieu basique), curcumine (jaune → rouge, virage ≈ 7,4 – 8,6), bougainvillier, hibiscus : utilisables pour une estimation qualitative du pH.
 :::
 
 :::remarque Choix de l’indicateur pour un dosage
 L’indicateur convient si sa **zone de virage** est comprise dans la portion **verticale** de la courbe de dosage :
-- acide fort / base forte : équivalence pH 7 → bleu de bromothymol ou tournesol ;
+- acide fort / base forte : équivalence pH 7 → bleu de bromothymol ;
 - base faible / acide fort : équivalence acide (pH ≈ 5) → rouge de méthyle ;
 - acide faible / base forte : équivalence basique (pH ≈ 9) → phénolphtaléine.
 :::
