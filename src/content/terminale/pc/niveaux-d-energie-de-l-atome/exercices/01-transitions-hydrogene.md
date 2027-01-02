@@ -57,7 +57,7 @@ $$
 \lambda = \frac{1240}{\Delta E\ (\text{eV})} = \frac{1240}{1{,}89} = 656\ \text{nm}
 $$
 
-656 nm appartient au **spectre visible** (rouge) : c’est la raie $H_\alpha$ de la série de Balmer, très visible dans les nébulosités.
+656 nm appartient au **spectre visible** (rouge) : c’est la raie $H_\alpha$ de la série de Balmer, qui donne leur couleur rouge à de nombreuses nébuleuses.
 
 **5. Absorption $n = 1 \to n = 4$.**
 
@@ -65,13 +65,13 @@ $$
 \Delta E = E_4 - E_1, \qquad E_4 = -\frac{13{,}6}{16} = -0{,}85\ \text{eV}
 $$
 $$
-\Delta E = -0{,}85 - (-13{,}6) = 12{,}8\ \text{eV}
+\Delta E = -0{,}85 - (-13{,}6) = 12{,}75\ \text{eV} \approx 12{,}8\ \text{eV}
 $$
 $$
-\lambda = \frac{1240}{12{,}8} = 97\ \text{nm}
+\lambda = \frac{1240}{12{,}75} = 97{,}3\ \text{nm}
 $$
 
-Le photon absorbé a 12,8 eV et une longueur d’onde de 97 nm : il appartient à l’**ultraviolet** (série de Lyman). L’atome passe alors dans un état excité.
+Le photon absorbé a 12,75 eV et une longueur d’onde de 97 nm : il appartient à l’**ultraviolet** (raie de la série de Lyman). L’atome passe alors dans l’état excité $n = 4$.
 
 :::remarque Contrôle
 La transition $1 \to 4$ exige bien plus d’énergie que $3 \to 2$ (12,8 contre 1,89 eV) : elle produit donc un photon de longueur d’onde beaucoup plus courte (UV plutôt que rouge). Les résultats sont cohérents.

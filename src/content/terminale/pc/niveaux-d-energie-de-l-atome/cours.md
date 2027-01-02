@@ -14,18 +14,18 @@ partie: Physique — Phénomènes corpusculaires
 source: https://samacours.com/programmes/terminale/sciences
 ---
 
-:::remarque À quoi ça sert au BAC ?
-Ce chapitre est le second pilier de la physique moderne : **spectres, niveaux d’énergie, sauts quantiques**. Le BAC y pose des calculs de transitions ($h\nu = E_p - E_q$), des questions sur la forme des spectres (raies vs continuum) et l’interprétation de la série de Balmer. Trois formules suffisent : $\Delta E = h\nu = hc/\lambda$, $E_n = -13{,}6/n^2$ eV, et la condition $E_p > E_q$ pour l’émission.
-
+:::remarque Objectif du chapitre
+Les spectres de raies des gaz montrent que l’énergie d’un atome ne peut prendre que certaines valeurs : elle est **quantifiée**. On étudie les niveaux d’énergie, les transitions avec émission ou absorption d’un photon ($h\nu = E_p - E_q$), les différents types de spectres, puis l’atome d’hydrogène ($E_n = -13{,}6/n^2$ eV) et ses séries de raies (Lyman, Balmer, Paschen).
 :::
 
 ## Quantification de l’énergie
 
 :::definition Niveaux d’énergie
-Un électron en orbitale autour du noyau ne peut prendre que certaines valeurs d’énergie discrètes : l’énergie de l’atome est **quantifiée**. On dit que l’atome se trouve sur un **niveau d’énergie** noté $E_n$ (état stationnaire).
+L’énergie d’un atome ne peut prendre que certaines valeurs discrètes : elle est **quantifiée**. Chaque valeur permise correspond à un **niveau d’énergie** $E_n$ (état stationnaire), repéré par un nombre entier $n$. On représente ces niveaux sur un **diagramme énergétique** (axe vertical des énergies, un trait horizontal par niveau).
 
-- État **fondamental** : niveau le plus bas ($n = 1$), le plus stable.
-- États **excités** : niveaux supérieurs ($n = 2, 3, \dots$), transitoires.
+- État **fondamental** : niveau le plus bas ($n = 1$), le plus stable ; c’est l’état de l’atome au repos.
+- États **excités** : niveaux supérieurs ($n = 2, 3, \dots$) ; l’atome ne s’y maintient qu’un temps très court et se **désexcite** spontanément vers des niveaux plus bas en émettant de la lumière.
+- État **ionisé** : l’électron est arraché ; par convention, son énergie est prise nulle ($E_\infty = 0$), d’où des niveaux d’énergie négatifs.
 :::
 
 :::formule Saut quantique
@@ -37,8 +37,14 @@ $$
 
 | Cas | Condition | Phénomène |
 | --- | --- | --- |
-| Émission | $E_p > E_q$ (atome passe d’un niveau haut à un niveau bas) | photon **émis** |
-| Absorption | $E_p > E_q$ (atome passe d’un niveau bas à un niveau haut) | photon **absorbé** |
+| Émission | l’atome passe du niveau haut $E_p$ au niveau bas $E_q$ | photon **émis** |
+| Absorption | l’atome passe du niveau bas $E_q$ au niveau haut $E_p$ | photon **absorbé** |
+
+Un photon n’est absorbé que si son énergie est **exactement** égale à l’écart entre deux niveaux (ou s’il suffit à ioniser l’atome : l’excédent devient alors de l’énergie cinétique de l’électron arraché).
+:::
+
+:::remarque Excitation par choc
+Un atome peut aussi être excité par collision avec un électron (décharge électrique dans un tube à gaz). Contrairement au photon, l’électron incident peut céder **une partie** seulement de son énergie : il suffit que son énergie cinétique soit au moins égale à l’écart des niveaux.
 :::
 
 :::formule Calcul de la longueur d’onde
@@ -55,7 +61,7 @@ $$
 :::erreur Les erreurs qui coûtent des points
 1. Émettre un photon quand l’atome **absorbe** (sens de la transition inversé).
 2. Oublier que l’énergie du photon doit être **exactement** égale à l’écart : un photon d’énergie intermédiaire n’est pas absorbé.
-3. Confondre $h\nu$ (énergie) et $p = h/\lambda$ (moment cinétique).
+3. Confondre $h\nu$ (énergie du photon) et $p = h/\lambda$ (quantité de mouvement du photon).
 4. Utiliser $E = 1240/\lambda$ avec $\lambda$ en mètres : c’est en **nm** pour le résultat en eV.
 :::
 
@@ -67,8 +73,10 @@ Le **spectre** d’une lumière est la décomposition de celle-ci en ses longueu
 | Type de spectre | Aspect | Source |
 | --- | --- | --- |
 | **Continu** | toutes les couleurs, sans interruption | corps chaud (filament, Soleil) |
-| **D’émission** | fond noir + raies lumineuses colorées | gaz excité par décharge |
-| **D’absorption** | spectre continu traversant + raies sombres | lumière blanche traversant un gaz froid |
+| **D’émission** | fond noir + raies lumineuses colorées | gaz sous faible pression excité (décharge électrique, flamme) |
+| **D’absorption** | spectre continu traversé de raies sombres | lumière blanche ayant traversé un gaz froid |
+
+Le spectre continu d’un corps chaud (solide, liquide ou gaz dense) ne dépend que de sa **température** : plus il est chaud, plus il s’enrichit en violet. Les spectres de raies, eux, dépendent de la **nature** des atomes.
 :::
 
 :::formule Lien entre les spectres
@@ -87,7 +95,7 @@ Les **raies d’absorption** d’un gaz occupent exactement les **mêmes positio
 :::
 
 :::remarque Spectroscopie et identification
-C’est le principe d’analyse spectrale : on identifie la composition d’une étoile ou d’un échantillon en comparant ses raies à celles des éléments connus. Chaque élément possède un spectre qui lui est propre — l’analyse spectrale est utilisée en géologie et en environnement au Sénégal pour doser les métaux dans les sols et les eaux.
+C’est le principe de l’analyse spectrale : on identifie la composition d’une étoile ou d’un échantillon en comparant ses raies à celles des éléments connus. Chaque élément possède un spectre qui lui est propre ; l’analyse spectrale sert aussi à doser les métaux dans les sols et les eaux. Les raies sombres du spectre solaire (raies de Fraunhofer) révèlent ainsi les éléments de l’atmosphère du Soleil.
 :::
 
 ## L’atome d’hydrogène
@@ -107,7 +115,7 @@ $$
 | 4 | $-0{,}85$ | |
 | $\infty$ | $0$ | ionisation |
 
-L’énergie augmente avec $n$ (elle est négative : l’électron est **lié**). L’ionisation correspond à $n = \infty$ : il faut fournir 13,6 eV pour arracher l’électron.
+L’énergie augmente avec $n$ (elle est négative : l’électron est **lié**) et les niveaux se resserrent quand $n$ augmente. L’ionisation correspond à $n = \infty$ : il faut fournir 13,6 eV à l’atome pris dans son état fondamental pour arracher l’électron ; c’est son **énergie d’ionisation**.
 :::
 
 :::formule Séries spectrales de l’hydrogène
@@ -119,7 +127,13 @@ Les séries correspondent à des transitions se terminant sur un même niveau :
 | **Balmer** | $p \to 2$ ($p \geq 3$) | visible |
 | **Paschen** | $p \to 3$ | infrarouge |
 
-Raies de Balmer visibles : $H_\alpha$ (3→2) : 656 nm rouge ; $H_\beta$ (4→2) : 486 nm bleu ; $H_\gamma$ (5→2) : 434 nm violet.
+Raies de Balmer visibles : $H_\alpha$ (3→2) : 656 nm rouge ; $H_\beta$ (4→2) : 486 nm bleu-vert ; $H_\gamma$ (5→2) : 434 nm bleu-violet ; $H_\delta$ (6→2) : 410 nm violet.
+
+Pour une transition $p \to q$, on peut écrire directement
+$$
+\frac{1}{\lambda} = R_H\left(\frac{1}{q^{2}} - \frac{1}{p^{2}}\right), \qquad R_H = \frac{13{,}6\ \text{eV}}{hc} \approx 1{,}10 \times 10^{7}\ \text{m}^{-1}
+$$
+($R_H$ est la constante de Rydberg).
 :::
 
 :::exemple Calcul de transition
@@ -128,7 +142,7 @@ $$
 E_4 - E_2 = -0{,}85 - (-3{,}40) = 2{,}55\ \text{eV}
 $$
 $$
-\lambda = \frac{1240}{2{,}55} = 486\ \text{nm} \quad (\text{raie } H_\beta, \text{ bleu})
+\lambda = \frac{1240}{2{,}55} = 486\ \text{nm} \quad (\text{raie } H_\beta, \text{ bleu-vert})
 $$
 :::
 
@@ -150,7 +164,8 @@ Selon le modèle de Bohr, l’électron ne rayonne pas sur une orbite stationnai
 ## Ce qu’il faut retenir
 
 - Énergie **quantifiée** : états stationnaires $E_n$, état fondamental $n = 1$, états excités.
-- Transition : $h\nu = E_p - E_q = hc/\lambda$ ; émission si $E_p > E_q$ et l’atome redescend, absorption s’il monte.
+- Transition : $h\nu = E_p - E_q = hc/\lambda$ ; émission quand l’atome redescend, absorption quand il monte ; un photon n’est absorbé que si son énergie correspond exactement à une transition (ou s’il ionise l’atome).
+- Un électron incident peut, lui, céder une partie seulement de son énergie.
 - Spectres : continu (corps chaud), d’émission (raies claires sur fond noir), d’absorption (raies sombres sur continuum) ; mêmes raies pour un même élément.
 - Hydrogène : $E_n = -13{,}6/n^2$ eV ; ionisation 13,6 eV.
 - Séries : Lyman (UV, $p \to 1$), Balmer (visible, $p \to 2$), Paschen (IR, $p \to 3$).

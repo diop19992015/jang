@@ -51,7 +51,7 @@ $$
 
 Le photon émis a une énergie de **2,86 eV** et une longueur d’onde de **434 nm**.
 
-**3.** 434 nm se situe entre 400 et 700 nm : c’est une lumière **visible**, de couleur **violet** (raie $H_\gamma$ de la série de Balmer).
+**3.** 434 nm se situe entre 400 et 700 nm : c’est une lumière **visible**, bleu-violet (raie $H_\gamma$ de la série de Balmer).
 
 **4.** Ionisation depuis $n = 2$ :
 $$
@@ -64,9 +64,9 @@ Il faut **3,40 eV** seulement (contre 13,6 eV depuis le fondamental) : l’atome
 
 **5.** Le **spectre d’émission** d’un gaz excité présente des **raies lumineuses** de couleurs précises sur un fond noir : chaque raie correspond à un photon émis lors d’une transition d’un état excité vers un état plus bas. Le **spectre d’absorption** présente l’inverse : un spectre **continu** (toutes les couleurs) sur lequel apparaissent des **raies sombres**, là où des photons ont été retirés par les atomes au repos. Les mêmes éléments sont en jeu, mais les atomes émettent dans le premier cas et absorbent dans le second.
 
-**6.** Les transitions possibles d’un atome dépendent uniquement de ses niveaux d’énergie, qui sont les mêmes qu’il émette ou absorbe. Le photon absorbé doit avoir exactement l’énergie $E_p - E_q$ d’une transition : les longueurs d’onde retirées du continuum sont donc précisément celles que l’atome émettrait. D’où la coïncidence des raies — c’est la preuve de l’unicité des niveaux.
+**6.** Les transitions possibles d’un atome dépendent uniquement de ses niveaux d’énergie, qui sont les mêmes qu’il émette ou absorbe. Le photon absorbé doit avoir exactement l’énergie $E_p - E_q$ d’une transition : les longueurs d’onde retirées du continuum sont donc précisément celles que l’atome émettrait. D’où la coïncidence des raies : un élément absorbe exactement les radiations qu’il est capable d’émettre.
 
-**7.** Un filament incandescent est un **corps chaud** : sa matière rayonne en thermie, sans passage par des niveaux atomiques discrets. Il produit donc un spectre **continu**, sans raie, couvrant toutes les couleurs du rouge au violet (c’est la lumière blanche).
+**7.** Un filament incandescent est un **solide chaud** : ses atomes, très proches les uns des autres, interagissent fortement et n’ont plus de niveaux d’énergie bien séparés. Il émet un rayonnement thermique de spectre **continu**, sans raie, qui ne dépend que de sa température ; pour un filament vers 2 500 °C, il couvre tout le visible (lumière blanche légèrement jaune).
 
 **Partie C**
 
@@ -77,7 +77,7 @@ $$
 
 **9.** L’énergie nécessaire pour la transition $n = 1 \to n = 2$ vaut $E_2 - E_1 = -3{,}40 + 13{,}6 = 10{,}2$ eV ; pour $n = 1 \to n = 3$, 12,1 eV. Le photon de 12,1 eV correspond **exactement** à la transition $n = 1 \to n = 3$ : il est **absorbé**, l’atome passe dans l’état excité $n = 3$. Il ne peut pas être absorbé partiellement : un photon d’énergie intermédiaire (par exemple 11 eV) ne serait, lui, pas absorbé du tout.
 
-:::methode Ce que le correcteur attend
+:::methode Points clés
 - Les trois niveaux calculés avec le signe moins.
 - $\Delta E$ positif, $\lambda$ en nm et le domaine cité.
 - L’énergie d’ionisation depuis $n = 2$ (3,40 eV) avec le raisonnement.

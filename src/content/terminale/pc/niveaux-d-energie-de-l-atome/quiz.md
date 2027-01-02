@@ -178,3 +178,47 @@ Que se passe-t-il si un électron de $12\ \mathrm{eV}$ (et non un photon) heurte
 - [ ] L'électron est absorbé entièrement
 
 > Contrairement à un photon, un électron peut céder une partie seulement de son énergie.
+
+## Question
+
+Pourquoi les énergies des niveaux de l'atome d'hydrogène sont-elles négatives ?
+
+- [ ] Parce que l'électron a une charge négative
+- [x] Parce qu'on prend par convention $E = 0$ pour l'atome ionisé : l'électron lié a une énergie inférieure
+- [ ] Parce que l'atome perd de l'énergie en permanence
+- [ ] Parce que le noyau est positif
+
+> Une énergie négative traduit un état lié : il faut fournir de l'énergie pour arracher l'électron.
+
+## Question
+
+Un photon de $15\ \mathrm{eV}$ arrive sur un atome d'hydrogène dans son état fondamental. Que se passe-t-il ?
+
+- [ ] Rien, car $15\ \mathrm{eV}$ ne correspond à aucune transition
+- [x] L'atome est ionisé et l'électron emporte $1{,}4\ \mathrm{eV}$ d'énergie cinétique
+- [ ] L'atome passe au niveau $n = 2$
+- [ ] L'atome émet un photon de $15\ \mathrm{eV}$
+
+> Au-delà de $13{,}6\ \mathrm{eV}$, toute énergie convient : l'excédent $15 - 13{,}6 = 1{,}4\ \mathrm{eV}$ devient de l'énergie cinétique.
+
+## Question
+
+Quelle est la longueur d'onde de la raie $H_\delta$ (transition $6 \to 2$), d'énergie $3{,}02\ \mathrm{eV}$ ?
+
+- [ ] $656\ \mathrm{nm}$
+- [ ] $486\ \mathrm{nm}$
+- [x] $410\ \mathrm{nm}$
+- [ ] $122\ \mathrm{nm}$
+
+> $\lambda = 1240 / 3{,}02 \approx 410\ \mathrm{nm}$ : violet, à la limite du visible.
+
+## Question
+
+De quoi dépend le spectre continu émis par un corps chaud ?
+
+- [ ] De la nature chimique de ses atomes
+- [x] De sa température
+- [ ] De sa masse
+- [ ] De sa forme
+
+> Plus il est chaud, plus son spectre s'enrichit vers le violet ; les spectres de raies, eux, dépendent de la nature des atomes.

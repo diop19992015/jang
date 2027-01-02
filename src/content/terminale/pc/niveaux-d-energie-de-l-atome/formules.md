@@ -32,7 +32,7 @@ $\Delta E = |E_p - E_q|$ : l’énergie du photon est **toujours** l’écart de
 
 ## Niveaux de l’hydrogène
 
-:::formule Série de Rydberg
+:::formule Niveaux d’énergie de l’hydrogène
 $$
 \boxed{E_n = -\frac{13{,}6}{n^{2}}\ \text{eV}}, \qquad n = 1, 2, 3, \dots
 $$
@@ -51,11 +51,15 @@ $$
 \Delta E = 13{,}6\left(\frac{1}{q^{2}} - \frac{1}{p^{2}}\right) \ \text{eV}, \qquad q = 2,\ p \geq 3
 $$
 
+$$
+\frac{1}{\lambda} = R_H\left(\frac{1}{q^{2}} - \frac{1}{p^{2}}\right), \qquad R_H \approx 1{,}10 \times 10^{7}\ \text{m}^{-1} \ (\text{constante de Rydberg})
+$$
+
 | Transition | $\Delta E$ (eV) | $\lambda$ (nm) | Couleur |
 | --- | --- | --- | --- |
 | 3 → 2 | 1,89 | 656 | rouge ($H_\alpha$) |
 | 4 → 2 | 2,55 | 486 | bleu-vert ($H_\beta$) |
-| 5 → 2 | 2,86 | 434 | violet ($H_\gamma$) |
+| 5 → 2 | 2,86 | 434 | bleu-violet ($H_\gamma$) |
 | 6 → 2 | 3,02 | 410 | violet ($H_\delta$) |
 :::
 

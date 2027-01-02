@@ -36,15 +36,17 @@ $$
 | --- | --- | --- | --- | --- | --- |
 | $E_n$ (eV) | $-13{,}6$ | $-3{,}4$ | $-1{,}51$ | $-0{,}85$ | 0 |
 
-Ionisation : fournir 13,6 eV.
+Ionisation depuis le fondamental : fournir 13,6 eV.
+
+Formule de Rydberg : $\dfrac{1}{\lambda} = R_H\left(\dfrac{1}{q^{2}} - \dfrac{1}{p^{2}}\right)$, $R_H \approx 1{,}10 \times 10^{7}$ m$^{-1}$.
 :::
 
 :::formule Séries de l’hydrogène
 | Séries | Destination | Domaine | Exemple |
 | --- | --- | --- | --- |
-| Lyman | $n = 1$ | UV | — |
+| Lyman | $n = 1$ | UV | 2→1 : 122 nm |
 | Balmer | $n = 2$ | visible | 3→2 : 656 nm |
-| Paschen | $n = 3$ | IR | — |
+| Paschen | $n = 3$ | IR | 4→3 : 1 875 nm |
 :::
 
 ## Méthode express
@@ -61,6 +63,7 @@ Ionisation : fournir 13,6 eV.
 2. Utiliser $E = 1240/\lambda$ avec $\lambda$ en m : c’est en **nm**.
 3. Confondre émission et absorption dans le sens de la transition.
 4. Oublier le signe moins de $E_n = -13{,}6/n^2$ (les niveaux sont négatifs).
+5. Croire qu’un photon peut céder une partie de son énergie à l’atome : il est absorbé en totalité ou pas du tout (un électron, lui, peut céder une partie de son énergie).
 :::
 
 ## Vocabulaire
