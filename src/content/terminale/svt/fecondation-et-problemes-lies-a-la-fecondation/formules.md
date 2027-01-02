@@ -4,8 +4,8 @@
 1. **Capacitation** du spermatozoïde dans les voies génitales femelles ($\approx 7$ h).
 2. **Attraction chimiotactique** par les substances de l’ovule.
 3. **Réaction acrosomique** : enzymes dissolvant les couches jusqu’à la **zone pellucide**.
-4. **Entrée** du spermatozoïde dans l’ovule.
-5. **Réaction corticale** : granules corticaux → durcissement de la zone pellucide → **fin de la polyspermie**.
+4. **Entrée** du spermatozoïde dans l’ovocyte (fusion des membranes).
+5. **Réaction corticale** : granules corticaux → durcissement de la zone pellucide → **blocage de la polyspermie** ; fin de la méiose II.
 6. **Dégagement des pronuclei** (mâle et femelle) → **caryogamie** → **zygote** ($2n = 46$).
 7. **Mitoses** → morula → blastocyste → **implantation** dans l’endomètre ($\approx 6$–$7$ jours).
 :::
@@ -23,7 +23,7 @@
 $$
 \text{lieu} = \text{tiers supérieur de la trompe} \ ;\ \text{délai de l’ovulation} \approx 12\text{–}24 \ \mathrm{h}
 $$
-L’ovule ne reste fécondable que **24 heures** ; le spermatozoïde survit **48 à 72 heures** dans les voies génitales — fenêtre de conception d’environ $3$ jours par cycle.
+L’ovocyte ne reste fécondable qu’environ **24 heures** ; le spermatozoïde peut survivre **3 à 5 jours** dans les voies génitales — période fertile de quelques jours par cycle, autour de l’ovulation.
 :::
 
 :::remarque Le sexe se décide à la fécondation
@@ -39,29 +39,30 @@ Le spermatozoïde apporte soit un **X** (ovule X → XX, fille) soit un **Y** (o
 | Féminine | Absence d’ovulation | anovulation (SOPK, amaigrissement) → courbe de température, dosage hormonal |
 | Féminine | Endomètre défavorable | implantation impossible → échographie |
 | Féminine | Glaire cervicale hostile | spermatozoïdes immobilisés au col → test post-coïtal |
-| **Masculine** | Oligozoospermie | $< 15$ M/mL → **spermiogramme** |
-| Masculine | Asthénozoospermie | mobilité $< 40\,\%$ |
-| Masculine | Teratozoospermie | formes normales $< 4\,\%$ |
+| **Masculine** | Oligozoospermie | $< 15$ M/mL → **spermogramme** |
+| Masculine | Asthénozoospermie | mobilité progressive $< 32\,\%$ |
+| Masculine | Tératozoospermie | formes normales $< 4\,\%$ |
 | Masculine | Azoospermie | $0$ : obstruction ou défaut de production |
 | **Mixte/autre** | Anticorps anti-spermatozoïdes | agglomération, immobilisation |
-| Autre | IST, tabac, alcool, chaleur, stérilisation masculine | altèrent la qualité du sperme |
+| Autre | IST, tabac, alcool, chaleur, certains médicaments (chimiothérapie) | altèrent la qualité du sperme ou les trompes |
 :::
 
 :::formule Le bilan d’infertilité (couple)
-1. **Spermiogramme** (côté homme) : nombre, mobilité, morphologie.
+1. **Spermogramme** (côté homme) : nombre, mobilité, morphologie.
 2. **Ovulation** (côté femme) : courbe de température, progestérone au milieu du cycle.
 3. **Perméabilité tubaire** : hystérosalpingographie ou cœlioscopie.
 4. **Endomètre et utérus** : échographie, hystéroscopie.
 5. Facteurs immunologiques : test de pénétration du mucus.
 :::
 
-:::exemple Lecture d’un spermiogramme
+:::exemple Lecture d’un spermogramme
 | Paramètre | Résultat du patient | Norme | Interprétation |
 | --- | --- | --- | --- |
 | Nombre | $8$ M/mL | $\geq 15$ | **oligozoospermie** |
 | Mobilité progressive | $25\,\%$ | $\geq 32\,\%$ | **asthénozoospermie** |
 | Formes normales | $6\,\%$ | $\geq 4\,\%$ | normal |
-Conclusion : défaut combiné → ICSI discutée après échec des mesures d’hygiène (arrêt du tabac, éviter la chaleur).
+
+Conclusion : oligo-asthénozoospermie. On corrige d’abord les facteurs favorisants (arrêt du tabac, éviter la chaleur) ; selon la sévérité, on propose ensuite une insémination intra-utérine, une FIV ou une ICSI.
 :::
 
 ## Les recours : procréation médicalement assistée
@@ -77,13 +78,13 @@ Conclusion : défaut combiné → ICSI discutée après échec des mesures d’h
 :::
 
 :::formule Limites de la PMA
-- Taux de réussite $\approx 30$–$40\,\%$ par tentative (FIV), diminuant avec l’âge de la femme.
+- Taux de naissance d’environ $25$ à $30\,\%$ par tentative de FIV chez une femme jeune, diminuant nettement après $35$–$40$ ans.
 - Risques : grossesses multiples (si plusieurs embryons), hyperstimulation ovarienne, choix éthique des embryons.
 - Coût et accès : les centres habilités se concentrent dans les grandes villes (Dakar) — enjeu d’équité.
 :::
 
 :::erreur Erreur fréquente
-« La PMA garantit un enfant. » Chaque tentative ne réussit qu’une fois sur deux ou trois ; plusieurs tentatives sont souvent nécessaires, et le bilan de l’infertilité doit être complet **avant** de recourir à la technique la plus lourde. Le style de vie (arrêt du tabac, poids, éviction des IST) reste la première mesure.
+« La PMA garantit un enfant. » Chaque tentative ne réussit qu’une fois sur trois ou quatre environ ; plusieurs tentatives sont souvent nécessaires, et le bilan de l’infertilité doit être complet **avant** de recourir à la technique la plus lourde. Le style de vie (arrêt du tabac, poids, éviction des IST) reste la première mesure.
 :::
 
 ## Vocabulaire
@@ -92,7 +93,7 @@ Conclusion : défaut combiné → ICSI discutée après échec des mesures d’h
 - **Polyspermie** : entrée de plusieurs spermatozoïdes (bloquée par la réaction corticale).
 - **Zone pellucide / granules corticaux** : barrière de l’ovule.
 - **Oligo- / asthénozoospermie / tératozoospermie** : défauts de nombre / mobilité / forme.
-- **Spermiogramme** : examen du sperme.
+- **Spermogramme** : examen du sperme.
 - **Hystérosalpingographie** : radiographie des trompes.
 - **FIV / ICSI** : fécondation in vitro / injection intracytoplasmique.
 - **PMA** : procréation médicalement assistée.

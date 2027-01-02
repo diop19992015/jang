@@ -40,8 +40,8 @@ $$
 | Pas d’ovulation | induction hormonale |
 :::
 
-:::formule Seuils du spermiogramme
-Nombre $< 15$ M/mL · mobilité $< 40\,\%$ · morphologie normale $< 4\,\%$.
+:::formule Seuils du spermogramme
+Anormal si : nombre $< 15$ M/mL · mobilité progressive $< 32\,\%$ · formes normales $< 4\,\%$ (valeurs de l’OMS, 2010).
 :::
 
 ## Méthode express
@@ -49,7 +49,7 @@ Nombre $< 15$ M/mL · mobilité $< 40\,\%$ · morphologie normale $< 4\,\%$.
 1. Dérouler la fécondation dans l’ordre, avec les mots : acrosome, zone pellucide, réaction corticale, pronuclei.
 2. Expliquer l’anti-polyspermie par la réaction corticale.
 3. Classer un obstacle : féminin / masculin / immunologique / infectieux.
-4. Relier chaque obstacle à l’examen correspondant (spermiogramme, exploration tubaire, test d’ovulation).
+4. Relier chaque obstacle à l’examen correspondant (spermogramme, hystérosalpingographie, courbe de température ou dosage hormonal).
 5. Proposer la technique adaptée : FIV (trompes), ICSI (sperme).
 
 :::erreur Les erreurs qui coûtent des points
@@ -58,6 +58,7 @@ Nombre $< 15$ M/mL · mobilité $< 40\,\%$ · morphologie normale $< 4\,\%$.
 3. Oublier la réaction corticale (anti-polyspermie).
 4. Confondre caryogamie (fusion des pronuclei) et mitose du zygote.
 5. Proposer la FIV pour une absence d’ovulation : on induit d’abord l’ovulation.
+6. N’examiner qu’un seul partenaire : le bilan concerne toujours le couple.
 :::
 
 ## Vocabulaire
@@ -68,6 +69,7 @@ Nombre $< 15$ M/mL · mobilité $< 40\,\%$ · morphologie normale $< 4\,\%$.
 - **Pronuclei / caryogamie** : noyaux haploïdes / leur fusion.
 - **Zygote** : cellule issue de la fécondation ($2n$).
 - **Infertilité** : absence de conception après un an de rapports réguliers.
-- **Spermiogramme** : examen du sperme (nombre, mobilité, morphologie).
+- **Spermogramme** : examen du sperme (nombre, mobilité, morphologie).
+- **Hystérosalpingographie** : radiographie de l’utérus et des trompes après injection d’un produit opaque.
 - **FIV / ICSI** : fécondation in vitro / injection intracytoplasmique.
 - **IST** : infection sexuellement transmissible.

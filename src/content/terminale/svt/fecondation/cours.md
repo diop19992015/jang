@@ -10,9 +10,8 @@ objectifs:
   - Monospermie
 ---
 
-:::remarque À quoi ça sert au BAC ?
-La fécondation est le chapitre court mais décisif : il relie la **méiose** (gamètes $n$) à la **nidation** (embryon $2n$) et explique comment l’œuf s’ouvre à **un seul** spermatozoïde. Le BAC demande de **dérouler les étapes** (rencontre, pénétration, fusion des noyaux), d’expliquer la **monospermie** (barrière corticale, réaction acrosomique) et de faire le lien avec la **FIV** et les **méthodes contraceptives**. Chez l’homme : $23 + 23 = 46$ chromosomes.
-
+:::remarque Objectif du chapitre
+La fécondation relie la **méiose** (gamètes $n$) au développement de l’**embryon** ($2n$). Il s’agit de savoir **dérouler ses étapes** (rencontre, réaction acrosomique, pénétration, activation de l’ovocyte, rapprochement et union des noyaux), d’expliquer la **monospermie** (un seul spermatozoïde pénètre) et de relier ces connaissances à la **FIV** et aux **méthodes contraceptives**. Dans l’espèce humaine : $23 + 23 = 46$ chromosomes.
 :::
 
 ## Déroulement de la fécondation
@@ -22,12 +21,12 @@ Union d’un **ovule** et d’un **spermatozoïde** (les deux gamètes haploïde
 :::
 
 :::formule Schéma légendé — les grandes étapes
-1. **Rencontre** : le spermatozoïde atteint l’ovule dans le **trompe de Fallope** (ampoule), près de l’ovaire.
-2. **Réaction acrosomique** : le spermatozoïde libère les enzymes de son **acrosome** qui dissolvent les cellules folliculaires et la **zone pellucide**.
+1. **Rencontre** : le spermatozoïde atteint l’ovocyte dans le tiers supérieur (ampoule) de la **trompe de Fallope**. Sur environ $200$ à $300$ millions de spermatozoïdes déposés dans le vagin, seules quelques centaines arrivent jusqu’à l’ovocyte.
+2. **Réaction acrosomique** : le spermatozoïde traverse la couronne de cellules folliculaires, se fixe sur la **zone pellucide** et libère les enzymes de son **acrosome**, qui y percent un passage.
 3. **Pénétration** : le spermatozoïde traverse la zone pellucide et fusionne sa **membrane plasmique** avec celle de l’ovule.
-4. **Blocage** : la **barrière corticale** empêche les autres spermatozoïdes (monospermie).
-5. **Dernière division** : l’ovocyte secondaire termine la **méiose II**.
-6. **Fusion des noyaux** : noyau du spermatozoïde ($n$) + noyau de l’ovule ($n$) → **noyau de l’œuf** ($2n$).
+4. **Activation de l’ovocyte** : l’entrée du spermatozoïde déclenche la **réaction corticale**, qui empêche l’entrée des autres spermatozoïdes (monospermie).
+5. **Fin de la méiose** : l’ovocyte II termine la **méiose II** et expulse le **second globule polaire**.
+6. **Union des noyaux** : le noyau du spermatozoïde gonfle (**pronucléus mâle**, $n$) et le noyau de l’ovocyte forme le **pronucléus femelle** ($n$) ; les deux pronucléi se rapprochent puis s’unissent (**caryogamie** ou amphimixie) → cellule-œuf ($2n$). Chez les mammifères, leurs enveloppes disparaissent et les chromosomes se réunissent directement sur le fuseau de la première mitose.
 7. **Œuf fécondé** : il commence ses **mitoses** (segmentation) vers 24–30 h après la fécondation.
 :::
 
@@ -35,17 +34,15 @@ Union d’un **ovule** et d’un **spermatozoïde** (les deux gamètes haploïde
 $$
 \underbrace{n}_{\text{ovule}} + \underbrace{n}_{\text{spermatozoïde}} \to \underbrace{2n}_{\text{œuf (zygote)}}
 $$
-Chez l’homme : $23 + 23 = \mathbf{46}$ chromosomes ; le sexe est déterminé au moment de la fécondation ($X$ ou $Y$ du spermatozoïde).
+Dans l’espèce humaine : $23 + 23 = \mathbf{46}$ chromosomes ; le sexe est déterminé au moment de la fécondation ($X$ ou $Y$ du spermatozoïde). L’ovocyte apporte aussi le cytoplasme et ses réserves ; le spermatozoïde apporte son noyau et un **centriole**, nécessaire à la première mitose.
 :::
 
 :::remarque Où et quand ?
-La fécondation a lieu dans le **trompe de Fallope** (tiers supérieur), dans les **12 à 24 heures** suivant l’ovulation. L’œuf ne vit que **24 à 48 heures** : s’il n’est pas fécondé, il dégénère. Le spermatozoïde, lui, peut survivre **3 à 5 jours** dans les voies génitales — d’où la fenêtre de fécondité et l’efficacité des méthodes de contraception.
-
+La fécondation a lieu dans la **trompe de Fallope** (tiers supérieur), dans les **12 à 24 heures** suivant l’ovulation. L’ovocyte ne reste fécondable qu’environ **24 heures** : s’il n’est pas fécondé, il dégénère. Le spermatozoïde, lui, peut survivre **3 à 5 jours** dans les voies génitales — d’où une période fertile de quelques jours autour de l’ovulation.
 :::
 
 :::exemple FIV et ICSI
-En **fécondation in vitro**, la rencontre est provoquée en boîte (milieu de culture) ; en **ICSI**, un spermatozoïde est **injecté directement** dans l’ovocyte pour contourner les obstacles (acrosome, zone pellucide). Le résultat biologique est le même : un œuf $2n$ qui se segmente.
-
+En **fécondation in vitro**, la rencontre est provoquée en boîte (milieu de culture) ; en **ICSI**, un spermatozoïde est **injecté directement** dans l’ovocyte pour contourner les obstacles (mobilité insuffisante, zone pellucide). Le résultat biologique est le même : un œuf $2n$ qui se segmente.
 :::
 
 ## La monospermie
@@ -64,38 +61,36 @@ Fécondation d’un ovule par **un seul spermatozoïde** : mécanisme qui **excl
 $$
 \text{polyspermie} \to 3n \text{ ou } 4n \to \text{embryon non viable} \ (\text{fausse couche précoce})
 $$
-C’est pourquoi les spermatozoïdes doivent être **rares** au contact de l’ovule (capacitation, chemin de $\approx 15$ cm) : la compétition naturelle limite le nombre d’arrivants.
+Le long trajet dans les voies génitales féminines (glaire cervicale, utérus, trompe) élimine déjà l’immense majorité des spermatozoïdes : seuls quelques-uns atteignent l’ovocyte en même temps, ce qui facilite le travail des barrières.
 :::
 
 :::erreur Attention
-Ne confondez pas : la **monospermie** est le fait qu’un seul spermatozoïde entre ; la **capacitation** est la maturation du spermatozoïde dans les voies génitales de la femme (permis de pénétrer) ; la **réaction acrosomique** est la libération des enzymes. Et un spermatozoïde ne « nage » pas jusqu’à l’ovule par hasard : il est guidé par des **chimiotactismes**.
-
+Ne confondez pas : la **monospermie** est le fait qu’un seul spermatozoïde entre ; la **capacitation** est la maturation du spermatozoïde dans les voies génitales de la femme (permis de pénétrer) ; la **réaction acrosomique** est la libération des enzymes. Et un spermatozoïde ne « nage » pas jusqu’à l’ovule par hasard : il est aidé par les contractions de l’utérus et des trompes et en partie guidé par des substances chimiques (**chimiotactisme**).
 :::
 
-:::exemple Contrôle de la monospermie et contraception
-- **Stérilet au cuivre** : effet spermicide local, empêche la rencontre.
-- **FIV avec ICSI** : on injecte **un** spermatozoïde pour garantir la monospermie artificielle.
-- Les **spermicides** détruisent les spermatozoïdes avant la zone pellucide.
-
+:::exemple Applications
+- **FIV avec ICSI** : on injecte **un** spermatozoïde, ce qui garantit la monospermie.
+- **Stérilet au cuivre** : le cuivre est toxique pour les spermatozoïdes et empêche la rencontre ; il gêne aussi la nidation.
+- Les **spermicides** détruisent les spermatozoïdes dans le vagin, avant qu’ils ne remontent.
 :::
 
 ## De l’œuf à l’embryon
 
 :::formule Les premiers jours
 $$
-\text{œuf} \xrightarrow{24\text{–}30\ \text{h}} 2\ \text{cellules} \xrightarrow{} 4 \xrightarrow{} 8 \xrightarrow{\sim 3\ \text{j}} \text{morula} \xrightarrow{5\text{–}6\ \text{j}} \text{blastocyste} \xrightarrow{\approx 7\text{–}10\ \text{j}} \textbf{nidation}
+\text{œuf} \xrightarrow{24\text{–}30\ \text{h}} 2\ \text{cellules} \xrightarrow{} 4 \xrightarrow{} 8 \xrightarrow{\sim 3\text{–}4\ \text{j}} \text{morula} \xrightarrow{5\text{–}6\ \text{j}} \text{blastocyste} \xrightarrow{\approx 7\text{–}10\ \text{j}} \textbf{nidation}
 $$
-1. **Segmentation** : mitoses **sans croissance** (le volume reste constant).
-2. **Morula** : amas de $\approx 16$ cellules (« mûre »).
-3. **Blastocyste** : cavité (**blastocœle**) + **môle embryonnaire** (futur embryon) + **trophoblaste** (futur placenta).
-4. **Nidation** : implantation dans l’**endomètre** → la grossesse commence.
+1. **Segmentation** : mitoses **sans croissance** (le volume reste constant), pendant que l’embryon descend la trompe vers l’utérus.
+2. **Morula** : amas plein de $16$ à $32$ cellules (« mûre »), qui arrive dans l’utérus vers le 4e jour.
+3. **Blastocyste** : cavité (**blastocœle**) + **bouton embryonnaire** (masse cellulaire interne, futur embryon) + **trophoblaste** (futur placenta) ; il sort de la zone pellucide (éclosion).
+4. **Nidation** : implantation dans l’**endomètre**, qui commence vers le 7e jour → la grossesse commence.
 :::
 
 ## Les conditions d’une fécondation réussie
 
 :::formule Les quatre conditions
-1. **Des gamètes vivants et fonctionnels** : ovule matures (méiose II en cours), spermatozoïdes **capacités** (maturation dans les voies génitales) et **mobiles** (flagelle).
-2. **Une rencontre au bon endroit et au bon moment** : dans la **trompe**, dans les **12 à 24 heures** suivant l’ovulation — l’ovule ne vit que $24$–$48$ h.
+1. **Des gamètes vivants et fonctionnels** : ovocyte mûr (bloqué en métaphase de méiose II), spermatozoïdes **capacités** (maturation dans les voies génitales) et **mobiles** (flagelle).
+2. **Une rencontre au bon endroit et au bon moment** : dans la **trompe**, dans les **12 à 24 heures** suivant l’ovulation — l’ovocyte ne reste fécondable qu’environ $24$ h.
 3. **Un trajet favorable** : trompes perméables (pas de salpingite), glaire cervicale perméable au moment de l’ovulation.
 4. **Une réaction acrosomique et une activation correctes** : franchissement de la zone pellucide puis installation des barrières de la monospermie.
 :::
@@ -110,7 +105,7 @@ $$
 | **Anticorps anti-spermatozoïdes** | agglutination | traitement, FIV |
 :::
 
-:::exemple Le point du Sénégal
+:::exemple Prévention
 Les infections sexuellement transmissibles non traitées (gonocoque, chlamydia) sont une cause fréquente de **salpingite** et donc d’**infertilité tubaire** chez la femme : dépistage et traitement précoce, préservatif et planification familiale sont les meilleurs remèdes. Le suivi de la fertilité repose sur la **date d’ovulation** (température basale, glaire) et l’échographie.
 
 :::
@@ -130,49 +125,47 @@ La **fécondation in vitro** reproduit artificiellement les étapes 1 à 6 : mis
 :::
 
 :::erreur Attention
-Un test de grossesse détecte l’**HCG**, sécrétée par le **trophoblaste après la nidation** : il est positif seulement **à partir de la 3e semaine** environ. Un test fait trop tôt (avant la nidation) est faussement négatif — même si la fécondation a déjà eu lieu.
-
+Un test de grossesse détecte l’**hCG**, sécrétée par le **trophoblaste à partir de la nidation** : elle devient détectable dans le sang environ $8$ à $10$ jours après la fécondation, et dans les urines vers la date prévue des règles. Un test fait trop tôt (avant la nidation) est faussement négatif — même si la fécondation a déjà eu lieu.
 :::
 
 ## Du début de la grossesse au dépistage
 
 :::formule Les premières semaines
-| Moment | Événement |
+| Moment (après la fécondation) | Événement |
 | --- | --- |
 | Jour 0 | **fécondation** dans la trompe |
 | Jour 1 | 2 cellules (segmentation) |
-| Jour 3 | **morula** entre dans l’utérus |
-| Jour 5–6 | **blastocyste** : cavité, môle embryonnaire, trophoblaste |
-| Jour 7–10 | **nidation** dans l’**endomètre** |
-| Semaine 3 | le **trophoblaste** sécrète l’**HCG** → test de grossesse positif |
-| Semaine 4–5 | arrêt des règles, échographie possible |
+| Jour 3–4 | **morula**, qui arrive dans l’utérus |
+| Jour 5–6 | **blastocyste** : cavité, bouton embryonnaire, trophoblaste |
+| Jour 7–10 | **nidation** dans l’**endomètre** ; le trophoblaste commence à sécréter l’**hCG** |
+| Jour 8–10 | hCG détectable dans le sang |
+| Jour 14 environ | absence des règles attendues ; test urinaire positif |
+| Semaines 3–4 | le sac embryonnaire devient visible à l’échographie |
 :::
 
-:::formule L’HCG, l’hormone du test de grossesse
+:::formule L’hCG, l’hormone du test de grossesse
 $$
-\text{trophoblaste} \to \text{HCG (hormone chorionique gonadotrope)} \to \text{corps jaune maintenu} \to \text{progestérone} \to \text{endomètre conservé}
+\text{trophoblaste} \to \text{hCG (hormone chorionique gonadotrope)} \to \text{corps jaune maintenu} \to \text{progestérone} \to \text{endomètre conservé}
 $$
-L’HCG est présente dans le **sang** et les **urines** dès la **nidation** : c’est ce que détecte un test de grossesse. Elle maintient le **corps jaune** et empêche la menstruation. Le **dosage en β-HCG** est aussi l’outil de suivi d’une **grossesse ectopique** (embryon implanté dans la trompe) et du suivi de la FIV.
+L’hCG passe dans le **sang** puis les **urines** après la **nidation** : c’est ce que détecte un test de grossesse. Elle maintient le **corps jaune** et empêche la menstruation. Le **dosage de la β-hCG** sert aussi au suivi d’une **grossesse extra-utérine** (embryon implanté dans la trompe) et de la FIV.
 :::
 
 :::remarque Une grossesse commence toujours par une nidation
-Toute grossesse (naturelle ou par FIV) suit ce calendrier : sans **nidation**, pas d’HCG, pas de maintenance du corps jaune, et les règles reviennent. Une **grossesse ectopique** (90 % dans la trompe) est une urgence : l’embryon ne peut pas se développer hors de l’utérus et la trompe peut se rompre. Les facteurs de risque : antécédent de **salpingite**, endométriose, stérilet.
-
+Toute grossesse (naturelle ou par FIV) suit ce calendrier : sans **nidation**, pas d’hCG, pas de maintien du corps jaune, et les règles reviennent. Une **grossesse extra-utérine** (dans la trompe dans plus de $95\,\%$ des cas) est une urgence : l’embryon ne peut pas se développer hors de l’utérus et la trompe peut se rompre. Facteurs de risque : antécédent de **salpingite**, chirurgie des trompes, tabac.
 :::
 
-:::exemple Repères utiles au BAC
-- **Nombre de chromosomes** : $n = 23$ → $2n = 46$ ; tout écart ($47$) vient d’une anomalie de ségrégation.
-- **Délais à connaître** : fécondation $\le 24$ h après l’ovulation, première mitose $\approx 30$ h, nidation $7$–$10$ jours, test positif à partir de la **3e semaine**.
-- **Lieu** : fécondation et segmentation dans la **trompe**, nidation dans l’**utérus**.
-- **Conséquence pratique** : une contraception efficace doit agir **avant** la nidation ; la pilule du lendemain agit avant l’ovulation.
-
+:::exemple Repères utiles
+- **Nombre de chromosomes** : $n = 23$ → $2n = 46$ ; un écart ($47$) vient d’une anomalie de ségrégation des chromosomes pendant la méiose.
+- **Délais à connaître** : fécondation $\le 24$ h après l’ovulation, première mitose $\approx 30$ h, nidation $7$–$10$ jours, hCG détectable environ $10$ jours après la fécondation.
+- **Lieu** : fécondation et début de la segmentation dans la **trompe**, nidation dans l’**utérus**.
+- **Conséquence pratique** : une contraception agit **avant** la nidation ; la pilule du lendemain retarde ou bloque l’ovulation.
 :::
 
 ## Ce qu’il faut retenir
 
 - La **fécondation** a lieu dans la **trompe** : ovule $n$ + spermatozoïde $n$ → **œuf $2n$** ($23 + 23 = 46$).
-- Étapes : **réaction acrosomique** (enzymes) → pénétration de la zone pellucide → fusion des membranes → **fusion des noyaux** → segmentation (mitoses).
+- Étapes : **réaction acrosomique** (enzymes) → pénétration de la zone pellucide → fusion des membranes → activation (réaction corticale, fin de la méiose II, second globule polaire) → **union des pronucléi** (caryogamie) → segmentation (mitoses).
 - La **monospermie** est assurée par 3 barrières : **blocage électrique** rapide, **réaction corticale** (granules corticaux), **zone pellucide modifiée** ; sans elle : polyspermie $3n/4n$, embryon non viable.
-- Sans spermatozoïde, pas d’activation : l’ovule ne termine pas la **méiose II** et dégénère en $\approx 24$–$48$ h.
+- Sans spermatozoïde, pas d’activation : l’ovocyte ne termine pas la **méiose II** et dégénère en $\approx 24$ h.
 - Suite : **morula** → **blastocyste** → **nidation** vers 7–10 jours ; le trophoblaste donne le placenta.
 - Applications : **FIV/ICSI** (monospermie artificielle), contraception (stérilet, spermicides).

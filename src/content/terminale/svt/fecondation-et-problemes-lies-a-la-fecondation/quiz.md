@@ -178,3 +178,47 @@ Pourquoi peut-on obtenir des grossesses multiples après une FIV ?
 - [ ] Parce que la FIV provoque des mutations
 
 > On limite aujourd'hui le nombre d'embryons transférés.
+
+## Question
+
+Qu'est-ce qu'une tératozoospermie ?
+
+- [ ] Une absence de spermatozoïdes
+- [ ] Une mobilité insuffisante
+- [x] Une proportion trop élevée de spermatozoïdes de forme anormale
+- [ ] Un excès de volume du sperme
+
+> Selon l'OMS (2010), elle est retenue si moins de $4\,\%$ des spermatozoïdes ont une forme normale.
+
+## Question
+
+Au-dessous de quelle concentration de spermatozoïdes parle-t-on d'oligozoospermie (OMS, 2010) ?
+
+- [ ] $150$ millions par millilitre
+- [x] $15$ millions par millilitre
+- [ ] $1{,}5$ million par millilitre
+- [ ] $150\,000$ par millilitre
+
+> Le nombre total par éjaculat doit aussi atteindre au moins $39$ millions.
+
+## Question
+
+Que font les anticorps anti-spermatozoïdes ?
+
+- [ ] Ils augmentent la mobilité des spermatozoïdes
+- [x] Ils agglutinent ou immobilisent les spermatozoïdes, ce qui gêne la fécondation
+- [ ] Ils protègent l'ovocyte contre la polyspermie
+- [ ] Ils provoquent l'ovulation
+
+> Ils peuvent être produits par l'homme lui-même ou par la femme.
+
+## Question
+
+Pourquoi le bilan d'infertilité doit-il concerner les deux partenaires ?
+
+- [ ] Parce que l'infertilité est toujours masculine
+- [ ] Parce que l'infertilité est toujours féminine
+- [x] Parce que les causes sont masculines, féminines ou mixtes dans des proportions voisines
+- [ ] Parce que la loi l'impose dans tous les pays
+
+> Environ un tiers des cas sont d'origine masculine, un tiers féminine, un tiers mixte.

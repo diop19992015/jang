@@ -20,12 +20,12 @@ Le sexe est fixé au moment de la fécondation ($X$ ou $Y$ fourni par le spermat
 :::
 
 :::formule Les étapes, dans l’ordre
-1. **Rencontre** dans le **trompe** ($\approx 12$–$24$ h après l’ovulation).
+1. **Rencontre** dans la **trompe** ($\approx 12$–$24$ h après l’ovulation).
 2. **Réaction acrosomique** : les enzymes de l’**acrosome** percent la **zone pellucide**.
 3. **Pénétration** et **fusion des membranes** plasmiques.
 4. **Monospermie** : blocage électrique, puis réaction corticale (quelques minutes) qui modifie la zone pellucide.
-5. **Ovocyte** termine la **méiose II**.
-6. **Fusion des noyaux** ($n + n \to 2n$) → **œuf**.
+5. L’**ovocyte** termine la **méiose II** (second globule polaire).
+6. **Union des pronucléi** mâle et femelle ($n + n \to 2n$) → **œuf**.
 7. **Segmentation** : premières **mitoses** (24–30 h).
 :::
 
@@ -35,6 +35,7 @@ Le sexe est fixé au moment de la fécondation ($X$ ou $Y$ fourni par le spermat
 | **Blocage électrique** | dépolarisation de la membrane de l’ovocyte | quelques secondes |
 | **Réaction corticale** | exocytose des granules corticaux | quelques minutes |
 | **Zone pellucide modifiée** | les enzymes corticales durcissent la zone et détruisent ses récepteurs | à la suite de la réaction corticale |
+
 Sans elle : **polyspermie** $\to 3n/4n \to$ embryon **non viable**.
 :::
 
@@ -42,11 +43,11 @@ Sans elle : **polyspermie** $\to 3n/4n \to$ embryon **non viable**.
 $$
 \text{œuf} \to 2 \to 4 \to 8 \ \text{cellules} \xrightarrow{\sim 3\ \text{j}} \text{morula} \xrightarrow{5\text{–}6\ \text{j}} \text{blastocyste} \xrightarrow{7\text{–}10\ \text{j}} \textbf{nidation}
 $$
-**Segmentation** sans croissance → **blastocyste** (môle embryonnaire + trophoblaste) → implantation dans l’**endomètre**.
+**Segmentation** sans croissance → **blastocyste** (bouton embryonnaire + trophoblaste) → implantation dans l’**endomètre**.
 :::
 
 :::formule Repères temporels
-Ovulation → fécondation $\le 24$ h · vie de l’œuf $24$–$48$ h · survie du spermatozoïde $3$–$5$ jours · segmentation $\approx 30$ h · nidation $\approx 7$–$10$ jours.
+Ovulation → fécondation $\le 24$ h · ovocyte fécondable $\approx 24$ h · survie du spermatozoïde $3$–$5$ jours · première mitose $\approx 30$ h · nidation $\approx 7$–$10$ jours · hCG détectable $\approx 10$ jours après la fécondation.
 :::
 
 ## Méthode express
@@ -60,7 +61,7 @@ Ovulation → fécondation $\le 24$ h · vie de l’œuf $24$–$48$ h · survie
 
 :::erreur Les erreurs qui coûtent des points
 1. Situer la fécondation dans l’**utérus** : elle a lieu dans la **trompe**.
-2. Dire que le spermatozoïde apporte 23 chromosomes **et** le noyau de l’œuf déjà formé : l’ovocyte doit terminer la **méiose II**.
+2. Oublier que l’ovocyte ne termine sa **méiose II** qu’après l’entrée du spermatozoïde.
 3. Confondre **réaction acrosomique** (enzymes), **capacitation** (maturation) et **monospermie** (exclusion des autres).
 4. Oublier la **barrière corticale** : sans elle, polyspermie et embryon $3n$ non viable.
 5. Écrire que l’œuf se divise en **grandissant** : la segmentation se fait **sans croissance**.
@@ -75,7 +76,8 @@ Ovulation → fécondation $\le 24$ h · vie de l’œuf $24$–$48$ h · survie
 - **Capacitation** : maturation du spermatozoïde dans les voies génitales.
 - **Monospermie / polyspermie** : un seul / plusieurs spermatozoïdes.
 - **Granules corticaux, barrière corticale** : mécanisme d’exclusion de l’ovule.
-- **Segmentation, morula, blastocyste** : premières mitoses / amas de 16 cellules / embryon cavitaire.
-- **Trophoblaste, môle embryonnaire** : future partie placentaire / future partie embryonnaire.
+- **Segmentation, morula, blastocyste** : premières mitoses / amas de 16 à 32 cellules / embryon creusé d’une cavité.
+- **Trophoblaste, bouton embryonnaire** : future partie placentaire / future partie embryonnaire.
+- **Pronucléus** : noyau haploïde mâle ou femelle avant leur union.
 - **Nidation** : implantation dans l’endomètre.
 - **FIV / ICSI** : fécondation en boîte / injection d’un spermatozoïde.

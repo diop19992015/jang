@@ -7,15 +7,16 @@
 4. **Réaction acrosomique** : l’**acrosome** libère des enzymes (hyaluronidase, acrosine) qui dissolvent les cellules folliculaires et la **zone pellucide**.
 5. **Pénétration** : le spermatozoïde traverse la zone pellucide ; **fusion** de sa membrane avec celle de l’ovocyte.
 6. **Activation de l’ovocyte** : **barrière corticale** (monospermie) + reprise de la **méiose II**.
-7. **Fusion des noyaux** (caryogamie) : noyau spermatique ($n$) + noyau ovocytaire ($n$) → **noyau de l’œuf** ($2n$) ; l’œuf commence ses **mitoses**.
+7. **Union des pronucléi** (caryogamie) : pronucléus mâle ($n$) + pronucléus femelle ($n$) → cellule-œuf ($2n$), après expulsion du second globule polaire ; l’œuf commence ses **mitoses**.
 :::
 
 :::formule Tableau de référence — le bilan
 | Élément | Nombre de chromosomes | Contribution |
 | --- | --- | --- |
 | Ovule | $n = 23$ | cytoplasme, réserves, noyau $n$ |
-| Spermatozoïde | $n = 23$ | noyau $n$ + flagelle (détruit) |
+| Spermatozoïde | $n = 23$ | noyau $n$ + centriole (le flagelle et les mitochondries dégénèrent) |
 | **Œuf (zygote)** | $2n = 46$ | premier stade du nouvel individu |
+
 Sexe : **XX** si spermatozoïde $X$, **XY** si spermatozoïde $Y$.
 :::
 
@@ -23,10 +24,10 @@ Sexe : **XX** si spermatozoïde $X$, **XY** si spermatozoïde $Y$.
 | Événement | Délai |
 | --- | --- |
 | Ovulation → fécondation | $\le 24$ h |
-| Survie de l’ovule | $24$–$48$ h |
+| Ovocyte fécondable | $\approx 24$ h |
 | Survie du spermatozoïde | $3$–$5$ jours |
 | Première mitose (segmentation) | $\approx 24$–$30$ h |
-| Morula | $\approx 3$ jours |
+| Morula | $\approx 3$–$4$ jours |
 | Blastocyste | $5$–$6$ jours |
 | **Nidation** | $7$–$10$ jours |
 :::
@@ -50,11 +51,9 @@ Sexe : **XX** si spermatozoïde $X$, **XY** si spermatozoïde $Y$.
 :::
 
 :::remarque Les conditions qui limitent la polyspermie
-- La **capacitation** et la **chimiotactisme** : peu de spermatozoïdes arrivent au contact de l’ovule.
-- Le spermatozoïde perd son **flagelle** à la fusion : il ne peut plus se déplacer.
-- L’ovulation a lieu **1 fois par cycle** : un seul ovule est disponible.
-- En FIV, le nombre de spermatozoïdes est contrôlé pour éviter la polyspermie.
-
+- Le long trajet dans les voies génitales : seuls quelques centaines de spermatozoïdes, sur des centaines de millions, arrivent au contact de l’ovocyte.
+- La rapidité des barrières : le blocage électrique agit en quelques secondes, la réaction corticale en quelques minutes.
+- En FIV, le nombre de spermatozoïdes mis en présence de chaque ovocyte est contrôlé ; l’ICSI n’en injecte qu’un.
 :::
 
 ## De l’œuf à l’embryon
@@ -63,7 +62,7 @@ Sexe : **XX** si spermatozoïde $X$, **XY** si spermatozoïde $Y$.
 1. **Œuf** : cellule unique $2n$, activée par le spermatozoïde.
 2. **Segmentation** : mitoses successives **sans croissance** (volume constant) → 2, 4, 8, 16 cellules.
 3. **Morula** : amas solide de $\approx 16$ cellules (« mûre »).
-4. **Blastocyste** : cavité (**blastocœle**), **môle embryonnaire** (future partie embryonnaire) et **trophoblaste** (future partie placentaire).
+4. **Blastocyste** : cavité (**blastocœle**), **bouton embryonnaire** (future partie embryonnaire) et **trophoblaste** (future partie placentaire).
 5. **Nidation** : le blastocyste s’implante dans l’**endomètre** ($\approx 7$–$10$ jours) → la **grossesse** est installée.
 :::
 
@@ -71,19 +70,18 @@ Sexe : **XX** si spermatozoïde $X$, **XY** si spermatozoïde $Y$.
 | Stade | Jour | Lieu | Particularité |
 | --- | --- | --- | --- |
 | Œuf / 2–8 cellules | 1–3 j | **trompe** | segmentation sans croissance |
-| Morula | $\approx 3$ j | trompe → utérus | amas de 16 cellules |
+| Morula | $\approx 3$–$4$ j | trompe → utérus | amas de 16 à 32 cellules |
 | Blastocyste | 5–6 j | utérus | blastocœle, trophoblaste |
 | Nidation | 7–10 j | **endomètre** | implantation, début de la grossesse |
 :::
 
 :::erreur Erreur fréquente
 « L’œuf se divise en grandissant. » Non : le nombre de cellules double mais le **volume total reste constant** — chaque cellule devient plus petite. C’est la particularité de la **segmentation** (contrairement à la croissance d’un embryon, qui reprend après la nidation).
-
 :::
 
 :::exemple Applications
 - **FIV** : la fécondation a lieu en boîte, puis le blastocyste est transféré dans l’utérus.
 - **ICSI** : injection d’**un seul** spermatozoïde → monospermie artificielle garantie (infertilité masculine).
 - **Contraception** : le **stérilet au cuivre** et les **spermicides** agissent avant la rencontre ; la **pilule** empêche l’ovulation ; les méthodes barrières bloquent le chemin des spermatozoïdes.
-- **Diploïdie** : toute anomalie du nombre de chromosomes ($2n \pm 1$) vient d’une erreur de ségrégation en méiose ou d’une polyspermie.
+- **Nombre de chromosomes** : une anomalie $2n \pm 1$ (trisomie, monosomie) vient d’une erreur de ségrégation pendant la méiose ; une polyspermie donne un œuf $3n$.
 :::

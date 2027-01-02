@@ -29,12 +29,12 @@ La **fécondation** est l’union d’un **ovule** et d’un **spermatozoïde**,
 2. Le spermatozoïde, après **capacitation**, déclenche la **réaction acrosomique** : son acrosome libère des enzymes qui dissolvent les cellules folliculaires et traversent la **zone pellucide**.
 3. Le spermatozoïde **pénètre** dans l’ovocyte : ses membranes plasmiques **fusionnent**.
 4. L’ovocyte est **activé** : la barrière corticale s’installe (monospermie) et il termine sa **méiose II**.
-5. Le noyau du spermatozoïde ($n$) et le noyau ovocytaire ($n$) fusionnent (**caryogamie**) : c’est la naissance de l’**œuf $2n$**.
+5. Le noyau du spermatozoïde devient le pronucléus mâle ($n$), celui de l’ovocyte le pronucléus femelle ($n$) ; ils se rapprochent et s’unissent (**caryogamie**) : c’est la naissance de l’**œuf $2n$**.
 6. L’œuf entame ses premières **mitoses** (segmentation) 24 à 30 heures plus tard.
 
 **3. La réaction acrosomique.**
 
-L’**acrosome** est une vésicule située à l’avant du spermatozoïde, formée à partir du **golgi**. Au contact de la zone pellucide, il libère des enzymes (hyaluronidase, acrosine) qui **dissolvent** les cellules folliculaires et **digèrent** la zone pellucide : c’est un « forage » chimique qui permet au spermatozoïde d’atteindre la membrane de l’ovocyte. Sans cette réaction, le spermatozoïde ne peut pas féconder l’ovule (elle est indispensable en FIV).
+L’**acrosome** est une vésicule située à l’avant du spermatozoïde, formée à partir de l’**appareil de Golgi**. Au contact de la zone pellucide, il libère des enzymes (hyaluronidase, acrosine) qui **dissolvent** les cellules folliculaires et **digèrent** la zone pellucide : c’est un « forage » chimique qui permet au spermatozoïde d’atteindre la membrane de l’ovocyte. Sans cette réaction, le spermatozoïde ne peut pas féconder l’ovule (elle est indispensable en FIV).
 
 **4. La monospermie.**
 
@@ -52,4 +52,4 @@ Si plusieurs spermatozoïdes pénétraient, l’œuf recevrait plusieurs noyaux 
 - **Ovulation → fécondation** : dans les **24 heures**, dans la **trompe de Fallope** ;
 - **Première segmentation** (2 cellules) : **24 à 30 heures** après la fécondation, toujours dans la trompe ;
 - **Nidation** : **7 à 10 jours** après la fécondation, dans l’**utérus** (implantation dans l’endomètre) ;
-- La vie de l’ovule non fécondé ne dépasse pas **24 à 48 heures**.
+- L’ovocyte non fécondé ne reste fécondable qu’environ **24 heures**.

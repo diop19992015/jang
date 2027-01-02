@@ -45,7 +45,7 @@ Quel est le stade de l’embryon au moment de la nidation, environ 7 à 10 jours
 - [ ] Le gamète
 - [x] Le blastocyste
 
-> Après la **segmentation** (mitoses sans croissance), l’embryon passe par la **morula** (amas de 16 cellules, $\approx 3$ jours) puis forme le **blastocyste** ($5$–$6$ jours) : une cavité, la **môle embryonnaire** (future partie embryonnaire) et le **trophoblaste** (futur placenta). C’est le blastocyste qui s’implante dans l’**endomètre** : c’est la **nidation**.
+> Après la **segmentation** (mitoses sans croissance), l’embryon passe par la **morula** (amas de 16 à 32 cellules, $\approx 3$–$4$ jours) puis forme le **blastocyste** ($5$–$6$ jours) : une cavité, le **bouton embryonnaire** (future partie embryonnaire) et le **trophoblaste** (futur placenta). C’est le blastocyste qui s’implante dans l’**endomètre** : c’est la **nidation**.
 
 ## Question
 
@@ -178,3 +178,47 @@ Quel est le premier stade de l'embryon à 16 à 32 cellules, en forme de petite 
 - [ ] La gastrula
 
 > Il est atteint environ 3 jours après la fécondation.
+
+## Question
+
+Que montre l'expulsion du second globule polaire après l'entrée du spermatozoïde ?
+
+- [ ] Que l'ovocyte a été fécondé par deux spermatozoïdes
+- [x] Que l'ovocyte, activé, a terminé sa méiose II
+- [ ] Que la nidation a commencé
+- [ ] Que l'œuf est déjà à deux cellules
+
+> Le globule polaire contient le lot de chromatides que l'ovocyte élimine.
+
+## Question
+
+Outre son noyau, qu'apporte le spermatozoïde à la cellule-œuf humaine ?
+
+- [ ] Ses mitochondries, qui sont conservées
+- [x] Un centriole, nécessaire à la première mitose
+- [ ] Ses réserves nutritives
+- [ ] Son flagelle, qui reste actif
+
+> Le cytoplasme et les réserves de l'œuf viennent de l'ovocyte.
+
+## Question
+
+Sur environ $200$ millions de spermatozoïdes déposés dans le vagin, combien atteignent l'ovocyte ?
+
+- [ ] Tous
+- [ ] Environ la moitié
+- [x] Quelques centaines seulement
+- [ ] Aucun
+
+> Le long trajet dans les voies génitales élimine la plupart d'entre eux.
+
+## Question
+
+Pourquoi un test de grossesse fait deux jours après la fécondation est-il négatif ?
+
+- [ ] Parce que la fécondation n'a pas eu lieu
+- [x] Parce que l'hCG n'est sécrétée qu'à partir de la nidation, vers le 7e jour
+- [ ] Parce que l'hCG est détruite par les règles
+- [ ] Parce que l'embryon ne produit jamais d'hormones
+
+> Elle devient détectable dans le sang environ $8$ à $10$ jours après la fécondation.
