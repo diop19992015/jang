@@ -26,15 +26,15 @@ $$
 | --- | --- | --- | --- |
 | N | T | A | m |
 
-$\theta = 90°$ → $F = BIL$ ; $\theta = 0°$ → $F = 0$.
+$\theta = 90°$ → $F = BIL$ ; $\theta = 0°$ → $F = 0$. Sens : **trois doigts de la main droite** (pouce = $I$, index = $\vec{B}$, majeur = $\vec{F}$). Point d’application : milieu de la portion de conducteur dans le champ.
 :::
 
 :::formule Couple sur une bobine
 $$
-\mathcal{C} = N\,B\,I\,S \quad (\text{N·m})
+\mathcal{C} = N\,I\,S\,B\sin\alpha \quad (\text{N·m}), \qquad \mathcal{C}_{\max} = NBIS
 $$
 
-$\mathcal{C} = 0$ quand la bobine est alignée avec $\vec{B}$, maximal quand elle lui est perpendiculaire.
+$\alpha$ : angle entre la normale à la bobine et $\vec{B}$. $\mathcal{C} = 0$ quand le plan de la bobine est perpendiculaire à $\vec{B}$ ; maximal quand il lui est parallèle.
 :::
 
 :::formule Puissance et rendement
@@ -49,7 +49,7 @@ $$
 
 1. Identifier le dispositif : fil seul (force), bobine (couple), haut-parleur (force variable).
 2. Vérifier la perpendicularité : sinon ajouter $\sin\theta$.
-3. Donner le sens avec la **main gauche**.
+3. Donner le sens avec la règle des **trois doigts de la main droite**.
 4. Pour le moteur : décrire courant → couple → rotation → rôle du **collecteur**.
 5. Pour le haut-parleur : $F = NBLi(t)$ → membrane → onde sonore.
 6. Calculer puissance ($P = \mathcal{C}\omega$, $P = UI$) et rendement si demandé.
@@ -70,5 +70,6 @@ $$
 - **Moteur électrique** : machine convertissant l’énergie électrique en énergie mécanique.
 - **Dynamo / génératrice** : machine inverse (mouvement → courant).
 - **Transducteur** : appareil convertissant une forme d’énergie en une autre (haut-parleur).
-- **Champ radial** : champ dont les lignes sont toujours perpendiculaires à la bobine mobile.
+- **Champ radial** : champ dont les lignes, dirigées selon les rayons, sont partout perpendiculaires au fil de la bobine mobile.
+- **Rails de Laplace** : tige mobile sur deux rails, mise en mouvement par la force de Laplace.
 - **Rendement $\eta$** : rapport de l’énergie utile à l’énergie consommée.

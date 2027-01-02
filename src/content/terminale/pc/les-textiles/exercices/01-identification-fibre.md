@@ -10,7 +10,7 @@ indices:
 
 ## Énoncé
 
-Un tissu a les caractéristiques suivantes : il absorbe immédiatement une goutte d’eau, il brûle avec une odeur de papier blé brûlé, et il résiste moyennement à la traction.
+Un tissu a les caractéristiques suivantes : il absorbe immédiatement une goutte d’eau, il brûle avec une odeur de papier brûlé, et il résiste moyennement à la traction.
 
 1. Déterminer à quelle famille de fibres appartient ce tissu, en justifiant par les deux propriétés pertinentes.
 2. Proposer le composé principal de cette fibre et sa formule.
@@ -23,9 +23,9 @@ Un tissu a les caractéristiques suivantes : il absorbe immédiatement une goutt
 
 Les deux propriétés diagnostiques sont :
 - l’absorption immédiate de la goutte d’eau : le tissu est **hydrophile** ;
-- l’odeur de papier blé brûlé à la flamme : la fibre brûle comme une matière à base de **cellulose**.
+- l’odeur de papier brûlé à la flamme : la fibre brûle comme une matière à base de **cellulose** (le papier est lui-même de la cellulose).
 
-Or les fibres hydrophiles à odeur de papier brûlé sont les fibres à base de cellulose, c’est-à-dire les **fibres naturelles végétales**. Le tissu est donc une fibre végétale (cas typique du coton).
+Les fibres hydrophiles à odeur de papier brûlé sont les fibres cellulosiques : le tissu est très probablement une **fibre naturelle végétale** (cas typique du coton). Ces deux tests ne permettent cependant pas d’écarter la viscose, fibre artificielle faite elle aussi de cellulose.
 
 **2. Composé principal.**
 
@@ -45,8 +45,8 @@ $$
 
 Le **polyester** (ou le nylon) a le comportement inverse : il est **hydrophobe** (la goutte d’eau reste en surface) et il **fond** à la flamme en produisant des gouttelettes.
 
-C’est qu’il ne contient pas de fonctions $\mathrm{-OH}$ en nombre suffisant pour fixer l’eau, et que son squelette polymère fusionne avant de se dégrader : ce sont les caractéristiques des fibres **synthétiques**.
+C’est qu’il ne contient presque pas de groupes $\mathrm{-OH}$ capables de fixer l’eau, et que ce polymère thermoplastique fond avant de se décomposer : ce sont les caractéristiques des fibres **synthétiques**.
 
 :::remarque Bonne pratique de rédaction
-Au BAC, toujours citer la propriété **mesurée** puis la conclusion : « odeur de papier brûlé → cellulose → fibre végétale ». Une réponse du type « c’est du coton car c’est doux » ne rapporte aucun point.
+Toujours citer la propriété **observée** puis la conclusion : « odeur de papier brûlé → cellulose → fibre végétale ». Une réponse du type « c’est du coton car c’est doux » n’est pas une justification.
 :::

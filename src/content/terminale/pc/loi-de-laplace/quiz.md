@@ -178,3 +178,47 @@ Comment fonctionne un haut-parleur ?
 - [ ] Un condensateur se charge et se décharge seul
 
 > Les vibrations de la membrane produisent le son.
+
+## Question
+
+Avec la règle des trois doigts de la main droite, quel doigt indique le sens de la force de Laplace ?
+
+- [ ] Le pouce
+- [ ] L'index
+- [x] Le majeur
+- [ ] L'annulaire
+
+> Pouce = sens du courant, index = sens de $\vec{B}$, majeur = sens de $\vec{F}$ : c'est la traduction du produit vectoriel $\vec{F} = I\vec{L} \wedge \vec{B}$.
+
+## Question
+
+Dans quelle position le couple exercé par un champ uniforme sur une bobine parcourue par un courant est-il nul ?
+
+- [ ] Quand le champ est parallèle au plan de la bobine
+- [x] Quand le plan de la bobine est perpendiculaire au champ
+- [ ] Quand le courant est maximal
+- [ ] Jamais
+
+> La normale à la bobine est alors parallèle à $\vec{B}$ : $\sin\alpha = 0$. C'est une position d'équilibre stable.
+
+## Question
+
+Où est appliquée la force de Laplace qui s'exerce sur une portion rectiligne de conducteur placée dans un champ uniforme ?
+
+- [ ] À l'extrémité de la portion
+- [x] Au milieu de la portion de conducteur placée dans le champ
+- [ ] Au pôle nord de l'aimant
+- [ ] Au générateur
+
+> On la représente par une flèche partant de ce point.
+
+## Question
+
+Sur des rails de Laplace, on inverse à la fois le sens du courant et le sens du champ. Que fait la tige ?
+
+- [ ] Elle part en sens inverse
+- [x] Elle part dans le même sens qu'avant
+- [ ] Elle reste immobile
+- [ ] Elle se soulève
+
+> Chaque inversion change le sens de la force ; deux inversions se compensent.

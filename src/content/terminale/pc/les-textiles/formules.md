@@ -38,7 +38,7 @@ $$
 | Odeur à la flamme | papier brûlé | cellulose (coton, lin, rayonne) |
 | Odeur à la flamme | cheveu brûlé | protéine (laine, soie) |
 | À la flamme | fond et goutte, odeur chimique | synthétique (nylon, polyester) |
-| Goutte d’eau | absorbée immédiatement | hydrophile : coton, laine, rayonne |
+| Goutte d’eau | absorbée immédiatement | hydrophile : coton, lin, viscose |
 | Goutte d’eau | reste en surface | hydrophobe : polyester, acrylique |
 | Étirement | très grande résistance à la traction | nylon, polyester |
 :::
@@ -48,7 +48,7 @@ Les unités de cellulose portent trois fonctions alcool $\mathrm{-OH}$ : elles f
 :::
 
 :::remarque Pourquoi le nylon est-il si résistant ?
-La chaîne du nylon forme de nombreuses liaisons hydrogène entre unités voisines (liaisons amides $\mathrm{-CO{-}NH{-}}$). Ces interactions renforcent les entrelacs de chaînes : d’où son usage en cordage et en filet de pêche.
+Les groupes amide $\mathrm{{-}CO{-}NH{-}}$ de chaînes voisines s’unissent par de nombreuses **liaisons hydrogène** ; l’étirement des fils aligne en outre les chaînes. Ces interactions rendent le nylon très résistant : d’où son usage en cordages et en filets de pêche.
 :::
 
 ## Motifs de polymères
@@ -58,7 +58,7 @@ $$
 \mathrm{-CO{-}NH{-}}
 $$
 
-Relie les acides aminés d’une protéine ; sa combustion libère une odeur de cheveu brûlé.
+Relie les acides aminés d’une protéine. La combustion des protéines (qui contiennent azote et soufre) libère une odeur de cheveu brûlé.
 :::
 
 :::formule Polyamide et polyester
@@ -69,4 +69,6 @@ $$
 $$
 \text{PET} : \ \left[-\mathrm{O{-}(CH_2)_2{-}O{-}CO{-}C_6H_4{-}CO}-\right]_n
 $$
+
+Monomères : nylon 6,6 ← $\mathrm{H_2N{-}(CH_2)_6{-}NH_2}$ + $\mathrm{HOOC{-}(CH_2)_4{-}COOH}$ ; PET ← $\mathrm{HO{-}(CH_2)_2{-}OH}$ + $\mathrm{HOOC{-}C_6H_4{-}COOH}$. Dans les deux cas, chaque liaison formée libère une molécule d’eau (polycondensation).
 :::

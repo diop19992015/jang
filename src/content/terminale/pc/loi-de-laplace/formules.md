@@ -29,11 +29,11 @@ $$
 
 :::formule Couple moteur
 $$
-\mathcal{C} = N\,B\,I\,S \qquad (\text{bobine perpendiculaire au champ})
+\mathcal{C} = N\,B\,I\,S\sin\alpha \qquad (\alpha \text{ = angle entre le vecteur surface, normal à la bobine, et } \vec{B})
 $$
 
 $$
-\mathcal{C} = N\,B\,I\,S\sin\alpha \qquad (\alpha \text{ = angle entre le vecteur surface et } \vec{B})
+\mathcal{C}_{\max} = N\,B\,I\,S \qquad (\text{champ parallèle au plan de la bobine}), \qquad \mathcal{C} = 0 \ (\text{plan perpendiculaire au champ})
 $$
 
 | Grandeur | Unité |
@@ -44,7 +44,7 @@ $$
 :::
 
 :::formule Relation force-couple (bobine rectangulaire $a \times b$)
-Côtés de longueur $a$ soumis à $F = NB I a$ et séparés de $b$ :
+Champ parallèle au plan de la bobine : les deux côtés de longueur $a$, perpendiculaires au champ, subissent des forces opposées $F = NBIa$, dont les droites d’action sont distantes de $b$ :
 $$
 \mathcal{C} = F \times b = N B I (a b) = N B I S
 $$
@@ -112,6 +112,6 @@ Résonance pour $f_0 = \dfrac{1}{2\pi}\sqrt{\dfrac{k}{m}}$.
 
 :::remarque Comparaison moteur / haut-parleur
 - **Moteur** : courant **continu** → couple **constant** → rotation **continue** (collecteur).
-- **Haut-parleur** : courant **variable** → force **variable** → oscillation **linéaire** (pas de collecteur nécessaire).
+- **Haut-parleur** : courant **variable** → force **variable** → oscillation de translation de la membrane (pas de collecteur nécessaire).
 Les deux découlent de la même loi de Laplace.
 :::

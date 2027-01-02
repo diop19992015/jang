@@ -30,7 +30,7 @@ Un mélange textile est composé de **coton** et de **polyester** (PET).
 
 **Partie A**
 
-**1.** Le **coton** est une fibre **naturelle d’origine végétale** (graine du cotonnier). Le **polyester** est une fibre **synthétique**, obtenue à partir de composés issus du pétrole.
+**1.** Le **coton** est une fibre **naturelle d’origine végétale** (poils des graines du cotonnier). Le **polyester** est une fibre **synthétique**, obtenue à partir de composés issus du pétrole.
 
 **2.** L’unité élémentaire de la cellulose est l’anhydroglucose :
 $$
@@ -49,13 +49,13 @@ La chaîne contient donc **120 unités d’anhydroglucose**.
 
 **Partie B**
 
-**5.** (a) Le coton vient d’une culture (graine du cotonnier, cultivée notamment dans la vallée du fleuve Sénégal) ; le polyester est synthétisé à partir de composés pétrochimiques. (b) L’étape la plus polluante est la **teinture** : les bains de colorants rejetsent des eaux chargées de produits chimiques ; le lavage libère aussi des microfibres dans les eaux usées. (c) À la fin de leur vie, les textiles sont en partie recyclés, en partie incinérés ou enfouis : les fibres synthétiques non triées se fragmentent en microfibres persistantes.
+**5.** (a) Le coton vient d’une culture (le cotonnier, cultivé au Sénégal surtout dans le sud-est, régions de Tambacounda et Kolda), qui consomme de l’eau, des engrais et des pesticides ; le polyester est synthétisé par polycondensation à partir de composés issus du pétrole. (b) L’étape la plus polluante est la **teinture** : les bains de colorants rejettent des eaux chargées de produits chimiques ; le lavage libère aussi des microfibres dans les eaux usées. (c) À la fin de leur vie, les textiles sont en partie recyclés, en partie incinérés ou enfouis : les fibres synthétiques non triées se fragmentent en microfibres persistantes.
 
 **6.** Deux actions adaptées au contexte sénégalais :
 1. **Le tri et le réemploi** : collecter les vêtements usés dans les quartiers et les réemployer (vente de vêtements de seconde main, dons) plutôt que de les enfouir.
 2. **La prévention et l’éducation** : réduire l’achat de vêtements jetables, favoriser les fibres locales (coton du Sénégal) dont la filière peut être mieux contrôlée, et sensibiliser au lavage sélectif qui limite les microfibres.
 
-:::methode Ce que le correcteur attend
+:::methode Points clés
 - Classement exact des deux fibres avec justification par l’origine.
 - Formule et masse molaire justifiées par le calcul des masses atomiques.
 - $n$ calculé, interprété en phrases et sans unité.

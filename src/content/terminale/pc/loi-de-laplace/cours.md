@@ -14,21 +14,25 @@ partie: Physique — Électromagnétisme
 source: https://samacours.com/programmes/terminale/sciences
 ---
 
-:::remarque À quoi ça sert au BAC ?
-La loi de Laplace est la **transformation électrique → mouvement** : elle fait tourner les moteurs et faire vibrer les haut-parleurs. Le BAC y associe systématiquement trois questions : calculer une force ($F = BIL$), donner son sens (main gauche), et décrire l’application (moteur avec collecteur, haut-parleur avec courant variable). C’est un chapitre court, très scolaire, où les points se prennent facilement si la règle du sens est maîtrisée.
+:::remarque Objectif du chapitre
+Un conducteur parcouru par un courant et placé dans un champ magnétique subit une force : la **force de Laplace**. C’est elle qui transforme l’énergie électrique en mouvement dans les moteurs et les haut-parleurs. On étudie ses caractéristiques (direction, sens par la règle des trois doigts de la main droite, intensité $F = IL B\sin\theta$), l’expérience des rails de Laplace, le couple exercé sur une bobine, puis le moteur à courant continu et le haut-parleur.
 :::
 
 ## La force de Laplace
 
 :::formule Force sur un conducteur rectiligne
-Un conducteur de longueur $L$ parcouru par un courant $I$ est placé dans un champ magnétique uniforme $\vec{B}$. Il subit la force :
+Une portion rectiligne de conducteur, de longueur $L$, parcourue par un courant $I$ et placée dans un champ magnétique uniforme $\vec{B}$, subit la force de Laplace :
 
 $$
 \vec{F} = I\,\vec{L} \wedge \vec{B}, \qquad
-\boxed{F = B\,I\,L\,\sin\theta}
+\boxed{F = I\,L\,B\,\sin\theta}
 $$
 
-$\theta$ = angle entre le conducteur et le champ.
+où $\vec{L}$ est orienté dans le sens du courant et $\theta$ est l’angle entre $\vec{L}$ et $\vec{B}$. Caractéristiques de $\vec{F}$ :
+- **point d’application** : le milieu de la portion de conducteur placée dans le champ ;
+- **direction** : perpendiculaire au plan formé par le conducteur et $\vec{B}$ ;
+- **sens** : tel que le trièdre $(I\vec{L}, \vec{B}, \vec{F})$ soit direct ;
+- **intensité** : $F = ILB\sin\theta$.
 
 | Cas | Résultat |
 | --- | --- |
@@ -36,24 +40,26 @@ $\theta$ = angle entre le conducteur et le champ.
 | Fil parallèle à $\vec{B}$ ($\theta = 0°$) | $F = 0$ |
 :::
 
-:::formule Conditions de validité
-- le champ est **uniforme** et le conducteur **rectiligne** ;
-- $\vec{F}$ est perpendiculaire au plan formé par le fil et $\vec{B}$ ;
-- le fil ne doit pas être parallèle à $\vec{B}$.
+:::remarque Conditions d’utilisation
+La formule s’applique à une portion **rectiligne** de conducteur placée dans un champ **uniforme**. La force est nulle si le conducteur est parallèle au champ.
 :::
 
-:::methode Donner le sens de la force (main gauche)
-1. Le champ $\vec{B}$ entre par la **paume** de la main gauche.
-2. Le **pouce** prend le sens du courant $I$ dans le conducteur.
-3. L’**index** donne le sens de la force $\vec{F}$.
+:::methode Donner le sens de la force (règle des trois doigts de la main droite)
+1. Le **pouce** indique le sens du courant $I$ (sens de $I\vec{L}$).
+2. L’**index** indique le sens du champ $\vec{B}$.
+3. Le **majeur**, tendu perpendiculairement aux deux autres, donne le sens de la force $\vec{F}$.
 
-Sur un schéma, toujours flécher $\vec{F}$ : un résultat sans sens ne vaut qu’une moitié de point.
+On peut aussi utiliser le bonhomme d’Ampère : couché sur le conducteur, le courant lui entrant par les pieds et sortant par la tête, regardant dans le sens de $\vec{B}$, il a la force à sa gauche. Sur un schéma, toujours représenter $\vec{F}$ par une flèche.
+:::
+
+:::exemple Les rails de Laplace
+Une tige métallique mobile est posée sur deux rails horizontaux reliés à un générateur, dans le champ vertical d’un aimant en U. À la fermeture du circuit, la tige roule le long des rails : elle subit la force de Laplace, horizontale et perpendiculaire à la tige. Si l’on inverse le sens du courant **ou** le sens du champ, la tige part dans l’autre sens ; si l’on inverse les deux, le sens est inchangé. Quand la tige se déplace de $d$ dans le sens de $\vec{F}$, la force effectue le travail $W = F\,d$.
 :::
 
 :::erreur Les erreurs qui coûtent des points
 1. Oublier $\sin\theta$ : $F = BIL$ n’est valable que si le fil est **perpendiculaire** au champ.
 2. Confondre force sur un **fil** ($F = BIL$) et force sur une **charge** ($F = qvB$).
-3. Appliquer la règle de la main droite pour la force (elle est réservée au sens de $\vec{B}$ autour d’un fil).
+3. Utiliser une « règle de la main gauche » apprise de travers : elle donne facilement la force dans le mauvais sens. La règle des trois doigts de la main droite (pouce = $I$, index = $\vec{B}$, majeur = $\vec{F}$) suit directement le produit vectoriel.
 4. Donner un résultat sans unité : $[B][I][L] = \text{T·A·m} = \text{N}$. ✓
 :::
 
@@ -68,10 +74,10 @@ Cette force, modeste sur un seul fil, se multiplie par le nombre de spires dans 
 ## Couple et rotation : le moteur électrique
 
 :::formule Couple résultant sur une bobine
-Une bobine rectangulaire de $N$ spires, de surface $S$, parcourue par un courant $I$, placée dans un champ $\vec{B}$ **perpendiculaire au plan de la bobine**, subit un **couple** qui la fait tourner :
+Une bobine rectangulaire de $N$ spires, de surface $S$, parcourue par un courant $I$ et mobile autour d’un axe, est placée dans un champ uniforme $\vec{B}$. Les forces de Laplace sur deux côtés opposés forment un **couple** qui la fait tourner. Ce couple est **maximal quand le champ est parallèle au plan de la bobine** :
 
 $$
-\boxed{\mathcal{C} = N\,B\,I\,S}
+\boxed{\mathcal{C}_{\max} = N\,B\,I\,S}
 $$
 
 | Grandeur | Unité SI |
@@ -82,16 +88,16 @@ $$
 :::
 
 :::definition Couple et angle
-Plus généralement, pour une bobine de moment magnétique $\vec{\mu} = NI\vec{S}$ :
+Plus généralement, pour une bobine de moment magnétique $\vec{\mu} = NI\vec{S}$ (le vecteur surface $\vec{S}$ est normal au plan de la bobine) :
 $$
-\mathcal{C} = \mu B \sin\alpha
+\mathcal{C} = N\,I\,S\,B \sin\alpha
 $$
-où $\alpha$ est l’angle entre le vecteur surface de la bobine et $\vec{B}$. Le couple est **nul** quand la bobine est alignée avec le champ (position d’équilibre stable) et **maximal** quand elle lui est perpendiculaire.
+où $\alpha$ est l’angle entre $\vec{S}$ (la normale) et $\vec{B}$. Le couple est **nul** quand le plan de la bobine est **perpendiculaire** au champ ($\alpha = 0$ : position d’équilibre stable, le flux est alors maximal) et **maximal** quand le plan de la bobine est **parallèle** au champ ($\alpha = 90°$).
 :::
 
 :::methode Fonctionnement d’un moteur à courant continu
 1. Le courant circule dans la bobine : le couple $\mathcal{C} = NBIS$ la fait tourner.
-2. À la position d’équilibre, le couple s’annule et le couple moteur serait inverse : le **collecteur** (balais + demi-bagues) **inverse le courant** au bon moment.
+2. Quand le plan de la bobine devient perpendiculaire au champ, le couple s’annule ; au-delà, il s’inverserait et ramènerait la bobine en arrière. Le **collecteur** (balais + demi-bagues) **inverse le courant** dans la bobine à ce moment-là.
 3. La bobine continue donc de tourner dans le même sens : l’énergie électrique est convertie en énergie mécanique.
 4. En régime permanent, le couple moteur équilibre le couple résistant (frottements, charge).
 :::
@@ -119,8 +125,8 @@ $$
 Les 12 W restants se dissipent en chaleur (frottements, résistance des bobines).
 :::
 
-:::remarque Au Sénégal
-Les moteurs électriques sont partout : pompes d’irrigation de la vallée du fleuve Sénégal, ventilateurs, machines à laver, moteurs des *gbak* (motos-taxis) électriques et groupes électrogènes. Comprendre la conversion électrique → mécanique, c’est comprendre le fonctionnement de la chaîne énergétique du pays.
+:::remarque Applications
+Les moteurs électriques sont partout : pompes d’irrigation et de forage, ventilateurs, machines à laver, ventilateurs d’ordinateur, trains électriques comme le TER de Dakar, voitures électriques. La conversion inverse (mouvement → électricité) se fait dans les alternateurs des centrales et des groupes électrogènes.
 :::
 
 ## Le haut-parleur
@@ -130,8 +136,8 @@ Le haut-parleur est un **transducteur** qui convertit un signal électrique (cou
 :::
 
 :::formule Principe du haut-parleur
-- Une bobine mobile est placée dans le **champ radial** d’un aimant permanent : elle est toujours **perpendiculaire** au champ, donc $F = BIL$ sans facteur $\sin\theta$.
-- Le courant $i(t)$ du signal audio est variable : $F(t) = B\,L\,N\, i(t)$.
+- Une bobine mobile est placée dans l’entrefer d’un aimant permanent, où le champ est **radial** : en chaque point, le fil est **perpendiculaire** au champ, donc pas de facteur $\sin\theta$. Les forces sur tous les éléments de fil sont dirigées selon l’axe de la bobine et s’ajoutent.
+- Le courant $i(t)$ du signal audio est variable : $F(t) = N\,L\,B\, i(t)$, où $L$ est la longueur d’une spire ($NL$ = longueur totale du fil dans le champ).
 - La force est **proportionnelle au courant** : elle suit exactement le signal.
 - La bobine entraîne la membrane, qui comprime et dilate l’air : l’onde sonore reproduit le signal électrique.
 :::
@@ -142,7 +148,7 @@ F(t) = N\,B\,L\,i(t), \qquad
 m\frac{d^{2}x}{dt^{2}} + r\frac{dx}{dt} + kx = F(t)
 $$
 
-Le second membre traduit l’inertie de la membrane, sa frottement et sa raideur. Quand la fréquence du signal est égale à la **fréquence propre** de la membrane, l’amplitude est maximale : c’est la **résonance** du système.
+Le premier membre traduit l’inertie de l’équipage mobile (masse $m$), les frottements ($r$) et la raideur de la suspension ($k$) ; le second membre est la force de Laplace excitatrice. Quand la fréquence du signal est voisine de la **fréquence propre** $f_0 = \frac{1}{2\pi}\sqrt{k/m}$, l’amplitude est maximale : c’est la **résonance**.
 :::
 
 :::methode Expliquer le haut-parleur en cinq points
@@ -150,7 +156,7 @@ Le second membre traduit l’inertie de la membrane, sa frottement et sa raideur
 2. Courant variable → force variable : $F = NBLi(t)$.
 3. Force perpendiculaire → déplacement de la membrane.
 4. Membrane et air : génération de l’onde sonore.
-5. Signal négatif → force inversée → membrane repousse : le son est restitué dans les deux sens de vibration.
+5. Courant négatif → force inversée → la membrane part dans l’autre sens : elle vibre à la fréquence du signal.
 :::
 
 :::piege « Le haut-parleur crée l’énergie du son »
@@ -170,14 +176,14 @@ Non : il **convertit** l’énergie électrique en énergie acoustique. Le coura
 :::
 
 :::remarque Principe de réciprocité
-Si l’on fait tourner la bobine d’un haut-parleur, on mesure une tension : c’est un **micro**. De même, un moteur peut servir de **génératrice**. Ce principe de réciprocité (effet moteur ↔ effet générateur) est au cœur des machines électriques.
+Si l’on fait vibrer la membrane d’un haut-parleur (en parlant devant), la bobine se déplace dans le champ et une tension induite apparaît à ses bornes : il fonctionne en **microphone**. De même, un moteur à courant continu entraîné mécaniquement fonctionne en **génératrice**. Cette réversibilité (effet moteur ↔ induction) est au cœur des machines électriques.
 :::
 
 ## Ce qu’il faut retenir
 
-- Force de Laplace : $\vec{F} = I\vec{L} \wedge \vec{B}$, $F = BIL\sin\theta$ ; nulle si le fil est parallèle au champ.
-- Sens : **main gauche** (paume = $\vec{B}$, pouce = $I$, index = $F$).
-- Couple sur une bobine : $\mathcal{C} = NBIS$ (N·m) ; couple nul aligné sur le champ, maximal perpendiculaire.
+- Force de Laplace : $\vec{F} = I\vec{L} \wedge \vec{B}$, $F = ILB\sin\theta$, appliquée au milieu de la portion dans le champ ; nulle si le fil est parallèle au champ.
+- Sens : règle des **trois doigts de la main droite** (pouce = $I$, index = $\vec{B}$, majeur = $\vec{F}$).
+- Couple sur une bobine : $\mathcal{C} = NISB\sin\alpha$ (N·m) ; maximal ($NBIS$) quand le plan de la bobine est parallèle au champ, nul quand il lui est perpendiculaire.
 - **Moteur** : courant + champ → couple → rotation ; le **collecteur** inverse le courant pour assurer la rotation continue ; $P = \mathcal{C}\omega$.
-- **Haut-parleur** : champ radial, force $F = NBLi(t)$ proportionnelle au courant, membrane → son.
+- **Haut-parleur** : champ radial, force $F = NLBi(t)$ proportionnelle au courant, membrane → son ; réversible en microphone.
 - Rendement : $\eta = P_{\text{méc}}/P_{\text{élec}}$, toujours inférieur à 100 %.

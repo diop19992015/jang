@@ -25,7 +25,7 @@ source: https://samacours.com/programmes/terminale/sciences
 :::
 
 :::formule Propriétés-clés à retenir
-- **Hygrométrie** : coton, laine, rayonne absorbent l’eau ; polyester et nylon presque pas.
+- **Hygrométrie** : coton, laine, viscose absorbent beaucoup d’humidité ; polyester et acrylique presque pas (nylon un peu).
 - **Flamme** : cellulose → odeur de papier brûlé ; protéine → odeur de cheveu brûlé ; synthétique → fond et goutte.
 - **Résistance** : les synthétiques résistent mieux à la traction que les fibres naturelles.
 :::
@@ -35,6 +35,7 @@ source: https://samacours.com/programmes/terminale/sciences
 - **Laine (kératine)** : acides aminés reliés par des **liaisons peptidiques** $\mathrm{-CO{-}NH{-}}$.
 - **Nylon 6,6** : polyamide, $\left[-\mathrm{NH{-}(CH_2)_6{-}NH{-}CO{-}(CH_2)_4{-}CO}-\right]_n$.
 - **Polyester (PET)** : $\left[-\mathrm{O{-}(CH_2)_2{-}O{-}CO{-}C_6H_4{-}CO}-\right]_n$.
+- Nylon 6,6 = hexane-1,6-diamine + acide hexanedioïque (**polycondensation**, élimination d’eau) ; acrylique = polyaddition de l’acrylonitrile $\mathrm{CH_2{=}CH{-}CN}$.
 :::
 
 ## Méthode express
@@ -42,7 +43,7 @@ source: https://samacours.com/programmes/terminale/sciences
 1. Lire l’étiquette : nommer les fibres citées et leur famille (naturelle, artificielle, synthétique).
 2. Si une fibre est inconnue : test de flamme (odeur) + test d’absorption d’eau + toucher.
 3. Justifier par **deux propriétés** au minimum.
-4. Relier la propriété à la structure : fonctions $\mathrm{-OH}$ → hygrométrie ; liaison peptidique → dégradation avant fusion ; liaison amide → nylon.
+4. Relier la propriété à la structure : fonctions $\mathrm{-OH}$ → hygrométrie ; protéine (azote, soufre) → odeur de cheveu brûlé, pas de fusion ; polymère thermoplastique → fusion.
 5. Pour un exposé : origine → fabrication → fin de vie → solutions.
 
 :::erreur Les erreurs qui coûtent des points
@@ -62,3 +63,5 @@ source: https://samacours.com/programmes/terminale/sciences
 - **Polyamide** : polymère à liaisons amides (nylon).
 - **Polyester** : polymère à fonctions ester (PET).
 - **Artificielle** : fibre issue de la transformation chimique d’une matière naturelle.
+- **Synthétique** : fibre dont le polymère est fabriqué à partir de petites molécules (souvent issues du pétrole).
+- **Degré de polymérisation** : nombre de motifs d’une chaîne, $n = M/M_{\text{motif}}$.

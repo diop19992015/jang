@@ -18,11 +18,11 @@ Un fil droit de longueur $L = 12$ cm, perpendiculaire à un champ magnétique un
 
 1. Calculer l’intensité de la force subie par le fil.
 2. On oriente le fil à 30° du champ : que devient la force ?
-3. Donner le sens de la force si le courant va vers l’est et le champ vers le haut (règle de la main gauche).
+3. Donner le sens de la force si le courant va vers l’est et le champ vers le haut (règle des trois doigts de la main droite).
 
 **Partie B**
 
-Une bobine de $N = 50$ spires, de surface $S = 4{,}0 \times 10^{-3}$ m², parcourue par $I = 2{,}0$ A, est perpendiculaire au champ.
+Une bobine de $N = 50$ spires, de surface $S = 4{,}0 \times 10^{-3}$ m², parcourue par $I = 2{,}0$ A, est placée de façon que le champ soit parallèle à son plan (le couple est alors maximal). On admet que le couple moyen du moteur en rotation a cette valeur.
 
 4. Calculer le couple qui s’exerce sur la bobine.
 5. Calculer la puissance mécanique développée à $n = 3\,000$ tr·min$^{-1}$ (en watts).
@@ -46,11 +46,11 @@ $$
 
 La force est divisée par deux : elle vaut **0,060 N**.
 
-**3.** Main gauche : $\vec{B}$ (vers le haut) entre dans la paume, le pouce dans le sens du courant (vers l’est) ; l’index donne la force dirigée **vers le sud** (perpendiculairement au plan formé par l’est et le haut).
+**3.** Règle des trois doigts de la main droite : pouce vers l’est (courant), index vers le haut (champ) ; le majeur pointe **vers le sud**. Vérification par le produit vectoriel, avec $\vec{e}_x$ vers l’est, $\vec{e}_y$ vers le nord et $\vec{e}_z$ vers le haut : $\vec{e}_x \wedge \vec{e}_z = -\vec{e}_y$, c’est-à-dire vers le sud. La force est horizontale, perpendiculaire au fil et au champ.
 
 **Partie B**
 
-**4.** Couple :
+**4.** Couple (maximal, car le champ est parallèle au plan de la bobine) :
 $$
 \mathcal{C} = N B I S = 50 \times 0{,}25 \times 2{,}0 \times 4{,}0 \times 10^{-3}
 $$

@@ -178,3 +178,47 @@ Que risque un pull en laine lavé à l'eau très chaude et frotté fortement ?
 - [ ] De fondre
 
 > Les écailles des fibres de laine s'accrochent entre elles.
+
+## Question
+
+À partir de quel monomère obtient-on l'acrylique (polyacrylonitrile) ?
+
+- [ ] L'acétonitrile $\mathrm{CH_3{-}CN}$
+- [x] L'acrylonitrile $\mathrm{CH_2{=}CH{-}CN}$
+- [ ] L'éthylène $\mathrm{CH_2{=}CH_2}$
+- [ ] Le glucose
+
+> C'est une polyaddition : la double liaison $\mathrm{C{=}C}$ s'ouvre pour enchaîner les motifs $\mathrm{{-}CH_2{-}CH(CN){-}}$.
+
+## Question
+
+Quel type de réaction permet d'obtenir le nylon 6,6 et le PET ?
+
+- [ ] Une polyaddition, sans sous-produit
+- [x] Une polycondensation, avec élimination de petites molécules d'eau
+- [ ] Une saponification
+- [ ] Une combustion
+
+> Chaque liaison amide (nylon) ou ester (PET) formée libère une molécule d'eau.
+
+## Question
+
+Pourquoi la laine dégage-t-elle une odeur de cheveu brûlé et ne fond-elle pas ?
+
+- [ ] Parce qu'elle est faite de cellulose
+- [x] Parce qu'elle est formée de kératine, une protéine contenant azote et soufre, dont les chaînes liées entre elles se décomposent sans fondre
+- [ ] Parce qu'elle contient du pétrole
+- [ ] Parce qu'elle est thermoplastique
+
+> Les fibres synthétiques, thermoplastiques, fondent au contraire en gouttelettes.
+
+## Question
+
+Quel est le degré de polymérisation d'une chaîne de nylon 6,6 de masse molaire $22\,600\ \mathrm{g\cdot mol^{-1}}$ (motif de $226\ \mathrm{g\cdot mol^{-1}}$) ?
+
+- [ ] $10$
+- [x] $100$
+- [ ] $1\,000$
+- [ ] $226$
+
+> $n = M / M_{\text{motif}} = 22\,600 / 226 = 100$.
