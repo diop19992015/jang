@@ -144,7 +144,7 @@ Comment appelle-t-on le tissu du cœur responsable de l'automatisme ?
 - [ ] Le tissu osseux
 - [ ] Le tissu épithélial
 
-> Il comprend le nœud sinusal, le nœud AV et le faisceau de His.
+> Il comprend le nœud sinusal, le nœud auriculo-ventriculaire, le faisceau de His et le réseau de Purkinje.
 
 ## Question
 
@@ -178,3 +178,47 @@ Que montre un tracé d'ECG où les ondes P ne sont pas suivies de complexes QRS 
 - [ ] Une absence d'activité des oreillettes
 
 > L'excitation née dans les oreillettes n'atteint plus les ventricules.
+
+## Question
+
+Qu'est-ce qui explique, à l'échelle cellulaire, l'automatisme des cellules nodales ?
+
+- [ ] Leur potentiel de repos très stable
+- [x] Une dépolarisation spontanée et lente de leur membrane jusqu'au seuil (potentiel de pacemaker)
+- [ ] La libération d'acétylcholine par le nerf vague
+- [ ] Leur contraction très puissante
+
+> Chaque fois que le seuil est atteint, un potentiel d'action naît et se propage à tout le cœur.
+
+## Question
+
+Pourquoi le muscle cardiaque ne peut-il pas être tétanisé ?
+
+- [ ] Parce qu'il n'est pas excitable
+- [x] Parce que sa période réfractaire est longue et dure presque toute la contraction
+- [ ] Parce qu'il n'a pas de fibres striées
+- [ ] Parce qu'il est commandé par le cerveau
+
+> Le cœur se relâche donc toujours entre deux contractions, ce qui permet son remplissage.
+
+## Question
+
+Chez la grenouille, où se trouve le centre d'automatisme le plus rapide ?
+
+- [ ] Dans le ventricule
+- [ ] Dans l'aorte
+- [x] Dans le sinus veineux, qui précède l'oreillette
+- [ ] Dans la moelle épinière
+
+> La première ligature de Stannius, entre le sinus veineux et les oreillettes, le met en évidence.
+
+## Question
+
+Sur un ECG, les ondes P sont absentes mais les complexes QRS sont réguliers toutes les $1{,}2\ \mathrm{s}$. Quelle est la fréquence cardiaque ?
+
+- [ ] $72\ \mathrm{min^{-1}}$
+- [x] $50\ \mathrm{min^{-1}}$
+- [ ] $12\ \mathrm{min^{-1}}$
+- [ ] $120\ \mathrm{min^{-1}}$
+
+> $f = 60 / 1{,}2 = 50\ \mathrm{min^{-1}}$ : rythme de secours imposé par le nœud auriculo-ventriculaire.

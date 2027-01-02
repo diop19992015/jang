@@ -1,9 +1,9 @@
 ## Mise en évidence de l’automatisme
 
 :::formule Protocole expérimental
-1. **Extraire** le cœur (grenouille, lapin, oiseau) et le placer dans une **solution physiologique** (sérum de Ringer, $37\ ^\circ$C).
+1. **Extraire** le cœur et le placer dans une **solution physiologique** (liquide de Ringer à température ambiante pour la grenouille, liquide oxygéné à $37\ ^\circ$C pour un mammifère).
 2. **Observer** : le cœur continue de se contracter rythmiquement.
-3. **Sectionner** les nerfs rachidiens et le vague : le cœur **continue de battre**.
+3. Chez l’animal entier, **sectionner** les nerfs cardiaques (vagues et sympathiques) : le cœur **continue de battre**.
 4. **Isoler** oreillettes et ventricules : chaque partie bat à **sa propre** fréquence.
 5. **Détruire le nœud sinusal** : le rythme ralentit → un autre pacemaker prend le relais.
 :::
@@ -24,8 +24,8 @@ Mis in vitro, le cœur bat autour de $100$ min$^{-1}$ (grenouille : $30$–$40$)
 :::formule Tableau de référence — le pacemaker et ses suppléants
 | Élément | Localisation | Fréquence intrinsèque | Rôle |
 | --- | --- | --- | --- |
-| Nœud sinusal (Keith-Flack) | haut de l’**oreillette droite** | $60$–$100$ min$^{-1}$ | **déclenche** l’automatisme |
-| Nœud AV (Aschoff-Tawara) | cloison auriculo-ventriculaire | $40$–$60$ min$^{-1}$ | relais + **retard** de conduction |
+| Nœud sinusal (Keith et Flack) | paroi de l’**oreillette droite** | $60$–$100$ min$^{-1}$ | **déclenche** l’excitation |
+| Nœud auriculo-ventriculaire (Aschoff-Tawara) | bas de la cloison interauriculaire | $40$–$60$ min$^{-1}$ | relais + **retard** de conduction |
 | Faisceau de His | cloison interventriculaire | $30$–$40$ min$^{-1}$ | transmission |
 | Réseau de Purkinje | paroi ventriculaire | $20$–$40$ min$^{-1}$ | distribution rapide dans les ventricules |
 :::
@@ -34,11 +34,11 @@ Mis in vitro, le cœur bat autour de $100$ min$^{-1}$ (grenouille : $30$–$40$)
 $$
 f_{\text{sinus}} > f_{\text{AV}} > f_{\text{Purkinje}}
 $$
-Le pacemaker le plus rapide **inhibe** les autres. En cas de défaillance sinusal, le nœud AV devient le rythme de secours (ralentissement), Purkinje en dernier recours.
+Le pacemaker le plus rapide **impose son rythme** aux autres. En cas de défaillance sinusale, le nœud auriculo-ventriculaire impose un rythme de secours (ralenti), le réseau de His-Purkinje en dernier recours.
 :::
 
 :::formule Schéma légendé — parcours de l’influx
-1. **Nœud sinusal** (déclenchement) → 2. contraction des **oreillettes** → 3. **nœud AV** (retard $\approx 0{,}1$ s) → 4. **faisceau de His** → 5. **branches** → 6. **réseau de Purkinje** → 7. contraction des **ventricules** de bas en haut.
+1. **Nœud sinusal** (déclenchement) → 2. contraction des **oreillettes** → 3. **nœud AV** (retard $\approx 0{,}1$ s) → 4. **faisceau de His** → 5. **branches** → 6. **réseau de Purkinje** → 7. contraction des **ventricules**, de la pointe vers la base (le sang est ainsi chassé vers les artères).
 :::
 
 :::remarque Pourquoi un retard au nœud AV ?
@@ -51,7 +51,7 @@ Le retard permet aux oreillettes de **se vider complètement** dans les ventricu
 | Élément | Activité électrique | Phase cardiaque |
 | --- | --- | --- |
 | **Onde P** | dépolarisation des oreillettes | contraction auriculaire |
-| **Intervalle P-Q** | propagation jusqu’au nœud AV | retard auriculo-ventriculaire |
+| **Intervalle P-Q** | passage par le nœud AV | retard auriculo-ventriculaire |
 | **Complexe QRS** | dépolarisation des ventricules | contraction ventriculaire |
 | **Onde T** | repolarisation ventriculaire | relâchement ventriculaire |
 :::

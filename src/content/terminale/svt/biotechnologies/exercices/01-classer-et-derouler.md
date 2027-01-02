@@ -25,7 +25,7 @@ indices:
 
 **2. Culture in vitro.**
 
-La culture *in vitro* est la multiplication d’un **extrait de tissu** ou de **cellules isolées** en dehors de l’organisme, dans un **milieu nutritif stérile** (glucose, sels minéraux, vitamines, facteurs de croissance) maintenu à **$37\ ^\circ\mathrm{C}$** et à un pH constant. Trois applications : (1) la production de **vaccins** en cultivant les virus sur cellules ; (2) l’obtention d’un **caryotype** pour diagnostiquer la trisomie 21 à partir de lymphocytes mis en division ; (3) les **tests de médicaments** sur cellules humaines avant les essais sur l’animal, ou encore la conservation des lignées par cryopréservation à $-196\ ^\circ\mathrm{C}$.
+La culture *in vitro* est la multiplication d’un **extrait de tissu** ou de **cellules isolées** en dehors de l’organisme, dans un **milieu nutritif stérile** (glucose, sels minéraux, vitamines, facteurs de croissance) maintenu à **$37\ ^\circ\mathrm{C}$** et à un pH constant. Trois applications : (1) la production de **vaccins** en cultivant les virus sur cellules ; (2) l’obtention d’un **caryotype** pour diagnostiquer la trisomie 21 à partir de cellules mises en division ; (3) les **tests de médicaments** sur cellules humaines avant les essais sur l’animal. On peut citer aussi la **micropropagation** des plantes et la production de peau pour les grands brûlés.
 
 **3. Les six étapes de la FIV.**
 
@@ -33,7 +33,7 @@ La culture *in vitro* est la multiplication d’un **extrait de tissu** ou de **
 2. **Ponction folliculaire** : prélèvement des **ovocytes** mûrs par voie vaginale.
 3. **Fécondation in vitro** : les ovocytes sont mis en contact avec les spermatozoïdes dans un milieu de culture (ou **ICSI** : injection d’un spermatozoïde dans l’ovocyte).
 4. **Suivi de la segmentation** : l’œuf fécondé se divise par **mitoses** successives (2, 4, 8 cellules) jusqu’au stade **blastocyste**.
-5. **Transfert embryonnaire** : dépose un ou deux embryons dans l’utérus, où aura lieu la **nidation**.
+5. **Transfert embryonnaire** : on dépose un ou deux embryons dans l’utérus, où pourra avoir lieu la **nidation**.
 6. **Congélation** des embryons surnuméraires à $-196\ ^\circ\mathrm{C}$, avec possible **diagnostic préimplantatoire** avant le transfert.
 
 **4. Clonage par transfert de noyau.**

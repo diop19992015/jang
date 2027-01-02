@@ -29,7 +29,7 @@ En 1996, la brebis Dolly est née de la combinaison d’une cellule prélevée s
 - (ii) La PCR permet de traduire le gène de la drépanocytose en protéine fonctionnelle.
 - (iii) Un OGM obtenu par transfert de gène résiste à la sécheresse grâce au gène introduit.
 
-1. (3 pts) Document 1 : identifier les étapes A à C et donner la base biologique de chaque étape.
+1. (3 pts) Document 1 : identifier les étapes A à D et donner la base biologique de chaque étape.
 2. (3 pts) Document 2 : décrire le principe du clonage mis en œuvre, puis donner l’origine de l’ADN nucléaire et de l’ADN mitochondrial de Dolly.
 3. (2 pts) Document 3 : corriger les affirmations fausses (i) et (ii), en précisant le rôle exact de l’outil concerné.
 4. (2 pts) Développer une application des biotechnologies au Sénégal (santé ou agriculture) en expliquant le principe de la technique utilisée.
@@ -41,10 +41,11 @@ En 1996, la brebis Dolly est née de la combinaison d’une cellule prélevée s
 - **Étape A = la ponction folliculaire** : après **stimulation ovarienne** (hormones), les ovocytes mûrs sont prélevés. Base biologique : maturation de **plusieurs follicules** au lieu d’un seul, permettant d’obtenir plusieurs ovocytes utilisables.
 - **Étape B = la fécondation in vitro** : les ovocytes sont mis en contact avec les spermatozoïdes en conditions contrôlées. Base biologique : **fusion des gamètes** (rencontre des noyaux), qui se produit normalement dans la trompe.
 - **Étape C = la segmentation** : l’œuf se divise par **mitoses** successives sans croissance de volume (2, 4, 8 cellules), donnant un embryon puis un blastocyste. Base biologique : **mitose** (division du noyau et de la cellule), premier développement de l’embryon.
+- **Étape D = le transfert embryonnaire** : les embryons sont déposés dans l’utérus. Base biologique : la **nidation** de l’embryon dans la muqueuse utérine, préparée par les hormones (progestérone). On transfère deux embryons pour augmenter les chances de grossesse, au risque d’une grossesse gémellaire.
 
 **2. Document 2 — le clonage.**
 
-Le principe est le **transfert de noyau** : (1) l’**ovocyte** a été **énucléé** (son noyau retiré) ; (2) le **noyau d’une cellule somatique** de la brebis adulte (mamelle) y a été transféré et la cellule reconstituée activée ; (3) la cellule a divisé par **mitoses** comme un œuf fécondé, donnant un embryon ; (4) l’embryon a été implanté dans une **mère porteuse**. Origine de l’ADN : l’**ADN nucléaire** provient de la brebis **donneuse de la cellule somatique** (la génitrice nucléaire), tandis que l’**ADN mitochondrial** provient de l’**ovocyte énucléé** — ce qui fait que Dolly n’est pas un clone parfait. Le vieillissement prématuré observé rappelle que le clone hérite aussi de l’**âge biologique** de ses cellules (télomères) et que l’environnement joue un rôle.
+Le principe est le **transfert de noyau** : (1) l’**ovocyte** a été **énucléé** (son noyau retiré) ; (2) le **noyau d’une cellule somatique** de la brebis adulte (mamelle) y a été transféré et la cellule reconstituée activée ; (3) la cellule s’est divisée par **mitoses** comme un œuf fécondé, donnant un embryon ; (4) l’embryon a été implanté dans une **mère porteuse**. Origine de l’ADN : l’**ADN nucléaire** provient de la brebis **donneuse de la cellule somatique** (la génitrice nucléaire), tandis que l’**ADN mitochondrial** provient de l’**ovocyte énucléé** — ce qui fait que Dolly n’est pas un clone parfait. On a supposé que Dolly avait hérité de l’**âge biologique** de la cellule adulte donneuse (télomères plus courts) ; cette hypothèse reste discutée, car d’autres clones ont vieilli normalement. Le vieillissement dépend aussi de l’environnement et des conditions d’élevage.
 
 **3. Document 3 — corriger les affirmations.**
 
@@ -54,13 +55,13 @@ Le principe est le **transfert de noyau** : (1) l’**ovocyte** a été **énucl
 
 **4. Application au Sénégal.**
 
-*Exemple en santé* : le **diagnostic de la drépanocytose** (et du paludisme) par **PCR**. Principe : on prélève un échantillon de sang, on isole l’ADN, puis la **polymérase en chaîne** amplifie spécifiquement la séquence du gène de la chaîne β de l’hémoglobine : les cycles de chauffage/dénaturation (à $\approx 95\ ^\circ\mathrm{C}$), d’hybridation des amorces et de synthèse par la **Taq polymérase** produisent des milliards de copies du fragment cible en moins d’une heure ; la présence du gène $Hb^S$ est ensuite révélée. L’ADN amplifié permet un **dépistage précoce et fiable** du porteur, indispensable dans un pays où la drépanocytose touche une part importante des naissances (dépistage néonatal, conseil génétique).
+*Exemple en santé* : le **diagnostic de la drépanocytose**, fréquente au Sénégal. Le dépistage courant se fait par **électrophorèse de l’hémoglobine** ; pour un diagnostic prénatal, on recherche l’allèle $Hb^S$ dans l’ADN du fœtus. Principe : on isole l’ADN, puis la **PCR** amplifie le fragment du gène de la chaîne β de l’hémoglobine : des cycles de dénaturation (à $\approx 95\ ^\circ\mathrm{C}$), d’hybridation des amorces et de synthèse par la **Taq polymérase** produisent des milliards de copies en une à deux heures. Le fragment est ensuite coupé par une **enzyme de restriction** dont le site est détruit par la mutation $Hb^S$ : l’électrophorèse des fragments distingue alors $Hb^A$, $Hb^S$ et les hétérozygotes. Ces résultats servent au **conseil génétique** des familles.
 
-*Exemple en agriculture* : la **sélection variétale** du mil et du riz par **culture in vitro** : on cultive des cellules ou des tissus végétaux dans un milieu nutritif stérile pour multiplier rapidement des variétés résistantes à la sécheresse ou aux maladies, puis on régénère des plantes entières — technique qui appuie la recherche de Bambey et la souveraineté alimentaire.
+*Exemple en agriculture* : la **micropropagation in vitro** : on cultive des fragments de plantes (méristèmes) dans un milieu nutritif stérile ; les cellules se multiplient par **mitose** et régénèrent des plantes entières (totipotence végétale), toutes identiques et saines. On multiplie ainsi rapidement les meilleures variétés sélectionnées par la recherche agronomique (ISRA, centre de Bambey), par exemple des variétés adaptées à la sécheresse.
 
-:::methode Ce que le correcteur attend
+:::methode Points clés
 - Chaque étape de la FIV nommée **et** reliée à un mécanisme (follicules, fusion des gamètes, mitose).
 - Le clonage décrit avec les mots **énucléation**, **cellule somatique**, **mitose**, **mère porteuse**, puis l’origine nucléaire ET mitochondriale.
 - Les corrections qui nomment le **vrai rôle** de l’outil (coupure pour les enzymes, amplification pour la PCR).
-- Une application locale, avec le **principe** de la technique explicité.
+- Une application, avec le **principe** de la technique explicité.
 :::

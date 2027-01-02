@@ -21,7 +21,7 @@ Cœur de grenouille dans un sérum physiologique :
 | Nœud sinusal + nœud AV détruits | 12 | rythme régulier, très lent |
 | Nerfs sectionnés (cœur intact) | 42 | aucun changement |
 
-**Document 2 — Electrocardiogramme.**
+**Document 2 — Électrocardiogramme.**
 
 Deux tracés :
 - tracé A : ondes P régulières toutes les $0{,}8$ s, suivi d’un complexe QRS puis d’une onde T, tout est régulier ;
@@ -50,7 +50,7 @@ Au repos : $70$ min$^{-1}$. Effort progressif : $120$ puis $160$ min$^{-1}$. Apr
 
 **Tracé A** : ondes P régulières suivies de QRS et de T : c’est un tracé **normal**, d’origine **sinusale**. Fréquence : intervalle P-P de $0{,}8$ s → $f = 60 / 0{,}8 = 75$ min$^{-1}$.
 
-**Tracé B** : les ondes P sont **absentes** (les oreillettes ne se déclenchent pas normalement) alors que les QRS restent réguliers, toutes les $1{,}5$ s ($f = 40$ min$^{-1}$). L’origine du rythme n’est donc plus sinusale : c’est un **rythme de secours** assuré par le nœud AV ($40$–$60$ min$^{-1}$), traduisant une défaillance du nœud sinusal ou un **bloc** entre oreillettes et ventricules. Le cœur continue de battre grâce à la hiérarchie des pacemakers.
+**Tracé B** : les ondes P sont **absentes** (les oreillettes ne se déclenchent pas normalement) alors que les QRS restent réguliers, toutes les $1{,}5$ s ($f = 40$ min$^{-1}$). L’origine du rythme n’est donc plus sinusale : c’est un **rythme de secours** imposé par le nœud auriculo-ventriculaire ($40$–$60$ min$^{-1}$), qui traduit une défaillance du nœud sinusal. Le cœur continue de battre grâce à la hiérarchie des pacemakers. (Dans un bloc auriculo-ventriculaire, on verrait au contraire des ondes P non suivies de QRS.)
 
 **3. Retard auriculo-ventriculaire.**
 
@@ -58,13 +58,13 @@ Le nœud AV ralentit volontairement la propagation ($\approx 0{,}1$ s) : ce reta
 
 **4. Document 3.**
 
-C’est le **système nerveux autonome** qui module la fréquence : pendant l’effort, la **sympathique** accélère le nœud sinusal (jusqu’à $160$ min$^{-1}$) pour augmenter le débit cardiaque et l’apport d’oxygène aux muscles ; après l’effort, le **parasympathique** (nerf vague) **freine** progressivement le retour au rythme de repos. Les hormones (adrénaline) participent à cette accélération. Le retour en $10$ minutes montre l’action de relais du vague.
+C’est le **système nerveux autonome** qui module la fréquence : pendant l’effort, le **frein vagal** diminue et le **sympathique** accélère le nœud sinusal (jusqu’à $160$ min$^{-1}$), ce qui augmente le débit cardiaque et l’apport de dioxygène aux muscles ; l’**adrénaline** libérée par les glandes surrénales renforce cette accélération. Après l’effort, l’activité sympathique diminue, l’adrénaline est éliminée et le **nerf vague** reprend son action de frein : la fréquence revient progressivement à sa valeur de repos en une dizaine de minutes.
 
 **5. Fréquence sinusale.**
 
 La fréquence du nœud sinusal chez l’adulte au repos est comprise entre **$60$ et $100$ battements par minute** (valeurs usuelles $60$–$80$).
 
-:::methode Ce que le correcteur attend
+:::methode Points clés
 - Chaque ligne du tableau commentée (intrinsicité, hiérarchie, modulation).
 - Le calcul $60/0{,}8 = 75$ min$^{-1}$ et l’identification du rythme de secours.
 - « Remplissage ventriculaire » pour le retard AV, « sympathique/vague » pour la modulation.

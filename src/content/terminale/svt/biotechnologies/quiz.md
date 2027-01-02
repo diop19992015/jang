@@ -178,3 +178,47 @@ Quelle inquiétude soulèvent les cultures OGM ?
 - [ ] Elles ne contiennent pas d'ADN
 
 > Leur usage est encadré par la loi dans de nombreux pays.
+
+## Question
+
+Qu'est-ce qu'une cellule iPS ?
+
+- [ ] Une cellule cancéreuse
+- [x] Une cellule adulte reprogrammée en cellule pluripotente
+- [ ] Un gamète congelé
+- [ ] Une bactérie transgénique
+
+> Les cellules pluripotentes induites (Yamanaka, 2006) évitent de détruire des embryons.
+
+## Question
+
+Quel vaccin l'Institut Pasteur de Dakar produit-il et exporte-t-il ?
+
+- [ ] Le vaccin contre la rage
+- [x] Le vaccin contre la fièvre jaune
+- [ ] Le vaccin contre le paludisme
+- [ ] Le BCG
+
+> Ce vaccin vivant atténué est préqualifié par l'OMS.
+
+## Question
+
+Pourquoi une bactérie peut-elle fabriquer une protéine humaine comme l'insuline ?
+
+- [ ] Parce qu'elle possède naturellement le gène de l'insuline
+- [x] Parce que le code génétique est universel : elle lit et traduit le gène humain qu'on lui a introduit
+- [ ] Parce qu'elle absorbe l'insuline du milieu
+- [ ] Parce qu'elle se transforme en cellule humaine
+
+> C'est ce qui rend la transgénèse possible entre espèces très différentes.
+
+## Question
+
+Qu'est-ce que le diagnostic préimplantatoire (DPI) ?
+
+- [ ] Une échographie pendant la grossesse
+- [x] L'analyse génétique d'une ou de quelques cellules d'un embryon obtenu par FIV, avant son transfert dans l'utérus
+- [ ] Un test de grossesse
+- [ ] La congélation des ovocytes
+
+> Il est réservé aux couples risquant de transmettre une maladie héréditaire grave.

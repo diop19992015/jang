@@ -24,7 +24,7 @@ Cœur extrait dans une solution physiologique → **il continue de battre**, mê
 | Élément | Siège | Fréquence | Rôle |
 | --- | --- | --- | --- |
 | Nœud **sinusal** | oreillette droite | $60$–$100$ | pacemaker (commande) |
-| Nœud **AV** | cloison AV | $40$–$60$ | relais + retard |
+| Nœud **auriculo-ventriculaire** | bas de la cloison interauriculaire | $40$–$60$ | relais + retard |
 | **His-Purkinje** | cloison → ventricules | $20$–$40$ | conduction ventriculaire |
 :::
 
@@ -32,12 +32,12 @@ Cœur extrait dans une solution physiologique → **il continue de battre**, mê
 $$
 \text{sinus} > \text{AV} > \text{His-Purkinje}
 $$
-Le plus rapide **supprime** les automatismes inférieurs ; s’il défaille, le suivant prend le relais (rythme de secours).
+Le plus rapide **impose son rythme** aux autres ; s’il défaille, le suivant prend le relais (rythme de secours). Base cellulaire : dépolarisation spontanée lente des cellules nodales (potentiel de pacemaker).
 :::
 
 :::formule ECG : trois ondes
-- **P** : contraction des oreillettes.
-- **QRS** : contraction des ventricules.
+- **P** : dépolarisation des oreillettes.
+- **QRS** : dépolarisation des ventricules.
 - **T** : repolarisation ventriculaire.
 :::
 
@@ -54,7 +54,8 @@ Le plus rapide **supprime** les automatismes inférieurs ; s’il défaille, le 
 2. Situer le nœud sinusal dans le ventricule : il est dans l’**oreillette droite**.
 3. Oublier que le nœud AV **ralentit** la conduction (retard nécessaire au remplissage ventriculaire).
 4. Confondre dépolarisation (contraction) et repolarisation (relâchement).
-5. Donner une fréquence sinusale de $150$ min$^{-1}$ : c’est la plage du repos chez l’adulte : $60$–$100$.
+5. Se tromper de fréquence sinusale : au repos chez l’adulte, elle est de $60$ à $100$ min$^{-1}$ ($150$ n’est atteint qu’à l’effort).
+6. Confondre absence d’ondes P (défaillance du nœud sinusal) et ondes P non suivies de QRS (bloc auriculo-ventriculaire).
 :::
 
 ## Vocabulaire
@@ -65,4 +66,6 @@ Le plus rapide **supprime** les automatismes inférieurs ; s’il défaille, le 
 - **Faisceau de His / réseau de Purkinje** : voies de conduction ventriculaire.
 - **ECG (électrocardiogramme)** : enregistrement de l’activité électrique cardiaque.
 - **Bloc auriculo-ventriculaire** : passage ralenti ou bloqué entre oreillettes et ventricules.
-- **Rythme de veille** : rythme de secours du nœud AV ($40$–$60$ min$^{-1}$).
+- **Rythme nodal** : rythme de secours imposé par le nœud auriculo-ventriculaire ($40$–$60$ min$^{-1}$).
+- **Ligatures de Stannius** : ligatures du cœur de grenouille qui montrent la hiérarchie des centres d’automatisme.
+- **Potentiel de pacemaker** : dépolarisation spontanée et lente des cellules nodales.

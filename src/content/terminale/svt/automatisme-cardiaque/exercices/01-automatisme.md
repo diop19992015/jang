@@ -24,7 +24,7 @@ L’**automatisme** est la propriété qu’ont certaines cellules de se déclen
 
 **2. Expérience.**
 
-On prélève le cœur d’un animal (grenouille ou lapin) et on le place dans une solution physiologique stérile maintenue à température constante (sérum de Ringer à $37\ ^\circ$C). On observe alors que le cœur **continue de se contracter rythmiquement**, alors qu’il est isolé du reste de l’organisme. On peut ensuite isoler séparément les oreillettes et les ventricules : chaque partie continue de battre, mais à sa propre fréquence.
+On prélève le cœur d’un animal et on le place dans une solution physiologique (liquide de Ringer pour une grenouille, liquide oxygéné maintenu à $37\ ^\circ$C pour un lapin). On observe alors que le cœur **continue de se contracter rythmiquement**, alors qu’il est isolé du reste de l’organisme. On peut ensuite isoler séparément les oreillettes et les ventricules : chaque partie continue de battre, mais à sa propre fréquence.
 
 **3. Conclusion de la section des nerfs.**
 
@@ -33,9 +33,9 @@ On sectionne les nerfs reliant le cœur au système nerveux : les battements **p
 **4. Les trois éléments nodaux.**
 
 1. Le **nœud sinusal** (oreillette droite), $60$–$100$ min$^{-1}$ : c’est le **pacemaker** naturel qui déclenche le rythme.
-2. Le **nœud atrio-ventriculaire** (cloison AV), $40$–$60$ min$^{-1}$ : relais entre oreillettes et ventricules, avec un **retard** qui permet le remplissage ventriculaire.
+2. Le **nœud auriculo-ventriculaire** (bas de la cloison interauriculaire), $40$–$60$ min$^{-1}$ : relais entre oreillettes et ventricules, avec un **retard** qui permet le remplissage ventriculaire.
 3. Le **faisceau de His et le réseau de Purkinje**, $20$–$40$ min$^{-1}$ : conduction rapide de l’influx dans les ventricules.
 
 **5. Destruction du nœud sinusal.**
 
-Le cœur **ne s’arrête pas** : le nœud AV, qui possède lui aussi l’automatisme, devient le pacemaker. La fréquence passe alors de $60$–$100$ à $40$–$60$ battements par minute (rythme de veille), et le patient peut présenter une sensation de battements ralentis. Si le nœud AV venait à défaillir à son tour, le réseau de Purkinje assurerait le relais, encore plus lentement : le cœur dispose ainsi de pacemakers de secours hiérarchisés.
+Le cœur **ne s’arrête pas** : le nœud AV, qui possède lui aussi l’automatisme, devient le pacemaker. La fréquence passe alors de $60$–$100$ à $40$–$60$ battements par minute (rythme nodal) ; le débit cardiaque diminue et le sujet peut ressentir fatigue et essoufflement à l’effort. Si le nœud AV venait à défaillir à son tour, le réseau de Purkinje assurerait le relais, encore plus lentement : le cœur dispose ainsi de pacemakers de secours hiérarchisés.

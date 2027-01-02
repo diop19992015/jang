@@ -49,12 +49,12 @@ Applications : **vaccins**, **caryotype** (lymphocytes), pharmacologie, banques 
 $$
 \text{noyau (cellule somatique)} + \text{ovocyte énucléé} \xrightarrow{\text{fusion}} \text{cellule} \xrightarrow{\text{mitoses}} \text{embryon} \to \text{clone}
 $$
-Le clone a l’ADN **nucléaire du donneur** et l’ADN **mitochondrial de l’ovocyte** : identique **pas à 100 %**. Interdit chez l’homme.
+Le clone a l’ADN **nucléaire du donneur** et l’ADN **mitochondrial de l’ovocyte** : identique **pas à 100 %**. Clonage reproductif humain interdit.
 :::
 
 :::formule La transgénèse (OGM)
 1. Isoler le gène avec les **enzymes de restriction**.
-2. L’insérer dans un **vecteur** (plasmide) → ADN **recombinant**.
+2. L’insérer dans un **vecteur** (plasmide) grâce à la **ligase** → ADN **recombinant**.
 3. **Transformer** la cellule hôte.
 4. **Sélectionner** (gène marqueur) puis **régénérer** l’individu par culture in vitro.
 :::
@@ -66,7 +66,11 @@ Le clone a l’ADN **nucléaire du donneur** et l’ADN **mitochondrial de l’o
 | Plasmides / vecteurs | transportent le gène |
 | **PCR** | amplifie un fragment d’ADN |
 | Sondes / séquençage | détectent / lisent les séquences |
-| Cellules souches | indifférenciées, pluripotentes |
+| Cellules souches | indifférenciées : totipotentes, pluripotentes, multipotentes, iPS |
+:::
+
+:::formule Applications
+Insuline humaine (bactéries), vaccin contre l’hépatite B (levures), plantes Bt, diagnostic (électrophorèse, PCR, caryotype), greffe de moelle, thérapie génique.
 :::
 
 ## Méthode express
@@ -78,11 +82,11 @@ Le clone a l’ADN **nucléaire du donneur** et l’ADN **mitochondrial de l’o
 5. Pour les OGM : outil + étape + débat (bénéfice/risque).
 
 :::erreur Les erreurs qui coûtent des points
-1. Dire que le clonage copie l’environnement ou l’épigénèse du donneur : seulement l’**ADN nucléaire**.
+1. Dire que le clone est identique au donneur : il n’en reçoit que l’**ADN nucléaire**, et l’environnement diffère.
 2. Oublier l’**énucléation** de l’ovocyte avant le transfert de noyau.
 3. Confondre **clonage** (individus identiques) et **culture in vitro** (multiplication de cellules).
 4. Écrire que la PCR « modifie » l’ADN : elle l’**amplifie** seulement.
-5. Croire qu’un OGM est forcément un animal : les plantes sont les premiers OGM.
+5. Croire qu’un OGM est forcément une plante ou un animal : les premiers OGM étaient des **bactéries** (1973).
 :::
 
 ## Vocabulaire
@@ -95,4 +99,5 @@ Le clone a l’ADN **nucléaire du donneur** et l’ADN **mitochondrial de l’o
 - **Clonage, énucléation, transfert de noyau** : clone / retrait du noyau / reconstitution.
 - **OGM, transgénèse, ADN recombinant** : organisme modifié / insertion d’un gène / ADN hybride.
 - **Enzyme de restriction, plasmide, PCR, sonde** : outils de l’ingénierie génétique.
-- **Cellule souches** : indifférenciée, capable de se différencier.
+- **Cellule souche** : indifférenciée, capable de se renouveler et de se différencier.
+- **Cellule iPS** : cellule adulte reprogrammée en cellule pluripotente.
