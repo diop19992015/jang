@@ -14,8 +14,8 @@ partie: Physique — Électromagnétisme
 source: https://samacours.com/programmes/terminale/sciences
 ---
 
-:::remarque À quoi ça sert au BAC ?
-C’est **le** chapitre « force + mouvement circulaire » du BAC : la particule chargée dans un champ magnétique combine la loi de Lorentz et la force centripète en une seule égalité, $qvB = mv^2/r$. Le BAC en tire presque toujours un calcul de **rayon** et de **période**, parfois une question de sens (main gauche) ou d’application (cyclotron, spectromètre de masse, tube cathodique). Trois formules à maîtriser : $r = mv/qB$, $T = 2\pi m/qB$, et $T$ indépendant de $v$.
+:::remarque Objectif du chapitre
+Une particule chargée en mouvement dans un champ magnétique subit la **force de Lorentz** $\vec{F} = q\vec{v} \wedge \vec{B}$. On montre que, si la vitesse initiale est perpendiculaire à un champ uniforme, le mouvement est **circulaire uniforme** de rayon $R = \dfrac{mv}{|q|B}$, et l’on étudie la déflexion magnétique et les applications : spectrographe de masse, cyclotron, filtre de vitesse.
 :::
 
 ## La force de Lorentz
@@ -28,34 +28,37 @@ $$
 
 $\theta$ = angle entre $\vec{v}$ et $\vec{B}$.
 
-- $\vec{F}$ est toujours **perpendiculaire** au plan $(\vec{v}, \vec{B})$ ;
-- elle ne travaille donc jamais : $\vec{v}$ et $E_c$ conservent leur intensité ;
-- pour $\vec{v} \perp \vec{B}$ : $F = qvB$ (maximum) ; pour $\vec{v} \parallel \vec{B}$ : $F = 0$.
+- $\vec{F}$ est toujours **perpendiculaire** au plan $(\vec{v}, \vec{B})$, donc à $\vec{v}$ ;
+- sa puissance $\vec{F} \cdot \vec{v}$ est nulle : elle ne travaille pas, la valeur de la vitesse et l’énergie cinétique restent constantes (théorème de l’énergie cinétique) ;
+- intensité $F = |q|\,v\,B\,\sin\theta$ : maximale ($|q|vB$) pour $\vec{v} \perp \vec{B}$, nulle pour $\vec{v} \parallel \vec{B}$ ou $v = 0$ ;
+- le poids des particules (électrons, ions) est négligeable devant cette force.
 :::
 
 :::methode Trouver le sens de la force
-1. Appliquer la règle de la main gauche à une charge **positive** : $\vec{B}$ entre dans la paume, le pouce donne $\vec{v}$, l’index donne $\vec{F}$.
-2. Si la charge est **négative**, inverser la force obtenue.
-3. En pratique, on peut aussi utiliser le produit vectoriel $\vec{v} \wedge \vec{B}$ puis changer de signe pour un électron.
+1. Règle des trois doigts de la main droite : le **pouce** indique le sens de $q\vec{v}$, l’**index** le sens de $\vec{B}$, le **majeur** donne le sens de $\vec{F}$.
+2. Pour une charge **positive**, $q\vec{v}$ a le sens de $\vec{v}$ ; pour une charge **négative** (électron), $q\vec{v}$ est de sens opposé à $\vec{v}$ : la force est inversée.
+3. On peut aussi calculer le produit vectoriel $\vec{v} \wedge \vec{B}$ dans un repère, puis multiplier par $q$ (avec son signe).
 :::
 
 :::erreur Les erreurs qui coûtent des points
 1. Oublier le signe de la charge : pour un électron ($q = -e$), le sens de la force est l’inverse de celui d’un proton.
 2. Utiliser $F = qvB$ alors que $\vec{v}$ n’est pas perpendiculaire à $\vec{B}$ : il faut $\sin\theta$.
-3. Dire que la force magnétique ralentit la particule : elle ne change que le **sens** de la vitesse, jamais son intensité.
+3. Dire que la force magnétique ralentit la particule : elle ne change que la **direction** de la vitesse, jamais sa valeur.
+4. Oublier la valeur absolue : un rayon se calcule avec $|q|$ (pour l’électron, $|q| = e$).
 :::
 
 ## Trajectoire circulaire
 
 :::formule Rayon de la trajectoire
-$\vec{v} \perp \vec{B}$ : la force, perpendiculaire à $\vec{v}$, joue le rôle de **force centripète** :
+Une particule de masse $m$ et de charge $q$ entre dans un champ uniforme $\vec{B}$ avec une vitesse $\vec{v}_0 \perp \vec{B}$. Dans le référentiel du laboratoire (galiléen), le théorème du centre d’inertie donne $m\vec{a} = q\vec{v} \wedge \vec{B}$ :
+- l’accélération n’a pas de composante selon $\vec{B}$ : le mouvement reste dans le **plan** perpendiculaire à $\vec{B}$ contenant $\vec{v}_0$ ;
+- dans la base de Frenet, $a_t = \dfrac{dv}{dt} = 0$ : le mouvement est **uniforme**, $v = v_0$ ;
+- $a_n = \dfrac{v^2}{r} = \dfrac{|q|vB}{m}$ est constante : le rayon de courbure est constant, la trajectoire est un **cercle**.
 
 $$
-q\,v\,B = m\,\frac{v^{2}}{r}
-$$
-
-$$
-\boxed{r = \frac{m\,v}{q\,B}}
+|q|\,v\,B = m\,\frac{v^{2}}{r}
+\quad\Longrightarrow\quad
+\boxed{r = \frac{m\,v}{|q|\,B}}
 $$
 
 | Grandeur | Unité |
@@ -69,9 +72,9 @@ $$
 
 :::formule Période et pulsation cyclotron
 $$
-T = \frac{2\pi r}{v} = \frac{2\pi\,m}{q\,B}
+T = \frac{2\pi r}{v} = \frac{2\pi\,m}{|q|\,B}
 \qquad
-\omega = \frac{2\pi}{T} = \frac{q\,B}{m}
+\omega = \frac{2\pi}{T} = \frac{|q|\,B}{m}
 $$
 
 **Résultat capital** : $T$ ne dépend **ni de la vitesse, ni du rayon** ! Toutes les particules de même charge et de même masse mettent le même temps à faire un tour, quelle que soit leur énergie. C’est le principe du **cyclotron**.
@@ -90,7 +93,7 @@ Rayon de quelques millimètres et période de l’ordre de la nanoseconde : c’
 :::
 
 :::remarque Comparaison électron / proton
-À vitesse égale, $r \propto m/q$ : le proton, 1 836 fois plus massique, décrit un rayon 1 836 fois plus grand. Sa période est aussi beaucoup plus longue. C’est le principe de la **séparation des charges** dans un spectromètre de masse.
+À vitesse égale, $r \propto m/|q|$ : le proton, 1 836 fois plus massif que l’électron et de charge opposée, décrit un cercle 1 836 fois plus grand, parcouru en sens inverse. Sa période est aussi 1 836 fois plus longue. La dépendance de $r$ avec la masse est le principe de la **séparation des ions** dans un spectrographe de masse.
 :::
 
 ## Cas général : trajectoire hélicoïdale
@@ -104,14 +107,14 @@ v_{\perp} = v\sin\theta \quad (\text{composante perpendiculaire})
 $$
 
 - sur $\vec{B}$ : aucune force → $v_{\parallel}$ **constante** (MRU) ;
-- perpendiculairement : force centripète → cercle de rayon $r = \dfrac{m v_{\perp}}{qB}$.
+- perpendiculairement : force centripète → cercle de rayon $r = \dfrac{m v_{\perp}}{|q|B}$.
 
 La superposition donne une **hélice** autour des lignes de champ.
 :::
 
 :::formule Pas de l’hélice
 $$
-p = v_{\parallel}\,T = v\cos\theta \times \frac{2\pi m}{qB}
+p = v_{\parallel}\,T = v\cos\theta \times \frac{2\pi m}{|q|B}
 $$
 
 Le pas est la distance parcourue le long de $\vec{B}$ pendant un tour complet.
@@ -128,11 +131,12 @@ La **déflexion** est la déviation d’un faisceau de charges (rayons cathodiqu
 :::
 
 :::methode Traiter une déflexion magnétique
-1. Tracer $\vec{B}$, $\vec{v}$ et déterminer le sens de la force (main gauche).
-2. Identifier le centre du cercle : il est toujours sur la perpendiculaire à $\vec{v}$, dans le sens de la force.
-3. Calculer $r = mv/qB$.
-4. Si l’on connaît la largeur $d$ de la zone de champ, calculer la déviation géométrique à la sortie (petit angle : $\delta \approx d^2/2r$ ou trigonométrie).
-5. Interpréter : un rayon petit = déflexion forte.
+1. Tracer $\vec{B}$, $\vec{v}$ et déterminer le sens de la force (trois doigts de la main droite, avec $q\vec{v}$).
+2. Identifier le centre du cercle : il est toujours sur la perpendiculaire à $\vec{v}$, du côté de la force.
+3. Calculer $r = mv/(|q|B)$.
+4. Si la particule entre perpendiculairement dans une zone de champ de largeur $\ell$ (avec $\ell < r$), elle en ressort déviée d’un angle $\alpha$ tel que $\sin\alpha = \ell/r$ ; sa déviation latérale à la sortie vaut $r(1 - \cos\alpha) \approx \ell^2/2r$ pour un petit angle.
+5. Après la zone de champ, le mouvement est rectiligne uniforme : sur un écran placé à la distance $D$ du milieu de la zone, la déflexion vaut $Y \approx D\tan\alpha \approx \dfrac{D\,\ell\,|q|B}{mv}$ (petits angles) ; elle est proportionnelle à $B$.
+6. Interpréter : un rayon petit = déflexion forte.
 :::
 
 :::exemple Déviation dans un tube cathodique
@@ -141,11 +145,11 @@ $$
 \sin\alpha = \frac{d}{r} = \frac{5}{10} = 0{,}5 \Rightarrow \alpha = 30°.
 $$
 
-En changeant $B$, on change $r$ et donc l’angle : c’est la **déflection magnétique** utilisée dans les anciens téléviseurs et les oscilloscopes à tube.
+En changeant $B$, on change $r$ et donc l’angle : c’est la **déflexion magnétique** utilisée dans les anciens téléviseurs à tube cathodique.
 :::
 
 :::piege Force et champ : qui dévie quoi ?
-Le champ **magnétique** dévie un faisceau seulement si les particules sont en mouvement ($v \neq 0$) et si $\vec{v} \not\parallel \vec{B}$. Un faisceau dirigé le long des lignes de champ passe sans déviation : c’est une question de contrôle classique au BAC.
+Le champ **magnétique** dévie un faisceau seulement si les particules sont en mouvement ($v \neq 0$) et si $\vec{v} \not\parallel \vec{B}$. Un faisceau dirigé le long des lignes de champ passe sans déviation. Un champ **électrique**, lui, agit même sur une particule immobile.
 :::
 
 ## Applications : cyclotron et spectromètre de masse
@@ -153,24 +157,38 @@ Le champ **magnétique** dévie un faisceau seulement si les particules sont en 
 :::formule Cyclotron
 Un cyclotron fait accélérer des particules par à-coups, dans un champ magnétique qui les garde sur une trajectoire circulaire :
 
-- le champ assure la circularité : $r = mv/qB$ ;
-- le temps par tour est constant : $T = 2\pi m/qB$ ;
-- un champ alternatif de période $T$ accélère la particule à chaque demi-tour : sa vitesse augmente, son rayon aussi, mais la période reste la même ;
+- deux demi-boîtes creuses (les « dees ») baignent dans un champ $\vec{B}$ uniforme, qui courbe la trajectoire : $r = mv/(|q|B)$ ;
+- la durée d’un demi-tour est constante : $T/2 = \pi m/(|q|B)$ ;
+- une tension alternative de période $T$, appliquée entre les dees, accélère la particule à chaque passage entre elles : sa vitesse augmente, son rayon aussi (trajectoire en spirale), mais la période reste la même ;
 - l’énergie maximale dépend du rayon maximal $R$ du dispositif : $E_{\max} = \dfrac{q^2B^2R^2}{2m}$.
 :::
 
 :::formule Spectromètre de masse
-Les ions de même charge mais de masses différentes, lancés avec la même vitesse dans un champ $\vec{B}$, décrivent des cercles de rayons différents ($r \propto m$) : on les détecte sur des positions distinctes. Le spectromètre permet d’**identifier les isotopes** et de mesurer des masses atomiques avec une grande précision.
+Des ions de même charge $q$ mais de masses différentes (isotopes) sont accélérés par une même tension $U$ : ils acquièrent la vitesse $v = \sqrt{2|q|U/m}$ (théorème de l’énergie cinétique). Dans le champ $\vec{B}$, ils décrivent des demi-cercles de rayons
+
+$$
+R = \frac{mv}{|q|B} = \frac{1}{B}\sqrt{\frac{2mU}{|q|}}, \qquad \frac{R_1}{R_2} = \sqrt{\frac{m_1}{m_2}}
+$$
+
+et frappent le détecteur en des points distincts. Le spectrographe permet de **séparer les isotopes** et de mesurer des masses atomiques avec une grande précision. S’ils ont tous la même vitesse (après un filtre de vitesse), $R \propto m$.
 :::
 
-:::remarque Au Sénégal
-Les techniques de séparation isotopique et d’analyse par spectrométrie de masse sont utilisées dans les laboratoires de géologie et d’environnement (analyse des sols, des eaux et des sédiments) : la physique des particules chargées au service des études environnementales et agricoles.
+:::formule Filtre de vitesse (champs croisés)
+Un champ électrique $\vec{E}$ et un champ magnétique $\vec{B}$ perpendiculaires entre eux et à la vitesse exercent des forces opposées. Les particules pour lesquelles $|q|E = |q|vB$, c’est-à-dire
+$$
+v = \frac{E}{B}
+$$
+traversent le dispositif sans être déviées, quelle que soit leur charge ou leur masse.
+:::
+
+:::remarque Applications
+La spectrométrie de masse sert à l’analyse chimique (contrôle antidopage, pollution des eaux et des sols), à la datation et à l’étude des isotopes ; les cyclotrons produisent des isotopes radioactifs pour l’imagerie médicale et traitent certains cancers (protonthérapie).
 :::
 
 ## Ce qu’il faut retenir
 
 - Force de Lorentz : $\vec{F} = q\vec{v} \wedge \vec{B}$, perpendiculaire à $\vec{v}$ → **aucun travail**, vitesse inchangée.
-- $\vec{v} \perp \vec{B}$ : trajectoire **circulaire**, $r = \dfrac{mv}{qB}$, $T = \dfrac{2\pi m}{qB}$ **indépendant de $v$**.
-- Sens : règle de la main gauche (charge positive), inversée pour une charge négative.
-- $\vec{v}$ quelconque : **hélice**, $v_{\parallel}$ constante, $r = \dfrac{mv_{\perp}}{qB}$, pas $p = v_{\parallel}T$.
-- Applications : cyclotron (rayon croissant, période constante), spectromètre de masse (séparation des isotopes), déflexion des faisceaux.
+- $\vec{v}_0 \perp \vec{B}$ : mouvement **plan, circulaire et uniforme**, $r = \dfrac{mv}{|q|B}$, $T = \dfrac{2\pi m}{|q|B}$ **indépendant de $v$**.
+- Sens : règle des trois doigts de la main droite appliquée à $q\vec{v}$ (pouce), $\vec{B}$ (index), $\vec{F}$ (majeur).
+- $\vec{v}$ quelconque : **hélice**, $v_{\parallel}$ constante, $r = \dfrac{mv_{\perp}}{|q|B}$, pas $p = v_{\parallel}T$.
+- Applications : spectrographe de masse ($R \propto \sqrt{m}$ à tension d’accélération égale), cyclotron (rayon croissant, période constante), filtre de vitesse ($v = E/B$), déflexion des faisceaux.

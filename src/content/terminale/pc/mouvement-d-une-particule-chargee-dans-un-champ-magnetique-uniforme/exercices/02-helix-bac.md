@@ -24,7 +24,7 @@ Un faisceau d’électrons de vitesse $v = 4{,}0 \times 10^{6}$ m·s$^{-1}$ s’
 **Partie B — Période et comparaison des charges (4 points)**
 
 5. Calculer la période de révolution des électrons. **(1,5 pt)**
-6. Un proton de la même énergie que l’électron (même vitesse) entre dans le même champ : comparer les rayons. **(1,5 pt)**
+6. Un proton de même vitesse que l’électron (même valeur et même direction) entre dans le même champ : comparer les rayons et les sens de rotation. **(1,5 pt)**
 7. Un faisceau de protons est lancé strictement parallèlement au champ : que subit-il ? **(1 pt)**
 
 ## Solution
@@ -68,15 +68,15 @@ $$
 
 La période vaut **3,6 ns** : elle est indépendante de la vitesse et de l’angle d’entrée.
 
-**6.** À vitesse égale, $r = mv/qB$ : le rayon est proportionnel à la masse. Le proton est 1 836 fois plus massique que l’électron et porte la même charge :
+**6.** À vitesse égale, $r = mv/(|q|B)$ : le rayon est proportionnel à la masse. Le proton est 1 836 fois plus massif que l’électron et porte une charge de même valeur absolue $e$ (mais de signe opposé) :
 $$
 \frac{r_p}{r_e} = \frac{m_p}{m_e} = 1\,836.
 $$
-Le proton décrit donc un rayon **1 836 fois plus grand** : $r_p = 1\,836 \times 2{,}0 \ \text{mm} \approx 3{,}7$ m. Sa trajectoire est à peine déviée là où l’électron décrit un cercle de 2 mm — c’est le principe de la séparation des charges dans un spectromètre.
+Le proton décrit donc un cercle de rayon **1 836 fois plus grand** : $r_p = 1\,836 \times 2{,}0 \ \text{mm} \approx 3{,}7$ m, et il tourne en sens inverse, sa charge étant opposée. Sur quelques centimètres de champ, sa trajectoire est à peine courbée, là où l’électron décrit un cercle de 2 mm : c’est cette dépendance du rayon avec la masse qu’utilise le spectrographe de masse.
 
 **7.** Pour $\vec{v} \parallel \vec{B}$, $\sin\theta = 0$ donc $F = qvB\sin\theta = 0$ : le faisceau de protons **n’est pas dévié**, il poursuit une trajectoire rectiligne en ligne droite le long des lignes de champ.
 
-:::methode Ce que le correcteur attend
+:::methode Points clés
 - La décomposition $v\cos\theta$ / $v\sin\theta$ justifiée par l’absence de force le long de $\vec{B}$.
 - Le mot **hélice** avec l’explication des deux mouvements superposés.
 - Les calculs de $r$ et $T$ avec les unités, puis $p = v_{\parallel}T$.

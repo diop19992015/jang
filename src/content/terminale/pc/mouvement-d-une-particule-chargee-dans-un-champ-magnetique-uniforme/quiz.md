@@ -178,3 +178,47 @@ Quel phénomène naturel est lié au guidage des particules du vent solaire par 
 - [ ] Les arcs-en-ciel
 
 > Les particules chargées excitent les gaz de la haute atmosphère près des pôles.
+
+## Question
+
+Pourquoi le mouvement circulaire d'une particule chargée dans un champ magnétique uniforme est-il uniforme ?
+
+- [ ] Parce que la force magnétique est parallèle à la vitesse
+- [x] Parce que la force est perpendiculaire à la vitesse : l'accélération tangentielle est nulle
+- [ ] Parce que le poids compense la force magnétique
+- [ ] Parce que la charge de la particule est constante
+
+> La force ne travaille pas : la valeur de la vitesse et l'énergie cinétique restent constantes.
+
+## Question
+
+Dans un spectrographe de masse, deux isotopes de même charge sont accélérés sous la même tension $U$. Comment sont liés leurs rayons ?
+
+- [ ] $R_1 / R_2 = m_1 / m_2$
+- [x] $R_1 / R_2 = \sqrt{m_1 / m_2}$
+- [ ] $R_1 / R_2 = m_2 / m_1$
+- [ ] $R_1 = R_2$
+
+> $R = \dfrac{1}{B}\sqrt{\dfrac{2mU}{|q|}}$ : à tension égale, les vitesses sont différentes et $R \propto \sqrt{m}$.
+
+## Question
+
+Avec la règle des trois doigts de la main droite, à quoi correspond le pouce pour un électron ?
+
+- [ ] Au sens de $\vec{v}$
+- [x] Au sens de $q\vec{v}$, c'est-à-dire au sens opposé à $\vec{v}$
+- [ ] Au sens de $\vec{B}$
+- [ ] Au sens de la force
+
+> L'index indique $\vec{B}$ et le majeur la force $\vec{F} = q\vec{v} \wedge \vec{B}$.
+
+## Question
+
+Dans un cyclotron, qu'est-ce qui accélère les particules ?
+
+- [ ] Le champ magnétique
+- [x] La tension alternative appliquée entre les deux « dees »
+- [ ] Le poids des particules
+- [ ] La rotation de l'appareil
+
+> Le champ magnétique ne fait que courber la trajectoire ; il ne modifie pas la valeur de la vitesse.

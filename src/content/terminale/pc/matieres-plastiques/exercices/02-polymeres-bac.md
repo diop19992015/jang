@@ -43,7 +43,7 @@ n \ \mathrm{HOOC{-}(CH_2)_4{-}COOH} + n \ \mathrm{H_2N{-}(CH_2)_6{-}NH_2}
 \longrightarrow \left[-\mathrm{CO{-}(CH_2)_4{-}CO{-}NH{-}(CH_2)_6{-}NH}-\right]_n + 2n \ \mathrm{H_2O}
 $$
 
-Le produit éliminé est l’**eau** : $2n$ molécules de $\mathrm{H_2O}$, une par amide formée (il y a deux liaisons amide par unité).
+Le produit éliminé est l’**eau** : une molécule de $\mathrm{H_2O}$ par liaison amide formée, soit environ $2n$ molécules (deux liaisons amide par motif ; exactement $2n - 1$ pour une chaîne isolée).
 
 **3.** Masse molaire de l’unité $-\mathrm{CH_2}-\mathrm{CHCl}-$ :
 $$
@@ -59,17 +59,17 @@ Le degré de polymérisation du PVC est donc **50 unités**.
 
 **Partie B**
 
-**4.** Les plastiques sont issus du pétrole, une ressource non renouvelable, et leur squelette carboné résiste aux micro-organismes : ils ne sont **pas biodégradables**. Dans l’environnement ils se fragmentent en microplastiques (< 5 mm) qui contaminent les sols, les eaux et les organismes, ce qui fait de leur pollution un phénomène durable et diffus.
+**4.** Les plastiques courants ont de longues chaînes carbonées que les micro-organismes ne savent pas dégrader : ils ne sont **pas biodégradables** et persistent des dizaines à des centaines d’années. Dans l’environnement ils se fragmentent en microplastiques (< 5 mm) qui contaminent les sols, les eaux et les organismes, ce qui fait de leur pollution un phénomène durable et diffus.
 
 **5.** Trois solutions, chacune avec sa limite :
 
 1. **Le tri et le recyclage** (broyage, lavage, refusion du PET) : limite, il faut des centres de tri et des débouchés industriels, coûteux à installer.
-2. **L’incinération avec récupération d’énergie** (valorisation thermique) : limite, elle produit des gaz à effet de serre et des fumées à traiter.
+2. **L’incinération avec récupération d’énergie** (valorisation thermique) : limite, elle produit du $\mathrm{CO_2}$ et des fumées à traiter (chlorure d’hydrogène et dioxines pour le PVC) ; brûler les plastiques à l’air libre est dangereux.
 3. **La réduction à la source** (interdiction des sacs fins, consignes de réemploi) : limite, elle exige une éducation du public et une réglementation suivie.
 
 **6.** Au Sénégal, la mesure la plus efficace est la **prévention à la source** : réduire la production de sacs plastiques et généraliser le tri des emballages, car un déchet qui n’est pas produit n’a pas à être traité. Le nettoyage collectif des plages (Cap-Vert) complète cette démarche en traitant les déchets déjà dispersés.
 
-:::methode Ce que le correcteur attend
+:::methode Points clés
 - Nom + formule + type de polymérisation justifié par la fonction réagie.
 - Équation équilibrée avec l’indice $n$ et le produit éliminé.
 - Calcul de $M_m$ avec les unités, puis $n$ sans unité.

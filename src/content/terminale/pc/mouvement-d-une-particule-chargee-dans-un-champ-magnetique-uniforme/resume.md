@@ -18,21 +18,24 @@ source: https://samacours.com/programmes/terminale/sciences
 
 :::formule Force de Lorentz
 $$
-\vec{F} = q\,\vec{v} \wedge \vec{B}, \qquad F = qvB\sin\theta
+\vec{F} = q\,\vec{v} \wedge \vec{B}, \qquad F = |q|vB\sin\theta
 $$
+Sens : trois doigts de la main droite (pouce = $q\vec{v}$, index = $\vec{B}$, majeur = $\vec{F}$).
 $\vec{F} \perp \vec{v}$ : **aucun travail**, intensité de $\vec{v}$ constante. Nulle si $\vec{v} \parallel \vec{B}$ ou $v = 0$.
 :::
 
 :::formule Trajectoire circulaire ($\vec{v} \perp \vec{B}$)
 $$
-qvB = m\frac{v^{2}}{r}
+|q|vB = m\frac{v^{2}}{r}
 \;\Rightarrow\;
-\boxed{r = \frac{mv}{qB}}
+\boxed{r = \frac{mv}{|q|B}}
 $$
 
 $$
-\boxed{T = \frac{2\pi m}{qB}}, \qquad \omega = \frac{qB}{m}
+\boxed{T = \frac{2\pi m}{|q|B}}, \qquad \omega = \frac{|q|B}{m}
 $$
+
+Mouvement **plan** (perpendiculaire à $\vec{B}$), **uniforme** ($a_t = 0$) et **circulaire** ($a_n$ constante).
 
 $T$ **ne dépend ni de $v$ ni de $r$** → principe du cyclotron.
 :::
@@ -41,24 +44,30 @@ $T$ **ne dépend ni de $v$ ni de $r$** → principe du cyclotron.
 $$
 v_{\parallel} = v\cos\theta \ (\text{constante}), \qquad
 v_{\perp} = v\sin\theta, \qquad
-r = \frac{m v_{\perp}}{qB}
+r = \frac{m v_{\perp}}{|q|B}
 $$
 
 Pas de l’hélice : $p = v_{\parallel} \times T$.
 :::
 
+:::formule Applications
+- Spectrographe : ions accélérés sous la tension $U$, $R = \dfrac{1}{B}\sqrt{\dfrac{2mU}{|q|}}$, donc $R_1/R_2 = \sqrt{m_1/m_2}$.
+- Filtre de vitesse : $v = E/B$.
+- Cyclotron : période indépendante de la vitesse.
+:::
+
 ## Méthode express
 
 1. Vérifier que $\vec{v} \not\parallel \vec{B}$ (sinon $F = 0$).
-2. Déterminer le **sens** de $\vec{F}$ : main gauche, puis inverse si $q < 0$.
-3. Écrire force magnétique = force centripète : $qvB = mv^2/r$.
-4. Calculer $r = mv/qB$ et $T = 2\pi m/qB$ avec les unités (kg, m·s$^{-1}$, C, T).
+2. Déterminer le **sens** de $\vec{F}$ : trois doigts de la main droite avec $q\vec{v}$ (sens inverse de $\vec{v}$ si $q < 0$).
+3. Écrire le théorème du centre d’inertie en base de Frenet : $|q|vB = mv^2/r$.
+4. Calculer $r = mv/(|q|B)$ et $T = 2\pi m/(|q|B)$ avec les unités (kg, m·s$^{-1}$, C, T).
 5. Interpréter : $r$ petit → déflexion forte ; $T$ constant → tous les tours ont la même durée.
 6. Si $\vec{v}$ incliné : décomposer en $v_{\parallel}$ et $v_{\perp}$, décrire l’hélice.
 
 :::erreur Les erreurs qui coûtent des points
 1. Oublier le signe de la charge pour le sens de la déviation.
-2. Écrire $r = mv/qB$ avec $v$ composante totale alors qu’il faut $v_{\perp}$.
+2. Écrire $r = mv/(|q|B)$ avec $v$ composante totale alors qu’il faut $v_{\perp}$.
 3. Croire que la force magnétique ralentit la particule.
 4. Confondre période $T$ (s) et temps de parcours d’une zone de champ.
 5. Donner $r$ en cm sans conversion.
@@ -68,9 +77,10 @@ Pas de l’hélice : $p = v_{\parallel} \times T$.
 
 - **Force de Lorentz** : force $\vec{F} = q\vec{v} \wedge \vec{B}$ sur une charge en mouvement.
 - **Trajectoire circulaire** : cercle dans un plan perpendiculaire à $\vec{B}$.
-- **Rayon cyclotron** $r = mv/qB$.
-- **Période cyclotron** $T = 2\pi m/qB$ : indépendante de l’énergie.
+- **Rayon cyclotron** $r = mv/(|q|B)$.
+- **Période cyclotron** $T = 2\pi m/(|q|B)$ : indépendante de l’énergie.
 - **Hélice** : superposition d’un MRU le long de $\vec{B}$ et d’un mouvement circulaire.
 - **Pas de l’hélice** : avance par tour, $p = v_{\parallel}T$.
 - **Déflexion** : déviation d’un faisceau de charges par un champ.
-- **Spectromètre de masse** : appareil séparant les isotopes par leurs rayons.
+- **Spectrographe de masse** : appareil séparant les isotopes par leurs rayons.
+- **Filtre de vitesse** : champs $\vec{E}$ et $\vec{B}$ croisés ne laissant passer que $v = E/B$.

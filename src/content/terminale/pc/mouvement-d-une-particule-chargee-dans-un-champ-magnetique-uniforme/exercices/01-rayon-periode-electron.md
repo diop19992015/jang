@@ -24,7 +24,7 @@ Un faisceau d’électrons de vitesse $v = 2{,}0 \times 10^{7}$ m·s$^{-1}$ trav
 
 **1. Sens de la force.**
 
-Le champ étant perpendiculaire à la vitesse ($\theta = 90°$), la force $\vec{F} = q\vec{v} \wedge \vec{B}$ est perpendiculaire au plan formé par $\vec{v}$ et $\vec{B}$, donc perpendiculaire à $\vec{v}$ : elle ne fournit aucun travail. Son intensité vaut $F = evB$. Le sens s’obtient à la main gauche pour une charge positive ; comme l’électron est **négatif**, on inverse la force obtenue : elle est dirigée vers le centre du cercle décrit par le faisceau.
+Le champ étant perpendiculaire à la vitesse ($\theta = 90°$), la force $\vec{F} = q\vec{v} \wedge \vec{B}$ est perpendiculaire au plan formé par $\vec{v}$ et $\vec{B}$, donc perpendiculaire à $\vec{v}$ : elle ne fournit aucun travail. Son intensité vaut $F = evB$. Le sens s’obtient par la règle des trois doigts de la main droite appliquée à $q\vec{v}$ : l’électron étant **négatif**, $q\vec{v}$ est de sens opposé à $\vec{v}$, et la force est opposée à celle que subirait un proton de même vitesse. Dans tous les cas, elle est dirigée vers le centre du cercle décrit par le faisceau.
 
 **2. Rayon de la trajectoire.**
 

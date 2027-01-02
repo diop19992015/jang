@@ -20,7 +20,7 @@ source: https://samacours.com/programmes/terminale/sciences
 $$
 M(\text{polymère}) = n \times M(\text{monomère})
 $$
-$n$ = nombre d’unités monomères (sans unité) ; $M$ en g·mol$^{-1}$.
+$n$ = nombre de motifs de la chaîne (sans unité) ; $M$ en g·mol$^{-1}$. Matière plastique = polymère + additifs (plastifiants, charges, colorants, stabilisants).
 :::
 
 :::formule Polymérisation d’addition
@@ -38,9 +38,9 @@ Exemples : PET (polyester), nylon 6,6 (polyamide), résines.
 :::formule Trois familles
 | Famille | Propriété | Exemple |
 | --- | --- | --- |
-| Thermoplastique | ramollit à chaud, recyclable | PE, PVC, PET |
-| Thermodurcissable | durcit définitivement, irréversible | bakélite, époxy |
-| Élastomère | très élastique | caoutchouc, silicone |
+| Thermoplastique | ramollit à chaud, recyclable par fusion (chaînes linéaires) | PE, PP, PVC, PS, PET |
+| Thermodurcissable | durcit définitivement, irréversible (réseau tridimensionnel) | bakélite, époxy |
+| Élastomère | très élastique (chaînes reliées par quelques ponts) | caoutchouc vulcanisé, silicone |
 :::
 
 ## Méthode express
@@ -55,15 +55,17 @@ Exemples : PET (polyester), nylon 6,6 (polyamide), résines.
 2. Confondre monomère et polymère dans l’équation-bilan.
 3. Donner un résultat sans unité g·mol$^{-1}$ ou sans arrondi justifié.
 4. Écrire « biodégradable » pour un plastique classique : c’est faux, il produit des microplastiques.
+5. Vouloir « refermer une double liaison » pour retrouver les monomères d’un polyester ou d’un polyamide : il faut couper les liaisons ester ou amide.
 :::
 
 ## Vocabulaire
 
-- **Monomère** : petite molécule de départ qui se répète.
+- **Monomère** : petite molécule de départ.
+- **Motif** : groupe d’atomes qui se répète dans la chaîne du polymère.
 - **Polymère** : macromolécule formée de la répétition du monomère.
 - **Degré de polymérisation $n$** : nombre d’unités monomères dans la chaîne.
 - **Addition** : polymérisation sans produit éliminé, à partir d’une double liaison.
 - **Condensation** : polymérisation avec élimination d’une petite molécule.
-- **Thermoplastique** : plastic à chaud, reformable et recyclable.
+- **Thermoplastique** : plastique qui ramollit à chaud, reformable et recyclable par fusion.
 - **Thermodurcissable** : plastique qui durcit de façon définitive.
 - **Microplastique** : fragment de plastique de moins de 5 mm.

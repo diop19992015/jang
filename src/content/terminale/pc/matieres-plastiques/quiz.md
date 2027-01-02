@@ -178,3 +178,47 @@ Quel est le monomère du polystyrène ?
 - [ ] L'éthylène glycol
 
 > Expansé, il sert aux emballages et à l'isolation.
+
+## Question
+
+Quels sont les monomères du PET ?
+
+- [ ] L'éthylène et le chlore
+- [x] L'éthane-1,2-diol et l'acide téréphtalique (acide benzène-1,4-dicarboxylique)
+- [ ] Le styrène et le propène
+- [ ] L'hexane-1,6-diamine et l'acide adipique
+
+> Ce polyester est obtenu par polycondensation avec élimination d'eau ; les monomères du dernier choix donnent le nylon 6,6.
+
+## Question
+
+Pourquoi un thermodurcissable ne peut-il pas être refondu ?
+
+- [ ] Parce qu'il contient de l'eau
+- [x] Parce que ses chaînes forment un réseau tridimensionnel relié par des liaisons solides
+- [ ] Parce qu'il est biodégradable
+- [ ] Parce qu'il est fait de petites molécules
+
+> Chauffé, il se décompose au lieu de ramollir.
+
+## Question
+
+Quel plastique porte le code de recyclage 1, souvent moulé sous les bouteilles d'eau ?
+
+- [x] Le PET
+- [ ] Le PVC
+- [ ] Le polystyrène
+- [ ] Le polypropylène
+
+> Codes : 1 PET, 2 PEHD, 3 PVC, 4 PEBD, 5 PP, 6 PS, 7 autres.
+
+## Question
+
+Un polystyrène a une masse molaire moyenne de $52\,000\ \mathrm{g\cdot mol^{-1}}$. Quel est son degré de polymérisation moyen (motif $-\mathrm{CH_2{-}CH(C_6H_5)}-$, $104\ \mathrm{g\cdot mol^{-1}}$) ?
+
+- [ ] $50$
+- [x] $500$
+- [ ] $5\,000$
+- [ ] $104$
+
+> $n = 52\,000 / 104 = 500$.

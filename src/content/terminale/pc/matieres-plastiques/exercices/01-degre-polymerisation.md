@@ -10,9 +10,11 @@ indices:
 
 ## Énoncé
 
+On donne : $\mathrm{C} = 12{,}0$ g·mol$^{-1}$, $\mathrm{H} = 1{,}0$ g·mol$^{-1}$, $N_A = 6{,}02 \times 10^{23}$ mol$^{-1}$.
+
 On considère le polyéthylène de formule $\left[-\mathrm{CH_2}-\mathrm{CH_2}-\right]_n$.
 
-1. Calculer la masse molaire de l’unité élémentaire $-\mathrm{CH_2}-\mathrm{CH_2}-$ (arrondi au centième).
+1. Calculer la masse molaire du motif $-\mathrm{CH_2}-\mathrm{CH_2}-$.
 2. Déterminer le degré de polymérisation $n$ d’une chaîne de masse molaire $5\,610$ g·mol$^{-1}$.
 3. Calculer la masse, en grammes, de $3{,}01 \times 10^{22}$ chaînes identiques.
 
@@ -39,14 +41,14 @@ $$
 
 **3. Masse de $3{,}01 \times 10^{22}$ chaînes.**
 
-Le nombre de moles de chaînes vaut :
+La quantité de matière de chaînes vaut :
 $$
-\nu = \frac{N}{N_A} = \frac{3{,}01 \times 10^{22}}{6{,}02 \times 10^{23} \ \text{mol}^{-1}} = 0{,}05 \ \text{mol}.
+n_{\text{chaînes}} = \frac{N}{N_A} = \frac{3{,}01 \times 10^{22}}{6{,}02 \times 10^{23} \ \text{mol}^{-1}} = 0{,}05 \ \text{mol}.
 $$
 
 La masse correspondante est :
 $$
-m = \nu \times M = 0{,}05 \times 5\,610 = 280{,}5 \ \text{g} \approx 281 \ \text{g}.
+m = n_{\text{chaînes}} \times M = 0{,}05 \times 5\,610 = 280{,}5 \ \text{g} \approx 281 \ \text{g}.
 $$
 
 Les $3{,}01 \times 10^{22}$ chaînes pèsent environ **281 g**.

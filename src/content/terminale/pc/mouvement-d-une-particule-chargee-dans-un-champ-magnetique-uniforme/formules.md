@@ -14,7 +14,7 @@
 :::formule Expression vectorielle et scalaire
 $$
 \vec{F} = q\,\vec{v} \wedge \vec{B}, \qquad
-F = q\,v\,B\,\sin\theta
+F = |q|\,v\,B\,\sin\theta
 $$
 
 | Grandeur | Unité SI |
@@ -25,23 +25,23 @@ $$
 | $B$ | T |
 | $\theta$ | rad (ou °) |
 
-Propriétés : $\vec{F} \perp \vec{v}$ et $\vec{F} \perp \vec{B}$ ; travail nul ; $F_{\max} = qvB$ pour $\theta = 90°$.
+Propriétés : $\vec{F} \perp \vec{v}$ et $\vec{F} \perp \vec{B}$ ; travail nul ; $F_{\max} = |q|vB$ pour $\theta = 90°$.
 :::
 
 :::remarque Sens de la force
-Main gauche (charge positive) : $\vec{B}$ dans la paume, pouce = $\vec{v}$, index = $\vec{F}$.
-Charge négative : inverser $\vec{F}$.
+Trois doigts de la main droite : pouce = $q\vec{v}$, index = $\vec{B}$, majeur = $\vec{F}$.
+Charge négative : $q\vec{v}$ est opposé à $\vec{v}$, la force est inversée.
 :::
 
 ## Mouvement circulaire
 
 :::formule Rayon et période
 $$
-r = \frac{m\,v}{q\,B}
+r = \frac{m\,v}{|q|\,B}
 \qquad\qquad
-T = \frac{2\pi r}{v} = \frac{2\pi m}{q B}
+T = \frac{2\pi r}{v} = \frac{2\pi m}{|q| B}
 \qquad\qquad
-\omega = \frac{qB}{m}
+\omega = \frac{|q|B}{m}
 $$
 
 Énergie cinétique liée au rayon :
@@ -52,11 +52,13 @@ $$
 
 :::formule Formules dérivées utiles
 $$
-v = \frac{qBr}{m}, \qquad
-B = \frac{mv}{qr}, \qquad
-m = \frac{qBT}{2\pi}, \qquad
+v = \frac{|q|Br}{m}, \qquad
+B = \frac{mv}{|q|r}, \qquad
+m = \frac{|q|BT}{2\pi}, \qquad
 T = \frac{2\pi r}{v}
 $$
+
+Spectrographe (accélération sous la tension $U$) : $v = \sqrt{\dfrac{2|q|U}{m}}$, $\quad R = \dfrac{1}{B}\sqrt{\dfrac{2mU}{|q|}}$. Filtre de vitesse : $v = E/B$.
 :::
 
 :::remarque Ce qu’il faut retenir sur $T$
@@ -69,11 +71,11 @@ $T = 2\pi m/(qB)$ : pour un champ donné, **toutes les particules de même masse
 $$
 v_{\parallel} = v\cos\theta \ (\text{MRU le long de } \vec{B}),
 \qquad
-v_{\perp} = v\sin\theta \ (\text{cercle de rayon } r = mv_{\perp}/qB)
+v_{\perp} = v\sin\theta \ (\text{cercle de rayon } r = mv_{\perp}/|q|B)
 $$
 
 $$
-p = v_{\parallel}\,T = v\cos\theta \cdot \frac{2\pi m}{qB}
+p = v_{\parallel}\,T = v\cos\theta \cdot \frac{2\pi m}{|q|B}
 $$
 :::
 
@@ -86,7 +88,7 @@ Les particules solaires spiralent le long des lignes du champ magnétique terres
 :::formule Exemple : proton dans un cyclotron
 $B = 1{,}5$ T, $v = 1{,}0 \times 10^{7}$ m·s$^{-1}$ :
 $$
-r = \frac{m_p v}{eB} = \frac{1{,}67 \times 10^{-27} \times 1{,}0 \times 10^{7}}{1{,}60 \times 10^{-19} \times 1{,}5} = 0{,}70 \ \text{m}
+r = \frac{m_p v}{eB} = \frac{1{,}67 \times 10^{-27} \times 1{,}0 \times 10^{7}}{1{,}60 \times 10^{-19} \times 1{,}5} = 7{,}0 \times 10^{-2} \ \text{m} = 7{,}0 \ \text{cm}
 $$
 
 $$
@@ -95,14 +97,14 @@ $$
 :::
 
 :::formule Déflexion dans une zone de champ de largeur $d$
-Pour un faisceau qui entre perpendiculairement à la frontière de la zone, la déviation angulaire vérifie :
+Pour un faisceau qui entre perpendiculairement à la frontière de la zone (avec $d < r$), la déviation angulaire vérifie :
 $$
-\sin\alpha = \frac{d}{r} = \frac{d\,qB}{mv}
+\sin\alpha = \frac{d}{r} = \frac{d\,|q|B}{mv}
 $$
 
 Si $d \ll r$ : $\alpha \approx \dfrac{d}{r}$ (petit angle, en radians).
 :::
 
 :::remarque Ordre de grandeur
-Un électron de 10 eV ($v \approx 1{,}9 \times 10^{6}$ m·s$^{-1}$) dans $B = 10^{-3}$ T : $r \approx 11$ cm. Un champ terrestre ($5 \times 10^{-5}$ T) dévie très faiblement les particules énergétiques : c’est la protection partielle offerte par la magnétosphère.
+Un électron de 10 eV ($v \approx 1{,}9 \times 10^{6}$ m·s$^{-1}$) dans $B = 10^{-3}$ T : $r \approx 1{,}1$ cm. Un champ terrestre ($5 \times 10^{-5}$ T) dévie très faiblement les particules énergétiques : c’est la protection partielle offerte par la magnétosphère.
 :::

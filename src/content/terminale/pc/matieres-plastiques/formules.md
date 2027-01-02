@@ -14,9 +14,9 @@ $$
 Formules équivalentes :
 
 $$
-n = \frac{M(\text{polymère})}{M(\text{monomère})}
+n = \frac{M(\text{polymère})}{M(\text{motif})}
 \qquad
-m = \nu \times M = \frac{N}{N_A} \times M
+m = n_{\text{chaînes}} \times M = \frac{N}{N_A} \times M
 $$
 :::
 
@@ -25,7 +25,7 @@ La masse d’une seule molécule de polymère vaut
 $$
 m_{\text{molécule}} = \frac{n \times M_m}{N_A}
 $$
-avec $N_A = 6{,}02 \times 10^{23}$ mol$^{-1}$. En BAC, on te demande souvent de convertir g·mol$^{-1}$ en kg en multipliant par $10^{-3}$.
+avec $N_A = 6{,}02 \times 10^{23}$ mol$^{-1}$ ; le résultat est en grammes (multiplier par $10^{-3}$ pour l’avoir en kilogrammes).
 :::
 
 ## Équations de polymérisation à connaître
@@ -39,6 +39,13 @@ $$
 n \ \mathrm{CH_2{=}CHCl} \longrightarrow \left[-\mathrm{CH_2}-\mathrm{CHCl}-\right]_n
 $$
 (polyéthylène, polychlorure de vinyle)
+
+$$
+n \ \mathrm{CH_2{=}CH{-}CH_3} \longrightarrow \left[-\mathrm{CH_2}-\mathrm{CH}(\mathrm{CH_3})-\right]_n
+\qquad
+n \ \mathrm{CH_2{=}CH{-}C_6H_5} \longrightarrow \left[-\mathrm{CH_2}-\mathrm{CH}(\mathrm{C_6H_5})-\right]_n
+$$
+(polypropylène, polystyrène)
 :::
 
 :::formule Condensation (polyester)
@@ -59,6 +66,9 @@ $$
 | N | 14,0 |
 | Unité $-\mathrm{CH_2}-\mathrm{CH_2}-$ | 28,0 |
 | Unité $-\mathrm{CH_2}-\mathrm{CHCl}-$ | 62,5 |
+| Unité $-\mathrm{CH_2}-\mathrm{CH(CH_3)}-$ | 42,0 |
+| Unité $-\mathrm{CH_2}-\mathrm{CH(C_6H_5)}-$ | 104,0 |
+| Unité $-\mathrm{CF_2}-\mathrm{CF_2}-$ | 100,0 |
 
 :::remarque Méthode de calcul
 1. Écrire la formule du monomère et sommer les masses atomiques.
