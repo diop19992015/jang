@@ -10,7 +10,7 @@ indices:
 
 ## Énoncé
 
-On donne : $K_a(\text{acide éthanoïque}) = 1{,}8 \times 10^{-5}$ mol·L$^{-1}$, $K_w = 1{,}0 \times 10^{-14}$, $\log 1{,}34 = 0{,}13$.
+On donne : $K_a(\text{acide éthanoïque}) = 1{,}8 \times 10^{-5}$, $K_e = 1{,}0 \times 10^{-14}$, $\log 1{,}34 = 0{,}13$.
 
 On étudie l’acide éthanoïque $CH_3COOH$ et ses dérivés.
 
@@ -18,15 +18,15 @@ On étudie l’acide éthanoïque $CH_3COOH$ et ses dérivés.
 
 1. Écrire l’équation d’ionisation de l’acide éthanoïque dans l’eau et donner l’expression de $K_a$. **(1 pt)**
 2. Calculer le $pH$ d’une solution à 0,10 mol·L$^{-1}$. **(1,5 pt)**
-3. Écrire l’équation de sa réaction avec la soude $NaOH$ et indiquer le titre du produit obtenu (acide, base ou sel). **(1 pt)**
+3. Écrire l’équation de sa réaction avec la soude $NaOH$ et indiquer la nature du produit obtenu (acide, base ou sel). **(1 pt)**
 4. Expliquer pourquoi l’acide éthanoïque est dit « acide faible ». **(0,5 pt)**
 
 **Partie B — Dérivés (5 points)**
 
 5. Citer les quatre principaux dérivés de l’acide carboxylique et les classer par réactivité décroissante. **(1,5 pt)**
-6. Écrire l’équation de réaction de l’acide éthanoïque par le chlorure de thionyle $SOCl_2$ ; nommer le produit. **(1 pt)**
+6. Écrire l’équation de la réaction de l’acide éthanoïque avec le chlorure de thionyle $SOCl_2$ ; nommer le produit. **(1 pt)**
 7. Écrire l’équation de l’estérification de l’acide éthanoïque par le méthanol en présence d’acide sulfurique, puis la saponification de l’ester obtenu. **(1,5 pt)**
-8. Justifier l’irréversibilité de la saponification. **(1 pt)**
+8. Justifier que la saponification est totale. **(1 pt)**
 
 **Partie C — Polymères et applications (3 points)**
 
@@ -78,7 +78,7 @@ $$
 CH_3COOH + SOCl_2 \rightarrow CH_3COCl + SO_2\uparrow + HCl\uparrow
 $$
 
-Le produit est le **chlorure d’éthanoïque** (chlorure d’acyle), dérivé le plus réactif de l’acide. Les gaz $SO_2$ et $HCl$ dégagés s’échappent, ce qui pousse la réaction à l’avancement.
+Le produit est le **chlorure d’éthanoyle** (chlorure d’acyle), dérivé le plus réactif de l’acide. Les gaz $SO_2$ et $HCl$ dégagés quittent le milieu, ce qui rend la réaction totale.
 
 **7.** Estérification :
 $$
@@ -86,7 +86,7 @@ CH_3COOH + CH_3OH \underset{\Delta}{\overset{H_2SO_4}{\rightleftharpoons}}
 CH_3COOCH_3 + H_2O
 $$
 
-Produit : le **méthanoate d’éthyle**… — attention : ici l’acide fournit l’éthanoate, l’alcool le méthyle : c’est l’**éthanoate de méthyle** (acétate de méthyle).
+Produit : l’acide fournit la partie « éthanoate », l’alcool la partie « méthyle » : c’est l’**éthanoate de méthyle** (acétate de méthyle). Attention à ne pas l’appeler méthanoate d’éthyle, qui est un isomère.
 
 Saponification de ce même ester :
 $$
@@ -95,11 +95,11 @@ $$
 
 On retrouve le sel d’éthanoate de sodium et le méthanol.
 
-**8.** La saponification est irréversible parce qu’elle produit un **ion carboxylate** $RCOO^-$ très stable (charge délocalisée sur les deux oxygènes), et non l’acide libre. Cette formation draine les produits de l’équilibre : selon le principe de Le Châtelier, la réaction est **totalement déplacée vers la droite**. De plus, le milieu est basique : l’acide formé, s’il l’était, serait aussitôt neutralisé. L’estérification, elle, reste un équilibre (flèche double) sans tel drainage.
+**8.** La saponification produit un **ion carboxylate** $RCOO^-$, et non l’acide libre. Cet ion ne réagit pas avec l’alcool : la réaction inverse ne peut pas se produire, la saponification est donc **totale** (flèche simple). Au contraire, l’acide carboxylique formé par l’hydrolyse d’un ester réagit avec l’alcool : l’hydrolyse et l’estérification se compensent et conduisent à un équilibre.
 
 **Partie C**
 
-**9.** La **polycondensation** est une polymérisation au cours de laquelle les monomères bifonctionnels s’accordent en libérant une petite molécule (ici l’eau), formant ainsi une très longue chaîne :
+**9.** La **polycondensation** est une polymérisation au cours de laquelle les monomères bifonctionnels s’unissent en libérant une petite molécule (ici l’eau), formant ainsi une très longue chaîne :
 
 $$
 n\,\text{acide téréphtalique} + n\,\text{éthylène-glycol}
@@ -108,16 +108,16 @@ $$
 
 Le polymère obtenu est le **PET**, un polyester : bouteilles d’eau, fibres textiles (« polyester »).
 
-**10.** Deux applications au Sénégal :
-- la **savonnerie artisanale** : saponification d’huiles végétales (palme, karité) par la soude pour fabriquer savons et lessives locales ;
-- le **biodiesel** : transestérification d’huiles végétales (arachide, jatropha) par le méthanol pour obtenir des esters méthyliques carburants, alternative au gazole.
-(On peut aussi citer l’acide éthanoïque du vinaigre alimentaire, ou le PET des bouteilles d’eau minérale très utilisées.)
+**10.** Deux applications (parmi d’autres) :
+- la **savonnerie artisanale** : saponification d’huiles végétales (palme, karité, arachide) par la soude ;
+- le **biodiesel** : transestérification d’huiles végétales (arachide, jatropha) par le méthanol, qui donne des esters méthyliques utilisables comme carburant.
+(On peut aussi citer le vinaigre, solution d’acide éthanoïque, ou le PET des bouteilles d’eau.)
 
-:::methode Ce que le correcteur attend
+:::methode Points clés
 - Ionisation + expression de $K_a$, $pH = 2{,}9$ avec le détail de l’approximation.
 - Le sel éthanoate de sodium et le mot « faible » justifié par l’ionisation partielle.
 - Les 4 dérivés dans le bon ordre de réactivité.
-- $SOCl_2$ → chlorure d’éthanoïque ; estérification $\rightleftharpoons$ et saponification $\rightarrow$ avec les deux produits.
-- Irréversibilité argumentée (ion carboxylate stable + Le Châtelier).
-- Polycondensation définie, équation PET avec eau, deux exemples locaux.
+- $SOCl_2$ → chlorure d’éthanoyle ; estérification $\rightleftharpoons$ et saponification $\rightarrow$ avec les deux produits.
+- Caractère total de la saponification justifié (l’ion carboxylate ne réagit pas avec l’alcool).
+- Polycondensation définie, équation du PET avec l’eau, deux applications.
 :::

@@ -178,3 +178,47 @@ Que produit l'hydrolyse complète d'une protéine ?
 - [ ] Du dioxyde de carbone uniquement
 
 > Elle se fait à chaud en milieu acide ou grâce à des enzymes.
+
+## Question
+
+L'alanine a pour $pK_{a1} = 2{,}3$ et $pK_{a2} = 9{,}7$. Quel est son pH isoélectrique ?
+
+- [ ] $7{,}0$
+- [x] $6{,}0$
+- [ ] $12{,}0$
+- [ ] $3{,}7$
+
+> $pH_i = \dfrac{pK_{a1} + pK_{a2}}{2} = \dfrac{2{,}3 + 9{,}7}{2} = 6{,}0$.
+
+## Question
+
+La L-alanine est-elle forcément lévogyre ?
+
+- [ ] Oui, la lettre L signifie « lévogyre »
+- [x] Non : L désigne une configuration, le sens de rotation se mesure
+- [ ] Oui, tous les acides aminés L sont lévogyres
+- [ ] Non, elle n'a pas d'activité optique
+
+> La nomenclature D/L (représentation de Fischer) est indépendante du signe $(+)$ ou $(-)$ du pouvoir rotatoire ; la L-alanine est d'ailleurs dextrogyre.
+
+## Question
+
+Combien de tripeptides différents peut-on former en utilisant une fois chacun la glycine, l'alanine et la valine ?
+
+- [ ] $3$
+- [x] $6$
+- [ ] $9$
+- [ ] $27$
+
+> L'ordre des acides aminés compte : $3 \times 2 \times 1 = 6$ enchaînements possibles.
+
+## Question
+
+Dans le zwitterion $H_3N^+-CH(R)-COO^-$, quel groupe joue le rôle d'acide ?
+
+- [ ] Le groupe $-COO^-$
+- [x] Le groupe $-NH_3^+$
+- [ ] La chaîne latérale $R$
+- [ ] L'atome d'hydrogène du carbone α
+
+> $-NH_3^+$ peut céder un proton (couple $-NH_3^+/-NH_2$) ; $-COO^-$ est le groupe basique.

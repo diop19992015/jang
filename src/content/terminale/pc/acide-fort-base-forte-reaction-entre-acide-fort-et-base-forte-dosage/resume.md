@@ -40,11 +40,11 @@ $$
 pH_{\text{éq}} = 7\ (25\ ^\circ C)
 $$
 
-Indicateur : **bleu de bromothymol** ou tournesol (virage autour de 7).
+Indicateur : zone de virage contenue dans le saut de pH ; le mieux adapté est le **bleu de bromothymol** (virage 6,0 – 7,6).
 :::
 
 :::formule Tableau de suivi du dosage
-1. $n_a = C_aV_a$, $n_b = C_bV_b$ (molumes en litres !).
+1. $n_a = C_aV_a$, $n_b = C_bV_b$ (volumes en litres !).
 2. Comparer : excès d’acide, excès de base, ou équivalence.
 3. Réactif limitant consommé en entier ; l’autre reste (excès).
 4. $[H^+]_{\text{excès}} = n_{\text{excès}} / (V_a + V_b)$.
@@ -68,7 +68,7 @@ pH croissant en « S » : lente avant l’équivalence, **verticale** à l’éq
 2. Diviser l’excès par $V_a$ au lieu de $V_a + V_b$.
 3. Oublier de convertir mL en L (ou inversement) avant le calcul des moles.
 4. Confondre point d’équivalence (théorique, $n$ égaux) et point final (virage observé).
-5. Choisir la phénolphtaléine pour un virage à pH 7.
+5. Choisir un indicateur dont la zone de virage n’est pas dans le saut de pH.
 :::
 
 ## Vocabulaire

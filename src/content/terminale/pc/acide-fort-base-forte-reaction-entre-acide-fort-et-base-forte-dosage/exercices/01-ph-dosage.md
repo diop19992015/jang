@@ -23,8 +23,8 @@ On titre 20 mL d’une solution d’acide sulfurique $H_2SO_4$ à 0,05 mol·L$^{
 
 3. Écrire l’équation-bilan de la réaction.
 4. Calculer le volume de soude versé au point d’équivalence.
-5. Calculer le pH du mélange après ajoutée de 10 mL de soude.
-6. Calculer le pH du mélange après ajoutée de 30 mL de soude.
+5. Calculer le pH du mélange après ajout de 10 mL de soude.
+6. Calculer le pH du mélange après ajout de 30 mL de soude.
 
 ## Solution
 

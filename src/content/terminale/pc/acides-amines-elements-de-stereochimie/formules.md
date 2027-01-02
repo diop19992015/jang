@@ -16,11 +16,11 @@ $$
 
 :::formule Réactions des deux fonctions
 $$
-H_2N-CH(R)-COOH + OH^- \rightarrow H_2N-CH(R)-COO^- + H_2O \quad (\text{fonction acide})
+H_3N^+-CH(R)-COO^- + OH^- \rightarrow H_2N-CH(R)-COO^- + H_2O \quad (\text{comportement acide})
 $$
 
 $$
-H_2N-CH(R)-COOH + H^+ \rightarrow H_3N^+-CH(R)-COOH \quad (\text{fonction base})
+H_3N^+-CH(R)-COO^- + H_3O^+ \rightarrow H_3N^+-CH(R)-COOH + H_2O \quad (\text{comportement basique})
 $$
 :::
 
@@ -46,7 +46,7 @@ $$
 Les acides aminés des protéines du vivant sont de forme **$L$** ; les sucres de forme **$D$**. Un énantiomère peut être un principe actif, l’autre inactif : la stéréochimie est capitale en pharmacologie.
 :::
 
-## Zwitterion et pH isomérique
+## Zwitterion et pH isoélectrique
 
 :::formule Formes ioniques selon le milieu
 $$
@@ -61,7 +61,7 @@ $$
 \text{pH haut} : \boxed{H_2N-CH(R)-COO^-}\ (-1)
 $$
 
-Le **pH isomérique** ($pH_i$) correspond au maximum de la forme neutre : les acides aminés y sont solides et peu solubles (utilisé pour leur cristallisation).
+Le **pH isoélectrique** $pH_i = \dfrac{pK_{a1} + pK_{a2}}{2}$ est le pH où la charge moyenne est nulle ; la solubilité dans l’eau y est minimale.
 :::
 
 :::remarque Propriétés du zwitterion
@@ -79,7 +79,7 @@ $$
 $$
 
 Groupe formé : $\boxed{-CO-NH-}$ (fonction **amide**).
-Réaction identique à la polycondensation des polyamides (C3) : il faut une amine et un acide carboxylique.
+Même type de réaction que la polycondensation des polyamides : un groupe amino réagit sur un groupe carboxyle.
 :::
 
 :::formule Hydrolyse de la liaison peptidique
@@ -94,7 +94,7 @@ En biologie : hydrolyse par les **enzymes** (peptidases) → digestion des prot�
 | Élément | Nombre d’acides aminés | Liaisons peptidiques |
 | --- | --- | --- |
 | Dipeptide | 2 | 1 |
-| Triptide | 3 | 2 |
+| Tripeptide | 3 | 2 |
 | Oligopeptide | 4 – 10 | $n - 1$ |
 | Polypeptide | > 10 | $n - 1$ |
 | Protéine | > 50 | $n - 1$ |

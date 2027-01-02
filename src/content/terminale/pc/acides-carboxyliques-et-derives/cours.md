@@ -16,7 +16,7 @@ source: https://samacours.com/programmes/terminale/sciences
 ---
 
 :::remarque À quoi ça sert au BAC ?
-Ce chapitre referme la chaîne d’oxydation (alcool → aldéhyde → **acide**) et introduit les **dérivés de l’acide** : une famille de réactions à schémas fixes. Le BAC y puise : la nomenclature **-oïque**, l’ionisation ($Ka$, $pK_a$), la différence entre **estérification** (réversible) et **saponification** (irréversible), et les questions sur les **polymères** (polyesters, polyamides). C’est aussi le chapitre du savon et du textile — des exemples qui parlent aux candidats.
+Ce chapitre prolonge la chaîne d’oxydation (alcool → aldéhyde → **acide**) et présente les **dérivés d’acide** : chlorures d’acyle, anhydrides, esters et amides. Les points à maîtriser : la nomenclature, le caractère d’acide faible ($K_a$, $pK_a$), la différence entre **estérification** (lente et limitée) et **saponification** (lente mais totale), les réactions des dérivés et les **polymères de condensation** (polyesters, polyamides). Savons et textiles en sont des applications concrètes.
 
 :::
 
@@ -29,23 +29,24 @@ Formule générale : $RCOOH$ ; acides saturés : $C_nH_{2n+1}COOH$.
 :::
 
 :::formule Nomenclature
-1. Nom de l’acide correspondant + terminaison **-oïque**.
-2. L’acide à un carbone : **acide méthanoïque** (HCOOH) ; deux carbones : **acide éthanoïque** ($CH_3COOH$).
+1. On repère la chaîne carbonée la plus longue **contenant le carbone du groupe carboxyle**, qui porte le numéro 1.
+2. Nom : « acide » + nom de l’alcane correspondant, terminaison **-oïque**, avec les ramifications en préfixe. Exemple : $CH_3-CH(CH_3)-COOH$ est l’acide **2-méthylpropanoïque**.
+3. Un carbone : **acide méthanoïque** ($HCOOH$) ; deux carbones : **acide éthanoïque** ($CH_3COOH$).
 
 | Nom usuel | Formule | Nom IUPAC |
 | --- | --- | --- |
 | acide formique | HCOOH | méthanoïque |
 | acide acétique | $CH_3COOH$ | éthanoïque |
 | acide propionique | $CH_3CH_2COOH$ | propanoïque |
-| acide benzoïque | $C_6H_5COOH$ | benzène carboxylique |
+| acide benzoïque | $C_6H_5COOH$ | acide benzoïque (benzènecarboxylique) |
 
 Le **vinaigre** est une solution aqueuse d’acide éthanoïque (4 à 8 %).
 :::
 
 :::erreur Les erreurs qui coûtent des points
-1. Oublier le O du carbone carboxyle : $COOH$ et non $COH$ (ce serait un aldéhyde).
+1. Confondre $-COOH$ (acide carboxylique) et $-CHO$ (aldéhyde).
 2. Écrire « acide acétique » quand la question exige le nom IUPAC (éthanoïque).
-3. Confondre carboxyle $-COOH$ et carbonyle $C=O$ (fonction distincte).
+3. Oublier de compter le carbone du groupe $-COOH$ dans la chaîne principale.
 :::
 
 ## Acidité : ionisation et réactions
@@ -70,7 +71,7 @@ Acide éthanoïque : $pK_a = 4{,}75$ ($K_a = 1{,}8 \times 10^{-5}$) → $pH$ d�
 | Réactif | Produit | Utilité |
 | --- | --- | --- |
 | $Na$ | sel carboxylate + $H_2\uparrow$ | test |
-| $NaOH$ | sel + $H_2O$ (neutrisation) | dosage |
+| $NaOH$ | sel + $H_2O$ (neutralisation) | dosage |
 | $NaHCO_3$ | sel + $H_2O$ + $CO_2\uparrow$ | **test différentiel** |
 | $NH_3$ | sel d’ammonium puis amide (chauffage) | préparation |
 
@@ -110,24 +111,34 @@ $$
 \boxed{\text{Chlorure d’acyle} > \text{anhydride} > \text{ester} > \text{amide}}
 $$
 
-Plus le groupe $Z$ est **éjecteur d’électrons**, plus le dérivé est réactif (hydrolysable). Le chlorure d’acyle est le plus réactif ; l’amide, le plus stable — d’où sa présence dans les protéines.
+Plus le groupe $Z$ se détache facilement de la molécule (bon « groupe partant »), plus le dérivé est réactif : $Cl^-$ part très facilement, $NH_2^-$ très difficilement. Le chlorure d’acyle est le plus réactif ; l’amide, le plus stable — d’où la stabilité des protéines.
+:::
+
+:::formule Nomenclature des dérivés
+| Dérivé | Règle | Exemple |
+| --- | --- | --- |
+| Chlorure d’acyle | chlorure de + alcan**oyle** | $CH_3COCl$ : chlorure d’éthanoyle |
+| Anhydride | anhydride + nom de l’acide sans « acide » | $(CH_3CO)_2O$ : anhydride éthanoïque |
+| Ester $RCOOR'$ | alcan**oate** d’alkyle ($RCOO$ vient de l’acide, $R'$ de l’alcool) | $CH_3COOCH_2CH_3$ : éthanoate d’éthyle |
+| Amide | alcan**amide** ; substituants sur N précédés de $N$- | $CH_3CONHCH_3$ : $N$-méthyléthanamide |
 :::
 
 :::formule Formation et hydrolyse des dérivés
 | Dérivé | Formation | Hydrolyse |
 | --- | --- | --- |
 | $RCOCl$ | $RCOOH + SOCl_2$ (ou $PCl_5$) | $RCOCl + H_2O \rightarrow RCOOH + HCl$ |
-| Ester | estérification (acide + alcool) | saponification |
-| Amide | ester + $NH_3$, chauffage | acide ou base + $\Delta$ → acide + $NH_4^+$ |
+| Anhydride | déshydratation de 2 acides ($P_4O_{10}$) | $(RCO)_2O + H_2O \rightarrow 2\,RCOOH$ |
+| Ester | estérification (acide + alcool) ; ou chlorure d’acyle / anhydride + alcool | hydrolyse (limitée) ; saponification (totale) |
+| Amide | chlorure d’acyle + ammoniac ou amine ; ou déshydratation d’un carboxylate d’ammonium par chauffage | en milieu acide → acide + ion ammonium ; en milieu basique → carboxylate + amine (ou $NH_3$) |
 :::
 
-:::remarque Le chlorure d’acyle, le plus utile au BAC
-$RCOCl$ réagit avec tout nucléophile :
-- + alcool $R'OH$ → **ester** + $HCl$ ;
-- + amine $R''NH_2$ → **amide** + $HCl$ ;
-- + eau → acide + $HCl$.
+:::remarque Le chlorure d’acyle, réactif de synthèse
+$RCOCl$ réagit rapidement et totalement :
+- avec un alcool $R'OH$ → **ester** + $HCl$ ;
+- avec l’ammoniac ou une amine → **amide** (le $HCl$ formé est capté par une seconde molécule d’ammoniac ou d’amine) ;
+- avec l’eau → acide + $HCl$.
 
-C’est le « couteau suisse » de synthèse : on prépare un ester ou un amide sans attendre l’équilibre lent de l’estérification.
+L’anhydride d’acide réagit de la même façon, un peu moins vivement : $(RCO)_2O + R'OH \rightarrow RCOOR' + RCOOH$. On prépare ainsi un ester avec un rendement proche de 100 %, au lieu de l’équilibre de l’estérification.
 :::
 
 ## Estérification et saponification
@@ -137,41 +148,47 @@ $$
 RCOOH + R'OH \underset{\Delta}{\overset{H_2SO_4}{\rightleftharpoons}} RCOOR' + H_2O
 $$
 
-Réaction **réversible**, catalysée par l’acide ; le rendement augmente si l’on retire l’eau.
+Caractéristiques : réaction **lente**, **limitée** (équilibre avec l’hydrolyse de l’ester, sa réaction inverse) et **athermique**.
+
+- Pour un mélange équimolaire acide + alcool, le rendement vaut environ **67 %** avec un alcool primaire, **60 %** avec un alcool secondaire et **quelques %** avec un alcool tertiaire.
+- L’acide sulfurique et le chauffage rendent la réaction plus **rapide** sans changer l’état d’équilibre.
+- Pour **augmenter le rendement**, on met un réactif en excès ou on élimine l’eau (ou l’ester) au fur et à mesure.
 :::
 
 :::formule Saponification
-L’hydrolyse basique d’un ester est **irréversible** :
+L’action d’une base forte sur un ester est **lente mais totale** :
 
 $$
-\boxed{RCOOR' + NaOH \rightarrow RCOO^-Na^+ + R'OH}
+\boxed{RCOOR' + (Na^+ + OH^-) \rightarrow (RCOO^- + Na^+) + R'OH}
 $$
 
-- On chauffe un ester avec une solution de soude : il disparaît au profit du **sel carboxylate** (savon) et de l’alcool.
-- L’irréversibilité vient de la formation de l’ion carboxylate très stable : le déplacement de Le Châtelier tire l’équilibre vers la droite.
+- On chauffe l’ester avec une solution concentrée de soude (ou de potasse) : il disparaît au profit de l’**ion carboxylate** et de l’alcool.
+- Elle est totale car l’ion carboxylate formé ne réagit pas avec l’alcool : la réaction inverse n’a pas lieu.
 :::
 
 :::exemple Savonnerie
-Les graisses sont des **esters** de la glycérine et d’acides gras (palmitique, oléique). Leur saponification :
+Les corps gras sont des **triglycérides** : triesters du glycérol (propane-1,2,3-triol) et d’acides gras (palmitique, stéarique, oléique…). Leur saponification :
 $$
-\text{graisse} + 3\,NaOH \rightarrow 3\,RCOO^-Na^+ + \text{glycérine}
+\text{triglycéride} + 3\,(Na^+ + OH^-) \rightarrow 3\,(RCOO^- + Na^+) + \text{glycérol}
 $$
 
-Les sels d’acides gras à longue chaîne sont les **savons** : leur partie hydrophobe attache la graisse, leur partie hydrophile emporte le mélange dans l’eau.
+Les carboxylates à longue chaîne sont les **savons**. L’ion carboxylate possède une longue chaîne **hydrophobe** (lipophile), qui se fixe dans la graisse, et une tête $-COO^-$ **hydrophile**, tournée vers l’eau : la graisse est ainsi dispersée et entraînée par l’eau.
 :::
 
 :::piege « Estérification et saponification sont inverses »
-Presque : la saponification n’est **pas** la simple réverse de l’estérification acide, car elle produit un sel d’acide (ion carboxylate) et non l’acide libre. La réaction ne peut donc pas revenir en arrière : elle est **totale**.
+Non : la réaction inverse de l’estérification est l’**hydrolyse de l’ester** par l’eau, elle aussi limitée. La saponification utilise une base forte et produit un ion carboxylate, et non l’acide libre : elle ne peut pas revenir en arrière, elle est **totale**.
 :::
 
 ## Amides et polymères
 
 :::formule Amides
 $$
-RCOOH + R'NH_2 \xrightarrow{\Delta} RCONHR' + H_2O
+RCOOH + R'NH_2 \rightarrow RCOO^- + R'NH_3^+ \xrightarrow{\Delta} RCONHR' + H_2O
 $$
 
-L’amide porte la fonction $-CONH-$ : c’est le **liaison peptidique** des protéines (amide entre un acide aminé et un autre). L’hydrolyse des amides (acide ou base + chauffage) redonne l’acide et l’amine — c’est le principe de la digestion des protéines.
+L’acide et l’amine donnent d’abord un carboxylate d’alkylammonium, qui perd une molécule d’eau par chauffage prolongé. La voie rapide et totale passe par le chlorure d’acyle.
+
+L’amide porte le groupe $-CONH-$ : c’est la **liaison peptidique** des protéines (amide entre un acide aminé et un autre). L’hydrolyse des amides (acide ou base + chauffage) redonne l’acide et l’amine — c’est le principe de la digestion des protéines.
 :::
 
 :::formule Polymères de condensation
@@ -181,17 +198,17 @@ L’amide porte la fonction $-CONH-$ : c’est le **liaison peptidique** des pro
 | **Polyamide (nylon 6,6)** | acide adipique + hexaméthylènediamine | amide |
 | **Kevlar** | acide téréphtalique + paraphénylènediamine | amide |
 
-Réaction de **condensation** : les monomères s’accordent en libérant de l’eau, avec formation d’une très longue chaîne $-[\,COO-\,]_n$ ou $-[\,CONH-\,]_n$.
+Réaction de **polycondensation** : des monomères portant chacun **deux** fonctions s’unissent en libérant une petite molécule (souvent l’eau), et forment une très longue chaîne où se répète le groupe ester $-COO-$ ou amide $-CONH-$.
 :::
 
-:::remarque Polycondensation et déchets
-Les polyesters et polyamides sont **non biodégradables** : leur accumulation pose un problème mondial. Les sacs en polyéthylène et bouteilles PET jetés font partie des déchets urbains des grandes villes sénégalaises ; le recyclage (transformation en fibres textiles) et la réduction à la source sont les voies suivies, en lien avec la **loi anti-gaspillage** et les opérations de salubrité.
+:::remarque Polymères et déchets
+La plupart des polyesters et polyamides de synthèse se dégradent très lentement dans la nature : les déchets plastiques, comme les bouteilles en PET, s’accumulent dans les villes et les milieux naturels. Le recyclage (par exemple en fibres textiles) et la réduction à la source limitent ce problème.
 :::
 
-:::remarque Au Sénégal
-- **Savonnerie** artisanale : saponification d’huiles végétales locales (palme, karité, nouba) par la soude — tradition répandue dans tout le pays.
-- **Biodiesel** : la **transestérification** des huiles végétales (arachide, jatropha) par le méthanol donne des **esters méthyliques** + glycérine, carburant promu pour remplacer le gazole.
-- **Textiles** : polyester et nylon des tissus transformés localement ; le PET des bouteilles d’eau minérale.
+:::remarque Applications
+- **Savonnerie** artisanale : saponification d’huiles végétales (palme, karité, arachide) par la soude.
+- **Biodiesel** : la **transestérification** d’une huile végétale (arachide, jatropha…) par le méthanol donne des **esters méthyliques** et du glycérol ; ces esters peuvent servir de carburant.
+- **Textiles et emballages** : fibres polyester et nylon, bouteilles en PET.
 :::
 
 ## Ce qu’il faut retenir
@@ -199,8 +216,10 @@ Les polyesters et polyamides sont **non biodégradables** : leur accumulation po
 - Acide carboxylique : $-COOH$, suffixe **-oïque** (éthanoïque = acétique).
 - Acide **faible** : $RCOOH \rightleftharpoons RCOO^- + H^+$ ; $K_a$, $pK_a$ ; test au $NaHCO_3$ ($CO_2\uparrow$).
 - Dérivés : chlorure d’acyle, anhydride, ester, amide ; réactivité décroissante dans cet ordre.
-- Estérification : réversible, catalyse $H_2SO_4$, ester + eau.
-- Saponification : ester + $NaOH$ → sel carboxylate (savon) + alcool, **irréversible**.
+- Nomenclature : chlorure d’alcanoyle, anhydride alcanoïque, alcanoate d’alkyle, alcanamide.
+- Estérification : lente, limitée (67 % avec un alcool primaire, mélange équimolaire), athermique ; catalyse $H_2SO_4$ ; inverse : hydrolyse de l’ester.
+- Avec un chlorure d’acyle ou un anhydride, l’ester se forme rapidement et totalement.
+- Saponification : ester + $NaOH$ → carboxylate (savon) + alcool, lente mais **totale**.
 - Amide : fonction $-CONH-$ ; hydrolyse → acide + amine (liaison peptidique).
 - Polymères : polyesters (PET) et polyamides (nylon, Kevlar) par **polycondensation** avec perte d’eau.
 - Applications : savons, biodiesel (transestérification), textiles, plastiques.

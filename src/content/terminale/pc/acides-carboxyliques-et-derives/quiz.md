@@ -18,12 +18,12 @@ Quel test permet d’identifier la fonction acide carboxylique ?
 
 Quelle est la différence fondamentale entre l’estérification et la saponification ?
 
-- [x] L’estérification est réversible et donne un ester ; la saponification est irréversible et donne un sel carboxylate
+- [x] L’estérification est limitée et donne un ester ; la saponification est totale et donne un ion carboxylate
 - [ ] L’une est une oxydation, l’autre une réduction
-- [ ] Les deux sont irréversibles
+- [ ] Les deux sont totales
 - [ ] La saponification produit un acide carboxylique libre
 
-> L’estérification (acide + alcool, catalyse $H_2SO_4$) est un équilibre. La saponification (ester + $NaOH$) produit un ion carboxylate très stable : la réaction ne revient pas en arrière, elle est totale.
+> L’estérification (acide + alcool, catalyse $H_2SO_4$) conduit à un équilibre. La saponification (ester + $NaOH$) produit un ion carboxylate qui ne réagit pas avec l’alcool : la réaction ne revient pas en arrière, elle est totale.
 
 ## Question
 
@@ -34,7 +34,7 @@ Quel dérivé de l’acide carboxylique est le plus réactif ?
 - [ ] L’ester
 - [ ] L’anhydride
 
-> La réactivité décroît dans l’ordre : chlorure d’acyle > anhydride > ester > amide. Le $Cl^-$ étant un excellent groupe partant, le chlorure d’acyle hydrolyse le plus facilement et sert de précurseur universel aux autres dérivés.
+> La réactivité décroît dans l’ordre : chlorure d’acyle > anhydride > ester > amide. L’ion $Cl^-$ se détachant très facilement, le chlorure d’acyle s’hydrolyse le plus facilement et sert à préparer les autres dérivés.
 
 ## Question
 
@@ -178,3 +178,47 @@ Quelle est la réaction inverse de l'estérification ?
 - [ ] L'oxydation
 
 > Elle aussi est lente et limitée.
+
+## Question
+
+Quel est le nom de l'acide $CH_3-CH(CH_3)-COOH$ ?
+
+- [ ] Acide butanoïque
+- [x] Acide 2-méthylpropanoïque
+- [ ] Acide 3-méthylpropanoïque
+- [ ] Acide 2-méthylbutanoïque
+
+> La chaîne principale compte trois carbones, dont celui du groupe $-COOH$ (numéro 1) ; le méthyle est porté par le carbone 2.
+
+## Question
+
+Quel est le nom de $CH_3-CO-NH-CH_3$ ?
+
+- [ ] Éthanoate de méthyle
+- [ ] Méthyléthanamine
+- [x] $N$-méthyléthanamide
+- [ ] Chlorure d'éthanoyle
+
+> C'est un amide dérivé de l'acide éthanoïque ; le méthyle est porté par l'atome d'azote, d'où le préfixe $N$-.
+
+## Question
+
+Que produit l'action de l'anhydride éthanoïque sur l'éthanol ?
+
+- [ ] De l'éthanoate d'éthyle et de l'eau, réaction limitée
+- [x] De l'éthanoate d'éthyle et de l'acide éthanoïque, réaction totale
+- [ ] Du chlorure d'éthanoyle
+- [ ] De l'éthanamide
+
+> $(CH_3CO)_2O + CH_3CH_2OH \rightarrow CH_3COOCH_2CH_3 + CH_3COOH$ : réaction rapide et totale.
+
+## Question
+
+Quelle partie de l'ion carboxylate d'un savon se fixe sur les graisses ?
+
+- [ ] La tête $-COO^-$, hydrophile
+- [x] La longue chaîne carbonée, hydrophobe (lipophile)
+- [ ] L'ion sodium $Na^+$
+- [ ] Les molécules d'eau qui l'entourent
+
+> La chaîne hydrophobe se loge dans la graisse, la tête ionique reste dans l'eau : la graisse est dispersée et entraînée.

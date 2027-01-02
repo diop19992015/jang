@@ -46,7 +46,7 @@ $$
 \boxed{-COOH + H_2N- \rightarrow -CO-NH- + H_2O}
 $$
 
-Condensation **acide + amine → amide + eau** : identique à la polycondensation des polyamides (C3). Hydrolyse (acide/base + $\Delta$ ou enzyme) → retour aux acides aminés.
+Condensation **acide + amine → amide + eau** : même type de réaction que la polycondensation des polyamides. Hydrolyse (acide/base + $\Delta$ ou enzyme) → retour aux acides aminés.
 :::
 
 :::formule Du dipeptide à la protéine
@@ -65,7 +65,7 @@ Dipeptide (2 acides aminés, 1 liaison) → tripeptide (3, 2) → polypeptide �
 :::erreur Les erreurs qui coûtent des points
 1. Oublier l’eau dans la formation de la liaison peptidique.
 2. Écrire le zwitterion avec $COOH$ et $NH_2$ neutres (il faut $NH_3^+/COO^-$).
-3. Dire que le glycine est chiral (il a deux H sur le carbone α).
+3. Dire que la glycine est chirale (elle a deux H sur le carbone α).
 4. Confondre **dénaturation** (perte du repli 3D, liaisons peptidiques intactes) et **hydrolyse** (cassage des liaisons).
 5. Placer l’amine sur un carbone β (ce serait un acide β-aminé).
 :::
@@ -78,7 +78,8 @@ Dipeptide (2 acides aminés, 1 liaison) → tripeptide (3, 2) → polypeptide �
 - **Énantiomères / formes $D$ et $L$** : images miroir non superposables.
 - **Activité optique** : rotation du plan de polarisation.
 - **Zwitterion (ion dipolaire)** : forme neutre $H_3N^+/COO^-$.
-- **pH isomérique** : pH du maximum de forme neutre.
+- **pH isoélectrique** $pH_i$ : pH où la charge moyenne est nulle, $pH_i = \dfrac{pK_{a1} + pK_{a2}}{2}$.
+- **Mélange racémique** : mélange équimolaire de deux énantiomères, sans activité optique.
 - **Liaison peptidique** : amide $-CO-NH-$ reliant deux acides aminés.
 - **Dipeptide / polypeptide / protéine** : 2 / nombreux / > 50 acides aminés.
 - **Dénaturation** : destruction du repli 3D sans casser les liaisons peptidiques.

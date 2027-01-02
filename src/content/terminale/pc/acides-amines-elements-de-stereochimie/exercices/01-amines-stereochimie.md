@@ -18,7 +18,7 @@ On considère les acides aminés suivants :
 1. Écrire la formule semi-développée de l’alanine.
 2. Déterminer si le carbone α de chacun des trois acides aminés est asymétrique, en justifiant pour chaque cas.
 3. Écrire la forme zwitterionique de l’alanine en solution neutre.
-4. Écrire l’équation de la réaction entre l’alanine et une solution de chlorhydrique $HCl$.
+4. Écrire l’équation de la réaction entre l’alanine (sous forme de zwitterion) et une solution d’acide chlorhydrique.
 5. Écrire l’équation de condensation entre deux molécules de glycine, et nommer le dipeptide obtenu.
 
 ## Solution
@@ -51,13 +51,13 @@ La charge positive de l’ammonium compense la charge négative du carboxylate :
 
 **4. Réaction avec le $HCl$.**
 
-L’amine, base, capte un proton en excès :
+Le groupe carboxylate $-COO^-$ du zwitterion, base, capte un proton apporté par les ions $H_3O^+$ :
 
 $$
-H_2N-CH(CH_3)-COOH + HCl \rightarrow \left[H_3N^+-CH(CH_3)-COOH\right]Cl^-
+H_3N^+-CH(CH_3)-COO^- + H_3O^+ \rightarrow H_3N^+-CH(CH_3)-COOH + H_2O
 $$
 
-Il se forme le **chlorure de l’alaninium** : la molécule devient nettement positive (charge $+1$ sur l’amine) tandis que le carboxyle reste protoné dans ce milieu très acide. Le pH bas favorise donc la forme cationique.
+On obtient le **cation** $H_3N^+-CH(CH_3)-COOH$ (charge $+1$), les ions $Cl^-$ restant spectateurs. En milieu acide, c’est la forme cationique qui domine.
 
 **5. Condensation de deux glycines.**
 

@@ -128,9 +128,9 @@ Le **point d’équivalence** est au milieu de la portion verticale ; son abscis
 | Acide fort / base faible | < 7 | rouge de méthyle, hélianthine |
 | Acide faible / base forte | > 7 | phénolphtaléine (8 – 10) |
 
-Critère : la **zone de virage** doit être comprise dans la portion **verticale** de la courbe.
+Critère : la **zone de virage** doit être comprise dans la portion **verticale** de la courbe. Pour un dosage acide fort / base forte assez concentré, le saut est grand (environ de pH 4 à pH 10) et la phénolphtaléine convient aussi, mais le bleu de bromothymol reste le mieux centré.
 :::
 
 :::remarque Précision du dosage
-Plus la portion verticale est étendue et raide, plus le dosage est précis : quelques gouttes suffisent à franchir plusieurs unités de pH. C’est pourquoi un dosage fort/fort est plus précis qu’un dosage avec un couple faible sans tampon.
+Plus la portion verticale est étendue et raide, plus le dosage est précis : quelques gouttes suffisent à franchir plusieurs unités de pH. Le saut est d’autant plus grand que les solutions sont concentrées.
 :::

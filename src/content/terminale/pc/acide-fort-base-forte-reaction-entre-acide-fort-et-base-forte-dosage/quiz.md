@@ -45,7 +45,7 @@ Quel indicateur convient pour visualiser l’équivalence d’un dosage acide fo
 - [ ] Le rouge de méthyle, car il vire en milieu acide
 - [ ] Aucun : ces dosages ne nécessitent pas d’indicateur
 
-> L’indicateur doit virer dans la zone verticale de la courbe, c’est-à-dire autour de pH 7. Le bleu de bromothymol (6,0 – 7,6) est idéal ; la phénolphtaléine ne vire qu’à 8 – 10, bien après le point d’équivalence.
+> L’indicateur doit virer dans la zone verticale de la courbe, qui est centrée sur pH 7. Le bleu de bromothymol (6,0 – 7,6) est le mieux adapté. La phénolphtaléine peut convenir si le saut de pH est grand, mais pas « parce qu’elle est sensible » : c’est la position de sa zone de virage qui compte.
 
 ## Question
 
@@ -178,3 +178,47 @@ Quelle précaution est indispensable quand on manipule des solutions concentrée
 - [ ] Les mélanger rapidement à mains nues
 
 > Verser l'eau dans l'acide concentré peut provoquer des projections.
+
+## Question
+
+Quel est le pH d'une solution d'hydroxyde de calcium $Ca(OH)_2$ à $5 \times 10^{-3}\ \mathrm{mol\cdot L^{-1}}$, à $25\ {}^{\circ}\mathrm{C}$ ?
+
+- [ ] $11{,}7$
+- [x] $12$
+- [ ] $2$
+- [ ] $9$
+
+> Chaque $Ca(OH)_2$ libère deux ions $OH^-$ : $[OH^-] = 2 \times 5 \times 10^{-3} = 10^{-2}\ \mathrm{mol\cdot L^{-1}}$, donc $pH = 14 - 2 = 12$.
+
+## Question
+
+Quelle est la valeur de la constante de la réaction $H_3O^+ + OH^- \rightarrow 2\,H_2O$ à $25\ {}^{\circ}\mathrm{C}$ ?
+
+- [ ] $10^{-14}$
+- [ ] $1$
+- [ ] $10^{-7}$
+- [x] $10^{14}$
+
+> $K = \dfrac{1}{K_e} = 10^{14}$ : valeur très grande, la réaction est totale.
+
+## Question
+
+Quel critère guide le choix d'un indicateur coloré pour un dosage ?
+
+- [ ] Sa couleur doit être la plus vive possible
+- [x] Sa zone de virage doit être contenue dans le saut de pH
+- [ ] Il doit virer à pH 7 quel que soit le dosage
+- [ ] Il doit être incolore en milieu acide
+
+> La zone de virage doit se trouver dans la partie verticale de la courbe, autour du pH d'équivalence.
+
+## Question
+
+On dose $10\ \mathrm{mL}$ d'acide sulfurique à $0{,}05\ \mathrm{mol\cdot L^{-1}}$ (diacide fort) par de la soude à $0{,}1\ \mathrm{mol\cdot L^{-1}}$. Quel est le volume équivalent ?
+
+- [ ] $5\ \mathrm{mL}$
+- [x] $10\ \mathrm{mL}$
+- [ ] $20\ \mathrm{mL}$
+- [ ] $2{,}5\ \mathrm{mL}$
+
+> $n(H_3O^+) = 2 \times 0{,}05 \times 10 = 1\ \mathrm{mmol}$, donc $V_{eq} = 1 / 0{,}1 = 10\ \mathrm{mL}$.

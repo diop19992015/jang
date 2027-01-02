@@ -18,7 +18,7 @@ $$
 | propanoïque | $CH_3CH_2COOH$ | 4,87 |
 | benzoïque | $C_6H_5COOH$ | 4,20 |
 
-$1 < pK_a < 6$ : acides **faibles** (les acides forts, $HCl$, $HNO_3$, n’ont pas de $pK_a$ utile : ionisation totale).
+$pK_a$ voisins de 3 à 5 : ce sont des acides **faibles** (les acides forts, comme $HCl$ ou $HNO_3$, réagissent totalement avec l’eau).
 :::
 
 :::formule pH d’un acide faible
@@ -57,9 +57,9 @@ Le test au bicarbonate distingue un acide carboxylique (effervescence de $CO_2$)
 | Dérivé | Formule | Préparation à partir de $RCOOH$ | Hydrolyse |
 | --- | --- | --- | --- |
 | Chlorure d’acyle | $RCOCl$ | $SOCl_2$ ou $PCl_5$ | $H_2O$ → acide + $HCl$ |
-| Anhydride | $(RCO)_2O$ | chauffage de deux molécules d’acide | alcool → ester + acide |
+| Anhydride | $(RCO)_2O$ | déshydratation de deux molécules d’acide ($P_4O_{10}$) | $H_2O$ → 2 acides |
 | Ester | $RCOOR'$ | estérification ($R'OH$, $H_2SO_4$) | saponification |
-| Amide | $RCONH_2$ | $NH_3$, puis chauffage (150–200 °C) | $H_3O^+$ ou $OH^-$ + $\Delta$ |
+| Amide | $RCONH_2$ | $NH_3$ (sel d’ammonium), puis chauffage ; ou $RCOCl + 2\,NH_3$ | $H_3O^+$ ou $OH^-$ + $\Delta$ |
 :::
 
 :::formule Réactivité décroissante
@@ -67,7 +67,7 @@ $$
 \boxed{RCOCl > (RCO)_2O > RCOOR' > RCONH_2}
 $$
 
-Classement selon l’aptitude du groupe $Z$ à être éjecté ($Cl^- < RCOO^- < RO^- < NH_2^-$). Le rang amide correspond à la stabilité des protéines dans l’organisme.
+Classement selon la facilité avec laquelle le groupe $Z$ se détache : $Cl^-$ part le plus facilement, puis $RCOO^-$, puis $R'O^-$, et $NH_2^-$ le plus difficilement. La faible réactivité des amides explique la stabilité des protéines dans l’organisme.
 :::
 
 :::formule Réactions du chlorure d’acyle
@@ -91,7 +91,15 @@ $$
 \boxed{RCOOH + R'OH \underset{\Delta}{\overset{H_2SO_4}{\rightleftharpoons}} RCOOR' + H_2O}
 $$
 
-Réversible, catalyse acide ($H_2SO_4$ concentré = catalyseur + déshydratant).
+Lente, limitée et athermique ; catalyse acide ($H_2SO_4$). Rendement d’un mélange équimolaire : 67 % (alcool primaire), 60 % (secondaire), quelques % (tertiaire).
+
+$$
+RCOCl + R'OH \rightarrow RCOOR' + HCl
+\qquad
+(RCO)_2O + R'OH \rightarrow RCOOR' + RCOOH
+$$
+
+Ces deux réactions sont rapides et totales.
 :::
 
 :::formule Saponification
@@ -102,17 +110,17 @@ $$
 | | Estérification | Saponification |
 | --- | --- | --- |
 | Réactifs | acide + alcool | ester + base ($NaOH$) |
-| Flèche | $\rightleftharpoons$ (réversible) | $\rightarrow$ (irréversible) |
+| Flèche | $\rightleftharpoons$ (limitée) | $\rightarrow$ (totale) |
 | Produits | ester + eau | sel carboxylate + alcool |
-| Catalyse | $H_2SO_4$ | chauffage en milieu basique |
+| Conditions | chauffage, catalyseur $H_2SO_4$ | chauffage en milieu basique concentré |
 :::
 
 :::formule Savonnerie (exemple de saponification)
 $$
-\text{glycéride} + 3\,NaOH \rightarrow 3\,R COO^-Na^+ + \text{glycérine}
+\text{triglycéride} + 3\,NaOH \rightarrow 3\,RCOO^-Na^+ + \text{glycérol}
 $$
 
-Le savon = sel d’acide gras à longue chaîne ; la glycérine est un sous-produit valorisé (cosmétiques).
+Le savon est un carboxylate à longue chaîne ; le glycérol (propane-1,2,3-triol) est un sous-produit valorisé (cosmétiques).
 :::
 
 ## Amides et polymères
@@ -145,8 +153,8 @@ $$
 :::remarque Transestérification et biodiesel
 $$
 \text{huile (glycéride)} + 3\,CH_3OH \xrightarrow{NaOH}
-3\,RCOOCH_3\ (\text{ester méthylique}) + \text{glycérine}
+3\,RCOOCH_3\ (\text{ester méthylique}) + \text{glycérol}
 $$
 
-C’est la réaction du **biodiesel** : les esters méthyliques d’acides gras (FAME) servent de carburant de substitution au gazole — voie explorée au Sénégal avec l’huile d’arachide et le jatropha.
+C’est la réaction du **biodiesel** : les esters méthyliques d’acides gras peuvent remplacer une partie du gazole.
 :::

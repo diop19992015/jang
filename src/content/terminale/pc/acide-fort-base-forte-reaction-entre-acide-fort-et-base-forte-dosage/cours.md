@@ -15,17 +15,19 @@ source: https://samacours.com/programmes/terminale/sciences
 ---
 
 :::remarque À quoi ça sert au BAC ?
-Le dosage acide fort / base forte est **LE sujet incontournable** de la chimie du BAC sénégalais : chaque année apparaît un exercice avec équation-bilan, calcul du pH, table de suivi du dosage et lecture de la courbe. Il faut maîtriser trois temps : (1) le **pH avant réaction** (acide fort = ionisation totale), (2) le **pH au point d’équivalence** (neutre !) et (3) l’**excès réactif** après équivalence. Les questions de rédaction portent sur le choix de l’indicateur et l’interprétation de la courbe en S — d’où la méthode du tableau de suivi.
+Le dosage acide-base est un thème fréquent en chimie au BAC : équation-bilan, calcul du pH, bilan de matière du dosage et lecture de la courbe. Il faut maîtriser trois temps : (1) le **pH avant réaction** (acide fort = réaction totale avec l’eau), (2) le **pH au point d’équivalence** (7 pour un dosage acide fort / base forte) et (3) l’**excès de réactif** après l’équivalence. S’y ajoutent le choix de l’indicateur coloré et l’exploitation de la courbe.
 
 :::
 
 ## Acides forts et bases fortes
 
 :::definition Acide fort, base forte
-- **Acide fort** : ionisé **totalement** en solution aqueuse ($K_a \gg 1$) : $HCl$, $HNO_3$, $H_2SO_4$ (1er proton), $HClO_4$, $HBr$, $HI$.
-- **Base forte** : dissocie **totalement** ses liaisons avec $OH^-$ : $NaOH$, $KOH$, $Ca(OH)_2$, $Ba(OH)_2$.
+- **Acide fort** : réagit **totalement** avec l’eau ($K_a \gg 1$) : $HCl$, $HNO_3$, $H_2SO_4$ (1er proton), $HClO_4$, $HBr$, $HI$. Exemple : $HCl + H_2O \rightarrow H_3O^+ + Cl^-$.
+- **Base forte** : se dissocie (ou réagit) **totalement** dans l’eau en libérant des ions $OH^-$ : $NaOH$, $KOH$, $Ca(OH)_2$, $Ba(OH)_2$. Exemple : $NaOH \rightarrow Na^+ + OH^-$.
 
-Conséquence : $[H^+]$ (ou $[OH^-]$) = concentration de l’acide (ou de la base) diluée.
+Notation : l’ion hydronium $H_3O^+$ est souvent noté plus simplement $H^+$ ; les deux écritures désignent la même espèce.
+
+Conséquence, pour un monoacide fort (ou une monobase forte) de concentration $C$ : $[H_3O^+] = C$ (ou $[OH^-] = C$). Pour $Ca(OH)_2$ ou $Ba(OH)_2$, chaque unité libère **deux** ions $OH^-$ : $[OH^-] = 2C$.
 :::
 
 :::formule pH d’un acide fort
@@ -43,6 +45,8 @@ Exemples à 25 °C :
 | 0,01 | 2 |
 
 Un acide à 0,1 mol·L$^{-1}$ donne pH = 1, contrairement à l’acide éthanoïque (pH ≈ 2,9) : voilà la différence **fort / faible**.
+
+Domaine de validité : la formule $pH = -\log C$ convient pour $10^{-6} \lesssim C \lesssim 10^{-1}$ mol·L$^{-1}$ environ. Pour une solution très diluée, les ions $H_3O^+$ venant de l’eau ne sont plus négligeables et le pH reste inférieur à 7.
 :::
 
 :::formule pH d’une base forte
@@ -56,7 +60,7 @@ Exemple : $NaOH$ à 0,01 mol·L$^{-1}$ → $pOH = 2$ → $pH = 12$.
 :::
 
 :::erreur Les erreurs qui coûtent des points
-1. Utiliser $\sqrt{K_aC}$ pour un acide **fort** : fausse, l’ionisation est totale, $[H^+] = C$.
+1. Utiliser une formule d’acide faible pour un acide **fort** : c’est faux, la réaction avec l’eau est totale et $[H^+] = C$.
 2. Oublier de passer par $pOH$ pour calculer le pH d’une base.
 3. Écrire le pH d’une base forte avec un signe moins ($pH = -\log C$ avec $C$ de base) : c’est $pOH$.
 :::
@@ -68,12 +72,14 @@ $$
 \boxed{H^+ + OH^- \rightarrow H_2O}
 $$
 
-Ou sous forme de formes complètes :
+soit aussi $H_3O^+ + OH^- \rightarrow 2\,H_2O$. Avec les ions spectateurs, on écrit parfois :
 $$
-HCl + NaOH \rightarrow NaCl + H_2O
+(H_3O^+ + Cl^-) + (Na^+ + OH^-) \rightarrow 2\,H_2O + (Na^+ + Cl^-)
 $$
 
-Le sel obtenu ($NaCl$, $KNO_3$…) est un sel **neutre** : son ion acide vient d’un acide fort, son ion base d’une base forte — **aucun n’ionise l’eau**. C’est pourquoi le pH au point d’équivalence vaut **7**.
+Cette réaction est **totale** : sa constante vaut $K = \dfrac{1}{K_e} = 10^{14}$ à 25 °C. Elle est aussi **exothermique**.
+
+Les ions $Na^+$ et $Cl^-$ sont **indifférents** : ils n’ont pas de propriétés acido-basiques dans l’eau. La solution de chlorure de sodium obtenue à l’équivalence est donc **neutre** : c’est pourquoi le pH au point d’équivalence vaut **7** à 25 °C.
 :::
 
 :::methode Tableau de suivi du dosage
@@ -111,11 +117,11 @@ $$
 
 - **pH d’équivalence = 7** (25 °C) pour acide fort / base forte.
 - Volume équivalent : $V_b^{\text{eq}} = C_aV_a/C_b$.
-- Choix de l’indicateur : zone de virage autour de 7 → **bleu de bromothymol, tournesol, vert de brome**.
+- Choix de l’indicateur : sa zone de virage doit être **contenue dans le saut de pH** ; le mieux adapté est celui qui vire autour de 7 : **bleu de bromothymol** (6,0 – 7,6).
 :::
 
-:::piege « Le point d’équivalence est le pH le plus rapide à mesurer »
-Non : c’est le point où $n(H^+) = n(OH^-)$. Sur la courbe, il se situe au **milieu de la portion verticale**. Ne pas confondre **point d’équivalence** (notion théorique, $n$ égaux) et **point final** (observation de l’indicateur).
+:::piege Point d’équivalence et point final
+Le point d’équivalence est le point où $n(H^+) = n(OH^-)$, c’est-à-dire où les réactifs ont été introduits dans les proportions stœchiométriques. Sur la courbe, il se situe au **milieu du saut de pH** (on le repère par la méthode des tangentes parallèles). Ne pas confondre **point d’équivalence** (notion théorique) et **point final** (changement de couleur observé de l’indicateur).
 :::
 
 ## Courbe de dosage
@@ -142,24 +148,24 @@ Trois zones sur la courbe d’un dosage HCl par NaOH :
 :::
 
 :::remarque Interprétation
-La forme « en S » vient de l’accumulation logarithmique : avant l’équivalence, ajouter de la base **consomme** l’acide mais le pH ne monte que lentement ; à l’équivalence, plus de réactif limitant, le moindre ajout fait grimper le pH ; après, on mélange simplement une base en excès. La pente maximale au niveau de l’équivalence est ce qui rend la mesure précise.
+La forme « en S » vient de ce que le pH est une grandeur **logarithmique** : avant l’équivalence, ajouter de la base **consomme** l’acide mais le pH ne monte que lentement ; à l’équivalence, plus de réactif limitant, le moindre ajout fait grimper le pH ; après, on mélange simplement une base en excès. La pente maximale au niveau de l’équivalence est ce qui rend la mesure précise.
 :::
 
 ## Dosage par conductimétrie et qualité de l’eau
 
 :::remarque Dosage sans indicateur
-On peut suivre un dosage par la **conductivité** : les ions $H^+$ et $OH^-$ sont très mobiles ; leur disparition au voisinage de l’équivalence provoque un **minimum de conductance**. C’est la méthode la plus précise, utilisée dans les laboratoires d’eau potable.
+On peut aussi suivre un dosage par la **conductivité** : les ions $H_3O^+$ et $OH^-$ conduisent beaucoup mieux le courant que les autres ions. Avant l’équivalence, les ions $H_3O^+$ sont remplacés par des ions $Na^+$ (la conductivité diminue) ; après, on ajoute des ions $OH^-$ (elle augmente). La conductivité passe donc par un **minimum à l’équivalence**, sans qu’il soit besoin d’indicateur.
 :::
 
-:::remarque Au Sénégal
-Le contrôle de l’eau de boisson (SONEES, laboratoires de la Direction de l’Hydraulique rurale) repose sur ce type d’analyse : mesure du pH (norme 6,5 – 9), acidité titrable et chloration. La **pluie acide** (pH < 5,6), rare mais observée sur la côte lors des retombées du long courant côtier, altère les sols sableux ; la corrosion des canalisations anciennes s’explique aussi par un pH bas. L’**alimentation des batteries de voitures** (acide sulfurique, décharge : $PbO_2 + Pb + 2H_2SO_4 \rightarrow 2PbSO_4 + 2H_2O$) est un exemple parlant de dosage acido-basique au quotidien.
+:::remarque Applications
+Le contrôle de la qualité d’une eau comprend la mesure de son pH. Un dosage acide-base permet de déterminer la concentration d’un produit courant : acidité d’un détartrant, d’un vinaigre, teneur en soude d’un déboucheur…
 :::
 
 :::erreur Les erreurs qui coûtent des points
 1. Diviser l’excès par le volume **initial** au lieu du **volume total** ($V_a + V_b$).
-2. Oublier de doubler le volume (dilution) quand on verse un volume non négligeable.
-3. Donner pH d’équivalence 7 pour un dosage impliquant un acide faible (voir chapitre C8).
-4. Proposer la phénolphtaléine pour un virage à 7 (elle vire à 8 – 10, ce serait tardif).
+2. Oublier que l’ajout de réactif dilue la solution : les volumes s’additionnent.
+3. Donner un pH d’équivalence égal à 7 pour un dosage impliquant un acide faible ou une base faible (voir le chapitre sur les couples acide faible / base forte).
+4. Choisir un indicateur dont la zone de virage sort du saut de pH (l’hélianthine, 3,1 – 4,4, convient mal si le saut est étroit).
 :::
 
 ## Ce qu’il faut retenir
@@ -169,5 +175,6 @@ Le contrôle de l’eau de boisson (SONEES, laboratoires de la Direction de l’
 - Point d’équivalence : $C_aV_a = C_bV_b$, **pH = 7** (25 °C), sel neutre.
 - Tableau de suivi : réactifs initiaux → comparaison → réaction → concentrations finales dans $V_{tot} = V_a + V_b$ → pH.
 - Courbe en S : croissance lente, **verticale** à l’équivalence, plateau vers le pH du titrant.
-- Indicateur : zone de virage autour de 7 (bleu de bromothymol, tournesol).
+- Indicateur : zone de virage contenue dans le saut de pH, idéalement autour de 7 (bleu de bromothymol).
+- Réaction totale : $K = 1/K_e = 10^{14}$ ; pour $Ca(OH)_2$, $[OH^-] = 2C$.
 - Ne pas confondre point d’équivalence (théorique) et point final (observé).

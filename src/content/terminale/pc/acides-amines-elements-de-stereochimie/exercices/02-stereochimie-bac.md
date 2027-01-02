@@ -26,7 +26,7 @@ $$
 
 1. Définir un carbone asymétrique. **(1 pt)**
 2. Déterminer si le carbone α de la phénylalanine est asymétrique, en listant ses substituants. **(1,5 pts)**
-3. Expliquer pourquoi la glycine ($R = H$) ne possède pas d’énantiomères, alors que toutes les autres le peuvent. **(1 pt)**
+3. Expliquer pourquoi la glycine ($R = H$) ne possède pas d’énantiomères, contrairement aux autres acides α-aminés des protéines. **(1 pt)**
 4. Définir les termes « énantiomères » et « activité optique ». **(0,5 pt)**
 
 **Partie B — Propriétés acido-basiques (4 points)**
@@ -53,11 +53,11 @@ $$
 - un atome d’hydrogène $-H$ ;
 - la chaîne latérale $-CH_2C_6H_5$ (benzyle).
 
-Ces quatre groupes sont **distincts** : le carbone α est donc **asymétrique**. La phénylalanine est chiral et existe sous deux formes énantiomères $D$ et $L$.
+Ces quatre groupes sont **distincts** : le carbone α est donc **asymétrique**. La phénylalanine est chirale et existe sous deux formes énantiomères $D$ et $L$.
 
 **3.** La glycine a pour chaîne latérale un simple hydrogène : son carbone α est lié à $-H$, $-H$, $-NH_2$, $-COOH$. Deux substituants étant identiques, le critère des quatre espèces différentes n’est pas rempli : le carbone n’est **pas asymétrique**. La glycine est achirale, sa molécule est superposable à son image miroir — elle ne possède donc **aucun énantiomère**, contrairement à toutes les autres qui portent une chaîne latérale distincte de $H$.
 
-**4.** Les **énantiomères** sont deux formes d’une même molécule chirale, images l’une de l’autre dans un miroir plan, non superposables entre elles (formes $D$ et $L$). L’**activité optique** est la capacité de ces molécules à faire pivoter le plan de polarisation de la lumière linéairement polarisée (vers la droite, $d$, ou la gauche, $l$) ; elle est l’signature expérimentale de la chiralité.
+**4.** Les **énantiomères** sont deux formes d’une même molécule chirale, images l’une de l’autre dans un miroir plan, non superposables entre elles (formes $D$ et $L$). L’**activité optique** est la capacité de ces molécules à faire pivoter le plan de polarisation de la lumière linéairement polarisée (vers la droite : dextrogyre, $(+)$ ; vers la gauche : lévogyre, $(-)$) ; elle est la signature expérimentale de la chiralité. Les deux énantiomères font tourner ce plan d’angles opposés.
 
 **Partie B**
 
@@ -95,9 +95,9 @@ $$
 
 **10.**
 - La **dénaturation** est la destruction du **repli tridimensionnel** de la protéine (interactions faibles : liaisons hydrogène, ponts salins, interactions hydrophobes) sans toucher aux liaisons peptidiques. Causes : chauffage, pH extrême, agitation, solvants. Exemple : le blanc d’œuf qui devient opaque à la cuisson. La protéine perd son activité biologique mais reste chimiquement intacte.
-- L’**hydrolyse** est la **cission chimique des liaisons peptidiques** : en présence d’acide ou de base fort et de chaleur (ou d’enzymes), l’amide réagit avec l’eau pour redonner les acides aminés libres. Exemple : la digestion des protéines par les peptidases de l’estomac et de l’intestin.
+- L’**hydrolyse** est la **rupture chimique des liaisons peptidiques** : en présence d’acide ou de base fort et de chaleur (ou d’enzymes), l’amide réagit avec l’eau pour redonner les acides aminés libres. Exemple : la digestion des protéines par les peptidases de l’estomac et de l’intestin.
 
-:::methode Ce que le correcteur attend
+:::methode Points clés
 - Définition exacte de l’asymétrie (4 substituants différents) et liste complète pour la phénylalanine.
 - Argumentation glycine : deux $H$ identiques → achirale → pas d’énantiomères.
 - Zwitterion $H_3N^+/COO^-$ neutre, formes $+1$ et $-1$ aux pH extrêmes, rôle basique de l’amine / acide du carboxyle.

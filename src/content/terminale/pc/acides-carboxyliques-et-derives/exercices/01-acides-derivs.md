@@ -5,7 +5,7 @@ type: entrainement
 indices:
   - Pour le pH, utilise $[H^+] \approx \sqrt{K_aC_0}$ avec $K_a$ donné.
   - Pour identifier les produits, repère les fonctions : $-COOH$, $-COOR'$, $-COCl$, $-CONH_2$.
-  - Souviens-toi : estérification réversible, saponification irréversible.
+  - Souviens-toi : estérification limitée, saponification totale.
 ---
 
 ## Énoncé
@@ -71,7 +71,7 @@ $$
 CH_3COCl + CH_3CH_2OH \rightarrow CH_3COOCH_2CH_3 + HCl
 $$
 
-Le produit carboné obtenu est l’**éthanoate d’éthyle** (acétate d’éthyle), un ester, avec dégagement d’acide chlorhydrique. Le chlorure d’acyle est le dérivé le plus réactif : contrairement à l’estérification, la réaction n’est **pas réversible** et ne demande pas de catalyseur.
+Le produit carboné obtenu est l’**éthanoate d’éthyle** (acétate d’éthyle), un ester, avec dégagement d’acide chlorhydrique. Le chlorure d’acyle est le dérivé le plus réactif : contrairement à l’estérification, la réaction est **rapide et totale** et ne demande pas de catalyseur.
 
 **5. Estérification puis saponification.**
 
@@ -82,7 +82,7 @@ CH_3COOH + CH_3CH_2CH_2OH \underset{\Delta}{\overset{H_2SO_4}{\rightleftharpoons
 CH_3COOCH_2CH_2CH_3 + H_2O
 $$
 
-Produit : le **propan-1-yl éthanoate** (nom usuel : acétate de propyle), un ester.
+Produit : l’**éthanoate de propyle** (nom usuel : acétate de propyle), un ester. La réaction est lente et limitée.
 
 Saponification de ce même ester :
 
@@ -91,8 +91,8 @@ CH_3COOCH_2CH_2CH_3 + NaOH \xrightarrow{\Delta}
 CH_3COO^-Na^+ + CH_3CH_2CH_2OH
 $$
 
-On récupère l’**éthanoate de sodium** (un sel carboxylate) et l’alcool **propan-1-ol**. La saponification est **irréversible** : la formation de l’ion carboxylate stable empêche le retour en arrière.
+On récupère l’**éthanoate de sodium** (un sel carboxylate) et l’alcool **propan-1-ol**. La saponification est **totale** : l’ion carboxylate formé ne réagit pas avec l’alcool, il n’y a pas de retour en arrière.
 
 :::remarque Contrôle
-$pH = 2{,}9$ est cohérent avec un acide faible à 0,1 mol·L$^{-1}$ ; le bicarbonate dégage bien $CO_2$. Les deux schémas d’estérification/saponification sont complémentaires : résultats vérifiés.
+$pH = 2{,}9$ est cohérent avec un acide faible à 0,1 mol·L$^{-1}$ ; le bicarbonate dégage bien $CO_2$. L’estérification est limitée, la saponification totale : résultats cohérents.
 :::
